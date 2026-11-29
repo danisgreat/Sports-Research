@@ -9,3 +9,4 @@ MINI202611257E4F4FBD-G0001,NO_FORECAST,Registered request; research stopped on o
 MINI202611257E4F4FBD-G0004,NO_FORECAST,Card passed drops/check (CHECK_PASSED) but no final drop was made; never sealed. Settled as research only (P-706).
 MINI202611257E4F4FBD-G0010,NO_FORECAST,Registered request; no card was produced (chat log records no numeric forecast issued).
 MINI20261129FROS7B21-G0001,NO_FORECAST,Card written but the chat could not publish it (tool blocked); never dropped or sealed. Settled as research only (P-712).
+MINI20261129T0949A-G0002,NO_FORECAST,Registered request; no card was dropped or sealed; only rounded summary probabilities exist. Settled descriptively without a canonical ID.
