@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:basketball:nba:hou-rockets:phi-76ers:2026-11-29T0130Z,Basketball,NBA,HOU Rockets,PHI 76ers,2026-11-29T12:30:00+11:00,https://www.nba.com/games?date=2026-11-28

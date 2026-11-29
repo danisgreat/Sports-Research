@@ -1,5 +1,31 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 29 November 2026 — v29.5 / CR-2026.11.29-R1 / P-2026.11.29-v29.5: research rules from the P-704–P-716 audit
+
+Owner order: add the rule changes the audit supports, and make StatMuse the primary statistics source.
+
+- **ONE_CHAT_BRIEF_v29.5** replaces v29.2 (archived unchanged under `archive/superseded_2026-11-29/`), with six card-writing rules:
+  STATMUSE-PRIMARY-v1, AVAIL-SIZE-v1, AVAIL-LATE-v1, SENS-FLIP-v1, CARD-RETAIN-v1 and SIGN-CHECK-v1.
+- **SOURCES §2.3:** StatMuse is the primary statistics source and first settlement lineage for the NBA, WNBA, NFL, CFB, NHL,
+  MLB and StatMuse FC soccer; it is not a field owner for schedule, availability or lineups. NCAAB keeps its routes.
+- The basketball, soccer, ice hockey, baseball and American football prompts point to the rules at step 3.
+- **Ranker (SEL-2026.11.29-v5, owner order):** RANK-v5 for requests from 30 November 2026 ranks only lines at least 0.55 given
+  a decision and not flagged CONTRADICTS_OWN_CENTRE, INCOHERENT_ACROSS_LINES, NO_RESULT_SOURCE or SENSITIVITY_FLIPS (new
+  optional `sensitivity_flips` header). Earlier cards keep RANK-v4 ranks byte for byte; `ml.selection_shadow` reports
+  RANK-v4 beside it. On the 24 sealed development cards RANK-v4 went 22W / 25L and the SIGNAL filters 12W / 15L: no
+  evidence either way yet.
+- **Unchanged:** the kit, scoring, the Track P statistic and EVALUATION_PLAN_v29.0.
+- **v30.0 list:** full-member T20I row, NCAAB row, measured back-to-back totals effect, and a ranker that skips flipping or
+  absence-driven lines once a prospective shadow supports it. [Implementation](research/verification/framework_change_2026-11-29-1/IMPLEMENTATION.md).
+
+## 29 November 2026 — Settlement, audit, canonical import and archive: P-704 to P-716 (`MINI202611257E4F4FBD`, `MINI20261129FROS7B21`, `MINI20261129T0949A`)
+
+- Three chat minis pulled byte-exact from `forecast-seals` and `card-drops` with the owner's running logs; the pasted 7E4F4FBD log stopped at G0008, and GitHub supplied the sealed G0009 card and the G0010 registration.
+- 13 cards settled from permitted, hashed captures (StatMuse first for NBA, NHL and Serie A; Fox Sports, clubs and Cricket Australia as second lineage): 54 rows, 26 WIN / 26 LOSS / 2 UNRESOLVED.
+- Canonical import P-704–P-716 into Part 11: prefix byte-identical, 26/26 blocks read back. Next canonical ID P-717.
+- 13 deep loss reviews (`DLR-2026-11-29-001`–`013`); intake 2026-11-29-1 from all 24 sealed cards; outcomes for the 11 sealed cards; five `NO_FORECAST` dispositions published.
+- T0949A G0002 (Pacers @ Bulls) has no card bytes and gets no ID until the chat supplies the original card.
+
 ## 23 November 2026 — v29.4 / CR-2026.11.23-R2 / P-2026.11.23-v29.4: contracts and pairs (third external review)
 
 The owner passed on a read-only external review (7.3/10), with an order to implement what actually needs

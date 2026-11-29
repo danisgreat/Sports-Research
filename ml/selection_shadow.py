@@ -37,7 +37,11 @@ PLAN = O.SHADOW_PLAN             # its first verified main publication is read b
 MIN_P = 0.55                     # conditional p; the same 0.05 margin as the registered NO_DIRECTION boundary
 SIGNAL = ("CONTRADICTS_OWN_CENTRE", "INCOHERENT_ACROSS_LINES", "NO_RESULT_SOURCE")
 VARIANTS = {"SHADOW_SIGNAL": SIGNAL, "SHADOW_STRICT": SIGNAL + ("UNMEASURED_AVAILABILITY_PRICED",)}
-POLICIES = ("REGISTERED_RANK", *VARIANTS)
+# v29.5: the registered ranker became RANK-v5 for requests from 30 November 2026 (SEL-2026.11.29-v5). The ranker it
+# replaced (highest stated p, RANK-v4) is reported beside it as a descriptive policy. It is not a variant: the
+# registered decision of SELECTION_SHADOW_PLAN_v2 §4 is unchanged and still compares only VARIANTS.
+PREVIOUS_RANK = "RANK_V4_HIGHEST_P"
+POLICIES = ("REGISTERED_RANK", PREVIOUS_RANK, *VARIANTS)
 CHECKPOINT = 100                 # first 100 eligible requests of the registered sequence
 PAIR_COVERAGE_FLOOR = 0.5        # a variant must issue two distinct picks on at least half the eligible requests
 RESAMPLES, SEED = 10000, 20261123
@@ -113,6 +117,10 @@ def select(picks: list[dict], cards: dict[str, dict], contracts: dict[str, list[
         current = sorted((r for r in rows if r["rank"]), key=lambda r: int(r["rank"]))[:2]
         pair = _pair(*current, scopes) if len(current) == 2 else ""
         out += [row("REGISTERED_RANK", n, r, pair) for n, r in enumerate(current, start=1)]
+        old = sorted((r for r in rows if r["favoured"] == "Y" and r["p"] not in ("", "UNPRICED")),
+                     key=lambda r: (-float(r["p"]), r["label"]))[:2]
+        pair = _pair(*old, scopes) if len(old) == 2 else ""
+        out += [row(PREVIOUS_RANK, n, r, pair) for n, r in enumerate(old, start=1)]
         favoured = sorted((r for r in rows if r["favoured"] == "Y" and (r["label"], r["side"]) in prob),
                           key=lambda r: (-prob[(r["label"], r["side"])][2], r["label"]))
         for policy, excluding in VARIANTS.items():

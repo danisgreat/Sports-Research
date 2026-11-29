@@ -3072,3 +3072,1734 @@ Ranks are the registered ranks from intake `2026-11-22-2`.
 <!-- END RESEARCH ADDENDUM P-703 2026-11-22-settlement-revision-1 -->
 
 <!-- END IMPORT BATCH 2026-11-23 P-697..P-703 20261120-495CEEB69E9540938CF6A7DAA7B546B4 -->
+
+<!-- BEGIN IMPORT BATCH 2026-11-29 P-704..P-716 MINI202611257E4F4FBD+MINI20261129FROS7B21+MINI20261129T0949A -->
+## Import batch · 29 November 2026 · P-704 to P-716 (MINI202611257E4F4FBD, MINI20261129FROS7B21, MINI20261129T0949A)
+
+Owner-invoked prompts 3→4 on three chat minis pulled from `origin/forecast-seals` (`18ecefc8f`) and `origin/card-drops` (`cd69c8caa`), with the owner-supplied running logs. 13 cards settled and imported: 11 sealed, 1 check-only (7E4F4FBD G0004) and 1 local-only research card (FROS7B21 G0001, never dropped). **One canonical ID per game (P-704 to P-716)** in scheduled-start UTC order. Not imported: 7E4F4FBD G0001 and G0010 (NO_FORECAST) and T0949A G0002 (no card bytes; retained pending the original card). Original card bytes follow verbatim inside canonical wrappers; verified settlements and deep loss reviews follow as dated addenda. Import metadata is not a forecast issue time. Full package: [CANONICAL_IMPORT_REPORT.md](../research/verification/mini_import_P-704_P-716_2026-11-29-1/CANONICAL_IMPORT_REPORT.md).
+<!-- END IMPORT BATCH HEADER -->
+
+<!-- BEGIN CANONICAL RESEARCH P-704 -->
+## P-704 — Basketball/NCAAB — Sam Houston State @ Washington State · 2026-11-25 AEDT (scheduled 2026-11-25T02:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-25T02:00:00Z` (card header `2026-11-25T13:00:00+11:00`). Original `MINI202611257E4F4FBD-G0002` (9050 B, SHA-256 `00b78298d0ac74841d1172bacdf43deee01ab093f79226876aa8acf6b163f20a`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0002.md`, seal `SEALED` at `2026-11-25T01:56:09Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0002 — Sam Houston at Washington State
+Research-only uncalibrated analyst primary; no strong pick. Main read authority 16b40c070761ae7425b74f174d4d18a386af47aa (session pin); request commit 24bc5f4009ab6d0f67480f915cd72ff28ab6a14d, registration workflow success 2026-11-25T12:52:59+11:00. Initial fixture discovery returned incidental historical sporting statistics before registration; numeric research and modelling performed after green registration. Request time is minute-resolution supplied context; research start recorded at first second after green check, source observations timestamped at the post-retrieval clock check, not separate per-page clocks.
+FOX fixture showed scheduled 02:00 UTC and no score at the research clock; CBS tracker had a conflicting FINAL template label with empty score and no play, no outcome observed. https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+No result or live score used. Incidental price-bearing fields rendered by search and sports pages were disregarded; no odds or predictions used in arithmetic. University schedule discovery only; robots retrieval failed for both university domains, no further direct opens. FOX and CBS public path robots checked. Source independence unknown.
+Prior scores (team/opponent, chronological): WSU 61/76,71/83,71/72,123/87,79/63,74/78; SHSU 74/96,102/59,85/77,86/108,79/81,83/69. FOX last five and per-game season aggregates corroborate. https://www.cbssports.com/college-basketball/teams/WASHST/washington-state-cougars/schedule/ https://www.cbssports.com/college-basketball/teams/SAMHOU/sam-houston-bearkats/schedule/ https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+Excluded Northwest (WA) and Howard Payne lower-division games from model centre. D1 season PF/PA WSU 71.2/74.4, SHSU 81.4/86.2; last three D1 WSU 74.6667/71, SHSU 82.6667/86. Equal offense/opposing defense average, 75% D1 season and 25% last three D1. Home edge 1.49 points from FAMILY_PRIOR:BASKETBALL_FIBA40, not NCAA calibrated. Regulation mean WSU 79.8533333 SHSU 76.8883333; margin SD 16, total SD 20 (above widened family floors 14.036 and 18.502). Custom NumPy Gaussian team scores, rounded nonnegative; repeated 5-minute overtime for ties, same covariance and means scaled by 1/8; N=200000 seed=20261125. Kit not executed, no frozen league baseline. Final mean WSU 80.14656, SHSU 77.11412, total 157.26068; P(WSU win)=0.574935; joint SHSU +6.5 and over 155.5=0.31287. Model scenario only, uncalibrated. Confirmed lineups, injury effect, opponent-adjusted ratings, pace, travel itinerary and full L10/L20 missing. No measured availability adjustments. No strong pick at 0.65 threshold. Sensitivity: season only SHSU cover 0.598755 and over 0.53022; 50% recent weight cover 0.566675 and over 0.53495; all opponents included cover 0.558225 and over 0.65471.
+Registered endpoint FINAL_SCORE, action INCLUDE_OT explicitly includes overtime; alternative canonical parser spelling FULL_GAME_INCL_OT/STANDARD not used in request, semantics identical.
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0002 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0002
+sport: Basketball
+competition: NCAAB
+home: Washington State
+away: Sam Houston State
+scheduled_start: 2026-11-25T13:00:00+11:00
+request_at: 2026-11-25T12:51:00+11:00
+research_start_at: 2026-11-25T12:53:00+11:00
+research_end_at: 2026-11-25T12:53:44+11:00
+not_started_source: https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+not_started_observed_at: 2026-11-25T12:53:29+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,AWAY,6.5,0.582735,,-3.03244,UNMEASURED,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+L1,HANDICAP,HOME,-6.5,0.417265,,3.03244,UNMEASURED,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+L2,TOTAL,OVER,155.5,0.532495,,157.26068,UNMEASURED,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+L2,TOTAL,UNDER,155.5,0.467505,,157.26068,UNMEASURED,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,6,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,season_score_for_pg,79.8,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,season_score_against_pg,76.5,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,last5_score_for_pg,83.6,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,last5_score_against_pg,76.6,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,last10_score_for_pg,MISSING,only six current season games verified,
+HOME,last10_score_against_pg,MISSING,only six current season games verified,
+HOME,rest_days,3,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,back_to_back,NO,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,key_absences,MISSING,no verified current injury report,
+HOME,lineup_confirmed,MISSING,no confirmed starting five,
+HOME,venue,Beasley Coliseum,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+HOME,travel_km,MISSING,actual itinerary not established,
+HOME,opponent_strength,MISSING,no measured opponent rating,
+HOME,opponent_strength_method,MISSING,division filter is analyst methodology not observed fact,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,analyst model assumptions described above,
+HOME,last20_score_for_pg,MISSING,only six current season games verified,
+HOME,last20_score_against_pg,MISSING,only six current season games verified,
+AWAY,season_games,6,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,season_score_for_pg,84.8,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,season_score_against_pg,81.7,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,last5_score_for_pg,87,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,last5_score_against_pg,78.8,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,last10_score_for_pg,MISSING,only six current season games verified,
+AWAY,last10_score_against_pg,MISSING,only six current season games verified,
+AWAY,rest_days,4,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,back_to_back,NO,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,key_absences,MISSING,no verified current injury report,
+AWAY,lineup_confirmed,MISSING,no confirmed starting five,
+AWAY,venue,Beasley Coliseum,https://www.foxsports.com/college-basketball/sam-houston-bearkats-vs-washington-state-cougars-nov-24-2026-game-boxscore-270306,2026-11-25T12:53:29+11:00
+AWAY,travel_km,MISSING,actual itinerary not established,
+AWAY,opponent_strength,MISSING,no measured opponent rating,
+AWAY,opponent_strength_method,MISSING,division filter is analyst methodology not observed fact,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,analyst model assumptions described above,
+AWAY,last20_score_for_pg,MISSING,only six current season games verified,
+AWAY,last20_score_against_pg,MISSING,only six current season games verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0002 -->
+<!-- END CANONICAL RESEARCH P-704 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-704 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-704. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-704); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-704 LOCAL-MINI202611257E4F4FBD-G0002 revision-1 -->
+### P-704 · Basketball/NCAAB — Sam Houston State @ Washington State · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0002` · `REQ:basketball:ncaab:washington-state:sam-houston-state:2026-11-25T0200Z`.
+- **Custody & timing:** `SEALED` (seal workflow run 45529248994 reported SEALED at `2026-11-25T01:56:09Z`; official scheduled start `2026-11-25T02:00:00Z`, so sealed 3m51s before it). Card research 2026-11-25T12:53:00+11:00 to 2026-11-25T12:53:44+11:00; not-started page observed 2026-11-25T12:53:29+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** SHSU 33-40=73; WSU 35-45=80 (halves sum). Decision: Regulation.
+- **Sources & captures:** Fox Sports game page `G0002_7E4F_fox.html` (SHA-256 `5acbe065767024ce…`); Washington State schedule (club) `G0002_7E4F_wsu_schedule.html` (SHA-256 `8e4a6fde02b3d0e2…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FINAL_SCORE; L2 TOTAL FULL_GAME / FINAL_SCORE. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.3116 / -0.0616.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R1 | Sam Houston State +6.5 | 0.582735 | UNAVAILABLE | **LOSS** | yes (rank 1) | home margin +7; away +6.5 -> -0.5 |
+| NOT_RANKED | Washington State -6.5 | 0.417265 | UNAVAILABLE | **WIN** | no | home margin +7; home -6.5 -> +0.5 |
+| R2 | Total Over 155.5 | 0.532495 | UNAVAILABLE | **LOSS** | yes (rank 2) | 153 < 155.5 |
+| NOT_RANKED | Total Under 155.5 | 0.467505 | UNAVAILABLE | **WIN** | no | 153 < 155.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** A six-game, D1-only form model (75% season, 25% last three D1 games) with a FIBA-40 home edge of 1.49 and assumed SDs of 16 and 20. Washington State led 35-33 at half-time and won the second half 45-40 to win by 7. The Sam Houston +6.5 side missed by half a point; the total of 153 missed Over 155.5 by 2.5. Both misses sit near the centre of the frozen distribution. The card disclosed that rest, injuries and confirmed lineups were missing and that the home edge was not NCAA-calibrated. No market input; the CBS page it cites is script-blocked for GPTBot but was read by the chat's browser, which the card disclosed.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Sam Houston +6.5 (0.583, LOSS) = rank 1 · top total Over 155.5 (0.532, LOSS) = rank 2 → two reviews and a joint section.
+
+#### Deep loss review · P-704 · TOP_SIDE_AND_RANK_1 · Sam Houston State +6.5 (`DLR-2026-11-29-001`)
+
+**1. Exact frozen claim.** L1 HANDICAP AWAY +6.5, final score including overtime, p = 0.582735; centre Washington State by 3.03 (Gaussian, margin SD 16 assumed). Sealed 3m51s before the scheduled tip; actual tip unverified.
+**2. Verified outcome.** Washington State 80-73 (halves 35-45 and 33-40; sums check). Home margin +7: Sam Houston +6.5 lost by half a point.
+**3. Distribution check.** z = (7 − 3.03)/16 = +0.25 (PIT about 0.60). The card gave a Washington State win by 7 or more about 41%. Row Brier 0.3396 against 0.25; log loss 0.874 against 0.693.
+**4. Error decomposition.** The centre was 4 points short of the outcome, a quarter of an SD. The half-point line made the grade flip on one possession. The 1.49 home edge (FIBA-40 family row) is below typical college home edges, which would push the centre towards Washington State; the card said the edge was not NCAA-calibrated.
+**5. Research audit, fact by fact.** Prior scores for both teams: consistent with the cited schedules (not re-opened). Excluding the two non-D1 games: a declared method choice. Injuries and lineups: marked MISSING. No market, exposure or invented-fact breach found.
+**6. What decided the game.** A 45-40 second half by Washington State after a two-point half-time lead. No further box detail was captured.
+**7. Knowable at the cutoff?** The weak home edge: KNOWABLE (a method choice). The second-half margin: NOT_KNOWABLE.
+**8. Process audit.** The analyst threshold was 0.65 and the card declared no strong pick; the registered ranker ranked 0.583 first. Arithmetic reproduces (Φ((3.03 − 6.5)/16) for the home side ≈ 0.414).
+**9. Verdict.** **VARIANCE**: a PIT 0.60 outcome decided by half a point. Whether the pick should have been made: a 0.58 number on a six-game sample with an uncalibrated home edge is weak; the card said so.
+**10. Cutoff-only counterfactual.** Declared scenario, diagnostic only: a +3.0 college home edge instead of +1.49 moves the centre to about 4.5 and P(Sam Houston +6.5) to about 0.55. The direction holds.
+**11. Failure class and recurrence.** `VARIANCE`.
+**12. Correction.** NO_CHANGE. An NCAAB competition row (home edge, widths) is already in the v30.0 list.
+**13. Matched wins.** None on this card.
+**14. Honesty checklist.** PASS.
+
+#### Deep loss review · P-704 · TOP_TOTAL · Over 155.5 (`DLR-2026-11-29-002`)
+
+**1. Exact frozen claim.** L2 TOTAL OVER 155.5, p = 0.532495; centre 157.26, total SD 20 assumed.
+**2. Verified outcome.** 153 points; under by 2.5.
+**3. Distribution check.** z = (153 − 157.26)/20 = −0.21 (PIT 0.42). Row Brier 0.2836; log loss 0.761.
+**4. Error decomposition.** A 4-point centre miss, 0.2 SD. No pace or possession model; the centre is points for and against only.
+**5. Research audit.** As above.
+**6. What decided the game.** 68 first-half points and 85 second-half points; no pace data captured.
+**7. Knowable at the cutoff?** NOT_KNOWABLE.
+**8. Process audit.** p = 0.532 carries no direction (intake flag NO_DIRECTION); ranked second by the registered ranker. The margin and the total come from one score process; they were priced separately as marginals (disclosed joint 0.313).
+**9. Verdict.** **VARIANCE**; the number had no direction and should not have been a ranked pick.
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE (no NCAAB pace row).
+**11. Failure class and recurrence.** `WEAK_SLATE_FORCED_RANK`, alias `NO_DIRECTION_RANKED`.
+**12. Correction.** NO_CHANGE under FREEZE-v1: unranking no-direction rows is what SELECT-SHADOW-v2 tests before any adoption.
+**13. Matched wins.** None.
+**14. Honesty checklist.** PASS.
+
+**Joint section (P-704).** Both top-two rows lost on one game decided by 7 points with 153 scored. The side lost by 0.5 and the total by 2.5. Neither loss shows a modelling defect beyond the disclosed small sample; the second row should not have been ranked at 0.53.
+
+<!-- END SETTLEMENT P-704 LOCAL-MINI202611257E4F4FBD-G0002 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-704 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-705 -->
+## P-705 — Cricket/WBBL|12 Match 33 (CA:40653) — Brisbane Heat(W) @ Melbourne Renegades(W) · 2026-11-25 AEDT (scheduled 2026-11-25T08:10:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-25T08:10:00Z` (card header `2026-11-25T19:10:00+11:00`). Original `MINI202611257E4F4FBD-G0003` (7664 B, SHA-256 `d086f329c2d55385ef1566052066a6f803713cc720f307dfad5f591cc6b8ec61`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0003.md`, seal `SEALED` at `2026-11-25T08:08:16Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0003 — Melbourne Renegades(W) vs Brisbane Heat(W)
+Analyst primary, uncalibrated. Forecast conditional on Brisbane batting first in an uninterrupted scheduled 20-over innings; toss and both XIs unverified. No strong pick. Request drop 1323e55a971098fb991edd019be276bf2dcfe9d1, registration workflow 45573026770 completed success at 19:04:47 AEDT. Research began after success at the clock check 19:04:51; official series explicitly listed Match 33 as Upcoming, observed at the clock check 19:05:45. Source observations use post-retrieval clock check rather than per-page time. No live/final result of this fixture observed. Initial fixture discovery before registration incidentally showed historical news snippets; game-specific evidence reopened after successful registration. Cricket Australia robots.txt allowed all paths. Source independence unknown. No market data used.
+Evidence: Brisbane first innings 154 vs Sixers Oct 30 https://www.cricket.com.au/news/4601414 ; 178 vs Thunder Nov 1 https://www.cricket.com.au/news/4602353/wbbl12-match-report-sydney-thunder-brisbane-heat-heather-knight-grace-harris-laura-harris-phoebe-litchfield-georgia-redmayne-orla-prendergast ; 184 vs Adelaide Nov 5 https://www.cricket.com.au/news/4604748/match-report-adelaide-strikers-brisbane-heat-charli-knott-century-laura-wolvaardt-tahlia-mcgrath-grace-harris-yastika-bhatia ; 225 vs Thunder Nov 19 https://www.cricket.com.au/news/4611299 . Mean of verified four 185.25, not complete L5. Nov 22 chase 142 and six-over 46/1, excluded from first-innings mean: https://www.cricket.com.au/news/4612607/adelaide-strikers-brisbane-heat-wbbl12-womens-big-bash-league-highlights-report-scores-mcgrath-wolvaardt-mushangwe?tags=9037 . Nov 12 chased 166 at Junction Oval with seven balls left https://www.cricket.com.au/news/4608112/wbbl12-melbourne-stars-brisbane-heat-amy-jones-meg-lanning-t20-cricket . Renegades conceded 159 to Stars at Junction Oval Nov 22, match abandoned in chase https://www.cricket.com.au/news/4612671/melbourne-stars-renegades-derby-wbbl12-womens-big-bash-league-highlights-report-scores-jones-lanning-matthews-flintoff . Both chasing finals, Brisbane 4-4 NRR +0.595, Melbourne 3-4-1 NRR -0.38 https://www.cricket.com.au/news/4608476 . Jess Jonassen out for season, Harris/Knott strong opener pairing https://www.cricket.com.au/news/4609709 . No measured availability effect; no specific pitch/rain adjustment; no verified exact venue average or complete history/lineup. Weather search returned conflicting timing, no verified match-window rain probability.
+Kit row Cricket T20/WBBL (353 historical games, first innings mean 153.49 SD 27.96, six-over mean 38.86 SD 10.07; sensitivity-only unvalidated). Explicit custom implementation of the published T20_WOMEN first-innings phase table and cricket_innings algorithm, not original kit file executed. N=200000 seed=20261125, run_scale=2.7 (analyst proposal), wicket_scale=1, lognormal innings shock SD 0.25. Raw simulated full innings mean 161.02737 SD 18.36211, six-over mean 47.265875 SD 9.571435. Raw margins too narrow and checkpoint mean too high relative to competition row; affine joint scenario transformation (not the original kit), round and clamp 0<=checkpoint<=total. Target total mean=(8*153.49+154+178+184+225)/12=164.0766667, checkpoint target=38.86*target total/153.49. Target widths 32 and 12 above historical SDs. Final mean total 164.07722, checkpoint 41.489865; correlation 0.6603828; 80% intervals 124–206 and 26–58. P(over 156.5)=0.596165; P(under 44.5)=0.601775; joint=0.25363. Sensitivity league-only over total .467325 under checkpoint .67697; exclude 225 over total .532205 under checkpoint .64033; higher weight over total .65906 under checkpoint .561425. No frozen league comparator in registered request. No market probabilities. Reproduction script hashes: G0003_sim.py a1cf508a5963b6ebc89a4eea70e423673ac0c199e9e857c5cdcfddd9e96e0f37; G0003_model.py 7321a0636b985caa99f6c024a1df52822cc708911f4166d57c5e447900781db7; G0003_model_receipt.jsonl a0992163460160c317b95e65862f334c20b803a1832680e57d0598d056ab95d6. No outcome/settlement performed.
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0003 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0003
+sport: Cricket
+competition: T20 BBL women
+home: Melbourne Renegades(W)
+away: Brisbane Heat(W)
+scheduled_start: 2026-11-25T19:10:00+11:00
+request_at: 2026-11-25T19:03:00+11:00
+research_start_at: 2026-11-25T19:04:51+11:00
+research_end_at: 2026-11-25T19:05:54+11:00
+not_started_source: https://www.cricket.com.au/matches/series/CA:4687
+not_started_observed_at: 2026-11-25T19:05:45+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,TEAM_TOTAL,OVER,156.5,0.596165,,164.07722,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40653/melbourne-renegades-women-brisbane-heat-women-match-33
+L1,TEAM_TOTAL,UNDER,156.5,0.403835,,164.07722,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40653/melbourne-renegades-women-brisbane-heat-women-match-33
+L2,PERIOD,OVER,44.5,0.398225,,41.489865,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40653/melbourne-renegades-women-brisbane-heat-women-match-33
+L2,PERIOD,UNDER,44.5,0.601775,,41.489865,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40653/melbourne-renegades-women-brisbane-heat-women-match-33
+
+FACTS
+side,field,value,source,observed_at
+HOME,venue_first_innings_avg,MISSING,exact venue aggregate unavailable,
+HOME,last5_first_innings_avg,MISSING,complete five first innings not verified,
+HOME,last5_powerplay_avg,MISSING,complete five powerplays not verified,
+HOME,key_absences,MISSING,no verified match-specific absence report,
+HOME,lineup_confirmed,MISSING,playing XI not displayed in retrieved match centre,
+HOME,batting_first,MISSING,toss not verified,
+HOME,rain_probability_pct,MISSING,match window probability not verified,
+HOME,venue,Junction Oval,https://www.cricket.com.au/matches/series/CA:4687,2026-11-25T19:05:45+11:00
+HOME,travel_km,MISSING,actual itinerary unknown,
+HOME,opponent_strength,MISSING,no measured strength rating,
+HOME,opponent_strength_method,MISSING,no verified adjustment measure,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,analyst assumptions in narrative not observed facts,
+HOME,last10_first_innings_avg,MISSING,complete ten first innings not verified,
+HOME,last20_first_innings_avg,MISSING,complete twenty first innings not verified,
+AWAY,venue_first_innings_avg,MISSING,exact venue aggregate unavailable,
+AWAY,last5_first_innings_avg,MISSING,complete five first innings not verified,
+AWAY,last5_powerplay_avg,MISSING,complete five powerplays not verified,
+AWAY,key_absences,Jess Jonassen out of tournament,https://www.cricket.com.au/news/4609709,2026-11-25T19:05:45+11:00
+AWAY,lineup_confirmed,MISSING,playing XI not displayed in retrieved match centre,
+AWAY,batting_first,MISSING,toss not verified,
+AWAY,rain_probability_pct,MISSING,match window probability not verified,
+AWAY,venue,Junction Oval,https://www.cricket.com.au/matches/series/CA:4687,2026-11-25T19:05:45+11:00
+AWAY,travel_km,MISSING,actual itinerary unknown,
+AWAY,opponent_strength,MISSING,no measured strength rating,
+AWAY,opponent_strength_method,MISSING,no verified adjustment measure,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,analyst assumptions in narrative not observed facts,
+AWAY,last10_first_innings_avg,MISSING,complete ten first innings not verified,
+AWAY,last20_first_innings_avg,MISSING,complete twenty first innings not verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0003 -->
+<!-- END CANONICAL RESEARCH P-705 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-705 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-705. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-705); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-705 LOCAL-MINI202611257E4F4FBD-G0003 revision-1 -->
+### P-705 · Cricket/WBBL|12 Match 33 (CA:40653) — Brisbane Heat(W) @ Melbourne Renegades(W) · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** PARTIALLY_SETTLED (1 label UNRESOLVED).
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0003` · `CA:40653`.
+- **Custody & timing:** `SEALED` (seal workflow run 45573569447 reported SEALED at `2026-11-25T08:08:16Z`; official scheduled start `2026-11-25T08:10:00Z`, so sealed 1m44s before it). Card research 2026-11-25T19:04:51+11:00 to 2026-11-25T19:05:54+11:00; not-started page observed 2026-11-25T19:05:45+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A (L1) / UNRESOLVED (L2)):** Heat 137/8 (20.0 ov, batting first after winning the toss); Renegades 138/7 (20.0 ov). Heat FOW 1-7 (1.2), 2-21 (3.6), 3-52 (7.4), 4-59 (8.5), 5-90 (12.3), 6-93 (12.5), 7-131 (18.3), 8-132 (18.5); score at 6.0 overs lies between 21 and 52 and was not found. Decision: Renegades won by 3 wickets (last ball).
+- **Sources & captures:** Cricket Australia scorecard data `G0003_7E4F_ca_api_scorecard.json.txt` (SHA-256 `404d9286441dc1f3…`); sportsguff scorecard summary `G0003_7E4F_sg.html` (SHA-256 `22a1b5f498edaac3…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 TEAM_TOTAL FIRST_INNINGS_HEAT_W / SCHEDULED_20_OVERS_OR_ALL_OUT; L2 PERIOD FIRST_INNINGS_HEAT_W_OVER_6 / END_OF_COMPLETED_OVER_6. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.3554 / -0.1054.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R2 | First-innings 20-over total Over 156.5 | 0.596165 | UNAVAILABLE | **LOSS** | yes (rank 2) | 137 < 156.5 |
+| NOT_RANKED | First-innings 20-over total Under 156.5 | 0.403835 | UNAVAILABLE | **WIN** | no | 137 < 156.5 |
+| NOT_RANKED | First-innings 6-over score Over 44.5 | 0.398225 | UNAVAILABLE | **UNRESOLVED** | no | score after 6 overs between 21 and 52; line 44.5 inside the bound |
+| R1 | First-innings 6-over score Under 44.5 | 0.601775 | UNAVAILABLE | **UNRESOLVED** | pending (rank 1) | score after 6 overs between 21 and 52; line 44.5 inside the bound |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** The card was conditional on the Heat batting first in a full 20-over innings; that happened (the Heat won the toss and batted). It centred the 20-over total at 164.1: eight parts league prior (153.5) to four verified recent first innings (154, 178, 184 and 225), then scaled a raw phase simulation to that target. Sophie Molineux took 4-20, including Grace Harris for a golden duck in the first over, and the Heat made 8-137. That is 27 runs under the card's centre and 16.5 under the league prior. The 6-over row (rank 1) cannot be graded: no permitted capture gives the Heat score after six overs. The scorecard shows 2-21 at 3.6 overs and 3-52 at 7.4, which straddles 44.5.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side none · top total Heat 20-over Over 156.5 (0.596, LOSS) = rank 2 · rank 1 Heat 6-over Under 44.5 UNRESOLVED (reviewed when resolved) → one review now.
+
+#### Deep loss review · P-705 · TOP_TOTAL · Heat 20-over total Over 156.5 (`DLR-2026-11-29-003`)
+
+**1. Exact frozen claim.** L1 TEAM_TOTAL OVER 156.5, Heat first innings (20 overs or all out), p = 0.596165; final mean 164.08, target width 32, correlated with the 6-over row (0.66). Sealed 1m44s before the scheduled start.
+**2. Verified outcome.** Heat 137/8 in 20.0 overs (Cricket Australia scorecard; sportsguff agrees). Under by 19.5.
+**3. Distribution check.** z = (137 − 164.08)/32 = −0.85 (PIT about 0.20). Row Brier 0.3554 against 0.25; log loss 0.906 against 0.693.
+**4. Error decomposition.** The centre was set 10.6 runs above the WBBL row (153.5) by four recent innings, one of them 225, the highest of the four by 41 runs. The raw kit-style simulation gave 161.0 at run_scale 2.7, itself an analyst proposal, and was then shifted to the target by an affine transform that is not part of the kit. Without the 225, the centre is about 158 and P(Over 156.5) about 0.53 (the card's own sensitivity: 0.532).
+**5. Research audit, fact by fact.** The four Heat first innings and the 22 November chase: as cited. Jonassen out for the season: TRUE as reported. Toss and XIs: marked MISSING; the toss went the way the card conditioned on. Rain: no adjustment; the innings was not interrupted. No market or exposure breach.
+**6. What decided the game.** Molineux's spell: Harris bowled for a golden duck in her first over and a second wicket in her second (the scorecard has 1-7 at 1.2 and 2-21 at 3.6), then two wickets in three balls in the 13th (5-90 and 6-93 at 12.3 and 12.5). The Heat's top score was Prendergast's 23 off 15.
+**7. Knowable at the cutoff?** The 225 outlier's weight: KNOWABLE. The Renegades' attack with Molineux: KNOWABLE in general, no measured effect. The spell itself: NOT_KNOWABLE.
+**8. Process audit.** Four innings were given the weight of four league games each against an eight-game prior, and the sample included a 225. The transform to a target mean replaced the simulation's own centre; the card disclosed that it is not the kit. The two rows were coherent in one joint model (correlation 0.66), which is better than earlier cricket cards.
+**9. Verdict.** **MIXED**: an UNFITTED_ANALYST_ADJUSTMENT part (the 225-weighted centre), and a VARIANCE part (a four-wicket spell). The direction did not survive the card's own sensitivity (league only 0.467; without the 225 0.532), so it was not a robust pick.
+**10. Cutoff-only counterfactual.** The card's own league-only scenario: P(Over 156.5) = 0.467. The lean flips.
+**11. Failure class and recurrence.** `UNFITTED_ANALYST_ADJUSTMENT`, alias `OUTLIER_WEIGHTED_CENTRE`.
+**12. Correction.** v29.5 SENS-FLIP (report-only): a row whose lean flips under the card's own declared sensitivity is reported as `SENSITIVITY_FLIPS`. No change to the registered ranker.
+**13. Matched wins.** None graded on this card.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-705 LOCAL-MINI202611257E4F4FBD-G0003 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-705 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-706 -->
+## P-706 — Ice Hockey/NHL (2026020388) — CAR Hurricanes @ TB Lightning · 2026-11-26 AEDT (scheduled 2026-11-26T00:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T00:00:00Z` (card header `2026-11-26T11:00:00+11:00`). Original `MINI202611257E4F4FBD-G0004` (9116 B, SHA-256 `4347b601c10a223c1316aea6e1fc4b7f5155594b02030386146a0b85fed4db66`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/drops/check/MINI202611257E4F4FBD-G0004.md`, seal `CHECK_PASSED_NOT_SEALED`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0004 — Carolina Hurricanes at Tampa Bay Lightning
+ANALYST_PRIMARY_V1 / UNCALIBRATED_ANALYST_PRIMARY. No strong selection. Official NHL game ID 2026020388 found after request; preserve registered derived event identity. User estimate 11:07 AEDT; official scheduled start 11:00 AEDT / 19:00 EST. Both supplied -0.5 directions treated as one full-game winner contract including OT/SO. Registration drop b09dda9844936951f9bd51e05df5e80e4eb0f2f9; workflow 45725324735 completed success at 10:59:17 AEDT. Fixture discovery before registration returned incidental historical statistics and projected lineups; numeric research reopened after registration. This is a custody limitation for strict prospective admission; do not infer a clean preregistration information boundary. Initial research clock 10:59:20; end clock 11:00:05. NHL robots.txt permitted relevant paths; NHL gamecenter English and Finnish returned navigation without live score state. Official Lightning homepage listed this fixture under Upcoming Games at 10:59:43 AEDT before the official scheduled start; page is a static schedule, not direct first-play proof. Actual start remains unverified. No live or final score observed. Searches surfaced third-party prediction/market snippets; not used in calculations or stored as inputs. Source access for StatMuse, plainhockey, falsefinishhq, canespr and NHL web API robots could not be verified; no direct retrieval beyond rules files. No original-source current goalie save percentages, full L10/L20 histories, measured opponent-strength, xG, actual itinerary or availability effects verified.
+NHL team stats search result returned 2026-27 regular-season matching rows (CAR 24 GP 100 GF 54 GA; TBL 23 GP 84 GF 67 GA) although query parameters were inconsistent and opened page lacked rows; counts corroborated by team records, CAR 100 goals and current team preview; exact retrieval limitation retained. https://www.nhl.com/stats/team?aggregate=1&endDate=2016-05-31&filter=gamesPlayed%2Cgte%2C1&gameType=3&opponentId=5&report=teamsummary&reportType=game&sort=points%2Cwins&startDate=2016-04-01&teamId=15
+CAR 18-3-3, 4.17 GF/G 2.25 GA/G; TBL 15-6-2, 3.65 GF/G 2.91 GA/G; Tampa home 2.25 GA/G; both last played Nov 22 (three calendar days; no back-to-back). CAR past seven 6-0-1, recent win 5-2 NYR; TBL lost 2-6 BUF. https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay
+Latest projected NHL lineups: CAR Brandon Bussi (earlier preview suggested Pyotr Kochetkov; latest team lineup Bussi, unconfirmed), Ehlers out, K'Andre Miller illness; TBL projected Andrei Vasilevskiy, Conor Geekie out, Brandon Hagel expected back. https://www.nhl.com/news/carolina-hurricanes-tampa-bay-lightning-game-preview-november-25-2026 https://www.nhl.com/hurricanes/news/projected-lineup-november-25-at-tampa-bay
+Model: independent regulation Poisson, 200000 paths seed 20261126; home and away GF/GA season rates each shrunk with k=2 to historical league 3.115 per team; equal offensive and opposing defensive weights, Tampa defensive rate blended 30% with its home GA/G 2.25; historical home edge 0.21 split +/-0.105. NHL kit row Ice Hockey/NHL, 5248 development games, mean total 6.23, OT decided share .7159; custom implementation of kit's tie handling, original kit not executed. Regulation lambda TBL 3.067869230769231, CAR 3.3006046153846156. Regulation ties get one official final-score goal for winner (OT winner share proportional to scoring rates; SO 50/50). No measured injuries or goalie effects applied. Final means TBL 3.140225 CAR 3.389275 total 6.5295; total SD 2.519666595; 80% interval 3–10; P(OT) .160945. P(CAR win) .5397, TBL .4603; P(over 6.5) .502655, under .497345. Exact crosscheck CAR .53810745, under .49787993. 0% venue blend CAR .555205 over .517735; 60% venue blend CAR .5222 over .485495. Monte Carlo sampling error around .0011 absolute; not calibration. No frozen baseline; all ranked probabilities below .65. Market-blind calculation; no prices used. G0004_model.py SHA256 2614ad6439db5a13f1d2fcfba7d54c0d0c895a5fee6b308e7837a68311c0d8e3; G0004_model_receipt.json SHA256 22724341107b09b92fa18c6f70c379bc6bb5c531a34dea50c76351c2506f0e10. No settlement performed.
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0004 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0004
+sport: Ice Hockey
+competition: NHL Regular Season
+home: TB Lightning
+away: CAR Hurricanes
+scheduled_start: 2026-11-26T11:00:00+11:00
+request_at: 2026-11-26T10:58:00+11:00
+research_start_at: 2026-11-26T10:59:20+11:00
+research_end_at: 2026-11-26T11:00:05+11:00
+not_started_source: https://www.nhl.com/lightning/
+not_started_observed_at: 2026-11-26T10:59:43+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,WINNER,AWAY,,0.5397,,,UNMEASURED,https://www.nhl.com/gamecenter/car-vs-tbl/2026/11/25/2026020388
+L1,WINNER,HOME,,0.4603,,,UNMEASURED,https://www.nhl.com/gamecenter/car-vs-tbl/2026/11/25/2026020388
+L2,TOTAL,OVER,6.5,0.502655,,6.5295,UNMEASURED,https://www.nhl.com/gamecenter/car-vs-tbl/2026/11/25/2026020388
+L2,TOTAL,UNDER,6.5,0.497345,,6.5295,UNMEASURED,https://www.nhl.com/gamecenter/car-vs-tbl/2026/11/25/2026020388
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,23,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+HOME,season_score_for_pg,3.65,"https://www.nhl.com/stats/team?aggregate=1&endDate=2016-05-31&filter=gamesPlayed%2Cgte%2C1&gameType=3&opponentId=5&report=teamsummary&reportType=game&sort=points%2Cwins&startDate=2016-04-01&teamId=15",2026-11-26T10:59:43+11:00
+HOME,season_score_against_pg,2.91,"https://www.nhl.com/stats/team?aggregate=1&endDate=2016-05-31&filter=gamesPlayed%2Cgte%2C1&gameType=3&opponentId=5&report=teamsummary&reportType=game&sort=points%2Cwins&startDate=2016-04-01&teamId=15",2026-11-26T10:59:43+11:00
+HOME,last10_score_for_pg,MISSING,complete dated last ten not verified,
+HOME,last10_score_against_pg,MISSING,complete dated last ten not verified,
+HOME,rest_days,3,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+HOME,back_to_back,NO,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+HOME,starting_goalie_confirmed,MISSING,projected only,
+HOME,starting_goalie_save_pct,MISSING,current save percentage not verified,
+HOME,key_absences,Conor Geekie out,"https://www.nhl.com/news/carolina-hurricanes-tampa-bay-lightning-game-preview-november-25-2026",2026-11-26T10:59:43+11:00
+HOME,venue,Benchmark International Arena,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+HOME,travel_km,MISSING,actual itinerary unknown,
+HOME,opponent_strength,MISSING,measured opponent rating not verified,
+HOME,opponent_strength_method,MISSING,not sourced,
+HOME,availability_effect,MISSING,no measured player impact,
+HOME,adjustment_basis,MISSING,analyst scenario assumptions described above,
+HOME,last20_score_for_pg,MISSING,complete dated last twenty not verified,
+HOME,last20_score_against_pg,MISSING,complete dated last twenty not verified,
+AWAY,season_games,24,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+AWAY,season_score_for_pg,4.17,"https://www.nhl.com/stats/team?aggregate=1&endDate=2016-05-31&filter=gamesPlayed%2Cgte%2C1&gameType=3&opponentId=5&report=teamsummary&reportType=game&sort=points%2Cwins&startDate=2016-04-01&teamId=15",2026-11-26T10:59:43+11:00
+AWAY,season_score_against_pg,2.25,"https://www.nhl.com/stats/team?aggregate=1&endDate=2016-05-31&filter=gamesPlayed%2Cgte%2C1&gameType=3&opponentId=5&report=teamsummary&reportType=game&sort=points%2Cwins&startDate=2016-04-01&teamId=15",2026-11-26T10:59:43+11:00
+AWAY,last10_score_for_pg,MISSING,complete dated last ten not verified,
+AWAY,last10_score_against_pg,MISSING,complete dated last ten not verified,
+AWAY,rest_days,3,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+AWAY,back_to_back,NO,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+AWAY,starting_goalie_confirmed,MISSING,projected only,
+AWAY,starting_goalie_save_pct,MISSING,current save percentage not verified,
+AWAY,key_absences,Nikolaj Ehlers out,"https://www.nhl.com/news/carolina-hurricanes-tampa-bay-lightning-game-preview-november-25-2026",2026-11-26T10:59:43+11:00
+AWAY,venue,Benchmark International Arena,"https://www.nhl.com/hurricanes/news/preview-november-25-at-tampa-bay",2026-11-26T10:59:43+11:00
+AWAY,travel_km,MISSING,actual itinerary unknown,
+AWAY,opponent_strength,MISSING,measured opponent rating not verified,
+AWAY,opponent_strength_method,MISSING,not sourced,
+AWAY,availability_effect,MISSING,no measured player impact,
+AWAY,adjustment_basis,MISSING,analyst scenario assumptions described above,
+AWAY,last20_score_for_pg,MISSING,complete dated last twenty not verified,
+AWAY,last20_score_against_pg,MISSING,complete dated last twenty not verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0004 -->
+<!-- END CANONICAL RESEARCH P-706 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-706 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-706. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-706); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-706 LOCAL-MINI202611257E4F4FBD-G0004 revision-1 -->
+### P-706 · Ice Hockey/NHL (2026020388) — CAR Hurricanes @ TB Lightning · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0004` · `REQ:ice-hockey:nhl-regular-season:tb-lightning:car-hurricanes:2026-11-26T0000Z`.
+- **Custody & timing:** `CHECK_PASSED_NOT_SEALED`: the card went to `drops/check/` (preflight workflow 45725591533, CHECK_PASSED at 11:01:27 AEDT, before the 11:00 AEDT scheduled start + estimate 11:07) but no final drop was made. Research only.
+- **Verified final (A):** CAR 0-0-3=3; TB 0-1-0=1 (period sum). Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0004_7E4F_statmuse.html` (SHA-256 `1f4c5fa18177c3dc…`); Fox Sports box score `G0004_7E4F_fox.html` (SHA-256 `74c3fd42bfbd6a11…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 WINNER FULL_GAME / FULL_GAME_INCL_OT_SO; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT_SO. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2323 / +0.0177.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R1 | CAR Hurricanes to win (incl. OT/SO) | 0.5397 | UNAVAILABLE | **WIN** | yes (rank 1) | home margin -2; away +0 -> +2 |
+| NOT_RANKED | TB Lightning to win (incl. OT/SO) | 0.4603 | UNAVAILABLE | **LOSS** | no | home margin -2; home +0 -> -2 |
+| R2 | Total Over 6.5 | 0.502655 | UNAVAILABLE | **LOSS** | yes (rank 2) | 4 < 6.5 |
+| NOT_RANKED | Total Under 6.5 | 0.497345 | UNAVAILABLE | **WIN** | no | 4 < 6.5 |
+
+Ranks are the registered rule computed on the card, not registered ranks.
+
+**R1–R12 retrospective:** A check-only card (CHECK_PASSED, never sealed). A shrunk-rate Poisson with a 30% home-defence blend made Carolina a 54-46 winner and the total a coin flip at 6.53. Carolina won 3-1: no goals in the first period, Tampa Bay's Cirelli scored on the power play in the second, and Carolina scored three in the third, the last into an empty net. The winner row won; the Over 6.5 row, ranked second at 0.503, lost with 4 goals.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Carolina win (0.540, WIN) = rank 1 · top total Over 6.5 (0.503, LOSS) = rank 2 → one review.
+
+#### Deep loss review · P-706 · TOP_TOTAL · Over 6.5 goals (`DLR-2026-11-29-004`)
+
+**1. Exact frozen claim.** L2 TOTAL OVER 6.5 including OT/SO, p = 0.502655; final mean 6.53, SD 2.52. Never sealed (check drop only).
+**2. Verified outcome.** Carolina 3-1 (periods 0-0, 0-1, 3-0; StatMuse and Fox agree). 4 goals.
+**3. Distribution check.** A Poisson total of mean 6.53 puts P(total ≤ 4) at about 0.22. Row Brier 0.2527; log loss 0.698.
+**4. Error decomposition.** The centre (6.53) sat above both teams' season goals-per-game sums once Tampa's home defence was blended in only at 30%. The width is Poisson; no width error.
+**5. Research audit.** Season GF/GA: corroborated by team records, retrieval limits disclosed. Goalies: projected Bussi and Vasilevskiy, not confirmed. No breach.
+**6. What decided the game.** Two goals in the first 40 minutes; one of Carolina's three in the third was an empty-net goal.
+**7. Knowable at the cutoff?** NOT_KNOWABLE.
+**8. Process audit.** A 0.503 number is no forecast; the card said no row reached 0.65. The registered ranker ranked it second.
+**9. Verdict.** **VARIANCE** on a no-direction number; the pick should not have been ranked.
+**10. Cutoff-only counterfactual.** The card's 60% venue blend gives Over 0.485: the lean flips with a declared parameter.
+**11. Failure class and recurrence.** `WEAK_SLATE_FORCED_RANK`, alias `NO_DIRECTION_RANKED`.
+**12. Correction.** NO_CHANGE under FREEZE-v1: unranking no-direction rows is what SELECT-SHADOW-v2 tests before any adoption.
+**13. Matched wins.** Carolina (rank 1, 0.540) won: a near-coin-flip win; it is not evidence for the model.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-706 LOCAL-MINI202611257E4F4FBD-G0004 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-706 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-707 -->
+## P-707 — Ice Hockey/NHL (2026020397) — MTL Canadiens @ COL Avalanche · 2026-11-26 AEDT (scheduled 2026-11-26T01:30:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T01:30:00Z` (card header `2026-11-26T12:30:00+11:00`). Original `MINI202611257E4F4FBD-G0005` (8591 B, SHA-256 `2032ca5782c4c3f9de3d1a74832e1a935ffa4a7eb4e91a906ae0f57f74babddc`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0005.md`, seal `SEALED` at `2026-11-26T01:36:03Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0005 — Montréal Canadiens at Colorado Avalanche
+ANALYST_PRIMARY_V1 / UNCALIBRATED_ANALYST_PRIMARY. No strong selection. Registered NHL:2026020397; official start 12:30 AEDT / 19:30 MST on Nov 25. Owner's original 12:37 AM estimate preserved verbatim; interpreted as 12:37 PM from official fixture. Full game including OT/SO, paired winner contract. Registration drop ac5d0059c7d0ec038d9e93828c59f0ea9ee34271; workflow 45736509255 completed successfully at 12:33:54 AEDT. Research began after successful registration; start second estimated from workflow timestamp, not a separate clock reading. End clock 12:34:51. CBS tracker displayed a preview and empty period-score fields at retrieval, with 2:30 AM UTC schedule; observed-at is post-retrieval clock check. NHL gamecentre returned navigation only; NHL scores page lacked game state. CBS pregame display is not independent proof of actual first play and may be stale. No current event live/final score observed. Actual start remains unverified. Incidental market/third-party prediction fields surfaced during searches and CBS retrieval; excluded entirely from model. Initial fixture search returned incidental historical statistics prior to registration; material facts reopened afterward. No claim of complete market-blind exposure isolation. Access rules for habshockey.ca and nhlschedule.org could not be retrieved, so no direct page opens. 
+Sources: https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl (season scoring rates COL 3.89 GF/G and 2.89 GA/G, MTL 3.00 and 2.88, records COL 13-7-3 and MTL 14-7-4; Colorado 4-1-1 last six, last played Nov 19, Montreal last played Nov 23 and won eight of nine road games; 9-2-1 road). NHL indexed team stat result showed slightly higher goal averages (COL 3.91/2.91, MTL 3.04/2.92), but query metadata inconsistent; CBS values used without asserting reason for discrepancy. https://www.nhl.com/avalanche/news/game-preview-11-25-26 corroborates records and prior result dates, venue, prior head-to-head COL 4-1 MTL Nov 14, Colorado PK 87.5% in November. https://www.nhl.com/news/montreal-canadiens-colorado-avalanche-game-preview-november-25-2026 projected starting goalies Mackenzie Blackwood and Jacob Fowler (CBS team news reports expected starts); no official starting confirmation or goalie current save pct verified. Makar returning confirmed by NHL; MacKinnon, Manson, Brindley, L'Heureux out; Montreal Kreider, Anderson, Demidov, Matheson out. Dylan Larkin recently joined Montreal. No measured availability effects, xG, opponent strength, L10/L20 complete logs or travel km. No manual injury adjustment in primary.
+Model: custom implementation of NHL kit's independent regulation Poisson and one-goal OT/SO resolution; original kit file not executed. NHL row 5248 development games, mean total 6.23, k=2, home edge .21, OT fraction of tied games .7159. Inputs CBS scoring and concession rates and season games; each shrunk toward 3.115 with k=2; equal offense/opponent defense weights; home edge split +/- .105. Regulation lambdas COL 3.467703703703704 and MTL 2.8532592592592594. 200000 simulations seed 20261126. Final means COL 3.54703 MTL 2.929265 total 6.476295; 80% total interval 3–10; overtime .158935. COL win .59899 MTL .40101; over .492255 under .507745. Exact crosscheck COL .600194908 and over .493490397. Sensitivity if Colorado input GF/G reduced by .4: COL .570535, under .536425; increased .2: COL .61174, under .49194; these are hypothetical scenarios not measured injury effects. No frozen sporting comparator. Monte Carlo standard error approximately .0011, not model calibration. Code SHA256 5b9ca03acc3f466679c0b6e124abe273f07dcaecb454f2a8addefbb676d9b2ce; receipt SHA256 d2b14c7d24a4c7978238f68852f4377233375a9c6249a61bc8c529f81f30b90f. Direct seal drop selected because scheduled time passed and estimated puck drop imminent; no separate preflight. Prospective qualification not asserted; first play and timing must be reviewed. No settlement performed.
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0005 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0005
+sport: Ice Hockey
+competition: NHL Regular Season
+home: COL Avalanche
+away: MTL Canadiens
+scheduled_start: 2026-11-26T12:30:00+11:00
+request_at: 2026-11-26T12:32:00+11:00
+research_start_at: 2026-11-26T12:33:55+11:00
+research_end_at: 2026-11-26T12:34:51+11:00
+not_started_source: https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl
+not_started_observed_at: 2026-11-26T12:34:38+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,WINNER,AWAY,,0.40101,,,UNMEASURED,https://www.nhl.com/gamecenter/mtl-vs-col/2026/11/25/2026020397
+L1,WINNER,HOME,,0.59899,,,UNMEASURED,https://www.nhl.com/gamecenter/mtl-vs-col/2026/11/25/2026020397
+L2,TOTAL,OVER,6.5,0.492255,,6.476295,UNMEASURED,https://www.nhl.com/gamecenter/mtl-vs-col/2026/11/25/2026020397
+L2,TOTAL,UNDER,6.5,0.507745,,6.476295,UNMEASURED,https://www.nhl.com/gamecenter/mtl-vs-col/2026/11/25/2026020397
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,23,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+HOME,season_score_for_pg,3.89,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+HOME,season_score_against_pg,2.89,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+HOME,last10_score_for_pg,MISSING,complete dated last ten not verified,
+HOME,last10_score_against_pg,MISSING,complete dated last ten not verified,
+HOME,rest_days,6,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+HOME,back_to_back,NO,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+HOME,starting_goalie_confirmed,MISSING,reported starter not official game confirmation,
+HOME,starting_goalie_save_pct,MISSING,current save percentage not verified,
+HOME,key_absences,MacKinnon; Manson; Brindley; L'Heureux,"https://www.nhl.com/news/montreal-canadiens-colorado-avalanche-game-preview-november-25-2026",2026-11-26T12:34:38+11:00
+HOME,venue,Ball Arena,"https://www.nhl.com/avalanche/news/game-preview-11-25-26",2026-11-26T12:34:38+11:00
+HOME,travel_km,MISSING,actual itinerary unknown,
+HOME,opponent_strength,MISSING,measured opponent rating not verified,
+HOME,opponent_strength_method,MISSING,not sourced,
+HOME,availability_effect,MISSING,no measured player impact,
+HOME,adjustment_basis,MISSING,analyst assumptions described above,
+HOME,last20_score_for_pg,MISSING,complete dated last twenty not verified,
+HOME,last20_score_against_pg,MISSING,complete dated last twenty not verified,
+AWAY,season_games,25,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+AWAY,season_score_for_pg,3,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+AWAY,season_score_against_pg,2.88,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+AWAY,last10_score_for_pg,MISSING,complete dated last ten not verified,
+AWAY,last10_score_against_pg,MISSING,complete dated last ten not verified,
+AWAY,rest_days,2,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+AWAY,back_to_back,NO,"https://www.cbssports.com/nhl/gametracker/live/NHL_20261125_MON@COL/?league=nhl",2026-11-26T12:34:38+11:00
+AWAY,starting_goalie_confirmed,MISSING,reported starter not official game confirmation,
+AWAY,starting_goalie_save_pct,MISSING,current save percentage not verified,
+AWAY,key_absences,Kreider; Anderson; Demidov; Matheson,"https://www.nhl.com/news/montreal-canadiens-colorado-avalanche-game-preview-november-25-2026",2026-11-26T12:34:38+11:00
+AWAY,venue,Ball Arena,"https://www.nhl.com/avalanche/news/game-preview-11-25-26",2026-11-26T12:34:38+11:00
+AWAY,travel_km,MISSING,actual itinerary unknown,
+AWAY,opponent_strength,MISSING,measured opponent rating not verified,
+AWAY,opponent_strength_method,MISSING,not sourced,
+AWAY,availability_effect,MISSING,no measured player impact,
+AWAY,adjustment_basis,MISSING,analyst assumptions described above,
+AWAY,last20_score_for_pg,MISSING,complete dated last twenty not verified,
+AWAY,last20_score_against_pg,MISSING,complete dated last twenty not verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0005 -->
+<!-- END CANONICAL RESEARCH P-707 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-707 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-707. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-707); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-707 LOCAL-MINI202611257E4F4FBD-G0005 revision-1 -->
+### P-707 · Ice Hockey/NHL (2026020397) — MTL Canadiens @ COL Avalanche · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0005` · `NHL:2026020397`.
+- **Custody & timing:** `SEALED` (seal workflow run 45736756687 reported SEALED at `2026-11-26T01:36:03Z`; official scheduled start `2026-11-26T01:30:00Z`, so sealed 6m03s after it). Card research 2026-11-26T12:33:55+11:00 to 2026-11-26T12:34:51+11:00; not-started page observed 2026-11-26T12:34:38+11:00. Assessment `SEALED_AFTER_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** MTL 0-0-0=0; COL 1-3-2=6 (period sum). Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0005_7E4F_statmuse.html` (SHA-256 `5e084c0be51410ba…`); Fox Sports box score `G0005_7E4F_fox.html` (SHA-256 `b56f499ef04f134e…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 WINNER FULL_GAME / FULL_GAME_INCL_OT_SO; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT_SO. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2016 / +0.0484.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | MTL Canadiens to win (incl. OT/SO) | 0.40101 | UNAVAILABLE | **LOSS** | no | home margin +6; away +0 -> -6 |
+| R1 | COL Avalanche to win (incl. OT/SO) | 0.59899 | UNAVAILABLE | **WIN** | yes (rank 1) | home margin +6; home +0 -> +6 |
+| NOT_RANKED | Total Over 6.5 | 0.492255 | UNAVAILABLE | **LOSS** | no | 6 < 6.5 |
+| R2 | Total Under 6.5 | 0.507745 | UNAVAILABLE | **WIN** | yes (rank 2) | 6 < 6.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** Colorado won 6-0 (periods 1-3-2; Blackwood made 28 saves; Toews scored twice). Both ranked rows won: Colorado to win (0.599) and Under 6.5 (0.508, no direction; the total landed on 6, half a goal under). The card was sealed 6m03s after the scheduled puck drop; it counts for Track P only with a permitted first-play capture later than the seal. No deep review is triggered. The Under win at 0.508 says nothing about the totals model.
+
+<!-- END SETTLEMENT P-707 LOCAL-MINI202611257E4F4FBD-G0005 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-707 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-708 -->
+## P-708 — Basketball/NBA (0022600063) — SA Spurs @ POR Trail Blazers · 2026-11-26 AEDT (scheduled 2026-11-26T03:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T03:00:00Z` (card header `2026-11-26T14:00:00+11:00`). Original `MINI202611257E4F4FBD-G0006` (7871 B, SHA-256 `05f8c382240435d22fd22a223127f43a031be7dc3162f230450d0468406dc84f`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0006.md`, seal `SEALED` at `2026-11-26T03:09:44Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0006 — San Antonio Spurs at Portland Trail Blazers
+ANALYST_PRIMARY_V1 / UNCALIBRATED_ANALYST_PRIMARY. Official NBA:0022600063; NBA Cup group play counts as regular season. Original estimated 14:10 AEDT; official 14:00 AEDT. Registration commit ef915b44e6a233d1315fa181f9ce42bb34a1c92e; workflow 45746815116 completed success 14:07:36 AEDT. First post-registration clock 14:07:41. Official NBA games page explicitly displayed Spurs-PREGAME Begins 10:00 pm ET Trail Blazers, while other games on same page displayed LIVE or FINAL. Observed at post-retrieval clock 2026-11-26T14:08:36+11:00; actual first play remains subject to settlement capture. NBA game centre itself lacked usable live state. CBS play-by-play page displayed conflicting FINAL template label with blank period scores and no plays; official NBA scoreboard pregame status preferred, no current-game outcome or live score observed. NBA UAT blueprint displayed 0-0 and projected starters but not production confirmation; availability uncertain. No claim of isolated market exposure: searches returned market fields and an external prediction snippet, none entered model calculation. Initial schedule discovery incidentally returned prior matchup information. No market prices or external prediction inputs used. Source path checks incomplete (NBA robots retrieved, CBS and UAT rules not independently verified this turn); source access limitation.
+Season rates CBS: SAS 18 games 117.6 PF 105.4 PA, POR 17 games 116.8 PF 110.4 PA. https://www.cbssports.com/nba/teams/sa/san-antonio-spurs/stats/ https://www.cbssports.com/nba/teams/POR/portland-trail-blazers/stats/. CBS preview: SAS 15-3 and 8-0 road, POR 11-6 and returning from 3-3 trip; both played Nov 23, SAS won 123-107 at Sacramento and POR won 128-111 at Philadelphia. SAS won earlier Nov 7 matchup 125-103. https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261125_SA@POR/. Wembanyama questionable in preview, projected starter on UAT; Fox and Harper listed OUT on blueprint, also Tobias Harris and Jayden Quaintance; POR Morant, Krejci, Sharpe and Youngblood listed OUT there. Projected only, not official confirmed starting five. https://cdn-uat.nba.com/inside-the-game/blueprint/0022600063/pregame. Complete L5/L10/L20, pace, opponent-adjusted efficiencies, travel itinerary and measured availability effect not verified. No quantitative injury adjustment; scenario sensitivity only.
+Model: custom NumPy implementation of TB-2-MD centre and NBA reference widths; original kit file not executed. NBA row 4922 development games, mean total 229.15, k=2, home edge 1.71, SD margin 15.1, total 19.4, OT fraction 5/48. Shrink each rounded points-for/against rate towards 114.575 by two pseudo-games; add offense and opposing defense less league mean; home edge split +/-0.855 (preserves total). Regulation means POR 109.16328947 SAS 112.70697368. Gaussian joint score draws, rounded nonnegative; repeated five-minute overtime for tied paths. N=200000 seed=20261126. Final means POR 109.458725 SAS 113.021865 total 222.48059, SAS margin 3.56314, overtime .02598, total 80% interval 197–248. SAS cover .50913 POR cover .49087 over .436275 under .563725. SAS win .59493 auxiliary not registered. Sensitivity: SAS minus four points cover .403475 under .641595; SAS plus two cover .561895 under .52382; POR plus three cover .429435 under .50299. Hypothetical shifts, not measured injuries. No strong selection. Model code SHA256 dcd1e25aa3b95355bb805ebcf9be86cb3d547b9a11e6c40def2c670325160a35; receipt SHA256 2e69798ae4d1df40e24817de24ab7258aadd922d5db4c9b0922a5be6de004a4c. Direct card drop without separate preflight because estimated tip imminent; not asserting prospective eligibility. No settlement.
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0006 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0006
+sport: Basketball
+competition: NBA
+home: POR Trail Blazers
+away: SA Spurs
+scheduled_start: 2026-11-26T14:00:00+11:00
+request_at: 2026-11-26T14:06:00+11:00
+research_start_at: 2026-11-26T14:07:41+11:00
+research_end_at: 2026-11-26T14:08:36+11:00
+not_started_source: https://www.nba.com/games
+not_started_observed_at: 2026-11-26T14:08:36+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,AWAY,-3.5,0.50913,,3.56314,UNMEASURED,https://www.nba.com/game/0022600063
+L1,HANDICAP,HOME,3.5,0.49087,,-3.56314,UNMEASURED,https://www.nba.com/game/0022600063
+L2,TOTAL,OVER,225.5,0.436275,,222.48059,UNMEASURED,https://www.nba.com/game/0022600063
+L2,TOTAL,UNDER,225.5,0.563725,,222.48059,UNMEASURED,https://www.nba.com/game/0022600063
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,17,https://www.cbssports.com/nba/teams/POR/portland-trail-blazers/stats/,2026-11-26T14:08:36+11:00
+HOME,season_score_for_pg,116.8,https://www.cbssports.com/nba/teams/POR/portland-trail-blazers/stats/,2026-11-26T14:08:36+11:00
+HOME,season_score_against_pg,110.4,https://www.cbssports.com/nba/teams/POR/portland-trail-blazers/stats/,2026-11-26T14:08:36+11:00
+HOME,last5_score_for_pg,MISSING,not independently verified,
+HOME,last5_score_against_pg,MISSING,not independently verified,
+HOME,last10_score_for_pg,MISSING,not independently verified,
+HOME,last10_score_against_pg,MISSING,not independently verified,
+HOME,rest_days,2,https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261125_SA@POR/,2026-11-26T14:08:36+11:00
+HOME,back_to_back,NO,https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261125_SA@POR/,2026-11-26T14:08:36+11:00
+HOME,key_absences,Morant; Krejci; Sharpe; Youngblood listed out,https://cdn-uat.nba.com/inside-the-game/blueprint/0022600063/pregame,2026-11-26T14:08:36+11:00
+HOME,lineup_confirmed,MISSING,projected only,
+HOME,venue,Moda Center,https://www.nba.com/game/0022600063,2026-11-26T14:08:36+11:00
+HOME,travel_km,MISSING,not independently verified,
+HOME,opponent_strength,MISSING,not independently verified,
+HOME,opponent_strength_method,MISSING,not independently verified,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,not independently verified,
+HOME,last20_score_for_pg,MISSING,not independently verified,
+HOME,last20_score_against_pg,MISSING,not independently verified,
+AWAY,season_games,18,https://www.cbssports.com/nba/teams/sa/san-antonio-spurs/stats/,2026-11-26T14:08:36+11:00
+AWAY,season_score_for_pg,117.6,https://www.cbssports.com/nba/teams/sa/san-antonio-spurs/stats/,2026-11-26T14:08:36+11:00
+AWAY,season_score_against_pg,105.4,https://www.cbssports.com/nba/teams/sa/san-antonio-spurs/stats/,2026-11-26T14:08:36+11:00
+AWAY,last5_score_for_pg,MISSING,not independently verified,
+AWAY,last5_score_against_pg,MISSING,not independently verified,
+AWAY,last10_score_for_pg,MISSING,not independently verified,
+AWAY,last10_score_against_pg,MISSING,not independently verified,
+AWAY,rest_days,2,https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261125_SA@POR/,2026-11-26T14:08:36+11:00
+AWAY,back_to_back,NO,https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261125_SA@POR/,2026-11-26T14:08:36+11:00
+AWAY,key_absences,Fox; Harper; Harris; Quaintance listed out,https://cdn-uat.nba.com/inside-the-game/blueprint/0022600063/pregame,2026-11-26T14:08:36+11:00
+AWAY,lineup_confirmed,MISSING,projected only,
+AWAY,venue,Moda Center,https://www.nba.com/game/0022600063,2026-11-26T14:08:36+11:00
+AWAY,travel_km,MISSING,not independently verified,
+AWAY,opponent_strength,MISSING,not independently verified,
+AWAY,opponent_strength_method,MISSING,not independently verified,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,not independently verified,
+AWAY,last20_score_for_pg,MISSING,not independently verified,
+AWAY,last20_score_against_pg,MISSING,not independently verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0006 -->
+<!-- END CANONICAL RESEARCH P-708 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-708 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-708. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-708); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-708 LOCAL-MINI202611257E4F4FBD-G0006 revision-1 -->
+### P-708 · Basketball/NBA (0022600063) — SA Spurs @ POR Trail Blazers · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0006` · `NBA:0022600063`.
+- **Custody & timing:** `SEALED` (seal workflow run 45747037827 reported SEALED at `2026-11-26T03:09:44Z`; official scheduled start `2026-11-26T03:00:00Z`, so sealed 9m44s after it). Card research 2026-11-26T14:07:41+11:00 to 2026-11-26T14:08:36+11:00; not-started page observed 2026-11-26T14:08:36+11:00. Assessment `SEALED_AFTER_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** SAS 35-22-30-24=111; POR 38-22-24-32=116; box SAS 39x2+10+23=111, POR 37x2+19+23=116. Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0006_7E4F_statmuse.html` (SHA-256 `1720c66288e500c2…`); Fox Sports NBA scores 25 Nov (score fields only) `fox_nba_2026-11-25.html` (SHA-256 `3bcf84b37ede32a3…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2885 / -0.0385.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R2 | SA Spurs -3.5 | 0.50913 | UNAVAILABLE | **LOSS** | yes (rank 2) | home margin +5; away -3.5 -> -8.5 |
+| NOT_RANKED | POR Trail Blazers +3.5 | 0.49087 | UNAVAILABLE | **WIN** | no | home margin +5; home +3.5 -> +8.5 |
+| NOT_RANKED | Total Over 225.5 | 0.436275 | UNAVAILABLE | **WIN** | no | 227 > 225.5 |
+| R1 | Total Under 225.5 | 0.563725 | UNAVAILABLE | **LOSS** | yes (rank 1) | 227 > 225.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** A custom TB-2-MD centre (kit not executed) gave San Antonio by 3.56 and a total of 222.5. Wembanyama, listed questionable, played and scored 44 with 16 rebounds. Portland won 116-111: it made 19 of 50 threes to San Antonio's 10 of 36 and won the fourth quarter 32-24. The total (227) beat the Under by 1.5 points. The card was sealed 9m44s after the scheduled tip; the NBA page still showed PREGAME at 14:08:36 AEDT, so the actual tip may have been after the seal, but it is unverified.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side San Antonio −3.5 (0.509, LOSS) = rank 2 · top total Under 225.5 (0.564, LOSS) = rank 1 → two reviews and a joint section.
+
+#### Deep loss review · P-708 · TOP_TOTAL_AND_RANK_1 · Under 225.5 (`DLR-2026-11-29-005`)
+
+**1. Exact frozen claim.** L2 TOTAL UNDER 225.5 including OT, p = 0.563725; final mean 222.48, reference total SD 19.4.
+**2. Verified outcome.** Portland 116-111 (quarters and box check above); 227 points, over by 1.5. Regulation.
+**3. Distribution check.** z = (227 − 222.48)/19.4 = +0.23 (PIT 0.59). Row Brier 0.3178; log loss 0.830.
+**4. Error decomposition.** A 4.5-point centre miss. The centre was the league-shrunk points model with no pace input. Portland's 50 three-point attempts at 38% added the margin over the line.
+**5. Research audit.** Season rates (CBS): as cited. Availability from a UAT blueprint page, not production: disclosed. Wembanyama questionable → played 35 minutes. No breach.
+**6. What decided the game.** Portland's 19 threes (57 points from three) against San Antonio's 10; San Antonio's 14 turnovers to 8.
+**7. Knowable at the cutoff?** Wembanyama playing: PARTLY (questionable). Three-point volume: NOT_KNOWABLE.
+**8. Process audit.** No pace model; this is the registered `BASKETBALL_TOTAL_WITHOUT_PACE_MODEL` class (4 earlier reviews, already routed). The card's own ±3-point scenarios moved Under between 0.50 and 0.64.
+**9. Verdict.** **VARIANCE**, by 1.5 points at PIT 0.59.
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE without a measured pace row.
+**11. Failure class and recurrence.** `BASKETBALL_TOTAL_WITHOUT_PACE_MODEL` (now 5 reviews / 5 games).
+**12. Correction.** Already in the v30.0 list (pace-based NBA totals). v29.5 STATMUSE-PRIMARY requires the StatMuse pace and efficiency fields on every NBA card so a pace-aware model can be tested on recorded inputs.
+**13. Matched wins.** None.
+**14. Honesty checklist.** PASS.
+
+#### Deep loss review · P-708 · TOP_SIDE · San Antonio −3.5 (`DLR-2026-11-29-006`)
+
+**1. Exact frozen claim.** L1 HANDICAP AWAY −3.5, p = 0.50913; centre San Antonio by 3.56, SD 15.1.
+**2. Verified outcome.** Portland by 5; San Antonio −3.5 lost by 8.5.
+**3. Distribution check.** z = (−5 − 3.56)/15.1 = −0.57 (PIT 0.29). Row Brier 0.2592; log loss 0.712.
+**4. Error decomposition.** The centre equalled the line within 0.06 points: no direction.
+**5. Research audit.** As above.
+**6. What decided the game.** Three-point shooting (+27 points from three for Portland) and the fourth quarter.
+**7. Knowable at the cutoff?** NOT_KNOWABLE.
+**8. Process audit.** Ranked second at 0.509 by the registered ranker; the card declared no strong selection.
+**9. Verdict.** **VARIANCE** on a no-direction number.
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE.
+**11. Failure class and recurrence.** `WEAK_SLATE_FORCED_RANK`, alias `NO_DIRECTION_RANKED`.
+**12. Correction.** NO_CHANGE under FREEZE-v1: unranking no-direction rows is what SELECT-SHADOW-v2 tests before any adoption.
+**13. Matched wins.** None.
+**14. Honesty checklist.** PASS.
+
+**Joint section (P-708).** Both ranked rows lost, by 1.5 points (total) and 8.5 points (side). The two rows share one driver: Portland's three-point volume both raised the total and flipped the margin. `SHARED_DRIVER_TOP_TWO` noted in prose.
+
+<!-- END SETTLEMENT P-708 LOCAL-MINI202611257E4F4FBD-G0006 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-708 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-709 -->
+## P-709 — Cricket/Men's T20I (CA:40182) — England @ Australia · 2026-11-27 AEDT (scheduled 2026-11-27T08:15:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-27T08:15:00Z` (card header `2026-11-27T19:15:00+11:00`). Original `MINI202611257E4F4FBD-G0008` (10534 B, SHA-256 `c299f2635706dba6b29db8589eebcdecce6553d7153e6becc0ae15efb50aa80f`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0008.md`, seal `SEALED` at `2026-11-27T08:10:54Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0008 — Australia vs England, third men's T20I
+ANALYST_PRIMARY_V1 / UNCALIBRATED_ANALYST_PRIMARY. Registered CA:40182; official scheduled start 19:15 AEDT / 18:15 AEST. Request f0af4e831a782569291be9ced705f8a076b0e688; workflow 45963215884 completed success at 19:08:00 AEDT. Research start recorded immediately after registration readback (second estimated from workflow time); observations are post-retrieval clock checks, not precise per-page times. Official series page explicitly listed the third T20I as Upcoming, observed at 2026-11-27T19:08:33+11:00. No live or final score of this fixture observed. Cricket Australia robots allows paths; other indexed search sources not all directly verified for access. Some third-party prediction snippets incidentally appeared in search results; no market or third-party predictions used as numeric inputs. Fixture discovery before registration exposed incidental historical and squad information; no claim of isolated preregistration exposure.
+Toss: England chose to bowl, Australia bat first. Both confirmed XIs published in official toss article https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw. AUS Marsh, Fraser-McGurk, Harper, Chaudhary, David, Davies, Owen, Dwarshuis, Zampa, Meredith, Stanlake. ENG Salt, Donald, Brook, Banton, Coles, Curran, Cox, Dawson, Overton, Rashid, Crocombe. Owen and Stanlake replace Edwards and Shaw; Spencer Johnson calf niggle; England unchanged. Marsh preferred to bowl first but described pitch positively. Scattered showers and pregame covers, risk of shortening; exact rain probability not verified. Conditional on Australia first innings and standard scheduled 20-over contract, no rain adjustment. Checkpoint requires completed six overs; actual shortened-innings/void handling operator review.
+Evidence: AUS 184/8 first innings and 58/4 powerplay Nov 24, https://www.cricket.com.au/news/4613558/australia-england-match-report-second-t20-international-gold-coast-carrara-stadium-video-highlights-salt-donald-dwarshuis-meredith-marsh-chaudhary; AUS 191/7 chasing Nov 21 https://www.cricket.com.au/news/4612345/australia-england-first-t20i-report-video-highlights-mcg-melbourne; six-over 53/2 in chase indexed match stats https://www.hindustantimes.com/cricket/match-stats-aus-vs-eng-eng-in-aus-5-t20is-2026-1st-t20i-australia-vs-england-t20-auen11212026270242, secondary snippet not directly opened, weaker evidence. AUS 196/5 first innings Jun 19 vs Bangladesh https://www.cricket.com.au/news/4522218/match-report-australia-bangladesh-scores-video-highlights-second-t20i-chattogram-renshaw-david-hardie?tags=9037. CA series guide reports Australia 8.2 runs/over in 2026 T20Is prior to series, nominal full-20 equivalent 164, not an observed innings average: https://www.cricket.com.au/news/4611669/australia-v-england-t20-series-guide-preview-team-squad-news-broadcast-details-tickets-harper-debut-brook-rew-marsh-david. ICC indexed match preview last five T20s at Gabba first innings average 196 https://www.icc-cricket.com/matches/270244/australia-vs-england; opened page navigation only so sample composition not independently verified and not necessarily T20Is. Recent first innings partial sample mean 190 from 184 and 196; no complete L5/L10/L20 or opponent-adjusted data. No measured player effect. Broad competition row Cricket T20/Men's T20I, 2864 development games mean 148.21 SD48.32, PP 43.18 SD14.85. 
+Primary analyst scenario: total centre .1*148.21+.3*164+.3*196+.3*190=179.821; PP centre .3*43.18+.5*58+.2*53=52.554. The weights and rho .5 are analyst assumptions, not learned parameters; broad historical SDs retained. NumPy 200000 bivariate normal draws, seed 20261127; rounded and clamped to nonnegative and 0<=PP<=total; not a cricket ball-level primary model. Final means 179.94281, 52.56008; 80% intervals 118–242 and 33–72. P(under192.5)=.60286, P(under58.5)=.654645; joint .47089. Sensitivity centres total 164 PP48: analytic under .722344/.760239; total190 PP58 .520631/.513430; total196 PP58 .471128/.513430. No robust strong selection. 
+Original unmodified sr_kit.py blob 367cfefecafbd69b0384e0cec064da5105a4c503 and full parameters blob 3d0c406b25c6f09e946974effab87db3dbdbca18 matched local bytes at pin 16b40c070761ae7425b74f174d4d18a386af47aa. Original cricket phases full source blob c276ca3e3a25ddab8e9ae4027b7d7b935ee84271; only 20 relevant T20_MEN innings1 rows transferred to local excerpt (2129 bytes, FNV1a32 1032794d matches retrieved header+rows); full phase blob not materialized or hash-verified. K.run('cricket_innings', purpose='SENSITIVITY') executed with 200000 balls-by-innings paths, seed 20261127, run_scale1.8 hypothetical, wicket_scale1 and scale_sd .25, raw mean 178.49921 SD22.68745, all-out .02747. Original kit prohibits primary cricket admission. Sensitivity under192.5 .733335 under58.5 .67718. Kit's checkpoint early completion behavior differs from registered completed-over endpoint if innings ends early; settlement condition not verified. Original kit receipt generated with phase excerpt hash, not full file, separate repository verifier not run. No settlement performed. 
+<!-- BEGIN KIT_RECEIPT cricket_innings -->
+kit_version: SR-KIT-v24.15
+kit_sha256: 925aeecaa4fbae7fff0d91f30830cc953d00b165702bf303ba7e38102f8404f2
+params_sha256: NOT_USED
+phases_sha256: f79a79bbbac572e4382937324f00446701a5c12dac709148d78f8dd5aa6b8437
+engine: cricket_innings
+purpose: SENSITIVITY
+parameter_basis: CALLER_INPUTS
+qualification: MATHEMATICAL_ARITHMETIC_NOT_CALIBRATION
+input.group: T20_MEN
+input.innings: 1
+input.lines: [{'label': 'Australia OVER 192.5', 'family': 'innings_total', 'side': 'OVER', 'line': 192.5}, {'label': 'Australia UNDER 192.5', 'family': 'innings_total', 'side': 'UNDER', 'line': 192.5}, {'label': 'Australia OVER 58.5', 'family': 'checkpoint_total', 'side': 'OVER', 'line': 58.5, 'over': 6}, {'label': 'Australia UNDER 58.5', 'family': 'checkpoint_total', 'side': 'UNDER', 'line': 58.5, 'over': 6}]
+input.n: 200000
+input.purpose: SENSITIVITY
+input.run_scale: 1.8
+input.scale_sd: 0.25
+input.seed: 20261127
+input.wicket_scale: 1.0
+sim.n: 200000
+sim.seed: 20261127
+rows:
+label,family,side,line,w,p,l,final_p,mc_se
+Australia OVER 192.5,innings_total,OVER,192.5,0.2666650000,0.0000000000,0.7333350000,0.2666650000,0.0009888245
+Australia UNDER 192.5,innings_total,UNDER,192.5,0.7333350000,0.0000000000,0.2666650000,0.7333350000,0.0009888245
+Australia OVER 58.5,checkpoint_total,OVER,58.5,0.3228200000,0.0000000000,0.6771800000,0.3228200000,0.0010454837
+Australia UNDER 58.5,checkpoint_total,UNDER,58.5,0.6771800000,0.0000000000,0.3228200000,0.6771800000,0.0010454837
+<!-- END KIT_RECEIPT cricket_innings -->
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0008 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0008
+sport: Cricket
+competition: Men's T20I
+home: Australia
+away: England
+scheduled_start: 2026-11-27T19:15:00+11:00
+request_at: 2026-11-27T19:06:00+11:00
+research_start_at: 2026-11-27T19:08:01+11:00
+research_end_at: 2026-11-27T19:09:31+11:00
+not_started_source: https://www.cricket.com.au/matches/series/CA:4604/
+not_started_observed_at: 2026-11-27T19:08:33+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,TEAM_TOTAL,OVER,192.5,0.39714,,179.94281,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40182
+L1,TEAM_TOTAL,UNDER,192.5,0.60286,,179.94281,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40182
+L2,PERIOD,OVER,58.5,0.345355,,52.56008,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40182
+L2,PERIOD,UNDER,58.5,0.654645,,52.56008,UNMEASURED,https://www.cricket.com.au/matches/CA%3A40182
+
+FACTS
+side,field,value,source,observed_at
+HOME,venue_first_innings_avg,196,https://www.icc-cricket.com/matches/270244/australia-vs-england,2026-11-27T19:09:31+11:00
+HOME,last5_first_innings_avg,MISSING,complete window not verified,
+HOME,last5_powerplay_avg,MISSING,complete window not verified,
+HOME,key_absences,Spencer Johnson calf niggle; Edwards and Shaw omitted,https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw,2026-11-27T19:08:33+11:00
+HOME,lineup_confirmed,YES,https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw,2026-11-27T19:08:33+11:00
+HOME,batting_first,YES,https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw,2026-11-27T19:08:33+11:00
+HOME,rain_probability_pct,MISSING,scattered showers noted but no exact probability,
+HOME,venue,The Gabba,https://www.cricket.com.au/matches/series/CA:4604/,2026-11-27T19:08:33+11:00
+HOME,travel_km,MISSING,not verified,
+HOME,opponent_strength,MISSING,not verified,
+HOME,opponent_strength_method,MISSING,not verified,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,analyst scenario described above,
+HOME,last10_first_innings_avg,MISSING,complete window not verified,
+HOME,last20_first_innings_avg,MISSING,complete window not verified,
+AWAY,venue_first_innings_avg,196,https://www.icc-cricket.com/matches/270244/australia-vs-england,2026-11-27T19:09:31+11:00
+AWAY,last5_first_innings_avg,MISSING,complete window not verified,
+AWAY,last5_powerplay_avg,MISSING,complete window not verified,
+AWAY,key_absences,MISSING,no confirmed absence list beyond unchanged XI,
+AWAY,lineup_confirmed,YES,https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw,2026-11-27T19:08:33+11:00
+AWAY,batting_first,NO,https://www.cricket.com.au/news/4615337/toss-teams-news-australia-england-third-t20-international-gabba-xi-stanlake-owen-edwards-shaw,2026-11-27T19:08:33+11:00
+AWAY,rain_probability_pct,MISSING,scattered showers noted but no exact probability,
+AWAY,venue,The Gabba,https://www.cricket.com.au/matches/series/CA:4604/,2026-11-27T19:08:33+11:00
+AWAY,travel_km,MISSING,not verified,
+AWAY,opponent_strength,MISSING,not verified,
+AWAY,opponent_strength_method,MISSING,not verified,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,analyst scenario described above,
+AWAY,last10_first_innings_avg,MISSING,complete window not verified,
+AWAY,last20_first_innings_avg,MISSING,complete window not verified,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0008 -->
+<!-- END CANONICAL RESEARCH P-709 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-709 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-709. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-709); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-709 LOCAL-MINI202611257E4F4FBD-G0008 revision-1 -->
+### P-709 · Cricket/Men's T20I (CA:40182) — England @ Australia · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0008` · `CA:40182`.
+- **Custody & timing:** `SEALED` (seal workflow run 45963612274 reported SEALED at `2026-11-27T08:10:54Z`; official scheduled start `2026-11-27T08:15:00Z`, so sealed 4m06s before it). Card research 2026-11-27T19:08:01+11:00 to 2026-11-27T19:09:31+11:00; not-started page observed 2026-11-27T19:08:33+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (B):** Australia 108 all out (16.5 ov, batting first; England won the toss and bowled); 2-64 after the 6-over Powerplay (CA report); FOW 2-55 (5.1), 3-65 (6.2) consistent. England 93/3 (8.5 ov, DLS target 93). Decision: England won by 7 wickets (DLS).
+- **Sources & captures:** Cricket Australia match report `G0008_7E4F_ca_report.html` (SHA-256 `15db4e736168e348…`); Cricket Australia scorecard data (same owner) `G0008_7E4F_ca_api_scorecard.json.txt` (SHA-256 `911108e0309ce759…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 TEAM_TOTAL FIRST_INNINGS_AUSTRALIA / SCHEDULED_20_OVERS_OR_ALL_OUT; L2 PERIOD FIRST_INNINGS_AUSTRALIA_OVER_6 / END_OF_COMPLETED_OVER_6. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2931 / -0.0431.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | First-innings 20-over total Over 192.5 | 0.39714 | UNAVAILABLE | **LOSS** | no | 108 < 192.5 |
+| R2 | First-innings 20-over total Under 192.5 | 0.60286 | UNAVAILABLE | **WIN** | yes (rank 2) | 108 < 192.5 |
+| NOT_RANKED | First-innings 6-over score Over 58.5 | 0.345355 | UNAVAILABLE | **WIN** | no | 64 > 58.5 |
+| R1 | First-innings 6-over score Under 58.5 | 0.654645 | UNAVAILABLE | **LOSS** | yes (rank 1) | 64 > 58.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** The card used confirmed XIs and the toss, both from Cricket Australia. Australia batted first after England chose to bowl, as the card conditioned. The 20-over centre of 179.8 blended a broad T20I prior (148.2) with recent Australian innings; the powerplay centre of 52.6 put 30% on the broad T20I powerplay prior (43.2). Australia were 2-64 after the powerplay (over 58.5 by 5.5). Australia then lost 5-30 in the eight overs that Overton (5-12) and Rashid (0-17) bowled in tandem, and Australia were all out for 108 in 16.5 overs (under 192.5 by 84.5). Rank 2 won, rank 1 lost. The two rows are one innings: a fast start, then a collapse.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side none · top total Under 192.5 (0.603, WIN) = rank 2 · rank 1 Under 58.5 after 6 overs (0.655, LOSS) → one review.
+
+#### Deep loss review · P-709 · RANK_1 · Australia 6-over Under 58.5 (`DLR-2026-11-29-007`)
+
+**1. Exact frozen claim.** L2 PERIOD UNDER 58.5, Australia runs at the end of completed over 6, p = 0.654645; bivariate normal, mean 52.56, SD 14.85 (broad T20I row), correlation with the 20-over total assumed 0.5. Sealed 4m06s before the scheduled start.
+**2. Verified outcome.** 2-64 after 6 overs (CA match report; fall of wickets 2-55 at 5.1 and 3-65 at 6.2 consistent). Over by 5.5. Evidence B (one owner).
+**3. Distribution check.** z = (64 − 52.56)/14.85 = +0.77 (PIT 0.78). Row Brier 0.4286; log loss 1.062 against 0.693. The card's worst row.
+**4. Error decomposition.** The centre was 11.4 runs low. 30% weight went to a powerplay prior of 43.2 drawn from 2,864 T20Is of every standard, associates included. Australia's own powerplays in the series were 58/4 and 53/2. Without the broad prior (weights renormalised 0.714/0.286 on 58 and 53) the centre is 56.6 and P(Under 58.5) about 0.55, no direction.
+**5. Research audit, fact by fact.** XIs and toss: TRUE (CA). 58/4 on 24 November: TRUE as cited. 53/2 on 21 November: from an indexed secondary snippet, not opened (disclosed). Gabba venue average 196: navigation only (disclosed). No market breach.
+**6. What decided the game.** Australia scored 64 in the powerplay for two wickets (1-11 at 1.2, 2-55 at 5.1). The collapse came after over 6.
+**7. Knowable at the cutoff?** The prior's population: KNOWABLE (a method choice). The powerplay itself: NOT_KNOWABLE.
+**8. Process audit.** The wrong reference population for a full-member side was given 30% weight. The card's own sensitivity (centre 58) gave Under 0.513, no direction. The original kit was run as SENSITIVITY only (Under 0.677), because the kit bars primary cricket.
+**9. Verdict.** **ERROR (MODEL_LIMIT)**: the lean came from a prior that does not describe Australia's batting, and it did not survive the card's own sensitivity. The pick should not have been ranked first at 0.65.
+**10. Cutoff-only counterfactual.** Drop the broad prior: P(Under 58.5) ≈ 0.55. The pick loses its direction.
+**11. Failure class and recurrence.** `OTHER`, alias `WRONG_REFERENCE_POPULATION`.
+**12. Correction.** v30.0 list: a full-member T20I competition row (or a team-strength tier) in place of the all-T20I row. v29.5 SENS-FLIP (report-only) applies now.
+**13. Matched wins.** Under 192.5 (rank 2) won by 84.5 runs because of the collapse, not because the centre (179.8) was right.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-709 LOCAL-MINI202611257E4F4FBD-G0008 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-709 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-710 -->
+## P-710 — Basketball/NCAAB (Illinois 29439) — Western Kentucky @ Illinois · 2026-11-28 AEDT (scheduled 2026-11-27T23:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-27T23:00:00Z` (card header `2026-11-28T10:00:00+11:00`). Original `MINI202611257E4F4FBD-G0009` (10711 B, SHA-256 `67c7f510a5c722356b0e554c04b577769ce6f201a3a52ce37099a9e6748d2e50`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0009.md`, seal `SEALED` at `2026-11-27T22:59:40Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0009 — Western Kentucky at Illinois
+ANALYST_PRIMARY_V1 / UNCALIBRATED_FAMILY_PROXY. Official fixture Illinois home, WKU away, State Farm Center. Owner explicitly supplied WKU -26.5 and Illinois +26.5; preserved exactly. Fox game page incidentally displayed opposite handicap directions in a market section. Do not use those fields as model inputs; verify the intended signed contracts before interpreting the forecast. Registration commit c2e226702bba40935a14c9b79f05f627c56c3193 workflow 46079646847 passed at 09:57:36 AEDT. Research began immediately after registration readback (start second approximate); official WKU schedule and Fox match page show future scheduled game without target score at clock check 2026-11-28T09:57:50+11:00. No target live or final score observed. Fox and WKU robots allowed relevant paths; Illinois robots unavailable so only indexed search results used for Illinois official statistics/recaps. CBS generic user-agent permits preview, GPTBot disallowed; only indexed snippet used. Incidental historical information from fixture discovery before registration and market fields during research; no prices or external predictions entered the model. 
+Illinois 6-1; scores 120-45 FDU, 112-70 Penn, 78-84 Texas Tech, 108-86 Sam Houston, 99-78 Duke, 114-52 Eastern Illinois, 133-83 Winthrop; sources https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943, https://fightingillini.com/sports/mens-basketball/stats/2026-27, https://fightingillini.com/news/2026/11/2/mens-basketball-3-illinois-records-record-setting-victory-over-fdu-in-season-opener. WKU 5-2; 83-58 Morehead State, 82-48 Kentucky Wesleyan, 94-97 Tennessee Tech, 78-51 Campbellsville, 64-67 Tulsa, 82-68 Richmond, 86-78 George Washington, https://wkusports.com/sports/mens-basketball/schedule/2026-27. Two WKU non-D1 opponents excluded from primary calculation; season aggregates include all seven in facts. D1-only input ILL n7 PF764 PA498; WKU n5 PF409 PA368. Last5 all games ILL 106.4/76.6 WKU 80.8/72.2. Illinois four straight wins; WKU two wins, 0-2 road; rest ILL three full days WKU four, no B2B. https://wkusports.com/news/2026/11/26/hilltoppers-travel-to-face-no-4-illinois-on-friday. Illinois Mirkovic and Davis reported unavailable, Brown uncertain after nose surgery, https://www.cbssports.com/college-basketball/gametracker/preview/NCAAB_20261127_WKY%40ILL/; confirmed starters and measured effects unavailable. No full L10/L20 in season, opponent-adjusted ratings or verified travel. Secondary indexed preview adjusted possessions 74.5 ILL and 73.2 WKU, not independently verified. 
+Verified original source and full parameter CSV Git blobs 367cfefecafbd69b0384e0cec064da5105a4c503 and 3d0c406b25c6f09e946974effab87db3dbdbca18 at main pin 16b40c070761ae7425b74f174d4d18a386af47aa. Executed K.tb2_centre and K.run('points_from_centre') with Basketball/NCAAB falling back to FAMILY_PRIOR:BASKETBALL_FIBA40; no NCAA-specific calibration. Regulation total169.219841269841 margin25.188412698413. Conservative primary explicitly widens both SDs to25 due to tiny season sample, extreme blowout leverage, non-D1 exclusions, conference strength differences and unmeasured availability. Widths analyst assumptions, not fitted. Final total169.44611668414723 margin25.21341938825914, home97.329768 away72.116349. Exact primary below. MC 200000 samples from original final grid seed20261128 home cover .980675 under .59749 central80% total137–202. Default family widths home cover .9998849006 under .6305256985 (overconfident extreme tails); widened primary .9806632886 under .5960072129; removing Illinois FDU/Eastern Illinois/Winthrop blowouts with same widened widths gives .9210327563 and .6328932972. Including all WKU opponents default widths .9995045595/.7502095814. Raw opposite-sign hypothetical on default grid ILL -26.5 .4627673591; NOT a registered contract. Strong directional lean only on literal Illinois +26.5; probability not calibrated, check sign. No measured injury adjustment. Evidence CSV SHA256 a18b1325ba06ab84b39ecba23d34f6ca5e7b663786622c5275547d10ee363d18; primary receipt file SHA256 59b1362d8ada8dd94559d850a435aafed308fa061f055e0b968e2877e7bded1b. Direct card drop without preflight because scheduled tip imminent. No settlement.
+<!-- BEGIN KIT_RECEIPT points_from_centre -->
+kit_version: SR-KIT-v24.15
+kit_sha256: 925aeecaa4fbae7fff0d91f30830cc953d00b165702bf303ba7e38102f8404f2
+params_sha256: 199e3ad7f8f6653ea3480571967b70c7b3b3810916094d3e85da6d9af9ff0d06
+phases_sha256: NOT_USED
+engine: points_from_centre
+purpose: PRIMARY
+parameter_basis: FAMILY_PRIOR for Basketball/NCAAB (widths +10%)
+qualification: UNCALIBRATED_FAMILY_PROXY
+input.competition: Basketball/NCAAB
+input.lines: [{'label': 'Illinois +26.5', 'family': 'handicap', 'side': 'HOME', 'line': 26.5}, {'label': 'Western Kentucky -26.5', 'family': 'handicap', 'side': 'AWAY', 'line': -26.5}, {'label': 'Over 175.5', 'family': 'total', 'side': 'OVER', 'line': 175.5}, {'label': 'Under 175.5', 'family': 'total', 'side': 'UNDER', 'line': 175.5}]
+input.margin: 25.188412698413
+input.purpose: PRIMARY
+input.sd_margin: 25.0
+input.sd_total: 25.0
+input.total: 169.219841269841
+rows:
+label,family,side,line,w,p,l,final_p
+Illinois +26.5,handicap,HOME,26.5,0.9806632886,0.0000000000,0.0193367114,0.9806632886
+Western Kentucky -26.5,handicap,AWAY,-26.5,0.0193367114,0.0000000000,0.9806632886,0.0193367114
+Over 175.5,total,OVER,175.5,0.4039927871,0.0000000000,0.5960072129,0.4039927871
+Under 175.5,total,UNDER,175.5,0.5960072129,0.0000000000,0.4039927871,0.5960072129
+<!-- END KIT_RECEIPT points_from_centre -->
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0009 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0009
+sport: Basketball
+competition: NCAAB
+home: Illinois
+away: Western Kentucky
+scheduled_start: 2026-11-28T10:00:00+11:00
+request_at: 2026-11-28T09:56:00+11:00
+research_start_at: 2026-11-28T09:57:37+11:00
+research_end_at: 2026-11-28T09:58:27+11:00
+not_started_source: https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943
+not_started_observed_at: 2026-11-28T09:57:50+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,AWAY,-26.5,0.0193367114,,-25.2134193883,UNMEASURED,https://fightingillini.com/game-center/29439
+L1,HANDICAP,HOME,26.5,0.9806632886,,25.2134193883,UNMEASURED,https://fightingillini.com/game-center/29439
+L2,TOTAL,OVER,175.5,0.4039927871,,169.4461166841,UNMEASURED,https://fightingillini.com/game-center/29439
+L2,TOTAL,UNDER,175.5,0.5960072129,,169.4461166841,UNMEASURED,https://fightingillini.com/game-center/29439
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,7,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,season_score_for_pg,109.142857,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,season_score_against_pg,71.142857,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,last5_score_for_pg,106.4,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,last5_score_against_pg,76.6,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,last10_score_for_pg,MISSING,only seven season games,
+HOME,last10_score_against_pg,MISSING,only seven season games,
+HOME,rest_days,3,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,back_to_back,NO,https://www.foxsports.com/college-basketball/western-kentucky-hilltoppers-vs-illinois-fighting-illini-nov-27-2026-game-boxscore-266943,2026-11-28T09:57:50+11:00
+HOME,key_absences,Mirkovic and Davis out; Brown uncertain,https://www.cbssports.com/college-basketball/gametracker/preview/NCAAB_20261127_WKY%40ILL/,2026-11-28T09:58:27+11:00
+HOME,lineup_confirmed,MISSING,not confirmed,
+HOME,venue,State Farm Center,https://wkusports.com/news/2026/11/26/hilltoppers-travel-to-face-no-4-illinois-on-friday,2026-11-28T09:57:50+11:00
+HOME,travel_km,MISSING,not independently verified,
+HOME,opponent_strength,MISSING,not independently verified,
+HOME,opponent_strength_method,MISSING,not independently verified,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,widened analyst uncertainty as stated above,
+HOME,last20_score_for_pg,MISSING,only seven season games,
+HOME,last20_score_against_pg,MISSING,only seven season games,
+AWAY,season_games,7,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,season_score_for_pg,81.285714,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,season_score_against_pg,66.714286,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,last5_score_for_pg,80.8,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,last5_score_against_pg,72.2,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,last10_score_for_pg,MISSING,only seven season games,
+AWAY,last10_score_against_pg,MISSING,only seven season games,
+AWAY,rest_days,4,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,back_to_back,NO,https://wkusports.com/sports/mens-basketball/schedule/2026-27,2026-11-28T09:57:50+11:00
+AWAY,key_absences,MISSING,not independently verified,
+AWAY,lineup_confirmed,MISSING,not confirmed,
+AWAY,venue,State Farm Center,https://wkusports.com/news/2026/11/26/hilltoppers-travel-to-face-no-4-illinois-on-friday,2026-11-28T09:57:50+11:00
+AWAY,travel_km,MISSING,not independently verified,
+AWAY,opponent_strength,MISSING,not independently verified,
+AWAY,opponent_strength_method,MISSING,not independently verified,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,widened analyst uncertainty as stated above,
+AWAY,last20_score_for_pg,MISSING,only seven season games,
+AWAY,last20_score_against_pg,MISSING,only seven season games,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0009 -->
+<!-- END CANONICAL RESEARCH P-710 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-710 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-710. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-710); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-710 LOCAL-MINI202611257E4F4FBD-G0009 revision-1 -->
+### P-710 · Basketball/NCAAB (Illinois 29439) — Western Kentucky @ Illinois · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0009` · `ILLINOIS:29439`.
+- **Custody & timing:** `SEALED` (seal workflow run 46079827977 reported SEALED at `2026-11-27T22:59:40Z`; official scheduled start `2026-11-27T23:00:00Z`, so sealed 0m20s before it). Card research 2026-11-28T09:57:37+11:00 to 2026-11-28T09:58:27+11:00; not-started page observed 2026-11-28T09:57:50+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** WKU 43-33=76; ILL 56-60=116 (halves sum). Decision: Regulation.
+- **Sources & captures:** Fox Sports game page `G0009_7E4F_fox.html` (SHA-256 `25cf02a531318b67…`); Illinois game center (club); WKU schedule agrees `G0009_7E4F_illini_gamecenter.html` (SHA-256 `9dba4b2b0ec18d02…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.1778 / +0.0722.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | Western Kentucky -26.5 | 0.0193367114 | UNAVAILABLE | **LOSS** | no | home margin +40; away -26.5 -> -66.5 |
+| R1 | Illinois +26.5 | 0.9806632886 | UNAVAILABLE | **WIN** | yes (rank 1) | home margin +40; home +26.5 -> +66.5 |
+| NOT_RANKED | Total Over 175.5 | 0.4039927871 | UNAVAILABLE | **WIN** | no | 192 > 175.5 |
+| R2 | Total Under 175.5 | 0.5960072129 | UNAVAILABLE | **LOSS** | yes (rank 2) | 192 > 175.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** The registered contracts were the owner's literal Illinois +26.5 and WKU −26.5. The card warned that the signs looked inverted and priced them literally: Illinois +26.5 at 0.981. Illinois won 116-76 (halves 56-60 and 43-33), so the literal Illinois +26.5 won by 66.5 points. Had the signs been the other way (Illinois −26.5), the card's raw opposite-sign figure (0.463) would also have been on the wrong side: Illinois covered −26.5 by 13.5. The total (192) beat the card's Under 175.5 by 16.5; Illinois alone scored 116.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Illinois +26.5 (0.981, WIN) = rank 1 · top total Under 175.5 (0.596, LOSS) = rank 2 → one review.
+
+#### Deep loss review · P-710 · TOP_TOTAL · Under 175.5 (`DLR-2026-11-29-008`)
+
+**1. Exact frozen claim.** L2 TOTAL UNDER 175.5 including OT, p = 0.596007; final mean 169.45, analyst-widened SD 25; FAMILY_PRIOR FIBA-40 row (no NCAAB row). Sealed 20 s before the scheduled tip.
+**2. Verified outcome.** Illinois 116-76; 192 points (Fox halves; Illinois game center and WKU schedule agree). Over by 16.5.
+**3. Distribution check.** z = (192 − 169.45)/25 = +0.90 (PIT 0.82). Row Brier 0.3552; log loss 0.906.
+**4. Error decomposition.** Illinois had scored 106.4 a game over its last five and 109.1 for the season, and scored 116. The centre shrank both teams towards a FIBA-40 family mean built for 40-minute professional leagues. The 120-45, 114-52 and 133-83 blowouts were kept in the rates, which raises Illinois' scoring and lowers its points allowed at once.
+**5. Research audit.** Both teams' seven results: consistent with the clubs' schedules. Mirkovic and Davis out, Brown uncertain: from an indexed CBS snippet (GPTBot-disallowed host; disclosed). No breach.
+**6. What decided the game.** Illinois' 116: 56 in the first half and 60 in the second. WKU's 76 was close to its season average (81.3).
+**7. Knowable at the cutoff?** Illinois' scoring level: KNOWABLE. The 116: NOT_KNOWABLE.
+**8. Process audit.** No NCAAB competition row exists, so the family prior is a stand-in; its pull on a 109-points-a-game team is a model limit. The card widened both SDs to 25, which kept the probability modest.
+**9. Verdict.** **MIXED**: MODEL_LIMIT (family-prior pull on an extreme-scoring team) and VARIANCE (PIT 0.82).
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE without an NCAAB row.
+**11. Failure class and recurrence.** `REGIME_IGNORED`, alias `FAMILY_PRIOR_FOR_NCAAB`.
+**12. Correction.** v30.0 list: an NCAAB competition row. NO_CHANGE now.
+**13. Matched wins.** Illinois +26.5 at 0.981 won by 66.5. That says nothing about skill: the literal line made it near certain, and the owner's intended contract is unknown.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-710 LOCAL-MINI202611257E4F4FBD-G0009 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-710 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-711 -->
+## P-711 — Basketball/NBA Cup (0022600064) — MIA Heat @ NY Knicks · 2026-11-28 AEDT (scheduled 2026-11-28T00:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T00:00:00Z` (card header `2026-11-28T11:00:00+11:00`). Original `MINI202611257E4F4FBD-G0007` (10331 B, SHA-256 `969da7e16e15a05e5a1bd5b820af1fc94151b8d01259b657be24e135ad154c04`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0007.md`, seal `SEALED` at `2026-11-27T00:04:33Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI202611257E4F4FBD-G0007 — Miami Heat at New York Knicks
+ANALYST_PRIMARY_V1 / REFERENCE_ARITHMETIC_UNCALIBRATED. Official NBA:0022600064; NBA Cup East Group B, regular-season full game including OT. User entered Nov 27 11:10 AEDT; corrected to Nov 28 11:10 AEDT estimate, official Nov 28 11:00 AEDT (Nov 27 19:00 EST), original request preserved. Request commit 5bb2cecd651692f3f2ac34625026cc0458bfb5bc; workflow 45914015800 completed success Nov 27 10:59:24 AEDT. Research after successful workflow readback, first post-registration time query 11:02:17; clock timestamps after retrieval rather than precise per-page clocks. CBS schedule listed target in future Time/TV section rather than Results, and official Knicks event page confirmed date/time at retrieval. No live/final score for target observed. Fixture discovery prior to registration and cached schedule exposed incidental prior sporting data; no clean pre-registration information boundary claimed. Search returned market and external prediction snippets; not used in centre, probabilities or selection. CBS robots general user-agent allows ordinary team paths; GPTBot disallows all. NBA ChatGPT-User disallows most paths except team game pages; official team game page used. Initial search snippets and PDF source access not independently checked on every host; access limitation disclosed.
+NYK 12-6, MIA 10-7; NYK 109.6 PF/G and 103.2 PA/G, MIA 119.7 PF/G and 118.9 PA/G from CBS team statistics. https://www.cbssports.com/nba/teams/NY/new-york-knicks/stats/ https://www.cbssports.com/nba/teams/MIA/miami-heat/stats/
+Prior scores in chronological order (team:opponent): NYK 100:106;103:107;102:111;111:97;133:127;93:98;103:90;135:105;109:97;117:85;107:115;104:106;112:108;111:102;102:99;97:96;113:106;121:102. MIA 106:131;111:128;110:115;109:113;129:117;145:125;117:138;117:116;100:120;114:108;115:109;133:121;137:117;128:110;137:130;123:113;104:111. Last five NYK 108.8/101.0, MIA 125.8/116.2; last ten NYK 109.3/101.6, MIA 120.8/115.5. Both last played Nov 25 US time, one full rest day, two calendar days between games; no back-to-back. New York six consecutive wins, Miami 4-1 last five. https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/ https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/. Exact score sums from schedules 1973/1857 and 2035/2022 respectively; primary uses rounded aggregate rates as initially executed rather than changing the input convention. No verified L20 within current season; prior season not blended. No verified opponent-adjusted efficiencies, pace, itinerary or measured player impact.
+Official 5pm EST Nov 26 injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_05_00PM.pdf: NYK OG Anunoby doubtful; Jordan Clarkson, Andre Drummond, Miles McBride questionable. MIA Giannis Antetokounmpo and Andrew Wiggins probable, Tre Donaldson and Vladislav Goldin out (two-way). Starting five unconfirmed. No measured numerical adjustment applied; availability risk tested by hypothetical +/-3 point scenarios only.
+Original unmodified sr_kit.py and complete parameters matched Git blob 367cfefecafbd69b0384e0cec064da5105a4c503 and 3d0c406b25c6f09e946974effab87db3dbca18 at main pin 16b40c070761ae7425b74f174d4d18a386af47aa. Executed K.tb2_centre and K.run points_from_centre (PRIMARY) with Basketball/NBA exact row, 4922 development games; home edge 1.71, k=2, reference SD margin 15.1 and total 19.4. Rounded published rates multiplied by GP to reconstruct approximate cumulative points: NYK 1972.8/1857.6 n18, MIA 2034.9/2021.3 n17. Regulation total 222.890263157895, home margin 6.754210526316. Final means NYK 115.133831 MIA 108.361474 total 223.495306; home margin 6.772357; 80% interval 198–249; home outright win .6740940586 (auxiliary only), overtime .0239049114. Primary exact grid probabilities below. Supplemental Monte Carlo sampled original final grid 200000 paths seed 20261127, probabilities .59154/.40846/.500255/.499745 in receipt label order; primary is deterministic exact grid, not MC. Hypothetical NYK -3 points: NYK cover .5139884781, under .5634581624; MIA -3: .6677427585/.5651480624; MIA +3: .5139927577/.4420859348. No measured player effect. No primary direction meets analyst 65% threshold. Direct card drop selected to avoid another unnecessary workflow cycle; no separate preflight. No settlement performed.
+<!-- BEGIN KIT_RECEIPT points_from_centre -->
+kit_version: SR-KIT-v24.15
+kit_sha256: 925aeecaa4fbae7fff0d91f30830cc953d00b165702bf303ba7e38102f8404f2
+params_sha256: 199e3ad7f8f6653ea3480571967b70c7b3b3810916094d3e85da6d9af9ff0d06
+phases_sha256: NOT_USED
+engine: points_from_centre
+purpose: PRIMARY
+parameter_basis: TB-1-MD constants (NBA)
+qualification: REFERENCE_ARITHMETIC_UNCALIBRATED
+input.competition: Basketball/NBA
+input.lines: [{'label': 'Knicks -3.5', 'family': 'handicap', 'side': 'HOME', 'line': -3.5}, {'label': 'Heat +3.5', 'family': 'handicap', 'side': 'AWAY', 'line': 3.5}, {'label': 'Over 223.5', 'family': 'total', 'side': 'OVER', 'line': 223.5}, {'label': 'Under 223.5', 'family': 'total', 'side': 'UNDER', 'line': 223.5}]
+input.margin: 6.754210526316
+input.purpose: PRIMARY
+input.total: 222.890263157895
+rows:
+label,family,side,line,w,p,l,final_p
+Knicks -3.5,handicap,HOME,-3.5,0.5926657214,0.0000000000,0.4073342786,0.5926657214
+Heat +3.5,handicap,AWAY,3.5,0.4073342786,0.0000000000,0.5926657214,0.4073342786
+Over 223.5,total,OVER,223.5,0.4965070236,0.0000000000,0.5034929764,0.4965070236
+Under 223.5,total,UNDER,223.5,0.5034929764,0.0000000000,0.4965070236,0.5034929764
+<!-- END KIT_RECEIPT points_from_centre -->
+<!-- BEGIN ONECHAT_V1 MINI202611257E4F4FBD-G0007 -->
+format: ONECHAT_V1
+card_key: MINI202611257E4F4FBD-G0007
+sport: Basketball
+competition: NBA
+home: NY Knicks
+away: MIA Heat
+scheduled_start: 2026-11-28T11:00:00+11:00
+request_at: 2026-11-27T10:57:00+11:00
+research_start_at: 2026-11-27T11:02:17+11:00
+research_end_at: 2026-11-27T11:03:17+11:00
+not_started_source: https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/
+not_started_observed_at: 2026-11-27T11:02:54+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,HOME,-3.5,0.5926657214,,6.7723567008,UNMEASURED,https://www.nba.com/game/0022600064
+L1,HANDICAP,AWAY,3.5,0.4073342786,,-6.7723567008,UNMEASURED,https://www.nba.com/game/0022600064
+L2,TOTAL,OVER,223.5,0.4965070236,,223.4953055171,UNMEASURED,https://www.nba.com/game/0022600064
+L2,TOTAL,UNDER,223.5,0.5034929764,,223.4953055171,UNMEASURED,https://www.nba.com/game/0022600064
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,18,https://www.cbssports.com/nba/teams/NY/new-york-knicks/stats/,2026-11-27T11:02:54+11:00
+HOME,season_score_for_pg,109.6,https://www.cbssports.com/nba/teams/NY/new-york-knicks/stats/,2026-11-27T11:02:54+11:00
+HOME,season_score_against_pg,103.2,https://www.cbssports.com/nba/teams/NY/new-york-knicks/stats/,2026-11-27T11:02:54+11:00
+HOME,last5_score_for_pg,108.8,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,last5_score_against_pg,101,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,last10_score_for_pg,109.3,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,last10_score_against_pg,101.6,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,rest_days,1,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,back_to_back,NO,https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/,2026-11-27T11:02:54+11:00
+HOME,key_absences,Anunoby doubtful; Clarkson Drummond McBride questionable,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_05_00PM.pdf,2026-11-27T11:03:17+11:00
+HOME,lineup_confirmed,MISSING,not confirmed,
+HOME,venue,Madison Square Garden,https://www.nba.com/knicks/game/0022600064-heat-vs-knicks-new-york-ny-11-27-2026,2026-11-27T11:02:54+11:00
+HOME,travel_km,MISSING,not independently verified,
+HOME,opponent_strength,MISSING,not independently verified,
+HOME,opponent_strength_method,MISSING,not independently verified,
+HOME,availability_effect,MISSING,no measured effect,
+HOME,adjustment_basis,MISSING,not independently verified,
+HOME,last20_score_for_pg,MISSING,fewer than 20 season games,
+HOME,last20_score_against_pg,MISSING,fewer than 20 season games,
+AWAY,season_games,17,https://www.cbssports.com/nba/teams/MIA/miami-heat/stats/,2026-11-27T11:02:54+11:00
+AWAY,season_score_for_pg,119.7,https://www.cbssports.com/nba/teams/MIA/miami-heat/stats/,2026-11-27T11:02:54+11:00
+AWAY,season_score_against_pg,118.9,https://www.cbssports.com/nba/teams/MIA/miami-heat/stats/,2026-11-27T11:02:54+11:00
+AWAY,last5_score_for_pg,125.8,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,last5_score_against_pg,116.2,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,last10_score_for_pg,120.8,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,last10_score_against_pg,115.5,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,rest_days,1,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,back_to_back,NO,https://www.cbssports.com/nba/teams/MIA/miami-heat/schedule/,2026-11-27T11:02:54+11:00
+AWAY,key_absences,Antetokounmpo Wiggins probable; Donaldson Goldin out,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_05_00PM.pdf,2026-11-27T11:03:17+11:00
+AWAY,lineup_confirmed,MISSING,not confirmed,
+AWAY,venue,Madison Square Garden,https://www.nba.com/knicks/game/0022600064-heat-vs-knicks-new-york-ny-11-27-2026,2026-11-27T11:02:54+11:00
+AWAY,travel_km,MISSING,not independently verified,
+AWAY,opponent_strength,MISSING,not independently verified,
+AWAY,opponent_strength_method,MISSING,not independently verified,
+AWAY,availability_effect,MISSING,no measured effect,
+AWAY,adjustment_basis,MISSING,not independently verified,
+AWAY,last20_score_for_pg,MISSING,fewer than 20 season games,
+AWAY,last20_score_against_pg,MISSING,fewer than 20 season games,
+<!-- END ONECHAT_V1 MINI202611257E4F4FBD-G0007 -->
+<!-- END CANONICAL RESEARCH P-711 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-711 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-711. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-711); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-711 LOCAL-MINI202611257E4F4FBD-G0007 revision-1 -->
+### P-711 · Basketball/NBA Cup (0022600064) — MIA Heat @ NY Knicks · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI202611257E4F4FBD-G0007` · `NBA:0022600064`.
+- **Custody & timing:** `SEALED` (seal workflow run 45914521559 reported SEALED at `2026-11-27T00:04:33Z`; official scheduled start `2026-11-28T00:00:00Z`, so sealed 23h55m27s before it). Card research 2026-11-27T11:02:17+11:00 to 2026-11-27T11:03:17+11:00; not-started page observed 2026-11-27T11:02:54+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** MIA 31-29-26-22=108; NYK 21-23-35-26=105; box MIA 39x2+11+19=108, NYK 37x2+8+23=105. Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0007_7E4F_statmuse.html` (SHA-256 `f134e0c7ed1f40a1…`); Fox Sports NBA scores 27 Nov (score fields only) `fox_nba_2026-11-27.html` (SHA-256 `9c3aace4fa87e201…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2989 / -0.0489.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R1 | NY Knicks -3.5 | 0.5926657214 | UNAVAILABLE | **LOSS** | yes (rank 1) | home margin -3; home -3.5 -> -6.5 |
+| NOT_RANKED | MIA Heat +3.5 | 0.4073342786 | UNAVAILABLE | **WIN** | no | home margin -3; away +3.5 -> +6.5 |
+| NOT_RANKED | Total Over 223.5 | 0.4965070236 | UNAVAILABLE | **LOSS** | no | 213 < 223.5 |
+| R2 | Total Under 223.5 | 0.5034929764 | UNAVAILABLE | **WIN** | yes (rank 2) | 213 < 223.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** The owner's request carried the wrong date (27 Nov AEDT instead of 28 Nov), and the card was sealed 23h55m before the corrected tip. It used the injury report of 26 November, 17:00 EST: Anunoby doubtful; Clarkson, Drummond and McBride questionable. The chat's own later addendum (28 Nov, after the seal) read the 27 November 18:00 EST report: Anunoby, Clarkson, Drummond and McBride all OUT, Towns questionable. The sealed card could not use it. The Knicks shot 8 of 32 from three and turned the ball over 17 times to Miami's 10. Miami won 108-105. Rank 2 (Under 223.5, no direction) won with 213; rank 1 (Knicks −3.5) lost.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Knicks −3.5 (0.593, LOSS) = rank 1 · top total Under 223.5 (0.503, WIN) = rank 2 → one review.
+
+#### Deep loss review · P-711 · TOP_SIDE_AND_RANK_1 · Knicks −3.5 (`DLR-2026-11-29-009`)
+
+**1. Exact frozen claim.** L1 HANDICAP HOME −3.5, p = 0.592666; original kit PRIMARY, centre Knicks by 6.77, SD 15.1. Sealed 2026-11-27T00:04:33Z, 23h55m before the scheduled tip.
+**2. Verified outcome.** Miami 108-105, regulation (quarters 31-21, 29-23, 26-35, 22-26; sums and box checks pass). The Knicks lost by 3; −3.5 missed by 6.5.
+**3. Distribution check.** z = (−3 − 6.77)/15.1 = −0.65 (PIT 0.26). Row Brier 0.3513; log loss 0.898.
+**4. Error decomposition.** The centre carried four Knicks rotation players at full strength, three of them questionable and one doubtful, all four ruled out at tip. The card's own scenario of Knicks −3 points gave 0.514 cover, no direction.
+**5. Research audit, fact by fact.** Season and recent rates (CBS): consistent. Injury report of 26 Nov: TRUE as of its time, but 26 hours old at tip. Starting fives: MISSING. No market breach.
+**6. What decided the game.** Knicks 8/32 from three (25.0%) and 17 turnovers against Miami's 13 steals; Miami led 60-44 at half-time and held off a 35-26 Knicks third quarter.
+**7. Knowable at the cutoff?** At the card's cutoff, the four OUT rulings: NOT_KNOWABLE. They were knowable about an hour before tip. The card was written a day early because of the request's date error.
+**8. Process audit.** The card read the latest report available when it was written; nothing was hidden. The defect is timing: the seal was a day before the game, while availability for four rotation players was still open. Pricing four doubtful or questionable players at zero effect is the registered `UNMEASURED_AVAILABILITY_PRICED` pattern.
+**9. Verdict.** **ERROR (LATE_INFORMATION / process)**: the pick should not have been carded a day before tip with four rotation players unresolved. With them priced out, the row had no direction.
+**10. Cutoff-only counterfactual.** The card's own Knicks −3 scenario: P(Knicks −3.5) = 0.514.
+**11. Failure class and recurrence.** `LATE_INFORMATION`, alias `STALE_AVAILABILITY_REPORT` (the zero-effect pricing of the four players is the `UNMEASURED_AVAILABILITY_PRICED` pattern; the root cause is the stale report).
+**12. Correction.** v29.5 AVAIL-LATE: a card for a league with an official injury report is researched in the last three hours before the scheduled start from the latest official report, then sealed before first play. A request that arrives a day early is registered and waits. v29.5 AVAIL-SIZE: a doubtful or questionable top-rotation player is sized, not set to zero.
+**13. Matched wins.** Under 223.5 (rank 2, 0.503) won with 213: a coin flip, partly explained by the same absences.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-711 LOCAL-MINI202611257E4F4FBD-G0007 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-711 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-712 -->
+## P-712 — Soccer/Italy Serie A — Parma @ Frosinone · 2026-11-29 AEDT (scheduled 2026-11-28T14:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T14:00:00Z` (card header `2026-11-29T01:00:00+11:00`). Original `MINI20261129FROS7B21-G0001` (10787 B, SHA-256 `578eca79d09a25c9ad9d989579b65aee80acebcef95b3b071919748a11e21248`, source `archive/settled_minis_2026-11-29/MINI20261129FROS7B21/received/PREDICTION_MINI_RUNNING_LOG_MINI20261129FROS7B21.md (bytes between the G0001 card markers)`, seal `NOT_DROPPED`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+<!-- BEGIN CARD LOCAL-MINI20261129FROS7B21-G0001 -->
+# MINI20261129FROS7B21-G0001 — Frosinone vs Parma
+Research only, NOT_SEALED. Analyst primary; goals REFERENCE_ARITHMETIC_UNCALIBRATED; corners independent uncalibrated analyst scenario.
+
+Original request:
+```text
+Upcoming Soccer/Football Game: Frosinone vs Parma, Italy Serie A,
+Estimated Game Time Start: 29 November 2026, 1:00 AM AEDT (can be delayed so continue the process as normal)
+
+Combined First Half Goals: Over/Under 0.5 Goals;
+Combined Total Goals: Over/Under 2.5 Goals;
+Combined Total Corners: Over/Under 10.5 Corners;
+```
+
+Authority main 16b40c070761ae7425b74f174d4d18a386af47aa. Registration commit 25e597a88587b6b465b5e01503070198d32657bd, workflow 46151856011 completed success 2026-11-29T00:54:19+11:00. Research after registration readback; start second approximate, observations recorded at post-retrieval clock 2026-11-29T00:55:25+11:00 rather than precise per-page acquisition clocks. Fixture source https://www.frosinonecalcio.com/serie-a-enilive-2026-2027-anticipi-e-posticipi-dalla-13a-alla-19a-giornata/ confirms 28 Nov 15:00 CET = 29 Nov 01:00 AEDT. Sky pregame page showed scheduled kickoff without score. Eurosport match centre explicitly displayed Programmato, blank score and pregame lineups; headline 0-0 LIVE was a placeholder, no actual target play/outcome observed. Fixture discovery exposed incidental pre-registration historical data. Market and prediction search snippets ignored; source access rules not individually verified on every host. Card publication attempted but tool blocked; no final drop or seal confirmed. Do not backdate, overwrite or count as prospective.
+
+Season FRO 12 games 25 GF 20 GA, 6-2-4; PAR 12 games 10 GF 22 GA, 2-2-8. Last5 FRO 12/11, PAR 6/9; last10 FRO 22/19, PAR 10/19. FRO home 16/6 n6 and PAR away 5/9 n5. First half over .5 FRO 11/12, PAR 7/12. Full total over 2.5 FRO 7/12, PAR 8/12. Corner averages FRO 7.2 won/5.9 conceded, PAR 3.2/6.8. Home FRO 6.2/6.0, away PAR 3/8. Season corner over 10.5 FRO 9/12, PAR 6/12, home/away 4/6 and 4/5. Rounded xG/xGA FRO 1.7/2.0 PAR .9/2.0, not opponent-adjusted. Sources https://scoutspecialist.com/en/serie-a/frosinone, https://scoutspecialist.com/en/serie-a/parma, https://statsnext.com/serie-a/matches/2026-11-28-frosinone-vs-parma-3db62adb. Evidence.csv retains each prior score. Rest 5 and 6 full days respectively. Exact last10 first half and corner samples, travel/weather and L20 not verified.
+
+Confirmed XIs reported by Eurosport: FRO Palmisani; Oyono Calvani Monterisi Bracaglia; Calo Masini; Ghedjemis Schmid Kvernadze; Bobcek (4-2-3-1). PAR Daffara; Del Prato Troilo Ndiaye; Carboni Fabbian Nicolussi Caviglia Keita Cremaschi; Toure Elphege (3-5-2). Raimondo (8 goals) on bench, Birligea injured; PAR Romero injured. No measured player-specific effects. https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml; https://www.fotmob.com/matches/frosinone-vs-parma/3bs0pu.
+
+Original kit and full params verified Git blobs 367cfefecafbd69b0384e0cec064da5105a4c503 and 3d0c406b25c6f09e946974effab87db3dbca18. K.soccer_tb1_means and K.run soccer_from_means PRIMARY exact Soccer/Serie A row, 1940 development matches, k2, home edge .13, rho0, first half share .4398. FRO lambda 1.930021428571, PAR 1.192878571429, total 3.1229. Original corners parameters missing; separate NB mean 11.55, size 20 assumed not fitted. No numeric availability adjustment. Supplemental 200000 draws seed 20261129: over FH .74642 FT .604035 corners .56791. Sensitivity last5 .78166958/.67170712, venue .74128486/.59322390, xG .75536969/.62040326, FRO -0.35 .70462851/.52406146, -0.6 .67029977/.46204748. Corners over at mean10 .41524040, at 12.5 .64661361, size20; at 11.55 size10 .54114285, size50 .58616663. No joint corners/goals probability. Separate repository verifier not executed. No settlement.
+
+<!-- BEGIN KIT_RECEIPT soccer_from_means -->
+kit_version: SR-KIT-v24.15
+kit_sha256: 925aeecaa4fbae7fff0d91f30830cc953d00b165702bf303ba7e38102f8404f2
+params_sha256: 199e3ad7f8f6653ea3480571967b70c7b3b3810916094d3e85da6d9af9ff0d06
+phases_sha256: NOT_USED
+engine: soccer_from_means
+purpose: PRIMARY
+parameter_basis: TB-1-MD constants (Serie A)
+qualification: REFERENCE_ARITHMETIC_UNCALIBRATED
+input.competition: Soccer/Serie A
+input.lam_away: 1.192878571429
+input.lam_home: 1.930021428571
+input.lines: [{'label': 'first_half_total_OVER', 'family': 'first_half_total', 'side': 'OVER', 'line': 0.5}, {'label': 'first_half_total_UNDER', 'family': 'first_half_total', 'side': 'UNDER', 'line': 0.5}, {'label': 'total_OVER', 'family': 'total', 'side': 'OVER', 'line': 2.5}, {'label': 'total_UNDER', 'family': 'total', 'side': 'UNDER', 'line': 2.5}]
+input.purpose: PRIMARY
+rows:
+label,family,side,line,w,p,l,final_p
+first_half_total_OVER,first_half_total,OVER,0.5,0.7467685580,0.0000000000,0.2532314420,0.7467685580
+first_half_total_UNDER,first_half_total,UNDER,0.5,0.2532314420,0.0000000000,0.7467685580,0.2532314420
+total_OVER,total,OVER,2.5,0.6037736437,0.0000000000,0.3962263563,0.6037736437
+total_UNDER,total,UNDER,2.5,0.3962263563,0.0000000000,0.6037736437,0.3962263563
+<!-- END KIT_RECEIPT soccer_from_means -->
+
+<!-- BEGIN ONECHAT_V1 MINI20261129FROS7B21-G0001 -->
+format: ONECHAT_V1
+card_key: MINI20261129FROS7B21-G0001
+sport: Soccer
+competition: Italy Serie A
+home: Frosinone
+away: Parma
+scheduled_start: 2026-11-29T01:00:00+11:00
+request_at: 2026-11-29T00:52:00+11:00
+research_start_at: 2026-11-29T00:54:20+11:00
+research_end_at: 2026-11-29T00:55:25+11:00
+not_started_source: https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+not_started_observed_at: 2026-11-29T00:55:25+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,PERIOD,OVER,0.5,0.7467685580,,1.37345142,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+L1,PERIOD,UNDER,0.5,0.2532314420,,1.37345142,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+L2,TOTAL,OVER,2.5,0.6037736437,,3.12290000,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+L2,TOTAL,UNDER,2.5,0.3962263563,,3.12290000,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+L3,CORNERS,OVER,10.5,0.5658008303,,11.55000000,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+L3,CORNERS,UNDER,10.5,0.4341991697,,11.55000000,UNMEASURED,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,12,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,season_score_for_pg,2.0833333333333335,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,season_score_against_pg,1.6666666666666667,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,last5_score_for_pg,2.4,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,last5_score_against_pg,2.2,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,last10_score_for_pg,2.2,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,last10_score_against_pg,1.9,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,last10_first_half_goals_pg,MISSING,exact window unavailable,
+HOME,last10_corners_for_pg,MISSING,exact window unavailable,
+HOME,last10_corners_against_pg,MISSING,exact window unavailable,
+HOME,rest_days,5,https://scoutspecialist.com/en/serie-a/frosinone,2026-11-29T00:55:25+11:00
+HOME,key_absences,Birligea injured; Raimondo on bench,https://www.fotmob.com/matches/frosinone-vs-parma/3bs0pu,2026-11-29T00:55:25+11:00
+HOME,lineup_confirmed,YES,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml,2026-11-29T00:55:25+11:00
+HOME,venue,Stadio Benito Stirpe,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml,2026-11-29T00:55:25+11:00
+HOME,travel_km,MISSING,not independently measured or verified,
+HOME,opponent_strength,MISSING,not independently measured or verified,
+HOME,opponent_strength_method,MISSING,not independently measured or verified,
+HOME,availability_effect,MISSING,not independently measured or verified,
+HOME,adjustment_basis,MISSING,not independently measured or verified,
+HOME,last20_score_for_pg,MISSING,exact window unavailable,
+HOME,last20_score_against_pg,MISSING,exact window unavailable,
+AWAY,season_games,12,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,season_score_for_pg,0.8333333333333334,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,season_score_against_pg,1.8333333333333333,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,last5_score_for_pg,1.2,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,last5_score_against_pg,1.8,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,last10_score_for_pg,1,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,last10_score_against_pg,1.9,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,last10_first_half_goals_pg,MISSING,exact window unavailable,
+AWAY,last10_corners_for_pg,MISSING,exact window unavailable,
+AWAY,last10_corners_against_pg,MISSING,exact window unavailable,
+AWAY,rest_days,6,https://scoutspecialist.com/en/serie-a/parma,2026-11-29T00:55:25+11:00
+AWAY,key_absences,Romero injured,https://www.fotmob.com/matches/frosinone-vs-parma/3bs0pu,2026-11-29T00:55:25+11:00
+AWAY,lineup_confirmed,YES,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml,2026-11-29T00:55:25+11:00
+AWAY,venue,Stadio Benito Stirpe,https://www.eurosport.it/calcio/serie-a/2026-2027/frosinone-parma_mtc21874317/live-commentary.shtml,2026-11-29T00:55:25+11:00
+AWAY,travel_km,MISSING,not independently measured or verified,
+AWAY,opponent_strength,MISSING,not independently measured or verified,
+AWAY,opponent_strength_method,MISSING,not independently measured or verified,
+AWAY,availability_effect,MISSING,not independently measured or verified,
+AWAY,adjustment_basis,MISSING,not independently measured or verified,
+AWAY,last20_score_for_pg,MISSING,exact window unavailable,
+AWAY,last20_score_against_pg,MISSING,exact window unavailable,
+<!-- END ONECHAT_V1 MINI20261129FROS7B21-G0001 -->
+
+<!-- END CARD LOCAL-MINI20261129FROS7B21-G0001 -->
+<!-- END CANONICAL RESEARCH P-712 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-712 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-712. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-712); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-712 LOCAL-MINI20261129FROS7B21-G0001 revision-1 -->
+### P-712 · Soccer/Italy Serie A — Parma @ Frosinone · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI20261129FROS7B21-G0001` · `REQ:soccer:italy-serie-a:frosinone:parma:2026-11-28T1400Z`.
+- **Custody & timing:** `NOT_DROPPED`: request registered (workflow 46151856011, 00:54:19 AEDT); the chat's publication tool was blocked, so the card exists only in the owner-supplied mini log. Research 00:54:20 to 00:55:25 AEDT. Owner clarification in the mini log: include in descriptive performance, separate from the sealed cohort. Research only.
+- **Verified final (A (score) / B (half-time, corners)):** HT 0-0; FT 3-0 (Bobcek 55, 61; third goal 79); corners 10-5=15 (first half 4-4, second half 6-1; sum check). Decision: 90 minutes.
+- **Sources & captures:** FotMob match `G0001_FROS_fotmob.html` (SHA-256 `d064c29124bcaa5f…`); StatMuse FC (final score only) `G0001_FROS_statmuse_fc.html` (SHA-256 `9277f77555576171…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 PERIOD FIRST_HALF / FIRST_HALF_INCL_STOPPAGE; L2 TOTAL FULL_MATCH / REGULATION_90; L3 CORNERS FULL_MATCH / REGULATION_90. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.3011 / -0.0511.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R1 | First-half goals Over 0.5 | 0.7467685580 | UNAVAILABLE | **LOSS** | yes (rank 1) | 0 < 0.5 |
+| NOT_RANKED | First-half goals Under 0.5 | 0.2532314420 | UNAVAILABLE | **WIN** | no | 0 < 0.5 |
+| R2 | Total Over 2.5 | 0.6037736437 | UNAVAILABLE | **WIN** | yes (rank 2) | 3 > 2.5 |
+| NOT_RANKED | Total Under 2.5 | 0.3962263563 | UNAVAILABLE | **LOSS** | no | 3 > 2.5 |
+| R3 | Total corners Over 10.5 | 0.5658008303 | UNAVAILABLE | **WIN** | no | 15 > 10.5 |
+| NOT_RANKED | Total corners Under 10.5 | 0.4341991697 | UNAVAILABLE | **LOSS** | no | 15 > 10.5 |
+
+Ranks are the registered rule computed on the card, not registered ranks.
+
+**R1–R12 retrospective:** Research only: the chat could not publish the card (tool blocked), so it was never dropped or sealed. The owner asked for it to count in descriptive performance. The Serie A kit row put the first-half goal rate at 1.37 (share 0.44 of 3.12). The first half finished 0-0: Frosinone had 22 shots in the match to Parma's 14. Bobček scored at 55 and 61 and a third goal came at 79, so the Over 2.5 (rank 2) won with 3 goals. Corners were 10-5 = 15, so the corners Over (rank 3) won as well. FotMob's own clock gives the first half starting at 15:02:12 CET (about 01:02 AEDT), after the card's research ended at 00:55:25; that is not an official capture.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side none · top total Over 2.5 (0.604, WIN) · rank 1 first-half Over 0.5 (0.747, LOSS) → one review.
+
+#### Deep loss review · P-712 · RANK_1 · First-half goals Over 0.5 (`DLR-2026-11-29-010`)
+
+**1. Exact frozen claim.** L1 PERIOD OVER 0.5, first half including stoppage time, p = 0.746769; Poisson, first-half rate 1.373 (kit share 0.4398 of total 3.123). Not sealed.
+**2. Verified outcome.** 0-0 at half-time (FotMob events; goals at 55, 61 and 79). Evidence B for the half-time score: FotMob only; StatMuse FC confirms 3-0 at full time.
+**3. Distribution check.** The card gave a goalless first half 25.3%. It happened. Row Brier 0.5577 against 0.25; log loss 1.374 against 0.693.
+**4. Error decomposition.** The centre (3.12 goals) was close to the outcome (3): the full-match model was right and the half split was not. Season first-half overs were 11 of 12 for Frosinone and 7 of 12 for Parma; the card's 0.747 sits below the simple average of those (0.75), so it was not overreaching.
+**5. Research audit.** Season and venue scoring: from scoutspecialist and statsnext, as cited. Confirmed XIs: from Eurosport, TRUE. Raimondo (8 goals) on the bench: TRUE per the card. No market breach.
+**6. What decided the game.** A goalless first half with corners 4-4; Frosinone's three goals all came after 55 minutes. Parma had scored 10 goals in 12 games.
+**7. Knowable at the cutoff?** NOT_KNOWABLE.
+**8. Process audit.** The first-half row and the full-time row share one goal process; they were priced from one model (coherent). The `FIRST_HALF_GOAL_OVERSELECTION` class exists in the register for this pattern; this is its first registered review.
+**9. Verdict.** **VARIANCE**: a 25% outcome. The number was a fair reading of the inputs.
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE.
+**11. Failure class and recurrence.** `FIRST_HALF_GOAL_OVERSELECTION` (1 review).
+**12. Correction.** NO_CHANGE.
+**13. Matched wins.** Over 2.5 (rank 2) and corners Over (rank 3) won from the same process; together with the loss they are consistent with a calibrated goal model, one game is not evidence either way.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-712 LOCAL-MINI20261129FROS7B21-G0001 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-712 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-713 -->
+## P-713 — Basketball/NBA (0022600298) — BKN Nets @ CHA Hornets · 2026-11-29 AEDT (scheduled 2026-11-28T23:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T23:00:00Z` (card header `2026-11-29T10:00:00+11:00`). Original `MINI20261129FROS7B21-G0002` (9903 B, SHA-256 `68553ad55ec171d4495336d7dd22b41130c6ac05c96e82f9b72d703b82ec267c`, source `archive/settled_minis_2026-11-29/MINI20261129FROS7B21/sealed/MINI20261129FROS7B21-G0002.md`, seal `SEALED` at `2026-11-28T22:53:24Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI20261129FROS7B21-G0002 — Brooklyn Nets at Charlotte Hornets
+ANALYST_PRIMARY_V1 / REFERENCE_ARITHMETIC_UNCALIBRATED. Authority pinned 16b40c070761ae7425b74f174d4d18a386af47aa. Registered NBA:0022600298; Charlotte home, Spectrum Center, Nov 28 18:00 EST / Nov 29 10:00 AEDT. Registration f5257bcc28b4bfa8d2af34497e17d3af29705f2c, workflow 46198515358 passed 09:49:40 AEDT. Research after green workflow; clock checks 09:49:51, 09:50:15, 09:51:34; timestamps are post-retrieval observations rather than per-page acquisition times. StatMuse exact event preview at https://www.statmuse.com/nba/game/11-28-2026-bkn-at-cha-78859 had pregame team records and no game score; previous schedule explicitly showed upcoming, FOX schedule showed scheduled time. No target live/final score observed. Pre-registration fixture search and cached schedule included incidental sporting information and market/prediction fields, which were not used in calculation. Later match preview also exposed market fields; inputs use only prior sporting scores. Source-access registry read; freshness of all robots rules not independently checked.
+CHA 4-13, 1715 PF/1881 PA in 17 games; BKN 4-14, 1983 PF/2145 PA in 18 games. Sources https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season and https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027. CHA chronological score pairs (PF:PA): 110:103;81:128;115:110;110:103;89:97;79:95;104:109;91:124;104:114;80:119;124:112;96:101;105:113;114:118;97:111;111:117;105:107. BKN: 103:110;121:125;109:136;124:125;94:110;98:90;90:103;114:104;121:124;93:130;145:111;110:129;123:135;107:137;111:113;116:142;104:97;100:124. L5 totals CHA 532/566 BKN 538/613; L10 CHA 1027/1136 BKN1130/1242. Charlotte lost six straight. Brooklyn 1-4 last five and 2-8 last ten. H2H Oct21 CHA110-103 and Nov4 BKN114-104. Charlotte last played Nov25, 2 full rest days. BKN played Nov27 at Toronto, back-to-back away, no independently measured travel distance. Raw ORtg/DRtg/pace CHA 106.0/116.3/94.56 BKN111.6/120.7/98.15, https://www.statmuse.com/nba/ask/hornets-offensive-rating-defensive-rating-and-pace-this-season and https://www.statmuse.com/nba/ask/bk-nets-offensive-and-defensive-rating-pace-this-season. No verified opponent-adjusted efficiencies, complete L20 or starting five. NBA official 4:45pm injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf shows CHA Knueppel and Schroder out, Allen probable, Kalkbrenner available; BKN Traore and Wagner out, plus assignment/two-way absences. No confirmed quantified availability effect or fatigue correction; sensitivity only.
+Original sr_kit.py and parameter CSV Git blobs 367cfefecafbd69b0384e0cec064da5105a4c503 and 3d0c406b25c6f09e946974effab87db3dbca18 verified. Exact K.tb2_centre and K.run points_from_centre NBA row PRIMARY, regulation total213.549210526316 margin1.073157894737. Final mean total214.1893770107771 margin1.076329010183281, CHA107.63285301048019 BKN106.5565240002969; 80% total interval189-240. CHA outright .5285791322. MC from original final grid 200000 seed20261129: CHA-6.5 .36255 BKN+6.5 .63745 O212.5 .531615 U .468385. Sensitivities (BKN cover, over): L5 .4688028662/.7132371464, L10 .6154140021/.7488831236, home/away .7133611798/.6400915605, BKN -3 points .5609552894/.4701324328, CHA -3 .7092616298/.4704248955, both -3 .6376973074/.4103419605, BKN -6 .4818613762/.4092140707, simple pace/efficiency arithmetic mean .6362234130/.6396647316. Raw efficiencies not opponent-adjusted. No strong robust direction; full sample preferred for stability; L5 reverses handicap. No measured injury correction. Separate verifier not run. Direct drop without preflight. No settlement.
+<!-- BEGIN KIT_RECEIPT points_from_centre -->
+kit_version: SR-KIT-v24.15
+kit_sha256: 925aeecaa4fbae7fff0d91f30830cc953d00b165702bf303ba7e38102f8404f2
+params_sha256: 199e3ad7f8f6653ea3480571967b70c7b3b3810916094d3e85da6d9af9ff0d06
+phases_sha256: NOT_USED
+engine: points_from_centre
+purpose: PRIMARY
+parameter_basis: TB-1-MD constants (NBA)
+qualification: REFERENCE_ARITHMETIC_UNCALIBRATED
+input.competition: Basketball/NBA
+input.lines: [{'label': 'CHA -6.5', 'family': 'handicap', 'side': 'HOME', 'line': -6.5}, {'label': 'BKN +6.5', 'family': 'handicap', 'side': 'AWAY', 'line': 6.5}, {'label': 'Over 212.5', 'family': 'total', 'side': 'OVER', 'line': 212.5}, {'label': 'Under 212.5', 'family': 'total', 'side': 'UNDER', 'line': 212.5}]
+input.margin: 1.073157894737
+input.purpose: PRIMARY
+input.total: 213.549210526316
+rows:
+label,family,side,line,w,p,l,final_p
+CHA -6.5,handicap,HOME,-6.5,0.3623102385,0.0000000000,0.6376897615,0.3623102385
+BKN +6.5,handicap,AWAY,6.5,0.6376897615,0.0000000000,0.3623102385,0.6376897615
+Over 212.5,total,OVER,212.5,0.5313840639,0.0000000000,0.4686159361,0.5313840639
+Under 212.5,total,UNDER,212.5,0.4686159361,0.0000000000,0.5313840639,0.4686159361
+<!-- END KIT_RECEIPT points_from_centre -->
+<!-- BEGIN ONECHAT_V1 MINI20261129FROS7B21-G0002 -->
+format: ONECHAT_V1
+card_key: MINI20261129FROS7B21-G0002
+sport: Basketball
+competition: NBA
+home: CHA Hornets
+away: BKN Nets
+scheduled_start: 2026-11-29T10:00:00+11:00
+request_at: 2026-11-29T09:47:00+11:00
+research_start_at: 2026-11-29T09:49:51+11:00
+research_end_at: 2026-11-29T09:51:34+11:00
+not_started_source: https://www.statmuse.com/nba/game/11-28-2026-bkn-at-cha-78859
+not_started_observed_at: 2026-11-29T09:51:34+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,AWAY,6.5,0.6376897615,,-1.0763290102,UNMEASURED,https://www.nba.com/game/bkn-vs-cha-0022600298
+L1,HANDICAP,HOME,-6.5,0.3623102385,,1.0763290102,UNMEASURED,https://www.nba.com/game/bkn-vs-cha-0022600298
+L2,TOTAL,OVER,212.5,0.5313840639,,214.1893770108,UNMEASURED,https://www.nba.com/game/bkn-vs-cha-0022600298
+L2,TOTAL,UNDER,212.5,0.4686159361,,214.1893770108,UNMEASURED,https://www.nba.com/game/bkn-vs-cha-0022600298
+
+FACTS
+side,field,value,source,observed_at
+HOME,season_games,17,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,season_score_for_pg,100.88235294117646,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,season_score_against_pg,110.6470588235294,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,last5_score_for_pg,106.4,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,last5_score_against_pg,113.2,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,last10_score_for_pg,102.7,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,last10_score_against_pg,113.6,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,rest_days,2,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,back_to_back,NO,https://www.statmuse.com/nba/ask/charlotte-hornets-game-log-this-season,2026-11-29T09:50:15+11:00
+HOME,key_absences,Knueppel and Schroder out; Allen probable,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf,2026-11-29T09:50:15+11:00
+HOME,lineup_confirmed,MISSING,not confirmed,
+HOME,venue,Spectrum Center,https://www.statmuse.com/nba/game/11-28-2026-bkn-at-cha-78859,2026-11-29T09:51:34+11:00
+HOME,travel_km,MISSING,not independently verified,
+HOME,opponent_strength,MISSING,not independently verified,
+HOME,opponent_strength_method,MISSING,not independently verified,
+HOME,availability_effect,MISSING,no measured player effect,
+HOME,adjustment_basis,MISSING,not independently verified,
+HOME,last20_score_for_pg,MISSING,fewer than 20 current season games,
+HOME,last20_score_against_pg,MISSING,fewer than 20 current season games,
+AWAY,season_games,18,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,season_score_for_pg,110.16666666666667,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,season_score_against_pg,119.16666666666667,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,last5_score_for_pg,107.6,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,last5_score_against_pg,122.6,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,last10_score_for_pg,113,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,last10_score_against_pg,124.2,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,rest_days,0,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,back_to_back,YES,https://www.statmuse.com/nba/team/2026-27-brooklyn-nets-33/schedule/2027,2026-11-29T09:50:15+11:00
+AWAY,key_absences,Traore and Wagner out,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf,2026-11-29T09:50:15+11:00
+AWAY,lineup_confirmed,MISSING,not confirmed,
+AWAY,venue,Spectrum Center,https://www.statmuse.com/nba/game/11-28-2026-bkn-at-cha-78859,2026-11-29T09:51:34+11:00
+AWAY,travel_km,MISSING,not independently verified,
+AWAY,opponent_strength,MISSING,not independently verified,
+AWAY,opponent_strength_method,MISSING,not independently verified,
+AWAY,availability_effect,MISSING,no measured player effect,
+AWAY,adjustment_basis,MISSING,not independently verified,
+AWAY,last20_score_for_pg,MISSING,fewer than 20 current season games,
+AWAY,last20_score_against_pg,MISSING,fewer than 20 current season games,
+<!-- END ONECHAT_V1 MINI20261129FROS7B21-G0002 -->
+<!-- END CANONICAL RESEARCH P-713 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-713 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-713. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-713); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-713 LOCAL-MINI20261129FROS7B21-G0002 revision-1 -->
+### P-713 · Basketball/NBA (0022600298) — BKN Nets @ CHA Hornets · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI20261129FROS7B21-G0002` · `NBA:0022600298`.
+- **Custody & timing:** `SEALED` (seal workflow run 46198825438 reported SEALED at `2026-11-28T22:53:24Z`; official scheduled start `2026-11-28T23:00:00Z`, so sealed 6m36s before it). Card research 2026-11-29T09:49:51+11:00 to 2026-11-29T09:51:34+11:00; not-started page observed 2026-11-29T09:51:34+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** BKN 39-34-23-22=118; CHA 21-29-38-28=116; box BKN 43x2+17+15=118, CHA 40x2+11+25=116. Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0002_FROS_statmuse.html` (SHA-256 `c299a172ecfd2db4…`); Fox Sports NBA scores 28 Nov (score fields only) `fox_nba_2026-11-28.html` (SHA-256 `907fb1e0710ebfe6…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.1754 / +0.0746.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| R1 | BKN Nets +6.5 | 0.6376897615 | UNAVAILABLE | **WIN** | yes (rank 1) | home margin -2; away +6.5 -> +8.5 |
+| NOT_RANKED | CHA Hornets -6.5 | 0.3623102385 | UNAVAILABLE | **LOSS** | no | home margin -2; home -6.5 -> -8.5 |
+| R2 | Total Over 212.5 | 0.5313840639 | UNAVAILABLE | **WIN** | yes (rank 2) | 234 > 212.5 |
+| NOT_RANKED | Total Under 212.5 | 0.4686159361 | UNAVAILABLE | **LOSS** | no | 234 > 212.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** Original kit PRIMARY (NBA row): Charlotte by 1.08 at home, total 214.2. Brooklyn, on the road on a back-to-back, won 118-116: 43 of 80 from the field and 17 of 39 from three, leading 73-50 at half-time. Both ranked rows won: Brooklyn +6.5 (0.638) by 8.5 points and Over 212.5 (0.531, no direction) with 234. The card's last-five scenario reversed the handicap, and the card said no robust direction existed. A win does not make the 0.638 a strong number. No deep review is triggered.
+
+<!-- END SETTLEMENT P-713 LOCAL-MINI20261129FROS7B21-G0002 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-713 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-714 -->
+## P-714 — Ice Hockey/NHL (2026020423) — NY Islanders @ PHI Flyers · 2026-11-29 AEDT (scheduled 2026-11-29T00:30:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T00:30:00Z` (card header `2026-11-29T11:37:00+11:00`). Original `MINI20261129T0949A-G0001` (8836 B, SHA-256 `b92468881304bdb8dfc83b5ba7d308a8f7e39380182842d4591276e3c9ddcae5`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0001.md`, seal `SEALED` at `2026-11-29T00:25:02Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI20261129T0949A-G0001 — NY Islanders at PHI Flyers
+
+Method v29.4; ONE-CHAT-v3; SR-KIT-v24.15 Ice Hockey/NHL (reviewed alias, USABLE_DEVELOPMENT, REFERENCE_ARITHMETIC_UNCALIBRATED). Main receipt 16b40c070761ae7425b74f174d4d18a386af47aa. Request commit ab333250f20e4e794e75579ebbf5509e5b849824; green registration workflow 46205975027 observed before formal forecast work.
+
+Official date Nov 28 2026 19:30 EST (Nov 29 11:30 AEDT). Registered original estimated time 11:37 AEDT retained unchanged. NHL native game 2026020423 discovered after registration; request-derived event ID retained. Official club page listed fixture among upcoming home games at observation. Gamecenter result source https://www.nhl.com/gamecenter/nyi-vs-phi/2026/11/28/2026020423. No game outcome or live score seen.
+
+Both teams on back-to-back; Islanders 12-8-5, Flyers 10-12-6. Season GF/GA rates NYI 3.00/2.80, PHI 2.68/3.43 from Flyers official preview. Islanders four games in six days; Flyers three in four; no separately quantified fatigue adjustment. Goaltending matchup Sorokin (.917) versus Woll (.887); club preview names starters, NHL lineup report projected. Pulock/Palmieri/Romanov absent for NYI; Grebenkin/Tippett absent PHI. Michkov returns. No measured absence effect. Recent form partial: NYI five-game 2-2-1, 11 goals scored and 15 conceded per dated StatMuse search listing; PHI six wins in last ten from club preview; full L10 and L20 scoring not verified because snapshots inconsistent. No fabricated opponent-strength or availability adjustments. No frozen sporting comparator; missing baseline retained.
+
+Calculation: independent Python reproduction of the kit's TB-1 mean arithmetic and hockey regulation Poisson tie-bonus routine, not execution of the actual sr_kit.py module. League mean total 6.23, k=2, home edge .21, OT-decision share .7159; shrink season rates by two league prior games. Regulation expected home 2.871166667, away 3.103759259; regulation total 5.974925926; tie probability .166336485. In ties home overtime chance proportional to regulation rates, shootout .5, winner credited one goal. Exact enumeration to 30 goals per side (negligible omitted mass), expected final combined 6.141262411. HOME .460590484, AWAY .539409516, OVER .550284514, UNDER .449715486. No Monte Carlo needed for this exact grid. No extra availability adjustment. Probabilities are weak reference estimates, no qualifying strong selection; abstain below .65. Ranked descriptive: OVER, AWAY, HOME, UNDER.
+
+Integrity limitations: initial official schedule discovery before registration surfaced incidental pregame preview snippets; these were not intentionally opened for forecasting until green registration and were re-observed after registration. A later search result snippet displayed a market price incidentally; it was ignored and not used or opened. The source access snapshot is dated/expired; full host refresh not performed. Official club page shows this as an upcoming game but search/cache rendering may not be real-time; French gamecenter direct open failed. Native ID not available at registration, so request-derived identity used. These limitations should be assessed at intake; no claim of fully clean prospective eligibility. No target game result seen.
+
+<!-- BEGIN ONECHAT_V1 MINI20261129T0949A-G0001 -->
+format: ONECHAT_V1
+card_key: MINI20261129T0949A-G0001
+sport: Ice Hockey
+competition: NHL Regular Season
+home: PHI Flyers
+away: NY Islanders
+scheduled_start: 2026-11-29T11:37:00+11:00
+request_at: 2026-11-29T11:20:00+11:00
+research_start_at: 2026-11-29T11:22:10+11:00
+research_end_at: 2026-11-29T11:23:23+11:00
+not_started_source: https://www.nhl.com/flyers/
+not_started_observed_at: 2026-11-29T11:23:23+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,WINNER,HOME,,0.460590484,,-0.232592593,UNMEASURED,https://www.nhl.com/gamecenter/nyi-vs-phi/2026/11/28/2026020423
+L1,WINNER,AWAY,,0.539409516,,0.232592593,UNMEASURED,https://www.nhl.com/gamecenter/nyi-vs-phi/2026/11/28/2026020423
+L2,TOTAL,OVER,5.5,0.550284514,,6.141262411,UNMEASURED,https://www.nhl.com/gamecenter/nyi-vs-phi/2026/11/28/2026020423
+L2,TOTAL,UNDER,5.5,0.449715486,,6.141262411,UNMEASURED,https://www.nhl.com/gamecenter/nyi-vs-phi/2026/11/28/2026020423
+
+FACTS
+side,field,value,source,observed_at
+"HOME","season_games","28","https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-preview-november-28-2026","2026-11-29T11:22:10+11:00"
+"HOME","season_score_for_pg","2.68","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","season_score_against_pg","3.43","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","last10_score_for_pg","MISSING","Dated complete latest ten-game scoring series not verified; search snapshots conflict",""
+"HOME","last10_score_against_pg","MISSING","Dated complete latest ten-game series not verified; search snapshots conflict",""
+"HOME","rest_days","0","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","back_to_back","YES","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","starting_goalie_confirmed","Joseph Woll; club preview names starter; league projected lineup","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","starting_goalie_save_pct","0.887","https://www.nhl.com/fr/gamecenter/nyi-vs-phi/2026/11/28/2026020423","2026-11-29T11:22:10+11:00"
+"HOME","key_absences","Nikita Grebenkin; Owen Tippett","https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-preview-november-28-2026","2026-11-29T11:22:10+11:00"
+"HOME","venue","Xfinity Mobile Arena","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"HOME","travel_km","MISSING","Exact travel distance not verified",""
+"HOME","opponent_strength","MISSING","No verified opponent-adjusted estimate",""
+"HOME","opponent_strength_method","MISSING","No verified opponent-adjusted estimate",""
+"HOME","availability_effect","MISSING","No measured causal with-without effect",""
+"HOME","adjustment_basis","MISSING","No independently measured adjustment; season-rate reference retained",""
+"HOME","last20_score_for_pg","MISSING","Current complete twenty-game history not verified",""
+"HOME","last20_score_against_pg","MISSING","Current complete twenty-game history not verified",""
+"AWAY","season_games","25","https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-preview-november-28-2026","2026-11-29T11:22:10+11:00"
+"AWAY","season_score_for_pg","3","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","season_score_against_pg","2.8","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","last10_score_for_pg","MISSING","Dated complete latest ten-game scoring series not verified; search snapshots conflict",""
+"AWAY","last10_score_against_pg","MISSING","Dated complete latest ten-game series not verified; search snapshots conflict",""
+"AWAY","rest_days","0","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","back_to_back","YES","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","starting_goalie_confirmed","Ilya Sorokin; club preview names starter; league projected lineup","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","starting_goalie_save_pct","0.917","https://www.nhl.com/fr/gamecenter/nyi-vs-phi/2026/11/28/2026020423","2026-11-29T11:22:10+11:00"
+"AWAY","key_absences","Ryan Pulock; Kyle Palmieri; Alexander Romanov","https://www.nhl.com/news/new-york-islanders-philadelphia-flyers-game-preview-november-28-2026","2026-11-29T11:22:10+11:00"
+"AWAY","venue","Xfinity Mobile Arena","https://www.nhl.com/flyers/news/rav4-things-flyers-vs-islanders-x6597","2026-11-29T11:22:10+11:00"
+"AWAY","travel_km","MISSING","Exact travel distance not verified",""
+"AWAY","opponent_strength","MISSING","No verified opponent-adjusted estimate",""
+"AWAY","opponent_strength_method","MISSING","No verified opponent-adjusted estimate",""
+"AWAY","availability_effect","MISSING","No measured causal with-without effect",""
+"AWAY","adjustment_basis","MISSING","No independently measured adjustment; season-rate reference retained",""
+"AWAY","last20_score_for_pg","MISSING","Current complete twenty-game history not verified",""
+"AWAY","last20_score_against_pg","MISSING","Current complete twenty-game history not verified",""
+<!-- END ONECHAT_V1 MINI20261129T0949A-G0001 -->
+<!-- END CANONICAL RESEARCH P-714 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-714 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-714. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-714); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-714 LOCAL-MINI20261129T0949A-G0001 revision-1 -->
+### P-714 · Ice Hockey/NHL (2026020423) — NY Islanders @ PHI Flyers · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI20261129T0949A-G0001` · `REQ:ice-hockey:nhl-regular-season:phi-flyers:ny-islanders:2026-11-29T0037Z`.
+- **Custody & timing:** `SEALED` (seal workflow run 46206211244 reported SEALED at `2026-11-29T00:25:02Z`; official scheduled start `2026-11-29T00:30:00Z`, so sealed 4m58s before it). Card research 2026-11-29T11:22:10+11:00 to 2026-11-29T11:23:23+11:00; not-started page observed 2026-11-29T11:23:23+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** NYI 0-2-0=2; PHI 0-0-1=1 (period sum). Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0001_T0949A_statmuse.html` (SHA-256 `b37699053fe0fc44…`); Fox Sports box score `G0001_T0949A_fox.html` (SHA-256 `ae87a96c46531f78…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 WINNER FULL_GAME / FULL_GAME_INCL_OT_SO; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT_SO. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2575 / -0.0075.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | PHI Flyers to win (incl. OT/SO) | 0.460590484 | UNAVAILABLE | **LOSS** | no | home margin -1; home +0 -> -1 |
+| R2 | NY Islanders to win (incl. OT/SO) | 0.539409516 | UNAVAILABLE | **WIN** | yes (rank 2) | home margin -1; away +0 -> +1 |
+| R1 | Total Over 5.5 | 0.550284514 | UNAVAILABLE | **LOSS** | yes (rank 1) | 3 < 5.5 |
+| NOT_RANKED | Total Under 5.5 | 0.449715486 | UNAVAILABLE | **WIN** | no | 3 < 5.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** Both teams were on the second night of a back-to-back, Sorokin (.917) faced Woll (.887), and the card priced Over 5.5 at 0.550 (rank 1) and the Islanders at 0.539 (rank 2). The Islanders won 2-1 in regulation (goals by Maccelli and Schenn in the second period; York in the third). Three goals: the Over lost and the Islanders won. The card was sealed 4m58s before the scheduled start (19:30 EST); first play unverified.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Islanders (0.539, WIN) = rank 2 · top total Over 5.5 (0.550, LOSS) = rank 1 → one review.
+
+#### Deep loss review · P-714 · TOP_TOTAL_AND_RANK_1 · Over 5.5 goals (`DLR-2026-11-29-011`)
+
+**1. Exact frozen claim.** L2 TOTAL OVER 5.5 including OT/SO, p = 0.550285; exact grid, final mean 6.14. Independent reproduction of the kit arithmetic (module not executed).
+**2. Verified outcome.** Islanders 2-1 (periods 0-0, 2-0, 0-1; StatMuse and Fox agree). 3 goals.
+**3. Distribution check.** Under a Poisson total of mean 6.14, P(total ≤ 3) is about 0.14. Row Brier 0.3028; log loss 0.800.
+**4. Error decomposition.** The league mean (6.23) and season rates set the centre; both teams' back-to-back and the goaltending gap were noted but not sized. Philadelphia's 2.68 goals a game is low.
+**5. Research audit.** Records, GF/GA rates, starters, absences: as cited from club and NHL pages. No breach (one incidental price snippet, disclosed and ignored).
+**6. What decided the game.** Sixty minutes with three goals; both goalies held.
+**7. Knowable at the cutoff?** Both back-to-backs: KNOWABLE, no measured size. The low score: NOT_KNOWABLE.
+**8. Process audit.** A 0.550 number at the edge of no direction, ranked first. Back-to-back fatigue on both sides points to fewer goals, not more; the card left it at zero. This repeats `BACK_TO_BACK_FATIGUE_TOTAL_OVER` (P-694).
+**9. Verdict.** **MIXED**: REGIME_IGNORED (fatigue unsized) and VARIANCE (a 14% low-score outcome).
+**10. Cutoff-only counterfactual.** NOT_ASSESSABLE: no measured back-to-back effect row.
+**11. Failure class and recurrence.** `REGIME_IGNORED`, alias `BACK_TO_BACK_FATIGUE_TOTAL_OVER` (now 2 reviews: P-694, P-714).
+**12. Correction.** v29.5 SENS-FLIP: the card's narrative now states each row whose lean flips under a declared scenario, back-to-back included. A measured back-to-back effect row is in the v30.0 list.
+**13. Matched wins.** Islanders (rank 2, 0.539) won 2-1: a coin-flip win.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-714 LOCAL-MINI20261129T0949A-G0001 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-714 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-715 -->
+## P-715 — Basketball/NBA — OKC Thunder @ MIL Bucks · 2026-11-29 AEDT (scheduled 2026-11-29T01:00:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T01:00:00Z` (card header `2026-11-29T12:00:00+11:00`). Original `MINI20261129T0949A-G0003` (7712 B, SHA-256 `916187e943018bac32dfd0630244f58e5dc5e255da5121faca2bcc3253a0d08e`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0003.md`, seal `SEALED` at `2026-11-29T01:01:05Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI20261129T0949A-G0003 — Oklahoma City at Milwaukee
+v29.4 / ONE-CHAT-v3. Main receipt 16b40c070761ae7425b74f174d4d18a386af47aa. Request commit 4f70389872e6d8d66763e95fd6b9ed72be166fbb registration green at 11:58:27 AEDT. User's estimated 10:00 AEDT differs from official schedule 12:00 AEDT, preserved original and used actual schedule in registered event. StatMuse game log displayed scheduled 8 pm ET; preview no live/final score. Observations recorded after retrieval, not exact per-page timestamps. Market information inadvertently appeared in search and preview; ignored and not used in calculation. No target outcome seen. Current source-access snapshot expired; no full refresh.
+StatMuse primary: chronological order reversed (most recent first) PF:PA OKC 106:113;120:125;113:123;126:120;112:117;125:103;112:113;108:118;103:123;114:75;128:97;124:116;117:112;98:119;96:120;125:114;108:101;96:84;116:104. MIL 98:113;97:104;116:111;129:132;114:124;130:137;106:113;99:107;112:123;85:117;97:117;107:121;102:109;100:112;111:136;100:132;110:102;116:127;125:132;116:128. OKC 10-9, MIL 2-18. L15 PF/PA OKC 113.4667/112.9333, MIL 106.8667/118.4. OKC L20 unavailable current season. Both sides extensive absences per NBA official 19:30 ET report; no verified starting five or measured absence impacts. MIL played yesterday; OKC last played Nov25. 
+Python reproduction of SR-KIT-v24.15 TB2 centre and discretised joint normal plus repeated OT-period resolution; actual module not executed. NBA mean total 229.15, k=2, home edge 1.71, margin SD15.1 total SD19.4, overtime fraction .104167. Raw season reference adjusted by K-7 -1.8 home margin for MIL back-to-back against rested OKC, no totals adjustment. Regulation total 223.19177489177488 margin -12.789134199134192; final expected MIL105.42146446879808 OKC118.23706390394024 total223.65852837273832; exact numerical grid Bucks cover .4921550516501028, Over .5213384000269549. MC 200000 seed20261129 from final grid Bucks cover .492775, over .520855. Exact grid used for card probabilities; 5/10/15 game window sensitivities Bucks cover .769238/.597715/.546277, Over .699060/.564132/.524275. Window overlap and unmeasured injuries mean no robust direction. No measured roster correction. No frozen league comparator. ABSTAIN below .65. No check drop because short time before scheduled start; no actual tip evidence beyond scheduled preview and no score. Eligibility conditional on seal before verified actual first play.
+<!-- BEGIN ONECHAT_V1 MINI20261129T0949A-G0003 -->
+format: ONECHAT_V1
+card_key: MINI20261129T0949A-G0003
+sport: Basketball
+competition: NBA
+home: MIL Bucks
+away: OKC Thunder
+scheduled_start: 2026-11-29T12:00:00+11:00
+request_at: 2026-11-29T11:57:13+11:00
+research_start_at: 2026-11-29T11:58:33+11:00
+research_end_at: 2026-11-29T11:59:33+11:00
+not_started_source: https://www.statmuse.com/nba/ask/bucks-game-log
+not_started_observed_at: 2026-11-29T11:58:55+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,HOME,12.5,0.4921550517,,-12.8155994351,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861
+L1,HANDICAP,AWAY,-12.5,0.5078449483,,12.8155994351,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861
+L2,TOTAL,OVER,222.5,0.5213384000,,223.6585283727,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861
+L2,TOTAL,UNDER,222.5,0.4786616000,,223.6585283727,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861
+
+FACTS
+side,field,value,source,observed_at
+"HOME","season_games","20","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","season_score_for_pg","108.5","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","season_score_against_pg","119.85","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","last5_score_for_pg","110.8","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","last5_score_against_pg","116.8","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","last10_score_for_pg","108.6","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","last10_score_against_pg","118.1","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","rest_days","0","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","back_to_back","YES","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","key_absences","Tyler Herro; Kasparas Jakucionis; Jaime Jaquez Jr.; Kyle Kuzma; Bogoljub Markovic (assignment)","https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf","2026-11-29T11:58:55+11:00"
+"HOME","lineup_confirmed","MISSING","Starting five not verified",""
+"HOME","venue","Fiserv Forum","https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861","2026-11-29T11:58:55+11:00"
+"HOME","travel_km","MISSING","Not independently quantified",""
+"HOME","opponent_strength","MISSING","Not independently quantified",""
+"HOME","opponent_strength_method","MISSING","Not independently quantified",""
+"HOME","availability_effect","MISSING","Not independently quantified",""
+"HOME","adjustment_basis","MISSING","No measured availability effect; NBA rule K-7 rest effect applied to centre",""
+"HOME","last20_score_for_pg","108.5","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"HOME","last20_score_against_pg","119.85","https://www.statmuse.com/nba/ask/bucks-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","season_games","19","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","season_score_for_pg","113","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","season_score_against_pg","110.36842105263158","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","last5_score_for_pg","115.4","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","last5_score_against_pg","119.6","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","last10_score_for_pg","113.9","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","last10_score_against_pg","113","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","rest_days","2","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","back_to_back","NO","https://www.statmuse.com/nba/ask/thunder-game-log","2026-11-29T11:58:55+11:00"
+"AWAY","key_absences","Chet Holmgren; Aday Mara; Thomas Sorber; Nikola Topic; Cason Wallace; Jalen Williams; Jaylin Williams","https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf","2026-11-29T11:58:55+11:00"
+"AWAY","lineup_confirmed","MISSING","Starting five not verified",""
+"AWAY","venue","Fiserv Forum","https://www.statmuse.com/nba/game/11-28-2026-okc-at-mil-78861","2026-11-29T11:58:55+11:00"
+"AWAY","travel_km","MISSING","Not independently quantified",""
+"AWAY","opponent_strength","MISSING","Not independently quantified",""
+"AWAY","opponent_strength_method","MISSING","Not independently quantified",""
+"AWAY","availability_effect","MISSING","Not independently quantified",""
+"AWAY","adjustment_basis","MISSING","No measured availability effect; NBA rule K-7 rest effect applied to centre",""
+"AWAY","last20_score_for_pg","MISSING","Only 19 current-season games",""
+"AWAY","last20_score_against_pg","MISSING","Only 19 current-season games",""
+<!-- END ONECHAT_V1 MINI20261129T0949A-G0003 -->
+<!-- END CANONICAL RESEARCH P-715 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-715 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-715. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-715); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-715 LOCAL-MINI20261129T0949A-G0003 revision-1 -->
+### P-715 · Basketball/NBA — OKC Thunder @ MIL Bucks · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI20261129T0949A-G0003` · `REQ:basketball:nba:mil-bucks:okc-thunder:2026-11-29T0100Z`.
+- **Custody & timing:** `SEALED` (seal workflow run 46209101243 reported SEALED at `2026-11-29T01:01:05Z`; official scheduled start `2026-11-29T01:00:00Z`, so sealed 1m05s after it). Card research 2026-11-29T11:58:33+11:00 to 2026-11-29T11:59:33+11:00; not-started page observed 2026-11-29T11:58:55+11:00. Assessment `SEALED_AFTER_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** OKC 26-38-18-29=111; MIL 27-31-34-27=119; box OKC 44x2+18+5=111, MIL 42x2+16+19=119. Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0003_T0949A_statmuse.html` (SHA-256 `fed24b3c32a2113e…`); Fox Sports NBA scores 28 Nov (score fields only) `fox_nba_2026-11-28.html` (SHA-256 `907fb1e0710ebfe6…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2435 / +0.0065.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | MIL Bucks +12.5 | 0.4921550517 | UNAVAILABLE | **WIN** | no | home margin +8; home +12.5 -> +20.5 |
+| R2 | OKC Thunder -12.5 | 0.5078449483 | UNAVAILABLE | **LOSS** | yes (rank 2) | home margin +8; away -12.5 -> -20.5 |
+| R1 | Total Over 222.5 | 0.5213384000 | UNAVAILABLE | **WIN** | yes (rank 1) | 230 > 222.5 |
+| NOT_RANKED | Total Under 222.5 | 0.4786616000 | UNAVAILABLE | **LOSS** | no | 230 > 222.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** The card made Oklahoma City (10-9) a 12.8-point road favourite over Milwaukee (2-18, on a back-to-back after losing at Detroit), with extensive absences on both sides unmeasured. Milwaukee won 119-111: 16 of 44 threes, 19 of 27 free throws against Oklahoma City's 5 of 9, 51 rebounds to 42, and a 34-18 third quarter. Rank 1 (Over 222.5, 0.521) won with 230; rank 2 (Thunder −12.5, 0.508) lost by 20.5. The card was sealed 1m05s after the scheduled tip.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side Thunder −12.5 (0.508, LOSS) = rank 2 · top total Over 222.5 (0.521, WIN) = rank 1 → one review.
+
+#### Deep loss review · P-715 · TOP_SIDE · Thunder −12.5 (`DLR-2026-11-29-012`)
+
+**1. Exact frozen claim.** L1 HANDICAP AWAY −12.5, p = 0.507845; exact grid, centre Thunder by 12.82 after a 1.8-point back-to-back adjustment, SD 15.1.
+**2. Verified outcome.** Milwaukee 119-111, regulation (quarter sums and box checks pass). Thunder −12.5 missed by 20.5.
+**3. Distribution check.** z = (−8 − 12.82)/15.1 = −1.38 (PIT 0.08). Row Brier 0.2579; log loss 0.709.
+**4. Error decomposition.** A 20.8-point centre miss, 1.4 SD. The centre took season rates at face value for a team listed with extensive absences, without a size. The card's own 5- and 10-game windows put Milwaukee's cover at 0.77 and 0.60: recent form pointed the other way.
+**5. Research audit.** StatMuse game logs: consistent. Absences "per the official 19:30 ET report": named on the card only as extensive, with no player list and no effect. No breach.
+**6. What decided the game.** The free-throw line (+14 for Milwaukee), the glass (+9 rebounds) and the third quarter (+16).
+**7. Knowable at the cutoff?** The absences: KNOWABLE (official report). Their size: not measured. The outcome: NOT_KNOWABLE.
+**8. Process audit.** A no-direction number (0.508) with unsized absences and a sensitivity that disagreed, ranked second.
+**9. Verdict.** **ERROR (process)**: it should not have been ranked. The number carried no direction and the card's own windows disagreed with it.
+**10. Cutoff-only counterfactual.** The card's L10 window: P(Bucks +12.5) = 0.598; the lean flips.
+**11. Failure class and recurrence.** `UNFITTED_ANALYST_ADJUSTMENT`, alias `UNMEASURED_AVAILABILITY_PRICED`.
+**12. Correction.** v29.5 AVAIL-SIZE and SENS-FLIP.
+**13. Matched wins.** Over 222.5 (rank 1, 0.521) won with 230: a coin-flip win.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-715 LOCAL-MINI20261129T0949A-G0003 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-715 2026-11-29-settlement-revision-1 -->
+
+<!-- BEGIN CANONICAL RESEARCH P-716 -->
+## P-716 — Basketball/NBA — PHI 76ers @ HOU Rockets · 2026-11-29 AEDT (scheduled 2026-11-29T01:30:00Z)
+
+Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T01:30:00Z` (card header `2026-11-29T12:30:00+11:00`). Original `MINI20261129T0949A-G0004` (8375 B, SHA-256 `78e6dd9f82769989fa60498193cae4007c1011477680330c274595ffef9826e1`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0004.md`, seal `SEALED` at `2026-11-29T01:27:55Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
+
+# MINI20261129T0949A-G0004 — Philadelphia at Houston
+v29.4 / ONE-CHAT-v3 / ANALYST_PRIMARY_V1 reference arithmetic uncalibrated. Main 16b40c070761ae7425b74f174d4d18a386af47aa. Request commit 2d4ac6c1dad58b54b311165020c8245510f8b84c registration green 12:24:31 AEDT. StatMuse exact game page retrieved with preview, 16-4 and 14-5 records, no target live/final score. Observations are post-retrieval clock checks not exact per-page acquisition times. Search and preview contained incidental market data; excluded from model. Access register dated 2026-11-16, freshness not revalidated for every host. No target outcome exposure.
+Primary StatMuse game logs: PHI most recent first PF:PA 111:87;111:104;111:128;132:129;121:116;135:123;131:124;123:112;101:123;127:121;95:119;112:106;126:107;109:104;98:93;114:109;93:106;127:116;114:106;106:100. HOU 116:104;116:104;124:133;119:104;110:128;147:119;125:118;115:108;110:100;99:102;107:117;109:93;119:98;111:116;132:100;120:110;121:114;114:110;128:110. PHI 16-4, 2297/2233; HOU 14-5, 2242/2088. L15 PHI 116.2/113.0667; HOU 117.2667/109.6; L20 PHI 114.85/111.65, HOU fewer than 20 games. Raw advanced metrics PHI pace98.69 ORtg116.4 DRtg113.1; HOU pace96.79 ORtg121.9 DRtg113.5, source https://www.statmuse.com/nba/ask/nba-teams-offensive-rating-defensive-rating-pace-this-season. PHI played at Indiana yesterday, HOU rested two full days. Official injury report 19:30 ET verified page 4: PHI Brown, Embiid, James, Barlow, Hukporti, Wade out; Caldwell-Pope available. HOU Adams out, plus two-way Copeland/Phillips. StatMuse Oct31 example PHI beat CHA 109-104 without Embiid and James but Brown played; https://www.statmuse.com/nba/game/10-31-2026-phi-at-cha-78709 not analogous triple absence. No sufficiently reliable measured joint absence effect or confirmed starting five. No causal adjustment guessed. No frozen sporting comparator.
+Executed Python reproduction of SR-KIT-v24.15 points_from_centre (not original module), TB2 centre using NBA row mean total229.15 k2 HE1.71 sd_margin15.1 sd_total19.4 OT fraction .104167; K-7 +1.8 home margin against away back-to-back. Regulation total225.6051948052 margin7.9342424242; final mean home117.0746122718 away109.1198396211 total226.1944518929 margin7.9547726507. Exact grid probabilities HOU cover .3562974790 PHI cover .6437025210 over .6114481302 under .3885518698. 200000 MC seed20261129 from joint grid HOU cover .355775 over .612075 total 80% interval201-252. L5/L10/L15 sensitivities HOU cover .2248093/.3003393/.3458780; Over .7214712/.7997390/.6431193. Hypothetical PHI scoring reductions of 5,10,15 points (unweighted stress cases, not estimated injury effects) HOU cover .4851675/.6156186/.7340708, Over .5092945/.4059939/.3087041; direction flips on both contracts. Retain reference-only probabilities with UNMEASURED availability; no robust selection, abstain. No separate preflight due to time before tip. Eligibility subject to first-play verification and evaluation intake.
+<!-- BEGIN ONECHAT_V1 MINI20261129T0949A-G0004 -->
+format: ONECHAT_V1
+card_key: MINI20261129T0949A-G0004
+sport: Basketball
+competition: NBA
+home: HOU Rockets
+away: PHI 76ers
+scheduled_start: 2026-11-29T12:30:00+11:00
+request_at: 2026-11-29T12:23:00+11:00
+research_start_at: 2026-11-29T12:24:34+11:00
+research_end_at: 2026-11-29T12:26:02+11:00
+not_started_source: https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862
+not_started_observed_at: 2026-11-29T12:26:02+11:00
+outcome_exposure: NONE
+
+PICKS
+label,family,side,line,p,lean,centre,availability_basis,result_source
+L1,HANDICAP,HOME,-13.5,0.3562974790,,7.9547726507,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862
+L1,HANDICAP,AWAY,13.5,0.6437025210,,-7.9547726507,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862
+L2,TOTAL,OVER,220.5,0.6114481302,,226.1944518929,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862
+L2,TOTAL,UNDER,220.5,0.3885518698,,226.1944518929,UNMEASURED,https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862
+
+FACTS
+side,field,value,source,observed_at
+"HOME","season_games","19","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","season_score_for_pg","118","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","season_score_against_pg","109.89473684210526","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","last5_score_for_pg","117","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","last5_score_against_pg","114.6","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","last10_score_for_pg","118.1","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","last10_score_against_pg","112","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","rest_days","2","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","back_to_back","NO","https://www.statmuse.com/nba/ask/houston-rockets-game-log-this-season","2026-11-29T12:25:49+11:00"
+"HOME","key_absences","Steven Adams; Quadir Copeland (two-way); Julian Phillips (two-way)","https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf","2026-11-29T12:25:49+11:00"
+"HOME","lineup_confirmed","MISSING","Confirmed starting five not found",""
+"HOME","venue","Toyota Center","https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862","2026-11-29T12:26:02+11:00"
+"HOME","travel_km","MISSING","Not independently quantified",""
+"HOME","opponent_strength","MISSING","Not independently quantified",""
+"HOME","opponent_strength_method","MISSING","Not independently quantified",""
+"HOME","availability_effect","MISSING","Not independently quantified",""
+"HOME","adjustment_basis","MISSING","Joint roster impact unmeasured; rest rule K-7 applied to reference centre",""
+"HOME","last20_score_for_pg","MISSING","Only 19 current-season games",""
+"HOME","last20_score_against_pg","MISSING","Only 19 current-season games",""
+"AWAY","season_games","20","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","season_score_for_pg","114.85","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","season_score_against_pg","111.65","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","last5_score_for_pg","117.2","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","last5_score_against_pg","112.8","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","last10_score_for_pg","120.3","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","last10_score_against_pg","116.7","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","rest_days","0","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","back_to_back","YES","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","key_absences","Joel Embiid; LeBron James; Jaylen Brown; Dominick Barlow; Ariel Hukporti; Dean Wade","https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf","2026-11-29T12:25:49+11:00"
+"AWAY","lineup_confirmed","MISSING","Confirmed starting five not found",""
+"AWAY","venue","Toyota Center","https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862","2026-11-29T12:26:02+11:00"
+"AWAY","travel_km","MISSING","Not independently quantified",""
+"AWAY","opponent_strength","MISSING","Not independently quantified",""
+"AWAY","opponent_strength_method","MISSING","Not independently quantified",""
+"AWAY","availability_effect","MISSING","Not independently quantified",""
+"AWAY","adjustment_basis","MISSING","Joint roster impact unmeasured; rest rule K-7 applied to reference centre",""
+"AWAY","last20_score_for_pg","114.85","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+"AWAY","last20_score_against_pg","111.65","https://www.statmuse.com/nba/ask/76ers-game-log","2026-11-29T12:25:49+11:00"
+<!-- END ONECHAT_V1 MINI20261129T0949A-G0004 -->
+<!-- END CANONICAL RESEARCH P-716 -->
+
+<!-- BEGIN RESEARCH ADDENDUM P-716 2026-11-29-settlement-revision-1 -->
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-716. Source: `research/verification/mini_import_P-704_P-716_2026-11-29-1/SETTLEMENT.md` (P-716); exact settlement block follows.
+
+<!-- BEGIN SETTLEMENT P-716 LOCAL-MINI20261129T0949A-G0004 revision-1 -->
+### P-716 · Basketball/NBA — PHI 76ers @ HOU Rockets · revision-1
+
+**Revision:** revision-1 · parent NONE · effective 2026-11-29T20:30:00+11:00 · affected ALL · changes NONE.
+**Card state:** SETTLED.
+- **Local key / native ID:** `LOCAL-MINI20261129T0949A-G0004` · `REQ:basketball:nba:hou-rockets:phi-76ers:2026-11-29T0130Z`.
+- **Custody & timing:** `SEALED` (seal workflow run 46211222835 reported SEALED at `2026-11-29T01:27:55Z`; official scheduled start `2026-11-29T01:30:00Z`, so sealed 2m05s before it). Card research 2026-11-29T12:24:34+11:00 to 2026-11-29T12:26:02+11:00; not-started page observed 2026-11-29T12:26:02+11:00. Assessment `SEALED_BEFORE_SCHEDULED_FIRST_PLAY_UNVERIFIED`. Actual first play `NOT_VERIFIED`: no permitted page gives a wall-clock start.
+- **Verified final (A):** PHI 26-24-25-18=93; HOU 36-26-31-38=131; box PHI 38x2+9+8=93, HOU 51x2+17+12=131. Decision: Regulation.
+- **Sources & captures:** StatMuse box score `G0004_T0949A_statmuse.html` (SHA-256 `351a9d414b92e893…`); Fox Sports NBA scores 28 Nov (score fields only) `fox_nba_2026-11-28.html` (SHA-256 `907fb1e0710ebfe6…`). Full hashes in [EVENT_FINALS.csv](EVENT_FINALS.csv).
+- **Definition:** registered contracts — L1 HANDICAP FULL_GAME / FULL_GAME_INCL_OT; L2 TOTAL FULL_GAME / FULL_GAME_INCL_OT. Operator terms unknown and not needed.
+- **Card-mean Brier / d:** 0.2827 / -0.0327.
+
+| Rank | Exact original proposition | Original p | BASELINE_P | Grade | Counts toward wins | Basis |
+|---|---|---:|---|---|---|---|
+| NOT_RANKED | HOU Rockets -13.5 | 0.3562974790 | UNAVAILABLE | **WIN** | no | home margin +38; home -13.5 -> +24.5 |
+| R1 | PHI 76ers +13.5 | 0.6437025210 | UNAVAILABLE | **LOSS** | yes (rank 1) | home margin +38; away +13.5 -> -24.5 |
+| R2 | Total Over 220.5 | 0.6114481302 | UNAVAILABLE | **WIN** | yes (rank 2) | 224 > 220.5 |
+| NOT_RANKED | Total Under 220.5 | 0.3885518698 | UNAVAILABLE | **LOSS** | no | 224 > 220.5 |
+
+Ranks are the registered ranks from intake `2026-11-29-1`.
+
+**R1–R12 retrospective:** Philadelphia played at Indiana the night before. The official report had Brown, Embiid and James OUT (with Barlow, Hukporti and Wade). The card printed stress cases in which Philadelphia scoring 10 points less flips both rows. It still priced Philadelphia at full strength: 76ers +13.5 at 0.644 (rank 1). Houston won 131-93: 51 of 86 from the field (59.3%), 17 of 35 threes, 32 fast-break points to 13 and 66 in the paint to 48, with a 42-point biggest lead. Rank 1 lost by 24.5 points; rank 2 (Over 220.5) won with 224.
+
+**Deep-review triggers (DEEPLOSS-v1):** top side 76ers +13.5 (0.644, LOSS) = rank 1 · top total Over 220.5 (0.611, WIN) = rank 2 → one review.
+
+#### Deep loss review · P-716 · TOP_SIDE_AND_RANK_1 · 76ers +13.5 (`DLR-2026-11-29-013`)
+
+**1. Exact frozen claim.** L1 HANDICAP AWAY +13.5, p = 0.643703; exact grid, centre Houston by 7.95 (including a 1.8-point back-to-back adjustment), SD 15.1. Sealed 2m05s before the scheduled tip.
+**2. Verified outcome.** Houston 131-93, regulation (quarters 36-26, 26-24, 31-25, 38-18; sums and box checks pass). The 76ers lost by 38; +13.5 missed by 24.5.
+**3. Distribution check.** z = (38 − 7.95)/15.1 = +1.99 (PIT 0.98). The card gave a Houston win by 14 or more about 36%, and by 38 or more about 2%. Row Brier 0.4144; log loss 1.032.
+**4. Error decomposition.** Philadelphia's season rates (114.9/111.7) were applied to a team missing three starters including Embiid, on the second night of a back-to-back. The card's own stress cases: −5 points → Houston cover 0.485, −10 → 0.616, −15 → 0.734. The card printed them and set the effect to zero.
+**5. Research audit, fact by fact.** Official injury report (page 4): TRUE as cited. Game logs and records (StatMuse): consistent. The Oct 31 example of a win without Embiid and James: correctly called "not analogous". No market breach.
+**6. What decided the game.** Houston's shooting (59.3% FG, 48.6% from three) and transition (32-13 fast-break points), against a short-handed team; the game's top scorer was Houston's Sengun with 21.
+**7. Knowable at the cutoff?** The three absences and the back-to-back: KNOWABLE and recorded on the card. The 38-point size: NOT_KNOWABLE.
+**8. Process audit.** This is the clearest instance of the registered `UNMEASURED_AVAILABILITY_PRICED` pattern: the card had the information, printed that it reverses the direction, and priced the row as if the players were available. It conflicts with the standing owner rule that research moves the forecast its way (sized). The registered ranker then ranked it first.
+**9. Verdict.** **ERROR**: the pick should not have been made. The card's own evidence said the direction depended on an unsized effect that every plausible size reversed.
+**10. Cutoff-only counterfactual.** The card's own −10-point case: P(76ers +13.5) = 0.384. The pick flips to Houston.
+**11. Failure class and recurrence.** `UNFITTED_ANALYST_ADJUSTMENT`, alias `UNMEASURED_AVAILABILITY_PRICED` (with P-715 the registered group has 7 reviews on 5 games, already routed to prompt 8; P-711 is recorded under `LATE_INFORMATION`, alias `STALE_AVAILABILITY_REPORT`).
+**12. Correction.** v29.5 AVAIL-SIZE (this release): an OUT, doubtful or questionable player among a team's top rotation is sized from StatMuse with-and-without data (`MEASURED`); if it cannot be measured and the card's own stress case at the declared size flips the lean, the row is `UNPRICED` (a `LEAN` may be marked), so it is never scored or ranked. SENS-FLIP: a row whose own printed scenarios flip it is flagged.
+**13. Matched wins.** Over 220.5 (rank 2) won with 224 because Houston alone scored 131, not because the centre (226.2) was right.
+**14. Honesty checklist.** PASS.
+
+<!-- END SETTLEMENT P-716 LOCAL-MINI20261129T0949A-G0004 revision-1 -->
+<!-- END RESEARCH ADDENDUM P-716 2026-11-29-settlement-revision-1 -->
+
+<!-- END IMPORT BATCH 2026-11-29 P-704..P-716 MINI202611257E4F4FBD+MINI20261129FROS7B21+MINI20261129T0949A -->

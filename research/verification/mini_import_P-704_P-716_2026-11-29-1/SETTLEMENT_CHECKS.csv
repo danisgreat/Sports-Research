@@ -1,0 +1,20 @@
+check,status,detail
+S1,PASS,"16 registered requests, 13 full cards, 1 summary-only record and 2 card-less requests inventoried once (FROZEN_MANIFEST.csv per mini, ALL_RECORD_MAPPING.csv); local keys preserved"
+S2,PASS,card bytes copied unchanged: canonical wrappers match FROZEN_SOURCE SHA-256 (CANONICAL_READBACK 26/26); LF throughout (0 CRLF in the appended suffix)
+S3,PASS,"propositions, p, centre and availability copied literally; ranks from intake 2026-11-29-1 for sealed cards, computed by the registered rule for the three unsealed cards and labelled so"
+S4,PASS,grades from margins and totals with quarter/period/half sum checks and NBA box checks (2xFG+3PM+FT); cricket graded on the batting-first innings; P-709 conditioned toss confirmed
+S5,PASS,"source, fields and retrieval time per final (SOURCE_DISCOVERY_REGISTER.csv, SOURCE_SEARCH_ATTEMPTS.csv); operator terms not used; price fields on Fox pages not read into any record"
+S6,PASS,54 rows = 26 WIN + 26 LOSS + 2 UNRESOLVED; card means recomputed from MASTER_GRADES.csv
+S7,PASS,R1-R12 retrospective written for all 13 cards and the summary-only record
+S8,PASS,13 deep loss reviews (14 sections each) plus joint sections for P-704 and P-708; P-707 and P-713 NONE_REQUIRED; P-705 rank-1 review deferred until its row resolves; T0949A G0002 prose review (no card)
+S9,PASS,"no shadow, reforecast or baseline rows exist (BASELINE_P UNAVAILABLE on all rows); the G0007 post-seal reprice is informational only"
+S10,INFORMATION_INCOMPLETE,P-705 L2 UNRESOLVED (UNRESOLVED_POST_IMPORT.csv); first play open on all cards (REQUIREMENT_CLOSURE.csv)
+S11,PASS,"z, PIT, Brier and log loss recomputed by script; no baseline reconstructed"
+S12,PASS,"outputs read back; combined-log prefix byte-identical (345599 B, 8e65cc64d0ab); mapping and manifests reconcile"
+S13,PASS,"one revision-1 per key, parent NONE"
+S14,PASS,"FROZEN_MANIFEST.csv written at the pull before settlement; growth rechecked 2026-11-29T19:30 AEDT, no later block"
+S15,PASS,"one open queue item (P-705 L2) with bound, next source and owner; first-play gaps recorded per card with the routes tried (StatMuse, Fox, NHL.com gamecenter)"
+S16,PASS,"all 13 events settled, sealed or not; no model bundles (NOT_APPLICABLE_NO_MODEL)"
+S17,INFORMATION_INCOMPLETE,register and sidecars written; first play not verified for any card; P-709 single owner (evidence B); P-712 half-time and corners FotMob only
+S18,PASS,local keys preserved; IDs assigned only by this import; T0949A G0002 kept NOT_ASSIGNED
+S19,NOT_APPLICABLE,ONECHAT_V1 cards carry no v24.0 PICKS_V2 ledger rows

@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:ice-hockey:nhl-regular-season:phi-flyers:ny-islanders:2026-11-29T0037Z,Ice Hockey,NHL Regular Season,PHI Flyers,NY Islanders,2026-11-29T11:37:00+11:00,https://www.nhl.com/islanders/news/islanders-announce-2026-27-regular-season-schedule

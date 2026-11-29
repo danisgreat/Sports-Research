@@ -196,3 +196,12 @@ research/verification/mini_import_P-686_P-696_2026-11-22-1/** -text
 
 # 2026-11-23 settlement, audit, canonical import and archive (P-697 to P-703, mini 20261120-495CEEB69E9540938CF6A7DAA7B546B4).
 research/verification/mini_import_P-697_P-703_2026-11-22-2/** -text
+
+# 2026-11-29 settlement, audit, canonical import and archive (minis MINI202611257E4F4FBD, MINI20261129FROS7B21, MINI20261129T0949A).
+archive/settled_minis_2026-11-29/** -text
+research/verification/mini_import_P-704_P-716_2026-11-29-1/** -text
+research/one_chat/outcomes/2026-11-29-1/** -text
+
+# v29.5 / CR-2026.11.29-R1: archived brief and the change record keep exact bytes.
+archive/superseded_2026-11-29/** -text
+research/verification/framework_change_2026-11-29-1/** -text

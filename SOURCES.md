@@ -373,7 +373,7 @@ A league slug that returns 400 is not proof of non-coverage (the Slovak leagues 
 
 | Source | Use | Access | Verified |
 |---|---|---|---|
-| **StatMuse** (`https://www.statmuse.com/<nba|wnba|mlb|nfl|nhl>/ask/<question>`) | US-sport L5/L10/L15/L20 splits and quick baselines. Check the dates and scope of every answer | Browser | 200 |
+| **StatMuse** (`https://www.statmuse.com/<nba|wnba|nfl|cfb|nhl|mlb|fc>/ask/<question>` and `/game/...`) | **Primary statistics source from v29.5 (STATMUSE-PRIMARY-v1)** for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (top European leagues and UEFA club competitions): season and L5/L10/L20 scoring, game logs, rest, pace and ratings, with-and-without splits, player averages; first settlement lineage for the same leagues (box scores). Not a field owner for schedule, availability, lineups or the not-started page. No college basketball pages (`/cbb/` returns 404). Check the dates and scope of every answer | Browser; script ALLOWED (29 Nov 2026) | 200 |
 | **r.jina.ai proxy** (`https://r.jina.ai/<url>`) | Renders blocked or JavaScript pages as text | API | 200 |
 | Reference sites: Basketball-Reference, Hockey-Reference | History and cross-checks | Browser | 200 |
 

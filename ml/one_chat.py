@@ -44,6 +44,11 @@ FACT_COLUMNS = ("side", "field", "value", "source", "observed_at")
 AVAILABILITY = ("NONE", "MEASURED", "UNMEASURED")
 MARKET = re.compile(r"\b(odds|bookmaker|sportsbook|betting|wager|tipster|implied probability|price[sd]?|moneyline price)\b", re.I)
 NO_DIRECTION = 0.05         # H-NODIR: a stated p within this of 0.5 (flag only)
+# RANK-v5 (SEL-2026.11.29-v5, owner order 29 Nov 2026): requests made from RANK_V5_FROM rank only lines with a direction
+# that pass the card's own checks. Earlier requests keep the frozen highest-p ranker (RANK-v4) exactly.
+RANK_V5_FROM = "2026-11-30T00:00:00+11:00"
+RANK_V5_MIN_P = 0.55        # conditional p (p over the line's priced sides); the SELECT-SHADOW-v2 SIGNAL boundary
+RANK_V5_EXCLUDE = ("CONTRADICTS_OWN_CENTRE", "INCOHERENT_ACROSS_LINES", "NO_RESULT_SOURCE", "SENSITIVITY_FLIPS")
 BANDS = (0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.9, 1.0)
 DECISIVE, TERMINAL = ("WIN", "LOSS"), ("WIN", "LOSS", "PUSH", "VOID")
 
@@ -281,9 +286,33 @@ def check(meta: dict, picks: list[dict], facts: list[dict], key: str, root=ROOT)
         for f in required:
             if (side, f) not in seen:
                 problems.append(f"FACTS {side} {f}: required for {meta.get('sport')}; write MISSING with the reason if not found")
+    flips = sensitivity_flips(meta.get("sensitivity_flips", ""))
+    if flips is None:
+        problems.append("header: sensitivity_flips is NONE or the labels whose side flips under the card's own scenarios, separated by ;")
+    elif flips - set(by_label):
+        problems.append("header: sensitivity_flips names labels that are not in PICKS: " + ", ".join(sorted(flips - set(by_label))))
+    derived["_meta"] = dict(request_at=meta.get("request_at", ""), sensitivity_flips=sorted(flips or ()))
     derived["_facts"] = dict(required=2 * len(required), last=last.isoformat() if last else "",
                              observed=sum(1 for (s, f), r in seen.items() if f in required and r["value"] not in ("", "MISSING")))
     return problems, derived
+
+
+def sensitivity_flips(value: str):
+    """SENS-FLIP-v1 optional header: empty or NONE -> no labels; "L1;L2" -> {"L1", "L2"}; anything else -> None."""
+    value = (value or "").strip()
+    if value.upper() in ("", "NONE"):
+        return set()
+    parts = [x.strip() for x in re.split(r"[;,]", value)]
+    return set(parts) if all(re.fullmatch(r"L\d+", x) for x in parts) else None
+
+
+def rank_version(derived: dict) -> str:
+    """RANK-v5 for a request made at or after RANK_V5_FROM; RANK-v4 (highest stated p) before it or with no time."""
+    at = (derived.get("_meta") or {}).get("request_at", "")
+    try:
+        return "RANK-v5" if at and T.clock(at, "request_at") >= T.clock(RANK_V5_FROM, "RANK_V5_FROM") else "RANK-v4"
+    except ValueError:
+        return "RANK-v4"
 
 
 def _flags(row: dict, p, favoured: bool, line) -> list[str]:
@@ -346,7 +375,7 @@ def incoherent_labels(derived: dict, scopes: dict | None = None) -> dict[str, st
         return out
     groups = {}
     for label, d in derived.items():
-        if label == "_facts" or d["unpriced"] or label not in scopes:
+        if label.startswith("_") or d["unpriced"] or label not in scopes:
             continue
         scope = scopes[label]
         # Team totals are not compared: the registered definitions carry no field naming the team.
@@ -372,22 +401,33 @@ def incoherent_labels(derived: dict, scopes: dict | None = None) -> dict[str, st
 def rows_for(card_key: str, gid: str, derived: dict, scopes: dict | None = None) -> list[dict]:
     out, favoured = [], []
     incoherent = incoherent_labels(derived, scopes)
+    flips = set((derived.get("_meta") or {}).get("sensitivity_flips", ()))
+    version = rank_version(derived)
     for label, d in derived.items():
-        if label == "_facts":
+        if label.startswith("_"):
             continue
         best = None if d["unpriced"] else max(range(len(d["rows"])), key=lambda i: (d["ps"][i], -i))
         for i, r in enumerate(d["rows"]):
             p = None if d["unpriced"] else d["ps"][i]
             fav = best == i
-            flags = _flags(r, p, fav, d["lines"][i]) + (["INCOHERENT_ACROSS_LINES"] if label in incoherent else [])
+            flags = (_flags(r, p, fav, d["lines"][i]) + (["INCOHERENT_ACROSS_LINES"] if label in incoherent else [])
+                     + (["SENSITIVITY_FLIPS"] if fav and label in flips else []))
             row = dict(card_key=card_key, game_id=gid, **{k: r[k] for k in PICK_COLUMNS}, favoured="Y" if fav else "", rank="",
                        flags=";".join(flags))
             row["side"] = r["side"].upper()
             out.append(row)
             if fav:
-                favoured.append((-p, label, row))
-    # Rank is a fixed function of the stated numbers: highest stated p first, one side per line, label order on ties.
-    for n, (_, _, row) in enumerate(sorted(favoured, key=lambda x: (x[0], x[1])), start=1):
+                favoured.append((-p, label, row, p / sum(d["ps"])))
+    # Rank is a fixed function of the stated numbers and flags.
+    # RANK-v4: highest stated p first, one side per line, label order on ties.
+    # RANK-v5: highest conditional p first among lines with a direction (conditional p >= 0.55) that are not flagged by
+    # the card's own checks; an excluded line keeps its flags, gets no rank and is marked RANK_EXCLUDED.
+    n = 0
+    for _, _, row, conditional in sorted(favoured, key=lambda x: (-x[3], x[1]) if version == "RANK-v5" else (x[0], x[1])):
+        if version == "RANK-v5" and (conditional < RANK_V5_MIN_P or set(row["flags"].split(";")) & set(RANK_V5_EXCLUDE)):
+            row["flags"] = ";".join(filter(None, (row["flags"], "RANK_EXCLUDED")))
+            continue
+        n += 1
         row["rank"] = str(n)
     return out
 
@@ -1435,7 +1475,7 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
     for sp in sorted({g["sport"] for g in sequence}):
         keys = {g["card_key"] for g in sequence if g["sport"] == sp}
         add("sport_all_rows", sp, [r for r in rows if r["card_key"] in keys])
-    for flag in ("NO_DIRECTION", "UNMEASURED_AVAILABILITY_PRICED", "CONTRADICTS_OWN_CENTRE", "PLUS_HANDICAP",
+    for flag in ("NO_DIRECTION", "UNMEASURED_AVAILABILITY_PRICED", "CONTRADICTS_OWN_CENTRE", "PLUS_HANDICAP", "SENSITIVITY_FLIPS", "RANK_EXCLUDED",
                  "INCOHERENT_ACROSS_LINES"):
         add("hypothesis_flag_favoured", flag, [r for r in fav if flag in r["flags"].split(";")])
         add("hypothesis_flag_favoured", "NOT_" + flag, [r for r in fav if flag not in r["flags"].split(";")])

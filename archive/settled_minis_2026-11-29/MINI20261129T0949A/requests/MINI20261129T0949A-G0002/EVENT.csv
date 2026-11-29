@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:basketball:nba:chi-bulls:ind-pacers:2026-11-29T0100Z,Basketball,NBA,CHI Bulls,IND Pacers,2026-11-29T12:00:00+11:00,https://www.nba.com/games?date=2026-11-28
