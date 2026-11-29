@@ -3080,7 +3080,7 @@ Owner-invoked prompts 3→4 on three chat minis pulled from `origin/forecast-sea
 <!-- END IMPORT BATCH HEADER -->
 
 <!-- BEGIN CANONICAL RESEARCH P-704 -->
-## P-704 — Basketball/NCAAB — Sam Houston State @ Washington State · scheduled 2026-11-25T02:00:00Z
+## P-704 — Basketball/NCAAB — Sam Houston State @ Washington State · 2026-11-25 AEDT (scheduled 2026-11-25T02:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-25T02:00:00Z` (card header `2026-11-25T13:00:00+11:00`). Original `MINI202611257E4F4FBD-G0002` (9050 B, SHA-256 `00b78298d0ac74841d1172bacdf43deee01ab093f79226876aa8acf6b163f20a`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0002.md`, seal `SEALED` at `2026-11-25T01:56:09Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3224,7 +3224,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-704 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-705 -->
-## P-705 — Cricket/WBBL|12 Match 33 (CA:40653) — Brisbane Heat(W) @ Melbourne Renegades(W) · scheduled 2026-11-25T08:10:00Z
+## P-705 — Cricket/WBBL|12 Match 33 (CA:40653) — Brisbane Heat(W) @ Melbourne Renegades(W) · 2026-11-25 AEDT (scheduled 2026-11-25T08:10:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-25T08:10:00Z` (card header `2026-11-25T19:10:00+11:00`). Original `MINI202611257E4F4FBD-G0003` (7664 B, SHA-256 `d086f329c2d55385ef1566052066a6f803713cc720f307dfad5f591cc6b8ec61`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0003.md`, seal `SEALED` at `2026-11-25T08:08:16Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3338,7 +3338,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-705 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-706 -->
-## P-706 — Ice Hockey/NHL (2026020388) — CAR Hurricanes @ TB Lightning · scheduled 2026-11-26T00:00:00Z
+## P-706 — Ice Hockey/NHL (2026020388) — CAR Hurricanes @ TB Lightning · 2026-11-26 AEDT (scheduled 2026-11-26T00:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T00:00:00Z` (card header `2026-11-26T11:00:00+11:00`). Original `MINI202611257E4F4FBD-G0004` (9116 B, SHA-256 `4347b601c10a223c1316aea6e1fc4b7f5155594b02030386146a0b85fed4db66`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/drops/check/MINI202611257E4F4FBD-G0004.md`, seal `CHECK_PASSED_NOT_SEALED`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3460,7 +3460,7 @@ Ranks are the registered rule computed on the card, not registered ranks.
 <!-- END RESEARCH ADDENDUM P-706 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-707 -->
-## P-707 — Ice Hockey/NHL (2026020397) — MTL Canadiens @ COL Avalanche · scheduled 2026-11-26T01:30:00Z
+## P-707 — Ice Hockey/NHL (2026020397) — MTL Canadiens @ COL Avalanche · 2026-11-26 AEDT (scheduled 2026-11-26T01:30:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T01:30:00Z` (card header `2026-11-26T12:30:00+11:00`). Original `MINI202611257E4F4FBD-G0005` (8591 B, SHA-256 `2032ca5782c4c3f9de3d1a74832e1a935ffa4a7eb4e91a906ae0f57f74babddc`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0005.md`, seal `SEALED` at `2026-11-26T01:36:03Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3561,7 +3561,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-707 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-708 -->
-## P-708 — Basketball/NBA (0022600063) — SA Spurs @ POR Trail Blazers · scheduled 2026-11-26T03:00:00Z
+## P-708 — Basketball/NBA (0022600063) — SA Spurs @ POR Trail Blazers · 2026-11-26 AEDT (scheduled 2026-11-26T03:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-26T03:00:00Z` (card header `2026-11-26T14:00:00+11:00`). Original `MINI202611257E4F4FBD-G0006` (7871 B, SHA-256 `05f8c382240435d22fd22a223127f43a031be7dc3162f230450d0468406dc84f`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0006.md`, seal `SEALED` at `2026-11-26T03:09:44Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3702,7 +3702,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-708 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-709 -->
-## P-709 — Cricket/Men's T20I (CA:40182) — England @ Australia · scheduled 2026-11-27T08:15:00Z
+## P-709 — Cricket/Men's T20I (CA:40182) — England @ Australia · 2026-11-27 AEDT (scheduled 2026-11-27T08:15:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-27T08:15:00Z` (card header `2026-11-27T19:15:00+11:00`). Original `MINI202611257E4F4FBD-G0008` (10534 B, SHA-256 `c299f2635706dba6b29db8589eebcdecce6553d7153e6becc0ae15efb50aa80f`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0008.md`, seal `SEALED` at `2026-11-27T08:10:54Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3845,7 +3845,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-709 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-710 -->
-## P-710 — Basketball/NCAAB (Illinois 29439) — Western Kentucky @ Illinois · scheduled 2026-11-27T23:00:00Z
+## P-710 — Basketball/NCAAB (Illinois 29439) — Western Kentucky @ Illinois · 2026-11-28 AEDT (scheduled 2026-11-27T23:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-27T23:00:00Z` (card header `2026-11-28T10:00:00+11:00`). Original `MINI202611257E4F4FBD-G0009` (10711 B, SHA-256 `67c7f510a5c722356b0e554c04b577769ce6f201a3a52ce37099a9e6748d2e50`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0009.md`, seal `SEALED` at `2026-11-27T22:59:40Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -3990,7 +3990,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-710 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-711 -->
-## P-711 — Basketball/NBA Cup (0022600064) — MIA Heat @ NY Knicks · scheduled 2026-11-28T00:00:00Z
+## P-711 — Basketball/NBA Cup (0022600064) — MIA Heat @ NY Knicks · 2026-11-28 AEDT (scheduled 2026-11-28T00:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T00:00:00Z` (card header `2026-11-28T11:00:00+11:00`). Original `MINI202611257E4F4FBD-G0007` (10331 B, SHA-256 `969da7e16e15a05e5a1bd5b820af1fc94151b8d01259b657be24e135ad154c04`, source `archive/settled_minis_2026-11-29/MINI202611257E4F4FBD/sealed/MINI202611257E4F4FBD-G0007.md`, seal `SEALED` at `2026-11-27T00:04:33Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -4135,7 +4135,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-711 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-712 -->
-## P-712 — Soccer/Italy Serie A — Parma @ Frosinone · scheduled 2026-11-28T14:00:00Z
+## P-712 — Soccer/Italy Serie A — Parma @ Frosinone · 2026-11-29 AEDT (scheduled 2026-11-28T14:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T14:00:00Z` (card header `2026-11-29T01:00:00+11:00`). Original `MINI20261129FROS7B21-G0001` (10787 B, SHA-256 `578eca79d09a25c9ad9d989579b65aee80acebcef95b3b071919748a11e21248`, source `archive/settled_minis_2026-11-29/MINI20261129FROS7B21/received/PREDICTION_MINI_RUNNING_LOG_MINI20261129FROS7B21.md (bytes between the G0001 card markers)`, seal `NOT_DROPPED`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -4307,7 +4307,7 @@ Ranks are the registered rule computed on the card, not registered ranks.
 <!-- END RESEARCH ADDENDUM P-712 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-713 -->
-## P-713 — Basketball/NBA (0022600298) — BKN Nets @ CHA Hornets · scheduled 2026-11-28T23:00:00Z
+## P-713 — Basketball/NBA (0022600298) — BKN Nets @ CHA Hornets · 2026-11-29 AEDT (scheduled 2026-11-28T23:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-28T23:00:00Z` (card header `2026-11-29T10:00:00+11:00`). Original `MINI20261129FROS7B21-G0002` (9903 B, SHA-256 `68553ad55ec171d4495336d7dd22b41130c6ac05c96e82f9b72d703b82ec267c`, source `archive/settled_minis_2026-11-29/MINI20261129FROS7B21/sealed/MINI20261129FROS7B21-G0002.md`, seal `SEALED` at `2026-11-28T22:53:24Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -4431,7 +4431,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-713 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-714 -->
-## P-714 — Ice Hockey/NHL (2026020423) — NY Islanders @ PHI Flyers · scheduled 2026-11-29T00:30:00Z
+## P-714 — Ice Hockey/NHL (2026020423) — NY Islanders @ PHI Flyers · 2026-11-29 AEDT (scheduled 2026-11-29T00:30:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T00:30:00Z` (card header `2026-11-29T11:37:00+11:00`). Original `MINI20261129T0949A-G0001` (8836 B, SHA-256 `b92468881304bdb8dfc83b5ba7d308a8f7e39380182842d4591276e3c9ddcae5`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0001.md`, seal `SEALED` at `2026-11-29T00:25:02Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -4559,7 +4559,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-714 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-715 -->
-## P-715 — Basketball/NBA — OKC Thunder @ MIL Bucks · scheduled 2026-11-29T01:00:00Z
+## P-715 — Basketball/NBA — OKC Thunder @ MIL Bucks · 2026-11-29 AEDT (scheduled 2026-11-29T01:00:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T01:00:00Z` (card header `2026-11-29T12:00:00+11:00`). Original `MINI20261129T0949A-G0003` (7712 B, SHA-256 `916187e943018bac32dfd0630244f58e5dc5e255da5121faca2bcc3253a0d08e`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0003.md`, seal `SEALED` at `2026-11-29T01:01:05Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 
@@ -4681,7 +4681,7 @@ Ranks are the registered ranks from intake `2026-11-29-1`.
 <!-- END RESEARCH ADDENDUM P-715 2026-11-29-settlement-revision-1 -->
 
 <!-- BEGIN CANONICAL RESEARCH P-716 -->
-## P-716 — Basketball/NBA — PHI 76ers @ HOU Rockets · scheduled 2026-11-29T01:30:00Z
+## P-716 — Basketball/NBA — PHI 76ers @ HOU Rockets · 2026-11-29 AEDT (scheduled 2026-11-29T01:30:00Z)
 
 Canonical retention by prompt-4 import `2026-11-29T09:30:00+00:00`. Scheduled start `2026-11-29T01:30:00Z` (card header `2026-11-29T12:30:00+11:00`). Original `MINI20261129T0949A-G0004` (8375 B, SHA-256 `78e6dd9f82769989fa60498193cae4007c1011477680330c274595ffef9826e1`, source `archive/settled_minis_2026-11-29/MINI20261129T0949A/sealed/MINI20261129T0949A-G0004.md`, seal `SEALED` at `2026-11-29T01:27:55Z`). Original card follows verbatim; no forecast reissued; Track P scored separately via `ml one-chat score`.
 

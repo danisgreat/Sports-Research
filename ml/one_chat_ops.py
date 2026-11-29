@@ -289,7 +289,8 @@ def skeleton(key: str, game: dict, contracts: list[dict]) -> str:
     """The card's ONECHAT_V1 block with everything the request fixes already filled in; the chat fills the rest."""
     head = dict(format=O.FORMAT, card_key=key, sport=game["sport"], competition=game["competition"], home=game["home"],
                 away=game["away"], scheduled_start=game["scheduled_start"], request_at="FILL", research_start_at="FILL",
-                research_end_at="FILL", not_started_source="FILL", not_started_observed_at="FILL", outcome_exposure="NONE")
+                research_end_at="FILL", not_started_source="FILL", not_started_observed_at="FILL", outcome_exposure="NONE",
+                sensitivity_flips="NONE")  # SENS-FLIP-v1 (v29.5): labels whose side flips under the card's own scenarios
     picks = [f"{r['label']},{r['family']},{r['side']},{r['line']},P?,,CENTRE?,BASIS?,RESULT_URL?" for r in contracts]
     facts = [f"{side},{f},VALUE_OR_MISSING?,SOURCE_URL_OR_REASON?,OBSERVED_AT?" for side in ("HOME", "AWAY")
              for f in O.required_facts(game["sport"])]

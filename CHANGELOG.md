@@ -9,8 +9,12 @@ Owner order: add the rule changes the audit supports, and make StatMuse the prim
 - **SOURCES §2.3:** StatMuse is the primary statistics source and first settlement lineage for the NBA, WNBA, NFL, CFB, NHL,
   MLB and StatMuse FC soccer; it is not a field owner for schedule, availability or lineups. NCAAB keeps its routes.
 - The basketball, soccer, ice hockey, baseball and American football prompts point to the rules at step 3.
-- **Unchanged:** the kit, the registered ranker, scoring and EVALUATION_PLAN_v29.0. Unranking no-direction lines stays with
-  SELECT-SHADOW-v2: in this batch they went 6W / 4L against 6W / 9L for lines with a lean.
+- **Ranker (SEL-2026.11.29-v5, owner order):** RANK-v5 for requests from 30 November 2026 ranks only lines at least 0.55 given
+  a decision and not flagged CONTRADICTS_OWN_CENTRE, INCOHERENT_ACROSS_LINES, NO_RESULT_SOURCE or SENSITIVITY_FLIPS (new
+  optional `sensitivity_flips` header). Earlier cards keep RANK-v4 ranks byte for byte; `ml.selection_shadow` reports
+  RANK-v4 beside it. On the 24 sealed development cards RANK-v4 went 22W / 25L and the SIGNAL filters 12W / 15L: no
+  evidence either way yet.
+- **Unchanged:** the kit, scoring, the Track P statistic and EVALUATION_PLAN_v29.0.
 - **v30.0 list:** full-member T20I row, NCAAB row, measured back-to-back totals effect, and a ranker that skips flipping or
   absence-driven lines once a prospective shadow supports it. [Implementation](research/verification/framework_change_2026-11-29-1/IMPLEMENTATION.md).
 

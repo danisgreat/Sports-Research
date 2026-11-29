@@ -28,8 +28,8 @@ Away team first in the final column. Ranks for the three unsealed cards (P-706, 
 ## Custody and readback
 
 - `prediction logs/PREDICTION_LOG_COMBINED_11.md` before: **345,599 B**, SHA-256 `8e65cc64d0ab82dec8b5c88645450609cd3378af92694991e9beb8cac79cb5a3`, equal to the after-state recorded by the P-697–P-703 import.
-- Appended: **199,464 B** (13 canonical wrappers holding the original card bytes, and 13 settlement addenda).
-- After: **545,063 B**, SHA-256 `cc2407148537843ca9daaf70dc2f3532a07e69c0ab73b995530ef2e2e6d7112d`. The prefix is byte-identical; no CRLF in the suffix.
+- Appended: **199,698 B** (13 canonical wrappers holding the original card bytes, and 13 settlement addenda).
+- After: **545,297 B**, SHA-256 `86fc0c90ebcca0a114668dd200c4d1eb35860f5e83364d1d630ac93ade91e02c`. The prefix is byte-identical; no CRLF in the suffix.
 - [CANONICAL_READBACK.csv](CANONICAL_READBACK.csv): **26/26** blocks found byte-exact after the prefix.
 - **Deep loss register:** 13 reviews (`DLR-2026-11-29-001` to `013`) appended to `research/deep_loss/DEEP_LOSS_REGISTER.csv`; `ml deep-loss check` reports the register valid (54 reviews).
 

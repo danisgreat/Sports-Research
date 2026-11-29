@@ -2,8 +2,9 @@
 
 v29.5 adds the [research rules from the 29 November 2026 audit](#research-rules-v295): StatMuse first for statistics,
 availability sized or left unpriced, availability read in the last three hours, sensitivity flips stated, the full card
-kept in the mini, and a sign check before registering. They change how a card is researched and written, not the kit,
-the ranking or the scoring.
+kept in the mini, and a sign check before registering. The ranking changes too (RANK-v5, for requests from 30
+November 2026): only lines with a direction that pass the card's own checks are ranked. The kit and the scoring are
+unchanged.
 
 v29.2 adds the [checklist before you hand over a card](#before-you-hand-over-a-card-v292) and the
 [rules for writing a request yourself](#if-you-register-the-request-yourself-drops-v292). Every rule in them was
@@ -46,6 +47,7 @@ research_end_at: 2026-11-20T16:10:00+11:00
 not_started_source: https://<page that showed the game had not started>
 not_started_observed_at: 2026-11-20T16:05:00+11:00
 outcome_exposure: NONE
+sensitivity_flips: NONE
 
 PICKS
 label,family,side,line,p,lean,centre,availability_basis,result_source
@@ -64,7 +66,7 @@ HOME,key_absences,MISSING,no injury report is published for this league,
 <!-- END ONECHAT_V1 <MINI_KEY>-G0001 -->
 ```
 
-**Header.** Every time carries its offset. `outcome_exposure` is `NONE` or a plain sentence of what you saw.
+**Header.** Every time carries its offset. `outcome_exposure` is `NONE` or a plain sentence of what you saw. `sensitivity_flips` (v29.5) is `NONE` or the labels whose side flips under a scenario the card prints, such as `L1;L2`.
 
 **PICKS.** One label per supplied line, one row per side.
 
@@ -183,10 +185,10 @@ Owner order of 29 November 2026, from the audit of P-704 to P-716
    sealed before the first play, and research is never hurried. *From P-711: sealed 24 hours early; the four Knicks
    listed doubtful or questionable were all ruled out before tip.*
 4. **Say when a lean flips (SENS-FLIP-v1).** Sometimes a scenario printed on the card flips which side a line
-   favours. The card's opening paragraph then says so, line by line:
-   `SENSITIVITY_FLIPS: L1 (−10 points for PHI), L2 (league prior only)`. Back-to-back and rest scenarios count. This is
-   a report only: it changes no number, rank or score. *From P-705, P-709, P-715 and P-716: all four flipped under
-   their own printed scenarios, and all four lost.*
+   favours. List those labels in the block header, `sensitivity_flips: L1;L2` (or `NONE`), and say why in the opening
+   paragraph: `SENSITIVITY_FLIPS: L1 (−10 points for PHI), L2 (league prior only)`. Back-to-back and rest scenarios
+   count. A listed line keeps its numbers and is scored, but it is not ranked (RANK-v5, below). *From P-705, P-709,
+   P-715 and P-716: all four flipped under their own printed scenarios, and all four lost.*
 5. **The full card stays in the mini (CARD-RETAIN-v1).** The mini you return is a mini-log-10 file holding every
    card's full bytes, its `ONECHAT_V1` block included. A summary table or a list of percentages is not a mini and
    cannot be imported. If the drop or seal cannot be made, put the finished card in the mini at once and say so.
@@ -196,9 +198,17 @@ Owner order of 29 November 2026, from the audit of P-704 to P-716
    more than the line. Ask the owner to confirm the sign before registering. Register exactly what the owner
    confirms; never correct it yourself. *From P-710 (Illinois +26.5 against Western Kentucky).*
 
+**How lines are ranked (RANK-v5, SEL-2026.11.29-v5).** Owner order of 29 November 2026. For a request made on or
+after 30 November 2026 (AEDT), the repository ranks the favoured side of each priced line by its probability given a
+decision (your p divided by the sum of the line's priced sides), highest first. A line is not ranked when that
+probability is below 0.55 (no direction), or when it contradicts your own centre, contradicts another of your lines,
+has no result page, or is listed in `sensitivity_flips`. An unranked line keeps its numbers, is scored like every other
+line and is marked `RANK_EXCLUDED`. A card may have one ranked line or none. Requests made earlier keep the previous
+ranking (highest stated p first, every priced line), so no earlier rank changes.
+
 ## What happens to the card
 
-The owner's repository reads the block as written. It refuses a block that is incomplete or does not add up, and tells the owner why. It never changes a number. It computes the comparison itself: your numbers on the supplied lines against a constant 0.5, game by game, and ranks your lines by your own numbers. The test is described in the [plan](EVALUATION_PLAN_v29.0.md); it can show an advantage as soon as the evidence is strong enough, and does not get easier to pass by being checked often. It also notes, without changing anything, a number within 5 points of 0.5, a number that sits on the wrong side of your own centre, a priced line with an unmeasured absence, a plus handicap and (v29.2) lines whose prices contradict one another (a higher Over more likely than a lower one, a harder handicap more likely than an easier one), so those can be tested on results. A check drop warns you about contradicting lines before you seal.
+The owner's repository reads the block as written. It refuses a block that is incomplete or does not add up, and tells the owner why. It never changes a number. It computes the comparison itself: your numbers on the supplied lines against a constant 0.5, game by game, and ranks your lines by your own numbers (RANK-v5 above). The test is described in the [plan](EVALUATION_PLAN_v29.0.md); it can show an advantage as soon as the evidence is strong enough, and does not get easier to pass by being checked often. It also notes, without changing anything, a number within 5 points of 0.5, a number that sits on the wrong side of your own centre, a priced line with an unmeasured absence, a plus handicap and (v29.2) lines whose prices contradict one another (a higher Over more likely than a lower one, a harder handicap more likely than an easier one), so those can be tested on results. A check drop warns you about contradicting lines before you seal.
 
 **Kit row (v29.2).** Each game in the packet names the kit row its competition reaches. Pass that exact key to the kit. If the packet says the game falls to a family prior, say so on the card, or name the row that is this competition and why.
 
