@@ -343,7 +343,7 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
         (folder / "SKELETON.md").write_text(skeleton(key, game, contracts), encoding="utf-8")
     ordered = sorted(games, key=lambda g: O.T.clock(g[1]["scheduled_start"], "scheduled_start"))
     packet = [f"# Chat packet {mini}: {len(ordered)} games", "",
-              "Follow ONE_CHAT_BRIEF_v29.2.md from the repository's main branch. Work the games in the order below (earliest start first).",
+              "Follow ONE_CHAT_BRIEF_v29.5.md from the repository's main branch. Work the games in the order below (earliest start first).",
               "For each game: research, then fill the skeleton's FILL and ? fields, and hand over the finished card at once.",
               "Keep the card key, sport, competition, home, away, scheduled_start and every PICKS label, family, side and line exactly as given.",
               "HOME and AWAY are the sides named in each skeleton's home and away fields (the request's first- and second-named sides unless it names a home side or uses '@'); price them by name.",

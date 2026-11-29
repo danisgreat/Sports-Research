@@ -1,6 +1,6 @@
 # PROMPT 1 — sport file: ICE HOCKEY
 
-**P-2026.11.23-v29.4 · prompt 1 sport file.** Use this file together with the [prompt 1 core](../1_GAME_CARD.md): read the core first, then this file. The core holds every rule shared by all sports, including the shared rules of steps 1, 3, 4, 5 and 7; this file holds this sport's own instructions for steps 1–7. At each step apply the core's shared rules for that step together with this file's. Fill in the Upcoming game block below; it is the only part the owner edits. Do not read the other sport files.
+**P-2026.11.29-v29.5 · prompt 1 sport file.** Use this file together with the [prompt 1 core](../1_GAME_CARD.md): read the core first, then this file. The core holds every rule shared by all sports, including the shared rules of steps 1, 3, 4, 5 and 7; this file holds this sport's own instructions for steps 1–7. At each step apply the core's shared rules for that step together with this file's. Fill in the Upcoming game block below; it is the only part the owner edits. Do not read the other sport files.
 
 ICE HOCKEY
 ----------------------------
@@ -41,6 +41,8 @@ For a new event, use the mini's next stable LOCAL-<MINI_KEY>-G0001-style event k
 ## 3. Evidence, goalies and archive
 
 Also apply the core's **Step 3 — Evidence, line-ups and online history** shared rules ([prompt 1 core](../1_GAME_CARD.md)).
+
+**v29.5 research rules ([brief](../../../research/external/ONE_CHAT_BRIEF_v29.5.md#research-rules-v295)).** StatMuse is the first source for every statistic for the NHL (STATMUSE-PRIMARY-v1); official league and club pages stay the authority for schedule, availability, lineups and results. A top-rotation absence is measured from StatMuse with-and-without games, or the line is left `UNPRICED` when the card's stress case flips its side (AVAIL-SIZE-v1). Availability comes from the latest official report in the three hours before the scheduled start (AVAIL-LATE-v1). The card states every line whose side flips under its own scenarios (SENS-FLIP-v1).
 
 **Availability research (AVAIL-2026.10.16-v4).** Read and apply [ROSTER_AVAILABILITY_PROTOCOL](../../../ROSTER_AVAILABILITY_PROTOCOL.md) §§1–6 for both sides: exact starters/starting role, selected bench/replacements, current injuries/illness/suspensions/absences, and late changes. Complete its official match → both teams → eligibility/medical → permitted provider → local-language/obscure-competition escalation before reporting a missing field. Record actual searches, evidence/times and failures in the existing Evidence receipt/A3/A8; update the existing lineup-state metadata and audit C20. A roster, probable starter or predicted side is not confirmation. Recheck around the actual competition release window and immediately before freeze; re-price changed inputs. Never invent a healthy roster, bench or confirmation. If material gaps survive the full search, retain supported scenarios or qualitative/NO_FORECAST research with the exact reason. Model output is read only through the reference stage this prompt runs and, after the card is written, the card freeze (RULES_REFERENCE Part A §1, MLSCOPE-v3); market and decision-lab material are never read.
 
