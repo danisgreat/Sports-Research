@@ -10,7 +10,9 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.12.01-v29.6 / CR-2026.12.01-R1 / P-2026.12.01-v29.6 / SCV-2026.12.01-v21: sealed games count from their scheduled start.** Owner order 1 December 2026. 22 of 24 sealed cards were excluded only because no permitted page gives a wall-clock first play. Under [FIRSTPLAY-PROXY-v1](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-01.md), a game with no first-play evidence is timed from its scheduled start (the earlier of the card's and the registered start) in fixed-start sports. The research and a GitHub-timed seal must still precede it, so 12 sealed games become eligible instead of 1. A supplied capture still takes precedence, and tennis keeps the capture rule. Unsealed cards stay out of the Track P test; they were already used in training (CARD-TRAIN-v1 admits every settled card, sealed or not), the scoreboard and the deep loss reviews.
+**Current release — MDS-2026.12.01-v29.7 / CR-2026.12.01-R2 / P-2026.12.01-v29.7 / SCV-2026.12.01-v21: cycle through sources (SRC-CYCLE-v1).** Owner order 1 December 2026: when a source lacks a field, research and settlement work down the sport's source order and follow each source's own links before anything is left MISSING or UNRESOLVED, in every sport ([SOURCES SRC-CYCLE-v1](SOURCES.md#src-cycle-v1-cycle-through-permitted-sources-until-the-field-is-found-1-december-2026)). Blocked or rules-unknown hosts are still never opened, even when the owner names them: cricbuzz.com is blocked for every AI agent and espncricinfo.com's rules are unknown. Applied at once to P-705: Cricket World's report → scorecard → ball-by-ball commentary gives the Heat 34/2 after six overs. The Under 44.5 (rank 1) is WIN and the Over is LOSS ([revision-2](research/verification/settlement_import_2026-12-01-1/SETTLEMENT_REVISION_2.md)), so P-704–P-716 have 0 UNRESOLVED rows.
+
+**Previous release — MDS-2026.12.01-v29.6 / CR-2026.12.01-R1 / P-2026.12.01-v29.6 / SCV-2026.12.01-v21: sealed games count from their scheduled start.** Owner order 1 December 2026. 22 of 24 sealed cards were excluded only because no permitted page gives a wall-clock first play. Under [FIRSTPLAY-PROXY-v1](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-01.md), a game with no first-play evidence is timed from its scheduled start (the earlier of the card's and the registered start) in fixed-start sports. The research and a GitHub-timed seal must still precede it, so 12 sealed games become eligible instead of 1. A supplied capture still takes precedence, and tennis keeps the capture rule. Unsealed cards stay out of the Track P test; they were already used in training (CARD-TRAIN-v1 admits every settled card, sealed or not), the scoreboard and the deep loss reviews.
 
 **Previous release — MDS-2026.11.29-v29.5 / CR-2026.11.29-R1 / P-2026.11.29-v29.5 / SCV-2026.11.18-v20: research rules from the P-704–P-716 audit.** Owner order 29 November 2026. [ONE_CHAT_BRIEF_v29.5](research/external/ONE_CHAT_BRIEF_v29.5.md#research-rules-v295) adds six card-writing rules. StatMuse is the first statistics source for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (STATMUSE-PRIMARY-v1); official pages stay the authority for schedule, availability, lineups and results. A top-rotation absence is measured from with-and-without games, or the line is left `UNPRICED` when the card's own stress case flips its side (AVAIL-SIZE-v1). Availability is read from the latest official report in the three hours before the start (AVAIL-LATE-v1). Lines whose side flips under the card's own scenarios are named (SENS-FLIP-v1). The returned mini carries every card's full bytes (CARD-RETAIN-v1), and a suspect handicap sign is confirmed with the owner before registering (SIGN-CHECK-v1). The ranker changes by owner order (SEL-2026.11.29-v5, RANK-v5): for requests from 30 November 2026, a line is ranked only with a direction (at least 0.55 given a decision) and when it passes the card's own checks, including `sensitivity_flips`; earlier cards keep their ranks. The kit, scoring and the Track P statistic are unchanged. [Implementation](research/verification/framework_change_2026-11-29-1/IMPLEMENTATION.md).
 
@@ -46,7 +48,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.6 · CR-2026.12.01-R1 · P-2026.12.01-v29.6 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.7 · CR-2026.12.01-R2 · P-2026.12.01-v29.7 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3210 admitted contract rows, 1419 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
@@ -55,7 +57,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Learning store | view 15; 5402 events, 5402 results, 8 team-statistic rows, 0 player-availability rows |
 | Adjustment ledger | 0 contract rows on 0 cards; 0 adjustment rows |
 | Prospective shadow ledger | 12 frozen rows on 2 events (`research/prospective/CYCLE_SHADOW_LEDGER.csv`) |
-| Effective settlements (imported local-key rows) | 959 rows, 69 revised by settlement imports, 2 UNRESOLVED |
+| Effective settlements (imported local-key rows) | 959 rows, 71 revised by settlement imports, 0 UNRESOLVED |
 | Permanently closed unattainable contracts | 9 exact rows; DO_NOT_RETRY; excluded from sporting scores |
 | Active releases | none |
 
@@ -66,11 +68,11 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Item | Value |
 |---|---|
 | Status | ACTIVE |
-| Method | MDS-2026.12.01-v29.6 (generated from VERSIONS.csv) |
-| Control revision | CR-2026.12.01-R1 (generated from VERSIONS.csv) |
+| Method | MDS-2026.12.01-v29.7 (generated from VERSIONS.csv) |
+| Control revision | CR-2026.12.01-R2 (generated from VERSIONS.csv) |
 | Scoring version | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
 | Selection version | SEL-2026.11.29-v5 (generated from VERSIONS.csv) |
-| Prompt suite | P-2026.12.01-v29.6 (generated from VERSIONS.csv) |
+| Prompt suite | P-2026.12.01-v29.7 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
 | Active local mini | NONE (owner instruction 12 November 2026, CR-2026.11.12-R1). The repository holds no active mini. Each research chat starts and keeps its own mini under its own distinct MINI_KEY (WORKFLOW prompt 2: parallel minis use distinct namespaces). The former files, all settled or empty, are in [archive/retired_active_minis_2026-11-12/](archive/retired_active_minis_2026-11-12/README.md) |
 | Mini-log format | `mini-log-10` (in-progress `mini-log-2` through `mini-log-9` retain their format and issued cores) |

@@ -1,5 +1,16 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 1 December 2026 — v29.7 / CR-2026.12.01-R2: SRC-CYCLE-v1 and the P-705 six-over settlement
+
+- Owner order: cycle through sources when one lacks a field, in every sport. SOURCES gains SRC-CYCLE-v1 with a general
+  order, per-sport orders audited on 1 December 2026, and the hosts not to open. The rule is added to prompt 1, prompt 3
+  and the chat brief (rule 7).
+- The owner named cricbuzz and ESPNcricinfo; neither was opened. cricbuzz.com is `BLOCKED_FOR_AI` for every AI agent and
+  espncricinfo.com is `RULES_UNKNOWN` (robots.txt 403).
+- P-705 revision-2: Heat 34/2 after six overs, from Cricket World's ball-by-ball commentary (overs 1–6 sum to 34; the
+  innings sums to 137; fall of wickets agrees with Cricket Australia). Under 44.5 (rank 1) WIN, Over LOSS. Queue item
+  U-704-1 closed; addendum appended to Part 11; Track P outcomes `research/one_chat/outcomes/2026-12-01-1`.
+
 ## 1 December 2026 — v29.6 / CR-2026.12.01-R1 / SCV-2026.12.01-v21: FIRSTPLAY-PROXY-v1
 
 - Owner order: stop sealed games going unused. A game whose outcome rows carry no first-play evidence is timed from its

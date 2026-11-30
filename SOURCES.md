@@ -20,6 +20,40 @@
 
 **What changed.** The source adapters, parsers, retrieval jobs, probes and the matrix generator are gone. The **routes** in the sport tables below (sections 2 and 3, and the reachability matrix) remain the way to find each fact; the **commands** that fetched, parsed or hashed them (`sources.py`, `research/src/...`, `python -B -m ...`, `*.json` receipts) are historical. Wherever an older section below names one of those, read it as a description of what the route returns, and open the page yourself.
 
+## SRC-CYCLE-v1. Cycle through permitted sources until the field is found ·1 December 2026
+
+**Owner order, 1 December 2026:** "you need to cycle through sources for the information if one source doesn't give it to you; this has to be applied throughout all sports." It applies to every sport, to pregame research and to settlement, and to every field: a final, a period or phase score, corners, a six-over score, a first play, a statistic, an absence. SRC-ALT-v3 still decides which sources may be opened.
+
+1. **Never stop at the first source that lacks the field.** Work down the sport's order below, then the general order, until the field is found or every step is exhausted.
+2. **Follow the source's own links first.** A match report links its scorecard; a scorecard links its commentary, over-by-over, play-by-play or stats page. Open the linked page; never guess an address the source does not publish. *From P-705: the cricket.com.au report had no six-over score, but Cricket World's report linked its scorecard, and the scorecard linked a ball-by-ball commentary that settled it (34/2).*
+3. **Audit every host before opening it** (`python -m ml source-audit --url …`). A `BLOCKED_FOR_AI` or `RULES_UNKNOWN` host is skipped and logged, never reached by a proxy, a cache, a mirror or another agent name. This includes a host the owner names. *On 1 December 2026, cricbuzz.com was BLOCKED_FOR_AI for every AI agent and espncricinfo.com was RULES_UNKNOWN (robots.txt 403).*
+4. **Log every attempt**, found or not, with URL, audit status, retrieval time and capture hash (settlement: `SOURCE_SEARCH_ATTEMPTS.csv`; pregame: the card's narrative). A field is `UNRESOLVED` or `MISSING` only after the whole order is exhausted, and the queue item names every source tried.
+5. **Cross-check what you find** against an independent source wherever one exists: a sum check (periods, overs, halves), a scorecard total, a fall of wickets, a second outlet's final.
+6. **Price fields are never read**, on any source (STATS-ONLY-v2, no-market rule).
+
+**General order (every sport).**
+1. StatMuse, where it covers the league (STATMUSE-PRIMARY-v1).
+2. The league's or competition's official site and its linked match pages.
+3. Both clubs' official sites (match report, game centre, schedule results).
+4. Permitted statistics providers and their linked detail pages.
+5. Reputable media match reports.
+6. A web search restricted to permitted domains, to find pages on any of the above.
+
+**Sport orders (audited 1 December 2026 for scripts; re-audit before use).**
+
+| Sport | Order (each host ALLOWED or NO_RULES_FILE unless noted) | Not to be opened |
+|---|---|---|
+| NBA, WNBA | StatMuse box score → Fox Sports scores/game page (score fields only) → team sites → official injury PDFs `ak-static.cms.nba.com` | nba.com (blocked for scripts and ChatGPT), basketball-reference.com, cbssports.com (blocked for scripts) |
+| NCAAB | Fox Sports game page → both schools' sites (schedule, game centre) | ncaa.com (blocked for scripts and ChatGPT); StatMuse has no college basketball |
+| NHL | StatMuse box score → Fox Sports box score (periods) → nhl.com game centre → team sites | hockey-reference.com (blocked for scripts) |
+| NFL, CFB | StatMuse → nfl.com scores → Fox Sports → team or school sites | |
+| MLB | StatMuse → statsapi.mlb.com (NO_RULES_FILE) → Fox Sports → team sites | |
+| Soccer | StatMuse FC (score) → FotMob (halves, corners, events) → league site (for example legaseriea.it, premierleague.com) → club sites | |
+| Cricket | cricket.com.au reports and scorecard data → Cricket World report → its linked scorecard and ball-by-ball commentary → ICC → club sites → sportsguff | cricbuzz.com (blocked for every AI agent), espncricinfo.com (rules unknown), espn.com cricket, crex.com, crickettimes.com (blocked for scripts) |
+| AFL, AFLW | afl.com.au match centre → club sites → media reports | aflw.com.au (rules unknown on 1 Dec 2026) |
+| NRL | nrl.com draw and match centre → club sites → media reports | |
+| Tennis | atptour.com / wtatennis.com scores → tournament site → media reports | |
+
 ## SRC-ALT-v3. Each reader is judged by its own agent name ·11 November 2026
 
 **Owner instruction, 11 November 2026** (implementing the 11 November review). It supersedes the "conservative union" paragraph of SRC-ALT-v2 below for pages opened **by hand**; everything else in SRC-ALT-v2 stays in force.
