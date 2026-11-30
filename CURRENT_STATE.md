@@ -10,7 +10,9 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.11.29-v29.5 / CR-2026.11.29-R1 / P-2026.11.29-v29.5 / SCV-2026.11.18-v20: research rules from the P-704–P-716 audit.** Owner order 29 November 2026. [ONE_CHAT_BRIEF_v29.5](research/external/ONE_CHAT_BRIEF_v29.5.md#research-rules-v295) adds six card-writing rules. StatMuse is the first statistics source for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (STATMUSE-PRIMARY-v1); official pages stay the authority for schedule, availability, lineups and results. A top-rotation absence is measured from with-and-without games, or the line is left `UNPRICED` when the card's own stress case flips its side (AVAIL-SIZE-v1). Availability is read from the latest official report in the three hours before the start (AVAIL-LATE-v1). Lines whose side flips under the card's own scenarios are named (SENS-FLIP-v1). The returned mini carries every card's full bytes (CARD-RETAIN-v1), and a suspect handicap sign is confirmed with the owner before registering (SIGN-CHECK-v1). The ranker changes by owner order (SEL-2026.11.29-v5, RANK-v5): for requests from 30 November 2026, a line is ranked only with a direction (at least 0.55 given a decision) and when it passes the card's own checks, including `sensitivity_flips`; earlier cards keep their ranks. The kit, scoring and the Track P statistic are unchanged. [Implementation](research/verification/framework_change_2026-11-29-1/IMPLEMENTATION.md).
+**Current release — MDS-2026.12.01-v29.6 / CR-2026.12.01-R1 / P-2026.12.01-v29.6 / SCV-2026.12.01-v21: sealed games count from their scheduled start.** Owner order 1 December 2026. 22 of 24 sealed cards were excluded only because no permitted page gives a wall-clock first play. Under [FIRSTPLAY-PROXY-v1](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-01.md), a game with no first-play evidence is timed from its scheduled start (the earlier of the card's and the registered start) in fixed-start sports. The research and a GitHub-timed seal must still precede it, so 12 sealed games become eligible instead of 1. A supplied capture still takes precedence, and tennis keeps the capture rule. Unsealed cards stay out of the Track P test; they were already used in training (CARD-TRAIN-v1 admits every settled card, sealed or not), the scoreboard and the deep loss reviews.
+
+**Previous release — MDS-2026.11.29-v29.5 / CR-2026.11.29-R1 / P-2026.11.29-v29.5 / SCV-2026.11.18-v20: research rules from the P-704–P-716 audit.** Owner order 29 November 2026. [ONE_CHAT_BRIEF_v29.5](research/external/ONE_CHAT_BRIEF_v29.5.md#research-rules-v295) adds six card-writing rules. StatMuse is the first statistics source for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (STATMUSE-PRIMARY-v1); official pages stay the authority for schedule, availability, lineups and results. A top-rotation absence is measured from with-and-without games, or the line is left `UNPRICED` when the card's own stress case flips its side (AVAIL-SIZE-v1). Availability is read from the latest official report in the three hours before the start (AVAIL-LATE-v1). Lines whose side flips under the card's own scenarios are named (SENS-FLIP-v1). The returned mini carries every card's full bytes (CARD-RETAIN-v1), and a suspect handicap sign is confirmed with the owner before registering (SIGN-CHECK-v1). The ranker changes by owner order (SEL-2026.11.29-v5, RANK-v5): for requests from 30 November 2026, a line is ranked only with a direction (at least 0.55 given a decision) and when it passes the card's own checks, including `sensitivity_flips`; earlier cards keep their ranks. The kit, scoring and the Track P statistic are unchanged. [Implementation](research/verification/framework_change_2026-11-29-1/IMPLEMENTATION.md).
 
 **Previous release — MDS-2026.11.23-v29.4 / CR-2026.11.23-R2 / P-2026.11.23-v29.4 / SCV-2026.11.18-v20: contracts and pairs, from a third external review.** `prepare` keeps two different totals as two contracts, reads a half-point run line as the winner only in MLB (NPB and KBO allow ties), and maps every supplied line to a contract row. The coherence flag compares lines only when the registered request puts them on one family, period, endpoint, action and unit, with intake and score using the same definitions. The packet names reviewed competition aliases ([KIT_COMPETITION_ALIASES.csv](research/one_chat/KIT_COMPETITION_ALIASES.csv)); the kit is unchanged. The shadow top-two plan is replaced before any eligible game by [SELECT-SHADOW-v2](research/external/SELECTION_SHADOW_PLAN_v2.md): both picks winning per request, one conditional probability, verified inputs only, conflicting grades refused. Sealed cards, the registered rank and score, and [EVALUATION_PLAN_v29.0](research/external/EVALUATION_PLAN_v29.0.md) are unchanged; intake 2026-11-22-2 rescored with 0 custody problems. [Triage](research/verification/external_reviews_2026-11-23/TRIAGE.md).
 
@@ -44,7 +46,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.11.29-v29.5 · CR-2026.11.29-R1 · P-2026.11.29-v29.5 · SCV-2026.11.18-v20 · SEL-2026.11.29-v5 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.6 · CR-2026.12.01-R1 · P-2026.12.01-v29.6 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3210 admitted contract rows, 1419 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
@@ -64,11 +66,11 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Item | Value |
 |---|---|
 | Status | ACTIVE |
-| Method | MDS-2026.11.29-v29.5 (generated from VERSIONS.csv) |
-| Control revision | CR-2026.11.29-R1 (generated from VERSIONS.csv) |
-| Scoring version | SCV-2026.11.18-v20 (generated from VERSIONS.csv) |
+| Method | MDS-2026.12.01-v29.6 (generated from VERSIONS.csv) |
+| Control revision | CR-2026.12.01-R1 (generated from VERSIONS.csv) |
+| Scoring version | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
 | Selection version | SEL-2026.11.29-v5 (generated from VERSIONS.csv) |
-| Prompt suite | P-2026.11.29-v29.5 (generated from VERSIONS.csv) |
+| Prompt suite | P-2026.12.01-v29.6 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
 | Active local mini | NONE (owner instruction 12 November 2026, CR-2026.11.12-R1). The repository holds no active mini. Each research chat starts and keeps its own mini under its own distinct MINI_KEY (WORKFLOW prompt 2: parallel minis use distinct namespaces). The former files, all settled or empty, are in [archive/retired_active_minis_2026-11-12/](archive/retired_active_minis_2026-11-12/README.md) |
 | Mini-log format | `mini-log-10` (in-progress `mini-log-2` through `mini-log-9` retain their format and issued cores) |
@@ -122,7 +124,7 @@ Full tables: [research/scoreboard/SCOREBOARD.md](research/scoreboard/SCOREBOARD.
 | Base rates and regimes | [BASE_RATES_REGISTER.md](PARAMETERS.md#part-c-base_rates_register) |
 | Sources and reachability | [SOURCES.md](SOURCES.md) |
 | Previous results | [ARCHIVE_USE_GUIDE.md](ARCHIVE_USE_GUIDE.md), [Previous Sports Results/README.md](https://github.com/danisgreat/Sports-Research/blob/2ea94f6f718d1f43c7af9e567008495114ef9cef/Previous%20Sports%20Results/README.md) |
-| Scoring | SCV-2026.11.18-v20 (generated from VERSIONS.csv) |
+| Scoring | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
 | Verification | [VERIFICATION_PROTOCOL.md](VERIFICATION_PROTOCOL.md) |
 | Proposed improvements | [HYPOTHESIS_REGISTER.md](HYPOTHESIS_REGISTER.md) |
 | Retrospective and recommendation status | [FRAMEWORK_RETROSPECTIVE_2026-10-09.md](archive/root_documents_2026-10-14/FRAMEWORK_RETROSPECTIVE_2026-10-09.md); latest audit [retrospective_2026-11-16-1](research/verification/retrospective_2026-11-16-1/RETROSPECTIVE_REPORT.md) (on request, P-001 to P-685) with its [improvement plan](research/verification/framework_change_2026-11-16-1/CHANGE_PROPOSAL.md); earlier cohort retrospectives of 11, 16 and 21 October under research/verification/ |

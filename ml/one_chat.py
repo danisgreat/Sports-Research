@@ -101,6 +101,13 @@ PENDING_REFS = "refs/forecast-pending" if SEAL_BRANCH == "forecast-seals" else f
 REQUEST_INDEX = "research/one_chat/REQUEST_INDEX.csv"
 DISPOSITIONS = "research/one_chat/REQUEST_DISPOSITIONS.csv"
 ELIGIBLE = "SEALED_PRE_START_SERVER"
+# FIRSTPLAY-PROXY-v1 (v29.6, owner order 1 December 2026): a game whose outcome rows carry no first-play evidence at all
+# is timed from its scheduled start (the earlier of the card's and the registered request's), so a seal GitHub timed
+# before that start counts as sealed before play. Fixed-start sports only: these games are delayed, never started early.
+# A supplied first-play capture or actual_start always takes precedence, and a capture that fails verification still
+# excludes the game. Tennis and other sports with estimated start times keep the capture requirement.
+FIRSTPLAY_PROXY_SPORTS = ("Basketball", "Ice Hockey", "American Football", "Baseball", "Soccer", "Cricket",
+                          "Rugby League", "Rugby Union", "Australian Rules")
 
 
 class OneChatError(ValueError):
@@ -1144,6 +1151,17 @@ def timing_label(card: dict, actual_start: str, seal: dict) -> str:
     return "SEALED_PRE_START_SERVER" if seal["seal_basis"] == "SERVER_PUSH_TIME" else "SEALED_PRE_START_CLIENT"
 
 
+def scheduled_proxy(card: dict, registered: str) -> str:
+    """FIRSTPLAY-PROXY-v1: the earlier of the card's and the registered scheduled start, as an ISO time; '' if neither parses."""
+    times = []
+    for value, name in ((card.get("scheduled_start", ""), "scheduled_start"), (registered, "registered scheduled_start")):
+        try:
+            times.append(T.clock(value, name))
+        except (ValueError, TypeError):
+            pass
+    return min(times).astimezone(timezone.utc).isoformat() if times else ""
+
+
 def _conditional(rows: list[dict]) -> dict:
     """p of each side given that the line is decided (no push): p / (sum of the line's priced sides)."""
     total = {}
@@ -1200,7 +1218,9 @@ def _read_outcomes(paths, repo, captures, require_committed) -> tuple[dict, list
                     proof, digest = capture(r.get("first_play_capture_path", "")) if r.get("first_play_capture_path") else (None, "")
                     ok = (re.match(r"https?://\S+$", r.get("first_play_source", "")) and digest and digest == r.get("first_play_capture_sha256")
                           and r.get("first_play_excerpt", "") and r["first_play_excerpt"] in proof.read_text(encoding="utf-8", errors="replace"))
-                    r["_first_play"] = "VERIFIED" if ok else "UNVERIFIED"
+                    supplied = any(r.get(f, "").strip() for f in ("actual_start", "first_play_source", "first_play_capture_path",
+                                                                     "first_play_capture_sha256", "first_play_excerpt"))
+                    r["_first_play"] = "VERIFIED" if ok else ("UNVERIFIED" if supplied else "NOT_CAPTURED")
             key = (r["card_key"], r["label"], r["side"].upper())
             if key in grades and grades[key]["grade"] != r["grade"]:
                 raise OneChatError(f"{key}: two outcome rows give different grades")
@@ -1280,6 +1300,8 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
     missing_sealed = sorted({r["card_key"] for r in repo.seals} - set(cards))
     if missing_sealed:
         custody.append("Sealed games omitted from supplied intakes: " + ", ".join(missing_sealed))
+    registered_start = {r["card_key"]: r.get("scheduled_start", "") for r in repo.requests}
+    proxied = set()
     for r in repo.requests:
         if r["card_key"] not in cards and r["card_key"] not in {d["card_key"] for d in repo.dispositions}:
             custody.append(r["card_key"]+": registered request has no accounted-for card/disposition intake")
@@ -1342,6 +1364,12 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
         open_rows = [r for r in mine if (r["label"], r["side"]) not in done]
         starts = {g["actual_start"] for g in done.values() if g.get("actual_start")}
         first_play = {g["_first_play"] for g in done.values()}
+        if first_play == {"NOT_CAPTURED"} and not starts and card["sport"] in FIRSTPLAY_PROXY_SPORTS:
+            proxy = scheduled_proxy(card, registered_start.get(key, ""))
+            if proxy:
+                starts, first_play = {proxy}, {"SCHEDULED_PROXY"}
+                proxied.add(key)
+        first_play = {"UNVERIFIED" if f == "NOT_CAPTURED" else f for f in first_play}
         label = timing_label(card, next(iter(starts)), seals[key]) if len(starts) == 1 else "TIMING_UNKNOWN"
         dropped = [r for r in priced if (r["label"], r["side"]) not in done] if due else []
         scored = [r for r in priced if (r["label"], r["side"]) in done]
@@ -1504,6 +1532,7 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
                    games_scored_after_dropping_rows=sum(1 for c in coverage if c["eligible"] and c["dropped_rows"]),
                    games_settlement_unattainable=sum(c["exclusion"] == "SETTLEMENT_UNATTAINABLE" for c in coverage),
                    games_first_play_unverified=sum(c["exclusion"] == "FIRST_PLAY_UNVERIFIED" for c in coverage),
+                   games_first_play_scheduled_proxy=sum(1 for c in coverage if c["card_key"] in proxied and c["eligible"]),
                    worst_case_verdict="NOT_ASSESSABLE" if custody else worst_case["verdict"],
                    worst_case_e_value=worst_case["e_value"], worst_case_lower_bound_95=worst_case["lower_bound_95"],
                     assessed_prefix_mean=decision["assessed_prefix_mean"],
