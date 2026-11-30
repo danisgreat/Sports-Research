@@ -1,5 +1,15 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 1 December 2026 — v29.6 / CR-2026.12.01-R1 / SCV-2026.12.01-v21: FIRSTPLAY-PROXY-v1
+
+- Owner order: stop sealed games going unused. A game whose outcome rows carry no first-play evidence is timed from its
+  scheduled start (the earlier of the card's and the registered start) in fixed-start sports; the research and the
+  GitHub-timed seal must still precede it. Census of 1 December: 12 eligible games instead of 1.
+- A supplied capture still takes precedence; a failing capture still excludes; tennis keeps the capture rule.
+- Training already admits every settled card, sealed or not; this is now stated in RULES_REFERENCE. Unsealed cards stay
+  out of the Track P test. [Amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-01.md).
+- `ml one-chat score` reports `games_first_play_scheduled_proxy`. Tests: `ml/tests/test_v29_6_firstplay_proxy.py`.
+
 ## 29 November 2026 — v29.5 / CR-2026.11.29-R1 / P-2026.11.29-v29.5: research rules from the P-704–P-716 audit
 
 Owner order: add the rule changes the audit supports, and make StatMuse the primary statistics source.
