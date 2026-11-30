@@ -35,3 +35,23 @@ def test_all_keeps_going_for_a_second_lineage_and_exhaustion_is_reported(tmp_pat
     assert [a["outcome"] for a in attempts].count("FOUND") == 2
     none = C.cycle(["https://blocked.example/a", "https://nofield.example/a"], tmp_path / "x", find="over 6", audit=audit, fetch=fetch)
     assert none[-1]["outcome"] == "EXHAUSTED"
+
+
+def test_a_rerun_into_the_same_folder_never_overwrites_an_earlier_capture(tmp_path):
+    first = C.cycle(["https://good.example/a"], tmp_path, find="over 6", audit=audit, fetch=fetch)[-1]
+    PAGES["https://good.example/a"] = b"End of over 6 (5 runs) 34/2 (page edited later)"
+    try:
+        second = C.cycle(["https://good.example/a"], tmp_path, find="over 6", audit=audit, fetch=fetch)[-1]
+    finally:
+        PAGES["https://good.example/a"] = b"End of over 6 (5 runs) 34/2"
+    assert first["capture"] != second["capture"]
+    import hashlib
+    assert hashlib.sha256((tmp_path / first["capture"]).read_bytes()).hexdigest() == first["sha256"]
+
+
+def test_exhaustion_is_a_failing_exit_code_through_the_cli(tmp_path, monkeypatch):
+    import pytest
+    monkeypatch.setattr(C, "cycle", lambda *a, **k: [dict(outcome="EXHAUSTED", site_answer="", url="", capture="", detail="")])
+    with pytest.raises(SystemExit) as raised:
+        C.main(["--out", str(tmp_path), "--url", "https://blocked.example/a"])
+    assert raised.value.code == 1

@@ -39,9 +39,18 @@ def _now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
-def _name(url: str, n: int) -> str:
-    slug = re.sub(r"[^A-Za-z0-9]+", "_", urlparse(url).netloc + urlparse(url).path).strip("_")[:90]
-    return f"{n:02d}_{slug or 'page'}.html"
+def _name(url: str, n: int, body: bytes, out: Path) -> str:
+    """A capture name that never overwrites: position, host and path, a hash of the full URL (query included), the
+    retrieval time and a hash of the bytes. An existing name gets a counter rather than being replaced."""
+    parsed = urlparse(url)
+    slug = re.sub(r"[^A-Za-z0-9]+", "_", parsed.netloc + parsed.path).strip("_")[:70] or "page"
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    base = f"{n:02d}_{slug}_{hashlib.sha256(url.encode()).hexdigest()[:8]}_{stamp}_{hashlib.sha256(body).hexdigest()[:8]}"
+    name, k = f"{base}.html", 1
+    while (out / name).exists():
+        k += 1
+        name = f"{base}_{k}.html"
+    return name
 
 
 def cycle(urls, out, *, find: str | None = None, keep_going: bool = False, audit=None, fetch=None) -> list[dict]:
@@ -73,8 +82,9 @@ def cycle(urls, out, *, find: str | None = None, keep_going: bool = False, audit
             row.update(outcome="FIELD_NOT_FOUND", detail=f"no match for {find!r}", bytes=len(body))
             attempts.append(row)
             continue
-        name = _name(url, n)
-        (out / name).write_bytes(body)
+        name = _name(url, n, body, out)
+        with (out / name).open("xb") as fh:  # exclusive create: an earlier capture is never overwritten
+            fh.write(body)
         row.update(outcome="FOUND", capture=name, bytes=len(body), sha256=hashlib.sha256(body).hexdigest())
         attempts.append(row)
         found = True
@@ -103,7 +113,10 @@ def main(argv=None) -> int:
     attempts = cycle(args.url, args.out, find=args.find, keep_going=args.all)
     for a in attempts:
         print(f"{a['outcome']:<16} {a['site_answer']:<15} {a['url']}  {a['capture'] or a['detail']}")
-    return 0 if any(a["outcome"] == "FOUND" for a in attempts) else 1
+    if not any(a["outcome"] == "FOUND" for a in attempts):
+        # Raised, not returned: `python -m ml source-cycle` dispatches through ml.run, which discards return values.
+        raise SystemExit(1)
+    return 0
 
 
 if __name__ == "__main__":
