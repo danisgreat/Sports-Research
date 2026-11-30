@@ -1,0 +1,16 @@
+# Fox Sports NHL scoreboard 2026-10-17: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-17
+# Original page SHA-256 de5c0b535aafbd059a06157fc37f73c4a06a47dd90068e870335309024959361 (252493 B), retrieved 2026-11-30T18:12:05+00:00
+FOX:NHL:44677	2026-10-17	NJD 2 @ WSH 4	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-washington-capitals-oct-17-2026-game-boxscore-44677
+FOX:NHL:44678	2026-10-17	CAR 3 @ WPG 2	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-winnipeg-jets-oct-17-2026-game-boxscore-44678
+FOX:NHL:44679	2026-10-17	VAN 2 @ TBL 4	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-tampa-bay-lightning-oct-17-2026-game-boxscore-44679
+FOX:NHL:44680	2026-10-17	SEA 3 @ FLA 8	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-florida-panthers-oct-17-2026-game-boxscore-44680
+FOX:NHL:44681	2026-10-17	BUF 3 @ MTL 4	FINAL / OT	https://www.foxsports.com/nhl/buffalo-sabres-vs-montreal-canadiens-oct-17-2026-game-boxscore-44681
+FOX:NHL:44682	2026-10-17	NYI 4 @ TOR 1	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-toronto-maple-leafs-oct-17-2026-game-boxscore-44682
+FOX:NHL:44684	2026-10-17	NYR 0 @ CBJ 1	FINAL / OT	https://www.foxsports.com/nhl/new-york-rangers-vs-columbus-blue-jackets-oct-17-2026-game-boxscore-44684
+FOX:NHL:44686	2026-10-17	DAL 4 @ CHI 0	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-chicago-blackhawks-oct-17-2026-game-boxscore-44686
+FOX:NHL:44683	2026-10-17	SJS 3 @ DET 4	FINAL / SO	https://www.foxsports.com/nhl/san-jose-sharks-vs-detroit-red-wings-oct-17-2026-game-boxscore-44683
+FOX:NHL:44685	2026-10-17	OTT 1 @ PHI 3	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-philadelphia-flyers-oct-17-2026-game-boxscore-44685
+FOX:NHL:44687	2026-10-17	STL 2 @ NSH 5	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-nashville-predators-oct-17-2026-game-boxscore-44687
+FOX:NHL:44688	2026-10-17	BOS 4 @ LAK 1	FINAL	https://www.foxsports.com/nhl/boston-bruins-vs-los-angeles-kings-oct-17-2026-game-boxscore-44688
+FOX:NHL:44689	2026-10-17	PIT 2 @ VGK 6	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-vegas-golden-knights-oct-17-2026-game-boxscore-44689
+FOX:NHL:44690	2026-10-17	EDM 6 @ UTA 2	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-utah-mammoth-oct-17-2026-game-boxscore-44690

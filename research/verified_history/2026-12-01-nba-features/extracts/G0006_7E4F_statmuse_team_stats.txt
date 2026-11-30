@@ -1,0 +1,36 @@
+# StatMuse team stats https://www.statmuse.com/nba/ask/spurs-vs-trail-blazers-box-score-november-25-2026; original page SHA-256 1720c66288e500c24ea91287d5723758e230b9d643482df491a4eac848a8fca2; retrieved 2026-11-29T08:18:15+00:00
+team	stat	value
+Portland Trail Blazers	AST	29
+Portland Trail Blazers	BLK	3
+Portland Trail Blazers	DREB	36
+Portland Trail Blazers	FG3A	50
+Portland Trail Blazers	FG3M	19
+Portland Trail Blazers	FGA	94
+Portland Trail Blazers	FGM	37
+Portland Trail Blazers	FTA	31
+Portland Trail Blazers	FTM	23
+Portland Trail Blazers	OREB	14
+Portland Trail Blazers	PF	19
+Portland Trail Blazers	PTS_2ND_CHANCE	11
+Portland Trail Blazers	PTS_FASTBREAK	13
+Portland Trail Blazers	PTS_OFF_TOV	14
+Portland Trail Blazers	PTS_PAINT	34
+Portland Trail Blazers	STL	8
+Portland Trail Blazers	TOV	8
+San Antonio Spurs	AST	21
+San Antonio Spurs	BLK	5
+San Antonio Spurs	DREB	41
+San Antonio Spurs	FG3A	36
+San Antonio Spurs	FG3M	10
+San Antonio Spurs	FGA	90
+San Antonio Spurs	FGM	39
+San Antonio Spurs	FTA	29
+San Antonio Spurs	FTM	23
+San Antonio Spurs	OREB	14
+San Antonio Spurs	PF	20
+San Antonio Spurs	PTS_2ND_CHANCE	18
+San Antonio Spurs	PTS_FASTBREAK	5
+San Antonio Spurs	PTS_OFF_TOV	9
+San Antonio Spurs	PTS_PAINT	38
+San Antonio Spurs	STL	5
+San Antonio Spurs	TOV	14

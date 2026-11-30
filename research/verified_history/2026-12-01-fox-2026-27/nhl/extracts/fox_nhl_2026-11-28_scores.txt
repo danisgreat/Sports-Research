@@ -1,0 +1,15 @@
+# Fox Sports NHL scoreboard 2026-11-28: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-28
+# Original page SHA-256 18f26a2af1d5cfcded85a03e36e8e37bba8bb3fc71548fa702a70182816fded1 (248209 B), retrieved 2026-11-30T18:13:38+00:00
+FOX:NHL:44968	2026-11-28	MTL 2 @ VGK 6	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-vegas-golden-knights-nov-28-2026-game-boxscore-44968
+FOX:NHL:44969	2026-11-28	TBL 2 @ FLA 1	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-florida-panthers-nov-28-2026-game-boxscore-44969
+FOX:NHL:44972	2026-11-28	OTT 2 @ CAR 3	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-carolina-hurricanes-nov-28-2026-game-boxscore-44972
+FOX:NHL:44974	2026-11-28	NSH 3 @ DET 2	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-detroit-red-wings-nov-28-2026-game-boxscore-44974
+FOX:NHL:44975	2026-11-28	TOR 2 @ PIT 3	FINAL / OT	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-pittsburgh-penguins-nov-28-2026-game-boxscore-44975
+FOX:NHL:44971	2026-11-28	WSH 4 @ STL 1	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-st-louis-blues-nov-28-2026-game-boxscore-44971
+FOX:NHL:44973	2026-11-28	WPG 1 @ NJD 2	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-new-jersey-devils-nov-28-2026-game-boxscore-44973
+FOX:NHL:44970	2026-11-28	CGY 0 @ NYR 1	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-new-york-rangers-nov-28-2026-game-boxscore-44970
+FOX:NHL:44976	2026-11-28	NYI 2 @ PHI 1	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-philadelphia-flyers-nov-28-2026-game-boxscore-44976
+FOX:NHL:44977	2026-11-28	UTA 4 @ DAL 7	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-dallas-stars-nov-28-2026-game-boxscore-44977
+FOX:NHL:44978	2026-11-28	SJS 3 @ COL 6	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-colorado-avalanche-nov-28-2026-game-boxscore-44978
+FOX:NHL:44979	2026-11-28	ANA 4 @ LAK 5	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-los-angeles-kings-nov-28-2026-game-boxscore-44979
+FOX:NHL:44980	2026-11-28	EDM 3 @ SEA 2	FINAL / OT	https://www.foxsports.com/nhl/edmonton-oilers-vs-seattle-kraken-nov-28-2026-game-boxscore-44980

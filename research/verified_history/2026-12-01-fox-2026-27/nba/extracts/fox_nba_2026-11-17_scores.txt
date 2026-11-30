@@ -1,0 +1,7 @@
+# Fox Sports NBA scoreboard 2026-11-17: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-17
+# Original page SHA-256 c10e2f2f882ff028200d7521eed5aac6a36164d4cbd84fa7235881d51e3fc8a8 (221789 B), retrieved 2026-11-30T18:11:04+00:00
+FOX:NBA:106737	2026-11-17	New York Knicks 111 @ Toronto Raptors 102	FINAL	https://www.foxsports.com/nba/new-york-knicks-vs-toronto-raptors-nov-17-2026-game-boxscore-106737
+FOX:NBA:106738	2026-11-17	Detroit Pistons 105 @ San Antonio Spurs 93	FINAL	https://www.foxsports.com/nba/detroit-pistons-vs-san-antonio-spurs-nov-17-2026-game-boxscore-106738
+FOX:NBA:106739	2026-11-17	Portland Trail Blazers 105 @ Minnesota Timberwolves 106	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-minnesota-timberwolves-nov-17-2026-game-boxscore-106739
+FOX:NBA:106741	2026-11-17	Utah Jazz 132 @ Los Angeles Clippers 107	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-la-clippers-nov-17-2026-game-boxscore-106741
+FOX:NBA:106740	2026-11-17	Charlotte Hornets 114 @ Los Angeles Lakers 118	FINAL / OT	https://www.foxsports.com/nba/charlotte-hornets-vs-los-angeles-lakers-nov-17-2026-game-boxscore-106740

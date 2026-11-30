@@ -1,0 +1,14 @@
+# Fox Sports NBA scoreboard 2026-10-23: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-23
+# Original page SHA-256 c916def06085b854b85d7fb4b5a1c11df7036358374cb5c3fe0f451ffc523140 (248095 B), retrieved 2026-11-30T18:10:16+00:00
+FOX:NBA:106554	2026-10-23	Chicago Bulls 132 @ Milwaukee Bucks 125	FINAL	https://www.foxsports.com/nba/chicago-bulls-vs-milwaukee-bucks-oct-23-2026-game-boxscore-106554
+FOX:NBA:106549	2026-10-23	Atlanta Hawks 128 @ Charlotte Hornets 81	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-charlotte-hornets-oct-23-2026-game-boxscore-106549
+FOX:NBA:106550	2026-10-23	New York Knicks 103 @ Boston Celtics 107	FINAL	https://www.foxsports.com/nba/new-york-knicks-vs-boston-celtics-oct-23-2026-game-boxscore-106550
+FOX:NBA:106551	2026-10-23	Toronto Raptors 112 @ Washington Wizards 102	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-washington-wizards-oct-23-2026-game-boxscore-106551
+FOX:NBA:106553	2026-10-23	Dallas Mavericks 121 @ Indiana Pacers 105	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-indiana-pacers-oct-23-2026-game-boxscore-106553
+FOX:NBA:106552	2026-10-23	Minnesota Timberwolves 115 @ Orlando Magic 93	FINAL	https://www.foxsports.com/nba/minnesota-timberwolves-vs-orlando-magic-oct-23-2026-game-boxscore-106552
+FOX:NBA:106555	2026-10-23	Detroit Pistons 128 @ Miami Heat 111	FINAL	https://www.foxsports.com/nba/detroit-pistons-vs-miami-heat-oct-23-2026-game-boxscore-106555
+FOX:NBA:106556	2026-10-23	New Orleans Pelicans 119 @ Utah Jazz 120	FINAL	https://www.foxsports.com/nba/new-orleans-pelicans-vs-utah-jazz-oct-23-2026-game-boxscore-106556
+FOX:NBA:107731	2026-10-23	Houston Rockets 114 @ San Antonio Spurs 110	FINAL	https://www.foxsports.com/nba/houston-rockets-vs-san-antonio-spurs-oct-23-2026-game-boxscore-107731
+FOX:NBA:106557	2026-10-23	Los Angeles Clippers 117 @ Los Angeles Lakers 125	FINAL	https://www.foxsports.com/nba/la-clippers-vs-los-angeles-lakers-oct-23-2026-game-boxscore-106557
+FOX:NBA:106558	2026-10-23	Memphis Grizzlies 111 @ Golden State Warriors 108	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-golden-state-warriors-oct-23-2026-game-boxscore-106558
+FOX:NBA:106559	2026-10-23	Portland Trail Blazers 128 @ Sacramento Kings 120	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-sacramento-kings-oct-23-2026-game-boxscore-106559

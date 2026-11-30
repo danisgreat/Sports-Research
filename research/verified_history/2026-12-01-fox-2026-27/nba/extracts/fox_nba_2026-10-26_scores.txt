@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-10-26: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-26
+# Original page SHA-256 d65903101c9f0827ee53581f63dc19b014d2de9f08d51e1896d7e6bfe8339687 (236741 B), retrieved 2026-11-30T18:10:22+00:00
+FOX:NBA:106575	2026-10-26	Minnesota Timberwolves 125 @ Cleveland Cavaliers 127	FINAL / OT	https://www.foxsports.com/nba/minnesota-timberwolves-vs-cleveland-cavaliers-oct-26-2026-game-boxscore-106575
+FOX:NBA:106576	2026-10-26	Washington Wizards 103 @ Charlotte Hornets 110	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-charlotte-hornets-oct-26-2026-game-boxscore-106576
+FOX:NBA:106577	2026-10-26	Chicago Bulls 99 @ Boston Celtics 134	FINAL	https://www.foxsports.com/nba/chicago-bulls-vs-boston-celtics-oct-26-2026-game-boxscore-106577
+FOX:NBA:106578	2026-10-26	Dallas Mavericks 113 @ Miami Heat 109	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-miami-heat-oct-26-2026-game-boxscore-106578
+FOX:NBA:106579	2026-10-26	Phoenix Suns 114 @ Oklahoma City Thunder 125	FINAL	https://www.foxsports.com/nba/phoenix-suns-vs-oklahoma-city-thunder-oct-26-2026-game-boxscore-106579
+FOX:NBA:106580	2026-10-26	Indiana Pacers 102 @ Milwaukee Bucks 110	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-milwaukee-bucks-oct-26-2026-game-boxscore-106580
+FOX:NBA:106581	2026-10-26	Atlanta Hawks 110 @ Houston Rockets 120	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-houston-rockets-oct-26-2026-game-boxscore-106581
+FOX:NBA:106582	2026-10-26	Memphis Grizzlies 110 @ Utah Jazz 105	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-utah-jazz-oct-26-2026-game-boxscore-106582
+FOX:NBA:106583	2026-10-26	Golden State Warriors 134 @ Denver Nuggets 114	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-denver-nuggets-oct-26-2026-game-boxscore-106583

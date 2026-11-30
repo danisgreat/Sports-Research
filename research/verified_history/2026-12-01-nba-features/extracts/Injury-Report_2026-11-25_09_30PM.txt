@@ -1,0 +1,82 @@
+# Official NBA injury report Injury-Report_2026-11-25_09_30PM.pdf; source https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_09_30PM.pdf; original PDF SHA-256 79f0f095e0001b1e15179f4a9c081968eaa08a438f999646a658b212b4e5eb11; published 2026-11-25T21:30:00-05:00
+game_date	matchup	team	player	status	reason
+11/25/2026	MIA@PHI	Miami Heat	Antetokounmpo, Giannis	Available	Injury/Illness - Right Groin Tendinitis
+11/25/2026	MIA@PHI	Miami Heat	Donaldson, Tre	Out	G League - Two- Way
+11/25/2026	MIA@PHI	Miami Heat	Gardner, Myron	Available	Injury/Illness - Right Hamstring Strain
+11/25/2026	MIA@PHI	Miami Heat	Goldin, Vladislav	Out	G League - Two- Way
+11/25/2026	MIA@PHI	Philadelphia 76ers	Embiid, Joel	Out	Injury/Illness - Illness
+11/25/2026	MIA@PHI	Philadelphia 76ers	Hukporti, Ariel	Out	
+11/25/2026	CHI@CHA	Chicago Bulls	Awaka, Tobe	Out	G League - Two- Way
+11/25/2026	CHI@CHA	Chicago Bulls	Powell, Norman	Out	Injury/Illness - Right Hamstring Strain
+11/25/2026	CHI@CHA	Chicago Bulls	Sellers, Jaylin	Out	G League - Two- Way
+11/25/2026	CHI@CHA	Chicago Bulls	Smith, Jalen	Out	Injury/Illness - Gastrointestinal Illness
+11/25/2026	CHI@CHA	Chicago Bulls	Wilson, Caleb	Out	
+11/25/2026	CHI@CHA	Charlotte Hornets	Ajayi, Michael	Out	G League - Two- Way
+11/25/2026	CHI@CHA	Charlotte Hornets	Allen, Grayson	Out	Concussion Protocol
+11/25/2026	CHI@CHA	Charlotte Hornets	Boswell, Kylan	Out	G League - Two- Way
+11/25/2026	CHI@CHA	Charlotte Hornets	James, Sion	Available	Injury/Illness - Left Thigh Soreness
+11/25/2026	CHI@CHA	Charlotte Hornets	Kalkbrenner, Ryan	Out	
+11/25/2026	CHI@CHA	Charlotte Hornets	Knueppel, Kon	Out	Injury/Illness - Left Hamstring Strain
+11/25/2026	CHI@CHA	Charlotte Hornets	Schroder, Dennis	Out	Injury/Illness - Left Hamstring Strain
+11/25/2026	CLE@NYK	Cleveland Cavaliers	Austin, Zack	Out	G League - Two- Way
+11/25/2026	CLE@NYK	Cleveland Cavaliers	Diop, Khalifa	Out	G League - On Assignment
+11/25/2026	CLE@NYK	Cleveland Cavaliers	Mobley, Evan	Out	Injury/Illness - Left Great Toe Sprain
+11/25/2026	CLE@NYK	Cleveland Cavaliers	Tomlin, Nae'Qwan	Out	
+11/25/2026	CLE@NYK	Cleveland Cavaliers	Udeh Jr., Ernest	Out	G League - Two- Way
+11/25/2026	CLE@NYK	New York Knicks	Anunoby, OG	Out	Injury/Illness - Left Calf Strain
+11/25/2026	CLE@NYK	New York Knicks	Brunson, Jalen	Available	Injury/Illness - Illness
+11/25/2026	CLE@NYK	New York Knicks	Clarkson, Jordan	Out	Injury/Illness - Right Plantar Fasciitis
+11/25/2026	CLE@NYK	New York Knicks	Hart, Josh	Available	Injury/Illness - Right Shoulder Sprain
+11/25/2026	CLE@NYK	New York Knicks	McBride, Miles	Out	
+11/25/2026	CLE@NYK	New York Knicks	Towns, Karl- Anthony	Available	
+11/25/2026	MIN@OKC	Minnesota Timberwolves	Beringer, Joan	Available	Injury/Illness - Right Face Mask
+11/25/2026	MIN@OKC	Minnesota Timberwolves	Clark, Jaylen	Out	Injury/Illness - Right Hamstring Strain
+11/25/2026	MIN@OKC	Minnesota Timberwolves	DiVincenzo, Donte	Out	
+11/25/2026	MIN@OKC	Minnesota Timberwolves	Edwards, Anthony	Out	Injury/Illness - Right Knee
+11/25/2026	MIN@OKC	Minnesota Timberwolves	Zikarsky, Rocco	Out	G League - Two- Way
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Holmgren, Chet	Out	
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Mara, Aday	Out	Injury/Illness - Right Shin Contusion
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Sorber, Thomas	Out	Injury/Illness - Right Knee Surgery
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Topic, Nikola	Out	Injury/Illness - Left Hip Strain
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Wallace, Cason	Out	Injury/Illness - Left Shoulder Surgery
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Williams, Jalen	Out	Injury/Illness - Left Ankle Surgery
+11/25/2026	MIN@OKC	Oklahoma City Thunder	Williams, Jaylin	Out	Injury/Illness - Low Back Spasms
+11/25/2026	BKN@MIL	Brooklyn Nets	Bilodeau, Tyler	Out	G League - Two- Way
+11/25/2026	BKN@MIL	Brooklyn Nets	Jefferson, Joshua	Out	G League - On Assignment
+11/25/2026	BKN@MIL	Brooklyn Nets	Johnson, Chaney	Out	G League - Two- Way
+11/25/2026	BKN@MIL	Brooklyn Nets	Powell, Drake	Out	G League - On Assignment
+11/25/2026	BKN@MIL	Brooklyn Nets	Saraf, Ben	Out	G League - On Assignment
+11/25/2026	BKN@MIL	Brooklyn Nets	Traore, Nolan	Out	Injury/Illness - Right Hamstring Strain
+11/25/2026	LAC@MEM	LA Clippers	Beal, Bradley	Out	
+11/25/2026	LAC@MEM	LA Clippers	Martinelli, Nick	Out	G League - Two- Way
+11/25/2026	LAC@MEM	LA Clippers	Miller, Jordan	Out	
+11/25/2026	LAC@MEM	LA Clippers	Pickett, Jalen	Out	G League - Two- Way
+11/25/2026	LAC@MEM	Memphis Grizzlies	Boozer, Cameron	Out	
+11/25/2026	LAC@MEM	Memphis Grizzlies	Grant, Jerami	Out	Injury/Illness - Left Calf Strain
+11/25/2026	LAC@MEM	Memphis Grizzlies	Jackson, GG	Out	
+11/25/2026	LAC@MEM	Memphis Grizzlies	Pippen Jr., Scotty	Out	
+11/25/2026	LAC@MEM	Memphis Grizzlies	Saunders, Richie	Out	Injury/Illness - Right Knee Surgery
+11/25/2026	PHX@HOU	Phoenix Suns	Spencer, Pat	Out	G League - Two- Way
+11/25/2026	PHX@HOU	Phoenix Suns	Timme, Drew	Out	G League - Two- Way
+11/25/2026	PHX@HOU	Phoenix Suns	Williams, Mark	Out	Injury/Illness - Left Shoulder Surgery
+11/25/2026	PHX@HOU	Houston Rockets	Copeland, Quadir	Out	G League - Two- Way
+11/25/2026	PHX@HOU	Houston Rockets	Phillips, Julian	Out	G League - Two- Way
+11/25/2026	SAC@GSW	Sacramento Kings	LaVine, Zach	Out	Injury/Illness - Right Knee Soreness
+11/25/2026	SAC@GSW	Sacramento Kings	Mogbo, Jonathan	Out	G League - Two- Way
+11/25/2026	SAC@GSW	Sacramento Kings	Raynaud, Maxime	Out	
+11/25/2026	SAC@GSW	Sacramento Kings	Simmons, Ben	Out	
+11/25/2026	SAC@GSW	Golden State Warriors	Butler III, Jimmy	Out	
+11/25/2026	SAC@GSW	Golden State Warriors	Curry, Stephen	Out	Injury/Illness - Right Oblique Tear
+11/25/2026	SAC@GSW	Golden State Warriors	Lendeborg, Yaxel	Available	Injury/Illness - Illness
+11/25/2026	SAC@GSW	Golden State Warriors	Moody, Moses	Out	
+11/25/2026	SAC@GSW	Golden State Warriors	Porzingis, Kristaps	Out	Not With Team
+11/25/2026	SAC@GSW	Golden State Warriors	Williams, Brandon	Available	Injury/Illness - Left Hamstring Strain
+11/25/2026	SAS@POR	San Antonio Spurs	Fox, De'Aaron	Out	Injury/Illness - Right Shin Contusion
+11/25/2026	SAS@POR	San Antonio Spurs	Harper, Dylan	Out	
+11/25/2026	SAS@POR	San Antonio Spurs	Harris, Tobias	Out	Injury/Illness - Left Calf Strain
+11/25/2026	SAS@POR	San Antonio Spurs	Quaintance, Jayden	Out	Injury/Illness - Right Knee Surgery
+11/25/2026	SAS@POR	San Antonio Spurs	Wembanyama, Victor	Available	-
+11/25/2026	SAS@POR	Portland Trail Blazers	Krejci, Vit	Out	Injury/Illness - Left Ankle Fracture
+11/25/2026	SAS@POR	Portland Trail Blazers	Morant, Ja	Out	Injury/Illness - Left Hamstring Strain
+11/25/2026	SAS@POR	Portland Trail Blazers	Sharpe, Shaedon	Out	
+11/25/2026	SAS@POR	Portland Trail Blazers	Youngblood, Chris	Out	

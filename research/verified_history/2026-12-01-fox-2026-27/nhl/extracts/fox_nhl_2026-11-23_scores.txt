@@ -1,0 +1,9 @@
+# Fox Sports NHL scoreboard 2026-11-23: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-23
+# Original page SHA-256 47111bd7677277c886ddab626222a586639c64b37f85715fbd00bddb0c68a6e0 (225006 B), retrieved 2026-11-30T18:13:27+00:00
+FOX:NHL:44931	2026-11-23	CBJ 2 @ NJD 3	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-new-jersey-devils-nov-23-2026-game-boxscore-44931
+FOX:NHL:44932	2026-11-23	UTA 2 @ WPG 4	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-winnipeg-jets-nov-23-2026-game-boxscore-44932
+FOX:NHL:44933	2026-11-23	LAK 2 @ MTL 1	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-montreal-canadiens-nov-23-2026-game-boxscore-44933
+FOX:NHL:44935	2026-11-23	CGY 1 @ OTT 2	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-ottawa-senators-nov-23-2026-game-boxscore-44935
+FOX:NHL:44934	2026-11-23	TOR 4 @ NYI 2	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-new-york-islanders-nov-23-2026-game-boxscore-44934
+FOX:NHL:44936	2026-11-23	ANA 2 @ SEA 3	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-seattle-kraken-nov-23-2026-game-boxscore-44936
+FOX:NHL:44937	2026-11-23	MIN 5 @ SJS 2	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-san-jose-sharks-nov-23-2026-game-boxscore-44937

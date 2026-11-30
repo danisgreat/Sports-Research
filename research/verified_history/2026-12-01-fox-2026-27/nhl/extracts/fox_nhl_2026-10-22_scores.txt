@@ -1,0 +1,14 @@
+# Fox Sports NHL scoreboard 2026-10-22: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-22
+# Original page SHA-256 d0cd98a9adc2037a23adb97f8e535283998f5ee777bb0754490012ac87f35e9e (244749 B), retrieved 2026-11-30T18:12:16+00:00
+FOX:NHL:44710	2026-10-22	ANA 1 @ NJD 4	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-new-jersey-devils-oct-22-2026-game-boxscore-44710
+FOX:NHL:44712	2026-10-22	FLA 0 @ PIT 4	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-pittsburgh-penguins-oct-22-2026-game-boxscore-44712
+FOX:NHL:44713	2026-10-22	NSH 0 @ BOS 6	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-boston-bruins-oct-22-2026-game-boxscore-44713
+FOX:NHL:44714	2026-10-22	NYR 4 @ TOR 5	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-toronto-maple-leafs-oct-22-2026-game-boxscore-44714
+FOX:NHL:44711	2026-10-22	SJS 6 @ OTT 2	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-ottawa-senators-oct-22-2026-game-boxscore-44711
+FOX:NHL:44715	2026-10-22	LAK 3 @ NYI 2	FINAL / OT	https://www.foxsports.com/nhl/los-angeles-kings-vs-new-york-islanders-oct-22-2026-game-boxscore-44715
+FOX:NHL:44716	2026-10-22	WPG 2 @ DAL 3	FINAL / OT	https://www.foxsports.com/nhl/winnipeg-jets-vs-dallas-stars-oct-22-2026-game-boxscore-44716
+FOX:NHL:44717	2026-10-22	VGK 2 @ STL 6	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-st-louis-blues-oct-22-2026-game-boxscore-44717
+FOX:NHL:44718	2026-10-22	MIN 1 @ CGY 2	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-calgary-flames-oct-22-2026-game-boxscore-44718
+FOX:NHL:44719	2026-10-22	CAR 5 @ EDM 6	FINAL / SO	https://www.foxsports.com/nhl/carolina-hurricanes-vs-edmonton-oilers-oct-22-2026-game-boxscore-44719
+FOX:NHL:44720	2026-10-22	UTA 3 @ SEA 5	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-seattle-kraken-oct-22-2026-game-boxscore-44720
+FOX:NHL:44721	2026-10-22	DET 5 @ VAN 2	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-vancouver-canucks-oct-22-2026-game-boxscore-44721

@@ -1,0 +1,4 @@
+# Fox Sports NHL scoreboard 2026-11-13: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-13
+# Original page SHA-256 8f1df784c6c7c8d1046c6c250b596f5a07605f6610b452f9f81abdb1acfc7b03 (206309 B), retrieved 2026-11-30T18:13:06+00:00
+FOX:NHL:44864	2026-11-13	NYR 5 @ VAN 1	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-vancouver-canucks-nov-13-2026-game-boxscore-44864
+FOX:NHL:44865	2026-11-13	NSH 3 @ VGK 2	FINAL / SO	https://www.foxsports.com/nhl/nashville-predators-vs-vegas-golden-knights-nov-13-2026-game-boxscore-44865

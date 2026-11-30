@@ -1,0 +1,6 @@
+# Fox Sports NHL scoreboard 2026-11-04: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-04
+# Original page SHA-256 3d62756f346f7db5e674b3e28ef2361424f351b6a411c8b38789fff26082471a (213620 B), retrieved 2026-11-30T18:12:46+00:00
+FOX:NHL:44803	2026-11-04	CHI 3 @ FLA 5	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-florida-panthers-nov-04-2026-game-boxscore-44803
+FOX:NHL:44802	2026-11-04	OTT 2 @ BUF 1	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-buffalo-sabres-nov-04-2026-game-boxscore-44802
+FOX:NHL:44804	2026-11-04	CGY 1 @ SEA 2	FINAL / OT	https://www.foxsports.com/nhl/calgary-flames-vs-seattle-kraken-nov-04-2026-game-boxscore-44804
+FOX:NHL:44805	2026-11-04	SJS 2 @ LAK 7	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-los-angeles-kings-nov-04-2026-game-boxscore-44805

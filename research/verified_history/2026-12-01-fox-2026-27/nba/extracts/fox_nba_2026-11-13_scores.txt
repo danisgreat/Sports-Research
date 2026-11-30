@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-11-13: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-13
+# Original page SHA-256 bf7cbc4fd2c1cd5d0b4a50f972e965f4aeff4532964fae74f1abed7c3c38b4a7 (238351 B), retrieved 2026-11-30T18:10:57+00:00
+FOX:NBA:106706	2026-11-13	Milwaukee Bucks 99 @ Orlando Magic 107	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-milwaukee-bucks-vs-orlando-magic-nov-13-2026-game-boxscore-106706
+FOX:NBA:106707	2026-11-13	New York Knicks 104 @ Indiana Pacers 106	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-new-york-knicks-vs-indiana-pacers-nov-13-2026-game-boxscore-106707
+FOX:NBA:106708	2026-11-13	Memphis Grizzlies 142 @ New Orleans Pelicans 111	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-memphis-grizzlies-vs-new-orleans-pelicans-nov-13-2026-game-boxscore-106708
+FOX:NBA:106709	2026-11-13	Atlanta Hawks 117 @ Chicago Bulls 125	FINAL / OT	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-atlanta-hawks-vs-chicago-bulls-nov-13-2026-game-boxscore-106709
+FOX:NBA:106710	2026-11-13	Cleveland Cavaliers 121 @ Miami Heat 133	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-cleveland-cavaliers-vs-miami-heat-nov-13-2026-game-boxscore-106710
+FOX:NBA:106711	2026-11-13	Utah Jazz 118 @ Houston Rockets 125	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-utah-jazz-vs-houston-rockets-nov-13-2026-game-boxscore-106711
+FOX:NBA:106712	2026-11-13	Golden State Warriors 85 @ San Antonio Spurs 123	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-golden-state-warriors-vs-san-antonio-spurs-nov-13-2026-game-boxscore-106712
+FOX:NBA:106713	2026-11-13	Portland Trail Blazers 120 @ Sacramento Kings 107	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-portland-trail-blazers-vs-sacramento-kings-nov-13-2026-game-boxscore-106713
+FOX:NBA:106714	2026-11-13	Oklahoma City Thunder 112 @ Los Angeles Clippers 113	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-oklahoma-city-thunder-vs-la-clippers-nov-13-2026-game-boxscore-106714

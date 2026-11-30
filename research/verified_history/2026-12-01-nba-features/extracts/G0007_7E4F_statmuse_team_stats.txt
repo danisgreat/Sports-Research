@@ -1,0 +1,36 @@
+# StatMuse team stats https://www.statmuse.com/nba/ask/heat-vs-knicks-box-score-november-27-2026; original page SHA-256 f134e0c7ed1f40a13fd7c666478c82563c219e33647c8948c29b993b1b9dc9e0; retrieved 2026-11-29T08:18:19+00:00
+team	stat	value
+Miami Heat	AST	26
+Miami Heat	BLK	3
+Miami Heat	DREB	33
+Miami Heat	FG3A	45
+Miami Heat	FG3M	11
+Miami Heat	FGA	90
+Miami Heat	FGM	39
+Miami Heat	FTA	27
+Miami Heat	FTM	19
+Miami Heat	OREB	10
+Miami Heat	PF	23
+Miami Heat	PTS_2ND_CHANCE	17
+Miami Heat	PTS_FASTBREAK	10
+Miami Heat	PTS_OFF_TOV	20
+Miami Heat	PTS_PAINT	46
+Miami Heat	STL	13
+Miami Heat	TOV	10
+New York Knicks	AST	29
+New York Knicks	BLK	1
+New York Knicks	DREB	35
+New York Knicks	FG3A	32
+New York Knicks	FG3M	8
+New York Knicks	FGA	79
+New York Knicks	FGM	37
+New York Knicks	FTA	30
+New York Knicks	FTM	23
+New York Knicks	OREB	7
+New York Knicks	PF	24
+New York Knicks	PTS_2ND_CHANCE	4
+New York Knicks	PTS_FASTBREAK	17
+New York Knicks	PTS_OFF_TOV	13
+New York Knicks	PTS_PAINT	42
+New York Knicks	STL	7
+New York Knicks	TOV	17

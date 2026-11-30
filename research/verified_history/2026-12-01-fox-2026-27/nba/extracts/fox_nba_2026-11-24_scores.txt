@@ -1,0 +1,5 @@
+# Fox Sports NBA scoreboard 2026-11-24: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-24
+# Original page SHA-256 9dc5f016e698b556fa789682d7ce50057eb5b95b98e44e426b0c778928d0b83e (214142 B), retrieved 2026-11-30T18:11:19+00:00
+FOX:NBA:106790	2026-11-24	Detroit Pistons 104 @ Orlando Magic 86	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-detroit-pistons-vs-orlando-magic-nov-24-2026-game-boxscore-106790
+FOX:NBA:106791	2026-11-24	Boston Celtics 131 @ Washington Wizards 116	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-boston-celtics-vs-washington-wizards-nov-24-2026-game-boxscore-106791
+FOX:NBA:106792	2026-11-24	Dallas Mavericks 120 @ Denver Nuggets 101	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-dallas-mavericks-vs-denver-nuggets-nov-24-2026-game-boxscore-106792

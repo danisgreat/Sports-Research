@@ -1,0 +1,9 @@
+# Fox Sports NBA scoreboard 2026-10-31: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-31
+# Original page SHA-256 f1ad90fcdb4ab34fc0c71aae71f210764453c8ae211e161cb4c3bb84742f3daf (229476 B), retrieved 2026-11-30T18:10:32+00:00
+FOX:NBA:106613	2026-10-31	Portland Trail Blazers 112 @ Utah Jazz 90	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-utah-jazz-oct-31-2026-game-boxscore-106613
+FOX:NBA:106614	2026-10-31	Philadelphia 76ers 109 @ Charlotte Hornets 104	FINAL	https://www.foxsports.com/nba/philadelphia-76ers-vs-charlotte-hornets-oct-31-2026-game-boxscore-106614
+FOX:NBA:106615	2026-10-31	Atlanta Hawks 99 @ New Orleans Pelicans 121	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-new-orleans-pelicans-oct-31-2026-game-boxscore-106615
+FOX:NBA:106616	2026-10-31	Cleveland Cavaliers 136 @ Milwaukee Bucks 111	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-milwaukee-bucks-oct-31-2026-game-boxscore-106616
+FOX:NBA:106617	2026-10-31	Sacramento Kings 105 @ Memphis Grizzlies 136	FINAL	https://www.foxsports.com/nba/sacramento-kings-vs-memphis-grizzlies-oct-31-2026-game-boxscore-106617
+FOX:NBA:106618	2026-10-31	Minnesota Timberwolves 111 @ San Antonio Spurs 121	FINAL	https://www.foxsports.com/nba/minnesota-timberwolves-vs-san-antonio-spurs-oct-31-2026-game-boxscore-106618
+FOX:NBA:106619	2026-10-31	Oklahoma City Thunder 98 @ Houston Rockets 119	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-houston-rockets-oct-31-2026-game-boxscore-106619

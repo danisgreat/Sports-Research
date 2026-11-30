@@ -205,3 +205,7 @@ research/one_chat/outcomes/2026-11-29-1/** -text
 # v29.5 / CR-2026.11.29-R1: archived brief and the change record keep exact bytes.
 archive/superseded_2026-11-29/** -text
 research/verification/framework_change_2026-11-29-1/** -text
+
+# v29.9: baseline comparison runs keep exact bytes.
+research/baseline_compare/** -text
+research/verification/framework_change_2026-12-01-1/** -text

@@ -1,0 +1,5 @@
+# Fox Sports NBA scoreboard 2026-10-29: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-29
+# Original page SHA-256 e80b4f26127bb3e0f2de87d559f2afd5b468c277afc0544fcd637747bb594b74 (213995 B), retrieved 2026-11-30T18:10:28+00:00
+FOX:NBA:106600	2026-10-29	Cleveland Cavaliers 111 @ Atlanta Hawks 114	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-atlanta-hawks-oct-29-2026-game-boxscore-106600
+FOX:NBA:106601	2026-10-29	Sacramento Kings 120 @ New Orleans Pelicans 132	FINAL	https://www.foxsports.com/nba/sacramento-kings-vs-new-orleans-pelicans-oct-29-2026-game-boxscore-106601
+FOX:NBA:106602	2026-10-29	Memphis Grizzlies 124 @ Portland Trail Blazers 103	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-portland-trail-blazers-oct-29-2026-game-boxscore-106602

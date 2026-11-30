@@ -1,0 +1,6 @@
+# Fox Sports NHL scoreboard 2026-10-19: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-19
+# Original page SHA-256 62124c7b2eaed8146ae28f28240c5025ec1f186f0cf84ad6087874d910fa1457 (213765 B), retrieved 2026-11-30T18:12:09+00:00
+FOX:NHL:44694	2026-10-19	ANA 2 @ NYR 5	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-new-york-rangers-oct-19-2026-game-boxscore-44694
+FOX:NHL:44693	2026-10-19	COL 2 @ PHI 3	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-philadelphia-flyers-oct-19-2026-game-boxscore-44693
+FOX:NHL:44695	2026-10-19	SJS 1 @ TOR 3	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-toronto-maple-leafs-oct-19-2026-game-boxscore-44695
+FOX:NHL:44696	2026-10-19	PIT 4 @ UTA 5	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-utah-mammoth-oct-19-2026-game-boxscore-44696

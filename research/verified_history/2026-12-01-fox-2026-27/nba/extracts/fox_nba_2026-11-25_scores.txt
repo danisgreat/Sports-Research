@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-11-25: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-25
+# Original page SHA-256 e96a49db735f24c748474731aea411074095cbb630a91f95c5e5e61f58d46042 (238212 B), retrieved 2026-11-30T18:11:21+00:00
+FOX:NBA:106793	2026-11-25	Miami Heat 104 @ Philadelphia 76ers 111	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-miami-heat-vs-philadelphia-76ers-nov-25-2026-game-boxscore-106793
+FOX:NBA:106794	2026-11-25	Chicago Bulls 107 @ Charlotte Hornets 105	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-chicago-bulls-vs-charlotte-hornets-nov-25-2026-game-boxscore-106794
+FOX:NBA:106795	2026-11-25	Cleveland Cavaliers 102 @ New York Knicks 121	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-cleveland-cavaliers-vs-new-york-knicks-nov-25-2026-game-boxscore-106795
+FOX:NBA:106796	2026-11-25	Minnesota Timberwolves 113 @ Oklahoma City Thunder 106	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-minnesota-timberwolves-vs-oklahoma-city-thunder-nov-25-2026-game-boxscore-106796
+FOX:NBA:106797	2026-11-25	Los Angeles Clippers 97 @ Memphis Grizzlies 115	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-la-clippers-vs-memphis-grizzlies-nov-25-2026-game-boxscore-106797
+FOX:NBA:106798	2026-11-25	Brooklyn Nets 104 @ Milwaukee Bucks 97	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-brooklyn-nets-vs-milwaukee-bucks-nov-25-2026-game-boxscore-106798
+FOX:NBA:106799	2026-11-25	Phoenix Suns 104 @ Houston Rockets 116	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-phoenix-suns-vs-houston-rockets-nov-25-2026-game-boxscore-106799
+FOX:NBA:106800	2026-11-25	Sacramento Kings 110 @ Golden State Warriors 129	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-sacramento-kings-vs-golden-state-warriors-nov-25-2026-game-boxscore-106800
+FOX:NBA:106801	2026-11-25	San Antonio Spurs 111 @ Portland Trail Blazers 116	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-san-antonio-spurs-vs-portland-trail-blazers-nov-25-2026-game-boxscore-106801

@@ -10,7 +10,15 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.12.01-v29.8 / CR-2026.12.01-R3 / P-2026.12.01-v29.8 / SCV-2026.12.01-v21: ask every site, every time (SRC-CYCLE-v2).** Owner order 1 December 2026. No source is ruled out in advance: each is asked live at the moment of use, a site that permits access is used, and a refusal is logged before the next source is tried. A refusal is never worked around. `python -m ml source-cycle` does this and logs every answer. Live attempt that day: cricbuzz.com refused every AI agent by name; espncricinfo.com answered 403 even to Claude's own web reader; Cricket World supplied the Heat's 6-over score.
+**Current release — MDS-2026.12.01-v29.9 / CR-2026.12.01-R4 / P-2026.12.01-v29.9 / SCV-2026.12.01-v22: six owner items.** Owner order 1 December 2026 ([implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md)):
+(1) **conditional sealing**: `not_started_source: NONE_FOUND` seals when research ends before the scheduled start, timed from that start;
+(2) **automatic dispositions**: `ml one-chat auto-dispose`;
+(3) the **learning store** gains this season's 294 NBA and 428 NHL results (records reconciled team by team), 485 official NBA injury-report snapshots and 204 team box statistics;
+(4) **kit receipts** are re-run automatically on every sealed card (`ml kit verify-cards`: 3 reproduced, 1 not accepted, 20 cards without a receipt);
+(5) the **cohort** freezes itself at 100 eligible games (14 so far); an advantage can only be shown by results;
+(6) a **baseline comparison** with the team-strength model (`ml baseline-compare`, historical study): on 12 NBA/NHL cards the cards' Brier 0.2428 against the baseline's 0.2347, card minus baseline +0.008 [−0.020, +0.040]. The cards have not beaten a plain form model so far.
+
+**Previous release — MDS-2026.12.01-v29.8 / CR-2026.12.01-R3 / P-2026.12.01-v29.8 / SCV-2026.12.01-v21: ask every site, every time (SRC-CYCLE-v2).** Owner order 1 December 2026. No source is ruled out in advance: each is asked live at the moment of use, a site that permits access is used, and a refusal is logged before the next source is tried. A refusal is never worked around. `python -m ml source-cycle` does this and logs every answer. Live attempt that day: cricbuzz.com refused every AI agent by name; espncricinfo.com answered 403 even to Claude's own web reader; Cricket World supplied the Heat's 6-over score.
 
 **Previous release — MDS-2026.12.01-v29.7 / CR-2026.12.01-R2 / P-2026.12.01-v29.7 / SCV-2026.12.01-v21: cycle through sources (SRC-CYCLE-v1).** Owner order 1 December 2026: when a source lacks a field, research and settlement work down the sport's source order and follow each source's own links before anything is left MISSING or UNRESOLVED, in every sport ([SOURCES SRC-CYCLE-v1](SOURCES.md#src-cycle-v1-cycle-through-permitted-sources-until-the-field-is-found-1-december-2026)). Blocked or rules-unknown hosts are still never opened, even when the owner names them: cricbuzz.com is blocked for every AI agent and espncricinfo.com's rules are unknown. Applied at once to P-705: Cricket World's report → scorecard → ball-by-ball commentary gives the Heat 34/2 after six overs. The Under 44.5 (rank 1) is WIN and the Over is LOSS ([revision-2](research/verification/settlement_import_2026-12-01-1/SETTLEMENT_REVISION_2.md)), so P-704–P-716 have 0 UNRESOLVED rows. CARD-TRAIN-v1 rerun [2026-12-01-1](research/card_training/2026-12-01-1/RECEIPT.csv): 3,212 admitted rows. Track P on 1 December 2026: 14 games in the sequence, none held back; the verdict waits only on request `20261129EE548CBFC071-G0005` from another chat, which has no card or disposition yet.
 
@@ -50,13 +58,13 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.8 · CR-2026.12.01-R3 · P-2026.12.01-v29.8 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.9 · CR-2026.12.01-R4 · P-2026.12.01-v29.9 · SCV-2026.12.01-v22 · SEL-2026.11.29-v5 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3212 admitted contract rows, 1421 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
 | Open cards in the active mini | 0 of 0: none |
 | Frozen league-day events without settlement | 0: none |
-| Learning store | view 15; 5402 events, 5402 results, 8 team-statistic rows, 0 player-availability rows |
+| Learning store | view 18; 6124 events, 6124 results, 212 team-statistic rows, 485 player-availability rows |
 | Adjustment ledger | 0 contract rows on 0 cards; 0 adjustment rows |
 | Prospective shadow ledger | 12 frozen rows on 2 events (`research/prospective/CYCLE_SHADOW_LEDGER.csv`) |
 | Effective settlements (imported local-key rows) | 959 rows, 71 revised by settlement imports, 0 UNRESOLVED |
@@ -70,11 +78,11 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Item | Value |
 |---|---|
 | Status | ACTIVE |
-| Method | MDS-2026.12.01-v29.8 (generated from VERSIONS.csv) |
-| Control revision | CR-2026.12.01-R3 (generated from VERSIONS.csv) |
-| Scoring version | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
+| Method | MDS-2026.12.01-v29.9 (generated from VERSIONS.csv) |
+| Control revision | CR-2026.12.01-R4 (generated from VERSIONS.csv) |
+| Scoring version | SCV-2026.12.01-v22 (generated from VERSIONS.csv) |
 | Selection version | SEL-2026.11.29-v5 (generated from VERSIONS.csv) |
-| Prompt suite | P-2026.12.01-v29.8 (generated from VERSIONS.csv) |
+| Prompt suite | P-2026.12.01-v29.9 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
 | Active local mini | NONE (owner instruction 12 November 2026, CR-2026.11.12-R1). The repository holds no active mini. Each research chat starts and keeps its own mini under its own distinct MINI_KEY (WORKFLOW prompt 2: parallel minis use distinct namespaces). The former files, all settled or empty, are in [archive/retired_active_minis_2026-11-12/](archive/retired_active_minis_2026-11-12/README.md) |
 | Mini-log format | `mini-log-10` (in-progress `mini-log-2` through `mini-log-9` retain their format and issued cores) |
@@ -128,7 +136,7 @@ Full tables: [research/scoreboard/SCOREBOARD.md](research/scoreboard/SCOREBOARD.
 | Base rates and regimes | [BASE_RATES_REGISTER.md](PARAMETERS.md#part-c-base_rates_register) |
 | Sources and reachability | [SOURCES.md](SOURCES.md) |
 | Previous results | [ARCHIVE_USE_GUIDE.md](ARCHIVE_USE_GUIDE.md), [Previous Sports Results/README.md](https://github.com/danisgreat/Sports-Research/blob/2ea94f6f718d1f43c7af9e567008495114ef9cef/Previous%20Sports%20Results/README.md) |
-| Scoring | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
+| Scoring | SCV-2026.12.01-v22 (generated from VERSIONS.csv) |
 | Verification | [VERIFICATION_PROTOCOL.md](VERIFICATION_PROTOCOL.md) |
 | Proposed improvements | [HYPOTHESIS_REGISTER.md](HYPOTHESIS_REGISTER.md) |
 | Retrospective and recommendation status | [FRAMEWORK_RETROSPECTIVE_2026-10-09.md](archive/root_documents_2026-10-14/FRAMEWORK_RETROSPECTIVE_2026-10-09.md); latest audit [retrospective_2026-11-16-1](research/verification/retrospective_2026-11-16-1/RETROSPECTIVE_REPORT.md) (on request, P-001 to P-685) with its [improvement plan](research/verification/framework_change_2026-11-16-1/CHANGE_PROPOSAL.md); earlier cohort retrospectives of 11, 16 and 21 October under research/verification/ |

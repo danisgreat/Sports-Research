@@ -1,0 +1,12 @@
+# Fox Sports NBA scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-29
+# Original page SHA-256 ae7abd7ffba0053881de3d902209b871ec9e3e93adf026385e56c7cf25450dca (240879 B), retrieved 2026-11-30T18:11:29+00:00
+FOX:NBA:106823	2026-11-29	Miami Heat 124 @ Cleveland Cavaliers 119	FINAL	https://www.foxsports.com/nba/miami-heat-vs-cleveland-cavaliers-nov-29-2026-game-boxscore-106823
+FOX:NBA:106818	2026-11-29	Los Angeles Lakers 103 @ Memphis Grizzlies 95	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-memphis-grizzlies-nov-29-2026-game-boxscore-106818
+FOX:NBA:106819	2026-11-29	Boston Celtics 105 @ San Antonio Spurs 126	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-san-antonio-spurs-nov-29-2026-game-boxscore-106819
+FOX:NBA:106820	2026-11-29	Phoenix Suns 105 @ Utah Jazz 112	FINAL	https://www.foxsports.com/nba/phoenix-suns-vs-utah-jazz-nov-29-2026-game-boxscore-106820
+FOX:NBA:106821	2026-11-29	Orlando Magic 108 @ Detroit Pistons 101	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-detroit-pistons-nov-29-2026-game-boxscore-106821
+FOX:NBA:106822	2026-11-29	Denver Nuggets 105 @ Toronto Raptors 118	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-toronto-raptors-nov-29-2026-game-boxscore-106822
+FOX:NBA:106824	2026-11-29	Atlanta Hawks 132 @ New York Knicks 108	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-new-york-knicks-nov-29-2026-game-boxscore-106824
+FOX:NBA:106825	2026-11-29	New Orleans Pelicans 109 @ Portland Trail Blazers 112	FINAL	https://www.foxsports.com/nba/new-orleans-pelicans-vs-portland-trail-blazers-nov-29-2026-game-boxscore-106825
+FOX:NBA:106826	2026-11-29	Los Angeles Clippers 103 @ Golden State Warriors 105	FINAL	https://www.foxsports.com/nba/la-clippers-vs-golden-state-warriors-nov-29-2026-game-boxscore-106826
+FOX:NBA:106827	2026-11-29	Minnesota Timberwolves 116 @ Sacramento Kings 98	FINAL	https://www.foxsports.com/nba/minnesota-timberwolves-vs-sacramento-kings-nov-29-2026-game-boxscore-106827

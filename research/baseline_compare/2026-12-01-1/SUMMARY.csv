@@ -1,0 +1,2 @@
+rule,baseline,cards,rows,card_brier,baseline_brier,card_minus_baseline_mean,lo_95,hi_95,skipped
+BASELINE-CMP-v1,"TEAM-CENTRE-v1 + kit (historical study, post-game capture)",12,48,0.2428,0.2347,0.0081,-0.0196,0.04,

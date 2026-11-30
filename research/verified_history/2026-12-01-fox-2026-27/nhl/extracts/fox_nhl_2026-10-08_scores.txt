@@ -1,0 +1,12 @@
+# Fox Sports NHL scoreboard 2026-10-08: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-08
+# Original page SHA-256 9e3545c6df750b30da5d1925b4610fe8d5193a271ef0a512dea7777137180531 (237204 B), retrieved 2026-11-30T18:11:47+00:00
+FOX:NHL:44615	2026-10-08	UTA 1 @ BOS 6	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-boston-bruins-oct-08-2026-game-boxscore-44615
+FOX:NHL:44614	2026-10-08	PHI 1 @ OTT 2	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-ottawa-senators-oct-08-2026-game-boxscore-44614
+FOX:NHL:44617	2026-10-08	MIN 2 @ TBL 3	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-tampa-bay-lightning-oct-08-2026-game-boxscore-44617
+FOX:NHL:44613	2026-10-08	DAL 4 @ BUF 0	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-buffalo-sabres-oct-08-2026-game-boxscore-44613
+FOX:NHL:44612	2026-10-08	NSH 5 @ MTL 2	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-montreal-canadiens-oct-08-2026-game-boxscore-44612
+FOX:NHL:44616	2026-10-08	VAN 2 @ CAR 7	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-carolina-hurricanes-oct-08-2026-game-boxscore-44616
+FOX:NHL:44618	2026-10-08	CHI 1 @ NYI 4	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-new-york-islanders-oct-08-2026-game-boxscore-44618
+FOX:NHL:44619	2026-10-08	SJS 3 @ STL 2	FINAL / OT	https://www.foxsports.com/nhl/san-jose-sharks-vs-st-louis-blues-oct-08-2026-game-boxscore-44619
+FOX:NHL:44620	2026-10-08	COL 7 @ CGY 3	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-calgary-flames-oct-08-2026-game-boxscore-44620
+FOX:NHL:44621	2026-10-08	TOR 3 @ VGK 4	FINAL / SO	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-vegas-golden-knights-oct-08-2026-game-boxscore-44621

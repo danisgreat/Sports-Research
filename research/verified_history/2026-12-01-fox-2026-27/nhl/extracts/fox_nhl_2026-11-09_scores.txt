@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-11-09: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-09
+# Original page SHA-256 c1ed6572cdd758f791db529c4bc770704a112820c8213e39a67debaef2d6f4c5 (210027 B), retrieved 2026-11-30T18:12:57+00:00
+FOX:NHL:44838	2026-11-09	NYR 1 @ EDM 3	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-edmonton-oilers-nov-09-2026-game-boxscore-44838
+FOX:NHL:44839	2026-11-09	PHI 3 @ VAN 1	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-vancouver-canucks-nov-09-2026-game-boxscore-44839
+FOX:NHL:44840	2026-11-09	NYI 2 @ SJS 3	FINAL / SO	https://www.foxsports.com/nhl/new-york-islanders-vs-san-jose-sharks-nov-09-2026-game-boxscore-44840

@@ -1,0 +1,17 @@
+# Fox Sports NBA scoreboard 2026-11-02: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-02
+# Original page SHA-256 4cfe24fa26cb0aeac7220a2de2701a8caa0cdacd03cbc90cc474b8729637b079 (259813 B), retrieved 2026-11-30T18:10:36+00:00
+FOX:NBA:106624	2026-11-02	Oklahoma City Thunder 117 @ Cleveland Cavaliers 112	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-cleveland-cavaliers-nov-02-2026-game-boxscore-106624
+FOX:NBA:106625	2026-11-02	Atlanta Hawks 108 @ Indiana Pacers 104	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-indiana-pacers-nov-02-2026-game-boxscore-106625
+FOX:NBA:106626	2026-11-02	Brooklyn Nets 90 @ New York Knicks 103	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-new-york-knicks-nov-02-2026-game-boxscore-106626
+FOX:NBA:106627	2026-11-02	Washington Wizards 103 @ Orlando Magic 94	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-orlando-magic-nov-02-2026-game-boxscore-106627
+FOX:NBA:106628	2026-11-02	Detroit Pistons 124 @ Charlotte Hornets 91	FINAL	https://www.foxsports.com/nba/detroit-pistons-vs-charlotte-hornets-nov-02-2026-game-boxscore-106628
+FOX:NBA:106629	2026-11-02	Chicago Bulls 107 @ Philadelphia 76ers 126	FINAL	https://www.foxsports.com/nba/chicago-bulls-vs-philadelphia-76ers-nov-02-2026-game-boxscore-106629
+FOX:NBA:106630	2026-11-02	Sacramento Kings 115 @ Dallas Mavericks 100	FINAL	https://www.foxsports.com/nba/sacramento-kings-vs-dallas-mavericks-nov-02-2026-game-boxscore-106630
+FOX:NBA:106631	2026-11-02	Milwaukee Bucks 100 @ Minnesota Timberwolves 112	FINAL	https://www.foxsports.com/nba/milwaukee-bucks-vs-minnesota-timberwolves-nov-02-2026-game-boxscore-106631
+FOX:NBA:106632	2026-11-02	New Orleans Pelicans 135 @ Memphis Grizzlies 134	FINAL / OT	https://www.foxsports.com/nba/new-orleans-pelicans-vs-memphis-grizzlies-nov-02-2026-game-boxscore-106632
+FOX:NBA:106633	2026-11-02	Boston Celtics 93 @ Houston Rockets 109	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-houston-rockets-nov-02-2026-game-boxscore-106633
+FOX:NBA:106634	2026-11-02	Utah Jazz 97 @ San Antonio Spurs 119	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-san-antonio-spurs-nov-02-2026-game-boxscore-106634
+FOX:NBA:106635	2026-11-02	Portland Trail Blazers 118 @ Denver Nuggets 110	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-denver-nuggets-nov-02-2026-game-boxscore-106635
+FOX:NBA:106636	2026-11-02	Miami Heat 117 @ Los Angeles Lakers 138	FINAL	https://www.foxsports.com/nba/miami-heat-vs-los-angeles-lakers-nov-02-2026-game-boxscore-106636
+FOX:NBA:106637	2026-11-02	Toronto Raptors 125 @ Los Angeles Clippers 118	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-la-clippers-nov-02-2026-game-boxscore-106637
+FOX:NBA:106638	2026-11-02	Phoenix Suns 113 @ Golden State Warriors 116	FINAL	https://www.foxsports.com/nba/phoenix-suns-vs-golden-state-warriors-nov-02-2026-game-boxscore-106638

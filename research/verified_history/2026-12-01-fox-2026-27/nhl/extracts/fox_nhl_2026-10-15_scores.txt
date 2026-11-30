@@ -1,0 +1,13 @@
+# Fox Sports NHL scoreboard 2026-10-15: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-15
+# Original page SHA-256 e8b9920a84abfc61f851eb84c07e890cc985af28ee9ac60ab188bc38a2806eae (240881 B), retrieved 2026-11-30T18:12:01+00:00
+FOX:NHL:44664	2026-10-15	BUF 5 @ TOR 4	FINAL / OT	https://www.foxsports.com/nhl/buffalo-sabres-vs-toronto-maple-leafs-oct-15-2026-game-boxscore-44664
+FOX:NHL:44665	2026-10-15	SEA 3 @ TBL 4	FINAL / OT	https://www.foxsports.com/nhl/seattle-kraken-vs-tampa-bay-lightning-oct-15-2026-game-boxscore-44665
+FOX:NHL:44668	2026-10-15	NYR 1 @ NJD 7	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-new-jersey-devils-oct-15-2026-game-boxscore-44668
+FOX:NHL:44666	2026-10-15	NYI 1 @ OTT 2	FINAL / SO	https://www.foxsports.com/nhl/new-york-islanders-vs-ottawa-senators-oct-15-2026-game-boxscore-44666
+FOX:NHL:44669	2026-10-15	VAN 2 @ FLA 3	FINAL / OT	https://www.foxsports.com/nhl/vancouver-canucks-vs-florida-panthers-oct-15-2026-game-boxscore-44669
+FOX:NHL:44667	2026-10-15	PHI 1 @ DET 2	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-detroit-red-wings-oct-15-2026-game-boxscore-44667
+FOX:NHL:44671	2026-10-15	STL 4 @ MIN 5	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-minnesota-wild-oct-15-2026-game-boxscore-44671
+FOX:NHL:44672	2026-10-15	SJS 3 @ NSH 2	FINAL / SO	https://www.foxsports.com/nhl/san-jose-sharks-vs-nashville-predators-oct-15-2026-game-boxscore-44672
+FOX:NHL:44670	2026-10-15	WPG 3 @ CHI 4	FINAL / OT	https://www.foxsports.com/nhl/winnipeg-jets-vs-chicago-blackhawks-oct-15-2026-game-boxscore-44670
+FOX:NHL:44673	2026-10-15	UTA 4 @ EDM 2	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-edmonton-oilers-oct-15-2026-game-boxscore-44673
+FOX:NHL:44674	2026-10-15	CGY 2 @ VGK 6	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-vegas-golden-knights-oct-15-2026-game-boxscore-44674

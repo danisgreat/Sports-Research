@@ -1,0 +1,9 @@
+# Fox Sports NHL scoreboard 2026-11-10: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-10
+# Original page SHA-256 a1a454d100f0bf7c7b77cb2f43a2a331f351ebbbbb38e1305b16cdd833757726 (225349 B), retrieved 2026-11-30T18:13:00+00:00
+FOX:NHL:44841	2026-11-10	COL 6 @ TOR 3	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-toronto-maple-leafs-nov-10-2026-game-boxscore-44841
+FOX:NHL:44843	2026-11-10	WSH 3 @ OTT 2	FINAL / OT	https://www.foxsports.com/nhl/washington-capitals-vs-ottawa-senators-nov-10-2026-game-boxscore-44843
+FOX:NHL:44842	2026-11-10	MIN 2 @ MTL 1	FINAL / OT	https://www.foxsports.com/nhl/minnesota-wild-vs-montreal-canadiens-nov-10-2026-game-boxscore-44842
+FOX:NHL:44845	2026-11-10	NJD 2 @ WPG 4	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-winnipeg-jets-nov-10-2026-game-boxscore-44845
+FOX:NHL:44844	2026-11-10	FLA 4 @ CBJ 1	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-columbus-blue-jackets-nov-10-2026-game-boxscore-44844
+FOX:NHL:44846	2026-11-10	DET 2 @ STL 3	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-st-louis-blues-nov-10-2026-game-boxscore-44846
+FOX:NHL:44847	2026-11-10	NSH 3 @ LAK 0	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-los-angeles-kings-nov-10-2026-game-boxscore-44847

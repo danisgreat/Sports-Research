@@ -1,0 +1,16 @@
+# Fox Sports NHL scoreboard 2026-11-21: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-21
+# Original page SHA-256 ff089ff17fbeee3331b4b4b6ff2daeee6f61b007bdd0924dbefbb4bf0728be78 (252741 B), retrieved 2026-11-30T18:13:23+00:00
+FOX:NHL:44912	2026-11-21	EDM 4 @ CAR 7	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-carolina-hurricanes-nov-21-2026-game-boxscore-44912
+FOX:NHL:44913	2026-11-21	CHI 4 @ CGY 3	FINAL / OT	https://www.foxsports.com/nhl/chicago-blackhawks-vs-calgary-flames-nov-21-2026-game-boxscore-44913
+FOX:NHL:44914	2026-11-21	PIT 3 @ NSH 4	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-nashville-predators-nov-21-2026-game-boxscore-44914
+FOX:NHL:44915	2026-11-21	BUF 3 @ FLA 4	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-florida-panthers-nov-21-2026-game-boxscore-44915
+FOX:NHL:44918	2026-11-21	WSH 5 @ BOS 7	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-boston-bruins-nov-21-2026-game-boxscore-44918
+FOX:NHL:44919	2026-11-21	PHI 4 @ MTL 3	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-montreal-canadiens-nov-21-2026-game-boxscore-44919
+FOX:NHL:44920	2026-11-21	VGK 5 @ WPG 4	FINAL / SO	https://www.foxsports.com/nhl/vegas-golden-knights-vs-winnipeg-jets-nov-21-2026-game-boxscore-44920
+FOX:NHL:44916	2026-11-21	NYI 3 @ DET 2	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-detroit-red-wings-nov-21-2026-game-boxscore-44916
+FOX:NHL:44922	2026-11-21	NJD 6 @ STL 9	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-st-louis-blues-nov-21-2026-game-boxscore-44922
+FOX:NHL:44921	2026-11-21	LAK 2 @ OTT 4	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-ottawa-senators-nov-21-2026-game-boxscore-44921
+FOX:NHL:44917	2026-11-21	CBJ 4 @ TOR 3	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-toronto-maple-leafs-nov-21-2026-game-boxscore-44917
+FOX:NHL:44923	2026-11-21	ANA 2 @ UTA 3	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-utah-mammoth-nov-21-2026-game-boxscore-44923
+FOX:NHL:44925	2026-11-21	SEA 3 @ SJS 4	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-san-jose-sharks-nov-21-2026-game-boxscore-44925
+FOX:NHL:44924	2026-11-21	MIN 3 @ VAN 4	FINAL / SO	https://www.foxsports.com/nhl/minnesota-wild-vs-vancouver-canucks-nov-21-2026-game-boxscore-44924

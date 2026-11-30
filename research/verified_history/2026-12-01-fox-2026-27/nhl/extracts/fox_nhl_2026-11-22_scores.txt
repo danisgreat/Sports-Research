@@ -1,0 +1,7 @@
+# Fox Sports NHL scoreboard 2026-11-22: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-22
+# Original page SHA-256 f6eadf3d66079344bc41c3b63f40cb30933f8d7a50cc779934e259edc6b689f5 (217911 B), retrieved 2026-11-30T18:13:25+00:00
+FOX:NHL:44926	2026-11-22	CAR 5 @ NYR 2	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-new-york-rangers-nov-22-2026-game-boxscore-44926
+FOX:NHL:44927	2026-11-22	BUF 6 @ TBL 2	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-tampa-bay-lightning-nov-22-2026-game-boxscore-44927
+FOX:NHL:44929	2026-11-22	EDM 4 @ STL 5	FINAL / SO	https://www.foxsports.com/nhl/edmonton-oilers-vs-st-louis-blues-nov-22-2026-game-boxscore-44929
+FOX:NHL:44928	2026-11-22	PIT 0 @ DAL 1	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-dallas-stars-nov-22-2026-game-boxscore-44928
+FOX:NHL:44930	2026-11-22	CHI 6 @ VAN 3	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-vancouver-canucks-nov-22-2026-game-boxscore-44930

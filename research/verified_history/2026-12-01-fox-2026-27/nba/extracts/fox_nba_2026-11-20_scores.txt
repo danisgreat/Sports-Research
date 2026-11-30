@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-11-20: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-20
+# Original page SHA-256 c01e045b6d893a9b736b604c49e875387ffbe7f1ed940e40039280b4c513b6c2 (238225 B), retrieved 2026-11-30T18:11:11+00:00
+FOX:NBA:106758	2026-11-20	Charlotte Hornets 97 @ Atlanta Hawks 111	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-charlotte-hornets-vs-atlanta-hawks-nov-20-2026-game-boxscore-106758
+FOX:NBA:106760	2026-11-20	Orlando Magic 113 @ Brooklyn Nets 111	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-orlando-magic-vs-brooklyn-nets-nov-20-2026-game-boxscore-106760
+FOX:NBA:106761	2026-11-20	Indiana Pacers 119 @ Cleveland Cavaliers 128	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-indiana-pacers-vs-cleveland-cavaliers-nov-20-2026-game-boxscore-106761
+FOX:NBA:106759	2026-11-20	Toronto Raptors 105 @ Detroit Pistons 102	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-toronto-raptors-vs-detroit-pistons-nov-20-2026-game-boxscore-106759
+FOX:NBA:106762	2026-11-20	Washington Wizards 98 @ Chicago Bulls 94	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-washington-wizards-vs-chicago-bulls-nov-20-2026-game-boxscore-106762
+FOX:NBA:106763	2026-11-20	New Orleans Pelicans 120 @ Oklahoma City Thunder 126	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-new-orleans-pelicans-vs-oklahoma-city-thunder-nov-20-2026-game-boxscore-106763
+FOX:NBA:106764	2026-11-20	Phoenix Suns 111 @ Utah Jazz 101	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-phoenix-suns-vs-utah-jazz-nov-20-2026-game-boxscore-106764
+FOX:NBA:106766	2026-11-20	Houston Rockets 124 @ Denver Nuggets 133	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-houston-rockets-vs-denver-nuggets-nov-20-2026-game-boxscore-106766
+FOX:NBA:106765	2026-11-20	Sacramento Kings 104 @ Los Angeles Lakers 106	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-sacramento-kings-vs-los-angeles-lakers-nov-20-2026-game-boxscore-106765

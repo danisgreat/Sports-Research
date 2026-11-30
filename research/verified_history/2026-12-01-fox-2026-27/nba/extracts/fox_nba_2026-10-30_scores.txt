@@ -1,0 +1,12 @@
+# Fox Sports NBA scoreboard 2026-10-30: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-30
+# Original page SHA-256 2264bbf4be7bb8ea20fe652ce460b76990a90fa6e15d700e096a640b582a5b75 (241735 B), retrieved 2026-11-30T18:10:30+00:00
+FOX:NBA:106603	2026-10-30	Charlotte Hornets 79 @ Washington Wizards 95	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-charlotte-hornets-vs-washington-wizards-oct-30-2026-game-boxscore-106603
+FOX:NBA:106604	2026-10-30	Detroit Pistons 110 @ Brooklyn Nets 94	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-detroit-pistons-vs-brooklyn-nets-oct-30-2026-game-boxscore-106604
+FOX:NBA:106605	2026-10-30	Orlando Magic 121 @ Toronto Raptors 114	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-orlando-magic-vs-toronto-raptors-oct-30-2026-game-boxscore-106605
+FOX:NBA:106606	2026-10-30	Chicago Bulls 111 @ Boston Celtics 125	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-chicago-bulls-vs-boston-celtics-oct-30-2026-game-boxscore-106606
+FOX:NBA:106607	2026-10-30	New York Knicks 93 @ Philadelphia 76ers 98	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-new-york-knicks-vs-philadelphia-76ers-oct-30-2026-game-boxscore-106607
+FOX:NBA:106608	2026-10-30	Los Angeles Clippers 101 @ Minnesota Timberwolves 127	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-la-clippers-vs-minnesota-timberwolves-oct-30-2026-game-boxscore-106608
+FOX:NBA:106609	2026-10-30	Indiana Pacers 125 @ Miami Heat 145	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-indiana-pacers-vs-miami-heat-oct-30-2026-game-boxscore-106609
+FOX:NBA:106610	2026-10-30	Houston Rockets 111 @ Dallas Mavericks 116	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-houston-rockets-vs-dallas-mavericks-oct-30-2026-game-boxscore-106610
+FOX:NBA:106611	2026-10-30	Denver Nuggets 127 @ Phoenix Suns 120	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-denver-nuggets-vs-phoenix-suns-oct-30-2026-game-boxscore-106611
+FOX:NBA:106612	2026-10-30	Los Angeles Lakers 95 @ Golden State Warriors 112	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-los-angeles-lakers-vs-golden-state-warriors-oct-30-2026-game-boxscore-106612

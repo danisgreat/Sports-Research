@@ -1,0 +1,17 @@
+# Fox Sports NHL scoreboard 2026-11-27: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-27
+# Original page SHA-256 333b0065ec81496afb6b4a957169bef077d43b8258069b9f9ece56740272b0d6 (256571 B), retrieved 2026-11-30T18:13:36+00:00
+FOX:NHL:44953	2026-11-27	TOR 3 @ BOS 1	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-boston-bruins-nov-27-2026-game-boxscore-44953
+FOX:NHL:44955	2026-11-27	UTA 6 @ NSH 5	FINAL / SO	https://www.foxsports.com/nhl/utah-mammoth-vs-nashville-predators-nov-27-2026-game-boxscore-44955
+FOX:NHL:44954	2026-11-27	CGY 3 @ NJD 5	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-new-jersey-devils-nov-27-2026-game-boxscore-44954
+FOX:NHL:44956	2026-11-27	DAL 3 @ STL 5	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-st-louis-blues-nov-27-2026-game-boxscore-44956
+FOX:NHL:44959	2026-11-27	FLA 3 @ WSH 2	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-washington-capitals-nov-27-2026-game-boxscore-44959
+FOX:NHL:44960	2026-11-27	OTT 6 @ TBL 2	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-tampa-bay-lightning-nov-27-2026-game-boxscore-44960
+FOX:NHL:44957	2026-11-27	DET 2 @ CBJ 0	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-columbus-blue-jackets-nov-27-2026-game-boxscore-44957
+FOX:NHL:44958	2026-11-27	VAN 2 @ PHI 5	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-philadelphia-flyers-nov-27-2026-game-boxscore-44958
+FOX:NHL:44961	2026-11-27	COL 4 @ MIN 3	FINAL / SO	https://www.foxsports.com/nhl/colorado-avalanche-vs-minnesota-wild-nov-27-2026-game-boxscore-44961
+FOX:NHL:44962	2026-11-27	VGK 1 @ SJS 4	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-san-jose-sharks-nov-27-2026-game-boxscore-44962
+FOX:NHL:44963	2026-11-27	LAK 5 @ ANA 3	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-anaheim-ducks-nov-27-2026-game-boxscore-44963
+FOX:NHL:44964	2026-11-27	NYR 1 @ CHI 2	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-chicago-blackhawks-nov-27-2026-game-boxscore-44964
+FOX:NHL:44965	2026-11-27	WPG 3 @ NYI 1	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-new-york-islanders-nov-27-2026-game-boxscore-44965
+FOX:NHL:44966	2026-11-27	PIT 6 @ BUF 3	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-buffalo-sabres-nov-27-2026-game-boxscore-44966
+FOX:NHL:44967	2026-11-27	SEA 4 @ EDM 2	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-edmonton-oilers-nov-27-2026-game-boxscore-44967

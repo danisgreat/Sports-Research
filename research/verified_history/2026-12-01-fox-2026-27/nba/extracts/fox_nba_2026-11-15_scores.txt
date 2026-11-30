@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-11-15: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-15
+# Original page SHA-256 adde9add1d95900c91329ec03791e7f5428a56795b3e8b7a486ace1b99e5e0c8 (237023 B), retrieved 2026-11-30T18:11:01+00:00
+FOX:NBA:106720	2026-11-15	Indiana Pacers 124 @ Philadelphia 76ers 131	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-philadelphia-76ers-nov-15-2026-game-boxscore-106720
+FOX:NBA:106721	2026-11-15	Los Angeles Lakers 131 @ Phoenix Suns 123	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-phoenix-suns-nov-15-2026-game-boxscore-106721
+FOX:NBA:106722	2026-11-15	Charlotte Hornets 105 @ Los Angeles Clippers 113	FINAL	https://www.foxsports.com/nba/charlotte-hornets-vs-la-clippers-nov-15-2026-game-boxscore-106722
+FOX:NBA:106723	2026-11-15	San Antonio Spurs 110 @ Utah Jazz 102	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-utah-jazz-nov-15-2026-game-boxscore-106723
+FOX:NBA:106724	2026-11-15	New York Knicks 112 @ Toronto Raptors 108	FINAL / OT	https://www.foxsports.com/nba/new-york-knicks-vs-toronto-raptors-nov-15-2026-game-boxscore-106724
+FOX:NBA:106725	2026-11-15	Dallas Mavericks 94 @ Boston Celtics 131	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-boston-celtics-nov-15-2026-game-boxscore-106725
+FOX:NBA:106726	2026-11-15	Houston Rockets 147 @ Washington Wizards 119	FINAL	https://www.foxsports.com/nba/houston-rockets-vs-washington-wizards-nov-15-2026-game-boxscore-106726
+FOX:NBA:106727	2026-11-15	Atlanta Hawks 113 @ Milwaukee Bucks 106	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-milwaukee-bucks-nov-15-2026-game-boxscore-106727
+FOX:NBA:106728	2026-11-15	Oklahoma City Thunder 125 @ Sacramento Kings 103	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-sacramento-kings-nov-15-2026-game-boxscore-106728

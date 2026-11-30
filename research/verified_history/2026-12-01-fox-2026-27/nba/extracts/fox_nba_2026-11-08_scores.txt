@@ -1,0 +1,9 @@
+# Fox Sports NBA scoreboard 2026-11-08: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-08
+# Original page SHA-256 96c822f3eade5d2738ed3621f8717e9d8e2ad7fe135a7f45ae397f29536c81ae (229112 B), retrieved 2026-11-30T18:10:48+00:00
+FOX:NBA:106671	2026-11-08	Philadelphia 76ers 127 @ Chicago Bulls 121	FINAL	https://www.foxsports.com/nba/philadelphia-76ers-vs-chicago-bulls-nov-08-2026-game-boxscore-106671
+FOX:NBA:106672	2026-11-08	Los Angeles Lakers 121 @ Detroit Pistons 116	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-detroit-pistons-nov-08-2026-game-boxscore-106672
+FOX:NBA:106673	2026-11-08	Utah Jazz 100 @ Minnesota Timberwolves 115	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-minnesota-timberwolves-nov-08-2026-game-boxscore-106673
+FOX:NBA:106674	2026-11-08	Brooklyn Nets 93 @ Dallas Mavericks 130	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-dallas-mavericks-nov-08-2026-game-boxscore-106674
+FOX:NBA:106675	2026-11-08	Boston Celtics 117 @ Milwaukee Bucks 97	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-milwaukee-bucks-nov-08-2026-game-boxscore-106675
+FOX:NBA:106677	2026-11-08	Miami Heat 114 @ Sacramento Kings 108	FINAL	https://www.foxsports.com/nba/miami-heat-vs-sacramento-kings-nov-08-2026-game-boxscore-106677
+FOX:NBA:106676	2026-11-08	New Orleans Pelicans 123 @ Los Angeles Clippers 139	FINAL	https://www.foxsports.com/nba/new-orleans-pelicans-vs-la-clippers-nov-08-2026-game-boxscore-106676

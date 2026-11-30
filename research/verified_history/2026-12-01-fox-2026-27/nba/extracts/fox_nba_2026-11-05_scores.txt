@@ -1,0 +1,4 @@
+# Fox Sports NBA scoreboard 2026-11-05: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-05
+# Original page SHA-256 9855cea4377ba492d776d79b4fd5e58fe40be0f81570ec08a90de2f86ff76074 (209910 B), retrieved 2026-11-30T18:10:42+00:00
+FOX:NBA:106653	2026-11-05	Orlando Magic 104 @ Phoenix Suns 117	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-phoenix-suns-nov-05-2026-game-boxscore-106653
+FOX:NBA:106654	2026-11-05	Miami Heat 100 @ Golden State Warriors 120	FINAL	https://www.foxsports.com/nba/miami-heat-vs-golden-state-warriors-nov-05-2026-game-boxscore-106654

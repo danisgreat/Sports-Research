@@ -1,0 +1,13 @@
+# Fox Sports NHL scoreboard 2026-10-29: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-29
+# Original page SHA-256 d2219a8bbec4394da7c7dc721f5c8acf30c650608b6a1759d3d918d94b2fe64f (240894 B), retrieved 2026-11-30T18:12:33+00:00
+FOX:NHL:44759	2026-10-29	UTA 4 @ PIT 3	FINAL / OT	https://www.foxsports.com/nhl/utah-mammoth-vs-pittsburgh-penguins-oct-29-2026-game-boxscore-44759
+FOX:NHL:44761	2026-10-29	CBJ 2 @ CAR 3	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-carolina-hurricanes-oct-29-2026-game-boxscore-44761
+FOX:NHL:44758	2026-10-29	WPG 4 @ TBL 6	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-tampa-bay-lightning-oct-29-2026-game-boxscore-44758
+FOX:NHL:44760	2026-10-29	CHI 1 @ DET 4	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-detroit-red-wings-oct-29-2026-game-boxscore-44760
+FOX:NHL:44765	2026-10-29	WSH 4 @ NSH 3	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-nashville-predators-oct-29-2026-game-boxscore-44765
+FOX:NHL:44762	2026-10-29	NYI 4 @ MIN 3	FINAL / OT	https://www.foxsports.com/nhl/new-york-islanders-vs-minnesota-wild-oct-29-2026-game-boxscore-44762
+FOX:NHL:44764	2026-10-29	BOS 1 @ STL 4	FINAL	https://www.foxsports.com/nhl/boston-bruins-vs-st-louis-blues-oct-29-2026-game-boxscore-44764
+FOX:NHL:44763	2026-10-29	MTL 5 @ DAL 2	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-dallas-stars-oct-29-2026-game-boxscore-44763
+FOX:NHL:44768	2026-10-29	VAN 2 @ SJS 3	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-san-jose-sharks-oct-29-2026-game-boxscore-44768
+FOX:NHL:44766	2026-10-29	OTT 5 @ LAK 6	FINAL / OT	https://www.foxsports.com/nhl/ottawa-senators-vs-los-angeles-kings-oct-29-2026-game-boxscore-44766
+FOX:NHL:44767	2026-10-29	BUF 7 @ ANA 6	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-anaheim-ducks-oct-29-2026-game-boxscore-44767

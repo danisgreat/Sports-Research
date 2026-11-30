@@ -1,0 +1,6 @@
+# Fox Sports NHL scoreboard 2026-10-28: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-28
+# Original page SHA-256 1f65a2a5fa1f6396f185f792173a65b0bcdc1b54fd0f369bf5e25c0cfef9802e (213983 B), retrieved 2026-11-30T18:12:31+00:00
+FOX:NHL:44754	2026-10-28	PHI 2 @ WSH 5	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-washington-capitals-oct-28-2026-game-boxscore-44754
+FOX:NHL:44755	2026-10-28	CGY 0 @ EDM 4	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-edmonton-oilers-oct-28-2026-game-boxscore-44755
+FOX:NHL:44756	2026-10-28	NJD 2 @ COL 5	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-colorado-avalanche-oct-28-2026-game-boxscore-44756
+FOX:NHL:44757	2026-10-28	TOR 4 @ SEA 5	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-seattle-kraken-oct-28-2026-game-boxscore-44757

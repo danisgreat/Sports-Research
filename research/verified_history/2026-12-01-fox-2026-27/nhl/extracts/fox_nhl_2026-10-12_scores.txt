@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-10-12: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-12
+# Original page SHA-256 575134454f28bd30b0c4f71cb74c46c51600da439e3801e049ec50183ebbf116 (209672 B), retrieved 2026-11-30T18:11:55+00:00
+FOX:NHL:44643	2026-10-12	FLA 3 @ BUF 5	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-buffalo-sabres-oct-12-2026-game-boxscore-44643
+FOX:NHL:44644	2026-10-12	OTT 4 @ NJD 1	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-new-jersey-devils-oct-12-2026-game-boxscore-44644
+FOX:NHL:44645	2026-10-12	VGK 2 @ MIN 4	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-minnesota-wild-oct-12-2026-game-boxscore-44645

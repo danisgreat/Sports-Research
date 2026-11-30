@@ -1,0 +1,11 @@
+# Fox Sports NHL scoreboard 2026-10-06: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-06
+# Original page SHA-256 7aa889a3b59101f5a1c1cf3b75408bb527adb4cca0de8a4b99839bd1feee3040 (232883 B), retrieved 2026-11-30T18:11:43+00:00
+FOX:NHL:44600	2026-10-06	NSH 4 @ TOR 5	FINAL / OT	https://www.foxsports.com/nhl/nashville-predators-vs-toronto-maple-leafs-oct-06-2026-game-boxscore-44600
+FOX:NHL:44601	2026-10-06	UTA 5 @ NJD 3	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-new-jersey-devils-oct-06-2026-game-boxscore-44601
+FOX:NHL:44602	2026-10-06	CAR 6 @ MTL 4	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-montreal-canadiens-oct-06-2026-game-boxscore-44602
+FOX:NHL:44604	2026-10-06	OTT 3 @ DET 5	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-detroit-red-wings-oct-06-2026-game-boxscore-44604
+FOX:NHL:44606	2026-10-06	MIN 2 @ BUF 3	FINAL / OT	https://www.foxsports.com/nhl/minnesota-wild-vs-buffalo-sabres-oct-06-2026-game-boxscore-44606
+FOX:NHL:44603	2026-10-06	NYI 2 @ NYR 5	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-new-york-rangers-oct-06-2026-game-boxscore-44603
+FOX:NHL:44605	2026-10-06	STL 2 @ CHI 4	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-chicago-blackhawks-oct-06-2026-game-boxscore-44605
+FOX:NHL:44607	2026-10-06	VGK 6 @ SEA 2	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-seattle-kraken-oct-06-2026-game-boxscore-44607
+FOX:NHL:44608	2026-10-06	FLA 2 @ LAK 1	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-los-angeles-kings-oct-06-2026-game-boxscore-44608

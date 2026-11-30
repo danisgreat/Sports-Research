@@ -1,0 +1,50 @@
+# Official NBA injury report Injury-Report_2026-11-26_05_00PM.pdf; source https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_05_00PM.pdf; original PDF SHA-256 ebae088f9a5de2ef2aa77cdc4f1b1c1bec26deed9ee199887eb02059215e6783; published 2026-11-26T17:00:00-05:00
+game_date	matchup	team	player	status	reason
+11/27/2026	MIA@NYK	Miami Heat	Antetokounmpo, Giannis	Probable	Injury/Illness - Right Groin Tendinitis
+11/27/2026	MIA@NYK	Miami Heat	Donaldson, Tre	Out	G League - Two- Way
+11/27/2026	MIA@NYK	Miami Heat	Goldin, Vladislav	Out	G League - Two- Way
+11/27/2026	MIA@NYK	Miami Heat	Wiggins, Andrew	Probable	Injury/Illness - Right Ankle Sprain
+11/27/2026	MIA@NYK	New York Knicks	Anunoby, OG	Doubtful	Injury/Illness - Left Calf Strain
+11/27/2026	MIA@NYK	New York Knicks	Clarkson, Jordan	Questionable	Injury/Illness - Right Plantar Fasciitis
+11/27/2026	MIA@NYK	New York Knicks	Drummond, Andre	Questionable	Injury/Illness - Head
+11/27/2026	MIA@NYK	New York Knicks	McBride, Miles	Questionable	
+11/27/2026	BKN@TOR	Brooklyn Nets	Bilodeau, Tyler	Out	G League - Two- Way
+11/27/2026	BKN@TOR	Brooklyn Nets	Jefferson, Joshua	Out	G League - On Assignment
+11/27/2026	BKN@TOR	Brooklyn Nets	Powell, Drake	Out	G League - On Assignment
+11/27/2026	BKN@TOR	Brooklyn Nets	Traore, Nolan	Out	Injury/Illness - Right Hamstring Strain
+11/27/2026	BKN@TOR	Brooklyn Nets	Wagner, Moritz	Out	
+11/27/2026	BKN@TOR	Toronto Raptors	Barrett, RJ	Out	Injury/Illness - Right Hamstring Strain
+11/27/2026	BKN@TOR	Toronto Raptors	Bittle, Nate	Out	G League - Two- Way
+11/27/2026	BKN@TOR	Toronto Raptors	Leonard, Kawhi	Out	
+11/27/2026	BKN@TOR	Toronto Raptors	Martin, Alijah	Questionable	Injury/Illness - Left Knee Soreness
+11/27/2026	BKN@TOR	Toronto Raptors	McCullar Jr., Kevin	Out	G League - Two- Way
+11/27/2026	BKN@TOR	Toronto Raptors	Smith, Malachi	Out	G League - Two- Way
+11/27/2026	MIL@DET	Milwaukee Bucks	Jones, Kam	Out	G League - Two- Way
+11/27/2026	MIL@DET	Milwaukee Bucks	Markovic, Bogoljub	Out	G League - On Assignment
+11/27/2026	MIL@DET	Milwaukee Bucks	Ryan, Cormac	Out	G League - Two- Way
+11/27/2026	PHI@IND	Philadelphia 76ers	Brown, Jaylen	Out	
+11/27/2026	PHI@IND	Philadelphia 76ers	Embiid, Joel	Questionable	Injury/Illness - Illness
+11/27/2026	PHI@IND	Philadelphia 76ers	Hukporti, Ariel	Out	
+11/27/2026	PHI@IND	Indiana Pacers	Furphy, Johnny	Out	
+11/27/2026	PHI@IND	Indiana Pacers	Haliburton, Tyrese	Out	Injury/Illness - Left Hamstring Strain
+11/27/2026	PHI@IND	Indiana Pacers	McConnell, T.J.	Questionable	
+11/27/2026	PHI@IND	Indiana Pacers	Nance Jr., Larry	Questionable	Injury/Illness - Right Ankle Bruise
+11/27/2026	PHI@IND	Indiana Pacers	Oubre Jr., Kelly	Questionable	Injury/Illness - Right Hand Laceration
+11/27/2026	PHI@IND	Indiana Pacers	Sheppard, Ben	Out	Injury/Illness - Left Meniscus Surgery
+11/27/2026	ATL@BOS	Atlanta Hawks	Castro, Rafael	Doubtful	G League - Two- Way
+11/27/2026	ATL@BOS	Atlanta Hawks	Gueye, Mouhamed	Out	Injury/Illness - Left Foot Fracture
+11/27/2026	ATL@BOS	Atlanta Hawks	Landale, Jock	Out	Injury/Illness - Right Great Toe Sprain
+11/27/2026	ATL@BOS	Atlanta Hawks	McCollum, CJ	Out	Injury/Illness - Left Calf Strain
+11/27/2026	ATL@BOS	Atlanta Hawks	Newell, Asa	Out	Injury/Illness - Left Great Toe Surgery
+11/27/2026	ATL@BOS	Atlanta Hawks	Veesaar, Henri	Out	
+11/27/2026	ATL@BOS	Atlanta Hawks	Wilson, Jalen	Doubtful	G League - Two- Way
+11/27/2026	ATL@BOS	Boston Celtics	Carter, Devin	Out	G League - Two- Way
+11/27/2026	ATL@BOS	Boston Celtics	Mitchell, Dillon	Out	G League - Two- Way
+11/27/2026	ATL@BOS	Boston Celtics	Robinson, Mitchell	Questionable	Injury/Illness - Illness
+11/27/2026	ATL@BOS	Boston Celtics	Williams, Amari	Out	G League - Two- Way
+11/27/2026	NOP@LAC	New Orleans Pelicans	Dia, Malik	Out	G League - Two- Way
+11/27/2026	NOP@LAC	New Orleans Pelicans	Mathurin, Bennedict	Doubtful	Injury/Illness - Left Plantar Fasciitis
+11/27/2026	NOP@LAC	New Orleans Pelicans	Murray, Dejounte	Out	Injury/Illness - Left Ankle Sprain
+11/27/2026	NOP@LAC	New Orleans Pelicans	Pierre Jr., Jaron	Out	G League - Two- Way
+11/27/2026	NOP@LAC	New Orleans Pelicans	Reese, Julian	Out	G League - Two- Way
+11/27/2026	NOP@LAC	New Orleans Pelicans	Watford, Trendon	Probable	Injury/Illness - Right Ankle Sprain

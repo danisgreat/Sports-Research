@@ -1,0 +1,10 @@
+# Fox Sports NBA scoreboard 2026-10-24: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-24
+# Original page SHA-256 8111697055b3c945e86f0711568005c3361da6ff3d4e413f22db308b8ac96fdc (232986 B), retrieved 2026-11-30T18:10:18+00:00
+FOX:NBA:106560	2026-10-24	Miami Heat 110 @ Charlotte Hornets 115	FINAL	https://www.foxsports.com/nba/miami-heat-vs-charlotte-hornets-oct-24-2026-game-boxscore-106560
+FOX:NBA:106561	2026-10-24	Milwaukee Bucks 116 @ Philadelphia 76ers 127	FINAL	https://www.foxsports.com/nba/milwaukee-bucks-vs-philadelphia-76ers-oct-24-2026-game-boxscore-106561
+FOX:NBA:106562	2026-10-24	Brooklyn Nets 121 @ Cleveland Cavaliers 125	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-cleveland-cavaliers-oct-24-2026-game-boxscore-106562
+FOX:NBA:106563	2026-10-24	San Antonio Spurs 122 @ Dallas Mavericks 106	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-dallas-mavericks-oct-24-2026-game-boxscore-106563
+FOX:NBA:106565	2026-10-24	Washington Wizards 124 @ Chicago Bulls 120	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-chicago-bulls-oct-24-2026-game-boxscore-106565
+FOX:NBA:106564	2026-10-24	Houston Rockets 121 @ Atlanta Hawks 114	FINAL	https://www.foxsports.com/nba/houston-rockets-vs-atlanta-hawks-oct-24-2026-game-boxscore-106564
+FOX:NBA:106566	2026-10-24	New Orleans Pelicans 135 @ Denver Nuggets 141	FINAL / OT	https://www.foxsports.com/nba/new-orleans-pelicans-vs-denver-nuggets-oct-24-2026-game-boxscore-106566
+FOX:NBA:106567	2026-10-24	Golden State Warriors 122 @ Phoenix Suns 131	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-phoenix-suns-oct-24-2026-game-boxscore-106567
