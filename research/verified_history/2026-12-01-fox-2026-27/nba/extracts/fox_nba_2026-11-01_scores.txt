@@ -1,0 +1,6 @@
+# Fox Sports NBA scoreboard 2026-11-01: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-01
+# Original page SHA-256 0f8edf26e2934ce003da76bc248637fbb421f850dd7f6721ff5e5a6ef109ed75 (217579 B), retrieved 2026-11-30T18:10:34+00:00
+FOX:NBA:106620	2026-11-01	Boston Celtics 108 @ Orlando Magic 97	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-orlando-magic-nov-01-2026-game-boxscore-106620
+FOX:NBA:106621	2026-11-01	Brooklyn Nets 98 @ Indiana Pacers 90	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-indiana-pacers-nov-01-2026-game-boxscore-106621
+FOX:NBA:106622	2026-11-01	Los Angeles Clippers 112 @ Golden State Warriors 124	FINAL	https://www.foxsports.com/nba/la-clippers-vs-golden-state-warriors-nov-01-2026-game-boxscore-106622
+FOX:NBA:106623	2026-11-01	Toronto Raptors 125 @ Los Angeles Lakers 131	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-los-angeles-lakers-nov-01-2026-game-boxscore-106623

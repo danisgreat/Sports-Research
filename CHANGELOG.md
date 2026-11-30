@@ -1,5 +1,15 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 1 December 2026 — v29.9 / CR-2026.12.01-R4 / SCV-2026.12.01-v22: six owner items
+
+- SEAL-COND-v1: `NONE_FOUND` not-started source seals when research ends before the scheduled start; timed from that start.
+- AUTO-DISPOSE-v1: `ml one-chat auto-dispose [--publish]`, run by prompt 4.
+- Learning store: 294 NBA and 428 NHL 2026-27 results (Fox scoreboards, record-reconciled), 485 official NBA injury
+  snapshots, 204 team box statistics; 0 quarantined.
+- KIT-AUTO-v1: `ml kit verify-cards`; fixes the verifier's v24.15 parameter path. 3 reproduced, 1 not accepted, 20 without.
+- BASELINE-CMP-v1: `ml baseline-compare`; first run research/baseline_compare/2026-12-01-1: cards 0.2428, baseline 0.2259.
+- Cohort: unchanged rule (first 100 eligible games freeze); 14 in the sequence. [Implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md).
+
 ## 1 December 2026 — v29.8 / CR-2026.12.01-R3: SRC-CYCLE-v2, ask every site every time
 
 - Owner order: try sites instead of ruling them out, then cycle on if access is refused. Every source is asked live

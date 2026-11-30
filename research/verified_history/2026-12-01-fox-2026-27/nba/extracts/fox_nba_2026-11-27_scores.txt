@@ -1,0 +1,13 @@
+# Fox Sports NBA scoreboard 2026-11-27: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-27
+# Original page SHA-256 ca4d75e9edbea7f1c271bfccca963c5d35ec9df211eff5adda9432de23ecc758 (246119 B), retrieved 2026-11-30T18:11:26+00:00
+FOX:NBA:106802	2026-11-27	Miami Heat 108 @ New York Knicks 105	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-miami-heat-vs-new-york-knicks-nov-27-2026-game-boxscore-106802
+FOX:NBA:106803	2026-11-27	Milwaukee Bucks 98 @ Detroit Pistons 113	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-milwaukee-bucks-vs-detroit-pistons-nov-27-2026-game-boxscore-106803
+FOX:NBA:106804	2026-11-27	Brooklyn Nets 100 @ Toronto Raptors 124	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-brooklyn-nets-vs-toronto-raptors-nov-27-2026-game-boxscore-106804
+FOX:NBA:106805	2026-11-27	Philadelphia 76ers 111 @ Indiana Pacers 87	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-philadelphia-76ers-vs-indiana-pacers-nov-27-2026-game-boxscore-106805
+FOX:NBA:106806	2026-11-27	Atlanta Hawks 87 @ Boston Celtics 86	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-atlanta-hawks-vs-boston-celtics-nov-27-2026-game-boxscore-106806
+FOX:NBA:106807	2026-11-27	Memphis Grizzlies 114 @ Minnesota Timberwolves 109	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-memphis-grizzlies-vs-minnesota-timberwolves-nov-27-2026-game-boxscore-106807
+FOX:NBA:106808	2026-11-27	Dallas Mavericks 113 @ Phoenix Suns 109	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-dallas-mavericks-vs-phoenix-suns-nov-27-2026-game-boxscore-106808
+FOX:NBA:106809	2026-11-27	Denver Nuggets 120 @ Utah Jazz 107	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-denver-nuggets-vs-utah-jazz-nov-27-2026-game-boxscore-106809
+FOX:NBA:106810	2026-11-27	Los Angeles Lakers 96 @ San Antonio Spurs 99	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-los-angeles-lakers-vs-san-antonio-spurs-nov-27-2026-game-boxscore-106810
+FOX:NBA:106811	2026-11-27	New Orleans Pelicans 105 @ Los Angeles Clippers 104	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-new-orleans-pelicans-vs-la-clippers-nov-27-2026-game-boxscore-106811
+FOX:NBA:106812	2026-11-27	Golden State Warriors 94 @ Portland Trail Blazers 116	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-golden-state-warriors-vs-portland-trail-blazers-nov-27-2026-game-boxscore-106812

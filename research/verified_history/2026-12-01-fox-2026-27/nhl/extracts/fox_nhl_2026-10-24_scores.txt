@@ -1,0 +1,14 @@
+# Fox Sports NHL scoreboard 2026-10-24: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-24
+# Original page SHA-256 188da5f461b3a3a561e4be819687f26e47d53b1a85fea30d1e10330b21ad1470 (244562 B), retrieved 2026-11-30T18:12:23+00:00
+FOX:NHL:44724	2026-10-24	ANA 5 @ PHI 4	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-philadelphia-flyers-oct-24-2026-game-boxscore-44724
+FOX:NHL:44725	2026-10-24	LAK 1 @ NJD 3	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-new-jersey-devils-oct-24-2026-game-boxscore-44725
+FOX:NHL:44726	2026-10-24	NSH 2 @ PIT 3	FINAL / OT	https://www.foxsports.com/nhl/nashville-predators-vs-pittsburgh-penguins-oct-24-2026-game-boxscore-44726
+FOX:NHL:44727	2026-10-24	BUF 3 @ WSH 4	FINAL / OT	https://www.foxsports.com/nhl/buffalo-sabres-vs-washington-capitals-oct-24-2026-game-boxscore-44727
+FOX:NHL:44730	2026-10-24	VGK 1 @ CBJ 2	FINAL / OT	https://www.foxsports.com/nhl/vegas-golden-knights-vs-columbus-blue-jackets-oct-24-2026-game-boxscore-44730
+FOX:NHL:44732	2026-10-24	NYR 4 @ OTT 7	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-ottawa-senators-oct-24-2026-game-boxscore-44732
+FOX:NHL:44729	2026-10-24	SJS 4 @ BOS 6	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-boston-bruins-oct-24-2026-game-boxscore-44729
+FOX:NHL:44728	2026-10-24	TOR 7 @ EDM 2	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-edmonton-oilers-oct-24-2026-game-boxscore-44728
+FOX:NHL:44731	2026-10-24	CAR 4 @ STL 0	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-st-louis-blues-oct-24-2026-game-boxscore-44731
+FOX:NHL:44733	2026-10-24	TBL 4 @ UTA 5	FINAL / OT	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-utah-mammoth-oct-24-2026-game-boxscore-44733
+FOX:NHL:44735	2026-10-24	MIN 5 @ SEA 1	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-seattle-kraken-oct-24-2026-game-boxscore-44735
+FOX:NHL:44734	2026-10-24	DET 1 @ CGY 4	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-calgary-flames-oct-24-2026-game-boxscore-44734

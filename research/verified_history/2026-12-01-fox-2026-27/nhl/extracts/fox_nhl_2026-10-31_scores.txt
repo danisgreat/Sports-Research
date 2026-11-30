@@ -1,0 +1,12 @@
+# Fox Sports NHL scoreboard 2026-10-31: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-31
+# Original page SHA-256 8bc8f4905d61cab2a7949585ee4a7b20117b4814ae4e46c275d596ee530a4799 (237175 B), retrieved 2026-11-30T18:12:38+00:00
+FOX:NHL:44772	2026-10-31	CHI 4 @ BOS 5	FINAL / OT	https://www.foxsports.com/nhl/chicago-blackhawks-vs-boston-bruins-oct-31-2026-game-boxscore-44772
+FOX:NHL:44773	2026-10-31	STL 5 @ DET 4	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-detroit-red-wings-oct-31-2026-game-boxscore-44773
+FOX:NHL:44774	2026-10-31	TBL 4 @ NSH 5	FINAL / SO	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-nashville-predators-oct-31-2026-game-boxscore-44774
+FOX:NHL:44775	2026-10-31	EDM 4 @ NYI 0	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-new-york-islanders-oct-31-2026-game-boxscore-44775
+FOX:NHL:44777	2026-10-31	OTT 5 @ SJS 1	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-san-jose-sharks-oct-31-2026-game-boxscore-44777
+FOX:NHL:44776	2026-10-31	BUF 3 @ LAK 2	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-los-angeles-kings-oct-31-2026-game-boxscore-44776
+FOX:NHL:44778	2026-10-31	PIT 4 @ MTL 5	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-montreal-canadiens-oct-31-2026-game-boxscore-44778
+FOX:NHL:44779	2026-10-31	TOR 4 @ VAN 2	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-vancouver-canucks-oct-31-2026-game-boxscore-44779
+FOX:NHL:44780	2026-10-31	CBJ 1 @ DAL 3	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-dallas-stars-oct-31-2026-game-boxscore-44780
+FOX:NHL:44781	2026-10-31	CGY 2 @ COL 5	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-colorado-avalanche-oct-31-2026-game-boxscore-44781

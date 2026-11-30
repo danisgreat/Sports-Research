@@ -1,0 +1,10 @@
+# Fox Sports NHL scoreboard 2026-10-01: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-01
+# Original page SHA-256 029a62d695533ce212bcfce71d7ec89d415f20b072958bcc6552448a8ee4ae37 (229079 B), retrieved 2026-11-30T18:11:33+00:00
+FOX:NHL:44565	2026-10-01	PHI 2 @ NJD 3	FINAL / OT	https://www.foxsports.com/nhl/philadelphia-flyers-vs-new-jersey-devils-oct-01-2026-game-boxscore-44565
+FOX:NHL:44566	2026-10-01	BUF 3 @ CBJ 6	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-columbus-blue-jackets-oct-01-2026-game-boxscore-44566
+FOX:NHL:44567	2026-10-01	TBL 1 @ NYR 5	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-new-york-rangers-oct-01-2026-game-boxscore-44567
+FOX:NHL:44568	2026-10-01	MIN 3 @ NSH 1	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-nashville-predators-oct-01-2026-game-boxscore-44568
+FOX:NHL:44570	2026-10-01	SEA 6 @ CGY 1	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-calgary-flames-oct-01-2026-game-boxscore-44570
+FOX:NHL:44569	2026-10-01	CHI 0 @ UTA 6	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-utah-mammoth-oct-01-2026-game-boxscore-44569
+FOX:NHL:44571	2026-10-01	FLA 3 @ SJS 4	FINAL / OT	https://www.foxsports.com/nhl/florida-panthers-vs-san-jose-sharks-oct-01-2026-game-boxscore-44571
+FOX:NHL:44572	2026-10-01	EDM 9 @ VAN 7	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-vancouver-canucks-oct-01-2026-game-boxscore-44572

@@ -98,8 +98,10 @@ after the game starts**, so check before you push.
    *Refused 22 Nov (NHL CBJ @ TOR).*
 3. **A winner row's `line` is empty.** Never `ML`.
 4. **`not_started_source` is the `https://` address of the page that showed the game had not started**, and
-   `not_started_observed_at` is filled and falls between `research_start_at` and `research_end_at`. `NONE_FOUND`
-   cannot be sealed: without that page the card has no pre-start proof. If you begin after the scheduled start (requests
+   `not_started_observed_at` is filled and falls between `research_start_at` and `research_end_at`. **From v29.9
+   (SEAL-COND-v1)**, if no permitted page shows live match status, write `NONE_FOUND`: the card can still be sealed
+   provided your research ended before the scheduled start. It is then timed from the scheduled start, never from a
+   later actual start, so finish and hand over before the scheduled time. If you begin after the scheduled start (requests
    may come late, and games often start late), open the official live page or match centre first. If it shows the
    game has not begun, research and hand over as usual: the card is a full game and counts if it is sealed before the
    first play. If play has begun, say so and stop.

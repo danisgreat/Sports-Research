@@ -1,0 +1,18 @@
+# Fox Sports NHL scoreboard 2026-10-13: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-13
+# Original page SHA-256 1f3dfa3628b141c31dd7eeb210d8cc5f66ace12c287ff838a7242a21badf8dc0 (260551 B), retrieved 2026-11-30T18:11:57+00:00
+FOX:NHL:44646	2026-10-13	NJD 5 @ DET 4	FINAL / OT	https://www.foxsports.com/nhl/new-jersey-devils-vs-detroit-red-wings-oct-13-2026-game-boxscore-44646
+FOX:NHL:44647	2026-10-13	FLA 7 @ CBJ 3	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-columbus-blue-jackets-oct-13-2026-game-boxscore-44647
+FOX:NHL:44648	2026-10-13	BUF 3 @ MTL 4	FINAL / SO	https://www.foxsports.com/nhl/buffalo-sabres-vs-montreal-canadiens-oct-13-2026-game-boxscore-44648
+FOX:NHL:44649	2026-10-13	WSH 2 @ CAR 4	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-carolina-hurricanes-oct-13-2026-game-boxscore-44649
+FOX:NHL:44650	2026-10-13	SEA 3 @ PHI 2	FINAL / SO	https://www.foxsports.com/nhl/seattle-kraken-vs-philadelphia-flyers-oct-13-2026-game-boxscore-44650
+FOX:NHL:44651	2026-10-13	TBL 1 @ NYR 4	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-new-york-rangers-oct-13-2026-game-boxscore-44651
+FOX:NHL:44652	2026-10-13	STL 7 @ OTT 2	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-ottawa-senators-oct-13-2026-game-boxscore-44652
+FOX:NHL:44653	2026-10-13	VAN 2 @ NYI 3	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-new-york-islanders-oct-13-2026-game-boxscore-44653
+FOX:NHL:44654	2026-10-13	PIT 3 @ CHI 5	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-chicago-blackhawks-oct-13-2026-game-boxscore-44654
+FOX:NHL:44655	2026-10-13	MIN 2 @ WPG 5	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-winnipeg-jets-oct-13-2026-game-boxscore-44655
+FOX:NHL:44656	2026-10-13	COL 3 @ DAL 2	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-dallas-stars-oct-13-2026-game-boxscore-44656
+FOX:NHL:44657	2026-10-13	VGK 5 @ NSH 2	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-nashville-predators-oct-13-2026-game-boxscore-44657
+FOX:NHL:44658	2026-10-13	TOR 4 @ UTA 5	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-utah-mammoth-oct-13-2026-game-boxscore-44658
+FOX:NHL:44659	2026-10-13	CGY 4 @ ANA 2	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-anaheim-ducks-oct-13-2026-game-boxscore-44659
+FOX:NHL:44660	2026-10-13	EDM 4 @ LAK 1	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-los-angeles-kings-oct-13-2026-game-boxscore-44660
+FOX:NHL:44661	2026-10-13	BOS 6 @ SJS 3	FINAL	https://www.foxsports.com/nhl/boston-bruins-vs-san-jose-sharks-oct-13-2026-game-boxscore-44661

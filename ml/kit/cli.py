@@ -2,6 +2,7 @@
 
     python -m ml kit verify --receipt FILE [--params FILE] [--phases FILE]   re-run a chat's KIT_RECEIPT with the repository kit
     python -m ml kit params --soccer-study DIR --sim-checks DIR [--out DIR]  rebuild the kit's parameter files (ml.kit.params)
+    python -m ml kit verify-cards --out DIR                                     re-run every receipt on every sealed card (KIT-AUTO-v1)
     python -m ml kit sha                                                     print the kit's own SHA-256 (what a receipt must show)
 
 A receipt is accepted only when its kit version is the repository's, its parameter-file hash matches the committed file
@@ -21,8 +22,9 @@ from pathlib import Path
 from ml.kit import sr_kit as K
 
 ROOT = Path(__file__).resolve().parents[2]
-KIT_DIR = ROOT / "research" / "external" / "kit"
 VERSION = K.KIT_VERSION.split("-")[-1]
+# v24.15 keeps its files in a versioned folder; older versions sit at the kit root (fixed v29.9).
+KIT_DIR = (ROOT / "research" / "external" / "kit" / VERSION) if (ROOT / "research" / "external" / "kit" / VERSION).is_dir() else ROOT / "research" / "external" / "kit"
 
 
 def parse_receipt(text: str) -> dict:
@@ -124,6 +126,61 @@ def verify(text: str, params: Path | None = None, phases: Path | None = None) ->
     return problems
 
 
+RECEIPT_BLOCK = re.compile(r"<!-- BEGIN KIT_RECEIPT (\S+) -->.*?<!-- END KIT_RECEIPT \1 -->", re.S)
+CARD_FIELDS = ("card_key", "receipt", "engine", "purpose", "verdict", "problems")
+
+
+def card_receipts(text: str) -> list[str]:
+    """Every complete KIT_RECEIPT block in a card, in order."""
+    return [m.group(0) for m in RECEIPT_BLOCK.finditer(text.replace("\r\n", "\n"))]
+
+
+def verify_card(card_key: str, text: str) -> list[dict]:
+    """KIT-AUTO-v1 (v29.9): re-run every receipt on one card. A card with no receipt is reported NO_RECEIPT."""
+    blocks = card_receipts(text)
+    if not blocks:
+        return [dict(card_key=card_key, receipt=0, engine="", purpose="", verdict="NO_RECEIPT",
+                     problems="the card carries no KIT_RECEIPT block")]
+    out = []
+    for i, block in enumerate(blocks, start=1):
+        row = dict(card_key=card_key, receipt=i, engine="", purpose="", verdict="", problems="")
+        try:
+            rec = parse_receipt(block)
+            row.update(engine=rec["engine"], purpose=rec["head"].get("purpose", ""))
+            problems = verify(block)
+            row.update(verdict="NOT_ACCEPTED" if problems else "REPRODUCED", problems=" | ".join(problems))
+        except K.KitError as exc:
+            row.update(verdict="REFUSED", problems=str(exc))
+        out.append(row)
+    return out
+
+
+def sealed_cards(root=ROOT) -> dict[str, str]:
+    """card_key -> text of its first sealed copy on the forecast-seals branch (the scored record)."""
+    from ml import forecast_integrity as F
+    from ml import one_chat as O
+    repo = O.Repo(root)
+    out = {}
+    for r in repo.seals:
+        raw = repo.blob(repo.seal_ref, r["sealed_path"]) if repo.seal_ref else None
+        if raw is not None and r["card_key"] not in out:
+            out[r["card_key"]] = raw.decode("utf-8", errors="replace")
+    return out
+
+
+def verify_cards(out: Path, cards: dict[str, str] | None = None) -> list[dict]:
+    """Verify every receipt on every sealed card and write <out>/KIT_VERIFICATION.csv."""
+    cards = sealed_cards() if cards is None else cards
+    rows = [r for key in sorted(cards) for r in verify_card(key, cards[key])]
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    with (out / "KIT_VERIFICATION.csv").open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, CARD_FIELDS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    return rows
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -131,6 +188,8 @@ def main(argv=None):
     v.add_argument("--receipt", type=Path, required=True)
     v.add_argument("--params", type=Path)
     v.add_argument("--phases", type=Path)
+    vc = sub.add_parser("verify-cards", help="re-run every KIT_RECEIPT on every sealed card (KIT-AUTO-v1)")
+    vc.add_argument("--out", type=Path, required=True)
     sub.add_parser("sha")
     p = sub.add_parser("params")
     p.add_argument("--soccer-study", type=Path, required=True)
@@ -138,6 +197,11 @@ def main(argv=None):
     p.add_argument("--out", type=Path, default=KIT_DIR)
     p.add_argument("--version", default=VERSION)
     args = parser.parse_args(argv)
+    if args.command == "verify-cards":
+        rows = verify_cards(args.out)
+        from collections import Counter
+        print(dict(Counter(r["verdict"] for r in rows)), "->", args.out / "KIT_VERIFICATION.csv")
+        return
     if args.command == "sha":
         print(K.KIT_VERSION, K.file_sha256())
         return

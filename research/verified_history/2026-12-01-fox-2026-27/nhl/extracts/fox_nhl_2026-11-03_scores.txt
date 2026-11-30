@@ -1,0 +1,13 @@
+# Fox Sports NHL scoreboard 2026-11-03: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-03
+# Original page SHA-256 d8a507b9f3124fe2e682597e1508fb91f13b5cee392b93c601720055ae74fecf (241081 B), retrieved 2026-11-30T18:12:44+00:00
+FOX:NHL:44793	2026-11-03	DET 2 @ TBL 4	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-tampa-bay-lightning-nov-03-2026-game-boxscore-44793
+FOX:NHL:44794	2026-11-03	VGK 3 @ PIT 2	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-pittsburgh-penguins-nov-03-2026-game-boxscore-44794
+FOX:NHL:44799	2026-11-03	UTA 3 @ TOR 2	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-toronto-maple-leafs-nov-03-2026-game-boxscore-44799
+FOX:NHL:44797	2026-11-03	DAL 6 @ WSH 5	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-washington-capitals-nov-03-2026-game-boxscore-44797
+FOX:NHL:44796	2026-11-03	STL 1 @ NYR 3	FINAL	https://www.foxsports.com/nhl/st-louis-blues-vs-new-york-rangers-nov-03-2026-game-boxscore-44796
+FOX:NHL:44795	2026-11-03	COL 2 @ CBJ 7	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-columbus-blue-jackets-nov-03-2026-game-boxscore-44795
+FOX:NHL:44791	2026-11-03	MIN 4 @ PHI 2	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-philadelphia-flyers-nov-03-2026-game-boxscore-44791
+FOX:NHL:44792	2026-11-03	WPG 5 @ MTL 4	FINAL / OT	https://www.foxsports.com/nhl/winnipeg-jets-vs-montreal-canadiens-nov-03-2026-game-boxscore-44792
+FOX:NHL:44798	2026-11-03	EDM 3 @ NJD 4	FINAL / SO	https://www.foxsports.com/nhl/edmonton-oilers-vs-new-jersey-devils-nov-03-2026-game-boxscore-44798
+FOX:NHL:44800	2026-11-03	CAR 1 @ NSH 4	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-nashville-predators-nov-03-2026-game-boxscore-44800
+FOX:NHL:44801	2026-11-03	ANA 5 @ VAN 4	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-vancouver-canucks-nov-03-2026-game-boxscore-44801

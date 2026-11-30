@@ -74,6 +74,12 @@ python -m ml one-chat score --intake <ALL intake folders> --outcomes <ALL outcom
 python -m ml.evidence_status --training research/card_training/<latest-run> --intake <ALL intake folders> --out research/verification/<new-evidence-run>
 ```
 
+**v29.9 automation.**
+
+- `python -m ml one-chat auto-dispose [--publish]` lists, and with `--publish` records, the `NO_FORECAST` disposition of every registered request still without a seal or disposition 6 hours after its scheduled start (AUTO-DISPOSE-v1). The reason is read from the drop branch.
+- `python -m ml kit verify-cards --out <folder>` re-runs every KIT_RECEIPT on every sealed card (KIT-AUTO-v1).
+- `python -m ml baseline-compare --intake … --outcomes … --out research/baseline_compare/<run>` compares the settled NBA and NHL cards with the team-strength baseline built from the learning store (BASELINE-CMP-v1, historical study).
+
 For an unsealed request that produces no forecast, publish an explicit terminal disposition with `python -m ml one-chat disposition --card-key <key> --status NO_FORECAST --reason "<real reason>"`. This cannot remove a sealed card.
 
 Account for every registered request, including refused, unpriced, unsealed, late, unresolved and excluded records. Omitted sealed games make a run NOT_ASSESSABLE. Never select folders after inspecting wins/losses. An earlier pending game holds later games back. After the first 100 freeze, pass `--cohort <first run>/COHORT.csv`; it must equal the actual first 100. A secondary checkpoint is available at 100 immediately, with no eight-week requirement.

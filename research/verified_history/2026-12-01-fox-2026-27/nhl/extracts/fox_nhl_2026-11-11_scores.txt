@@ -1,0 +1,8 @@
+# Fox Sports NHL scoreboard 2026-11-11: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-11
+# Original page SHA-256 ecaab34e699df0bbf234b1dcd6ab2192074a11d467f0b8f470e0ef8ea0b9ed68 (221633 B), retrieved 2026-11-30T18:13:02+00:00
+FOX:NHL:44849	2026-11-11	TBL 8 @ BUF 3	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-buffalo-sabres-nov-11-2026-game-boxscore-44849
+FOX:NHL:44848	2026-11-11	NYR 3 @ CGY 1	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-calgary-flames-nov-11-2026-game-boxscore-44848
+FOX:NHL:44850	2026-11-11	PHI 2 @ EDM 3	FINAL / OT	https://www.foxsports.com/nhl/philadelphia-flyers-vs-edmonton-oilers-nov-11-2026-game-boxscore-44850
+FOX:NHL:44852	2026-11-11	UTA 3 @ VGK 5	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-vegas-golden-knights-nov-11-2026-game-boxscore-44852
+FOX:NHL:44853	2026-11-11	NSH 4 @ ANA 2	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-anaheim-ducks-nov-11-2026-game-boxscore-44853
+FOX:NHL:44851	2026-11-11	PIT 3 @ SJS 2	FINAL / SO	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-san-jose-sharks-nov-11-2026-game-boxscore-44851

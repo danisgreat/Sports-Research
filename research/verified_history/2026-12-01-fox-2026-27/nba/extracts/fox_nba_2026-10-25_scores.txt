@@ -1,0 +1,9 @@
+# Fox Sports NBA scoreboard 2026-10-25: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-25
+# Original page SHA-256 1ba38ac81ebb1786cf256c2ab53d5109af43dbe8d70450f6a67a06bb1b48b7dd (229110 B), retrieved 2026-11-30T18:10:20+00:00
+FOX:NBA:106568	2026-10-25	Los Angeles Lakers 132 @ Utah Jazz 123	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-utah-jazz-oct-25-2026-game-boxscore-106568
+FOX:NBA:106569	2026-10-25	Indiana Pacers 136 @ Brooklyn Nets 109	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-brooklyn-nets-oct-25-2026-game-boxscore-106569
+FOX:NBA:106570	2026-10-25	Los Angeles Clippers 101 @ Oklahoma City Thunder 108	FINAL	https://www.foxsports.com/nba/la-clippers-vs-oklahoma-city-thunder-oct-25-2026-game-boxscore-106570
+FOX:NBA:106571	2026-10-25	Orlando Magic 111 @ New York Knicks 102	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-new-york-knicks-oct-25-2026-game-boxscore-106571
+FOX:NBA:106572	2026-10-25	Toronto Raptors 94 @ Minnesota Timberwolves 117	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-minnesota-timberwolves-oct-25-2026-game-boxscore-106572
+FOX:NBA:106573	2026-10-25	Detroit Pistons 106 @ Philadelphia 76ers 93	FINAL	https://www.foxsports.com/nba/detroit-pistons-vs-philadelphia-76ers-oct-25-2026-game-boxscore-106573
+FOX:NBA:106574	2026-10-25	Memphis Grizzlies 123 @ Sacramento Kings 112	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-sacramento-kings-oct-25-2026-game-boxscore-106574

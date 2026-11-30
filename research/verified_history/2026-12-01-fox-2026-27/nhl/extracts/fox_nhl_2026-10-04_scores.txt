@@ -1,0 +1,7 @@
+# Fox Sports NHL scoreboard 2026-10-04: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-04
+# Original page SHA-256 55d054edae76b34fb11c3076787a734e55b15c670d86f8a852539bfd34bb9885 (217577 B), retrieved 2026-11-30T18:11:39+00:00
+FOX:NHL:44591	2026-10-04	WPG 3 @ DET 2	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-detroit-red-wings-oct-04-2026-game-boxscore-44591
+FOX:NHL:44592	2026-10-04	UTA 2 @ NYR 4	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-new-york-rangers-oct-04-2026-game-boxscore-44592
+FOX:NHL:44593	2026-10-04	CGY 1 @ SEA 6	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-seattle-kraken-oct-04-2026-game-boxscore-44593
+FOX:NHL:44594	2026-10-04	FLA 2 @ ANA 3	FINAL / OT	https://www.foxsports.com/nhl/florida-panthers-vs-anaheim-ducks-oct-04-2026-game-boxscore-44594
+FOX:NHL:44595	2026-10-04	VGK 3 @ VAN 2	FINAL	https://www.foxsports.com/nhl/vegas-golden-knights-vs-vancouver-canucks-oct-04-2026-game-boxscore-44595

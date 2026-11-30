@@ -1,0 +1,3 @@
+# Fox Sports NHL scoreboard 2026-10-16: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-16
+# Original page SHA-256 e32aa4378559584fede6b466ea3665426b663848268f512f21be6901d4cd6ec9 (206066 B), retrieved 2026-11-30T18:12:03+00:00
+FOX:NHL:44676	2026-10-16	BOS 4 @ ANA 2	FINAL	https://www.foxsports.com/nhl/boston-bruins-vs-anaheim-ducks-oct-16-2026-game-boxscore-44676

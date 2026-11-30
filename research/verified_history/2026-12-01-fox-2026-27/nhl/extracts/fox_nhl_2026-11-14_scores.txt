@@ -1,0 +1,16 @@
+# Fox Sports NHL scoreboard 2026-11-14: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-14
+# Original page SHA-256 947997e2888e62c05df1822ca79bc3132a312b9c951ba68a1dfc0e8d74efdc39 (252434 B), retrieved 2026-11-30T18:13:09+00:00
+FOX:NHL:45895	2026-11-14	SEA 1 @ CAR 5	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-carolina-hurricanes-nov-14-2026-game-boxscore-45895
+FOX:NHL:44866	2026-11-14	WPG 5 @ CHI 4	FINAL / SO	https://www.foxsports.com/nhl/winnipeg-jets-vs-chicago-blackhawks-nov-14-2026-game-boxscore-44866
+FOX:NHL:44867	2026-11-14	COL 4 @ MTL 1	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-montreal-canadiens-nov-14-2026-game-boxscore-44867
+FOX:NHL:44869	2026-11-14	DET 2 @ TBL 0	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-tampa-bay-lightning-nov-14-2026-game-boxscore-44869
+FOX:NHL:44870	2026-11-14	MIN 6 @ BOS 2	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-boston-bruins-nov-14-2026-game-boxscore-44870
+FOX:NHL:44871	2026-11-14	NJD 7 @ WSH 4	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-washington-capitals-nov-14-2026-game-boxscore-44871
+FOX:NHL:44872	2026-11-14	OTT 4 @ PIT 1	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-pittsburgh-penguins-nov-14-2026-game-boxscore-44872
+FOX:NHL:44873	2026-11-14	FLA 4 @ STL 1	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-st-louis-blues-nov-14-2026-game-boxscore-44873
+FOX:NHL:44874	2026-11-14	PHI 4 @ CBJ 3	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-columbus-blue-jackets-nov-14-2026-game-boxscore-44874
+FOX:NHL:44868	2026-11-14	EDM 1 @ TOR 0	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-toronto-maple-leafs-nov-14-2026-game-boxscore-44868
+FOX:NHL:44875	2026-11-14	BUF 0 @ DAL 2	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-dallas-stars-nov-14-2026-game-boxscore-44875
+FOX:NHL:44876	2026-11-14	SJS 6 @ UTA 5	FINAL / SO	https://www.foxsports.com/nhl/san-jose-sharks-vs-utah-mammoth-nov-14-2026-game-boxscore-44876
+FOX:NHL:44877	2026-11-14	CGY 3 @ LAK 2	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-los-angeles-kings-nov-14-2026-game-boxscore-44877
+FOX:NHL:44878	2026-11-14	NYI 6 @ ANA 2	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-anaheim-ducks-nov-14-2026-game-boxscore-44878

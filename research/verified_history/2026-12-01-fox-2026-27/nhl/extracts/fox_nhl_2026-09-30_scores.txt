@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-09-30: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-09-30
+# Original page SHA-256 2edfe43f91119684d5e3b9de34922614d403f93b412b1e9bc1c9423d29508f8e (209860 B), retrieved 2026-11-30T18:17:36+00:00
+FOX:NHL:44562	2026-09-30	PIT 7 @ PHI 0	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-philadelphia-flyers-sep-30-2026-game-boxscore-44562
+FOX:NHL:44563	2026-09-30	NYI 1 @ TOR 2	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-toronto-maple-leafs-sep-30-2026-game-boxscore-44563
+FOX:NHL:44564	2026-09-30	LAK 4 @ COL 8	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-colorado-avalanche-sep-30-2026-game-boxscore-44564

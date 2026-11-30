@@ -1,0 +1,12 @@
+# Fox Sports NBA scoreboard 2026-11-23: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-23
+# Original page SHA-256 c79f6934d26dcb984d983fd6d0c24b3ade7f02b854c37baa3f78c4ebc725c367 (240992 B), retrieved 2026-11-30T18:11:17+00:00
+FOX:NBA:106780	2026-11-23	Memphis Grizzlies 117 @ Charlotte Hornets 111	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-charlotte-hornets-nov-23-2026-game-boxscore-106780
+FOX:NBA:106781	2026-11-23	Portland Trail Blazers 128 @ Philadelphia 76ers 111	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-philadelphia-76ers-nov-23-2026-game-boxscore-106781
+FOX:NBA:106783	2026-11-23	Oklahoma City Thunder 120 @ Indiana Pacers 125	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-indiana-pacers-nov-23-2026-game-boxscore-106783
+FOX:NBA:106784	2026-11-23	Brooklyn Nets 116 @ Minnesota Timberwolves 142	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-minnesota-timberwolves-nov-23-2026-game-boxscore-106784
+FOX:NBA:106782	2026-11-23	Milwaukee Bucks 116 @ Toronto Raptors 111	FINAL	https://www.foxsports.com/nba/milwaukee-bucks-vs-toronto-raptors-nov-23-2026-game-boxscore-106782
+FOX:NBA:106785	2026-11-23	Phoenix Suns 123 @ New Orleans Pelicans 119	FINAL / OT	https://www.foxsports.com/nba/phoenix-suns-vs-new-orleans-pelicans-nov-23-2026-game-boxscore-106785
+FOX:NBA:106786	2026-11-23	Cleveland Cavaliers 108 @ Chicago Bulls 122	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-chicago-bulls-nov-23-2026-game-boxscore-106786
+FOX:NBA:106787	2026-11-23	Los Angeles Clippers 104 @ Houston Rockets 116	FINAL	https://www.foxsports.com/nba/la-clippers-vs-houston-rockets-nov-23-2026-game-boxscore-106787
+FOX:NBA:106788	2026-11-23	San Antonio Spurs 123 @ Sacramento Kings 107	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-sacramento-kings-nov-23-2026-game-boxscore-106788
+FOX:NBA:106789	2026-11-23	Utah Jazz 94 @ Los Angeles Lakers 109	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-los-angeles-lakers-nov-23-2026-game-boxscore-106789

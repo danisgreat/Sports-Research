@@ -1,0 +1,4 @@
+# Fox Sports NHL scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-29
+# Original page SHA-256 439a582fa5af00b7f25487c361f3f8601de9f4ee7982664a13e292a8e1c45a3f (206120 B), retrieved 2026-11-30T18:13:41+00:00
+FOX:NHL:44981	2026-11-29	MIN 2 @ CHI 3	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-chicago-blackhawks-nov-29-2026-game-boxscore-44981
+FOX:NHL:44982	2026-11-29	VAN 3 @ BOS 4	FINAL / OT	https://www.foxsports.com/nhl/vancouver-canucks-vs-boston-bruins-nov-29-2026-game-boxscore-44982

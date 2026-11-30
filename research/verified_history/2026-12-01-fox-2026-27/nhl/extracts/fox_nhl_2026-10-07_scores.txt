@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-10-07: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-07
+# Original page SHA-256 9e88cd3f83a650fe11abe9082eb8974c84b6bfa4489816c63696c37fdf91dd20 (209864 B), retrieved 2026-11-30T18:11:45+00:00
+FOX:NHL:44609	2026-10-07	PIT 3 @ WSH 5	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-washington-capitals-oct-07-2026-game-boxscore-44609
+FOX:NHL:44610	2026-10-07	COL 2 @ WPG 3	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-winnipeg-jets-oct-07-2026-game-boxscore-44610
+FOX:NHL:44611	2026-10-07	EDM 5 @ ANA 2	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-anaheim-ducks-oct-07-2026-game-boxscore-44611

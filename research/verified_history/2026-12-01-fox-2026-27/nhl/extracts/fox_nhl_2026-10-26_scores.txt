@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-10-26: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-26
+# Original page SHA-256 1546a7826f060b12b7424a776856ed8d93876f37849b26d6fcc5fc121f9dc274 (210109 B), retrieved 2026-11-30T18:12:27+00:00
+FOX:NHL:44740	2026-10-26	LAK 6 @ NYR 3	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-new-york-rangers-oct-26-2026-game-boxscore-44740
+FOX:NHL:44741	2026-10-26	TOR 2 @ CGY 5	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-calgary-flames-oct-26-2026-game-boxscore-44741
+FOX:NHL:44742	2026-10-26	DET 4 @ EDM 3	FINAL / SO	https://www.foxsports.com/nhl/detroit-red-wings-vs-edmonton-oilers-oct-26-2026-game-boxscore-44742

@@ -1,0 +1,4 @@
+# Fox Sports NHL scoreboard 2026-10-18: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-18
+# Original page SHA-256 10eec35f10c0e0cde713511ba01bde03bd8d412e8188c40976b740855ca3f263 (206033 B), retrieved 2026-11-30T18:12:07+00:00
+FOX:NHL:44691	2026-10-18	CBJ 1 @ MIN 2	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-minnesota-wild-oct-18-2026-game-boxscore-44691
+FOX:NHL:44692	2026-10-18	CAR 2 @ CGY 3	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-calgary-flames-oct-18-2026-game-boxscore-44692

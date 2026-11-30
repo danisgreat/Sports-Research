@@ -1,0 +1,126 @@
+# Official NBA injury report Injury-Report_2026-11-28_07_30PM.pdf; source https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf; original PDF SHA-256 904904a737e50926bf7f2b3a97a9202a9ac11e76bca45e913577bd4f2719de90; published 2026-11-28T19:30:00-05:00
+game_date	matchup	team	player	status	reason
+11/28/2026	ORL@WAS	Orlando Magic	Banchero, Paolo	Out	
+11/28/2026	ORL@WAS	Orlando Magic	Black, Anthony	Out	Injury/Illness - Back soreness
+11/28/2026	ORL@WAS	Orlando Magic	Castleton, Colin	Out	G League - Two- Way
+11/28/2026	ORL@WAS	Orlando Magic	Isaac, Jonathan	Out	
+11/28/2026	ORL@WAS	Orlando Magic	Nelson, Izaiyah	Out	
+11/28/2026	ORL@WAS	Orlando Magic	Penda, Noah	Out	
+11/28/2026	ORL@WAS	Orlando Magic	Porter Jr., Kevin	Out	
+11/28/2026	ORL@WAS	Washington Wizards	Beekman, Reece	Out	G League - Two- Way
+11/28/2026	ORL@WAS	Washington Wizards	Champagnie, Justin	Out	Injury/Illness - Right Foot Surgery
+11/28/2026	ORL@WAS	Washington Wizards	Davis, Anthony	Out	Injury/Illness - Illness
+11/28/2026	ORL@WAS	Washington Wizards	Okpara, Felix	Out	G League - Two- Way
+11/28/2026	ORL@WAS	Washington Wizards	Vukcevic, Tristan	Out	Injury/Illness - Left Hip Impingement
+11/28/2026	ORL@WAS	Washington Wizards	Watkins, Jamir	Out	
+11/28/2026	BKN@CHA	Brooklyn Nets	Bilodeau, Tyler	Out	G League - Two- Way
+11/28/2026	BKN@CHA	Brooklyn Nets	Jefferson, Joshua	Out	G League - On Assignment
+11/28/2026	BKN@CHA	Brooklyn Nets	Powell, Drake	Out	G League - On Assignment
+11/28/2026	BKN@CHA	Brooklyn Nets	Traore, Nolan	Out	Injury/Illness - Right Hamstring Strain
+11/28/2026	BKN@CHA	Brooklyn Nets	Wagner, Moritz	Out	
+11/28/2026	BKN@CHA	Charlotte Hornets	Ajayi, Michael	Out	G League - Two- Way
+11/28/2026	BKN@CHA	Charlotte Hornets	Allen, Grayson	Available	Concussion Protocol
+11/28/2026	BKN@CHA	Charlotte Hornets	Boswell, Kylan	Out	G League - Two- Way
+11/28/2026	BKN@CHA	Charlotte Hornets	Hall, PJ	Out	G League - Two- Way
+11/28/2026	BKN@CHA	Charlotte Hornets	Kalkbrenner, Ryan	Available	
+11/28/2026	BKN@CHA	Charlotte Hornets	Knueppel, Kon	Out	Injury/Illness - Left Hamstring Strain
+11/28/2026	BKN@CHA	Charlotte Hornets	Schroder, Dennis	Out	Injury/Illness - Left Hamstring Strain
+11/28/2026	IND@CHI	Indiana Pacers	Brown, Kobe	Out	G League - Two- Way
+11/28/2026	IND@CHI	Indiana Pacers	Furphy, Johnny	Out	
+11/28/2026	IND@CHI	Indiana Pacers	Haliburton, Tyrese	Out	Injury/Illness - Left Hamstring Strain
+11/28/2026	IND@CHI	Indiana Pacers	Jackson, Quenton	Out	Personal Reasons
+11/28/2026	IND@CHI	Indiana Pacers	McConnell, T.J.	Available	
+11/28/2026	IND@CHI	Indiana Pacers	Sheppard, Ben	Out	Injury/Illness - Left Meniscus Surgery
+11/28/2026	IND@CHI	Chicago Bulls	Awaka, Tobe	Out	G League - Two- Way
+11/28/2026	IND@CHI	Chicago Bulls	Essengue, Noa	Available	-
+11/28/2026	IND@CHI	Chicago Bulls	Giddey, Josh	Out	Injury/Illness - Right Ankle Soreness
+11/28/2026	IND@CHI	Chicago Bulls	Powell, Norman	Out	Injury/Illness - Right Hamstring Strain
+11/28/2026	IND@CHI	Chicago Bulls	Sellers, Jaylin	Out	G League - Two- Way
+11/28/2026	IND@CHI	Chicago Bulls	Smith, Jalen	Available	-
+11/28/2026	IND@CHI	Chicago Bulls	Swain, Dailyn	Available	-
+11/28/2026	IND@CHI	Chicago Bulls	Wilson, Caleb	Out	
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Holmgren, Chet	Out	
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Mara, Aday	Out	Injury/Illness - Right Shin Contusion
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Sorber, Thomas	Out	Injury/Illness - Right Knee Surgery
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Topic, Nikola	Out	Injury/Illness - Left Hip Strain
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Wallace, Cason	Out	Injury/Illness - Left Shoulder Surgery
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Williams, Jalen	Out	Injury/Illness - Left Ankle Surgery
+11/28/2026	OKC@MIL	Oklahoma City Thunder	Williams, Jaylin	Out	Injury/Illness - Low Back Spasms
+11/28/2026	OKC@MIL	Milwaukee Bucks	Herro, Tyler	Out	
+11/28/2026	OKC@MIL	Milwaukee Bucks	Jakucionis, Kasparas	Out	
+11/28/2026	OKC@MIL	Milwaukee Bucks	Jaquez Jr., Jaime	Out	
+11/28/2026	OKC@MIL	Milwaukee Bucks	Kuzma, Kyle	Out	
+11/28/2026	OKC@MIL	Milwaukee Bucks	Markovic, Bogoljub	Out	G League - On Assignment
+11/28/2026	PHI@HOU	Philadelphia 76ers	Barlow, Dominick	Out	
+11/28/2026	PHI@HOU	Philadelphia 76ers	Brown, Jaylen	Out	
+11/28/2026	PHI@HOU	Philadelphia 76ers	Caldwell- Pope, Kentavious	Available	Injury/Illness - Left Hand Sprain
+11/28/2026	PHI@HOU	Philadelphia 76ers	Embiid, Joel	Out	
+11/28/2026	PHI@HOU	Philadelphia 76ers	Hukporti, Ariel	Out	
+11/28/2026	PHI@HOU	Philadelphia 76ers	James, LeBron	Out	
+11/28/2026	PHI@HOU	Philadelphia 76ers	Wade, Dean	Out	
+11/28/2026	PHI@HOU	Houston Rockets	Adams, Steven	Out	
+11/28/2026	PHI@HOU	Houston Rockets	Copeland, Quadir	Out	G League - Two- Way
+11/28/2026	PHI@HOU	Houston Rockets	Phillips, Julian	Out	G League - Two- Way
+11/29/2026	MIA@CLE	Miami Heat	Antetokounmpo, Giannis	Available	Injury/Illness - Right Groin Tendinitis
+11/29/2026	MIA@CLE	Miami Heat	Donaldson, Tre	Out	G League - Two- Way
+11/29/2026	MIA@CLE	Miami Heat	Fontecchio, Simone	Available	
+11/29/2026	MIA@CLE	Miami Heat	Goldin, Vladislav	Out	G League - Two- Way
+11/29/2026	MIA@CLE	Miami Heat	Wiggins, Andrew	Available	
+11/29/2026	MIA@CLE	Cleveland Cavaliers	Austin, Zack	Out	G League - Two- Way
+11/29/2026	MIA@CLE	Cleveland Cavaliers	Diop, Khalifa	Out	G League - On Assignment
+11/29/2026	MIA@CLE	Cleveland Cavaliers	Mobley, Evan	Out	Injury/Illness - Left Great Toe Sprain
+11/29/2026	MIA@CLE	Cleveland Cavaliers	Tomlin, Nae'Qwan	Out	
+11/29/2026	MIA@CLE	Cleveland Cavaliers	Udeh Jr., Ernest	Out	G League - Two- Way
+11/29/2026	BOS@SAS	Boston Celtics	Carter, Devin	Out	G League - Two- Way
+11/29/2026	BOS@SAS	Boston Celtics	Mitchell, Dillon	Out	G League - Two- Way
+11/29/2026	BOS@SAS	Boston Celtics	Robinson, Mitchell	Questionable	Injury/Illness - Illness
+11/29/2026	BOS@SAS	Boston Celtics	Williams, Amari	Questionable	G League - Two- Way
+11/29/2026	BOS@SAS	San Antonio Spurs	Harris, Tobias	Out	Injury/Illness - Left Calf Strain
+11/29/2026	BOS@SAS	San Antonio Spurs	Johnson, Keldon	Questionable	Injury/Illness - Left Knee Soreness
+11/29/2026	BOS@SAS	San Antonio Spurs	Quaintance, Jayden	Out	Injury/Illness - Right Knee Surgery
+11/29/2026	LAL@MEM	Los Angeles Lakers	Grimes, Quentin	Available	Injury/Illness - Right Finger Splint
+11/29/2026	LAL@MEM	Los Angeles Lakers	James, Bronny	Out	G League - On Assignment
+11/29/2026	LAL@MEM	Memphis Grizzlies	Boozer, Cameron	Out	
+11/29/2026	LAL@MEM	Memphis Grizzlies	Edey, Zach	Doubtful	Injury/Illness - Left Ankle Soreness
+11/29/2026	LAL@MEM	Memphis Grizzlies	Grant, Jerami	Out	Injury/Illness - Left Calf Strain
+11/29/2026	LAL@MEM	Memphis Grizzlies	Jackson, GG	Out	
+11/29/2026	LAL@MEM	Memphis Grizzlies	Lopez, Karim	Out	G League - On Assignment
+11/29/2026	LAL@MEM	Memphis Grizzlies	Pippen Jr., Scotty	Out	
+11/29/2026	LAL@MEM	Memphis Grizzlies	Saunders, Richie	Out	Injury/Illness - Right Knee Surgery
+11/29/2026	LAL@MEM	Memphis Grizzlies	Stewart, Isaiah	Questionable	Injury/Illness - Right Hip Soreness
+11/29/2026	PHX@UTA	Phoenix Suns	Williams, Mark	Out	Injury/Illness - Left Shoulder Surgery
+11/29/2026	PHX@UTA	Utah Jazz	Aidoo, Jonas	Out	G League - Two- Way
+11/29/2026	PHX@UTA	Utah Jazz	Bamba, Mo	Questionable	Injury/Illness - Illness
+11/29/2026	PHX@UTA	Utah Jazz	Bufkin, Kobe	Out	G League - Two- Way
+11/29/2026	PHX@UTA	Utah Jazz	Ingram, Harrison	Out	G League - Two- Way
+11/29/2026	PHX@UTA	Utah Jazz	Jackson Jr., Jaren	Out	Injury/Illness - Right MCL Tear
+11/29/2026	PHX@UTA	Utah Jazz	Markkanen, Lauri	Out	Injury/Illness - Right Hand Fracture
+11/29/2026	PHX@UTA	Utah Jazz	Mykhailiuk, Svi	Questionable	Injury/Illness - Left Calf Strain
+11/29/2026	ATL@NYK	Atlanta Hawks	Castro, Rafael	Doubtful	G League - Two- Way
+11/29/2026	ATL@NYK	Atlanta Hawks	Gueye, Mouhamed	Out	Injury/Illness - Left Foot Fracture
+11/29/2026	ATL@NYK	Atlanta Hawks	Landale, Jock	Out	Injury/Illness - Right Great Toe Sprain
+11/29/2026	ATL@NYK	Atlanta Hawks	McCollum, CJ	Out	Injury/Illness - Left Calf Strain
+11/29/2026	ATL@NYK	Atlanta Hawks	Newell, Asa	Out	Injury/Illness - Left Great Toe Surgery
+11/29/2026	ATL@NYK	Atlanta Hawks	Veesaar, Henri	Out	
+11/29/2026	ATL@NYK	Atlanta Hawks	Wilson, Jalen	Doubtful	G League - Two- Way
+11/29/2026	ATL@NYK	New York Knicks	Anunoby, OG	Questionable	Injury/Illness - Left Left Calf Strain
+11/29/2026	ATL@NYK	New York Knicks	Clarkson, Jordan	Questionable	Injury/Illness - Right Plantar Fasciitis
+11/29/2026	ATL@NYK	New York Knicks	Drummond, Andre	Out	Injury/Illness - Concussion
+11/29/2026	ATL@NYK	New York Knicks	Hart, Josh	Questionable	Injury/Illness - Left Calf Tightness
+11/29/2026	ATL@NYK	New York Knicks	McBride, Miles	Questionable	Injury/Illness - Left Athletic Pubalgia
+11/29/2026	DEN@TOR	Denver Nuggets	Holmes II, DaRon	Out	G League - On Assignment
+11/29/2026	DEN@TOR	Denver Nuggets	Hopkins, Bryce	Out	G League - Two- Way
+11/29/2026	DEN@TOR	Denver Nuggets	Whitmore, Cam	Out	G League - Two- Way
+11/29/2026	DEN@TOR	Toronto Raptors	Barrett, RJ	Out	Injury/Illness - Right Hamstring Strain
+11/29/2026	DEN@TOR	Toronto Raptors	Bittle, Nate	Out	G League - Two- Way
+11/29/2026	DEN@TOR	Toronto Raptors	Leonard, Kawhi	Out	
+11/29/2026	DEN@TOR	Toronto Raptors	McCullar Jr., Kevin	Out	G League - Two- Way
+11/29/2026	DEN@TOR	Toronto Raptors	Murray- Boyles, Collin	Questionable	
+11/29/2026	DEN@TOR	Toronto Raptors	Quickley, Immanuel	Questionable	
+11/29/2026	DEN@TOR	Toronto Raptors	Walter, Ja'Kobe	Questionable	
+11/29/2026	ORL@DET	Detroit Pistons	Cunningham, Cade	Out	
+11/29/2026	ORL@DET	Detroit Pistons	Duren, Jalen	Out	Injury/Illness - Right Hamstring Strain
+11/29/2026	ORL@DET	Detroit Pistons	Okorie, Ebuka	Out	Injury/Illness - Left Oblique Strain
+11/29/2026	ORL@DET	Detroit Pistons	Onyenso, Ugonna	Out	G League - Two- Way
+11/29/2026	ORL@DET	Detroit Pistons	Prince, Taurean	Out	
+11/29/2026	ORL@DET	Detroit Pistons	Robinson, Duncan	Doubtful	Injury/Illness - Left Quadriceps Strain

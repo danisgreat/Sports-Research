@@ -1,0 +1,6 @@
+# Fox Sports NHL scoreboard 2026-10-05: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-05
+# Original page SHA-256 710f80a33053b9cc0b3fb3f7ab8d2d3343b535fbef5f330fc2899c80a70a6adf (213870 B), retrieved 2026-11-30T18:11:41+00:00
+FOX:NHL:44596	2026-10-05	PHI 1 @ TBL 4	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-tampa-bay-lightning-oct-05-2026-game-boxscore-44596
+FOX:NHL:44598	2026-10-05	OTT 4 @ BOS 1	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-boston-bruins-oct-05-2026-game-boxscore-44598
+FOX:NHL:44597	2026-10-05	WPG 3 @ PIT 2	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-pittsburgh-penguins-oct-05-2026-game-boxscore-44597
+FOX:NHL:44599	2026-10-05	SJS 0 @ DAL 5	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-dallas-stars-oct-05-2026-game-boxscore-44599

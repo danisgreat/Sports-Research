@@ -1,0 +1,13 @@
+# Fox Sports NHL scoreboard 2026-10-27: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-27
+# Original page SHA-256 f4644dc3204b7c724f6a402ed4b65db978eb30d1ae5210b0a7e8d71ec351c535 (240678 B), retrieved 2026-11-30T18:12:29+00:00
+FOX:NHL:44743	2026-10-27	CBJ 4 @ PHI 3	FINAL / OT	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-philadelphia-flyers-oct-27-2026-game-boxscore-44743
+FOX:NHL:44744	2026-10-27	FLA 5 @ WPG 1	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-winnipeg-jets-oct-27-2026-game-boxscore-44744
+FOX:NHL:44745	2026-10-27	NYI 4 @ NSH 3	FINAL / SO	https://www.foxsports.com/nhl/new-york-islanders-vs-nashville-predators-oct-27-2026-game-boxscore-44745
+FOX:NHL:44746	2026-10-27	BOS 1 @ CAR 2	FINAL	https://www.foxsports.com/nhl/boston-bruins-vs-carolina-hurricanes-oct-27-2026-game-boxscore-44746
+FOX:NHL:44748	2026-10-27	LAK 1 @ CHI 2	FINAL	https://www.foxsports.com/nhl/los-angeles-kings-vs-chicago-blackhawks-oct-27-2026-game-boxscore-44748
+FOX:NHL:44747	2026-10-27	NJD 5 @ DAL 1	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-dallas-stars-oct-27-2026-game-boxscore-44747
+FOX:NHL:44749	2026-10-27	MTL 2 @ STL 0	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-st-louis-blues-oct-27-2026-game-boxscore-44749
+FOX:NHL:44750	2026-10-27	MIN 3 @ UTA 1	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-utah-mammoth-oct-27-2026-game-boxscore-44750
+FOX:NHL:44752	2026-10-27	OTT 1 @ VGK 4	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-vegas-golden-knights-oct-27-2026-game-boxscore-44752
+FOX:NHL:44751	2026-10-27	VAN 6 @ ANA 5	FINAL / OT	https://www.foxsports.com/nhl/vancouver-canucks-vs-anaheim-ducks-oct-27-2026-game-boxscore-44751
+FOX:NHL:44753	2026-10-27	BUF 2 @ SJS 0	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-san-jose-sharks-oct-27-2026-game-boxscore-44753

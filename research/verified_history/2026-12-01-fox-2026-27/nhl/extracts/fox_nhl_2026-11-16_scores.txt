@@ -1,0 +1,4 @@
+# Fox Sports NHL scoreboard 2026-11-16: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-16
+# Original page SHA-256 2a3f18016a4073f1e02e09789656bc54db56ad3233820aa858b771b652b67718 (206087 B), retrieved 2026-11-30T18:13:13+00:00
+FOX:NHL:44884	2026-11-16	MTL 1 @ NYR 3	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-new-york-rangers-nov-16-2026-game-boxscore-44884
+FOX:NHL:44885	2026-11-16	VAN 3 @ UTA 2	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-utah-mammoth-nov-16-2026-game-boxscore-44885

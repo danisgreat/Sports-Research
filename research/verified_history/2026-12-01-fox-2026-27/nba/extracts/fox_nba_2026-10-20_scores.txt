@@ -1,0 +1,5 @@
+# Fox Sports NBA scoreboard 2026-10-20: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-20
+# Original page SHA-256 eb803697ae2619fcb79dd153dda67908f4365501e75394bc52f02ec7ce9b908c (213853 B), retrieved 2026-11-30T18:10:11+00:00
+FOX:NBA:106533	2026-10-20	Boston Celtics 113 @ Detroit Pistons 121	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-detroit-pistons-oct-20-2026-game-boxscore-106533
+FOX:NBA:106534	2026-10-20	Philadelphia 76ers 106 @ New York Knicks 100	FINAL	https://www.foxsports.com/nba/philadelphia-76ers-vs-new-york-knicks-oct-20-2026-game-boxscore-106534
+FOX:NBA:106535	2026-10-20	Oklahoma City Thunder 116 @ San Antonio Spurs 104	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-san-antonio-spurs-oct-20-2026-game-boxscore-106535

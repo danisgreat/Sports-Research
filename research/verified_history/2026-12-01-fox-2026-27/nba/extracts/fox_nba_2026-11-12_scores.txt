@@ -1,0 +1,6 @@
+# Fox Sports NBA scoreboard 2026-11-12: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-12
+# Original page SHA-256 3cd801f3ca82e360e1f9dab54cff1e462f3d26c4d91565ded89b8d17fca09592 (217904 B), retrieved 2026-11-30T18:10:55+00:00
+FOX:NBA:106702	2026-11-12	Toronto Raptors 112 @ Philadelphia 76ers 123	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-philadelphia-76ers-nov-12-2026-game-boxscore-106702
+FOX:NBA:106703	2026-11-12	Detroit Pistons 144 @ Washington Wizards 140	FINAL / 2OT	https://www.foxsports.com/nba/detroit-pistons-vs-washington-wizards-nov-12-2026-game-boxscore-106703
+FOX:NBA:106704	2026-11-12	Dallas Mavericks 94 @ Minnesota Timberwolves 133	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-minnesota-timberwolves-nov-12-2026-game-boxscore-106704
+FOX:NBA:106705	2026-11-12	Charlotte Hornets 96 @ Phoenix Suns 101	FINAL	https://www.foxsports.com/nba/charlotte-hornets-vs-phoenix-suns-nov-12-2026-game-boxscore-106705

@@ -1,0 +1,4 @@
+# Fox Sports NHL scoreboard 2026-10-14: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-14
+# Original page SHA-256 f60fe4c27a2a7e82bcce06916ac07f8e1e5b435ff7b307f5e22431db7e25891e (206260 B), retrieved 2026-11-30T18:11:59+00:00
+FOX:NHL:44662	2026-10-14	MTL 4 @ WSH 5	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-washington-capitals-oct-14-2026-game-boxscore-44662
+FOX:NHL:44663	2026-10-14	DAL 3 @ COL 2	FINAL / SO	https://www.foxsports.com/nhl/dallas-stars-vs-colorado-avalanche-oct-14-2026-game-boxscore-44663

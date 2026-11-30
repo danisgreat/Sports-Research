@@ -1,0 +1,10 @@
+# Fox Sports NBA scoreboard 2026-11-09: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-09
+# Original page SHA-256 ed8e90a416dabf5659c9abb3011231ccd84b8286c6af32118359da0b6cc350fe (233164 B), retrieved 2026-11-30T18:10:50+00:00
+FOX:NBA:106678	2026-11-09	Washington Wizards 111 @ Detroit Pistons 122	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-detroit-pistons-nov-09-2026-game-boxscore-106678
+FOX:NBA:106679	2026-11-09	Cleveland Cavaliers 112 @ Charlotte Hornets 124	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-charlotte-hornets-nov-09-2026-game-boxscore-106679
+FOX:NBA:106680	2026-11-09	Los Angeles Lakers 124 @ Atlanta Hawks 114	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-atlanta-hawks-nov-09-2026-game-boxscore-106680
+FOX:NBA:106681	2026-11-09	Memphis Grizzlies 118 @ Toronto Raptors 102	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-toronto-raptors-nov-09-2026-game-boxscore-106681
+FOX:NBA:106682	2026-11-09	Indiana Pacers 122 @ Dallas Mavericks 125	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-dallas-mavericks-nov-09-2026-game-boxscore-106682
+FOX:NBA:106683	2026-11-09	Denver Nuggets 100 @ Houston Rockets 110	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-houston-rockets-nov-09-2026-game-boxscore-106683
+FOX:NBA:106684	2026-11-09	San Antonio Spurs 122 @ Phoenix Suns 96	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-phoenix-suns-nov-09-2026-game-boxscore-106684
+FOX:NBA:106685	2026-11-09	New Orleans Pelicans 87 @ Golden State Warriors 138	FINAL	https://www.foxsports.com/nba/new-orleans-pelicans-vs-golden-state-warriors-nov-09-2026-game-boxscore-106685

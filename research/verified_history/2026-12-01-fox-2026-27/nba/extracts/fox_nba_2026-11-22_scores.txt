@@ -1,0 +1,9 @@
+# Fox Sports NBA scoreboard 2026-11-22: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-22
+# Original page SHA-256 77c8211d853b34d1c6231023a0f76e56480703c282722c6037a12a733dab7f9a (229061 B), retrieved 2026-11-30T18:11:15+00:00
+FOX:NBA:106773	2026-11-22	Detroit Pistons 97 @ Atlanta Hawks 107	FINAL	https://www.foxsports.com/nba/detroit-pistons-vs-atlanta-hawks-nov-22-2026-game-boxscore-106773
+FOX:NBA:106774	2026-11-22	Oklahoma City Thunder 113 @ Miami Heat 123	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-miami-heat-nov-22-2026-game-boxscore-106774
+FOX:NBA:106775	2026-11-22	Denver Nuggets 151 @ Chicago Bulls 145	FINAL / OT	https://www.foxsports.com/nba/denver-nuggets-vs-chicago-bulls-nov-22-2026-game-boxscore-106775
+FOX:NBA:106776	2026-11-22	Dallas Mavericks 116 @ Utah Jazz 114	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-utah-jazz-nov-22-2026-game-boxscore-106776
+FOX:NBA:106777	2026-11-22	Orlando Magic 96 @ Washington Wizards 116	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-washington-wizards-nov-22-2026-game-boxscore-106777
+FOX:NBA:106778	2026-11-22	Indiana Pacers 106 @ New York Knicks 113	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-new-york-knicks-nov-22-2026-game-boxscore-106778
+FOX:NBA:106779	2026-11-22	Boston Celtics 87 @ Golden State Warriors 88	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-golden-state-warriors-nov-22-2026-game-boxscore-106779

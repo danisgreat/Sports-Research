@@ -195,7 +195,8 @@ def test_card_reasons_say_how_to_fix_the_source_columns(tmp_path):
     # 20261118DA6D9F6251746B979F5895FA-G0001: prose before the address in source.
     facts = [f"{s},{f},0,Same venue as the last game / https://example.org/t,2026-11-20T05:30:00+00:00"
              for s in ("HOME", "AWAY") for f in M.FACTS]
-    O.intake(M.drop(tmp_path, [M.card(facts=facts, not_started_source="NONE_FOUND")]), tmp_path / "in")
+    # v29.9: NONE_FOUND became a conditional seal (SEAL-COND-v1); any other non-address value is still refused.
+    O.intake(M.drop(tmp_path, [M.card(facts=facts, not_started_source="schedule page")]), tmp_path / "in")
     problems = O.read_csv(tmp_path / "in/CARDS.csv")[0]["problems"]
     assert "needs its source page: put only the page's https:// address in source, with no other words" in problems
     assert "write MISSING as the value and the reason in source" in problems

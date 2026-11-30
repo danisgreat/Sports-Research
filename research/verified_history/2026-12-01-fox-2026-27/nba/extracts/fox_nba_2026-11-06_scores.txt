@@ -1,0 +1,11 @@
+# Fox Sports NBA scoreboard 2026-11-06: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-06
+# Original page SHA-256 66d39d8fa63be7930131dbf715f27ef574e3976a149dc332f1a17b4173319534 (238426 B), retrieved 2026-11-30T18:10:44+00:00
+FOX:NBA:106655	2026-11-06	Washington Wizards 132 @ Atlanta Hawks 139	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-washington-wizards-vs-atlanta-hawks-nov-06-2026-game-boxscore-106655
+FOX:NBA:106656	2026-11-06	Boston Celtics 119 @ Charlotte Hornets 80	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-boston-celtics-vs-charlotte-hornets-nov-06-2026-game-boxscore-106656
+FOX:NBA:106657	2026-11-06	Philadelphia 76ers 95 @ Cleveland Cavaliers 119	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-philadelphia-76ers-vs-cleveland-cavaliers-nov-06-2026-game-boxscore-106657
+FOX:NBA:106658	2026-11-06	Oklahoma City Thunder 128 @ Memphis Grizzlies 97	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-oklahoma-city-thunder-vs-memphis-grizzlies-nov-06-2026-game-boxscore-106658
+FOX:NBA:106659	2026-11-06	Minnesota Timberwolves 115 @ New Orleans Pelicans 109	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-minnesota-timberwolves-vs-new-orleans-pelicans-nov-06-2026-game-boxscore-106659
+FOX:NBA:106660	2026-11-06	Toronto Raptors 121 @ Milwaukee Bucks 107	FINAL	https://www.foxsports.com/nba/in-season-tournament-eastern-conference-group-play-toronto-raptors-vs-milwaukee-bucks-nov-06-2026-game-boxscore-106660
+FOX:NBA:106661	2026-11-06	Utah Jazz 100 @ Dallas Mavericks 112	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-utah-jazz-vs-dallas-mavericks-nov-06-2026-game-boxscore-106661
+FOX:NBA:106662	2026-11-06	Portland Trail Blazers 118 @ Los Angeles Lakers 124	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-portland-trail-blazers-vs-los-angeles-lakers-nov-06-2026-game-boxscore-106662
+FOX:NBA:106663	2026-11-06	San Antonio Spurs 124 @ Sacramento Kings 109	FINAL	https://www.foxsports.com/nba/in-season-tournament-western-conference-group-play-san-antonio-spurs-vs-sacramento-kings-nov-06-2026-game-boxscore-106663

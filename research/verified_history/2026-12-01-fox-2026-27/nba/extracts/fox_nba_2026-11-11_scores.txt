@@ -1,0 +1,12 @@
+# Fox Sports NBA scoreboard 2026-11-11: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-11
+# Original page SHA-256 0752f57f096da85109fd86b865153e2c2057731de16b9d754be6eb6121f44df9 (240763 B), retrieved 2026-11-30T18:10:53+00:00
+FOX:NBA:106692	2026-11-11	Cleveland Cavaliers 115 @ New York Knicks 107	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-new-york-knicks-nov-11-2026-game-boxscore-106692
+FOX:NBA:106693	2026-11-11	Boston Celtics 98 @ Toronto Raptors 93	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-toronto-raptors-nov-11-2026-game-boxscore-106693
+FOX:NBA:106694	2026-11-11	Washington Wizards 101 @ Indiana Pacers 114	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-indiana-pacers-nov-11-2026-game-boxscore-106694
+FOX:NBA:106695	2026-11-11	Denver Nuggets 123 @ Memphis Grizzlies 118	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-memphis-grizzlies-nov-11-2026-game-boxscore-106695
+FOX:NBA:106696	2026-11-11	Los Angeles Lakers 123 @ Milwaukee Bucks 112	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-milwaukee-bucks-nov-11-2026-game-boxscore-106696
+FOX:NBA:106698	2026-11-11	Brooklyn Nets 145 @ New Orleans Pelicans 111	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-new-orleans-pelicans-nov-11-2026-game-boxscore-106698
+FOX:NBA:106697	2026-11-11	San Antonio Spurs 124 @ Chicago Bulls 119	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-chicago-bulls-nov-11-2026-game-boxscore-106697
+FOX:NBA:106699	2026-11-11	Orlando Magic 123 @ Utah Jazz 108	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-utah-jazz-nov-11-2026-game-boxscore-106699
+FOX:NBA:106700	2026-11-11	Golden State Warriors 108 @ Houston Rockets 115	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-houston-rockets-nov-11-2026-game-boxscore-106700
+FOX:NBA:106701	2026-11-11	Oklahoma City Thunder 108 @ Portland Trail Blazers 118	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-portland-trail-blazers-nov-11-2026-game-boxscore-106701

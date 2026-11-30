@@ -1,0 +1,16 @@
+# Fox Sports NHL scoreboard 2026-11-25: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-11-25
+# Original page SHA-256 ea16c9cbc21e50a284a04325891c554a006e05dc4a36d4f190991bd0d1eea6fe (252442 B), retrieved 2026-11-30T18:13:32+00:00
+FOX:NHL:44941	2026-11-25	PHI 3 @ WSH 7	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-washington-capitals-nov-25-2026-game-boxscore-44941
+FOX:NHL:44943	2026-11-25	CAR 3 @ TBL 1	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-tampa-bay-lightning-nov-25-2026-game-boxscore-44943
+FOX:NHL:44944	2026-11-25	OTT 3 @ FLA 5	FINAL	https://www.foxsports.com/nhl/ottawa-senators-vs-florida-panthers-nov-25-2026-game-boxscore-44944
+FOX:NHL:44945	2026-11-25	NJD 3 @ CBJ 2	FINAL / SO	https://www.foxsports.com/nhl/new-jersey-devils-vs-columbus-blue-jackets-nov-25-2026-game-boxscore-44945
+FOX:NHL:44939	2026-11-25	NYR 1 @ BUF 5	FINAL	https://www.foxsports.com/nhl/new-york-rangers-vs-buffalo-sabres-nov-25-2026-game-boxscore-44939
+FOX:NHL:44942	2026-11-25	WPG 4 @ BOS 2	FINAL	https://www.foxsports.com/nhl/winnipeg-jets-vs-boston-bruins-nov-25-2026-game-boxscore-44942
+FOX:NHL:44940	2026-11-25	STL 2 @ NYI 3	FINAL / SO	https://www.foxsports.com/nhl/st-louis-blues-vs-new-york-islanders-nov-25-2026-game-boxscore-44940
+FOX:NHL:44946	2026-11-25	CGY 6 @ PIT 3	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-pittsburgh-penguins-nov-25-2026-game-boxscore-44946
+FOX:NHL:44947	2026-11-25	VAN 1 @ DET 5	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-detroit-red-wings-nov-25-2026-game-boxscore-44947
+FOX:NHL:44948	2026-11-25	UTA 4 @ MIN 3	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-minnesota-wild-nov-25-2026-game-boxscore-44948
+FOX:NHL:44949	2026-11-25	NSH 3 @ DAL 1	FINAL	https://www.foxsports.com/nhl/nashville-predators-vs-dallas-stars-nov-25-2026-game-boxscore-44949
+FOX:NHL:44951	2026-11-25	MTL 0 @ COL 6	FINAL	https://www.foxsports.com/nhl/montreal-canadiens-vs-colorado-avalanche-nov-25-2026-game-boxscore-44951
+FOX:NHL:44952	2026-11-25	CHI 3 @ SEA 1	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-seattle-kraken-nov-25-2026-game-boxscore-44952
+FOX:NHL:44950	2026-11-25	SJS 0 @ ANA 7	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-anaheim-ducks-nov-25-2026-game-boxscore-44950

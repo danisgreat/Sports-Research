@@ -1,0 +1,10 @@
+# Fox Sports NBA scoreboard 2026-11-16: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-16
+# Original page SHA-256 f1f7e5342ff8d7a84fa59635dd8317a2e068137eb74c9912b97bad57999aae22 (233127 B), retrieved 2026-11-30T18:11:02+00:00
+FOX:NBA:106730	2026-11-16	Orlando Magic 115 @ Boston Celtics 105	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-boston-celtics-nov-16-2026-game-boxscore-106730
+FOX:NBA:106731	2026-11-16	Chicago Bulls 115 @ Cleveland Cavaliers 126	FINAL	https://www.foxsports.com/nba/chicago-bulls-vs-cleveland-cavaliers-nov-16-2026-game-boxscore-106731
+FOX:NBA:106729	2026-11-16	Memphis Grizzlies 136 @ Washington Wizards 120	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-washington-wizards-nov-16-2026-game-boxscore-106729
+FOX:NBA:106732	2026-11-16	Philadelphia 76ers 135 @ Brooklyn Nets 123	FINAL	https://www.foxsports.com/nba/philadelphia-76ers-vs-brooklyn-nets-nov-16-2026-game-boxscore-106732
+FOX:NBA:106733	2026-11-16	Houston Rockets 110 @ Miami Heat 128	FINAL	https://www.foxsports.com/nba/houston-rockets-vs-miami-heat-nov-16-2026-game-boxscore-106733
+FOX:NBA:106734	2026-11-16	Golden State Warriors 94 @ New Orleans Pelicans 115	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-new-orleans-pelicans-nov-16-2026-game-boxscore-106734
+FOX:NBA:106735	2026-11-16	Portland Trail Blazers 98 @ Minnesota Timberwolves 106	FINAL	https://www.foxsports.com/nba/portland-trail-blazers-vs-minnesota-timberwolves-nov-16-2026-game-boxscore-106735
+FOX:NBA:106736	2026-11-16	Phoenix Suns 117 @ Denver Nuggets 105	FINAL	https://www.foxsports.com/nba/phoenix-suns-vs-denver-nuggets-nov-16-2026-game-boxscore-106736

@@ -1,0 +1,13 @@
+# Fox Sports NBA scoreboard 2026-10-21: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-21
+# Original page SHA-256 6f1f695b78679029c09fcfc7f093078a86d7151dabf38934e098f080cbe70290 (244341 B), retrieved 2026-11-30T18:10:12+00:00
+FOX:NBA:106536	2026-10-21	Atlanta Hawks 132 @ Orlando Magic 125	FINAL	https://www.foxsports.com/nba/atlanta-hawks-vs-orlando-magic-oct-21-2026-game-boxscore-106536
+FOX:NBA:106537	2026-10-21	Milwaukee Bucks 116 @ Washington Wizards 128	FINAL	https://www.foxsports.com/nba/milwaukee-bucks-vs-washington-wizards-oct-21-2026-game-boxscore-106537
+FOX:NBA:106540	2026-10-21	Charlotte Hornets 110 @ Brooklyn Nets 103	FINAL	https://www.foxsports.com/nba/charlotte-hornets-vs-brooklyn-nets-oct-21-2026-game-boxscore-106540
+FOX:NBA:106539	2026-10-21	Chicago Bulls 92 @ Toronto Raptors 135	FINAL	https://www.foxsports.com/nba/chicago-bulls-vs-toronto-raptors-oct-21-2026-game-boxscore-106539
+FOX:NBA:106538	2026-10-21	Minnesota Timberwolves 131 @ Miami Heat 106	FINAL	https://www.foxsports.com/nba/minnesota-timberwolves-vs-miami-heat-oct-21-2026-game-boxscore-106538
+FOX:NBA:106541	2026-10-21	Utah Jazz 103 @ Memphis Grizzlies 123	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-memphis-grizzlies-oct-21-2026-game-boxscore-106541
+FOX:NBA:106542	2026-10-21	Indiana Pacers 123 @ New Orleans Pelicans 120	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-new-orleans-pelicans-oct-21-2026-game-boxscore-106542
+FOX:NBA:106543	2026-10-21	Dallas Mavericks 110 @ Houston Rockets 128	FINAL	https://www.foxsports.com/nba/dallas-mavericks-vs-houston-rockets-oct-21-2026-game-boxscore-106543
+FOX:NBA:106544	2026-10-21	Golden State Warriors 105 @ Los Angeles Lakers 127	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-los-angeles-lakers-oct-21-2026-game-boxscore-106544
+FOX:NBA:106545	2026-10-21	Phoenix Suns 83 @ Portland Trail Blazers 124	FINAL	https://www.foxsports.com/nba/phoenix-suns-vs-portland-trail-blazers-oct-21-2026-game-boxscore-106545
+FOX:NBA:106546	2026-10-21	Sacramento Kings 96 @ Los Angeles Clippers 121	FINAL	https://www.foxsports.com/nba/sacramento-kings-vs-la-clippers-oct-21-2026-game-boxscore-106546

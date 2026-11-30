@@ -1,0 +1,14 @@
+# Fox Sports NBA scoreboard 2026-10-28: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-10-28
+# Original page SHA-256 ee16d76f904b06caa5bc092cd07a67248738614bfbbdaf1e1a11281a941b9299 (248367 B), retrieved 2026-11-30T18:10:26+00:00
+FOX:NBA:106588	2026-10-28	Washington Wizards 111 @ Cleveland Cavaliers 121	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-cleveland-cavaliers-oct-28-2026-game-boxscore-106588
+FOX:NBA:106589	2026-10-28	Miami Heat 129 @ Atlanta Hawks 117	FINAL	https://www.foxsports.com/nba/miami-heat-vs-atlanta-hawks-oct-28-2026-game-boxscore-106589
+FOX:NBA:106590	2026-10-28	Philadelphia 76ers 114 @ Indiana Pacers 109	FINAL	https://www.foxsports.com/nba/philadelphia-76ers-vs-indiana-pacers-oct-28-2026-game-boxscore-106590
+FOX:NBA:106591	2026-10-28	Charlotte Hornets 89 @ Detroit Pistons 97	FINAL	https://www.foxsports.com/nba/charlotte-hornets-vs-detroit-pistons-oct-28-2026-game-boxscore-106591
+FOX:NBA:106592	2026-10-28	Orlando Magic 99 @ Toronto Raptors 129	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-toronto-raptors-oct-28-2026-game-boxscore-106592
+FOX:NBA:106593	2026-10-28	Houston Rockets 132 @ Milwaukee Bucks 100	FINAL	https://www.foxsports.com/nba/houston-rockets-vs-milwaukee-bucks-oct-28-2026-game-boxscore-106593
+FOX:NBA:106594	2026-10-28	New York Knicks 133 @ Chicago Bulls 127	FINAL	https://www.foxsports.com/nba/new-york-knicks-vs-chicago-bulls-oct-28-2026-game-boxscore-106594
+FOX:NBA:106595	2026-10-28	Golden State Warriors 119 @ Minnesota Timberwolves 114	FINAL	https://www.foxsports.com/nba/golden-state-warriors-vs-minnesota-timberwolves-oct-28-2026-game-boxscore-106595
+FOX:NBA:106596	2026-10-28	Denver Nuggets 104 @ New Orleans Pelicans 91	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-new-orleans-pelicans-oct-28-2026-game-boxscore-106596
+FOX:NBA:106597	2026-10-28	San Antonio Spurs 117 @ Utah Jazz 111	FINAL / OT	https://www.foxsports.com/nba/san-antonio-spurs-vs-utah-jazz-oct-28-2026-game-boxscore-106597
+FOX:NBA:106598	2026-10-28	Oklahoma City Thunder 96 @ Dallas Mavericks 120	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-dallas-mavericks-oct-28-2026-game-boxscore-106598
+FOX:NBA:106599	2026-10-28	Los Angeles Lakers 103 @ Los Angeles Clippers 87	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-la-clippers-oct-28-2026-game-boxscore-106599

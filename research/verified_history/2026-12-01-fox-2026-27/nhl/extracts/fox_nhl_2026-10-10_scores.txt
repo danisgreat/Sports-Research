@@ -1,0 +1,16 @@
+# Fox Sports NHL scoreboard 2026-10-10: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-10-10
+# Original page SHA-256 0575d75798d775e8e9900fd7cd599ffab35c9adff95e092398f7b6c0640a8939 (252562 B), retrieved 2026-11-30T18:11:51+00:00
+FOX:NHL:44626	2026-10-10	PHI 1 @ BOS 5	FINAL	https://www.foxsports.com/nhl/philadelphia-flyers-vs-boston-bruins-oct-10-2026-game-boxscore-44626
+FOX:NHL:44627	2026-10-10	VAN 1 @ NJD 4	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-new-jersey-devils-oct-10-2026-game-boxscore-44627
+FOX:NHL:44628	2026-10-10	EDM 3 @ SJS 1	FINAL	https://www.foxsports.com/nhl/edmonton-oilers-vs-san-jose-sharks-oct-10-2026-game-boxscore-44628
+FOX:NHL:44629	2026-10-10	MIN 4 @ FLA 1	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-florida-panthers-oct-10-2026-game-boxscore-44629
+FOX:NHL:44632	2026-10-10	NSH 2 @ OTT 3	FINAL / SO	https://www.foxsports.com/nhl/nashville-predators-vs-ottawa-senators-oct-10-2026-game-boxscore-44632
+FOX:NHL:44634	2026-10-10	DET 0 @ MTL 1	FINAL / SO	https://www.foxsports.com/nhl/detroit-red-wings-vs-montreal-canadiens-oct-10-2026-game-boxscore-44634
+FOX:NHL:44636	2026-10-10	TOR 6 @ COL 3	FINAL	https://www.foxsports.com/nhl/toronto-maple-leafs-vs-colorado-avalanche-oct-10-2026-game-boxscore-44636
+FOX:NHL:44630	2026-10-10	CBJ 3 @ STL 5	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-st-louis-blues-oct-10-2026-game-boxscore-44630
+FOX:NHL:44635	2026-10-10	DAL 1 @ PIT 2	FINAL / SO	https://www.foxsports.com/nhl/dallas-stars-vs-pittsburgh-penguins-oct-10-2026-game-boxscore-44635
+FOX:NHL:44631	2026-10-10	CAR 5 @ CHI 2	FINAL	https://www.foxsports.com/nhl/carolina-hurricanes-vs-chicago-blackhawks-oct-10-2026-game-boxscore-44631
+FOX:NHL:44633	2026-10-10	UTA 4 @ BUF 1	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-buffalo-sabres-oct-10-2026-game-boxscore-44633
+FOX:NHL:44637	2026-10-10	TBL 5 @ NYI 3	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-new-york-islanders-oct-10-2026-game-boxscore-44637
+FOX:NHL:44639	2026-10-10	LAK 1 @ VGK 2	FINAL / OT	https://www.foxsports.com/nhl/los-angeles-kings-vs-vegas-golden-knights-oct-10-2026-game-boxscore-44639
+FOX:NHL:44638	2026-10-10	ANA 4 @ CGY 2	FINAL	https://www.foxsports.com/nhl/anaheim-ducks-vs-calgary-flames-oct-10-2026-game-boxscore-44638

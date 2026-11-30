@@ -101,6 +101,14 @@ PENDING_REFS = "refs/forecast-pending" if SEAL_BRANCH == "forecast-seals" else f
 REQUEST_INDEX = "research/one_chat/REQUEST_INDEX.csv"
 DISPOSITIONS = "research/one_chat/REQUEST_DISPOSITIONS.csv"
 ELIGIBLE = "SEALED_PRE_START_SERVER"
+# SEAL-COND-v1 (v29.9, owner order 1 December 2026): when no permitted page shows live match status, a card may write
+# not_started_source NONE_FOUND. It is sealable only if the research ended before the scheduled start, and it is timed
+# from the scheduled start even when a later actual start is captured: nothing shows play had not begun after it.
+NOT_STARTED_CONDITIONAL = "NONE_FOUND"
+# AUTO-DISPOSE-v1 (v29.9): a registered request with no seal and no disposition this long after its scheduled start
+# gets a terminal NO_FORECAST disposition, with the reason found on the drop branch.
+AUTO_DISPOSE_GRACE_HOURS = 6
+DROP_BRANCH = "card-drops"
 # FIRSTPLAY-PROXY-v1 (v29.6, owner order 1 December 2026): a game whose outcome rows carry no first-play evidence at all
 # is timed from its scheduled start (the earlier of the card's and the registered request's), so a seal GitHub timed
 # before that start counts as sealed before play. Fixed-start sports only: these games are delayed, never started early.
@@ -219,7 +227,12 @@ def check(meta: dict, picks: list[dict], facts: list[dict], key: str, root=ROOT)
                             "(between research_start_at and research_end_at)")
         else:
             window = (clocks["research_start_at"], clocks["research_end_at"])
-    if meta.get("not_started_source") and not re.match(r"https?://\S+$", meta["not_started_source"]):
+    conditional = meta.get("not_started_source", "").strip().upper() == NOT_STARTED_CONDITIONAL
+    if conditional and "scheduled_start" in clocks and "research_end_at" in clocks \
+            and not clocks["research_end_at"] < clocks["scheduled_start"]:
+        problems.append("header: not_started_source NONE_FOUND (conditional seal, v29.9) needs research_end_at before "
+                        "scheduled_start; with no live-status page the card cannot show the game had not begun later")
+    if meta.get("not_started_source") and not conditional and not re.match(r"https?://\S+$", meta["not_started_source"]):
         problems.append("header: not_started_source must be the page that showed the game had not started"
                         " (only its https:// address; without such a page the card has no pre-start proof and cannot be sealed)")
     words = re.sub(r"https?://\S+", " ", "\n".join(meta.values()) + "\n" + "\n".join(",".join(r.values()) for r in picks + facts))
@@ -856,6 +869,52 @@ def request_disposition(key,status,reason,root=ROOT):
     return publish_seal_tree(root,{DISPOSITIONS:csv_bytes(tuple(row),rows)})
 
 
+def overdue_requests(root=ROOT, now=None, grace_hours=AUTO_DISPOSE_GRACE_HOURS) -> list[dict]:
+    """AUTO-DISPOSE-v1: registered requests with no seal and no disposition, grace_hours past their scheduled start.
+
+    The reason says what the drop branch holds for the key: a card or check draft that was never sealed, or nothing."""
+    repo = Repo(root)
+    now = now or datetime.now(timezone.utc)
+    sealed = {r["card_key"] for r in repo.seals}
+    disposed = {r["card_key"] for r in repo.dispositions}
+    _git(root, "fetch", "-q", "origin", DROP_BRANCH, check=False)
+    listed = _git(root, "ls-tree", "-r", "--name-only", f"refs/remotes/origin/{DROP_BRANCH}", "drops/", check=False).stdout.split("\n")
+    out = []
+    for r in repo.requests:
+        key = r["card_key"]
+        if key in sealed or key in disposed:
+            continue
+        try:
+            due = T.clock(r["scheduled_start"], "scheduled_start") + timedelta(hours=grace_hours)
+        except ValueError:
+            continue
+        if now < due:
+            continue
+        cards = [f for f in listed if f.startswith(f"drops/cards/{key}")]
+        checks = [f for f in listed if f.startswith(f"drops/check/{key}")]
+        if cards:
+            why = f"a card was dropped ({', '.join(cards)}) but never sealed (refused or after first play)"
+        elif checks:
+            why = f"only a check draft was dropped ({', '.join(checks)}); no final card"
+        else:
+            why = "no card was dropped"
+        out.append(dict(card_key=key, scheduled_start=r["scheduled_start"],
+                        reason=f"AUTO-DISPOSE-v1: no sealed card {grace_hours}h after the scheduled start; {why}."))
+    return out
+
+
+def auto_dispose(root=ROOT, *, publish=False, now=None, grace_hours=AUTO_DISPOSE_GRACE_HOURS, log=print) -> list[dict]:
+    """List overdue requests; with publish=True, publish each one's terminal NO_FORECAST disposition (immutable)."""
+    rows = overdue_requests(root, now, grace_hours)
+    for r in rows:
+        log(f"{r['card_key']}  {r['scheduled_start']}  {r['reason']}")
+        if publish:
+            r["published"] = request_disposition(r["card_key"], "NO_FORECAST", r["reason"], root)
+    if not rows:
+        log("no overdue requests")
+    return rows
+
+
 RACE = ("seal push refused", "refresh and retry")
 
 
@@ -1137,6 +1196,11 @@ def timing_label(card: dict, actual_start: str, seal: dict) -> str:
         return "TIMING_UNKNOWN"
     if card["outcome_exposure"].strip().upper() != "NONE":
         return "OUTCOME_EXPOSED"
+    if card.get("not_started_source", "").strip().upper() == NOT_STARTED_CONDITIONAL:
+        try:
+            start = min(start, T.clock(card["scheduled_start"], "scheduled_start"))
+        except (KeyError, ValueError):
+            return "TIMING_UNKNOWN"
     # v29.2: "before first play" is strict. A clock equal to first play is not before it, and a first play known only to
     # the minute is read at that minute's start, so a seal inside that minute is never taken as pre-start.
     if max(began, seen, ended, last) >= start:
@@ -1642,6 +1706,9 @@ def main(argv=None):
     disposition.add_argument("--card-key",required=True)
     disposition.add_argument("--status",choices=("NO_FORECAST","CANCELLED","LATE_UNSEALED","UNPRICED"),required=True)
     disposition.add_argument("--reason",required=True)
+    ad = sub.add_parser("auto-dispose", help="NO_FORECAST for registered requests with no seal or disposition after the grace period")
+    ad.add_argument("--grace-hours", type=float, default=AUTO_DISPOSE_GRACE_HOURS)
+    ad.add_argument("--publish", action="store_true", help="publish the dispositions (immutable); without it, list only")
     s = sub.add_parser("score")
     s.add_argument("--intake", required=True, nargs="+", type=Path)
     s.add_argument("--outcomes", required=True, nargs="+", type=Path)
@@ -1685,6 +1752,8 @@ def main(argv=None):
             print("request publication: " + publish_request(args.card_key))
         elif args.cmd == "disposition":
             print(request_disposition(args.card_key,args.status,args.reason))
+        elif args.cmd == "auto-dispose":
+            auto_dispose(publish=args.publish, grace_hours=args.grace_hours)
         elif args.cmd == "score":
             print(score(args.intake, args.outcomes, args.out, captures=args.captures, on_request=args.on_request,
                         cohort=args.cohort, baseline=args.baseline, as_of=args.as_of))
