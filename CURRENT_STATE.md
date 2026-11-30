@@ -10,7 +10,9 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.12.01-v29.7 / CR-2026.12.01-R2 / P-2026.12.01-v29.7 / SCV-2026.12.01-v21: cycle through sources (SRC-CYCLE-v1).** Owner order 1 December 2026: when a source lacks a field, research and settlement work down the sport's source order and follow each source's own links before anything is left MISSING or UNRESOLVED, in every sport ([SOURCES SRC-CYCLE-v1](SOURCES.md#src-cycle-v1-cycle-through-permitted-sources-until-the-field-is-found-1-december-2026)). Blocked or rules-unknown hosts are still never opened, even when the owner names them: cricbuzz.com is blocked for every AI agent and espncricinfo.com's rules are unknown. Applied at once to P-705: Cricket World's report → scorecard → ball-by-ball commentary gives the Heat 34/2 after six overs. The Under 44.5 (rank 1) is WIN and the Over is LOSS ([revision-2](research/verification/settlement_import_2026-12-01-1/SETTLEMENT_REVISION_2.md)), so P-704–P-716 have 0 UNRESOLVED rows. CARD-TRAIN-v1 rerun [2026-12-01-1](research/card_training/2026-12-01-1/RECEIPT.csv): 3,212 admitted rows. Track P on 1 December 2026: 14 games in the sequence, none held back; the verdict waits only on request `20261129EE548CBFC071-G0005` from another chat, which has no card or disposition yet.
+**Current release — MDS-2026.12.01-v29.8 / CR-2026.12.01-R3 / P-2026.12.01-v29.8 / SCV-2026.12.01-v21: ask every site, every time (SRC-CYCLE-v2).** Owner order 1 December 2026. No source is ruled out in advance: each is asked live at the moment of use, a site that permits access is used, and a refusal is logged before the next source is tried. A refusal is never worked around. `python -m ml source-cycle` does this and logs every answer. Live attempt that day: cricbuzz.com refused every AI agent by name; espncricinfo.com answered 403 even to Claude's own web reader; Cricket World supplied the Heat's 6-over score.
+
+**Previous release — MDS-2026.12.01-v29.7 / CR-2026.12.01-R2 / P-2026.12.01-v29.7 / SCV-2026.12.01-v21: cycle through sources (SRC-CYCLE-v1).** Owner order 1 December 2026: when a source lacks a field, research and settlement work down the sport's source order and follow each source's own links before anything is left MISSING or UNRESOLVED, in every sport ([SOURCES SRC-CYCLE-v1](SOURCES.md#src-cycle-v1-cycle-through-permitted-sources-until-the-field-is-found-1-december-2026)). Blocked or rules-unknown hosts are still never opened, even when the owner names them: cricbuzz.com is blocked for every AI agent and espncricinfo.com's rules are unknown. Applied at once to P-705: Cricket World's report → scorecard → ball-by-ball commentary gives the Heat 34/2 after six overs. The Under 44.5 (rank 1) is WIN and the Over is LOSS ([revision-2](research/verification/settlement_import_2026-12-01-1/SETTLEMENT_REVISION_2.md)), so P-704–P-716 have 0 UNRESOLVED rows. CARD-TRAIN-v1 rerun [2026-12-01-1](research/card_training/2026-12-01-1/RECEIPT.csv): 3,212 admitted rows. Track P on 1 December 2026: 14 games in the sequence, none held back; the verdict waits only on request `20261129EE548CBFC071-G0005` from another chat, which has no card or disposition yet.
 
 **Previous release — MDS-2026.12.01-v29.6 / CR-2026.12.01-R1 / P-2026.12.01-v29.6 / SCV-2026.12.01-v21: sealed games count from their scheduled start.** Owner order 1 December 2026. 22 of 24 sealed cards were excluded only because no permitted page gives a wall-clock first play. Under [FIRSTPLAY-PROXY-v1](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-01.md), a game with no first-play evidence is timed from its scheduled start (the earlier of the card's and the registered start) in fixed-start sports. The research and a GitHub-timed seal must still precede it, so 12 sealed games become eligible instead of 1. A supplied capture still takes precedence, and tennis keeps the capture rule. Unsealed cards stay out of the Track P test; they were already used in training (CARD-TRAIN-v1 admits every settled card, sealed or not), the scoreboard and the deep loss reviews.
 
@@ -48,7 +50,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.7 · CR-2026.12.01-R2 · P-2026.12.01-v29.7 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.8 · CR-2026.12.01-R3 · P-2026.12.01-v29.8 · SCV-2026.12.01-v21 · SEL-2026.11.29-v5 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3212 admitted contract rows, 1421 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
@@ -68,11 +70,11 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Item | Value |
 |---|---|
 | Status | ACTIVE |
-| Method | MDS-2026.12.01-v29.7 (generated from VERSIONS.csv) |
-| Control revision | CR-2026.12.01-R2 (generated from VERSIONS.csv) |
+| Method | MDS-2026.12.01-v29.8 (generated from VERSIONS.csv) |
+| Control revision | CR-2026.12.01-R3 (generated from VERSIONS.csv) |
 | Scoring version | SCV-2026.12.01-v21 (generated from VERSIONS.csv) |
 | Selection version | SEL-2026.11.29-v5 (generated from VERSIONS.csv) |
-| Prompt suite | P-2026.12.01-v29.7 (generated from VERSIONS.csv) |
+| Prompt suite | P-2026.12.01-v29.8 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
 | Active local mini | NONE (owner instruction 12 November 2026, CR-2026.11.12-R1). The repository holds no active mini. Each research chat starts and keeps its own mini under its own distinct MINI_KEY (WORKFLOW prompt 2: parallel minis use distinct namespaces). The former files, all settled or empty, are in [archive/retired_active_minis_2026-11-12/](archive/retired_active_minis_2026-11-12/README.md) |
 | Mini-log format | `mini-log-10` (in-progress `mini-log-2` through `mini-log-9` retain their format and issued cores) |

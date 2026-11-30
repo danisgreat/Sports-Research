@@ -1,6 +1,6 @@
 item,current,previous
-method,MDS-2026.12.01-v29.7,MDS-2026.12.01-v29.6
-control_revision,CR-2026.12.01-R2,CR-2026.12.01-R1
-prompt_suite,P-2026.12.01-v29.7,P-2026.12.01-v29.6
+method,MDS-2026.12.01-v29.8,MDS-2026.12.01-v29.7
+control_revision,CR-2026.12.01-R3,CR-2026.12.01-R2
+prompt_suite,P-2026.12.01-v29.8,P-2026.12.01-v29.7
 scoring,SCV-2026.12.01-v21,SCV-2026.11.18-v20
 selection,SEL-2026.11.29-v5,SEL-2026.10.22-v4

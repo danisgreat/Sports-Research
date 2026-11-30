@@ -26,7 +26,7 @@
 
 1. **Never stop at the first source that lacks the field.** Work down the sport's order below, then the general order, until the field is found or every step is exhausted.
 2. **Follow the source's own links first.** A match report links its scorecard; a scorecard links its commentary, over-by-over, play-by-play or stats page. Open the linked page; never guess an address the source does not publish. *From P-705: the cricket.com.au report had no six-over score, but Cricket World's report linked its scorecard, and the scorecard linked a ball-by-ball commentary that settled it (34/2).*
-3. **Audit every host before opening it** (`python -m ml source-audit --url …`). A `BLOCKED_FOR_AI` or `RULES_UNKNOWN` host is skipped and logged, never reached by a proxy, a cache, a mirror or another agent name. This includes a host the owner names. *On 1 December 2026, cricbuzz.com was BLOCKED_FOR_AI for every AI agent and espncricinfo.com was RULES_UNKNOWN (robots.txt 403).*
+3. **Ask every site, every time (SRC-CYCLE-v2, owner order 1 December 2026).** No source is ruled out in advance. Each one, including a site that refused before, is asked again at the moment of use: its robots.txt is read live. If it permits access, use it. If it refuses AI agents or its rules cannot be read, log its answer and move to the next source. A refusal is never worked around by a proxy, a cache, a mirror or another agent name; that is the site owner's decision. `python -m ml source-cycle --out <captures> --find <regex for the field> --url <first> --url <second> …` does exactly this: it asks each site in order, fetches the first that permits access and holds the field, and logs every answer to ATTEMPTS.csv. *On 1 December 2026, a live attempt found cricbuzz.com refusing every AI agent by name, and espncricinfo.com answering 403 even to Claude's own web reader.*
 4. **Log every attempt**, found or not, with URL, audit status, retrieval time and capture hash (settlement: `SOURCE_SEARCH_ATTEMPTS.csv`; pregame: the card's narrative). A field is `UNRESOLVED` or `MISSING` only after the whole order is exhausted, and the queue item names every source tried.
 5. **Cross-check what you find** against an independent source wherever one exists: a sum check (periods, overs, halves), a scorecard total, a fall of wickets, a second outlet's final.
 6. **Price fields are never read**, on any source (STATS-ONLY-v2, no-market rule).
@@ -41,7 +41,7 @@
 
 **Sport orders (audited 1 December 2026 for scripts; re-audit before use).**
 
-| Sport | Order (each host ALLOWED or NO_RULES_FILE unless noted) | Not to be opened |
+| Sport | Order (each host ALLOWED or NO_RULES_FILE when last asked) | Refused when last asked (1 Dec 2026); still tried, live, each time |
 |---|---|---|
 | NBA, WNBA | StatMuse box score → Fox Sports scores/game page (score fields only) → team sites → official injury PDFs `ak-static.cms.nba.com` | nba.com (blocked for scripts and ChatGPT), basketball-reference.com, cbssports.com (blocked for scripts) |
 | NCAAB | Fox Sports game page → both schools' sites (schedule, game centre) | ncaa.com (blocked for scripts and ChatGPT); StatMuse has no college basketball |
