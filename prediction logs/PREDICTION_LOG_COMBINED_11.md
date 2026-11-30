@@ -4810,7 +4810,7 @@ Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-705. Source: `resea
 <!-- BEGIN SETTLEMENT REVISION P-705 revision-2 -->
 ### P-705 · Melbourne Renegades Women v Brisbane Heat Women · 2026-11-25 · WBBL|12 Match 33 (CA:40653) · revision-2
 
-Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-705; prior revision revision-1 (L2 rows UNRESOLVED). Effective 2026-12-01T03:45:00+11:00. Rows revised: 2 (1 WIN, 1 LOSS); evidence class B. Every original card, rank, probability and earlier grade is unchanged.
+Original: `prediction logs/PREDICTION_LOG_COMBINED_11.md`, P-705; prior revision revision-1 (L2 rows UNRESOLVED). Effective 2026-12-01T03:40:00+11:00. Rows revised: 2 (1 WIN, 1 LOSS); evidence class B. Every original card, rank, probability and earlier grade is unchanged.
 
 **Verified outcome.** Brisbane Heat Women after six completed overs: **34/2**.
 - Cricket World's ball-by-ball commentary prints "End of over 6 (5 runs) … Brisbane Heat Women 34/2".
