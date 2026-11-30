@@ -1364,7 +1364,12 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
         open_rows = [r for r in mine if (r["label"], r["side"]) not in done]
         starts = {g["actual_start"] for g in done.values() if g.get("actual_start")}
         first_play = {g["_first_play"] for g in done.values()}
-        if first_play == {"NOT_CAPTURED"} and not starts and card["sport"] in FIRSTPLAY_PROXY_SPORTS:
+        # The proxy needs no first-play evidence on ANY outcome row of the game, late-settled rows included: supplied
+        # evidence always takes precedence, and a failing capture still excludes.
+        evidence = {g["_first_play"] for g in got.values() if g is not None}
+        any_start = any(g.get("actual_start") for g in got.values() if g is not None)
+        if (first_play == {"NOT_CAPTURED"} and evidence == {"NOT_CAPTURED"} and not starts and not any_start
+                and card["sport"] in FIRSTPLAY_PROXY_SPORTS):
             proxy = scheduled_proxy(card, registered_start.get(key, ""))
             if proxy:
                 starts, first_play = {proxy}, {"SCHEDULED_PROXY"}

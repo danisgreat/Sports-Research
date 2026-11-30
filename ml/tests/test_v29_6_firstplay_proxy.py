@@ -41,3 +41,18 @@ def test_the_proxy_is_the_earlier_of_the_card_and_registered_start():
     assert O.scheduled_proxy(card, "2026-11-29T00:30:00Z") == "2026-11-29T00:30:00+00:00"
     assert O.scheduled_proxy(card, "") == "2026-11-29T00:37:00+00:00"
     assert "Tennis" not in O.FIRSTPLAY_PROXY_SPORTS
+
+
+def test_evidence_on_a_late_settled_row_still_blocks_the_proxy(repo, tmp_path):  # noqa: F811
+    folder = M.build(repo, tmp_path, [M.card()])
+    outcomes = M.outcomes(repo, tmp_path / "cap", ["CHAT1-G0001"])
+    _strip_first_play(outcomes)
+    rows = O.read_csv(outcomes)
+    # One row settled after the 14-day deadline carries a first-play capture that fails verification.
+    rows[-1].update(settled_at="2026-12-20T00:00:00+00:00", first_play_source=M.R, first_play_capture_path="missing.html",
+                    first_play_capture_sha256="0" * 64, first_play_excerpt="actual first play")
+    outcomes.write_bytes(O.csv_bytes(O.OUTCOME_FIELDS, rows))
+    M.commit_all(repo)
+    result = M.run(repo, tmp_path, [folder], [outcomes], "late-evidence", as_of="2026-12-10T00:00:00+00:00")
+    cover = O.read_csv(repo / O.SCORES / "late-evidence/COVERAGE.csv")
+    assert cover[0]["eligible"] == "" and result["games_first_play_scheduled_proxy"] == 0
