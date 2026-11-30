@@ -197,6 +197,11 @@ Owner order of 29 November 2026, from the audit of P-704 to P-716
    yourself. Sometimes a handicap gives the plus line to the side your first look shows is the clear favourite, by
    more than the line. Ask the owner to confirm the sign before registering. Register exactly what the owner
    confirms; never correct it yourself. *From P-710 (Illinois +26.5 against Western Kentucky).*
+7. **Cycle through sources (SRC-CYCLE-v1, owner order 1 December 2026).** If a source does not give you a figure, do not
+   stop there or write `MISSING`. First open that source's own linked pages: a report links its scorecard, and a
+   scorecard links its commentary or play-by-play. Then work down the sport's source order in SOURCES (SRC-CYCLE-v1).
+   Check every new site against the do-not-open list first; skip a blocked site even if the owner names it. Write
+   `MISSING` only when the order is exhausted, and name the sources you tried.
 
 **How lines are ranked (RANK-v5, SEL-2026.11.29-v5).** Owner order of 29 November 2026. For a request made on or
 after 30 November 2026 (AEDT), the repository ranks the favoured side of each priced line by its probability given a
