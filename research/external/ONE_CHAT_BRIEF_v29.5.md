@@ -200,8 +200,9 @@ Owner order of 29 November 2026, from the audit of P-704 to P-716
 7. **Cycle through sources (SRC-CYCLE-v1, owner order 1 December 2026).** If a source does not give you a figure, do not
    stop there or write `MISSING`. First open that source's own linked pages: a report links its scorecard, and a
    scorecard links its commentary or play-by-play. Then work down the sport's source order in SOURCES (SRC-CYCLE-v1).
-   Check every new site against the do-not-open list first; skip a blocked site even if the owner names it. Write
-   `MISSING` only when the order is exhausted, and name the sources you tried.
+   Try any site, including one that refused before: check its rules at that moment. If it refuses AI agents, note
+   that and move to the next; never get round a refusal. Write `MISSING` only when the order is exhausted, and name
+   the sources you tried and what each answered.
 
 **How lines are ranked (RANK-v5, SEL-2026.11.29-v5).** Owner order of 29 November 2026. For a request made on or
 after 30 November 2026 (AEDT), the repository ranks the favoured side of each priced line by its probability given a

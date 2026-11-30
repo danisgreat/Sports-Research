@@ -1,5 +1,15 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 1 December 2026 — v29.8 / CR-2026.12.01-R3: SRC-CYCLE-v2, ask every site every time
+
+- Owner order: try sites instead of ruling them out, then cycle on if access is refused. Every source is asked live
+  each time; the SOURCES table's last column is now "refused when last asked", not a ban. A refusal is still never
+  worked around.
+- New `python -m ml source-cycle` (ml/source_cycle.py): asks each listed site in order, fetches the first that permits
+  access and holds the field (`--find`), logs every answer to ATTEMPTS.csv; `--all` keeps going for a second lineage.
+  Tests: ml/tests/test_source_cycle.py. Live check: cricbuzz REFUSED_BY_SITE, ESPNcricinfo REFUSED_BY_SITE (403),
+  cricket.com.au FIELD_NOT_FOUND, Cricket World FOUND.
+
 ## 1 December 2026 — v29.7 / CR-2026.12.01-R2: SRC-CYCLE-v1 and the P-705 six-over settlement
 
 - Owner order: cycle through sources when one lacks a field, in every sport. SOURCES gains SRC-CYCLE-v1 with a general
