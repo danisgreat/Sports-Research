@@ -16,7 +16,7 @@ No historical rows enter its registry or sequential test.
 (3) the **learning store** gains this season's 294 NBA and 428 NHL results (records reconciled team by team), 485 official NBA injury-report snapshots and 204 team box statistics;
 (4) **kit receipts** are re-run automatically on every sealed card (`ml kit verify-cards`: 3 reproduced, 1 not accepted, 20 cards without a receipt);
 (5) the **cohort** freezes itself at 100 eligible games (14 so far); an advantage can only be shown by results;
-(6) a **baseline comparison** with the team-strength model (`ml baseline-compare`, historical study): on 12 NBA/NHL cards the cards' Brier 0.2428 against the baseline's 0.2259, card minus baseline +0.017 [−0.009, +0.046]. The cards have not beaten a plain form model so far.
+(6) a **baseline comparison** with the team-strength model (`ml baseline-compare`, historical study): on 12 NBA/NHL cards the cards' Brier 0.2428 against the baseline's 0.2347, card minus baseline +0.008 [−0.020, +0.040]. The cards have not beaten a plain form model so far.
 
 **Previous release — MDS-2026.12.01-v29.8 / CR-2026.12.01-R3 / P-2026.12.01-v29.8 / SCV-2026.12.01-v21: ask every site, every time (SRC-CYCLE-v2).** Owner order 1 December 2026. No source is ruled out in advance: each is asked live at the moment of use, a site that permits access is used, and a refusal is logged before the next source is tried. A refusal is never worked around. `python -m ml source-cycle` does this and logs every answer. Live attempt that day: cricbuzz.com refused every AI agent by name; espncricinfo.com answered 403 even to Claude's own web reader; Cricket World supplied the Heat's 6-over score.
 

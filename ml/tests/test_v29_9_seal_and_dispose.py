@@ -69,3 +69,10 @@ def test_baseline_compare_resolves_card_team_names_without_guessing():
     assert B.team("Washington State", "NBA") is None
     assert B.league_of(dict(sport="Basketball", competition="NBA Cup")) == "NBA"
     assert B.league_of(dict(sport="Basketball", competition="NCAAB")) is None
+
+
+def test_baseline_dates_are_us_eastern_so_a_game_never_sees_its_own_result():
+    from ml import baseline_compare as B
+    # 11:00 AEDT on 19 Nov is 19:00 EST on 18 Nov: the store files the game under 18 Nov, so the cutoff must be 18 Nov.
+    assert B.eastern_date("2026-11-19T11:00:00+11:00") == "2026-11-18"
+    assert B.eastern_date("2026-11-29T00:30:00+00:00") == "2026-11-28"

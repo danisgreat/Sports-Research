@@ -20,12 +20,14 @@ import csv
 import math
 import random
 from datetime import timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from ml import one_chat as O
 from ml import team_strength as TS
 from ml.kit import sr_kit as K
 
+EASTERN = ZoneInfo("America/New_York")
 NBA = {"ATL": "Atlanta Hawks", "BOS": "Boston Celtics", "BKN": "Brooklyn Nets", "CHA": "Charlotte Hornets", "CHI": "Chicago Bulls",
        "CLE": "Cleveland Cavaliers", "DAL": "Dallas Mavericks", "DEN": "Denver Nuggets", "DET": "Detroit Pistons", "GSW": "Golden State Warriors",
        "GS": "Golden State Warriors", "HOU": "Houston Rockets", "IND": "Indiana Pacers", "LAC": "Los Angeles Clippers", "LAL": "Los Angeles Lakers",
@@ -44,6 +46,11 @@ NHL_NAMES = {"Ducks": "ANA", "Bruins": "BOS", "Sabres": "BUF", "Hurricanes": "CA
 LEAGUES = {"NBA": ("Basketball/NBA", "points_from_centre"), "NHL": ("Ice Hockey/NHL", "hockey_from_means")}
 FIELDS = ("card_key", "competition", "home", "away", "local_date", "label", "family", "side", "line", "grade", "card_p",
           "baseline_p", "card_brier", "baseline_brier", "centre_home", "centre_away", "history_home_n", "history_away_n")
+
+
+def eastern_date(scheduled: str) -> str:
+    """The US Eastern calendar date of a scheduled start: the date the store files NBA/NHL games under."""
+    return O.T.clock(scheduled, "scheduled_start").astimezone(EASTERN).date().isoformat()
 
 
 def league_of(card: dict) -> str | None:
@@ -111,7 +118,9 @@ def compare(intakes, outcomes, out) -> dict:
         if not home or not away:
             skipped.append((key, "TEAM_NOT_RESOLVED"))
             continue
-        local = (O.T.clock(card["scheduled_start"], "scheduled_start") - timedelta(hours=5)).date().isoformat()
+        # The store dates NBA/NHL games by their US Eastern scoreboard date: convert to that zone before taking the date,
+        # or an evening game's own result (Australian next-day date) would enter its own baseline (review fix, v29.9).
+        local = eastern_date(card["scheduled_start"])
         try:
             c = TS.centre(history, comp, home, away, f"{local}T00:00:00+00:00")
         except ValueError as exc:

@@ -74,10 +74,10 @@ First run, [research/baseline_compare/2026-12-01-1](../../baseline_compare/2026-
 | | Brier |
 |---|---:|
 | Cards | 0.2428 |
-| Team-strength baseline | 0.2259 |
-| Card minus baseline, per card (95% bootstrap) | +0.017 [−0.009, +0.046] |
+| Team-strength baseline | 0.2347 |
+| Card minus baseline, per card (95% bootstrap) | +0.008 [−0.020, +0.040] |
 
-**On this sample the cards did not beat a plain form model and may trail it.** Twelve games settle nothing. The baseline knows no injuries, yet it scored better on average. The baseline was built after the fact from captures dated 1 December, so it is a historical study, never applied to a card (ML-SEP-v1).
+A first run took each game's date in Australian time, which let an evening US game's own result into its baseline (0.2259). A code review caught it; dates are now taken in US Eastern time, and `eastern_date` has a regression test. **On this sample the cards did not beat a plain form model and may trail it slightly.** Twelve games settle nothing. The baseline knows no injuries, yet it scored better on average. The baseline was built after the fact from captures dated 1 December, so it is a historical study, never applied to a card (ML-SEP-v1).
 
 **Not done.** A baseline for sports outside the store's coverage (cricket, soccer outside the bulk history, college basketball), and a frozen pregame baseline registered before games, which would need the store refreshed before each game.
 

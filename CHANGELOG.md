@@ -7,7 +7,8 @@
 - Learning store: 294 NBA and 428 NHL 2026-27 results (Fox scoreboards, record-reconciled), 485 official NBA injury
   snapshots, 204 team box statistics; 0 quarantined.
 - KIT-AUTO-v1: `ml kit verify-cards`; fixes the verifier's v24.15 parameter path. 3 reproduced, 1 not accepted, 20 without.
-- BASELINE-CMP-v1: `ml baseline-compare`; first run research/baseline_compare/2026-12-01-1: cards 0.2428, baseline 0.2259.
+- BASELINE-CMP-v1: `ml baseline-compare`; first run research/baseline_compare/2026-12-01-1: cards 0.2428, baseline 0.2347 (after a
+  review fix: game dates are taken in US Eastern time, so no game's own result enters its baseline).
 - Cohort: unchanged rule (first 100 eligible games freeze); 14 in the sequence. [Implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md).
 
 ## 1 December 2026 — v29.8 / CR-2026.12.01-R3: SRC-CYCLE-v2, ask every site every time
