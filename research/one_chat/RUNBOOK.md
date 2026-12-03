@@ -1,4 +1,4 @@
-# Current runbook: one chat per game (v29.2)
+# Current runbook: one chat per game (v29.2, with the v30.0 additions in §8)
 
 Authority for ONECHAT_V1 cards: this runbook, CORE and [EVALUATION_PLAN_v29.0](../external/EVALUATION_PLAN_v29.0.md). The reference-first PICKS_V2 and five-lane documents describe separate retained workflows and are not extra prerequisites for a one-chat card. One writer publishes each request/card. Historical records keep their original rules.
 
@@ -143,3 +143,31 @@ Write the requests as you always do, one `Upcoming …` message per game, separa
 A message that still holds template placeholders (`Team A`, `X.X`, `Day Month Year`) is refused and nothing is guessed.
 
 **Schedule pages, once per competition.** Every request needs its competition's official schedule page. Add a `Schedule: <url>` line to the message, or keep one row per competition in `research/one_chat/SCHEDULE_SOURCES.csv` (`competition,schedule_source`). A row also covers every competition that starts with it, so `Challenger` covers `Challenger Monastir - Semi Finals`. When pages are missing, `prepare` writes `SCHEDULES_NEEDED.csv` listing each competition once; fill it in, add the rows, and run `prepare` again.
+
+## 8. v30.0 additions (CR-2026.12.03-R1): data pack, frozen reference, RANK-v6, working measures
+
+Owner order of 3 December 2026, from the [audit of 3 December 2026](../verification/audit_2026-12-03-1/AUDIT_REPORT.md).
+[Amendment to the plan](../external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-03.md) · [brief v30.0](../external/ONE_CHAT_BRIEF_v30.0.md).
+
+- **Data pack and reference (DATA-PACK-v1).** `one-chat prepare` now writes `DATA_PACK.csv` into each game's folder and a
+  data-pack table into CHAT_PACKET.md: both sides' season, last-5, last-10 and last-20 scoring, rest days and back-to-backs,
+  and the competition average, from games dated before the game. Where the repository holds the competition and both
+  teams (NBA, NHL, the 32 openfootball soccer leagues, MLB from its 2025 sample), it freezes the repository reference
+  (TEAM-CENTRE-v2 through SR-KIT-v30.0) into CONTRACTS.csv as `baseline_p` with its recipe in `baseline_id`. A name the
+  history cannot match exactly gives no reference and says why; nothing is guessed. `register-requests` publishes
+  `DATA_PACK.csv` beside the request on `forecast-seals`, so a card can cite
+  `https://github.com/<owner>/<repo>/blob/forecast-seals/research/one_chat/requests/<card key>/DATA_PACK.csv` in FACTS.
+- **Keep the history current.** A pack whose latest held game is more than three days before the game is marked `STALE`
+  (the soccer history ends in September 2026). Refresh the learning store with the latest finals before preparing a chat
+  (LEARN-v1 ingest, as for the 1 December capture); the reference is only as current as the history.
+- **Kit (SR-KIT-v30.0).** Upload `ml/kit/sr_kit.py` with `research/external/kit/v30.0/KIT_PARAMETERS_v30.0.csv` and
+  `KIT_CRICKET_PHASES_v30.0.csv`. The v24.15 kit is kept byte for byte in `ml/kit/legacy/`, and `ml kit verify` and
+  `verify-cards` re-run each receipt with the kit it names.
+- **RANK-v6.** Requests from 4 December 2026 AEDT are ranked by `ml/rank_v6.py` from the frozen
+  [RANK_V6_TABLES.csv](RANK_V6_TABLES.csv). `python -m ml rank-v6 check` prints the pinned constants. Earlier requests keep
+  their own ranker.
+- **Working measures.** After every import (prompt 4): `python -m ml audit-metrics --rows <card-training run>/ROWS.csv
+  --facts <intake>/FACTS.csv --out <report folder>/metrics`, and report `card_minus_baseline_mean` from `one-chat score`.
+- **FREEZE-v2.** No statistical, selection, kit or card-format change until 100 RANK-v6 picks have settled; proposals run as
+  shadows. At 100 picks the owner reviews the constants, the suspended cells and the v30.0 hypotheses.
+

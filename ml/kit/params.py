@@ -1,6 +1,7 @@
 """Build the kit's parameter files and fill the competition-parameter gaps (KIT-v1 / PARAM-FILL-v1, CR-2026.11.11-R1).
 
     python -m ml kit params --soccer-study DIR --sim-checks DIR --out research/external/kit [--version v24.15]
+    python -m ml kit upgrade --from v24.15 --to v30.0                         KIT-v2 shape columns on an existing package (v30.0)
 
 Inputs, all already in the repository or produced by its own commands:
 - research/competition_parameters/COMPETITION_PARAMETERS.csv (Part A, the card's table);
@@ -38,7 +39,10 @@ KIT_FIELDS = ("kit_version", "row_type", "competition", "sport", "engine", "stat
               "home_win_rate", "draw_rate", "raw_margin_sd", "raw_total_sd", "resid_margin_sd", "resid_total_sd", "ref_sd_margin",
               "ref_sd_total", "k", "home_edge", "ties", "ot_fraction", "ot_decided_share", "nb_dispersion", "dc_rho", "first_half_share",
               "corners_mean", "corners_disp", "serve_point_win", "form_shock_sigma", "best_of", "surface", "cricket_group", "scale_sd",
-              "first_innings_mean", "first_innings_sd", "checkpoint_over", "checkpoint_mean", "checkpoint_sd", "note", "admission_status")
+              "first_innings_mean", "first_innings_sd", "checkpoint_over", "checkpoint_mean", "checkpoint_sd", "note", "admission_status",
+              "reg_tie_inflation", "key_margin_shares")
+# KIT-v2 (v30.0) shape columns, set for a whole sport (one model per sport, never per competition):
+NFL_KEY_MARGINS = "3:0.142;7:0.083"     # E-STRUCT-NFL-KEY, MEASURED_CONFIRMED on 816 NFL games (EFFECT_TABLES.csv)
 SPORT_OF_FAMILY = {"FAMILY_PRIOR:AFL": "AFL", "FAMILY_PRIOR:AMERICAN_FOOTBALL": "American Football", "FAMILY_PRIOR:BASEBALL": "Baseball",
                    "FAMILY_PRIOR:BASKETBALL_FIBA40": "Basketball", "FAMILY_PRIOR:BASKETBALL_NBA48": "Basketball",
                    "FAMILY_PRIOR:ICE_HOCKEY": "Ice Hockey", "FAMILY_PRIOR:RUGBY_LEAGUE": "Rugby League", "FAMILY_PRIOR:SOCCER": "Soccer"}
@@ -305,6 +309,67 @@ def kit_rows(params: list[dict], extras: list[dict], cricket: dict, tennis: list
                                  "SENSITIVITY_ONLY_UNVALIDATED" if r.get("engine") in ("cricket", "tennis") else
                                  "REFERENCE_ARITHMETIC_UNCALIBRATED")
     return out
+
+
+def regulation_tie_inflation() -> dict:
+    """KIT-v2: the weight on tied regulation scores that makes independent Poisson match the measured regulation-tie share.
+
+    Measured on every ice-hockey competition in the learning store with at least 300 finals carrying regulation scores
+    (pooled: one value for the sport). With league-mean scoring rates lh and la, independent Poisson gives a tie share t;
+    the observed share r needs theta = r (1 - t) / (t (1 - r))."""
+    from scipy import stats
+    _, events = _read(STORE / "EVENTS.csv")
+    comp = {e["event_uid"]: e["competition"] for e in events}
+    last = {}
+    for r in _read(STORE / "RESULTS.csv")[1]:
+        if r["event_uid"] not in last or int(r["revision"]) > int(last[r["event_uid"]]["revision"]):
+            last[r["event_uid"]] = r
+    by = {}
+    for k, r in last.items():
+        if comp.get(k, "").startswith("Ice Hockey/") and r["status"] == "FINAL" and r["reg_hs"] != "" and r["reg_as"] != "":
+            by.setdefault(comp[k], []).append((float(r["reg_hs"]), float(r["reg_as"])))
+    games = [g for v in by.values() if len(v) >= 300 for g in v]
+    if not games:
+        raise ValueError("no ice-hockey competition with 300 regulation finals in the learning store")
+    lh, la = statistics.mean(h for h, _ in games), statistics.mean(a for _, a in games)
+    k = np.arange(40)
+    t = float((stats.poisson.pmf(k, lh) * stats.poisson.pmf(k, la)).sum())
+    r = sum(h == a for h, a in games) / len(games)
+    theta = r * (1 - t) / (t * (1 - r))
+    return dict(competitions=";".join(sorted(c for c, v in by.items() if len(v) >= 300)), n=len(games), observed=round(r, 4),
+                poisson=round(t, 4), theta=round(theta, 4), lam_home=round(lh, 4), lam_away=round(la, 4))
+
+
+def upgrade(source: str, target: str, *, root: Path = ROOT) -> dict:
+    """Write the KIT-v2 package ``target`` from the published package ``source``: every row and phase copied with the new kit
+    version, plus the sport-wide shape columns (regulation-tie weight for ice hockey, key margins for American football).
+    Never overwrites a published package."""
+    base = root / "research" / "external" / "kit"
+    src, out = base / source, base / target
+    if out.exists() and any(out.iterdir()):
+        raise ValueError("kit output version already exists; never overwrite a published parameter package")
+    _, rows = _read(src / f"KIT_PARAMETERS_{source}.csv")
+    _, phases = _read(src / f"KIT_CRICKET_PHASES_{source}.csv")
+    phase_fields, _ = _read(src / f"KIT_CRICKET_PHASES_{source}.csv")
+    _, evidence = _read(src / f"PARAMETER_EVIDENCE_{source}.csv")
+    ties = regulation_tie_inflation()
+    for r in rows:
+        r["kit_version"] = K.KIT_VERSION
+        r["reg_tie_inflation"] = str(ties["theta"]) if r["sport"] == "Ice Hockey" else ""
+        r["key_margin_shares"] = NFL_KEY_MARGINS if r["sport"] == "American Football" else ""
+    for p in phases:
+        p["kit_version"] = K.KIT_VERSION
+    evidence += [dict(competition="SPORT:Ice Hockey", parameter="reg_tie_inflation", value=ties["theta"], n=ties["n"],
+                      basis=(f"learning-store regulation finals ({ties['competitions']}): observed tie share {ties['observed']} against "
+                             f"{ties['poisson']} from independent Poisson at league rates {ties['lam_home']} / {ties['lam_away']}"),
+                      status="MEASURED", evidence_class="STORE_VERIFIED_FINALS_CURRENT_CAPTURE", declared_at=_today()),
+                 dict(competition="SPORT:American Football", parameter="key_margin_shares", value=NFL_KEY_MARGINS, n=816,
+                      basis="E-STRUCT-NFL-KEY (EFFECT_TABLES.csv): margins of exactly 3 and 7 in 14.2% and 8.3% of NFL games",
+                      status="MEASURED_CONFIRMED", evidence_class="EFFECT_TABLE", declared_at=_today())]
+    _write(out / f"KIT_PARAMETERS_{target}.csv", KIT_FIELDS, rows)
+    _write(out / f"KIT_CRICKET_PHASES_{target}.csv", phase_fields, phases)
+    _write(out / f"PARAMETER_EVIDENCE_{target}.csv", EXTRA_FIELDS, evidence)
+    return dict(rows=len(rows), phases=len(phases), evidence=len(evidence), **ties)
 
 
 def build(soccer_study: Path, sim_checks: Path, out: Path, version: str = "v24.15") -> dict:

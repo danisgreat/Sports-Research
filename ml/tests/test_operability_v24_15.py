@@ -165,7 +165,7 @@ def test_fact_scorecard_uses_exact_claims_and_preserves_missingness(event):
 
 
 def test_soccer_baseline_and_uploaded_kit_use_measured_exact_league():
-    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K  # the v24.15 upload package is read by the frozen v24.15 kit (KIT-v2, v30.0)
     _, meta = R.baseline_grid("Soccer/Algeria Ligue 1")
     assert meta["source"] == "Soccer/Algeria Ligue 1"
     row = K.row(K.load_params(I.ROOT / "research/external/kit/v24.15/KIT_PARAMETERS_v24.15.csv"), "Soccer/Algeria Ligue 1")

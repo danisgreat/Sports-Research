@@ -1,0 +1,32 @@
+table,key,value,n,basis
+CONSTANT,S_FREE,0.74,294,"least squares of (y - anchor) on (p - anchor) through the anchor, favoured sides; SE 0.23; supplied-line era E4, lines without an anchor"
+CONSTANT,S_ANCHORED,0.40,137,"least squares of (y - anchor) on (p - anchor) through the anchor, favoured sides; SE 0.36; lines with an anchor, all eras"
+CONSTANT,MIN_Q,0.58,,policy: the smallest calibrated chance ranked as a pick
+CONSTANT,DEPARTURE,0.06,,policy: largest move from the frozen repository reference without a MEASURED availability basis
+CONSTANT,ANCHOR_MIN_ROWS,30,,policy
+CONSTANT,CELL_MIN_PICKS,25,,policy
+ANCHOR,Baseball|TOTAL|OVER|7.5,0.5000,34,share of settled card rows on this line that won
+ANCHOR,Baseball|TOTAL|OVER|8.5,0.4167,36,share of settled card rows on this line that won
+ANCHOR,Baseball|TOTAL|UNDER|7.5,0.5294,34,share of settled card rows on this line that won
+ANCHOR,Baseball|TOTAL|UNDER|8.5,0.6000,35,share of settled card rows on this line that won
+ANCHOR,Ice Hockey|TOTAL|OVER|5.5,0.5789,38,share of settled card rows on this line that won
+ANCHOR,Ice Hockey|TOTAL|UNDER|5.5,0.4444,36,share of settled card rows on this line that won
+ANCHOR,Soccer|PERIOD|OVER|0.5,0.7586,58,share of settled card rows on this line that won
+ANCHOR,Soccer|PERIOD|UNDER|0.5,0.2121,33,share of settled card rows on this line that won
+ANCHOR,Soccer|TOTAL|OVER|0.5,0.7703,74,share of settled card rows on this line that won
+ANCHOR,Soccer|TOTAL|OVER|2.5,0.5625,80,share of settled card rows on this line that won
+ANCHOR,Soccer|TOTAL|UNDER|2.5,0.5395,76,share of settled card rows on this line that won
+SUSPENDED,American Football|*,0.3571,42,top-two picks (Ranks 1 and 2) outside the E3 wide-line cohort won under half
+SUSPENDED,Australian Rules|HANDICAP,0.4800,25,top-two picks (Ranks 1 and 2) outside the E3 wide-line cohort won under half
+SUSPENDED,Australian Rules|TOTAL,0.4545,33,top-two picks (Ranks 1 and 2) outside the E3 wide-line cohort won under half
+SUSPENDED,Rugby League|*,0.4500,40,top-two picks (Ranks 1 and 2) outside the E3 wide-line cohort won under half
+DECISIVE,American Football,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Australian Rules,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Baseball,starter_confirmed;starter_era;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Basketball,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg;rest_days,,policy: inputs a forecast needs
+DECISIVE,Cricket,key_absences;last5_first_innings_avg;venue_first_innings_avg,,policy: inputs a forecast needs
+DECISIVE,Ice Hockey,key_absences;starting_goalie_confirmed;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg;rest_days,,policy: inputs a forecast needs
+DECISIVE,Rugby League,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Rugby Union,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Soccer,key_absences;season_score_for_pg;season_score_against_pg;last10_score_for_pg;last10_score_against_pg,,policy: inputs a forecast needs
+DECISIVE,Tennis,elo_surface;last10_win_pct;matches_last_14d,,policy: inputs a forecast needs

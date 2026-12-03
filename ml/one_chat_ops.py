@@ -42,6 +42,7 @@ ENDPOINTS = {
 }
 NUM = r"([+\-−]?\d+(?:\.\d+)?)"
 REPORT_FIELDS = ("game", "card_key", "status", "detail")
+DATA_PACK = "DATA_PACK.csv"   # v30.0: published beside the registered request, so a card can cite it in FACTS
 SCHEDULES = "research/one_chat/SCHEDULE_SOURCES.csv"   # competition,schedule_source: one official schedule page per competition
 SEPARATOR = re.compile(r"^\s*[-_=*~.]{3,}\s*$")
 PLACEHOLDER = re.compile(r"\b(Team|Player) [AB]\b|\bX\.X\b|Day Month Year|Time AM/PM|\bCompetition,")
@@ -236,7 +237,7 @@ def contracts_for(game: dict) -> list[dict]:
     return rows
 
 
-KIT_PARAMS = "research/external/kit/v24.15/KIT_PARAMETERS_v24.15.csv"
+KIT_PARAMS = "research/external/kit/v30.0/KIT_PARAMETERS_v30.0.csv"
 KIT_SPORT = {"Australian Rules": "AFL"}
 KIT_ALIASES = "research/one_chat/KIT_COMPETITION_ALIASES.csv"
 
@@ -311,6 +312,14 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
         routes.update({r["competition"].strip().lower(): r["schedule_source"].strip() for r in O.read_csv(path) if r.get("schedule_source", "").strip()})
     needed = {}
     report, games = [], []
+    # v30.0 (DATA-PACK-v1): the repository's own history gives each game a data pack and a frozen reference probability.
+    from ml import data_pack as D
+    try:
+        history, params = D.history(), D.load_params()
+    except (OSError, ValueError, KeyError) as exc:
+        history, params = [], None
+        report.append(dict(game=0, card_key="", status="DATA_PACK_UNAVAILABLE", detail=str(exc)))
+    packs = {}
     for n, msg in enumerate(split_messages(text), start=first):
         key = f"{mini}-G{n:04d}"
         try:
@@ -326,13 +335,17 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
                                    "or a row in the schedules file")
             event = dict(event_id=_event_id(game), sport=game["sport"], competition=game["competition"], home=game["home"],
                          away=game["away"], scheduled_start=game["scheduled_start"], schedule_source=source)
+            pack = D.build(key, game, contracts, history, params)
+            contracts, packs[key] = pack["contracts"], pack
             payload = {"REQUEST.txt": (msg.strip("\n") + "\n").encode("utf-8"),
                        "EVENT.csv": F.csv_bytes(F.EVENT_FIELDS, [event]), "CONTRACTS.csv": F.csv_bytes(F.CONTRACT_FIELDS, contracts)}
             problems = F.request_problems(payload) or F.contract_problems(payload)
             if problems:
                 raise PrepareError(" | ".join(problems))
             games.append((key, game, contracts, payload))
-            report.append(dict(game=n, card_key=key, status="PREPARED", detail=f"{game['home']} v {game['away']}, {game['scheduled_start']}"))
+            reference = "reference frozen" if any(c["baseline_p"] for c in contracts) else "no reference"
+            report.append(dict(game=n, card_key=key, status="PREPARED", detail=f"{game['home']} v {game['away']}, {game['scheduled_start']}; "
+                               f"data pack {pack['status']}, {reference}"))
         except (PrepareError, ValueError) as exc:
             report.append(dict(game=n, card_key=key, status="REFUSED", detail=str(exc)))
     out.mkdir(parents=True)
@@ -342,9 +355,11 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
         for name, raw in payload.items():
             (folder / name).write_bytes(raw)
         (folder / "SKELETON.md").write_text(skeleton(key, game, contracts), encoding="utf-8")
+        (folder / DATA_PACK).write_bytes(O.csv_bytes(D.PACK_FIELDS, packs[key]["rows"]))
     ordered = sorted(games, key=lambda g: O.T.clock(g[1]["scheduled_start"], "scheduled_start"))
     packet = [f"# Chat packet {mini}: {len(ordered)} games", "",
-              "Follow ONE_CHAT_BRIEF_v29.5.md from the repository's main branch. Work the games in the order below (earliest start first).",
+              "Follow ONE_CHAT_BRIEF_v30.0.md from the repository's main branch. Work the games in the order below (earliest start first).",
+              "Each game has a repository data pack and, where the repository holds the competition, a reference probability for each line: start from it and move it only with sourced research.",
               "For each game: research, then fill the skeleton's FILL and ? fields, and hand over the finished card at once.",
               "Keep the card key, sport, competition, home, away, scheduled_start and every PICKS label, family, side and line exactly as given.",
               "HOME and AWAY are the sides named in each skeleton's home and away fields (the request's first- and second-named sides unless it names a home side or uses '@'); price them by name.",
@@ -352,7 +367,7 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
     for key, game, contracts, payload in ordered:
         kit = kit_row_note(game["sport"], game["competition"])
         packet += [f"## {key} · {game['home']} v {game['away']} · {game['competition']} · {game['scheduled_start']}", "",
-                   *([kit, ""] if kit else []),
+                   *([kit, ""] if kit else []), *packs[key]["text"], "",
                    "Request as sent:", "", "```text", payload["REQUEST.txt"].decode("utf-8").rstrip("\n"), "```", "",
                    "Card skeleton:", "", "```text", skeleton(key, game, contracts).rstrip("\n"), "```", ""]
     (out / "CHAT_PACKET.md").write_text("\n".join(packet), encoding="utf-8")
@@ -373,6 +388,9 @@ def register_folder(folder, root=O.ROOT) -> dict:
             continue
         try:
             outcome = F.register_request(sub / "REQUEST.txt", sub / "EVENT.csv", sub / "CONTRACTS.csv", sub.name, O.request_staging(root))
+            staged = O.request_staging(root) / F.request_path(sub.name) / DATA_PACK
+            if (sub / DATA_PACK).exists() and (outcome["status"] == "REGISTERED" or not staged.exists()):
+                staged.write_bytes((sub / DATA_PACK).read_bytes())
             keys.append(sub.name)
             results.append(f"{sub.name}: {outcome['status']}")
         except ValueError as exc:

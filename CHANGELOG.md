@@ -1,5 +1,21 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 3 December 2026 — v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6: the audit's improvements
+
+Owner order: implement the improvements of the [audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md).
+[Implementation](research/verification/framework_change_2026-12-03-1/IMPLEMENTATION.md) · [plan amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-03.md).
+- AUDIT-METRICS-v1: `ml audit-metrics` (top two by group, calibration, line base rate, one-chat cards, FACTS missing, RANK-v6 replay).
+- DATA-PACK-v1 / TEAM-CENTRE-v2: per-game data pack and frozen repository reference (`baseline_p`) at `one-chat prepare`; the
+  pack is published with the request. Points sports use the additive centre (NBA walk-forward Brier 0.2134, slope 1.05).
+- KIT-v2 / SR-KIT-v30.0: measured hockey regulation-tie share and NFL key margins; v24.15 kept byte for byte in `ml/kit/legacy/`;
+  `ml kit upgrade`; verification by the receipt's own kit version.
+- RANK-v6 / SEL-2026.12.03-v6, requests from 4 December 2026 AEDT: calibrated chances (0.74 / 0.40 from the record), 0.58 floor,
+  THIN_RESEARCH, UNMEASURED and UNSUPPORTED_DEPARTURE exclusions, record-based suspensions, one pick per driver.
+- Brief v30.0 (forecasting first, 35% shorter); FREEZE-v2 (100 RANK-v6 picks); six hypotheses registered with one stop rule.
+- Sources: RotoWire, the r.jina.ai proxy and the Open-Meteo API removed from the chat lists (`PREGAME_SOURCES_<SPORT>_v30.0.csv`);
+  StatMuse is no longer the first source (STATMUSE-PRIMARY-v1 retired).
+- Not built, by standing owner rules: price or closing-line records, the line as a prior, earlier request times.
+
 ## 1 December 2026 — v29.9 / CR-2026.12.01-R4 / SCV-2026.12.01-v22: six owner items
 
 - SEAL-COND-v1: `NONE_FOUND` not-started source seals when research ends before the scheduled start; timed from that start.

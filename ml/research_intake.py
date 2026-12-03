@@ -119,16 +119,21 @@ def load(folder, root=ROOT):
                            competition=e["competition"], native_event_id=e["native_event_id"], game_number=e["game_number"])
     if expected != e["event_key"] or not re.fullmatch(r"LOCAL-[A-Z0-9]+-G[0-9]{4,}", e["local_key"]):
         raise X.ExternalError("manifest event/local identity mismatch")
+    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K2415
     for art in read(folder / "ARTIFACTS.csv", ART_FIELDS):
         path = contained(root, art["path"])
+        # KIT-v2 (v30.0): an event pinned to the v24.15 kit reads the byte-identical frozen copy, not the current kit.
+        if art["role"] == "kit" and art["path"] == "ml/kit/sr_kit.py" and art["sha256"] == artifact_sha(Path(K2415.__file__).read_bytes()):
+            path = Path(K2415.__file__)
         if not path.is_file() or artifact_sha(path.read_bytes()) != art["sha256"]:
             raise X.ExternalError(f"stale or missing pinned artifact {art['path']}")
         committed = subprocess.run(["git", "show", e["commit"] + ":" + art["path"]], cwd=root, capture_output=True)
         if committed.returncode or artifact_sha(committed.stdout) != art["sha256"]:
             raise X.ExternalError(f"artifact is not present unchanged at pinned commit: {art['path']}")
         if art["role"] == "kit":
-            from ml.kit import sr_kit as K
-            if art["sha256"] != K.file_sha256(): raise X.ExternalError("pinned kit differs from the runtime used for verification")
+            if art["sha256"] not in (K.file_sha256(), K2415.file_sha256()):
+                raise X.ExternalError("pinned kit differs from the runtime used for verification")
     return e
 
 
@@ -495,7 +500,7 @@ def _bind_card(folder, receipt_path, *, root=ROOT, at=None):
         c = expected[r["label"]]
         if r["family"].lower() != c["family"].lower() or r["side"].upper() != c["side"].upper() or not same_number(r["line"], c["line"]):
             raise X.ExternalError("final card contract differs from admitted package")
-    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
     receipt_text = Path(receipt_path).read_text(encoding="utf-8")
     pricing = {"PROBABILITIES": [{k: str(r[k]).lower() if k == "family" else str(r[k]) for k in ("label", "family", "side", "line", "w", "p", "l", "final_p")}
                                 for r in rows]}
@@ -569,7 +574,7 @@ def _append_card(folder, card_path, receipt_path, expected_mini_sha256, writer, 
         contracts = read(Path(folder) / "CONTRACTS.csv", CONTRACT_FIELDS)
         definitions = "|".join(c["label"] + "=" + "~".join(c[k] for k in ("period", "endpoint", "action", "unit")) for c in contracts)
         if meta.get("contract_definitions") != definitions: raise X.ExternalError("candidate endpoint/action definitions differ from manifest")
-        from ml.kit import sr_kit as K
+        from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
         rec = Path(receipt_path).read_text(encoding="utf-8")
         probs = [{k: str(r[k]).lower() if k == "family" else str(r[k]) for k in ("label", "family", "side", "line", "w", "p", "l", "final_p")} for r in priced]
         for r in probs: r["kit_receipt_sha256"] = K.receipt_sha256(rec)
@@ -645,7 +650,7 @@ def package_check(root=ROOT):
         paths[5 if r["role"] == "reader_access" else 6] = r["path"]
     missing = [p for p in paths if not (root / p).is_file()]
     if missing: raise X.ExternalError("incomplete release package: " + ",".join(missing))
-    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
     K.load_params(root / paths[3])
     phases = read(root / paths[4])
     if not phases or any(r.get("kit_version") != K.KIT_VERSION for r in phases):
