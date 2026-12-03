@@ -54,13 +54,14 @@ or a source named in PAID_SOURCES.csv.
 - **Ladders exist for every sport a card can carry**: between 3 and 9 sources for results and scoring, 1 to 8 for who is
   out, 1 to 6 for starters, for the ten competitions tested. None of the 169 listed sources or 3 feeds is left out by the
   free rule.
-- **Tests.** 13 in [ml/tests/test_source_ladder.py](../../../ml/tests/test_source_ladder.py); the full suite passes.
+- **Tests.** 14 in [ml/tests/test_source_ladder.py](../../../ml/tests/test_source_ladder.py); the full suite passes.
 
 ## Limits, stated plainly
 
 1. **A script is refused by most sites.** Under SRC-ALT-v3 a script may open a site only if it permits every AI agent name.
    Most league sites refuse at least one, so `--fetch` will often end `EXHAUSTED`. The research chat and the repository
-   agent are permitted on many more. In practice the chat does most of the reading, from the list in its packet.
+   agent are permitted on many more. In practice the chat does most of the reading, from the list in its packet, and a
+   walk that finds nothing hands its refused sources on (see the owner decision below).
 2. **Values are read automatically from one feed only** (MLB schedule). Every other page is captured for a reader to read.
 3. **Only five hosts were reachable from the cloud session that built this** (the MLB, NHL, ESPN, NBA and TheSportsDB
    hosts). Every other site shows "its rules could not be read" in a packet made there. A packet made on the owner's
@@ -87,8 +88,22 @@ or a source named in PAID_SOURCES.csv.
 - BULK-v1: the MLB feed is called once per game.
 - OWNER-CAPTURE-v1 in SOURCES.md (the owner pastes a page no agent may open).
 
-## Open owner decision
+## Owner decision: the walk stays a script, and hands refused sources on
 
-A one-game ladder walk run by the repository agent is treated as the `SCRIPT` reader, the strictest. If the owner rules
-that such a walk is "the repository agent opening one page at the owner's request" (the `CLAUDE_AGENT` reader), it could
-read sites such as the NHL feed itself. Not changed here.
+Asked which reader a one-game walk by the repository agent should count as, the owner chose (3 December 2026) to keep
+it as the `SCRIPT` reader and to add a hand-off. The walk is a program fetching under its own name, so it does not use
+a permission a site gave to another reader.
+
+- When a walk ends with nothing found, it lists the sources it was refused at that the repository agent or the research
+  chat may open, in ladder order, on screen and in `OPEN_BY_HAND.csv` beside the attempts.
+- The repository agent then opens one such page itself with its own page reader (the `CLAUDE_AGENT` reader of
+  SRC-ALT-v3, which already permits "one page at the owner's request"), or the chat does. One page each, stopping at the
+  first that shows the fact; free pages only; price fields are never read.
+- No list is written when a page answered, and a source that refuses every reader is never on it.
+
+Verified live on 3 December 2026 for Florida Panthers at Toronto Maple Leafs: the script was refused at the NHL score
+feed (the site refuses AI crawlers by name), the feed was listed for the agent and the chat, and the agent's page reader
+then opened that one page (HTTP 200) and read the day's twelve games with start times, states and records. From the
+cloud session the other four sources could not be asked, so only the feed was listed.
+
+No access rule changes: this uses the readers exactly as SRC-ALT-v3 defines them.

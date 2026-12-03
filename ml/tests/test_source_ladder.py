@@ -124,6 +124,30 @@ def test_the_walk_moves_to_the_next_source_after_a_refusal_a_failure_and_a_page_
     assert nothing["attempts"][-1]["outcome"] == "EXHAUSTED"
 
 
+def test_sources_a_script_is_refused_at_are_handed_on_to_the_readers_the_site_permits(tmp_path):
+    steps = [dict(need="form", step=n, source=f"S{n}", holds="scores", url=f"https://s{n}.example/page", parser="", note="", free="free",
+                  claude_agent=agent, chatgpt_browsing=chat)
+             for n, (agent, chat) in enumerate((("ALLOWED", "ALLOWED"), ("BLOCKED", "NO_RULES_FILE"), ("BLOCKED", "BLOCKED"), ("ALLOWED", "ALLOWED")), start=1)]
+    opened = []
+
+    def audit(url):   # the script is refused everywhere except the last site
+        return answer(url, status="ALLOWED" if "s4." in url else "BLOCKED_FOR_AI")
+
+    def fetch(url):
+        opened.append(url)
+        return b"<p>Ottawa Senators v New Jersey Devils</p>"
+
+    result = L.walk(steps, GAME, tmp_path / "cap", audit=audit, fetch=fetch)
+    assert opened == ["https://s4.example/page"]                       # the walk opened nothing it was refused at
+    assert [(h["source"], h["repository_agent"], h["research_chat"]) for h in result["by_hand"]] == [
+        ("S1", "MAY_OPEN", "MAY_OPEN"), ("S2", "REFUSED", "MAY_OPEN")]  # S3 refuses everyone; S4 was opened and lacked the game
+    saved = list(csv.DictReader((tmp_path / "cap" / L.HAND_FILE).open(encoding="utf-8")))
+    assert [r["url"] for r in saved] == ["https://s1.example/page", "https://s2.example/page"]
+
+    found = L.walk(steps, GAME, tmp_path / "cap2", audit=audit, fetch=lambda url: b"<p>Maple Leafs host the Panthers</p>")
+    assert found["by_hand"] == [] and not (tmp_path / "cap2" / L.HAND_FILE).exists()   # a page answered: nothing more to open
+
+
 SCHEDULE = dict(dates=[dict(games=[
     dict(gameDate="2026-09-20T17:05:00Z", status=dict(detailedState="Scheduled"),
          teams=dict(home=dict(team=dict(name="New York Yankees"), probablePitcher=dict(fullName="A Starter"), leagueRecord=dict(wins=90, losses=66)),

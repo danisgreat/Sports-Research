@@ -22,6 +22,11 @@ The order within one kind of fact (SOURCES.md, general order):
   6. a news search.
 A dated example of a page (one club's team-news article) comes last within its step.
 
+A script is refused more often than the other readers. When the walk ends with nothing found, it lists the sources
+it was refused at that the repository agent or the research chat may open (OPEN_BY_HAND.csv). The agent then opens
+one such page itself, with its own page reader, or the chat does. The walk never opens them under another reader's
+name (owner decision, 3 December 2026).
+
 ``--check`` reads each site's robots.txt now and reports, for each of the three readers of SRC-ALT-v3 (a ChatGPT
 research chat, the repository agent, a script), whether it may open the page. No page is opened. ``--fetch`` then opens
 the pages as the script reader through ``ml source-cycle``: each source in order, a refusal or failure logged and the
@@ -107,6 +112,8 @@ WALL_WORDS = (r"(?i)subscribe to (?:continue|keep) reading|subscribe to read (?:
               r"|subscription required|create a(?:n| free) account to (?:continue|read|view)")
 WALL_ADDRESS = r"(?i)/(?:login|log-in|signin|sign-in|sso|subscribe|subscription|paywall|register|account/(?:login|signin))(?:[/?#]|$)"
 FACT_FIELDS = ("side", "field", "value", "source", "observed_at", "parser")
+HAND_FIELDS = ("need", "step", "source", "holds", "url", "repository_agent", "research_chat", "note", "free")
+HAND_FILE = "OPEN_BY_HAND.csv"
 
 
 def _read(path: Path) -> list[dict]:
@@ -387,6 +394,24 @@ def mlb_schedule(body: bytes, game: dict) -> list[dict]:
 PARSERS = {"mlb_schedule": mlb_schedule}
 
 
+def by_hand(steps: list[dict], attempts: list[dict]) -> list[dict]:
+    """The sources a script was refused at but another reader is permitted to open, in ladder order (owner decision,
+    3 December 2026). The walk stays the script reader; it does not borrow a permission the site gave another reader.
+    Instead it hands these on: the repository agent opens one such page itself with its own page reader, or the
+    research chat does. Empty when a page answered, because then nothing more needs opening."""
+    if any(a["outcome"] == "FOUND" for a in attempts):
+        return []
+    refused = {a["url"] for a in attempts if a["outcome"] == "REFUSED_BY_SITE"}
+    rows = []
+    for s in steps:
+        agent, chat = s.get("claude_agent") in source_audit.OPEN, s.get("chatgpt_browsing") in source_audit.OPEN
+        if s["url"] in refused and (agent or chat):
+            rows.append(dict(need=s.get("need", ""), step=s.get("step", ""), source=s.get("source", ""), holds=s.get("holds", ""), url=s["url"],
+                             repository_agent="MAY_OPEN" if agent else "REFUSED", research_chat="MAY_OPEN" if chat else "REFUSED",
+                             note=s.get("note", ""), free=s.get("free", "")))
+    return rows
+
+
 def walk(steps: list[dict], game: dict | None, out, *, keep_going: bool = False, audit=None, fetch=None) -> dict:
     """Open the ladder as the script reader: each source in order until one names both sides (``source_cycle.cycle``).
     Returns the attempts and, where the page that answered has a registered reader, its values."""
@@ -423,7 +448,13 @@ def walk(steps: list[dict], game: dict | None, out, *, keep_going: bool = False,
             if new:
                 w.writeheader()
             w.writerows(facts)
-    return dict(attempts=attempts, facts=facts)
+    hand = by_hand(steps, attempts)
+    if hand:
+        with (out / HAND_FILE).open("w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, HAND_FIELDS, lineterminator="\n")
+            w.writeheader()
+            w.writerows(hand)
+    return dict(attempts=attempts, facts=facts, by_hand=hand)
 
 
 # ---------------------------------------------------------------------------------------------------------- chat packet
@@ -500,6 +531,13 @@ def main(argv=None) -> int:
                 print(f"  -> {a['outcome']:<16} {a['site_answer']:<15} {a['url']}  {a['capture'] or a['detail']}")
             for f in result["facts"]:
                 print(f"  == {f['side']:<5} {f['field']}: {f['value']}")
+            if result["by_hand"]:
+                print("  open by hand: a script was refused at these, and the reader named may open the page. One page each, in this\n"
+                      "  order, stopping at the first that shows the fact; free pages only; never the price fields.")
+                for h in result["by_hand"]:
+                    who = " and ".join(w for w, ok in (("the repository agent", h["repository_agent"]), ("the research chat", h["research_chat"])) if ok == "MAY_OPEN")
+                    print(f"  {h['step']:>4}. {h['source']} ({who})\n        {h['url']}")
+                print(f"  written to {Path(args.out) / need / HAND_FILE}")
             found_all = found_all and any(a["outcome"] == "FOUND" for a in result["attempts"])
     shown = set()
     for row in left_out:   # free sources only (owner order): what was left out, and why

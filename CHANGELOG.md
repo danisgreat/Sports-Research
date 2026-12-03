@@ -13,6 +13,9 @@ it will go to the next source and so on." [Record](research/verification/framewo
   sources read with no payment, login or key: feeds marked `FREE_NO_KEY`, listed sources with a free `retrieval` record, and
   nothing named in the new `research/source_routes/PAID_SOURCES.csv`. During `--fetch` a pay or login wall is logged as
   `NOT_FREE` and the next source is opened. The chat packet carries the same rule. All 169 listed sources and 3 feeds pass.
+- **Open by hand** (owner decision the same day). A walk stays the script reader. When it finds nothing, it lists the sources
+  it was refused at that the repository agent or the research chat may open (`OPEN_BY_HAND.csv`); the agent opens one such
+  page itself, or the chat does. Verified live on the NHL score feed. No access rule changes.
 
 ## 3 December 2026 — v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6: the audit's improvements
 

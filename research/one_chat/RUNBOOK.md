@@ -183,6 +183,9 @@ when one refuses, fails or does not show the fact, and writes `MISSING` only aft
 - To open a game's sources yourself, in order, with every attempt logged:
   `python -m ml source-ladder --sport <sport> --competition <competition> --home <home> --away <away> --start <start> --fetch --out <capture folder>`.
   A script may open only a site whose rules permit every AI agent name (SRC-ALT-v3), so it is refused more often than the chat.
+  When it finds nothing, it prints an **open by hand** list and writes `OPEN_BY_HAND.csv`: the sources it was refused at
+  that the repository agent or the research chat may open. Ask the repository agent to open the first (one page), or open
+  it in the chat.
 - **Free sources only** (owner order of 3 December 2026). Every source printed was read with no payment and no login, and the
   packet tells the chat never to pay, subscribe, start a trial, log in or use a key: a source that asks for one has not given
   the information, and the chat opens the next. If you meet a paid source, add it to
