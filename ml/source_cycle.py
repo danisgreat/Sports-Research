@@ -53,13 +53,14 @@ def _name(url: str, n: int, body: bytes, out: Path) -> str:
     return name
 
 
-def cycle(urls, out, *, find: str | None = None, keep_going: bool = False, audit=None, fetch=None) -> list[dict]:
-    """Try each URL in order; return every attempt. ``audit``/``fetch`` are injectable for tests."""
+def cycle(urls, out, *, find=None, keep_going: bool = False, audit=None, fetch=None) -> list[dict]:
+    """Try each URL in order; return every attempt. ``audit``/``fetch`` are injectable for tests. ``find`` is a pattern,
+    or a function ``(url, raw text, visible text) -> ''`` when the page holds the field, else the reason it does not."""
     audit = audit or (lambda u: source_audit.audit([u])[0])
     fetch = fetch or source_access.fetch_bytes
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    pattern = re.compile(find, re.I) if find else None
+    pattern = re.compile(find, re.I) if isinstance(find, str) and find else None
     attempts, found = [], False
     for n, url in enumerate(urls, start=1):
         row = dict(attempted_at=_now(), url=url, host=urlparse(url).netloc, site_answer="", outcome="", detail="",
@@ -78,8 +79,11 @@ def cycle(urls, out, *, find: str | None = None, keep_going: bool = False, audit
             continue
         text = body.decode("utf-8", errors="replace")
         visible = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1\s*>", " ", text))))
+        missing = find(url, text, visible) if callable(find) else ""
         if pattern and not (pattern.search(text) or pattern.search(visible)):
-            row.update(outcome="FIELD_NOT_FOUND", detail=f"no match for {find!r}", bytes=len(body))
+            missing = f"no match for {find!r}"
+        if missing:
+            row.update(outcome="FIELD_NOT_FOUND", detail=missing[:300], bytes=len(body))
             attempts.append(row)
             continue
         name = _name(url, n, body, out)

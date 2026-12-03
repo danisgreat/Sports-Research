@@ -12,7 +12,19 @@ it will go to the next source and so on." [Record](research/verification/framewo
 - **Free sources only** (second owner order the same day: "It has to be free source and don't need to pay for access"). A ladder lists only
   sources read with no payment, login or key: feeds marked `FREE_NO_KEY`, listed sources with a free `retrieval` record, and
   nothing named in the new `research/source_routes/PAID_SOURCES.csv`. During `--fetch` a pay or login wall is logged as
-  `NOT_FREE` and the next source is opened. The chat packet carries the same rule. All 169 listed sources and 3 feeds pass.
+  `NOT_FREE` and the next source is opened. The chat packet carries the same rule. The 3 feeds and 168 of the 169 listed sources pass (see StatMuse below).
+- **Open by hand** (owner decision the same day). A walk stays the script reader. When it finds nothing, it lists the sources
+  it was refused at that the repository agent or the research chat may open (`OPEN_BY_HAND.csv`); the agent opens one such
+  page itself, or the chat does. Verified live on the NHL score feed. No access rule changes.
+- **All-sports live test** (owner request the same day). Ten sports build full ladders; handball and volleyball have no listed
+  results sources. Of 64 sites whose rules could be read, the chat and the agent may open 64 and a script 63. Real fixtures
+  were found in the NHL, the NFL and the Top 14. The test found pages counted as found on names in hidden code or an echoed
+  query: a page now counts only when the words a reader sees show both sides, together on a results or line-up page. The
+  news search now names the game.
+- **StatMuse, ESPNcricinfo and X** (owner question the same day), each asked live. StatMuse's question-and-answer pages now
+  ask for an account and declare themselves not free: they are named in PAID_SOURCES.csv; its league pages stay. ESPNcricinfo's
+  rules answered 403, which blocks every reader. X refuses every AI reader: the chat packet now says to use the club's own
+  site and, failing that, owner capture.
 
 ## 3 December 2026 — v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6: the audit's improvements
 
