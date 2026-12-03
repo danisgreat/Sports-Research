@@ -10,7 +10,15 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.12.01-v29.9 / CR-2026.12.01-R4 / P-2026.12.01-v29.9 / SCV-2026.12.01-v22: six owner items.** Owner order 1 December 2026 ([implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md)):
+**Current release — MDS-2026.12.03-v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6 (SCV-2026.12.01-v22 unchanged): the audit's improvements.** Owner order 3 December 2026, after the [on-request audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md), which found the one-chat cards at a coin flip on supplied lines (top two 31–31, Brier 0.2492) and the research too thin to move a number. [Implementation](research/verification/framework_change_2026-12-03-1/IMPLEMENTATION.md) · [plan amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-03.md) · [brief v30.0](research/external/ONE_CHAT_BRIEF_v30.0.md):
+(1) **data pack and frozen reference** (DATA-PACK-v1, TEAM-CENTRE-v2): `one-chat prepare` gives every game both sides' season, last-5/10/20 scoring, rest and back-to-backs from the repository's history, and freezes a reference probability for every line it can price into CONTRACTS.csv (`baseline_p`), so every card is scored against arithmetic on identical rows;
+(2) **SR-KIT-v30.0** (KIT-v2): measured regulation-tie share in ice hockey (0.208 against 0.167) and NFL key margins (3 and 7); the v24.15 kit is kept byte for byte for its receipts;
+(3) **RANK-v6**: calibrated chances from the settled record (0.74 of the departure from 0.5; 0.40 of the departure from a fixed line's own win rate), a 0.58 floor, no pick without the decisive facts or with an unmeasured absence or an unsupported move from the reference, sports and families whose picks lost more than they won suspended, one pick per driver;
+(4) **sources**: RotoWire, the r.jina.ai proxy and the Open-Meteo API removed from the chat source lists (each contradicted a rule); StatMuse is no longer the first source;
+(5) **FREEZE-v2**: nothing statistical changes until 100 RANK-v6 picks, then a review with six registered hypotheses; `ml audit-metrics` runs after every import.
+Not implemented, by standing owner rules: recording prices or closing lines, using the line as a prior, and earlier request times.
+
+**Previous release — MDS-2026.12.01-v29.9 / CR-2026.12.01-R4 / P-2026.12.01-v29.9 / SCV-2026.12.01-v22: six owner items.** Owner order 1 December 2026 ([implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md)):
 (1) **conditional sealing**: `not_started_source: NONE_FOUND` seals when research ends before the scheduled start, timed from that start;
 (2) **automatic dispositions**: `ml one-chat auto-dispose`;
 (3) the **learning store** gains this season's 294 NBA and 428 NHL results (records reconciled team by team), 485 official NBA injury-report snapshots and 204 team box statistics;
@@ -58,7 +66,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.12.01-v29.9 · CR-2026.12.01-R4 · P-2026.12.01-v29.9 · SCV-2026.12.01-v22 · SEL-2026.11.29-v5 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.03-v30.0 · CR-2026.12.03-R1 · P-2026.12.03-v30.0 · SCV-2026.12.01-v22 · SEL-2026.12.03-v6 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3212 admitted contract rows, 1421 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
@@ -78,11 +86,11 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Item | Value |
 |---|---|
 | Status | ACTIVE |
-| Method | MDS-2026.12.01-v29.9 (generated from VERSIONS.csv) |
-| Control revision | CR-2026.12.01-R4 (generated from VERSIONS.csv) |
+| Method | MDS-2026.12.03-v30.0 (generated from VERSIONS.csv) |
+| Control revision | CR-2026.12.03-R1 (generated from VERSIONS.csv) |
 | Scoring version | SCV-2026.12.01-v22 (generated from VERSIONS.csv) |
-| Selection version | SEL-2026.11.29-v5 (generated from VERSIONS.csv) |
-| Prompt suite | P-2026.12.01-v29.9 (generated from VERSIONS.csv) |
+| Selection version | SEL-2026.12.03-v6 (generated from VERSIONS.csv) |
+| Prompt suite | P-2026.12.03-v30.0 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
 | Active local mini | NONE (owner instruction 12 November 2026, CR-2026.11.12-R1). The repository holds no active mini. Each research chat starts and keeps its own mini under its own distinct MINI_KEY (WORKFLOW prompt 2: parallel minis use distinct namespaces). The former files, all settled or empty, are in [archive/retired_active_minis_2026-11-12/](archive/retired_active_minis_2026-11-12/README.md) |
 | Mini-log format | `mini-log-10` (in-progress `mini-log-2` through `mini-log-9` retain their format and issued cores) |
@@ -96,7 +104,8 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 ## Selection rules (provisional until the prospective window completes)
 
-- **One-chat ranking (SEL-2026.11.29-v5, RANK-v5, owner order 29 November 2026):** for requests made from 30 November 2026 AEDT, only lines with a direction (at least 0.55 given a decision) that pass the card's own checks (not CONTRADICTS_OWN_CENTRE, INCOHERENT_ACROSS_LINES, NO_RESULT_SOURCE or SENSITIVITY_FLIPS) are ranked, highest conditional p first; a card may have one ranked line or none. Earlier requests keep RANK-v4 (highest stated p, every priced line). The previous ranker is reported beside it by `ml.selection_shadow` (`RANK_V4_HIGHEST_P`). [RULES_REFERENCE](RULES_REFERENCE.md#one-chat-per-game-one-chat-v1-cr-20261116-r2).
+- **One-chat ranking (SEL-2026.12.03-v6, RANK-v6, owner order 3 December 2026):** for requests made from 4 December 2026 AEDT, calibrated chances, a 0.58 floor, depth, availability, reference-departure and driver rules, and record-based suspensions ([ml/rank_v6.py](ml/rank_v6.py), [table](research/one_chat/RANK_V6_TABLES.csv)). Earlier requests keep their own ranker.
+- **Earlier one-chat ranking (SEL-2026.11.29-v5, RANK-v5, owner order 29 November 2026):** for requests made from 30 November 2026 AEDT, only lines with a direction (at least 0.55 given a decision) that pass the card's own checks (not CONTRADICTS_OWN_CENTRE, INCOHERENT_ACROSS_LINES, NO_RESULT_SOURCE or SENSITIVITY_FLIPS) are ranked, highest conditional p first; a card may have one ranked line or none. Earlier requests keep RANK-v4 (highest stated p, every priced line). The previous ranker is reported beside it by `ml.selection_shadow` (`RANK_V4_HIGHEST_P`). [RULES_REFERENCE](RULES_REFERENCE.md#one-chat-per-game-one-chat-v1-cr-20261116-r2).
 - Only Rank 1 and Rank 2 count as wins (Rule T2). A Rank-1 loss gets a deep retrospection (Rule R1). Supplied contracts are reference only (Rule P4).
 - `p_card` selection ceiling 90%, never a probability clip. Original Rank-1 gate: at least 62% and a 4-point lead over the best eligible non-complementary alternative. Primary order is decreasing p_card; Rank-2 floor 58% is disclosed. Joint failure is diagnostic; RET03 gate, RET04 different-quantity Rank 2 and XCARD6 diversification are separate frozen shadows. Up to four supported candidates; qualitative/NO_FORECAST research is retained.
 - Source: [SELECTION_RULES.md](RULES_REFERENCE.md#part-b-selection_rules) (status PROVISIONAL).

@@ -192,7 +192,7 @@ Traps: preseason games; competition-specific quarter lengths; never carry NBA de
 | Starting pitcher (probable, then confirmed) | H | Days ahead; confirmed on the day *(unverified)* | MLB Stats API; KBO and NPB official sites |
 | Line-up | M-H | A few hours before *(unverified)* | MLB game feed; club accounts |
 | Bullpen use over the last three days | M | Box scores | MLB Stats API |
-| Park, temperature, wind | M (H for totals at wind-sensitive parks) | Forecast | Open-Meteo; MLB game-feed wind |
+| Park, temperature, wind | M (H for totals at wind-sensitive parks) | Forecast | MET Norway (api.met.no) or the national weather service; MLB game-feed wind |
 | Umpire | L-M | Day of the game | MLB game feed |
 | Pitcher quality | M | Continuous | Baseball Savant, FanGraphs |
 
@@ -227,7 +227,7 @@ Traps: draws; extra time and penalties in cups; women's leagues have thin data; 
 |---|---|---|---|
 | Selected team, emergencies, late changes | H | Team lists at 6:20 p.m. on fixed days (Wednesday for Thursday games, Friday for Sunday games, Sunday for Monday games, per Champion Data's selected-team schedule); final teams lodged by 60 minutes before the start, usually released 50–60 minutes before; a change after release needs AFL approval (rechecked 2026-11-07) | AFL team lists; Champion Data's selected-team schedule |
 | Venue, travel, ground familiarity | H | Fixture | AFL fixture |
-| Rain and wind | M | Forecast | Open-Meteo |
+| Rain and wind | M | Forecast | MET Norway (api.met.no) or the national weather service |
 | External benchmark | - | Weekly | Squiggle API (set a User-Agent with contact details; cache; do not poll) |
 
 Traps: AFLW is not the AFL (separate width rows); draws exist; the number of named emergencies is unsettled across sources (Champion Data's schedule lists 18 + 5 interchange + 3 emergencies; AFL.com.au articles describe four emergencies): check the current rule for the round.
@@ -238,7 +238,7 @@ Traps: AFLW is not the AFL (separate width rows); draws exist; the number of nam
 |---|---|---|---|
 | Team list and the final 19 | H | Tuesday about 4 p.m. AEST; two players cut 24 hours before kick-off; the final 19 confirmed 90 minutes before kick-off (NRL.com 2026 round team lists, rechecked 2026-11-07) | NRL.com team lists |
 | Halves, hooker, fullback | H | Same | Same |
-| Rain and wind | M | Forecast | Open-Meteo |
+| Rain and wind | M | Forecast | MET Norway (api.met.no) or the national weather service |
 
 Traps: golden point; depleted squads in the State of Origin period.
 
@@ -248,7 +248,7 @@ Traps: golden point; depleted squads in the State of Origin period.
 |---|---|---|---|
 | Team announcement | H | Usually two days before *(unverified)* | Unions and clubs |
 | International strength prior | M | Weekly | World Rugby rankings (API undocumented) |
-| Weather | M | Forecast | Open-Meteo |
+| Weather | M | Forecast | MET Norway (api.met.no) or the national weather service |
 
 Traps: draws; neutral venues in tournaments.
 
@@ -258,7 +258,7 @@ Traps: draws; neutral venues in tournaments.
 |---|---|---|---|
 | Quarterback status | H | Weekly injury report; inactives about 90 minutes before kick-off (long-standing practice; not re-confirmed for 2026) | Team and league reports |
 | Other key positions, offensive line | M | Same | Same |
-| Wind and precipitation | M (totals) | Forecast | Open-Meteo |
+| Wind and precipitation | M (totals) | Forecast | MET Norway (api.met.no) or the national weather service |
 | History and play-by-play | - | - | nflverse (schedules, play-by-play, injuries, depth charts) |
 
 Traps: key numbers 3 and 7 (use the margin table); overtime rules differ between the regular season and the playoffs.
@@ -269,7 +269,7 @@ Traps: key numbers 3 and 7 (use the margin table); overtime rules differ between
 |---|---|---|---|
 | XI and toss | H | At the toss, usually about 30 minutes before the start *(unverified)* | Cricbuzz, ESPNcricinfo, board sites |
 | Venue scoring and pitch | H for totals | Pitch report on the day | Cricsheet history by venue; pitch reports |
-| Rain and DLS | H in rain | Forecast | Open-Meteo |
+| Rain and DLS | H in rain | Forecast | MET Norway (api.met.no) or the national weather service |
 | Dew in night games | M (weak evidence) | - | Weather (dew point) |
 
 Traps: chase totals are capped near the target; reduced-overs games; the toss is worth about 2.8 points of win probability over 44,000 matches and less in T20 (ESPNcricinfo, 2016).

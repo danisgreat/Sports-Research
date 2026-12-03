@@ -2,10 +2,10 @@
 
 This is the only directory in the repository where code lives. Active daily operation is **ONE-CHAT-v3** ([RUNBOOK](../research/one_chat/RUNBOOK.md), [EVALUATION_PLAN_v29.0](../research/external/EVALUATION_PLAN_v29.0.md)); fitted models remain separate from cards until promoted (`ML-SEP-v1`).
 
-## Active commands (`ONE-CHAT-v3`, `HPPV-v1`, `CARD-TRAIN-v1`, `KIT-v1`, `STATE-v1`)
+## Active commands (`ONE-CHAT-v3`, `HPPV-v1`, `CARD-TRAIN-v1`, `KIT-v2`, `RANK-v6`, `DATA-PACK-v1`, `STATE-v1`)
 
 ```text
-python -m ml one-chat prepare --message CHAT1.txt --mini MINI21 --out <prep>/MINI21
+python -m ml one-chat prepare --message CHAT1.txt --mini MINI21 --out <prep>/MINI21     # v30.0: data pack + frozen reference per game (ml/data_pack.py)
 python -m ml one-chat register-requests --folder <prep>/MINI21
 python -m ml one-chat seal --watch <minis_dir>                                         # or --card FILE [...]
 python -m ml one-chat intake --from-seals --out research/one_chat/intake/<run>
@@ -13,7 +13,9 @@ python -m ml one-chat score --intake <intakes> --outcomes <outcomes> --out resea
 python -m ml one-chat power --out <dir>                                                # registered simulation power study
 python -m ml historical-pre-event run|verify|append|backtest                           # Track H (HPPV-v1, separate from Track P)
 python -m ml card-training run|verify --out research/card_training/<run>               # CARD-TRAIN-v1 walk-forward study
-python -m ml kit verify|params|sha                                                     # calculation kit (ml/kit/sr_kit.py)
+python -m ml kit verify|verify-cards|params|upgrade|sha                                # calculation kit SR-KIT-v30.0 (ml/kit/sr_kit.py; v24.15 in ml/kit/legacy/)
+python -m ml rank-v6 check|build                                                       # RANK-v6 frozen table (ml/rank_v6.py)
+python -m ml audit-metrics --rows <run>/ROWS.csv [--facts <intake>/FACTS.csv] --out <dir>  # working measures after every import
 python -m ml deep-loss check|tally                                                     # deep loss register
 python -m ml state [--write | --restamp]                                               # sync CURRENT_STATE.md, README.md, prompts
 python -m pytest ml/tests                                                              # full regression suite

@@ -303,3 +303,18 @@ Owner order, 17 November 2026: implement every fix from the review of v27.0. [EV
 ## Owner-ordered parallel operation - CR-2026.11.18-R1 (v29.0 registration)
 
 Owner order, 18 November 2026: four chats a day with up to ten games each. [EVALUATION_PLAN_v29.0](research/external/EVALUATION_PLAN_v29.0.md) replaces v28.0 before any real request or card was registered or sealed. Statistical constants unchanged (lambdas 0.5, 0.7, 0.9; horizon 600; alpha 0.05; practical mean 0.01). Population rules added before any game: a 14-day settlement deadline after which unsettled rows are dropped by rule (worst-case sensitivity reported with every dropped line counted as lost), first-play-unverified games excluded without holding back the sequence, and scoring from the first sealed copy of every card. Status: REGISTERED_NOT_STARTED.
+
+## v30.0 registrations - CR-2026.12.03-R1 (owner order of 3 December 2026)
+
+From the [audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md). Registered before any RANK-v6 pick. **Stop rule for all six:** the review at 100 settled RANK-v6 picks (FREEZE-v2), or 26 weeks, whichever comes first; a hypothesis is then ACCEPTED, REJECTED or EXTENDED once by the owner, never left open. Measures come from `ml one-chat score` and `ml audit-metrics`; every pick is counted, including the losses.
+
+| ID | Hypothesis | Comparator | Decision at the review | Status |
+|---|---|---|---|---|
+| H30-RANK | RANK-v6 picks win more often than their calibrated chance says they lose: Rank 1 and Rank 2 win at least 0.58 | The 0.58 floor; RANK-v5's 31 one-chat picks (50%) | ACCEPT if the Wilson lower bound of the top-two win rate is above 0.50 and the calibrated chance is within 0.05 of the result; REJECT if the rate is below 0.55 | REGISTERED |
+| H30-REF | Cards beat the frozen repository reference on identical rows | `baseline_p` (TEAM-CENTRE-v2 + SR-KIT-v30.0) | ACCEPT if `card_minus_baseline_mean` is below 0 with its interval; REJECT (the research does not yet add to arithmetic) if the interval lies above 0 | REGISTERED |
+| H30-DEPTH | Cards with every decisive fact predict better than THIN_RESEARCH cards | Brier on all priced rows, by card | ACCEPT if the full-research cards' mean Brier is lower by 0.01 or more | REGISTERED |
+| H30-DRIVER | Removing same-driver second picks lowers the both-lose rate | RANK-v5's top two | Descriptive: report both-lose share with and without SAME_DRIVER | REGISTERED |
+| H30-KIT | SR-KIT-v30.0's hockey tie share and NFL key margins price their lines better than v24.15 | v24.15 arithmetic on the same centres | Paired Brier on hockey and NFL rows; ACCEPT if not worse | REGISTERED |
+| H30-SUSPEND | Each suspended cell (American football, rugby league, Australian rules handicaps and totals) would still have lost as picks | Its RANK-v6 shadow rank (scored, not ranked) | Reinstate a cell whose shadow picks win at least 0.55 on 25 or more | REGISTERED |
+
+Superseded by this release (no verdict was reached; their rules are replaced): H-NODIR (became RANK-v5's 0.55 floor, now the calibrated 0.58 floor) and H-AVAIL-CHAT (became AVAIL-SIZE-v1, kept, plus the UNMEASURED exclusion).

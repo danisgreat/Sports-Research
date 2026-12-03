@@ -1,7 +1,7 @@
-"""Sports Research calculation kit for research chats (KIT-v1, CR-2026.11.11-R1).
+"""Sports Research calculation kit for research chats (KIT-v2, v30.0, CR-2026.12.03-R1; KIT-v1 was CR-2026.11.11-R1).
 
 ONE self-contained file: it needs Python 3.10+, numpy and scipy. Test the actual chat runtime; never assume availability.
-Upload it with the parameter files of the same version (KIT_PARAMETERS_v24.15.csv and KIT_CRICKET_PHASES_v24.15.csv) and run
+Upload it with the parameter files of the same version (KIT_PARAMETERS_v30.0.csv and KIT_CRICKET_PHASES_v30.0.csv) and run
 it; never retype its arithmetic by hand. Every run prints a KIT_RECEIPT block. The repository re-runs the receipt with
 ``python -m ml kit verify --receipt FILE``: an exact engine must reproduce every probability to 1e-9, a simulation (same
 seed) to 3 Monte Carlo standard errors. A receipt that does not reproduce is not used.
@@ -10,10 +10,12 @@ One engine per sport; league differences are parameter rows and rule switches, n
 
     points    basketball, AFL/AFLW, NRL, rugby union, NFL   joint normal on margin and total; overtime as real periods
                                                              (basketball), golden point (NRL), draws kept (AFL home-and-away,
-                                                             union), NFL overtime by the repository's three-point rule
+                                                             union), NFL overtime by the repository's three-point rule and
+                                                             the measured share of margins of 3 and 7 (v30.0)
     soccer    every soccer competition                       Dixon-Coles Poisson; first-half goals from the competition's
                                                              first-half share; corners only from a measured row
-    hockey    every ice-hockey competition                   Poisson regulation, then overtime and shootout
+    hockey    every ice-hockey competition                   Poisson regulation with the measured share of regulation ties
+                                                             (v30.0), then overtime and shootout
     baseball  every baseball competition                     negative-binomial runs; extra innings resolved
     tennis    every tennis tour                              exact point -> game -> set -> match recursion
     cricket   T20 and ODI first innings                      ball-by-ball innings simulation from measured phase tables
@@ -21,7 +23,7 @@ One engine per sport; league differences are parameter rows and rule switches, n
 Usage inside a chat:
 
     import sr_kit as K
-    params = K.load_params("KIT_PARAMETERS_v24.15.csv")
+    params = K.load_params("KIT_PARAMETERS_v30.0.csv")
     row = K.row(params, "Basketball/B League")
     out = K.points_from_centre(row, total=173.0, margin=11.5, lines=[
         dict(label="Jets -14.5", family="handicap", side="HOME", line=-14.5),
@@ -43,7 +45,12 @@ import numpy as np
 from scipy import stats
 from scipy.signal import fftconvolve
 
-KIT_VERSION = "SR-KIT-v24.15"
+KIT_VERSION = "SR-KIT-v30.0"
+# v30.0 (KIT-v2) adds two parameter-driven shape corrections. A row without the new columns prices exactly as v24.15:
+#   reg_tie_inflation   ice hockey: weight on tied regulation scores, so the regulation-tie share matches the measured one
+#                       (independent Poisson gives about 0.165; NHL finals in the learning store show 0.208)
+#   key_margin_shares   American football: measured share of final margins of exactly k points, "3:0.142;7:0.083"
+# The v24.15 kit is kept byte for byte in ml/kit/legacy/ so its receipts still reproduce.
 
 
 def convolve2d(a, b):
@@ -176,6 +183,37 @@ class Grid:
                 g[i + bonus, j] += m * p_home_extra
                 g[i, j + bonus] += m * (1 - p_home_extra)
         g[np.abs(g) < 1e-18] = 0
+        return Grid(g / g.sum(), self.h0, self.a0)
+
+    def inflate_ties(self, theta: float) -> "Grid":
+        """Weight every tied score by ``theta`` and renormalise (v30.0): theta > 1 adds the regulation ties that
+        independent Poisson scoring misses, keeping each side's relative chances elsewhere."""
+        if theta <= 0:
+            raise KitError("tie inflation must be positive")
+        g = self.p.copy()
+        for i, h in enumerate(self._hv()):
+            j = h - self.a0
+            if 0 <= j < g.shape[1]:
+                g[i, j] *= theta
+        return Grid(g / g.sum(), self.h0, self.a0)
+
+    def with_margin_shares(self, shares: dict) -> "Grid":
+        """Set the mass of final margins of exactly +/-k to a measured share, scaling every other cell by one common
+        factor (v30.0, NFL key numbers). Home and away keep their split within each key margin."""
+        m = np.abs(self._hv()[:, None] - self._av()[None, :])
+        g = self.p.copy()
+        keyed = np.zeros(g.shape, bool)
+        for k, target in shares.items():
+            mask = m == int(k)
+            current = g[mask].sum()
+            if current <= 0 or not 0 < target < 1:
+                raise KitError(f"key margin {k}: no mass to rescale or a share outside (0, 1)")
+            g[mask] *= target / current
+            keyed |= mask
+        rest, want = g[~keyed].sum(), 1 - sum(shares.values())
+        if rest <= 0 or want <= 0:
+            raise KitError("key margin shares leave no mass for the other margins")
+        g[~keyed] *= want / rest
         return Grid(g / g.sum(), self.h0, self.a0)
 
     def periods(self, period: "Grid", max_periods: int = 8) -> "Grid":
@@ -334,6 +372,9 @@ def points_from_centre(row_: dict, total: float, margin: float, lines, *, sd_mar
         grid = grid.one_bonus(p_home, 3 if ties == "overtime_nfl" else 1)
     elif ties != "draw":
         raise KitError(f"unknown tie rule {ties}")
+    keys = (row_.get("key_margin_shares") or "").strip()
+    if keys:                                    # v30.0: measured key-number shares (NFL margins of 3 and 7)
+        grid = grid.with_margin_shares({int(k): float(v) for k, v in (x.split(":") for x in keys.split(";"))})
     return dict(grid=grid, rows=price(grid, lines), widths=dict(sd_margin=sdm, sd_total=sdt), ties=ties)
 
 
@@ -379,6 +420,9 @@ def hockey_from_means(row_: dict, lam_home: float, lam_away: float, lines, *, p_
     """Regulation Poisson; a regulation tie goes to overtime (home wins it in proportion to the regulation rates) or the
     shootout. The full-game score credits the winner one goal (H-R1)."""
     reg = Grid.poisson(lam_home, lam_away)
+    theta = _f(row_, "reg_tie_inflation", 1.0)         # v30.0: measured regulation-tie share
+    if theta != 1.0:
+        reg = reg.inflate_ties(theta)
     ot_share = _f(row_, "ot_decided_share")            # of tied games, the share decided in overtime rather than a shootout
     p_home = ot_share * lam_home / (lam_home + lam_away) + (1 - ot_share) * p_home_shootout
     grid = reg.one_bonus(p_home, 1)

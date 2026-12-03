@@ -495,7 +495,7 @@ def _bind_card(folder, receipt_path, *, root=ROOT, at=None):
         c = expected[r["label"]]
         if r["family"].lower() != c["family"].lower() or r["side"].upper() != c["side"].upper() or not same_number(r["line"], c["line"]):
             raise X.ExternalError("final card contract differs from admitted package")
-    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
     receipt_text = Path(receipt_path).read_text(encoding="utf-8")
     pricing = {"PROBABILITIES": [{k: str(r[k]).lower() if k == "family" else str(r[k]) for k in ("label", "family", "side", "line", "w", "p", "l", "final_p")}
                                 for r in rows]}
@@ -569,7 +569,7 @@ def _append_card(folder, card_path, receipt_path, expected_mini_sha256, writer, 
         contracts = read(Path(folder) / "CONTRACTS.csv", CONTRACT_FIELDS)
         definitions = "|".join(c["label"] + "=" + "~".join(c[k] for k in ("period", "endpoint", "action", "unit")) for c in contracts)
         if meta.get("contract_definitions") != definitions: raise X.ExternalError("candidate endpoint/action definitions differ from manifest")
-        from ml.kit import sr_kit as K
+        from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
         rec = Path(receipt_path).read_text(encoding="utf-8")
         probs = [{k: str(r[k]).lower() if k == "family" else str(r[k]) for k in ("label", "family", "side", "line", "w", "p", "l", "final_p")} for r in priced]
         for r in probs: r["kit_receipt_sha256"] = K.receipt_sha256(rec)
@@ -645,7 +645,7 @@ def package_check(root=ROOT):
         paths[5 if r["role"] == "reader_access" else 6] = r["path"]
     missing = [p for p in paths if not (root / p).is_file()]
     if missing: raise X.ExternalError("incomplete release package: " + ",".join(missing))
-    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K  # the EXT-v3 package is the v24.15 kit
     K.load_params(root / paths[3])
     phases = read(root / paths[4])
     if not phases or any(r.get("kit_version") != K.KIT_VERSION for r in phases):

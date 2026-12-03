@@ -12,6 +12,9 @@ Tables:
     LINE_BASE_RATE.csv       the card's Brier score against a walk-forward base rate of the same sport, family, side and line
     ONE_CHAT.csv             the one-chat cards (first canonical ID given by --one-chat-from) by rank
     FACTS_MISSING.csv        share of each required FACTS field written MISSING (only with --facts)
+    RANK_V6_REPLAY.csv       the record's top-two picks that RANK-v6's calibration, floor and suspensions keep or drop, by
+                             line class (ANCHORED fixed lines, FREE lines). In-sample: the constants were estimated on this
+                             record, so the kept rate is an upper bound, not a forecast (v30.0)
 """
 from __future__ import annotations
 
@@ -146,6 +149,33 @@ def one_chat(rows: list[dict], first: int) -> list[dict]:
     return out
 
 
+def rank_v6_replay(rows: list[dict]) -> list[dict]:
+    """Top-two rows with a stated p, outside the E3 wide-line cohort, kept or dropped by RANK-v6's row rules (the card-level
+    rules, THIN_RESEARCH, UNSUPPORTED_DEPARTURE and SAME_DRIVER, need facts and references the old cards lack)."""
+    from ml import rank_v6 as R6
+    t = R6.load()
+    out, groups = [], defaultdict(list)
+    for r in rows:
+        if r["rank"] not in (1, 2) or r["p"] is None or r["era"] == "E3" or r["p"] < 0.5:
+            continue
+        found = LINE.findall(CHAT_KEY.sub("", r["contract"]))
+        line = found[-1] if found else ""
+        side = r["direction"] if r["direction"] in ("OVER", "UNDER") else "OTHER"
+        anchored = R6.line_key(r["sport"], r["family"], side, line) in t["anchors"]
+        q = R6.calibrated(r["p"], r["sport"], r["family"], side, line, t)
+        suspended = f"{r['sport']}|*" in t["suspended"] or f"{r['sport']}|{r['family']}" in t["suspended"]
+        verdict = "DROPPED_SUSPENDED" if suspended else "KEPT" if q >= t["constants"]["MIN_Q"] else "DROPPED_BELOW_MIN_Q"
+        r = dict(r, q=q)
+        for cls in ("ALL", "ANCHORED" if anchored else "FREE"):
+            groups[(cls, verdict)].append(r)
+    for (cls, verdict), part in sorted(groups.items()):
+        t_ = tally(part)
+        out.append({"line_class": cls, "verdict": verdict, "rows": t_["rows"], "wins": t_["wins"], "win_rate": t_["win_rate"],
+                    "lo_95": t_["lo_95"], "hi_95": t_["hi_95"], "mean_stated_p": t_["mean_stated_p"],
+                    "mean_calibrated_q": round(sum(r["q"] for r in part) / len(part), 4), "evidence": "IN_SAMPLE_UPPER_BOUND"})
+    return out
+
+
 def facts_missing(path: Path) -> list[dict]:
     counts: dict[str, list[int]] = defaultdict(lambda: [0, 0])
     with path.open(newline="", encoding="utf-8") as fh:
@@ -185,5 +215,6 @@ def main(argv: list[str]) -> None:
     write(args.out / "ONE_CHAT.csv", one_chat(rows, args.one_chat_from))
     if args.facts:
         write(args.out / "FACTS_MISSING.csv", facts_missing(args.facts))
+    write(args.out / "RANK_V6_REPLAY.csv", rank_v6_replay(rows))
     for row in one_chat(rows, args.one_chat_from):
         print(row)

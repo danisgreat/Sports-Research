@@ -29,6 +29,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from ml import timing as T
+from ml import rank_v6 as R6
 from ml import forecast_integrity as F
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -311,9 +312,12 @@ def check(meta: dict, picks: list[dict], facts: list[dict], key: str, root=ROOT)
         problems.append("header: sensitivity_flips is NONE or the labels whose side flips under the card's own scenarios, separated by ;")
     elif flips - set(by_label):
         problems.append("header: sensitivity_flips names labels that are not in PICKS: " + ", ".join(sorted(flips - set(by_label))))
-    derived["_meta"] = dict(request_at=meta.get("request_at", ""), sensitivity_flips=sorted(flips or ()))
+    derived["_meta"] = dict(request_at=meta.get("request_at", ""), sensitivity_flips=sorted(flips or ()), sport=meta.get("sport", ""))
     derived["_facts"] = dict(required=2 * len(required), last=last.isoformat() if last else "",
-                             observed=sum(1 for (s, f), r in seen.items() if f in required and r["value"] not in ("", "MISSING")))
+                             observed=sum(1 for (s, f), r in seen.items() if f in required and r["value"] not in ("", "MISSING")),
+                             # RANK-v6 (v30.0) reads which required facts were observed for each side (THIN_RESEARCH)
+                             required_fields=tuple(required),
+                             observed_fields={(s, f) for (s, f), r in seen.items() if r["value"] not in ("", "MISSING")})
     return problems, derived
 
 
@@ -327,12 +331,30 @@ def sensitivity_flips(value: str):
 
 
 def rank_version(derived: dict) -> str:
-    """RANK-v5 for a request made at or after RANK_V5_FROM; RANK-v4 (highest stated p) before it or with no time."""
+    """RANK-v6 for a request made at or after RANK_V6_FROM (v30.0), RANK-v5 from RANK_V5_FROM; RANK-v4 (highest stated p)
+    before them or with no time. A card keeps the ranker of its own request time, so no sealed rank ever changes."""
     at = (derived.get("_meta") or {}).get("request_at", "")
     try:
-        return "RANK-v5" if at and T.clock(at, "request_at") >= T.clock(RANK_V5_FROM, "RANK_V5_FROM") else "RANK-v4"
+        if not at:
+            return "RANK-v4"
+        when = T.clock(at, "request_at")
+        if when >= T.clock(R6.RANK_V6_FROM, "RANK_V6_FROM"):
+            return "RANK-v6"
+        return "RANK-v5" if when >= T.clock(RANK_V5_FROM, "RANK_V5_FROM") else "RANK-v4"
     except ValueError:
         return "RANK-v4"
+
+
+def contract_baselines(contracts) -> dict[tuple, float]:
+    """(label, side) -> the frozen repository reference probability (baseline_p) from the registered CONTRACTS.csv."""
+    out = {}
+    for c in contracts or []:
+        try:
+            if c.get("baseline_p", "").strip():
+                out[(c["label"], c["side"].upper())] = float(c["baseline_p"])
+        except ValueError:
+            continue
+    return out
 
 
 def _flags(row: dict, p, favoured: bool, line) -> list[str]:
@@ -418,7 +440,7 @@ def incoherent_labels(derived: dict, scopes: dict | None = None) -> dict[str, st
     return out
 
 
-def rows_for(card_key: str, gid: str, derived: dict, scopes: dict | None = None) -> list[dict]:
+def rows_for(card_key: str, gid: str, derived: dict, scopes: dict | None = None, baselines: dict | None = None) -> list[dict]:
     out, favoured = [], []
     incoherent = incoherent_labels(derived, scopes)
     flips = set((derived.get("_meta") or {}).get("sensitivity_flips", ()))
@@ -437,13 +459,18 @@ def rows_for(card_key: str, gid: str, derived: dict, scopes: dict | None = None)
             row["side"] = r["side"].upper()
             out.append(row)
             if fav:
-                favoured.append((-p, label, row, p / sum(d["ps"])))
+                favoured.append((-p, label, row, p / sum(d["ps"]), d["family"]))
     # Rank is a fixed function of the stated numbers and flags.
     # RANK-v4: highest stated p first, one side per line, label order on ties.
     # RANK-v5: highest conditional p first among lines with a direction (conditional p >= 0.55) that are not flagged by
     # the card's own checks; an excluded line keeps its flags, gets no rank and is marked RANK_EXCLUDED.
+    if version == "RANK-v6":
+        # RANK-v6 (SEL-2026.12.03-v6): calibrated chances, depth and driver rules (ml/rank_v6.py).
+        R6.rank([(label, row, cond, fam) for _, label, row, cond, fam in favoured], derived.get("_meta") or {},
+                derived.get("_facts") or {}, baselines, R6.load())
+        return out
     n = 0
-    for _, _, row, conditional in sorted(favoured, key=lambda x: (-x[3], x[1]) if version == "RANK-v5" else (x[0], x[1])):
+    for _, _, row, conditional, _ in sorted(favoured, key=lambda x: (-x[3], x[1]) if version == "RANK-v5" else (x[0], x[1])):
         if version == "RANK-v5" and (conditional < RANK_V5_MIN_P or set(row["flags"].split(";")) & set(RANK_V5_EXCLUDE)):
             row["flags"] = ";".join(filter(None, (row["flags"], "RANK_EXCLUDED")))
             continue
@@ -493,7 +520,8 @@ def intake(drop, out, root=ROOT) -> dict:
                 continue
             seen[key] = bsha
             gid = game_id(meta)
-            mine = rows_for(key, gid, derived, contract_scopes(registered_contracts(key, root)))
+            registered = registered_contracts(key, root)
+            mine = rows_for(key, gid, derived, contract_scopes(registered), contract_baselines(registered))
             labels = {r["label"] for r in mine}
             cards.append(dict(row, game_id=gid, status="ADMITTED", problems="", supplied_lines=len(labels),
                               priced_lines=len({r["label"] for r in mine if r["p"] != "UNPRICED"}),
@@ -815,6 +843,9 @@ def publish_requests(keys,root=ROOT):
     for key in keys:
         folder=request_staging(root)/F.request_path(key)
         payload.update({F.request_path(key)+"/"+name:(folder/name).read_bytes() for name in (*F.REQUEST_FILES,"MANIFEST.csv")})
+        # v30.0: the game's data pack is published with the request (outside its manifest), so cards can cite it.
+        if (folder/"DATA_PACK.csv").exists():
+            payload[F.request_path(key)+"/DATA_PACK.csv"]=(folder/"DATA_PACK.csv").read_bytes()
         event=F.rows(payload[F.request_path(key)+"/EVENT.csv"])[0]
         row=dict(card_key=key,event_id=event["event_id"],sport=event["sport"],competition=event["competition"],scheduled_start=event["scheduled_start"],
                  request_sha256=sha(payload[F.request_path(key)+"/REQUEST.txt"]),status="REQUESTED")
@@ -1341,7 +1372,8 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
         if seal["seal"] != "SEALED":
             continue
         mine = [r for r in picks if r["card_key"] == key and r["game_id"] == card["game_id"]]
-        expected = rows_for(key, card["game_id"], seal["verified_derived"], contract_scopes(seal["request_contracts"]))
+        expected = rows_for(key, card["game_id"], seal["verified_derived"], contract_scopes(seal["request_contracts"]),
+                            contract_baselines(seal["request_contracts"]))
         canonical = lambda rs: csv_bytes(ROW_FIELDS, sorted(rs, key=lambda r: (r["label"], r["side"])))
         if canonical(mine) != canonical(expected):
             custody.append(f"{key}: parsed probabilities/contracts/ranks differ from the exact published block")

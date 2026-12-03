@@ -1,4 +1,4 @@
-# Files for the external research chats (v29.0)
+# Files for the external research chats (v30.0)
 
 Current operator authority: [RUNBOOK](../one_chat/RUNBOOK.md). Register the original request before research; publish the card on the data-only seal branch before play.
 
@@ -8,9 +8,9 @@ Upload to each chat (or once to a ChatGPT Project):
 
 | File | What it is |
 |---|---|
-| [ONE_CHAT_BRIEF_v29.5.md](ONE_CHAT_BRIEF_v29.5.md) | The one brief: what the chat does and the `ONECHAT_V1` block that ends every card (v25.0 to v29.0 are archived in [archive/superseded_2026-11-22](../../archive/superseded_2026-11-22/README.md); do not upload them) |
-| [`ml/kit/sr_kit.py`](../../ml/kit/sr_kit.py) and the kit parameter files below | The calculation kit (unchanged, v24.15) |
-| The current do-not-open list and `sources/PREGAME_SOURCES_<SPORT>_v24.15.csv` | Where the chat may read (unchanged) |
+| [ONE_CHAT_BRIEF_v30.0.md](ONE_CHAT_BRIEF_v30.0.md) | The one brief (v30.0, 3 December 2026): how to forecast from the data pack, the `ONECHAT_V1` block and the checks before hand-over. [v29.5](ONE_CHAT_BRIEF_v29.5.md) is superseded; v25.0 to v29.2 are archived in [archive/superseded_2026-11-22](../../archive/superseded_2026-11-22/README.md); do not upload them |
+| [`ml/kit/sr_kit.py`](../../ml/kit/sr_kit.py), [kit/v30.0/KIT_PARAMETERS_v30.0.csv](kit/v30.0/KIT_PARAMETERS_v30.0.csv) and [kit/v30.0/KIT_CRICKET_PHASES_v30.0.csv](kit/v30.0/KIT_CRICKET_PHASES_v30.0.csv) | The calculation kit, SR-KIT-v30.0 (KIT-v2: measured regulation-tie share in ice hockey and NFL key margins; every other row prices as v24.15). Evidence: [PARAMETER_EVIDENCE_v30.0.csv](kit/v30.0/PARAMETER_EVIDENCE_v30.0.csv) |
+| The current do-not-open list and `sources/PREGAME_SOURCES_<SPORT>_v30.0.csv` | Where the chat may read (v30.0: the v24.15 lists without RotoWire, the r.jina.ai proxy and the Open-Meteo API, which contradicted the rules) |
 
 **Owner step before play:** save the finished card file and run `python -m ml one-chat seal --card "<file>"`. It commits the file, pushes it and records GitHub's push time; a card sealed after the game starts is kept but never counts.
 
@@ -30,7 +30,7 @@ Rules: [EXTERNAL_RESEARCH_PROTOCOL](../../EXTERNAL_RESEARCH_PROTOCOL.md) (EXT-v3
 |---|---|
 | [EXTERNAL_PROFILE_v24.15.md](EXTERNAL_PROFILE_v24.15.md) | The one page every chat reads first |
 | [LANE_BRIEFS_v24.15.md](LANE_BRIEFS_v24.15.md) | The five lane briefs and the return block; paste one brief per chat |
-| [`ml/kit/sr_kit.py`](../../ml/kit/sr_kit.py) | The calculation kit (version SR-KIT-v24.15 inside the file); numpy and scipy only |
+| [`ml/kit/legacy/sr_kit_v24_15.py`](../../ml/kit/legacy/sr_kit_v24_15.py) | The calculation kit SR-KIT-v24.15, kept byte for byte for this retained package (the current kit is v30.0); numpy and scipy only |
 | [kit/v24.15/KIT_PARAMETERS_v24.15.csv](kit/v24.15/KIT_PARAMETERS_v24.15.csv) | Competition rows for the kit: league numbers, widths, tie rules, first-half share, overtime share, dispersion, cricket and tennis rows |
 | [kit/v24.15/KIT_CRICKET_PHASES_v24.15.csv](kit/v24.15/KIT_CRICKET_PHASES_v24.15.csv) | Per-over ball outcome tables for T20 and ODI, men and women, with each group's innings shock |
 | [access/observations_20261116R1/CHATGPT_DO_NOT_OPEN_v24.15-OBS20261116R1.csv](access/observations_20261116R1/CHATGPT_DO_NOT_OPEN_v24.15-OBS20261116R1.csv) | Hosts a chat never opens (blocked for ChatGPT-User at the root, or rules unreadable), with what to use instead where known; valid to the `valid_until` date |

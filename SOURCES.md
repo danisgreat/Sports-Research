@@ -32,10 +32,11 @@
 6. **Price fields are never read**, on any source (STATS-ONLY-v2, no-market rule).
 
 **General order (every sport).**
-1. StatMuse, where it covers the league (STATMUSE-PRIMARY-v1).
+1. The repository data pack for the game (DATA-PACK-v1, v30.0), where the repository holds the competition.
 2. The league's or competition's official site and its linked match pages.
 3. Both clubs' official sites (match report, game centre, schedule results).
-4. Permitted statistics providers and their linked detail pages.
+4. Permitted statistics providers and their linked detail pages, StatMuse among them where it covers the league (v30.0 retires
+   STATMUSE-PRIMARY-v1: a question-and-answer page needs a scope check on every answer, so it is a convenience, not the first source).
 5. Reputable media match reports.
 6. A web search restricted to permitted domains, to find pages on any of the above.
 
@@ -309,7 +310,7 @@ Further rules:
 |---|---|---|
 | **API** | A keyless JSON endpoint. Open it directly. ESPN routes **reject a browser user-agent** (HTTP 403) and accept a plain request | ESPN site API; MLB statsapi; NRL `draw/data` |
 | **Browser** | Needs a normal browser request (it rejects a bare client) | NHL api-web; Tennis Abstract; UEFA; Squiggle; BOM; MET Norway; Baseball Savant |
-| **Proxy** | Prefix `https://r.jina.ai/` to render a blocked or JavaScript page as text. Check the dates, because the proxy can serve stale copies | ESPNcricinfo pages; FotMob pages; ITF draws |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  **Proxy** | Prefix `https://r.jina.ai/` to render a blocked or JavaScript page as text. Check the dates, because the proxy can serve stale copies | ESPNcricinfo pages; FotMob pages; ITF draws |
 | **Blocked** | Failed on every route tested. Do not plan on it | See §4 |
 
 **If a route fails:** record the route, time and failure, then move immediately to the next route for that field in §1.7 and the sport table. Try another access mode only when it is likely to expose the actual record; do not spend the pregame window repeatedly fetching one broken route. One failure is a `RETRIEVAL_MISS`, not proof that the data do not exist. A page that returns HTTP 200 but only a JavaScript shell is `JS_ONLY — RENDER REQUIRED`: use a browser or an allowed proxy. Recheck the field owner at the final refresh if time permits. A fallback does not waive the source-count, field-owner, exact-event or issue-time gates.
@@ -348,7 +349,7 @@ An official account may announce its **own** starters, team list, withdrawal, ro
 | X: other routes | `x.com` through the proxy (403); nitter.net (refused); xcancel.com (DNS failure) | — | **BLOCKED**. Do not plan on them |
 | **Bluesky** | `https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=<handle>`; `…/app.bsky.feed.getAuthorFeed?actor=<handle>&filter=posts_no_replies&limit=<n>` | Profile, `verification.verifiedStatus`, and posts with exact ISO `createdAt` | **WORKS**. `app.bsky.feed.searchPosts` returns 403 without a login: read author feeds, don't search. Active official accounts: `nba.com`, `wnba.com`, `mets.com`, `mls-pr.bsky.social` (MLS Communications, verified). Verified but dormant: `mlb.com` (0 posts); seasonal: `rolandgarros.com`. `nhl.com` is unverified with 0 posts: do not use |
 | **YouTube** | Channel videos tab `https://www.youtube.com/@<handle>/videos` (browser) → `"videoId"`; then `https://www.youtube.com/watch?v=<id>` → `uploadDate` / `datePublished`; `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json` → `author_name` | Exact upload time with offset (e.g. `2026-09-27T13:36:04-07:00`), title and channel identity | **WORKS**. Use it for official press conferences and team-announcement videos: the coach's words are that club's statement. The RSS feeds (`feeds/videos.xml?channel_id=` / `playlist_id=` / `user=`) returned 404/500 on every form on 2026-09-28 |
-| **Threads** | `https://r.jina.ai/https://www.threads.net/@<handle>` and `…/@<handle>/post/<code>` | Post text and post URLs; times are **relative only** (`6h`, `3d`) | **WORKS through the proxy only**; the direct page is a JavaScript shell. Record the retrieval time and the relative age; the publication time is only known to within that unit. It can support pre-issue publication only when the bound falls wholly before the cutoff |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  **Threads** | `https://r.jina.ai/https://www.threads.net/@<handle>` and `…/@<handle>/post/<code>` | Post text and post URLs; times are **relative only** (`6h`, `3d`) | **WORKS through the proxy only**; the direct page is a JavaScript shell. Record the retrieval time and the relative age; the publication time is only known to within that unit. It can support pre-issue publication only when the bound falls wholly before the cutoff |
 | Instagram | Profile API (429), proxy (403), profile embed (no timestamps) | — | **RETRIEVAL_MISS** by default. Use a post only if the organisation's own site embeds it with a visible date |
 | Facebook | Proxy returns the login wall; the page plugin has no timestamps | — | **BLOCKED** |
 | TikTok | Proxy renders the shell only | — | Not used: video-only, no reliable text or timestamp |
@@ -389,8 +390,8 @@ A league slug that returns 400 is not proof of non-coverage (the Slovak leagues 
 
 | Source | Route | Access | Verified |
 |---|---|---|---|
-| **Open-Meteo** (global) | `https://api.open-meteo.com/v1/forecast?latitude=<lat>&longitude=<lon>&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_direction_10m,dew_point_2m,cloud_cover&timezone=<IANA>` | API | 200 |
-| Open-Meteo archive (observed, for settlement notes) | `https://archive-api.open-meteo.com/v1/archive?…&start_date=…&end_date=…` | API | 200 |
+| **Open-Meteo** (global) — **its API refused every AI reader on the 10 November 2026 access list; use MET Norway (api.met.no) or the national weather service** | `https://api.open-meteo.com/v1/forecast?latitude=<lat>&longitude=<lon>&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_direction_10m,dew_point_2m,cloud_cover&timezone=<IANA>` | API | 200 |
+| Open-Meteo archive (observed, for settlement notes) — **its API refused every AI reader on the 10 November 2026 access list; use MET Norway (api.met.no) or the national weather service** | `https://archive-api.open-meteo.com/v1/archive?…&start_date=…&end_date=…` | API | 200 |
 | **US National Weather Service** (US venues) | `https://api.weather.gov/points/<lat>,<lon>`, then its `forecastHourly` URL | API | 200 |
 | **Bureau of Meteorology** (Australia) | `https://www.bom.gov.au/` forecasts; observations `…/fwo/IDN60901/IDN60901.94768.json` (Sydney) | Browser | 200 |
 | **Japan Meteorological Agency** | `https://www.jma.go.jp/bosai/forecast/data/forecast/<area>.json` (Tokyo 130000) | API | 200 |
@@ -407,8 +408,8 @@ A league slug that returns 400 is not proof of non-coverage (the Slovak leagues 
 
 | Source | Use | Access | Verified |
 |---|---|---|---|
-| **StatMuse** (`https://www.statmuse.com/<nba|wnba|nfl|cfb|nhl|mlb|fc>/ask/<question>` and `/game/...`) | **Primary statistics source from v29.5 (STATMUSE-PRIMARY-v1)** for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (top European leagues and UEFA club competitions): season and L5/L10/L20 scoring, game logs, rest, pace and ratings, with-and-without splits, player averages; first settlement lineage for the same leagues (box scores). Not a field owner for schedule, availability, lineups or the not-started page. No college basketball pages (`/cbb/` returns 404). Check the dates and scope of every answer | Browser; script ALLOWED (29 Nov 2026) | 200 |
-| **r.jina.ai proxy** (`https://r.jina.ai/<url>`) | Renders blocked or JavaScript pages as text | API | 200 |
+| **StatMuse** (`https://www.statmuse.com/<nba|wnba|nfl|cfb|nhl|mlb|fc>/ask/<question>` and `/game/...`) | A permitted statistics source (it was the primary source under STATMUSE-PRIMARY-v1, v29.5 to v29.9; retired in v30.0 behind the data pack and official pages) for the NBA, WNBA, NFL, CFB, NHL, MLB and StatMuse FC soccer (top European leagues and UEFA club competitions): season and L5/L10/L20 scoring, game logs, rest, pace and ratings, with-and-without splits, player averages; first settlement lineage for the same leagues (box scores). Not a field owner for schedule, availability, lineups or the not-started page. No college basketball pages (`/cbb/` returns 404). Check the dates and scope of every answer | Browser; script ALLOWED (29 Nov 2026) | 200 |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  **r.jina.ai proxy** (`https://r.jina.ai/<url>`) | Renders blocked or JavaScript pages as text | API | 200 |
 | Reference sites: Basketball-Reference, Hockey-Reference | History and cross-checks | Browser | 200 |
 
 ### 2.4 Cross-sport secondaries and discovery feeds (New (a), tested 2026-09-28/29)
@@ -498,7 +499,7 @@ The **Role** column:
 | Basketball-Reference (WNBA and NBA history, new) | `https://www.basketball-reference.com/wnba/years/YYYY.html` | Team and player history | S | API | 200 |
 | Proballers (new) | `https://www.proballers.com/` | International rosters and player lines | S | Browser | 200 on 2026-09-28; **Cloudflare 403 on 2026-09-30** (browser user-agent and plain request) |
 | Eurobasket (new) | `https://basketball.eurobasket.com/` | International leagues, rosters, injuries | S | Browser | 200 |
-| BasketNews (LKL) | `r.jina.ai/https://www.basketnews.lt/…` | Finals, quarter lines | S | Proxy | earlier |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  BasketNews (LKL) | `r.jina.ai/https://www.basketnews.lt/…` | Finals, quarter lines | S | Proxy | earlier |
 | WNBA CDN live data (New (a)) | `https://cdn.wnba.com/static/json/liveData/scoreboard/todaysScoreboard_10.json` | Today's WNBA scoreboard in the NBA liveData schema | FO (same lineage as wnba.com) | Browser | 200 on 2026-09-28; exact-game fields untested (no game in the file at test time) |
 | NBA CDN JSON (`cdn.nba.com` scoreboard and schedule), `stats.nba.com` | — | — | — | **Blocked** from here (403; `stats.nba.com` resets the connection, 2026-09-28 and again 2026-09-30) | — |
 | NBL `apicdn.nbl.com.au` Genius route | — | — | — | 502 / 403 on 2026-09-28. Use the NBL match page and its `schedule.nbl.com.au` match API | — |
@@ -517,7 +518,7 @@ The **Role** column:
 | IPL official (new) | `https://www.iplt20.com/` | Fixtures, toss report, results | FO | API | 200 |
 | Cricket Australia (BBL, WBBL, internationals in Australia) | `https://www.cricket.com.au/matches` | Match centre, toss, teams | FO (Australia) | API | 200 |
 | ECB scorecards for ECB competitions | `https://www.ecb.co.uk/county-championship/matches/112933/scorecard` (example; navigate to exact event) | Scorecard, toss and teams when published | FO (ECB competitions) | Browser | Opened 2026-09-28 |
-| ESPNcricinfo pages | Through the proxy only: `r.jina.ai/https://www.espncricinfo.com/…` | Scorecard, commentary | S (same lineage as ESPN) | Proxy | 200 |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  ESPNcricinfo pages | Through the proxy only: `r.jina.ai/https://www.espncricinfo.com/…` | Scorecard, commentary | S (same lineage as ESPN) | Proxy | 200 |
 | Cricsheet | `https://cricsheet.org/downloads/` | Historical ball-by-ball for venue and phase history | P (history) | API | 200 |
 | Howstat | `https://www.howstat.com/cricket/home.asp` | Historical records | S | Browser (intermittent) | mixed |
 | Cricbuzz recent results (New (a)) | `https://www.cricbuzz.com/cricket-match/live-scores/recent-matches` | Recent finals with "won by" result lines, linking to each scorecard | S | Browser | 200 |
@@ -662,7 +663,7 @@ The **Role** column:
 | ATP draw PDFs (New (a)) | `https://www.protennislive.com/posting/YYYY/<tournamentId>/mds.pdf` (singles main draw; e.g. `2026/747`) | The official draw sheet, with seeds, qualifiers, lucky losers and results as posted | FO | Browser | 200 (PDF). The guessed order-of-play PDF path returned 404 |
 | Live rankings (New (a)) | `https://live-tennis.eu/en/atp-live-ranking` (and the WTA page) | Live ranking points; context only | S | Browser | 200 |
 | ATP app gateway, ITF tournament API | `app.atptour.com/api/…`; `itftennis.com/tennis/api/…` | — | — | **Blocked** (403; Incapsula challenge, 2026-09-28): use the ATP scores page, the draw PDF and the ITF proxy route | — |
-| ITF draws | `r.jina.ai/https://www.itftennis.com/en/tournament/<slug>/…/draws-and-results/` | ITF results | FO | Proxy (the direct route is Incapsula-blocked) | earlier |
+| **NOT PERMITTED (v30.0, SRC-ALT-v3: a proxy reads a page its reader may not open; find a permitted alternate)**  ITF draws | `r.jina.ai/https://www.itftennis.com/en/tournament/<slug>/…/draws-and-results/` | ITF results | FO | Proxy (the direct route is Incapsula-blocked) | earlier |
 | ITF order of play | `https://www.itftennis.com/en/tournament/m25-monastir/tun/2026/m-itf-tun-2026-001/order-of-play/` (example; find exact event/day) | Court schedule and withdrawals as displayed; direct access can vary | FO (ITF events) | Browser or Proxy | Opened 2026-09-28 |
 | Tennis Majors | `tennismajors.com/matches/…` | Terminal state, score | S | Browser | earlier |
 | TennisExplorer, Flashscore | Scores only; **the odds columns are never read** | S | Proxy or Browser | 200 |
