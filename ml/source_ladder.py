@@ -22,7 +22,7 @@ The order within one kind of fact (SOURCES.md, general order):
   6. a news search.
 A dated example of a page (one club's team-news article) comes last within its step.
 
-A script is refused more often than the other readers. When the walk ends with nothing found, it lists the sources
+A site may refuse a script and permit the other readers (the NHL score feed does). When the walk ends with nothing found, it lists the sources
 it was refused at that the repository agent or the research chat may open (OPEN_BY_HAND.csv). The agent then opens
 one such page itself, with its own page reader, or the chat does. The walk never opens them under another reader's
 name (owner decision, 3 December 2026).
@@ -57,7 +57,7 @@ import re
 import sys
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import quote, urlparse
+from urllib.parse import parse_qsl, quote, urlencode, urlparse
 from zoneinfo import ZoneInfo
 
 from ml import source_access, source_audit, source_cycle
@@ -91,7 +91,11 @@ SPORT_WIDE = {"all", "international", "global", "uk and global"}
 # Words a request uses for a competition, and the words the source list uses for the same one.
 ALIASES = {"wbbl": ("big", "bash"), "bbl": ("big", "bash"), "australian": ("australia",), "epl": ("england", "premier"),
            "nrlw": ("nrl",), "ipl": ("india",), "j1": ("japan",), "j2": ("japan",), "ucl": ("uefa",), "ahl": (), "khl": ()}
-STOP = {"fc", "cf", "sc", "afc", "ac", "the", "club", "de", "cd", "sv", "fk", "if", "bk", "cp", "ca", "sd", "and", "city", "united"}
+STOP = {"fc", "cf", "sc", "afc", "ac", "the", "club", "de", "cd", "sv", "fk", "if", "bk", "cp", "ca", "sd", "and", "city", "united",
+        # words shared by many sides, so they do not tell one game from another
+        "union", "rugby", "football", "racing", "stade", "sporting", "athletic", "atletico", "real", "royal", "saint", "state",
+        "york", "angeles", "north", "south", "east", "west", "women", "womens"}
+NEWS_WORDS = {"availability": "injury team news", "starters": "starting lineup"}
 READER_WORDS = {"CHATGPT_BROWSING": "a ChatGPT research chat", "CLAUDE_AGENT": "the repository agent", "SCRIPT": "a script"}
 ACCESS_WORDS = {"ALLOWED": "open", "NO_RULES_FILE": "open (the site sets no rules)",
                 "BLOCKED": "refused this reader: ask again, and skip it if it still refuses",
@@ -251,6 +255,17 @@ def fill(url: str, game: dict | None) -> str:
         return ""
 
 
+def news_query(url: str, game: dict | None, need: str) -> str:
+    """A news search for this game: the listed search address with both sides and the need as its query. The listed
+    address searches one general word; a search that names the game is the one worth opening."""
+    u = urlparse(url)
+    query = parse_qsl(u.query, keep_blank_values=True)
+    if not game or not game.get("home") or not game.get("away") or not any(k == "q" for k, _ in query):
+        return url
+    words = f"{game['home']} {game['away']} {NEWS_WORDS.get(need, '')}".strip()
+    return u._replace(query=urlencode([(k, words if k == "q" else v) for k, v in query])).geturl()
+
+
 def ladder(sport: str, competition: str, need: str, *, game: dict | None = None, sources=None, feeds=None, paid=None,
            left_out: list | None = None) -> list[dict]:
     """The ordered free sources for one kind of fact. Nothing is fetched and no source is left out for a past refusal;
@@ -305,6 +320,7 @@ def ladder(sport: str, competition: str, need: str, *, game: dict | None = None,
             continue
         if match[0] == "NEWS":
             tier = NEWS
+            step["url"] = news_query(step["url"], game, need)
         elif need in served:
             tier = 5 if match[0] == "SPORT" else 1 if official else 2
         elif need == "starters" and "availability" in served and match[0] == "COMPETITION":
@@ -352,18 +368,52 @@ def check(steps: list[dict], audit=None) -> list[dict]:
     return steps
 
 
+NEAR = 400   # characters: on a results, schedule or line-up page the two sides of one game are printed together
+
+
+def side_words(name: str) -> list[str]:
+    """The words that identify a side: its distinctive words, without those many sides share ('Union', 'York', 'FC')."""
+    words = [w for w in re.findall(r"[^\W\d_]+", name.lower()) if w not in STOP]
+    return [w for w in words if len(w) >= 4] or words
+
+
 def names_pattern(game: dict | None) -> str | None:
-    """A page 'holds the field for this game' when it names both sides: any distinctive word of each."""
+    """A pattern that needs a distinctive word of each side somewhere in a text."""
     if not game or not game.get("home") or not game.get("away"):
         return None
     parts = []
     for side in ("home", "away"):
-        words = [w for w in re.findall(r"[^\W\d_]+", game[side].lower()) if w not in STOP]
-        words = [w for w in words if len(w) >= 4] or words
+        words = side_words(game[side])
         if not words:
             return None
         parts.append("(?=.*\\b(?:" + "|".join(map(re.escape, words)) + ")\\b)")
     return "(?s)" + "".join(parts)
+
+
+def shows_game(game: dict | None, need: str = ""):
+    """The test a fetched page must pass to count as holding the field for this game; None when the sides are not known.
+
+    The words a reader sees must name both sides. Names that sit only in a menu's code, in a script or in the page's
+    echo of a search query do not count. On a results, schedule or line-up page the two sides must also be printed
+    within ``NEAR`` characters of each other, as one game's line is; an injury list names every side, so there the two
+    need only both appear. A data feed (JSON) is read as it is."""
+    if names_pattern(game) is None:
+        return None
+    sides = [re.compile("\\b(?:" + "|".join(map(re.escape, side_words(game[s]))) + ")\\b", re.I) for s in ("home", "away")]
+
+    def missing(url: str, text: str, visible: str) -> str:
+        seen = text if text.lstrip()[:1] in "{[" else visible
+        for _, query in parse_qsl(urlparse(url).query):          # a search page repeats the query it was sent
+            if len(query) > 3:
+                seen = re.sub(re.escape(query), " ", seen, flags=re.I)
+        spots = [[m.start() for m in p.finditer(seen)] for p in sides]
+        if not spots[0] or not spots[1]:
+            return "the page a reader sees does not name both sides"
+        if need in ("form", "starters") and seen is visible and min(abs(x - y) for x in spots[0] for y in spots[1]) > NEAR:
+            return "both sides are named, but never together as one game"
+        return ""
+
+    return missing
 
 
 # ---------------------------------------------------------------------------------------------- readers of structured feeds
@@ -427,7 +477,8 @@ def walk(steps: list[dict], game: dict | None, out, *, keep_going: bool = False,
             raise NotFree(f"NOT_FREE: {why}")
         return body
 
-    attempts = source_cycle.cycle([s["url"] for s in steps], out, find=names_pattern(game), keep_going=keep_going, audit=audit, fetch=free_fetch)
+    attempts = source_cycle.cycle([s["url"] for s in steps], out, find=shows_game(game, (steps[0].get("need", "") if steps else "")),
+                                  keep_going=keep_going, audit=audit, fetch=free_fetch)
     by_url = {s["url"]: s for s in steps}
     facts = []
     for a in attempts:
@@ -473,7 +524,11 @@ def packet_section(by_need: dict, fields, reader: str = "CHATGPT_BROWSING", cap:
              "**Free sources only (owner order).** Every source listed here was read with no payment and no login. Never pay, "
              "subscribe, start a trial, log in or use a key to read a source, and do not read a copy of a paid page from a cache "
              "or an archive. If a source asks for any of these, it has not given the information: note `asked for payment or a "
-             "login` against it and open the next. The same holds for anything a search turns up.", ""]
+             "login` against it and open the next. The same holds for anything a search turns up.", "",
+             "**Posts on X (Twitter).** X (Twitter) refuses every AI reader, so do not open it, a mirror of it or an embedded copy. "
+             "Team news posted there is usually on the club's or league's own site too: look there first. If a fact is only on X, "
+             "name the account and what to look for in the `MISSING` reason, and the owner opens it and pastes the post "
+             "(OWNER-CAPTURE-v1).", ""]
     for need, rows in by_need.items():
         mine = [f for f in (fields or []) if need_of(f) == need]
         lines += [f"**{NEEDS[need]}**" + (f" (FACTS: {', '.join(mine)})" if mine else ""), ""]

@@ -1,6 +1,7 @@
 """SRC-LADDER-v1: live sources are listed in order, asked live, and the next one is tried when one fails."""
 import csv
 import json
+import re
 
 import pytest
 
@@ -53,6 +54,37 @@ def test_the_ladder_runs_from_the_official_feed_to_the_news_search():
     starters = L.ladder("Ice Hockey", "NHL Regular Season", "starters", game=GAME, sources=SOURCES, feeds=FEEDS)
     assert names(starters)[0] == "Goalies" and "prices on the page" in starters[0]["note"] and names(starters)[-1] == "News search"
     assert "League previews" in names(starters)            # no line-up page left: team news names the line-ups
+
+
+def test_the_news_search_names_the_game_and_a_shared_word_does_not_identify_a_side():
+    out = L.ladder("Ice Hockey", "NHL", "availability", game=GAME, sources=SOURCES, feeds=FEEDS)
+    assert out[-1]["url"] == "https://news.example/search?q=Toronto+Maple+Leafs+Florida+Panthers+injury+team+news"
+    assert "starting+lineup" in L.ladder("Ice Hockey", "NHL", "starters", game=GAME, sources=SOURCES, feeds=FEEDS)[-1]["url"]
+    assert L.ladder("Ice Hockey", "NHL", "availability", sources=SOURCES, feeds=FEEDS)[-1]["url"].endswith("?q=injury")   # no game: as listed
+    pattern = re.compile(L.names_pattern(dict(home="RC Toulon", away="Union Bordeaux-Bègles")), re.I)
+    assert pattern.search("Toulon reçoit Bordeaux") and not pattern.search("Toulon and the Rugby Union calendar")
+    mets = re.compile(L.names_pattern(dict(home="New York Mets", away="Philadelphia Phillies")), re.I)
+    assert mets.search("Phillies at Mets") and not mets.search("Phillies at New York Yankees")
+
+
+def test_a_page_counts_only_when_a_reader_would_see_both_sides_of_the_game_together():
+    game = dict(home="Toronto Maple Leafs", away="Florida Panthers")
+    form, out = L.shows_game(game, "form"), L.shows_game(game, "availability")
+    line = "<li>Panthers 16-9-3 at Maple Leafs 11-14-4</li>"
+    hidden = "<script>teams=['Maple Leafs','Panthers']</script><nav data-teams='Maple Leafs Panthers'></nav><p>Scores load shortly.</p>"
+    apart = "<p>Maple Leafs lose again.</p>" + "<p>Other news from around the league today.</p>" * 20 + "<p>Panthers sign a goalie.</p>"
+
+    def missing(test, page, url="https://scores.example/nhl"):
+        import html
+        visible = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1\s*>", " ", page))))
+        return test(url, page, visible)
+
+    assert missing(form, line) == "" and "does not name both sides" in missing(form, hidden)
+    assert "never together" in missing(form, apart) and missing(out, apart) == ""     # an injury list names every side
+    echo = "<title>Toronto Maple Leafs Florida Panthers starting lineup - Search</title><p>No results.</p>"
+    assert missing(form, echo, "https://news.example/search?q=Toronto+Maple+Leafs+Florida+Panthers+starting+lineup") != ""
+    assert missing(form, '{"home": "Toronto Maple Leafs", "pad": "' + "x" * 900 + '", "away": "Florida Panthers"}') == ""   # a data feed
+    assert L.shows_game(dict(home="", away="")) is None
 
 
 def test_a_competition_is_matched_by_its_words_not_by_a_look_alike():
@@ -250,9 +282,15 @@ def test_every_committed_source_and_feed_is_free_and_no_address_carries_a_key():
     paid, feeds, sources = L._read(L.PAID), L._read(L.FEEDS), L._read(L.SOURCES)
     assert paid and all(r["match"] and r["kind"] in ("PAID", "PAID_KEY", "LOGIN") and r["why"] and r["evidence"] for r in paid)
     assert [f["source"] for f in feeds if L.feed_not_free(f, paid)] == []
-    assert [s["source"] for s in sources if L.not_free(s, paid)] == []
+    # A listed source may turn out not to be free later. It then stays in the list as a record and is named in
+    # PAID_SOURCES.csv, which keeps it off every ladder. Nothing else may be left out.
+    out = [s for s in sources if L.not_free(s, paid)]
+    assert all(L.paid_rule(s["url"], paid) for s in out) and [s["url"] for s in out] == ["https://www.statmuse.com/nba/ask/thunder-game-log-2026-27"]
+    nba = L.ladder("Basketball", "NBA", "form")
+    assert "https://www.statmuse.com/nba" in [s["url"] for s in nba] and not any("/ask/" in s["url"] for s in nba)
     section = "\n".join(L.packet_section(L.ladders("Ice Hockey", "NHL", ["season_games"]), ["season_games"]))
     assert "Free sources only (owner order)" in section and "Never pay, subscribe, start a trial, log in or use a key" in section
+    assert "X (Twitter) refuses every AI reader" in section and "OWNER-CAPTURE-v1" in section
 
 
 MESSAGE = """Upcoming Ice Hockey Game: Florida Panthers vs Toronto Maple Leafs, NHL Regular Season,

@@ -52,20 +52,73 @@ or a source named in PAID_SOURCES.csv.
   `cdn.nba.com` returned 403 for their rules file, which blocks every reader.
 - **A real packet.** `one-chat prepare` on a real request printed the ladders and the free-sources rule.
 - **Ladders exist for every sport a card can carry**: between 3 and 9 sources for results and scoring, 1 to 8 for who is
-  out, 1 to 6 for starters, for the ten competitions tested. None of the 169 listed sources or 3 feeds is left out by the
-  free rule.
-- **Tests.** 14 in [ml/tests/test_source_ladder.py](../../../ml/tests/test_source_ladder.py); the full suite passes.
+  out, 1 to 6 for starters, for the ten competitions tested. One of the 169 listed sources is left out by the
+  free rule (the StatMuse answer page, found on 3 December 2026 to ask for an account); the 3 feeds pass.
+- **Tests.** 16 in [ml/tests/test_source_ladder.py](../../../ml/tests/test_source_ladder.py); the full suite passes.
+
+## All-sports live test (3 December 2026)
+
+Owner request: "See if it works for all sports". Run from the cloud session after the owner allowed up to ten listed
+sites per sport.
+
+**Every sport builds a ladder except two.** Basketball, ice hockey, baseball, soccer, cricket, tennis, American football,
+rugby league, rugby union and Australian rules each have sources for results, for who is out and for starters. Handball
+and volleyball have none for results and only the news search for the rest: nothing is listed for them in
+PREGAME_SOURCES.csv. A card in those two sports gets no ladder worth the name until sources are added.
+
+**Who may open what** (74 distinct sources across 14 competitions): rules read for 64; the research chat may open 64,
+the repository agent 64, a script 63. Rules unreadable for ten sources on nine sites (dunksandthrees.com, github.com,
+leagueunlimited.com, www.atptour.com, www.cricketworld.com and www.footballcritic.com answered 403; int.soccerway.com,
+www.itsrugby.co.uk and www.thescore.com could not be reached from the cloud session).
+
+**Walks with real fixtures** (the page must show both sides to a reader):
+
+| Game | Results | Who is out | Starters |
+|---|---|---|---|
+| Florida Panthers at Toronto Maple Leafs, NHL, 3 Dec | third source (feed refused the script; nhl.com scores is drawn by script) | first source (NHL projected line-ups) | first source |
+| Kansas City Chiefs at Los Angeles Rams, NFL, 3 Dec | second source | first source (official injury report) | first source |
+| Union Bordeaux-Bègles at RC Toulon, Top 14, 6 Dec | first source | first source | first source |
+| New York Mets v Philadelphia Phillies, MLB, 20 Sept (off-season now) | first source, values read | not run | first source, values read |
+
+Two clubs that are not a confirmed fixture were also tried, to exercise the fall-through: Arsenal and Chelsea (results at
+the sixth source after one failure, one unreadable rules file and three pages without the pair; injuries at the first),
+Australia and New Zealand cricket (results at the second, injuries at the second, starters exhausted), Celtics and Knicks
+(results at the fourth, injuries only at the news search because the NBA injury report redirects to a host outside the
+allowed list). Rugby league, Australian rules and tennis are out of season, so only their ladders and permissions were tested.
+
+**What the test changed.**
+
+- *A page counted as found when it was not.* Team names in a menu's code, in a script, or in a search page's echo of the
+  query passed the old test (at least three false finds in the first run). A page now counts only when the words a reader sees
+  name both sides, and on a results or line-up page only when the two are printed together (within 400 characters).
+  Words many sides share ("Union", "York", "Rugby") no longer identify a side.
+- *The news search asked for one general word.* It now names the game: both sides and "injury team news" or "starting lineup".
+
+**Source-quality notes for the owner** (nothing changed for these):
+
+- www.foxsports.com and www.nhl.com/scores draw their scores by script, so a plain fetch often sees an empty shell.
+- PhysioRoom's Premier League table was headed "2025/26" on 3 December 2026; check it is the current season before use.
+- The NBA injury report address redirects to www.nba.com.
+
+## Three sources the owner asked about (3 December 2026)
+
+"How about StatMuse, Cricinfo, ESPNcricinfo, Twitter/X for injuries". Each was asked live.
+
+| Source | What it answered | Result |
+|---|---|---|
+| StatMuse | Rules permit every reader. Its league pages (standings, scores) open free. Its question-and-answer pages (`/ask/…`) declare `isAccessibleForFree: false` and show "Keep musing with a free StatMuse account … Get StatMuse+" | The league pages stay on the NBA, NHL, MLB and NFL ladders. The answer pages are named in PAID_SOURCES.csv and left out; the one listed answer page (the NBA game log) stays in PREGAME_SOURCES.csv as a record |
+| ESPNcricinfo | Its robots.txt answered 403, so its rules cannot be read, which blocks every reader (SRC-ALT-v3). The ESPN cricket API host answered the same | Not added. SOURCES.md already records it as "rules unknown". The research chat asks again itself, as SRC-CYCLE-v2 requires, and may get a different answer from where it runs |
+| X (Twitter) | Its rules refuse every AI reader by name, the research chat and the repository agent included | Not on any ladder. SOCIAL-v2 already makes X an owner-capture source and bars mirrors and embedded copies. The chat packet now says so beside the ladders: look on the club's own site first; if a fact is only on X, name the account in the `MISSING` reason and the owner pastes the post |
 
 ## Limits, stated plainly
 
-1. **A script is refused by most sites.** Under SRC-ALT-v3 a script may open a site only if it permits every AI agent name.
-   Most league sites refuse at least one, so `--fetch` will often end `EXHAUSTED`. The research chat and the repository
-   agent are permitted on many more. In practice the chat does most of the reading, from the list in its packet, and a
-   walk that finds nothing hands its refused sources on (see the owner decision below).
+1. **A script is refused by few sites, not most.** The first version of this page said most league sites refuse a
+   script. The all-sports test below disproved that: of 64 sites whose rules could be read, 63 permit the script and one
+   (the NHL score feed) refuses it. The rules of ten sources on nine sites could not be read (403 or no connection), which blocks every reader.
 2. **Values are read automatically from one feed only** (MLB schedule). Every other page is captured for a reader to read.
-3. **Only five hosts were reachable from the cloud session that built this** (the MLB, NHL, ESPN, NBA and TheSportsDB
-   hosts). Every other site shows "its rules could not be read" in a packet made there. A packet made on the owner's
-   computer asks every site.
+3. **The cloud environment reaches 58 hosts** (up to ten per sport, allowed by the owner on 3 December 2026). A site
+   outside that list shows "its rules could not be read" in a packet made there. A packet made on the owner's computer
+   asks every site.
 4. **The paid list is short and partly unverified.** One entry rests on SOURCES.md; six are well-known subscription
    services recorded from their publishers' own descriptions and were not opened from the cloud session. None is in
    PREGAME_SOURCES.csv, so the list today guards against future additions and names what the chat should skip.

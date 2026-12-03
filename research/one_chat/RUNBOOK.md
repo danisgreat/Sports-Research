@@ -182,7 +182,8 @@ when one refuses, fails or does not show the fact, and writes `MISSING` only aft
 - If the repository agent will read the pages, add `--reader CLAUDE_AGENT`: the answers printed are that reader's.
 - To open a game's sources yourself, in order, with every attempt logged:
   `python -m ml source-ladder --sport <sport> --competition <competition> --home <home> --away <away> --start <start> --fetch --out <capture folder>`.
-  A script may open only a site whose rules permit every AI agent name (SRC-ALT-v3), so it is refused more often than the chat.
+  A script may open only a site whose rules permit every AI agent name (SRC-ALT-v3). In the live test of 3 December 2026 that
+  was 63 of the 64 sites whose rules could be read; the NHL score feed refused it.
   When it finds nothing, it prints an **open by hand** list and writes `OPEN_BY_HAND.csv`: the sources it was refused at
   that the repository agent or the research chat may open. Ask the repository agent to open the first (one page), or open
   it in the chat.
