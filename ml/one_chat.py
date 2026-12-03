@@ -1724,6 +1724,10 @@ def main(argv=None):
     prep.add_argument("--out", required=True, type=Path)
     prep.add_argument("--schedules", type=Path)
     prep.add_argument("--first", type=int, default=1)
+    prep.add_argument("--no-live-check", action="store_true",
+                      help="print each game's source ladders without asking the sites live (SRC-LADDER-v1); use when offline")
+    prep.add_argument("--reader", default="CHATGPT_BROWSING", choices=("CHATGPT_BROWSING", "CLAUDE_AGENT"),
+                      help="who will open the pages: the access column of the packet is this reader's (SRC-ALT-v3)")
     reg = sub.add_parser("register-requests", help="register and publish every prepared request in a folder at once")
     reg.add_argument("--folder", required=True, type=Path)
     tpl = sub.add_parser("templates", help="write one ONECHAT_V1 template per sport")
@@ -1772,7 +1776,9 @@ def main(argv=None):
                 print(f"REFUSED {r['card_key'] or r['file']}: {r['reason']}")
             print({k: v for k, v in result.items() if k != "refused"})
         elif args.cmd == "prepare":
-            print(OPS.prepare(args.message, args.mini, args.out, schedules=args.schedules, first=args.first))
+            from ml import source_audit
+            print(OPS.prepare(args.message, args.mini, args.out, schedules=args.schedules, first=args.first,
+                              source_check=None if args.no_live_check else source_audit.audit, reader=args.reader))
         elif args.cmd == "register-requests":
             print(OPS.register_folder(args.folder))
         elif args.cmd == "templates":

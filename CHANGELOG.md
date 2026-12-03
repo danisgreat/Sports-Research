@@ -1,5 +1,19 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 3 December 2026 — SRC-LADDER-v1 (owner orders; added under v30.0, no version change): live sources in order, free sources only
+
+Owner order: "make it so that it goes to live internet sources for information. If one source don't give the information then
+it will go to the next source and so on." [Record](research/verification/framework_change_2026-12-03-2/IMPLEMENTATION.md).
+- `ml source-ladder`: for a game's sport and competition, the ordered live sources for each kind of fact; `--check` asks every
+  site live for each SRC-ALT-v3 reader; `--fetch` opens them in order through `source-cycle` until one names both sides.
+- `research/source_routes/LIVE_FEEDS.csv`: official feeds addressed by the game's date; the MLB schedule feed is read into values.
+- `one-chat prepare` prints each game's ladders in the chat packet, asked live (`--no-live-check`, `--reader`), and writes
+  `SOURCE_LADDER.csv`. No access rule, statistic, selection rule, kit or card format changes (FREEZE-v2 holds).
+- **Free sources only** (second owner order the same day: "It has to be free source and don't need to pay for access"). A ladder lists only
+  sources read with no payment, login or key: feeds marked `FREE_NO_KEY`, listed sources with a free `retrieval` record, and
+  nothing named in the new `research/source_routes/PAID_SOURCES.csv`. During `--fetch` a pay or login wall is logged as
+  `NOT_FREE` and the next source is opened. The chat packet carries the same rule. All 169 listed sources and 3 feeds pass.
+
 ## 3 December 2026 — v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6: the audit's improvements
 
 Owner order: implement the improvements of the [audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md).
