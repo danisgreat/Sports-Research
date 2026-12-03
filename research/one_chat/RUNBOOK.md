@@ -171,3 +171,22 @@ Owner order of 3 December 2026, from the [audit of 3 December 2026](../verificat
 - **FREEZE-v2.** No statistical, selection, kit or card-format change until 100 RANK-v6 picks have settled; proposals run as
   shadows. At 100 picks the owner reviews the constants, the suspended cells and the v30.0 hypotheses.
 
+## 9. Live sources in order (SRC-LADDER-v1, owner order of 3 December 2026)
+
+`one-chat prepare` now also prints, for every game, the live sources to open for each kind of fact, in order, and writes them
+to `SOURCE_LADDER.csv` in the game's folder. It asks every listed site at that moment whether the research chat may open the
+page (robots.txt is read; no page is opened) and prints each answer. The chat opens the first source and moves to the next
+when one refuses, fails or does not show the fact, and writes `MISSING` only after the last.
+
+- Offline, add `--no-live-check`: the lists are printed with "not asked".
+- If the repository agent will read the pages, add `--reader CLAUDE_AGENT`: the answers printed are that reader's.
+- To open a game's sources yourself, in order, with every attempt logged:
+  `python -m ml source-ladder --sport <sport> --competition <competition> --home <home> --away <away> --start <start> --fetch --out <capture folder>`.
+  A script may open only a site whose rules permit every AI agent name (SRC-ALT-v3), so it is refused more often than the chat.
+- **Free sources only** (owner order of 3 December 2026). Every source printed was read with no payment and no login, and the
+  packet tells the chat never to pay, subscribe, start a trial, log in or use a key: a source that asks for one has not given
+  the information, and the chat opens the next. If you meet a paid source, add it to
+  `research/source_routes/PAID_SOURCES.csv` so it is never listed.
+- A competition with a thin list gets better by adding rows to `research/source_routes/PREGAME_SOURCES.csv`
+  ([how](../source_routes/README.md)).
+

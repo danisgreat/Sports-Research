@@ -26,10 +26,16 @@ class _CheckedRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch_bytes(url: str, *, user_agent: str = source_audit.UA, timeout: int = 45) -> bytes:
-    """Check the exact path before opening it; check redirect destinations before following them."""
+def fetch(url: str, *, user_agent: str = source_audit.UA, timeout: int = 45) -> tuple[bytes, str]:
+    """Check the exact path before opening it; check redirect destinations before following them. Returns the page and
+    the address it finally came from, so a caller can see a redirect to a sign-in or subscription page."""
     ensure_allowed(url)
     request = urllib.request.Request(url, headers={"User-Agent": user_agent})
     response = urllib.request.build_opener(_CheckedRedirect()).open(request, timeout=timeout)
     with response:
-        return response.read()
+        return response.read(), response.geturl()
+
+
+def fetch_bytes(url: str, *, user_agent: str = source_audit.UA, timeout: int = 45) -> bytes:
+    """The page alone (see ``fetch``)."""
+    return fetch(url, user_agent=user_agent, timeout=timeout)[0]

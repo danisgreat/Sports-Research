@@ -1,0 +1,4 @@
+sport,competition,need,source,holds,url,parser,cost,note
+Baseball,MLB,starters,MLB Stats API schedule (official feed),"probable pitchers, records and game status","https://statsapi.mlb.com/api/v1/schedule?sportId=1&date={date_us}&hydrate=probablePitcher,team",mlb_schedule,FREE_NO_KEY,"one call per game only (BULK-v1: individual, non-bulk use)"
+Baseball,MLB,form,MLB Stats API schedule (official feed),"the day's games, records and game status","https://statsapi.mlb.com/api/v1/schedule?sportId=1&date={date_us}&hydrate=probablePitcher,team",mlb_schedule,FREE_NO_KEY,"one call per game only (BULK-v1: individual, non-bulk use)"
+Ice Hockey,NHL,form,NHL score feed (official feed),"the day's games, records and game state",https://api-web.nhle.com/v1/score/{date_us},,FREE_NO_KEY,the feed also names odds partners: read only the sporting fields

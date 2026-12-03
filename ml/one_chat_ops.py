@@ -43,6 +43,7 @@ ENDPOINTS = {
 NUM = r"([+\-−]?\d+(?:\.\d+)?)"
 REPORT_FIELDS = ("game", "card_key", "status", "detail")
 DATA_PACK = "DATA_PACK.csv"   # v30.0: published beside the registered request, so a card can cite it in FACTS
+SOURCE_LADDER = "SOURCE_LADDER.csv"   # SRC-LADDER-v1: the game's live sources in order, with each site's answer (a working file)
 SCHEDULES = "research/one_chat/SCHEDULE_SOURCES.csv"   # competition,schedule_source: one official schedule page per competition
 SEPARATOR = re.compile(r"^\s*[-_=*~.]{3,}\s*$")
 PLACEHOLDER = re.compile(r"\b(Team|Player) [AB]\b|\bX\.X\b|Day Month Year|Time AM/PM|\bCompetition,")
@@ -300,7 +301,9 @@ def skeleton(key: str, game: dict, contracts: list[dict]) -> str:
     return f"<!-- BEGIN ONECHAT_V1 {key} -->\n" + "\n".join(body) + f"\n<!-- END ONECHAT_V1 {key} -->\n"
 
 
-def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
+def prepare(message, mini: str, out, *, schedules=None, first: int = 1, source_check=None, reader: str = "CHATGPT_BROWSING") -> dict:
+    """``source_check`` (SRC-LADDER-v1) is the live access check for each game's source ladders, normally
+    ``source_audit.audit``; None prints the ladders unchecked (no network is used)."""
     out = Path(out)
     if out.exists():
         raise O.OneChatError(f"{out} already exists")
@@ -357,6 +360,13 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
         (folder / "SKELETON.md").write_text(skeleton(key, game, contracts), encoding="utf-8")
         (folder / DATA_PACK).write_bytes(O.csv_bytes(D.PACK_FIELDS, packs[key]["rows"]))
     ordered = sorted(games, key=lambda g: O.T.clock(g[1]["scheduled_start"], "scheduled_start"))
+    # SRC-LADDER-v1 (owner order, 3 December 2026): each game's live sources, in the order to open them, asked live once.
+    from ml import source_ladder as L
+    plans = {key: L.ladders(game["sport"], game["competition"], O.required_facts(game["sport"]), game=game) for key, game, _, _ in games}
+    if source_check is not None:
+        L.check([s for plan in plans.values() for steps in plan.values() for s in steps], source_check)
+    for key, plan in plans.items():
+        (out / key / SOURCE_LADDER).write_bytes(O.csv_bytes(L.STEP_FIELDS, L.rows_for_csv(plan)))
     packet = [f"# Chat packet {mini}: {len(ordered)} games", "",
               "Follow ONE_CHAT_BRIEF_v30.0.md from the repository's main branch. Work the games in the order below (earliest start first).",
               "Each game has a repository data pack and, where the repository holds the competition, a reference probability for each line: start from it and move it only with sourced research.",
@@ -368,6 +378,7 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1) -> dict:
         kit = kit_row_note(game["sport"], game["competition"])
         packet += [f"## {key} · {game['home']} v {game['away']} · {game['competition']} · {game['scheduled_start']}", "",
                    *([kit, ""] if kit else []), *packs[key]["text"], "",
+                   *L.packet_section(plans[key], O.required_facts(game["sport"]), reader),
                    "Request as sent:", "", "```text", payload["REQUEST.txt"].decode("utf-8").rstrip("\n"), "```", "",
                    "Card skeleton:", "", "```text", skeleton(key, game, contracts).rstrip("\n"), "```", ""]
     (out / "CHAT_PACKET.md").write_text("\n".join(packet), encoding="utf-8")
