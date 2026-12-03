@@ -27,6 +27,15 @@ In-sample replay on the record (an upper bound, because the constants were estim
 490 historical top-two picks with a stated probability, which won 69.0% (62.5% to 74.8%) at a mean calibrated chance of 0.660;
 the 244 below the floor won 52.0% and the 30 in suspended cells 33.3%.
 
+## Review fixes before release (Codex review of PR #21)
+
+- **The hockey reference counted the deciding goal twice.** The NHL history holds final scores, which include the overtime or
+  shootout goal, and the kit's hockey engine adds that goal again. The hockey centre is now built from regulation scores. Walked
+  forward over 334 NHL games, the reference gives Over 5.5 0.543 against 0.557 observed and Over 6.5 0.438 against 0.440 (before
+  the fix: 0.568 against 0.539 and 0.463 against 0.438). Fixed before any request used the reference, so nothing frozen changes.
+- **The retired five-lane loader** compared a pinned v24.15 kit with the current kit. It now verifies a v24.15 pin against the
+  byte-identical copy in `ml/kit/legacy/`. No retained event was affected.
+
 ## Built differently from the audit, and why
 
 - **The shrink factor.** The audit suggested about 0.4, read from the slope of rows stated below 0.65. That subset is selected on

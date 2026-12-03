@@ -204,3 +204,14 @@ def test_rank_v6_shrinks_an_anchored_line_toward_its_own_record():
     q = R6.calibrated(0.80, "Soccer", "PERIOD", "OVER", "0.5", t)
     assert q == pytest.approx(0.7586 + 0.40 * (0.80 - 0.7586), abs=1e-4) and q >= t["constants"]["MIN_Q"]
     assert R6.calibrated(0.80, "Basketball", "TOTAL", "OVER", "212.5", t) == pytest.approx(0.5 + 0.74 * 0.30)
+
+
+def test_the_hockey_reference_uses_regulation_scores_so_the_deciding_goal_counts_once():
+    """Codex review of PR #21: final NHL scores already carry the overtime or shootout goal, which the kit adds again."""
+    prior = [dict(r, hs=3.0, as_=3.0, reg_hs=2.5, reg_as=2.5) for r in _games(120, "Ice Hockey/TEST")]
+    final = [dict(r, hs=3.0, as_=3.0) for r in _games(120, "Ice Hockey/TEST")]
+    assert D.centre_v2(prior, "A", "B", "Ice Hockey")["total"] == pytest.approx(5.0)
+    assert D.centre_v2(final, "A", "B", "Ice Hockey")["total"] == pytest.approx(6.0)
+    # Points sports keep their final scores (basketball overtime is part of the score the centre should predict).
+    assert D.centre_v2([dict(r, reg_hs=1.0, reg_as=1.0) for r in _games(120)], "A", "B", "Basketball")["total"] > 150
+

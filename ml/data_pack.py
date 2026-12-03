@@ -142,6 +142,11 @@ def centre_v2(prior: list[dict], home: str, away: str, sport: str, season_start:
     form (audit of 3 December 2026). Goal and run sports keep TEAM-CENTRE-v1 (average of own attack and opponent
     defence, five-game shrink), which was the better form there. The league average is the current season's once it holds
     150 games (scoring levels move between seasons), else the last 2,000 games'; the home edge uses the last 2,000 games."""
+    if sport == "Ice Hockey":
+        # The kit's hockey engine takes regulation scoring rates and adds the deciding overtime or shootout goal itself, so
+        # final scores (which already carry that goal) would count it twice: about 0.21 goals a game in the NHL, which put
+        # the reference's Over 5.5 three points high (Codex review of PR #21, confirmed walking forward over 336 games).
+        prior = [dict(r, hs=r["reg_hs"], as_=r["reg_as"]) if "reg_hs" in r else r for r in prior]
     recent = prior[-2000:]
     season = [r for r in prior if season_start and r["date"] >= season_start]
     base = season if len(season) >= 150 else recent
@@ -319,7 +324,24 @@ def history() -> list[dict]:
     sig = _signature([root / "research/bulk_history/soccer/MATCHES.csv", root / "research/learning_store/EVENTS.csv",
                       root / "research/learning_store/RESULTS.csv", root / "research/bulk_history/cricket/v24.15/INNINGS.csv"])
     if _CACHE.get("history_sig") != sig:
-        _CACHE["history"], _CACHE["history_sig"] = TS.history(root)[0], sig
+        rows = TS.history(root)[0]
+        # Regulation scores, where the store has them (ice hockey: the kit adds the overtime or shootout goal itself).
+        reg = {}
+        results = root / "research/learning_store/RESULTS.csv"
+        if results.exists():
+            import csv
+            with results.open(newline="", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if r["event_uid"] not in reg or int(r["revision"]) > reg[r["event_uid"]][0]:
+                        reg[r["event_uid"]] = (int(r["revision"]), r["reg_hs"], r["reg_as"])
+        for r in rows:
+            found = reg.get(r["event_id"])
+            try:
+                r["reg_hs"], r["reg_as"] = float(found[1]), float(found[2])
+            except (TypeError, ValueError):     # no row, or a regulation score NOT_OBSERVED: keep the final only
+                r.pop("reg_hs", None)
+                r.pop("reg_as", None)
+        _CACHE["history"], _CACHE["history_sig"] = rows, sig
     return _CACHE["history"]
 
 

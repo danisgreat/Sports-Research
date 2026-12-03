@@ -119,16 +119,21 @@ def load(folder, root=ROOT):
                            competition=e["competition"], native_event_id=e["native_event_id"], game_number=e["game_number"])
     if expected != e["event_key"] or not re.fullmatch(r"LOCAL-[A-Z0-9]+-G[0-9]{4,}", e["local_key"]):
         raise X.ExternalError("manifest event/local identity mismatch")
+    from ml.kit import sr_kit as K
+    from ml.kit.legacy import sr_kit_v24_15 as K2415
     for art in read(folder / "ARTIFACTS.csv", ART_FIELDS):
         path = contained(root, art["path"])
+        # KIT-v2 (v30.0): an event pinned to the v24.15 kit reads the byte-identical frozen copy, not the current kit.
+        if art["role"] == "kit" and art["path"] == "ml/kit/sr_kit.py" and art["sha256"] == artifact_sha(Path(K2415.__file__).read_bytes()):
+            path = Path(K2415.__file__)
         if not path.is_file() or artifact_sha(path.read_bytes()) != art["sha256"]:
             raise X.ExternalError(f"stale or missing pinned artifact {art['path']}")
         committed = subprocess.run(["git", "show", e["commit"] + ":" + art["path"]], cwd=root, capture_output=True)
         if committed.returncode or artifact_sha(committed.stdout) != art["sha256"]:
             raise X.ExternalError(f"artifact is not present unchanged at pinned commit: {art['path']}")
         if art["role"] == "kit":
-            from ml.kit import sr_kit as K
-            if art["sha256"] != K.file_sha256(): raise X.ExternalError("pinned kit differs from the runtime used for verification")
+            if art["sha256"] not in (K.file_sha256(), K2415.file_sha256()):
+                raise X.ExternalError("pinned kit differs from the runtime used for verification")
     return e
 
 
