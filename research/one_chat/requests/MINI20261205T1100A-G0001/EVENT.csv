@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:basketball:nba:atl-hawks:phi-76ers:2026-12-06T0000Z,Basketball,NBA,ATL Hawks,PHI 76ers,2026-12-06T11:00:00+11:00,https://www.nba.com/schedule

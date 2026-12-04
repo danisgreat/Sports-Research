@@ -1,0 +1,38 @@
+card_key,side,field,value,basis
+MINI20261205T1100A-G0001,GAME,pack_status,STALE,latest Basketball/NBA game held: 2026-11-29; game date 2026-12-05
+MINI20261205T1100A-G0001,GAME,history_competition,Basketball/NBA,the repository history this pack reads
+MINI20261205T1100A-G0001,GAME,league_score_per_team_game,112.833,Basketball/NBA: this season's 296 games
+MINI20261205T1100A-G0001,HOME,team,Atlanta Hawks,Basketball/NBA history name for 'ATL Hawks'
+MINI20261205T1100A-G0001,HOME,season_games,19,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,HOME,season_score_for_pg,115.947,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,HOME,season_score_against_pg,111.842,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,HOME,last5_score_for_pg,110.8,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last5_score_against_pg,100.0,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last10_score_for_pg,116.1,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last10_score_against_pg,110.8,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last20_score_for_pg,116.0,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last20_score_against_pg,113.4,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,rest_days,6,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,back_to_back,NO,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,HOME,last_game_date,2026-11-29,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,team,Philadelphia 76ers,Basketball/NBA history name for 'PHI 76ers'
+MINI20261205T1100A-G0001,AWAY,season_games,21,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,AWAY,season_score_for_pg,113.81,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,AWAY,season_score_against_pg,112.571,Basketball/NBA games dated before 2026-12-05; season from 2026-10-20
+MINI20261205T1100A-G0001,AWAY,last5_score_for_pg,111.6,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last5_score_against_pg,115.8,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last10_score_for_pg,116.9,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last10_score_against_pg,117.7,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last20_score_for_pg,114.2,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last20_score_against_pg,113.2,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,rest_days,7,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,back_to_back,NO,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,AWAY,last_game_date,2026-11-28,Basketball/NBA games dated before 2026-12-05
+MINI20261205T1100A-G0001,GAME,reference_mean_home,115.997,"TEAM-CENTRE-v2 (ADDITIVE_K10), home n 20, away n 20"
+MINI20261205T1100A-G0001,GAME,reference_mean_away,113.314,"TEAM-CENTRE-v2 (ADDITIVE_K10), home n 20, away n 20"
+MINI20261205T1100A-G0001,GAME,reference_total,229.311,"TEAM-CENTRE-v2 (ADDITIVE_K10), home n 20, away n 20"
+MINI20261205T1100A-G0001,GAME,reference_margin,2.683,"TEAM-CENTRE-v2 (ADDITIVE_K10), home n 20, away n 20"
+MINI20261205T1100A-G0001,GAME,reference_p_L1_HOME,0.599,given a decision; kit arithmetic on the reference centre
+MINI20261205T1100A-G0001,GAME,reference_p_L1_AWAY,0.401,given a decision; kit arithmetic on the reference centre
+MINI20261205T1100A-G0001,GAME,reference_p_L2_OVER,0.5865,given a decision; kit arithmetic on the reference centre
+MINI20261205T1100A-G0001,GAME,reference_p_L2_UNDER,0.4135,given a decision; kit arithmetic on the reference centre
