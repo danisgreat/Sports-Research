@@ -1417,6 +1417,7 @@ Traps found and handled while building the ODI International files:
 
 | Source | State on 2026-09-28 |
 |---|---|
+| **Re-test 4 December 2026** (43 rows of PREGAME_SOURCE_REJECTIONS.csv; [report](research/verification/source_retest_2026-12-04-1/REPORT.md)) | **FanGraphs** now opens to a plain fetch and is a permitted source again. **Baseball-Reference** permits the chat and the agent readers (a script is refused) and its 2026 team statistics page is a permitted source. NBAstuffer, Warren Nolan, hokej.cz, the NHL stats API, Baseball Data (Japan), Core Tennis and Asia-Basket are permitted too. Natural Stat Trick refuses every reader; Proballers, Bart Torvik and HockeyDB return 403 to the agent's reader; the ITF site has moved to `www.world.tennis` (not tested). The other rows of this table were not re-tested on that day |
 | Fangraphs, Baseball-Reference, Pro-Football-Reference, College Football Reference, Stathead, FBref, BDFutbol, kicker, Natural Stat Trick | HTTP 403 (Cloudflare), even through the proxy (Baseball-, Pro-Football- and College Football Reference, BDFutbol and kicker re-tested 2026-09-30). WorldFootball and RealGM **reopened** on 2026-09-30 with a browser user-agent (§3.13) |
 | Sofascore API | 403 |
 | NBA CDN JSON | 403 |

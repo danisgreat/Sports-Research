@@ -1,0 +1,68 @@
+sport,scope,source,url,host,status_last_recorded,checked_at
+Cricket,All,Cricket Archive,https://cricketarchive.com/,cricketarchive.com,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Soccer,All,Understat,https://understat.com/league/EPL,understat.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,All,Club Elo,http://clubelo.com/,clubelo.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,International,World Football Elo,https://www.eloratings.net/,www.eloratings.net,NO_RULES_FILE,2026-11-08T23:49:56+00:00
+Soccer,All,FCTables,https://www.fctables.com/,www.fctables.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,All,Transfermarkt,https://www.transfermarkt.com/premier-league/verletztespieler/wettbewerb/GB1,www.transfermarkt.com,ALLOWED,2026-11-08T23:49:56+00:00
+Soccer,All,Playmaker Stats,https://www.playmakerstats.com/,www.playmakerstats.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,All,ZeroZero,https://www.zerozero.pt/,www.zerozero.pt,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,All,National Football Teams,https://www.national-football-teams.com/,www.national-football-teams.com,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Soccer,All,football-data.co.uk (results only),https://www.football-data.co.uk/data.php,www.football-data.co.uk,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Soccer,All,WorldFootball,https://www.worldfootball.net/,www.worldfootball.net,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Soccer,China,CSL,https://www.csl-china.com/,www.csl-china.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,China,DongQiuDi,https://www.dongqiudi.com/,www.dongqiudi.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+Soccer,Korea,K League Data Portal,https://data.kleague.com/,data.kleague.com,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Soccer,Mexico,Liga MX,https://ligamx.net/,ligamx.net,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+American Football,NFL,rbsdm,https://rbsdm.com/stats/stats/,rbsdm.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+American Football,NFL,Pro Football Reference,https://www.pro-football-reference.com/years/2026/,www.pro-football-reference.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+American Football,CFL,CFLdb,https://cfldb.ca/,cfldb.ca,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Weather,All,Meteostat,https://meteostat.net/en/station/94868,meteostat.net,ALLOWED,2026-11-08T23:49:56+00:00
+Weather,Global,AccuWeather,https://www.accuweather.com/,www.accuweather.com,RULES_UNKNOWN,2026-11-08T23:49:56+00:00
+News,All,AP News,https://apnews.com/hub/sports,apnews.com,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+News,All,Yahoo Sports,https://sports.yahoo.com/,sports.yahoo.com,BLOCKED_FOR_AI,2026-11-08T23:49:56+00:00
+Basketball,Philippines PBA,Rappler PBA,https://www.rappler.com/sports/basketball/pba/,www.rappler.com,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Basketball,France LNB,LNB,https://www.lnb.fr/elite,www.lnb.fr,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Basketball,Turkey BSL,TBF,https://www.tbf.org.tr/,www.tbf.org.tr,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Basketball,Japan B.League,tryhoop,https://tryhoop.com/,tryhoop.com,ALLOWED,2026-11-08T23:52:53+00:00
+Ice Hockey,NHL,PuckPedia,https://puckpedia.com/injuries,puckpedia.com,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Ice Hockey,All leagues,Eurohockey,https://www.eurohockey.com/,www.eurohockey.com,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Ice Hockey,IIHF,IIHF,https://www.iihf.com/en/events,www.iihf.com,NO_RULES_FILE,2026-11-08T23:52:53+00:00
+Tennis,ATP,Pro Tennis Live,https://www.protennislive.com/,www.protennislive.com,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Tennis,ATP/WTA,Tennis Live,https://www.tennislive.net/,www.tennislive.net,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Cricket,Associates,CricClubs,https://cricclubs.com/,cricclubs.com,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Soccer,Germany,kicker,https://www.kicker.de/bundesliga/startseite,www.kicker.de,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Soccer,All,Transfermarkt (co.uk),https://www.transfermarkt.co.uk/,www.transfermarkt.co.uk,ALLOWED,2026-11-08T23:52:53+00:00
+Soccer,All,Sofascore,https://www.sofascore.com/,www.sofascore.com,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Soccer,All,SoccerStats,https://www.soccerstats.com/,www.soccerstats.com,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Soccer,All,BeSoccer,https://www.besoccer.com/,www.besoccer.com,RULES_UNKNOWN,2026-11-08T23:52:53+00:00
+Rugby Union,All,Rugby Database,https://www.rugbydatabase.co.nz/,www.rugbydatabase.co.nz,BLOCKED_FOR_AI,2026-11-08T23:52:53+00:00
+Basketball,Used in past logs,www.basketball-reference.com,https://www.basketball-reference.com/,www.basketball-reference.com,BLOCKED_FOR_AI:37,2026-11-09
+Basketball,Used in past logs,www.espn.com,https://www.espn.com/,www.espn.com,BLOCKED_FOR_AI:69,2026-11-09
+Baseball,Used in past logs,www.koreabaseball.com,https://www.koreabaseball.com/,www.koreabaseball.com,BLOCKED_FOR_AI:46,2026-11-09
+Tennis,Used in past logs,tennis.com,https://tennis.com/,tennis.com,BLOCKED_FOR_AI:1,2026-11-09
+Tennis,Used in past logs,www.tennis.com,https://www.tennis.com/,www.tennis.com,BLOCKED_FOR_AI:29,2026-11-09
+Basketball,Used in past logs,basketball.realgm.com,https://basketball.realgm.com/,basketball.realgm.com,BLOCKED_FOR_AI:24,2026-11-09
+Soccer,Used in past logs,www.besoccer.com,https://www.besoccer.com/,www.besoccer.com,RULES_UNKNOWN:9,2026-11-09
+Soccer,Used in past logs,fbref.com,https://fbref.com/,fbref.com,RULES_UNKNOWN:12,2026-11-09
+Basketball,Used in past logs,site.web.api.espn.com,https://site.web.api.espn.com/,site.web.api.espn.com,RULES_UNKNOWN:23,2026-11-09
+Cricket,Used in past logs,www.reuters.com,https://www.reuters.com/,www.reuters.com,BLOCKED_FOR_AI:28,2026-11-09
+Cricket,Used in past logs,www.cricbuzz.com,https://www.cricbuzz.com/,www.cricbuzz.com,BLOCKED_FOR_AI:36,2026-11-09
+Cricket,Used in past logs,www.pcb.com.pk,https://www.pcb.com.pk/,www.pcb.com.pk,RULES_UNKNOWN:12,2026-11-09
+Basketball,Used in past logs,basketballstats.net,https://basketballstats.net/,basketballstats.net,RULES_UNKNOWN:10,2026-11-09
+Basketball,Used in past logs,www.sofascore.com,https://www.sofascore.com/,www.sofascore.com,RULES_UNKNOWN:21,2026-11-09
+Ice Hockey,Used in past logs,hokej.cz,https://hokej.cz/,hokej.cz,RULES_UNKNOWN:1,2026-11-09
+Baseball,Used in past logs,www.yagoonara.com,https://www.yagoonara.com/,www.yagoonara.com,BLOCKED_FOR_AI:10,2026-11-09
+Ice Hockey,Used in past logs,www.hockey-reference.com,https://www.hockey-reference.com/,www.hockey-reference.com,BLOCKED_FOR_AI:9,2026-11-09
+Cricket,Used in past logs,www.abc.net.au,https://www.abc.net.au/,www.abc.net.au,BLOCKED_FOR_AI:12,2026-11-09
+Soccer,Used in past logs,www.weltfussball.de,https://www.weltfussball.de/,www.weltfussball.de,BLOCKED_FOR_AI:9,2026-11-09
+Basketball,Used in past logs,nba.com,https://nba.com/,nba.com,BLOCKED_FOR_AI:1,2026-11-09
+Soccer,Used in past logs,footystats.org,https://footystats.org/,footystats.org,RULES_UNKNOWN:12,2026-11-09
+Soccer,Used in past logs,www.soccerstats.com,https://www.soccerstats.com/,www.soccerstats.com,RULES_UNKNOWN:5,2026-11-09
+Rugby Union,Used in past logs,www.skysports.com,https://www.skysports.com/,www.skysports.com,BLOCKED_FOR_AI:11,2026-11-09
+Basketball,Used in past logs,www.cbssports.com,https://www.cbssports.com/,www.cbssports.com,BLOCKED_FOR_AI:11,2026-11-09
+Basketball,Used in past logs,www.wnba.com,https://www.wnba.com/,www.wnba.com,BLOCKED_FOR_AI:27,2026-11-09
+Baseball,Used in past logs,api.open-meteo.com,https://api.open-meteo.com/,api.open-meteo.com,BLOCKED_FOR_AI:16,2026-11-09
+Ice Hockey,Used in past logs,www.hc-olomouc.cz,https://www.hc-olomouc.cz/,www.hc-olomouc.cz,BLOCKED_FOR_AI:2,2026-11-09
+Baseball,Used in past logs,www.yna.co.kr,https://www.yna.co.kr/,www.yna.co.kr,BLOCKED_FOR_AI:10,2026-11-09
+Cricket,Used in past logs,crex.com,https://crex.com/,crex.com,BLOCKED_FOR_AI:2,2026-11-09

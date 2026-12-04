@@ -1,5 +1,18 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 4 December 2026 — rejected sources re-tested (owner request; no version change)
+
+Owner request: "Reevaluate the blocked or failing websites and see if they're good enough this time and if so change this list."
+[Record](research/verification/source_retest_2026-12-04-1/REPORT.md).
+- 43 of the 110 re-testable rows of `PREGAME_SOURCE_REJECTIONS.csv` were asked again live, for every reader. The cloud
+  environment refused to allow more sites, so 67 rows were not reached and keep their November answer.
+- 8 rows were good enough and moved to `PREGAME_SOURCES.csv` as 10 rows (169 → 179): NBAstuffer, FanGraphs, Warren Nolan,
+  hokej.cz (2), NHL stats API, Baseball-Reference 2026 team statistics, Baseball Data (Japan), Core Tennis, Asia-Basket.
+  Five of them are read only by the chat or the agent (`RENDERER_ONLY`); a script is refused there and hands them on.
+- 35 rows stay rejected with the reason found on 4 December 2026 (124 → 116 rows). Hashtag Basketball is now recorded as a
+  prohibited fantasy service. The NHL schedule feed stays out because every game record carries betting odds.
+- No access rule, statistic, selection rule, kit or card format changes (FREEZE-v2 holds). No code changes.
+
 ## 3 December 2026 — SRC-LADDER-v1 (owner orders; added under v30.0, no version change): live sources in order, free sources only
 
 Owner order: "make it so that it goes to live internet sources for information. If one source don't give the information then
