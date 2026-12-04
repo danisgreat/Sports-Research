@@ -1,5 +1,19 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 4 December 2026 — rejected sources re-tested, second pass (owner request; no version change)
+
+Owner request: "merge it and try the remaining 67 again."
+[Record](research/verification/source_retest_2026-12-04-2/REPORT.md).
+- 61 of the 67 rows not reached in the first pass were asked again live, for every reader. The cloud environment would not
+  allow six sites (Cricbuzz, Reuters, both Transfermarkt addresses, AP News, Yonhap); those rows keep their November answer.
+- 8 rows were good enough. `PREGAME_SOURCES.csv` gains 8 rows (179 → 187): Basketball-Reference NBA 2026-27 season page,
+  Hockey-Reference NHL 2026-27 standings, CBS Sports NBA and NHL injury tables, National Football Teams, HC Olomouc, CREX,
+  WNBA standings. All are read only by the chat or the agent (`RENDERER_ONLY`); a script is refused there and hands them on.
+  The `hokej.cz` row is closed: that address now redirects to the listed `www.hokej.cz`.
+- 53 rows stay rejected with the reason found on 4 December 2026 (116 → 108 rows). Yahoo Sports stays out because its game
+  cards carry point spreads and over/unders; football-data.co.uk and basketballstats.net are betting-data sites.
+- No access rule, statistic, selection rule, kit or card format changes (FREEZE-v2 holds). No code changes.
+
 ## 4 December 2026 — rejected sources re-tested (owner request; no version change)
 
 Owner request: "Reevaluate the blocked or failing websites and see if they're good enough this time and if so change this list."

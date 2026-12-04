@@ -72,11 +72,19 @@ Evidence: [sweep report](../verification/source_sweep_2026-11-09-2/REPORT.md).
 At the owner's request the rejected sources were asked again, live. 43 of the 110 re-testable rows were reached; the cloud environment refused to allow more sites, so 67 rows keep their November answer ([list](../verification/source_retest_2026-12-04-1/NOT_YET_RETESTED.csv)).
 - 8 rejected rows were good enough and moved to PREGAME_SOURCES.csv as 10 rows: NBAstuffer, FanGraphs, Warren Nolan, hokej.cz (2), NHL stats API, Baseball-Reference (MLB 2026 team statistics), Baseball Data (Japan), Core Tennis, Asia-Basket.
 - 35 rows stay rejected, each with the reason found on 4 December 2026.
-- PREGAME_SOURCES.csv now has 179 rows; PREGAME_SOURCE_REJECTIONS.csv has 116.
+- After this pass PREGAME_SOURCES.csv had 179 rows and PREGAME_SOURCE_REJECTIONS.csv had 116.
 
 **Rows read only by the chat or the agent.** Five of the new rows have `retrieval` = `RENDERER_ONLY` and `access_status` = `BLOCKED_FOR_AI`. The site's rules permit the chat and the agent readers (ChatGPT-User, Claude-User) and refuse a script. `access_status` records the answer for a script; the row's `retrieval_note` names the readers that are permitted. A source walk is a script: it is refused at these rows and lists them in `OPEN_BY_HAND.csv`.
 
 Evidence: [re-test report](../verification/source_retest_2026-12-04-1/REPORT.md).
+
+**Second pass, the same day.** The owner asked for the 67 unreached rows to be tried again. Asked in small groups, the cloud environment allowed the sites of 61 of them; it would not allow six sites (Cricbuzz, Reuters, both Transfermarkt addresses, AP News, Yonhap), whose rows keep their November answer ([list](../verification/source_retest_2026-12-04-2/NOT_RETESTED.csv)).
+- 8 rejected rows were good enough: Basketball-Reference (NBA 2026-27 season page), Hockey-Reference (NHL 2026-27 standings), CBS Sports (NBA and NHL injury tables), National Football Teams, HC Olomouc, CREX and the WNBA standings joined PREGAME_SOURCES.csv as 8 rows; the `hokej.cz` row was closed because that address now redirects to the listed `www.hokej.cz`.
+- All 8 new rows are read only by the chat or the agent (`RENDERER_ONLY`). The WNBA page permits the agent reader only.
+- 53 rows stay rejected, each with the reason found on 4 December 2026. Four of them (CricketArchive, CricClubs, ABC, Sky Sports) now permit the agent's reader by their rules, but the page could not be read in that session.
+- PREGAME_SOURCES.csv now has 187 rows; PREGAME_SOURCE_REJECTIONS.csv has 108.
+
+Evidence: [second-pass report](../verification/source_retest_2026-12-04-2/REPORT.md).
 
 
 ## Field-tested follow-up and coverage guide ·9 November 2026
