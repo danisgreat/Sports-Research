@@ -67,6 +67,18 @@ Prompt 1 reads both CSVs for the card's sport, after this catalogue's competitio
 Evidence: [sweep report](../verification/source_sweep_2026-11-09-2/REPORT.md).
 
 
+## Re-test of rejected sources ·4 December 2026
+
+At the owner's request the rejected sources were asked again, live. 43 of the 110 re-testable rows were reached; the cloud environment refused to allow more sites, so 67 rows keep their November answer ([list](../verification/source_retest_2026-12-04-1/NOT_YET_RETESTED.csv)).
+- 8 rejected rows were good enough and moved to PREGAME_SOURCES.csv as 10 rows: NBAstuffer, FanGraphs, Warren Nolan, hokej.cz (2), NHL stats API, Baseball-Reference (MLB 2026 team statistics), Baseball Data (Japan), Core Tennis, Asia-Basket.
+- 35 rows stay rejected, each with the reason found on 4 December 2026.
+- PREGAME_SOURCES.csv now has 179 rows; PREGAME_SOURCE_REJECTIONS.csv has 116.
+
+**Rows read only by the chat or the agent.** Five of the new rows have `retrieval` = `RENDERER_ONLY` and `access_status` = `BLOCKED_FOR_AI`. The site's rules permit the chat and the agent readers (ChatGPT-User, Claude-User) and refuse a script. `access_status` records the answer for a script; the row's `retrieval_note` names the readers that are permitted. A source walk is a script: it is refused at these rows and lists them in `OPEN_BY_HAND.csv`.
+
+Evidence: [re-test report](../verification/source_retest_2026-12-04-1/REPORT.md).
+
+
 ## Field-tested follow-up and coverage guide ·9 November 2026
 
 The [follow-up report](../verification/source_sweep_2026-11-09-1/REPORT.md) supplements the R4 sweep with 43 field/index observations across all ten sports, 64 additional explicit competition-route rows (300 total), and 36 new exact URLs in PREGAME_SOURCES (175 rows total). Four season-end, undated, superseded or post-event samples are reference-only. [Field decisions](../verification/source_sweep_2026-11-09-1/FIELD_DECISIONS.csv) give actual fields, freshness, lineage and limits; discovery-only entries are not tested complete data feeds.

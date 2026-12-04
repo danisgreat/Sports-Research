@@ -1,0 +1,102 @@
+{
+ "hokej": {
+  "https://www.hokej.cz/tipsport-extraliga/stats-center": {
+   "host": "www.hokej.cz",
+   "url": "https://www.hokej.cz/tipsport-extraliga/stats-center",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:13+00:00",
+   "status": "ALLOWED",
+   "agents_blocked": "",
+   "content_signal": "",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "ALLOWED",
+   "bytes": 227581,
+   "sha256": "3ac3993b73b4e3b1148fb46a9a5c1182216cb6b19267681c01ae4fe06edbeb42",
+   "visible": 26364,
+   "final": "https://www.hokej.cz/tipsport-extraliga/stats-center",
+   "prices": [],
+   "retrieved_at": "2026-12-04T00:24:15+00:00"
+  },
+  "https://www.hokej.cz/tipsport-extraliga/zapasy": {
+   "host": "www.hokej.cz",
+   "url": "https://www.hokej.cz/tipsport-extraliga/zapasy",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:15+00:00",
+   "status": "ALLOWED",
+   "agents_blocked": "",
+   "content_signal": "",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "ALLOWED",
+   "bytes": 247327,
+   "sha256": "8b00e688441c6205a198dc1a8db1f4d4e9e56a3e6a8a99618d4693c4909c7005",
+   "visible": 14045,
+   "final": "https://www.hokej.cz/tipsport-extraliga/zapasy",
+   "prices": [],
+   "retrieved_at": "2026-12-04T00:24:16+00:00"
+  }
+ },
+ "exact_pages": {
+  "https://api.nhle.com/stats/rest/en/team/summary?cayenneExp=seasonId=20262027": {
+   "host": "api.nhle.com",
+   "url": "https://api.nhle.com/stats/rest/en/team/summary?cayenneExp=seasonId=20262027",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:17+00:00",
+   "status": "BLOCKED_FOR_AI",
+   "agents_blocked": "ClaudeBot;Claude-Web;anthropic-ai;GPTBot",
+   "content_signal": "search=yes,ai-train=no,use=reference",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "BLOCKED"
+  },
+  "https://baseball-data.com/": {
+   "host": "baseball-data.com",
+   "url": "https://baseball-data.com/",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:17+00:00",
+   "status": "BLOCKED_FOR_AI",
+   "agents_blocked": "ClaudeBot;GPTBot",
+   "content_signal": "",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "BLOCKED"
+  },
+  "https://www.asia-basket.com/": {
+   "host": "www.asia-basket.com",
+   "url": "https://www.asia-basket.com/",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:17+00:00",
+   "status": "BLOCKED_FOR_AI",
+   "agents_blocked": "ClaudeBot;Claude-Web;anthropic-ai;GPTBot",
+   "content_signal": "search=yes,ai-train=no,use=reference",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "BLOCKED"
+  },
+  "https://www.baseball-reference.com/leagues/majors/2026.shtml": {
+   "host": "www.baseball-reference.com",
+   "url": "https://www.baseball-reference.com/leagues/majors/2026.shtml",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:17+00:00",
+   "status": "BLOCKED_FOR_AI",
+   "agents_blocked": "GPTBot",
+   "content_signal": "",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "BLOCKED"
+  },
+  "https://www.coretennis.net/": {
+   "host": "www.coretennis.net",
+   "url": "https://www.coretennis.net/",
+   "robots_http": "200",
+   "checked_at": "2026-12-04T00:24:17+00:00",
+   "status": "BLOCKED_FOR_AI",
+   "agents_blocked": "GPTBot",
+   "content_signal": "",
+   "claude_agent": "ALLOWED",
+   "chatgpt_browsing": "ALLOWED",
+   "script": "BLOCKED"
+  }
+ }
+}
