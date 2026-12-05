@@ -373,7 +373,10 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1, source_c
               "For each game: research, then fill the skeleton's FILL and ? fields, and hand over the finished card at once.",
               "Keep the card key, sport, competition, home, away, scheduled_start and every PICKS label, family, side and line exactly as given.",
               "HOME and AWAY are the sides named in each skeleton's home and away fields (the request's first- and second-named sides unless it names a home side or uses '@'); price them by name.",
-              "Give both sides of every line a probability (they sum to 1), or write UNPRICED on both. Never change a card you have already handed over.", ""]
+              "Give both sides of every line a probability (they sum to 1), or write UNPRICED on both. Never change a card you have already handed over.",
+              f"Late starts are normal (LATE-GRACE-v1): research and the hand-over may run up to {O.START_GRACE_MINUTES} minutes past a game's scheduled start. "
+              "Do not stop or hurry at the scheduled time. Once you pass it, open the not-started page again and write that later time in not_started_observed_at; "
+              "if the page shows play has begun, stop and say so under outcome_exposure.", ""]
     for key, game, contracts, payload in ordered:
         kit = kit_row_note(game["sport"], game["competition"])
         packet += [f"## {key} · {game['home']} v {game['away']} · {game['competition']} · {game['scheduled_start']}", "",

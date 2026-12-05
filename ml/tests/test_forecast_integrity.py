@@ -59,8 +59,13 @@ def test_omitting_a_sealed_intake_is_not_assessable(repo, tmp_path):
         repo, tmp_path / "cap", ["LATER"], start="2026-11-20T09:00:00Z"
     )
     M.commit_all(repo)
-    all_inputs = M.run(repo, tmp_path, [early, later], [outcomes], "complete")
-    omitted = M.run(repo, tmp_path, [later], [outcomes], "omitted")
+    # A fixed clock: read at today's time the unsettled earlier game would pass its 14-day settlement deadline, be
+    # dropped by rule and stop holding the later game back (this test began to fail on 4 December 2026 for that reason).
+    as_of = "2026-11-21T00:00:00+00:00"
+    all_inputs = M.run(
+        repo, tmp_path, [early, later], [outcomes], "complete", as_of=as_of
+    )
+    omitted = M.run(repo, tmp_path, [later], [outcomes], "omitted", as_of=as_of)
     assert all_inputs["games_in_sequence"] == 0
     assert omitted["advantage"] == "NOT_ASSESSABLE" and omitted["custody_problems"] > 0
 

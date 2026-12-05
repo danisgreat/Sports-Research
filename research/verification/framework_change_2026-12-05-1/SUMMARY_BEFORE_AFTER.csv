@@ -1,0 +1,13 @@
+field,before,after
+advantage,NOT_ASSESSABLE,NOT_ASSESSABLE
+admitted_cards,29,29
+games_in_sequence,13,20
+mean_d,-0.02168165250462987,-0.01180415311070941
+lower_bound_95,-0.3352285709453508,-0.21958027108830142
+e_value,0.7856028114569606,0.7777612661519514
+sealed_pre_start_server,14,21
+games_first_play_scheduled_proxy,13,20
+games_first_play_late_grace,,7
+cohort_brier_minus_quarter_mean,0.021681652504629865,0.01180415311070941
+custody_problems,111,111
+as_of,2026-12-05T01:15:00+00:00,2026-12-05T01:15:00+00:00
