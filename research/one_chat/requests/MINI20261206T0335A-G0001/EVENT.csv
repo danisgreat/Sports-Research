@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:soccer:english-premier-league:man-united:coventry:2026-12-05T1635Z,Soccer,English Premier League,Man United,Coventry,2026-12-06T03:35:00+11:00,https://www.premierleague.com/fixtures
