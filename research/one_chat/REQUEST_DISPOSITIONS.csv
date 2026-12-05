@@ -11,3 +11,4 @@ MINI202611257E4F4FBD-G0010,NO_FORECAST,Registered request; no card was produced 
 MINI20261129FROS7B21-G0001,NO_FORECAST,Card written but the chat could not publish it (tool blocked); never dropped or sealed. Settled as research only (P-712).
 MINI20261129T0949A-G0002,NO_FORECAST,Registered request; no card was dropped or sealed; only rounded summary probabilities exist. Settled descriptively without a canonical ID.
 MINI20261205T1100A-G0001,NO_FORECAST,"Request date was 6 December but the game was 5 December 11:00 AEDT and had tipped off when found; stopped before research, no card made. Owner approved NO_FORECAST on 5 December 2026."
+20261129EE548CBFC071-G0005,NO_FORECAST,AUTO-DISPOSE-v1: no sealed card 6h after the scheduled start; only a check draft was dropped (drops/check/20261129EE548CBFC071-G0005.md); no final card.
