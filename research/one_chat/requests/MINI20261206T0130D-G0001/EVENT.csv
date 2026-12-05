@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:soccer:germany-bundesliga-1:rb-leipzig:mainz:2026-12-05T1430Z,Soccer,Germany Bundesliga 1,RB leipzig,Mainz,2026-12-06T01:30:00+11:00,https://www.bundesliga.com/en/bundesliga/matchday
