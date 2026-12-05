@@ -245,7 +245,7 @@ under the old method. They were listed, not re-scored, as SCOPE said.
 
 | Item | State |
 |---|---|
-| Capitals @ Flames (MINI20261206T0737A-G0001) | In play at this writing; to be settled from a permitted box score and added below. |
+| Capitals @ Flames (MINI20261206T0737A-G0001) | Settled after the report was first written; see the addendum below. |
 | Punks v Prizma (MINI20261206T0130A-G0001) | No permitted source. It holds back five settled cards. The owner can paste the final under OWNER-CAPTURE-v1. Deadline 20 December. |
 
 ## Recommendations (each needs the owner's decision)
@@ -263,3 +263,26 @@ under the old method. They were listed, not re-scored, as SCOPE said.
    such lines now cannot be re-verified.
 
 No price, odds or tip was read for this audit.
+
+## Addendum: Capitals @ Flames settled (10:27 AEDT, 6 December)
+
+- **Result:** Washington 10, Calgary 3, all in regulation. By period: 5–2, 4–0, 1–1; the sums check (10 and 3).
+- **Sources:**
+  - Of record: the ESPN AU game page (`https://www.espn.com.au/nhl/game/_/gameId/401892863`), with linescore and sum
+    check. Capture `2026-12-06-4/G0737A_espn.html`.
+  - Confirming: StatMuse, final only (`2026-12-06-4/G0737A_statmuse.html`).
+  - Fox Sports' box score returned "page not found" to the renderer, so it is not used.
+- **Grades** (`research/one_chat/outcomes/2026-12-06-4/OUTCOMES.csv`):
+
+  | Line | Winning side |
+  |---|---|
+  | L1 handicap | AWAY −0.5 |
+  | L2 handicap | AWAY −1.5 (HOME +1.5 loses) |
+  | L3 total | OVER 6.5 (13 goals) |
+
+- **Card:** sealed before the start on server time, eligible.
+- **Effect on the score:** none. The card is a sequence candidate, but it is held back behind Punks v Prizma, so the
+  score is unchanged: 28 games in sequence, 6 held back, e-value 1.07, custody 98.
+- **Descriptive mean d** from stated p is about −0.096. Most of it comes from L2: HOME +1.5 at p 0.73 lost.
+- **Process note:** the first draft of these rows wrote the event identity with `wsh-capitals`. The frozen request
+  says `was-capitals`. The scorer caught the mismatch as a custody problem, and it was corrected before the push.
