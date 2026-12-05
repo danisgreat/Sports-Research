@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:ice-hockey:nhl:van-canucks:buf-sabres:2026-12-05T0207Z,Ice Hockey,NHL,VAN Canucks,BUF Sabres,2026-12-05T13:07:00+11:00,https://www.nhl.com/schedule

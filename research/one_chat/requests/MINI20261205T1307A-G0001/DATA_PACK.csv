@@ -1,0 +1,40 @@
+card_key,side,field,value,basis
+MINI20261205T1307A-G0001,GAME,pack_status,STALE,latest Ice Hockey/NHL game held: 2026-11-29; game date 2026-12-04
+MINI20261205T1307A-G0001,GAME,history_competition,Ice Hockey/NHL,the repository history this pack reads
+MINI20261205T1307A-G0001,GAME,league_score_per_team_game,3.176,Ice Hockey/NHL: this season's 429 games
+MINI20261205T1307A-G0001,HOME,team,VAN,Ice Hockey/NHL history name for 'VAN Canucks'
+MINI20261205T1307A-G0001,HOME,season_games,29,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,HOME,season_score_for_pg,2.759,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,HOME,season_score_against_pg,4.414,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,HOME,last5_score_for_pg,2.6,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last5_score_against_pg,4.6,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last10_score_for_pg,2.5,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last10_score_against_pg,4.1,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last20_score_for_pg,2.6,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last20_score_against_pg,4.35,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,rest_days,5,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,back_to_back,NO,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,HOME,last_game_date,2026-11-29,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,team,BUF,Ice Hockey/NHL history name for 'BUF Sabres'
+MINI20261205T1307A-G0001,AWAY,season_games,26,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,AWAY,season_score_for_pg,3.115,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,AWAY,season_score_against_pg,3.462,Ice Hockey/NHL games dated before 2026-12-04; season from 2026-09-29
+MINI20261205T1307A-G0001,AWAY,last5_score_for_pg,4.6,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last5_score_against_pg,3.2,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last10_score_for_pg,3.2,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last10_score_against_pg,3.7,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last20_score_for_pg,3.25,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last20_score_against_pg,3.4,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,rest_days,7,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,back_to_back,NO,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,AWAY,last_game_date,2026-11-27,Ice Hockey/NHL games dated before 2026-12-04
+MINI20261205T1307A-G0001,GAME,reference_mean_home,3.016,"TEAM-CENTRE-v2 (AVERAGE_K5), home n 20, away n 20"
+MINI20261205T1307A-G0001,GAME,reference_mean_away,3.492,"TEAM-CENTRE-v2 (AVERAGE_K5), home n 20, away n 20"
+MINI20261205T1307A-G0001,GAME,reference_total,6.508,"TEAM-CENTRE-v2 (AVERAGE_K5), home n 20, away n 20"
+MINI20261205T1307A-G0001,GAME,reference_margin,-0.476,"TEAM-CENTRE-v2 (AVERAGE_K5), home n 20, away n 20"
+MINI20261205T1307A-G0001,GAME,reference_p_L1_HOME,0.4256,given a decision; kit arithmetic on the reference centre
+MINI20261205T1307A-G0001,GAME,reference_p_L1_AWAY,0.5744,given a decision; kit arithmetic on the reference centre
+MINI20261205T1307A-G0001,GAME,reference_p_L2_HOME,0.6773,given a decision; kit arithmetic on the reference centre
+MINI20261205T1307A-G0001,GAME,reference_p_L2_AWAY,0.3227,given a decision; kit arithmetic on the reference centre
+MINI20261205T1307A-G0001,GAME,reference_p_L3_OVER,0.528,given a decision; kit arithmetic on the reference centre
+MINI20261205T1307A-G0001,GAME,reference_p_L3_UNDER,0.472,given a decision; kit arithmetic on the reference centre
