@@ -1,5 +1,17 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 5 December 2026 — NBL sources re-tested and one added (owner request; no version change)
+
+Owner request after the Adelaide 36ers v Tasmania JackJumpers request could not be researched: "add these as alternative
+sources, and keep checking for accessible sources". [Record](research/verification/source_retest_2026-12-05-1/REPORT.md).
+- `research/source_routes/PREGAME_SOURCES.csv`: new NBL row, Wikipedia's 2026–27 NBL season page (ladder with points for
+  and against, results by round; plain fetch). Fancrew's NBL team stats row is now `RENDERER_ONLY`: a plain fetch shows
+  no figures, a browser shows the full team table.
+- The owner's cloud environment now allows the NBL, Fancrew, ESPN Australia, Wikipedia, both clubs', AHL and
+  cricket.com.au hosts.
+- Not added: the NBL ladder page, the AHL game centre and the cricket.com.au scorecard (their figures come from separate
+  keyed feeds), ESPN Australia (refuses the chat reader) and the club sites (no fact checked yet).
+
 ## 5 December 2026 — LATE-GRACE-v1 (owner order; SCV-2026.12.05-v23, other versions unchanged): the first 15 minutes after the listed start are normal
 
 Owner order: "add a rule that pre game research can go on up to 15 minutes past the official start time, and this should be
