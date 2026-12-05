@@ -1,0 +1,3514 @@
+  
+ 
+Toggle Theme  
+ Sign in
+ Home 
+ NBA
+ NFL
+ CFB
+ FC
+ NHL
+ MLB
+ WNBA
+ PGA 
+ Money 
+ Scores
+ News
+ Trending 
+Trending Sports
+Trending Money
+Trending Live
+ MCP + API 
+ Examples
+ Data & Glossary
+ Gallery
+ About
+ Blog
+ Shop
+Toggle Theme  
+ 
+Sign in 
+ Sign in
+ Home 
+ NBA
+ NFL
+ CFB
+ FC
+ NHL
+ MLB
+ WNBA
+ PGA 
+ Money 
+ Scores
+ News
+ Trending 
+Trending Sports
+Trending Money
+Trending Live
+ MCP + API 
+ Examples
+ Data & Glossary
+ Gallery
+ About
+ Blog
+ Shop
+Toggle Theme  
+
+Final 
+13-8-5 NYI
+
+2
+
+PHI 10-13-6
+
+1
+
+Summary
+Islanders
+Flyers
+Recap
+summary Islanders Flyers plays Recap
+Goals
+All
+1st
+2nd
+3rd
+
+2nd 02:28
+
+1 - 0
+
+M. Maccelli
+
+Goal
+
+Assists:
+
+B. Hutton
+
+E. Heineman
+
+2nd 13:30
+
+2 - 0
+
+B. Schenn
+
+Goal
+
+Assists:
+
+M. Barzal
+
+S. Holmstrom
+
+3rd 16:20
+
+2 - 1
+
+C. York
+
+Goal
+
+Assists:
+
+T. Zegras
+
+D. Barkey
+
+ NYI  PHI
+
+1
+
+0
+
+0
+
+2
+
+2
+
+0
+
+3
+
+0
+
+1
+
+2
+
+1
+
+Win Probability
+GamePregame
+100%
+75%
+50%
+75%
+100%
+1st
+2nd
+3rd
+100%
+75%
+50%
+75%
+100%
+1st
+2nd
+3rd
+NYI 100%
+Final
+0% PHI
+Powered by  
+Expected Goals Flow
+All 5v5
+NYI Away
+2
+xG 2.50
+HDC 5
+GSAx +2.73
+PHI Home
+1
+xG 3.73
+HDC 19
+GSAx +0.50
+xG
+0.0
+1.0
+2.0
+3.0
+4.0
+5.0
+1st
+2nd
+3rd
+Maccelli
+Schenn
+York
+xG
+0.0
+1.0
+2.0
+3.0
+4.0
+5.0
+1st
+2nd
+3rd
+Maccelli
+Schenn
+York
+PP
+PP
+PP
+xG
+0.0
+1.0
+2.0
+3.0
+4.0
+5.0
+1st
+2nd
+3rd
+Maccelli
+Schenn
+York
+NYI PHI Goal High-danger shot Power play
+Hover or tap chart to inspect shots
+View scoring plays and xG summary
+
+2nd 02:28
+
+1 - 0
+
+M. Maccelli
+
+Goal
+
+Assists:
+
+B. Hutton
+
+E. Heineman
+
+2nd 13:30
+
+2 - 0
+
+B. Schenn
+
+Goal
+
+Assists:
+
+M. Barzal
+
+S. Holmstrom
+
+3rd 16:20
+
+2 - 1
+
+C. York
+
+Goal
+
+Assists:
+
+T. Zegras
+
+D. Barkey
+
+Stars of the Game
+
+I. Sorokin
+
+21 Saves
+
+.955 SV%
+
+J. Woll
+
+24 Saves
+
+.923 SV%
+
+M. Maccelli
+
+1 Goal
+
+4 Shots
+
+Matchup
+F D G
+ 
+Matias Maccelli
+
+NYI LW #63
+
+Denver Barkey
+
+PHI C #86
+
+1
+
+Goals
+
+0
+
+1
+
+Points
+
+1
+
+4
+
+Shots on Goal
+
+2
+
+ NYI
+Team Stats
+PHI 
+
+26
+
+Shots
+
+22
+
+42
+
+Shot Attempts
+
+62
+
+2.50
+
+Expected Goals
+
+3.73
+
+2.34
+
+5v5 Expected Goals
+
+2.53
+
+52.8
+
+Faceoff Pct
+
+47.2
+
+0.0
+
+Power Play Pct
+
+0.0
+
+1
+
+Power Play Opps
+
+3
+
+6
+
+Penalty Minutes
+
+2
+
+22
+
+Hits
+
+28
+
+14
+
+Blocked Shots
+
+10
+
+3
+
+Takeaways
+
+4
+
+14
+
+Giveaways
+
+18
+
+2
+
+Biggest Lead
+
+0
+
+2026-27 Metropolitan Division
+Team	W	L	OTL	PTS	DIFF
+
+ Hurricanes
+	
+21
+	
+4
+	
+3
+	
+45
+	
+52
+
+
+ Devils
+	
+21
+	
+8
+	
+0
+	
+42
+	
+27
+
+
+ Islanders
+	
+14
+	
+10
+	
+5
+	
+33
+	
+3
+
+
+ Rangers
+	
+15
+	
+12
+	
+1
+	
+31
+	
+4
+
+
+ Capitals
+	
+13
+	
+13
+	
+0
+	
+26
+	
+-4
+
+
+ Flyers
+	
+10
+	
+15
+	
+6
+	
+26
+	
+-25
+
+
+ Blue Jackets
+	
+12
+	
+14
+	
+1
+	
+25
+	
+-14
+
+
+ Penguins
+	
+10
+	
+16
+	
+2
+	
+22
+	
+-14
+Game Info
+November 28, 2026
+ ESPN+
+
+ Xfinity Mobile Arena
+
+Philadelphia, Pennsylvania
+
+Referees Graham Skilliter, Jake Brenk
+
+Linesmen Onni Hautamaki, Ryan Jackson
+
+Forwards	G	A	P	+/-	PIM	PPG	PPA	SHG	SHA	S	S%	FOW	FO	FOW%	HIT	BKS	TKA	GVA	TOI	ixG
+
+Mathew Barzal M. Barzal #13
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+0.0
+	
+4
+	
+8
+	
+50.0
+	
+2
+	
+0
+	
+0
+	
+2
+	
+18:45
+	
+0.03
+
+
+Emil Heineman E. Heineman #51
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+1
+	
+0.0
+	
+3
+	
+1
+	
+0
+	
+1
+	
+16:37
+	
+0.04
+
+
+Simon Holmstrom S. Holmstrom #92
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+16:34
+	
+0.19
+
+
+Matias Maccelli M. Maccelli #63
+	
+1
+	
+0
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+4
+	
+25.0
+	
+0
+	
+1
+	
+0.0
+	
+1
+	
+0
+	
+0
+	
+0
+	
+15:34
+	
+0.58
+
+
+Brayden Schenn B. Schenn #10
+	
+1
+	
+0
+	
+1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+33.3
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+16:25
+	
+0.55
+
+
+Casey Cizikas C. Cizikas #53
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+3
+	
+6
+	
+50.0
+	
+0
+	
+1
+	
+0
+	
+1
+	
+12:45
+	
+0.21
+
+
+Anthony Duclair A. Duclair #11
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+1
+	
+0.0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3:56
+	
+0.00
+
+
+Victor Eklund V. Eklund #38
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+6
+	
+1
+	
+0
+	
+0
+	
+14:01
+	
+0.00
+
+
+Bo Horvat B. Horvat #14
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+0.0
+	
+11
+	
+21
+	
+52.4
+	
+3
+	
+1
+	
+0
+	
+1
+	
+20:56
+	
+0.39
+
+
+Jean-Gabriel Pageau J. Pageau #44
+	
+0
+	
+0
+	
+0
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+10
+	
+14
+	
+71.4
+	
+0
+	
+0
+	
+0
+	
+0
+	
+16:29
+	
+0.09
+
+
+Ondrej Palat O. Palat #81
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+3
+	
+0
+	
+1
+	
+1
+	
+13:00
+	
+0.13
+
+
+Calum Ritchie C. Ritchie #64
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+0
+	
+1
+	
+0.0
+	
+0
+	
+0
+	
+1
+	
+0
+	
+10:23
+	
+0.01
+Defensemen	G	A	P	+/-	PIM	PPG	PPA	SHG	SHA	HIT	BKS	TKA	GVA	S	S%	TOI	ixG
+
+Ben Hutton B. Hutton #71
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+1
+	
+1
+	
+0.0
+	
+14:40
+	
+0.02
+
+
+Tony DeAngelo T. DeAngelo #77
+	
+0
+	
+0
+	
+0
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+17:16
+	
+0.08
+
+
+Matthew Kessel M. Kessel #4
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0
+	
+1
+	
+0
+	
+0.0
+	
+17:22
+	
+0.08
+
+
+Adam Pelech A. Pelech #3
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+0
+	
+3
+	
+1
+	
+0.0
+	
+21:42
+	
+0.02
+
+
+Matthew Schaefer M. Schaefer #48
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+1
+	
+0
+	
+2
+	
+2
+	
+0.0
+	
+23:58
+	
+0.07
+
+
+Logan Stanley L. Stanley #8
+	
+0
+	
+0
+	
+0
+	
++1
+	
+2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+5
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+23:37
+	
+0.00
+Goalies	SA	SV	SV%	GA	GAA	SHO	MIN	xGA	GSAx
+
+Ilya Sorokin I. Sorokin #30
+	
+22
+	
+21
+	
+.955
+	
+1
+	
+1.00
+	
+0
+	
+60
+	
+3.73
+	
++2.73
+Forwards	G	A	P	+/-	PIM	PPG	PPA	SHG	SHA	S	S%	FOW	FO	FOW%	HIT	BKS	TKA	GVA	TOI	ixG
+
+Denver Barkey D. Barkey #86
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+3
+	
+8
+	
+37.5
+	
+1
+	
+0
+	
+0
+	
+0
+	
+19:20
+	
+0.67
+
+
+Trevor Zegras T. Zegras #46
+	
+0
+	
+1
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+1
+	
+3
+	
+33.3
+	
+0
+	
+0
+	
+0
+	
+2
+	
+21:19
+	
+0.07
+
+
+Noel Acciari N. Acciari #52
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+3
+	
+7
+	
+42.9
+	
+3
+	
+0
+	
+0
+	
+1
+	
+10:27
+	
+0.23
+
+
+Michael Bunting M. Bunting #58
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+1
+	
+0
+	
+1
+	
+0
+	
+13:27
+	
+0.18
+
+
+Noah Cates N. Cates #27
+	
+0
+	
+0
+	
+0
+	
+-2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+3
+	
+11
+	
+27.3
+	
+3
+	
+0
+	
+1
+	
+1
+	
+14:00
+	
+0.22
+
+
+Sean Couturier S. Couturier #14
+	
+0
+	
+0
+	
+0
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+6
+	
+9
+	
+66.7
+	
+1
+	
+0
+	
+0
+	
+0
+	
+14:29
+	
+0.39
+
+
+Christian Dvorak C. Dvorak #22
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+9
+	
+15
+	
+60.0
+	
+0
+	
+1
+	
+1
+	
+3
+	
+22:52
+	
+0.23
+
+
+Tyson Foerster T. Foerster #71
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+6
+	
+1
+	
+1
+	
+2
+	
+22:36
+	
+0.42
+
+
+Cole Knuble C. Knuble #54
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+2
+	
+0
+	
+0
+	
+0
+	
+12:14
+	
+0.00
+
+
+Travis Konecny T. Konecny #11
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+4
+	
+1
+	
+0
+	
+1
+	
+23:25
+	
+0.70
+
+
+Porter Martone P. Martone #94
+	
+0
+	
+0
+	
+0
+	
+-1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+0
+	
+0
+	
+0.0
+	
+1
+	
+0
+	
+0
+	
+2
+	
+13:31
+	
+0.05
+Defensemen	G	A	P	+/-	PIM	PPG	PPA	SHG	SHA	HIT	BKS	TKA	GVA	S	S%	TOI	ixG
+
+Cam York C. York #8
+	
+1
+	
+0
+	
+1
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+3
+	
+0
+	
+1
+	
+2
+	
+50.0
+	
+19:02
+	
+0.11
+
+
+Simon Benoit S. Benoit #44
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+4
+	
+1
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+5:51
+	
+0.00
+
+
+Oliver Bonk O. Bonk #59
+	
+0
+	
+0
+	
+0
+	
+-2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+13:10
+	
+0.02
+
+
+Jamie Drysdale J. Drysdale #9
+	
+0
+	
+0
+	
+0
+	
++1
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+0
+	
+2
+	
+2
+	
+0.0
+	
+21:53
+	
+0.17
+
+
+Rasmus Ristolainen R. Ristolainen #55
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+1
+	
+2
+	
+0
+	
+0
+	
+1
+	
+0.0
+	
+20:38
+	
+0.01
+
+
+Travis Sanheim T. Sanheim #6
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+2
+	
+1
+	
+0.0
+	
+19:34
+	
+0.26
+
+
+Nick Seeler N. Seeler #24
+	
+0
+	
+0
+	
+0
+	
+-2
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0
+	
+0.0
+	
+12:18
+	
+0.00
+Goalies	SA	SV	SV%	GA	GAA	SHO	MIN	xGA	GSAx
+
+Joseph Woll J. Woll #53
+	
+26
+	
+24
+	
+.923
+	
+2
+	
+2.07
+	
+0
+	
+58
+	
+2.50
+	
++0.50
+All
+1st
+2nd
+3rd
+
+Bo Horvat won faceoff against Christian Dvorak in neutral zone
+
+1st 00:00
+
+Christian Dvorak shot blocked by Logan Stanley
+
+1st 00:10
+
+0-0
+
+Victor Eklund credited with hit on Travis Sanheim in defensive zone
+
+1st 00:18
+
+Travis Konecny credited with hit on Matthew Schaefer in offensive zone
+
+1st 00:34
+
+Tyson Foerster credited with hit on Matthew Schaefer in offensive zone
+
+1st 00:41
+
+Stoppage - Offside
+
+1st 00:58
+
+Mathew Barzal won faceoff against Denver Barkey in neutral zone
+
+1st 00:58
+
+Mathew Barzal credited with hit on Jamie Drysdale in offensive zone
+
+1st 01:05
+
+Shot on goal by Cam York saved by Ilya Sorokin
+
+1st 01:12
+
+0-0
+
+Shot missed by Michael Bunting
+
+1st 01:59
+
+0-0
+
+Stoppage - Puck in Netting
+
+1st 02:36
+
+Noel Acciari won faceoff against Calum Ritchie in defensive zone
+
+1st 02:36
+
+Trevor Zegras shot blocked by Matthew Schaefer
+
+1st 02:45
+
+0-0
+
+Victor Eklund credited with hit on Cam York in offensive zone
+
+1st 03:30
+
+Shot on goal by Christian Dvorak saved by Ilya Sorokin
+
+1st 03:52
+
+0-0
+
+Tyson Foerster credited with hit on Matthew Kessel in neutral zone
+
+1st 04:04
+
+Shot missed by Ben Hutton
+
+1st 04:26
+
+0-0
+
+Giveaway by Travis Sanheim in defensive zone
+
+1st 04:42
+
+Shot on goal by Trevor Zegras saved by Ilya Sorokin
+
+1st 04:55
+
+0-0
+
+Matthew Schaefer credited with hit on Porter Martone in offensive zone
+
+1st 05:20
+
+Shot on goal by Noah Cates saved by Ilya Sorokin
+
+1st 05:31
+
+0-0
+
+Shot missed by Noah Cates
+
+1st 05:32
+
+0-0
+
+Ondrej Palat shot blocked by Jamie Drysdale
+
+1st 06:06
+
+0-0
+
+Shot on goal by Calum Ritchie saved by Joseph Woll
+
+1st 06:16
+
+0-0
+
+Shot missed by Adam Pelech
+
+1st 06:22
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+1st 06:25
+
+Stoppage - TV timeout
+
+1st 06:25
+
+Christian Dvorak won faceoff against Bo Horvat in defensive zone
+
+1st 06:25
+
+Bo Horvat credited with hit on Travis Sanheim in offensive zone
+
+1st 06:34
+
+Shot on goal by Bo Horvat saved by Joseph Woll
+
+1st 06:45
+
+0-0
+
+Victor Eklund credited with hit on Tyson Foerster in defensive zone
+
+1st 06:56
+
+Shot on goal by Rasmus Ristolainen saved by Ilya Sorokin
+
+1st 07:05
+
+0-0
+
+Shot missed by Porter Martone
+
+1st 07:33
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+1st 07:35
+
+Noah Cates won faceoff against Anthony Duclair in offensive zone
+
+1st 07:35
+
+Shot missed by Denver Barkey
+
+1st 08:36
+
+0-0
+
+Denver Barkey credited with hit on Matias Maccelli in neutral zone
+
+1st 08:41
+
+Delayed penalty (against the Islanders)
+
+1st 09:03
+
+Penalty to Matthew Kessel 2 minutes for High Sticking (Drawn by Sean Couturier)
+
+1st 09:06
+
+Power play - Christian Dvorak won faceoff against Jean-Gabriel Pageau in offensive zone
+
+1st 09:06
+
+Power play - Shot missed by Tyson Foerster
+
+1st 09:10
+
+0-0
+
+Power play - Giveaway by Tyson Foerster in offensive zone
+
+1st 09:15
+
+Shorthanded - Shot on goal by Simon Holmstrom saved by Joseph Woll
+
+1st 09:31
+
+0-0
+
+Stoppage - Offside
+
+1st 09:48
+
+Power play - Denver Barkey won faceoff against Bo Horvat in neutral zone
+
+1st 09:48
+
+Power play - Shot missed by Michael Bunting
+
+1st 10:18
+
+0-0
+
+Power play - Giveaway by Porter Martone in offensive zone
+
+1st 10:21
+
+Stoppage - Offside
+
+1st 11:11
+
+Stoppage - TV timeout
+
+1st 11:11
+
+Sean Couturier won faceoff against Bo Horvat in neutral zone
+
+1st 11:11
+
+Tony DeAngelo shot blocked by Tyson Foerster
+
+1st 12:15
+
+0-0
+
+Oliver Bonk credited with hit on Emil Heineman in defensive zone
+
+1st 12:18
+
+Shot missed by Emil Heineman
+
+1st 12:33
+
+0-0
+
+Shot on goal by Tony DeAngelo saved by Joseph Woll
+
+1st 12:39
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+1st 12:41
+
+Trevor Zegras won faceoff against Matias Maccelli in defensive zone
+
+1st 12:41
+
+Giveaway by Adam Pelech in defensive zone
+
+1st 12:48
+
+Giveaway by Jamie Drysdale in neutral zone
+
+1st 12:51
+
+Stoppage - Offside
+
+1st 13:07
+
+Casey Cizikas won faceoff against Noah Cates in neutral zone
+
+1st 13:07
+
+Takeaway by Noah Cates in defensive zone
+
+1st 13:36
+
+Shot on goal by Michael Bunting saved by Ilya Sorokin
+
+1st 13:47
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+1st 13:49
+
+Bo Horvat won faceoff against Noel Acciari in defensive zone
+
+1st 13:49
+
+Bo Horvat credited with hit on Sean Couturier in defensive zone
+
+1st 14:18
+
+Noel Acciari credited with hit on Logan Stanley in offensive zone
+
+1st 14:21
+
+Shot missed by Bo Horvat
+
+1st 14:26
+
+0-0
+
+Noel Acciari credited with hit on Adam Pelech in offensive zone
+
+1st 14:35
+
+Matthew Schaefer credited with hit on Travis Konecny in neutral zone
+
+1st 15:36
+
+Oliver Bonk shot blocked by Logan Stanley
+
+1st 16:07
+
+0-0
+
+Takeaway by Ben Hutton in defensive zone
+
+1st 16:42
+
+Stoppage - Puck in Benches
+
+1st 17:00
+
+Stoppage - TV timeout
+
+1st 17:00
+
+Denver Barkey won faceoff against Casey Cizikas in neutral zone
+
+1st 17:00
+
+Stoppage - Offside
+
+1st 17:06
+
+Noel Acciari won faceoff against Bo Horvat in defensive zone
+
+1st 17:06
+
+Stoppage - Puck in Benches
+
+1st 17:10
+
+Bo Horvat won faceoff against Noel Acciari in offensive zone
+
+1st 17:10
+
+Victor Eklund credited with hit on Rasmus Ristolainen in offensive zone
+
+1st 17:18
+
+Giveaway by Noah Cates in defensive zone
+
+1st 17:38
+
+Stoppage - Puck in Crowd
+
+1st 17:59
+
+Christian Dvorak won faceoff against Mathew Barzal in neutral zone
+
+1st 17:59
+
+Shot on goal by Jamie Drysdale saved by Ilya Sorokin
+
+1st 18:06
+
+0-0
+
+Logan Stanley credited with hit on Tyson Foerster in defensive zone
+
+1st 18:09
+
+Giveaway by Ilya Sorokin in defensive zone
+
+1st 18:33
+
+Giveaway by Tyson Foerster in offensive zone
+
+1st 18:35
+
+Travis Konecny credited with hit on Mathew Barzal in offensive zone
+
+1st 18:36
+
+Stoppage - Referee or Linesperson - Player Injury
+
+1st 19:48
+
+Noel Acciari won faceoff against Bo Horvat in neutral zone
+
+1st 19:48
+
+Stoppage - Puck in Crowd
+
+1st 19:56
+
+Bo Horvat won faceoff against Sean Couturier in neutral zone
+
+1st 19:56
+
+End of 1st
+
+1st
+
+Jean-Gabriel Pageau won faceoff against Christian Dvorak in neutral zone
+
+2nd 00:00
+
+Stoppage - Icing
+
+2nd 00:09
+
+Jean-Gabriel Pageau won faceoff against Denver Barkey in defensive zone
+
+2nd 00:09
+
+Stoppage - Offside
+
+2nd 00:26
+
+Christian Dvorak won faceoff against Bo Horvat in offensive zone
+
+2nd 00:26
+
+Shot missed by Christian Dvorak
+
+2nd 00:29
+
+0-0
+
+Bo Horvat shot blocked by Rasmus Ristolainen
+
+2nd 00:40
+
+0-0
+
+Tyson Foerster credited with hit on Matthew Schaefer in defensive zone
+
+2nd 00:45
+
+Shot on goal by Travis Konecny saved by Ilya Sorokin
+
+2nd 00:58
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 01:00
+
+Noah Cates won faceoff against Casey Cizikas in offensive zone
+
+2nd 01:00
+
+Jamie Drysdale shot blocked by teammate
+
+2nd 01:02
+
+0-0
+
+Giveaway by Joseph Woll in defensive zone
+
+2nd 01:28
+
+Shot on goal by Casey Cizikas saved by Joseph Woll
+
+2nd 01:30
+
+0-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 01:32
+
+Mathew Barzal won faceoff against Sean Couturier in offensive zone
+
+2nd 01:32
+
+Giveaway by Noel Acciari in neutral zone
+
+2nd 01:40
+
+Giveaway by Porter Martone in offensive zone
+
+2nd 02:23
+
+Goal scored by Matias Maccelli assisted by Ben Hutton and Emil Heineman
+
+2nd 02:28
+
+1-0
+
+Jean-Gabriel Pageau won faceoff against Christian Dvorak in neutral zone
+
+2nd 02:28
+
+Travis Konecny credited with hit on Ondrej Palat in neutral zone
+
+2nd 02:32
+
+Travis Konecny shot blocked by Logan Stanley
+
+2nd 02:40
+
+1-0
+
+Giveaway by Bo Horvat in offensive zone
+
+2nd 03:06
+
+Shot on goal by Brayden Schenn saved by Joseph Woll
+
+2nd 03:33
+
+1-0
+
+Takeaway by Christian Dvorak in defensive zone
+
+2nd 03:44
+
+Emil Heineman credited with hit on Jamie Drysdale in offensive zone
+
+2nd 04:09
+
+Giveaway by Trevor Zegras in offensive zone
+
+2nd 04:33
+
+Emil Heineman shot blocked by Cam York
+
+2nd 04:39
+
+1-0
+
+Emil Heineman shot blocked by Cam York
+
+2nd 04:53
+
+1-0
+
+Stoppage - Offside
+
+2nd 05:12
+
+Sean Couturier won faceoff against Casey Cizikas in neutral zone
+
+2nd 05:12
+
+Takeaway by Calum Ritchie in defensive zone
+
+2nd 05:31
+
+Stoppage - Icing
+
+2nd 05:35
+
+Sean Couturier won faceoff against Bo Horvat in offensive zone
+
+2nd 05:35
+
+Matthew Schaefer shot blocked by Travis Konecny
+
+2nd 06:05
+
+1-0
+
+Shot on goal by Ondrej Palat saved by Joseph Woll
+
+2nd 06:19
+
+1-0
+
+Shot on goal by Matias Maccelli saved by Joseph Woll
+
+2nd 06:20
+
+1-0
+
+Noah Cates credited with hit on Adam Pelech in offensive zone
+
+2nd 06:53
+
+Giveaway by Mathew Barzal in offensive zone
+
+2nd 07:02
+
+Shot on goal by Mathew Barzal saved by Joseph Woll
+
+2nd 07:16
+
+1-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 07:18
+
+Stoppage - TV timeout
+
+2nd 07:18
+
+Sean Couturier won faceoff against Emil Heineman in defensive zone
+
+2nd 07:18
+
+Cole Knuble credited with hit on Mathew Barzal in neutral zone
+
+2nd 07:31
+
+Shot missed by Sean Couturier
+
+2nd 07:46
+
+1-0
+
+Shot on goal by Denver Barkey saved by Ilya Sorokin
+
+2nd 07:47
+
+1-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 07:49
+
+Christian Dvorak won faceoff against Bo Horvat in offensive zone
+
+2nd 07:49
+
+Shot missed by Travis Sanheim
+
+2nd 07:51
+
+1-0
+
+Shot missed by Tyson Foerster
+
+2nd 07:53
+
+1-0
+
+Shot on goal by Brayden Schenn saved by Joseph Woll
+
+2nd 08:07
+
+1-0
+
+Matthew Schaefer shot blocked by Rasmus Ristolainen
+
+2nd 08:42
+
+1-0
+
+Stoppage - Puck in Netting
+
+2nd 08:43
+
+Casey Cizikas won faceoff against Noah Cates in offensive zone
+
+2nd 08:43
+
+Shot on goal by Mathew Barzal saved by Joseph Woll
+
+2nd 08:46
+
+1-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 08:48
+
+Mathew Barzal won faceoff against Noah Cates in offensive zone
+
+2nd 08:48
+
+Noah Cates credited with hit on Logan Stanley in offensive zone
+
+2nd 09:01
+
+Penalty to Logan Stanley 2 minutes for Delay of Game
+
+2nd 09:02
+
+Shorthanded - Jean-Gabriel Pageau won faceoff against Trevor Zegras in defensive zone
+
+2nd 09:02
+
+Power play - Trevor Zegras shot blocked by Adam Pelech
+
+2nd 10:10
+
+1-0
+
+Power play - Shot missed by Travis Konecny
+
+2nd 10:16
+
+1-0
+
+Power play - Shot missed by Travis Konecny
+
+2nd 10:17
+
+1-0
+
+Power play - Shot on goal by Jamie Drysdale saved by Ilya Sorokin
+
+2nd 10:25
+
+1-0
+
+Stoppage - Puck in Netting
+
+2nd 10:33
+
+Shorthanded - Jean-Gabriel Pageau won faceoff against Denver Barkey in defensive zone
+
+2nd 10:33
+
+Shorthanded - Giveaway by Ben Hutton in defensive zone
+
+2nd 10:55
+
+Oliver Bonk shot blocked by Casey Cizikas
+
+2nd 11:04
+
+1-0
+
+Takeaway by Ondrej Palat in defensive zone
+
+2nd 11:28
+
+Giveaway by Ondrej Palat in defensive zone
+
+2nd 11:32
+
+Giveaway by Travis Sanheim in offensive zone
+
+2nd 11:34
+
+Giveaway by Adam Pelech in defensive zone
+
+2nd 12:00
+
+Shot missed by Travis Sanheim
+
+2nd 12:12
+
+1-0
+
+Shot on goal by Travis Sanheim saved by Ilya Sorokin
+
+2nd 12:13
+
+1-0
+
+Matias Maccelli credited with hit on Rasmus Ristolainen in offensive zone
+
+2nd 12:22
+
+Stoppage - Icing
+
+2nd 12:27
+
+Sean Couturier won faceoff against Mathew Barzal in defensive zone
+
+2nd 12:27
+
+Tony DeAngelo shot blocked by Simon Benoit
+
+2nd 12:40
+
+1-0
+
+Simon Benoit credited with hit on Mathew Barzal in defensive zone
+
+2nd 12:48
+
+Simon Benoit credited with hit on Matthew Schaefer in defensive zone
+
+2nd 13:04
+
+Mathew Barzal credited with hit on Tyson Foerster in defensive zone
+
+2nd 13:14
+
+Emil Heineman credited with hit on Christian Dvorak in defensive zone
+
+2nd 13:15
+
+Shot on goal by Simon Holmstrom saved by Joseph Woll
+
+2nd 13:25
+
+1-0
+
+Goal scored by Brayden Schenn assisted by Mathew Barzal and Simon Holmstrom
+
+2nd 13:30
+
+2-0
+
+Bo Horvat won faceoff against Noah Cates in neutral zone
+
+2nd 13:30
+
+Michael Bunting credited with hit on Matthew Kessel in neutral zone
+
+2nd 13:34
+
+Giveaway by Cam York in neutral zone
+
+2nd 13:42
+
+Shot on goal by Michael Bunting saved by Ilya Sorokin
+
+2nd 14:02
+
+2-0
+
+Bo Horvat credited with hit on Rasmus Ristolainen in offensive zone
+
+2nd 14:14
+
+Shot on goal by Casey Cizikas saved by Joseph Woll
+
+2nd 14:26
+
+2-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+2nd 14:27
+
+Stoppage - TV timeout
+
+2nd 14:27
+
+Casey Cizikas won faceoff against Denver Barkey in offensive zone
+
+2nd 14:27
+
+Rasmus Ristolainen shot blocked by Logan Stanley
+
+2nd 15:02
+
+2-0
+
+Rasmus Ristolainen credited with hit on Calum Ritchie in neutral zone
+
+2nd 15:06
+
+Cole Knuble shot blocked by Logan Stanley
+
+2nd 15:25
+
+2-0
+
+Shot missed by Jean-Gabriel Pageau
+
+2nd 16:06
+
+2-0
+
+Noel Acciari credited with hit on Ben Hutton in defensive zone
+
+2nd 16:09
+
+Shot missed by Noel Acciari
+
+2nd 16:24
+
+2-0
+
+Victor Eklund credited with hit on Tyson Foerster in defensive zone
+
+2nd 16:44
+
+Shot on goal by Oliver Bonk saved by Ilya Sorokin
+
+2nd 16:50
+
+2-0
+
+Delayed penalty (against the Flyers)
+
+2nd 17:08
+
+Penalty to Travis Konecny 2 minutes for Interference (Drawn by Victor Eklund)
+
+2nd 17:09
+
+Stoppage - TV timeout
+
+2nd 17:09
+
+Power play - Bo Horvat won faceoff against Noel Acciari in offensive zone
+
+2nd 17:09
+
+Power play - Giveaway by Mathew Barzal in offensive zone
+
+2nd 17:25
+
+Shorthanded - Shot on goal by Noel Acciari saved by Ilya Sorokin
+
+2nd 17:31
+
+2-0
+
+Power play - Shot on goal by Matthew Schaefer saved by Joseph Woll
+
+2nd 17:52
+
+2-0
+
+Shorthanded - Shot on goal by Christian Dvorak saved by Ilya Sorokin
+
+2nd 18:00
+
+2-0
+
+Power play - Shot on goal by Simon Holmstrom saved by Joseph Woll
+
+2nd 18:59
+
+2-0
+
+Delayed penalty (against the Islanders)
+
+2nd 19:09
+
+Penalty to Calum Ritchie 2 minutes for Hooking (Drawn by Sean Couturier)
+
+2nd 19:10
+
+Shorthanded - Jean-Gabriel Pageau won faceoff against Christian Dvorak in defensive zone
+
+2nd 19:10
+
+Power play - Giveaway by Travis Konecny in offensive zone
+
+2nd 19:29
+
+Shorthanded - Shot on goal by Jean-Gabriel Pageau saved by Joseph Woll
+
+2nd 19:33
+
+2-0
+
+Shorthanded - Giveaway by Adam Pelech in defensive zone
+
+2nd 19:55
+
+End of 2nd
+
+2nd
+
+Power play - Christian Dvorak won faceoff against Jean-Gabriel Pageau in neutral zone
+
+3rd 00:00
+
+Power play - Denver Barkey shot blocked by Adam Pelech
+
+3rd 00:49
+
+2-0
+
+Power play - Shot missed by Christian Dvorak
+
+3rd 00:57
+
+2-0
+
+Stoppage - Offside
+
+3rd 01:04
+
+Power play - Noah Cates won faceoff against Bo Horvat in neutral zone
+
+3rd 01:04
+
+Takeaway by Michael Bunting in offensive zone
+
+3rd 01:17
+
+Noah Cates shot blocked by Bo Horvat
+
+3rd 01:24
+
+2-0
+
+Shot missed by Sean Couturier
+
+3rd 02:12
+
+2-0
+
+Ondrej Palat credited with hit on Simon Benoit in offensive zone
+
+3rd 02:36
+
+Emil Heineman credited with hit on Christian Dvorak in offensive zone
+
+3rd 02:56
+
+Christian Dvorak shot blocked by Emil Heineman
+
+3rd 03:19
+
+2-0
+
+Stoppage - Puck in Netting
+
+3rd 03:21
+
+Denver Barkey won faceoff against Bo Horvat in offensive zone
+
+3rd 03:21
+
+Giveaway by Casey Cizikas in neutral zone
+
+3rd 03:38
+
+Shot on goal by Matthew Schaefer saved by Joseph Woll
+
+3rd 04:07
+
+2-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+3rd 04:09
+
+Jean-Gabriel Pageau won faceoff against Noah Cates in offensive zone
+
+3rd 04:09
+
+Shot on goal by Matias Maccelli saved by Joseph Woll
+
+3rd 04:10
+
+2-0
+
+Porter Martone credited with hit on Matthew Schaefer in offensive zone
+
+3rd 04:17
+
+Shot on goal by Porter Martone saved by Ilya Sorokin
+
+3rd 04:20
+
+2-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+3rd 04:23
+
+Jean-Gabriel Pageau won faceoff against Noah Cates in defensive zone
+
+3rd 04:23
+
+Noah Cates credited with hit on Jean-Gabriel Pageau in neutral zone
+
+3rd 04:43
+
+Victor Eklund credited with hit on Tyson Foerster in defensive zone
+
+3rd 05:05
+
+Giveaway by Christian Dvorak in offensive zone
+
+3rd 05:06
+
+Takeaway by Tyson Foerster in neutral zone
+
+3rd 05:26
+
+Shot missed by Travis Konecny
+
+3rd 05:29
+
+2-0
+
+Giveaway by Trevor Zegras in offensive zone
+
+3rd 06:03
+
+Cole Knuble credited with hit on Ben Hutton in offensive zone
+
+3rd 06:05
+
+Simon Benoit credited with hit on Mathew Barzal in defensive zone
+
+3rd 06:16
+
+Shot missed by Matthew Kessel
+
+3rd 06:35
+
+2-0
+
+Simon Benoit credited with hit on Tony DeAngelo in defensive zone
+
+3rd 06:35
+
+Sean Couturier credited with hit on Adam Pelech in offensive zone
+
+3rd 07:15
+
+Noah Cates shot blocked by Adam Pelech
+
+3rd 07:21
+
+2-0
+
+Shot missed by Tyson Foerster
+
+3rd 07:51
+
+2-0
+
+Giveaway by Jamie Drysdale in offensive zone
+
+3rd 07:55
+
+Tyson Foerster credited with hit on Matthew Schaefer in offensive zone
+
+3rd 08:26
+
+Giveaway by Matthew Schaefer in defensive zone
+
+3rd 08:30
+
+Shot on goal by Denver Barkey saved by Ilya Sorokin
+
+3rd 08:32
+
+2-0
+
+Shot missed by Denver Barkey
+
+3rd 08:42
+
+2-0
+
+Shot missed by Denver Barkey
+
+3rd 08:43
+
+2-0
+
+Shot on goal by Matias Maccelli saved by Joseph Woll
+
+3rd 09:27
+
+2-0
+
+Logan Stanley credited with hit on Noel Acciari in defensive zone
+
+3rd 11:10
+
+Giveaway by Matthew Schaefer in defensive zone
+
+3rd 11:16
+
+Shot missed by Jamie Drysdale
+
+3rd 11:21
+
+2-0
+
+Ondrej Palat credited with hit on Christian Dvorak in neutral zone
+
+3rd 11:53
+
+Giveaway by Christian Dvorak in neutral zone
+
+3rd 12:02
+
+Giveaway by Matthew Kessel in defensive zone
+
+3rd 12:04
+
+Tyson Foerster credited with hit on Matthew Kessel in offensive zone
+
+3rd 12:04
+
+Stoppage - Icing
+
+3rd 12:15
+
+Jean-Gabriel Pageau won faceoff against Trevor Zegras in defensive zone
+
+3rd 12:15
+
+Stoppage - Icing
+
+3rd 12:38
+
+Bo Horvat won faceoff against Denver Barkey in defensive zone
+
+3rd 12:38
+
+Shot on goal by Bo Horvat saved by Joseph Woll
+
+3rd 12:48
+
+2-0
+
+Stoppage - Offside
+
+3rd 13:02
+
+Stoppage - TV timeout
+
+3rd 13:02
+
+Christian Dvorak won faceoff against Mathew Barzal in neutral zone
+
+3rd 13:02
+
+Stoppage - Offside
+
+3rd 13:14
+
+Christian Dvorak won faceoff against Mathew Barzal in neutral zone
+
+3rd 13:14
+
+Travis Konecny credited with hit on Matthew Kessel in offensive zone
+
+3rd 13:22
+
+Giveaway by Emil Heineman in defensive zone
+
+3rd 13:25
+
+Giveaway by Christian Dvorak in offensive zone
+
+3rd 13:26
+
+Stoppage - Puck in Crowd
+
+3rd 13:38
+
+Bo Horvat won faceoff against Noah Cates in offensive zone
+
+3rd 13:38
+
+Calum Ritchie shot blocked by Cam York
+
+3rd 13:39
+
+2-0
+
+Stoppage - Puck in Netting
+
+3rd 13:41
+
+Bo Horvat won faceoff against Noah Cates in offensive zone
+
+3rd 13:41
+
+Shot on goal by Ben Hutton saved by Joseph Woll
+
+3rd 13:42
+
+2-0
+
+Stoppage - Goalie Stopped (after SOG)
+
+3rd 13:44
+
+Bo Horvat won faceoff against Noel Acciari in offensive zone
+
+3rd 13:44
+
+Shot on goal by Bo Horvat saved by Joseph Woll
+
+3rd 13:53
+
+2-0
+
+Stoppage - Puck in Netting
+
+3rd 14:50
+
+Stoppage - TV timeout
+
+3rd 14:50
+
+Christian Dvorak won faceoff against Jean-Gabriel Pageau in offensive zone
+
+3rd 14:50
+
+Ondrej Palat credited with hit on Travis Sanheim in defensive zone
+
+3rd 15:07
+
+Tyson Foerster shot blocked by Victor Eklund
+
+3rd 15:31
+
+2-0
+
+Shot on goal by Sean Couturier saved by Ilya Sorokin
+
+3rd 15:58
+
+2-0
+
+Shot missed by Denver Barkey
+
+3rd 15:59
+
+2-0
+
+Goal scored by Cam York assisted by Trevor Zegras and Denver Barkey
+
+3rd 16:20
+
+2-1
+
+Mathew Barzal won faceoff against Christian Dvorak in neutral zone
+
+3rd 16:20
+
+Tyson Foerster credited with hit on Matthew Schaefer in offensive zone
+
+3rd 16:25
+
+Shot on goal by Mathew Barzal saved by Joseph Woll
+
+3rd 16:35
+
+2-1
+
+Shot on goal by Travis Konecny saved by Ilya Sorokin
+
+3rd 17:02
+
+2-1
+
+Stoppage - Goalie Stopped (after SOG)
+
+3rd 17:04
+
+Stoppage - TV timeout
+
+3rd 17:04
+
+Sean Couturier won faceoff against Jean-Gabriel Pageau in offensive zone
+
+3rd 17:04
+
+Stoppage - Hand Pass
+
+3rd 17:36
+
+Bo Horvat won faceoff against Christian Dvorak in offensive zone
+
+3rd 17:36
+
+Shot on goal by Adam Pelech saved by Joseph Woll
+
+3rd 17:37
+
+2-1
+
+Victor Eklund shot blocked by Christian Dvorak
+
+3rd 17:40
+
+2-1
+
+Travis Sanheim shot blocked by Matthew Kessel
+
+3rd 18:05
+
+2-1
+
+Shot missed by Tyson Foerster
+
+3rd 18:41
+
+2-1
+
+Stoppage - Icing
+
+3rd 18:55
+
+Jean-Gabriel Pageau won faceoff against Sean Couturier in defensive zone
+
+3rd 18:55
+
+Shot missed by Sean Couturier
+
+3rd 19:07
+
+2-1
+
+Shot on goal by Tyson Foerster saved by Ilya Sorokin
+
+3rd 19:33
+
+2-1
+
+Shot on goal by Tyson Foerster saved by Ilya Sorokin
+
+3rd 19:46
+
+2-1
+
+Shot missed by Sean Couturier
+
+3rd 19:57
+
+2-1
+
+End of 3rd
+
+3rd
+
+Ilya Sorokin makes 21 saves as Islanders beat Flyers 2-1
+
+ANTHONY SANFILIPPO, Associated Press
+
+Nov 29, 2026
+
+PHILADELPHIA (AP) — Ilya Sorokin has been a nemesis for the Flyers in his career, and he continued that by backstopping the New York Islanders to a 2-1 victory over Philadelphia on Saturday night.
+
+Sorokin made 21 saves and was especially strong in the third period, making a handful of big stops down the stretch to secure the win. It was Sorokin's 13th career victory against Philadelphia, his most against any team in the NHL, five of which have been shutouts.
+
+He looked like he was going to notch a sixth shutout, but Philadelphia got a goal from Cam York with 3:40 to play to post the only goal for the Flyers, who have dropped two of three.
+
+The Islanders scored both of their goals in the second period. Matias Maccelli scored his third goal of the season on a breakaway and former Flyer Brayden Schenn took a pass from Mathew Barzal from behind the net and banged it home during a scramble in front of the net for his seventh goal of the season.
+
+The Islanders have registered at least a point in nine of 11 games.
+
+Joseph Woll made 24 saves in the loss for Philadelphia which has dropped two of three.
+
+Matvei Michkov, who was scratched from Friday's game when he violated a team rule, was expected to be back in the lineup for Philadelphia on Saturday, but he was a late scratch with an illness. Flyers general manager Danny Briere said that team doctors sent Michkov home about an hour before the start of the game.
+
+Islanders: Host Florida on Tuesday.
+
+Flyers: At Toronto on Monday.
+
+___
+
+See AP’s full NHL coverage here
+
+Players Mentioned
+Brayden Schenn
+Mathew Barzal
+Ilya Sorokin
+Joseph Woll
+Matias Maccelli
+Cam York
+Home
+Money
+Trending
+Examples
+About
+Blog
+Shop
+Terms
+Privacy
+Your Privacy Choices 
