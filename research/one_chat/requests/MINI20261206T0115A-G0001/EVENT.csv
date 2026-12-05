@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:ice-hockey:swedish-hockey-league:djurgardens-if:timra-ik:2026-12-05T1415Z,Ice Hockey,Swedish Hockey League,Djurgardens IF,Timra IK,2026-12-06T01:15:00+11:00,https://www.shl.se/game-schedule
