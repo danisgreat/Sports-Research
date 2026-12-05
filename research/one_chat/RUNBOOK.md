@@ -103,6 +103,16 @@ python -m ml one-chat register-requests --folder <prep folder>/MINI21
 
 **Late starts (owner, 22 November 2026).** A request may be sent, registered, researched and sealed after the scheduled start. Games often start late, and what counts is the **actual first play**, never the scheduled time. Such a game is a full game log: same request, card, seal, settlement and canonical P-ID as any other. It is scored when the card's not-started page was observed during the research and the server seal came before the first play captured at settlement. If play had already begun, the card is kept as research and does not count. Research is never cut short for the start.
 
+**The first 15 minutes are normal (LATE-GRACE-v1, owner order of 5 December 2026).** Games often begin a few minutes after
+the listed time, the NBA above all. Research and the seal may run up to 15 minutes past the scheduled start as an ordinary
+thing: the research is not stopped, hurried or flagged. Once it passes the scheduled start, open the not-started page again
+and write that later time in `not_started_observed_at`; if the page shows play has begun, stop and say so under
+`outcome_exposure`. A game with no first-play capture is then timed from its scheduled start plus 15 minutes, so a card
+researched and sealed inside the window counts. A captured first play still governs, a `NONE_FOUND` card keeps the
+scheduled start, and past the fifteenth minute the rule above applies
+([amendment](../external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-05.md)). `one-chat score` reports
+`games_first_play_late_grace`, and the chat packet states the rule.
+
 **Timing (v29.2).** Earlier requests are still better where they are possible: they leave time for confirmed lineups, a
 check drop and a seal before first play. Between 18 and 22 November every request in the live minis was registered
 within ten minutes of the scheduled start (one after it), and research ran as short as 81 seconds. The packet names the

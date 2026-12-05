@@ -117,6 +117,12 @@ DROP_BRANCH = "card-drops"
 # excludes the game. Tennis and other sports with estimated start times keep the capture requirement.
 FIRSTPLAY_PROXY_SPORTS = ("Basketball", "Ice Hockey", "American Football", "Baseball", "Soccer", "Cricket",
                           "Rugby League", "Rugby Union", "Australian Rules")
+# LATE-GRACE-v1 (SCV v23, owner order 5 December 2026): games often begin a few minutes after the listed time, so
+# research and the seal may run up to this many minutes past the scheduled start as a normal thing. Where a game is timed
+# from its scheduled start (FIRSTPLAY-PROXY-v1), that start is moved this far later for a card whose not-started page was
+# read at or after the scheduled start: the card itself shows play had not begun when the research passed the listed time.
+# A supplied first play still governs, and a NONE_FOUND card (SEAL-COND-v1) keeps the scheduled start.
+START_GRACE_MINUTES = 15
 
 
 class OneChatError(ValueError):
@@ -1257,6 +1263,18 @@ def scheduled_proxy(card: dict, registered: str) -> str:
     return min(times).astimezone(timezone.utc).isoformat() if times else ""
 
 
+def late_grace(card: dict, proxy: str) -> str:
+    """LATE-GRACE-v1: the proxy start moved START_GRACE_MINUTES later, as an ISO time, for a card whose not-started page
+    was read at or after that scheduled start; '' when the card has no such observation (the proxy stays as it is)."""
+    if card.get("not_started_source", "").strip().upper() == NOT_STARTED_CONDITIONAL:
+        return ""
+    try:
+        start, seen = T.clock(proxy, "scheduled start"), T.clock(card["not_started_observed_at"], "not_started_observed_at")
+    except (KeyError, ValueError, TypeError):
+        return ""
+    return (start + timedelta(minutes=START_GRACE_MINUTES)).astimezone(timezone.utc).isoformat() if seen >= start else ""
+
+
 def _conditional(rows: list[dict]) -> dict:
     """p of each side given that the line is decided (no push): p / (sum of the line's priced sides)."""
     total = {}
@@ -1397,7 +1415,7 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
     if missing_sealed:
         custody.append("Sealed games omitted from supplied intakes: " + ", ".join(missing_sealed))
     registered_start = {r["card_key"]: r.get("scheduled_start", "") for r in repo.requests}
-    proxied = set()
+    proxied, graced = set(), set()
     for r in repo.requests:
         if r["card_key"] not in cards and r["card_key"] not in {d["card_key"] for d in repo.dispositions}:
             custody.append(r["card_key"]+": registered request has no accounted-for card/disposition intake")
@@ -1468,8 +1486,11 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
                 and card["sport"] in FIRSTPLAY_PROXY_SPORTS):
             proxy = scheduled_proxy(card, registered_start.get(key, ""))
             if proxy:
-                starts, first_play = {proxy}, {"SCHEDULED_PROXY"}
+                later = late_grace(card, proxy)
+                starts, first_play = {later or proxy}, {"SCHEDULED_PROXY"}
                 proxied.add(key)
+                if later:
+                    graced.add(key)
         first_play = {"UNVERIFIED" if f == "NOT_CAPTURED" else f for f in first_play}
         label = timing_label(card, next(iter(starts)), seals[key]) if len(starts) == 1 else "TIMING_UNKNOWN"
         dropped = [r for r in priced if (r["label"], r["side"]) not in done] if due else []
@@ -1634,6 +1655,7 @@ def score(intakes, outcomes, out, *, root=ROOT, captures=None, cohort=None, base
                    games_settlement_unattainable=sum(c["exclusion"] == "SETTLEMENT_UNATTAINABLE" for c in coverage),
                    games_first_play_unverified=sum(c["exclusion"] == "FIRST_PLAY_UNVERIFIED" for c in coverage),
                    games_first_play_scheduled_proxy=sum(1 for c in coverage if c["card_key"] in proxied and c["eligible"]),
+                   games_first_play_late_grace=sum(1 for c in coverage if c["card_key"] in graced and c["eligible"]),
                    worst_case_verdict="NOT_ASSESSABLE" if custody else worst_case["verdict"],
                    worst_case_e_value=worst_case["e_value"], worst_case_lower_bound_95=worst_case["lower_bound_95"],
                     assessed_prefix_mean=decision["assessed_prefix_mean"],

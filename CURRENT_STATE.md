@@ -10,13 +10,14 @@ scores remain intact. Track P (ONE-CHAT-v3) is separate: its current count and
 verdict are in the predictive-advantage line below, printed by `python -m ml one-chat score`.
 No historical rows enter its registry or sequential test.
 
-**Current release — MDS-2026.12.03-v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6 (SCV-2026.12.01-v22 unchanged): the audit's improvements.** Owner order 3 December 2026, after the [on-request audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md), which found the one-chat cards at a coin flip on supplied lines (top two 31–31, Brier 0.2492) and the research too thin to move a number. [Implementation](research/verification/framework_change_2026-12-03-1/IMPLEMENTATION.md) · [plan amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-03.md) · [brief v30.0](research/external/ONE_CHAT_BRIEF_v30.0.md):
+**Current release — MDS-2026.12.03-v30.0 / CR-2026.12.03-R1 / P-2026.12.03-v30.0 / SEL-2026.12.03-v6 (scoring SCV-2026.12.05-v23 from 5 December 2026, item 7): the audit's improvements.** Owner order 3 December 2026, after the [on-request audit of 3 December 2026](research/verification/audit_2026-12-03-1/AUDIT_REPORT.md), which found the one-chat cards at a coin flip on supplied lines (top two 31–31, Brier 0.2492) and the research too thin to move a number. [Implementation](research/verification/framework_change_2026-12-03-1/IMPLEMENTATION.md) · [plan amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-03.md) · [brief v30.0](research/external/ONE_CHAT_BRIEF_v30.0.md):
 (1) **data pack and frozen reference** (DATA-PACK-v1, TEAM-CENTRE-v2): `one-chat prepare` gives every game both sides' season, last-5/10/20 scoring, rest and back-to-backs from the repository's history, and freezes a reference probability for every line it can price into CONTRACTS.csv (`baseline_p`), so every card is scored against arithmetic on identical rows;
 (2) **SR-KIT-v30.0** (KIT-v2): measured regulation-tie share in ice hockey (0.208 against 0.167) and NFL key margins (3 and 7); the v24.15 kit is kept byte for byte for its receipts;
 (3) **RANK-v6**: calibrated chances from the settled record (0.74 of the departure from 0.5; 0.40 of the departure from a fixed line's own win rate), a 0.58 floor, no pick without the decisive facts or with an unmeasured absence or an unsupported move from the reference, sports and families whose picks lost more than they won suspended, one pick per driver;
 (4) **sources**: RotoWire, the r.jina.ai proxy and the Open-Meteo API removed from the chat source lists (each contradicted a rule); StatMuse is no longer the first source;
 (5) **FREEZE-v2**: nothing statistical changes until 100 RANK-v6 picks, then a review with six registered hypotheses; `ml audit-metrics` runs after every import.
 (6) **live sources in order** (SRC-LADDER-v1, owner order 3 December 2026, added after the release with no version change): `one-chat prepare` prints each game's live sources for every kind of fact, in the order to open them and asked live, and `ml source-ladder --fetch` opens them in turn until one answers. Only free sources are used: nothing that needs payment, a subscription, a login or a key is listed, and a page that asks for one is skipped ([record](research/verification/framework_change_2026-12-03-2/IMPLEMENTATION.md)). On 4 December 2026 43 rejected sources were re-tested live and 8 were good enough to return to the permitted list; 67 could not be reached that time ([record](research/verification/source_retest_2026-12-04-1/REPORT.md)). A second pass the same day reached 61 of those 67: 8 more were good enough, 53 stay rejected, and 6 could not be re-tested because the cloud environment would not allow their sites ([record](research/verification/source_retest_2026-12-04-2/REPORT.md)).
+(7) **the first 15 minutes after the listed start are normal** (LATE-GRACE-v1, owner order 5 December 2026, SCV-2026.12.05-v23; the other versions are unchanged): research and the seal may run up to 15 minutes past a game's scheduled start, and a game with no first-play capture is timed from its scheduled start plus 15 minutes when the card's not-started page was read at or after that start. A captured first play still governs. By the owner's decision the cards already sealed are rescored: seven games of 18 to 26 November now count (13 → 20 games in the sequence), with no change of verdict; their results were known when the rule was made ([amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-05.md) · [record](research/verification/framework_change_2026-12-05-1/IMPLEMENTATION.md)).
 Not implemented, by standing owner rules: recording prices or closing lines, using the line as a prior, and earlier request times.
 
 **Previous release — MDS-2026.12.01-v29.9 / CR-2026.12.01-R4 / P-2026.12.01-v29.9 / SCV-2026.12.01-v22: six owner items.** Owner order 1 December 2026 ([implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md)):
@@ -67,7 +68,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 
 | Item | Value |
 |---|---|
-| Versions (from `VERSIONS.csv`) | MDS-2026.12.03-v30.0 · CR-2026.12.03-R1 · P-2026.12.03-v30.0 · SCV-2026.12.01-v22 · SEL-2026.12.03-v6 |
+| Versions (from `VERSIONS.csv`) | MDS-2026.12.03-v30.0 · CR-2026.12.03-R1 · P-2026.12.03-v30.0 · SCV-2026.12.05-v23 · SEL-2026.12.03-v6 |
 | Highest canonical ID / next | P-716 / **P-717** (from the import mappings) |
 | Historical cards used for training | 716 cards; 3212 admitted contract rows, 1421 with stated p; historical study, not prospective issuance |
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
@@ -89,7 +90,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Status | ACTIVE |
 | Method | MDS-2026.12.03-v30.0 (generated from VERSIONS.csv) |
 | Control revision | CR-2026.12.03-R1 (generated from VERSIONS.csv) |
-| Scoring version | SCV-2026.12.01-v22 (generated from VERSIONS.csv) |
+| Scoring version | SCV-2026.12.05-v23 (generated from VERSIONS.csv) |
 | Selection version | SEL-2026.12.03-v6 (generated from VERSIONS.csv) |
 | Prompt suite | P-2026.12.03-v30.0 (generated from VERSIONS.csv) |
 | Learning pipeline | MLSCOPE-v3 with ML-SEP-v1 (no promoted model) and LEARNLOG-v1; store, ledger and release values are in the generated block above. No active release: MLB-CYCLE-4, NHL-CYCLE-6 and NBA-CYCLE-4 were retired on 16 November 2026 (stale, zero frozen games); the declared card references are unchanged. One-chat intakes and scores: [research/one_chat/](research/one_chat/README.md). |
@@ -146,7 +147,7 @@ Full tables: [research/scoreboard/SCOREBOARD.md](research/scoreboard/SCOREBOARD.
 | Base rates and regimes | [BASE_RATES_REGISTER.md](PARAMETERS.md#part-c-base_rates_register) |
 | Sources and reachability | [SOURCES.md](SOURCES.md) |
 | Previous results | [ARCHIVE_USE_GUIDE.md](ARCHIVE_USE_GUIDE.md), [Previous Sports Results/README.md](https://github.com/danisgreat/Sports-Research/blob/2ea94f6f718d1f43c7af9e567008495114ef9cef/Previous%20Sports%20Results/README.md) |
-| Scoring | SCV-2026.12.01-v22 (generated from VERSIONS.csv) |
+| Scoring | SCV-2026.12.05-v23 (generated from VERSIONS.csv) |
 | Verification | [VERIFICATION_PROTOCOL.md](VERIFICATION_PROTOCOL.md) |
 | Proposed improvements | [HYPOTHESIS_REGISTER.md](HYPOTHESIS_REGISTER.md) |
 | Retrospective and recommendation status | [FRAMEWORK_RETROSPECTIVE_2026-10-09.md](archive/root_documents_2026-10-14/FRAMEWORK_RETROSPECTIVE_2026-10-09.md); latest audit [retrospective_2026-11-16-1](research/verification/retrospective_2026-11-16-1/RETROSPECTIVE_REPORT.md) (on request, P-001 to P-685) with its [improvement plan](research/verification/framework_change_2026-11-16-1/CHANGE_PROPOSAL.md); earlier cohort retrospectives of 11, 16 and 21 October under research/verification/ |

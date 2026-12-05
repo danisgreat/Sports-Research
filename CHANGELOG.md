@@ -1,5 +1,25 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 5 December 2026 — LATE-GRACE-v1 (owner order; SCV-2026.12.05-v23, other versions unchanged): the first 15 minutes after the listed start are normal
+
+Owner order: "add a rule that pre game research can go on up to 15 minutes past the official start time, and this should be
+treated as a normal thing." [Amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-05.md).
+- Research and the seal may run up to 15 minutes past a game's scheduled start. The research is not stopped, hurried or
+  flagged; once it passes the scheduled start the not-started page is read again and that time recorded.
+- `ml one-chat score`: a game timed from its scheduled start (FIRSTPLAY-PROXY-v1) is timed from that start plus 15 minutes
+  when the card's not-started page was read at or after the scheduled start. A captured first play still governs; a
+  `NONE_FOUND` card and a card with no such observation keep the scheduled start. New summary field
+  `games_first_play_late_grace`.
+- **Games already sealed are rescored (owner decision the same day).** Seven games of 18 to 26 November 2026, sealed 3 to
+  14 minutes after their listed start with a not-started page read after it, now count: the sequence goes from 13 games
+  to 20, the mean from −0.0217 to −0.0118, and the verdict does not change. Their results were known when the rule was
+  made ([record](research/verification/framework_change_2026-12-05-1/IMPLEMENTATION.md)).
+- The chat packet from `one-chat prepare` states the rule, and the seal note for a seal inside the window names it.
+- Tests: `ml/tests/test_scv23_late_grace.py`. The brief v30.0 is unchanged (its late-start wording already allows it).
+- Test repair: `test_omitting_a_sealed_intake_is_not_assessable` read today's clock, so from 4 December 2026 its unsettled
+  20 November game passed the 14-day settlement deadline and the test failed on `main`. It now passes a fixed `as_of`.
+- No statistic, selection rule, kit or card format changes (FREEZE-v2 holds).
+
 ## 4 December 2026 — rejected sources re-tested, second pass (owner request; no version change)
 
 Owner request: "merge it and try the remaining 67 again."
