@@ -16,8 +16,9 @@ treated as a normal thing." [Amendment](research/external/EVALUATION_PLAN_v29.0_
   made ([record](research/verification/framework_change_2026-12-05-1/IMPLEMENTATION.md)).
 - The chat packet from `one-chat prepare` states the rule, and the seal note for a seal inside the window names it.
 - Tests: `ml/tests/test_scv23_late_grace.py`. The brief v30.0 is unchanged (its late-start wording already allows it).
-- Test repair: `test_omitting_a_sealed_intake_is_not_assessable` read today's clock, so from 4 December 2026 its unsettled
-  20 November game passed the 14-day settlement deadline and the test failed on `main`. It now passes a fixed `as_of`.
+- Test repair: `test_omitting_a_sealed_intake_is_not_assessable` and
+  `test_an_unsettled_earlier_game_holds_back_later_games_until_it_settles` read today's clock, so from 4 December 2026 their
+  unsettled 20 November game passed the 14-day settlement deadline and both failed on `main`. Each now passes a fixed `as_of`.
 - No statistic, selection rule, kit or card format changes (FREEZE-v2 holds).
 
 ## 4 December 2026 — rejected sources re-tested, second pass (owner request; no version change)

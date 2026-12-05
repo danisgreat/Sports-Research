@@ -372,7 +372,9 @@ def test_an_unsettled_earlier_game_holds_back_later_games_until_it_settles(repo,
     folder = build(repo, tmp_path, many(4))
     path = outcomes(repo, tmp_path / "cap", ["CHAT1-G0001", "CHAT1-G0003", "CHAT1-G0004"])
     commit_all(repo)
-    s = run(repo, tmp_path, [folder], [path], "s1")
+    # A fixed clock: read at today's time the unsettled game is past its 14-day settlement deadline, is dropped by rule
+    # and no longer holds the later games back (this test began to fail on 4 December 2026 for that reason).
+    s = run(repo, tmp_path, [folder], [path], "s1", as_of="2026-11-21T00:00:00+00:00")
     assert s["games_in_sequence"] == 1 and s["games_held_back_by_unsettled_earlier_game"] == 2
 
 

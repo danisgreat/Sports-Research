@@ -18,9 +18,10 @@ statistic, selection rule, kit or card format changes (FREEZE-v2 holds).
 | [ml/tests/test_scv23_late_grace.py](../../../ml/tests/test_scv23_late_grace.py) | Eight tests (below) |
 | RUNBOOK §7, RULES_REFERENCE, CHANGELOG, CURRENT_STATE, VERSIONS.csv | The rule and the scoring version |
 
-One unrelated repair rides along: `test_omitting_a_sealed_intake_is_not_assessable` (ml/tests/test_forecast_integrity.py)
-read today's clock. From 4 December 2026 its unsettled 20 November game passed the 14-day settlement deadline, so the test
-failed on `main` with or without this change. It now passes a fixed `as_of`; what it checks is unchanged.
+One unrelated repair rides along. Two tests read today's clock: `test_omitting_a_sealed_intake_is_not_assessable`
+(ml/tests/test_forecast_integrity.py) and `test_an_unsettled_earlier_game_holds_back_later_games_until_it_settles`
+(ml/tests/test_one_chat.py). From 4 December 2026 their unsettled 20 November game passed the 14-day settlement deadline,
+so both failed on `main` with or without this change. Each now passes a fixed `as_of`; what they check is unchanged.
 
 Not changed: the card format, `check()` (a `NONE_FOUND` card must still end its research before the scheduled start),
 `timing_label`, the seal itself and the brief v30.0, whose late-start wording already allows working past the listed time.
