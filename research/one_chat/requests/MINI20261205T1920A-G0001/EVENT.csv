@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:cricket:wbbl:sydney-sixers-women:perth-scorchers-women:2026-12-05T0820Z,Cricket,WBBL,Sydney Sixers Women,Perth Scorchers Women,2026-12-05T19:20:00+11:00,https://www.cricket.com.au/matches

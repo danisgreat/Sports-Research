@@ -1,0 +1,14 @@
+card_key,side,field,value,basis
+MINI20261205T1920A-G0001,GAME,pack_status,STALE,latest Cricket T20/WBBL game held: 2026-11-02; game date 2026-12-05
+MINI20261205T1920A-G0001,GAME,history_competition,Cricket T20/WBBL,the repository history this pack reads
+MINI20261205T1920A-G0001,HOME,team,Sydney Sixers,Cricket T20/WBBL history name for 'Sydney Sixers Women'
+MINI20261205T1920A-G0001,HOME,last5_first_innings_avg,162.0,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,HOME,last10_first_innings_avg,152.1,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,HOME,last20_first_innings_avg,154.95,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,HOME,first_innings_games,50,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,AWAY,team,Perth Scorchers,Cricket T20/WBBL history name for 'Perth Scorchers Women'
+MINI20261205T1920A-G0001,AWAY,last5_first_innings_avg,160.2,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,AWAY,last10_first_innings_avg,157.7,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,AWAY,last20_first_innings_avg,145.7,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,AWAY,first_innings_games,52,Cricket T20/WBBL games dated before 2026-12-05
+MINI20261205T1920A-G0001,GAME,reference_status,NO_KIT_ENGINE_FOR_INNINGS_LINES,
