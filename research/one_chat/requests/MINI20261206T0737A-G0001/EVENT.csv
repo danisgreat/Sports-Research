@@ -1,0 +1,2 @@
+event_id,sport,competition,home,away,scheduled_start,schedule_source
+REQ:ice-hockey:nhl-regular-season:cgy-flames:was-capitals:2026-12-05T2037Z,Ice Hockey,NHL Regular Season,CGY Flames,WAS Capitals,2026-12-06T07:37:00+11:00,https://www.nhl.com/schedule
