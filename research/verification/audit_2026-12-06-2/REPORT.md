@@ -54,6 +54,23 @@ permitted results page instead. None of the grades changed. No Bing page remains
 The Djurgården rows in the committed `outcomes/2026-12-06-1` file were left as they were. The re-sourced rows in
 this file give the same grades and load later, so the score uses them.
 
+### Second source for the six soccer cards (added 08:40 AEDT)
+
+The owner asked for results to be confirmed across sources. ScoreMondo match pages were opened (permitted for this
+reader; no odds seen). Each agrees with Futbol24 on the full-time and half-time score, so no grade changes:
+
+| Card | ScoreMondo | Page |
+|---|---|---|
+| MINI20261206T0130B-G0001 | 2–0, HT 0–0, corners 7 + 2 = 9 (same as the commentary count) | `https://scoremondo.com/en/match/augsburg-1-fc-koln-31641656` |
+| MINI20261206T0130C-G0001 | 3–1, HT 0–1 | `https://scoremondo.com/en/match/bayer-04-leverkusen-borussia-monchengladbach-31641655` |
+| MINI20261206T0130D-G0001 | 1–3, HT 1–1 | `https://scoremondo.com/en/match/rb-leipzig-1-fsv-mainz-05-31641652` |
+| MINI20261206T0130E-G0001 | 1–1, HT 1–1 | `https://scoremondo.com/en/match/freiburg-tsg-1899-hoffenheim-31641653` |
+| MINI20261206T0130F-G0001 | 1–2, HT 1–1 | `https://scoremondo.com/en/match/1-fc-union-berlin-hamburger-sv-31641651` |
+| MINI20261206T0335A-G0001 | 3–1, HT 3–0 | `https://scoremondo.com/en/match/manchester-united-coventry-city-31641635` |
+
+Captures are `SM_<page>.html` under `/home/user/one_chat_captures/2026-12-06-2`. The outcome rows still cite
+Futbol24; ScoreMondo is recorded here as the confirming source.
+
 ## Sources tried and not used
 
 | Source | Why not used |
@@ -63,6 +80,12 @@ this file give the same grades and load later, so the score uses them.
 | Club and newspaper match reports (Griffins site, Rome Sentinel, SVT, Expressen, Aftonbladet, gp.se) | Outside the session's network. A request to add five of these hosts was rejected by the environment service, and was not repeated. |
 | TheSportsDB Latvian league and team pages | Allowed, but no Punks or Prizma result after March 2026. |
 | TheSportsDB API | The address carries a key, so it is excluded under the free-sources rule. |
+| worldfootball.net, weltfussball.de | Refuse this reader (BLOCKED). |
+| footballcritic.com | Rules unreadable (RULES_UNKNOWN). |
+| theahl.com game centre (second AHL source) | The session's permission check refused the render, so it was not pursued. The AHL rows rest on TheSportsDB alone. |
+| Wikipedia, Latvian league season page | Answered HTTP 429 ("request is automated"). Requests to Wikipedia were stopped. |
+| Bing search for Punks v Prizma | Used only to find candidate pages. It returned no page about this game. |
+| The owner's own computer | No computer is connected to this session, so its browser could not be used. |
 
 ## Still unsettled
 
