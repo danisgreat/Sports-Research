@@ -1,5 +1,18 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 6 December 2026 — fixing why the picks lost: reporting rule, current history, country-named leagues (owner requests; no version change)
+
+Owner: "fix the problems you found so the picks improve". [Record](research/verification/framework_change_2026-12-06-1/IMPLEMENTATION.md).
+- RUNBOOK §10 (REPORT-v1): card replies lead with the RANK-v6 result, "No pick" when nothing is ranked; excluded sides are
+  leans with their reason, never "Pick". RANK-v6 has ranked no line since 4 December.
+- Learning store: NBA and NHL results to 5 December, Bundesliga, Premier League, La Liga and Serie A results to 5 December
+  (Fox Sports scoreboards, record-advance checks). Data packs read CURRENT again.
+- `research/one_chat/COMPETITION_ALIASES.csv`: "Germany Bundesliga 1", "English Premier League", "Finland SM Liiga" and
+  "Australia NBL" now reach their history; every soccer card's pack had said NO_HISTORY_FOR_COMPETITION.
+- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis and rugby statistics from free sources whose rules
+  allow scripted reading.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 5 December 2026 — NBL sources re-tested and one added (owner request; no version change)
 
 Owner request after the Adelaide 36ers v Tasmania JackJumpers request could not be researched: "add these as alternative
