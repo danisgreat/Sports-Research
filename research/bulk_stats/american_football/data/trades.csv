@@ -1,0 +1,1500 @@
+competition,trade_id,season,trade_date,gave,received,pick_season,pick_round,pick_number,conditional,pfr_id,pfr_name,source_url
+NFL,1538,2021,2021-03-17,IND,PHI,2021,3,84,0,GolsCh00,Chauncey Golston,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1538,2021,2021-03-17,IND,PHI,2022,1,16,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1538,2021,2021-03-17,PHI,IND,,,,,WentCa00,Carson Wentz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1539,2021,2021-03-17,MIA,TEN,2021,7,232,0,HoskPh00,Phil Hoskins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1539,2021,2021-03-17,TEN,MIA,,,,,WilsIs00,Isaiah Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1539,2021,2021-03-17,TEN,MIA,2022,7,247,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1540,2021,2021-03-17,LV,NE,,,,,BrowTr02,Trent Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1540,2021,2021-03-17,LV,NE,2022,7,243,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1540,2021,2021-03-17,NE,LV,2022,5,164,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1541,2021,2021-03-17,HOU,MIA,,,,,McKiBe00,Benardrick McKinney,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1541,2021,2021-03-17,HOU,MIA,2021,7,231,0,ColeLa03,Larnel Coleman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1541,2021,2021-03-17,MIA,HOU,2021,6,203,0,StevMa00,Marquez Stevenson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1542,2021,2021-03-17,HOU,NE,2021,4,122,0,ShelTy00,Tyler Shelvin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1542,2021,2021-03-17,HOU,NE,2021,6,188,0,BledJo00,Joshuah Bledsoe,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1542,2021,2021-03-17,NE,HOU,,,,,CannMa00,Marcus Cannon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1542,2021,2021-03-17,NE,HOU,2021,5,158,0,NixoDa00,Daviyon Nixon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1542,2021,2021-03-17,NE,HOU,2021,6,195,0,LopeRo00,Roy Lopez,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1543,2021,2021-03-17,DET,LA,2023,7,235,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1543,2021,2021-03-17,LA,DET,,,,,BrocMi00,Michael Brockers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1544,2021,2021-03-17,JAX,NO,2021,7,229,0,StraMi03,Mike Strachan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1544,2021,2021-03-17,NO,JAX,,,,,BrowMa01,Malcom Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1545,2021,2021-03-17,ATL,BUF,2022,7,231,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1545,2021,2021-03-17,BUF,ATL,,,,,SmitLe00,Lee Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1546,2021,2021-03-17,ARI,LV,2021,3,79,0,KoonMa00,Malcolm Koonce,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1546,2021,2021-03-17,LV,ARI,,,,,HudsRo00,Rodney Hudson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1546,2021,2021-03-17,LV,ARI,2021,7,247,0,MeneMi00,Michal Menet,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1537,2021,2021-03-18,DET,LA,,,,,StafMa00,Matthew Stafford,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1537,2021,2021-03-18,LA,DET,,,,,GoffJa00,Jared Goff,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1537,2021,2021-03-18,LA,DET,2021,3,101,0,MeliIf00,Ifeatu Melifonwu,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1537,2021,2021-03-18,LA,DET,2022,1,32,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1537,2021,2021-03-18,LA,DET,2023,1,6,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1547,2021,2021-03-18,BAL,LV,2022,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1547,2021,2021-03-18,LV,BAL,,,,,OlivJo00,Josh Oliver,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1548,2021,2021-03-18,LV,SEA,,,,,JackGa00,Gabe Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1548,2021,2021-03-18,SEA,LV,2021,5,167,0,HobbNa00,Nate Hobbs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1549,2021,2021-03-18,HOU,NE,2022,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1549,2021,2021-03-18,NE,HOU,,,,,IzzoRy00,Ryan Izzo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1550,2021,2021-03-19,CIN,HOU,,,,,FinlRy00,Ryan Finley,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1550,2021,2021-03-19,CIN,HOU,2021,7,233,0,FunkJa00,Jake Funk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1550,2021,2021-03-19,HOU,CIN,2021,6,202,0,EvanCh02,Chris Evans,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1551,2021,2021-03-25,ARI,MIN,,,,,ColeMa02,Mason Cole,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1551,2021,2021-03-25,MIN,ARI,2021,6,223,0,GowaTa00,Tay Gowan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1552,2021,2021-03-26,MIA,SF,2021,1,3,0,LancTr00,Trey Lance,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1552,2021,2021-03-26,SF,MIA,2021,1,12,0,ParsMi00,Micah Parsons,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1552,2021,2021-03-26,SF,MIA,2022,1,29,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1552,2021,2021-03-26,SF,MIA,2023,1,29,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1552,2021,2021-03-26,SF,MIA,2022,3,102,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1553,2021,2021-03-26,MIA,PHI,2021,1,12,0,ParsMi00,Micah Parsons,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1553,2021,2021-03-26,MIA,PHI,2021,4,123,0,McPhZe00,Zech McPhearson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1553,2021,2021-03-26,MIA,PHI,2022,1,15,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1553,2021,2021-03-26,PHI,MIA,2021,1,6,0,WaddJa00,Jaylen Waddle,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1553,2021,2021-03-26,PHI,MIA,2021,5,156,0,LoudIs00,Isaiahh Loudermilk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1554,2021,2021-04-05,CAR,NYJ,2021,6,226,0,SmitTr05,Trey Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1554,2021,2021-04-05,CAR,NYJ,2022,2,38,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1554,2021,2021-04-05,CAR,NYJ,2022,4,111,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1554,2021,2021-04-05,NYJ,CAR,,,,,DarnSa00,Sam Darnold,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1556,2021,2021-04-22,MIA,WAS,,,,,FlowEr00,Ereck Flowers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1556,2021,2021-04-22,MIA,WAS,2021,7,258,0,MilnDa00,Dax Milne,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1556,2021,2021-04-22,WAS,MIA,2021,7,244,0,DoakGe00,Gerrid Doaks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,BAL,KC,,,,,BrowOr00,Orlando Brown Jr.,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,BAL,KC,2021,2,58,0,BoltNi00,Nick Bolton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,BAL,KC,2022,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,KC,BAL,2021,1,31,0,OwehJa00,Jayson Oweh,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,KC,BAL,2021,3,94,0,ClevBe00,Ben Cleveland,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,KC,BAL,2021,4,136,0,WilsMa04,Marco Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1555,2021,2021-04-23,KC,BAL,2022,5,173,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1557,2021,2021-04-28,CAR,DEN,,,,,BridTe00,Teddy Bridgewater,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1557,2021,2021-04-28,DEN,CAR,2021,6,191,0,JackTa02,Tarron Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1558,2021,2021-04-29,DAL,PHI,2021,1,10,0,SmitDe07,DeVonta Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1558,2021,2021-04-29,PHI,DAL,2021,1,12,0,ParsMi00,Micah Parsons,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1558,2021,2021-04-29,PHI,DAL,2021,3,84,0,GolsCh00,Chauncey Golston,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1559,2021,2021-04-29,CHI,NYG,2021,1,20,0,ToneKa00,Kadarius Toney,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1559,2021,2021-04-29,CHI,NYG,2021,5,164,0,JohnJa15,Jamar Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1559,2021,2021-04-29,CHI,NYG,2022,1,7,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1559,2021,2021-04-29,CHI,NYG,2022,4,112,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1559,2021,2021-04-29,NYG,CHI,2021,1,11,0,FielJu00,Justin Fields,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1560,2021,2021-04-29,MIN,NYJ,2021,1,14,0,VeraAl00,Alijah Vera-Tucker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1560,2021,2021-04-29,MIN,NYJ,2021,4,143,0,GillTy00,Tyree Gillespie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1560,2021,2021-04-29,NYJ,MIN,2021,1,23,0,DarrCh00,Christian Darrisaw,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1560,2021,2021-04-29,NYJ,MIN,2021,3,66,0,MondKe00,Kellen Mond,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1560,2021,2021-04-29,NYJ,MIN,2021,3,86,0,DaviWy00,Wyatt Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1562,2021,2021-04-30,ATL,DEN,2021,2,35,0,WillJa10,Javonte Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1562,2021,2021-04-30,ATL,DEN,2021,6,219,0,WillSe00,Seth Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1562,2021,2021-04-30,DEN,ATL,2021,2,40,0,GranRi00,Richie Grant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1562,2021,2021-04-30,DEN,ATL,2021,4,114,0,DalmDr00,Drew Dalman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1563,2021,2021-04-30,CIN,NE,2021,2,38,0,BarmCh00,Christian Barmore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1563,2021,2021-04-30,NE,CIN,2021,2,46,0,CarmJa00,Jackson Carman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1563,2021,2021-04-30,NE,CIN,2021,4,122,0,ShelTy00,Tyler Shelvin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1563,2021,2021-04-30,NE,CIN,2021,4,139,0,SmitDA03,D'Ante Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1564,2021,2021-04-30,CAR,CHI,2021,2,39,0,JenkTe00,Teven Jenkins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1564,2021,2021-04-30,CAR,CHI,2021,5,151,0,BoroLa00,Larry Borom,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1564,2021,2021-04-30,CHI,CAR,2021,2,52,0,OwusJe00,Jeremiah Owusu-Koramoah,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1564,2021,2021-04-30,CHI,CAR,2021,3,83,0,TremTo00,Tommy Tremble,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1564,2021,2021-04-30,CHI,CAR,2021,6,204,0,SmitSh03,Shi Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1565,2021,2021-04-30,MIA,NYG,2021,2,50,0,OjulAz00,Azeez Ojulari,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1565,2021,2021-04-30,MIA,NYG,2022,3,81,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1565,2021,2021-04-30,NYG,MIA,2021,2,42,0,EichLi00,Liam Eichenberg,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1566,2021,2021-04-30,LV,SF,2021,2,48,0,BankAa00,Aaron Banks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1566,2021,2021-04-30,LV,SF,2021,4,121,0,SmitJo03,Jordan Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1566,2021,2021-04-30,SF,LV,2021,2,43,0,MoehTr00,Trevon Moehrig,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1566,2021,2021-04-30,SF,LV,2021,7,230,0,MorrJi00,Jimmy Morrissey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1567,2021,2021-04-30,CAR,CLE,2021,2,52,0,OwusJe00,Jeremiah Owusu-Koramoah,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1567,2021,2021-04-30,CAR,CLE,2021,4,113,0,BarnDe02,Derrick Barnes,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1567,2021,2021-04-30,CLE,CAR,2021,2,59,0,MarsTe00,Terrace Marshall Jr.,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1567,2021,2021-04-30,CLE,CAR,2021,3,89,0,CollNi00,Nico Collins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1568,2021,2021-04-30,CAR,PHI,2021,3,73,0,WillMi08,Milton Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1568,2021,2021-04-30,CAR,PHI,2021,6,191,0,JackTa02,Tarron Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1568,2021,2021-04-30,PHI,CAR,2021,3,70,0,ChriBr00,Brady Christensen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1569,2021,2021-04-30,DEN,NYG,2021,3,71,0,RobiAa00,Aaron Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1569,2021,2021-04-30,NYG,DEN,2021,3,76,0,AdebPa00,Paulson Adebo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1569,2021,2021-04-30,NYG,DEN,2021,5,164,0,JohnJa15,Jamar Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1570,2021,2021-04-30,DEN,NO,2021,3,76,0,AdebPa00,Paulson Adebo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1570,2021,2021-04-30,NO,DEN,2021,3,98,0,MeinQu00,Quinn Meinerz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1570,2021,2021-04-30,NO,DEN,2021,3,105,0,BrowBa01,Baron Browning,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1571,2021,2021-04-30,GB,TEN,2021,3,92,0,RiceMo00,Monty Rice,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1571,2021,2021-04-30,GB,TEN,2021,4,135,0,WeavRa00,Rashad Weaver,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1571,2021,2021-04-30,TEN,GB,2021,3,85,0,RodgAm00,Amari Rodgers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1572,2021,2021-04-30,LA,SF,2021,3,88,0,SermTr00,Trey Sermon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1572,2021,2021-04-30,SF,LA,2021,4,117,0,BrowBo04,Bobby Brown III,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1572,2021,2021-04-30,SF,LA,2021,4,121,0,SmitJo03,Jordan Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1573,2021,2021-04-30,CAR,HOU,2021,3,89,0,CollNi00,Nico Collins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1573,2021,2021-04-30,HOU,CAR,2021,4,109,0,FitzDe00,Dez Fitzpatrick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1573,2021,2021-04-30,HOU,CAR,2021,5,158,0,NixoDa00,Daviyon Nixon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1573,2021,2021-04-30,HOU,CAR,2022,4,137,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1574,2021,2021-05-01,CAR,TEN,2021,4,109,0,FitzDe00,Dez Fitzpatrick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1574,2021,2021-05-01,TEN,CAR,2021,4,126,0,HubbCh01,Chuba Hubbard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1574,2021,2021-05-01,TEN,CAR,2021,5,166,0,TaylKe03,Keith Taylor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1574,2021,2021-05-01,TEN,CAR,2021,7,232,0,HoskPh00,Phil Hoskins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1575,2021,2021-05-01,CLE,DET,2021,4,113,0,BarnDe02,Derrick Barnes,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1575,2021,2021-05-01,CLE,DET,2021,7,257,0,JeffJe00,Jermar Jefferson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1575,2021,2021-05-01,DET,CLE,2021,5,153,0,FielTo00,Tony Fields II,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1575,2021,2021-05-01,DET,CLE,2022,4,107,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1576,2021,2021-05-01,JAX,LA,2021,4,130,0,RochRo00,Robert Rochell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1576,2021,2021-05-01,JAX,LA,2021,5,170,0,WallGa00,Garret Wallow,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1576,2021,2021-05-01,JAX,LA,2021,7,249,0,SkowBe00,Ben Skowronek,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1576,2021,2021-05-01,LA,JAX,2021,4,121,0,SmitJo03,Jordan Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1576,2021,2021-05-01,LA,JAX,2021,6,209,0,CampJa03,Jalen Camp,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1577,2021,2021-05-01,SEA,TB,2021,4,129,0,DardJa00,Jaelon Darden,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1577,2021,2021-05-01,TB,SEA,2021,4,137,0,BrowTr03,Tre Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1577,2021,2021-05-01,TB,SEA,2021,6,217,0,HerbKh00,Khalil Herbert,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1578,2021,2021-05-01,ARI,BAL,2021,5,160,0,WadeSh00,Shaun Wade,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1578,2021,2021-05-01,ARI,BAL,2022,4,128,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1578,2021,2021-05-01,BAL,ARI,2021,4,136,0,WilsMa04,Marco Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1578,2021,2021-05-01,BAL,ARI,2021,6,210,0,DimuVi00,Victor Dimukeje,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1579,2021,2021-05-01,LV,NYJ,2021,5,162,0,GrayNo00,Noah Gray,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1579,2021,2021-05-01,LV,NYJ,2021,6,200,0,EchoBr00,Brandin Echols,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1579,2021,2021-05-01,NYJ,LV,2021,4,143,0,GillTy00,Tyree Gillespie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1580,2021,2021-05-01,MIA,PIT,2021,5,156,0,LoudIs00,Isaiahh Loudermilk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1580,2021,2021-05-01,PIT,MIA,2022,4,125,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1581,2021,2021-05-01,BUF,HOU,2021,5,174,0,BrowEa00,Earnest Brown IV,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1581,2021,2021-05-01,HOU,BUF,2021,6,203,0,StevMa00,Marquez Stevenson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1581,2021,2021-05-01,HOU,BUF,2021,6,212,0,HamlDa00,Damar Hamlin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1582,2021,2021-05-01,KC,NYJ,2021,5,175,0,PinnJa01,Jason Pinnock,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1582,2021,2021-05-01,KC,NYJ,2021,6,207,0,MarsJo00,Jonathan Marshall,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1582,2021,2021-05-01,NYJ,KC,2021,5,162,0,GrayNo00,Noah Gray,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1582,2021,2021-05-01,NYJ,KC,2021,6,226,0,SmitTr05,Trey Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1583,2021,2021-05-01,HOU,LA,2021,5,174,0,BrowEa00,Earnest Brown IV,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1583,2021,2021-05-01,HOU,LA,2021,6,233,0,FunkJa00,Jake Funk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1583,2021,2021-05-01,LA,HOU,2021,5,170,0,WallGa00,Garret Wallow,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1584,2021,2021-05-01,IND,NO,2021,6,206,0,YounLa00,Landon Young,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1584,2021,2021-05-01,NO,IND,2021,6,218,0,EhliSa00,Sam Ehlinger,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1584,2021,2021-05-01,NO,IND,2021,7,229,0,StraMi03,Mike Strachan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1585,2021,2021-05-01,CHI,SEA,2021,6,208,0,ForsSt00,Stone Forsythe,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1585,2021,2021-05-01,SEA,CHI,2021,6,217,0,HerbKh00,Khalil Herbert,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1585,2021,2021-05-01,SEA,CHI,2021,7,250,0,TongKh00,Khyiris Tonga,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1586,2021,2021-05-01,PHI,WAS,2021,6,225,0,CheeCa00,Camaron Cheeseman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1586,2021,2021-05-01,PHI,WAS,2021,7,240,0,BradWi00,William Bradley-King,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1586,2021,2021-05-01,WAS,PHI,2022,5,154,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1561,2021,2021-05-13,KC,MIN,2022,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1561,2021,2021-05-13,MIN,KC,,,,,HughMi00,Mike Hughes,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1561,2021,2021-05-13,MIN,KC,2022,7,233,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1589,2021,2021-05-18,PHI,JAX,,,,,HousJa00,Jameson Houston,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1589,2021,2021-05-18,PHI,JAX,2023,6,208,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1589,2021,2021-05-18,JAX,PHI,,,,,ScotJo00,Josiah Scott,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1590,2021,2021-06-09,TEN,ATL,2022,2,58,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1590,2021,2021-06-09,TEN,ATL,2023,4,110,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1590,2021,2021-06-09,ATL,TEN,,,,,JoneJu02,Julio Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1590,2021,2021-06-09,ATL,TEN,2023,6,186,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1591,2021,2021-07-26,HOU,CHI,2022,5,166,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1591,2021,2021-07-26,CHI,HOU,,,,,MillAn02,Anthony Miller,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1591,2021,2021-07-26,CHI,HOU,2022,7,228,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1592,2021,2021-07-29,HOU,GB,,,,,CobbRa00,Randall Cobb,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1592,2021,2021-07-29,GB,HOU,2022,6,205,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1593,2021,2021-08-14,PIT,JAX,2022,6,198,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1593,2021,2021-08-14,JAX,PIT,,,,,SchoJo00,Joe Schobert,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1594,2021,2021-08-16,NYG,HOU,2023,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1594,2021,2021-08-16,HOU,NYG,,,,,CrosKe00,Keion Crossen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1595,2021,2021-08-17,NYG,GB,,,,,YiadIs00,Isaac Yiadom,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1595,2021,2021-08-17,GB,NYG,,,,,JackJo01,Josh Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1596,2021,2021-08-17,MIA,CAR,2022,7,242,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1596,2021,2021-08-17,CAR,MIA,,,,,LittGr01,Greg Little,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1597,2021,2021-08-23,HOU,GB,2022,7,228,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1597,2021,2021-08-23,GB,HOU,,,,,HollKa00,Ka'dar Hollman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1598,2021,2021-08-24,SEA,HOU,2023,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1598,2021,2021-08-24,HOU,SEA,,,,,ReidJo00,John Reid,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1599,2021,2021-08-25,NE,LA,,,,,MichSo00,Sony Michel,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1599,2021,2021-08-25,LA,NE,2023,4,107,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1599,2021,2021-08-25,LA,NE,2022,6,210,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1600,2021,2021-08-26,LV,CAR,2022,6,199,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1600,2021,2021-08-26,CAR,LV,,,,,PerrDe00,Denzel Perryman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1600,2021,2021-08-26,CAR,LV,2022,7,227,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1601,2021,2021-08-26,NE,BAL,2022,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1601,2021,2021-08-26,NE,BAL,2023,5,148,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1601,2021,2021-08-26,BAL,NE,,,,,WadeSh00,Shaun Wade,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1602,2021,2021-08-27,NYG,CAR,,,,,SantRy00,Ryan Santoso,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1602,2021,2021-08-27,CAR,NYG,2022,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1603,2021,2021-08-28,PHI,JAX,2022,6,197,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1603,2021,2021-08-28,JAX,PHI,,,,,MinsGa00,Gardner Minshew,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1604,2021,2021-08-28,MIA,BAL,2022,6,196,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1604,2021,2021-08-28,BAL,MIA,,,,,MancGr00,Greg Mancz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1604,2021,2021-08-28,BAL,MIA,2022,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1605,2021,2021-08-29,NYJ,HOU,2022,6,207,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1605,2021,2021-08-29,HOU,NYJ,,,,,LawsSh00,Shaq Lawson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1606,2021,2021-08-30,CAR,BUF,2022,6,185,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1606,2021,2021-08-30,BUF,CAR,,,,,JohnDa10,Darryl Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1607,2021,2021-08-30,NYG,CIN,,,,,HillB.00,B.J. Hill,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1607,2021,2021-08-30,NYG,CIN,2022,7,226,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1607,2021,2021-08-30,CIN,NYG,,,,,PricBi01,Billy Price,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1608,2021,2021-08-31,SEA,JAX,2022,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1608,2021,2021-08-31,JAX,SEA,,,,,JoneSi00,Sidney Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1609,2021,2021-08-31,NE,KC,2022,7,243,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1609,2021,2021-08-31,KC,NE,,,,,DuraYa01,Yasir Durant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1610,2021,2021-08-31,PHI,IND,,,,,PryoMa00,Matt Pryor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1610,2021,2021-08-31,PHI,IND,2022,7,240,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1610,2021,2021-08-31,IND,PHI,2022,6,194,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1611,2021,2021-08-31,DET,DEN,2022,5,145,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1611,2021,2021-08-31,DET,DEN,2022,7,234,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1611,2021,2021-08-31,DEN,DET,,,,,BensTr00,Trinity Benson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1611,2021,2021-08-31,DEN,DET,2023,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1612,2021,2021-08-31,NYG,BAL,2022,4,110,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1612,2021,2021-08-31,BAL,NYG,,,,,BredBe00,Ben Bredeson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1612,2021,2021-08-31,BAL,NYG,2022,5,173,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1612,2021,2021-08-31,BAL,NYG,2023,7,240,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1613,2021,2021-08-31,SF,DEN,,,,,GrifJo01,Jonas Griffith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1613,2021,2021-08-31,SF,DEN,2022,7,250,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1613,2021,2021-08-31,DEN,SF,2022,6,187,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1613,2021,2021-08-31,DEN,SF,2023,7,222,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1614,2021,2021-08-31,LA,GB,,,,,BojoCo00,Corey Bojorquez,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1614,2021,2021-08-31,LA,GB,2023,7,235,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1614,2021,2021-08-31,GB,LA,2023,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1615,2021,2021-09-01,NYJ,MIN,,,,,HernCh00,Chris Herndon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1615,2021,2021-09-01,NYJ,MIN,2022,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1615,2021,2021-09-01,MIN,NYJ,2022,4,117,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1616,2021,2021-09-03,SEA,PIT,,,,,WithAh00,Ahkello Witherspoon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1616,2021,2021-09-03,PIT,SEA,2023,5,151,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1617,2021,2021-09-09,NO,HOU,2022,3,80,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1617,2021,2021-09-09,NO,HOU,2023,6,188,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1617,2021,2021-09-09,HOU,NO,,,,,RobyBr00,Bradley Roby,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1618,2021,2021-09-27,JAX,CAR,,,,,HendCJ00,C.J. Henderson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1618,2021,2021-09-27,JAX,CAR,2022,5,144,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1618,2021,2021-09-27,CAR,JAX,,,,,ArnoDa00,Dan Arnold,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1618,2021,2021-09-27,CAR,JAX,2022,3,70,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1619,2021,2021-10-05,MIA,CHI,,,,,GranJa00,Jakeem Grant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1619,2021,2021-10-05,CHI,MIA,2023,6,178,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1620,2021,2021-10-06,NE,CAR,,,,,GilmSt00,Stephon Gilmore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1620,2021,2021-10-06,CAR,NE,2023,6,187,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1621,2021,2021-10-15,PHI,ARI,,,,,ErtzZa00,Zach Ertz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1621,2021,2021-10-15,ARI,PHI,,,,,GowaTa00,Tay Gowan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1621,2021,2021-10-15,ARI,PHI,2022,5,166,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1622,2021,2021-10-23,MIN,DEN,,,,,WeatSt00,Stephen Weatherly,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1622,2021,2021-10-23,MIN,DEN,2023,7,222,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1622,2021,2021-10-23,DEN,MIN,2022,7,250,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1623,2021,2021-10-25,LA,DEN,,,,,YounKe03,Kenny Young,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1623,2021,2021-10-25,LA,DEN,2024,7,239,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1623,2021,2021-10-25,DEN,LA,2024,6,189,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1624,2021,2021-10-26,PHI,NYJ,,,,,FlacJo00,Joe Flacco,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1624,2021,2021-10-26,NYJ,PHI,2022,6,206,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1625,2021,2021-10-29,NO,HOU,2024,7,238,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1625,2021,2021-10-29,HOU,NO,,,,,IngrMa01,Mark Ingram,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1626,2021,2021-11-02,LA,DEN,2022,2,64,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1626,2021,2021-11-02,LA,DEN,2022,3,96,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1626,2021,2021-11-02,DEN,LA,,,,,MillVo00,Von Miller,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1627,2021,2021-11-02,PIT,KC,,,,,IngrMe00,Melvin Ingram,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1627,2021,2021-11-02,KC,PIT,2022,6,208,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1628,2021,2021-11-02,SF,HOU,2023,6,207,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1628,2021,2021-11-02,HOU,SF,,,,,OmenCh00,Charles Omenihu,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1629,2021,2021-11-02,DEN,PHI,,,,,VincKa00,Kary Vincent,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1629,2021,2021-11-02,NYJ,KC,,,,,BrowDa04,Daniel Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1629,2021,2021-11-02,PHI,DEN,2022,6,206,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1629,2021,2021-11-02,KC,NYJ,,,,,DuveLa00,Laurent Duvernay-Tardiff,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,SEA,DEN,,,,,WilsRu00,Russell Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,SEA,DEN,2022,4,116,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,,,,,LockDr00,Drew Lock,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,,,,,HarrSh00,Shelby Harris,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,,,,,FantNo00,Noah Fant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,2022,1,9,0,CrosCh00,Charles Cross,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,2022,2,40,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,2023,1,5,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,2023,2,37,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1630,2022,2022-03-08,DEN,SEA,2022,5,145,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,WAS,IND,2022,2,42,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,WAS,IND,2022,3,73,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,WAS,IND,2023,2,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,IND,WAS,,,,,WentCa00,Carson Wentz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,IND,WAS,2022,2,47,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1631,2022,2022-03-09,IND,WAS,2022,7,240,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1632,2022,2022-03-10,LAC,CHI,2022,2,48,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1632,2022,2022-03-10,LAC,CHI,2023,6,200,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1632,2022,2022-03-10,CHI,LAC,,,,,MackKh00,Khalil Mack,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1633,2022,2022-03-11,DAL,CLE,,,,,CoopAm00,Amari Cooper,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1633,2022,2022-03-11,DAL,CLE,2022,6,202,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1633,2022,2022-03-11,CLE,DAL,2022,6,193,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1633,2022,2022-03-11,CLE,DAL,2022,5,155,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1634,2022,2022-03-15,NE,CLE,,,,,WinoCh00,Chase Winovich,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1634,2022,2022-03-15,CLE,NE,,,,,WilsMa03,Mack Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1635,2022,2022-03-15,TB,NE,2022,5,170,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1635,2022,2022-03-15,NE,TB,,,,,MasoSh01,Shaq Mason,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1636,2022,2022-03-16,LV,IND,,,,,NgakYa00,Yannick Ngakoue,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1636,2022,2022-03-16,IND,LV,,,,,Ya-SRo00,Rock Ya-Sin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1637,2022,2022-03-16,NYJ,HOU,,,,,CashBl00,Blake Cashman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1637,2022,2022-03-16,HOU,NYJ,2023,6,207,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1638,2022,2022-03-17,LV,GB,2022,1,22,0,WalkQu00,Quay Walker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1638,2022,2022-03-17,LV,GB,2022,2,53,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1638,2022,2022-03-17,GB,LV,,,,,AdamDa01,Davante Adams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,HOU,CLE,,,,,WatsDe00,Deshaun Watson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,HOU,CLE,2024,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2022,1,13,0,DaviJo03,Jordan Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2023,1,12,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2024,1,23,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2023,3,73,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2024,4,123,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1639,2022,2022-03-18,CLE,HOU,2022,4,107,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1640,2022,2022-03-19,CLE,BUF,,,,,KeenCa00,Case Keenum,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1640,2022,2022-03-19,BUF,CLE,2022,7,246,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1641,2022,2022-03-19,TEN,LA,2023,6,189,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1641,2022,2022-03-19,LA,TEN,,,,,WoodRo02,Robert Woods,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1642,2022,2022-03-21,IND,ATL,2022,3,82,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1642,2022,2022-03-21,ATL,IND,,,,,RyanMa00,Matt Ryan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,MIA,KC,2022,1,29,0,StraCo01,Cole Strange,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,MIA,KC,2022,2,50,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,MIA,KC,2022,4,121,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,MIA,KC,2023,4,122,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,MIA,KC,2023,6,178,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1643,2022,2022-03-23,KC,MIA,,,,,HillTy00,Tyreek Hill,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1644,2022,2022-04-02,NE,MIA,2023,3,77,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1644,2022,2022-04-02,MIA,NE,,,,,ParkDe01,DeVante Parker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1644,2022,2022-04-02,MIA,NE,2022,5,158,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,PHI,NO,2022,1,19,0,DotsJa00,Jahan Dotson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,PHI,NO,2022,1,19,0,PennTr00,Trevor Penning,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,PHI,NO,2022,6,194,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,NO,PHI,2022,1,18,0,BurkTr00,Treylon Burks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,NO,PHI,2022,3,101,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,NO,PHI,2022,7,237,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,NO,PHI,2023,1,10,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1645,2022,2022-04-04,NO,PHI,2024,2,50,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1646,2022,2022-04-25,NE,HOU,2022,5,170,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1646,2022,2022-04-25,HOU,NE,2022,6,183,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1646,2022,2022-04-25,HOU,NE,2022,7,245,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1647,2022,2022-04-28,WAS,NO,2022,1,11,0,OlavCh00,Chris Olave,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1647,2022,2022-04-28,NO,WAS,2022,1,16,0,DotsJa00,Jahan Dotson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1647,2022,2022-04-28,NO,WAS,2022,3,98,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1647,2022,2022-04-28,NO,WAS,2022,4,120,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1648,2022,2022-04-28,MIN,DET,2022,1,12,0,WillJa11,Jameson Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1648,2022,2022-04-28,MIN,DET,2022,2,46,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1648,2022,2022-04-28,DET,MIN,2022,1,32,0,CineLe00,Lewis Cine,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1648,2022,2022-04-28,DET,MIN,2022,2,34,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1648,2022,2022-04-28,DET,MIN,2022,3,66,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1649,2022,2022-04-28,PHI,HOU,2022,1,15,0,GreeKe03,Kenyon Green,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1649,2022,2022-04-28,PHI,HOU,2022,4,124,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1649,2022,2022-04-28,PHI,HOU,2022,5,166,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1649,2022,2022-04-28,PHI,HOU,2022,5,166,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1649,2022,2022-04-28,HOU,PHI,2022,1,13,0,DaviJo03,Jordan Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1650,2022,2022-04-28,BAL,ARI,2022,3,100,0,SandMy00,Myjai Sanders,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1650,2022,2022-04-28,BAL,ARI,,,,,BrowMa04,Marquise Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1650,2022,2022-04-28,ARI,BAL,2022,1,23,0,ElamKa00,Kaiir Elam,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1651,2022,2022-04-28,TEN,PHI,,,,,BrowAJ00,A.J. Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1651,2022,2022-04-28,PHI,TEN,2022,1,18,0,BurkTr00,Treylon Burks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1651,2022,2022-04-28,PHI,TEN,2022,3,101,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1652,2022,2022-04-28,NE,KC,2022,1,21,0,McDuTr00,Trent McDuffie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1652,2022,2022-04-28,KC,NE,2022,1,29,0,StraCo01,Cole Strange,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1652,2022,2022-04-28,KC,NE,2022,3,94,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1652,2022,2022-04-28,KC,NE,2022,4,121,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1653,2022,2022-04-28,BUF,BAL,2022,1,25,0,LindTy00,Tyler Linderbaum,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1653,2022,2022-04-28,BUF,BAL,2022,4,130,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1653,2022,2022-04-28,BAL,BUF,2022,1,23,0,ElamKa00,Kaiir Elam,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1654,2022,2022-04-28,TEN,NYJ,2022,1,26,0,JohnJe07,Jermaine Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1654,2022,2022-04-28,TEN,NYJ,2022,3,101,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1654,2022,2022-04-28,NYJ,TEN,2022,2,35,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1654,2022,2022-04-28,NYJ,TEN,2022,3,69,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1654,2022,2022-04-28,NYJ,TEN,2022,5,163,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1655,2022,2022-04-28,TB,JAX,2022,1,27,0,LloyDe00,Devin Lloyd,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1655,2022,2022-04-28,JAX,TB,2022,2,33,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1655,2022,2022-04-28,JAX,TB,2022,4,106,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1655,2022,2022-04-28,JAX,TB,2022,6,180,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1656,2022,2022-04-29,MIN,GB,2022,2,34,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1656,2022,2022-04-29,GB,MIN,2022,2,59,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1656,2022,2022-04-29,GB,MIN,2022,2,59,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1657,2022,2022-04-29,NYJ,NYG,2022,2,38,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1657,2022,2022-04-29,NYJ,NYG,2022,5,146,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1657,2022,2022-04-29,NYG,NYJ,2022,2,36,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1658,2022,2022-04-29,NYG,ATL,2022,2,38,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1658,2022,2022-04-29,ATL,NYG,2022,2,43,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1658,2022,2022-04-29,ATL,NYG,2022,4,114,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,MIN,IND,2022,2,53,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,MIN,IND,2022,3,77,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,MIN,IND,2022,6,192,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,IND,MIN,2022,2,42,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,IND,MIN,,,,,,Larry Tripplett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,IND,MIN,2022,4,122,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1659,2022,2022-04-29,IND,MIN,,,,,,Darnell Sers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1660,2022,2022-04-29,HOU,CLE,2022,3,68,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1660,2022,2022-04-29,HOU,CLE,2022,4,124,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1660,2022,2022-04-29,HOU,CLE,2022,4,124,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1660,2022,2022-04-29,CLE,HOU,2022,2,44,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1661,2022,2022-04-29,NE,KC,2022,2,54,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1661,2022,2022-04-29,NE,KC,2022,5,158,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1661,2022,2022-04-29,KC,NE,2022,2,50,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1662,2022,2022-04-29,TB,BUF,2022,2,60,0,TaylCa01,Cam Taylor-Britt,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1662,2022,2022-04-29,TB,BUF,2022,6,180,0,AraiMa00,Matt Araiza,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1662,2022,2022-04-29,BUF,TB,2022,2,57,0,GoedLu00,Luke Goedeke,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1664,2022,2022-04-29,HOU,DEN,2022,3,80,0,DulcGr00,Greg Dulcich,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1664,2022,2022-04-29,HOU,DEN,2022,5,162,0,WashMo00,Montrell Washington,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1664,2022,2022-04-29,DEN,HOU,2022,3,75,0,HarrCh06,Christian Harris,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1665,2022,2022-04-29,TEN,LV,2022,3,90,0,ParhDy00,Dylan Parham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1665,2022,2022-04-29,TEN,LV,2022,5,169,0,ChanTy01,Ty Chandler,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1665,2022,2022-04-29,LV,TEN,2022,3,86,0,WillMa12,Malik Willis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1666,2022,2022-04-29,NE,CAR,2022,3,94,0,CorrMa00,Matt Corral,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1666,2022,2022-04-29,CAR,NE,2022,4,137,0,ZappBa00,Bailey Zappe,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1666,2022,2022-04-29,CAR,NE,2023,3,76,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1667,2022,2022-04-29,IND,DEN,2022,5,179,0,EnagKi00,Kingsley Enagbare,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1667,2022,2022-04-29,IND,DEN,2023,3,67,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1667,2022,2022-04-29,DEN,IND,2022,3,96,0,CrosNi00,Nick Cross,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1663,2022,2022-04-30,CIN,BUF,2022,2,63,0,CookJa01,James Cook,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1663,2022,2022-04-30,CIN,BUF,2022,6,209,0,TenuLu00,Luke Tenuta,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1663,2022,2022-04-30,BUF,CIN,2022,2,60,0,TaylCa01,Cam Taylor-Britt,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1668,2022,2022-04-30,MIN,CLE,2022,5,156,0,FordJe00,Jerome Ford,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1668,2022,2022-04-30,MIN,CLE,2023,4,126,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1668,2022,2022-04-30,CLE,MIN,2022,4,118,0,EvanAk00,Akayleb Evans,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1669,2022,2022-04-30,WAS,CAR,2022,4,120,0,SmitBr08,Brandon Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1669,2022,2022-04-30,WAS,CAR,2022,6,189,0,BarnAm00,Amare Barno,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1669,2022,2022-04-30,CAR,WAS,2022,5,149,0,HoweSa00,Sam Howell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1669,2022,2022-04-30,CAR,WAS,2022,5,149,0,TurnCo00,Cole Turner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1670,2022,2022-04-30,MIN,LV,2022,4,122,0,WhitZa01,Zamir White,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1670,2022,2022-04-30,MIN,LV,2022,7,250,0,BrowBr06,Brittain Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1670,2022,2022-04-30,LV,MIN,2022,4,126,0,FarrNe00,Neil Farrell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1670,2022,2022-04-30,LV,MIN,2022,7,227,0,MuseNi00,Nick Muse,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1671,2022,2022-04-30,MIN,LV,2022,4,126,0,FarrNe00,Neil Farrell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1671,2022,2022-04-30,LV,MIN,2022,5,169,0,OtomEs00,Esezi Otomewo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1671,2022,2022-04-30,LV,MIN,2022,5,169,0,ChanTy01,Ty Chandler,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1672,2022,2022-04-30,CHI,BUF,2022,5,148,0,ShakKh00,Khalil Shakir,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1672,2022,2022-04-30,BUF,CHI,2022,5,168,0,JoneBr08,Braxton Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1672,2022,2022-04-30,BUF,CHI,2022,6,203,0,EbneTr00,Trestan Ebner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1673,2022,2022-04-30,SEA,KC,2022,5,145,0,KinnDa00,Darian Kinnard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1673,2022,2022-04-30,KC,SEA,2022,5,158,0,SmitTy03,Tyreke Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1673,2022,2022-04-30,KC,SEA,2022,7,233,0,YounDa02,Dareke Young,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1674,2022,2022-04-30,PHI,JAX,2022,5,154,0,ConnSn00,Snoop Conner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1674,2022,2022-04-30,JAX,PHI,2022,6,198,0,RodrMa00,Malcolm Rodriguez,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1674,2022,2022-04-30,JAX,PHI,2022,6,198,0,CalcGr00,Grant Calcaterra,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1675,2022,2022-04-30,HOU,CHI,2022,5,166,0,AndeTy00,Tycen Anderson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1675,2022,2022-04-30,HOU,CHI,2022,6,207,0,KramDo00,Doug Kramer,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1675,2022,2022-04-30,CHI,HOU,2022,5,150,0,BookTh00,Thomas Booker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1676,2022,2022-04-30,TB,JAX,2023,4,121,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1676,2022,2022-04-30,JAX,TB,2022,5,157,0,McCoZy02,Zyon McCollum,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1676,2022,2022-04-30,JAX,TB,2022,7,235,0,HardDa01,Daniel Hardy,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1677,2022,2022-04-30,LV,LA,2022,5,164,0,WillKy02,Kyren Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1677,2022,2022-04-30,LA,LV,2022,5,175,0,ButlMa02,Matthew Butler,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1677,2022,2022-04-30,LA,LV,2022,7,238,0,MunfTh00,Thayer Munford,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1678,2022,2022-04-30,CIN,CHI,2022,5,174,0,RobiDo00,Dominique Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1678,2022,2022-04-30,CIN,CHI,2022,7,226,0,CartJa04,Ja'Tyre Carter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1678,2022,2022-04-30,CHI,CIN,2022,5,166,0,AndeTy00,Tycen Anderson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1679,2022,2022-04-30,GB,DEN,2022,5,171,0,WattLu00,Luke Wattenberg,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1679,2022,2022-04-30,DEN,GB,2022,5,179,0,EnagKi00,Kingsley Enagbare,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1679,2022,2022-04-30,DEN,GB,2022,7,234,0,FordJo00,Jonathan Ford,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1680,2022,2022-04-30,PHI,DET,2022,6,188,0,RodrMa00,Malcolm Rodriguez,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1680,2022,2022-04-30,PHI,DET,2022,7,237,0,LucaCh01,Chase Lucas,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1680,2022,2022-04-30,DET,PHI,2022,6,181,0,JohnKy02,Kyron Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1681,2022,2022-04-30,TB,LA,2022,7,261,0,HardDa01,Daniel Hardy,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1681,2022,2022-04-30,TB,LA,2022,7,261,0,ArcuAJ00,AJ Arcuri,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1681,2022,2022-04-30,LA,TB,2022,6,218,0,KiefKo00,Ko Kieft,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1682,2022,2022-04-30,LA,CLE,2023,5,140,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1682,2022,2022-04-30,CLE,LA,,,,,HillTr01,Troy Hill,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1683,2022,2022-04-30,LAC,CHI,2022,7,255,0,HickEl00,Elijah Hicks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1683,2022,2022-04-30,LAC,CHI,2022,7,255,0,GillTr01,Trenton Gill,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1683,2022,2022-04-30,CHI,LAC,2023,6,200,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1684,2022,2022-05-02,KC,HOU,2024,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1684,2022,2022-05-02,HOU,KC,,,,,JohnLo01,Lonnie Johnson Jr.,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1685,2022,2022-05-12,NE,LV,,,,,StidJa00,Jarrett Stidham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1685,2022,2022-05-12,NE,LV,2023,7,231,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1685,2022,2022-05-12,LV,NE,2023,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1686,2022,2022-05-13,LV,ATL,,,,,EdwaBr01,Bryan Edwards,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1686,2022,2022-05-13,LV,ATL,2023,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1686,2022,2022-05-13,ATL,LV,2023,5,144,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1707,2022,2022-07-06,CLE,CAR,,,,,MayfBa00,Baker Mayfield,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1707,2022,2022-07-06,CAR,CLE,2024,4,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1687,2022,2022-07-12,NE,CHI,,,,,HarrNK00,N'Keal Harry,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1687,2022,2022-07-12,CHI,NE,2024,7,231,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1688,2022,2022-08-15,SEA,PHI,,,,,AmadUg00,Ugo Amadi,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1688,2022,2022-08-15,PHI,SEA,,,,,ArceJJ00,JJ Arcega-Whiteside,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1691,2022,2022-08-17,TEN,LV,2024,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1691,2022,2022-08-17,LV,TEN,,,,,GillTy00,Tyree Gillespie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1689,2022,2022-08-22,MIN,LV,2024,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1689,2022,2022-08-22,LV,MIN,,,,,MullNi00,Nick Mullens,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1690,2022,2022-08-22,BUF,ARI,,,,,FordCo00,Cody Ford,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1690,2022,2022-08-22,ARI,BUF,2023,5,137,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1692,2022,2022-08-23,JAX,GB,2023,7,242,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1692,2022,2022-08-23,GB,JAX,,,,,VanxCo00,Cole Van Lanen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1693,2022,2022-08-24,TEN,PHI,2024,6,182,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1693,2022,2022-08-24,PHI,TEN,,,,,AmadUg00,Ugo Amadi,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1693,2022,2022-08-24,PHI,TEN,2024,7,242,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1701,2022,2022-08-29,TEN,CAR,2024,5,142,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1701,2022,2022-08-29,CAR,TEN,,,,,DaleDe00,Dennis Daley,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1701,2022,2022-08-29,CAR,TEN,2024,7,221,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1702,2022,2022-08-29,JAX,CAR,,,,,ShenLa00,Laviska Shenault,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1702,2022,2022-08-29,CAR,JAX,2023,7,226,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1702,2022,2022-08-29,CAR,JAX,2024,6,177,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1695,2022,2022-08-30,PHI,NO,2023,5,165,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1695,2022,2022-08-30,PHI,NO,2024,6,199,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1695,2022,2022-08-30,NO,PHI,,,,,GardCh00,C.J. Gardner-Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1695,2022,2022-08-30,NO,PHI,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1696,2022,2022-08-30,PIT,MIN,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1696,2022,2022-08-30,MIN,PIT,,,,,DaviJe00,Jesse Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1697,2022,2022-08-30,LV,ARI,,,,,MullTr00,Trayvon Mullen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1697,2022,2022-08-30,ARI,LV,2023,7,220,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1698,2022,2022-08-30,MIN,HOU,2023,6,201,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1698,2022,2022-08-30,HOU,MIN,,,,,BlacRo00,Ross Blacklock,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1698,2022,2022-08-30,HOU,MIN,2023,7,219,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1699,2022,2022-08-30,TB,IND,,,,,StuaGr00,Grant Stuard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1699,2022,2022-08-30,TB,IND,2023,7,236,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1699,2022,2022-08-30,IND,TB,2023,6,181,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1700,2022,2022-08-30,PIT,DEN,2023,6,195,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1700,2022,2022-08-30,DEN,PIT,,,,,ReedMa01,Malik Reed,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1700,2022,2022-08-30,DEN,PIT,2023,7,241,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1694,2022,2022-08-31,PHI,MIN,,,,,ReagJa00,Jalen Reagor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1694,2022,2022-08-31,MIN,PHI,2023,7,219,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1694,2022,2022-08-31,MIN,PHI,2024,4,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1704,2022,2022-09-21,NE,LV,,,,,HerrJu00,Justin Herron,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1704,2022,2022-09-21,NE,LV,2024,7,223,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1704,2022,2022-09-21,LV,NE,2024,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1703,2022,2022-10-10,CLE,ATL,2024,6,197,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1703,2022,2022-10-10,ATL,CLE,,,,,JoneDe01,Deion Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1703,2022,2022-10-10,ATL,CLE,2024,7,230,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1705,2022,2022-10-17,CAR,ARI,,,,,AndeRo04,Robbie Anderson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1705,2022,2022-10-17,ARI,CAR,2024,6,178,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1705,2022,2022-10-17,ARI,CAR,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1706,2022,2022-10-20,SF,CAR,2023,2,61,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1706,2022,2022-10-20,SF,CAR,2023,3,93,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1706,2022,2022-10-20,SF,CAR,2023,4,132,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1706,2022,2022-10-20,SF,CAR,2024,5,166,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1706,2022,2022-10-20,CAR,SF,,,,,McCaCh01,Christian McCaffrey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1708,2022,2022-10-24,NYJ,JAX,2023,6,185,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1708,2022,2022-10-24,JAX,NYJ,,,,,RobiJa00,James Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1709,2022,2022-10-25,LV,DAL,,,,,HankJo00,Johnathan Hankins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1709,2022,2022-10-25,LV,DAL,2024,7,233,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1709,2022,2022-10-25,DAL,LV,2023,6,204,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1710,2022,2022-10-26,PHI,CHI,2023,4,133,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1710,2022,2022-10-26,CHI,PHI,,,,,QuinRo00,Robert Quinn,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1711,2022,2022-10-27,NYG,KC,,,,,ToneKa00,Kadarius Toney,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1711,2022,2022-10-27,KC,NYG,2023,3,100,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1711,2022,2022-10-27,KC,NYG,2023,6,209,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1712,2022,2022-10-31,CHI,BAL,,,,,SmitRo07,Roquan Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1712,2022,2022-10-31,BAL,CHI,2023,2,53,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1712,2022,2022-10-31,BAL,CHI,2023,5,148,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1712,2022,2022-10-31,BAL,CHI,,,,,KleiAJ00,A.J. Klein,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1713,2022,2022-11-01,MIN,DET,2023,2,55,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1713,2022,2022-11-01,MIN,DET,2024,3,73,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1713,2022,2022-11-01,DET,MIN,,,,,HockTJ00,T.J. Hockenson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1713,2022,2022-11-01,DET,MIN,2023,4,119,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1713,2022,2022-11-01,DET,MIN,2024,4,129,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1714,2022,2022-11-01,PIT,CHI,,,,,ClayCh01,Chase Claypool,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1714,2022,2022-11-01,CHI,PIT,2023,2,32,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1715,2022,2022-11-01,MIA,DEN,2023,1,29,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1715,2022,2022-11-01,MIA,DEN,2024,4,121,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1715,2022,2022-11-01,MIA,DEN,,,,,EdmoCh00,Chase Edmonds,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1715,2022,2022-11-01,DEN,MIA,,,,,ChubBr00,Bradley Chubb,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1715,2022,2022-11-01,DEN,MIA,2025,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1716,2022,2022-11-01,JAX,ATL,2023,5,159,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1716,2022,2022-11-01,JAX,ATL,2024,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1716,2022,2022-11-01,ATL,JAX,,,,,RidlCa00,Calvin Ridley,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1717,2022,2022-11-01,SF,MIA,,,,,WilsJe01,Jeff Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1717,2022,2022-11-01,MIA,SF,2023,5,155,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1718,2022,2022-11-01,NYJ,DEN,,,,,MartJa02,Jacob Martin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1718,2022,2022-11-01,NYJ,DEN,2024,5,145,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1718,2022,2022-11-01,DEN,NYJ,2024,4,113,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1719,2022,2022-11-01,WAS,PIT,,,,,JackWi02,William Jackson III,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1719,2022,2022-11-01,WAS,PIT,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1719,2022,2022-11-01,PIT,WAS,2025,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1720,2022,2022-11-01,IND,BUF,,,,,HineNy00,Nyheim Hines,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1720,2022,2022-11-01,BUF,IND,,,,,MossZa00,Zack Moss,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1720,2022,2022-11-01,BUF,IND,2023,5,162,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1721,2022,2022-11-01,BUF,ATL,2023,7,245,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1721,2022,2022-11-01,ATL,BUF,,,,,MarlDe00,Dean Marlowe,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1722,2022,2022-11-01,KC,ATL,,,,,FentRa00,Rashad Fenton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1722,2022,2022-11-01,ATL,KC,2023,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1725,2023,2023-01-31,NO,DEN,,,,,PaytSe20,Sean Payton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1725,2023,2023-01-31,NO,DEN,2024,3,81,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1725,2023,2023-01-31,DEN,NO,2023,1,29,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1725,2023,2023-01-31,DEN,NO,2024,2,45,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1723,2023,2023-03-09,NYJ,BAL,2024,7,228,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1723,2023,2023-03-09,BAL,NYJ,,,,,ClarCh00,Chuck Clark,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CHI,CAR,2023,1,1,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CAR,CHI,2023,1,9,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CAR,CHI,2023,2,61,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CAR,CHI,2024,1,1,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CAR,CHI,2025,2,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1724,2023,2023-03-10,CAR,CHI,,,,,MoorD.00,D.J. Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1726,2023,2023-03-12,MIA,LA,,,,,LongHu00,Hunter Long,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1726,2023,2023-03-12,MIA,LA,2023,3,77,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1726,2023,2023-03-12,LA,MIA,,,,,RamsJa00,Jalen Ramsey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1727,2023,2023-03-13,NE,ATL,,,,,SmitJo01,Jonnu Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1727,2023,2023-03-13,ATL,NE,2023,7,245,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1728,2023,2023-03-14,TB,HOU,,,,,MasoSh01,Shaq Mason,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1728,2023,2023-03-14,TB,HOU,2023,7,230,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1728,2023,2023-03-14,HOU,TB,2023,6,179,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1729,2023,2023-03-14,NYG,LV,2023,3,100,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1729,2023,2023-03-14,LV,NYG,,,,,WallDa01,Darren Waller,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1730,2023,2023-03-14,IND,DAL,,,,,GilmSt00,Stephon Gilmore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1730,2023,2023-03-14,DAL,IND,2023,5,176,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1731,2023,2023-03-19,HOU,DAL,,,,,CookBr00,Brandin Cooks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1731,2023,2023-03-19,DAL,HOU,2023,5,161,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1731,2023,2023-03-19,DAL,HOU,2024,6,200,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1732,2023,2023-03-22,NYJ,CLE,,,,,MoorEl00,Elijah Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1732,2023,2023-03-22,NYJ,CLE,2023,3,74,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1732,2023,2023-03-22,CLE,NYJ,2023,2,42,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1733,2023,2023-03-24,SF,CAR,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1733,2023,2023-03-24,CAR,SF,,,,,GonzZa00,Zane Gonzalez,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1733,2023,2023-03-24,CAR,SF,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1734,2023,2023-04-11,DET,ATL,,,,,OkudJe00,Jeff Okudah,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1734,2023,2023-04-11,ATL,DET,2023,5,159,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1735,2023,2023-04-18,PIT,LA,2023,7,234,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1735,2023,2023-04-18,LA,PIT,,,,,RobiAl02,Allen Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1735,2023,2023-04-18,LA,PIT,2023,7,251,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,NYJ,GB,2023,1,13,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,NYJ,GB,2023,2,42,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,NYJ,GB,2023,6,207,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,NYJ,GB,2024,1,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,GB,NYJ,,,,,RodgAa00,Aaron Rodgers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,GB,NYJ,2023,1,15,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1736,2023,2023-04-24,GB,NYJ,2023,5,170,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1737,2023,2023-04-27,PHI,ARI,2023,3,94,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1737,2023,2023-04-27,PHI,ARI,2024,5,156,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1737,2023,2023-04-27,ARI,PHI,2023,3,66,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,HOU,ARI,2023,1,12,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,HOU,ARI,2023,2,33,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,HOU,ARI,2024,1,27,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,HOU,ARI,2024,3,90,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,ARI,HOU,2023,1,3,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1738,2023,2023-04-27,ARI,HOU,2023,4,105,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1739,2023,2023-04-27,DET,ARI,2023,1,6,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1739,2023,2023-04-27,DET,ARI,2023,3,81,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1739,2023,2023-04-27,ARI,DET,2023,1,12,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1739,2023,2023-04-27,ARI,DET,2023,2,34,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1739,2023,2023-04-27,ARI,DET,2023,5,168,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1740,2023,2023-04-27,PHI,CHI,2023,1,10,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1740,2023,2023-04-27,PHI,CHI,2024,4,122,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1740,2023,2023-04-27,CHI,PHI,2023,1,9,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1741,2023,2023-04-27,PIT,NE,2023,1,17,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1741,2023,2023-04-27,PIT,NE,2023,4,120,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1741,2023,2023-04-27,NE,PIT,2023,1,14,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1742,2023,2023-04-27,NYG,JAX,2023,1,25,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1742,2023,2023-04-27,NYG,JAX,2023,5,160,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1742,2023,2023-04-27,NYG,JAX,2023,7,240,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1742,2023,2023-04-27,JAX,NYG,2023,1,24,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1743,2023,2023-04-27,JAX,BUF,2023,1,25,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1743,2023,2023-04-27,BUF,JAX,2023,1,27,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1743,2023,2023-04-27,BUF,JAX,2023,4,130,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1744,2023,2023-04-28,TEN,ARI,2023,2,41,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1744,2023,2023-04-28,TEN,ARI,2023,3,72,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1744,2023,2023-04-28,TEN,ARI,2024,3,71,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1744,2023,2023-04-28,ARI,TEN,2023,2,33,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1744,2023,2023-04-28,ARI,TEN,2023,3,81,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1745,2023,2023-04-28,LV,IND,2023,2,38,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1745,2023,2023-04-28,LV,IND,2023,5,141,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1745,2023,2023-04-28,IND,LV,2023,2,35,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1746,2023,2023-04-28,IND,ATL,2023,2,38,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1746,2023,2023-04-28,ATL,IND,2023,2,44,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1746,2023,2023-04-28,ATL,IND,2023,4,110,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1747,2023,2023-04-28,GB,DET,2023,2,45,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1747,2023,2023-04-28,DET,GB,2023,2,48,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1747,2023,2023-04-28,DET,GB,2023,5,159,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1748,2023,2023-04-28,TB,GB,2023,2,50,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1748,2023,2023-04-28,TB,GB,2023,6,179,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1748,2023,2023-04-28,GB,TB,2023,2,48,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1749,2023,2023-04-28,KC,DET,2023,2,63,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1749,2023,2023-04-28,KC,DET,2023,4,122,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1749,2023,2023-04-28,KC,DET,2023,7,249,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1749,2023,2023-04-28,DET,KC,2023,2,55,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1749,2023,2023-04-28,DET,KC,2023,6,194,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1750,2023,2023-04-28,JAX,CHI,2023,2,56,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1750,2023,2023-04-28,CHI,JAX,2023,2,61,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1750,2023,2023-04-28,CHI,JAX,2023,5,136,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1751,2023,2023-04-28,PHI,HOU,2023,2,62,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1751,2023,2023-04-28,HOU,PHI,2023,3,65,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1751,2023,2023-04-28,HOU,PHI,2023,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1751,2023,2023-04-28,HOU,PHI,2023,7,230,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1752,2023,2023-04-28,DET,DEN,2023,2,63,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1752,2023,2023-04-28,DET,DEN,2023,6,183,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1752,2023,2023-04-28,DEN,DET,2023,3,68,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1752,2023,2023-04-28,DEN,DET,2023,4,139,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1753,2023,2023-04-28,LA,HOU,2023,3,69,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1753,2023,2023-04-28,HOU,LA,2023,3,73,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1753,2023,2023-04-28,HOU,LA,2023,5,161,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1754,2023,2023-04-28,NYG,LA,2023,3,89,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1754,2023,2023-04-28,NYG,LA,2023,4,128,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1754,2023,2023-04-28,LA,NYG,2023,3,73,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1755,2023,2023-04-28,PIT,CAR,2023,3,80,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1755,2023,2023-04-28,CAR,PIT,2023,3,93,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1755,2023,2023-04-28,CAR,PIT,2023,4,132,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1756,2023,2023-04-28,SEA,DEN,2023,3,83,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1756,2023,2023-04-28,DEN,SEA,2023,4,108,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1756,2023,2023-04-28,DEN,SEA,2024,3,81,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1757,2023,2023-04-28,SF,MIN,2023,3,102,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1757,2023,2023-04-28,SF,MIN,2023,5,164,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1757,2023,2023-04-28,SF,MIN,2023,7,222,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1757,2023,2023-04-28,MIN,SF,2023,3,87,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1758,2023,2023-04-28,KC,CIN,2023,3,95,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1758,2023,2023-04-28,KC,CIN,2023,6,217,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1758,2023,2023-04-28,CIN,KC,2023,3,92,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1759,2023,2023-04-28,DET,ARI,2023,4,122,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1759,2023,2023-04-28,DET,ARI,2023,5,168,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1759,2023,2023-04-28,DET,ARI,2023,5,168,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1759,2023,2023-04-28,ARI,DET,2023,3,96,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1760,2023,2023-04-29,NO,CHI,2023,4,115,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1760,2023,2023-04-29,NO,CHI,2023,5,165,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1760,2023,2023-04-29,CHI,NO,2023,4,103,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1761,2023,2023-04-29,LV,HOU,2023,4,109,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1761,2023,2023-04-29,LV,HOU,2023,5,174,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1761,2023,2023-04-29,HOU,LV,2023,4,104,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1761,2023,2023-04-29,HOU,LV,2023,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1762,2023,2023-04-29,PHI,HOU,2024,3,86,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1762,2023,2023-04-29,HOU,PHI,2023,4,105,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1763,2023,2023-04-29,NYJ,NE,2023,4,112,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1763,2023,2023-04-29,NE,NYJ,2023,4,120,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1763,2023,2023-04-29,NE,NYJ,2023,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1764,2023,2023-04-29,MIN,KC,2023,4,119,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1764,2023,2023-04-29,KC,MIN,2023,4,134,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1764,2023,2023-04-29,KC,MIN,2024,5,167,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1765,2023,2023-04-29,NO,JAX,2023,7,227,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1765,2023,2023-04-29,NO,JAX,2024,4,116,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1765,2023,2023-04-29,JAX,NO,2023,4,127,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1766,2023,2023-04-29,PHI,DET,2023,7,219,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1766,2023,2023-04-29,PHI,DET,2025,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1766,2023,2023-04-29,DET,PHI,,,,,SwifDA00,D'Andre Swift,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1766,2023,2023-04-29,DET,PHI,2023,7,249,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1767,2023,2023-04-29,NE,LV,2023,4,135,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1767,2023,2023-04-29,LV,NE,2023,5,144,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1767,2023,2023-04-29,LV,NE,2023,6,214,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1768,2023,2023-04-29,WAS,BUF,2023,5,150,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1768,2023,2023-04-29,WAS,BUF,2023,6,215,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1768,2023,2023-04-29,BUF,WAS,2023,5,137,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1769,2023,2023-04-29,MIN,IND,2023,5,158,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1769,2023,2023-04-29,MIN,IND,2023,6,211,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1769,2023,2023-04-29,IND,MIN,2023,5,141,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1770,2023,2023-04-29,LA,HOU,2023,5,167,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1770,2023,2023-04-29,HOU,LA,2023,5,174,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1770,2023,2023-04-29,HOU,LA,2023,7,259,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1771,2023,2023-04-29,NYJ,LV,2023,5,170,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1771,2023,2023-04-29,LV,NYJ,2023,6,204,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1771,2023,2023-04-29,LV,NYJ,2023,7,220,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1772,2023,2023-04-29,TB,LA,2023,5,175,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1772,2023,2023-04-29,TB,LA,2023,7,252,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1772,2023,2023-04-29,LA,TB,2023,5,171,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1773,2023,2023-04-29,PHI,HOU,2023,7,248,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1773,2023,2023-04-29,PHI,HOU,2023,7,248,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1773,2023,2023-04-29,HOU,PHI,2023,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1774,2023,2023-04-29,KC,DAL,2023,6,178,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1774,2023,2023-04-29,DAL,KC,2024,5,159,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1775,2023,2023-04-29,TB,PHI,2024,5,161,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1775,2023,2023-04-29,PHI,TB,2023,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1776,2023,2023-04-29,NO,DEN,,,,,TrauAd00,Adam Trautman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1776,2023,2023-04-29,NO,DEN,2023,7,257,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1776,2023,2023-04-29,DEN,NO,2023,6,195,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1777,2023,2023-04-29,HOU,BUF,2023,7,230,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1777,2023,2023-04-29,HOU,BUF,2024,6,200,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1777,2023,2023-04-29,BUF,HOU,2023,6,205,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1778,2023,2023-04-29,LA,BUF,2023,7,252,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1778,2023,2023-04-29,LA,BUF,2024,6,189,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1778,2023,2023-04-29,BUF,LA,2023,6,215,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1779,2023,2023-04-29,CLE,BAL,2023,7,229,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1779,2023,2023-04-29,BAL,CLE,2024,6,206,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1780,2023,2023-05-25,JAX,DET,,,,,PattRi01,Riley Patterson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1780,2023,2023-05-25,DET,JAX,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1782,2023,2023-08-24,NYG,ARI,2024,7,226,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1782,2023,2023-08-24,ARI,NYG,,,,,SimmIs00,Isaiah Simmons,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1783,2023,2023-08-24,HOU,ARI,2024,5,162,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1783,2023,2023-08-24,ARI,HOU,,,,,JoneJo07,Josh Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1783,2023,2023-08-24,ARI,HOU,2024,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1784,2023,2023-08-24,CLE,ARI,,,,,DobbJo00,Joshua Dobbs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1784,2023,2023-08-24,CLE,ARI,2024,7,230,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1784,2023,2023-08-24,ARI,CLE,2024,5,156,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1785,2023,2023-08-25,SF,DAL,,,,,LancTr00,Trey Lance,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1785,2023,2023-08-25,DAL,SF,2024,4,124,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1787,2023,2023-08-27,NE,CLE,,,,,StroPi00,Pierre Strong,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1787,2023,2023-08-27,CLE,NE,,,,,WheaTy01,Tyrone Wheatley Jr.,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1788,2023,2023-08-27,PIT,LA,,,,,DotsKe00,Kevin Dotson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1788,2023,2023-08-27,PIT,LA,2024,5,155,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1788,2023,2023-08-27,PIT,LA,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1788,2023,2023-08-27,LA,PIT,2024,4,120,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1788,2023,2023-08-27,LA,PIT,2025,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1789,2023,2023-08-27,NE,MIN,2024,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1789,2023,2023-08-27,MIN,NE,,,,,LoweVe00,Vederian Lowe,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1786,2023,2023-08-28,LAC,CLE,,,,,HopkDu00,Dustin Hopkins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1786,2023,2023-08-28,CLE,LAC,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1791,2023,2023-08-28,MIA,CHI,,,,,FeenDa00,Dan Feeney,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1791,2023,2023-08-28,CHI,MIA,2024,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1790,2023,2023-08-29,KC,CAR,,,,,SmitIh00,Ihmir Smith-Marsette,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1790,2023,2023-08-29,KC,CAR,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1790,2023,2023-08-29,CAR,KC,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1792,2023,2023-08-29,NO,DEN,,,,,LutzWi00,Wil Lutz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1792,2023,2023-08-29,DEN,NO,2024,7,239,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1793,2023,2023-08-29,NYG,BUF,2025,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1793,2023,2023-08-29,BUF,NYG,,,,,BashCa00,Boogie Basham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1793,2023,2023-08-29,BUF,NYG,2025,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1794,2023,2023-08-29,TEN,NE,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1794,2023,2023-08-29,NE,TEN,,,,,FolkNi20,Nick Folk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1795,2023,2023-08-29,PHI,DEN,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1795,2023,2023-08-29,DEN,PHI,,,,,OkwuAl00,Albert Okwuegbunam,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1796,2023,2023-08-29,MIA,DAL,,,,,IgbiNo00,Noah Igbinoghene,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1796,2023,2023-08-29,DAL,MIA,,,,,JoseKe02,Kelvin Joseph,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1797,2023,2023-08-29,PIT,HOU,,,,,GreeKe02,Kendrick Green,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1797,2023,2023-08-29,HOU,PIT,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1798,2023,2023-08-29,LV,KC,,,,,FarrNe00,Neil Farrell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1798,2023,2023-08-29,KC,LV,2024,6,208,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1799,2023,2023-09-20,MIN,LA,2026,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1799,2023,2023-09-20,LA,MIN,,,,,AkerCa00,Cam Akers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1799,2023,2023-09-20,LA,MIN,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1800,2023,2023-10-04,NE,LAC,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1800,2023,2023-10-04,LAC,NE,,,,,JackJ.00,J.C. Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1800,2023,2023-10-04,LAC,NE,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1801,2023,2023-10-06,MIA,CHI,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1801,2023,2023-10-06,CHI,MIA,,,,,ClayCh01,Chase Claypool,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1801,2023,2023-10-06,CHI,MIA,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1802,2023,2023-10-06,SF,DEN,2024,6,207,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1802,2023,2023-10-06,DEN,SF,,,,,GregRa00,Randy Gregory,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1802,2023,2023-10-06,DEN,SF,2024,7,232,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1803,2023,2023-10-10,LA,ATL,,,,,JeffVa00,Van Jefferson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1803,2023,2023-10-10,LA,ATL,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1803,2023,2023-10-10,ATL,LA,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1804,2023,2023-10-18,NYJ,KC,,,,,HardMe00,Mecole Hardman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1804,2023,2023-10-18,NYJ,KC,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1804,2023,2023-10-18,KC,NYJ,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1805,2023,2023-10-23,TEN,PHI,,,,,ByarKe01,Kevin Byard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1805,2023,2023-10-23,PHI,TEN,,,,,EdmuTe00,Terrell Edmunds,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1805,2023,2023-10-23,PHI,TEN,2024,5,146,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1805,2023,2023-10-23,PHI,TEN,2024,6,182,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1806,2023,2023-10-30,SEA,NYG,2024,2,47,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1806,2023,2023-10-30,SEA,NYG,2025,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1806,2023,2023-10-30,NYG,SEA,,,,,WillLe02,Leonard Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1807,2023,2023-10-30,PHI,ATL,,,,,StreKe00,Kentavius Street,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1807,2023,2023-10-30,PHI,ATL,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1807,2023,2023-10-30,ATL,PHI,2024,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1808,2023,2023-10-31,WAS,CHI,,,,,SweaMo00,Montez Sweat,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1808,2023,2023-10-31,CHI,WAS,2024,2,40,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1809,2023,2023-10-31,MIN,ARI,2024,6,186,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1809,2023,2023-10-31,ARI,MIN,,,,,DobbJo00,Joshua Dobbs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1809,2023,2023-10-31,ARI,MIN,2024,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1810,2023,2023-10-31,MIN,JAX,,,,,ClevEz00,Ezra Cleveland,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1810,2023,2023-10-31,JAX,MIN,2024,6,177,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1811,2023,2023-10-31,DET,CLE,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1811,2023,2023-10-31,CLE,DET,,,,,PeopDo00,Donovan Peoples-Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1812,2023,2023-10-31,WAS,SF,,,,,YounCh04,Chase Young,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1812,2023,2023-10-31,SF,WAS,2024,3,100,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1813,2023,2023-10-31,GB,BUF,,,,,DougRa00,Rasul Douglas,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1813,2023,2023-10-31,GB,BUF,2024,5,160,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1813,2023,2023-10-31,BUF,GB,2024,3,91,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1816,2024,2024-03-13,CHI,BUF,2024,5,144,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1816,2024,2024-03-13,BUF,CHI,,,,,BateRy02,Ryan Bates,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1817,2024,2024-03-13,NYJ,BAL,2024,4,113,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1817,2024,2024-03-13,NYJ,BAL,2024,6,218,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1817,2024,2024-03-13,BAL,NYJ,,,,,MoseMo00,Morgan Moses,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1817,2024,2024-03-13,BAL,NYJ,2024,4,134,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1818,2024,2024-03-13,DEN,CLE,,,,,JeudJe00,Jerry Jeudy,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1818,2024,2024-03-13,CLE,DEN,2024,5,136,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1818,2024,2024-03-13,CLE,DEN,2024,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1819,2024,2024-03-13,PIT,CAR,,,,,JohnDi01,Diontae Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1819,2024,2024-03-13,PIT,CAR,2024,7,240,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1819,2024,2024-03-13,CAR,PIT,2024,6,178,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1819,2024,2024-03-13,CAR,PIT,,,,,JackDo02,Donte Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1820,2024,2024-03-13,HOU,CIN,2024,7,224,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1820,2024,2024-03-13,CIN,HOU,,,,,MixoJo00,Joe Mixon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1821,2024,2024-03-13,NE,JAX,,,,,JoneMa05,Mac Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1821,2024,2024-03-13,JAX,NE,2024,6,193,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1822,2024,2024-03-13,NYG,CAR,2024,2,39,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1822,2024,2024-03-13,NYG,CAR,2024,5,141,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1822,2024,2024-03-13,NYG,CAR,2025,5,140,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1822,2024,2024-03-13,CAR,NYG,,,,,BurnBr00,Brian Burns,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1822,2024,2024-03-13,CAR,NYG,2024,5,166,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1823,2024,2024-03-13,TB,DET,,,,,DaviCa02,Carlton Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1823,2024,2024-03-13,TB,DET,2024,6,201,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1823,2024,2024-03-13,TB,DET,2025,6,196,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1823,2024,2024-03-13,DET,TB,2024,3,92,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1824,2024,2024-03-13,SF,HOU,2024,7,232,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1824,2024,2024-03-13,HOU,SF,,,,,CollMa00,Maliek Collins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1825,2024,2024-03-14,ATL,ARI,,,,,RiddDe00,Desmond Ridder,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1825,2024,2024-03-14,ARI,ATL,,,,,MoorRo02,Rondale Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1826,2024,2024-03-14,WAS,SEA,,,,,HoweSa00,Sam Howell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1826,2024,2024-03-14,WAS,SEA,2024,4,102,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1826,2024,2024-03-14,WAS,SEA,2024,6,179,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1826,2024,2024-03-14,SEA,WAS,2024,3,78,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1826,2024,2024-03-14,SEA,WAS,2024,5,152,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1827,2024,2024-03-14,LAC,CHI,,,,,AlleKe00,Keenan Allen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1827,2024,2024-03-14,CHI,LAC,2024,4,110,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1828,2024,2024-03-15,MIN,HOU,2024,2,42,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1828,2024,2024-03-15,MIN,HOU,2024,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1828,2024,2024-03-15,MIN,HOU,2025,2,56,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1828,2024,2024-03-15,HOU,MIN,2024,1,23,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1828,2024,2024-03-15,HOU,MIN,2024,7,232,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1829,2024,2024-03-15,PIT,PHI,,,,,PickKe00,Kenny Pickett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1829,2024,2024-03-15,PIT,PHI,2024,4,120,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1829,2024,2024-03-15,PHI,PIT,2024,3,98,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1829,2024,2024-03-15,PHI,PIT,2025,7,229,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1829,2024,2024-03-15,PHI,PIT,2025,7,229,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1830,2024,2024-03-16,PIT,CHI,2025,6,202,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1830,2024,2024-03-16,CHI,PIT,,,,,FielJu00,Justin Fields,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1831,2024,2024-03-29,PHI,NYJ,,,,,ReddHa00,Haason Reddick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1831,2024,2024-03-29,NYJ,PHI,2026,3,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1841,2024,2024-03-29,TEN,KC,2025,3,66,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1841,2024,2024-03-29,TEN,KC,2024,7,221,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1841,2024,2024-03-29,KC,TEN,,,,,SneeLJ00,L'Jarius Sneed,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1841,2024,2024-03-29,KC,TEN,2024,7,252,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1832,2024,2024-04-03,HOU,BUF,2025,2,56,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1832,2024,2024-04-03,BUF,HOU,,,,,DiggSt00,Stefon Diggs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1832,2024,2024-04-03,BUF,HOU,2025,5,166,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1832,2024,2024-04-03,BUF,HOU,2024,6,189,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1833,2024,2024-04-12,TEN,CLE,2024,7,227,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1833,2024,2024-04-12,CLE,TEN,,,,,WatsLe00,Leroy Watson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1834,2024,2024-04-22,NYJ,DEN,,,,,WilsZa00,Zach Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1834,2024,2024-04-22,NYJ,DEN,2024,7,256,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1834,2024,2024-04-22,DEN,NYJ,2024,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1835,2024,2024-04-25,NYJ,MIN,2024,1,10,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1835,2024,2024-04-25,NYJ,MIN,2024,6,203,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1835,2024,2024-04-25,MIN,NYJ,2024,1,11,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1835,2024,2024-04-25,MIN,NYJ,2024,4,129,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1835,2024,2024-04-25,MIN,NYJ,2024,5,157,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1836,2024,2024-04-25,MIN,JAX,2024,1,23,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1836,2024,2024-04-25,MIN,JAX,2024,5,167,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1836,2024,2024-04-25,MIN,JAX,2025,3,88,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1836,2024,2024-04-25,MIN,JAX,2025,4,126,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1836,2024,2024-04-25,JAX,MIN,2024,1,17,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1837,2024,2024-04-25,DET,DAL,2024,1,29,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1837,2024,2024-04-25,DET,DAL,2024,3,73,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1837,2024,2024-04-25,DAL,DET,2024,1,24,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1837,2024,2024-04-25,DAL,DET,2025,7,228,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1838,2024,2024-04-25,CAR,BUF,2024,2,33,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1838,2024,2024-04-25,CAR,BUF,2024,5,141,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1838,2024,2024-04-25,BUF,CAR,2024,1,32,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1838,2024,2024-04-25,BUF,CAR,2024,6,200,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,KC,BUF,2024,1,32,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,KC,BUF,2024,3,95,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,KC,BUF,2024,7,221,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,BUF,KC,2024,1,28,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,BUF,KC,2024,4,133,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1839,2024,2024-04-25,BUF,KC,2024,7,248,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1842,2024,2024-04-26,NE,LAC,2024,2,34,0,McCoLa00,Ladd McConkey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1842,2024,2024-04-26,NE,LAC,2024,5,137,0,StilTa00,Tarheeb Still,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1842,2024,2024-04-26,LAC,NE,2024,2,37,0,PolkJa00,Ja'Lynn Polk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1842,2024,2024-04-26,LAC,NE,2024,4,110,0,BakeJa00,Javon Baker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1843,2024,2024-04-26,ATL,ARI,2024,2,43,0,MeltMa00,Max Melton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1843,2024,2024-04-26,ATL,ARI,2024,3,79,0,GoncMa00,Matt Goncalves,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1843,2024,2024-04-26,ARI,ATL,2024,2,35,0,OrhoRu00,Ruke Orhorhoro,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1843,2024,2024-04-26,ARI,ATL,2024,6,186,0,McClJa05,Jase McClellan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1844,2024,2024-04-26,LA,CAR,2024,2,52,0,MitcAd00,Adonai Mitchell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1844,2024,2024-04-26,LA,CAR,2024,5,155,0,TrotJe01,Jeremiah Trotter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1844,2024,2024-04-26,LA,CAR,2025,2,57,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1844,2024,2024-04-26,CAR,LA,2024,2,39,0,FiskBr00,Braden Fiske,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,WAS,PHI,2024,2,40,0,DeJeCo00,Cooper DeJean,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,WAS,PHI,2024,3,78,0,BullCa00,Calen Bullock,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,WAS,PHI,2024,5,152,0,SmitAi00,Ainias Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,PHI,WAS,2024,2,53,0,SainMi00,Mike Sainristil,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,PHI,WAS,2024,2,53,0,SinnBe00,Ben Sinnott,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1845,2024,2024-04-26,PHI,WAS,2024,5,161,0,HampDo00,Dominique Hampton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1846,2024,2024-04-26,NO,GB,2024,2,45,0,CoopEd00,Edgerrin Cooper,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1846,2024,2024-04-26,NO,GB,2024,5,168,0,SoloJa00,Javon Solomon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1846,2024,2024-04-26,NO,GB,2024,6,190,0,McMaDy00,Dylan McMahon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1846,2024,2024-04-26,GB,NO,2024,2,41,0,McKiKo00,Kool-Aid McKinstry,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1847,2024,2024-04-26,IND,CAR,2024,2,46,0,BrooJo02,Jonathon Brooks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1847,2024,2024-04-26,CAR,IND,2024,2,52,0,MitcAd00,Adonai Mitchell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1847,2024,2024-04-26,CAR,IND,2024,5,155,0,GoulAn00,Anthony Gould,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1847,2024,2024-04-26,CAR,IND,2024,5,155,0,TrotJe01,Jeremiah Trotter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1848,2024,2024-04-26,SF,KC,2024,2,63,0,SuamKi00,Kingsley Suamataia,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1848,2024,2024-04-26,SF,KC,2024,6,211,0,HaddKa00,Kamal Hadden,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1848,2024,2024-04-26,KC,SF,2024,2,64,0,GreeRe00,Renardo Green,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1848,2024,2024-04-26,KC,SF,2024,5,173,0,DaviIs00,Isaiah Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1849,2024,2024-04-26,NYJ,CAR,2024,3,72,0,WallTr00,Trevin Wallace,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1849,2024,2024-04-26,NYJ,CAR,2024,5,157,0,SmitCh05,Chau Smith-Wade,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1849,2024,2024-04-26,CAR,NYJ,2024,3,65,0,CorlMa00,Malachi Corley,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1850,2024,2024-04-26,PHI,HOU,2024,3,78,0,BullCa00,Calen Bullock,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1850,2024,2024-04-26,HOU,PHI,2024,3,86,0,PuniDo00,Dominick Puni,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1850,2024,2024-04-26,HOU,PHI,2024,4,123,0,StovCa00,Cade Stover,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1851,2024,2024-04-26,IND,ARI,2024,3,82,0,ReimTi00,Tip Reiman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1851,2024,2024-04-26,IND,ARI,2024,6,191,0,PalmTe00,Tejhaun Palmer,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1851,2024,2024-04-26,ARI,IND,2024,3,79,0,GoncMa00,Matt Goncalves,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1852,2024,2024-04-26,SF,PHI,2024,3,94,0,HuntJa02,Jalyx Hunt,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1852,2024,2024-04-26,SF,PHI,2024,4,132,0,VakiSi00,Sione Vaki,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1852,2024,2024-04-26,PHI,SF,2024,3,86,0,PuniDo00,Dominick Puni,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1853,2024,2024-04-27,SEA,DEN,2024,4,102,0,FranTr00,Troy Franklin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1853,2024,2024-04-27,SEA,DEN,2024,7,235,0,VeleDe00,Devaughn Vele,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1853,2024,2024-04-27,DEN,SEA,2024,4,121,0,BarnAJ00,AJ Barner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1853,2024,2024-04-27,DEN,SEA,2024,5,136,0,PritNe00,Nehemiah Pritchett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1853,2024,2024-04-27,DEN,SEA,2024,6,207,0,JerrMi00,Michael Jerrell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1854,2024,2024-04-27,NYJ,GB,2024,4,111,0,WillEv00,Evan Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1854,2024,2024-04-27,GB,NYJ,2024,4,126,0,ManuGi00,Giovanni Manu,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1854,2024,2024-04-27,GB,NYJ,2024,6,190,0,McMaDy00,Dylan McMahon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1855,2024,2024-04-27,PHI,MIA,2024,4,120,0,WrigJa04,Jaylen Wright,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1855,2024,2024-04-27,MIA,PHI,2025,3,79,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1856,2024,2024-04-27,PHI,HOU,2024,4,123,0,StovCa00,Cade Stover,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1856,2024,2024-04-27,HOU,PHI,2024,4,127,0,ShipWi00,Will Shipley,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1856,2024,2024-04-27,HOU,PHI,2025,5,161,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1857,2024,2024-04-27,NYJ,DET,2024,4,126,0,ManuGi00,Giovanni Manu,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1857,2024,2024-04-27,DET,NYJ,2025,3,92,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1858,2024,2024-04-27,SF,NYJ,2024,5,176,0,DaviIs00,Isaiah Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1858,2024,2024-04-27,SF,NYJ,2024,5,176,0,StigQw00,Qwan'tez Stiggers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1858,2024,2024-04-27,NYJ,SF,2024,4,129,0,GuerIs00,Isaac Guerendo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1859,2024,2024-04-27,PHI,DET,2024,4,132,0,VakiSi00,Sione Vaki,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1859,2024,2024-04-27,PHI,DET,2024,6,210,0,MahoCh00,Christian Mahogany,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1859,2024,2024-04-27,DET,PHI,2024,5,164,0,SimpJa00,Jaylin Simpson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1859,2024,2024-04-27,DET,PHI,2024,6,201,0,AbraMi00,Micah Abraham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1859,2024,2024-04-27,DET,PHI,2025,4,134,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1860,2024,2024-04-27,CHI,BUF,2025,4,109,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1860,2024,2024-04-27,BUF,CHI,2024,5,144,0,BookAu00,Austin Booker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1861,2024,2024-04-27,PHI,IND,2024,5,164,0,SimpJa00,Jaylin Simpson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1861,2024,2024-04-27,PHI,IND,2024,6,201,0,AbraMi00,Micah Abraham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1861,2024,2024-04-27,IND,PHI,2024,5,155,0,TrotJe01,Jeremiah Trotter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1862,2024,2024-04-27,GB,BUF,2024,5,168,0,SoloJa00,Javon Solomon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1862,2024,2024-04-27,GB,BUF,2024,6,219,0,HardDa02,Daequan Hardy,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1862,2024,2024-04-27,BUF,GB,2024,5,163,0,MonkJa00,Jacob Monk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1863,2024,2024-04-27,PHI,NYJ,2024,5,171,0,TravJo00,Jordan Travis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1863,2024,2024-04-27,NYJ,PHI,2024,6,190,0,WilsJo03,Johnny Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1863,2024,2024-04-27,NYJ,PHI,2024,6,190,0,McMaDy00,Dylan McMahon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1864,2024,2024-04-27,HOU,DET,2024,6,189,0,WingMe00,Mekhi Wingo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1864,2024,2024-04-27,DET,HOU,2024,6,205,0,JordJa00,Jawhar Jordan,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1864,2024,2024-04-27,DET,HOU,2024,7,249,0,HendLa00,LaDarius Henderson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1865,2024,2024-04-27,NYJ,DEN,,,,,FranJo02,John Franklin-Myers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1865,2024,2024-04-27,DEN,NYJ,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1866,2024,2024-05-09,LA,HOU,,,,,SkowBe00,Ben Skowronek,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1866,2024,2024-05-09,LA,HOU,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1866,2024,2024-05-09,HOU,LA,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1867,2024,2024-08-09,MIN,DAL,,,,,BootAn00,Andrew Booth,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1867,2024,2024-08-09,DAL,MIN,,,,,WrigNa00,Nahshon Wright,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1868,2024,2024-08-11,SEA,CLE,,,,,HarrNi01,Nick Harris,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1868,2024,2024-08-11,SEA,CLE,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1868,2024,2024-08-11,CLE,SEA,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1869,2024,2024-08-14,NE,ATL,,,,,JudoMa00,Matt Judon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1869,2024,2024-08-14,ATL,NE,2025,3,77,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1870,2024,2024-08-14,NYG,DAL,,,,,PhilJo01,Jordan Phillips,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1870,2024,2024-08-14,NYG,DAL,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1870,2024,2024-08-14,DAL,NYG,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1871,2024,2024-08-22,WAS,CLE,2025,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1871,2024,2024-08-22,CLE,WAS,,,,,YorkCa00,Cade York,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1872,2024,2024-08-22,WAS,PHI,,,,,DotsJa00,Jahan Dotson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1872,2024,2024-08-22,WAS,PHI,2025,5,165,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1872,2024,2024-08-22,PHI,WAS,2025,3,79,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1872,2024,2024-08-22,PHI,WAS,2025,7,248,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1873,2024,2024-08-22,SEA,CAR,,,,,JackMi01,Michael Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1873,2024,2024-08-22,CAR,SEA,,,,,BarrMi00,Michael Barrett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1874,2024,2024-08-23,SEA,CHI,,,,,TaylDa00,Darrell Taylor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1874,2024,2024-08-23,CHI,SEA,2025,6,185,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1875,2024,2024-08-24,CLE,CHI,,,,,WillCh08,Chris Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1875,2024,2024-08-24,CLE,CHI,2025,7,240,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1875,2024,2024-08-24,CHI,CLE,2025,6,192,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1876,2024,2024-08-26,SEA,JAX,2025,6,194,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1876,2024,2024-08-26,JAX,SEA,,,,,GipsTr00,Trevis Gipson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1877,2024,2024-08-26,TEN,GB,,,,,WillMa12,Malik Willis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1877,2024,2024-08-26,GB,TEN,2025,7,239,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1880,2024,2024-08-26,KC,ARI,2025,7,225,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1880,2024,2024-08-26,ARI,KC,,,,,ThomCa03,Cameron Thomas,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1878,2024,2024-08-27,TEN,LA,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1878,2024,2024-08-27,LA,TEN,,,,,JoneEr01,Ernest Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1878,2024,2024-08-27,LA,TEN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1879,2024,2024-08-27,KC,DAL,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1879,2024,2024-08-27,DAL,KC,,,,,HendPe01,Peyton Hendershot,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1881,2024,2024-08-27,NYJ,BUF,,,,,CodrBr00,Brandon Codrington,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1881,2024,2024-08-27,NYJ,BUF,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1881,2024,2024-08-27,BUF,NYJ,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1882,2024,2024-08-28,WAS,NO,,,,,RidgJo00,John Ridgeway,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1882,2024,2024-08-28,WAS,NO,2025,7,248,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1882,2024,2024-08-28,NO,WAS,2025,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1883,2024,2024-08-28,TEN,LAC,,,,,MoldEl00,Elijah Molden,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1883,2024,2024-08-28,LAC,TEN,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1884,2024,2024-08-28,LAC,ATL,2025,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1884,2024,2024-08-28,ATL,LAC,,,,,HeinTa00,Taylor Heinicke,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1885,2024,2024-10-14,SEA,JAX,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1885,2024,2024-10-14,JAX,SEA,,,,,RobeRo00,Roy Robertson-Harris,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1886,2024,2024-10-15,NYJ,LV,2025,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1886,2024,2024-10-15,LV,NYJ,,,,,AdamDa01,Davante Adams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1887,2024,2024-10-15,CLE,BUF,,,,,CoopAm00,Amari Cooper,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1887,2024,2024-10-15,CLE,BUF,2025,6,204,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1887,2024,2024-10-15,BUF,CLE,2025,3,94,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1887,2024,2024-10-15,BUF,CLE,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1888,2024,2024-10-15,MIN,HOU,2026,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1888,2024,2024-10-15,HOU,MIN,,,,,AkerCa00,Cam Akers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1888,2024,2024-10-15,HOU,MIN,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1889,2024,2024-10-23,TEN,KC,,,,,HopkDe00,DeAndre Hopkins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1889,2024,2024-10-23,KC,TEN,2025,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1890,2024,2024-10-23,TEN,SEA,,,,,JoneEr01,Ernest Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1890,2024,2024-10-23,SEA,TEN,,,,,BakeJe00,Jerome Baker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1890,2024,2024-10-23,SEA,TEN,2025,4,120,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1891,2024,2024-10-28,NE,KC,,,,,UcheJo00,Josh Uche,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1891,2024,2024-10-28,KC,NE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1892,2024,2024-10-29,CAR,BAL,,,,,JohnDi01,Diontae Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1892,2024,2024-10-29,CAR,BAL,2025,6,183,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1892,2024,2024-10-29,BAL,CAR,2025,5,163,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1893,2024,2024-10-29,MIN,JAX,2026,4,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1893,2024,2024-10-29,JAX,MIN,,,,,RobiCa00,Cam Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1893,2024,2024-10-29,JAX,MIN,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1894,2024,2024-11-04,DEN,ARI,,,,,BrowBa01,Baron Browning,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1894,2024,2024-11-04,ARI,DEN,2025,6,191,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1895,2024,2024-11-05,DET,CLE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1895,2024,2024-11-05,DET,CLE,2025,5,164,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1895,2024,2024-11-05,CLE,DET,,,,,SmitZa00,Za'Darius Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1895,2024,2024-11-05,CLE,DET,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1896,2024,2024-11-05,CIN,CHI,2025,7,233,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1896,2024,2024-11-05,CHI,CIN,,,,,HerbKh00,Khalil Herbert,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1897,2024,2024-11-05,DAL,CAR,2025,4,114,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1897,2024,2024-11-05,CAR,DAL,,,,,MingJo00,Jonathan Mingo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1897,2024,2024-11-05,CAR,DAL,2025,7,247,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1898,2024,2024-11-05,WAS,NO,2025,3,93,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1898,2024,2024-11-05,WAS,NO,2025,4,131,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1898,2024,2024-11-05,WAS,NO,2025,6,184,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1898,2024,2024-11-05,NO,WAS,,,,,LattMa01,Marshon Lattimore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1898,2024,2024-11-05,NO,WAS,2025,5,147,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1899,2024,2024-11-05,PIT,NYJ,2025,5,162,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1899,2024,2024-11-05,NYJ,PIT,,,,,WillMi07,Mike Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1900,2024,2024-11-05,PIT,GB,2025,7,237,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1900,2024,2024-11-05,GB,PIT,,,,,SmitPr00,Preston Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1901,2024,2024-11-05,LA,BAL,,,,,WhitTr01,Tre'Davious White,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1901,2024,2024-11-05,LA,BAL,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1901,2024,2024-11-05,BAL,LA,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1902,2024,2024-11-05,SF,HOU,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1902,2024,2024-11-05,HOU,SF,,,,,DaviKh00,Khalil Davis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1912,2025,2025-03-01,WAS,SF,2025,5,147,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1912,2025,2025-03-01,SF,WAS,,,,,SamuDe00,Deebo Samuel,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1910,2025,2025-03-05,LA,CHI,,,,,JackJo03,Jonah Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1910,2025,2025-03-05,CHI,LA,2025,6,202,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1911,2025,2025-03-05,KC,CHI,,,,,ThunJo00,Joe Thuney,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1911,2025,2025-03-05,CHI,KC,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1909,2025,2025-03-06,JAX,HOU,,,,,KirkCh01,Christian Kirk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1909,2025,2025-03-06,HOU,JAX,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1908,2025,2025-03-07,SEA,LV,,,,,SmitGe00,Geno Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1908,2025,2025-03-07,LV,SEA,2025,3,92,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,SEA,PIT,,,,,MetcDK00,D.K. Metcalf,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,SEA,PIT,2025,6,185,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,SEA,PIT,2025,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,PIT,SEA,2025,2,52,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,PIT,SEA,2025,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1907,2025,2025-03-09,PIT,SEA,2025,7,223,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,WAS,HOU,2025,3,79,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,WAS,HOU,2025,7,236,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,WAS,HOU,2026,2,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,WAS,HOU,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,HOU,WAS,,,,,TunsLa00,Laremy Tunsil,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1904,2025,2025-03-10,HOU,WAS,2025,4,128,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1905,2025,2025-03-10,PHI,CLE,,,,,PickKe00,Kenny Pickett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1905,2025,2025-03-10,CLE,PHI,,,,,ThomDo02,Dorian Thompson-Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1905,2025,2025-03-10,CLE,PHI,2025,5,164,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1906,2025,2025-03-10,NO,NE,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1906,2025,2025-03-10,NE,NO,,,,,GodcDa00,Davon Godchaux,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1903,2025,2025-03-11,PHI,HOU,,,,,GardCh00,C.J. Gardner-Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1903,2025,2025-03-11,PHI,HOU,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1903,2025,2025-03-11,HOU,PHI,,,,,GreeKe03,Kenyon Green,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1903,2025,2025-03-11,HOU,PHI,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1913,2025,2025-03-12,DAL,BUF,2025,5,170,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1913,2025,2025-03-12,DAL,BUF,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1913,2025,2025-03-12,BUF,DAL,,,,,ElamKa00,Kaiir Elam,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1913,2025,2025-03-12,BUF,DAL,2025,6,204,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1914,2025,2025-03-12,TEN,DAL,,,,,MurrKe00,Kenneth Murray,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1914,2025,2025-03-12,TEN,DAL,2025,7,239,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1914,2025,2025-03-12,DAL,TEN,2025,6,188,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1915,2025,2025-03-13,MIN,HOU,,,,,IngrEd00,Ed Ingram,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1915,2025,2025-03-13,HOU,MIN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1916,2025,2025-03-18,SF,MIN,,,,,MasoJo00,Jordan Mason,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1916,2025,2025-03-18,SF,MIN,2025,6,187,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1916,2025,2025-03-18,MIN,SF,2025,5,160,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1916,2025,2025-03-18,MIN,SF,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1917,2025,2025-04-03,NE,DAL,,,,,MiltJo00,Joe Milton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1917,2025,2025-04-03,NE,DAL,2025,7,217,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1917,2025,2025-04-03,DAL,NE,2025,5,171,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1918,2025,2025-04-24,HOU,CLE,2025,5,166,0,HortTo00,Tory Horton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1918,2025,2025-04-24,HOU,CLE,2027,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1918,2025,2025-04-24,CLE,HOU,2025,6,216,0,GordOl00,Ollie Gordon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1918,2025,2025-04-24,CLE,HOU,2025,6,216,0,CrawJe00,Jeremy Crawshaw,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1918,2025,2025-04-24,CLE,HOU,2025,7,255,0,LachLu00,Luke Lachey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,JAX,CLE,2025,1,5,0,GrahMa00,Mason Graham,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,JAX,CLE,2025,2,36,0,JudkQu00,Quinshon Judkins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,JAX,CLE,2025,4,126,0,SampDy00,Dylan Sampson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,JAX,CLE,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,CLE,JAX,2025,1,2,0,HuntTr00,Travis Hunter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,CLE,JAX,2025,4,104,0,TuteBh00,Bhayshul Tuten,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1919,2025,2025-04-24,CLE,JAX,2025,6,200,0,LaneRa00,Rayuan Lane,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1920,2025,2025-04-24,NYG,HOU,2025,2,34,0,HiggJa00,Jayden Higgins,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1920,2025,2025-04-24,NYG,HOU,2025,3,99,0,GranCh00,Charles Grant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1920,2025,2025-04-24,NYG,HOU,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1920,2025,2025-04-24,HOU,NYG,2025,1,25,0,DartJa00,Jaxson Dart,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1921,2025,2025-04-24,LA,ATL,2025,1,26,0,PearJa00,James Pearce,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1921,2025,2025-04-24,LA,ATL,2025,3,101,0,JoneSa01,Sai'vion Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1921,2025,2025-04-24,ATL,LA,2025,2,46,0,FergTe00,Terrance Ferguson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1921,2025,2025-04-24,ATL,LA,2025,7,242,0,MumpKo00,Konata Mumpfield,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1921,2025,2025-04-24,ATL,LA,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1922,2025,2025-04-24,KC,PHI,2025,1,31,0,CampJi00,Jihaad Campbell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1923,2025,2025-04-25,TEN,SEA,2025,2,35,0,EmmaNi00,Nick Emmanwori,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1923,2025,2025-04-25,SEA,TEN,2025,2,52,0,OladOl00,Oluwafemi Oladejo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1923,2025,2025-04-25,SEA,TEN,2025,3,82,0,WinsKe02,Kevin Winston,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1924,2025,2025-04-25,MIA,LV,2025,2,48,0,ErseAi00,Aireontae Ersery,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1924,2025,2025-04-25,MIA,LV,2025,3,98,0,RogeCa01,Caleb Rogers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1924,2025,2025-04-25,MIA,LV,2025,4,135,0,HemiTo00,Tonka Hemingway,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1924,2025,2025-04-25,LV,MIA,2025,2,37,0,SavaJo00,Jonah Savaiinaea,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1924,2025,2025-04-25,LV,MIA,2025,5,143,0,PhilJo02,Jordan Phillips,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,CHI,BUF,2025,2,41,0,SandTJ00,T.J. Sanders,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,CHI,BUF,2025,3,72,0,JackLa03,Landon Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,CHI,BUF,2025,7,240,0,PratKa00,Kaden Prather,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,BUF,CHI,2025,2,62,0,TrapOz00,Ozzy Trapilo,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,BUF,CHI,2025,2,62,0,TurnSh00,Shemar Turner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1925,2025,2025-04-25,BUF,CHI,2025,4,109,0,WalkDe04,Deone Walker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1926,2025,2025-04-25,LV,HOU,2025,2,48,0,ErseAi00,Aireontae Ersery,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1926,2025,2025-04-25,HOU,LV,2025,2,58,0,BechJa00,Jack Bech,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1926,2025,2025-04-25,HOU,LV,2025,3,99,0,GranCh00,Charles Grant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,DEN,CAR,2025,2,51,0,ScouNi00,Nic Scourton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,DEN,CAR,2025,3,85,0,WillNo01,Nohl Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,DEN,CAR,2025,4,122,0,RansLa00,Lathan Ransom,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,DEN,CAR,2025,6,208,0,HornJi00,Jimmy Horn,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,CAR,DEN,2025,2,57,0,RatlTa00,Tate Ratledge,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,CAR,DEN,2025,3,74,0,BryaPa00,Pat Bryant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,CAR,DEN,2025,4,111,0,RobiTy02,Ty Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1927,2025,2025-04-25,CAR,DEN,2025,7,230,0,JackDa04,Dan Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1928,2025,2025-04-25,DET,DEN,2025,2,60,0,HarvRJ00,RJ Harvey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1928,2025,2025-04-25,DET,DEN,2025,4,130,0,MoorMa04,Malachi Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1928,2025,2025-04-25,DEN,DET,2025,2,57,0,RatlTa00,Tate Ratledge,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1928,2025,2025-04-25,DEN,DET,2025,7,230,0,JackDa04,Dan Jackson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,JAX,DET,2025,3,70,0,TeSlIs00,Isaac TeSlaa,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,JAX,DET,2025,6,182,0,BorrAn00,Andres Borregales,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,JAX,DET,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,DET,JAX,2025,3,102,0,FeltTa00,Tai Felton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,DET,JAX,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1929,2025,2025-04-25,DET,JAX,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1930,2025,2025-04-25,NE,CAR,2025,3,77,0,UmanPr00,Princely Umanmielen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1930,2025,2025-04-25,CAR,NE,2025,3,85,0,WillNo01,Nohl Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1930,2025,2025-04-25,CAR,NE,2025,5,146,0,SwinBr01,Bradyn Swinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1931,2025,2025-04-25,NE,KC,2025,3,85,0,WillNo01,Nohl Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1931,2025,2025-04-25,KC,NE,2025,3,95,0,WilsJa02,Jared Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1931,2025,2025-04-25,KC,NE,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1932,2025,2025-04-25,JAX,HOU,2025,3,102,0,FeltTa00,Tai Felton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1932,2025,2025-04-25,JAX,HOU,2025,5,142,0,MillRy02,Rylie Mills,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1932,2025,2025-04-25,HOU,JAX,2025,3,89,0,MiluWy00,Wyatt Milum,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1932,2025,2025-04-25,HOU,JAX,2025,7,236,0,AlleLe01,LeQuint Allen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1933,2025,2025-04-25,PHI,ATL,2025,3,96,0,WattXa00,Xavier Watts,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1933,2025,2025-04-25,ATL,PHI,2025,3,101,0,JoneSa01,Sai'vion Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1933,2025,2025-04-25,ATL,PHI,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1934,2025,2025-04-25,MIN,HOU,2025,3,97,0,SmitJa11,Jaylin Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1934,2025,2025-04-25,MIN,HOU,2025,6,187,0,ReedJa04,Jaylen Reed,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1934,2025,2025-04-25,HOU,MIN,2025,3,102,0,FeltTa00,Tai Felton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1934,2025,2025-04-25,HOU,MIN,2025,5,142,0,MillRy02,Rylie Mills,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1935,2025,2025-04-25,PHI,DEN,2025,3,101,0,JoneSa01,Sai'vion Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1935,2025,2025-04-25,PHI,DEN,2025,4,134,0,RobiQu00,Quandarrius Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1935,2025,2025-04-25,DEN,PHI,2025,4,130,0,RobiTy02,Ty Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1935,2025,2025-04-25,DEN,PHI,2025,4,130,0,MoorMa04,Malachi Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1935,2025,2025-04-25,DEN,PHI,2025,6,191,0,HintMy00,Myles Hinton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1936,2025,2025-04-26,CHI,BUF,2025,4,109,0,WalkDe04,Deone Walker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1936,2025,2025-04-26,BUF,CHI,2025,4,132,0,HyppRu00,Ruben Hyppolite,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1936,2025,2025-04-26,BUF,CHI,2025,5,169,0,FrazZa01,Zah Frazier,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1937,2025,2025-04-26,MIA,HOU,2025,4,116,0,MarkWo00,Woody Marks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1937,2025,2025-04-26,MIA,HOU,2025,7,224,0,HamiKy01,Kyonte Hamilton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1937,2025,2025-04-26,HOU,MIA,2025,6,179,0,GordOl00,Ollie Gordon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1937,2025,2025-04-26,HOU,MIA,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1938,2025,2025-04-26,IND,LA,2025,4,127,0,HuntJa03,Jarquez Hunter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1938,2025,2025-04-26,IND,LA,2025,4,127,0,TravJa00,Jalen Travis,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1938,2025,2025-04-26,IND,LA,2025,6,190,0,SmitTi02,Tim Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1939,2025,2025-04-26,PHI,NYJ,2025,4,130,0,MoorMa04,Malachi Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1939,2025,2025-04-26,NYJ,PHI,2025,5,145,0,McWiMa01,Mac McWilliams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1939,2025,2025-04-26,NYJ,PHI,2025,6,207,0,WillCa04,Cameron Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1940,2025,2025-04-26,TEN,BAL,2025,5,141,0,VinsCa00,Carson Vinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1940,2025,2025-04-26,TEN,BAL,2025,6,178,0,KoneBi00,Bilhal Kone,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1940,2025,2025-04-26,BAL,TEN,2025,4,136,0,AyomEl00,Elic Ayomanor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1940,2025,2025-04-26,BAL,TEN,2025,6,183,0,HarrMa10,Marcus Harris,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1941,2025,2025-04-26,SEA,NE,2025,4,137,0,FarmJo00,Joshua Farmer,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1941,2025,2025-04-26,NE,SEA,2025,5,144,0,SandSh00,Shedeur Sanders,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1941,2025,2025-04-26,NE,SEA,2025,7,238,0,WhitRi01,Ricky White,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1942,2025,2025-04-26,SEA,MIN,2025,5,172,0,PaulCh01,Chris Paul,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1942,2025,2025-04-26,SEA,MIN,,,,,HoweSa00,Sam Howell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1942,2025,2025-04-26,MIN,SEA,2025,5,142,0,MillRy02,Rylie Mills,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1943,2025,2025-04-26,SEA,CLE,2025,5,144,0,SandSh00,Shedeur Sanders,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1943,2025,2025-04-26,CLE,SEA,2025,5,166,0,HortTo00,Tory Horton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1943,2025,2025-04-26,CLE,SEA,2025,6,192,0,CabeBr00,Bryce Cabeldue,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1944,2025,2025-04-26,LA,CHI,2025,6,195,0,NewmLu00,Luke Newman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1944,2025,2025-04-26,LA,CHI,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1944,2025,2025-04-26,CHI,LA,2025,5,148,0,HamiTy00,Ty Hamilton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1945,2025,2025-04-26,DAL,ARI,2025,5,174,0,BurkDe01,Denzel Burke,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1945,2025,2025-04-26,DAL,ARI,2025,6,211,0,ConnHa00,Hayden Conner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1945,2025,2025-04-26,ARI,DAL,2025,5,152,0,JameSh00,Shemar James,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1946,2025,2025-04-26,PIT,KC,2025,5,156,0,BassJe00,Jeffrey Bassa,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1946,2025,2025-04-26,KC,PIT,2025,5,164,0,BlacYa00,Yahya Black,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1946,2025,2025-04-26,KC,PIT,2025,7,226,0,BrueCa00,Carson Bruener,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1947,2025,2025-04-26,PHI,LAC,2025,5,165,0,GadsOr01,Oronde Gadsden,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1947,2025,2025-04-26,LAC,PHI,2025,6,209,0,McCoKy00,Kyle McCord,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1947,2025,2025-04-26,LAC,PHI,2025,6,209,0,PoweAn00,Antwaun Powell-Ryland,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1948,2025,2025-04-26,NE,DET,2025,5,171,0,FrazMi00,Miles Frazier,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1948,2025,2025-04-26,DET,NE,2025,6,182,0,BorrAn00,Andres Borregales,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1948,2025,2025-04-26,DET,NE,2025,7,228,0,SmitBr09,Brashard Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1949,2025,2025-04-26,MIN,LA,2025,5,172,0,PaulCh01,Chris Paul,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1949,2025,2025-04-26,LA,MIN,2025,6,202,0,KingKo00,Kobe King,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1949,2025,2025-04-26,LA,MIN,2025,6,202,0,BartGa00,Gavin Bartholomew,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1950,2025,2025-04-26,NYJ,BAL,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1950,2025,2025-04-26,NYJ,BAL,2025,6,186,0,LoopTy00,Tyler Loop,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1950,2025,2025-04-26,BAL,NYJ,2025,5,176,0,BaroTy00,Tyler Baron,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1950,2025,2025-04-26,BAL,NYJ,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1951,2025,2025-04-26,HOU,DEN,2025,6,216,0,CrawJe00,Jeremy Crawshaw,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1951,2025,2025-04-26,HOU,DEN,2025,7,241,0,LohnCa00,Caleb Lohner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1951,2025,2025-04-26,DEN,HOU,2025,6,197,0,MertGr00,Graham Mertz,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1952,2025,2025-04-26,NE,KC,2025,7,228,0,SmitBr09,Brashard Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1952,2025,2025-04-26,KC,NE,2025,7,257,0,AshbJu00,Julian Ashby,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1952,2025,2025-04-26,KC,NE,2025,7,257,0,MinoKo00,Kobee Minor,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1953,2025,2025-05-07,PIT,DAL,,,,,PickGe00,George Pickens,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1953,2025,2025-05-07,PIT,DAL,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1953,2025,2025-05-07,DAL,PIT,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1953,2025,2025-05-07,DAL,PIT,2027,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1954,2025,2025-06-01,SF,PHI,2026,4,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1954,2025,2025-06-01,PHI,SF,,,,,HuffBr00,Bryce Huff,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1955,2025,2025-06-30,PIT,MIA,2027,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1955,2025,2025-06-30,PIT,MIA,,,,,FitzMi00,Minkah Fitzpatrick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1955,2025,2025-06-30,MIA,PIT,,,,,RamsJa00,Jalen Ramsey,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1955,2025,2025-06-30,MIA,PIT,,,,,SmitJo01,Jonnu Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1955,2025,2025-06-30,MIA,PIT,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1956,2025,2025-07-01,NYG,MIA,,,,,WallDa01,Darren Waller,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1956,2025,2025-07-01,NYG,MIA,2027,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1956,2025,2025-07-01,MIA,NYG,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1957,2025,2025-08-04,PHI,LV,,,,,BookTh00,Thomas Booker,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1957,2025,2025-08-04,LV,PHI,,,,,BennJa00,Jakorian Bennett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1958,2025,2025-08-17,PHI,HOU,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1958,2025,2025-08-17,PHI,HOU,,,,,BryaHa00,Harrison Bryant,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1958,2025,2025-08-17,HOU,PHI,,,,,MetcJo00,John Metchie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1958,2025,2025-08-17,HOU,PHI,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1959,2025,2025-08-17,NO,JAX,,,,,SaunKh00,Khalen Saunders,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1959,2025,2025-08-17,JAX,NO,,,,,FortLu01,Luke Fortner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1960,2025,2025-08-20,NYJ,CLE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1960,2025,2025-08-20,CLE,NYJ,,,,,BrigJo00,Jowon Briggs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1960,2025,2025-08-20,CLE,NYJ,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1961,2025,2025-08-20,SF,KC,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1961,2025,2025-08-20,KC,SF,,,,,MoorSk01,Skyy Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1961,2025,2025-08-20,KC,SF,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1962,2025,2025-08-20,NYJ,MIN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1962,2025,2025-08-20,NYJ,MIN,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1962,2025,2025-08-20,MIN,NYJ,,,,,PhilHa00,Harrison Phillips,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1962,2025,2025-08-20,MIN,NYJ,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1963,2025,2025-08-20,NO,DEN,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1963,2025,2025-08-20,NO,DEN,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1963,2025,2025-08-20,DEN,NO,,,,,VeleDe00,Devaughn Vele,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1964,2025,2025-08-22,WAS,SF,,,,,RobiBr01,Brian Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1964,2025,2025-08-22,SF,WAS,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1965,2025,2025-08-24,PHI,MIN,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1965,2025,2025-08-24,PHI,MIN,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1965,2025,2025-08-24,MIN,PHI,,,,,HoweSa00,Sam Howell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1965,2025,2025-08-24,MIN,PHI,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1966,2025,2025-08-24,NYJ,KC,,,,,NnadDe00,Derrick Nnadi,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1966,2025,2025-08-24,NYJ,KC,2027,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1966,2025,2025-08-24,KC,NYJ,2027,6,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1967,2025,2025-08-24,PHI,JAX,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1967,2025,2025-08-24,JAX,PHI,,,,,JohnFr01,Fred Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1968,2025,2025-08-24,PHI,GB,,,,,KinnDa00,Darian Kinnard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1968,2025,2025-08-24,GB,PHI,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1969,2025,2025-08-25,LV,CLE,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1969,2025,2025-08-25,CLE,LV,,,,,PickKe00,Kenny Pickett,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1970,2025,2025-08-25,MIN,IND,,,,,BlacMe00,Mekhi Blackmon,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1970,2025,2025-08-25,IND,MIN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1971,2025,2025-08-26,LA,CLE,,,,,LeveKT00,KT Leveston,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1971,2025,2025-08-26,CLE,LA,2028,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1972,2025,2025-08-26,SEA,ATL,,,,,JerrMi00,Michael Jerrell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1972,2025,2025-08-26,ATL,SEA,2027,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1973,2025,2025-08-26,NO,DAL,2028,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1973,2025,2025-08-26,DAL,NO,,,,,RichAs00,Asim Richards,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1973,2025,2025-08-26,DAL,NO,2028,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1977,2025,2025-08-26,LAC,HOU,2027,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1977,2025,2025-08-26,HOU,LAC,,,,,DecuAu00,Austin Deculus,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1974,2025,2025-08-27,JAX,DET,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1974,2025,2025-08-27,DET,JAX,,,,,PatrTi00,Tim Patrick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1975,2025,2025-08-27,MIN,CAR,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1975,2025,2025-08-27,MIN,CAR,2027,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1975,2025,2025-08-27,CAR,MIN,,,,,ThieAd00,Adam Thielen,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1975,2025,2025-08-27,CAR,MIN,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1975,2025,2025-08-27,CAR,MIN,2027,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1976,2025,2025-08-28,GB,DAL,,,,,ClarKe01,Kenny Clark,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1976,2025,2025-08-28,GB,DAL,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1976,2025,2025-08-28,GB,DAL,2027,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1976,2025,2025-08-28,DAL,GB,,,,,ParsMi00,Micah Parsons,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1978,2025,2025-09-08,PHI,JAX,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1978,2025,2025-09-08,PHI,JAX,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,1978,2025,2025-09-08,JAX,PHI,,,,,BigsTa00,Tank Bigsby,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2020,2025,2025-09-13,NO,NE,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2020,2025,2025-09-13,NE,NO,,,,,PolkJa00,Ja'Lynn Polk,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2020,2025,2025-09-13,NE,NO,2028,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2021,2025,2025-09-23,TEN,NYJ,,,,,BrowJa09,Jarvis Brownlee,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2021,2025,2025-09-23,TEN,NYJ,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2021,2025,2025-09-23,NYJ,TEN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2022,2025,2025-09-29,HOU,CLE,,,,,RobiCa00,Cam Robinson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2022,2025,2025-09-29,HOU,CLE,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2022,2025,2025-09-29,CLE,HOU,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2023,2025,2025-10-07,CIN,CLE,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2023,2025,2025-10-07,CLE,CIN,,,,,FlacJo00,Joe Flacco,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2023,2025,2025-10-07,CLE,CIN,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2024,2025,2025-10-07,LAC,BAL,,,,,GilmAl00,Alohi Gilman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2024,2025,2025-10-07,LAC,BAL,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2024,2025,2025-10-07,BAL,LAC,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2024,2025,2025-10-07,BAL,LAC,,,,,OwehJa00,Odafe Oweh,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2025,2025,2025-10-09,JAX,CLE,,,,,CampTy01,Tyson Campbell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2025,2025,2025-10-09,JAX,CLE,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2025,2025,2025-10-09,CLE,JAX,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2025,2025,2025-10-09,CLE,JAX,,,,,NewsGr00,Greg Newsome,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2026,2025,2025-10-27,TEN,LA,,,,,McCrRo01,Roger McCreary,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2026,2025,2025-10-27,TEN,LA,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2026,2025,2025-10-27,LA,TEN,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2027,2025,2025-10-28,PIT,NE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2027,2025,2025-10-28,NE,PIT,,,,,DuggKy00,Kyle Dugger,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2027,2025,2025-10-28,NE,PIT,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2028,2025,2025-10-28,SF,NE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2028,2025,2025-10-28,NE,SF,,,,,WhitKe03,Keion White,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2028,2025,2025-10-28,NE,SF,2026,7,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2029,2025,2025-10-29,PHI,NYJ,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2029,2025,2025-10-29,PHI,NYJ,,,,,MetcJo00,John Metchie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2029,2025,2025-10-29,NYJ,PHI,,,,,CartMi02,Michael Carter,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2029,2025,2025-10-29,NYJ,PHI,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2030,2025,2025-11-01,PHI,BAL,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2030,2025,2025-11-01,BAL,PHI,,,,,AlexJa00,Jaire Alexander,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2030,2025,2025-11-01,BAL,PHI,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2031,2025,2025-11-03,PHI,MIA,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2031,2025,2025-11-03,MIA,PHI,,,,,PhilJa02,Jaelan Phillips,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2033,2025,2025-11-03,TEN,BAL,,,,,JoneDr00,Dre'Mont Jones,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2033,2025,2025-11-03,BAL,TEN,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2033,2025,2025-11-03,BAL,TEN,4,,,1,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2032,2025,2025-11-04,DAL,CIN,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2032,2025,2025-11-04,CIN,DAL,,,,,WilsLo00,Logan Wilson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2034,2025,2025-11-04,LV,JAX,,,,,MeyeJa01,Jakobi Meyers,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2034,2025,2025-11-04,JAX,LV,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2034,2025,2025-11-04,JAX,LV,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2035,2025,2025-11-04,NYJ,IND,,,,,GardSa00,Sauce Gardner,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2035,2025,2025-11-04,IND,NYJ,,,,,MitcAd00,Adonai Mitchell,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2035,2025,2025-11-04,IND,NYJ,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2035,2025,2025-11-04,IND,NYJ,2027,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2036,2025,2025-11-04,SEA,NO,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2036,2025,2025-11-04,SEA,NO,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2036,2025,2025-11-04,NO,SEA,,,,,ShahRa00,Rashid Shaheed,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2037,2025,2025-11-04,NYJ,DAL,,,,,WillQu00,Quinnen Williams,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2037,2025,2025-11-04,DAL,NYJ,,,,,SmitMa06,Mazi Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2037,2025,2025-11-04,DAL,NYJ,2026,2,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2037,2025,2025-11-04,DAL,NYJ,2027,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2038,2025,2025-11-04,CHI,CLE,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2038,2025,2025-11-04,CLE,CHI,,,,,TryoJo00,Joe Tryon-Shoyinka,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2038,2025,2025-11-04,CLE,CHI,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2039,2025,2025-11-04,NO,LAC,,,,,PennTr00,Trevor Penning,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2039,2025,2025-11-04,LAC,NO,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2040,2026,2026-02-26,TEN,NYJ,,,,,SweaTV01,T'Vondre Sweat,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2040,2026,2026-02-26,NYJ,TEN,,,,,JohnJe07,Jermaine Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2041,2026,2026-03-02,HOU,CLE,,,,,HowaTy00,Tytus Howard,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2041,2026,2026-03-02,CLE,HOU,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2042,2026,2026-03-02,HOU,DET,,,,,ScruJu00,Juice Scruggs,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2042,2026,2026-03-02,HOU,DET,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2042,2026,2026-03-02,HOU,DET,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2042,2026,2026-03-02,DET,HOU,,,,,MontDa01,David Montgomery,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2043,2026,2026-03-04,LA,KC,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2043,2026,2026-03-04,LA,KC,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2043,2026,2026-03-04,LA,KC,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2043,2026,2026-03-04,LA,KC,2027,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2043,2026,2026-03-04,KC,LA,,,,,McDuTr00,Trent McDuffie,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2044,2026,2026-03-05,CHI,BUF,,,,,MoorD.00,D.J. Moore,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2044,2026,2026-03-05,CHI,BUF,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2044,2026,2026-03-05,BUF,CHI,2026,2,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2045,2026,2026-03-06,NE,CHI,,,,,BradGa00,Garrett Bradbury,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2045,2026,2026-03-06,CHI,NE,2027,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2047,2026,2026-03-07,IND,GB,,,,,FranZa00,Zaire Franklin,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2047,2026,2026-03-07,GB,IND,,,,,WoodCo01,Colby Wooden,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2048,2026,2026-03-08,LV,BUF,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2048,2026,2026-03-08,BUF,LV,,,,,JohnTa01,Taron Johnson,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2048,2026,2026-03-08,BUF,LV,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2049,2026,2026-03-09,GB,DAL,,,,,GaryRa00,Rashan Gary,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2049,2026,2026-03-09,DAL,GB,2027,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2050,2026,2026-03-09,NYJ,MIA,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2050,2026,2026-03-09,MIA,NYJ,,,,,FitzMi00,Minkah Fitzpatrick,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2051,2026,2026-03-09,PIT,IND,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2051,2026,2026-03-09,IND,PIT,,,,,PittMi01,Michael Pittman,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2051,2026,2026-03-09,IND,PIT,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2052,2026,2026-03-10,NYJ,LV,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2052,2026,2026-03-10,LV,NYJ,,,,,SmitGe00,Geno Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2052,2026,2026-03-10,LV,NYJ,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2054,2026,2026-03-10,NO,HOU,,,,,KroeKa00,Kai Kroeger,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2054,2026,2026-03-10,NO,HOU,2028,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2054,2026,2026-03-10,HOU,NO,2028,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2053,2026,2026-03-11,SF,DAL,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2053,2026,2026-03-11,DAL,SF,,,,,OdigOs00,Osa Odighizuwa,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2055,2026,2026-03-11,TEN,DAL,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2055,2026,2026-03-11,DAL,TEN,,,,,ThomSo00,Solomon Thomas,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2055,2026,2026-03-11,DAL,TEN,2026,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2056,2026,2026-03-16,NYJ,KC,,,,,FielJu00,Justin Fields,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2056,2026,2026-03-16,KC,NYJ,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2057,2026,2026-03-17,MIA,DEN,,,,,WaddJa00,Jaylen Waddle,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2057,2026,2026-03-17,MIA,DEN,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2057,2026,2026-03-17,DEN,MIA,2026,1,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2057,2026,2026-03-17,DEN,MIA,2026,3,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2057,2026,2026-03-17,DEN,MIA,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2058,2026,2026-03-18,PHI,CAR,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2058,2026,2026-03-18,CAR,PHI,,,,,DaltAn00,Andy Dalton,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2059,2026,2026-03-20,PHI,ATL,,,,,BrowSy00,Sydney Brown,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2059,2026,2026-03-20,PHI,ATL,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2059,2026,2026-03-20,PHI,ATL,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2059,2026,2026-03-20,ATL,PHI,2026,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2059,2026,2026-03-20,ATL,PHI,2026,4,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2060,2026,2026-04-07,NE,HOU,,,,,MapuMa00,Marte Mapu,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2060,2026,2026-04-07,NE,HOU,2027,7,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2060,2026,2026-04-07,HOU,NE,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2061,2026,2026-04-10,PHI,GB,2027,6,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2061,2026,2026-04-10,PHI,GB,2026,5,,0,,,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2061,2026,2026-04-10,GB,PHI,,,,,WickDo00,Dontayvion Wicks,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2062,2026,2026-04-17,JAX,ATL,,,,,SmitMa07,Maason Smith,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
+NFL,2062,2026,2026-04-17,ATL,JAX,,,,,OrhoRu00,Ruke Orhorhoro,https://raw.githubusercontent.com/nflverse/nfldata/master/data/trades.csv
