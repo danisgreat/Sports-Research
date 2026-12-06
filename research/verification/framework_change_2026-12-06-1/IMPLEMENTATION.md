@@ -26,12 +26,13 @@ improve", then a bulk download of five seasons of team, player and coaching stat
 | RUNBOOK: score the latest intake folder only; brief references v29.5 → v30.0 (runbook and drops README) | documentation | 209c8af |
 | NBA 31 and NHL 39 results, 30 Nov to 5 Dec, Fox scoreboards, record-advance check (LEARN-v1 19, 20) | data refresh | [folder](../../verified_history/2026-12-06-fox-2026-27/) |
 | Bundesliga, Premier League, La Liga, Serie A: 318 results 21 Sep to 5 Dec, Fox scoreboards, record check from each team's first match, names mapped on 205 shared games (LEARN-v1 21) | data refresh | [folder](../../verified_history/2026-12-06-fox-soccer-2026-27/) |
+| Liiga: 2,812 regular-season and playoff results 2021-22 to 5 Dec 2026 from liiga.fi's API (LEARN-v1 22); before, the store held one Liiga game | data refresh | [folder](../../verified_history/2026-12-06-liiga-2021-27/) |
 | `research/one_chat/COMPETITION_ALIASES.csv` read by `data_pack.history_competition`: exact request names that put the country first resolve to their league; names that already matched resolve as before; an alias whose history is absent gives none | source mapping (bug against RUNBOOK §8, which promises soccer packs) | test `test_country_named_league_requests_resolve_through_the_alias_table` |
-| Bulk statistics 2021 to 2026: cricket, soccer, NFL, tennis, rugby league and union | research data; nothing enters packs or ranks by itself | [research/bulk_stats](../../bulk_stats/README.md) |
+| Bulk statistics 2021 to 2026: cricket, soccer, NFL, tennis, rugby league and union, Liiga | research data; nothing enters packs or ranks by itself | [research/bulk_stats](../../bulk_stats/README.md) |
 
-Effect, checked by building packs for games on 6 and 7 December: NBA, NHL, Bundesliga and Premier League packs read
-CURRENT, with season, last-10 and rest-day facts for both sides. Before, the NBA and NHL packs were STALE and the soccer
-packs held nothing.
+Effect, checked by building packs for games on 6 and 7 December: NBA, NHL, Bundesliga, Premier League and Liiga packs
+read CURRENT, with season, last-10 and rest-day facts for both sides (Liiga also with a frozen reference). Before, the NBA
+and NHL packs were STALE and the soccer and Liiga packs held nothing. SHL and Latvian hockey still have no history.
 
 ## 3. What FREEZE-v2 holds back (owner decisions)
 

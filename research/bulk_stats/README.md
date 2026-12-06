@@ -29,10 +29,10 @@ refreshes of 6 December are recorded separately under `research/verified_history
 | Soccer | EPL, Bundesliga, La Liga, Serie A, Ligue 1, Champions League 2021-22 to 2026-27 (results to Sept/Oct 2026); A-League Men 2024-25 | games (10,472), goals (2025-26), StatsBomb open-data detail for 92 matches | openfootball (public domain), StatsBomb open data (attribution) |
 | American football | NFL 2021 to 3 Dec 2026 | games (1,604) with head coaches, QBs, referee, stadium, weather; standings, teams, draft, trades, coaches | nflverse/nfldata |
 | Tennis | ATP and WTA tour-level singles 2021 to 2026 | matches (30,555), players (1,263), tournaments (705) | tennisexplorer.com (sporting fields only) |
+| Ice hockey | Liiga (Finland) 2021-22 to 5 Dec 2026, regular season, playoffs, play-out, qualifiers (2,823 games) | games, team and player game stats (skaters and goalies), rosters with birth date, height, weight, handedness, goal and shootout events, officials, standings | liiga.fi public API (terms unreadable: check before redistributing) |
 | Rugby league | NRL, Super League, State of Origin (men's and women's), NRLW, men's internationals 2021 to 2026 (2,793 games) | games, team lists and scoring per player, coaches, referees, scoresheet events; for NRL, NRLW and Origin also player and team match stats (runs, metres, tackles) and match timelines | rugbyleagueproject.org, nrl.com draw data (NRL/Stats Perform: private use) |
 | Rugby union | Premiership, Top 14, URC, Super Rugby, Six Nations, Rugby Championship, World Cup 2023, Lions, tests 2021 to 2026-27 (3,470 games) | games, line-ups and player stats, team stats (possession, territory, tackles, carries, metres, penalties, cards, set piece), scoring events | rugbypass.com (attribution and link requested) |
 
-Ice hockey (Liiga) is still downloading and is added when it finishes.
 
 ## Not covered, and why
 
@@ -40,6 +40,7 @@ Ice hockey (Liiga) is still downloading and is added when it finishes.
   ESPN names anthropic-ai, nba.com is blocked, stats.nba.com and cdn.nba.com rules unreadable, sports-reference CBB
   unreadable). Current-season NBA results are refreshed page by page from Fox Sports (`research/verified_history/`).
 - **NHL, AHL, SHL, KHL, DEL, Swiss NL:** the NHL API names ClaudeBot and anthropic-ai; the others refuse or are unreadable.
+  Liiga has no coaches or scratches in its API.
 - **Soccer lineups and match statistics** (beyond 92 StatsBomb matches), **NFL box scores and player stats**, **tennis
   serve statistics:** no permitted free source in bulk (fbref, football-data, understat, transfermarkt, fotmob,
   pro-football-reference, nflverse releases on github.com, atptour.com and Tennis Abstract's stats pages are refused).

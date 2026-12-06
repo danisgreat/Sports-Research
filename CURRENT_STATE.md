@@ -74,7 +74,7 @@ Standing protocols (`ENV-v2`, `REF-v2`, `RETAIN-v2`, `MLSCOPE-v3`, `ML-SEP-v1`, 
 | Active local mini | `NONE`; last / next local key `NONE` / `NONE` (footer) |
 | Open cards in the active mini | 0 of 0: none |
 | Frozen league-day events without settlement | 0: none |
-| Learning store | view 21; 6512 events, 6512 results, 212 team-statistic rows, 485 player-availability rows |
+| Learning store | view 22; 9324 events, 9324 results, 212 team-statistic rows, 485 player-availability rows |
 | Adjustment ledger | 0 contract rows on 0 cards; 0 adjustment rows |
 | Prospective shadow ledger | 12 frozen rows on 2 events (`research/prospective/CYCLE_SHADOW_LEDGER.csv`) |
 | Effective settlements (imported local-key rows) | 959 rows, 71 revised by settlement imports, 0 UNRESOLVED |

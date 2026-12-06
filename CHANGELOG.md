@@ -6,10 +6,10 @@ Owner: "fix the problems you found so the picks improve". [Record](research/veri
 - RUNBOOK §10 (REPORT-v1): card replies lead with the RANK-v6 result, "No pick" when nothing is ranked; excluded sides are
   leans with their reason, never "Pick". RANK-v6 has ranked no line since 4 December.
 - Learning store: NBA and NHL results to 5 December, Bundesliga, Premier League, La Liga and Serie A results to 5 December
-  (Fox Sports scoreboards, record-advance checks). Data packs read CURRENT again.
+  (Fox Sports scoreboards, record-advance checks), and Liiga 2021-22 to 5 December (liiga.fi API). Data packs read CURRENT.
 - `research/one_chat/COMPETITION_ALIASES.csv`: "Germany Bundesliga 1", "English Premier League", "Finland SM Liiga" and
   "Australia NBL" now reach their history; every soccer card's pack had said NO_HISTORY_FOR_COMPETITION.
-- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis and rugby statistics from free sources whose rules
+- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis, rugby and Liiga statistics from free sources whose rules
   allow scripted reading.
 - FREEZE-v2 holds: no statistical, selection or kit change.
 
