@@ -1,0 +1,5 @@
+# Fox Sports serie-a scoreboard 2026-11-30: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-30
+# Original page SHA-256 f6da761abeead13b69171ca0457931494293f1a0d69b484ddbbe8c0237eb9c18 (184500 B), retrieved 2026-12-06T03:27:26+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869505	2026-11-30	Cagliari Calcio (CAG, 5-1-7) 0 - 1 AC Milan (MIL, 9-3-1)	FINAL	https://www.foxsports.com/soccer/serie-a-cagliari-vs-ac-milan-nov-30-2026-game-boxscore-869505
+FOX:SOC:869509	2026-11-30	US Lecce (LEC, 3-1-9) 1 - 2 Atalanta BC (ATA, 5-3-5)	FINAL	https://www.foxsports.com/soccer/serie-a-us-lecce-vs-atalanta-nov-30-2026-game-boxscore-869509

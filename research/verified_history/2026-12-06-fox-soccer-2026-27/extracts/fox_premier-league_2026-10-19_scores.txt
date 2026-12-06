@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-10-19: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-19
+# Original page SHA-256 a789a9f097fefa7fb4ff3dca4065193cb92cfa1bc43fcfc610e6a36484b8b48c (182354 B), retrieved 2026-12-06T03:19:30+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891135	2026-10-19	Tottenham Hotspur FC (TOT, 1-3-3) 3 - 1 Coventry City FC (COV, 2-0-5)	FINAL	https://www.foxsports.com/soccer/premier-league-tottenham-hotspur-vs-coventry-city-oct-19-2026-game-boxscore-891135

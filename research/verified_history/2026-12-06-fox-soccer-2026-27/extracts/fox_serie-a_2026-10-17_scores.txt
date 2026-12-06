@@ -1,0 +1,6 @@
+# Fox Sports serie-a scoreboard 2026-10-17: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-17
+# Original page SHA-256 9fe2837a079a0253d44bebafc2399971bec66226712fc287880f877956a119df (188145 B), retrieved 2026-12-06T03:19:11+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869445	2026-10-17	Bologna FC 1909 (BGN, 1-2-4) 1 - 3 FC Internazionale Milano (INT, 6-1-0)	FINAL	https://www.foxsports.com/soccer/serie-a-bologna-vs-inter-milan-oct-17-2026-game-boxscore-869445
+FOX:SOC:869452	2026-10-17	AS Roma (ROM, 5-2-0) 2 - 0 Genoa CFC (GEN, 1-1-5)	FINAL	https://www.foxsports.com/soccer/serie-a-roma-vs-genoa-oct-17-2026-game-boxscore-869452
+FOX:SOC:869454	2026-10-17	Venezia FC (VEN, 1-0-6) 1 - 0 SSC Napoli (NAP, 3-1-3)	FINAL	https://www.foxsports.com/soccer/serie-a-venezia-fc-vs-napoli-oct-17-2026-game-boxscore-869454

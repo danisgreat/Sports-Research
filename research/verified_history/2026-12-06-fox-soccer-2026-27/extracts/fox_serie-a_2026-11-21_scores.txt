@@ -1,0 +1,7 @@
+# Fox Sports serie-a scoreboard 2026-11-21: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-21
+# Original page SHA-256 2242d74b159452b3db95d5b289859ee6452e7b0b9b4d00e94a51d0f81e806060 (191824 B), retrieved 2026-12-06T03:25:45+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869497	2026-11-21	Como 1907 (COM, 8-2-2) 2 - 0 Cagliari Calcio (CAG, 5-1-6)	FINAL	https://www.foxsports.com/soccer/serie-a-como-1907-vs-cagliari-nov-21-2026-game-boxscore-869497
+FOX:SOC:869499	2026-11-21	SS Lazio (LAZ, 10-2-0) 3 - 0 US Lecce (LEC, 3-1-8)	FINAL	https://www.foxsports.com/soccer/serie-a-lazio-vs-us-lecce-nov-21-2026-game-boxscore-869499
+FOX:SOC:869502	2026-11-21	SSC Napoli (NAP, 5-3-4) 1 - 0 Torino FC (TOR, 4-2-6)	FINAL	https://www.foxsports.com/soccer/serie-a-napoli-vs-torino-nov-21-2026-game-boxscore-869502
+FOX:SOC:869503	2026-11-21	Parma Calcio 1913 (PAR, 2-2-8) 1 - 5 AS Roma (ROM, 9-3-0)	FINAL	https://www.foxsports.com/soccer/serie-a-parma-vs-roma-nov-21-2026-game-boxscore-869503

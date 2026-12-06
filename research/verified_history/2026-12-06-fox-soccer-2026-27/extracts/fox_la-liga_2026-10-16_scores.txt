@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-16: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-16
+# Original page SHA-256 3040b7f8f4aa8ccb7cdbfde368057bd0a3af1a63701be58aa4ca39d25d4abc01 (183566 B), retrieved 2026-12-06T03:18:55+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909033	2026-10-16	RC Deportivo La Coruña (DEP, 2-5-2) 1 - 1 Levante UD (LEV, 1-4-3)	FINAL	https://www.foxsports.com/soccer/la-liga-deportivo-vs-levante-oct-16-2026-game-boxscore-909033

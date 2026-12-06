@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-10-09: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-09
+# Original page SHA-256 a6ae64d92f8aa10fd264faa2e46482c165a37b22e073e2818640c719c964a64e (178310 B), retrieved 2026-12-06T03:17:31+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912582	2026-10-09	Borussia Dortmund (DOR, 4-1-0) 2 - 2 SV Werder Bremen (BRE, 2-2-1)	FINAL	https://www.foxsports.com/soccer/bundesliga-dortmund-vs-werder-bremen-oct-09-2026-game-boxscore-912582

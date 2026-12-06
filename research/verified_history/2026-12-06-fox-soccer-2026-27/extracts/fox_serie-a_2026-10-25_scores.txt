@@ -1,0 +1,8 @@
+# Fox Sports serie-a scoreboard 2026-10-25: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-25
+# Original page SHA-256 e1823777cd6ce418b039c2309021c2f04a60cfa3373e0c3f9e2fa91239bc1457 (195732 B), retrieved 2026-12-06T03:20:44+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869455	2026-10-25	Atalanta BC (ATA, 3-1-4) 4 - 4 Frosinone Calcio (FRO, 4-2-2)	FINAL	https://www.foxsports.com/soccer/serie-a-atalanta-vs-frosinone-oct-25-2026-game-boxscore-869455
+FOX:SOC:869458	2026-10-25	Genoa CFC (GEN, 2-1-5) 1 - 0 Venezia FC (VEN, 1-0-7)	FINAL	https://www.foxsports.com/soccer/serie-a-genoa-vs-venezia-fc-oct-25-2026-game-boxscore-869458
+FOX:SOC:869459	2026-10-25	FC Internazionale Milano (INT, 7-1-0) 2 - 1 ACF Fiorentina (FIO, 1-1-6)	FINAL	https://www.foxsports.com/soccer/serie-a-inter-milan-vs-fiorentina-oct-25-2026-game-boxscore-869459
+FOX:SOC:869461	2026-10-25	US Lecce (LEC, 3-0-5) 0 - 2 Juventus FC (JUV, 4-2-2)	FINAL	https://www.foxsports.com/soccer/serie-a-us-lecce-vs-juventus-oct-25-2026-game-boxscore-869461
+FOX:SOC:869464	2026-10-25	Udinese Calcio (UDN, 1-1-6) 0 - 2 AC Milan (MIL, 5-3-0)	FINAL	https://www.foxsports.com/soccer/serie-a-udinese-vs-ac-milan-oct-25-2026-game-boxscore-869464

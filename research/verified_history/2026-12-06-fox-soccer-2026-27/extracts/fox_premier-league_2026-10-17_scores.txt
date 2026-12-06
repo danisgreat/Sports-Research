@@ -1,0 +1,8 @@
+# Fox Sports premier-league scoreboard 2026-10-17: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-17
+# Original page SHA-256 c286f73e8fea72684e44601fe6c0dd3c133abec66a9648f57d31bd527f096b37 (197211 B), retrieved 2026-12-06T03:19:05+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891127	2026-10-17	Brentford FC (BRE, 2-4-1) 1 - 2 Liverpool FC (LIV, 3-3-1)	FINAL	https://www.foxsports.com/soccer/premier-league-brentford-vs-liverpool-oct-17-2026-game-boxscore-891127
+FOX:SOC:891129	2026-10-17	Everton FC (EVE, 2-4-1) 0 - 2 Chelsea FC (CHE, 4-1-2)	FINAL	https://www.foxsports.com/soccer/premier-league-everton-vs-chelsea-oct-17-2026-game-boxscore-891129
+FOX:SOC:891130	2026-10-17	Fulham FC (FUL, 1-2-4) 1 - 0 Hull City AFC (HUL, 2-3-2)	FINAL	https://www.foxsports.com/soccer/premier-league-fulham-vs-hull-city-oct-17-2026-game-boxscore-891130
+FOX:SOC:891132	2026-10-17	Manchester City FC (MCI, 7-0-0) 3 - 2 Ipswich Town FC (IPS, 3-0-4)	FINAL	https://www.foxsports.com/soccer/premier-league-man-city-vs-ipswich-town-oct-17-2026-game-boxscore-891132
+FOX:SOC:891133	2026-10-17	Newcastle United FC (NEW, 2-2-3) 0 - 1 Aston Villa FC (AVL, 2-2-3)	FINAL	https://www.foxsports.com/soccer/premier-league-newcastle-vs-aston-villa-oct-17-2026-game-boxscore-891133

@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-23: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-23
+# Original page SHA-256 c010160a007e0f1eb58c2875f7b500e638ae0eb0d492da44b2a5eac0a752b36b (183514 B), retrieved 2026-12-06T03:20:18+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909041	2026-10-23	Deportivo Alavés (ALA, 3-3-4) 1 - 1 Málaga CF (MAG, 0-5-5)	FINAL	https://www.foxsports.com/soccer/la-liga-alaves-vs-malaga-oct-23-2026-game-boxscore-909041

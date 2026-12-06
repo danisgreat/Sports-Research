@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-21: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-21
+# Original page SHA-256 43897e299d18134347544bdbc61a41168a643d0515860279cd5691500cbb3ac2 (183551 B), retrieved 2026-12-06T03:19:54+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:1029431	2026-10-21	Levante UD (LEV, 2-4-3) 3 - 1 Athletic Club (ATH, 2-3-3)	FINAL	https://www.foxsports.com/soccer/la-liga-levante-vs-athletic-oct-21-2026-game-boxscore-1029431

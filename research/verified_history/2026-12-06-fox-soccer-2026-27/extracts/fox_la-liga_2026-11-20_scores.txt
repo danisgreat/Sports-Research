@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-11-20: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-20
+# Original page SHA-256 0386d48c80d9a2290f1c5e3295161466234844c743d6f33345405316e5e5e6a9 (183468 B), retrieved 2026-12-06T03:25:31+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909072	2026-11-20	Athletic Club (ATH, 4-4-4) 0 - 1 RCD Espanyol de Barcelona (ESP, 4-3-6)	FINAL	https://www.foxsports.com/soccer/la-liga-athletic-vs-espanyol-nov-20-2026-game-boxscore-909072
