@@ -1,0 +1,5 @@
+# Fox Sports serie-a scoreboard 2026-11-02: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-02
+# Original page SHA-256 260659d1fa08d0d1343bfcfe6fc4407cc34911ccb31ece36003aba332ea81461 (184503 B), retrieved 2026-12-06T03:22:14+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869475	2026-11-02	Atalanta BC (ATA, 3-2-5) 0 - 3 Parma Calcio 1913 (PAR, 2-2-6)	FINAL	https://www.foxsports.com/soccer/serie-a-atalanta-vs-parma-nov-02-2026-game-boxscore-869475
+FOX:SOC:869483	2026-11-02	US Sassuolo Calcio (SAS, 2-2-6) 2 - 4 ACF Fiorentina (FIO, 2-2-6)	FINAL	https://www.foxsports.com/soccer/serie-a-sassuolo-vs-fiorentina-nov-02-2026-game-boxscore-869483

@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-12-01: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-12-01
+# Original page SHA-256 29138ecc79f32dfb3617cf7ea5109e2cf40b8ca7030d48951d07e49625deef47 (182322 B), retrieved 2026-12-06T03:27:32+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891190	2026-12-01	Coventry City FC (COV, 5-0-8) 2 - 0 Ipswich Town FC (IPS, 3-3-7)	FINAL	https://www.foxsports.com/soccer/premier-league-coventry-city-vs-ipswich-town-dec-01-2026-game-boxscore-891190

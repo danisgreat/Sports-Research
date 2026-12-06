@@ -1,0 +1,7 @@
+# Fox Sports serie-a scoreboard 2026-11-07: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-07
+# Original page SHA-256 4b07a91f65326ede90b803ab865f7b68cfe3dace656456b249f7878d729deb6a (191879 B), retrieved 2026-12-06T03:23:09+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869485	2026-11-07	Cagliari Calcio (CAG, 5-1-5) 1 - 0 Frosinone Calcio (FRO, 6-2-3)	FINAL	https://www.foxsports.com/soccer/serie-a-cagliari-vs-frosinone-nov-07-2026-game-boxscore-869485
+FOX:SOC:869491	2026-11-07	Parma Calcio 1913 (PAR, 2-2-7) 1 - 2 Bologna FC 1909 (BGN, 5-2-4)	FINAL	https://www.foxsports.com/soccer/serie-a-parma-vs-bologna-nov-07-2026-game-boxscore-869491
+FOX:SOC:869492	2026-11-07	AS Roma (ROM, 8-3-0) 3 - 0 US Sassuolo Calcio (SAS, 2-2-7)	FINAL	https://www.foxsports.com/soccer/serie-a-roma-vs-sassuolo-nov-07-2026-game-boxscore-869492
+FOX:SOC:869493	2026-11-07	Torino FC (TOR, 4-2-5) 1 - 1 US Lecce (LEC, 3-1-7)	FINAL	https://www.foxsports.com/soccer/serie-a-torino-vs-us-lecce-nov-07-2026-game-boxscore-869493

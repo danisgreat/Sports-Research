@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-11-01: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-01
+# Original page SHA-256 6333d80ede0c6c4a232f42207bcb313616e15b2e30f896608a5c72763f8e6a03 (194899 B), retrieved 2026-12-06T03:22:00+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909051	2026-11-01	Athletic Club (ATH, 4-3-3) 2 - 1 Real Sociedad de Fútbol (RSO, 6-1-4)	FINAL	https://www.foxsports.com/soccer/la-liga-athletic-vs-real-sociedad-nov-01-2026-game-boxscore-909051
+FOX:SOC:909054	2026-11-01	Elche CF (ELC, 2-4-5) 0 - 1 Valencia CF (VAL, 2-3-6)	FINAL	https://www.foxsports.com/soccer/la-liga-elche-vs-valencia-nov-01-2026-game-boxscore-909054
+FOX:SOC:909056	2026-11-01	Getafe CF (GET, 3-3-5) 3 - 1 Sevilla FC (SEV, 5-2-4)	FINAL	https://www.foxsports.com/soccer/la-liga-getafe-vs-sevilla-nov-01-2026-game-boxscore-909056
+FOX:SOC:909058	2026-11-01	Real Racing Club de Santander (RST, 3-2-6) 0 - 3 Real Madrid CF (RMD, 9-0-2)	FINAL	https://www.foxsports.com/soccer/la-liga-racing-sant-vs-real-madrid-nov-01-2026-game-boxscore-909058

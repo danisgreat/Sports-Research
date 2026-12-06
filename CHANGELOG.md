@@ -1,5 +1,30 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 6 December 2026 — fixing why the picks lost: reporting rule, current history, country-named leagues (owner requests; no version change)
+
+Owner: "fix the problems you found so the picks improve". [Record](research/verification/framework_change_2026-12-06-1/IMPLEMENTATION.md).
+- RUNBOOK §10 (REPORT-v1): card replies lead with the RANK-v6 result, "No pick" when nothing is ranked; excluded sides are
+  leans with their reason, never "Pick". RANK-v6 has ranked no line since 4 December.
+- Learning store: NBA and NHL results to 5 December, Bundesliga, Premier League, La Liga and Serie A results to 5 December
+  (Fox Sports scoreboards, record-advance checks), and Liiga 2021-22 to 5 December (liiga.fi API). Data packs read CURRENT.
+- `research/one_chat/COMPETITION_ALIASES.csv`: "Germany Bundesliga 1", "English Premier League", "Finland SM Liiga" and
+  "Australia NBL" now reach their history; every soccer card's pack had said NO_HISTORY_FOR_COMPETITION.
+- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis, rugby and Liiga statistics from free sources whose rules
+  allow scripted reading.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 5 December 2026 — NBL sources re-tested and one added (owner request; no version change)
+
+Owner request after the Adelaide 36ers v Tasmania JackJumpers request could not be researched: "add these as alternative
+sources, and keep checking for accessible sources". [Record](research/verification/source_retest_2026-12-05-1/REPORT.md).
+- `research/source_routes/PREGAME_SOURCES.csv`: new NBL row, Wikipedia's 2026–27 NBL season page (ladder with points for
+  and against, results by round; plain fetch). Fancrew's NBL team stats row is now `RENDERER_ONLY`: a plain fetch shows
+  no figures, a browser shows the full team table.
+- The owner's cloud environment now allows the NBL, Fancrew, ESPN Australia, Wikipedia, both clubs', AHL and
+  cricket.com.au hosts.
+- Not added: the NBL ladder page, the AHL game centre and the cricket.com.au scorecard (their figures come from separate
+  keyed feeds), ESPN Australia (refuses the chat reader) and the club sites (no fact checked yet).
+
 ## 5 December 2026 — LATE-GRACE-v1 (owner order; SCV-2026.12.05-v23, other versions unchanged): the first 15 minutes after the listed start are normal
 
 Owner order: "add a rule that pre game research can go on up to 15 minutes past the official start time, and this should be

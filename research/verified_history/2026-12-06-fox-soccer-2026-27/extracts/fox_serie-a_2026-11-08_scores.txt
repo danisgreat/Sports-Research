@@ -1,0 +1,8 @@
+# Fox Sports serie-a scoreboard 2026-11-08: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-08
+# Original page SHA-256 682cef757e4f74d031e477102c1195d5ba62f369298910c6c2dfbaa1c0a76304 (195584 B), retrieved 2026-12-06T03:23:21+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869486	2026-11-08	ACF Fiorentina (FIO, 2-3-6) 2 - 2 Juventus FC (JUV, 5-3-3)	FINAL	https://www.foxsports.com/soccer/serie-a-fiorentina-vs-juventus-nov-08-2026-game-boxscore-869486
+FOX:SOC:869487	2026-11-08	Genoa CFC (GEN, 4-1-6) 1 - 2 AC Milan (MIL, 7-3-1)	FINAL	https://www.foxsports.com/soccer/serie-a-genoa-vs-ac-milan-nov-08-2026-game-boxscore-869487
+FOX:SOC:869488	2026-11-08	FC Internazionale Milano (INT, 9-1-1) 2 - 0 Como 1907 (COM, 7-2-2)	FINAL	https://www.foxsports.com/soccer/serie-a-inter-milan-vs-como-1907-nov-08-2026-game-boxscore-869488
+FOX:SOC:869489	2026-11-08	AC Monza (MON, 2-1-8) 0 - 1 Atalanta BC (ATA, 4-2-5)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-monza-vs-atalanta-nov-08-2026-game-boxscore-869489
+FOX:SOC:869490	2026-11-08	SSC Napoli (NAP, 4-3-4) 1 - 1 SS Lazio (LAZ, 9-2-0)	FINAL	https://www.foxsports.com/soccer/serie-a-napoli-vs-lazio-nov-08-2026-game-boxscore-869490

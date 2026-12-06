@@ -1,0 +1,5 @@
+# Fox Sports la-liga scoreboard 2026-12-02: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-12-02
+# Original page SHA-256 f25ebc23aa6b2df9f764b2ae71e7d927e99db3eecd9ee5fc29db22ca1a9dd4ae (187382 B), retrieved 2026-12-06T03:27:45+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909177	2026-12-02	FC Barcelona (BAR, 14-0-1) 2 - 1 Club Atlético de Madrid (ATM, 11-1-3)	FINAL	https://www.foxsports.com/soccer/la-liga-barcelona-vs-atletico-madrid-dec-02-2026-game-boxscore-909177
+FOX:SOC:909179	2026-12-02	Real Sociedad de Fútbol (RSO, 7-1-7) 0 - 4 Real Madrid CF (RMD, 12-0-3)	FINAL	https://www.foxsports.com/soccer/la-liga-real-sociedad-vs-real-madrid-dec-02-2026-game-boxscore-909179

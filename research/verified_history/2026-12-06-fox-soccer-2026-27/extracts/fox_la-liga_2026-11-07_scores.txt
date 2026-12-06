@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-11-07: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-07
+# Original page SHA-256 e26c0a9a49b928cbd3196b96529702d1f0b27387802b29c28d02d9a2ffbf490f (194876 B), retrieved 2026-12-06T03:23:07+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909064	2026-11-07	RCD Espanyol de Barcelona (ESP, 3-3-6) 0 - 0 RC Deportivo La Coruña (DEP, 3-6-3)	FINAL	https://www.foxsports.com/soccer/la-liga-espanyol-vs-deportivo-nov-07-2026-game-boxscore-909064
+FOX:SOC:909065	2026-11-07	Málaga CF (MAG, 0-5-7) 1 - 2 Real Racing Club de Santander (RST, 4-2-6)	FINAL	https://www.foxsports.com/soccer/la-liga-malaga-vs-racing-sant-nov-07-2026-game-boxscore-909065
+FOX:SOC:909066	2026-11-07	CA Osasuna (OSA, 3-3-6) 1 - 1 Athletic Club (ATH, 4-4-3)	FINAL	https://www.foxsports.com/soccer/la-liga-osasuna-vs-athletic-nov-07-2026-game-boxscore-909066
+FOX:SOC:909069	2026-11-07	Valencia CF (VAL, 2-3-7) 0 - 3 Real Madrid CF (RMD, 10-0-2)	FINAL	https://www.foxsports.com/soccer/la-liga-valencia-vs-real-madrid-nov-07-2026-game-boxscore-909069

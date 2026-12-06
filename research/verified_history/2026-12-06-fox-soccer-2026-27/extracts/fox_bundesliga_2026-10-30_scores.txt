@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-10-30: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-30
+# Original page SHA-256 f2cc3cfa2e952bbb70a0c259f0c63aaa4aab9d05b0ce5a4b7d0ae93bab05bf0c (178257 B), retrieved 2026-12-06T03:21:33+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912617	2026-10-30	SV 07 Elversberg (ELV, 4-1-3) 4 - 1 1. FSV Mainz 05 (MAI, 3-1-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-sv-elversberg-vs-fsv-mainz-05-oct-30-2026-game-boxscore-912617

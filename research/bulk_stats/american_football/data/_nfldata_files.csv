@@ -1,0 +1,8 @@
+file,http_status,rows_kept_2021_2026,columns_dropped_by_name
+games.csv,200,1604,
+teams.csv,200,192,
+rosters.csv,200,0,
+standings.csv,200,192,
+draft_picks.csv,200,880,
+draft_values.csv,200,262,
+trades.csv,200,1499,

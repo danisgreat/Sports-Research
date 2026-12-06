@@ -1,0 +1,14 @@
+# Fox Sports NHL scoreboard 2026-12-03: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-12-03
+# Original page SHA-256 f5243ed7b6282ebce7852a587a5aec65c7fefb9176ab60b00ccea5a26f049bdf (243770 B), retrieved 2026-12-06T02:52:36+00:00
+FOX:NHL:45003	2026-12-03	FLA 2 @ TOR 1	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-toronto-maple-leafs-dec-03-2026-game-boxscore-45003
+FOX:NHL:45005	2026-12-03	COL 4 @ DET 0	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-detroit-red-wings-dec-03-2026-game-boxscore-45005
+FOX:NHL:45006	2026-12-03	NJD 5 @ OTT 1	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-ottawa-senators-dec-03-2026-game-boxscore-45006
+FOX:NHL:45004	2026-12-03	CBJ 3 @ CAR 2	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-carolina-hurricanes-dec-03-2026-game-boxscore-45004
+FOX:NHL:45001	2026-12-03	SJS 3 @ NYR 10	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-new-york-rangers-dec-03-2026-game-boxscore-45001
+FOX:NHL:45002	2026-12-03	NYI 3 @ PHI 2	FINAL	https://www.foxsports.com/nhl/new-york-islanders-vs-philadelphia-flyers-dec-03-2026-game-boxscore-45002
+FOX:NHL:45007	2026-12-03	WSH 2 @ EDM 4	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-edmonton-oilers-dec-03-2026-game-boxscore-45007
+FOX:NHL:45008	2026-12-03	CHI 0 @ NSH 6	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-nashville-predators-dec-03-2026-game-boxscore-45008
+FOX:NHL:45009	2026-12-03	BUF 4 @ CGY 0	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-calgary-flames-dec-03-2026-game-boxscore-45009
+FOX:NHL:45011	2026-12-03	UTA 1 @ VGK 6	FINAL	https://www.foxsports.com/nhl/utah-mammoth-vs-vegas-golden-knights-dec-03-2026-game-boxscore-45011
+FOX:NHL:45012	2026-12-03	MIN 5 @ LAK 3	FINAL	https://www.foxsports.com/nhl/minnesota-wild-vs-los-angeles-kings-dec-03-2026-game-boxscore-45012
+FOX:NHL:45010	2026-12-03	DAL 3 @ SEA 4	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-seattle-kraken-dec-03-2026-game-boxscore-45010

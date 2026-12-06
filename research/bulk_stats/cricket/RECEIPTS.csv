@@ -1,0 +1,4 @@
+url,retrieved_at,http_status,bytes,sha256,raw_path
+https://cricsheet.org/downloads/all_json.zip,2026-12-06T01:12:17+00:00,200,150584195,10359339291d8d627b73e69799a85f15b5ddb49d0629ca0b29c7deb139230ec0,raw/all_json.zip
+https://cricsheet.org/register/people.csv,2026-12-06T01:12:20+00:00,200,1207065,2bf1a7a9e96fadfe5d516450758ffa505ac2305063d4e7750f59801ef1ef263d,raw/people.csv
+https://cricsheet.org/register/names.csv,2026-12-06T01:12:23+00:00,200,162630,a9be57fafd5299f511ccb5b4bb2555341ecbc6c49ea8cecd9b3d7bf9ff175a8d,raw/names.csv

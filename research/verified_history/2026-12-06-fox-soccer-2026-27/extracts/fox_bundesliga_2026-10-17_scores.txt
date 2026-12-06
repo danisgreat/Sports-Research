@@ -1,0 +1,9 @@
+# Fox Sports bundesliga scoreboard 2026-10-17: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-17
+# Original page SHA-256 4e2492deb588821165cfcb77d5ceb1f06da7c710331bfc2a8e4facdaafcd3581 (197410 B), retrieved 2026-12-06T03:19:02+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912591	2026-10-17	FC Bayern München (MUN, 4-2-0) 6 - 1 RB Leipzig (RBL, 3-0-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-bayern-munich-vs-rb-leipzig-oct-17-2026-game-boxscore-912591
+FOX:SOC:912594	2026-10-17	1. FC Union Berlin (UB, 1-2-3) 0 - 0 Borussia Dortmund (DOR, 4-2-0)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-union-berlin-vs-dortmund-oct-17-2026-game-boxscore-912594
+FOX:SOC:912596	2026-10-17	Hamburger SV (HAM, 3-0-3) 1 - 0 VfB Stuttgart (SGT, 2-0-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-hamburg-sv-vs-vfb-stuttgart-oct-17-2026-game-boxscore-912596
+FOX:SOC:912597	2026-10-17	SV Werder Bremen (BRE, 2-3-1) 2 - 2 SC Paderborn 07 (PAD, 1-2-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-werder-bremen-vs-sc-paderborn-oct-17-2026-game-boxscore-912597
+FOX:SOC:912598	2026-10-17	FC Schalke 04 (SKE, 1-2-3) 0 - 1 1. FSV Mainz 05 (MAI, 3-1-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-schalke-04-vs-fsv-mainz-05-oct-17-2026-game-boxscore-912598
+FOX:SOC:912599	2026-10-17	SV 07 Elversberg (ELV, 3-1-2) 4 - 3 FC Augsburg (AUG, 2-2-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-sv-elversberg-vs-fc-augsburg-oct-17-2026-game-boxscore-912599

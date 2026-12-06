@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-11-20: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-20
+# Original page SHA-256 2ca554296a08678bc9ccf904df443d6a28741671758edb52aa5b65b3d87c6858 (178218 B), retrieved 2026-12-06T03:25:25+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912627	2026-11-20	FC Bayern München (MUN, 6-4-0) 1 - 1 1. FC Köln (KLN, 2-4-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-bayern-munich-vs-fc-koln-nov-20-2026-game-boxscore-912627

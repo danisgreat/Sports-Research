@@ -1,0 +1,5 @@
+# Fox Sports bundesliga scoreboard 2026-11-22: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-22
+# Original page SHA-256 542a85c97dd3f77f88ea4ab806cdb9aaebf6c56151fe9a0b4567f7f797323c43 (182102 B), retrieved 2026-12-06T03:25:49+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912630	2026-11-22	FC Augsburg (AUG, 3-3-4) 3 - 1 1. FSV Mainz 05 (MAI, 3-1-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-augsburg-vs-fsv-mainz-05-nov-22-2026-game-boxscore-912630
+FOX:SOC:912633	2026-11-22	SV Werder Bremen (BRE, 5-3-2) 4 - 0 Hamburger SV (HAM, 4-0-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-werder-bremen-vs-hamburg-sv-nov-22-2026-game-boxscore-912633
