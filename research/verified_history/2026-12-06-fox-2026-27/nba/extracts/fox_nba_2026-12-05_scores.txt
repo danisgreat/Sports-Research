@@ -1,0 +1,2 @@
+# Fox Sports NBA scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-12-05
+# Original page SHA-256 22db9e3bfb2cb023945cb5063e716d8a05c71d1b6aa47264220ec2d194a83a6a (209232 B), retrieved 2026-12-06T02:52:25+00:00

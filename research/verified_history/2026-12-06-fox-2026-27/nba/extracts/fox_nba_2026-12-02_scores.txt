@@ -1,0 +1,13 @@
+# Fox Sports NBA scoreboard 2026-12-02: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-12-02
+# Original page SHA-256 ffe992b90049ac727a975e4a267f601c6787e7f64b8aca6b0c3d7dfeb261f32e (243505 B), retrieved 2026-12-06T02:52:18+00:00
+FOX:NBA:106843	2026-12-02	Denver Nuggets 103 @ Philadelphia 76ers 119	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-philadelphia-76ers-dec-02-2026-game-boxscore-106843
+FOX:NBA:106844	2026-12-02	Memphis Grizzlies 89 @ Detroit Pistons 97	FINAL	https://www.foxsports.com/nba/memphis-grizzlies-vs-detroit-pistons-dec-02-2026-game-boxscore-106844
+FOX:NBA:106845	2026-12-02	Charlotte Hornets 99 @ Boston Celtics 105	FINAL	https://www.foxsports.com/nba/charlotte-hornets-vs-boston-celtics-dec-02-2026-game-boxscore-106845
+FOX:NBA:106846	2026-12-02	New York Knicks 103 @ Milwaukee Bucks 114	FINAL	https://www.foxsports.com/nba/new-york-knicks-vs-milwaukee-bucks-dec-02-2026-game-boxscore-106846
+FOX:NBA:106847	2026-12-02	Orlando Magic 104 @ Dallas Mavericks 96	FINAL	https://www.foxsports.com/nba/orlando-magic-vs-dallas-mavericks-dec-02-2026-game-boxscore-106847
+FOX:NBA:106848	2026-12-02	Los Angeles Lakers 129 @ New Orleans Pelicans 123	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-new-orleans-pelicans-dec-02-2026-game-boxscore-106848
+FOX:NBA:106852	2026-12-02	Indiana Pacers 127 @ Atlanta Hawks 119	FINAL	https://www.foxsports.com/nba/indiana-pacers-vs-atlanta-hawks-dec-02-2026-game-boxscore-106852
+FOX:NBA:106855	2026-12-02	Toronto Raptors 109 @ San Antonio Spurs 120	FINAL	https://www.foxsports.com/nba/toronto-raptors-vs-san-antonio-spurs-dec-02-2026-game-boxscore-106855
+FOX:NBA:106849	2026-12-02	Brooklyn Nets 119 @ Oklahoma City Thunder 111	FINAL	https://www.foxsports.com/nba/brooklyn-nets-vs-oklahoma-city-thunder-dec-02-2026-game-boxscore-106849
+FOX:NBA:106850	2026-12-02	Sacramento Kings 101 @ Phoenix Suns 116	FINAL	https://www.foxsports.com/nba/sacramento-kings-vs-phoenix-suns-dec-02-2026-game-boxscore-106850
+FOX:NBA:106851	2026-12-02	Minnesota Timberwolves 124 @ Los Angeles Clippers 122	FINAL	https://www.foxsports.com/nba/minnesota-timberwolves-vs-la-clippers-dec-02-2026-game-boxscore-106851
