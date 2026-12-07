@@ -1,0 +1,22 @@
+competition,host,sample_url,script_answer,http_status,what_it_gives,used_yes_no,reason
+"Champions Cup, Challenge Cup, Pro D2, Japan League One, MLR, Currie Cup, NPC",www.rugbypass.com,https://www.rugbypass.com/european-champions-cup/fixtures-results/,ALLOWED,200,"season fixture lists (site's own season-filter POST) and match centres: score, HT, line-ups, scoring events, team and player stats, referee",yes,"same pipeline as round one; competition URIs from /tournaments/"
+Rugby Championship 2026,www.rugbypass.com,https://www.rugbypass.com/the-rugby-championship/fixtures-results/,ALLOWED,200,season list 2021-2025 only,no,"no 2026 season listed; Wikipedia /wiki/2026_Rugby_Championship serves the general competition article: the 2026 southern tests were played as the Nations Championship / Rugby's Greatest Rivalry, which round one has"
+union coaches,en.wikipedia.org,https://en.wikipedia.org/wiki/2025–26_Premiership_Rugby,ALLOWED,200,"teams table: director of rugby / head coach, captain, stadium",yes,"Premiership, URC, Champions Cup, Challenge Cup, MLR, Japan League One (most seasons), Super Rugby 2026, TRC national coaches 2021/2024/2025"
+union coaches,en.wikipedia.org,https://en.wikipedia.org/wiki/2024–25_Top_14_season,ALLOWED,200,teams table without coach column,no,"Top 14, Pro D2, Super Rugby 2021-2025, Currie Cup season pages have no coach column"
+NPC,en.wikipedia.org,https://en.wikipedia.org/wiki/2022_Bunnings_NPC_season,ALLOWED,404,,no,"title guess 404 for 2022-2026; 2021 page has no coach table"
+"Championship, Queensland Cup, NSW Cup, Challenge Cup (league)",www.rugbyleagueproject.org,https://www.rugbyleagueproject.org/competitions/2507/results.html,ALLOWED,200,"results, HT, team lists with positions, scorers, coaches, referee, crowd, venue",yes,competition ids from /calendar/<year>/comps.html
+Super League / internationals player stats,www.superleague.co.uk,https://www.superleague.co.uk/match-centre,RULES_UNKNOWN,,"would give runs, metres, tackles",no,NETWORK_UNREACHABLE (proxy: no rule allows host)
+Super League / RFL,www.rugby-league.com,https://www.rugby-league.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE (round one and again now)
+league,www.loverugbyleague.com / www.totalrl.com / www.rugbyleague.com,https://www.totalrl.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Queensland Cup / NSW Cup,www.qrl.com.au / www.nswrl.com.au,https://www.qrl.com.au/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE (RLP used instead)
+NRL data,data.nrl.com,https://data.nrl.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+"Champions/Challenge Cup",www.epcrugby.com,https://www.epcrugby.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Pro D2,www.lnr.fr,https://www.lnr.fr/rugby-pro-d2,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Japan League One,league-one.jp,https://league-one.jp/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+MLR,www.majorleague.rugby,https://www.majorleague.rugby/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+NPC,www.provincial.rugby,https://www.provincial.rugby/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Currie Cup,www.sarugby.co.za,https://www.sarugby.co.za/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+union,www.rugby.com.au / www.allrugby.com / www.itsrugby.co.uk / www.rugbydata.com,https://www.allrugby.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+union,www.ultimaterugby.com,https://www.ultimaterugby.com/,ALLOWED,,"score, line-ups only (round one)",no,RugbyPass gives more
+union,www.wikidata.org / query.wikidata.org,https://www.wikidata.org/wiki/Q1,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Super League / internationals player stats,"www.sofascore.com / www.flashscore.com / www.espn.com / www.bbc.com / www.theguardian.com / www.worldrugby.org / www.rugbyleaguestats.com / www.rlpstats.com",https://www.sofascore.com/,RULES_UNKNOWN,,,no,refusal (re-audited 6 December 2026 in resume)

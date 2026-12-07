@@ -1,0 +1,299 @@
+# Baseball bulk stats, round 2 (MLB, Triple-A, WBC, NCAA, ABL, Liga Mexicana, winter leagues; NPB/KBO/CPBL season-level only)
+Built 2026-12-07 10:27Z from raw/ (offline; `scripts/rebuild_all.sh` rebuilds every table). Seasons 2021 to 2026 (to 5 Dec 2026).
+Rules: RULES_v2.md. Every host passed `ml.source_audit` with `script` = ALLOWED or NO_RULES_FILE before use (audit/AUDIT_*.csv). No odds, lines, tips, fan votes or fantasy fields.
+Nothing under /home/user/Sports-Research was written. Requests per host: {'statsapi.mlb.com': 26092, 'raw.githubusercontent.com': 473, 'en.wikipedia.org': 221, 'baseballsavant.mlb.com': 1459, 'www.fangraphs.com': 147}. Size: raw 4032 MB, data 2369 MB.
+
+## Working sources
+| host | path | what it gives |
+|---|---|---|
+| statsapi.mlb.com (NO_RULES_FILE) | /api/v1/schedule, /api/v1.1/game/{pk}/feed/live, /teams, /standings, /stats, /teams/stats, /teams/{id}/roster, /coaches, /transactions, /draft, /venues | results and line scores for MLB, Triple-A (IL, PCL), WBC 2023, NCAA D1 (partial), Liga Mexicana (LMB), ABL, Mexican Pacific, Venezuela, Dominican, Puerto Rico, Caribbean Series, Arizona Fall League; full game feed (box score, lineups, officials, weather, attendance, duration, play-by-play, pitch data) |
+| baseballsavant.mlb.com (ALLOWED) | /statcast_search/csv (type=details, one day per request) | pitch-level Statcast for MLB 2021-2026: velocity, spin, movement, release point, exit velocity, launch angle, xBA/xwOBA/xSLG, bat speed |
+| raw.githubusercontent.com (NO_RULES_FILE) | chadwickbureau/retrosheet/master/seasons/YYYY/ (GLYYYY.TXT, YYYYTEAM.EVA/EVN, TEAMYYYY.ROS, postseason .EVE, TEAMYYYY), chadwickbureau/register/master/data/people-*.csv | Retrosheet game logs, event files (play-by-play), rosters 2021-2025; Chadwick people ids |
+| www.fangraphs.com (ALLOWED) | /api/leaders/major-league/data, /api/leaders/international/{kbo,npb}/data | season player/team batting, pitching, fielding with WAR (MLB); KBO and NPB season player tables (the type=1 request returns the same table as type=0, which already includes wRC+, wOBA etc.; duplicate files dropped) |
+| en.wikipedia.org (ALLOWED for /wiki/) | /wiki/<season or series page> | season and playoff pages; Japan, Korean, Taiwan Series, Climax Series, LMB season pages (series and playoff tables) |
+
+## Statcast status
+| season | days_fetched | days_with_pitches | pitches |
+|---|---|---|---|
+| 2021 | 243 | 206 | 723172 |
+| 2022 | 243 | 200 | 721984 |
+| 2023 | 243 | 205 | 732562 |
+| 2024 | 243 | 209 | 724767 |
+| 2025 | 243 | 210 | 726773 |
+| 2026 | 243 | 207 | 728343 |
+Every season file passed `gzip -t` and a full read-back at write time; each is split into three part files under 60 MB (statcast_pitches_YYYY_partNN.csv.gz, header in each). Columns `home_win_exp`, `bat_win_exp`, `delta_home_win_exp` (model win probabilities) were dropped by name before storing. One day (2021-05-14) returned HTTP 502 once and was fetched on retry.
+
+## Table counts
+| table | files | rows | bytes |
+|---|---|---|---|
+| build_errors.csv | 1 | 0 | 34 |
+| coaches_mlb.csv | 1 | 2500 | 386777 |
+| coverage.csv | 1 | 183 | 9158 |
+| crosscheck_statsapi_vs_retrosheet.csv | 1 | 5 | 229 |
+| draft_mlb.csv.gz | 1 | 3685 | 1145971 |
+| fangraphs_kbo_batting.csv | 1 | 3488 | 1591617 |
+| fangraphs_kbo_pitching.csv | 1 | 1738 | 904526 |
+| fangraphs_mlb_batting.csv.gz | 1 | 8856 | 9796560 |
+| fangraphs_mlb_fielding.csv.gz | 1 | 13988 | 1369466 |
+| fangraphs_mlb_pitching.csv.gz | 1 | 5239 | 10275697 |
+| fangraphs_mlb_team_batting.csv | 1 | 180 | 1108222 |
+| fangraphs_mlb_team_fielding.csv | 1 | 180 | 143353 |
+| fangraphs_mlb_team_pitching.csv | 1 | 180 | 1267864 |
+| fangraphs_npb_batting.csv | 1 | 4240 | 1890738 |
+| fangraphs_npb_pitching.csv | 1 | 2136 | 1069463 |
+| game_details.csv.gz | 1 | 24622 | 1325430 |
+| games.csv.gz | 1 | 45277 | 2148337 |
+| linescore_innings.csv.gz | 1 | 392815 | 2375717 |
+| lineups.csv.gz | 1 | 510816 | 7588931 |
+| officials.csv.gz | 1 | 92054 | 673499 |
+| pitches.csv.gz | 20 | 7281947 | 1278667032 |
+| player_game_batting.csv.gz | 1 | 510858 | 14363553 |
+| player_game_fielding.csv.gz | 1 | 712389 | 11823640 |
+| player_game_pitching.csv.gz | 1 | 214729 | 9317348 |
+| players.csv.gz | 1 | 1364845 | 39372609 |
+| plays.csv.gz | 1 | 1879757 | 82714920 |
+| retrosheet_earned_runs.csv.gz | 1 | 106383 | 641579 |
+| retrosheet_game_info.csv.gz | 1 | 389281 | 2160791 |
+| retrosheet_gamelog.csv.gz | 1 | 12148 | 2199915 |
+| retrosheet_lineups.csv.gz | 1 | 384981 | 3401613 |
+| retrosheet_plays.csv.gz | 1 | 1130276 | 13378457 |
+| retrosheet_rosters.csv | 1 | 8511 | 1148888 |
+| retrosheet_teams.csv | 1 | 160 | 19078 |
+| rosters_mlb.csv | 1 | 10006 | 1460172 |
+| season_player_fielding.csv.gz | 1 | 78150 | 2454346 |
+| season_player_hitting.csv.gz | 1 | 25253 | 1427748 |
+| season_player_pitching.csv.gz | 1 | 25317 | 2340981 |
+| season_team_fielding.csv | 1 | 360 | 81960 |
+| season_team_hitting.csv | 1 | 360 | 100781 |
+| season_team_pitching.csv | 1 | 360 | 138946 |
+| standings.csv | 1 | 502 | 150411 |
+| statcast_pitches_2021.csv.gz | 3 | 723172 | 148053423 |
+| statcast_pitches_2022.csv.gz | 3 | 721984 | 148655979 |
+| statcast_pitches_2023.csv.gz | 3 | 732562 | 159602030 |
+| statcast_pitches_2024.csv.gz | 3 | 724767 | 168653960 |
+| statcast_pitches_2025.csv.gz | 3 | 726773 | 170222117 |
+| statcast_pitches_2026.csv.gz | 3 | 728343 | 165706847 |
+| team_game_stats.csv.gz | 1 | 147732 | 3864183 |
+| teams.csv | 1 | 3602 | 1223917 |
+| transactions_mlb.csv.gz | 1 | 106199 | 4245507 |
+| venues.csv | 1 | 1671 | 323939 |
+| wiki_linescores.csv | 1 | 1041 | 237040 |
+| wiki_pages.csv | 1 | 221 | 27694 |
+| wiki_series_games.csv | 1 | 1045 | 193311 |
+| wiki_tables.jsonl.gz | 1 | 1403 | 281172 |
+
+## Coverage (competition x season x game type: games listed as played, game feeds saved with box score + lineups + plays + pitches)
+`games_played_listed` counts schedule entries with status Final and not postponed or cancelled. MLB counts can exceed the scheduled number because a suspended game is listed on both days. Season label is the year the season starts (ABL 2022 = 2022-23).
+| competition | season | game_type_group | games_played_listed | game_feeds_saved | first_date | last_date |
+|---|---|---|---|---|---|---|
+| AAA_IL | 2021 | regular | 1299 | 10 | 2021-05-04 | 2021-10-03 |
+| AAA_IL | 2022 | postseason | 2 | 0 | 2022-10-01 | 2022-10-02 |
+| AAA_IL | 2022 | regular | 1507 | 10 | 2022-04-05 | 2022-09-28 |
+| AAA_IL | 2023 | postseason | 4 | 0 | 2023-09-26 | 2023-09-30 |
+| AAA_IL | 2023 | regular | 1486 | 466 | 2023-03-31 | 2023-09-24 |
+| AAA_IL | 2024 | postseason | 4 | 4 | 2024-09-24 | 2024-09-28 |
+| AAA_IL | 2024 | regular | 1498 | 1498 | 2024-03-29 | 2024-09-22 |
+| AAA_IL | 2025 | exhibition_spring | 1 | 1 | 2025-03-24 | 2025-03-24 |
+| AAA_IL | 2025 | postseason | 4 | 4 | 2025-09-23 | 2025-09-27 |
+| AAA_IL | 2025 | regular | 1514 | 1514 | 2025-03-28 | 2025-09-21 |
+| AAA_IL | 2026 | postseason | 4 | 4 | 2026-09-22 | 2026-09-26 |
+| AAA_IL | 2026 | regular | 1518 | 1518 | 2026-03-27 | 2026-09-20 |
+| AAA_PCL | 2021 | regular | 649 | 10 | 2021-05-06 | 2021-10-03 |
+| AAA_PCL | 2022 | postseason | 1 | 0 | 2022-09-30 | 2022-09-30 |
+| AAA_PCL | 2022 | regular | 749 | 10 | 2022-04-05 | 2022-09-28 |
+| AAA_PCL | 2023 | exhibition_spring | 2 | 2 | 2023-03-27 | 2023-03-28 |
+| AAA_PCL | 2023 | postseason | 2 | 0 | 2023-09-26 | 2023-09-27 |
+| AAA_PCL | 2023 | regular | 749 | 482 | 2023-03-31 | 2023-09-24 |
+| AAA_PCL | 2024 | exhibition_spring | 3 | 3 | 2024-03-24 | 2024-03-26 |
+| AAA_PCL | 2024 | postseason | 2 | 2 | 2024-09-24 | 2024-09-25 |
+| AAA_PCL | 2024 | regular | 751 | 751 | 2024-03-29 | 2024-09-22 |
+| AAA_PCL | 2025 | exhibition_spring | 3 | 3 | 2025-03-23 | 2025-03-25 |
+| AAA_PCL | 2025 | postseason | 2 | 2 | 2025-09-23 | 2025-09-24 |
+| AAA_PCL | 2025 | regular | 725 | 725 | 2025-03-28 | 2025-09-21 |
+| AAA_PCL | 2026 | exhibition_spring | 3 | 3 | 2026-03-22 | 2026-03-24 |
+| AAA_PCL | 2026 | postseason | 3 | 3 | 2026-09-22 | 2026-09-24 |
+| AAA_PCL | 2026 | regular | 724 | 724 | 2026-03-27 | 2026-09-20 |
+| ABL | 2020 | postseason | 5 | 5 | 2021-02-09 | 2021-02-12 |
+| ABL | 2020 | regular | 63 | 63 | 2021-01-02 | 2021-02-07 |
+| ABL | 2022 | postseason | 9 | 9 | 2023-01-27 | 2023-02-05 |
+| ABL | 2022 | regular | 155 | 155 | 2022-11-10 | 2023-01-22 |
+| ABL | 2023 | postseason | 9 | 9 | 2024-01-26 | 2024-02-04 |
+| ABL | 2023 | regular | 119 | 119 | 2023-11-17 | 2024-01-21 |
+| ABL | 2024 | postseason | 6 | 6 | 2025-01-24 | 2025-02-01 |
+| ABL | 2024 | regular | 122 | 122 | 2024-11-15 | 2025-01-19 |
+| ABL | 2025 | postseason | 3 | 3 | 2026-01-23 | 2026-01-25 |
+| ABL | 2025 | regular | 77 | 77 | 2025-11-13 | 2026-01-18 |
+| ABL | 2026 | regular | 20 | 20 | 2026-11-19 | 2026-12-05 |
+| AFL | 2021 | other_A | 1 | 0 | 2021-11-13 | 2021-11-13 |
+| AFL | 2021 | postseason | 1 | 0 | 2021-11-20 | 2021-11-20 |
+| AFL | 2021 | regular | 90 | 10 | 2021-10-13 | 2021-11-19 |
+| AFL | 2022 | other_A | 1 | 0 | 2022-11-06 | 2022-11-06 |
+| AFL | 2022 | postseason | 2 | 0 | 2022-11-11 | 2022-11-12 |
+| AFL | 2022 | regular | 89 | 10 | 2022-10-03 | 2022-11-10 |
+| AFL | 2023 | other_A | 1 | 0 | 2023-11-05 | 2023-11-05 |
+| AFL | 2023 | postseason | 2 | 0 | 2023-11-10 | 2023-11-11 |
+| AFL | 2023 | regular | 90 | 10 | 2023-10-02 | 2023-11-09 |
+| AFL | 2024 | other_A | 1 | 0 | 2024-11-09 | 2024-11-09 |
+| AFL | 2024 | postseason | 2 | 0 | 2024-11-15 | 2024-11-16 |
+| AFL | 2024 | regular | 91 | 10 | 2024-10-07 | 2024-11-14 |
+| AFL | 2025 | other_A | 1 | 0 | 2025-11-09 | 2025-11-09 |
+| AFL | 2025 | postseason | 5 | 0 | 2025-11-12 | 2025-11-14 |
+| AFL | 2025 | regular | 83 | 11 | 2025-10-06 | 2025-11-11 |
+| AFL | 2026 | other_A | 1 | 0 | 2026-11-08 | 2026-11-08 |
+| AFL | 2026 | postseason | 5 | 0 | 2026-11-12 | 2026-11-14 |
+| AFL | 2026 | regular | 85 | 11 | 2026-10-03 | 2026-11-11 |
+| CARIBBEAN_SERIES | 2020 | regular | 18 | 18 | 2021-01-31 | 2021-02-06 |
+| CARIBBEAN_SERIES | 2021 | regular | 18 | 18 | 2022-01-28 | 2022-02-03 |
+| CARIBBEAN_SERIES | 2022 | regular | 32 | 32 | 2023-02-02 | 2023-02-10 |
+| CARIBBEAN_SERIES | 2023 | regular | 25 | 25 | 2024-02-01 | 2024-02-09 |
+| CARIBBEAN_SERIES | 2024 | regular | 14 | 14 | 2025-01-31 | 2025-02-07 |
+| CARIBBEAN_SERIES | 2025 | regular | 13 | 13 | 2026-02-01 | 2026-02-07 |
+| LBPRC | 2020 | postseason | 12 | 7 | 2021-01-02 | 2021-01-24 |
+| LBPRC | 2021 | other_A | 1 | 0 | 2021-12-12 | 2021-12-12 |
+| LBPRC | 2021 | postseason | 16 | 0 | 2022-01-07 | 2022-01-20 |
+| LBPRC | 2021 | regular | 79 | 9 | 2021-11-06 | 2022-01-03 |
+| LBPRC | 2022 | other_A | 1 | 0 | 2022-12-11 | 2022-12-11 |
+| LBPRC | 2022 | postseason | 20 | 0 | 2023-01-07 | 2023-01-25 |
+| LBPRC | 2022 | regular | 150 | 8 | 2022-11-04 | 2023-01-04 |
+| LBPRC | 2023 | other_A | 1 | 0 | 2023-12-03 | 2023-12-03 |
+| LBPRC | 2023 | postseason | 20 | 0 | 2024-01-02 | 2024-01-21 |
+| LBPRC | 2023 | regular | 122 | 10 | 2023-11-03 | 2023-12-29 |
+| LBPRC | 2024 | other_A | 1 | 0 | 2024-12-08 | 2024-12-08 |
+| LBPRC | 2024 | postseason | 19 | 0 | 2025-01-05 | 2025-01-24 |
+| LBPRC | 2024 | regular | 121 | 8 | 2024-11-08 | 2025-01-04 |
+| LBPRC | 2025 | other_A | 1 | 0 | 2025-11-15 | 2025-11-15 |
+| LBPRC | 2025 | postseason | 19 | 0 | 2025-12-29 | 2026-01-20 |
+| LBPRC | 2025 | regular | 118 | 11 | 2025-11-06 | 2025-12-28 |
+| LBPRC | 2026 | other_A | 1 | 0 | 2026-12-05 | 2026-12-05 |
+| LBPRC | 2026 | regular | 68 | 11 | 2026-11-04 | 2026-12-03 |
+| LIDOM | 2020 | postseason | 20 | 10 | 2021-01-02 | 2021-01-18 |
+| LIDOM | 2021 | postseason | 39 | 0 | 2021-12-19 | 2022-01-22 |
+| LIDOM | 2021 | regular | 120 | 10 | 2021-10-27 | 2021-12-18 |
+| LIDOM | 2022 | postseason | 37 | 0 | 2022-12-19 | 2023-01-18 |
+| LIDOM | 2022 | regular | 150 | 10 | 2022-10-15 | 2022-12-17 |
+| LIDOM | 2023 | exhibition_spring | 3 | 0 | 2023-11-10 | 2023-11-12 |
+| LIDOM | 2023 | postseason | 43 | 0 | 2023-12-27 | 2024-01-27 |
+| LIDOM | 2023 | regular | 149 | 10 | 2023-10-19 | 2023-12-23 |
+| LIDOM | 2024 | exhibition_spring | 1 | 0 | 2024-11-10 | 2024-11-10 |
+| LIDOM | 2024 | postseason | 37 | 0 | 2025-01-02 | 2025-01-27 |
+| LIDOM | 2024 | regular | 148 | 10 | 2024-10-16 | 2024-12-29 |
+| LIDOM | 2025 | postseason | 41 | 0 | 2025-12-27 | 2026-01-27 |
+| LIDOM | 2025 | regular | 150 | 11 | 2025-10-15 | 2025-12-23 |
+| LIDOM | 2026 | regular | 113 | 11 | 2026-10-16 | 2026-12-03 |
+| LMB | 2021 | postseason | 74 | 0 | 2021-08-07 | 2021-09-15 |
+| LMB | 2021 | regular | 583 | 10 | 2021-05-20 | 2021-08-05 |
+| LMB | 2022 | other_A | 1 | 0 | 2022-06-19 | 2022-06-19 |
+| LMB | 2022 | postseason | 70 | 0 | 2022-08-09 | 2022-09-19 |
+| LMB | 2022 | regular | 792 | 10 | 2022-04-21 | 2022-08-07 |
+| LMB | 2023 | other_A | 1 | 0 | 2023-06-18 | 2023-06-18 |
+| LMB | 2023 | postseason | 76 | 0 | 2023-08-08 | 2023-09-15 |
+| LMB | 2023 | regular | 794 | 10 | 2023-04-20 | 2023-08-06 |
+| LMB | 2024 | exhibition_spring | 2 | 2 | 2024-03-24 | 2024-03-25 |
+| LMB | 2024 | other_A | 1 | 0 | 2024-05-25 | 2024-05-25 |
+| LMB | 2024 | postseason | 74 | 0 | 2024-08-03 | 2024-09-09 |
+| LMB | 2024 | regular | 907 | 8 | 2024-04-11 | 2024-08-01 |
+| LMB | 2025 | exhibition_spring | 2 | 2 | 2025-03-24 | 2025-03-25 |
+| LMB | 2025 | other_A | 2 | 0 | 2025-06-29 | 2025-06-29 |
+| LMB | 2025 | postseason | 75 | 0 | 2025-08-09 | 2025-09-14 |
+| LMB | 2025 | regular | 916 | 9 | 2025-04-17 | 2025-08-07 |
+| LMB | 2026 | exhibition_spring | 2 | 2 | 2026-03-23 | 2026-03-24 |
+| LMB | 2026 | other_A | 1 | 0 | 2026-06-28 | 2026-06-28 |
+| LMB | 2026 | postseason | 74 | 0 | 2026-08-08 | 2026-09-15 |
+| LMB | 2026 | regular | 938 | 9 | 2026-04-16 | 2026-08-06 |
+| LMP | 2020 | postseason | 44 | 10 | 2021-01-02 | 2021-01-30 |
+| LMP | 2021 | postseason | 42 | 0 | 2021-12-25 | 2022-01-22 |
+| LMP | 2021 | regular | 339 | 10 | 2021-10-05 | 2021-12-23 |
+| LMP | 2022 | postseason | 44 | 0 | 2023-01-01 | 2023-01-28 |
+| LMP | 2022 | regular | 340 | 10 | 2022-10-11 | 2022-12-29 |
+| LMP | 2023 | postseason | 36 | 0 | 2024-01-01 | 2024-01-24 |
+| LMP | 2023 | regular | 335 | 10 | 2023-10-13 | 2023-12-30 |
+| LMP | 2024 | postseason | 40 | 0 | 2025-01-01 | 2025-01-28 |
+| LMP | 2024 | regular | 339 | 10 | 2024-10-11 | 2024-12-30 |
+| LMP | 2025 | postseason | 35 | 0 | 2026-01-01 | 2026-01-25 |
+| LMP | 2025 | regular | 340 | 11 | 2025-10-15 | 2025-12-30 |
+| LMP | 2026 | regular | 224 | 11 | 2026-10-13 | 2026-12-05 |
+| LVBP | 2020 | postseason | 18 | 0 | 2021-01-13 | 2021-01-26 |
+| LVBP | 2020 | regular | 40 | 10 | 2021-01-02 | 2021-01-10 |
+| LVBP | 2021 | postseason | 47 | 0 | 2021-12-26 | 2022-01-25 |
+| LVBP | 2021 | regular | 197 | 10 | 2021-10-23 | 2021-12-23 |
+| LVBP | 2022 | postseason | 61 | 0 | 2022-12-29 | 2023-01-30 |
+| LVBP | 2022 | regular | 222 | 10 | 2022-10-22 | 2022-12-27 |
+| LVBP | 2023 | other_A | 1 | 0 | 2023-12-18 | 2023-12-18 |
+| LVBP | 2023 | postseason | 47 | 0 | 2023-12-29 | 2024-01-28 |
+| LVBP | 2023 | regular | 225 | 10 | 2023-10-21 | 2023-12-28 |
+| LVBP | 2024 | exhibition_spring | 5 | 2 | 2024-11-08 | 2024-11-10 |
+| LVBP | 2024 | other_A | 1 | 1 | 2024-12-10 | 2024-12-10 |
+| LVBP | 2024 | postseason | 47 | 0 | 2024-12-23 | 2025-01-26 |
+| LVBP | 2024 | regular | 225 | 10 | 2024-10-11 | 2024-12-22 |
+| LVBP | 2025 | postseason | 48 | 0 | 2025-12-29 | 2026-02-02 |
+| LVBP | 2025 | regular | 224 | 11 | 2025-10-15 | 2025-12-27 |
+| LVBP | 2026 | exhibition_spring | 2 | 0 | 2026-11-14 | 2026-11-15 |
+| LVBP | 2026 | regular | 163 | 11 | 2026-10-12 | 2026-12-05 |
+| MLB | 2021 | exhibition_spring | 415 | 0 | 2021-02-28 | 2021-03-30 |
+| MLB | 2021 | other_A | 1 | 0 | 2021-07-13 | 2021-07-13 |
+| MLB | 2021 | postseason | 37 | 37 | 2021-10-05 | 2021-11-02 |
+| MLB | 2021 | regular | 2437 | 2437 | 2021-04-01 | 2021-10-03 |
+| MLB | 2022 | exhibition_spring | 268 | 0 | 2022-03-17 | 2022-04-06 |
+| MLB | 2022 | other_A | 1 | 0 | 2022-07-19 | 2022-07-19 |
+| MLB | 2022 | postseason | 40 | 40 | 2022-10-07 | 2022-11-05 |
+| MLB | 2022 | regular | 2431 | 2431 | 2022-04-07 | 2022-10-05 |
+| MLB | 2023 | exhibition_spring | 459 | 0 | 2023-02-24 | 2023-03-28 |
+| MLB | 2023 | other_A | 1 | 0 | 2023-07-11 | 2023-07-11 |
+| MLB | 2023 | postseason | 41 | 41 | 2023-10-03 | 2023-11-01 |
+| MLB | 2023 | regular | 2437 | 2437 | 2023-03-30 | 2023-10-01 |
+| MLB | 2024 | exhibition_spring | 460 | 0 | 2024-02-22 | 2024-03-26 |
+| MLB | 2024 | other_A | 1 | 0 | 2024-07-16 | 2024-07-16 |
+| MLB | 2024 | postseason | 43 | 43 | 2024-10-01 | 2024-10-30 |
+| MLB | 2024 | regular | 2432 | 2432 | 2024-03-20 | 2024-09-30 |
+| MLB | 2025 | exhibition_spring | 463 | 0 | 2025-02-20 | 2025-03-25 |
+| MLB | 2025 | other_A | 1 | 0 | 2025-07-15 | 2025-07-15 |
+| MLB | 2025 | postseason | 47 | 47 | 2025-09-30 | 2025-11-01 |
+| MLB | 2025 | regular | 2434 | 2434 | 2025-03-18 | 2025-09-28 |
+| MLB | 2026 | exhibition_spring | 479 | 0 | 2026-02-20 | 2026-03-24 |
+| MLB | 2026 | other_A | 1 | 0 | 2026-07-14 | 2026-07-14 |
+| MLB | 2026 | postseason | 40 | 40 | 2026-09-29 | 2026-10-28 |
+| MLB | 2026 | regular | 2430 | 2430 | 2026-03-25 | 2026-09-27 |
+| NCAA_D1 | 2021 | regular | 40 | 40 | 2021-02-20 | 2021-05-30 |
+| NCAA_D1 | 2022 | regular | 101 | 101 | 2022-02-11 | 2022-06-03 |
+| NCAA_D1 | 2023 | exhibition_spring | 2 | 2 | 2023-02-24 | 2023-02-27 |
+| NCAA_D1 | 2023 | other_A | 1 | 1 | 2023-07-07 | 2023-07-07 |
+| NCAA_D1 | 2023 | regular | 141 | 141 | 2023-02-03 | 2023-05-28 |
+| NCAA_D1 | 2024 | exhibition_spring | 2 | 2 | 2024-02-23 | 2024-02-23 |
+| NCAA_D1 | 2024 | other_A | 1 | 1 | 2024-07-12 | 2024-07-12 |
+| NCAA_D1 | 2024 | regular | 167 | 167 | 2024-02-02 | 2025-02-16 |
+| NCAA_D1 | 2025 | exhibition_spring | 1 | 1 | 2025-02-21 | 2025-02-21 |
+| NCAA_D1 | 2025 | other_A | 1 | 1 | 2025-07-11 | 2025-07-11 |
+| NCAA_D1 | 2025 | regular | 177 | 177 | 2025-02-01 | 2025-05-25 |
+| NCAA_D1 | 2026 | exhibition_spring | 2 | 2 | 2026-02-20 | 2026-02-20 |
+| NCAA_D1 | 2026 | other_A | 1 | 1 | 2026-07-10 | 2026-07-10 |
+| NCAA_D1 | 2026 | regular | 205 | 205 | 2026-02-01 | 2026-07-04 |
+| WBC | 2023 | exhibition_spring | 20 | 20 | 2023-03-08 | 2023-03-09 |
+| WBC | 2023 | postseason | 47 | 47 | 2023-03-08 | 2023-03-21 |
+
+## Cross-check, MLB regular season: statsapi schedule vs Retrosheet game logs (same date and same score)
+| season | retrosheet_games | statsapi_final_regular | matched_on_date_and_score | retrosheet_only | statsapi_only |
+|---|---|---|---|---|---|
+| 2021 | 2429 | 2437 | 2428 | 1 | 9 |
+| 2022 | 2430 | 2431 | 2429 | 1 | 2 |
+| 2023 | 2430 | 2437 | 2430 | 0 | 7 |
+| 2024 | 2429 | 2432 | 2429 | 0 | 3 |
+| 2025 | 2430 | 2434 | 2430 | 0 | 4 |
+A second check: for 2025 MLB games present in both, statsapi pitch rows per game equal the Statcast row count in 1,695 of 2,477 games (the rest differ by a few pitches; statsapi carries every pitch event, Statcast omits some).
+
+## Competition summary and gaps
+**Stopped on purpose**: statsapi feed downloads were stopped at the raw/ size cap of 4 GB (RULES_v2 output rule), not by any 403/429. See STOPPED_NOTE.txt.
+
+- **MLB 2021-2026**: schedule, box score, lineups, officials, weather, attendance, duration, plays, pitches for every regular-season and postseason game (feeds saved per table above), Statcast pitch table, Retrosheet 2021-2025 (game logs with umpires and managers, event files), FanGraphs season tables, rosters, coaches, transactions, draft. Spring training/exhibition games: schedule only (no feeds). All-Star games: schedule only.
+- **WBC 2023**: all 47 games from statsapi (leagueId 160) with full feeds; also exhibition games played before it.
+- **Triple-A (International League, Pacific Coast League)**: schedules for all seasons; feeds were downloaded newest season first and **stopped when raw/ reached the 4 GB cap** (about 7,700 of 13,200 games saved: the 2026, 2025, 2024 seasons and part of 2023; see coverage table). The remaining Triple-A games, LMB and the winter leagues have schedules and results only. To continue: raise the cap, rerun `python3 scripts/dl_statsapi.py`, then `scripts/rebuild_all.sh` (Savant raw, 885 MB, could be dropped instead since data/statcast_* holds all of it).
+- **ABL (2020-21 to 2025-26)**, **Caribbean Series**: full feeds saved. ABL 2021-22 was not played (no games listed).
+- **NCAA D1**: statsapi lists only a subset of games (40 in 2021 up to about 200 a season); feeds saved for all listed. ncaa.com, stats.ncaa.org, d1baseball and others are unreachable from this container or RULES_UNKNOWN (SOURCES_TRIED.csv). The Wikipedia College World Series and tournament pages are stored (raw tables in wiki_tables.jsonl.gz) but my series-game parser found no score tables in them, so there is no CWS game table; the first-class source for CWS games is a gap.
+- **Liga Mexicana (LMB)** and winter leagues (LMP, LVBP, LIDOM, LBPRC, AFL): schedules and results for all seasons; feeds queued after Triple-A, saved only where the coverage table shows them.
+- **NPB, KBO, CPBL: no game-level data from any permitted source.** statsapi lists the sports (31, 32) but returns zero games. npb.jp, npb.or.jp, koreabaseball.com, cpbl.com.tw, statiz, mykbostats, baseball.yahoo.co.jp and others: NETWORK_UNREACHABLE (URLError) so RULES_UNKNOWN, refused. What exists: Wikipedia season pages (standings, playoffs) and series game tables (Japan Series, Climax Series, Korean Series, Taiwan Series: score, venue, attendance, duration, line scores) in wiki_series_games.csv and wiki_linescores.csv, and FanGraphs season player tables for KBO and NPB (batting and pitching, standard and advanced). FanGraphs has no CPBL table (404). Regular-season game lists, box scores and play-by-play for these three leagues are a gap; Fox Sports (reserved, not requested) is not known to cover them.
+- **Refused**: baseball-reference.com, cbssports.com, thesportsdb.com (script BLOCKED, GPTBot disallowed). Retrosheet.org, github.com, api.github.com, espn.com, milb.com, ncaa.com and many more were RULES_UNKNOWN or unreachable. No mirrors, proxies or archives were used.
+- Other gaps: Retrosheet is not published for 2026 (TEAM2026 404). statsapi `/stats` player pools are capped (about 750 hitters per MLB season) so use FanGraphs for complete season tables. Umpire/manager per game: officials from feeds; managers only in Retrosheet game logs (2021-2025). Weather and wind come only from feeds (spring, Triple-A and some games lack them).
+- statsapi responses carry the MLBAM copyright notice (terms at gdx.mlb.com/components/copyright.txt, not read); Retrosheet data carries its own notice (see Chadwick README, raw/). Check both before any redistribution. One short period of two simultaneous connections to statsapi.mlb.com happened during early probing (a handful of requests).
+- The unofficial GitHub fork cbwinslow/baseballdatabank (Lahman) was fetched once (Batting.csv only to 2021): not used.
+
+## Files
+data/ tables (gzip above 3 MB, split into _partNN files above 85 MB), raw/ (gzip bodies, hashes in RECEIPTS.csv), SOURCES_TRIED.csv, audit/ (access checks), scripts/ (dl_*.py downloaders, resumable; build_*.py; rebuild_all.sh), table_counts.csv, coverage in data/coverage.csv.

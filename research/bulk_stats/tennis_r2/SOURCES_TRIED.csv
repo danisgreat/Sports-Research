@@ -1,0 +1,20 @@
+competition,host,sample_url,script_answer,http_status,what_it_gives,used_yes_no,reason
+ATP 2021-2026,raw.githubusercontent.com,https://raw.githubusercontent.com/Tennismylife/TML-Database/master/2024.csv,NO_RULES_FILE,200,"ATP tour-level + Davis Cup matches with aces, DFs, serve points, 1st in/won, 2nd won, service games, BP saved/faced, minutes",yes,"complete 2021-2025; 2026 only to Jan (2026.csv + ongoing_tourneys.csv = United Cup, early 250s, AO R128); repository moved to a website"
+ATP+WTA 2021-2026,raw.githubusercontent.com,https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-w-stats-Overview.csv,NO_RULES_FILE,200,"crowd-charted matches: aces, DFs, serve pts, 1st in/won, 2nd in/won, BP faced/saved, return pts won, winners, unforced (per player per match)",yes,"partial sample (~11-18% of WTA tour-level matches per season); CC BY-NC-SA 4.0"
+ATP+WTA,raw.githubusercontent.com,https://raw.githubusercontent.com/JeffSackmann/tennis_atp/master/atp_matches_2023.csv,NO_RULES_FILE,404,,no,"tennis_atp, tennis_wta, tennis_slam_pointbypoint, tennis_pointbypoint all 404"
+WTA,raw.githubusercontent.com,https://raw.githubusercontent.com/Tennismylife/TML-WTA-Database/master/2024.csv,NO_RULES_FILE,404,,no,"guessed WTA counterparts of TML: 404 (no GitHub search available: github.com/api.github.com unreachable)"
+ATP,stats.tennismylife.org,https://stats.tennismylife.org/tennis-match-database,RULES_UNKNOWN,,,no,"refusal (network proxy refuses host); would carry ATP 2026"
+WTA,www.wtatennis.com,https://www.wtatennis.com/tournaments/901/wimbledon/2024/scores,ALLOWED,200,"page shell only; scores and stats load from api.wtatennis.com",no,"no stats in HTML; api.wtatennis.com RULES_UNKNOWN (round one)"
+Tennis Abstract charting,www.tennisabstract.com,https://www.tennisabstract.com/charting/meta.html,ALLOWED,,same Match Charting Project data as the GitHub files,no,"not needed: GitHub files carry the same aggregates"
+Australian Open,www.ausopen.com,https://www.ausopen.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE (proxy 403 no rule allows host)
+Roland Garros,www.rolandgarros.com,https://www.rolandgarros.com/en-us/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+Wimbledon,www.wimbledon.com,https://www.wimbledon.com/en_GB/scores/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+US Open,www.usopen.org,https://www.usopen.org/en_US/scores/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+all,www.itftennis.com,https://www.itftennis.com/en/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+all,www.tennislive.net,https://www.tennislive.net/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+all,www.tennis.com,https://www.tennis.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+all,www.stevegtennis.com,https://www.stevegtennis.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+all,www.coretennis.net,https://www.coretennis.net/,BLOCKED,,,no,robots blocks GPTBot (script reader)
+all,www.tennisstats.com / www.tennis-x.com / www.flashscore.com / www.livesport.com / www.ultimatetennisstatistics.com,https://www.tennisstats.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE / refusal
+all,"www.sofascore.com / www.tennistonic.com / www.espn.com / api.wtatennis.com / www.atptour.com / www.itftennis.com",https://www.sofascore.com/,RULES_UNKNOWN,,,no,refusal (re-audited 6 December 2026 in resume)
+ATP+WTA,raw.githubusercontent.com,https://raw.githubusercontent.com/JeffSackmann/tennis_wta/main/wta_matches_2023.csv,NO_RULES_FILE,404,,no,"re-probed in resume: tennis_wta/tennis_atp (master and main), slam_pointbypoint 404; TML 2026.csv re-checked for updates"

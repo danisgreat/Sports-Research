@@ -1,0 +1,8 @@
+competition,games,attempted,with_1plus_link,with_2_links,searches_used,fetch_routes,pilot_reused_games,note
+Australia NBL,81,12,12,2,0,nbl.com.au sitemap+200 page fetches,0,"12 of 81 attempted; nbl.com.au sitemap (200 items back to 15 Nov) exhausted, 69 earlier games not reachable there; not searched"
+EuroLeague,150,55,28,19,55,,0,"55 of 150 attempted (hit rate about 51%, above the 30% stop threshold after 50 games); next resume row: wiki_EuroLeague_2026-11-05_ldlcasvel_bayernmunich (search refused, shared budget used up), then hapoelibitelaviv_barcelona, fenerbahetarfin_baskonia, anadoluefes_parisbasketball (all 2026-11-05), then 2026-11-04 and older"
+France LNB Elite,74,0,0,0,0,,0,not attempted: WebSearch budget exhausted
+Italy LBA Serie A,56,0,0,0,0,,0,not attempted: WebSearch budget exhausted
+NBA,328,328,310,266,312,,16,"all 328 games attempted (16 pilot reused + 312 searched, one search each); 18 recorded none; 30% stop rule not triggered"
+Spain Liga ACB,72,0,0,0,0,,0,not attempted: WebSearch budget exhausted
+Turkey BSL,71,0,0,0,0,,0,not attempted: WebSearch budget exhausted

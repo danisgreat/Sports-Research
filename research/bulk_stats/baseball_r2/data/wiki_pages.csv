@@ -1,0 +1,222 @@
+competition,season,title,source_url,http_status,bytes,tables
+MLB,2021,2021 Major League Baseball season,https://en.wikipedia.org/wiki/2021_Major_League_Baseball_season,200,1422067,22
+MLB,2021,2021 Major League Baseball postseason,https://en.wikipedia.org/wiki/2021_Major_League_Baseball_postseason,200,285914,10
+MLB,2021,2021 World Series,https://en.wikipedia.org/wiki/2021_World_Series,200,825865,9
+MLB,2021,2021 American League Championship Series,https://en.wikipedia.org/wiki/2021_American_League_Championship_Series,200,445726,8
+MLB,2021,2021 National League Championship Series,https://en.wikipedia.org/wiki/2021_National_League_Championship_Series,200,430734,8
+MLB,2021,2021 American League Division Series,https://en.wikipedia.org/wiki/2021_American_League_Division_Series,200,610407,12
+MLB,2021,2021 National League Division Series,https://en.wikipedia.org/wiki/2021_National_League_Division_Series,200,561731,13
+MLB,2021,2021 American League Wild Card Series,https://en.wikipedia.org/wiki/2021_American_League_Wild_Card_Series,200,378558,1
+MLB,2021,2021 National League Wild Card Series,https://en.wikipedia.org/wiki/2021_National_League_Wild_Card_Series,200,357242,1
+NPB,2021,2021 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2021_Nippon_Professional_Baseball_season,200,221124,12
+NPB,2021,2021 Japan Series,https://en.wikipedia.org/wiki/2021_Japan_Series,200,388554,7
+NPB,2021,2021 Central League Climax Series,https://en.wikipedia.org/wiki/2021_Central_League_Climax_Series,200,334534,7
+NPB,2021,2021 Pacific League Climax Series,https://en.wikipedia.org/wiki/2021_Pacific_League_Climax_Series,200,311921,7
+KBO,2021,2021 KBO League season,https://en.wikipedia.org/wiki/2021_KBO_League_season,200,146218,5
+KBO,2021,2021 Korean Series,https://en.wikipedia.org/wiki/2021_Korean_Series,200,140858,5
+KBO,2021,2021 KBO League postseason,https://en.wikipedia.org/wiki/2021_KBO_League_postseason,404_or_missing,0,0
+CPBL,2021,2021 CPBL season,https://en.wikipedia.org/wiki/2021_CPBL_season,200,204854,10
+CPBL,2021,2021 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2021_Chinese_Professional_Baseball_League_season,200,205292,10
+CPBL,2021,2021 Taiwan Series,https://en.wikipedia.org/wiki/2021_Taiwan_Series,200,205266,10
+ABL,2021,2021–22 Australian Baseball League season,https://en.wikipedia.org/wiki/2021%E2%80%9322_Australian_Baseball_League_season,200,124548,1
+ABL,2021,2021–22 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2021%E2%80%9322_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2021,2021 Mexican League season,https://en.wikipedia.org/wiki/2021_Mexican_League_season,200,345642,27
+LMB,2021,2021 Serie del Rey,https://en.wikipedia.org/wiki/2021_Serie_del_Rey,404_or_missing,0,0
+NCAA,2021,2021 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2021_NCAA_Division_I_baseball_season,200,763351,7
+NCAA,2021,2021 College World Series,https://en.wikipedia.org/wiki/2021_College_World_Series,200,262399,6
+NCAA,2021,2021 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2021_NCAA_Division_I_baseball_tournament,200,794857,9
+AAA,2021,2021 International League season,https://en.wikipedia.org/wiki/2021_International_League_season,404_or_missing,0,0
+AAA,2021,2021 Pacific Coast League season,https://en.wikipedia.org/wiki/2021_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2021,2021 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2021_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2021,2021 Caribbean Series,https://en.wikipedia.org/wiki/2021_Caribbean_Series,200,225360,6
+WINTER,2021,2021–22 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2021%E2%80%9322_Dominican_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2021,2021–22 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2021%E2%80%9322_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2021,2021–22 Mexican Pacific League season,https://en.wikipedia.org/wiki/2021%E2%80%9322_Mexican_Pacific_League_season,200,174897,4
+WINTER,2021,2021–22 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2021%E2%80%9322_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+MLB,2022,2022 Major League Baseball season,https://en.wikipedia.org/wiki/2022_Major_League_Baseball_season,200,1313964,23
+MLB,2022,2022 Major League Baseball postseason,https://en.wikipedia.org/wiki/2022_Major_League_Baseball_postseason,200,461031,12
+MLB,2022,2022 World Series,https://en.wikipedia.org/wiki/2022_World_Series,200,862615,9
+MLB,2022,2022 American League Championship Series,https://en.wikipedia.org/wiki/2022_American_League_Championship_Series,200,396397,6
+MLB,2022,2022 National League Championship Series,https://en.wikipedia.org/wiki/2022_National_League_Championship_Series,200,411281,7
+MLB,2022,2022 American League Division Series,https://en.wikipedia.org/wiki/2022_American_League_Division_Series,200,549504,12
+MLB,2022,2022 National League Division Series,https://en.wikipedia.org/wiki/2022_National_League_Division_Series,200,640452,12
+MLB,2022,2022 American League Wild Card Series,https://en.wikipedia.org/wiki/2022_American_League_Wild_Card_Series,200,478090,8
+MLB,2022,2022 National League Wild Card Series,https://en.wikipedia.org/wiki/2022_National_League_Wild_Card_Series,200,561423,9
+NPB,2022,2022 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2022_Nippon_Professional_Baseball_season,200,219828,9
+NPB,2022,2022 Japan Series,https://en.wikipedia.org/wiki/2022_Japan_Series,200,325957,8
+NPB,2022,2022 Central League Climax Series,https://en.wikipedia.org/wiki/2022_Central_League_Climax_Series,200,258397,8
+NPB,2022,2022 Pacific League Climax Series,https://en.wikipedia.org/wiki/2022_Pacific_League_Climax_Series,200,286042,8
+KBO,2022,2022 KBO League season,https://en.wikipedia.org/wiki/2022_KBO_League_season,200,148329,5
+KBO,2022,2022 Korean Series,https://en.wikipedia.org/wiki/2022_Korean_Series,200,144211,7
+KBO,2022,2022 KBO League postseason,https://en.wikipedia.org/wiki/2022_KBO_League_postseason,404_or_missing,0,0
+CPBL,2022,2022 CPBL season,https://en.wikipedia.org/wiki/2022_CPBL_season,200,140978,7
+CPBL,2022,2022 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2022_Chinese_Professional_Baseball_League_season,200,141417,7
+CPBL,2022,2022 Taiwan Series,https://en.wikipedia.org/wiki/2022_Taiwan_Series,404_or_missing,0,0
+ABL,2022,2022–23 Australian Baseball League season,https://en.wikipedia.org/wiki/2022%E2%80%9323_Australian_Baseball_League_season,200,211178,7
+ABL,2022,2022–23 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2022%E2%80%9323_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2022,2022 Mexican League season,https://en.wikipedia.org/wiki/2022_Mexican_League_season,200,297762,25
+LMB,2022,2022 Serie del Rey,https://en.wikipedia.org/wiki/2022_Serie_del_Rey,404_or_missing,0,0
+NCAA,2022,2022 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2022_NCAA_Division_I_baseball_season,200,795770,2
+NCAA,2022,2022 College World Series,https://en.wikipedia.org/wiki/2022_College_World_Series,200,52083,0
+NCAA,2022,2022 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2022_NCAA_Division_I_baseball_tournament,200,717816,8
+AAA,2022,2022 International League season,https://en.wikipedia.org/wiki/2022_International_League_season,404_or_missing,0,0
+AAA,2022,2022 Pacific Coast League season,https://en.wikipedia.org/wiki/2022_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2022,2022 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2022_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2022,2022 Caribbean Series,https://en.wikipedia.org/wiki/2022_Caribbean_Series,200,217168,6
+WINTER,2022,2022–23 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2022%E2%80%9323_Dominican_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2022,2022–23 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2022%E2%80%9323_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2022,2022–23 Mexican Pacific League season,https://en.wikipedia.org/wiki/2022%E2%80%9323_Mexican_Pacific_League_season,200,173245,4
+WINTER,2022,2022–23 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2022%E2%80%9323_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+MLB,2023,2023 Major League Baseball season,https://en.wikipedia.org/wiki/2023_Major_League_Baseball_season,200,1501572,24
+MLB,2023,2023 Major League Baseball postseason,https://en.wikipedia.org/wiki/2023_Major_League_Baseball_postseason,200,511864,12
+MLB,2023,2023 World Series,https://en.wikipedia.org/wiki/2023_World_Series,200,716850,8
+MLB,2023,2023 American League Championship Series,https://en.wikipedia.org/wiki/2023_American_League_Championship_Series,200,454310,9
+MLB,2023,2023 National League Championship Series,https://en.wikipedia.org/wiki/2023_National_League_Championship_Series,200,444841,9
+MLB,2023,2023 American League Division Series,https://en.wikipedia.org/wiki/2023_American_League_Division_Series,200,523459,11
+MLB,2023,2023 National League Division Series,https://en.wikipedia.org/wiki/2023_National_League_Division_Series,200,564521,11
+MLB,2023,2023 American League Wild Card Series,https://en.wikipedia.org/wiki/2023_American_League_Wild_Card_Series,200,504548,8
+MLB,2023,2023 National League Wild Card Series,https://en.wikipedia.org/wiki/2023_National_League_Wild_Card_Series,200,437297,8
+NPB,2023,2023 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2023_Nippon_Professional_Baseball_season,200,211022,9
+NPB,2023,2023 Japan Series,https://en.wikipedia.org/wiki/2023_Japan_Series,200,473227,8
+NPB,2023,2023 Central League Climax Series,https://en.wikipedia.org/wiki/2023_Central_League_Climax_Series,200,257888,7
+NPB,2023,2023 Pacific League Climax Series,https://en.wikipedia.org/wiki/2023_Pacific_League_Climax_Series,200,310797,9
+KBO,2023,2023 KBO League season,https://en.wikipedia.org/wiki/2023_KBO_League_season,200,172187,7
+KBO,2023,2023 Korean Series,https://en.wikipedia.org/wiki/2023_Korean_Series,200,151263,6
+KBO,2023,2023 KBO League postseason,https://en.wikipedia.org/wiki/2023_KBO_League_postseason,404_or_missing,0,0
+CPBL,2023,2023 CPBL season,https://en.wikipedia.org/wiki/2023_CPBL_season,200,144876,5
+CPBL,2023,2023 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2023_Chinese_Professional_Baseball_League_season,200,145320,5
+CPBL,2023,2023 Taiwan Series,https://en.wikipedia.org/wiki/2023_Taiwan_Series,404_or_missing,0,0
+ABL,2023,2023–24 Australian Baseball League season,https://en.wikipedia.org/wiki/2023%E2%80%9324_Australian_Baseball_League_season,200,179283,6
+ABL,2023,2023–24 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2023%E2%80%9324_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2023,2023 Mexican League season,https://en.wikipedia.org/wiki/2023_Mexican_League_season,200,296289,24
+LMB,2023,2023 Serie del Rey,https://en.wikipedia.org/wiki/2023_Serie_del_Rey,404_or_missing,0,0
+NCAA,2023,2023 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2023_NCAA_Division_I_baseball_season,200,985266,3
+NCAA,2023,2023 College World Series,https://en.wikipedia.org/wiki/2023_College_World_Series,200,52103,0
+NCAA,2023,2023 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2023_NCAA_Division_I_baseball_tournament,200,759526,9
+AAA,2023,2023 International League season,https://en.wikipedia.org/wiki/2023_International_League_season,404_or_missing,0,0
+AAA,2023,2023 Pacific Coast League season,https://en.wikipedia.org/wiki/2023_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2023,2023 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2023_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2023,2023 Caribbean Series,https://en.wikipedia.org/wiki/2023_Caribbean_Series,200,309563,7
+WINTER,2023,2023–24 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2023%E2%80%9324_Dominican_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2023,2023–24 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2023%E2%80%9324_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2023,2023–24 Mexican Pacific League season,https://en.wikipedia.org/wiki/2023%E2%80%9324_Mexican_Pacific_League_season,404_or_missing,0,0
+WINTER,2023,2023–24 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2023%E2%80%9324_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+MLB,2024,2024 Major League Baseball season,https://en.wikipedia.org/wiki/2024_Major_League_Baseball_season,200,1253569,22
+MLB,2024,2024 Major League Baseball postseason,https://en.wikipedia.org/wiki/2024_Major_League_Baseball_postseason,200,486964,12
+MLB,2024,2024 World Series,https://en.wikipedia.org/wiki/2024_World_Series,200,985110,8
+MLB,2024,2024 American League Championship Series,https://en.wikipedia.org/wiki/2024_American_League_Championship_Series,200,423088,7
+MLB,2024,2024 National League Championship Series,https://en.wikipedia.org/wiki/2024_National_League_Championship_Series,200,462358,8
+MLB,2024,2024 American League Division Series,https://en.wikipedia.org/wiki/2024_American_League_Division_Series,200,556244,13
+MLB,2024,2024 National League Division Series,https://en.wikipedia.org/wiki/2024_National_League_Division_Series,200,634073,13
+MLB,2024,2024 American League Wild Card Series,https://en.wikipedia.org/wiki/2024_American_League_Wild_Card_Series,200,516964,8
+MLB,2024,2024 National League Wild Card Series,https://en.wikipedia.org/wiki/2024_National_League_Wild_Card_Series,200,484511,9
+NPB,2024,2024 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2024_Nippon_Professional_Baseball_season,200,243012,11
+NPB,2024,2024 Japan Series,https://en.wikipedia.org/wiki/2024_Japan_Series,200,523040,8
+NPB,2024,2024 Central League Climax Series,https://en.wikipedia.org/wiki/2024_Central_League_Climax_Series,200,448047,10
+NPB,2024,2024 Pacific League Climax Series,https://en.wikipedia.org/wiki/2024_Pacific_League_Climax_Series,200,415187,8
+KBO,2024,2024 KBO League season,https://en.wikipedia.org/wiki/2024_KBO_League_season,200,230999,13
+KBO,2024,2024 Korean Series,https://en.wikipedia.org/wiki/2024_Korean_Series,200,161903,6
+KBO,2024,2024 KBO League postseason,https://en.wikipedia.org/wiki/2024_KBO_League_postseason,404_or_missing,0,0
+CPBL,2024,2024 CPBL season,https://en.wikipedia.org/wiki/2024_CPBL_season,200,146940,6
+CPBL,2024,2024 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2024_Chinese_Professional_Baseball_League_season,200,147008,6
+CPBL,2024,2024 Taiwan Series,https://en.wikipedia.org/wiki/2024_Taiwan_Series,404_or_missing,0,0
+ABL,2024,2024–25 Australian Baseball League season,https://en.wikipedia.org/wiki/2024%E2%80%9325_Australian_Baseball_League_season,200,176714,5
+ABL,2024,2024–25 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2024%E2%80%9325_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2024,2024 Mexican League season,https://en.wikipedia.org/wiki/2024_Mexican_League_season,200,310792,22
+LMB,2024,2024 Serie del Rey,https://en.wikipedia.org/wiki/2024_Serie_del_Rey,404_or_missing,0,0
+NCAA,2024,2024 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2024_NCAA_Division_I_baseball_season,200,1051434,8
+NCAA,2024,2024 College World Series,https://en.wikipedia.org/wiki/2024_College_World_Series,200,52361,0
+NCAA,2024,2024 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2024_NCAA_Division_I_baseball_tournament,200,720330,10
+AAA,2024,2024 International League season,https://en.wikipedia.org/wiki/2024_International_League_season,404_or_missing,0,0
+AAA,2024,2024 Pacific Coast League season,https://en.wikipedia.org/wiki/2024_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2024,2024 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2024_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2024,2024 Caribbean Series,https://en.wikipedia.org/wiki/2024_Caribbean_Series,200,335629,9
+WINTER,2024,2024–25 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2024%E2%80%9325_Dominican_Professional_Baseball_League_season,200,507556,30
+WINTER,2024,2024–25 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2024%E2%80%9325_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2024,2024–25 Mexican Pacific League season,https://en.wikipedia.org/wiki/2024%E2%80%9325_Mexican_Pacific_League_season,200,260370,8
+WINTER,2024,2024–25 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2024%E2%80%9325_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+MLB,2025,2025 Major League Baseball season,https://en.wikipedia.org/wiki/2025_Major_League_Baseball_season,200,1503343,23
+MLB,2025,2025 Major League Baseball postseason,https://en.wikipedia.org/wiki/2025_Major_League_Baseball_postseason,200,572603,11
+MLB,2025,2025 World Series,https://en.wikipedia.org/wiki/2025_World_Series,200,1113121,10
+MLB,2025,2025 American League Championship Series,https://en.wikipedia.org/wiki/2025_American_League_Championship_Series,200,477400,9
+MLB,2025,2025 National League Championship Series,https://en.wikipedia.org/wiki/2025_National_League_Championship_Series,200,414026,6
+MLB,2025,2025 American League Division Series,https://en.wikipedia.org/wiki/2025_American_League_Division_Series,200,641137,13
+MLB,2025,2025 National League Division Series,https://en.wikipedia.org/wiki/2025_National_League_Division_Series,200,623375,13
+MLB,2025,2025 American League Wild Card Series,https://en.wikipedia.org/wiki/2025_American_League_Wild_Card_Series,200,623462,10
+MLB,2025,2025 National League Wild Card Series,https://en.wikipedia.org/wiki/2025_National_League_Wild_Card_Series,200,597254,9
+NPB,2025,2025 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2025_Nippon_Professional_Baseball_season,200,345299,15
+NPB,2025,2025 Japan Series,https://en.wikipedia.org/wiki/2025_Japan_Series,200,460855,7
+NPB,2025,2025 Central League Climax Series,https://en.wikipedia.org/wiki/2025_Central_League_Climax_Series,200,429748,7
+NPB,2025,2025 Pacific League Climax Series,https://en.wikipedia.org/wiki/2025_Pacific_League_Climax_Series,200,477889,10
+KBO,2025,2025 KBO League season,https://en.wikipedia.org/wiki/2025_KBO_League_season,200,296421,13
+KBO,2025,2025 Korean Series,https://en.wikipedia.org/wiki/2025_Korean_Series,200,152721,6
+KBO,2025,2025 KBO League postseason,https://en.wikipedia.org/wiki/2025_KBO_League_postseason,404_or_missing,0,0
+CPBL,2025,2025 CPBL season,https://en.wikipedia.org/wiki/2025_CPBL_season,200,146392,5
+CPBL,2025,2025 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2025_Chinese_Professional_Baseball_League_season,200,146829,5
+CPBL,2025,2025 Taiwan Series,https://en.wikipedia.org/wiki/2025_Taiwan_Series,404_or_missing,0,0
+ABL,2025,2025–26 Australian Baseball League season,https://en.wikipedia.org/wiki/2025%E2%80%9326_Australian_Baseball_League_season,200,162958,5
+ABL,2025,2025–26 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2025%E2%80%9326_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2025,2025 Mexican League season,https://en.wikipedia.org/wiki/2025_Mexican_League_season,200,231384,6
+LMB,2025,2025 Serie del Rey,https://en.wikipedia.org/wiki/2025_Serie_del_Rey,404_or_missing,0,0
+NCAA,2025,2025 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2025_NCAA_Division_I_baseball_season,200,927015,13
+NCAA,2025,2025 College World Series,https://en.wikipedia.org/wiki/2025_College_World_Series,200,727300,9
+NCAA,2025,2025 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2025_NCAA_Division_I_baseball_tournament,200,726721,9
+AAA,2025,2025 International League season,https://en.wikipedia.org/wiki/2025_International_League_season,200,134753,3
+AAA,2025,2025 Pacific Coast League season,https://en.wikipedia.org/wiki/2025_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2025,2025 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2025_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2025,2025 Caribbean Series,https://en.wikipedia.org/wiki/2025_Caribbean_Series,200,327984,10
+WINTER,2025,2025–26 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2025%E2%80%9326_Dominican_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2025,2025–26 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2025%E2%80%9326_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2025,2025–26 Mexican Pacific League season,https://en.wikipedia.org/wiki/2025%E2%80%9326_Mexican_Pacific_League_season,200,268704,8
+WINTER,2025,2025–26 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2025%E2%80%9326_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+MLB,2026,2026 Major League Baseball season,https://en.wikipedia.org/wiki/2026_Major_League_Baseball_season,200,1301878,23
+MLB,2026,2026 Major League Baseball postseason,https://en.wikipedia.org/wiki/2026_Major_League_Baseball_postseason,200,453334,11
+MLB,2026,2026 World Series,https://en.wikipedia.org/wiki/2026_World_Series,200,761543,8
+MLB,2026,2026 American League Championship Series,https://en.wikipedia.org/wiki/2026_American_League_Championship_Series,200,380957,8
+MLB,2026,2026 National League Championship Series,https://en.wikipedia.org/wiki/2026_National_League_Championship_Series,200,443544,6
+MLB,2026,2026 American League Division Series,https://en.wikipedia.org/wiki/2026_American_League_Division_Series,200,565967,12
+MLB,2026,2026 National League Division Series,https://en.wikipedia.org/wiki/2026_National_League_Division_Series,200,636131,12
+MLB,2026,2026 American League Wild Card Series,https://en.wikipedia.org/wiki/2026_American_League_Wild_Card_Series,200,575480,8
+MLB,2026,2026 National League Wild Card Series,https://en.wikipedia.org/wiki/2026_National_League_Wild_Card_Series,200,584417,9
+NPB,2026,2026 Nippon Professional Baseball season,https://en.wikipedia.org/wiki/2026_Nippon_Professional_Baseball_season,200,226992,8
+NPB,2026,2026 Japan Series,https://en.wikipedia.org/wiki/2026_Japan_Series,200,324523,6
+NPB,2026,2026 Central League Climax Series,https://en.wikipedia.org/wiki/2026_Central_League_Climax_Series,200,355430,8
+NPB,2026,2026 Pacific League Climax Series,https://en.wikipedia.org/wiki/2026_Pacific_League_Climax_Series,200,303545,8
+KBO,2026,2026 KBO League season,https://en.wikipedia.org/wiki/2026_KBO_League_season,200,578826,18
+KBO,2026,2026 Korean Series,https://en.wikipedia.org/wiki/2026_Korean_Series,200,184147,6
+KBO,2026,2026 KBO League postseason,https://en.wikipedia.org/wiki/2026_KBO_League_postseason,404_or_missing,0,0
+CPBL,2026,2026 CPBL season,https://en.wikipedia.org/wiki/2026_CPBL_season,404_or_missing,0,0
+CPBL,2026,2026 Chinese Professional Baseball League season,https://en.wikipedia.org/wiki/2026_Chinese_Professional_Baseball_League_season,404_or_missing,0,0
+CPBL,2026,2026 Taiwan Series,https://en.wikipedia.org/wiki/2026_Taiwan_Series,404_or_missing,0,0
+ABL,2026,2026–27 Australian Baseball League season,https://en.wikipedia.org/wiki/2026%E2%80%9327_Australian_Baseball_League_season,200,143729,2
+ABL,2026,2026–27 Australian Baseball League postseason,https://en.wikipedia.org/wiki/2026%E2%80%9327_Australian_Baseball_League_postseason,404_or_missing,0,0
+LMB,2026,2026 Mexican League season,https://en.wikipedia.org/wiki/2026_Mexican_League_season,404_or_missing,0,0
+LMB,2026,2026 Serie del Rey,https://en.wikipedia.org/wiki/2026_Serie_del_Rey,404_or_missing,0,0
+NCAA,2026,2026 NCAA Division I baseball season,https://en.wikipedia.org/wiki/2026_NCAA_Division_I_baseball_season,200,868757,9
+NCAA,2026,2026 College World Series,https://en.wikipedia.org/wiki/2026_College_World_Series,200,734799,10
+NCAA,2026,2026 NCAA Division I baseball tournament,https://en.wikipedia.org/wiki/2026_NCAA_Division_I_baseball_tournament,200,734217,10
+AAA,2026,2026 International League season,https://en.wikipedia.org/wiki/2026_International_League_season,404_or_missing,0,0
+AAA,2026,2026 Pacific Coast League season,https://en.wikipedia.org/wiki/2026_Pacific_Coast_League_season,404_or_missing,0,0
+AAA,2026,2026 Triple-A Final Stretch,https://en.wikipedia.org/wiki/2026_Triple-A_Final_Stretch,404_or_missing,0,0
+WINTER,2026,2026 Caribbean Series,https://en.wikipedia.org/wiki/2026_Caribbean_Series,200,241394,8
+WINTER,2026,2026–27 Dominican Professional Baseball League season,https://en.wikipedia.org/wiki/2026%E2%80%9327_Dominican_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2026,2026–27 Venezuelan Professional Baseball League season,https://en.wikipedia.org/wiki/2026%E2%80%9327_Venezuelan_Professional_Baseball_League_season,404_or_missing,0,0
+WINTER,2026,2026–27 Mexican Pacific League season,https://en.wikipedia.org/wiki/2026%E2%80%9327_Mexican_Pacific_League_season,404_or_missing,0,0
+WINTER,2026,2026–27 Puerto Rican Professional Baseball League season,https://en.wikipedia.org/wiki/2026%E2%80%9327_Puerto_Rican_Professional_Baseball_League_season,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic,200,919222,24
+WBC,2023,2023 World Baseball Classic – Pool A,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_%E2%80%93_Pool_A,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic – Pool B,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_%E2%80%93_Pool_B,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic – Pool C,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_%E2%80%93_Pool_C,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic – Pool D,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_%E2%80%93_Pool_D,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic – Final,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_%E2%80%93_Final,404_or_missing,0,0
+WBC,2023,2023 World Baseball Classic knockout stage,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_knockout_stage,200,289890,10
+WBC,2023,2023 World Baseball Classic Qualifiers,https://en.wikipedia.org/wiki/2023_World_Baseball_Classic_Qualifiers,404_or_missing,0,0
+MLB,0,Major League Baseball,https://en.wikipedia.org/wiki/Major_League_Baseball,200,1716970,2
+NPB,0,Nippon Professional Baseball,https://en.wikipedia.org/wiki/Nippon_Professional_Baseball,200,741763,8
+KBO,0,KBO League,https://en.wikipedia.org/wiki/KBO_League,200,410035,4
+CPBL,0,Chinese Professional Baseball League,https://en.wikipedia.org/wiki/Chinese_Professional_Baseball_League,200,351044,4
+ABL,0,Australian Baseball League,https://en.wikipedia.org/wiki/Australian_Baseball_League,200,624002,9
+LMB,0,Mexican League,https://en.wikipedia.org/wiki/Mexican_League,200,51769,0
+AAA,0,International League,https://en.wikipedia.org/wiki/International_League,200,514539,2
+AAA,0,Pacific Coast League,https://en.wikipedia.org/wiki/Pacific_Coast_League,200,382582,1
+WBC,2026,2026 World Baseball Classic,https://en.wikipedia.org/wiki/2026_World_Baseball_Classic,200,1359503,23

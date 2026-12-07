@@ -10,6 +10,8 @@ Tables over 3 MB are gzipped (`*.csv.gz`; pandas reads them directly).
 These tables are research data. Nothing here enters the data packs, the reference or RANK-v6 by itself; the learning-store
 refreshes of 6 December are recorded separately under `research/verified_history/`.
 
+Round two (basketball, baseball, Fox Sports box scores, more soccer, rugby, hockey and tennis, and the post-match report index) is in [ROUND2.md](ROUND2.md).
+
 ## Rules every download followed
 
 - **Free sources only**; no login, key, trial or payment.

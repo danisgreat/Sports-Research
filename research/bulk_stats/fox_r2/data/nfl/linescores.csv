@@ -1,0 +1,73 @@
+competition,season,game_id,team,side,kind,period,value,source_url
+NFL,2026,11037,CAROLINA PANTHERS,away,score,1,0,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,CAROLINA PANTHERS,away,score,2,17,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,CAROLINA PANTHERS,away,score,3,0,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,CAROLINA PANTHERS,away,score,4,16,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,CAROLINA PANTHERS,away,score,T,33,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,ARIZONA CARDINALS,home,score,1,0,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,ARIZONA CARDINALS,home,score,2,17,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,ARIZONA CARDINALS,home,score,3,3,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,ARIZONA CARDINALS,home,score,4,10,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2026,11037,ARIZONA CARDINALS,home,score,T,30,https://www.foxsports.com/nfl/hof-carolina-panthers-vs-arizona-cardinals-aug-06-2026-game-boxscore-11037
+NFL,2025,10708,PHILADELPHIA EAGLES,away,score,1,0,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,PHILADELPHIA EAGLES,away,score,2,0,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,PHILADELPHIA EAGLES,away,score,3,3,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,PHILADELPHIA EAGLES,away,score,4,7,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,PHILADELPHIA EAGLES,away,score,T,10,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,GREEN BAY PACKERS,home,score,1,0,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,GREEN BAY PACKERS,home,score,2,0,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,GREEN BAY PACKERS,home,score,3,0,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,GREEN BAY PACKERS,home,score,4,7,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10708,GREEN BAY PACKERS,home,score,T,7,https://www.foxsports.com/nfl/week-10-philadelphia-eagles-vs-green-bay-packers-nov-10-2025-game-boxscore-10708
+NFL,2025,10707,DENVER BRONCOS,away,score,1,3,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,DENVER BRONCOS,away,score,2,3,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,DENVER BRONCOS,away,score,3,7,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,DENVER BRONCOS,away,score,4,7,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,DENVER BRONCOS,away,score,T,20,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,KANSAS CITY CHIEFS,home,score,1,0,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,KANSAS CITY CHIEFS,home,score,2,7,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,KANSAS CITY CHIEFS,home,score,3,3,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,KANSAS CITY CHIEFS,home,score,4,3,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2025,10707,KANSAS CITY CHIEFS,home,score,T,13,https://www.foxsports.com/nfl/week-17-denver-broncos-vs-kansas-city-chiefs-dec-25-2025-game-boxscore-10707
+NFL,2024,10378,HOUSTON TEXANS,away,score,1,7,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,HOUSTON TEXANS,away,score,2,10,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,HOUSTON TEXANS,away,score,3,0,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,HOUSTON TEXANS,away,score,4,0,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,HOUSTON TEXANS,away,score,T,17,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,CHICAGO BEARS,home,score,1,0,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,CHICAGO BEARS,home,score,2,14,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,CHICAGO BEARS,home,score,3,7,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,CHICAGO BEARS,home,score,4,0,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2024,10378,CHICAGO BEARS,home,score,T,21,https://www.foxsports.com/nfl/preseason-week-1-houston-texans-vs-chicago-bears-aug-01-2024-game-boxscore-10378
+NFL,2023,10048,BUFFALO BILLS,away,score,1,3,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,BUFFALO BILLS,away,score,2,10,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,BUFFALO BILLS,away,score,3,0,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,BUFFALO BILLS,away,score,4,3,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,BUFFALO BILLS,away,score,OT,0,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,BUFFALO BILLS,away,score,T,16,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,1,0,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,2,3,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,3,3,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,4,10,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,OT,6,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2023,10048,NEW YORK JETS,home,score,T,22,https://www.foxsports.com/nfl/week-1-buffalo-bills-vs-new-york-jets-sep-11-2023-game-boxscore-10048
+NFL,2022,9718,TAMPA BAY BUCCANEERS,away,score,1,0,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,TAMPA BAY BUCCANEERS,away,score,2,0,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,TAMPA BAY BUCCANEERS,away,score,3,3,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,TAMPA BAY BUCCANEERS,away,score,4,17,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,TAMPA BAY BUCCANEERS,away,score,T,20,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,NEW ORLEANS SAINTS,home,score,1,3,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,NEW ORLEANS SAINTS,home,score,2,0,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,NEW ORLEANS SAINTS,home,score,3,0,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,NEW ORLEANS SAINTS,home,score,4,7,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2022,9718,NEW ORLEANS SAINTS,home,score,T,10,https://www.foxsports.com/nfl/week-2-tampa-bay-buccaneers-vs-new-orleans-saints-sep-18-2022-game-boxscore-9718
+NFL,2021,9400,CAROLINA PANTHERS,away,score,1,7,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,CAROLINA PANTHERS,away,score,2,0,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,CAROLINA PANTHERS,away,score,3,7,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,CAROLINA PANTHERS,away,score,4,10,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,CAROLINA PANTHERS,away,score,T,24,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,HOUSTON TEXANS,home,score,1,0,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,HOUSTON TEXANS,home,score,2,6,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,HOUSTON TEXANS,home,score,3,0,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,HOUSTON TEXANS,home,score,4,3,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400
+NFL,2021,9400,HOUSTON TEXANS,home,score,T,9,https://www.foxsports.com/nfl/week-3-carolina-panthers-vs-houston-texans-sep-23-2021-game-boxscore-9400

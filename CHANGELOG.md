@@ -1,5 +1,13 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 7 December 2026 — bulk statistics round two (owner request; no version change)
+
+Owner: more leagues and games, baseball, basketball, and post-match reports. [Index](research/bulk_stats/ROUND2.md).
+- `research/bulk_stats/*_r2/`: baseball (MLB Stats API, Retrosheet, FanGraphs), Fox Sports box scores (NBA, NHL, MLB, NFL, partial),
+  11v11 soccer line-ups, NBL, hockey, rugby, CFL and tennis match statistics from sources whose rules allow scripted reading.
+- `research/bulk_stats/reports_r2/`: 7,711 post-match report links (link and metadata only, up to two per game, partial coverage).
+- Baseball pitch-level tables are left out of this commit (size). FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 6 December 2026 — fixing why the picks lost: reporting rule, current history, country-named leagues (owner requests; no version change)
 
 Owner: "fix the problems you found so the picks improve". [Record](research/verification/framework_change_2026-12-06-1/IMPLEMENTATION.md).

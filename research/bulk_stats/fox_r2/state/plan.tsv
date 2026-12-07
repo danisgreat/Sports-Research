@@ -1,0 +1,48 @@
+sb_dates	nba	2026-10-20	2026-12-05
+sb_dates	nhl	2026-10-06	2026-12-05
+sb_dates	mlb	2026-03-25	2026-11-05
+sb_weeks	nfl	reg	1	13	2026-12-05
+sb_dates	soccer	2026-08-01	2026-12-05	premier-league
+sb_dates	soccer	2026-08-01	2026-12-05	bundesliga
+sb_dates	soccer	2026-08-01	2026-12-05	la-liga
+sb_dates	soccer	2026-08-01	2026-12-05	serie-a
+sb_dates	nba	2025-10-21	2026-06-25
+sb_dates	nhl	2025-10-04	2026-06-30
+sb_dates	mlb	2025-03-18	2025-11-02
+ids	nfl	10708	11037
+sb_dates	soccer	2025-08-01	2026-06-01	premier-league
+sb_dates	soccer	2025-08-01	2026-06-01	bundesliga
+sb_dates	soccer	2025-08-01	2026-06-01	la-liga
+sb_dates	soccer	2025-08-01	2026-06-01	serie-a
+sb_dates	nba	2024-10-22	2025-06-24
+sb_dates	nhl	2024-10-04	2025-06-25
+sb_dates	mlb	2024-03-20	2024-10-31
+ids	nfl	10378	10707
+sb_dates	soccer	2024-08-01	2025-06-01	premier-league
+sb_dates	soccer	2024-08-01	2025-06-01	bundesliga
+sb_dates	soccer	2024-08-01	2025-06-01	la-liga
+sb_dates	soccer	2024-08-01	2025-06-01	serie-a
+sb_dates	nba	2023-10-24	2024-06-23
+sb_dates	nhl	2023-10-10	2024-06-26
+sb_dates	mlb	2023-03-30	2023-11-02
+ids	nfl	10048	10377
+sb_dates	soccer	2023-08-01	2024-06-01	premier-league
+sb_dates	soccer	2023-08-01	2024-06-01	bundesliga
+sb_dates	soccer	2023-08-01	2024-06-01	la-liga
+sb_dates	soccer	2023-08-01	2024-06-01	serie-a
+sb_dates	nba	2022-10-18	2023-06-20
+sb_dates	nhl	2022-10-07	2023-06-14
+sb_dates	mlb	2022-04-07	2022-11-06
+ids	nfl	9718	10047
+sb_dates	soccer	2022-08-01	2023-06-30	premier-league
+sb_dates	soccer	2022-08-01	2023-06-30	bundesliga
+sb_dates	soccer	2022-08-01	2023-06-30	la-liga
+sb_dates	soccer	2022-08-01	2023-06-30	serie-a
+sb_dates	nba	2021-10-19	2022-06-18
+sb_dates	nhl	2021-10-12	2022-06-27
+sb_dates	mlb	2021-04-01	2021-11-03
+ids	nfl	9340	9717
+sb_dates	soccer	2021-08-01	2022-06-01	premier-league
+sb_dates	soccer	2021-08-01	2022-06-01	bundesliga
+sb_dates	soccer	2021-08-01	2022-06-01	la-liga
+sb_dates	soccer	2021-08-01	2022-06-01	serie-a

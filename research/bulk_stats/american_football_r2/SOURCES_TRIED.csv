@@ -1,0 +1,18 @@
+competition,host,sample_url,script_answer,http_status,what_it_gives,used_yes_no,reason
+CFL,en.wikipedia.org,https://en.wikipedia.org/wiki/2024_Toronto_Argonauts_season,ALLOWED,200,"team-season schedule tables (date, kickoff, opponent, score, venue, attendance) for pre/regular/post-season; infobox head coach; coaching staff; end-of-season roster",yes,"54 team-season pages; each game seen from both teams' pages and cross-checked"
+CFL,en.wikipedia.org,https://en.wikipedia.org/wiki/111th_Grey_Cup,ALLOWED,200,"Grey Cup line score by quarter, individual passing/rushing/receiving/defence/kicking stats, officials",yes,6 Grey Cups 2021-2026
+CFL,en.wikipedia.org,https://en.wikipedia.org/wiki/2024_CFL_season,ALLOWED,200,"standings, awards, all-CFL teams; no game list",fetched only,game list is on team-season pages
+CFL,www.cfl.ca,https://www.cfl.ca/games/,RULES_UNKNOWN,,"official box scores, officials",no,NETWORK_UNREACHABLE (proxy: no rule allows host)
+CFL,api.cfl.ca,https://api.cfl.ca/v1/games/2024,RULES_UNKNOWN,,"stats API (requires a key anyway)",no,NETWORK_UNREACHABLE; key-gated (rule 1)
+CFL,echo.pims.cfl.ca,https://echo.pims.cfl.ca/api/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+CFL,cfldb.ca / www.cfldb.ca / stats.cfldb.ca,https://cfldb.ca/,RULES_UNKNOWN,,"historical box scores",no,NETWORK_UNREACHABLE
+CFL,www.3downnation.com,https://www.3downnation.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+CFL,www.tsn.ca,https://www.tsn.ca/cfl,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE
+NFL draft,en.wikipedia.org,https://en.wikipedia.org/wiki/2025_NFL_draft,ALLOWED,200,"every pick: round, pick, team, player, position, college",yes,2023-2026
+NFL rosters,en.wikipedia.org,https://en.wikipedia.org/wiki/2023_Kansas_City_Chiefs_season,ALLOWED,200,"final roster (season end; 2026 = current roster at retrieval), infobox head coach",yes,192 team-season pages
+NFL,www.nfl.com,https://www.nfl.com/teams/kansas-city-chiefs/roster,ALLOWED,,current roster only,no,"current season only; round one noted NFL terms restrict automated harvesting; Wikipedia covers all seasons"
+NFL,raw.githubusercontent.com,https://raw.githubusercontent.com/nflverse/nfldata/master/data/draft_picks.csv,NO_RULES_FILE,200,draft picks,cross-check only,"ends with 2024 (2023 partial) as round one found"
+NFL,www.pro-football-reference.com / www.footballdb.com / www.drafthistory.com / www.spotrac.com / overthecap.com / www.prosportstransactions.com / www.thehuddle.com,https://www.pro-football-reference.com/,RULES_UNKNOWN,,,no,NETWORK_UNREACHABLE / refusal
+NFL,www.cbssports.com,https://www.cbssports.com/nfl/,BLOCKED,,,no,robots blocks GPTBot (script reader)
+NFL,github.com / api.github.com,https://github.com/,RULES_UNKNOWN,,nflverse release files,no,refusal (and owner rules refuse nflverse releases)
+CFL,"www.cfl.ca / www.espn.com / www.sports-reference.com / www.bbc.com",https://www.cfl.ca/,RULES_UNKNOWN,,,no,refusal (re-audited 6 December 2026 in resume)

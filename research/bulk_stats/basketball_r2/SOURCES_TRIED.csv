@@ -1,0 +1,11 @@
+competition,host,sample_url,script_answer,http_status,what_it_gives,used_yes_no,reason
+NBL,www.fancrew.com.au,/games/<slug>,ALLOWED,200,final score; team and player box; starters; +/-,yes,sc and ratings (fantasy) nulled by name before storage
+NBL,www.nbl.com.au,/fixture,ALLOWED,404,client-rendered shell,no,no data in HTML
+NBL,www.statmuse.com,/euroleague,ALLOWED,404,none for EuroLeague,no,no coverage
+EL/EC/ACB/BSL/LBA/BBL/LNB/CBA/BCL,en.wikipedia.org,season pages,ALLOWED,200,results grids; basketballbox with quarters and attendance and officials,yes,main source for results
+EL/LNB,basketball.eurobasket.com,schedule and boxScores,ALLOWED,200,schedule text obfuscated; box scores need subscription,no,subscription wall and terms forbid copying (rule 1)
+LNB,lnb.fr,/fr/calendar,ALLOWED,200,client-rendered; data from api-prod.lnb.fr,no,api-prod.lnb.fr RULES_UNKNOWN
+all,euroleague.net/euroleaguebasketball.net/api-live/live.euroleague.net/acb.com/tbf.org.tr/legabasket.it/easycredit-bbl.de/bbl.de/championsleague.basketball/cba.net.cn/realgm/proballers/flashscore/sofascore/fiba.basketball/fibalivestats/espn.com/eurohoops/github.com/api.github.com/kaggle,none,RULES_UNKNOWN,,none,no,refusal
+all,www.basketball-reference.com,,BLOCKED,,,no,BLOCKED for script
+all,www.thesportsdb.com,,BLOCKED,,,no,BLOCKED for script
+all,raw.githubusercontent.com,,NO_RULES_FILE,,no known dataset path,no,no way to discover a dataset without github.com
