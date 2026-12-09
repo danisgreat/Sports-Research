@@ -318,126 +318,126 @@ BRA-SA-2026-2026-03-22-clube-do-remo-vs-ec-bahia,soccer_r2/data/games_openfootba
 BRA-SA-2026-2026-03-22-cruzeiro-ec-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-22,Cruzeiro EC,Santos FC,0.0,0.0,found,2
 BRA-SA-2026-2026-03-22-ec-vitoria-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-22,EC Vitória,Mirassol FC,1.0,0.0,found,2
 BRA-SA-2026-2026-03-22-sc-corinthians-paulista-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-22,SC Corinthians Paulista,CR Flamengo,1.0,1.0,found,2
-BRA-SA-2026-2026-03-22-sc-internacional-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-22,SC Internacional,Chapecoense AF,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-03-29-ca-paranaense-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-29,CA Paranaense,Botafogo FR,4.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-01-botafogo-fr-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Botafogo FR,Mirassol FC,3.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-01-coritiba-fbc-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Coritiba FBC,CR Vasco da Gama,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-01-cruzeiro-ec-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Cruzeiro EC,EC Vitória,3.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-01-ec-bahia-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,EC Bahia,CA Paranaense,3.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-01-fluminense-fc-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Fluminense FC,SC Corinthians Paulista,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-01-sc-internacional-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,SC Internacional,São Paulo FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-02-chapecoense-af-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,Chapecoense AF,CA Mineiro,0.0,4.0,not_attempted,0
-BRA-SA-2026-2026-04-02-rb-bragantino-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,RB Bragantino,CR Flamengo,3.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-02-se-palmeiras-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,SE Palmeiras,Grêmio FBPA,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-02-santos-fc-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,Santos FC,Clube do Remo,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-04-cr-vasco-da-gama-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,CR Vasco da Gama,Botafogo FR,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-04-coritiba-fbc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,Coritiba FBC,Fluminense FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-04-sao-paulo-fc-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,São Paulo FC,Cruzeiro EC,4.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-05-ca-mineiro-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,CA Mineiro,CA Paranaense,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-05-cr-flamengo-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,CR Flamengo,Santos FC,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-05-chapecoense-af-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Chapecoense AF,EC Vitória,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-05-ec-bahia-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,EC Bahia,SE Palmeiras,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-05-gremio-fbpa-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Grêmio FBPA,Clube do Remo,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-05-mirassol-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Mirassol FC,RB Bragantino,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-05-sc-corinthians-paulista-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,SC Corinthians Paulista,SC Internacional,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-11-clube-do-remo-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Clube do Remo,CR Vasco da Gama,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-11-ec-vitoria-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,EC Vitória,São Paulo FC,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-11-mirassol-fc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Mirassol FC,EC Bahia,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-11-sc-internacional-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,SC Internacional,Grêmio FBPA,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-11-santos-fc-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Santos FC,CA Mineiro,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-12-botafogo-fr-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Botafogo FR,Coritiba FBC,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-12-ca-paranaense-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,CA Paranaense,Chapecoense AF,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-12-cruzeiro-ec-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Cruzeiro EC,RB Bragantino,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-12-fluminense-fc-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Fluminense FC,CR Flamengo,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-12-sc-corinthians-paulista-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,SC Corinthians Paulista,SE Palmeiras,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-18-cr-vasco-da-gama-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,CR Vasco da Gama,São Paulo FC,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-18-chapecoense-af-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,Chapecoense AF,Botafogo FR,1.0,4.0,not_attempted,0
-BRA-SA-2026-2026-04-18-cruzeiro-ec-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,Cruzeiro EC,Grêmio FBPA,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-18-ec-vitoria-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,EC Vitória,SC Corinthians Paulista,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-19-cr-flamengo-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,CR Flamengo,EC Bahia,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-19-coritiba-fbc-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,Coritiba FBC,CA Mineiro,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-19-rb-bragantino-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,RB Bragantino,Clube do Remo,4.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-19-sc-internacional-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,SC Internacional,Mirassol FC,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-19-se-palmeiras-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,SE Palmeiras,CA Paranaense,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-19-santos-fc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,Santos FC,Fluminense FC,2.0,3.0,not_attempted,0
-BRA-SA-2026-2026-04-25-botafogo-fr-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,Botafogo FR,SC Internacional,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-25-clube-do-remo-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,Clube do Remo,Cruzeiro EC,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-25-ec-bahia-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,EC Bahia,Santos FC,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-04-25-sao-paulo-fc-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,São Paulo FC,Mirassol FC,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-26-ca-mineiro-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,CA Mineiro,CR Flamengo,0.0,4.0,not_attempted,0
-BRA-SA-2026-2026-04-26-ca-paranaense-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,CA Paranaense,EC Vitória,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-26-fluminense-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,Fluminense FC,Chapecoense AF,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-26-gremio-fbpa-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,Grêmio FBPA,Coritiba FBC,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-04-26-rb-bragantino-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,RB Bragantino,SE Palmeiras,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-04-26-sc-corinthians-paulista-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,SC Corinthians Paulista,CR Vasco da Gama,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-02-botafogo-fr-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,Botafogo FR,Clube do Remo,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-02-ca-paranaense-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,CA Paranaense,Grêmio FBPA,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-02-cruzeiro-ec-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,Cruzeiro EC,CA Mineiro,1.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-02-ec-vitoria-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,EC Vitória,Coritiba FBC,4.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-02-se-palmeiras-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,SE Palmeiras,Santos FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-03-cr-flamengo-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,CR Flamengo,CR Vasco da Gama,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-03-chapecoense-af-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,Chapecoense AF,RB Bragantino,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-03-mirassol-fc-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,Mirassol FC,SC Corinthians Paulista,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-03-sc-internacional-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,SC Internacional,Fluminense FC,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-03-sao-paulo-fc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,São Paulo FC,EC Bahia,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-09-coritiba-fbc-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,Coritiba FBC,SC Internacional,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-09-ec-bahia-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,EC Bahia,Cruzeiro EC,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-09-fluminense-fc-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,Fluminense FC,EC Vitória,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-10-ca-mineiro-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,CA Mineiro,Botafogo FR,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-10-cr-vasco-da-gama-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,CR Vasco da Gama,CA Paranaense,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-10-clube-do-remo-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Clube do Remo,SE Palmeiras,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-10-gremio-fbpa-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Grêmio FBPA,CR Flamengo,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-10-mirassol-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Mirassol FC,Chapecoense AF,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-10-sc-corinthians-paulista-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,SC Corinthians Paulista,São Paulo FC,3.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-10-santos-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Santos FC,RB Bragantino,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-16-ca-mineiro-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,CA Mineiro,Mirassol FC,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-16-fluminense-fc-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,Fluminense FC,São Paulo FC,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-16-sc-internacional-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,SC Internacional,CR Vasco da Gama,4.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-16-se-palmeiras-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,SE Palmeiras,Cruzeiro EC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-17-botafogo-fr-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Botafogo FR,SC Corinthians Paulista,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-17-ca-paranaense-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,CA Paranaense,CR Flamengo,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-17-chapecoense-af-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Chapecoense AF,Clube do Remo,2.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-17-ec-bahia-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,EC Bahia,Grêmio FBPA,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-17-rb-bragantino-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,RB Bragantino,EC Vitória,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-17-santos-fc-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Santos FC,Coritiba FBC,0.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-23-cr-flamengo-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,CR Flamengo,SE Palmeiras,0.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-23-ec-vitoria-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,EC Vitória,SC Internacional,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-23-gremio-fbpa-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,Grêmio FBPA,Santos FC,3.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-23-mirassol-fc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,Mirassol FC,Fluminense FC,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-23-sao-paulo-fc-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,São Paulo FC,Botafogo FR,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-24-cr-vasco-da-gama-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,CR Vasco da Gama,RB Bragantino,0.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-24-clube-do-remo-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,Clube do Remo,CA Paranaense,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-24-cruzeiro-ec-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,Cruzeiro EC,Chapecoense AF,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-24-sc-corinthians-paulista-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,SC Corinthians Paulista,CA Mineiro,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-25-coritiba-fbc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-25,Coritiba FBC,EC Bahia,3.0,2.0,not_attempted,0
-BRA-SA-2026-2026-05-30-ca-paranaense-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,CA Paranaense,Mirassol FC,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-30-cr-flamengo-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,CR Flamengo,Coritiba FBC,3.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-30-ec-bahia-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,EC Bahia,Botafogo FR,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-30-gremio-fbpa-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,Grêmio FBPA,SC Corinthians Paulista,1.0,3.0,not_attempted,0
-BRA-SA-2026-2026-05-30-santos-fc-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,Santos FC,EC Vitória,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-31-cr-vasco-da-gama-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,CR Vasco da Gama,CA Mineiro,0.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-31-clube-do-remo-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,Clube do Remo,São Paulo FC,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-05-31-cruzeiro-ec-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,Cruzeiro EC,Fluminense FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-31-rb-bragantino-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,RB Bragantino,SC Internacional,3.0,1.0,not_attempted,0
-BRA-SA-2026-2026-05-31-se-palmeiras-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,SE Palmeiras,Chapecoense AF,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-16-botafogo-fr-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-16,Botafogo FR,Santos FC,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-16-ec-vitoria-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-16,EC Vitória,CR Vasco da Gama,1.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-17-ec-bahia-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,EC Bahia,Chapecoense AF,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-17-fluminense-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,Fluminense FC,RB Bragantino,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-17-mirassol-fc-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,Mirassol FC,Grêmio FBPA,2.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-21-ca-mineiro-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-21,CA Mineiro,EC Bahia,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-22-chapecoense-af-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,Chapecoense AF,CR Flamengo,0.0,4.0,not_attempted,0
-BRA-SA-2026-2026-07-22-coritiba-fbc-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,Coritiba FBC,SE Palmeiras,1.0,3.0,not_attempted,0
-BRA-SA-2026-2026-07-22-sc-internacional-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,SC Internacional,Cruzeiro EC,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-07-22-sao-paulo-fc-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,São Paulo FC,CA Paranaense,1.0,2.0,not_attempted,0
-BRA-SA-2026-2026-07-23-botafogo-fr-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-23,Botafogo FR,EC Vitória,0.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-23-sc-corinthians-paulista-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-23,SC Corinthians Paulista,Clube do Remo,3.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-25-ca-paranaense-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,CA Paranaense,SC Internacional,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-25-cr-vasco-da-gama-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,CR Vasco da Gama,Mirassol FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-25-santos-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,Santos FC,Chapecoense AF,2.0,2.0,not_attempted,0
-BRA-SA-2026-2026-07-26-cr-flamengo-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,CR Flamengo,São Paulo FC,1.0,1.0,not_attempted,0
-BRA-SA-2026-2026-07-26-clube-do-remo-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,Clube do Remo,EC Vitória,2.0,0.0,not_attempted,0
-BRA-SA-2026-2026-07-26-cruzeiro-ec-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,Cruzeiro EC,Botafogo FR,0.0,1.0,not_attempted,0
+BRA-SA-2026-2026-03-22-sc-internacional-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-22,SC Internacional,Chapecoense AF,2.0,0.0,found,2
+BRA-SA-2026-2026-03-29-ca-paranaense-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-03-29,CA Paranaense,Botafogo FR,4.0,1.0,found,2
+BRA-SA-2026-2026-04-01-botafogo-fr-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Botafogo FR,Mirassol FC,3.0,2.0,found,2
+BRA-SA-2026-2026-04-01-coritiba-fbc-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Coritiba FBC,CR Vasco da Gama,1.0,1.0,found,2
+BRA-SA-2026-2026-04-01-cruzeiro-ec-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Cruzeiro EC,EC Vitória,3.0,0.0,found,2
+BRA-SA-2026-2026-04-01-ec-bahia-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,EC Bahia,CA Paranaense,3.0,0.0,found,2
+BRA-SA-2026-2026-04-01-fluminense-fc-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,Fluminense FC,SC Corinthians Paulista,3.0,1.0,found,2
+BRA-SA-2026-2026-04-01-sc-internacional-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-01,SC Internacional,São Paulo FC,1.0,1.0,found,1
+BRA-SA-2026-2026-04-02-chapecoense-af-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,Chapecoense AF,CA Mineiro,0.0,4.0,found,2
+BRA-SA-2026-2026-04-02-rb-bragantino-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,RB Bragantino,CR Flamengo,3.0,0.0,found,2
+BRA-SA-2026-2026-04-02-se-palmeiras-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,SE Palmeiras,Grêmio FBPA,2.0,1.0,found,2
+BRA-SA-2026-2026-04-02-santos-fc-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-02,Santos FC,Clube do Remo,2.0,0.0,found,2
+BRA-SA-2026-2026-04-04-cr-vasco-da-gama-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,CR Vasco da Gama,Botafogo FR,1.0,2.0,found,2
+BRA-SA-2026-2026-04-04-coritiba-fbc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,Coritiba FBC,Fluminense FC,1.0,1.0,found,2
+BRA-SA-2026-2026-04-04-sao-paulo-fc-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-04,São Paulo FC,Cruzeiro EC,4.0,1.0,found,2
+BRA-SA-2026-2026-04-05-ca-mineiro-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,CA Mineiro,CA Paranaense,2.0,1.0,found,2
+BRA-SA-2026-2026-04-05-cr-flamengo-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,CR Flamengo,Santos FC,3.0,1.0,found,2
+BRA-SA-2026-2026-04-05-chapecoense-af-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Chapecoense AF,EC Vitória,1.0,1.0,found,2
+BRA-SA-2026-2026-04-05-ec-bahia-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,EC Bahia,SE Palmeiras,1.0,2.0,found,2
+BRA-SA-2026-2026-04-05-gremio-fbpa-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Grêmio FBPA,Clube do Remo,0.0,0.0,found,2
+BRA-SA-2026-2026-04-05-mirassol-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,Mirassol FC,RB Bragantino,0.0,1.0,found,2
+BRA-SA-2026-2026-04-05-sc-corinthians-paulista-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-05,SC Corinthians Paulista,SC Internacional,0.0,1.0,found,2
+BRA-SA-2026-2026-04-11-clube-do-remo-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Clube do Remo,CR Vasco da Gama,1.0,1.0,found,2
+BRA-SA-2026-2026-04-11-ec-vitoria-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,EC Vitória,São Paulo FC,2.0,0.0,found,1
+BRA-SA-2026-2026-04-11-mirassol-fc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Mirassol FC,EC Bahia,1.0,2.0,found,1
+BRA-SA-2026-2026-04-11-sc-internacional-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,SC Internacional,Grêmio FBPA,0.0,0.0,found,1
+BRA-SA-2026-2026-04-11-santos-fc-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-11,Santos FC,CA Mineiro,1.0,0.0,found,2
+BRA-SA-2026-2026-04-12-botafogo-fr-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Botafogo FR,Coritiba FBC,2.0,2.0,found,2
+BRA-SA-2026-2026-04-12-ca-paranaense-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,CA Paranaense,Chapecoense AF,2.0,0.0,found,2
+BRA-SA-2026-2026-04-12-cruzeiro-ec-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Cruzeiro EC,RB Bragantino,2.0,1.0,found,2
+BRA-SA-2026-2026-04-12-fluminense-fc-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,Fluminense FC,CR Flamengo,1.0,2.0,found,2
+BRA-SA-2026-2026-04-12-sc-corinthians-paulista-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-12,SC Corinthians Paulista,SE Palmeiras,0.0,0.0,found,2
+BRA-SA-2026-2026-04-18-cr-vasco-da-gama-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,CR Vasco da Gama,São Paulo FC,2.0,1.0,found,1
+BRA-SA-2026-2026-04-18-chapecoense-af-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,Chapecoense AF,Botafogo FR,1.0,4.0,found,2
+BRA-SA-2026-2026-04-18-cruzeiro-ec-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,Cruzeiro EC,Grêmio FBPA,2.0,0.0,found,2
+BRA-SA-2026-2026-04-18-ec-vitoria-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-18,EC Vitória,SC Corinthians Paulista,0.0,0.0,found,2
+BRA-SA-2026-2026-04-19-cr-flamengo-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,CR Flamengo,EC Bahia,2.0,0.0,found,2
+BRA-SA-2026-2026-04-19-coritiba-fbc-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,Coritiba FBC,CA Mineiro,2.0,0.0,found,2
+BRA-SA-2026-2026-04-19-rb-bragantino-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,RB Bragantino,Clube do Remo,4.0,2.0,found,2
+BRA-SA-2026-2026-04-19-sc-internacional-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,SC Internacional,Mirassol FC,1.0,2.0,found,2
+BRA-SA-2026-2026-04-19-se-palmeiras-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,SE Palmeiras,CA Paranaense,1.0,0.0,found,2
+BRA-SA-2026-2026-04-19-santos-fc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-19,Santos FC,Fluminense FC,2.0,3.0,found,2
+BRA-SA-2026-2026-04-25-botafogo-fr-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,Botafogo FR,SC Internacional,2.0,2.0,found,2
+BRA-SA-2026-2026-04-25-clube-do-remo-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,Clube do Remo,Cruzeiro EC,0.0,1.0,found,2
+BRA-SA-2026-2026-04-25-ec-bahia-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,EC Bahia,Santos FC,2.0,2.0,found,2
+BRA-SA-2026-2026-04-25-sao-paulo-fc-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-25,São Paulo FC,Mirassol FC,1.0,0.0,found,2
+BRA-SA-2026-2026-04-26-ca-mineiro-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,CA Mineiro,CR Flamengo,0.0,4.0,found,2
+BRA-SA-2026-2026-04-26-ca-paranaense-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,CA Paranaense,EC Vitória,3.0,1.0,found,2
+BRA-SA-2026-2026-04-26-fluminense-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,Fluminense FC,Chapecoense AF,2.0,1.0,found,2
+BRA-SA-2026-2026-04-26-gremio-fbpa-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,Grêmio FBPA,Coritiba FBC,1.0,0.0,found,1
+BRA-SA-2026-2026-04-26-rb-bragantino-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,RB Bragantino,SE Palmeiras,0.0,1.0,found,2
+BRA-SA-2026-2026-04-26-sc-corinthians-paulista-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-04-26,SC Corinthians Paulista,CR Vasco da Gama,1.0,0.0,found,2
+BRA-SA-2026-2026-05-02-botafogo-fr-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,Botafogo FR,Clube do Remo,1.0,2.0,found,2
+BRA-SA-2026-2026-05-02-ca-paranaense-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,CA Paranaense,Grêmio FBPA,0.0,0.0,found,2
+BRA-SA-2026-2026-05-02-cruzeiro-ec-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,Cruzeiro EC,CA Mineiro,1.0,3.0,found,2
+BRA-SA-2026-2026-05-02-ec-vitoria-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,EC Vitória,Coritiba FBC,4.0,1.0,found,2
+BRA-SA-2026-2026-05-02-se-palmeiras-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-02,SE Palmeiras,Santos FC,1.0,1.0,found,2
+BRA-SA-2026-2026-05-03-cr-flamengo-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,CR Flamengo,CR Vasco da Gama,2.0,2.0,found,2
+BRA-SA-2026-2026-05-03-chapecoense-af-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,Chapecoense AF,RB Bragantino,1.0,2.0,found,1
+BRA-SA-2026-2026-05-03-mirassol-fc-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,Mirassol FC,SC Corinthians Paulista,2.0,1.0,found,1
+BRA-SA-2026-2026-05-03-sc-internacional-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,SC Internacional,Fluminense FC,2.0,0.0,found,1
+BRA-SA-2026-2026-05-03-sao-paulo-fc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-03,São Paulo FC,EC Bahia,2.0,2.0,found,2
+BRA-SA-2026-2026-05-09-coritiba-fbc-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,Coritiba FBC,SC Internacional,2.0,2.0,found,2
+BRA-SA-2026-2026-05-09-ec-bahia-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,EC Bahia,Cruzeiro EC,1.0,2.0,found,1
+BRA-SA-2026-2026-05-09-fluminense-fc-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-09,Fluminense FC,EC Vitória,2.0,2.0,found,2
+BRA-SA-2026-2026-05-10-ca-mineiro-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,CA Mineiro,Botafogo FR,1.0,1.0,found,2
+BRA-SA-2026-2026-05-10-cr-vasco-da-gama-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,CR Vasco da Gama,CA Paranaense,1.0,0.0,found,2
+BRA-SA-2026-2026-05-10-clube-do-remo-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Clube do Remo,SE Palmeiras,1.0,1.0,found,2
+BRA-SA-2026-2026-05-10-gremio-fbpa-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Grêmio FBPA,CR Flamengo,0.0,1.0,found,2
+BRA-SA-2026-2026-05-10-mirassol-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Mirassol FC,Chapecoense AF,1.0,1.0,found,2
+BRA-SA-2026-2026-05-10-sc-corinthians-paulista-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,SC Corinthians Paulista,São Paulo FC,3.0,2.0,found,2
+BRA-SA-2026-2026-05-10-santos-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-10,Santos FC,RB Bragantino,2.0,0.0,found,2
+BRA-SA-2026-2026-05-16-ca-mineiro-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,CA Mineiro,Mirassol FC,3.0,1.0,found,2
+BRA-SA-2026-2026-05-16-fluminense-fc-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,Fluminense FC,São Paulo FC,2.0,1.0,found,2
+BRA-SA-2026-2026-05-16-sc-internacional-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,SC Internacional,CR Vasco da Gama,4.0,1.0,found,2
+BRA-SA-2026-2026-05-16-se-palmeiras-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-16,SE Palmeiras,Cruzeiro EC,1.0,1.0,found,2
+BRA-SA-2026-2026-05-17-botafogo-fr-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Botafogo FR,SC Corinthians Paulista,3.0,1.0,found,2
+BRA-SA-2026-2026-05-17-ca-paranaense-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,CA Paranaense,CR Flamengo,1.0,1.0,found,1
+BRA-SA-2026-2026-05-17-chapecoense-af-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Chapecoense AF,Clube do Remo,2.0,3.0,found,2
+BRA-SA-2026-2026-05-17-ec-bahia-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,EC Bahia,Grêmio FBPA,1.0,1.0,found,2
+BRA-SA-2026-2026-05-17-rb-bragantino-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,RB Bragantino,EC Vitória,2.0,0.0,found,2
+BRA-SA-2026-2026-05-17-santos-fc-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-17,Santos FC,Coritiba FBC,0.0,3.0,found,2
+BRA-SA-2026-2026-05-23-cr-flamengo-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,CR Flamengo,SE Palmeiras,0.0,3.0,found,2
+BRA-SA-2026-2026-05-23-ec-vitoria-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,EC Vitória,SC Internacional,2.0,0.0,found,2
+BRA-SA-2026-2026-05-23-gremio-fbpa-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,Grêmio FBPA,Santos FC,3.0,2.0,found,2
+BRA-SA-2026-2026-05-23-mirassol-fc-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,Mirassol FC,Fluminense FC,1.0,0.0,found,1
+BRA-SA-2026-2026-05-23-sao-paulo-fc-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-23,São Paulo FC,Botafogo FR,1.0,1.0,found,1
+BRA-SA-2026-2026-05-24-cr-vasco-da-gama-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,CR Vasco da Gama,RB Bragantino,0.0,3.0,found,2
+BRA-SA-2026-2026-05-24-clube-do-remo-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,Clube do Remo,CA Paranaense,1.0,2.0,found,2
+BRA-SA-2026-2026-05-24-cruzeiro-ec-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,Cruzeiro EC,Chapecoense AF,2.0,1.0,found,2
+BRA-SA-2026-2026-05-24-sc-corinthians-paulista-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-24,SC Corinthians Paulista,CA Mineiro,1.0,0.0,found,2
+BRA-SA-2026-2026-05-25-coritiba-fbc-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-25,Coritiba FBC,EC Bahia,3.0,2.0,found,2
+BRA-SA-2026-2026-05-30-ca-paranaense-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,CA Paranaense,Mirassol FC,1.0,0.0,found,1
+BRA-SA-2026-2026-05-30-cr-flamengo-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,CR Flamengo,Coritiba FBC,3.0,0.0,found,2
+BRA-SA-2026-2026-05-30-ec-bahia-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,EC Bahia,Botafogo FR,2.0,1.0,found,2
+BRA-SA-2026-2026-05-30-gremio-fbpa-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,Grêmio FBPA,SC Corinthians Paulista,1.0,3.0,found,2
+BRA-SA-2026-2026-05-30-santos-fc-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-30,Santos FC,EC Vitória,3.0,1.0,found,1
+BRA-SA-2026-2026-05-31-cr-vasco-da-gama-vs-ca-mineiro,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,CR Vasco da Gama,CA Mineiro,0.0,1.0,found,2
+BRA-SA-2026-2026-05-31-clube-do-remo-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,Clube do Remo,São Paulo FC,1.0,0.0,found,2
+BRA-SA-2026-2026-05-31-cruzeiro-ec-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,Cruzeiro EC,Fluminense FC,1.0,1.0,found,2
+BRA-SA-2026-2026-05-31-rb-bragantino-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,RB Bragantino,SC Internacional,3.0,1.0,found,2
+BRA-SA-2026-2026-05-31-se-palmeiras-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-05-31,SE Palmeiras,Chapecoense AF,1.0,0.0,found,1
+BRA-SA-2026-2026-07-16-botafogo-fr-vs-santos-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-16,Botafogo FR,Santos FC,2.0,1.0,found,2
+BRA-SA-2026-2026-07-16-ec-vitoria-vs-cr-vasco-da-gama,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-16,EC Vitória,CR Vasco da Gama,1.0,0.0,found,2
+BRA-SA-2026-2026-07-17-ec-bahia-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,EC Bahia,Chapecoense AF,2.0,0.0,found,2
+BRA-SA-2026-2026-07-17-fluminense-fc-vs-rb-bragantino,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,Fluminense FC,RB Bragantino,1.0,1.0,found,2
+BRA-SA-2026-2026-07-17-mirassol-fc-vs-gremio-fbpa,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-17,Mirassol FC,Grêmio FBPA,2.0,1.0,found,2
+BRA-SA-2026-2026-07-21-ca-mineiro-vs-ec-bahia,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-21,CA Mineiro,EC Bahia,1.0,1.0,found,2
+BRA-SA-2026-2026-07-22-chapecoense-af-vs-cr-flamengo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,Chapecoense AF,CR Flamengo,0.0,4.0,found,2
+BRA-SA-2026-2026-07-22-coritiba-fbc-vs-se-palmeiras,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,Coritiba FBC,SE Palmeiras,1.0,3.0,found,2
+BRA-SA-2026-2026-07-22-sc-internacional-vs-cruzeiro-ec,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,SC Internacional,Cruzeiro EC,1.0,2.0,found,2
+BRA-SA-2026-2026-07-22-sao-paulo-fc-vs-ca-paranaense,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-22,São Paulo FC,CA Paranaense,1.0,2.0,found,2
+BRA-SA-2026-2026-07-23-botafogo-fr-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-23,Botafogo FR,EC Vitória,0.0,0.0,found,2
+BRA-SA-2026-2026-07-23-sc-corinthians-paulista-vs-clube-do-remo,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-23,SC Corinthians Paulista,Clube do Remo,3.0,0.0,found,2
+BRA-SA-2026-2026-07-25-ca-paranaense-vs-sc-internacional,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,CA Paranaense,SC Internacional,2.0,0.0,found,2
+BRA-SA-2026-2026-07-25-cr-vasco-da-gama-vs-mirassol-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,CR Vasco da Gama,Mirassol FC,1.0,1.0,found,2
+BRA-SA-2026-2026-07-25-santos-fc-vs-chapecoense-af,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-25,Santos FC,Chapecoense AF,2.0,2.0,found,2
+BRA-SA-2026-2026-07-26-cr-flamengo-vs-sao-paulo-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,CR Flamengo,São Paulo FC,1.0,1.0,found,2
+BRA-SA-2026-2026-07-26-clube-do-remo-vs-ec-vitoria,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,Clube do Remo,EC Vitória,2.0,0.0,found,2
+BRA-SA-2026-2026-07-26-cruzeiro-ec-vs-botafogo-fr,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,Cruzeiro EC,Botafogo FR,0.0,1.0,found,2
 BRA-SA-2026-2026-07-26-ec-bahia-vs-sc-corinthians-paulista,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,EC Bahia,SC Corinthians Paulista,1.0,1.0,not_attempted,0
 BRA-SA-2026-2026-07-26-gremio-fbpa-vs-fluminense-fc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,Grêmio FBPA,Fluminense FC,1.0,1.0,not_attempted,0
 BRA-SA-2026-2026-07-26-rb-bragantino-vs-coritiba-fbc,soccer_r2/data/games_openfootball_r2.csv,soccer,Brasileirao Serie A,2026,2026-07-26,RB Bragantino,Coritiba FBC,0.0,0.0,not_attempted,0

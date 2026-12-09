@@ -37,3 +37,19 @@ Unlinked played matches: UEFA-CL 2026-27 (89, round one has no 2026-27 CL result
 - No permitted source for Ligue 1, Eredivisie, Primeira Liga, Brasileirao 2025+, A-League match stats or line-ups; no xG/shots for the Big Five or CL (stat sites refused or unreachable).
 - Championship line-ups not available on 11v11.
 - Fox (foxsports.com) not requested; it would cover EPL, Bundesliga, La Liga, Serie A, CL line-ups and stats.
+
+## Target-competition round (9 Dec 2026)
+COVERAGE_TARGETS.csv = audit of the user's list (UCL, EPL, La Liga, Serie A, Bundesliga, Ligue 1, WC/Euro/Copa, Championship, Brasileirao + Libertadores, Eredivisie, Primeira, MLS, Europa League). Regenerate with `python3 -I scripts/coverage_targets.py` (counts only).
+New raw downloaded (no derived tables built), each with an index data/targets_index_<source>.csv (competition, season, kind, url, status, raw_path), RECEIPTS.csv, AUDIT_LOG.csv:
+- tgt_github.py: openfootball WC 2022/2026, Euro 2020/2024, Copa America 2021/2024, Europa League 2021-22..2024-25; martj42/international_results (results, goalscorers, shootouts); StatsBomb open data (matches, line-ups, events, then 360) for WC 2022, Euro 2020, Euro 2024, Copa America 2024, MLS 2023 (6 matches).
+- tgt_11v11.py: Europa League 2021-22..2026-27, World Cup 2022/2026, Euro 2020/2024, Copa America 2021/2024 match pages.
+- tgt_wiki.py (done): Wikipedia pages for WC, Euro, Copa America, Europa League, MLS, Copa Libertadores.
+- tgt_rsssf.py (done): www.rsssf.org tournament pages.
+Run/resume: `cd soccer_r2; nohup scripts/run_targets.sh <tgt_github|tgt_11v11|tgt_wiki|tgt_rsssf> &` (relaunch loop, resumable via RECEIPTS, stops on 403/429). Logs in logs/.
+Gaps: no permitted per-match feed for MLS, Copa Libertadores, Ligue 1, Eredivisie, Primeira Liga detail; see SOURCES_TRIED.csv.
+
+## Workaround files (source_type=workaround, owner amendment 2026-12-09)
+Only used where the original provider is refused or unreachable. Index: data/targets_index_workaround.csv (source_type, original_provider, mirror_repo, licence_note, url, status, raw_path, retrieved_at). Commit hashes cannot be read (api.github.com and github.com are refused); retrieval time is the version marker.
+- xgabora/Club-Football-Match-Data (MIT), original football-data.co.uk: raw/mirror/xgabora_Club-Football-Match-Data_main_data_Matches.csv.gz. Whitelist of 23 raw columns (division, date, time, teams, FT/HT score, shots, shots on target, fouls, corners, cards); odds, Elo and derived columns were dropped by name before storage (SANITIZED.csv). Ends 2026-09-03; USA and BRA end 2024.
+- JaseZiv/worldfootballR_data (FBref data, archived, no licence file): raw/mirror/*_match_results.rds for FRA NED POR USA BRA ENG ESP ITA GER plus all_competitions.csv. Stale: ends 2022-10 to 2023-06 (checked by reading the max Date; needs R/pyreadr). No 2025-26 xG is available from any permitted source.
+Scripts: scripts/tgt_mirror.py and tgt_mirror2.py (resumable, 2 s spacing).

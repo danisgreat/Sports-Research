@@ -332,101 +332,101 @@ brisbane-bullets-v-perth-wildcats-men-03-12-2026,basketball_r2/data/nbl_games.cs
 cairns-taipans-v-south-east-melbourne-phoenix-men-05-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-05,Cairns Taipans,South East Melbourne Phoenix,103-112,found,1
 illawarra-hawks-v-sydney-kings-men-04-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-04,Illawarra Hawks,Sydney Kings,100-87,found,1
 nz-breakers-v-melbourne-united-men-04-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-04,NZ Breakers,Melbourne United,99-107,found,1
-wiki_EuroLeague_2026-09-24_dubaibasketball_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Dubai Basketball,Real Madrid,78-77,not_attempted,0
-wiki_EuroLeague_2026-09-24_hapoelibitelaviv_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Hapoel IBI Tel Aviv,Bayern Munich,84-86,not_attempted,0
-wiki_EuroLeague_2026-09-24_crvenazvezdameridianbet_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Crvena zvezda Meridianbet,Žalgiris,77-83,not_attempted,0
-wiki_EuroLeague_2026-09-24_panathinaikosaktor_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Panathinaikos AKTOR,Paris Basketball,91-72,not_attempted,0
-wiki_EuroLeague_2026-09-24_barcelona_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Barcelona,Anadolu Efes,89-82,not_attempted,0
-wiki_EuroLeague_2026-09-24_kosnerbaskonia_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Kosner Baskonia,Olympiacos,89-106,not_attempted,0
-wiki_EuroLeague_2026-09-24_ldlcasvel_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,LDLC ASVEL,Maccabi Rapyd Tel Aviv,84-74,not_attempted,0
-wiki_EuroLeague_2026-09-25_beikta_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Beşiktaş,Valencia Basket,94-96,not_attempted,0
-wiki_EuroLeague_2026-09-25_fenerbahetarfin_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Fenerbahçe Tarfin,Virtus Bologna,78-68,not_attempted,0
-wiki_EuroLeague_2026-09-25_partizanmozzartbet_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Partizan Mozzart Bet,Armani Olimpia Milan,92-76,not_attempted,0
-wiki_EuroLeague_2026-09-29_dubaibasketball_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Dubai Basketball,Barcelona,94-87,not_attempted,0
-wiki_EuroLeague_2026-09-29_algiris_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Žalgiris,Olympiacos,91-93,not_attempted,0
-wiki_EuroLeague_2026-09-29_anadoluefes_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Anadolu Efes,Real Madrid,94-84,not_attempted,0
-wiki_EuroLeague_2026-09-29_fenerbahetarfin_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Fenerbahçe Tarfin,Bayern Munich,100-76,not_attempted,0
-wiki_EuroLeague_2026-09-29_crvenazvezdameridianbet_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Crvena zvezda Meridianbet,Hapoel IBI Tel Aviv,80-81,not_attempted,0
-wiki_EuroLeague_2026-09-29_armaniolimpiamilan_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Armani Olimpia Milan,Virtus Bologna,87-85,not_attempted,0
-wiki_EuroLeague_2026-09-29_valenciabasket_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Valencia Basket,Baskonia,111-88,not_attempted,0
-wiki_EuroLeague_2026-09-29_parisbasketball_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Paris Basketball,Partizan Mozzart Bet,79-92,not_attempted,0
-wiki_EuroLeague_2026-09-30_maccabirapydtelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Maccabi Rapyd Tel Aviv,Beşiktaş,93-109,not_attempted,0
-wiki_EuroLeague_2026-09-30_panathinaikosaktor_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Panathinaikos AKTOR,LDLC ASVEL,102-79,not_attempted,0
-wiki_EuroLeague_2026-10-01_hapoelibitelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Hapoel IBI Tel Aviv,Real Madrid,102-98,not_attempted,0
-wiki_EuroLeague_2026-10-01_crvenazvezdameridianbet_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Crvena zvezda Meridianbet,Anadolu Efes,77-72,not_attempted,0
-wiki_EuroLeague_2026-10-01_virtusbologna_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Virtus Bologna,Olympiacos,96-94,not_attempted,0
-wiki_EuroLeague_2026-10-01_parisbasketball_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Paris Basketball,Žalgiris,82-78,not_attempted,0
-wiki_EuroLeague_2026-10-02_beikta_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Beşiktaş,Barcelona,82-95,not_attempted,0
-wiki_EuroLeague_2026-10-02_fenerbahetarfin_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Fenerbahçe Tarfin,Dubai Basketball,76-66,not_attempted,0
-wiki_EuroLeague_2026-10-02_bayernmunich_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Bayern Munich,Partizan Mozzart Bet,84-86,not_attempted,0
-wiki_EuroLeague_2026-10-02_ldlcasvel_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,LDLC ASVEL,Valencia Basket,92-105,not_attempted,0
-wiki_EuroLeague_2026-10-02_panathinaikosaktor_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Panathinaikos AKTOR,Maccabi Rapyd Tel Aviv,90-67,not_attempted,0
-wiki_EuroLeague_2026-10-02_baskonia_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Baskonia,Armani Olimpia Milan,86-76,not_attempted,0
-wiki_EuroLeague_2026-10-07_parisbasketball_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-07,Paris Basketball,LDLC ASVEL,96-98,not_attempted,0
-wiki_EuroLeague_2026-10-08_dubaibasketball_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Dubai Basketball,Crvena zvezda Meridianbet,58-77,not_attempted,0
-wiki_EuroLeague_2026-10-08_maccabirapydtelaviv_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Maccabi Rapyd Tel Aviv,Armani Olimpia Milan,97-79,not_attempted,0
-wiki_EuroLeague_2026-10-08_bayernmunich_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Bayern Munich,Virtus Bologna,87-94,not_attempted,0
-wiki_EuroLeague_2026-10-08_panathinaikosaktor_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Panathinaikos AKTOR,Fenerbahçe Tarfin,92-74,not_attempted,0
-wiki_EuroLeague_2026-10-08_valenciabasket_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Valencia Basket,Hapoel IBI Tel Aviv,93-82,not_attempted,0
-wiki_EuroLeague_2026-10-08_realmadrid_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Real Madrid,Partizan Mozzart Bet,86-76,not_attempted,0
-wiki_EuroLeague_2026-10-09_olympiacos_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Olympiacos,Anadolu Efes,89-66,not_attempted,0
-wiki_EuroLeague_2026-10-09_barcelona_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Barcelona,Žalgiris,81-88,not_attempted,0
-wiki_EuroLeague_2026-10-09_baskonia_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Baskonia,Beşiktaş,84-92,not_attempted,0
-wiki_EuroLeague_2026-10-13_fenerbahetarfin_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Fenerbahçe Tarfin,Žalgiris,99-80,not_attempted,0
-wiki_EuroLeague_2026-10-13_ldlcasvel_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,LDLC ASVEL,Crvena zvezda Meridianbet,82-84,not_attempted,0
-wiki_EuroLeague_2026-10-13_partizanmozzartbet_panathianikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Partizan Mozzart Bet,Panathianikos AKTOR,55-72,not_attempted,0
-wiki_EuroLeague_2026-10-13_barcelona_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Barcelona,Maccabi Rapyd Tel Aviv,90-87,not_attempted,0
-wiki_EuroLeague_2026-10-13_armaniolimpiamilan_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Armani Olimpia Milan,Real Madrid,89-98,not_attempted,0
-wiki_EuroLeague_2026-10-13_baskonia_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Baskonia,Dubai Basketball,79-93,not_attempted,0
-wiki_EuroLeague_2026-10-13_valenciabasket_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Valencia Basket,Olympiacos,97-102,not_attempted,0
-wiki_EuroLeague_2026-10-14_hapoelibitelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Hapoel IBI Tel Aviv,Beşiktaş,100-82,not_attempted,0
-wiki_EuroLeague_2026-10-14_anadoluefes_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Anadolu Efes,Bayern Munich,93-101,not_attempted,0
-wiki_EuroLeague_2026-10-14_parisbasketball_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Paris Basketball,Virtus Bologna,94-96,not_attempted,0
-wiki_EuroLeague_2026-10-15_fenerbahetarfin_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Fenerbahçe Tarfin,Partizan Mozzart Bet,74-65,not_attempted,0
-wiki_EuroLeague_2026-10-15_valenciabasket_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Valencia Basket,Maccabi Rapyd Tel Aviv,88-91,not_attempted,0
-wiki_EuroLeague_2026-10-15_armaniolimpiamilan_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Armani Olimpia Milan,Dubai Basketball,97-101,not_attempted,0
-wiki_EuroLeague_2026-10-15_realmadrid_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Real Madrid,LDLC ASVEL,111-92,not_attempted,0
-wiki_EuroLeague_2026-10-16_algiris_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Žalgiris,Anadolu Efes,70-85,not_attempted,0
-wiki_EuroLeague_2026-10-16_beikta_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Beşiktaş,Bayern Munich,95-87,not_attempted,0
-wiki_EuroLeague_2026-10-16_crvenazvezdameridianbet_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Crvena zvezda Meridianbet,Paris Basketball,90-81,not_attempted,0
-wiki_EuroLeague_2026-10-16_panathinaikosaktor_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Panathinaikos AKTOR,Hapoel IBI Tel Aviv,81-91,not_attempted,0
-wiki_EuroLeague_2026-10-16_virtusbologna_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Virtus Bologna,Baskonia,86-78,not_attempted,0
-wiki_EuroLeague_2026-10-16_barcelona_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Barcelona,Olympiacos,100-105,not_attempted,0
-wiki_EuroLeague_2026-10-21_hapoelibitelaviv_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-21,Hapoel IBI Tel Aviv,Virtus Bologna,90-81,not_attempted,0
-wiki_EuroLeague_2026-10-22_anadoluefes_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Anadolu Efes,Beşiktaş,89-80,not_attempted,0
-wiki_EuroLeague_2026-10-22_bayernmunich_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Bayern Munich,Dubai Basketball,91-107,not_attempted,0
-wiki_EuroLeague_2026-10-22_maccabirapydtelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Maccabi Rapyd Tel Aviv,Real Madrid,99-113,not_attempted,0
-wiki_EuroLeague_2026-10-22_panathinaikosaktor_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Panathinaikos AKTOR,Baskonia,85-79,not_attempted,0
-wiki_EuroLeague_2026-10-22_armaniolimpiamilan_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Armani Olimpia Milan,Barcelona,81-89,not_attempted,0
-wiki_EuroLeague_2026-10-22_partizanmozzartbet_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Partizan Mozzart Bet,Crvena zvezda Meridianbet,85-82,not_attempted,0
-wiki_EuroLeague_2026-10-23_algiris_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Žalgiris,LDLC ASVEL,105-85,not_attempted,0
-wiki_EuroLeague_2026-10-23_olympiacos_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Olympiacos,Fenerbahçe Tarfin,61-64,not_attempted,0
-wiki_EuroLeague_2026-10-23_parisbasketball_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Paris Basketball,Valencia Basket,93-104,not_attempted,0
-wiki_EuroLeague_2026-10-27_dubaibasketball_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Dubai Basketball,Paris Basketball,93-99,not_attempted,0
-wiki_EuroLeague_2026-10-27_bayernmunich_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Bayern Munich,Barcelona,84-88,not_attempted,0
-wiki_EuroLeague_2026-10-27_crvenazvezdameridianbet_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Crvena zvezda Meridianbet,Maccabi Rapyd Tel Aviv,100-78,not_attempted,0
-wiki_EuroLeague_2026-10-27_panathinaikosaktor_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Panathinaikos AKTOR,Armani Olimpia Milan,80-75,not_attempted,0
-wiki_EuroLeague_2026-10-27_valenciabasket_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Valencia Basket,Fenerbahçe Tarfin,86-78,not_attempted,0
-wiki_EuroLeague_2026-10-27_baskonia_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Baskonia,Real Madrid,86-104,not_attempted,0
-wiki_EuroLeague_2026-10-28_beikta_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Beşiktaş,Olympiacos,73-81,not_attempted,0
-wiki_EuroLeague_2026-10-28_hapoelibitelaviv_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Hapoel IBI Tel Aviv,Anadolu Efes,118-88,not_attempted,0
-wiki_EuroLeague_2026-10-28_ldlcasvel_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,LDLC ASVEL,Partizan Mozzart Bet,82-75,not_attempted,0
-wiki_EuroLeague_2026-10-28_virtusbologna_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Virtus Bologna,Žalgiris,74-91,not_attempted,0
-wiki_EuroLeague_2026-10-29_crvenazvezdameridanbet_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Crvena zvezda Meridanbet,Bayern Munich,103-73,not_attempted,0
-wiki_EuroLeague_2026-10-29_maccabirapydtelaviv_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Maccabi Rapyd Tel Aviv,Paris Basketball,94-99,not_attempted,0
-wiki_EuroLeague_2026-10-29_realmadrid_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Real Madrid,Fenerbahçe Tarfin,95-76,not_attempted,0
-wiki_EuroLeague_2026-10-30_dubaibasketball_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Dubai Basketball,Hapoel IBI Tel Aviv,97-83,not_attempted,0
-wiki_EuroLeague_2026-10-30_anadoluefes_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Anadolu Efes,Panathinaikos AKTOR,83-68,not_attempted,0
-wiki_EuroLeague_2026-10-30_algiris_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Žalgiris,Partizan Mozzart Bet,87-80,not_attempted,0
-wiki_EuroLeague_2026-10-30_ldlcasvel_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,LDLC ASVEL,Baskonia,94-79,not_attempted,0
-wiki_EuroLeague_2026-10-30_olympiacos_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Olympiacos,Armani Olimpia Milan,84-78,not_attempted,0
-wiki_EuroLeague_2026-10-30_virtusbologna_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Virtus Bologna,Beşiktaş,101-103,not_attempted,0
-wiki_EuroLeague_2026-10-30_barcelona_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Barcelona,Valencia Basket,98-94,not_attempted,0
-wiki_EuroLeague_2026-11-04_realmadrid_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-04,Real Madrid,Panathinaikos AKTOR,112-115,not_attempted,0
-wiki_EuroLeague_2026-11-05_anadoluefes_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Anadolu Efes,Paris Basketball,90-95,not_attempted,0
-wiki_EuroLeague_2026-11-05_fenerbahetarfin_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Fenerbahçe Tarfin,Baskonia,84-65,not_attempted,0
-wiki_EuroLeague_2026-11-05_hapoelibitelaviv_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Hapoel IBI Tel Aviv,Barcelona,90-93,not_attempted,0
-wiki_EuroLeague_2026-11-05_ldlcasvel_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,LDLC ASVEL,Bayern Munich,95-99,not_attempted,0
+wiki_EuroLeague_2026-09-24_dubaibasketball_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Dubai Basketball,Real Madrid,78-77,found,2
+wiki_EuroLeague_2026-09-24_hapoelibitelaviv_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Hapoel IBI Tel Aviv,Bayern Munich,84-86,no_report_found,0
+wiki_EuroLeague_2026-09-24_crvenazvezdameridianbet_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Crvena zvezda Meridianbet,Žalgiris,77-83,found,2
+wiki_EuroLeague_2026-09-24_panathinaikosaktor_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Panathinaikos AKTOR,Paris Basketball,91-72,no_report_found,0
+wiki_EuroLeague_2026-09-24_barcelona_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Barcelona,Anadolu Efes,89-82,found,2
+wiki_EuroLeague_2026-09-24_kosnerbaskonia_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Kosner Baskonia,Olympiacos,89-106,found,1
+wiki_EuroLeague_2026-09-24_ldlcasvel_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,LDLC ASVEL,Maccabi Rapyd Tel Aviv,84-74,no_report_found,0
+wiki_EuroLeague_2026-09-25_beikta_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Beşiktaş,Valencia Basket,94-96,found,2
+wiki_EuroLeague_2026-09-25_fenerbahetarfin_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Fenerbahçe Tarfin,Virtus Bologna,78-68,no_report_found,0
+wiki_EuroLeague_2026-09-25_partizanmozzartbet_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Partizan Mozzart Bet,Armani Olimpia Milan,92-76,no_report_found,0
+wiki_EuroLeague_2026-09-29_dubaibasketball_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Dubai Basketball,Barcelona,94-87,found,2
+wiki_EuroLeague_2026-09-29_algiris_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Žalgiris,Olympiacos,91-93,found,1
+wiki_EuroLeague_2026-09-29_anadoluefes_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Anadolu Efes,Real Madrid,94-84,found,2
+wiki_EuroLeague_2026-09-29_fenerbahetarfin_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Fenerbahçe Tarfin,Bayern Munich,100-76,found,1
+wiki_EuroLeague_2026-09-29_crvenazvezdameridianbet_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Crvena zvezda Meridianbet,Hapoel IBI Tel Aviv,80-81,no_report_found,0
+wiki_EuroLeague_2026-09-29_armaniolimpiamilan_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Armani Olimpia Milan,Virtus Bologna,87-85,no_report_found,0
+wiki_EuroLeague_2026-09-29_valenciabasket_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Valencia Basket,Baskonia,111-88,found,2
+wiki_EuroLeague_2026-09-29_parisbasketball_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Paris Basketball,Partizan Mozzart Bet,79-92,no_report_found,0
+wiki_EuroLeague_2026-09-30_maccabirapydtelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Maccabi Rapyd Tel Aviv,Beşiktaş,93-109,found,2
+wiki_EuroLeague_2026-09-30_panathinaikosaktor_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Panathinaikos AKTOR,LDLC ASVEL,102-79,no_report_found,0
+wiki_EuroLeague_2026-10-01_hapoelibitelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Hapoel IBI Tel Aviv,Real Madrid,102-98,found,1
+wiki_EuroLeague_2026-10-01_crvenazvezdameridianbet_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Crvena zvezda Meridianbet,Anadolu Efes,77-72,no_report_found,0
+wiki_EuroLeague_2026-10-01_virtusbologna_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Virtus Bologna,Olympiacos,96-94,found,1
+wiki_EuroLeague_2026-10-01_parisbasketball_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Paris Basketball,Žalgiris,82-78,no_report_found,0
+wiki_EuroLeague_2026-10-02_beikta_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Beşiktaş,Barcelona,82-95,found,2
+wiki_EuroLeague_2026-10-02_fenerbahetarfin_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Fenerbahçe Tarfin,Dubai Basketball,76-66,found,2
+wiki_EuroLeague_2026-10-02_bayernmunich_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Bayern Munich,Partizan Mozzart Bet,84-86,found,2
+wiki_EuroLeague_2026-10-02_ldlcasvel_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,LDLC ASVEL,Valencia Basket,92-105,no_report_found,0
+wiki_EuroLeague_2026-10-02_panathinaikosaktor_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Panathinaikos AKTOR,Maccabi Rapyd Tel Aviv,90-67,no_report_found,0
+wiki_EuroLeague_2026-10-02_baskonia_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Baskonia,Armani Olimpia Milan,86-76,found,2
+wiki_EuroLeague_2026-10-07_parisbasketball_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-07,Paris Basketball,LDLC ASVEL,96-98,found,1
+wiki_EuroLeague_2026-10-08_dubaibasketball_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Dubai Basketball,Crvena zvezda Meridianbet,58-77,found,2
+wiki_EuroLeague_2026-10-08_maccabirapydtelaviv_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Maccabi Rapyd Tel Aviv,Armani Olimpia Milan,97-79,found,1
+wiki_EuroLeague_2026-10-08_bayernmunich_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Bayern Munich,Virtus Bologna,87-94,found,1
+wiki_EuroLeague_2026-10-08_panathinaikosaktor_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Panathinaikos AKTOR,Fenerbahçe Tarfin,92-74,found,2
+wiki_EuroLeague_2026-10-08_valenciabasket_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Valencia Basket,Hapoel IBI Tel Aviv,93-82,no_report_found,0
+wiki_EuroLeague_2026-10-08_realmadrid_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Real Madrid,Partizan Mozzart Bet,86-76,found,2
+wiki_EuroLeague_2026-10-09_olympiacos_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Olympiacos,Anadolu Efes,89-66,no_report_found,0
+wiki_EuroLeague_2026-10-09_barcelona_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Barcelona,Žalgiris,81-88,found,1
+wiki_EuroLeague_2026-10-09_baskonia_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Baskonia,Beşiktaş,84-92,found,2
+wiki_EuroLeague_2026-10-13_fenerbahetarfin_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Fenerbahçe Tarfin,Žalgiris,99-80,found,2
+wiki_EuroLeague_2026-10-13_ldlcasvel_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,LDLC ASVEL,Crvena zvezda Meridianbet,82-84,found,2
+wiki_EuroLeague_2026-10-13_partizanmozzartbet_panathianikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Partizan Mozzart Bet,Panathianikos AKTOR,55-72,found,1
+wiki_EuroLeague_2026-10-13_barcelona_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Barcelona,Maccabi Rapyd Tel Aviv,90-87,no_report_found,0
+wiki_EuroLeague_2026-10-13_armaniolimpiamilan_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Armani Olimpia Milan,Real Madrid,89-98,found,2
+wiki_EuroLeague_2026-10-13_baskonia_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Baskonia,Dubai Basketball,79-93,found,2
+wiki_EuroLeague_2026-10-13_valenciabasket_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Valencia Basket,Olympiacos,97-102,no_report_found,0
+wiki_EuroLeague_2026-10-14_hapoelibitelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Hapoel IBI Tel Aviv,Beşiktaş,100-82,found,2
+wiki_EuroLeague_2026-10-14_anadoluefes_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Anadolu Efes,Bayern Munich,93-101,no_report_found,0
+wiki_EuroLeague_2026-10-14_parisbasketball_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Paris Basketball,Virtus Bologna,94-96,found,1
+wiki_EuroLeague_2026-10-15_fenerbahetarfin_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Fenerbahçe Tarfin,Partizan Mozzart Bet,74-65,found,2
+wiki_EuroLeague_2026-10-15_valenciabasket_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Valencia Basket,Maccabi Rapyd Tel Aviv,88-91,no_report_found,0
+wiki_EuroLeague_2026-10-15_armaniolimpiamilan_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Armani Olimpia Milan,Dubai Basketball,97-101,found,2
+wiki_EuroLeague_2026-10-15_realmadrid_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Real Madrid,LDLC ASVEL,111-92,no_report_found,0
+wiki_EuroLeague_2026-10-16_algiris_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Žalgiris,Anadolu Efes,70-85,no_report_found,0
+wiki_EuroLeague_2026-10-16_beikta_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Beşiktaş,Bayern Munich,95-87,found,2
+wiki_EuroLeague_2026-10-16_crvenazvezdameridianbet_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Crvena zvezda Meridianbet,Paris Basketball,90-81,no_report_found,0
+wiki_EuroLeague_2026-10-16_panathinaikosaktor_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Panathinaikos AKTOR,Hapoel IBI Tel Aviv,81-91,no_report_found,0
+wiki_EuroLeague_2026-10-16_virtusbologna_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Virtus Bologna,Baskonia,86-78,no_report_found,0
+wiki_EuroLeague_2026-10-16_barcelona_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Barcelona,Olympiacos,100-105,found,2
+wiki_EuroLeague_2026-10-21_hapoelibitelaviv_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-21,Hapoel IBI Tel Aviv,Virtus Bologna,90-81,found,1
+wiki_EuroLeague_2026-10-22_anadoluefes_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Anadolu Efes,Beşiktaş,89-80,found,1
+wiki_EuroLeague_2026-10-22_bayernmunich_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Bayern Munich,Dubai Basketball,91-107,found,1
+wiki_EuroLeague_2026-10-22_maccabirapydtelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Maccabi Rapyd Tel Aviv,Real Madrid,99-113,found,1
+wiki_EuroLeague_2026-10-22_panathinaikosaktor_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Panathinaikos AKTOR,Baskonia,85-79,found,1
+wiki_EuroLeague_2026-10-22_armaniolimpiamilan_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Armani Olimpia Milan,Barcelona,81-89,found,1
+wiki_EuroLeague_2026-10-22_partizanmozzartbet_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Partizan Mozzart Bet,Crvena zvezda Meridianbet,85-82,no_report_found,0
+wiki_EuroLeague_2026-10-23_algiris_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Žalgiris,LDLC ASVEL,105-85,no_report_found,0
+wiki_EuroLeague_2026-10-23_olympiacos_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Olympiacos,Fenerbahçe Tarfin,61-64,found,2
+wiki_EuroLeague_2026-10-23_parisbasketball_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Paris Basketball,Valencia Basket,93-104,found,1
+wiki_EuroLeague_2026-10-27_dubaibasketball_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Dubai Basketball,Paris Basketball,93-99,found,2
+wiki_EuroLeague_2026-10-27_bayernmunich_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Bayern Munich,Barcelona,84-88,found,2
+wiki_EuroLeague_2026-10-27_crvenazvezdameridianbet_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Crvena zvezda Meridianbet,Maccabi Rapyd Tel Aviv,100-78,found,1
+wiki_EuroLeague_2026-10-27_panathinaikosaktor_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Panathinaikos AKTOR,Armani Olimpia Milan,80-75,found,1
+wiki_EuroLeague_2026-10-27_valenciabasket_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Valencia Basket,Fenerbahçe Tarfin,86-78,found,2
+wiki_EuroLeague_2026-10-27_baskonia_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Baskonia,Real Madrid,86-104,found,1
+wiki_EuroLeague_2026-10-28_beikta_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Beşiktaş,Olympiacos,73-81,found,2
+wiki_EuroLeague_2026-10-28_hapoelibitelaviv_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Hapoel IBI Tel Aviv,Anadolu Efes,118-88,no_report_found,0
+wiki_EuroLeague_2026-10-28_ldlcasvel_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,LDLC ASVEL,Partizan Mozzart Bet,82-75,no_report_found,0
+wiki_EuroLeague_2026-10-28_virtusbologna_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Virtus Bologna,Žalgiris,74-91,no_report_found,0
+wiki_EuroLeague_2026-10-29_crvenazvezdameridanbet_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Crvena zvezda Meridanbet,Bayern Munich,103-73,found,2
+wiki_EuroLeague_2026-10-29_maccabirapydtelaviv_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Maccabi Rapyd Tel Aviv,Paris Basketball,94-99,no_report_found,0
+wiki_EuroLeague_2026-10-29_realmadrid_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Real Madrid,Fenerbahçe Tarfin,95-76,found,2
+wiki_EuroLeague_2026-10-30_dubaibasketball_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Dubai Basketball,Hapoel IBI Tel Aviv,97-83,found,1
+wiki_EuroLeague_2026-10-30_anadoluefes_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Anadolu Efes,Panathinaikos AKTOR,83-68,no_report_found,0
+wiki_EuroLeague_2026-10-30_algiris_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Žalgiris,Partizan Mozzart Bet,87-80,found,1
+wiki_EuroLeague_2026-10-30_ldlcasvel_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,LDLC ASVEL,Baskonia,94-79,no_report_found,0
+wiki_EuroLeague_2026-10-30_olympiacos_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Olympiacos,Armani Olimpia Milan,84-78,found,1
+wiki_EuroLeague_2026-10-30_virtusbologna_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Virtus Bologna,Beşiktaş,101-103,found,2
+wiki_EuroLeague_2026-10-30_barcelona_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Barcelona,Valencia Basket,98-94,no_report_found,0
+wiki_EuroLeague_2026-11-04_realmadrid_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-04,Real Madrid,Panathinaikos AKTOR,112-115,found,1
+wiki_EuroLeague_2026-11-05_anadoluefes_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Anadolu Efes,Paris Basketball,90-95,found,2
+wiki_EuroLeague_2026-11-05_fenerbahetarfin_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Fenerbahçe Tarfin,Baskonia,84-65,found,2
+wiki_EuroLeague_2026-11-05_hapoelibitelaviv_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Hapoel IBI Tel Aviv,Barcelona,90-93,no_report_found,0
+wiki_EuroLeague_2026-11-05_ldlcasvel_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,LDLC ASVEL,Bayern Munich,95-99,no_report_found,0
 wiki_EuroLeague_2026-11-05_armaniolimpiamilan_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Armani Olimpia Milan,Valencia Basket,73-84,found,1
 wiki_EuroLeague_2026-11-06_beikta_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Beşiktaş,Žalgiris,67-83,found,2
 wiki_EuroLeague_2026-11-06_olympiacos_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Olympiacos,Crvena zvezda Meridianbet,57-62,no_report_found,0
@@ -558,31 +558,31 @@ wiki_AustraliaNBL_2026-11-21_melbourneunited_newzealandbreakers,basketball_r2/da
 wiki_AustraliaNBL_2026-11-22_southeastmelbournephoenix_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-22,S.E. Melbourne Phoenix,Cairns Taipans,92-95,found,1
 wiki_AustraliaNBL_2026-11-22_brisbanebullets_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-22,Brisbane Bullets,Sydney Kings,115-104,found,1
 wiki_AustraliaNBL_2026-12-05_adelaideers_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-12-05,Adelaide 36ers,Tasmania JackJumpers,90-99,found,2
-grid_SpainLigaACB_2026-27_1_asisajoventut_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Barça,113-89,not_attempted,0
-grid_SpainLigaACB_2026-27_1_asisajoventut_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Casademont Zgz,99-94,not_attempted,0
-grid_SpainLigaACB_2026-27_1_asisajoventut_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,MoraBanc And,96-75,not_attempted,0
-grid_SpainLigaACB_2026-27_1_asisajoventut_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Surne Bilbao,78-81,not_attempted,0
-grid_SpainLigaACB_2026-27_1_bara_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Casademont Zgz,99-81,not_attempted,0
-grid_SpainLigaACB_2026-27_1_bara_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Leyma Coruña,119-101,not_attempted,0
-grid_SpainLigaACB_2026-27_1_bara_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Monbus Obra,108-83,not_attempted,0
-grid_SpainLigaACB_2026-27_1_bara_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Río Breogán,99-91,not_attempted,0
-grid_SpainLigaACB_2026-27_1_bara_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Valencia Basket,89-86,not_attempted,0
-grid_SpainLigaACB_2026-27_1_casademontzgz_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,FIATC Girona,107-78,not_attempted,0
-grid_SpainLigaACB_2026-27_1_casademontzgz_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,iLERNA Lleida,109-98,not_attempted,0
-grid_SpainLigaACB_2026-27_1_casademontzgz_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Unicaja,96-91,not_attempted,0
-grid_SpainLigaACB_2026-27_1_casademontzgz_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Valencia Basket,82-97,not_attempted,0
-grid_SpainLigaACB_2026-27_1_fiatcgirona_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Asisa Joventut,101-87,not_attempted,0
-grid_SpainLigaACB_2026-27_1_fiatcgirona_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Leyma Coruña,110-90,not_attempted,0
-grid_SpainLigaACB_2026-27_1_fiatcgirona_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Surne Bilbao,92-87,not_attempted,0
-grid_SpainLigaACB_2026-27_1_fiatcgirona_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,UCAM Murcia,84-77,not_attempted,0
-grid_SpainLigaACB_2026-27_1_ilernalleida_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Kosner Baskonia,93-98,not_attempted,0
-grid_SpainLigaACB_2026-27_1_ilernalleida_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Real Madrid,86-122,not_attempted,0
-grid_SpainLigaACB_2026-27_1_ilernalleida_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Recoletas Salud,81-94,not_attempted,0
-grid_SpainLigaACB_2026-27_1_kosnerbaskonia_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Asisa Joventut,93-73,not_attempted,0
-grid_SpainLigaACB_2026-27_1_kosnerbaskonia_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,FIATC Girona,118-78,not_attempted,0
-grid_SpainLigaACB_2026-27_1_kosnerbaskonia_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Real Madrid,84-98,not_attempted,0
-grid_SpainLigaACB_2026-27_1_lalagunatfe_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Asisa Joventut,80-74,not_attempted,0
-grid_SpainLigaACB_2026-27_1_lalagunatfe_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Barça,94-82,not_attempted,0
+grid_SpainLigaACB_2026-27_1_asisajoventut_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Barça,113-89,found,1
+grid_SpainLigaACB_2026-27_1_asisajoventut_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Casademont Zgz,99-94,no_report_found,0
+grid_SpainLigaACB_2026-27_1_asisajoventut_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,MoraBanc And,96-75,no_report_found,0
+grid_SpainLigaACB_2026-27_1_asisajoventut_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Surne Bilbao,78-81,no_report_found,0
+grid_SpainLigaACB_2026-27_1_bara_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Casademont Zgz,99-81,found,1
+grid_SpainLigaACB_2026-27_1_bara_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Leyma Coruña,119-101,found,1
+grid_SpainLigaACB_2026-27_1_bara_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Monbus Obra,108-83,no_report_found,0
+grid_SpainLigaACB_2026-27_1_bara_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Río Breogán,99-91,found,2
+grid_SpainLigaACB_2026-27_1_bara_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Valencia Basket,89-86,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,FIATC Girona,107-78,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,iLERNA Lleida,109-98,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Unicaja,96-91,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Valencia Basket,82-97,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Asisa Joventut,101-87,found,1
+grid_SpainLigaACB_2026-27_1_fiatcgirona_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Leyma Coruña,110-90,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Surne Bilbao,92-87,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,UCAM Murcia,84-77,no_report_found,0
+grid_SpainLigaACB_2026-27_1_ilernalleida_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Kosner Baskonia,93-98,found,1
+grid_SpainLigaACB_2026-27_1_ilernalleida_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Real Madrid,86-122,found,1
+grid_SpainLigaACB_2026-27_1_ilernalleida_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Recoletas Salud,81-94,no_report_found,0
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Asisa Joventut,93-73,no_report_found,0
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,FIATC Girona,118-78,found,1
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Real Madrid,84-98,found,1
+grid_SpainLigaACB_2026-27_1_lalagunatfe_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Asisa Joventut,80-74,found,2
+grid_SpainLigaACB_2026-27_1_lalagunatfe_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Barça,94-82,found,2
 grid_SpainLigaACB_2026-27_1_lalagunatfe_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Casademont Zgz,80-81,not_attempted,0
 grid_SpainLigaACB_2026-27_1_lalagunatfe_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Kosner Baskonia,82-77,not_attempted,0
 grid_SpainLigaACB_2026-27_1_lalagunatfe_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Monbus Obra,106-76,not_attempted,0

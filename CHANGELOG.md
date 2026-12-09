@@ -1,5 +1,11 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 9 December 2026 — bulk statistics, target competitions (owner request; no version change)
+
+Owner: make sure the listed top competitions in ten sports are recorded and downloading, raw main data for 2026 and 2025-26 first, no derived data. [Index](research/bulk_stats/ROUND2.md), [list](research/bulk_stats/TARGET_COMPETITIONS.md).
+- New `afl_r2/` and `browser_r2/`; `COVERAGE_TARGETS.csv` in every sport folder; mirror-sourced data is labelled `source_type=workaround`.
+- Raw pages are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 7 December 2026 — bulk statistics round two (owner request; no version change)
 
 Owner: more leagues and games, baseball, basketball, and post-match reports. [Index](research/bulk_stats/ROUND2.md).

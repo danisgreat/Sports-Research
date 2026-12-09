@@ -1,5 +1,7 @@
 """statsapi.mlb.com: schedules (results) for all competitions, then game feeds (box score, line score, plays, pitches).
-Resumable: every URL is skipped if raw/ and RECEIPTS.csv already hold it. One connection, >=1.0 s gap."""
+Resumable: every URL is skipped if raw/ and RECEIPTS.csv already hold it. One connection, >=1.0 s gap.
+No raw-size cap (the earlier 4 GB stop was lifted by the owner 2026-12-09: data size is unlimited). Stops only on 403/429.
+Order: 2026 calendar + 2025-26 winter feeds first (priority queue in main), then older seasons."""
 import json, sys, os, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, fetch
@@ -8,14 +10,14 @@ D = 1.0
 # competition key -> (sportId, leagueIds)
 COMPS = {
  "MLB": (1, "103,104"),
- "WBC": (51, "160"),
+ "WBC": (51, "160"), "WBC26": (51, "160,159"),
  "AAA_IL": (11, "117"), "AAA_PCL": (11, "112"),
  "NCAA_D1": (22, "107"),
  "LMB": (23, "125"),
  "ABL": (17, "595"),
  "LMP": (17, "132"), "LVBP": (17, "135"), "LBPRC": (17, "133"), "LIDOM": (17, "131"), "CARIBBEAN_SERIES": (17, "162"), "AFL": (17, "119"),
 }
-def months(y0=2021, end=dt.date(2026, 12, 5)):
+def months(y0=2021, end=dt.date.today()):
     for y in range(y0, end.year + 1):
         for m in range(1, 13):
             a = dt.date(y, m, 1)
@@ -31,6 +33,7 @@ def run_schedules(comps):
         for a, b in months():
             if comp == "WBC" and a.year != 2023: continue
             if comp == "WBC" and a.month not in (2, 3, 4): continue
+            if comp == "WBC26" and (a.year not in (2025, 2026) or a.month not in (2, 3, 4)): continue  # 2026 WBC + 2025 qualifiers, added 2026-12-09
             if comp in ("MLB", "AAA_IL", "AAA_PCL", "NCAA_D1", "LMB") and a.month in (12, 1): continue
             if comp == "ABL" and a.month in (5, 6, 7, 8, 9): continue
             u = sched_url(sport, leagues, a, b, comp)
@@ -49,12 +52,19 @@ def games_from_schedules():
                     out.append((comp, g.get("season"), g["gamePk"], g.get("gameType"), g.get("officialDate"), g["status"]["abstractGameState"], g["status"].get("detailedState")))
     return out
 def feed_url(pk): return f"https://statsapi.mlb.com/api/v1.1/game/{pk}/feed/live"
+def not_found_urls():
+    """feed URLs that already answered 404 (no feed exists); not asked again"""
+    import csv
+    try:
+        with open(common.fetch.REC) as f: return {r["url"] for r in csv.DictReader(f) if r["http_status"] == "404"}
+    except FileNotFoundError: return set()
 def run_feeds(queue):
     n = 0
+    nf = not_found_urls()
     for comp, season, pk, gt, date, st, det in queue:
         if st != "Final" or det in ("Postponed", "Cancelled"): continue
         u = feed_url(pk)
-        if common.have(u): continue
+        if common.have(u) or u in nf: continue
         try:
             s, b = common.fetch_url(u, delay=D)
         except fetch.Stop as e:
@@ -92,7 +102,7 @@ def run_ref():
             for sp in (23, 22, 31, 32): urls.append(f"{B2}/stats?stats=season&group={grp}&playerPool=all&season={y}&sportIds={sp}&limit=5000")
             if y == 2023: urls.append(f"{B2}/stats?stats=season&group={grp}&playerPool=all&season=2023&sportIds=51&limit=5000")
         urls.append(f"{B2}/draft/{y}")
-        for a, b in months(y, dt.date(2026, 12, 5)):
+        for a, b in months(y):
             if a.year == y: urls.append(f"{B2}/transactions?startDate={a}&endDate={b}&sportId=1")
     for u in urls:
         try: s, b = common.fetch_url(u, delay=D)
@@ -112,14 +122,14 @@ def run_ref():
 def main():
     common.log("download_statsapi.log", "start")
     # stage 1: results for every competition
-    run_schedules(["MLB", "WBC", "NCAA_D1", "LMB", "ABL", "AAA_IL", "AAA_PCL", "LMP", "LVBP", "LBPRC", "LIDOM", "CARIBBEAN_SERIES", "AFL"])
+    run_schedules(["MLB", "WBC", "WBC26", "NCAA_D1", "LMB", "ABL", "AAA_IL", "AAA_PCL", "LMP", "LVBP", "LBPRC", "LIDOM", "CARIBBEAN_SERIES", "AFL"])
     common.log("download_statsapi.log", "schedules done")
     games = games_from_schedules()
     key = lambda g: (g[4] or "", g[2])
     wbc = sorted([g for g in games if g[0] == "WBC"], key=key)
     mlb_post = sorted([g for g in games if g[0] == "MLB" and g[3] in ("F", "D", "L", "W")], key=lambda g: (-int(g[1]), key(g)))
     mlb_reg = sorted([g for g in games if g[0] == "MLB" and g[3] == "R"], key=lambda g: (-int(g[1]), key(g)))
-    small_order = ["ABL", "NCAA_D1", "CARIBBEAN_SERIES"]
+    small_order = ["ABL", "NCAA_D1", "CARIBBEAN_SERIES", "WBC26"]
     big_order = ["LMB", "AAA_IL", "AAA_PCL", "LMP", "LVBP", "LIDOM", "LBPRC", "AFL"]
     gt_ok = ("R", "F", "D", "L", "W", "P", "C", "E", "I", "A")
     small = [g for g in games if g[0] in small_order and g[3] in gt_ok]
@@ -135,6 +145,29 @@ def main():
             while any(lists):
                 for l in lists:
                     if l: rr.append(l.pop(0))
+    # PRIORITY (owner 2026-12-09): 2026 calendar + 2025-26 winter feeds first
+    winter = ("LMP", "LVBP", "LIDOM", "LBPRC", "AFL", "CARIBBEAN_SERIES")
+    dkey = lambda g: g[4] or ""
+    def pri(g):
+        c, d_, gt = g[0], dkey(g), g[3]
+        if c == "MLB": return 0 if (d_ >= "2026-01-01" and gt in ("R", "F", "D", "L", "W")) else None
+        if gt not in gt_ok: return None
+        if c == "LMB" and d_ >= "2026-01-01": return 1
+        if c in winter and "2025-09-01" <= d_ < "2026-07-01": return 2
+        if c in winter and d_ >= "2026-07-01": return 3
+        if d_ >= "2026-01-01": return 0          # AAA, NCAA, ABL 2026 (already complete, cheap check)
+        return None
+    prio = []
+    for tier in range(4):
+        grp = {}
+        for g in games:
+            if pri(g) == tier: grp.setdefault(g[0], []).append(g)
+        lists = [sorted(v, key=key) for v in grp.values()]
+        while any(lists):
+            for l in lists:
+                if l: prio.append(l.pop(0))
+    run_feeds(prio)
+    common.log("download_statsapi.log", "priority queue (2026 + 2025-26 winter) done")
     run_feeds(wbc + mlb_post)
     run_ref()
     run_feeds(mlb_reg)

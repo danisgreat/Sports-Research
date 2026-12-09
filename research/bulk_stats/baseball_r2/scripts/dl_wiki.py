@@ -29,6 +29,13 @@ def titles():
           ("MLB", 0, "Major League Baseball"), ("NPB", 0, "Nippon Professional Baseball"), ("KBO", 0, "KBO League"), ("CPBL", 0, "Chinese Professional Baseball League"),
           ("ABL", 0, "Australian Baseball League"), ("LMB", 0, "Mexican League"), ("AAA", 0, "International League"), ("AAA", 0, "Pacific Coast League"),
           ("WBC", 2026, "2026 World Baseball Classic")]
+    # added 2026-12-09: WBC 2026 sub-pages, qualifiers, WBSC Premier12 2024
+    T += [("WBC", 2026, f"2026 World Baseball Classic – Pool {p}") for p in "ABCD"]
+    T += [("WBC", 2026, "2026 World Baseball Classic knockout stage"), ("WBC", 2026, "2026 World Baseball Classic Qualifiers"), ("WBC", 2026, "2026 World Baseball Classic qualifiers"),
+          ("WBC", 2026, "2026 World Baseball Classic – Final"), ("WBC", 2026, "2026 World Baseball Classic rosters"), ("WBC", 2023, "2023 World Baseball Classic rosters")]
+    T += [("PREMIER12", 2024, "2024 WBSC Premier12"), ("PREMIER12", 2024, "2024 WBSC Premier12 – Group A"), ("PREMIER12", 2024, "2024 WBSC Premier12 – Group B"),
+          ("PREMIER12", 2024, "2024 WBSC Premier12 – Super Round"), ("PREMIER12", 2024, "2024 WBSC Premier12 Super Round"), ("PREMIER12", 2024, "2024 WBSC Premier12 knockout stage"),
+          ("PREMIER12", 2024, "2024 WBSC Premier12 rosters"), ("PREMIER12", 2024, "WBSC Premier12"), ("PREMIER12", 2019, "2019 WBSC Premier12")]
     return T
 def url(t): return "https://en.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_"), safe="_(),'-")
 def main():

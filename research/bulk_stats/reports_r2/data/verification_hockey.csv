@@ -29,3 +29,23 @@ game_id,game_date,home,away,outlet,headline,url,teams_named,date_evidence,result
 44824,2026-11-07,New York Islanders,New Jersey Devils,ESPN,"Devils 5-4 Islanders (Nov 7, 2026) Game Recap",https://www.espn.com/nhl/recap?gameId=401892667,both,2026-11-07,PASS
 44825,2026-11-07,Ottawa Senators,Utah Mammoth,NHL.com,Cousins breaks tie late in third period to lift Senators past Mammoth,https://www.nhl.com/news/utah-mammoth-ottawa-senators-game-recap-november-7-2026,both,2026-11-07,PASS
 44862,2026-11-12,Utah Mammoth,St. Louis Blues,NHL.com,"Hofer makes 29 saves, Blues defeat Mammoth in double shutout",https://www.nhl.com/news/st-louis-blues-utah-mammoth-game-recap-november-12-2026,both,2026-11-12,PASS
+2701388,2026-10-16,Jokerit,Ässät,Jokerit (club site),"Ottelukooste: Ässät haki pisteet Arenasta, yksi hyvä erä ei riitä kärkijoukkuetta vastaan",https://www.jokerit.fi/uutiset/ottelukooste-assat-haki-pisteet-arenasta-yksi-hyva-era-ei-riita-karkijoukkuetta-vastaan,both,none,PARTIAL
+2701491,2026-11-28,Pelicans,KooKoo,KooKoo (club site),KooKoo taipui Lahdessa,https://www.kookoo.fi/artikkelit/kookoo-taipui-lahdessa-pelicansin-ylivoima-ratkaisi-lukemin-7-1/,both,none,PARTIAL
+2701487,2026-11-27,HIFK,SaiPa,SaiPa (club site),HIFK ratkaisi viime hetkillä,https://saipa.fi/fi-fi/article/otteluraportti/hifk-ratkaisi-viime-hetkilla-saipan-pitka-voittoputki-punanutuista-katkesi/9565/,both,none,PARTIAL
+2701441,2026-11-11,K-Espoo,Sport,MTV Uutiset,Sport hurjana Kiekko-Espoon vieraana,https://www.mtvuutiset.fi/artikkeli/hurjaa-menoa-sm-liigassa-tappioletkussa-rampinyt-seura-ilmiliekeissa/9419706,both,none,PARTIAL
+2701283,2026-11-20,Pelicans,Lukko,Etelä-Suomen Sanomat,Lukko jyräsi päätöserässä Pelicansin yli,https://www.ess.fi/urheilu/9975138,both,none,PARTIAL
+2701416,2026-10-27,KalPa,Sport,Savon Sanomat,KalPa otti taisteluvoiton sitkeistä vaasalaisista,https://www.savonsanomat.fi/urheilu/9906143,one,none,PARTIAL
+2701490,2026-11-28,JYP,KalPa,JYP (club site),Otteluraportti: KalPa kävi ryöstöretkellä Jyväskylässä,https://www.jypliiga.fi/2026/11/otteluraportti-kalpa-kavi-ryostoretkella-jyvaskylassa/,both,2026-11,PASS
+2701413,2026-10-24,Pelicans,Tappara,Tappara (club site),Piste mukaan Lahdesta,https://www.tappara.fi/?liigagameview=46081&tab=postGameArticle,one,none,PARTIAL
+2701495,2026-11-28,Ässät,Kärpät,Oulun Kärpät (club site),Ei pisteitä Porista.,https://www.karpat.fi/uutiset/ei-pisteit%C3%A4-porista,one,none,PARTIAL
+2701503,2026-12-03,Tappara,JYP,JYP (club site),Otteluraportti: Tappara vahvempi Tampereella.,https://www.jypliiga.fi/2026/12/otteluraportti-tappara-vahvempi-tampereella/,both,2026-12,PASS
+2701453,2026-11-14,Kärpät,Tappara,SSS.fi,Kärpät pesi kasvonsa murskaamalla Tapparan,https://www.sss.fi/2026/11/karpat-pesi-kasvonsa-murskaamalla-tapparan/,both,2026-11,PASS
+2701492,2026-11-28,SaiPa,Jokerit,SaiPa (club site),SaiPa nousi viime hetkillä rinnalle ja jatkoajalla voittoon Jokereista,https://saipa.fi/fi-fi/article/otteluraportti/saipa-nousi-viime-hetkilla-rinnalle-ja-jatkoajalla-voittoon-jokereista/9566/,both,none,PARTIAL
+2701396,2026-10-20,HPK,Pelicans,Hämeen Sanomat,"Vain liigadebytantti sai kiekon Pelicansin maaliin, kun HPK taipui kotonaan",https://www.hameensanomat.fi/urheilu/9888181,both,none,PARTIAL
+2701422,2026-10-28,Pelicans,SaiPa,SaiPa (club site),Siipirikkoinen SaiPa hävisi Pelicansille selvin numeroin,https://saipa.fi/fi-fi/article/otteluraportti/siipirikkoinen-saipa-havisi-pelicansille-selvin-numeroin/9513/,both,none,PARTIAL
+2701395,2026-10-17,Ässät,TPS,Porin Ässät (club site),Ässät-TPS 2-4,https://assat.com/assat-tps-2-4/,both,none,PARTIAL
+2701438,2026-11-11,Jukurit,Ässät,Porin Ässät (club site),Jukurit-Ässät 3-1,https://assat.com/jukurit-assat-3-1/,both,none,PARTIAL
+2701434,2026-10-31,Kärpät,Jukurit,Oulun Kärpät (club site),Tiukka tappio Halloween-illassa,https://www.karpat.fi/uutiset/otteluraportti-k%C3%A4rp%C3%A4t-jukurit,both,none,PARTIAL
+2701425,2026-10-30,KalPa,Jokerit,Jokerit (club site),Ottelukooste: ei pisteitä Kuopiosta,https://www.jokerit.fi/uutiset/ottelukooste-ei-pisteita-kuopiosta,one,none,PARTIAL
+2701411,2026-10-24,KooKoo,Jokerit,Jokerit (club site),Ottelukooste: kauden ensimmäinen vierasvoitto Kouvolan maalijuhlissa,https://www.jokerit.fi/uutiset/ottelukooste-kauden-ensimmainen-vierasvoitto-kouvolan-maalijuhlissa,one,none,PARTIAL
+2701404,2026-10-23,K-Espoo,HIFK,ElmoTV,Miettisen luotsaama HIFK voitti Espoossa,https://elmotv.com/tilannehuone/miettisen-luotsaama-hifk-voitti-espoossa/,both,none,PARTIAL

@@ -1,0 +1,75 @@
+competition,season,status,games_saved,source,gap_reason,next_action
+Rugby World Cup,2021,none,0,,no men's Rugby World Cup in this year (2023 held; 2027 not yet played),women's RWC 2025 is not downloaded (women's excluded in the crawl); check RugbyPass on request
+Rugby World Cup,2022,none,0,,no men's Rugby World Cup in this year (2023 held; 2027 not yet played),women's RWC 2025 is not downloaded (women's excluded in the crawl); check RugbyPass on request
+Rugby World Cup,2023,complete,48,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",men's only,none
+Rugby World Cup,2024,none,0,,no men's Rugby World Cup in this year (2023 held; 2027 not yet played),women's RWC 2025 is not downloaded (women's excluded in the crawl); check RugbyPass on request
+Rugby World Cup,2025,none,0,,no men's Rugby World Cup in this year (2023 held; 2027 not yet played),women's RWC 2025 is not downloaded (women's excluded in the crawl); check RugbyPass on request
+Rugby World Cup,2026,none,0,,no men's Rugby World Cup in this year (2023 held; 2027 not yet played),women's RWC 2025 is not downloaded (women's excluded in the crawl); check RugbyPass on request
+Six Nations,2021,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Six Nations,2022,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Six Nations,2023,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Six Nations,2024,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Six Nations,2025,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Six Nations,2026,complete,15,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2021,complete,12,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2022,complete,12,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2023,complete,6,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2024,complete,12,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2025,complete,12,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+The Rugby Championship,2026,none,0,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","RugbyPass lists no 2026 Rugby Championship; the 2026 southern-hemisphere tests were played as the Nations Championship / Rugby's Greatest Rivalry (in rugby_union: nations-championship 42, rugbys-greatest-rivalry 8)",none (no permitted source found for it)
+European Champions Cup,2021/22,complete,71,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+European Champions Cup,2022/23,complete,63,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+European Champions Cup,2023/24,complete,63,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+European Champions Cup,2024/25,complete,63,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+European Champions Cup,2025/26,complete,63,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+European Champions Cup,2026/27,partial,12,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/","season in progress: 12 of 48 listed fixtures played, season runs to 20270117",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+Super Rugby Pacific,2021,complete,69,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Super Rugby Pacific,2022,complete,91,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Super Rugby Pacific,2023,complete,91,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Super Rugby Pacific,2024,complete,91,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Super Rugby Pacific,2025,complete,83,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Super Rugby Pacific,2026,complete,83,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2021/22,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2022/23,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2023/24,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2024/25,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2025/26,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Top 14,2026/27,partial,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 77 of 182 listed fixtures played, season runs to 20270605; 1 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap)",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+United Rugby Championship,2021/22,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+United Rugby Championship,2022/23,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+United Rugby Championship,2023/24,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+United Rugby Championship,2024/25,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+United Rugby Championship,2025/26,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+United Rugby Championship,2026/27,partial,48,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 48 of 144 listed fixtures played, season runs to 20270515",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+Premiership Rugby,2021/22,complete,156,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",3 listed fixtures not played (cancelled/postponed per RugbyPass),none
+Premiership Rugby,2022/23,complete,113,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Premiership Rugby,2023/24,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Premiership Rugby,2024/25,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Premiership Rugby,2025/26,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
+Premiership Rugby,2026/27,partial,30,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 30 of 90 listed fixtures played, season runs to 20270605; 1 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap)",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+Japan League One,2021/22,none,0,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",RugbyPass has no Top League 2021-22 list; League One began 2022-23,none (no permitted source found for it)
+Japan League One,2022/23,complete,100,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+Japan League One,2023/24,complete,100,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+Japan League One,2024/25,complete,114,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+Japan League One,2025/26,complete,114,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+Japan League One,2026/27,none,0,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",108 fixtures listed from 20261211; none played yet,re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+NPC (Bunnings NPC),2021,complete,69,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",7 listed fixtures not played (cancelled/postponed per RugbyPass),none
+NPC (Bunnings NPC),2022,complete,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+NPC (Bunnings NPC),2023,complete,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+NPC (Bunnings NPC),2024,complete,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+NPC (Bunnings NPC),2025,complete,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+NPC (Bunnings NPC),2026,complete,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+Currie Cup,2021,complete,40,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",5 listed fixtures not played (cancelled/postponed per RugbyPass); 4 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+Currie Cup,2022,complete,44,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",1 listed fixtures not played (cancelled/postponed per RugbyPass); 4 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+Currie Cup,2023,complete,59,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",4 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+Currie Cup,2024,complete,43,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",3 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+Currie Cup,2025,complete,31,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",4 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+Currie Cup,2026,complete,31,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",8 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap),none
+EPCR Challenge Cup,2021/22,complete,45,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+EPCR Challenge Cup,2022/23,complete,51,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+EPCR Challenge Cup,2023/24,complete,51,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+EPCR Challenge Cup,2024/25,complete,51,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+EPCR Challenge Cup,2025/26,complete,51,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
+EPCR Challenge Cup,2026/27,partial,9,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/","season in progress: 9 of 36 listed fixtures played, season runs to 20270117",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+"Nations Championship 2026 (successor to TRC/July+Nov tests, in rugby_union)",2026,complete,42,RugbyPass - rugby_union/,,none
+Rugby's Greatest Rivalry 2026 (in rugby_union),2026,complete,8,RugbyPass - rugby_union/,,none

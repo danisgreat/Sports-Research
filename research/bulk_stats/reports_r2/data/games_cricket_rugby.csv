@@ -22,42 +22,42 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1513374,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Hampshire,Glamorgan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513375,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Somerset,Sussex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513376,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Sussex,Essex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513377,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Yorkshire,Surrey,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513377,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Yorkshire,Surrey,,,found,1,,2
 1513378,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Nottinghamshire,Leicestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513379,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Glamorgan,Somerset,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513380,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Warwickshire,Hampshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513381,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Nottinghamshire,Hampshire,,,found,1,,2
-1513382,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Yorkshire,Essex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513383,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Glamorgan,Warwickshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513382,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Yorkshire,Essex,,,found,1,,2
+1513383,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Glamorgan,Warwickshire,,,found,1,,2
 1513384,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Sussex,Surrey,,,found,1,,1
 1513385,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Somerset,Leicestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513386,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Essex,Warwickshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513387,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Hampshire,Leicestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513388,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Yorkshire,Somerset,,,found,1,,2
-1513389,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Glamorgan,Surrey,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513389,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Glamorgan,Surrey,,,found,1,,2
 1513390,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Nottinghamshire,Sussex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513391,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Leicestershire,Warwickshire,,,found,1,,2
 1513392,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Nottinghamshire,Yorkshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513393,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Sussex,Hampshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513394,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Glamorgan,Essex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513395,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Surrey,Somerset,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513428,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-20,Kent,Middlesex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513395,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-24,Surrey,Somerset,,,found,1,,2
+1513428,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-20,Kent,Middlesex,,,found,1,,2
 1513429,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-20,Durham,Derbyshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513430,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-20,Northamptonshire,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513431,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-20,Gloucestershire,Worcestershire,,,found,1,,1
-1513432,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Derbyshire,Middlesex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513432,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Derbyshire,Middlesex,,,found,1,,1
 1513433,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Kent,Northamptonshire,,,found,1,,1
 1513434,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Lancashire,Worcestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513435,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Gloucestershire,Durham,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513435,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-08-27,Gloucestershire,Durham,,,found,1,,2
 1513436,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Gloucestershire,Derbyshire,,,found,1,,2
 1513437,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Kent,Worcestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513438,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Durham,Northamptonshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513438,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Durham,Northamptonshire,,,found,1,,2
 1513439,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-02,Middlesex,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513440,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Derbyshire,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513441,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Worcestershire,Northamptonshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513442,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Durham,Middlesex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513443,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-08,Gloucestershire,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513444,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Durham,Worcestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513444,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Durham,Worcestershire,,,found,1,,2
 1513445,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Derbyshire,Northamptonshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513446,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Middlesex,Gloucestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513447,cricket/data/matches.csv,cricket,"County Championship (MDM, male)",2026-09-15,Lancashire,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -69,14 +69,14 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1513491,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Essex,Worcestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513492,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Hampshire,Durham,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513493,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Nottinghamshire,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513494,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Leicestershire,Somerset,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513494,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Leicestershire,Somerset,,,found,1,,2
 1513495,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Middlesex,Yorkshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513496,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Northamptonshire,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513497,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-02,Gloucestershire,Warwickshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513498,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-05,Hampshire,Glamorgan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513499,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-05,Surrey,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513500,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Durham,Middlesex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513501,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Essex,Glamorgan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513501,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Essex,Glamorgan,,,found,1,,2
 1513502,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Gloucestershire,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513503,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Warwickshire,Leicestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513504,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Northamptonshire,Nottinghamshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -84,7 +84,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1513506,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Sussex,Worcestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513507,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-07,Derbyshire,Yorkshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513508,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Middlesex,Derbyshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513509,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Durham,Essex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513509,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Durham,Essex,,,found,1,,2
 1513510,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Worcestershire,Glamorgan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513511,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Nottinghamshire,Gloucestershire,,,found,1,,2
 1513512,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Leicestershire,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -92,14 +92,14 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1513514,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Hampshire,Sussex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513515,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-09,Lancashire,Warwickshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513516,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Essex,Yorkshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513517,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Northamptonshire,Gloucestershire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513517,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Northamptonshire,Gloucestershire,,,found,1,,1
 1513518,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Derbyshire,Hampshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513519,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Middlesex,Sussex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513520,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Lancashire,Somerset,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513521,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Surrey,Nottinghamshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513522,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Warwickshire,Kent,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513523,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-11,Worcestershire,Durham,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1513524,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-14,Durham,Lancashire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1513524,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-14,Durham,Lancashire,,,found,1,,2
 1513525,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-14,Yorkshire,Nottinghamshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513526,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-16,Leicestershire,Nottinghamshire,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1513527,cricket/data/matches.csv,cricket,"One-Day Cup (ODM, male)",2026-08-16,Durham,Middlesex,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -245,7 +245,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1534215,cricket/data/matches.csv,cricket,"Caribbean Premier League (T20, male)",2026-09-17,Guyana Amazon Warriors,Antigua and Barbuda Falcons,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1534216,cricket/data/matches.csv,cricket,"Caribbean Premier League (T20, male)",2026-09-18,Guyana Amazon Warriors,Jamaica Kingsmen,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1534217,cricket/data/matches.csv,cricket,"Caribbean Premier League (T20, male)",2026-09-20,Jamaica Kingsmen,Antigua and Barbuda Falcons,,,found,1,,2
-1535494,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-28,Police Sports Club,Moors Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1535494,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-28,Police Sports Club,Moors Sports Club,,,no_report_found,1,,0
 1535495,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-28,Nondescripts Cricket Club,Sinhalese Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535496,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-28,Kurunegala Youth Cricket Club,Burgher Recreation Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535497,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-28,Colts Cricket Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -256,10 +256,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1535502,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-01,Nugegoda Sports Welfare Club,Moors Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535503,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-01,Ace Capital Cricket Club,Nondescripts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535504,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-01,Burgher Recreation Club,Tamil Union Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1535505,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-01,Colts Cricket Club,Bloomfield Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1535505,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-01,Colts Cricket Club,Bloomfield Cricket and Athletic Club,,,no_report_found,1,,0
 1535506,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Kurunegala Youth Cricket Club,Colombo Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535507,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Panadura Sports Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1535508,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Nugegoda Sports Welfare Club,Police Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1535508,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Nugegoda Sports Welfare Club,Police Sports Club,,,no_report_found,1,,0
 1535509,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Ace Capital Cricket Club,Sinhalese Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535510,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Moors Sports Club,Burgher Recreation Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535511,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-09-05,Nondescripts Cricket Club,Colts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -273,11 +273,11 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1535519,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-16,Bloomfield Cricket and Athletic Club,Panadura Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535520,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-17,Nugegoda Sports Welfare Club,Burgher Recreation Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535521,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-16,Colts Cricket Club,Ace Capital Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1535522,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-16,Nondescripts Cricket Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1535522,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-16,Nondescripts Cricket Club,Badureliya Sports Club,,,no_report_found,1,,0
 1535523,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-16,Kurunegala Youth Cricket Club,Moors Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535524,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Burgher Recreation Club,Colombo Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535525,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Panadura Sports Club,Colts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1535526,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Nondescripts Cricket Club,Bloomfield Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1535526,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Nondescripts Cricket Club,Bloomfield Cricket and Athletic Club,,,no_report_found,1,,0
 1535527,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Moors Sports Club,Tamil Union Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535528,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Police Sports Club,Kurunegala Youth Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1535529,cricket/data/matches.csv,cricket,"Major Clubs T20 Tournament (T20, male)",2026-08-20,Sinhalese Sports Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -337,7 +337,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1543945,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-10-29,Melbourne Stars,Hobart Hurricanes,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543946,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-10-30,Brisbane Heat,Sydney Sixers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543947,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-10-31,Adelaide Strikers,Melbourne Stars,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1543948,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-10-31,Melbourne Renegades,Perth Scorchers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1543948,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-10-31,Melbourne Renegades,Perth Scorchers,,,no_report_found,1,,0
 1543949,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-01,Brisbane Heat,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543950,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-01,Sydney Sixers,Hobart Hurricanes,,,found,1,,1
 1543951,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-02,Perth Scorchers,Melbourne Stars,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -345,7 +345,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1543953,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-05,Brisbane Heat,Adelaide Strikers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543954,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-05,Perth Scorchers,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543955,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-06,Sydney Sixers,Melbourne Stars,,,found,1,,1
-1543956,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-07,Melbourne Renegades,Adelaide Strikers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1543956,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-07,Melbourne Renegades,Adelaide Strikers,,,no_report_found,1,,0
 1543957,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-07,Hobart Hurricanes,Brisbane Heat,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543958,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-08,Sydney Sixers,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543959,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-08,Melbourne Stars,Perth Scorchers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -353,14 +353,14 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1543961,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-11,Sydney Thunder,Perth Scorchers,,,no_report_found,1,,0
 1543962,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-12,Melbourne Stars,Brisbane Heat,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543963,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-12,Sydney Sixers,Melbourne Renegades,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1543964,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-14,Hobart Hurricanes,Brisbane Heat,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1543964,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-14,Hobart Hurricanes,Brisbane Heat,,,found,1,,2
 1543965,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-14,Adelaide Strikers,Perth Scorchers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543966,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-15,Sydney Sixers,Melbourne Renegades,,,found,1,,2
 1543967,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-16,Melbourne Stars,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543968,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-17,Adelaide Strikers,Sydney Sixers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543969,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-19,Perth Scorchers,Hobart Hurricanes,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543970,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-19,Brisbane Heat,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1543971,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-20,Melbourne Renegades,Adelaide Strikers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1543971,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-20,Melbourne Renegades,Adelaide Strikers,,,no_report_found,1,,0
 1543972,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-21,Sydney Thunder,Hobart Hurricanes,,,found,,,2
 1543973,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-21,Perth Scorchers,Sydney Sixers,,,no_report_found,1,,0
 1543974,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-22,Adelaide Strikers,Brisbane Heat,,,found,,,2
@@ -370,7 +370,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1543978,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-26,Melbourne Stars,Sydney Sixers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543979,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-27,Perth Scorchers,Hobart Hurricanes,,,found,1,,1
 1543980,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-28,Melbourne Stars,Melbourne Renegades,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1543981,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-28,Sydney Sixers,Sydney Thunder,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1543981,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-28,Sydney Sixers,Sydney Thunder,,,found,1,,2
 1543982,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-29,Perth Scorchers,Brisbane Heat,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543983,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-29,Adelaide Strikers,Hobart Hurricanes,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1543984,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-12-01,Melbourne Renegades,Brisbane Heat,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -470,7 +470,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1546669,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Himachal Pradesh,Assam,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546670,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Keralam,Madhya Pradesh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546671,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Hyderabad (India),Mumbai,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1546672,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Gujarat,Odisha,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1546672,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Gujarat,Odisha,,,found,1,,1
 1546673,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Goa,Vidarbha,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546674,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Uttarakhand,Chhattisgarh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546675,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-14,Meghalaya,Nagaland,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -495,7 +495,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1546694,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-16,Arunachal Pradesh,Sikkim,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546695,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-16,Nagaland,Manipur,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546696,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-16,Meghalaya,Services,,,found,1,,1
-1546697,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-18,Jharkhand,Bengal,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1546697,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-18,Jharkhand,Bengal,,,found,1,,1
 1546698,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-18,Chandigarh,Rajasthan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546699,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-18,Uttar Pradesh,Baroda,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546700,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-18,Mizoram,Karnataka,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -523,7 +523,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1546722,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Delhi,Saurashtra,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546723,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Haryana,Railways,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546724,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Assam,Maharashtra,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1546725,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Andhra,Madhya Pradesh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1546725,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Andhra,Madhya Pradesh,,,no_report_found,1,,0
 1546726,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Tripura,Keralam,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546727,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Puducherry,Himachal Pradesh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546732,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-20,Meghalaya,Arunachal Pradesh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -549,7 +549,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1546756,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Rajasthan,Karnataka,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546757,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Jharkhand,Baroda,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546758,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Delhi,Tamil Nadu,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1546759,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Saurashtra,Punjab,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1546759,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Saurashtra,Punjab,,,found,1,,1
 1546760,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Railways,Jammu & Kashmir,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546761,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Haryana,Bihar,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546762,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Assam,Keralam,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -575,7 +575,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1546782,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Tripura,Assam,,,no_report_found,1,,0
 1546783,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Mumbai,Uttarakhand,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546784,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Vidarbha,Chhattisgarh,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1546785,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Odisha,Hyderabad (India),,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1546785,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Odisha,Hyderabad (India),,,found,1,,1
 1546786,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Gujarat,Goa,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546787,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-30,Punjab,Rajasthan,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1546788,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-30,Vidarbha,Keralam,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -603,7 +603,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1547406,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-10,Burgher Recreation Club,Nondescripts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547407,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-10,Badureliya Sports Club,Bloomfield Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547408,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Kurunegala Youth Cricket Club,Colombo Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1547409,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Tamil Union Cricket and Athletic Club,Ace Capital Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1547409,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Tamil Union Cricket and Athletic Club,Ace Capital Cricket Club,,,no_report_found,1,,0
 1547410,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Panadura Sports Club,Moors Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547411,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Police Sports Club,Sinhalese Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547412,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-14,Colts Cricket Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -612,12 +612,12 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1547415,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Kurunegala Youth Cricket Club,Ace Capital Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547416,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Tamil Union Cricket and Athletic Club,Moors Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547417,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Burgher Recreation Club,Police Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1547418,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Badureliya Sports Club,Sinhalese Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1547418,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Badureliya Sports Club,Sinhalese Sports Club,,,no_report_found,1,,0
 1547419,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-18,Colts Cricket Club,Nondescripts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547420,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-21,Colombo Cricket Club,Ace Capital Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547421,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-21,Nugegoda Sports Welfare Club,Panadura Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547422,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-22,Moors Sports Club,Kurunegala Youth Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1547423,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-22,Badureliya Sports Club,Police Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1547423,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-22,Badureliya Sports Club,Police Sports Club,,,no_report_found,1,,0
 1547424,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-22,Burgher Recreation Club,Bloomfield Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547425,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-22,Sinhalese Sports Club,Nondescripts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547426,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-25,Nugegoda Sports Welfare Club,Kurunegala Youth Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -631,9 +631,9 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 1547434,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-30,Nugegoda Sports Welfare Club,Tamil Union Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547435,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-30,Police Sports Club,Bloomfield Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547436,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-30,Nondescripts Cricket Club,Badureliya Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1547437,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-30,Burgher Recreation Club,Colts Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1547437,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-08-30,Burgher Recreation Club,Colts Cricket Club,,,no_report_found,1,,0
 1547438,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Colombo Cricket Club,Tamil Union Cricket and Athletic Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-1547439,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Panadura Sports Club,Kurunegala Youth Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+1547439,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Panadura Sports Club,Kurunegala Youth Cricket Club,,,no_report_found,1,,0
 1547440,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Nugegoda Sports Welfare Club,Ace Capital Cricket Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547441,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Colts Cricket Club,Police Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 1547442,cricket/data/matches.csv,cricket,"Major Clubs Limited Over Tournament (ODM, male)",2026-09-03,Bloomfield Cricket and Athletic Club,Sinhalese Sports Club,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1167,13 +1167,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 290730,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-20,Hurricanes,Moana Pasifika,52,10,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290731,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-20,Waratahs,Fijian Drua,36,13,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290732,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-21,Highlanders,Chiefs,23,26,found,1,,2
-290733,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-21,Force,Blues,32,42,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290733,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-21,Force,Blues,32,42,found,1,,2
 290734,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-22,Crusaders,Brumbies,24,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290735,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-27,Moana Pasifika,Force,19,35,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290736,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-27,Reds,Highlanders,31,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290737,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-28,Fijian Drua,Hurricanes,25,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290738,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-28,Chiefs,Crusaders,33,43,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290739,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-28,Brumbies,Blues,30,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290739,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-28,Brumbies,Blues,30,27,found,1,,2
 290740,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-06,Chiefs,Moana Pasifika,57,24,found,1,,2
 290741,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-06,Waratahs,Hurricanes,19,59,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290742,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-07,Highlanders,Force,39,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1183,11 +1183,11 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 290746,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-14,Fijian Drua,Brumbies,42,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290747,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-14,Crusaders,Highlanders,29,18,found,1,,2
 290748,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-14,Reds,Waratahs,26,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290749,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-15,Blues,Moana Pasifika,43,7,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290749,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-15,Blues,Moana Pasifika,43,7,found,1,,2
 290750,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-20,Highlanders,Hurricanes,7,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290751,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-20,Brumbies,Chiefs,33,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290752,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-21,Fijian Drua,Reds,6,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290753,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-21,Moana Pasifika,Crusaders,21,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290753,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-21,Moana Pasifika,Crusaders,21,50,found,1,,2
 290754,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-21,Waratahs,Blues,20,35,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290755,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-27,Moana Pasifika,Highlanders,19,39,no_report_found,1,,0
 290756,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-27,Brumbies,Waratahs,28,30,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1199,9 +1199,9 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 290762,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-04,Reds,Force,19,42,found,1,,1
 290763,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-10,Highlanders,Brumbies,10,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290764,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Moana Pasifika,Chiefs,17,62,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290765,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Fijian Drua,Force,24,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290765,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Fijian Drua,Force,24,22,found,1,,1
 290766,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Hurricanes,Blues,42,19,found,1,,2
-290767,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Reds,Crusaders,31,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290767,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-11,Reds,Crusaders,31,26,found,1,,2
 290768,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-17,Blues,Highlanders,47,40,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290769,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-17,Waratahs,Moana Pasifika,29,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290770,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-18,Chiefs,Hurricanes,22,17,found,1,,2
@@ -1214,10 +1214,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 290777,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-04-26,Chiefs,Fijian Drua,42,22,found,1,,2
 290778,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-01,Hurricanes,Crusaders,38,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290779,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-01,Waratahs,Force,17,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290780,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-02,Fijian Drua,Highlanders,24,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290780,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-02,Fijian Drua,Highlanders,24,14,found,1,,2
 290781,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-02,Moana Pasifika,Blues,19,45,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290782,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-02,Reds,Brumbies,30,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290783,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-08,Crusaders,Blues,36,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290783,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-08,Crusaders,Blues,36,20,found,1,,2
 290784,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-08,Reds,Chiefs,21,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290785,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-09,Highlanders,Waratahs,31,26,found,1,,2
 290786,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-09,Moana Pasifika,Hurricanes,17,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1230,10 +1230,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 290793,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-22,Waratahs,Brumbies,14,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290794,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-23,Moana Pasifika,Reds,31,33,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290795,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-23,Hurricanes,Highlanders,45,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290796,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-23,Force,Fijian Drua,19,15,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290796,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-23,Force,Fijian Drua,19,15,found,1,,1
 290797,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-29,Crusaders,Hurricanes,47,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290798,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-29,Reds,Fijian Drua,45,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-290799,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-30,Brumbies,Moana Pasifika,19,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+290799,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-30,Brumbies,Moana Pasifika,19,21,found,1,,2
 290800,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-30,Chiefs,Blues,59,34,found,1,,2
 290801,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-05-30,Force,Waratahs,31,25,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 290802,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-06-05,Hurricanes,Brumbies,66,12,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1276,7 +1276,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293531,rugby_union/data/games.csv,rugby union,Top 14,2026-10-03,Vannes,Pau,40,43,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293533,rugby_union/data/games.csv,rugby union,Top 14,2026-10-03,Racing 92,Perpignan,55,25,no_report_found,1,,0
 293534,rugby_union/data/games.csv,rugby union,Top 14,2026-10-03,Castres,Toulouse,7,8,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293535,rugby_union/data/games.csv,rugby union,Top 14,2026-10-04,Montpellier,Toulon,28,0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293535,rugby_union/data/games.csv,rugby union,Top 14,2026-10-04,Montpellier,Toulon,28,0,found,1,,2
 293539,rugby_union/data/games.csv,rugby union,Top 14,2026-10-10,Stade Francais,Montpellier,30,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293540,rugby_union/data/games.csv,rugby union,Top 14,2026-10-10,Pau,Castres,35,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293538,rugby_union/data/games.csv,rugby union,Top 14,2026-10-10,Lyon,Stade Rochelais,16,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1322,7 +1322,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292585,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-25,Connacht,Stormers,15,29,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292586,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-25,Ulster,Edinburgh,29,34,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292587,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Lions,Leinster,27,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292588,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Sharks,Ospreys,41,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292588,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Sharks,Ospreys,41,24,found,1,,2
 292590,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Zebre,Bulls,13,47,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292589,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Munster,Glasgow Warriors,20,26,found,1,,2
 292591,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Scarlets,Cardiff Rugby,15,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1330,7 +1330,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292592,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-02,Cardiff Rugby,Zebre,40,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292593,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-02,Edinburgh,Stormers,17,13,found,1,,2
 292595,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Lions,Ospreys,35,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292596,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Dragons RFC,Scarlets,38,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292596,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Dragons RFC,Scarlets,38,26,found,1,,2
 292599,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Glasgow Warriors,Ulster,33,33,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292597,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Sharks,Leinster,26,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292598,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Munster,Bulls,26,22,found,1,,2
@@ -1338,7 +1338,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292601,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-09,Dragons RFC,Ospreys,31,38,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292602,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Bulls,Lions,57,15,found,1,,2
 292604,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Zebre,Edinburgh,12,29,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292603,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Stormers,Sharks,39,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292603,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Stormers,Sharks,39,22,no_report_found,1,,0
 292605,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Scarlets,Benetton,27,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292606,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Ulster,Munster,26,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292607,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-10,Leinster,Cardiff Rugby,29,5,found,1,,2
@@ -1346,7 +1346,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292609,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-23,Connacht,Zebre,48,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292610,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-23,Edinburgh,Lions,31,10,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292611,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Bulls,Ulster,34,26,found,1,,2
-292613,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Benetton,Glasgow Warriors,20,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292613,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Benetton,Glasgow Warriors,20,24,found,1,,2
 292612,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Stormers,Scarlets,52,40,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292614,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Leinster,Munster,24,18,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292615,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-24,Ospreys,Dragons RFC,31,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1354,7 +1354,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292617,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-30,Glasgow Warriors,Lions,29,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292618,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Stormers,Ulster,33,7,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292620,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Benetton,Edinburgh,31,12,found,1,,1
-292619,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Bulls,Scarlets,54,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292619,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Bulls,Scarlets,54,26,found,1,,2
 292622,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Dragons RFC,Zebre,35,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292621,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Munster,Sharks,3,15,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292623,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-31,Ospreys,Cardiff Rugby,0,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1408,13 +1408,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292832,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-01,Canterbury,Auckland,38,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292833,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-02,Northland,Manawatu,40,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292834,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-02,Wellington,Hawkes Bay,33,52,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292835,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-06,North Harbour,Counties Manukau,59,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292835,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-06,North Harbour,Counties Manukau,59,19,no_report_found,1,,0
 292836,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-07,Taranaki Bulls,Waikato,32,38,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292837,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-08,Auckland,Wellington,34,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292838,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-08,Bay of Plenty,Northland,34,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292839,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-08,Hawkes Bay,Tasman Mako,50,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292840,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-09,Otago,Canterbury,15,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292841,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-09,Manawatu,Southland Stags,36,35,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292841,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-09,Manawatu,Southland Stags,36,35,found,1,,1
 292842,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-13,Wellington,North Harbour,7,47,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292843,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-14,Northland,Taranaki Bulls,42,0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292844,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-15,Canterbury,Bay of Plenty,33,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1424,11 +1424,11 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292848,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-16,Counties Manukau,Tasman Mako,35,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292849,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-20,Canterbury,Northland,12,36,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292850,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-21,Hawkes Bay,Manawatu,59,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292851,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-22,Tasman Mako,Southland Stags,46,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292851,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-22,Tasman Mako,Southland Stags,46,17,found,1,,2
 292852,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-22,North Harbour,Auckland,27,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292853,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-22,Bay of Plenty,Taranaki Bulls,28,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292854,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-23,Waikato,Counties Manukau,45,12,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292855,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-23,Otago,Wellington,61,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292855,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-23,Otago,Wellington,61,22,found,1,,2
 292856,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-27,Southland Stags,Hawkes Bay,21,36,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292857,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-28,Auckland,Bay of Plenty,19,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292858,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-29,Taranaki Bulls,Canterbury,40,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1438,9 +1438,9 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292862,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-30,Northland,Tasman Mako,20,10,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292863,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-03,Taranaki Bulls,Auckland,28,12,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292864,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-04,Hawkes Bay,Otago,35,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292865,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Bay of Plenty,Manawatu,12,29,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292865,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Bay of Plenty,Manawatu,12,29,no_report_found,1,,0
 292866,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Tasman Mako,Wellington,42,28,found,1,,1
-292867,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Waikato,Canterbury,14,36,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292867,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Waikato,Canterbury,14,36,found,1,,2
 292868,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-06,Counties Manukau,Southland Stags,47,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292869,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-06,North Harbour,Northland,57,42,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292870,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-10,Manawatu,Taranaki Bulls,27,25,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1451,10 +1451,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292875,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-13,Hawkes Bay,North Harbour,24,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292876,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-13,Southland Stags,Bay of Plenty,43,12,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292877,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-17,Counties Manukau,Otago,21,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292878,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-18,Tasman Mako,Auckland,22,24,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292878,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-18,Tasman Mako,Auckland,22,24,found,1,,1
 292879,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-19,Bay of Plenty,Hawkes Bay,32,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292880,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-19,Waikato,Manawatu,36,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292881,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-19,Wellington,Northland,28,52,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292881,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-19,Wellington,Northland,28,52,found,1,,2
 292882,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-20,North Harbour,Canterbury,24,25,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292883,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-20,Taranaki Bulls,Southland Stags,55,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292884,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-24,Tasman Mako,Bay of Plenty,45,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1464,13 +1464,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 292888,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-26,North Harbour,Otago,32,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292889,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-27,Wellington,Waikato,10,34,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292890,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-27,Hawkes Bay,Taranaki Bulls,14,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292891,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-01,Otago,Auckland,45,42,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292891,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-01,Otago,Auckland,45,42,found,1,,1
 292892,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-02,Southland Stags,Northland,14,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292893,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-03,Manawatu,Canterbury,12,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292894,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-03,Counties Manukau,Hawkes Bay,12,7,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292895,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-03,Waikato,Tasman Mako,33,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292896,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-04,Taranaki Bulls,Wellington,68,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-292897,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-04,Bay of Plenty,North Harbour,38,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+292897,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-04,Bay of Plenty,North Harbour,38,21,found,1,,1
 292899,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-09,Northland,Tasman Mako,26,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292901,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-10,North Harbour,Taranaki Bulls,31,50,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 292900,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-10,Otago,Hawkes Bay,50,14,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1564,7 +1564,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293694,rugby_r2/data/games.csv,rugby union,Pro D2,2026-08-27,Provence Rugby,Agen,44,10,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293695,rugby_r2/data/games.csv,rugby union,Pro D2,2026-08-28,Brive,Valence Romans,23,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293696,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-03,Colomiers,Provence Rugby,13,18,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293697,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-04,US Montauban,Grenoble,20,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293697,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-04,US Montauban,Grenoble,20,17,found,1,,2
 293701,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-04,Oyonnax,Biarritz,47,25,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293699,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-04,Narbonne,USON Nevers,28,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293702,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-04,Valence Romans,Soyaux Angouleme,39,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1583,7 +1583,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293713,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Nice,Grenoble,33,37,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293717,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,USON Nevers,Biarritz,20,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293715,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,US Montauban,Beziers,50,21,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293718,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Valence Romans,Provence Rugby,23,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293718,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Valence Romans,Provence Rugby,23,27,found,1,,2
 293716,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Narbonne,Soyaux Angouleme,31,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293714,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Colomiers,Dax,66,21,found,1,,2
 293719,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Agen,Oyonnax,17,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1602,7 +1602,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293728,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-09,Agen,Dax,49,30,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293735,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-09,Valence Romans,Beziers,47,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293731,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-09,Grenoble,Colomiers,23,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293730,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-09,Aurillac,Biarritz,52,33,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293730,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-09,Aurillac,Biarritz,52,33,found,1,,1
 293743,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-16,Oyonnax,Valence Romans,51,25,found,1,,1
 293740,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-16,Dax,US Montauban,54,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293736,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-16,Beziers,Aurillac,24,25,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1622,7 +1622,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293755,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-29,Dax,Provence Rugby,16,16,found,1,,2
 293754,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,Colomiers,Agen,37,19,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293756,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,US Montauban,Narbonne,33,28,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293752,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,Beziers,Grenoble,25,27,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293752,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,Beziers,Grenoble,25,27,found,1,,2
 293759,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,Oyonnax,Soyaux Angouleme,22,13,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293758,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,Nice,Aurillac,29,20,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293757,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-30,USON Nevers,Brive,12,33,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1642,7 +1642,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 293769,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-20,Beziers,Dax,12,17,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293774,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-20,Nice,Valence Romans,35,37,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293770,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-20,Biarritz,Narbonne,31,30,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-293775,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-20,Oyonnax,Brive,32,22,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+293775,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-20,Oyonnax,Brive,32,22,found,1,,2
 293779,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-26,Brive,Biarritz,64,26,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293781,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-27,Dax,Oyonnax,6,29,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 293780,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-27,Colomiers,USON Nevers,42,31,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1663,14 +1663,14 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 127531,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-07-02,Norway,Canada,6.0,56.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127532,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-07-05,Scotland,Canada,22.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127533,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-07-11,The Netherlands,Canada,6.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-127733,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-09-12,The Netherlands,Germany,14.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+127733,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-09-12,The Netherlands,Germany,14.0,28.0,no_report_found,1,,0
 127727,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-03,Germany,Malta,28.0,29.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127728,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-10,Malta,Greece,18.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127739,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-10,Canada,Jamaica,42.0,6.0,found,1,,1
 120698,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-15,Australia,New Zealand,24.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120700,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-16,Samoa,France,78.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120701,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,Papua New Guinea,Lebanon,42.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120702,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,England,Tonga,12.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120702,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,England,Tonga,12.0,30.0,found,1,,2
 127642,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,Wales,United States of America,44.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127729,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,Greece,Germany,68.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127730,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-17,Norway,Italy,6.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1678,21 +1678,21 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120703,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-18,Fiji,Cook Islands,40.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127724,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-18,Serbia,Ukraine,14.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127725,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-21,Ukraine,The Netherlands,22.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120704,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-23,Tonga,Lebanon,36.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120704,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-23,Tonga,Lebanon,36.0,0.0,found,1,,2
 120705,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-24,Papua New Guinea,Samoa,6.0,64.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120706,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-24,England,France,82.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127726,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-24,Serbia,The Netherlands,30.0,38.0,no_report_found,1,,0
 127731,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-24,Italy,Czech Republic,46.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127752,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-24,Scotland,Wales,0.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120707,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-25,New Zealand,Cook Islands,82.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120708,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-25,Australia,Fiji,36.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120708,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-25,Australia,Fiji,36.0,22.0,found,1,,2
 120709,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-30,England,Papua New Guinea,34.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120710,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-31,New Zealand,Fiji,78.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120711,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-31,Australia,Cook Islands,66.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127732,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-31,Czech Republic,Norway,68.0,26.0,no_report_found,1,,0
 127753,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-10-31,Wales,Ireland,24.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120712,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-01,Lebanon,France,24.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120713,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-01,Tonga,Samoa,20.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120713,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-01,Tonga,Samoa,20.0,18.0,found,1,,2
 120714,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-07,New Zealand,Tonga,34.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120715,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-08,Australia,Samoa,44.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120716,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-15,Australia,New Zealand,32.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1718,7 +1718,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120446,rugby_league/data/games.csv,rugby league,NRL,2026-03-20,Melbourne Storm,Brisbane Broncos,14.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120447,rugby_league/data/games.csv,rugby league,NRL,2026-03-21,Newcastle Knights,Warriors,12.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120448,rugby_league/data/games.csv,rugby league,NRL,2026-03-21,Cronulla Sutherland Sharks,Dolphins,10.0,38.0,found,1,,1
-120449,rugby_league/data/games.csv,rugby league,NRL,2026-03-21,South Sydney Rabbitohs,Wests Tigers,20.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120449,rugby_league/data/games.csv,rugby league,NRL,2026-03-21,South Sydney Rabbitohs,Wests Tigers,20.0,16.0,found,1,,2
 120450,rugby_league/data/games.csv,rugby league,NRL,2026-03-22,Parramatta Eels,St George Illawarra Dragons,30.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120451,rugby_league/data/games.csv,rugby league,NRL,2026-03-22,North Queensland Cowboys,Gold Coast Titans,30.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120452,rugby_league/data/games.csv,rugby league,NRL,2026-03-26,Manly Warringah Sea Eagles,Sydney Roosters,16.0,33.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1760,7 +1760,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120488,rugby_league/data/games.csv,rugby league,NRL,2026-04-25,Warriors,Dolphins,20.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120489,rugby_league/data/games.csv,rugby league,NRL,2026-04-25,Melbourne Storm,South Sydney Rabbitohs,6.0,48.0,found,1,,1
 120490,rugby_league/data/games.csv,rugby league,NRL,2026-04-26,Newcastle Knights,Penrith Panthers,12.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120491,rugby_league/data/games.csv,rugby league,NRL,2026-04-26,Manly Warringah Sea Eagles,Parramatta Eels,33.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120491,rugby_league/data/games.csv,rugby league,NRL,2026-04-26,Manly Warringah Sea Eagles,Parramatta Eels,33.0,18.0,found,1,,2
 120492,rugby_league/data/games.csv,rugby league,NRL,2026-05-01,Canterbury Bankstown Bulldogs,North Queensland Cowboys,12.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120493,rugby_league/data/games.csv,rugby league,NRL,2026-05-01,Dolphins,Melbourne Storm,28.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120494,rugby_league/data/games.csv,rugby league,NRL,2026-05-02,Gold Coast Titans,Canberra Raiders,12.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1804,8 +1804,8 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120532,rugby_league/data/games.csv,rugby league,NRL,2026-06-06,Brisbane Broncos,Gold Coast Titans,23.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120533,rugby_league/data/games.csv,rugby league,NRL,2026-06-07,Wests Tigers,Penrith Panthers,0.0,68.0,found,1,,1
 120534,rugby_league/data/games.csv,rugby league,NRL,2026-06-07,Cronulla Sutherland Sharks,St George Illawarra Dragons,34.0,12.0,found,1,,1
-120535,rugby_league/data/games.csv,rugby league,NRL,2026-06-08,Canterbury Bankstown Bulldogs,Parramatta Eels,14.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120536,rugby_league/data/games.csv,rugby league,NRL,2026-06-11,South Sydney Rabbitohs,Brisbane Broncos,48.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120535,rugby_league/data/games.csv,rugby league,NRL,2026-06-08,Canterbury Bankstown Bulldogs,Parramatta Eels,14.0,12.0,found,1,,1
+120536,rugby_league/data/games.csv,rugby league,NRL,2026-06-11,South Sydney Rabbitohs,Brisbane Broncos,48.0,6.0,found,1,,1
 120537,rugby_league/data/games.csv,rugby league,NRL,2026-06-12,Dolphins,Sydney Roosters,48.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120538,rugby_league/data/games.csv,rugby league,NRL,2026-06-13,Warriors,Cronulla Sutherland Sharks,8.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120539,rugby_league/data/games.csv,rugby league,NRL,2026-06-13,Parramatta Eels,Canberra Raiders,15.0,12.0,no_report_found,1,,0
@@ -1846,7 +1846,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120574,rugby_league/data/games.csv,rugby league,NRL,2026-07-19,Gold Coast Titans,Manly Warringah Sea Eagles,38.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120575,rugby_league/data/games.csv,rugby league,NRL,2026-07-19,Dolphins,North Queensland Cowboys,36.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120576,rugby_league/data/games.csv,rugby league,NRL,2026-07-23,Parramatta Eels,Penrith Panthers,18.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120577,rugby_league/data/games.csv,rugby league,NRL,2026-07-24,Newcastle Knights,Sydney Roosters,22.0,23.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120577,rugby_league/data/games.csv,rugby league,NRL,2026-07-24,Newcastle Knights,Sydney Roosters,22.0,23.0,found,1,,1
 120578,rugby_league/data/games.csv,rugby league,NRL,2026-07-24,South Sydney Rabbitohs,Melbourne Storm,28.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120579,rugby_league/data/games.csv,rugby league,NRL,2026-07-25,Canberra Raiders,Wests Tigers,56.0,10.0,found,1,,2
 120580,rugby_league/data/games.csv,rugby league,NRL,2026-07-25,Canterbury Bankstown Bulldogs,Warriors,18.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1888,7 +1888,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120616,rugby_league/data/games.csv,rugby league,NRL,2026-08-27,Brisbane Broncos,Melbourne Storm,20.0,46.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120617,rugby_league/data/games.csv,rugby league,NRL,2026-08-28,Manly Warringah Sea Eagles,St George Illawarra Dragons,44.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120618,rugby_league/data/games.csv,rugby league,NRL,2026-08-28,Penrith Panthers,Canterbury Bankstown Bulldogs,24.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120619,rugby_league/data/games.csv,rugby league,NRL,2026-08-29,Gold Coast Titans,South Sydney Rabbitohs,22.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120619,rugby_league/data/games.csv,rugby league,NRL,2026-08-29,Gold Coast Titans,South Sydney Rabbitohs,22.0,42.0,found,1,,2
 120620,rugby_league/data/games.csv,rugby league,NRL,2026-08-29,Sydney Roosters,Dolphins,12.0,26.0,found,1,,2
 120621,rugby_league/data/games.csv,rugby league,NRL,2026-08-29,North Queensland Cowboys,Wests Tigers,24.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120622,rugby_league/data/games.csv,rugby league,NRL,2026-08-30,Warriors,Newcastle Knights,46.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1917,12 +1917,12 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120636,rugby_league/data/games.csv,rugby league,NRLW,2026-07-05,Parramatta (W) Eels,Wests Tigers (W),16.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120637,rugby_league/data/games.csv,rugby league,NRLW,2026-07-05,Warriors (W),Canterbury Bankstown (W) Bulldogs,32.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120638,rugby_league/data/games.csv,rugby league,NRLW,2026-07-09,Cronulla Sutherland (W) Sharks,Brisbane (W) Broncos,16.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120639,rugby_league/data/games.csv,rugby league,NRLW,2026-07-11,North Queensland (W) Cowboys,Wests Tigers (W),18.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120639,rugby_league/data/games.csv,rugby league,NRLW,2026-07-11,North Queensland (W) Cowboys,Wests Tigers (W),18.0,30.0,found,1,,1
 120640,rugby_league/data/games.csv,rugby league,NRLW,2026-07-11,Canterbury Bankstown (W) Bulldogs,Gold Coast (W) Titans,10.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120641,rugby_league/data/games.csv,rugby league,NRLW,2026-07-11,Sydney (W) Roosters,Newcastle (W) Knights,12.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120642,rugby_league/data/games.csv,rugby league,NRLW,2026-07-12,Canberra (W) Raiders,Warriors (W),42.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120643,rugby_league/data/games.csv,rugby league,NRLW,2026-07-12,St George Illawarra (W) Dragons,Parramatta (W) Eels,22.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120644,rugby_league/data/games.csv,rugby league,NRLW,2026-07-18,Canberra (W) Raiders,Sydney (W) Roosters,18.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120644,rugby_league/data/games.csv,rugby league,NRLW,2026-07-18,Canberra (W) Raiders,Sydney (W) Roosters,18.0,22.0,found,1,,1
 120645,rugby_league/data/games.csv,rugby league,NRLW,2026-07-18,Warriors (W),North Queensland (W) Cowboys,42.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120646,rugby_league/data/games.csv,rugby league,NRLW,2026-07-18,Canterbury Bankstown (W) Bulldogs,Cronulla Sutherland (W) Sharks,24.0,18.0,no_report_found,1,,0
 120647,rugby_league/data/games.csv,rugby league,NRLW,2026-07-19,Gold Coast (W) Titans,Parramatta (W) Eels,50.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1931,9 +1931,9 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120650,rugby_league/data/games.csv,rugby league,NRLW,2026-07-25,Canberra (W) Raiders,Cronulla Sutherland (W) Sharks,10.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120651,rugby_league/data/games.csv,rugby league,NRLW,2026-07-25,Canterbury Bankstown (W) Bulldogs,St George Illawarra (W) Dragons,28.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120652,rugby_league/data/games.csv,rugby league,NRLW,2026-07-25,North Queensland (W) Cowboys,Gold Coast (W) Titans,6.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120653,rugby_league/data/games.csv,rugby league,NRLW,2026-07-26,Parramatta (W) Eels,Warriors (W),12.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120653,rugby_league/data/games.csv,rugby league,NRLW,2026-07-26,Parramatta (W) Eels,Warriors (W),12.0,14.0,found,1,,2
 120654,rugby_league/data/games.csv,rugby league,NRLW,2026-07-26,Brisbane (W) Broncos,Newcastle (W) Knights,30.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120655,rugby_league/data/games.csv,rugby league,NRLW,2026-07-26,Wests Tigers (W),Sydney (W) Roosters,10.0,48.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120655,rugby_league/data/games.csv,rugby league,NRLW,2026-07-26,Wests Tigers (W),Sydney (W) Roosters,10.0,48.0,no_report_found,1,,0
 120656,rugby_league/data/games.csv,rugby league,NRLW,2026-08-01,Cronulla Sutherland (W) Sharks,Wests Tigers (W),20.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120657,rugby_league/data/games.csv,rugby league,NRLW,2026-08-01,St George Illawarra (W) Dragons,Sydney (W) Roosters,8.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120658,rugby_league/data/games.csv,rugby league,NRLW,2026-08-01,Canberra (W) Raiders,North Queensland (W) Cowboys,16.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1943,10 +1943,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120662,rugby_league/data/games.csv,rugby league,NRLW,2026-08-08,Canterbury Bankstown (W) Bulldogs,North Queensland (W) Cowboys,28.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120663,rugby_league/data/games.csv,rugby league,NRLW,2026-08-08,Cronulla Sutherland (W) Sharks,Gold Coast (W) Titans,10.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120664,rugby_league/data/games.csv,rugby league,NRLW,2026-08-08,Warriors (W),Newcastle (W) Knights,22.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120665,rugby_league/data/games.csv,rugby league,NRLW,2026-08-09,Canberra (W) Raiders,Brisbane (W) Broncos,28.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120665,rugby_league/data/games.csv,rugby league,NRLW,2026-08-09,Canberra (W) Raiders,Brisbane (W) Broncos,28.0,4.0,found,1,,2
 120666,rugby_league/data/games.csv,rugby league,NRLW,2026-08-09,St George Illawarra (W) Dragons,Wests Tigers (W),12.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120667,rugby_league/data/games.csv,rugby league,NRLW,2026-08-09,Sydney (W) Roosters,Parramatta (W) Eels,46.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120668,rugby_league/data/games.csv,rugby league,NRLW,2026-08-15,Gold Coast (W) Titans,St George Illawarra (W) Dragons,26.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120668,rugby_league/data/games.csv,rugby league,NRLW,2026-08-15,Gold Coast (W) Titans,St George Illawarra (W) Dragons,26.0,10.0,found,1,,1
 120669,rugby_league/data/games.csv,rugby league,NRLW,2026-08-15,Parramatta (W) Eels,Canterbury Bankstown (W) Bulldogs,30.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120670,rugby_league/data/games.csv,rugby league,NRLW,2026-08-15,Brisbane (W) Broncos,Sydney (W) Roosters,20.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120671,rugby_league/data/games.csv,rugby league,NRLW,2026-08-16,Newcastle (W) Knights,Canberra (W) Raiders,18.0,25.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1957,10 +1957,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120676,rugby_league/data/games.csv,rugby league,NRLW,2026-08-22,St George Illawarra (W) Dragons,North Queensland (W) Cowboys,28.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120677,rugby_league/data/games.csv,rugby league,NRLW,2026-08-23,Gold Coast (W) Titans,Brisbane (W) Broncos,28.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120678,rugby_league/data/games.csv,rugby league,NRLW,2026-08-23,Sydney (W) Roosters,Warriors (W),66.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120679,rugby_league/data/games.csv,rugby league,NRLW,2026-08-23,Cronulla Sutherland (W) Sharks,Parramatta (W) Eels,16.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120679,rugby_league/data/games.csv,rugby league,NRLW,2026-08-23,Cronulla Sutherland (W) Sharks,Parramatta (W) Eels,16.0,42.0,found,1,,1
 120680,rugby_league/data/games.csv,rugby league,NRLW,2026-08-29,Gold Coast (W) Titans,Canberra (W) Raiders,26.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120681,rugby_league/data/games.csv,rugby league,NRLW,2026-08-29,Sydney (W) Roosters,Cronulla Sutherland (W) Sharks,36.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120682,rugby_league/data/games.csv,rugby league,NRLW,2026-08-29,North Queensland (W) Cowboys,Newcastle (W) Knights,6.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120682,rugby_league/data/games.csv,rugby league,NRLW,2026-08-29,North Queensland (W) Cowboys,Newcastle (W) Knights,6.0,40.0,found,1,,1
 120683,rugby_league/data/games.csv,rugby league,NRLW,2026-08-30,Warriors (W),St George Illawarra (W) Dragons,18.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120684,rugby_league/data/games.csv,rugby league,NRLW,2026-08-30,Parramatta (W) Eels,Brisbane (W) Broncos,10.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120685,rugby_league/data/games.csv,rugby league,NRLW,2026-08-30,Wests Tigers (W),Canterbury Bankstown (W) Bulldogs,44.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -1968,13 +1968,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120687,rugby_league/data/games.csv,rugby league,NRLW,2026-09-05,North Queensland (W) Cowboys,Sydney (W) Roosters,6.0,56.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120688,rugby_league/data/games.csv,rugby league,NRLW,2026-09-05,Newcastle (W) Knights,Canterbury Bankstown (W) Bulldogs,56.0,22.0,no_report_found,1,,0
 120689,rugby_league/data/games.csv,rugby league,NRLW,2026-09-06,St George Illawarra (W) Dragons,Brisbane (W) Broncos,16.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120690,rugby_league/data/games.csv,rugby league,NRLW,2026-09-06,Wests Tigers (W),Gold Coast (W) Titans,0.0,58.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120690,rugby_league/data/games.csv,rugby league,NRLW,2026-09-06,Wests Tigers (W),Gold Coast (W) Titans,0.0,58.0,found,1,,1
 120691,rugby_league/data/games.csv,rugby league,NRLW,2026-09-06,Canberra (W) Raiders,Parramatta (W) Eels,16.0,17.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120692,rugby_league/data/games.csv,rugby league,NRLW,2026-09-10,Sydney (W) Roosters,Canterbury Bankstown (W) Bulldogs,42.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120693,rugby_league/data/games.csv,rugby league,NRLW,2026-09-11,Wests Tigers (W),Canberra (W) Raiders,10.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120694,rugby_league/data/games.csv,rugby league,NRLW,2026-09-12,Parramatta (W) Eels,North Queensland (W) Cowboys,33.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120695,rugby_league/data/games.csv,rugby league,NRLW,2026-09-12,Cronulla Sutherland (W) Sharks,St George Illawarra (W) Dragons,16.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120696,rugby_league/data/games.csv,rugby league,NRLW,2026-09-13,Brisbane (W) Broncos,Warriors (W),52.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120696,rugby_league/data/games.csv,rugby league,NRLW,2026-09-13,Brisbane (W) Broncos,Warriors (W),52.0,18.0,found,1,,2
 120697,rugby_league/data/games.csv,rugby league,NRLW,2026-09-13,Newcastle (W) Knights,Gold Coast (W) Titans,20.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127668,rugby_league/data/games.csv,rugby league,NRLW,2026-09-18,Wests Tigers (W),Canberra (W) Raiders,0.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 127667,rugby_league/data/games.csv,rugby league,NRLW,2026-09-19,Brisbane (W) Broncos,Newcastle (W) Knights,40.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2003,7 +2003,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120731,rugby_league/data/games.csv,rugby league,Super League,2026-02-28,Hull Kingston Rovers,Leeds Rhinos,6.0,58.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121090,rugby_league/data/games.csv,rugby league,Super League,2026-02-28,Catalans Dragons,St Helens,4.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121091,rugby_league/data/games.csv,rugby league,Super League,2026-02-28,Warrington Wolves,Wakefield Trinity,27.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121092,rugby_league/data/games.csv,rugby league,Super League,2026-03-01,Bradford Bulls,Toulouse Olympique,18.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121092,rugby_league/data/games.csv,rugby league,Super League,2026-03-01,Bradford Bulls,Toulouse Olympique,18.0,6.0,found,1,,2
 121093,rugby_league/data/games.csv,rugby league,Super League,2026-03-05,Wakefield Trinity,Hull FC,14.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121094,rugby_league/data/games.csv,rugby league,Super League,2026-03-06,York Knights,Warrington Wolves,30.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121095,rugby_league/data/games.csv,rugby league,Super League,2026-03-06,Leigh Leopards,Catalans Dragons,16.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2040,7 +2040,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121126,rugby_league/data/games.csv,rugby league,Super League,2026-04-18,Catalans Dragons,Warrington Wolves,38.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121127,rugby_league/data/games.csv,rugby league,Super League,2026-04-19,Wigan Warriors,Castleford Tigers,14.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121128,rugby_league/data/games.csv,rugby league,Super League,2026-04-23,York Knights,Toulouse Olympique,38.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121129,rugby_league/data/games.csv,rugby league,Super League,2026-04-23,Leigh Leopards,Huddersfield Giants,30.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121129,rugby_league/data/games.csv,rugby league,Super League,2026-04-23,Leigh Leopards,Huddersfield Giants,30.0,16.0,no_report_found,1,,0
 121130,rugby_league/data/games.csv,rugby league,Super League,2026-04-24,Leeds Rhinos,Catalans Dragons,46.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121131,rugby_league/data/games.csv,rugby league,Super League,2026-04-24,Warrington Wolves,Wigan Warriors,23.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121132,rugby_league/data/games.csv,rugby league,Super League,2026-04-24,Castleford Tigers,Hull FC,10.0,50.0,no_report_found,1,,0
@@ -2079,10 +2079,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121165,rugby_league/data/games.csv,rugby league,Super League,2026-06-12,Toulouse Olympique,Leeds Rhinos,24.0,48.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121166,rugby_league/data/games.csv,rugby league,Super League,2026-06-12,Hull Kingston Rovers,York Knights,38.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121167,rugby_league/data/games.csv,rugby league,Super League,2026-06-13,Hull FC,Huddersfield Giants,36.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121168,rugby_league/data/games.csv,rugby league,Super League,2026-06-13,Catalans Dragons,Castleford Tigers,34.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121168,rugby_league/data/games.csv,rugby league,Super League,2026-06-13,Catalans Dragons,Castleford Tigers,34.0,28.0,found,1,,2
 121169,rugby_league/data/games.csv,rugby league,Super League,2026-06-14,Bradford Bulls,Leigh Leopards,12.0,38.0,found,1,,2
 121170,rugby_league/data/games.csv,rugby league,Super League,2026-06-18,Warrington Wolves,Leeds Rhinos,6.0,34.0,found,1,,2
-121171,rugby_league/data/games.csv,rugby league,Super League,2026-06-19,Hull Kingston Rovers,Leigh Leopards,22.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121171,rugby_league/data/games.csv,rugby league,Super League,2026-06-19,Hull Kingston Rovers,Leigh Leopards,22.0,8.0,found,1,,2
 121172,rugby_league/data/games.csv,rugby league,Super League,2026-06-19,Hull FC,Wakefield Trinity,10.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121173,rugby_league/data/games.csv,rugby league,Super League,2026-06-20,York Knights,Wigan Warriors,20.0,72.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121174,rugby_league/data/games.csv,rugby league,Super League,2026-06-20,Castleford Tigers,Toulouse Olympique,36.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2121,7 +2121,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121207,rugby_league/data/games.csv,rugby league,Super League,2026-07-24,Wakefield Trinity,Castleford Tigers,52.0,14.0,found,1,,1
 121208,rugby_league/data/games.csv,rugby league,Super League,2026-07-25,York Knights,Huddersfield Giants,22.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121209,rugby_league/data/games.csv,rugby league,Super League,2026-07-25,Leigh Leopards,Warrington Wolves,28.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121210,rugby_league/data/games.csv,rugby league,Super League,2026-07-25,Toulouse Olympique,Catalans Dragons,16.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121210,rugby_league/data/games.csv,rugby league,Super League,2026-07-25,Toulouse Olympique,Catalans Dragons,16.0,18.0,no_report_found,1,,0
 121211,rugby_league/data/games.csv,rugby league,Super League,2026-07-26,Leeds Rhinos,Bradford Bulls,42.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121212,rugby_league/data/games.csv,rugby league,Super League,2026-07-30,Huddersfield Giants,Hull FC,22.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121213,rugby_league/data/games.csv,rugby league,Super League,2026-07-31,Leigh Leopards,Wigan Warriors,8.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2158,7 +2158,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121243,rugby_league/data/games.csv,rugby league,Super League,2026-08-28,Huddersfield Giants,Leigh Leopards,30.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121244,rugby_league/data/games.csv,rugby league,Super League,2026-08-29,Toulouse Olympique,Bradford Bulls,28.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121245,rugby_league/data/games.csv,rugby league,Super League,2026-08-29,Hull FC,Warrington Wolves,14.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121246,rugby_league/data/games.csv,rugby league,Super League,2026-08-29,Wakefield Trinity,York Knights,28.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121246,rugby_league/data/games.csv,rugby league,Super League,2026-08-29,Wakefield Trinity,York Knights,28.0,12.0,found,1,,2
 121247,rugby_league/data/games.csv,rugby league,Super League,2026-09-03,Bradford Bulls,Castleford Tigers,32.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121248,rugby_league/data/games.csv,rugby league,Super League,2026-09-04,Hull Kingston Rovers,Huddersfield Giants,36.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121249,rugby_league/data/games.csv,rugby league,Super League,2026-09-04,Leigh Leopards,St Helens,48.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2187,7 +2187,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120896,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-10,Hunslet ARLFC,York Acorn,48.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120901,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-10,British Army,Wests Warriors,12.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120904,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-10,Royal Navy,Hammersmith Hills Hoists,4.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120900,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-11,Bedford Tigers,Medway Dragons,36.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120900,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-11,Bedford Tigers,Medway Dragons,36.0,6.0,found,1,,2
 120902,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-11,Banbridge Broncos,Aberavon Fighting Irish,26.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120889,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Wigan St Judes,Leigh Miners Rangers,17.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120890,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Rochdale Mayfield,Ince Rose Bridge,12.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2195,13 +2195,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 120895,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,King Cross Park,West Hull,12.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120897,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Heworth,Royal Air Force,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120898,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Brighouse Rangers,Lock Lane,6.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-120899,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Woodhouse Warriors,Mirfield Spartans,4.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+120899,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Woodhouse Warriors,Mirfield Spartans,4.0,38.0,found,1,,1
 120903,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-17,Telford Raiders,London Chargers,18.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 120893,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-18,Siddal ARLFC,Waterhead,14.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121815,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Sheffield Eagles,Whitehaven RLFC,18.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121815,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Sheffield Eagles,Whitehaven RLFC,18.0,6.0,found,1,,1
 122524,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Hammersmith Hills Hoists,Salford RLFC,10.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122526,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Heworth,Keighley Cougars,0.0,66.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122528,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Ince Rose Bridge,Swinton Lions,26.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122528,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Ince Rose Bridge,Swinton Lions,26.0,44.0,found,1,,2
 122530,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Stanningley,Hunslet RLFC,0.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122531,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Wigan St Judes,Barrow Raiders,4.0,76.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122533,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-24,Lock Lane,Featherstone Rovers,,,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2209,13 +2209,13 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 122518,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Oldham,Orrell St James,58.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122519,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Blackbrook,Workington Town,6.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122520,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Thatto Heath Crusaders,Widnes Vikings,0.0,76.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122521,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Batley Bulldogs,Hunslet ARLFC,32.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122521,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Batley Bulldogs,Hunslet ARLFC,32.0,10.0,found,1,,1
 122522,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,London Broncos,Wests Warriors,86.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122523,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Birmingham Hurricanes,Aberavon Fighting Irish,110.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122525,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,North Wales Crusaders,Bedford Tigers,110.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122527,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Halifax Panthers,London Chargers,88.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122529,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Mirfield Spartans,Goole Vikings,4.0,58.0,found,1,,1
-122532,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Waterhead,Rochdale Hornets,6.0,60.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122532,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Waterhead,Rochdale Hornets,6.0,60.0,found,1,,2
 122536,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-01-25,Dewsbury Rams,West Hull,32.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122537,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-06,Lock Lane,Hull Kingston Rovers,0.0,104.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122544,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-06,Sheffield Eagles,Warrington Wolves,6.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2225,10 +2225,10 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 122543,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-07,Barrow Raiders,York Knights,6.0,32.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122549,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-07,Doncaster RLFC,Castleford Tigers,0.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122553,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-07,North Wales Crusaders,Leigh Leopards,6.0,60.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122557,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-07,Widnes Vikings,Leeds Rhinos,12.0,25.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122557,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-07,Widnes Vikings,Leeds Rhinos,12.0,25.0,found,1,,2
 122548,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Batley Bulldogs,Catalans Dragons,4.0,56.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122550,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Halifax Panthers,Goole Vikings,14.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122551,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Keighley Cougars,Birmingham Hurricanes,18.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122551,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Keighley Cougars,Birmingham Hurricanes,18.0,14.0,no_report_found,1,,0
 122552,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,London Broncos,Bradford Bulls,8.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122554,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Oldham,Dewsbury Rams,46.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122555,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-02-08,Rochdale Hornets,Wigan Warriors,0.0,83.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2240,8 +2240,8 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 122604,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-03-14,York Knights,Keighley Cougars,56.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122606,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-03-14,Catalans Dragons,Oldham,58.0,0.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122607,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-03-14,Leigh Leopards,Hull FC,16.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122608,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-03-14,Goole Vikings,Warrington Wolves,10.0,78.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-122627,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-04-10,St Helens,Catalans Dragons,36.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+122608,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-03-14,Goole Vikings,Warrington Wolves,10.0,78.0,found,1,,2
+122627,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-04-10,St Helens,Catalans Dragons,36.0,4.0,found,1,,2
 122629,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-04-11,Warrington Wolves,Leigh Leopards,24.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122630,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-04-11,Hull Kingston Rovers,York Knights,48.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122628,rugby_r2/league/data/games.csv,rugby league,Challenge Cup,2026-04-12,Wakefield Trinity,Wigan Warriors,22.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2273,7 +2273,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121359,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-15,Newcastle Thunder,Dewsbury Rams,28.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121360,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-15,Rochdale Hornets,Keighley Cougars,24.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121361,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-15,Whitehaven RLFC,Barrow Raiders,0.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121362,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-15,Workington Town,Widnes Vikings,10.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121362,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-15,Workington Town,Widnes Vikings,10.0,22.0,found,1,,2
 121363,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-20,Oldham,Widnes Vikings,12.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121365,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-21,Dewsbury Rams,Goole Vikings,14.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121370,rugby_r2/league/data/games.csv,rugby league,Championship,2026-02-21,Sheffield Eagles,Barrow Raiders,22.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2323,7 +2323,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121414,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-03,Batley Bulldogs,Dewsbury Rams,21.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121418,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-03,Sheffield Eagles,Doncaster RLFC,0.0,46.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121416,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-04,Keighley Cougars,Hunslet RLFC,30.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121417,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-05,North Wales Crusaders,Birmingham Hurricanes,18.0,56.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121417,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-05,North Wales Crusaders,Birmingham Hurricanes,18.0,56.0,found,1,,1
 121419,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-05,Swinton Lions,Salford RLFC,10.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121421,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-11,London Broncos,Sheffield Eagles,48.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121420,rugby_r2/league/data/games.csv,rugby league,Championship,2026-04-12,Salford RLFC,Batley Bulldogs,29.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2375,8 +2375,8 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121468,rugby_r2/league/data/games.csv,rugby league,Championship,2026-05-24,Whitehaven RLFC,Keighley Cougars,16.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 122541,rugby_r2/league/data/games.csv,rugby league,Championship,2026-05-31,North Wales Crusaders,Salford RLFC,0.0,86.0,found,1,,2
 122674,rugby_r2/league/data/games.csv,rugby league,Championship,2026-05-31,Hunslet RLFC,London Broncos,18.0,54.0,found,1,,1
-121469,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-06,Goole Vikings,Batley Bulldogs,4.0,50.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121470,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-06,Newcastle Thunder,Hunslet RLFC,52.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121469,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-06,Goole Vikings,Batley Bulldogs,4.0,50.0,found,1,,2
+121470,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-06,Newcastle Thunder,Hunslet RLFC,52.0,6.0,found,1,,2
 121471,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-06,Birmingham Hurricanes,Whitehaven RLFC,24.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121473,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-07,Keighley Cougars,Rochdale Hornets,22.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121474,rugby_r2/league/data/games.csv,rugby league,Championship,2026-06-07,North Wales Crusaders,London Broncos,0.0,134.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2425,7 +2425,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121516,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-18,Widnes Vikings,Barrow Raiders,24.0,8.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121517,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Birmingham Hurricanes,Rochdale Hornets,42.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121518,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Dewsbury Rams,Halifax Panthers,18.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121520,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Hunslet RLFC,Oldham,16.0,60.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121520,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Hunslet RLFC,Oldham,16.0,60.0,found,1,,2
 121521,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Salford RLFC,London Broncos,4.0,62.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121522,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,North Wales Crusaders,Newcastle Thunder,0.0,90.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121523,rugby_r2/league/data/games.csv,rugby league,Championship,2026-07-19,Sheffield Eagles,Workington Town,38.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2475,7 +2475,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121568,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Barrow Raiders,Whitehaven RLFC,42.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121569,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Dewsbury Rams,Batley Bulldogs,26.0,48.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121570,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Doncaster RLFC,Sheffield Eagles,24.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121571,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Hunslet RLFC,Rochdale Hornets,28.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121571,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Hunslet RLFC,Rochdale Hornets,28.0,18.0,found,1,,2
 121572,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,London Broncos,Halifax Panthers,58.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121573,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,North Wales Crusaders,Keighley Cougars,6.0,90.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121574,rugby_r2/league/data/games.csv,rugby league,Championship,2026-08-23,Widnes Vikings,Workington Town,40.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2517,7 +2517,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121830,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-21,Newcastle (R) Knights,Warriors (R),32.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121831,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-21,Melbourne (R) Storm,Newtown (R) Jets,20.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121832,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-21,South Sydney (R) Rabbitohs,Western Suburbs (R) Magpies,20.0,12.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121833,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-22,Parramatta (R) Eels,St George Illawarra (R) Dragons,8.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121833,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-22,Parramatta (R) Eels,St George Illawarra (R) Dragons,8.0,38.0,found,1,,1
 121834,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-22,Sydney (R) Roosters,Penrith (R) Panthers,12.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121836,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-27,Warriors (R),Western Suburbs (R) Magpies,29.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121835,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-03-28,Manly Warringah (R) Sea Eagles,Sydney (R) Roosters,18.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2548,7 +2548,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121861,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-25,Newtown (R) Jets,Canterbury Bankstown Bulldogs (R),25.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121862,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-25,Western Suburbs (R) Magpies,Canberra (R) Raiders,24.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121863,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-26,Newcastle (R) Knights,Penrith (R) Panthers,26.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121864,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-26,St George Illawarra (R) Dragons,Sydney (R) Roosters,28.0,48.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121864,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-26,St George Illawarra (R) Dragons,Sydney (R) Roosters,28.0,48.0,found,1,,2
 121865,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-04-26,Manly Warringah (R) Sea Eagles,Parramatta (R) Eels,18.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121866,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-05-01,Canterbury Bankstown Bulldogs (R),North Sydney (R) Bears,22.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121867,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-05-02,Parramatta (R) Eels,Warriors (R),43.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2580,9 +2580,9 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121893,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-05-31,Canberra (R) Raiders,St George Illawarra (R) Dragons,44.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121894,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-06,Melbourne (R) Storm,Newcastle (R) Knights,28.0,34.0,no_report_found,1,,0
 121895,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-06,Manly Warringah (R) Sea Eagles,South Sydney (R) Rabbitohs,24.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121896,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-06,Newtown (R) Jets,St George Illawarra (R) Dragons,34.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121896,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-06,Newtown (R) Jets,St George Illawarra (R) Dragons,34.0,22.0,found,1,,1
 121897,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-07,Western Suburbs (R) Magpies,Penrith (R) Panthers,16.0,30.0,no_report_found,1,,0
-121898,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-07,Sydney (R) Roosters,North Sydney (R) Bears,28.0,33.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121898,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-07,Sydney (R) Roosters,North Sydney (R) Bears,28.0,33.0,found,1,,1
 121899,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-08,Canterbury Bankstown Bulldogs (R),Parramatta (R) Eels,60.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121900,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-13,South Sydney (R) Rabbitohs,North Sydney (R) Bears,20.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121901,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-06-13,Warriors (R),Newtown (R) Jets,30.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2613,7 +2613,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121926,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-17,Sydney (R) Roosters,Melbourne (R) Storm,27.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121927,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-18,Warriors (R),St George Illawarra (R) Dragons,31.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121929,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-18,Manly Warringah (R) Sea Eagles,Penrith (R) Panthers,0.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121930,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-18,Newtown (R) Jets,Newcastle (R) Knights,14.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121930,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-18,Newtown (R) Jets,Newcastle (R) Knights,14.0,16.0,found,1,,1
 121931,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-18,Canberra (R) Raiders,South Sydney (R) Rabbitohs,20.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121928,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-19,Canterbury Bankstown Bulldogs (R),Western Suburbs (R) Magpies,30.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121932,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-07-24,Parramatta (R) Eels,Penrith (R) Panthers,10.0,6.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2644,7 +2644,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121957,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-16,North Sydney (R) Bears,Parramatta (R) Eels,30.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121958,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-21,Melbourne (R) Storm,Penrith (R) Panthers,20.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121959,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,Newcastle (R) Knights,Manly Warringah (R) Sea Eagles,12.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121960,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,St George Illawarra (R) Dragons,Canterbury Bankstown Bulldogs (R),10.0,40.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121960,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,St George Illawarra (R) Dragons,Canterbury Bankstown Bulldogs (R),10.0,40.0,no_report_found,1,,0
 121961,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,South Sydney (R) Rabbitohs,Warriors (R),12.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121962,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,Newtown (R) Jets,North Sydney (R) Bears,40.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121963,rugby_r2/league/data/games.csv,rugby league,NSW Cup,2026-08-22,Canberra (R) Raiders,Parramatta (R) Eels,50.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2677,7 +2677,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121675,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-15,Souths Logan Magpies,Burleigh Bears,28.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121676,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-21,Townsville Blackhawks,Northern Pride,8.0,20.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121677,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-21,Tweed Seagulls,Burleigh Bears,28.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121678,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-21,Mackay Cutters,Central Queensland Capras,24.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121678,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-21,Mackay Cutters,Central Queensland Capras,24.0,10.0,no_report_found,1,,0
 121679,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-22,Norths Devils,Souths Logan Magpies,24.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121680,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-22,Western Clydesdales,Papua New Guinea Hunters,14.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121681,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-03-22,Wynnum-Manly Seagulls,Redcliffe Dolphins,16.0,36.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2708,7 +2708,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121707,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-25,Norths Devils,Redcliffe Dolphins,10.0,22.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121708,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-25,Townsville Blackhawks,Brisbane Tigers,18.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121705,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-26,Wynnum-Manly Seagulls,Western Clydesdales,40.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121709,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-26,Mackay Cutters,Ipswich Jets,18.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121709,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-26,Mackay Cutters,Ipswich Jets,18.0,28.0,no_report_found,1,,0
 121710,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-04-26,Souths Logan Magpies,Sunshine Coast Falcons,32.0,38.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121711,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-05-02,Papua New Guinea Hunters,Sunshine Coast Falcons,8.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121713,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-05-02,Central Queensland Capras,Burleigh Bears,24.0,18.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2741,7 +2741,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121740,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-06,Brisbane Tigers,Townsville Blackhawks,16.0,44.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121741,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-06,Northern Pride,Wynnum-Manly Seagulls,22.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121739,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-07,Burleigh Bears,Sunshine Coast Falcons,22.0,29.0,no_report_found,1,,0
-121742,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-13,Central Queensland Capras,Western Clydesdales,10.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121742,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-13,Central Queensland Capras,Western Clydesdales,10.0,34.0,found,1,,1
 121743,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-13,Townsville Blackhawks,Ipswich Jets,34.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121745,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-13,Mackay Cutters,Souths Logan Magpies,27.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121744,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-06-14,Norths Devils,Tweed Seagulls,26.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2772,7 +2772,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121770,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-12,Ipswich Jets,Central Queensland Capras,28.0,10.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121771,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-12,Brisbane Tigers,Souths Logan Magpies,30.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121772,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-12,Papua New Guinea Hunters,Norths Devils,24.0,30.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121773,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-18,Redcliffe Dolphins,Sunshine Coast Falcons,28.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121773,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-18,Redcliffe Dolphins,Sunshine Coast Falcons,28.0,14.0,no_report_found,1,,0
 121774,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-18,Central Queensland Capras,Tweed Seagulls,54.0,24.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121776,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-18,Norths Devils,Northern Pride,20.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121775,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-07-19,Townsville Blackhawks,Papua New Guinea Hunters,64.0,16.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
@@ -2803,7 +2803,7 @@ game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
 121801,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-22,Sunshine Coast Falcons,Papua New Guinea Hunters,48.0,4.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121802,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-22,Norths Devils,Ipswich Jets,12.0,34.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121803,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-22,Mackay Cutters,Western Clydesdales,38.0,14.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
-121804,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-23,Souths Logan Magpies,Wynnum-Manly Seagulls,18.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
+121804,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-23,Souths Logan Magpies,Wynnum-Manly Seagulls,18.0,42.0,no_report_found,1,,0
 121805,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-29,Burleigh Bears,Central Queensland Capras,6.0,42.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121806,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-29,Northern Pride,Papua New Guinea Hunters,50.0,26.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0
 121807,rugby_r2/league/data/games.csv,rugby league,Queensland Cup,2026-08-29,Tweed Seagulls,Mackay Cutters,37.0,28.0,not_attempted,,WebSearch budget (200 per turn) exhausted; not searched,0

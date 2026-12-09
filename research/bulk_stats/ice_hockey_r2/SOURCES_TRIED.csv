@@ -148,3 +148,82 @@ all ice hockey,stats.shl.se,https://stats.shl.se/,RULES_UNKNOWN,ERROR:URLError,,
 all ice hockey,en.wikipedia.org,https://en.wikipedia.org/wiki/<Title>?action=raw,BLOCKED,,wikitext,no,"audit gave BLOCKED for this path type; earlier agent used it in error; all of that material quarantined in QUARANTINE_blocked_path/"
 all ice hockey,en.wikipedia.org,https://en.wikipedia.org/wiki/Special:Search?search=x,BLOCKED,,,no,refused
 all ice hockey,www.hokej.cz,https://www.hokej.cz/tipsport-extraliga/zapasy?matchList-filter-season=2023&matchList-filter-competition=0&do=matchList-view-all,ALLOWED,403,,no,403 received: host stopped for good (STOPPED_HOSTS.txt)
+target round 9 Dec 2026 (all),www.iihf.com,https://www.iihf.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),stats.iihf.com,https://stats.iihf.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.olympics.com,https://www.olympics.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.swehockey.se,https://www.swehockey.se/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.metalligaen.dk,https://www.metalligaen.dk/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.ishockey.dk,https://www.ishockey.dk/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),data.sihf.ch,https://data.sihf.ch/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.hockeyslovakia.sk,https://www.hockeyslovakia.sk/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.olympedia.org,https://www.olympedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),olympedia.org,https://olympedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.championat.com,https://www.championat.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.sports.ru,https://www.sports.ru/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.sports-reference.com,https://www.sports-reference.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.tsn.ca,https://www.tsn.ca/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.sportsnet.ca,https://www.sportsnet.ca/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.nbcsports.com,https://www.nbcsports.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.eurosport.com,https://www.eurosport.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.livesport.com,https://www.livesport.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.scoresway.com,https://www.scoresway.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.espn.co.uk,https://www.espn.co.uk/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),sports.yahoo.com,https://sports.yahoo.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.hockeyarchives.com,https://www.hockeyarchives.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.eishockey.at,https://www.eishockey.at/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.dehv-info.de,https://www.dehv-info.de/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.worldcup-hockey.com,https://www.worldcup-hockey.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.wikidata.org,https://www.wikidata.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),query.wikidata.org,https://query.wikidata.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),api.wikimedia.org,https://api.wikimedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),commons.wikimedia.org,https://commons.wikimedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),dumps.wikimedia.org,https://dumps.wikimedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),de.wikipedia.org,https://de.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),sv.wikipedia.org,https://sv.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),cs.wikipedia.org,https://cs.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),ru.wikipedia.org,https://ru.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),fi.wikipedia.org,https://fi.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),da.wikipedia.org,https://da.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),fr.wikipedia.org,https://fr.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),en.m.wikipedia.org,https://en.m.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),simple.wikipedia.org,https://simple.wikipedia.org/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.bbc.com,https://www.bbc.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.bbc.co.uk,https://www.bbc.co.uk/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.theguardian.com,https://www.theguardian.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.nytimes.com,https://www.nytimes.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),apnews.com,https://apnews.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.reuters.com,https://www.reuters.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.cbc.ca,https://www.cbc.ca/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),www.espn.com,https://www.espn.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),hockey-reference.com,https://hockey-reference.com/,RULES_UNKNOWN,ERROR:URLError,,no,"NETWORK_UNREACHABLE: host unreachable from this container (proxy), cannot be used here"
+target round 9 Dec 2026 (all),api-web.nhle.com,https://api-web.nhle.com/v1/schedule/now,BLOCKED,200,NHL API,no,robots names ClaudeBot/Claude-Web/anthropic-ai/GPTBot: scripted use refused (NHL is also not in this agent's gap list)
+target round 9 Dec 2026 (all),www.thesportsdb.com,https://www.thesportsdb.com/,BLOCKED,200,,no,robots blocks GPTBot: script reader BLOCKED
+target round 9 Dec 2026 (all),www.cbssports.com,https://www.cbssports.com/nhl/,BLOCKED,200,,no,robots blocks GPTBot: script reader BLOCKED
+target round 9 Dec 2026 (all),www.shl.se,https://www.shl.se/,RULES_UNKNOWN,200,,no,rules file not readable/unknown: treated as refusal
+target round 9 Dec 2026 (all),www.eliteprospects.com,https://www.eliteprospects.com/,RULES_UNKNOWN,403,,no,rules file not readable/unknown: treated as refusal
+target round 9 Dec 2026 (all),www.nhl.com,https://www.nhl.com/,ALLOWED,200,NHL pages only (no KHL/SHL/etc.),no,"NHL only, not a gap for this agent; Fox crawler owns NHL"
+target round 9 Dec 2026 (all),theahl.com,https://theahl.com/,ALLOWED,200,empty JS shell,no,already tested in round 2: data lives on unreachable hockeytech host
+target round 9 Dec 2026 (all),en.wikipedia.org,https://en.wikipedia.org/wiki/<IIHF Worlds / Olympics / Metal Ligaen pages>,ALLOWED,200,"game boxes: scores, period scores, venue, attendance, goals, officials for IIHF Worlds 2021-26 (men, women), Olympics 2022 and 2026, Metal Ligaen season pages",yes,/wiki/<Title> HTML path only; 72 new raw pages saved (data/target_pages.jsonl)
+workaround request 9 Dec 2026 (KHL SHL NL Czech DEL AHL Metal CHL),raw.githubusercontent.com,https://raw.githubusercontent.com/<owner>/<repo>/...,NO_RULES_FILE,404 (root),no repository path known: github.com and api.github.com return 403 so repos cannot be discovered; no URL guessed,no,"source_type=workaround search: nothing named or verifiable, nothing fetched"
+workaround request 9 Dec 2026 (all),"GitHub/other mirrors of hockey-reference, eliteprospects, NHL API",-,BLOCKED / RULES_UNKNOWN on the originals,-,mirrors of refused originals,no,RULES_v2 rule 2 forbids mirrors/caches of a refused host; only the owner's direct confirmation (not a relayed message) could change that
+DEL,www.del.org,https://www.del.org/statistik/saison-2025-26/hauptrunde/spielplan,ALLOWED,200,"Spielplan by month; per game spieldetails + /boxscore /playbyplay /shots (goals, assists, penalties, shots, faceoffs); season tabelle, player/goalie/team stats, attendance",yes,source_type=original; crawl_del.py running; penny-del.org is the same site (not used separately)
+DEL,www.penny-del.org,https://www.penny-del.org/,ALLOWED,200,same content as www.del.org,no,duplicate of del.org
+KHL,www.khl.ru,https://www.khl.ru/,RULES_UNKNOWN,403,,no,"robots.txt fetch returned 403: refusal, host stopped"
+KHL,en.khl.ru,https://en.khl.ru/,RULES_UNKNOWN,403,,no,"robots.txt fetch returned 403: refusal, host stopped"
+IIHF,stats.iihf.com,https://stats.iihf.com/,RULES_UNKNOWN,403,,no,"robots.txt fetch returned 403: refusal, host stopped"
+SHL,www.swehockey.se,https://www.swehockey.se/foerening/sport/serier/shl/,NO_RULES_FILE,200,"federation info pages only, no game results (results live on stats.swehockey.se)",no,no game data on this host
+SHL,stats.swehockey.se,https://stats.swehockey.se/,RULES_UNKNOWN,ERROR:URLError,,no,not on the allowlist: unreachable
+SHL,www.shl.se,https://www.shl.se/,RULES_UNKNOWN,200,,no,robots unreadable/unknown: refusal
+Swiss NL,www.nationalleague.ch,https://www.nationalleague.ch/nl/spielplan,ALLOWED (page) / BLOCKED (/api/),200,empty JS shell; /api/ path is BLOCKED for all agents,no,no data in HTML; API path refused
+Swiss NL,www.sihf.ch,https://www.sihf.ch/de/game-center/,ALLOWED,200,empty JS game-center shell (season selector only); 2 pages saved,no,"data comes from data.sihf.ch, not on allowlist"
+Swiss NL,data.sihf.ch,https://data.sihf.ch/,RULES_UNKNOWN,ERROR:URLError,,no,not on allowlist: unreachable
+AHL,lscluster.hockeytech.com,https://lscluster.hockeytech.com/,NO_RULES_FILE,404,feed needs a client key taken from theahl.com page script,no,rule 1: no key embedded in a page or script; no request to the feed made
+AHL,ahl.com / www.ahl.com,https://www.ahl.com/,RULES_UNKNOWN,ERROR:URLError,,no,unreachable (retried once after 30 s)
+AHL,theahl.com,https://theahl.com/,ALLOWED,200,JS shell,no,left to browser_r2 agent per coordinator
+Czech Extraliga,www.hokejovaextraliga.cz,https://www.hokejovaextraliga.cz/,RULES_UNKNOWN,ERROR:URLError,,no,unreachable (retried once)
+CHL,www.championshockeyleague.com,https://www.championshockeyleague.com/,RULES_UNKNOWN,ERROR:URLError,,no,unreachable (retried once)
+Metal Ligaen,www.ishockey.dk,https://www.ishockey.dk/,RULES_UNKNOWN,ERROR:URLError,,no,unreachable (retried once)
+all,www.hockey-reference.com,https://www.hockey-reference.com/,BLOCKED,200,,no,robots blocks GPTBot
+all,www.eliteprospects.com,https://www.eliteprospects.com/,RULES_UNKNOWN,403,,no,robots unreadable (403): refusal
+SHL,stats.swehockey.se,https://stats.swehockey.se/ScheduleAndResults/Schedule/20961,NO_RULES_FILE,200,"official federation stats: schedule/results, per game Events (goals, assists, penalties, shots, saves, PP, goalkeeper summary, spectators, venue) and LineUps; season leaders",yes,"source_type=original; crawl_shl.py running; season series ids 2026-27 20961, 2025-26 18263, 2024-25 17556, 2023-24 15791, 2022-23 14296, 2021-22 13348 plus SM-slutspel/Play Out sub-series found on each page"
+Swiss NL,data.sihf.ch,https://data.sihf.ch/,NO_RULES_FILE,200,"landing page says: service is access-restricted, credentials from support@sihf.ch",no,needs credentials: not used (no login/keys); no API path requested; 1 landing page saved

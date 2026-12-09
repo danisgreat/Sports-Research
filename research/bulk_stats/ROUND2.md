@@ -40,3 +40,31 @@ Checks run before this commit: price-like column names in 184 table headers (non
 MLB Stats API responses carry an MLBAM copyright notice and Retrosheet has its own notice: check both before any redistribution.
 Cricsheet (ODC-BY), Match Charting Project (CC BY-NC-SA) and Tennis Abstract data are non-commercial or attribution only. Fox Sports
 pages were read for research use only. Report links point to third-party articles; no article text is stored.
+
+
+## Update of 9 December 2026 (target competitions; owner instruction: raw main data for 2026 and 2025-26 first, no derived data)
+
+The owner's list of ten sports and their top competitions is in `TARGET_COMPETITIONS.md`. Every sport folder now has a
+`COVERAGE_TARGETS.csv` (competition, season, status, games saved, source, gap reason, next action); for cricket, rugby union and
+rugby league these are in `cricket/`, `rugby_union/`, `rugby_league/`. Raw pages are still not committed, so this commit holds the
+coverage files, index files, receipts, sources-tried lists and the small tables; the raw downloads themselves stay in the working
+copy and were still growing when this snapshot was taken. Nothing derived was built in this round.
+
+Owner amendment (9 December): original source first; where it is refused or unreachable, a public mirror may fill the gaps only,
+labelled `source_type=workaround` with provider, repo, retrieval date and licence. No technical block is bypassed (no retry after
+403/429, no challenge or CAPTCHA solving, no keys or logins).
+
+| Area | What was added (raw, in the working copy) |
+|---|---|
+| `afl_r2/` (new) | AFL men's 2021-2026 game pages from AFL Tables (quarter scores, umpires, crowd, full player lines); Wikipedia season pages for AFLW, VFL, VFLW, SANFL, WAFL, WAFLW, QAFL, NTFL. No permitted per-game source for AFLW or state leagues. |
+| `baseball_r2/` | 4 GB cap lifted. MLB 2026, Triple-A, NCAA and ABL complete; WBC 2026, Liga Mexicana and winter leagues downloading. NPB, KBO, CPBL, Premier12: no permitted game-level source. |
+| `soccer_r2/` | World Cup 2022 and 2026, Euro 2020 and 2024, Copa America 2021 and 2024, Europa League (11v11, openfootball, StatsBomb, RSSSF, Wikipedia); shots, corners and cards for Ligue 1, Eredivisie, Primeira, Championship and Big Five 2021 to Sept 2026 from a labelled workaround mirror (odds columns dropped). |
+| `basketball_r2/` | NBA, WNBA and NCAA men's box scores and play-by-play 2021-2026 from labelled sportsdataverse mirrors; B.League and FIBA results; EuroLeague, EuroCup, ACB, BSL on Wikipedia only. |
+| `ice_hockey_r2/` | IIHF Worlds and Olympics boxes (Wikipedia); DEL and SHL game pages downloading from their official statistics sites. KHL, IIHF stats, Swiss NL (credentials needed), AHL regular season: no permitted source. |
+| `american_football_r2/` | NCAA FBS 2021-2026 team and player box scores, drives and play-by-play from labelled mirrors (betting columns dropped); Wikipedia season pages for FCS, CFL, UFL, ELF, LFA. |
+| `tennis_r2/` | Match Charting Project point files (2026: 184 men's and 355 women's charted matches); Wikipedia draw pages. ATP and WTA 2026 match statistics: no permitted source. |
+| `rugby_r2/`, `cricket/`, `rugby_union/`, `rugby_league/` | Coverage files only: cricket 23,563 Cricsheet matches to 8 December with every listed competition present; rugby union and league complete apart from Super League player stats and Elite 1. |
+| `browser_r2/` | Pages rendered in headless Chromium where the plain page is an empty script shell: futbol24 results, nationalleague.ch. AHL stopped by the host (HTTP 429). |
+| `fox_r2/` | Fox box scores: NBA 2025-26, NHL 2025-26 crawl in progress (index only in git). |
+
+Still open: the Fox NBA and NHL 2025-26 crawl, tennis and AFL Wikipedia crawls, DEL and SHL history, futbol24 older seasons.

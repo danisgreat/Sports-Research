@@ -1,0 +1,102 @@
+competition,competition_code,season,kind,source,url,http_status,raw_path
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_A,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_A.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_B,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_B.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_C,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_C.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_D,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_D.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_E,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_E.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_F,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_F.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_G.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_H.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_I.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_J.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_K.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_Group_L.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_knockout_stage.html.gz
+FIFA World Cup,WORLD-WC,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads,200,raw/wiki/WORLD-WC_2026_2026_FIFA_World_Cup_squads.html.gz
+UEFA Europa League,UEFA-EL,2025-26,wiki_page,,https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2025-26_2025–26_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2025-26,wiki_page,,https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase,200,raw/wiki/UEFA-EL_2025-26_2025–26_UEFA_Europa_League_league_phase.html.gz
+UEFA Europa League,UEFA-EL,2025-26,wiki_page,,https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2025-26_2025–26_UEFA_Europa_League_knockout_phase.html.gz
+UEFA Europa League,UEFA-EL,2026-27,wiki_page,,https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2026-27_2026–27_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2026-27,wiki_page,,https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase,200,raw/wiki/UEFA-EL_2026-27_2026–27_UEFA_Europa_League_league_phase.html.gz
+UEFA Europa League,UEFA-EL,2026-27,wiki_page,,https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2026-27_2026–27_UEFA_Europa_League_knockout_phase.html.gz
+UEFA Europa League,UEFA-EL,2024-25,wiki_page,,https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2024-25_2024–25_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2024-25,wiki_page,,https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League_league_phase,200,raw/wiki/UEFA-EL_2024-25_2024–25_UEFA_Europa_League_league_phase.html.gz
+UEFA Europa League,UEFA-EL,2024-25,wiki_page,,https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2024-25_2024–25_UEFA_Europa_League_knockout_phase.html.gz
+UEFA Europa League,UEFA-EL,2023-24,wiki_page,,https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2023-24_2023–24_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2023-24,wiki_page,,https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_League_group_stage,200,raw/wiki/UEFA-EL_2023-24_2023–24_UEFA_Europa_League_group_stage.html.gz
+UEFA Europa League,UEFA-EL,2023-24,wiki_page,,https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2023-24_2023–24_UEFA_Europa_League_knockout_phase.html.gz
+UEFA Europa League,UEFA-EL,2022-23,wiki_page,,https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2022-23_2022–23_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2022-23,wiki_page,,https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_League_group_stage,200,raw/wiki/UEFA-EL_2022-23_2022–23_UEFA_Europa_League_group_stage.html.gz
+UEFA Europa League,UEFA-EL,2022-23,wiki_page,,https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2022-23_2022–23_UEFA_Europa_League_knockout_phase.html.gz
+UEFA Europa League,UEFA-EL,2021-22,wiki_page,,https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League,200,raw/wiki/UEFA-EL_2021-22_2021–22_UEFA_Europa_League.html.gz
+UEFA Europa League,UEFA-EL,2021-22,wiki_page,,https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_group_stage,200,raw/wiki/UEFA-EL_2021-22_2021–22_UEFA_Europa_League_group_stage.html.gz
+UEFA Europa League,UEFA-EL,2021-22,wiki_page,,https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_knockout_phase,200,raw/wiki/UEFA-EL_2021-22_2021–22_UEFA_Europa_League_knockout_phase.html.gz
+MLS,USA-MLS,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2026_2026_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2026_2026_MLS_Cup_playoffs.html.gz
+MLS,USA-MLS,2025,wiki_page,,https://en.wikipedia.org/wiki/2025_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2025_2025_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2025,wiki_page,,https://en.wikipedia.org/wiki/2025_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2025_2025_MLS_Cup_playoffs.html.gz
+MLS,USA-MLS,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2024_2024_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2024_2024_MLS_Cup_playoffs.html.gz
+MLS,USA-MLS,2023,wiki_page,,https://en.wikipedia.org/wiki/2023_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2023_2023_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2023,wiki_page,,https://en.wikipedia.org/wiki/2023_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2023_2023_MLS_Cup_playoffs.html.gz
+MLS,USA-MLS,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2022_2022_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2022_2022_MLS_Cup_playoffs.html.gz
+MLS,USA-MLS,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Major_League_Soccer_season,200,raw/wiki/USA-MLS_2021_2021_Major_League_Soccer_season.html.gz
+MLS,USA-MLS,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_MLS_Cup_playoffs,200,raw/wiki/USA-MLS_2021_2021_MLS_Cup_playoffs.html.gz
+Copa Libertadores,CONMEBOL-CL,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2026_2026_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2026_2026_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2026,wiki_page,,https://en.wikipedia.org/wiki/2026_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2026_2026_Copa_Libertadores_knockout_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2025,wiki_page,,https://en.wikipedia.org/wiki/2025_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2025_2025_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2025,wiki_page,,https://en.wikipedia.org/wiki/2025_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2025_2025_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2025,wiki_page,,https://en.wikipedia.org/wiki/2025_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2025_2025_Copa_Libertadores_knockout_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2024_2024_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2024_2024_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2024_2024_Copa_Libertadores_knockout_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2023,wiki_page,,https://en.wikipedia.org/wiki/2023_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2023_2023_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2023,wiki_page,,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2023_2023_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2023,wiki_page,,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2023_2023_Copa_Libertadores_knockout_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2022_2022_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2022_2022_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2022_2022_Copa_Libertadores_knockout_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Libertadores,200,raw/wiki/CONMEBOL-CL_2021_2021_Copa_Libertadores.html.gz
+Copa Libertadores,CONMEBOL-CL,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Libertadores_group_stage,200,raw/wiki/CONMEBOL-CL_2021_2021_Copa_Libertadores_group_stage.html.gz
+Copa Libertadores,CONMEBOL-CL,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Libertadores_knockout_stage,404,raw/wiki/CONMEBOL-CL_2021_2021_Copa_Libertadores_knockout_stage.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_A,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_A.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_B,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_B.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_C.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_D,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_D.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_E.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_F,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_F.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_G,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_G.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_H,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_Group_H.html.gz
+FIFA World Cup,WORLD-WC,2022,wiki_page,,https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage,200,raw/wiki/WORLD-WC_2022_2022_FIFA_World_Cup_knockout_stage.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_A,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_A.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_B,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_B.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_C,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_C.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_D,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_D.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_E,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_E.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_F,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_Group_F.html.gz
+UEFA Euro,UEFA-EURO,2024,wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage,200,raw/wiki/UEFA-EURO_2024_UEFA_Euro_2024_knockout_stage.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_A,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_A.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_B.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_C,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_C.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_D,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_D.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_E,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_E.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_F,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_Group_F.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),wiki_page,,https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_stage,200,raw/wiki/UEFA-EURO_2020 (played 2021)_UEFA_Euro_2020_knockout_stage.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_Group_stage,404,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_Group_stage.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_knockout_stage.html.gz
+Copa America,CONMEBOL-CA,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica,200,raw/wiki/CONMEBOL-CA_2021_2021_Copa_América.html.gz
+Copa America,CONMEBOL-CA,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica_Group_stage,404,raw/wiki/CONMEBOL-CA_2021_2021_Copa_América_Group_stage.html.gz
+Copa America,CONMEBOL-CA,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica_knockout_stage,200,raw/wiki/CONMEBOL-CA_2021_2021_Copa_América_knockout_stage.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_Group_A,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_Group_A.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_Group_B,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_Group_B.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_Group_C,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_Group_C.html.gz
+Copa America,CONMEBOL-CA,2024,wiki_page,,https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_Group_D,200,raw/wiki/CONMEBOL-CA_2024_2024_Copa_América_Group_D.html.gz
+Copa America,CONMEBOL-CA,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica_Group_A,200,raw/wiki/CONMEBOL-CA_2021_2021_Copa_América_Group_A.html.gz
+Copa America,CONMEBOL-CA,2021,wiki_page,,https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica_Group_B,200,raw/wiki/CONMEBOL-CA_2021_2021_Copa_América_Group_B.html.gz

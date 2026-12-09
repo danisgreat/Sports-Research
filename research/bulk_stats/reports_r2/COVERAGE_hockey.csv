@@ -1,5 +1,5 @@
 competition,games,attempted,with_ge1_link,with_2_links,searches_used,note
 CHL,20,0,0,0,0,not yet attempted
-Liiga,242,24,18,8,25,Liiga: Finnish-language searches; hit rate at first 50 games to be checked against the 30% rule; official club match reports accepted; liiga.fi match pages (preview/live tracking) rejected as not reports
+Liiga,242,143,116,57,145,Liiga: Finnish-language searches; hit rate at first 50 games to be checked against the 30% rule; official club match reports accepted; liiga.fi match pages (preview/live tracking) rejected as not reports
 NCAA D1,74,0,0,0,0,not yet attempted
 NHL,430,430,430,395,386,"NHL: 32 pilot games reused, 10 via nhl.com listing fetch, searched games (386 successful searches over eleven turns; 5 refused in turn 1) plus 2 games taken from other search results. All 430 games attempted."

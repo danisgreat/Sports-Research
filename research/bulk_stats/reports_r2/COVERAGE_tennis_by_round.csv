@@ -5,11 +5,12 @@ ATP Grand Slam,QF,16,16,15,0,100.0
 ATP Grand Slam,R16,32,31,30,1,96.9
 ATP Grand Slam,3R,64,58,51,6,90.6
 ATP Grand Slam,2R,128,111,86,17,86.7
-ATP Grand Slam,1R,183,146,118,37,79.8
+ATP Grand Slam,1R,256,207,167,49,80.9
 WTA Grand Slam,F,4,4,4,0,100.0
 WTA Grand Slam,SF,8,8,8,0,100.0
 WTA Grand Slam,QF,16,16,16,0,100.0
 WTA Grand Slam,R16,32,32,30,0,100.0
+WTA Grand Slam,3R,47,39,37,8,83.0
 ATP Tour Finals,F,1,1,1,0,100.0
 ATP Tour Finals,SF,2,2,2,0,100.0
 ATP Tour Finals,-,12,12,11,0,100.0

@@ -7,7 +7,7 @@ REC = os.path.join(ROOT, "RECEIPTS.csv")
 STOPPED = os.path.join(ROOT, "STOPPED_HOSTS.txt")
 UA = "Mozilla/5.0 (research data download)"
 _last = {}
-DELAY = {"theahl.com": 10.0, "en.wikipedia.org": 2.0}
+DELAY = {"www.del.org": 3.0, "theahl.com": 10.0, "en.wikipedia.org": 2.0}
 class Stop(Exception): pass
 def stopped():
     return set(open(STOPPED).read().split()) if os.path.exists(STOPPED) else set()

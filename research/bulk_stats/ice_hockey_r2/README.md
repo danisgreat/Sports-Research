@@ -64,3 +64,15 @@ See SOURCES_TRIED.csv and audit/AUDIT.csv. Every other candidate host was RULES_
 | SHL | 2023–24 | 47 | 0 | 6 | 0 | 0 | 0 | 219 | 0 | 0/0 |
 | SHL | 2024–25 | 51 | 0 | 17 | 0 | 0 | 0 | 284 | 0 | 0/0 |
 | SHL | 2025–26 | 48 | 0 | 6 | 0 | 0 | 0 | 246 | 0 | 0/0 |
+## Target-competition round (9 Dec 2026)
+- COVERAGE_TARGETS.csv: competition x season status for the user's ice hockey list.
+- New raw pages (same en.wikipedia.org /wiki/<Title> HTML path, ALLOWED): IIHF World Championship 2021-2026 (Group A, Group B, playoff round, final, Division I, women's), Olympic ice hockey 2022 and 2026 (men, women, qualification), Metal Ligaen / EliteHockey Ligaen season pages. Light page index: data/target_pages.jsonl (page found, size, count of game boxes). No tables built.
+- Scripts: scripts/download_targets.py (resumable), scripts/run_targets.sh (relaunch loop). Log: download_targets.log.
+- Every other candidate host (about 50 tested) is NETWORK_UNREACHABLE through the proxy or robots-refused: see SOURCES_TRIED.csv.
+
+## Allowlist round (9 Dec 2026)
+- DEL: raw crawl of www.del.org /statistik pages (source_type=original), scripts/crawl_del.py, log crawl_del.log, index data/del_games_index.jsonl.
+- SHL: raw crawl of stats.swehockey.se (source_type=original), scripts/crawl_shl.py, log crawl_shl.log, index data/shl_games_index.jsonl.
+- Swiss NL: data.sihf.ch is access-restricted (credentials needed), nationalleague.ch and sihf.ch game-center are empty script shells: nothing fetched.
+- KHL and stats.iihf.com: robots.txt answers 403, hosts stopped. AHL: hockeytech feed needs a key from a page script (refused); ahl.com unreachable. Czech, CHL, Danish: hosts unreachable.
+- No workaround (mirror) files were added.
