@@ -586,3 +586,39 @@ DONE
 200 5011642 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-raw/main/cfb/schedules/csv/cfb_schedule_2026.csv
 C: games to fetch 1617
 DONE
+200 2195075 https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv
+200 56881 https://raw.githubusercontent.com/nflverse/nfldata/master/data/standings.csv
+200 90927 https://raw.githubusercontent.com/nflverse/nfldata/master/data/teams.csv
+200 52402 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/team_box/parquet/team_box_2026.parquet
+200 808594 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/player_box/parquet/player_box_2026.parquet
+200 415720 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/drives/parquet/drives_2026.parquet
+200 14812 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/linescores/parquet/linescores_2026.parquet
+200 30675 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/schedules/parquet/cfb_schedule_2026.parquet
+200 61195624 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/pbp/parquet/play_by_play_2026.parquet
+200 5011642 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-raw/main/cfb/schedules/csv/cfb_schedule_2026.csv
+C: games to fetch 1617
+DONE
+200 2195075 https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv
+200 56881 https://raw.githubusercontent.com/nflverse/nfldata/master/data/standings.csv
+200 90927 https://raw.githubusercontent.com/nflverse/nfldata/master/data/teams.csv
+200 52402 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/team_box/parquet/team_box_2026.parquet
+200 808594 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/player_box/parquet/player_box_2026.parquet
+200 415720 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/drives/parquet/drives_2026.parquet
+200 14812 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/linescores/parquet/linescores_2026.parquet
+200 30675 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/schedules/parquet/cfb_schedule_2026.parquet
+200 61195624 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/pbp/parquet/play_by_play_2026.parquet
+200 5011642 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-raw/main/cfb/schedules/csv/cfb_schedule_2026.csv
+C: games to fetch 1617
+DONE
+200 2195074 https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv
+200 56881 https://raw.githubusercontent.com/nflverse/nfldata/master/data/standings.csv
+200 90927 https://raw.githubusercontent.com/nflverse/nfldata/master/data/teams.csv
+200 52402 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/team_box/parquet/team_box_2026.parquet
+200 808594 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/player_box/parquet/player_box_2026.parquet
+200 415720 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/drives/parquet/drives_2026.parquet
+200 14812 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/linescores/parquet/linescores_2026.parquet
+200 30675 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/schedules/parquet/cfb_schedule_2026.parquet
+200 61195624 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/pbp/parquet/play_by_play_2026.parquet
+200 5011642 https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-raw/main/cfb/schedules/csv/cfb_schedule_2026.csv
+C: games to fetch 1617
+DONE

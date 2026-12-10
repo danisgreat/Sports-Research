@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 (final, seventh) — bulk statistics, first snapshot with the extract tables for the new sources (owner request; no version change)
+
+Owner: continue the extract tables and the gap research; commit all but the biggest tables. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for the Premier League feed, WTA, G League, ACB, CHL, NPB, Super League, AFL API and WAFL, NFL and college football, SHL, NHL mirror, StatsBomb, sportsdataverse, Swiss NL and futbol24; sources audited, values as recorded.
+- About 530 MB of play-by-play and college tables are held back (`HELD_BACK.md`). WTA, FotMob, ESAKE, KBO, slam and CFL downloads are still running.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 (final, sixth) — bulk statistics, sixth snapshot with the WTA download still running (owner request; no version change)
 
 Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).

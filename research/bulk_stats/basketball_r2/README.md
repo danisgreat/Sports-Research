@@ -34,3 +34,58 @@ Running (detached, resumable): scripts/run_bleague.sh (log bleague_crawl.log, in
 - NBA G League: stats.gleague.nba.com (league's own stats host, robots ALLOWED per full URL). scripts/dl_gleague_1210.py (log gleague_dl_1210.log): leaguegamelog team+player lines 2021-22 to 2026-27 (Regular Season, Playoffs, Showcase), then boxscoretraditionalv2 + boxscoresummaryv2 per game, newest first. 2026-27 regular season returned 0 rows at fetch time (only Showcase games, 176). SeasonType "PlayIn" returns the same rows as "Showcase" (parameter ignored); deduplicate by GAME_ID. gleague.nba.com pages are client-rendered shells; cdn.nba.com is RULES_UNKNOWN (refused).
 - Liga ACB: live.acb.com game pages by numeric id (robots ALLOWED), scripts/dl_acb_1210.py (log acb_dl_1210.log). Found ids 105375+ (2026-27, from 26 Sep 2026) and around 104500 (2025-26). 2021-22 to 2024-25 ids are not on the new site (gap). acb.com calendar is a shell for the current edition only.
 - Not usable: stats.ncaa.org (403), euroleague.net (refused), cdn.nba.com. zenodo.org: /api and /search disallowed, no dataset found.
+
+## Addendum 10 Dec 2026: extract tables for G League and Liga ACB (source_type=original)
+Built from the raw files only (no network) by scripts/extract_gleague.py and scripts/extract_acb.py. Rebuild: `cd basketball_r2 && python3 -I scripts/extract_gleague.py && python3 -I scripts/extract_acb.py` (re-runnable; each run rewrites its tables). Values are as the source records them, with columns renamed to snake_case. No derived fields are added. Every row carries source_file (raw/ name), source_url and retrieved_at (from RECEIPTS.csv).
+
+**NBA G League** (stats.gleague.nba.com JSON: leaguegamelog, boxscoretraditionalv2, boxscoresummaryv2), games 2021-22 to 2026-27, cutoff 2026-12-09:
+- gleague_games.csv: 3,984 rows, one per GAME_ID. By season: 2021-22 676, 2022-23 763, 2023-24 789, 2024-25 789, 2025-26 791, 2026-27 176 (Showcase only; the Regular Season log was empty at fetch time). Columns: season and season_type (from the game log; PlayIn returns the same rows as Showcase, so it is deduplicated and flagged also_listed_under_playin), game date, gamecode, status, home and visitor team ids/abbreviations/names/points (from the line score), attendance, game_time (duration), and TV.
+- gleague_team_box.csv.gz: 7,964 rows. These are the boxscoretraditionalv2 TeamStats columns, plus OtherStats from the summary (points in the paint, 2nd-chance points, fast-break points, largest lead, lead changes, times tied, team turnovers, team rebounds, points off turnovers) and matchup/WL from the game log.
+- gleague_player_box.csv.gz: 91,420 rows. These are the boxscoretraditionalv2 PlayerStats columns: MIN as recorded (e.g. "18.000000:29"), shooting, rebounds, ast, stl, blk, to, pf, pts and plus_minus. DNP rows keep their COMMENT.
+- gleague_line_scores.csv: 7,968 rows (quarters, OT1-OT10, PTS, W-L at the time).
+- gleague_officials.csv: 12,016 rows.
+- gleague_inactives.csv: 13,106 rows.
+- Dropped column: FANTASY_PTS (present in the player game log). No other odds, price, ticket or fantasy columns were found.
+- Checks:
+  - Games per season and type equal the unique GAME_IDs in the team game logs.
+  - The sum of player points equals team points in 7,964 of 7,964 team rows.
+  - Line-score periods sum to PTS in all rows.
+  - Box-score team PTS equals the line score / game log in 7,926 of 7,964 rows. The 24 games that disagree (21 in 2021-22, 14 in 2022-23, 1 in 2023-24) are source inconsistencies: the box score disagrees with the line score and log, and the values are kept as recorded.
+  - Players with minutes equal the player game-log rows in 3,982 of 3,984 games.
+- Gaps: games 2052600175 and 2052600176 (9 Dec 2026) have an empty traditional box score in the saved file. Their game, line-score and officials rows exist, but they have no team or player box rows.
+
+**Liga ACB / live.acb.com** (server-rendered game pages; the match header and box score are JSON inside the page's Next.js flight payload, which is decoded as data). There were 1,433 pages saved: 134 were "Partido no encontrado", 1 was a duplicate of a match id, and 223 were not final (NOT_STARTED / UNSCHEDULED, all after the cutoff). Two competition-134 games stayed at STARTED and are excluded.
+- acb_games.csv: 1,072 rows. Columns: match_id, competition_id, edition_id, season (July-June from the start date), start_utc, status, home and away team ids/club ids/names/abbreviations/scores, quarter and OT scores, arena, attendance, referees and head coaches.
+- acb_player_box.csv.gz: 25,472 rows, the full-game (period 0) box. Columns: play_time, is_starter, shirt number, points, FT/2P/3P made and attempted, off/def/total rebounds, assists, steals, turnovers, blocks, received_blocks, dunks, personal fouls, fouls drawn, plus_minus, and rating (the site's "Val" figure as printed on the page, not computed here).
+- acb_team_box.csv: 4,284 rows, a "team" row (team rebounds etc.) and a "total" row per side.
+- Games by season and competition_id:
+  - 1 = Liga Endesa: 2023-24 20 (playoffs only, from 15 May 2024), 2024-25 325, 2025-26 327, 2026-27 95 (to 9 Dec 2026).
+  - 2 = Copa del Rey: 7 per season, 2023-24 to 2025-26.
+  - 3 = Supercopa: 3 per season, 2024-25 to 2026-27.
+  - 10: 18 / 44 / 18 / 26.
+  - 134: 97 (2025-26), 72 (2026-27).
+  - The page does not name competitions 10 and 134; the teams suggest youth/development competitions.
+- Checks:
+  - The sum of player points plus team points equals the box total in 2,142 of 2,142 sides.
+  - The box total equals the header score in 2,108 of 2,142. All 34 misses are in competition 134, whose box scores are incomplete on the site.
+  - Quarter sums equal the score in 2,137 of 2,142.
+- Parse failures: x-105284 (no box score in the page) and x-105303 (no full-game period). Both are in competition 134 and both are excluded from the player box.
+- Known gaps: ACB 2021-22 and 2022-23 are not on live.acb.com. 2023-24 has only Copa del Rey week and the Liga playoffs. The downward id scan stopped at 103971 after 25 misses. There is no schedule feed, so Liga 2026-27 completeness cannot be cross-checked; 95 games through 9 Dec equals about 10.5 rounds of 9.
+
+## Addendum 10 Dec 2026: raw-extract tables from the sportsdataverse mirrors (raw/sdv; no derived fields)
+Built offline from raw/sdv (nothing fetched). source_type=workaround on every row with `original_provider`, `mirror_repo`, `licence` (SOURCE_INDEX.csv),
+`source_url`, `retrieved_at` (RECEIPTS.csv). Season = season end year (2021-2027; 2027 = 2026-27 to 9 Dec). Values as published; ids kept.
+Dropped by name: odds / prediction-like columns (e.g. pbp `pregame_home_prob`, `pregame_spread`-type names) and display-only columns (logo, colour, headshot / href).
+Rows dated after 2026-12-09 (future schedule rows) dropped. CSV, gzipped above ~3 MB, `_partNN` below 90 MB. 404 stub files (rosters 2021-2024, some NBA standings) skipped.
+
+| league (provider, mirror) | tables (rows) |
+|---|---|
+| NBA (ESPN, hoopR-nba-data, CC BY 4.0) | sdv_nba_schedules 8,184; team_box 16,246; player_box 213,691; game_rosters 213,691; officials 24,428; standings 2,730; team_season_stats 9,660; player_season_stats 172,974; rosters 1,603 (2025+); plays 3,835,226 (_part01/_part02, 39 core columns) |
+| WNBA (ESPN, wehoop-wnba-data) | sdv_wnba_schedules 1,647; team_box 3,288; player_box 37,391; game_rosters 37,391; officials 4,988; standings 1,748; team_season_stats 3,420; player_season_stats 47,935; rosters 568; plays 643,094 |
+| Men's college (ESPN, hoopR-mbb-data) | sdv_mbb_schedules 37,473; team_box 74,722; player_box 1,191,055; game_rosters 1,191,237; officials 108,427; standings 210,910; team_season_stats 231,656; player_season_stats 2,857,084 (long format: stat name / value); rosters 38,189 |
+| NBA Stats (stats.nba.com, hoopR-nba-stats-data) | sdv_nbastats_schedules 7,213; sdv_nbastats_lineups 303,460 (season lineup aggregates and ranks exactly as NBA Stats publishes them, 198 columns) |
+| NCAA (stats.ncaa.org, ncaa-mbb-hoops-data) | sdv_ncaa_mbb_schedule 31,068; team_box 74,730; player_box 632,415; rosters 65,719 |
+Play tables keep the ESPN play fields (ids, sequence, period, clock, wallclock, type, text, team, scoring / shooting flags, score value, running score, up to three athletes, raw coordinates, home / away team ids); the package's lag/lead/seconds-remaining helper columns are omitted.
+Not tabled (still in raw/sdv, reasons: size and duplication): mbb play-by-play (13.2 M rows) and ncaa_mbb play-by-play (17.9 M rows), shots for all leagues (the shot plays with coordinates are already in the NBA / WNBA play tables), ncaa_mbb lineups (stints built by the package, not a source table).
+Checks: team_box score = schedule score for every completed game (NBA 8,123, WNBA 1,644, MBB 37,360; 0 differ); games with team boxes vs completed schedule games per season match except NBA 2021 (1,166 of 1,172) and a few MBB games per season (2-11); player points summed = team score for all WNBA team-games, all but 8 NBA and 83 MBB team-games (source box rows).
+Rebuild: `python3 -I scripts/extract_sdv.py` (optional table names as arguments rebuild only those). Helpers: scripts/extract_common.py.

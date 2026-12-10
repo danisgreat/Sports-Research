@@ -406,3 +406,22 @@ data/ tables (gzip above 3 MB, split into _partNN files above 85 MB), raw/ (gzip
 
 ## Addendum 10 Dec 2026: NPB / CPBL
 NPB game-level box scores from npb.jp (NO_RULES_FILE): scripts/dl_npb_1210.py (log npb_dl_1210.log), monthly results pages then /scores/YYYY/MMDD/<game>/box.html, 2026 (917 games) back to 2021. CPBL (www.cpbl.com.tw): home page 200 but every inner page (/schedule, /box) returns 404 to scripted requests; not used, no workaround. zenodo.org: nothing found. Raw files are in raw/ with RECEIPTS rows; extract tables not yet rebuilt.
+
+## Addendum 10 Dec 2026: NPB extract tables (source_type=original, npb.jp box.html, NO_RULES_FILE host)
+Built from raw files only (no network) by scripts/extract_npb.py. Rebuild: `cd baseball_r2 && python3 -I scripts/extract_npb.py` (re-runnable; about 1 minute). Names are kept in Japanese exactly as printed; there is no transliteration. Team codes are npb.jp's own (from the game URL and the line-score flag class, e.g. h, l, db, g). Values are as recorded and nothing is derived. Each row has source_file, source_url and retrieved_at (RECEIPTS.csv).
+- npb_games.csv.gz: 5,462 rows, one per box page linked from the monthly schedule pages (2021 908, 2022 910, 2023 912, 2024 909, 2025 906, 2026 917). This includes rained-out and cancelled games, identified by status: 試合終了 5,242; コールドゲーム 26; ノーゲーム 10; 中止 184. Columns:
+  - game_key (date + URL game id), date text, competition (セ/パ公式戦, 交流戦, CS, 日本シリーズ, オールスター), matchup text and venue
+  - status, start/end time, duration and attendance as printed (end time is not printed on 2021-22 pages), and the game_info text
+  - home/visitor URL code, flag code, full name and short name (short names only from 2023), and R/H/E
+  - line score by inning visitor_inn01-12 / home_inn01-12, as printed ("x", "1x" for walk-offs)
+- npb_batting_box.csv.gz: 159,077 rows, including one チーム計 (team total) row per side. Columns: batting order, position as printed, player_id (npb.jp /bis/players id), name, AB/R/H/RBI/SB, and pa_results (each plate-appearance result as printed, labelled by inning, e.g. "1:右　飛;4:投　安").
+- npb_pitching_box.csv.gz: 54,803 rows, including チーム計 rows. Columns: decision mark (○ ● H S), player_id, name, ip_whole + ip_fraction as printed (".1"/".2"), pitches, batters faced, H, HR, BB, HBP, SO, WP, BK, R, ER.
+- Checks (5,278 games with box tables, 10,556 team sides):
+  - Completed regular-season games (league + interleague) are 858 in every year 2021-2026, matching the 143-game schedule.
+  - Batting rows sum to the team total in all sides.
+  - Batting R and H equal line-score R and H in all sides.
+  - Innings sum to R in all sides.
+  - Pitching rows sum to the team total (excluding ER) in all sides.
+  - Pitching R equals opponent R in all sides.
+  - The sum of individual ER differs from team ER in 23 sides; the scoring rules allow this.
+- Parse failures: none. Umpires are not on box.html, so they are not extracted. Farm (minor) league, preseason and the 2026 post-Japan-Series exhibitions are not in the schedule pages used.

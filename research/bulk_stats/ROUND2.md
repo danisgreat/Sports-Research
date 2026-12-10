@@ -163,3 +163,20 @@ Taken at about 21:35 UTC on the owner's request while the WTA download continued
 - **Correction:** the fourth and fifth snapshots (`624d22b`, `c6a40f5`) described these sources as added raw-extract tables. They were not. Only receipts, logs, scripts, coverage tables and the older extract tables
   were committed. The new raw files are not in the repository, and no extract tables have been built from them yet. This snapshot likewise holds receipts, logs and refreshed coverage tables for them, not their contents.
 - **Open decision for the owner:** build flat raw-extract tables (no derived fields) from the new raw files so the data is in the repository, or commit compressed raw files for these sources.
+
+## Update of 10 December 2026, final (seventh snapshot; first with the extract tables for the new sources; WTA, FotMob and others still downloading)
+
+Taken at about 22:30 UTC. 95 receipt hosts re-audited (73 ALLOWED, 22 NO_RULES_FILE, none refused). Header scans: no odds, price, spread, ticket, fantasy, prediction or betting columns.
+- **New extract tables (values as recorded, no derived fields; provenance columns on every row):**
+  - Soccer: Premier League match-centre feed (2,040 matches 2021-22 to 2026-27 with team stats including xG, line-ups, events), StatsBomb open data, Fox soccer, international results, worldfootballR and xgabora results.
+  - Tennis: WTA tournaments, 35,848 matches and about 99,000 stat rows (2023 to 2026 main-draw singles complete; 2022 and 2021 and qualifying and doubles still downloading); TennisExplorer lower tiers.
+  - Basketball: NBA G League (3,984 games), Liga ACB (1,072 games), sportsdataverse NBA/WNBA/college tables.
+  - Hockey: Champions Hockey League (643 played matches), SHL (2,228 games), NHL mirror tables.
+  - Baseball: NPB (5,462 games, 858 regular-season games each year 2021-2026); Fox MLB rebuilt.
+  - American football: NFL games, plays, drives, player-play stats (1,617 games) and college football tables.
+  - Rugby league: Super League (999 matches). AFL: AFL API (6,046 matches across AFLW, VFL, VFLW, SANFL, WAFL, Talent League), WAFL 2026 player stats, Squiggle games (no tips or predictions).
+  - Browser crawls: Swiss National League and futbol24.
+- **Held back from git for size (owner's choice):** play-by-play and college tables listed in `HELD_BACK.md` (about 530 MB). They are rebuilt by the scripts named there.
+- **Still downloading, raw only, no tables yet:** WTA stats (qualifying, doubles, 2022 and 2021), FotMob (xG, line-ups and player stats for 15 competitions), ESAKE (Greek basketball), KBO English scoreboards, US Open, Wimbledon and Roland-Garros 2026 match stats, CFL player game logs.
+- **Gaps with no permitted source:** KHL, DEL, AHL regular season, Czech Extraliga, Danish league, KBL, EuroLeague and EuroCup, CPBL, CFL box scores, ATP tour stats after 17 January, ITF men, NCAA FBS after 29 November, AFLW/VFL/SANFL player stats.
+- **Known source mismatches kept as recorded:** 6 NFL games (last scoring summary vs final score), 8 NHL games (skater goals vs team total), 24 G League games (box vs line score), Squiggle vs AFL API on 1 score (2026 Round 24).

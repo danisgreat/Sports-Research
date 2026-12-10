@@ -96,3 +96,34 @@ Wed Dec  9 08:28:55 UTC 2026
 - www.nhl.com: HTML is an empty shell whose data is api-web.nhle.com (BLOCKED_FOR_AI), so no NHL game page was fetched; the Fox gap cannot be filled here.
 - Re-read the *_r2/SOURCES_TRIED.csv rows that mention shell/empty/JavaScript: every ALLOWED host is already covered here (theahl.com, nationalleague.ch, futbol24.com) or is a shell whose data host is refused/credentialed (nbl, lnb, wta, sihf, afl, nhl, mlb redundant, soccerway embeds odds). B.League game_detail belongs to the B.League agent.
 - No new crawler started; the three detached crawlers (run_futbol24.sh, run_ahl.sh, run_nl.sh) are the only browser jobs. No host added to STOPPED_HOSTS.txt.
+
+## Addendum 10 Dec 2026: raw-extract tables (no derived fields)
+Built offline from raw/ (nothing fetched, no browser). Values as published; ids kept; `source_type=original`, `source_url`, `retrieved_at`
+(RECEIPTS.csv `fetched_at`) on every row. Rows dated after 2026-12-09 dropped. CSV, gzipped above ~3 MB. AHL pages are not tabled here.
+
+**Swiss National League, www.nationalleague.ch** (from raw/nl/api/games/<id>.json.gz, the JSON each game page loads; keys camelCase -> snake_case; video / highlight / TV fields left out; the rendered /game/<id> HTML holds the same data and is not parsed)
+| table | rows | cols | content |
+|---|---:|---:|---|
+| nl_schedule | 2,694 | 25 | season game lists 2022-2027 (season_file = season end year) as published, incl. exhibitions |
+| nl_games | 2,223 | 46 | overview (teams, date, arena, spectators, coaches, referees, OT / shoot-out flags) + result (period, OT 1-3, shoot-out, aggregate scores) |
+| nl_team_stats | 4,446 | 43 | per team per game: shots by period, missed / blocked, faceoffs by zone, PP / PK time, opportunities and goals, PIM, percentages as published |
+| nl_player_stats | 97,467 | 40 | per player per game: faceoffs, shots, blocks, TOI (total / EQ / PP / PK, seconds), PIM, goals, A1/A2, +/-, goalie minutes, GA, saves, save % as published |
+| nl_events | 33,182 | 33 | actions per period group: goals (situation, assists, running score), fouls (type, minutes), goalie in/out, timeouts, video reviews, revoked goals |
+| nl_shootout | 1,806 | 13 | shoot-out attempts |
+| nl_lineups | 97,467 | 16 | line groups as published (goalkeeper, 1-4; a line "0" in 7 games) with position, captain, first-goalkeeper flags |
+| nl_shots | 254,628 | 19 | shot type (SOG / MISS / BLOCK / GOAL), situation, rink coordinates, `xg` / `xg_sum` fields as published (all 0 in the 2021-22 season file, filled from 2022-23) |
+Checks: captured finished non-exhibition games vs season lists: 2022 377/377, 2023 420/420, 2024 405/405, 2025 416/422, 2026 413/414, 2027 192/192; overview score = result score, period + OT + shoot-out sums = final, and goal actions = final minus shoot-out goal in all 2,223 games.
+Gap: 7 finished games have no captured JSON (20251105000030, -229, -230, -231, -256, -257, 20261105000338).
+
+**futbol24, www.futbol24.com match pages** (raw/futbol24/match/**; each page's Nuxt payload `__NUXT_DATA__` is decoded as JSON by the script's own resolver and only `data.matchDetails.details` is read; the site's betting-tips store in the same payload is never read)
+| table | rows | cols | content |
+|---|---:|---:|---|
+| f24_matches | 3,051 | 48 | league, season, date, status, teams, `score1` (FT) / `score2` (HT text) as shown, formations, coaches, referee + assistants + 4th official, venue, weather |
+| f24_events | 61,706 | 19 | actions (goals, penalties, own goals, cards, substitutions, VAR) and period status rows: minute + added-time correction, player, related player, side (host/guest), running score |
+| f24_lineups | 125,216 | 16 | starters and bench per side with jersey, position, field slot, nationality, and the substitution link (player replaced / replacing, minute) |
+| f24_match_stats | 54,214 | 8 | team stats long format (possession, shots, passes, corners, fouls, cards, saves, attacks, ... and the site's 'Expected Goals (xG)' as given; xG present for 2,283 matches) |
+| f24_sidelined | 10,757 | 13 | injured / suspended players listed on the page (reason, dates, games missed) |
+Coverage per league-season is as the crawl left it: 2021-2025 about the last 50 matches of each league season, 2025-26 partial, 2026-27 and MLS / Libertadores 2026 near complete (per-season counts are printed by the script). Correction to the note above: the match-statistics block is in the page payload and is tabled here.
+Checks: scoring actions (type.score true, shoot-out excluded) equal `score1` in all 3,047 finished matches with actions; no page lacked the payload.
+Not tabled: league main / results / fixtures / table / statistics pages and team result pages (standings and lists are snapshots; their matches are the match pages), match commentary text.
+Rebuild: `python3 -I scripts/extract_nl.py`; `python3 -I scripts/extract_futbol24.py`. Helpers: scripts/extract_common.py.

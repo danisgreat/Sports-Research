@@ -76,3 +76,30 @@ parse_cfl.py, parse_greycup.py, parse_nfl.py). Size 25 MB.
 
 ## Addendum 10 Dec 2026: CFL / NCAA FBS gap check
 CFL: cfl.ca/games/<id> game-tracker pages (2026 ids 6582-6676 from the stats.cfl.ca SSR schedule; scripts/dl_cfl_1210.py, log cfl_dl_1210.log) hold only the recap headline score and venue; box/live stats come from a key-gated API (not used), so CFL box scores 2021-2026 are not available from cfl.ca. NCAA FBS: data.ncaa.com scoreboard JSON was last written 29 Aug 2025 and has no 2026 paths (404), so nothing after 2026-11-29 can come from it. No file here was fetched from foxsports.com.
+
+## Addendum 10 Dec 2026: raw-extract tables from the workaround mirrors (no derived fields)
+Built offline from files already in raw/ (nothing fetched). Values as recorded; source ids kept; names snake_case. Every row carries
+`source_url` (and `source_file` for the NFL JSON tables) and `retrieved_at` from RECEIPTS.csv / WORKAROUND_FILES.csv. Columns whose NAME looks like odds,
+spread, moneyline, total_line, betting, ticket, fantasy, prediction, probability or recommendation are dropped (the downloads had already dropped them).
+Rows dated after 2026-12-09 are dropped. CSV, gzipped above ~3 MB, split into `_partNN` below 90 MB.
+
+| table | rows | cols | source (source_type=workaround unless noted) |
+|---|---:|---:|---|
+| nfl_games | 1,617 | 37 | NFL api.nfl.com Shield game JSON via sportsdataverse/nfl-raw (2021-2026 REG+POST, 2026 to week 13); licence: see mirror repo, provider terms not covered |
+| nfl_team_linescore | 3,234 | 18 | same JSON, `summary.homeTeam/awayTeam`: q1-q4, ot, total, timeouts (the JSON has no team box-score totals) |
+| nfl_drives | 35,126 | 31 | same JSON, `driveChart.drives` |
+| nfl_plays | 300,676 | 34 | same JSON, `driveChart.plays` (play-by-play; per-play stat rows counted in `n_stat_rows`) |
+| nfl_play_player_stats | 1,093,169 | 15 | same JSON, `plays[].stats`: GSIS player id, name, jersey, team, statType code, yards, per play. This is the player-level record the JSON gives; it is NOT aggregated to a per-game player box (that would be derived) |
+| nfl_scoring_summaries | 13,708 | 16 | same JSON, `driveChart.scoringSummaries` |
+| nfldata_games / _standings / _teams | 7,469 / 800 / 800 | 42 / 20 / 22 | nflverse/nfldata games.csv, standings.csv, teams.csv (Lee Sharpe); spread_line, total_line, moneylines and odds were dropped at download. `result`/`total` are the game's points margin and points total as published |
+| cfb_schedules | 5,533 | 24 | ESPN via sportsdataverse/cfbfastR-cfb-data, schedules parquet 2021-2026 (FBS-involved games; mirror ends 2026-11-29); CC BY 4.0 (mirror) |
+| cfb_team_box / cfb_player_box | 11,066 / 377,821 | 25 / 60 | same mirror, team_box / player_box (ESPN; adjQBR as given) |
+| cfb_linescores / cfb_drives | 44,916 / 129,484 | 9 / 24 | same mirror |
+| cfb_plays (_part01, _part02) | 936,616 | 83 | same mirror, play_by_play: core columns only (ESPN play fields + the mirror's EPA, wpa, wp_before/after, home/away wp, EP_start/EP_end as given); ~520 other cfbfastR model/helper columns (4th-down and 2-pt recommendations, probabilities, xpass, cpoe, flags) omitted |
+| cfb_schedules_espn_flat | 5,328 | 87 | sportsdataverse/cfbfastR-cfb-raw flat ESPN schedule CSVs 2021-2026 (49 future rows dropped) |
+| cfb_player_play_stats_cfbd | 1,096,801 | 74 | sportsdataverse/cfbfastR-data player_stats CSVs (CollegeFootballData per-play player stats) |
+| cfb_rosters / cfb_games_in_data_repo | 153,791 / 15,529 | 22 / 10 | sportsdataverse/cfbfastR-data rosters and game index |
+
+Checks run (scripts print them): NFL games per season and type equal the nfldata completed-game schedule exactly (2021-2025 272 REG [2022: 271, the cancelled BUF-CIN game] + 13 POST; 2026 193 REG to 7 Dec); 0 nfldata games missing; final scores agree with nfldata for all 1,617; quarter sums = totals for all 3,234 team-games; the last scoring-summary running score differs from the final in 6 games (source summaries miss a PAT/2-pt or safety: 2021_15_TEN_PIT, 2021_16_BAL_CIN, 2021_17_ATL_BUF, 2022_12_CIN_TEN, 2023_14_BUF_KC, 2025_16_BUF_CLE) - kept as recorded. CFB: linescore period sums = schedule scores for all 11,048 team-games; team_box has 2 rows per schedule game in every season.
+Known gaps: no NFL team or player box totals in the source JSON (use nfl_play_player_stats, or the Fox box scores); NFL 2026 ends at week 13; CFB mirror ends 2026-11-29 (no conference championships); cfbfastR play-level model columns not tabled.
+Rebuild: `python3 -I scripts/extract_nfl_raw.py` and `python3 -I scripts/extract_cfbfastr.py` (shared helpers in scripts/extract_common.py).

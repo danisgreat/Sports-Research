@@ -87,3 +87,46 @@ See SOURCES_TRIED.csv and audit/AUDIT.csv. Every other candidate host was RULES_
 
 ## Addendum 10 Dec 2026: Champions Hockey League
 www.championshockeyleague.com redirects to www.chl.hockey (both ALLOWED). scripts/dl_chl_1210.py (log chl_dl_1210.log) reads the JSON feeds the site's own pages name: season schedule feeds 2021/22-2026/27 (654 matches) and per match teams/players/actions/scoreboard/leaderboard-recap feeds plus the match page. Resumable; no key or login. zenodo.org: search/api disallowed, nothing found. Nothing was published from QUARANTINE_blocked_path.
+
+## Addendum 10 Dec 2026: CHL extract tables (source_type=original, www.chl.hockey JSON feeds)
+Built from raw files only (no network) by scripts/extract_chl.py. Rebuild: `cd ice_hockey_r2 && python3 -I scripts/extract_chl.py` (re-runnable). Values are as recorded, with snake_case names and no derived fields. Each row has source_file, source_url and retrieved_at (RECEIPTS.csv). Match universe: the six schedule feeds 2021/22-2026/27 (654 rows); kept are status=finished with a start on or before 2026-12-09.
+- chl_matches.csv: 643 rows. By season: 2021/22 123 (2 canceled), 2022/23 125, 2023/24 101, 2024/25 101, 2025/26 101, 2026/27 92 (9 not started, first 15 Dec 2026). Columns: match id, external id, season, start (UTC), status/state (Fulltime, Overtime, Shootout), stage group, round, venue, audience, home/away team ids/names/short codes/score, periods played.
+- chl_period_scores.csv: 2,057 rows (goals per period, including OT; SO rows hold the shootout tally).
+- chl_events.csv.gz: 15,519 rows, the scoreboard feed actions in order. Columns: type (goal, penalty, goal-penalty, shot-penalty-miss, goalkeeper-change, timeout, video reviews, period/event start and end), period, game clock in seconds (regularTime), team side, title/description, up to 3 players (scorer and assists, penalised player, goalie), sub-action text (assist list, infraction and minutes), and the actions-feed text (strength such as "Power Play Goal", penalty wording) joined on action id.
+- chl_player_stats.csv.gz: 27,712 rows. Skaters: TOI (seconds), G, A, PIM, shots, shots on goal, blocked shots, faceoffs and faceoffs won. Goalies: TOI, saves, goals against and save % as the feed gives it.
+- chl_team_stats.csv: 1,286 rows (shots, SOG, PP count, PIM, saves, faceoffs won, blocked shots and hits, plus the feed's own % fields).
+- Checks:
+  - Period goals sum to the final score (+1 to the shootout winner) in 640 of 643 matches. The misses are 2 forfeits recorded 3-0 with 0-0 periods (2fec7f3f..., 786bc359...) and 73d74368..., whose OT period shows one goal fewer than the final.
+  - Goal events equal period goals in 642 of 643.
+  - Player G (which includes the deciding shootout goal) equals the final score in 637 of 643. The misses are the 2 forfeits plus 4 matches where the feed's player goals fall 1-2 short.
+- Parse failures: none. The leaderboard-recap feeds and match HTML pages are not used in these tables.
+
+## Addendum 10 Dec 2026: raw-extract tables for SHL (swehockey) and the NHL mirror (no derived fields)
+Built offline from raw/ (nothing fetched). Values as shown / as published; ids kept; `source_url` + `retrieved_at` from RECEIPTS.csv on every row
+(NHL rows also `source_type`, `original_provider`). Rows dated after 2026-12-09 dropped. CSV, gzipped above ~3 MB, `_partNN` below 90 MB.
+
+**SHL, stats.swehockey.se (source_type=original; Svenska Ishockeyförbundet)** - seasons 2021-22 to 2026-27 (to 9 Dec), regular season, SM-slutspel and Play Out.
+| table | rows | cols | content |
+|---|---:|---:|---|
+| shl_games | 2,228 | 42 | header of /Game/Events/<id>: teams, date-time, series label, venue, final score, period scores, status, spectators, per-team shots / saves / PIM / PP with the per-period text, shot% and save% as shown (Swedish decimal commas kept) |
+| shl_events | 41,966 | 20 | every action row: period label (incl. overtime and 'Game Winning Shots'), clock, event text (score + situation for goals, penalty length, GK in/out, timeout...), team code, player, goals-in-tournament count, assist 1/2 with assist counts, penalty reason + time span, +/- participants |
+| shl_goalkeeper_summary | 4,677 | 10 | goalkeeper summary block (save %, saves/shots) |
+| shl_lineups | 98,136 | 17 | /Game/LineUps/<id>: team (colour), referees, linesmen, group (Goalies / 1st-4th Line / Extra Players), row and slot as laid out (2-slot rows are defence pairs, 3-slot rows forward lines), `class_red` = the page's red marker (not explained on the page; it marks six players per team in 4,452 of 4,456 team-games, apparently the starting line-up), head / assistant coach |
+| shl_player_stats / shl_goalie_stats | 396 / 318 | 21 / 25 | season scoring-leader and goalie tables per series as published (only the players the leader page lists, not the full roster) |
+
+Checks: games per season/series equal the game links on each series schedule page (364 regular-season games per completed season = 14 teams x 52; 157 in 2026-27 so far; play-offs 40-50; play-out 4-7); goal actions per game = final score in all 2,228 games; period-score sums = final score in all games; every game has a line-up page.
+Note: the v1 crawl stored the Play Out series 13348 / 14296 / 15791 / 17556 as "SHL" in data/shl_games_index.jsonl; the extract corrects the `series` name by id (page text stays in `series_label`).
+
+**NHL, sportsdataverse/fastRhockey-nhl-data (source_type=workaround; original provider NHL api-web.nhle.com, which is blocked for agents; licence: see mirror repo, provider terms not covered)** - season keys 2022-2027 (2021-22 to 2026-27, the latter to 9 Dec).
+| table | rows | cols |
+|---|---:|---:|
+| nhl_schedule | 7,491 | 38 |
+| nhl_game_info / nhl_linescore | 7,491 / 7,491 | 14 / 14 |
+| nhl_team_box / nhl_skater_box / nhl_goalie_box | 14,982 / 269,617 / 29,962 | 23 / 28 / 28 |
+| nhl_game_rosters / nhl_scratches / nhl_officials | 299,579 / 48,938 / 29,965 | 16 / 8 / 9 |
+| nhl_scoring / nhl_penalties / nhl_three_stars / nhl_shots_by_period | 46,761 / 55,967 / 22,459 / 24,665 | 26 / 19 / 20 / 13 |
+| nhl_plays (_part01 82 MB, _part02 50 MB) | 2,377,254 | 92 |
+Dropped by name: the mirror's own model `xg` and the coordinate helpers x_fixed, y_fixed, shot_distance, shot_angle (derived by the package, not NHL data); headshot, clip, replay and URL columns; non-default name translations (.cs/.de/.es/.fi/.sk/.sv/.fr). Kept as given: on-ice player columns that the mirror merged from NHL shift data. `scoring.assists` is a text dump of a nested list exactly as stored by the mirror.
+Not tabled (still in raw/): player_box (= skater_box + goalie_box), rosters (= game_rosters without game_id), full play_by_play (= the lite table plus shift-change rows), shifts (656 k rows per season).
+Checks: completed games per season 1,312 regular + 82-89 playoff (2026-27: 498 to 9 Dec), 846 later schedule rows dropped; team_box goals = schedule scores for all 7,491 games; skater goals summed = team goals in all non-shoot-out games except 8 (the mirror's `linescore.has_shootout` is FALSE even for shoot-out games, so shoot-outs are identified from scoring rows with period_type SO; 513 such games).
+Rebuild: `python3 -I scripts/extract_shl.py`; `python3 -I scripts/extract_nhl_mirror.py` (`checks` argument = checks only). Helpers: scripts/extract_common.py.

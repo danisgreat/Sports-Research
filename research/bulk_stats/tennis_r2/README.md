@@ -82,3 +82,27 @@ build_stats.py), probe/ (two wtatennis.com pages with their own RECEIPTS.csv). S
 - Davis Cup / Billie Jean King Cup / United Cup (www.daviscup.com, www.billiejeankingcup.com, www.unitedcup.com, all ALLOWED): the public pages are Next.js shells that carry team nominations only; ties, rubbers and scores load client-side from hosts that are not permitted, so no tie results or stats came from them (raw pages for 2026 and 2025 stages saved in `official_1210/raw`, rosters only). United Cup 2026 is in the WTA feed instead (tournament group 2084); BJK Cup is not in the WTA feed. Davis Cup men's rubbers stay with TML + TennisExplorer.
 - **STOPPED www.wtatennis.com** (HTTP 403 on a guessed, non-existent script path while reading the page's own JS); STOPPED_HOSTS.txt. The API host api.wtatennis.com was not affected.
 - zenodo.org: robots BLOCKED_FOR_AI for /search and /api: not fetched. ATP serve/return stats after 17 Jan 2026 still have no permitted source (atptour.com, tennis-data.co.uk, itftennis.com refused).
+
+## 10 Dec 2026: WTA official API raw-extract tables (data/wta_*)
+Source: api.wtatennis.com JSON (robots NO_RULES_FILE, source_type=original), raw + RECEIPTS in `official_1210/`. Built offline by
+`python3 -I scripts/extract_wta.py` (no network; re-runnable while `fetch_wta_api.py` is still downloading: only files whose RECEIPTS row
+says HTTP 200 and whose decompressed sha256 matches the receipt are read). Values as recorded, snake_case names, source ids kept, cutoff 2026-12-09
+(match `MatchTimeStamp` date, tournament `startDate`). No odds/price/fantasy fields exist in this feed. Counts as of the 21:5x UTC run on 10 Dec.
+- `data/wta_tournaments.csv` (635 rows): one row per tournament (group id, year, start date) from the tournament list pages (2021-2026 non-ITF; 2026 also with ITF, 79 ITF events)
+  plus match-list headers. Columns: tournament_group_id/name/level, year, title, start/end date, surface, in_outdoor, city, country, singles/doubles draw size,
+  prize_money (+currency), live_scoring_id, level, status, winner_singles_player_id/name/seed, winner_doubles_player_ids/names/seed (`;` within a pair), source_url, retrieved_at.
+- `data/wta_matches.csv.gz` (35,848 rows, 555 match-list files): every match of every event list: tournament_group_id, tournament_year (from the URL), then all API fields:
+  event_id, event_year, match_id, draw_match_type (S/D/X), draw_level_type (M main, Q qualifying, X), round_id, match_state (F/P/U/C), match_time_stamp,
+  match_time_total, num_sets, score_sys, winner, result_string, score_string, score_set1..5_a/_b, score_tb_set1..4, players A/B (+A2/B2 for doubles: id,
+  first/last name, country), seed_a/b, entry_type_a/b, court/date_seq/serve/point/message/last_updated and the rare scheduling fields, source_url, retrieved_at.
+  Not kept: `BinPacketBase64` (opaque base64 live-scoring packet). `event_id` differs from `tournament_group_id` for 7,262 matches (as given).
+- `data/wta_match_stats.csv.gz` (98,928 rows): one row per match x side (A/B) x set, `set_num` 0 = whole match as the API gives it. Columns: tournament_group_id,
+  tournament_year, event_id, event_year, match_id, draw_match_type, draw_level_type, player_id, player_id2 (copied from the match list), set_num, set_time,
+  side, score (that side's games in the set), score_tb, then the API stats with the a/b suffix removed: aces, dblflt, ptswon1stserv, ptsplayed1stserv,
+  ptstotwonserv, totservplayed, breakptsconv, breakptsplayed, servgamesplayed, pts1stservlost, totptswon, acesss; source_url, retrieved_at.
+- Stats coverage (matches with stats / main-draw singles listed): 2026 4,547/4,573 (+81 qualifying, 3 mixed, 1 doubles), 2025 4,086/4,110, 2024 3,046/3,064,
+  2023 2,877/2,904, 2022 934/2,554 (download in progress), 2021 0/2,370 (not yet requested). 15,575 matches with stats in total; 102 stats files were empty lists.
+- Known gaps: qualifying, doubles and 2021-2022 stats still downloading (rerun the extractor when `wta_api.log` says ALL DONE); ITF match lists not yet fetched;
+  Davis Cup / BJK Cup / United Cup official pages hold rosters only (no table).
+- TennisExplorer lower tiers already have tables (`data/te_lower_events_<year>.csv`, `data/te_lower_matches_<year>.csv`, results only, odds cells removed;
+  rebuild `TE_PARSE_ONLY=1 python3 -I scripts/fetch_te_lower.py`); they carry source_url but no retrieved_at column.
