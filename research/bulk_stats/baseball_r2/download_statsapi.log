@@ -774,3 +774,547 @@
 2026-12-10T13:53:10Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
 2026-12-10T13:53:10Z reference done
 2026-12-10T13:53:11Z all queued feeds done
+2026-12-10T14:02:52Z start
+2026-12-10T14:02:54Z schedules done
+2026-12-10T14:03:00Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T14:03:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T14:03:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T14:03:04Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T14:03:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T14:03:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T14:03:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T14:03:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T14:03:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T14:03:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T14:03:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T14:03:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T14:03:19Z reference done
+2026-12-10T14:03:19Z all queued feeds done
+2026-12-10T14:22:59Z start
+2026-12-10T14:23:09Z schedules done
+2026-12-10T14:23:13Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T14:23:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T14:23:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T14:23:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T14:23:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T14:23:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T14:23:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T14:23:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T14:23:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T14:23:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T14:23:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T14:23:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T14:23:27Z reference done
+2026-12-10T14:23:27Z all queued feeds done
+2026-12-10T14:33:00Z start
+2026-12-10T14:33:04Z schedules done
+2026-12-10T14:33:09Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T14:33:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T14:33:11Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T14:33:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T14:33:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T14:33:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T14:33:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T14:33:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T14:33:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T14:33:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T14:33:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T14:33:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T14:33:21Z reference done
+2026-12-10T14:33:22Z all queued feeds done
+2026-12-10T14:53:04Z start
+2026-12-10T14:53:10Z schedules done
+2026-12-10T14:53:15Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T14:53:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T14:53:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T14:53:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T14:53:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T14:53:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T14:53:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T14:53:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T14:53:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T14:53:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T14:53:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T14:53:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T14:53:27Z reference done
+2026-12-10T14:53:28Z all queued feeds done
+2026-12-10T15:03:05Z start
+2026-12-10T15:03:10Z schedules done
+2026-12-10T15:03:16Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T15:03:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T15:03:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T15:03:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T15:03:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T15:03:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T15:03:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T15:03:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T15:03:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T15:03:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T15:03:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T15:03:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T15:03:28Z reference done
+2026-12-10T15:03:29Z all queued feeds done
+2026-12-10T15:12:15Z start
+2026-12-10T15:12:18Z schedules done
+2026-12-10T15:12:23Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T15:12:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T15:12:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T15:12:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T15:12:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T15:12:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T15:12:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T15:12:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T15:12:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T15:12:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T15:12:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T15:12:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T15:12:35Z reference done
+2026-12-10T15:12:35Z all queued feeds done
+2026-12-10T15:23:09Z start
+2026-12-10T15:23:11Z schedules done
+2026-12-10T15:23:16Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T15:23:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T15:23:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T15:23:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T15:23:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T15:23:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T15:23:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T15:23:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T15:23:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T15:23:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T15:23:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T15:23:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T15:23:29Z reference done
+2026-12-10T15:23:30Z all queued feeds done
+2026-12-10T15:33:10Z start
+2026-12-10T15:33:12Z schedules done
+2026-12-10T15:33:17Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T15:33:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T15:33:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T15:33:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T15:33:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T15:33:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T15:33:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T15:33:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T15:33:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T15:33:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T15:33:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T15:33:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T15:33:29Z reference done
+2026-12-10T15:33:30Z all queued feeds done
+2026-12-10T15:53:13Z start
+2026-12-10T15:53:16Z schedules done
+2026-12-10T15:53:20Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T15:53:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T15:53:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T15:53:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T15:53:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T15:53:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T15:53:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T15:53:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T15:53:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T15:53:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T15:53:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T15:53:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T15:53:34Z reference done
+2026-12-10T15:53:34Z all queued feeds done
+2026-12-10T16:03:14Z start
+2026-12-10T16:03:17Z schedules done
+2026-12-10T16:03:22Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T16:03:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T16:03:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T16:03:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T16:03:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T16:03:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T16:03:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T16:03:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T16:03:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T16:03:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T16:03:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T16:03:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T16:03:35Z reference done
+2026-12-10T16:03:35Z all queued feeds done
+2026-12-10T16:23:27Z start
+2026-12-10T16:23:29Z schedules done
+2026-12-10T16:23:35Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T16:23:36Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T16:23:37Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T16:23:38Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T16:23:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T16:23:41Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T16:23:42Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T16:23:44Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T16:23:45Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T16:23:46Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T16:23:47Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T16:23:49Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T16:23:49Z reference done
+2026-12-10T16:23:49Z all queued feeds done
+2026-12-10T16:33:28Z start
+2026-12-10T16:33:30Z schedules done
+2026-12-10T16:33:35Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T16:33:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T16:33:36Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T16:33:38Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T16:33:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T16:33:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T16:33:41Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T16:33:42Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T16:33:43Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T16:33:45Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T16:33:46Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T16:33:47Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T16:33:47Z reference done
+2026-12-10T16:33:48Z all queued feeds done
+2026-12-10T16:53:32Z start
+2026-12-10T16:53:34Z schedules done
+2026-12-10T16:53:39Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T16:53:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T16:53:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T16:53:42Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T16:53:43Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T16:53:44Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T16:53:45Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T16:53:46Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T16:53:47Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T16:53:49Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T16:53:50Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T16:53:51Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T16:53:51Z reference done
+2026-12-10T16:53:52Z all queued feeds done
+2026-12-10T17:03:33Z start
+2026-12-10T17:03:36Z schedules done
+2026-12-10T17:03:42Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T17:03:42Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T17:03:43Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T17:03:45Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T17:03:46Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T17:03:47Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T17:03:48Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T17:03:49Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T17:03:51Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T17:03:52Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T17:03:53Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T17:03:54Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T17:03:54Z reference done
+2026-12-10T17:03:55Z all queued feeds done
+2026-12-10T17:23:39Z start
+2026-12-10T17:23:42Z schedules done
+2026-12-10T17:23:47Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T17:23:48Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T17:23:49Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T17:23:50Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T17:23:52Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T17:23:53Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T17:23:54Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T17:23:55Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T17:23:57Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T17:23:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T17:23:59Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T17:24:00Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T17:24:00Z reference done
+2026-12-10T17:24:01Z all queued feeds done
+2026-12-10T17:33:39Z start
+2026-12-10T17:33:42Z schedules done
+2026-12-10T17:33:48Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T17:33:48Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T17:33:49Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T17:33:51Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T17:33:52Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T17:33:53Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T17:33:54Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T17:33:55Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T17:33:56Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T17:33:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T17:33:59Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T17:34:00Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T17:34:00Z reference done
+2026-12-10T17:34:01Z all queued feeds done
+2026-12-10T17:53:44Z start
+2026-12-10T17:53:47Z schedules done
+2026-12-10T17:53:53Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T17:53:53Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T17:53:54Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T17:53:55Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T17:53:57Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T17:53:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T17:53:59Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T17:54:01Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T17:54:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T17:54:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T17:54:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T17:54:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T17:54:06Z reference done
+2026-12-10T17:54:07Z all queued feeds done
+2026-12-10T18:03:45Z start
+2026-12-10T18:03:49Z schedules done
+2026-12-10T18:03:54Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:03:54Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:03:56Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:03:57Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:03:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:03:59Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:04:01Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:04:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:04:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:04:04Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:04:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:04:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:04:07Z reference done
+2026-12-10T18:04:07Z all queued feeds done
+2026-12-10T18:12:21Z start
+2026-12-10T18:12:24Z schedules done
+2026-12-10T18:12:29Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:12:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:12:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:12:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:12:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:12:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:12:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:12:36Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:12:37Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:12:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:12:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:12:41Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:12:41Z reference done
+2026-12-10T18:12:42Z all queued feeds done
+2026-12-10T18:23:49Z start
+2026-12-10T18:23:51Z schedules done
+2026-12-10T18:23:55Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:23:56Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:23:57Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:23:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:24:00Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:24:01Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:24:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:24:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:24:04Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:24:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:24:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:24:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:24:08Z reference done
+2026-12-10T18:24:09Z all queued feeds done
+2026-12-10T18:27:46Z start
+2026-12-10T18:30:39Z schedules done
+2026-12-10T18:30:45Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:30:46Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:30:48Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:30:55Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:30:57Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:31:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:31:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:31:10Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:31:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:31:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:31:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:31:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:31:25Z reference done
+2026-12-10T18:31:25Z all queued feeds done
+2026-12-10T18:39:46Z start
+2026-12-10T18:39:48Z schedules done
+2026-12-10T18:39:55Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:39:55Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:39:56Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:39:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:40:00Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:40:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:40:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:40:04Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:40:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:40:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:40:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:40:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:40:09Z reference done
+2026-12-10T18:40:10Z all queued feeds done
+2026-12-10T18:49:47Z start
+2026-12-10T18:49:50Z schedules done
+2026-12-10T18:49:58Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T18:49:58Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T18:49:59Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T18:50:01Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T18:50:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T18:50:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T18:50:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T18:50:11Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T18:50:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T18:50:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T18:50:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T18:50:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T18:50:16Z reference done
+2026-12-10T18:50:17Z all queued feeds done
+2026-12-10T19:09:52Z start
+2026-12-10T19:09:56Z schedules done
+2026-12-10T19:10:02Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T19:10:02Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T19:10:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T19:10:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T19:10:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T19:10:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T19:10:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T19:10:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T19:10:11Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T19:10:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T19:10:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T19:10:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T19:10:14Z reference done
+2026-12-10T19:10:15Z all queued feeds done
+2026-12-10T19:19:53Z start
+2026-12-10T19:19:56Z schedules done
+2026-12-10T19:20:02Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T19:20:03Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T19:20:04Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T19:20:05Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T19:20:06Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T19:20:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T19:20:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T19:20:10Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T19:20:11Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T19:20:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T19:20:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T19:20:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T19:20:15Z reference done
+2026-12-10T19:20:16Z all queued feeds done
+2026-12-10T19:39:57Z start
+2026-12-10T19:40:01Z schedules done
+2026-12-10T19:40:06Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T19:40:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T19:40:08Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T19:40:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T19:40:10Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T19:40:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T19:40:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T19:40:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T19:40:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T19:40:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T19:40:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T19:40:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T19:40:19Z reference done
+2026-12-10T19:40:20Z all queued feeds done
+2026-12-10T19:49:58Z start
+2026-12-10T19:50:01Z schedules done
+2026-12-10T19:50:07Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T19:50:07Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T19:50:09Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T19:50:10Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T19:50:11Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T19:50:12Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T19:50:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T19:50:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T19:50:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T19:50:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T19:50:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T19:50:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T19:50:19Z reference done
+2026-12-10T19:50:20Z all queued feeds done
+2026-12-10T20:10:02Z start
+2026-12-10T20:10:05Z schedules done
+2026-12-10T20:10:13Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T20:10:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T20:10:14Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T20:10:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T20:10:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T20:10:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T20:10:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T20:10:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T20:10:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T20:10:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T20:10:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T20:10:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T20:10:25Z reference done
+2026-12-10T20:10:26Z all queued feeds done
+2026-12-10T20:20:04Z start
+2026-12-10T20:20:06Z schedules done
+2026-12-10T20:20:13Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T20:20:13Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T20:20:15Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T20:20:16Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T20:20:17Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T20:20:18Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T20:20:19Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T20:20:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T20:20:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T20:20:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T20:20:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T20:20:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T20:20:25Z reference done
+2026-12-10T20:20:26Z all queued feeds done
+2026-12-10T20:40:11Z start
+2026-12-10T20:40:14Z schedules done
+2026-12-10T20:40:19Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T20:40:20Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T20:40:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T20:40:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T20:40:23Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T20:40:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T20:40:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T20:40:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T20:40:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T20:40:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T20:40:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T20:40:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T20:40:32Z reference done
+2026-12-10T20:40:33Z all queued feeds done
+2026-12-10T20:50:12Z start
+2026-12-10T20:50:14Z schedules done
+2026-12-10T20:50:21Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T20:50:21Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T20:50:22Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T20:50:24Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T20:50:25Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T20:50:26Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T20:50:27Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T20:50:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T20:50:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T20:50:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T20:50:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T20:50:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T20:50:33Z reference done
+2026-12-10T20:50:34Z all queued feeds done
+2026-12-10T21:10:19Z start
+2026-12-10T21:10:22Z schedules done
+2026-12-10T21:10:29Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T21:10:29Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T21:10:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T21:10:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T21:10:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T21:10:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T21:10:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T21:10:36Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T21:10:37Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T21:10:38Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T21:10:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T21:10:41Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T21:10:41Z reference done
+2026-12-10T21:10:42Z all queued feeds done
+2026-12-10T21:12:19Z start
+2026-12-10T21:12:22Z schedules done
+2026-12-10T21:12:28Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T21:12:28Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T21:12:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T21:12:31Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T21:12:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T21:12:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T21:12:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T21:12:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T21:12:37Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T21:12:38Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T21:12:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T21:12:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T21:12:40Z reference done
+2026-12-10T21:12:41Z all queued feeds done
+2026-12-10T21:20:20Z start
+2026-12-10T21:20:24Z schedules done
+2026-12-10T21:20:30Z priority queue (2026 + 2025-26 winter) done
+2026-12-10T21:20:30Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2021 status 404
+2026-12-10T21:20:32Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2021 status 404
+2026-12-10T21:20:33Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2022 status 404
+2026-12-10T21:20:34Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2022 status 404
+2026-12-10T21:20:35Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2023 status 404
+2026-12-10T21:20:36Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2023 status 404
+2026-12-10T21:20:37Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2024 status 404
+2026-12-10T21:20:39Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2025 status 404
+2026-12-10T21:20:40Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2025 status 404
+2026-12-10T21:20:41Z ref https://statsapi.mlb.com/api/v1/teams?sportId=31&season=2026 status 404
+2026-12-10T21:20:42Z ref https://statsapi.mlb.com/api/v1/teams?sportId=32&season=2026 status 404
+2026-12-10T21:20:42Z reference done
+2026-12-10T21:20:43Z all queued feeds done

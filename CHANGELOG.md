@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 (final, sixth) — bulk statistics, sixth snapshot with the WTA download still running (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Premier League, G League, NPB, CHL, Super League, ACB, SHL, TennisExplorer and Fox soccer downloads finished; WTA stats about 77% of main-draw singles.
+- Correction: the two previous snapshots did not add tables for these sources; only receipts, logs, scripts and coverage tables are committed. Extract tables for them are not built yet.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 (final, later) — bulk statistics, fifth snapshot with downloads still running (owner request; no version change)
 
 Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).

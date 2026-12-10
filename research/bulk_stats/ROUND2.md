@@ -153,3 +153,13 @@ Progress at the time (saved files against planned totals; some totals are estima
   NPB about 41% (2,248 of about 5,400 box pages); NBA G League box scores 26% (1,042 of 3,984 games); WTA stats 16% of main-draw singles (3,052 of 19,576) and 9% of the full plan (35,840);
   Fox soccer plan about 96%.
 - Tables built from partial downloads are partial. Rerun the coverage scripts after each run ends.
+
+## Update of 10 December 2026, final (sixth snapshot; WTA stats still downloading; data cutoff 9 December 2026)
+
+Taken at about 21:35 UTC on the owner's request while the WTA download continued. Receipt hosts re-audited (none refused).
+- **Finished downloads (raw, on the build container only):** Premier League match-centre feed (2,033 matches 2021-22 to 2026-27), NBA G League box scores (3,984 games), NPB box pages (5,462),
+  Champions Hockey League (654 matches), Super League reports (999), Liga ACB, SHL, TennisExplorer lower tiers, Fox soccer.
+- **WTA stats:** about 77% of main-draw singles (2026 to 2023 complete, 2022 under way), 42% of the full plan. Qualifying and doubles follow.
+- **Correction:** the fourth and fifth snapshots (`624d22b`, `c6a40f5`) described these sources as added raw-extract tables. They were not. Only receipts, logs, scripts, coverage tables and the older extract tables
+  were committed. The new raw files are not in the repository, and no extract tables have been built from them yet. This snapshot likewise holds receipts, logs and refreshed coverage tables for them, not their contents.
+- **Open decision for the owner:** build flat raw-extract tables (no derived fields) from the new raw files so the data is in the repository, or commit compressed raw files for these sources.
