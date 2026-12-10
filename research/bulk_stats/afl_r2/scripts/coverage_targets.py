@@ -32,6 +32,31 @@ for r in csv.DictReader(open(os.path.join(ROOT, "data", "wikipedia_pages_index.c
             t = re.sub(r"<[^>]+>", " ", t)
             n = len(re.findall(r"\b\d{1,2}\.\d{1,2}\s*\(\d{1,3}\)", t))
         wiki.setdefault((r["competition"], r["season"]), []).append((r["title"], n))
+# 10 Dec 2026 (gap-fill): official fixtures/results JSON from aflapi.afl.com.au (official_1210/raw), Squiggle, WAFL match pages
+OFF = os.path.join(ROOT, "official_1210", "raw")
+off = {}; seen = set()
+import json, glob
+for fn in glob.glob(os.path.join(OFF, "aflapi.afl.com.au_afl_v2_matches*competitionId_*")):
+    m = re.search(r"competitionId_(\d+)_compSeasonId_(\d+)", fn)
+    if not m: continue
+    try: d = json.load(gzip.open(fn))
+    except Exception: continue
+    for x in d.get("matches", []):
+        if x["id"] in seen: continue
+        seen.add(x["id"])
+        ym = re.search(r"(20\d\d)", (x["compSeason"].get("name") or "") + " " + (x["compSeason"].get("shortName") or ""))
+        if not ym: continue
+        k = (int(m.group(1)), int(ym.group(1)))
+        r = off.setdefault(k, [0, 0, ""])
+        r[0] += 1
+        if x.get("status") == "CONCLUDED":
+            r[1] += 1; r[2] = max(r[2], x["utcStartTime"][:10])
+sq = {}
+for fn in glob.glob(os.path.join(OFF, "api.squiggle.com.au__q_games_year_*")):
+    y = int(re.search(r"year_(\d+)", fn).group(1)); g = json.load(gzip.open(fn))["games"]
+    sq[y] = (len(g), sum(1 for z in g if z.get("complete") == 100))
+wafl_pages = len(glob.glob(os.path.join(OFF, "www.wafl.com.au_match_league-*-2026.gz")))
+OFFMAP = {"AFLW": [3], "VFL": [7], "VFLW": [11], "SANFL": [14], "WAFL": [12], "Talent League": [13, 4], "Talent League Girls": [5, 6]}
 cfg = [("AFL", "AFL"), ("AFLW", "AFLW"), ("VFL", "VFL"), ("VFLW", "VFLW"), ("SANFL", "SANFL"), ("SANFLW", "SANFLW"),
        ("WAFL", "WAFL"), ("WAFLW", "WAFLW"), ("QAFL", "QAFL/QAFLW (state league)"), ("NTFL", "NTFL (state league)"),
        ("TSL", "Tasmanian State League (state league)"), ("Talent League", "Coates Talent League"),
@@ -43,9 +68,25 @@ for key, name in cfg:
         if key == "AFL":
             n = afl[str(y)]; L = listed[str(y)]
             status = "complete" if L and n >= L else ("partial" if n else "none")
-            out.append([name, season, status, n, f"afltables.com game pages (player stats, quarter scores, umpires, crowd, venue) + Wikipedia season page (saved 9 Dec); last game date saved {lastd.get(str(y), 'n/a')}" + ("; Brownlow Medal pages saved" if str(y) in lastd else ""), "" if status == "complete" else f"{n} of {L} game pages saved", "none" if status == "complete" else "resume: run_afltables.sh"])
+            sqt = f"; Squiggle API cross-check {sq[y][0]} games ({sq[y][1]} complete), counts equal AFL Tables" if y in sq and sq[y][0] == L else ""
+            out.append([name, season, status, n, f"afltables.com game pages (player stats, quarter scores, umpires, crowd, venue) + Wikipedia season page (saved 9 Dec); last game date saved {lastd.get(str(y), 'n/a')}" + ("; Brownlow Medal pages saved" if str(y) in lastd else "") + sqt + "; official aflapi.afl.com.au fixtures/results JSON saved", "" if status == "complete" else f"{n} of {L} game pages saved", "none" if status == "complete" else "resume: run_afltables.sh"])
             continue
         pages = wiki.get((key, str(y)), [])
+        o = [off[(c, y)] for c in OFFMAP.get(key, []) if (c, y) in off]
+        if key == "WAFL" and y == 2026 and wafl_pages:
+            out.append([name, season, "partial", wafl_pages, f"wafl.com.au (ALLOWED) 2026 League match pages with per-player stats saved (Nuxt payload, Champion Data) + fixtures-and-results and stats pages + Wikipedia season article (saved 9 Dec); aflapi.afl.com.au lists no 2026 WAFL matches", "96 League games in 2026 fixtures; other WAFL grades, WAFLW and earlier years: no per-year URL known (year selector is client-side)", "wafl.com.au year pages if a stable URL is found; scripts/fetch_wafl.py"])
+            continue
+        if o:
+            tot_n = sum(z[0] for z in o); tot_c = sum(z[1] for z in o); last = max(z[2] for z in o)
+            extra = ""
+            if key == "WAFL" and y == 2026:
+                extra = f"; WAFL 2026 League per-game player-stat pages saved from wafl.com.au: {wafl_pages} (of 96)"
+            if tot_n == 0 and not extra:
+                o = []
+            else:
+                gap = "no quarter scores and no player/team match stats in the feed (match stats host api.afl.com.au refused 403; footywire stopped)" if not extra else "feed lists no 2026 WAFL matches; match pages from wafl.com.au 2026 only (other years: no per-year URL)"
+                out.append([name, season, "partial", tot_c or wafl_pages, "aflapi.afl.com.au official fixtures/results JSON (original; teams, goals/behinds/total, venue, UTC start, round)" + extra + "; " + ("Wikipedia season article (saved 9 Dec) " if pages else "") + f"; fixture rows {tot_n}, concluded {tot_c}, last concluded {last or 'n/a'}", gap, "none permitted for match stats; refresh with scripts/run_aflapi.sh only if new seasons appear"])
+                continue
         if pages:
             tot = sum(p[1] for p in pages if p[1] != "")
             out.append([name, season, "partial", f"season page saved ({'; '.join(p[0] for p in pages)}); ~{tot//2} scorelines in page text", "en.wikipedia.org season article", "season article only (saved 9 Dec before the en.wikipedia.org stop; no new Wikipedia fetches); no per-game player/team stats from a permitted source: official league sites RULES_UNKNOWN or unreachable, footywire challenge-blocked (stopped), afl.com.au pages carry no match data without the RULES_UNKNOWN API hosts", "none permitted; recheck if league site rules are published"])

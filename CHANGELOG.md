@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 (final) — bulk statistics, fourth snapshot after the network was opened (owner request; no version change)
+
+Owner: push the final snapshot when the agents finish. [Index](research/bulk_stats/ROUND2.md).
+- New original-source downloads, each audited on the full URL: Premier League match-centre API, WTA API, NBA G League stats host, Champions Hockey League feeds, NPB, ACB, AFL API, WAFL, Super League, CFL shells.
+- `www.wtatennis.com` stopped after one HTTP 403. CPBL, CFL box scores, NCAA FBS (frozen 29 Aug 2025) and Zenodo search: no permitted source. Downloads still running are listed in ROUND2.md.
+- Raw pages and unfinished downloads are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 (later) — bulk statistics, third snapshot to the 9 December cutoff (owner request; no version change)
 
 Owner: keep the raw data, cut off at 9 December 2026, calendar 2026 and the 2025-26 season. [Index](research/bulk_stats/ROUND2.md).

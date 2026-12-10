@@ -187,3 +187,38 @@ DONE
 200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
 game urls: 5666 total, 0 to fetch
 DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE

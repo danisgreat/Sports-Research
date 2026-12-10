@@ -403,3 +403,6 @@ Status per competition and season: complete = every Final game with a schedule r
 
 ## Files
 data/ tables (gzip above 3 MB, split into _partNN files above 85 MB), raw/ (gzip bodies, hashes in RECEIPTS.csv), SOURCES_TRIED.csv, audit/ (access checks), scripts/ (dl_*.py downloaders, resumable; build_*.py; rebuild_all.sh), table_counts.csv, coverage in data/coverage.csv.
+
+## Addendum 10 Dec 2026: NPB / CPBL
+NPB game-level box scores from npb.jp (NO_RULES_FILE): scripts/dl_npb_1210.py (log npb_dl_1210.log), monthly results pages then /scores/YYYY/MMDD/<game>/box.html, 2026 (917 games) back to 2021. CPBL (www.cpbl.com.tw): home page 200 but every inner page (/schedule, /box) returns 404 to scripted requests; not used, no workaround. zenodo.org: nothing found. Raw files are in raw/ with RECEIPTS rows; extract tables not yet rebuilt.

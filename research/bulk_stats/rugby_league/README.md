@@ -113,3 +113,8 @@ politefetch.py (resumable fetcher), crawl_rlp.py, crawl_nrlcom.py, parse_rlp.py,
 
 ## Refresh, 10 Dec 2026
 See rugby_r2/README.md (same refresh and parse run). Last played game saved: Premiership and Top 14 2026-12-06, URC 2026-12-05 (union); rugby league seasons ended by 2026-11-21. COVERAGE_TARGETS.csv regenerated 2026-12-10. en.wikipedia.org is a stopped host.
+
+## 10 December 2026, gap-fill with the newly reachable official hosts (container network opened)
+- **Super League player stats beyond scorers (www.superleague.co.uk, robots ALLOWED for the exact paths)**: `scripts/fetch_superleague.py` (launcher `scripts/run_superleague.sh`, log `superleague.log`, raw + RECEIPTS in `official_1210/`; run with `../resume_all.sh`). Method: the match centre's own htmx GET (`/match-centre?compId=1&seasonId=<565|528|485|445|405|354>&cat=men` for the week list, `?week=<id>&cat=men&compId=1&seasonId=<id>` per round), then `/match-centre/report/<id>`: server-rendered line-ups, event timeline and a per-player Opta table (T, TA, TK, MT, MI, TB, AT, C, M, AG, CB, DR, E, FT, G, MG, OF, P, DG, KGP, YC, RC). Seasons 2026..2021; report counts discovered: 2026 194, 2025 167, 2024 167, 2023 167. The "Key Stats" team panel in the saved pages shows zeros (live widget). Pages also show fan-prediction widget labels; nothing from them is parsed or stored.
+- NRL / NRLW 2026 player stats: already complete from nrl.com (213 and 71 match centres, last games 2026-10-04); no new requests. RL World Cup 2026 / Pacific games after 21 Nov: not checked on nrl.com in this pass (competition ids unknown).
+- zenodo.org: robots BLOCKED_FOR_AI, not fetched. SOURCES_TRIED.csv created in this folder.

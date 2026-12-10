@@ -120,3 +120,26 @@ earlier 10 December section differ, this one holds.
   tennis); no 429 came back on those requests. Saved pages are kept.
 - **Not in this commit:** raw pages (about 14 GB), earlier table backups, and downloads still running when it was taken (SHL older
   seasons, NFL per-game JSON, Fox soccer crawl, TennisExplorer lower tiers).
+
+## Update of 10 December 2026, final (fourth snapshot; data cutoff 9 December 2026; raw main data, no derived data)
+
+Hosts that became reachable when the environment network was opened were each audited on the full URL first (ALLOWED or NO_RULES_FILE only).
+Receipt hosts re-audited for this snapshot: 76 hosts, 58 ALLOWED, 18 NO_RULES_FILE, none refused. Coverage tables regenerated from files on disk.
+
+- **Soccer:** Premier League match-centre API (keyless, `source_type=original`): xG, shots, possession, line-ups and events; 2026-27 and 2025-26 first, 2021-2024 queued.
+  Ligue 1 needs a token (not used); MLS, Eredivisie, Liga Portugal and UEFA gave no keyless feed. Still no xG or line-ups for other leagues beyond Fox pages.
+- **Basketball:** NBA G League team and player game logs 2021-22 to 2026-27 from the league's stats host (2026-27 regular season empty at fetch time; Showcase only);
+  per-game box scores filling newest first. Liga ACB 2026-27 and part of 2025-26 (2021-22 to 2024-25 not on the new site).
+- **Ice hockey:** Champions Hockey League, 654 matches 2021/22 to 2026/27 (schedule feeds saved; per-match feeds downloading). SHL regular-season ids fixed.
+- **Baseball:** NPB box pages, 2026 (917 games listed) then back to 2021, downloading. CPBL: not usable (404 to scripts). KBO stays refused.
+- **American football:** CFL tracker shells for 2026 only (box scores sit behind a key-gated API: not used). NCAA FBS feed frozen at 29 Aug 2025: not usable.
+- **Tennis:** `api.wtatennis.com` (keyless, original): all-year results lists 2021-2026 and serve/return stats for main-draw singles, 2026 first; stats will take about 16 more hours.
+  Davis Cup and Billie Jean King Cup pages hold rosters only. `www.wtatennis.com` was stopped after one HTTP 403 on a guessed script path (api host unaffected).
+- **AFL:** `aflapi.afl.com.au` fixtures and results for AFLW, VFL, VFLW, SANFL, WAFL, Talent League and U18 (no player stats); WAFL 2026 League per-game pages with player stats (96 games);
+  Squiggle games, standings and teams 2021-2026 (no tips or predictions; generic User-Agent, no contact email sent).
+- **Rugby league:** Super League match-centre reports (line-ups, events, per-player stats) 2021-2026, about 1,000 reports downloading. NRL and NRLW 2026 already complete.
+- **Zenodo:** search and API disallowed by the access check; nothing fetched.
+- **Still running at the time of this snapshot, so incomplete here:** Premier League API, WTA API, Super League reports, CHL, NPB, G League box scores, ACB, SHL older seasons,
+  Fox soccer crawl, TennisExplorer lower tiers. Resume with `resume_all.sh`; cached URLs are not refetched.
+- **Open decision for the owner:** Squiggle's terms ask for a contact email in the User-Agent; none was sent. A project mailbox is needed before heavier use.
+- **Not in this commit:** raw pages (about 19 GB on the build container), earlier table backups, pitch-level tables.

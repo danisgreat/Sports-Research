@@ -84,3 +84,6 @@ See SOURCES_TRIED.csv and audit/AUDIT.csv. Every other candidate host was RULES_
 - Liiga (liiga.fi API, ice_hockey/ folder, original): re-read the in-season lists and 20 new games; ice_hockey/data/*.csv rebuilt (2026-27 now to 2026-12-09); old tables ice_hockey/data_prev_20261209/. scripts/run_liiga.sh.
 - Fox NHL box pages: sb_dates 2026-12-06..09 plus ids 45027-45075 and the first days of the season (2026-09-29..10-05) appended to fox_r2/state/plan.tsv.
 - No permitted source found (10 Dec access check, see SOURCES_TRIED.csv) for KHL, DEL (del.org stopped), AHL (feed needs a key), Swiss NL, Czech, Danish, CHL, Slovak.
+
+## Addendum 10 Dec 2026: Champions Hockey League
+www.championshockeyleague.com redirects to www.chl.hockey (both ALLOWED). scripts/dl_chl_1210.py (log chl_dl_1210.log) reads the JSON feeds the site's own pages name: season schedule feeds 2021/22-2026/27 (654 matches) and per match teams/players/actions/scoreboard/leaderboard-recap feeds plus the match page. Resumable; no key or login. zenodo.org: search/api disallowed, nothing found. Nothing was published from QUARANTINE_blocked_path.

@@ -1,3 +1,4 @@
 # Hosts stopped for this folder (never retried). Format: host | when | reason
 en.wikipedia.org | 2026-12-09 | HTTP 429 in the tennis crawl (https://en.wikipedia.org/wiki/2023_Thailand_Open_%E2%80%93_Singles); no en.wikipedia.org request from tennis or AFL scripts until the owner lifts it
 en.tennistemple.com | 2026-12-09 | HTTP 403 Cloudflare challenge ('Just a moment') at /match/volynets-kalieva-seoul-2026/9482014/; no retry, no bypass
+www.wtatennis.com | 2026-12-10 | HTTP 403 on a guessed (non-existent) script path /resources/v7.58.3/scripts/match-stats.js; host stopped by rule, no retry, no bypass

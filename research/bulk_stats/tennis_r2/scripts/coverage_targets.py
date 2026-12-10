@@ -144,6 +144,35 @@ for y in SEAS:
     for k in ["Grand Slams", "ATP/WTA Finals", "ATP Tour events (Masters/500/250)", "WTA Tour events (1000/500/250)"]:
         out.append([f"Wikipedia raw pages: {k}", y, "partial" if wk[(k, y)] else "none", wk[(k, y)], "en.wikipedia.org/wiki/ raw HTML (script ALLOWED), saved 9 Dec 2026 before the stop",
                     "page count, not matches; crawl stopped by HTTP 429 on 9 Dec 2026 (STOPPED_HOSTS.txt); remaining pages not fetched", "none until the owner lifts the en.wikipedia.org stop"])
+# ---- 10 Dec 2026 gap-fill: WTA official public JSON (api.wtatennis.com), counts of what is saved in official_1210/raw
+import json, glob
+OFFR = os.path.join(R2, "official_1210", "raw")
+def wta_year(y):
+    ms_files = glob.glob(os.path.join(OFFR, f"api.wtatennis.com_tennis_tournaments_*_{y}_matches.gz"))
+    want = {"S_M": 0, "S_Q": 0, "D": 0, "X": 0}; have = {"S_M": 0, "S_Q": 0, "D": 0, "X": 0}; lastd = ""
+    for fp in ms_files:
+        m = re.search(r"tournaments_(\d+)_%s_matches" % y, os.path.basename(fp))
+        try: d = json.load(gzip.open(fp))
+        except Exception: continue
+        for x in d.get("matches", []):
+            if x.get("MatchState") != "F": continue
+            k = "D" if x["DrawMatchType"] == "D" else ("X" if x["DrawMatchType"] == "X" else ("S_M" if x["DrawLevelType"] == "M" else "S_Q"))
+            want[k] += 1
+            sp = os.path.join(OFFR, f"api.wtatennis.com_tennis_tournaments_{m.group(1)}_{y}_matches_{x['MatchID']}_stats.gz")
+            if os.path.exists(sp): have[k] += 1
+            if k.startswith("S") or k == "X": lastd = max(lastd, (x.get("MatchTimeStamp") or "")[:10])
+    return len(ms_files), want, have, lastd
+for y in SEAS:
+    nt, want, have, lastd = wta_year(y)
+    if not nt:
+        out.append(["WTA official API (api.wtatennis.com): tour-level, WTA 125, United Cup", y, "none", 0, "api.wtatennis.com (NO_RULES_FILE)", "not fetched yet", "scripts/run_wta_api.sh"]); continue
+    tot_w = want["S_M"] + want["S_Q"] + want["D"] + want["X"]; tot_h = have["S_M"] + have["S_Q"] + have["D"] + have["X"]
+    sm = f"main-draw singles stats {have['S_M']}/{want['S_M']}, qualifying singles {have['S_Q']}/{want['S_Q']}, doubles {have['D']}/{want['D']}, mixed {have['X']}/{want['X']}"
+    status = "complete" if have["S_M"] >= want["S_M"] and want["S_M"] else "partial"
+    out.append(["WTA official API (api.wtatennis.com): tour-level, WTA 125, United Cup", y, status, want["S_M"] + want["S_Q"] + want["D"] + want["X"],
+                "api.wtatennis.com public JSON (original source_type): results with set scores/duration + per-match serve/return stats (aces, DFs, 1st serve in/won, points won, break points, service games, per set)",
+                f"{nt} tournament match files saved; finished matches {tot_w}; {sm}; last singles date {lastd or 'n/a'}; ITF-level events: lists only, queued last",
+                "none" if status == "complete" and have["S_Q"] >= want["S_Q"] and have["D"] >= want["D"] else "running/resume: scripts/run_wta_api.sh"])
 # freshness of stats sources
 fresh.append(["ATP tour-level + United Cup + Davis Cup stats", "2026", "TML-Database (GitHub) 2026.csv/ongoing_tourneys", 137 + 80, max(last_tml.get(("ATP tour-level (TML)", "2026"), ""), "")])
 fresh.append(["Match Charting Project (ATP+WTA charted matches)", "2026", "Sackmann MCP GitHub (refreshed 10 Dec 2026)", sum(v for (k, y), v in mcp.items() if y == "2026"), max(v for (k, y), v in last_mcp.items() if y == "2026")])

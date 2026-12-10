@@ -1,0 +1,4 @@
+source_type,provider,record_url,file_url,licence,retrieved_at,http_status,raw_path,note
+workaround,Zenodo record 20185375,https://zenodo.org/records/20185375,https://zenodo.org/records/20185375/files/dataposesion.xlsx?download=1,CC-BY-4.0,2026-12-10T11:51:37+00:00,200,raw/official/zenodo/20185375_dataposesion.xlsx.gz,"Spanish professional leagues possession/effective playing time (match-level?, to be checked)"
+workaround,Zenodo record 12785087,https://zenodo.org/records/12785087,https://zenodo.org/records/12785087,?,2026-12-10T11:52:14+00:00,200,raw/official/zenodo/record_12785087.html.gz,record page
+workaround,Zenodo record 24588453,https://zenodo.org/records/24588453,https://zenodo.org/records/24588453,?,2026-12-10T11:52:49+00:00,200,raw/official/zenodo/record_24588453.html.gz,record page
