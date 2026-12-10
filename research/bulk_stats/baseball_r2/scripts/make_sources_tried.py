@@ -41,3 +41,23 @@ for h, r in sorted(aud.items()):
     out.writerow([COMP.get(h, "general / several"), h, r["url"], ans, "no request", "", "no", reason])
 for h in USED:
     if h not in aud: out.writerow([USED[h][0], h, USED[h][1], "ALLOWED/NO_RULES_FILE", "; ".join(f"{k}x{v}" for k, v in rc[h].items()), USED[h][2], USED[h][3], USED[h][4]])
+# --- 2026-12-10 re-check of NPB / KBO / CPBL / Premier12 game-level sources (audit/AUDIT_8.csv) ---
+_f = open(os.path.join(ROOT, "SOURCES_TRIED.csv"), "a", newline=""); out = csv.writer(_f)
+_probe = "https://statsapi.mlb.com/api/v1/schedule?sportId=%s&leagueId=%s&startDate=%s&endDate=%s&hydrate=linescore,decisions,venue,team"
+for comp, sp, lg, a, b, note in (("NPB (Central, Pacific League)", 31, "545,546", "2025-03-01", "2025-11-30", "sportId 31 listed in /leagues but 0 games"),
+        ("KBO", 32, "161", "2025-03-01", "2025-11-30", "sportId 32 listed in /leagues but 0 games"),
+        ("CPBL", 51, "552", "2025-03-01", "2025-11-30", "league 552 listed under sportId 51, 0 games"),
+        ("WBSC Premier12 2024", 51, "580", "2024-11-01", "2024-11-30", "league 580 International Competition: 0 games in Nov 2024"),
+        ("WBSC Premier12 2024", 51, "475", "2024-11-01", "2024-11-30", "league 475 International Exhibition: 0 games in Nov 2024"),
+        ("Japan All-Star Series 2026", 51, "420", "2026-09-01", "2026-11-30", "league 420: 0 games"),
+        ("International Competition 2021", 51, "580", "2021-07-01", "2021-08-31", "league 580: 0 games")):
+    out.writerow([comp, "statsapi.mlb.com", _probe % (sp, lg, a, b), "NO_RULES_FILE", "200x1", "schedule probe (re-check 2026-12-10)", "no", note + "; no game-level data, nothing stored beyond the raw empty schedule"])
+for h, comp, u in (("www.npb.or.jp", "NPB", "https://www.npb.or.jp/"), ("npb.jp", "NPB", "https://npb.jp/bis/eng/2025/games/"), ("www.koreabaseball.com", "KBO", "https://www.koreabaseball.com/Schedule/Schedule.aspx"),
+        ("www.cpbl.com.tw", "CPBL", "https://www.cpbl.com.tw/schedule"), ("mykbostats.com", "KBO", "https://mykbostats.com/"), ("www.wbsc.org", "Premier12", "https://www.wbsc.org/"), ("premier12.wbsc.org", "Premier12", "https://premier12.wbsc.org/")):
+    out.writerow([comp, h, u, "RULES_UNKNOWN", "no request", "", "no", "rechecked 2026-12-10 (audit/AUDIT_8.csv): robots.txt fetch failed with URLError (host unreachable from this container); RULES_UNKNOWN so refused, no workaround"])
+out.writerow(["NPB/KBO/CPBL/Premier12 workaround search", "raw.githubusercontent.com", "https://raw.githubusercontent.com/", "NO_RULES_FILE", "no request", "only chadwickbureau/retrosheet and /register (MLB) are known and already saved", "no",
+    "rechecked 2026-12-10: host reachable but no repository holding NPB/KBO/CPBL/Premier12 game data could be identified without github.com search/API pages (github.com, api.github.com, codeload.github.com refuse scripts, 2026-12-09); guessing repository paths is not done; no workaround file added"])
+out.writerow(["baseball (all)", "en.wikipedia.org", "https://en.wikipedia.org/wiki/", "ALLOWED", "no request 2026-12-10", "", "no",
+    "host stopped for the whole project on HTTP 429 by the tennis agent (bulk_stats/STOPPED_HOSTS.txt, 2026-12-09); no Wikipedia request in this round, only the already saved raw pages were rebuilt"])
+out.writerow(["baseball MLB spring training / All-Star feeds", "statsapi.mlb.com", "https://statsapi.mlb.com/api/v1.1/game/{gamePk}/feed/live", "NO_RULES_FILE", "200", "feeds for spring-training (S/E) and All-Star (A) games added to the queue 2026-12-10", "yes", "schedule window capped at 2026-12-09 (owner cutoff); Dec 1-9 schedules re-fetched 2026-12-10 09:10Z"])
+_f.close()

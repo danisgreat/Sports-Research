@@ -17,7 +17,7 @@ COMPS = {
  "ABL": (17, "595"),
  "LMP": (17, "132"), "LVBP": (17, "135"), "LBPRC": (17, "133"), "LIDOM": (17, "131"), "CARIBBEAN_SERIES": (17, "162"), "AFL": (17, "119"),
 }
-def months(y0=2021, end=dt.date.today()):
+def months(y0=2021, end=dt.date(2026, 12, 9)):  # owner cutoff 2026-12-09
     for y in range(y0, end.year + 1):
         for m in range(1, 13):
             a = dt.date(y, m, 1)
@@ -173,5 +173,8 @@ def main():
     run_feeds(mlb_reg)
     run_feeds(small)
     run_feeds(rr)
+    # added 2026-12-10: MLB spring-training (S/E) and All-Star (A) games, newest season first (owner: every Final game gets a feed)
+    mlb_extra = sorted([g for g in games if g[0] == "MLB" and g[3] in ("S", "E", "A")], key=lambda g: (-int(g[1]), key(g)))
+    run_feeds(mlb_extra)
     common.log("download_statsapi.log", "all queued feeds done")
 if __name__ == "__main__": main()

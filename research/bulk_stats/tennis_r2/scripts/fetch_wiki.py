@@ -3,6 +3,8 @@ singles-draw pages. Raw HTML saved as-is (gzip) with RECEIPTS.csv; no parsing of
 Link discovery is a light index only (data/wiki_index.csv: title, year, kind, found_on, url). One connection, 4 s delay,
 stop on 403/429 (written to ../STOPPED_HOSTS.txt). Resumable: cached pages are not refetched.
 Usage: python3 -I fetch_wiki.py YEAR [YEAR ...]   (years in priority order)"""
+import sys as _s  # WIKI_STOPPED
+print("en.wikipedia.org is stopped (HTTP 429, 9 Dec 2026); script disabled until the owner lifts it"); _s.exit(3)
 import os, sys, re, csv, html, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from politefetch import Fetcher, HostStopped

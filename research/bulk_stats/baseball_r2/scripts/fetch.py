@@ -9,8 +9,14 @@ UA = "Mozilla/5.0 (research data download)"
 _last = {}
 DELAY = {"theahl.com": 10.0, "en.wikipedia.org": 2.0}
 class Stop(Exception): pass
+SHARED_STOPPED = os.path.join(os.path.dirname(ROOT), "STOPPED_HOSTS.txt")  # bulk_stats/STOPPED_HOSTS.txt, shared by all agents (host-level stops: never retry)
 def stopped():
-    return set(open(STOPPED).read().split()) if os.path.exists(STOPPED) else set()
+    out = set()
+    for p in (STOPPED, SHARED_STOPPED):
+        if os.path.exists(p):
+            for line in open(p):
+                if line.strip(): out.add(line.split()[0])
+    return out
 def done_urls():
     if not os.path.exists(REC): return {}
     with open(REC) as f: return {r["url"]: r for r in csv.DictReader(f) if r["http_status"] == "200"}

@@ -15,7 +15,7 @@ for r in fb:
     k = (r["date"], r["home_team"], r["away_team"])
     if k in seen: continue
     seen.add(k); uniq.append(r)
-fb = [r for r in uniq if r["date"] and r["date"] <= "2026-12-05"]
+fb = [r for r in uniq if r["date"] and r["date"] <= "2026-12-09"]
 known, maps, out, xc = {}, [], [], []
 for season in sorted({r["season"] for r in fb}):
     src = [r for r in fb if r["season"] == season]

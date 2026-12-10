@@ -4,6 +4,9 @@ from datetime import datetime, timezone
 
 UA = "Mozilla/5.0 (research data download)"
 
+BLOCKED_HOSTS = {"en.wikipedia.org"}  # coordinator stop 2026-12-10
+
+
 class HostStopped(Exception):
     pass
 
@@ -20,7 +23,7 @@ class Fetcher:
         self.redir_file = os.path.join(self.raw, redirects_name)
         self.delay = delay
         self.last = 0.0
-        self.stopped = set()
+        self.stopped = set(BLOCKED_HOSTS)
         self.done = {}      # url -> raw_path (status 200)
         self.redirs = {}    # url -> location
         self.status = {}    # url -> last status

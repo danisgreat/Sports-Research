@@ -1,0 +1,952 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Exhibition/other team,ATP,2026,Next Gen ATP Finals,09.12.2026,/next-gen-atp-finals/2026/atp-men/,"2,000,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2026/atp-men/,200,8,2026-12-09,2026-12-09
+ATP Challenger,ATP,2026,Rio de Janeiro chall.,08.12.2026,/rio-de-janeiro-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/rio-de-janeiro-challenger/2026/atp-men/,200,23,2026-12-08,2026-12-09
+ATP Challenger,ATP,2026,La Paz challenger,07.12.2026,/la-paz-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/la-paz-challenger/2026/atp-men/,200,23,2026-12-07,2026-12-09
+ATP Challenger,ATP,2026,Monastir 3 chall.,07.12.2026,/monastir-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/monastir-3-challenger/2026/atp-men/,200,23,2026-12-07,2026-12-09
+ATP Challenger,ATP,2026,Nonthaburi 3 chall.,07.12.2026,/nonthaburi-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/nonthaburi-3-challenger/2026/atp-men/,200,25,2026-12-07,2026-12-10
+ATP Challenger,ATP,2026,Copenhagen chall.,07.12.2026,/copenhagen-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/copenhagen-challenger/2026/atp-men/,200,22,2026-12-07,2026-12-09
+ATP Challenger,ATP,2026,Trnava 2 chall.,07.12.2026,/trnava-2-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/trnava-2-challenger/2026/atp-men/,200,23,2026-12-07,2026-12-09
+Other (not in round one),ATP,2026,World TeamTennis,02.12.2026,/world-teamtennis/2026/atp-men/,"10,000 $",9,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,200,8,2026-12-02,2026-12-06
+ATP Challenger,ATP,2026,Hersonissos 7 chall.,01.12.2026,/hersonissos-7-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/hersonissos-7-challenger/2026/atp-men/,200,31,2026-12-01,2026-12-06
+ATP Challenger,ATP,2026,Bogotá challenger,30.11.2026,/bogota-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/bogota-challenger/2026/atp-men/,200,31,2026-11-30,2026-12-06
+ATP Challenger,ATP,2026,Temuco challenger,30.11.2026,/temuco-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/temuco-challenger/2026/atp-men/,200,31,2026-11-30,2026-12-06
+ATP Challenger,ATP,2026,Soma Bay 2 chall.,30.11.2026,/soma-bay-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/soma-bay-2-challenger/2026/atp-men/,200,31,2026-11-30,2026-12-06
+ATP Challenger,ATP,2026,Chisinau 2 chall.,30.11.2026,/chisinau-2-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/chisinau-2-challenger/2026/atp-men/,200,31,2026-11-30,2026-12-06
+ATP Challenger,ATP,2026,Trnava challenger,30.11.2026,/trnava-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/trnava-challenger/2026/atp-men/,200,31,2026-11-30,2026-12-06
+ATP Challenger,ATP,2026,Florianopolis chall.,24.11.2026,/florianopolis-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/florianopolis-challenger/2026/atp-men/,200,31,2026-11-24,2026-11-29
+ATP Challenger,ATP,2026,Playford 2 chall.,23.11.2026,/playford-2-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/playford-2-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,Yokohama chall.,23.11.2026,/yokohama-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/yokohama-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,Ankara challenger,23.11.2026,/ankara-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/ankara-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,Monastir 2 chall.,23.11.2026,/monastir-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/monastir-2-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,San Salvador chall.,23.11.2026,/san-salvador-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/san-salvador-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,Hersonissos 6 chall.,23.11.2026,/hersonissos-6-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/hersonissos-6-challenger/2026/atp-men/,200,31,2026-11-23,2026-11-29
+ATP Challenger,ATP,2026,Helsinki chall.,16.11.2026,/helsinki-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/helsinki-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Metz challenger,16.11.2026,/metz-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/metz-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Drummondville chall.,16.11.2026,/drummondville-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/drummondville-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Kobe challenger,16.11.2026,/kobe-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/kobe-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Montevideo chall.,16.11.2026,/montevideo-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/montevideo-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Sydney challenger,16.11.2026,/sydney-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/sydney-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Champaign chall.,16.11.2026,/champaign-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/champaign-challenger/2026/atp-men/,200,31,2026-11-16,2026-11-22
+ATP Challenger,ATP,2026,Orleans challenger,09.11.2026,/orleans-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/orleans-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Brisbane 4 chall.,09.11.2026,/brisbane-4-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/brisbane-4-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Knoxville chall.,09.11.2026,/knoxville-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/knoxville-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Lima 3 challenger,09.11.2026,/lima-3-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/lima-3-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Matsuyama chall.,09.11.2026,/matsuyama-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/matsuyama-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Monastir chall.,09.11.2026,/monastir-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/monastir-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Hersonissos 5 chall.,09.11.2026,/hersonissos-5-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/hersonissos-5-challenger/2026/atp-men/,200,31,2026-11-09,2026-11-15
+ATP Challenger,ATP,2026,Taranto challenger,03.11.2026,/taranto-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/taranto-challenger/2026/atp-men/,200,31,2026-11-03,2026-11-08
+ATP Challenger,ATP,2026,Costa do Sauipe chall.,02.11.2026,/costa-do-sauipe-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/costa-do-sauipe-challenger/2026/atp-men/,200,31,2026-11-02,2026-11-08
+ATP Challenger,ATP,2026,Taipei challenger,02.11.2026,/taipei-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/taipei-challenger/2026/atp-men/,200,31,2026-11-02,2026-11-08
+ATP Challenger,ATP,2026,Bratislava chall.,02.11.2026,/bratislava-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/bratislava-challenger/2026/atp-men/,200,31,2026-11-02,2026-11-08
+ATP Challenger,ATP,2026,Charlottesville chall.,02.11.2026,/charlottesville-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2026/atp-men/,200,31,2026-11-02,2026-11-08
+ATP Challenger,ATP,2026,Villa Maria chall.,02.11.2026,/villa-maria-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/villa-maria-challenger/2026/atp-men/,200,31,2026-11-02,2026-11-08
+ATP Challenger,ATP,2026,Seoul challenger,26.10.2026,/seoul-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/seoul-challenger/2026/atp-men/,200,31,2026-10-26,2026-11-01
+ATP Challenger,ATP,2026,Sioux Falls chall.,26.10.2026,/sioux-falls-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/sioux-falls-challenger/2026/atp-men/,200,31,2026-10-26,2026-11-01
+ATP Challenger,ATP,2026,Brest challenger,26.10.2026,/brest-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/brest-challenger/2026/atp-men/,200,31,2026-10-26,2026-11-01
+ATP Challenger,ATP,2026,Guayaquil chall.,26.10.2026,/guayaquil-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2026/atp-men/,200,31,2026-10-27,2026-11-02
+ATP Challenger,ATP,2026,Ningbo challenger,26.10.2026,/ningbo-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/ningbo-challenger/2026/atp-men/,200,31,2026-10-26,2026-11-01
+ATP Challenger,ATP,2026,Lisbon challenger,19.10.2026,/lisbon-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/lisbon-challenger/2026/atp-men/,200,31,2026-10-19,2026-10-25
+ATP Challenger,ATP,2026,Cali challenger,19.10.2026,/cali-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/cali-challenger/2026/atp-men/,200,31,2026-10-19,2026-10-25
+ATP Challenger,ATP,2026,Fort Worth chall.,19.10.2026,/fort-worth-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/fort-worth-challenger/2026/atp-men/,200,31,2026-10-19,2026-10-25
+ATP Challenger,ATP,2026,Guangzhou chall.,19.10.2026,/guangzhou-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/guangzhou-challenger/2026/atp-men/,200,31,2026-10-19,2026-10-25
+ATP Challenger,ATP,2026,Florence chall.,19.10.2026,/florence-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/florence-challenger/2026/atp-men/,200,31,2026-10-19,2026-10-25
+ATP Challenger,ATP,2026,Jinan challenger,13.10.2026,/jinan-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/jinan-challenger/2026/atp-men/,200,31,2026-10-13,2026-10-18
+ATP Challenger,ATP,2026,Santa Cruz De La Sierra chall.,13.10.2026,/santa-cruz-de-la-sierra-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/santa-cruz-de-la-sierra-challenger/2026/atp-men/,200,31,2026-10-13,2026-10-18
+ATP Challenger,ATP,2026,Olbia challenger,12.10.2026,/olbia-challenger/2026/atp-men/,"203,900 $",32,https://www.tennisexplorer.com/olbia-challenger/2026/atp-men/,200,31,2026-10-12,2026-10-18
+ATP Challenger,ATP,2026,Maia challenger,12.10.2026,/maia-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/maia-challenger/2026/atp-men/,200,31,2026-10-12,2026-10-18
+ATP Challenger,ATP,2026,Roanne challenger,12.10.2026,/roanne-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/roanne-challenger/2026/atp-men/,200,31,2026-10-12,2026-10-18
+ATP Challenger,ATP,2026,Catania challenger,12.10.2026,/catania-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/catania-challenger/2026/atp-men/,200,31,2026-10-12,2026-10-18
+ATP Challenger,ATP,2026,Villena challenger,05.10.2026,/villena-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/villena-challenger/2026/atp-men/,200,31,2026-10-05,2026-10-11
+ATP Challenger,ATP,2026,Antofagasta chall.,05.10.2026,/antofagasta-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/antofagasta-challenger/2026/atp-men/,200,31,2026-10-05,2026-10-11
+ATP Challenger,ATP,2026,Braga challenger,05.10.2026,/braga-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/braga-challenger/2026/atp-men/,200,31,2026-10-05,2026-10-11
+ATP Challenger,ATP,2026,Wuning 3 chall.,05.10.2026,/wuning-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/wuning-3-challenger/2026/atp-men/,200,31,2026-10-05,2026-10-11
+ATP Challenger,ATP,2026,Palermo challenger,05.10.2026,/palermo-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/palermo-challenger/2026/atp-men/,200,31,2026-10-05,2026-10-11
+ATP Challenger,ATP,2026,Jingshan chall.,29.09.2026,/jingshan-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/jingshan-challenger/2026/atp-men/,200,31,2026-09-29,2026-10-04
+ATP Challenger,ATP,2026,Curitiba chall.,29.09.2026,/curitiba-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/curitiba-challenger/2026/atp-men/,200,31,2026-09-29,2026-10-04
+ATP Challenger,ATP,2026,Porto challenger,28.09.2026,/porto-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/porto-challenger/2026/atp-men/,200,31,2026-09-28,2026-10-04
+ATP Challenger,ATP,2026,Columbus 3 chall.,28.09.2026,/columbus-3-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2026/atp-men/,200,31,2026-09-28,2026-10-04
+ATP Challenger,ATP,2026,Mouilleron-Le-Captif chall.,28.09.2026,/mouilleron-le-captif-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2026/atp-men/,200,31,2026-09-28,2026-10-04
+ATP Challenger,ATP,2026,Bari challenger,28.09.2026,/bari-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/bari-challenger/2026/atp-men/,200,31,2026-09-28,2026-10-04
+Other (not in round one),ATP,2026,Asian Games,27.09.2026,/asian-games/2026/atp-men/,"100,000 $",33,https://www.tennisexplorer.com/asian-games/2026/atp-men/,200,32,2026-09-27,2026-10-03
+Exhibition/other team,ATP,2026,Laver Cup,25.09.2026,/laver-cup/2026/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2026/atp-men/,200,7,2026-09-25,2026-09-27
+ATP Challenger,ATP,2026,Buenos Aires chall.,22.09.2026,/buenos-aires-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2026/atp-men/,200,31,2026-09-22,2026-09-27
+ATP Challenger,ATP,2026,St. Tropez chall.,21.09.2026,/st-tropez-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2026/atp-men/,200,31,2026-09-21,2026-09-27
+ATP Challenger,ATP,2026,San Diego 2 chall.,21.09.2026,/san-diego-2-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/san-diego-2-challenger/2026/atp-men/,200,31,2026-09-21,2026-09-27
+ATP Challenger,ATP,2026,Genoa 2 challenger,21.09.2026,/genoa-2-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/genoa-2-challenger/2026/atp-men/,200,31,2026-09-21,2026-09-27
+ATP Challenger,ATP,2026,Plovdiv 4 chall.,21.09.2026,/plovdiv-4-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/plovdiv-4-challenger/2026/atp-men/,200,31,2026-09-21,2026-09-27
+ATP Challenger,ATP,2026,Tiburon challenger,14.09.2026,/tiburon-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/tiburon-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-21
+ATP Challenger,ATP,2026,Szczecin chall.,14.09.2026,/szczecin-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/szczecin-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-20
+ATP Challenger,ATP,2026,Guangzhou 2 chall.,14.09.2026,/guangzhou-2-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/guangzhou-2-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-20
+ATP Challenger,ATP,2026,Rennes challenger,14.09.2026,/rennes-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/rennes-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-20
+ATP Challenger,ATP,2026,Phan Thiet 4 chall.,14.09.2026,/phan-thiet-4-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/phan-thiet-4-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-20
+ATP Challenger,ATP,2026,Biella challenger,14.09.2026,/biella-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/biella-challenger/2026/atp-men/,200,31,2026-09-14,2026-09-20
+ATP Challenger,ATP,2026,Genoa challenger,07.09.2026,/genoa-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/genoa-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Sevilla challenger,07.09.2026,/sevilla-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/sevilla-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Shanghai chall.,07.09.2026,/shanghai-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/shanghai-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Tulln challenger,07.09.2026,/tulln-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/tulln-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Istanbul chall.,07.09.2026,/istanbul-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/istanbul-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Cassis challenger,07.09.2026,/cassis-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/cassis-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Phan Thiet 3 chall.,07.09.2026,/phan-thiet-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/phan-thiet-3-challenger/2026/atp-men/,200,31,2026-09-07,2026-09-13
+ATP Challenger,ATP,2026,Mallorca chall.,01.09.2026,/mallorca-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/mallorca-challenger/2026/atp-men/,200,31,2026-09-01,2026-09-06
+ATP Challenger,ATP,2026,Zhangjiagang chall.,31.08.2026,/zhangjiagang-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/zhangjiagang-challenger/2026/atp-men/,200,31,2026-08-31,2026-09-06
+ATP Challenger,ATP,2026,Como challenger,31.08.2026,/como-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/como-challenger/2026/atp-men/,200,31,2026-08-31,2026-09-06
+ATP Challenger,ATP,2026,Porto 2 challenger,31.08.2026,/porto-2-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/porto-2-challenger/2026/atp-men/,200,31,2026-08-31,2026-09-06
+ATP Challenger,ATP,2026,Plovdiv 3 chall.,31.08.2026,/plovdiv-3-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/plovdiv-3-challenger/2026/atp-men/,200,31,2026-08-31,2026-09-06
+ATP Challenger,ATP,2026,Kingston 2 chall.,24.08.2026,/kingston-2-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/kingston-2-challenger/2026/atp-men/,200,31,2026-08-24,2026-08-30
+ATP Challenger,ATP,2026,Augsburg chall.,24.08.2026,/augsburg-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/augsburg-challenger/2026/atp-men/,200,31,2026-08-24,2026-08-29
+ATP Challenger,ATP,2026,Roehampton 2 chall.,24.08.2026,/roehampton-2-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/roehampton-2-challenger/2026/atp-men/,200,31,2026-08-24,2026-08-29
+ATP Challenger,ATP,2026,Cancun challenger,18.08.2026,/cancun-challenger/2026/atp-men/,"225,000 $",28,https://www.tennisexplorer.com/cancun-challenger/2026/atp-men/,200,27,2026-08-18,2026-08-24
+ATP Challenger,ATP,2026,Quebec City chall.,18.08.2026,/quebec-city-challenger/2026/atp-men/,"225,000 $",28,https://www.tennisexplorer.com/quebec-city-challenger/2026/atp-men/,200,27,2026-08-18,2026-08-23
+ATP Challenger,ATP,2026,Sion challenger,18.08.2026,/sion-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/sion-challenger/2026/atp-men/,200,31,2026-08-18,2026-08-22
+ATP Challenger,ATP,2026,Kingston chall.,17.08.2026,/kingston-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/kingston-challenger/2026/atp-men/,200,31,2026-08-17,2026-08-22
+ATP Challenger,ATP,2026,Prague 2 chall.,17.08.2026,/prague-2-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/prague-2-challenger/2026/atp-men/,200,31,2026-08-17,2026-08-22
+ATP Challenger,ATP,2026,Roehampton chall.,17.08.2026,/roehampton-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/roehampton-challenger/2026/atp-men/,200,31,2026-08-17,2026-08-22
+ATP Challenger,ATP,2026,Brownsburg chall.,11.08.2026,/brownsburg-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/brownsburg-challenger/2026/atp-men/,200,31,2026-08-11,2026-08-16
+ATP Challenger,ATP,2026,Hamburg challenger,10.08.2026,/hamburg-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/hamburg-challenger/2026/atp-men/,200,31,2026-08-10,2026-08-16
+ATP Challenger,ATP,2026,Todi challenger,10.08.2026,/todi-challenger/2026/atp-men/,"97,640 $",32,https://www.tennisexplorer.com/todi-challenger/2026/atp-men/,200,31,2026-08-10,2026-08-16
+ATP Challenger,ATP,2026,Astana 4 chall.,10.08.2026,/astana-4-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/astana-4-challenger/2026/atp-men/,200,31,2026-08-10,2026-08-16
+ATP Challenger,ATP,2026,Hagen challenger,03.08.2026,/hagen-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/hagen-challenger/2026/atp-men/,200,31,2026-08-03,2026-08-09
+ATP Challenger,ATP,2026,Lexington chall.,03.08.2026,/lexington-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/lexington-challenger/2026/atp-men/,200,31,2026-08-03,2026-08-09
+ATP Challenger,ATP,2026,Grodzisk Mazowiecki chall.,03.08.2026,/grodzisk-mazowiecki-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-challenger/2026/atp-men/,200,31,2026-08-03,2026-08-09
+ATP Challenger,ATP,2026,Istanbul 5 chall.,03.08.2026,/istanbul-5-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/istanbul-5-challenger/2026/atp-men/,200,31,2026-08-03,2026-08-09
+ATP Challenger,ATP,2026,Plovdiv 2 chall.,03.08.2026,/plovdiv-2-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/plovdiv-2-challenger/2026/atp-men/,200,31,2026-08-03,2026-08-09
+ATP Challenger,ATP,2026,Vancouver chall.,29.07.2026,/vancouver-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/vancouver-challenger/2026/atp-men/,200,31,2026-07-29,2026-08-02
+ATP Challenger,ATP,2026,San Marino chall.,27.07.2026,/san-marino-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/san-marino-challenger/2026/atp-men/,200,31,2026-07-27,2026-08-02
+ATP Challenger,ATP,2026,Bonn challenger,27.07.2026,/bonn-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/bonn-challenger/2026/atp-men/,200,31,2026-07-27,2026-08-02
+ATP Challenger,ATP,2026,Liberec challenger,27.07.2026,/liberec-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/liberec-challenger/2026/atp-men/,200,31,2026-07-27,2026-08-02
+ATP Challenger,ATP,2026,Samsun challenger,27.07.2026,/samsun-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/samsun-challenger/2026/atp-men/,200,31,2026-07-27,2026-08-02
+ATP Challenger,ATP,2026,Winnipeg chall.,21.07.2026,/winnipeg-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/winnipeg-challenger/2026/atp-men/,200,31,2026-07-21,2026-07-26
+ATP Challenger,ATP,2026,Zug challenger,20.07.2026,/zug-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/zug-challenger/2026/atp-men/,200,31,2026-07-20,2026-07-26
+ATP Challenger,ATP,2026,Bloomfield Hills chall.,20.07.2026,/bloomfield-hills-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/bloomfield-hills-challenger/2026/atp-men/,200,31,2026-07-20,2026-07-26
+ATP Challenger,ATP,2026,Segovia challenger,20.07.2026,/segovia-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/segovia-challenger/2026/atp-men/,200,31,2026-07-20,2026-07-26
+ATP Challenger,ATP,2026,Tampere challenger,20.07.2026,/tampere-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/tampere-challenger/2026/atp-men/,200,31,2026-07-20,2026-07-26
+ATP Challenger,ATP,2026,Granby challenger,14.07.2026,/granby-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/granby-challenger/2026/atp-men/,200,31,2026-07-14,2026-07-19
+ATP Challenger,ATP,2026,Lincoln challenger,13.07.2026,/lincoln-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/lincoln-challenger/2026/atp-men/,200,31,2026-07-13,2026-07-20
+ATP Challenger,ATP,2026,Bunschoten chall.,13.07.2026,/bunschoten-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/bunschoten-challenger/2026/atp-men/,200,31,2026-07-13,2026-07-19
+ATP Challenger,ATP,2026,Cordenons chall.,13.07.2026,/cordenons-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/cordenons-challenger/2026/atp-men/,200,31,2026-07-13,2026-07-19
+ATP Challenger,ATP,2026,Pozoblanco chall.,13.07.2026,/pozoblanco-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2026/atp-men/,200,31,2026-07-13,2026-07-19
+ATP Challenger,ATP,2026,Newport challenger,08.07.2026,/newport-challenger/2026/atp-men/,"225,000 €",32,https://www.tennisexplorer.com/newport-challenger/2026/atp-men/,200,31,2026-07-08,2026-07-12
+ATP Challenger,ATP,2026,Braunschweig chall.,06.07.2026,/braunschweig-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/braunschweig-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+ATP Challenger,ATP,2026,Iasi challenger,06.07.2026,/iasi-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/iasi-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+ATP Challenger,ATP,2026,Bogotá 5 chall.,06.07.2026,/bogota-5-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/bogota-5-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+ATP Challenger,ATP,2026,Trieste challenger,06.07.2026,/trieste-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/trieste-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+ATP Challenger,ATP,2026,Liege challenger,06.07.2026,/liege-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/liege-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+ATP Challenger,ATP,2026,Nottingham 3 chall.,06.07.2026,/nottingham-3-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/nottingham-3-challenger/2026/atp-men/,200,31,2026-07-06,2026-07-12
+Other (not in round one),ATP,2026,Bundesliga - men,05.07.2026,/bundesliga-men/2026/atp-men/,"100,000 $",366,https://www.tennisexplorer.com/bundesliga-men/2026/atp-men/,200,715,2026-07-05,2026-08-09
+ATP Challenger,ATP,2026,Cary challenger,30.06.2026,/cary-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/cary-challenger/2026/atp-men/,200,31,2026-06-30,2026-07-06
+ATP Challenger,ATP,2026,Brasov challenger,29.06.2026,/brasov-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/brasov-challenger/2026/atp-men/,200,31,2026-06-29,2026-07-05
+ATP Challenger,ATP,2026,Milan challenger,29.06.2026,/milan-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/milan-challenger/2026/atp-men/,200,31,2026-06-29,2026-07-05
+ATP Challenger,ATP,2026,Quito challenger,29.06.2026,/quito-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/quito-challenger/2026/atp-men/,200,31,2026-06-29,2026-07-05
+ATP Challenger,ATP,2026,Troyes challenger,29.06.2026,/troyes-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/troyes-challenger/2026/atp-men/,200,31,2026-06-29,2026-07-05
+ATP Challenger,ATP,2026,Boodles Tennis Challenge,23.06.2026,/boodles-tennis-challenge/2026/atp-men/,"100,000 $",15,https://www.tennisexplorer.com/boodles-tennis-challenge/2026/atp-men/,200,12,2026-06-23,2026-06-27
+Exhibition/other team,ATP,2026,Hurlingham - exhibition,23.06.2026,/hurlingham-exhibition/2026/atp-men/,"100,000 $",11,https://www.tennisexplorer.com/hurlingham-exhibition/2026/atp-men/,200,6,2026-06-23,2026-06-26
+ATP Challenger,ATP,2026,Targu Mures chall.,22.06.2026,/targu-mures-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/targu-mures-challenger/2026/atp-men/,200,31,2026-06-22,2026-06-27
+ATP Challenger,ATP,2026,Piracicaba chall.,22.06.2026,/piracicaba-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/piracicaba-challenger/2026/atp-men/,200,31,2026-06-22,2026-06-28
+ATP Challenger,ATP,2026,Plovdiv challenger,22.06.2026,/plovdiv-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/plovdiv-challenger/2026/atp-men/,200,31,2026-06-22,2026-06-27
+ATP Challenger,ATP,2026,Parma 3 challenger,15.06.2026,/parma-3-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/parma-3-challenger/2026/atp-men/,200,31,2026-06-15,2026-06-20
+ATP Challenger,ATP,2026,Poznan challenger,15.06.2026,/poznan-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/poznan-challenger/2026/atp-men/,200,31,2026-06-15,2026-06-20
+ATP Challenger,ATP,2026,Dublin challenger,15.06.2026,/dublin-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/dublin-challenger/2026/atp-men/,200,31,2026-06-15,2026-06-20
+ATP Challenger,ATP,2026,Asuncion 2 chall.,15.06.2026,/asuncion-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/asuncion-2-challenger/2026/atp-men/,200,31,2026-06-15,2026-06-20
+ATP Challenger,ATP,2026,Royan challenger,15.06.2026,/royan-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/royan-challenger/2026/atp-men/,200,31,2026-06-15,2026-06-20
+ATP Challenger,ATP,2026,Nottingham chall.,14.06.2026,/nottingham-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/nottingham-challenger/2026/atp-men/,200,31,2026-06-14,2026-06-20
+ATP Challenger,ATP,2026,San Miguel de Tucuman chall.,09.06.2026,/san-miguel-de-tucuman-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/san-miguel-de-tucuman-challenger/2026/atp-men/,200,31,2026-06-09,2026-06-14
+ATP Challenger,ATP,2026,Ilkley challenger,08.06.2026,/ilkley-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/ilkley-challenger/2026/atp-men/,200,31,2026-06-08,2026-06-14
+ATP Challenger,ATP,2026,Bratislava 2 chall.,08.06.2026,/bratislava-2-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2026/atp-men/,200,31,2026-06-08,2026-06-14
+ATP Challenger,ATP,2026,Lyon challenger,08.06.2026,/lyon-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/lyon-challenger/2026/atp-men/,200,31,2026-06-08,2026-06-14
+ATP Challenger,ATP,2026,Cattolica chall.,08.06.2026,/cattolica-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/cattolica-challenger/2026/atp-men/,200,31,2026-06-08,2026-06-14
+ATP Challenger,ATP,2026,Tyler challenger,02.06.2026,/tyler-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/tyler-challenger/2026/atp-men/,200,31,2026-06-02,2026-06-07
+ATP Challenger,ATP,2026,Birmingham chall.,01.06.2026,/birmingham-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/birmingham-challenger/2026/atp-men/,200,31,2026-06-02,2026-06-07
+ATP Challenger,ATP,2026,Perugia challenger,01.06.2026,/perugia-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/perugia-challenger/2026/atp-men/,200,31,2026-06-01,2026-06-07
+ATP Challenger,ATP,2026,Heilbronn chall.,01.06.2026,/heilbronn-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2026/atp-men/,200,31,2026-06-01,2026-06-07
+ATP Challenger,ATP,2026,Prostejov chall.,01.06.2026,/prostejov-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/prostejov-challenger/2026/atp-men/,200,31,2026-06-01,2026-06-07
+ATP Challenger,ATP,2026,Centurion 2 chall.,01.06.2026,/centurion-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/centurion-2-challenger/2026/atp-men/,200,31,2026-06-01,2026-06-07
+ATP Challenger,ATP,2026,Chisinau chall.,25.05.2026,/chisinau-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/chisinau-challenger/2026/atp-men/,200,31,2026-05-25,2026-05-31
+ATP Challenger,ATP,2026,Little Rock chall.,25.05.2026,/little-rock-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/little-rock-challenger/2026/atp-men/,200,31,2026-05-25,2026-05-31
+ATP Challenger,ATP,2026,Vicenza challenger,25.05.2026,/vicenza-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/vicenza-challenger/2026/atp-men/,200,31,2026-05-25,2026-05-31
+ATP Challenger,ATP,2026,Centurion chall.,25.05.2026,/centurion-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/centurion-challenger/2026/atp-men/,200,31,2026-05-25,2026-05-31
+ATP Challenger,ATP,2026,Kosice challenger,25.05.2026,/kosice-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/kosice-challenger/2026/atp-men/,200,31,2026-05-25,2026-05-31
+Other (not in round one),ATP,2026,Austrian Bundesliga,23.05.2026,/austrian-bundesliga/2026/atp-men/,"25,000 $",103,https://www.tennisexplorer.com/austrian-bundesliga/2026/atp-men/,200,180,2026-05-23,2026-09-13
+ATP Challenger,ATP,2026,Istanbul 4 chall.,18.05.2026,/istanbul-4-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/istanbul-4-challenger/2026/atp-men/,200,31,2026-05-18,2026-05-23
+ATP Challenger,ATP,2026,Bangalore 3 chall.,18.05.2026,/bangalore-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/bangalore-3-challenger/2026/atp-men/,200,31,2026-05-19,2026-05-23
+ATP Challenger,ATP,2026,Cervia challenger,18.05.2026,/cervia-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/cervia-challenger/2026/atp-men/,200,31,2026-05-18,2026-05-23
+ATP Challenger,ATP,2026,Valencie chall.,12.05.2026,/valencie-challenger/2026/atp-men/,"272,720 €",28,https://www.tennisexplorer.com/valencie-challenger/2026/atp-men/,200,27,2026-05-12,2026-05-17
+ATP Challenger,ATP,2026,Bordeaux chall.,12.05.2026,/bordeaux-challenger/2026/atp-men/,"272,272 €",28,https://www.tennisexplorer.com/bordeaux-challenger/2026/atp-men/,200,27,2026-05-12,2026-05-17
+ATP Challenger,ATP,2026,Oeiras 2 chall.,11.05.2026,/oeiras-2-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2026/atp-men/,200,31,2026-05-11,2026-05-16
+ATP Challenger,ATP,2026,Tunis challenger,11.05.2026,/tunis-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/tunis-challenger/2026/atp-men/,200,31,2026-05-11,2026-05-16
+ATP Challenger,ATP,2026,Zagreb challenger,11.05.2026,/zagreb-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/zagreb-challenger/2026/atp-men/,200,31,2026-05-11,2026-05-17
+ATP Challenger,ATP,2026,Bangalore 2 chall.,11.05.2026,/bangalore-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/bangalore-2-challenger/2026/atp-men/,200,31,2026-05-11,2026-05-16
+ATP Challenger,ATP,2026,Cordoba challenger,11.05.2026,/cordoba-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/cordoba-challenger/2026/atp-men/,200,31,2026-05-11,2026-05-16
+ATP Challenger,ATP,2026,Santos challenger,05.05.2026,/santos-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/santos-challenger/2026/atp-men/,200,31,2026-05-05,2026-05-10
+ATP Challenger,ATP,2026,Wuxi challenger,04.05.2026,/wuxi-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/wuxi-challenger/2026/atp-men/,200,31,2026-05-04,2026-05-10
+ATP Challenger,ATP,2026,Francavilla chall.,04.05.2026,/francavilla-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/francavilla-challenger/2026/atp-men/,200,31,2026-05-04,2026-05-10
+Other (not in round one),ATP,2026,Swiss Nationalliga A,02.05.2026,/swiss-nationalliga-a/2026/atp-men/,"25,000 $",150,https://www.tennisexplorer.com/swiss-nationalliga-a/2026/atp-men/,200,270,2026-05-02,2026-08-09
+ATP Challenger,ATP,2026,Aix en Provence chall.,28.04.2026,/aix-en-provence-challenger/2026/atp-men/,"272,720 €",28,https://www.tennisexplorer.com/aix-en-provence-challenger/2026/atp-men/,200,27,2026-04-28,2026-05-03
+ATP Challenger,ATP,2026,Cagliari chall.,28.04.2026,/cagliari-challenger/2026/atp-men/,"272,720 €",28,https://www.tennisexplorer.com/cagliari-challenger/2026/atp-men/,200,27,2026-04-28,2026-05-03
+ATP Challenger,ATP,2026,Mauthausen chall.,27.04.2026,/mauthausen-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/mauthausen-challenger/2026/atp-men/,200,31,2026-04-27,2026-05-03
+ATP Challenger,ATP,2026,Jiujiang chall.,27.04.2026,/jiujiang-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/jiujiang-challenger/2026/atp-men/,200,31,2026-04-27,2026-05-03
+ATP Challenger,ATP,2026,Abidjan 2 chall.,27.04.2026,/abidjan-2-challenger/2026/atp-men/,"97,640 $",32,https://www.tennisexplorer.com/abidjan-2-challenger/2026/atp-men/,200,31,2026-04-27,2026-05-03
+ATP Challenger,ATP,2026,Ostrava challenger,27.04.2026,/ostrava-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/ostrava-challenger/2026/atp-men/,200,31,2026-04-27,2026-05-03
+ATP Challenger,ATP,2026,Shymkent 2 chall.,27.04.2026,/shymkent-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/shymkent-2-challenger/2026/atp-men/,200,31,2026-04-27,2026-05-03
+Other (not in round one),ATP,2026,Slovenská extraliga,26.04.2026,/slovenska-extraliga/2026/atp-men/,"100,000 $",0,https://www.tennisexplorer.com/slovenska-extraliga/2026/atp-men/,200,0,,
+ATP Challenger,ATP,2026,Gwangju challenger,20.04.2026,/gwangju-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/gwangju-challenger/2026/atp-men/,200,31,2026-04-20,2026-04-26
+ATP Challenger,ATP,2026,Savannah chall.,20.04.2026,/savannah-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/savannah-challenger/2026/atp-men/,200,31,2026-04-20,2026-04-26
+ATP Challenger,ATP,2026,Rome 2 challenger,20.04.2026,/rome-2-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/rome-2-challenger/2026/atp-men/,200,31,2026-04-20,2026-04-26
+ATP Challenger,ATP,2026,Shymkent chall.,20.04.2026,/shymkent-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/shymkent-challenger/2026/atp-men/,200,31,2026-04-20,2026-04-25
+ATP Challenger,ATP,2026,Abidjan challenger,20.04.2026,/abidjan-challenger/2026/atp-men/,"56,700 $",32,https://www.tennisexplorer.com/abidjan-challenger/2026/atp-men/,200,31,2026-04-21,2026-04-26
+ATP Challenger,ATP,2026,Busan challenger,13.04.2026,/busan-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/busan-challenger/2026/atp-men/,200,31,2026-04-13,2026-04-19
+ATP Challenger,ATP,2026,Oeiras challenger,13.04.2026,/oeiras-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/oeiras-challenger/2026/atp-men/,200,31,2026-04-13,2026-04-19
+ATP Challenger,ATP,2026,Santa Cruz chall.,13.04.2026,/santa-cruz-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/santa-cruz-challenger/2026/atp-men/,200,31,2026-04-13,2026-04-18
+ATP Challenger,ATP,2026,Tallahassee chall.,13.04.2026,/tallahassee-chall/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/tallahassee-chall/2026/atp-men/,200,31,2026-04-13,2026-04-19
+ATP Challenger,ATP,2026,Wuning 2 chall.,13.04.2026,/wuning-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/wuning-2-challenger/2026/atp-men/,200,31,2026-04-14,2026-04-19
+ATP Challenger,ATP,2026,Mexico City chall.,06.04.2026,/mexico-city-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/mexico-city-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-13
+ATP Challenger,ATP,2026,Monza challenger,06.04.2026,/monza-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/monza-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-12
+ATP Challenger,ATP,2026,Campinas chall.,06.04.2026,/campinas-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/campinas-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-12
+ATP Challenger,ATP,2026,Sarasota chall.,06.04.2026,/sarasota-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/sarasota-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-12
+ATP Challenger,ATP,2026,Madrid challenger,06.04.2026,/madrid-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/madrid-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-12
+ATP Challenger,ATP,2026,Wuning challenger,06.04.2026,/wuning-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/wuning-challenger/2026/atp-men/,200,31,2026-04-06,2026-04-12
+Exhibition/other team,ATP,2026,Ultimate Tennis Showdown,03.04.2026,/ultimate-tennis-showdown/2026/atp-men/,"10,000 $",19,https://www.tennisexplorer.com/ultimate-tennis-showdown/2026/atp-men/,200,19,2026-04-03,2026-12-12
+ATP Challenger,ATP,2026,Menorca challenger,01.04.2026,/menorca-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/menorca-challenger/2026/atp-men/,200,31,2026-04-01,2026-04-05
+ATP Challenger,ATP,2026,San Luis Potosi chall.,31.03.2026,/san-luis-potosi-chall/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-chall/2026/atp-men/,200,31,2026-03-31,2026-04-06
+ATP Challenger,ATP,2026,Sao Leopoldo chall.,30.03.2026,/sao-leopoldo-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/sao-leopoldo-challenger/2026/atp-men/,200,31,2026-03-30,2026-04-05
+ATP Challenger,ATP,2026,Barletta chall.,30.03.2026,/barletta-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/barletta-challenger/2026/atp-men/,200,31,2026-03-30,2026-04-05
+ATP Challenger,ATP,2026,Miyazaki chall.,30.03.2026,/miyazaki-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/miyazaki-challenger/2026/atp-men/,200,31,2026-03-30,2026-04-05
+ATP Challenger,ATP,2026,Morelia challenger,23.03.2026,/morelia-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/morelia-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Neapol challenger,23.03.2026,/neapol-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/neapol-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Sao Paulo 2 chall.,23.03.2026,/sao-paulo-2-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/sao-paulo-2-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Alicante chall.,23.03.2026,/alicante-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/alicante-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Bucaramanga chall.,23.03.2026,/bucaramanga-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/bucaramanga-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-28
+ATP Challenger,ATP,2026,Yokkaichi chall.,23.03.2026,/yokkaichi-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/yokkaichi-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Split challenger,23.03.2026,/split-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/split-challenger/2026/atp-men/,200,31,2026-03-23,2026-03-29
+ATP Challenger,ATP,2026,Asuncion chall.,18.03.2026,/asuncion-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/asuncion-challenger/2026/atp-men/,200,31,2026-03-18,2026-03-22
+ATP Challenger,ATP,2026,Morelos challenger,16.03.2026,/morelos-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/morelos-challenger/2026/atp-men/,200,31,2026-03-16,2026-03-22
+ATP Challenger,ATP,2026,Murcia challenger,16.03.2026,/murcia-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/murcia-challenger/2026/atp-men/,200,31,2026-03-16,2026-03-22
+ATP Challenger,ATP,2026,Zadar challenger,16.03.2026,/zadar-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/zadar-challenger/2026/atp-men/,200,31,2026-03-16,2026-03-22
+ATP Challenger,ATP,2026,Cap Cana chall.,10.03.2026,/cap-cana-challenger/2026/atp-men/,"300,000 $",28,https://www.tennisexplorer.com/cap-cana-challenger/2026/atp-men/,200,27,2026-03-10,2026-03-15
+ATP Challenger,ATP,2026,Phoenix challenger,10.03.2026,/phoenix-challenger/2026/atp-men/,"300,000 $",28,https://www.tennisexplorer.com/phoenix-challenger/2026/atp-men/,200,27,2026-03-10,2026-03-15
+ATP Challenger,ATP,2026,Kigali 2 chall.,09.03.2026,/kigali-2-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/kigali-2-challenger/2026/atp-men/,200,31,2026-03-09,2026-03-15
+ATP Challenger,ATP,2026,Santiago chall.,09.03.2026,/santiago-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/santiago-challenger/2026/atp-men/,200,31,2026-03-09,2026-03-15
+ATP Challenger,ATP,2026,Cherbourg chall.,09.03.2026,/cherbourg-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2026/atp-men/,200,31,2026-03-09,2026-03-15
+ATP Challenger,ATP,2026,Fujairah 2 chall.,09.03.2026,/fujairah-2-challenger/2026/atp-men/,"63,000 $",0,https://www.tennisexplorer.com/fujairah-2-challenger/2026/atp-men/,200,0,,
+ATP Challenger,ATP,2026,Hersonissos 2 chall.,09.03.2026,/hersonissos-2-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/hersonissos-2-challenger/2026/atp-men/,200,31,2026-03-09,2026-03-15
+ATP Challenger,ATP,2026,Fujairah chall.,03.03.2026,/fujairah-challenger/2026/atp-men/,"63,000 $",0,https://www.tennisexplorer.com/fujairah-challenger/2026/atp-men/,200,14,2026-03-02,2026-03-03
+ATP Challenger,ATP,2026,Thionville chall.,02.03.2026,/thionville-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/thionville-challenger/2026/atp-men/,200,31,2026-03-02,2026-03-08
+ATP Challenger,ATP,2026,Brasília chall.,02.03.2026,/brasilia-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/brasilia-challenger/2026/atp-men/,200,31,2026-03-02,2026-03-08
+ATP Challenger,ATP,2026,Kigali challenger,02.03.2026,/kigali-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/kigali-challenger/2026/atp-men/,200,31,2026-03-02,2026-03-07
+ATP Challenger,ATP,2026,Hersonissos chall.,02.03.2026,/hersonissos-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/hersonissos-challenger/2026/atp-men/,200,31,2026-03-02,2026-03-08
+ATP Challenger,ATP,2026,Saint Brieuc chall.,23.02.2026,/saint-brieuc-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/saint-brieuc-challenger/2026/atp-men/,200,31,2026-02-23,2026-03-01
+ATP Challenger,ATP,2026,Pune challenger,23.02.2026,/pune-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/pune-challenger/2026/atp-men/,200,31,2026-02-23,2026-03-01
+ATP Challenger,ATP,2026,Lugano challenger,23.02.2026,/lugano-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/lugano-challenger/2026/atp-men/,200,31,2026-02-23,2026-03-01
+ATP Challenger,ATP,2026,Tigre 2 challenger,23.02.2026,/tigre-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/tigre-2-challenger/2026/atp-men/,200,31,2026-02-23,2026-03-01
+ATP Challenger,ATP,2026,Tigre challenger,17.02.2026,/tigre-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/tigre-challenger/2026/atp-men/,200,31,2026-02-17,2026-02-22
+ATP Challenger,ATP,2026,Lille challenger,16.02.2026,/lille-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/lille-challenger/2026/atp-men/,200,31,2026-02-16,2026-02-22
+ATP Challenger,ATP,2026,Metepec challenger,16.02.2026,/metepec-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/metepec-challenger/2026/atp-men/,200,31,2026-02-16,2026-02-22
+ATP Challenger,ATP,2026,New Delhi chall.,16.02.2026,/new-delhi-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/new-delhi-challenger/2026/atp-men/,200,31,2026-02-16,2026-02-22
+ATP Challenger,ATP,2026,Pau challenger,09.02.2026,/pau-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/pau-challenger/2026/atp-men/,200,31,2026-02-09,2026-02-15
+ATP Challenger,ATP,2026,Brisbane 3 chall.,09.02.2026,/brisbane-3-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/brisbane-3-challenger/2026/atp-men/,200,31,2026-02-09,2026-02-15
+ATP Challenger,ATP,2026,Tenerife 2 chall.,09.02.2026,/tenerife-2-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/tenerife-2-challenger/2026/atp-men/,200,31,2026-02-09,2026-02-15
+ATP Challenger,ATP,2026,Baton Rouge chall.,09.02.2026,/baton-rouge-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/baton-rouge-challenger/2026/atp-men/,200,31,2026-02-09,2026-02-15
+ATP Challenger,ATP,2026,Chennai challenger,09.02.2026,/chennai-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/chennai-challenger/2026/atp-men/,200,31,2026-02-09,2026-02-15
+Davis Cup,ATP,2026,Davis Cup,05.02.2026,/davis-cup/2026/atp-men/,-,498,https://www.tennisexplorer.com/davis-cup/2026/atp-men/,200,567,2026-02-05,2026-11-29
+ATP Challenger,ATP,2026,Rosario challenger,02.02.2026,/rosario-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/rosario-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Brisbane chall.,02.02.2026,/brisbane-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/brisbane-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Cleveland chall.,02.02.2026,/cleveland-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/cleveland-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Tenerife chall.,02.02.2026,/tenerife-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/tenerife-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Cesenatico chall.,02.02.2026,/cesenatico-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/cesenatico-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Koblenz challenger,02.02.2026,/koblenz-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/koblenz-challenger/2026/atp-men/,200,31,2026-02-02,2026-02-08
+ATP Challenger,ATP,2026,Manama challenger,27.01.2026,/manama-challenger/2026/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/manama-challenger/2026/atp-men/,200,31,2026-01-27,2026-02-01
+ATP Challenger,ATP,2026,Quimper challenger,27.01.2026,/quimper-challenger/2026/atp-men/,"203,900 €",32,https://www.tennisexplorer.com/quimper-challenger/2026/atp-men/,200,31,2026-01-27,2026-02-01
+ATP Challenger,ATP,2026,Concepcion chall.,27.01.2026,/concepcion-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/concepcion-challenger/2026/atp-men/,200,31,2026-01-27,2026-02-01
+ATP Challenger,ATP,2026,San Diego chall.,27.01.2026,/san-diego-challenger/2026/atp-men/,"177,000 $",32,https://www.tennisexplorer.com/san-diego-challenger/2026/atp-men/,200,31,2026-01-27,2026-02-01
+ATP Challenger,ATP,2026,Oeiras 6 chall.,26.01.2026,/oeiras-6-challenger/2026/atp-men/,"97,640 €",32,https://www.tennisexplorer.com/oeiras-6-challenger/2026/atp-men/,200,31,2026-01-26,2026-02-01
+ATP Challenger,ATP,2026,Phan Thiet 2 chall.,26.01.2026,/phan-thiet-2-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/phan-thiet-2-challenger/2026/atp-men/,200,31,2026-01-26,2026-02-01
+ATP Challenger,ATP,2026,Oeiras 5 chall.,19.01.2026,/oeiras-5-challenger/2026/atp-men/,"160,680 €",32,https://www.tennisexplorer.com/oeiras-5-challenger/2026/atp-men/,200,31,2026-01-19,2026-01-25
+ATP Challenger,ATP,2026,Itajai challenger,19.01.2026,/itajai-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/itajai-challenger/2026/atp-men/,200,31,2026-01-19,2026-01-25
+ATP Challenger,ATP,2026,Soma Bay chall.,19.01.2026,/soma-bay-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/soma-bay-challenger/2026/atp-men/,200,31,2026-01-19,2026-01-25
+ATP Challenger,ATP,2026,Phan Thiet chall.,19.01.2026,/phan-thiet-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/phan-thiet-challenger/2026/atp-men/,200,31,2026-01-19,2026-01-25
+Other (not in round one),ATP,2026,Kooyong - exh.,13.01.2026,/kooyong-exh/2026/atp-men/,"100,000 $",14,https://www.tennisexplorer.com/kooyong-exh/2026/atp-men/,200,8,2026-01-13,2026-01-15
+ATP Challenger,ATP,2026,Nonthaburi 2 chall.,12.01.2026,/nonthaburi-2-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/nonthaburi-2-challenger/2026/atp-men/,200,31,2026-01-12,2026-01-17
+ATP Challenger,ATP,2026,Buenos Aires 3 chall.,12.01.2026,/buenos-aires-3-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/buenos-aires-3-challenger/2026/atp-men/,200,31,2026-01-12,2026-01-17
+ATP Challenger,ATP,2026,Glasgow challenger,12.01.2026,/glasgow-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/glasgow-challenger/2026/atp-men/,200,31,2026-01-12,2026-01-17
+Exhibition/other team,ATP,2026,Incheon - exhibition,10.01.2026,/incheon-exhibition/2026/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/incheon-exhibition/2026/atp-men/,200,1,2026-01-10,2026-01-10
+ATP Challenger,ATP,2026,Bangalore chall.,05.01.2026,/bangalore-challenger/2026/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/bangalore-challenger/2026/atp-men/,200,31,2026-01-05,2026-01-10
+ATP Challenger,ATP,2026,Canberra 2 chall.,05.01.2026,/canberra-2-challenger/2026/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/canberra-2-challenger/2026/atp-men/,200,31,2026-01-05,2026-01-10
+ATP Challenger,ATP,2026,Noumea challenger,05.01.2026,/noumea-challenger/2026/atp-men/,"107,000 $",32,https://www.tennisexplorer.com/noumea-challenger/2026/atp-men/,200,31,2026-01-05,2026-01-10
+ATP Challenger,ATP,2026,Nonthaburi chall.,05.01.2026,/nonthaburi-challenger/2026/atp-men/,"63,000 $",32,https://www.tennisexplorer.com/nonthaburi-challenger/2026/atp-men/,200,31,2026-01-05,2026-01-10
+ATP Challenger,ATP,2026,Nottingham 5 chall.,05.01.2026,/nottingham-5-challenger/2026/atp-men/,"56,700 €",32,https://www.tennisexplorer.com/nottingham-5-challenger/2026/atp-men/,200,31,2026-01-05,2026-01-10
+Exhibition/other team,ATP,2026,UTR Pro Tennis Series 9,05.01.2026,/utr-pro-tennis-series-9/2026/atp-men/,"10,000 $",324,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,200,1333,2026-01-05,2026-12-10
+Exhibition/other team,ATP,2026,UTR Pro Tennis Series,04.01.2026,/utr-pro-tennis-series/2026/atp-men/,"10,000 $",88,https://www.tennisexplorer.com/utr-pro-tennis-series/2026/atp-men/,200,354,2026-01-04,2026-09-20
+Exhibition/other team,ATP,2026,UTR Pro Tennis Series 3,04.01.2026,/utr-pro-tennis-series-3/2026/atp-men/,"10,000 $",1063,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,503,0,,
+Exhibition/other team,ATP,2026,UTR Pro Tennis Series 5,04.01.2026,/utr-pro-tennis-series-5/2026/atp-men/,"10,000 $",612,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,503,0,,
+United Cup,ATP,2026,United Cup,02.01.2026,/united-cup/2026/atp-men/,"15,000,000 $",18,https://www.tennisexplorer.com/united-cup/2026/atp-men/,200,25,2026-01-02,2026-01-11
+Other (not in round one),WTA,2026,Limoges,14.12.2026,/limoges/2026/wta-women/,"115,000 $",0,https://www.tennisexplorer.com/limoges/2026/wta-women/,200,0,,
+ITF,WTA,2026,Punta Cana 2 ITF,07.12.2026,/punta-cana-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/punta-cana-2-itf/2026/wta-women/,200,20,2026-12-08,2026-12-09
+ITF,WTA,2026,Singapur 8 ITF,07.12.2026,/singapur-8-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/singapur-8-itf/2026/wta-women/,200,25,2026-12-08,2026-12-10
+ITF,WTA,2026,Weston 3 ITF,07.12.2026,/weston-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/weston-3-itf/2026/wta-women/,200,20,2026-12-08,2026-12-10
+ITF,WTA,2026,Sharm El Sheikh 25 ITF,07.12.2026,/sharm-el-sheikh-25-itf/2026/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-25-itf/2026/wta-women/,200,20,2026-12-09,2026-12-09
+ITF,WTA,2026,Antalya 37 ITF,07.12.2026,/antalya-37-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-37-itf/2026/wta-women/,200,21,2026-12-08,2026-12-10
+ITF,WTA,2026,Hamilton (NZ) ITF,07.12.2026,/hamilton-nz-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hamilton-nz-itf/2026/wta-women/,200,24,2026-12-07,2026-12-10
+ITF,WTA,2026,Hua Hin 6 ITF,07.12.2026,/hua-hin-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hua-hin-6-itf/2026/wta-women/,200,26,2026-12-07,2026-12-10
+ITF,WTA,2026,Lima 13 ITF,07.12.2026,/lima-13-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-13-itf/2026/wta-women/,200,18,2026-12-08,2026-12-09
+ITF,WTA,2026,Mogi Das Cruzes ITF,07.12.2026,/mogi-das-cruzes-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogi-das-cruzes-itf/2026/wta-women/,200,19,2026-12-08,2026-12-09
+ITF,WTA,2026,Monastir 62 ITF,07.12.2026,/monastir-62-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-62-itf/2026/wta-women/,200,20,2026-12-08,2026-12-09
+Other (not in round one),WTA,2026,World TeamTennis,02.12.2026,/world-teamtennis/2026/wta-women/,-,9,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,200,9,2026-12-02,2026-12-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Quito WTA,30.11.2026,/quito-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/quito-wta/2026/wta-women/,200,31,2026-11-30,2026-12-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Angers,30.11.2026,/angers/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/angers/2026/wta-women/,200,31,2026-11-30,2026-12-06
+ITF,WTA,2026,Heraklion 13 ITF,30.11.2026,/heraklion-13-itf/2026/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-13-itf/2026/wta-women/,200,47,2026-11-30,2026-12-06
+ITF,WTA,2026,Punta Cana ITF,30.11.2026,/punta-cana-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/punta-cana-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Selva Gardena ITF,30.11.2026,/selva-gardena-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2026/wta-women/,200,31,2026-11-30,2026-12-05
+ITF,WTA,2026,Boca Raton 5 ITF,30.11.2026,/boca-raton-5-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-5-itf/2026/wta-women/,200,31,2026-12-02,2026-12-06
+ITF,WTA,2026,Antalya 36 ITF,30.11.2026,/antalya-36-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Gurugram 2 ITF,30.11.2026,/gurugram-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-2-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Lima 11 ITF,30.11.2026,/lima-11-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-11-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Lousada 2 ITF,30.11.2026,/lousada-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Melilla ITF,30.11.2026,/melilla-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Monastir 61 ITF,30.11.2026,/monastir-61-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-61-itf/2026/wta-women/,200,31,2026-12-01,2026-12-06
+ITF,WTA,2026,Sharm El Sheikh 24 ITF,30.11.2026,/sharm-el-sheikh-24-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-24-itf/2026/wta-women/,200,31,2026-12-02,2026-12-06
+ITF,WTA,2026,Trnava 8 ITF,24.11.2026,/trnava-8-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-8-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Buenos Aires WTA,23.11.2026,/buenos-aires-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2026/wta-women/,200,31,2026-11-23,2026-11-29
+ITF,WTA,2026,Florianopolis 3 ITF,23.11.2026,/florianopolis-3-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/florianopolis-3-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Ortisei ITF,23.11.2026,/ortisei-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2026/wta-women/,200,31,2026-11-23,2026-11-28
+ITF,WTA,2026,Heraklion 12 ITF,23.11.2026,/heraklion-12-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-12-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Antalya 35 ITF,23.11.2026,/antalya-35-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Kolkata ITF,23.11.2026,/kolkata-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kolkata-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Lousada ITF,23.11.2026,/lousada-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Monastir 60 ITF,23.11.2026,/monastir-60-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-60-itf/2026/wta-women/,200,31,2026-11-24,2026-11-29
+ITF,WTA,2026,Sharm El Sheikh 23 ITF,23.11.2026,/sharm-el-sheikh-23-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-23-itf/2026/wta-women/,200,31,2026-11-25,2026-11-29
+ITF,WTA,2026,Orlando 7 ITF,18.11.2026,/orlando-7-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/orlando-7-itf/2026/wta-women/,200,31,2026-11-19,2026-11-22
+ITF,WTA,2026,Sydney 5 ITF,17.11.2026,/sydney-5-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sydney-5-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Colina WTA,16.11.2026,/colina-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/colina-wta/2026/wta-women/,200,31,2026-11-16,2026-11-22
+ITF,WTA,2026,Trnava 5 ITF,16.11.2026,/trnava-5-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-5-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Funchal ITF,16.11.2026,/funchal-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/funchal-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Heraklion 11 ITF,16.11.2026,/heraklion-11-itf/2026/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-11-itf/2026/wta-women/,200,47,2026-11-16,2026-11-22
+ITF,WTA,2026,Sao Paulo 6 ITF,16.11.2026,/sao-paulo-6-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sao-paulo-6-itf/2026/wta-women/,200,31,2026-11-16,2026-11-22
+ITF,WTA,2026,Alcala de Henares ITF,16.11.2026,/alcala-de-henares-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alcala-de-henares-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Antalya 50 ITF,16.11.2026,/antalya-50-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Monastir 59 ITF,16.11.2026,/monastir-59-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-59-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Paris 2 ITF,16.11.2026,/paris-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/paris-2-itf/2026/wta-women/,200,31,2026-11-17,2026-11-22
+ITF,WTA,2026,Sharm El Sheikh 22 ITF,16.11.2026,/sharm-el-sheikh-22-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-22-itf/2026/wta-women/,200,31,2026-11-18,2026-11-22
+ITF,WTA,2026,Brisbane ITF,10.11.2026,/brisbane-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Antalya 33 ITF,10.11.2026,/antalya-33-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Monastir 58 ITF,10.11.2026,/monastir-58-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-58-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Sopo WTA,09.11.2026,/sopo-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/sopo-wta/2026/wta-women/,200,31,2026-11-09,2026-11-14
+ITF,WTA,2026,Chihuahua ITF,09.11.2026,/chihuahua-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-itf/2026/wta-women/,200,31,2026-11-10,2026-11-14
+ITF,WTA,2026,Yokohama ITF,09.11.2026,/yokohama-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yokohama-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Heraklion 10 ITF,09.11.2026,/heraklion-10-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-10-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Weston 2 ITF,09.11.2026,/weston-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/weston-2-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Lincoln ITF,09.11.2026,/lincoln-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lincoln-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Maanshan 8 ITF,09.11.2026,/maanshan-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-8-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Nules ITF,09.11.2026,/nules-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nules-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Paris ITF,09.11.2026,/paris-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/paris-itf/2026/wta-women/,200,31,2026-11-10,2026-11-15
+ITF,WTA,2026,Sharm El Sheikh 21 ITF,09.11.2026,/sharm-el-sheikh-21-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-21-itf/2026/wta-women/,200,31,2026-11-11,2026-11-15
+ITF,WTA,2026,Orlando 3 ITF,04.11.2026,/orlando-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/orlando-3-itf/2026/wta-women/,200,31,2026-11-04,2026-11-08
+ITF,WTA,2026,Sharm El Sheikh 20 ITF,04.11.2026,/sharm-el-sheikh-20-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-20-itf/2026/wta-women/,200,31,2026-11-04,2026-11-08
+ITF,WTA,2026,Maanshan 7 ITF,03.11.2026,/maanshan-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-7-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Cali,02.11.2026,/cali/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/cali/2026/wta-women/,200,31,2026-11-02,2026-11-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Luanda,02.11.2026,/luanda/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/luanda/2026/wta-women/,200,31,2026-11-02,2026-11-08
+ITF,WTA,2026,Incheon ITF,02.11.2026,/incheon-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/incheon-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Petange 2 ITF,02.11.2026,/petange-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Heraklion 9 ITF,02.11.2026,/heraklion-9-itf/2026/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-9-itf/2026/wta-women/,200,47,2026-11-02,2026-11-08
+ITF,WTA,2026,Huamantla 6 ITF,02.11.2026,/huamantla-6-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/huamantla-6-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Hamamatsu ITF,02.11.2026,/hamamatsu-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/hamamatsu-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Lagos 4 ITF,02.11.2026,/lagos-4-itf/2026/wta-women/,"30,000 $",0,https://www.tennisexplorer.com/lagos-4-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Liberec ITF,02.11.2026,/liberec-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/liberec-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Antalya 32 ITF,02.11.2026,/antalya-32-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Hilton Head Island ITF,02.11.2026,/hilton-head-island-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Monastir 57 ITF,02.11.2026,/monastir-57-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-57-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Neuquén 2 ITF,02.11.2026,/neuquen-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/neuquen-2-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+ITF,WTA,2026,Szabolcsveresmart ITF,02.11.2026,/szabolcsveresmart-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/szabolcsveresmart-itf/2026/wta-women/,200,31,2026-11-03,2026-11-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Queretaro,27.10.2026,/queretaro/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/queretaro/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Poitiers ITF,27.10.2026,/poitiers-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Istanbul ITF,27.10.2026,/istanbul-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Norman ITF,27.10.2026,/norman-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/norman-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Sydney 4 ITF,27.10.2026,/sydney-4-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sydney-4-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Curitiba,26.10.2026,/curitiba/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/curitiba/2026/wta-women/,200,31,2026-10-26,2026-11-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Courmayeur WTA,26.10.2026,/courmayeur-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/courmayeur-wta/2026/wta-women/,200,31,2026-10-26,2026-11-01
+ITF,WTA,2026,New Braunfels ITF,26.10.2026,/new-braunfels-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/new-braunfels-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Glasgow 2 ITF,26.10.2026,/glasgow-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/glasgow-2-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Toronto ITF,26.10.2026,/toronto-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/toronto-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Morelia ITF,26.10.2026,/morelia-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/morelia-itf/2026/wta-women/,200,31,2026-10-27,2026-10-31
+ITF,WTA,2026,Huamantla 5 ITF,26.10.2026,/huamantla-5-itf/2026/wta-women/,"30,000 $",0,https://www.tennisexplorer.com/huamantla-5-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Kunshan ITF,26.10.2026,/kunshan-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kunshan-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,La Marsa ITF,26.10.2026,/la-marsa-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/la-marsa-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Lagos 3 ITF,26.10.2026,/lagos-3-itf/2026/wta-women/,"30,000 $",0,https://www.tennisexplorer.com/lagos-3-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Essen ITF,26.10.2026,/essen-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/essen-itf/2026/wta-women/,200,31,2026-10-26,2026-10-31
+ITF,WTA,2026,Monastir 56 ITF,26.10.2026,/monastir-56-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-56-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Neuquén ITF,26.10.2026,/neuquen-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/neuquen-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Sharm El Sheikh 19 ITF,26.10.2026,/sharm-el-sheikh-19-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-19-itf/2026/wta-women/,200,31,2026-10-28,2026-11-01
+ITF,WTA,2026,Singapore 5 ITF,26.10.2026,/singapore-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-5-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Sumter 2 ITF,26.10.2026,/sumter-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sumter-2-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Taby ITF,26.10.2026,/taby-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/taby-itf/2026/wta-women/,200,31,2026-10-27,2026-11-01
+ITF,WTA,2026,Wrexham ITF,20.10.2026,/wrexham-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wrexham-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Sydney 3 ITF,20.10.2026,/sydney-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sydney-3-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Bol 15 ITF,20.10.2026,/bol-15-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-15-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Singapore ITF,20.10.2026,/singapore-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Saguenay ITF,19.10.2026,/saguenay-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saguenay-itf/2026/wta-women/,200,31,2026-10-19,2026-10-25
+ITF,WTA,2026,Austin ITF,19.10.2026,/austin-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/austin-itf/2026/wta-women/,200,31,2026-10-19,2026-10-24
+ITF,WTA,2026,Cherbourg-en-Cotentin ITF,19.10.2026,/cherbourg-en-cotentin-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Bakersfield ITF,19.10.2026,/bakersfield-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bakersfield-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Loule ITF,19.10.2026,/loule-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/loule-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Monastir 55 ITF,19.10.2026,/monastir-55-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-55-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Qian Daohu ITF,19.10.2026,/qian-daohu-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/qian-daohu-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Santa Margherita Di Pula 15 ITF,19.10.2026,/santa-margherita-di-pula-15-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-15-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Joao Pessoa ITF,19.10.2026,/joao-pessoa-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/joao-pessoa-itf/2026/wta-women/,200,31,2026-10-20,2026-10-25
+ITF,WTA,2026,Karlovy Vary ITF,19.10.2026,/karlovy-vary-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/karlovy-vary-itf/2026/wta-women/,200,31,2026-10-19,2026-10-24
+ITF,WTA,2026,Sharm El Sheikh 18 ITF,19.10.2026,/sharm-el-sheikh-18-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-18-itf/2026/wta-women/,200,31,2026-10-21,2026-10-25
+ITF,WTA,2026,Villena ITF,19.10.2026,/villena-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2026/wta-women/,200,31,2026-10-19,2026-10-24
+ITF,WTA,2026,Edmond ITF,13.10.2026,/edmond-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/edmond-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Stara Zagora ITF,13.10.2026,/stara-zagora-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/stara-zagora-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Redding ITF,13.10.2026,/redding-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/redding-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Islamabad 2 ITF,13.10.2026,/islamabad-2-itf/2026/wta-women/,"15,000 $",31,https://www.tennisexplorer.com/islamabad-2-itf/2026/wta-women/,200,30,2026-10-13,2026-10-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Lisbon,12.10.2026,/lisbon/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/lisbon/2026/wta-women/,200,31,2026-10-12,2026-10-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Mallorca WTA,12.10.2026,/mallorca-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/mallorca-wta/2026/wta-women/,200,31,2026-10-12,2026-10-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Rovereto,12.10.2026,/rovereto/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/rovereto/2026/wta-women/,200,31,2026-10-12,2026-10-18
+ITF,WTA,2026,Quebec City ITF,12.10.2026,/quebec-city-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/quebec-city-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Birmingham 2 ITF,12.10.2026,/birmingham-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/birmingham-2-itf/2026/wta-women/,200,31,2026-10-13,2026-10-17
+ITF,WTA,2026,Heraklion 8 ITF,12.10.2026,/heraklion-8-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Monastir 54 ITF,12.10.2026,/monastir-54-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-54-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Santa Margherita Di Pula 14 ITF,12.10.2026,/santa-margherita-di-pula-14-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-14-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Bol 12 ITF,12.10.2026,/bol-12-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-12-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Chisinau 2 ITF,12.10.2026,/chisinau-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chisinau-2-itf/2026/wta-women/,200,31,2026-10-14,2026-10-18
+ITF,WTA,2026,Maceió ITF,12.10.2026,/maceio-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maceio-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Sharm El Sheikh 17 ITF,12.10.2026,/sharm-el-sheikh-17-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2026/wta-women/,200,31,2026-10-14,2026-10-18
+ITF,WTA,2026,Shenzhen ITF,12.10.2026,/shenzhen-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shenzhen-itf/2026/wta-women/,200,31,2026-10-13,2026-10-18
+ITF,WTA,2026,Wagga Wagga 2 ITF,07.10.2026,/wagga-wagga-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wagga-wagga-2-itf/2026/wta-women/,200,31,2026-10-07,2026-10-11
+ITF,WTA,2026,Las Vegas ITF,06.10.2026,/las-vegas-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/las-vegas-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Islamabad ITF,06.10.2026,/islamabad-itf/2026/wta-women/,"15,000 $",30,https://www.tennisexplorer.com/islamabad-itf/2026/wta-women/,200,29,2026-10-06,2026-10-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Samsun,05.10.2026,/samsun/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/samsun/2026/wta-women/,200,31,2026-10-05,2026-10-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Suzhou,05.10.2026,/suzhou/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/suzhou/2026/wta-women/,200,31,2026-10-05,2026-10-11
+ITF,WTA,2026,Burgas ITF,05.10.2026,/burgas-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/burgas-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Heraklion 20 ITF,05.10.2026,/heraklion-20-itf/2026/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-20-itf/2026/wta-women/,200,47,2026-10-05,2026-10-11
+ITF,WTA,2026,Lexington 2 ITF,05.10.2026,/lexington-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lexington-2-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Lagos (Port.) ITF,05.10.2026,/lagos-port-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/lagos-port-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Monastir 53 ITF,05.10.2026,/monastir-53-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-53-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Santa Margherita Di Pula 13 ITF,05.10.2026,/santa-margherita-di-pula-13-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-13-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Sevilla ITF,05.10.2026,/sevilla-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2026/wta-women/,200,31,2026-10-05,2026-10-10
+ITF,WTA,2026,Villeneuve d'Ascq ITF,05.10.2026,/villeneuve-d-ascq-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/villeneuve-d-ascq-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Chisinau ITF,05.10.2026,/chisinau-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chisinau-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Cipolletti ITF,05.10.2026,/cipolletti-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cipolletti-itf/2026/wta-women/,200,31,2026-10-05,2026-10-11
+ITF,WTA,2026,Maanshan 12 ITF,05.10.2026,/maanshan-12-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-12-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Sharm El Sheikh 16 ITF,05.10.2026,/sharm-el-sheikh-16-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2026/wta-women/,200,31,2026-10-07,2026-10-11
+ITF,WTA,2026,Szekesfehervar ITF,05.10.2026,/szekesfehervar-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/szekesfehervar-itf/2026/wta-women/,200,31,2026-10-06,2026-10-11
+ITF,WTA,2026,Templeton ITF,29.09.2026,/templeton-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/templeton-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Quinta do Lago ITF,29.09.2026,/quinta-do-lago-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/quinta-do-lago-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Wagga Wagga ITF,29.09.2026,/wagga-wagga-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wagga-wagga-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Monastir 52 ITF,29.09.2026,/monastir-52-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Trelew ITF,29.09.2026,/trelew-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trelew-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Adana,28.09.2026,/adana/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/adana/2026/wta-women/,200,31,2026-09-28,2026-10-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Jingshan,28.09.2026,/jingshan/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/jingshan/2026/wta-women/,200,31,2026-09-28,2026-10-04
+ITF,WTA,2026,Baza ITF,28.09.2026,/baza-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/baza-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Reims ITF,28.09.2026,/reims-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/reims-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Maanshan 11 ITF,28.09.2026,/maanshan-11-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-11-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Nashville ITF,28.09.2026,/nashville-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nashville-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+ITF,WTA,2026,Sharm El Sheikh 15 ITF,28.09.2026,/sharm-el-sheikh-15-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2026/wta-women/,200,31,2026-09-30,2026-10-04
+ITF,WTA,2026,Varna ITF,28.09.2026,/varna-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varna-itf/2026/wta-women/,200,31,2026-09-29,2026-10-04
+Other (not in round one),WTA,2026,Asian Games,27.09.2026,/asian-games/2026/wta-women/,"100,000 $",30,https://www.tennisexplorer.com/asian-games/2026/wta-women/,200,29,2026-09-27,2026-10-02
+ITF,WTA,2026,Berkeley ITF,22.09.2026,/berkeley-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Ankara,21.09.2026,/ankara/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/ankara/2026/wta-women/,200,31,2026-09-21,2026-09-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Porto WTA,21.09.2026,/porto-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/porto-wta/2026/wta-women/,200,31,2026-09-21,2026-09-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Tolentino,21.09.2026,/tolentino/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/tolentino/2026/wta-women/,200,31,2026-09-21,2026-09-27
+ITF,WTA,2026,Nanao ITF,21.09.2026,/nanao-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nanao-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Plovdiv ITF,21.09.2026,/plovdiv-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/plovdiv-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Yecla ITF,21.09.2026,/yecla-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yecla-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Santa Margherita Di Pula 12 ITF,21.09.2026,/santa-margherita-di-pula-12-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-12-itf/2026/wta-women/,200,31,2026-09-23,2026-09-27
+ITF,WTA,2026,Sharm El Sheikh 14 ITF,21.09.2026,/sharm-el-sheikh-14-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2026/wta-women/,200,31,2026-09-23,2026-09-27
+ITF,WTA,2026,Belem ITF,21.09.2026,/belem-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/belem-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Constanta ITF,21.09.2026,/constanta-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/constanta-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Maanshan 10 ITF,21.09.2026,/maanshan-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-10-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Monastir 51 ITF,21.09.2026,/monastir-51-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2026/wta-women/,200,31,2026-09-22,2026-09-27
+ITF,WTA,2026,Kyoto ITF,15.09.2026,/kyoto-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kyoto-itf/2026/wta-women/,200,31,2026-09-15,2026-09-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Caldas da Rainha,14.09.2026,/caldas-da-rainha/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/caldas-da-rainha/2026/wta-women/,200,31,2026-09-14,2026-09-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Ljubljana WTA,14.09.2026,/ljubljana-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/ljubljana-wta/2026/wta-women/,200,31,2026-09-14,2026-09-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Valencia WTA,14.09.2026,/valencia-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/valencia-wta/2026/wta-women/,200,31,2026-09-14,2026-09-20
+ITF,WTA,2026,Le Neubourg ITF,14.09.2026,/le-neubourg-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2026/wta-women/,200,31,2026-09-15,2026-09-20
+ITF,WTA,2026,Pazardzhik ITF,14.09.2026,/pazardzhik-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pazardzhik-itf/2026/wta-women/,200,31,2026-09-14,2026-09-19
+ITF,WTA,2026,Hurghada 11 ITF,14.09.2026,/hurghada-11-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/hurghada-11-itf/2026/wta-women/,200,31,2026-09-16,2026-09-20
+ITF,WTA,2026,Nakhon Pathom 4 ITF,14.09.2026,/nakhon-pathom-4-itf/2026/wta-women/,"30,000 $",0,https://www.tennisexplorer.com/nakhon-pathom-4-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Shenyang ITF,14.09.2026,/shenyang-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/shenyang-itf/2026/wta-women/,200,31,2026-09-15,2026-09-20
+ITF,WTA,2026,Santa Margherita Di Pula 11 ITF,14.09.2026,/santa-margherita-di-pula-11-itf/2026/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-11-itf/2026/wta-women/,200,31,2026-09-16,2026-09-20
+ITF,WTA,2026,Ceuta ITF,14.09.2026,/ceuta-itf/2026/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/ceuta-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Monastir 50 ITF,14.09.2026,/monastir-50-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2026/wta-women/,200,31,2026-09-16,2026-09-20
+ITF,WTA,2026,Sao Luis do Maranhao ITF,14.09.2026,/sao-luis-do-maranhao-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-luis-do-maranhao-itf/2026/wta-women/,200,31,2026-09-15,2026-09-20
+ITF,WTA,2026,Monastir 49 ITF,08.09.2026,/monastir-49-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Pilar ITF,08.09.2026,/pilar-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pilar-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Yeongwol 2 ITF,08.09.2026,/yeongwol-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-2-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Antalya 5 WTA,07.09.2026,/antalya-5-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-5-wta/2026/wta-women/,200,31,2026-09-07,2026-09-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Barranquilla,07.09.2026,/barranquilla/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/barranquilla/2026/wta-women/,200,31,2026-09-07,2026-09-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Montreux WTA,07.09.2026,/montreux-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montreux-wta/2026/wta-women/,200,31,2026-09-07,2026-09-13
+ITF,WTA,2026,Evora ITF,07.09.2026,/evora-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/evora-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Guiyang ITF,07.09.2026,/guiyang-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guiyang-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Reus ITF,07.09.2026,/reus-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/reus-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Campulung ITF,07.09.2026,/campulung-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/campulung-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Dijon 2 ITF,07.09.2026,/dijon-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2026/wta-women/,200,31,2026-09-08,2026-09-12
+ITF,WTA,2026,Hurghada 10 ITF,07.09.2026,/hurghada-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-10-itf/2026/wta-women/,200,31,2026-09-09,2026-09-13
+ITF,WTA,2026,Radom ITF,07.09.2026,/radom-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/radom-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Viserba ITF,07.09.2026,/viserba-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/viserba-itf/2026/wta-women/,200,31,2026-09-08,2026-09-13
+ITF,WTA,2026,Tianjin 5 ITF,01.09.2026,/tianjin-5-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/tianjin-5-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Kursumlijska Banja 17 ITF,01.09.2026,/kursumlijska-banja-17-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-17-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Yeongwol ITF,01.09.2026,/yeongwol-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Leiria ITF,31.08.2026,/leiria-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/leiria-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Saint Palais sur Mer ITF,31.08.2026,/saint-palais-sur-mer-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Badalona ITF,31.08.2026,/badalona-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/badalona-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Brasov 3 ITF,31.08.2026,/brasov-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-3-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Cap d'Agde ITF,31.08.2026,/cap-d-agde-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cap-d-agde-itf/2026/wta-women/,200,31,2026-09-01,2026-09-05
+ITF,WTA,2026,Fiano Romano ITF,31.08.2026,/fiano-romano-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fiano-romano-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Grodzisk Mazowiecki ITF,31.08.2026,/grodzisk-mazowiecki-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Haren ITF,31.08.2026,/haren-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/haren-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Hurghada 9 ITF,31.08.2026,/hurghada-9-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-9-itf/2026/wta-women/,200,31,2026-09-02,2026-09-06
+ITF,WTA,2026,Lujan ITF,31.08.2026,/lujan-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lujan-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Monastir 48 ITF,31.08.2026,/monastir-48-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Pécs ITF,31.08.2026,/pecs-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pecs-itf/2026/wta-women/,200,31,2026-09-01,2026-09-06
+ITF,WTA,2026,Porto Velho ITF,31.08.2026,/porto-velho-itf/2026/wta-women/,"15,000 $",25,https://www.tennisexplorer.com/porto-velho-itf/2026/wta-women/,200,24,2026-09-01,2026-09-06
+ITF,WTA,2026,Bytom ITF,26.08.2026,/bytom-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bytom-itf/2026/wta-women/,200,31,2026-08-26,2026-08-30
+ITF,WTA,2026,Barueri ITF,25.08.2026,/barueri-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/barueri-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Verbier 2 ITF,25.08.2026,/verbier-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/verbier-2-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Brasov 2 ITF,25.08.2026,/brasov-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-2-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Monastir 47 ITF,25.08.2026,/monastir-47-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Torello ITF,25.08.2026,/torello-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/torello-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Kursumlijska Banja 16 ITF,24.08.2026,/kursumlijska-banja-16-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-16-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Oldenzaal ITF,24.08.2026,/oldenzaal-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+ITF,WTA,2026,Trieste ITF,24.08.2026,/trieste-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/trieste-itf/2026/wta-women/,200,31,2026-08-24,2026-08-29
+ITF,WTA,2026,Hurghada 8 ITF,24.08.2026,/hurghada-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-8-itf/2026/wta-women/,200,31,2026-08-26,2026-08-30
+ITF,WTA,2026,Tianjin 4 ITF,24.08.2026,/tianjin-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-4-itf/2026/wta-women/,200,31,2026-08-25,2026-08-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Philadelphia WTA,23.08.2026,/philadelphia-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/philadelphia-wta/2026/wta-women/,200,31,2026-08-23,2026-08-29
+ITF,WTA,2026,Kursumlijska Banja 15 ITF,18.08.2026,/kursumlijska-banja-15-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-15-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Bistrita ITF,18.08.2026,/bistrita-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bistrita-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Erwitte ITF,18.08.2026,/erwitte-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Verbier ITF,18.08.2026,/verbier-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/verbier-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Campos Do Jordao ITF,18.08.2026,/campos-do-jordao-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/campos-do-jordao-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Logrono ITF,18.08.2026,/logrono-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/logrono-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Tianjin 3 ITF,18.08.2026,/tianjin-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-3-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Wanfercee-Baulet ITF,18.08.2026,/wanfercee-baulet-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2026/wta-women/,200,31,2026-08-18,2026-08-23
+ITF,WTA,2026,Prague 4 ITF,17.08.2026,/prague-4-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/prague-4-itf/2026/wta-women/,200,31,2026-08-17,2026-08-22
+ITF,WTA,2026,Kraków ITF,17.08.2026,/krakow-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/krakow-itf/2026/wta-women/,200,31,2026-08-17,2026-08-22
+ITF,WTA,2026,Kursumlijska Banja 14 ITF,10.08.2026,/kursumlijska-banja-14-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-14-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Hamburg 4 ITF,10.08.2026,/hamburg-4-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/hamburg-4-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Aldershot 2 ITF,10.08.2026,/aldershot-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/aldershot-2-itf/2026/wta-women/,200,31,2026-08-11,2026-08-15
+ITF,WTA,2026,Bydgoszcz ITF,10.08.2026,/bydgoszcz-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2026/wta-women/,200,31,2026-08-12,2026-08-16
+ITF,WTA,2026,Vigo ITF,10.08.2026,/vigo-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/vigo-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Astana 15 ITF,10.08.2026,/astana-15-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-15-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Bucharest 6 ITF,10.08.2026,/bucharest-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-6-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Campos Do Jordao 2 ITF,10.08.2026,/campos-do-jordao-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/campos-do-jordao-2-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Tianjin 2 ITF,10.08.2026,/tianjin-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-2-itf/2026/wta-women/,200,31,2026-08-11,2026-08-16
+ITF,WTA,2026,Leipzig ITF,04.08.2026,/leipzig-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/leipzig-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Chacabuco ITF,04.08.2026,/chacabuco-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/chacabuco-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Roehampton 2 ITF,04.08.2026,/roehampton-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/roehampton-2-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Astana 10 ITF,04.08.2026,/astana-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-10-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Tianjin ITF,04.08.2026,/tianjin-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Landisville 2 ITF,03.08.2026,/landisville-2-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Warsaw 2 WTA,03.08.2026,/warsaw-2-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/warsaw-2-wta/2026/wta-women/,200,31,2026-08-03,2026-08-08
+ITF,WTA,2026,Koksijde ITF,03.08.2026,/koksijde-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Ourense ITF,03.08.2026,/ourense-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/ourense-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Southaven ITF,03.08.2026,/southaven-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/southaven-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Hameenlinna ITF,03.08.2026,/hameenlinna-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hameenlinna-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Kursumlijska Banja 13 ITF,03.08.2026,/kursumlijska-banja-13-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-13-itf/2026/wta-women/,200,31,2026-08-04,2026-08-09
+ITF,WTA,2026,Maspalomas ITF,28.07.2026,/maspalomas-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/maspalomas-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Hechingen ITF,28.07.2026,/hechingen-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hechingen-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Knokke ITF,28.07.2026,/knokke-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/knokke-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Aldershot ITF,28.07.2026,/aldershot-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/aldershot-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Bielsko Biala ITF,28.07.2026,/bielsko-biala-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bielsko-biala-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Huamantla 4 ITF,28.07.2026,/huamantla-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-4-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Kursumlijska Banja 12 ITF,28.07.2026,/kursumlijska-banja-12-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-12-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Targu Mures,27.07.2026,/targu-mures/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/targu-mures/2026/wta-women/,200,31,2026-07-27,2026-08-02
+ITF,WTA,2026,Lexington ITF,27.07.2026,/lexington-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lexington-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Dublin ITF,27.07.2026,/dublin-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/dublin-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Florence (USA) ITF,27.07.2026,/florence-usa-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/florence-usa-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Pergamino ITF,27.07.2026,/pergamino-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/pergamino-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Astana 8 ITF,27.07.2026,/astana-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-8-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Brisbane 8 ITF,27.07.2026,/brisbane-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brisbane-8-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Rogaska Slatina ITF,27.07.2026,/rogaska-slatina-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rogaska-slatina-itf/2026/wta-women/,200,31,2026-07-28,2026-08-02
+ITF,WTA,2026,Savitaipale ITF,27.07.2026,/savitaipale-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2026/wta-women/,200,31,2026-07-29,2026-08-02
+ITF,WTA,2026,Evansville ITF,22.07.2026,/evansville-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/evansville-itf/2026/wta-women/,200,31,2026-07-22,2026-07-26
+ITF,WTA,2026,Cordenons 2 ITF,21.07.2026,/cordenons-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2026/wta-women/,200,31,2026-07-21,2026-07-25
+ITF,WTA,2026,Brisbane 7 ITF,21.07.2026,/brisbane-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brisbane-7-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Amstetten ITF,20.07.2026,/amstetten-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/amstetten-itf/2026/wta-women/,200,31,2026-07-20,2026-07-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Palermo,20.07.2026,/palermo/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/palermo/2026/wta-women/,200,31,2026-07-20,2026-07-26
+ITF,WTA,2026,Vacaria ITF,20.07.2026,/vacaria-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vacaria-itf/2026/wta-women/,200,31,2026-07-22,2026-07-26
+ITF,WTA,2026,Horb ITF,20.07.2026,/horb-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/horb-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Gentofte ITF,20.07.2026,/gentofte-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/gentofte-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Santa Fe 2 ITF,20.07.2026,/santa-fe-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-fe-2-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Saskatoon ITF,20.07.2026,/saskatoon-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/saskatoon-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Cluj-Napoca ITF,20.07.2026,/cluj-napoca-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cluj-napoca-itf/2026/wta-women/,200,31,2026-07-22,2026-07-26
+ITF,WTA,2026,Gran Canaria ITF,20.07.2026,/gran-canaria-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gran-canaria-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Huamantla 3 ITF,20.07.2026,/huamantla-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-3-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Kursumlijska Banja 11 ITF,20.07.2026,/kursumlijska-banja-11-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-11-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Nogent-sur-Marne ITF,20.07.2026,/nogent-sur-marne-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nogent-sur-marne-itf/2026/wta-women/,200,31,2026-07-21,2026-07-26
+ITF,WTA,2026,Luan 4 ITF,14.07.2026,/luan-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-4-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Istanbul 10 ITF,13.07.2026,/istanbul-10-itf/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/istanbul-10-itf/2026/wta-women/,200,31,2026-07-13,2026-07-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Kitzbühel WTA,13.07.2026,/kitzbuehel-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/kitzbuehel-wta/2026/wta-women/,200,31,2026-07-13,2026-07-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Rome 2 WTA,13.07.2026,/rome-2-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/rome-2-wta/2026/wta-women/,200,31,2026-07-13,2026-07-19
+ITF,WTA,2026,Granby ITF,13.07.2026,/granby-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/granby-itf/2026/wta-women/,200,31,2026-07-13,2026-07-19
+ITF,WTA,2026,Olomouc ITF,13.07.2026,/olomouc-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/olomouc-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Vitoria-Gasteiz ITF,13.07.2026,/vitoria-gasteiz-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2026/wta-women/,200,31,2026-07-15,2026-07-19
+ITF,WTA,2026,Darmstadt ITF,13.07.2026,/darmstadt-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/darmstadt-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Nottingham 3 ITF,13.07.2026,/nottingham-3-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nottingham-3-itf/2026/wta-women/,200,31,2026-07-14,2026-07-18
+ITF,WTA,2026,Dallas 2 ITF,13.07.2026,/dallas-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/dallas-2-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Sao Paulo 4 ITF,13.07.2026,/sao-paulo-4-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sao-paulo-4-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Turin ITF,13.07.2026,/turin-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/turin-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Astana 7 ITF,13.07.2026,/astana-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-7-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Brisbane 6 ITF,13.07.2026,/brisbane-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brisbane-6-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Hillcrest 3 ITF,13.07.2026,/hillcrest-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-3-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Krsko ITF,13.07.2026,/krsko-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krsko-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Kursumlijska Banja 10 ITF,13.07.2026,/kursumlijska-banja-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-10-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Monastir 44 ITF,13.07.2026,/monastir-44-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2026/wta-women/,200,31,2026-07-14,2026-07-19
+ITF,WTA,2026,Aschaffenburg ITF,07.07.2026,/aschaffenburg-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/aschaffenburg-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Columbus ITF,07.07.2026,/columbus-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/columbus-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Bastad WTA,06.07.2026,/bastad-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2026/wta-women/,200,31,2026-07-06,2026-07-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Contrexeville WTA,06.07.2026,/contrexeville-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/contrexeville-wta/2026/wta-women/,200,31,2026-07-06,2026-07-12
+ITF,WTA,2026,Haag 2 ITF,06.07.2026,/haag-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/haag-2-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Corroios-Seixal ITF,06.07.2026,/corroios-seixal-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/corroios-seixal-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Buzau ITF,06.07.2026,/buzau-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/buzau-itf/2026/wta-women/,200,31,2026-07-06,2026-07-11
+ITF,WTA,2026,Don Benito ITF,06.07.2026,/don-benito-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Hillcrest 2 ITF,06.07.2026,/hillcrest-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/hillcrest-2-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Astana 14 ITF,06.07.2026,/astana-14-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Kursumlijska Banja 9 ITF,06.07.2026,/kursumlijska-banja-9-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-9-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Luan 2 ITF,06.07.2026,/luan-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-2-itf/2026/wta-women/,200,31,2026-07-08,2026-07-12
+ITF,WTA,2026,Monastir 43 ITF,06.07.2026,/monastir-43-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Rancho Santa Fe ITF,06.07.2026,/rancho-santa-fe-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Rio Claro ITF,06.07.2026,/rio-claro-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rio-claro-itf/2026/wta-women/,200,31,2026-07-07,2026-07-12
+ITF,WTA,2026,Cary ITF,30.06.2026,/cary-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/cary-itf/2026/wta-women/,200,31,2026-06-30,2026-07-06
+ITF,WTA,2026,Elvas ITF,29.06.2026,/elvas-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/elvas-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Vaihingen ITF,29.06.2026,/vaihingen-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/vaihingen-itf/2026/wta-women/,200,31,2026-07-01,2026-07-05
+ITF,WTA,2026,Aix-les-Bains ITF,29.06.2026,/aix-les-bains-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/aix-les-bains-itf/2026/wta-women/,200,31,2026-06-29,2026-07-05
+ITF,WTA,2026,Amstelveen ITF,29.06.2026,/amstelveen-itf/2026/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/amstelveen-itf/2026/wta-women/,200,47,2026-06-29,2026-07-05
+ITF,WTA,2026,Getxo ITF,29.06.2026,/getxo-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/getxo-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Hillcrest ITF,29.06.2026,/hillcrest-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Kayseri 7 ITF,29.06.2026,/kayseri-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-7-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Kursumlijska Banja 8 ITF,29.06.2026,/kursumlijska-banja-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-8-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Maanshan 6 ITF,29.06.2026,/maanshan-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-6-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Mogyorod ITF,29.06.2026,/mogyorod-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogyorod-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,Monastir 42 ITF,29.06.2026,/monastir-42-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2026/wta-women/,200,31,2026-06-30,2026-07-05
+ITF,WTA,2026,San Diego ITF,29.06.2026,/san-diego-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-itf/2026/wta-women/,200,31,2026-07-01,2026-07-05
+WTA 125/Challenger,WTA,2026,Boodles Tennis Challenge,26.06.2026,/boodles-tennis-challenge/2026/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/boodles-tennis-challenge/2026/wta-women/,200,1,2026-06-26,2026-06-26
+ITF,WTA,2026,Sapporo 2 ITF,24.06.2026,/sapporo-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-2-itf/2026/wta-women/,200,31,2026-06-24,2026-06-28
+ITF,WTA,2026,Gdansk ITF,23.06.2026,/gdansk-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/gdansk-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Rome ITF,23.06.2026,/rome-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/rome-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Taipei 3 ITF,23.06.2026,/taipei-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/taipei-3-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Alkmaar ITF,23.06.2026,/alkmaar-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Asuncion ITF,23.06.2026,/asuncion-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/asuncion-itf/2026/wta-women/,200,31,2026-06-23,2026-06-27
+ITF,WTA,2026,Claremont ITF,23.06.2026,/claremont-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/claremont-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Galati ITF,23.06.2026,/galati-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/galati-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Kamen ITF,23.06.2026,/kamen-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kamen-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Kayseri 6 ITF,23.06.2026,/kayseri-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-6-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Kursumlijska Banja 7 ITF,23.06.2026,/kursumlijska-banja-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-7-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Maanshan 5 ITF,23.06.2026,/maanshan-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-5-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,Palma del Rio ITF,22.06.2026,/palma-del-rio-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2026/wta-women/,200,31,2026-06-22,2026-06-28
+ITF,WTA,2026,Perigueux ITF,22.06.2026,/perigueux-itf/2026/wta-women/,"30,000 $",0,https://www.tennisexplorer.com/perigueux-itf/2026/wta-women/,200,0,,
+ITF,WTA,2026,Tarvisio ITF,22.06.2026,/tarvisio-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2026/wta-women/,200,31,2026-06-22,2026-06-27
+ITF,WTA,2026,Monastir 41 ITF,22.06.2026,/monastir-41-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2026/wta-women/,200,31,2026-06-23,2026-06-28
+ITF,WTA,2026,San Gregorio 4 ITF,16.06.2026,/san-gregorio-4-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/san-gregorio-4-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Zhengzhou ITF,16.06.2026,/zhengzhou-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/zhengzhou-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Bucharest 4 ITF,16.06.2026,/bucharest-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-4-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Kayseri 5 ITF,16.06.2026,/kayseri-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-5-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Monastir 40 ITF,16.06.2026,/monastir-40-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Brescia,15.06.2026,/brescia/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/brescia/2026/wta-women/,200,31,2026-06-15,2026-06-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Figueira Da Foz,15.06.2026,/figueira-da-foz/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/figueira-da-foz/2026/wta-women/,200,31,2026-06-15,2026-06-21
+ITF,WTA,2026,Blois ITF,15.06.2026,/blois-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/blois-itf/2026/wta-women/,200,31,2026-06-16,2026-06-20
+ITF,WTA,2026,Haskovo ITF,15.06.2026,/haskovo-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/haskovo-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Bolszewo ITF,15.06.2026,/bolszewo-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bolszewo-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Klosters ITF,15.06.2026,/klosters-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/klosters-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Mohammedia ITF,15.06.2026,/mohammedia-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/mohammedia-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Taipei 2 ITF,15.06.2026,/taipei-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/taipei-2-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Tauste-Zaragoza ITF,15.06.2026,/tauste-zaragoza-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tauste-zaragoza-itf/2026/wta-women/,200,31,2026-06-15,2026-06-20
+ITF,WTA,2026,Ystad ITF,15.06.2026,/ystad-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/ystad-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Dinard ITF,15.06.2026,/dinard-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dinard-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Irvine ITF,15.06.2026,/irvine-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/irvine-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Kursumlijska Banja 6 ITF,15.06.2026,/kursumlijska-banja-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-6-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Luque ITF,15.06.2026,/luque-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luque-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Sapporo ITF,15.06.2026,/sapporo-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-itf/2026/wta-women/,200,31,2026-06-16,2026-06-21
+ITF,WTA,2026,Casablanca 2 ITF,10.06.2026,/casablanca-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/casablanca-2-itf/2026/wta-women/,200,31,2026-06-10,2026-06-14
+ITF,WTA,2026,Wuning 4 ITF,09.06.2026,/wuning-4-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wuning-4-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Zagreb 2 ITF,09.06.2026,/zagreb-2-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/zagreb-2-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Ceska Lipa ITF,09.06.2026,/ceska-lipa-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/ceska-lipa-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Guimaraes ITF,09.06.2026,/guimaraes-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guimaraes-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Hurghada 7 ITF,09.06.2026,/hurghada-7-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/hurghada-7-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Cuiabá ITF,09.06.2026,/cuiaba-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/cuiaba-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Decatur ITF,09.06.2026,/decatur-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/decatur-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Nice ITF,09.06.2026,/nice-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nice-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,San Gregorio 3 ITF,09.06.2026,/san-gregorio-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/san-gregorio-3-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Madrid 2 ITF,09.06.2026,/madrid-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Monastir 39 ITF,09.06.2026,/monastir-39-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Rolling Hills Estates ITF,09.06.2026,/rolling-hills-estates-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rolling-hills-estates-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Modena,08.06.2026,/modena/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/modena/2026/wta-women/,200,31,2026-06-08,2026-06-14
+ITF,WTA,2026,Kayseri 4 ITF,08.06.2026,/kayseri-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-4-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Kursumlijska Banja 5 ITF,08.06.2026,/kursumlijska-banja-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-5-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Merzig ITF,08.06.2026,/merzig-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/merzig-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Tokyo ITF,08.06.2026,/tokyo-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tokyo-itf/2026/wta-women/,200,31,2026-06-09,2026-06-14
+ITF,WTA,2026,Focsani ITF,03.06.2026,/focsani-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/focsani-itf/2026/wta-women/,200,31,2026-06-03,2026-06-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Makarska,02.06.2026,/makarska/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/makarska/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Banja Luka ITF,02.06.2026,/banja-luka-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Lakewood 2 ITF,02.06.2026,/lakewood-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-2-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Foggia,01.06.2026,/foggia/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/foggia/2026/wta-women/,200,31,2026-06-01,2026-06-07
+ITF,WTA,2026,Sumter ITF,01.06.2026,/sumter-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/sumter-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Caserta ITF,01.06.2026,/caserta-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caserta-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Montemor-O-Novo ITF,01.06.2026,/montemor-o-novo-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Wuning 3 ITF,01.06.2026,/wuning-3-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/wuning-3-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Brasília ITF,01.06.2026,/brasilia-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasilia-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Casablanca ITF,01.06.2026,/casablanca-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-itf/2026/wta-women/,200,31,2026-06-03,2026-06-07
+ITF,WTA,2026,Kayseri 3 ITF,01.06.2026,/kayseri-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-3-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Kursumlijska Banja 4 ITF,01.06.2026,/kursumlijska-banja-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-4-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Monastir 38 ITF,01.06.2026,/monastir-38-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Ontinyent ITF,01.06.2026,/ontinyent-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ontinyent-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Osijek ITF,01.06.2026,/osijek-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osijek-itf/2026/wta-women/,200,31,2026-06-02,2026-06-07
+ITF,WTA,2026,Zaragoza ITF,27.05.2026,/zaragoza-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zaragoza-itf/2026/wta-women/,200,31,2026-05-27,2026-05-31
+ITF,WTA,2026,Wichita ITF,26.05.2026,/wichita-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wichita-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Wuning 2 ITF,26.05.2026,/wuning-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wuning-2-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Kayseri 2 ITF,26.05.2026,/kayseri-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-2-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Oliva ITF,26.05.2026,/oliva-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oliva-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Szentendre ITF,26.05.2026,/szentendre-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/szentendre-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Kursumlijska Banja 3 ITF,25.05.2026,/kursumlijska-banja-3-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-3-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Bol 3 ITF,25.05.2026,/bol-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bol-3-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Fukui ITF,25.05.2026,/fukui-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fukui-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Lakewood ITF,25.05.2026,/lakewood-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Monastir 37 ITF,25.05.2026,/monastir-37-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+ITF,WTA,2026,Tsaghkadzor 2 ITF,25.05.2026,/tsaghkadzor-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-2-itf/2026/wta-women/,200,31,2026-05-26,2026-05-31
+Other (not in round one),WTA,2026,Austrian Bundesliga,22.05.2026,/austrian-bundesliga/2026/wta-women/,"25,000 $",93,https://www.tennisexplorer.com/austrian-bundesliga/2026/wta-women/,200,160,2026-05-22,2026-09-13
+ITF,WTA,2026,Takasaki ITF,19.05.2026,/takasaki-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/takasaki-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Estepona ITF,19.05.2026,/estepona-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/estepona-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Kayseri ITF,19.05.2026,/kayseri-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-itf/2026/wta-women/,200,31,2026-05-19,2026-05-25
+ITF,WTA,2026,Monastir 36 ITF,19.05.2026,/monastir-36-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Kosice ITF,18.05.2026,/kosice-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kosice-itf/2026/wta-women/,200,31,2026-05-18,2026-05-23
+ITF,WTA,2026,Pelham ITF,18.05.2026,/pelham-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pelham-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Portoroz 2 ITF,18.05.2026,/portoroz-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/portoroz-2-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Bol 2 ITF,18.05.2026,/bol-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bol-2-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Changwon 2 ITF,18.05.2026,/changwon-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/changwon-2-itf/2026/wta-women/,200,31,2026-05-20,2026-05-24
+ITF,WTA,2026,Klagenfurt ITF,18.05.2026,/klagenfurt-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/klagenfurt-itf/2026/wta-women/,200,31,2026-05-19,2026-05-23
+ITF,WTA,2026,Wuning ITF,18.05.2026,/wuning-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wuning-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Gaborone 2 ITF,18.05.2026,/gaborone-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gaborone-2-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Grado ITF,18.05.2026,/grado-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/grado-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Hurghada 6 ITF,18.05.2026,/hurghada-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-6-itf/2026/wta-women/,200,31,2026-05-20,2026-05-24
+ITF,WTA,2026,Kursumlijska Banja 2 ITF,18.05.2026,/kursumlijska-banja-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-2-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Toyama 2 ITF,18.05.2026,/toyama-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/toyama-2-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Tsaghkadzor ITF,18.05.2026,/tsaghkadzor-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-itf/2026/wta-women/,200,31,2026-05-19,2026-05-24
+ITF,WTA,2026,Andong ITF,13.05.2026,/andong-itf/2026/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/andong-itf/2026/wta-women/,200,31,2026-05-13,2026-05-17
+ITF,WTA,2026,Bastad ITF,12.05.2026,/bastad-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bastad-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Monastir 35 ITF,12.05.2026,/monastir-35-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Paris WTA,11.05.2026,/paris-wta/2026/wta-women/,"115,000 €",32,https://www.tennisexplorer.com/paris-wta/2026/wta-women/,200,31,2026-05-11,2026-05-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Parma,11.05.2026,/parma/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/parma/2026/wta-women/,200,31,2026-05-11,2026-05-16
+ITF,WTA,2026,Kurume ITF,11.05.2026,/kurume-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kurume-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Trnava 6 ITF,11.05.2026,/trnava-6-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-6-itf/2026/wta-women/,200,31,2026-05-11,2026-05-16
+ITF,WTA,2026,Zagreb ITF,11.05.2026,/zagreb-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Bethany Beach ITF,11.05.2026,/bethany-beach-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bethany-beach-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Hurghada 5 ITF,11.05.2026,/hurghada-5-itf/2026/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hurghada-5-itf/2026/wta-women/,200,31,2026-05-13,2026-05-17
+ITF,WTA,2026,Bucharest 2 ITF,11.05.2026,/bucharest-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-2-itf/2026/wta-women/,200,31,2026-05-12,2026-05-18
+ITF,WTA,2026,Gaborone ITF,11.05.2026,/gaborone-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gaborone-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Kursumlijska Banja ITF,11.05.2026,/kursumlijska-banja-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Luan 12 ITF,11.05.2026,/luan-12-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-12-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Monzon ITF,11.05.2026,/monzon-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monzon-itf/2026/wta-women/,200,31,2026-05-11,2026-05-16
+ITF,WTA,2026,Nakhon Pathom 3 ITF,11.05.2026,/nakhon-pathom-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-3-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Toyama ITF,11.05.2026,/toyama-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/toyama-itf/2026/wta-women/,200,31,2026-05-12,2026-05-17
+ITF,WTA,2026,Warmbad-Villach ITF,11.05.2026,/warmbad-villach-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2026/wta-women/,200,31,2026-05-11,2026-05-16
+ITF,WTA,2026,Nottingham 7 ITF,05.05.2026,/nottingham-7-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nottingham-7-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Reichstett ITF,05.05.2026,/reichstett-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/reichstett-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Istanbul 2 WTA,04.05.2026,/istanbul-2-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/istanbul-2-wta/2026/wta-women/,200,31,2026-05-04,2026-05-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Jiujiang 2,04.05.2026,/jiujiang-2/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/jiujiang-2/2026/wta-women/,200,31,2026-05-04,2026-05-10
+ITF,WTA,2026,Indian Harbour Beach ITF,04.05.2026,/indian-harbour-beach-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/indian-harbour-beach-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Saint-Gaudens ITF,04.05.2026,/saint-gaudens-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2026/wta-women/,200,31,2026-05-06,2026-05-10
+ITF,WTA,2026,Lopota 2 ITF,04.05.2026,/lopota-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lopota-2-itf/2026/wta-women/,200,31,2026-05-04,2026-05-09
+ITF,WTA,2026,Boca Raton 6 ITF,04.05.2026,/boca-raton-6-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-6-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Changwon ITF,04.05.2026,/changwon-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/changwon-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Fukuoka ITF,04.05.2026,/fukuoka-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/fukuoka-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Monastir 34 ITF,04.05.2026,/monastir-34-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Platja D'Aro ITF,04.05.2026,/platja-d-aro-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Santa Margherita Di Pula 6 ITF,04.05.2026,/santa-margherita-di-pula-6-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-6-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Tumkur ITF,04.05.2026,/tumkur-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tumkur-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Belgrade ITF,04.05.2026,/belgrade-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/belgrade-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Hurghada 4 ITF,04.05.2026,/hurghada-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-4-itf/2026/wta-women/,200,31,2026-05-06,2026-05-10
+ITF,WTA,2026,Kalmar ITF,04.05.2026,/kalmar-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kalmar-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Luan 11 ITF,04.05.2026,/luan-11-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-11-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Mbombela 2 ITF,04.05.2026,/mbombela-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mbombela-2-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+ITF,WTA,2026,Nakhon Pathom 2 ITF,04.05.2026,/nakhon-pathom-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-2-itf/2026/wta-women/,200,31,2026-05-05,2026-05-10
+Other (not in round one),WTA,2026,Swiss Nationalliga A,02.05.2026,/swiss-nationalliga-a/2026/wta-women/,"25,000 $",65,https://www.tennisexplorer.com/swiss-nationalliga-a/2026/wta-women/,200,112,2026-05-02,2026-08-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Bundesliga - women,01.05.2026,/bundesliga-women/2026/wta-women/,"100,000 $",289,https://www.tennisexplorer.com/bundesliga-women/2026/wta-women/,200,498,2026-05-01,2026-06-14
+ITF,WTA,2026,Bonita Springs ITF,28.04.2026,/bonita-springs-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Gifu ITF,28.04.2026,/gifu-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/gifu-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Wiesbaden ITF,28.04.2026,/wiesbaden-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Hurghada 3 ITF,28.04.2026,/hurghada-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-3-itf/2026/wta-women/,200,31,2026-04-29,2026-05-03
+ITF,WTA,2026,Luan 10 ITF,28.04.2026,/luan-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-10-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,New Delhi ITF,28.04.2026,/new-delhi-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/new-delhi-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Huzhou,27.04.2026,/huzhou/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/huzhou/2026/wta-women/,200,31,2026-04-27,2026-05-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,La Bisbal,27.04.2026,/la-bisbal/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/la-bisbal/2026/wta-women/,200,31,2026-04-27,2026-05-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Saint-Malo WTA,27.04.2026,/saint-malo-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/saint-malo-wta/2026/wta-women/,200,31,2026-04-27,2026-05-03
+ITF,WTA,2026,Lopota ITF,27.04.2026,/lopota-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lopota-itf/2026/wta-women/,200,31,2026-04-27,2026-05-02
+ITF,WTA,2026,Boca Raton ITF,27.04.2026,/boca-raton-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Goyang ITF,27.04.2026,/goyang-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/goyang-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Nottingham 6 ITF,27.04.2026,/nottingham-6-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nottingham-6-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Santa Margherita Di Pula 5 ITF,27.04.2026,/santa-margherita-di-pula-5-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-5-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Madrid 20 ITF,27.04.2026,/madrid-20-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-20-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Mbombela ITF,27.04.2026,/mbombela-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mbombela-itf/2026/wta-women/,200,31,2026-04-29,2026-05-03
+ITF,WTA,2026,Monastir 33 ITF,27.04.2026,/monastir-33-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2026/wta-women/,200,31,2026-04-29,2026-05-03
+ITF,WTA,2026,Nakhon Pathom ITF,27.04.2026,/nakhon-pathom-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+ITF,WTA,2026,Oegstgeest ITF,27.04.2026,/oegstgeest-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oegstgeest-itf/2026/wta-women/,200,31,2026-04-28,2026-05-03
+Other (not in round one),WTA,2026,Slovenská extraliga,26.04.2026,/slovenska-extraliga/2026/wta-women/,"100,000 $",0,https://www.tennisexplorer.com/slovenska-extraliga/2026/wta-women/,200,0,,
+ITF,WTA,2026,Santa Margherita Di Pula 4 ITF,22.04.2026,/santa-margherita-di-pula-4-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-4-itf/2026/wta-women/,200,31,2026-04-22,2026-04-26
+ITF,WTA,2026,Pretoria 6 ITF,22.04.2026,/pretoria-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pretoria-6-itf/2026/wta-women/,200,31,2026-04-22,2026-04-26
+ITF,WTA,2026,Charlottesville ITF,21.04.2026,/charlottesville-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Tokyo 6 ITF,21.04.2026,/tokyo-6-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tokyo-6-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Oeiras 3 ITF,20.04.2026,/oeiras-3-itf/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/oeiras-3-itf/2026/wta-women/,200,31,2026-04-20,2026-04-26
+ITF,WTA,2026,Chiasso ITF,20.04.2026,/chiasso-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/chiasso-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Baotou ITF,20.04.2026,/baotou-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/baotou-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Roehampton ITF,20.04.2026,/roehampton-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/roehampton-itf/2026/wta-women/,200,31,2026-04-21,2026-04-25
+ITF,WTA,2026,Charlotte ITF,20.04.2026,/charlotte-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/charlotte-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Miyazaki 2 ITF,20.04.2026,/miyazaki-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/miyazaki-2-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Sharm El Sheikh 13 ITF,20.04.2026,/sharm-el-sheikh-13-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2026/wta-women/,200,31,2026-04-22,2026-04-26
+ITF,WTA,2026,Monastir 32 ITF,20.04.2026,/monastir-32-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Orlando 5 ITF,20.04.2026,/orlando-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/orlando-5-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Panipat ITF,20.04.2026,/panipat-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/panipat-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Singapore 7 ITF,20.04.2026,/singapore-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-7-itf/2026/wta-women/,200,31,2026-04-21,2026-04-26
+ITF,WTA,2026,Pretoria ITF,15.04.2026,/pretoria-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pretoria-itf/2026/wta-women/,200,31,2026-04-15,2026-04-19
+ITF,WTA,2026,Zephyrhills ITF,14.04.2026,/zephyrhills-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/zephyrhills-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Portoroz ITF,13.04.2026,/portoroz-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/portoroz-itf/2026/wta-women/,200,31,2026-04-15,2026-04-19
+ITF,WTA,2026,Bujumbura 2 ITF,13.04.2026,/bujumbura-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bujumbura-2-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Luzhou ITF,13.04.2026,/luzhou-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/luzhou-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Miyazaki ITF,13.04.2026,/miyazaki-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/miyazaki-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Santa Margherita Di Pula 3 ITF,13.04.2026,/santa-margherita-di-pula-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-3-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Monastir 31 ITF,13.04.2026,/monastir-31-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2026/wta-women/,200,31,2026-04-15,2026-04-19
+ITF,WTA,2026,Orlando 2 ITF,13.04.2026,/orlando-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/orlando-2-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Sharm El Sheikh 12 ITF,13.04.2026,/sharm-el-sheikh-12-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2026/wta-women/,200,31,2026-04-15,2026-04-19
+ITF,WTA,2026,Singapore 6 ITF,13.04.2026,/singapore-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-6-itf/2026/wta-women/,200,31,2026-04-14,2026-04-19
+ITF,WTA,2026,Anning ITF,07.04.2026,/anning-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/anning-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+ITF,WTA,2026,Osaka ITF,07.04.2026,/osaka-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/osaka-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+ITF,WTA,2026,Monastir 30 ITF,07.04.2026,/monastir-30-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+Exhibition/other team,WTA,2026,UTR Pro Tennis Series,07.04.2026,/utr-pro-tennis-series/2026/wta-women/,"10,000 $",72,https://www.tennisexplorer.com/utr-pro-tennis-series/2026/wta-women/,200,223,2026-04-07,2026-09-20
+ITF,WTA,2026,Madrid 19 ITF,06.04.2026,/madrid-19-itf/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/madrid-19-itf/2026/wta-women/,200,31,2026-04-06,2026-04-12
+ITF,WTA,2026,Calvi ITF,06.04.2026,/calvi-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/calvi-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+ITF,WTA,2026,Bujumbura ITF,06.04.2026,/bujumbura-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bujumbura-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+ITF,WTA,2026,Boca Raton 3 ITF,06.04.2026,/boca-raton-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-3-itf/2026/wta-women/,200,31,2026-04-08,2026-04-12
+ITF,WTA,2026,Santa Margherita Di Pula 2 ITF,06.04.2026,/santa-margherita-di-pula-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-2-itf/2026/wta-women/,200,31,2026-04-07,2026-04-12
+ITF,WTA,2026,Bonita 2 Springs ITF,06.04.2026,/bonita-2-springs-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bonita-2-springs-itf/2026/wta-women/,200,31,2026-04-08,2026-04-12
+ITF,WTA,2026,Sharm El Sheikh 11 ITF,06.04.2026,/sharm-el-sheikh-11-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2026/wta-women/,200,31,2026-04-08,2026-04-12
+Billie Jean King Cup,WTA,2026,Billie Jean King Cup,06.04.2026,/billie-jean-king-cup/2026/wta-women/,-,391,https://www.tennisexplorer.com/billie-jean-king-cup/2026/wta-women/,200,517,2026-04-06,2026-11-22
+ITF,WTA,2026,Santa Margherita Di Pula ITF,31.03.2026,/santa-margherita-di-pula-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-itf/2026/wta-women/,200,31,2026-03-31,2026-04-05
+ITF,WTA,2026,Luan ITF,30.03.2026,/luan-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/luan-itf/2026/wta-women/,200,31,2026-03-31,2026-04-05
+ITF,WTA,2026,Nantes ITF,30.03.2026,/nantes-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nantes-itf/2026/wta-women/,200,31,2026-03-30,2026-04-04
+ITF,WTA,2026,Jackson ITF,30.03.2026,/jackson-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/jackson-itf/2026/wta-women/,200,32,2026-03-31,2026-04-05
+ITF,WTA,2026,Junin 2 ITF,30.03.2026,/junin-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/junin-2-itf/2026/wta-women/,200,31,2026-03-30,2026-04-05
+ITF,WTA,2026,Ch. Sambhaji Nagar ITF,30.03.2026,/ch-sambhaji-nagar-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ch-sambhaji-nagar-itf/2026/wta-women/,200,31,2026-03-31,2026-04-05
+ITF,WTA,2026,Monastir 29 ITF,30.03.2026,/monastir-29-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2026/wta-women/,200,31,2026-04-01,2026-04-05
+ITF,WTA,2026,Sharm El Sheikh 10 ITF,30.03.2026,/sharm-el-sheikh-10-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2026/wta-women/,200,31,2026-04-01,2026-04-05
+ITF,WTA,2026,Tashkent 5 ITF,30.03.2026,/tashkent-5-itf/2026/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/tashkent-5-itf/2026/wta-women/,200,0,,
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Dubrovník,23.03.2026,/dubrovnik/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/dubrovnik/2026/wta-women/,200,31,2026-03-23,2026-03-29
+ITF,WTA,2026,Murska Sobota ITF,23.03.2026,/murska-sobota-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/murska-sobota-itf/2026/wta-women/,200,31,2026-03-24,2026-03-29
+ITF,WTA,2026,Croissy-Beaubourg ITF,23.03.2026,/croissy-beaubourg-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/croissy-beaubourg-itf/2026/wta-women/,200,31,2026-03-24,2026-03-28
+ITF,WTA,2026,Maanshan 4 ITF,23.03.2026,/maanshan-4-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/maanshan-4-itf/2026/wta-women/,200,31,2026-03-24,2026-03-29
+ITF,WTA,2026,Junin ITF,23.03.2026,/junin-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/junin-itf/2026/wta-women/,200,31,2026-03-23,2026-03-29
+ITF,WTA,2026,San Gregorio 2 ITF,23.03.2026,/san-gregorio-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/san-gregorio-2-itf/2026/wta-women/,200,31,2026-03-25,2026-03-29
+ITF,WTA,2026,Monastir 28 ITF,23.03.2026,/monastir-28-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2026/wta-women/,200,31,2026-03-24,2026-03-29
+ITF,WTA,2026,Nagpur ITF,23.03.2026,/nagpur-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nagpur-itf/2026/wta-women/,200,31,2026-03-24,2026-03-29
+ITF,WTA,2026,Santiago 7 ITF,23.03.2026,/santiago-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santiago-7-itf/2026/wta-women/,200,31,2026-03-24,2026-03-28
+ITF,WTA,2026,Sharm El Sheikh 9 ITF,23.03.2026,/sharm-el-sheikh-9-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2026/wta-women/,200,31,2026-03-25,2026-03-29
+ITF,WTA,2026,Swan Hill ITF,23.03.2026,/swan-hill-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/swan-hill-itf/2026/wta-women/,200,31,2026-03-25,2026-03-29
+ITF,WTA,2026,Kofu ITF,16.03.2026,/kofu-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kofu-itf/2026/wta-women/,200,31,2026-03-17,2026-03-22
+ITF,WTA,2026,Maribor ITF,16.03.2026,/maribor-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/maribor-itf/2026/wta-women/,200,31,2026-03-17,2026-03-22
+ITF,WTA,2026,Chihuahua 2 ITF,16.03.2026,/chihuahua-2-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-2-itf/2026/wta-women/,200,31,2026-03-17,2026-03-21
+ITF,WTA,2026,Maanshan 3 ITF,16.03.2026,/maanshan-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/maanshan-3-itf/2026/wta-women/,200,31,2026-03-18,2026-03-22
+ITF,WTA,2026,Sabadell ITF,16.03.2026,/sabadell-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sabadell-itf/2026/wta-women/,200,31,2026-03-17,2026-03-22
+ITF,WTA,2026,San Gregorio ITF,16.03.2026,/san-gregorio-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/san-gregorio-itf/2026/wta-women/,200,31,2026-03-18,2026-03-22
+ITF,WTA,2026,Le Havre ITF,16.03.2026,/le-havre-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2026/wta-women/,200,31,2026-03-17,2026-03-22
+ITF,WTA,2026,Monastir 27 ITF,16.03.2026,/monastir-27-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2026/wta-women/,200,31,2026-03-19,2026-03-22
+ITF,WTA,2026,Santiago 6 ITF,16.03.2026,/santiago-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santiago-6-itf/2026/wta-women/,200,31,2026-03-17,2026-03-22
+ITF,WTA,2026,Sharm El Sheikh 8 ITF,16.03.2026,/sharm-el-sheikh-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2026/wta-women/,200,31,2026-03-18,2026-03-22
+ITF,WTA,2026,Wodonga ITF,16.03.2026,/wodonga-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wodonga-itf/2026/wta-women/,200,31,2026-03-18,2026-03-22
+ITF,WTA,2026,Sharm El Sheikh 7 ITF,11.03.2026,/sharm-el-sheikh-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2026/wta-women/,200,31,2026-03-11,2026-03-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Antalya 3 WTA,10.03.2026,/antalya-3-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-3-wta/2026/wta-women/,200,31,2026-03-10,2026-03-15
+ITF,WTA,2026,Kyoto 2 ITF,10.03.2026,/kyoto-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kyoto-2-itf/2026/wta-women/,200,31,2026-03-10,2026-03-15
+ITF,WTA,2026,Huamantla 2 ITF,10.03.2026,/huamantla-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/huamantla-2-itf/2026/wta-women/,200,31,2026-03-10,2026-03-15
+ITF,WTA,2026,Gonesse ITF,10.03.2026,/gonesse-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2026/wta-women/,200,31,2026-03-10,2026-03-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Austin 2 WTA,09.03.2026,/austin-2-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/austin-2-wta/2026/wta-women/,200,31,2026-03-09,2026-03-14
+ITF,WTA,2026,Heraklion 2 ITF,09.03.2026,/heraklion-2-itf/2026/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-2-itf/2026/wta-women/,200,47,2026-03-09,2026-03-15
+ITF,WTA,2026,Monastir 26 ITF,09.03.2026,/monastir-26-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2026/wta-women/,200,31,2026-03-10,2026-03-16
+ITF,WTA,2026,Timaru ITF,09.03.2026,/timaru-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/timaru-itf/2026/wta-women/,200,31,2026-03-09,2026-03-14
+ITF,WTA,2026,Maanshan 2 ITF,09.03.2026,/maanshan-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-2-itf/2026/wta-women/,200,31,2026-03-10,2026-03-15
+ITF,WTA,2026,Victoriaville ITF,09.03.2026,/victoriaville-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/victoriaville-itf/2026/wta-women/,200,31,2026-03-10,2026-03-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Antalya 2 WTA,03.03.2026,/antalya-2-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-2-wta/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Heraklion ITF,03.03.2026,/heraklion-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Launceston ITF,03.03.2026,/launceston-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/launceston-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Monastir 25 ITF,03.03.2026,/monastir-25-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Antalya 8 ITF,03.03.2026,/antalya-8-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2026/wta-women/,200,16,2026-03-03,2026-03-04
+ITF,WTA,2026,Huamantla ITF,03.03.2026,/huamantla-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Trnava 2 ITF,02.03.2026,/trnava-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-2-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Helsinki ITF,02.03.2026,/helsinki-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/helsinki-itf/2026/wta-women/,200,31,2026-03-04,2026-03-08
+ITF,WTA,2026,Kalaburagi ITF,02.03.2026,/kalaburagi-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kalaburagi-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Hagetmau ITF,02.03.2026,/hagetmau-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hagetmau-itf/2026/wta-women/,200,31,2026-03-03,2026-03-07
+ITF,WTA,2026,Maanshan ITF,02.03.2026,/maanshan-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+ITF,WTA,2026,Sharm El Sheikh 6 ITF,02.03.2026,/sharm-el-sheikh-6-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2026/wta-women/,200,31,2026-03-04,2026-03-08
+ITF,WTA,2026,Trois-Rivieres ITF,02.03.2026,/trois-rivieres-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trois-rivieres-itf/2026/wta-women/,200,31,2026-03-03,2026-03-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Antalya WTA,24.02.2026,/antalya-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-wta/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Arcadia ITF,24.02.2026,/arcadia-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/arcadia-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Burnie ITF,24.02.2026,/burnie-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/burnie-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Porto 6 ITF,23.02.2026,/porto-6-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-6-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Trnava ITF,23.02.2026,/trnava-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Antalya 54 ITF,23.02.2026,/antalya-54-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-54-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Monastir 24 ITF,23.02.2026,/monastir-24-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Gurugram ITF,23.02.2026,/gurugram-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Leimen ITF,23.02.2026,/leimen-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/leimen-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Manacor 3 ITF,23.02.2026,/manacor-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2026/wta-women/,200,31,2026-02-24,2026-03-01
+ITF,WTA,2026,Sharm El Sheikh 5 ITF,23.02.2026,/sharm-el-sheikh-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2026/wta-women/,200,31,2026-02-25,2026-03-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Midland WTA,16.02.2026,/midland-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/midland-wta/2026/wta-women/,200,31,2026-02-16,2026-02-22
+ITF,WTA,2026,Bangalore ITF,16.02.2026,/bangalore-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bangalore-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Les Sables d'Olonne,16.02.2026,/les-sables-d-olonne/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/les-sables-d-olonne/2026/wta-women/,200,31,2026-02-16,2026-02-22
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Oeiras 3 WTA,16.02.2026,/oeiras-3-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/oeiras-3-wta/2026/wta-women/,200,31,2026-02-16,2026-02-22
+ITF,WTA,2026,Altenkirchen ITF,16.02.2026,/altenkirchen-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Macon ITF,16.02.2026,/macon-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/macon-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Haag 3 ITF,16.02.2026,/haag-3-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/haag-3-itf/2026/wta-women/,200,31,2026-02-16,2026-02-22
+ITF,WTA,2026,Las Vegas 2 ITF,16.02.2026,/las-vegas-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/las-vegas-2-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Antalya 7 ITF,16.02.2026,/antalya-7-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Manacor 2 ITF,16.02.2026,/manacor-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Monastir 23 ITF,16.02.2026,/monastir-23-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Palm Coast ITF,16.02.2026,/palm-coast-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/palm-coast-itf/2026/wta-women/,200,31,2026-02-17,2026-02-22
+ITF,WTA,2026,Sharm El Sheikh 4 ITF,16.02.2026,/sharm-el-sheikh-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2026/wta-women/,200,31,2026-02-18,2026-02-22
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Oeiras 2 WTA,09.02.2026,/oeiras-2-wta/2026/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/oeiras-2-wta/2026/wta-women/,200,31,2026-02-09,2026-02-15
+ITF,WTA,2026,Brisbane 2 ITF,09.02.2026,/brisbane-2-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-2-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Prague 6 ITF,09.02.2026,/prague-6-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-6-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Pune ITF,09.02.2026,/pune-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pune-itf/2026/wta-women/,200,31,2026-02-09,2026-02-14
+ITF,WTA,2026,Grenoble ITF,09.02.2026,/grenoble-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/grenoble-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Antalya 6 ITF,09.02.2026,/antalya-6-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Manacor ITF,09.02.2026,/manacor-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Monastir 22 ITF,09.02.2026,/monastir-22-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2026/wta-women/,200,31,2026-02-10,2026-02-15
+ITF,WTA,2026,Sharm El Sheikh 3 ITF,09.02.2026,/sharm-el-sheikh-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2026/wta-women/,200,31,2026-02-11,2026-02-15
+ITF,WTA,2026,Sharm El Sheikh 2 ITF,04.02.2026,/sharm-el-sheikh-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2026/wta-women/,200,31,2026-02-04,2026-02-08
+ITF,WTA,2026,Andrezieux-Boutheon ITF,03.02.2026,/andrezieux-boutheon-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+ITF,WTA,2026,Brisbane 3 ITF,03.02.2026,/brisbane-3-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-3-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Mumbai WTA,02.02.2026,/mumbai-wta/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/mumbai-wta/2026/wta-women/,200,31,2026-02-02,2026-02-08
+ITF,WTA,2026,Orlando 4 ITF,02.02.2026,/orlando-4-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/orlando-4-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+ITF,WTA,2026,Porto 5 ITF,02.02.2026,/porto-5-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/porto-5-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+ITF,WTA,2026,Sheffield ITF,02.02.2026,/sheffield-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sheffield-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+ITF,WTA,2026,Antalya 5 ITF,02.02.2026,/antalya-5-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2026/wta-women/,200,31,2026-02-04,2026-02-08
+ITF,WTA,2026,Monastir 21 ITF,02.02.2026,/monastir-21-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2026/wta-women/,200,31,2026-02-03,2026-02-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2026,Manila,26.01.2026,/manila/2026/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/manila/2026/wta-women/,200,31,2026-01-26,2026-01-31
+ITF,WTA,2026,Fujairah ITF,26.01.2026,/fujairah-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/fujairah-itf/2026/wta-women/,200,31,2026-01-26,2026-01-31
+ITF,WTA,2026,San Diego 5 ITF,26.01.2026,/san-diego-5-itf/2026/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/san-diego-5-itf/2026/wta-women/,200,31,2026-01-27,2026-02-01
+ITF,WTA,2026,Porto 4 ITF,26.01.2026,/porto-4-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-4-itf/2026/wta-women/,200,31,2026-01-27,2026-02-01
+ITF,WTA,2026,Vero Beach ITF,26.01.2026,/vero-beach-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vero-beach-itf/2026/wta-women/,200,31,2026-01-27,2026-02-01
+ITF,WTA,2026,Monastir 20 ITF,26.01.2026,/monastir-20-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/monastir-20-itf/2026/wta-women/,200,31,2026-01-27,2026-02-01
+ITF,WTA,2026,Birmingham ITF,26.01.2026,/birmingham-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/birmingham-itf/2026/wta-women/,200,31,2026-01-27,2026-01-31
+ITF,WTA,2026,Antalya 4 ITF,26.01.2026,/antalya-4-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2026/wta-women/,200,31,2026-01-28,2026-02-01
+ITF,WTA,2026,Sharm El Sheikh ITF,26.01.2026,/sharm-el-sheikh-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2026/wta-women/,200,31,2026-01-28,2026-02-01
+ITF,WTA,2026,Monastir 19 ITF,22.01.2026,/monastir-19-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/monastir-19-itf/2026/wta-women/,200,31,2026-01-22,2026-01-25
+ITF,WTA,2026,Antalya 3 ITF,20.01.2026,/antalya-3-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2026/wta-women/,200,19,2026-01-20,2026-01-24
+ITF,WTA,2026,Leszno ITF,19.01.2026,/leszno-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/leszno-itf/2026/wta-women/,200,31,2026-01-20,2026-01-25
+ITF,WTA,2026,Manama ITF,19.01.2026,/manama-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/manama-itf/2026/wta-women/,200,31,2026-01-20,2026-01-25
+ITF,WTA,2026,Buenos Aires 2 ITF,19.01.2026,/buenos-aires-2-itf/2026/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/buenos-aires-2-itf/2026/wta-women/,200,47,2026-01-19,2026-01-25
+ITF,WTA,2026,Petit Bourge ITF,19.01.2026,/petit-bourge-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/petit-bourge-itf/2026/wta-women/,200,31,2026-01-21,2026-01-25
+ITF,WTA,2026,Weston ITF,19.01.2026,/weston-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/weston-itf/2026/wta-women/,200,31,2026-01-20,2026-01-25
+Other (not in round one),WTA,2026,Kooyong - exh.,13.01.2026,/kooyong-exh/2026/wta-women/,"100,000 $",6,https://www.tennisexplorer.com/kooyong-exh/2026/wta-women/,200,4,2026-01-13,2026-01-15
+ITF,WTA,2026,Nonthaburi 12 ITF,12.01.2026,/nonthaburi-12-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nonthaburi-12-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Buenos Aires ITF,12.01.2026,/buenos-aires-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/buenos-aires-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Manchester ITF,12.01.2026,/manchester-itf/2026/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/manchester-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Antalya 2 ITF,12.01.2026,/antalya-2-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-2-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Bradenton ITF,12.01.2026,/bradenton-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bradenton-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Le Lamentin ITF,12.01.2026,/le-lamentin-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/le-lamentin-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Hurghada 2 ITF,12.01.2026,/hurghada-2-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-2-itf/2026/wta-women/,200,31,2026-01-14,2026-01-18
+ITF,WTA,2026,Monastir 18 ITF,12.01.2026,/monastir-18-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2026/wta-women/,200,31,2026-01-13,2026-01-18
+ITF,WTA,2026,Hurghada ITF,07.01.2026,/hurghada-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-itf/2026/wta-women/,200,31,2026-01-07,2026-01-11
+ITF,WTA,2026,Nonthaburi 10 ITF,06.01.2026,/nonthaburi-10-itf/2026/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nonthaburi-10-itf/2026/wta-women/,200,31,2026-01-06,2026-01-11
+ITF,WTA,2026,Antalya ITF,06.01.2026,/antalya-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-itf/2026/wta-women/,200,31,2026-01-06,2026-01-11
+ITF,WTA,2026,Cayenne ITF,06.01.2026,/cayenne-itf/2026/wta-women/,"15,000 $",14,https://www.tennisexplorer.com/cayenne-itf/2026/wta-women/,200,13,2026-01-06,2026-01-11
+ITF,WTA,2026,Monastir 17 ITF,06.01.2026,/monastir-17-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2026/wta-women/,200,31,2026-01-06,2026-01-11
+ITF,WTA,2026,Nairobi ITF,05.01.2026,/nairobi-itf/2026/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nairobi-itf/2026/wta-women/,200,31,2026-01-06,2026-01-11
+Exhibition/other team,WTA,2026,UTR Pro Tennis Series 9,05.01.2026,/utr-pro-tennis-series-9/2026/wta-women/,"25,000 $",196,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,200,736,2026-01-05,2026-12-10
+ITF,WTA,2026,Oslo ITF,05.01.2026,/oslo-itf/2026/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oslo-itf/2026/wta-women/,200,31,2026-01-06,2026-01-11
+Exhibition/other team,WTA,2026,UTR Pro Match Series,05.01.2026,/utr-pro-match-series/2026/wta-women/,"10,000 $",815,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,503,0,,
+Exhibition/other team,WTA,2026,UTR Pro Tennis Series 5,04.01.2026,/utr-pro-tennis-series-5/2026/wta-women/,"25,000 $",511,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,503,0,,
+United Cup,WTA,2026,United Cup,02.01.2026,/united-cup/2026/wta-women/,"15,000,000 $",20,https://www.tennisexplorer.com/united-cup/2026/wta-women/,200,25,2026-01-02,2026-01-11

@@ -8,7 +8,7 @@ import fetch
 ROOT = fetch.ROOT
 SEASONS = [2022, 2023, 2024, 2025, 2026, 2027]
 TOURNAMENTS = ["runkosarja", "playoffs", "playout", "qualifications"]  # last two: relegation/qualifier series, only some seasons
-CUTOFF = "2026-12-05"
+CUTOFF = "2026-12-09"   # extended 10 Dec 2026 (was 2026-12-05)
 HEL = ZoneInfo("Europe/Helsinki")
 B = "https://liiga.fi/api/v2"
 def load(url):
@@ -21,7 +21,20 @@ def load(url):
 def in_scope(g):
     d = datetime.fromisoformat(g["start"].replace("Z", "+00:00")).astimezone(HEL).date().isoformat()
     return g.get("ended") and d <= CUTOFF
+FRESH = set()
+def fresh(url):
+    """In-season (2027) standings and game lists change daily: re-read once per run, keep the older copy as *.prev_<date>."""
+    if url in FRESH: return
+    FRESH.add(url)
+    d = fetch.done_urls().get(url)
+    if d:
+        rp = os.path.join(ROOT, d["raw_path"])
+        if os.path.exists(rp) and not os.path.exists(rp + ".prev_20261209"):
+            import shutil; shutil.copy2(rp, rp + ".prev_20261209")
+    s, _ = fetch.get(url); print(s, "refresh", url, flush=True)
 def main():
+    for t in ["standings/?season=2027"] + [f"games?tournament={t}&season=2027" for t in TOURNAMENTS]:
+        fresh(f"{B}/{t}")
     done = fetch.done_urls()
     todo = []
     for s in SEASONS:

@@ -1,7 +1,8 @@
 import zipfile, json, csv, gzip, sys, collections, hashlib
 SINCE="2021-01-01"
-z=zipfile.ZipFile('raw/all_json.zip')
-zsha=hashlib.sha256(open('raw/all_json.zip','rb').read()).hexdigest()
+ZP=sys.argv[1] if len(sys.argv)>1 else 'raw/all_json.zip'; PEOPLE=sys.argv[2] if len(sys.argv)>2 else 'raw'
+z=zipfile.ZipFile(ZP)
+zsha=hashlib.sha256(open(ZP,'rb').read()).hexdigest()
 def W(name, fields, gz=False):
     f=gzip.open('data/'+name+'.gz','wt',newline='',encoding='utf-8') if gz else open('data/'+name,'w',newline='',encoding='utf-8')
     w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); return f,w
@@ -74,5 +75,5 @@ for name in sorted(x for x in z.namelist() if x.endswith('.json')):
         for p,(c,st,ro) in fld.items():
             F[1].writerow(dict(match_id=mid,innings=k,team=bw,player=p,player_id=reg.get(p,''),catches=c,stumpings=st,run_outs=ro))
 for f,w in (M,I,B,O,F,P,OF,D): f.close()
-import shutil; shutil.copy('raw/people.csv','data/people.csv'); shutil.copy('raw/names.csv','data/people_name_variants.csv')
+import shutil; shutil.copy(PEOPLE+'/people.csv','data/people.csv'); shutil.copy(PEOPLE+'/names.csv','data/people_name_variants.csv')
 print('matches',n)

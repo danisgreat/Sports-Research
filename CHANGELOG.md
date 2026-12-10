@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 (later) — bulk statistics, third snapshot to the 9 December cutoff (owner request; no version change)
+
+Owner: keep the raw data, cut off at 9 December 2026, calendar 2026 and the 2025-26 season. [Index](research/bulk_stats/ROUND2.md).
+- Coverage tables regenerated from files; baseball tables rebuilt from all feeds; NHL, NFL and NBA/NCAA mirrors refreshed; SHL ids fixed.
+- `en.wikipedia.org` stopped for all sports after HTTP 429 (9 December); a few Wikipedia pages were fetched before the stop reached every folder.
+- Raw pages and unfinished downloads are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 — bulk statistics, second snapshot (owner request; no version change)
 
 Owner: push a snapshot to PR #27 and report. [Index](research/bulk_stats/ROUND2.md).

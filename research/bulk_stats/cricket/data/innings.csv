@@ -25407,6 +25407,8 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1525664,2,South Africa,Bangladesh,249,4,221,36.5,8,0,2,4,2,0,0,0,0,246,50
 1525665,1,South Africa,Bangladesh,357,8,300,50.0,17,4,2,9,2,0,0,0,0,,
 1525665,2,Bangladesh,South Africa,234,9,238,39.4,11,0,4,6,1,0,0,0,0,358,50
+1525666,1,Bangladesh,South Africa,271,9,300,50.0,11,1,2,8,0,0,0,0,0,,
+1525666,2,South Africa,Bangladesh,274,7,288,48.0,13,0,1,12,0,0,0,0,0,272,50
 1526564,1,Australia,West Indies,164,6,120,20.0,15,0,1,12,2,0,0,0,0,,
 1526564,2,West Indies,Australia,121,6,120,20.0,10,0,6,4,0,0,0,0,0,165,20
 1526565,1,Australia,West Indies,164,5,120,20.0,6,0,2,4,0,0,0,0,0,,
@@ -27175,6 +27177,8 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1543985,2,Brisbane Heat,Perth Scorchers,199,6,120,20.0,2,1,0,1,0,0,0,0,0,200,20
 1543985,3,Brisbane Heat,Perth Scorchers,10,2,6,1.0,1,0,1,0,0,0,0,0,1,,
 1543985,4,Perth Scorchers,Brisbane Heat,14,2,5,0.5,0,0,0,0,0,0,0,0,1,,
+1543986,1,Perth Scorchers,Sydney Sixers,123,9,120,20.0,8,0,2,6,0,0,0,0,0,,
+1543986,2,Sydney Sixers,Perth Scorchers,124,9,119,19.5,5,0,0,5,0,0,0,0,0,124,20
 1544001,1,India,Sri Lanka,462,10,700,116.4,12,4,3,1,4,0,0,0,0,,
 1544001,2,Sri Lanka,India,284,10,478,79.4,16,8,2,2,4,0,0,0,0,,
 1544001,3,India,Sri Lanka,193,10,293,48.5,6,0,1,2,3,0,0,0,0,,
@@ -27336,6 +27340,17 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1544878,2,Victoria,South Australia,417,10,813,135.3,12,7,1,2,2,0,0,0,0,,
 1544878,3,South Australia,Victoria,277,10,594,99.0,16,9,4,2,1,0,0,0,0,,
 1544878,4,Victoria,South Australia,102,7,256,42.4,11,5,4,0,2,0,0,0,0,,
+1544879,1,New South Wales,Western Australia,405,10,580,96.4,26,12,5,7,2,0,0,0,0,,
+1544879,2,Western Australia,New South Wales,451,10,914,152.2,25,4,9,1,11,0,0,0,0,,
+1544879,3,New South Wales,Western Australia,136,10,236,39.2,3,0,1,1,1,0,0,0,0,,
+1544879,4,Western Australia,New South Wales,91,1,137,22.5,9,8,0,1,0,0,0,0,0,,
+1544880,1,Victoria,Queensland,379,10,802,133.4,12,3,1,1,2,5,0,0,0,,
+1544880,2,Queensland,Victoria,135,10,436,72.4,4,0,4,0,0,0,0,0,0,,
+1544880,3,Queensland,Victoria,126,10,358,59.4,10,7,3,0,0,0,0,0,0,,
+1544881,1,South Australia,Tasmania,277,10,582,97.0,18,0,18,0,0,0,0,0,0,,
+1544881,2,Tasmania,South Australia,221,10,622,103.4,13,1,7,1,4,0,0,0,0,,
+1544881,3,South Australia,Tasmania,256,10,405,67.3,19,6,13,0,0,0,0,0,0,,
+1544881,4,Tasmania,South Australia,173,10,346,57.4,8,2,1,0,5,0,0,0,0,,
 1545655,1,Mexico,Panama,122,6,120,20.0,21,2,2,16,1,0,0,0,0,,
 1545655,2,Panama,Mexico,123,5,117,19.3,12,1,0,11,0,0,0,0,0,123,20
 1545656,1,Panama,Brazil,93,9,120,20.0,7,1,0,5,1,0,0,0,0,,
@@ -27718,6 +27733,8 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1546797,2,Rajasthan,Mumbai,208,7,115,19.1,10,0,2,6,2,0,0,0,0,207,20
 1546798,1,Keralam,Delhi,173,8,120,20.0,14,0,4,10,0,0,0,0,0,,
 1546798,2,Delhi,Keralam,175,4,88,14.4,4,0,1,3,0,0,0,0,0,174,20
+1546799,1,Andhra,Baroda,150,10,120,20.0,5,0,0,5,0,0,0,0,0,,
+1546799,2,Baroda,Andhra,154,3,102,17.0,16,0,10,6,0,0,0,0,0,151,20
 1547089,1,Zambia,Rwanda,142,9,120,20.0,11,0,2,9,0,0,0,0,0,,
 1547089,2,Rwanda,Zambia,144,3,109,18.1,7,0,0,7,0,0,0,0,0,143,20
 1547090,1,Malawi,Zambia,151,9,120,20.0,15,1,5,8,1,0,0,0,0,,
@@ -28363,6 +28380,16 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1557459,2,Abu Dhabi Knight Riders,Gulf Giants,156,6,116,19.2,9,0,2,7,0,0,0,0,0,155,20
 1557460,1,Desert Vipers,Sharjah Warriorz,164,7,120,20.0,6,1,0,5,0,0,0,0,0,,
 1557460,2,Sharjah Warriorz,Desert Vipers,150,7,120,20.0,8,0,5,3,0,0,0,0,0,165,20
+1557461,1,Abu Dhabi Knight Riders,Gulf Giants,177,8,120,20.0,11,1,5,5,0,0,0,0,0,,
+1557461,2,Gulf Giants,Abu Dhabi Knight Riders,178,4,115,19.1,8,0,2,6,0,0,0,0,0,178,20
+1557462,1,Sharjah Warriorz,MI Emirates,168,7,120,20.0,7,0,2,4,1,0,0,0,0,,
+1557462,2,MI Emirates,Sharjah Warriorz,169,4,116,19.2,12,0,5,7,0,0,0,0,0,169,20
+1557463,1,Dubai Capitals,Desert Vipers,154,6,120,20.0,5,0,1,4,0,0,0,0,0,,
+1557463,2,Desert Vipers,Dubai Capitals,150,8,120,20.0,6,0,1,4,1,0,0,0,0,155,20
+1557464,1,MI Emirates,Gulf Giants,152,10,119,19.5,6,0,1,5,0,0,0,0,0,,
+1557464,2,Gulf Giants,MI Emirates,155,2,91,15.1,7,0,0,5,2,0,0,0,0,153,20
+1557465,1,Dubai Capitals,Sharjah Warriorz,160,8,120,20.0,13,0,3,10,0,0,0,0,0,,
+1557465,2,Sharjah Warriorz,Dubai Capitals,164,6,118,19.4,6,2,1,1,2,0,0,0,0,161,20
 1557520,1,Uganda,Zambia,195,6,120,20.0,6,1,2,2,1,0,0,0,0,,
 1557520,2,Zambia,Uganda,108,10,105,17.3,13,0,0,13,0,0,0,0,0,196,20
 1557521,1,Lesotho,Mozambique,169,8,120,20.0,14,1,5,2,6,0,0,0,0,,
@@ -28617,6 +28644,18 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1561100,2,Italy,Nepal,158,3,206,34.2,6,1,3,2,0,0,0,0,0,158,50
 1561101,1,Namibia,Uganda,262,8,300,50.0,27,0,3,24,0,0,0,0,0,,
 1561101,2,Uganda,Namibia,154,10,243,40.3,18,1,8,9,0,0,0,0,0,263,50
+1561102,1,Jersey,United Arab Emirates,105,10,229,38.1,7,0,3,3,1,0,0,0,0,,
+1561102,2,United Arab Emirates,Jersey,106,2,118,19.4,7,2,2,3,0,0,0,0,0,106,50
+1561103,1,Canada,Kuwait,173,10,288,48.0,24,0,2,22,0,0,0,0,0,,
+1561103,2,Kuwait,Canada,177,7,241,40.1,14,0,4,10,0,0,0,0,0,174,50
+1561104,1,Nepal,Uganda,209,10,285,47.3,14,1,3,10,0,0,0,0,0,,
+1561104,2,Uganda,Nepal,143,10,254,42.2,4,1,1,2,0,0,0,0,0,210,50
+1561105,1,Namibia,Italy,271,4,282,47.0,17,0,5,12,0,0,0,0,0,,
+1561105,2,Italy,Namibia,112,9,148,24.4,8,0,1,7,0,0,0,0,0,272,47
+1561106,1,Kuwait,Jersey,175,7,300,50.0,15,1,3,11,0,0,0,0,0,,
+1561106,2,Jersey,Kuwait,178,6,237,39.3,2,0,2,0,0,0,0,0,0,176,50
+1561107,1,United Arab Emirates,Canada,219,10,292,48.4,24,4,3,16,1,0,0,0,0,,
+1561107,2,Canada,United Arab Emirates,220,8,295,49.1,6,1,2,3,0,0,0,0,0,220,50
 1562227,1,Costa Rica,Falkland Islands,111,4,120,20.0,15,2,2,9,2,0,0,0,0,,
 1562227,2,Falkland Islands,Costa Rica,113,3,103,17.1,15,0,1,13,1,0,0,0,0,112,20
 1562228,1,Costa Rica,Falkland Islands,143,7,120,20.0,37,4,0,29,4,0,0,0,0,,
@@ -28647,6 +28686,14 @@ match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras
 1562348,2,Nepal,United Arab Emirates,123,4,132,22.0,7,0,2,3,2,0,0,0,0,122,50
 1565442,1,Maldives,Thailand,67,10,77,12.5,8,4,0,4,0,0,0,0,0,,
 1565442,2,Thailand,Maldives,70,4,73,12.1,11,0,0,11,0,0,0,0,0,68,20
+1565443,1,Bhutan,Bahrain,93,10,115,19.1,11,1,2,8,0,0,0,0,0,,
+1565443,2,Bahrain,Bhutan,96,2,88,14.4,3,0,0,3,0,0,0,0,0,94,20
+1565445,1,Maldives,Bahrain,44,5,54,9.0,4,0,2,2,0,0,0,0,0,,
+1565445,2,Bahrain,Maldives,47,0,24,4.0,0,0,0,0,0,0,0,0,0,45,9
+1565446,1,Bhutan,Thailand,101,9,120,20.0,3,0,1,2,0,0,0,0,0,,
+1565446,2,Thailand,Bhutan,106,6,98,16.2,6,5,0,0,1,0,0,0,0,102,20
+1565448,1,Bhutan,Maldives,181,7,96,16.0,11,0,0,11,0,0,0,0,0,,
+1565448,2,Maldives,Bhutan,143,8,90,15.0,7,1,0,6,0,0,0,0,0,170,15
 wi_211824,1,Leeward Islands,Windward Islands,56,7,119,19.5,9,1,1,7,0,0,0,0,0,,
 wi_211824,2,Windward Islands,Leeward Islands,57,6,103,17.1,16,3,0,10,3,0,0,0,0,,
 wi_211825,1,Barbados,Guyana,86,10,116,19.2,12,1,2,8,1,0,0,0,0,,

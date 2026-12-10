@@ -34,7 +34,7 @@ RUGBY UNION - Top 14,2022/23,complete,187,"RugbyPass match centres (www.rugbypas
 RUGBY UNION - Top 14,2023/24,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - Top 14,2024/25,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - Top 14,2025/26,complete,187,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
-RUGBY UNION - Top 14,2026/27,partial,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 77 of 182 listed fixtures played, season runs to 20270605; 1 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap)",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+RUGBY UNION - Top 14,2026/27,partial,77,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 77 of 182 listed fixtures played, season runs to 20270605",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
 RUGBY UNION - United Rugby Championship,2021/22,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - United Rugby Championship,2022/23,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - United Rugby Championship,2023/24,complete,151,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
@@ -46,7 +46,7 @@ RUGBY UNION - Premiership Rugby,2022/23,complete,113,"RugbyPass match centres (w
 RUGBY UNION - Premiership Rugby,2023/24,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - Premiership Rugby,2024/25,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
 RUGBY UNION - Premiership Rugby,2025/26,complete,93,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/",,none
-RUGBY UNION - Premiership Rugby,2026/27,partial,30,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 30 of 90 listed fixtures played, season runs to 20270605; 1 match pages saved raw but not yet in data/games.csv (refresh 2026-12-09 or parse gap)",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
+RUGBY UNION - Premiership Rugby,2026/27,partial,30,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_union/","season in progress: 30 of 90 listed fixtures played, season runs to 20270605",re-run rugby_r2/scripts/run_refresh_loop.sh (resumable)
 RUGBY UNION - Japan League One,2021/22,none,0,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",RugbyPass has no Top League 2021-22 list; League One began 2022-23,none (no permitted source found for it)
 RUGBY UNION - Japan League One,2022/23,complete,100,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none
 RUGBY UNION - Japan League One,2023/24,complete,100,"RugbyPass match centres (www.rugbypass.com, ALLOWED) - rugby_r2/",,none

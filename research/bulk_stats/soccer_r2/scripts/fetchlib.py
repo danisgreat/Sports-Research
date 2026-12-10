@@ -8,6 +8,9 @@ UA = "Mozilla/5.0 (research data download)"
 RFIELDS = ["url", "retrieved_at", "http_status", "bytes", "sha256", "raw_path"]
 
 
+BLOCKED_HOSTS = {"en.wikipedia.org"}  # coordinator stop 2026-12-10 (HTTP 429 on 9 Dec)
+
+
 class HostStopped(Exception):
     pass
 
@@ -37,7 +40,7 @@ class Fetcher:
 
     def _check(self, url):
         host = urllib.parse.urlparse(url).hostname.lower()
-        if host in self.stopped:
+        if host in self.stopped or host in BLOCKED_HOSTS:
             raise HostStopped(host)
         if host not in self.robots:
             self.robots[host] = source_audit.robots(host)

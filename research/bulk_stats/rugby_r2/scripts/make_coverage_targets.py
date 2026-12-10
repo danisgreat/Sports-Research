@@ -2,7 +2,7 @@
 Writes COVERAGE_TARGETS.csv to rugby_union/, rugby_league/ and rugby_r2/ (union + league together). Re-runnable."""
 import csv, collections, os
 HERE = os.path.dirname(os.path.abspath(__file__)); BULK = os.path.dirname(os.path.dirname(HERE))
-TODAY = "20261209"
+TODAY = "20261210"
 COLS = ["competition", "season", "status", "games_saved", "source", "gap_reason", "next_action"]
 
 def rd(p):
@@ -34,7 +34,7 @@ UNION = [  # label, root, comp_uri, seasons wanted, kind
 WINTER = ["2021/22", "2022/23", "2023/24", "2024/25", "2025/26", "2026/27"]
 CAL = ["2021", "2022", "2023", "2024", "2025", "2026"]
 WINTER_URIS = {"european-champions-cup", "japan-rugby-league-one", "top-14", "united-rugby-championship", "premiership", "challenge-cup"}
-LAST_FETCH_NOTE = "season list and match pages re-checked 2026-12-09 (refresh_current.py)"
+LAST_FETCH_NOTE = "season list and match pages re-checked 2026-12-10 (refresh_current.py, with pre-kickoff stale-page refetch)"
 
 def union_rows():
     out = []

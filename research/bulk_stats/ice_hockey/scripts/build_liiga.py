@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COMP = "Liiga"
 HEL = ZoneInfo("Europe/Helsinki")
-CUTOFF = "2026-12-05"
+CUTOFF = "2026-12-09"
 DROP = re.compile(r"odd|moneyline|spread|line|price|bet|logo|picture|video|sponsor|extra_", re.I)  # betting-like names + media
 def lbl(s): return f"{int(s)-1}-{str(s)[2:]}"
 def tz(iso):

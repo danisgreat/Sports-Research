@@ -1,5 +1,7 @@
 """Wikipedia /wiki/ season pages (en.wikipedia.org ALLOWED for /wiki/; /w/api.php is BLOCKED and never used).
 Candidate titles per competition and season; every status (200/404) is logged in data/wikipedia_pages_index.csv."""
+import sys as _s  # WIKI_STOPPED
+print("en.wikipedia.org is stopped (HTTP 429, 9 Dec 2026); script disabled until the owner lifts it"); _s.exit(3)
 import csv, os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 from politefetch import Fetcher, HostStopped

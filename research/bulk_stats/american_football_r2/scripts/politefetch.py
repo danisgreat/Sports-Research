@@ -21,6 +21,8 @@ class Fetcher:
         self.delay = delay
         self.last = 0.0
         self.stopped = set()
+        _sf = os.path.join(root, 'STOPPED_HOSTS.txt')
+        if os.path.exists(_sf): self.stopped = set(open(_sf).read().split())  # host-level stops (incl. en.wikipedia.org, 10 Dec 2026)
         self.done = {}      # url -> raw_path (status 200)
         self.redirs = {}    # url -> location
         self.status = {}    # url -> last status

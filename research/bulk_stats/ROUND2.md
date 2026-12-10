@@ -88,3 +88,35 @@ are not committed.
   www.footballdatabase.eu, www.khl.ru, en.khl.ru, stats.iihf.com, www.hokej.cz.
 - **No permitted source found:** NFL play-by-play, CFL box scores, KHL, AHL regular season, ATP/WTA 2026 match statistics beyond the
   Match Charting sample, xG and line-ups for Ligue 1, Eredivisie, Primeira, MLS and Brasileirao 2025-26.
+
+## Update of 10 December 2026, later (third snapshot; data cutoff 9 December 2026; raw main data, no derived data)
+
+Owner: keep the raw data, cut off at 9 December 2026, cover the full calendar year 2026 up to 9 December and the 2025-26 season, then 2021-2025.
+Every sport folder's `COVERAGE_TARGETS.csv` was regenerated from the files on disk (counts are computed, not typed). Where this section and the
+earlier 10 December section differ, this one holds.
+
+- **Baseball:** the MLB Stats API queue finished with a re-check of every schedule to 9 December. Every Final game in 2021-2026 has its
+  feed except about 860 MLB spring-training and All-Star games, which were queued last. The existing tables in `baseball_r2/data/` were
+  rebuilt from all feeds (same schema and file names, 0 feed errors; `games.csv.gz` 45,383 rows); the 7 December tables were not
+  re-committed. `plays` is now split into three parts. No permitted game-level source for NPB, KBO, CPBL or Premier12.
+- **Basketball:** NBA 2026-27 to 8 December (mirror) and Fox to 9 December; NCAA D-I men to 8 December; NBL 2026-27 83 games with box scores
+  to 9 December. EuroLeague, EuroCup, ACB, BSL and Greek league stay at their 5-6 December Wikipedia state (host stopped).
+- **Ice hockey:** NHL 2021-22 to 2026-27 from a labelled public mirror (fastRhockey, CC BY 4.0; workaround for the NHL API, which is
+  blocked for scripts): 498 games for 2026-27 to 9 December. SHL regular-season series ids were wrong for 2021-22 to 2024-25 and
+  were corrected; 2025-26 has 364 games and the older seasons were still downloading. Liiga to 9 December. KHL, DEL, AHL regular season,
+  Swiss NL, Czech and Danish: no permitted source.
+- **American football:** NFL 2026 (193 games to 7 December) from `nfldata` and `nfl-raw` mirrors (workaround; odds/spread/ticket/fantasy
+  fields dropped); the per-game JSON for earlier seasons was downloading. NCAA FBS mirror stops 29 November. No CFL box scores.
+- **Soccer:** 11v11 lists to 9 December for the Premier League, Champions League, Europa League and Championship; Fox box pages for the big four and
+  Champions League still crawling. Dated results for Ligue 1, Eredivisie, Primeira and Brasileirao end 20 September. The
+  football-data-style team-stats mirror ends 3 September and is now refused by the access check. No xG or shots from a permitted source.
+- **Cricket:** Cricsheet to 8 December (13,263 matches in the tables from 2021 on; the whole archive is larger). **Rugby:** union lists to 6 December,
+  league seasons ended by 21 November.
+- **Tennis:** results to November from TennisExplorer (new labelled workaround, results only, odds cells removed) plus the round-one
+  mirrors; Match Charting refreshed (937 charted 2026 matches); serve and return stats stay partial. **AFL:** men's 2021-2026 complete
+  to the Grand Final (26 September 2026) plus Brownlow and season stats pages; AFLW and state leagues Wikipedia season pages only.
+- **Wikipedia:** `en.wikipedia.org` returned HTTP 429 on 9 December in the tennis crawl and is stopped for every sport. About 40 soccer and 7 cricket
+  Wikipedia pages were fetched on 10 December after that, before the stop was applied to the other folders (it had been recorded only for
+  tennis); no 429 came back on those requests. Saved pages are kept.
+- **Not in this commit:** raw pages (about 14 GB), earlier table backups, and downloads still running when it was taken (SHL older
+  seasons, NFL per-game JSON, Fox soccer crawl, TennisExplorer lower tiers).

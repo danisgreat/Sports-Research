@@ -90,6 +90,19 @@ def main():
             ok = lambda r: in_scope(r["tournamentUri"], r["tournamentTitle"], r["season_code"])
         else:
             ok = lambda r: "women" not in (r["tournamentTitle"] or "").lower() and r["comp_uri"] != "the-rugby-championship"
+        # 10 Dec 2026 fix: a match page saved before the game was played (retrieved < kickoff + 3 h) is stale; fetch it again
+        import datetime as _dt
+        rt = {}
+        for rr in csv.DictReader(open(os.path.join(ROOT, "RECEIPTS.csv"), newline="")):
+            if rr["http_status"] == "200": rt[rr["url"]] = rr["retrieved_at"]
+        nstale = 0
+        for r in rows:
+            u = r["url"]
+            if r["played"] == "True" and u in f.done and u in rt and r.get("epoch"):
+                got = _dt.datetime.fromisoformat(rt[u]).timestamp()
+                if got < int(r["epoch"]) + 3 * 3600:
+                    f.done.pop(u); nstale += 1
+        print("stale pre-kickoff pages to refetch:", nstale, flush=True)
         todo = [r for r in rows if r["played"] == "True" and r["url"] and "%" not in r["url"] and ok(r)
                 and r["url"] not in f.done]
         print("new match pages to fetch:", len(todo), flush=True)

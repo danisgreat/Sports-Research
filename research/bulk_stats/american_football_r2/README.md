@@ -67,3 +67,9 @@ Draft cross-check with nfldata: 2023 99 of 102 names agree, 2024 252 of 257 (res
 ## Files
 raw/ (262 gzip pages), RECEIPTS.csv, SOURCES_TRIED.csv, scripts/ (politefetch.py, crawl_wiki.py, wikitables.py,
 parse_cfl.py, parse_greycup.py, parse_nfl.py). Size 25 MB.
+
+## Addendum 10 Dec 2026 (freshness refresh to 9 Dec)
+- Stopped host: en.wikipedia.org (HTTP 429, tennis crawl, 9 Dec) added to STOPPED_HOSTS.txt; politefetch.py now honours STOPPED_HOSTS.txt and run_targets_loop.sh / run_targets2.sh exit at once. Saved Wikipedia pages (CFL, NFL rosters/drafts, FBS/FCS, UFL, ELF, GFL, LFA, IFAF) are kept; CFL data are as of 6 Dec (the 2026 Grey Cup is included); no CFL box source exists.
+- New workaround files (source_type=workaround, index WORKAROUND_FILES.csv, script scripts/dl_mirrors_1210.py, log scripts/dl_mirrors_1210.log, relaunch scripts/run_mirrors_1210.sh): nflverse/nfldata games.csv, standings.csv, teams.csv (odds/spread/moneyline/total_line columns dropped by name); sportsdataverse/nfl-raw per-game NFL JSON (nfl/raw/<season>/<game_id>.json, original provider api.nfl.com Shield game data; keys named odds/spread/ticket/fantasy dropped by name; top-level `status` is stale "SCHEDULED" but summary.phase is FINAL): drives, plays (play-by-play), scoring summaries, team and player stats, weather, attendance. Order: 2026, 2025, ... 2021, all games with a final score up to 2026-12-09 (NFL 2026 scores to week 13, Monday 2026-12-07).
+- cfbfastR 2026 files re-read: mirror holds 899 FBS-slate games to 2026-11-29 only (conference championships 5-6 Dec not in it); previous copies in raw_prev_20261209/. Fox college-football scoreboard ignores week/date parameters, so past weeks cannot be enumerated.
+- Fox NFL: week 13 scoreboard re-read (scores to Mon 7 Dec) and ids 11298-11312 (fox_r2/state/plan.tsv).

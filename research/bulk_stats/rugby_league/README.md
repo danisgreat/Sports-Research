@@ -110,3 +110,6 @@ From nrl.com (NRL, NRLW, State of Origin, Women's State of Origin only):
 
 ## Scripts (scripts/)
 politefetch.py (resumable fetcher), crawl_rlp.py, crawl_nrlcom.py, parse_rlp.py, parse_nrlcom.py; crawl logs. Re-running a crawl skips every URL already in RECEIPTS.csv.
+
+## Refresh, 10 Dec 2026
+See rugby_r2/README.md (same refresh and parse run). Last played game saved: Premiership and Top 14 2026-12-06, URC 2026-12-05 (union); rugby league seasons ended by 2026-11-21. COVERAGE_TARGETS.csv regenerated 2026-12-10. en.wikipedia.org is a stopped host.

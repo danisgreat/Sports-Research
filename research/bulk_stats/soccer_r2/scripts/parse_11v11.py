@@ -24,6 +24,7 @@ def players(s):
 M, L, S, G, C = [], [], [], [], []
 for p in sorted(glob.glob(os.path.join(D, "raw/11v11/matches/*/*.html.gz"))):
     comp_slug, y = os.path.basename(os.path.dirname(p)).rsplit("_", 1)
+    if comp_slug not in COMP: continue  # Europa League / WC / Euro / Copa pages are raw only (tgt_11v11)
     code, cname = COMP[comp_slug]
     season = f"{int(y)-1}-{str(y)[2:]}"
     fn = os.path.basename(p)[:-8]

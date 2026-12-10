@@ -32,7 +32,7 @@ for code, comp, seasons, path in SRC:
         if code == "FRA-L1":          # round one has Ligue 1 results (football.json); here only the txt for goals/cross-check
             l1.append((s, g, go)); continue
         games += g; goals += go
-games = [g for g in games if g["date"] and g["date"] <= "2026-12-05"]
+games = [g for g in games if g["date"] and g["date"] <= "2026-12-09"]
 for g in games:
     if g["status"] in ("no_result", ""):
         g["status"] = "no_result_in_source"

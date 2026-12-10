@@ -21,3 +21,36 @@ ids	soccer	664801	664860
 ids	soccer	644486	644530
 ids	soccer	710806	710850
 ids	soccer	664690	664734
+sb_dates	soccer	2026-12-06	2026-12-09	premier-league
+sb_dates	soccer	2026-12-06	2026-12-09	bundesliga
+sb_dates	soccer	2026-12-06	2026-12-09	la-liga
+sb_dates	soccer	2026-12-06	2026-12-09	serie-a
+sb_dates	nba	2026-12-06	2026-12-09
+sb_dates	nhl	2026-12-06	2026-12-09
+sb_weeks	nfl	reg	13	14	2026-12-09	2026	2026-11-30
+sb_dates	soccer	2026-09-01	2026-12-09	champions-league
+sb_dates	soccer	2025-08-01	2026-06-01	premier-league
+sb_dates	soccer	2025-08-01	2026-06-01	bundesliga
+sb_dates	soccer	2025-08-01	2026-06-01	la-liga
+sb_dates	soccer	2025-08-01	2026-06-01	serie-a
+sb_dates	soccer	2026-09-01	2026-12-10	europa-league
+sb_dates	soccer	2026-08-01	2026-12-09	eredivisie
+sb_dates	soccer	2026-02-01	2026-12-09	mls
+sb_dates	soccer	2025-09-01	2026-06-01	champions-league
+sb_dates	soccer	2025-09-01	2026-06-01	europa-league
+sb_dates	soccer	2025-08-01	2026-06-01	eredivisie
+sb_dates	soccer	2025-02-01	2025-12-31	mls
+sb_dates	soccer	2024-09-01	2025-06-01	champions-league
+sb_dates	soccer	2024-09-01	2025-06-01	europa-league
+sb_dates	soccer	2024-08-01	2025-06-01	eredivisie
+sb_dates	soccer	2024-02-01	2024-12-31	mls
+sb_dates	soccer	2023-09-01	2024-06-01	champions-league
+sb_dates	soccer	2023-09-01	2024-06-01	europa-league
+sb_dates	soccer	2023-08-01	2024-06-01	eredivisie
+sb_dates	soccer	2022-09-01	2023-06-01	champions-league
+sb_dates	soccer	2022-09-01	2023-06-01	europa-league
+sb_dates	soccer	2022-08-01	2023-06-01	eredivisie
+ids	nba	106857	106890
+ids	nhl	45027	45075
+ids	nfl	11298	11312
+sb_dates	nhl	2026-09-29	2026-10-05

@@ -1,18 +1,17 @@
-# Cricket: every Cricsheet match from 1 January 2021 to 4 December 2026
+# Cricket: every Cricsheet match from 1 January 2021 to 8 December 2026
 
 Source: [Cricsheet](https://cricsheet.org) (access check ALLOWED; free, no login; data under the Open Data Commons Attribution
-Licence, so credit Cricsheet when publishing). Downloaded 6 December 2026: `all_json.zip` (every match ball by ball, 23,541
-files, 150.6 MB), `register/people.csv` and `register/names.csv`. Hashes are in RECEIPTS.csv. `build.py` rebuilds every table
+Licence, so credit Cricsheet when publishing). Downloaded 6 December 2026 and refreshed 9 and 10 December 2026 (the 10 Dec download is byte-identical to the 9 Dec archive, so Cricsheet has nothing newer; tables rebuilt from `raw/refresh_20261209/all_json_20261209.zip`): `all_json.zip` (every match ball by ball, 150.7 MB), `register/people.csv` and `register/names.csv`. Hashes are in RECEIPTS.csv. `build.py` rebuilds every table
 from the archive.
 
-13,242 matches from 2021 on (Tests 251, ODIs 1,112, T20s/T20Is 9,447, first-class domestic 1,192, one-day domestic 1,239):
+13,263 matches from 2021 on (Tests 251, ODIs 1,119, T20s/T20Is 9,459, first-class domestic 1,195, one-day domestic 1,239):
 internationals (men's and women's) and the main domestic leagues: County Championship, Vitality Blast, IPL, Syed Mushtaq
 Ali, One-Day Cup, BBL, WBBL, PSL, BPL, The Hundred, CPL, Super Smash, Sheffield Shield, ILT20, SA20, Marsh Cup and others.
-The latest match is dated 4 December 2026.
+The latest match is dated 8 December 2026. `python3 build.py <zip> <register dir>` rebuilds the tables. Coverage by competition and season: COVERAGE_TARGETS.csv. en.wikipedia.org is a stopped host (coordinator, 10 Dec 2026): saved Wikipedia pages in wiki_check/ are kept, no new requests.
 
 | table | rows | what |
 |---|---|---|
-| data/matches.csv | 13,242 | date, format, competition, stage, venue (+id), teams, toss, result, margin, method (DLS), player of the match |
+| data/matches.csv | 13,263 | date, format, competition, stage, venue (+id), teams, toss, result, margin, method (DLS), player of the match |
 | data/innings.csv | 28,690 | runs, wickets, legal balls, overs, extras by kind, declared, super over, target |
 | data/player_match_batting.csv | 244,649 | position, runs, balls, 4s, 6s, how out, bowler, fielders |
 | data/player_match_bowling.csv | 170,755 | balls, overs, runs, wickets, wides, no-balls, dots, boundaries conceded, maidens |
