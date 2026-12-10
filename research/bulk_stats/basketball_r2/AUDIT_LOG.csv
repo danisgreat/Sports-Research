@@ -1288,3 +1288,5 @@ checked_at,host,path_type,example_url,robots_http,claude_agent,script,status
 2026-12-09T08:30:01+00:00,www.fiba.basketball,/en/history,https://www.fiba.basketball/en/history/201-fiba-basketball-world-cup/2498/games,200,ALLOWED,ALLOWED,ALLOWED
 2026-12-09T09:36:23+00:00,www.bleague.jp,/schedule/,https://www.bleague.jp/schedule/?tab=1&year=2024&mon=02&day=01&event=&club=&ha=&fb=,200,ALLOWED,ALLOWED,ALLOWED
 2026-12-09T09:36:30+00:00,www.fiba.basketball,/en/history,https://www.fiba.basketball/en/history/357-fiba-womens-basketball-world-cup-qualifying-tournament/208973/games,200,ALLOWED,ALLOWED,ALLOWED
+2026-12-09T12:09:29+00:00,www.bleague.jp,/schedule/,https://www.bleague.jp/schedule/?tab=3&year=2022&mon=10&day=16&event=&club=&ha=&fb=,200,ALLOWED,ALLOWED,ALLOWED
+2026-12-09T15:09:02+00:00,www.bleague.jp,/schedule/,https://www.bleague.jp/schedule/?tab=3&year=2022&mon=02&day=04&event=&club=&ha=&fb=,200,ALLOWED,ALLOWED,ALLOWED

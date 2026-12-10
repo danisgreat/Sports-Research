@@ -30,7 +30,7 @@ def box(sport, fid, href, task, done):
     url = 'https://www.foxsports.com' + (href or f'/{sport}/a-vs-b-game-boxscore-{fid}')
     def keep(b):
         m = CANON.search(b); return bool(m and m.group(3).decode() == str(fid))
-    st, body = foxget.fetch(url, sport, str(fid), keep=keep, gap=2.0)
+    st, body = foxget.fetch(url, sport, str(fid), keep=keep, gap=3.5)
     m = CANON.search(body) if body else None
     canon = m.group(1).decode() if m and m.group(3).decode() == str(fid) else ('' if not body else 'NOT_EVENT')
     raw = f'raw/{sport}/{fid}.html.gz' if canon and canon != 'NOT_EVENT' else ''

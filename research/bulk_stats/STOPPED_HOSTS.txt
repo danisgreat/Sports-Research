@@ -1,0 +1,2 @@
+en.tennistemple.com tennis_r2 HTTP 403 (Cloudflare 'Just a moment' challenge) at https://en.tennistemple.com/match/volynets-kalieva-seoul-2026/9482014/ on 2026-12-09; audit ALLOWED but host challenges scripted clients; no retry, no bypass
+en.wikipedia.org tennis_r2 en.wikipedia.org HTTP 429 at https://en.wikipedia.org/wiki/2023_Thailand_Open_%E2%80%93_Singles

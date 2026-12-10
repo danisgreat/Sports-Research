@@ -30,9 +30,9 @@ for s in ("2026", "2025", "2024", "2023", "2022", "2021"):
         f"source_type=workaround (original ESPN/CFBD blocked): sportsdataverse cfbfastR-cfb-data team/player box, drives, linescores, schedule, pbp parquet + cfbfastR-data play-level CSV; games = distinct game_id in team_box (includes FCS/other opponents); + {pages} Wikipedia FBS/FCS team-season pages saved",
         "no per-game team box score or final-score table from a permitted source other than Wikipedia team pages; ESPN/NCAA/CFBD/sports-reference RULES_UNKNOWN or BLOCKED", "parse step later; bowls/CFP pages saved")
 for t, why in [("NCAA FCS", "Wikipedia FCS team-season pages (schedule/scores) only; no box-score source"),
-               ("UFL", "Wikipedia UFL season pages (results by week)"), ("ELF", "Wikipedia ELF season pages"),
-               ("GFL", "Wikipedia GFL pages: title discovery in progress"), ("X-League", "Wikipedia: title discovery in progress"),
-               ("LFA", "Wikipedia LFA season pages"), ("IFAF World Championship", "Wikipedia IFAF pages")]:
+               ("UFL", "Wikipedia UFL season pages 2024-2026 + 2024/2025 championship_game + 2026_United_Bowl pages"), ("ELF", "Wikipedia ELF season pages 2021-2025 (playoffs/final inline; no separate final pages exist) + 2026 successor-league pages (European Football Alliance / American Football League Europe)"),
+               ("GFL", "Wikipedia 2020-2026_German_Football_League season pages (not '_season' titles), German_Football_League_2, GFL2, German_Bowl_XL-XLII; no pages for German Bowl XLIII+ or GFL2 seasons (404)"), ("X-League", "Wikipedia has NO X-League season articles (all titles 404): saved X-League_(Japan) overview, Japan_X_Bowl, Rice_Bowl, Koshien_Bowl, Tokyo_Bowl, Pearl/Green_Bowl, Asahi_Soft_Drink_Challengers, All_X-League_Team, defunct franchises; Rice Bowl 71st+ pages 404"),
+               ("LFA", "Wikipedia LFA season pages 2021-2024, 2026; no 2025_LFA_season article (404; Wikipedia list skips 2025); Tazon_Mexico, Continental_Football_League_(2026)"), ("IFAF World Championship", "Wikipedia 2025_IFAF_World_Championship, 2023_IFAF_World_Championship, IFAF_World_Championship, Women's, Junior, Flag, regional pages; no 2021 edition page (404)")]:
     add(t, "2021-2026", "see README_TARGETS", "", why, "official league sites RULES_UNKNOWN / unreachable", "")
 with open(os.path.join(R, "COVERAGE_TARGETS.csv"), "w", newline="") as f:
     w = csv.writer(f); w.writerow(["competition", "season", "status", "games_saved", "source", "gap_reason", "next_action"]); w.writerows(rows)

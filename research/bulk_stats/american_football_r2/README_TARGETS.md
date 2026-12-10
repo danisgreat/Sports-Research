@@ -22,3 +22,8 @@ CFL box scores (cfl.ca, static.cfl.ca, api.cfl.ca unreachable/RULES_UNKNOWN), NC
 ## Resume
 cd scripts && nohup ./run_targets_loop.sh >loop.log 2>&1 &     # Wikipedia crawl (resumable via RECEIPTS.csv)
 python3 -I scripts/coverage_targets.py                          # rewrites COVERAGE_TARGETS.csv
+## Follow-up 9 Dec (scripts/targets_crawl2.py, run_targets2.sh; finished DONE2)
+Real Wikipedia titles found from saved overview pages: GFL = `<year>_German_Football_League` (2020-2026), German_Football_League_2, GFL2, German_Bowl_XL-XLII;
+UFL = 2026_United_Bowl, 202x_UFL_championship_game; ELF successor 2026 pages; IFAF 2023/2025 + regional pages. X-League has no season articles on en.wikipedia
+(overview/bowl pages only). No page exists for: German Bowl XLIII+, GFL2 seasons, 2025 LFA season, 2021 IFAF WC, ELF 2025 final (inline on season page).
+FBS/FCS team-season crawl complete: 1633/1633 manifest URLs saved (status 200).

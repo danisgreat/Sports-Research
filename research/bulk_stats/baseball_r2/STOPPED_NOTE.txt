@@ -1,1 +1,0 @@
-statsapi.mlb.com stopped by operator at raw cap (not a 403/429); resume only if the cap is raised

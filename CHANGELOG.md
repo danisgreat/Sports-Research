@@ -1,5 +1,13 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 — bulk statistics, second snapshot (owner request; no version change)
+
+Owner: push a snapshot to PR #27 and report. [Index](research/bulk_stats/ROUND2.md).
+- All runnable downloaders finished: baseball game feeds 41,100 (raw), Fox pages 9,682, cricket 23,563 matches; eleven hosts stopped by
+  the host and not retried. `STOPPED_HOSTS.txt` added.
+- Baseball tables and coverage table not rebuilt from the newer feeds. Raw pages are not committed. FREEZE-v2 holds: no statistical,
+  selection or kit change.
+
 ## 9 December 2026 — bulk statistics, target competitions (owner request; no version change)
 
 Owner: make sure the listed top competitions in ten sports are recorded and downloading, raw main data for 2026 and 2025-26 first, no derived data. [Index](research/bulk_stats/ROUND2.md), [list](research/bulk_stats/TARGET_COMPETITIONS.md).

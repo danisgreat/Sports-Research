@@ -1,0 +1,69 @@
+premiership seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22', '2020/21', '2019/20']
+   premiership 2021/22 202101 games 159
+   premiership 2022/23 202201 games 113
+   premiership 2023/24 202301 games 93
+   premiership 2024/25 202401 games 93
+   premiership 2025/26 202501 games 93
+   premiership 2026/27 202601 games 90
+top-14 seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22']
+   top-14 2021/22 202101 games 187
+   top-14 2022/23 202201 games 187
+   top-14 2023/24 202301 games 187
+   top-14 2024/25 202401 games 187
+   top-14 2025/26 202501 games 187
+   top-14 2026/27 202601 games 182
+united-rugby-championship seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22']
+   united-rugby-championship 2021/22 202101 games 151
+   united-rugby-championship 2022/23 202201 games 151
+   united-rugby-championship 2023/24 202301 games 151
+   united-rugby-championship 2024/25 202401 games 151
+   united-rugby-championship 2025/26 202501 games 151
+   united-rugby-championship 2026/27 202601 games 144
+super-rugby seasons available: ['2027', '2026', '2025', '2024', '2023', '2022', '2021']
+   super-rugby 2021 202100 games 69
+   super-rugby 2022 202200 games 91
+   super-rugby 2023 202300 games 91
+   super-rugby 2024 202400 games 91
+   super-rugby 2025 202500 games 83
+   super-rugby 2026 202600 games 83
+six-nations seasons available: ['2027', '2026', '2025', '2024', '2023', '2022', '2021']
+   six-nations 2021 202100 games 15
+   six-nations 2022 202200 games 15
+   six-nations 2023 202300 games 15
+   six-nations 2024 202400 games 15
+   six-nations 2025 202500 games 15
+   six-nations 2026 202600 games 15
+the-rugby-championship seasons available: ['2025', '2024', '2023', '2022', '2021']
+   the-rugby-championship 2021 202100 games 12
+   the-rugby-championship 2022 202200 games 12
+   the-rugby-championship 2023 202300 games 6
+   the-rugby-championship 2024 202400 games 12
+   the-rugby-championship 2025 202500 games 12
+  missing season the-rugby-championship 2026
+rugby-world-cup seasons available: ['2027', '2023']
+   rugby-world-cup 2023 202300 games 48
+internationals seasons available: ['2026', '2025', '2024', '2023', '2022', '2021']
+   internationals 2021 202100 games 72
+   internationals 2022 202200 games 84
+   internationals 2023 202300 games 109
+   internationals 2024 202400 games 116
+   internationals 2025 202500 games 96
+   internationals 2026 202600 games 146
+autumn-nations-series seasons available: []
+  missing season autumn-nations-series 2021
+  missing season autumn-nations-series 2022
+  missing season autumn-nations-series 2023
+  missing season autumn-nations-series 2024
+  missing season autumn-nations-series 2025
+  missing season autumn-nations-series 2026
+nations-championship seasons available: ['2026']
+  missing season nations-championship 2021
+  missing season nations-championship 2022
+  missing season nations-championship 2023
+  missing season nations-championship 2024
+  missing season nations-championship 2025
+  html instead of json, retry nations-championship 2026 0
+  html instead of json, retry nations-championship 2026 1
+  html instead of json, retry nations-championship 2026 2
+   nations-championship 2026 202600 games 42
+indexed 3788

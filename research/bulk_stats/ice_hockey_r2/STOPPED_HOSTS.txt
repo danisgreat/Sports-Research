@@ -2,3 +2,4 @@ www.hokej.cz
 www.khl.ru
 en.khl.ru
 stats.iihf.com
+www.del.org

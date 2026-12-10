@@ -68,3 +68,23 @@ labelled `source_type=workaround` with provider, repo, retrieval date and licenc
 | `fox_r2/` | Fox box scores: NBA 2025-26, NHL 2025-26 crawl in progress (index only in git). |
 
 Still open: the Fox NBA and NHL 2025-26 crawl, tennis and AFL Wikipedia crawls, DEL and SHL history, futbol24 older seasons.
+
+## Update of 10 December 2026 (second snapshot; raw main data, no derived data)
+
+Every downloader that can run has finished. The working copy holds about 14 GB of raw pages and tables; this commit carries the small
+files (coverage files, indexes, receipts, sources-tried lists, scripts, tables) in the same way as the 9 December snapshot. Raw pages
+are not committed.
+
+- **Baseball:** the MLB Stats API queue finished ("all queued feeds done", 10 December 03:14 UTC): 41,100 game feeds saved for MLB,
+  Triple-A, NCAA, WBC, Liga Mexicana, the winter leagues and the Caribbean Series, 2021-2026. The tables committed under
+  `baseball_r2/data/` were built on 7 December (45,277 games) and were **not rebuilt** from the newer feeds, and
+  `baseball_r2/COVERAGE_TARGETS.csv` is the 9 December table: the games-saved counts in both are out of date until they are
+  regenerated from the feeds.
+- **Fox Sports:** 9,682 pages. NBA and NHL 2025-26 and the soccer id ranges (UEFA ranges extended past their edge games) are done.
+- **Soccer, American football, SHL, B.League, FIBA, futbol24, Swiss NL:** finished. Rugby refresh is a loop that only re-checks.
+- **Stopped by the host, not retried or bypassed (11 entries in `STOPPED_HOSTS.txt` and the folder files):** en.wikipedia.org
+  (tennis crawl, HTTP 429; tennis draw pages are complete for 2026 and 2025 and partial for 2023-24, none for 2021-22),
+  en.tennistemple.com (403 challenge), theahl.com (429), www.del.org (403), www.footywire.com (challenge), www.euroleague.net,
+  www.footballdatabase.eu, www.khl.ru, en.khl.ru, stats.iihf.com, www.hokej.cz.
+- **No permitted source found:** NFL play-by-play, CFL box scores, KHL, AHL regular season, ATP/WTA 2026 match statistics beyond the
+  Match Charting sample, xG and line-ups for Ligue 1, Eredivisie, Primeira, MLS and Brasileirao 2025-26.
