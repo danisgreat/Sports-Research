@@ -1,5 +1,11 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 10 December 2026 (final, later) — bulk statistics, fifth snapshot with downloads still running (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Premier League feed about 42%, CHL 70%, NPB about 41%, G League box scores 26%, WTA stats 16% of main-draw singles; Super League, ACB, SHL and TennisExplorer finished.
+- Raw pages are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 (final) — bulk statistics, fourth snapshot after the network was opened (owner request; no version change)
 
 Owner: push the final snapshot when the agents finish. [Index](research/bulk_stats/ROUND2.md).

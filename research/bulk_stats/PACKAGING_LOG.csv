@@ -6,7 +6,7 @@ excluded,baseball_r2/rebuild3.out,1935
 excluded,baseball_r2/dl_fg.out,0
 excluded,baseball_r2/rebuild4.out,2601
 excluded,baseball_r2/dl_github.out,0
-gzipped,baseball_r2/RECEIPTS.csv,11040878
+gzipped,baseball_r2/RECEIPTS.csv,11479221
 excluded,baseball_r2/dl_statsapi.out,0
 excluded,baseball_r2/rebuild2.out,422
 excluded,baseball_r2/dl_savant.out,0
@@ -92,7 +92,7 @@ excluded,baseball_r2/data/pitches_part21.csv.gz,87621664
 excluded,baseball_r2/data/statcast_pitches_2023_part01.csv.gz,50159052
 excluded,baseball_r2/data/pitches_part04.csv.gz,91455922
 excluded,baseball_r2/data/pitches_part17.csv.gz,90502636
-gzipped,basketball_r2/bleague_index.tsv,31897786
+gzipped,basketball_r2/bleague_index.tsv,39202618
 gzipped,basketball_r2/data_prev_20261209/nbl_player_box.csv,4286281
 gzipped,basketball_r2/data/nbl_player_box.csv,4762914
 gzipped,cricket/data_prev_20261206/matches.csv,3819431
@@ -102,7 +102,7 @@ gzipped,cricket/data/match_players.csv,12132848
 gzipped,cricket/data/_match_index_20261209.csv,3445300
 gzipped,cricket/data/player_match_bowling.csv,11640471
 gzipped,cricket/data/player_match_fielding.csv,5239051
-gzipped,fox_r2/RECEIPTS.csv,4935035
+gzipped,fox_r2/RECEIPTS.csv,5611918
 gzipped,fox_r2/data_prev_20261209/nba/events.csv,41935333
 gzipped,fox_r2/data_prev_20261209/nba/team_game_stats.csv,5669498
 gzipped,fox_r2/data_prev_20261209/nhl/player_game_stats_skaters.csv,4123573
@@ -136,7 +136,7 @@ excluded,fox_r2/state/gl_nba_nikola-jokic_2024.json,6274
 excluded,fox_r2/state/gl_nba_nikola-jokic_2022.json,6478
 excluded,fox_r2/state/gl_nhl_connor-mcdavid_2025.json,5989
 excluded,fox_r2/state/dec_912636.json,1903803
-excluded,fox_r2/state/extract.log,15038
+excluded,fox_r2/state/extract.log,16256
 excluded,fox_r2/state/gl_soccer_gregor-kobel_2023.json,440
 excluded,fox_r2/state/gl_nba_nikola-jokic_2025.json,5365
 excluded,fox_r2/state/plan_v6_before_dec10.tsv,636
@@ -159,11 +159,11 @@ excluded,fox_r2/state/gl_nhl_connor-mcdavid_2021.json,6894
 excluded,fox_r2/state/build_1210.log,540
 excluded,fox_r2/state/gl_mlb_aaron-judge_2022.json,11540
 excluded,fox_r2/state/plan_priority_bbhfb_dec9.tsv,217
-excluded,fox_r2/state/done_tasks.txt,3078
+excluded,fox_r2/state/done_tasks.txt,3581
 excluded,fox_r2/state/last_request,18
 excluded,fox_r2/state/gl_nfl_patrick-mahomes-ii_2025.json,1574
 excluded,fox_r2/state/plan_v3_dates.tsv,1924
-excluded,fox_r2/state/crawl.log,4757
+excluded,fox_r2/state/crawl.log,5407
 excluded,fox_r2/state/index_bad_run1.csv,10807
 excluded,fox_r2/state/gl_nfl_patrick-mahomes-ii_2023.json,2062
 excluded,fox_r2/state/gl_mlb_aaron-judge_2024.json,11907
@@ -172,7 +172,7 @@ excluded,fox_r2/state/build_1210_b.log,540
 excluded,fox_r2/state/t_soc.json,134381
 excluded,fox_r2/state/soccer_anchors2.json,13268
 excluded,fox_r2/state/dec_106843.json,3508102
-excluded,fox_r2/state/crawl_priority.log,543
+excluded,fox_r2/state/crawl_priority.log,695
 excluded,fox_r2/state/gl_nba_nikola-jokic_2021.json,5582
 excluded,fox_r2/state/ext/nba/106591.json.gz,10279
 excluded,fox_r2/state/ext/nba/44468.json.gz,11205
@@ -10634,6 +10634,7 @@ gzipped,rugby_r2/league/data/player_game_stats.csv,23827325
 gzipped,rugby_r2/league/data/scoresheet_events.csv,6297997
 gzipped,rugby_union/data/player_game_stats.csv,40329087
 gzipped,rugby_union/data/scoring_events.csv,30395562
+gzipped,soccer_r2/RECEIPTS.csv,3195819
 excluded,soccer_r2/scripts/parse_11v11.out,172
 excluded,soccer_r2/scripts/parse_11v11_20261210.out,161
 gzipped,soccer_r2/data_prev_20261210/wiki_results.csv,4045309
@@ -10644,6 +10645,8 @@ gzipped,soccer_r2/data/managers_by_game_derived.csv,7630781
 gzipped,tennis/data/matches.csv,6810948
 gzipped,tennis_r2/data/te_lower_matches_2025.csv,7922498
 gzipped,tennis_r2/data/te_lower_matches_2026.csv,7477151
+gzipped,tennis_r2/data/te_lower_matches_2022.csv,7575152
+gzipped,tennis_r2/data/te_lower_matches_2021.csv,6388373
 gzipped,tennis_r2/data/te_lower_matches_2024.csv,7901514
-gzipped,tennis_r2/data/te_lower_matches_2023.csv,6907551
+gzipped,tennis_r2/data/te_lower_matches_2023.csv,8066990
 gzipped,tennis_r2/data/match_stats.csv,4832539

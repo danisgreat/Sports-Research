@@ -143,3 +143,13 @@ Receipt hosts re-audited for this snapshot: 76 hosts, 58 ALLOWED, 18 NO_RULES_FI
   Fox soccer crawl, TennisExplorer lower tiers. Resume with `resume_all.sh`; cached URLs are not refetched.
 - **Open decision for the owner:** Squiggle's terms ask for a contact email in the User-Agent; none was sent. A project mailbox is needed before heavier use.
 - **Not in this commit:** raw pages (about 19 GB on the build container), earlier table backups, pitch-level tables.
+
+## Update of 10 December 2026, final (fifth snapshot; downloads still running; data cutoff 9 December 2026; raw main data, no derived data)
+
+Taken at about 14:15 UTC on the owner's request while downloads continued. Coverage tables regenerated; receipt hosts re-audited (76 hosts, 58 ALLOWED, 18 NO_RULES_FILE, none refused).
+Progress at the time (saved files against planned totals; some totals are estimates):
+- Finished: Super League reports (999), Liga ACB, SHL older seasons, TennisExplorer lower tiers.
+- Running: Premier League feed about 42% (2026-27 and 2025-26 done, 2024-25 about 90%, 2021-2024 to do); Champions Hockey League 70% (457 of 654 matches);
+  NPB about 41% (2,248 of about 5,400 box pages); NBA G League box scores 26% (1,042 of 3,984 games); WTA stats 16% of main-draw singles (3,052 of 19,576) and 9% of the full plan (35,840);
+  Fox soccer plan about 96%.
+- Tables built from partial downloads are partial. Rerun the coverage scripts after each run ends.
