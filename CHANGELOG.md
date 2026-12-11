@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 11 December 2026 (tenth) — bulk statistics, WTA download finished (owner request; no version change)
+
+Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).
+- WTA stats table completed for 2021 to 2026 (224,638 stat rows; main draw, qualifying and doubles); tournament table now includes ITF-level events (details only). Sources audited, values as recorded.
+- All downloads started this round are finished; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 11 December 2026 (ninth) — bulk statistics, FotMob extract tables (owner request; no version change)
 
 Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).

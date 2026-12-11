@@ -202,3 +202,11 @@ Taken at about 05:30 UTC. Header scans (price, odds, spread, ticket, fantasy, pr
 - **Gaps:** 3 Championship 2025/26 matches are listed as finished but have no page saved; the list pages show 6,867 finished matches up to the cutoff. FotMob market-value and price fields were not read or tabled.
 - **WTA stats:** table refreshed to 170,042 rows; qualifying and doubles are still downloading, so those are partial.
 - **Gaps with no permitted source and stopped hosts:** unchanged from the eighth snapshot.
+
+## Update of 11 December 2026 (tenth snapshot; WTA download finished; data cutoff 9 December 2026)
+
+Taken at about 13:15 UTC. Header scans (price, odds, spread, ticket, fantasy, prediction, betting and similar words): 0 hits. No file over 95 MB; the nine files in `HELD_BACK.md` stay held back.
+- **WTA tables (tennis_r2/data, values as recorded, provenance on every row):** `wta_match_stats` now has 224,638 rows over the 35,848 matches (2021 to 2026), covering main-draw singles, qualifying and doubles; 1% of match files (61 to 84 per season) came back empty from the WTA API and have no stat rows. `wta_tournaments` now lists 3,891 tournaments, 3,326 of them ITF-level events; the WTA API returns no matches for ITF events, so those rows are tournament details only.
+- **Download:** the WTA download is finished. The rules check that gates each run failed three times while fetching robots.txt (api.wtatennis.com returns 404 there, so there is no rules file); each time the run stopped itself, was restarted, and fetched the skipped matches. That was a failed check, not a block by the site, and no host was added to the stopped list.
+- **All the downloads started this round are finished** (FotMob, ESAKE, KBO, US Open, Wimbledon, Roland-Garros, CFL players, WTA). Coverage tables regenerated.
+- **Gaps with no permitted source and stopped hosts:** unchanged (en.wikipedia.org and www.wtatennis.com stopped; no retry, no bypass).
