@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 11 December 2026 (ninth) — bulk statistics, FotMob extract tables (owner request; no version change)
+
+Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for FotMob (6,864 matches, team and player stats with xG, line-ups, events and shots, 15 competitions); the WTA stats table is refreshed. Sources audited, values as recorded.
+- WTA qualifying and doubles stats are still downloading; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 11 December 2026 (eighth) — bulk statistics, extract tables for the KBO, slams, CFL players and ESAKE (owner request; no version change)
 
 Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).

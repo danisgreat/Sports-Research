@@ -193,3 +193,12 @@ Taken at about 04:30 UTC. Header scans (price, odds, spread, ticket, fantasy, pr
 - **Still downloading, raw only, no tables yet:** FotMob (xG, line-ups and player stats for 15 competitions, about 74 percent) and WTA stats (qualifying and doubles, about 71 percent of the plan).
 - **Gaps with no permitted source (unchanged):** KHL, DEL, AHL regular season, Czech Extraliga, Danish league, KBL, EuroLeague and EuroCup, CPBL, CFL box scores, ATP tour stats after 17 January, ITF men, NCAA FBS after 29 November, AFLW/VFL/SANFL player stats.
 - **Stopped hosts (unchanged):** en.wikipedia.org (HTTP 429) and www.wtatennis.com (HTTP 403 on a guessed path); no retry, no bypass.
+
+## Update of 11 December 2026 (ninth snapshot; FotMob extract tables; WTA stats table refreshed; WTA qualifying and doubles still downloading; data cutoff 9 December 2026)
+
+Taken at about 05:30 UTC. Header scans (price, odds, spread, ticket, fantasy, prediction, betting and similar words): 0 hits other than `line_breaking_passes`, a passing stat. No file over 95 MB; the nine files in `HELD_BACK.md` stay held back. www.fotmob.com audited ALLOWED.
+- **FotMob tables (soccer_r2/data, values as recorded, provenance on every row):** 6,864 matches (`fotmob_matches`), 1,788,480 team-stat rows including xG (`fotmob_team_stats`), 292,361 player-stat rows (`fotmob_player_stats`), 319,283 line-up rows, 112,963 events (goals, cards, substitutions, VAR, missed penalties) and 181,030 shots with xG (`fotmob_shots`). Fifteen competitions: the 2025-26 and 2026-27 seasons for the top European leagues plus MLS, Brasileirão, Copa Libertadores and the 2026 World Cup.
+- **Checks:** 6,864 distinct match ids, none on two list pages, no unreadable files; every one of the 13,728 team line-ups has 11 starters; scores equal the goal events in 6,860 of 6,862 matches that have events; player goals plus own goals credited to the other side equal the team score in 6,862 of 6,863. The two exceptions are awarded 0-3 results (Copa Libertadores 2025 and 2026) with no goal events, kept as recorded.
+- **Gaps:** 3 Championship 2025/26 matches are listed as finished but have no page saved; the list pages show 6,867 finished matches up to the cutoff. FotMob market-value and price fields were not read or tabled.
+- **WTA stats:** table refreshed to 170,042 rows; qualifying and doubles are still downloading, so those are partial.
+- **Gaps with no permitted source and stopped hosts:** unchanged from the eighth snapshot.

@@ -1,0 +1,4 @@
+check,match_id,league,season,detail
+score_vs_goal_events,4756717,Copa Libertadores,2025,score 0-3 goal events 0-0 status=AW
+player_goals_vs_team_goals,4756717,Copa Libertadores,2025,score 0-3; sum of player goals 0-0; own goals credited 0-0
+score_vs_goal_events,5261460,Copa Libertadores,2026,"score 0-3 but no goal events, status=AW awarded=True"

@@ -1,0 +1,28 @@
+league_id,league,season,list_page_file,listed_matches,listed_finished,listed_finished_on_or_before_cutoff,listed_finished_after_cutoff,listed_cancelled,match_files_found,match_files_unreadable,parsed_into_matches_table,listed_target_not_yet_fetched,parsed_without_team_stats,parsed_without_player_stats,parsed_without_lineups,parsed_without_goal_card_sub_events,parsed_without_shots,parsed_without_any_stats,cancelled_awarded_or_unfinished
+54,Bundesliga,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_54_matches_bundesliga_season_2025_2F2026.clean.gz,306,306,306,0,0,306,0,306,0,0,0,0,0,0,0,0
+54,Bundesliga,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_54_matches_bundesliga_season_2026_2F2027.clean.gz,306,108,108,0,0,108,0,108,0,0,0,0,0,0,0,0
+42,Champions League,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_42_matches_champions-league_season_2025_2F2026.clean.gz,189,189,189,0,0,189,0,189,0,0,0,0,0,0,0,0
+42,Champions League,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_42_matches_champions-league_season_2026_2F2027.clean.gz,144,108,108,0,0,108,0,108,0,0,0,0,0,0,0,0
+48,Championship,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_48_matches_championship_season_2025_2F2026.clean.gz,560,558,558,0,5,555,0,555,3,0,0,0,0,3,0,0
+48,Championship,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_48_matches_championship_season_2026_2F2027.clean.gz,552,240,240,0,0,240,0,240,0,0,0,0,0,0,0,0
+45,Copa Libertadores,2025,raw/fotmob_1210/www.fotmob.com_leagues_45_matches_copa-libertadores_season_2025.clean.gz,125,125,125,0,0,125,0,125,0,0,0,0,0,0,0,1
+45,Copa Libertadores,2026,raw/fotmob_1210/www.fotmob.com_leagues_45_matches_copa-libertadores_season_2026.clean.gz,155,155,155,0,0,155,0,155,0,1,1,0,1,0,1,1
+57,Eredivisie,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_57_matches_eredivisie_season_2025_2F2026.clean.gz,309,309,309,0,0,309,0,309,0,0,0,0,0,0,0,0
+57,Eredivisie,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_57_matches_eredivisie_season_2026_2F2027.clean.gz,306,134,134,0,1,134,0,134,0,0,0,0,0,0,0,0
+73,Europa League,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_73_matches_europa-league_season_2025_2F2026.clean.gz,189,189,189,0,0,189,0,189,0,0,0,0,0,0,0,0
+73,Europa League,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_73_matches_europa-league_season_2026_2F2027.clean.gz,144,108,90,18,0,90,0,90,0,0,0,0,0,0,0,0
+87,LaLiga,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_87_matches_laliga_season_2025_2F2026.clean.gz,380,380,380,0,0,380,0,380,0,0,0,0,0,0,0,0
+87,LaLiga,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_87_matches_laliga_season_2026_2F2027.clean.gz,380,152,152,0,0,152,0,152,0,0,0,0,0,0,0,0
+61,Liga Portugal,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_61_matches_liga-portugal_season_2025_2F2026.clean.gz,306,306,306,0,0,306,0,306,0,0,0,0,0,0,0,0
+61,Liga Portugal,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_61_matches_liga-portugal_season_2026_2F2027.clean.gz,306,116,116,0,0,116,0,116,0,0,0,0,0,0,0,0
+53,Ligue 1,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_53_matches_ligue-1_season_2025_2F2026.clean.gz,306,306,306,0,0,306,0,306,0,0,0,0,1,0,0,0
+53,Ligue 1,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_53_matches_ligue-1_season_2026_2F2027.clean.gz,306,117,117,0,0,117,0,117,0,0,0,0,0,0,0,0
+130,MLS,2025,raw/fotmob_1210/www.fotmob.com_leagues_130_matches_mls_season_2025.clean.gz,540,540,540,0,0,540,0,540,0,0,0,0,0,0,0,0
+130,MLS,2026,raw/fotmob_1210/www.fotmob.com_leagues_130_matches_mls_season_2026.clean.gz,538,535,535,0,0,535,0,535,0,0,0,0,0,0,0,0
+47,Premier League,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_47_matches_premier-league_season_2025_2F2026.clean.gz,380,380,380,0,0,380,0,380,0,0,0,0,0,0,0,0
+47,Premier League,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_47_matches_premier-league_season_2026_2F2027.clean.gz,380,140,140,0,0,140,0,140,0,0,0,0,0,0,0,0
+55,Serie A,2025/2026,raw/fotmob_1210/www.fotmob.com_leagues_55_matches_serie_season_2025_2F2026.clean.gz,380,380,380,0,0,380,0,380,0,0,0,0,0,0,0,0
+55,Serie A,2026/2027,raw/fotmob_1210/www.fotmob.com_leagues_55_matches_serie_season_2026_2F2027.clean.gz,380,140,140,0,0,140,0,140,0,0,0,0,0,0,0,0
+268,Série A,2025,raw/fotmob_1210/www.fotmob.com_leagues_268_matches_serie_season_2025.clean.gz,380,380,380,0,0,380,0,380,0,0,0,0,0,0,0,0
+268,Série A,2026,raw/fotmob_1210/www.fotmob.com_leagues_268_matches_serie_season_2026.clean.gz,380,380,380,0,0,380,0,380,0,0,0,0,0,0,0,0
+77,World Cup,2026,raw/fotmob_1210/www.fotmob.com_leagues_77_matches_world-cup_season_2026.clean.gz,104,104,104,0,0,104,0,104,0,0,0,0,0,0,0,0

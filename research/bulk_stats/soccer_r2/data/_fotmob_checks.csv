@@ -1,0 +1,35 @@
+check,scope,value,detail
+list_pages,all,27,readable list pages; unreadable 0
+match_ids_in_more_than_one_list_page,all,0,
+match_files_on_disk_at_start,all,6864,www.fotmob.com_match_*.clean.gz
+match_files_unreadable_or_truncated_skipped,all,0,
+match_files_without_pageprops_skipped,all,0,
+matches_dropped_after_cutoff_2026-12-09,all,0,kickoff date later than the cutoff
+matches_parsed_rows_in_fotmob_matches,all,6864,
+files_without_receipt_row,all,0,"url reconstructed, retrieved_at empty"
+file_id_differs_from_general_matchId,all,0,
+match_ids_unique,all,yes,6864 distinct match ids over 6864 readable pages; duplicates []
+matches_fetched_but_not_in_any_list_page,all,0,
+score_vs_goal_events_checked,all,6862,
+score_vs_goal_events_mismatch,all,2,
+score_vs_goal_events_not_checkable_no_events,all,2,
+player_goals_vs_team_goals_checked,all,6863,
+player_goals_equal_team_score,all,6284,
+player_goals_plus_opposition_own_goals_equal_team_score,all,6862,
+lineup_team_sides_checked,all,13728,
+lineup_team_sides_not_11_starters,all,0,
+player_stat_value_conflicts_between_groups,all,0,same stat key in two groups with different value/total (first kept)
+event_types_tabled,all,112963,"Substitution=62447, Card=29242, Goal=19908, VAR=830, MissedPenalty=536"
+event_types_not_tabled,all,23329,"Half=13742, AddedTime=7911, Comment=1643, PenaltyShootout=33"
+banned_key_names_found_in_pages,all,3,"marketValue (6864 pages); totalStarterMarketValue (6817 pages); Price (13 pages) -- not read, not tabled"
+banned_stat_keys_or_titles_hit_in_tabled_sections,all,0, -- skipped
+banned_column_names_in_output_tables,all,0,headers asserted clean (extract_common.banned + market value/poll/insight/predict/fantasy/betting/odds/bookmaker)
+listed_matches_all_list_pages,all,8731,
+listed_finished_on_or_before_cutoff,all,6867,the downloader's target set
+match_files_found,all,6864,
+parsed_into_matches_table,all,6864,
+listed_target_not_yet_fetched,all,3,download still running
+parsed_without_team_stats,all,1,
+parsed_without_player_stats,all,1,
+parsed_without_lineups,all,0,
+parsed_without_any_stats,all,1,no team stats and no player stats
