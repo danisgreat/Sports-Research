@@ -1,5 +1,12 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 11 December 2026 (eighth) — bulk statistics, extract tables for the KBO, slams, CFL players and ESAKE (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for KBO, the 2026 US Open, Wimbledon and Roland-Garros, CFL 2026 players, and ESAKE (Greek basketball, playoffs filled); WTA stats table refreshed; sources audited, values as recorded.
+- FotMob and the WTA qualifying and doubles stats are still downloading; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 10 December 2026 (final, seventh) — bulk statistics, first snapshot with the extract tables for the new sources (owner request; no version change)
 
 Owner: continue the extract tables and the gap research; commit all but the biggest tables. [Index](research/bulk_stats/ROUND2.md).
