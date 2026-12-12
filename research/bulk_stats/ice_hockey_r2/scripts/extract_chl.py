@@ -110,7 +110,10 @@ def main():
                   (sb.get("venue") or m.get("venue") or {}).get("_entityId"), (sb.get("venue") or m.get("venue") or {}).get("name"), sb.get("audience"),
                   h.get("_entityId"), h.get("externalId"), h.get("name"), h.get("shortName"), sc.get("home"),
                   a.get("_entityId"), a.get("externalId"), a.get("name"), a.get("shortName"), sc.get("away"),
-                  "|".join(p.get("shortName") or "" for p in periods), (sb.get("link") or {}).get("url")] + prov["scoreboard"])
+                  "|".join(p.get("shortName") or "" for p in periods), (sb.get("link") or {}).get("url")] + prov["scoreboard"] +
+                 # extra fields (12 Dec 2026), appended at the end: aggregate series score of two-leg ties, "date not confirmed" flag, feed modify time
+                 [(sb.get("results") or {}).get("seriesScores", {}).get("home"), (sb.get("results") or {}).get("seriesScores", {}).get("away"),
+                  sb.get("startDateNotConfirmed"), sb.get("_modifyDate")])
         # period scores
         ph = pa = 0
         for i, p in enumerate(periods, 1):
@@ -176,7 +179,8 @@ def main():
     out["chl_matches"] = write_table("chl_matches", ["match_id", "external_id", "season", "start_date_utc", "status", "state", "state_short", "stage_group", "round_order", "round_name",
                                                      "venue_id", "venue_name", "audience", "home_team_id", "home_team_external_id", "home_team_name", "home_team_short",
                                                      "home_score", "away_team_id", "away_team_external_id", "away_team_name", "away_team_short", "away_score",
-                                                     "periods_played", "match_page_path"] + pv, M)
+                                                     "periods_played", "match_page_path"] + pv +
+                                                    ["series_score_home", "series_score_away", "start_date_not_confirmed", "feed_modify_date_utc"], M)
     out["chl_period_scores"] = write_table("chl_period_scores", ["match_id", "period_index", "period_name", "period_short", "period_status", "home_goals", "away_goals"] + pv, PER)
     eh = ["match_id", "period_index", "period_short", "seq", "action_type", "action_external_id", "team_side", "regular_time_sec", "title", "description"]
     for j in (1, 2, 3):

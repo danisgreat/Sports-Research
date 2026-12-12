@@ -163,3 +163,23 @@ offline), scripts/coverage.py, RECEIPTS.csv, download.log, raw/*.gz.
 | Liiga | 2025-26 | playoffs | team_game_stats | 120 | 2026-03-20 | 2026-05-13 |
 | Liiga | 2025-26 | runkosarja | team_game_stats | 960 | 2025-09-09 | 2026-03-17 |
 | Liiga | 2026-27 | runkosarja | team_game_stats | 484 | 2026-09-01 | 2026-12-05 |
+
+
+## Extra fields (12 Dec 2026)
+Liiga (liiga.fi API JSON in raw/): existing tables untouched; backup of data/ in `data_prev_extra_1212/` (excluded from git). New side tables from `python3 -I scripts/build_liiga_extra.py` (~50 s; same game selection as build_liiga.py: 2,833 finished games to 2026-12-09, 2,823 unique season / game_id) and checks from `python3 -I scripts/check_liiga_extra.py`. Keys: competition, season, season_param, tournament, game_id (+ team_id / player_id); source_url and retrieved_at on every row.
+| table | rows | content |
+|---|---:|---|
+| penalty_events | 20,251 | every penalty: period, game / penalty begin and end time (s), fault name / type, minutes, player, served-by, team |
+| goalkeeper_events | 4,364 | goalie in / out events: previous / next goalie, empty net, begin / end time |
+| goal_event_extra | 15,800 | scorer / assist ids with goals / assists so far in the season as printed |
+| game_extra | 2,833 | playoff pair / phase / required wins, rankings, placeholders, stale flag, end time, current period |
+| game_periods | 21,809 | per period start / end time and goals home / away |
+| game_awards | 17,271 | game awards (id, name, category, points, issuer, player, team) |
+| lineup_extra | 167,649 | line, rookie flag, jersey, role code per player |
+| team_period_stats | 18,854 | per period team stats exactly as the stats file lists them |
+| player_period_stats | 396,644 | per period player stats (11 top-level + 39 period keys, snake-cased with `period_` prefix); FLAG: includes the source's own expected-goals fields (`expected_goals_*`), a model output of the source, kept as printed; drop if not wanted |
+| player_game_tracking | 119,189 | top speed, hardest shot |
+| puck_control_periods | 8,296 | puck control durations per period |
+Skipped: buyTicketsUrl (ticket link), logos / pictures / video URLs, sponsors, extra descriptions.
+Checks: game_periods goals = final score 2,833/2,833; sum of penalty_events minutes = team_game_stats.penalty_minutes for 5,316 of 5,666 team-games (the stats file lacks some overtime periods; none of the 350 differences is in a game with 3 or fewer periods); team_period_stats `goals` summed over periods = final score in only 2,162 of 2,833 games (the source's period-level team goals are unreliable, e.g. game 49296 period 1 away goals 0 vs 3; reported as recorded); skater period goals = team period goals 2,332/2,833; 20 random rows per table vs raw JSON 20/20 for all 11 tables.
+Pre-existing issues noticed (not changed): `games.csv` has 10 duplicated games (2,833 rows, 2,823 unique: playout / qualification games appear in both `playoffs` and their own list with different `tournament`), my extra tables keep the same key; `player_game_stats` has the builder-derived column `save_pct_derived`; games' `period_entries` is 5 or 33 (padded), not a period count.

@@ -53,7 +53,14 @@ SETS = [("schedules", "nhl_schedule", "nhl_schedule"), ("game_info", "game_info"
         ("game_rosters", "game_rosters", "nhl_game_rosters"), ("officials", "officials", "nhl_officials"), ("penalties", "penalties", "nhl_penalties"),
         ("scoring", "scoring", "nhl_scoring"), ("scratches", "scratches", "nhl_scratches"), ("three_stars", "three_stars", "nhl_three_stars"),
         ("shots_by_period", "shots_by_period", "nhl_shots_by_period"), ("pbp_lite", "play_by_play_lite", "nhl_plays")]
-for ds, stem, name in (SETS if sys.argv[1:] != ["checks"] else []):   # "checks" = run only the checks below
+# Extra tables (12 Dec 2026): the mirror's shifts file (line-change rows: players on / off the ice with ids, one row per change per team; 17 columns,
+# ~4 M rows) was not tabled before. New tables are written in parts under 38 MB. Modes: no argument = every table; "extra" = only SETS_EXTRA; "checks" = checks only.
+SETS_EXTRA = [("shifts", "shifts", "nhl_shift_changes")]
+import extract_common
+mode = sys.argv[1:]
+todo = [] if mode == ["checks"] else (SETS_EXTRA if mode == ["extra"] else SETS + SETS_EXTRA)
+for ds, stem, name in todo:
+    extract_common.PART_LIMIT = 38_000_000 if (ds, stem, name) in SETS_EXTRA else 85_000_000
     fs = files(ds, stem)
     cols = []
     for p in fs:
