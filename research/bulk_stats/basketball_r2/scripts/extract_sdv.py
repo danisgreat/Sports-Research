@@ -4,8 +4,12 @@
       play-by-play for nba and wnba only, core columns (ESPN play fields as given; the package's lag/lead/seconds-remaining helper columns omitted)
   NBA Stats via hoopR-nba-stats-data: nbastats_schedules, nbastats_lineups (season lineup aggregates as published by stats.nba.com)
   NCAA via ncaa-mbb-hoops-data: ncaa_mbb schedule, team_box, player_box, rosters
-Not tabled (kept in raw/, see README): mbb and ncaa_mbb play-by-play (13.2 M / 17.9 M rows), shots for all leagues (shot plays with coordinates are
-in the nba / wnba play tables), ncaa_mbb lineups (stints built by the package, not a source table). 404 stub files are skipped.
+12 Dec 2026 additions: sdv_mbb_plays (ESPN men's college play-by-play, same core columns as nba / wnba plays), sdv_ncaa_mbb_plays (NCAA play-by-play: only the
+source-stated columns: score, period, clock, event team and the event text), sdv_ncaa_mbb_shots (NCAA shot locations: x, y, made, point value, shooter; the package's
+dist_ft / shot_zone are computed from x, y and are not tabled). Files are cut into parts of at most ~36 MB.
+Not tabled (kept in raw/, see README): nba / wnba / mbb shots (ESPN shooting plays, a subset of the plays tables), ncaa_mbb lineups (stints built by the package, not a
+source table), the package's parsed / derived play columns (is_* flags, shot_family, possession numbers, seconds-remaining helpers, on-floor players).
+404 stub files are skipped.
 Dropped by name: odds / prediction-like columns (e.g. pregame_home_prob) and display-only columns (logo, colour, headshot / href links).
 Rows of games dated after 2026-12-09 are dropped. Season keys are the season end year. Run: python3 -I scripts/extract_sdv.py"""
 import csv, gzip, io, os, re, sys, glob, collections
@@ -102,7 +106,7 @@ for lg in ("nba", "wnba", "mbb"):
                                                          extra_cols={p: prov(p) for p in fs}, drop_cols=drop)
     for ds in ("team_box", "player_box", "game_rosters", "officials", "standings", "team_season_stats", "player_season_stats", "rosters"):
         build(f"sdv_{lg}_{ds}", f"{lg}/{ds}", late)
-    if lg in ("nba", "wnba"):
+    if lg in ("nba", "wnba", "mbb"):
         build(f"sdv_{lg}_plays", f"{lg}/pbp", late, keep=PBP_CORE)
     # checks: completed games per season vs team_box games; team_box points vs schedule score
     if not ONLY:
@@ -144,11 +148,16 @@ late_n, sched_n = late_ids("nbastats/schedules", "game_id", ("game_date",))
 build("sdv_nbastats_schedules", "nbastats/schedules", late_n)
 build("sdv_nbastats_lineups", "nbastats/lineups", set())
 late_c, sched_c = late_ids("ncaa_mbb/schedule", "contest_id", ("game_date",))
+NCAA_PBP_KEEP = ["season", "contest_id", "espn_game_id", "game_date", "home", "away", "period", "clock", "home_score", "away_score", "event_team", "event_description",
+                 "home_ncaa_team_id", "home_espn_team_id", "away_ncaa_team_id", "away_espn_team_id", "event_team_ncaa_team_id", "event_team_espn_team_id"]
+NCAA_SHOTS_KEEP = ["season", "contest_id", "espn_game_id", "team_id", "ncaa_team_id", "espn_team_id", "shooter_id", "shooter_player_id", "shooter_clean_name", "shot_x", "shot_y",
+                   "shot_type", "made", "point_value", "period", "sec_left", "source"]
 for ds, nm in (("schedule", "sdv_ncaa_mbb_schedule"), ("team_box", "sdv_ncaa_mbb_team_box"), ("player_box", "sdv_ncaa_mbb_player_box"),
-               ("rosters", "sdv_ncaa_mbb_rosters")):
+               ("rosters", "sdv_ncaa_mbb_rosters"), ("pbp", "sdv_ncaa_mbb_plays"), ("shots", "sdv_ncaa_mbb_shots")):
     if ONLY and nm not in ONLY:
         continue
     fs = files(f"ncaa_mbb/{ds}")
     drop = [c for c in cols_of(fs) if DISPLAY.search(c)]
     idc = "contest_id" if "contest_id" in cols_of(fs) else "game_id"
-    summary[nm] = arrow_to_tables(DATA, nm, fs, date_cols=DATES, extra_cols={p: prov(p) for p in fs}, drop_cols=drop, drop_where=(idc, late_c))
+    keep = NCAA_PBP_KEEP if ds == "pbp" else (NCAA_SHOTS_KEEP if ds == "shots" else None)
+    summary[nm] = arrow_to_tables(DATA, nm, fs, date_cols=DATES, extra_cols={p: prov(p) for p in fs}, keep_cols=keep, drop_cols=drop, drop_where=(idc, late_c))

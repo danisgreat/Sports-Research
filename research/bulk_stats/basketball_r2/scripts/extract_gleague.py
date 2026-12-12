@@ -24,7 +24,7 @@ def load_receipts():
     return rec
 
 
-def write_table(name, header, rows, limit=90 * 1024 * 1024):
+def write_table(name, header, rows, limit=38 * 1024 * 1024):
     os.makedirs(DATA, exist_ok=True)
     for old in glob.glob(os.path.join(DATA, name + ".csv")) + glob.glob(os.path.join(DATA, name + ".csv.gz")) + glob.glob(os.path.join(DATA, name + "_part*.csv*")):
         os.remove(old)
@@ -95,6 +95,7 @@ def main():
     print("games in logs", len(games), "kept <= cutoff", len(keep))
 
     G, TB, PB, LS, OF, IN = [], [], [], [], [], []
+    BC, SB, SS, LM = [], [], [], []   # extra tables (12 Dec 2026): broadcasters, starters/bench, season series, last meeting
     fails = []
     pb_header = tb_header = None
     checks = collections.Counter()
@@ -115,6 +116,18 @@ def main():
         sm = dict(zip(hs, srow[0])) if srow else {}
         hi, irow = rs(js, "GameInfo")
         gi = dict(zip(hi, irow[0])) if irow else {}
+        # extra (12 Dec 2026): every GameSummary row (one per national broadcaster listed), SeasonSeries, LastMeeting
+        for k, r in enumerate(srow, 1):
+            d = dict(zip(hs, r))
+            BC.append([gid, k, (d.get("NATL_TV_BROADCASTER_ABBREVIATION") or "").strip(), (d.get("LIVE_PERIOD_TIME_BCAST") or "").strip(), fs, us, ts_])
+        hss, ssrows = rs(js, "SeasonSeries")
+        for r in ssrows:
+            d = dict(zip(hss, r))
+            SS.append([gid] + [d.get(k) for k in SS_COLS] + [fs, us, ts_])
+        hlm, lmrows = rs(js, "LastMeeting")
+        for r in lmrows:
+            d = dict(zip(hlm, r))
+            LM.append([gid] + [d.get(k) for k in LM_COLS] + [fs, us, ts_])
         hl, lrows = rs(js, "LineScore")
         ls = {r[hl.index("TEAM_ID")]: dict(zip(hl, r)) for r in lrows}
         home, vis = sm.get("HOME_TEAM_ID"), sm.get("VISITOR_TEAM_ID")
@@ -140,6 +153,10 @@ def main():
         hp, prow = rs(jb, "PlayerStats")
         ht, trow = rs(jb, "TeamStats")
         hos, osrow = rs(js, "OtherStats")
+        hsb, sbrows = rs(jb, "TeamStarterBenchStats")
+        for r in sbrows:
+            d = dict(zip(hsb, r))
+            SB.append([gid, g["game_date"]] + [d.get(k) for k in SB_COLS] + [fb, ub, tb_])
         dropped |= {x for x in hp + ht + hos if BANNED.search(x)}
         kp, kt = keep_cols(hp), keep_cols(ht)
         if pb_header is None and hp:
@@ -184,6 +201,11 @@ def main():
     out["gleague_line_scores"] = write_table("gleague_line_scores", ["game_id"] + [snake(x) for x in LS_COLS] + prov, LS)
     out["gleague_officials"] = write_table("gleague_officials", ["game_id", "official_id", "first_name", "last_name", "jersey_num"] + prov, OF)
     out["gleague_inactives"] = write_table("gleague_inactives", ["game_id", "team_id", "team_abbreviation", "team_city", "team_name", "player_id", "first_name", "last_name", "jersey_num"] + prov, IN)
+    out["gleague_game_broadcasters"] = write_table("gleague_game_broadcasters", ["game_id", "row_no", "natl_tv_broadcaster_abbreviation", "live_period_time_bcast"] + prov, BC)
+    out["gleague_starter_bench"] = write_table("gleague_starter_bench", ["game_id", "game_date"] + [snake(x) for x in SB_COLS] + prov, SB)
+    out["gleague_season_series"] = write_table("gleague_season_series", ["game_id"] + [snake(x) for x in SS_COLS] + prov, SS)
+    out["gleague_last_meeting"] = write_table("gleague_last_meeting", ["game_id"] + [snake(x) for x in LM_COLS] + prov, LM)
+    print("extra rows: game_broadcasters", len(BC), "starter_bench", len(SB), "season_series", len(SS), "last_meeting", len(LM))
     print("rows: games", len(G), "team_box", len(TB), "player_box", len(PB), "line_scores", len(LS), "officials", len(OF), "inactives", len(IN))
     print("files:", {k: [os.path.basename(x) for x in v] for k, v in out.items()})
     print("dropped banned columns:", sorted(dropped))
@@ -198,6 +220,13 @@ def main():
 
 LS_COLS = ["GAME_DATE_EST", "TEAM_ID", "TEAM_ABBREVIATION", "TEAM_CITY_NAME", "TEAM_NICKNAME", "TEAM_WINS_LOSSES",
            "PTS_QTR1", "PTS_QTR2", "PTS_QTR3", "PTS_QTR4"] + [f"PTS_OT{i}" for i in range(1, 11)] + ["PTS"]
+# extra (12 Dec 2026). AvailableVideo flags (video/tracking availability) are not statistics and are not tabled.
+SB_COLS = ["TEAM_ID", "TEAM_NAME", "TEAM_ABBREVIATION", "TEAM_CITY", "STARTERS_BENCH", "MIN", "FGM", "FGA", "FG_PCT", "FG3M", "FG3A", "FG3_PCT", "FTM", "FTA",
+           "FT_PCT", "OREB", "DREB", "REB", "AST", "STL", "BLK", "TO", "PF", "PTS"]
+SS_COLS = ["HOME_TEAM_ID", "VISITOR_TEAM_ID", "GAME_DATE_EST", "HOME_TEAM_WINS", "HOME_TEAM_LOSSES", "SERIES_LEADER"]
+LM_COLS = ["LAST_GAME_ID", "LAST_GAME_DATE_EST", "LAST_GAME_HOME_TEAM_ID", "LAST_GAME_HOME_TEAM_CITY", "LAST_GAME_HOME_TEAM_NAME", "LAST_GAME_HOME_TEAM_ABBREVIATION",
+           "LAST_GAME_HOME_TEAM_POINTS", "LAST_GAME_VISITOR_TEAM_ID", "LAST_GAME_VISITOR_TEAM_CITY", "LAST_GAME_VISITOR_TEAM_NAME", "LAST_GAME_VISITOR_TEAM_CITY1",
+           "LAST_GAME_VISITOR_TEAM_POINTS"]
 OTHER_COLS = ["PTS_PAINT", "PTS_2ND_CHANCE", "PTS_FB", "LARGEST_LEAD", "LEAD_CHANGES", "TIMES_TIED", "TEAM_TURNOVERS", "TOTAL_TURNOVERS", "TEAM_REBOUNDS", "PTS_OFF_TO"]
 GAME_COLS = ["game_id", "season", "season_id", "season_type", "also_listed_under_playin", "game_date", "game_date_est", "game_sequence", "gamecode",
              "game_status_id", "game_status_text", "season_start_year", "live_period",

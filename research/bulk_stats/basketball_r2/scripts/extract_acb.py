@@ -20,7 +20,7 @@ def load_receipts():
     return rec
 
 
-def write_table(name, header, rows, limit=90 * 1024 * 1024):
+def write_table(name, header, rows, limit=38 * 1024 * 1024):
     os.makedirs(DATA, exist_ok=True)
     for old in glob.glob(os.path.join(DATA, name + ".csv")) + glob.glob(os.path.join(DATA, name + ".csv.gz")) + glob.glob(os.path.join(DATA, name + "_part*.csv*")):
         os.remove(old)
@@ -75,6 +75,8 @@ def main():
     rec = load_receipts()
     files = sorted(glob.glob(os.path.join(RAW, "live.acb.com_es_partidos_*_estadisticas.gz")))
     G, P, T = [], [], []
+    PP, TP = [], []   # extra (12 Dec 2026): per-period (quarter / overtime) player and team box lines
+    pchecks = collections.Counter(); pbad = []
     seen = {}
     skipped = collections.Counter()
     fails = []
@@ -115,7 +117,10 @@ def main():
                   aw["id"], aw.get("clubId"), aw.get("fullName"), aw.get("shortName"), aw.get("abbreviatedName"), h.get("currentAwayScore")] + qcols +
                  [st.get("arena"), st.get("attendance"), " | ".join(st.get("referees") or [])] +
                  [" | ".join(x.get("headCoach") or "" for x in st["teamBoxscores"][:1]), " | ".join(x.get("headCoach") or "" for x in st["teamBoxscores"][1:2]),
-                  os.path.basename(f), url, ts])
+                  os.path.basename(f), url, ts] +
+                 [h.get("currentHomeBonus"), h.get("currentAwayBonus"),
+                  " | ".join(c.get("name") or "" for c in (h.get("broadcastChannels") or {}).get("primary") or []),
+                  " | ".join(c.get("name") or "" for c in (h.get("broadcastChannels") or {}).get("secondary") or [])])
         if len(qs) > 7:
             bad.append((mid, "more than 3 overtimes"))
         for tbx in st["teamBoxscores"]:
@@ -136,6 +141,33 @@ def main():
                 d = s.get(kind) or {}
                 T.append([mid, team["id"], team.get("clubId"), team.get("fullName"), team.get("abbreviatedName"), side, kind, tbx.get("headCoach"),
                           " | ".join(tbx.get("assistantCoaches") or [])] + [d.get(k) for k in STATS] + [os.path.basename(f), url, ts])
+            # extra: every non-zero period of statsByPeriods (quarter 1-4, overtimes 5-7); quarter 0 is the full game (tabled above)
+            perpts = collections.defaultdict(int)
+            for per in tbx["statsByPeriods"]:
+                q = per.get("quarter")
+                if q == 0:
+                    continue
+                ps = per["stats"]; ppsum = 0
+                for pl in ps["players"]:
+                    pp = pl["player"]
+                    PP.append([mid, team["id"], team.get("abbreviatedName"), side, q, pp.get("id"), pp.get("shirtNumber"), pp.get("firstInitialAndLastName"),
+                               pp.get("firstName"), pp.get("lastName"), int(bool(pl.get("isStarted"))), pl.get("playTime")] +
+                              [pl.get(k) for k in STATS] + [os.path.basename(f), url, ts])
+                    ppsum += pl.get("points") or 0
+                for kind in ("team", "total"):
+                    d = ps.get(kind) or {}
+                    TP.append([mid, team["id"], team.get("abbreviatedName"), side, q, kind] + [d.get(k) for k in STATS] + [os.path.basename(f), url, ts])
+                qt = (ps.get("total") or {}).get("points")
+                pchecks["team_period_rows"] += 1
+                if ppsum + ((ps.get("team") or {}).get("points") or 0) == qt: pchecks["period_player_pts_plus_team_row_eq_period_total"] += 1
+                else: pbad.append((mid, side, q, "player sum", ppsum, "period total", qt))
+                if qt == (qs.get(q) or {}).get(side): pchecks["period_total_eq_header_quarter_score"] += 1
+                else: pbad.append((mid, side, q, "period total", qt, "header quarter", (qs.get(q) or {}).get(side)))
+                perpts[q] = qt
+            if perpts:
+                pchecks["team_games_with_periods"] += 1
+                if sum(perpts.values()) == (s.get("total") or {}).get("points"): pchecks["sum_of_period_totals_eq_full_game_points"] += 1
+                else: pbad.append((mid, side, "sum of periods", sum(perpts.values()), "full game", (s.get("total") or {}).get("points")))
             tot = (s.get("total") or {}).get("points")
             score = h.get("currentHomeScore") if side == "home" else h.get("currentAwayScore")
             checks["team_sides"] += 1
@@ -154,12 +186,18 @@ def main():
     gh = ["match_id", "competition_id", "edition_id", "season", "start_utc", "status", "last_quarter",
           "home_team_id", "home_club_id", "home_team_name", "home_team_short_name", "home_team_abbr", "home_score",
           "away_team_id", "away_club_id", "away_team_name", "away_team_short_name", "away_team_abbr", "away_score"] + qh + \
-         ["arena", "attendance", "referees", "home_head_coach", "away_head_coach"] + prov
+         ["arena", "attendance", "referees", "home_head_coach", "away_head_coach"] + prov + \
+         ["current_home_bonus", "current_away_bonus", "broadcast_channels_primary", "broadcast_channels_secondary"]
+    pph = ["match_id", "team_id", "team_abbr", "home_away", "period", "player_id", "shirt_number", "player_name_short", "first_name", "last_name", "is_started_in_period",
+           "play_time"] + [snake(k) for k in STATS] + prov
+    tph = ["match_id", "team_id", "team_abbr", "home_away", "period", "row_kind"] + [snake(k) for k in STATS] + prov
     ph = ["match_id", "team_id", "team_abbr", "home_away", "player_id", "shirt_number", "player_name_short", "first_name", "last_name", "nickname",
           "game_role", "is_starter", "play_time"] + [snake(k) for k in STATS] + prov
     th = ["match_id", "team_id", "club_id", "team_name", "team_abbr", "home_away", "row_kind", "head_coach", "assistant_coaches"] + [snake(k) for k in STATS] + prov
     G.sort(key=lambda r: r[0]); P.sort(key=lambda r: (r[0], r[3] != "home")); T.sort(key=lambda r: (r[0], r[5] != "home"))
-    out = {"acb_games": write_table("acb_games", gh, G), "acb_player_box": write_table("acb_player_box", ph, P), "acb_team_box": write_table("acb_team_box", th, T)}
+    PP.sort(key=lambda r: (r[0], r[3] != "home", r[4])); TP.sort(key=lambda r: (r[0], r[3] != "home", r[4]))
+    out = {"acb_player_box_by_period": write_table("acb_player_box_by_period", pph, PP), "acb_team_box_by_period": write_table("acb_team_box_by_period", tph, TP),
+           "acb_games": write_table("acb_games", gh, G), "acb_player_box": write_table("acb_player_box", ph, P), "acb_team_box": write_table("acb_team_box", th, T)}
     print("pages", len(files), "games", len(G), "player rows", len(P), "team rows", len(T))
     print("files:", {k: [os.path.basename(x) for x in v] for k, v in out.items()})
     print("skipped:", dict(skipped))
@@ -167,6 +205,8 @@ def main():
     print("games per (season, competition_id):", sorted(per.items()))
     for s in sorted({r[3] for r in G}):
         ds = sorted(r[4] for r in G if r[3] == s); print("  ", s, ds[0], ds[-1])
+    print("extra rows: player_box_by_period", len(PP), "team_box_by_period", len(TP))
+    print("period checks:", dict(pchecks), "period mismatches", len(pbad), pbad[:20])
     print("checks:", dict(checks)); print("mismatches", len(bad), bad[:20]); print("parse failures", len(fails), fails[:20])
 
 

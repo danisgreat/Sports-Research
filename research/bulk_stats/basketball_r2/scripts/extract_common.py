@@ -1,6 +1,6 @@
 """Shared helpers for the raw-extract table builders (extract_*.py). Offline only: reads raw/ files, writes data/ tables.
 Raw files are untrusted data; they are only parsed (json / csv / pyarrow / regex), never executed. Run builders with python3 -I.
-Output rule: CSV; gzipped when the plain file would exceed ~3 MB; no single file over ~85 MB compressed (rolls to _part01, _part02 ...)."""
+Output rule: CSV; gzipped when the plain file would exceed ~3 MB; no single file over ~36 MB compressed (12 Dec 2026; was 85 MB) (rolls to _part01, _part02 ...)."""
 import csv, gzip, io, os, re, glob
 
 CUTOFF = "2026-12-09"
@@ -8,7 +8,7 @@ CUTOFF = "2026-12-09"
 BANNED = re.compile(r"odds|spread|moneyline|money_line|over_?under|total_line|betting|wager|fantasy|prediction|predicted|ticket|"
                     r"favou?rite|pickcenter|price|win_?prob|prob_?win|vegas|bookmaker|\bline_?total|recommend|(^|_)prob($|_)|^prob", re.I)
 PLAIN_LIMIT = 3_000_000
-PART_LIMIT = 85_000_000
+PART_LIMIT = 36_000_000   # 12 Dec 2026: was 85 MB; every written file must stay under 40 MB (rows are checked every 20,000, so a part can overshoot by ~2 MB)
 
 
 def banned(col):
