@@ -1,4 +1,1000 @@
 check,match_id,league,season,detail
 score_vs_goal_events,4756717,Copa Libertadores,2025,score 0-3 goal events 0-0 status=AW
 player_goals_vs_team_goals,4756717,Copa Libertadores,2025,score 0-3; sum of player goals 0-0; own goals credited 0-0
+referee_permatch_value_x_matches_vs_total,5071094,MLS,2026,referee 1001071876 fouls: value 25.52 x matches 34 vs total 740
+referee_permatch_value_x_matches_vs_total,5071211,MLS,2026,referee 1001073149 fouls: value 21.87 x matches 40 vs total 853
+referee_permatch_value_x_matches_vs_total,5071266,MLS,2026,referee 1001077488 fouls: value 27.8 x matches 15 vs total 278
+referee_permatch_value_x_matches_vs_total,5071275,MLS,2026,referee 1001079644 fouls: value 23.24 x matches 30 vs total 488
+referee_permatch_value_x_matches_vs_total,5071276,MLS,2026,referee 1001075101 fouls: value 24.08 x matches 30 vs total 626
+referee_permatch_value_x_matches_vs_total,5071277,MLS,2026,referee 1001072540 fouls: value 23.31 x matches 27 vs total 606
+referee_permatch_value_x_matches_vs_total,5071278,MLS,2026,referee 1001070362 fouls: value 27.7 x matches 24 vs total 637
+referee_permatch_value_x_matches_vs_total,5071279,MLS,2026,referee 1001073070 fouls: value 24.08 x matches 26 vs total 578
+referee_permatch_value_x_matches_vs_total,5071280,MLS,2026,referee 1001080491 fouls: value 26.82 x matches 46 vs total 1019
+referee_permatch_value_x_matches_vs_total,5071281,MLS,2026,referee 1001072059 fouls: value 25.43 x matches 46 vs total 1017
+referee_permatch_value_x_matches_vs_total,5071283,MLS,2026,referee 1001071876 fouls: value 25.85 x matches 33 vs total 672
+referee_permatch_value_x_matches_vs_total,5071284,MLS,2026,referee 1001081370 fouls: value 23.05 x matches 44 vs total 876
+referee_permatch_value_x_matches_vs_total,5071285,MLS,2026,referee 1001077488 fouls: value 27.91 x matches 16 vs total 307
+referee_permatch_value_x_matches_vs_total,5071287,MLS,2026,referee 1001072699 fouls: value 23.32 x matches 48 vs total 956
+referee_permatch_value_x_matches_vs_total,5071288,MLS,2026,referee 1001079644 fouls: value 23.41 x matches 31 vs total 515
+referee_permatch_value_x_matches_vs_total,5071289,MLS,2026,referee 1001072035 fouls: value 19.98 x matches 48 vs total 819
+referee_permatch_value_x_matches_vs_total,5071290,MLS,2026,referee 1001069633 fouls: value 24.5 x matches 28 vs total 588
+referee_permatch_value_x_matches_vs_total,5071291,MLS,2026,referee 1001069778 fouls: value 29.33 x matches 13 vs total 352
+referee_permatch_value_x_matches_vs_total,5071292,MLS,2026,referee 1001070047 fouls: value 25.03 x matches 44 vs total 926
+referee_permatch_value_x_matches_vs_total,5071294,MLS,2026,referee 1001073070 fouls: value 23.76 x matches 27 vs total 594
+referee_permatch_value_x_matches_vs_total,5071295,MLS,2026,referee 1001077019 fouls: value 25.89 x matches 21 vs total 492
+referee_permatch_value_x_matches_vs_total,5071296,MLS,2026,referee 1001075101 fouls: value 23.89 x matches 31 vs total 645
+referee_permatch_value_x_matches_vs_total,5071298,MLS,2026,referee 1001077842 fouls: value 24.43 x matches 41 vs total 904
+referee_permatch_value_x_matches_vs_total,5071299,MLS,2026,referee 1001081370 fouls: value 23.05 x matches 45 vs total 899
+referee_permatch_value_x_matches_vs_total,5071300,MLS,2026,referee 1001069972 fouls: value 23.85 x matches 40 vs total 811
+referee_permatch_value_x_matches_vs_total,5071301,MLS,2026,referee 1001075284 fouls: value 21.15 x matches 31 vs total 550
+referee_permatch_value_x_matches_vs_total,5071302,MLS,2026,referee 1001079717 fouls: value 25.27 x matches 39 vs total 834
+referee_permatch_value_x_matches_vs_total,5071303,MLS,2026,referee 1001072540 fouls: value 22.96 x matches 28 vs total 620
+referee_permatch_value_x_matches_vs_total,5071304,MLS,2026,referee 1001072077 fouls: value 20.96 x matches 33 vs total 587
+referee_permatch_value_x_matches_vs_total,5071305,MLS,2026,referee 1001075908 fouls: value 24.16 x matches 41 vs total 773
+referee_permatch_value_x_matches_vs_total,5071306,MLS,2026,referee 1001081370 fouls: value 22.85 x matches 46 vs total 914
+referee_permatch_value_x_matches_vs_total,5071307,MLS,2026,referee 1001077842 fouls: value 24.45 x matches 42 vs total 929
+referee_permatch_value_x_matches_vs_total,5071308,MLS,2026,referee 1001077019 fouls: value 25.6 x matches 22 vs total 512
+referee_permatch_value_x_matches_vs_total,5071309,MLS,2026,referee 1001069778 fouls: value 29.08 x matches 14 vs total 378
+referee_permatch_value_x_matches_vs_total,5071310,MLS,2026,referee 1001070047 fouls: value 24.92 x matches 44 vs total 947
+referee_permatch_value_x_matches_vs_total,5071313,MLS,2026,referee 1001080491 fouls: value 26.79 x matches 46 vs total 1045
+referee_permatch_value_x_matches_vs_total,5071314,MLS,2026,referee 1001069972 fouls: value 24.14 x matches 41 vs total 845
+referee_permatch_value_x_matches_vs_total,5071315,MLS,2026,referee 1001075522 fouls: value 24.94 x matches 36 vs total 773
+referee_permatch_value_x_matches_vs_total,5071316,MLS,2026,referee 1001072035 fouls: value 19.95 x matches 49 vs total 838
+referee_permatch_value_x_matches_vs_total,5071317,MLS,2026,referee 1001079644 fouls: value 23.43 x matches 31 vs total 539
+referee_permatch_value_x_matches_vs_total,5071318,MLS,2026,referee 1001075908 fouls: value 23.97 x matches 41 vs total 791
+referee_permatch_value_x_matches_vs_total,5071319,MLS,2026,referee 1001072077 fouls: value 20.97 x matches 34 vs total 608
+referee_permatch_value_x_matches_vs_total,5071320,MLS,2026,referee 1001075284 fouls: value 21.44 x matches 32 vs total 579
+referee_permatch_value_x_matches_vs_total,5071321,MLS,2026,referee 1001080491 fouls: value 26.98 x matches 47 vs total 1079
+referee_permatch_value_x_matches_vs_total,5071322,MLS,2026,referee 1001075908 fouls: value 23.94 x matches 42 vs total 814
+referee_permatch_value_x_matches_vs_total,5071323,MLS,2026,referee 1001071902 fouls: value 21.8 x matches 26 vs total 545
+referee_permatch_value_x_matches_vs_total,5071324,MLS,2026,referee 1001079717 fouls: value 25.2 x matches 40 vs total 882
+referee_permatch_value_x_matches_vs_total,5071325,MLS,2026,referee 1001077842 fouls: value 24.26 x matches 42 vs total 946
+referee_permatch_value_x_matches_vs_total,5071326,MLS,2026,referee 1001071876 fouls: value 25.78 x matches 33 vs total 696
+referee_permatch_value_x_matches_vs_total,5071327,MLS,2026,referee 1001074920 fouls: value 23 x matches 36 vs total 736
+referee_permatch_value_x_matches_vs_total,5071328,MLS,2026,referee 1001072077 fouls: value 21.07 x matches 35 vs total 632
+referee_permatch_value_x_matches_vs_total,5071329,MLS,2026,referee 1001073149 fouls: value 21.97 x matches 41 vs total 791
+referee_permatch_value_x_matches_vs_total,5071330,MLS,2026,referee 1001073070 fouls: value 23.5 x matches 28 vs total 611
+referee_permatch_value_x_matches_vs_total,5071331,MLS,2026,referee 1001070047 fouls: value 24.92 x matches 45 vs total 972
+referee_permatch_value_x_matches_vs_total,5071332,MLS,2026,referee 1001072059 fouls: value 25.56 x matches 47 vs total 1048
+referee_permatch_value_x_matches_vs_total,5071333,MLS,2026,referee 1001072035 fouls: value 20.02 x matches 50 vs total 861
+referee_permatch_value_x_matches_vs_total,5071336,MLS,2026,referee 1001079644 fouls: value 23.42 x matches 31 vs total 562
+referee_permatch_value_x_matches_vs_total,5071338,MLS,2026,referee 1001072699 fouls: value 23.38 x matches 48 vs total 982
+referee_permatch_value_x_matches_vs_total,5071339,MLS,2026,referee 1001072035 fouls: value 19.84 x matches 50 vs total 873
+referee_permatch_value_x_matches_vs_total,5071340,MLS,2026,referee 1001071876 fouls: value 25.64 x matches 34 vs total 718
+referee_permatch_value_x_matches_vs_total,5071341,MLS,2026,referee 1001072059 fouls: value 25.67 x matches 48 vs total 1078
+referee_permatch_value_x_matches_vs_total,5071342,MLS,2026,referee 1001077019 fouls: value 25.19 x matches 22 vs total 529
+referee_permatch_value_x_matches_vs_total,5071343,MLS,2026,referee 1001075284 fouls: value 21.5 x matches 32 vs total 602
+referee_permatch_value_x_matches_vs_total,5071344,MLS,2026,referee 1001077488 fouls: value 28 x matches 15 vs total 336
+referee_permatch_value_x_matches_vs_total,5071345,MLS,2026,referee 1001069633 fouls: value 24.52 x matches 28 vs total 613
+referee_permatch_value_x_matches_vs_total,5071347,MLS,2026,referee 1001075101 fouls: value 24 x matches 30 vs total 648
+referee_permatch_value_x_matches_vs_total,5071348,MLS,2026,referee 1001079717 fouls: value 25.31 x matches 41 vs total 911
+referee_permatch_value_x_matches_vs_total,5071349,MLS,2026,referee 1001075284 fouls: value 21.73 x matches 32 vs total 652
+referee_permatch_value_x_matches_vs_total,5071350,MLS,2026,referee 1001069972 fouls: value 23.94 x matches 41 vs total 862
+referee_permatch_value_x_matches_vs_total,5071351,MLS,2026,referee 1001069972 fouls: value 23.95 x matches 42 vs total 886
+referee_permatch_value_x_matches_vs_total,5071352,MLS,2026,referee 1001077488 fouls: value 27.77 x matches 16 vs total 361
+referee_permatch_value_x_matches_vs_total,5071354,MLS,2026,referee 1001075908 fouls: value 23.89 x matches 42 vs total 836
+referee_permatch_value_x_matches_vs_total,5071355,MLS,2026,referee 1001077842 fouls: value 24.45 x matches 43 vs total 978
+referee_permatch_value_x_matches_vs_total,5071356,MLS,2026,referee 1001070047 fouls: value 24.9 x matches 46 vs total 996
+referee_permatch_value_x_matches_vs_total,5071357,MLS,2026,referee 1001071902 fouls: value 22.82 x matches 25 vs total 502
+referee_permatch_value_x_matches_vs_total,5071358,MLS,2026,referee 1001074920 fouls: value 23 x matches 37 vs total 759
+referee_permatch_value_x_matches_vs_total,5071359,MLS,2026,referee 1001075522 fouls: value 25.25 x matches 36 vs total 808
+referee_permatch_value_x_matches_vs_total,5071360,MLS,2026,referee 1001081009 fouls: value 29 x matches 28 vs total 696
+referee_permatch_value_x_matches_vs_total,5071361,MLS,2026,referee 1001080491 fouls: value 26.98 x matches 47 vs total 1106
+referee_permatch_value_x_matches_vs_total,5071362,MLS,2026,referee 1001069633 fouls: value 24.5 x matches 29 vs total 637
+referee_permatch_value_x_matches_vs_total,5071363,MLS,2026,referee 1001072699 fouls: value 23.37 x matches 49 vs total 1005
+referee_permatch_value_x_matches_vs_total,5071364,MLS,2026,referee 1001081370 fouls: value 22.61 x matches 46 vs total 927
+referee_permatch_value_x_matches_vs_total,5071366,MLS,2026,referee 1001077842 fouls: value 24.37 x matches 43 vs total 999
+referee_permatch_value_x_matches_vs_total,5071367,MLS,2026,referee 1001079644 fouls: value 23.2 x matches 31 vs total 580
+referee_permatch_value_x_matches_vs_total,5071368,MLS,2026,referee 1001075101 fouls: value 24.25 x matches 31 vs total 679
+referee_permatch_value_x_matches_vs_total,5071369,MLS,2026,referee 1001073149 fouls: value 21.97 x matches 41 vs total 813
+referee_permatch_value_x_matches_vs_total,5071370,MLS,2026,referee 1001070047 fouls: value 24.88 x matches 46 vs total 1020
+referee_permatch_value_x_matches_vs_total,5071372,MLS,2026,referee 1001072035 fouls: value 19.73 x matches 50 vs total 888
+referee_permatch_value_x_matches_vs_total,5071373,MLS,2026,referee 1001075284 fouls: value 21.79 x matches 33 vs total 632
+referee_permatch_value_x_matches_vs_total,5071374,MLS,2026,referee 1001076781 fouls: value 18.79 x matches 17 vs total 263
+referee_permatch_value_x_matches_vs_total,5071376,MLS,2026,referee 1001073070 fouls: value 23.33 x matches 29 vs total 630
+referee_permatch_value_x_matches_vs_total,5071378,MLS,2026,referee 1001075908 fouls: value 24.08 x matches 42 vs total 867
+referee_permatch_value_x_matches_vs_total,5071379,MLS,2026,referee 1001078005 fouls: value 24.14 x matches 20 vs total 338
+referee_permatch_value_x_matches_vs_total,5071380,MLS,2026,referee 1001080491 fouls: value 27.07 x matches 47 vs total 1137
+referee_permatch_value_x_matches_vs_total,5071381,MLS,2026,referee 1001079717 fouls: value 25.41 x matches 40 vs total 940
+referee_permatch_value_x_matches_vs_total,5071382,MLS,2026,referee 1001074920 fouls: value 22.76 x matches 36 vs total 774
+referee_permatch_value_x_matches_vs_total,5071384,MLS,2026,referee 1001072699 fouls: value 23.36 x matches 47 vs total 1028
+referee_permatch_value_x_matches_vs_total,5071386,MLS,2026,referee 1001077842 fouls: value 24.48 x matches 43 vs total 1028
+referee_permatch_value_x_matches_vs_total,5071387,MLS,2026,referee 1001081370 fouls: value 22.79 x matches 45 vs total 957
+referee_permatch_value_x_matches_vs_total,5071388,MLS,2026,referee 1001073149 fouls: value 21.74 x matches 41 vs total 826
+referee_permatch_value_x_matches_vs_total,5071389,MLS,2026,referee 1001071902 fouls: value 22.57 x matches 25 vs total 519
+referee_permatch_value_x_matches_vs_total,5071390,MLS,2026,referee 1001079644 fouls: value 23.04 x matches 32 vs total 599
+referee_permatch_value_x_matches_vs_total,5071391,MLS,2026,referee 1001077488 fouls: value 27.64 x matches 16 vs total 387
+referee_permatch_value_x_matches_vs_total,5071393,MLS,2026,referee 1001073070 fouls: value 23.25 x matches 30 vs total 651
+referee_permatch_value_x_matches_vs_total,5071394,MLS,2026,referee 1001073174 fouls: value 27.24 x matches 27 vs total 681
+referee_permatch_value_x_matches_vs_total,5071395,MLS,2026,referee 1001075101 fouls: value 24.48 x matches 31 vs total 710
+referee_permatch_value_x_matches_vs_total,5071397,MLS,2026,referee 1001070047 fouls: value 24.64 x matches 45 vs total 1035
+referee_permatch_value_x_matches_vs_total,5071398,MLS,2026,referee 1001070228 fouls: value 30.44 x matches 37 vs total 1035
+referee_permatch_value_x_matches_vs_total,5071399,MLS,2026,referee 1001078005 fouls: value 24.27 x matches 18 vs total 364
+referee_permatch_value_x_matches_vs_total,5071400,MLS,2026,referee 1001072077 fouls: value 20.9 x matches 32 vs total 648
+referee_permatch_value_x_matches_vs_total,5071402,MLS,2026,referee 1001080491 fouls: value 27.14 x matches 47 vs total 1167
+referee_permatch_value_x_matches_vs_total,5071404,MLS,2026,referee 1001072035 fouls: value 19.59 x matches 49 vs total 901
+referee_permatch_value_x_matches_vs_total,5071406,MLS,2026,referee 1001072059 fouls: value 25.51 x matches 45 vs total 1097
+referee_permatch_value_x_matches_vs_total,5071407,MLS,2026,referee 1001069972 fouls: value 23.74 x matches 40 vs total 902
+referee_permatch_value_x_matches_vs_total,5071408,MLS,2026,referee 1001075908 fouls: value 24.19 x matches 41 vs total 895
+referee_permatch_value_x_matches_vs_total,5071410,MLS,2026,referee 1001071876 fouls: value 25.3 x matches 33 vs total 759
+referee_permatch_value_x_matches_vs_total,5071411,MLS,2026,referee 1001072699 fouls: value 23.38 x matches 48 vs total 1052
+referee_permatch_value_x_matches_vs_total,5071412,MLS,2026,referee 1001071902 fouls: value 22.21 x matches 25 vs total 533
+referee_permatch_value_x_matches_vs_total,5071413,MLS,2026,referee 1001075908 fouls: value 24.18 x matches 42 vs total 919
+referee_permatch_value_x_matches_vs_total,5071416,MLS,2026,referee 1001079644 fouls: value 23.41 x matches 30 vs total 632
+referee_permatch_value_x_matches_vs_total,5071418,MLS,2026,referee 1001081370 fouls: value 23.07 x matches 44 vs total 992
+referee_permatch_value_x_matches_vs_total,5071419,MLS,2026,referee 1001077842 fouls: value 24.3 x matches 44 vs total 1045
+referee_permatch_value_x_matches_vs_total,5071420,MLS,2026,referee 1001074920 fouls: value 22.94 x matches 36 vs total 803
+referee_permatch_value_x_matches_vs_total,5071421,MLS,2026,referee 1001075284 fouls: value 21.39 x matches 33 vs total 663
+referee_permatch_value_x_matches_vs_total,5071422,MLS,2026,referee 1001081773 fouls: value 28.92 x matches 26 vs total 723
+referee_permatch_value_x_matches_vs_total,5071424,MLS,2026,referee 1001073149 fouls: value 21.8 x matches 41 vs total 872
+referee_permatch_value_x_matches_vs_total,5071425,MLS,2026,referee 1001072059 fouls: value 25.57 x matches 45 vs total 1125
+referee_permatch_value_x_matches_vs_total,5071426,MLS,2026,referee 1001072035 fouls: value 19.72 x matches 50 vs total 927
+referee_permatch_value_x_matches_vs_total,5071428,MLS,2026,referee 1001073174 fouls: value 27.24 x matches 26 vs total 681
+referee_permatch_value_x_matches_vs_total,5071429,MLS,2026,referee 1001080491 fouls: value 27.09 x matches 48 vs total 1192
+referee_permatch_value_x_matches_vs_total,5071431,MLS,2026,referee 1001069972 fouls: value 23.98 x matches 42 vs total 959
+referee_permatch_value_x_matches_vs_total,5071432,MLS,2026,referee 1001077842 fouls: value 24 x matches 45 vs total 1056
+referee_permatch_value_x_matches_vs_total,5071433,MLS,2026,referee 1001072077 fouls: value 20.91 x matches 33 vs total 669
+referee_permatch_value_x_matches_vs_total,5071434,MLS,2026,referee 1001081370 fouls: value 22.93 x matches 45 vs total 1009
+referee_permatch_value_x_matches_vs_total,5071435,MLS,2026,referee 1001079717 fouls: value 25.47 x matches 39 vs total 968
+referee_permatch_value_x_matches_vs_total,5071436,MLS,2026,referee 1001072699 fouls: value 23.2 x matches 49 vs total 1067
+referee_permatch_value_x_matches_vs_total,5071438,MLS,2026,referee 1001071876 fouls: value 25.35 x matches 34 vs total 786
+referee_permatch_value_x_matches_vs_total,5071440,MLS,2026,referee 1001070047 fouls: value 24.9 x matches 45 vs total 1046
+referee_permatch_value_x_matches_vs_total,5071487,MLS,2026,referee 1001077214 fouls: value 30.77 x matches 27 vs total 800
+referee_permatch_value_x_matches_vs_total,5103394,Série A,2026,referee 1001070326 fouls: value 27.2 x matches 46 vs total 1088
+referee_permatch_value_x_matches_vs_total,5103565,Série A,2026,referee 1001079532 fouls: value 28.87 x matches 16 vs total 433
+referee_permatch_value_x_matches_vs_total,5103566,Série A,2026,referee 1001070122 fouls: value 25.19 x matches 34 vs total 781
+referee_permatch_value_x_matches_vs_total,5103569,Série A,2026,referee 1001074018 fouls: value 27.39 x matches 29 vs total 767
+referee_permatch_value_x_matches_vs_total,5103590,Série A,2026,referee 1001079532 fouls: value 24.7 x matches 12 vs total 247
+referee_permatch_value_x_matches_vs_total,5103596,Série A,2026,referee 1001079532 fouls: value 28.07 x matches 15 vs total 393
+referee_permatch_value_x_matches_vs_total,5103598,Série A,2026,referee 1001075799 fouls: value 30.71 x matches 35 vs total 1044
+referee_permatch_value_x_matches_vs_total,5103599,Série A,2026,referee 1001070026 fouls: value 27.5 x matches 48 vs total 1265
+referee_permatch_value_x_matches_vs_total,5103600,Série A,2026,referee 1001074018 fouls: value 27.88 x matches 27 vs total 697
+referee_permatch_value_x_matches_vs_total,5103601,Série A,2026,referee 1001070326 fouls: value 27.53 x matches 44 vs total 1046
+referee_permatch_value_x_matches_vs_total,5103602,Série A,2026,referee 1001070207 fouls: value 22.95 x matches 43 vs total 895
+referee_permatch_value_x_matches_vs_total,5103603,Série A,2026,referee 1001079265 fouls: value 26.13 x matches 50 vs total 1202
+referee_permatch_value_x_matches_vs_total,5103604,Série A,2026,referee 1001078802 fouls: value 31 x matches 37 vs total 961
+referee_permatch_value_x_matches_vs_total,5103606,Série A,2026,referee 1001070326 fouls: value 27.26 x matches 45 vs total 1063
+referee_permatch_value_x_matches_vs_total,5103607,Série A,2026,referee 1001078867 fouls: value 27.1 x matches 44 vs total 1057
+referee_permatch_value_x_matches_vs_total,5103609,Série A,2026,referee 1001079532 fouls: value 28.23 x matches 14 vs total 367
+referee_permatch_value_x_matches_vs_total,5103610,Série A,2026,referee 1001070026 fouls: value 27.34 x matches 49 vs total 1285
+referee_permatch_value_x_matches_vs_total,5103611,Série A,2026,referee 1001075799 fouls: value 30.44 x matches 35 vs total 1035
+referee_permatch_value_x_matches_vs_total,5103612,Série A,2026,referee 1001075543 fouls: value 30 x matches 30 vs total 840
+referee_permatch_value_x_matches_vs_total,5103614,Série A,2026,referee 1001077087 fouls: value 23.65 x matches 58 vs total 1277
+referee_permatch_value_x_matches_vs_total,5103615,Série A,2026,referee 1001070026 fouls: value 27.26 x matches 49 vs total 1281
+referee_permatch_value_x_matches_vs_total,5103617,Série A,2026,referee 1001073427 fouls: value 26.74 x matches 37 vs total 936
+referee_permatch_value_x_matches_vs_total,5103618,Série A,2026,referee 1001079473 fouls: value 27 x matches 20 vs total 513
+referee_permatch_value_x_matches_vs_total,5103620,Série A,2026,referee 1001078802 fouls: value 30.56 x matches 38 vs total 978
+referee_permatch_value_x_matches_vs_total,5103622,Série A,2026,referee 1001078424 fouls: value 26.75 x matches 25 vs total 642
+referee_permatch_value_x_matches_vs_total,5103623,Série A,2026,referee 1001074018 fouls: value 27.59 x matches 28 vs total 745
+referee_permatch_value_x_matches_vs_total,5103624,Série A,2026,referee 1001078867 fouls: value 27.14 x matches 45 vs total 1140
+referee_permatch_value_x_matches_vs_total,5103626,Série A,2026,referee 1001075337 fouls: value 27.92 x matches 43 vs total 1089
+referee_permatch_value_x_matches_vs_total,5103627,Série A,2026,referee 1001079265 fouls: value 26.09 x matches 51 vs total 1226
+referee_permatch_value_x_matches_vs_total,5103628,Série A,2026,referee 1001074553 fouls: value 29.32 x matches 34 vs total 821
+referee_permatch_value_x_matches_vs_total,5103629,Série A,2026,referee 1001070122 fouls: value 24.87 x matches 34 vs total 746
+referee_permatch_value_x_matches_vs_total,5103630,Série A,2026,referee 1001070207 fouls: value 22.82 x matches 43 vs total 890
+referee_permatch_value_x_matches_vs_total,5103631,Série A,2026,referee 1001073427 fouls: value 26.72 x matches 37 vs total 962
+referee_permatch_value_x_matches_vs_total,5103632,Série A,2026,referee 1001070026 fouls: value 27.25 x matches 50 vs total 1308
+referee_permatch_value_x_matches_vs_total,5103633,Série A,2026,referee 1001074441 fouls: value 25.31 x matches 36 vs total 886
+referee_permatch_value_x_matches_vs_total,5103634,Série A,2026,referee 1001070026 fouls: value 27.28 x matches 51 vs total 1364
+referee_permatch_value_x_matches_vs_total,5103636,Série A,2026,referee 1001075337 fouls: value 28.28 x matches 43 vs total 1103
+referee_permatch_value_x_matches_vs_total,5103637,Série A,2026,referee 1001074553 fouls: value 29.38 x matches 35 vs total 852
+referee_permatch_value_x_matches_vs_total,5103638,Série A,2026,referee 1001075799 fouls: value 30.41 x matches 35 vs total 1034
+referee_permatch_value_x_matches_vs_total,5103639,Série A,2026,referee 1001070207 fouls: value 22.85 x matches 43 vs total 914
+referee_permatch_value_x_matches_vs_total,5103640,Série A,2026,referee 1001075543 fouls: value 29.9 x matches 30 vs total 867
+referee_permatch_value_x_matches_vs_total,5103641,Série A,2026,referee 1001070326 fouls: value 27.07 x matches 46 vs total 1137
+referee_permatch_value_x_matches_vs_total,5103642,Série A,2026,referee 1001070122 fouls: value 24.68 x matches 35 vs total 765
+referee_permatch_value_x_matches_vs_total,5103643,Série A,2026,referee 1001078867 fouls: value 27.19 x matches 45 vs total 1142
+referee_permatch_value_x_matches_vs_total,5103645,Série A,2026,referee 1001075337 fouls: value 28.36 x matches 42 vs total 1106
+referee_permatch_value_x_matches_vs_total,5103646,Série A,2026,referee 1001070326 fouls: value 27.1 x matches 45 vs total 1138
+referee_permatch_value_x_matches_vs_total,5103648,Série A,2026,referee 1001070207 fouls: value 22.83 x matches 43 vs total 936
+referee_permatch_value_x_matches_vs_total,5103649,Série A,2026,referee 1001078867 fouls: value 27.02 x matches 45 vs total 1135
+referee_permatch_value_x_matches_vs_total,5103650,Série A,2026,referee 1001075799 fouls: value 29.97 x matches 36 vs total 1049
+referee_permatch_value_x_matches_vs_total,5103651,Série A,2026,referee 1001074553 fouls: value 29.63 x matches 34 vs total 889
+referee_permatch_value_x_matches_vs_total,5103653,Série A,2026,referee 1001077087 fouls: value 23.74 x matches 55 vs total 1282
+referee_permatch_value_x_matches_vs_total,5103654,Série A,2026,referee 1001079265 fouls: value 26.17 x matches 48 vs total 1204
+referee_permatch_value_x_matches_vs_total,5103655,Série A,2026,referee 1001075543 fouls: value 30 x matches 31 vs total 900
+referee_permatch_value_x_matches_vs_total,5103657,Série A,2026,referee 1001070326 fouls: value 27.19 x matches 46 vs total 1169
+referee_permatch_value_x_matches_vs_total,5103658,Série A,2026,referee 1001078424 fouls: value 23.85 x matches 22 vs total 477
+referee_permatch_value_x_matches_vs_total,5103659,Série A,2026,referee 1001078802 fouls: value 30.64 x matches 37 vs total 1011
+referee_permatch_value_x_matches_vs_total,5103661,Série A,2026,referee 1001070122 fouls: value 25.13 x matches 34 vs total 804
+referee_permatch_value_x_matches_vs_total,5103662,Série A,2026,referee 1001074553 fouls: value 29.45 x matches 35 vs total 913
+referee_permatch_value_x_matches_vs_total,5103663,Série A,2026,referee 1001078867 fouls: value 27.14 x matches 46 vs total 1167
+referee_permatch_value_x_matches_vs_total,5103664,Série A,2026,referee 1001074553 fouls: value 29.44 x matches 36 vs total 942
+referee_permatch_value_x_matches_vs_total,5103665,Série A,2026,referee 1001070207 fouls: value 22.64 x matches 44 vs total 951
+referee_permatch_value_x_matches_vs_total,5103667,Série A,2026,referee 1001078424 fouls: value 23.85 x matches 21 vs total 477
+referee_permatch_value_x_matches_vs_total,5103668,Série A,2026,referee 1001075337 fouls: value 28.2 x matches 43 vs total 1128
+referee_permatch_value_x_matches_vs_total,5103669,Série A,2026,referee 1001077087 fouls: value 23.8 x matches 56 vs total 1309
+referee_permatch_value_x_matches_vs_total,5103671,Série A,2026,referee 1001075543 fouls: value 30.13 x matches 32 vs total 934
+referee_permatch_value_x_matches_vs_total,5103672,Série A,2026,referee 1001078867 fouls: value 27.42 x matches 46 vs total 1179
+referee_permatch_value_x_matches_vs_total,5103673,Série A,2026,referee 1001078802 fouls: value 30.38 x matches 38 vs total 1033
+referee_permatch_value_x_matches_vs_total,5103675,Série A,2026,referee 1001078867 fouls: value 27.27 x matches 47 vs total 1200
+referee_permatch_value_x_matches_vs_total,5103676,Série A,2026,referee 1001078424 fouls: value 24.32 x matches 20 vs total 462
+referee_permatch_value_x_matches_vs_total,5103678,Série A,2026,referee 1001074018 fouls: value 27.31 x matches 30 vs total 792
+referee_permatch_value_x_matches_vs_total,5103679,Série A,2026,referee 1001075337 fouls: value 28.13 x matches 43 vs total 1125
+referee_permatch_value_x_matches_vs_total,5103681,Série A,2026,referee 1001074553 fouls: value 29.64 x matches 37 vs total 978
+referee_permatch_value_x_matches_vs_total,5103683,Série A,2026,referee 1001070326 fouls: value 27.2 x matches 47 vs total 1197
+referee_permatch_value_x_matches_vs_total,5103684,Série A,2026,referee 1001074018 fouls: value 27.27 x matches 31 vs total 818
+referee_permatch_value_x_matches_vs_total,5103685,Série A,2026,referee 1001075337 fouls: value 28.15 x matches 43 vs total 1126
+referee_permatch_value_x_matches_vs_total,5103686,Série A,2026,referee 1001074441 fouls: value 26.16 x matches 32 vs total 811
+referee_permatch_value_x_matches_vs_total,5103687,Série A,2026,referee 1001070122 fouls: value 25.24 x matches 34 vs total 833
+referee_permatch_value_x_matches_vs_total,5103689,Série A,2026,referee 1001070207 fouls: value 22.43 x matches 44 vs total 942
+referee_permatch_value_x_matches_vs_total,5103690,Série A,2026,referee 1001078802 fouls: value 30.2 x matches 38 vs total 1057
+referee_permatch_value_x_matches_vs_total,5103692,Série A,2026,referee 1001070326 fouls: value 27.07 x matches 47 vs total 1191
+referee_permatch_value_x_matches_vs_total,5103694,Série A,2026,referee 1001075543 fouls: value 29.78 x matches 33 vs total 953
+referee_permatch_value_x_matches_vs_total,5103695,Série A,2026,referee 1001074018 fouls: value 27.55 x matches 32 vs total 854
+referee_permatch_value_x_matches_vs_total,5103697,Série A,2026,referee 1001078867 fouls: value 27.07 x matches 46 vs total 1164
+referee_permatch_value_x_matches_vs_total,5103699,Série A,2026,referee 1001079265 fouls: value 26.61 x matches 47 vs total 1224
+referee_permatch_value_x_matches_vs_total,5103701,Série A,2026,referee 1001074553 fouls: value 29.53 x matches 37 vs total 1004
+referee_permatch_value_x_matches_vs_total,5103705,Série A,2026,referee 1001075543 fouls: value 29.27 x matches 34 vs total 966
+referee_permatch_value_x_matches_vs_total,5103706,Série A,2026,referee 1001074018 fouls: value 27.5 x matches 33 vs total 880
+referee_permatch_value_x_matches_vs_total,5103707,Série A,2026,referee 1001078867 fouls: value 27.07 x matches 46 vs total 1191
+referee_permatch_value_x_matches_vs_total,5103708,Série A,2026,referee 1001078424 fouls: value 25.17 x matches 19 vs total 453
+referee_permatch_value_x_matches_vs_total,5103709,Série A,2026,referee 1001070326 fouls: value 27.07 x matches 47 vs total 1191
+referee_permatch_value_x_matches_vs_total,5103712,Série A,2026,referee 1001074553 fouls: value 29.49 x matches 38 vs total 1032
+referee_permatch_value_x_matches_vs_total,5103716,Série A,2026,referee 1001074553 fouls: value 29.72 x matches 38 vs total 1070
+referee_permatch_value_x_matches_vs_total,5103721,Série A,2026,referee 1001078867 fouls: value 27 x matches 46 vs total 1188
+referee_permatch_value_x_matches_vs_total,5103724,Série A,2026,referee 1001070122 fouls: value 25.42 x matches 32 vs total 788
+referee_permatch_value_x_matches_vs_total,5103725,Série A,2026,referee 1001074553 fouls: value 29.7 x matches 39 vs total 1099
+referee_permatch_value_x_matches_vs_total,5103726,Série A,2026,referee 1001075337 fouls: value 27.88 x matches 41 vs total 1115
+referee_permatch_value_x_matches_vs_total,5103732,Série A,2026,referee 1001078867 fouls: value 27 x matches 46 vs total 1215
+referee_permatch_value_x_matches_vs_total,5103733,Série A,2026,referee 1001074018 fouls: value 27.55 x matches 34 vs total 909
+referee_permatch_value_x_matches_vs_total,5103738,Série A,2026,referee 1001074018 fouls: value 27.62 x matches 35 vs total 939
+referee_permatch_value_x_matches_vs_total,5103740,Série A,2026,referee 1001074553 fouls: value 29.5 x matches 39 vs total 1121
+referee_permatch_value_x_matches_vs_total,5103742,Série A,2026,referee 1001070326 fouls: value 27.22 x matches 46 vs total 1225
+referee_permatch_value_x_matches_vs_total,5103743,Série A,2026,referee 1001075543 fouls: value 29.44 x matches 35 vs total 1001
 score_vs_goal_events,5261460,Copa Libertadores,2026,"score 0-3 but no goal events, status=AW awarded=True"
+referee_permatch_value_x_matches_vs_total,5749640,Serie A,2026/2027,referee 1001070792 fouls: value 28.46 x matches 15 vs total 370
+referee_permatch_value_x_matches_vs_total,5749641,Serie A,2026/2027,referee 1001069169 fouls: value 30.18 x matches 23 vs total 513
+referee_permatch_value_x_matches_vs_total,5749643,Serie A,2026/2027,referee 1001079040 fouls: value 32.2 x matches 17 vs total 483
+referee_permatch_value_x_matches_vs_total,5749644,Serie A,2026/2027,referee 1001071238 fouls: value 26.35 x matches 28 vs total 606
+referee_permatch_value_x_matches_vs_total,5749645,Serie A,2026/2027,referee 1001080502 fouls: value 29.27 x matches 18 vs total 439
+referee_permatch_value_x_matches_vs_total,5749646,Serie A,2026/2027,referee 1001074266 fouls: value 27.63 x matches 31 vs total 663
+referee_permatch_value_x_matches_vs_total,5749647,Serie A,2026/2027,referee 1001070166 fouls: value 24.85 x matches 33 vs total 646
+referee_permatch_value_x_matches_vs_total,5749648,Serie A,2026/2027,referee 1001080984 fouls: value 27.71 x matches 19 vs total 388
+referee_permatch_value_x_matches_vs_total,5749649,Serie A,2026/2027,referee 1001071383 fouls: value 32.69 x matches 18 vs total 523
+referee_permatch_value_x_matches_vs_total,5749650,Serie A,2026/2027,referee 1001080134 fouls: value 27.75 x matches 12 vs total 222
+referee_permatch_value_x_matches_vs_total,5749651,Serie A,2026/2027,referee 1001072626 fouls: value 23.85 x matches 36 vs total 787
+referee_permatch_value_x_matches_vs_total,5749652,Serie A,2026/2027,referee 1001079034 fouls: value 24.85 x matches 32 vs total 671
+referee_permatch_value_x_matches_vs_total,5749653,Serie A,2026/2027,referee 1001072382 fouls: value 30.92 x matches 15 vs total 371
+referee_permatch_value_x_matches_vs_total,5749654,Serie A,2026/2027,referee 1001069534 fouls: value 26.55 x matches 23 vs total 531
+referee_permatch_value_x_matches_vs_total,5749655,Serie A,2026/2027,referee 1001077082 fouls: value 23.74 x matches 22 vs total 451
+referee_permatch_value_x_matches_vs_total,5749656,Serie A,2026/2027,referee 1001069629 fouls: value 21.62 x matches 32 vs total 562
+referee_permatch_value_x_matches_vs_total,5749658,Serie A,2026/2027,referee 1001075261 fouls: value 25.79 x matches 23 vs total 490
+referee_permatch_value_x_matches_vs_total,5749659,Serie A,2026/2027,referee 1001073660 fouls: value 28.72 x matches 19 vs total 517
+referee_permatch_value_x_matches_vs_total,5749660,Serie A,2026/2027,referee 1001071417 fouls: value 27.25 x matches 30 vs total 654
+referee_permatch_value_x_matches_vs_total,5749661,Serie A,2026/2027,referee 1001071238 fouls: value 26 x matches 28 vs total 624
+referee_permatch_value_x_matches_vs_total,5749662,Serie A,2026/2027,referee 1001077179 fouls: value 25.59 x matches 21 vs total 435
+referee_permatch_value_x_matches_vs_total,5749663,Serie A,2026/2027,referee 1001080488 fouls: value 26.87 x matches 34 vs total 833
+referee_permatch_value_x_matches_vs_total,5749664,Serie A,2026/2027,referee 1001075195 fouls: value 28.62 x matches 30 vs total 744
+referee_permatch_value_x_matches_vs_total,5749665,Serie A,2026/2027,referee 1001073239 fouls: value 23.37 x matches 23 vs total 444
+referee_permatch_value_x_matches_vs_total,5749666,Serie A,2026/2027,referee 1001081233 fouls: value 24.45 x matches 33 vs total 709
+referee_permatch_value_x_matches_vs_total,5749667,Serie A,2026/2027,referee 1001079030 fouls: value 25.07 x matches 32 vs total 677
+referee_permatch_value_x_matches_vs_total,5749668,Serie A,2026/2027,referee 1001080241 fouls: value 31.91 x matches 12 vs total 351
+referee_permatch_value_x_matches_vs_total,5749669,Serie A,2026/2027,referee 1001069195 fouls: value 28.95 x matches 25 vs total 637
+referee_permatch_value_x_matches_vs_total,5749670,Serie A,2026/2027,referee 1001080984 fouls: value 27.67 x matches 20 vs total 415
+referee_permatch_value_x_matches_vs_total,5749672,Serie A,2026/2027,referee 1001071383 fouls: value 32.35 x matches 19 vs total 550
+referee_permatch_value_x_matches_vs_total,5749673,Serie A,2026/2027,referee 1001075261 fouls: value 25.2 x matches 24 vs total 504
+referee_permatch_value_x_matches_vs_total,5749674,Serie A,2026/2027,referee 1001070792 fouls: value 28.46 x matches 15 vs total 370
+referee_permatch_value_x_matches_vs_total,5749675,Serie A,2026/2027,referee 1001069169 fouls: value 30.17 x matches 23 vs total 543
+referee_permatch_value_x_matches_vs_total,5749677,Serie A,2026/2027,referee 1001077179 fouls: value 25.39 x matches 22 vs total 457
+referee_permatch_value_x_matches_vs_total,5749679,Serie A,2026/2027,referee 1001069534 fouls: value 26.95 x matches 24 vs total 566
+referee_permatch_value_x_matches_vs_total,5749680,Serie A,2026/2027,referee 1001080241 fouls: value 27.58 x matches 29 vs total 717
+referee_permatch_value_x_matches_vs_total,5749681,Serie A,2026/2027,referee 1001080488 fouls: value 26.72 x matches 35 vs total 855
+referee_permatch_value_x_matches_vs_total,5749682,Serie A,2026/2027,referee 1001073239 fouls: value 22.95 x matches 24 vs total 459
+referee_permatch_value_x_matches_vs_total,5749683,Serie A,2026/2027,referee 1001072626 fouls: value 23.82 x matches 37 vs total 810
+referee_permatch_value_x_matches_vs_total,5749684,Serie A,2026/2027,referee 1001069629 fouls: value 21.44 x matches 33 vs total 579
+referee_permatch_value_x_matches_vs_total,5749685,Serie A,2026/2027,referee 1001070166 fouls: value 24.63 x matches 32 vs total 665
+referee_permatch_value_x_matches_vs_total,5749686,Serie A,2026/2027,referee 1001074266 fouls: value 27.52 x matches 29 vs total 688
+referee_permatch_value_x_matches_vs_total,5749687,Serie A,2026/2027,referee 1001079030 fouls: value 24.93 x matches 33 vs total 698
+referee_permatch_value_x_matches_vs_total,5749688,Serie A,2026/2027,referee 1001080134 fouls: value 26.22 x matches 12 vs total 236
+referee_permatch_value_x_matches_vs_total,5749689,Serie A,2026/2027,referee 1001081233 fouls: value 24.1 x matches 34 vs total 723
+referee_permatch_value_x_matches_vs_total,5749690,Serie A,2026/2027,referee 1001069195 fouls: value 29 x matches 25 vs total 667
+referee_permatch_value_x_matches_vs_total,5749691,Serie A,2026/2027,referee 1001070792 fouls: value 25.06 x matches 18 vs total 426
+referee_permatch_value_x_matches_vs_total,5749692,Serie A,2026/2027,referee 1001079034 fouls: value 24.36 x matches 32 vs total 682
+referee_permatch_value_x_matches_vs_total,5749695,Serie A,2026/2027,referee 1001072382 fouls: value 31.15 x matches 14 vs total 405
+referee_permatch_value_x_matches_vs_total,5749696,Serie A,2026/2027,referee 1001075261 fouls: value 24.86 x matches 23 vs total 522
+referee_permatch_value_x_matches_vs_total,5749697,Serie A,2026/2027,referee 1001077082 fouls: value 31 x matches 13 vs total 372
+referee_permatch_value_x_matches_vs_total,5749698,Serie A,2026/2027,referee 1001069534 fouls: value 26.5 x matches 24 vs total 583
+referee_permatch_value_x_matches_vs_total,5749700,Serie A,2026/2027,referee 1001069629 fouls: value 21.71 x matches 33 vs total 608
+referee_permatch_value_x_matches_vs_total,5749702,Serie A,2026/2027,referee 1001072626 fouls: value 23.71 x matches 37 vs total 830
+referee_permatch_value_x_matches_vs_total,5749703,Serie A,2026/2027,referee 1001071238 fouls: value 25.84 x matches 27 vs total 646
+referee_permatch_value_x_matches_vs_total,5749704,Serie A,2026/2027,referee 1001071901 fouls: value 33.07 x matches 16 vs total 463
+referee_permatch_value_x_matches_vs_total,5749705,Serie A,2026/2027,referee 1001080488 fouls: value 26.52 x matches 35 vs total 875
+referee_permatch_value_x_matches_vs_total,5749707,Serie A,2026/2027,referee 1001079040 fouls: value 29.06 x matches 19 vs total 494
+referee_permatch_value_x_matches_vs_total,5749708,Serie A,2026/2027,referee 1001073239 fouls: value 23.7 x matches 23 vs total 474
+referee_permatch_value_x_matches_vs_total,5749709,Serie A,2026/2027,referee 1001077179 fouls: value 25.16 x matches 21 vs total 478
+referee_permatch_value_x_matches_vs_total,5749710,Serie A,2026/2027,referee 1001080502 fouls: value 28.28 x matches 20 vs total 509
+referee_permatch_value_x_matches_vs_total,5749712,Serie A,2026/2027,referee 1001073660 fouls: value 28.3 x matches 21 vs total 566
+referee_permatch_value_x_matches_vs_total,5749713,Serie A,2026/2027,referee 1001081233 fouls: value 24.03 x matches 33 vs total 745
+referee_permatch_value_x_matches_vs_total,5749714,Serie A,2026/2027,referee 1001079030 fouls: value 25.14 x matches 32 vs total 729
+referee_permatch_value_x_matches_vs_total,5749715,Serie A,2026/2027,referee 1001080984 fouls: value 26.94 x matches 19 vs total 431
+referee_permatch_value_x_matches_vs_total,5749718,Serie A,2026/2027,referee 1001071901 fouls: value 33.07 x matches 15 vs total 463
+referee_permatch_value_x_matches_vs_total,5749719,Serie A,2026/2027,referee 1001070792 fouls: value 24.56 x matches 19 vs total 442
+referee_permatch_value_x_matches_vs_total,5749720,Serie A,2026/2027,referee 1001077179 fouls: value 24.53 x matches 21 vs total 466
+referee_permatch_value_x_matches_vs_total,5749722,Serie A,2026/2027,referee 1001080241 fouls: value 32 x matches 13 vs total 384
+referee_permatch_value_x_matches_vs_total,5749724,Serie A,2026/2027,referee 1001072626 fouls: value 23.58 x matches 37 vs total 849
+referee_permatch_value_x_matches_vs_total,5749725,Serie A,2026/2027,referee 1001079040 fouls: value 28.72 x matches 19 vs total 517
+referee_permatch_value_x_matches_vs_total,5749726,Serie A,2026/2027,referee 1001080488 fouls: value 26.18 x matches 35 vs total 890
+referee_permatch_value_x_matches_vs_total,5749727,Serie A,2026/2027,referee 1001070166 fouls: value 24.46 x matches 31 vs total 685
+referee_permatch_value_x_matches_vs_total,5749728,Serie A,2026/2027,referee 1001072382 fouls: value 31.15 x matches 14 vs total 405
+referee_permatch_value_x_matches_vs_total,5749729,Serie A,2026/2027,referee 1001075261 fouls: value 24.86 x matches 24 vs total 547
+referee_permatch_value_x_matches_vs_total,5749730,Serie A,2026/2027,referee 1001073239 fouls: value 23.57 x matches 23 vs total 495
+referee_permatch_value_x_matches_vs_total,5749733,Serie A,2026/2027,referee 1001080596 fouls: value 31.31 x matches 27 vs total 814
+referee_permatch_value_x_matches_vs_total,5749735,Serie A,2026/2027,referee 1001081233 fouls: value 24 x matches 33 vs total 744
+referee_permatch_value_x_matches_vs_total,5749737,Serie A,2026/2027,referee 1001071901 fouls: value 33.07 x matches 15 vs total 463
+referee_permatch_value_x_matches_vs_total,5749738,Serie A,2026/2027,referee 1001070792 fouls: value 24.53 x matches 20 vs total 466
+referee_permatch_value_x_matches_vs_total,5749740,Serie A,2026/2027,referee 1001071238 fouls: value 25.77 x matches 27 vs total 670
+referee_permatch_value_x_matches_vs_total,5749742,Serie A,2026/2027,referee 1001071417 fouls: value 26.48 x matches 30 vs total 715
+referee_permatch_value_x_matches_vs_total,5749744,Serie A,2026/2027,referee 1001069629 fouls: value 21.41 x matches 32 vs total 621
+referee_permatch_value_x_matches_vs_total,5749746,Serie A,2026/2027,referee 1001075261 fouls: value 24.39 x matches 24 vs total 561
+referee_permatch_value_x_matches_vs_total,5749747,Serie A,2026/2027,referee 1001070166 fouls: value 24.31 x matches 31 vs total 705
+referee_permatch_value_x_matches_vs_total,5749749,Serie A,2026/2027,referee 1001077179 fouls: value 24.6 x matches 22 vs total 492
+referee_permatch_value_x_matches_vs_total,5749750,Serie A,2026/2027,referee 1001075261 fouls: value 24.33 x matches 25 vs total 584
+referee_permatch_value_x_matches_vs_total,5749757,Serie A,2026/2027,referee 1001071238 fouls: value 25.69 x matches 27 vs total 668
+referee_permatch_value_x_matches_vs_total,5749758,Serie A,2026/2027,referee 1001081233 fouls: value 23.91 x matches 33 vs total 765
+referee_permatch_value_x_matches_vs_total,5749761,Serie A,2026/2027,referee 1001071238 fouls: value 25.52 x matches 28 vs total 689
+referee_permatch_value_x_matches_vs_total,5749762,Serie A,2026/2027,referee 1001079030 fouls: value 25.2 x matches 31 vs total 756
+referee_permatch_value_x_matches_vs_total,5749766,Serie A,2026/2027,referee 1001073239 fouls: value 23.5 x matches 23 vs total 517
+referee_permatch_value_x_matches_vs_total,5749767,Serie A,2026/2027,referee 1001069629 fouls: value 21.33 x matches 31 vs total 640
+referee_permatch_value_x_matches_vs_total,5749768,Serie A,2026/2027,referee 1001080241 fouls: value 27.22 x matches 28 vs total 735
+referee_permatch_value_x_matches_vs_total,5749769,Serie A,2026/2027,referee 1001071417 fouls: value 26.75 x matches 29 vs total 749
+referee_permatch_value_x_matches_vs_total,5749770,Serie A,2026/2027,referee 1001069629 fouls: value 21.42 x matches 32 vs total 664
+referee_permatch_value_x_matches_vs_total,5781714,Eredivisie,2026/2027,referee 1001071331 fouls: value 18.91 x matches 44 vs total 662
+referee_permatch_value_x_matches_vs_total,5781715,Eredivisie,2026/2027,referee 1001072905 fouls: value 23.8 x matches 6 vs total 119
+referee_permatch_value_x_matches_vs_total,5781716,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.62 x matches 56 vs total 1016
+referee_permatch_value_x_matches_vs_total,5781717,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.09 x matches 39 vs total 696
+referee_permatch_value_x_matches_vs_total,5781718,Eredivisie,2026/2027,referee 1001071331 fouls: value 18.92 x matches 45 vs total 700
+referee_permatch_value_x_matches_vs_total,5781719,Eredivisie,2026/2027,referee 1001077264 fouls: value 23.05 x matches 24 vs total 438
+referee_permatch_value_x_matches_vs_total,5781720,Eredivisie,2026/2027,referee 1001069647 fouls: value 24.23 x matches 30 vs total 630
+referee_permatch_value_x_matches_vs_total,5781721,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.19 x matches 51 vs total 911
+referee_permatch_value_x_matches_vs_total,5781722,Eredivisie,2026/2027,referee 1001077264 fouls: value 23.05 x matches 24 vs total 438
+referee_permatch_value_x_matches_vs_total,5781723,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.58 x matches 57 vs total 1036
+referee_permatch_value_x_matches_vs_total,5781724,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.93 x matches 32 vs total 636
+referee_permatch_value_x_matches_vs_total,5781725,Eredivisie,2026/2027,referee 1001076883 fouls: value 21.91 x matches 37 vs total 701
+referee_permatch_value_x_matches_vs_total,5781726,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.25 x matches 44 vs total 729
+referee_permatch_value_x_matches_vs_total,5781727,Eredivisie,2026/2027,referee 1001076910 fouls: value 26.74 x matches 30 vs total 615
+referee_permatch_value_x_matches_vs_total,5781728,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.54 x matches 29 vs total 565
+referee_permatch_value_x_matches_vs_total,5781729,Eredivisie,2026/2027,referee 1001075237 fouls: value 26.79 x matches 35 vs total 750
+referee_permatch_value_x_matches_vs_total,5781730,Eredivisie,2026/2027,referee 1001072905 fouls: value 23.11 x matches 31 vs total 647
+referee_permatch_value_x_matches_vs_total,5781731,Eredivisie,2026/2027,referee 1001069647 fouls: value 24.23 x matches 30 vs total 630
+referee_permatch_value_x_matches_vs_total,5781732,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.44 x matches 51 vs total 922
+referee_permatch_value_x_matches_vs_total,5781733,Eredivisie,2026/2027,referee 1001071505 fouls: value 18.96 x matches 27 vs total 436
+referee_permatch_value_x_matches_vs_total,5781734,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.12 x matches 38 vs total 730
+referee_permatch_value_x_matches_vs_total,5781735,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.15 x matches 39 vs total 719
+referee_permatch_value_x_matches_vs_total,5781736,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.49 x matches 44 vs total 758
+referee_permatch_value_x_matches_vs_total,5781737,Eredivisie,2026/2027,referee 1001071331 fouls: value 18.78 x matches 44 vs total 676
+referee_permatch_value_x_matches_vs_total,5781738,Eredivisie,2026/2027,referee 1001076938 fouls: value 25.51 x matches 48 vs total 1046
+referee_permatch_value_x_matches_vs_total,5781739,Eredivisie,2026/2027,referee 1001076910 fouls: value 22.61 x matches 25 vs total 520
+referee_permatch_value_x_matches_vs_total,5781740,Eredivisie,2026/2027,referee 1001078668 fouls: value 24.73 x matches 30 vs total 643
+referee_permatch_value_x_matches_vs_total,5781741,Eredivisie,2026/2027,referee 1001078668 fouls: value 23.75 x matches 23 vs total 475
+referee_permatch_value_x_matches_vs_total,5781742,Eredivisie,2026/2027,referee 1001071505 fouls: value 19.17 x matches 28 vs total 460
+referee_permatch_value_x_matches_vs_total,5781743,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.3 x matches 52 vs total 937
+referee_permatch_value_x_matches_vs_total,5781744,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.55 x matches 57 vs total 1056
+referee_permatch_value_x_matches_vs_total,5781745,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.09 x matches 40 vs total 738
+referee_permatch_value_x_matches_vs_total,5781746,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.16 x matches 30 vs total 579
+referee_permatch_value_x_matches_vs_total,5781747,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.5 x matches 45 vs total 779
+referee_permatch_value_x_matches_vs_total,5781748,Eredivisie,2026/2027,referee 1001072905 fouls: value 23.14 x matches 31 vs total 671
+referee_permatch_value_x_matches_vs_total,5781749,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.7 x matches 33 vs total 651
+referee_permatch_value_x_matches_vs_total,5781750,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.26 x matches 39 vs total 757
+referee_permatch_value_x_matches_vs_total,5781751,Eredivisie,2026/2027,referee 1001075237 fouls: value 26.62 x matches 36 vs total 772
+referee_permatch_value_x_matches_vs_total,5781752,Eredivisie,2026/2027,referee 1001069170 fouls: value 20.97 x matches 40 vs total 755
+referee_permatch_value_x_matches_vs_total,5781753,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.54 x matches 57 vs total 1077
+referee_permatch_value_x_matches_vs_total,5781754,Eredivisie,2026/2027,referee 1001071505 fouls: value 19 x matches 29 vs total 475
+referee_permatch_value_x_matches_vs_total,5781755,Eredivisie,2026/2027,referee 1001071331 fouls: value 18.66 x matches 45 vs total 709
+referee_permatch_value_x_matches_vs_total,5781756,Eredivisie,2026/2027,referee 1001078668 fouls: value 24.24 x matches 24 vs total 509
+referee_permatch_value_x_matches_vs_total,5781757,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.08 x matches 30 vs total 600
+referee_permatch_value_x_matches_vs_total,5781758,Eredivisie,2026/2027,referee 1001072905 fouls: value 22.97 x matches 31 vs total 689
+referee_permatch_value_x_matches_vs_total,5781759,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.23 x matches 50 vs total 913
+referee_permatch_value_x_matches_vs_total,5781760,Eredivisie,2026/2027,referee 1001077264 fouls: value 23.29 x matches 24 vs total 489
+referee_permatch_value_x_matches_vs_total,5781761,Eredivisie,2026/2027,referee 1001074427 fouls: value 22.89 x matches 30 vs total 618
+referee_permatch_value_x_matches_vs_total,5781762,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.74 x matches 38 vs total 773
+referee_permatch_value_x_matches_vs_total,5781763,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.08 x matches 39 vs total 759
+referee_permatch_value_x_matches_vs_total,5781764,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.55 x matches 56 vs total 1099
+referee_permatch_value_x_matches_vs_total,5781765,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.41 x matches 44 vs total 796
+referee_permatch_value_x_matches_vs_total,5781766,Eredivisie,2026/2027,referee 1001069647 fouls: value 23 x matches 25 vs total 552
+referee_permatch_value_x_matches_vs_total,5781767,Eredivisie,2026/2027,referee 1001076910 fouls: value 22.67 x matches 25 vs total 544
+referee_permatch_value_x_matches_vs_total,5781768,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.54 x matches 57 vs total 1120
+referee_permatch_value_x_matches_vs_total,5781769,Eredivisie,2026/2027,referee 1001076910 fouls: value 22.96 x matches 26 vs total 574
+referee_permatch_value_x_matches_vs_total,5781770,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.55 x matches 33 vs total 668
+referee_permatch_value_x_matches_vs_total,5781771,Eredivisie,2026/2027,referee 1001076938 fouls: value 25.36 x matches 49 vs total 1141
+referee_permatch_value_x_matches_vs_total,5781773,Eredivisie,2026/2027,referee 1001071331 fouls: value 19.1 x matches 44 vs total 745
+referee_permatch_value_x_matches_vs_total,5781774,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.2 x matches 45 vs total 808
+referee_permatch_value_x_matches_vs_total,5781775,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.36 x matches 51 vs total 940
+referee_permatch_value_x_matches_vs_total,5781776,Eredivisie,2026/2027,referee 1001071505 fouls: value 18.96 x matches 28 vs total 493
+referee_permatch_value_x_matches_vs_total,5781777,Eredivisie,2026/2027,referee 1001071505 fouls: value 19.33 x matches 28 vs total 522
+referee_permatch_value_x_matches_vs_total,5781778,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.22 x matches 51 vs total 955
+referee_permatch_value_x_matches_vs_total,5781779,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.07 x matches 31 vs total 646
+referee_permatch_value_x_matches_vs_total,5781780,Eredivisie,2026/2027,referee 1001078668 fouls: value 23.86 x matches 23 vs total 501
+referee_permatch_value_x_matches_vs_total,5781781,Eredivisie,2026/2027,referee 1001076910 fouls: value 22.81 x matches 27 vs total 593
+referee_permatch_value_x_matches_vs_total,5781782,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.53 x matches 34 vs total 689
+referee_permatch_value_x_matches_vs_total,5781783,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.58 x matches 57 vs total 1144
+referee_permatch_value_x_matches_vs_total,5781784,Eredivisie,2026/2027,referee 1001075237 fouls: value 26.55 x matches 35 vs total 823
+referee_permatch_value_x_matches_vs_total,5781786,Eredivisie,2026/2027,referee 1001071331 fouls: value 19.18 x matches 43 vs total 767
+referee_permatch_value_x_matches_vs_total,5781787,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.82 x matches 38 vs total 776
+referee_permatch_value_x_matches_vs_total,5781788,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.57 x matches 58 vs total 1165
+referee_permatch_value_x_matches_vs_total,5781789,Eredivisie,2026/2027,referee 1001075237 fouls: value 26.55 x matches 34 vs total 823
+referee_permatch_value_x_matches_vs_total,5781790,Eredivisie,2026/2027,referee 1001077264 fouls: value 20.75 x matches 13 vs total 249
+referee_permatch_value_x_matches_vs_total,5781791,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.35 x matches 40 vs total 790
+referee_permatch_value_x_matches_vs_total,5781792,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.15 x matches 45 vs total 826
+referee_permatch_value_x_matches_vs_total,5781793,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.24 x matches 51 vs total 977
+referee_permatch_value_x_matches_vs_total,5781794,Eredivisie,2026/2027,referee 1001069647 fouls: value 22.67 x matches 25 vs total 544
+referee_permatch_value_x_matches_vs_total,5781795,Eredivisie,2026/2027,referee 1001069647 fouls: value 22.28 x matches 26 vs total 557
+referee_permatch_value_x_matches_vs_total,5781796,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.16 x matches 41 vs total 804
+referee_permatch_value_x_matches_vs_total,5781797,Eredivisie,2026/2027,referee 1001078520 fouls: value 21.02 x matches 51 vs total 988
+referee_permatch_value_x_matches_vs_total,5781798,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.17 x matches 31 vs total 672
+referee_permatch_value_x_matches_vs_total,5781799,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.66 x matches 34 vs total 693
+referee_permatch_value_x_matches_vs_total,5781800,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.24 x matches 45 vs total 850
+referee_permatch_value_x_matches_vs_total,5781802,Eredivisie,2026/2027,referee 1001071331 fouls: value 19.29 x matches 44 vs total 791
+referee_permatch_value_x_matches_vs_total,5781803,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.71 x matches 38 vs total 795
+referee_permatch_value_x_matches_vs_total,5781805,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.07 x matches 46 vs total 863
+referee_permatch_value_x_matches_vs_total,5781807,Eredivisie,2026/2027,referee 1001076883 fouls: value 22.67 x matches 38 vs total 816
+referee_permatch_value_x_matches_vs_total,5781808,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.67 x matches 35 vs total 715
+referee_permatch_value_x_matches_vs_total,5781809,Eredivisie,2026/2027,referee 1001075237 fouls: value 26.55 x matches 33 vs total 823
+referee_permatch_value_x_matches_vs_total,5781810,Eredivisie,2026/2027,referee 1001078668 fouls: value 24.93 x matches 30 vs total 723
+referee_permatch_value_x_matches_vs_total,5781811,Eredivisie,2026/2027,referee 1001071331 fouls: value 19.24 x matches 44 vs total 808
+referee_permatch_value_x_matches_vs_total,5781812,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.53 x matches 57 vs total 1184
+referee_permatch_value_x_matches_vs_total,5781813,Eredivisie,2026/2027,referee 1001076645 fouls: value 20.65 x matches 38 vs total 764
+referee_permatch_value_x_matches_vs_total,5781814,Eredivisie,2026/2027,referee 1001074427 fouls: value 23.2 x matches 31 vs total 696
+referee_permatch_value_x_matches_vs_total,5781816,Eredivisie,2026/2027,referee 1001078520 fouls: value 20.94 x matches 50 vs total 1005
+referee_permatch_value_x_matches_vs_total,5781817,Eredivisie,2026/2027,referee 1001071331 fouls: value 19.58 x matches 44 vs total 842
+referee_permatch_value_x_matches_vs_total,5781818,Eredivisie,2026/2027,referee 1001069170 fouls: value 21.38 x matches 40 vs total 834
+referee_permatch_value_x_matches_vs_total,5781819,Eredivisie,2026/2027,referee 1001071505 fouls: value 19.43 x matches 29 vs total 544
+referee_permatch_value_x_matches_vs_total,5781821,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.5 x matches 57 vs total 1204
+referee_permatch_value_x_matches_vs_total,5781823,Eredivisie,2026/2027,referee 1001074253 fouls: value 20.05 x matches 45 vs total 882
+referee_permatch_value_x_matches_vs_total,5781824,Eredivisie,2026/2027,referee 1001071535 fouls: value 21.61 x matches 57 vs total 1210
+referee_permatch_value_x_matches_vs_total,5781826,Eredivisie,2026/2027,referee 1001076645 fouls: value 20.65 x matches 38 vs total 764
+referee_permatch_value_x_matches_vs_total,5781827,Eredivisie,2026/2027,referee 1001078520 fouls: value 20.82 x matches 50 vs total 1020
+referee_permatch_value_x_matches_vs_total,5781828,Eredivisie,2026/2027,referee 1001074742 fouls: value 21.59 x matches 35 vs total 734
+referee_permatch_value_x_matches_vs_total,5795363,Premier League,2026/2027,referee 1001077894 fouls: value 21.03 x matches 33 vs total 673
+referee_permatch_value_x_matches_vs_total,5795364,Premier League,2026/2027,referee 1001073903 fouls: value 22.21 x matches 43 vs total 866
+referee_permatch_value_x_matches_vs_total,5795367,Premier League,2026/2027,referee 1001077553 fouls: value 22.67 x matches 39 vs total 748
+referee_permatch_value_x_matches_vs_total,5795368,Premier League,2026/2027,referee 1001072180 fouls: value 23.2 x matches 54 vs total 1044
+referee_permatch_value_x_matches_vs_total,5795369,Premier League,2026/2027,referee 1001079673 fouls: value 21.51 x matches 45 vs total 839
+referee_permatch_value_x_matches_vs_total,5795370,Premier League,2026/2027,referee 1001074568 fouls: value 20.24 x matches 37 vs total 688
+referee_permatch_value_x_matches_vs_total,5795371,Premier League,2026/2027,referee 1001075752 fouls: value 21.77 x matches 44 vs total 762
+referee_permatch_value_x_matches_vs_total,5795372,Premier League,2026/2027,referee 1001079763 fouls: value 20.81 x matches 28 vs total 437
+referee_permatch_value_x_matches_vs_total,5795425,Premier League,2026/2027,referee 1001077059 fouls: value 22.07 x matches 54 vs total 993
+referee_permatch_value_x_matches_vs_total,5795426,Premier League,2026/2027,referee 1001074568 fouls: value 20.29 x matches 38 vs total 710
+referee_permatch_value_x_matches_vs_total,5795427,Premier League,2026/2027,referee 1001072180 fouls: value 23.37 x matches 54 vs total 1075
+referee_permatch_value_x_matches_vs_total,5795429,Premier League,2026/2027,referee 1001079300 fouls: value 22.42 x matches 41 vs total 807
+referee_permatch_value_x_matches_vs_total,5795431,Premier League,2026/2027,referee 1001073647 fouls: value 19.62 x matches 45 vs total 765
+referee_permatch_value_x_matches_vs_total,5795432,Premier League,2026/2027,referee 1001071314 fouls: value 21.65 x matches 41 vs total 801
+referee_permatch_value_x_matches_vs_total,5795433,Premier League,2026/2027,referee 1001077540 fouls: value 22.21 x matches 26 vs total 533
+referee_permatch_value_x_matches_vs_total,5795434,Premier League,2026/2027,referee 1001079673 fouls: value 21.55 x matches 46 vs total 862
+referee_permatch_value_x_matches_vs_total,5795435,Premier League,2026/2027,referee 1001077059 fouls: value 22.13 x matches 54 vs total 1018
+referee_permatch_value_x_matches_vs_total,5795436,Premier League,2026/2027,referee 1001077894 fouls: value 21.09 x matches 34 vs total 696
+referee_permatch_value_x_matches_vs_total,5795437,Premier League,2026/2027,referee 1001075752 fouls: value 22.03 x matches 43 vs total 793
+referee_permatch_value_x_matches_vs_total,5795438,Premier League,2026/2027,referee 1001079763 fouls: value 20.73 x matches 29 vs total 456
+referee_permatch_value_x_matches_vs_total,5795439,Premier League,2026/2027,referee 1001073647 fouls: value 19.7 x matches 46 vs total 788
+referee_permatch_value_x_matches_vs_total,5795440,Premier League,2026/2027,referee 1001072180 fouls: value 23.48 x matches 54 vs total 1080
+referee_permatch_value_x_matches_vs_total,5795441,Premier League,2026/2027,referee 1001073903 fouls: value 22.13 x matches 43 vs total 885
+referee_permatch_value_x_matches_vs_total,5795443,Premier League,2026/2027,referee 1001077553 fouls: value 22.67 x matches 38 vs total 748
+referee_permatch_value_x_matches_vs_total,5795444,Premier League,2026/2027,referee 1001071314 fouls: value 21.58 x matches 42 vs total 820
+referee_permatch_value_x_matches_vs_total,5802901,Ligue 1,2026/2027,referee 1001073412 fouls: value 21.85 x matches 33 vs total 590
+referee_permatch_value_x_matches_vs_total,5802902,Ligue 1,2026/2027,referee 1001080887 fouls: value 22.5 x matches 35 vs total 675
+referee_permatch_value_x_matches_vs_total,5802903,Ligue 1,2026/2027,referee 1001077776 fouls: value 27.14 x matches 35 vs total 787
+referee_permatch_value_x_matches_vs_total,5802904,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.13 x matches 29 vs total 603
+referee_permatch_value_x_matches_vs_total,5802906,Ligue 1,2026/2027,referee 1001082058 fouls: value 27.3 x matches 23 vs total 546
+referee_permatch_value_x_matches_vs_total,5802909,Ligue 1,2026/2027,referee 1001076346 fouls: value 26.21 x matches 34 vs total 734
+referee_permatch_value_x_matches_vs_total,5802910,Ligue 1,2026/2027,referee 1001071679 fouls: value 24.3 x matches 26 vs total 486
+referee_permatch_value_x_matches_vs_total,5802911,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.53 x matches 34 vs total 753
+referee_permatch_value_x_matches_vs_total,5802913,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.93 x matches 31 vs total 619
+referee_permatch_value_x_matches_vs_total,5802914,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.5 x matches 35 vs total 658
+referee_permatch_value_x_matches_vs_total,5802915,Ligue 1,2026/2027,referee 1001073412 fouls: value 21.93 x matches 34 vs total 614
+referee_permatch_value_x_matches_vs_total,5802916,Ligue 1,2026/2027,referee 1001082058 fouls: value 27.1 x matches 24 vs total 569
+referee_permatch_value_x_matches_vs_total,5802917,Ligue 1,2026/2027,referee 1001076088 fouls: value 25.78 x matches 29 vs total 593
+referee_permatch_value_x_matches_vs_total,5802918,Ligue 1,2026/2027,referee 1001075612 fouls: value 20.78 x matches 33 vs total 561
+referee_permatch_value_x_matches_vs_total,5802919,Ligue 1,2026/2027,referee 1001074301 fouls: value 25.93 x matches 35 vs total 778
+referee_permatch_value_x_matches_vs_total,5802920,Ligue 1,2026/2027,referee 1001076346 fouls: value 26.07 x matches 33 vs total 730
+referee_permatch_value_x_matches_vs_total,5802921,Ligue 1,2026/2027,referee 1001075612 fouls: value 20.68 x matches 34 vs total 579
+referee_permatch_value_x_matches_vs_total,5802923,Ligue 1,2026/2027,referee 1001076589 fouls: value 22.79 x matches 35 vs total 661
+referee_permatch_value_x_matches_vs_total,5802924,Ligue 1,2026/2027,referee 1001080887 fouls: value 22.77 x matches 35 vs total 683
+referee_permatch_value_x_matches_vs_total,5802925,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.94 x matches 35 vs total 790
+referee_permatch_value_x_matches_vs_total,5802926,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.2 x matches 29 vs total 630
+referee_permatch_value_x_matches_vs_total,5802928,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.93 x matches 32 vs total 642
+referee_permatch_value_x_matches_vs_total,5802929,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.34 x matches 35 vs total 677
+referee_permatch_value_x_matches_vs_total,5802931,Ligue 1,2026/2027,referee 1001071679 fouls: value 24.19 x matches 27 vs total 508
+referee_permatch_value_x_matches_vs_total,5802932,Ligue 1,2026/2027,referee 1001082058 fouls: value 27.23 x matches 25 vs total 599
+referee_permatch_value_x_matches_vs_total,5802933,Ligue 1,2026/2027,referee 1001077776 fouls: value 27.13 x matches 35 vs total 814
+referee_permatch_value_x_matches_vs_total,5802934,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.82 x matches 36 vs total 810
+referee_permatch_value_x_matches_vs_total,5802935,Ligue 1,2026/2027,referee 1001073412 fouls: value 21.46 x matches 34 vs total 601
+referee_permatch_value_x_matches_vs_total,5802936,Ligue 1,2026/2027,referee 1001075612 fouls: value 20.79 x matches 35 vs total 603
+referee_permatch_value_x_matches_vs_total,5802939,Ligue 1,2026/2027,referee 1001074301 fouls: value 25.93 x matches 35 vs total 778
+referee_permatch_value_x_matches_vs_total,5802940,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.19 x matches 30 vs total 655
+referee_permatch_value_x_matches_vs_total,5802941,Ligue 1,2026/2027,referee 1001076589 fouls: value 22.77 x matches 35 vs total 683
+referee_permatch_value_x_matches_vs_total,5802942,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.23 x matches 35 vs total 697
+referee_permatch_value_x_matches_vs_total,5802943,Ligue 1,2026/2027,referee 1001073412 fouls: value 21.69 x matches 35 vs total 629
+referee_permatch_value_x_matches_vs_total,5802944,Ligue 1,2026/2027,referee 1001071679 fouls: value 24.36 x matches 27 vs total 536
+referee_permatch_value_x_matches_vs_total,5802945,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.69 x matches 32 vs total 658
+referee_permatch_value_x_matches_vs_total,5802946,Ligue 1,2026/2027,referee 1001075612 fouls: value 20.73 x matches 34 vs total 622
+referee_permatch_value_x_matches_vs_total,5802947,Ligue 1,2026/2027,referee 1001073412 fouls: value 21.93 x matches 34 vs total 658
+referee_permatch_value_x_matches_vs_total,5802948,Ligue 1,2026/2027,referee 1001076088 fouls: value 25.58 x matches 28 vs total 614
+referee_permatch_value_x_matches_vs_total,5802949,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.94 x matches 34 vs total 766
+referee_permatch_value_x_matches_vs_total,5802951,Ligue 1,2026/2027,referee 1001080887 fouls: value 22.52 x matches 34 vs total 698
+referee_permatch_value_x_matches_vs_total,5802952,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.26 x matches 29 vs total 682
+referee_permatch_value_x_matches_vs_total,5802953,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.29 x matches 35 vs total 722
+referee_permatch_value_x_matches_vs_total,5802955,Ligue 1,2026/2027,referee 1001080887 fouls: value 22.16 x matches 35 vs total 709
+referee_permatch_value_x_matches_vs_total,5802956,Ligue 1,2026/2027,referee 1001075612 fouls: value 20.58 x matches 35 vs total 638
+referee_permatch_value_x_matches_vs_total,5802957,Ligue 1,2026/2027,referee 1001077776 fouls: value 27.07 x matches 32 vs total 785
+referee_permatch_value_x_matches_vs_total,5802958,Ligue 1,2026/2027,referee 1001076589 fouls: value 22.81 x matches 35 vs total 707
+referee_permatch_value_x_matches_vs_total,5802959,Ligue 1,2026/2027,referee 1001076346 fouls: value 26.71 x matches 32 vs total 748
+referee_permatch_value_x_matches_vs_total,5802960,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.33 x matches 32 vs total 670
+referee_permatch_value_x_matches_vs_total,5802961,Ligue 1,2026/2027,referee 1001076088 fouls: value 25.72 x matches 29 vs total 643
+referee_permatch_value_x_matches_vs_total,5802962,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.28 x matches 36 vs total 745
+referee_permatch_value_x_matches_vs_total,5802963,Ligue 1,2026/2027,referee 1001071679 fouls: value 24.7 x matches 26 vs total 568
+referee_permatch_value_x_matches_vs_total,5802965,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.12 x matches 36 vs total 763
+referee_permatch_value_x_matches_vs_total,5802967,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.07 x matches 30 vs total 702
+referee_permatch_value_x_matches_vs_total,5802968,Ligue 1,2026/2027,referee 1001076589 fouls: value 23.09 x matches 35 vs total 739
+referee_permatch_value_x_matches_vs_total,5802969,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.26 x matches 33 vs total 690
+referee_permatch_value_x_matches_vs_total,5802971,Ligue 1,2026/2027,referee 1001074301 fouls: value 25.73 x matches 33 vs total 772
+referee_permatch_value_x_matches_vs_total,5802972,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.88 x matches 35 vs total 788
+referee_permatch_value_x_matches_vs_total,5802973,Ligue 1,2026/2027,referee 1001069222 fouls: value 22.9 x matches 33 vs total 710
+referee_permatch_value_x_matches_vs_total,5802974,Ligue 1,2026/2027,referee 1001077419 fouls: value 23.82 x matches 35 vs total 810
+referee_permatch_value_x_matches_vs_total,5802975,Ligue 1,2026/2027,referee 1001080887 fouls: value 22.18 x matches 35 vs total 732
+referee_permatch_value_x_matches_vs_total,5802976,Ligue 1,2026/2027,referee 1001076346 fouls: value 26.72 x matches 32 vs total 775
+referee_permatch_value_x_matches_vs_total,5802977,Ligue 1,2026/2027,referee 1001071679 fouls: value 24.67 x matches 26 vs total 592
+referee_permatch_value_x_matches_vs_total,5802978,Ligue 1,2026/2027,referee 1001075612 fouls: value 21.13 x matches 35 vs total 676
+referee_permatch_value_x_matches_vs_total,5802979,Ligue 1,2026/2027,referee 1001073412 fouls: value 22.03 x matches 33 vs total 683
+referee_permatch_value_x_matches_vs_total,5802982,Ligue 1,2026/2027,referee 1001074301 fouls: value 25.73 x matches 31 vs total 772
+referee_permatch_value_x_matches_vs_total,5802983,Ligue 1,2026/2027,referee 1001076346 fouls: value 26.57 x matches 33 vs total 797
+referee_permatch_value_x_matches_vs_total,5802984,Ligue 1,2026/2027,referee 1001073412 fouls: value 22.22 x matches 34 vs total 711
+referee_permatch_value_x_matches_vs_total,5802985,Ligue 1,2026/2027,referee 1001077776 fouls: value 27.07 x matches 30 vs total 785
+referee_permatch_value_x_matches_vs_total,5802986,Ligue 1,2026/2027,referee 1001076088 fouls: value 25.85 x matches 28 vs total 672
+referee_permatch_value_x_matches_vs_total,5802988,Ligue 1,2026/2027,referee 1001076589 fouls: value 23.18 x matches 35 vs total 765
+referee_permatch_value_x_matches_vs_total,5802989,Ligue 1,2026/2027,referee 1001078499 fouls: value 25.38 x matches 30 vs total 736
+referee_permatch_value_x_matches_vs_total,5802990,Ligue 1,2026/2027,referee 1001081785 fouls: value 23.24 x matches 36 vs total 790
+referee_permatch_value_x_matches_vs_total,5802997,Ligue 1,2026/2027,referee 1001077776 fouls: value 27.07 x matches 30 vs total 785
+referee_permatch_value_x_matches_vs_total,5803105,Ligue 1,2026/2027,referee 1001076088 fouls: value 26.36 x matches 29 vs total 580
+referee_permatch_value_x_matches_vs_total,5836766,Championship,2026/2027,referee 1001079875 fouls: value 22.25 x matches 14 vs total 267
+referee_permatch_value_x_matches_vs_total,5836767,Championship,2026/2027,referee 1001071448 fouls: value 22.65 x matches 20 vs total 385
+referee_permatch_value_x_matches_vs_total,5836769,Championship,2026/2027,referee 1001070278 fouls: value 20.86 x matches 29 vs total 459
+referee_permatch_value_x_matches_vs_total,5836771,Championship,2026/2027,referee 1001081496 fouls: value 24.52 x matches 31 vs total 662
+referee_permatch_value_x_matches_vs_total,5836772,Championship,2026/2027,referee 1001071637 fouls: value 22.28 x matches 30 vs total 557
+referee_permatch_value_x_matches_vs_total,5836779,Championship,2026/2027,referee 1001076679 fouls: value 24.1 x matches 36 vs total 699
+referee_permatch_value_x_matches_vs_total,5836780,Championship,2026/2027,referee 1001072328 fouls: value 20.83 x matches 7 vs total 125
+referee_permatch_value_x_matches_vs_total,5836782,Championship,2026/2027,referee 1001071448 fouls: value 22.65 x matches 20 vs total 385
+referee_permatch_value_x_matches_vs_total,5836785,Championship,2026/2027,referee 1001081496 fouls: value 24.52 x matches 31 vs total 662
+referee_permatch_value_x_matches_vs_total,5836789,Championship,2026/2027,referee 1001077553 fouls: value 22.85 x matches 39 vs total 777
+referee_permatch_value_x_matches_vs_total,5836791,Championship,2026/2027,referee 1001079875 fouls: value 22.19 x matches 22 vs total 466
+referee_permatch_value_x_matches_vs_total,5836794,Championship,2026/2027,referee 1001070278 fouls: value 20.74 x matches 30 vs total 477
+referee_permatch_value_x_matches_vs_total,5836796,Championship,2026/2027,referee 1001071637 fouls: value 21.96 x matches 31 vs total 571
+referee_permatch_value_x_matches_vs_total,5836806,Championship,2026/2027,referee 1001076679 fouls: value 24.17 x matches 37 vs total 725
+referee_permatch_value_x_matches_vs_total,5836808,Championship,2026/2027,referee 1001079300 fouls: value 22.32 x matches 42 vs total 826
+referee_permatch_value_x_matches_vs_total,5836811,Championship,2026/2027,referee 1001081496 fouls: value 24.52 x matches 31 vs total 662
+referee_permatch_value_x_matches_vs_total,5836812,Championship,2026/2027,referee 1001077540 fouls: value 22.32 x matches 27 vs total 558
+referee_permatch_value_x_matches_vs_total,5836821,Championship,2026/2027,referee 1001071637 fouls: value 22.07 x matches 30 vs total 618
+referee_permatch_value_x_matches_vs_total,5836824,Championship,2026/2027,referee 1001071448 fouls: value 22.19 x matches 19 vs total 355
+referee_permatch_value_x_matches_vs_total,5836827,Championship,2026/2027,referee 1001076398 fouls: value 23.06 x matches 34 vs total 715
+referee_permatch_value_x_matches_vs_total,5836841,Championship,2026/2027,referee 1001081496 fouls: value 24.52 x matches 31 vs total 662
+referee_permatch_value_x_matches_vs_total,5836846,Championship,2026/2027,referee 1001076398 fouls: value 23.06 x matches 34 vs total 715
+referee_permatch_value_x_matches_vs_total,5836852,Championship,2026/2027,referee 1001071448 fouls: value 22.19 x matches 18 vs total 355
+referee_permatch_value_x_matches_vs_total,5836855,Championship,2026/2027,referee 1001076679 fouls: value 24.26 x matches 34 vs total 752
+referee_permatch_value_x_matches_vs_total,5836866,Championship,2026/2027,referee 1001071637 fouls: value 22.04 x matches 30 vs total 595
+referee_permatch_value_x_matches_vs_total,5836873,Championship,2026/2027,referee 1001072153 fouls: value 23.72 x matches 28 vs total 593
+referee_permatch_value_x_matches_vs_total,5836875,Championship,2026/2027,referee 1001076679 fouls: value 24.26 x matches 34 vs total 752
+referee_permatch_value_x_matches_vs_total,5836890,Championship,2026/2027,referee 1001076398 fouls: value 23.21 x matches 36 vs total 766
+referee_permatch_value_x_matches_vs_total,5868012,LaLiga,2026/2027,referee 1001079693 fouls: value 23.88 x matches 39 vs total 764
+referee_permatch_value_x_matches_vs_total,5868014,LaLiga,2026/2027,referee 1001080771 fouls: value 24.32 x matches 37 vs total 754
+referee_permatch_value_x_matches_vs_total,5868016,LaLiga,2026/2027,referee 1001071534 fouls: value 21.84 x matches 37 vs total 677
+referee_permatch_value_x_matches_vs_total,5868018,LaLiga,2026/2027,referee 1001070988 fouls: value 25.2 x matches 37 vs total 756
+referee_permatch_value_x_matches_vs_total,5868020,LaLiga,2026/2027,referee 1001073246 fouls: value 24.94 x matches 46 vs total 898
+referee_permatch_value_x_matches_vs_total,5868021,LaLiga,2026/2027,referee 1001069867 fouls: value 23.5 x matches 39 vs total 799
+referee_permatch_value_x_matches_vs_total,5868022,LaLiga,2026/2027,referee 1001068978 fouls: value 24.55 x matches 37 vs total 761
+referee_permatch_value_x_matches_vs_total,5868023,LaLiga,2026/2027,referee 1001080192 fouls: value 25.19 x matches 38 vs total 806
+referee_permatch_value_x_matches_vs_total,5868024,LaLiga,2026/2027,referee 1001072678 fouls: value 26.43 x matches 37 vs total 793
+referee_permatch_value_x_matches_vs_total,5868025,LaLiga,2026/2027,referee 1001075732 fouls: value 26.68 x matches 35 vs total 667
+referee_permatch_value_x_matches_vs_total,5868026,LaLiga,2026/2027,referee 1001081982 fouls: value 28.47 x matches 36 vs total 854
+referee_permatch_value_x_matches_vs_total,5868027,LaLiga,2026/2027,referee 1001069368 fouls: value 27.03 x matches 40 vs total 865
+referee_permatch_value_x_matches_vs_total,5868028,LaLiga,2026/2027,referee 1001072330 fouls: value 24.74 x matches 38 vs total 767
+referee_permatch_value_x_matches_vs_total,5868029,LaLiga,2026/2027,referee 1001070114 fouls: value 25.85 x matches 39 vs total 853
+referee_permatch_value_x_matches_vs_total,5868030,LaLiga,2026/2027,referee 1001075996 fouls: value 24.22 x matches 39 vs total 775
+referee_permatch_value_x_matches_vs_total,5868031,LaLiga,2026/2027,referee 1001080192 fouls: value 25.06 x matches 38 vs total 827
+referee_permatch_value_x_matches_vs_total,5868032,LaLiga,2026/2027,referee 1001070988 fouls: value 24.97 x matches 37 vs total 774
+referee_permatch_value_x_matches_vs_total,5868033,LaLiga,2026/2027,referee 1001071534 fouls: value 21.75 x matches 38 vs total 696
+referee_permatch_value_x_matches_vs_total,5868034,LaLiga,2026/2027,referee 1001080771 fouls: value 24.47 x matches 37 vs total 783
+referee_permatch_value_x_matches_vs_total,5868035,LaLiga,2026/2027,referee 1001071954 fouls: value 22.88 x matches 37 vs total 755
+referee_permatch_value_x_matches_vs_total,5868036,LaLiga,2026/2027,referee 1001073246 fouls: value 24.94 x matches 45 vs total 898
+referee_permatch_value_x_matches_vs_total,5868037,LaLiga,2026/2027,referee 1001069746 fouls: value 25.34 x matches 43 vs total 887
+referee_permatch_value_x_matches_vs_total,5868038,LaLiga,2026/2027,referee 1001081982 fouls: value 28.55 x matches 36 vs total 885
+referee_permatch_value_x_matches_vs_total,5868039,LaLiga,2026/2027,referee 1001077607 fouls: value 26.94 x matches 41 vs total 943
+referee_permatch_value_x_matches_vs_total,5868040,LaLiga,2026/2027,referee 1001069368 fouls: value 26.94 x matches 40 vs total 889
+referee_permatch_value_x_matches_vs_total,5868041,LaLiga,2026/2027,referee 1001075732 fouls: value 26.65 x matches 34 vs total 693
+referee_permatch_value_x_matches_vs_total,5868042,LaLiga,2026/2027,referee 1001070114 fouls: value 25.88 x matches 38 vs total 880
+referee_permatch_value_x_matches_vs_total,5868043,LaLiga,2026/2027,referee 1001068978 fouls: value 24.56 x matches 37 vs total 786
+referee_permatch_value_x_matches_vs_total,5868044,LaLiga,2026/2027,referee 1001071534 fouls: value 21.67 x matches 39 vs total 715
+referee_permatch_value_x_matches_vs_total,5868046,LaLiga,2026/2027,referee 1001069867 fouls: value 23.6 x matches 39 vs total 826
+referee_permatch_value_x_matches_vs_total,5868048,LaLiga,2026/2027,referee 1001072678 fouls: value 26.39 x matches 37 vs total 818
+referee_permatch_value_x_matches_vs_total,5868049,LaLiga,2026/2027,referee 1001080192 fouls: value 25 x matches 38 vs total 850
+referee_permatch_value_x_matches_vs_total,5868050,LaLiga,2026/2027,referee 1001075996 fouls: value 24.52 x matches 38 vs total 809
+referee_permatch_value_x_matches_vs_total,5868051,LaLiga,2026/2027,referee 1001077607 fouls: value 26.94 x matches 40 vs total 943
+referee_permatch_value_x_matches_vs_total,5868052,LaLiga,2026/2027,referee 1001069746 fouls: value 25.34 x matches 42 vs total 887
+referee_permatch_value_x_matches_vs_total,5868053,LaLiga,2026/2027,referee 1001071954 fouls: value 22.68 x matches 38 vs total 771
+referee_permatch_value_x_matches_vs_total,5868054,LaLiga,2026/2027,referee 1001073246 fouls: value 24.94 x matches 44 vs total 898
+referee_permatch_value_x_matches_vs_total,5868056,LaLiga,2026/2027,referee 1001069368 fouls: value 27.21 x matches 40 vs total 925
+referee_permatch_value_x_matches_vs_total,5868057,LaLiga,2026/2027,referee 1001072330 fouls: value 24.67 x matches 38 vs total 814
+referee_permatch_value_x_matches_vs_total,5868058,LaLiga,2026/2027,referee 1001081982 fouls: value 28.1 x matches 36 vs total 871
+referee_permatch_value_x_matches_vs_total,5868059,LaLiga,2026/2027,referee 1001070988 fouls: value 24.97 x matches 38 vs total 799
+referee_permatch_value_x_matches_vs_total,5868060,LaLiga,2026/2027,referee 1001080771 fouls: value 24.18 x matches 38 vs total 798
+referee_permatch_value_x_matches_vs_total,5868062,LaLiga,2026/2027,referee 1001080771 fouls: value 23.91 x matches 38 vs total 813
+referee_permatch_value_x_matches_vs_total,5868063,LaLiga,2026/2027,referee 1001075732 fouls: value 26.67 x matches 35 vs total 720
+referee_permatch_value_x_matches_vs_total,5868064,LaLiga,2026/2027,referee 1001068978 fouls: value 24.55 x matches 38 vs total 810
+referee_permatch_value_x_matches_vs_total,5868065,LaLiga,2026/2027,referee 1001075996 fouls: value 24.62 x matches 39 vs total 837
+referee_permatch_value_x_matches_vs_total,5868066,LaLiga,2026/2027,referee 1001070114 fouls: value 25.54 x matches 39 vs total 894
+referee_permatch_value_x_matches_vs_total,5868067,LaLiga,2026/2027,referee 1001072678 fouls: value 26.36 x matches 36 vs total 870
+referee_permatch_value_x_matches_vs_total,5868069,LaLiga,2026/2027,referee 1001080192 fouls: value 24.66 x matches 39 vs total 863
+referee_permatch_value_x_matches_vs_total,5868070,LaLiga,2026/2027,referee 1001072330 fouls: value 24.63 x matches 37 vs total 788
+referee_permatch_value_x_matches_vs_total,5868071,LaLiga,2026/2027,referee 1001072330 fouls: value 24.59 x matches 39 vs total 836
+referee_permatch_value_x_matches_vs_total,5868072,LaLiga,2026/2027,referee 1001071534 fouls: value 21.53 x matches 39 vs total 732
+referee_permatch_value_x_matches_vs_total,5868073,LaLiga,2026/2027,referee 1001071954 fouls: value 22.74 x matches 38 vs total 773
+referee_permatch_value_x_matches_vs_total,5868074,LaLiga,2026/2027,referee 1001069867 fouls: value 23.42 x matches 39 vs total 843
+referee_permatch_value_x_matches_vs_total,5868075,LaLiga,2026/2027,referee 1001073246 fouls: value 24.94 x matches 43 vs total 898
+referee_permatch_value_x_matches_vs_total,5868076,LaLiga,2026/2027,referee 1001069368 fouls: value 27.37 x matches 41 vs total 958
+referee_permatch_value_x_matches_vs_total,5868077,LaLiga,2026/2027,referee 1001077607 fouls: value 26.94 x matches 40 vs total 943
+referee_permatch_value_x_matches_vs_total,5868078,LaLiga,2026/2027,referee 1001081982 fouls: value 27.91 x matches 36 vs total 893
+referee_permatch_value_x_matches_vs_total,5868079,LaLiga,2026/2027,referee 1001070114 fouls: value 25.47 x matches 40 vs total 917
+referee_permatch_value_x_matches_vs_total,5868080,LaLiga,2026/2027,referee 1001070988 fouls: value 24.82 x matches 38 vs total 819
+referee_permatch_value_x_matches_vs_total,5868081,LaLiga,2026/2027,referee 1001072678 fouls: value 26.41 x matches 35 vs total 845
+referee_permatch_value_x_matches_vs_total,5868082,LaLiga,2026/2027,referee 1001069746 fouls: value 25.34 x matches 40 vs total 887
+referee_permatch_value_x_matches_vs_total,5868083,LaLiga,2026/2027,referee 1001069368 fouls: value 27.5 x matches 40 vs total 990
+referee_permatch_value_x_matches_vs_total,5868084,LaLiga,2026/2027,referee 1001075996 fouls: value 24.74 x matches 40 vs total 866
+referee_permatch_value_x_matches_vs_total,5868085,LaLiga,2026/2027,referee 1001079693 fouls: value 24 x matches 35 vs total 792
+referee_permatch_value_x_matches_vs_total,5868086,LaLiga,2026/2027,referee 1001080771 fouls: value 23.8 x matches 37 vs total 833
+referee_permatch_value_x_matches_vs_total,5868088,LaLiga,2026/2027,referee 1001075732 fouls: value 26.79 x matches 34 vs total 884
+referee_permatch_value_x_matches_vs_total,5868089,LaLiga,2026/2027,referee 1001080192 fouls: value 24.67 x matches 37 vs total 888
+referee_permatch_value_x_matches_vs_total,5868091,LaLiga,2026/2027,referee 1001071954 fouls: value 22.77 x matches 38 vs total 797
+referee_permatch_value_x_matches_vs_total,5868092,LaLiga,2026/2027,referee 1001070114 fouls: value 25.72 x matches 39 vs total 926
+referee_permatch_value_x_matches_vs_total,5868093,LaLiga,2026/2027,referee 1001077607 fouls: value 26.94 x matches 38 vs total 943
+referee_permatch_value_x_matches_vs_total,5868094,LaLiga,2026/2027,referee 1001068978 fouls: value 24.74 x matches 37 vs total 841
+referee_permatch_value_x_matches_vs_total,5868095,LaLiga,2026/2027,referee 1001073246 fouls: value 24.94 x matches 41 vs total 898
+referee_permatch_value_x_matches_vs_total,5868097,LaLiga,2026/2027,referee 1001081982 fouls: value 27.7 x matches 35 vs total 914
+referee_permatch_value_x_matches_vs_total,5868098,LaLiga,2026/2027,referee 1001070988 fouls: value 24.65 x matches 37 vs total 838
+referee_permatch_value_x_matches_vs_total,5868099,LaLiga,2026/2027,referee 1001079693 fouls: value 24 x matches 36 vs total 816
+referee_permatch_value_x_matches_vs_total,5868100,LaLiga,2026/2027,referee 1001072330 fouls: value 24.71 x matches 38 vs total 865
+referee_permatch_value_x_matches_vs_total,5868101,LaLiga,2026/2027,referee 1001069746 fouls: value 25.34 x matches 39 vs total 887
+referee_permatch_value_x_matches_vs_total,5868102,LaLiga,2026/2027,referee 1001080771 fouls: value 23.83 x matches 38 vs total 858
+referee_permatch_value_x_matches_vs_total,5868103,LaLiga,2026/2027,referee 1001075732 fouls: value 27.04 x matches 33 vs total 757
+referee_permatch_value_x_matches_vs_total,5868104,LaLiga,2026/2027,referee 1001080192 fouls: value 24.57 x matches 38 vs total 909
+referee_permatch_value_x_matches_vs_total,5868105,LaLiga,2026/2027,referee 1001081982 fouls: value 27.76 x matches 36 vs total 944
+referee_permatch_value_x_matches_vs_total,5868106,LaLiga,2026/2027,referee 1001075996 fouls: value 24.61 x matches 40 vs total 886
+referee_permatch_value_x_matches_vs_total,5868108,LaLiga,2026/2027,referee 1001069368 fouls: value 27.84 x matches 40 vs total 1030
+referee_permatch_value_x_matches_vs_total,5868109,LaLiga,2026/2027,referee 1001071534 fouls: value 21.63 x matches 37 vs total 757
+referee_permatch_value_x_matches_vs_total,5868110,LaLiga,2026/2027,referee 1001072678 fouls: value 26.32 x matches 37 vs total 895
+referee_permatch_value_x_matches_vs_total,5868111,LaLiga,2026/2027,referee 1001068978 fouls: value 24.57 x matches 37 vs total 860
+referee_permatch_value_x_matches_vs_total,5868112,LaLiga,2026/2027,referee 1001070988 fouls: value 24.63 x matches 37 vs total 862
+referee_permatch_value_x_matches_vs_total,5868115,LaLiga,2026/2027,referee 1001079693 fouls: value 24.15 x matches 36 vs total 821
+referee_permatch_value_x_matches_vs_total,5868116,LaLiga,2026/2027,referee 1001072330 fouls: value 24.89 x matches 38 vs total 921
+referee_permatch_value_x_matches_vs_total,5868117,LaLiga,2026/2027,referee 1001071954 fouls: value 22.72 x matches 38 vs total 818
+referee_permatch_value_x_matches_vs_total,5868118,LaLiga,2026/2027,referee 1001070114 fouls: value 25.97 x matches 39 vs total 935
+referee_permatch_value_x_matches_vs_total,5868120,LaLiga,2026/2027,referee 1001075732 fouls: value 26.69 x matches 33 vs total 774
+referee_permatch_value_x_matches_vs_total,5868121,LaLiga,2026/2027,referee 1001069368 fouls: value 27.82 x matches 40 vs total 1057
+referee_permatch_value_x_matches_vs_total,5868122,LaLiga,2026/2027,referee 1001071534 fouls: value 21.7 x matches 39 vs total 803
+referee_permatch_value_x_matches_vs_total,5868123,LaLiga,2026/2027,referee 1001069867 fouls: value 23.47 x matches 38 vs total 845
+referee_permatch_value_x_matches_vs_total,5868124,LaLiga,2026/2027,referee 1001072678 fouls: value 26.34 x matches 37 vs total 922
+referee_permatch_value_x_matches_vs_total,5868125,LaLiga,2026/2027,referee 1001080192 fouls: value 24.47 x matches 39 vs total 930
+referee_permatch_value_x_matches_vs_total,5868127,LaLiga,2026/2027,referee 1001081982 fouls: value 27.71 x matches 36 vs total 970
+referee_permatch_value_x_matches_vs_total,5868129,LaLiga,2026/2027,referee 1001080771 fouls: value 23.89 x matches 38 vs total 884
+referee_permatch_value_x_matches_vs_total,5868131,LaLiga,2026/2027,referee 1001072330 fouls: value 24.97 x matches 38 vs total 924
+referee_permatch_value_x_matches_vs_total,5868132,LaLiga,2026/2027,referee 1001070988 fouls: value 24.43 x matches 37 vs total 855
+referee_permatch_value_x_matches_vs_total,5868133,LaLiga,2026/2027,referee 1001068978 fouls: value 24.56 x matches 38 vs total 884
+referee_permatch_value_x_matches_vs_total,5868134,LaLiga,2026/2027,referee 1001075996 fouls: value 25.03 x matches 39 vs total 901
+referee_permatch_value_x_matches_vs_total,5868135,LaLiga,2026/2027,referee 1001080771 fouls: value 24.16 x matches 38 vs total 894
+referee_permatch_value_x_matches_vs_total,5868136,LaLiga,2026/2027,referee 1001071954 fouls: value 22.49 x matches 38 vs total 832
+referee_permatch_value_x_matches_vs_total,5868138,LaLiga,2026/2027,referee 1001070114 fouls: value 25.76 x matches 39 vs total 953
+referee_permatch_value_x_matches_vs_total,5868139,LaLiga,2026/2027,referee 1001079693 fouls: value 24.17 x matches 36 vs total 846
+referee_permatch_value_x_matches_vs_total,5868140,LaLiga,2026/2027,referee 1001075732 fouls: value 26.73 x matches 33 vs total 802
+referee_permatch_value_x_matches_vs_total,5868143,LaLiga,2026/2027,referee 1001080192 fouls: value 24.26 x matches 40 vs total 946
+referee_permatch_value_x_matches_vs_total,5868144,LaLiga,2026/2027,referee 1001072678 fouls: value 26.36 x matches 37 vs total 949
+referee_permatch_value_x_matches_vs_total,5868145,LaLiga,2026/2027,referee 1001081982 fouls: value 27.09 x matches 36 vs total 948
+referee_permatch_value_x_matches_vs_total,5868147,LaLiga,2026/2027,referee 1001071534 fouls: value 21.58 x matches 39 vs total 820
+referee_permatch_value_x_matches_vs_total,5868148,LaLiga,2026/2027,referee 1001069867 fouls: value 23.35 x matches 38 vs total 864
+referee_permatch_value_x_matches_vs_total,5868150,LaLiga,2026/2027,referee 1001069368 fouls: value 27.82 x matches 40 vs total 1085
+referee_permatch_value_x_matches_vs_total,5868152,LaLiga,2026/2027,referee 1001072330 fouls: value 24.92 x matches 38 vs total 922
+referee_permatch_value_x_matches_vs_total,5868154,LaLiga,2026/2027,referee 1001075732 fouls: value 26.75 x matches 33 vs total 856
+referee_permatch_value_x_matches_vs_total,5868156,LaLiga,2026/2027,referee 1001070988 fouls: value 24.56 x matches 37 vs total 884
+referee_permatch_value_x_matches_vs_total,5868157,LaLiga,2026/2027,referee 1001071954 fouls: value 22.49 x matches 38 vs total 832
+referee_permatch_value_x_matches_vs_total,5868158,LaLiga,2026/2027,referee 1001075996 fouls: value 24.95 x matches 38 vs total 923
+referee_permatch_value_x_matches_vs_total,5868159,LaLiga,2026/2027,referee 1001080771 fouls: value 23.84 x matches 38 vs total 882
+referee_permatch_value_x_matches_vs_total,5868160,LaLiga,2026/2027,referee 1001070114 fouls: value 25.72 x matches 40 vs total 1003
+referee_permatch_value_x_matches_vs_total,5868237,LaLiga,2026/2027,referee 1001070114 fouls: value 25.84 x matches 39 vs total 982
+referee_permatch_value_x_matches_vs_total,5868239,LaLiga,2026/2027,referee 1001075732 fouls: value 27 x matches 33 vs total 837
+referee_permatch_value_x_matches_vs_total,5881143,Bundesliga,2026/2027,referee 1001076851 fouls: value 20.32 x matches 24 vs total 386
+referee_permatch_value_x_matches_vs_total,5881144,Bundesliga,2026/2027,referee 1001080233 fouls: value 21.13 x matches 29 vs total 486
+referee_permatch_value_x_matches_vs_total,5881145,Bundesliga,2026/2027,referee 1001079160 fouls: value 19.81 x matches 33 vs total 535
+referee_permatch_value_x_matches_vs_total,5881146,Bundesliga,2026/2027,referee 1001072352 fouls: value 22.71 x matches 27 vs total 477
+referee_permatch_value_x_matches_vs_total,5881147,Bundesliga,2026/2027,referee 1001077125 fouls: value 21.05 x matches 29 vs total 463
+referee_permatch_value_x_matches_vs_total,5881148,Bundesliga,2026/2027,referee 1001079168 fouls: value 22.04 x matches 32 vs total 595
+referee_permatch_value_x_matches_vs_total,5881149,Bundesliga,2026/2027,referee 1001079145 fouls: value 19.48 x matches 28 vs total 448
+referee_permatch_value_x_matches_vs_total,5881150,Bundesliga,2026/2027,referee 1001080593 fouls: value 20.92 x matches 31 vs total 523
+referee_permatch_value_x_matches_vs_total,5881151,Bundesliga,2026/2027,referee 1001073469 fouls: value 19.88 x matches 29 vs total 477
+referee_permatch_value_x_matches_vs_total,5881152,Bundesliga,2026/2027,referee 1001072029 fouls: value 24.25 x matches 19 vs total 388
+referee_permatch_value_x_matches_vs_total,5881153,Bundesliga,2026/2027,referee 1001075723 fouls: value 23 x matches 20 vs total 391
+referee_permatch_value_x_matches_vs_total,5881154,Bundesliga,2026/2027,referee 1001081013 fouls: value 20.5 x matches 29 vs total 492
+referee_permatch_value_x_matches_vs_total,5881155,Bundesliga,2026/2027,referee 1001081016 fouls: value 22.84 x matches 24 vs total 434
+referee_permatch_value_x_matches_vs_total,5881156,Bundesliga,2026/2027,referee 1001072615 fouls: value 20.25 x matches 25 vs total 405
+referee_permatch_value_x_matches_vs_total,5881157,Bundesliga,2026/2027,referee 1001078621 fouls: value 23.61 x matches 28 vs total 543
+referee_permatch_value_x_matches_vs_total,5881158,Bundesliga,2026/2027,referee 1001080243 fouls: value 23.09 x matches 12 vs total 254
+referee_permatch_value_x_matches_vs_total,5881159,Bundesliga,2026/2027,referee 1001072397 fouls: value 23.35 x matches 24 vs total 467
+referee_permatch_value_x_matches_vs_total,5881160,Bundesliga,2026/2027,referee 1001073404 fouls: value 20.6 x matches 30 vs total 515
+referee_permatch_value_x_matches_vs_total,5881161,Bundesliga,2026/2027,referee 1001079168 fouls: value 22.29 x matches 33 vs total 624
+referee_permatch_value_x_matches_vs_total,5881162,Bundesliga,2026/2027,referee 1001075256 fouls: value 20.45 x matches 27 vs total 450
+referee_permatch_value_x_matches_vs_total,5881163,Bundesliga,2026/2027,referee 1001080233 fouls: value 20.71 x matches 30 vs total 497
+referee_permatch_value_x_matches_vs_total,5881164,Bundesliga,2026/2027,referee 1001071096 fouls: value 25.7 x matches 13 vs total 257
+referee_permatch_value_x_matches_vs_total,5881165,Bundesliga,2026/2027,referee 1001070259 fouls: value 27.05 x matches 26 vs total 568
+referee_permatch_value_x_matches_vs_total,5881166,Bundesliga,2026/2027,referee 1001080593 fouls: value 21 x matches 32 vs total 546
+referee_permatch_value_x_matches_vs_total,5881167,Bundesliga,2026/2027,referee 1001079160 fouls: value 20.25 x matches 34 vs total 567
+referee_permatch_value_x_matches_vs_total,5881168,Bundesliga,2026/2027,referee 1001077125 fouls: value 21.22 x matches 29 vs total 488
+referee_permatch_value_x_matches_vs_total,5881171,Bundesliga,2026/2027,referee 1001073404 fouls: value 20.62 x matches 30 vs total 536
+referee_permatch_value_x_matches_vs_total,5881172,Bundesliga,2026/2027,referee 1001072352 fouls: value 23.18 x matches 27 vs total 510
+referee_permatch_value_x_matches_vs_total,5881173,Bundesliga,2026/2027,referee 1001076851 fouls: value 20.65 x matches 24 vs total 413
+referee_permatch_value_x_matches_vs_total,5881174,Bundesliga,2026/2027,referee 1001072615 fouls: value 20.24 x matches 26 vs total 425
+referee_permatch_value_x_matches_vs_total,5881175,Bundesliga,2026/2027,referee 1001081013 fouls: value 20.6 x matches 29 vs total 515
+referee_permatch_value_x_matches_vs_total,5881176,Bundesliga,2026/2027,referee 1001072029 fouls: value 22.36 x matches 12 vs total 246
+referee_permatch_value_x_matches_vs_total,5881177,Bundesliga,2026/2027,referee 1001079145 fouls: value 19.42 x matches 29 vs total 466
+referee_permatch_value_x_matches_vs_total,5881178,Bundesliga,2026/2027,referee 1001073469 fouls: value 19.92 x matches 29 vs total 498
+referee_permatch_value_x_matches_vs_total,5881179,Bundesliga,2026/2027,referee 1001080593 fouls: value 21.07 x matches 31 vs total 569
+referee_permatch_value_x_matches_vs_total,5881180,Bundesliga,2026/2027,referee 1001072397 fouls: value 22.76 x matches 24 vs total 478
+referee_permatch_value_x_matches_vs_total,5881181,Bundesliga,2026/2027,referee 1001077125 fouls: value 21.33 x matches 28 vs total 512
+referee_permatch_value_x_matches_vs_total,5881182,Bundesliga,2026/2027,referee 1001075723 fouls: value 23.22 x matches 20 vs total 418
+referee_permatch_value_x_matches_vs_total,5881183,Bundesliga,2026/2027,referee 1001075256 fouls: value 21.67 x matches 7 vs total 130
+referee_permatch_value_x_matches_vs_total,5881184,Bundesliga,2026/2027,referee 1001078621 fouls: value 23.61 x matches 26 vs total 543
+referee_permatch_value_x_matches_vs_total,5881185,Bundesliga,2026/2027,referee 1001079160 fouls: value 20.24 x matches 33 vs total 587
+referee_permatch_value_x_matches_vs_total,5881186,Bundesliga,2026/2027,referee 1001079168 fouls: value 22.14 x matches 32 vs total 642
+referee_permatch_value_x_matches_vs_total,5881187,Bundesliga,2026/2027,referee 1001081016 fouls: value 23.37 x matches 22 vs total 444
+referee_permatch_value_x_matches_vs_total,5881188,Bundesliga,2026/2027,referee 1001077125 fouls: value 21.48 x matches 29 vs total 537
+referee_permatch_value_x_matches_vs_total,5881189,Bundesliga,2026/2027,referee 1001079145 fouls: value 19.56 x matches 29 vs total 489
+referee_permatch_value_x_matches_vs_total,5881190,Bundesliga,2026/2027,referee 1001076851 fouls: value 20.76 x matches 24 vs total 436
+referee_permatch_value_x_matches_vs_total,5881191,Bundesliga,2026/2027,referee 1001073404 fouls: value 20.63 x matches 29 vs total 557
+referee_permatch_value_x_matches_vs_total,5881192,Bundesliga,2026/2027,referee 1001071096 fouls: value 25 x matches 13 vs total 275
+referee_permatch_value_x_matches_vs_total,5881193,Bundesliga,2026/2027,referee 1001072352 fouls: value 23.3 x matches 26 vs total 536
+referee_permatch_value_x_matches_vs_total,5881194,Bundesliga,2026/2027,referee 1001070259 fouls: value 27.05 x matches 24 vs total 568
+referee_permatch_value_x_matches_vs_total,5881195,Bundesliga,2026/2027,referee 1001081013 fouls: value 20.58 x matches 29 vs total 535
+referee_permatch_value_x_matches_vs_total,5881197,Bundesliga,2026/2027,referee 1001072029 fouls: value 22.17 x matches 13 vs total 266
+referee_permatch_value_x_matches_vs_total,5881198,Bundesliga,2026/2027,referee 1001080593 fouls: value 20.89 x matches 32 vs total 585
+referee_permatch_value_x_matches_vs_total,5881199,Bundesliga,2026/2027,referee 1001075256 fouls: value 20.63 x matches 27 vs total 495
+referee_permatch_value_x_matches_vs_total,5881200,Bundesliga,2026/2027,referee 1001079160 fouls: value 20.27 x matches 33 vs total 608
+referee_permatch_value_x_matches_vs_total,5881201,Bundesliga,2026/2027,referee 1001079168 fouls: value 22.37 x matches 32 vs total 671
+referee_permatch_value_x_matches_vs_total,5881202,Bundesliga,2026/2027,referee 1001077125 fouls: value 21.31 x matches 30 vs total 554
+referee_permatch_value_x_matches_vs_total,5881203,Bundesliga,2026/2027,referee 1001075723 fouls: value 23.26 x matches 21 vs total 442
+referee_permatch_value_x_matches_vs_total,5881204,Bundesliga,2026/2027,referee 1001073469 fouls: value 19.96 x matches 28 vs total 519
+referee_permatch_value_x_matches_vs_total,5881205,Bundesliga,2026/2027,referee 1001072615 fouls: value 20.5 x matches 25 vs total 451
+referee_permatch_value_x_matches_vs_total,5881206,Bundesliga,2026/2027,referee 1001072397 fouls: value 22.64 x matches 24 vs total 498
+referee_permatch_value_x_matches_vs_total,5881207,Bundesliga,2026/2027,referee 1001073404 fouls: value 20.79 x matches 30 vs total 582
+referee_permatch_value_x_matches_vs_total,5881208,Bundesliga,2026/2027,referee 1001079145 fouls: value 19.62 x matches 29 vs total 510
+referee_permatch_value_x_matches_vs_total,5881210,Bundesliga,2026/2027,referee 1001071096 fouls: value 25 x matches 12 vs total 275
+referee_permatch_value_x_matches_vs_total,5881211,Bundesliga,2026/2027,referee 1001080233 fouls: value 20.56 x matches 29 vs total 514
+referee_permatch_value_x_matches_vs_total,5881212,Bundesliga,2026/2027,referee 1001078621 fouls: value 23.67 x matches 27 vs total 568
+referee_permatch_value_x_matches_vs_total,5881213,Bundesliga,2026/2027,referee 1001070259 fouls: value 27.05 x matches 23 vs total 568
+referee_permatch_value_x_matches_vs_total,5881214,Bundesliga,2026/2027,referee 1001081016 fouls: value 23.35 x matches 22 vs total 467
+referee_permatch_value_x_matches_vs_total,5881215,Bundesliga,2026/2027,referee 1001075256 fouls: value 20.6 x matches 27 vs total 515
+referee_permatch_value_x_matches_vs_total,5881216,Bundesliga,2026/2027,referee 1001079160 fouls: value 20.26 x matches 34 vs total 628
+referee_permatch_value_x_matches_vs_total,5881217,Bundesliga,2026/2027,referee 1001080233 fouls: value 20.92 x matches 29 vs total 544
+referee_permatch_value_x_matches_vs_total,5881218,Bundesliga,2026/2027,referee 1001080593 fouls: value 20.83 x matches 32 vs total 604
+referee_permatch_value_x_matches_vs_total,5881219,Bundesliga,2026/2027,referee 1001075723 fouls: value 23 x matches 21 vs total 437
+referee_permatch_value_x_matches_vs_total,5881221,Bundesliga,2026/2027,referee 1001073469 fouls: value 20.19 x matches 28 vs total 525
+referee_permatch_value_x_matches_vs_total,5881222,Bundesliga,2026/2027,referee 1001081013 fouls: value 20.78 x matches 28 vs total 561
+referee_permatch_value_x_matches_vs_total,5881223,Bundesliga,2026/2027,referee 1001076851 fouls: value 21 x matches 24 vs total 462
+referee_permatch_value_x_matches_vs_total,5881228,Bundesliga,2026/2027,referee 1001078621 fouls: value 23.67 x matches 26 vs total 568
+referee_permatch_value_x_matches_vs_total,5881229,Bundesliga,2026/2027,referee 1001070259 fouls: value 27.05 x matches 22 vs total 568
+referee_permatch_value_x_matches_vs_total,5887594,Liga Portugal,2026/2027,referee 1001070412 fouls: value 26.89 x matches 29 vs total 753
+referee_permatch_value_x_matches_vs_total,5887595,Liga Portugal,2026/2027,referee 1001080381 fouls: value 27.52 x matches 29 vs total 633
+referee_permatch_value_x_matches_vs_total,5887600,Liga Portugal,2026/2027,referee 1001077947 fouls: value 27.85 x matches 22 vs total 557
+referee_permatch_value_x_matches_vs_total,5887601,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.95 x matches 22 vs total 539
+referee_permatch_value_x_matches_vs_total,5887602,Liga Portugal,2026/2027,referee 1001076849 fouls: value 26.94 x matches 19 vs total 458
+referee_permatch_value_x_matches_vs_total,5887604,Liga Portugal,2026/2027,referee 1001074785 fouls: value 27.27 x matches 34 vs total 818
+referee_permatch_value_x_matches_vs_total,5887605,Liga Portugal,2026/2027,referee 1001080381 fouls: value 27.38 x matches 30 vs total 657
+referee_permatch_value_x_matches_vs_total,5887606,Liga Portugal,2026/2027,referee 1001077947 fouls: value 27.63 x matches 22 vs total 525
+referee_permatch_value_x_matches_vs_total,5887607,Liga Portugal,2026/2027,referee 1001074785 fouls: value 27.39 x matches 33 vs total 767
+referee_permatch_value_x_matches_vs_total,5887608,Liga Portugal,2026/2027,referee 1001079700 fouls: value 29.07 x matches 16 vs total 436
+referee_permatch_value_x_matches_vs_total,5887609,Liga Portugal,2026/2027,referee 1001072016 fouls: value 25.83 x matches 36 vs total 749
+referee_permatch_value_x_matches_vs_total,5887611,Liga Portugal,2026/2027,referee 1001070412 fouls: value 27.8 x matches 27 vs total 695
+referee_permatch_value_x_matches_vs_total,5887612,Liga Portugal,2026/2027,referee 1001077192 fouls: value 30.2 x matches 22 vs total 604
+referee_permatch_value_x_matches_vs_total,5887613,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.28 x matches 36 vs total 820
+referee_permatch_value_x_matches_vs_total,5887614,Liga Portugal,2026/2027,referee 1001070138 fouls: value 29.73 x matches 31 vs total 773
+referee_permatch_value_x_matches_vs_total,5887615,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.86 x matches 23 vs total 564
+referee_permatch_value_x_matches_vs_total,5887616,Liga Portugal,2026/2027,referee 1001069045 fouls: value 26.43 x matches 24 vs total 555
+referee_permatch_value_x_matches_vs_total,5887617,Liga Portugal,2026/2027,referee 1001071772 fouls: value 28.62 x matches 23 vs total 601
+referee_permatch_value_x_matches_vs_total,5887618,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.4 x matches 36 vs total 852
+referee_permatch_value_x_matches_vs_total,5887620,Liga Portugal,2026/2027,referee 1001074785 fouls: value 27.48 x matches 33 vs total 797
+referee_permatch_value_x_matches_vs_total,5887621,Liga Portugal,2026/2027,referee 1001079700 fouls: value 28.88 x matches 17 vs total 462
+referee_permatch_value_x_matches_vs_total,5887622,Liga Portugal,2026/2027,referee 1001074608 fouls: value 27.18 x matches 23 vs total 598
+referee_permatch_value_x_matches_vs_total,5887623,Liga Portugal,2026/2027,referee 1001077606 fouls: value 27.61 x matches 35 vs total 773
+referee_permatch_value_x_matches_vs_total,5887624,Liga Portugal,2026/2027,referee 1001076849 fouls: value 26.72 x matches 19 vs total 481
+referee_permatch_value_x_matches_vs_total,5887625,Liga Portugal,2026/2027,referee 1001080381 fouls: value 27.24 x matches 30 vs total 681
+referee_permatch_value_x_matches_vs_total,5887626,Liga Portugal,2026/2027,referee 1001070412 fouls: value 27.28 x matches 27 vs total 682
+referee_permatch_value_x_matches_vs_total,5887627,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.59 x matches 24 vs total 585
+referee_permatch_value_x_matches_vs_total,5887629,Liga Portugal,2026/2027,referee 1001070138 fouls: value 29.7 x matches 32 vs total 802
+referee_permatch_value_x_matches_vs_total,5887630,Liga Portugal,2026/2027,referee 1001071510 fouls: value 28.62 x matches 22 vs total 601
+referee_permatch_value_x_matches_vs_total,5887631,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.32 x matches 37 vs total 878
+referee_permatch_value_x_matches_vs_total,5887633,Liga Portugal,2026/2027,referee 1001080496 fouls: value 28.29 x matches 18 vs total 481
+referee_permatch_value_x_matches_vs_total,5887634,Liga Portugal,2026/2027,referee 1001070412 fouls: value 27.08 x matches 28 vs total 704
+referee_permatch_value_x_matches_vs_total,5887635,Liga Portugal,2026/2027,referee 1001071250 fouls: value 25.56 x matches 38 vs total 818
+referee_permatch_value_x_matches_vs_total,5887637,Liga Portugal,2026/2027,referee 1001077192 fouls: value 30.14 x matches 23 vs total 633
+referee_permatch_value_x_matches_vs_total,5887638,Liga Portugal,2026/2027,referee 1001079700 fouls: value 28.59 x matches 18 vs total 486
+referee_permatch_value_x_matches_vs_total,5887639,Liga Portugal,2026/2027,referee 1001069045 fouls: value 26.18 x matches 24 vs total 576
+referee_permatch_value_x_matches_vs_total,5887640,Liga Portugal,2026/2027,referee 1001070412 fouls: value 27.11 x matches 29 vs total 732
+referee_permatch_value_x_matches_vs_total,5887641,Liga Portugal,2026/2027,referee 1001072016 fouls: value 26.03 x matches 36 vs total 781
+referee_permatch_value_x_matches_vs_total,5887642,Liga Portugal,2026/2027,referee 1001074785 fouls: value 27.26 x matches 35 vs total 845
+referee_permatch_value_x_matches_vs_total,5887643,Liga Portugal,2026/2027,referee 1001070138 fouls: value 29.39 x matches 32 vs total 823
+referee_permatch_value_x_matches_vs_total,5887644,Liga Portugal,2026/2027,referee 1001074608 fouls: value 27.57 x matches 24 vs total 634
+referee_permatch_value_x_matches_vs_total,5887645,Liga Portugal,2026/2027,referee 1001072863 fouls: value 28.27 x matches 28 vs total 735
+referee_permatch_value_x_matches_vs_total,5887647,Liga Portugal,2026/2027,referee 1001080381 fouls: value 26.85 x matches 28 vs total 698
+referee_permatch_value_x_matches_vs_total,5887648,Liga Portugal,2026/2027,referee 1001077947 fouls: value 27.76 x matches 22 vs total 583
+referee_permatch_value_x_matches_vs_total,5887649,Liga Portugal,2026/2027,referee 1001074608 fouls: value 27.38 x matches 25 vs total 657
+referee_permatch_value_x_matches_vs_total,5887650,Liga Portugal,2026/2027,referee 1001071250 fouls: value 25.67 x matches 36 vs total 847
+referee_permatch_value_x_matches_vs_total,5887651,Liga Portugal,2026/2027,referee 1001072016 fouls: value 26.13 x matches 35 vs total 810
+referee_permatch_value_x_matches_vs_total,5887652,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.73 x matches 24 vs total 588
+referee_permatch_value_x_matches_vs_total,5887653,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.25 x matches 35 vs total 904
+referee_permatch_value_x_matches_vs_total,5887654,Liga Portugal,2026/2027,referee 1001079700 fouls: value 28 x matches 19 vs total 504
+referee_permatch_value_x_matches_vs_total,5887655,Liga Portugal,2026/2027,referee 1001069045 fouls: value 26 x matches 25 vs total 598
+referee_permatch_value_x_matches_vs_total,5887656,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.61 x matches 25 vs total 612
+referee_permatch_value_x_matches_vs_total,5887657,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.36 x matches 36 vs total 936
+referee_permatch_value_x_matches_vs_total,5887660,Liga Portugal,2026/2027,referee 1001072863 fouls: value 28.44 x matches 29 vs total 768
+referee_permatch_value_x_matches_vs_total,5887661,Liga Portugal,2026/2027,referee 1001072016 fouls: value 26.13 x matches 36 vs total 836
+referee_permatch_value_x_matches_vs_total,5887663,Liga Portugal,2026/2027,referee 1001071250 fouls: value 25.79 x matches 36 vs total 877
+referee_permatch_value_x_matches_vs_total,5887664,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.53 x matches 37 vs total 970
+referee_permatch_value_x_matches_vs_total,5887665,Liga Portugal,2026/2027,referee 1001070138 fouls: value 29.28 x matches 31 vs total 849
+referee_permatch_value_x_matches_vs_total,5887668,Liga Portugal,2026/2027,referee 1001077225 fouls: value 26.75 x matches 25 vs total 642
+referee_permatch_value_x_matches_vs_total,5887669,Liga Portugal,2026/2027,referee 1001080381 fouls: value 26.63 x matches 29 vs total 719
+referee_permatch_value_x_matches_vs_total,5887670,Liga Portugal,2026/2027,referee 1001072016 fouls: value 26.03 x matches 36 vs total 859
+referee_permatch_value_x_matches_vs_total,5887671,Liga Portugal,2026/2027,referee 1001069045 fouls: value 26 x matches 26 vs total 624
+referee_permatch_value_x_matches_vs_total,5887673,Liga Portugal,2026/2027,referee 1001077606 fouls: value 27.45 x matches 31 vs total 796
+referee_permatch_value_x_matches_vs_total,5887675,Liga Portugal,2026/2027,referee 1001070412 fouls: value 26.72 x matches 30 vs total 775
+referee_permatch_value_x_matches_vs_total,5887676,Liga Portugal,2026/2027,referee 1001079700 fouls: value 27.74 x matches 20 vs total 527
+referee_permatch_value_x_matches_vs_total,5887677,Liga Portugal,2026/2027,referee 1001072863 fouls: value 28.5 x matches 29 vs total 798
+referee_permatch_value_x_matches_vs_total,5887679,Liga Portugal,2026/2027,referee 1001071250 fouls: value 25.63 x matches 37 vs total 897
+referee_permatch_value_x_matches_vs_total,5887680,Liga Portugal,2026/2027,referee 1001070138 fouls: value 29.4 x matches 31 vs total 882
+referee_permatch_value_x_matches_vs_total,5887683,Liga Portugal,2026/2027,referee 1001077606 fouls: value 27.43 x matches 32 vs total 823
+referee_permatch_value_x_matches_vs_total,5887687,Liga Portugal,2026/2027,referee 1001080381 fouls: value 26.57 x matches 30 vs total 744
+referee_permatch_value_x_matches_vs_total,5887688,Liga Portugal,2026/2027,referee 1001072016 fouls: value 25.85 x matches 35 vs total 879
+referee_permatch_value_x_matches_vs_total,5887689,Liga Portugal,2026/2027,referee 1001072863 fouls: value 28.69 x matches 30 vs total 832
+referee_permatch_value_x_matches_vs_total,5887691,Liga Portugal,2026/2027,referee 1001069045 fouls: value 26 x matches 26 vs total 650
+referee_permatch_value_x_matches_vs_total,5887692,Liga Portugal,2026/2027,referee 1001080381 fouls: value 26.62 x matches 30 vs total 772
+referee_permatch_value_x_matches_vs_total,5887693,Liga Portugal,2026/2027,referee 1001072016 fouls: value 25.71 x matches 36 vs total 900
+referee_permatch_value_x_matches_vs_total,5887697,Liga Portugal,2026/2027,referee 1001077606 fouls: value 27.29 x matches 32 vs total 846
+referee_permatch_value_x_matches_vs_total,5887698,Liga Portugal,2026/2027,referee 1001074226 fouls: value 28.26 x matches 35 vs total 961
+referee_permatch_value_x_matches_vs_total,6106237,Champions League,2026/2027,referee 1001080367 fouls: value 21.4 x matches 6 vs total 107
+referee_permatch_value_x_matches_vs_total,6106238,Champions League,2026/2027,referee 1001080488 fouls: value 26.18 x matches 35 vs total 890
+referee_permatch_value_x_matches_vs_total,6106244,Champions League,2026/2027,referee 1001078555 fouls: value 25.44 x matches 34 vs total 814
+referee_permatch_value_x_matches_vs_total,6106246,Champions League,2026/2027,referee 1001080488 fouls: value 26.72 x matches 35 vs total 855
+referee_permatch_value_x_matches_vs_total,6106248,Champions League,2026/2027,referee 1001073072 fouls: value 24.19 x matches 43 vs total 895
+referee_permatch_value_x_matches_vs_total,6106252,Champions League,2026/2027,referee 1001075256 fouls: value 20.63 x matches 27 vs total 495
+referee_permatch_value_x_matches_vs_total,6106254,Champions League,2026/2027,referee 1001080593 fouls: value 20.89 x matches 32 vs total 585
+referee_permatch_value_x_matches_vs_total,6106257,Champions League,2026/2027,referee 1001081785 fouls: value 23.12 x matches 37 vs total 763
+referee_permatch_value_x_matches_vs_total,6106259,Champions League,2026/2027,referee 1001079030 fouls: value 25.2 x matches 31 vs total 756
+referee_permatch_value_x_matches_vs_total,6106260,Champions League,2026/2027,referee 1001079160 fouls: value 20.27 x matches 34 vs total 608
+referee_permatch_value_x_matches_vs_total,6106264,Champions League,2026/2027,referee 1001080593 fouls: value 21 x matches 32 vs total 546
+referee_permatch_value_x_matches_vs_total,6106266,Champions League,2026/2027,referee 1001069222 fouls: value 22.97 x matches 34 vs total 735
+referee_permatch_value_x_matches_vs_total,6106271,Champions League,2026/2027,referee 1001071535 fouls: value 21.53 x matches 58 vs total 1184
+referee_permatch_value_x_matches_vs_total,6106272,Champions League,2026/2027,referee 1001081233 fouls: value 24.1 x matches 34 vs total 723
+referee_permatch_value_x_matches_vs_total,6106274,Champions League,2026/2027,referee 1001069222 fouls: value 22.33 x matches 32 vs total 670
+referee_permatch_value_x_matches_vs_total,6106277,Champions League,2026/2027,referee 1001071170 fouls: value 28.4 x matches 21 vs total 568
+referee_permatch_value_x_matches_vs_total,6106279,Champions League,2026/2027,referee 1001073072 fouls: value 24.71 x matches 43 vs total 1013
+referee_permatch_value_x_matches_vs_total,6106281,Champions League,2026/2027,referee 1001072495 fouls: value 24.98 x matches 49 vs total 1174
+referee_permatch_value_x_matches_vs_total,6106284,Champions League,2026/2027,referee 1001075982 fouls: value 28.93 x matches 31 vs total 781
+referee_permatch_value_x_matches_vs_total,6106285,Champions League,2026/2027,referee 1001080560 fouls: value 24 x matches 28 vs total 624
+referee_permatch_value_x_matches_vs_total,6106286,Champions League,2026/2027,referee 1001073072 fouls: value 24.24 x matches 42 vs total 824
+referee_permatch_value_x_matches_vs_total,6106287,Champions League,2026/2027,referee 1001079168 fouls: value 22.37 x matches 32 vs total 671
+referee_permatch_value_x_matches_vs_total,6106291,Champions League,2026/2027,referee 1001075996 fouls: value 25.03 x matches 40 vs total 901
+referee_permatch_value_x_matches_vs_total,6106293,Champions League,2026/2027,referee 1001081785 fouls: value 23.34 x matches 35 vs total 677
+referee_permatch_value_x_matches_vs_total,6106294,Champions League,2026/2027,referee 1001068978 fouls: value 24.7 x matches 38 vs total 914
+referee_permatch_value_x_matches_vs_total,6106295,Champions League,2026/2027,referee 1001071170 fouls: value 28.05 x matches 22 vs total 533
+referee_permatch_value_x_matches_vs_total,6106297,Champions League,2026/2027,referee 1001074226 fouls: value 28.36 x matches 36 vs total 936
+referee_permatch_value_x_matches_vs_total,6106299,Champions League,2026/2027,referee 1001076589 fouls: value 22.81 x matches 35 vs total 707
+referee_permatch_value_x_matches_vs_total,6106300,Champions League,2026/2027,referee 1001081233 fouls: value 24.03 x matches 33 vs total 745
+referee_permatch_value_x_matches_vs_total,6106303,Champions League,2026/2027,referee 1001076708 fouls: value 20.89 x matches 10 vs total 188
+referee_permatch_value_x_matches_vs_total,6106304,Champions League,2026/2027,referee 1001074881 fouls: value 25.91 x matches 37 vs total 829
+referee_permatch_value_x_matches_vs_total,6106307,Champions League,2026/2027,referee 1001076708 fouls: value 20.78 x matches 10 vs total 187
+referee_permatch_value_x_matches_vs_total,6106310,Champions League,2026/2027,referee 1001073239 fouls: value 23.5 x matches 23 vs total 517
+referee_permatch_value_x_matches_vs_total,6106315,Champions League,2026/2027,referee 1001076614 fouls: value 24.79 x matches 41 vs total 967
+referee_permatch_value_x_matches_vs_total,6106316,Champions League,2026/2027,referee 1001080381 fouls: value 26.57 x matches 30 vs total 744
+referee_permatch_value_x_matches_vs_total,6106317,Champions League,2026/2027,referee 1001074881 fouls: value 25.97 x matches 38 vs total 961
+referee_permatch_value_x_matches_vs_total,6106318,Champions League,2026/2027,referee 1001074908 fouls: value 28.1 x matches 27 vs total 590
+referee_permatch_value_x_matches_vs_total,6106320,Champions League,2026/2027,referee 1001075732 fouls: value 27.04 x matches 33 vs total 757
+referee_permatch_value_x_matches_vs_total,6106322,Champions League,2026/2027,referee 1001073239 fouls: value 23.5 x matches 24 vs total 517
+referee_permatch_value_x_matches_vs_total,6106323,Champions League,2026/2027,referee 1001072495 fouls: value 24.98 x matches 49 vs total 1149
+referee_permatch_value_x_matches_vs_total,6106325,Champions League,2026/2027,referee 1001075982 fouls: value 28.59 x matches 31 vs total 829
+referee_permatch_value_x_matches_vs_total,6106326,Champions League,2026/2027,referee 1001079160 fouls: value 20.26 x matches 34 vs total 628
+referee_permatch_value_x_matches_vs_total,6106328,Champions League,2026/2027,referee 1001079168 fouls: value 22.37 x matches 33 vs total 671
+referee_permatch_value_x_matches_vs_total,6106329,Champions League,2026/2027,referee 1001076708 fouls: value 20.33 x matches 10 vs total 183
+referee_permatch_value_x_matches_vs_total,6106330,Champions League,2026/2027,referee 1001076589 fouls: value 23.18 x matches 35 vs total 765
+referee_permatch_value_x_matches_vs_total,6106331,Champions League,2026/2027,referee 1001075996 fouls: value 24.62 x matches 39 vs total 837
+referee_permatch_value_x_matches_vs_total,6106333,Champions League,2026/2027,referee 1001071954 fouls: value 22.72 x matches 39 vs total 818
+referee_permatch_value_x_matches_vs_total,6106335,Champions League,2026/2027,referee 1001075982 fouls: value 28.61 x matches 30 vs total 801
+referee_permatch_value_x_matches_vs_total,6106338,Champions League,2026/2027,referee 1001073239 fouls: value 23.7 x matches 23 vs total 474
+referee_permatch_value_x_matches_vs_total,6106389,Champions League,2026/2027,referee 1001079145 fouls: value 19.52 x matches 29 vs total 527
+referee_permatch_value_x_matches_vs_total,6106392,Champions League,2026/2027,referee 1001077283 fouls: value 27.08 x matches 33 vs total 704
+referee_permatch_value_x_matches_vs_total,6106396,Champions League,2026/2027,referee 1001076708 fouls: value 19.33 x matches 10 vs total 116
+referee_permatch_value_x_matches_vs_total,6106397,Champions League,2026/2027,referee 1001071535 fouls: value 21.58 x matches 58 vs total 1144
+referee_permatch_value_x_matches_vs_total,6106400,Champions League,2026/2027,referee 1001069050 fouls: value 31.45 x matches 34 vs total 1038
+referee_permatch_value_x_matches_vs_total,6106401,Champions League,2026/2027,referee 1001079030 fouls: value 25.2 x matches 32 vs total 756
+referee_permatch_value_x_matches_vs_total,6106404,Champions League,2026/2027,referee 1001074226 fouls: value 28.32 x matches 37 vs total 878
+referee_permatch_value_x_matches_vs_total,6106405,Champions League,2026/2027,referee 1001079145 fouls: value 19.56 x matches 29 vs total 489
+referee_permatch_value_x_matches_vs_total,6106410,Champions League,2026/2027,referee 1001080593 fouls: value 20.89 x matches 32 vs total 585
+referee_permatch_value_x_matches_vs_total,6106411,Champions League,2026/2027,referee 1001071535 fouls: value 21.55 x matches 57 vs total 1056
+referee_permatch_value_x_matches_vs_total,6106412,Champions League,2026/2027,referee 1001069368 fouls: value 27.82 x matches 41 vs total 1085
+referee_permatch_value_x_matches_vs_total,6106414,Champions League,2026/2027,referee 1001071686 fouls: value 23.68 x matches 27 vs total 592
+referee_permatch_value_x_matches_vs_total,6106415,Champions League,2026/2027,referee 1001078520 fouls: value 20.9 x matches 51 vs total 1045
+referee_permatch_value_x_matches_vs_total,6106419,Champions League,2026/2027,referee 1001071417 fouls: value 26.59 x matches 30 vs total 771
+referee_permatch_value_x_matches_vs_total,6106420,Champions League,2026/2027,referee 1001069170 fouls: value 21.16 x matches 41 vs total 804
+referee_permatch_value_x_matches_vs_total,6106422,Champions League,2026/2027,referee 1001069368 fouls: value 27.84 x matches 41 vs total 1030
+referee_permatch_value_x_matches_vs_total,6106424,Champions League,2026/2027,referee 1001080560 fouls: value 24 x matches 29 vs total 624
+referee_permatch_value_x_matches_vs_total,6112253,Europa League,2026/2027,referee 1001076743 fouls: value 21 x matches 5 vs total 84
+referee_permatch_value_x_matches_vs_total,6112260,Europa League,2026/2027,referee 1001080381 fouls: value 26.63 x matches 29 vs total 719
+referee_permatch_value_x_matches_vs_total,6112261,Europa League,2026/2027,referee 1001080560 fouls: value 23.79 x matches 29 vs total 666
+referee_permatch_value_x_matches_vs_total,6112262,Europa League,2026/2027,referee 1001069394 fouls: value 27.46 x matches 37 vs total 961
+referee_permatch_value_x_matches_vs_total,6112265,Europa League,2026/2027,referee 1001081348 fouls: value 26.5 x matches 6 vs total 53
+referee_permatch_value_x_matches_vs_total,6112268,Europa League,2026/2027,referee 1001075256 fouls: value 20.35 x matches 27 vs total 468
+referee_permatch_value_x_matches_vs_total,6112270,Europa League,2026/2027,referee 1001081034 fouls: value 30.13 x matches 33 vs total 934
+referee_permatch_value_x_matches_vs_total,6112272,Europa League,2026/2027,referee 1001074210 fouls: value 25.53 x matches 42 vs total 919
+referee_permatch_value_x_matches_vs_total,6112279,Europa League,2026/2027,referee 1001069394 fouls: value 27.68 x matches 38 vs total 941
+referee_permatch_value_x_matches_vs_total,6112281,Europa League,2026/2027,referee 1001077419 fouls: value 23.88 x matches 35 vs total 788
+referee_permatch_value_x_matches_vs_total,6112283,Europa League,2026/2027,referee 1001070628 fouls: value 26.09 x matches 35 vs total 887
+referee_permatch_value_x_matches_vs_total,6112285,Europa League,2026/2027,referee 1001068978 fouls: value 24.57 x matches 37 vs total 860
+referee_permatch_value_x_matches_vs_total,6112286,Europa League,2026/2027,referee 1001081710 fouls: value 23 x matches 5 vs total 23
+referee_permatch_value_x_matches_vs_total,6112288,Europa League,2026/2027,referee 1001075732 fouls: value 27 x matches 34 vs total 837
+referee_permatch_value_x_matches_vs_total,6112289,Europa League,2026/2027,referee 1001080367 fouls: value 18.75 x matches 5 vs total 75
+referee_permatch_value_x_matches_vs_total,6112293,Europa League,2026/2027,referee 1001072201 fouls: value 23.75 x matches 6 vs total 95
+referee_permatch_value_x_matches_vs_total,6112294,Europa League,2026/2027,referee 1001080181 fouls: value 28.96 x matches 49 vs total 1303
+referee_permatch_value_x_matches_vs_total,6112299,Europa League,2026/2027,referee 1001081533 fouls: value 27.21 x matches 38 vs total 925
+referee_permatch_value_x_matches_vs_total,6112301,Europa League,2026/2027,referee 1001080233 fouls: value 20.92 x matches 29 vs total 544
+referee_permatch_value_x_matches_vs_total,6112302,Europa League,2026/2027,referee 1001077606 fouls: value 27.43 x matches 32 vs total 823
+referee_permatch_value_x_matches_vs_total,6112306,Europa League,2026/2027,referee 1001071686 fouls: value 23.96 x matches 27 vs total 623
+referee_permatch_value_x_matches_vs_total,6112309,Europa League,2026/2027,referee 1001071417 fouls: value 37.38 x matches 9 vs total 299
+referee_permatch_value_x_matches_vs_total,6112310,Europa League,2026/2027,referee 1001071954 fouls: value 22.74 x matches 38 vs total 773
+referee_permatch_value_x_matches_vs_total,6112311,Europa League,2026/2027,referee 1001070588 fouls: value 24 x matches 5 vs total 96
+referee_permatch_value_x_matches_vs_total,6112315,Europa League,2026/2027,referee 1001072201 fouls: value 22.67 x matches 6 vs total 68
+referee_permatch_value_x_matches_vs_total,6112316,Europa League,2026/2027,referee 1001073673 fouls: value 22.67 x matches 8 vs total 136
+referee_permatch_value_x_matches_vs_total,6112320,Europa League,2026/2027,referee 1001071743 fouls: value 20.67 x matches 5 vs total 62
+referee_permatch_value_x_matches_vs_total,6112324,Europa League,2026/2027,referee 1001081444 fouls: value 25.04 x matches 30 vs total 626
+referee_permatch_value_x_matches_vs_total,6112325,Europa League,2026/2027,referee 1001080181 fouls: value 28.66 x matches 50 vs total 1347
+referee_permatch_value_x_matches_vs_total,6112326,Europa League,2026/2027,referee 1001077283 fouls: value 27 x matches 34 vs total 783
+referee_permatch_value_x_matches_vs_total,6112328,Europa League,2026/2027,referee 1001077419 fouls: value 23.88 x matches 35 vs total 788
+referee_permatch_value_x_matches_vs_total,6112330,Europa League,2026/2027,referee 1001080887 fouls: value 22.52 x matches 35 vs total 698
+referee_permatch_value_x_matches_vs_total,6112331,Europa League,2026/2027,referee 1001071417 fouls: value 26.48 x matches 30 vs total 715
+referee_permatch_value_x_matches_vs_total,6112339,Europa League,2026/2027,referee 1001076872 fouls: value 25.9 x matches 42 vs total 1036
+referee_permatch_value_x_matches_vs_total,6112341,Europa League,2026/2027,referee 1001081034 fouls: value 30 x matches 33 vs total 900
+referee_permatch_value_x_matches_vs_total,6112344,Europa League,2026/2027,referee 1001071743 fouls: value 20.67 x matches 5 vs total 62
+referee_permatch_value_x_matches_vs_total,6112346,Europa League,2026/2027,referee 1001069170 fouls: value 21.35 x matches 40 vs total 790
+referee_permatch_value_x_matches_vs_total,6112347,Europa League,2026/2027,referee 1001071905 fouls: value 25.33 x matches 6 vs total 76
+referee_permatch_value_x_matches_vs_total,6112350,Europa League,2026/2027,referee 1001074881 fouls: value 26 x matches 36 vs total 884
+referee_permatch_value_x_matches_vs_total,6112352,Europa League,2026/2027,referee 1001074226 fouls: value 28.17 x matches 36 vs total 986
+referee_permatch_value_x_matches_vs_total,6112354,Europa League,2026/2027,referee 1001071417 fouls: value 26.92 x matches 30 vs total 673
+referee_permatch_value_x_matches_vs_total,6112356,Europa League,2026/2027,referee 1001078520 fouls: value 21.22 x matches 51 vs total 955
+referee_permatch_value_x_matches_vs_total,6112359,Europa League,2026/2027,referee 1001071331 fouls: value 19.58 x matches 44 vs total 842
+referee_permatch_value_x_matches_vs_total,6112360,Europa League,2026/2027,referee 1001072858 fouls: value 28 x matches 5 vs total 56
+referee_permatch_value_x_matches_vs_total,6112369,Europa League,2026/2027,referee 1001071905 fouls: value 24 x matches 5 vs total 48
+referee_permatch_value_x_matches_vs_total,6112370,Europa League,2026/2027,referee 1001076743 fouls: value 21 x matches 5 vs total 84
+referee_permatch_value_x_matches_vs_total,6112373,Europa League,2026/2027,referee 1001069368 fouls: value 27.37 x matches 41 vs total 958
+referee_permatch_value_x_matches_vs_total,6112375,Europa League,2026/2027,referee 1001081348 fouls: value 26.5 x matches 6 vs total 53
+referee_permatch_value_x_matches_vs_total,6112377,Europa League,2026/2027,referee 1001076872 fouls: value 26.13 x matches 45 vs total 1019
+referee_permatch_value_x_matches_vs_total,6112379,Europa League,2026/2027,referee 1001081688 fouls: value 23.31 x matches 39 vs total 816
+referee_permatch_value_x_matches_vs_total,6112380,Europa League,2026/2027,referee 1001072858 fouls: value 28 x matches 5 vs total 56
+referee_permatch_value_x_matches_vs_total,6112382,Europa League,2026/2027,referee 1001081533 fouls: value 27.36 x matches 38 vs total 985
+referee_permatch_value_x_matches_vs_total,6112383,Europa League,2026/2027,referee 1001077858 fouls: value 24.34 x matches 44 vs total 925
+referee_permatch_value_x_matches_vs_total,1000012919,Copa Libertadores,2026,referee 1001072174 fouls: value 26.31 x matches 63 vs total 1342
+referee_permatch_value_x_matches_vs_total,1000012920,Copa Libertadores,2026,referee 1001069343 fouls: value 19.3 x matches 58 vs total 965
+referee_permatch_value_x_matches_vs_total,1000012921,Copa Libertadores,2026,referee 1001069662 fouls: value 26.28 x matches 60 vs total 1235
+referee_permatch_value_x_matches_vs_total,1000012924,Copa Libertadores,2026,referee 1001077569 fouls: value 23.51 x matches 46 vs total 917
+referee_permatch_value_x_matches_vs_total,1000012925,Copa Libertadores,2026,referee 1001073554 fouls: value 27.94 x matches 45 vs total 978
+referee_permatch_value_x_matches_vs_total,1000012927,Copa Libertadores,2026,referee 1001074873 fouls: value 27.68 x matches 40 vs total 941
+referee_permatch_value_x_matches_vs_total,1000012929,Copa Libertadores,2026,referee 1001068932 fouls: value 25.18 x matches 43 vs total 982
+referee_permatch_value_x_matches_vs_total,1000012930,Copa Libertadores,2026,referee 1001078867 fouls: value 26.8 x matches 45 vs total 1072
+referee_permatch_value_x_matches_vs_total,1000020027,Copa Libertadores,2026,referee 1001079715 fouls: value 23.1 x matches 32 vs total 693
+referee_permatch_value_x_matches_vs_total,1000020030,Copa Libertadores,2026,referee 1001074745 fouls: value 26.4 x matches 50 vs total 1135
+referee_permatch_value_x_matches_vs_total,1000020031,Copa Libertadores,2026,referee 1001074745 fouls: value 26.2 x matches 50 vs total 1153
+team_form_vs_own_match_row,4732586,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732614,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732655,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732656,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732668,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732676,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732680,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732683,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732683,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732689,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732689,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732690,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732701,,,form says 163782 3-2 10276; match 4732649 row says 163782 2-1 10276
+team_form_vs_own_match_row,4732701,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732702,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781
+team_form_vs_own_match_row,4732709,,,form says 163782 1-1 9781; match 4732669 row says 163782 2-2 9781

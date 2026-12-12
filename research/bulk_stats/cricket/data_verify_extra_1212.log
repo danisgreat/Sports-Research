@@ -1,0 +1,29 @@
+archive raw/refresh_20261209/all_json_20261209.zip matches from 2021: 13263 deliveries: 5833365
+independent rule check: stated actual_delivery differs from over.(legal-ball number, +1 for wide/no-ball) in 0 deliveries
+review.batter is neither the striker nor the non-striker on that ball in 0 reviews (as recorded)
+innings_powerplays: csv rows 30126 expected 30126 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+innings_absent_hurt: csv rows 183 expected 183 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+innings_miscounted_overs: csv rows 285 expected 285 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+delivery_reviews: csv rows 11459 expected 11459 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+delivery_replacements: csv rows 2121 expected 2121 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+delivery_flags: csv rows 2470 expected 2470 -> IDENTICAL
+  provenance (source_member, archive_sha256) blank on 0 rows
+  review decisions: {'struck down': 8364, 'upheld': 3095} types: {'': 4420, 'wicket': 7039}
+  powerplay types: {'mandatory': 29148, 'batting': 978} ; rows with to < from: 0
+deliveries_ball_label rows compared with deliveries.csv.gz: 5833365 key mismatches: 0 ; row count equals archive delivery count: True ; every (key, actual_delivery) equals the archive (sha256 of sequence): True
+matches.csv new columns, rows 13263 mismatches vs archive: none
+innings.csv new columns, rows 28737 mismatches vs archive: none ; penalty_runs vs innings.penalty: {'innings_with_penalty_runs': 17, 'penalty_runs_differs_from_delivery_penalty_extras': 17}
+spot check delivery_reviews: 20/20 of 20 random rows agree with the raw record; example: {"by": "Jaffna Kings", "umpire": "LE Hannibal", "batter": "P Nissanka", "decision": "upheld", "type": "wicket"}
+spot check delivery_replacements: 20/20 of 20 random rows agree with the raw record; example: {"match": [{"in": "K Gowtham", "out": "KR Mayers", "team": "Lucknow Super Giants", "reason": "impact_player"}]}
+spot check delivery_flags: 20/20 of 20 random rows agree with the raw record; example: {"runs": {"batter": 0, "extras": 0, "total": 0}, "wickets": [{"player_out": "XC Bartlett", "fielders": [{"name": "C Bosch", "substitute": true}], "kind": "caught"}]}
+spot check innings_powerplays: 20/20 of 20 random rows agree with the raw record; example: [{"from": 0.1, "to": 5.6, "type": "mandatory"}]
+spot check innings_absent_hurt: 20/20 of 20 random rows agree with the raw record; example: HW Podmore
+spot check innings_miscounted_overs: 20/20 of 20 random rows agree with the raw record; example: {"balls": "5"}
+spot check deliveries_ball_label: 20/20 of 20 random rows agree with the raw record; example: 25.3
+spot check matches(new cols): 20/20 of 20 random rows agree with the raw record; example: (None, ['2022-04-21', '2022-04-22'])
+spot check innings(new cols): 20/20 of 20 random rows agree with the raw record; example: None

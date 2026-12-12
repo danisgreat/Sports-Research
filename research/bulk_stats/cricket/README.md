@@ -30,3 +30,33 @@ differently).
 Not covered: coaching staff (Cricsheet does not record them; no free permitted source found); player biographical detail
 beyond the register (dates of birth, batting/bowling style: the register links to ESPNcricinfo ids, but espncricinfo was not
 checked here); matches Cricsheet does not hold (some associate and lower domestic matches).
+
+
+## Extra fields (12 Dec 2026)
+Walked every JSON file in `raw/refresh_20261209/all_json_20261209.zip` (13,263 matches from 2021, 28,737 innings, 5,833,365 deliveries; full key-path census, not a sample) and added the fields the archive states that earlier builds did not table. Extraction only: values as recorded, nothing computed. Existing columns and tables are unchanged (checked cell by cell against `data_prev_extra_1212/`, which holds the pre-change copy of every table and the old build.py). Raw folders: `raw/all_json.zip` (6 Dec), `raw/refresh_20261209/` (used by the build) and `raw/refresh_20261210/` (HTML only) are all on disk. Cutoff: latest match date in the data is 2026-12-08.
+
+New columns at the end of existing tables
+- `matches.csv` (13,263 rows): `match_type_number` (Cricsheet running number of the match within its type), `event_group` (County Championship group), `toss_uncontested`, `supersubs_json` (BBL super-sub per team), `missing_data_json` (the archive's own "missing" notes, e.g. umpires, player_of_match, powerplays), `all_dates` (every playing date, `;`-joined; start/end dates were already there), `data_version`, `data_created`, `data_revision` (the file's `meta` block).
+- `innings.csv` (28,737 rows): `penalty_runs_pre`, `penalty_runs_post` (penalty runs awarded before/after the innings; they are NOT part of the ball-by-ball `runs`, which keeps its earlier meaning), and `source_member`, `archive_sha256` (provenance, as in matches.csv).
+
+New tables (every row carries `source_member` + `archive_sha256`; key = match_id, innings, over, ball where relevant, same keys as deliveries.csv.gz)
+| table | rows | what |
+|---|---|---|
+| data/innings_powerplays.csv.gz | 30,126 | stated powerplays per innings: type (mandatory / batting), from and to over.ball as recorded |
+| data/innings_absent_hurt.csv | 183 | players listed as absent hurt in an innings |
+| data/innings_miscounted_overs.csv | 285 | overs the archive flags as miscounted (balls as recorded, umpire) |
+| data/delivery_reviews.csv | 11,459 | DRS reviews: reviewing team, umpire, batter, type (wicket or blank), decision (struck down 8,364 / upheld 3,095), umpire's call |
+| data/delivery_replacements.csv | 2,121 | replacements on a ball: match-level (impact player, concussion, injury substitute, super-sub, covid, call-up, ...) and role-level (batter/bowler replaced, incl. bowlers excluded for no-ball / short-pitch rules) with in/out players and ids |
+| data/delivery_flags.csv | 2,470 | balls with `non_boundary` (4 runs that were not a boundary; 623) and balls where a wicket's fielder is a substitute (names, 2,310 fielder entries) |
+| data/deliveries_ball_label.csv.gz | 5,833,365 | the archive's own `actual_delivery` label (over.ball) for every ball; 24.4 MB (redundant with the over/ball rule, kept because the archive states it) |
+
+Skipped (and why): `info.registry.people`/`venues` (already used for ids); `deliveries[].over` (3,068 copies of the enclosing over number, identical in all cases); one-off key `wickets[].playeer_out` (a typo'd duplicate of `player_out` with a foreign id block, 1 delivery); `info.players` (already in match_players). No odds, prices, fantasy or poll keys exist in the archive (checked every key path).
+
+Checks (cricket/scripts/verify_extra_1212.py, log `cricket/data_verify_extra_1212.log`)
+- Every new table equals an independent re-read of the archive: IDENTICAL for all six sparse tables; ball-label table: all 5,833,365 keys and labels equal the archive (sequence hash) and the keys equal deliveries.csv.gz row for row.
+- matches.csv / innings.csv new columns: 0 mismatches against the archive in all 13,263 / 28,737 rows. `all_dates` first/last equal start_date/end_date in every row; every supersub team is one of the match teams.
+- Stated `actual_delivery` equals over + legal-ball number (+1 for wides/no-balls) in all 5,833,365 balls. Every review's batter is the striker or non-striker on that ball (0 exceptions). No powerplay has `to` before `from`.
+- 20 random records per table re-read from the raw JSON and compared: 20/20 for each of the 9 tables/blocks.
+- Reported as recorded: the 17 innings with `penalty_runs` have 0 penalty extras in the ball-by-ball (so innings.runs excludes them).
+
+Rebuild: `cd cricket && python3 -I build.py raw/refresh_20261209/all_json_20261209.zip raw/refresh_20261209` (about 3.5 min); verify: `python3 -I scripts/verify_extra_1212.py raw/refresh_20261209/all_json_20261209.zip` (about 2 min). deliveries.csv.gz is 32.6 MB (under the 40 MB cap).

@@ -21,19 +21,46 @@ def game_type(sport, slug):
         return 'in-season-tournament-group' if 'group-play' in s else 'in-season-tournament-knockout'
     if re.search(r'playoffs|finals|wild-card|divisional|conference-championship|super-bowl|stanley-cup|stanly-cup|round-\d|semifinal|quarterfinal|first-round|second-round|bowl', s): return 'postseason'
     return 'regular'
-def W(path, fields, rows):
+def W(path, fields, rows, gz=False):
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    if gz:  # 12 Dec 2026: NBA tables over 3 MB are written gzipped (<= 36 MB per file; parts _part01, _part02 ... if larger); the plain .csv of the same name is removed
+        import io
+        for old in (path, path + '.gz'):
+            if os.path.exists(old): os.remove(old)
+        for old in [x for x in os.listdir(os.path.dirname(path)) if x.startswith(os.path.basename(path) + '_part')]: os.remove(os.path.join(os.path.dirname(path), old))
+        part, f, raw, w, rows_in_part = 0, None, None, None, 0
+        def opn():
+            nonlocal part, f, raw, w, rows_in_part
+            part += 1; rows_in_part = 0
+            raw = open(f'{path}.gz.tmp{part}', 'wb'); f = io.TextIOWrapper(gzip.GzipFile(fileobj=raw, mode='wb', compresslevel=6), encoding='utf-8', newline='')
+            w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore'); w.writeheader()
+        def cls():
+            f.flush(); f.detach().close(); raw.close()
+        opn()
+        for r in rows:
+            w.writerow(r); rows_in_part += 1
+            if rows_in_part % 20000 == 0:
+                f.flush()
+                if raw.tell() > 36_000_000: cls(); opn()
+        cls()
+        if part == 1: os.replace(f'{path}.gz.tmp1', path + '.gz')
+        else:
+            for i in range(1, part + 1): os.replace(f'{path}.gz.tmp{i}', f'{path}_part{i:02d}.csv.gz')
+        return
     with open(path, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
+CUTOFF_BASKET = '2026-12-09'
+BASKET = ('nba', 'wnba', 'college-basketball')   # 12 Dec 2026 extras (game_notes, event_headline, play ids / running scores, gzip) apply to these only
 def txt(c): return c.get('text') if isinstance(c, dict) else None
 def build(sport):
     idx = [r for r in csv.DictReader(open(ST + '/index.csv')) if r['sport'] == sport and r['raw_path']]
     games, team, line, players = [], [], [], collections.defaultdict(list)
     offs, events, keyp, lineups, errs = [], [], [], [], []
-    seen = set()
+    seen = set(); late = 0
     for r in idx:
         p = f"{ST}/ext/{sport}/{r['id']}.json.gz"
         if not os.path.exists(p) or r['id'] in seen: continue
+        if sport in BASKET and r['slug_date'] > CUTOFF_BASKET: late += 1; continue   # 12 Dec 2026: nothing dated after 9 Dec 2026 (basketball tables)
         seen.add(r['id'])
         e = json.loads(gzip.decompress(open(p, 'rb').read()))
         if '_error' in e: errs.append((r['id'], e['_error'])); continue
@@ -54,7 +81,9 @@ def build(sport):
                  away_team=(la.get('entityLink') or {}).get('title', ''), away_abbr=la.get('name', ''), away_record=la.get('record', ''), away_score=la.get('score', ''),
                  home_team=(lh.get('entityLink') or {}).get('title', ''), home_abbr=lh.get('name', ''), home_record=lh.get('record', ''), home_score=lh.get('score', ''),
                  away_team_uri=la.get('contentUri', ''), home_team_uri=lh.get('contentUri', ''),
-                 venue=h.get('venueName', ''), venue_location=h.get('venueLocation', ''), attendance='', duration='')
+                 venue=h.get('venueName', ''), venue_location=h.get('venueLocation', ''), attendance='', duration='',
+                 game_notes=h.get('gameNotes', '') if sport in BASKET else '',
+                 event_headline=e.get('eventHeadline', '') if sport in BASKET else '')
         names = {'left': (L.get('entityLink') or {}).get('title', ''), 'right': (R.get('entityLink') or {}).get('title', '')}
         abbr = {'left': L.get('name', ''), 'right': R.get('name', '')}
         # line score (rows: left team first)
@@ -148,14 +177,17 @@ def build(sport):
                                        team=(pl.get('entityLink') or {}).get('title', '') if not drive else (grp.get('entityLink') or {}).get('title', ''),
                                        play_title=pl.get('title', ''), description=pl.get('playDescription', ''),
                                        away_scored=pl.get(('right' if home_side == 'left' else 'left') + 'TeamScoreChange', ''), home_scored=pl.get(home_side + 'TeamScoreChange', ''),
+                                       play_id=pl.get('id', '') if sport in BASKET else '',
+                                       away_score_at_play=pl.get(('right' if home_side == 'left' else 'left') + 'TeamScore', '') if sport in BASKET else '',
+                                       home_score_at_play=pl.get(home_side + 'TeamScore', '') if sport in BASKET else '',
                                        drive_end_score=' / '.join(f"{s.get('title')} {s.get('score')}" for s in sc) if drive else ''))
         for k in ((e.get('keyPlays') or {}).get('keyPlaysList') or []):
             keyp.append(dict(base, title=k.get('title', ''), description=k.get('description', ''), timestamp=k.get('timestamp', ''), left_score=k.get('leftScore', ''), right_score=k.get('rightScore', ''),
                              team=(k.get('entityLink') or {}).get('title', '')))
     out = f"{B}/data/{'baseball' if sport == 'mlb' else sport}"
     BASEF = ['competition', 'season', 'game_id']
-    W(f'{out}/games.csv', BASEF + ['date', 'game_type', 'slug', 'event_time_utc', 'event_status', 'is_final', 'away_team', 'away_abbr', 'away_record', 'away_score', 'home_team', 'home_abbr', 'home_record', 'home_score', 'away_team_uri', 'home_team_uri', 'venue', 'venue_location', 'attendance', 'duration', 'source_url'], games)
-    W(f'{out}/team_game_stats.csv', BASEF + ['team', 'side', 'group', 'stat', 'value', 'sub_value', 'source_url'], team)
+    W(f'{out}/games.csv', BASEF + ['date', 'game_type', 'slug', 'event_time_utc', 'event_status', 'is_final', 'away_team', 'away_abbr', 'away_record', 'away_score', 'home_team', 'home_abbr', 'home_record', 'home_score', 'away_team_uri', 'home_team_uri', 'venue', 'venue_location', 'attendance', 'duration', 'source_url'] + (['game_notes', 'event_headline'] if sport in BASKET else []), games)
+    W(f'{out}/team_game_stats.csv', BASEF + ['team', 'side', 'group', 'stat', 'value', 'sub_value', 'source_url'], team, gz=sport in BASKET)
     W(f'{out}/linescores.csv', BASEF + ['team', 'side', 'kind', 'period', 'value', 'source_url'], line)
     pf = BASEF + ['date', 'team', 'team_abbr', 'side', 'table', 'player', 'position', 'player_url', 'player_uri']
     if sport in ('nba', 'wnba', 'college-basketball'):
@@ -172,7 +204,7 @@ def build(sport):
         for m in merged.values():
             for kk in m:
                 if kk not in cols and kk not in pf: cols.append(kk)
-        W(f'{out}/player_game_stats.csv', pf + cols, list(merged.values()))
+        W(f'{out}/player_game_stats.csv', pf + cols, list(merged.values()), gz=sport in BASKET)
     else:
         for t, rows in players.items():
             cols = []
@@ -181,9 +213,10 @@ def build(sport):
                     if kk not in cols and kk not in pf: cols.append(kk)
             W(f"{out}/player_game_stats_{re.sub(r'[^a-z0-9]+', '_', t.lower()).strip('_')}.csv", pf + cols, rows)
     if offs: W(f'{out}/officials.csv', BASEF + ['role', 'name', 'source_url'], offs)
-    W(f'{out}/events.csv', BASEF + ['seq', 'period', 'clock', 'drive', 'drive_summary', 'team', 'play_title', 'description', 'away_scored', 'home_scored', 'drive_end_score', 'source_url'], events)
+    W(f'{out}/events.csv', BASEF + ['seq', 'period', 'clock', 'drive', 'drive_summary', 'team', 'play_title', 'description', 'away_scored', 'home_scored', 'drive_end_score', 'source_url'] + (['play_id', 'away_score_at_play', 'home_score_at_play'] if sport in BASKET else []), events, gz=sport in BASKET)
     W(f'{out}/key_plays.csv', BASEF + ['title', 'description', 'timestamp', 'left_score', 'right_score', 'team', 'source_url'], keyp)
     if lineups: W(f'{out}/lineups.csv', BASEF + ['date', 'team', 'side', 'role', 'position', 'number', 'player', 'player_url', 'player_uri', 'formation', 'events', 'source_url'], lineups)
+    if late: print(sport, 'pages dated after', CUTOFF_BASKET, 'skipped:', late)
     print(sport, 'games', len(games), 'errors', len(errs), 'team rows', len(team), 'player tables', {k: len(v) for k, v in players.items()}, 'events', len(events), 'lineups', len(lineups), 'officials', len(offs))
     return games
 if __name__ == '__main__':

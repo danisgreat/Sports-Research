@@ -1,0 +1,12 @@
+check,value,detail
+games_written,2542,soccer games with decoded page on or before cutoff
+games_in_games_csv,2542,
+competition_season_differs_from_games_csv,0,
+penalty_score_games,8,of which score level after extra time 7; isLoser flag matches lower penalty score 8
+play_rows_equal_events_csv_per_game,2542 of 2542 games,"(seq, description, clock identical to data/soccer/events.csv)"
+key_play_rows_equal_key_plays_csv_per_game,2542 of 2542 games,"(timestamp, description in the same order)"
+formation_grid_players_equal_lineups_starters,4879 of 4890 team-matches,player_uri sets of formation grid vs STARTERS in lineups.csv
+latest_running_score_in_plays_equals_games_csv_score,1701 of 1704 games with plays,"games that differ (as recorded): 710734,1098982,1100297"
+formation_player_rows,53696,
+dropped_after_cutoff,0,
+ext_file_with__error_skipped,0,

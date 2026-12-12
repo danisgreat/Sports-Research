@@ -20,7 +20,28 @@ lineup_team_sides_checked,all,13728,
 lineup_team_sides_not_11_starters,all,0,
 player_stat_value_conflicts_between_groups,all,0,same stat key in two groups with different value/total (first kept)
 event_types_tabled,all,112963,"Substitution=62447, Card=29242, Goal=19908, VAR=830, MissedPenalty=536"
-event_types_not_tabled,all,23329,"Half=13742, AddedTime=7911, Comment=1643, PenaltyShootout=33"
+event_types_not_tabled,all,1643,Comment=1643
+extra1212_added_time_markers,all,7911,
+extra1212_attacking_zone_rows,all,16916,
+extra1212_attacking_zone_rows_left_center_right_sum_98_to_102,all,16916,
+extra1212_lineup_rankings_checked,all,49510,
+extra1212_momentum_content_has_more_points_than_matchFacts,all,6804,
+extra1212_momentum_matchFacts_points_checked,all,626197,
+extra1212_momentum_matches,all,6804,
+extra1212_momentum_points,all,639994,
+extra1212_referee_permatch_fouls_value_x_matches_vs_total_checked,all,1710,
+extra1212_referee_permatch_fouls_value_x_matches_vs_total_mismatch,all,980,
+extra1212_referee_permatch_yellowCards_value_x_matches_vs_total_checked,all,1711,
+extra1212_shootout_marker_vs_header_penalties_checked,all,33,
+extra1212_team_form_linked_match_found,all,53022,
+extra1212_team_form_linked_match_not_in_our_tables,all,15587,
+extra1212_team_form_linked_match_score_or_teams_differ,all,16,
+extra1212_team_form_rows,all,68609,
+extra1212_top_player_not_in_lineup_ratings,all,2,
+extra1212_top_player_rating_vs_lineup_rating_checked,all,68628,
+extra1212_top_scorer_player_in_match_lineup,all,9454,
+extra1212_top_scorer_rows,all,10658,
+extra1212_event_markers_tabled,all,21686,"marker:AddedTime=7911, marker:Half=13742, marker:PenaltyShootout=33"
 banned_key_names_found_in_pages,all,3,"marketValue (6864 pages); totalStarterMarketValue (6817 pages); Price (13 pages) -- not read, not tabled"
 banned_stat_keys_or_titles_hit_in_tabled_sections,all,0, -- skipped
 banned_column_names_in_output_tables,all,0,headers asserted clean (extract_common.banned + market value/poll/insight/predict/fantasy/betting/odds/bookmaker)
