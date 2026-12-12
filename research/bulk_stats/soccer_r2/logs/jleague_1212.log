@@ -1,0 +1,298 @@
+02:51:35 list 2026 1 played<=cutoff 177
+02:57:59 progress 2026 1 100 / 177
+03:02:49 list 20261 1 played<=cutoff 0
+03:02:53 list 2025 1 played<=cutoff 380
+03:09:08 progress 2025 1 100 / 380
+03:15:56 progress 2025 1 200 / 380
+03:22:05 progress 2025 1 300 / 380
+03:27:03 list 2024 1 played<=cutoff 380
+03:33:10 progress 2024 1 100 / 380
+03:39:18 progress 2024 1 200 / 380
+03:45:25 progress 2024 1 300 / 380
+03:50:23 list 2023 1 played<=cutoff 306
+03:56:29 progress 2023 1 100 / 306
+04:02:35 progress 2023 1 200 / 306
+04:08:42 progress 2023 1 300 / 306
+04:09:08 list 2022 1 played<=cutoff 306
+04:15:17 progress 2022 1 100 / 306
+04:21:27 progress 2022 1 200 / 306
+04:27:34 progress 2022 1 300 / 306
+04:28:00 list 2021 1 played<=cutoff 380
+04:34:08 progress 2021 1 100 / 380
+04:40:16 progress 2021 1 200 / 380
+04:46:25 progress 2021 1 300 / 380
+04:51:22 list 2026 2 played<=cutoff 209
+04:57:29 progress 2026 2 100 / 209
+05:03:35 progress 2026 2 200 / 209
+05:04:13 list 20261 2 played<=cutoff 0
+05:04:17 list 2025 2 played<=cutoff 380
+05:10:24 progress 2025 2 100 / 380
+05:16:32 progress 2025 2 200 / 380
+05:22:39 progress 2025 2 300 / 380
+05:27:37 list 2024 2 played<=cutoff 380
+05:33:46 progress 2024 2 100 / 380
+05:39:53 progress 2024 2 200 / 380
+05:46:01 progress 2024 2 300 / 380
+05:50:59 list 2023 2 played<=cutoff 462
+05:57:06 progress 2023 2 100 / 462
+06:15:59 list 2026 1 played<=cutoff 177
+06:17:01 progress 2026 1 100 / 177
+06:17:23 list 20261 1 played<=cutoff 0
+06:17:23 list 2025 1 played<=cutoff 380
+06:17:57 progress 2025 1 100 / 380
+06:18:17 progress 2025 1 200 / 380
+06:18:39 progress 2025 1 300 / 380
+06:18:56 list 2024 1 played<=cutoff 380
+06:19:13 progress 2024 1 100 / 380
+06:19:28 progress 2024 1 200 / 380
+06:19:41 progress 2024 1 300 / 380
+06:19:55 list 2023 1 played<=cutoff 306
+06:20:07 progress 2023 1 100 / 306
+06:20:17 progress 2023 1 200 / 306
+06:20:24 progress 2023 1 300 / 306
+06:20:24 list 2022 1 played<=cutoff 306
+06:20:28 progress 2022 1 100 / 306
+06:20:30 progress 2022 1 200 / 306
+06:20:32 progress 2022 1 300 / 306
+06:20:32 list 2021 1 played<=cutoff 380
+06:20:33 progress 2021 1 100 / 380
+06:20:35 progress 2021 1 200 / 380
+06:20:36 progress 2021 1 300 / 380
+06:20:37 list 2026 2 played<=cutoff 209
+06:20:39 progress 2026 2 100 / 209
+06:20:40 progress 2026 2 200 / 209
+06:20:41 list 20261 2 played<=cutoff 0
+06:20:41 list 2025 2 played<=cutoff 380
+06:20:42 progress 2025 2 100 / 380
+06:20:44 progress 2025 2 200 / 380
+06:20:45 progress 2025 2 300 / 380
+06:20:47 list 2024 2 played<=cutoff 380
+06:20:48 progress 2024 2 100 / 380
+06:20:51 progress 2024 2 200 / 380
+06:20:52 progress 2024 2 300 / 380
+06:20:52 list 2023 2 played<=cutoff 462
+06:20:53 progress 2023 2 100 / 462
+06:22:09 progress 2023 2 200 / 462
+07:21:59 list 2026 1 played<=cutoff 177
+07:22:00 progress 2026 1 100 / 177
+07:22:01 list 20261 1 played<=cutoff 0
+07:22:01 list 2025 1 played<=cutoff 380
+07:22:02 progress 2025 1 100 / 380
+07:22:03 progress 2025 1 200 / 380
+07:22:04 progress 2025 1 300 / 380
+07:22:05 list 2024 1 played<=cutoff 380
+07:22:05 progress 2024 1 100 / 380
+07:22:06 progress 2024 1 200 / 380
+07:22:07 progress 2024 1 300 / 380
+07:22:07 list 2023 1 played<=cutoff 306
+07:22:08 progress 2023 1 100 / 306
+07:22:08 progress 2023 1 200 / 306
+07:22:09 progress 2023 1 300 / 306
+07:22:09 list 2022 1 played<=cutoff 306
+07:22:09 progress 2022 1 100 / 306
+07:22:10 progress 2022 1 200 / 306
+07:22:10 progress 2022 1 300 / 306
+07:22:10 list 2021 1 played<=cutoff 380
+07:22:10 progress 2021 1 100 / 380
+07:22:11 progress 2021 1 200 / 380
+07:22:11 progress 2021 1 300 / 380
+07:22:11 list 2026 2 played<=cutoff 209
+07:22:12 progress 2026 2 100 / 209
+07:22:12 progress 2026 2 200 / 209
+07:22:12 list 20261 2 played<=cutoff 0
+07:22:12 list 2025 2 played<=cutoff 380
+07:22:13 progress 2025 2 100 / 380
+07:22:13 progress 2025 2 200 / 380
+07:22:13 progress 2025 2 300 / 380
+07:22:13 list 2024 2 played<=cutoff 380
+07:22:14 progress 2024 2 100 / 380
+07:22:14 progress 2024 2 200 / 380
+07:22:14 progress 2024 2 300 / 380
+07:22:14 list 2023 2 played<=cutoff 462
+07:22:15 progress 2023 2 100 / 462
+07:22:15 progress 2023 2 200 / 462
+07:25:17 progress 2023 2 300 / 462
+07:33:30 list 2026 1 played<=cutoff 177
+07:33:31 progress 2026 1 100 / 177
+07:33:32 list 20261 1 played<=cutoff 0
+07:33:32 list 2025 1 played<=cutoff 380
+07:33:33 progress 2025 1 100 / 380
+07:33:33 progress 2025 1 200 / 380
+07:33:34 progress 2025 1 300 / 380
+07:33:35 list 2024 1 played<=cutoff 380
+07:33:35 progress 2024 1 100 / 380
+07:33:36 progress 2024 1 200 / 380
+07:33:36 progress 2024 1 300 / 380
+07:33:37 list 2023 1 played<=cutoff 306
+07:33:37 progress 2023 1 100 / 306
+07:33:38 progress 2023 1 200 / 306
+07:33:38 progress 2023 1 300 / 306
+07:33:38 list 2022 1 played<=cutoff 306
+07:33:38 progress 2022 1 100 / 306
+07:33:39 progress 2022 1 200 / 306
+07:33:39 progress 2022 1 300 / 306
+07:33:39 list 2021 1 played<=cutoff 380
+07:33:40 progress 2021 1 100 / 380
+07:33:40 progress 2021 1 200 / 380
+07:33:40 progress 2021 1 300 / 380
+07:33:41 list 2026 2 played<=cutoff 209
+07:33:41 progress 2026 2 100 / 209
+07:33:41 progress 2026 2 200 / 209
+07:33:41 list 20261 2 played<=cutoff 0
+07:33:41 list 2025 2 played<=cutoff 380
+07:33:42 progress 2025 2 100 / 380
+07:33:42 progress 2025 2 200 / 380
+07:33:42 progress 2025 2 300 / 380
+07:33:43 list 2024 2 played<=cutoff 380
+07:33:43 progress 2024 2 100 / 380
+07:33:43 progress 2024 2 200 / 380
+07:33:44 progress 2024 2 300 / 380
+07:33:44 list 2023 2 played<=cutoff 462
+07:33:44 progress 2023 2 100 / 462
+07:33:45 progress 2023 2 200 / 462
+07:33:46 progress 2023 2 300 / 462
+07:37:57 progress 2023 2 400 / 462
+07:41:49 list 2022 2 played<=cutoff 462
+08:03:21 list 2026 1 played<=cutoff 177
+08:03:22 progress 2026 1 100 / 177
+08:03:23 list 20261 1 played<=cutoff 0
+08:03:23 list 2025 1 played<=cutoff 380
+08:03:23 progress 2025 1 100 / 380
+08:03:24 progress 2025 1 200 / 380
+08:03:25 progress 2025 1 300 / 380
+08:03:25 list 2024 1 played<=cutoff 380
+08:03:26 progress 2024 1 100 / 380
+08:03:28 progress 2024 1 200 / 380
+08:03:28 progress 2024 1 300 / 380
+08:03:29 list 2023 1 played<=cutoff 306
+08:03:29 progress 2023 1 100 / 306
+08:03:30 progress 2023 1 200 / 306
+08:03:30 progress 2023 1 300 / 306
+08:03:30 list 2022 1 played<=cutoff 306
+08:03:31 progress 2022 1 100 / 306
+08:03:31 progress 2022 1 200 / 306
+08:03:31 progress 2022 1 300 / 306
+08:03:31 list 2021 1 played<=cutoff 380
+08:03:32 progress 2021 1 100 / 380
+08:03:32 progress 2021 1 200 / 380
+08:03:33 progress 2021 1 300 / 380
+08:03:33 list 2026 2 played<=cutoff 209
+08:03:33 progress 2026 2 100 / 209
+08:03:34 progress 2026 2 200 / 209
+08:03:34 list 20261 2 played<=cutoff 0
+08:03:34 list 2025 2 played<=cutoff 380
+08:03:34 progress 2025 2 100 / 380
+08:03:35 progress 2025 2 200 / 380
+08:03:35 progress 2025 2 300 / 380
+08:03:35 list 2024 2 played<=cutoff 380
+08:03:35 progress 2024 2 100 / 380
+08:03:36 progress 2024 2 200 / 380
+08:03:36 progress 2024 2 300 / 380
+08:03:36 list 2023 2 played<=cutoff 462
+08:03:37 progress 2023 2 100 / 462
+08:03:37 progress 2023 2 200 / 462
+08:03:37 progress 2023 2 300 / 462
+08:03:38 progress 2023 2 400 / 462
+08:03:38 list 2022 2 played<=cutoff 462
+08:07:47 progress 2022 2 100 / 462
+08:11:49 list 2026 1 played<=cutoff 177
+08:11:50 progress 2026 1 100 / 177
+08:11:51 list 20261 1 played<=cutoff 0
+08:11:51 list 2025 1 played<=cutoff 380
+08:11:52 progress 2025 1 100 / 380
+08:11:52 progress 2025 1 200 / 380
+08:11:53 progress 2025 1 300 / 380
+08:11:54 list 2024 1 played<=cutoff 380
+08:11:55 progress 2024 1 100 / 380
+08:11:55 progress 2024 1 200 / 380
+08:11:56 progress 2024 1 300 / 380
+08:11:57 list 2023 1 played<=cutoff 306
+08:11:57 progress 2023 1 100 / 306
+08:11:58 progress 2023 1 200 / 306
+08:11:58 progress 2023 1 300 / 306
+08:11:58 list 2022 1 played<=cutoff 306
+08:11:59 progress 2022 1 100 / 306
+08:11:59 progress 2022 1 200 / 306
+08:12:00 progress 2022 1 300 / 306
+08:12:00 list 2021 1 played<=cutoff 380
+08:12:00 progress 2021 1 100 / 380
+08:12:00 progress 2021 1 200 / 380
+08:12:01 progress 2021 1 300 / 380
+08:12:01 list 2026 2 played<=cutoff 209
+08:12:01 progress 2026 2 100 / 209
+08:12:02 progress 2026 2 200 / 209
+08:12:02 list 20261 2 played<=cutoff 0
+08:12:02 list 2025 2 played<=cutoff 380
+08:12:02 progress 2025 2 100 / 380
+08:12:03 progress 2025 2 200 / 380
+08:12:03 progress 2025 2 300 / 380
+08:12:03 list 2024 2 played<=cutoff 380
+08:12:03 progress 2024 2 100 / 380
+08:12:04 progress 2024 2 200 / 380
+08:12:04 progress 2024 2 300 / 380
+08:12:04 list 2023 2 played<=cutoff 462
+08:12:05 progress 2023 2 100 / 462
+08:12:05 progress 2023 2 200 / 462
+08:12:05 progress 2023 2 300 / 462
+08:12:06 progress 2023 2 400 / 462
+08:12:06 list 2022 2 played<=cutoff 462
+08:12:06 progress 2022 2 100 / 462
+08:16:57 progress 2022 2 200 / 462
+08:23:08 progress 2022 2 300 / 462
+08:39:58 list 2026 1 played<=cutoff 177
+08:39:59 progress 2026 1 100 / 177
+08:40:00 list 20261 1 played<=cutoff 0
+08:40:00 list 2025 1 played<=cutoff 380
+08:40:01 progress 2025 1 100 / 380
+08:40:02 progress 2025 1 200 / 380
+08:40:03 progress 2025 1 300 / 380
+08:40:04 list 2024 1 played<=cutoff 380
+08:40:04 progress 2024 1 100 / 380
+08:40:07 progress 2024 1 200 / 380
+08:40:08 progress 2024 1 300 / 380
+08:40:09 list 2023 1 played<=cutoff 306
+08:40:09 progress 2023 1 100 / 306
+08:40:10 progress 2023 1 200 / 306
+08:40:11 progress 2023 1 300 / 306
+08:40:11 list 2022 1 played<=cutoff 306
+08:40:11 progress 2022 1 100 / 306
+08:40:12 progress 2022 1 200 / 306
+08:40:12 progress 2022 1 300 / 306
+08:40:12 list 2021 1 played<=cutoff 380
+08:40:13 progress 2021 1 100 / 380
+08:40:13 progress 2021 1 200 / 380
+08:40:13 progress 2021 1 300 / 380
+08:40:14 list 2026 2 played<=cutoff 209
+08:40:14 progress 2026 2 100 / 209
+08:40:14 progress 2026 2 200 / 209
+08:40:15 list 20261 2 played<=cutoff 0
+08:40:15 list 2025 2 played<=cutoff 380
+08:40:15 progress 2025 2 100 / 380
+08:40:15 progress 2025 2 200 / 380
+08:40:16 progress 2025 2 300 / 380
+08:40:16 list 2024 2 played<=cutoff 380
+08:40:16 progress 2024 2 100 / 380
+08:40:17 progress 2024 2 200 / 380
+08:40:17 progress 2024 2 300 / 380
+08:40:18 list 2023 2 played<=cutoff 462
+08:40:18 progress 2023 2 100 / 462
+08:40:18 progress 2023 2 200 / 462
+08:40:19 progress 2023 2 300 / 462
+08:40:19 progress 2023 2 400 / 462
+08:40:20 list 2022 2 played<=cutoff 462
+08:40:20 progress 2022 2 100 / 462
+08:40:22 progress 2022 2 200 / 462
+08:40:24 progress 2022 2 300 / 462
+08:46:19 progress 2022 2 400 / 462
+08:50:11 list 2021 2 played<=cutoff 462
+08:56:18 progress 2021 2 100 / 462
+09:02:25 progress 2021 2 200 / 462
+09:08:32 progress 2021 2 300 / 462
+09:14:39 progress 2021 2 400 / 462
+09:18:31 list 2026 3 played<=cutoff 208
+09:24:39 progress 2026 3 100 / 208
+09:30:47 progress 2026 3 200 / 208
+09:31:21 list 20261 3 played<=cutoff 0
+09:31:25 list 2025 3 played<=cutoff 380
+09:37:35 progress 2025 3 100 / 380
+09:43:50 progress 2025 3 200 / 380

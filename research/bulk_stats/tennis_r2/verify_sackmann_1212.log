@@ -1,0 +1,33 @@
+{'matches_with_points': 3900, 'pointswon_unparsed': 796, 'pointswon_mismatch': 1119, 'pointswon_running_total_eq_count': 1985} [('usopen', '2021', 'doubles', '2021-usopen-3101'), ('usopen', '2021', 'doubles', '2021-usopen-3102'), ('usopen', '2021', 'doubles', '2021-usopen-3103'), ('usopen', '2021', 'doubles', '2021-usopen-3104'), ('usopen', '2021', 'doubles', '2021-usopen-3105')]
+matches rows 3909 with points 3900
+ATP 2021-25 Sackmann mirror vs TML site (same names, round, week): identical stats 12106 differ 85 not found 1868 {'w_ace': 74, 'w_df': 74, 'w_svpt': 73, 'w_1stIn': 81, 'w_1stWon': 81, 'w_2ndWon': 81, 'l_ace': 75, 'l_df': 73, 'l_svpt': 74}
+atp_qual_chall 2021 rows 7497 with serve stats 7468 100%
+atp_qual_chall 2022 rows 10016 with serve stats 9923 99%
+atp_qual_chall 2023 rows 10663 with serve stats 10621 100%
+atp_qual_chall 2024 rows 11190 with serve stats 11145 100%
+atp_qual_chall 2025 rows 11629 with serve stats 11604 100%
+atp_qual_chall 2026 rows 5745 with serve stats 5735 100%
+atp_futures 2021 rows 11833 with serve stats 0 0%
+atp_futures 2022 rows 16306 with serve stats 0 0%
+atp_futures 2023 rows 17626 with serve stats 0 0%
+atp_futures 2024 rows 18423 with serve stats 0 0%
+atp_futures 2025 rows 17906 with serve stats 17426 97%
+atp_futures 2026 rows 6894 with serve stats 6870 100%
+wta_qual_itf 2021 rows 24189 with serve stats 1832 8%
+wta_qual_itf 2022 rows 33105 with serve stats 2351 7%
+wta_qual_itf 2023 rows 34322 with serve stats 2378 7%
+wta_qual_itf 2024 rows 38281 with serve stats 2794 7%
+wta_qual_itf 2025 rows 21615 with serve stats 21184 98%
+wta_qual_itf 2026 rows 8975 with serve stats 8913 99%
+atp 2021 rows 2733 with serve stats 2636 96%
+atp 2022 rows 2917 with serve stats 2745 94%
+atp 2023 rows 2986 with serve stats 2815 94%
+atp 2024 rows 3076 with serve stats 3016 98%
+atp 2025 rows 2944 with serve stats 2685 91%
+atp 2026 rows 1449 with serve stats 1191 82%
+wta 2021 rows 2597 with serve stats 2503 96%
+wta 2022 rows 2594 with serve stats 2488 96%
+wta 2023 rows 2810 with serve stats 2572 92%
+wta 2024 rows 2689 with serve stats 2624 98%
+wta 2025 rows 2795 with serve stats 2713 97%
+wta 2026 rows 1295 with serve stats 1112 86%

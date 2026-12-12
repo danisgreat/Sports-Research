@@ -1,0 +1,7 @@
+('atp', 'rows', 17497, 'no_stats', 760, {'null': 1})
+('challenger', 'rows', 35558, 'no_stats', 632, {})
+('wta', 'rows', 15872, 'no_stats', 564, {'null': 6})
+('atpquali', 'rows', 7860, 'no_stats', 18, {'null': 5})
+ATP 2021-25 site vs GitHub TML: identical 14318 differ 344 site-only (not in GitHub extract) 5 {'w_ace': 47, 'w_df': 44, 'w_svpt': 53, 'w_1stIn': 67, 'w_1stWon': 66, 'w_2ndWon': 64, 'w_bpSaved': 41, 'w_bpFaced': 44, 'l_ace': 51, 'l_df': 48, 'l_svpt': 49, 'l_1stIn': 68, 'l_1stWon': 66, 'l_2ndWon': 65, 'l_bpSaved': 47, 'l_bpFaced': 48, 'minutes': 263, 'score': 23}
+[('2021-9426', 'Jan-Lennard Struff', 'Hugo Grenier', ['w_ace', 'w_df', 'w_svpt', 'w_1stIn', 'w_1stWon', 'w_2ndWon', 'w_bpSaved', 'w_bpFaced', 'l_ace', 'l_df', 'l_svpt', 'l_1stIn', 'l_1stWon', 'l_2ndWon', 'l_bpSaved', 'l_bpFaced', 'minutes']), ('2021-9428', 'Jeremy Chardy', 'Stan Wawrinka', ['w_ace', 'w_df', 'w_svpt', 'w_1stIn', 'w_1stWon', 'w_2ndWon', 'w_bpSaved', 'w_bpFaced', 'l_ace', 'l_df', 'l_svpt', 'l_1stIn', 'l_1stWon', 'l_2ndWon', 'l_bpSaved', 'l_bpFaced', 'minutes']), ('2021-580', 'Stefanos Tsitsipas', 'Matteo Berrettini', ['w_ace', 'w_df', 'w_svpt', 'w_1stIn', 'w_1stWon', 'w_2ndWon', 'w_bpSaved', 'w_bpFaced', 'l_ace', 'l_df', 'l_svpt', 'l_1stIn', 'l_1stWon', 'l_2ndWon', 'l_bpSaved', 'l_bpFaced', 'minutes'])]
+wta_matches columns sample: ['player_country_a', 'player_country_a2', 'player_country_b', 'player_country_b2', 'player_id_a', 'player_id_a2', 'player_id_b', 'player_id_b2', 'player_name_first_a', 'player_name_first_a2']

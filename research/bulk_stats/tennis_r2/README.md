@@ -134,3 +134,47 @@ Rebuild: `cd tennis_r2 && python3 -I scripts/extract_tennis_extra.py` (about 65 
 Licence: Match Charting Project data are CC BY-NC-SA 4.0 (credit: The Tennis Abstract Match Charting Project, Jeff Sackmann). TML-Database is used as published on GitHub.
 Skipped: WTA tournament announcements.draws/players (null in all 3,891 tournaments, so no table); images, logos and branding blocks of the slam pages; betting-like or model fields (none present in these sources). WTA matches and match_stats keys were already fully tabled; US Open and Wimbledon singles statistics sections were already fully tabled.
 Checks: MCP headers men = women for all file kinds; Overview set rows vs Total row, 24,776 player-matches compared, 14 differ in the source (as recorded); Overview serve points vs counts in the point files, 19,692 compared, 1,403 differ in the source (as recorded); TML matches vs match_stats TML rows: 13,124/13,124 equal on minutes, aces, serve points; day feed: for Completed matches the sets won computed from the set scores equal total sets won, 1,914 checked, 0 differences (statuses Completed 1,914, Retired 22, Walkover 7, Default 1); day feed vs singles tables: 712 + 713 matched, only team1/2 total sets won differ in 19 + 25 rows (as recorded); WTA winners vs wta_tournaments: 3,891/3,891 singles winners equal (13 winners without country code). Hand spot-check 20 random records per group: TML 20/20, MCP 20/20, day feed 20/20, WTA winners 20/20. Largest new file 5.8 MB (compressed parts).
+
+## Gap fill (12 Dec 2026)
+Research log: GAPS_1212.md; attempts in SOURCES_TRIED.csv (rows marked `[1212]`); labels appended to data/SOURCE_LABELS.csv. Cutoff 2026-12-09. Existing tables untouched (only rows appended to SOURCE_LABELS.csv). Raw is never committed. Rebuild everything offline: `python3 -I scripts/extract_tml_site_1212.py; python3 -I scripts/extract_sackmann_hf_1212.py; python3 -I scripts/extract_slams_archive_1212.py; python3 -I scripts/coverage_new_1212.py`.
+
+**Sources**
+- TML's own site, `https://stats.tennismylife.org/data/*.csv` (robots Allow /, Disallow /api/; only /data files fetched; source_type=original; script scripts/dl_tml_site_1212.py, raw/tml_site_1212). The GitHub TML repo stopped on 21 Jan 2026 because the project moved to this site. Terms printed on the site: personal, educational and non-commercial research use only; redistribution or resale of the raw CSV files is not authorised. Keep raw private; decide before publishing `data/tml_site_*` (they are verbatim rows).
+- Sackmann data via the Hugging Face mirror `Aneeshers/tennis-sackmann-archive` (revision 8ac86f7c...; source_type=workaround because the original repos answer 404; licence CC BY-NC-SA 4.0 read from the dataset LICENSE; provider Jeff Sackmann / Tennis Abstract; raw/hf_sackmann_1212, script dl_hf_sackmann_1212.py).
+- US Open official feeds 2022-2025 and 2026 doubles/mixed (raw/usopen_1212; dl_usopen_days_1212.py, dl_usopen_matches_1212.py) and Roland-Garros match pages 2021-2025 plus 2026 doubles (raw/rg_1212; dl_rg_archive_1212.py); source_type=original. US Open 2021 feeds answer 404. Wimbledon 2021-25: HTTP 403 on the first request, host stopped.
+
+**Tables (data/, per-match player rows: serve stats are per side in the winner/loser columns)**
+| table | rows | key columns |
+|---|---:|---|
+| tml_site_atp_<2021..2026> | 17,497 | tourney_id, match_num, winner_id, loser_id, round (+ w_/l_ ace, df, svpt, 1stIn, 1stWon, 2ndWon, SvGms, bpSaved, bpFaced, minutes) |
+| tml_site_challenger_<year> | 35,558 | same |
+| tml_site_wta_<year> | 15,872 | same (WTA ids = Sackmann WTA ids) |
+| tml_site_atpquali_<year> | 7,860 | same |
+| tml_site_ongoing | 100 | Next Gen RR 9 Dec (4) and Challenger R32 of the week of 7 Dec (96); later rounds dropped because the file has only the week start date |
+| tml_site_players | 12,939 | id (= TML winner_id/loser_id), birthdate, height, hand, ioc |
+| sackmann_atp_<year>, sackmann_wta_<year> | 16,105 / 14,780 | tourney_id, match_num, winner_id, loser_id (2026 files end in January) |
+| sackmann_atp_qual_chall_<year> | 56,740 | Challenger (level C) and ATP qualifying; serve stats ~99% |
+| sackmann_atp_futures_<year> | 88,988 | ITF men; serve stats only 2025 (97%) and 2026 (100%) |
+| sackmann_wta_qual_itf_<year> | 160,487 | WTA qualifying, WTA 125 and ITF women; serve stats 7% in 2021-24, 98% in 2025-26 |
+| sackmann_players_atp / _wta | 66,912 / 70,571 | player_id, dob, hand, height, ioc |
+| sackmann_slam_matches; sackmann_slam_points_<year>_<slam>_<event> | 3,909; 674,888 points (28 files) | match_id, PointNumber (US Open and Wimbledon 2021-24, AO and RG 2021; singles, doubles, mixed); Momentum and TurningPoint columns dropped |
+| usopen_archive_matches / _match_stats (2 parts) | 2,131 / 1,906,654 | match_id + year; stats long form: match_id, year, scope, set_no, team_no, player_id, player_id2, stat_group, stat, value |
+| rolandgarros_archive_matches / _match_stats | 1,997 / 163,008 | same layout |
+| coverage_new_sources_1212.csv, coverage_tml_site_1212.csv | | competition class x year counts; share of round-one TennisExplorer matches found with stats |
+| te_lower_events_without_matches_1212.csv | 51 | events listed by TennisExplorer with no match rows |
+
+**Result.** ATP tour serve stats for 2026 rose from 12.7% to 99.8% of round-one's played matches (coverage_tml_site_1212.csv); WTA 2026 93%; Challenger 2021-26 98-99% with stats; ITF men/women with serve stats from 2025.
+
+**Checks**
+- Internal (serve stats): service points, first serves in, points won, break points saved/faced, aces, double faults: no violations in 17,497 ATP, 35,558 Challenger, 15,872 WTA, 7,860 qualifying rows (12 rows have a null cell).
+- TML site vs older GitHub TML copy, ATP 2021-25: 14,318 identical, 344 differ (site is the later revision; 263 of them in minutes), 5 site-only.
+- TML site WTA vs WTA official API (aces, double faults, service points, 1st in/won; 9,610 matches, 76,880 values): 98.8% identical.
+- Challenger, TML site vs Sackmann mirror: 27,502 matches compared, 99.86% identical stat lines (38 differ).
+- ATP tour, Sackmann mirror vs TML site 2021-25: 12,106 identical, 85 differ.
+- US Open official aces vs TML site (singles, ATP + WTA): 989 of 1,004 equal; Roland-Garros: 1,236 of 1,250.
+- Sackmann point-by-point aces vs US Open official aces, singles 2022-24: 653 of 669 equal.
+- Official feeds: US Open per-set aces sum to match aces for all 4,250 team records with values (6 null skipped); completed matches 1,607, sets-won check 4 exceptions (2025 mixed doubles 5103/5104/5107/5108: the feed gives total sets won 0-0, as recorded). Roland-Garros: set-winner flags agree with games in all 1,997 matches.
+- Random re-read from raw, 20 per group: tml_site 20/20, sackmann matches 20/20, sackmann points 20/20, usopen_archive stats 20/20, rolandgarros_archive stats 20/20 (scripts/verify_random_1212.py).
+
+**Still missing and why**: ATP tour-level doubles stats (no permitted source: Sackmann doubles end 2020; atptour.com RULES_UNKNOWN); Wimbledon official feeds 2021-26 (403, host stopped; ATP and WTA serve stats exist from TML/WTA API); Australian Open official stats (prod-scores-api RULES_UNKNOWN); US Open 2021 official feed (404); official Wimbledon 2026 doubles; ITF men serve stats 2021-24 and ITF women 2021-24 (93% missing: not in any permitted source; itftennis.com refused; WTA API ITF lists are empty); Davis Cup rubbers 2022, 2023, 2025 early rounds without stats in TML; Laver Cup 2021-23; Tokyo Olympics 2021; slam point-by-point beyond 2024 (and AO/RG after 2021); TML data after 9 Dec; Hopman Cup was not played. Newly stopped host: www.wimbledon.com.
+Not used: www.tennisabstract.com / tennisabstract.com (AI crawlers blocked by the site), github.com (RULES_UNKNOWN).
