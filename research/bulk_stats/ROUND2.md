@@ -210,3 +210,7 @@ Taken at about 13:15 UTC. Header scans (price, odds, spread, ticket, fantasy, pr
 - **Download:** the WTA download is finished. The rules check that gates each run failed three times while fetching robots.txt (api.wtatennis.com returns 404 there, so there is no rules file); each time the run stopped itself, was restarted, and fetched the skipped matches. That was a failed check, not a block by the site, and no host was added to the stopped list.
 - **All the downloads started this round are finished** (FotMob, ESAKE, KBO, US Open, Wimbledon, Roland-Garros, CFL players, WTA). Coverage tables regenerated.
 - **Gaps with no permitted source and stopped hosts:** unchanged (en.wikipedia.org and www.wtatennis.com stopped; no retry, no bypass).
+
+## Update of 12 December 2026 (eleventh snapshot; the nine held-back tables committed)
+
+At the owner's request the nine tables held back on 10 December (about 530 MB, none over 82 MB) are now in git, in three pushes: college football plays (2 files), NHL mirror plays (2 files) and sportsdataverse basketball (5 files). Header scans: no price, odds, spread, ticket, fantasy, prediction or betting columns; no secrets. `HELD_BACK.md` now says nothing is held back. No other change.

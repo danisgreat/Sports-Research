@@ -1,5 +1,11 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 12 December 2026 (eleventh) — bulk statistics, held-back tables committed (owner request; no version change)
+
+Owner: push the held-back tables as well. [Index](research/bulk_stats/ROUND2.md).
+- The nine tables held back for size (college football plays, NHL mirror plays, sportsdataverse basketball) are now committed in three pushes; values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 11 December 2026 (tenth) — bulk statistics, WTA download finished (owner request; no version change)
 
 Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).
