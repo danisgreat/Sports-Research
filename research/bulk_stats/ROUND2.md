@@ -234,3 +234,7 @@ At the owner's request, fields present in the saved raw files but missing from t
 ## Update of 12 December 2026 (thirteenth; player statistics by year)
 
 Derived player-by-year tables for all ten sports are in `player_year/` (about 98 MB, largest file 3.7 MB); see its README for method, checks and coverage gaps. This is the only derived table set in the bulk statistics; the match-level tables are unchanged. The three-hourly download check-in, held-back tables (`HELD_BACK.md`) and stopped hosts are unchanged.
+
+## Update of 12 December 2026 (fourteenth; held-back play-by-play tables committed)
+
+At the owner's request the 24 files held back from the twelfth snapshot (about 750 MB: sportsdataverse college basketball plays and shots, StatsBomb 360 frames) are committed, in three pushes. Nothing is held back.

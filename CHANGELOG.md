@@ -1,5 +1,11 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 12 December 2026 (fourteenth) — bulk statistics, held-back play-by-play tables committed (owner request; no version change)
+
+Owner: push the held-back play-by-play tables as well. [Index](research/bulk_stats/ROUND2.md).
+- Sportsdataverse college basketball plays and shots and StatsBomb 360 frames (24 files, about 750 MB) are committed in three pushes; values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 12 December 2026 (thirteenth) — bulk statistics, player statistics by year (owner request; no version change)
 
 Owner: individual statistics of players, year by year, for the leagues extracted, from 2021 to 9 December 2026. [Index](research/bulk_stats/player_year/README.md).
