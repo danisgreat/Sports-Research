@@ -1,4 +1,6 @@
 check,match_id,league,season,detail
+score_vs_goal_events,4534664,Bundesliga,2024/2025,score 0-2 goal events 1-1 status=AW
+player_goals_vs_team_goals,4534664,Bundesliga,2024/2025,score 0-2; sum of player goals 1-1; own goals credited 0-0
 score_vs_goal_events,4756717,Copa Libertadores,2025,score 0-3 goal events 0-0 status=AW
 player_goals_vs_team_goals,4756717,Copa Libertadores,2025,score 0-3; sum of player goals 0-0; own goals credited 0-0
 referee_permatch_value_x_matches_vs_total,5071094,MLS,2026,referee 1001071876 fouls: value 25.52 x matches 34 vs total 740
@@ -573,6 +575,51 @@ referee_permatch_value_x_matches_vs_total,5836866,Championship,2026/2027,referee
 referee_permatch_value_x_matches_vs_total,5836873,Championship,2026/2027,referee 1001072153 fouls: value 23.72 x matches 28 vs total 593
 referee_permatch_value_x_matches_vs_total,5836875,Championship,2026/2027,referee 1001076679 fouls: value 24.26 x matches 34 vs total 752
 referee_permatch_value_x_matches_vs_total,5836890,Championship,2026/2027,referee 1001076398 fouls: value 23.21 x matches 36 vs total 766
+referee_permatch_value_x_matches_vs_total,5837161,League One,2026/2027,referee 1001071371 fouls: value 21.75 x matches 26 vs total 522
+referee_permatch_value_x_matches_vs_total,5837162,League One,2026/2027,referee 1001077931 fouls: value 21.75 x matches 34 vs total 609
+referee_permatch_value_x_matches_vs_total,5837163,League One,2026/2027,referee 1001076636 fouls: value 24.47 x matches 19 vs total 416
+referee_permatch_value_x_matches_vs_total,5837164,League One,2026/2027,referee 1001069607 fouls: value 23 x matches 19 vs total 391
+referee_permatch_value_x_matches_vs_total,5837168,League One,2026/2027,referee 1001070872 fouls: value 20.68 x matches 31 vs total 579
+referee_permatch_value_x_matches_vs_total,5837179,League One,2026/2027,referee 1001070872 fouls: value 20.68 x matches 30 vs total 579
+referee_permatch_value_x_matches_vs_total,5837182,League One,2026/2027,referee 1001071448 fouls: value 22.19 x matches 18 vs total 355
+referee_permatch_value_x_matches_vs_total,5837187,League One,2026/2027,referee 1001073980 fouls: value 23.53 x matches 16 vs total 353
+referee_permatch_value_x_matches_vs_total,5837188,League One,2026/2027,referee 1001077565 fouls: value 21.6 x matches 28 vs total 540
+referee_permatch_value_x_matches_vs_total,5837192,League One,2026/2027,referee 1001078566 fouls: value 22.54 x matches 14 vs total 293
+referee_permatch_value_x_matches_vs_total,5837195,League One,2026/2027,referee 1001071352 fouls: value 22.67 x matches 7 vs total 136
+referee_permatch_value_x_matches_vs_total,5837198,League One,2026/2027,referee 1001071637 fouls: value 21.96 x matches 29 vs total 571
+referee_permatch_value_x_matches_vs_total,5837200,League One,2026/2027,referee 1001072153 fouls: value 23.88 x matches 27 vs total 573
+referee_permatch_value_x_matches_vs_total,5837202,League One,2026/2027,referee 1001077931 fouls: value 22.03 x matches 34 vs total 639
+referee_permatch_value_x_matches_vs_total,5837203,League One,2026/2027,referee 1001073012 fouls: value 26.04 x matches 26 vs total 651
+referee_permatch_value_x_matches_vs_total,5837204,League One,2026/2027,referee 1001078119 fouls: value 17.76 x matches 19 vs total 302
+referee_permatch_value_x_matches_vs_total,5837205,League One,2026/2027,referee 1001071423 fouls: value 22.85 x matches 27 vs total 594
+referee_permatch_value_x_matches_vs_total,5837206,League One,2026/2027,referee 1001077565 fouls: value 21.6 x matches 28 vs total 540
+referee_permatch_value_x_matches_vs_total,5837207,League One,2026/2027,referee 1001077089 fouls: value 21.97 x matches 32 vs total 637
+referee_permatch_value_x_matches_vs_total,5837208,League One,2026/2027,referee 1001070872 fouls: value 22.62 x matches 34 vs total 656
+referee_permatch_value_x_matches_vs_total,5837209,League One,2026/2027,referee 1001077931 fouls: value 22.27 x matches 35 vs total 668
+referee_permatch_value_x_matches_vs_total,5837211,League One,2026/2027,referee 1001071423 fouls: value 22.63 x matches 28 vs total 611
+referee_permatch_value_x_matches_vs_total,5837212,League One,2026/2027,referee 1001076398 fouls: value 23.06 x matches 34 vs total 715
+referee_permatch_value_x_matches_vs_total,5837213,League One,2026/2027,referee 1001069607 fouls: value 23.17 x matches 19 vs total 417
+referee_permatch_value_x_matches_vs_total,5837214,League One,2026/2027,referee 1001076169 fouls: value 23.19 x matches 33 vs total 742
+referee_permatch_value_x_matches_vs_total,5837215,League One,2026/2027,referee 1001073309 fouls: value 16.5 x matches 21 vs total 297
+referee_permatch_value_x_matches_vs_total,5837216,League One,2026/2027,referee 1001073900 fouls: value 24.12 x matches 36 vs total 820
+referee_permatch_value_x_matches_vs_total,5837217,League One,2026/2027,referee 1001071637 fouls: value 22.04 x matches 30 vs total 595
+referee_permatch_value_x_matches_vs_total,5837221,League One,2026/2027,referee 1001078789 fouls: value 22.58 x matches 21 vs total 429
+referee_permatch_value_x_matches_vs_total,5837222,League One,2026/2027,referee 1001081279 fouls: value 21.75 x matches 9 vs total 174
+referee_permatch_value_x_matches_vs_total,5837224,League One,2026/2027,referee 1001077178 fouls: value 22.33 x matches 20 vs total 402
+referee_permatch_value_x_matches_vs_total,5837225,League One,2026/2027,referee 1001070872 fouls: value 22.83 x matches 34 vs total 685
+referee_permatch_value_x_matches_vs_total,5837226,League One,2026/2027,referee 1001077931 fouls: value 22.26 x matches 36 vs total 690
+referee_permatch_value_x_matches_vs_total,5837227,League One,2026/2027,referee 1001073012 fouls: value 26.04 x matches 26 vs total 651
+referee_permatch_value_x_matches_vs_total,5837228,League One,2026/2027,referee 1001073309 fouls: value 16.5 x matches 21 vs total 297
+referee_permatch_value_x_matches_vs_total,5837229,League One,2026/2027,referee 1001076398 fouls: value 23.13 x matches 35 vs total 740
+referee_permatch_value_x_matches_vs_total,5837230,League One,2026/2027,referee 1001079064 fouls: value 29.18 x matches 13 vs total 321
+referee_permatch_value_x_matches_vs_total,5837231,League One,2026/2027,referee 1001069607 fouls: value 23.05 x matches 20 vs total 438
+referee_permatch_value_x_matches_vs_total,5837232,League One,2026/2027,referee 1001076169 fouls: value 23.19 x matches 33 vs total 742
+referee_permatch_value_x_matches_vs_total,5837233,League One,2026/2027,referee 1001071637 fouls: value 22.07 x matches 30 vs total 618
+referee_permatch_value_x_matches_vs_total,5837235,League One,2026/2027,referee 1001076094 fouls: value 22.5 x matches 20 vs total 405
+referee_permatch_value_x_matches_vs_total,5837237,League One,2026/2027,referee 1001077089 fouls: value 22.07 x matches 32 vs total 662
+referee_permatch_value_x_matches_vs_total,5837239,League One,2026/2027,referee 1001071371 fouls: value 21.76 x matches 26 vs total 544
+referee_permatch_value_x_matches_vs_total,5837241,League One,2026/2027,referee 1001077565 fouls: value 21.45 x matches 34 vs total 665
+referee_permatch_value_x_matches_vs_total,5837279,League One,2026/2027,referee 1001078119 fouls: value 17.6 x matches 21 vs total 352
 referee_permatch_value_x_matches_vs_total,5868012,LaLiga,2026/2027,referee 1001079693 fouls: value 23.88 x matches 39 vs total 764
 referee_permatch_value_x_matches_vs_total,5868014,LaLiga,2026/2027,referee 1001080771 fouls: value 24.32 x matches 37 vs total 754
 referee_permatch_value_x_matches_vs_total,5868016,LaLiga,2026/2027,referee 1001071534 fouls: value 21.84 x matches 37 vs total 677

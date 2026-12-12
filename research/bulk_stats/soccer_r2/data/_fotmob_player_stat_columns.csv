@@ -1,84 +1,84 @@
 column,stat_key_as_recorded,stat_title,first_group,value_type,player_rows_with_value
-rating_title,rating_title,FotMob rating,top_stats,double,196798
-minutes_played,minutes_played,Minutes played,top_stats,integer,213435
-saves,saves,Saves,top_stats,integer,13897
-saved_penalties_in_shootout,saved_penalties_in_shootout,Penalty shootout saves,top_stats,integer,34
-errors_led_to_shot,errors_led_to_shot,Errors led to shot,top_stats,integer,13897
-goals_conceded,goals_conceded,Goals conceded,top_stats,integer,13897
-expected_goals_on_target_faced,expected_goals_on_target_faced,xGOT faced,top_stats,double,13484
-goals_prevented,goals_prevented,Goals prevented,top_stats,double,13491
-shotmap,,Shotmap,top_stats,boolean,213435
-accurate_passes,accurate_passes,Accurate passes,top_stats,fractionWithPercentage,213435
-accurate_passes_total,accurate_passes,Accurate passes (total / denominator),top_stats,fractionWithPercentage,213435
-long_balls_accurate,long_balls_accurate,Accurate long balls,top_stats,fractionWithPercentage,150541
-long_balls_accurate_total,long_balls_accurate,Accurate long balls (total / denominator),top_stats,fractionWithPercentage,150541
-keeper_diving_save,keeper_diving_save,Diving save,top_stats,integer,13897
-saves_inside_box,saves_inside_box,Saves inside box,top_stats,integer,13897
-keeper_sweeper,keeper_sweeper,Acted as sweeper,top_stats,integer,13897
-punches,punches,Punches,top_stats,integer,13897
-player_throws,player_throws,Throws,top_stats,integer,13897
-keeper_high_claim,keeper_high_claim,High claim,top_stats,integer,13897
-recoveries,recoveries,Recoveries,top_stats,integer,213435
-clearances,clearances,Clearances,top_stats,integer,213435
-touches,touches,Touches,top_stats,integer,213435
-defensive_actions,defensive_actions,Defensive actions,top_stats,integer,213435
-duel_won,duel_won,Duels won,top_stats,integer,177736
-ground_duels_won,ground_duels_won,Ground duels won,top_stats,fractionWithPercentage,185660
-ground_duels_won_total,ground_duels_won,Ground duels won (total / denominator),top_stats,fractionWithPercentage,185660
-was_fouled,was_fouled,Was fouled,top_stats,integer,96584
-fouls,fouls,Fouls committed,top_stats,integer,213435
-tackles,matchstats.headers.tackles,Tackles,top_stats,integer,213435
-line_breaking_passes,line_breaking_passes,Line breaking passes,top_stats,integer,107014
-interceptions,interceptions,Interceptions,top_stats,integer,213435
-goals,goals,Goals,top_stats,integer,199547
-assists,assists,Assists,top_stats,integer,199603
-expected_goals,expected_goals,Expected goals (xG),top_stats,double,99048
-expected_goals_on_target_variant,expected_goals_on_target_variant,Expected goals on target (xGOT),top_stats,double,46406
-xg_and_xa,xg_and_xa,xG + xA,top_stats,double,164055
-total_shots,total_shots,Total shots,top_stats,integer,99182
-chances_created,chances_created,Chances created,top_stats,integer,200000
-ShotsOnTarget,ShotsOnTarget,Shots on target,top_stats,integer,99182
-ShotsOffTarget,ShotsOffTarget,Shots off target,top_stats,integer,99182
-shot_accuracy,shot_accuracy,Shot accuracy,top_stats,fractionWithPercentage,82898
-shot_accuracy_total,shot_accuracy,Shot accuracy (total / denominator),top_stats,fractionWithPercentage,82898
-touches_opp_box,touches_opp_box,Touches in opposition box,attack,integer,199538
-passes_into_final_third,passes_into_final_third,Passes into final third,attack,integer,170274
-dispossessed,dispossessed,Dispossessed,attack,integer,199538
-expected_goals_non_penalty,expected_goals_non_penalty,xG Non-penalty,attack,double,98619
-shot_blocks,shot_blocks,Blocks,defense,integer,199538
-headed_clearance,headed_clearance,Headed clearance,defense,integer,79677
-dribbled_past,dribbled_past,Dribbled past,defense,integer,199538
-aerials_won,aerials_won,Aerial duels won,duels,fractionWithPercentage,202634
-aerials_won_total,aerials_won,Aerial duels won (total / denominator),duels,fractionWithPercentage,202634
-duel_lost,duel_lost,Duels lost,duels,integer,176819
-expected_assists,expected_assists,Expected assists (xA),top_stats,double,148510
-accurate_crosses,accurate_crosses,Accurate crosses,attack,fractionWithPercentage,89588
-accurate_crosses_total,accurate_crosses,Accurate crosses (total / denominator),attack,fractionWithPercentage,89588
-blocked_shots,blocked_shots,Blocked shots,top_stats,integer,39001
-dribbles_succeeded,dribbles_succeeded,Successful dribbles,attack,fractionWithPercentage,99293
-dribbles_succeeded_total,dribbles_succeeded,Successful dribbles (total / denominator),attack,fractionWithPercentage,99293
-corners,corners,Corners,attack,integer,27639
-big_chance_missed_title,big_chance_missed_title,Big chances missed,attack,integer,17851
-Offsides,Offsides,Offsides,attack,integer,19276
-big_chance_created_team_title,big_chance_created_team_title,Big chances created,top_stats,integer,21364
-shots_woodwork,shots_woodwork,Hit woodwork,attack,integer,3333
-clearance_off_the_line,clearance_off_the_line,Clearance off the line,defense,integer,1335
-conceded_penalties,conceded_penalties,Conceded penalty,top_stats,integer,1949
-penalties_won,penalties_won,Penalties won,top_stats,integer,1436
-last_man_tackle,last_man_tackle,Last man tackle,defense,integer,2361
-errors_led_to_goal,errors_led_to_goal,Error led to goal,top_stats,integer,2613
-owngoal,owngoal,Own goal,top_stats,integer,598
-saved_penalties,saved_penalties,Saved penalties,top_stats,integer,314
-missed_penalty,missed_penalty,Missed penalty,top_stats,integer,437
-crosses,crosses,Crosses,top_stats,integer,3
-physical_metrics_topspeed,physical_metrics_topspeed,Top speed,top_stats,speed,24755
-physical_metrics_distance_covered,physical_metrics_distance_covered,Distance covered,top_stats,distance,24755
-physical_metrics_running,physical_metrics_running,Running,physical_metrics,distanceWithPercentage,24755
-physical_metrics_running_total,physical_metrics_running,Running (total / denominator),physical_metrics,distanceWithPercentage,24755
-physical_metrics_sprinting,physical_metrics_sprinting,Sprinting,physical_metrics,distanceWithPercentage,23682
-physical_metrics_sprinting_total,physical_metrics_sprinting,Sprinting (total / denominator),physical_metrics,distanceWithPercentage,23682
-physical_metrics_number_of_sprints,physical_metrics_number_of_sprints,Number of sprints,physical_metrics,integer,22706
-physical_metrics_walking,physical_metrics_walking,Walking,physical_metrics,distanceWithPercentage,8940
-physical_metrics_walking_total,physical_metrics_walking,Walking (total / denominator),physical_metrics,distanceWithPercentage,8940
-physical_metrics_jogging,physical_metrics_jogging,Jogging,physical_metrics,distanceWithPercentage,8940
-physical_metrics_jogging_total,physical_metrics_jogging,Jogging (total / denominator),physical_metrics,distanceWithPercentage,8940
+rating_title,rating_title,FotMob rating,top_stats,double,323595
+minutes_played,minutes_played,Minutes played,top_stats,integer,351197
+saved_penalties,saved_penalties,Saved penalties,top_stats,integer,532
+saves,saves,Saves,top_stats,integer,22919
+errors_led_to_shot,errors_led_to_shot,Errors led to shot,top_stats,integer,22918
+goals_conceded,goals_conceded,Goals conceded,top_stats,integer,22919
+expected_goals_on_target_faced,expected_goals_on_target_faced,xGOT faced,top_stats,double,22242
+goals_prevented,goals_prevented,Goals prevented,top_stats,double,21878
+shotmap,,Shotmap,top_stats,boolean,351197
+accurate_passes,accurate_passes,Accurate passes,top_stats,fractionWithPercentage,351197
+accurate_passes_total,accurate_passes,Accurate passes (total / denominator),top_stats,fractionWithPercentage,351197
+long_balls_accurate,long_balls_accurate,Accurate long balls,top_stats,fractionWithPercentage,248521
+long_balls_accurate_total,long_balls_accurate,Accurate long balls (total / denominator),top_stats,fractionWithPercentage,248521
+keeper_diving_save,keeper_diving_save,Diving save,top_stats,integer,22919
+saves_inside_box,saves_inside_box,Saves inside box,top_stats,integer,22919
+keeper_sweeper,keeper_sweeper,Acted as sweeper,top_stats,integer,22919
+punches,punches,Punches,top_stats,integer,22919
+player_throws,player_throws,Throws,top_stats,integer,22919
+keeper_high_claim,keeper_high_claim,High claim,top_stats,integer,22919
+recoveries,recoveries,Recoveries,top_stats,integer,351197
+clearances,clearances,Clearances,top_stats,integer,351197
+touches,touches,Touches,top_stats,integer,351197
+defensive_actions,defensive_actions,Defensive actions,top_stats,integer,351197
+was_fouled,was_fouled,Was fouled,top_stats,integer,159003
+fouls,fouls,Fouls committed,top_stats,integer,351197
+tackles,matchstats.headers.tackles,Tackles,top_stats,integer,351197
+passes_into_final_third,passes_into_final_third,Passes into final third,top_stats,integer,280302
+interceptions,interceptions,Interceptions,top_stats,integer,351197
+goals,goals,Goals,top_stats,integer,328288
+assists,assists,Assists,top_stats,integer,328377
+expected_assists,expected_assists,Expected assists (xA),top_stats,double,242749
+xg_and_xa,xg_and_xa,xG + xA,top_stats,double,268681
+chances_created,chances_created,Chances created,top_stats,integer,328970
+touches_opp_box,touches_opp_box,Touches in opposition box,attack,integer,328279
+dispossessed,dispossessed,Dispossessed,attack,integer,328279
+shot_blocks,shot_blocks,Blocks,defense,integer,328279
+dribbled_past,dribbled_past,Dribbled past,defense,integer,328279
+ground_duels_won,ground_duels_won,Ground duels won,duels,fractionWithPercentage,305366
+ground_duels_won_total,ground_duels_won,Ground duels won (total / denominator),duels,fractionWithPercentage,305366
+aerials_won,aerials_won,Aerial duels won,duels,fractionWithPercentage,333458
+aerials_won_total,aerials_won,Aerial duels won (total / denominator),duels,fractionWithPercentage,333458
+duel_won,duel_won,Duels won,duels,integer,292934
+duel_lost,duel_lost,Duels lost,duels,integer,291334
+headed_clearance,headed_clearance,Headed clearance,defense,integer,128482
+expected_goals,expected_goals,Expected goals (xG),top_stats,double,162103
+expected_goals_on_target_variant,expected_goals_on_target_variant,Expected goals on target (xGOT),top_stats,double,75726
+total_shots,total_shots,Total shots,top_stats,integer,161945
+ShotsOnTarget,ShotsOnTarget,Shots on target,top_stats,integer,161945
+ShotsOffTarget,ShotsOffTarget,Shots off target,top_stats,integer,161945
+shot_accuracy,shot_accuracy,Shot accuracy,top_stats,fractionWithPercentage,135189
+shot_accuracy_total,shot_accuracy,Shot accuracy (total / denominator),top_stats,fractionWithPercentage,135189
+big_chance_missed_title,big_chance_missed_title,Big chances missed,attack,integer,28740
+accurate_crosses,accurate_crosses,Accurate crosses,attack,fractionWithPercentage,147977
+accurate_crosses_total,accurate_crosses,Accurate crosses (total / denominator),attack,fractionWithPercentage,147977
+Offsides,Offsides,Offsides,attack,integer,31810
+expected_goals_non_penalty,expected_goals_non_penalty,xG Non-penalty,attack,double,161411
+dribbles_succeeded,dribbles_succeeded,Successful dribbles,attack,fractionWithPercentage,164518
+dribbles_succeeded_total,dribbles_succeeded,Successful dribbles (total / denominator),attack,fractionWithPercentage,164518
+conceded_penalties,conceded_penalties,Conceded penalty,top_stats,integer,3180
+big_chance_created_team_title,big_chance_created_team_title,Big chances created,top_stats,integer,34661
+blocked_shots,blocked_shots,Blocked shots,top_stats,integer,63880
+corners,corners,Corners,attack,integer,45479
+missed_penalty,missed_penalty,Missed penalty,top_stats,integer,707
+shots_woodwork,shots_woodwork,Hit woodwork,attack,integer,5519
+penalties_won,penalties_won,Penalties won,top_stats,integer,2372
+last_man_tackle,last_man_tackle,Last man tackle,defense,integer,3475
+errors_led_to_goal,errors_led_to_goal,Error led to goal,top_stats,integer,4057
+clearance_off_the_line,clearance_off_the_line,Clearance off the line,defense,integer,2161
+owngoal,owngoal,Own goal,top_stats,integer,969
+crosses,crosses,Crosses,top_stats,integer,6
+line_breaking_passes,line_breaking_passes,Line breaking passes,attack,integer,115014
+saved_penalties_in_shootout,saved_penalties_in_shootout,Penalty shootout saves,top_stats,integer,52
+physical_metrics_topspeed,physical_metrics_topspeed,Top speed,physical_metrics,speed,30581
+physical_metrics_distance_covered,physical_metrics_distance_covered,Distance covered,physical_metrics,distance,30581
+physical_metrics_walking,physical_metrics_walking,Walking,physical_metrics,distanceWithPercentage,14766
+physical_metrics_walking_total,physical_metrics_walking,Walking (total / denominator),physical_metrics,distanceWithPercentage,14766
+physical_metrics_jogging,physical_metrics_jogging,Jogging,physical_metrics,distanceWithPercentage,14766
+physical_metrics_jogging_total,physical_metrics_jogging,Jogging (total / denominator),physical_metrics,distanceWithPercentage,14766
+physical_metrics_running,physical_metrics_running,Running,physical_metrics,distanceWithPercentage,30581
+physical_metrics_running_total,physical_metrics_running,Running (total / denominator),physical_metrics,distanceWithPercentage,30581
+physical_metrics_sprinting,physical_metrics_sprinting,Sprinting,physical_metrics,distanceWithPercentage,29496
+physical_metrics_sprinting_total,physical_metrics_sprinting,Sprinting (total / denominator),physical_metrics,distanceWithPercentage,29496
+physical_metrics_number_of_sprints,physical_metrics_number_of_sprints,Number of sprints,physical_metrics,integer,28188

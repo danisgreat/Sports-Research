@@ -1,1 +1,8 @@
 en.wikipedia.org
+prod2.lnr.fr | 2026-12-12 | LNR terms of use (CGU s4.1) forbid automated access; no further requests
+top14.lnr.fr | 2026-12-12 | same LNR CGU
+www.lnr.fr | 2026-12-12 | same LNR CGU
+www.provincial.rugby | 2026-12-12 | challenge/CAPTCHA page; no retry, no bypass
+itsrugby.com | 2026-12-12 | HTTP 403; no retry, no bypass
+www.superrugby.co.nz | 2026-12-12 | challenge/CAPTCHA page; no retry, no bypass
+www.majorleague.rugby | 2026-12-12 | HTTP 403 on a guessed match URL; no retry, no bypass

@@ -1,0 +1,23 @@
+match_id,innings,batting_team,bowling_team,runs,wickets,legal_balls,overs,extras,byes,legbyes,wides,noballs,penalty,declared,forfeited,super_over,target_runs,target_overs,penalty_runs_pre,penalty_runs_post,source_member,archive_sha256
+1552539,1,Auckland Aces,Wellington Firebirds,297,10,483,80.3,52,30,8,1,13,0,0,0,0,,,,,1552539.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552539,2,Wellington Firebirds,Auckland Aces,98,10,170,28.2,16,4,9,0,3,0,0,0,0,,,,,1552539.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552539,3,Wellington Firebirds,Auckland Aces,197,10,346,57.4,6,0,1,0,5,0,0,0,0,,,,,1552539.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552540,1,Northern Districts,Canterbury,158,10,296,49.2,5,0,4,1,0,0,0,0,0,,,,,1552540.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552540,2,Canterbury,Northern Districts,285,10,423,70.3,21,1,15,1,4,0,0,0,0,,,,,1552540.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552540,3,Northern Districts,Canterbury,205,10,319,53.1,8,0,3,4,1,0,0,0,0,,,,,1552540.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552540,4,Canterbury,Northern Districts,82,3,103,17.1,9,5,1,0,3,0,0,0,0,,,,,1552540.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552541,1,Central Stags,Otago Volts,523,7,900,150.0,24,5,7,12,0,0,1,0,0,,,,,1552541.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552541,2,Otago Volts,Central Stags,117,10,279,46.3,14,0,7,0,7,0,0,0,0,,,,,1552541.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1552541,3,Otago Volts,Central Stags,153,10,269,44.5,10,6,0,1,3,0,0,0,0,,,,,1552541.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,1,Sharjah Warriorz,Abu Dhabi Knight Riders,183,5,120,20.0,12,0,3,9,0,0,0,0,0,,,,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,2,Abu Dhabi Knight Riders,Sharjah Warriorz,158,5,120,20.0,15,0,2,12,1,0,0,0,0,184,20,,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1561108,1,Canada,Italy,233,10,300,50.0,21,4,2,15,0,0,0,0,0,,,,,1561108.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1561108,2,Italy,Canada,234,4,280,46.4,5,0,1,4,0,0,0,0,0,234,50,,,1561108.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1561109,1,Uganda,Jersey,291,8,300,50.0,15,0,6,8,1,0,0,0,0,,,,,1561109.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1561109,2,Jersey,Uganda,259,10,295,49.1,15,2,6,7,0,0,0,0,0,292,50,,,1561109.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1564608,1,Pakistan,West Indies,135,7,120,20.0,7,1,0,6,0,0,0,0,0,,,,,1564608.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1564608,2,West Indies,Pakistan,136,4,103,17.1,7,0,3,3,1,0,0,0,0,136,20,,,1564608.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1564828,1,Singapore,Uzbekistan,230,4,120,20.0,32,5,3,17,7,0,0,0,0,,,,,1564828.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1564828,2,Uzbekistan,Singapore,111,7,120,20.0,7,0,2,4,1,0,0,0,0,231,20,,,1564828.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1565449,1,Thailand,Bahrain,86,7,96,16.0,11,0,2,9,0,0,0,0,0,,,,,1565449.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1565449,2,Bahrain,Thailand,87,4,82,13.4,11,6,4,1,0,0,0,0,0,87,16,,,1565449.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41

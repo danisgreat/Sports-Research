@@ -1,7 +1,7 @@
 source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,excluded_no_score_unplayed,note,excluded_postponed
 11v11,7265,0,124,0,7141,0.0,"date = match date as written on the page; matches without a score (not yet played) dropped; score = leading integer of the score cell (shoot-out score in brackets, e.g. 1 (3), ignored)",
 brasileirao,1520,0,0,0,1520,,date = date column of brasileirao_games.csv (no player appearance / minutes data in the source: goals and cards only),
-fotmob,6864,0,0,0,6864,,date = UTC date of kickoff_utc; matches not finished or cancelled would be dropped (none in table),
+fotmob,11322,0,0,0,11322,,date = UTC date of kickoff_utc; matches not finished or cancelled would be dropped (none in table),
 fox_soccer,2542,0,0,0,2541,,"date = games.csv date column (local date as written, not the UTC kickoff date); 1 non-final game(s) kept in the match table: 912648",
 futbol24,3051,0,0,0,3049,,date = date part of the page's kickoff timestamp (UTC offset +00:00); Postp. matches dropped; Walkover/Abandoned kept as recorded,2.0
 martj42,50092,0,0,43731,6361,,date = results date; the source has no season label (season_label = not_in_source); 1 duplicate date+home+away key(s) in results dropped; goalscorer file lists scorers for only some matches,

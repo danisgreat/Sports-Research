@@ -60,3 +60,9 @@ Checks (cricket/scripts/verify_extra_1212.py, log `cricket/data_verify_extra_121
 - Reported as recorded: the 17 innings with `penalty_runs` have 0 penalty extras in the ball-by-ball (so innings.runs excludes them).
 
 Rebuild: `cd cricket && python3 -I build.py raw/refresh_20261209/all_json_20261209.zip raw/refresh_20261209` (about 3.5 min); verify: `python3 -I scripts/verify_extra_1212.py raw/refresh_20261209/all_json_20261209.zip` (about 2 min). deliveries.csv.gz is 32.6 MB (under the 40 MB cap).
+
+## Gap fill (12 Dec 2026)
+Details: `GAPS_1212.md`. New files only, nothing existing changed.
+- `data_gap_1212/delta_20261212/data/*`: matches.csv-compatible tables for the 9 Cricsheet matches (dated <= 2026-12-09) that appeared in the 12 Dec 2026 archive and are not in `data/` (match ids 1552539-41, 1557466, 1561108-09, 1564608, 1564828, 1565449). 11 newer matches (10-11 Dec) are excluded by the cutoff. Player-level per-match rows: `player_match_batting/bowling/fielding.csv`, `match_players.csv` (keys match_id, innings, team, player_id). Verified: 22 innings totals, bowler runs, 20/20 random batting rows against raw JSON.
+- `data_gap_1212/cricsheet_stated_coverage.csv`, `cricsheet_missing_matches.csv` (matches Cricsheet knows it lacks: 598 in 2021..2026-12-09, of them 471 Syed Mushtaq Ali Trophy), `cricsheet_withheld_by_year.csv` (388 Afghanistan matches withheld by Cricsheet), `cricsheet_register_people_20261212.csv`, `cricsheet_register_names_20261212.csv`.
+- Not available from any permitted source: Ranji / Vijay Hazare / Duleep / other domestic scorecards, birthdate and batting style (cricketarchive, cricbuzz BLOCKED; espncricinfo RULES_UNKNOWN; cricmetric challenge page, host stopped).

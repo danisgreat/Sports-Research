@@ -1,2 +1,3 @@
 www.footballdatabase.eu
 en.wikipedia.org
+www.footballwebpages.co.uk | 2026-12-12 | challenge/CAPTCHA page (HTTP 200) at https://www.footballwebpages.co.uk/league-one/results-by-email (soccer_r2); no retry, no bypass

@@ -1,23 +1,23 @@
-verify fotmob [random sample]: 20 rows (seed 20261212) of 23138 output rows, columns compared: 72
-OK   competition=Eredivisie | season_label=2026/2027 | calendar_year=2026 | team=FC Groningen | player_name=Márk Csinger | source_player_id=1436365
-OK   competition=Europa League | season_label=2025/2026 | calendar_year=2026 | team=Viktoria Plzen | player_name=Adrian Zeljkovic | source_player_id=1439757
-OK   competition=Europa League | season_label=2025/2026 | calendar_year=2025 | team=Rangers | player_name=Youssef Chermiti | source_player_id=1356310
-OK   competition=Champions League | season_label=2026/2027 | calendar_year=2026 | team=Barcelona | player_name=Andreas Christensen | source_player_id=449232
-OK   competition=Championship | season_label=2026/2027 | calendar_year=2026 | team=Cardiff City | player_name=Joel Colwill | source_player_id=1405022
-OK   competition=World Cup | season_label=2026 | calendar_year=2026 | team=Côte d'Ivoire | player_name=Evann Guessand | source_player_id=1087966
-OK   competition=Série A | season_label=2025 | calendar_year=2025 | team=Cruzeiro | player_name=Kaua Prates | source_player_id=1750565
-OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=Portland Timbers | player_name=Kristoffer Velde | source_player_id=837731
-OK   competition=Série A | season_label=2025 | calendar_year=2025 | team=Fortaleza EC | player_name=Pablo | source_player_id=1261975
-OK   competition=Premier League | season_label=2025/2026 | calendar_year=2025 | team=Tottenham Hotspur | player_name=Randal Kolo Muani | source_player_id=823825
-OK   competition=Serie A | season_label=2026/2027 | calendar_year=2026 | team=Fiorentina | player_name=Viery | source_player_id=1501917
-OK   competition=Série A | season_label=2025 | calendar_year=2025 | team=Fluminense | player_name=Paulo Baya | source_player_id=1331904
-OK   competition=Bundesliga | season_label=2025/2026 | calendar_year=2026 | team=VfB Stuttgart | player_name=Angelo Stiller | source_player_id=1071186
-OK   competition=Champions League | season_label=2025/2026 | calendar_year=2026 | team=FC Bayern München | player_name=Luis Díaz | source_player_id=860914
-OK   competition=Championship | season_label=2025/2026 | calendar_year=2025 | team=Ipswich Town | player_name=Sammie Szmodics | source_player_id=491827
-OK   competition=LaLiga | season_label=2025/2026 | calendar_year=2026 | team=Rayo Vallecano | player_name=Randy Nteka | source_player_id=915264
-OK   competition=Ligue 1 | season_label=2025/2026 | calendar_year=2026 | team=Toulouse | player_name=Alexis Vossah | source_player_id=1791727
-OK   competition=Eredivisie | season_label=2025/2026 | calendar_year=2025 | team=AZ | player_name=Ibrahim Sadiq | source_player_id=887137
-OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=FC Dallas | player_name=Lalas Abubakar | source_player_id=825694
-OK   competition=LaLiga | season_label=2025/2026 | calendar_year=2026 | team=Celta de Vigo | player_name=Fer López | source_player_id=1573122
-cells compared: 1440, of which non-blank and non-zero in the output: 792
+verify fotmob [random sample]: 20 rows (seed 20261212) of 37273 output rows, columns compared: 72
+OK   competition=Europa League | season_label=2026/2027 | calendar_year=2026 | team=Lech Poznan | player_name=Leo Bengtsson | source_player_id=822402
+OK   competition=LaLiga | season_label=2025/2026 | calendar_year=2026 | team=Elche | player_name=Pedro Bigas | source_player_id=291635
+OK   competition=LaLiga | season_label=2024/2025 | calendar_year=2024 | team=Real Betis | player_name=Iker Losada | source_player_id=1082930
+OK   competition=Championship | season_label=2024/2025 | calendar_year=2024 | team=Oxford United | player_name=Ciaron Brown | source_player_id=816368
+OK   competition=Copa Libertadores | season_label=2025 | calendar_year=2025 | team=São Paulo | player_name=Juan Dinenno | source_player_id=486453
+OK   competition=Serie A | season_label=2024/2025 | calendar_year=2025 | team=Venezia | player_name=Marin Sverko | source_player_id=782703
+OK   competition=Série A | season_label=2026 | calendar_year=2026 | team=Atlético-MG | player_name=Maycon | source_player_id=732294
+OK   competition=Bundesliga | season_label=2025/2026 | calendar_year=2025 | team=VfB Stuttgart | player_name=Ramon Hendriks | source_player_id=1125187
+OK   competition=Champions League | season_label=2026/2027 | calendar_year=2026 | team=Slovan Bratislava | player_name=Peter Pokorný | source_player_id=951951
+OK   competition=Championship | season_label=2025/2026 | calendar_year=2026 | team=Coventry City | player_name=Liam Kitching | source_player_id=914399
+OK   competition=Ligue 1 | season_label=2024/2025 | calendar_year=2024 | team=Lille | player_name=Ismaily | source_player_id=185949
+OK   competition=Premier League | season_label=2025/2026 | calendar_year=2026 | team=Burnley | player_name=Lucas Pires | source_player_id=1291325
+OK   competition=Europa League | season_label=2024/2025 | calendar_year=2025 | team=AZ | player_name=Kees Smit | source_player_id=1417581
+OK   competition=Serie A | season_label=2024/2025 | calendar_year=2025 | team=Verona | player_name=Pawel Dawidowicz | source_player_id=406505
+OK   competition=Ligue 1 | season_label=2024/2025 | calendar_year=2025 | team=Paris Saint-Germain | player_name=Marco Asensio | source_player_id=498033
+OK   competition=LaLiga | season_label=2024/2025 | calendar_year=2025 | team=Atlético de Madrid | player_name=Alexander Sørloth | source_player_id=440330
+OK   competition=Championship | season_label=2024/2025 | calendar_year=2024 | team=Leeds United | player_name=Pascal Struijk | source_player_id=796974
+OK   competition=Serie A | season_label=2025/2026 | calendar_year=2026 | team=Juventus | player_name=Edon Zhegrova | source_player_id=862616
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=New England Revolution | player_name=Joshua Wynder | source_player_id=1252908
+OK   competition=Série A | season_label=2026 | calendar_year=2026 | team=Botafogo | player_name=Danilo | source_player_id=931862
+cells compared: 1440, of which non-blank and non-zero in the output: 814
 RESULT fotmob [random]: 20/20 rows equal

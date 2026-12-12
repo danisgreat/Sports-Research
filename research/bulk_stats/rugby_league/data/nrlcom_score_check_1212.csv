@@ -1,0 +1,7 @@
+competition,season,nrl_match_id,rlp_match_id,round,home_team,away_team,side,nrlcom_score,player_points_sum,rlp_score,rlp_equals_player_points,source_url,sources
+NRL,2021,20211110780,45082,Round 7,Melbourne Storm,Warriors,home,0,42,42,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-7/storm-v-warriors/data,nrl.com JSON + Rugby League Project (both original)
+NRL,2021,20211110780,45082,Round 7,Melbourne Storm,Warriors,away,0,20,20,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-7/storm-v-warriors/data,nrl.com JSON + Rugby League Project (both original)
+NRL,2021,20211111340,45126,Round 13,Newcastle Knights,Parramatta Eels,home,0,4,4,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-13/knights-v-eels/data,nrl.com JSON + Rugby League Project (both original)
+NRL,2021,20211111340,45126,Round 13,Newcastle Knights,Parramatta Eels,away,0,40,40,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-13/knights-v-eels/data,nrl.com JSON + Rugby League Project (both original)
+NRL,2021,20211111930,45165,Round 19,North Queensland Cowboys,Melbourne Storm,home,0,16,16,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-19/cowboys-v-storm/data,nrl.com JSON + Rugby League Project (both original)
+NRL,2021,20211111930,45165,Round 19,North Queensland Cowboys,Melbourne Storm,away,0,20,20,yes,https://www.nrl.com/draw/nrl-premiership/2021/round-19/cowboys-v-storm/data,nrl.com JSON + Rugby League Project (both original)

@@ -1,0 +1,81 @@
+match_id,innings,team,player,player_id,catches,stumpings,run_outs
+1552539,1,Wellington Firebirds,CR McLachlan,10da9f8b,4,0,0
+1552539,1,Wellington Firebirds,NA Greenwood,7ca68967,3,0,0
+1552539,1,Wellington Firebirds,RD Tsourgas,a2c7b2b8,1,0,0
+1552539,1,Wellington Firebirds,OT Jackson,213c1054,1,0,0
+1552539,1,Wellington Firebirds,TB Robinson,5d664346,1,0,0
+1552539,2,Auckland Aces,CD Fletcher,4af9f5d4,2,0,0
+1552539,2,Auckland Aces,SM Solia,fd9f43bb,1,0,0
+1552539,2,Auckland Aces,LD Watson,2ee7206c,2,0,0
+1552539,2,Auckland Aces,LN Stackpole,66c59019,1,0,1
+1552539,3,Auckland Aces,DN Phillips,be0c9f5b,2,0,0
+1552539,3,Auckland Aces,CD Fletcher,4af9f5d4,2,0,0
+1552539,3,Auckland Aces,SM Solia,fd9f43bb,2,0,0
+1552539,3,Auckland Aces,Samrath Singh,3a99939d,1,0,0
+1552540,1,Canterbury,RA Mariu,6d816d13,2,0,0
+1552540,1,Canterbury,MJ Hay,732f711b,2,0,0
+1552540,1,Canterbury,MWT Boyle,b42d5053,2,0,0
+1552540,1,Canterbury,SJG Janett,b2586dbb,1,0,0
+1552540,2,Northern Districts,NF Kelly,97f437ed,2,0,0
+1552540,2,Northern Districts,BJ Pomare,0398f255,1,0,0
+1552540,2,Northern Districts,RR O'Donnell,2742086d,2,0,0
+1552540,2,Northern Districts,ZN Gibson,eec5fe00,1,0,0
+1552540,2,Northern Districts,SC Kuggeleijn,fef92afc,1,0,0
+1552540,2,Northern Districts,HR Cooper,99528b4b,1,0,0
+1552540,3,Canterbury,MJ Hay,732f711b,1,0,0
+1552540,3,Canterbury,MWT Boyle,b42d5053,3,0,0
+1552540,3,Canterbury,LJ Carter,dfb51f40,1,0,0
+1552540,3,Canterbury,AW McKenzie,b53136ce,1,0,0
+1552540,3,Canterbury,CT Cameron,5945b15b,1,0,0
+1552540,4,Northern Districts,BJ Pomare,0398f255,1,1,0
+1552540,4,Northern Districts,JF Carter,125fa4de,1,0,0
+1552541,1,Otago Volts,MW Chu,ef9f75f8,3,0,0
+1552541,1,Otago Volts,TM Johnson,917f66da,1,0,0
+1552541,1,Otago Volts,BNJ Lockrose,aa8914ad,1,0,0
+1552541,2,Central Stags,TC Bruce,f92c9151,1,0,0
+1552541,2,Central Stags,D Cleaver,e3a949be,3,0,0
+1552541,2,Central Stags,AY Patel,fbd4f01f,1,0,0
+1552541,2,Central Stags,TJ Bettelheim,5a27f465,1,0,0
+1552541,3,Central Stags,D Cleaver,e3a949be,2,0,0
+1552541,3,Central Stags,JA Clarkson,bed90114,1,0,0
+1552541,3,Central Stags,RL Toole,2fef3b0c,2,0,0
+1557466,1,Abu Dhabi Knight Riders,Amshi de Silva,dbe38f35,2,0,0
+1557466,1,Abu Dhabi Knight Riders,C Munro,af2c687b,1,0,0
+1557466,2,Sharjah Warriorz,C Overton,e9987a94,1,0,0
+1557466,2,Sharjah Warriorz,Luqman Faisal,827d47e7,1,0,0
+1557466,2,Sharjah Warriorz,BJ McMullen,436c763a,1,0,0
+1557466,2,Sharjah Warriorz,Farhan Khan,617040e4,1,0,0
+1561108,1,Italy,G Stewart,a77472dc,1,0,0
+1561108,1,Italy,Rakibul Hasan,b75b7b09,1,0,0
+1561108,1,Italy,WL Madsen,86e0f3f0,1,0,0
+1561108,1,Italy,CJPF Kalugamage,31c04b7b,2,0,0
+1561108,1,Italy,Zain Ali,cccac242,1,0,0
+1561108,1,Italy,JT Smuts,42172c3c,1,0,0
+1561108,2,Canada,Ali Nadeem,02802468,1,0,0
+1561109,1,Jersey,ZM Tribe,96fe3e9f,2,0,0
+1561109,1,Jersey,JE Dunford,89a7dd4a,2,0,0
+1561109,1,Jersey,J Sumerauer,0b581ed6,1,0,0
+1561109,2,Uganda,K Waiswa,a3a275ec,1,0,0
+1561109,2,Uganda,J Baguma,8b46fc4f,1,0,0
+1561109,2,Uganda,Raghav Dhawan,ac64c2ef,1,0,0
+1561109,2,Uganda,Olipa Gerald,ccd6b379,1,0,0
+1561109,2,Uganda,AR Ramjani,30d8136b,1,0,0
+1561109,2,Uganda,R Obuya,6bc04a3e,1,0,0
+1564608,1,West Indies,J Glasgow,a2632c7c,2,0,0
+1564608,1,West Indies,K Ramharack,321c980e,1,0,0
+1564608,1,West Indies,CA Henry,75820733,1,0,0
+1564608,2,Pakistan,Umm-e-Hani,6ee11109,1,0,0
+1564608,2,Pakistan,Najiha Alvi,faef39c1,0,2,0
+1564828,1,Uzbekistan,Sayed Mansoor,c81b29f9,1,0,0
+1564828,1,Uzbekistan,A Musaev,19a51d59,1,0,0
+1564828,1,Uzbekistan,A Khasanov,c266599c,1,0,0
+1564828,2,Singapore,K Sathish,1cad1601,1,0,0
+1564828,2,Singapore,RR Naik,f456ad17,0,0,1
+1564828,2,Singapore,A Vuthandam,5535118a,0,0,1
+1564828,2,Singapore,KB Zandani,ee3265bb,0,0,1
+1565449,1,Bahrain,Sohail Ahmed,4db71b2e,2,0,0
+1565449,1,Bahrain,Asif Shaikh,231daa19,3,0,0
+1565449,1,Bahrain,P Kurup,50ceaef6,0,0,1
+1565449,1,Bahrain,Abdul Majid,384cebed,0,0,1
+1565449,2,Thailand,P Jirapatananukul,f52961ea,1,0,0
+1565449,2,Thailand,P Suanchuai,e6948355,1,0,0

@@ -4,17 +4,17 @@ name->id map rows 294635 rows where (match,name) maps to >1 id: 0 ; rows with bl
 non-boundary-4 flags 623 deliveries with substitute fielders 1847
 no-ball unit per match: from own single-type balls 8427 ; from competition-year fallback 4745 ; default 1 91
 no-ball unit distribution over matches {1: 11178, 2: 2084, 5: 1}
-  streamed rows 598,355  t=6s
-  streamed rows 1,199,756  t=8s
-  streamed rows 1,799,931  t=9s
-  streamed rows 2,399,780  t=10s
-  streamed rows 2,999,972  t=12s
-  streamed rows 3,598,702  t=13s
-  streamed rows 4,199,941  t=14s
-  streamed rows 4,799,801  t=16s
-  streamed rows 5,399,850  t=17s
-  streamed rows 5,833,046  t=18s
-deliveries processed 5833365 in 18 s; {'rows_excluded_match': 0, 'unmapped_fielders': 0, 'sub_fielder_credits_skipped': 1847, 'ambiguous_fielder_wickets': 0, 'multi_wicket_deliveries': 13, 'extras_unsplit': 0}
+  streamed rows 598,355  t=12s
+  streamed rows 1,199,756  t=14s
+  streamed rows 1,799,931  t=16s
+  streamed rows 2,399,780  t=18s
+  streamed rows 2,999,972  t=19s
+  streamed rows 3,598,702  t=21s
+  streamed rows 4,199,941  t=22s
+  streamed rows 4,799,801  t=24s
+  streamed rows 5,399,850  t=25s
+  streamed rows 5,833,046  t=26s
+deliveries processed 5833365 in 26 s; {'rows_excluded_match': 0, 'unmapped_fielders': 0, 'sub_fielder_credits_skipped': 1847, 'ambiguous_fielder_wickets': 0, 'multi_wicket_deliveries': 13, 'extras_unsplit': 0}
 innings with ball data 28732 max partial rows per innings key (must be 1): 1
 names with no id in map (fallback key = name): {'bat': 0, 'bowl': 0, 'fld': 0}
 players listed for two teams in one match (match_players): 0
@@ -22,4 +22,4 @@ team in ball data differs from match_players team (player-innings rows): {'bat':
 player-match appearances 293071 (of which not in match_players: 0 )
 player-match rows 293071 matches 13263 matches without any deliveries 0
 FINAL rows 69683 players (ids) 10530 rows with no source id 0 years [np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)]
-done in 50 s
+done in 57 s
