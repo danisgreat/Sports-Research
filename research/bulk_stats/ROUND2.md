@@ -214,3 +214,19 @@ Taken at about 13:15 UTC. Header scans (price, odds, spread, ticket, fantasy, pr
 ## Update of 12 December 2026 (eleventh snapshot; the nine held-back tables committed)
 
 At the owner's request the nine tables held back on 10 December (about 530 MB, none over 82 MB) are now in git, in two pushes: college football plays (2 files) and NHL mirror plays (2 files), then sportsdataverse basketball (5 files). Header scans: no price, odds, spread, ticket, fantasy, prediction or betting columns; no secrets. `HELD_BACK.md` now says nothing is held back. No other change.
+
+## Update of 12 December 2026 (twelfth snapshot; extra fields from raw files)
+
+At the owner's request, fields present in the saved raw files but missing from the tables were added, checked against the source (20 random rows per new table re-read from raw; internal sums; cross-table equality) and recorded in each folder's README under "Extra fields (12 Dec 2026)".
+- **Soccer:** FotMob (25 new match columns, 7 new tables incl. momentum series, attacking zones, referee stats, team form), StatsBomb (managers, flattened event details, shot freeze frames, tactics, 360 visible area), futbol24 (commentary 244,296 rows, dominance, league tables, listings), Fox soccer (formation players, plays), SkillCorner and Brasileirao extras, 11v11 Europa League, World Cup, Euro and Copa America pages (1,219 matches; the old parser misses 142 own goals, listed in a side table).
+- **Basketball:** G League starters/bench, series and broadcasters; ACB per-period box lines; NBL fancrew plays and shots (2026-27); B.League and FIBA game lists; Wikipedia extra fields and 2,063 games of other competitions; Fox NBA play ids and scores at play; sportsdataverse tables re-split under 37 MB.
+- **Ice hockey:** NHL shift changes (3.4 M rows); DEL (13 tables, previously untabled); SHL standings and series; Liiga penalties, goalkeeper events, period stats and tracking; CHL series scores; Fox NHL extras.
+- **Baseball:** statsapi extras (game_extra 107 columns, runner movements, actions, boxscore info, rosters), Retrosheet comments and adjustments, standings records, NPB schedule results (5,465), Fox MLB extras.
+- **American football:** cfbfastR extra play fields (939,726 plays; the 2026 mirror was re-downloaded on 12 December so college football tables were rebuilt: 3,110 more plays), CFL (nine tables), NFL game extras and broadcast metadata, Fox NFL top performers and notes.
+- **Tennis:** TML database, Match Charting Project (CC BY-NC-SA 4.0; 14 stat tables and 1.5 M points), slam day feeds, WTA tournament winners, TennisExplorer player records, titles, injuries and season matches.
+- **AFL:** AFL Tables (1,280 games: player stats, scoring progression, umpires, Brownlow, crowds). **Rugby league:** NRL.com line-ups, officials, timeline, team scoring.
+- **Cricket and rugby union:** Cricsheet powerplays, reviews, replacements, flags and match fields; rugby game, team, event, commentary and substitution extras; rugby_r2 Wikipedia standings and match boxes.
+- **Cutoff:** Fox NHL (24 games), Fox NFL (2 games, 8 official rows) and Fox NBA (34 games) rows dated after 9 December removed.
+- **Flags:** source-printed model values kept as recorded and labelled in READMEs (Liiga expected_goals_*, DEL xgf/xga, statsapi expectedRecords, FotMob momentum "xT"); drop them if model values are unwanted. Known source discrepancies are listed in each README.
+- **Not committed (size):** about 750 MB in `HELD_BACK.md`.
+- **Gaps with no permitted source and stopped hosts:** unchanged.

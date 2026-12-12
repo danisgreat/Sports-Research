@@ -129,3 +129,23 @@ Re-running skips every URL already in RECEIPTS.csv.
 
 ## Refresh, 10 Dec 2026
 See rugby_r2/README.md (same refresh and parse run). Last played game saved: Premiership and Top 14 2026-12-06, URC 2026-12-05 (union); rugby league seasons ended by 2026-11-21. COVERAGE_TARGETS.csv regenerated 2026-12-10. en.wikipedia.org is a stopped host.
+
+
+## Extra fields (12 Dec 2026)
+Walked every saved RugbyPass match page (3,921 pages in RECEIPTS; all raw files are on disk) and listed the key paths of the embedded `game` and `stats` objects, then added the factual objects the tables did not yet hold. New tables only: games.csv, player_game_stats.csv, team_game_stats.csv, scoring_events.csv are byte-identical to the pre-change copies in `data_prev_extra_1212/`. `parse_rugbypass.py` now also applies a kickoff cutoff of 2026-12-09 (no effect here: last kickoff 2026-12-06). New tables carry `source_url` + `source_sha256` (hash of the saved page, from RECEIPTS.csv) on every row; tables over 20,000 rows are gzipped.
+
+| table | rows | what |
+|---|---|---|
+| data/games_extra.csv | 3,472 | per game: round_type_id, status_code, comp_rp_id, has_team_sheets |
+| data/team_game_extra.csv | 6,944 | per team per game: World Rugby id (`team_wr_id`), RugbyPass ids, team gender code, card totals from the page's card summary, minutes and % of the game in the lead, points in the last 10 minutes, average ruck speed (unit not stated by the source) |
+| data/key_events.csv.gz | 47,143 | the match timeline: try-with-conversion, try, penalty goal, drop goal, penalty try, yellow and red cards, start / half time / full time rows; player, minute, running score after the event and conversion player/minute/score |
+| data/sinbin_ends.csv | 3,567 | sin-bin end events: player, team, minute, period, score at the time |
+| data/substitutions.csv.gz | 59,373 | who replaced whom: player off/on (+ids), minute, second, period |
+| data/commentary.csv.gz | 139,158 | the page's text commentary: minute, label, text, event flags (try, penalty try, penalty goal, conversion, drop goal, yellow, red); it records missed kicks (conversions, penalty goals, drop goals) that the scoring_events table (successful events only) cannot hold |
+| data/player_game_extra.csv | 92 | separate shirt number where a team sheet gives one (equals the jersey in all 92) |
+
+Skipped and why: fan-vote fields `winVotes`, `voteHomeWin`, `voteAwayWin`, `userVoted*` and the `enableExpert`/expert screens (polls / prediction UI, banned); league `standings`, `headToHead`, `teamsForm`, `relatedGames` (snapshots built from other games, with rankings points, not stats of this match); `keyPlayers` (a selection of the player stats already tabled); `attackRadar`/`defenceRadar` (values already in team_game_stats; the radar scale is the site's own index); per-player `carries_per_minute`, `tackles_per_minute` (rates, derived) and `last_try` (a flag derivable from events); `pointsFlow.wormData` minute-by-minute scores and `diff` (interpolated copy of the running scores in key_events); possession / territory `bars` + `percents` arrays (segment definition not stated and values do not sum consistently); `lastPenalties` (only the last few events, meaning unclear); `time` (a kick-off clock time in a US zone, not the venue's), team/competition logos and colours, player photos, menu/UI keys. Season-list JSON (`_season_list_index.csv`) already holds its fields except the Opta team id `oid`, not added.
+
+Checks (scripts/verify_extra_1212.py, log data/verify_extra_1212.log): same game ids in games_extra and games.csv; key_events full-time score equals games.csv score in 3,382 of 3,392 games that have a full-time row (80 games have none), and the newest event's running score equals the final score in 3,369 of 3,392 games (the others are incomplete event lists on the source, as already noted for scoring_events); card summary equals team_game_stats yellow cards in 6,617 of 6,850 team rows and red cards in 6,828 (the page's two card figures disagree in the rest, as recorded); substitution rows equal sub-on events in 6,780 of 6,782 game-sides (59,373 vs 59,371 rows); 18 substitution rows lack a player id on the page; sin-bin ends never exceed yellow cards in 2,102 of 2,184 games with sin-bin ends (cards in the rest are not followed by a recorded end); commentary try messages equal the team try totals in 3,404 of 3,425 games; 20/20 random rows per table re-read from the raw page agree.
+
+Note: data/player_game_stats.csv (existing table) is 40.33 MB (just above 40 MB decimal); it was not changed. Rebuild: `cd rugby_union && python3 -I scripts/parse_rugbypass.py` (about 1.5 min), `python3 -I scripts/verify_extra_1212.py`.

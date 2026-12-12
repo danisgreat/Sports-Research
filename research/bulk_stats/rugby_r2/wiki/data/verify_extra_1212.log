@@ -1,0 +1,11 @@
+rows: union_standings 677 union_top_scorers 615 union_match_boxes 2794
+provenance blank (source_url / retrieved_at / source_sha256): 0
+standings: Pld = W+D+L in 677/677 rows; PD = PF-PA in 677/677 rows; examples of Pld mismatch (as recorded): []
+standings rows for 2026 / 2026-27 articles (in-progress or just-ended snapshots as at retrieved_at): 137
+top scorers: Super Rugby/NPC 'Details' (tries, conversions, penalties, drop goals) reproduce the stated points in 73/80 rows
+match boxes: points rebuilt from the scorers text (5T+2C+3P+3D) equal the stated score in 1387/1818 boxes whose conversions are listed as (made/attempted) (informational; box lists vary)
+match boxes with attendance text: 1822 ; numeric: 1769 ; with referee: 2372 ; with stadium: 2643
+boxes with a parsed ISO date: 2303 ; latest parsed date: 2026-12-06 (cutoff 2026-12-09); boxes with empty score: 0
+spot check union_standings: 20/20 random rows re-found in the raw HTML; e.g. 3 Leicester Tigers (10) 4 2 0 2 134 149 − 15 20 21 3 0 11 Away Champions Cup round of 16
+spot check union_top_scorers: 20/20 random rows re-found in the raw HTML; e.g. 4 Filipo Daugunu Reds 4 0.50
+spot check union_match_boxes: 20/20 random rows re-found in the raw HTML; e.g. found box id=

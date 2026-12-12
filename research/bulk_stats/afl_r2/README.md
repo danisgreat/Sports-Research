@@ -68,3 +68,26 @@ Checks and gaps:
 - aflapi rows per comp season equal each page's numEntries for all 66 comp-season pages (65 with matches; WAFL 2026 lists 0) and the counts in aflapi.log. Status: 5,937 CONCLUDED, 41 CANCELLED, 30 SCHEDULED, 21 PLACEHOLDER, 17 POSTPONED (mostly 2021 VFL and NAB League, COVID). The 96 2021 WAFL matches are CONCLUDED but carry no score. No SANFL 2021 and no WAFL 2026 matches in the feed.
 - WAFL: all 96 games on the 2026 fixtures page saved and parsed, all completed. The page's quarter behinds (e.g. home_4_behinds) can exceed the team-total behinds (rushed behinds are not credited to players); both kept as given. form, head2head, averages, past_matches, live_statistics were empty on every page and are not written.
 - Squiggle vs aflapi AFL Premiership: per-season counts equal (207, 207, 216, 216, 216, 218). 1,275 of 1,280 games match on UTC start and both totals. 4 have equal scores but different start times (2024 R24 Richmond v Gold Coast, Hawthorn v North Melbourne, Brisbane v Essendon; 2025 R23 Fremantle v Brisbane). 1 score differs: 2026 R24 Essendon v Port Adelaide, Squiggle Port Adelaide 16.8 (104), aflapi 16.9 (105).
+
+## Extra fields (12 Dec 2026)
+Raw-only fields found in the saved files and added as NEW tables (existing tables untouched; copy of the earlier data/ files in `data_prev_extra_1212/`). Extraction only: values as printed by the source, no derived stats. Script: `scripts/extract_afltables.py` (about 25-45 s; `--games-only` skips the season pages). Rebuild: `cd afl_r2 && python3 -I scripts/extract_afltables.py`.
+Source: AFL Tables (afltables.com) game pages 2021-2026 (1,280 games) and season pages (season, all-players totals, team pages, Brownlow, crowds), read from `raw/afltables.com_afl_*` with source_url / source_file / retrieved_at taken from RECEIPTS.csv on every row.
+
+| table | rows | content |
+|---|---:|---|
+| afltables_games | 1,280 | one row per game: date, round, venue, attendance (blank for 37 games where the page prints none), final and per-quarter cumulative goals/behinds/totals, quarter margins text, umpires text, rushed behinds, biggest lead text, game time, previous/next game code |
+| afltables_team_quarters | 10,240 | team x quarter cumulative goals, behinds, score |
+| afltables_umpires | 3,840 | game umpires as listed |
+| afltables_player_stats (.gz) | 58,880 | 23 match statistics per player-game (KI MK HB DI GL BH HO TK RB IF CL CG FF FA BR CP UP CM MI 1% BO GA, %P, sub on/off flag from the arrows) |
+| afltables_team_totals | 7,379 | Totals / Opposition / Rushed rows of each game page (301 team-games have no Rushed row, as printed) |
+| afltables_player_details (.gz) | 58,880 | player page text: age, career games, team games, career goals (text, "←" kept as printed) |
+| afltables_scoring_progression (.gz) | 59,013 | every scoring event with running score |
+| afltables_season_games | 1,280 | season page game list (round, date, teams, scores, venue, crowd) |
+| afltables_crowds, afltables_crowds_other_tables | 108 / 557 | crowd tables |
+| afltables_brownlow, afltables_brownlow_rbr_votes | 1,175 / 3,672 | Brownlow totals and round-by-round votes |
+| afltables_season_player_totals (.gz) | 8,032 | team-page and all-player tables (table_kind column: team_players_totals / all_players_totals / all_players_averages) |
+| afltables_season_team_totals | 228 | team totals by season |
+| afltables_team_game_stats | 2,560 | for/against game-by-game team statistics (the two page tables per team merged by game code) |
+Skipped (not stats / banned): aflapi ticket_link, travel_link, k2k_link, sold_out, free_entry; Squiggle tips and any prediction field; round bye lists are already in the text columns of aflapi.
+Checks (all printed or re-run in the scratch checks): player stat sums = Totals row for all 22 columns over 2,560 team-games (behinds: players + rushed = Totals = final), Opposition = other team's Totals (2,560, 0 differences), goals x 6 + behinds = total, scoring progression ends at the final score (1,280/1,280) and at each quarter score (7,680, 0 differences), team_game_stats 'for' = player sums (2,560), season page vs game pages (1,280, 0 differences), Brownlow total = sum of round votes (1,175), season player totals = sum of game pages for GM, kicks, marks, handballs, disposals, goals, behinds, tackles, clearances (4,016, 0 differences), crowd totals = sum of per-game attendance (108). Cross-source: 1,279 of 1,280 games agree with Squiggle on date and both totals; the exception is 2026 R24 Essendon v Port Adelaide (AFL Tables 95-105 = aflapi 105; Squiggle has Port 104, kept as recorded). Hand spot-check of 20 random rows per table against the raw HTML: player_stats 20/20, games 20/20, player_details 20/20, scoring_progression 19/20 (the miss was a checker bug, row verified by hand).
+All files are under 2.2 MB.

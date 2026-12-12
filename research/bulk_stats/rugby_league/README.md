@@ -132,3 +132,20 @@ Gaps and checks:
 - Position and shirt number are only in the home list markup (the page draws each row label once); away rows have list_order only.
 - The per-player table is partial on the site: rows per match average 14 (2021), 17 (2022), 20.5 (2023), 23 (2024), 29 (2025), 33 (2026) out of 34 players; 18 matches have an empty table for both sides and 22 more for one side. Checked: rows written = `<tr>` rows in the saved tables.
 - No events: 133780, 133856, 133857, 221365 (221365 is shown 0-48 with venue "CANCELLED"). Card events name only the team in 706 of 715. Half-time score missing on 136 pages; venue missing on 201481, 221355. No attendance or referee on the pages.
+
+## Extra fields (12 Dec 2026)
+NRL.com FullTime match JSON (1,559 matches) fields that parse_nrlcom.py did not table, added as NEW tables by `scripts/extract_rl_extra.py` (about 10 s). Rebuild: `cd rugby_league && python3 -I scripts/extract_rl_extra.py`. Earlier files are copied in `data_prev_extra_1212/`; existing tables untouched. Every row has rlp_match_id (from nrlcom_matches.csv) and source_url / source_file / retrieved_at. Values as recorded, nothing derived.
+
+| table | rows | content |
+|---|---:|---|
+| nrlcom_timeline_extra (.gz) | 113,800 | timeline events not kept in nrlcom_timeline (event types outside EVENT_KEEP, plus description and off-player id of kept types) |
+| nrlcom_officials | 7,921 | match officials and head coaches with profile ids |
+| nrlcom_top_performers | 4,631 | the match page 'top performers' lists as printed (the 'Most Fantasy Points' lists, 1,559 rows, are dropped as banned) |
+| nrlcom_lineups | 56,491 | per-player lineup entries (position number, interchange flags, jersey, off-player) |
+| nrlcom_position_groups | 29,887 | positional groups of the lineups |
+| nrlcom_team_scoring | 11,601 | scoring made counts as printed per team (tries, conversions, penalty goals, field goals, points) |
+| nrlcom_team_stat_flags (.gz) | 98,776 | the isLeader flag and ordering of each team statistic (row count = 2 x raw stat count) |
+| nrlcom_player_stat_definitions | 56 | stat key, title, group (Fantasy group skipped) |
+| nrlcom_match_extra | 1,559 | remaining match-level fields |
+Skipped: fantasyPointsTotal and the Fantasy stat group (banned), images and URLs of media. Super League pages carry no referee/attendance/weather in the saved files, so nothing was added there; Rugby League Project match pages are already fully covered by games.csv.
+Checks: made counts to points = final score for 3,118/3,118 team-matches; summary counts vs made counts (tries/conversions): 6,084 compared, 15 differ in the source (kept as recorded); top performers vs player stats (tackles, run metres, line breaks): 9,262 compared, 0 differences; every lineup player is in the player stats table; interchange off-player on the same side: 27,001, 0 differences; timeline event counts equal the earlier raw counts; hand spot-check 20 random rows each for timeline_extra, officials, top_performers, team_stat_flags: 20/20. isLeader is on the lower value in 14,159 of 49,388 rows because lower-is-better statistics exist (as recorded). Largest new file 2.7 MB.

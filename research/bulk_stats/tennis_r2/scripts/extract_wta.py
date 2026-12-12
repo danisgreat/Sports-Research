@@ -8,6 +8,9 @@ Writes (tennis_r2/data/):
   wta_tournaments.csv     one row per tournament (group id, year, start date) from the list pages + match-list headers
   wta_matches.csv.gz      one row per match in every /tennis/tournaments/{id}/{year}/matches file
   wta_match_stats.csv.gz  one row per match x side (A/B) x set; set_num 0 = whole match, as the API gives it
+  wta_tournament_winners.csv   (added 12 Dec 2026) long form of tournaments[].winners: one row per winner player (singles, or each
+                               doubles partner) with player id, first/last/full name, country code, date of birth, seed as printed
+                               (announcements.draws/players exist on every tournament object but are null in all 3,891 rows: no table)
 Values are as recorded (snake_case names). Not kept: BinPacketBase64 (opaque live-scoring packet). Cutoff 2026-12-09.
 Usage: python3 -I scripts/extract_wta.py
 """
@@ -171,6 +174,43 @@ def main():
             source_url=r["url"], retrieved_at=r["retrieved_at"]))
     trows.sort(key=lambda x: (str(x["year"]), str(x["start_date"]), str(x["tournament_group_id"])))
     write_csv("wta_tournaments", tfields, trows, gz=False)
+
+    # ---- tournament winners (long) and tournament extras (added 12 Dec 2026)
+    wfields = ["tournament_group_id", "year", "event", "winner_no", "player_id", "first_name", "last_name", "full_name",
+               "country_code", "date_of_birth", "seed", "source_url", "retrieved_at"]
+    wrows, xrows, xkeys = [], [], set()
+    known_t = {"tournamentGroup", "year", "title", "startDate", "endDate", "surface", "inOutdoor", "city", "country", "singlesDrawSize",
+               "doublesDrawSize", "prizeMoney", "prizeMoneyCurrency", "liveScoringId", "level", "status", "winners"}
+    for key, t in tourn.items():
+        if (t.get("startDate") or "") > CUT: continue
+        g = t.get("tournamentGroup") or {}
+        r = tourn_src[key]
+        for wn, w in enumerate(t.get("winners") or [], 1):
+            for ev in ("singles", "doubles"):
+                v = w.get(ev)
+                if not v:
+                    continue
+                for pn, pl in enumerate(v if isinstance(v, list) else [v], 1):
+                    p = pl.get("player") or {}
+                    wrows.append(dict(tournament_group_id=g.get("id"), year=t.get("year"), event=ev, winner_no=wn if ev == "singles" else f"{wn}.{pn}",
+                                      player_id=p.get("id"), first_name=p.get("firstName"), last_name=p.get("lastName"),
+                                      full_name=p.get("fullName"), country_code=p.get("countryCode"), date_of_birth=p.get("dateOfBirth"),
+                                      seed=pl.get("seed"), source_url=r["url"], retrieved_at=r["retrieved_at"]))
+        ex = {k: v for k, v in t.items() if k not in known_t}
+        flat = {}
+        def walk(o, pre=""):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    walk(v, pre + snake(k) + "_")
+            else:
+                flat[pre[:-1]] = json.dumps(o, ensure_ascii=False) if isinstance(o, (list,)) else o
+        walk(ex)
+        xkeys.update(flat)
+        flat.update(tournament_group_id=g.get("id"), year=t.get("year"), source_url=r["url"], retrieved_at=r["retrieved_at"])
+        xrows.append(flat)
+    wrows.sort(key=lambda x: (str(x["year"]), str(x["tournament_group_id"]), x["event"], str(x["winner_no"])))
+    write_csv("wta_tournament_winners", wfields, wrows, gz=False)
+    print("wta_tournament_winners", len(wrows), "other tournament-level keys (all null/empty in the data, no table written):", sorted(xkeys), "non-empty:", sum(1 for x in xrows if any(x.get(k) not in (None, "", "null") for k in xkeys)))
 
     # ---- stats
     base = ["aces", "dblflt", "ptswon1stserv", "ptsplayed1stserv", "ptstotwonserv", "totservplayed", "breakptsconv",

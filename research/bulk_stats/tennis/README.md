@@ -82,3 +82,13 @@ thresholds, mainly in 2021 when prize money was cut.
 TennisExplorer's /terms-of-use/ page is disallowed in its robots.txt, so it was not read. Treat the data as personal research use with attribution to tennisexplorer.com.
 
 Total folder size: 54M.
+
+## Extra fields (12 Dec 2026)
+The saved TennisExplorer player pages (raw/tennisexplorer/players, 1,263 pages, already odds-cleaned) hold four blocks that players.csv does not carry; they are now NEW side tables written by `scripts/extract_te_player_extra.py` (about 10 s; rebuild: `cd tennis && python3 -I scripts/extract_te_player_extra.py`). Earlier files copied in `data_prev_extra_1212/`. Values as printed, no derived stats; provenance columns source_url / source_file / retrieved_at (RECEIPTS.csv) on every row. The tournament pages hold nothing beyond matches.csv / tournaments.csv (the H2H and odds-adjacent sidebar blocks are not read).
+| table | rows | content |
+|---|---:|---|
+| te_player_year_records (.gz) | 41,397 | 'Player's record': W/L per year and surface (summary, clay, hard, indoors, grass, not set) for singles, doubles and mixed doubles; text as printed plus wins / losses integers; 'Summary' row = all years |
+| te_player_titles (.gz) | 51,689 | titles: per-year counts (main / lower level), per-title rows (surface, prize text, tournament, tournament path) and Total rows, for singles, doubles, mixed |
+| te_player_injuries | 11,841 | Injuries table: period, tournament, country code, reason (retired / walkover / retired with a reason), hover text (score as written) |
+| te_player_season_matches (.gz) | 65,220 | 'Played matches - 2026' tabs: singles 48,377, doubles 16,455, mixed 388 rows incl. challengers/ITF events that matches.csv leaves out; date as dd.mm., surface, both sides, which side is the page player, round, score text, TennisExplorer match id |
+Checks: each year's Summary cell = sum of the surface cells (34,104 rows, 0 differences); Summary row = sum of the year rows (17,586, 0 differences); title year counts = Total row (4,682, 0) and = number of listed title rows (23,668, 0); 2026 singles match rows vs W+L of the 2026 record: 989 players compared, equal for all 989 once the 301 rows with an empty score (walkovers / unplayed) are left out; latest injury date 2026-12-06; hand spot-check 20 rows 20/20. All files are under 2.8 MB.

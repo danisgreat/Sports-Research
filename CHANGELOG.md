@@ -1,5 +1,13 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 12 December 2026 (twelfth) — bulk statistics, extra fields from the raw files (owner request; no version change)
+
+Owner: extract additional stats from the raw data already collected, and add them to the existing tables where possible. [Index](research/bulk_stats/ROUND2.md).
+- Fields that were in the raw files but not yet in tables are now tabled for all ten sports (new columns at the end of existing tables, or new side tables). Old columns and rows are unchanged; backups were checked, not committed. Values as recorded; no computed or model statistics were added, and odds, price, fantasy, ticket and prediction fields stay excluded.
+- Large play-by-play and tracking tables (about 750 MB: three sportsdataverse basketball play tables, StatsBomb 360 frames) are built but not committed; see `HELD_BACK.md`.
+- Strict cutoff applied to Fox NHL, Fox NFL and Fox NBA tables (rows dated after 9 December 2026 removed).
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 12 December 2026 (eleventh) — bulk statistics, held-back tables committed (owner request; no version change)
 
 Owner: push the held-back tables as well. [Index](research/bulk_stats/ROUND2.md).

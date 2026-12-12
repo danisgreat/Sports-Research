@@ -1,0 +1,27 @@
+folder rugby_union rows: games 3472 games_extra 3472 team_game_extra 6944 key_events 47143 sinbin_ends 3567 substitutions 59373 commentary 139158 player_game_extra 92
+same game_id set in games.csv and games_extra.csv: True
+max kickoff_utc in games.csv: 2026-12-06T20:05:00.000Z (cutoff 2026-12-09)
+  provenance blank (source_url/source_sha256) in games_extra: 0
+  provenance blank (source_url/source_sha256) in team_game_extra: 0
+  provenance blank (source_url/source_sha256) in key_events: 0
+  provenance blank (source_url/source_sha256) in sinbin_ends: 0
+  provenance blank (source_url/source_sha256) in substitutions: 0
+  provenance blank (source_url/source_sha256) in commentary: 0
+  provenance blank (source_url/source_sha256) in player_game_extra: 0
+key_events 'Match End' score equals games.csv home-away score: 3382/3392 games (80 games have no Match End row)
+key_events newest non-interval event's running score (conversion_score where there is one, else score_after) equals final score: 3369/3392 games
+key_events event types: {'interval': 10176, 'try-conversion': 16313, 'try': 5983, 'penalty-goal': 9402, 'yellow-card': 4251, 'penalty-try': 398, 'drop-goal': 194, 'red-card': 426}
+game_cards totals vs team_game_stats cards: yellow equal 6617/6850, red equal 6828/6850
+substitutions rows per game-side equal sub-on events in scoring_events: 6780/6782 game-sides; total sub-on events 59371 vs substitution rows 59373
+substitutions rows missing a player_on or player_off id: 18 (as recorded)
+sinbin_ends rows 3567 vs yellow-card events 4250; games where sinbin_ends <= yellow cards: 2102/2184
+commentary try-flag messages per game equal team tries total: 3404/3425 games (informational; commentary can be incomplete or duplicated)
+commentary rows: 139158 ; games with commentary: 3423
+spot check games_extra: 20/20 random rows agree with the raw page; e.g. raw {'id': '270642', 'roundTypeId': 1, 'status': 2, 'compRPId': '102'}
+spot check team_game_extra: 20/20 random rows agree with the raw page; e.g. raw ('0', {'id': 2982, 'hasRed': False, 'totalRed': 0, 'hasYellow': True, 'totalYellow': 2}, {'minutes': 7, 'percentage': 9, 'possession10': 25.64, 'points10': 3})
+spot check key_events: 20/20 random rows agree with the raw page; e.g. raw {"show": 0, "id": "26-34-Penalty-TryNorthampton-Saints-0", "team_id": 3436, "side": "home", "seconds": 36, "type": "penalty-try", "score": "26-34", "team": "Northampton Saints", "player": "Penalty Try
+spot check sinbin_ends: 20/20 random rows agree with the raw page; e.g. raw {"show": 0, "id": "11-7-Sinbin-EndWasps-210189", "homeScore": 11, "awayScore": 7, "period": 2, "teamName": "Wasps", "playerName": "Fifita", "playerId": 210189, "matchTime": "73", "displayTime": "73'",
+spot check substitutions: 20/20 random rows agree with the raw page; e.g. raw {"id": "home-139963-147677", "side": "home", "minute": 16, "second": 8, "period": "first half", "subOff": {"id": 139963, "name": "Junior Pokomela", "image": "https://eu-cdn.rugbypass.com/webp-images/i
+spot check commentary: 20/20 random rows agree with the raw page; e.g. raw {"id": 15888116, "show": 0, "try": false, "pTry": false, "pg": false, "con": false, "dg": false, "yc": false, "rc": false, "time": "43", "label": "", "icon": 0, "color": "#64b4f6", "comment": "Tomas A
+spot check player_game_extra: 20/20 random rows agree with the raw page; e.g. raw {"id": 152652, "fname": "Carlu Sadie", "pos_id": 3, "shirt": 3}
+player_game_extra: rows where shirt_number differs from pos_id (as recorded): 0 of 92

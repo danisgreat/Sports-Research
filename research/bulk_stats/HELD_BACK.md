@@ -1,15 +1,12 @@
 # Tables built but not committed (size)
 
-Nothing is held back now. The nine tables held back on 10 December 2026 (about 530 MB, at the owner's choice) were committed on 12 December 2026 at the owner's request, in two pushes (college football and hockey, then basketball). They can still be rebuilt by the scripts below.
+Built on 12 December 2026 in the twelfth round (extra fields). About 750 MB in 24 files, each file under 37 MB. Not committed so the repository does not grow by another 750 MB without the owner's say. Rebuild commands below (offline, from the raw folders, which are not in git).
 
-| file | size | rebuild |
+| files | size | rebuild |
 |---|---|---|
-| american_football_r2/data/cfb_plays_part01.csv.gz | 82 MB | cd american_football_r2 && python3 -I scripts/extract_cfbfastr.py |
-| american_football_r2/data/cfb_plays_part02.csv.gz | 38 MB | cd american_football_r2 && python3 -I scripts/extract_cfbfastr.py |
-| ice_hockey_r2/data/nhl_plays_part01.csv.gz | 82 MB | cd ice_hockey_r2 && python3 -I scripts/extract_nhl_mirror.py |
-| ice_hockey_r2/data/nhl_plays_part02.csv.gz | 50 MB | cd ice_hockey_r2 && python3 -I scripts/extract_nhl_mirror.py |
-| basketball_r2/data/sdv_nba_plays_part01.csv.gz | 81 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py |
-| basketball_r2/data/sdv_nba_plays_part02.csv.gz | 45 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py |
-| basketball_r2/data/sdv_mbb_game_rosters.csv.gz | 59 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py |
-| basketball_r2/data/sdv_ncaa_mbb_player_box.csv.gz | 49 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py |
-| basketball_r2/data/sdv_mbb_player_box.csv.gz | 44 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py |
+| basketball_r2/data/sdv_mbb_plays_part01..10.csv.gz (13.2 M plays) | 357 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py sdv_mbb_plays |
+| basketball_r2/data/sdv_ncaa_mbb_plays_part01..06.csv.gz (17.9 M plays) | 196 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py sdv_ncaa_mbb_plays |
+| basketball_r2/data/sdv_ncaa_mbb_shots_part01..02.csv.gz (4.3 M shots) | 49 MB | cd basketball_r2 && python3 -I scripts/extract_sdv.py sdv_ncaa_mbb_shots |
+| soccer_r2/data/statsbomb_360_frames_part01..06.csv.gz (8.6 M rows) | 145 MB | cd soccer_r2 && python3 -I scripts/extract_statsbomb.py |
+
+The earlier held-back tables (college football plays, NHL mirror plays, other sportsdataverse tables) were committed on 12 December 2026.

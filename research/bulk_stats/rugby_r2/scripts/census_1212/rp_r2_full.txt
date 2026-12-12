@@ -1,0 +1,655 @@
+pages 3602
+3598 _pagekey.allStatsKeys None
+3598 _pagekey.currentSections None
+3598 _pagekey.expertScreen None
+3598 _pagekey.expertScreens None
+3598 _pagekey.game None
+3598 _pagekey.lastFiveGames None
+3598 _pagekey.myComponents None
+3598 _pagekey.myScreens None
+3598 _pagekey.sections None
+3598 _pagekey.stats None
+3598 _pagekey.title None
+69068 game.awayPlayers[].cls 'p1'
+21087 game.awayPlayers[].events[].minute 24
+21087 game.awayPlayers[].events[].period 'first half'
+21087 game.awayPlayers[].events[].player_id 253275
+21087 game.awayPlayers[].events[].second 44
+21087 game.awayPlayers[].events[].team_id 6167
+21087 game.awayPlayers[].events[].type 'try'
+69068 game.awayPlayers[].fname 'Irakli Mchedlidze'
+69068 game.awayPlayers[].id 248608
+69068 game.awayPlayers[].image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/default.
+69068 game.awayPlayers[].name 'Mchedlidze'
+69068 game.awayPlayers[].pos 'Prop'
+69068 game.awayPlayers[].pos_id 1
+230 game.awayPlayers[].shirt 1
+50495 game.awayPlayers[].subEvents[].minute 55
+50495 game.awayPlayers[].subEvents[].period 'second half'
+50495 game.awayPlayers[].subEvents[].player_id 248608
+50495 game.awayPlayers[].subEvents[].second 59
+50495 game.awayPlayers[].subEvents[].team_id 6167
+50495 game.awayPlayers[].subEvents[].type 'sub-off'
+69068 game.awayPlayers[].uri 'irakli-mchedlidze'
+3598 game.awayTeam.color '#ec2f2f'
+3598 game.awayTeam.colorAway '#003d76'
+3598 game.awayTeam.dbId '226'
+3598 game.awayTeam.gender '1'
+3598 game.awayTeam.id 6167
+3598 game.awayTeam.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+3598 game.awayTeam.menuName 'Aurillac'
+3598 game.awayTeam.name 'Aurillac'
+3598 game.awayTeam.rpid 100050
+3598 game.awayTeam.score 26
+3598 game.awayTeam.wr_id '0'
+3598 game.basePath 'live/agen-vs-aurillac/'
+3598 game.baseUrl 'https://www.rugbypass.com/live/agen-vs-aurillac/'
+3598 game.comp 1013
+3598 game.compLogo 'https://eu-cdn.rugbypass.com/webp-images/images/competitions/logos/ci
+10 game.compPath None
+3598 game.compRPId '211'
+3598 game.compTitle 'Pro D2'
+3598 game.compUri 'pro-d2'
+3598 game.date '2025-12-19T18:30:00.000Z'
+3598 game.dateDisplay '19 Dec 25'
+3598 game.dateStatus 'Full Time'
+3598 game.enableExpert False
+3598 game.enablePopups False
+3598 game.finished True
+3598 game.hasTVItems False
+3598 game.hasTeamSheets True
+69069 game.homePlayers[].cls 'p1'
+25049 game.homePlayers[].events[].minute 43
+25049 game.homePlayers[].events[].period 'second half'
+25049 game.homePlayers[].events[].player_id 225904
+25049 game.homePlayers[].events[].second 50
+25049 game.homePlayers[].events[].team_id 3620
+25049 game.homePlayers[].events[].type 'red-card'
+69069 game.homePlayers[].fname 'Florent Guion'
+69069 game.homePlayers[].id 131649
+69069 game.homePlayers[].image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/default.
+69069 game.homePlayers[].name 'Guion'
+69069 game.homePlayers[].pos 'Prop'
+69069 game.homePlayers[].pos_id 1
+230 game.homePlayers[].shirt 1
+49732 game.homePlayers[].subEvents[].minute 55
+49732 game.homePlayers[].subEvents[].period 'second half'
+49732 game.homePlayers[].subEvents[].player_id 131649
+49732 game.homePlayers[].subEvents[].second 59
+49732 game.homePlayers[].subEvents[].team_id 3620
+49732 game.homePlayers[].subEvents[].type 'sub-off'
+69069 game.homePlayers[].uri 'florent-guion'
+3598 game.homeTeam.color '#003660'
+3598 game.homeTeam.colorAway '#dfdfdf'
+3598 game.homeTeam.dbId '80'
+3598 game.homeTeam.gender '1'
+3598 game.homeTeam.id 3620
+3598 game.homeTeam.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+3598 game.homeTeam.menuName 'Agen'
+3598 game.homeTeam.name 'Agen'
+3598 game.homeTeam.rpid 201
+3598 game.homeTeam.score 35
+3598 game.homeTeam.wr_id '0'
+3598 game.id '288796'
+17978 game.infoItems[].icon 'https://eu-cdn.rugbypass.com/images/match-centre/components/rugby-bal
+17978 game.infoItems[].link 'https://www.rugbypass.com/pro-d2/'
+17978 game.infoItems[].title 'Agen v Aurillac'
+17431 game.menuItems[].expert 0
+17431 game.menuItems[].id 'home'
+17431 game.menuItems[].label 'Latest'
+17431 game.menuItems[].sel True
+17431 game.menuItems[].url 'https://www.rugbypass.com/live/agen-vs-aurillac/?g=288796'
+3598 game.referee 'Remi Aiguebonne'
+3598 game.round 15
+3598 game.roundTitle '15'
+3598 game.roundTypeId 1
+3598 game.scoreTime '35 - 26'
+3598 game.season '202501'
+3598 game.status 2
+3598 game.time '12:30'
+3598 game.title 'Agen vs Aurillac'
+3598 game.userLoggedIn False
+3598 game.userVotedAway None
+3598 game.userVotedHome None
+3598 game.venue 'Stade Armandie'
+3598 game.voteAwayWin 1
+3598 game.voteHomeWin 1
+3598 game.winVotes 1
+3598 stats.attackRadar.image 'https://eu-cdn.rugbypass.com/images/match-centre/components/radars/At
+18234 stats.attackRadar.stats[].awayTeam.radar 0.59
+18234 stats.attackRadar.stats[].awayTeam.value 10
+18234 stats.attackRadar.stats[].homeTeam.radar 0.41
+18234 stats.attackRadar.stats[].homeTeam.value 7
+18234 stats.attackRadar.stats[].label '22m Entries'
+3598 stats.attackRadar.title 'Attack Profile'
+3598 stats.attackRadar.type 'AttackRadar'
+122956 stats.commentary.messages[].color '#003660'
+122956 stats.commentary.messages[].comment "That's full time"
+122956 stats.commentary.messages[].con True
+122956 stats.commentary.messages[].dg True
+122956 stats.commentary.messages[].icon 'conversion'
+122956 stats.commentary.messages[].id 17140454
+122956 stats.commentary.messages[].label 'Conversion'
+122956 stats.commentary.messages[].pTry True
+122956 stats.commentary.messages[].pg True
+122956 stats.commentary.messages[].rc False
+122956 stats.commentary.messages[].show 0
+122956 stats.commentary.messages[].time '80'
+122956 stats.commentary.messages[].try True
+122956 stats.commentary.messages[].yc False
+3598 stats.defenceRadar.image 'https://eu-cdn.rugbypass.com/images/match-centre/components/radars/De
+18234 stats.defenceRadar.stats[].awayTeam.radar 0.5
+18234 stats.defenceRadar.stats[].awayTeam.value 5
+18234 stats.defenceRadar.stats[].homeTeam.radar 0.5
+18234 stats.defenceRadar.stats[].homeTeam.value 5
+18234 stats.defenceRadar.stats[].label 'Dominant Tackles'
+3598 stats.defenceRadar.title 'Defence Profile'
+3598 stats.defenceRadar.type 'DefenceRadar'
+3598 stats.gameCards.awayTeam.hasRed True
+3598 stats.gameCards.awayTeam.hasYellow True
+3598 stats.gameCards.awayTeam.id 6167
+3598 stats.gameCards.awayTeam.totalRed 1
+3598 stats.gameCards.awayTeam.totalYellow 2
+3598 stats.gameCards.homeTeam.hasRed True
+3598 stats.gameCards.homeTeam.hasYellow True
+3598 stats.gameCards.homeTeam.id 3620
+3598 stats.gameCards.homeTeam.totalRed 1
+3598 stats.gameCards.homeTeam.totalYellow 1
+3598 stats.headToHead.awayAveragePoints 24
+3598 stats.headToHead.awayWins 1
+3598 stats.headToHead.draws 1
+3598 stats.headToHead.firstTryWins 60
+3598 stats.headToHead.hasGames True
+3598 stats.headToHead.homeAveragePoints 33
+3598 stats.headToHead.homeTeamWins 80
+3598 stats.headToHead.homeWins 4
+3598 stats.headToHead.totalGames 5
+3598 stats.headToHead.totalGamesTitle 'Last 5 Meetings'
+3598 stats.keyEvents.allowLine True
+3598 stats.keyEvents.awayScore 26
+3598 stats.keyEvents.awayTeam 6167
+3598 stats.keyEvents.currentMinute 81
+32100 stats.keyEvents.eventList[].bottomLine False
+14207 stats.keyEvents.eventList[].conversionI 26
+14207 stats.keyEvents.eventList[].conversionPlayer 'Abzhandadze'
+14207 stats.keyEvents.eventList[].conversionPlayerId 198405
+14207 stats.keyEvents.eventList[].conversionScore '35-26'
+14207 stats.keyEvents.eventList[].conversionTime "77'"
+32100 stats.keyEvents.eventList[].i 25
+67801 stats.keyEvents.eventList[].id '35-26-Match-End-0'
+8619 stats.keyEvents.eventList[].interval 'Match End'
+8619 stats.keyEvents.eventList[].label 'Full Time'
+32100 stats.keyEvents.eventList[].player 'Oudard'
+32100 stats.keyEvents.eventList[].playerId 253275
+37846 stats.keyEvents.eventList[].score '35-26'
+67801 stats.keyEvents.eventList[].seconds 20
+67801 stats.keyEvents.eventList[].show 0
+8619 stats.keyEvents.eventList[].showScores True
+32100 stats.keyEvents.eventList[].side 'away'
+40719 stats.keyEvents.eventList[].team 'Aurillac'
+32100 stats.keyEvents.eventList[].team_id 6167
+32100 stats.keyEvents.eventList[].time "77'"
+32100 stats.keyEvents.eventList[].topLine True
+67801 stats.keyEvents.eventList[].type 'interval'
+3598 stats.keyEvents.homeScore 35
+3598 stats.keyEvents.homeTeam 3620
+3598 stats.keyEvents.results None
+3155 stats.keyEvents.sinbinEnds[].awayScore 19
+3155 stats.keyEvents.sinbinEnds[].displayTime "46'"
+3155 stats.keyEvents.sinbinEnds[].eventType 'Sinbin End'
+3155 stats.keyEvents.sinbinEnds[].homeScore 22
+3155 stats.keyEvents.sinbinEnds[].i 20
+3155 stats.keyEvents.sinbinEnds[].id '22-19-Sinbin-EndAgen-132360'
+3155 stats.keyEvents.sinbinEnds[].matchTime '46'
+3155 stats.keyEvents.sinbinEnds[].minute 46
+3155 stats.keyEvents.sinbinEnds[].period 2
+3155 stats.keyEvents.sinbinEnds[].playerId 132360
+3155 stats.keyEvents.sinbinEnds[].playerName 'Madigan'
+3155 stats.keyEvents.sinbinEnds[].seconds 26
+3155 stats.keyEvents.sinbinEnds[].show 0
+3155 stats.keyEvents.sinbinEnds[].team 'home'
+3155 stats.keyEvents.sinbinEnds[].teamName 'Agen'
+3155 stats.keyEvents.sinbinEnds[].team_id 3620
+3598 stats.keyEvents.status 'result'
+3598 stats.keyEvents.title 'Key Events'
+23191 stats.keyPlayers.players[].player.home True
+23191 stats.keyPlayers.players[].player.link 'https://www.rugbypass.com/players/tedo-abzhandadze/'
+23191 stats.keyPlayers.players[].player.name 'Tedo Abzhandadze'
+23191 stats.keyPlayers.players[].player.photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/3626.png
+23191 stats.keyPlayers.players[].player.team 6167
+23191 stats.keyPlayers.players[].player.total 16
+23191 stats.keyPlayers.players[].title 'Points'
+555 stats.lastPenalties.events None
+3598 stats.lastPenalties.hasData True
+555 stats.lastPenalties.lastEvents None
+14365 stats.lastPenalties.lastEvents[].bgCol '#ec2f2f'
+14365 stats.lastPenalties.lastEvents[].forCol '#222222'
+14365 stats.lastPenalties.lastEvents[].logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+14365 stats.lastPenalties.lastEvents[].minute 55
+14365 stats.lastPenalties.lastEvents[].name 'Aurillac'
+14365 stats.lastPenalties.lastEvents[].time 3311
+3598 stats.lastPenalties.totalDisplayEvents 5
+97146 stats.playerStats.keys[].items[].key 'carries'
+97146 stats.playerStats.keys[].items[].name 'Carries'
+14392 stats.playerStats.keys[].name 'Top Stats'
+119939 stats.playerStats.stats.carries[].home True
+119939 stats.playerStats.stats.carries[].link 'https://www.rugbypass.com/players/valentin-gayraud/'
+119939 stats.playerStats.stats.carries[].name 'Valentin Gayraud'
+119939 stats.playerStats.stats.carries[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+119939 stats.playerStats.stats.carries[].team 3620
+119939 stats.playerStats.stats.carries[].total 11
+105543 stats.playerStats.stats.carries_metres[].home True
+105543 stats.playerStats.stats.carries_metres[].link 'https://www.rugbypass.com/players/mael-perrin/'
+105543 stats.playerStats.stats.carries_metres[].name 'Mael Perrin'
+105543 stats.playerStats.stats.carries_metres[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+105543 stats.playerStats.stats.carries_metres[].team 6167
+105543 stats.playerStats.stats.carries_metres[].total 41
+119908 stats.playerStats.stats.carries_per_minute[].home True
+119908 stats.playerStats.stats.carries_per_minute[].link 'https://www.rugbypass.com/players/enzo-serieyssol/'
+119908 stats.playerStats.stats.carries_per_minute[].name 'Enzo Serieyssol'
+119908 stats.playerStats.stats.carries_per_minute[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+119908 stats.playerStats.stats.carries_per_minute[].team 3620
+119908 stats.playerStats.stats.carries_per_minute[].total 0.27586206896551724
+30024 stats.playerStats.stats.clean_breaks[].home True
+30024 stats.playerStats.stats.clean_breaks[].link 'https://www.rugbypass.com/players/lucas-oudard/'
+30024 stats.playerStats.stats.clean_breaks[].name 'Lucas Oudard'
+30024 stats.playerStats.stats.clean_breaks[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+30024 stats.playerStats.stats.clean_breaks[].team 6167
+30024 stats.playerStats.stats.clean_breaks[].total 2
+121552 stats.playerStats.stats.completed_tackles[].home True
+121552 stats.playerStats.stats.completed_tackles[].link 'https://www.rugbypass.com/players/mael-perrin/'
+121552 stats.playerStats.stats.completed_tackles[].name 'Mael Perrin'
+121552 stats.playerStats.stats.completed_tackles[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+121552 stats.playerStats.stats.completed_tackles[].team 6167
+121552 stats.playerStats.stats.completed_tackles[].total 12
+54949 stats.playerStats.stats.defenders_beaten[].home True
+54949 stats.playerStats.stats.defenders_beaten[].link 'https://www.rugbypass.com/players/lucas-oudard/'
+54949 stats.playerStats.stats.defenders_beaten[].name 'Lucas Oudard'
+54949 stats.playerStats.stats.defenders_beaten[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+54949 stats.playerStats.stats.defenders_beaten[].team 6167
+54949 stats.playerStats.stats.defenders_beaten[].total 6
+27556 stats.playerStats.stats.dominant_tackles[].home True
+27556 stats.playerStats.stats.dominant_tackles[].link 'https://www.rugbypass.com/players/lucas-martins/'
+27556 stats.playerStats.stats.dominant_tackles[].name 'Lucas Martins'
+27556 stats.playerStats.stats.dominant_tackles[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+27556 stats.playerStats.stats.dominant_tackles[].team 3620
+27556 stats.playerStats.stats.dominant_tackles[].total 1
+735 stats.playerStats.stats.last_try 0
+2863 stats.playerStats.stats.last_try.home True
+2863 stats.playerStats.stats.last_try.link 'https://www.rugbypass.com/players/lucas-oudard/'
+2863 stats.playerStats.stats.last_try.name 'Lucas Oudard'
+2863 stats.playerStats.stats.last_try.photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+2863 stats.playerStats.stats.last_try.team 6167
+2863 stats.playerStats.stats.last_try.total 2
+13074 stats.playerStats.stats.lineouts_won[].home True
+13074 stats.playerStats.stats.lineouts_won[].link 'https://www.rugbypass.com/players/santiago-socino/'
+13074 stats.playerStats.stats.lineouts_won[].name 'Santiago Socino'
+13074 stats.playerStats.stats.lineouts_won[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+13074 stats.playerStats.stats.lineouts_won[].team 3620
+13074 stats.playerStats.stats.lineouts_won[].total 8
+69805 stats.playerStats.stats.missed_tackles[].home True
+69805 stats.playerStats.stats.missed_tackles[].link 'https://www.rugbypass.com/players/giorgi-kartvelishvili/'
+69805 stats.playerStats.stats.missed_tackles[].name 'Giorgi Kartvelishvili'
+69805 stats.playerStats.stats.missed_tackles[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+69805 stats.playerStats.stats.missed_tackles[].team 6167
+69805 stats.playerStats.stats.missed_tackles[].total 3
+37324 stats.playerStats.stats.offloads[].home True
+37324 stats.playerStats.stats.offloads[].link 'https://www.rugbypass.com/players/ofa-manuofetoa/'
+37324 stats.playerStats.stats.offloads[].name 'Ofa Manuofetoa'
+37324 stats.playerStats.stats.offloads[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+37324 stats.playerStats.stats.offloads[].team 6167
+37324 stats.playerStats.stats.offloads[].total 3
+98793 stats.playerStats.stats.passes[].home True
+98793 stats.playerStats.stats.passes[].link 'https://www.rugbypass.com/players/jack-maunder/'
+98793 stats.playerStats.stats.passes[].name 'Jack Maunder'
+98793 stats.playerStats.stats.passes[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/984.png.
+98793 stats.playerStats.stats.passes[].team 3620
+98793 stats.playerStats.stats.passes[].total 52
+44841 stats.playerStats.stats.penalties_conceded[].home True
+44841 stats.playerStats.stats.penalties_conceded[].link 'https://www.rugbypass.com/players/alex-burin/'
+44841 stats.playerStats.stats.penalties_conceded[].name 'Alex Burin'
+44841 stats.playerStats.stats.penalties_conceded[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+44841 stats.playerStats.stats.penalties_conceded[].team 3620
+44841 stats.playerStats.stats.penalties_conceded[].total 2
+23499 stats.playerStats.stats.points[].home True
+23499 stats.playerStats.stats.points[].link 'https://www.rugbypass.com/players/tedo-abzhandadze/'
+23499 stats.playerStats.stats.points[].name 'Tedo Abzhandadze'
+23499 stats.playerStats.stats.points[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/3626.png
+23499 stats.playerStats.stats.points[].team 6167
+23499 stats.playerStats.stats.points[].total 16
+339 stats.playerStats.stats.red_cards[].home True
+339 stats.playerStats.stats.red_cards[].link 'https://www.rugbypass.com/players/santiago-socino/'
+339 stats.playerStats.stats.red_cards[].name 'Santiago Socino'
+339 stats.playerStats.stats.red_cards[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+339 stats.playerStats.stats.red_cards[].team 3620
+339 stats.playerStats.stats.red_cards[].total 1
+5501 stats.playerStats.stats.ruck_turnovers[].home True
+5501 stats.playerStats.stats.ruck_turnovers[].link 'https://www.rugbypass.com/players/kolinio-ramoka/'
+5501 stats.playerStats.stats.ruck_turnovers[].name 'Kolinio Ramoka'
+5501 stats.playerStats.stats.ruck_turnovers[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+5501 stats.playerStats.stats.ruck_turnovers[].team 3620
+5501 stats.playerStats.stats.ruck_turnovers[].total 1
+121512 stats.playerStats.stats.tackles_per_minute[].home True
+121512 stats.playerStats.stats.tackles_per_minute[].link 'https://www.rugbypass.com/players/beau-farrance/'
+121512 stats.playerStats.stats.tackles_per_minute[].name 'Beau Farrance'
+121512 stats.playerStats.stats.tackles_per_minute[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+121512 stats.playerStats.stats.tackles_per_minute[].team 3620
+121512 stats.playerStats.stats.tackles_per_minute[].total 0.20833333333333334
+37078 stats.playerStats.stats.total_kicks[].home True
+37078 stats.playerStats.stats.total_kicks[].link 'https://www.rugbypass.com/players/jack-maunder/'
+37078 stats.playerStats.stats.total_kicks[].name 'Jack Maunder'
+37078 stats.playerStats.stats.total_kicks[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/984.png.
+37078 stats.playerStats.stats.total_kicks[].team 3620
+37078 stats.playerStats.stats.total_kicks[].total 11
+124826 stats.playerStats.stats.total_tackles[].home True
+124826 stats.playerStats.stats.total_tackles[].link 'https://www.rugbypass.com/players/mael-perrin/'
+124826 stats.playerStats.stats.total_tackles[].name 'Mael Perrin'
+124826 stats.playerStats.stats.total_tackles[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+124826 stats.playerStats.stats.total_tackles[].team 6167
+124826 stats.playerStats.stats.total_tackles[].total 13
+18002 stats.playerStats.stats.tries[].home True
+18002 stats.playerStats.stats.tries[].link 'https://www.rugbypass.com/players/mathias-jean/'
+18002 stats.playerStats.stats.tries[].name 'Mathias Jean'
+18002 stats.playerStats.stats.tries[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+18002 stats.playerStats.stats.tries[].team 3620
+18002 stats.playerStats.stats.tries[].total 2
+11157 stats.playerStats.stats.try_assists[].home True
+11157 stats.playerStats.stats.try_assists[].link 'https://www.rugbypass.com/players/craig-willis/'
+11157 stats.playerStats.stats.try_assists[].name 'Craig Willis'
+11157 stats.playerStats.stats.try_assists[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+11157 stats.playerStats.stats.try_assists[].team 3620
+11157 stats.playerStats.stats.try_assists[].total 1
+53000 stats.playerStats.stats.turnovers_conceded[].home True
+53000 stats.playerStats.stats.turnovers_conceded[].link 'https://www.rugbypass.com/players/ofa-manuofetoa/'
+53000 stats.playerStats.stats.turnovers_conceded[].name 'Ofa Manuofetoa'
+53000 stats.playerStats.stats.turnovers_conceded[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+53000 stats.playerStats.stats.turnovers_conceded[].team 6167
+53000 stats.playerStats.stats.turnovers_conceded[].total 4
+31155 stats.playerStats.stats.turnovers_won[].home True
+31155 stats.playerStats.stats.turnovers_won[].link 'https://www.rugbypass.com/players/kolinio-ramoka/'
+31155 stats.playerStats.stats.turnovers_won[].name 'Kolinio Ramoka'
+31155 stats.playerStats.stats.turnovers_won[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+31155 stats.playerStats.stats.turnovers_won[].team 3620
+31155 stats.playerStats.stats.turnovers_won[].total 3
+3766 stats.playerStats.stats.yellow_cards[].home True
+3766 stats.playerStats.stats.yellow_cards[].link 'https://www.rugbypass.com/players/john-madigan/'
+3766 stats.playerStats.stats.yellow_cards[].name 'John Madigan'
+3766 stats.playerStats.stats.yellow_cards[].photo 'https://eu-cdn.rugbypass.com/webp-images/images/players/key-players-d
+3766 stats.playerStats.stats.yellow_cards[].team 3620
+3766 stats.playerStats.stats.yellow_cards[].total 1
+3598 stats.pointsFlow.runningTitle 'Agen win +9'
+12160 stats.pointsFlow.stats[].label 'Mins in lead'
+12160 stats.pointsFlow.stats[].value1 65
+12160 stats.pointsFlow.stats[].value2 12
+3598 stats.pointsFlow.title 'Points Flow Chart'
+558 stats.pointsFlow.wormData 0
+3040 stats.pointsFlow.wormData.currentGameMinute 81
+3040 stats.pointsFlow.wormData.firstTime 40
+164427 stats.pointsFlow.wormData.first[].away 3
+164427 stats.pointsFlow.wormData.first[].diff -3
+164427 stats.pointsFlow.wormData.first[].home 5
+164345 stats.pointsFlow.wormData.first[].minute 1
+164427 stats.pointsFlow.wormData.first[].period 'first half'
+164427 stats.pointsFlow.wormData.first[].seconds 60
+164427 stats.pointsFlow.wormData.first[].time 1
+3040 stats.pointsFlow.wormData.fourthTime 91
+3 stats.pointsFlow.wormData.fourth[].away 19
+3 stats.pointsFlow.wormData.fourth[].diff 0
+3 stats.pointsFlow.wormData.fourth[].home 19
+3 stats.pointsFlow.wormData.fourth[].minute 1
+3 stats.pointsFlow.wormData.fourth[].period 'golden point'
+3 stats.pointsFlow.wormData.fourth[].seconds 4860
+3 stats.pointsFlow.wormData.fourth[].time 81
+3040 stats.pointsFlow.wormData.maxFirst 40
+3040 stats.pointsFlow.wormData.maxFourth 1
+3040 stats.pointsFlow.wormData.maxSecond 41
+3040 stats.pointsFlow.wormData.maxThird 10
+9120 stats.pointsFlow.wormData.pointsLegend[] 21
+144 stats.pointsFlow.wormData.scoreIncr 4
+3040 stats.pointsFlow.wormData.secondTime 81
+131635 stats.pointsFlow.wormData.second[].away 16
+131635 stats.pointsFlow.wormData.second[].diff 3
+131635 stats.pointsFlow.wormData.second[].home 19
+131635 stats.pointsFlow.wormData.second[].minute 1
+131635 stats.pointsFlow.wormData.second[].period 'second half'
+131635 stats.pointsFlow.wormData.second[].seconds 2400
+131635 stats.pointsFlow.wormData.second[].time 40
+3040 stats.pointsFlow.wormData.status 'result'
+3040 stats.pointsFlow.wormData.thirdTime 83
+68 stats.pointsFlow.wormData.third[].away 33
+68 stats.pointsFlow.wormData.third[].diff 3
+68 stats.pointsFlow.wormData.third[].home 33
+62 stats.pointsFlow.wormData.third[].minute 1
+68 stats.pointsFlow.wormData.third[].period 'golden point'
+68 stats.pointsFlow.wormData.third[].seconds 4800
+68 stats.pointsFlow.wormData.third[].time 80
+3040 stats.pointsFlow.wormData.time_in_lead.away_team.minutes 12
+3040 stats.pointsFlow.wormData.time_in_lead.away_team.percentage 15
+3040 stats.pointsFlow.wormData.time_in_lead.away_team.points10 7
+3040 stats.pointsFlow.wormData.time_in_lead.away_team.possession10 64
+3040 stats.pointsFlow.wormData.time_in_lead.home_team.minutes 65
+3040 stats.pointsFlow.wormData.time_in_lead.home_team.percentage 80
+3040 stats.pointsFlow.wormData.time_in_lead.home_team.points10 10
+3040 stats.pointsFlow.wormData.time_in_lead.home_team.possession10 36
+7196 stats.relatedGames.games[].awayTeam.id 3921
+7084 stats.relatedGames.games[].awayTeam.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+7196 stats.relatedGames.games[].awayTeam.name 'Soyaux Angouleme'
+7196 stats.relatedGames.games[].awayTeam.score 31
+112 stats.relatedGames.games[].build 'oval-components'
+112 stats.relatedGames.games[].competitionId 1008
+112 stats.relatedGames.games[].competitionUrl 'european-champions-cup'
+7084 stats.relatedGames.games[].date '2025-12-19T18:30:00.000Z'
+112 stats.relatedGames.games[].dateTimeGMT '2026-05-02T14:00:00.000Z'
+112 stats.relatedGames.games[].date_time '2026-05-02T14:00:00.000Z'
+112 stats.relatedGames.games[].epochTime 1777730400
+7084 stats.relatedGames.games[].gameId 288797
+112 stats.relatedGames.games[].group None
+112 stats.relatedGames.games[].groupName '0'
+7196 stats.relatedGames.games[].homeTeam.id 4568
+7084 stats.relatedGames.games[].homeTeam.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+7196 stats.relatedGames.games[].homeTeam.name 'Carcassonne'
+7196 stats.relatedGames.games[].homeTeam.score 35
+112 stats.relatedGames.games[].id 288422
+7084 stats.relatedGames.games[].link 'https://www.rugbypass.com/live/carcassonne-vs-soyaux-angouleme/?g=288
+112 stats.relatedGames.games[].liveScores 11
+7084 stats.relatedGames.games[].path 'carcassonne-vs-soyaux-angouleme'
+112 stats.relatedGames.games[].round 7
+112 stats.relatedGames.games[].roundTitle 'SF'
+112 stats.relatedGames.games[].roundTypeId 2
+112 stats.relatedGames.games[].season 202501
+112 stats.relatedGames.games[].source 'oval'
+7084 stats.relatedGames.games[].state 2
+7196 stats.relatedGames.games[].status 'Result'
+7084 stats.relatedGames.games[].time 1766169000
+112 stats.relatedGames.games[].venue 'Aviva Stadium'
+112 stats.relatedGames.games[].venueTimezone 'Europe/Dublin'
+112 stats.relatedGames.games[].year 2026
+3598 stats.ruckSpeed.awayRucksAverage 0.33
+3598 stats.ruckSpeed.awayRucksWon 113
+3598 stats.ruckSpeed.hasStats True
+3598 stats.ruckSpeed.homeRucksAverage 0.48
+3598 stats.ruckSpeed.homeRucksWon 80
+3530 stats.ruckSpeed.sixPlus None
+68 stats.ruckSpeed.sixPlus.awayTeam 1
+68 stats.ruckSpeed.sixPlus.homeTeam 2
+3530 stats.ruckSpeed.threeToSix None
+68 stats.ruckSpeed.threeToSix.awayTeam 1
+68 stats.ruckSpeed.threeToSix.homeTeam 2
+3530 stats.ruckSpeed.zeroToThree None
+68 stats.ruckSpeed.zeroToThree.awayTeam 6
+68 stats.ruckSpeed.zeroToThree.homeTeam 6
+2971 stats.standings.groups[].name 'Eastern Conference'
+19773 stats.standings.groups[].standings[].bonusPoints 10
+19773 stats.standings.groups[].standings[].color '#2861b6'
+19773 stats.standings.groups[].standings[].drawn 1
+19773 stats.standings.groups[].standings[].id 2625
+19773 stats.standings.groups[].standings[].logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+19773 stats.standings.groups[].standings[].loosingBonusPoints 3
+19773 stats.standings.groups[].standings[].lost 5
+19773 stats.standings.groups[].standings[].name 'New England Free Jacks'
+19773 stats.standings.groups[].standings[].played 15
+19773 stats.standings.groups[].standings[].points 50
+19773 stats.standings.groups[].standings[].pointsAgainst 337
+19773 stats.standings.groups[].standings[].pointsDifference 86
+19773 stats.standings.groups[].standings[].pointsFor 423
+19773 stats.standings.groups[].standings[].position 1
+19773 stats.standings.groups[].standings[].triesAgainst 44
+19773 stats.standings.groups[].standings[].triesDifference 15
+19773 stats.standings.groups[].standings[].triesFor 59
+19773 stats.standings.groups[].standings[].tryBonusPoints 7
+19773 stats.standings.groups[].standings[].won 10
+3598 stats.standings.isConf True
+3598 stats.standings.isMensRankings False
+3598 stats.standings.isRankings False
+3598 stats.standings.isWomensRankings False
+32534 stats.standings.standings[].bonusPoints 18
+32534 stats.standings.standings[].color '#0028b4'
+32534 stats.standings.standings[].drawn 1
+32534 stats.standings.standings[].id 5020
+32534 stats.standings.standings[].logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+32534 stats.standings.standings[].loosingBonusPoints 3
+32534 stats.standings.standings[].lost 5
+32534 stats.standings.standings[].name 'Vannes'
+32534 stats.standings.standings[].played 30
+32534 stats.standings.standings[].points 116
+32534 stats.standings.standings[].pointsAgainst 543
+32534 stats.standings.standings[].pointsDifference 549
+32534 stats.standings.standings[].pointsFor 1092
+32534 stats.standings.standings[].position 1
+32534 stats.standings.standings[].triesAgainst 67
+32534 stats.standings.standings[].triesDifference 86
+32534 stats.standings.standings[].triesFor 153
+32534 stats.standings.standings[].tryBonusPoints 15
+32534 stats.standings.standings[].won 24
+4596 stats.standings.teams[].bonusPoints 12
+4596 stats.standings.teams[].color '#003660'
+4596 stats.standings.teams[].drawn 2
+4596 stats.standings.teams[].id 3620
+4596 stats.standings.teams[].logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+4596 stats.standings.teams[].loosingBonusPoints 3
+4596 stats.standings.teams[].lost 15
+4596 stats.standings.teams[].name 'Agen'
+4596 stats.standings.teams[].played 30
+4596 stats.standings.teams[].points 72
+4596 stats.standings.teams[].pointsAgainst 750
+4596 stats.standings.teams[].pointsDifference 46
+4596 stats.standings.teams[].pointsFor 796
+4596 stats.standings.teams[].position 7
+4596 stats.standings.teams[].triesAgainst 90
+4596 stats.standings.teams[].triesDifference 12
+4596 stats.standings.teams[].triesFor 102
+4596 stats.standings.teams[].tryBonusPoints 9
+4596 stats.standings.teams[].won 15
+25248 stats.substitutions.awayTeam[].id 'away-136250-100264'
+25248 stats.substitutions.awayTeam[].minute 22
+25248 stats.substitutions.awayTeam[].period 'first half'
+25248 stats.substitutions.awayTeam[].second 46
+25248 stats.substitutions.awayTeam[].side 'away'
+6 stats.substitutions.awayTeam[].subOff None
+25242 stats.substitutions.awayTeam[].subOff.id 136250
+25242 stats.substitutions.awayTeam[].subOff.image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/2633.png
+25242 stats.substitutions.awayTeam[].subOff.name 'Villiami Taulani'
+11 stats.substitutions.awayTeam[].subOn None
+25237 stats.substitutions.awayTeam[].subOn.id 100264
+25237 stats.substitutions.awayTeam[].subOn.image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/default.
+25237 stats.substitutions.awayTeam[].subOn.name 'Didier Tison'
+24867 stats.substitutions.homeTeam[].id 'home-244694-243105'
+24867 stats.substitutions.homeTeam[].minute 46
+24867 stats.substitutions.homeTeam[].period 'second half'
+24867 stats.substitutions.homeTeam[].second 38
+24867 stats.substitutions.homeTeam[].side 'home'
+8 stats.substitutions.homeTeam[].subOff None
+24859 stats.substitutions.homeTeam[].subOff.id 244694
+24859 stats.substitutions.homeTeam[].subOff.image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/default.
+24859 stats.substitutions.homeTeam[].subOff.name 'Valentin Gayraud'
+10 stats.substitutions.homeTeam[].subOn None
+24857 stats.substitutions.homeTeam[].subOn.id 243105
+24857 stats.substitutions.homeTeam[].subOn.image 'https://eu-cdn.rugbypass.com/webp-images/images/players/head/default.
+24857 stats.substitutions.homeTeam[].subOn.name 'Pierre Jouvin'
+14392 stats.teamStats.attack[].away '121'
+14392 stats.teamStats.attack[].home '101'
+14392 stats.teamStats.attack[].title 'Passes'
+14392 stats.teamStats.attack[].win 'rh'
+10794 stats.teamStats.defence[].away '120'
+10794 stats.teamStats.defence[].home '99'
+10794 stats.teamStats.defence[].title 'Tackles Made'
+10794 stats.teamStats.defence[].win 'rh'
+3598 stats.teamStats.entries.awayTeam.avgPoints 2
+3598 stats.teamStats.entries.awayTeam.entries 10
+3598 stats.teamStats.entries.homeTeam.avgPoints 4.1
+3598 stats.teamStats.entries.homeTeam.entries 7
+3598 stats.teamStats.hasBars True
+7196 stats.teamStats.kicks[].away '26'
+7196 stats.teamStats.kicks[].home '33'
+7196 stats.teamStats.kicks[].title 'Total Kicks'
+7196 stats.teamStats.kicks[].win 'lh'
+10794 stats.teamStats.penalties[].away '8'
+10794 stats.teamStats.penalties[].home '10'
+10794 stats.teamStats.penalties[].title 'Penalties Conceded'
+10794 stats.teamStats.penalties[].win 'lh'
+558 stats.teamStats.possession.awayData None
+12160 stats.teamStats.possession.awayData.bars[] 6
+12160 stats.teamStats.possession.awayData.percents[] '6%'
+3598 stats.teamStats.possession.awayPercent '48%'
+3040 stats.teamStats.possession.awayPercent10 '64%'
+3040 stats.teamStats.possession.homeAdvWin 'rh'
+558 stats.teamStats.possession.homeData None
+12160 stats.teamStats.possession.homeData.bars[] 20
+12160 stats.teamStats.possession.homeData.percents[] '20%'
+3598 stats.teamStats.possession.homePercent '52%'
+3040 stats.teamStats.possession.homePercent10 '36%'
+3040 stats.teamStats.possession.win 'lh'
+21588 stats.teamStats.setPlays[].away '4'
+21588 stats.teamStats.setPlays[].home '5'
+21588 stats.teamStats.setPlays[].title 'Scrums'
+21588 stats.teamStats.setPlays[].win 'lh'
+3598 stats.teamStats.snaphot None
+39578 stats.teamStats.statsSummary[].away '2'
+39578 stats.teamStats.statsSummary[].home '4'
+39578 stats.teamStats.statsSummary[].title 'Tries'
+39578 stats.teamStats.statsSummary[].win 'lh'
+3598 stats.teamStats.territory.awayDisplay '58%'
+3598 stats.teamStats.territory.awayPercent 58
+11492 stats.teamStats.territory.bars[] 18
+3598 stats.teamStats.territory.homeDisplay '42%'
+3598 stats.teamStats.territory.homePercent 42
+11492 stats.teamStats.territory.percents[] '18%'
+3598 stats.teamStats.territory.win 'rh'
+7196 stats.teamStats.turnovers[].away '7'
+7196 stats.teamStats.turnovers[].home '7'
+7196 stats.teamStats.turnovers[].title 'Turnovers Won'
+7196 stats.teamStats.turnovers[].win 'rh'
+3598 stats.teamsForm.awayTeamForm.color '#ec2f2f'
+17990 stats.teamsForm.awayTeamForm.games[].awayLogo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+17990 stats.teamsForm.awayTeamForm.games[].awayName 'Soyaux Angouleme'
+17990 stats.teamsForm.awayTeamForm.games[].homeLogo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+17990 stats.teamsForm.awayTeamForm.games[].homeName 'Aurillac'
+17990 stats.teamsForm.awayTeamForm.games[].score '51-17'
+17990 stats.teamsForm.awayTeamForm.games[].status 'W'
+3598 stats.teamsForm.awayTeamForm.id 6167
+3598 stats.teamsForm.awayTeamForm.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+3598 stats.teamsForm.awayTeamForm.name 'Aurillac'
+3598 stats.teamsForm.awayTeamForm.wrid '0'
+3598 stats.teamsForm.homeTeamForm.color '#003660'
+17990 stats.teamsForm.homeTeamForm.games[].awayLogo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+17990 stats.teamsForm.homeTeamForm.games[].awayName 'Agen'
+17990 stats.teamsForm.homeTeamForm.games[].homeLogo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+17990 stats.teamsForm.homeTeamForm.games[].homeName 'Narbonne'
+17990 stats.teamsForm.homeTeamForm.games[].score '21-46'
+17990 stats.teamsForm.homeTeamForm.games[].status 'W'
+3598 stats.teamsForm.homeTeamForm.id 3620
+3598 stats.teamsForm.homeTeamForm.logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+3598 stats.teamsForm.homeTeamForm.name 'Agen'
+3598 stats.teamsForm.homeTeamForm.wrid '0'
+25186 stats.teamsForm.statsList[].a '3'
+25186 stats.teamsForm.statsList[].aw True
+25186 stats.teamsForm.statsList[].h '3'
+25186 stats.teamsForm.statsList[].hw True
+25186 stats.teamsForm.statsList[].t 'Wins'
+54637 stats.teamsForm.teams[].color '#0028b4'
+273185 stats.teamsForm.teams[].games[].status 'W'
+54637 stats.teamsForm.teams[].id 5020
+54637 stats.teamsForm.teams[].logo 'https://eu-cdn.rugbypass.com/webp-images/images/team-images/logos/png
+54637 stats.teamsForm.teams[].name 'Vannes'
+54637 stats.teamsForm.teams[].position 1
+54637 stats.teamsForm.teams[].wrid '0'

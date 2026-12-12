@@ -88,7 +88,11 @@ def parse(t, url):
     rm = re.search(r'href="/officials/(\d+)"[^>]*>(.*?)</a>', info.get("Referee", ""), re.S)
     out["referee_id"], out["referee"] = (rm.group(1), clean(rm.group(2))) if rm else ("", clean(info.get("Referee")))
     out["touch_judges"] = clean(info.get("Touch Judges") or info.get("Touch Judge"))
-    out["video_referee"] = clean(info.get("Sr. Review") or info.get("Video Referee") or "")
+    # 12 Dec 2026: the pages label this row "Video Ref" / "Video Refs" (61 pages); earlier builds only looked for
+    # "Video Referee" / "Sr. Review", so the column was always blank.
+    out["video_referee"] = clean(info.get("Sr. Review") or info.get("Video Referee") or info.get("Video Ref") or info.get("Video Refs") or "")
+    # 12 Dec 2026: pages with more than one referee use the row label "Referees" (the single "Referee" row is absent there)
+    out["referees_all"] = clean(info.get("Referees") or "")
     pm = re.search(r'href="/players/(\d+)"[^>]*>(.*?)</a>', info.get("Official Player of the Match", ""), re.S)
     out["player_of_match_id"], out["player_of_match"] = (pm.group(1), clean(pm.group(2))) if pm else ("", "")
     # header
@@ -211,8 +215,10 @@ def main():
         base = {"competition": ix["competition"], "season": season, "match_id": mid}
         src = {"source_url": url}
         stats = g.pop("_stats")
+        ref_all = g.pop("referees_all")
         G.append({**base, **g, "home_penalties": stats.get("Penalties", ("", ""))[0], "away_penalties": stats.get("Penalties", ("", ""))[1],
-                  "home_scrums": stats.get("Scrums", ("", ""))[0], "away_scrums": stats.get("Scrums", ("", ""))[1], **src})
+                  "home_scrums": stats.get("Scrums", ("", ""))[0], "away_scrums": stats.get("Scrums", ("", ""))[1], **src,
+                  "referees_all": ref_all})  # extra column (12 Dec 2026), after source_url
         for side in ("home", "away"):
             team = g[side + "_team"]
             i = 0 if side == "home" else 1
@@ -235,6 +241,8 @@ def main():
                 if k not in keys: keys.append(k)
         if "source_url" in keys:
             keys.remove("source_url"); keys.append("source_url")
+        if "referees_all" in keys:   # extra columns appended after source_url so existing column order is unchanged
+            keys.remove("referees_all"); keys.append("referees_all")
         with open(os.path.join(DATA, name), "w", newline="") as fh:
             wr = csv.DictWriter(fh, fieldnames=keys); wr.writeheader(); wr.writerows(rows_)
         print(name, len(rows_))

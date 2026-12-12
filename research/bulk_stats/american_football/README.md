@@ -69,3 +69,6 @@ permitted; see ml/source_audit.py and ml/bulk_history.py), and for that reader E
 nfldata (Lee Sharpe / nflverse) publishes no licence in its README; treat as research use with attribution. NFL.com terms quoted above.
 
 Total folder size: 2.6M.
+
+## Extra fields (12 Dec 2026)
+Checked every saved raw file (raw/nfldata/*.csv.gz, raw/probe/*): each nfldata column is already in data/*.csv, so there are no raw-only statistics to add. The betting columns of nfldata games.csv (spread, moneylines, totals lines, odds) were removed before the raw file was stored and stay out. The probe folder holds documentation / empty stubs plus one NFL.com game-center page (2025 week 1, probe of the terms) that is deliberately not tabled: the NFL terms restrict automated harvesting (see the audit answers above) and only the linescore and leaders are in its HTML. No file in data/ was changed; a copy of the earlier data/ is in `data_prev_extra_1212/`.

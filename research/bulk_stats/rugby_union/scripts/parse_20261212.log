@@ -1,0 +1,16 @@
+games.csv 3472
+player_game_stats.csv 156977
+team_game_stats.csv 6944
+scoring_events.csv 171905
+games_extra.csv 3472
+team_game_extra.csv 6944
+key_events.csv.gz 47143
+sinbin_ends.csv 3567
+substitutions.csv.gz 59373
+commentary.csv.gz 139158
+player_game_extra.csv 92
+unfinished in-scope pages skipped 265 event types {'try': 22294, 'conversion': 16589, 'penalty': 9405, 'yellow-card': 4250, 'drop-goal': 197, 'red-card': 426}
+
+real	1m36.343s
+user	1m5.466s
+sys	0m1.436s
