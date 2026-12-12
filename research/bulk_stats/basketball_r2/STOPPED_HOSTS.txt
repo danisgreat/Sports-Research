@@ -1,2 +1,9 @@
 www.euroleague.net
 en.wikipedia.org
+www.fiba.basketball | 2026-12-12 | HTTP 403 'The request is blocked' (WAF) to headless Chromium at /en/events/fiba-basketball-world-cup-2023/games/100763-ANG-ITA (basketball_r2); python fetches earlier returned 200 but the host now refused a client: stopped, no retry, no bypass
+api-prod.lnb.fr | 2026-12-12 | HTTP 403 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass
+www.pba.ph | 2026-12-12 | HTTP 403 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass
+www.tbf.org.tr | 2026-12-12 | HTTP 403 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass
+www.fibaeurope.com | 2026-12-12 | HTTP 403 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass
+www.euroleaguebasketball.net | 2026-12-12 | HTTP 429 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass
+www.eurocupbasketball.com | 2026-12-12 | HTTP 429 on a single probe request in the 12 Dec gap round (basketball_r2); no retry, no bypass

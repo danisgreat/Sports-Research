@@ -463,3 +463,26 @@ Savant CSVs (all 116 columns are tabled in every file); FanGraphs JSON (KBO / NP
 
 ### Rebuild
 `cd baseball_r2; python3 -I scripts/build_statsapi_extra.py` (writes the 7 statsapi side tables; delete the old files first if the number of parts may shrink), `python3 -I scripts/build_retrosheet_extra.py`, `python3 -I scripts/build_standings_extra.py`, `python3 -I scripts/extract_npb_extra.py`; checks: `scripts/check_extra.py` (about 5 min), `check_retrosheet_extra.py`, `check_npb_extra.py`.
+
+## Gap fill (12 Dec 2026)
+Full notes, URL patterns, audit results and limits: GAPS_1212.md. Audit rows: SOURCES_TRIED.csv (rows dated "2026-12-12 gap fill"). Existing tables and columns are unchanged; everything below is new, with source_url, retrieved_at and source_type (original or workaround) on every row, cutoff 2026-12-09. No new stopped hosts (no 403/429/challenge anywhere).
+Retrosheet attribution: "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org."
+
+New tables (data/):
+| table(s) | content | key columns | source_type |
+|---|---|---|---|
+| retrosheet_csv_batting, _pitching, _fielding, _teamstats, _gameinfo, _allplayers, _plays_YYYY | Retrosheet 2021-2026 per-game player rows, events | gid + id + team + b_seq / p_seq / (fielding seq) | original |
+| npb_batter_game_parsed, npb_pa_parsed_part* | NPB first team: per batter-game and per PA counts parsed from the printed result strings (2B, 3B, HR, BB, IBB, HBP, SO, SF, SH, GIDP ...) | game_key + player_id (+ row_no, inning for the PA table) | original |
+| npb_farm_games, npb_farm_batting_box, npb_farm_pitching_box, npb_farm_batter_game_parsed, npb_farm_pa_parsed | NPB farm league box scores (growing while the download runs) | game_key + player_id | original |
+| npb_season_batting, _pitching, _fielding | NPB season player stats, first team and farm, 2021-2026 (full counting stats) | year + level + competition_scope + team_code + player | original |
+| milb_games, milb_linescore_innings, milb_game_details, milb_officials, milb_team_game_stats, milb_player_game_batting, milb_player_game_pitching, milb_player_game_fielding, milb_lineups, milb_players, milb_plays (_partNN) | statsapi MiLB / college / international feeds (growing while the download runs; milb_games lists every scheduled game incl. cancelled and already-held leagues) | sport_id, league_id, season, game_pk, player_id, side | original |
+| kbo_team_player_season_2026_*, kbo_player_gamelog_2026, kbo_player_career_by_year, kbo_player_bio, kbo_player_last5_games | KBO English site, 2026 per-game logs for 400 listed players, career by year | pcode + game_date + opp | original |
+| gsa_baseball_games, _batting_box, _pitching_box, _team_box, _box_notes | CPBL 2021-26 and Premier12 2024 per-match boxes (growing while the download runs) | match_id + player_id | workaround (Global Sports Archive / Data Sports Group, terms not found) |
+| big6_games, big6_batting_box, big6_pitching_box, big6_game_notes | Tokyo Big6 university league boxes 2021-2026 | game_id + player_id | original |
+| ncaa_baseball_scoreboard_games | NCAA D1/D2/D3 daily scoreboard results (no players) | ncaa_game_id | original |
+| cuba_sn_player_season_batting, _pitching, cuba_sn_standings | Serie Nacional season totals (no per-game data) | series + team_slug + jugador | workaround (fan site) |
+| statcast_extra_pitches_ST_YYYY / _ASG_YYYY | Savant pitch rows for Spring Training and All-Star games | game_pk + at_bat_number + pitch_number | original |
+| statsapi_duplicate_game_audit_1212 | audit of the duplicated game keys | competition + season + game_pk | n/a |
+
+Per-game player rows (for the player_year rebuild): retrosheet_csv_batting/pitching/fielding, npb_batter_game_parsed, npb_farm_batting_box/pitching_box, milb_player_game_batting/pitching/fielding, gsa_baseball_batting_box/pitching_box, big6_batting_box/pitching_box, kbo_player_gamelog_2026. Season-only tables: npb_season_*, kbo_team_player_season_2026_*, kbo_player_career_by_year, cuba_sn_*.
+Downloaders (detached, resumable; logs *_dl_1212.log; all started by scripts/run_*_1212.sh; restart them all with scripts/resume_all_1212.sh): milb (about 54,600 games, 30+ h), npb_farm, gsa, ncaa. Offline extractors (rerun after downloads): scripts/extract_*_1212.py; checks: scripts/verify_retro_1212.py, verify_misc_1212.py, verify_milb_1212.py.

@@ -238,3 +238,7 @@ Derived player-by-year tables for all ten sports are in `player_year/` (about 98
 ## Update of 12 December 2026 (fourteenth; held-back play-by-play tables committed)
 
 At the owner's request the 24 files held back from the twelfth snapshot (about 750 MB: sportsdataverse college basketball plays and shots, StatsBomb 360 frames) are committed, in three pushes. Nothing is held back.
+
+## Update of 12 December 2026 (automated snapshot, interim1)
+
+Tables extracted offline from the raw downloads that had finished, rebuilt player-by-year tables for the sources with builders, checked (price/secret/header scans, source audit at fetch time, full tests) and pushed by `research/bulk_stats/pipeline/pipeline.sh` at the owner's request (1039 changed files). Values as recorded; per-folder READMEs and `GAPS_1212.md` list sources, licences, checks and gaps.

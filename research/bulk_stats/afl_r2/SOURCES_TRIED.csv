@@ -32,3 +32,8 @@ AFL (official match stats),api.afl.com.au,https://api.afl.com.au/,REFUSED,403,of
 open AFL datasets,zenodo.org,https://zenodo.org/search?q=AFL,BLOCKED,,record search / API,no,"2026-12-10: robots audit BLOCKED_FOR_AI for /search and /api/records; not fetched, not probed",original
 SANFL player stats,sanfl.com.au / www.sanflnow.com.au,https://sanfl.com.au/league/player-stats/,NO_RULES_FILE / ALLOWED,200,WordPress shell (no stats); sanflnow is a video site,no,2026-12-10 gap round b: no data
 AFLW player stats,www.aflw.com.au / aflwomens.com.au,(roots),RULES_UNKNOWN,URLError,,no,2026-12-10 gap round b: refused
+WAFL grades 2026,www.wafl.com.au,https://www.wafl.com.au/match/<grade>-<home>-v-<away>-round-N-2026,NO_RULES_FILE / ALLOWED,200,"Champion Data player stats for league, reserves, colts, rogers cup, WAFLW, PSA, talent, futures",yes,2026 only; past-year slugs return the site's 'Not found' template,original
+SANFL 2021-26,sanfl.com.au,https://sanfl.com.au/league/matches/,NO_RULES_FILE,200,WordPress shell; match and stats widgets are script-loaded from an unnamed third party,no,no static data,original
+AFLW / VFL / VFLW / Talent League / preseason,www.aflw.com.au / www.vfl.com.au / aflwstats.com / api.afl.com.au / womens.afltables.com,(roots),RULES_UNKNOWN / BLOCKED,,,no,2026-12-12 gap round c: refused,original
+AFL stats,aflapi.afl.com.au,https://aflapi.afl.com.au/afl/v2/matches/<id>,NO_RULES_FILE,200,scores only; /statistics and /playerStats routes 404,no,2026-12-12,original
+AFL Tables 2021-26,afltables.com,(existing),ALLOWED,200,"already complete (1,280 games)",yes (existing),no gap found,original
