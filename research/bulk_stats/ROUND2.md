@@ -213,4 +213,4 @@ Taken at about 13:15 UTC. Header scans (price, odds, spread, ticket, fantasy, pr
 
 ## Update of 12 December 2026 (eleventh snapshot; the nine held-back tables committed)
 
-At the owner's request the nine tables held back on 10 December (about 530 MB, none over 82 MB) are now in git, in three pushes: college football plays (2 files), NHL mirror plays (2 files) and sportsdataverse basketball (5 files). Header scans: no price, odds, spread, ticket, fantasy, prediction or betting columns; no secrets. `HELD_BACK.md` now says nothing is held back. No other change.
+At the owner's request the nine tables held back on 10 December (about 530 MB, none over 82 MB) are now in git, in two pushes: college football plays (2 files) and NHL mirror plays (2 files), then sportsdataverse basketball (5 files). Header scans: no price, odds, spread, ticket, fantasy, prediction or betting columns; no secrets. `HELD_BACK.md` now says nothing is held back. No other change.

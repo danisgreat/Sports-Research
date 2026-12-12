@@ -1,6 +1,6 @@
 # Tables built but not committed (size)
 
-Nothing is held back now. The nine tables held back on 10 December 2026 (about 530 MB, at the owner's choice) were committed on 12 December 2026 at the owner's request, in three pushes (college football, hockey, basketball). They can still be rebuilt by the scripts below.
+Nothing is held back now. The nine tables held back on 10 December 2026 (about 530 MB, at the owner's choice) were committed on 12 December 2026 at the owner's request, in two pushes (college football and hockey, then basketball). They can still be rebuilt by the scripts below.
 
 | file | size | rebuild |
 |---|---|---|
