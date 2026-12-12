@@ -1,0 +1,29 @@
+{
+ "source_key": "esake",
+ "rows_in_game_level_table": 20545,
+ "rows_without_game_row": 0,
+ "minutes_unparsed_nonblank": 0,
+ "rows_dropped_no_player_identity": 0,
+ "rows_dropped_no_date": 0,
+ "games_dropped_no_date": 0,
+ "rows_dropped_after_cutoff_2026-12-09": 0,
+ "games_dropped_after_cutoff": 0,
+ "rows_dropped_before_2021-01-01": 0,
+ "games_dropped_before_2021": 0,
+ "rows_used": 20545,
+ "games_used": 875,
+ "duplicate_rows_same_game_team_player": 0,
+ "output_rows": 2465,
+ "output_files": "esake_player_year.csv (899881 bytes, 2465 rows)",
+ "distinct_players_player_key": 766,
+ "rows_by_competition_year": {
+  "Greek Basket League (ESAKE)|2021": 196,
+  "Greek Basket League (ESAKE)|2022": 449,
+  "Greek Basket League (ESAKE)|2023": 465,
+  "Greek Basket League (ESAKE)|2024": 424,
+  "Greek Basket League (ESAKE)|2025": 453,
+  "Greek Basket League (ESAKE)|2026": 478
+ },
+ "minutes_note": "hh:mm:ss strings, summed in seconds",
+ "seconds": 0.7
+}

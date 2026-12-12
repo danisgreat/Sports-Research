@@ -1,0 +1,64 @@
+{
+ "source": "statsapi",
+ "games_rows": 45383,
+ "games_duplicated_keys_removed": 1399,
+ "game_details_duplicated_keys": 186,
+ "duplicated_keys_with_different_local_dates": 1,
+ "games_listed_after_cutoff_in_games_table": 7,
+ "games_without_date_in_games_table": 0,
+ "batters": {
+  "input_rows": 948587,
+  "exact_duplicate_rows_removed": 4054,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "rows_game_status_not_final": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 52512
+ },
+ "tables": {
+  "statsapi_batters_by_year": {
+   "rows": 52512,
+   "files": [
+    {
+     "file": "statsapi_batters_by_year.csv.gz",
+     "bytes": 2161580
+    }
+   ]
+  },
+  "statsapi_pitchers_by_year": {
+   "rows": 49344,
+   "files": [
+    {
+     "file": "statsapi_pitchers_by_year.csv.gz",
+     "bytes": 2686271
+    }
+   ]
+  }
+ },
+ "pitchers": {
+  "input_rows": 415556,
+  "exact_duplicate_rows_removed": 1896,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "rows_game_status_not_final": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "rows_outs_column_differs_from_innings_pitched": 0,
+  "output_rows": 49344
+ },
+ "games_after_cutoff_with_player_rows": 0,
+ "notes": [
+  "when a duplicated key carries different local dates (suspended / resumed games) the earliest date is used.",
+  "games.csv.gz holds 1399 duplicated (competition, season, game_pk) keys; player rows of duplicated games were exact duplicates and are removed before summing.",
+  "game_details.csv.gz holds 186 exact duplicate rows (the 186 duplicated schedule-derived keys named in the brief); it is not used.",
+  "games_in_box_score = rows in the box score; games_played = sum of the feed gamesPlayed flag (0 for listed players who did not play).",
+  "IP is carried as outs_pitched = 3 x whole + thirds from inningsPitched; the feed outs column is not summed separately (it equals it in all rows when present)."
+ ]
+}

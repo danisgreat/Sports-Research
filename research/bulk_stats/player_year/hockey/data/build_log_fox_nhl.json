@@ -1,0 +1,53 @@
+{
+ "source": "fox_nhl",
+ "fox_games_listed": 1962,
+ "fox_games_duplicate_ids": 0,
+ "skaters": {
+  "input_rows": 74384,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 3660
+ },
+ "tables": {
+  "fox_nhl_skaters_by_year": {
+   "rows": 3660,
+   "files": [
+    {
+     "file": "fox_nhl_skaters_by_year.csv",
+     "bytes": 1125210
+    }
+   ]
+  },
+  "fox_nhl_goalies_by_year": {
+   "rows": 322,
+   "files": [
+    {
+     "file": "fox_nhl_goalies_by_year.csv",
+     "bytes": 93439
+    }
+   ]
+  }
+ },
+ "goalies": {
+  "input_rows": 4143,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 322
+ },
+ "notes": [
+  "Fox skater columns TA and GA kept under the page labels (ta_as_labelled, ga_as_labelled); the page does not define them (takeaways / giveaways likely).",
+  "Fox NHL box pages cover 2025-26 (partial) and 2026-27 only."
+ ]
+}

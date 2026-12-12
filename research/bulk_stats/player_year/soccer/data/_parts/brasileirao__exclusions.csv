@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+brasileirao,1520,0,0,0,1520,date = date column of brasileirao_games.csv (no player appearance / minutes data in the source: goals and cards only)

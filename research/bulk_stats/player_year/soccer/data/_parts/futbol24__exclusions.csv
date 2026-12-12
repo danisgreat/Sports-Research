@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,excluded_postponed,note
+futbol24,3051,0,0,0,3049,2,date = date part of the page's kickoff timestamp (UTC offset +00:00); Postp. matches dropped; Walkover/Abandoned kept as recorded

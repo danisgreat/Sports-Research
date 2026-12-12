@@ -1,0 +1,93 @@
+{
+ "source": "fangraphs_season",
+ "mlb_batters": {
+  "input_rows": 8856,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 8856
+ },
+ "tables": {
+  "fangraphs_mlb_batters_season": {
+   "rows": 8856,
+   "files": [
+    {
+     "file": "fangraphs_mlb_batters_season.csv.gz",
+     "bytes": 261742
+    }
+   ]
+  },
+  "fangraphs_mlb_pitchers_season": {
+   "rows": 5239,
+   "files": [
+    {
+     "file": "fangraphs_mlb_pitchers_season.csv",
+     "bytes": 2067719
+    }
+   ]
+  },
+  "fangraphs_kbo_batters_season": {
+   "rows": 3488,
+   "files": [
+    {
+     "file": "fangraphs_kbo_batters_season.csv",
+     "bytes": 1443904
+    }
+   ]
+  },
+  "fangraphs_kbo_pitchers_season": {
+   "rows": 1738,
+   "files": [
+    {
+     "file": "fangraphs_kbo_pitchers_season.csv",
+     "bytes": 756435
+    }
+   ]
+  },
+  "fangraphs_npb_batters_season": {
+   "rows": 4240,
+   "files": [
+    {
+     "file": "fangraphs_npb_batters_season.csv",
+     "bytes": 1711557
+    }
+   ]
+  },
+  "fangraphs_npb_pitchers_season": {
+   "rows": 2136,
+   "files": [
+    {
+     "file": "fangraphs_npb_pitchers_season.csv",
+     "bytes": 909151
+    }
+   ]
+  }
+ },
+ "mlb_pitchers": {
+  "input_rows": 5239,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 5239
+ },
+ "kbo_batters": {
+  "input_rows": 3488,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 3488
+ },
+ "kbo_pitchers": {
+  "input_rows": 1738,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 1738
+ },
+ "npb_batters": {
+  "input_rows": 4240,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 4240
+ },
+ "npb_pitchers": {
+  "input_rows": 2136,
+  "exact_duplicate_rows_removed": 0,
+  "output_rows": 2136
+ },
+ "notes": [
+  "FanGraphs tables are SEASON totals as published (one row per player-season-team, or \"- - -\" = all teams of a multi-team season); nothing is summed from games. Counting columns only (G, AB, PA, H, ... ); rates, WAR, wOBA, wRC+, FIP etc. are not copied. MLB table = regular season only.",
+  "Prefix stat_ is kept to show these are published season stats; outs_pitched = 3 x whole + thirds from the published IP."
+ ]
+}

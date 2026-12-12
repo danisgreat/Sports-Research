@@ -1,0 +1,27 @@
+team_stat,player_col,compared,equal,differ,net_player_minus_team
+All Run Metres,allRunMetres,3112,0,3112,-26382.0
+All Runs,allRuns,3112,3108,4,-462.0
+Kick Return Metres,kickReturnMetres,3112,59,3053,-7678.0
+Line Breaks,lineBreaks,3112,3108,4,-5.0
+Post Contact Metres,postContactMetres,3112,0,3112,-23762.0
+Tackle Breaks,tackleBreaks,3112,3108,4,-95.0
+Ineffective Tackles,ineffectiveTackles,3112,3108,4,-8.0
+Intercepts,intercepts,1730,1729,1,-1.0
+Missed Tackles,missedTackles,3112,3108,4,-103.0
+Tackles Made,tacklesMade,3112,3105,7,-920.0
+Bombs,bombKicks,3110,3106,4,-15.0
+Forced Drop Outs,forcedDropOutKicks,2844,2840,4,-8.0
+Grubbers,grubberKicks,3110,3106,4,-20.0
+Kicking Metres,kickMetres,3112,530,2582,-6038.0
+Kicks,kicks,3112,3108,4,-74.0
+Errors,errors,3112,3108,4,-29.0
+Inside 10 Metres,offsideWithinTenMetres,1928,1927,1,-1.0
+On Reports,onReport,2452,2452,0,0.0
+Penalties Conceded,penalties,3112,3106,6,-7.0
+Ruck Infringements,ruckInfringements,2490,2487,3,-8.0
+Send Offs,sendOffs,72,72,0,0.0
+Sin Bins,sinBins,1096,1095,1,-1.0
+Dummy Passes,dummyPasses,3112,3108,4,-18.0
+Offloads,offloads,3112,3108,4,-8.0
+Receipts,receipts,3112,3106,6,-1196.0
+Total Passes,passes,3112,3108,4,-670.0

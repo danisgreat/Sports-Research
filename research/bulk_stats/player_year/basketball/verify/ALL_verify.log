@@ -1,0 +1,36 @@
+source acb: output rows 2777; game-level rows used 25472; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_acb.csv
+conservation: 26/26 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source esake: output rows 2465; game-level rows used 20545; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_esake.csv
+conservation: 22/22 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source espn_mbb: output rows 107712; game-level rows used 1147813; dropped {'before_2021': 43198}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_espn_mbb.csv
+conservation: 20/20 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source espn_nba: output rows 7424; game-level rows used 211803; dropped {'before_2021': 1855}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_espn_nba.csv
+conservation: 22/22 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source espn_wnba: output rows 1894; game-level rows used 37391; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_espn_wnba.csv
+conservation: 22/22 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source fox_nba: output rows 2928; game-level rows used 37678; dropped {'before_2021': 1525}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_fox_nba.csv
+conservation: 20/20 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source gleague: output rows 7973; game-level rows used 91420; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 11 rows, 2 games -> verify/minutes_anomalies_gleague.csv
+conservation: 23/23 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source nbl: output rows 1718; game-level rows used 18442; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_nbl.csv
+conservation: 22/22 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal
+source ncaa_mbb: output rows 75621; game-level rows used 730559; dropped {'before_2021': 29297}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_ncaa_mbb.csv
+conservation: 18/18 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal

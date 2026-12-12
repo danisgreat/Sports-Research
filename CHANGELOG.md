@@ -1,5 +1,11 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 12 December 2026 (thirteenth) — bulk statistics, player statistics by year (owner request; no version change)
+
+Owner: individual statistics of players, year by year, for the leagues extracted, from 2021 to 9 December 2026. [Index](research/bulk_stats/player_year/README.md).
+- Derived tables, one per source, aggregated from the extracted match-level tables (counting stats and games only; no ratios; players matched within one source). Checked against team totals and by recomputing 20 random rows per table; coverage gaps listed per competition-year. Values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
 ## 12 December 2026 (twelfth) — bulk statistics, extra fields from the raw files (owner request; no version change)
 
 Owner: extract additional stats from the raw data already collected, and add them to the existing tables where possible. [Index](research/bulk_stats/ROUND2.md).

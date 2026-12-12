@@ -1,0 +1,5 @@
+source,rule,n
+Cricsheet,undated match excluded,0
+Cricsheet,start_date after 2026-12-09 excluded,0
+Cricsheet,latest match start_date included,2026-12-08
+Cricsheet,matches whose end_date is in a later calendar year than start_date (assigned to start year),0

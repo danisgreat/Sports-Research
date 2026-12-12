@@ -1,0 +1,4 @@
+source espn_wnba: output rows 1894; game-level rows used 37391; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_espn_wnba.csv
+conservation: 22/22 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal

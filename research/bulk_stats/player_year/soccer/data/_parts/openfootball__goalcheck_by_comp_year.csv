@@ -1,0 +1,11 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+openfootball,ENG-PL,2025-26,2025,186,186,174,510.0,14.0,524,186,186,1.0,0.9355,524.0,0.0,True
+openfootball,ENG-PL,2025-26,2026,194,194,182,509.0,12.0,521,194,194,1.0,0.9381,521.0,0.0,True
+openfootball,ESP-LL,2025-26,2025,171,171,167,433.0,4.0,437,171,171,1.0,0.9766,437.0,0.0,True
+openfootball,ESP-LL,2025-26,2026,209,209,202,579.0,8.0,587,209,209,1.0,0.9665,587.0,0.0,True
+openfootball,FRA-L1,2025-26,2025,144,142,131,398.0,11.0,411,144,142,0.9861,0.9097,409.0,-2.0,False
+openfootball,FRA-L1,2025-26,2026,161,161,152,442.0,10.0,452,161,161,1.0,0.9441,452.0,0.0,True
+openfootball,GER-BL,2025-26,2025,135,135,132,423.0,3.0,426,135,135,1.0,0.9778,426.0,0.0,True
+openfootball,GER-BL,2025-26,2026,171,171,164,556.0,8.0,564,171,171,1.0,0.9591,564.0,0.0,True
+openfootball,ITA-SA,2025-26,2025,166,166,163,385.0,3.0,388,166,166,1.0,0.9819,388.0,0.0,True
+openfootball,ITA-SA,2025-26,2026,214,214,201,521.0,13.0,534,214,214,1.0,0.9393,534.0,0.0,True

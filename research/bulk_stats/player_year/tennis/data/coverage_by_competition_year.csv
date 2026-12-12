@@ -1,0 +1,359 @@
+sport,source,source_description,competition,year,player_year_rows,player_matches,player_matches_with_serve_stats,per_match_stats,note
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2021,290,2248,2248,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2022,270,2302,2302,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2023,282,2084,2082,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2024,260,2088,2088,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2025,240,1536,1536,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 250 singles,2026,85,222,222,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 500 singles,2021,143,638,638,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 500 singles,2022,163,858,858,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 500 singles,2023,164,864,864,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 500 singles,2024,160,866,864,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP 500 singles,2025,160,1016,1014,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Finals singles,2021,10,30,30,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Finals singles,2022,8,30,30,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Finals singles,2023,9,30,30,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Finals singles,2024,8,30,30,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Finals singles,2025,8,30,30,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2021,186,1010,1010,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2022,198,1008,1008,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2023,191,1014,1014,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2024,189,1010,1010,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2025,193,1010,1006,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Grand Slam singles,2026,128,160,160,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Masters 1000 singles,2021,145,1016,1014,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Masters 1000 singles,2022,134,1034,1034,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Masters 1000 singles,2023,161,1376,1376,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Masters 1000 singles,2024,166,1382,1382,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Masters 1000 singles,2025,166,1538,1538,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2021,38,102,90,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2022,49,154,138,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2023,53,138,126,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2024,89,256,256,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2025,20,46,46,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),ATP Tour (other) singles,2026,18,50,50,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Davis Cup singles (TML),2021,166,258,246,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Davis Cup singles (TML),2022,203,416,122,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Davis Cup singles (TML),2023,228,444,136,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Davis Cup singles (TML),2024,267,520,444,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Davis Cup singles (TML),2025,279,500,164,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Olympics singles (TML),2021,64,128,0,yes,
+Tennis,tml,TML ATP tour-level singles with serve stats (to 2026-01-21),Olympics singles (TML),2024,64,126,122,yes,
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2021,152,784,784,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2022,149,880,880,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2023,146,992,992,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2024,135,1140,1140,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2025,125,1144,1144,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 doubles main,2026,134,1148,1148,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2021,149,932,932,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2022,143,1042,1042,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2023,173,1296,1296,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2024,162,1486,1486,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2025,164,1642,1642,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles main,2026,178,1646,1646,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2021,165,408,408,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2022,164,456,446,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2023,176,522,522,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2024,170,600,600,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2025,174,604,604,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 1000 singles qualifying,2026,193,606,606,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2021,217,644,644,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2022,268,1036,1036,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2023,285,1332,1332,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2024,338,1404,1404,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2025,438,2340,2340,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 doubles main,2026,530,2868,2864,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2021,255,920,920,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2022,288,1474,1474,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2023,342,1894,1894,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2024,369,2252,2252,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2025,454,3216,3216,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles main,2026,543,4072,4072,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2021,113,166,166,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2022,158,270,270,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2023,223,394,394,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2024,282,514,514,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2025,365,818,818,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 125 singles qualifying,2026,481,1158,1158,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2021,323,1688,1688,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2022,304,1720,1720,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2023,314,1752,1752,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2024,292,1332,1332,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2025,288,1112,1112,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 doubles main,2026,280,1272,1272,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 mixed main,2026,8,12,12,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2021,272,1840,1840,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2022,285,1840,1840,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2023,287,1854,1854,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2024,260,1448,1448,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2025,271,1198,1198,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles main,2026,265,1348,1348,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2021,308,846,846,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2022,343,1006,1006,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2023,350,924,924,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2024,313,768,768,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2025,283,624,624,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 250 singles qualifying,2026,294,678,678,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2021,203,884,884,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2022,158,640,640,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2023,131,684,684,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2024,191,936,936,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2025,180,944,944,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 doubles main,2026,178,972,972,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2021,212,968,968,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2022,149,672,672,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2023,137,670,670,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2024,168,976,976,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2025,163,948,948,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles main,2026,166,986,982,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2021,187,402,402,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2022,215,480,480,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2023,190,408,408,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2024,209,496,496,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2025,202,512,512,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA 500 singles qualifying,2026,202,504,504,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2021,16,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2022,16,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2023,28,88,88,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2024,16,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2025,16,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals doubles main,2026,16,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2021,8,30,30,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2022,8,30,30,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2023,20,60,60,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2024,9,30,30,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2025,9,30,30,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Finals singles main,2026,9,30,30,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam doubles main,2025,198,1008,1008,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam doubles main,2026,206,1008,1008,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam singles main,2025,181,1016,1016,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam singles main,2026,190,1016,1016,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam singles qualifying,2025,228,896,896,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,wta_api,WTA official API with serve stats,WTA Grand Slam singles qualifying,2026,228,896,896,yes,singles/doubles are separate competitions; doubles stats are team stats given to both partners
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2021,168,756,756,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2022,220,1302,1302,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2023,178,1250,1250,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2024,259,1544,1544,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2025,211,1172,1172,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted ATP singles,2026,182,974,974,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2021,178,632,632,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2022,230,724,724,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2023,195,684,684,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2024,211,914,914,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2025,299,1142,1142,yes,
+Tennis,mcp,"Match Charting Project charted subset (stats, no results)",MCP charted WTA singles,2026,188,900,900,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Roland-Garros Men’s Singles,2026,128,252,248,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Roland-Garros Women’s Singles,2026,128,254,254,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Boys' Singles,2026,64,126,126,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Boys' WC Singles,2026,8,14,14,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Exhibition Singles,2026,2,2,2,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Girls' Singles,2026,64,126,126,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Girls' WC Singles,2026,8,14,14,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Junior Boys' Qual Singles,2026,32,48,48,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Junior Girls' Qual Singles,2026,32,48,48,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Men's Qual Singles,2026,128,222,222,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Men's Singles,2026,128,254,254,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open WC Men's Singles,2026,16,30,30,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open WC Quad Singles,2026,16,30,30,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open WC Women's Singles,2026,16,30,30,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Women's Qual Singles,2026,128,224,224,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,US Open Women's Singles,2026,128,254,254,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Boys' 14&U Singles Consolation Play-Offs,2026,12,18,18,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Boys' 14&Under Singles,2026,17,54,54,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Boys' Singles,2026,64,126,126,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Gentlemen's Qualifying Singles,2026,128,224,224,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Gentlemen's Singles,2026,128,254,254,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Gentlemen's Wheelchair Singles,2026,16,30,30,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Girls' 14&U Singles Consolation Play-Offs,2026,12,18,18,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Girls' 14&Under Singles,2026,16,54,54,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Girls' Singles,2026,64,126,126,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Ladies' Qualifying Singles,2026,128,224,224,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Ladies' Singles,2026,128,254,254,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Ladies' Wheelchair Singles,2026,16,30,30,yes,
+Tennis,slams2026,Slam 2026 official feeds singles with stats,Wimbledon Quad Wheelchair Singles,2026,8,14,14,yes,
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Boys' Doubles,2026,64,120,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Boys' Singles,2026,64,126,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Boys' WC Doubles,2026,8,12,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Boys' WC Singles,2026,8,14,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Exhibition Singles,2026,2,2,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Girls' Doubles,2026,64,124,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Girls' Singles,2026,64,126,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Girls' WC Doubles,2026,8,12,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Girls' WC Singles,2026,8,14,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Junior Boys' Qual Singles,2026,32,48,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Junior Girls' Qual Singles,2026,37,48,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Men's Doubles,2026,128,244,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Men's Qual Singles,2026,128,222,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Men's Qual Wildcard Challenge,2026,4,6,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Men's Singles,2026,128,254,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Mixed Doubles,2026,32,60,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Mixed Doubles Qualifying,2026,16,24,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Stars of the Open,2026,8,8,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Men's Doubles,2026,16,28,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Men's Singles,2026,16,30,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Quad Doubles,2026,16,28,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Quad Singles,2026,16,30,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Women's Doubles,2026,16,28,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open WC Women's Singles,2026,16,30,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Women's Doubles,2026,128,248,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Women's Qual Singles,2026,128,224,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Women's Qual Wildcard Challenge,2026,4,6,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",US Open Women's Singles,2026,128,254,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Boys' 14&U Singles Consolation Play-Offs,2026,12,18,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Boys' 14&Under Singles,2026,17,54,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Boys' Doubles,2026,64,120,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Boys' Singles,2026,64,126,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Doubles,2026,128,244,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Invitation Doubles,2026,17,52,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Qualifying Singles,2026,128,224,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Singles,2026,128,254,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Wheelchair Doubles,2026,16,28,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Gentlemen's Wheelchair Singles,2026,16,30,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Girls' 14&U Singles Consolation Play-Offs,2026,12,18,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Girls' 14&Under Singles,2026,16,54,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Girls' Doubles,2026,64,124,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Girls' Singles,2026,64,126,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Doubles,2026,128,248,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Invitation Doubles,2026,16,52,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Qualifying Singles,2026,128,224,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Singles,2026,128,254,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Wheelchair Doubles,2026,16,28,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Ladies' Wheelchair Singles,2026,16,30,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Mixed Doubles,2026,64,124,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Mixed Invitation Doubles,2026,17,52,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Quad Wheelchair Doubles,2026,8,12,0,NO (results only),
+Tennis,slams2026_dayfeed,"Slam 2026 day feeds, results only incl. doubles",Wimbledon Quad Wheelchair Singles,2026,8,14,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2021,284,2204,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2022,270,2362,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2023,281,2034,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2024,263,2078,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2025,242,1596,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 250 singles,2026,246,1600,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2021,157,1180,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2022,159,796,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2023,168,918,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2024,163,920,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2025,160,1014,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP 500 singles,2026,177,988,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2021,186,1010,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2022,198,1008,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2023,191,1014,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2024,189,1010,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2025,193,1010,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Grand Slam singles,2026,179,1008,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2021,102,298,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2022,134,1034,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2023,161,1376,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2024,166,1382,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2025,166,1538,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Masters 1000 singles,2026,160,1536,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2021,10,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2022,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2023,9,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2024,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2025,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE ATP Tour Finals singles,2026,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2021,190,1010,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2022,195,1008,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2023,190,1012,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2024,183,1014,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2025,181,1014,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Grand Slam singles,2026,190,1014,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2021,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2022,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2023,8,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2024,9,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2025,9,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA Tour Finals singles,2026,9,30,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2021,140,660,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2022,143,1042,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2023,173,1300,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2024,162,1486,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2025,164,1642,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 1000 singles,2026,181,1740,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2021,292,2408,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2022,285,1840,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2023,286,1850,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2024,267,1484,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2025,305,1412,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 250 singles,2026,312,1720,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2021,95,326,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2022,160,764,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2023,142,732,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2024,172,1028,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2025,163,948,0,NO (results only),
+Tennis,te_round1,TennisExplorer ATP/WTA tour-level singles results only,TE WTA WTA 500 singles,2026,159,892,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2021,615,9078,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2022,790,11338,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2023,795,12102,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2024,877,12794,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2025,917,13170,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Challenger singles,2026,1041,15790,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Cup singles,2021,25,60,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ATP Cup singles,2022,37,108,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2021,337,722,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2022,473,1170,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2023,507,1176,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2024,513,1220,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2025,405,884,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Davis Cup singles,2026,498,1132,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2021,1093,9906,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2022,628,5096,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2023,614,4386,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2024,877,5446,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2025,570,4720,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Exhibition/other team singles,2026,431,3426,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP ITF singles,2022,32,62,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2021,592,2698,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2022,732,3098,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2023,919,3732,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2024,721,2908,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2025,879,3296,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP Other singles,2026,633,2424,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP United Cup singles,2022,30,36,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP United Cup singles,2023,41,78,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP United Cup singles,2024,27,64,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP United Cup singles,2025,9,18,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE ATP United Cup singles,2026,18,50,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Billie Jean King Cup singles,2022,347,924,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Billie Jean King Cup singles,2023,422,1312,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Billie Jean King Cup singles,2024,425,1196,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Billie Jean King Cup singles,2025,403,1210,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Billie Jean King Cup singles,2026,391,1032,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2021,778,7652,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2022,976,8834,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2023,1063,8724,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2024,704,4482,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2025,393,3510,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Exhibition/other team singles,2026,247,1846,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2021,1896,23162,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2022,2482,33384,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2023,2459,35520,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2024,2550,37626,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2025,2774,39088,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA ITF singles,2026,2672,36496,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2021,341,1668,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2022,443,1670,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2023,443,1634,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2024,317,1002,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2025,461,1306,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA Other singles,2026,200,624,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA United Cup singles,2022,30,36,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA United Cup singles,2023,45,78,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA United Cup singles,2024,29,64,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA United Cup singles,2025,9,18,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA United Cup singles,2026,20,50,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2021,495,1744,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2022,522,2108,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2023,688,3410,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2024,703,3726,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2025,696,4224,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125 singles,2026,696,4508,0,NO (results only),
+Tennis,te_lower,TennisExplorer lower tiers results only,TE WTA WTA 125/Challenger singles,2026,2,2,0,NO (results only),
+Tennis,none,ATP tour-level singles after 2026-01-21 (serve stats),ATP tour-level singles after 2026-01-21 (serve stats),2021-2026,0,0,0,NO,no permitted source (TML stopped; atptour.com refused); only charted matches in MCP and the 4 slam feeds
+Tennis,none,ATP/WTA Grand Slams 2021-2024 serve stats (WTA API lists slams only from 2025; slam sites unreachable),ATP/WTA Grand Slams 2021-2024 serve stats (WTA API lists slams only from 2025; slam sites unreachable),2021-2026,0,0,0,NO,no per-match stats; results only in TennisExplorer
+Tennis,none,ITF men / ITF women match stats,ITF men / ITF women match stats,2021-2026,0,0,0,NO,none: ITF match lists never fetched; TennisExplorer ITF women results only (te_lower)
+Tennis,none,ATP Challenger / WTA 125 (ATP side) serve stats,ATP Challenger / WTA 125 (ATP side) serve stats,2021-2026,0,0,0,NO,WTA 125 has stats in the WTA API; ATP Challenger results only
+Tennis,none,Davis Cup / BJK Cup / United Cup serve stats,Davis Cup / BJK Cup / United Cup serve stats,2021-2026,0,0,0,NO,none (official pages carry rosters only); results via TML (Davis Cup singles) and TennisExplorer
+Tennis,none,"Doubles (ATP, Grand Slam 2021-2025, Challenger, ITF)","Doubles (ATP, Grand Slam 2021-2025, Challenger, ITF)",2021-2026,0,0,0,NO,no doubles source except WTA API doubles and slam 2026 day feed
+Tennis,none,Slam 2026 doubles stats,Slam 2026 doubles stats,2021-2026,0,0,0,NO,day feed has results only

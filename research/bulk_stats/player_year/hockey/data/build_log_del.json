@@ -1,0 +1,39 @@
+{
+ "source": "del",
+ "games": 169,
+ "exact_duplicate_rows_removed": 0,
+ "dup_game_player_rows_removed": 0,
+ "rows_without_player_id": 1,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "skaters_rows": 322,
+ "tables": {
+  "del_skaters_by_year": {
+   "rows": 322,
+   "files": [
+    {
+     "file": "del_skaters_by_year.csv",
+     "bytes": 97340
+    }
+   ]
+  },
+  "del_goalies_by_year": {
+   "rows": 43,
+   "files": [
+    {
+     "file": "del_goalies_by_year.csv",
+     "bytes": 11409
+    }
+   ]
+  }
+ },
+ "goalies_rows": 43,
+ "notes": [
+  "DEL per-game player lines exist only for the 169 Hauptrunde games of 2026-27 up to 2026-12-08; earlier DEL seasons have only Wikipedia game results (no players).",
+  "goalie goals_against = the page column GT; shots against are not recorded (only saves); toi_seconds = the page column Min.",
+  "One skater row has no player id on the page; it is keyed by name + team."
+ ]
+}

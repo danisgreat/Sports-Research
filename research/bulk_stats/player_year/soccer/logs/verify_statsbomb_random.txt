@@ -1,0 +1,23 @@
+verify statsbomb [random sample]: 20 rows (seed 20261212) of 2120 output rows, columns compared: 35
+OK   competition=Major League Soccer | season_label=2023 | calendar_year=2023 | team=Charlotte | player_name=Derrick Jones Amaniampong | source_player_id=12350
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Spain | player_name=Aymeric Laporte | source_player_id=4353
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=North Macedonia | player_name=Darko Velkovski | source_player_id=30644
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Ecuador | player_name=Gonzalo Jordy Plata Jiménez | source_player_id=31152
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Argentina | player_name=Nicolás Hernán Otamendi | source_player_id=3090
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Czech Republic | player_name=Matěj Jurásek | source_player_id=39143
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Jamaica | player_name=Di'Shon Bernard | source_player_id=33145
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Canada | player_name=Steven de Sousa Vitoria | source_player_id=11846
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Spain | player_name=Daniel Carvajal Ramos | source_player_id=5721
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Czech Republic | player_name=Tomáš Kalas | source_player_id=13197
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Albania | player_name=Nedim Bajrami | source_player_id=32030
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Iran | player_name=Seyed Majid Hosseini | source_player_id=5228
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Italy | player_name=Jorge Luiz Frello Filho | source_player_id=7024
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Italy | player_name=Alessandro Bastoni | source_player_id=7480
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Germany | player_name=Toni Kroos | source_player_id=5574
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Ecuador | player_name=Jhegson Sebastián Méndez Carabalí | source_player_id=23830
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Scotland | player_name=Callum McGregor | source_player_id=10534
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Portugal | player_name=Danilo Luís Hélio Pereira | source_player_id=13621
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Italy | player_name=Andrea Cambiaso | source_player_id=50729
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Portugal | player_name=João Maria Lobo Alves Palhinha Gonçalves | source_player_id=12169
+cells compared: 700, of which non-blank and non-zero in the output: 371
+RESULT statsbomb [random]: 20/20 rows equal

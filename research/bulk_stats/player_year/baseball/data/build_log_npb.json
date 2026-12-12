@@ -1,0 +1,58 @@
+{
+ "source": "npb",
+ "games_rows": 5462,
+ "games_duplicate_keys": 0,
+ "batters": {
+  "input_rows": 159077,
+  "team_total_rows_excluded": 10556,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 7330
+ },
+ "tables": {
+  "npb_batters_by_year": {
+   "rows": 7330,
+   "files": [
+    {
+     "file": "npb_batters_by_year.csv",
+     "bytes": 1809092
+    }
+   ]
+  },
+  "npb_pitchers_by_year": {
+   "rows": 4250,
+   "files": [
+    {
+     "file": "npb_pitchers_by_year.csv",
+     "bytes": 1177602
+    }
+   ]
+  }
+ },
+ "pitchers": {
+  "input_rows": 54803,
+  "team_total_rows_excluded": 10556,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_games_table": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "rows_with_plus_mark_in_ip_fraction": 971,
+  "output_rows": 4250
+ },
+ "notes": [
+  "Names are the surnames as printed on npb.jp (Japanese); player_id is the npb.jp /bis/players id; team = npb.jp team code (g, db, h, l, ...).",
+  "The box prints only AB / R / H / RBI / SB per batter (doubles, triples, HR, BB, SO are only in the free-text pa_results and are not parsed).",
+  "IP: ip_fraction '.1' / '.2' = one / two outs; '+' (971 rows) is printed for a pitcher who faced batters beyond the whole innings without a further out, counted as 0 extra outs (confirmed by 1-batter outings with 0 outs).",
+  "チーム計 (team total) rows are removed. Decisions: ○ win, ● loss, S save, H hold."
+ ]
+}

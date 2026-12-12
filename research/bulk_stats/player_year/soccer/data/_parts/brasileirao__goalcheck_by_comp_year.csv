@@ -1,0 +1,5 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+brasileirao,BRA-SA,2021,2021,380,380,359,820.0,22.0,842,380,380,1.0,0.9447,842.0,0.0,True
+brasileirao,BRA-SA,2022,2022,380,380,360,884.0,21.0,905,380,380,1.0,0.9474,905.0,0.0,True
+brasileirao,BRA-SA,2023,2023,380,380,357,923.0,23.0,946,380,380,1.0,0.9395,946.0,0.0,True
+brasileirao,BRA-SA,2024,2024,380,380,362,911.0,18.0,929,380,380,1.0,0.9526,929.0,0.0,True

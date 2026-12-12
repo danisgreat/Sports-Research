@@ -1,0 +1,152 @@
+source,competition,season_label,calendar_year,matches_in_source,first_match_date,last_match_date,matches_with_player_rows,output_rows,distinct_players,distinct_teams,matches_without_player_rows
+martj42,AFC Asian Cup,not_in_source,2024,51,2024-01-12,2024-02-10,46,84.0,84.0,22.0,5
+martj42,AFC Asian Cup qualification,not_in_source,2021,4,2021-10-07,2021-10-12,0,,,,4
+martj42,AFC Asian Cup qualification,not_in_source,2022,36,2022-06-08,2022-06-14,0,,,,36
+martj42,AFC Asian Cup qualification,not_in_source,2024,6,2024-09-05,2024-09-10,0,,,,6
+martj42,AFC Asian Cup qualification,not_in_source,2025,59,2025-03-25,2025-11-19,0,,,,59
+martj42,AFF Championship,not_in_source,2021,25,2021-12-05,2021-12-29,0,,,,25
+martj42,AFF Championship,not_in_source,2022,17,2022-01-01,2022-12-30,0,,,,17
+martj42,AFF Championship,not_in_source,2023,10,2023-01-02,2023-01-16,0,,,,10
+martj42,AFF Championship qualification,not_in_source,2022,2,2022-11-05,2022-11-08,0,,,,2
+martj42,ASEAN Championship,not_in_source,2024,24,2024-12-08,2024-12-30,0,,,,24
+martj42,ASEAN Championship,not_in_source,2025,2,2025-01-02,2025-01-05,0,,,,2
+martj42,ASEAN Championship,not_in_source,2026,26,2026-07-24,2026-08-26,0,,,,26
+martj42,ASEAN Championship qualification,not_in_source,2024,2,2024-10-08,2024-10-15,0,,,,2
+martj42,African Cup of Nations,not_in_source,2022,52,2022-01-09,2022-02-06,44,73.0,73.0,22.0,8
+martj42,African Cup of Nations,not_in_source,2024,52,2024-01-13,2024-02-11,47,85.0,85.0,24.0,5
+martj42,African Cup of Nations,not_in_source,2025,36,2025-12-21,2025-12-31,33,68.0,68.0,21.0,3
+martj42,African Cup of Nations,not_in_source,2026,16,2026-01-03,2026-01-18,13,27.0,27.0,12.0,3
+martj42,African Cup of Nations qualification,not_in_source,2021,48,2021-03-24,2021-06-15,0,,,,48
+martj42,African Cup of Nations qualification,not_in_source,2022,54,2022-03-23,2022-06-13,0,,,,54
+martj42,African Cup of Nations qualification,not_in_source,2023,88,2023-03-22,2023-10-17,0,,,,88
+martj42,African Cup of Nations qualification,not_in_source,2024,151,2024-03-20,2024-11-19,0,,,,151
+martj42,African Cup of Nations qualification,not_in_source,2026,108,2026-03-25,2026-11-17,0,,,,108
+martj42,Al Ain International Cup,not_in_source,2025,4,2025-11-13,2025-11-18,0,,,,4
+martj42,Arab Cup,not_in_source,2021,32,2021-11-30,2021-12-18,0,,,,32
+martj42,Arab Cup,not_in_source,2025,31,2025-12-01,2025-12-18,0,,,,31
+martj42,Arab Cup qualification,not_in_source,2021,6,2021-06-19,2021-06-25,0,,,,6
+martj42,Arab Cup qualification,not_in_source,2025,7,2025-11-25,2025-11-26,0,,,,7
+martj42,Baltic Cup,not_in_source,2021,3,2021-06-01,2021-06-10,3,7.0,7.0,3.0,0
+martj42,Baltic Cup,not_in_source,2022,4,2022-11-16,2022-11-19,3,5.0,5.0,3.0,1
+martj42,Baltic Cup,not_in_source,2024,4,2024-06-08,2024-06-11,4,9.0,9.0,4.0,0
+martj42,Baltic Cup,not_in_source,2026,4,2026-06-06,2026-06-09,4,5.0,5.0,4.0,0
+martj42,Basra International Tournament,not_in_source,2026,4,2026-11-13,2026-11-17,0,,,,4
+martj42,CAFA Nations Cup,not_in_source,2023,10,2023-06-11,2023-06-20,0,,,,10
+martj42,CONCACAF Nations League,not_in_source,2021,4,2021-06-03,2021-06-06,0,,,,4
+martj42,CONCACAF Nations League,not_in_source,2022,67,2022-06-02,2022-06-14,0,,,,67
+martj42,CONCACAF Nations League,not_in_source,2023,135,2023-03-23,2023-11-21,0,,,,135
+martj42,CONCACAF Nations League,not_in_source,2024,110,2024-03-21,2024-11-19,0,,,,110
+martj42,CONCACAF Nations League,not_in_source,2025,4,2025-03-20,2025-03-23,0,,,,4
+martj42,CONCACAF Nations League,not_in_source,2026,97,2026-09-23,2026-11-17,0,,,,97
+martj42,CONCACAF Series,not_in_source,2025,19,2025-11-12,2025-11-18,0,,,,19
+martj42,CONCACAF Series,not_in_source,2026,16,2026-03-26,2026-03-30,0,,,,16
+martj42,CONIFA Africa Football Cup,not_in_source,2022,4,2022-05-21,2022-05-25,0,,,,4
+martj42,CONIFA Asia Cup,not_in_source,2023,4,2023-08-04,2023-08-08,0,,,,4
+martj42,CONIFA Asia Cup,not_in_source,2025,4,2025-07-01,2025-07-04,0,,,,4
+martj42,CONIFA European Football Cup,not_in_source,2026,9,2026-06-02,2026-06-06,0,,,,9
+martj42,CONIFA South America Football Cup,not_in_source,2022,3,2022-06-17,2022-06-19,0,,,,3
+martj42,CONIFA World Football Cup qualification,not_in_source,2023,5,2023-06-17,2023-07-16,0,,,,5
+martj42,CONMEBOL–UEFA Cup of Champions,not_in_source,2022,1,2022-06-01,2022-06-01,1,3.0,3.0,1.0,0
+martj42,COSAFA Cup,not_in_source,2021,24,2021-07-06,2021-07-18,0,,,,24
+martj42,COSAFA Cup,not_in_source,2022,23,2022-07-05,2022-07-17,0,,,,23
+martj42,COSAFA Cup,not_in_source,2023,22,2023-07-05,2023-07-16,0,,,,22
+martj42,Canadian Shield,not_in_source,2025,4,2025-06-07,2025-06-10,0,,,,4
+martj42,Copa América,not_in_source,2021,28,2021-06-13,2021-07-10,26,44.0,44.0,10.0,2
+martj42,Copa América,not_in_source,2024,32,2024-06-20,2024-07-14,27,51.0,51.0,14.0,5
+martj42,Copa América qualification,not_in_source,2024,2,2024-03-23,2024-03-23,2,6.0,6.0,3.0,0
+martj42,Diamond Jubilee International Football Tournament,not_in_source,2026,4,2026-06-01,2026-06-10,0,,,,4
+martj42,EAFF Championship,not_in_source,2022,6,2022-07-19,2022-07-27,0,,,,6
+martj42,EAFF Championship qualification,not_in_source,2024,5,2024-12-08,2024-12-17,0,,,,5
+martj42,FAS Tri-Nations Series,not_in_source,2022,3,2022-03-23,2022-03-29,0,,,,3
+martj42,FIFA ASEAN Challenge Cup,not_in_source,2026,7,2026-09-24,2026-10-03,0,,,,7
+martj42,FIFA ASEAN Cup,not_in_source,2026,14,2026-09-25,2026-10-05,0,,,,14
+martj42,FIFA Series,not_in_source,2024,24,2024-03-21,2024-03-26,0,,,,24
+martj42,FIFA Series,not_in_source,2026,33,2026-03-25,2026-03-31,0,,,,33
+martj42,FIFA World Cup,not_in_source,2022,64,2022-11-20,2022-12-18,57,175.0,175.0,32.0,7
+martj42,FIFA World Cup,not_in_source,2026,104,2026-06-11,2026-07-19,96,289.0,289.0,47.0,8
+martj42,FIFA World Cup qualification,not_in_source,2021,609,2021-03-24,2021-11-16,567,1023.0,1023.0,173.0,42
+martj42,FIFA World Cup qualification,not_in_source,2022,100,2022-01-27,2022-06-14,95,176.0,176.0,53.0,5
+martj42,FIFA World Cup qualification,not_in_source,2023,138,2023-09-07,2023-11-21,121,272.0,272.0,93.0,17
+martj42,FIFA World Cup qualification,not_in_source,2024,255,2024-03-21,2024-11-19,228,474.0,474.0,135.0,27
+martj42,FIFA World Cup qualification,not_in_source,2025,492,2025-03-19,2025-11-18,452,890.0,890.0,159.0,40
+martj42,FIFA World Cup qualification,not_in_source,2026,16,2026-03-26,2026-03-31,16,40.0,40.0,18.0,0
+martj42,Friendly,not_in_source,2021,215,2021-01-12,2021-12-31,0,,,,215
+martj42,Friendly,not_in_source,2022,343,2022-01-02,2022-12-30,0,,,,343
+martj42,Friendly,not_in_source,2023,251,2023-01-08,2023-12-16,0,,,,251
+martj42,Friendly,not_in_source,2024,241,2024-01-01,2024-11-19,0,,,,241
+martj42,Friendly,not_in_source,2025,220,2025-01-18,2025-11-18,0,,,,220
+martj42,Friendly,not_in_source,2026,299,2026-01-18,2026-11-17,0,,,,299
+martj42,Gold Cup,not_in_source,2021,31,2021-07-10,2021-08-01,30,60.0,60.0,16.0,1
+martj42,Gold Cup,not_in_source,2023,31,2023-06-24,2023-07-16,29,79.0,79.0,16.0,2
+martj42,Gold Cup,not_in_source,2025,31,2025-06-14,2025-07-06,28,57.0,57.0,15.0,3
+martj42,Gold Cup qualification,not_in_source,2021,9,2021-07-02,2021-07-06,0,,,,9
+martj42,Gold Cup qualification,not_in_source,2023,9,2023-06-16,2023-06-20,0,,,,9
+martj42,Gold Cup qualification,not_in_source,2025,14,2025-03-21,2025-03-25,0,,,,14
+martj42,Gulf Cup,not_in_source,2023,15,2023-01-06,2023-01-19,0,,,,15
+martj42,Gulf Cup,not_in_source,2024,14,2024-12-21,2024-12-31,0,,,,14
+martj42,Gulf Cup,not_in_source,2025,1,2025-01-04,2025-01-04,0,,,,1
+martj42,Gulf Cup,not_in_source,2026,15,2026-09-23,2026-10-06,0,,,,15
+martj42,Indian Ocean Island Games,not_in_source,2023,10,2023-08-24,2023-09-02,0,,,,10
+martj42,Intercontinental Cup,not_in_source,2023,7,2023-06-09,2023-06-18,0,,,,7
+martj42,Intercontinental Cup,not_in_source,2024,3,2024-09-03,2024-09-09,0,,,,3
+martj42,Island Games,not_in_source,2023,29,2023-07-09,2023-07-14,0,,,,29
+martj42,Island Games,not_in_source,2025,15,2025-07-13,2025-07-18,0,,,,15
+martj42,Jordan International Tournament,not_in_source,2022,4,2022-09-23,2022-09-26,0,,,,4
+martj42,Jordan International Tournament,not_in_source,2023,4,2023-10-13,2023-10-17,0,,,,4
+martj42,Jordan International Tournament,not_in_source,2026,4,2026-03-27,2026-03-31,0,,,,4
+martj42,King's Cup,not_in_source,2022,4,2022-09-22,2022-09-25,0,,,,4
+martj42,King's Cup,not_in_source,2023,4,2023-09-07,2023-09-10,0,,,,4
+martj42,King's Cup,not_in_source,2024,4,2024-10-11,2024-10-14,0,,,,4
+martj42,King's Cup,not_in_source,2025,4,2025-09-04,2025-09-07,0,,,,4
+martj42,King's Cup,not_in_source,2026,4,2026-11-14,2026-11-17,0,,,,4
+martj42,Kirin Challenge Cup,not_in_source,2021,1,2021-06-11,2021-06-11,0,,,,1
+martj42,Kirin Challenge Cup,not_in_source,2022,2,2022-09-23,2022-09-27,0,,,,2
+martj42,Kirin Cup,not_in_source,2022,4,2022-06-10,2022-06-14,0,,,,4
+martj42,Kirin Cup,not_in_source,2025,4,2025-10-10,2025-11-18,0,,,,4
+martj42,Kirin Cup,not_in_source,2026,4,2026-10-01,2026-10-05,0,,,,4
+martj42,MSG Prime Minister's Cup,not_in_source,2022,6,2022-09-17,2022-09-30,0,,,,6
+martj42,MSG Prime Minister's Cup,not_in_source,2023,6,2023-10-08,2023-10-14,0,,,,6
+martj42,MSG Prime Minister's Cup,not_in_source,2024,6,2024-12-09,2024-12-21,0,,,,6
+martj42,MSG Prime Minister's Cup,not_in_source,2025,5,2025-11-13,2025-11-23,0,,,,5
+martj42,MSG Prime Minister's Cup,not_in_source,2026,11,2026-09-18,2026-10-03,0,,,,11
+martj42,Mahinda Rajapaksa Cup,not_in_source,2021,7,2021-11-09,2021-11-19,0,,,,7
+martj42,Mapinduzi Cup,not_in_source,2025,7,2025-01-03,2025-01-13,0,,,,7
+martj42,Marianas Cup,not_in_source,2024,2,2024-04-06,2024-04-07,0,,,,2
+martj42,Mauritius Four Nations Cup,not_in_source,2023,5,2023-06-11,2023-06-18,0,,,,5
+martj42,Merdeka Tournament,not_in_source,2024,4,2024-09-04,2024-09-08,0,,,,4
+martj42,"Morocco, Capital of African Football",not_in_source,2026,6,2026-03-27,2026-03-31,0,,,,6
+martj42,Mukuru 4 Nations,not_in_source,2026,2,2026-03-28,2026-03-31,0,,,,2
+martj42,Muratti Vase,not_in_source,2022,3,2022-03-25,2022-05-21,0,,,,3
+martj42,Muratti Vase,not_in_source,2023,1,2023-05-13,2023-05-13,0,,,,1
+martj42,Navruz Cup,not_in_source,2022,4,2022-03-25,2022-03-29,0,,,,4
+martj42,Oceania Nations Cup,not_in_source,2024,13,2024-06-15,2024-06-30,13,27.0,27.0,6.0,0
+martj42,Oceania Nations Cup qualification,not_in_source,2024,3,2024-03-20,2024-03-26,0,,,,3
+martj42,Outrigger Challenge Cup,not_in_source,2025,3,2025-08-13,2025-08-16,0,,,,3
+martj42,Pacific Games,not_in_source,2023,24,2023-11-17,2023-12-02,0,,,,24
+martj42,SAFF Cup,not_in_source,2021,11,2021-10-01,2021-10-16,0,,,,11
+martj42,SAFF Cup,not_in_source,2023,15,2023-06-21,2023-07-04,0,,,,15
+martj42,SAFF Cup,not_in_source,2026,8,2026-11-05,2026-11-14,0,,,,8
+martj42,Soccer Ashes,not_in_source,2023,1,2023-10-17,2023-10-17,0,,,,1
+martj42,Soccer Ashes,not_in_source,2025,2,2025-09-05,2025-09-09,0,,,,2
+martj42,South Asian Super Cup,not_in_source,2025,1,2025-09-06,2025-09-06,0,,,,1
+martj42,The Kallang Football Series,not_in_source,2026,4,2026-11-13,2026-11-17,0,,,,4
+martj42,Three Nations Cup,not_in_source,2021,3,2021-09-02,2021-09-07,0,,,,3
+martj42,Tri Nation Tournament,not_in_source,2023,4,2023-03-22,2023-03-31,0,,,,4
+martj42,Tri-Nation Series,not_in_source,2023,3,2023-03-22,2023-03-28,0,,,,3
+martj42,Tri-Nations Cup,not_in_source,2026,2,2026-06-06,2026-06-09,0,,,,2
+martj42,Tri-Nations Series,not_in_source,2024,3,2024-09-02,2024-09-08,0,,,,3
+martj42,UEFA Euro,not_in_source,2021,51,2021-06-11,2021-07-11,49,90.0,90.0,24.0,2
+martj42,UEFA Euro,not_in_source,2024,51,2024-06-14,2024-07-14,45,91.0,91.0,24.0,6
+martj42,UEFA Euro qualification,not_in_source,2023,230,2023-03-23,2023-11-21,222,372.0,372.0,53.0,8
+martj42,UEFA Euro qualification,not_in_source,2024,9,2024-03-21,2024-03-26,7,25.0,25.0,10.0,2
+martj42,UEFA Nations League,not_in_source,2021,4,2021-10-06,2021-10-10,4,11.0,11.0,4.0,0
+martj42,UEFA Nations League,not_in_source,2022,160,2022-03-24,2022-09-27,152,289.0,289.0,53.0,8
+martj42,UEFA Nations League,not_in_source,2023,4,2023-06-14,2023-06-18,3,14.0,14.0,4.0,1
+martj42,UEFA Nations League,not_in_source,2024,158,2024-03-21,2024-11-19,142,273.0,273.0,52.0,16
+martj42,UEFA Nations League,not_in_source,2025,28,2025-03-20,2025-06-08,27,74.0,74.0,23.0,1
+martj42,UEFA Nations League,not_in_source,2026,156,2026-09-24,2026-11-17,0,,,,156
+martj42,Unity Cup,not_in_source,2025,4,2025-05-27,2025-05-31,0,,,,4
+martj42,Unity Cup,not_in_source,2026,4,2026-05-26,2026-05-30,0,,,,4
+martj42,VFF Cup,not_in_source,2022,3,2022-09-21,2022-09-27,0,,,,3
+martj42,VFF Cup,not_in_source,2024,2,2024-09-05,2024-09-10,0,,,,2
+martj42,VFF Cup,not_in_source,2026,3,2026-11-11,2026-11-17,0,,,,3

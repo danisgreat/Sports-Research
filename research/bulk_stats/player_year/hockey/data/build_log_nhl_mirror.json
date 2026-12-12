@@ -1,0 +1,51 @@
+{
+ "source": "nhl_mirror",
+ "skaters": {
+  "input_rows": 269617,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_schedule": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 11442
+ },
+ "tables": {
+  "nhl_mirror_skaters_by_year": {
+   "rows": 11442,
+   "files": [
+    {
+     "file": "nhl_mirror_skaters_by_year.csv.gz",
+     "bytes": 435499
+    }
+   ]
+  },
+  "nhl_mirror_goalies_by_year": {
+   "rows": 1384,
+   "files": [
+    {
+     "file": "nhl_mirror_goalies_by_year.csv",
+     "bytes": 579293
+    }
+   ]
+  }
+ },
+ "goalies": {
+  "input_rows": 29962,
+  "exact_duplicate_rows_removed": 0,
+  "dup_game_player_rows_removed": 0,
+  "rows_game_not_in_schedule": 0,
+  "undated_games_excluded": 0,
+  "undated_rows_excluded": 0,
+  "after_cutoff_games_excluded": 0,
+  "after_cutoff_rows_excluded": 0,
+  "before_2021_games_excluded": 0,
+  "output_rows": 1384
+ },
+ "notes": [
+  "calendar year = box game_date (local date); the schedule table dates 251 playoff games one day later (UTC).",
+  "decision O = the mirror code for an overtime / shoot-out loss, kept as recorded."
+ ]
+}

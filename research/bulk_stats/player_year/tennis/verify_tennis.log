@@ -1,0 +1,73 @@
+=== CHECK 1a: every match has one winner and one loser, so per competition-year the totals of matches won = matches lost,
+             sets won = sets lost and games won = games lost across all players (singles and doubles alike) ===
+                  won_eq_lost       sets_eq       games_eq      
+                          sum count     sum count      sum count
+source                                                          
+slams2026                  29    29      29    29       29    29
+slams2026_dayfeed          52    52      52    52       52    52
+te_lower                   67    67      67    67       67    67
+te_round1                  60    60      60    60       60    60
+tml                        40    40      40    40       40    40
+wta_api                    91    91      91    91       91    91
+competition-years where a symmetry fails: 0 (a set count differs when a retirement leaves an unfinished set that one side is credited with in the source; see csv)
+Empty DataFrame
+Columns: [source, competition, year, matches_won, matches_lost, sets_won, sets_lost, games_won, games_lost]
+Index: []
+=== CHECK 1b: TML output totals vs sum of w_/l_ columns of the raw match rows (aces, df, svpt, minutes, bp) per year ===
+ year  raw_aces  out_aces  raw_df  out_df  raw_svpt  out_svpt  raw_bpfaced  out_bpfaced  raw_minutes_x2  out_minutes  matches  out_matches_played_half
+ 2021   32053.0   32053.0 15863.0 15863.0  422968.0  422968.0      36598.0      36598.0        600458.0     600458.0     2715                   2715.0
+ 2022   33192.0   33192.0 15784.0 15784.0  441970.0  441970.0      36964.0      36964.0        609634.0     609634.0     2901                   2901.0
+ 2023   34818.0   34818.0 15866.0 15866.0  453402.0  453402.0      37207.0      37207.0        656632.0     656632.0     2975                   2975.0
+ 2024   39510.0   39510.0 16745.0 16745.0  494000.0  494000.0      40466.0      40466.0        671558.0     671558.0     3139                   3139.0
+ 2025   34916.0   34916.0 15478.0 15478.0  430902.0  430902.0      35226.0      35226.0        590350.0     590350.0     2838                   2838.0
+ 2026    3853.0    3853.0  1198.0  1198.0   37831.0   37831.0       2856.0       2856.0         53730.0      53730.0      216                    216.0
+=== CHECK 1c: WTA API: per-set stats (set 1..n) sum to whole-match stats (set 0); winner code vs result_string; num_sets vs set scores ===
+            stat  match_side_rows  equal  differ
+            aces            66098  66042      56
+          dblflt            66098  66023      75
+   ptswon1stserv            66098  65991     107
+ptsplayed1stserv            66098  65843     255
+   ptstotwonserv            66098  65989     109
+   totservplayed            66098  65988     110
+    breakptsconv            66098  66020      78
+  breakptsplayed            66098  66011      87
+ servgamesplayed            66098  66044      54
+       totptswon            66098  65982     116
+          acesss            66098  66098       0
+acesss equals aces in 20629 of 70952 (column 'acesss' is not kept in the output)
+walkover rows (winner 6/7): 405 ; result_string winner name matches the side implied by the code in 405
+retirement rows (winner 4/5): 910 ; result_string winner name matches in 907
+=== CHECK 1d: Slams 2026 stats: serve points of one player = return points played by the opponent; service points won + opponent return points won = serve points ===
+US Open + Wimbledon matches compared: 1424 ; serve pts = opponent return pts: 1424 ; serve pts won + opp return pts won = serve pts: 1424
+slams2026 output: sum of service_points 273760.0 vs sum of return_points_played 273760.0 (RG feed has return points played only for part)
+=== CHECK 1e: TennisExplorer round-one: parsed sets vs source winner_sets/loser_sets (completed matches) ===
+completed TE round-one matches: 29387 ; parsed sets equal source winner_sets/loser_sets: 29383
+output te_round1 matches_played total / 2 = 30310.0 ; source rows not walkover_or_unplayed: 30310
+=== CHECK 1f: MCP: Total row vs sum of per-set rows (aces, double faults, serve points) ===
+MCP player-matches: 24776 {'aces': 24744, 'dfs': 24744, 'serve_pts': 24736, 'winners': 24736, 'unforced': 24736}
+=== CHECK 2: 20 random player-rows per output table recomputed from raw match rows (independent code, csv module) ===
+                                       sum  count
+table                                            
+mcp_player_year_surface                 20     20
+slams2026_dayfeed_player_year_surface   20     20
+slams2026_player_year_surface           20     20
+te_lower_player_year_surface            20     20
+te_round1_player_year_surface           20     20
+tml_player_year_surface                 20     20
+wta_api_player_year_surface             20     20
+failures: []
+coverage rows: 358
+              player_matches  player_matches_with_serve_stats
+source  year                                                 
+tml     2021            5430                             5276
+        2022            5802                             5492
+        2023            5950                             5628
+        2024            6278                             6196
+        2025            5676                             5334
+        2026             432                              432
+wta_api 2021           10572                            10572
+        2022           11606                            11596
+        2023           12870                            12870
+        2024           13442                            13442
+        2025           18112                            18112
+        2026           20280                            20272

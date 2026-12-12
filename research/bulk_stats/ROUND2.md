@@ -230,3 +230,7 @@ At the owner's request, fields present in the saved raw files but missing from t
 - **Flags:** source-printed model values kept as recorded and labelled in READMEs (Liiga expected_goals_*, DEL xgf/xga, statsapi expectedRecords, FotMob momentum "xT"); drop them if model values are unwanted. Known source discrepancies are listed in each README.
 - **Not committed (size):** about 750 MB in `HELD_BACK.md`.
 - **Gaps with no permitted source and stopped hosts:** unchanged.
+
+## Update of 12 December 2026 (thirteenth; player statistics by year)
+
+Derived player-by-year tables for all ten sports are in `player_year/` (about 98 MB, largest file 3.7 MB); see its README for method, checks and coverage gaps. This is the only derived table set in the bulk statistics; the match-level tables are unchanged. The three-hourly download check-in, held-back tables (`HELD_BACK.md`) and stopped hosts are unchanged.

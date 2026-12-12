@@ -1,0 +1,13 @@
+table,rows,files,max_file_bytes,under_36MB,min_first_match_date,max_last_match_date,dates_within_2021_to_cutoff,calendar_year_equals_date_year,duplicate_keys,banned_column_names,rows_with_all_stats_blank,possible_split_spelling_rows
+fotmob_player_year,23138,1,1859681,True,2025-02-22,2026-12-09,True,True,0,,0,
+fox_soccer_player_year,10588,1,2669969,True,2025-07-05,2026-12-09,True,True,0,,0,
+futbol24_player_year,22338,1,443193,True,2021-05-20,2026-12-08,True,True,0,,0,1330.0
+pl_sdp_player_year,5441,1,1390154,True,2021-08-13,2026-12-06,True,True,0,,0,
+statsbomb_player_year,2120,1,849675,True,2021-06-11,2024-07-15,True,True,0,,0,
+statsbomb_r1_player_year,1538,1,311017,True,2021-08-29,2024-05-18,True,True,0,,0,
+m11_player_year,10330,1,228956,True,2021-06-11,2026-12-09,True,True,0,,0,26.0
+skillcorner_player_year,369,1,69183,True,2024-11-23,2025-05-17,True,True,0,,0,
+brasileirao_player_year,2362,1,418289,True,2021-05-29,2024-12-08,True,True,0,,0,4.0
+openfootball_player_year,2084,1,468353,True,2025-08-15,2026-05-24,True,True,0,,0,0.0
+martj42_player_year,5268,1,1213147,True,2021-03-24,2026-07-19,True,True,0,,0,20.0
+wikipedia_player_year,1874,1,296413,True,2021-09-14,2026-12-09,True,True,0,,0,2.0

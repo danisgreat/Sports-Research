@@ -1,0 +1,11 @@
+source,competition,season_label,calendar_year,matches_in_source,first_match_date,last_match_date,matches_with_player_rows,output_rows,distinct_players,distinct_teams,matches_without_player_rows
+openfootball,ENG-PL,2025-26,2025,186,2025-08-15,2025-12-30,176,221,216,20,10
+openfootball,ENG-PL,2025-26,2026,194,2026-01-01,2026-05-24,177,212,206,20,17
+openfootball,ESP-LL,2025-26,2025,171,2025-08-15,2025-12-22,162,191,187,20,9
+openfootball,ESP-LL,2025-26,2026,209,2026-01-02,2026-05-24,203,229,228,20,6
+openfootball,FRA-L1,2025-26,2025,144,2025-08-15,2025-12-14,134,189,188,18,10
+openfootball,FRA-L1,2025-26,2026,161,2026-01-02,2026-05-17,146,188,187,18,15
+openfootball,GER-BL,2025-26,2025,135,2025-08-22,2025-12-21,127,189,187,18,8
+openfootball,GER-BL,2025-26,2026,171,2026-01-09,2026-05-16,167,229,227,18,4
+openfootball,ITA-SA,2025-26,2025,166,2025-08-23,2025-12-29,148,201,199,20,18
+openfootball,ITA-SA,2025-26,2026,214,2026-01-02,2026-05-24,196,235,234,20,18

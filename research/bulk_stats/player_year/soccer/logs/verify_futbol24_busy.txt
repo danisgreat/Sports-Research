@@ -1,0 +1,23 @@
+verify futbol24 [busy sample]: 20 rows (seed 7) of 22338 output rows, columns compared: 13
+OK   competition=Ligue 1 | season_label=2025-2026 | calendar_year=2026 | team=AJ Auxerre | player_name=Gideon Mensah
+OK   competition=Copa Libertadores | season_label=2024 | calendar_year=2024 | team=São Paulo/SP | player_name=Juan
+OK   competition=MLS | season_label=2023 | calendar_year=2023 | team=New York Red Bulls | player_name=Elias Manoel
+OK   competition=Championship | season_label=2025-2026 | calendar_year=2025 | team=Leicester City | player_name=Jordan Ayew
+OK   competition=Championship | season_label=2025-2026 | calendar_year=2026 | team=West Bromwich | player_name=Daryl Enyinnaya Dike
+OK   competition=Primeira Liga | season_label=2022-2023 | calendar_year=2023 | team=Vitória Guimarães | player_name=André Silva
+OK   competition=Championship | season_label=2026-2027 | calendar_year=2026 | team=Sheffield United | player_name=Tyrese Campbell
+OK   competition=MLS | season_label=2021 | calendar_year=2021 | team=Los Angeles Galaxy | player_name=Niko Hämäläinen
+OK   competition=Primeira Liga | season_label=2025-2026 | calendar_year=2026 | team=Vitória Guimarães | player_name=João Mendes
+OK   competition=Championship | season_label=2025-2026 | calendar_year=2026 | team=Leicester City | player_name=Jordan Ayew
+OK   competition=MLS Cup Playoffs | season_label=2026 | calendar_year=2026 | team=New England Revs | player_name=Matt Polster
+OK   competition=Eredivisie | season_label=2023-2024 | calendar_year=2024 | team=SC Heerenveen | player_name=C. Webster
+OK   competition=Championship | season_label=2024-2025 | calendar_year=2025 | team=Luton Town | player_name=Thelo Aasgaard
+OK   competition=Championship | season_label=2026-2027 | calendar_year=2026 | team=Middlesbrough | player_name=Sam Byram
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=Atlanta United | player_name=Enea Mihaj
+OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=Charlotte FC | player_name=Andrew Privett
+OK   competition=Championship | season_label=2025-2026 | calendar_year=2026 | team=Stoke City | player_name=Million Manhoef
+OK   competition=Eredivisie | season_label=2025-2026 | calendar_year=2026 | team=Heracles Almelo | player_name=Naci Ünüvar
+OK   competition=Championship | season_label=2026-2027 | calendar_year=2026 | team=Preston North End | player_name=Johnny Kenny
+OK   competition=Primeira Liga | season_label=2024-2025 | calendar_year=2025 | team=AVS Futebol SAD | player_name=Zé Luís
+cells compared: 260, of which non-blank and non-zero in the output: 97
+RESULT futbol24 [busy]: 20/20 rows equal

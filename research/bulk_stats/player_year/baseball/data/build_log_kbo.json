@@ -1,0 +1,32 @@
+{
+ "source": "kbo",
+ "games_rows": 4731,
+ "games_duplicate_keys": 0,
+ "games_not_final_excluded": 21,
+ "final_ties_no_decision": 159,
+ "exact_duplicate_decision_rows_removed": 0,
+ "decision_rows_game_missing": 0,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "decision_rows_team_not_derivable_tie": 0,
+ "pitchers_rows": 1340,
+ "tables": {
+  "kbo_pitcher_decisions_by_year": {
+   "rows": 1340,
+   "files": [
+    {
+     "file": "kbo_pitcher_decisions_by_year.csv",
+     "bytes": 457320
+    }
+   ]
+  }
+ },
+ "notes": [
+  "KBO: the source has ONLY the W / L / S pitcher names printed under each scoreboard game: no batter table, no innings, no strikeouts. The table holds wins / losses / saves counted from those names.",
+  "The page gives no team for a pitcher: team is DERIVED from the final score (W and S pitcher = winning team, L pitcher = losing team). 159 tied FINAL games have no decision.",
+  "Pitchers are keyed by the printed name (no id); two pitchers with the same printed name on one team would merge. No stage label on the pages (post-season and the two All-Star teams Nanum / Dream are inside)."
+ ]
+}

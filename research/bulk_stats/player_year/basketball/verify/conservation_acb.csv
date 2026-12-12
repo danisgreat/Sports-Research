@@ -1,0 +1,27 @@
+column,game_level_total,output_total,equal
+games_listed,25472.0,25472.0,yes
+games_played,23896.0,23896.0,yes
+games_started,10634.0,10634.0,yes
+minutes_missing_games,0.0,0.0,yes
+points,180443.0,180443.0,yes
+ftm,33692.0,33692.0,yes
+fta,46605.0,46605.0,yes
+fg2m,44454.0,44454.0,yes
+fg2a,84135.0,84135.0,yes
+fg3m,19281.0,19281.0,yes
+fg3a,58052.0,58052.0,yes
+ast,35784.0,35784.0,yes
+oreb,18611.0,18611.0,yes
+dreb,54664.0,54664.0,yes
+reb,73275.0,73275.0,yes
+stl,17822.0,17822.0,yes
+tov,30227.0,30227.0,yes
+blk,6039.0,6039.0,yes
+blocks_received,4860.0,4860.0,yes
+dunks,4287.0,4287.0,yes
+pf,45990.0,45990.0,yes
+fouls_drawn,38575.0,38575.0,yes
+plus_minus_total,241.0,241.0,yes
+plus_minus_games,23896.0,23896.0,yes
+seconds_total,25757665.0,25757665.0,yes
+"minutes_total (rounded to 2 dp per row, tolerance 0.005 x rows)",429294.42,429294.24,yes

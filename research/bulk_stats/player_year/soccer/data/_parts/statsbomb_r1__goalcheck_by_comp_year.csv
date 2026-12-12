@@ -1,0 +1,7 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+statsbomb_r1,Bundesliga,2023-24,2023,16,16,13,55,3,58,16,16,1.0,0.8125,58,0,True
+statsbomb_r1,Bundesliga,2023-24,2024,18,18,18,55,0,55,18,18,1.0,1.0,55,0,True
+statsbomb_r1,Ligue 1,2021-22,2021,11,11,10,23,1,24,11,11,1.0,0.9091,24,0,True
+statsbomb_r1,Ligue 1,2021-22,2022,15,15,13,58,2,60,15,15,1.0,0.8667,60,0,True
+statsbomb_r1,Ligue 1,2022-23,2022,13,13,12,48,1,49,13,13,1.0,0.9231,49,0,True
+statsbomb_r1,Ligue 1,2022-23,2023,19,19,17,60,2,62,19,19,1.0,0.8947,62,0,True

@@ -1,0 +1,43 @@
+{
+ "fox_nfl_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/fox_nfl_player_year.csv.gz",
+  "rows": 21128,
+  "bytes": 554154,
+  "player_game_rows": 101914,
+  "raw_rows_all_tables": 128222,
+  "duplicates_dropped": 0,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0
+ },
+ "cfb_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfb_player_year.csv.gz",
+  "rows": 74365,
+  "bytes": 2415203,
+  "player_game_rows": 300075,
+  "raw_rows": 379279,
+  "duplicates_dropped": 0,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0
+ },
+ "cfl_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfl_player_year.csv",
+  "rows": 1762,
+  "bytes": 1465257,
+  "player_game_rows": 22211,
+  "raw_rows": 25753,
+  "duplicates_dropped": 0,
+  "undated_excluded": 196,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 3346
+ },
+ "cfl_greycup_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfl_greycup_player_year.csv",
+  "rows": 347,
+  "bytes": 179072,
+  "raw_rows": 2080,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0
+ }
+}

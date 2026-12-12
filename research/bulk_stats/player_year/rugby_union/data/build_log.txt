@@ -1,0 +1,7 @@
+games 7037 unique game ids 7037 player rows 293596 sub rows 109193
+games undated (excluded): 0 ; games with kickoff date after 2026-12-09 (excluded): 0
+games kept 7037 player rows kept 293596 ; latest kickoff date kept 2026-12-06
+minutes source breakdown: {'sub_events': 197134, 'starter_no_sub_event': 90032, 'not_played': 6294, 'sub_events_inconsistent': 110, 'row_sub_minutes': 26}
+FINAL rows 52452 players 9020 comps 21 years [np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)]
+player rows with a player in >1 team in same comp-year: 2244
+done 85 s

@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+fotmob,6864,0,0,0,6864,date = UTC date of kickoff_utc; matches not finished or cancelled would be dropped (none in table)

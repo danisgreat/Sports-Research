@@ -1,0 +1,23 @@
+verify skillcorner [busy sample]: 20 rows (seed 7) of 369 output rows, columns compared: 8
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Melbourne City FC | player_name=K. Rahmani | source_player_id=963054
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Western Sydney Wanderers FC | player_name=Z. Sapsford | source_player_id=795526
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Sydney Football Club | player_name=P. Klimala | source_player_id=17231
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Brisbane Roar FC | player_name=F. Bérenguer | source_player_id=560882
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Melbourne City FC | player_name=K. Trewin | source_player_id=50992
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Perth Glory Football Club | player_name=D. Williams | source_player_id=560984
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Melbourne Victory Football Club | player_name=Clarismario Rodrigues | source_player_id=745320
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Brisbane Roar FC | player_name=H. Bility | source_player_id=69111
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Auckland FC | player_name=J. Brimmer | source_player_id=50951
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Brisbane Roar FC | player_name=J. O'Shea | source_player_id=51002
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Newcastle United Jets FC | player_name=A. Šušnjar | source_player_id=51649
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Sydney Football Club | player_name=K. Shaw | source_player_id=998256
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Sydney Football Club | player_name=R. Grant | source_player_id=51644
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Central Coast Mariners Football Club | player_name=N. Paull | source_player_id=795511
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Brisbane Roar FC | player_name=K. Jelacic | source_player_id=560986
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Perth Glory Football Club | player_name=R. Warland | source_player_id=50982
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Sydney Football Club | player_name=A. Popovic | source_player_id=560894
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Central Coast Mariners Football Club | player_name=T. Sainsbury | source_player_id=10549
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Wellington Phoenix FC | player_name=P. Retre | source_player_id=51046
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Auckland FC | player_name=J. Randall | source_player_id=624628
+cells compared: 160, of which non-blank and non-zero in the output: 82
+RESULT skillcorner [busy]: 20/20 rows equal

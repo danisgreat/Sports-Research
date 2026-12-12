@@ -1,0 +1,254 @@
+source,match_key,competition,season_label,date,calendar_year,home_team,away_team,home_score,away_score,player_goals_home,player_goals_away,own_goals_by_home_players,own_goals_by_away_players,home_from_players,away_from_players,score_known,events_available,equal_with_og,equal_goals_only
+11v11,373738,Premier League,2021-22,2022-01-19,2022,Leicester City,Tottenham Hotspur,2,3,2.0,2.0,0.0,0.0,2.0,2.0,True,True,False,False
+11v11,373345,UEFA Champions League,2021-22,2021-12-07,2021,AC Milan,Liverpool,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,372520,UEFA Champions League,2021-22,2021-11-02,2021,Atalanta,Manchester United,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,372336,UEFA Champions League,2021-22,2021-10-19,2021,Atletico Madrid,Liverpool,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,373826,UEFA Champions League,2021-22,2022-02-23,2022,Atlético Madrid,Manchester United,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,374918,UEFA Champions League,2021-22,2022-04-05,2022,Benfica,Liverpool,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,374920,UEFA Champions League,2021-22,2022-04-06,2022,Chelsea,Real Madrid,1,3,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,372334,UEFA Champions League,2021-22,2021-10-19,2021,Club Brugge,Manchester City,1,5,0.0,5.0,0.0,0.0,0.0,5.0,True,True,False,False
+11v11,371889,UEFA Champions League,2021-22,2021-09-28,2021,FC Porto,Liverpool,1,5,0.0,5.0,0.0,0.0,0.0,5.0,True,True,False,False
+11v11,371912,UEFA Champions League,2021-22,2021-09-29,2021,Juventus,Chelsea,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,373835,UEFA Champions League,2021-22,2022-03-16,2022,Lille OSC,Chelsea,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,371887,UEFA Champions League,2021-22,2021-09-15,2021,Liverpool,AC Milan,3,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,374925,UEFA Champions League,2021-22,2022-04-13,2022,Liverpool,Benfica,3,3,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,373829,UEFA Champions League,2021-22,2022-03-08,2022,Liverpool,Internazionale,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,374958,UEFA Champions League,2021-22,2022-04-27,2022,Liverpool,Villarreal,2,0,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,372502,UEFA Champions League,2021-22,2021-11-24,2021,Manchester City,Paris St Germain,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,371883,UEFA Champions League,2021-22,2021-09-15,2021,Manchester City,RB Leipzig,6,3,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,374957,UEFA Champions League,2021-22,2022-04-26,2022,Manchester City,Real Madrid,4,3,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,372344,UEFA Champions League,2021-22,2021-10-20,2021,Manchester United,Atalanta,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,373833,UEFA Champions League,2021-22,2022-03-15,2022,Manchester United,Atlético Madrid,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,371905,UEFA Champions League,2021-22,2021-09-29,2021,Manchester United,Villarreal,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,373353,UEFA Champions League,2021-22,2021-12-08,2021,Manchester United,Young Boys Berne,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,371884,UEFA Champions League,2021-22,2021-09-28,2021,Paris St Germain,Manchester City,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,373342,UEFA Champions League,2021-22,2021-12-07,2021,RB Leipzig,Manchester City,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,374923,UEFA Champions League,2021-22,2022-04-12,2022,Real Madrid,Chelsea,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,374960,UEFA Champions League,2021-22,2022-05-04,2022,Real Madrid,Manchester City,3,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,374959,UEFA Champions League,2021-22,2022-05-03,2022,Villarreal,Liverpool,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,371903,UEFA Champions League,2021-22,2021-09-14,2021,Young Boys Berne,Manchester United,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,373356,UEFA Champions League,2021-22,2021-12-08,2021,Zenit St Petersburg,Chelsea,3,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,378166,UEFA Champions League,2022-23,2023-02-14,2023,AC Milan,Tottenham Hotspur,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,379309,UEFA Champions League,2022-23,2023-04-19,2023,Bayern Munchen,Manchester City,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,378168,UEFA Champions League,2022-23,2023-02-15,2023,Borussia Dortmund,Chelsea,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376601,UEFA Champions League,2022-23,2022-11-02,2022,Chelsea,Dinamo Zagreb,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,379307,UEFA Champions League,2022-23,2023-04-18,2023,Chelsea,Real Madrid,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376593,UEFA Champions League,2022-23,2022-09-14,2022,Chelsea,Red Bull Salzburg,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,376590,UEFA Champions League,2022-23,2022-09-06,2022,Dinamo Zagreb,Chelsea,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376544,UEFA Champions League,2022-23,2022-09-13,2022,Liverpool,Ajax,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,378171,UEFA Champions League,2022-23,2023-02-21,2023,Liverpool,Real Madrid,2,5,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,376617,UEFA Champions League,2022-23,2022-09-14,2022,Manchester City,Borussia Dortmund,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,376618,UEFA Champions League,2022-23,2022-10-05,2022,Manchester City,FC Kobenhavn,5,0,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,376625,UEFA Champions League,2022-23,2022-11-02,2022,Manchester City,Sevilla,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,376543,UEFA Champions League,2022-23,2022-09-07,2022,Napoli,Liverpool,4,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,376588,UEFA Champions League,2022-23,2022-11-01,2022,Olympique Marseille,Tottenham Hotspur,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,376549,UEFA Champions League,2022-23,2022-10-12,2022,Rangers,Liverpool,1,7,0.0,7.0,0.0,0.0,0.0,7.0,True,True,False,False
+11v11,378173,UEFA Champions League,2022-23,2023-02-22,2023,RB Leipzig,Manchester City,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,379306,UEFA Champions League,2022-23,2023-04-12,2023,Real Madrid,Chelsea,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,378181,UEFA Champions League,2022-23,2023-03-15,2023,Real Madrid,Liverpool,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376599,UEFA Champions League,2022-23,2022-10-25,2022,Red Bull Salzburg,Chelsea,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,376581,UEFA Champions League,2022-23,2022-09-13,2022,Sporting Clube Portugal,Tottenham Hotspur,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376585,UEFA Champions League,2022-23,2022-10-12,2022,Tottenham Hotspur,Eintracht Frankfurt,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,376587,UEFA Champions League,2022-23,2022-10-26,2022,Tottenham Hotspur,Sporting Clube Portugal,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,383898,UEFA Champions League,2023-24,2024-04-09,2024,Arsenal,Bayern Munchen,2,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,383904,UEFA Champions League,2023-24,2024-04-17,2024,Bayern Munchen,Arsenal,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381171,UEFA Champions League,2023-24,2023-09-20,2023,Bayern Munchen,Manchester United,4,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,381238,UEFA Champions League,2023-24,2023-11-07,2023,Borussia Dortmund,Newcastle United,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381253,UEFA Champions League,2023-24,2023-12-13,2023,Crvena Zvezda,Manchester City,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,383084,UEFA Champions League,2023-24,2024-02-13,2024,FC Kobenhavn,Manchester City,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,381178,UEFA Champions League,2023-24,2023-11-08,2023,FC Kobenhavn,Manchester United,4,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,383090,UEFA Champions League,2023-24,2024-02-21,2024,FC Porto,Arsenal,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381180,UEFA Champions League,2023-24,2023-11-29,2023,Galatasaray,Manchester United,3,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,381243,UEFA Champions League,2023-24,2023-09-19,2023,Manchester City,Crvena Zvezda,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,383094,UEFA Champions League,2023-24,2024-03-06,2024,Manchester City,FC Kobenhavn,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,381251,UEFA Champions League,2023-24,2023-11-28,2023,Manchester City,RB Leipzig,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,383905,UEFA Champions League,2023-24,2024-04-17,2024,Manchester City,Real Madrid,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,381182,UEFA Champions League,2023-24,2023-12-12,2023,Manchester United,Bayern Munchen,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381174,UEFA Champions League,2023-24,2023-10-03,2023,Manchester United,Galatasaray,2,3,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,381242,UEFA Champions League,2023-24,2023-12-13,2023,Newcastle United,AC Milan,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,381235,UEFA Champions League,2023-24,2023-10-25,2023,Newcastle United,Borussia Dortmund,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381234,UEFA Champions League,2023-24,2023-10-04,2023,Newcastle United,Paris St Germain,4,1,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,381240,UEFA Champions League,2023-24,2023-11-28,2023,Paris St Germain,Newcastle United,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,381193,UEFA Champions League,2023-24,2023-12-12,2023,PSV Eindhoven,Arsenal,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,381246,UEFA Champions League,2023-24,2023-10-04,2023,RB Leipzig,Manchester City,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,381186,UEFA Champions League,2023-24,2023-10-03,2023,RC Lens,Arsenal,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,383899,UEFA Champions League,2023-24,2024-04-09,2024,Real Madrid,Manchester City,3,3,0.0,3.0,0.0,1.0,1.0,3.0,True,True,False,False
+11v11,381188,UEFA Champions League,2023-24,2023-10-24,2023,Sevilla,Arsenal,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,381248,UEFA Champions League,2023-24,2023-10-25,2023,Young Boys Berne,Manchester City,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,385932,UEFA Champions League,2024-25,2024-09-17,2024,AC Milan,Liverpool,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,388896,UEFA Champions League,2024-25,2025-04-29,2025,Arsenal,Paris St Germain,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,388373,UEFA Champions League,2024-25,2025-03-12,2025,Arsenal,PSV Eindhoven,2,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,385969,UEFA Champions League,2024-25,2024-10-22,2024,Arsenal,Shakhtar Donetsk,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386040,UEFA Champions League,2024-25,2025-01-21,2025,AS Monaco,Aston Villa,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386058,UEFA Champions League,2024-25,2025-01-29,2025,Aston Villa,Celtic,4,2,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,388504,UEFA Champions League,2024-25,2025-04-15,2025,Aston Villa,Paris St Germain,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,388362,UEFA Champions League,2024-25,2025-03-04,2025,Club Brugge,Aston Villa,1,3,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,385996,UEFA Champions League,2024-25,2024-11-06,2024,Club Brugge,Aston Villa,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386065,UEFA Champions League,2024-25,2025-01-29,2025,Girona,Arsenal,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,385999,UEFA Champions League,2024-25,2024-11-06,2024,Internazionale,Arsenal,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386037,UEFA Champions League,2024-25,2024-12-11,2024,Juventus,Manchester City,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386047,UEFA Champions League,2024-25,2025-01-21,2025,Liverpool,Lille OSC,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,388372,UEFA Champions League,2024-25,2025-03-11,2025,Liverpool,Paris St Germain,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,386069,UEFA Champions League,2024-25,2025-01-29,2025,Manchester City,Club Brugge,3,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,386008,UEFA Champions League,2024-25,2024-11-26,2024,Manchester City,Feyenoord,3,3,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,387965,UEFA Champions League,2024-25,2025-02-11,2025,Manchester City,Real Madrid,2,3,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,388899,UEFA Champions League,2024-25,2025-05-07,2025,Paris St Germain,Arsenal,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,388503,UEFA Champions League,2024-25,2025-04-09,2025,Paris St Germain,Aston Villa,3,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,386053,UEFA Champions League,2024-25,2025-01-22,2025,Paris St Germain,Manchester City,4,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,388363,UEFA Champions League,2024-25,2025-03-04,2025,PSV Eindhoven,Arsenal,1,7,0.0,7.0,0.0,0.0,0.0,7.0,True,True,False,False
+11v11,386070,UEFA Champions League,2024-25,2025-01-29,2025,PSV Eindhoven,Liverpool,3,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,386028,UEFA Champions League,2024-25,2024-12-10,2024,RB Leipzig,Aston Villa,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,388507,UEFA Champions League,2024-25,2025-04-16,2025,Real Madrid,Arsenal,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,387978,UEFA Champions League,2024-25,2025-02-19,2025,Real Madrid,Manchester City,3,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,386011,UEFA Champions League,2024-25,2024-11-26,2024,Sporting Clube Portugal,Arsenal,1,5,0.0,5.0,0.0,0.0,0.0,5.0,True,True,False,False
+11v11,385994,UEFA Champions League,2024-25,2024-11-05,2024,Sporting Clube Portugal,Manchester City,4,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390448,UEFA Champions League,2025-26,2025-11-26,2025,Arsenal,Bayern Munchen,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390494,UEFA Champions League,2025-26,2026-01-28,2026,Arsenal,FC Kairat Almaty,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390395,UEFA Champions League,2025-26,2025-10-01,2025,AS Monaco,Manchester City,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,390458,UEFA Champions League,2025-26,2025-12-09,2025,Atalanta,Chelsea,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,393506,UEFA Champions League,2025-26,2026-04-29,2026,Atletico Madrid,Arsenal,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,392955,UEFA Champions League,2025-26,2026-03-10,2026,Atletico Madrid,Tottenham Hotspur,5,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,392966,UEFA Champions League,2025-26,2026-03-18,2026,Barcelona,Newcastle United,7,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,392958,UEFA Champions League,2025-26,2026-03-11,2026,Bayer Leverkusen,Arsenal,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390467,UEFA Champions League,2025-26,2025-12-10,2025,Bayer Leverkusen,Newcastle United,2,2,0.0,2.0,0.0,1.0,1.0,2.0,True,True,False,False
+11v11,390374,UEFA Champions League,2025-26,2025-09-17,2025,Bayern Munchen,Chelsea,3,1,0.0,1.0,0.0,1.0,1.0,1.0,True,True,False,False
+11v11,390416,UEFA Champions League,2025-26,2025-10-22,2025,Chelsea,Ajax,5,1,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,390441,UEFA Champions League,2025-26,2025-11-25,2025,Chelsea,Barcelona,3,0,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,390387,UEFA Champions League,2025-26,2025-09-30,2025,Chelsea,Benfica,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,392963,UEFA Champions League,2025-26,2026-03-17,2026,Chelsea,Paris St Germain,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390417,UEFA Champions League,2025-26,2025-10-22,2025,Eintracht Frankfurt,Liverpool,1,5,0.0,5.0,0.0,0.0,0.0,5.0,True,True,False,False
+11v11,390477,UEFA Champions League,2025-26,2026-01-20,2026,FK Bodo Glimt,Manchester City,3,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390389,UEFA Champions League,2025-26,2025-09-30,2025,FK Bodo Glimt,Tottenham Hotspur,2,2,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390433,UEFA Champions League,2025-26,2025-11-05,2025,FK Qarabag Agdam,Chelsea,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,392643,UEFA Champions League,2025-26,2026-02-18,2026,FK Qarabag Agdam,Newcastle United,1,6,0.0,6.0,0.0,0.0,0.0,6.0,True,True,False,False
+11v11,392956,UEFA Champions League,2025-26,2026-03-10,2026,Galatasaray,Liverpool,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390390,UEFA Champions League,2025-26,2025-09-30,2025,Galatasaray,Liverpool,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390478,UEFA Champions League,2025-26,2026-01-20,2026,Internazionale,Arsenal,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,390375,UEFA Champions League,2025-26,2025-09-17,2025,Liverpool,Atletico Madrid,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,393144,UEFA Champions League,2025-26,2026-04-14,2026,Liverpool,Paris St Germain,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390452,UEFA Champions League,2025-26,2025-11-26,2025,Liverpool,PSV Eindhoven,1,4,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,390444,UEFA Champions League,2025-26,2025-11-25,2025,Manchester City,Bayer Leverkusen,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390435,UEFA Champions League,2025-26,2025-11-05,2025,Manchester City,Borussia Dortmund,4,1,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,392964,UEFA Champions League,2025-26,2026-03-17,2026,Manchester City,Real Madrid,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,390506,UEFA Champions League,2025-26,2026-01-28,2026,Napoli,Chelsea,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,392957,UEFA Champions League,2025-26,2026-03-10,2026,Newcastle United,Barcelona,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,390383,UEFA Champions League,2025-26,2025-09-18,2025,Newcastle United,Barcelona,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,392648,UEFA Champions League,2025-26,2026-02-24,2026,Newcastle United,FK Qarabag Agdam,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390491,UEFA Champions League,2025-26,2026-01-21,2026,Olympique Marseille,Liverpool,0,3,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,390446,UEFA Champions League,2025-26,2025-11-25,2025,Olympique Marseille,Newcastle United,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,393532,UEFA Champions League,2025-26,2026-05-30,2026,Paris St Germain,Arsenal,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,392960,UEFA Champions League,2025-26,2026-03-11,2026,Paris St Germain,Chelsea,5,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,393142,UEFA Champions League,2025-26,2026-04-08,2026,Paris St Germain,Liverpool,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390508,UEFA Champions League,2025-26,2026-01-28,2026,Paris St Germain,Newcastle United,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390455,UEFA Champions League,2025-26,2025-11-26,2025,Paris St Germain,Tottenham Hotspur,5,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,390473,UEFA Champions League,2025-26,2025-12-10,2025,Real Madrid,Manchester City,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,392961,UEFA Champions League,2025-26,2026-03-11,2026,Real Madrid,Manchester City,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,392969,UEFA Champions League,2025-26,2026-03-18,2026,Tottenham Hotspur,Atletico Madrid,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390464,UEFA Champions League,2025-26,2025-12-09,2025,Tottenham Hotspur,Slavia Praha,3,0,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,390372,UEFA Champions League,2025-26,2025-09-16,2025,Tottenham Hotspur,Villarreal,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,395053,UEFA Champions League,2026-27,2026-11-24,2026,Arsenal,Borussia Dortmund,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395080,UEFA Champions League,2026-27,2026-12-09,2026,Arsenal,Real Madrid,2,4,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395073,UEFA Champions League,2026-27,2026-12-08,2026,Aston Villa,Paris St Germain,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395026,UEFA Champions League,2026-27,2026-10-21,2026,Aston Villa,Viking Stavanger,3,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395000,UEFA Champions League,2026-27,2026-10-13,2026,Atletico Madrid,Manchester United,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,395036,UEFA Champions League,2026-27,2026-11-03,2026,Barcelona,Aston Villa,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,395074,UEFA Champions League,2026-27,2026-12-08,2026,Barcelona,Manchester City,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,395027,UEFA Champions League,2026-27,2026-10-21,2026,Bayern Munchen,Arsenal,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,394983,UEFA Champions League,2026-27,2026-09-08,2026,Club Brugge,Aston Villa,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,395029,UEFA Champions League,2026-27,2026-10-21,2026,Como,Manchester United,4,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,395047,UEFA Champions League,2026-27,2026-11-04,2026,Fenerbahce,Liverpool,3,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395057,UEFA Champions League,2026-27,2026-11-24,2026,Galatasaray,Aston Villa,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,395012,UEFA Champions League,2026-27,2026-10-14,2026,LASK Linz,Liverpool,3,6,0.0,6.0,0.0,0.0,0.0,6.0,True,True,False,False
+11v11,394988,UEFA Champions League,2026-27,2026-09-09,2026,Liverpool,Atletico Madrid,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395083,UEFA Champions League,2026-27,2026-12-09,2026,Liverpool,FC Porto,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395020,UEFA Champions League,2026-27,2026-10-20,2026,Liverpool,Villarreal,4,3,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,395021,UEFA Champions League,2026-27,2026-10-20,2026,Manchester City,AEK Athens,5,1,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,395058,UEFA Champions League,2026-27,2026-11-24,2026,Manchester City,Napoli,2,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395013,UEFA Champions League,2026-27,2026-10-14,2026,Manchester City,Paris St Germain,2,4,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395041,UEFA Champions League,2026-27,2026-11-03,2026,Manchester United,AS Roma,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,395076,UEFA Champions League,2026-27,2026-12-08,2026,Manchester United,RB Leipzig,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395049,UEFA Champions League,2026-27,2026-11-04,2026,RB Leipzig,Manchester City,2,3,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395051,UEFA Champions League,2026-27,2026-11-04,2026,Slavia Praha,Arsenal,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395070,UEFA Champions League,2026-27,2026-11-25,2026,Sporting Clube Portugal,Manchester United,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,393577,FIFA World Cup,2026,2026-06-21,2026,Spain,Saudi Arabia,4,0,3.0,1.0,0.0,0.0,3.0,1.0,True,True,False,False
+11v11,374955,UEFA Europa League,2021-22,2022-05-05,2022,Eintracht Frankfurt,West Ham United,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,371924,UEFA Europa League,2021-22,2021-09-30,2021,Legia Warszawa,Leicester City,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,372543,UEFA Europa League,2021-22,2021-11-25,2021,Leicester City,Legia Warszawa,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,371923,UEFA Europa League,2021-22,2021-09-16,2021,Leicester City,Napoli,2,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,372541,UEFA Europa League,2021-22,2021-11-04,2021,Leicester City,Spartak Moscow,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,373362,UEFA Europa League,2021-22,2021-12-09,2021,Napoli,Leicester City,3,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,372561,UEFA Europa League,2021-22,2021-11-04,2021,RC Genk,West Ham United,2,2,0.0,2.0,0.0,1.0,1.0,2.0,True,True,False,False
+11v11,374452,UEFA Europa League,2021-22,2022-03-10,2022,Sevilla,West Ham United,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,372354,UEFA Europa League,2021-22,2021-10-20,2021,Spartak Moscow,Leicester City,3,4,0.0,4.0,0.0,0.0,0.0,4.0,True,True,False,False
+11v11,373373,UEFA Europa League,2021-22,2021-12-09,2021,West Ham United,Dinamo Zagreb,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,374954,UEFA Europa League,2021-22,2022-04-28,2022,West Ham United,Eintracht Frankfurt,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,374938,UEFA Europa League,2021-22,2022-04-07,2022,West Ham United,Olympique Lyonnais,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,378761,UEFA Europa League,2022-23,2023-03-16,2023,Arsenal,Sporting Clube Portugal,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,378475,UEFA Europa League,2022-23,2023-02-16,2023,Barcelona,Manchester United,2,2,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,376638,UEFA Europa League,2022-23,2022-09-08,2022,FC Zurich,Arsenal,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,378486,UEFA Europa League,2022-23,2023-02-23,2023,Manchester United,Barcelona,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,378757,UEFA Europa League,2022-23,2023-03-09,2023,Manchester United,Real Betis,4,1,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,376686,UEFA Europa League,2022-23,2022-09-08,2022,Manchester United,Real Sociedad,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,376691,UEFA Europa League,2022-23,2022-10-06,2022,Omonia Nicosia,Manchester United,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,376647,UEFA Europa League,2022-23,2022-10-27,2022,PSV Eindhoven,Arsenal,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,379300,UEFA Europa League,2022-23,2023-04-20,2023,Sevilla,Manchester United,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,378760,UEFA Europa League,2022-23,2023-03-09,2023,Sporting Clube Portugal,Arsenal,2,2,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,383681,UEFA Europa League,2023-24,2024-03-07,2024,AS Roma,Brighton and Hove Albion,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,383891,UEFA Europa League,2023-24,2024-04-11,2024,Bayer Leverkusen,West Ham United,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381280,UEFA Europa League,2023-24,2023-09-21,2023,Brighton and Hove Albion,AEK Athens,2,3,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,381315,UEFA Europa League,2023-24,2023-09-21,2023,LASK Linz,Liverpool,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,383893,UEFA Europa League,2023-24,2024-04-11,2024,Liverpool,Atalanta,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,383690,UEFA Europa League,2023-24,2024-03-14,2024,Liverpool,Sparta Praha,6,1,6.0,0.0,0.0,0.0,6.0,0.0,True,True,False,False
+11v11,381319,UEFA Europa League,2023-24,2023-10-26,2023,Liverpool,Toulouse,5,1,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,381272,UEFA Europa League,2023-24,2023-10-26,2023,Olympiakos,West Ham United,2,1,0.0,1.0,0.0,1.0,1.0,1.0,True,True,False,False
+11v11,381282,UEFA Europa League,2023-24,2023-10-05,2023,Olympique Marseille,Brighton and Hove Albion,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,381270,UEFA Europa League,2023-24,2023-10-05,2023,SC Freiburg,West Ham United,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,383685,UEFA Europa League,2023-24,2024-03-07,2024,SC Freiburg,West Ham United,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,381322,UEFA Europa League,2023-24,2023-11-09,2023,Toulouse,Liverpool,3,2,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,381326,UEFA Europa League,2023-24,2023-12-14,2023,Union St Gilloise,Liverpool,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,383897,UEFA Europa League,2023-24,2024-04-18,2024,West Ham United,Bayer Leverkusen,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,381268,UEFA Europa League,2023-24,2023-09-21,2023,West Ham United,FK TSC Backa Topola,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,383694,UEFA Europa League,2023-24,2024-03-14,2024,West Ham United,SC Freiburg,5,1,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,385898,UEFA Europa League,2024-25,2025-01-23,2025,1899 Hoffenheim,Tottenham Hotspur,2,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,385810,UEFA Europa League,2024-25,2024-10-03,2024,FC Porto,Manchester United,3,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,385833,UEFA Europa League,2024-25,2024-10-24,2024,Fenerbahce,Manchester United,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,385812,UEFA Europa League,2024-25,2024-10-03,2024,Ferencvaros,Tottenham Hotspur,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,385852,UEFA Europa League,2024-25,2024-11-07,2024,Galatasaray,Tottenham Hotspur,3,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,388903,UEFA Europa League,2024-25,2025-05-08,2025,Manchester United,Athletic Bilbao,4,1,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,385794,UEFA Europa League,2024-25,2024-09-25,2024,Manchester United,FC Twente,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,385872,UEFA Europa League,2024-25,2024-11-28,2024,Manchester United,FK Bodo Glimt,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,388499,UEFA Europa League,2024-25,2025-04-17,2025,Manchester United,Olympique Lyonnais,5,4,5.0,0.0,0.0,0.0,5.0,0.0,True,True,False,False
+11v11,385909,UEFA Europa League,2024-25,2025-01-23,2025,Manchester United,Rangers,2,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,388356,UEFA Europa League,2024-25,2025-03-13,2025,Manchester United,Real Sociedad,4,1,4.0,0.0,0.0,0.0,4.0,0.0,True,True,False,False
+11v11,388493,UEFA Europa League,2024-25,2025-04-10,2025,Olympique Lyonnais,Manchester United,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,385891,UEFA Europa League,2024-25,2024-12-12,2024,Rangers,Tottenham Hotspur,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,388351,UEFA Europa League,2024-25,2025-03-06,2025,Real Sociedad,Manchester United,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,385877,UEFA Europa League,2024-25,2024-11-28,2024,Tottenham Hotspur,AS Roma,2,2,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,388360,UEFA Europa League,2024-25,2025-03-13,2025,Tottenham Hotspur,AZ Alkmaar,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,388495,UEFA Europa League,2024-25,2025-04-10,2025,Tottenham Hotspur,Eintracht Frankfurt,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,388900,UEFA Europa League,2024-25,2025-05-01,2025,Tottenham Hotspur,FK Bodo Glimt,3,1,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,385895,UEFA Europa League,2024-25,2024-12-12,2024,Viktoria Plzen,Manchester United,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,390637,UEFA Europa League,2025-26,2026-01-29,2026,Aston Villa,Red Bull Salzburg,3,2,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390584,UEFA Europa League,2025-26,2025-11-27,2025,Aston Villa,Young Boys Berne,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,393155,UEFA Europa League,2025-26,2026-04-09,2026,Bologna,Aston Villa,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,390604,UEFA Europa League,2025-26,2025-12-11,2025,FC Basel,Aston Villa,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,392981,UEFA Europa League,2025-26,2026-03-19,2026,FC Midtjylland,Nottingham Forest,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,393156,UEFA Europa League,2025-26,2026-04-09,2026,FC Porto,Nottingham Forest,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,390607,UEFA Europa League,2025-26,2025-12-11,2025,FC Utrecht,Nottingham Forest,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,390553,UEFA Europa League,2025-26,2025-10-23,2025,Go Ahead Eagles,Aston Villa,2,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,390539,UEFA Europa League,2025-26,2025-10-02,2025,Nottingham Forest,FC Midtjylland,2,3,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,392974,UEFA Europa League,2025-26,2026-03-12,2026,Nottingham Forest,FC Midtjylland,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,392633,UEFA Europa League,2025-26,2026-02-26,2026,Nottingham Forest,Fenerbahce,1,2,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,390647,UEFA Europa League,2025-26,2026-01-29,2026,Nottingham Forest,Ferencvaros,4,0,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+11v11,390517,UEFA Europa League,2025-26,2025-09-24,2025,Real Betis,Nottingham Forest,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395211,UEFA Europa League,2026-27,2026-10-22,2026,Besiktas,Crystal Palace,2,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395247,UEFA Europa League,2026-27,2026-11-26,2026,Celta Vigo,AFC Bournemouth,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395234,UEFA Europa League,2026-27,2026-11-05,2026,Crystal Palace,1899 Hoffenheim,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395248,UEFA Europa League,2026-27,2026-11-26,2026,Crystal Palace,Real Sociedad,2,1,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+11v11,395218,UEFA Europa League,2026-27,2026-10-22,2026,Lech Poznan,Sunderland,1,1,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+11v11,395202,UEFA Europa League,2026-27,2026-10-15,2026,Olympique Lyonnais,Crystal Palace,3,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395189,UEFA Europa League,2026-27,2026-09-17,2026,Real Sociedad,AFC Bournemouth,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+11v11,395241,UEFA Europa League,2026-27,2026-11-05,2026,Sparta Praha,AFC Bournemouth,1,3,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+11v11,395243,UEFA Europa League,2026-27,2026-11-05,2026,Sunderland,Dinamo Zagreb,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False
+11v11,395259,UEFA Europa League,2026-27,2026-11-26,2026,Sunderland,Jagiellonia Bialystok,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+11v11,395207,UEFA Europa League,2026-27,2026-10-15,2026,Torreense,Sunderland,1,2,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False

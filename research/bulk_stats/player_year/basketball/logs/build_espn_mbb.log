@@ -1,0 +1,30 @@
+{
+ "source_key": "espn_mbb",
+ "rows_in_game_level_table": 1191011,
+ "rows_blank_athlete_id": 44,
+ "rows_blank_athlete_id_with_points": 0,
+ "game_date_differs_from_game_date_time_date": 0,
+ "rows_dropped_no_player_identity": 0,
+ "rows_dropped_no_date": 0,
+ "games_dropped_no_date": 0,
+ "rows_dropped_after_cutoff_2026-12-09": 0,
+ "games_dropped_after_cutoff": 0,
+ "rows_dropped_before_2021-01-01": 43198,
+ "games_dropped_before_2021": 1367,
+ "rows_used": 1147813,
+ "games_used": 36004,
+ "duplicate_rows_same_game_team_player": 0,
+ "output_rows": 107712,
+ "output_files": "espn_mbb_player_year.csv.gz (3730438 bytes, 107712 rows)",
+ "distinct_players_player_key": 44755,
+ "rows_by_competition_year": {
+  "NCAA Division I men's basketball (ESPN)|2021": 16562,
+  "NCAA Division I men's basketball (ESPN)|2022": 17999,
+  "NCAA Division I men's basketball (ESPN)|2023": 17444,
+  "NCAA Division I men's basketball (ESPN)|2024": 20475,
+  "NCAA Division I men's basketball (ESPN)|2025": 18457,
+  "NCAA Division I men's basketball (ESPN)|2026": 16775
+ },
+ "minutes_note": "whole minutes as recorded, summed",
+ "seconds": 30.6
+}

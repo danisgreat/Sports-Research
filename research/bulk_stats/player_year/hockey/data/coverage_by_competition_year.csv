@@ -1,0 +1,131 @@
+source,competition,stage,season_label,calendar_year,games_in_game_list,games_with_player_rows,skater_rows,goalie_rows,per_player_data,first_game_date,last_game_date,undated_games_excluded,after_cutoff_games_excluded,note
+chl,Champions Hockey League,group_or_regular,2021/22,2021,96,96,803,87,complete_for_listed_games,2021-08-26,2021-10-13,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2021/22,2021,23,23,372,38,complete_for_listed_games,2021-11-16,2021-12-14,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2021/22,2022,4,4,87,9,complete_for_listed_games,2022-01-04,2022-03-01,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,group_or_regular,2022/23,2022,96,95,797,81,partial,2022-09-01,2022-10-12,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2022/23,2022,24,24,368,40,complete_for_listed_games,2022-11-15,2022-12-13,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2022/23,2023,5,5,90,9,complete_for_listed_games,2023-01-10,2023-02-18,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,group_or_regular,2023/24,2023,72,72,595,64,complete_for_listed_games,2023-08-31,2023-10-18,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2023/24,2023,24,23,369,37,partial,2023-11-14,2023-12-12,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2023/24,2024,5,5,93,9,complete_for_listed_games,2024-01-09,2024-02-20,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,group_or_regular,2024/25,2024,72,72,597,72,complete_for_listed_games,2024-09-05,2024-10-16,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2024/25,2024,24,24,370,42,complete_for_listed_games,2024-11-12,2024-12-17,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2024/25,2025,5,5,95,12,complete_for_listed_games,2025-01-14,2025-02-18,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,group_or_regular,2025/26,2025,72,72,600,68,complete_for_listed_games,2025-08-28,2025-10-15,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2025/26,2025,24,24,376,44,complete_for_listed_games,2025-11-11,2025-12-16,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2025/26,2026,5,5,91,10,complete_for_listed_games,2026-01-13,2026-03-03,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,group_or_regular,2026/27,2026,72,72,611,69,complete_for_listed_games,2026-09-03,2026-10-14,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+chl,Champions Hockey League,knockout,2026/27,2026,20,20,364,40,complete_for_listed_games,2026-11-10,2026-12-02,,,finished matches only (2 forfeits recorded 3-0 have no player rows); cancelled matches are not in the match table
+del,DEL,regular_season,2026-27,2026,169,169,322,43,complete_for_listed_games,2026-09-17,2026-12-08,,,only the 169 Hauptrunde 2026-27 games crawled from del.org
+fox_nhl,NHL,regular_season,2025-26,2025,704,696,1305,118,partial,2025-09-21,2025-12-31,,,"Fox box pages: 2025-26 partial (not all games crawled), 2026-27 to 9 Dec"
+fox_nhl,NHL,playoffs,2025-26,2026,82,82,372,25,complete_for_listed_games,2026-04-18,2026-06-14,,,"Fox box pages: 2025-26 partial (not all games crawled), 2026-27 to 9 Dec"
+fox_nhl,NHL,regular_season,2025-26,2026,675,672,1016,90,partial,2026-01-01,2026-04-16,,,"Fox box pages: 2025-26 partial (not all games crawled), 2026-27 to 9 Dec"
+fox_nhl,NHL,regular_season,2026-27,2026,501,501,967,89,complete_for_listed_games,2026-09-19,2026-12-09,,,"Fox box pages: 2025-26 partial (not all games crawled), 2026-27 to 9 Dec"
+liiga,Liiga,regular_season,2021-22,2021,252,252,450,56,complete_for_listed_games,2021-09-09,2021-12-30,,,
+liiga,Liiga,playoffs,2021-22,2022,48,48,228,23,complete_for_listed_games,2022-03-24,2022-04-28,,,
+liiga,Liiga,regular_season,2021-22,2022,196,196,463,61,complete_for_listed_games,2022-01-05,2022-03-22,,,
+liiga,Liiga,regular_season,2022-23,2022,256,256,436,51,complete_for_listed_games,2022-09-13,2022-12-30,,,
+liiga,Liiga,playoffs,2022-23,2023,45,45,224,22,complete_for_listed_games,2023-03-13,2023-04-27,,,
+liiga,Liiga,regular_season,2022-23,2023,194,194,420,60,complete_for_listed_games,2023-01-03,2023-03-11,,,
+liiga,Liiga,regular_season,2023-24,2023,258,258,433,54,complete_for_listed_games,2023-09-12,2023-12-30,,,
+liiga,Liiga,playoffs,2023-24,2024,45,45,219,21,complete_for_listed_games,2024-03-15,2024-04-28,,,
+liiga,Liiga,regular_season,2023-24,2024,192,192,426,54,complete_for_listed_games,2024-01-03,2024-03-12,,,
+liiga,Liiga,regular_season,2024-25,2024,287,287,459,59,complete_for_listed_games,2024-09-10,2024-12-30,,,
+liiga,Liiga,playoffs,2024-25,2025,55,55,270,26,complete_for_listed_games,2025-03-18,2025-05-03,,,
+liiga,Liiga,playout,2024-25,2025,5,5,41,5,complete_for_listed_games,2025-03-21,2025-03-29,,,
+liiga,Liiga,qualifications,2024-25,2025,5,5,45,5,complete_for_listed_games,2025-04-08,2025-04-17,,,
+liiga,Liiga,regular_season,2024-25,2025,193,193,459,55,complete_for_listed_games,2025-01-03,2025-03-15,,,
+liiga,Liiga,regular_season,2025-26,2025,275,275,467,60,complete_for_listed_games,2025-09-09,2025-12-30,,,
+liiga,Liiga,playoffs,2025-26,2026,60,60,263,24,complete_for_listed_games,2026-03-20,2026-05-13,,,
+liiga,Liiga,regular_season,2025-26,2026,205,205,471,62,complete_for_listed_games,2026-01-03,2026-03-17,,,
+liiga,Liiga,regular_season,2026-27,2026,252,252,485,57,complete_for_listed_games,2026-09-01,2026-12-09,,,
+nhl_mirror,NHL,regular_season,20212022,2021,493,493,893,113,complete_for_listed_games,2021-10-12,2021-12-31,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,playoffs,20212022,2022,89,89,335,36,complete_for_listed_games,2022-05-02,2022-06-26,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20212022,2022,819,819,988,132,complete_for_listed_games,2022-01-01,2022-05-01,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20222023,2022,584,584,839,99,complete_for_listed_games,2022-10-07,2022-12-31,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,playoffs,20222023,2023,88,88,334,36,complete_for_listed_games,2023-04-17,2023-06-13,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20222023,2023,728,728,941,122,complete_for_listed_games,2023-01-01,2023-04-14,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20232024,2023,572,572,801,102,complete_for_listed_games,2023-10-10,2023-12-31,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,playoffs,20232024,2024,88,88,339,37,complete_for_listed_games,2024-04-20,2024-06-24,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20232024,2024,740,740,927,109,complete_for_listed_games,2024-01-01,2024-04-18,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20242025,2024,600,600,816,107,complete_for_listed_games,2024-10-04,2024-12-31,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,playoffs,20242025,2025,86,86,332,38,complete_for_listed_games,2025-04-19,2025-06-17,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20242025,2025,712,712,948,113,complete_for_listed_games,2025-01-01,2025-04-17,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20252026,2025,631,631,845,102,complete_for_listed_games,2025-10-07,2025-12-31,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,playoffs,20252026,2026,82,82,347,33,complete_for_listed_games,2026-04-18,2026-06-14,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20252026,2026,681,681,926,111,complete_for_listed_games,2026-01-01,2026-04-16,,,workaround mirror of the NHL API; every completed game has a box score
+nhl_mirror,NHL,regular_season,20262027,2026,498,498,831,94,complete_for_listed_games,2026-09-29,2026-12-09,,,workaround mirror of the NHL API; every completed game has a box score
+shl,SHL,regular_season,2021-22,2021,208,208,513,54,complete_for_listed_games,2021-09-11,2021-12-30,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playoffs,2021-22,2022,46,46,242,34,complete_for_listed_games,2022-03-26,2022-05-12,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playout,2021-22,2022,4,4,46,5,complete_for_listed_games,2022-03-26,2022-04-02,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2021-22,2022,156,156,474,54,complete_for_listed_games,2022-01-06,2022-03-24,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2022-23,2022,204,204,499,51,complete_for_listed_games,2022-09-17,2022-12-30,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playoffs,2022-23,2023,50,50,257,39,complete_for_listed_games,2023-03-11,2023-04-24,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playout,2022-23,2023,5,5,44,7,complete_for_listed_games,2023-03-14,2023-03-23,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2022-23,2023,160,160,489,55,complete_for_listed_games,2023-01-03,2023-03-09,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2023-24,2023,201,201,498,57,complete_for_listed_games,2023-09-14,2023-12-30,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playoffs,2023-24,2024,40,40,249,32,complete_for_listed_games,2024-03-14,2024-04-29,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playout,2023-24,2024,7,7,50,7,complete_for_listed_games,2024-03-15,2024-03-29,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2023-24,2024,163,163,467,58,complete_for_listed_games,2024-01-02,2024-03-12,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2024-25,2024,203,203,510,56,complete_for_listed_games,2024-09-21,2024-12-30,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playoffs,2024-25,2025,45,45,260,43,complete_for_listed_games,2025-03-13,2025-05-01,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playout,2024-25,2025,6,6,50,8,complete_for_listed_games,2025-03-14,2025-03-25,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2024-25,2025,161,161,486,54,complete_for_listed_games,2025-01-04,2025-03-11,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2025-26,2025,216,216,508,55,complete_for_listed_games,2025-09-13,2025-12-30,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playoffs,2025-26,2026,44,44,247,38,complete_for_listed_games,2026-03-17,2026-05-02,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,playout,2025-26,2026,4,4,48,6,complete_for_listed_games,2026-03-18,2026-03-24,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2025-26,2026,148,148,469,51,complete_for_listed_games,2026-01-03,2026-03-14,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+shl,SHL,regular_season,2026-27,2026,157,157,447,52,complete_for_listed_games,2026-09-19,2026-12-05,,,no per-player box score on the source: lines are line-up appearances + counted event rows (see README)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),AHL,all,2021–22,2022,78,0,0,0,none,2022-05-02,2022-06-25,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),AHL,all,2022–23,2023,85,0,0,0,none,2023-04-18,2023-06-21,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),AHL,all,2023–24,2024,82,0,0,0,none,2024-04-23,2024-06-24,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),AHL,all,2024–25,2025,83,0,0,0,none,2025-04-22,2025-06-23,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),AHL,all,2025–26,2026,89,0,0,0,none,2026-04-21,2026-06-19,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2021–22,2021,24,0,0,0,see_other_source_rows,2021-11-16,2021-12-14,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2021–22,2022,5,0,0,0,see_other_source_rows,2022-01-04,2022-03-01,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2022–23,2022,24,0,0,0,see_other_source_rows,2022-11-15,2022-12-13,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2022–23,2023,5,0,0,0,see_other_source_rows,2023-01-10,2023-02-18,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2023–24,2023,24,0,0,0,see_other_source_rows,2023-11-14,2023-12-12,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2023–24,2024,5,0,0,0,see_other_source_rows,2024-01-09,2024-02-20,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2024–25,2024,24,0,0,0,see_other_source_rows,2024-11-12,2024-12-17,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2024–25,2025,5,0,0,0,see_other_source_rows,2025-01-14,2025-02-18,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2025–26,2025,24,0,0,0,see_other_source_rows,2025-11-11,2025-12-16,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2025–26,2026,5,0,0,0,see_other_source_rows,2026-01-13,2026-03-03,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),CHL,all,2026–27,2026,20,0,0,0,see_other_source_rows,2026-11-10,2026-12-02,,5,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),Czech Extraliga,all,2021–22,2022,6,0,0,0,none,2022-04-18,2022-04-28,5,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),Czech Extraliga,all,2022–23,2023,10,0,0,0,none,2023-04-16,2023-04-28,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),Czech Extraliga,all,2023–24,2024,4,0,0,0,none,2024-04-17,2024-04-22,7,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),Czech Extraliga,all,2024–25,,,,,,none,,,7,,
+wikipedia_game_list (ice_hockey_r2/data/games.csv),Czech Extraliga,all,2025–26,2026,5,0,0,0,none,2026-04-17,2026-04-25,6,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2021–22,2022,33,0,0,0,see_other_source_rows,2022-04-05,2022-05-04,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2022–23,2023,46,0,0,0,see_other_source_rows,2023-03-07,2023-04-23,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2023–24,2023,5,0,0,0,see_other_source_rows,2023-04-17,2023-04-26,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2023–24,2024,35,0,0,0,see_other_source_rows,2024-03-10,2024-04-10,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2024–25,2025,43,0,0,0,see_other_source_rows,2025-03-09,2025-04-25,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),DEL,all,2025–26,2026,42,0,0,0,see_other_source_rows,2026-03-17,2026-05-03,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),HockeyAllsvenskan,all,2021–22,2022,49,0,0,0,none,2022-03-18,2022-05-04,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),HockeyAllsvenskan,all,2022–23,2023,48,0,0,0,none,2023-03-12,2023-04-30,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),HockeyAllsvenskan,all,2023–24,2024,45,0,0,0,none,2024-03-10,2024-04-23,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),HockeyAllsvenskan,all,2025–26,2026,21,0,0,0,none,2026-03-12,2026-04-22,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),ICE Hockey League,all,2021–22,2022,39,0,0,0,none,2022-03-02,2022-04-11,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),KHL,all,2023–24,2023,1,0,0,0,none,2023-09-01,2023-09-01,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),KHL,all,2024–25,2024,1,0,0,0,none,2024-09-03,2024-09-03,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),KHL,all,2025–26,2025,1,0,0,0,none,2025-09-05,2025-09-05,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2021–22,2021,587,0,0,0,none,2021-10-02,2021-12-31,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2021–22,2022,713,0,0,0,none,2022-01-01,2022-04-09,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2022–23,2022,678,0,0,0,none,2022-09-23,2022-12-31,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2022–23,2023,682,0,0,0,none,2023-01-01,2023-04-08,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2023–24,2023,638,0,0,0,none,2023-09-29,2023-12-31,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2023–24,2024,706,0,0,0,none,2024-01-01,2024-04-13,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2024–25,2024,634,0,0,0,none,2024-09-27,2024-12-31,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2024–25,2025,710,0,0,0,none,2025-01-01,2025-04-12,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2025–26,2025,603,0,0,0,none,2025-03-14,2025-12-31,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2025–26,2026,648,0,0,0,none,2026-01-02,2026-04-11,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NCAA D1,all,2026–27,2026,74,0,0,0,none,2026-10-02,2026-12-05,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NL,all,2021–22,2022,43,0,0,0,none,2022-03-18,2022-05-01,,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),NL,all,2023–24,2024,41,0,0,0,none,2024-03-16,2024-04-30,6,,NO per-player data in any extracted table (games.csv holds scores / goal-event surnames only)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),SHL,all,2021–22,2022,50,0,0,0,see_other_source_rows,2022-03-26,2022-05-12,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),SHL,all,2022–23,2023,55,0,0,0,see_other_source_rows,2023-03-11,2023-04-24,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),SHL,all,2023–24,2024,47,0,0,0,see_other_source_rows,2024-03-14,2024-04-29,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),SHL,all,2024–25,2025,51,0,0,0,see_other_source_rows,2025-03-13,2025-05-01,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
+wikipedia_game_list (ice_hockey_r2/data/games.csv),SHL,all,2025–26,2026,48,0,0,0,see_other_source_rows,2026-03-17,2026-05-02,,,Wikipedia game list only; player rows for this competition come from the other source listed above (this row is a different source)
