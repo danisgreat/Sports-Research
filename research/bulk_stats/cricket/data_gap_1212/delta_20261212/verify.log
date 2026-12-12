@@ -1,0 +1,4 @@
+innings 22 batting+extras != total: 0
+bowler runs != total-byes-legbyes-penalty: 0
+random batting rows vs raw JSON: 20 / 20
+latest match date 2026-12-09

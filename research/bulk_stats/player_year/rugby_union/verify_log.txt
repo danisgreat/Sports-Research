@@ -1,0 +1,104 @@
+final rows 52452 player-game rows 293596 games 7037
+CONSERVATION (final table column sum vs sum of source player rows):
+  tries_ev: final 42266 source 42266 OK
+  penalty_tries_ev: final 0 source 0 OK
+  conversions: final 30922 source 30922 OK
+  penalty_goals: final 16758 source 16758 OK
+  drop_goals: final 350 source 350 OK
+  yellow_cards_ev: final 7981 source 7981 OK
+  red_cards_ev: final 761 source 761 OK
+  points: final 322033 source 322033 OK
+  tries: final 42749 source 42749 OK
+  try_assists: final 26927 source 26927 OK
+  carries: final 1439109 source 1439109 OK
+  carries_metres: final 4964092 source 4964092 OK
+  clean_breaks: final 90117 source 90117 OK
+  defenders_beaten: final 256503 source 256503 OK
+  offloads: final 114038 source 114038 OK
+  passes: final 1588433 source 1588433 OK
+  total_kicks: final 304365 source 304365 OK
+  total_tackles: final 2065593 source 2065593 OK
+  completed_tackles: final 1621318 source 1621318 OK
+  missed_tackles: final 256590 source 256590 OK
+  dominant_tackles: final 80471 source 80471 OK
+  turnovers_won: final 83688 source 83688 OK
+  turnovers_conceded: final 166360 source 166360 OK
+  ruck_turnovers: final 13117 source 13117 OK
+  lineouts_won: final 148511 source 148511 OK
+  penalties_conceded: final 130385 source 130385 OK
+  yellow_cards: final 7961 source 7961 OK
+  red_cards: final 758 source 758 OK
+  games_squad: final 293596 source 293596 OK
+  games_played: final 287302 source 287302 OK
+  starts: final 191475 source 191475 OK
+  bench_appearances: final 95827 source 95827 OK
+  conservation mismatches: 0
+  games in final table: 6385 of 7037 games kept; games with no player rows: 652
+team-game rows 14074 with player rows 12765 team points == game score: 14074 of 14074
+TEAM-LEVEL CHECKS (all competition-years; team-games with player rows = 12765 ):
+  team_points_eq_score: equal in 12765 of 12765 compared (100.0%)
+  player_points_eq_team_points: equal in 11394 of 12447 compared (91.54%)
+  player_points_eq_score: equal in 11394 of 12447 compared (91.54%)
+  player_tries_stat_eq_team_tries: equal in 11667 of 12490 compared (93.41%)
+  event_tries_eq_team_tries: equal in 11822 of 12765 compared (92.61%)
+  event_tries_plus_penalty_tries_eq_team_tries: equal in 11822 of 12765 compared (92.61%)
+  event_conversions_eq_team_conversions: equal in 12585 of 12765 compared (98.59%)
+  event_penalty_goals_eq_team: equal in 12569 of 12765 compared (98.46%)
+  event_drop_goals_eq_team: equal in 12753 of 12765 compared (99.91%)
+  event_points_eq_score: equal in 11574 of 12765 compared (90.67%)
+  player rows: tries stat == tries from events (tries_ev + penalty tries?) 285019 of 285463 ; with penalty tries added 285019
+  player rows: points stat == 5*tries+2*conv+3*pen+3*drop from events: 279802 of 280486 ; with penalty tries as 7: 279802
+  lowest player-points==team-points rates:
+          comp_uri  calendar_year  team_games_with_player_rows  player_points_eq_team_points__n_compared     p
+major-league-rugby           2025                           42                                        42 59.52
+major-league-rugby           2021                          198                                       198 60.10
+major-league-rugby           2022                          218                                       216 62.50
+major-league-rugby           2023                          202                                       202 66.34
+major-league-rugby           2024                          206                                       206 69.90
+     challenge-cup           2021                           18                                        18 72.22
+  hand-check row 866 Nick Tompkins Autumn Nations Series 2025 Wales: OK
+  hand-check row 5455 Patrick Sobela Challenge Cup 2022 Lyon: OK
+  hand-check row 6511 Zander du Plessis Challenge Cup 2023 Lions: OK
+  hand-check row 8575 Ave Jonathan Maalo Challenge Cup 2025 Lyon: OK
+  hand-check row 10314 Ewald van der Westhuizen Currie Cup 2021 Griquas: OK
+  hand-check row 15198 Tom Dunn Investec Champions Cup 2024 Bath Rugby: OK
+  hand-check row 17702 Mathys Belaubre Investec Champions Cup 2026 Clermont: OK
+  hand-check row 18653 Martin Sigren Internationals 2021 Chile: OK
+  hand-check row 19935 Juan Echeverria Internationals 2022 Uruguay: OK
+  hand-check row 24019 Hidetomo Nabeshima Japan Rugby League One 2024 Urayasu D-Rocks: OK
+  hand-check row 30431 Jordan Holgate Gallagher Premiership 2023 Newcastle Red Bulls: OK
+  hand-check row 31924 Charlie Clare Gallagher Premiership 2026 Leicester Tigers: OK
+  hand-check row 35483 Thomas Adelaide Pro D2 2025 Colomiers: OK
+  hand-check row 40428 Dom Gardiner Super Rugby Pacific 2024 Crusaders: OK
+  hand-check row 41854 Joseph Dweba Rugby Championship 2022 Springboks: OK
+  hand-check row 42368 Steffon Armitage Top 14 2021 Biarritz: OK
+  hand-check row 42489 Theo Hannoyer Top 14 2021 Castres: OK
+  hand-check row 45132 Brad Weber Top 14 2024 Stade Francais: OK
+  hand-check row 48722 Jordan Duggan United Rugby Championship 2023 Connacht: OK
+  hand-check row 51567 Henco van Wyk United Rugby Championship 2026 Lions: OK
+HAND CHECK: 20 of 20 rows identical on 36 columns each
+COVERAGE rows 95 competitions 21 ; NONE: 0 ; PARTIAL: 21
+              comp_uri  calendar_year  games_in_source  games_with_player_rows per_player_data
+          bunnings-npc           2021               69                      53         PARTIAL
+         challenge-cup           2021               12                       9         PARTIAL
+         challenge-cup           2022               51                      50         PARTIAL
+         challenge-cup           2026               42                      41         PARTIAL
+            currie-cup           2021               36                      34         PARTIAL
+            currie-cup           2026               23                      21         PARTIAL
+european-champions-cup           2021               24                      16         PARTIAL
+european-champions-cup           2022               71                      68         PARTIAL
+        internationals           2023               14                      12         PARTIAL
+        internationals           2024               58                      57         PARTIAL
+        internationals           2025               38                      36         PARTIAL
+        internationals           2026               18                      13         PARTIAL
+    major-league-rugby           2025               95                      21         PARTIAL
+   pacific-nations-cup           2026                4                       3         PARTIAL
+                pro-d2           2021              120                      82         PARTIAL
+                pro-d2           2022              245                      82         PARTIAL
+                pro-d2           2023              237                     113         PARTIAL
+                pro-d2           2024              253                     215         PARTIAL
+                pro-d2           2025              245                     123         PARTIAL
+           six-nations           2024               15                       4         PARTIAL
+           super-rugby           2025               83                      48         PARTIAL
+competition-seasons listed in COVERAGE_TARGETS.csv with status none/partial: 13
+verify done

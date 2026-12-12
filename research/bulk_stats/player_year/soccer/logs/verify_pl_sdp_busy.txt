@@ -1,0 +1,23 @@
+verify pl_sdp [busy sample]: 20 rows (seed 7) of 5441 output rows, columns compared: 11
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2024 | team=Ipswich Town | player_name=Conor Chaplin | source_player_id=196411
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2023 | team=Southampton | player_name=Sékou Mara | source_player_id=476888
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Bournemouth | player_name=Antoine Semenyo | source_player_id=437730
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Leicester City | player_name=Ricardo Pereira | source_player_id=111931
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Newcastle United | player_name=Chris Wood | source_player_id=60689
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Hull City | player_name=Mohamed Belloumi | source_player_id=540324
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2022 | team=Everton | player_name=Dominic Calvert-Lewin | source_player_id=177815
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Arsenal | player_name=Myles Lewis-Skelly | source_player_id=499169
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Southampton | player_name=Stuart Armstrong | source_player_id=91047
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Nottingham Forest | player_name=Dan Ndoye | source_player_id=456512
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Newcastle United | player_name=Joelinton | source_player_id=180974
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Chelsea | player_name=Kai Havertz | source_player_id=219847
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Chelsea | player_name=Mateo Kovacic | source_player_id=91651
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Tottenham Hotspur | player_name=Richarlison | source_player_id=212319
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Brighton and Hove Albion | player_name=Kaoru Mitoma | source_player_id=451340
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Wolverhampton Wanderers | player_name=João Moutinho | source_player_id=19624
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Brentford | player_name=Nathan Collins | source_player_id=432830
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Brentford | player_name=Bryan Mbeumo | source_player_id=446008
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Newcastle United | player_name=Sandro Tonali | source_player_id=432422
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=West Ham United | player_name=Jarrod Bowen | source_player_id=178186
+cells compared: 220, of which non-blank and non-zero in the output: 131
+RESULT pl_sdp [busy]: 20/20 rows equal

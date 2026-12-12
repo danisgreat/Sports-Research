@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-26: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-26
+# Original page SHA-256 70d728d93c3f60bfd2a7b68b1ad89f6fc5f35772df689e031ee859104b965c97 (183503 B), retrieved 2026-12-06T03:20:53+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909049	2026-10-26	Sevilla FC (SEV, 5-2-3) 2 - 0 CA Osasuna (OSA, 3-2-5)	FINAL	https://www.foxsports.com/soccer/la-liga-sevilla-vs-osasuna-oct-26-2026-game-boxscore-909049

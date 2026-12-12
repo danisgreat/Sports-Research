@@ -1,0 +1,15 @@
+check,value,detail
+managers_rows,408,over 204 matches; matches whose manager count differs from the manager string in statsbomb_matches: 0 side(s) with none listed
+event_details_rows,737335,events scanned in pass 1: 737335; columns 122
+event_details_rows_equal_statsbomb_events_rows,yes,737335 vs 737335
+subobject_only_on_its_own_event_type,18 of 18 sub-objects,no sub-object appears on another event type; per type: Pass 211218/211218; Shot 5059/5059; Carry 168273/168273; Duel 13318/13318; Dribble 5702/5702; Goal Keeper 6102/6102; Clearance 8157/8157; Interception 4334/4334; Block 449/7627; Ball Recovery 1411/17965; Ball Receipt* 24375/199038; Foul Committed 1617/5623; Foul Won 2140/5378; Miscontrol 163/5137; Substitution 1868/1868; 50/50 883/883; Bad Behaviour 160/160; Injury Stoppage 216/1241
+shot_freeze_frames_rows,69334,4883 shots with a freeze frame; expected rows from raw list lengths 69334
+shots_in_events_table_vs_shots_with_shot_object,5059,shots with freeze frame 4883
+tactics_rows,12023,Starting XI=408; Tactical Shift=685
+starting_xi_event_players_equal_lineup_file_starting_xi,408 of 408 team-matches,
+pass_recipient_in_match_lineup,199181 of 199181 passes with a recipient,
+360_files_read,172,of 204 matches (match_status_360 is recorded in statsbomb_matches)
+360_files_with_saved_404_text_skipped,32,files containing only the text 404: Not Found
+360_frames_rows,8595049,expected from raw list lengths 8595049
+360_visible_area_rows,554962,events with 360 frame 554962
+360_event_uuid_found_in_events_of_same_match,544883 of 554962,

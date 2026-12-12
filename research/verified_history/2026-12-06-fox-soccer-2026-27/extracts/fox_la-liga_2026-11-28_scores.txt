@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-11-28: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-28
+# Original page SHA-256 92190fe70e48f29efd48b5da4375b20d0fc00d2d3757a56bd09756ed59cdce49 (194862 B), retrieved 2026-12-06T03:27:01+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909081	2026-11-28	Real Betis Balompié (BET, 8-3-3) 0 - 1 Rayo Vallecano de Madrid (RAY, 4-3-6)	FINAL	https://www.foxsports.com/soccer/la-liga-betis-vs-rayo-vallecano-nov-28-2026-game-boxscore-909081
+FOX:SOC:909084	2026-11-28	Elche CF (ELC, 2-5-7) 2 - 3 Club Atlético de Madrid (ATM, 11-1-2)	FINAL	https://www.foxsports.com/soccer/la-liga-elche-vs-atletico-madrid-nov-28-2026-game-boxscore-909084
+FOX:SOC:909087	2026-11-28	Málaga CF (MAG, 0-5-9) 3 - 4 Athletic Club (ATH, 5-4-4)	FINAL	https://www.foxsports.com/soccer/la-liga-malaga-vs-athletic-nov-28-2026-game-boxscore-909087
+FOX:SOC:909088	2026-11-28	Real Madrid CF (RMD, 11-0-3) 1 - 2 Deportivo Alavés (ALA, 5-4-5)	FINAL	https://www.foxsports.com/soccer/la-liga-real-madrid-vs-alaves-nov-28-2026-game-boxscore-909088

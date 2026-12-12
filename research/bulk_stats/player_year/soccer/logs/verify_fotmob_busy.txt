@@ -1,0 +1,23 @@
+verify fotmob [busy sample]: 20 rows (seed 7) of 37273 output rows, columns compared: 72
+OK   competition=Liga Portugal | season_label=2025/2026 | calendar_year=2025 | team=Casa Pia AC | player_name=Jérémy Livolant | source_player_id=697190
+OK   competition=Championship | season_label=2026/2027 | calendar_year=2026 | team=Sheffield United | player_name=Kalvin Phillips | source_player_id=609755
+OK   competition=Ligue 1 | season_label=2026/2027 | calendar_year=2026 | team=Toulouse | player_name=Thomas Jørgensen | source_player_id=1481910
+OK   competition=Série A | season_label=2026 | calendar_year=2026 | team=Vitória | player_name=Gabriel Baralhas | source_player_id=919212
+OK   competition=Bundesliga | season_label=2026/2027 | calendar_year=2026 | team=Augsburg | player_name=Robin Fellhauer | source_player_id=1185609
+OK   competition=Champions League | season_label=2026/2027 | calendar_year=2026 | team=Real Madrid | player_name=Marc Cucurella | source_player_id=873289
+OK   competition=Premier League | season_label=2026/2027 | calendar_year=2026 | team=Everton | player_name=James Tarkowski | source_player_id=243138
+OK   competition=Championship | season_label=2024/2025 | calendar_year=2025 | team=Stoke City | player_name=Ali Al Hamadi | source_player_id=1113688
+OK   competition=Ligue 1 | season_label=2025/2026 | calendar_year=2025 | team=Metz | player_name=Jean-Philippe Gbamin | source_player_id=445226
+OK   competition=Serie A | season_label=2025/2026 | calendar_year=2026 | team=Internazionale | player_name=Marcus Thuram | source_player_id=621562
+OK   competition=Champions League | season_label=2024/2025 | calendar_year=2024 | team=Paris Saint-Germain | player_name=Ousmane Dembélé | source_player_id=692984
+OK   competition=Premier League | season_label=2025/2026 | calendar_year=2025 | team=Leeds United | player_name=Sean Longstaff | source_player_id=820024
+OK   competition=Eredivisie | season_label=2026/2027 | calendar_year=2026 | team=Willem II | player_name=Jaden Slory | source_player_id=1370583
+OK   competition=Bundesliga | season_label=2025/2026 | calendar_year=2026 | team=VfL Wolfsburg | player_name=Adam Daghim | source_player_id=1353000
+OK   competition=Championship | season_label=2024/2025 | calendar_year=2024 | team=Middlesbrough | player_name=Finn Azaz | source_player_id=883079
+OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=Columbus Crew SC | player_name=Daniel Gazdag | source_player_id=630102
+OK   competition=MLS | season_label=2024 | calendar_year=2024 | team=Colorado Rapids | player_name=Djordje Mihailović | source_player_id=830601
+OK   competition=Champions League | season_label=2026/2027 | calendar_year=2026 | team=Villarreal | player_name=Georges Mikautadze | source_player_id=1117069
+OK   competition=LaLiga | season_label=2024/2025 | calendar_year=2024 | team=Atlético de Madrid | player_name=Conor Gallagher | source_player_id=966027
+OK   competition=Championship | season_label=2024/2025 | calendar_year=2024 | team=Norwich City | player_name=Forson Amankwah | source_player_id=1229526
+cells compared: 1440, of which non-blank and non-zero in the output: 963
+RESULT fotmob [busy]: 20/20 rows equal

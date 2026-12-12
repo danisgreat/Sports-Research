@@ -42,12 +42,28 @@ def _words(text: str) -> list[str]:
     return [w for w in re.findall(r"[a-z0-9]+", text.lower().replace("&", " and ")) if w not in STOP]
 
 
+ALIASES_FILE = Path(__file__).resolve().parents[1] / "research/one_chat/COMPETITION_ALIASES.csv"
+
+
+def _aliases() -> dict:
+    """Exact request names that name a league after its country (COMPETITION_ALIASES.csv, 6 December 2026)."""
+    import csv
+    if not ALIASES_FILE.exists():
+        return {}
+    with ALIASES_FILE.open(newline="", encoding="utf-8") as fh:
+        return {(r["sport"], tuple(_words(r["request_competition"]))): r["history_competition"] for r in csv.DictReader(fh)}
+
+
 def history_competition(sport: str, competition: str, competitions) -> str | None:
     """The history's competition for a request: same sport, and its league name is the whole request name or its first
     words ("NBA Cup group stage" is Basketball/NBA; "NHL Regular Season" is Ice Hockey/NHL). The longest such name wins,
-    so "NBA G League" is never read as the NBA. None when nothing matches exactly."""
+    so "NBA G League" is never read as the NBA. A request name listed exactly in COMPETITION_ALIASES.csv ("Germany
+    Bundesliga 1") reads its listed competition when the history holds it. None when nothing matches exactly."""
     sport = KIT_SPORT.get(sport, sport)
     want = _words(competition)
+    alias = _aliases().get((sport, tuple(want)))
+    if alias and alias in set(competitions):
+        return alias
     best = None
     for comp in competitions:
         head, _, league = comp.partition("/")

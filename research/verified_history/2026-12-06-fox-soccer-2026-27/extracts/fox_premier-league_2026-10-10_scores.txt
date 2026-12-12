@@ -1,0 +1,9 @@
+# Fox Sports premier-league scoreboard 2026-10-10: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-10
+# Original page SHA-256 bacc3905d9c87e39c4fb2dc41b01b6815830db0c1a08c4248bebbe2ea82c11f2 (201119 B), retrieved 2026-12-06T03:17:45+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891116	2026-10-10	Arsenal FC (ARS, 5-0-1) 2 - 1 Leeds United FC (LEE, 2-3-1)	FINAL	https://www.foxsports.com/soccer/premier-league-arsenal-vs-leeds-united-oct-10-2026-game-boxscore-891116
+FOX:SOC:891117	2026-10-10	Aston Villa FC (AVL, 1-2-3) 2 - 2 Brentford FC (BRE, 2-4-0)	FINAL	https://www.foxsports.com/soccer/premier-league-aston-villa-vs-brentford-oct-10-2026-game-boxscore-891117
+FOX:SOC:891118	2026-10-10	Chelsea FC (CHE, 3-1-2) 5 - 1 AFC Bournemouth (BOU, 0-3-3)	FINAL	https://www.foxsports.com/soccer/premier-league-chelsea-vs-bournemouth-oct-10-2026-game-boxscore-891118
+FOX:SOC:891122	2026-10-10	Ipswich Town FC (IPS, 3-0-3) 2 - 1 Fulham FC (FUL, 0-2-4)	FINAL	https://www.foxsports.com/soccer/premier-league-ipswich-town-vs-fulham-oct-10-2026-game-boxscore-891122
+FOX:SOC:891124	2026-10-10	Manchester United FC (MUN, 1-3-2) 1 - 1 Tottenham Hotspur FC (TOT, 0-3-3)	FINAL	https://www.foxsports.com/soccer/premier-league-manchester-utd-vs-tottenham-hotspur-oct-10-2026-game-boxscore-891124
+FOX:SOC:891125	2026-10-10	Sunderland AFC (SUN, 1-1-4) 0 - 2 Brighton & Hove Albion FC (BHA, 4-1-1)	FINAL	https://www.foxsports.com/soccer/premier-league-sunderland-vs-brighton-oct-10-2026-game-boxscore-891125

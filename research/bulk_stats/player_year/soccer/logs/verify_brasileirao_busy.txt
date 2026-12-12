@@ -1,0 +1,23 @@
+verify brasileirao [busy sample]: 20 rows (seed 7) of 2362 output rows, columns compared: 5
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Athletico-PR | player_name=Pablo Felipe Teixeira
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=America-MG | player_name=Juan Pablo Ramírez Velásquez
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Flamengo | player_name=Pedro
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Ceara | player_name=Jael
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Flamengo | player_name=Bruno Henrique
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Corinthians | player_name=Memphis Depay
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Gremio | player_name=Aldemir Ferreira
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Corinthians | player_name=Róger Guedes
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Fortaleza | player_name=Juan Martín Lucero
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Chapecoense | player_name=Matheus Antunes Ribeiro
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Bahia | player_name=Luciano Rodriguez
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Corinthians | player_name=Lucas Piton
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Bahia | player_name=Rossicley Pereira da Silva
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Fortaleza | player_name=Cristian Chagas Tarouco
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Internacional | player_name=Enner Valencia
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Goias | player_name=Lucas Halter
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Cuiaba | player_name=Pepê
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Flamengo | player_name=Rodinei Marcelo De Almeida
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Fortaleza | player_name=Robson Fernandes
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Cruzeiro | player_name=Lautaro Díaz
+cells compared: 100, of which non-blank and non-zero in the output: 51
+RESULT brasileirao [busy]: 20/20 rows equal

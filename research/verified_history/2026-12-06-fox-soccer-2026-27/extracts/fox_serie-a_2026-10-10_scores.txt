@@ -1,0 +1,6 @@
+# Fox Sports serie-a scoreboard 2026-10-10: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-10
+# Original page SHA-256 904ec043529066714263b29815e894da7b00b9f741e6b10de3a9aa12997427c3 (188163 B), retrieved 2026-12-06T03:17:50+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869438	2026-10-10	Genoa CFC (GEN, 1-1-4) 2 - 1 ACF Fiorentina (FIO, 1-1-4)	FINAL	https://www.foxsports.com/soccer/serie-a-genoa-vs-fiorentina-oct-10-2026-game-boxscore-869438
+FOX:SOC:869439	2026-10-10	FC Internazionale Milano (INT, 5-1-0) 3 - 0 Parma Calcio 1913 (PAR, 1-1-4)	FINAL	https://www.foxsports.com/soccer/serie-a-inter-milan-vs-parma-oct-10-2026-game-boxscore-869439
+FOX:SOC:869442	2026-10-10	SSC Napoli (NAP, 3-1-2) 3 - 0 Frosinone Calcio (FRO, 3-1-2)	FINAL	https://www.foxsports.com/soccer/serie-a-napoli-vs-frosinone-oct-10-2026-game-boxscore-869442

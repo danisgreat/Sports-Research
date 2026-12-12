@@ -27,7 +27,7 @@ the card. Column rules are in the [runbook](../research/one_chat/RUNBOOK.md) §1
   baseball with extra innings; tennis), "A ML", "A -0.5" and "B +0.5" all mean "A wins": register one `WINNER`
   label, one row per side, each row keeping its own excerpt.
 
-Examples and the reasons: [ONE_CHAT_BRIEF_v29.5](../research/external/ONE_CHAT_BRIEF_v29.5.md#if-you-register-the-request-yourself-drops-v292).
+Examples and the reasons: [ONE_CHAT_BRIEF_v30.0](../research/external/ONE_CHAT_BRIEF_v30.0.md#if-you-register-the-request-yourself).
 
 **Wait for the green `seal-drops` check on that commit before starting research.** The card's `research_start_at`
 must be later than the time GitHub published the registration; research started earlier makes the card unsealable.
@@ -50,7 +50,7 @@ has not begun (`not_started_source`, `not_started_observed_at`), research and pu
 settled like any other, and it counts when the seal is earlier than the first play captured at settlement.
 A red check means it was **not** sealed: the run summary gives the reason.
 
-Before pushing, run the [checklist](../research/external/ONE_CHAT_BRIEF_v29.5.md#before-you-hand-over-a-card-v292).
+Before pushing, run the [checklist](../research/external/ONE_CHAT_BRIEF_v30.0.md#part-3-before-you-hand-over-a-card).
 The usual refusals: a FACTS `source` that is not one bare `https://` address (write `MISSING` and the reason
 instead), a PICKS label with one side, and a `not_started_source` that is `NONE_FOUND` or not filled in.
 

@@ -1,0 +1,190 @@
+=== CHECK 1a: Fox NFL, per game x team: sum of player lines vs the 'TOTALS' team rows of team_game_stats ===
+             stat  team_games  equal  differ  net_player_minus_team
+ pass_completions        3024   3024       0                    0.0
+    pass_attempts        3024   3024       0                    0.0
+       pass_yards        3024   3024       0                    0.0
+          pass_td        3024   3024       0                    0.0
+  pass_int_thrown        3024   3024       0                    0.0
+         rush_att        3024   3024       0                    0.0
+       rush_yards        3024   3020       4                   -5.0
+          rush_td        3024   3024       0                    0.0
+       receptions        3024   3024       0                    0.0
+          targets        3024   3024       0                    0.0
+        rec_yards        3024   3009      15                 -182.0
+           rec_td        3024   3021       3                   -3.0
+    tackles_total        3024   3024       0                    0.0
+     tackles_solo        3024   3024       0                    0.0
+            sacks        3024   3024       0                    0.0
+ tackles_for_loss        3024   3024       0                    0.0
+def_interceptions        3024   3024       0                    0.0
+  passes_defended        3024   3024       0                    0.0
+           def_td        3024   3024       0                    0.0
+          fumbles        3024   3024       0                    0.0
+     fumbles_lost        3024   3024       0                    0.0
+   fumbles_forced        3024   3024       0                    0.0
+fumbles_recovered        3024   3024       0                    0.0
+          fg_made        3024   3024       0                    0.0
+           fg_att        3024   3024       0                    0.0
+          xp_made        3024   3024       0                    0.0
+           xp_att        3024   3024       0                    0.0
+   kicking_points        3024   3024       0                    0.0
+            punts        3024   3024       0                    0.0
+  punts_inside_20        3024   3024       0                    0.0
+  punt_touchbacks        3024   3024       0                    0.0
+    punts_blocked        3024   3024       0                    0.0
+       kr_returns        3024   3024       0                    0.0
+         kr_yards        3024   3024       0                    0.0
+            kr_td        3024   3024       0                    0.0
+       pr_returns        3024   3024       0                    0.0
+         pr_yards        3024   3024       0                    0.0
+            pr_td        3024   3024       0                    0.0
+ season  game_type  team_games  all_stats_equal
+   2021    regular           2                2
+   2022 postseason          26               26
+   2022  preseason          96               96
+   2022    regular         508              506
+   2023 postseason          26               26
+   2023  preseason          96               96
+   2023    regular         546              543
+   2024 postseason          26               26
+   2024  preseason          98               98
+   2024    regular         544              536
+   2025 postseason          26               26
+   2025  preseason          96               96
+   2025    regular         546              544
+   2026    regular         388              384
+=== CHECK 1b: Fox NFL points: 6 x (rush TD + rec TD + KR TD + PR TD + defensive TD) + kicking points vs final score (2-pt tries and safeties are not in the lines) ===
+ season  game_type  team_games  points_eq_score  sum_diff
+   2021    regular           2                2       0.0
+   2022 postseason          26               20     -12.0
+   2022  preseason          96               78     -25.0
+   2022    regular         508              436    -172.0
+   2023 postseason          26               23      -8.0
+   2023  preseason          96               81     -27.0
+   2023    regular         546              464    -194.0
+   2024 postseason          26               19     -16.0
+   2024  preseason          98               92     -16.0
+   2024    regular         544              466    -205.0
+   2025 postseason          26               25      -2.0
+   2025  preseason          96               84     -21.0
+   2025    regular         546              471    -189.0
+   2026    regular         388              333    -116.0
+=== CHECK 1c: Fox NFL output player-year summed per competition-year vs game-level player sums ===
+max abs difference output vs game-level: 0.0
+=== CHECK 1d: ESPN college football, per game x team: player sums vs cfb_team_box ===
+     player_stat             team_stat  team_games  equal  differ  net_player_minus_team
+pass_completions pass_completions_team       11084  11067      17                 -138.0
+   pass_attempts    pass_attempts_team       11084  11066      18                 -229.0
+      pass_yards        pass_yards_net       11084  11053      31                -1542.0
+      rush_yards       rush_yards_team       11084  11026      58                 -458.0
+        rush_att         rush_att_team       11084  11029      55                 -165.0
+ pass_int_thrown  pass_int_thrown_team       11084  11076       8                   -8.0
+    fumbles_lost     fumbles_lost_team       11084  11043      41                  -35.0
+(pass_yards player sum is gross; team netPassingYards is net of sack yards, so differences there are expected; ESPN rushing excludes/includes sacks inconsistently, kept as recorded)
+=== CHECK 1e: ESPN college football points from lines (6 x TDs + kicking points) vs schedule scores, by season ===
+ season  team_games  points_eq_score  sum_diff
+   2021        1782             1470    -728.0
+   2022        1800             1505    -865.0
+   2023        1822             1445    -307.0
+   2024        1930             1434     805.0
+   2025        1916             1474     869.0
+   2026        1834             1392     878.0
+(2-point conversions and safeties are not in the lines, so equality is not expected for every game)
+CFB output vs game-level, max abs difference per stat summed: 0.0
+=== CHECK 1f: CFL game logs summed per player-season vs the player pages' own season rows (cfl_player_seasons) ===
+player-seasons present in both: 1731 ; logs-only: 0 ; season-rows-only: 0
+                  stat  player_seasons  equal  differ  net_log_minus_season
+                rushes             293    293       0                   0.0
+         rushing_yards             300    300       0                   0.0
+      passes_attempted             144    144       0                   0.0
+      passes_succeeded             128    128       0                   0.0
+passes_succeeded_yards             128    128       0                   0.0
+            receptions             409    409       0                   0.0
+      receptions_yards             412    412       0                   0.0
+               tackles            1432   1432       0                   0.0
+          tackles_solo            1163   1163       0                   0.0
+                 sacks             390    390       0                   0.0
+                points             462    462       0                   0.0
+          games_played            1731   1691      40                  40.0
+    touchdowns_rushing             134    134       0                   0.0
+ touchdowns_receptions             249    249       0                   0.0
+     touchdowns_passes              96     96       0                   0.0
+         interceptions             261    261       0                   0.0
+ field_goals_succeeded              50     50       0                   0.0
+                 punts              52     52       0                   0.0
+        fumbles_forced             298    298       0                   0.0
+=== CHECK 1g: CFL 2026 game logs summed per team vs cfl_team_season_stats (logs cover only the 566 listed players) ===
+                  stat  teams  teams_equal  sum_logs  sum_team_table  ratio
+         rushing_yards      9            9   15907.0         15907.0 1.0000
+passes_succeeded_yards      9            9   47973.0         47973.0 1.0000
+      receptions_yards      9            9   47973.0         47973.0 1.0000
+            receptions      9            9    3779.0          3779.0 1.0000
+                rushes      9            9    3021.0          3021.0 1.0000
+      passes_attempted      9            8    5490.0          5491.0 0.9998
+                 sacks      9            9     304.0           304.0 1.0000
+    touchdowns_rushing      9            9     178.0           178.0 1.0000
+ touchdowns_receptions      9            9     283.0           283.0 1.0000
+     touchdowns_passes      9            9     283.0           283.0 1.0000
+ field_goals_succeeded      9            8     399.0           413.0 0.9661
+                 punts      9            9     821.0           821.0 1.0000
+         interceptions      9            9     142.0           142.0 1.0000
+        fumbles_forced      9            9     106.0           106.0 1.0000/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/verify_af.py:264: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  lg["date"] = (pd.to_datetime(lg.start_at, utc=True, errors="coerce") - pd.Timedelta(hours=5)).dt.strftime("%Y-%m-%d")
+
+CFL output rows: 1762 ; output games sum 22211 vs distinct player-fixture rows dated 2021+ and <= cutoff: 22211
+=== CHECK 2: 20 random player-rows per output table recomputed from raw rows (csv module) ===
+                     sum  count
+table                          
+cfb_player_year       20     20
+cfl_player_year       20     20
+fox_nfl_player_year   20     20
+failures: []
+=== CHECK 3: coverage ===
+            sport                                                         competition      year                  source games_in_schedule_source games_with_player_stats  player_year_rows                                           status                                                                                                                                                                         note
+American football                                                      NFL postseason      2023     fox_nfl_player_year                       13                      13               494                            per-player box scores                                                                         games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football                                                      NFL postseason      2024     fox_nfl_player_year                       13                      13               492                            per-player box scores                                                                         games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football                                                      NFL postseason      2025     fox_nfl_player_year                       13                      13               477                            per-player box scores                                                                         games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football                                                      NFL postseason      2026     fox_nfl_player_year                       13                      13               500                            per-player box scores                                                                         games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football                                                       NFL preseason      2022     fox_nfl_player_year                       48                      48              1958                            per-player box scores                                                                          games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football                                                       NFL preseason      2023     fox_nfl_player_year                       48                      48              2054                            per-player box scores                                                                          games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football                                                       NFL preseason      2024     fox_nfl_player_year                       49                      49              2049                            per-player box scores                                                                          games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football                                                       NFL preseason      2025     fox_nfl_player_year                       48                      48              2039                            per-player box scores                                                                          games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football                                                         NFL regular      2021     fox_nfl_player_year                        1                       1                62                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 240
+American football                                                         NFL regular      2022     fox_nfl_player_year                      223                     223              1914                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 273
+American football                                                         NFL regular      2023     fox_nfl_player_year                      288                     288              2363                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 285
+American football                                                         NFL regular      2024     fox_nfl_player_year                      272                     272              2195                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 273
+American football                                                         NFL regular      2025     fox_nfl_player_year                      273                     273              2328                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 272
+American football                                                         NFL regular      2026     fox_nfl_player_year                      210                     210              2203                            per-player box scores                                                                        games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 209
+American football             NCAA football (ESPN, FBS-involved games) regular season      2021         cfb_player_year                      849                     849              8397        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football             NCAA football (ESPN, FBS-involved games) regular season      2022         cfb_player_year                      854                     854              7386        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football             NCAA football (ESPN, FBS-involved games) regular season      2023         cfb_player_year                      868                     868              9420        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football             NCAA football (ESPN, FBS-involved games) regular season      2024         cfb_player_year                      917                     917             12354        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football             NCAA football (ESPN, FBS-involved games) regular season      2025         cfb_player_year                      912                     912             12679        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football             NCAA football (ESPN, FBS-involved games) regular season      2026         cfb_player_year                      917                     917             13290        per-player box scores (workaround mirror)                                                                                                                      mirror ends 2026-11-29: no conference championship week
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2021         cfb_player_year                       31                      31              1121        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2022         cfb_player_year                       44                      44              1387        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2023         cfb_player_year                       42                      42              2124        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2024         cfb_player_year                       43                      43              2647        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2025         cfb_player_year                       47                      47              2797        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                 NCAA football (ESPN, FBS-involved games) postseason      2026         cfb_player_year                       10                      10               494        per-player box scores (workaround mirror)                                                                                                                      mirror ends 2026-11-29: no conference championship week
+American football NCAA football (ESPN, FBS-involved games) other (all-star/bowl-week)      2022         cfb_player_year                        4                       4               126        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football NCAA football (ESPN, FBS-involved games) other (all-star/bowl-week)      2023         cfb_player_year                        4                       4               143        per-player box scores (workaround mirror)                                                                                                                                                                             
+American football                         CFL regular season (stats.cfl.ca game logs)      2021         cfl_player_year                       63                      63               125 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                         CFL regular season (stats.cfl.ca game logs)      2022         cfl_player_year                       81                      81               173 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                         CFL regular season (stats.cfl.ca game logs)      2023         cfl_player_year                       81                      81               212 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                         CFL regular season (stats.cfl.ca game logs)      2024         cfl_player_year                       81                      81               301 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                         CFL regular season (stats.cfl.ca game logs)      2025         cfl_player_year                       81                      81               373 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                         CFL regular season (stats.cfl.ca game logs)      2026         cfl_player_year                       81                      81               578 per-player game logs (survivor-only before 2026)                                                                                                         only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football                               CFL postseason / preseason / Grey Cup      2021 cfl_greycup_player_year                                1 (Grey Cup only)                52    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                               CFL postseason / preseason / Grey Cup      2022 cfl_greycup_player_year                                1 (Grey Cup only)                61    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                               CFL postseason / preseason / Grey Cup      2023 cfl_greycup_player_year                                1 (Grey Cup only)                58    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                               CFL postseason / preseason / Grey Cup      2024 cfl_greycup_player_year                                1 (Grey Cup only)                60    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                               CFL postseason / preseason / Grey Cup      2025 cfl_greycup_player_year                                1 (Grey Cup only)                58    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                               CFL postseason / preseason / Grey Cup      2026 cfl_greycup_player_year                                1 (Grey Cup only)                58    Grey Cup individual stats from Wikipedia only                                                                                                                               no other CFL playoff or preseason player stats
+American football                                               NFL 2021 season (Fox) 2021-2026                    none                                                0                 0                              NO per-player table Fox has 1 game for 2021; NFL JSON mirror (sportsdataverse/nfl-raw) has play-level player stat rows only, not tabled per player (stat-type code dictionary not in the source)
+American football                         NFL via nfl_play_player_stats (JSON mirror) 2021-2026                    none                                                0                 0                              NO per-player table                                                                                   1,093,169 play-level rows 2021-2026 not aggregated: statType codes undefined in the source
+American football         nfldata (nflverse/nfldata games, standings, rosters, draft) 2021-2026                    none                                                0                 0                              NO per-player table                                                                                                                 team/schedule/roster data only: no per-player counting stats
+American football                                            NCAA FCS (non-FBS) games 2021-2026                    none                                                0                 0                              NO per-player table                                                                                                          only FCS opponents of FBS teams appear (ESPN FBS-involved schedule)
+American football                             UFL, ELF, GFL, LFA, IFAF, U SPORTS, XFL 2021-2026                    none                                                0                 0                              NO per-player table                                                                                                     Wikipedia season pages only; no per-player stats in any extracted source
+American football               CFB conference championships / games after 2026-11-29 2021-2026                    none                                                0                 0                              NO per-player table                                                                                                                                                       mirror ends 2026-11-29
+American football                             CFL 2021-2025 players not on 2026 lists 2021-2026                    none                                                0                 0                              NO per-player table                                                                                                                 game logs exist only for the 566 players found on 2026 pages

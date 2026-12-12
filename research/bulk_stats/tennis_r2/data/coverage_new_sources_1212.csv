@@ -1,0 +1,221 @@
+table_family,competition_class,file_year,matches,matches_with_serve_stats
+sackmann_atp_futures,ITF men (M15/M25),2021,11833,0
+sackmann_atp_futures,ITF men (M15/M25),2022,16306,0
+sackmann_atp_futures,ITF men (M15/M25),2023,17626,0
+sackmann_atp_futures,ITF men (M15/M25),2024,18423,0
+sackmann_atp_futures,ITF men (M15/M25),2025,17906,17426
+sackmann_atp_futures,ITF men (M15/M25),2026,6894,6870
+sackmann_atp_qual_chall,ATP Masters 1000,2021,195,195
+sackmann_atp_qual_chall,ATP Masters 1000,2022,197,197
+sackmann_atp_qual_chall,ATP Masters 1000,2023,264,264
+sackmann_atp_qual_chall,ATP Masters 1000,2024,263,263
+sackmann_atp_qual_chall,ATP Masters 1000,2025,274,273
+sackmann_atp_qual_chall,ATP Masters 1000,2026,165,165
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2021,643,643
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2022,667,664
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2023,622,620
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2024,627,626
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2025,570,570
+sackmann_atp_qual_chall,ATP other (United Cup/Laver/Next Gen),2026,264,264
+sackmann_atp_qual_chall,C,2021,6211,6184
+sackmann_atp_qual_chall,C,2022,8704,8616
+sackmann_atp_qual_chall,C,2023,9329,9290
+sackmann_atp_qual_chall,C,2024,9852,9808
+sackmann_atp_qual_chall,C,2025,10337,10314
+sackmann_atp_qual_chall,C,2026,5204,5194
+sackmann_atp_qual_chall,Grand Slam,2021,448,446
+sackmann_atp_qual_chall,Grand Slam,2022,448,446
+sackmann_atp_qual_chall,Grand Slam,2023,448,447
+sackmann_atp_qual_chall,Grand Slam,2024,448,448
+sackmann_atp_qual_chall,Grand Slam,2025,448,447
+sackmann_atp_qual_chall,Grand Slam,2026,112,112
+sackmann_wta_qual_itf,ITF women $60k+,2021,115,115
+sackmann_wta_qual_itf,ITF women / qualifying (100),2021,321,0
+sackmann_wta_qual_itf,ITF women / qualifying (100),2022,770,31
+sackmann_wta_qual_itf,ITF women / qualifying (100),2023,1118,0
+sackmann_wta_qual_itf,ITF women / qualifying (100),2024,1367,0
+sackmann_wta_qual_itf,ITF women / qualifying (100),2025,663,645
+sackmann_wta_qual_itf,ITF women / qualifying (100),2026,337,335
+sackmann_wta_qual_itf,ITF women / qualifying (15),2021,13303,0
+sackmann_wta_qual_itf,ITF women / qualifying (15),2022,13542,0
+sackmann_wta_qual_itf,ITF women / qualifying (15),2023,12961,0
+sackmann_wta_qual_itf,ITF women / qualifying (15),2024,16300,0
+sackmann_wta_qual_itf,ITF women / qualifying (15),2025,8930,8753
+sackmann_wta_qual_itf,ITF women / qualifying (15),2026,3179,3153
+sackmann_wta_qual_itf,ITF women / qualifying (25),2021,6482,0
+sackmann_wta_qual_itf,ITF women / qualifying (25),2022,11981,0
+sackmann_wta_qual_itf,ITF women / qualifying (25),2023,10658,0
+sackmann_wta_qual_itf,ITF women / qualifying (35),2024,10350,0
+sackmann_wta_qual_itf,ITF women / qualifying (35),2025,4941,4839
+sackmann_wta_qual_itf,ITF women / qualifying (35),2026,2147,2140
+sackmann_wta_qual_itf,ITF women / qualifying (40),2023,2741,0
+sackmann_wta_qual_itf,ITF women / qualifying (50),2024,3683,0
+sackmann_wta_qual_itf,ITF women / qualifying (50),2025,1625,1602
+sackmann_wta_qual_itf,ITF women / qualifying (50),2026,664,664
+sackmann_wta_qual_itf,ITF women / qualifying (60),2021,1779,0
+sackmann_wta_qual_itf,ITF women / qualifying (60),2022,4087,0
+sackmann_wta_qual_itf,ITF women / qualifying (60),2023,3990,0
+sackmann_wta_qual_itf,ITF women / qualifying (75),2024,3774,0
+sackmann_wta_qual_itf,ITF women / qualifying (75),2025,1815,1722
+sackmann_wta_qual_itf,ITF women / qualifying (75),2026,897,891
+sackmann_wta_qual_itf,ITF women / qualifying (80),2021,454,0
+sackmann_wta_qual_itf,ITF women / qualifying (80),2022,383,0
+sackmann_wta_qual_itf,ITF women / qualifying (80),2023,352,0
+sackmann_wta_qual_itf,Slam qualifying,2021,448,447
+sackmann_wta_qual_itf,Slam qualifying,2022,448,447
+sackmann_wta_qual_itf,Slam qualifying,2023,448,448
+sackmann_wta_qual_itf,Slam qualifying,2024,448,447
+sackmann_wta_qual_itf,Slam qualifying,2025,448,448
+sackmann_wta_qual_itf,Slam qualifying,2026,112,112
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2021,565,553
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2022,946,936
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2023,1128,1008
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2024,1420,1411
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2025,2286,2271
+sackmann_wta_qual_itf,WTA 125 / challenger-level,2026,1207,1187
+sackmann_wta_qual_itf,WTA mandatory qual,2021,24,24
+sackmann_wta_qual_itf,WTA mandatory qual,2023,168,167
+sackmann_wta_qual_itf,WTA mandatory qual,2024,251,251
+sackmann_wta_qual_itf,WTA mandatory qual,2025,287,285
+sackmann_wta_qual_itf,WTA mandatory qual,2026,191,191
+sackmann_wta_qual_itf,WTA premier qual,2021,384,379
+sackmann_wta_qual_itf,WTA premier qual,2022,464,459
+sackmann_wta_qual_itf,WTA premier qual,2023,313,311
+sackmann_wta_qual_itf,WTA premier qual,2024,295,293
+sackmann_wta_qual_itf,WTA premier qual,2025,261,260
+sackmann_wta_qual_itf,WTA premier qual,2026,119,119
+sackmann_wta_qual_itf,WTA qualifying/other,2021,314,314
+sackmann_wta_qual_itf,WTA qualifying/other,2022,484,478
+sackmann_wta_qual_itf,WTA qualifying/other,2023,445,444
+sackmann_wta_qual_itf,WTA qualifying/other,2024,393,392
+sackmann_wta_qual_itf,WTA qualifying/other,2025,359,359
+sackmann_wta_qual_itf,WTA qualifying/other,2026,122,121
+tml_site_atp,ATP 250,2021,1134,1124
+tml_site_atp,ATP 250,2022,1159,1151
+tml_site_atp,ATP 250,2023,1050,1041
+tml_site_atp,ATP 250,2024,1050,1040
+tml_site_atp,ATP 250,2025,834,826
+tml_site_atp,ATP 250,2026,807,800
+tml_site_atp,ATP 500,2021,321,318
+tml_site_atp,ATP 500,2022,431,429
+tml_site_atp,ATP 500,2023,435,432
+tml_site_atp,ATP 500,2024,435,432
+tml_site_atp,ATP 500,2025,512,506
+tml_site_atp,ATP 500,2026,496,494
+tml_site_atp,ATP Finals,2021,15,15
+tml_site_atp,ATP Finals,2022,15,15
+tml_site_atp,ATP Finals,2023,15,15
+tml_site_atp,ATP Finals,2024,15,15
+tml_site_atp,ATP Finals,2025,15,15
+tml_site_atp,ATP Finals,2026,15,15
+tml_site_atp,ATP Masters 1000,2021,513,508
+tml_site_atp,ATP Masters 1000,2022,520,517
+tml_site_atp,ATP Masters 1000,2023,695,688
+tml_site_atp,ATP Masters 1000,2024,695,691
+tml_site_atp,ATP Masters 1000,2025,775,769
+tml_site_atp,ATP Masters 1000,2026,775,768
+tml_site_atp,ATP other (United Cup/Laver/Next Gen),2021,30,30
+tml_site_atp,ATP other (United Cup/Laver/Next Gen),2022,54,54
+tml_site_atp,Davis Cup,2021,129,123
+tml_site_atp,Davis Cup,2022,208,61
+tml_site_atp,Davis Cup,2023,223,68
+tml_site_atp,Davis Cup,2024,260,222
+tml_site_atp,Davis Cup,2025,250,81
+tml_site_atp,Davis Cup,2026,197,162
+tml_site_atp,Grand Slam,2021,508,505
+tml_site_atp,Grand Slam,2022,508,504
+tml_site_atp,Grand Slam,2023,508,507
+tml_site_atp,Grand Slam,2024,508,505
+tml_site_atp,Grand Slam,2025,508,503
+tml_site_atp,Grand Slam,2026,508,504
+tml_site_atp,Laver Cup,2021,6,0
+tml_site_atp,Laver Cup,2022,8,0
+tml_site_atp,Laver Cup,2023,6,0
+tml_site_atp,Laver Cup,2024,9,9
+tml_site_atp,Laver Cup,2025,9,9
+tml_site_atp,Laver Cup,2026,7,7
+tml_site_atp,Next Gen ATP Finals,2021,15,15
+tml_site_atp,Next Gen ATP Finals,2022,15,15
+tml_site_atp,Next Gen ATP Finals,2023,15,15
+tml_site_atp,Next Gen ATP Finals,2024,15,15
+tml_site_atp,Next Gen ATP Finals,2025,15,15
+tml_site_atp,Olympics,2021,64,0
+tml_site_atp,Olympics,2024,64,61
+tml_site_atp,United Cup,2023,48,48
+tml_site_atp,United Cup,2024,25,25
+tml_site_atp,United Cup,2025,25,25
+tml_site_atp,United Cup,2026,25,25
+tml_site_atpquali,ATP qualifying (ATP 250),2021,493,492
+tml_site_atpquali,ATP qualifying (ATP 250),2022,504,501
+tml_site_atpquali,ATP qualifying (ATP 250),2023,456,455
+tml_site_atpquali,ATP qualifying (ATP 250),2024,438,438
+tml_site_atpquali,ATP qualifying (ATP 250),2025,366,366
+tml_site_atpquali,ATP qualifying (ATP 250),2026,342,340
+tml_site_atpquali,ATP qualifying (ATP 500),2021,154,154
+tml_site_atpquali,ATP qualifying (ATP 500),2022,168,168
+tml_site_atpquali,ATP qualifying (ATP 500),2023,168,167
+tml_site_atpquali,ATP qualifying (ATP 500),2024,168,167
+tml_site_atpquali,ATP qualifying (ATP 500),2025,204,204
+tml_site_atpquali,ATP qualifying (ATP 500),2026,204,203
+tml_site_atpquali,ATP qualifying (ATP other),2024,24,24
+tml_site_atpquali,ATP qualifying (Grand Slam),2021,448,446
+tml_site_atpquali,ATP qualifying (Grand Slam),2022,448,447
+tml_site_atpquali,ATP qualifying (Grand Slam),2023,448,448
+tml_site_atpquali,ATP qualifying (Grand Slam),2024,448,448
+tml_site_atpquali,ATP qualifying (Grand Slam),2025,448,447
+tml_site_atpquali,ATP qualifying (Grand Slam),2026,448,446
+tml_site_atpquali,ATP qualifying (Masters 1000),2021,195,195
+tml_site_atpquali,ATP qualifying (Masters 1000),2022,198,198
+tml_site_atpquali,ATP qualifying (Masters 1000),2023,264,264
+tml_site_atpquali,ATP qualifying (Masters 1000),2024,264,264
+tml_site_atpquali,ATP qualifying (Masters 1000),2025,274,273
+tml_site_atpquali,ATP qualifying (Masters 1000),2026,288,287
+tml_site_challenger,ATP Challenger,2021,4340,4104
+tml_site_challenger,ATP Challenger,2022,5384,5278
+tml_site_challenger,ATP Challenger,2023,5688,5586
+tml_site_challenger,ATP Challenger,2024,5936,5857
+tml_site_challenger,ATP Challenger,2025,6399,6320
+tml_site_challenger,ATP Challenger,2026,7811,7781
+tml_site_wta,A,2025,31,31
+tml_site_wta,Billie Jean King Cup,2021,59,59
+tml_site_wta,Billie Jean King Cup,2022,225,164
+tml_site_wta,Billie Jean King Cup,2023,272,58
+tml_site_wta,Billie Jean King Cup,2024,79,34
+tml_site_wta,Billie Jean King Cup,2025,92,92
+tml_site_wta,Billie Jean King Cup,2026,59,59
+tml_site_wta,Grand Slam,2021,508,505
+tml_site_wta,Grand Slam,2022,508,504
+tml_site_wta,Grand Slam,2023,508,506
+tml_site_wta,Grand Slam,2024,508,506
+tml_site_wta,Grand Slam,2025,508,507
+tml_site_wta,Grand Slam,2026,508,507
+tml_site_wta,Olympics,2021,64,0
+tml_site_wta,Olympics,2024,64,62
+tml_site_wta,United Cup,2023,48,48
+tml_site_wta,United Cup,2024,25,25
+tml_site_wta,United Cup,2025,25,25
+tml_site_wta,WTA 1000,2021,473,459
+tml_site_wta,WTA 1000,2022,528,521
+tml_site_wta,WTA 1000,2023,604,592
+tml_site_wta,WTA 1000,2024,750,742
+tml_site_wta,WTA 1000,2025,830,821
+tml_site_wta,WTA 1000,2026,830,823
+tml_site_wta,WTA 125,2021,31,31
+tml_site_wta,WTA 250,2021,897,887
+tml_site_wta,WTA 250,2022,930,903
+tml_site_wta,WTA 250,2023,929,924
+tml_site_wta,WTA 250,2024,739,736
+tml_site_wta,WTA 250,2025,589,585
+tml_site_wta,WTA 250,2026,680,674
+tml_site_wta,WTA 500,2021,550,528
+tml_site_wta,WTA 500,2022,388,382
+tml_site_wta,WTA 500,2023,419,412
+tml_site_wta,WTA 500,2024,478,471
+tml_site_wta,WTA 500,2025,532,528
+tml_site_wta,WTA 500,2026,499,492
+tml_site_wta,WTA Finals,2021,15,15
+tml_site_wta,WTA Finals,2022,15,15
+tml_site_wta,WTA Finals,2023,30,30
+tml_site_wta,WTA Finals,2024,15,15
+tml_site_wta,WTA Finals,2025,15,15
+tml_site_wta,WTA Finals,2026,15,15

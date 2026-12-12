@@ -1,0 +1,8 @@
+# Fox Sports la-liga scoreboard 2026-11-08: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-08
+# Original page SHA-256 a214a4e20e173de55ffab7e24c909484267d8e6e03c57240edf26b001e858aa7 (198470 B), retrieved 2026-12-06T03:23:18+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909061	2026-11-08	Club Atlético de Madrid (ATM, 9-1-2) 1 - 2 FC Barcelona (BAR, 11-0-1)	FINAL	https://www.foxsports.com/soccer/la-liga-atletico-madrid-vs-barcelona-nov-08-2026-game-boxscore-909061
+FOX:SOC:909062	2026-11-08	RC Celta de Vigo (CEL, 2-7-3) 0 - 0 Levante UD (LEV, 2-5-5)	FINAL	https://www.foxsports.com/soccer/la-liga-celta-vigo-vs-levante-nov-08-2026-game-boxscore-909062
+FOX:SOC:909063	2026-11-08	Elche CF (ELC, 2-4-6) 0 - 2 Real Betis Balompié (BET, 8-2-2)	FINAL	https://www.foxsports.com/soccer/la-liga-elche-vs-betis-nov-08-2026-game-boxscore-909063
+FOX:SOC:909067	2026-11-08	Real Sociedad de Fútbol (RSO, 7-1-4) 1 - 0 Rayo Vallecano de Madrid (RAY, 3-3-5)	FINAL	https://www.foxsports.com/soccer/la-liga-real-sociedad-vs-rayo-vallecano-nov-08-2026-game-boxscore-909067
+FOX:SOC:909070	2026-11-08	Villarreal CF (VIL, 4-3-5) 2 - 0 Getafe CF (GET, 3-3-6)	FINAL	https://www.foxsports.com/soccer/la-liga-villarreal-vs-getafe-nov-08-2026-game-boxscore-909070

@@ -1,0 +1,23 @@
+verify openfootball [random sample]: 20 rows (seed 20261212) of 2084 output rows, columns compared: 3
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2026 | team=Le Havre AC | player_name=Simon Ebonog
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2025 | team=1. FSV Mainz 05 | player_name=Paul NEBEL
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2026 | team=Paris Saint-Germain FC | player_name=NUNO MENDES
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Tottenham Hotspur | player_name=Dominic Solanke
+OK   competition=ESP-LL | season_label=2025-26 | calendar_year=2026 | team=Atlético de Madrid | player_name=Marc PUBILL
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2026 | team=Lazio | player_name=PEDRO
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2025 | team=Brighton & Hove Albion | player_name=Kaoru MITOMA
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Liverpool | player_name=Dominik Szoboszlai
+OK   competition=ESP-LL | season_label=2025-26 | calendar_year=2025 | team=RCD Espanyol | player_name=Pol Lozano
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2026 | team=FC Augsburg | player_name=Alexis Claude Maurice
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2026 | team=Cagliari | player_name=Paul Mendy
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2025 | team=Olympique Lyonnais | player_name=Rémy Descamps
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2026 | team=Milan | player_name=Ruben Loftus-Cheek
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2026 | team=Heidenheim | player_name=Arijon Ibrahimovic
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2026 | team=Stade Rennais FC 1901 | player_name=Ludovic Blas
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Tottenham Hotspur | player_name=Archie Gray
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2025 | team=Lecce | player_name=Francesco Camarda
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2026 | team=Milan | player_name=Koni DE WINTER
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2025 | team=Lazio | player_name=Valentin CASTELLANOS
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2026 | team=FC Nantes | player_name=Ignatius GANAGO
+cells compared: 60, of which non-blank and non-zero in the output: 23
+RESULT openfootball [random]: 20/20 rows equal

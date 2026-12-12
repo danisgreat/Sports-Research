@@ -1,0 +1,12 @@
+check,value,detail
+skillcorner_matches,20,files read from raw/skillcorner
+skillcorner_match_periods_rows,40,
+skillcorner_player_extra_rows,719,
+skillcorner_player_periods_rows,1581,
+skillcorner_player_ids_equal_skillcorner_player_game,20 of 20 matches,player id sets per match
+skillcorner_period_duration_frames_vs_end_minus_start,40 of 40 periods consistent,end-start or end-start+1 equals duration_frames
+skillcorner_player_by_period_minutes_sum_equals_total,623 of 623 players,tolerance 0.02 min
+skillcorner_player_goals_plus_opponent_own_goals_equal_team_score,20 of 20 matches,sum of player goal + opposing own_goal vs home/away score
+brasileirao_games_extra_rows,1520,games of brasileirao_games not found in raw: 0
+brasileirao_scores_equal_games_table,1520 of 1520,raw mandante/visitante_Placar vs home_ft/away_ft
+brasileirao_winner_as_written_equals_team_with_higher_score,1520 of 1520,'-' = draw; mismatches left as recorded

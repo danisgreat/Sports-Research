@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+openfootball,1751,0,0,0,1751,only competition-seasons that have scorer lines; played games only; score = FT incl. extra time where played

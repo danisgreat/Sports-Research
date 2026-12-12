@@ -1,0 +1,51 @@
+game_id,source_table,sport,competition,game_date,home,away,home_score,away_score,tier,prio,query,qid,p2
+1538631,cricket/data/matches.csv,cricket,"Pakistan tour of West Indies (Test, male)",2026-08-02,West Indies,Pakistan,,,cricket_test,1,West Indies v Pakistan Test 2 August 2026 match report,1,1.0
+1527273,cricket/data/matches.csv,cricket,"Bangladesh tour of Australia (Test, male)",2026-08-13,Australia,Bangladesh,,,cricket_test,1,Australia v Bangladesh Test 13 August 2026 match report,2,1.0
+1544001,cricket/data/matches.csv,cricket,"India tour of Sri Lanka (Test, male)",2026-08-15,India,Sri Lanka,,,cricket_test,1,India v Sri Lanka Test 15 August 2026 match report,3,1.0
+1496582,cricket/data/matches.csv,cricket,"Pakistan tour of England (Test, male)",2026-08-19,Pakistan,England,,,cricket_test,1,Pakistan v England Test 19 August 2026 match report,4,1.0
+1527274,cricket/data/matches.csv,cricket,"Bangladesh tour of Australia (Test, male)",2026-08-22,Bangladesh,Australia,,,cricket_test,1,Bangladesh v Australia Test 22 August 2026 match report,5,1.0
+1544002,cricket/data/matches.csv,cricket,"India tour of Sri Lanka (Test, male)",2026-08-23,India,Sri Lanka,,,cricket_test,1,India v Sri Lanka Test 23 August 2026 match report,6,1.0
+1496584,cricket/data/matches.csv,cricket,"Pakistan tour of England (Test, male)",2026-09-09,Pakistan,England,,,cricket_test,1,Pakistan v England Test 9 September 2026 match report,8,1.0
+1525659,cricket/data/matches.csv,cricket,"Australia tour of South Africa (Test, male)",2026-10-09,Australia,South Africa,,,cricket_test,1,Australia v South Africa Test 9 October 2026 match report,9,1.0
+1525660,cricket/data/matches.csv,cricket,"Australia tour of South Africa (Test, male)",2026-10-18,South Africa,Australia,,,cricket_test,1,South Africa v Australia Test 18 October 2026 match report,10,1.0
+1525661,cricket/data/matches.csv,cricket,"Australia tour of South Africa (Test, male)",2026-10-27,South Africa,Australia,,,cricket_test,1,South Africa v Australia Test 27 October 2026 match report,11,1.0
+1553295,cricket/data/matches.csv,cricket,"West Indies tour of Bangladesh (Test, male)",2026-10-28,Bangladesh,West Indies,,,cricket_test,1,Bangladesh v West Indies Test 28 October 2026 match report,12,1.0
+1553296,cricket/data/matches.csv,cricket,"West Indies tour of Bangladesh (Test, male)",2026-11-05,West Indies,Bangladesh,,,cricket_test,1,West Indies v Bangladesh Test 5 November 2026 match report,13,1.0
+1550711,cricket/data/matches.csv,cricket,"Sri Lanka tour of Pakistan (Test, male)",2026-11-09,Pakistan,Sri Lanka,,,cricket_test,1,Pakistan v Sri Lanka Test 9 November 2026 match report,14,1.0
+1525662,cricket/data/matches.csv,cricket,"Bangladesh tour of South Africa (Test, male)",2026-11-15,Bangladesh,South Africa,,,cricket_test,1,Bangladesh v South Africa Test 15 November 2026 match report,15,1.0
+1550712,cricket/data/matches.csv,cricket,"Sri Lanka tour of Pakistan (Test, male)",2026-11-17,Sri Lanka,Pakistan,,,cricket_test,1,Sri Lanka v Pakistan Test 17 November 2026 match report,16,1.0
+1539442,cricket/data/matches.csv,cricket,"India tour of New Zealand (Test, male)",2026-11-19,New Zealand,India,,,cricket_test,1,New Zealand v India Test 19 November 2026 match report,17,1.0
+120008,rugby_league/data/games.csv,rugby league,NRL,2026-02-28,Canterbury Bankstown Bulldogs,St George Illawarra Dragons,15.0,14.0,rl_NRL,1,Canterbury Bankstown Bulldogs v St George Illawarra Dragons NRL 28 February 2026 match report,18,2.0
+120438,rugby_league/data/games.csv,rugby league,NRL,2026-03-13,Sydney Roosters,South Sydney Rabbitohs,26.0,18.0,rl_NRL,1,Sydney Roosters v South Sydney Rabbitohs NRL 13 March 2026 match report,19,2.0
+120448,rugby_league/data/games.csv,rugby league,NRL,2026-03-21,Cronulla Sutherland Sharks,Dolphins,10.0,38.0,rl_NRL,1,Cronulla Sutherland Sharks v Dolphins NRL 21 March 2026 match report,20,2.0
+120458,rugby_league/data/games.csv,rugby league,NRL,2026-03-29,Canberra Raiders,Cronulla Sutherland Sharks,22.0,34.0,rl_NRL,1,Canberra Raiders v Cronulla Sutherland Sharks NRL 29 March 2026 match report,21,2.0
+120468,rugby_league/data/games.csv,rugby league,NRL,2026-04-09,Canterbury Bankstown Bulldogs,Penrith Panthers,32.0,16.0,rl_NRL,1,Canterbury Bankstown Bulldogs v Penrith Panthers NRL 9 April 2026 match report,22,2.0
+120478,rugby_league/data/games.csv,rugby league,NRL,2026-04-17,Dolphins,Penrith Panthers,22.0,23.0,rl_NRL,1,Dolphins v Penrith Panthers NRL 17 April 2026 match report,23,2.0
+120489,rugby_league/data/games.csv,rugby league,NRL,2026-04-25,Melbourne Storm,South Sydney Rabbitohs,6.0,48.0,rl_NRL,1,Melbourne Storm v South Sydney Rabbitohs NRL 25 April 2026 match report,24,2.0
+120499,rugby_league/data/games.csv,rugby league,NRL,2026-05-03,Penrith Panthers,Manly Warringah Sea Eagles,18.0,16.0,rl_NRL,1,Penrith Panthers v Manly Warringah Sea Eagles NRL 3 May 2026 match report,25,2.0
+120509,rugby_league/data/games.csv,rugby league,NRL,2026-05-15,South Sydney Rabbitohs,Dolphins,10.0,32.0,rl_NRL,1,South Sydney Rabbitohs v Dolphins NRL 15 May 2026 match report,26,2.0
+120519,rugby_league/data/games.csv,rugby league,NRL,2026-05-23,Manly Warringah Sea Eagles,Gold Coast Titans,12.0,10.0,rl_NRL,1,Manly Warringah Sea Eagles v Gold Coast Titans NRL 23 May 2026 match report,27,2.0
+294908,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-09-25,Harlequins,Bath Rugby,17,33,ru_Gallagher Premiership,1,Harlequins v Bath Rugby Premiership 25 September 2026 match report,94,4.0
+294911,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-09-26,Sale Sharks,Bristol Bears,24,34,ru_Gallagher Premiership,1,Sale Sharks v Bristol Bears Premiership 26 September 2026 match report,95,4.0
+294915,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-10-03,Gloucester Rugby,Harlequins,48,0,ru_Gallagher Premiership,1,Gloucester Rugby v Harlequins Premiership 3 October 2026 match report,96,4.0
+294918,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-10-09,Leicester Tigers,Gloucester Rugby,38,31,ru_Gallagher Premiership,1,Leicester Tigers v Gloucester Rugby Premiership 9 October 2026 match report,97,4.0
+292584,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-25,Benetton,Dragons RFC,19,19,ru_United Rugby Championship,1,Benetton v Dragons RFC URC 25 September 2026 match report,122,4.0
+292589,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-09-26,Munster,Glasgow Warriors,20,26,ru_United Rugby Championship,1,Munster v Glasgow Warriors URC 26 September 2026 match report,123,4.0
+292593,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-02,Edinburgh,Stormers,17,13,ru_United Rugby Championship,1,Edinburgh v Stormers URC 2 October 2026 match report,124,4.0
+292598,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-10-03,Munster,Bulls,26,22,ru_United Rugby Championship,1,Munster v Bulls URC 3 October 2026 match report,125,4.0
+290725,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-13,Highlanders,Crusaders,25,23,ru_Super Rugby Pacific,1,Highlanders v Crusaders Super Rugby 13 February 2026 match report,102,4.0
+290732,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-02-21,Highlanders,Chiefs,23,26,ru_Super Rugby Pacific,1,Highlanders v Chiefs Super Rugby 21 February 2026 match report,103,4.0
+290740,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-06,Chiefs,Moana Pasifika,57,24,ru_Super Rugby Pacific,1,Chiefs v Moana Pasifika Super Rugby 6 March 2026 match report,104,4.0
+290747,rugby_union/data/games.csv,rugby union,Super Rugby Pacific,2026-03-14,Crusaders,Highlanders,29,18,ru_Super Rugby Pacific,1,Crusaders v Highlanders Super Rugby 14 March 2026 match report,105,4.0
+293501,rugby_union/data/games.csv,rugby union,Top 14,2026-09-05,Bayonne,Toulon,27,26,ru_Top 14,1,Bayonne v Toulon Top 14 5 September 2026 match report,114,4.0
+293512,rugby_union/data/games.csv,rugby union,Top 14,2026-09-12,Racing 92,Lyon,31,48,ru_Top 14,1,Racing 92 v Lyon Top 14 12 September 2026 match report,115,4.0
+293522,rugby_union/data/games.csv,rugby union,Top 14,2026-09-26,Perpignan,Bordeaux,38,25,ru_Top 14,1,Perpignan v Bordeaux Top 14 26 September 2026 match report,116,4.0
+293533,rugby_union/data/games.csv,rugby union,Top 14,2026-10-03,Racing 92,Perpignan,55,25,ru_Top 14,1,Racing 92 v Perpignan Top 14 3 October 2026 match report,117,4.0
+293544,rugby_union/data/games.csv,rugby union,Top 14,2026-10-24,Vannes,Clermont,27,26,ru_Top 14,1,Vannes v Clermont Top 14 24 October 2026 match report,118,4.0
+293554,rugby_union/data/games.csv,rugby union,Top 14,2026-11-01,Montpellier,Castres,69,10,ru_Top 14,1,Montpellier v Castres Top 14 1 November 2026 match report,119,4.0
+121074,rugby_league/data/games.csv,rugby league,Super League,2026-02-12,York Knights,Hull Kingston Rovers,19.0,18.0,rl_Super_League,1,York Knights v Hull Kingston Rovers Super League 12 February 2026 match report,80,4.0
+121089,rugby_league/data/games.csv,rugby league,Super League,2026-02-27,Hull FC,York Knights,16.0,17.0,rl_Super_League,1,Hull FC v York Knights Super League 27 February 2026 match report,81,4.0
+121103,rugby_league/data/games.csv,rugby league,Super League,2026-03-20,Toulouse Olympique,St Helens,16.0,30.0,rl_Super_League,1,Toulouse Olympique v St Helens Super League 20 March 2026 match report,82,4.0
+121118,rugby_league/data/games.csv,rugby league,Super League,2026-04-04,Huddersfield Giants,York Knights,34.0,14.0,rl_Super_League,1,Huddersfield Giants v York Knights Super League 4 April 2026 match report,83,4.0
+121132,rugby_league/data/games.csv,rugby league,Super League,2026-04-24,Castleford Tigers,Hull FC,10.0,50.0,rl_Super_League,1,Castleford Tigers v Hull FC Super League 24 April 2026 match report,84,4.0
+121147,rugby_league/data/games.csv,rugby league,Super League,2026-05-16,Toulouse Olympique,Warrington Wolves,16.0,24.0,rl_Super_League,1,Toulouse Olympique v Warrington Wolves Super League 16 May 2026 match report,85,4.0

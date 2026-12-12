@@ -1,0 +1,13 @@
+url,retrieved_at,http_status,bytes,sha256,raw_path
+https://cricsheet.org/downloads/all_json.zip,2026-12-06T01:12:17+00:00,200,150584195,10359339291d8d627b73e69799a85f15b5ddb49d0629ca0b29c7deb139230ec0,raw/all_json.zip
+https://cricsheet.org/register/people.csv,2026-12-06T01:12:20+00:00,200,1207065,2bf1a7a9e96fadfe5d516450758ffa505ac2305063d4e7750f59801ef1ef263d,raw/people.csv
+https://cricsheet.org/register/names.csv,2026-12-06T01:12:23+00:00,200,162630,a9be57fafd5299f511ccb5b4bb2555341ecbc6c49ea8cecd9b3d7bf9ff175a8d,raw/names.csv
+https://cricsheet.org/downloads/,2026-12-09T07:50:00+00:00,200,306246,c31d0abf078a7afe3ec14c4666a970737c1ad409189c44039cb4ca8887050e69,raw/refresh_20261209/downloads.html
+https://cricsheet.org/downloads/recently_added_30_json.zip,2026-12-09T07:50:00+00:00,200,1700483,d986d26f44d0965fd3e28bc7bedc16c685c347d0e62dda774617630e02b8efaf,raw/refresh_20261209/recent30.zip
+https://cricsheet.org/downloads/all_json.zip,2026-12-09T07:50:00+00:00,200,150729036,89bca786be5d90ad8f15d8fe8065c66c5a1ee68862f5322c9fe4ce980c00de9a,raw/refresh_20261209/all_json_20261209.zip
+https://cricsheet.org/register/people.csv,2026-12-09T07:50:00+00:00,200,1207364,87dba94f98bff6f18202a79f95b1558ac2e1d25b22e78c5b062db0731a0820b6,raw/refresh_20261209/people.csv
+https://cricsheet.org/register/names.csv,2026-12-09T07:50:00+00:00,200,162630,a9be57fafd5299f511ccb5b4bb2555341ecbc6c49ea8cecd9b3d7bf9ff175a8d,raw/refresh_20261209/names.csv
+https://cricsheet.org/downloads/all_json.zip,2026-12-10T09:14:17+00:00,200,150729036,89bca786be5d90ad8f15d8fe8065c66c5a1ee68862f5322c9fe4ce980c00de9a,raw/refresh_20261209/all_json_20261209.zip
+https://cricsheet.org/downloads/,2026-12-10T09:14:17+00:00,200,306246,c31d0abf078a7afe3ec14c4666a970737c1ad409189c44039cb4ca8887050e69,raw/refresh_20261210/downloads.html
+https://cricsheet.org/register/people.csv,2026-12-10T09:14:17+00:00,200,1207364,87dba94f98bff6f18202a79f95b1558ac2e1d25b22e78c5b062db0731a0820b6,raw/refresh_20261209/people.csv
+https://cricsheet.org/register/names.csv,2026-12-10T09:14:17+00:00,200,162630,a9be57fafd5299f511ccb5b4bb2555341ecbc6c49ea8cecd9b3d7bf9ff175a8d,raw/refresh_20261209/names.csv

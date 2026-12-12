@@ -1,0 +1,23 @@
+verify martj42 [busy sample]: 20 rows (seed 7) of 5268 output rows, columns compared: 4
+OK   competition=FIFA World Cup qualification | calendar_year=2024 | team=Malaysia | player_name=Adib Raop
+OK   competition=FIFA World Cup qualification | calendar_year=2021 | team=Egypt | player_name=Ahmed Abou El Fotouh
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Grenada | player_name=Regan Charles-Cook
+OK   competition=Copa América | calendar_year=2021 | team=Paraguay | player_name=Braian Samudio
+OK   competition=FIFA World Cup | calendar_year=2022 | team=Qatar | player_name=Mohammed Muntari
+OK   competition=UEFA Euro qualification | calendar_year=2023 | team=Kosovo | player_name=Muhamet Hyseni
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Germany | player_name=Florian Wirtz
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Burkina Faso | player_name=Pierre Landry Kaboré
+OK   competition=UEFA Nations League | calendar_year=2022 | team=Liechtenstein | player_name=Livio Meier
+OK   competition=FIFA World Cup | calendar_year=2022 | team=Australia | player_name=Mathew Leckie
+OK   competition=UEFA Euro | calendar_year=2024 | team=Hungary | player_name=Barnabás Varga
+OK   competition=FIFA World Cup qualification | calendar_year=2021 | team=Senegal | player_name=Pape Abou Cissé
+OK   competition=African Cup of Nations | calendar_year=2025 | team=Zimbabwe | player_name=Knowledge Musona
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Cape Verde | player_name=Hélio Varela
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Puerto Rico | player_name=Steven Echevarria
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Montenegro | player_name=Milutin Osmajić
+OK   competition=FIFA World Cup | calendar_year=2022 | team=Netherlands | player_name=Cody Gakpo
+OK   competition=FIFA World Cup qualification | calendar_year=2022 | team=Bolivia | player_name=Marcelo Martins Moreno
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Egypt | player_name=Karim Hafez
+OK   competition=UEFA Euro qualification | calendar_year=2023 | team=Slovenia | player_name=Andraž Šporar
+cells compared: 80, of which non-blank and non-zero in the output: 21
+RESULT martj42 [busy]: 20/20 rows equal

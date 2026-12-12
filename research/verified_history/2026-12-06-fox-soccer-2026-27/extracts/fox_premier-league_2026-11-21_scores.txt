@@ -1,0 +1,10 @@
+# Fox Sports premier-league scoreboard 2026-11-21: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-21
+# Original page SHA-256 7c0934b0a5e4d8a2f46331eacfab5b1193d2c1a988e82e92965159263ee09945 (205068 B), retrieved 2026-12-06T03:25:40+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891166	2026-11-21	Aston Villa FC (AVL, 3-5-3) 0 - 0 Sunderland AFC (SUN, 2-3-6)	FINAL	https://www.foxsports.com/soccer/premier-league-aston-villa-vs-sunderland-nov-21-2026-game-boxscore-891166
+FOX:SOC:891167	2026-11-21	AFC Bournemouth (BOU, 5-3-3) 2 - 0 Nottingham Forest FC (NF, 2-3-6)	FINAL	https://www.foxsports.com/soccer/premier-league-bournemouth-vs-nottingham-nov-21-2026-game-boxscore-891167
+FOX:SOC:891169	2026-11-21	Chelsea FC (CHE, 5-1-5) 1 - 4 Leeds United FC (LEE, 4-5-2)	FINAL	https://www.foxsports.com/soccer/premier-league-chelsea-vs-leeds-united-nov-21-2026-game-boxscore-891169
+FOX:SOC:891170	2026-11-21	Coventry City FC (COV, 4-0-7) 3 - 2 Crystal Palace FC (CRY, 2-1-8)	FINAL	https://www.foxsports.com/soccer/premier-league-coventry-city-vs-crystal-palace-nov-21-2026-game-boxscore-891170
+FOX:SOC:891173	2026-11-21	Manchester City FC (MCI, 7-1-3) 1 - 1 Fulham FC (FUL, 2-5-4)	FINAL	https://www.foxsports.com/soccer/premier-league-man-city-vs-fulham-nov-21-2026-game-boxscore-891173
+FOX:SOC:891174	2026-11-21	Newcastle United FC (NEW, 3-4-4) 2 - 2 Arsenal FC (ARS, 9-1-1)	FINAL	https://www.foxsports.com/soccer/premier-league-newcastle-vs-arsenal-nov-21-2026-game-boxscore-891174
+FOX:SOC:891175	2026-11-21	Tottenham Hotspur FC (TOT, 4-3-4) 2 - 0 Ipswich Town FC (IPS, 3-2-6)	FINAL	https://www.foxsports.com/soccer/premier-league-tottenham-hotspur-vs-ipswich-town-nov-21-2026-game-boxscore-891175

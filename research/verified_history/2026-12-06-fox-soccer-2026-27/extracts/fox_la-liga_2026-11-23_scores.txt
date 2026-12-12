@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-11-23: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-23
+# Original page SHA-256 25bfb19358b7492b0f902c1ca867e9a532cda962051ac9f72e6075aa04d031bd (183351 B), retrieved 2026-12-06T03:26:05+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909075	2026-11-23	Levante UD (LEV, 2-6-5) 1 - 1 Elche CF (ELC, 2-5-6)	FINAL	https://www.foxsports.com/soccer/la-liga-levante-vs-elche-nov-23-2026-game-boxscore-909075

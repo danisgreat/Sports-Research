@@ -1,0 +1,9 @@
+# Fox Sports premier-league scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-29
+# Original page SHA-256 d0f28936691e657b104b7d95ccff9a7ba5ba4141abbc8adf46c27df69f2cf56c (201060 B), retrieved 2026-12-06T03:27:10+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891176	2026-11-29	Arsenal FC (ARS, 9-2-1) 2 - 2 Manchester City FC (MCI, 7-2-3)	FINAL	https://www.foxsports.com/soccer/premier-league-arsenal-vs-man-city-nov-29-2026-game-boxscore-891176
+FOX:SOC:891177	2026-11-29	Brighton & Hove Albion FC (BHA, 7-1-4) 0 - 1 Newcastle United FC (NEW, 4-4-4)	FINAL	https://www.foxsports.com/soccer/premier-league-brighton-vs-newcastle-nov-29-2026-game-boxscore-891177
+FOX:SOC:891178	2026-11-29	Crystal Palace FC (CRY, 2-1-9) 2 - 3 Hull City AFC (HUL, 4-5-3)	FINAL	https://www.foxsports.com/soccer/premier-league-crystal-palace-vs-hull-city-nov-29-2026-game-boxscore-891178
+FOX:SOC:891179	2026-11-29	Everton FC (EVE, 4-5-3) 1 - 1 Liverpool FC (LIV, 6-4-2)	FINAL	https://www.foxsports.com/soccer/premier-league-everton-vs-liverpool-nov-29-2026-game-boxscore-891179
+FOX:SOC:891180	2026-11-29	Fulham FC (FUL, 2-5-5) 1 - 2 AFC Bournemouth (BOU, 6-3-3)	FINAL	https://www.foxsports.com/soccer/premier-league-fulham-vs-bournemouth-nov-29-2026-game-boxscore-891180
+FOX:SOC:891185	2026-11-29	Sunderland AFC (SUN, 2-3-7) 0 - 2 Tottenham Hotspur FC (TOT, 5-3-4)	FINAL	https://www.foxsports.com/soccer/premier-league-sunderland-vs-tottenham-hotspur-nov-29-2026-game-boxscore-891185

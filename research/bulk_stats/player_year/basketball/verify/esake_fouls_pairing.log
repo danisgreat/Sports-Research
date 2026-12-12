@@ -1,0 +1,4 @@
+team-games: 1750
+fouls_f(team) == fouls_m(opponent): 1270
+fouls_m(team) == fouls_f(opponent): 1270
+fouls_f(team) == fouls_f(opponent): 156

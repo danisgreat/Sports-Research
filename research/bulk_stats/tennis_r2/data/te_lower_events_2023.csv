@@ -1,0 +1,852 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Other (not in round one),ATP,2023,Diriyah Tennis Cup,27.12.2023,/diriyah-tennis-cup/2023/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/diriyah-tennis-cup/2023/atp-men/,200,1,2023-12-27,2023-12-27
+Exhibition/other team,ATP,2023,World Tennis League,21.12.2023,/world-tennis-league/2023/atp-men/,"100,000 $",6,https://www.tennisexplorer.com/world-tennis-league/2023/atp-men/,200,7,2023-12-21,2023-12-24
+Other (not in round one),ATP,2023,Battle of the Brits,21.12.2023,/battle-of-the-brits/2023/atp-men/,"10,000 $",0,https://www.tennisexplorer.com/battle-of-the-brits/2023/atp-men/,200,0,,
+Other (not in round one),ATP,2023,Czech league,14.12.2023,/czech-league/2023/atp-men/,"100,000 $",45,https://www.tennisexplorer.com/czech-league/2023/atp-men/,200,44,2023-12-14,2023-12-19
+Other (not in round one),ATP,2023,Netherlands - Championship,12.12.2023,/netherlands-championship/2023/atp-men/,"50,000 $",14,https://www.tennisexplorer.com/netherlands-championship/2023/atp-men/,200,13,2023-12-12,2023-12-17
+Other (not in round one),ATP,2023,German Championships,05.12.2023,/german-championships/2023/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2023/atp-men/,200,31,2023-12-05,2023-12-10
+Exhibition/other team,ATP,2023,Next Gen ATP Finals,28.11.2023,/next-gen-atp-finals/2023/atp-men/,"2,000,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2023/atp-men/,200,15,2023-11-28,2023-12-02
+ATP Challenger,ATP,2023,Yokkaichi chall.,27.11.2023,/yokkaichi-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/yokkaichi-challenger/2023/atp-men/,200,31,2023-11-26,2023-12-03
+ATP Challenger,ATP,2023,Maia challenger,27.11.2023,/maia-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/maia-challenger/2023/atp-men/,200,31,2023-11-27,2023-12-03
+ATP Challenger,ATP,2023,Temuco challenger,27.11.2023,/temuco-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/temuco-challenger/2023/atp-men/,200,31,2023-11-27,2023-12-03
+ATP Challenger,ATP,2023,Maspalomas chall.,27.11.2023,/maspalomas-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/maspalomas-challenger/2023/atp-men/,200,31,2023-11-27,2023-12-03
+Other (not in round one),ATP,2023,Pacific Games,22.11.2023,/pacific-games/2023/atp-men/,"100,000 $",47,https://www.tennisexplorer.com/pacific-games/2023/atp-men/,200,47,2023-11-22,2023-11-29
+ATP Challenger,ATP,2023,Brasília chall.,20.11.2023,/brasilia-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/brasilia-challenger/2023/atp-men/,200,31,2023-11-20,2023-11-26
+ATP Challenger,ATP,2023,Valencie chall.,20.11.2023,/valencie-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/valencie-challenger/2023/atp-men/,200,31,2023-11-20,2023-11-26
+ATP Challenger,ATP,2023,Yokohama chall.,20.11.2023,/yokohama-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/yokohama-challenger/2023/atp-men/,200,31,2023-11-20,2023-11-26
+ATP Challenger,ATP,2023,Montevideo chall.,13.11.2023,/montevideo-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/montevideo-challenger/2023/atp-men/,200,31,2023-11-13,2023-11-19
+ATP Challenger,ATP,2023,Champaign chall.,13.11.2023,/champaign-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/champaign-challenger/2023/atp-men/,200,31,2023-11-13,2023-11-19
+ATP Challenger,ATP,2023,Drummondville chall.,13.11.2023,/drummondville-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/drummondville-challenger/2023/atp-men/,200,31,2023-11-13,2023-11-19
+ATP Challenger,ATP,2023,Kobe challenger,13.11.2023,/kobe-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/kobe-challenger/2023/atp-men/,200,31,2023-11-13,2023-11-19
+ATP Challenger,ATP,2023,Danderyd chall.,13.11.2023,/danderyd-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/danderyd-challenger/2023/atp-men/,200,31,2023-11-13,2023-11-19
+Other (not in round one),ATP,2023,France - Championship,11.11.2023,/france-championship/2023/atp-men/,"175,000 $",154,https://www.tennisexplorer.com/france-championship/2023/atp-men/,200,240,2023-11-11,2023-12-02
+ATP Challenger,ATP,2023,Helsinki chall.,06.11.2023,/helsinki-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/helsinki-challenger/2023/atp-men/,200,31,2023-11-06,2023-11-12
+ATP Challenger,ATP,2023,Calgary challenger,06.11.2023,/calgary-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/calgary-challenger/2023/atp-men/,200,31,2023-11-06,2023-11-13
+ATP Challenger,ATP,2023,Knoxville chall.,06.11.2023,/knoxville-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/knoxville-challenger/2023/atp-men/,200,31,2023-11-06,2023-11-12
+ATP Challenger,ATP,2023,Lima challenger,06.11.2023,/lima-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/lima-challenger/2023/atp-men/,200,31,2023-11-06,2023-11-12
+ATP Challenger,ATP,2023,Matsuyama chall.,06.11.2023,/matsuyama-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/matsuyama-challenger/2023/atp-men/,200,31,2023-11-06,2023-11-12
+ATP Challenger,ATP,2023,Charlottesville chall.,30.10.2023,/charlottesville-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2023/atp-men/,200,31,2023-10-30,2023-11-05
+ATP Challenger,ATP,2023,Guayaquil chall.,30.10.2023,/guayaquil-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2023/atp-men/,200,31,2023-10-30,2023-11-05
+ATP Challenger,ATP,2023,Sydney challenger,30.10.2023,/sydney-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/sydney-challenger/2023/atp-men/,200,31,2023-10-30,2023-11-05
+ATP Challenger,ATP,2023,Bergamo challenger,30.10.2023,/bergamo-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/bergamo-challenger/2023/atp-men/,200,31,2023-10-30,2023-11-05
+ATP Challenger,ATP,2023,Ismaning chall.,30.10.2023,/ismaning-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/ismaning-challenger/2023/atp-men/,200,31,2023-10-30,2023-11-05
+Other (not in round one),ATP,2023,Pan American Games,24.10.2023,/pan-american-games/2023/atp-men/,"25,000 $",37,https://www.tennisexplorer.com/pan-american-games/2023/atp-men/,200,37,2023-10-24,2023-10-29
+ATP Challenger,ATP,2023,Brest challenger,23.10.2023,/brest-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/brest-challenger/2023/atp-men/,200,31,2023-10-23,2023-10-29
+ATP Challenger,ATP,2023,Curitiba chall.,23.10.2023,/curitiba-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/curitiba-challenger/2023/atp-men/,200,31,2023-10-23,2023-10-29
+ATP Challenger,ATP,2023,Playford 2 chall.,23.10.2023,/playford-2-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/playford-2-challenger/2023/atp-men/,200,31,2023-10-23,2023-10-29
+ATP Challenger,ATP,2023,Ortisei challenger,23.10.2023,/ortisei-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/ortisei-challenger/2023/atp-men/,200,31,2023-10-23,2023-10-29
+ATP Challenger,ATP,2023,Olbia challenger,16.10.2023,/olbia-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/olbia-challenger/2023/atp-men/,200,31,2023-10-17,2023-10-22
+ATP Challenger,ATP,2023,Santa Fe 2 chall.,16.10.2023,/santa-fe-2-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/santa-fe-2-challenger/2023/atp-men/,200,31,2023-10-16,2023-10-21
+ATP Challenger,ATP,2023,Shenzhen 3 chall.,16.10.2023,/shenzhen-3-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/shenzhen-3-challenger/2023/atp-men/,200,31,2023-10-16,2023-10-22
+ATP Challenger,ATP,2023,Hamburg challenger,16.10.2023,/hamburg-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/hamburg-challenger/2023/atp-men/,200,31,2023-10-16,2023-10-22
+ATP Challenger,ATP,2023,Shenzhen 2 chall.,10.10.2023,/shenzhen-2-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/shenzhen-2-challenger/2023/atp-men/,200,31,2023-10-10,2023-10-15
+ATP Challenger,ATP,2023,Bratislava chall.,09.10.2023,/bratislava-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/bratislava-challenger/2023/atp-men/,200,31,2023-10-09,2023-10-15
+ATP Challenger,ATP,2023,Malaga challenger,09.10.2023,/malaga-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/malaga-challenger/2023/atp-men/,200,31,2023-10-09,2023-10-15
+ATP Challenger,ATP,2023,Buenos Aires chall.,09.10.2023,/buenos-aires-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2023/atp-men/,200,31,2023-10-09,2023-10-15
+ATP Challenger,ATP,2023,Fairfield chall.,09.10.2023,/fairfield-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/fairfield-challenger/2023/atp-men/,200,31,2023-10-09,2023-10-15
+ATP Challenger,ATP,2023,Campinas chall.,02.10.2023,/campinas-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/campinas-challenger/2023/atp-men/,200,31,2023-10-02,2023-10-08
+ATP Challenger,ATP,2023,Alicante chall.,02.10.2023,/alicante-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/alicante-challenger/2023/atp-men/,200,31,2023-10-02,2023-10-08
+ATP Challenger,ATP,2023,Mouilleron-Le-Captif chall.,02.10.2023,/mouilleron-le-captif-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2023/atp-men/,200,31,2023-10-02,2023-10-08
+ATP Challenger,ATP,2023,Tiburon challenger,02.10.2023,/tiburon-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/tiburon-challenger/2023/atp-men/,200,31,2023-10-02,2023-10-08
+ATP Challenger,ATP,2023,Lisbon challenger,02.10.2023,/lisbon-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/lisbon-challenger/2023/atp-men/,200,31,2023-10-02,2023-10-08
+ATP Challenger,ATP,2023,Bogotá 3 chall.,25.09.2023,/bogota-3-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/bogota-3-challenger/2023/atp-men/,200,31,2023-09-25,2023-10-01
+ATP Challenger,ATP,2023,Orleans challenger,25.09.2023,/orleans-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/orleans-challenger/2023/atp-men/,200,31,2023-09-25,2023-10-01
+ATP Challenger,ATP,2023,Charleston chall.,25.09.2023,/charleston-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/charleston-challenger/2023/atp-men/,200,31,2023-09-25,2023-10-01
+ATP Challenger,ATP,2023,Braga challenger,25.09.2023,/braga-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/braga-challenger/2023/atp-men/,200,31,2023-09-25,2023-10-01
+Other (not in round one),ATP,2023,Asian Games,24.09.2023,/asian-games/2023/atp-men/,"100,000 $",38,https://www.tennisexplorer.com/asian-games/2023/atp-men/,200,37,2023-09-24,2023-09-30
+Exhibition/other team,ATP,2023,Laver Cup,22.09.2023,/laver-cup/2023/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2023/atp-men/,200,6,2023-09-22,2023-09-24
+ATP Challenger,ATP,2023,Bad Waltersdorf chall.,18.09.2023,/bad-waltersdorf-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/bad-waltersdorf-challenger/2023/atp-men/,200,31,2023-09-18,2023-09-25
+ATP Challenger,ATP,2023,St. Tropez chall.,18.09.2023,/st-tropez-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2023/atp-men/,200,31,2023-09-18,2023-09-24
+ATP Challenger,ATP,2023,Antofagasta chall.,18.09.2023,/antofagasta-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/antofagasta-challenger/2023/atp-men/,200,31,2023-09-18,2023-09-24
+ATP Challenger,ATP,2023,Columbus 3 chall.,18.09.2023,/columbus-3-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2023/atp-men/,200,31,2023-09-18,2023-09-24
+ATP Challenger,ATP,2023,Sibiu challenger,18.09.2023,/sibiu-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/sibiu-challenger/2023/atp-men/,200,31,2023-09-18,2023-09-24
+ATP Challenger,ATP,2023,Szczecin chall.,11.09.2023,/szczecin-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/szczecin-challenger/2023/atp-men/,200,31,2023-09-11,2023-09-17
+ATP Challenger,ATP,2023,Rennes challenger,11.09.2023,/rennes-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/rennes-challenger/2023/atp-men/,200,31,2023-09-11,2023-09-17
+ATP Challenger,ATP,2023,Cary 2 challenger,11.09.2023,/cary-2-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/cary-2-challenger/2023/atp-men/,200,31,2023-09-11,2023-09-17
+ATP Challenger,ATP,2023,Guangzhou chall.,11.09.2023,/guangzhou-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/guangzhou-challenger/2023/atp-men/,200,31,2023-09-11,2023-09-16
+ATP Challenger,ATP,2023,Santa Cruz chall.,11.09.2023,/santa-cruz-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/santa-cruz-challenger/2023/atp-men/,200,31,2023-09-11,2023-09-17
+ATP Challenger,ATP,2023,Shanghai chall.,05.09.2023,/shanghai-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/shanghai-challenger/2023/atp-men/,200,31,2023-09-05,2023-09-10
+ATP Challenger,ATP,2023,Genoa challenger,04.09.2023,/genoa-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/genoa-challenger/2023/atp-men/,200,31,2023-09-04,2023-09-10
+ATP Challenger,ATP,2023,Sevilla challenger,04.09.2023,/sevilla-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/sevilla-challenger/2023/atp-men/,200,31,2023-09-04,2023-09-09
+ATP Challenger,ATP,2023,Tulln challenger,04.09.2023,/tulln-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/tulln-challenger/2023/atp-men/,200,31,2023-09-04,2023-09-10
+ATP Challenger,ATP,2023,Istanbul chall.,04.09.2023,/istanbul-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/istanbul-challenger/2023/atp-men/,200,31,2023-09-04,2023-09-10
+ATP Challenger,ATP,2023,Cassis challenger,04.09.2023,/cassis-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/cassis-challenger/2023/atp-men/,200,31,2023-09-04,2023-09-10
+ATP Challenger,ATP,2023,Zhangjiagang chall.,29.08.2023,/zhangjiagang-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/zhangjiagang-challenger/2023/atp-men/,200,31,2023-08-29,2023-09-03
+ATP Challenger,ATP,2023,Como challenger,29.08.2023,/como-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/como-challenger/2023/atp-men/,200,31,2023-08-29,2023-09-03
+ATP Challenger,ATP,2023,Mallorca chall.,29.08.2023,/mallorca-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/mallorca-challenger/2023/atp-men/,200,31,2023-08-29,2023-09-03
+ATP Challenger,ATP,2023,Lima 2 challenger,21.08.2023,/lima-2-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/lima-2-challenger/2023/atp-men/,200,31,2023-08-21,2023-08-27
+ATP Challenger,ATP,2023,Zhuhai challenger,21.08.2023,/zhuhai-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/zhuhai-challenger/2023/atp-men/,200,31,2023-08-21,2023-08-26
+ATP Challenger,ATP,2023,Augsburg chall.,21.08.2023,/augsburg-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/augsburg-challenger/2023/atp-men/,200,31,2023-08-21,2023-08-26
+ATP Challenger,ATP,2023,Prague 5 chall.,21.08.2023,/prague-5-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/prague-5-challenger/2023/atp-men/,200,31,2023-08-21,2023-08-26
+ATP Challenger,ATP,2023,Grodzisk Mazowiecki chall.,14.08.2023,/grodzisk-mazowiecki-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-challenger/2023/atp-men/,200,31,2023-08-14,2023-08-19
+ATP Challenger,ATP,2023,Winnipeg chall.,14.08.2023,/winnipeg-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/winnipeg-challenger/2023/atp-men/,200,31,2023-08-14,2023-08-19
+ATP Challenger,ATP,2023,Todi challenger,14.08.2023,/todi-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/todi-challenger/2023/atp-men/,200,31,2023-08-14,2023-08-19
+ATP Challenger,ATP,2023,Stanford chall.,13.08.2023,/stanford-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/stanford-challenger/2023/atp-men/,200,31,2023-08-13,2023-08-20
+ATP Challenger,ATP,2023,Santo Domingo chall.,08.08.2023,/santo-domingo-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/santo-domingo-challenger/2023/atp-men/,200,31,2023-08-08,2023-08-14
+ATP Challenger,ATP,2023,Banja Luka chall.,08.08.2023,/banja-luka-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/banja-luka-challenger/2023/atp-men/,200,31,2023-08-08,2023-08-13
+ATP Challenger,ATP,2023,Meerbusch chall.,08.08.2023,/meerbusch-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/meerbusch-challenger/2023/atp-men/,200,31,2023-08-08,2023-08-13
+ATP Challenger,ATP,2023,Cary challenger,07.08.2023,/cary-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/cary-challenger/2023/atp-men/,200,31,2023-08-07,2023-08-13
+ATP Challenger,ATP,2023,Cordenons chall.,07.08.2023,/cordenons-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/cordenons-challenger/2023/atp-men/,200,31,2023-08-07,2023-08-13
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series,07.08.2023,/utr-pro-tennis-series/2023/atp-men/,"10,000 $",61,https://www.tennisexplorer.com/utr-pro-tennis-series/2023/atp-men/,200,182,2023-08-07,2023-12-23
+ATP Challenger,ATP,2023,Luedenscheid chall.,01.08.2023,/luedenscheid-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/luedenscheid-challenger/2023/atp-men/,200,31,2023-08-01,2023-08-05
+ATP Challenger,ATP,2023,Porto challenger,31.07.2023,/porto-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/porto-challenger/2023/atp-men/,200,31,2023-07-31,2023-08-06
+ATP Challenger,ATP,2023,San Marino chall.,31.07.2023,/san-marino-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/san-marino-challenger/2023/atp-men/,200,31,2023-07-31,2023-08-06
+ATP Challenger,ATP,2023,Lexington chall.,31.07.2023,/lexington-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/lexington-challenger/2023/atp-men/,200,31,2023-07-31,2023-08-06
+ATP Challenger,ATP,2023,Liberec challenger,31.07.2023,/liberec-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/liberec-challenger/2023/atp-men/,200,31,2023-07-31,2023-08-06
+Other (not in round one),ATP,2023,World University Games,30.07.2023,/world-university-games/2023/atp-men/,"10,000 $",45,https://www.tennisexplorer.com/world-university-games/2023/atp-men/,200,44,2023-07-30,2023-08-06
+ATP Challenger,ATP,2023,Segovia challenger,24.07.2023,/segovia-challenger/2023/atp-men/,"180,000 €",32,https://www.tennisexplorer.com/segovia-challenger/2023/atp-men/,200,31,2023-07-24,2023-07-30
+ATP Challenger,ATP,2023,Zug challenger,24.07.2023,/zug-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/zug-challenger/2023/atp-men/,200,31,2023-07-25,2023-07-30
+ATP Challenger,ATP,2023,Verona challenger,24.07.2023,/verona-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/verona-challenger/2023/atp-men/,200,31,2023-07-24,2023-07-30
+ATP Challenger,ATP,2023,Salinas challenger,24.07.2023,/salinas-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/salinas-challenger/2023/atp-men/,200,31,2023-07-24,2023-07-29
+ATP Challenger,ATP,2023,Astana 5 chall.,24.07.2023,/astana-5-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/astana-5-challenger/2023/atp-men/,200,31,2023-07-24,2023-07-30
+Exhibition/other team,ATP,2023,Hopman Cup,19.07.2023,/hopman-cup/2023/atp-men/,-,6,https://www.tennisexplorer.com/hopman-cup/2023/atp-men/,200,7,2023-07-19,2023-07-23
+ATP Challenger,ATP,2023,Granby challenger,17.07.2023,/granby-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/granby-challenger/2023/atp-men/,200,31,2023-07-17,2023-07-23
+ATP Challenger,ATP,2023,Trieste challenger,17.07.2023,/trieste-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/trieste-challenger/2023/atp-men/,200,31,2023-07-17,2023-07-23
+ATP Challenger,ATP,2023,Amersfoort chall.,17.07.2023,/amersfoort-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/amersfoort-challenger/2023/atp-men/,200,31,2023-07-17,2023-07-23
+ATP Challenger,ATP,2023,Pozoblanco chall.,17.07.2023,/pozoblanco-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2023/atp-men/,200,31,2023-07-17,2023-07-23
+ATP Challenger,ATP,2023,Tampere challenger,17.07.2023,/tampere-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/tampere-challenger/2023/atp-men/,200,31,2023-07-17,2023-07-23
+ATP Challenger,ATP,2023,Chicago challenger,11.07.2023,/chicago-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/chicago-challenger/2023/atp-men/,200,31,2023-07-11,2023-07-16
+ATP Challenger,ATP,2023,Braunschweig chall.,10.07.2023,/braunschweig-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/braunschweig-challenger/2023/atp-men/,200,31,2023-07-10,2023-07-15
+ATP Challenger,ATP,2023,Salzburg chall.,10.07.2023,/salzburg-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/salzburg-challenger/2023/atp-men/,200,31,2023-07-10,2023-07-16
+ATP Challenger,ATP,2023,Iasi challenger,10.07.2023,/iasi-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/iasi-challenger/2023/atp-men/,200,31,2023-07-10,2023-07-16
+ATP Challenger,ATP,2023,San Benedetto chall.,10.07.2023,/san-benedetto-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/san-benedetto-challenger/2023/atp-men/,200,31,2023-07-10,2023-07-16
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 9,10.07.2023,/utr-pro-tennis-series-9/2023/atp-men/,"10,000 $",53,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2023/atp-men/,200,111,2023-07-10,2023-12-23
+Other (not in round one),ATP,2023,Bundesliga - men,07.07.2023,/bundesliga-men/2023/atp-men/,"100,000 $",310,https://www.tennisexplorer.com/bundesliga-men/2023/atp-men/,200,576,2023-07-07,2023-08-13
+ATP Challenger,ATP,2023,Bloomfield Hills chall.,04.07.2023,/bloomfield-hills-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/bloomfield-hills-challenger/2023/atp-men/,200,31,2023-07-04,2023-07-09
+ATP Challenger,ATP,2023,Karlsruhe chall.,03.07.2023,/karlsruhe-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/karlsruhe-challenger/2023/atp-men/,200,31,2023-07-03,2023-07-09
+ATP Challenger,ATP,2023,Milan challenger,03.07.2023,/milan-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/milan-challenger/2023/atp-men/,200,31,2023-07-03,2023-07-09
+ATP Challenger,ATP,2023,Santa Fe chall.,03.07.2023,/santa-fe-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/santa-fe-challenger/2023/atp-men/,200,31,2023-07-03,2023-07-09
+ATP Challenger,ATP,2023,Troyes challenger,03.07.2023,/troyes-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/troyes-challenger/2023/atp-men/,200,31,2023-07-03,2023-07-09
+ATP Challenger,ATP,2023,Boodles Tennis Challenge,28.06.2023,/boodles-tennis-challenge/2023/atp-men/,"100,000 $",14,https://www.tennisexplorer.com/boodles-tennis-challenge/2023/atp-men/,200,11,2023-06-28,2023-07-01
+Exhibition/other team,ATP,2023,Hurlingham - exhibition,27.06.2023,/hurlingham-exhibition/2023/atp-men/,"100,000 $",13,https://www.tennisexplorer.com/hurlingham-exhibition/2023/atp-men/,200,8,2023-06-27,2023-07-01
+ATP Challenger,ATP,2023,Medellín chall.,27.06.2023,/medellin-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/medellin-challenger/2023/atp-men/,200,31,2023-06-27,2023-07-01
+ATP Challenger,ATP,2023,Modena challenger,26.06.2023,/modena-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/modena-challenger/2023/atp-men/,200,31,2023-06-26,2023-07-01
+ATP Challenger,ATP,2023,Parma 3 challenger,19.06.2023,/parma-3-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/parma-3-challenger/2023/atp-men/,200,31,2023-06-19,2023-06-24
+ATP Challenger,ATP,2023,Poznan challenger,19.06.2023,/poznan-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/poznan-challenger/2023/atp-men/,200,31,2023-06-19,2023-06-24
+ATP Challenger,ATP,2023,Cali challenger,19.06.2023,/cali-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/cali-challenger/2023/atp-men/,200,31,2023-06-19,2023-06-24
+ATP Challenger,ATP,2023,Blois challenger,19.06.2023,/blois-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/blois-challenger/2023/atp-men/,200,31,2023-06-19,2023-06-24
+ATP Challenger,ATP,2023,Ilkley challenger,18.06.2023,/ilkley-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/ilkley-challenger/2023/atp-men/,200,31,2023-06-18,2023-06-24
+ATP Challenger,ATP,2023,Nottingham chall.,12.06.2023,/nottingham-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/nottingham-challenger/2023/atp-men/,200,31,2023-06-12,2023-06-18
+ATP Challenger,ATP,2023,Perugia challenger,12.06.2023,/perugia-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/perugia-challenger/2023/atp-men/,200,31,2023-06-12,2023-06-18
+ATP Challenger,ATP,2023,Bratislava 2 chall.,12.06.2023,/bratislava-2-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2023/atp-men/,200,31,2023-06-12,2023-06-18
+ATP Challenger,ATP,2023,Lyon challenger,12.06.2023,/lyon-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/lyon-challenger/2023/atp-men/,200,31,2023-06-12,2023-06-18
+ATP Challenger,ATP,2023,Palmas del Mar chall.,12.06.2023,/palmas-del-mar-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/palmas-del-mar-challenger/2023/atp-men/,200,31,2023-06-12,2023-06-18
+ATP Challenger,ATP,2023,Heilbronn chall.,05.06.2023,/heilbronn-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2023/atp-men/,200,31,2023-06-05,2023-06-11
+ATP Challenger,ATP,2023,Surbiton chall.,05.06.2023,/surbiton-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/surbiton-challenger/2023/atp-men/,200,31,2023-06-05,2023-06-11
+ATP Challenger,ATP,2023,Prostejov chall.,05.06.2023,/prostejov-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/prostejov-challenger/2023/atp-men/,200,31,2023-06-05,2023-06-10
+ATP Challenger,ATP,2023,Tyler challenger,05.06.2023,/tyler-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/tyler-challenger/2023/atp-men/,200,31,2023-06-05,2023-06-11
+ATP Challenger,ATP,2023,Little Rock chall.,29.05.2023,/little-rock-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/little-rock-challenger/2023/atp-men/,200,31,2023-05-29,2023-06-04
+ATP Challenger,ATP,2023,Troisdorf chall.,29.05.2023,/troisdorf-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/troisdorf-challenger/2023/atp-men/,200,31,2023-05-29,2023-06-04
+ATP Challenger,ATP,2023,Vicenza challenger,29.05.2023,/vicenza-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/vicenza-challenger/2023/atp-men/,200,31,2023-05-29,2023-06-04
+ATP Challenger,ATP,2023,Skopje challenger,22.05.2023,/skopje-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/skopje-challenger/2023/atp-men/,200,31,2023-05-22,2023-05-27
+ATP Challenger,ATP,2023,Tunis challenger,16.05.2023,/tunis-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/tunis-challenger/2023/atp-men/,200,31,2023-05-16,2023-05-20
+ATP Challenger,ATP,2023,Bordeaux chall.,15.05.2023,/bordeaux-challenger/2023/atp-men/,"200,000 €",28,https://www.tennisexplorer.com/bordeaux-challenger/2023/atp-men/,200,27,2023-05-15,2023-05-20
+ATP Challenger,ATP,2023,Turin challenger,15.05.2023,/turin-challenger/2023/atp-men/,"200,000 €",28,https://www.tennisexplorer.com/turin-challenger/2023/atp-men/,200,27,2023-05-15,2023-05-20
+ATP Challenger,ATP,2023,Oeiras 2 chall.,15.05.2023,/oeiras-2-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2023/atp-men/,200,31,2023-05-15,2023-05-20
+Other (not in round one),ATP,2023,Austrian Bundesliga,13.05.2023,/austrian-bundesliga/2023/atp-men/,"25,000 $",197,https://www.tennisexplorer.com/austrian-bundesliga/2023/atp-men/,200,362,2023-05-13,2023-09-10
+ATP Challenger,ATP,2023,Busan challenger,08.05.2023,/busan-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/busan-challenger/2023/atp-men/,200,31,2023-05-08,2023-05-14
+ATP Challenger,ATP,2023,Mauthausen chall.,08.05.2023,/mauthausen-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/mauthausen-challenger/2023/atp-men/,200,31,2023-05-08,2023-05-14
+ATP Challenger,ATP,2023,Francavilla chall.,08.05.2023,/francavilla-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/francavilla-challenger/2023/atp-men/,200,31,2023-05-08,2023-05-14
+ATP Challenger,ATP,2023,Prague 4 chall.,08.05.2023,/prague-4-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/prague-4-challenger/2023/atp-men/,200,31,2023-05-08,2023-05-14
+Other (not in round one),ATP,2023,Swiss Nationalliga A,06.05.2023,/swiss-nationalliga-a/2023/atp-men/,"25,000 $",101,https://www.tennisexplorer.com/swiss-nationalliga-a/2023/atp-men/,200,198,2023-05-06,2023-08-13
+ATP Challenger,ATP,2023,Aix en Provence chall.,02.05.2023,/aix-en-provence-challenger/2023/atp-men/,"200,000 €",28,https://www.tennisexplorer.com/aix-en-provence-challenger/2023/atp-men/,200,27,2023-05-02,2023-05-07
+ATP Challenger,ATP,2023,Cagliari chall.,02.05.2023,/cagliari-challenger/2023/atp-men/,"200,000 €",28,https://www.tennisexplorer.com/cagliari-challenger/2023/atp-men/,200,27,2023-05-02,2023-05-07
+ATP Challenger,ATP,2023,Gwangju challenger,01.05.2023,/gwangju-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/gwangju-challenger/2023/atp-men/,200,31,2023-05-01,2023-05-07
+ATP Challenger,ATP,2023,Prague 2 chall.,01.05.2023,/prague-2-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/prague-2-challenger/2023/atp-men/,200,31,2023-05-01,2023-05-07
+ATP Challenger,ATP,2023,Coquimbo chall.,01.05.2023,/coquimbo-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/coquimbo-challenger/2023/atp-men/,200,31,2023-05-01,2023-05-06
+ATP Challenger,ATP,2023,Seoul challenger,24.04.2023,/seoul-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/seoul-challenger/2023/atp-men/,200,31,2023-04-24,2023-04-30
+ATP Challenger,ATP,2023,Savannah chall.,24.04.2023,/savannah-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/savannah-challenger/2023/atp-men/,200,31,2023-04-24,2023-04-30
+ATP Challenger,ATP,2023,Ostrava challenger,24.04.2023,/ostrava-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/ostrava-challenger/2023/atp-men/,200,31,2023-04-24,2023-04-30
+ATP Challenger,ATP,2023,Rome 2 challenger,24.04.2023,/rome-2-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/rome-2-challenger/2023/atp-men/,200,31,2023-04-24,2023-04-30
+ATP Challenger,ATP,2023,Buenos Aires 5 chall.,24.04.2023,/buenos-aires-5-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/buenos-aires-5-challenger/2023/atp-men/,200,31,2023-04-24,2023-04-30
+ATP Challenger,ATP,2023,Morelos challenger,18.04.2023,/morelos-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/morelos-challenger/2023/atp-men/,200,31,2023-04-18,2023-04-23
+ATP Challenger,ATP,2023,Roseto Degli Abruzzi 2 chall.,18.04.2023,/roseto-degli-abruzzi-2-chall/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/roseto-degli-abruzzi-2-chall/2023/atp-men/,200,31,2023-04-18,2023-04-23
+ATP Challenger,ATP,2023,Oeiras challenger,17.04.2023,/oeiras-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/oeiras-challenger/2023/atp-men/,200,31,2023-04-17,2023-04-23
+ATP Challenger,ATP,2023,Florianopolis chall.,17.04.2023,/florianopolis-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/florianopolis-challenger/2023/atp-men/,200,31,2023-04-17,2023-04-23
+ATP Challenger,ATP,2023,Tallahassee chall.,17.04.2023,/tallahassee-chall/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/tallahassee-chall/2023/atp-men/,200,31,2023-04-17,2023-04-23
+ATP Challenger,ATP,2023,Sarasota chall.,11.04.2023,/sarasota-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/sarasota-challenger/2023/atp-men/,200,31,2023-04-11,2023-04-16
+ATP Challenger,ATP,2023,Acapulco chall.,10.04.2023,/acapulco-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/acapulco-challenger/2023/atp-men/,200,31,2023-04-10,2023-04-17
+ATP Challenger,ATP,2023,Madrid challenger,10.04.2023,/madrid-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/madrid-challenger/2023/atp-men/,200,31,2023-04-10,2023-04-16
+ATP Challenger,ATP,2023,Split challenger,10.04.2023,/split-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/split-challenger/2023/atp-men/,200,31,2023-04-10,2023-04-16
+ATP Challenger,ATP,2023,San Luis Potosi chall.,04.04.2023,/san-luis-potosi-chall/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-chall/2023/atp-men/,200,31,2023-04-04,2023-04-09
+ATP Challenger,ATP,2023,Barletta chall.,03.04.2023,/barletta-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/barletta-challenger/2023/atp-men/,200,31,2023-04-03,2023-04-09
+ATP Challenger,ATP,2023,Murcia challenger,03.04.2023,/murcia-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/murcia-challenger/2023/atp-men/,200,31,2023-04-03,2023-04-09
+ATP Challenger,ATP,2023,Mexico City chall.,27.03.2023,/mexico-city-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/mexico-city-challenger/2023/atp-men/,200,31,2023-03-27,2023-04-01
+ATP Challenger,ATP,2023,San Remo chall.,27.03.2023,/san-remo-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/san-remo-challenger/2023/atp-men/,200,31,2023-03-27,2023-04-02
+ATP Challenger,ATP,2023,Lille challenger,27.03.2023,/lille-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/lille-challenger/2023/atp-men/,200,31,2023-03-27,2023-04-02
+ATP Challenger,ATP,2023,Girona challenger,27.03.2023,/girona-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/girona-challenger/2023/atp-men/,200,31,2023-03-27,2023-04-02
+ATP Challenger,ATP,2023,Biel challenger,20.03.2023,/biel-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/biel-challenger/2023/atp-men/,200,31,2023-03-20,2023-03-26
+ATP Challenger,ATP,2023,Las Franquesas del Valles chall.,20.03.2023,/las-franquesas-del-valles-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/las-franquesas-del-valles-challenger/2023/atp-men/,200,31,2023-03-20,2023-03-26
+ATP Challenger,ATP,2023,Saint Brieuc chall.,20.03.2023,/saint-brieuc-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/saint-brieuc-challenger/2023/atp-men/,200,31,2023-03-20,2023-03-26
+ATP Challenger,ATP,2023,Zadar challenger,20.03.2023,/zadar-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/zadar-challenger/2023/atp-men/,200,31,2023-03-20,2023-03-26
+ATP Challenger,ATP,2023,Phoenix challenger,14.03.2023,/phoenix-challenger/2023/atp-men/,"220,000 $",32,https://www.tennisexplorer.com/phoenix-challenger/2023/atp-men/,200,31,2023-03-14,2023-03-19
+ATP Challenger,ATP,2023,Vina del Mar chall.,13.03.2023,/vina-del-mar-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/vina-del-mar-challenger/2023/atp-men/,200,31,2023-03-13,2023-03-19
+ATP Challenger,ATP,2023,Szekesfehervar chall.,13.03.2023,/szekesfehervar-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/szekesfehervar-challenger/2023/atp-men/,200,31,2023-03-13,2023-03-19
+ATP Challenger,ATP,2023,Puerto Vallarta chall.,07.03.2023,/puerto-vallarta-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/puerto-vallarta-challenger/2023/atp-men/,200,31,2023-03-07,2023-03-13
+ATP Challenger,ATP,2023,Santiago chall.,06.03.2023,/santiago-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/santiago-challenger/2023/atp-men/,200,31,2023-03-06,2023-03-12
+ATP Challenger,ATP,2023,Antalya challenger,06.03.2023,/antalya-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/antalya-challenger/2023/atp-men/,200,31,2023-03-06,2023-03-12
+ATP Challenger,ATP,2023,Lugano challenger,06.03.2023,/lugano-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/lugano-challenger/2023/atp-men/,200,31,2023-03-06,2023-03-12
+ATP Challenger,ATP,2023,Pau challenger,27.02.2023,/pau-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/pau-challenger/2023/atp-men/,200,31,2023-02-27,2023-03-05
+ATP Challenger,ATP,2023,Pune challenger,27.02.2023,/pune-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/pune-challenger/2023/atp-men/,200,31,2023-02-27,2023-03-05
+ATP Challenger,ATP,2023,Waco challenger,27.02.2023,/waco-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/waco-challenger/2023/atp-men/,200,31,2023-02-27,2023-03-05
+ATP Challenger,ATP,2023,Monterrey chall.,20.02.2023,/monterrey-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/monterrey-challenger/2023/atp-men/,200,31,2023-02-20,2023-02-26
+ATP Challenger,ATP,2023,Bangalore chall.,20.02.2023,/bangalore-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/bangalore-challenger/2023/atp-men/,200,31,2023-02-20,2023-02-26
+ATP Challenger,ATP,2023,Rome challenger,20.02.2023,/rome-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/rome-challenger/2023/atp-men/,200,31,2023-02-20,2023-02-26
+ATP Challenger,ATP,2023,Rovereto chall.,20.02.2023,/rovereto-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/rovereto-challenger/2023/atp-men/,200,31,2023-02-20,2023-02-26
+ATP Challenger,ATP,2023,Manama challenger,13.02.2023,/manama-challenger/2023/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/manama-challenger/2023/atp-men/,200,31,2023-02-13,2023-02-19
+ATP Challenger,ATP,2023,Chennai challenger,13.02.2023,/chennai-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/chennai-challenger/2023/atp-men/,200,31,2023-02-13,2023-02-19
+ATP Challenger,ATP,2023,Cherbourg chall.,13.02.2023,/cherbourg-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2023/atp-men/,200,31,2023-02-13,2023-02-19
+ATP Challenger,ATP,2023,Vilnius 2 chall.,07.02.2023,/vilnius-2-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/vilnius-2-challenger/2023/atp-men/,200,31,2023-02-07,2023-02-12
+ATP Challenger,ATP,2023,Tenerife 3 chall.,06.02.2023,/tenerife-3-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/tenerife-3-challenger/2023/atp-men/,200,31,2023-02-06,2023-02-12
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 8,06.02.2023,/utr-pro-tennis-series-8/2023/atp-men/,"10,000 $",77,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2023/atp-men/,200,262,2023-02-06,2023-10-22
+Davis Cup,ATP,2023,Davis Cup,02.02.2023,/davis-cup/2023/atp-men/,-,507,https://www.tennisexplorer.com/davis-cup/2023/atp-men/,200,589,2023-02-02,2023-11-26
+ATP Challenger,ATP,2023,Koblenz challenger,30.01.2023,/koblenz-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/koblenz-challenger/2023/atp-men/,200,31,2023-01-30,2023-02-05
+ATP Challenger,ATP,2023,Burnie challenger,30.01.2023,/burnie-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/burnie-challenger/2023/atp-men/,200,31,2023-01-30,2023-02-05
+ATP Challenger,ATP,2023,Cleveland chall.,30.01.2023,/cleveland-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/cleveland-challenger/2023/atp-men/,200,31,2023-01-30,2023-02-05
+ATP Challenger,ATP,2023,Tenerife 2 chall.,30.01.2023,/tenerife-2-challenger/2023/atp-men/,"73,000 $",32,https://www.tennisexplorer.com/tenerife-2-challenger/2023/atp-men/,200,31,2023-01-30,2023-02-05
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 6,30.01.2023,/utr-pro-tennis-series-6/2023/atp-men/,"10,000 $",45,https://www.tennisexplorer.com/utr-pro-tennis-series-6/2023/atp-men/,200,188,2023-01-30,2023-11-26
+ATP Challenger,ATP,2023,Ottignies-Louvain-la-Neuve chall.,24.01.2023,/ottignies-louvain-la-neuve-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/ottignies-louvain-la-neuve-challenger/2023/atp-men/,200,31,2023-01-24,2023-01-29
+ATP Challenger,ATP,2023,Quimper challenger,24.01.2023,/quimper-challenger/2023/atp-men/,"145,000 €",32,https://www.tennisexplorer.com/quimper-challenger/2023/atp-men/,200,31,2023-01-24,2023-01-29
+ATP Challenger,ATP,2023,Concepcion chall.,24.01.2023,/concepcion-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/concepcion-challenger/2023/atp-men/,200,31,2023-01-24,2023-01-29
+ATP Challenger,ATP,2023,Tenerife chall.,16.01.2023,/tenerife-challenger/2023/atp-men/,"118,000 €",32,https://www.tennisexplorer.com/tenerife-challenger/2023/atp-men/,200,31,2023-01-16,2023-01-22
+ATP Challenger,ATP,2023,Piracicaba chall.,16.01.2023,/piracicaba-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/piracicaba-challenger/2023/atp-men/,200,31,2023-01-16,2023-01-22
+ATP Challenger,ATP,2023,Nonthaburi 3 chall.,16.01.2023,/nonthaburi-3-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/nonthaburi-3-challenger/2023/atp-men/,200,31,2023-01-16,2023-01-22
+Other (not in round one),ATP,2023,Kooyong - exh.,10.01.2023,/kooyong-exh/2023/atp-men/,"100,000 $",13,https://www.tennisexplorer.com/kooyong-exh/2023/atp-men/,200,9,2023-01-10,2023-01-12
+ATP Challenger,ATP,2023,Nonthaburi 2 chall.,09.01.2023,/nonthaburi-2-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/nonthaburi-2-challenger/2023/atp-men/,200,31,2023-01-09,2023-01-14
+ATP Challenger,ATP,2023,Oeiras 6 chall.,09.01.2023,/oeiras-6-challenger/2023/atp-men/,"73,000 €",32,https://www.tennisexplorer.com/oeiras-6-challenger/2023/atp-men/,200,31,2023-01-09,2023-01-14
+ATP Challenger,ATP,2023,Tigre 2 challenger,09.01.2023,/tigre-2-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/tigre-2-challenger/2023/atp-men/,200,31,2023-01-09,2023-01-15
+ATP Challenger,ATP,2023,Tigre challenger,03.01.2023,/tigre-challenger/2023/atp-men/,"40,000 $",32,https://www.tennisexplorer.com/tigre-challenger/2023/atp-men/,200,31,2023-01-03,2023-01-08
+ATP Challenger,ATP,2023,Bendigo challenger,02.01.2023,/bendigo-challenger/2023/atp-men/,"162,480 $",0,https://www.tennisexplorer.com/bendigo-challenger/2023/atp-men/,200,0,,
+ATP Challenger,ATP,2023,Canberra 2 chall.,02.01.2023,/canberra-2-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/canberra-2-challenger/2023/atp-men/,200,31,2023-01-02,2023-01-07
+ATP Challenger,ATP,2023,Noumea challenger,02.01.2023,/noumea-challenger/2023/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/noumea-challenger/2023/atp-men/,200,31,2023-01-02,2023-01-07
+ATP Challenger,ATP,2023,Nonthaburi chall.,02.01.2023,/nonthaburi-challenger/2023/atp-men/,"80,000 $",32,https://www.tennisexplorer.com/nonthaburi-challenger/2023/atp-men/,200,31,2023-01-02,2023-01-07
+ATP Challenger,ATP,2023,Oeiras 5 chall.,02.01.2023,/oeiras-5-challenger/2023/atp-men/,"36,000 €",32,https://www.tennisexplorer.com/oeiras-5-challenger/2023/atp-men/,200,31,2023-01-02,2023-01-08
+Other (not in round one),ATP,2023,UK Pro Series,02.01.2023,/uk-pro-series/2023/atp-men/,"10,000 $",55,https://www.tennisexplorer.com/uk-pro-series/2023/atp-men/,200,233,2023-01-02,2023-10-07
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 3,02.01.2023,/utr-pro-tennis-series-3/2023/atp-men/,"10,000 $",714,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2023/atp-men/,503,0,,
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 5,02.01.2023,/utr-pro-tennis-series-5/2023/atp-men/,"10,000 $",368,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2023/atp-men/,200,1386,2023-01-02,2023-12-17
+Exhibition/other team,ATP,2023,UTR Pro Tennis Series 7,02.01.2023,/utr-pro-tennis-series-7/2023/atp-men/,"10,000 $",19,https://www.tennisexplorer.com/utr-pro-tennis-series-7/2023/atp-men/,200,26,2023-01-02,2023-01-08
+United Cup,ATP,2023,United Cup,29.12.2022,/united-cup/2023/atp-men/,"15,000,000 $",39,https://www.tennisexplorer.com/united-cup/2023/atp-men/,200,48,2022-12-29,2023-01-08
+Other (not in round one),WTA,2023,Diriyah Tennis Cup,26.12.2023,/diriyah-tennis-cup/2023/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/diriyah-tennis-cup/2023/wta-women/,200,1,2023-12-26,2023-12-26
+ITF,WTA,2023,Navi Mumbai ITF,26.12.2023,/navi-mumbai-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/navi-mumbai-itf/2023/wta-women/,200,31,2023-12-26,2023-12-31
+ITF,WTA,2023,Monastir 13 ITF,25.12.2023,/monastir-13-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-13-itf/2023/wta-women/,200,31,2023-12-26,2023-12-31
+Exhibition/other team,WTA,2023,World Tennis League,21.12.2023,/world-tennis-league/2023/wta-women/,"100,000 $",7,https://www.tennisexplorer.com/world-tennis-league/2023/wta-women/,200,7,2023-12-21,2023-12-24
+ITF,WTA,2023,Monastir 12 ITF,21.12.2023,/monastir-12-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-12-itf/2023/wta-women/,200,31,2023-12-21,2023-12-24
+ITF,WTA,2023,Nairobi 4 ITF,18.12.2023,/nairobi-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nairobi-4-itf/2023/wta-women/,200,31,2023-12-18,2023-12-23
+ITF,WTA,2023,Papamoa ITF,18.12.2023,/papamoa-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/papamoa-itf/2023/wta-women/,200,31,2023-12-18,2023-12-22
+ITF,WTA,2023,Solapur ITF,18.12.2023,/solapur-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solapur-itf/2023/wta-women/,200,31,2023-12-19,2023-12-24
+ITF,WTA,2023,Antalya 38 ITF,18.12.2023,/antalya-38-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-38-itf/2023/wta-women/,200,31,2023-12-19,2023-12-24
+Other (not in round one),WTA,2023,Czech league,14.12.2023,/czech-league/2023/wta-women/,"100,000 $",26,https://www.tennisexplorer.com/czech-league/2023/wta-women/,200,22,2023-12-14,2023-12-19
+Other (not in round one),WTA,2023,Netherlands - Championship,12.12.2023,/netherlands-championship/2023/wta-women/,"50,000 $",14,https://www.tennisexplorer.com/netherlands-championship/2023/wta-women/,200,13,2023-12-12,2023-12-17
+ITF,WTA,2023,Monastir 11 ITF,12.12.2023,/monastir-11-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-11-itf/2023/wta-women/,200,31,2023-12-12,2023-12-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Limoges,11.12.2023,/limoges/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/limoges/2023/wta-women/,200,31,2023-12-11,2023-12-17
+ITF,WTA,2023,Vacaria ITF,11.12.2023,/vacaria-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vacaria-itf/2023/wta-women/,200,31,2023-12-11,2023-12-16
+ITF,WTA,2023,Nairobi 3 ITF,11.12.2023,/nairobi-3-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nairobi-3-itf/2023/wta-women/,200,31,2023-12-11,2023-12-17
+ITF,WTA,2023,Sharm El Sheikh 25 ITF,11.12.2023,/sharm-el-sheikh-25-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-25-itf/2023/wta-women/,200,31,2023-12-13,2023-12-17
+ITF,WTA,2023,Antalya 37 ITF,11.12.2023,/antalya-37-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-37-itf/2023/wta-women/,200,31,2023-12-12,2023-12-17
+ITF,WTA,2023,Melilla ITF,11.12.2023,/melilla-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2023/wta-women/,200,31,2023-12-12,2023-12-17
+ITF,WTA,2023,Wellington ITF,11.12.2023,/wellington-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wellington-itf/2023/wta-women/,200,31,2023-12-11,2023-12-15
+ITF,WTA,2023,Antalya 36 ITF,05.12.2023,/antalya-36-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2023/wta-women/,200,31,2023-12-05,2023-12-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Montevideo WTA,04.12.2023,/montevideo-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montevideo-wta/2023/wta-women/,200,31,2023-12-04,2023-12-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Angers,04.12.2023,/angers/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/angers/2023/wta-women/,200,31,2023-12-04,2023-12-10
+ITF,WTA,2023,Dubai ITF,04.12.2023,/dubai-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/dubai-itf/2023/wta-women/,200,31,2023-12-04,2023-12-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,German Championships,04.12.2023,/german-championships/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2023/wta-women/,200,31,2023-12-04,2023-12-10
+ITF,WTA,2023,Mogi Das Cruzes ITF,04.12.2023,/mogi-das-cruzes-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mogi-das-cruzes-itf/2023/wta-women/,200,31,2023-12-05,2023-12-10
+ITF,WTA,2023,Monastir 10 ITF,04.12.2023,/monastir-10-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-10-itf/2023/wta-women/,200,31,2023-12-05,2023-12-10
+ITF,WTA,2023,Sharm El Sheikh 24 ITF,04.12.2023,/sharm-el-sheikh-24-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-24-itf/2023/wta-women/,200,31,2023-12-06,2023-12-10
+ITF,WTA,2023,Valencia 6 ITF,04.12.2023,/valencia-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/valencia-6-itf/2023/wta-women/,200,31,2023-12-05,2023-12-10
+ITF,WTA,2023,Gold Coast ITF,28.11.2023,/gold-coast-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/gold-coast-itf/2023/wta-women/,200,31,2023-11-29,2023-12-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Buenos Aires WTA,27.11.2023,/buenos-aires-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2023/wta-women/,200,31,2023-11-27,2023-12-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Andorra WTA,27.11.2023,/andorra-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/andorra-wta/2023/wta-women/,200,31,2023-11-27,2023-12-03
+ITF,WTA,2023,Trnava 5 ITF,27.11.2023,/trnava-5-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-5-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Veracruz ITF,27.11.2023,/veracruz-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/veracruz-itf/2023/wta-women/,200,31,2023-11-28,2023-12-02
+ITF,WTA,2023,Yokohama ITF,27.11.2023,/yokohama-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yokohama-itf/2023/wta-women/,200,31,2023-11-29,2023-12-03
+ITF,WTA,2023,Limassol 2 ITF,27.11.2023,/limassol-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/limassol-2-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Lousada 2 ITF,27.11.2023,/lousada-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Selva Gardena ITF,27.11.2023,/selva-gardena-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2023/wta-women/,200,31,2023-11-27,2023-12-02
+ITF,WTA,2023,Ahmedabad ITF,27.11.2023,/ahmedabad-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ahmedabad-itf/2023/wta-women/,200,31,2023-11-29,2023-12-03
+ITF,WTA,2023,Antalya 35 ITF,27.11.2023,/antalya-35-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Heraklion 19 ITF,27.11.2023,/heraklion-19-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-19-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Monastir 9 ITF,27.11.2023,/monastir-9-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-9-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+ITF,WTA,2023,Sharm El Sheikh 23 ITF,27.11.2023,/sharm-el-sheikh-23-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-23-itf/2023/wta-women/,200,31,2023-11-29,2023-12-03
+ITF,WTA,2023,Valencia 3 ITF,27.11.2023,/valencia-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/valencia-3-itf/2023/wta-women/,200,31,2023-11-28,2023-12-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Pacific Games,22.11.2023,/pacific-games/2023/wta-women/,"100,000 $",35,https://www.tennisexplorer.com/pacific-games/2023/wta-women/,200,35,2023-11-22,2023-11-29
+ITF,WTA,2023,Alcala de Henares ITF,22.11.2023,/alcala-de-henares-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alcala-de-henares-itf/2023/wta-women/,200,31,2023-11-22,2023-11-26
+ITF,WTA,2023,Sharm El Sheikh 22 ITF,22.11.2023,/sharm-el-sheikh-22-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-22-itf/2023/wta-women/,200,31,2023-11-22,2023-11-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Florianopolis WTA,20.11.2023,/florianopolis-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/florianopolis-wta/2023/wta-women/,200,31,2023-11-20,2023-11-26
+ITF,WTA,2023,Takasaki 2 ITF,20.11.2023,/takasaki-2-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/takasaki-2-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Valencia 2 ITF,20.11.2023,/valencia-2-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/valencia-2-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Brisbane ITF,20.11.2023,/brisbane-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Guadalajara ITF,20.11.2023,/guadalajara-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guadalajara-itf/2023/wta-women/,200,31,2023-11-21,2023-11-25
+ITF,WTA,2023,Bangalore ITF,20.11.2023,/bangalore-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bangalore-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Limassol ITF,20.11.2023,/limassol-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/limassol-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Lousada ITF,20.11.2023,/lousada-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lousada-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Ortisei ITF,20.11.2023,/ortisei-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2023/wta-women/,200,31,2023-11-20,2023-11-25
+ITF,WTA,2023,Antalya 50 ITF,20.11.2023,/antalya-50-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Cordoba 6 ITF,20.11.2023,/cordoba-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cordoba-6-itf/2023/wta-women/,200,31,2023-11-22,2023-11-26
+ITF,WTA,2023,Heraklion 13 ITF,20.11.2023,/heraklion-13-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-13-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Monastir 8 ITF,20.11.2023,/monastir-8-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-8-itf/2023/wta-women/,200,31,2023-11-21,2023-11-26
+ITF,WTA,2023,Antalya 33 ITF,15.11.2023,/antalya-33-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2023/wta-women/,200,31,2023-11-15,2023-11-19
+ITF,WTA,2023,Sharm El Sheikh 21 ITF,15.11.2023,/sharm-el-sheikh-21-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-21-itf/2023/wta-women/,200,31,2023-11-15,2023-11-19
+ITF,WTA,2023,Funchal ITF,14.11.2023,/funchal-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/funchal-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Petange 2 ITF,14.11.2023,/petange-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Austin ITF,14.11.2023,/austin-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/austin-itf/2023/wta-women/,200,31,2023-11-14,2023-11-20
+ITF,WTA,2023,Heraklion 12 ITF,14.11.2023,/heraklion-12-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-12-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Monastir 7 ITF,14.11.2023,/monastir-7-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-7-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Nules ITF,14.11.2023,/nules-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nules-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Colina WTA,13.11.2023,/colina-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/colina-wta/2023/wta-women/,200,31,2023-11-13,2023-11-19
+ITF,WTA,2023,Takasaki ITF,13.11.2023,/takasaki-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/takasaki-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Santo Domingo 4 ITF,13.11.2023,/santo-domingo-4-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-4-itf/2023/wta-women/,200,47,2023-11-13,2023-11-20
+ITF,WTA,2023,Solarino 3 ITF,13.11.2023,/solarino-3-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-3-itf/2023/wta-women/,200,31,2023-11-14,2023-11-19
+ITF,WTA,2023,Buenos Aires 10 ITF,13.11.2023,/buenos-aires-10-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/buenos-aires-10-itf/2023/wta-women/,200,31,2023-11-14,2023-11-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,France - Championship,12.11.2023,/france-championship/2023/wta-women/,"100,000 $",129,https://www.tennisexplorer.com/france-championship/2023/wta-women/,200,188,2023-11-12,2023-12-03
+ITF,WTA,2023,Charleston 2 ITF,07.11.2023,/charleston-2-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charleston-2-itf/2023/wta-women/,200,31,2023-11-07,2023-11-12
+ITF,WTA,2023,Calgary ITF,06.11.2023,/calgary-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/calgary-itf/2023/wta-women/,200,31,2023-11-07,2023-11-12
+ITF,WTA,2023,Heraklion 11 ITF,06.11.2023,/heraklion-11-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/heraklion-11-itf/2023/wta-women/,200,31,2023-11-08,2023-11-12
+ITF,WTA,2023,Santo Domingo 3 ITF,06.11.2023,/santo-domingo-3-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-3-itf/2023/wta-women/,200,47,2023-11-07,2023-11-12
+ITF,WTA,2023,Solarino 2 ITF,06.11.2023,/solarino-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-2-itf/2023/wta-women/,200,31,2023-11-07,2023-11-12
+ITF,WTA,2023,Antalya 32 ITF,06.11.2023,/antalya-32-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2023/wta-women/,200,31,2023-11-07,2023-11-12
+ITF,WTA,2023,Castellon ITF,06.11.2023,/castellon-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/castellon-itf/2023/wta-women/,200,31,2023-11-07,2023-11-11
+ITF,WTA,2023,Champaign ITF,06.11.2023,/champaign-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/champaign-itf/2023/wta-women/,200,31,2023-11-07,2023-11-11
+ITF,WTA,2023,Monastir 6 ITF,06.11.2023,/monastir-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-6-itf/2023/wta-women/,200,31,2023-11-07,2023-11-12
+ITF,WTA,2023,Sharm El Sheikh 20 ITF,06.11.2023,/sharm-el-sheikh-20-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-20-itf/2023/wta-women/,200,31,2023-11-08,2023-11-12
+ITF,WTA,2023,Sydney 3 ITF,31.10.2023,/sydney-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sydney-3-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Midland WTA,30.10.2023,/midland-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/midland-wta/2023/wta-women/,200,31,2023-10-30,2023-11-05
+ITF,WTA,2023,Bratislava 6 ITF,30.10.2023,/bratislava-6-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bratislava-6-itf/2023/wta-women/,200,31,2023-10-30,2023-11-04
+ITF,WTA,2023,Nantes ITF,30.10.2023,/nantes-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nantes-itf/2023/wta-women/,200,31,2023-10-30,2023-11-04
+ITF,WTA,2023,Heraklion 10 ITF,30.10.2023,/heraklion-10-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/heraklion-10-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Edmonton ITF,30.10.2023,/edmonton-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/edmonton-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Monastir 5 ITF,30.10.2023,/monastir-5-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-5-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Solarino ITF,30.10.2023,/solarino-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Sunderland 2 ITF,30.10.2023,/sunderland-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sunderland-2-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Nasbypark ITF,30.10.2023,/nasbypark-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nasbypark-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Norman ITF,30.10.2023,/norman-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norman-itf/2023/wta-women/,200,31,2023-10-31,2023-11-05
+ITF,WTA,2023,Sharm El Sheikh 19 ITF,30.10.2023,/sharm-el-sheikh-19-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-19-itf/2023/wta-women/,200,31,2023-11-01,2023-11-05
+Other (not in round one),WTA,2023,WTA Elite Trophy,24.10.2023,/wta-elite-trophy/2023/wta-women/,"2,409,000 $",12,https://www.tennisexplorer.com/wta-elite-trophy/2023/wta-women/,200,15,2023-10-24,2023-10-29
+ITF,WTA,2023,Tyler ITF,24.10.2023,/tyler-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/tyler-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+Other (not in round one),WTA,2023,Pan American Games,24.10.2023,/pan-american-games/2023/wta-women/,"25,000 $",0,https://www.tennisexplorer.com/pan-american-games/2023/wta-women/,200,0,,
+ITF,WTA,2023,Qian Daohu ITF,24.10.2023,/qian-daohu-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/qian-daohu-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Tampico WTA,23.10.2023,/tampico-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/tampico-wta/2023/wta-women/,200,31,2023-10-23,2023-10-29
+ITF,WTA,2023,Les Franqueses ITF,23.10.2023,/les-franqueses-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/les-franqueses-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Poitiers ITF,23.10.2023,/poitiers-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Glasgow 2 ITF,23.10.2023,/glasgow-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/glasgow-2-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Playford ITF,23.10.2023,/playford-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/playford-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Toronto ITF,23.10.2023,/toronto-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/toronto-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Heraklion 9 ITF,23.10.2023,/heraklion-9-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-9-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Istanbul ITF,23.10.2023,/istanbul-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Kiryat Motzkin ITF,23.10.2023,/kiryat-motzkin-itf/2023/wta-women/,"25,000 $",0,https://www.tennisexplorer.com/kiryat-motzkin-itf/2023/wta-women/,200,0,,
+ITF,WTA,2023,Loule ITF,23.10.2023,/loule-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loule-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Santa Margherita Di Pula 16 ITF,23.10.2023,/santa-margherita-di-pula-16-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-16-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Sharm El Sheikh 18 ITF,23.10.2023,/sharm-el-sheikh-18-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-18-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Monastir 4 ITF,23.10.2023,/monastir-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-4-itf/2023/wta-women/,200,31,2023-10-24,2023-10-29
+ITF,WTA,2023,Villena ITF,23.10.2023,/villena-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2023/wta-women/,200,31,2023-10-23,2023-10-28
+Exhibition/other team,WTA,2023,Luxembourg - exhibition,19.10.2023,/luxembourg-exhibition/2023/wta-women/,"100,000 $",8,https://www.tennisexplorer.com/luxembourg-exhibition/2023/wta-women/,200,7,2023-10-19,2023-10-22
+ITF,WTA,2023,Shenzhen 7 ITF,17.10.2023,/shenzhen-7-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/shenzhen-7-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Macon 2 ITF,17.10.2023,/macon-2-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/macon-2-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Shrewsbury ITF,16.10.2023,/shrewsbury-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/shrewsbury-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Hamburg 2 ITF,16.10.2023,/hamburg-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hamburg-2-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Saguenay ITF,16.10.2023,/saguenay-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saguenay-itf/2023/wta-women/,200,31,2023-10-16,2023-10-22
+ITF,WTA,2023,Cherbourg-en-Cotentin ITF,16.10.2023,/cherbourg-en-cotentin-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Faro ITF,16.10.2023,/faro-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/faro-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Santa Margherita Di Pula 15 ITF,16.10.2023,/santa-margherita-di-pula-15-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-15-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Heraklion 8 ITF,16.10.2023,/heraklion-8-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Hua Hin 3 ITF,16.10.2023,/hua-hin-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hua-hin-3-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Jackson 2 ITF,16.10.2023,/jackson-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jackson-2-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Monastir 2 ITF,16.10.2023,/monastir-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-2-itf/2023/wta-women/,200,31,2023-10-17,2023-10-22
+ITF,WTA,2023,Sharm El Sheikh 17 ITF,16.10.2023,/sharm-el-sheikh-17-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2023/wta-women/,200,31,2023-10-18,2023-10-22
+ITF,WTA,2023,Shenzhen 5 ITF,10.10.2023,/shenzhen-5-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/shenzhen-5-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Cairns 2 ITF,10.10.2023,/cairns-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-2-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Hamamatsu ITF,10.10.2023,/hamamatsu-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hamamatsu-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Rouen WTA,09.10.2023,/rouen-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/rouen-wta/2023/wta-women/,200,31,2023-10-09,2023-10-15
+ITF,WTA,2023,Rancho Santa Fe 2 ITF,09.10.2023,/rancho-santa-fe-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-2-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Quinta do Lago ITF,09.10.2023,/quinta-do-lago-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/quinta-do-lago-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Florence (USA) ITF,09.10.2023,/florence-usa-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/florence-usa-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Santa Margherita Di Pula 14 ITF,09.10.2023,/santa-margherita-di-pula-14-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-14-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Sevilla ITF,09.10.2023,/sevilla-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2023/wta-women/,200,31,2023-10-09,2023-10-14
+ITF,WTA,2023,Hua Hin ITF,09.10.2023,/hua-hin-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hua-hin-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Monastir 57 ITF,09.10.2023,/monastir-57-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-57-itf/2023/wta-women/,200,31,2023-10-10,2023-10-15
+ITF,WTA,2023,Raanana ITF,09.10.2023,/raanana-itf/2023/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/raanana-itf/2023/wta-women/,200,0,,
+ITF,WTA,2023,Sharm El Sheikh 16 ITF,09.10.2023,/sharm-el-sheikh-16-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2023/wta-women/,200,31,2023-10-11,2023-10-15
+ITF,WTA,2023,Las Vegas ITF,02.10.2023,/las-vegas-itf/2023/wta-women/,"60,000 $",0,https://www.tennisexplorer.com/las-vegas-itf/2023/wta-women/,200,0,,
+ITF,WTA,2023,Rome 3 ITF,02.10.2023,/rome-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-3-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Lisabon 2 ITF,02.10.2023,/lisabon-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lisabon-2-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Baza ITF,02.10.2023,/baza-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/baza-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Cairns ITF,02.10.2023,/cairns-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Makinohara ITF,02.10.2023,/makinohara-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/makinohara-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Mendoza ITF,02.10.2023,/mendoza-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mendoza-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Redding ITF,02.10.2023,/redding-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/redding-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Reims ITF,02.10.2023,/reims-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/reims-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Santa Margherita Di Pula 13 ITF,02.10.2023,/santa-margherita-di-pula-13-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-13-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Bad Waltersdorf ITF,02.10.2023,/bad-waltersdorf-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bad-waltersdorf-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Monastir 56 ITF,02.10.2023,/monastir-56-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-56-itf/2023/wta-women/,200,31,2023-10-03,2023-10-08
+ITF,WTA,2023,Sharm El Sheikh 15 ITF,02.10.2023,/sharm-el-sheikh-15-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2023/wta-women/,200,31,2023-10-04,2023-10-08
+ITF,WTA,2023,Sibenik ITF,02.10.2023,/sibenik-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sibenik-itf/2023/wta-women/,200,31,2023-10-04,2023-10-08
+ITF,WTA,2023,Templeton ITF,25.09.2023,/templeton-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/templeton-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Kursumlijska Banja 15 ITF,25.09.2023,/kursumlijska-banja-15-itf/2023/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/kursumlijska-banja-15-itf/2023/wta-women/,200,47,2023-09-26,2023-10-01
+ITF,WTA,2023,Nanao ITF,25.09.2023,/nanao-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nanao-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Lujan ITF,25.09.2023,/lujan-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lujan-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Santa Margherita Di Pula 12 ITF,25.09.2023,/santa-margherita-di-pula-12-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-12-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Santarem ITF,25.09.2023,/santarem-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santarem-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Hilton Head Island ITF,25.09.2023,/hilton-head-island-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Monastir 55 ITF,25.09.2023,/monastir-55-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-55-itf/2023/wta-women/,200,31,2023-09-26,2023-10-01
+ITF,WTA,2023,Sharm El Sheikh 14 ITF,25.09.2023,/sharm-el-sheikh-14-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2023/wta-women/,200,31,2023-09-27,2023-10-01
+Other (not in round one),WTA,2023,Asian Games,24.09.2023,/asian-games/2023/wta-women/,"100,000 $",36,https://www.tennisexplorer.com/asian-games/2023/wta-women/,200,35,2023-09-24,2023-09-29
+ITF,WTA,2023,Sharm El Sheikh 13 ITF,20.09.2023,/sharm-el-sheikh-13-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2023/wta-women/,200,31,2023-09-20,2023-09-24
+ITF,WTA,2023,Berkeley ITF,19.09.2023,/berkeley-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Perth 2 ITF,19.09.2023,/perth-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perth-2-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Parma,18.09.2023,/parma/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/parma/2023/wta-women/,200,31,2023-09-18,2023-09-23
+ITF,WTA,2023,Caldas da Rainha ITF,18.09.2023,/caldas-da-rainha-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caldas-da-rainha-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Pazardzhik ITF,18.09.2023,/pazardzhik-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pazardzhik-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Ceuta ITF,18.09.2023,/ceuta-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ceuta-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Kyoto ITF,18.09.2023,/kyoto-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kyoto-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Santa Margherita Di Pula 11 ITF,18.09.2023,/santa-margherita-di-pula-11-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-11-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Slobozia ITF,18.09.2023,/slobozia-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/slobozia-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Kursumlijska Banja 14 ITF,18.09.2023,/kursumlijska-banja-14-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-14-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Lubbock ITF,18.09.2023,/lubbock-itf/2023/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/lubbock-itf/2023/wta-women/,200,0,,
+ITF,WTA,2023,Monastir 54 ITF,18.09.2023,/monastir-54-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-54-itf/2023/wta-women/,200,31,2023-09-19,2023-09-24
+ITF,WTA,2023,Perth ITF,12.09.2023,/perth-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perth-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Bucharest 2 WTA,11.09.2023,/bucharest-2-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bucharest-2-wta/2023/wta-women/,200,31,2023-09-11,2023-09-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Ljubljana WTA,11.09.2023,/ljubljana-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/ljubljana-wta/2023/wta-women/,200,31,2023-09-11,2023-09-17
+ITF,WTA,2023,Le Neubourg ITF,11.09.2023,/le-neubourg-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Skopje ITF,11.09.2023,/skopje-itf/2023/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/skopje-itf/2023/wta-women/,200,47,2023-09-11,2023-09-17
+ITF,WTA,2023,Guiyang ITF,11.09.2023,/guiyang-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/guiyang-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Leiria ITF,11.09.2023,/leiria-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leiria-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Varna ITF,11.09.2023,/varna-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/varna-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Dijon 2 ITF,11.09.2023,/dijon-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2023/wta-women/,200,31,2023-09-12,2023-09-16
+ITF,WTA,2023,Kursumlijska Banja 13 ITF,11.09.2023,/kursumlijska-banja-13-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-13-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Monastir 53 ITF,11.09.2023,/monastir-53-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-53-itf/2023/wta-women/,200,31,2023-09-12,2023-09-17
+ITF,WTA,2023,Yeongwol 2 ITF,05.09.2023,/yeongwol-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-2-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Bari WTA,04.09.2023,/bari-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/bari-wta/2023/wta-women/,200,31,2023-09-04,2023-09-10
+ITF,WTA,2023,Tokyo 5 ITF,04.09.2023,/tokyo-5-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tokyo-5-itf/2023/wta-women/,200,31,2023-09-04,2023-09-09
+ITF,WTA,2023,Montreux ITF,04.09.2023,/montreux-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montreux-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Vídeň ITF,04.09.2023,/viden-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/viden-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Saint Palais sur Mer ITF,04.09.2023,/saint-palais-sur-mer-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Frydek Mistek ITF,04.09.2023,/frydek-mistek-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/frydek-mistek-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Nakhon Si Thammarat 9 ITF,04.09.2023,/nakhon-si-thammarat-9-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-9-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Zaragoza 2 ITF,04.09.2023,/zaragoza-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/zaragoza-2-itf/2023/wta-women/,200,31,2023-09-05,2023-09-09
+ITF,WTA,2023,Buzau ITF,04.09.2023,/buzau-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/buzau-itf/2023/wta-women/,200,31,2023-09-04,2023-09-09
+ITF,WTA,2023,Fiano Romano ITF,04.09.2023,/fiano-romano-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fiano-romano-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Haren ITF,04.09.2023,/haren-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/haren-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Kursumlijska Banja 12 ITF,04.09.2023,/kursumlijska-banja-12-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-12-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Monastir 52 ITF,04.09.2023,/monastir-52-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Shenzhen ITF,04.09.2023,/shenzhen-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shenzhen-itf/2023/wta-women/,200,31,2023-09-05,2023-09-10
+ITF,WTA,2023,Prague 4 ITF,29.08.2023,/prague-4-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/prague-4-itf/2023/wta-women/,200,47,2023-08-29,2023-09-03
+ITF,WTA,2023,Oldenzaal ITF,29.08.2023,/oldenzaal-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Nakhon Si Thammarat 8 ITF,29.08.2023,/nakhon-si-thammarat-8-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-8-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Trieste ITF,29.08.2023,/trieste-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trieste-itf/2023/wta-women/,200,31,2023-08-29,2023-09-02
+ITF,WTA,2023,Valladolid ITF,29.08.2023,/valladolid-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/valladolid-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Baku 2 ITF,29.08.2023,/baku-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/baku-2-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Brasov 3 ITF,29.08.2023,/brasov-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-3-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Kursumlijska Banja 11 ITF,29.08.2023,/kursumlijska-banja-11-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-11-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Yeongwol ITF,29.08.2023,/yeongwol-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Collonge-Bellerive ITF,28.08.2023,/collonge-bellerive-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/collonge-bellerive-itf/2023/wta-women/,200,31,2023-08-30,2023-09-03
+ITF,WTA,2023,Monastir 51 ITF,28.08.2023,/monastir-51-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2023/wta-women/,200,31,2023-08-29,2023-09-03
+ITF,WTA,2023,Nakhon Si Thammarat 7 ITF,22.08.2023,/nakhon-si-thammarat-7-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-7-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Chicago WTA,21.08.2023,/chicago-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/chicago-wta/2023/wta-women/,200,31,2023-08-21,2023-08-26
+ITF,WTA,2023,Prerov ITF,21.08.2023,/prerov-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prerov-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Hong Kong 3 ITF,21.08.2023,/hong-kong-3-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/hong-kong-3-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Braunschweig ITF,21.08.2023,/braunschweig-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/braunschweig-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Bydgoszcz ITF,21.08.2023,/bydgoszcz-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Malmö ITF,21.08.2023,/malmo-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/malmo-itf/2023/wta-women/,200,31,2023-08-22,2023-08-26
+ITF,WTA,2023,Verbier ITF,21.08.2023,/verbier-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/verbier-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Vigo ITF,21.08.2023,/vigo-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vigo-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Baku ITF,21.08.2023,/baku-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/baku-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Brasov 2 ITF,21.08.2023,/brasov-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-2-itf/2023/wta-women/,200,31,2023-08-21,2023-08-26
+ITF,WTA,2023,Lima ITF,21.08.2023,/lima-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Monastir 50 ITF,21.08.2023,/monastir-50-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Wanfercee-Baulet ITF,21.08.2023,/wanfercee-baulet-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2023/wta-women/,200,31,2023-08-22,2023-08-27
+ITF,WTA,2023,Naiman 3 ITF,15.08.2023,/naiman-3-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/naiman-3-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Vrnjacka Banja ITF,15.08.2023,/vrnjacka-banja-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vrnjacka-banja-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Duffel ITF,15.08.2023,/duffel-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/duffel-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Ust-Kamenogorsk 2 ITF,15.08.2023,/ust-kamenogorsk-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ust-kamenogorsk-2-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Barranquilla,14.08.2023,/barranquilla/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/barranquilla/2023/wta-women/,200,31,2023-08-14,2023-08-20
+ITF,WTA,2023,Arequipa ITF,14.08.2023,/arequipa-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/arequipa-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Wroclaw ITF,14.08.2023,/wroclaw-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/wroclaw-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Aldershot ITF,14.08.2023,/aldershot-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aldershot-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Bistrita ITF,14.08.2023,/bistrita-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bistrita-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Erwitte ITF,14.08.2023,/erwitte-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Ourense ITF,14.08.2023,/ourense-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ourense-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+ITF,WTA,2023,Monastir 49 ITF,14.08.2023,/monastir-49-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2023/wta-women/,200,31,2023-08-15,2023-08-20
+Other (not in round one),WTA,2023,Stanford WTA,13.08.2023,/stanford-wta/2023/wta-women/,"160,000 $",32,https://www.tennisexplorer.com/stanford-wta/2023/wta-women/,200,31,2023-08-13,2023-08-19
+ITF,WTA,2023,Landisville 2 ITF,09.08.2023,/landisville-2-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2023/wta-women/,200,31,2023-08-09,2023-08-13
+ITF,WTA,2023,Maspalomas ITF,08.08.2023,/maspalomas-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/maspalomas-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Naiman 2 ITF,08.08.2023,/naiman-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/naiman-2-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Leipzig ITF,08.08.2023,/leipzig-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leipzig-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Roehampton 2 ITF,08.08.2023,/roehampton-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-2-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Kozerki,07.08.2023,/kozerki/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/kozerki/2023/wta-women/,200,31,2023-08-07,2023-08-12
+ITF,WTA,2023,Brasília ITF,07.08.2023,/brasilia-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/brasilia-itf/2023/wta-women/,200,31,2023-08-07,2023-08-13
+ITF,WTA,2023,Koksijde ITF,07.08.2023,/koksijde-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2023/wta-women/,200,31,2023-08-07,2023-08-13
+ITF,WTA,2023,Osijek 2 ITF,07.08.2023,/osijek-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/osijek-2-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Monastir 48 ITF,07.08.2023,/monastir-48-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Sapporo 3 ITF,07.08.2023,/sapporo-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-3-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+ITF,WTA,2023,Tbilisi 3 ITF,07.08.2023,/tbilisi-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tbilisi-3-itf/2023/wta-women/,200,31,2023-08-07,2023-08-12
+ITF,WTA,2023,Ust-Kamenogorsk ITF,07.08.2023,/ust-kamenogorsk-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ust-kamenogorsk-itf/2023/wta-women/,200,31,2023-08-08,2023-08-13
+Exhibition/other team,WTA,2023,UTR Pro Tennis Series,07.08.2023,/utr-pro-tennis-series/2023/wta-women/,"10,000 $",52,https://www.tennisexplorer.com/utr-pro-tennis-series/2023/wta-women/,200,167,2023-08-07,2023-12-23
+ITF,WTA,2023,Savitaipale ITF,02.08.2023,/savitaipale-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2023/wta-women/,200,31,2023-08-02,2023-08-06
+ITF,WTA,2023,Barcelona 2 ITF,01.08.2023,/barcelona-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/barcelona-2-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Hechingen ITF,01.08.2023,/hechingen-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hechingen-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Lexington ITF,01.08.2023,/lexington-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lexington-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Junin ITF,01.08.2023,/junin-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/junin-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Caloundra 2 ITF,01.08.2023,/caloundra-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/caloundra-2-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Monastir 47 ITF,01.08.2023,/monastir-47-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Sapporo 2 ITF,01.08.2023,/sapporo-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-2-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Cordenons 2 ITF,31.07.2023,/cordenons-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2023/wta-women/,200,31,2023-07-31,2023-08-05
+ITF,WTA,2023,Feira de Santana ITF,31.07.2023,/feira-de-santana-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/feira-de-santana-itf/2023/wta-women/,200,31,2023-07-31,2023-08-05
+ITF,WTA,2023,Astana 14 ITF,31.07.2023,/astana-14-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Foxhills ITF,31.07.2023,/foxhills-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/foxhills-itf/2023/wta-women/,200,31,2023-08-01,2023-08-05
+ITF,WTA,2023,Koge ITF,31.07.2023,/koge-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koge-itf/2023/wta-women/,200,31,2023-08-01,2023-08-06
+ITF,WTA,2023,Eindhoven ITF,31.07.2023,/eindhoven-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/eindhoven-itf/2023/wta-women/,200,31,2023-08-01,2023-08-05
+ITF,WTA,2023,Tbilisi 2 ITF,31.07.2023,/tbilisi-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tbilisi-2-itf/2023/wta-women/,200,31,2023-08-02,2023-08-06
+Other (not in round one),WTA,2023,World University Games,30.07.2023,/world-university-games/2023/wta-women/,"10,000 $",44,https://www.tennisexplorer.com/world-university-games/2023/wta-women/,200,43,2023-07-30,2023-08-06
+ITF,WTA,2023,Dallas 2 ITF,25.07.2023,/dallas-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/dallas-2-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,Figueira Da Foz ITF,24.07.2023,/figueira-da-foz-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/figueira-da-foz-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,Bragado ITF,24.07.2023,/bragado-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bragado-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,El Espinar ITF,24.07.2023,/el-espinar-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/el-espinar-itf/2023/wta-women/,200,31,2023-07-24,2023-07-29
+ITF,WTA,2023,Horb ITF,24.07.2023,/horb-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/horb-itf/2023/wta-women/,200,31,2023-07-26,2023-07-30
+ITF,WTA,2023,Caloundra ITF,24.07.2023,/caloundra-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/caloundra-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,Casablanca 2 ITF,24.07.2023,/casablanca-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-2-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,Monastir 46 ITF,24.07.2023,/monastir-46-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-46-itf/2023/wta-women/,200,31,2023-07-26,2023-07-30
+ITF,WTA,2023,Sapporo ITF,24.07.2023,/sapporo-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+ITF,WTA,2023,Vejle ITF,24.07.2023,/vejle-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/vejle-itf/2023/wta-women/,200,31,2023-07-25,2023-07-30
+Exhibition/other team,WTA,2023,Hopman Cup,19.07.2023,/hopman-cup/2023/wta-women/,-,6,https://www.tennisexplorer.com/hopman-cup/2023/wta-women/,200,7,2023-07-19,2023-07-23
+ITF,WTA,2023,Les Contamines ITF,18.07.2023,/les-contamines-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/les-contamines-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Granby ITF,17.07.2023,/granby-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/granby-itf/2023/wta-women/,200,31,2023-07-17,2023-07-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Iasi WTA,17.07.2023,/iasi-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/iasi-wta/2023/wta-women/,200,31,2023-07-17,2023-07-23
+ITF,WTA,2023,Vitoria-Gasteiz ITF,17.07.2023,/vitoria-gasteiz-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2023/wta-women/,200,31,2023-07-19,2023-07-23
+ITF,WTA,2023,Evansville ITF,17.07.2023,/evansville-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/evansville-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Olomouc ITF,17.07.2023,/olomouc-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/olomouc-itf/2023/wta-women/,200,47,2023-07-17,2023-07-23
+ITF,WTA,2023,Porto 3 ITF,17.07.2023,/porto-3-itf/2023/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/porto-3-itf/2023/wta-women/,200,47,2023-07-18,2023-07-23
+ITF,WTA,2023,Darmstadt ITF,17.07.2023,/darmstadt-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/darmstadt-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Parnu ITF,17.07.2023,/parnu-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/parnu-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Roehampton ITF,17.07.2023,/roehampton-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-itf/2023/wta-women/,200,31,2023-07-18,2023-07-22
+Exhibition/other team,WTA,2023,UTR Pro Tennis Series 9,17.07.2023,/utr-pro-tennis-series-9/2023/wta-women/,"25,000 $",34,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2023/wta-women/,200,112,2023-07-17,2023-12-09
+ITF,WTA,2023,Casablanca ITF,17.07.2023,/casablanca-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Monastir 45 ITF,17.07.2023,/monastir-45-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-45-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Nakhon Si Thammarat 6 ITF,17.07.2023,/nakhon-si-thammarat-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-6-itf/2023/wta-women/,200,31,2023-07-18,2023-07-23
+ITF,WTA,2023,Aschaffenburg ITF,12.07.2023,/aschaffenburg-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aschaffenburg-itf/2023/wta-women/,200,31,2023-07-12,2023-07-16
+ITF,WTA,2023,Naiman ITF,11.07.2023,/naiman-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naiman-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Nakhon Si Thammarat 5 ITF,11.07.2023,/nakhon-si-thammarat-5-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-5-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Bastad WTA,10.07.2023,/bastad-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2023/wta-women/,200,31,2023-07-10,2023-07-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Contrexeville WTA,10.07.2023,/contrexeville-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/contrexeville-wta/2023/wta-women/,200,31,2023-07-10,2023-07-16
+ITF,WTA,2023,Amstelveen ITF,10.07.2023,/amstelveen-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/amstelveen-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Rome 2 ITF,10.07.2023,/rome-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-2-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Saskatoon ITF,10.07.2023,/saskatoon-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saskatoon-itf/2023/wta-women/,200,31,2023-07-10,2023-07-16
+ITF,WTA,2023,Corroios-Seixal ITF,10.07.2023,/corroios-seixal-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/corroios-seixal-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Don Benito ITF,10.07.2023,/don-benito-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Punta Cana 2 ITF,10.07.2023,/punta-cana-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/punta-cana-2-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Bacau ITF,10.07.2023,/bacau-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bacau-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Lakewood 2 ITF,10.07.2023,/lakewood-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-2-itf/2023/wta-women/,200,31,2023-07-12,2023-07-16
+ITF,WTA,2023,Monastir 44 ITF,10.07.2023,/monastir-44-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2023/wta-women/,200,31,2023-07-11,2023-07-16
+ITF,WTA,2023,Lakewood ITF,05.07.2023,/lakewood-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-itf/2023/wta-women/,200,31,2023-07-05,2023-07-09
+ITF,WTA,2023,Haag 2 ITF,04.07.2023,/haag-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/haag-2-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Liepaja ITF,03.07.2023,/liepaja-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/liepaja-itf/2023/wta-women/,200,47,2023-07-03,2023-07-09
+ITF,WTA,2023,Montpellier ITF,03.07.2023,/montpellier-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montpellier-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Hong Kong ITF,03.07.2023,/hong-kong-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/hong-kong-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Cantanhede ITF,03.07.2023,/cantanhede-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cantanhede-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Getxo ITF,03.07.2023,/getxo-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/getxo-itf/2023/wta-women/,200,31,2023-07-03,2023-07-09
+ITF,WTA,2023,Klosters ITF,03.07.2023,/klosters-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/klosters-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Nakhon Si Thammarat 4 ITF,03.07.2023,/nakhon-si-thammarat-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-4-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Punta Cana ITF,03.07.2023,/punta-cana-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/punta-cana-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Vaihingen ITF,03.07.2023,/vaihingen-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vaihingen-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Monastir 43 ITF,03.07.2023,/monastir-43-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Tianjin 4 ITF,03.07.2023,/tianjin-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-4-itf/2023/wta-women/,200,31,2023-07-04,2023-07-09
+ITF,WTA,2023,Irvine ITF,28.06.2023,/irvine-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/irvine-itf/2023/wta-women/,200,31,2023-06-28,2023-07-02
+ITF,WTA,2023,Kursumlijska Banja 10 ITF,27.06.2023,/kursumlijska-banja-10-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-10-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Santo Domingo 2 ITF,27.06.2023,/santo-domingo-2-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-2-itf/2023/wta-women/,200,47,2023-06-27,2023-07-02
+ITF,WTA,2023,Palma del Rio ITF,26.06.2023,/palma-del-rio-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2023/wta-women/,200,31,2023-06-26,2023-07-02
+ITF,WTA,2023,Hongkong 9 ITF,26.06.2023,/hongkong-9-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hongkong-9-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Perigueux ITF,26.06.2023,/perigueux-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perigueux-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Tarvisio ITF,26.06.2023,/tarvisio-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2023/wta-women/,200,31,2023-06-26,2023-07-01
+ITF,WTA,2023,Alkmaar ITF,26.06.2023,/alkmaar-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Monastir 42 ITF,26.06.2023,/monastir-42-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Rosario-Santa Fe ITF,26.06.2023,/rosario-santa-fe-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rosario-santa-fe-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Tianjin 3 ITF,26.06.2023,/tianjin-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-3-itf/2023/wta-women/,200,31,2023-06-27,2023-07-02
+ITF,WTA,2023,Wichita ITF,21.06.2023,/wichita-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/wichita-itf/2023/wta-women/,200,31,2023-06-21,2023-06-25
+ITF,WTA,2023,Prokuplje ITF,21.06.2023,/prokuplje-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/prokuplje-itf/2023/wta-women/,200,31,2023-06-21,2023-06-25
+ITF,WTA,2023,Tainan 2 ITF,20.06.2023,/tainan-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tainan-2-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Los Angeles ITF,20.06.2023,/los-angeles-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/los-angeles-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Tianjin 2 ITF,20.06.2023,/tianjin-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-2-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Gaiba WTA,19.06.2023,/gaiba-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/gaiba-wta/2023/wta-women/,200,31,2023-06-19,2023-06-25
+ITF,WTA,2023,Ilkley ITF,19.06.2023,/ilkley-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/ilkley-itf/2023/wta-women/,200,31,2023-06-19,2023-06-24
+ITF,WTA,2023,Ystad ITF,19.06.2023,/ystad-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ystad-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Santo Domingo ITF,19.06.2023,/santo-domingo-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-itf/2023/wta-women/,200,47,2023-06-20,2023-06-25
+ITF,WTA,2023,Tauste-Zaragoza ITF,19.06.2023,/tauste-zaragoza-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tauste-zaragoza-itf/2023/wta-women/,200,31,2023-06-19,2023-06-24
+ITF,WTA,2023,Bucharest 4 ITF,19.06.2023,/bucharest-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-4-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Buenos Aires 5 ITF,19.06.2023,/buenos-aires-5-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/buenos-aires-5-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Gdansk ITF,19.06.2023,/gdansk-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gdansk-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Monastir 41 ITF,19.06.2023,/monastir-41-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2023/wta-women/,200,31,2023-06-20,2023-06-25
+ITF,WTA,2023,Rome ITF,13.06.2023,/rome-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-itf/2023/wta-women/,200,31,2023-06-14,2023-06-18
+ITF,WTA,2023,Kawaguchi ITF,13.06.2023,/kawaguchi-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kawaguchi-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Kursumlijska Banja 9 ITF,13.06.2023,/kursumlijska-banja-9-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-9-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Norges-la-Ville ITF,13.06.2023,/norges-la-ville-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norges-la-ville-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Valencia WTA,12.06.2023,/valencia-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/valencia-wta/2023/wta-women/,200,31,2023-06-12,2023-06-18
+ITF,WTA,2023,Biarritz ITF,12.06.2023,/biarritz-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/biarritz-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Madrid 9 ITF,12.06.2023,/madrid-9-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/madrid-9-itf/2023/wta-women/,200,47,2023-06-12,2023-06-18
+ITF,WTA,2023,Ricany ITF,12.06.2023,/ricany-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/ricany-itf/2023/wta-women/,200,47,2023-06-12,2023-06-18
+ITF,WTA,2023,Sumter ITF,12.06.2023,/sumter-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sumter-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Colorado Springs ITF,12.06.2023,/colorado-springs-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/colorado-springs-itf/2023/wta-women/,200,31,2023-06-14,2023-06-18
+ITF,WTA,2023,Guimaraes ITF,12.06.2023,/guimaraes-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/guimaraes-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Tainan ITF,12.06.2023,/tainan-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tainan-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Kranjska Gora ITF,12.06.2023,/kranjska-gora-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kranjska-gora-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Monastir 40 ITF,12.06.2023,/monastir-40-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Nakhon Si Thammarat 3 ITF,12.06.2023,/nakhon-si-thammarat-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-3-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,San Diego 2 ITF,12.06.2023,/san-diego-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-2-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+ITF,WTA,2023,Tianjin ITF,12.06.2023,/tianjin-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-itf/2023/wta-women/,200,31,2023-06-13,2023-06-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,La Bisbal,06.06.2023,/la-bisbal/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/la-bisbal/2023/wta-women/,200,31,2023-06-06,2023-06-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Makarska,06.06.2023,/makarska/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/makarska/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,La Marsa 2 ITF,06.06.2023,/la-marsa-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/la-marsa-2-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Luzhou ITF,06.06.2023,/luzhou-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/luzhou-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Madrid 2 ITF,06.06.2023,/madrid-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Banja Luka ITF,06.06.2023,/banja-luka-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2023/wta-women/,200,31,2023-06-06,2023-06-12
+ITF,WTA,2023,Nakhon Si Thammarat 2 ITF,06.06.2023,/nakhon-si-thammarat-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-2-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Surbiton ITF,05.06.2023,/surbiton-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/surbiton-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Caserta ITF,05.06.2023,/caserta-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caserta-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Daegu ITF,05.06.2023,/daegu-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/daegu-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Kursumlijska Banja 8 ITF,05.06.2023,/kursumlijska-banja-8-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-8-itf/2023/wta-women/,200,31,2023-06-07,2023-06-11
+ITF,WTA,2023,Portschach 2 ITF,05.06.2023,/portschach-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/portschach-2-itf/2023/wta-women/,200,31,2023-06-06,2023-06-10
+ITF,WTA,2023,Setubal ITF,05.06.2023,/setubal-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/setubal-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Kashiwa 2 ITF,05.06.2023,/kashiwa-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kashiwa-2-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Kocevje ITF,05.06.2023,/kocevje-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kocevje-itf/2023/wta-women/,200,31,2023-06-07,2023-06-11
+ITF,WTA,2023,Monastir 39 ITF,05.06.2023,/monastir-39-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,San Diego ITF,05.06.2023,/san-diego-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-itf/2023/wta-women/,200,31,2023-06-06,2023-06-11
+ITF,WTA,2023,Changwon ITF,30.05.2023,/changwon-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/changwon-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Nakhon Si Thammarat ITF,30.05.2023,/nakhon-si-thammarat-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Yecla ITF,30.05.2023,/yecla-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/yecla-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Brescia ITF,29.05.2023,/brescia-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brescia-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Montemor-O-Novo ITF,29.05.2023,/montemor-o-novo-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Otocec 2 ITF,29.05.2023,/otocec-2-itf/2023/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/otocec-2-itf/2023/wta-women/,200,47,2023-05-29,2023-06-04
+ITF,WTA,2023,Annenheim ITF,29.05.2023,/annenheim-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/annenheim-itf/2023/wta-women/,200,31,2023-05-29,2023-06-03
+ITF,WTA,2023,La Marsa ITF,29.05.2023,/la-marsa-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/la-marsa-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Tokyo ITF,29.05.2023,/tokyo-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tokyo-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Troisdorf ITF,29.05.2023,/troisdorf-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/troisdorf-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Kursumlijska Banja 7 ITF,29.05.2023,/kursumlijska-banja-7-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-7-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Monastir 38 ITF,29.05.2023,/monastir-38-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Rancho Santa Fe ITF,29.05.2023,/rancho-santa-fe-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2023/wta-women/,200,31,2023-05-30,2023-06-04
+ITF,WTA,2023,Huntsville ITF,23.05.2023,/huntsville-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huntsville-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Grado ITF,22.05.2023,/grado-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grado-itf/2023/wta-women/,200,31,2023-05-23,2023-05-27
+ITF,WTA,2023,Otocec ITF,22.05.2023,/otocec-itf/2023/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/otocec-itf/2023/wta-women/,200,47,2023-05-22,2023-05-28
+ITF,WTA,2023,Goyang ITF,22.05.2023,/goyang-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/goyang-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Karuizawa ITF,22.05.2023,/karuizawa-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/karuizawa-itf/2023/wta-women/,200,31,2023-05-24,2023-05-28
+ITF,WTA,2023,Monastir 37 ITF,22.05.2023,/monastir-37-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Warmbad-Villach ITF,22.05.2023,/warmbad-villach-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2023/wta-women/,200,31,2023-05-22,2023-05-27
+ITF,WTA,2023,Kursumlijska Banja 6 ITF,22.05.2023,/kursumlijska-banja-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-6-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Malaga ITF,22.05.2023,/malaga-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/malaga-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Recife ITF,22.05.2023,/recife-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/recife-itf/2023/wta-women/,200,31,2023-05-23,2023-05-28
+ITF,WTA,2023,Pelham ITF,17.05.2023,/pelham-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pelham-itf/2023/wta-women/,200,31,2023-05-17,2023-05-21
+ITF,WTA,2023,Saint-Gaudens ITF,17.05.2023,/saint-gaudens-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2023/wta-women/,200,31,2023-05-17,2023-05-21
+ITF,WTA,2023,Monzon ITF,16.05.2023,/monzon-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monzon-itf/2023/wta-women/,200,31,2023-05-16,2023-05-20
+ITF,WTA,2023,Monastir 36 ITF,16.05.2023,/monastir-36-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Florence WTA,15.05.2023,/florence-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/florence-wta/2023/wta-women/,200,31,2023-05-15,2023-05-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Paris WTA,15.05.2023,/paris-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/paris-wta/2023/wta-women/,200,31,2023-05-15,2023-05-21
+ITF,WTA,2023,Madrid 19 ITF,15.05.2023,/madrid-19-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/madrid-19-itf/2023/wta-women/,200,31,2023-05-15,2023-05-21
+ITF,WTA,2023,Bodrum ITF,15.05.2023,/bodrum-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bodrum-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Kurume ITF,15.05.2023,/kurume-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kurume-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Bethany Beach ITF,15.05.2023,/bethany-beach-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bethany-beach-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Feld am See ITF,15.05.2023,/feld-am-see-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/feld-am-see-itf/2023/wta-women/,200,31,2023-05-15,2023-05-20
+ITF,WTA,2023,Incheon ITF,15.05.2023,/incheon-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/incheon-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Kachreti 2 ITF,15.05.2023,/kachreti-2-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/kachreti-2-itf/2023/wta-women/,200,47,2023-05-16,2023-05-21
+ITF,WTA,2023,Kursumlijska Banja 5 ITF,15.05.2023,/kursumlijska-banja-5-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-5-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Antalya 17 ITF,15.05.2023,/antalya-17-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-17-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+ITF,WTA,2023,Curitiba ITF,15.05.2023,/curitiba-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/curitiba-itf/2023/wta-women/,200,31,2023-05-16,2023-05-21
+Other (not in round one),WTA,2023,Austrian Bundesliga,13.05.2023,/austrian-bundesliga/2023/wta-women/,"25,000 $",180,https://www.tennisexplorer.com/austrian-bundesliga/2023/wta-women/,200,303,2023-05-13,2023-09-10
+ITF,WTA,2023,Bastad ITF,09.05.2023,/bastad-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bastad-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Orlando 2 ITF,09.05.2023,/orlando-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/orlando-2-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Antalya 16 ITF,09.05.2023,/antalya-16-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-16-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Kursumlijska Banja 4 ITF,09.05.2023,/kursumlijska-banja-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-4-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Trnava 6 ITF,08.05.2023,/trnava-6-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/trnava-6-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Fukuoka ITF,08.05.2023,/fukuoka-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/fukuoka-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Naples 3 ITF,08.05.2023,/naples-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/naples-3-itf/2023/wta-women/,200,31,2023-05-09,2023-05-14
+ITF,WTA,2023,Zagreb ITF,08.05.2023,/zagreb-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2023/wta-women/,200,31,2023-05-08,2023-05-13
+ITF,WTA,2023,Kachreti ITF,08.05.2023,/kachreti-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/kachreti-itf/2023/wta-women/,200,47,2023-05-09,2023-05-15
+ITF,WTA,2023,Platja D'Aro ITF,08.05.2023,/platja-d-aro-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2023/wta-women/,200,31,2023-05-09,2023-05-15
+ITF,WTA,2023,Monastir 35 ITF,08.05.2023,/monastir-35-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2023/wta-women/,200,31,2023-05-10,2023-05-14
+ITF,WTA,2023,Portschach ITF,08.05.2023,/portschach-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/portschach-itf/2023/wta-women/,200,31,2023-05-08,2023-05-13
+ITF,WTA,2023,Vierumaki ITF,08.05.2023,/vierumaki-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/vierumaki-itf/2023/wta-women/,200,31,2023-05-08,2023-05-13
+Other (not in round one),WTA,2023,Swiss Nationalliga A,06.05.2023,/swiss-nationalliga-a/2023/wta-women/,"25,000 $",63,https://www.tennisexplorer.com/swiss-nationalliga-a/2023/wta-women/,200,132,2023-05-06,2023-08-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Bundesliga - women,05.05.2023,/bundesliga-women/2023/wta-women/,"100,000 $",287,https://www.tennisexplorer.com/bundesliga-women/2023/wta-women/,200,504,2023-05-05,2023-07-15
+ITF,WTA,2023,Bonita Springs ITF,02.05.2023,/bonita-springs-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Reus WTA,02.05.2023,/reus-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/reus-wta/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Gifu ITF,02.05.2023,/gifu-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/gifu-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Antalya 15 ITF,02.05.2023,/antalya-15-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-15-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Saint-Malo WTA,01.05.2023,/saint-malo-wta/2023/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/saint-malo-wta/2023/wta-women/,200,31,2023-05-01,2023-05-07
+ITF,WTA,2023,Wiesbaden ITF,01.05.2023,/wiesbaden-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Prague 2 ITF,01.05.2023,/prague-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-2-itf/2023/wta-women/,200,31,2023-05-01,2023-05-07
+ITF,WTA,2023,Tbilisi ITF,01.05.2023,/tbilisi-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/tbilisi-itf/2023/wta-women/,200,31,2023-05-02,2023-05-06
+ITF,WTA,2023,Alaminos-Larnaca ITF,01.05.2023,/alaminos-larnaca-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Nottingham 8 ITF,01.05.2023,/nottingham-8-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-8-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Santa Margherita Di Pula 5 ITF,01.05.2023,/santa-margherita-di-pula-5-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-5-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Tossa de Mar ITF,01.05.2023,/tossa-de-mar-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tossa-de-mar-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Kursumlijska Banja 3 ITF,01.05.2023,/kursumlijska-banja-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-3-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Monastir 34 ITF,01.05.2023,/monastir-34-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Varberg ITF,01.05.2023,/varberg-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varberg-itf/2023/wta-women/,200,31,2023-05-02,2023-05-07
+ITF,WTA,2023,Charlottesville ITF,24.04.2023,/charlottesville-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Istanbul 3 ITF,24.04.2023,/istanbul-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/istanbul-3-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Oeiras 3 ITF,24.04.2023,/oeiras-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/oeiras-3-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Calvi ITF,24.04.2023,/calvi-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/calvi-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Guayaquil 5 ITF,24.04.2023,/guayaquil-5-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/guayaquil-5-itf/2023/wta-women/,200,47,2023-04-25,2023-04-30
+ITF,WTA,2023,Nottingham 7 ITF,24.04.2023,/nottingham-7-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-7-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Osijek ITF,24.04.2023,/osijek-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/osijek-itf/2023/wta-women/,200,31,2023-04-26,2023-04-30
+ITF,WTA,2023,Santa Margherita Di Pula 4 ITF,24.04.2023,/santa-margherita-di-pula-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-4-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Antalya 14 ITF,24.04.2023,/antalya-14-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-14-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Kursumlijska Banja 2 ITF,24.04.2023,/kursumlijska-banja-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-2-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Monastir 33 ITF,24.04.2023,/monastir-33-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Osaka 3 ITF,24.04.2023,/osaka-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osaka-3-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Telde 4 ITF,24.04.2023,/telde-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-4-itf/2023/wta-women/,200,31,2023-04-25,2023-04-30
+ITF,WTA,2023,Nottingham 6 ITF,18.04.2023,/nottingham-6-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-6-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Zephyrhills ITF,18.04.2023,/zephyrhills-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/zephyrhills-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Charleston ITF,17.04.2023,/charleston-itf/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charleston-itf/2023/wta-women/,200,31,2023-04-19,2023-04-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Oeiras WTA,17.04.2023,/oeiras-wta/2023/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/oeiras-wta/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Bellinzona ITF,17.04.2023,/bellinzona-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/bellinzona-itf/2023/wta-women/,200,47,2023-04-17,2023-04-23
+ITF,WTA,2023,Koper ITF,17.04.2023,/koper-itf/2023/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/koper-itf/2023/wta-women/,200,47,2023-04-17,2023-04-23
+ITF,WTA,2023,Guayaquil ITF,17.04.2023,/guayaquil-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/guayaquil-itf/2023/wta-women/,200,47,2023-04-18,2023-04-23
+ITF,WTA,2023,Santa Margherita Di Pula 3 ITF,17.04.2023,/santa-margherita-di-pula-3-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-3-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Sharm El Sheikh 12 ITF,17.04.2023,/sharm-el-sheikh-12-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2023/wta-women/,200,31,2023-04-19,2023-04-23
+ITF,WTA,2023,Antalya 13 ITF,17.04.2023,/antalya-13-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-13-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Kursumlijska Banja ITF,17.04.2023,/kursumlijska-banja-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Monastir 32 ITF,17.04.2023,/monastir-32-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Osaka 2 ITF,17.04.2023,/osaka-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osaka-2-itf/2023/wta-women/,200,31,2023-04-19,2023-04-23
+ITF,WTA,2023,Telde 3 ITF,17.04.2023,/telde-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-3-itf/2023/wta-women/,200,31,2023-04-18,2023-04-23
+ITF,WTA,2023,Boca Raton 3 ITF,12.04.2023,/boca-raton-3-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-3-itf/2023/wta-women/,200,31,2023-04-12,2023-04-16
+ITF,WTA,2023,Santa Margherita Di Pula 2 ITF,11.04.2023,/santa-margherita-di-pula-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-2-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Zaragoza ITF,10.04.2023,/zaragoza-itf/2023/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/zaragoza-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Chiasso ITF,10.04.2023,/chiasso-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/chiasso-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Bujumbura 2 ITF,10.04.2023,/bujumbura-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bujumbura-2-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Osaka ITF,10.04.2023,/osaka-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/osaka-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Sharm El Sheikh 11 ITF,10.04.2023,/sharm-el-sheikh-11-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2023/wta-women/,200,31,2023-04-12,2023-04-16
+ITF,WTA,2023,Antalya 12 ITF,10.04.2023,/antalya-12-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-12-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Monastir 31 ITF,10.04.2023,/monastir-31-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+ITF,WTA,2023,Telde 2 ITF,10.04.2023,/telde-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-2-itf/2023/wta-women/,200,31,2023-04-11,2023-04-16
+Billie Jean King Cup,WTA,2023,Billie Jean King Cup,10.04.2023,/billie-jean-king-cup/2023/wta-women/,-,422,https://www.tennisexplorer.com/billie-jean-king-cup/2023/wta-women/,200,656,2023-04-10,2023-11-12
+ITF,WTA,2023,Split ITF,03.04.2023,/split-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/split-itf/2023/wta-women/,200,31,2023-04-03,2023-04-08
+ITF,WTA,2023,Bujumbura ITF,03.04.2023,/bujumbura-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bujumbura-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Jackson ITF,03.04.2023,/jackson-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jackson-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Kashiwa ITF,03.04.2023,/kashiwa-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kashiwa-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Santa Margherita Di Pula ITF,03.04.2023,/santa-margherita-di-pula-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Antalya 11 ITF,03.04.2023,/antalya-11-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-11-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Monastir 30 ITF,03.04.2023,/monastir-30-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2023/wta-women/,200,31,2023-04-05,2023-04-09
+ITF,WTA,2023,Sharm El Sheikh 10 ITF,03.04.2023,/sharm-el-sheikh-10-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2023/wta-women/,200,31,2023-04-05,2023-04-09
+ITF,WTA,2023,Singapore ITF,03.04.2023,/singapore-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Telde ITF,03.04.2023,/telde-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-itf/2023/wta-women/,200,31,2023-04-04,2023-04-09
+ITF,WTA,2023,Kofu ITF,29.03.2023,/kofu-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kofu-itf/2023/wta-women/,200,31,2023-03-29,2023-04-02
+ITF,WTA,2023,Jakarta 10 ITF,28.03.2023,/jakarta-10-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jakarta-10-itf/2023/wta-women/,200,31,2023-03-28,2023-04-02
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,San Luis Potosi WTA,27.03.2023,/san-luis-potosi-wta/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-wta/2023/wta-women/,200,31,2023-03-27,2023-04-03
+ITF,WTA,2023,Croissy-Beaubourg ITF,27.03.2023,/croissy-beaubourg-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/croissy-beaubourg-itf/2023/wta-women/,200,31,2023-03-28,2023-04-01
+ITF,WTA,2023,Murska Sobota ITF,27.03.2023,/murska-sobota-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/murska-sobota-itf/2023/wta-women/,200,31,2023-03-28,2023-04-02
+ITF,WTA,2023,Sopo ITF,27.03.2023,/sopo-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sopo-itf/2023/wta-women/,200,31,2023-03-28,2023-04-02
+ITF,WTA,2023,Antalya 10 ITF,27.03.2023,/antalya-10-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-10-itf/2023/wta-women/,200,31,2023-03-29,2023-04-02
+ITF,WTA,2023,Monastir 29 ITF,27.03.2023,/monastir-29-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2023/wta-women/,200,31,2023-03-28,2023-04-02
+ITF,WTA,2023,Sharm El Sheikh 9 ITF,27.03.2023,/sharm-el-sheikh-9-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2023/wta-women/,200,31,2023-03-29,2023-04-02
+ITF,WTA,2023,Canberra 3 ITF,21.03.2023,/canberra-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-3-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Mosquera ITF,21.03.2023,/mosquera-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mosquera-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Maribor ITF,20.03.2023,/maribor-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/maribor-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Jakarta 2 ITF,20.03.2023,/jakarta-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jakarta-2-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Palmanova 2 ITF,20.03.2023,/palmanova-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/palmanova-2-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Antalya 9 ITF,20.03.2023,/antalya-9-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-9-itf/2023/wta-women/,200,31,2023-03-22,2023-03-26
+ITF,WTA,2023,Heraklion 2 ITF,20.03.2023,/heraklion-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-2-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Hinode ITF,20.03.2023,/hinode-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hinode-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Le Havre ITF,20.03.2023,/le-havre-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Monastir 28 ITF,20.03.2023,/monastir-28-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2023/wta-women/,200,31,2023-03-21,2023-03-26
+ITF,WTA,2023,Sharm El Sheikh 8 ITF,20.03.2023,/sharm-el-sheikh-8-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2023/wta-women/,200,31,2023-03-22,2023-03-26
+ITF,WTA,2023,Ricany 2 ITF,14.03.2023,/ricany-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ricany-2-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Canberra 2 ITF,13.03.2023,/canberra-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-2-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Pretoria 6 ITF,13.03.2023,/pretoria-6-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pretoria-6-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Anapoima ITF,13.03.2023,/anapoima-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/anapoima-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Palmanova ITF,13.03.2023,/palmanova-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/palmanova-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Antalya 8 ITF,13.03.2023,/antalya-8-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Gonesse ITF,13.03.2023,/gonesse-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Heraklion ITF,13.03.2023,/heraklion-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Jakarta ITF,13.03.2023,/jakarta-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jakarta-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Monastir 27 ITF,13.03.2023,/monastir-27-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2023/wta-women/,200,31,2023-03-14,2023-03-19
+ITF,WTA,2023,Sharm El Sheikh 7 ITF,13.03.2023,/sharm-el-sheikh-7-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2023/wta-women/,200,31,2023-03-15,2023-03-19
+ITF,WTA,2023,Boca Raton ITF,08.03.2023,/boca-raton-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-itf/2023/wta-women/,200,31,2023-03-08,2023-03-12
+ITF,WTA,2023,Trnava 2 ITF,07.03.2023,/trnava-2-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-2-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Bengaluru 4 ITF,07.03.2023,/bengaluru-4-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bengaluru-4-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Astana 3 ITF,06.03.2023,/astana-3-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/astana-3-itf/2023/wta-women/,200,31,2023-03-08,2023-03-12
+ITF,WTA,2023,Fredericton ITF,06.03.2023,/fredericton-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/fredericton-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Pretoria ITF,06.03.2023,/pretoria-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pretoria-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Amiens ITF,06.03.2023,/amiens-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/amiens-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Antalya 7 ITF,06.03.2023,/antalya-7-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Monastir 26 ITF,06.03.2023,/monastir-26-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2023/wta-women/,200,31,2023-03-07,2023-03-12
+ITF,WTA,2023,Sharm El Sheikh 6 ITF,06.03.2023,/sharm-el-sheikh-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2023/wta-women/,200,31,2023-03-08,2023-03-12
+ITF,WTA,2023,Arcadia ITF,01.03.2023,/arcadia-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/arcadia-itf/2023/wta-women/,200,31,2023-03-01,2023-03-06
+ITF,WTA,2023,Spring ITF,28.02.2023,/spring-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/spring-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Swan Hill 2 ITF,28.02.2023,/swan-hill-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/swan-hill-2-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Antalya 6 ITF,28.02.2023,/antalya-6-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Monastir 25 ITF,28.02.2023,/monastir-25-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Trnava ITF,27.02.2023,/trnava-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Astana 2 ITF,27.02.2023,/astana-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/astana-2-itf/2023/wta-women/,200,31,2023-03-01,2023-03-05
+ITF,WTA,2023,Bengaluru 5 ITF,27.02.2023,/bengaluru-5-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bengaluru-5-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Joue-Les-Tours ITF,27.02.2023,/joue-les-tours-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/joue-les-tours-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Toronto 2 ITF,27.02.2023,/toronto-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/toronto-2-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Tucuman 2 ITF,27.02.2023,/tucuman-2-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tucuman-2-itf/2023/wta-women/,200,47,2023-02-28,2023-03-05
+ITF,WTA,2023,Kuching ITF,27.02.2023,/kuching-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kuching-itf/2023/wta-women/,200,31,2023-02-28,2023-03-05
+ITF,WTA,2023,Manacor 3 ITF,27.02.2023,/manacor-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2023/wta-women/,200,31,2023-03-01,2023-03-05
+ITF,WTA,2023,Sharm El Sheikh 5 ITF,27.02.2023,/sharm-el-sheikh-5-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2023/wta-women/,200,31,2023-03-01,2023-03-05
+ITF,WTA,2023,Swan Hill ITF,21.02.2023,/swan-hill-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/swan-hill-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Gurugram ITF,21.02.2023,/gurugram-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Macon ITF,20.02.2023,/macon-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/macon-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Santo Domingo 6 ITF,20.02.2023,/santo-domingo-6-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-6-itf/2023/wta-women/,200,47,2023-02-21,2023-02-26
+ITF,WTA,2023,Tucuman ITF,20.02.2023,/tucuman-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tucuman-itf/2023/wta-women/,200,47,2023-02-21,2023-02-26
+ITF,WTA,2023,Antalya 5 ITF,20.02.2023,/antalya-5-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Kuala Lumpur ITF,20.02.2023,/kuala-lumpur-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kuala-lumpur-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Manacor ITF,20.02.2023,/manacor-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Monastir 24 ITF,20.02.2023,/monastir-24-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2023/wta-women/,200,31,2023-02-21,2023-02-26
+ITF,WTA,2023,Sharm El Sheikh 4 ITF,20.02.2023,/sharm-el-sheikh-4-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2023/wta-women/,200,31,2023-02-22,2023-02-26
+ITF,WTA,2023,Irapuato ITF,14.02.2023,/irapuato-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/irapuato-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Glasgow ITF,14.02.2023,/glasgow-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/glasgow-itf/2023/wta-women/,200,31,2023-02-14,2023-02-18
+ITF,WTA,2023,Altenkirchen ITF,13.02.2023,/altenkirchen-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Santo Domingo 5 ITF,13.02.2023,/santo-domingo-5-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-5-itf/2023/wta-women/,200,47,2023-02-14,2023-02-19
+ITF,WTA,2023,Jhajjar 2 ITF,13.02.2023,/jhajjar-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jhajjar-2-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Manacor 2 ITF,13.02.2023,/manacor-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Monastir 23 ITF,13.02.2023,/monastir-23-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Perak ITF,13.02.2023,/perak-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/perak-itf/2023/wta-women/,200,31,2023-02-14,2023-02-19
+ITF,WTA,2023,Sharm El Sheikh 3 ITF,13.02.2023,/sharm-el-sheikh-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2023/wta-women/,200,31,2023-02-15,2023-02-19
+Exhibition/other team,WTA,2023,UTR Pro Match Series 2,13.02.2023,/utr-pro-match-series-2/2023/wta-women/,"10,000 $",42,https://www.tennisexplorer.com/utr-pro-match-series-2/2023/wta-women/,200,210,2023-02-13,2023-11-12
+Exhibition/other team,WTA,2023,UTR Pro Tennis Series 8,13.02.2023,/utr-pro-tennis-series-8/2023/wta-women/,-,71,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2023/wta-women/,200,205,2023-02-13,2023-11-19
+ITF,WTA,2023,Sharm El Sheikh 2 ITF,08.02.2023,/sharm-el-sheikh-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2023/wta-women/,200,31,2023-02-08,2023-02-12
+ITF,WTA,2023,Burnie 2 ITF,07.02.2023,/burnie-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/burnie-2-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Jhajjar ITF,07.02.2023,/jhajjar-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jhajjar-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Grenoble ITF,06.02.2023,/grenoble-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grenoble-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Orlando ITF,06.02.2023,/orlando-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/orlando-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Mexico City 2 ITF,06.02.2023,/mexico-city-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/mexico-city-2-itf/2023/wta-women/,200,31,2023-02-07,2023-02-11
+ITF,WTA,2023,Porto 5 ITF,06.02.2023,/porto-5-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/porto-5-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Bath ITF,06.02.2023,/bath-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bath-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+ITF,WTA,2023,Monastir 22 ITF,06.02.2023,/monastir-22-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2023/wta-women/,200,31,2023-02-07,2023-02-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2023,Cali,30.01.2023,/cali/2023/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/cali/2023/wta-women/,200,31,2023-01-30,2023-02-05
+ITF,WTA,2023,Burnie ITF,30.01.2023,/burnie-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/burnie-itf/2023/wta-women/,200,31,2023-01-31,2023-02-05
+ITF,WTA,2023,Rome (USA) ITF,30.01.2023,/rome-usa-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-usa-itf/2023/wta-women/,200,31,2023-01-31,2023-02-05
+ITF,WTA,2023,Mexico City ITF,30.01.2023,/mexico-city-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/mexico-city-itf/2023/wta-women/,200,31,2023-01-31,2023-02-04
+ITF,WTA,2023,Porto 4 ITF,30.01.2023,/porto-4-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/porto-4-itf/2023/wta-women/,200,31,2023-01-31,2023-02-05
+ITF,WTA,2023,Antalya 4 ITF,30.01.2023,/antalya-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2023/wta-women/,200,31,2023-01-31,2023-02-05
+ITF,WTA,2023,Monastir 21 ITF,30.01.2023,/monastir-21-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2023/wta-women/,200,31,2023-01-31,2023-02-05
+ITF,WTA,2023,Sharm El Sheikh ITF,30.01.2023,/sharm-el-sheikh-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2023/wta-women/,200,31,2023-02-01,2023-02-05
+ITF,WTA,2023,Andrezieux-Boutheon ITF,24.01.2023,/andrezieux-boutheon-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2023/wta-women/,200,31,2023-01-24,2023-01-29
+ITF,WTA,2023,Sunderland ITF,24.01.2023,/sunderland-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sunderland-itf/2023/wta-women/,200,31,2023-01-24,2023-01-29
+ITF,WTA,2023,Antalya 3 ITF,24.01.2023,/antalya-3-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2023/wta-women/,200,31,2023-01-24,2023-01-29
+ITF,WTA,2023,Pune ITF,23.01.2023,/pune-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pune-itf/2023/wta-women/,200,31,2023-01-24,2023-01-28
+ITF,WTA,2023,Monastir 20 ITF,23.01.2023,/monastir-20-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-20-itf/2023/wta-women/,200,31,2023-01-24,2023-01-29
+ITF,WTA,2023,Orlando 4 ITF,23.01.2023,/orlando-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/orlando-4-itf/2023/wta-women/,200,31,2023-01-25,2023-01-29
+ITF,WTA,2023,Vero Beach ITF,17.01.2023,/vero-beach-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vero-beach-itf/2023/wta-women/,200,31,2023-01-17,2023-01-22
+ITF,WTA,2023,Monastir 19 ITF,17.01.2023,/monastir-19-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/monastir-19-itf/2023/wta-women/,200,31,2023-01-17,2023-01-22
+ITF,WTA,2023,Bhopal ITF,16.01.2023,/bhopal-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bhopal-itf/2023/wta-women/,200,31,2023-01-17,2023-01-22
+ITF,WTA,2023,Tallinn 2 ITF,16.01.2023,/tallinn-2-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/tallinn-2-itf/2023/wta-women/,200,31,2023-01-18,2023-01-22
+ITF,WTA,2023,Boca Raton 2 ITF,16.01.2023,/boca-raton-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-2-itf/2023/wta-women/,200,31,2023-01-18,2023-01-22
+ITF,WTA,2023,Buenos Aires 2 ITF,16.01.2023,/buenos-aires-2-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/buenos-aires-2-itf/2023/wta-women/,200,47,2023-01-16,2023-01-22
+ITF,WTA,2023,Petit Bourge ITF,16.01.2023,/petit-bourge-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/petit-bourge-itf/2023/wta-women/,200,31,2023-01-17,2023-01-22
+ITF,WTA,2023,Antalya 2 ITF,16.01.2023,/antalya-2-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-2-itf/2023/wta-women/,200,31,2023-01-17,2023-01-22
+ITF,WTA,2023,Antalya ITF,13.01.2023,/antalya-itf/2023/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-itf/2023/wta-women/,200,31,2023-01-13,2023-01-16
+ITF,WTA,2023,Naples 4 ITF,11.01.2023,/naples-4-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-4-itf/2023/wta-women/,200,31,2023-01-11,2023-01-15
+Other (not in round one),WTA,2023,Kooyong - exh.,10.01.2023,/kooyong-exh/2023/wta-women/,"100,000 $",4,https://www.tennisexplorer.com/kooyong-exh/2023/wta-women/,200,3,2023-01-10,2023-01-12
+ITF,WTA,2023,Monastir 18 ITF,10.01.2023,/monastir-18-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2023/wta-women/,200,31,2023-01-10,2023-01-15
+ITF,WTA,2023,Nonthaburi 12 ITF,10.01.2023,/nonthaburi-12-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nonthaburi-12-itf/2023/wta-women/,200,31,2023-01-10,2023-01-15
+ITF,WTA,2023,Loughborough ITF,10.01.2023,/loughborough-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loughborough-itf/2023/wta-women/,200,31,2023-01-10,2023-01-15
+ITF,WTA,2023,Fort-de-France ITF,10.01.2023,/fort-de-france-itf/2023/wta-women/,"15,000 $",31,https://www.tennisexplorer.com/fort-de-france-itf/2023/wta-women/,200,30,2023-01-10,2023-01-15
+ITF,WTA,2023,Tallinn ITF,09.01.2023,/tallinn-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/tallinn-itf/2023/wta-women/,200,31,2023-01-11,2023-01-15
+ITF,WTA,2023,Buenos Aires ITF,09.01.2023,/buenos-aires-itf/2023/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/buenos-aires-itf/2023/wta-women/,200,47,2023-01-09,2023-01-15
+ITF,WTA,2023,Nonthaburi 10 ITF,03.01.2023,/nonthaburi-10-itf/2023/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nonthaburi-10-itf/2023/wta-women/,200,31,2023-01-03,2023-01-08
+ITF,WTA,2023,Malibu 2 ITF,03.01.2023,/malibu-2-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/malibu-2-itf/2023/wta-women/,200,31,2023-01-03,2023-01-08
+ITF,WTA,2023,Canberra ITF,02.01.2023,/canberra-itf/2023/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-itf/2023/wta-women/,200,31,2023-01-02,2023-01-07
+ITF,WTA,2023,Monastir 17 ITF,02.01.2023,/monastir-17-itf/2023/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2023/wta-women/,200,31,2023-01-03,2023-01-08
+Exhibition/other team,WTA,2023,UTR Pro Tennis Series 5,02.01.2023,/utr-pro-tennis-series-5/2023/wta-women/,"25,000 $",356,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2023/wta-women/,200,1586,2023-01-02,2023-12-23
+Other (not in round one),WTA,2023,UK Pro Series,02.01.2023,/uk-pro-series/2023/wta-women/,"10,000 $",43,https://www.tennisexplorer.com/uk-pro-series/2023/wta-women/,200,229,2023-01-02,2023-10-07
+Exhibition/other team,WTA,2023,UTR Pro Match Series,01.01.2023,/utr-pro-match-series/2023/wta-women/,"10,000 $",544,https://www.tennisexplorer.com/utr-pro-match-series/2023/wta-women/,200,2064,2023-01-01,2023-12-23
+United Cup,WTA,2023,United Cup,29.12.2022,/united-cup/2023/wta-women/,"15,000,000 $",40,https://www.tennisexplorer.com/united-cup/2023/wta-women/,200,48,2022-12-29,2023-01-08

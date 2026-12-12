@@ -1,0 +1,29 @@
+{
+ "source_key": "gleague",
+ "rows_in_game_level_table": 91420,
+ "rows_without_game_row": 0,
+ "minutes_unparsed_nonblank": 1,
+ "rows_dropped_no_player_identity": 0,
+ "rows_dropped_no_date": 0,
+ "games_dropped_no_date": 0,
+ "rows_dropped_after_cutoff_2026-12-09": 0,
+ "games_dropped_after_cutoff": 0,
+ "rows_dropped_before_2021-01-01": 0,
+ "games_dropped_before_2021": 0,
+ "rows_used": 91420,
+ "games_used": 3982,
+ "duplicate_rows_same_game_team_player": 0,
+ "output_rows": 7973,
+ "output_files": "gleague_player_year.csv (2639787 bytes, 7973 rows)",
+ "distinct_players_player_key": 1769,
+ "rows_by_competition_year": {
+  "NBA G League|2021": 490,
+  "NBA G League|2022": 1495,
+  "NBA G League|2023": 1500,
+  "NBA G League|2024": 1539,
+  "NBA G League|2025": 1613,
+  "NBA G League|2026": 1336
+ },
+ "minutes_note": "MM.000000:SS strings, summed in seconds",
+ "seconds": 2.7
+}

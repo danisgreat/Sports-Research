@@ -1,0 +1,6 @@
+# Fox Sports premier-league scoreboard 2026-10-11: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-11
+# Original page SHA-256 c76cf50cf1942578e21a327f85cef8f3325c4d579092a22a6255bb195be8b042 (189762 B), retrieved 2026-12-06T03:17:57+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891120	2026-10-11	Crystal Palace FC (CRY, 2-1-3) 3 - 1 Nottingham Forest FC (NF, 1-2-3)	FINAL	https://www.foxsports.com/soccer/premier-league-crystal-palace-vs-nottingham-oct-11-2026-game-boxscore-891120
+FOX:SOC:891121	2026-10-11	Hull City AFC (HUL, 2-3-1) 2 - 2 Everton FC (EVE, 2-4-0)	FINAL	https://www.foxsports.com/soccer/premier-league-hull-city-vs-everton-oct-11-2026-game-boxscore-891121
+FOX:SOC:891123	2026-10-11	Liverpool FC (LIV, 2-3-1) 0 - 3 Manchester City FC (MCI, 6-0-0)	FINAL	https://www.foxsports.com/soccer/premier-league-liverpool-vs-man-city-oct-11-2026-game-boxscore-891123

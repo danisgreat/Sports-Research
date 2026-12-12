@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+statsbomb_r1,92,0,0,0,92,round-one table; date as written in statsbomb_games.csv

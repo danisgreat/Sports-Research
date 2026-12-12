@@ -1,0 +1,23 @@
+verify skillcorner [random sample]: 20 rows (seed 20261212) of 369 output rows, columns compared: 8
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Western Sydney Wanderers FC | player_name=G. Cléùr | source_player_id=33430
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Adelaide United Football Club | player_name=J. Barnett | source_player_id=50949
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Western Sydney Wanderers FC | player_name=O. Priestman | source_player_id=795525
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Brisbane Roar FC | player_name=A. Zimarino | source_player_id=797298
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Melbourne City FC | player_name=M. Memeti | source_player_id=795151
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Western United | player_name=B. Garuccio | source_player_id=23922
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Wellington Phoenix FC | player_name=N. Walker | source_player_id=799453
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Melbourne City FC | player_name=M. Tilio | source_player_id=159941
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Wellington Phoenix FC | player_name=P. Retre | source_player_id=51046
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Melbourne Victory Football Club | player_name=L. Jackson | source_player_id=51685
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Sydney Football Club | player_name=T. Quintal | source_player_id=813317
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Adelaide United Football Club | player_name=J. Delianov | source_player_id=50968
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Brisbane Roar FC | player_name=B. Warland | source_player_id=51050
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Central Coast Mariners Football Club | player_name=B. Brandtman | source_player_id=808609
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Auckland FC | player_name=J. Randall | source_player_id=624628
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Macarthur FC | player_name=K. Boli | source_player_id=5805
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2024 | team=Wellington Phoenix FC | player_name=K. Nagasawa | source_player_id=27003
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Melbourne City FC | player_name=A. Kuen | source_player_id=26095
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Brisbane Roar FC | player_name=Asumah Abubakar | source_player_id=37087
+OK   competition=AUS-AL | season_label=2024-25 | calendar_year=2025 | team=Adelaide United Football Club | player_name=H. Crawford | source_player_id=1002177
+cells compared: 160, of which non-blank and non-zero in the output: 70
+RESULT skillcorner [random]: 20/20 rows equal

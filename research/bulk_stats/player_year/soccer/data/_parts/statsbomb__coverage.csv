@@ -1,0 +1,6 @@
+source,competition,season_label,calendar_year,matches_in_source,first_match_date,last_match_date,matches_with_player_rows,output_rows,distinct_players,distinct_teams,matches_without_player_rows
+statsbomb,Copa America,2024,2024,32,2024-06-21,2024-07-15,32,339,339,16,0
+statsbomb,FIFA World Cup,2022,2022,64,2022-11-20,2022-12-18,64,680,680,32,0
+statsbomb,Major League Soccer,2023,2023,6,2023-08-27,2023-10-22,6,118,118,7,0
+statsbomb,UEFA Euro,2020,2021,51,2021-06-11,2021-07-11,51,490,490,24,0
+statsbomb,UEFA Euro,2024,2024,51,2024-06-14,2024-07-14,51,493,493,24,0

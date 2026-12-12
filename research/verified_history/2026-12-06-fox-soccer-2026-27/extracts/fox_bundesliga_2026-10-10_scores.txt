@@ -1,0 +1,9 @@
+# Fox Sports bundesliga scoreboard 2026-10-10: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-10
+# Original page SHA-256 97367898025df287355ac3b733b5a4af6bf5ffa45a74b140039ba8215f240668 (197278 B), retrieved 2026-12-06T03:17:42+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912583	2026-10-10	RB Leipzig (RBL, 3-0-2) 6 - 0 Eintracht Frankfurt (EF, 1-2-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-rb-leipzig-vs-eintracht-fran-oct-10-2026-game-boxscore-912583
+FOX:SOC:912584	2026-10-10	TSG 1899 Hoffenheim (HOF, 1-0-4) 2 - 3 Hamburger SV (HAM, 2-0-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-hoffenheim-vs-hamburg-sv-oct-10-2026-game-boxscore-912584
+FOX:SOC:912586	2026-10-10	FC Augsburg (AUG, 2-2-1) 2 - 2 FC Bayern München (MUN, 3-2-0)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-augsburg-vs-bayern-munich-oct-10-2026-game-boxscore-912586
+FOX:SOC:912587	2026-10-10	1. FSV Mainz 05 (MAI, 2-1-2) 3 - 4 Bayer 04 Leverkusen (LEV, 3-1-1)	FINAL	https://www.foxsports.com/soccer/bundesliga-fsv-mainz-05-vs-leverkusen-oct-10-2026-game-boxscore-912587
+FOX:SOC:912588	2026-10-10	1. FC Union Berlin (UB, 1-1-3) 1 - 0 SV 07 Elversberg (ELV, 2-1-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-union-berlin-vs-sv-elversberg-oct-10-2026-game-boxscore-912588
+FOX:SOC:912590	2026-10-10	SC Paderborn 07 (PAD, 1-1-3) 0 - 2 VfB Stuttgart (SGT, 2-0-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-paderborn-vs-vfb-stuttgart-oct-10-2026-game-boxscore-912590

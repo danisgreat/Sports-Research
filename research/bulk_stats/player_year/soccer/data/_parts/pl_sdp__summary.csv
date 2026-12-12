@@ -1,0 +1,2 @@
+source,output_rows,distinct_players,matches_checked,matches_equal_with_og,matches_equal_goals_only,comp_years,comp_years_goal_total_equal,comp_years_all_matches_equal,matches_events_available,matches_equal_with_og_events_available,player_match_rows,squad_rows_without_appearance_dropped,event_players_not_in_lineup_table
+pl_sdp,5441,1363,2040,2027,1822,11,9,9,2040,2027,60607,20922,0

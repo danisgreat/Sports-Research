@@ -1,0 +1,15 @@
+stat,teams,teams_equal,sum_logs,sum_team_table,ratio
+rushing_yards,9,9,15907.0,15907.0,1.0
+passes_succeeded_yards,9,9,47973.0,47973.0,1.0
+receptions_yards,9,9,47973.0,47973.0,1.0
+receptions,9,9,3779.0,3779.0,1.0
+rushes,9,9,3021.0,3021.0,1.0
+passes_attempted,9,8,5490.0,5491.0,0.9998
+sacks,9,9,304.0,304.0,1.0
+touchdowns_rushing,9,9,178.0,178.0,1.0
+touchdowns_receptions,9,9,283.0,283.0,1.0
+touchdowns_passes,9,9,283.0,283.0,1.0
+field_goals_succeeded,9,8,399.0,413.0,0.9661
+punts,9,9,821.0,821.0,1.0
+interceptions,9,9,142.0,142.0,1.0
+fumbles_forced,9,9,106.0,106.0,1.0

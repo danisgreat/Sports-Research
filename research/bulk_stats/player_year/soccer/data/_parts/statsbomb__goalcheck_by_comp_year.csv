@@ -1,0 +1,6 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+statsbomb,Copa America,2024,2024,32,32,31,69.0,1.0,70,32,32,1.0,0.9688,70.0,0.0,True
+statsbomb,FIFA World Cup,2022,2022,64,64,61,169.0,3.0,172,64,64,1.0,0.9531,172.0,0.0,True
+statsbomb,Major League Soccer,2023,2023,6,6,6,12.0,0.0,12,6,6,1.0,1.0,12.0,0.0,True
+statsbomb,UEFA Euro,2020,2021,51,51,42,131.0,11.0,142,51,51,1.0,0.8235,142.0,0.0,True
+statsbomb,UEFA Euro,2024,2024,51,51,41,107.0,10.0,117,51,51,1.0,0.8039,117.0,0.0,True

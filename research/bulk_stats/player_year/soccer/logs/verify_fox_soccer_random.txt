@@ -1,0 +1,23 @@
+verify fox_soccer [random sample]: 20 rows (seed 20261212) of 10588 output rows, columns compared: 10
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=CELTA VIGO | player_name=Jones El-Abdellaoui | source_player_id=99137
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=SK STURM GRAZ | player_name=Tim Oermann | source_player_id=105014
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=LUDOGORETS | player_name=Eric Bille | source_player_id=116678
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2026 | team=GIRONA | player_name=Viktor Tsygankov | source_player_id=31710
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=COLORADO RAPIDS | player_name=Joshua Atencio | source_player_id=79882
+OK   competition=Serie A | season_label=2025-26 | calendar_year=2025 | team=US CREMONESE | player_name=Tommaso Barbieri | source_player_id=72510
+OK   competition=UEFA Champions League | season_label=2026-27 | calendar_year=2026 | team=SK SLOVAN BRATISLAVA | player_name=Svetozar Markovic | source_player_id=57693
+OK   competition=Serie A | season_label=2026-27 | calendar_year=2026 | team=PARMA | player_name=Enrico Del Prato | source_player_id=63783
+OK   competition=UEFA Champions League | season_label=2026-27 | calendar_year=2026 | team=GALATASARAY | player_name=Lucas Torreira | source_player_id=44569
+OK   competition=Bundesliga | season_label=2025-26 | calendar_year=2025 | team=RB LEIPZIG | player_name=Conrad Harder | source_player_id=114360
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2025 | team=SEVILLA | player_name=Alexis Sanchez | source_player_id=721
+OK   competition=La Liga | season_label=2026-27 | calendar_year=2026 | team=GETAFE | player_name=Johan Mojica | source_player_id=844
+OK   competition=OTHER:laliga-2 | season_label=2025-26 | calendar_year=2025 | team=CULTURAL LEONESA | player_name=Edgar Badía | source_player_id=39041
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=LIVERPOOL | player_name=Cody Gakpo | source_player_id=61509
+OK   competition=OTHER:eredivisie | season_label=2026-27 | calendar_year=2026 | team=PSV EINDHOVEN | player_name=Ryan Flamingo | source_player_id=106090
+OK   competition=Serie A | season_label=2025-26 | calendar_year=2026 | team=BOLOGNA | player_name=Joao Mario | source_player_id=73978
+OK   competition=OTHER:laliga-2 | season_label=2025-26 | calendar_year=2025 | team=MIRANDÉS | player_name=Iker Cordoba | source_player_id=132175
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=PANATHINAIKOS | player_name=Alban Lafont | source_player_id=40622
+OK   competition=UEFA Champions League | season_label=2025-26 | calendar_year=2026 | team=MONACO | player_name=Christian Mawissa | source_player_id=107904
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2026 | team=GETAFE | player_name=Javi Munoz | source_player_id=30214
+cells compared: 200, of which non-blank and non-zero in the output: 85
+RESULT fox_soccer [random]: 20/20 rows equal

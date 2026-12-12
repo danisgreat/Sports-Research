@@ -1,0 +1,68 @@
+sport,competition,year,source,matches_in_source,matches_with_player_rows,player_year_rows,stats_available,note
+Rugby league,Men's Internationals,2021,rugbyleagueproject.org (rlp_player_year),12,12,288,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Men's Internationals,2022,rugbyleagueproject.org (rlp_player_year),54,54,853,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Men's Internationals,2023,rugbyleagueproject.org (rlp_player_year),39,39,756,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Men's Internationals,2024,rugbyleagueproject.org (rlp_player_year),38,38,809,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Men's Internationals,2025,rugbyleagueproject.org (rlp_player_year),32,32,673,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Men's Internationals,2026,rugbyleagueproject.org (rlp_player_year),38,38,620,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2021,rugbyleagueproject.org (rlp_player_year),201,201,508,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2021,nrl.com (nrlcom_player_year),201,201,513,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRL,2022,rugbyleagueproject.org (rlp_player_year),201,201,484,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2022,nrl.com (nrlcom_player_year),201,201,499,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRL,2023,rugbyleagueproject.org (rlp_player_year),213,213,511,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2023,nrl.com (nrlcom_player_year),213,213,529,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRL,2024,rugbyleagueproject.org (rlp_player_year),213,213,529,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2024,nrl.com (nrlcom_player_year),213,213,529,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRL,2025,rugbyleagueproject.org (rlp_player_year),213,213,513,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2025,nrl.com (nrlcom_player_year),213,213,532,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRL,2026,rugbyleagueproject.org (rlp_player_year),213,213,512,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRL,2026,nrl.com (nrlcom_player_year),213,213,541,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRLW,2022,rugbyleagueproject.org (rlp_player_year),36,36,272,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRLW,2022,nrl.com (nrlcom_player_year),36,36,279,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRLW,2023,rugbyleagueproject.org (rlp_player_year),48,48,246,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRLW,2023,nrl.com (nrlcom_player_year),48,48,246,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRLW,2024,rugbyleagueproject.org (rlp_player_year),48,48,239,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRLW,2024,nrl.com (nrlcom_player_year),48,48,247,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRLW,2025,rugbyleagueproject.org (rlp_player_year),71,71,299,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRLW,2025,nrl.com (nrlcom_player_year),71,71,306,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,NRLW,2026,rugbyleagueproject.org (rlp_player_year),71,71,290,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,NRLW,2026,nrl.com (nrlcom_player_year),71,71,303,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2021,rugbyleagueproject.org (rlp_player_year),3,3,45,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2021,nrl.com (nrlcom_player_year),3,3,48,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2022,rugbyleagueproject.org (rlp_player_year),3,3,45,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2022,nrl.com (nrlcom_player_year),3,3,47,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2023,rugbyleagueproject.org (rlp_player_year),3,3,50,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2023,nrl.com (nrlcom_player_year),3,3,53,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2024,rugbyleagueproject.org (rlp_player_year),3,3,45,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2024,nrl.com (nrlcom_player_year),3,3,47,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2025,rugbyleagueproject.org (rlp_player_year),3,3,40,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2025,nrl.com (nrlcom_player_year),3,3,45,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,State of Origin,2026,rugbyleagueproject.org (rlp_player_year),3,3,45,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,State of Origin,2026,nrl.com (nrlcom_player_year),3,3,50,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Super League,2021,rugbyleagueproject.org (rlp_player_year),138,138,374,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2021,superleague.co.uk (superleague_player_year),138,133,440,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 0; rows missing in source
+Rugby league,Super League,2022,rugbyleagueproject.org (rlp_player_year),167,167,417,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2022,superleague.co.uk (superleague_player_year),166,165,507,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 0; rows missing in source
+Rugby league,Super League,2023,rugbyleagueproject.org (rlp_player_year),166,166,376,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2023,superleague.co.uk (superleague_player_year),167,167,484,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 0; rows missing in source
+Rugby league,Super League,2024,rugbyleagueproject.org (rlp_player_year),167,167,389,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2024,superleague.co.uk (superleague_player_year),167,165,474,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 2; rows missing in source
+Rugby league,Super League,2025,rugbyleagueproject.org (rlp_player_year),166,166,409,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2025,superleague.co.uk (superleague_player_year),167,166,513,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 21; rows missing in source
+Rugby league,Super League,2026,rugbyleagueproject.org (rlp_player_year),194,194,486,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Super League,2026,superleague.co.uk (superleague_player_year),194,185,568,"PARTIAL Opta table (tries, tackles, metres, errors ...)",matches with >=17 rows both sides: 166; rows missing in source
+Rugby league,Women's State of Origin,2021,rugbyleagueproject.org (rlp_player_year),1,1,34,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2021,nrl.com (nrlcom_player_year),1,1,36,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Women's State of Origin,2022,rugbyleagueproject.org (rlp_player_year),1,1,34,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2022,nrl.com (nrlcom_player_year),1,1,36,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Women's State of Origin,2023,rugbyleagueproject.org (rlp_player_year),2,2,37,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2023,nrl.com (nrlcom_player_year),2,2,40,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Women's State of Origin,2024,rugbyleagueproject.org (rlp_player_year),3,3,38,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2024,nrl.com (nrlcom_player_year),3,3,40,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Women's State of Origin,2025,rugbyleagueproject.org (rlp_player_year),3,3,38,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2025,nrl.com (nrlcom_player_year),3,3,40,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Women's State of Origin,2026,rugbyleagueproject.org (rlp_player_year),3,3,40,"games, tries, goals, goal attempts, field goals (1pt/2pt), sin bins, send offs (no minutes, tackles, runs)",
+Rugby league,Women's State of Origin,2026,nrl.com (nrlcom_player_year),3,3,42,"~55 counting stats incl. minutes, runs, run metres, tackles, errors, kicks, line breaks",NRLW 2021 season = calendar 2022
+Rugby league,Championship / League 1 / Challenge Cup / pre-season,2021-2026,none,0,0,0,,not downloaded (never requested)
+Rugby league,Women's internationals,2021-2026,none,0,0,0,,not downloaded
+Rugby league,NRL Women's 2026 finals after 2026-10-04 / RL World Cup 2026 after 2026-11-21,2021-2026,none,0,0,0,,not checked on nrl.com (competition ids unknown) per README

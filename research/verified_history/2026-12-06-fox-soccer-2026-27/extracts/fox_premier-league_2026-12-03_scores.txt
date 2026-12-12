@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-12-03: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-12-03
+# Original page SHA-256 c2cc94aa71eaffd6fef1d0a41196d5de26f6b5f83f51822305caedda5ea7df49 (182281 B), retrieved 2026-12-06T03:27:53+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891195	2026-12-03	Tottenham Hotspur FC (TOT, 5-4-4) 1 - 1 Fulham FC (FUL, 2-6-5)	FINAL	https://www.foxsports.com/soccer/premier-league-tottenham-hotspur-vs-fulham-dec-03-2026-game-boxscore-891195

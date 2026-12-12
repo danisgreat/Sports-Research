@@ -1,0 +1,5 @@
+# Fox Sports bundesliga scoreboard 2026-10-18: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-18
+# Original page SHA-256 302b21b3a81867d17d37f90395e00b9e49d7954db08294cca3d5e843bdb2d66e (182174 B), retrieved 2026-12-06T03:19:16+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912592	2026-10-18	Bayer 04 Leverkusen (LEV, 4-1-1) 2 - 1 SC Freiburg (FBG, 4-1-1)	FINAL	https://www.foxsports.com/soccer/bundesliga-leverkusen-vs-sc-freiburg-oct-18-2026-game-boxscore-912592
+FOX:SOC:912595	2026-10-18	Borussia Mönchengladbach (BM, 0-0-6) 1 - 2 TSG 1899 Hoffenheim (HOF, 2-0-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-b-mgladbach-vs-hoffenheim-oct-18-2026-game-boxscore-912595

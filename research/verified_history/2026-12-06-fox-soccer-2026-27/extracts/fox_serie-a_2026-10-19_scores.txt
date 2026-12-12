@@ -1,0 +1,5 @@
+# Fox Sports serie-a scoreboard 2026-10-19: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-19
+# Original page SHA-256 5ae761e07fb03d157a15430ebebda29db3cdfb46c0cd6cfa8241665089157c1c (184529 B), retrieved 2026-12-06T03:19:34+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869450	2026-10-19	AC Monza (MON, 2-1-4) 4 - 0 Cagliari Calcio (CAG, 4-1-2)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-monza-vs-cagliari-oct-19-2026-game-boxscore-869450
+FOX:SOC:869451	2026-10-19	Parma Calcio 1913 (PAR, 1-1-5) 0 - 3 Torino FC (TOR, 3-1-3)	FINAL	https://www.foxsports.com/soccer/serie-a-parma-vs-torino-oct-19-2026-game-boxscore-869451

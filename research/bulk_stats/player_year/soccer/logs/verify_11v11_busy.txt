@@ -1,0 +1,23 @@
+verify 11v11 [busy sample]: 20 rows (seed 7) of 10330 output rows, columns compared: 11
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=West Ham United | player_name=Dinos Mavropanos
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2022 | team=Everton | player_name=Idrissa Gueye
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2024 | team=West Ham United | player_name=Kalvin Phillips
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2026 | team=Nottingham Forest | player_name=Omari Hutchinson
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Manchester City | player_name=Raheem Sterling
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Arsenal | player_name=Martin Odegaard
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=AFC Bournemouth | player_name=David Brooks
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Everton | player_name=Donny van de Beek
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2024 | team=Liverpool | player_name=Jarell Quansah
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Nottingham Forest | player_name=Elliott Anderson
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Southampton | player_name=Adam Armstrong
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Liverpool | player_name=Ryan Gravenberch
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2023 | team=Fulham | player_name=Andreas Pereira
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Leeds United | player_name=Jack Harrison
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Chelsea | player_name=César Azpilicueta
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2024 | team=Leicester City | player_name=James Justin
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2024 | team=Chelsea | player_name=João Félix
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Wolverhampton Wanderers | player_name=Romain Saïss
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2023 | team=Nottingham Forest | player_name=Emmanuel Dennis
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Crystal Palace | player_name=Jeffrey Schlupp
+cells compared: 220, of which non-blank and non-zero in the output: 150
+RESULT 11v11 [busy]: 20/20 rows equal

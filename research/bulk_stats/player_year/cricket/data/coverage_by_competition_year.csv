@@ -1,0 +1,1258 @@
+source,competition,calendar_year,match_type,gender,team_type,matches_in_source,matches_with_ball_data,first_match_date,last_match_date,innings_in_source,innings_with_ball_data,player_rows,distinct_players,rows_without_source_id,teams,sum_runs,sum_wickets,matches_without_ball_data,per_player_data
+Cricsheet,ACC Men's Premier Cup,2023,ODI,male,international,3,3,2023-04-21,2023-05-01,6,6,36,36,0,3,1133,46,0,ALL matches
+Cricsheet,ACC Men's Premier Cup,2024,T20,male,international,24,24,2024-04-12,2024-04-21,48,48,132,132,0,10,6662,290,0,ALL matches
+Cricsheet,ACC Men's Premier Cup,2026,ODI,male,international,3,3,2026-09-08,2026-09-12,6,6,38,38,0,3,1049,58,0,ALL matches
+Cricsheet,Africa Continental Cup,2023,T20,male,international,16,16,2023-06-10,2023-06-21,32,32,57,57,0,4,3401,196,0,ALL matches
+Cricsheet,Africa Continental Cup,2024,T20,male,international,19,19,2024-12-04,2024-12-14,38,38,54,54,0,4,4470,229,0,ALL matches
+Cricsheet,Africa Continental Cup,2026,T20,male,international,21,21,2026-09-08,2026-09-19,42,42,70,70,0,5,5540,241,0,ALL matches
+Cricsheet,Africa Cricket Association Cup,2022,T20,male,international,12,12,2022-09-15,2022-09-22,24,24,102,102,0,8,2941,134,0,ALL matches
+Cricsheet,African Games,2024,T20,male,international,14,14,2024-03-17,2024-03-23,28,28,103,103,0,8,3197,176,0,ALL matches
+Cricsheet,Argentina Women tour of Mexico,2026,T20,female,international,3,3,2026-10-24,2026-10-25,6,6,24,24,0,2,593,41,0,ALL matches
+Cricsheet,Asia Cup,2022,T20,male,international,8,8,2022-08-28,2022-09-11,16,16,64,64,0,5,2339,100,0,ALL matches
+Cricsheet,Asia Cup,2023,ODI,male,international,11,11,2023-08-30,2023-09-17,21,21,78,78,0,5,4057,148,0,ALL matches
+Cricsheet,Asia Cup Rising Stars,2025,T20,male,international,1,1,2025-11-16,2025-11-16,2,2,22,22,0,2,289,12,0,ALL matches
+Cricsheet,Asia Cup Rising Stars (50 Overs),2026,ODI,male,international,1,1,2026-11-22,2026-11-22,2,2,22,22,0,2,230,13,0,ALL matches
+Cricsheet,Asia Pacific Cricket Champions Trophy,2025,T20,male,international,13,13,2025-07-18,2025-07-26,26,26,59,59,0,4,3415,144,0,ALL matches
+Cricsheet,Asia Pacific Cricket Champions Trophy,2026,T20,male,international,7,7,2026-06-22,2026-06-26,14,14,55,55,0,4,1576,76,0,ALL matches
+Cricsheet,Asian Cricket Council Men's Challenger Cup,2024,T20,male,international,18,18,2024-01-27,2024-02-11,36,36,125,125,0,10,4300,201,0,ALL matches
+Cricsheet,Asian Cricket Council Women's Emerging Teams Cup,2023,T20,female,international,1,1,2023-06-14,2023-06-14,2,2,22,22,0,2,56,10,0,ALL matches
+Cricsheet,Asian Cricket Council Women's Premier Cup,2024,T20,female,international,31,31,2024-02-10,2024-02-18,62,62,212,212,0,16,4961,316,0,ALL matches
+Cricsheet,Asian Cricket Council Women's Premier Cup,2026,T20,female,international,40,40,2026-06-03,2026-06-13,80,80,231,231,0,18,6224,395,0,ALL matches
+Cricsheet,Asian Cricket Council Women's T20 Championship,2022,T20,female,international,23,23,2022-06-17,2022-06-25,43,43,128,128,0,10,3123,204,0,ALL matches
+Cricsheet,Asian Games Men's Cricket Competition,2023,T20,male,international,6,6,2023-09-27,2023-10-07,12,12,83,83,0,7,1399,71,0,ALL matches
+Cricsheet,Asian Games Men's Cricket Competition,2026,T20,male,international,7,7,2026-09-24,2026-10-03,13,13,106,106,0,9,1495,82,0,ALL matches
+Cricsheet,Asian Games Men's Qualifier,2026,T20,male,international,13,13,2026-05-31,2026-06-08,26,26,95,95,0,7,3537,144,0,ALL matches
+Cricsheet,Asian Games Women's Cricket Competition,2023,T20,female,international,6,6,2023-09-21,2023-09-25,12,12,72,72,0,6,865,59,0,ALL matches
+Cricsheet,Asian Games Women's Cricket Competition,2026,T20,female,international,7,7,2026-09-17,2026-09-22,14,14,81,81,0,7,1626,74,0,ALL matches
+Cricsheet,Asian Games Women's Qualifier,2026,T20,female,international,10,10,2026-05-26,2026-05-31,20,20,70,70,0,6,1696,98,0,ALL matches
+Cricsheet,Australia Women tour of Bangladesh,2024,ODI,female,international,3,3,2024-03-21,2024-03-27,6,6,25,25,0,2,612,38,0,ALL matches
+Cricsheet,Australia Women tour of Bangladesh,2024,T20,female,international,3,3,2024-03-31,2024-04-04,6,6,25,25,0,2,707,36,0,ALL matches
+Cricsheet,Australia Women tour of India,2022,T20,female,international,5,5,2022-12-09,2022-12-20,12,12,28,28,0,2,1673,47,0,ALL matches
+Cricsheet,Australia Women tour of India,2023,ODI,female,international,2,2,2023-12-28,2023-12-30,4,4,26,26,0,2,1022,28,0,ALL matches
+Cricsheet,Australia Women tour of India,2023,Test,female,international,1,1,2023-12-21,2023-12-21,4,4,22,22,0,2,914,29,0,ALL matches
+Cricsheet,Australia Women tour of India,2024,ODI,female,international,1,1,2024-01-02,2024-01-02,2,2,22,22,0,2,444,17,0,ALL matches
+Cricsheet,Australia Women tour of India,2024,T20,female,international,3,3,2024-01-05,2024-01-09,6,6,23,23,0,2,770,31,0,ALL matches
+Cricsheet,Australia Women tour of India,2025,ODI,female,international,3,3,2025-09-14,2025-09-20,6,6,27,27,0,2,1749,43,0,ALL matches
+Cricsheet,Australia Women tour of Ireland,2023,ODI,female,international,2,2,2023-07-25,2023-07-29,4,4,25,25,0,2,850,25,0,ALL matches
+Cricsheet,Australia Women tour of New Zealand,2021,ODI,female,international,3,3,2021-04-04,2021-04-10,6,6,24,24,0,2,1107,40,0,ALL matches
+Cricsheet,Australia Women tour of New Zealand,2021,T20,female,international,3,3,2021-03-28,2021-04-01,5,5,25,25,0,2,515,20,0,ALL matches
+Cricsheet,Australia Women tour of New Zealand,2024,ODI,female,international,2,2,2024-12-21,2024-12-23,4,4,22,22,0,2,849,28,0,ALL matches
+Cricsheet,Australia Women tour of New Zealand,2025,T20,female,international,3,3,2025-03-21,2025-03-26,6,6,25,25,0,2,911,28,0,ALL matches
+Cricsheet,Australia Women tour of West Indies,2026,ODI,female,international,3,3,2026-03-27,2026-04-02,6,6,29,29,0,2,1227,43,0,ALL matches
+Cricsheet,Australia Women tour of West Indies,2026,T20,female,international,3,3,2026-03-19,2026-03-23,6,6,29,29,0,2,814,30,0,ALL matches
+Cricsheet,Australia tour of Bangladesh,2021,T20,male,international,5,5,2021-08-03,2021-08-09,10,10,28,28,0,2,1062,72,0,ALL matches
+Cricsheet,Australia tour of Bangladesh,2026,ODI,male,international,3,3,2026-06-09,2026-06-14,6,6,28,28,0,2,1330,44,0,ALL matches
+Cricsheet,Australia tour of Bangladesh,2026,T20,male,international,3,3,2026-06-17,2026-06-21,6,6,27,27,0,2,828,37,0,ALL matches
+Cricsheet,Australia tour of England,2024,ODI,male,international,5,5,2024-09-19,2024-09-29,10,10,28,28,0,2,2434,70,0,ALL matches
+Cricsheet,Australia tour of England,2024,T20,male,international,2,2,2024-09-11,2024-09-13,4,4,26,26,0,2,687,32,0,ALL matches
+Cricsheet,Australia tour of India,2022,T20,male,international,3,3,2022-09-20,2022-09-25,6,6,26,26,0,2,939,29,0,ALL matches
+Cricsheet,Australia tour of India,2023,ODI,male,international,6,6,2023-03-17,2023-09-27,12,12,39,39,0,2,2826,86,0,ALL matches
+Cricsheet,Australia tour of India,2023,T20,male,international,5,5,2023-11-23,2023-12-03,10,10,34,34,0,2,1823,58,0,ALL matches
+Cricsheet,Australia tour of India,2023,Test,male,international,4,4,2023-02-09,2023-03-09,14,14,29,29,0,2,3059,113,0,ALL matches
+Cricsheet,Australia tour of New Zealand,2021,T20,male,international,5,5,2021-02-22,2021-03-07,10,10,24,24,0,2,1588,69,0,ALL matches
+Cricsheet,Australia tour of New Zealand,2024,T20,male,international,3,3,2024-02-21,2024-02-25,6,6,30,30,0,2,841,33,0,ALL matches
+Cricsheet,Australia tour of New Zealand,2024,Test,male,international,2,2,2024-02-29,2024-03-08,8,8,23,23,0,2,1863,76,0,ALL matches
+Cricsheet,Australia tour of New Zealand,2025,T20,male,international,3,3,2025-10-01,2025-10-04,5,5,26,26,0,2,658,25,0,ALL matches
+Cricsheet,Australia tour of Pakistan,2022,ODI,male,international,3,3,2022-03-29,2022-04-02,6,6,25,25,0,2,1610,39,0,ALL matches
+Cricsheet,Australia tour of Pakistan,2022,T20,male,international,1,1,2022-04-05,2022-04-05,2,2,22,22,0,2,313,15,0,ALL matches
+Cricsheet,Australia tour of Pakistan,2022,Test,male,international,3,3,2022-03-04,2022-03-21,11,11,25,25,0,2,3386,71,0,ALL matches
+Cricsheet,Australia tour of Pakistan,2026,ODI,male,international,3,3,2026-05-30,2026-06-04,6,6,24,24,0,2,1066,48,0,ALL matches
+Cricsheet,Australia tour of Pakistan,2026,T20,male,international,3,3,2026-01-29,2026-02-01,6,6,32,32,0,2,883,44,0,ALL matches
+Cricsheet,Australia tour of Scotland,2024,T20,male,international,3,3,2024-09-04,2024-09-07,6,6,30,30,0,2,893,39,0,ALL matches
+Cricsheet,Australia tour of South Africa,2023,ODI,male,international,5,5,2023-09-07,2023-09-17,10,10,33,33,0,2,2716,80,0,ALL matches
+Cricsheet,Australia tour of South Africa,2023,T20,male,international,3,3,2023-08-30,2023-09-03,6,6,29,29,0,2,1019,38,0,ALL matches
+Cricsheet,Australia tour of South Africa,2026,ODI,male,international,3,3,2026-09-24,2026-09-30,6,6,31,31,0,2,1625,48,0,ALL matches
+Cricsheet,Australia tour of South Africa,2026,Test,male,international,3,3,2026-10-09,2026-10-27,11,11,30,30,0,2,3109,102,0,ALL matches
+Cricsheet,Australia tour of Sri Lanka,2022,ODI,male,international,5,5,2022-06-14,2022-06-24,10,10,32,32,0,2,2324,73,0,ALL matches
+Cricsheet,Australia tour of Sri Lanka,2022,T20,male,international,3,3,2022-06-07,2022-06-11,6,6,25,25,0,2,839,33,0,ALL matches
+Cricsheet,Australia tour of Sri Lanka,2022,Test,male,international,2,2,2022-06-29,2022-07-08,7,7,27,27,0,2,1642,59,0,ALL matches
+Cricsheet,Australia tour of Sri Lanka,2025,ODI,male,international,2,2,2025-02-12,2025-02-14,4,4,28,28,0,2,729,34,0,ALL matches
+Cricsheet,Australia tour of Sri Lanka,2025,Test,male,international,2,2,2025-01-29,2025-02-06,7,7,26,26,0,2,1981,57,0,ALL matches
+Cricsheet,Australia tour of West Indies,2021,ODI,male,international,3,3,2021-07-20,2021-07-26,6,6,26,26,0,2,976,49,0,ALL matches
+Cricsheet,Australia tour of West Indies,2021,T20,male,international,5,5,2021-07-09,2021-07-16,10,10,33,33,0,2,1534,63,0,ALL matches
+Cricsheet,Australia tour of West Indies,2025,T20,male,international,5,5,2025-07-20,2025-07-28,10,10,30,30,0,2,1807,62,0,ALL matches
+Cricsheet,Australia tour of West Indies,2025,Test,male,international,3,3,2025-06-25,2025-07-12,12,12,27,27,0,2,2122,117,0,ALL matches
+Cricsheet,Australia tour of Zimbabwe,2026,ODI,male,international,3,3,2026-09-15,2026-09-20,6,6,26,26,0,2,1608,50,0,ALL matches
+Cricsheet,Austria tour of Cyprus,2026,T20,male,international,2,2,2026-03-14,2026-03-16,4,4,27,27,0,2,536,29,0,ALL matches
+Cricsheet,Austria tour of Germany,2026,T20,male,international,4,4,2026-05-01,2026-05-03,8,8,31,31,0,2,1537,49,0,ALL matches
+Cricsheet,Austria tour of Hungary,2026,T20,male,international,3,3,2026-06-27,2026-06-28,6,6,26,26,0,2,979,33,0,ALL matches
+Cricsheet,Austria tour of Netherlands,2023,T20,male,international,2,2,2023-06-29,2023-06-30,4,4,25,25,0,2,434,24,0,ALL matches
+Cricsheet,Austria tour of Romania,2025,T20,male,international,4,4,2025-10-18,2025-10-19,8,8,27,27,0,2,1256,59,0,ALL matches
+Cricsheet,BCA Kalahari Women's T20 International Tournament,2024,T20,female,international,12,12,2024-04-22,2024-04-26,24,24,55,55,0,4,1350,125,0,ALL matches
+Cricsheet,BCA Kalahari Women's T20 International Tournament,2025,T20,female,international,14,14,2025-04-26,2025-04-30,28,28,57,57,0,4,1568,139,0,ALL matches
+Cricsheet,BCA Kalahari Women's T20 International Tournament,2026,T20,female,international,23,23,2026-04-06,2026-04-11,46,46,87,87,0,6,2820,278,0,ALL matches
+Cricsheet,Bahrain Women tour of Oman,2025,T20,female,international,3,3,2025-05-02,2025-05-05,6,6,26,26,0,2,538,30,0,ALL matches
+Cricsheet,Bahrain Women tour of Qatar,2024,T20,female,international,4,4,2024-12-04,2024-12-08,8,8,27,27,0,2,881,30,0,ALL matches
+Cricsheet,Bahrain Women v Oman Women T20I Series,2026,T20,female,international,2,2,2026-05-29,2026-05-30,4,4,27,27,0,2,287,18,0,ALL matches
+Cricsheet,Bahrain tour of Bhutan,2025,T20,male,international,4,4,2025-12-09,2025-12-13,8,8,26,26,0,2,993,51,0,ALL matches
+Cricsheet,Bahrain tour of Indonesia,2025,T20,male,international,8,8,2025-02-19,2025-11-21,16,16,40,40,0,2,1767,83,0,ALL matches
+Cricsheet,Bahrain tour of Kenya,2026,T20,male,international,2,2,2026-07-31,2026-08-01,4,4,24,24,0,2,570,24,0,ALL matches
+Cricsheet,Bahrain tour of Malaysia,2026,T20,male,international,3,3,2026-03-07,2026-03-10,6,6,25,25,0,2,705,42,0,ALL matches
+Cricsheet,Bahrain tour of Oman,2022,T20,male,international,3,3,2022-08-13,2022-08-17,6,6,31,31,0,2,937,38,0,ALL matches
+Cricsheet,Bahrain tour of Qatar,2026,T20,male,international,4,4,2026-02-11,2026-02-15,8,8,26,26,0,2,1420,41,0,ALL matches
+Cricsheet,Bahrain tour of Singapore,2025,T20,male,international,4,4,2025-02-28,2025-03-04,8,8,27,27,0,2,896,39,0,ALL matches
+Cricsheet,Bahrain tour of Uganda,2024,T20,male,international,2,2,2024-10-28,2024-10-29,4,4,24,24,0,2,336,24,0,ALL matches
+Cricsheet,Bangladesh Premier League,2022,T20,male,club,32,32,2022-01-21,2022-02-18,64,64,110,110,0,6,9208,386,0,ALL matches
+Cricsheet,Bangladesh Premier League,2023,T20,male,club,46,46,2023-01-06,2023-02-16,92,92,161,161,0,7,13262,506,0,ALL matches
+Cricsheet,Bangladesh Premier League,2024,T20,male,club,49,49,2024-01-19,2024-12-31,98,98,228,183,0,10,14176,591,0,ALL matches
+Cricsheet,Bangladesh Premier League,2025,T20,male,club,48,48,2025-01-02,2025-12-29,96,96,218,171,0,11,14061,574,0,ALL matches
+Cricsheet,Bangladesh Premier League,2026,T20,male,club,28,28,2026-01-01,2026-01-23,58,58,118,118,0,6,7733,354,0,ALL matches
+Cricsheet,Bangladesh Women in Zimbabwe ODI Series,2021,ODI,female,international,1,1,2021-11-15,2021-11-15,2,2,22,22,0,2,126,12,0,ALL matches
+Cricsheet,Bangladesh Women tour of Australia,2026,ODI,female,international,3,3,2026-10-09,2026-10-14,6,6,26,26,0,2,1075,30,0,ALL matches
+Cricsheet,Bangladesh Women tour of Malaysia,2022,T20,female,international,2,2,2022-01-19,2022-01-23,4,4,33,33,0,3,298,25,0,ALL matches
+Cricsheet,Bangladesh Women tour of New Zealand,2022,ODI,female,international,3,3,2022-12-11,2022-12-17,5,5,26,26,0,2,603,14,0,ALL matches
+Cricsheet,Bangladesh Women tour of New Zealand,2022,T20,female,international,3,3,2022-12-02,2022-12-07,6,6,28,28,0,2,662,34,0,ALL matches
+Cricsheet,Bangladesh Women tour of South Africa,2023,ODI,female,international,3,3,2023-12-16,2023-12-23,6,6,23,23,0,2,1169,31,0,ALL matches
+Cricsheet,Bangladesh Women tour of South Africa,2023,T20,female,international,3,3,2023-12-03,2023-12-08,5,5,26,26,0,2,452,18,0,ALL matches
+Cricsheet,Bangladesh Women tour of Sri Lanka,2023,ODI,female,international,2,2,2023-04-29,2023-05-04,3,3,25,25,0,2,435,20,0,ALL matches
+Cricsheet,Bangladesh Women tour of Sri Lanka,2023,T20,female,international,3,3,2023-05-09,2023-05-12,6,6,26,26,0,2,715,32,0,ALL matches
+Cricsheet,Bangladesh Women tour of West Indies,2025,ODI,female,international,3,3,2025-01-19,2025-01-24,6,6,25,25,0,2,885,39,0,ALL matches
+Cricsheet,Bangladesh Women tour of West Indies,2025,T20,female,international,3,3,2025-01-27,2025-01-31,6,6,26,26,0,2,736,30,0,ALL matches
+Cricsheet,Bangladesh tour of Australia,2026,Test,male,international,2,2,2026-08-13,2026-08-22,7,7,24,24,0,2,1252,61,0,ALL matches
+Cricsheet,Bangladesh tour of India,2024,T20,male,international,3,3,2024-10-06,2024-10-12,6,6,26,26,0,2,1019,42,0,ALL matches
+Cricsheet,Bangladesh tour of India,2024,Test,male,international,2,2,2024-09-19,2024-09-27,8,8,24,24,0,2,1731,66,0,ALL matches
+Cricsheet,Bangladesh tour of New Zealand,2021,ODI,male,international,3,3,2021-03-20,2021-03-26,6,6,25,25,0,2,1192,36,0,ALL matches
+Cricsheet,Bangladesh tour of New Zealand,2021,T20,male,international,3,3,2021-03-28,2021-04-01,6,6,28,28,0,2,854,36,0,ALL matches
+Cricsheet,Bangladesh tour of New Zealand,2022,Test,male,international,2,2,2022-01-01,2022-01-09,7,7,25,25,0,2,1848,56,0,ALL matches
+Cricsheet,Bangladesh tour of New Zealand,2023,ODI,male,international,3,3,2023-12-17,2023-12-23,6,6,25,25,0,2,1165,35,0,ALL matches
+Cricsheet,Bangladesh tour of New Zealand,2023,T20,male,international,3,3,2023-12-27,2023-12-31,5,5,24,24,0,2,523,30,0,ALL matches
+Cricsheet,Bangladesh tour of Pakistan,2024,Test,male,international,2,2,2024-08-21,2024-08-30,8,8,25,25,0,2,1974,60,0,ALL matches
+Cricsheet,Bangladesh tour of Pakistan,2025,T20,male,international,3,3,2025-05-28,2025-06-01,6,6,26,26,0,2,1077,40,0,ALL matches
+Cricsheet,Bangladesh tour of South Africa,2022,ODI,male,international,3,3,2022-03-18,2022-03-23,6,6,26,26,0,2,1217,39,0,ALL matches
+Cricsheet,Bangladesh tour of South Africa,2022,Test,male,international,2,2,2022-03-31,2022-04-08,8,8,26,26,0,2,1770,72,0,ALL matches
+Cricsheet,Bangladesh tour of South Africa,2026,ODI,male,international,3,3,2026-12-01,2026-12-07,6,6,30,30,0,2,1562,42,0,ALL matches
+Cricsheet,Bangladesh tour of South Africa,2026,Test,male,international,2,2,2026-11-15,2026-11-23,7,7,27,27,0,2,1794,58,0,ALL matches
+Cricsheet,Bangladesh tour of Sri Lanka,2021,Test,male,international,1,1,2021-04-29,2021-04-29,4,4,22,22,0,2,1139,36,0,ALL matches
+Cricsheet,Bangladesh tour of Sri Lanka,2025,ODI,male,international,3,3,2025-07-02,2025-07-08,6,6,26,26,0,2,1307,54,0,ALL matches
+Cricsheet,Bangladesh tour of Sri Lanka,2025,T20,male,international,3,3,2025-07-10,2025-07-16,6,6,28,28,0,2,820,31,0,ALL matches
+Cricsheet,Bangladesh tour of Sri Lanka,2025,Test,male,international,2,2,2025-06-17,2025-06-25,7,7,26,26,0,2,2123,58,0,ALL matches
+Cricsheet,Bangladesh tour of United Arab Emirates,2022,T20,male,international,2,2,2022-09-25,2022-09-27,4,4,25,25,0,2,588,23,0,ALL matches
+Cricsheet,Bangladesh tour of United Arab Emirates,2025,T20,male,international,3,3,2025-05-17,2025-05-21,6,6,30,30,0,2,1031,42,0,ALL matches
+Cricsheet,Bangladesh tour of United States of America,2024,T20,male,international,3,3,2024-05-21,2024-05-25,6,6,29,29,0,2,743,33,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2022,ODI,male,international,3,3,2022-07-10,2022-07-16,6,6,27,27,0,2,830,37,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2022,T20,male,international,3,3,2022-07-02,2022-07-07,5,5,26,26,0,2,734,28,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2022,Test,male,international,2,2,2022-06-16,2022-06-24,8,8,25,25,0,2,1456,62,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2024,ODI,male,international,3,3,2024-12-08,2024-12-12,6,6,29,29,0,2,1613,33,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2024,T20,male,international,3,3,2024-12-15,2024-12-19,6,6,26,26,0,2,769,46,0,ALL matches
+Cricsheet,Bangladesh tour of West Indies,2024,Test,male,international,2,2,2024-11-22,2024-11-30,8,8,24,24,0,2,1670,76,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2021,ODI,male,international,3,3,2021-07-16,2021-07-20,6,6,27,27,0,2,1370,46,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2021,T20,male,international,3,3,2021-07-22,2021-07-25,6,6,27,27,0,2,938,34,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2021,Test,male,international,1,1,2021-07-07,2021-07-07,4,4,22,22,0,2,1214,31,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2022,ODI,male,international,3,3,2022-08-05,2022-08-10,6,6,32,32,0,2,1507,34,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2022,T20,male,international,3,3,2022-07-30,2022-08-02,6,6,29,29,0,2,898,34,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2026,ODI,male,international,3,3,2026-07-06,2026-07-11,6,6,28,28,0,2,1053,47,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2026,T20,male,international,3,3,2026-07-15,2026-07-19,6,6,26,26,0,2,884,41,0,ALL matches
+Cricsheet,Bangladesh tour of Zimbabwe,2026,Test,male,international,1,1,2026-06-28,2026-06-28,3,3,22,22,0,2,706,29,0,ALL matches
+Cricsheet,Belgium Women tour of Luxembourg,2026,T20,female,international,4,4,2026-08-22,2026-08-23,8,8,25,25,0,2,796,26,0,ALL matches
+Cricsheet,Belgium tour of Austria,2025,T20,male,international,4,4,2025-08-23,2025-08-24,8,8,29,29,0,2,1311,47,0,ALL matches
+Cricsheet,Belgium tour of Germany,2023,T20,male,international,2,2,2023-06-10,2023-06-11,4,4,27,27,0,2,602,25,0,ALL matches
+Cricsheet,Belgium tour of Malta,2021,T20,male,international,5,5,2021-07-08,2021-07-10,10,10,30,30,0,2,980,69,0,ALL matches
+Cricsheet,Bermuda tour of Argentina,2023,T20,male,international,2,2,2023-02-21,2023-02-22,4,4,25,25,0,2,457,22,0,ALL matches
+Cricsheet,Bermuda tour of Argentina,2024,T20,male,international,1,1,2024-12-02,2024-12-02,2,2,22,22,0,2,240,12,0,ALL matches
+Cricsheet,Bhutan Quadrangular T20I Series,2024,T20,male,international,9,9,2024-10-19,2024-10-24,18,18,53,53,0,4,1845,105,0,ALL matches
+Cricsheet,Big Bash League,2021,T20,male,club,67,67,2021-01-01,2021-12-31,134,134,182,175,0,8,20147,799,0,ALL matches
+Cricsheet,Big Bash League,2022,T20,male,club,56,56,2022-01-01,2022-12-31,112,112,199,185,0,8,16038,720,0,ALL matches
+Cricsheet,Big Bash League,2023,T20,male,club,57,57,2023-01-01,2023-12-31,112,112,182,164,0,8,16274,627,0,ALL matches
+Cricsheet,Big Bash League,2024,T20,male,club,39,39,2024-01-01,2024-12-31,78,78,163,155,0,8,11520,468,0,ALL matches
+Cricsheet,Big Bash League,2025,T20,male,club,42,42,2025-01-01,2025-12-31,83,83,180,168,0,8,12980,511,0,ALL matches
+Cricsheet,Big Bash League,2026,T20,male,club,27,27,2026-01-01,2026-01-25,53,53,124,124,0,8,7761,331,0,ALL matches
+Cricsheet,Bob Willis Trophy,2021,MDM,male,club,1,1,2021-09-28,2021-09-28,3,3,22,22,0,2,792,29,0,ALL matches
+Cricsheet,Brazil tour of Argentina,2025,T20,male,international,4,4,2025-11-28,2025-11-30,7,7,28,28,0,2,669,32,0,ALL matches
+Cricsheet,Budapest Cup,2025,T20,male,international,8,8,2025-07-25,2025-07-27,15,15,52,52,0,4,2077,95,0,ALL matches
+Cricsheet,Bulgaria Tri-Nation T20I Series,2025,T20,male,international,7,7,2025-07-10,2025-07-13,14,14,41,41,0,3,2682,78,0,ALL matches
+Cricsheet,Bulgaria Women tour of Estonia,2025,T20,female,international,2,2,2025-05-15,2025-05-15,4,4,23,23,0,2,175,24,0,ALL matches
+Cricsheet,Bulgaria Women tour of Greece,2024,T20,female,international,1,1,2024-10-26,2024-10-26,2,2,22,22,0,2,69,9,0,ALL matches
+Cricsheet,Bulgaria Women tour of Serbia,2024,T20,female,international,3,3,2024-10-12,2024-10-13,6,6,26,26,0,2,359,29,0,ALL matches
+Cricsheet,Bulgaria in Cyprus T20I Series,2025,T20,male,international,2,2,2025-11-03,2025-11-03,4,4,24,24,0,2,439,23,0,ALL matches
+Cricsheet,Bulgaria tour of Romania,2026,T20,male,international,4,4,2026-05-08,2026-05-10,8,8,29,29,0,2,1068,45,0,ALL matches
+Cricsheet,Bulgaria tour of Serbia,2022,T20,male,international,3,3,2022-07-08,2022-07-09,6,6,29,29,0,2,824,34,0,ALL matches
+Cricsheet,CG United Women's Super50,2022,ODM,female,club,8,8,2022-06-17,2022-06-25,16,16,77,77,0,6,1427,93,0,ALL matches
+Cricsheet,CSA Pro20,2026,T20,male,club,6,6,2026-09-25,2026-09-29,12,12,113,113,0,10,1781,55,0,ALL matches
+Cricsheet,CSA T20 Challenge,2021,T20,male,club,16,16,2021-02-19,2021-02-28,32,32,90,90,0,6,4150,192,0,ALL matches
+Cricsheet,CSA T20 Challenge,2022,T20,male,club,59,59,2022-02-07,2022-11-05,118,118,168,162,0,8,15504,654,0,ALL matches
+Cricsheet,CSA T20 Challenge,2024,T20,male,club,30,30,2024-03-08,2024-10-27,60,60,170,161,0,9,8618,364,0,ALL matches
+Cricsheet,CWC Challenge League,2022,ODM,male,international,43,43,2022-06-17,2022-12-13,86,86,203,202,0,12,15204,633,0,ALL matches
+Cricsheet,CWC Challenge League,2024,ODM,male,international,28,28,2024-09-25,2024-11-16,55,55,156,156,0,12,9800,393,0,ALL matches
+Cricsheet,CWC Challenge League,2025,ODM,male,international,28,28,2025-02-06,2025-08-31,55,55,156,156,0,12,8955,370,0,ALL matches
+Cricsheet,CWC Challenge League,2026,ODM,male,international,28,28,2026-08-08,2026-10-31,56,56,156,156,0,12,9700,425,0,ALL matches
+Cricsheet,Cambodia Women tour of Singapore,2025,T20,female,international,3,3,2025-08-13,2025-08-16,6,6,25,25,0,2,468,36,0,ALL matches
+Cricsheet,Cambodia tour of Indonesia,2023,T20,male,international,6,6,2023-11-20,2023-11-23,11,11,26,26,0,2,1411,51,0,ALL matches
+Cricsheet,Cambodia tour of Indonesia,2025,T20,male,international,17,17,2025-06-11,2025-12-29,34,34,45,45,0,2,3657,164,0,ALL matches
+Cricsheet,Canada T20 Tri-Series,2024,T20,male,international,6,6,2024-09-28,2024-10-03,12,12,42,42,0,3,1367,83,0,ALL matches
+Cricsheet,Canada Women tour of Argentina,2026,T20,female,international,7,7,2026-07-29,2026-08-02,13,13,29,29,0,2,825,68,0,ALL matches
+Cricsheet,Canada Women tour of Tanzania,2025,T20,female,international,3,3,2025-11-04,2025-11-05,5,5,25,25,0,2,379,29,0,ALL matches
+Cricsheet,Canada Women tour of Uganda,2025,T20,female,international,5,5,2025-10-20,2025-10-26,10,10,27,27,0,2,798,56,0,ALL matches
+Cricsheet,Canada tour of Namibia,2025,T20,male,international,3,3,2025-03-19,2025-03-23,6,6,28,28,0,2,616,31,0,ALL matches
+Cricsheet,Canada tour of Nepal,2024,ODI,male,international,3,3,2024-02-08,2024-02-12,6,6,29,29,0,2,1397,41,0,ALL matches
+Cricsheet,Canada tour of United States of America,2024,T20,male,international,4,4,2024-04-07,2024-04-13,8,8,29,29,0,2,1271,47,0,ALL matches
+Cricsheet,Capricorn Women's Tri-Series,2022,T20,female,international,10,10,2022-04-20,2022-04-26,20,20,43,43,0,3,1618,109,0,ALL matches
+Cricsheet,Caribbean Premier League,2021,T20,male,club,33,33,2021-08-26,2021-09-15,68,68,99,99,0,6,9313,417,0,ALL matches
+Cricsheet,Caribbean Premier League,2022,T20,male,club,31,31,2022-08-31,2022-09-30,62,62,102,102,0,6,8532,391,0,ALL matches
+Cricsheet,Caribbean Premier League,2023,T20,male,club,32,32,2023-08-16,2023-09-24,62,62,108,108,0,6,8995,362,0,ALL matches
+Cricsheet,Caribbean Premier League,2024,T20,male,club,34,34,2024-08-29,2024-10-06,68,68,105,105,0,6,10251,407,0,ALL matches
+Cricsheet,Caribbean Premier League,2025,T20,male,club,32,32,2025-08-14,2025-09-21,64,64,98,98,0,6,9906,380,0,ALL matches
+Cricsheet,Caribbean Premier League,2026,T20,male,club,38,38,2026-08-07,2026-09-20,76,76,125,125,0,7,10857,443,0,ALL matches
+Cricsheet,Central American Cricket Championships,2024,T20,male,international,4,4,2024-04-12,2024-04-14,8,8,28,28,0,2,607,64,0,ALL matches
+Cricsheet,Central American Cricket Championships,2025,T20,male,international,7,7,2025-04-17,2025-04-20,14,14,54,54,0,4,1262,78,0,ALL matches
+Cricsheet,Central American Cricket Championships,2026,T20,male,international,6,6,2026-04-02,2026-04-05,12,12,43,43,0,3,1116,70,0,ALL matches
+Cricsheet,Central Europe Cup,2021,T20,male,international,5,5,2021-05-21,2021-05-23,10,10,39,39,0,3,1379,44,0,ALL matches
+Cricsheet,Central Europe Cup,2022,T20,male,international,6,6,2022-07-08,2022-07-10,12,12,42,42,0,3,1554,58,0,ALL matches
+Cricsheet,Central Europe Cup,2025,T20,male,international,6,6,2025-06-08,2025-06-10,12,12,42,42,0,3,1522,67,0,ALL matches
+Cricsheet,Central Europe Cup,2026,T20,male,international,4,4,2026-06-26,2026-06-28,8,8,41,41,0,3,1335,47,0,ALL matches
+Cricsheet,Charlotte Edwards Cup,2021,T20,female,club,26,26,2021-06-26,2021-09-05,52,52,127,127,0,8,5799,293,0,ALL matches
+Cricsheet,Charlotte Edwards Cup,2022,T20,female,club,26,26,2022-05-14,2022-06-11,52,52,115,115,0,8,6384,301,0,ALL matches
+Cricsheet,Charlotte Edwards Cup,2023,T20,female,club,30,30,2023-05-18,2023-06-10,60,60,119,119,0,8,7893,363,0,ALL matches
+Cricsheet,Charlotte Edwards Cup,2024,T20,female,club,42,42,2024-05-18,2024-06-22,83,83,126,126,0,8,9892,494,0,ALL matches
+Cricsheet,Chile Women tour of Argentina,2023,T20,female,international,2,2,2023-10-14,2023-10-15,4,4,26,26,0,2,525,25,0,ALL matches
+Cricsheet,Chile Women tour of Costa Rica,2026,T20,female,international,2,2,2026-04-25,2026-04-26,4,4,23,23,0,2,148,18,0,ALL matches
+Cricsheet,Commonwealth Games Women's Cricket Competition,2022,T20,female,international,16,16,2022-07-29,2022-08-07,32,32,103,103,0,8,3635,163,0,ALL matches
+Cricsheet,Commonwealth Games Women's Cricket Competition Qualifiers,2022,T20,female,international,3,3,2022-01-18,2022-01-24,6,6,45,45,0,4,571,27,0,ALL matches
+Cricsheet,Continental Cup,2021,T20,male,international,9,9,2021-09-02,2021-09-05,18,18,79,79,0,6,2629,113,0,ALL matches
+Cricsheet,Continental Cup,2023,T20,male,international,5,5,2023-08-18,2023-08-20,10,10,30,30,0,2,1428,61,0,ALL matches
+Cricsheet,Continental Cup,2024,IT20,male,international,1,1,2024-05-26,2024-05-26,2,2,22,22,0,2,259,8,0,ALL matches
+Cricsheet,Continental Cup,2024,T20,male,international,4,4,2024-05-24,2024-05-26,8,8,39,39,0,3,1023,51,0,ALL matches
+Cricsheet,Continental Cup,2025,T20,male,international,8,8,2025-06-26,2025-06-29,16,16,72,72,0,6,2086,105,0,ALL matches
+Cricsheet,Continental Cup,2026,T20,male,international,9,9,2026-06-19,2026-06-21,18,18,53,53,0,4,2910,109,0,ALL matches
+Cricsheet,Cook Islands tour of Japan,2025,T20,male,international,2,2,2025-05-13,2025-05-14,4,4,28,28,0,2,402,32,0,ALL matches
+Cricsheet,Costa Rica Women tour of Mexico,2024,T20,female,international,3,3,2024-11-16,2024-11-17,8,8,26,26,0,2,286,42,0,ALL matches
+Cricsheet,Costa Rica tour of Falkland Islands,2026,T20,male,international,6,6,2026-11-15,2026-11-18,12,12,27,27,0,2,1419,46,0,ALL matches
+Cricsheet,County Championship,2021,MDM,male,club,123,123,2021-04-08,2021-09-21,422,421,382,372,0,18,96734,3519,0,ALL matches
+Cricsheet,County Championship,2022,MDM,male,club,126,126,2022-04-07,2022-09-26,445,445,392,376,0,18,120539,3672,0,ALL matches
+Cricsheet,County Championship,2023,MDM,male,club,125,125,2023-04-06,2023-09-26,441,441,385,371,0,18,111730,3610,0,ALL matches
+Cricsheet,County Championship,2024,MDM,male,club,124,124,2024-04-05,2024-09-26,416,414,387,374,0,18,113796,3435,0,ALL matches
+Cricsheet,County Championship,2025,MDM,male,club,126,126,2025-04-04,2025-09-24,442,442,401,391,0,18,121304,3680,0,ALL matches
+Cricsheet,County Championship,2026,MDM,male,club,126,126,2026-04-03,2026-09-24,457,456,382,372,0,18,111949,3957,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2021,ODM,male,club,11,11,2021-05-01,2021-06-30,22,22,58,58,0,4,4626,141,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2022,ODM,male,club,10,10,2022-05-03,2022-07-04,19,19,61,61,0,4,3551,135,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2023,ODM,male,club,12,12,2023-05-15,2023-09-07,24,24,75,73,0,4,5185,185,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2024,ODM,male,club,11,11,2024-05-09,2024-09-11,22,22,83,79,0,4,3561,169,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2025,ODM,male,club,11,11,2025-05-07,2025-08-27,22,22,57,57,0,4,5182,153,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Limited Over Cup,2026,ODM,male,club,7,7,2026-06-30,2026-07-23,14,14,43,43,0,3,3764,99,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2021,T20,male,club,15,15,2021-06-18,2021-09-19,30,30,61,61,0,4,3999,182,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2022,T20,male,club,14,14,2022-05-27,2022-07-29,28,28,56,56,0,4,4241,180,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2023,T20,male,club,11,11,2023-06-06,2023-08-03,21,21,68,68,0,4,2848,132,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2024,T20,male,club,17,17,2024-05-01,2024-09-10,33,33,86,81,0,4,4354,195,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2025,T20,male,club,22,22,2025-06-17,2025-07-10,44,44,69,69,0,4,6420,282,0,ALL matches
+Cricsheet,Cricket Ireland Inter-Provincial Twenty20 Trophy,2026,T20,male,club,7,7,2026-06-02,2026-07-29,13,13,50,50,0,3,1976,80,0,ALL matches
+Cricsheet,Croatia Women tour of Malta,2025,T20,female,international,2,2,2025-05-05,2025-05-05,4,4,24,24,0,2,306,19,0,ALL matches
+Cricsheet,Croatia tour of Hungary,2023,T20,male,international,2,2,2023-08-05,2023-08-06,4,4,24,24,0,2,378,29,0,ALL matches
+Cricsheet,Croatia tour of Spain,2025,T20,male,international,5,5,2025-12-05,2025-12-07,10,10,27,27,0,2,983,52,0,ALL matches
+Cricsheet,Cyprus T20 Tri-Series,2021,T20,male,international,5,5,2021-10-06,2021-10-08,10,10,41,41,0,3,1069,56,0,ALL matches
+Cricsheet,Cyprus T20 Tri-Series,2025,T20,male,international,6,6,2025-10-31,2025-11-02,12,12,40,40,0,3,1498,74,0,ALL matches
+Cricsheet,Cyprus Women tour of Czech Republic,2025,T20,female,international,5,5,2025-05-02,2025-05-04,10,10,31,31,0,2,611,45,0,ALL matches
+Cricsheet,Cyprus Women tour of Serbia,2024,T20,female,international,2,2,2024-09-14,2024-09-14,4,4,23,23,0,2,212,20,0,ALL matches
+Cricsheet,Cyprus tour of Croatia,2025,T20,male,international,4,4,2025-08-07,2025-08-08,8,8,25,25,0,2,1087,49,0,ALL matches
+Cricsheet,Czech Republic Women tour of Estonia,2025,T20,female,international,3,3,2025-09-06,2025-09-07,6,6,25,25,0,2,307,39,0,ALL matches
+Cricsheet,Czech Republic Women's T20I Tri-Series,2026,T20,female,international,8,8,2026-09-04,2026-09-06,16,16,42,42,0,3,1276,87,0,ALL matches
+Cricsheet,Czech Republic tour of Romania,2025,T20,male,international,4,4,2025-08-21,2025-08-22,8,8,27,27,0,2,1151,50,0,ALL matches
+Cricsheet,Denmark Women tour of Greece,2026,T20,female,international,4,4,2026-05-09,2026-05-10,8,8,26,26,0,2,646,38,0,ALL matches
+Cricsheet,Denmark Women tour of Oman,2026,T20,female,international,4,4,2026-02-03,2026-02-07,8,8,29,29,0,2,950,39,0,ALL matches
+Cricsheet,Desert Cup T20I Series,2022,T20,male,international,14,14,2022-11-14,2022-11-21,28,28,60,60,0,4,3914,152,0,ALL matches
+Cricsheet,ECA Men's European Cup,2026,T20,male,international,13,13,2026-07-25,2026-07-30,26,26,71,71,0,5,2955,154,0,ALL matches
+Cricsheet,ECA Women's European Cup,2026,T20,female,international,8,8,2026-10-15,2026-10-18,16,16,52,52,0,4,939,75,0,ALL matches
+Cricsheet,ECB Women's One-Day Cup,2025,ODM,female,club,56,56,2025-04-23,2025-09-21,109,109,147,147,0,8,23423,745,0,ALL matches
+Cricsheet,ECB Women's One-Day Cup,2026,ODM,female,club,74,74,2026-04-11,2026-09-19,147,147,187,182,0,9,31183,1043,0,ALL matches
+Cricsheet,East Africa Cup,2023,T20,male,international,17,17,2023-08-20,2023-08-31,34,34,44,44,0,3,4504,229,0,ALL matches
+Cricsheet,East Asia Cup,2024,T20,male,international,7,7,2024-02-14,2024-02-17,14,14,42,42,0,3,1770,87,0,ALL matches
+Cricsheet,England Women tour of India,2023,T20,female,international,3,3,2023-12-06,2023-12-10,6,6,28,28,0,2,701,43,0,ALL matches
+Cricsheet,England Women tour of India,2023,Test,female,international,1,1,2023-12-14,2023-12-14,4,4,22,22,0,2,824,34,0,ALL matches
+Cricsheet,England Women tour of Ireland,2024,ODI,female,international,3,3,2024-09-07,2024-09-11,6,6,25,25,0,2,1006,47,0,ALL matches
+Cricsheet,England Women tour of Ireland,2024,T20,female,international,2,2,2024-09-14,2024-09-15,4,4,24,24,0,2,574,27,0,ALL matches
+Cricsheet,England Women tour of New Zealand,2021,ODI,female,international,3,3,2021-02-23,2021-02-28,6,6,26,26,0,2,1133,34,0,ALL matches
+Cricsheet,England Women tour of New Zealand,2021,T20,female,international,3,3,2021-03-03,2021-03-07,6,6,25,25,0,2,629,41,0,ALL matches
+Cricsheet,England Women tour of New Zealand,2024,ODI,female,international,3,3,2024-04-01,2024-04-07,6,6,26,26,0,2,1177,44,0,ALL matches
+Cricsheet,England Women tour of New Zealand,2024,T20,female,international,5,5,2024-03-19,2024-03-29,10,10,31,31,0,2,1400,50,0,ALL matches
+Cricsheet,England Women tour of South Africa,2024,ODI,female,international,3,3,2024-12-04,2024-12-11,6,6,28,28,0,2,955,38,0,ALL matches
+Cricsheet,England Women tour of South Africa,2024,T20,female,international,3,3,2024-11-24,2024-11-30,6,6,26,26,0,2,833,30,0,ALL matches
+Cricsheet,England Women tour of South Africa,2024,Test,female,international,1,1,2024-12-15,2024-12-15,4,4,22,22,0,2,909,35,0,ALL matches
+Cricsheet,England Women tour of West Indies,2022,ODI,female,international,3,3,2022-12-04,2022-12-09,6,6,28,28,0,2,1093,54,0,ALL matches
+Cricsheet,England Women tour of West Indies,2022,T20,female,international,5,5,2022-12-11,2022-12-22,10,10,30,30,0,2,975,60,0,ALL matches
+Cricsheet,England tour of Australia,2022,ODI,male,international,3,3,2022-11-17,2022-11-22,6,6,29,29,0,2,1492,45,0,ALL matches
+Cricsheet,England tour of Australia,2022,T20,male,international,3,3,2022-10-09,2022-10-14,6,6,30,30,0,2,844,32,0,ALL matches
+Cricsheet,England tour of Australia,2026,ODI,male,international,3,3,2026-11-13,2026-11-18,6,6,26,26,0,2,1338,48,0,ALL matches
+Cricsheet,England tour of Australia,2026,T20,male,international,5,5,2026-11-21,2026-12-02,10,10,28,28,0,2,1555,66,0,ALL matches
+Cricsheet,England tour of Bangladesh,2023,ODI,male,international,3,3,2023-03-01,2023-03-06,6,6,26,26,0,2,1318,52,0,ALL matches
+Cricsheet,England tour of Bangladesh,2023,T20,male,international,3,3,2023-03-09,2023-03-14,6,6,25,25,0,2,801,31,0,ALL matches
+Cricsheet,England tour of India,2021,ODI,male,international,3,3,2021-03-23,2021-03-28,6,6,27,27,0,2,1822,42,0,ALL matches
+Cricsheet,England tour of India,2021,T20,male,international,4,4,2021-03-14,2021-03-20,8,8,26,26,0,2,1338,41,0,ALL matches
+Cricsheet,England tour of India,2021,Test,male,international,4,4,2021-02-05,2021-03-04,15,15,31,31,0,2,3121,138,0,ALL matches
+Cricsheet,England tour of India,2024,Test,male,international,5,5,2024-01-25,2024-03-07,19,19,32,32,0,2,5486,173,0,ALL matches
+Cricsheet,England tour of India,2025,ODI,male,international,3,3,2025-02-06,2025-02-12,6,6,30,30,0,2,1615,46,0,ALL matches
+Cricsheet,England tour of India,2025,T20,male,international,5,5,2025-01-22,2025-02-02,10,10,30,30,0,2,1525,81,0,ALL matches
+Cricsheet,England tour of Ireland,2025,T20,male,international,2,2,2025-09-17,2025-09-21,4,4,26,26,0,2,667,21,0,ALL matches
+Cricsheet,England tour of Netherlands,2022,ODI,male,international,3,3,2022-06-17,2022-06-22,6,6,29,29,0,2,1641,35,0,ALL matches
+Cricsheet,England tour of New Zealand,2023,Test,male,international,2,2,2023-02-16,2023-02-24,8,8,24,24,0,2,2437,75,0,ALL matches
+Cricsheet,England tour of New Zealand,2024,Test,male,international,3,3,2024-11-28,2024-12-14,12,12,25,25,0,2,3263,106,0,ALL matches
+Cricsheet,England tour of New Zealand,2025,ODI,male,international,3,3,2025-10-26,2025-11-01,6,6,25,25,0,2,1175,46,0,ALL matches
+Cricsheet,England tour of New Zealand,2025,T20,male,international,3,3,2025-10-18,2025-10-23,4,4,23,23,0,2,562,21,0,ALL matches
+Cricsheet,England tour of Pakistan,2022,T20,male,international,7,7,2022-09-20,2022-10-02,14,14,34,34,0,2,2302,71,0,ALL matches
+Cricsheet,England tour of Pakistan,2022,Test,male,international,3,3,2022-12-01,2022-12-17,12,12,31,31,0,2,3794,105,0,ALL matches
+Cricsheet,England tour of Pakistan,2024,Test,male,international,3,3,2024-10-07,2024-10-24,11,11,29,29,0,2,3268,97,0,ALL matches
+Cricsheet,England tour of South Africa,2023,ODI,male,international,3,3,2023-01-27,2023-02-01,6,6,28,28,0,2,1809,46,0,ALL matches
+Cricsheet,England tour of Sri Lanka,2021,Test,male,international,2,2,2021-01-14,2021-01-22,8,8,26,26,0,2,1940,63,0,ALL matches
+Cricsheet,England tour of Sri Lanka,2026,ODI,male,international,3,3,2026-01-22,2026-01-27,6,6,24,24,0,2,1561,42,0,ALL matches
+Cricsheet,England tour of Sri Lanka,2026,T20,male,international,3,3,2026-01-30,2026-02-03,6,6,28,28,0,2,811,42,0,ALL matches
+Cricsheet,England tour of West Indies,2022,T20,male,international,5,5,2022-01-22,2022-01-30,10,10,30,30,0,2,1573,63,0,ALL matches
+Cricsheet,England tour of West Indies,2022,Test,male,international,3,3,2022-03-08,2022-03-24,12,12,25,25,0,2,2898,88,0,ALL matches
+Cricsheet,England tour of West Indies,2023,ODI,male,international,3,3,2023-12-03,2023-12-09,6,6,24,24,0,2,1406,42,0,ALL matches
+Cricsheet,England tour of West Indies,2023,T20,male,international,5,5,2023-12-12,2023-12-21,10,10,30,30,0,2,1776,67,0,ALL matches
+Cricsheet,England tour of West Indies,2024,ODI,male,international,3,3,2024-10-31,2024-11-06,6,6,26,26,0,2,1484,33,0,ALL matches
+Cricsheet,England tour of West Indies,2024,T20,male,international,5,5,2024-11-09,2024-11-17,9,9,31,31,0,2,1361,44,0,ALL matches
+Cricsheet,Estonia Women tour of Cyprus,2024,T20,female,international,3,3,2024-06-17,2024-06-19,6,6,24,24,0,2,378,26,0,ALL matches
+Cricsheet,Estonia Women tour of Gibraltar,2024,T20,female,international,3,3,2024-04-20,2024-04-21,6,6,28,28,0,2,354,38,0,ALL matches
+Cricsheet,Estonia tour of Cyprus,2021,T20,male,international,2,2,2021-10-05,2021-10-05,4,4,29,29,0,2,418,21,0,ALL matches
+Cricsheet,Estonia tour of Cyprus,2024,T20,male,international,6,6,2024-06-17,2024-06-19,12,12,29,29,0,2,1803,76,0,ALL matches
+Cricsheet,Estonia tour of Gibraltar,2023,T20,male,international,2,2,2023-09-30,2023-09-30,4,4,23,23,0,2,577,21,0,ALL matches
+Cricsheet,Estonia tour of Malta,2025,T20,male,international,3,3,2025-05-06,2025-05-07,6,6,25,25,0,2,1064,43,0,ALL matches
+Cricsheet,Eswatini T20 Tri-Series,2026,T20,male,international,8,8,2026-06-02,2026-06-07,16,16,42,41,0,3,2504,89,0,ALL matches
+Cricsheet,European T20 Premier League,2026,T20,male,club,31,31,2026-08-26,2026-09-20,62,62,95,95,0,6,8630,363,0,ALL matches
+Cricsheet,FairBreak Invitational Tournament,2022,T20,female,club,19,19,2022-05-04,2022-05-15,38,38,90,90,0,6,5039,166,0,ALL matches
+Cricsheet,FairBreak Invitational Tournament,2023,T20,female,club,20,20,2023-04-03,2023-04-16,39,39,89,89,0,6,4665,221,0,ALL matches
+Cricsheet,Finland Women tour of Estonia,2026,T20,female,international,2,2,2026-07-25,2026-07-25,4,4,24,24,0,2,174,19,0,ALL matches
+Cricsheet,Finland Women's T20I Tri-Series,2025,T20,female,international,5,5,2025-07-19,2025-07-20,10,10,37,37,0,3,683,46,0,ALL matches
+Cricsheet,Finland tour of Cyprus,2026,T20,male,international,4,4,2026-05-08,2026-05-09,8,8,28,28,0,2,907,53,0,ALL matches
+Cricsheet,Finland tour of Denmark,2022,T20,male,international,3,3,2022-05-07,2022-05-08,6,6,27,27,0,2,713,38,0,ALL matches
+Cricsheet,Finland tour of Denmark,2025,T20,male,international,1,1,2025-06-15,2025-06-15,2,2,22,22,0,2,277,16,0,ALL matches
+Cricsheet,Finland tour of Estonia,2025,T20,male,international,2,2,2025-07-26,2025-07-27,4,4,24,24,0,2,401,29,0,ALL matches
+Cricsheet,France Women tour of Germany,2021,T20,female,international,3,3,2021-07-08,2021-07-09,6,6,27,27,0,2,337,29,0,ALL matches
+Cricsheet,GCC Women's Twenty20 Championship Cup,2022,T20,female,international,14,14,2022-03-20,2022-03-26,28,28,81,81,0,6,2636,130,0,ALL matches
+Cricsheet,GCC Women's Twenty20 Championship Cup,2025,T20,female,international,16,16,2025-12-12,2025-12-19,32,32,80,80,0,6,2583,148,0,ALL matches
+Cricsheet,Gelephu Men's T20I Series,2026,T20,male,international,5,5,2026-12-04,2026-12-08,10,10,45,45,0,4,884,57,0,ALL matches
+Cricsheet,Germany T20 Tri-Series,2021,T20,male,international,7,7,2021-08-05,2021-08-08,14,14,44,44,0,3,1542,84,0,ALL matches
+Cricsheet,Germany T20 Tri-Series,2022,T20,male,international,6,6,2022-06-09,2022-06-11,12,12,42,42,0,3,1346,89,0,ALL matches
+Cricsheet,Germany Women tour of Greece,2025,T20,female,international,4,4,2025-05-10,2025-05-11,8,8,26,26,0,2,703,41,0,ALL matches
+Cricsheet,Germany Women's T20I Tri-Series,2024,T20,female,international,6,6,2024-07-26,2024-07-28,12,12,40,40,0,3,990,55,0,ALL matches
+Cricsheet,Germany tour of Denmark,2026,T20,male,international,4,4,2026-06-18,2026-06-20,8,8,29,29,0,2,1144,53,0,ALL matches
+Cricsheet,Germany tour of Finland,2026,T20,male,international,1,1,2026-08-11,2026-08-11,2,2,22,22,0,2,211,13,0,ALL matches
+Cricsheet,Germany tour of Netherlands,2023,T20,male,international,3,3,2023-08-14,2023-08-15,6,6,24,24,0,2,801,32,0,ALL matches
+Cricsheet,Germany tour of Spain,2021,T20,male,international,3,3,2021-09-10,2021-09-11,6,6,26,26,0,2,670,39,0,ALL matches
+Cricsheet,Ghana tour of Rwanda,2021,T20,male,international,4,4,2021-08-18,2021-08-21,8,8,26,26,0,2,927,43,0,ALL matches
+Cricsheet,Gibraltar Tri-Nation T20I Series,2023,T20,male,international,9,9,2023-05-04,2023-05-07,18,18,43,43,0,3,2205,111,0,ALL matches
+Cricsheet,Gibraltar tour of Malta,2026,T20,male,international,6,6,2026-05-07,2026-05-09,14,14,32,32,0,2,1921,63,0,ALL matches
+Cricsheet,Gibraltar tour of Portugal,2023,T20,male,international,3,3,2023-04-10,2023-04-11,6,6,26,26,0,2,811,33,0,ALL matches
+Cricsheet,Greece Women tour of Cyprus,2026,T20,female,international,6,6,2026-04-03,2026-04-05,11,11,29,29,0,2,555,60,0,ALL matches
+Cricsheet,Guernsey Women tour of Jersey,2026,T20,female,international,2,2,2026-06-14,2026-06-14,4,4,25,25,0,2,431,27,0,ALL matches
+Cricsheet,Gulf Cricket T20I Championship,2023,T20,male,international,10,10,2023-09-15,2023-09-23,20,20,79,79,0,6,2564,120,0,ALL matches
+Cricsheet,Gulf T20I Championship,2024,T20,male,international,16,16,2024-12-13,2024-12-21,32,32,80,80,0,6,4302,200,0,ALL matches
+Cricsheet,Hong Kong Men's T20I Series,2024,T20,male,international,1,1,2024-03-12,2024-03-12,2,2,22,22,0,2,225,8,0,ALL matches
+Cricsheet,Hong Kong Women tour of Netherlands,2024,T20,female,international,4,4,2024-06-17,2024-06-19,8,8,26,26,0,2,878,37,0,ALL matches
+Cricsheet,Hong Kong Women tour of United Arab Emirates,2022,T20,female,international,4,4,2022-04-27,2022-04-30,8,8,28,28,0,2,701,39,0,ALL matches
+Cricsheet,Hong Kong Women's T20I Tri-Series,2026,T20,female,international,7,7,2026-05-07,2026-05-11,16,16,41,41,0,3,1255,76,0,ALL matches
+Cricsheet,Hong Kong in Qatar T20I Series,2025,T20,male,international,2,2,2025-11-12,2025-11-13,4,4,24,24,0,2,436,33,0,ALL matches
+Cricsheet,Hong Kong tour of Japan,2026,T20,male,international,1,1,2026-09-19,2026-09-19,2,2,22,22,0,2,179,13,0,ALL matches
+Cricsheet,Hong Kong tour of Qatar,2024,T20,male,international,3,3,2024-02-27,2024-03-01,8,8,27,27,0,2,934,40,0,ALL matches
+Cricsheet,Hungary tour of Czech Republic,2023,T20,male,international,2,2,2023-06-11,2023-06-11,6,6,26,26,0,2,552,29,0,ALL matches
+Cricsheet,ICC Champions Trophy,2025,ODI,male,international,10,10,2025-02-19,2025-03-09,20,20,88,88,0,7,5003,140,0,ALL matches
+Cricsheet,ICC Cricket World Cup,2023,ODI,male,international,39,39,2023-10-05,2023-11-19,78,78,137,137,0,9,19375,579,0,ALL matches
+Cricsheet,ICC Cricket World Cup Qualifier,2023,ODI,male,international,34,34,2023-06-18,2023-07-09,70,70,147,147,0,10,15715,484,0,ALL matches
+Cricsheet,ICC Cricket World Cup Qualifier Play-off,2023,ODI,male,international,13,13,2023-03-26,2023-04-05,26,26,77,77,0,6,5530,198,0,ALL matches
+Cricsheet,ICC Cricket World Cup Qualifier Play-off,2026,ODI,male,international,8,8,2026-12-04,2026-12-07,16,16,99,99,0,8,2619,116,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2021,ODI,male,international,11,11,2021-09-13,2021-11-26,21,21,78,78,0,6,3835,146,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2022,ODI,male,international,62,62,2022-02-05,2022-12-08,124,124,134,134,0,7,24287,903,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2023,ODI,male,international,19,19,2023-02-14,2023-03-16,38,38,75,75,0,5,7108,288,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2024,ODI,male,international,45,45,2024-02-15,2024-11-11,89,89,164,164,0,8,16086,627,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2024,ODM,male,international,1,1,2024-10-27,2024-10-27,2,2,22,22,0,2,557,16,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2025,ODI,male,international,39,39,2025-02-08,2025-11-05,82,82,144,144,0,8,16032,602,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup League 2,2026,ODI,male,international,50,50,2026-04-04,2026-11-04,97,97,164,164,0,8,20610,695,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup Super League,2021,ODI,male,international,2,2,2021-01-20,2021-01-22,4,4,23,23,0,2,506,26,0,ALL matches
+Cricsheet,ICC Men's Cricket World Cup Super League,2023,ODI,male,international,2,2,2023-05-12,2023-05-14,4,4,26,26,0,2,1111,31,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup,2021,T20,male,international,40,40,2021-10-17,2021-11-14,80,80,198,198,0,15,10134,433,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup,2022,T20,male,international,39,39,2022-10-16,2022-11-13,78,78,199,199,0,15,10367,477,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup,2024,T20,male,international,44,44,2024-06-01,2024-06-29,91,91,246,246,0,19,10400,529,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup,2026,T20,male,international,49,49,2026-02-07,2026-03-08,98,98,267,267,0,19,15510,613,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Africa Region Final,2025,T20,male,international,20,20,2025-09-26,2025-10-04,40,40,113,113,0,8,5137,232,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Africa Region Qualifier,2021,T20,male,international,12,12,2021-11-17,2021-11-20,24,24,54,54,0,4,2729,136,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Africa Region Qualifier,2023,T20,male,international,21,21,2023-11-22,2023-11-30,41,41,100,100,0,7,4632,217,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Africa Sub Regional Qualifier B,2026,T20,male,international,12,12,2026-03-24,2026-03-28,24,24,78,78,0,6,2256,147,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Africa Sub Regional Qualifier C,2026,T20,male,international,15,15,2026-10-20,2026-10-25,30,30,82,82,0,6,2858,189,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Americas Region Final,2023,T20,male,international,9,9,2023-09-30,2023-10-07,18,18,53,53,0,4,2004,122,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Americas Region Final,2025,T20,male,international,11,11,2025-06-15,2025-06-22,22,22,58,58,0,4,2256,102,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Americas Region Qualifier,2021,T20,male,international,14,14,2021-11-07,2021-11-14,30,30,94,94,0,7,3204,161,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Americas Region Qualifier,2023,T20,male,international,10,10,2023-02-25,2023-03-04,20,20,64,64,0,5,2200,132,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia & EAP Qualifier,2025,T20,male,international,21,21,2025-10-08,2025-10-17,42,42,123,123,0,9,5355,244,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia A Qualifier,2021,T20,male,international,7,7,2021-10-23,2021-10-29,14,14,62,62,0,5,1540,92,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia B Qualifier,2023,T20,male,international,10,10,2023-07-26,2023-08-01,20,20,63,63,0,5,1530,128,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia Qualifier A,2024,T20,male,international,21,21,2024-08-30,2024-09-09,42,42,99,99,0,7,3807,237,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia Qualifier B,2024,T20,male,international,21,21,2024-11-19,2024-11-28,42,42,94,94,0,7,5676,242,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Asia Qualifier Final,2023,T20,male,international,11,11,2023-10-31,2023-11-05,24,24,99,99,0,8,3046,146,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Qualifier,2023,T20,male,international,11,11,2023-07-22,2023-07-29,22,22,60,60,0,4,2379,134,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Qualifier,2026,T20,male,international,21,21,2026-05-08,2026-05-18,42,42,116,116,0,9,4262,255,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Region Qualifier A,2022,T20,male,international,10,10,2022-09-10,2022-09-15,20,20,54,54,0,4,2586,127,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Region Qualifier A,2024,T20,male,international,12,12,2024-08-17,2024-08-24,24,24,55,55,0,4,3099,146,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Region Qualifier B,2022,T20,male,international,5,5,2022-10-15,2022-10-18,10,10,39,39,0,3,1105,68,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup East Asia-Pacific Region Qualifier B,2024,T20,male,international,12,12,2024-09-28,2024-10-05,24,24,55,55,0,4,2365,152,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Europe Region Final,2025,T20,male,international,8,8,2025-07-05,2025-07-11,16,16,61,61,0,5,2176,85,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Europe Region Qualifier,2021,T20,male,international,12,12,2021-10-15,2021-10-21,24,24,54,54,0,4,2506,147,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Europe Region Qualifier,2023,T20,male,international,19,19,2023-07-20,2023-07-28,38,38,95,95,0,7,4998,245,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Qualifier,2022,T20,male,international,19,19,2022-07-11,2022-07-17,38,38,107,107,0,8,4928,242,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Qualifier A,2022,T20,male,international,16,16,2022-02-19,2022-02-24,32,32,112,112,0,8,3950,174,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier,2021,T20,male,international,24,24,2021-10-17,2021-11-07,48,48,161,161,0,12,4759,296,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier,2022,T20,male,international,43,43,2022-11-17,2022-12-09,82,82,214,214,0,16,7135,420,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier,2024,T20,male,international,27,27,2024-09-21,2024-10-24,54,54,159,159,0,12,4507,333,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier,2026,T20,male,international,21,21,2026-05-23,2026-05-30,42,42,92,92,0,7,3609,245,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier Group A & B,2021,T20,male,international,3,3,2021-10-16,2021-10-16,6,6,56,56,0,5,652,30,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Africa Qualifier Group C,2024,T20,male,international,15,15,2024-11-23,2024-11-28,30,30,78,78,0,6,2919,168,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Americas Qualifier,2024,T20,male,international,34,34,2024-12-06,2024-12-16,68,68,126,126,0,9,6419,454,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Americas Qualifier B,2026,T20,male,international,12,12,2026-03-08,2026-03-15,24,24,55,55,0,4,2577,132,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Asia Qualifier A,2023,T20,male,international,9,9,2023-09-28,2023-10-05,18,18,54,54,0,4,2190,88,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Asia Qualifier A,2026,T20,male,international,21,21,2026-10-05,2026-10-14,41,41,97,97,0,7,3484,242,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Asia Qualifier B,2026,T20,male,international,15,15,2026-10-08,2026-10-14,29,29,81,81,0,6,3178,173,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier,2022,T20,male,international,44,44,2022-07-12,2022-07-31,88,88,270,269,0,20,9777,563,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier,2024,T20,male,international,44,44,2024-06-09,2024-07-14,88,88,271,271,0,20,10771,579,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier A,2026,T20,male,international,24,24,2026-05-16,2026-05-23,48,48,134,134,0,10,6387,303,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier B,2026,T20,male,international,19,19,2026-07-08,2026-07-14,38,38,121,121,0,9,4695,233,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier C,2026,T20,male,international,23,23,2026-08-14,2026-08-21,46,46,134,134,0,10,5388,278,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier Group C,2022,T20,male,international,15,15,2022-06-28,2022-07-04,30,30,111,111,0,8,3848,184,0,ALL matches
+Cricsheet,ICC Men's T20 World Cup Sub Regional Europe Qualifier Group C,2024,T20,male,international,23,23,2024-08-21,2024-08-28,46,46,131,131,0,10,5443,283,0,ALL matches
+Cricsheet,ICC Men’s T20 World Cup Asia Qualifier Final,2023,T20,male,international,4,4,2023-10-30,2023-10-30,8,8,88,88,0,8,1093,48,0,ALL matches
+Cricsheet,ICC Men’s T20 World Cup Qualifier A,2022,T20,male,international,4,4,2022-02-18,2022-02-18,8,8,88,88,0,8,953,50,0,ALL matches
+Cricsheet,ICC Women's Championship,2023,ODI,female,international,6,6,2023-06-27,2023-07-22,12,12,53,53,0,4,2110,67,0,ALL matches
+Cricsheet,ICC Women's Championship,2026,ODI,female,international,3,3,2026-02-22,2026-05-06,6,6,41,41,0,3,1344,42,0,ALL matches
+Cricsheet,ICC Women's Cricket World Cup Qualifier,2021,ODI,female,international,2,2,2021-11-21,2021-11-27,4,4,35,35,0,3,636,28,0,ALL matches
+Cricsheet,ICC Women's Cricket World Cup Qualifier,2021,ODM,female,international,8,8,2021-11-21,2021-11-27,16,16,96,96,0,8,2479,103,0,ALL matches
+Cricsheet,ICC Women's Emerging Nations Trophy,2025,T20,female,international,28,28,2025-11-20,2025-11-30,56,56,108,108,0,8,4959,321,0,ALL matches
+Cricsheet,ICC Women's Emerging Nations Trophy,2026,T20,female,international,30,30,2026-11-12,2026-11-25,60,60,134,134,0,10,6718,312,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup,2023,T20,female,international,23,23,2023-02-10,2023-02-26,46,46,133,133,0,10,5617,239,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup,2024,T20,female,international,23,23,2024-10-03,2024-10-20,46,46,128,128,0,10,5031,260,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup,2026,T20,female,international,33,33,2026-06-12,2026-07-05,66,66,165,165,0,12,8840,359,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Africa Region Division One Qualifier,2025,T20,female,international,20,20,2025-08-31,2025-09-06,40,40,105,105,0,8,4123,187,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Africa Region Division Two Qualifier,2023,T20,female,international,16,16,2023-09-02,2023-09-08,32,32,100,100,0,8,2366,175,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Africa Region Division Two Qualifier,2025,T20,female,international,20,20,2025-07-20,2025-07-26,40,40,102,102,0,8,2917,238,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Africa Region Qualifier,2021,T20,female,international,20,20,2021-09-09,2021-09-19,40,40,143,143,0,11,3154,237,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Africa Region Qualifier,2023,T20,female,international,15,15,2023-12-09,2023-12-17,30,30,101,101,0,8,2201,162,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Americas Region Qualifier,2021,T20,female,international,3,3,2021-10-19,2021-10-24,6,6,47,47,0,4,281,23,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Americas Region Qualifier,2023,T20,female,international,12,12,2023-09-04,2023-09-11,24,24,56,56,0,4,1844,147,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Americas Region Qualifier,2025,T20,female,international,11,11,2025-03-10,2025-03-17,22,22,51,51,0,4,1433,115,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Asia Region Qualifier,2021,T20,female,international,13,13,2021-11-22,2021-11-28,26,26,79,79,0,6,2273,119,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Asia Region Qualifier,2023,T20,female,international,24,24,2023-08-31,2023-09-09,47,47,147,147,0,11,2852,233,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Asia Region Qualifier,2025,T20,female,international,14,14,2025-05-09,2025-05-20,27,27,114,114,0,9,1769,88,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup East Asia Pacific Qualifier,2025,T20,female,international,19,19,2025-09-09,2025-09-15,38,38,102,102,0,8,3740,188,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup East Asia-Pacific Region Qualifier,2023,T20,female,international,16,16,2023-09-01,2023-09-08,32,32,90,90,0,7,2351,160,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Europe Division 1 Qualifier,2025,T20,female,international,12,12,2025-08-20,2025-08-27,24,24,55,55,0,4,2636,117,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Europe Division 2 Qualifier,2023,T20,female,international,13,13,2023-05-29,2023-06-02,26,26,78,78,0,6,2228,136,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Europe Division 2 Qualifier,2025,T20,female,international,15,15,2025-05-25,2025-05-29,30,30,80,80,0,6,2981,145,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Europe Region Qualifier,2021,T20,female,international,10,10,2021-08-26,2021-08-30,20,20,68,68,0,5,1095,97,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Europe Region Qualifier,2023,T20,female,international,10,10,2023-09-06,2023-09-12,20,20,53,53,0,4,1796,114,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Qualifier,2022,T20,female,international,19,19,2022-09-18,2022-09-25,38,38,104,104,0,8,4083,193,0,ALL matches
+Cricsheet,ICC Women's T20 World Cup Qualifier,2024,T20,female,international,23,23,2024-04-25,2024-05-07,46,46,132,132,0,10,4473,237,0,ALL matches
+Cricsheet,ICC Women's T20I Challenge Trophy,2026,T20,female,international,20,20,2026-04-18,2026-05-01,39,39,68,68,0,5,3496,211,0,ALL matches
+Cricsheet,ICC Women's World Cup,2022,ODI,female,international,31,31,2022-03-04,2022-04-03,61,61,111,111,0,8,11754,406,0,ALL matches
+Cricsheet,ICC Women's World Cup,2025,ODI,female,international,30,30,2025-09-30,2025-11-02,57,57,113,113,0,8,10789,373,0,ALL matches
+Cricsheet,ICC Women's World Cup Qualifier,2025,ODI,female,international,15,15,2025-04-09,2025-04-19,30,30,79,79,0,6,5778,219,0,ALL matches
+Cricsheet,ICC World Test Championship,2021,Test,male,international,1,1,2021-06-18,2021-06-18,4,4,22,22,0,2,721,32,0,ALL matches
+Cricsheet,ICC World Test Championship,2023,Test,male,international,1,1,2023-06-07,2023-06-07,4,4,22,22,0,2,1163,37,0,ALL matches
+Cricsheet,ICC World Test Championship,2025,Test,male,international,1,1,2025-06-11,2025-06-11,4,4,22,22,0,2,774,34,0,ALL matches
+Cricsheet,ICC World Twenty20 Americas Sub Regional Qualifier A,2026,T20,male,international,9,9,2026-06-21,2026-06-27,17,17,74,74,0,5,1607,90,0,ALL matches
+Cricsheet,India Women tour of Australia,2021,ODI,female,international,3,3,2021-09-21,2021-09-26,6,6,26,26,0,2,1412,34,0,ALL matches
+Cricsheet,India Women tour of Australia,2021,T20,female,international,3,3,2021-10-07,2021-10-10,5,5,24,24,0,2,620,27,0,ALL matches
+Cricsheet,India Women tour of Australia,2021,Test,female,international,1,1,2021-09-30,2021-09-30,4,4,22,22,0,2,751,21,0,ALL matches
+Cricsheet,India Women tour of Australia,2024,ODI,female,international,3,3,2024-12-05,2024-12-11,6,6,25,25,0,2,1260,46,0,ALL matches
+Cricsheet,India Women tour of Australia,2026,ODI,female,international,3,3,2026-02-24,2026-03-01,6,6,29,29,0,2,1505,42,0,ALL matches
+Cricsheet,India Women tour of Australia,2026,T20,female,international,3,3,2026-02-15,2026-02-21,6,6,24,24,0,2,785,36,0,ALL matches
+Cricsheet,India Women tour of Australia,2026,Test,female,international,1,1,2026-03-06,2026-03-06,4,4,22,22,0,2,663,30,0,ALL matches
+Cricsheet,India Women tour of Bangladesh,2023,T20,female,international,3,3,2023-07-09,2023-07-13,6,6,27,27,0,2,577,36,0,ALL matches
+Cricsheet,India Women tour of Bangladesh,2024,T20,female,international,5,5,2024-04-28,2024-05-09,10,10,29,29,0,2,1082,54,0,ALL matches
+Cricsheet,India Women tour of England,2021,ODI,female,international,3,3,2021-06-27,2021-07-03,6,6,25,25,0,2,1211,38,0,ALL matches
+Cricsheet,India Women tour of England,2021,T20,female,international,3,3,2021-07-09,2021-07-14,6,6,22,22,0,2,770,24,0,ALL matches
+Cricsheet,India Women tour of England,2021,Test,female,international,1,1,2021-06-16,2021-06-16,3,3,22,22,0,2,946,27,0,ALL matches
+Cricsheet,India Women tour of England,2022,ODI,female,international,3,3,2022-09-18,2022-09-24,6,6,27,27,0,2,1286,42,0,ALL matches
+Cricsheet,India Women tour of England,2022,T20,female,international,3,3,2022-09-10,2022-09-15,6,6,24,24,0,2,751,25,0,ALL matches
+Cricsheet,India Women tour of England,2025,ODI,female,international,3,3,2025-07-16,2025-07-22,6,6,27,27,0,2,1331,35,0,ALL matches
+Cricsheet,India Women tour of England,2025,T20,female,international,5,5,2025-06-28,2025-07-12,10,10,28,28,0,2,1521,58,0,ALL matches
+Cricsheet,India Women tour of England,2026,T20,female,international,3,3,2026-05-28,2026-06-02,6,6,26,26,0,2,966,33,0,ALL matches
+Cricsheet,India Women tour of England,2026,Test,female,international,1,1,2026-07-10,2026-07-10,4,4,22,22,0,2,939,37,0,ALL matches
+Cricsheet,India Women tour of New Zealand,2022,ODI,female,international,5,5,2022-02-12,2022-02-24,10,10,33,33,0,2,2299,74,0,ALL matches
+Cricsheet,India Women tour of New Zealand,2022,T20,female,international,1,1,2022-02-09,2022-02-09,2,2,22,22,0,2,283,13,0,ALL matches
+Cricsheet,India Women tour of South Africa,2026,T20,female,international,5,5,2026-04-17,2026-04-27,10,10,28,28,0,2,1557,51,0,ALL matches
+Cricsheet,India Women tour of Sri Lanka,2022,ODI,female,international,3,3,2022-07-01,2022-07-07,6,6,24,24,0,2,1078,43,0,ALL matches
+Cricsheet,India Women tour of Sri Lanka,2022,T20,female,international,3,3,2022-06-23,2022-06-27,6,6,26,26,0,2,743,28,0,ALL matches
+Cricsheet,India Women v South Africa Women,2021,ODI,female,international,2,2,2021-03-12,2021-03-14,4,4,24,24,0,2,954,16,0,ALL matches
+Cricsheet,India tour of Australia,2021,Test,male,international,2,2,2021-01-07,2021-01-15,8,8,27,27,0,2,2442,64,0,ALL matches
+Cricsheet,India tour of Australia,2024,Test,male,international,4,4,2024-11-22,2024-12-26,16,16,29,29,0,2,3457,131,0,ALL matches
+Cricsheet,India tour of Australia,2025,ODI,male,international,3,3,2025-10-19,2025-10-25,6,6,27,27,0,2,1202,39,0,ALL matches
+Cricsheet,India tour of Australia,2025,T20,male,international,5,5,2025-10-29,2025-11-08,8,8,31,31,0,2,1025,44,0,ALL matches
+Cricsheet,India tour of Australia,2025,Test,male,international,1,1,2025-01-03,2025-01-03,4,4,22,22,0,2,623,34,0,ALL matches
+Cricsheet,India tour of Bangladesh,2022,ODI,male,international,3,3,2022-12-04,2022-12-10,6,6,29,29,0,2,1416,53,0,ALL matches
+Cricsheet,India tour of Bangladesh,2022,Test,male,international,2,2,2022-12-14,2022-12-22,8,8,25,25,0,2,1996,68,0,ALL matches
+Cricsheet,India tour of England,2021,Test,male,international,4,4,2021-08-04,2021-09-02,15,15,31,31,0,2,3678,134,0,ALL matches
+Cricsheet,India tour of England,2022,ODI,male,international,3,3,2022-07-12,2022-07-17,6,6,24,24,0,2,1075,45,0,ALL matches
+Cricsheet,India tour of England,2022,T20,male,international,3,3,2022-07-07,2022-07-10,6,6,33,33,0,2,992,48,0,ALL matches
+Cricsheet,India tour of England,2022,Test,male,international,1,1,2022-07-01,2022-07-01,4,4,22,22,0,2,1209,32,0,ALL matches
+Cricsheet,India tour of England,2025,Test,male,international,5,5,2025-06-20,2025-07-31,19,19,32,32,0,2,6736,172,0,ALL matches
+Cricsheet,India tour of England,2026,ODI,male,international,3,3,2026-07-14,2026-07-19,6,6,27,27,0,2,1626,39,0,ALL matches
+Cricsheet,India tour of England,2026,T20,male,international,5,5,2026-07-01,2026-07-11,9,9,30,30,0,2,1552,50,0,ALL matches
+Cricsheet,India tour of Ireland,2022,T20,male,international,2,2,2022-06-26,2022-06-28,4,4,25,25,0,2,614,18,0,ALL matches
+Cricsheet,India tour of Ireland,2023,T20,male,international,2,2,2023-08-18,2023-08-20,4,4,22,22,0,2,489,21,0,ALL matches
+Cricsheet,India tour of Ireland,2026,T20,male,international,2,2,2026-06-26,2026-06-28,4,4,24,24,0,2,601,34,0,ALL matches
+Cricsheet,India tour of Japan,2026,T20,male,international,1,1,2026-09-22,2026-09-22,2,2,22,22,0,2,57,6,0,ALL matches
+Cricsheet,India tour of New Zealand,2022,ODI,male,international,3,3,2022-11-25,2022-11-30,5,5,25,25,0,2,966,22,0,ALL matches
+Cricsheet,India tour of New Zealand,2022,T20,male,international,2,2,2022-11-20,2022-11-22,4,4,24,24,0,2,521,29,0,ALL matches
+Cricsheet,India tour of New Zealand,2026,ODI,male,international,4,4,2026-11-04,2026-11-15,8,8,34,34,0,2,1313,69,0,ALL matches
+Cricsheet,India tour of New Zealand,2026,T20,male,international,5,5,2026-10-22,2026-11-01,10,10,29,29,0,2,1933,54,0,ALL matches
+Cricsheet,India tour of New Zealand,2026,Test,male,international,2,2,2026-11-19,2026-11-27,7,7,23,23,0,2,2257,50,0,ALL matches
+Cricsheet,India tour of South Africa,2021,Test,male,international,1,1,2021-12-26,2021-12-26,4,4,22,22,0,2,825,40,0,ALL matches
+Cricsheet,India tour of South Africa,2022,ODI,male,international,3,3,2022-01-19,2022-01-23,6,6,28,28,0,2,1616,38,0,ALL matches
+Cricsheet,India tour of South Africa,2022,Test,male,international,2,2,2022-01-03,2022-01-11,8,8,24,24,0,2,1623,66,0,ALL matches
+Cricsheet,India tour of South Africa,2023,ODI,male,international,3,3,2023-12-17,2023-12-21,6,6,27,27,0,2,1104,41,0,ALL matches
+Cricsheet,India tour of South Africa,2023,T20,male,international,2,2,2023-12-12,2023-12-14,4,4,25,25,0,2,600,26,0,ALL matches
+Cricsheet,India tour of South Africa,2023,Test,male,international,1,1,2023-12-26,2023-12-26,3,3,22,22,0,2,739,28,0,ALL matches
+Cricsheet,India tour of South Africa,2024,T20,male,international,4,4,2024-11-08,2024-11-15,8,8,25,25,0,2,1368,51,0,ALL matches
+Cricsheet,India tour of South Africa,2024,Test,male,international,1,1,2024-01-03,2024-01-03,4,4,22,22,0,2,419,32,0,ALL matches
+Cricsheet,India tour of Sri Lanka,2021,ODI,male,international,3,3,2021-07-18,2021-07-23,6,6,32,32,0,2,1414,42,0,ALL matches
+Cricsheet,India tour of Sri Lanka,2021,T20,male,international,3,3,2021-07-25,2021-07-29,6,6,33,33,0,2,674,37,0,ALL matches
+Cricsheet,India tour of Sri Lanka,2024,ODI,male,international,3,3,2024-08-02,2024-08-07,6,6,27,27,0,2,1236,51,0,ALL matches
+Cricsheet,India tour of Sri Lanka,2024,T20,male,international,3,3,2024-07-27,2024-07-30,8,8,28,28,0,2,862,44,0,ALL matches
+Cricsheet,India tour of Sri Lanka,2026,Test,male,international,2,2,2026-08-15,2026-08-23,7,7,25,25,0,2,2264,67,0,ALL matches
+Cricsheet,India tour of West Indies,2022,ODI,male,international,3,3,2022-07-22,2022-07-27,6,6,27,27,0,2,1514,38,0,ALL matches
+Cricsheet,India tour of West Indies,2022,T20,male,international,3,3,2022-07-29,2022-08-02,6,6,27,27,0,2,872,36,0,ALL matches
+Cricsheet,India tour of West Indies,2023,ODI,male,international,1,1,2023-07-27,2023-07-27,2,2,22,22,0,2,217,14,0,ALL matches
+Cricsheet,India tour of West Indies,2023,Test,male,international,2,2,2023-07-12,2023-07-20,7,7,25,25,0,2,1573,48,0,ALL matches
+Cricsheet,India tour of West Indies and United States of America,2023,ODI,male,international,2,2,2023-07-29,2023-08-01,4,4,24,24,0,2,825,29,0,ALL matches
+Cricsheet,India tour of West Indies and United States of America,2023,T20,male,international,5,5,2023-08-03,2023-08-13,10,10,27,27,0,2,1539,54,0,ALL matches
+Cricsheet,India tour of Zimbabwe,2022,ODI,male,international,3,3,2022-08-18,2022-08-22,6,6,27,27,0,2,1158,40,0,ALL matches
+Cricsheet,India tour of Zimbabwe,2024,T20,male,international,5,5,2024-07-06,2024-07-14,10,10,31,31,0,2,1451,59,0,ALL matches
+Cricsheet,India tour of Zimbabwe,2026,T20,male,international,3,3,2026-07-23,2026-07-26,6,6,25,25,0,2,878,36,0,ALL matches
+Cricsheet,India v England,2021,T20,male,international,1,1,2021-03-12,2021-03-12,2,2,22,22,0,2,249,9,0,ALL matches
+Cricsheet,Indian Premier League,2021,T20,male,club,60,60,2021-04-09,2021-10-15,122,122,168,168,0,8,17716,670,0,ALL matches
+Cricsheet,Indian Premier League,2022,T20,male,club,74,74,2022-03-26,2022-05-29,148,148,190,190,0,10,23052,849,0,ALL matches
+Cricsheet,Indian Premier League,2023,T20,male,club,74,74,2023-03-31,2023-05-29,147,147,209,209,0,10,24428,857,0,ALL matches
+Cricsheet,Indian Premier League,2024,T20,male,club,71,71,2024-03-22,2024-05-26,142,142,208,208,0,10,24657,830,0,ALL matches
+Cricsheet,Indian Premier League,2025,T20,male,club,74,74,2025-03-22,2025-06-03,148,148,202,202,0,10,25286,830,0,ALL matches
+Cricsheet,Indian Premier League,2026,T20,male,club,74,74,2026-03-28,2026-05-31,149,149,202,202,0,10,26151,835,0,ALL matches
+Cricsheet,Indonesia Tri-Nation T20I Series,2025,T20,male,international,24,24,2025-07-06,2025-11-14,48,48,77,77,0,5,4460,268,0,ALL matches
+Cricsheet,Indonesia Women tour of Singapore,2025,T20,female,international,3,3,2025-07-02,2025-07-05,5,5,24,24,0,2,182,16,0,ALL matches
+Cricsheet,Indonesia Women's T20I Tri-Series,2024,T20,female,international,8,8,2024-07-02,2024-07-08,16,16,42,42,0,3,1044,83,0,ALL matches
+Cricsheet,Indonesia tour of Japan,2022,T20,male,international,2,2,2022-10-10,2022-10-11,4,4,28,28,0,2,394,25,0,ALL matches
+Cricsheet,Indonesia tour of Malaysia,2026,T20,male,international,4,4,2026-05-01,2026-05-05,8,8,30,30,0,2,758,50,0,ALL matches
+Cricsheet,Indonesia tour of South Korea,2026,T20,male,international,4,4,2026-10-03,2026-10-05,8,8,26,26,0,2,885,44,0,ALL matches
+Cricsheet,Inter-Insular T20 Series,2022,T20,male,international,1,1,2022-05-20,2022-05-20,2,2,22,22,0,2,304,11,0,ALL matches
+Cricsheet,Inter-Insular T20 Series,2025,T20,male,international,3,3,2025-06-06,2025-06-07,6,6,25,25,0,2,626,35,0,ALL matches
+Cricsheet,Inter-Insular Women's Twenty20 Series,2022,T20,female,international,1,1,2022-06-25,2022-06-25,2,2,22,22,0,2,154,10,0,ALL matches
+Cricsheet,Inter-Insular Women's Twenty20 Series,2024,T20,female,international,1,1,2024-07-14,2024-07-14,2,2,22,22,0,2,188,18,0,ALL matches
+Cricsheet,International League T20,2023,T20,male,club,32,32,2023-01-13,2023-02-12,63,63,120,120,0,6,9074,356,0,ALL matches
+Cricsheet,International League T20,2024,T20,male,club,34,34,2024-01-19,2024-02-17,68,68,134,134,0,6,9582,413,0,ALL matches
+Cricsheet,International League T20,2025,T20,male,club,65,65,2025-01-11,2025-12-30,132,132,205,185,0,6,19615,732,0,ALL matches
+Cricsheet,International League T20,2026,T20,male,club,26,26,2026-01-01,2026-12-08,54,54,143,131,0,6,7567,328,0,ALL matches
+Cricsheet,Ireland Tri-Nation Women's T20I Series,2022,T20,female,international,5,5,2022-07-16,2022-07-23,9,9,37,37,0,3,742,41,0,ALL matches
+Cricsheet,Ireland Tri-Nation Women's T20I Series,2026,T20,female,international,5,5,2026-05-28,2026-06-03,9,9,41,41,0,3,1210,48,0,ALL matches
+Cricsheet,Ireland Women tour of Bangladesh,2024,ODI,female,international,3,3,2024-11-27,2024-12-02,6,6,25,25,0,2,1053,33,0,ALL matches
+Cricsheet,Ireland Women tour of Bangladesh,2024,T20,female,international,3,3,2024-12-05,2024-12-09,6,6,29,29,0,2,751,34,0,ALL matches
+Cricsheet,Ireland Women tour of England,2026,ODI,female,international,3,3,2026-09-01,2026-09-06,6,6,25,25,0,2,1264,39,0,ALL matches
+Cricsheet,Ireland Women tour of India,2025,ODI,female,international,3,3,2025-01-10,2025-01-15,6,6,26,26,0,2,1540,34,0,ALL matches
+Cricsheet,Ireland Women tour of Netherlands,2022,ODI,female,international,3,3,2022-08-22,2022-08-26,6,6,25,25,0,2,895,41,0,ALL matches
+Cricsheet,Ireland Women tour of Netherlands,2023,T20,female,international,3,3,2023-08-14,2023-08-17,6,6,25,25,0,2,615,34,0,ALL matches
+Cricsheet,Ireland Women tour of Pakistan,2022,ODI,female,international,3,3,2022-11-04,2022-11-09,6,6,24,24,0,2,1320,35,0,ALL matches
+Cricsheet,Ireland Women tour of Pakistan,2022,T20,female,international,3,3,2022-11-12,2022-11-16,6,6,23,23,0,2,766,27,0,ALL matches
+Cricsheet,Ireland Women tour of Scotland,2022,T20,female,international,2,2,2022-09-05,2022-09-06,4,4,23,23,0,2,419,13,0,ALL matches
+Cricsheet,Ireland Women tour of South Africa,2025,ODI,female,international,3,3,2025-12-13,2025-12-19,6,6,30,30,0,2,1400,40,0,ALL matches
+Cricsheet,Ireland Women tour of South Africa,2025,T20,female,international,2,2,2025-12-05,2025-12-07,4,4,27,27,0,2,644,20,0,ALL matches
+Cricsheet,Ireland Women tour of West Indies,2023,ODI,female,international,3,3,2023-06-26,2023-07-01,5,5,26,26,0,2,879,32,0,ALL matches
+Cricsheet,Ireland Women tour of West Indies,2023,T20,female,international,3,3,2023-07-04,2023-07-08,6,6,26,26,0,2,630,27,0,ALL matches
+Cricsheet,Ireland Women tour of Zimbabwe,2021,ODI,female,international,4,4,2021-10-05,2021-10-11,8,8,27,27,0,2,1717,46,0,ALL matches
+Cricsheet,Ireland Women tour of Zimbabwe,2024,ODI,female,international,3,3,2024-01-18,2024-01-23,6,6,26,26,0,2,899,42,0,ALL matches
+Cricsheet,Ireland Women tour of Zimbabwe,2024,T20,female,international,5,5,2024-01-26,2024-02-02,10,10,30,30,0,2,1211,43,0,ALL matches
+Cricsheet,Ireland Women v Scotland Women,2023,ODI,female,international,3,3,2023-10-17,2023-10-21,6,6,25,25,0,2,1163,51,0,ALL matches
+Cricsheet,Ireland Women v Scotland Women,2023,T20,female,international,2,2,2023-10-23,2023-10-24,4,4,23,23,0,2,399,20,0,ALL matches
+Cricsheet,Ireland Women v Thailand Women T20I Series,2024,T20,female,international,1,1,2024-04-18,2024-04-18,2,2,22,22,0,2,155,11,0,ALL matches
+Cricsheet,Ireland tour of Bangladesh,2023,ODI,male,international,3,3,2023-03-18,2023-03-23,5,5,25,25,0,2,994,32,0,ALL matches
+Cricsheet,Ireland tour of Bangladesh,2023,T20,male,international,3,3,2023-03-27,2023-03-31,6,6,26,26,0,2,817,35,0,ALL matches
+Cricsheet,Ireland tour of Bangladesh,2023,Test,male,international,1,1,2023-04-04,2023-04-04,4,4,22,22,0,2,985,33,0,ALL matches
+Cricsheet,Ireland tour of Bangladesh,2025,T20,male,international,3,3,2025-11-27,2025-12-02,6,6,29,29,0,2,854,34,0,ALL matches
+Cricsheet,Ireland tour of Bangladesh,2025,Test,male,international,2,2,2025-11-11,2025-11-19,7,7,26,26,0,2,2360,61,0,ALL matches
+Cricsheet,Ireland tour of England,2023,ODI,male,international,2,2,2023-09-23,2023-09-26,3,3,24,24,0,2,863,22,0,ALL matches
+Cricsheet,Ireland tour of England,2023,Test,male,international,1,1,2023-06-01,2023-06-01,4,4,22,22,0,2,1030,23,0,ALL matches
+Cricsheet,Ireland tour of Namibia,2026,ODI,male,international,5,5,2026-10-22,2026-11-01,10,10,30,30,0,2,2181,77,0,ALL matches
+Cricsheet,Ireland tour of Netherlands,2021,ODI,male,international,3,3,2021-06-02,2021-06-07,6,6,25,25,0,2,949,43,0,ALL matches
+Cricsheet,Ireland tour of Sri Lanka,2023,Test,male,international,2,2,2023-04-16,2023-04-24,6,6,25,25,0,2,2241,48,0,ALL matches
+Cricsheet,Ireland tour of United Arab Emirates,2021,ODI,male,international,2,2,2021-01-08,2021-01-18,4,4,24,24,0,2,841,23,0,ALL matches
+Cricsheet,Ireland tour of United Arab Emirates,2021,T20,male,international,3,3,2021-10-07,2021-10-10,6,6,26,26,0,2,755,31,0,ALL matches
+Cricsheet,Ireland tour of United Arab Emirates,2026,T20,male,international,5,5,2026-01-23,2026-01-31,10,10,39,39,0,3,1435,69,0,ALL matches
+Cricsheet,Ireland tour of United States of America and West Indies,2021,T20,male,international,2,2,2021-12-22,2021-12-23,4,4,23,23,0,2,593,27,0,ALL matches
+Cricsheet,Ireland tour of United States of America and West Indies,2022,ODI,male,international,3,3,2022-01-08,2022-01-16,6,6,24,24,0,2,1225,52,0,ALL matches
+Cricsheet,Ireland tour of Zimbabwe,2023,ODI,male,international,6,6,2023-01-18,2023-12-17,10,10,38,38,0,2,1830,59,0,ALL matches
+Cricsheet,Ireland tour of Zimbabwe,2023,T20,male,international,6,6,2023-01-12,2023-12-10,12,12,39,39,0,2,1618,79,0,ALL matches
+Cricsheet,Ireland tour of Zimbabwe,2025,ODI,male,international,3,3,2025-02-14,2025-02-18,6,6,23,23,0,2,1428,36,0,ALL matches
+Cricsheet,Ireland tour of Zimbabwe,2025,T20,male,international,3,3,2025-02-22,2025-02-25,4,4,25,25,0,2,475,26,0,ALL matches
+Cricsheet,Ireland tour of Zimbabwe,2025,Test,male,international,1,1,2025-02-06,2025-02-06,4,4,22,22,0,2,1000,40,0,ALL matches
+Cricsheet,Ireland v Bangladesh,2023,ODI,male,international,1,1,2023-05-09,2023-05-09,2,2,22,22,0,2,288,12,0,ALL matches
+Cricsheet,Ireland vs South Africa,2024,ODI,male,international,3,3,2024-10-02,2024-10-07,6,6,28,28,0,2,1354,51,0,ALL matches
+Cricsheet,Ireland vs South Africa,2024,T20,male,international,2,2,2024-09-27,2024-09-29,4,4,24,24,0,2,674,24,0,ALL matches
+Cricsheet,Isle of Man tour of Guernsey,2026,T20,male,international,3,3,2026-05-02,2026-05-03,5,5,26,26,0,2,583,21,0,ALL matches
+Cricsheet,Isle of Man tour of Spain,2023,T20,male,international,5,5,2023-02-24,2023-02-26,9,9,28,28,0,2,731,48,0,ALL matches
+Cricsheet,Italy Women in Germany T20I Match,2024,T20,female,international,1,1,2024-07-28,2024-07-28,2,2,22,22,0,2,157,15,0,ALL matches
+Cricsheet,Italy Women tour of Netherlands,2024,T20,female,international,2,2,2024-05-28,2024-05-30,4,4,27,27,0,2,364,21,0,ALL matches
+Cricsheet,Japan Twenty20 Tri-Series,2025,T20,male,international,5,5,2025-05-07,2025-05-11,10,10,42,42,0,3,871,71,0,ALL matches
+Cricsheet,Japan Twenty20 Tri-Series,2026,T20,male,international,5,5,2026-05-12,2026-05-17,10,10,36,36,0,3,1109,56,0,ALL matches
+Cricsheet,Japan Women tour of Fiji,2025,T20,female,international,2,2,2025-09-05,2025-09-06,4,4,25,25,0,2,353,29,0,ALL matches
+Cricsheet,Japan Women tour of Vanuatu,2023,T20,female,international,2,2,2023-08-28,2023-08-30,4,4,27,27,0,2,209,23,0,ALL matches
+Cricsheet,Japan tour of South Korea,2024,T20,male,international,2,2,2024-09-25,2024-09-26,4,4,36,36,0,3,348,24,0,ALL matches
+Cricsheet,Jersey Women tour of Gibraltar,2024,T20,female,international,2,2,2024-12-15,2024-12-16,4,4,23,23,0,2,195,16,0,ALL matches
+Cricsheet,Jersey Women tour of Netherlands,2023,T20,female,international,3,3,2023-08-24,2023-08-25,5,5,28,28,0,2,568,25,0,ALL matches
+Cricsheet,Jersey tour of Denmark,2024,T20,male,international,2,2,2024-06-16,2024-06-16,4,4,24,24,0,2,511,28,0,ALL matches
+Cricsheet,Jersey tour of Guernsey,2024,T20,male,international,3,3,2024-06-22,2024-06-23,6,6,25,25,0,2,843,35,0,ALL matches
+Cricsheet,Jersey tour of Spain,2024,T20,male,international,2,2,2024-04-14,2024-04-14,4,4,24,24,0,2,643,26,0,ALL matches
+Cricsheet,Kartini Cup,2025,T20,female,international,4,4,2025-04-09,2025-04-12,8,8,38,38,0,3,544,50,0,ALL matches
+Cricsheet,Kenya Quadrangular Women's T20 Series,2022,T20,female,international,6,6,2022-12-15,2022-12-21,12,12,53,53,0,4,1155,64,0,ALL matches
+Cricsheet,Kenya Women tour of Malaysia,2022,T20,female,international,2,2,2022-01-20,2022-01-23,4,4,34,34,0,3,319,15,0,ALL matches
+Cricsheet,Kenya Women tour of Rwanda,2024,T20,female,international,5,5,2024-10-29,2024-11-02,10,10,27,27,0,2,747,65,0,ALL matches
+Cricsheet,Kuwait Women tour of Malaysia,2024,T20,female,international,2,2,2024-02-04,2024-02-05,4,4,23,23,0,2,351,22,0,ALL matches
+Cricsheet,Kuwait Women v Myanmar Women T20I Series,2026,T20,female,international,2,2,2026-05-30,2026-05-31,4,4,25,25,0,2,329,17,0,ALL matches
+Cricsheet,Kuwait in Oman T20I Series,2025,T20,male,international,1,1,2025-09-29,2025-09-29,2,2,22,22,0,2,265,12,0,ALL matches
+Cricsheet,Kuwait tour of Hong Kong,2026,T20,male,international,3,3,2026-02-25,2026-03-01,6,6,25,25,0,2,883,44,0,ALL matches
+Cricsheet,Kwibuka Women's Twenty20 Tournament,2021,T20,female,international,11,11,2021-06-06,2021-06-12,22,22,65,65,0,5,1818,106,0,ALL matches
+Cricsheet,Kwibuka Women's Twenty20 Tournament,2022,T20,female,international,15,15,2022-06-09,2022-06-18,30,30,109,109,0,8,2479,154,0,ALL matches
+Cricsheet,Kwibuka Women's Twenty20 Tournament,2024,T20,female,international,24,24,2024-05-30,2024-06-08,48,48,96,96,0,7,3619,279,0,ALL matches
+Cricsheet,Kwibuka Women's Twenty20 Tournament,2025,T20,female,international,29,29,2025-06-03,2025-06-14,58,58,111,111,0,8,4334,329,0,ALL matches
+Cricsheet,Kwibuka Women's Twenty20 Tournament,2026,T20,female,international,13,13,2026-06-10,2026-06-20,28,28,55,55,0,4,2517,163,0,ALL matches
+Cricsheet,Lanka Premier League,2021,T20,male,club,24,24,2021-12-05,2021-12-23,48,48,95,95,0,5,6385,306,0,ALL matches
+Cricsheet,Lanka Premier League,2022,T20,male,club,24,24,2022-12-06,2022-12-23,48,48,98,98,0,5,6618,292,0,ALL matches
+Cricsheet,Lanka Premier League,2023,T20,male,club,24,24,2023-07-30,2023-08-20,50,50,94,94,0,5,6517,286,0,ALL matches
+Cricsheet,Lanka Premier League,2024,T20,male,club,24,24,2024-07-01,2024-07-21,50,50,85,85,0,5,7803,287,0,ALL matches
+Cricsheet,Lanka Premier League,2026,T20,male,club,24,24,2026-07-17,2026-08-08,47,47,94,94,0,5,8015,307,0,ALL matches
+Cricsheet,Lesotho tour of Botswana,2026,T20,male,international,5,5,2026-03-09,2026-03-15,10,10,33,33,0,2,788,68,0,ALL matches
+Cricsheet,Lotus Cup Women's Tri-Series,2026,T20,female,international,8,8,2026-01-20,2026-01-29,16,16,40,40,0,3,1653,78,0,ALL matches
+Cricsheet,Luxembourg Women's T20I Tri-Series,2025,T20,female,international,4,4,2025-09-12,2025-09-14,8,8,39,39,0,3,583,27,0,ALL matches
+Cricsheet,Luxembourg tour of Gibraltar,2023,T20,male,international,2,2,2023-10-15,2023-10-15,4,4,26,26,0,2,593,29,0,ALL matches
+Cricsheet,Major Clubs Limited Over Tournament,2024,ODM,male,club,72,72,2024-06-10,2024-08-11,137,137,339,339,0,18,20802,999,0,ALL matches
+Cricsheet,Major Clubs Limited Over Tournament,2025,ODM,male,club,44,44,2025-06-27,2025-07-30,88,88,245,245,0,14,17215,660,0,ALL matches
+Cricsheet,Major Clubs Limited Over Tournament,2026,ODM,male,club,44,44,2026-08-10,2026-09-11,87,87,238,238,0,14,17492,637,0,ALL matches
+Cricsheet,Major Clubs T20 Tournament,2024,T20,male,club,32,32,2024-05-12,2024-06-28,58,58,254,254,0,18,5680,345,0,ALL matches
+Cricsheet,Major Clubs T20 Tournament,2025,T20,male,club,40,40,2025-05-16,2025-06-15,80,80,237,237,0,14,9047,499,0,ALL matches
+Cricsheet,Major Clubs T20 Tournament,2026,T20,male,club,49,49,2026-08-12,2026-09-16,99,99,241,241,0,14,13036,600,0,ALL matches
+Cricsheet,Major League Cricket,2023,T20,male,club,19,19,2023-07-13,2023-07-30,38,38,83,83,0,6,5661,235,0,ALL matches
+Cricsheet,Major League Cricket,2024,T20,male,club,23,23,2024-07-05,2024-07-28,46,46,103,103,0,6,6518,270,0,ALL matches
+Cricsheet,Major League Cricket,2025,T20,male,club,33,33,2025-06-12,2025-07-13,66,66,110,110,0,6,10718,385,0,ALL matches
+Cricsheet,Major League Cricket,2026,T20,male,club,34,34,2026-06-18,2026-07-18,68,68,102,102,0,6,10971,438,0,ALL matches
+Cricsheet,Major League Tournament,2024,MDM,male,club,8,8,2024-12-27,2024-12-27,31,31,177,177,0,16,5829,260,0,ALL matches
+Cricsheet,Major League Tournament,2025,MDM,male,club,84,84,2025-01-03,2025-12-27,273,273,423,358,0,18,60827,2225,0,ALL matches
+Cricsheet,Major League Tournament,2026,MDM,male,club,42,42,2026-01-02,2026-03-28,142,142,246,246,0,14,35902,1114,0,ALL matches
+Cricsheet,Malawi Tri-Nation T20I Series,2026,T20,male,international,8,8,2026-08-11,2026-08-16,16,16,40,40,0,3,1820,109,0,ALL matches
+Cricsheet,Malaysia Open T20 Championship,2024,T20,male,international,12,12,2024-03-05,2024-03-11,24,24,68,68,0,5,2408,139,0,ALL matches
+Cricsheet,Malaysia Tri-Nation T20I Series,2023,T20,male,international,5,5,2023-09-19,2023-09-24,10,10,40,40,0,3,1061,72,0,ALL matches
+Cricsheet,Malaysia Tri-Nation T20I Series,2024,T20,male,international,7,7,2024-08-21,2024-08-27,14,14,42,42,0,3,1788,78,0,ALL matches
+Cricsheet,Malaysia Tri-Nation T20I Series,2025,T20,male,international,7,7,2025-03-10,2025-03-17,16,16,37,37,0,3,1651,80,0,ALL matches
+Cricsheet,Malaysia Women tour of Japan,2026,T20,female,international,2,2,2026-09-12,2026-09-13,4,4,25,25,0,2,337,22,0,ALL matches
+Cricsheet,Malaysia Women's T20I Tri-Series,2026,T20,female,international,7,7,2026-11-20,2026-11-27,14,14,40,40,0,3,1217,64,0,ALL matches
+Cricsheet,Malaysia tour of Singapore,2022,T20,male,international,3,3,2022-06-28,2022-06-30,6,6,24,24,0,2,777,32,0,ALL matches
+Cricsheet,Malta Tri-Nation T20I Series,2025,T20,male,international,6,6,2025-02-03,2025-02-05,12,12,39,39,0,3,1661,59,0,ALL matches
+Cricsheet,Malta Women tour of Cyprus,2026,T20,female,international,4,4,2026-06-18,2026-06-20,8,8,25,25,0,2,348,64,0,ALL matches
+Cricsheet,Mdina Cup,2023,T20,male,international,6,6,2023-07-10,2023-07-12,12,12,41,41,0,3,1514,85,0,ALL matches
+Cricsheet,Mdina Cup,2024,T20,male,international,7,7,2024-05-09,2024-05-12,16,16,44,44,0,3,1718,93,0,ALL matches
+Cricsheet,Mdina Cup,2025,T20,male,international,7,7,2025-05-30,2025-06-01,14,14,41,41,0,3,1692,95,0,ALL matches
+Cricsheet,Men's T20 Asia Cup,2025,T20,male,international,16,16,2025-09-10,2025-09-28,34,34,97,97,0,7,4339,193,0,ALL matches
+Cricsheet,Men's T20 Asia Cup Qualifier,2022,T20,male,international,6,6,2022-08-20,2022-08-24,12,12,52,52,0,4,1631,77,0,ALL matches
+Cricsheet,Mini SEA Men's Twenty20 Cricket Competition,2025,T20,male,international,4,4,2025-11-24,2025-11-30,6,6,37,37,0,3,429,34,0,ALL matches
+Cricsheet,Mongolia Women tour of Indonesia,2024,T20,female,international,6,6,2024-04-21,2024-04-24,12,12,30,30,0,2,685,61,0,ALL matches
+Cricsheet,Mongolia tour of Japan,2024,T20,male,international,7,7,2024-05-07,2024-05-12,14,14,30,30,0,2,1418,88,0,ALL matches
+Cricsheet,Mozambique tour of Eswatini,2025,T20,male,international,5,5,2025-09-12,2025-09-14,11,11,27,27,0,2,1276,54,0,ALL matches
+Cricsheet,Myanmar Women tour of Bhutan,2024,T20,female,international,4,4,2024-12-22,2024-12-27,8,8,26,26,0,2,659,40,0,ALL matches
+Cricsheet,Myanmar Women tour of Singapore,2023,T20,female,international,3,3,2023-08-24,2023-08-27,6,6,28,28,0,2,289,31,0,ALL matches
+Cricsheet,Myanmar Women tour of Singapore,2025,T20,female,international,3,3,2025-11-27,2025-11-30,6,6,28,28,0,2,474,17,0,ALL matches
+Cricsheet,Myanmar tour of Bhutan,2025,T20,male,international,5,5,2025-12-23,2025-12-29,10,10,30,30,0,2,1042,69,0,ALL matches
+Cricsheet,Myanmar tour of Indonesia,2024,T20,male,international,6,6,2024-11-12,2024-11-19,12,12,30,30,0,2,1272,61,0,ALL matches
+Cricsheet,Namibia T20 Tri-Series,2024,T20,male,international,6,6,2024-09-29,2024-10-05,12,12,41,41,0,3,1842,74,0,ALL matches
+Cricsheet,Namibia T20 Tri-Series,2026,T20,male,international,6,6,2026-06-18,2026-06-23,12,12,45,45,0,3,1638,76,0,ALL matches
+Cricsheet,Namibia T20I Tri-Series,2026,T20,male,international,7,7,2026-08-28,2026-09-06,14,14,42,42,0,3,2303,91,0,ALL matches
+Cricsheet,Namibia Women tour of Malaysia,2024,T20,female,international,2,2,2024-12-10,2024-12-12,4,4,26,26,0,2,251,17,0,ALL matches
+Cricsheet,Namibia Women tour of Netherlands,2022,T20,female,international,4,4,2022-06-28,2022-07-01,8,8,28,28,0,2,633,54,0,ALL matches
+Cricsheet,Namibia Women tour of United Arab Emirates,2023,T20,female,international,6,6,2023-09-26,2023-10-03,12,12,28,28,0,2,985,54,0,ALL matches
+Cricsheet,Namibia Women's T20I Tri-Series,2024,T20,female,international,9,9,2024-09-06,2024-09-14,18,18,42,42,0,3,1974,101,0,ALL matches
+Cricsheet,Namibia tour of Oman,2024,T20,male,international,5,5,2024-04-01,2024-04-07,10,10,31,31,0,2,1283,64,0,ALL matches
+Cricsheet,Namibia tour of Zimbabwe,2022,T20,male,international,5,5,2022-05-17,2022-05-24,10,10,29,29,0,2,1253,51,0,ALL matches
+Cricsheet,Namibia tour of Zimbabwe,2025,T20,male,international,3,3,2025-09-15,2025-09-18,6,6,29,29,0,2,1055,36,0,ALL matches
+Cricsheet,Namibia v Papua New Guinea T20I Match,2021,T20,male,international,1,1,2021-10-10,2021-10-10,2,2,22,22,0,2,315,12,0,ALL matches
+Cricsheet,Namibia v Scotland T20I Match,2021,T20,male,international,1,1,2021-10-09,2021-10-09,2,2,22,22,0,2,256,13,0,ALL matches
+Cricsheet,Nepal Premier League,2024,T20,male,club,32,32,2024-11-30,2024-12-21,66,66,126,126,0,8,8137,412,0,ALL matches
+Cricsheet,Nepal Premier League,2025,T20,male,club,32,32,2025-11-17,2025-12-13,64,64,139,139,0,8,8728,404,0,ALL matches
+Cricsheet,Nepal Premier League,2026,T20,male,club,30,30,2026-10-26,2026-11-21,60,60,139,139,0,8,7733,367,0,ALL matches
+Cricsheet,Nepal Tri-Nation T20I Series,2021,T20,male,international,7,7,2021-04-17,2021-04-24,14,14,43,43,0,3,2029,74,0,ALL matches
+Cricsheet,Nepal Tri-Nation T20I Series,2022,T20,male,international,7,7,2022-03-28,2022-04-04,14,14,41,41,0,3,2194,94,0,ALL matches
+Cricsheet,Nepal Tri-Nation T20I Series,2023,T20,male,international,7,7,2023-10-18,2023-10-27,14,14,46,46,0,3,1989,76,0,ALL matches
+Cricsheet,Nepal Tri-Nation T20I Series,2024,T20,male,international,7,7,2024-02-27,2024-03-05,13,13,44,44,0,3,2155,79,0,ALL matches
+Cricsheet,Nepal Women in Malaysia T20I Series,2026,T20,female,international,2,2,2026-05-20,2026-05-22,4,4,23,23,0,2,269,28,0,ALL matches
+Cricsheet,Nepal Women tour of Malaysia,2023,T20,female,international,5,5,2023-05-29,2023-06-04,10,10,28,28,0,2,810,46,0,ALL matches
+Cricsheet,Nepal Women tour of Malaysia,2025,T20,female,international,5,5,2025-10-02,2025-10-08,10,10,27,27,0,2,963,43,0,ALL matches
+Cricsheet,Nepal Women tour of Qatar,2021,T20,female,international,3,3,2021-11-16,2021-11-18,6,6,28,28,0,2,521,30,0,ALL matches
+Cricsheet,Nepal Women's T20I Tri-Series,2025,T20,female,international,9,9,2025-01-30,2025-02-07,18,18,42,42,0,3,1898,99,0,ALL matches
+Cricsheet,Nepal tour of Hong Kong,2024,T20,male,international,4,4,2024-03-09,2024-03-13,7,7,43,43,0,3,922,47,0,ALL matches
+Cricsheet,Nepal tour of Kenya,2022,T20,male,international,4,4,2022-08-25,2022-08-30,8,8,28,28,0,2,1037,52,0,ALL matches
+Cricsheet,Nepal tour of United States of America,2024,T20,male,international,3,3,2024-10-17,2024-10-20,8,8,25,25,0,2,904,33,0,ALL matches
+Cricsheet,Nepal v Papua New Guinea ODI Series,2021,ODI,male,international,2,2,2021-09-07,2021-09-10,4,4,27,27,0,2,544,34,0,ALL matches
+Cricsheet,Nepal v West Indies T20I Series,2025,T20,male,international,3,3,2025-09-27,2025-09-30,6,6,29,29,0,2,727,38,0,ALL matches
+Cricsheet,Netherlands Tri-Nation T20I Series,2024,T20,male,international,11,11,2024-05-18,2024-08-28,21,21,71,71,0,5,2932,144,0,ALL matches
+Cricsheet,Netherlands Women tour of Ireland,2021,T20,female,international,3,3,2021-07-26,2021-07-30,6,6,27,27,0,2,677,25,0,ALL matches
+Cricsheet,Netherlands Women tour of Scotland,2026,ODI,female,international,1,1,2026-08-30,2026-08-30,2,2,22,22,0,2,233,8,0,ALL matches
+Cricsheet,Netherlands Women tour of Thailand,2022,ODI,female,international,4,4,2022-11-20,2022-11-26,8,8,27,27,0,2,1204,65,0,ALL matches
+Cricsheet,Netherlands Women tour of Thailand,2022,T20,female,international,4,4,2022-11-29,2022-12-03,8,8,26,26,0,2,719,40,0,ALL matches
+Cricsheet,Netherlands Women's ODI Tri-Series,2024,ODI,female,international,6,6,2024-08-05,2024-08-12,12,12,37,37,0,3,1875,96,0,ALL matches
+Cricsheet,Netherlands Women's T20I Tri-Series,2023,T20,female,international,2,2,2023-07-12,2023-07-15,4,4,27,27,0,2,332,28,0,ALL matches
+Cricsheet,Netherlands Women's T20I Tri-Series,2024,T20,female,international,3,3,2024-08-14,2024-08-16,5,5,35,35,0,3,509,28,0,ALL matches
+Cricsheet,Netherlands tour of Bangladesh,2025,T20,male,international,3,3,2025-08-30,2025-09-03,5,5,28,28,0,2,611,23,0,ALL matches
+Cricsheet,Netherlands tour of New Zealand,2022,ODI,male,international,3,3,2022-03-29,2022-04-04,6,6,25,25,0,2,1264,50,0,ALL matches
+Cricsheet,Netherlands tour of Oman,2024,T20,male,international,3,3,2024-11-13,2024-11-16,6,6,29,29,0,2,826,42,0,ALL matches
+Cricsheet,Netherlands tour of South Africa,2021,ODI,male,international,1,1,2021-11-26,2021-11-26,2,2,22,22,0,2,276,8,0,ALL matches
+Cricsheet,Netherlands tour of South Africa,2023,ODI,male,international,2,2,2023-03-31,2023-04-02,4,4,25,25,0,2,914,30,0,ALL matches
+Cricsheet,Netherlands tour of Zimbabwe,2023,ODI,male,international,3,3,2023-03-21,2023-03-25,6,6,28,28,0,2,1437,43,0,ALL matches
+Cricsheet,New Zealand Cricket Women's Twenty20,2021,T20,female,club,31,31,2021-01-01,2021-12-10,61,61,99,98,0,6,6684,308,0,ALL matches
+Cricsheet,New Zealand T20I Tri-Series,2022,T20,male,international,7,7,2022-10-07,2022-10-14,14,14,44,44,0,3,2102,74,0,ALL matches
+Cricsheet,New Zealand Women tour of Australia,2024,T20,female,international,3,3,2024-09-19,2024-09-24,6,6,28,28,0,2,783,37,0,ALL matches
+Cricsheet,New Zealand Women tour of Australia,2026,T20,female,international,3,3,2026-10-18,2026-10-22,5,5,23,23,0,2,598,23,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2021,ODI,female,international,5,5,2021-09-16,2021-09-26,10,10,27,27,0,2,1984,82,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2021,T20,female,international,3,3,2021-09-01,2021-09-09,6,6,25,25,0,2,807,35,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2024,ODI,female,international,3,3,2024-06-26,2024-07-03,6,6,27,27,0,2,967,33,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2024,T20,female,international,5,5,2024-07-06,2024-07-17,10,10,29,29,0,2,1189,58,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2026,ODI,female,international,2,2,2026-05-10,2026-05-16,4,4,24,24,0,2,675,28,0,ALL matches
+Cricsheet,New Zealand Women tour of England,2026,T20,female,international,3,3,2026-05-20,2026-05-25,6,6,25,25,0,2,705,31,0,ALL matches
+Cricsheet,New Zealand Women tour of India,2024,ODI,female,international,3,3,2024-10-24,2024-10-29,6,6,27,27,0,2,1252,46,0,ALL matches
+Cricsheet,New Zealand Women tour of South Africa,2023,ODI,female,international,3,3,2023-09-24,2023-10-01,6,6,24,24,0,2,1282,40,0,ALL matches
+Cricsheet,New Zealand Women tour of South Africa,2023,T20,female,international,3,3,2023-10-08,2023-10-15,5,5,28,28,0,2,715,24,0,ALL matches
+Cricsheet,New Zealand Women tour of Sri Lanka,2023,T20,female,international,3,3,2023-07-08,2023-07-12,6,6,29,29,0,2,684,27,0,ALL matches
+Cricsheet,New Zealand Women tour of West Indies,2022,ODI,female,international,3,3,2022-09-19,2022-09-25,6,6,27,27,0,2,907,42,0,ALL matches
+Cricsheet,New Zealand Women tour of West Indies,2022,T20,female,international,5,5,2022-09-28,2022-10-06,12,12,29,29,0,2,983,57,0,ALL matches
+Cricsheet,New Zealand tour of Australia,2022,ODI,male,international,3,3,2022-09-06,2022-09-11,6,6,27,27,0,2,1197,50,0,ALL matches
+Cricsheet,New Zealand tour of Bangladesh,2021,T20,male,international,5,5,2021-09-01,2021-09-10,10,10,30,30,0,2,1054,65,0,ALL matches
+Cricsheet,New Zealand tour of Bangladesh,2023,ODI,male,international,3,3,2023-09-21,2023-09-26,5,5,30,30,0,2,862,38,0,ALL matches
+Cricsheet,New Zealand tour of Bangladesh,2023,Test,male,international,2,2,2023-11-28,2023-12-06,8,8,23,23,0,2,1701,73,0,ALL matches
+Cricsheet,New Zealand tour of Bangladesh,2026,ODI,male,international,3,3,2026-04-17,2026-04-23,6,6,26,26,0,2,1262,50,0,ALL matches
+Cricsheet,New Zealand tour of Bangladesh,2026,T20,male,international,2,2,2026-04-27,2026-05-02,4,4,25,25,0,2,543,22,0,ALL matches
+Cricsheet,New Zealand tour of England,2021,Test,male,international,2,2,2021-06-02,2021-06-10,8,8,29,29,0,2,1693,60,0,ALL matches
+Cricsheet,New Zealand tour of England,2022,Test,male,international,3,3,2022-06-02,2022-06-23,12,12,29,29,0,2,3621,98,0,ALL matches
+Cricsheet,New Zealand tour of England,2023,ODI,male,international,4,4,2023-09-08,2023-09-15,8,8,30,30,0,2,1944,61,0,ALL matches
+Cricsheet,New Zealand tour of England,2023,T20,male,international,4,4,2023-08-30,2023-09-05,8,8,28,28,0,2,1215,50,0,ALL matches
+Cricsheet,New Zealand tour of England,2026,Test,male,international,3,3,2026-06-04,2026-06-25,12,12,32,32,0,2,2931,116,0,ALL matches
+Cricsheet,New Zealand tour of India,2021,T20,male,international,3,3,2021-11-17,2021-11-21,6,6,28,28,0,2,884,35,0,ALL matches
+Cricsheet,New Zealand tour of India,2021,Test,male,international,2,2,2021-11-25,2021-12-03,8,8,26,26,0,2,1778,72,0,ALL matches
+Cricsheet,New Zealand tour of India,2023,ODI,male,international,3,3,2023-01-18,2023-01-24,6,6,25,25,0,2,1514,46,0,ALL matches
+Cricsheet,New Zealand tour of India,2023,T20,male,international,3,3,2023-01-27,2023-02-01,6,6,24,24,0,2,789,36,0,ALL matches
+Cricsheet,New Zealand tour of India,2024,Test,male,international,3,3,2024-10-16,2024-11-01,12,12,27,27,0,2,2600,108,0,ALL matches
+Cricsheet,New Zealand tour of India,2026,ODI,male,international,3,3,2026-01-11,2026-01-18,6,6,25,25,0,2,1753,40,0,ALL matches
+Cricsheet,New Zealand tour of India,2026,T20,male,international,5,5,2026-01-21,2026-01-31,10,10,31,31,0,2,1948,63,0,ALL matches
+Cricsheet,New Zealand tour of Ireland,2022,ODI,male,international,3,3,2022-07-10,2022-07-15,6,6,26,26,0,2,1636,43,0,ALL matches
+Cricsheet,New Zealand tour of Ireland,2022,T20,male,international,3,3,2022-07-18,2022-07-22,6,6,23,23,0,2,876,41,0,ALL matches
+Cricsheet,New Zealand tour of Ireland,2026,Test,male,international,1,1,2026-05-27,2026-05-27,3,3,22,22,0,2,819,25,0,ALL matches
+Cricsheet,New Zealand tour of Netherlands,2022,T20,male,international,2,2,2022-08-04,2022-08-05,4,4,24,24,0,2,547,22,0,ALL matches
+Cricsheet,New Zealand tour of Pakistan,2022,Test,male,international,1,1,2022-12-26,2022-12-26,4,4,22,22,0,2,1365,28,0,ALL matches
+Cricsheet,New Zealand tour of Pakistan,2023,ODI,male,international,8,8,2023-01-09,2023-05-07,16,16,44,44,0,2,4280,109,0,ALL matches
+Cricsheet,New Zealand tour of Pakistan,2023,T20,male,international,5,5,2023-04-14,2023-04-24,9,9,28,28,0,2,1418,57,0,ALL matches
+Cricsheet,New Zealand tour of Pakistan,2023,Test,male,international,1,1,2023-01-02,2023-01-02,4,4,22,22,0,2,1374,33,0,ALL matches
+Cricsheet,New Zealand tour of Pakistan,2024,T20,male,international,5,5,2024-04-18,2024-04-27,9,9,31,31,0,2,1168,48,0,ALL matches
+Cricsheet,New Zealand tour of Scotland,2022,ODI,male,international,1,1,2022-07-31,2022-07-31,2,2,22,22,0,2,592,13,0,ALL matches
+Cricsheet,New Zealand tour of Scotland,2022,T20,male,international,2,2,2022-07-27,2022-07-29,4,4,28,28,0,2,747,25,0,ALL matches
+Cricsheet,New Zealand tour of Sri Lanka,2024,ODI,male,international,3,3,2024-11-13,2024-11-19,5,5,29,29,0,2,981,31,0,ALL matches
+Cricsheet,New Zealand tour of Sri Lanka,2024,T20,male,international,2,2,2024-11-09,2024-11-10,4,4,23,23,0,2,437,36,0,ALL matches
+Cricsheet,New Zealand tour of Sri Lanka,2024,Test,male,international,2,2,2024-09-18,2024-09-26,7,7,24,24,0,2,2120,63,0,ALL matches
+Cricsheet,New Zealand tour of United Arab Emirates,2023,T20,male,international,3,3,2023-08-17,2023-08-20,6,6,26,26,0,2,832,38,0,ALL matches
+Cricsheet,New Zealand tour of West Indies,2022,ODI,male,international,3,3,2022-08-17,2022-08-21,6,6,25,25,0,2,1298,47,0,ALL matches
+Cricsheet,New Zealand tour of West Indies,2022,T20,male,international,3,3,2022-08-10,2022-08-14,6,6,27,27,0,2,944,34,0,ALL matches
+Cricsheet,New Zealand tour of West Indies,2026,ODI,male,international,5,5,2026-07-11,2026-07-21,10,10,30,30,0,2,1910,72,0,ALL matches
+Cricsheet,New Zealand tour of Zimbabwe,2025,Test,male,international,2,2,2025-07-30,2025-08-07,7,7,27,27,0,2,1402,52,0,ALL matches
+Cricsheet,Nigeria Cricket Federation Women's T20I Tournament,2023,T20,female,international,1,1,2023-03-27,2023-03-27,2,2,22,22,0,2,171,12,0,ALL matches
+Cricsheet,Nigeria Invitational Women's T20I Tournament,2026,T20,female,international,4,4,2026-03-20,2026-03-28,8,8,39,39,0,3,690,51,0,ALL matches
+Cricsheet,Nigeria Quadrangular T20 Series,2026,T20,male,international,5,5,2026-09-21,2026-09-27,10,10,41,41,0,3,903,58,0,ALL matches
+Cricsheet,Nigeria tour of Kenya,2024,T20,male,international,5,5,2024-07-12,2024-07-17,10,10,29,29,0,2,1389,64,0,ALL matches
+Cricsheet,No Frills T20I Series,2025,T20,male,international,4,4,2025-06-12,2025-06-13,8,8,58,58,0,4,1232,51,0,ALL matches
+Cricsheet,Nordic T20 Cup,2023,T20,male,international,6,6,2023-05-18,2023-05-21,14,14,56,56,0,4,1201,73,0,ALL matches
+Cricsheet,Nordic T20 Cup,2024,T20,male,international,3,3,2024-06-14,2024-06-16,6,6,27,27,0,2,658,37,0,ALL matches
+Cricsheet,Nordic T20 Cup,2025,T20,male,international,6,6,2025-06-13,2025-06-15,12,12,52,52,0,4,1567,84,0,ALL matches
+Cricsheet,Nordic Women T20 Cup,2023,T20,female,international,2,2,2023-08-25,2023-08-26,4,4,24,24,0,2,170,13,0,ALL matches
+Cricsheet,Nordic Women T20 Cup,2024,T20,female,international,4,4,2024-08-10,2024-08-11,8,8,49,49,0,4,588,42,0,ALL matches
+Cricsheet,Nordic Women T20 Cup,2025,T20,female,international,10,10,2025-08-29,2025-08-31,20,20,65,65,0,5,1598,104,0,ALL matches
+Cricsheet,Nordic Women T20 Cup,2026,T20,female,international,5,5,2026-08-28,2026-08-30,9,9,40,40,0,3,806,44,0,ALL matches
+Cricsheet,North America Cup,2026,T20,male,international,5,5,2026-09-23,2026-09-27,10,10,38,38,0,3,1087,64,0,ALL matches
+Cricsheet,North America T20 Cup,2025,T20,male,international,13,13,2025-04-19,2025-04-27,26,26,71,71,0,5,2847,140,0,ALL matches
+Cricsheet,Norway Tri-Nation T20I Series,2025,T20,male,international,3,3,2025-08-17,2025-08-17,6,6,35,35,0,3,865,38,0,ALL matches
+Cricsheet,Norway Women tour of Portugal,2025,T20,female,international,3,3,2025-04-07,2025-04-09,6,6,23,23,0,2,546,26,0,ALL matches
+Cricsheet,Norway Women tour of Sweden,2021,T20,female,international,1,1,2021-08-29,2021-08-29,2,2,22,22,0,2,64,13,0,ALL matches
+Cricsheet,Norway tour of Portugal,2025,T20,male,international,3,3,2025-04-07,2025-04-09,6,6,24,24,0,2,804,41,0,ALL matches
+Cricsheet,Oman Quadrangular T20I Series,2022,T20,male,international,6,6,2022-02-11,2022-02-14,12,12,56,56,0,4,1734,64,0,ALL matches
+Cricsheet,Oman Women tour of Qatar,2026,T20,female,international,5,5,2026-02-09,2026-02-14,10,10,28,28,0,2,1094,47,0,ALL matches
+Cricsheet,Oman Women's T20I Tri-Series,2025,T20,female,international,3,3,2025-12-06,2025-12-10,6,6,38,38,0,3,530,27,0,ALL matches
+Cricsheet,One-Day Cup,2023,ODM,male,club,73,73,2023-08-01,2023-09-16,146,146,291,291,0,18,34405,1060,0,ALL matches
+Cricsheet,One-Day Cup,2024,ODM,male,club,76,76,2024-07-24,2024-09-22,151,151,288,288,0,18,32977,1105,0,ALL matches
+Cricsheet,One-Day Cup,2025,ODM,male,club,75,75,2025-08-05,2025-09-20,150,150,297,296,0,18,38107,1096,0,ALL matches
+Cricsheet,One-Day Cup,2026,ODM,male,club,77,77,2026-07-21,2026-09-20,154,154,308,307,0,18,38858,1149,0,ALL matches
+Cricsheet,One-Day Cup (Australia),2024,ODM,male,club,13,13,2024-09-22,2024-12-03,25,25,105,105,0,6,4988,182,0,ALL matches
+Cricsheet,One-Day Cup (Australia),2025,ODM,male,club,23,23,2025-02-05,2025-12-02,46,46,136,134,0,6,10800,364,0,ALL matches
+Cricsheet,One-Day Cup (Australia),2026,ODM,male,club,22,22,2026-02-03,2026-11-16,44,44,135,133,0,6,10250,324,0,ALL matches
+Cricsheet,PacificAus Sports Cricket Invitational,2025,T20,female,international,6,6,2025-06-15,2025-06-21,12,12,39,39,0,3,792,79,0,ALL matches
+Cricsheet,Pakistan ODI Tri-Series,2026,ODI,male,international,7,7,2026-10-18,2026-10-31,14,14,41,41,0,3,3893,106,0,ALL matches
+Cricsheet,Pakistan Super League,2021,T20,male,club,34,34,2021-02-20,2021-06-24,68,68,130,130,0,6,10545,382,0,ALL matches
+Cricsheet,Pakistan Super League,2022,T20,male,club,34,34,2022-01-27,2022-02-27,70,70,127,127,0,6,10962,399,0,ALL matches
+Cricsheet,Pakistan Super League,2023,T20,male,club,34,34,2023-02-13,2023-03-18,68,68,119,119,0,6,11423,420,0,ALL matches
+Cricsheet,Pakistan Super League,2024,T20,male,club,32,32,2024-02-17,2024-03-18,64,64,111,111,0,6,10317,376,0,ALL matches
+Cricsheet,Pakistan Super League,2025,T20,male,club,34,34,2025-04-11,2025-05-25,67,67,127,127,0,6,10608,435,0,ALL matches
+Cricsheet,Pakistan Super League,2026,T20,male,club,43,43,2026-03-26,2026-05-03,86,86,142,142,0,8,13884,504,0,ALL matches
+Cricsheet,Pakistan T20I Tri-Series,2025,T20,male,international,7,7,2025-11-18,2025-11-29,14,14,42,42,0,3,1904,80,0,ALL matches
+Cricsheet,Pakistan Tri-Nation Series,2025,ODI,male,international,4,4,2025-02-08,2025-02-14,8,8,43,43,0,3,2254,47,0,ALL matches
+Cricsheet,Pakistan Women tour of Australia,2023,ODI,female,international,3,3,2023-01-16,2023-01-21,6,6,27,27,0,2,1031,31,0,ALL matches
+Cricsheet,Pakistan Women tour of Australia,2023,T20,female,international,2,2,2023-01-24,2023-01-26,4,4,23,23,0,2,407,21,0,ALL matches
+Cricsheet,Pakistan Women tour of Bangladesh,2023,ODI,female,international,3,3,2023-11-04,2023-11-10,8,8,25,25,0,2,793,38,0,ALL matches
+Cricsheet,Pakistan Women tour of Bangladesh,2023,T20,female,international,3,3,2023-10-25,2023-10-29,6,6,28,28,0,2,588,34,0,ALL matches
+Cricsheet,Pakistan Women tour of England,2024,ODI,female,international,3,3,2024-05-23,2024-05-29,5,5,24,24,0,2,835,32,0,ALL matches
+Cricsheet,Pakistan Women tour of England,2024,T20,female,international,3,3,2024-05-11,2024-05-19,6,6,28,28,0,2,766,39,0,ALL matches
+Cricsheet,Pakistan Women tour of Ireland,2025,T20,female,international,3,3,2025-08-06,2025-08-10,6,6,26,26,0,2,882,32,0,ALL matches
+Cricsheet,Pakistan Women tour of New Zealand,2023,ODI,female,international,3,3,2023-12-12,2023-12-18,8,8,26,26,0,2,1458,43,0,ALL matches
+Cricsheet,Pakistan Women tour of New Zealand,2023,T20,female,international,3,3,2023-12-03,2023-12-09,6,6,30,30,0,2,703,28,0,ALL matches
+Cricsheet,Pakistan Women tour of South Africa,2021,ODI,female,international,3,3,2021-01-20,2021-01-26,6,6,28,28,0,2,1194,47,0,ALL matches
+Cricsheet,Pakistan Women tour of South Africa,2021,T20,female,international,3,3,2021-01-29,2021-02-03,6,6,29,29,0,2,655,30,0,ALL matches
+Cricsheet,Pakistan Women tour of South Africa,2026,ODI,female,international,2,2,2026-02-25,2026-03-01,4,4,27,27,0,2,1130,36,0,ALL matches
+Cricsheet,Pakistan Women tour of South Africa,2026,T20,female,international,3,3,2026-02-10,2026-02-16,6,6,29,29,0,2,738,33,0,ALL matches
+Cricsheet,Pakistan Women tour of Sri Lanka,2026,ODI,female,international,3,3,2026-07-23,2026-07-28,6,6,24,24,0,2,1284,31,0,ALL matches
+Cricsheet,Pakistan Women tour of Sri Lanka,2026,T20,female,international,3,3,2026-07-31,2026-08-04,6,6,29,29,0,2,902,29,0,ALL matches
+Cricsheet,Pakistan Women tour of West Indies,2021,ODI,female,international,5,5,2021-07-07,2021-07-18,10,10,31,31,0,2,1668,66,0,ALL matches
+Cricsheet,Pakistan Women tour of West Indies,2021,T20,female,international,3,3,2021-06-30,2021-07-04,6,6,24,24,0,2,640,33,0,ALL matches
+Cricsheet,Pakistan Women tour of Zimbabwe,2021,ODM,female,international,1,1,2021-02-09,2021-02-09,2,2,22,22,0,2,298,14,0,ALL matches
+Cricsheet,Pakistan tour of Australia,2023,Test,male,international,2,2,2023-12-14,2023-12-26,8,8,25,25,0,2,1952,74,0,ALL matches
+Cricsheet,Pakistan tour of Australia,2024,ODI,male,international,3,3,2024-11-04,2024-11-10,6,6,27,27,0,2,953,38,0,ALL matches
+Cricsheet,Pakistan tour of Australia,2024,T20,male,international,3,3,2024-11-14,2024-11-18,6,6,24,24,0,2,636,42,0,ALL matches
+Cricsheet,Pakistan tour of Australia,2024,Test,male,international,1,1,2024-01-03,2024-01-03,4,4,22,22,0,2,831,32,0,ALL matches
+Cricsheet,Pakistan tour of Bangladesh,2021,T20,male,international,3,3,2021-11-19,2021-11-22,6,6,30,30,0,2,684,32,0,ALL matches
+Cricsheet,Pakistan tour of Bangladesh,2021,Test,male,international,2,2,2021-11-26,2021-12-04,7,7,26,26,0,2,1528,54,0,ALL matches
+Cricsheet,Pakistan tour of Bangladesh,2025,T20,male,international,3,3,2025-07-20,2025-07-24,6,6,30,30,0,2,723,44,0,ALL matches
+Cricsheet,Pakistan tour of Bangladesh,2026,ODI,male,international,3,3,2026-03-11,2026-03-15,6,6,25,25,0,2,1115,45,0,ALL matches
+Cricsheet,Pakistan tour of Bangladesh,2026,Test,male,international,2,2,2026-05-08,2026-05-16,8,8,27,27,0,2,2315,79,0,ALL matches
+Cricsheet,Pakistan tour of England,2021,ODI,male,international,3,3,2021-07-08,2021-07-13,6,6,22,22,0,2,1332,46,0,ALL matches
+Cricsheet,Pakistan tour of England,2021,T20,male,international,3,3,2021-07-16,2021-07-20,6,6,27,27,0,2,1055,44,0,ALL matches
+Cricsheet,Pakistan tour of England,2024,T20,male,international,2,2,2024-05-25,2024-05-30,4,4,25,25,0,2,632,29,0,ALL matches
+Cricsheet,Pakistan tour of England,2026,Test,male,international,3,3,2026-08-19,2026-09-09,11,11,27,27,0,2,2460,97,0,ALL matches
+Cricsheet,Pakistan tour of Ireland,2024,T20,male,international,3,3,2024-05-10,2024-05-14,6,6,27,27,0,2,1059,30,0,ALL matches
+Cricsheet,Pakistan tour of Netherlands,2022,ODI,male,international,3,3,2022-08-16,2022-08-21,6,6,28,28,0,2,1311,43,0,ALL matches
+Cricsheet,Pakistan tour of New Zealand,2021,Test,male,international,1,1,2021-01-03,2021-01-03,3,3,22,22,0,2,1054,26,0,ALL matches
+Cricsheet,Pakistan tour of New Zealand,2024,T20,male,international,5,5,2024-01-12,2024-01-21,10,10,32,32,0,2,1642,71,0,ALL matches
+Cricsheet,Pakistan tour of New Zealand,2025,ODI,male,international,3,3,2025-03-29,2025-04-05,6,6,29,29,0,2,1430,53,0,ALL matches
+Cricsheet,Pakistan tour of New Zealand,2025,T20,male,international,5,5,2025-03-16,2025-03-26,10,10,30,30,0,2,1360,62,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2021,ODI,male,international,3,3,2021-04-02,2021-04-07,6,6,33,33,0,2,1745,44,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2021,T20,male,international,4,4,2021-04-10,2021-04-16,8,8,28,28,0,2,1310,47,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2024,ODI,male,international,3,3,2024-12-17,2024-12-22,6,6,30,30,0,2,1557,52,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2024,T20,male,international,2,2,2024-12-10,2024-12-13,4,4,25,25,0,2,725,25,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2024,Test,male,international,1,1,2024-12-26,2024-12-26,4,4,22,22,0,2,843,38,0,ALL matches
+Cricsheet,Pakistan tour of South Africa,2025,Test,male,international,1,1,2025-01-03,2025-01-03,4,4,22,22,0,2,1271,28,0,ALL matches
+Cricsheet,Pakistan tour of Sri Lanka,2022,Test,male,international,2,2,2022-07-16,2022-07-24,8,8,26,26,0,2,2261,71,0,ALL matches
+Cricsheet,Pakistan tour of Sri Lanka,2023,Test,male,international,2,2,2023-07-16,2023-07-24,7,7,25,25,0,2,2033,58,0,ALL matches
+Cricsheet,Pakistan tour of Sri Lanka,2026,T20,male,international,2,2,2026-01-07,2026-01-11,4,4,26,26,0,2,534,27,0,ALL matches
+Cricsheet,Pakistan tour of West Indies,2021,T20,male,international,4,4,2021-07-28,2021-08-03,5,5,26,26,0,2,407,15,0,ALL matches
+Cricsheet,Pakistan tour of West Indies,2021,Test,male,international,2,2,2021-08-12,2021-08-20,8,8,24,24,0,2,1570,70,0,ALL matches
+Cricsheet,Pakistan tour of West Indies,2025,ODI,male,international,3,3,2025-08-08,2025-08-12,6,6,26,26,0,2,1210,42,0,ALL matches
+Cricsheet,Pakistan tour of West Indies,2025,T20,male,international,3,3,2025-07-31,2025-08-03,6,6,26,26,0,2,913,37,0,ALL matches
+Cricsheet,Pakistan tour of West Indies,2026,Test,male,international,2,2,2026-07-25,2026-08-02,8,8,26,26,0,2,1668,70,0,ALL matches
+Cricsheet,Pakistan tour of Zimbabwe,2021,T20,male,international,3,3,2021-04-21,2021-04-25,6,6,29,29,0,2,771,39,0,ALL matches
+Cricsheet,Pakistan tour of Zimbabwe,2021,Test,male,international,2,2,2021-04-29,2021-05-07,6,6,24,24,0,2,1552,54,0,ALL matches
+Cricsheet,Pakistan tour of Zimbabwe,2024,ODI,male,international,3,3,2024-11-24,2024-11-28,6,6,26,26,0,2,1026,40,0,ALL matches
+Cricsheet,Pakistan tour of Zimbabwe,2024,T20,male,international,3,3,2024-12-01,2024-12-05,6,6,28,28,0,2,633,36,0,ALL matches
+Cricsheet,Papua New Guinea Women tour of Zimbabwe,2024,ODI,female,international,2,2,2024-03-26,2024-03-28,4,4,30,30,0,2,515,34,0,ALL matches
+Cricsheet,Papua New Guinea Women tour of Zimbabwe,2024,T20,female,international,3,3,2024-03-30,2024-04-02,8,8,27,27,0,2,636,18,0,ALL matches
+Cricsheet,Papua New Guinea tour of Guernsey,2025,T20,male,international,1,1,2025-08-14,2025-08-14,2,2,22,22,0,2,314,8,0,ALL matches
+Cricsheet,Papua New Guinea tour of Malaysia,2024,T20,male,international,2,2,2024-03-16,2024-03-17,4,4,24,24,0,2,559,25,0,ALL matches
+Cricsheet,Papua New Guinea tour of Nepal,2022,ODI,male,international,2,2,2022-03-25,2022-03-26,4,4,26,26,0,2,1075,30,0,ALL matches
+Cricsheet,Papua New Guinea tour of Oman,2024,T20,male,international,3,3,2024-03-06,2024-03-08,6,6,30,30,0,2,771,32,0,ALL matches
+Cricsheet,Papua New Guinea tour of Singapore,2022,T20,male,international,2,2,2022-07-02,2022-07-03,4,4,23,23,0,2,682,26,0,ALL matches
+Cricsheet,Papua New Guinea v Scotland T20I Match,2021,T20,male,international,1,1,2021-10-08,2021-10-08,2,2,22,22,0,2,293,7,0,ALL matches
+Cricsheet,Papua New Guinea v United States of America ODI Series,2021,ODI,male,international,2,2,2021-09-06,2021-09-09,4,4,26,26,0,2,687,29,0,ALL matches
+Cricsheet,Pearl of Africa T20I Series,2025,T20,male,international,11,11,2025-07-17,2025-07-27,22,22,56,56,0,4,2443,138,0,ALL matches
+Cricsheet,Philippines Women tour of Singapore,2024,T20,female,international,3,3,2024-12-24,2024-12-27,6,6,25,25,0,2,557,26,0,ALL matches
+Cricsheet,Philippines tour of Indonesia,2023,T20,male,international,6,6,2023-12-22,2023-12-26,14,14,27,27,0,2,1419,70,0,ALL matches
+Cricsheet,Plunket Shield,2021,MDM,male,club,21,21,2021-03-11,2021-11-22,76,76,103,102,0,6,18761,599,0,ALL matches
+Cricsheet,Plunket Shield,2022,MDM,male,club,26,26,2022-02-04,2022-11-14,96,95,129,126,0,6,22162,783,0,ALL matches
+Cricsheet,Plunket Shield,2023,MDM,male,club,24,24,2023-02-25,2023-11-15,91,91,121,116,0,6,22767,748,0,ALL matches
+Cricsheet,Plunket Shield,2024,MDM,male,club,24,24,2024-02-29,2024-12-07,87,87,124,121,0,6,22687,728,0,ALL matches
+Cricsheet,Plunket Shield,2025,MDM,male,club,24,24,2025-03-05,2025-12-13,90,90,123,118,0,6,23927,754,0,ALL matches
+Cricsheet,Plunket Shield,2026,MDM,male,club,18,18,2026-02-28,2026-11-28,67,67,102,101,0,6,16122,575,0,ALL matches
+Cricsheet,Portugal T20 Tri-Series,2021,T20,male,international,3,3,2021-08-20,2021-08-22,6,6,35,35,0,3,903,26,0,ALL matches
+Cricsheet,Portugal T20 Tri-Series,2026,T20,male,international,9,9,2026-04-05,2026-04-09,18,18,42,42,0,3,2370,127,0,ALL matches
+Cricsheet,Portugal tour of Finland,2026,T20,male,international,2,2,2026-07-03,2026-07-04,4,4,24,24,0,2,564,25,0,ALL matches
+Cricsheet,Portugal tour of Sweden,2026,T20,male,international,3,3,2026-07-01,2026-07-02,8,8,26,26,0,2,872,37,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Bulgaria),2023,T20,male,international,6,6,2023-06-23,2023-06-24,12,12,48,48,0,4,1166,65,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Hong Kong),2023,T20,male,international,8,8,2023-03-08,2023-03-12,16,16,53,53,0,4,2207,111,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Hong Kong),2025,T20,male,international,8,8,2025-04-09,2025-04-13,15,15,49,49,0,4,2244,86,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Malawi),2025,T20,male,international,11,11,2025-07-05,2025-07-13,22,22,54,54,0,4,3051,125,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Malaysia),2022,T20,male,international,22,22,2022-07-02,2022-12-23,42,42,101,101,0,7,4596,232,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Malaysia),2025,T20,male,international,13,13,2025-04-24,2025-05-02,25,25,54,54,0,4,3011,166,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Thailand),2024,T20,male,international,8,8,2024-02-12,2024-02-16,16,16,56,56,0,4,1704,82,0,ALL matches
+Cricsheet,Quadrangular Twenty20 Series (Thailand),2026,T20,male,international,8,8,2026-02-25,2026-02-28,18,18,54,54,0,4,1629,117,0,ALL matches
+Cricsheet,Rachael Heyhoe Flint Trophy,2021,ODM,female,club,30,30,2021-05-29,2021-09-25,60,60,138,138,0,8,11555,438,0,ALL matches
+Cricsheet,Rachael Heyhoe Flint Trophy,2022,ODM,female,club,26,26,2022-07-02,2022-09-25,52,52,141,139,0,8,10231,402,0,ALL matches
+Cricsheet,Rachael Heyhoe Flint Trophy,2023,ODM,female,club,52,52,2023-04-22,2023-09-24,101,101,154,153,0,8,18214,723,0,ALL matches
+Cricsheet,Rachael Heyhoe Flint Trophy,2024,ODM,female,club,58,58,2024-04-20,2024-09-21,114,114,147,143,0,8,21570,810,0,ALL matches
+Cricsheet,Royal London One-Day Cup,2021,ODM,male,club,72,72,2021-07-22,2021-08-19,140,140,277,277,0,18,30096,929,0,ALL matches
+Cricsheet,Royal London One-Day Cup,2022,ODM,male,club,74,74,2022-08-02,2022-08-30,148,148,280,280,0,18,36471,1079,0,ALL matches
+Cricsheet,Rwanda Tri-Nation T20I Series,2025,T20,male,international,13,13,2025-07-18,2025-07-27,26,26,40,40,0,3,3096,129,0,ALL matches
+Cricsheet,Rwanda Women tour of Kenya,2024,T20,female,international,5,5,2024-09-10,2024-09-14,10,10,28,28,0,2,947,66,0,ALL matches
+Cricsheet,Rwanda tour of Malawi,2024,T20,male,international,3,3,2024-10-09,2024-10-13,6,6,26,26,0,2,533,35,0,ALL matches
+Cricsheet,SA20,2023,T20,male,club,33,33,2023-01-10,2023-02-11,64,64,108,108,0,6,9116,404,0,ALL matches
+Cricsheet,SA20,2024,T20,male,club,33,33,2024-01-11,2024-02-10,65,65,99,99,0,6,9684,390,0,ALL matches
+Cricsheet,SA20,2025,T20,male,club,41,41,2025-01-09,2025-12-31,79,79,161,134,0,6,11122,457,0,ALL matches
+Cricsheet,SA20,2026,T20,male,club,23,23,2026-01-01,2026-01-25,47,47,94,94,0,6,6746,260,0,ALL matches
+Cricsheet,SEA Games Men's Twenty20 Cricket Competition,2025,T20,male,international,10,10,2025-12-09,2025-12-13,20,20,64,64,0,5,2279,144,0,ALL matches
+Cricsheet,SEA Games Women's Twenty20 Cricket Competition,2025,T20,female,international,10,10,2025-12-15,2025-12-19,20,20,80,80,0,6,1715,128,0,ALL matches
+Cricsheet,Saudari Cup,2022,T20,female,international,3,3,2022-07-08,2022-07-10,6,6,28,28,0,2,491,33,0,ALL matches
+Cricsheet,Saudi Arabia tour of Qatar,2025,T20,male,international,4,4,2025-07-19,2025-07-23,10,10,29,29,0,2,1207,57,0,ALL matches
+Cricsheet,Scotland T20 Tri-Series,2025,T20,male,international,6,6,2025-06-15,2025-06-20,18,18,47,47,0,3,1773,85,0,ALL matches
+Cricsheet,Scotland Women tour of Ireland,2021,T20,female,international,4,4,2021-05-24,2021-05-27,8,8,25,25,0,2,746,55,0,ALL matches
+Cricsheet,Scotland Women tour of Malaysia,2022,T20,female,international,2,2,2022-01-19,2022-01-22,4,4,33,33,0,3,359,19,0,ALL matches
+Cricsheet,Scotland Women's T20I Tri-Series,2026,T20,female,international,6,6,2026-05-28,2026-06-04,12,12,42,42,0,3,1445,58,0,ALL matches
+Cricsheet,Scotland tour of Namibia,2026,T20,male,international,3,3,2026-04-15,2026-04-18,6,6,30,30,0,2,943,32,0,ALL matches
+Cricsheet,Scotland tour of Netherlands,2021,ODI,male,international,2,2,2021-05-19,2021-05-20,4,4,26,26,0,2,611,27,0,ALL matches
+Cricsheet,Scotland tour of United Arab Emirates,2024,T20,male,international,3,3,2024-03-11,2024-03-14,6,6,28,28,0,2,641,45,0,ALL matches
+Cricsheet,Serbia Women tour of Bulgaria,2026,T20,female,international,4,4,2026-06-26,2026-06-28,8,8,28,28,0,2,694,46,0,ALL matches
+Cricsheet,Serbia Women's T20I Tri-Series,2026,T20,female,international,5,5,2026-09-04,2026-09-06,10,10,42,42,0,3,696,55,0,ALL matches
+Cricsheet,Serbia tour of Gibraltar,2023,T20,male,international,2,2,2023-10-05,2023-10-05,4,4,24,24,0,2,328,18,0,ALL matches
+Cricsheet,Serbia tour of Gibraltar,2024,T20,male,international,2,2,2024-09-30,2024-09-30,4,4,23,23,0,2,399,23,0,ALL matches
+Cricsheet,Seychelles in Kenya T20I Match,2024,T20,male,international,1,1,2024-10-18,2024-10-18,2,2,22,22,0,2,236,15,0,ALL matches
+Cricsheet,Sheffield Shield,2021,MDM,male,club,21,21,2021-02-17,2021-11-23,74,74,114,112,0,6,18323,596,0,ALL matches
+Cricsheet,Sheffield Shield,2022,MDM,male,club,28,28,2022-02-09,2022-12-01,100,100,129,127,0,6,23215,833,0,ALL matches
+Cricsheet,Sheffield Shield,2023,MDM,male,club,31,31,2023-02-09,2023-11-28,117,117,131,128,0,6,26886,979,0,ALL matches
+Cricsheet,Sheffield Shield,2024,MDM,male,club,31,31,2024-02-03,2024-12-06,116,116,136,134,0,6,28878,1016,0,ALL matches
+Cricsheet,Sheffield Shield,2025,MDM,male,club,31,31,2025-02-08,2025-12-05,118,118,136,134,0,6,28237,1014,0,ALL matches
+Cricsheet,Sheffield Shield,2026,MDM,male,club,31,31,2026-02-05,2026-12-03,118,118,142,137,0,6,27145,1031,0,ALL matches
+Cricsheet,Sierra Leone tour of Nigeria,2021,T20,male,international,5,5,2021-10-19,2021-10-26,10,10,29,29,0,2,848,69,0,ALL matches
+Cricsheet,Singapore Women tour of Cambodia,2023,T20,female,international,4,4,2023-02-09,2023-02-12,8,8,27,27,0,2,235,47,0,ALL matches
+Cricsheet,Singapore Women tour of Japan,2024,T20,female,international,5,5,2024-10-01,2024-10-06,10,10,30,30,0,2,699,53,0,ALL matches
+Cricsheet,Singapore Women's T20I Tri-Series,2024,T20,female,international,10,10,2024-10-21,2024-10-30,20,20,43,43,0,3,1755,116,0,ALL matches
+Cricsheet,Slovenia tour of Austria,2025,T20,male,international,3,3,2025-05-17,2025-05-18,6,6,28,28,0,2,664,46,0,ALL matches
+Cricsheet,Slovenia tour of Hungary,2025,T20,male,international,3,3,2025-06-21,2025-06-22,6,6,27,27,0,2,879,41,0,ALL matches
+Cricsheet,Slovenia tour of Serbia,2025,T20,male,international,2,2,2025-06-07,2025-06-08,4,4,25,25,0,2,746,15,0,ALL matches
+Cricsheet,Sofia Twenty20,2021,T20,male,international,6,6,2021-06-24,2021-06-26,12,12,51,51,0,4,1437,73,0,ALL matches
+Cricsheet,Sofia Twenty20,2022,T20,male,international,4,4,2022-06-24,2022-06-26,8,8,29,29,0,2,1493,36,0,ALL matches
+Cricsheet,South Africa Women tour of Australia,2024,ODI,female,international,3,3,2024-02-03,2024-02-10,6,6,25,25,0,2,897,45,0,ALL matches
+Cricsheet,South Africa Women tour of Australia,2024,T20,female,international,3,3,2024-01-27,2024-01-30,6,6,23,23,0,2,861,26,0,ALL matches
+Cricsheet,South Africa Women tour of Australia,2024,Test,female,international,1,1,2024-02-15,2024-02-15,3,3,22,22,0,2,813,29,0,ALL matches
+Cricsheet,South Africa Women tour of England,2022,ODI,female,international,3,3,2022-07-11,2022-07-18,6,6,26,26,0,2,1541,44,0,ALL matches
+Cricsheet,South Africa Women tour of England,2022,T20,female,international,3,3,2022-07-21,2022-07-25,6,6,27,27,0,2,790,31,0,ALL matches
+Cricsheet,South Africa Women tour of England,2022,Test,female,international,1,1,2022-06-27,2022-06-27,3,3,22,22,0,2,842,21,0,ALL matches
+Cricsheet,South Africa Women tour of India,2021,ODI,female,international,3,3,2021-03-07,2021-03-17,6,6,30,30,0,2,973,34,0,ALL matches
+Cricsheet,South Africa Women tour of India,2021,T20,female,international,3,3,2021-03-20,2021-03-23,6,6,27,27,0,2,782,23,0,ALL matches
+Cricsheet,South Africa Women tour of India,2024,ODI,female,international,3,3,2024-06-16,2024-06-23,6,6,28,28,0,2,1397,35,0,ALL matches
+Cricsheet,South Africa Women tour of India,2024,T20,female,international,3,3,2024-07-05,2024-07-09,5,5,26,26,0,2,686,24,0,ALL matches
+Cricsheet,South Africa Women tour of India,2024,Test,female,international,1,1,2024-06-28,2024-06-28,4,4,22,22,0,2,1225,24,0,ALL matches
+Cricsheet,South Africa Women tour of Ireland,2022,ODI,female,international,3,3,2022-06-11,2022-06-17,6,6,24,24,0,2,848,32,0,ALL matches
+Cricsheet,South Africa Women tour of Ireland,2022,T20,female,international,3,3,2022-06-03,2022-06-08,6,6,24,24,0,2,651,31,0,ALL matches
+Cricsheet,South Africa Women tour of New Zealand,2026,ODI,female,international,3,3,2026-03-29,2026-04-04,6,6,27,27,0,2,1673,48,0,ALL matches
+Cricsheet,South Africa Women tour of New Zealand,2026,T20,female,international,5,5,2026-03-15,2026-03-25,10,10,29,29,0,2,1445,58,0,ALL matches
+Cricsheet,South Africa Women tour of Pakistan,2023,ODI,female,international,3,3,2023-09-08,2023-09-14,6,6,28,28,0,2,1089,37,0,ALL matches
+Cricsheet,South Africa Women tour of Pakistan,2023,T20,female,international,3,3,2023-09-01,2023-09-04,6,6,26,26,0,2,846,18,0,ALL matches
+Cricsheet,South Africa Women tour of Pakistan,2024,T20,female,international,3,3,2024-09-16,2024-09-20,6,6,27,27,0,2,860,23,0,ALL matches
+Cricsheet,South Africa Women tour of Pakistan,2025,ODI,female,international,3,3,2025-09-16,2025-09-22,6,6,30,30,0,2,1266,30,0,ALL matches
+Cricsheet,South Africa Women tour of West Indies,2021,ODI,female,international,5,5,2021-09-07,2021-09-19,12,12,36,36,0,2,1442,55,0,ALL matches
+Cricsheet,South Africa Women tour of West Indies,2021,T20,female,international,3,3,2021-08-31,2021-09-04,6,6,24,24,0,2,569,25,0,ALL matches
+Cricsheet,South Africa Women tour of West Indies,2025,ODI,female,international,3,3,2025-06-11,2025-06-17,6,6,26,26,0,2,1301,45,0,ALL matches
+Cricsheet,South Africa Women tour of West Indies,2025,T20,female,international,3,3,2025-06-20,2025-06-23,6,6,25,25,0,2,777,30,0,ALL matches
+Cricsheet,South Africa Women tour of Zimbabwe,2026,T20,female,international,5,5,2026-09-11,2026-09-19,10,10,32,32,0,2,1390,53,0,ALL matches
+Cricsheet,South Africa Women's T20I Tri-Series,2023,T20,female,international,7,7,2023-01-19,2023-02-02,13,13,49,49,0,3,1297,51,0,ALL matches
+Cricsheet,South Africa tour of Australia,2022,Test,male,international,2,2,2022-12-17,2022-12-26,7,7,23,23,0,2,1386,58,0,ALL matches
+Cricsheet,South Africa tour of Australia,2023,Test,male,international,1,1,2023-01-04,2023-01-04,3,3,22,22,0,2,809,16,0,ALL matches
+Cricsheet,South Africa tour of Australia,2025,ODI,male,international,3,3,2025-08-19,2025-08-24,6,6,29,29,0,2,1491,49,0,ALL matches
+Cricsheet,South Africa tour of Australia,2025,T20,male,international,3,3,2025-08-10,2025-08-16,6,6,27,27,0,2,1005,49,0,ALL matches
+Cricsheet,South Africa tour of Bangladesh,2024,Test,male,international,2,2,2024-10-21,2024-10-29,7,7,27,27,0,2,1618,59,0,ALL matches
+Cricsheet,South Africa tour of England,2022,ODI,male,international,3,3,2022-07-19,2022-07-24,5,5,26,26,0,2,1004,35,0,ALL matches
+Cricsheet,South Africa tour of England,2022,T20,male,international,5,5,2022-07-27,2022-08-05,10,10,39,39,0,3,1702,70,0,ALL matches
+Cricsheet,South Africa tour of England,2022,Test,male,international,3,3,2022-08-17,2022-09-08,10,10,28,28,0,2,1827,90,0,ALL matches
+Cricsheet,South Africa tour of England,2025,ODI,male,international,3,3,2025-09-02,2025-09-07,6,6,27,27,0,2,1318,40,0,ALL matches
+Cricsheet,South Africa tour of England,2025,T20,male,international,2,2,2025-09-10,2025-09-12,4,4,24,24,0,2,585,22,0,ALL matches
+Cricsheet,South Africa tour of India,2022,ODI,male,international,3,3,2022-10-06,2022-10-11,6,6,29,29,0,2,1186,34,0,ALL matches
+Cricsheet,South Africa tour of India,2022,T20,male,international,8,8,2022-06-09,2022-10-04,15,15,37,37,0,2,2269,76,0,ALL matches
+Cricsheet,South Africa tour of India,2025,ODI,male,international,3,3,2025-11-30,2025-12-06,6,6,26,26,0,2,1844,39,0,ALL matches
+Cricsheet,South Africa tour of India,2025,T20,male,international,4,4,2025-12-09,2025-12-19,8,8,30,30,0,2,1217,54,0,ALL matches
+Cricsheet,South Africa tour of India,2025,Test,male,international,2,2,2025-11-14,2025-11-22,8,8,25,25,0,2,1578,73,0,ALL matches
+Cricsheet,South Africa tour of Ireland,2021,ODI,male,international,3,3,2021-07-11,2021-07-16,5,5,27,27,0,2,1287,32,0,ALL matches
+Cricsheet,South Africa tour of Ireland,2021,T20,male,international,3,3,2021-07-19,2021-07-24,6,6,30,30,0,2,864,42,0,ALL matches
+Cricsheet,South Africa tour of Namibia,2025,T20,male,international,1,1,2025-10-11,2025-10-11,2,2,22,22,0,2,250,14,0,ALL matches
+Cricsheet,South Africa tour of Namibia,2026,ODI,male,international,3,3,2026-09-09,2026-09-13,6,6,30,30,0,2,1243,42,0,ALL matches
+Cricsheet,South Africa tour of New Zealand,2022,Test,male,international,2,2,2022-02-17,2022-02-25,7,7,25,25,0,2,1847,69,0,ALL matches
+Cricsheet,South Africa tour of New Zealand,2024,Test,male,international,2,2,2024-02-04,2024-02-13,8,8,27,27,0,2,1977,66,0,ALL matches
+Cricsheet,South Africa tour of New Zealand,2026,T20,male,international,5,5,2026-03-15,2026-03-25,10,10,29,29,0,2,1305,65,0,ALL matches
+Cricsheet,South Africa tour of Pakistan,2021,T20,male,international,3,3,2021-02-11,2021-02-14,6,6,28,28,0,2,921,35,0,ALL matches
+Cricsheet,South Africa tour of Pakistan,2021,Test,male,international,2,2,2021-01-26,2021-02-04,8,8,23,23,0,2,1897,68,0,ALL matches
+Cricsheet,South Africa tour of Pakistan,2025,ODI,male,international,3,3,2025-11-04,2025-11-08,6,6,28,28,0,2,1289,41,0,ALL matches
+Cricsheet,South Africa tour of Pakistan,2025,T20,male,international,3,3,2025-10-28,2025-11-01,6,6,27,27,0,2,795,44,0,ALL matches
+Cricsheet,South Africa tour of Pakistan,2025,Test,male,international,2,2,2025-10-12,2025-10-20,8,8,25,25,0,2,1865,71,0,ALL matches
+Cricsheet,South Africa tour of Sri Lanka,2021,ODI,male,international,3,3,2021-09-02,2021-09-07,6,6,28,28,0,2,1323,46,0,ALL matches
+Cricsheet,South Africa tour of Sri Lanka,2021,T20,male,international,3,3,2021-09-10,2021-09-14,6,6,28,28,0,2,706,28,0,ALL matches
+Cricsheet,South Africa tour of West Indies,2021,T20,male,international,5,5,2021-06-26,2021-07-03,10,10,29,29,0,2,1488,64,0,ALL matches
+Cricsheet,South Africa tour of West Indies,2021,Test,male,international,2,2,2021-06-10,2021-06-18,7,7,24,24,0,2,1248,69,0,ALL matches
+Cricsheet,South Africa tour of West Indies,2024,T20,male,international,6,6,2024-05-23,2024-08-27,12,12,40,40,0,2,1833,71,0,ALL matches
+Cricsheet,South Africa tour of West Indies,2024,Test,male,international,2,2,2024-08-07,2024-08-15,8,8,25,25,0,2,1631,67,0,ALL matches
+Cricsheet,South Africa tour of Zimbabwe,2025,Test,male,international,2,2,2025-06-28,2025-07-06,7,7,28,28,0,2,2184,63,0,ALL matches
+Cricsheet,South American Men's Championships,2023,T20,male,international,3,3,2023-10-18,2023-10-20,6,6,39,39,0,3,433,30,0,ALL matches
+Cricsheet,South American Men's Championships,2024,T20,male,international,2,2,2024-10-12,2024-10-13,4,4,37,37,0,3,420,26,0,ALL matches
+Cricsheet,South American Men's Championships,2025,T20,male,international,1,1,2025-10-30,2025-10-30,1,1,22,22,0,2,31,6,0,ALL matches
+Cricsheet,South American Men's Championships,2026,T20,male,international,6,6,2026-08-06,2026-08-09,12,12,50,50,0,4,1185,71,0,ALL matches
+Cricsheet,South American Women's Championships,2026,T20,female,international,2,2,2026-09-23,2026-09-25,4,4,23,23,0,2,183,13,0,ALL matches
+Cricsheet,Spain Triangular T20I Series,2022,T20,male,international,12,12,2022-04-29,2022-11-06,24,24,69,69,0,5,2657,133,0,ALL matches
+Cricsheet,Spain Women tour of Greece,2024,T20,female,international,4,4,2024-09-21,2024-09-22,8,8,29,29,0,2,529,28,0,ALL matches
+Cricsheet,Spain tour of Croatia,2024,T20,male,international,5,5,2024-08-02,2024-08-04,10,10,29,29,0,2,887,66,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Bangladesh,2026,ODI,female,international,3,3,2026-04-20,2026-04-25,6,6,25,25,0,2,1103,42,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Bangladesh,2026,T20,female,international,3,3,2026-04-28,2026-05-02,6,6,28,28,0,2,714,26,0,ALL matches
+Cricsheet,Sri Lanka Women tour of England,2023,ODI,female,international,3,3,2023-09-09,2023-09-14,5,5,27,27,0,2,662,37,0,ALL matches
+Cricsheet,Sri Lanka Women tour of England,2023,T20,female,international,3,3,2023-08-31,2023-09-06,6,6,24,24,0,2,643,29,0,ALL matches
+Cricsheet,Sri Lanka Women tour of India,2025,T20,female,international,5,5,2025-12-21,2025-12-30,10,10,30,30,0,2,1402,43,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Ireland,2024,ODI,female,international,3,3,2024-08-16,2024-08-20,6,6,27,27,0,2,1190,40,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Ireland,2024,T20,female,international,2,2,2024-08-11,2024-08-13,4,4,26,26,0,2,604,15,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Malaysia,2022,T20,female,international,1,1,2022-01-22,2022-01-22,2,2,22,22,0,2,237,7,0,ALL matches
+Cricsheet,Sri Lanka Women tour of New Zealand,2025,ODI,female,international,3,3,2025-03-04,2025-03-09,5,5,25,25,0,2,952,34,0,ALL matches
+Cricsheet,Sri Lanka Women tour of New Zealand,2025,T20,female,international,3,3,2025-03-14,2025-03-18,5,5,26,26,0,2,514,23,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Pakistan,2022,ODI,female,international,3,3,2022-06-01,2022-06-05,6,6,26,26,0,2,1103,32,0,ALL matches
+Cricsheet,Sri Lanka Women tour of Pakistan,2022,T20,female,international,3,3,2022-05-24,2022-05-28,6,6,27,27,0,2,593,29,0,ALL matches
+Cricsheet,Sri Lanka Women tour of South Africa,2024,ODI,female,international,3,3,2024-04-09,2024-04-17,6,6,29,29,0,2,1286,26,0,ALL matches
+Cricsheet,Sri Lanka Women tour of South Africa,2024,T20,female,international,3,3,2024-03-27,2024-04-03,6,6,27,27,0,2,870,31,0,ALL matches
+Cricsheet,Sri Lanka Women tour of West Indies,2026,ODI,female,international,3,3,2026-02-20,2026-02-25,6,6,24,24,0,2,1230,42,0,ALL matches
+Cricsheet,Sri Lanka Women tour of West Indies,2026,T20,female,international,3,3,2026-02-28,2026-03-03,6,6,27,27,0,2,475,30,0,ALL matches
+Cricsheet,Sri Lanka Women's ODI Tri-Series,2025,ODI,female,international,7,7,2025-04-27,2025-05-11,14,14,45,45,0,3,3496,98,0,ALL matches
+Cricsheet,Sri Lanka tour of Australia,2022,T20,male,international,5,5,2022-02-11,2022-02-20,12,12,33,33,0,2,1359,59,0,ALL matches
+Cricsheet,Sri Lanka tour of Bangladesh,2021,ODI,male,international,3,3,2021-05-23,2021-05-28,6,6,29,29,0,2,1285,49,0,ALL matches
+Cricsheet,Sri Lanka tour of Bangladesh,2022,Test,male,international,2,2,2022-05-15,2022-05-23,7,7,26,26,0,2,2123,51,0,ALL matches
+Cricsheet,Sri Lanka tour of Bangladesh,2024,ODI,male,international,3,3,2024-03-13,2024-03-18,6,6,27,27,0,2,1476,43,0,ALL matches
+Cricsheet,Sri Lanka tour of Bangladesh,2024,T20,male,international,3,3,2024-03-04,2024-03-09,6,6,26,26,0,2,975,33,0,ALL matches
+Cricsheet,Sri Lanka tour of Bangladesh,2024,Test,male,international,2,2,2024-03-22,2024-03-30,8,8,25,25,0,2,2142,72,0,ALL matches
+Cricsheet,Sri Lanka tour of England,2021,ODI,male,international,3,3,2021-06-29,2021-07-04,5,5,28,28,0,2,957,33,0,ALL matches
+Cricsheet,Sri Lanka tour of England,2021,T20,male,international,3,3,2021-06-23,2021-06-26,6,6,29,29,0,2,694,35,0,ALL matches
+Cricsheet,Sri Lanka tour of England,2024,Test,male,international,3,3,2024-08-21,2024-09-06,12,12,26,26,0,2,3120,104,0,ALL matches
+Cricsheet,Sri Lanka tour of England,2026,ODI,male,international,3,3,2026-09-22,2026-09-27,6,6,26,26,0,2,1495,49,0,ALL matches
+Cricsheet,Sri Lanka tour of England,2026,T20,male,international,3,3,2026-09-15,2026-09-19,6,6,26,26,0,2,868,36,0,ALL matches
+Cricsheet,Sri Lanka tour of India,2022,T20,male,international,3,3,2022-02-24,2022-02-27,6,6,28,28,0,2,941,25,0,ALL matches
+Cricsheet,Sri Lanka tour of India,2022,Test,male,international,2,2,2022-03-04,2022-03-12,7,7,25,25,0,2,1698,66,0,ALL matches
+Cricsheet,Sri Lanka tour of India,2023,ODI,male,international,3,3,2023-01-10,2023-01-15,6,6,29,29,0,2,1508,43,0,ALL matches
+Cricsheet,Sri Lanka tour of India,2023,T20,male,international,3,3,2023-01-03,2023-01-07,6,6,25,25,0,2,1028,42,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2023,ODI,male,international,2,2,2023-03-25,2023-03-31,4,4,25,25,0,2,619,32,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2023,T20,male,international,3,3,2023-04-02,2023-04-08,8,8,25,25,0,2,970,33,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2023,Test,male,international,2,2,2023-03-09,2023-03-17,7,7,24,24,0,2,2308,59,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2024,T20,male,international,2,2,2024-12-28,2024-12-30,4,4,23,23,0,2,624,28,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2025,ODI,male,international,3,3,2025-01-05,2025-01-11,6,6,25,25,0,2,1118,44,0,ALL matches
+Cricsheet,Sri Lanka tour of New Zealand,2025,T20,male,international,1,1,2025-01-02,2025-01-02,2,2,22,22,0,2,412,12,0,ALL matches
+Cricsheet,Sri Lanka tour of Pakistan,2025,ODI,male,international,3,3,2025-11-11,2025-11-16,6,6,30,30,0,2,1463,36,0,ALL matches
+Cricsheet,Sri Lanka tour of Pakistan,2026,T20,male,international,3,3,2026-10-09,2026-10-13,6,6,30,30,0,2,1001,34,0,ALL matches
+Cricsheet,Sri Lanka tour of Pakistan,2026,Test,male,international,2,2,2026-11-09,2026-11-17,7,7,24,24,0,2,1830,59,0,ALL matches
+Cricsheet,Sri Lanka tour of South Africa,2021,Test,male,international,1,1,2021-01-03,2021-01-03,4,4,22,22,0,2,693,30,0,ALL matches
+Cricsheet,Sri Lanka tour of South Africa,2024,Test,male,international,2,2,2024-11-27,2024-12-05,8,8,24,24,0,2,1980,74,0,ALL matches
+Cricsheet,Sri Lanka tour of West Indies,2021,T20,male,international,3,3,2021-03-03,2021-03-07,6,6,24,24,0,2,768,38,0,ALL matches
+Cricsheet,Sri Lanka tour of West Indies,2021,Test,male,international,2,2,2021-03-21,2021-03-29,8,8,22,22,0,2,2106,58,0,ALL matches
+Cricsheet,Sri Lanka tour of West Indies,2026,ODI,male,international,1,1,2026-06-03,2026-06-03,2,2,22,22,0,2,528,15,0,ALL matches
+Cricsheet,Sri Lanka tour of West Indies,2026,T20,male,international,3,3,2026-06-11,2026-06-14,6,6,26,26,0,2,940,39,0,ALL matches
+Cricsheet,Sri Lanka tour of West Indies,2026,Test,male,international,2,2,2026-06-25,2026-07-03,7,7,27,27,0,2,2274,55,0,ALL matches
+Cricsheet,Sri Lanka tour of Zimbabwe,2025,ODI,male,international,2,2,2025-08-29,2025-08-31,4,4,25,25,0,2,1075,26,0,ALL matches
+Cricsheet,Sri Lanka tour of Zimbabwe,2025,T20,male,international,3,3,2025-09-03,2025-09-07,6,6,25,25,0,2,843,35,0,ALL matches
+Cricsheet,Sri Lanka v Bangladesh,2021,Test,male,international,1,1,2021-04-21,2021-04-21,3,3,22,22,0,2,1228,16,0,ALL matches
+Cricsheet,Super Smash,2021,T20,male,club,44,44,2021-01-01,2021-12-31,87,87,115,113,0,6,12692,504,0,ALL matches
+Cricsheet,Super Smash,2022,T20,male,club,22,22,2022-01-06,2022-12-31,44,44,111,108,0,6,6794,265,0,ALL matches
+Cricsheet,Super Smash,2023,T20,male,club,27,27,2023-01-01,2023-12-30,53,53,116,112,0,6,7340,331,0,ALL matches
+Cricsheet,Super Smash,2024,T20,male,club,26,26,2024-01-01,2024-12-31,49,49,112,111,0,6,6805,293,0,ALL matches
+Cricsheet,Super Smash,2025,T20,male,club,32,32,2025-01-01,2025-12-31,62,62,113,108,0,6,9550,396,0,ALL matches
+Cricsheet,Super Smash,2026,T20,male,club,23,23,2026-01-01,2026-01-31,45,45,103,103,0,6,6887,250,0,ALL matches
+Cricsheet,Sweden tour of Denmark,2021,T20,male,international,2,2,2021-08-14,2021-08-15,4,4,27,27,0,2,472,23,0,ALL matches
+Cricsheet,Sweden tour of Finland,2021,T20,male,international,4,4,2021-08-21,2021-08-22,8,8,26,26,0,2,1019,42,0,ALL matches
+Cricsheet,Sweden tour of Indonesia,2026,T20,male,international,8,8,2026-04-07,2026-04-13,16,16,32,32,0,2,2140,110,0,ALL matches
+Cricsheet,Switzerland Women tour of Belgium,2025,T20,female,international,4,4,2025-05-28,2025-05-29,8,8,27,27,0,2,570,38,0,ALL matches
+Cricsheet,Switzerland Women tour of Denmark,2026,T20,female,international,1,1,2026-06-27,2026-06-27,2,2,22,22,0,2,138,13,0,ALL matches
+Cricsheet,Switzerland Women tour of Germany,2026,T20,female,international,5,5,2026-07-10,2026-07-12,10,10,29,29,0,2,943,53,0,ALL matches
+Cricsheet,Switzerland tour of Austria,2025,T20,male,international,4,4,2025-05-30,2025-06-01,8,8,30,30,0,2,1177,54,0,ALL matches
+Cricsheet,Switzerland tour of Estonia,2025,T20,male,international,3,3,2025-08-02,2025-08-03,6,6,27,27,0,2,913,47,0,ALL matches
+Cricsheet,Switzerland tour of Guernsey,2025,T20,male,international,2,2,2025-08-30,2025-08-30,3,3,22,22,0,2,224,8,0,ALL matches
+Cricsheet,Switzerland tour of Luxembourg,2025,T20,male,international,3,3,2025-06-21,2025-06-22,6,6,27,27,0,2,809,38,0,ALL matches
+Cricsheet,Syed Mushtaq Ali Trophy,2021,T20,male,club,181,181,2021-01-10,2021-11-22,368,368,820,806,0,38,47690,1953,0,ALL matches
+Cricsheet,Syed Mushtaq Ali Trophy,2022,T20,male,club,44,44,2022-10-11,2022-11-05,88,88,393,393,0,27,12218,483,0,ALL matches
+Cricsheet,Syed Mushtaq Ali Trophy,2023,T20,male,club,39,39,2023-10-16,2023-11-06,78,78,365,365,0,26,10290,412,0,ALL matches
+Cricsheet,Syed Mushtaq Ali Trophy,2024,T20,male,club,8,8,2024-12-09,2024-12-15,16,16,103,103,0,9,2639,98,0,ALL matches
+Cricsheet,Syed Mushtaq Ali Trophy,2026,T20,male,club,133,133,2026-11-14,2026-12-06,266,266,629,629,0,38,42518,1710,0,ALL matches
+Cricsheet,T20 Blaze,2022,T20,female,club,13,13,2022-06-07,2022-06-14,26,26,82,82,0,6,1928,146,0,ALL matches
+Cricsheet,Thailand Women tour of Netherlands,2023,ODI,female,international,2,2,2023-07-03,2023-07-07,4,4,24,24,0,2,552,36,0,ALL matches
+Cricsheet,Thailand Women tour of Netherlands,2023,T20,female,international,4,4,2023-07-10,2023-07-14,8,8,38,38,0,3,622,43,0,ALL matches
+Cricsheet,Thailand Women tour of Papua New Guinea,2026,ODI,female,international,3,3,2026-08-13,2026-08-17,6,6,25,25,0,2,887,49,0,ALL matches
+Cricsheet,Thailand Women tour of Papua New Guinea,2026,T20,female,international,2,2,2026-08-10,2026-08-11,4,4,22,22,0,2,372,19,0,ALL matches
+Cricsheet,Thailand Women tour of Zimbabwe,2021,T20,female,international,3,3,2021-08-27,2021-08-30,6,6,25,25,0,2,679,33,0,ALL matches
+Cricsheet,Thailand tour of Indonesia,2024,T20,male,international,5,5,2024-05-01,2024-05-06,10,10,25,25,0,2,1076,71,0,ALL matches
+Cricsheet,The Ashes,2021,Test,male,international,3,3,2021-12-08,2021-12-26,11,11,29,29,0,2,2421,98,0,ALL matches
+Cricsheet,The Ashes,2022,Test,male,international,2,2,2022-01-05,2022-01-14,8,8,28,28,0,2,1914,72,0,ALL matches
+Cricsheet,The Ashes,2023,Test,male,international,5,5,2023-06-16,2023-07-27,19,19,28,28,0,2,5705,178,0,ALL matches
+Cricsheet,The Ashes,2025,Test,male,international,4,4,2025-11-21,2025-12-26,16,16,29,29,0,2,3548,138,0,ALL matches
+Cricsheet,The Ashes,2026,Test,male,international,1,1,2026-01-04,2026-01-04,4,4,22,22,0,2,1380,33,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2021,T20,male,club,32,32,2021-07-22,2021-08-21,63,63,128,128,0,8,8253,355,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2022,T20,male,club,34,34,2022-08-03,2022-09-03,68,68,136,136,0,8,9225,388,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2023,T20,male,club,33,33,2023-08-01,2023-08-27,63,63,123,123,0,8,8391,374,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2024,T20,male,club,34,34,2024-07-23,2024-08-18,70,70,125,125,0,8,7730,382,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2025,T20,male,club,34,34,2025-08-05,2025-08-31,68,68,129,129,0,8,8940,385,0,ALL matches
+Cricsheet,The Hundred Men's Competition,2026,T20,male,club,34,34,2026-07-21,2026-08-16,68,68,121,121,0,8,9767,355,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2021,T20,female,club,32,32,2021-07-21,2021-08-21,64,64,109,109,0,8,7149,322,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2022,T20,female,club,26,26,2022-08-11,2022-09-03,52,52,109,109,0,8,6053,260,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2023,T20,female,club,30,30,2023-08-01,2023-08-27,59,59,105,105,0,8,7034,306,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2024,T20,female,club,33,33,2024-07-23,2024-08-18,65,65,100,100,0,8,7263,339,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2025,T20,female,club,34,34,2025-08-05,2025-08-31,68,68,105,105,0,8,7815,382,0,ALL matches
+Cricsheet,The Hundred Women's Competition,2026,T20,female,club,33,33,2026-07-21,2026-08-16,66,66,110,110,0,8,7598,351,0,ALL matches
+Cricsheet,The Marsh Cup,2021,ODM,male,club,23,23,2021-02-15,2021-11-28,46,46,124,124,0,6,10846,340,0,ALL matches
+Cricsheet,The Marsh Cup,2022,ODM,male,club,20,20,2022-02-15,2022-11-27,40,40,112,111,0,6,8524,279,0,ALL matches
+Cricsheet,The Marsh Cup,2023,ODM,male,club,19,19,2023-02-14,2023-11-20,38,38,124,122,0,6,8842,278,0,ALL matches
+Cricsheet,The Marsh Cup,2024,ODM,male,club,7,7,2024-02-01,2024-02-25,14,14,79,79,0,6,2899,100,0,ALL matches
+Cricsheet,The Pacific-France Women Championship,2025,T20,female,international,6,6,2025-03-10,2025-03-14,12,12,51,51,0,4,747,73,0,ALL matches
+Cricsheet,Tri-Nation T20 Cup (Rwanda),2022,T20,male,international,14,14,2022-12-13,2022-12-23,27,27,44,44,0,3,2998,193,0,ALL matches
+Cricsheet,Twenty20 Quadrangular (in Kenya),2024,T20,male,international,5,5,2024-06-28,2024-07-05,10,10,40,40,0,3,1323,47,0,ALL matches
+Cricsheet,UAE ODI Tri-Series,2026,ODI,male,international,1,1,2026-10-17,2026-10-17,2,2,22,22,0,2,423,18,0,ALL matches
+Cricsheet,UAE Women's ODI Tri-Series,2024,ODI,female,international,3,3,2024-04-11,2024-04-14,6,6,41,41,0,3,1025,48,0,ALL matches
+Cricsheet,Uganda T20 Tri-Series,2021,T20,male,international,8,8,2021-09-10,2021-09-17,16,16,42,42,0,3,1893,91,0,ALL matches
+Cricsheet,Uganda Women tour of Namibia,2025,T20,female,international,6,6,2025-04-08,2025-04-15,12,12,26,26,0,2,1244,53,0,ALL matches
+Cricsheet,Uganda Women tour of Nepal,2022,T20,female,international,5,5,2022-05-16,2022-05-21,10,10,30,30,0,2,853,54,0,ALL matches
+Cricsheet,Uganda tour of Namibia,2021,ODM,male,international,2,2,2021-04-07,2021-04-08,4,4,26,26,0,2,983,29,0,ALL matches
+Cricsheet,Uganda tour of Namibia,2021,T20,male,international,3,3,2021-04-03,2021-04-05,6,6,26,26,0,2,726,30,0,ALL matches
+Cricsheet,Uganda tour of Namibia,2022,T20,male,international,3,3,2022-04-08,2022-04-10,6,6,25,25,0,2,877,27,0,ALL matches
+Cricsheet,United Arab Emirates T20I Tri-Series,2025,T20,male,international,2,2,2025-08-30,2025-09-04,4,4,26,26,0,2,667,26,0,ALL matches
+Cricsheet,United Arab Emirates Women tour of Papua New Guinea,2025,ODI,female,international,4,4,2025-10-13,2025-10-19,8,8,28,28,0,2,938,63,0,ALL matches
+Cricsheet,United Arab Emirates Women tour of Zimbabwe,2025,ODI,female,international,4,4,2025-09-26,2025-10-02,8,8,31,31,0,2,1436,56,0,ALL matches
+Cricsheet,United Arab Emirates Women tour of Zimbabwe,2025,T20,female,international,2,2,2025-10-05,2025-10-06,4,4,23,23,0,2,545,21,0,ALL matches
+Cricsheet,United Arab Emirates tour of Malaysia,2026,T20,male,international,3,3,2026-09-14,2026-09-17,6,6,27,27,0,2,939,28,0,ALL matches
+Cricsheet,United Arab Emirates tour of Nepal,2022,ODI,male,international,3,3,2022-11-14,2022-11-18,6,6,25,25,0,2,1085,39,0,ALL matches
+Cricsheet,United Arab Emirates tour of Nepal,2026,T20,male,international,2,2,2026-04-20,2026-04-21,4,4,28,28,0,2,439,20,0,ALL matches
+Cricsheet,United States of America Women tour of Netherlands,2025,T20,female,international,4,4,2025-06-09,2025-06-13,8,8,28,28,0,2,804,40,0,ALL matches
+Cricsheet,United States of America Women tour of Zimbabwe,2024,ODI,female,international,5,5,2024-10-17,2024-10-28,10,10,29,29,0,2,1801,60,0,ALL matches
+Cricsheet,United States of America in Oman T20I Series,2025,T20,male,international,1,1,2025-02-20,2025-02-20,2,2,22,22,0,2,366,8,0,ALL matches
+Cricsheet,United States of America tour of Oman,2025,T20,male,international,2,2,2025-02-21,2025-02-23,4,4,28,28,0,2,520,26,0,ALL matches
+Cricsheet,Valletta Cup,2021,T20,male,international,6,6,2021-10-21,2021-10-24,12,12,48,48,0,4,1598,64,0,ALL matches
+Cricsheet,Valletta Cup,2022,T20,male,international,18,18,2022-05-10,2022-05-15,36,36,84,84,0,6,5484,184,0,ALL matches
+Cricsheet,Valletta Cup,2023,T20,male,international,13,13,2023-07-12,2023-07-16,26,26,72,72,0,5,3615,138,0,ALL matches
+Cricsheet,Viking Cup,2025,T20,male,international,6,6,2025-08-08,2025-08-10,12,12,56,56,0,4,1576,75,0,ALL matches
+Cricsheet,Viking Cup,2026,T20,male,international,8,8,2026-06-11,2026-06-14,16,16,55,55,0,4,1739,105,0,ALL matches
+Cricsheet,Vitality Blast,2021,T20,male,club,120,120,2021-06-09,2021-09-18,239,239,327,323,0,18,36125,1474,0,ALL matches
+Cricsheet,Vitality Blast,2022,T20,male,club,130,130,2022-05-25,2022-07-16,258,258,308,306,0,18,40001,1631,0,ALL matches
+Cricsheet,Vitality Blast,2023,T20,male,club,132,132,2023-05-20,2023-07-15,263,263,315,312,0,18,41680,1637,0,ALL matches
+Cricsheet,Vitality Blast,2024,T20,male,club,126,126,2024-05-30,2024-09-14,249,249,317,317,0,18,37243,1558,0,ALL matches
+Cricsheet,Vitality Blast Men,2025,T20,male,club,132,132,2025-05-29,2025-09-13,263,263,309,308,0,18,42667,1705,0,ALL matches
+Cricsheet,Vitality Blast Men,2026,T20,male,club,115,115,2026-05-22,2026-07-18,230,230,320,308,0,19,36973,1486,0,ALL matches
+Cricsheet,Vitality Blast Women,2025,T20,female,club,56,56,2025-05-30,2025-07-27,110,110,141,139,0,8,14801,625,0,ALL matches
+Cricsheet,Vitality Blast Women,2026,T20,female,club,56,56,2026-05-22,2026-07-17,112,112,153,152,0,9,15370,658,0,ALL matches
+Cricsheet,West Africa Trophy,2023,T20,male,international,19,19,2023-10-04,2023-10-15,40,40,56,56,0,4,3193,251,0,ALL matches
+Cricsheet,West Africa Trophy,2025,T20,male,international,20,20,2025-12-04,2025-12-14,40,40,56,56,0,4,4610,245,0,ALL matches
+Cricsheet,West Indies Women tour of Australia,2023,ODI,female,international,3,3,2023-10-08,2023-10-14,5,5,25,25,0,2,439,31,0,ALL matches
+Cricsheet,West Indies Women tour of Australia,2023,T20,female,international,3,3,2023-10-01,2023-10-05,6,6,23,23,0,2,995,29,0,ALL matches
+Cricsheet,West Indies Women tour of England,2025,ODI,female,international,3,3,2025-05-30,2025-06-07,6,6,29,29,0,2,1325,41,0,ALL matches
+Cricsheet,West Indies Women tour of England,2025,T20,female,international,3,3,2025-05-21,2025-05-26,6,6,27,27,0,2,693,30,0,ALL matches
+Cricsheet,West Indies Women tour of India,2024,ODI,female,international,3,3,2024-12-22,2024-12-27,6,6,27,27,0,2,1257,46,0,ALL matches
+Cricsheet,West Indies Women tour of India,2024,T20,female,international,3,3,2024-12-15,2024-12-19,6,6,26,26,0,2,990,31,0,ALL matches
+Cricsheet,West Indies Women tour of Ireland,2026,ODI,female,international,3,3,2026-07-10,2026-07-15,6,6,25,25,0,2,1367,37,0,ALL matches
+Cricsheet,West Indies Women tour of Pakistan,2021,ODI,female,international,3,3,2021-11-08,2021-11-14,6,6,29,29,0,2,1105,41,0,ALL matches
+Cricsheet,West Indies Women tour of Pakistan,2024,ODI,female,international,3,3,2024-04-18,2024-04-23,6,6,24,24,0,2,1251,48,0,ALL matches
+Cricsheet,West Indies Women tour of Pakistan,2024,T20,female,international,5,5,2024-04-26,2024-05-03,10,10,29,29,0,2,1114,53,0,ALL matches
+Cricsheet,West Indies Women tour of South Africa,2022,ODI,female,international,4,4,2022-01-28,2022-02-06,10,10,33,33,0,2,1383,58,0,ALL matches
+Cricsheet,West Indies Women tour of Sri Lanka,2024,ODI,female,international,3,3,2024-06-15,2024-06-21,6,6,28,28,0,2,893,40,0,ALL matches
+Cricsheet,West Indies Women tour of Sri Lanka,2024,T20,female,international,3,3,2024-06-24,2024-06-28,6,6,26,26,0,2,702,31,0,ALL matches
+Cricsheet,West Indies Women tour of Zimbabwe,2026,ODI,female,international,3,3,2026-09-24,2026-09-30,6,6,25,25,0,2,1158,43,0,ALL matches
+Cricsheet,West Indies Women tour of Zimbabwe,2026,T20,female,international,3,3,2026-10-03,2026-10-07,6,6,28,28,0,2,641,25,0,ALL matches
+Cricsheet,West Indies tour of Australia,2022,T20,male,international,2,2,2022-10-05,2022-10-07,4,4,25,25,0,2,572,29,0,ALL matches
+Cricsheet,West Indies tour of Australia,2022,Test,male,international,2,2,2022-11-30,2022-12-08,8,8,28,28,0,2,2280,56,0,ALL matches
+Cricsheet,West Indies tour of Australia,2024,ODI,male,international,3,3,2024-02-02,2024-02-06,6,6,28,28,0,2,1018,41,0,ALL matches
+Cricsheet,West Indies tour of Australia,2024,T20,male,international,3,3,2024-02-09,2024-02-13,6,6,27,27,0,2,1200,39,0,ALL matches
+Cricsheet,West Indies tour of Australia,2024,Test,male,international,2,2,2024-01-17,2024-01-25,8,8,23,23,0,2,1518,66,0,ALL matches
+Cricsheet,West Indies tour of Bangladesh,2021,ODI,male,international,1,1,2021-01-25,2021-01-25,2,2,22,22,0,2,439,14,0,ALL matches
+Cricsheet,West Indies tour of Bangladesh,2021,Test,male,international,2,2,2021-02-03,2021-02-11,8,8,26,26,0,2,2260,74,0,ALL matches
+Cricsheet,West Indies tour of Bangladesh,2025,ODI,male,international,3,3,2025-10-18,2025-10-23,8,8,25,25,0,2,1131,52,0,ALL matches
+Cricsheet,West Indies tour of Bangladesh,2025,T20,male,international,3,3,2025-10-27,2025-10-31,6,6,29,29,0,2,871,43,0,ALL matches
+Cricsheet,West Indies tour of Bangladesh,2026,Test,male,international,2,2,2026-10-28,2026-11-05,8,8,27,27,0,2,2079,61,0,ALL matches
+Cricsheet,West Indies tour of England,2024,Test,male,international,3,3,2024-07-10,2024-07-26,11,11,24,24,0,2,2837,98,0,ALL matches
+Cricsheet,West Indies tour of England,2025,ODI,male,international,3,3,2025-05-29,2025-06-03,6,6,27,27,0,2,1589,47,0,ALL matches
+Cricsheet,West Indies tour of England,2025,T20,male,international,3,3,2025-06-06,2025-06-10,6,6,25,25,0,2,1132,36,0,ALL matches
+Cricsheet,West Indies tour of India,2022,ODI,male,international,3,3,2022-02-06,2022-02-11,6,6,29,29,0,2,1144,51,0,ALL matches
+Cricsheet,West Indies tour of India,2022,T20,male,international,3,3,2022-02-16,2022-02-20,6,6,30,30,0,2,956,33,0,ALL matches
+Cricsheet,West Indies tour of India,2025,Test,male,international,2,2,2025-10-02,2025-10-10,7,7,24,24,0,2,1947,52,0,ALL matches
+Cricsheet,West Indies tour of India,2026,ODI,male,international,3,3,2026-09-27,2026-10-03,6,6,29,29,0,2,2017,28,0,ALL matches
+Cricsheet,West Indies tour of India,2026,T20,male,international,5,5,2026-10-06,2026-10-17,9,9,29,29,0,2,1766,52,0,ALL matches
+Cricsheet,West Indies tour of Ireland,2025,ODI,male,international,3,3,2025-05-21,2025-05-25,5,5,24,24,0,2,1296,36,0,ALL matches
+Cricsheet,West Indies tour of Ireland,2025,T20,male,international,1,1,2025-06-15,2025-06-15,2,2,22,22,0,2,416,12,0,ALL matches
+Cricsheet,West Indies tour of Netherlands,2022,ODI,male,international,3,3,2022-05-31,2022-06-04,6,6,25,25,0,2,1411,38,0,ALL matches
+Cricsheet,West Indies tour of New Zealand,2025,ODI,male,international,3,3,2025-11-16,2025-11-22,6,6,27,27,0,2,1270,43,0,ALL matches
+Cricsheet,West Indies tour of New Zealand,2025,T20,male,international,5,5,2025-11-05,2025-11-13,9,9,27,27,0,2,1328,56,0,ALL matches
+Cricsheet,West Indies tour of New Zealand,2025,Test,male,international,3,3,2025-12-02,2025-12-18,12,12,31,31,0,2,3202,92,0,ALL matches
+Cricsheet,West Indies tour of Pakistan,2021,T20,male,international,3,3,2021-12-13,2021-12-16,6,6,27,27,0,2,1040,37,0,ALL matches
+Cricsheet,West Indies tour of Pakistan,2022,ODI,male,international,3,3,2022-06-08,2022-06-12,6,6,27,27,0,2,1442,49,0,ALL matches
+Cricsheet,West Indies tour of Pakistan,2025,Test,male,international,2,2,2025-01-17,2025-01-25,8,8,25,25,0,2,1235,76,0,ALL matches
+Cricsheet,West Indies tour of South Africa,2023,ODI,male,international,2,2,2023-03-18,2023-03-21,4,4,26,26,0,2,1069,32,0,ALL matches
+Cricsheet,West Indies tour of South Africa,2023,T20,male,international,3,3,2023-03-25,2023-03-28,6,6,27,27,0,2,1157,35,0,ALL matches
+Cricsheet,West Indies tour of South Africa,2023,Test,male,international,2,2,2023-02-28,2023-03-08,8,8,27,27,0,2,1725,78,0,ALL matches
+Cricsheet,West Indies tour of South Africa,2026,T20,male,international,3,3,2026-01-27,2026-01-31,6,6,30,30,0,2,983,24,0,ALL matches
+Cricsheet,West Indies tour of Sri Lanka,2021,Test,male,international,2,2,2021-11-21,2021-11-29,8,8,26,26,0,2,1811,71,0,ALL matches
+Cricsheet,West Indies tour of Sri Lanka,2024,ODI,male,international,3,3,2024-10-20,2024-10-26,6,6,28,28,0,2,1107,27,0,ALL matches
+Cricsheet,West Indies tour of Sri Lanka,2024,T20,male,international,3,3,2024-10-13,2024-10-17,6,6,26,26,0,2,874,35,0,ALL matches
+Cricsheet,West Indies tour of United Arab Emirates,2023,ODI,male,international,3,3,2023-06-04,2023-06-09,6,6,32,32,0,2,1217,44,0,ALL matches
+Cricsheet,West Indies tour of Zimbabwe,2023,Test,male,international,2,2,2023-02-04,2023-02-12,7,7,26,26,0,2,1667,55,0,ALL matches
+Cricsheet,West Indies v India T20I Series,2022,T20,male,international,2,2,2022-08-06,2022-08-07,4,4,30,30,0,2,572,30,0,ALL matches
+Cricsheet,West Indies v Sri Lanka,2021,ODI,male,international,3,3,2021-03-10,2021-03-14,6,6,28,28,0,2,1511,31,0,ALL matches
+Cricsheet,Women Central Europe Cup,2024,T20,female,international,6,6,2024-06-14,2024-06-16,12,12,38,38,0,3,1003,50,0,ALL matches
+Cricsheet,Women Central Europe Cup,2025,T20,female,international,3,3,2025-06-12,2025-06-13,6,6,38,38,0,3,429,29,0,ALL matches
+Cricsheet,Women Central Europe Cup,2026,T20,female,international,6,6,2026-06-26,2026-06-28,12,12,42,42,0,3,1076,51,0,ALL matches
+Cricsheet,Women's African Games,2024,T20,female,international,11,11,2024-03-07,2024-03-13,23,23,87,87,0,7,1541,128,0,ALL matches
+Cricsheet,Women's Ashes,2022,ODI,female,international,3,3,2022-02-03,2022-02-08,6,6,28,28,0,2,909,44,0,ALL matches
+Cricsheet,Women's Ashes,2022,T20,female,international,2,2,2022-01-20,2022-01-22,3,3,24,24,0,2,338,5,0,ALL matches
+Cricsheet,Women's Ashes,2022,Test,female,international,1,1,2022-01-27,2022-01-27,4,4,22,22,0,2,1054,34,0,ALL matches
+Cricsheet,Women's Ashes,2023,ODI,female,international,3,3,2023-07-12,2023-07-18,6,6,24,24,0,2,1489,47,0,ALL matches
+Cricsheet,Women's Ashes,2023,T20,female,international,3,3,2023-07-01,2023-07-08,6,6,23,23,0,2,913,38,0,ALL matches
+Cricsheet,Women's Ashes,2023,Test,female,international,1,1,2023-06-22,2023-06-22,4,4,22,22,0,2,1302,40,0,ALL matches
+Cricsheet,Women's Ashes,2025,ODI,female,international,3,3,2025-01-12,2025-01-17,6,6,23,23,0,2,1186,53,0,ALL matches
+Cricsheet,Women's Ashes,2025,T20,female,international,3,3,2025-01-20,2025-01-25,6,6,26,26,0,2,890,37,0,ALL matches
+Cricsheet,Women's Ashes,2025,Test,female,international,1,1,2025-01-30,2025-01-30,3,3,22,22,0,2,727,29,0,ALL matches
+Cricsheet,Women's Asia Cup,2022,T20,female,international,23,23,2022-10-01,2022-10-15,46,46,99,99,0,7,4137,236,0,ALL matches
+Cricsheet,Women's Asia Cup,2024,T20,female,international,15,15,2024-07-19,2024-07-28,30,30,108,108,0,8,3416,138,0,ALL matches
+Cricsheet,Women's Asia Cup,2026,T20,female,international,12,12,2026-08-31,2026-09-13,24,24,97,97,0,8,2386,168,0,ALL matches
+Cricsheet,Women's Asia Cup Rising Stars,2026,T20,female,international,1,1,2026-02-14,2026-02-14,2,2,22,22,0,2,227,13,0,ALL matches
+Cricsheet,Women's Big Bash League,2021,T20,female,club,55,55,2021-10-14,2021-11-27,113,113,107,107,0,8,13240,556,0,ALL matches
+Cricsheet,Women's Big Bash League,2022,T20,female,club,58,58,2022-10-13,2022-11-26,112,112,111,111,0,8,13895,624,0,ALL matches
+Cricsheet,Women's Big Bash League,2023,T20,female,club,58,58,2023-10-19,2023-12-02,116,116,113,113,0,8,15325,682,0,ALL matches
+Cricsheet,Women's Big Bash League,2024,T20,female,club,42,42,2024-10-27,2024-12-01,86,86,116,116,0,8,11090,517,0,ALL matches
+Cricsheet,Women's Big Bash League,2025,T20,female,club,42,42,2025-11-09,2025-12-13,83,83,109,109,0,8,10926,471,0,ALL matches
+Cricsheet,Women's Big Bash League,2026,T20,female,club,43,43,2026-10-29,2026-12-05,90,90,107,107,0,8,12402,468,0,ALL matches
+Cricsheet,Women's Caribbean Premier League,2022,T20,female,club,4,4,2022-08-31,2022-09-04,8,8,36,36,0,3,678,47,0,ALL matches
+Cricsheet,Women's Caribbean Premier League,2023,T20,female,club,7,7,2023-08-31,2023-09-10,14,14,41,41,0,3,1707,78,0,ALL matches
+Cricsheet,Women's Caribbean Premier League,2024,T20,female,club,7,7,2024-08-21,2024-08-29,16,16,41,41,0,3,1524,83,0,ALL matches
+Cricsheet,Women's Caribbean Premier League,2025,T20,female,club,7,7,2025-09-06,2025-09-17,14,14,42,42,0,3,1709,77,0,ALL matches
+Cricsheet,Women's Caribbean Premier League,2026,T20,female,club,8,8,2026-09-05,2026-09-17,16,16,50,50,0,4,1871,91,0,ALL matches
+Cricsheet,Women's Continental Cup,2023,T20,female,international,7,7,2023-08-04,2023-08-06,14,14,49,49,0,4,999,57,0,ALL matches
+Cricsheet,Women's Continental Cup,2025,T20,female,international,10,10,2025-10-09,2025-10-12,20,20,64,64,0,5,1544,107,0,ALL matches
+Cricsheet,Women's Continental Cup,2026,T20,female,international,13,13,2026-08-26,2026-08-30,26,26,103,103,0,8,1826,125,0,ALL matches
+Cricsheet,Women's East Asia Cup,2022,T20,female,international,4,4,2022-10-27,2022-10-30,10,10,29,29,0,2,758,35,0,ALL matches
+Cricsheet,Women's East Asia Cup,2024,T20,female,international,4,4,2024-10-08,2024-10-13,8,8,51,51,0,4,557,32,0,ALL matches
+Cricsheet,Women's ICC T20 Tri-Series,2025,T20,female,international,3,3,2025-08-31,2025-09-02,6,6,37,37,0,3,402,33,0,ALL matches
+Cricsheet,Women's Premier League,2023,T20,female,club,22,22,2023-03-04,2023-03-26,44,44,72,72,0,5,6252,240,0,ALL matches
+Cricsheet,Women's Premier League,2024,T20,female,club,22,22,2024-02-23,2024-03-17,44,44,74,74,0,5,6270,244,0,ALL matches
+Cricsheet,Women's Premier League,2025,T20,female,club,22,22,2025-02-14,2025-03-15,46,46,76,76,0,5,6706,261,0,ALL matches
+Cricsheet,Women's Premier League,2026,T20,female,club,22,22,2026-01-09,2026-02-05,44,44,75,75,0,5,6843,254,0,ALL matches
+Cricsheet,Women's Super Smash,2021,T20,female,club,13,13,2021-12-12,2021-12-31,26,26,81,81,0,6,2870,148,0,ALL matches
+Cricsheet,Women's Super Smash,2022,T20,female,club,22,22,2022-01-06,2022-12-31,44,44,93,92,0,6,5030,241,0,ALL matches
+Cricsheet,Women's Super Smash,2023,T20,female,club,29,29,2023-01-01,2023-12-30,57,57,111,109,0,6,6266,308,0,ALL matches
+Cricsheet,Women's Super Smash,2024,T20,female,club,26,26,2024-01-01,2024-12-31,51,51,91,90,0,6,5458,281,0,ALL matches
+Cricsheet,Women's Super Smash,2025,T20,female,club,33,33,2025-01-01,2025-12-31,64,64,108,107,0,6,7422,338,0,ALL matches
+Cricsheet,Women's Super Smash,2026,T20,female,club,25,25,2026-01-01,2026-01-31,50,50,81,81,0,6,6006,287,0,ALL matches
+Cricsheet,Women's T20 Challenge,2022,T20,female,club,4,4,2022-05-23,2022-05-28,8,8,37,37,0,3,1222,51,0,ALL matches
+Cricsheet,Women's T20 Pentangular Series (in Japan),2025,T20,female,international,10,10,2025-06-04,2025-06-08,20,20,67,67,0,5,1133,103,0,ALL matches
+Cricsheet,Women's T20 Pentangular Series (in Spain),2022,T20,female,international,2,2,2022-11-13,2022-11-14,4,4,34,34,0,3,294,23,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Bulgaria),2025,T20,female,international,8,8,2025-07-07,2025-07-09,16,16,50,50,0,4,1531,80,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Hong Kong),2023,T20,female,international,8,8,2023-11-15,2023-11-19,16,16,54,54,0,4,1238,90,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Hong Kong),2024,T20,female,international,8,8,2024-12-04,2024-12-08,16,16,54,54,0,4,1158,108,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Malaysia),2023,T20,female,international,7,7,2023-08-22,2023-08-26,14,14,52,52,0,4,808,80,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Namibia),2023,T20,female,international,10,10,2023-04-25,2023-05-02,20,20,53,53,0,4,1750,122,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Namibia),2026,T20,female,international,14,14,2026-07-21,2026-07-30,29,29,51,51,0,4,3076,101,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Thailand),2025,T20,female,international,12,12,2025-05-03,2025-11-17,24,24,87,87,0,7,2277,134,0,ALL matches
+Cricsheet,Women's T20 Quadrangular Series (in Uganda),2025,T20,female,international,13,13,2025-03-08,2025-03-16,26,26,54,54,0,4,2085,134,0,ALL matches
+Cricsheet,Women's T20 World Cup Qualifier,2026,T20,female,international,29,29,2026-01-18,2026-02-01,58,58,133,133,0,10,6813,361,0,ALL matches
+Cricsheet,Women's T20I Quadrangular Series (in China),2024,T20,female,international,8,8,2024-11-07,2024-11-10,16,16,51,51,0,4,838,85,0,ALL matches
+Cricsheet,Women's T20I Quadrangular Series (in Denmark),2024,T20,female,international,5,5,2024-09-14,2024-09-15,10,10,51,51,0,4,726,56,0,ALL matches
+Cricsheet,Women's T20I Quadrangular Series (in UAE),2022,T20,female,international,2,2,2022-09-12,2022-09-13,4,4,35,35,0,3,395,27,0,ALL matches
+Cricsheet,Women's Twenty20 Asia Cup,2026,T20,female,international,3,3,2026-08-28,2026-08-30,6,6,56,56,0,5,597,42,0,ALL matches
+Cricsheet,Women's Valletta Cup,2024,T20,female,international,4,4,2024-08-21,2024-08-25,8,8,48,48,0,4,545,43,0,ALL matches
+Cricsheet,Women's Victoria T20 Series,2026,T20,female,international,14,14,2026-11-06,2026-11-14,28,28,51,51,0,4,2248,184,0,ALL matches
+Cricsheet,Zimbabwe Twenty20 Tri-Series,2025,T20,male,international,7,7,2025-07-14,2025-07-26,14,14,44,44,0,3,1950,78,0,ALL matches
+Cricsheet,Zimbabwe Women tour of India,2026,ODI,female,international,3,3,2026-10-23,2026-10-28,6,6,27,27,0,2,1136,38,0,ALL matches
+Cricsheet,Zimbabwe Women tour of India,2026,T20,female,international,3,3,2026-10-16,2026-10-20,6,6,26,26,0,2,742,31,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Ireland,2025,ODI,female,international,2,2,2025-07-26,2025-07-28,4,4,28,28,0,2,740,35,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Ireland,2025,T20,female,international,3,3,2025-07-20,2025-07-23,6,6,28,28,0,2,764,30,0,ALL matches
+Cricsheet,Zimbabwe Women tour of New Zealand,2026,ODI,female,international,3,3,2026-03-05,2026-03-11,6,6,25,25,0,2,1038,39,0,ALL matches
+Cricsheet,Zimbabwe Women tour of New Zealand,2026,T20,female,international,3,3,2026-02-25,2026-03-01,6,6,27,27,0,2,671,22,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Pakistan,2026,ODI,female,international,1,1,2026-05-09,2026-05-09,2,2,22,22,0,2,413,9,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Pakistan,2026,T20,female,international,3,3,2026-05-12,2026-05-15,6,6,27,27,0,2,838,35,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Thailand,2023,ODI,female,international,3,3,2023-04-19,2023-04-23,6,6,26,26,0,2,725,49,0,ALL matches
+Cricsheet,Zimbabwe Women tour of Thailand,2023,T20,female,international,3,3,2023-04-25,2023-04-28,6,6,25,25,0,2,632,33,0,ALL matches
+Cricsheet,Zimbabwe Women tour of United States of America,2025,ODI,female,international,2,2,2025-05-01,2025-05-03,4,4,22,22,0,2,680,15,0,ALL matches
+Cricsheet,Zimbabwe Women tour of United States of America,2025,T20,female,international,3,3,2025-04-25,2025-04-29,6,6,26,26,0,2,673,33,0,ALL matches
+Cricsheet,Zimbabwe tour of Australia,2022,ODI,male,international,3,3,2022-08-28,2022-09-03,6,6,25,25,0,2,808,44,0,ALL matches
+Cricsheet,Zimbabwe tour of Bangladesh,2024,T20,male,international,5,5,2024-05-03,2024-05-12,10,10,31,31,0,2,1361,62,0,ALL matches
+Cricsheet,Zimbabwe tour of Bangladesh,2025,Test,male,international,2,2,2025-04-20,2025-04-28,7,7,27,27,0,2,1588,64,0,ALL matches
+Cricsheet,Zimbabwe tour of England,2025,Test,male,international,1,1,2025-05-22,2025-05-22,3,3,22,22,0,2,1041,24,0,ALL matches
+Cricsheet,Zimbabwe tour of Ireland,2024,Test,male,international,1,1,2024-07-25,2024-07-25,4,4,23,23,0,2,718,36,0,ALL matches
+Cricsheet,Zimbabwe tour of Ireland and Scotland,2021,ODI,male,international,3,3,2021-09-08,2021-09-13,5,5,25,25,0,2,959,34,0,ALL matches
+Cricsheet,Zimbabwe tour of Ireland and Scotland,2021,T20,male,international,8,8,2021-08-27,2021-09-19,16,16,44,44,0,3,2125,90,0,ALL matches
+Cricsheet,Zimbabwe tour of Namibia,2023,T20,male,international,5,5,2023-10-24,2023-10-30,10,10,27,27,0,2,1357,56,0,ALL matches
+Cricsheet,Zimbabwe tour of Sri Lanka,2022,ODI,male,international,3,3,2022-01-16,2022-01-21,6,6,25,25,0,2,1428,45,0,ALL matches
+Cricsheet,Zimbabwe tour of Sri Lanka,2024,ODI,male,international,3,3,2024-01-06,2024-01-11,6,6,27,27,0,2,848,38,0,ALL matches
+Cricsheet,Zimbabwe tour of Sri Lanka,2024,T20,male,international,3,3,2024-01-14,2024-01-18,6,6,26,26,0,2,780,35,0,ALL matches

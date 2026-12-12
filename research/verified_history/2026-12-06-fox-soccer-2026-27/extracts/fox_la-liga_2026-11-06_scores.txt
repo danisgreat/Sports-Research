@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-11-06: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-06
+# Original page SHA-256 68c7b9e12448ca5bfd0499e720a546d6206348b4db78908200113e48cf4b26f0 (183529 B), retrieved 2026-12-06T03:22:55+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909068	2026-11-06	Sevilla FC (SEV, 5-3-4) 0 - 0 Deportivo Alavés (ALA, 3-4-5)	FINAL	https://www.foxsports.com/soccer/la-liga-sevilla-vs-alaves-nov-06-2026-game-boxscore-909068

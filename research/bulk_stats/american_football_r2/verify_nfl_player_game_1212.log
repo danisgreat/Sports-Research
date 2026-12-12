@@ -1,0 +1,45 @@
+fox games cols ['competition', 'season', 'game_id', 'date', 'game_type', 'slug', 'event_time_utc', 'event_status', 'is_final', 'away_team', 'away_abbr', 'away_record', 'away_score', 'home_team']
+fox final games 1512 matched to nfl game_id 1314
+TEAM-GAME comparison (Fox player-line sums vs derived sums), team-games compared / equal
+  passing_cmp       2628  2626  (99.9%)  net diff +0  e.g. [('10747', 'NO', 21.0, 22.0), ('10573', 'NE', 30.0, 29.0)]
+  defense_sk        2628  2619  (99.7%)  net diff -2  e.g. [('10820', 'DAL', 0.0, 1.0), ('10854', 'CHI', 2.0, 3.0)]
+  fumbles_tot       2267  2189  (96.6%)  net diff -63  e.g. [('10048', 'BUF', 3.0, 2.0), ('11044', 'DET', 2.0, 3.0)]
+  passing_yds       2628  2624  (99.8%)  net diff +2  e.g. [('10564', 'TB', 304.0, 303.0), ('9932', 'IND', 143.0, 144.0)]
+  passing_att       2628  2626  (99.9%)  net diff +0  e.g. [('10747', 'NO', 31.0, 32.0), ('10573', 'NE', 40.0, 39.0)]
+  fumbles_lost      2267  2239  (98.8%)  net diff -26  e.g. [('10048', 'BUF', 2.0, 1.0), ('11065', 'NO', 2.0, 1.0)]
+  kicking_fgm       2601  2600  (100.0%)  net diff -1  e.g. [('10604', 'LAR', 3.0, 2.0)]
+  passing_tds       2628  2628  (100.0%)  net diff +0  e.g. []
+  rushing_tds       2628  2628  (100.0%)  net diff +0  e.g. []
+  receiving_rec     2628  2626  (99.9%)  net diff +0  e.g. [('10747', 'NO', 21.0, 22.0), ('10573', 'NE', 30.0, 29.0)]
+  kicking_fga       2601  2599  (99.9%)  net diff +0  e.g. [('10722', 'ARI', 2.0, 3.0), ('10604', 'LAR', 3.0, 2.0)]
+  kicking_xpa       2601  2600  (100.0%)  net diff +1  e.g. [('10820', 'DAL', 2.0, 3.0)]
+  receiving_tds     2628  2625  (99.9%)  net diff +3  e.g. [('11205', 'SF', 3.0, 4.0), ('10423', 'BUF', 1.0, 2.0)]
+  receiving_tar     2628  2602  (99.0%)  net diff +9  e.g. [('11041', 'ATL', 19.0, 21.0), ('11053', 'PHI', 34.0, 35.0)]
+  rushing_yds       2628  2605  (99.1%)  net diff +15  e.g. [('11044', 'DET', 164.0, 165.0), ('11057', 'GB', 68.0, 63.0)]
+  receiving_yds     2628  2608  (99.2%)  net diff +178  e.g. [('11086', 'DAL', 348.0, 343.0), ('11096', 'DET', 310.0, 313.0)]
+  kicking_xpmade    2601  2600  (100.0%)  net diff +1  e.g. [('10820', 'DAL', 2.0, 3.0)]
+  passing_int       2628  2628  (100.0%)  net diff +0  e.g. []
+  defense_int       2628  2624  (99.8%)  net diff -33  e.g. [('10076', 'KC', 2.0, 1.0), ('10079', 'PHI', 11.0, 1.0)]
+  rushing_att       2628  2576  (98.0%)  net diff -53  e.g. [('11044', 'DET', 34.0, 33.0), ('11057', 'GB', 19.0, 18.0)]
+PLAYER-GAME comparison (matched by team + first initial + last name), fox player lines unmatched: 1745
+  passing_cmp        3180   3151 (99.1%)
+  defense_sk        52865  52782 (99.8%)
+  fumbles_tot        5770   5669 (98.2%)
+  passing_yds        3180   3149 (99.0%)
+  passing_att        3180   3150 (99.1%)
+  fumbles_lost       5770   5728 (99.3%)
+  kicking_fgm        2597   2596 (100.0%)
+  passing_tds        3180   3161 (99.4%)
+  rushing_tds       10926  10908 (99.8%)
+  receiving_rec     20843  20688 (99.3%)
+  kicking_fga        2597   2595 (99.9%)
+  kicking_xpa        2597   2596 (100.0%)
+  receiving_tds     20843  20821 (99.9%)
+  receiving_tar     20843  20604 (98.9%)
+  rushing_yds       10926  10765 (98.5%)
+  receiving_yds     20843  20686 (99.2%)
+  kicking_xpmade     2597   2596 (100.0%)
+  passing_int        3180   3173 (99.8%)
+  defense_int       52865  52848 (100.0%)
+  rushing_att       10926  10727 (98.2%)
+HAND CHECK: 20 random player-games recomputed from raw rows: 20/20

@@ -1,0 +1,23 @@
+verify martj42 [random sample]: 20 rows (seed 20261212) of 5268 output rows, columns compared: 4
+OK   competition=FIFA World Cup qualification | calendar_year=2023 | team=Gabon | player_name=Jim Allevinah
+OK   competition=FIFA World Cup qualification | calendar_year=2024 | team=Colombia | player_name=Juan Fernando Quintero
+OK   competition=FIFA World Cup qualification | calendar_year=2023 | team=Somalia | player_name=Ahmed Abdullahi Abdi
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Mexico | player_name=Mateo Chávez
+OK   competition=FIFA World Cup qualification | calendar_year=2021 | team=Finland | player_name=Joel Pohjanpalo
+OK   competition=Gold Cup | calendar_year=2025 | team=Suriname | player_name=Gyrano Kerk
+OK   competition=UEFA Nations League | calendar_year=2025 | team=Kosovo | player_name=Lumbardh Dellova
+OK   competition=UEFA Euro qualification | calendar_year=2023 | team=Northern Ireland | player_name=Dion Charles
+OK   competition=UEFA Nations League | calendar_year=2024 | team=Kosovo | player_name=Albion Rrahmani
+OK   competition=African Cup of Nations | calendar_year=2022 | team=Equatorial Guinea | player_name=Pablo Ganet
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Belgium | player_name=Youri Tielemans
+OK   competition=FIFA World Cup qualification | calendar_year=2021 | team=Brazil | player_name=Raphinha
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Cameroon | player_name=Georges-Kévin Nkoudou
+OK   competition=FIFA World Cup qualification | calendar_year=2026 | team=Turkey | player_name=Kerem Aktürkoğlu
+OK   competition=FIFA World Cup qualification | calendar_year=2021 | team=Ukraine | player_name=Mykola Shaparenko
+OK   competition=UEFA Euro | calendar_year=2021 | team=Belgium | player_name=Kevin De Bruyne
+OK   competition=FIFA World Cup qualification | calendar_year=2025 | team=Cyprus | player_name=Stelios Andreou
+OK   competition=FIFA World Cup qualification | calendar_year=2024 | team=Argentina | player_name=Nicolás González
+OK   competition=UEFA Nations League | calendar_year=2022 | team=Luxembourg | player_name=Gerson Rodrigues
+OK   competition=FIFA World Cup | calendar_year=2026 | team=Jordan | player_name=Ali Olwan
+cells compared: 80, of which non-blank and non-zero in the output: 22
+RESULT martj42 [random]: 20/20 rows equal

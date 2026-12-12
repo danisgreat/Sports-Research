@@ -1,0 +1,357 @@
+ENG-CH-2026-27-2026-08-15-bolton-wanderers-fc-vs-preston-north-end-fc
+ENG-CH-2026-27-2026-08-15-bristol-city-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-08-15-charlton-athletic-fc-vs-derby-county-fc
+ENG-CH-2026-27-2026-08-15-middlesbrough-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-08-15-norwich-city-fc-vs-west-bromwich-albion-fc
+ENG-CH-2026-27-2026-08-15-portsmouth-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-08-16-burnley-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-08-17-cardiff-city-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-08-22-birmingham-city-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-08-22-blackburn-rovers-fc-vs-middlesbrough-fc
+ENG-CH-2026-27-2026-08-22-derby-county-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-08-22-lincoln-city-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-08-22-millwall-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-08-29-blackburn-rovers-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-08-29-bolton-wanderers-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-08-29-bristol-city-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-08-29-cardiff-city-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-08-29-charlton-athletic-fc-vs-preston-north-end-fc
+ENG-CH-2026-27-2026-08-29-derby-county-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-08-29-middlesbrough-fc-vs-west-bromwich-albion-fc
+ENG-CH-2026-27-2026-08-29-norwich-city-fc-vs-burnley-fc
+ENG-CH-2026-27-2026-09-01-birmingham-city-fc-vs-southampton-fc
+ENG-CH-2026-27-2026-09-01-lincoln-city-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-09-01-portsmouth-fc-vs-derby-county-fc
+ENG-CH-2026-27-2026-09-01-preston-north-end-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-09-02-burnley-fc-vs-middlesbrough-fc
+ENG-CH-2026-27-2026-09-02-millwall-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-09-05-burnley-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-09-05-lincoln-city-fc-vs-southampton-fc
+ENG-CH-2026-27-2026-09-05-millwall-fc-vs-bolton-wanderers-fc
+ENG-CH-2026-27-2026-09-05-portsmouth-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-09-05-preston-north-end-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-09-06-birmingham-city-fc-vs-wolverhampton-wanderers-fc
+ENG-CH-2026-27-2026-09-08-blackburn-rovers-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-09-08-bolton-wanderers-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-09-08-cardiff-city-fc-vs-stoke-city-fc
+ENG-CH-2026-27-2026-09-09-charlton-athletic-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-09-09-derby-county-fc-vs-west-bromwich-albion-fc
+ENG-CH-2026-27-2026-09-09-norwich-city-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-09-12-blackburn-rovers-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-09-12-bolton-wanderers-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-09-12-charlton-athletic-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-09-12-derby-county-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-09-12-middlesbrough-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-09-12-preston-north-end-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-09-15-bristol-city-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-09-15-middlesbrough-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-09-18-bristol-city-fc-vs-watford-fc
+ENG-CH-2026-27-2026-09-19-birmingham-city-fc-vs-middlesbrough-fc
+ENG-CH-2026-27-2026-09-19-burnley-fc-vs-derby-county-fc
+ENG-CH-2026-27-2026-09-19-cardiff-city-fc-vs-charlton-athletic-fc
+ENG-CH-2026-27-2026-09-19-lincoln-city-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-09-19-millwall-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-09-19-portsmouth-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-09-20-norwich-city-fc-vs-bolton-wanderers-fc
+ENG-CH-2026-27-2026-10-10-blackburn-rovers-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-10-10-bolton-wanderers-fc-vs-stoke-city-fc
+ENG-CH-2026-27-2026-10-10-charlton-athletic-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-10-10-derby-county-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-10-10-middlesbrough-fc-vs-wolverhampton-wanderers-fc
+ENG-CH-2026-27-2026-10-10-preston-north-end-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-10-13-birmingham-city-fc-vs-preston-north-end-fc
+ENG-CH-2026-27-2026-10-13-bristol-city-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-10-13-burnley-fc-vs-charlton-athletic-fc
+ENG-CH-2026-27-2026-10-13-cardiff-city-fc-vs-watford-fc
+ENG-CH-2026-27-2026-10-13-millwall-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-10-14-lincoln-city-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-10-14-norwich-city-fc-vs-southampton-fc
+ENG-CH-2026-27-2026-10-14-portsmouth-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-10-16-burnley-fc-vs-wolverhampton-wanderers-fc
+ENG-CH-2026-27-2026-10-17-birmingham-city-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-10-17-bristol-city-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-10-17-derby-county-fc-vs-stoke-city-fc
+ENG-CH-2026-27-2026-10-17-middlesbrough-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-10-17-millwall-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-10-17-norwich-city-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-10-23-bolton-wanderers-fc-vs-middlesbrough-fc
+ENG-CH-2026-27-2026-10-24-blackburn-rovers-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-10-24-cardiff-city-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-10-24-charlton-athletic-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-10-24-lincoln-city-fc-vs-burnley-fc
+ENG-CH-2026-27-2026-10-24-portsmouth-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-10-31-bolton-wanderers-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-10-31-burnley-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-10-31-lincoln-city-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-10-31-middlesbrough-fc-vs-charlton-athletic-fc
+ENG-CH-2026-27-2026-10-31-millwall-fc-vs-derby-county-fc
+ENG-CH-2026-27-2026-10-31-norwich-city-fc-vs-watford-fc
+ENG-CH-2026-27-2026-11-03-birmingham-city-fc-vs-millwall-fc
+ENG-CH-2026-27-2026-11-03-blackburn-rovers-fc-vs-stoke-city-fc
+ENG-CH-2026-27-2026-11-03-charlton-athletic-fc-vs-bolton-wanderers-fc
+ENG-CH-2026-27-2026-11-03-derby-county-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-11-03-portsmouth-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-11-03-preston-north-end-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-11-04-bristol-city-fc-vs-wolverhampton-wanderers-fc
+ENG-CH-2026-27-2026-11-04-cardiff-city-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-11-06-derby-county-fc-vs-bolton-wanderers-fc
+ENG-CH-2026-27-2026-11-07-birmingham-city-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-11-07-blackburn-rovers-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-11-07-bristol-city-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-11-07-cardiff-city-fc-vs-burnley-fc
+ENG-CH-2026-27-2026-11-07-charlton-athletic-fc-vs-sheffield-united-fc
+ENG-CH-2026-27-2026-11-07-portsmouth-fc-vs-stoke-city-fc
+ENG-CH-2026-27-2026-11-21-bolton-wanderers-fc-vs-portsmouth-fc
+ENG-CH-2026-27-2026-11-21-lincoln-city-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-11-21-middlesbrough-fc-vs-bristol-city-fc
+ENG-CH-2026-27-2026-11-21-millwall-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-11-21-norwich-city-fc-vs-cardiff-city-fc
+ENG-CH-2026-27-2026-11-22-burnley-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-11-24-bristol-city-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-11-24-cardiff-city-fc-vs-preston-north-end-fc
+ENG-CH-2026-27-2026-11-24-charlton-athletic-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-11-24-middlesbrough-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-11-24-norwich-city-fc-vs-queens-park-rangers-fc
+ENG-CH-2026-27-2026-11-24-portsmouth-fc-vs-west-ham-united-fc
+ENG-CH-2026-27-2026-11-25-bolton-wanderers-fc-vs-west-bromwich-albion-fc
+ENG-CH-2026-27-2026-11-25-burnley-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-11-28-birmingham-city-fc-vs-bolton-wanderers-fc
+ENG-CH-2026-27-2026-11-28-blackburn-rovers-fc-vs-charlton-athletic-fc
+ENG-CH-2026-27-2026-11-28-derby-county-fc-vs-watford-fc
+ENG-CH-2026-27-2026-11-28-lincoln-city-fc-vs-wolverhampton-wanderers-fc
+ENG-CH-2026-27-2026-11-28-millwall-fc-vs-burnley-fc
+ENG-CH-2026-27-2026-11-28-preston-north-end-fc-vs-norwich-city-fc
+ENG-CH-2026-27-2026-12-05-bolton-wanderers-fc-vs-blackburn-rovers-fc
+ENG-CH-2026-27-2026-12-05-bristol-city-fc-vs-swansea-city-afc
+ENG-CH-2026-27-2026-12-05-cardiff-city-fc-vs-lincoln-city-fc
+ENG-CH-2026-27-2026-12-05-charlton-athletic-fc-vs-birmingham-city-fc
+ENG-CH-2026-27-2026-12-05-middlesbrough-fc-vs-derby-county-fc
+ENG-CH-2026-27-2026-12-05-norwich-city-fc-vs-wrexham-afc
+ENG-CH-2026-27-2026-12-05-portsmouth-fc-vs-west-bromwich-albion-fc
+ENG-PL-2026-27-2026-08-21-arsenal-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-08-22-brentford-fc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-08-22-everton-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-08-22-hull-city-afc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-08-22-ipswich-town-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-08-22-nottingham-forest-fc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-08-23-brighton-hove-albion-fc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-08-23-manchester-city-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-08-23-newcastle-united-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-08-24-fulham-fc-vs-chelsea-fc
+ENG-PL-2026-27-2026-08-28-crystal-palace-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-08-29-afc-bournemouth-vs-everton-fc
+ENG-PL-2026-27-2026-08-29-coventry-city-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-08-29-liverpool-fc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-08-29-tottenham-hotspur-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-08-30-chelsea-fc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-08-30-leeds-united-fc-vs-brentford-fc
+ENG-PL-2026-27-2026-08-30-manchester-united-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-08-30-sunderland-afc-vs-fulham-fc
+ENG-PL-2026-27-2026-08-31-aston-villa-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-09-04-ipswich-town-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-09-05-brentford-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-09-05-brighton-hove-albion-fc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-09-05-fulham-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-09-05-hull-city-afc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-09-05-manchester-city-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-09-05-newcastle-united-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-09-05-nottingham-forest-fc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-09-06-arsenal-fc-vs-chelsea-fc
+ENG-PL-2026-27-2026-09-06-everton-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-09-12-afc-bournemouth-vs-brentford-fc
+ENG-PL-2026-27-2026-09-12-aston-villa-fc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-09-12-chelsea-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-09-12-crystal-palace-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-09-12-liverpool-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-09-12-sunderland-afc-vs-arsenal-fc
+ENG-PL-2026-27-2026-09-12-tottenham-hotspur-fc-vs-everton-fc
+ENG-PL-2026-27-2026-09-13-coventry-city-fc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-09-13-manchester-united-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-09-14-leeds-united-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-09-18-brentford-fc-vs-chelsea-fc
+ENG-PL-2026-27-2026-09-19-brighton-hove-albion-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-09-19-everton-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-09-19-newcastle-united-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-09-19-nottingham-forest-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-09-19-tottenham-hotspur-fc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-09-20-afc-bournemouth-vs-liverpool-fc
+ENG-PL-2026-27-2026-09-20-fulham-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-09-20-leeds-united-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-09-20-manchester-city-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-10-10-arsenal-fc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-10-10-aston-villa-fc-vs-brentford-fc
+ENG-PL-2026-27-2026-10-10-chelsea-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-10-10-ipswich-town-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-10-10-manchester-united-fc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-10-10-sunderland-afc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-10-11-crystal-palace-fc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-10-11-hull-city-afc-vs-everton-fc
+ENG-PL-2026-27-2026-10-11-liverpool-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-10-12-coventry-city-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-10-17-brentford-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-10-17-everton-fc-vs-chelsea-fc
+ENG-PL-2026-27-2026-10-17-fulham-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-10-17-manchester-city-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-10-17-newcastle-united-fc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-10-18-afc-bournemouth-vs-sunderland-afc
+ENG-PL-2026-27-2026-10-18-brighton-hove-albion-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-10-18-leeds-united-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-10-18-nottingham-forest-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-10-19-tottenham-hotspur-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-10-23-ipswich-town-fc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-10-24-arsenal-fc-vs-everton-fc
+ENG-PL-2026-27-2026-10-24-aston-villa-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-10-24-chelsea-fc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-10-24-coventry-city-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-10-25-crystal-palace-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-10-25-hull-city-afc-vs-brentford-fc
+ENG-PL-2026-27-2026-10-25-liverpool-fc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-10-25-manchester-united-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-10-25-sunderland-afc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-10-31-afc-bournemouth-vs-leeds-united-fc
+ENG-PL-2026-27-2026-10-31-aston-villa-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-10-31-brentford-fc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-10-31-chelsea-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-10-31-coventry-city-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-10-31-hull-city-afc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-10-31-manchester-city-fc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-10-31-tottenham-hotspur-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-11-01-liverpool-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-11-02-newcastle-united-fc-vs-everton-fc
+ENG-PL-2026-27-2026-11-07-arsenal-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-11-07-brighton-hove-albion-fc-vs-brentford-fc
+ENG-PL-2026-27-2026-11-07-crystal-palace-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-11-07-everton-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-11-07-fulham-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-11-07-ipswich-town-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-11-07-leeds-united-fc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-11-07-manchester-united-fc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-11-07-nottingham-forest-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-11-07-sunderland-afc-vs-chelsea-fc
+ENG-PL-2026-27-2026-11-21-afc-bournemouth-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-11-21-aston-villa-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-11-21-brentford-fc-vs-everton-fc
+ENG-PL-2026-27-2026-11-21-chelsea-fc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-11-21-coventry-city-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-11-21-hull-city-afc-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-11-21-liverpool-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-11-21-manchester-city-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-11-21-newcastle-united-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-11-21-tottenham-hotspur-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-11-28-arsenal-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-11-28-brighton-hove-albion-fc-vs-newcastle-united-fc
+ENG-PL-2026-27-2026-11-28-crystal-palace-fc-vs-hull-city-afc
+ENG-PL-2026-27-2026-11-28-everton-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-11-28-fulham-fc-vs-afc-bournemouth
+ENG-PL-2026-27-2026-11-28-ipswich-town-fc-vs-aston-villa-fc
+ENG-PL-2026-27-2026-11-28-leeds-united-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-11-28-manchester-united-fc-vs-brentford-fc
+ENG-PL-2026-27-2026-11-28-nottingham-forest-fc-vs-chelsea-fc
+ENG-PL-2026-27-2026-11-28-sunderland-afc-vs-tottenham-hotspur-fc
+ENG-PL-2026-27-2026-12-02-afc-bournemouth-vs-brighton-hove-albion-fc
+ENG-PL-2026-27-2026-12-02-aston-villa-fc-vs-everton-fc
+ENG-PL-2026-27-2026-12-02-brentford-fc-vs-arsenal-fc
+ENG-PL-2026-27-2026-12-02-chelsea-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-12-02-coventry-city-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-12-02-hull-city-afc-vs-nottingham-forest-fc
+ENG-PL-2026-27-2026-12-02-liverpool-fc-vs-sunderland-afc
+ENG-PL-2026-27-2026-12-02-manchester-city-fc-vs-leeds-united-fc
+ENG-PL-2026-27-2026-12-02-newcastle-united-fc-vs-manchester-united-fc
+ENG-PL-2026-27-2026-12-02-tottenham-hotspur-fc-vs-fulham-fc
+ENG-PL-2026-27-2026-12-05-afc-bournemouth-vs-hull-city-afc
+ENG-PL-2026-27-2026-12-05-aston-villa-fc-vs-crystal-palace-fc
+ENG-PL-2026-27-2026-12-05-brentford-fc-vs-manchester-city-fc
+ENG-PL-2026-27-2026-12-05-chelsea-fc-vs-liverpool-fc
+ENG-PL-2026-27-2026-12-05-leeds-united-fc-vs-ipswich-town-fc
+ENG-PL-2026-27-2026-12-05-manchester-united-fc-vs-coventry-city-fc
+ENG-PL-2026-27-2026-12-05-nottingham-forest-fc-vs-brighton-hove-albion-fc
+UEFA-CL-2026-27-2026-09-08-AEK Athens-vs-LASK
+UEFA-CL-2026-27-2026-09-08-Borussia Dortmund-vs-Villarreal
+UEFA-CL-2026-27-2026-09-08-Club Brugge-vs-Aston Villa
+UEFA-CL-2026-27-2026-09-08-Lille-vs-Real Betis
+UEFA-CL-2026-27-2026-09-08-Porto-vs-Manchester City
+UEFA-CL-2026-27-2026-09-08-Real Madrid-vs-Inter Milan
+UEFA-CL-2026-27-2026-09-09-Barcelona-vs-Feyenoord
+UEFA-CL-2026-27-2026-09-09-Liverpool-vs-Atlético Madrid
+UEFA-CL-2026-27-2026-09-09-Napoli-vs-Arsenal
+UEFA-CL-2026-27-2026-09-09-Paris Saint-Germain-vs-Slovan Bratislava
+UEFA-CL-2026-27-2026-09-09-Sporting CP-vs-Galatasaray
+UEFA-CL-2026-27-2026-09-09-VfB Stuttgart-vs-Viking
+UEFA-CL-2026-27-2026-09-10-Bayern Munich-vs-Bodø/Glimt
+UEFA-CL-2026-27-2026-09-10-Como-vs-RB Leipzig
+UEFA-CL-2026-27-2026-09-10-Fenerbahçe-vs-Roma
+UEFA-CL-2026-27-2026-09-10-Manchester United-vs-Sabah
+UEFA-CL-2026-27-2026-09-10-PSV Eindhoven-vs-Shakhtar Donetsk
+UEFA-CL-2026-27-2026-09-10-Slavia Prague-vs-Lens
+UEFA-CL-2026-27-2026-10-13-Arsenal-vs-Lille
+UEFA-CL-2026-27-2026-10-13-Atlético Madrid-vs-Manchester United
+UEFA-CL-2026-27-2026-10-13-Galatasaray-vs-Barcelona
+UEFA-CL-2026-27-2026-10-13-Inter Milan-vs-Club Brugge
+UEFA-CL-2026-27-2026-10-13-Lens-vs-Sporting CP
+UEFA-CL-2026-27-2026-10-13-RB Leipzig-vs-PSV Eindhoven
+UEFA-CL-2026-27-2026-10-13-Sabah-vs-Slavia Prague
+UEFA-CL-2026-27-2026-10-13-Viking-vs-Bayern Munich
+UEFA-CL-2026-27-2026-10-13-Villarreal-vs-Napoli
+UEFA-CL-2026-27-2026-10-14-Aston Villa-vs-Fenerbahçe
+UEFA-CL-2026-27-2026-10-14-Bodø/Glimt-vs-Borussia Dortmund
+UEFA-CL-2026-27-2026-10-14-Feyenoord-vs-Como
+UEFA-CL-2026-27-2026-10-14-LASK-vs-Liverpool
+UEFA-CL-2026-27-2026-10-14-Manchester City-vs-Paris Saint-Germain
+UEFA-CL-2026-27-2026-10-14-Real Betis-vs-Porto
+UEFA-CL-2026-27-2026-10-14-Roma-vs-Real Madrid
+UEFA-CL-2026-27-2026-10-14-Shakhtar Donetsk-vs-AEK Athens
+UEFA-CL-2026-27-2026-10-14-Slovan Bratislava-vs-VfB Stuttgart
+UEFA-CL-2026-27-2026-10-20-Fenerbahçe-vs-Slavia Prague
+UEFA-CL-2026-27-2026-10-20-Liverpool-vs-Villarreal
+UEFA-CL-2026-27-2026-10-20-Manchester City-vs-AEK Athens
+UEFA-CL-2026-27-2026-10-20-Napoli-vs-Bodø/Glimt
+UEFA-CL-2026-27-2026-10-20-Paris Saint-Germain-vs-Barcelona
+UEFA-CL-2026-27-2026-10-20-Porto-vs-PSV Eindhoven
+UEFA-CL-2026-27-2026-10-20-Roma-vs-Slovan Bratislava
+UEFA-CL-2026-27-2026-10-20-Sabah-vs-Borussia Dortmund
+UEFA-CL-2026-27-2026-10-20-VfB Stuttgart-vs-Atlético Madrid
+UEFA-CL-2026-27-2026-10-21-Aston Villa-vs-Viking
+UEFA-CL-2026-27-2026-10-21-Bayern Munich-vs-Arsenal
+UEFA-CL-2026-27-2026-10-21-Club Brugge-vs-Lens
+UEFA-CL-2026-27-2026-10-21-Como-vs-Manchester United
+UEFA-CL-2026-27-2026-10-21-Inter Milan-vs-Shakhtar Donetsk
+UEFA-CL-2026-27-2026-10-21-Lille-vs-Galatasaray
+UEFA-CL-2026-27-2026-10-21-Real Betis-vs-Feyenoord
+UEFA-CL-2026-27-2026-10-21-Real Madrid-vs-RB Leipzig
+UEFA-CL-2026-27-2026-10-21-Sporting CP-vs-LASK
+UEFA-CL-2026-27-2026-11-03-Atlético Madrid-vs-Bayern Munich
+UEFA-CL-2026-27-2026-11-03-Barcelona-vs-Aston Villa
+UEFA-CL-2026-27-2026-11-03-Bodø/Glimt-vs-Lille
+UEFA-CL-2026-27-2026-11-03-Feyenoord-vs-Inter Milan
+UEFA-CL-2026-27-2026-11-03-Galatasaray-vs-VfB Stuttgart
+UEFA-CL-2026-27-2026-11-03-LASK-vs-Slovan Bratislava
+UEFA-CL-2026-27-2026-11-03-Manchester United-vs-Roma
+UEFA-CL-2026-27-2026-11-03-Shakhtar Donetsk-vs-Sporting CP
+UEFA-CL-2026-27-2026-11-03-Villarreal-vs-Paris Saint-Germain
+UEFA-CL-2026-27-2026-11-04-AEK Athens-vs-Real Madrid
+UEFA-CL-2026-27-2026-11-04-Borussia Dortmund-vs-Real Betis
+UEFA-CL-2026-27-2026-11-04-Fenerbahçe-vs-Liverpool
+UEFA-CL-2026-27-2026-11-04-Lens-vs-Como
+UEFA-CL-2026-27-2026-11-04-PSV Eindhoven-vs-Club Brugge
+UEFA-CL-2026-27-2026-11-04-Porto-vs-Napoli
+UEFA-CL-2026-27-2026-11-04-RB Leipzig-vs-Manchester City
+UEFA-CL-2026-27-2026-11-04-Slavia Prague-vs-Arsenal
+UEFA-CL-2026-27-2026-11-04-Viking-vs-Sabah
+UEFA-CL-2026-27-2026-11-24-Arsenal-vs-Borussia Dortmund
+UEFA-CL-2026-27-2026-11-24-Bodø/Glimt-vs-LASK
+UEFA-CL-2026-27-2026-11-24-Como-vs-AEK Athens
+UEFA-CL-2026-27-2026-11-24-Feyenoord-vs-Porto
+UEFA-CL-2026-27-2026-11-24-Galatasaray-vs-Aston Villa
+UEFA-CL-2026-27-2026-11-24-Manchester City-vs-Napoli
+UEFA-CL-2026-27-2026-11-24-RB Leipzig-vs-Lens
+UEFA-CL-2026-27-2026-11-24-Real Madrid-vs-PSV Eindhoven
+UEFA-CL-2026-27-2026-11-24-Slovan Bratislava-vs-Real Betis
+UEFA-CL-2026-27-2026-11-25-Atlético Madrid-vs-Viking
+UEFA-CL-2026-27-2026-11-25-Club Brugge-vs-Liverpool
+UEFA-CL-2026-27-2026-11-25-Inter Milan-vs-VfB Stuttgart
+UEFA-CL-2026-27-2026-11-25-Lille-vs-Bayern Munich
+UEFA-CL-2026-27-2026-11-25-Paris Saint-Germain-vs-Roma
+UEFA-CL-2026-27-2026-11-25-Sabah-vs-Barcelona
+UEFA-CL-2026-27-2026-11-25-Shakhtar Donetsk-vs-Fenerbahçe
+UEFA-CL-2026-27-2026-11-25-Slavia Prague-vs-Villarreal
+UEFA-CL-2026-27-2026-11-25-Sporting CP-vs-Manchester United

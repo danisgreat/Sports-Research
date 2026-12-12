@@ -1,0 +1,8 @@
+  bleague_player_box: 57109 rows -> bleague_player_box.csv.gz (3.35 MB)
+  bleague_player_box_by_period: 348495 rows -> bleague_player_box_by_period.csv.gz (7.46 MB)
+  bleague_team_box: 68184 rows -> bleague_team_box.csv.gz (2.02 MB)
+  bleague_box_games: 2400 rows -> bleague_box_games.csv (1.51 MB)
+  bleague_team_summary: 17046 rows -> bleague_team_summary.csv.gz (1.24 MB)
+  bleague_plays: 1756459 rows -> bleague_plays_part01.csv.gz, bleague_plays_part02.csv.gz (38.22 MB)
+{'sides': 4800, 'players_sum_eq_final': 4800, 'total_row_eq_final': 4800, 'pbp_games': 2400, 'games': 2400, 'pbp_last_score_eq_final': 2288}
+discrepancies (kept as recorded): 0 []

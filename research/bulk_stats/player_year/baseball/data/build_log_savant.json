@@ -1,0 +1,82 @@
+{
+ "source": "savant",
+ "input_files": [
+  "statcast_pitches_2021_part01.csv.gz",
+  "statcast_pitches_2021_part02.csv.gz",
+  "statcast_pitches_2021_part03.csv.gz",
+  "statcast_pitches_2022_part01.csv.gz",
+  "statcast_pitches_2022_part02.csv.gz",
+  "statcast_pitches_2022_part03.csv.gz",
+  "statcast_pitches_2023_part01.csv.gz",
+  "statcast_pitches_2023_part02.csv.gz",
+  "statcast_pitches_2023_part03.csv.gz",
+  "statcast_pitches_2024_part01.csv.gz",
+  "statcast_pitches_2024_part02.csv.gz",
+  "statcast_pitches_2024_part03.csv.gz",
+  "statcast_pitches_2025_part01.csv.gz",
+  "statcast_pitches_2025_part02.csv.gz",
+  "statcast_pitches_2025_part03.csv.gz",
+  "statcast_pitches_2026_part01.csv.gz",
+  "statcast_pitches_2026_part02.csv.gz",
+  "statcast_pitches_2026_part03.csv.gz"
+ ],
+ "input_pitch_rows": 4357601,
+ "duplicate_pitch_rows_removed": 0,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "event_types": [
+  "catcher_interf",
+  "double",
+  "double_play",
+  "field_error",
+  "field_out",
+  "fielders_choice",
+  "fielders_choice_out",
+  "force_out",
+  "grounded_into_double_play",
+  "hit_by_pitch",
+  "home_run",
+  "intent_walk",
+  "sac_bunt",
+  "sac_bunt_double_play",
+  "sac_fly",
+  "sac_fly_double_play",
+  "single",
+  "strikeout",
+  "strikeout_double_play",
+  "triple",
+  "triple_play",
+  "truncated_pa",
+  "walk"
+ ],
+ "batters_rows": 6397,
+ "tables": {
+  "savant_batters_by_year": {
+   "rows": 6397,
+   "files": [
+    {
+     "file": "savant_batters_by_year.csv",
+     "bytes": 2124010
+    }
+   ]
+  },
+  "savant_pitchers_by_year": {
+   "rows": 7307,
+   "files": [
+    {
+     "file": "savant_pitchers_by_year.csv",
+     "bytes": 2619052
+    }
+   ]
+  }
+ },
+ "pitchers_rows": 7307,
+ "notes": [
+  "Savant has no box score: counts are of pitch rows and of the PA-ending `events` value. Statcast covers MLB only (regular season and postseason game types as given), pitch-tracking days fetched 2021-03 to 2026-11.",
+  "'truncated_pa' (ev_truncated_pa) = a PA cut short by the end of the half-inning on a runner out; it is a PA row without a batter result.",
+  "Batter names are not on the Savant rows (player_name is the pitcher). A few pitches have no tracked event value: they are counted as pitches only."
+ ]
+}

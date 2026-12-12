@@ -1,0 +1,10 @@
+euroleague_player_box: 20/20 
+bleague_player_box: 20/20 
+aba_player_box: 20/20 
+acb_legacy_player_box: 20/20 
+lba_player_box: 20/20 
+gleague_2020_21_player_box: 20/20 
+gleague_recheck_player_box: 20/20 
+sdv_wbb_player_box: 20/20 
+sdv_ncaa_mbb_player_box_2026: 20/20 
+{'euroleague_player_box': '20/20', 'bleague_player_box': '20/20', 'aba_player_box': '20/20', 'acb_legacy_player_box': '20/20', 'lba_player_box': '20/20', 'gleague_2020_21_player_box': '20/20', 'gleague_recheck_player_box': '20/20', 'sdv_wbb_player_box': '20/20', 'sdv_ncaa_mbb_player_box_2026': '20/20'}

@@ -1,0 +1,23 @@
+verify statsbomb_r1 [busy sample]: 20 rows (seed 7) of 1538 output rows, columns compared: 16
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=Clermont Foot | player_name=Arial Benabent Mendy | source_player_id=19019
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2024 | team=Bochum | player_name=Felix Passlack | source_player_id=8241
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=Paris Saint-Germain | player_name=Abdou Diallo | source_player_id=8553
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Eintracht Frankfurt | player_name=Willian Joel Pacho Tenorio | source_player_id=41593
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Hoffenheim | player_name=Finn Ole Becker | source_player_id=24845
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Auxerre | player_name=Siriki Dembele | source_player_id=9428
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=VfB Stuttgart | player_name=Atakan Karazor | source_player_id=20947
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=OGC Nice | player_name=Dante Bonfim da Costa Santos | source_player_id=3197
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=OGC Nice | player_name=Terem Igobor Moffi | source_player_id=34335
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=FSV Mainz 05 | player_name=Aymen Barkok | source_player_id=11818
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2022 | team=Toulouse | player_name=Issiaga Sylla | source_player_id=4352
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2024 | team=VfB Stuttgart | player_name=Chris Führich | source_player_id=23614
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Borussia Dortmund | player_name=Niclas Füllkrug | source_player_id=8546
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=RB Leipzig | player_name=Xaver Schlager | source_player_id=8769
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2022 | team=AS Monaco | player_name=Kevin Volland | source_player_id=8215
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=Troyes | player_name=Mama Samba Baldé | source_player_id=12064
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Freiburg | player_name=Kiliann Sildillia | source_player_id=79429
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2021 | team=Lens | player_name=Jonathan Clauss | source_player_id=7252
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=VfB Stuttgart | player_name=Josha Mamadou Karaboue Vagnoman | source_player_id=10012
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Lille | player_name=Benjamin André | source_player_id=2990
+cells compared: 320, of which non-blank and non-zero in the output: 152
+RESULT statsbomb_r1 [busy]: 20/20 rows equal

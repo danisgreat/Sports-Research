@@ -1,0 +1,335 @@
+urls 68
+200 same https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json
+200 same https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/pt.1.json
+200 same https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json
+404 same https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/au.1.json
+200 same https://raw.githubusercontent.com/openfootball/england/master/2026-27/2-championship.txt
+200 same https://raw.githubusercontent.com/openfootball/football.json/master/2026/br.1.json
+200 same https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json
+200 same https://raw.githubusercontent.com/openfootball/europe/master/france/2026-27_fr1.txt
+200 same https://raw.githubusercontent.com/openfootball/europe/master/netherlands/2026-27_nl1.txt
+200 same https://raw.githubusercontent.com/openfootball/europe/master/portugal/2026-27_pt1.txt
+404 same https://raw.githubusercontent.com/openfootball/world/master/pacific/australia/2026-27_au1.txt
+200 same https://raw.githubusercontent.com/openfootball/south-america/master/brazil/2026_br1.txt
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Eredivisie
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_EFL_Championship
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_A-League_Men
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A
+200 changed https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_A
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_knockout_phase
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--united-states/cup.txt
+200 same https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+200 same https://raw.githubusercontent.com/martj42/international_results/master/goalscorers.csv
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--north-america/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--usa/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-mexico-usa/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/el.txt
+404 same https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/mls.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--usa-canada-mexico/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--america/cup.txt
+200 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-usa-mexico/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--north-america/cup_finals.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--mexico-usa-canada/cup.txt
+404 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-mexico-usa/cup_finals.txt
+404 same https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/1-mls.txt
+200 same https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-usa-mexico/cup_finals.txt
+404 same https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/cl.txt
+404 same https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/usa-mls.txt
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase
+200 changed https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_knockout_phase
+404 same https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/copa.l.txt
+404 same https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/libertadores.txt
+404 same https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/copa-libertadores.t
+200 changed https://en.wikipedia.org/wiki/2026_Major_League_Soccer_season
+200 same https://raw.githubusercontent.com/martj42/international_results/master/shootouts.csv
+200 changed https://en.wikipedia.org/wiki/2026_MLS_Cup_playoffs
+200 same https://raw.githubusercontent.com/martj42/international_results/master/former_names.csv
+200 same https://raw.githubusercontent.com/martj42/international_results/master/README.md
+200 changed https://en.wikipedia.org/wiki/2026_Copa_Libertadores
+200 changed https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage
+404 changed https://en.wikipedia.org/wiki/2026_Copa_Libertadores_knockout_stage
+200 changed https://raw.githubusercontent.com/openfootball/england/master/2026-27/1-premierleague.txt
+200 changed https://raw.githubusercontent.com/openfootball/deutschland/master/2026-27/1-bundesliga.txt
+200 changed https://raw.githubusercontent.com/openfootball/espana/master/2026-27/1-liga.txt
+200 changed https://raw.githubusercontent.com/openfootball/italy/master/2026-27/1-seriea.txt
+404 changed https://raw.githubusercontent.com/openfootball/france/master/2026-27/1-ligue1.txt
+404 changed https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/README.md
+200 changed https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json
+404 changed https://raw.githubusercontent.com/openfootball/europe/master/france/2026-27/1-ligue1.txt
+404 changed https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/cl.json
+404 changed https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/1-cl.txt
+404 changed https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/uefa.cl.txt
+404 same https://raw.githubusercontent.com/openfootball/champions-league/master/2025-26/el.txt
+200 same https://raw.githubusercontent.com/xgabora/Club-Football-Match-Data/main/data/Matches.csv
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE
+urls 68
+DONE

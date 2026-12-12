@@ -1,0 +1,6 @@
+# Fox Sports la-liga scoreboard 2026-10-10: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-10
+# Original page SHA-256 b3f70924511556508164e3e2c3a9fbb7453f49ae85864b6dcced002325771df9 (192494 B), retrieved 2026-12-06T03:17:48+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909021	2026-10-10	Deportivo Alavés (ALA, 3-2-3) 1 - 2 Club Atlético de Madrid (ATM, 6-1-1)	FINAL	https://www.foxsports.com/soccer/la-liga-alaves-vs-atletico-madrid-oct-10-2026-game-boxscore-909021
+FOX:SOC:909024	2026-10-10	FC Barcelona (BAR, 8-0-0) 3 - 0 Getafe CF (GET, 2-2-4)	FINAL	https://www.foxsports.com/soccer/la-liga-barcelona-vs-getafe-oct-10-2026-game-boxscore-909024
+FOX:SOC:909029	2026-10-10	Real Madrid CF (RMD, 6-0-2) 1 - 0 Villarreal CF (VIL, 2-2-4)	FINAL	https://www.foxsports.com/soccer/la-liga-real-madrid-vs-villarreal-oct-10-2026-game-boxscore-909029

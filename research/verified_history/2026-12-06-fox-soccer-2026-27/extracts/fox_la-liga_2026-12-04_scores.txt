@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-12-04: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-12-04
+# Original page SHA-256 995215d02f97d6adf2072fdb65aa7ed55cc740ab98f541f5fccc48344802f685 (183510 B), retrieved 2026-12-06T03:28:06+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909091	2026-12-04	Deportivo Alavés (ALA, 5-5-5) 2 - 2 RCD Espanyol de Barcelona (ESP, 4-5-6)	FINAL	https://www.foxsports.com/soccer/la-liga-alaves-vs-espanyol-dec-04-2026-game-boxscore-909091

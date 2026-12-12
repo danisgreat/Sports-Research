@@ -1,0 +1,5 @@
+source ncaa_mbb: team-games in window 71998 (games 35999). ref1 = team_box pts (stats.ncaa.org team box); ref2 = schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)
+  ref1: available 71998, equal to summed player points 71996, differ 2, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 71998, equal to summed player points 71154, differ 844, match rate 0.9883; team-games with no ref2: 0
+  summed player minutes per team-game: median 199.7, p1 197.5, p99 225.0, max 300.0
+  mismatch rows written to verify/points_mismatches_ncaa_mbb.csv.gz: 844

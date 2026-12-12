@@ -1,0 +1,5 @@
+source gleague: team-games in window 7964 (games 3982). ref1 = team box PTS (boxscoretraditionalv2 TeamStats); ref2 = game log / line-score points (gleague_games home_pts, visitor_pts)
+  ref1: available 7964, equal to summed player points 7964, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 7964, equal to summed player points 7926, differ 38, match rate 0.9952; team-games with no ref2: 0
+  summed player minutes per team-game: median 240.0, p1 240.0, p99 259.5, max 735.0
+  mismatch rows written to verify/points_mismatches_gleague.csv.gz: 38

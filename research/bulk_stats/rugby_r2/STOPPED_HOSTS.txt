@@ -1,0 +1,8 @@
+en.wikipedia.org
+www.provincial.rugby | 2026-12-12 | challenge/CAPTCHA page (HTTP 200) at https://www.provincial.rugby/ (rugby_r2); no retry, no bypass
+itsrugby.com | 2026-12-12 | HTTP 403 at https://itsrugby.com/ (rugby_r2); no retry, no bypass
+www.superrugby.co.nz | 2026-12-12 | challenge/CAPTCHA page (HTTP 200) at https://www.superrugby.co.nz/ (rugby_r2); no retry, no bypass
+prod2.lnr.fr | 2026-12-12 | LNR terms of use (CGU s4.1) forbid access to the sites by any means other than the interface provided; no further requests (3 calendar/robots fetches made before reading CGU) (rugby_r2); no retry, no bypass
+top14.lnr.fr | 2026-12-12 | same LNR CGU; home page fetched once before reading CGU; no further requests (rugby_r2); no retry, no bypass
+www.lnr.fr | 2026-12-12 | same LNR CGU (redirects to prod2.lnr.fr) (rugby_r2); no retry, no bypass
+www.majorleague.rugby | 2026-12-12 | HTTP 403 at https://www.majorleague.rugby/matches/season-2025-major-league-rugby-4-california-legion-vs-la-giltinis (rugby_r2); no retry, no bypass

@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-19: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-19
+# Original page SHA-256 38c32c6d4471bdf45f8fb95e4c3cbd5b3c9397456644c983a71e8fb98fc43a9a (183624 B), retrieved 2026-12-06T03:19:32+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909035	2026-10-19	Getafe CF (GET, 2-3-4) 1 - 1 Rayo Vallecano de Madrid (RAY, 2-3-3)	FINAL	https://www.foxsports.com/soccer/la-liga-getafe-vs-rayo-vallecano-oct-19-2026-game-boxscore-909035

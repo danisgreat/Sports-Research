@@ -1,0 +1,23 @@
+verify fox_soccer [busy sample]: 20 rows (seed 7) of 10588 output rows, columns compared: 10
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=SAN JOSE EARTHQUAKES | player_name=Ronaldo Vieira | source_player_id=43537
+OK   competition=La Liga | season_label=2026-27 | calendar_year=2026 | team=GETAFE | player_name=Andres Garcia | source_player_id=109670
+OK   competition=OTHER:eredivisie | season_label=2026-27 | calendar_year=2026 | team=SC TELSTAR | player_name=Jelani Seedorf | source_player_id=142254
+OK   competition=Serie A | season_label=2026-27 | calendar_year=2026 | team=FIORENTINA | player_name=Joao Mario | source_player_id=73978
+OK   competition=Bundesliga | season_label=2026-27 | calendar_year=2026 | team=FC SCHALKE 04 | player_name=Adrian Gantenbein | source_player_id=104682
+OK   competition=Bundesliga | season_label=2026-27 | calendar_year=2026 | team=VFB STUTTGART | player_name=Josha Vagnoman | source_player_id=58622
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2026 | team=NOTTINGHAM FOREST | player_name=Morato | source_player_id=85048
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2026 | team=GIRONA | player_name=Viktor Tsygankov | source_player_id=31710
+OK   competition=OTHER:eredivisie | season_label=2026-27 | calendar_year=2026 | team=FC GRONINGEN | player_name=Hans Hateboer | source_player_id=9157
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=MANCHESTER CITY | player_name=Jeremy Doku | source_player_id=68534
+OK   competition=Bundesliga | season_label=2026-27 | calendar_year=2026 | team=MÖNCHENGLADBACH | player_name=Kevin Diks | source_player_id=26288
+OK   competition=OTHER:paraguayan-primera-division | season_label=2025-26 | calendar_year=2025 | team=LIBERTAD | player_name=Lorenzo Melgarejo | source_player_id=4457
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=CHICAGO FIRE | player_name=Philip Zinckernagel | source_player_id=80768
+OK   competition=Bundesliga | season_label=2026-27 | calendar_year=2026 | team=BAYERN MUNICH | player_name=Konrad Laimer | source_player_id=27381
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2026 | team=CELTA VIGO | player_name=Borja Iglesias | source_player_id=30524
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=ROMA | player_name=Gianluca Mancini | source_player_id=28114
+OK   competition=OTHER:europa-league | season_label=2025-26 | calendar_year=2026 | team=FENERBAHCE | player_name=Ismail Yuksek | source_player_id=81939
+OK   competition=Bundesliga | season_label=2026-27 | calendar_year=2026 | team=SV ELVERSBERG | player_name=Maximilian Rohr | source_player_id=93106
+OK   competition=MLS | season_label=2026 | calendar_year=2026 | team=FC DALLAS | player_name=Petar Musa | source_player_id=77060
+OK   competition=La Liga | season_label=2025-26 | calendar_year=2026 | team=ESPANYOL | player_name=Cyril Ngonge | source_player_id=68831
+cells compared: 200, of which non-blank and non-zero in the output: 128
+RESULT fox_soccer [busy]: 20/20 rows equal

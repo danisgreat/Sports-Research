@@ -1,0 +1,8 @@
+team_id,equipo,abbr,JJ,G,P,PF,PC,DIF,PCT,AVE,RNK,source_url,retrieved_at,source_type
+1,CAUDILLOS,CAU,8,7,1,236,125,111,88%,1.89,1,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+5,OSOS,OSO,8,6,2,214,131,83,75%,1.63,2,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+2,DINOS,DIN,7,4,3,164,160,4,57%,1.03,3,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+6,RAPTORS,RAP,7,3,4,167,183,-16,43%,0.91,4,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+7,REYES,REY,6,2,4,117,119,-2,33%,0.98,5,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+3,GALLOS NEGROS,GAN,6,1,5,89,158,-69,17%,0.56,6,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original
+4,MEXICAS,MEX,6,1,5,76,187,-111,17%,0.41,7,https://stats.lfa.mx/wp-json/lfa/v1/standings?season=2026,2026-12-12T03:14:13+00:00,original

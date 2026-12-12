@@ -1,0 +1,392 @@
+std_competition,year,best_team_level_matches,team_level_tables,player_matches_11v11,player_matches_brasileirao,player_matches_fotmob,player_matches_fox_soccer,player_matches_futbol24,player_matches_martj42,player_matches_openfootball,player_matches_pl_sdp,player_matches_skillcorner,player_matches_statsbomb,player_matches_statsbomb_r1,player_matches_wikipedia,best_player_source_matches,any_player_data,best_player_share_of_team_level
+AUS-AL,2021,31,soccer_r2/data/games_openfootball_r2.csv,,,,,,,,,,,,,0,False,0.0
+AUS-AL,2022,186,soccer_r2/data/games_openfootball_r2.csv,,,,,,,,,,,,,0,False,0.0
+AUS-AL,2023,168,soccer_r2/data/games_openfootball_r2.csv,,,,,,,,,,,,,0,False,0.0
+AUS-AL,2024,170,soccer/data/games.csv (openfootball); soccer_r2/data/games_openfootball_r2.csv,,,,,,,,,6.0,,,,6,True,0.035
+AUS-AL,2025,109,soccer/data/games.csv (openfootball); soccer_r2/data/games_openfootball_r2.csv,,,,,,,,,14.0,,,,14,True,0.128
+AUS-ALW,2025,6,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+BEL-1,2021,325,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BEL-1,2022,281,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BEL-1,2023,304,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BEL-1,2024,312,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BEL-1,2025,312,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BEL-1,2026,187,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+BRA-SA,2021,492,"soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,380.0,,,,,,,,,,,380,True,0.772
+BRA-SA,2022,380,"soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,379.0,,,,,,,,,,,379,True,0.997
+BRA-SA,2023,380,"soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,380.0,,,,,,,,,,,380,True,1.0
+BRA-SA,2024,380,"fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,380.0,380.0,,,,,,,,,,380,True,1.0
+BRA-SA,2025,380,fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv,,,378.0,,,,,,,,,,378,True,0.995
+BRA-SA,2026,382,fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv,,,382.0,,,,,,,,,,382,True,1.0
+CHI-1,2025,1,fox_r2 games.csv,,,,1.0,,,,,,,,,1,True,1.0
+CLUB-FRIENDLY,2025,8,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+CLUB-FRIENDLY,2026,3,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+CONMEBOL-CA,2021,28,"m11x_matches.csv (11v11, played)",28.0,,,,,,,,,,,,28,True,1.0
+CONMEBOL-CA,2024,32,"m11x_matches.csv (11v11, played)",32.0,,,,,,,,,32.0,,,32,True,1.0
+CONMEBOL-LIB,2021,50,f24_matches.csv.gz,,,,,50.0,,,,,,,,50,True,1.0
+CONMEBOL-LIB,2022,50,f24_matches.csv.gz,,,,,50.0,,,,,,,,50,True,1.0
+CONMEBOL-LIB,2023,50,f24_matches.csv.gz,,,,,50.0,,,,,,,,50,True,1.0
+CONMEBOL-LIB,2024,123,f24_matches.csv.gz; fotmob_matches.csv.gz,,,123.0,,50.0,,,,,,,,123,True,1.0
+CONMEBOL-LIB,2025,125,f24_matches.csv.gz; fotmob_matches.csv.gz,,,125.0,,50.0,,,,,,,,125,True,1.0
+CONMEBOL-LIB,2026,155,f24_matches.csv.gz; fotmob_matches.csv.gz,,,154.0,,86.0,,,,,,,,154,True,0.994
+ENG-CH,2021,573,"m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,,,,,,,,,,,0,False,0.0
+ENG-CH,2022,574,"f24_matches.csv.gz; m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,,,50.0,,,,,,,1.0,50,True,0.087
+ENG-CH,2023,559,"f24_matches.csv.gz; m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,,,50.0,,,,,,,1.0,50,True,0.089
+ENG-CH,2024,541,"f24_matches.csv.gz; fotmob_matches.csv.gz; m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,284.0,,50.0,,,,,,,,284,True,0.525
+ENG-CH,2025,559,"f24_matches.csv.gz; fotmob_matches.csv.gz; m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,559.0,,62.0,,,,,,,,559,True,1.0
+ENG-CH,2026,510,"f24_matches.csv.gz; fotmob_matches.csv.gz; m11_matches.csv (11v11, played); soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",0.0,,509.0,,378.0,,,,,,,,509,True,0.998
+ENG-L1,2021,598,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L1,2022,556,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L1,2023,559,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L1,2024,532,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L1,2025,552,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L1,2026,332,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2021,565,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2022,567,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2023,570,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2024,528,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2025,558,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-L2,2026,324,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-LC,2025,9,fox_r2 games.csv,,,,2.0,,,,,,,,,2,True,0.222
+ENG-NAT,2021,547,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-NAT,2022,555,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-NAT,2023,579,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-NAT,2024,428,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-NAT,2025,294,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-NAT,2026,318,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ENG-PL,2021,408,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",183.0,,,,,,,183.0,,,,,183,True,0.449
+ENG-PL,2022,361,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",361.0,,,,,,,361.0,,,,,361,True,1.0
+ENG-PL,2023,412,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",412.0,,,,,,,412.0,,,,,412,True,1.0
+ENG-PL,2024,372,"fotmob_matches.csv.gz; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",372.0,,188.0,,,,,372.0,,,,,372,True,1.0
+ENG-PL,2025,378,"fotmob_matches.csv.gz; fox_r2 games.csv; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",378.0,,378.0,13.0,,,176.0,378.0,,,,,378,True,1.0
+ENG-PL,2026,334,"fotmob_matches.csv.gz; fox_r2 games.csv; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",333.0,,334.0,327.0,,,177.0,334.0,,,,,334,True,1.0
+ESP-L2,2021,486,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-L2,2022,460,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-L2,2023,462,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-L2,2024,460,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-L2,2025,442,"fox_r2 games.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,15.0,,,,,,,,,15,True,0.034
+ESP-L2,2026,286,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-LL,2021,407,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-LL,2022,348,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-LL,2023,410,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ESP-LL,2024,381,"fotmob_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,181.0,,,,,,,,,,181,True,0.475
+ESP-LL,2025,370,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,370.0,13.0,,,162.0,,,,,,370,True,1.0
+ESP-LL,2026,361,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,361.0,359.0,,,203.0,,,,,,361,True,1.0
+FIFA-ARAB,2025,6,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+FRA-L1,2021,400,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,11.0,,11,True,0.028
+FRA-L1,2022,352,"f24_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,50.0,,,,,,28.0,2.0,50,True,0.142
+FRA-L1,2023,373,"f24_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,50.0,,,,,,19.0,,50,True,0.134
+FRA-L1,2024,289,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,136.0,,50.0,,,,,,,,136,True,0.471
+FRA-L1,2025,314,"f24_matches.csv.gz; fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,314.0,1.0,64.0,,134.0,,,,,,314,True,1.0
+FRA-L1,2026,279,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,279.0,,190.0,,146.0,,,,,,279,True,1.0
+FRA-L2,2021,400,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRA-L2,2022,360,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRA-L2,2023,399,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRA-L2,2024,333,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRA-L2,2025,315,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRA-L2,2026,189,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+FRIENDLY,2025,3,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+GER-B2,2021,352,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-B2,2022,297,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-B2,2023,306,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-B2,2024,306,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-B2,2025,306,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-B2,2026,180,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-BL,2021,342,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-BL,2022,288,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GER-BL,2023,314,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,16.0,,16,True,0.051
+GER-BL,2024,298,"fotmob_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,135.0,,,,,,,,18.0,,135,True,0.453
+GER-BL,2025,306,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,306.0,35.0,,,127.0,,,,,,306,True,1.0
+GER-BL,2026,279,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,279.0,275.0,,,167.0,,,,,,279,True,1.0
+GRE-1,2021,256,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GRE-1,2022,138,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GRE-1,2024,35,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GRE-1,2025,225,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+GRE-1,2026,145,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+INTL:AFC Asian Cup,2024,0,,,,,,,46.0,,,,,,,46,True,
+INTL:AFC Asian Cup qualification,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFC Asian Cup qualification,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFC Asian Cup qualification,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFC Asian Cup qualification,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFF Championship,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFF Championship,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFF Championship,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:AFF Championship qualification,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:ASEAN Championship,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:ASEAN Championship,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:ASEAN Championship,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:ASEAN Championship qualification,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:African Cup of Nations,2022,0,,,,,,,44.0,,,,,,,44,True,
+INTL:African Cup of Nations,2024,0,,,,,,,47.0,,,,,,,47,True,
+INTL:African Cup of Nations,2025,0,,,,,,,33.0,,,,,,,33,True,
+INTL:African Cup of Nations,2026,0,,,,,,,13.0,,,,,,,13,True,
+INTL:African Cup of Nations qualification,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:African Cup of Nations qualification,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:African Cup of Nations qualification,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:African Cup of Nations qualification,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:African Cup of Nations qualification,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Al Ain International Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Arab Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Arab Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Arab Cup qualification,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Arab Cup qualification,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Baltic Cup,2021,0,,,,,,,3.0,,,,,,,3,True,
+INTL:Baltic Cup,2022,0,,,,,,,3.0,,,,,,,3,True,
+INTL:Baltic Cup,2024,0,,,,,,,4.0,,,,,,,4,True,
+INTL:Baltic Cup,2026,0,,,,,,,4.0,,,,,,,4,True,
+INTL:Basra International Tournament,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CAFA Nations Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Nations League,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Series,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONCACAF Series,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA Africa Football Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA Asia Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA Asia Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA European Football Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA South America Football Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONIFA World Football Cup qualification,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:CONMEBOL–UEFA Cup of Champions,2022,0,,,,,,,1.0,,,,,,,1,True,
+INTL:COSAFA Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:COSAFA Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:COSAFA Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Canadian Shield,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Copa América,2021,0,,,,,,,26.0,,,,,,,26,True,
+INTL:Copa América,2024,0,,,,,,,27.0,,,,,,,27,True,
+INTL:Copa América qualification,2024,0,,,,,,,2.0,,,,,,,2,True,
+INTL:Diamond Jubilee International Football Tournament,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:EAFF Championship,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:EAFF Championship qualification,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FAS Tri-Nations Series,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FIFA ASEAN Challenge Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FIFA ASEAN Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FIFA Series,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FIFA Series,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:FIFA World Cup,2022,0,,,,,,,57.0,,,,,,,57,True,
+INTL:FIFA World Cup,2026,0,,,,,,,96.0,,,,,,,96,True,
+INTL:FIFA World Cup qualification,2021,0,,,,,,,567.0,,,,,,,567,True,
+INTL:FIFA World Cup qualification,2022,0,,,,,,,95.0,,,,,,,95,True,
+INTL:FIFA World Cup qualification,2023,0,,,,,,,121.0,,,,,,,121,True,
+INTL:FIFA World Cup qualification,2024,0,,,,,,,228.0,,,,,,,228,True,
+INTL:FIFA World Cup qualification,2025,0,,,,,,,452.0,,,,,,,452,True,
+INTL:FIFA World Cup qualification,2026,0,,,,,,,16.0,,,,,,,16,True,
+INTL:Friendly,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Friendly,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Friendly,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Friendly,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Friendly,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Friendly,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gold Cup,2021,0,,,,,,,30.0,,,,,,,30,True,
+INTL:Gold Cup,2023,0,,,,,,,29.0,,,,,,,29,True,
+INTL:Gold Cup,2025,0,,,,,,,28.0,,,,,,,28,True,
+INTL:Gold Cup qualification,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gold Cup qualification,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gold Cup qualification,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gulf Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gulf Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gulf Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Gulf Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Indian Ocean Island Games,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Intercontinental Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Intercontinental Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Island Games,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Island Games,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Jordan International Tournament,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Jordan International Tournament,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Jordan International Tournament,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:King's Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:King's Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:King's Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:King's Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:King's Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Kirin Challenge Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Kirin Challenge Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Kirin Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Kirin Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Kirin Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:MSG Prime Minister's Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:MSG Prime Minister's Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:MSG Prime Minister's Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:MSG Prime Minister's Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:MSG Prime Minister's Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Mahinda Rajapaksa Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Mapinduzi Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Marianas Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Mauritius Four Nations Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Merdeka Tournament,2024,0,,,,,,,0.0,,,,,,,0,False,
+"INTL:Morocco, Capital of African Football",2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Mukuru 4 Nations,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Muratti Vase,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Muratti Vase,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Navruz Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Oceania Nations Cup,2024,0,,,,,,,13.0,,,,,,,13,True,
+INTL:Oceania Nations Cup qualification,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Outrigger Challenge Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Pacific Games,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:SAFF Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:SAFF Cup,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:SAFF Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Soccer Ashes,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Soccer Ashes,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:South Asian Super Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:The Kallang Football Series,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Three Nations Cup,2021,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Tri Nation Tournament,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Tri-Nation Series,2023,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Tri-Nations Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Tri-Nations Series,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:UEFA Euro,2021,0,,,,,,,49.0,,,,,,,49,True,
+INTL:UEFA Euro,2024,0,,,,,,,45.0,,,,,,,45,True,
+INTL:UEFA Euro qualification,2023,0,,,,,,,222.0,,,,,,,222,True,
+INTL:UEFA Euro qualification,2024,0,,,,,,,7.0,,,,,,,7,True,
+INTL:UEFA Nations League,2021,0,,,,,,,4.0,,,,,,,4,True,
+INTL:UEFA Nations League,2022,0,,,,,,,152.0,,,,,,,152,True,
+INTL:UEFA Nations League,2023,0,,,,,,,3.0,,,,,,,3,True,
+INTL:UEFA Nations League,2024,0,,,,,,,142.0,,,,,,,142,True,
+INTL:UEFA Nations League,2025,0,,,,,,,27.0,,,,,,,27,True,
+INTL:UEFA Nations League,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Unity Cup,2025,0,,,,,,,0.0,,,,,,,0,False,
+INTL:Unity Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+INTL:VFF Cup,2022,0,,,,,,,0.0,,,,,,,0,False,
+INTL:VFF Cup,2024,0,,,,,,,0.0,,,,,,,0,False,
+INTL:VFF Cup,2026,0,,,,,,,0.0,,,,,,,0,False,
+ITA-CI,2025,2,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+ITA-SA,2021,431,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SA,2022,341,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SA,2023,410,"soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SA,2024,378,"fotmob_matches.csv.gz; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,178.0,,,,,,,,,,178,True,0.471
+ITA-SA,2025,368,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,368.0,12.0,,,148.0,,,,,,368,True,1.0
+ITA-SA,2026,354,"fotmob_matches.csv.gz; fox_r2 games.csv; soccer/data/games.csv (openfootball); soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,354.0,346.0,,,196.0,,,,,,354,True,1.0
+ITA-SB,2021,402,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SB,2022,392,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SB,2023,380,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SB,2024,390,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SB,2025,360,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+ITA-SB,2026,220,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+NED-ED,2021,342,"soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+NED-ED,2022,270,"f24_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,50.0,,,,,,,,50,True,0.185
+NED-ED,2023,324,"f24_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,50.0,,,,,,,18.0,50,True,0.154
+NED-ED,2024,314,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,152.0,,50.0,,,,,,,15.0,152,True,0.484
+NED-ED,2025,309,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,309.0,,67.0,,,,,,,13.0,309,True,1.0
+NED-ED,2026,291,"f24_matches.csv.gz; fotmob_matches.csv.gz; fox_r2 games.csv; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,291.0,134.0,216.0,,,,,,,15.0,291,True,1.0
+PAR-1,2025,28,fox_r2 games.csv,,,,28.0,,,,,,,,,28,True,1.0
+POR-PL,2021,348,"soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+POR-PL,2022,290,"f24_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,49.0,,,,,,,0.0,49,True,0.169
+POR-PL,2023,316,"f24_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,50.0,,,,,,,2.0,50,True,0.158
+POR-PL,2024,315,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,144.0,,50.0,,,,,,,2.0,144,True,0.457
+POR-PL,2025,304,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,304.0,,62.0,,,,,,,2.0,304,True,1.0
+POR-PL,2026,280,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/games_openfootball_r2.csv; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,280.0,,190.0,,,,,,,1.0,280,True,1.0
+SCO-1,2021,229,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-1,2022,219,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-1,2023,234,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-1,2024,205,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-1,2025,222,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-1,2026,137,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2021,180,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2022,179,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2023,175,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2024,169,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2025,182,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-2,2026,101,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2021,155,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2022,182,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2023,176,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2024,169,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2025,179,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-3,2026,110,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2021,155,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2022,180,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2023,176,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2024,172,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2025,182,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-4,2026,115,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+SCO-CUP,2025,1,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+TUR-1,2021,460,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+TUR-1,2022,333,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+TUR-1,2023,369,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+TUR-1,2024,336,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+TUR-1,2025,341,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+TUR-1,2026,180,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+UEFA-CL,2021,96,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",24.0,,,,,,,,,,,90.0,90,True,0.938
+UEFA-CL,2022,125,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",43.0,,,,,,,,,,,117.0,117,True,0.936
+UEFA-CL,2023,125,"m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",41.0,,,,,,,,,,,118.0,118,True,0.944
+UEFA-CL,2024,137,"fotmob_matches.csv.gz; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",32.0,,108.0,,,,,,,,,130.0,130,True,0.949
+UEFA-CL,2025,189,"fotmob_matches.csv.gz; fox_r2 games.csv; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",58.0,,189.0,4.0,,,,,,,,180.0,189,True,1.0
+UEFA-CL,2026,189,"fotmob_matches.csv.gz; fox_r2 games.csv; m11_matches.csv (11v11, played); soccer/data/games.csv (openfootball)",63.0,,189.0,189.0,,,,,,,,183.0,189,True,1.0
+UEFA-EL,2021,96,"m11x_matches.csv (11v11, played)",12.0,,,,,,,,,,,,12,True,0.125
+UEFA-EL,2022,139,"m11x_matches.csv (11v11, played)",18.0,,,,,,,,,,,,18,True,0.129
+UEFA-EL,2023,141,"m11x_matches.csv (11v11, played)",27.0,,,,,,,,,,,,27,True,0.191
+UEFA-EL,2024,153,"fotmob_matches.csv.gz; m11x_matches.csv (11v11, played)",22.0,,108.0,,,,,,,,,,108,True,0.706
+UEFA-EL,2025,189,"fotmob_matches.csv.gz; fox_r2 games.csv; m11x_matches.csv (11v11, played)",29.0,,189.0,16.0,,,,,,,,,189,True,1.0
+UEFA-EL,2026,171,"fotmob_matches.csv.gz; fox_r2 games.csv; m11x_matches.csv (11v11, played)",32.0,,171.0,171.0,,,,,,,,,171,True,1.0
+UEFA-EURO,2021,51,"m11x_matches.csv (11v11, played)",51.0,,,,,,,,,51.0,,,51,True,1.0
+UEFA-EURO,2024,51,"m11x_matches.csv (11v11, played)",51.0,,,,,,,,,51.0,,,51,True,1.0
+UNMAPPED:League One,2026,0,,,,131.0,,,,,,,,,,131,True,
+USA-MLS,2021,472,"f24_matches.csv.gz; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,63.0,,,,,,,,63,True,0.133
+USA-MLS,2022,489,"f24_matches.csv.gz; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,63.0,,,,,,,,63,True,0.129
+USA-MLS,2023,521,"f24_matches.csv.gz; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,78.0,,,,,6.0,,,78,True,0.15
+USA-MLS,2024,522,"f24_matches.csv.gz; fotmob_matches.csv.gz; soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,522.0,,79.0,,,,,,,,522,True,1.0
+USA-MLS,2025,540,f24_matches.csv.gz; fotmob_matches.csv.gz,,,540.0,,91.0,,,,,,,,540,True,1.0
+USA-MLS,2026,542,f24_matches.csv.gz; fotmob_matches.csv.gz; fox_r2 games.csv,,,535.0,535.0,510.0,,,,,,,,535,True,0.987
+USA-NCAA,2025,2,fox_r2 games.csv,,,,0.0,,,,,,,,,0,False,0.0
+WORLD-WC,2022,64,"m11x_matches.csv (11v11, played)",64.0,,,,,,,,,64.0,,,64,True,1.0
+WORLD-WC,2026,104,"fotmob_matches.csv.gz; m11x_matches.csv (11v11, played)",104.0,,104.0,,,,,,,,,,104,True,1.0
+XGABORA-ARG,2021,527,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ARG,2022,581,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ARG,2023,582,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ARG,2024,440,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-AUT,2021,234,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-AUT,2022,183,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-AUT,2023,201,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-AUT,2024,145,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-CHN,2021,164,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-CHN,2022,322,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-CHN,2023,240,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-CHN,2024,216,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-DEN,2021,217,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-DEN,2022,193,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-DEN,2023,193,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-DEN,2024,157,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-FIN,2021,164,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-FIN,2022,170,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-FIN,2023,167,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-FIN,2024,156,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-IRL,2021,186,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-IRL,2022,181,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-IRL,2023,181,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-IRL,2024,165,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-JAP,2021,380,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-JAP,2022,310,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-JAP,2023,306,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-JAP,2024,326,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-MEX,2021,342,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-MEX,2022,342,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-MEX,2023,341,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-MEX,2024,271,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-NOR,2021,241,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-NOR,2022,242,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-NOR,2023,242,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-NOR,2024,192,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-POL,2021,298,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-POL,2022,288,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-POL,2023,322,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-POL,2024,235,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ROM,2021,370,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ROM,2022,320,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ROM,2023,321,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-ROM,2024,247,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-RUS,2021,232,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-RUS,2022,236,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-RUS,2023,252,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-RUS,2024,188,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SUI,2021,205,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SUI,2022,171,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SUI,2023,210,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SUI,2024,176,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SWE,2021,242,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SWE,2022,242,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SWE,2023,240,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0
+XGABORA-SWE,2024,208,"soccer_r2/data/xgabora_matches.csv.gz (team stats, football-data.co.uk)",,,,,,,,,,,,,0,False,0.0

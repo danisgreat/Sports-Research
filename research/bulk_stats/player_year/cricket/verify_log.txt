@@ -1,0 +1,97 @@
+final rows 69683 matches 13263 innings 28737
+innings in innings.csv 28737 with ball data 28732 without 5
+innings with no deliveries: runs sum 0 wickets sum 0 (rows: 5 )
+INNINGS CHECKS (n innings = 28732 ) [count ok, % ok]:
+   ok_bat_plus_extras (28732, np.float64(100.0))
+   ok_balls_total (28732, np.float64(100.0))
+   ok_bowler_runs (28732, np.float64(100.0))
+   ok_legal_balls (28732, np.float64(100.0))
+   ok_wides (28732, np.float64(100.0))
+   ok_noballs (28732, np.float64(100.0))
+   ok_wickets_bowler_plus_other (28732, np.float64(100.0))
+   ok_wickets_batters_out (28732, np.float64(100.0))
+   ok_catches_vs_caught (26987, np.float64(93.927))
+  catches-vs-caught mismatching innings: 1745 ; of which innings containing a substitute-fielder delivery: 1375 ; mismatches where mine > caught dismissals: 0
+  total caught dismissals - catches credited = 2048 (substitute-fielder credits skipped per build log: 1,847 incl. run-outs/stumpings)
+CONSERVATION final table sum vs player-innings tables:
+  runs: final 4679241 expected 4679241 OK
+  balls_faced: final 5706336 expected 5706336 OK
+  fours: final 465871 expected 465871 OK
+  sixes: final 111209 expected 111209 OK
+  dismissals: final 198519 expected 198519 OK
+  innings_batted: final 244745 expected 244745 OK
+  balls_bowled: final 5676878 expected 5676878 OK
+  runs_conceded: final 4870767 expected 4870767 OK
+  wickets: final 185581 expected 185581 OK
+  wides: final 152764 expected 152764 OK
+  no_balls: final 38762 expected 38762 OK
+  maidens: final 89384 expected 89384 OK
+  catches: final 116326 expected 116326 OK
+  stumpings: final 5398 expected 5398 OK
+  run_outs: final 18767 expected 18767 OK
+  so_runs: final 1233 expected 1233 OK
+  so_balls_bowled: final 667 expected 667 OK
+  matches in final table 13263 of 13263
+  super-over innings excluded from main columns (kept in so_* columns): 132
+CROSS-CHECK vs existing cricket/data player_match_* tables (they were built from the raw JSON, not from deliveries.csv.gz):
+  batting: rows only in mine: 0 of 245073 (0.0%)
+  batting: rows only in existing table: 0 of 245073 (0.0%)
+  batting: runs differs: 0 of 245073 (0.0%)
+  batting: balls differs: 0 of 245073 (0.0%)
+  batting: fours differs: 0 of 245073 (0.0%)
+  batting: sixes differs: 86 of 245073 (0.0351%)
+  batting: dismissed differs (existing table marks retired hurt / retired not out as dismissed): 304 of 245073 (0.124%)
+  bowling: rows only in mine: 0 of 171043 (0.0%)
+  bowling: rows only in existing table: 0 of 171043 (0.0%)
+  bowling: legal_balls differs: 0 of 171043 (0.0%)
+  bowling: runs_conceded differs: 0 of 171043 (0.0%)
+  bowling: wickets differs: 4 of 171043 (0.0023%)
+  bowling: wides differs: 0 of 171043 (0.0%)
+  bowling: noballs differs: 0 of 171043 (0.0%)
+  bowling: dots differs: 0 of 171043 (0.0%)
+  bowling: fours_conceded differs: 0 of 171043 (0.0%)
+  bowling: sixes_conceded differs: 86 of 171043 (0.0503%)
+  bowling: maidens differs: 29 of 171043 (0.017%)
+  fielding: rows only in mine: 0 of 105997 (0.0%)
+  fielding: rows only in existing table: 1604 of 105997 (1.5133%)
+  fielding: catches differs: 0 of 104393 (0.0%)
+  fielding: stumpings differs: 0 of 104393 (0.0%)
+  fielding: run_outs differs: 0 of 104393 (0.0%)
+  fielding rows only in existing table: 1604 ; of which the player is a flagged substitute fielder in that match: 1604
+  bowling wickets differ rows: 4 ; sum(mine - existing) = -4 (existing credits timed out / handled / hit-twice to bowler; mine credits 6 standard kinds only)
+  bowling maidens differ rows: 29 ; sum(mine - existing) = -27 (mine: one bowler bowls the full over; existing: credits the over to its last bowler)
+hand check: streamed deliveries; matches needed 105
+  (all matches) deliveries with wicket_kind == caught and no fielder named by the source: 445 - no catch can be credited; with substitute-fielder credits (1,847) this explains the catches-vs-caught gap
+  hand-check row 1733 [random] Babar Hayat Asian Games Men's Cricket Competition 2026 Hong Kong T20: OK
+  hand-check row 10911 [random] IA De Silva Continental Cup 2021 Bulgaria T20: OK
+  hand-check row 12865 [random] JT Ball County Championship 2025 Durham MDM: OK
+  hand-check row 13023 [random] TAR Scriven County Championship 2025 Leicestershire MDM: OK
+  hand-check row 17150 [random] NG Collins Finland tour of Denmark 2022 Finland T20: OK
+  hand-check row 20628 [random] Raghav Dhawan ICC Men's T20 World Cup Africa Region Final 2025 Uganda T20: OK
+  hand-check row 30396 [random] FA Allen Indian Premier League 2022 Mumbai Indians T20: OK
+  hand-check row 35404 [random] Amshi de Silva Major Clubs Limited Over Tournament 2024 Tamil Union Cricket and Athletic Club ODM: OK
+  hand-check row 37306 [random] M Subasingha Major League Tournament 2025 Burgher Recreation Club MDM: OK
+  hand-check row 38634 [random] Adil Butt Mozambique tour of Eswatini 2025 Eswatini T20: OK
+  hand-check row 39871 [random] T Kale Nepal Women tour of Qatar 2021 Qatar T20: OK
+  hand-check row 48038 [random] Yasin Patel Quadrangular Twenty20 Series (Hong Kong) 2023 Kuwait T20: OK
+  hand-check row 49339 [random] WT Root Royal London One-Day Cup 2022 Glamorgan ODM: OK
+  hand-check row 56797 [random] Shoaib Mohammed Khan Syed Mushtaq Ali Trophy 2022 Andhra T20: OK
+  hand-check row 56810 [random] Roshan Alam Syed Mushtaq Ali Trophy 2022 Assam T20: OK
+  hand-check row 60862 [random] S Sesazi Uganda tour of Namibia 2022 Uganda T20: OK
+  hand-check row 63849 [random] A Munisar West Indies Women tour of England 2025 West Indies ODI: OK
+  hand-check row 64403 [random] G Motie West Indies tour of Bangladesh 2025 West Indies T20: OK
+  hand-check row 64555 [random] N Pooran West Indies tour of India 2022 West Indies ODI: OK
+  hand-check row 66727 [random] CA Henry Women's Caribbean Premier League 2025 Barbados Royals T20: OK
+  hand-check row 50322 [edge: has super-over tallies] LN Rajbanshi Scotland T20 Tri-Series 2025 Nepal T20: OK
+  hand-check row 46805 [edge: has super-over tallies] S Jimmy Papua New Guinea Women tour of Zimbabwe 2024 Papua New Guinea T20: OK
+  hand-check row 68432 [edge: has super-over tallies] SA Wittmann Women's T20 Quadrangular Series (in Namibia) 2026 Namibia T20: OK
+  hand-check row 30288 [edge: has super-over tallies] Rashid Khan Indian Premier League 2021 Sunrisers Hyderabad T20: OK
+  hand-check row 7945 [edge: has super-over tallies] FD Adams CSA T20 Challenge 2022 Boland T20: OK
+HAND CHECK: 25 of 25 rows identical on 42 columns each (20 random + super-over edge rows)
+COVERAGE: rows 1257 ; competition-year-type groups with NO per-player data: 0 ; PARTIAL: 0 ; competitions: 644
+   source                                                                                        rule          n
+Cricsheet                                                                      undated match excluded          0
+Cricsheet                                                        start_date after 2026-12-09 excluded          0
+Cricsheet                                                            latest match start_date included 2026-12-08
+Cricsheet matches whose end_date is in a later calendar year than start_date (assigned to start year)          0
+verify done

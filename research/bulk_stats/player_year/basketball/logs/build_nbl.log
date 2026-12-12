@@ -1,0 +1,30 @@
+{
+ "source_key": "nbl",
+ "rows_in_game_level_table": 18442,
+ "rows_without_game_row": 0,
+ "rows_with_blank_round_label_classed_regular_season": 2005,
+ "rows_not_played_flag_but_nonzero_stat": 1,
+ "rows_dropped_no_player_identity": 0,
+ "rows_dropped_no_date": 0,
+ "games_dropped_no_date": 0,
+ "rows_dropped_after_cutoff_2026-12-09": 0,
+ "games_dropped_after_cutoff": 0,
+ "rows_dropped_before_2021-01-01": 0,
+ "games_dropped_before_2021": 0,
+ "rows_used": 18442,
+ "games_used": 877,
+ "duplicate_rows_same_game_team_player": 0,
+ "output_rows": 1718,
+ "output_files": "nbl_player_year.csv (631542 bytes, 1718 rows)",
+ "distinct_players_player_key": 420,
+ "rows_by_competition_year": {
+  "Australia NBL|2021": 132,
+  "Australia NBL|2022": 281,
+  "Australia NBL|2023": 315,
+  "Australia NBL|2024": 308,
+  "Australia NBL|2025": 330,
+  "Australia NBL|2026": 352
+ },
+ "minutes_note": "decimal minutes as printed (2 dp), summed",
+ "seconds": 0.8
+}

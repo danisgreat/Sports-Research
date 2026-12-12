@@ -1,0 +1,32 @@
+{
+ "source_key": "ncaa_mbb",
+ "rows_in_game_level_table": 759865,
+ "rows_from_extracted_tables": 632415,
+ "rows_from_raw_2026_file": 127465,
+ "rows_unknown_team_placeholder_dropped": 15,
+ "points_in_unknown_team_placeholder_rows": 40.0,
+ "rows_player_id_blank": 55171,
+ "rows_dropped_no_player_identity": 9,
+ "rows_dropped_no_date": 0,
+ "games_dropped_no_date": 0,
+ "rows_dropped_after_cutoff_2026-12-09": 0,
+ "games_dropped_after_cutoff": 0,
+ "rows_dropped_before_2021-01-01": 29297,
+ "games_dropped_before_2021": 1366,
+ "rows_used": 730559,
+ "games_used": 35999,
+ "duplicate_rows_same_game_team_player": 0,
+ "output_rows": 75621,
+ "output_files": "ncaa_mbb_player_year.csv.gz (3243383 bytes, 75621 rows)",
+ "distinct_players_player_key": 34359,
+ "rows_by_competition_year": {
+  "NCAA men's basketball (stats.ncaa.org)|2021": 11789,
+  "NCAA men's basketball (stats.ncaa.org)|2022": 12366,
+  "NCAA men's basketball (stats.ncaa.org)|2023": 12480,
+  "NCAA men's basketball (stats.ncaa.org)|2024": 12697,
+  "NCAA men's basketball (stats.ncaa.org)|2025": 13459,
+  "NCAA men's basketball (stats.ncaa.org)|2026": 12830
+ },
+ "minutes_note": "decimal minutes (3 dp) as recorded, summed",
+ "seconds": 25.3
+}

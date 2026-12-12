@@ -1,0 +1,3 @@
+# Tables built but not committed (size)
+
+Nothing is held back now. The 24 files (about 750 MB, each under 37 MB) built on 12 December 2026 and held back for size were committed the same day at the owner's request, in three pushes: sportsdataverse men's college basketball plays (`sdv_mbb_plays`, 13.2 M rows), NCAA plays and shots (`sdv_ncaa_mbb_plays`, `sdv_ncaa_mbb_shots`), and StatsBomb 360 frames (`statsbomb_360_frames`, 8.6 M rows). Rebuild: `cd basketball_r2 && python3 -I scripts/extract_sdv.py sdv_mbb_plays sdv_ncaa_mbb_plays sdv_ncaa_mbb_shots`; `cd soccer_r2 && python3 -I scripts/extract_statsbomb.py`.

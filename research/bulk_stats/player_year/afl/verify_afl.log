@@ -1,0 +1,58 @@
+=== CHECK 1a: AFL Tables, per game x team: sum of player lines vs 'totals' row (blank = 0) ===
+ year  team_games  team_games_all_stats_equal  team_games_with_any_diff
+ 2021         414                          59                       355
+ 2022         414                          45                       369
+ 2023         432                          39                       393
+ 2024         432                          50                       382
+ 2025         432                          57                       375
+ 2026         436                          51                       385
+stats with any game-team difference (stat, #team-games): [('behinds', 2259)]
+Totals-row behinds minus player behinds equals the 'rushed behinds' recorded for the SAME team in 2560 of 2560 team-games; for the OPPOSING team's rushed-behinds row in 520
+=== CHECK 1b: AFL Tables, output player-year table summed per year vs sum of team 'totals' rows (by game date year) ===
+output-minus-totals per year (non-zero columns only):
+      behinds
+year         
+2021   -835.0
+2022   -891.0
+2023   -977.0
+2024   -962.0
+2025   -878.0
+2026   -935.0
+games: output table sum of games per year vs 2 x games in afltables_games*23 = {2021: 9522, 2022: 9522, 2023: 9936, 2024: 9936, 2025: 9936, 2026: 10028}
+=== CHECK 1c: output games vs AFL Tables' own season player totals (s_GM) ===
+merge: {'both': 4016, 'left_only': 0, 'right_only': 0} games==s_GM: 4016 of 4016
+kicks vs AFL Tables season total s_KI: differing player-team-seasons = 0 of 4016
+goals vs AFL Tables season total s_GL: differing player-team-seasons = 0 of 4016
+tackles vs AFL Tables season total s_TK: differing player-team-seasons = 0 of 4016
+disposals vs AFL Tables season total s_DI: differing player-team-seasons = 0 of 4016
+=== CHECK 1d: goals*6+behinds (players) vs final score; difference = rushed behinds (not credited to players) ===
+        team_games  goals_equal  points_equal  behinds_differ  behind_diff_total  pts_diff_total
+season                                                                                          
+2021           414          414            59             355             -835.0          -835.0
+2022           414          414            45             369             -891.0          -891.0
+2023           432          432            39             393             -977.0          -977.0
+2024           432          432            50             382             -962.0          -962.0
+2025           432          432            57             375             -878.0          -878.0
+2026           436          436            51             385             -935.0          -935.0
+(player behinds can differ from the score because AFL Tables credits rushed behinds to the team only; recorded as is.)
+=== CHECK 1e: WAFL 2026, per match x side: player sum vs team totals; goals/behinds vs quarter-4 score ===
+WAFL team totals table carries only these stats (others not comparable): ['kicks', 'handballs', 'disposals', 'marks', 'hitouts', 'tackles', 'inside_50s', 'shepherds', 'spoils', 'smothers', '50m_penalties', 'frees_for', 'frees_against', 'goals', 'behinds']
+team-matches: 192 all stats equal: 192 with diff: 0
+stats with differences: []
+output-minus-team-totals, WAFL 2026 league season: all zero
+players' goals == match final goals: 192 of 192 ; players' goals*6+behinds == match total: 36 (source: quarter behinds can exceed team-total behinds; rushed behinds)
+=== CHECK 2: 20 random player-rows per output table recomputed from raw game rows with the csv module ===
+                       sum  count
+table                            
+afltables_player_year   20     20
+wafl2026_player_year    20     20
+failures: []
+=== CHECK 3: coverage rows: 66 ; with player tables: 7
+           competition year matches_in_schedule_source  matches_with_player_stats  player_year_rows
+Toyota AFL Premiership 2021                        207                        207               674
+Toyota AFL Premiership 2022                        207                        207               684
+Toyota AFL Premiership 2023                        216                        216               663
+Toyota AFL Premiership 2024                        216                        216               658
+Toyota AFL Premiership 2025                        216                        216               668
+Toyota AFL Premiership 2026                        218                        218               669
+           WAFL League 2026                         96                         96               397

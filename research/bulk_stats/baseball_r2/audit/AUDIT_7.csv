@@ -1,0 +1,17 @@
+host,url,robots_http,status,agents_blocked,content_signal,claude_agent,chatgpt_browsing,script,checked_at
+cdn.jsdelivr.net,https://cdn.jsdelivr.net/gh/chadwickbureau/register@master/README.md,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+codeload.github.com,https://codeload.github.com/,403,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+data.jsdelivr.com,https://data.jsdelivr.com/v1/package/gh/chadwickbureau/register,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+data.world,https://data.world/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+files.pythonhosted.org,https://files.pythonhosted.org/,404,NO_RULES_FILE,,,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE,2026-12-09T08:01:39+00:00
+gist.githubusercontent.com,https://gist.githubusercontent.com/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+github.com,https://github.com/,403,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+huggingface.co,https://huggingface.co/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+pypi.org,https://pypi.org/,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-09T08:01:39+00:00
+raw.githubusercontent.com,https://raw.githubusercontent.com/chadwickbureau/baseballdatabank/master/README.md,404,NO_RULES_FILE,,,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE,2026-12-09T08:01:39+00:00
+sabr.org,https://sabr.org/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+www.kaggle.com,https://www.kaggle.com/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+www.kbo.or.kr,https://www.kbo.or.kr/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+www.lahmansbaseballdatabase.com,https://www.lahmansbaseballdatabase.com/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+www.retrosheet.org,https://www.retrosheet.org/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00
+www.statiz.co.kr,https://www.statiz.co.kr/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T08:01:39+00:00

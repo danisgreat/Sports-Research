@@ -1,0 +1,23 @@
+verify wikipedia [busy sample]: 20 rows (seed 7) of 1874 output rows, columns compared: 3
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2023 | team=Celtic | player_name=Lagerbielke
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Sporting CP | player_name=Gonçalves
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2024 | team=Atlético Madrid | player_name=De Paul
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Eintracht Frankfurt | player_name=Knauff
+OK   competition=NED-ED | season_label=2024-25 | calendar_year=2025 | team=Dordrecht | player_name=Slory
+OK   competition=NED-ED | season_label=2025-26 | calendar_year=2026 | team=Willem II | player_name=Roemeratoe
+OK   competition=UEFA-CL | season_label=2026-27 | calendar_year=2026 | team=Bodø/Glimt | player_name=Helmersen
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2025 | team=Aston Villa | player_name=Mechele
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Bayern Munich | player_name=Choupo-Moting
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2023 | team=Porto | player_name=Eustáquio
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2025 | team=Monaco | player_name=Singo
+OK   competition=NED-ED | season_label=2025-26 | calendar_year=2026 | team=Almere City | player_name=De Haan
+OK   competition=UEFA-CL | season_label=2026-27 | calendar_year=2026 | team=Viking | player_name=H. Haugen
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2024 | team=Red Bull Salzburg | player_name=Konaté
+OK   competition=UEFA-CL | season_label=2022-23 | calendar_year=2022 | team=Chelsea | player_name=Jorginho
+OK   competition=NED-ED | season_label=2023-24 | calendar_year=2024 | team=NAC Breda | player_name=Omgba
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Atalanta | player_name=Demiral
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2024 | team=Atlético Madrid | player_name=Molina
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2024 | team=Real Madrid | player_name=Carvajal
+OK   competition=NED-ED | season_label=2025-26 | calendar_year=2026 | team=Willem II | player_name=Baartmans
+cells compared: 60, of which non-blank and non-zero in the output: 20
+RESULT wikipedia [busy]: 20/20 rows equal

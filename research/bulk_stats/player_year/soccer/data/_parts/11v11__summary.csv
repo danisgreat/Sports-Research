@@ -1,0 +1,2 @@
+source,output_rows,distinct_players,matches_checked,matches_equal_with_og,matches_equal_goals_only,comp_years,comp_years_goal_total_equal,comp_years_all_matches_equal,matches_events_available,matches_equal_with_og_events_available,player_match_rows,bench_rows_never_on_dropped,matches_without_lineup_table,other_card_rows
+11v11,10330,3131,2770,2517,2266,39,16,15,2770,2517,65397,29734,4371,0

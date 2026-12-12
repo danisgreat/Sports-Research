@@ -1,0 +1,5 @@
+# Fox Sports NHL scoreboard 2026-12-02: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-12-02
+# Original page SHA-256 c405ddc93a7548ebe204b08c4fce7fef71946744a4e3dbe5e6a24b7b7a5e44a6 (209250 B), retrieved 2026-12-06T02:52:33+00:00
+FOX:NHL:44998	2026-12-02	TBL 2 @ MTL 1	FINAL	https://www.foxsports.com/nhl/tampa-bay-lightning-vs-montreal-canadiens-dec-02-2026-game-boxscore-44998
+FOX:NHL:44999	2026-12-02	PIT 3 @ STL 2	FINAL	https://www.foxsports.com/nhl/pittsburgh-penguins-vs-st-louis-blues-dec-02-2026-game-boxscore-44999
+FOX:NHL:45000	2026-12-02	WPG 5 @ UTA 6	FINAL / SO	https://www.foxsports.com/nhl/winnipeg-jets-vs-utah-mammoth-dec-02-2026-game-boxscore-45000

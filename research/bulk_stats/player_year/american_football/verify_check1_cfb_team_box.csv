@@ -1,0 +1,8 @@
+player_stat,team_stat,team_games,equal,differ,net_player_minus_team
+pass_completions,pass_completions_team,11084,11067,17,-138.0
+pass_attempts,pass_attempts_team,11084,11066,18,-229.0
+pass_yards,pass_yards_net,11084,11053,31,-1542.0
+rush_yards,rush_yards_team,11084,11026,58,-458.0
+rush_att,rush_att_team,11084,11029,55,-165.0
+pass_int_thrown,pass_int_thrown_team,11084,11076,8,-8.0
+fumbles_lost,fumbles_lost_team,11084,11043,41,-35.0

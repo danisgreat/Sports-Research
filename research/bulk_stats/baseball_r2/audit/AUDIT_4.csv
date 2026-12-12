@@ -1,0 +1,16 @@
+host,url,robots_http,status,agents_blocked,content_signal,claude_agent,chatgpt_browsing,script,checked_at
+baseballsavant.mlb.com,https://baseballsavant.mlb.com/api/,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+baseballsavant.mlb.com,https://baseballsavant.mlb.com/gamefeed,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+baseballsavant.mlb.com,https://baseballsavant.mlb.com/leaderboard/custom,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+en.wikipedia.org,https://en.wikipedia.org/wiki/2025_Japan_Series,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+en.wikipedia.org,https://en.wikipedia.org/wiki/Special:Export/2025_Japan_Series,200,BLOCKED_FOR_AI,ClaudeBot;Claude-User;Claude-SearchBot;Claude-Web;anthropic-ai;GPTBot;OAI-SearchBot;ChatGPT-User,,BLOCKED,BLOCKED,BLOCKED,2026-12-06T05:27:28+00:00
+en.wikipedia.org,https://en.wikipedia.org/wiki/Special:Search?search=baseball,200,BLOCKED_FOR_AI,ClaudeBot;Claude-User;Claude-SearchBot;Claude-Web;anthropic-ai;GPTBot;OAI-SearchBot;ChatGPT-User,,BLOCKED,BLOCKED,BLOCKED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/api/depth-charts/roster,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/api/leaders/international/data?stats=bat&season=2025,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,"https://www.fangraphs.com/api/leaders/minor-league/data?pos=all&stats=bat&lg=2,4,5,6,7,8,9,10,11,14,12,13,15,16,17,18,30,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50&qual=0&season=2025&type=0",200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/api/leaders/splits/splits-leaders,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/api/players/standard?playerid=15640,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/api/teams/standings,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.fangraphs.com,https://www.fangraphs.com/leaders/international,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.mlb.com,https://www.mlb.com/scores,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00
+www.mlb.com,https://www.mlb.com/standings,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-06T05:27:28+00:00

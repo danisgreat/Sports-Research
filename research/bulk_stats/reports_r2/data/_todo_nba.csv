@@ -1,0 +1,313 @@
+game_id,source_table,sport,competition,game_date,home,away,score,status
+106533,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,Detroit Pistons,Boston Celtics,121-113,not_attempted
+106534,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,New York Knicks,Philadelphia 76Ers,100-106,not_attempted
+106535,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,San Antonio Spurs,Oklahoma City Thunder,104-116,not_attempted
+106536,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Orlando Magic,Atlanta Hawks,125-132,not_attempted
+106537,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Washington Wizards,Milwaukee Bucks,128-116,not_attempted
+106538,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Miami Heat,Minnesota Timberwolves,106-131,not_attempted
+106539,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Toronto Raptors,Chicago Bulls,135-92,not_attempted
+106540,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Brooklyn Nets,Charlotte Hornets,103-110,not_attempted
+106541,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Memphis Grizzlies,Utah Jazz,123-103,not_attempted
+106542,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,New Orleans Pelicans,Indiana Pacers,120-123,not_attempted
+106543,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Houston Rockets,Dallas Mavericks,128-110,not_attempted
+106544,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Los Angeles Lakers,Golden State Warriors,127-105,not_attempted
+106545,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Portland Trail Blazers,Phoenix Suns,124-83,not_attempted
+106546,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,La Clippers,Sacramento Kings,121-96,not_attempted
+106547,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-22,Philadelphia 76Ers,Cleveland Cavaliers,114-106,not_attempted
+106548,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-22,Oklahoma City Thunder,Denver Nuggets,96-84,not_attempted
+106549,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Charlotte Hornets,Atlanta Hawks,81-128,not_attempted
+106550,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Boston Celtics,New York Knicks,107-103,not_attempted
+106551,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Washington Wizards,Toronto Raptors,102-112,not_attempted
+106552,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Orlando Magic,Minnesota Timberwolves,93-115,not_attempted
+106553,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Indiana Pacers,Dallas Mavericks,105-121,not_attempted
+106554,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Milwaukee Bucks,Chicago Bulls,125-132,not_attempted
+106555,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Miami Heat,Detroit Pistons,111-128,not_attempted
+106556,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Utah Jazz,New Orleans Pelicans,120-119,not_attempted
+106557,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Los Angeles Lakers,La Clippers,125-117,not_attempted
+106558,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Golden State Warriors,Memphis Grizzlies,108-111,not_attempted
+106559,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Sacramento Kings,Portland Trail Blazers,120-128,not_attempted
+106560,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Charlotte Hornets,Miami Heat,115-110,not_attempted
+106561,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Philadelphia 76Ers,Milwaukee Bucks,127-116,not_attempted
+106562,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Cleveland Cavaliers,Brooklyn Nets,125-121,not_attempted
+106563,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Dallas Mavericks,San Antonio Spurs,106-122,not_attempted
+106564,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Atlanta Hawks,Houston Rockets,114-121,not_attempted
+106565,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Chicago Bulls,Washington Wizards,120-124,not_attempted
+106566,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Denver Nuggets,New Orleans Pelicans,141-135,not_attempted
+106567,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Phoenix Suns,Golden State Warriors,131-122,not_attempted
+106568,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Utah Jazz,Los Angeles Lakers,123-132,not_attempted
+106569,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Brooklyn Nets,Indiana Pacers,109-136,not_attempted
+106570,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Oklahoma City Thunder,La Clippers,108-101,not_attempted
+106571,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,New York Knicks,Orlando Magic,102-111,not_attempted
+106572,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Minnesota Timberwolves,Toronto Raptors,117-94,not_attempted
+106573,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Philadelphia 76Ers,Detroit Pistons,93-106,not_attempted
+106574,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Sacramento Kings,Memphis Grizzlies,112-123,not_attempted
+106575,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Cleveland Cavaliers,Minnesota Timberwolves,127-125,not_attempted
+106576,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Charlotte Hornets,Washington Wizards,110-103,not_attempted
+106577,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Boston Celtics,Chicago Bulls,134-99,not_attempted
+106578,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Miami Heat,Dallas Mavericks,109-113,not_attempted
+106579,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Oklahoma City Thunder,Phoenix Suns,125-114,not_attempted
+106580,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Milwaukee Bucks,Indiana Pacers,110-102,not_attempted
+106581,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Houston Rockets,Atlanta Hawks,120-110,not_attempted
+106582,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Utah Jazz,Memphis Grizzlies,105-110,not_attempted
+106583,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Denver Nuggets,Golden State Warriors,114-134,not_attempted
+106584,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,Boston Celtics,Brooklyn Nets,125-124,not_attempted
+106585,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,San Antonio Spurs,Sacramento Kings,130-103,not_attempted
+106586,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,New York Knicks,Detroit Pistons,111-97,not_attempted
+106587,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,Los Angeles Lakers,Portland Trail Blazers,129-136,not_attempted
+106588,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Cleveland Cavaliers,Washington Wizards,121-111,not_attempted
+106589,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Atlanta Hawks,Miami Heat,117-129,not_attempted
+106590,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Indiana Pacers,Philadelphia 76Ers,109-114,not_attempted
+106591,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Detroit Pistons,Charlotte Hornets,97-89,not_attempted
+106592,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Toronto Raptors,Orlando Magic,129-99,not_attempted
+106593,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Milwaukee Bucks,Houston Rockets,100-132,not_attempted
+106594,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Chicago Bulls,New York Knicks,127-133,not_attempted
+106595,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Minnesota Timberwolves,Golden State Warriors,114-119,not_attempted
+106596,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,New Orleans Pelicans,Denver Nuggets,91-104,not_attempted
+106597,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Utah Jazz,San Antonio Spurs,111-117,not_attempted
+106598,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Dallas Mavericks,Oklahoma City Thunder,120-96,not_attempted
+106599,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,La Clippers,Los Angeles Lakers,87-103,not_attempted
+106600,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,Atlanta Hawks,Cleveland Cavaliers,114-111,not_attempted
+106601,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,New Orleans Pelicans,Sacramento Kings,132-120,not_attempted
+106602,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,Portland Trail Blazers,Memphis Grizzlies,103-124,not_attempted
+106603,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Washington Wizards,Charlotte Hornets,95-79,not_attempted
+106604,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Brooklyn Nets,Detroit Pistons,94-110,not_attempted
+106605,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Toronto Raptors,Orlando Magic,114-121,not_attempted
+106606,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Boston Celtics,Chicago Bulls,125-111,not_attempted
+106607,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Philadelphia 76Ers,New York Knicks,98-93,not_attempted
+106608,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Minnesota Timberwolves,La Clippers,127-101,not_attempted
+106609,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Miami Heat,Indiana Pacers,145-125,not_attempted
+106610,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Dallas Mavericks,Houston Rockets,116-111,not_attempted
+106611,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Phoenix Suns,Denver Nuggets,120-127,not_attempted
+106612,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Golden State Warriors,Los Angeles Lakers,112-95,not_attempted
+106613,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Utah Jazz,Portland Trail Blazers,90-112,not_attempted
+106614,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Charlotte Hornets,Philadelphia 76Ers,104-109,not_attempted
+106615,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,New Orleans Pelicans,Atlanta Hawks,121-99,not_attempted
+106616,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Milwaukee Bucks,Cleveland Cavaliers,111-136,not_attempted
+106617,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Memphis Grizzlies,Sacramento Kings,136-105,not_attempted
+106618,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,San Antonio Spurs,Minnesota Timberwolves,121-111,not_attempted
+106619,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Houston Rockets,Oklahoma City Thunder,119-98,not_attempted
+106620,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Orlando Magic,Boston Celtics,97-108,not_attempted
+106621,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Indiana Pacers,Brooklyn Nets,90-98,not_attempted
+106622,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Golden State Warriors,La Clippers,124-112,not_attempted
+106623,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Los Angeles Lakers,Toronto Raptors,131-125,not_attempted
+106624,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Cleveland Cavaliers,Oklahoma City Thunder,112-117,not_attempted
+106625,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Indiana Pacers,Atlanta Hawks,104-108,not_attempted
+106626,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,New York Knicks,Brooklyn Nets,103-90,not_attempted
+106627,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Orlando Magic,Washington Wizards,94-103,not_attempted
+106628,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Charlotte Hornets,Detroit Pistons,91-124,not_attempted
+106629,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Philadelphia 76Ers,Chicago Bulls,126-107,not_attempted
+106630,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Dallas Mavericks,Sacramento Kings,100-115,not_attempted
+106631,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Minnesota Timberwolves,Milwaukee Bucks,112-100,not_attempted
+106632,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Memphis Grizzlies,New Orleans Pelicans,134-135,not_attempted
+106633,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Houston Rockets,Boston Celtics,109-93,not_attempted
+106634,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,San Antonio Spurs,Utah Jazz,119-97,not_attempted
+106635,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Denver Nuggets,Portland Trail Blazers,110-118,not_attempted
+106636,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Los Angeles Lakers,Miami Heat,138-117,not_attempted
+106637,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,La Clippers,Toronto Raptors,118-125,not_attempted
+106638,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Golden State Warriors,Phoenix Suns,116-113,not_attempted
+106639,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Washington Wizards,Atlanta Hawks,105-120,not_attempted
+106640,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Detroit Pistons,Philadelphia 76Ers,106-112,not_attempted
+106641,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Brooklyn Nets,Charlotte Hornets,114-104,not_attempted
+106642,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Boston Celtics,Milwaukee Bucks,109-102,not_attempted
+106643,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,New York Knicks,Chicago Bulls,135-105,not_attempted
+106644,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,New Orleans Pelicans,Utah Jazz,120-113,not_attempted
+106645,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Memphis Grizzlies,Indiana Pacers,103-107,not_attempted
+106646,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Oklahoma City Thunder,Cleveland Cavaliers,124-116,not_attempted
+106647,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Houston Rockets,Minnesota Timberwolves,107-117,not_attempted
+106648,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Denver Nuggets,Toronto Raptors,128-109,not_attempted
+106649,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Phoenix Suns,Portland Trail Blazers,119-132,not_attempted
+106650,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,San Antonio Spurs,Dallas Mavericks,112-111,not_attempted
+106651,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Sacramento Kings,Los Angeles Lakers,103-116,not_attempted
+106652,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,La Clippers,Miami Heat,116-117,not_attempted
+106653,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-05,Phoenix Suns,Orlando Magic,117-104,not_attempted
+106654,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-05,Golden State Warriors,Miami Heat,120-100,not_attempted
+106655,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Atlanta Hawks,Washington Wizards,139-132,not_attempted
+106656,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Charlotte Hornets,Boston Celtics,80-119,not_attempted
+106657,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Cleveland Cavaliers,Philadelphia 76Ers,119-95,not_attempted
+106658,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Memphis Grizzlies,Oklahoma City Thunder,97-128,not_attempted
+106659,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,New Orleans Pelicans,Minnesota Timberwolves,109-115,not_attempted
+106660,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Milwaukee Bucks,Toronto Raptors,107-121,not_attempted
+106661,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Dallas Mavericks,Utah Jazz,112-100,not_attempted
+106662,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Los Angeles Lakers,Portland Trail Blazers,124-118,not_attempted
+106663,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Sacramento Kings,San Antonio Spurs,109-124,not_attempted
+106664,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Indiana Pacers,Denver Nuggets,102-114,not_attempted
+106665,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Atlanta Hawks,Brooklyn Nets,124-121,not_attempted
+106666,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Oklahoma City Thunder,Washington Wizards,114-75,not_attempted
+106667,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Cleveland Cavaliers,New York Knicks,97-109,not_attempted
+106668,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Golden State Warriors,Orlando Magic,126-119,not_attempted
+106669,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Phoenix Suns,Houston Rockets,102-99,not_attempted
+106670,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Portland Trail Blazers,San Antonio Spurs,103-125,not_attempted
+106671,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Chicago Bulls,Philadelphia 76Ers,121-127,not_attempted
+106672,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Detroit Pistons,Los Angeles Lakers,116-121,not_attempted
+106673,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Minnesota Timberwolves,Utah Jazz,115-100,not_attempted
+106674,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Dallas Mavericks,Brooklyn Nets,130-93,not_attempted
+106675,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Milwaukee Bucks,Boston Celtics,97-117,not_attempted
+106676,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,La Clippers,New Orleans Pelicans,139-123,not_attempted
+106677,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Sacramento Kings,Miami Heat,108-114,not_attempted
+106678,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Detroit Pistons,Washington Wizards,122-111,not_attempted
+106679,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Charlotte Hornets,Cleveland Cavaliers,124-112,not_attempted
+106680,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Atlanta Hawks,Los Angeles Lakers,114-124,not_attempted
+106681,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Toronto Raptors,Memphis Grizzlies,102-118,not_attempted
+106682,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Dallas Mavericks,Indiana Pacers,125-122,not_attempted
+106683,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Houston Rockets,Denver Nuggets,110-100,not_attempted
+106684,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Phoenix Suns,San Antonio Spurs,96-122,not_attempted
+106685,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Golden State Warriors,New Orleans Pelicans,138-87,not_attempted
+106686,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,New York Knicks,Milwaukee Bucks,117-85,not_attempted
+106687,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Philadelphia 76Ers,Boston Celtics,101-123,not_attempted
+106688,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Phoenix Suns,La Clippers,133-110,not_attempted
+106689,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Utah Jazz,Miami Heat,109-115,not_attempted
+106690,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Sacramento Kings,Orlando Magic,100-107,not_attempted
+106691,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Portland Trail Blazers,Oklahoma City Thunder,123-103,not_attempted
+106692,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,New York Knicks,Cleveland Cavaliers,107-115,not_attempted
+106693,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Toronto Raptors,Boston Celtics,93-98,not_attempted
+106694,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Indiana Pacers,Washington Wizards,114-101,not_attempted
+106695,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Memphis Grizzlies,Denver Nuggets,118-123,not_attempted
+106696,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Milwaukee Bucks,Los Angeles Lakers,112-123,not_attempted
+106697,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Chicago Bulls,San Antonio Spurs,119-124,not_attempted
+106698,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,New Orleans Pelicans,Brooklyn Nets,111-145,not_attempted
+106699,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Utah Jazz,Orlando Magic,108-123,not_attempted
+106700,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Houston Rockets,Golden State Warriors,115-108,not_attempted
+106701,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Portland Trail Blazers,Oklahoma City Thunder,118-108,not_attempted
+106702,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Philadelphia 76Ers,Toronto Raptors,123-112,not_attempted
+106703,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Washington Wizards,Detroit Pistons,140-144,not_attempted
+106704,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Minnesota Timberwolves,Dallas Mavericks,133-94,not_attempted
+106705,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Phoenix Suns,Charlotte Hornets,101-96,not_attempted
+106706,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Orlando Magic,Milwaukee Bucks,107-99,not_attempted
+106707,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Indiana Pacers,New York Knicks,106-104,not_attempted
+106708,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,New Orleans Pelicans,Memphis Grizzlies,111-142,not_attempted
+106709,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Chicago Bulls,Atlanta Hawks,125-117,not_attempted
+106710,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Miami Heat,Cleveland Cavaliers,133-121,not_attempted
+106711,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Houston Rockets,Utah Jazz,125-118,not_attempted
+106712,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,San Antonio Spurs,Golden State Warriors,123-85,not_attempted
+106713,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Sacramento Kings,Portland Trail Blazers,107-120,not_attempted
+106714,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,La Clippers,Oklahoma City Thunder,113-112,not_attempted
+106715,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,New Orleans Pelicans,Denver Nuggets,108-116,not_attempted
+106716,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Cleveland Cavaliers,Dallas Mavericks,127-117,not_attempted
+106717,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Miami Heat,Detroit Pistons,137-117,not_attempted
+106718,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Minnesota Timberwolves,Chicago Bulls,106-117,not_attempted
+106719,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Memphis Grizzlies,Brooklyn Nets,129-110,not_attempted
+106720,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Philadelphia 76Ers,Indiana Pacers,131-124,not_attempted
+106721,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Phoenix Suns,Los Angeles Lakers,123-131,not_attempted
+106722,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,La Clippers,Charlotte Hornets,113-105,not_attempted
+106723,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Utah Jazz,San Antonio Spurs,102-110,not_attempted
+106724,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Toronto Raptors,New York Knicks,108-112,not_attempted
+106725,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Boston Celtics,Dallas Mavericks,131-94,not_attempted
+106726,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Washington Wizards,Houston Rockets,119-147,not_attempted
+106727,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Milwaukee Bucks,Atlanta Hawks,106-113,not_attempted
+106728,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Sacramento Kings,Oklahoma City Thunder,103-125,not_attempted
+106729,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Washington Wizards,Memphis Grizzlies,120-136,not_attempted
+106730,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Boston Celtics,Orlando Magic,105-115,not_attempted
+106731,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Cleveland Cavaliers,Chicago Bulls,126-115,not_attempted
+106732,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Brooklyn Nets,Philadelphia 76Ers,123-135,not_attempted
+106733,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Miami Heat,Houston Rockets,128-110,not_attempted
+106734,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,New Orleans Pelicans,Golden State Warriors,115-94,not_attempted
+106735,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Minnesota Timberwolves,Portland Trail Blazers,106-98,not_attempted
+106736,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Denver Nuggets,Phoenix Suns,105-117,not_attempted
+106737,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Toronto Raptors,New York Knicks,102-111,not_attempted
+106738,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,San Antonio Spurs,Detroit Pistons,93-105,not_attempted
+106739,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Minnesota Timberwolves,Portland Trail Blazers,106-105,not_attempted
+106740,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Los Angeles Lakers,Charlotte Hornets,118-114,not_attempted
+106741,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,La Clippers,Utah Jazz,107-132,not_attempted
+106742,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Orlando Magic,Philadelphia 76Ers,116-121,not_attempted
+106743,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Cleveland Cavaliers,Memphis Grizzlies,121-124,not_attempted
+106744,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Indiana Pacers,Houston Rockets,104-119,not_attempted
+106745,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Miami Heat,Milwaukee Bucks,137-130,not_attempted
+106746,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Toronto Raptors,Washington Wizards,99-103,not_attempted
+106747,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Brooklyn Nets,Chicago Bulls,107-137,not_attempted
+106748,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,New Orleans Pelicans,Detroit Pistons,109-122,not_attempted
+106749,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Oklahoma City Thunder,Atlanta Hawks,112-117,not_attempted
+106750,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Denver Nuggets,Boston Celtics,105-101,not_attempted
+106751,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Dallas Mavericks,Golden State Warriors,116-94,not_attempted
+106752,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Sacramento Kings,Phoenix Suns,107-128,not_attempted
+106753,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Los Angeles Lakers,Utah Jazz,97-109,not_attempted
+106754,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Minnesota Timberwolves,New York Knicks,99-102,not_attempted
+106755,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,San Antonio Spurs,La Clippers,124-112,not_attempted
+106756,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Memphis Grizzlies,Golden State Warriors,126-98,not_attempted
+106757,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Milwaukee Bucks,Portland Trail Blazers,114-124,not_attempted
+106758,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Atlanta Hawks,Charlotte Hornets,111-97,not_attempted
+106759,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Detroit Pistons,Toronto Raptors,102-105,not_attempted
+106760,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Brooklyn Nets,Orlando Magic,111-113,not_attempted
+106761,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Cleveland Cavaliers,Indiana Pacers,128-119,not_attempted
+106762,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Chicago Bulls,Washington Wizards,94-98,not_attempted
+106763,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Oklahoma City Thunder,New Orleans Pelicans,126-120,not_attempted
+106764,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Utah Jazz,Phoenix Suns,101-111,not_attempted
+106765,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Los Angeles Lakers,Sacramento Kings,106-104,not_attempted
+106766,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Denver Nuggets,Houston Rockets,133-124,not_attempted
+106767,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Philadelphia 76Ers,Milwaukee Bucks,132-129,not_attempted
+106768,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,New York Knicks,Portland Trail Blazers,97-96,not_attempted
+106770,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,San Antonio Spurs,New Orleans Pelicans,114-91,not_attempted
+106772,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Sacramento Kings,Boston Celtics,97-96,not_attempted
+106773,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Atlanta Hawks,Detroit Pistons,107-97,not_attempted
+106774,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Miami Heat,Oklahoma City Thunder,123-113,not_attempted
+106775,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Chicago Bulls,Denver Nuggets,145-151,not_attempted
+106776,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Utah Jazz,Dallas Mavericks,114-116,not_attempted
+106777,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Washington Wizards,Orlando Magic,116-96,not_attempted
+106778,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,New York Knicks,Indiana Pacers,113-106,not_attempted
+106779,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Golden State Warriors,Boston Celtics,88-87,not_attempted
+106780,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Charlotte Hornets,Memphis Grizzlies,111-117,not_attempted
+106781,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Philadelphia 76Ers,Portland Trail Blazers,111-128,not_attempted
+106782,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Toronto Raptors,Milwaukee Bucks,111-116,not_attempted
+106783,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Indiana Pacers,Oklahoma City Thunder,125-120,not_attempted
+106784,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Minnesota Timberwolves,Brooklyn Nets,142-116,not_attempted
+106786,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Chicago Bulls,Cleveland Cavaliers,122-108,not_attempted
+106789,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Los Angeles Lakers,Utah Jazz,109-94,not_attempted
+106790,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Orlando Magic,Detroit Pistons,86-104,not_attempted
+106791,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Washington Wizards,Boston Celtics,116-131,not_attempted
+106792,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Denver Nuggets,Dallas Mavericks,101-120,not_attempted
+106794,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Charlotte Hornets,Chicago Bulls,105-107,not_attempted
+106795,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,New York Knicks,Cleveland Cavaliers,121-102,not_attempted
+106797,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Memphis Grizzlies,La Clippers,115-97,not_attempted
+106798,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Milwaukee Bucks,Brooklyn Nets,97-104,not_attempted
+106799,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Houston Rockets,Phoenix Suns,116-104,not_attempted
+106800,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Golden State Warriors,Sacramento Kings,129-110,not_attempted
+106801,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Portland Trail Blazers,San Antonio Spurs,116-111,not_attempted
+106803,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Detroit Pistons,Milwaukee Bucks,113-98,not_attempted
+106805,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Indiana Pacers,Philadelphia 76Ers,87-111,not_attempted
+106806,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Boston Celtics,Atlanta Hawks,86-87,not_attempted
+106807,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Minnesota Timberwolves,Memphis Grizzlies,109-114,not_attempted
+106808,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Phoenix Suns,Dallas Mavericks,109-113,not_attempted
+106809,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Utah Jazz,Denver Nuggets,107-120,not_attempted
+106810,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,San Antonio Spurs,Los Angeles Lakers,99-96,not_attempted
+106811,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,La Clippers,New Orleans Pelicans,104-105,not_attempted
+106812,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Portland Trail Blazers,Golden State Warriors,116-94,not_attempted
+106813,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Washington Wizards,Orlando Magic,91-116,not_attempted
+106814,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Charlotte Hornets,Brooklyn Nets,116-118,not_attempted
+106815,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Chicago Bulls,Indiana Pacers,108-107,not_attempted
+106816,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Milwaukee Bucks,Oklahoma City Thunder,119-111,not_attempted
+106819,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,San Antonio Spurs,Boston Celtics,126-105,not_attempted
+106820,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Utah Jazz,Phoenix Suns,112-105,not_attempted
+106821,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Detroit Pistons,Orlando Magic,101-108,not_attempted
+106822,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Toronto Raptors,Denver Nuggets,118-105,not_attempted
+106823,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Cleveland Cavaliers,Miami Heat,119-124,not_attempted
+106824,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,New York Knicks,Atlanta Hawks,108-132,not_attempted
+106825,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Portland Trail Blazers,New Orleans Pelicans,112-109,not_attempted
+106826,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Golden State Warriors,La Clippers,105-103,not_attempted
+106827,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Sacramento Kings,Minnesota Timberwolves,98-116,not_attempted
+106828,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Charlotte Hornets,Washington Wizards,115-103,not_attempted
+106829,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Detroit Pistons,Denver Nuggets,112-99,not_attempted
+106830,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Houston Rockets,Los Angeles Lakers,110-105,not_attempted
+106832,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Dallas Mavericks,Boston Celtics,101-125,not_attempted
+106833,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Milwaukee Bucks,San Antonio Spurs,132-125,not_attempted
+106834,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Sacramento Kings,New Orleans Pelicans,105-113,not_attempted
+106835,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Cleveland Cavaliers,Indiana Pacers,107-124,not_attempted
+106836,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Philadelphia 76Ers,Memphis Grizzlies,103-97,not_attempted
+106837,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Miami Heat,Atlanta Hawks,105-100,not_attempted
+106838,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Chicago Bulls,New York Knicks,123-117,not_attempted
+106839,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Houston Rockets,Toronto Raptors,119-114,not_attempted
+106841,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,104-113,not_attempted
+106842,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Golden State Warriors,Utah Jazz,110-114,not_attempted
+106843,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Philadelphia 76Ers,Denver Nuggets,119-103,not_attempted
+106844,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Detroit Pistons,Memphis Grizzlies,97-89,not_attempted
+106845,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Boston Celtics,Charlotte Hornets,105-99,not_attempted
+106846,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Milwaukee Bucks,New York Knicks,114-103,not_attempted
+106848,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,New Orleans Pelicans,Los Angeles Lakers,123-129,not_attempted
+106849,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Oklahoma City Thunder,Brooklyn Nets,111-119,not_attempted
+106850,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Phoenix Suns,Sacramento Kings,116-101,not_attempted
+106851,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,La Clippers,Minnesota Timberwolves,122-124,not_attempted
+106852,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Atlanta Hawks,Indiana Pacers,119-127,not_attempted
+106853,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Miami Heat,Washington Wizards,125-121,not_attempted
+106854,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Chicago Bulls,Cleveland Cavaliers,104-116,not_attempted
+106855,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,San Antonio Spurs,Toronto Raptors,120-109,not_attempted
+107731,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,San Antonio Spurs,Houston Rockets,110-114,not_attempted
+107734,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-05,Detroit Pistons,Boston Celtics,103-117,not_attempted
+107735,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-04,Dallas Mavericks,San Antonio Spurs,122-129,not_attempted

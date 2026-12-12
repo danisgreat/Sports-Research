@@ -1,0 +1,897 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Other (not in round one),ATP,2024,Macau Tennis Masters,24.12.2024,/macau-tennis-masters/2024/atp-men/,"100,000 $",4,https://www.tennisexplorer.com/macau-tennis-masters/2024/atp-men/,200,4,2024-12-24,2024-12-25
+Exhibition/other team,ATP,2024,World Tennis League,19.12.2024,/world-tennis-league/2024/atp-men/,"100,000 $",7,https://www.tennisexplorer.com/world-tennis-league/2024/atp-men/,200,7,2024-12-19,2024-12-22
+Exhibition/other team,ATP,2024,Next Gen ATP Finals,18.12.2024,/next-gen-atp-finals/2024/atp-men/,"2,000,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2024/atp-men/,200,15,2024-12-18,2024-12-22
+Other (not in round one),ATP,2024,Czech league,15.12.2024,/czech-league/2024/atp-men/,"100,000 $",29,https://www.tennisexplorer.com/czech-league/2024/atp-men/,200,32,2024-12-15,2024-12-20
+Exhibition/other team,ATP,2024,Charlotte Invitational,07.12.2024,/charlotte-invitational/2024/atp-men/,"100,000 $",0,https://www.tennisexplorer.com/charlotte-invitational/2024/atp-men/,200,0,,
+Exhibition/other team,ATP,2024,Ultimate Tennis Showdown,06.12.2024,/ultimate-tennis-showdown/2024/atp-men/,"10,000 $",8,https://www.tennisexplorer.com/ultimate-tennis-showdown/2024/atp-men/,200,15,2024-12-06,2024-12-08
+Other (not in round one),ATP,2024,The Garden Cup,05.12.2024,/the-garden-cup/2024/atp-men/,"100,000 $",0,https://www.tennisexplorer.com/the-garden-cup/2024/atp-men/,200,0,,
+ATP Challenger,ATP,2024,Temuco challenger,25.11.2024,/temuco-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/temuco-challenger/2024/atp-men/,200,31,2024-11-25,2024-12-01
+ATP Challenger,ATP,2024,Maia challenger,25.11.2024,/maia-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/maia-challenger/2024/atp-men/,200,31,2024-11-25,2024-12-01
+ATP Challenger,ATP,2024,Yokkaichi chall.,25.11.2024,/yokkaichi-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/yokkaichi-challenger/2024/atp-men/,200,31,2024-11-25,2024-12-01
+ATP Challenger,ATP,2024,Manzanillo chall.,25.11.2024,/manzanillo-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/manzanillo-challenger/2024/atp-men/,200,31,2024-11-25,2024-12-02
+Exhibition/other team,ATP,2024,Las Vegas - exhibition,21.11.2024,/las-vegas-exhibition/2024/atp-men/,-,0,https://www.tennisexplorer.com/las-vegas-exhibition/2024/atp-men/,200,0,,
+ATP Challenger,ATP,2024,Rovereto chall.,18.11.2024,/rovereto-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/rovereto-challenger/2024/atp-men/,200,31,2024-11-18,2024-11-24
+ATP Challenger,ATP,2024,Sao Paulo 7 chall.,18.11.2024,/sao-paulo-7-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/sao-paulo-7-challenger/2024/atp-men/,200,31,2024-11-18,2024-11-24
+ATP Challenger,ATP,2024,Yokohama chall.,18.11.2024,/yokohama-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/yokohama-challenger/2024/atp-men/,200,31,2024-11-18,2024-11-24
+ATP Challenger,ATP,2024,Montemar chall.,18.11.2024,/montemar-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/montemar-challenger/2024/atp-men/,200,31,2024-11-18,2024-11-24
+ATP Challenger,ATP,2024,Puerto Vallarta chall.,18.11.2024,/puerto-vallarta-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/puerto-vallarta-challenger/2024/atp-men/,200,31,2024-11-18,2024-11-25
+ATP Challenger,ATP,2024,Montevideo chall.,12.11.2024,/montevideo-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/montevideo-challenger/2024/atp-men/,200,31,2024-11-12,2024-11-17
+ATP Challenger,ATP,2024,Kobe challenger,11.11.2024,/kobe-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/kobe-challenger/2024/atp-men/,200,31,2024-11-11,2024-11-17
+ATP Challenger,ATP,2024,Champaign chall.,11.11.2024,/champaign-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/champaign-challenger/2024/atp-men/,200,31,2024-11-11,2024-11-17
+ATP Challenger,ATP,2024,Drummondville chall.,11.11.2024,/drummondville-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/drummondville-challenger/2024/atp-men/,200,31,2024-11-11,2024-11-17
+ATP Challenger,ATP,2024,Lyon 2 challenger,11.11.2024,/lyon-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/lyon-2-challenger/2024/atp-men/,200,31,2024-11-11,2024-11-16
+Other (not in round one),ATP,2024,France - Championship,09.11.2024,/france-championship/2024/atp-men/,"175,000 $",138,https://www.tennisexplorer.com/france-championship/2024/atp-men/,200,197,2024-11-09,2024-11-30
+ATP Challenger,ATP,2024,Helsinki chall.,04.11.2024,/helsinki-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/helsinki-challenger/2024/atp-men/,200,31,2024-11-04,2024-11-10
+ATP Challenger,ATP,2024,Knoxville chall.,04.11.2024,/knoxville-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/knoxville-challenger/2024/atp-men/,200,31,2024-11-04,2024-11-10
+ATP Challenger,ATP,2024,Lima challenger,04.11.2024,/lima-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/lima-challenger/2024/atp-men/,200,31,2024-11-04,2024-11-10
+ATP Challenger,ATP,2024,Matsuyama chall.,04.11.2024,/matsuyama-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/matsuyama-challenger/2024/atp-men/,200,31,2024-11-04,2024-11-10
+ATP Challenger,ATP,2024,Bratislava chall.,28.10.2024,/bratislava-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/bratislava-challenger/2024/atp-men/,200,31,2024-10-28,2024-11-03
+ATP Challenger,ATP,2024,Seoul challenger,28.10.2024,/seoul-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/seoul-challenger/2024/atp-men/,200,31,2024-10-28,2024-11-03
+ATP Challenger,ATP,2024,Charlottesville chall.,28.10.2024,/charlottesville-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2024/atp-men/,200,31,2024-10-28,2024-11-03
+ATP Challenger,ATP,2024,Guayaquil chall.,28.10.2024,/guayaquil-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2024/atp-men/,200,31,2024-10-28,2024-11-03
+ATP Challenger,ATP,2024,Sydney challenger,28.10.2024,/sydney-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/sydney-challenger/2024/atp-men/,200,31,2024-10-28,2024-11-03
+ATP Challenger,ATP,2024,Taipei 2 chall.,21.10.2024,/taipei-2-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/taipei-2-challenger/2024/atp-men/,200,31,2024-10-21,2024-10-27
+ATP Challenger,ATP,2024,Curitiba chall.,21.10.2024,/curitiba-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/curitiba-challenger/2024/atp-men/,200,31,2024-10-21,2024-10-27
+ATP Challenger,ATP,2024,Brest challenger,21.10.2024,/brest-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/brest-challenger/2024/atp-men/,200,31,2024-10-21,2024-10-27
+ATP Challenger,ATP,2024,Playford 2 chall.,21.10.2024,/playford-2-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/playford-2-challenger/2024/atp-men/,200,31,2024-10-21,2024-10-27
+ATP Challenger,ATP,2024,Sioux Falls chall.,21.10.2024,/sioux-falls-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/sioux-falls-challenger/2024/atp-men/,200,31,2024-10-21,2024-10-27
+Exhibition/other team,ATP,2024,Riyadh - exhibition,16.10.2024,/riyadh-exhibition/2024/atp-men/,"100,000 $",6,https://www.tennisexplorer.com/riyadh-exhibition/2024/atp-men/,200,6,2024-10-16,2024-10-19
+ATP Challenger,ATP,2024,Olbia challenger,14.10.2024,/olbia-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/olbia-challenger/2024/atp-men/,200,31,2024-10-14,2024-10-20
+ATP Challenger,ATP,2024,Campinas chall.,14.10.2024,/campinas-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/campinas-challenger/2024/atp-men/,200,31,2024-10-14,2024-10-20
+ATP Challenger,ATP,2024,Shenzhen 2 chall.,14.10.2024,/shenzhen-2-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/shenzhen-2-challenger/2024/atp-men/,200,31,2024-10-14,2024-10-20
+ATP Challenger,ATP,2024,Calgary challenger,14.10.2024,/calgary-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/calgary-challenger/2024/atp-men/,200,31,2024-10-14,2024-10-20
+ATP Challenger,ATP,2024,Saint Brieuc chall.,14.10.2024,/saint-brieuc-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/saint-brieuc-challenger/2024/atp-men/,200,31,2024-10-14,2024-10-20
+ATP Challenger,ATP,2024,Hangzhou chall.,08.10.2024,/hangzhou-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/hangzhou-challenger/2024/atp-men/,200,31,2024-10-08,2024-10-13
+ATP Challenger,ATP,2024,Villa Maria chall.,08.10.2024,/villa-maria-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/villa-maria-challenger/2024/atp-men/,200,31,2024-10-08,2024-10-13
+ATP Challenger,ATP,2024,Valencie chall.,07.10.2024,/valencie-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/valencie-challenger/2024/atp-men/,200,31,2024-10-07,2024-10-13
+ATP Challenger,ATP,2024,Roanne challenger,07.10.2024,/roanne-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/roanne-challenger/2024/atp-men/,200,31,2024-10-07,2024-10-13
+ATP Challenger,ATP,2024,Fairfield chall.,07.10.2024,/fairfield-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/fairfield-challenger/2024/atp-men/,200,31,2024-10-07,2024-10-13
+ATP Challenger,ATP,2024,Mouilleron-Le-Captif chall.,30.09.2024,/mouilleron-le-captif-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2024/atp-men/,200,31,2024-09-30,2024-10-06
+ATP Challenger,ATP,2024,Villena challenger,30.09.2024,/villena-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/villena-challenger/2024/atp-men/,200,31,2024-09-30,2024-10-06
+ATP Challenger,ATP,2024,Buenos Aires chall.,30.09.2024,/buenos-aires-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2024/atp-men/,200,31,2024-09-30,2024-10-06
+ATP Challenger,ATP,2024,Tiburon challenger,30.09.2024,/tiburon-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/tiburon-challenger/2024/atp-men/,200,31,2024-09-30,2024-10-06
+ATP Challenger,ATP,2024,Braga challenger,30.09.2024,/braga-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/braga-challenger/2024/atp-men/,200,31,2024-09-30,2024-10-06
+ATP Challenger,ATP,2024,Nonthaburi 4 chall.,24.09.2024,/nonthaburi-4-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/nonthaburi-4-challenger/2024/atp-men/,200,31,2024-09-24,2024-09-29
+ATP Challenger,ATP,2024,Orleans challenger,23.09.2024,/orleans-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/orleans-challenger/2024/atp-men/,200,31,2024-09-23,2024-09-29
+ATP Challenger,ATP,2024,Antofagasta chall.,23.09.2024,/antofagasta-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/antofagasta-challenger/2024/atp-men/,200,31,2024-09-23,2024-09-29
+ATP Challenger,ATP,2024,Lisbon challenger,23.09.2024,/lisbon-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/lisbon-challenger/2024/atp-men/,200,31,2024-09-23,2024-09-29
+ATP Challenger,ATP,2024,Charleston chall.,23.09.2024,/charleston-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/charleston-challenger/2024/atp-men/,200,31,2024-09-23,2024-09-29
+Exhibition/other team,ATP,2024,Laver Cup,20.09.2024,/laver-cup/2024/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2024/atp-men/,200,9,2024-09-20,2024-09-22
+ATP Challenger,ATP,2024,Bad Waltersdorf chall.,17.09.2024,/bad-waltersdorf-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/bad-waltersdorf-challenger/2024/atp-men/,200,31,2024-09-17,2024-09-22
+ATP Challenger,ATP,2024,St. Tropez chall.,16.09.2024,/st-tropez-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2024/atp-men/,200,31,2024-09-16,2024-09-22
+ATP Challenger,ATP,2024,Cali challenger,16.09.2024,/cali-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/cali-challenger/2024/atp-men/,200,31,2024-09-16,2024-09-22
+ATP Challenger,ATP,2024,Columbus 3 chall.,16.09.2024,/columbus-3-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2024/atp-men/,200,31,2024-09-16,2024-09-22
+ATP Challenger,ATP,2024,Sibiu challenger,16.09.2024,/sibiu-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/sibiu-challenger/2024/atp-men/,200,31,2024-09-16,2024-09-22
+ATP Challenger,ATP,2024,Szczecin chall.,10.09.2024,/szczecin-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/szczecin-challenger/2024/atp-men/,200,31,2024-09-10,2024-09-15
+ATP Challenger,ATP,2024,Guangzhou 2 chall.,09.09.2024,/guangzhou-2-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/guangzhou-2-challenger/2024/atp-men/,200,31,2024-09-09,2024-09-15
+ATP Challenger,ATP,2024,Rennes challenger,09.09.2024,/rennes-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/rennes-challenger/2024/atp-men/,200,31,2024-09-09,2024-09-15
+ATP Challenger,ATP,2024,Las Vegas chall.,09.09.2024,/las-vegas-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/las-vegas-challenger/2024/atp-men/,200,31,2024-09-09,2024-09-15
+ATP Challenger,ATP,2024,Dobrich 2 chall.,09.09.2024,/dobrich-2-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/dobrich-2-challenger/2024/atp-men/,200,31,2024-09-09,2024-09-14
+ATP Challenger,ATP,2024,Genoa challenger,02.09.2024,/genoa-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/genoa-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-09
+ATP Challenger,ATP,2024,Sevilla challenger,02.09.2024,/sevilla-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/sevilla-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-07
+ATP Challenger,ATP,2024,Shanghai chall.,02.09.2024,/shanghai-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/shanghai-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-08
+ATP Challenger,ATP,2024,Tulln challenger,02.09.2024,/tulln-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/tulln-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-08
+ATP Challenger,ATP,2024,Istanbul chall.,02.09.2024,/istanbul-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/istanbul-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-08
+ATP Challenger,ATP,2024,Cassis challenger,02.09.2024,/cassis-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/cassis-challenger/2024/atp-men/,200,31,2024-09-02,2024-09-09
+ATP Challenger,ATP,2024,Mallorca chall.,27.08.2024,/mallorca-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/mallorca-challenger/2024/atp-men/,200,31,2024-08-27,2024-09-01
+ATP Challenger,ATP,2024,Zhangjiagang chall.,26.08.2024,/zhangjiagang-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/zhangjiagang-challenger/2024/atp-men/,200,31,2024-08-26,2024-09-01
+ATP Challenger,ATP,2024,Como challenger,26.08.2024,/como-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/como-challenger/2024/atp-men/,200,31,2024-08-26,2024-09-01
+ATP Challenger,ATP,2024,Porto 2 challenger,26.08.2024,/porto-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/porto-2-challenger/2024/atp-men/,200,31,2024-08-26,2024-09-01
+ATP Challenger,ATP,2024,Jinan challenger,19.08.2024,/jinan-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/jinan-challenger/2024/atp-men/,200,31,2024-08-19,2024-08-24
+ATP Challenger,ATP,2024,Dobrich challenger,19.08.2024,/dobrich-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/dobrich-challenger/2024/atp-men/,200,31,2024-08-19,2024-08-24
+ATP Challenger,ATP,2024,Santo Domingo chall.,12.08.2024,/santo-domingo-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/santo-domingo-challenger/2024/atp-men/,200,31,2024-08-12,2024-08-18
+ATP Challenger,ATP,2024,Grodzisk Mazowiecki chall.,12.08.2024,/grodzisk-mazowiecki-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-challenger/2024/atp-men/,200,31,2024-08-12,2024-08-17
+ATP Challenger,ATP,2024,Todi challenger,12.08.2024,/todi-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/todi-challenger/2024/atp-men/,200,31,2024-08-12,2024-08-17
+ATP Challenger,ATP,2024,Cary challenger,11.08.2024,/cary-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/cary-challenger/2024/atp-men/,200,31,2024-08-11,2024-08-17
+ATP Challenger,ATP,2024,Bogotá challenger,05.08.2024,/bogota-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/bogota-challenger/2024/atp-men/,200,31,2024-08-05,2024-08-11
+ATP Challenger,ATP,2024,Lincoln challenger,05.08.2024,/lincoln-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/lincoln-challenger/2024/atp-men/,200,31,2024-08-05,2024-08-11
+ATP Challenger,ATP,2024,Bonn challenger,05.08.2024,/bonn-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/bonn-challenger/2024/atp-men/,200,31,2024-08-05,2024-08-11
+ATP Challenger,ATP,2024,Cordenons chall.,05.08.2024,/cordenons-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/cordenons-challenger/2024/atp-men/,200,31,2024-08-05,2024-08-11
+ATP Challenger,ATP,2024,Lexington chall.,30.07.2024,/lexington-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/lexington-challenger/2024/atp-men/,200,31,2024-07-30,2024-08-04
+ATP Challenger,ATP,2024,Porto challenger,29.07.2024,/porto-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/porto-challenger/2024/atp-men/,200,31,2024-07-29,2024-08-04
+ATP Challenger,ATP,2024,San Marino chall.,29.07.2024,/san-marino-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/san-marino-challenger/2024/atp-men/,200,31,2024-07-29,2024-08-04
+ATP Challenger,ATP,2024,Luedenscheid chall.,29.07.2024,/luedenscheid-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/luedenscheid-challenger/2024/atp-men/,200,31,2024-07-29,2024-08-03
+ATP Challenger,ATP,2024,Liberec challenger,29.07.2024,/liberec-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/liberec-challenger/2024/atp-men/,200,31,2024-07-29,2024-08-04
+Exhibition/other team,ATP,2024,Olympics - Paris,27.07.2024,/olympics-paris/2024/atp-men/,"100,000 $",64,https://www.tennisexplorer.com/olympics-paris/2024/atp-men/,200,64,2024-07-27,2024-08-04
+ATP Challenger,ATP,2024,Verona challenger,23.07.2024,/verona-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/verona-challenger/2024/atp-men/,200,31,2024-07-23,2024-07-28
+ATP Challenger,ATP,2024,Zug challenger,22.07.2024,/zug-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/zug-challenger/2024/atp-men/,200,31,2024-07-22,2024-07-28
+ATP Challenger,ATP,2024,Chicago challenger,22.07.2024,/chicago-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/chicago-challenger/2024/atp-men/,200,31,2024-07-22,2024-07-28
+ATP Challenger,ATP,2024,Tampere challenger,22.07.2024,/tampere-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/tampere-challenger/2024/atp-men/,200,31,2024-07-22,2024-07-28
+ATP Challenger,ATP,2024,Segovia challenger,22.07.2024,/segovia-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/segovia-challenger/2024/atp-men/,200,31,2024-07-22,2024-07-28
+ATP Challenger,ATP,2024,Granby challenger,15.07.2024,/granby-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/granby-challenger/2024/atp-men/,200,31,2024-07-15,2024-07-21
+ATP Challenger,ATP,2024,Amersfoort chall.,15.07.2024,/amersfoort-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/amersfoort-challenger/2024/atp-men/,200,31,2024-07-15,2024-07-21
+ATP Challenger,ATP,2024,Astana 5 chall.,15.07.2024,/astana-5-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/astana-5-challenger/2024/atp-men/,200,31,2024-07-15,2024-07-21
+ATP Challenger,ATP,2024,Pozoblanco chall.,15.07.2024,/pozoblanco-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2024/atp-men/,200,31,2024-07-15,2024-07-21
+ATP Challenger,ATP,2024,Braunschweig chall.,08.07.2024,/braunschweig-challenger/2024/atp-men/,"150,000 $",32,https://www.tennisexplorer.com/braunschweig-challenger/2024/atp-men/,200,31,2024-07-08,2024-07-13
+ATP Challenger,ATP,2024,Salzburg chall.,08.07.2024,/salzburg-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/salzburg-challenger/2024/atp-men/,200,31,2024-07-08,2024-07-14
+ATP Challenger,ATP,2024,Iasi challenger,08.07.2024,/iasi-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/iasi-challenger/2024/atp-men/,200,31,2024-07-08,2024-07-14
+ATP Challenger,ATP,2024,Trieste challenger,08.07.2024,/trieste-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/trieste-challenger/2024/atp-men/,200,31,2024-07-08,2024-07-14
+ATP Challenger,ATP,2024,Winnipeg chall.,08.07.2024,/winnipeg-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/winnipeg-challenger/2024/atp-men/,200,31,2024-07-08,2024-07-14
+Other (not in round one),ATP,2024,Bundesliga - men,07.07.2024,/bundesliga-men/2024/atp-men/,"100,000 $",318,https://www.tennisexplorer.com/bundesliga-men/2024/atp-men/,200,606,2024-07-07,2024-08-11
+ATP Challenger,ATP,2024,Karlsruhe chall.,02.07.2024,/karlsruhe-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/karlsruhe-challenger/2024/atp-men/,200,31,2024-07-02,2024-07-07
+ATP Challenger,ATP,2024,Troyes challenger,02.07.2024,/troyes-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/troyes-challenger/2024/atp-men/,200,31,2024-07-02,2024-07-07
+ATP Challenger,ATP,2024,Bloomfield Hills chall.,01.07.2024,/bloomfield-hills-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/bloomfield-hills-challenger/2024/atp-men/,200,31,2024-07-01,2024-07-07
+ATP Challenger,ATP,2024,Brasov challenger,01.07.2024,/brasov-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/brasov-challenger/2024/atp-men/,200,31,2024-07-01,2024-07-07
+ATP Challenger,ATP,2024,Modena challenger,01.07.2024,/modena-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/modena-challenger/2024/atp-men/,200,31,2024-07-01,2024-07-06
+ATP Challenger,ATP,2024,Boodles Tennis Challenge,25.06.2024,/boodles-tennis-challenge/2024/atp-men/,"100,000 $",14,https://www.tennisexplorer.com/boodles-tennis-challenge/2024/atp-men/,200,12,2024-06-25,2024-06-29
+ATP Challenger,ATP,2024,Milan challenger,25.06.2024,/milan-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/milan-challenger/2024/atp-men/,200,31,2024-06-26,2024-06-29
+ATP Challenger,ATP,2024,Ibague challenger,24.06.2024,/ibague-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/ibague-challenger/2024/atp-men/,200,31,2024-06-24,2024-06-29
+ATP Challenger,ATP,2024,Blois challenger,19.06.2024,/blois-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/blois-challenger/2024/atp-men/,200,31,2024-06-19,2024-06-22
+ATP Challenger,ATP,2024,Ilkley challenger,17.06.2024,/ilkley-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/ilkley-challenger/2024/atp-men/,200,31,2024-06-17,2024-06-22
+ATP Challenger,ATP,2024,Sassuolo chall.,17.06.2024,/sassuolo-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/sassuolo-challenger/2024/atp-men/,200,31,2024-06-17,2024-06-22
+ATP Challenger,ATP,2024,Poznan challenger,17.06.2024,/poznan-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/poznan-challenger/2024/atp-men/,200,31,2024-06-17,2024-06-22
+ATP Challenger,ATP,2024,Santa Cruz De La Sierra chall.,17.06.2024,/santa-cruz-de-la-sierra-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/santa-cruz-de-la-sierra-challenger/2024/atp-men/,200,31,2024-06-17,2024-06-22
+ATP Challenger,ATP,2024,Bratislava 2 chall.,11.06.2024,/bratislava-2-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2024/atp-men/,200,31,2024-06-11,2024-06-16
+ATP Challenger,ATP,2024,Nottingham chall.,10.06.2024,/nottingham-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/nottingham-challenger/2024/atp-men/,200,31,2024-06-10,2024-06-16
+ATP Challenger,ATP,2024,Perugia challenger,10.06.2024,/perugia-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/perugia-challenger/2024/atp-men/,200,31,2024-06-10,2024-06-16
+ATP Challenger,ATP,2024,Lyon challenger,10.06.2024,/lyon-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/lyon-challenger/2024/atp-men/,200,31,2024-06-10,2024-06-16
+ATP Challenger,ATP,2024,Lima 2 challenger,10.06.2024,/lima-2-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/lima-2-challenger/2024/atp-men/,200,31,2024-06-10,2024-06-16
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series 9,10.06.2024,/utr-pro-tennis-series-9/2024/atp-men/,"10,000 $",60,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2024/atp-men/,200,146,2024-06-10,2024-07-29
+ATP Challenger,ATP,2024,Surbiton chall.,03.06.2024,/surbiton-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/surbiton-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-09
+ATP Challenger,ATP,2024,Heilbronn chall.,03.06.2024,/heilbronn-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-09
+ATP Challenger,ATP,2024,Prostejov chall.,03.06.2024,/prostejov-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/prostejov-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-08
+ATP Challenger,ATP,2024,Tyler challenger,03.06.2024,/tyler-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/tyler-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-09
+ATP Challenger,ATP,2024,Zagreb challenger,03.06.2024,/zagreb-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/zagreb-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-09
+ATP Challenger,ATP,2024,Santa Fe chall.,03.06.2024,/santa-fe-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/santa-fe-challenger/2024/atp-men/,200,31,2024-06-03,2024-06-09
+ATP Challenger,ATP,2024,Little Rock chall.,27.05.2024,/little-rock-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/little-rock-challenger/2024/atp-men/,200,31,2024-05-27,2024-06-02
+ATP Challenger,ATP,2024,Vicenza challenger,27.05.2024,/vicenza-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/vicenza-challenger/2024/atp-men/,200,31,2024-05-27,2024-06-02
+ATP Challenger,ATP,2024,Skopje challenger,20.05.2024,/skopje-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/skopje-challenger/2024/atp-men/,200,31,2024-05-20,2024-05-25
+ATP Challenger,ATP,2024,Kachreti chall.,20.05.2024,/kachreti-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/kachreti-challenger/2024/atp-men/,200,31,2024-05-20,2024-05-25
+ATP Challenger,ATP,2024,Augsburg chall.,20.05.2024,/augsburg-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/augsburg-challenger/2024/atp-men/,200,31,2024-05-20,2024-05-25
+ATP Challenger,ATP,2024,Bordeaux chall.,14.05.2024,/bordeaux-challenger/2024/atp-men/,"205,000 €",28,https://www.tennisexplorer.com/bordeaux-challenger/2024/atp-men/,200,27,2024-05-14,2024-05-19
+ATP Challenger,ATP,2024,Turin challenger,14.05.2024,/turin-challenger/2024/atp-men/,"205,000 €",28,https://www.tennisexplorer.com/turin-challenger/2024/atp-men/,200,27,2024-05-14,2024-05-19
+ATP Challenger,ATP,2024,Taipei challenger,14.05.2024,/taipei-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/taipei-challenger/2024/atp-men/,200,31,2024-05-14,2024-05-18
+ATP Challenger,ATP,2024,Tunis challenger,13.05.2024,/tunis-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/tunis-challenger/2024/atp-men/,200,31,2024-05-13,2024-05-18
+ATP Challenger,ATP,2024,Oeiras 2 chall.,13.05.2024,/oeiras-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2024/atp-men/,200,31,2024-05-13,2024-05-18
+Other (not in round one),ATP,2024,Austrian Bundesliga,11.05.2024,/austrian-bundesliga/2024/atp-men/,"25,000 $",207,https://www.tennisexplorer.com/austrian-bundesliga/2024/atp-men/,200,388,2024-05-11,2024-09-07
+ATP Challenger,ATP,2024,Mauthausen chall.,06.05.2024,/mauthausen-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/mauthausen-challenger/2024/atp-men/,200,31,2024-05-06,2024-05-12
+ATP Challenger,ATP,2024,Wuxi challenger,06.05.2024,/wuxi-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/wuxi-challenger/2024/atp-men/,200,31,2024-05-06,2024-05-12
+ATP Challenger,ATP,2024,Francavilla chall.,06.05.2024,/francavilla-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/francavilla-challenger/2024/atp-men/,200,31,2024-05-06,2024-05-12
+ATP Challenger,ATP,2024,Prague 2 chall.,06.05.2024,/prague-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/prague-2-challenger/2024/atp-men/,200,31,2024-05-06,2024-05-12
+ATP Challenger,ATP,2024,Santos challenger,06.05.2024,/santos-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/santos-challenger/2024/atp-men/,200,31,2024-05-06,2024-05-12
+Other (not in round one),ATP,2024,Swiss Nationalliga A,04.05.2024,/swiss-nationalliga-a/2024/atp-men/,"25,000 $",83,https://www.tennisexplorer.com/swiss-nationalliga-a/2024/atp-men/,200,140,2024-05-04,2024-08-08
+ATP Challenger,ATP,2024,Aix en Provence chall.,30.04.2024,/aix-en-provence-challenger/2024/atp-men/,"205,000 €",28,https://www.tennisexplorer.com/aix-en-provence-challenger/2024/atp-men/,200,27,2024-04-30,2024-05-05
+ATP Challenger,ATP,2024,Cagliari chall.,30.04.2024,/cagliari-challenger/2024/atp-men/,"205,000 €",28,https://www.tennisexplorer.com/cagliari-challenger/2024/atp-men/,200,27,2024-04-30,2024-05-05
+ATP Challenger,ATP,2024,Porto Alegre chall.,30.04.2024,/porto-alegre-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/porto-alegre-challenger/2024/atp-men/,200,31,2024-04-30,2024-05-05
+ATP Challenger,ATP,2024,Guangzhou chall.,29.04.2024,/guangzhou-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/guangzhou-challenger/2024/atp-men/,200,31,2024-04-29,2024-05-05
+Other (not in round one),ATP,2024,Slovenská extraliga,28.04.2024,/slovenska-extraliga/2024/atp-men/,"100,000 $",62,https://www.tennisexplorer.com/slovenska-extraliga/2024/atp-men/,200,80,2024-04-28,2024-05-04
+ATP Challenger,ATP,2024,Shenzhen 3 chall.,23.04.2024,/shenzhen-3-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/shenzhen-3-challenger/2024/atp-men/,200,31,2024-04-23,2024-04-28
+ATP Challenger,ATP,2024,Savannah chall.,22.04.2024,/savannah-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/savannah-challenger/2024/atp-men/,200,31,2024-04-22,2024-04-28
+ATP Challenger,ATP,2024,Ostrava challenger,22.04.2024,/ostrava-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/ostrava-challenger/2024/atp-men/,200,31,2024-04-22,2024-04-28
+ATP Challenger,ATP,2024,Rome 2 challenger,22.04.2024,/rome-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/rome-2-challenger/2024/atp-men/,200,31,2024-04-22,2024-04-28
+ATP Challenger,ATP,2024,Concepcion chall.,22.04.2024,/concepcion-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/concepcion-challenger/2024/atp-men/,200,31,2024-04-22,2024-04-28
+ATP Challenger,ATP,2024,Acapulco chall.,16.04.2024,/acapulco-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/acapulco-challenger/2024/atp-men/,200,31,2024-04-16,2024-04-21
+ATP Challenger,ATP,2024,Oeiras challenger,15.04.2024,/oeiras-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/oeiras-challenger/2024/atp-men/,200,31,2024-04-15,2024-04-21
+ATP Challenger,ATP,2024,Gwangju challenger,15.04.2024,/gwangju-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/gwangju-challenger/2024/atp-men/,200,31,2024-04-15,2024-04-21
+ATP Challenger,ATP,2024,Tallahassee chall.,15.04.2024,/tallahassee-chall/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/tallahassee-chall/2024/atp-men/,200,31,2024-04-15,2024-04-21
+ATP Challenger,ATP,2024,San Miguel de Tucuman chall.,15.04.2024,/san-miguel-de-tucuman-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/san-miguel-de-tucuman-challenger/2024/atp-men/,200,31,2024-04-15,2024-04-21
+ATP Challenger,ATP,2024,Busan challenger,08.04.2024,/busan-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/busan-challenger/2024/atp-men/,200,31,2024-04-08,2024-04-14
+ATP Challenger,ATP,2024,Madrid challenger,08.04.2024,/madrid-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/madrid-challenger/2024/atp-men/,200,31,2024-04-08,2024-04-14
+ATP Challenger,ATP,2024,Morelos challenger,08.04.2024,/morelos-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/morelos-challenger/2024/atp-men/,200,31,2024-04-08,2024-04-14
+ATP Challenger,ATP,2024,Sarasota chall.,08.04.2024,/sarasota-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/sarasota-challenger/2024/atp-men/,200,31,2024-04-08,2024-04-14
+ATP Challenger,ATP,2024,Split challenger,08.04.2024,/split-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/split-challenger/2024/atp-men/,200,31,2024-04-08,2024-04-14
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series,08.04.2024,/utr-pro-tennis-series/2024/atp-men/,"10,000 $",77,https://www.tennisexplorer.com/utr-pro-tennis-series/2024/atp-men/,200,266,2024-04-08,2024-09-27
+ATP Challenger,ATP,2024,Mexico City chall.,01.04.2024,/mexico-city-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/mexico-city-challenger/2024/atp-men/,200,31,2024-04-01,2024-04-07
+ATP Challenger,ATP,2024,Florianopolis chall.,01.04.2024,/florianopolis-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/florianopolis-challenger/2024/atp-men/,200,31,2024-04-01,2024-04-07
+ATP Challenger,ATP,2024,Barcelona chall.,01.04.2024,/barcelona-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/barcelona-challenger/2024/atp-men/,200,31,2024-04-01,2024-04-07
+ATP Challenger,ATP,2024,Barletta chall.,01.04.2024,/barletta-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/barletta-challenger/2024/atp-men/,200,31,2024-04-01,2024-04-07
+ATP Challenger,ATP,2024,Neapol challenger,25.03.2024,/neapol-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/neapol-challenger/2024/atp-men/,200,31,2024-03-25,2024-03-31
+ATP Challenger,ATP,2024,Girona challenger,25.03.2024,/girona-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/girona-challenger/2024/atp-men/,200,31,2024-03-25,2024-03-31
+ATP Challenger,ATP,2024,San Luis Potosi chall.,25.03.2024,/san-luis-potosi-chall/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-chall/2024/atp-men/,200,31,2024-03-25,2024-03-31
+ATP Challenger,ATP,2024,Sao Leopoldo chall.,25.03.2024,/sao-leopoldo-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/sao-leopoldo-challenger/2024/atp-men/,200,31,2024-03-25,2024-03-31
+ATP Challenger,ATP,2024,Asuncion chall.,18.03.2024,/asuncion-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/asuncion-challenger/2024/atp-men/,200,31,2024-03-18,2024-03-25
+ATP Challenger,ATP,2024,Murcia challenger,18.03.2024,/murcia-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/murcia-challenger/2024/atp-men/,200,31,2024-03-18,2024-03-24
+ATP Challenger,ATP,2024,Zadar challenger,18.03.2024,/zadar-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/zadar-challenger/2024/atp-men/,200,31,2024-03-18,2024-03-24
+ATP Challenger,ATP,2024,Merida challenger,18.03.2024,/merida-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/merida-challenger/2024/atp-men/,200,31,2024-03-18,2024-03-24
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series 5,18.03.2024,/utr-pro-tennis-series-5/2024/atp-men/,"10,000 $",179,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2024/atp-men/,200,600,2024-03-18,2025-01-05
+ATP Challenger,ATP,2024,Phoenix challenger,12.03.2024,/phoenix-challenger/2024/atp-men/,"225,000 $",32,https://www.tennisexplorer.com/phoenix-challenger/2024/atp-men/,200,31,2024-03-12,2024-03-17
+ATP Challenger,ATP,2024,Santiago chall.,11.03.2024,/santiago-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/santiago-challenger/2024/atp-men/,200,31,2024-03-11,2024-03-17
+ATP Challenger,ATP,2024,Szekesfehervar chall.,11.03.2024,/szekesfehervar-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/szekesfehervar-challenger/2024/atp-men/,200,31,2024-03-11,2024-03-17
+ATP Challenger,ATP,2024,Hamburg challenger,11.03.2024,/hamburg-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/hamburg-challenger/2024/atp-men/,200,31,2024-03-11,2024-03-17
+ATP Challenger,ATP,2024,Santa Cruz chall.,04.03.2024,/santa-cruz-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/santa-cruz-challenger/2024/atp-men/,200,31,2024-03-04,2024-03-10
+ATP Challenger,ATP,2024,Lugano challenger,04.03.2024,/lugano-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/lugano-challenger/2024/atp-men/,200,31,2024-03-04,2024-03-10
+ATP Challenger,ATP,2024,Kigali 2 chall.,04.03.2024,/kigali-2-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/kigali-2-challenger/2024/atp-men/,200,31,2024-03-04,2024-03-10
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series 6,04.03.2024,/utr-pro-tennis-series-6/2024/atp-men/,"10,000 $",47,https://www.tennisexplorer.com/utr-pro-tennis-series-6/2024/atp-men/,200,174,2024-03-04,2024-11-24
+Other (not in round one),ATP,2024,Netflix Slam,03.03.2024,/netflix-slam/2024/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/netflix-slam/2024/atp-men/,200,1,2024-03-03,2024-03-03
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series 8,02.03.2024,/utr-pro-tennis-series-8/2024/atp-men/,"10,000 $",78,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2024/atp-men/,200,266,2024-03-02,2024-12-01
+Exhibition/other team,ATP,2024,UTR Pro Tennis Series 3,01.03.2024,/utr-pro-tennis-series-3/2024/atp-men/,"10,000 $",449,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2024/atp-men/,200,1274,2024-03-01,2025-01-07
+ATP Challenger,ATP,2024,Lille challenger,26.02.2024,/lille-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/lille-challenger/2024/atp-men/,200,31,2024-02-26,2024-03-03
+ATP Challenger,ATP,2024,New Delhi chall.,26.02.2024,/new-delhi-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/new-delhi-challenger/2024/atp-men/,200,31,2024-02-26,2024-03-03
+ATP Challenger,ATP,2024,Tenerife 3 chall.,26.02.2024,/tenerife-3-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/tenerife-3-challenger/2024/atp-men/,200,31,2024-02-26,2024-03-03
+ATP Challenger,ATP,2024,Kigali challenger,26.02.2024,/kigali-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/kigali-challenger/2024/atp-men/,200,31,2024-02-26,2024-03-02
+ATP Challenger,ATP,2024,Pau challenger,19.02.2024,/pau-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/pau-challenger/2024/atp-men/,200,31,2024-02-19,2024-02-25
+ATP Challenger,ATP,2024,Pune challenger,19.02.2024,/pune-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/pune-challenger/2024/atp-men/,200,31,2024-02-19,2024-02-25
+ATP Challenger,ATP,2024,Tenerife 2 chall.,19.02.2024,/tenerife-2-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/tenerife-2-challenger/2024/atp-men/,200,31,2024-02-19,2024-02-25
+ATP Challenger,ATP,2024,Manama challenger,12.02.2024,/manama-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/manama-challenger/2024/atp-men/,200,31,2024-02-12,2024-02-17
+ATP Challenger,ATP,2024,Bangalore chall.,12.02.2024,/bangalore-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/bangalore-challenger/2024/atp-men/,200,31,2024-02-12,2024-02-18
+ATP Challenger,ATP,2024,Cherbourg chall.,12.02.2024,/cherbourg-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2024/atp-men/,200,31,2024-02-12,2024-02-18
+ATP Challenger,ATP,2024,Glasgow challenger,12.02.2024,/glasgow-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/glasgow-challenger/2024/atp-men/,200,31,2024-02-12,2024-02-18
+ATP Challenger,ATP,2024,Chennai challenger,05.02.2024,/chennai-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/chennai-challenger/2024/atp-men/,200,31,2024-02-05,2024-02-11
+ATP Challenger,ATP,2024,Burnie 2 chall.,05.02.2024,/burnie-2-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/burnie-2-challenger/2024/atp-men/,200,31,2024-02-05,2024-02-11
+ATP Challenger,ATP,2024,Nottingham 5 chall.,05.02.2024,/nottingham-5-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/nottingham-5-challenger/2024/atp-men/,200,31,2024-02-05,2024-02-11
+Davis Cup,ATP,2024,Davis Cup,01.02.2024,/davis-cup/2024/atp-men/,-,513,https://www.tennisexplorer.com/davis-cup/2024/atp-men/,200,610,2024-02-01,2024-11-24
+ATP Challenger,ATP,2024,Koblenz challenger,29.01.2024,/koblenz-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/koblenz-challenger/2024/atp-men/,200,31,2024-01-29,2024-02-04
+ATP Challenger,ATP,2024,Burnie challenger,29.01.2024,/burnie-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/burnie-challenger/2024/atp-men/,200,31,2024-01-29,2024-02-04
+ATP Challenger,ATP,2024,Cleveland chall.,29.01.2024,/cleveland-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/cleveland-challenger/2024/atp-men/,200,31,2024-01-29,2024-02-04
+ATP Challenger,ATP,2024,Piracicaba chall.,29.01.2024,/piracicaba-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/piracicaba-challenger/2024/atp-men/,200,31,2024-01-29,2024-02-04
+ATP Challenger,ATP,2024,Ottignies-Louvain-la-Neuve chall.,23.01.2024,/ottignies-louvain-la-neuve-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/ottignies-louvain-la-neuve-challenger/2024/atp-men/,200,31,2024-01-23,2024-01-28
+ATP Challenger,ATP,2024,Quimper challenger,23.01.2024,/quimper-challenger/2024/atp-men/,"148,625 €",32,https://www.tennisexplorer.com/quimper-challenger/2024/atp-men/,200,31,2024-01-23,2024-01-28
+ATP Challenger,ATP,2024,Indian Wells 2 chall.,23.01.2024,/indian-wells-2-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/indian-wells-2-challenger/2024/atp-men/,200,31,2024-01-23,2024-01-28
+ATP Challenger,ATP,2024,Punta del Este chall.,22.01.2024,/punta-del-este-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/punta-del-este-challenger/2024/atp-men/,200,31,2024-01-22,2024-01-28
+ATP Challenger,ATP,2024,Tenerife chall.,15.01.2024,/tenerife-challenger/2024/atp-men/,"120,950 €",32,https://www.tennisexplorer.com/tenerife-challenger/2024/atp-men/,200,31,2024-01-15,2024-01-21
+ATP Challenger,ATP,2024,Nonthaburi 3 chall.,15.01.2024,/nonthaburi-3-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/nonthaburi-3-challenger/2024/atp-men/,200,31,2024-01-15,2024-01-21
+ATP Challenger,ATP,2024,Buenos Aires 3 chall.,15.01.2024,/buenos-aires-3-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/buenos-aires-3-challenger/2024/atp-men/,200,31,2024-01-15,2024-01-21
+ATP Challenger,ATP,2024,Indian Wells chall.,15.01.2024,/indian-wells-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/indian-wells-challenger/2024/atp-men/,200,31,2024-01-15,2024-01-21
+Other (not in round one),ATP,2024,Kooyong - exh.,10.01.2024,/kooyong-exh/2024/atp-men/,"100,000 $",14,https://www.tennisexplorer.com/kooyong-exh/2024/atp-men/,200,10,2024-01-10,2024-01-12
+ATP Challenger,ATP,2024,Nonthaburi 2 chall.,08.01.2024,/nonthaburi-2-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/nonthaburi-2-challenger/2024/atp-men/,200,31,2024-01-08,2024-01-13
+ATP Challenger,ATP,2024,Oeiras 6 chall.,08.01.2024,/oeiras-6-challenger/2024/atp-men/,"74,825 €",32,https://www.tennisexplorer.com/oeiras-6-challenger/2024/atp-men/,200,31,2024-01-08,2024-01-13
+ATP Challenger,ATP,2024,Buenos Aires 5 chall.,08.01.2024,/buenos-aires-5-challenger/2024/atp-men/,"41,000 $",32,https://www.tennisexplorer.com/buenos-aires-5-challenger/2024/atp-men/,200,31,2024-01-08,2024-01-14
+ATP Challenger,ATP,2024,Canberra 2 chall.,01.01.2024,/canberra-2-challenger/2024/atp-men/,"164,000 $",32,https://www.tennisexplorer.com/canberra-2-challenger/2024/atp-men/,200,31,2024-01-01,2024-01-06
+ATP Challenger,ATP,2024,Noumea challenger,01.01.2024,/noumea-challenger/2024/atp-men/,"133,250 $",32,https://www.tennisexplorer.com/noumea-challenger/2024/atp-men/,200,31,2024-01-01,2024-01-06
+ATP Challenger,ATP,2024,Nonthaburi chall.,01.01.2024,/nonthaburi-challenger/2024/atp-men/,"82,000 $",32,https://www.tennisexplorer.com/nonthaburi-challenger/2024/atp-men/,200,31,2024-01-01,2024-01-06
+ATP Challenger,ATP,2024,Oeiras 5 chall.,01.01.2024,/oeiras-5-challenger/2024/atp-men/,"36,900 €",32,https://www.tennisexplorer.com/oeiras-5-challenger/2024/atp-men/,200,31,2024-01-01,2024-01-07
+United Cup,ATP,2024,United Cup,29.12.2023,/united-cup/2024/atp-men/,"15,000,000 $",19,https://www.tennisexplorer.com/united-cup/2024/atp-men/,200,25,2023-12-29,2024-01-07
+ITF,WTA,2024,Nonthaburi ITF,31.12.2024,/nonthaburi-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nonthaburi-itf/2024/wta-women/,200,31,2024-12-31,2025-01-05
+ITF,WTA,2024,Nairobi 3 ITF,30.12.2024,/nairobi-3-itf/2024/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nairobi-3-itf/2024/wta-women/,200,31,2025-01-01,2025-01-05
+Other (not in round one),WTA,2024,Macau Tennis Masters,25.12.2024,/macau-tennis-masters/2024/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/macau-tennis-masters/2024/wta-women/,200,1,2024-12-25,2024-12-25
+ITF,WTA,2024,Antalya 39 ITF,25.12.2024,/antalya-39-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-39-itf/2024/wta-women/,200,31,2024-12-25,2024-12-29
+ITF,WTA,2024,Ahmedabad ITF,23.12.2024,/ahmedabad-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ahmedabad-itf/2024/wta-women/,200,31,2024-12-24,2024-12-28
+Exhibition/other team,WTA,2024,World Tennis League,19.12.2024,/world-tennis-league/2024/wta-women/,"100,000 $",7,https://www.tennisexplorer.com/world-tennis-league/2024/wta-women/,200,7,2024-12-19,2024-12-22
+ITF,WTA,2024,Antalya 38 ITF,17.12.2024,/antalya-38-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-38-itf/2024/wta-women/,200,31,2024-12-17,2024-12-22
+ITF,WTA,2024,Navi Mumbai ITF,16.12.2024,/navi-mumbai-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/navi-mumbai-itf/2024/wta-women/,200,31,2024-12-16,2024-12-22
+ITF,WTA,2024,Tauranga ITF,16.12.2024,/tauranga-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tauranga-itf/2024/wta-women/,200,31,2024-12-17,2024-12-21
+Other (not in round one),WTA,2024,Czech league,15.12.2024,/czech-league/2024/wta-women/,"100,000 $",19,https://www.tennisexplorer.com/czech-league/2024/wta-women/,200,16,2024-12-15,2024-12-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Limoges,09.12.2024,/limoges/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/limoges/2024/wta-women/,200,31,2024-12-09,2024-12-15
+ITF,WTA,2024,Sharm El Sheikh 24 ITF,09.12.2024,/sharm-el-sheikh-24-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-24-itf/2024/wta-women/,200,31,2024-12-11,2024-12-15
+ITF,WTA,2024,Solapur ITF,09.12.2024,/solapur-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solapur-itf/2024/wta-women/,200,31,2024-12-10,2024-12-15
+ITF,WTA,2024,Antalya 37 ITF,09.12.2024,/antalya-37-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-37-itf/2024/wta-women/,200,31,2024-12-11,2024-12-15
+ITF,WTA,2024,Mogi Das Cruzes ITF,09.12.2024,/mogi-das-cruzes-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogi-das-cruzes-itf/2024/wta-women/,200,31,2024-12-11,2024-12-15
+ITF,WTA,2024,Stellenbosch 2 ITF,09.12.2024,/stellenbosch-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/stellenbosch-2-itf/2024/wta-women/,200,31,2024-12-10,2024-12-15
+ITF,WTA,2024,Wellington ITF,09.12.2024,/wellington-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wellington-itf/2024/wta-women/,200,31,2024-12-09,2024-12-14
+Exhibition/other team,WTA,2024,Charlotte Invitational,07.12.2024,/charlotte-invitational/2024/wta-women/,"100,000 $",0,https://www.tennisexplorer.com/charlotte-invitational/2024/wta-women/,200,0,,
+Other (not in round one),WTA,2024,The Garden Cup,05.12.2024,/the-garden-cup/2024/wta-women/,"100,000 $",0,https://www.tennisexplorer.com/the-garden-cup/2024/wta-women/,200,0,,
+ITF,WTA,2024,Antalya 36 ITF,05.12.2024,/antalya-36-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2024/wta-women/,200,31,2024-12-05,2024-12-08
+ITF,WTA,2024,Tampa Bay ITF,03.12.2024,/tampa-bay-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/tampa-bay-itf/2024/wta-women/,200,31,2024-12-03,2024-12-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Florianopolis WTA,02.12.2024,/florianopolis-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/florianopolis-wta/2024/wta-women/,200,31,2024-12-02,2024-12-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Angers,02.12.2024,/angers/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/angers/2024/wta-women/,200,31,2024-12-02,2024-12-08
+ITF,WTA,2024,Dubai ITF,02.12.2024,/dubai-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/dubai-itf/2024/wta-women/,200,31,2024-12-02,2024-12-08
+ITF,WTA,2024,Ortisei ITF,02.12.2024,/ortisei-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2024/wta-women/,200,31,2024-12-02,2024-12-07
+ITF,WTA,2024,Sharm El Sheikh 23 ITF,02.12.2024,/sharm-el-sheikh-23-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-23-itf/2024/wta-women/,200,31,2024-12-04,2024-12-08
+ITF,WTA,2024,Joinville ITF,02.12.2024,/joinville-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/joinville-itf/2024/wta-women/,200,31,2024-12-03,2024-12-08
+ITF,WTA,2024,Melilla ITF,02.12.2024,/melilla-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2024/wta-women/,200,31,2024-12-03,2024-12-08
+ITF,WTA,2024,Stellenbosch ITF,02.12.2024,/stellenbosch-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/stellenbosch-itf/2024/wta-women/,200,31,2024-12-03,2024-12-08
+ITF,WTA,2024,Santo Domingo 10 ITF,28.11.2024,/santo-domingo-10-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-10-itf/2024/wta-women/,200,47,2024-11-28,2024-12-01
+ITF,WTA,2024,Antalya 35 ITF,27.11.2024,/antalya-35-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2024/wta-women/,200,31,2024-11-27,2024-12-01
+ITF,WTA,2024,Sharm El Sheikh 22 ITF,27.11.2024,/sharm-el-sheikh-22-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-22-itf/2024/wta-women/,200,31,2024-11-27,2024-12-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Buenos Aires WTA,25.11.2024,/buenos-aires-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2024/wta-women/,200,31,2024-11-25,2024-12-01
+ITF,WTA,2024,Carrara ITF,25.11.2024,/carrara-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/carrara-itf/2024/wta-women/,200,31,2024-11-26,2024-12-01
+ITF,WTA,2024,Trnava 8 ITF,25.11.2024,/trnava-8-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-8-itf/2024/wta-women/,200,31,2024-11-26,2024-12-01
+ITF,WTA,2024,Selva Gardena ITF,25.11.2024,/selva-gardena-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2024/wta-women/,200,31,2024-11-25,2024-11-30
+ITF,WTA,2024,Yokohama ITF,25.11.2024,/yokohama-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yokohama-itf/2024/wta-women/,200,31,2024-11-27,2024-12-01
+ITF,WTA,2024,Lousada 2 ITF,25.11.2024,/lousada-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2024/wta-women/,200,31,2024-11-26,2024-12-01
+ITF,WTA,2024,Monastir 12 ITF,25.11.2024,/monastir-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-12-itf/2024/wta-women/,200,31,2024-11-26,2024-12-01
+ITF,WTA,2024,Ribeirao Preto ITF,25.11.2024,/ribeirao-preto-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ribeirao-preto-itf/2024/wta-women/,200,31,2024-11-26,2024-12-01
+ITF,WTA,2024,Alcala de Henares ITF,19.11.2024,/alcala-de-henares-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alcala-de-henares-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Antalya 50 ITF,19.11.2024,/antalya-50-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2024/wta-women/,200,31,2024-11-19,2024-11-25
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Charleston 4,18.11.2024,/charleston-4/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/charleston-4/2024/wta-women/,200,31,2024-11-18,2024-11-24
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Colina WTA,18.11.2024,/colina-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/colina-wta/2024/wta-women/,200,31,2024-11-18,2024-11-24
+ITF,WTA,2024,Takasaki ITF,18.11.2024,/takasaki-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/takasaki-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Boca Raton 5 ITF,18.11.2024,/boca-raton-5-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/boca-raton-5-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Caloundra ITF,18.11.2024,/caloundra-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/caloundra-itf/2024/wta-women/,200,31,2024-11-19,2024-11-25
+ITF,WTA,2024,Trnava 5 ITF,18.11.2024,/trnava-5-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/trnava-5-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Lousada ITF,18.11.2024,/lousada-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lousada-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Santo Domingo 11 ITF,18.11.2024,/santo-domingo-11-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-11-itf/2024/wta-women/,200,47,2024-11-18,2024-11-24
+ITF,WTA,2024,Cordoba 6 ITF,18.11.2024,/cordoba-6-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cordoba-6-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Heraklion 13 ITF,18.11.2024,/heraklion-13-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-13-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Monastir 11 ITF,18.11.2024,/monastir-11-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-11-itf/2024/wta-women/,200,31,2024-11-19,2024-11-24
+ITF,WTA,2024,Sharm El Sheikh 21 ITF,18.11.2024,/sharm-el-sheikh-21-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-21-itf/2024/wta-women/,200,31,2024-11-20,2024-11-24
+ITF,WTA,2024,Tennyson ITF,12.11.2024,/tennyson-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/tennyson-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Austin ITF,11.11.2024,/austin-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/austin-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Chihuahua ITF,11.11.2024,/chihuahua-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Funchal ITF,11.11.2024,/funchal-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/funchal-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Solarino 3 ITF,11.11.2024,/solarino-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-3-itf/2024/wta-women/,200,31,2024-11-13,2024-11-17
+ITF,WTA,2024,Antalya 33 ITF,11.11.2024,/antalya-33-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2024/wta-women/,200,31,2024-11-13,2024-11-18
+ITF,WTA,2024,Clemson ITF,11.11.2024,/clemson-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/clemson-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Heraklion 12 ITF,11.11.2024,/heraklion-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-12-itf/2024/wta-women/,200,31,2024-11-12,2024-11-18
+ITF,WTA,2024,Monastir 10 ITF,11.11.2024,/monastir-10-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-10-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Neuquén ITF,11.11.2024,/neuquen-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/neuquen-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Nules ITF,11.11.2024,/nules-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nules-itf/2024/wta-women/,200,31,2024-11-12,2024-11-17
+ITF,WTA,2024,Sharm El Sheikh 20 ITF,11.11.2024,/sharm-el-sheikh-20-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-20-itf/2024/wta-women/,200,31,2024-11-13,2024-11-17
+Exhibition/other team,WTA,2024,UTR Pro Tennis Series 8,11.11.2024,/utr-pro-tennis-series-8/2024/wta-women/,-,18,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2024/wta-women/,200,35,2024-11-11,2024-11-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,France - Championship,10.11.2024,/france-championship/2024/wta-women/,"100,000 $",125,https://www.tennisexplorer.com/france-championship/2024/wta-women/,200,168,2024-11-10,2024-12-01
+ITF,WTA,2024,Sharm El Sheikh 19 ITF,06.11.2024,/sharm-el-sheikh-19-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-19-itf/2024/wta-women/,200,31,2024-11-06,2024-11-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Cali,04.11.2024,/cali/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/cali/2024/wta-women/,200,31,2024-11-04,2024-11-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Midland WTA,04.11.2024,/midland-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/midland-wta/2024/wta-women/,200,31,2024-11-04,2024-11-10
+ITF,WTA,2024,Ismaning ITF,04.11.2024,/ismaning-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/ismaning-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Petange 2 ITF,04.11.2024,/petange-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Veracruz ITF,04.11.2024,/veracruz-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/veracruz-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Hamamatsu ITF,04.11.2024,/hamamatsu-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hamamatsu-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Miami ITF,04.11.2024,/miami-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/miami-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Solarino 2 ITF,04.11.2024,/solarino-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-2-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Villeneuve d'Ascq ITF,04.11.2024,/villeneuve-d-ascq-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/villeneuve-d-ascq-itf/2024/wta-women/,200,31,2024-11-05,2024-11-09
+ITF,WTA,2024,Antalya 32 ITF,04.11.2024,/antalya-32-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Asuncion 3 ITF,04.11.2024,/asuncion-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/asuncion-3-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Castellon ITF,04.11.2024,/castellon-itf/2024/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/castellon-itf/2024/wta-women/,200,0,,
+ITF,WTA,2024,Heraklion 11 ITF,04.11.2024,/heraklion-11-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-11-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Lincoln ITF,04.11.2024,/lincoln-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lincoln-itf/2024/wta-women/,200,31,2024-11-06,2024-11-10
+ITF,WTA,2024,Monastir 9 ITF,04.11.2024,/monastir-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-9-itf/2024/wta-women/,200,31,2024-11-05,2024-11-10
+ITF,WTA,2024,Sydney 3 ITF,29.10.2024,/sydney-3-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sydney-3-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Istanbul ITF,29.10.2024,/istanbul-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Norman ITF,29.10.2024,/norman-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/norman-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Santa Cruz WTA,28.10.2024,/santa-cruz-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/santa-cruz-wta/2024/wta-women/,200,31,2024-10-28,2024-11-03
+ITF,WTA,2024,Hamburg 2 ITF,28.10.2024,/hamburg-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hamburg-2-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Toronto ITF,28.10.2024,/toronto-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/toronto-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Nantes ITF,28.10.2024,/nantes-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nantes-itf/2024/wta-women/,200,31,2024-10-28,2024-11-02
+ITF,WTA,2024,Loughborough 2 ITF,28.10.2024,/loughborough-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loughborough-2-itf/2024/wta-women/,200,31,2024-10-29,2024-11-02
+ITF,WTA,2024,Makinohara ITF,28.10.2024,/makinohara-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/makinohara-itf/2024/wta-women/,200,31,2024-10-30,2024-11-03
+ITF,WTA,2024,Heraklion 10 ITF,28.10.2024,/heraklion-10-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-10-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Kayseri 3 ITF,28.10.2024,/kayseri-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-3-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Luque ITF,28.10.2024,/luque-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luque-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Monastir 8 ITF,28.10.2024,/monastir-8-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-8-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Nasbypark ITF,28.10.2024,/nasbypark-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nasbypark-itf/2024/wta-women/,200,31,2024-10-29,2024-11-03
+ITF,WTA,2024,Sharm El Sheikh 18 ITF,28.10.2024,/sharm-el-sheikh-18-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-18-itf/2024/wta-women/,200,31,2024-10-30,2024-11-03
+ITF,WTA,2024,Les Franqueses ITF,22.10.2024,/les-franqueses-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/les-franqueses-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Playford ITF,22.10.2024,/playford-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/playford-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Poitiers ITF,22.10.2024,/poitiers-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Hilton Head Island ITF,22.10.2024,/hilton-head-island-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Bol 15 ITF,22.10.2024,/bol-15-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-15-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Tampico WTA,21.10.2024,/tampico-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/tampico-wta/2024/wta-women/,200,31,2024-10-21,2024-10-27
+ITF,WTA,2024,Tyler ITF,21.10.2024,/tyler-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tyler-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Glasgow 2 ITF,21.10.2024,/glasgow-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/glasgow-2-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Saguenay ITF,21.10.2024,/saguenay-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saguenay-itf/2024/wta-women/,200,31,2024-10-21,2024-10-27
+ITF,WTA,2024,Heraklion 9 ITF,21.10.2024,/heraklion-9-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-9-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Kayseri 2 ITF,21.10.2024,/kayseri-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kayseri-2-itf/2024/wta-women/,200,31,2024-10-23,2024-10-27
+ITF,WTA,2024,Loule ITF,21.10.2024,/loule-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loule-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Qian Daohu ITF,21.10.2024,/qian-daohu-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/qian-daohu-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Santa Margherita Di Pula 16 ITF,21.10.2024,/santa-margherita-di-pula-16-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-16-itf/2024/wta-women/,200,31,2024-10-22,2024-10-26
+ITF,WTA,2024,Huamantla 2 ITF,21.10.2024,/huamantla-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-2-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Monastir 7 ITF,21.10.2024,/monastir-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-7-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Sharm El Sheikh 17 ITF,21.10.2024,/sharm-el-sheikh-17-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2024/wta-women/,200,31,2024-10-23,2024-10-27
+ITF,WTA,2024,Trelew 2 ITF,21.10.2024,/trelew-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trelew-2-itf/2024/wta-women/,200,31,2024-10-22,2024-10-27
+ITF,WTA,2024,Villena ITF,21.10.2024,/villena-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2024/wta-women/,200,31,2024-10-21,2024-10-26
+Exhibition/other team,WTA,2024,Luxembourg - exhibition,17.10.2024,/luxembourg-exhibition/2024/wta-women/,"100,000 $",8,https://www.tennisexplorer.com/luxembourg-exhibition/2024/wta-women/,200,7,2024-10-17,2024-10-20
+ITF,WTA,2024,Shrewsbury ITF,15.10.2024,/shrewsbury-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/shrewsbury-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Calgary ITF,15.10.2024,/calgary-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/calgary-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Huamantla ITF,15.10.2024,/huamantla-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Macon 2 ITF,14.10.2024,/macon-2-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/macon-2-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Cherbourg-en-Cotentin ITF,14.10.2024,/cherbourg-en-cotentin-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Kayseri ITF,14.10.2024,/kayseri-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kayseri-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Faro ITF,14.10.2024,/faro-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/faro-itf/2024/wta-women/,200,31,2024-10-16,2024-10-20
+ITF,WTA,2024,Heraklion 8 ITF,14.10.2024,/heraklion-8-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Huzhou ITF,14.10.2024,/huzhou-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/huzhou-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Santa Margherita Di Pula 15 ITF,14.10.2024,/santa-margherita-di-pula-15-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-15-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Bengaluru 6 ITF,14.10.2024,/bengaluru-6-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bengaluru-6-itf/2024/wta-women/,200,31,2024-10-17,2024-10-20
+ITF,WTA,2024,Bol 12 ITF,14.10.2024,/bol-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-12-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Monastir 6 ITF,14.10.2024,/monastir-6-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-6-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Sharm El Sheikh 16 ITF,14.10.2024,/sharm-el-sheikh-16-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2024/wta-women/,200,31,2024-10-16,2024-10-20
+ITF,WTA,2024,Torello ITF,14.10.2024,/torello-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/torello-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Trelew ITF,14.10.2024,/trelew-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trelew-itf/2024/wta-women/,200,31,2024-10-14,2024-10-19
+ITF,WTA,2024,Tsaghkadzor 2 ITF,14.10.2024,/tsaghkadzor-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-2-itf/2024/wta-women/,200,31,2024-10-15,2024-10-20
+ITF,WTA,2024,Bakersfield ITF,08.10.2024,/bakersfield-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bakersfield-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Sharm El Sheikh 15 ITF,08.10.2024,/sharm-el-sheikh-15-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Barcelona 2 ITF,07.10.2024,/barcelona-2-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/barcelona-2-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Bratislava 6 ITF,07.10.2024,/bratislava-6-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bratislava-6-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Edmond ITF,07.10.2024,/edmond-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/edmond-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Quinta do Lago ITF,07.10.2024,/quinta-do-lago-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/quinta-do-lago-itf/2024/wta-women/,200,31,2024-10-08,2024-10-14
+ITF,WTA,2024,Cairns 2 ITF,07.10.2024,/cairns-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-2-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Edmonton ITF,07.10.2024,/edmonton-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/edmonton-itf/2024/wta-women/,200,31,2024-10-07,2024-10-13
+ITF,WTA,2024,Joue-Les-Tours ITF,07.10.2024,/joue-les-tours-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/joue-les-tours-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Santa Margherita Di Pula 14 ITF,07.10.2024,/santa-margherita-di-pula-14-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-14-itf/2024/wta-women/,200,31,2024-10-09,2024-10-13
+ITF,WTA,2024,Sevilla ITF,07.10.2024,/sevilla-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2024/wta-women/,200,31,2024-10-07,2024-10-12
+ITF,WTA,2024,Heraklion 20 ITF,07.10.2024,/heraklion-20-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-20-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Monastir 5 ITF,07.10.2024,/monastir-5-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-5-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Mysuru ITF,07.10.2024,/mysuru-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mysuru-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Tsaghkadzor ITF,07.10.2024,/tsaghkadzor-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-itf/2024/wta-women/,200,31,2024-10-08,2024-10-13
+ITF,WTA,2024,Baza ITF,01.10.2024,/baza-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/baza-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Cairns ITF,01.10.2024,/cairns-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Santa Margherita Di Pula 13 ITF,01.10.2024,/santa-margherita-di-pula-13-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-13-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Hong Kong 2 WTA,30.09.2024,/hong-kong-2-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/hong-kong-2-wta/2024/wta-women/,200,31,2024-09-30,2024-10-06
+ITF,WTA,2024,Rancho Santa Fe 2 ITF,30.09.2024,/rancho-santa-fe-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-2-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Sao Paulo 6 ITF,30.09.2024,/sao-paulo-6-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sao-paulo-6-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Sibenik ITF,30.09.2024,/sibenik-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sibenik-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Redding ITF,30.09.2024,/redding-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/redding-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Reims ITF,30.09.2024,/reims-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/reims-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Monastir 4 ITF,30.09.2024,/monastir-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-4-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Sharm El Sheikh 14 ITF,30.09.2024,/sharm-el-sheikh-14-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2024/wta-women/,200,31,2024-10-02,2024-10-06
+ITF,WTA,2024,Trnava 7 ITF,30.09.2024,/trnava-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trnava-7-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Yeongwol 2 ITF,30.09.2024,/yeongwol-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-2-itf/2024/wta-women/,200,31,2024-10-01,2024-10-06
+ITF,WTA,2024,Templeton ITF,24.09.2024,/templeton-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/templeton-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Nanao ITF,24.09.2024,/nanao-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nanao-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Santa Margherita Di Pula 12 ITF,24.09.2024,/santa-margherita-di-pula-12-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-12-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Yeongwol ITF,24.09.2024,/yeongwol-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Kursumlijska Banja 23 ITF,23.09.2024,/kursumlijska-banja-23-itf/2024/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/kursumlijska-banja-23-itf/2024/wta-women/,200,47,2024-09-23,2024-09-28
+ITF,WTA,2024,Lisabon 2 ITF,23.09.2024,/lisabon-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lisabon-2-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Buenos Aires 8 ITF,23.09.2024,/buenos-aires-8-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/buenos-aires-8-itf/2024/wta-women/,200,47,2024-09-23,2024-09-29
+ITF,WTA,2024,Berkeley ITF,23.09.2024,/berkeley-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Madrid ITF,23.09.2024,/madrid-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Monastir 3 ITF,23.09.2024,/monastir-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-3-itf/2024/wta-women/,200,31,2024-09-25,2024-09-29
+ITF,WTA,2024,Sharm El Sheikh 13 ITF,23.09.2024,/sharm-el-sheikh-13-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2024/wta-women/,200,31,2024-09-25,2024-09-29
+ITF,WTA,2024,Trnava 4 ITF,23.09.2024,/trnava-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trnava-4-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Varna ITF,23.09.2024,/varna-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varna-itf/2024/wta-women/,200,31,2024-09-24,2024-09-29
+ITF,WTA,2024,Burswood 2 ITF,17.09.2024,/burswood-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/burswood-2-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Kursumlijska Banja 22 ITF,17.09.2024,/kursumlijska-banja-22-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-22-itf/2024/wta-women/,200,16,2024-09-17,2024-09-22
+ITF,WTA,2024,Caldas da Rainha ITF,16.09.2024,/caldas-da-rainha-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/caldas-da-rainha-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Pazardzhik ITF,16.09.2024,/pazardzhik-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pazardzhik-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Fuzhou ITF,16.09.2024,/fuzhou-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/fuzhou-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Tucuman 2 ITF,16.09.2024,/tucuman-2-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/tucuman-2-itf/2024/wta-women/,200,47,2024-09-17,2024-09-22
+ITF,WTA,2024,Kyoto ITF,16.09.2024,/kyoto-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kyoto-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,San Rafael ITF,16.09.2024,/san-rafael-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/san-rafael-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Santa Margherita Di Pula 11 ITF,16.09.2024,/santa-margherita-di-pula-11-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-11-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Ceuta ITF,16.09.2024,/ceuta-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ceuta-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Monastir 2 ITF,16.09.2024,/monastir-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-2-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Nogent-sur-Marne ITF,16.09.2024,/nogent-sur-marne-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nogent-sur-marne-itf/2024/wta-women/,200,31,2024-09-17,2024-09-22
+ITF,WTA,2024,Sharm El Sheikh 12 ITF,16.09.2024,/sharm-el-sheikh-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2024/wta-women/,200,31,2024-09-18,2024-09-22
+ITF,WTA,2024,Kursumlijska Banja 21 ITF,12.09.2024,/kursumlijska-banja-21-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-21-itf/2024/wta-women/,200,31,2024-09-12,2024-09-16
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Ljubljana WTA,10.09.2024,/ljubljana-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/ljubljana-wta/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Guiyang ITF,10.09.2024,/guiyang-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guiyang-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Punta Cana 2 ITF,10.09.2024,/punta-cana-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/punta-cana-2-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Bucharest 2 WTA,09.09.2024,/bucharest-2-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bucharest-2-wta/2024/wta-women/,200,31,2024-09-09,2024-09-15
+ITF,WTA,2024,Burswood ITF,09.09.2024,/burswood-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/burswood-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Le Neubourg ITF,09.09.2024,/le-neubourg-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Leme ITF,09.09.2024,/leme-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leme-itf/2024/wta-women/,200,31,2024-09-10,2024-09-14
+ITF,WTA,2024,Reus ITF,09.09.2024,/reus-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/reus-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Santarem ITF,09.09.2024,/santarem-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santarem-itf/2024/wta-women/,200,31,2024-09-10,2024-09-15
+ITF,WTA,2024,Dijon 2 ITF,09.09.2024,/dijon-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2024/wta-women/,200,31,2024-09-10,2024-09-14
+ITF,WTA,2024,Monastir 53 ITF,09.09.2024,/monastir-53-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-53-itf/2024/wta-women/,200,31,2024-09-11,2024-09-15
+ITF,WTA,2024,Incheon ITF,03.09.2024,/incheon-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/incheon-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Vídeň ITF,03.09.2024,/viden-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/viden-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Nakhon Si Thammarat 9 ITF,03.09.2024,/nakhon-si-thammarat-9-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-9-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Punta Cana ITF,03.09.2024,/punta-cana-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/punta-cana-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Dinard ITF,03.09.2024,/dinard-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dinard-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Kursumlijska Banja 20 ITF,03.09.2024,/kursumlijska-banja-20-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-20-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Guadalajara WTA,02.09.2024,/guadalajara-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/guadalajara-wta/2024/wta-women/,200,31,2024-09-02,2024-09-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Montreux WTA,02.09.2024,/montreux-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montreux-wta/2024/wta-women/,200,31,2024-09-02,2024-09-08
+ITF,WTA,2024,Saint Palais sur Mer ITF,02.09.2024,/saint-palais-sur-mer-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2024/wta-women/,200,31,2024-09-04,2024-09-08
+ITF,WTA,2024,Slobozia ITF,02.09.2024,/slobozia-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/slobozia-itf/2024/wta-women/,200,31,2024-09-02,2024-09-07
+ITF,WTA,2024,Leiria ITF,02.09.2024,/leiria-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leiria-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Piracicaba ITF,02.09.2024,/piracicaba-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/piracicaba-itf/2024/wta-women/,200,31,2024-09-03,2024-09-07
+ITF,WTA,2024,Fiano Romano ITF,02.09.2024,/fiano-romano-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fiano-romano-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Haren ITF,02.09.2024,/haren-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/haren-itf/2024/wta-women/,200,31,2024-09-03,2024-09-08
+ITF,WTA,2024,Monastir 52 ITF,02.09.2024,/monastir-52-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2024/wta-women/,200,31,2024-09-04,2024-09-08
+ITF,WTA,2024,Jinan ITF,27.08.2024,/jinan-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/jinan-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Meerbusch ITF,26.08.2024,/meerbusch-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/meerbusch-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Oldenzaal ITF,26.08.2024,/oldenzaal-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Brasov 3 ITF,26.08.2024,/brasov-3-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/brasov-3-itf/2024/wta-women/,200,47,2024-08-26,2024-09-01
+ITF,WTA,2024,Collonge-Bellerive ITF,26.08.2024,/collonge-bellerive-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/collonge-bellerive-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Nakhon Si Thammarat 8 ITF,26.08.2024,/nakhon-si-thammarat-8-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-8-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Sao Paulo 4 ITF,26.08.2024,/sao-paulo-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sao-paulo-4-itf/2024/wta-women/,200,31,2024-08-27,2024-08-31
+ITF,WTA,2024,Trieste ITF,26.08.2024,/trieste-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trieste-itf/2024/wta-women/,200,31,2024-08-26,2024-08-31
+ITF,WTA,2024,Bielsko Biala ITF,26.08.2024,/bielsko-biala-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bielsko-biala-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Kursumlijska Banja 19 ITF,26.08.2024,/kursumlijska-banja-19-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-19-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Monastir 51 ITF,26.08.2024,/monastir-51-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Valladolid ITF,26.08.2024,/valladolid-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/valladolid-itf/2024/wta-women/,200,31,2024-08-27,2024-09-01
+ITF,WTA,2024,Verbier ITF,20.08.2024,/verbier-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/verbier-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Vigo ITF,20.08.2024,/vigo-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vigo-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Prerov ITF,19.08.2024,/prerov-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prerov-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Arequipa 2 ITF,19.08.2024,/arequipa-2-itf/2024/wta-women/,"50,000 $",32,https://www.tennisexplorer.com/arequipa-2-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Braunschweig ITF,19.08.2024,/braunschweig-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/braunschweig-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Cluj-Napoca ITF,19.08.2024,/cluj-napoca-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cluj-napoca-itf/2024/wta-women/,200,31,2024-08-19,2024-08-24
+ITF,WTA,2024,Kunshan ITF,19.08.2024,/kunshan-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kunshan-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Saskatoon ITF,19.08.2024,/saskatoon-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/saskatoon-itf/2024/wta-women/,200,31,2024-08-19,2024-08-25
+ITF,WTA,2024,Vrnjacka Banja ITF,19.08.2024,/vrnjacka-banja-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vrnjacka-banja-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Kraków ITF,19.08.2024,/krakow-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krakow-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Malmö ITF,19.08.2024,/malmo-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/malmo-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Monastir 50 ITF,19.08.2024,/monastir-50-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Nakhon Si Thammarat 7 ITF,19.08.2024,/nakhon-si-thammarat-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-7-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+ITF,WTA,2024,Wanfercee-Baulet ITF,19.08.2024,/wanfercee-baulet-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2024/wta-women/,200,31,2024-08-20,2024-08-25
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Barranquilla,12.08.2024,/barranquilla/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/barranquilla/2024/wta-women/,200,31,2024-08-12,2024-08-17
+ITF,WTA,2024,Cary ITF,12.08.2024,/cary-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/cary-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Amstetten ITF,12.08.2024,/amstetten-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/amstetten-itf/2024/wta-women/,200,31,2024-08-12,2024-08-17
+ITF,WTA,2024,Kursumlijska Banja 18 ITF,12.08.2024,/kursumlijska-banja-18-itf/2024/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/kursumlijska-banja-18-itf/2024/wta-women/,200,47,2024-08-12,2024-08-18
+ITF,WTA,2024,Ourense ITF,12.08.2024,/ourense-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ourense-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Arequipa ITF,12.08.2024,/arequipa-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/arequipa-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Bistrita ITF,12.08.2024,/bistrita-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bistrita-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Bydgoszcz ITF,12.08.2024,/bydgoszcz-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Duffel ITF,12.08.2024,/duffel-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/duffel-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Erwitte ITF,12.08.2024,/erwitte-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,London ITF,12.08.2024,/london-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/london-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Huntsville ITF,12.08.2024,/huntsville-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huntsville-itf/2024/wta-women/,200,31,2024-08-13,2024-08-17
+ITF,WTA,2024,Monastir 49 ITF,12.08.2024,/monastir-49-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Xiamen ITF,12.08.2024,/xiamen-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/xiamen-itf/2024/wta-women/,200,31,2024-08-13,2024-08-18
+ITF,WTA,2024,Dublin ITF,06.08.2024,/dublin-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dublin-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Monastir 48 ITF,06.08.2024,/monastir-48-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Tbilisi 3 ITF,06.08.2024,/tbilisi-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tbilisi-3-itf/2024/wta-women/,200,31,2024-08-06,2024-08-10
+ITF,WTA,2024,Landisville 2 ITF,05.08.2024,/landisville-2-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2024/wta-women/,200,31,2024-08-07,2024-08-11
+ITF,WTA,2024,Bytom ITF,05.08.2024,/bytom-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bytom-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Zagreb 2 ITF,05.08.2024,/zagreb-2-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/zagreb-2-itf/2024/wta-women/,200,47,2024-08-05,2024-08-11
+ITF,WTA,2024,Chacabuco ITF,05.08.2024,/chacabuco-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/chacabuco-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Koksijde ITF,05.08.2024,/koksijde-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2024/wta-women/,200,31,2024-08-05,2024-08-11
+ITF,WTA,2024,Leipzig ITF,05.08.2024,/leipzig-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leipzig-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Roehampton 2 ITF,05.08.2024,/roehampton-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-2-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Bucharest 7 ITF,05.08.2024,/bucharest-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-7-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Kursumlijska Banja 17 ITF,05.08.2024,/kursumlijska-banja-17-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-17-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Slovenske Konjice ITF,05.08.2024,/slovenske-konjice-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/slovenske-konjice-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+ITF,WTA,2024,Ust-Kamenogorsk 2 ITF,05.08.2024,/ust-kamenogorsk-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ust-kamenogorsk-2-itf/2024/wta-women/,200,31,2024-08-06,2024-08-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Hamburg WTA,04.08.2024,/hamburg-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/hamburg-wta/2024/wta-women/,200,31,2024-08-04,2024-08-10
+ITF,WTA,2024,Maspalomas ITF,30.07.2024,/maspalomas-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/maspalomas-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Lexington ITF,30.07.2024,/lexington-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lexington-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Cordenons 2 ITF,29.07.2024,/cordenons-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2024/wta-women/,200,31,2024-07-29,2024-08-03
+ITF,WTA,2024,Hechingen ITF,29.07.2024,/hechingen-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hechingen-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Koge ITF,29.07.2024,/koge-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koge-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Mohammedia ITF,29.07.2024,/mohammedia-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mohammedia-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Pilar ITF,29.07.2024,/pilar-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pilar-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Roehampton ITF,29.07.2024,/roehampton-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Brasov 2 ITF,29.07.2024,/brasov-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-2-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Kursumlijska Banja 16 ITF,29.07.2024,/kursumlijska-banja-16-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-16-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Monastir 47 ITF,29.07.2024,/monastir-47-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Rogaska Slatina ITF,29.07.2024,/rogaska-slatina-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rogaska-slatina-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Sapporo 2 ITF,29.07.2024,/sapporo-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-2-itf/2024/wta-women/,200,31,2024-07-31,2024-08-04
+ITF,WTA,2024,Savitaipale ITF,29.07.2024,/savitaipale-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2024/wta-women/,200,31,2024-08-01,2024-08-04
+ITF,WTA,2024,Tbilisi 2 ITF,29.07.2024,/tbilisi-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tbilisi-2-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+ITF,WTA,2024,Ust-Kamenogorsk ITF,29.07.2024,/ust-kamenogorsk-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ust-kamenogorsk-itf/2024/wta-women/,200,31,2024-07-30,2024-08-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Olympics - Paris,27.07.2024,/olympics-paris/2024/wta-women/,"100,000 $",64,https://www.tennisexplorer.com/olympics-paris/2024/wta-women/,200,64,2024-07-27,2024-08-03
+ITF,WTA,2024,Sapporo ITF,23.07.2024,/sapporo-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Warsaw 2 WTA,22.07.2024,/warsaw-2-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/warsaw-2-wta/2024/wta-women/,200,31,2024-07-22,2024-07-27
+ITF,WTA,2024,Figueira Da Foz ITF,22.07.2024,/figueira-da-foz-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/figueira-da-foz-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Dallas 2 ITF,22.07.2024,/dallas-2-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/dallas-2-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Astana 14 ITF,22.07.2024,/astana-14-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Casablanca 2 ITF,22.07.2024,/casablanca-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/casablanca-2-itf/2024/wta-women/,200,31,2024-07-24,2024-07-28
+ITF,WTA,2024,Horb ITF,22.07.2024,/horb-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/horb-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Naiman ITF,22.07.2024,/naiman-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naiman-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Segovia ITF,22.07.2024,/segovia-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/segovia-itf/2024/wta-women/,200,31,2024-07-22,2024-07-27
+ITF,WTA,2024,Brezice ITF,22.07.2024,/brezice-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brezice-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Kursumlijska Banja 15 ITF,22.07.2024,/kursumlijska-banja-15-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-15-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Monastir 46 ITF,22.07.2024,/monastir-46-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-46-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Satu Mare ITF,22.07.2024,/satu-mare-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/satu-mare-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Viserba ITF,22.07.2024,/viserba-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/viserba-itf/2024/wta-women/,200,31,2024-07-23,2024-07-28
+ITF,WTA,2024,Evansville ITF,16.07.2024,/evansville-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/evansville-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Tianjin 4 ITF,16.07.2024,/tianjin-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tianjin-4-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Nakhon Si Thammarat 6 ITF,16.07.2024,/nakhon-si-thammarat-6-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-6-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Vitoria-Gasteiz ITF,15.07.2024,/vitoria-gasteiz-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2024/wta-women/,200,31,2024-07-17,2024-07-21
+ITF,WTA,2024,Granby ITF,15.07.2024,/granby-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/granby-itf/2024/wta-women/,200,31,2024-07-15,2024-07-21
+ITF,WTA,2024,Porto 3 ITF,15.07.2024,/porto-3-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-3-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Nottingham 3 ITF,15.07.2024,/nottingham-3-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nottingham-3-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Darmstadt ITF,15.07.2024,/darmstadt-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/darmstadt-itf/2024/wta-women/,200,31,2024-07-17,2024-07-21
+ITF,WTA,2024,Turin ITF,15.07.2024,/turin-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/turin-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Casablanca ITF,15.07.2024,/casablanca-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-itf/2024/wta-women/,200,31,2024-07-17,2024-07-21
+ITF,WTA,2024,Krsko ITF,15.07.2024,/krsko-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krsko-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Kursumlijska Banja 14 ITF,15.07.2024,/kursumlijska-banja-14-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-14-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Lujan 2 ITF,15.07.2024,/lujan-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lujan-2-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Monastir 45 ITF,15.07.2024,/monastir-45-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-45-itf/2024/wta-women/,200,31,2024-07-16,2024-07-21
+ITF,WTA,2024,Rome ITF,09.07.2024,/rome-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Corroios-Seixal ITF,09.07.2024,/corroios-seixal-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/corroios-seixal-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Grodzisk Mazowiecki ITF,09.07.2024,/grodzisk-mazowiecki-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Lakewood 2 ITF,09.07.2024,/lakewood-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-2-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Lujan ITF,09.07.2024,/lujan-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lujan-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Bastad WTA,08.07.2024,/bastad-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2024/wta-women/,200,31,2024-07-08,2024-07-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Contrexeville WTA,08.07.2024,/contrexeville-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/contrexeville-wta/2024/wta-women/,200,31,2024-07-08,2024-07-14
+ITF,WTA,2024,Haag 2 ITF,08.07.2024,/haag-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/haag-2-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Aschaffenburg ITF,08.07.2024,/aschaffenburg-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aschaffenburg-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Buzau ITF,08.07.2024,/buzau-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/buzau-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Don Benito ITF,08.07.2024,/don-benito-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Tianjin 3 ITF,08.07.2024,/tianjin-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tianjin-3-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Bissy-Chambéry ITF,08.07.2024,/bissy-chambery-itf/2024/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/bissy-chambery-itf/2024/wta-women/,200,0,,
+ITF,WTA,2024,Kursumlijska Banja 13 ITF,08.07.2024,/kursumlijska-banja-13-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-13-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Monastir 44 ITF,08.07.2024,/monastir-44-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Nakhon Si Thammarat 5 ITF,08.07.2024,/nakhon-si-thammarat-5-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-5-itf/2024/wta-women/,200,31,2024-07-09,2024-07-14
+ITF,WTA,2024,Montpellier ITF,01.07.2024,/montpellier-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montpellier-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Amstelveen ITF,01.07.2024,/amstelveen-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/amstelveen-itf/2024/wta-women/,200,47,2024-07-01,2024-07-07
+ITF,WTA,2024,Getxo ITF,01.07.2024,/getxo-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/getxo-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Hillcrest 3 ITF,01.07.2024,/hillcrest-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hillcrest-3-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Hong Kong ITF,01.07.2024,/hong-kong-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hong-kong-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Nakhon Si Thammarat 4 ITF,01.07.2024,/nakhon-si-thammarat-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-4-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Rome 2 ITF,01.07.2024,/rome-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/rome-2-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Vaihingen ITF,01.07.2024,/vaihingen-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vaihingen-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Galati 2 ITF,01.07.2024,/galati-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/galati-2-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Kursumlijska Banja 12 ITF,01.07.2024,/kursumlijska-banja-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-12-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Lakewood ITF,01.07.2024,/lakewood-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Mogyorod ITF,01.07.2024,/mogyorod-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogyorod-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Monastir 43 ITF,01.07.2024,/monastir-43-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Tianjin 2 ITF,01.07.2024,/tianjin-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-2-itf/2024/wta-women/,200,31,2024-07-02,2024-07-07
+ITF,WTA,2024,Alkmaar ITF,25.06.2024,/alkmaar-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Stare Splavy ITF,24.06.2024,/stare-splavy-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/stare-splavy-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Palma del Rio ITF,24.06.2024,/palma-del-rio-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2024/wta-women/,200,31,2024-06-24,2024-06-30
+ITF,WTA,2024,Klosters ITF,24.06.2024,/klosters-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/klosters-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Perigueux ITF,24.06.2024,/perigueux-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perigueux-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Taipei 3 ITF,24.06.2024,/taipei-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/taipei-3-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Tarvisio ITF,24.06.2024,/tarvisio-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Hillcrest 2 ITF,24.06.2024,/hillcrest-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-2-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Hongkong 9 ITF,24.06.2024,/hongkong-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hongkong-9-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Kamen ITF,24.06.2024,/kamen-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kamen-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Kursumlijska Banja 11 ITF,24.06.2024,/kursumlijska-banja-11-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-11-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Monastir 42 ITF,24.06.2024,/monastir-42-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Rolling Hills Estates ITF,24.06.2024,/rolling-hills-estates-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rolling-hills-estates-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Tianjin ITF,24.06.2024,/tianjin-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tianjin-itf/2024/wta-women/,200,31,2024-06-25,2024-06-30
+ITF,WTA,2024,Wichita ITF,19.06.2024,/wichita-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/wichita-itf/2024/wta-women/,200,31,2024-06-19,2024-06-23
+ITF,WTA,2024,Olomouc ITF,18.06.2024,/olomouc-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/olomouc-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Taipei 2 ITF,18.06.2024,/taipei-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/taipei-2-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Monastir 41 ITF,18.06.2024,/monastir-41-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Gaiba WTA,17.06.2024,/gaiba-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/gaiba-wta/2024/wta-women/,200,31,2024-06-17,2024-06-23
+ITF,WTA,2024,Ilkley ITF,17.06.2024,/ilkley-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/ilkley-itf/2024/wta-women/,200,31,2024-06-18,2024-06-22
+ITF,WTA,2024,Ystad ITF,17.06.2024,/ystad-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ystad-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Luzhou ITF,17.06.2024,/luzhou-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/luzhou-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Tauste-Zaragoza ITF,17.06.2024,/tauste-zaragoza-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tauste-zaragoza-itf/2024/wta-women/,200,31,2024-06-17,2024-06-22
+ITF,WTA,2024,Bucharest 4 ITF,17.06.2024,/bucharest-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-4-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Hillcrest ITF,17.06.2024,/hillcrest-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Kursumlijska Banja 10 ITF,17.06.2024,/kursumlijska-banja-10-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-10-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Rancho Santa Fe ITF,17.06.2024,/rancho-santa-fe-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2024/wta-women/,200,31,2024-06-18,2024-06-23
+ITF,WTA,2024,Biarritz ITF,10.06.2024,/biarritz-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/biarritz-itf/2024/wta-women/,200,31,2024-06-12,2024-06-16
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Valencia WTA,10.06.2024,/valencia-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/valencia-wta/2024/wta-women/,200,31,2024-06-10,2024-06-16
+ITF,WTA,2024,Guimaraes ITF,10.06.2024,/guimaraes-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/guimaraes-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Taizhou ITF,10.06.2024,/taizhou-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/taizhou-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Gdansk ITF,10.06.2024,/gdansk-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/gdansk-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Kursumlijska Banja 9 ITF,10.06.2024,/kursumlijska-banja-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-9-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Madrid 9 ITF,10.06.2024,/madrid-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-9-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Monastir 40 ITF,10.06.2024,/monastir-40-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Norges-la-Ville ITF,10.06.2024,/norges-la-ville-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norges-la-ville-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,San Diego 3 ITF,10.06.2024,/san-diego-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-3-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Santo Domingo 9 ITF,10.06.2024,/santo-domingo-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-9-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Tokyo 7 ITF,10.06.2024,/tokyo-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tokyo-7-itf/2024/wta-women/,200,31,2024-06-11,2024-06-16
+ITF,WTA,2024,Santo Domingo 8 ITF,06.06.2024,/santo-domingo-8-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-8-itf/2024/wta-women/,200,31,2024-06-06,2024-06-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Makarska,04.06.2024,/makarska/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/makarska/2024/wta-women/,200,31,2024-06-04,2024-06-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Bari WTA,03.06.2024,/bari-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/bari-wta/2024/wta-women/,200,31,2024-06-03,2024-06-09
+ITF,WTA,2024,Surbiton ITF,03.06.2024,/surbiton-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/surbiton-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Caserta ITF,03.06.2024,/caserta-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caserta-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Sumter ITF,03.06.2024,/sumter-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sumter-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,La Marsa 2 ITF,03.06.2024,/la-marsa-2-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/la-marsa-2-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Montemor-O-Novo 2 ITF,03.06.2024,/montemor-o-novo-2-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-2-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Daegu ITF,03.06.2024,/daegu-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/daegu-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Kursumlijska Banja 8 ITF,03.06.2024,/kursumlijska-banja-8-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-8-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+Exhibition/other team,WTA,2024,UTR Pro Tennis Series 9,03.06.2024,/utr-pro-tennis-series-9/2024/wta-women/,"25,000 $",87,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2024/wta-women/,200,221,2024-06-03,2024-09-24
+ITF,WTA,2024,Banja Luka ITF,03.06.2024,/banja-luka-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Focsani ITF,03.06.2024,/focsani-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/focsani-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Kawaguchi ITF,03.06.2024,/kawaguchi-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kawaguchi-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Madrid 2 ITF,03.06.2024,/madrid-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Maringa ITF,03.06.2024,/maringa-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maringa-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Monastir 39 ITF,03.06.2024,/monastir-39-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,San Diego 2 ITF,03.06.2024,/san-diego-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-2-itf/2024/wta-women/,200,31,2024-06-04,2024-06-09
+ITF,WTA,2024,Tokyo ITF,28.05.2024,/tokyo-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tokyo-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Brescia ITF,27.05.2024,/brescia-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brescia-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Montemor-O-Novo ITF,27.05.2024,/montemor-o-novo-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Otocec 2 ITF,27.05.2024,/otocec-2-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/otocec-2-itf/2024/wta-women/,200,47,2024-05-27,2024-06-02
+ITF,WTA,2024,Troisdorf ITF,27.05.2024,/troisdorf-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/troisdorf-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Changwon ITF,27.05.2024,/changwon-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/changwon-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Klagenfurt ITF,27.05.2024,/klagenfurt-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/klagenfurt-itf/2024/wta-women/,200,31,2024-05-27,2024-06-02
+ITF,WTA,2024,La Marsa ITF,27.05.2024,/la-marsa-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/la-marsa-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Santo Domingo 4 ITF,27.05.2024,/santo-domingo-4-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-4-itf/2024/wta-women/,200,47,2024-05-27,2024-06-02
+ITF,WTA,2024,Bol 3 ITF,27.05.2024,/bol-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-3-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Galati ITF,27.05.2024,/galati-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/galati-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Kursumlijska Banja 7 ITF,27.05.2024,/kursumlijska-banja-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-7-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Monastir 38 ITF,27.05.2024,/monastir-38-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Rio Claro ITF,27.05.2024,/rio-claro-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rio-claro-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,San Diego ITF,27.05.2024,/san-diego-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-itf/2024/wta-women/,200,31,2024-05-28,2024-06-02
+ITF,WTA,2024,Grado ITF,20.05.2024,/grado-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grado-itf/2024/wta-women/,200,31,2024-05-22,2024-05-26
+ITF,WTA,2024,Goyang ITF,20.05.2024,/goyang-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/goyang-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Otocec ITF,20.05.2024,/otocec-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/otocec-itf/2024/wta-women/,200,47,2024-05-20,2024-05-26
+ITF,WTA,2024,Annenheim ITF,20.05.2024,/annenheim-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/annenheim-itf/2024/wta-women/,200,31,2024-05-20,2024-05-25
+ITF,WTA,2024,Kursumlijska Banja 6 ITF,20.05.2024,/kursumlijska-banja-6-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-6-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Santo Domingo 3 ITF,20.05.2024,/santo-domingo-3-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-3-itf/2024/wta-women/,200,47,2024-05-21,2024-05-26
+ITF,WTA,2024,Bol 2 ITF,20.05.2024,/bol-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-2-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Bucharest 3 ITF,20.05.2024,/bucharest-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-3-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Estepona ITF,20.05.2024,/estepona-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/estepona-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Fukui ITF,20.05.2024,/fukui-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fukui-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Monastir 37 ITF,20.05.2024,/monastir-37-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2024/wta-women/,200,31,2024-05-21,2024-05-26
+ITF,WTA,2024,Zagreb ITF,14.05.2024,/zagreb-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2024/wta-women/,200,31,2024-05-14,2024-05-18
+ITF,WTA,2024,Toyama ITF,14.05.2024,/toyama-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/toyama-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Madrid 19 ITF,13.05.2024,/madrid-19-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/madrid-19-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Paris WTA,13.05.2024,/paris-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/paris-wta/2024/wta-women/,200,31,2024-05-13,2024-05-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Parma,13.05.2024,/parma/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/parma/2024/wta-women/,200,31,2024-05-13,2024-05-18
+ITF,WTA,2024,Kurume ITF,13.05.2024,/kurume-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kurume-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Anning ITF,13.05.2024,/anning-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/anning-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Bethany Beach ITF,13.05.2024,/bethany-beach-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bethany-beach-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Monzon ITF,13.05.2024,/monzon-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monzon-itf/2024/wta-women/,200,31,2024-05-14,2024-05-18
+ITF,WTA,2024,Warmbad-Villach ITF,13.05.2024,/warmbad-villach-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2024/wta-women/,200,31,2024-05-14,2024-05-18
+ITF,WTA,2024,Antalya 19 ITF,13.05.2024,/antalya-19-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-19-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Kranjska Gora ITF,13.05.2024,/kranjska-gora-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kranjska-gora-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Kursumlijska Banja 5 ITF,13.05.2024,/kursumlijska-banja-5-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-5-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+ITF,WTA,2024,Monastir 36 ITF,13.05.2024,/monastir-36-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2024/wta-women/,200,31,2024-05-14,2024-05-19
+Other (not in round one),WTA,2024,Austrian Bundesliga,11.05.2024,/austrian-bundesliga/2024/wta-women/,"25,000 $",184,https://www.tennisexplorer.com/austrian-bundesliga/2024/wta-women/,200,325,2024-05-11,2024-09-07
+ITF,WTA,2024,Platja D'Aro ITF,08.05.2024,/platja-d-aro-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2024/wta-women/,200,31,2024-05-08,2024-05-12
+ITF,WTA,2024,Nova Gorica ITF,08.05.2024,/nova-gorica-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nova-gorica-itf/2024/wta-women/,200,31,2024-05-08,2024-05-12
+ITF,WTA,2024,Bastad ITF,07.05.2024,/bastad-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bastad-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Kursumlijska Banja 4 ITF,07.05.2024,/kursumlijska-banja-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-4-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Monastir 35 ITF,07.05.2024,/monastir-35-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Fukuoka ITF,06.05.2024,/fukuoka-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/fukuoka-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Luan ITF,06.05.2024,/luan-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/luan-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Prague 2 ITF,06.05.2024,/prague-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-2-itf/2024/wta-women/,200,31,2024-05-08,2024-05-12
+ITF,WTA,2024,Saint-Gaudens ITF,06.05.2024,/saint-gaudens-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2024/wta-women/,200,31,2024-05-08,2024-05-12
+ITF,WTA,2024,Trnava 6 ITF,06.05.2024,/trnava-6-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-6-itf/2024/wta-women/,200,31,2024-05-06,2024-05-12
+ITF,WTA,2024,Zephyrhills ITF,06.05.2024,/zephyrhills-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zephyrhills-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Sopo ITF,06.05.2024,/sopo-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sopo-itf/2024/wta-women/,200,31,2024-05-06,2024-05-11
+ITF,WTA,2024,Antalya 18 ITF,06.05.2024,/antalya-18-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-18-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+ITF,WTA,2024,Bucharest 2 ITF,06.05.2024,/bucharest-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-2-itf/2024/wta-women/,200,31,2024-05-07,2024-05-12
+Other (not in round one),WTA,2024,Swiss Nationalliga A,04.05.2024,/swiss-nationalliga-a/2024/wta-women/,"25,000 $",60,https://www.tennisexplorer.com/swiss-nationalliga-a/2024/wta-women/,200,96,2024-05-04,2024-08-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Bundesliga - women,03.05.2024,/bundesliga-women/2024/wta-women/,"100,000 $",269,https://www.tennisexplorer.com/bundesliga-women/2024/wta-women/,200,503,2024-05-03,2024-07-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Lleida,30.04.2024,/lleida/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/lleida/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Wiesbaden ITF,30.04.2024,/wiesbaden-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Anapoima ITF,30.04.2024,/anapoima-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/anapoima-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Bonita Springs ITF,29.04.2024,/bonita-springs-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Gifu ITF,29.04.2024,/gifu-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/gifu-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Saint-Malo WTA,29.04.2024,/saint-malo-wta/2024/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/saint-malo-wta/2024/wta-women/,200,31,2024-04-29,2024-05-05
+ITF,WTA,2024,Lopota 2 ITF,29.04.2024,/lopota-2-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lopota-2-itf/2024/wta-women/,200,31,2024-04-29,2024-05-04
+ITF,WTA,2024,Boca Raton 3 ITF,29.04.2024,/boca-raton-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-3-itf/2024/wta-women/,200,31,2024-05-01,2024-05-05
+ITF,WTA,2024,Hammamet 7 ITF,29.04.2024,/hammamet-7-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-7-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Nottingham 7 ITF,29.04.2024,/nottingham-7-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-7-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Santa Margherita Di Pula 6 ITF,29.04.2024,/santa-margherita-di-pula-6-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-6-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Yecla ITF,29.04.2024,/yecla-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/yecla-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Antalya 17 ITF,29.04.2024,/antalya-17-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-17-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Kursumlijska Banja 3 ITF,29.04.2024,/kursumlijska-banja-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-3-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Monastir 34 ITF,29.04.2024,/monastir-34-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Osijek ITF,29.04.2024,/osijek-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osijek-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+ITF,WTA,2024,Varberg ITF,29.04.2024,/varberg-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varberg-itf/2024/wta-women/,200,31,2024-04-30,2024-05-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Slovenská extraliga,28.04.2024,/slovenska-extraliga/2024/wta-women/,"100,000 $",66,https://www.tennisexplorer.com/slovenska-extraliga/2024/wta-women/,200,80,2024-04-28,2024-05-04
+ITF,WTA,2024,Kursumlijska Banja 2 ITF,25.04.2024,/kursumlijska-banja-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-2-itf/2024/wta-women/,200,31,2024-04-25,2024-04-28
+ITF,WTA,2024,Charlottesville ITF,23.04.2024,/charlottesville-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Wuning ITF,23.04.2024,/wuning-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/wuning-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Santa Margherita Di Pula 5 ITF,23.04.2024,/santa-margherita-di-pula-5-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-5-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Oeiras 3 ITF,22.04.2024,/oeiras-3-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/oeiras-3-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Tokyo 6 ITF,22.04.2024,/tokyo-6-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tokyo-6-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Lopota ITF,22.04.2024,/lopota-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lopota-itf/2024/wta-women/,200,31,2024-04-22,2024-04-27
+ITF,WTA,2024,Hammamet 6 ITF,22.04.2024,/hammamet-6-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-6-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Mosquera ITF,22.04.2024,/mosquera-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mosquera-itf/2024/wta-women/,200,31,2024-04-22,2024-04-27
+ITF,WTA,2024,Nottingham 6 ITF,22.04.2024,/nottingham-6-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-6-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Antalya 16 ITF,22.04.2024,/antalya-16-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-16-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Monastir 33 ITF,22.04.2024,/monastir-33-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Shymkent 2 ITF,22.04.2024,/shymkent-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-2-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Telde 4 ITF,22.04.2024,/telde-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-4-itf/2024/wta-women/,200,31,2024-04-23,2024-04-28
+ITF,WTA,2024,Chiasso ITF,16.04.2024,/chiasso-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/chiasso-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Antalya 15 ITF,16.04.2024,/antalya-15-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-15-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Kursumlijska Banja ITF,16.04.2024,/kursumlijska-banja-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-itf/2024/wta-women/,200,31,2024-04-16,2024-04-22
+ITF,WTA,2024,Monastir 32 ITF,16.04.2024,/monastir-32-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Shymkent ITF,16.04.2024,/shymkent-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Telde 3 ITF,16.04.2024,/telde-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-3-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+Exhibition/other team,WTA,2024,UTR Pro Tennis Series,16.04.2024,/utr-pro-tennis-series/2024/wta-women/,"10,000 $",68,https://www.tennisexplorer.com/utr-pro-tennis-series/2024/wta-women/,200,253,2024-04-16,2024-09-27
+Other (not in round one),WTA,2024,Oeiras WTA,15.04.2024,/oeiras-wta/2024/wta-women/,"142,608 €",32,https://www.tennisexplorer.com/oeiras-wta/2024/wta-women/,200,31,2024-04-15,2024-04-21
+ITF,WTA,2024,Koper ITF,15.04.2024,/koper-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/koper-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Calvi ITF,15.04.2024,/calvi-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/calvi-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Shenzhen 8 ITF,15.04.2024,/shenzhen-8-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/shenzhen-8-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Hammamet 5 ITF,15.04.2024,/hammamet-5-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-5-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Santa Margherita Di Pula 4 ITF,15.04.2024,/santa-margherita-di-pula-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-4-itf/2024/wta-women/,200,31,2024-04-16,2024-04-21
+ITF,WTA,2024,Shenzhen ITF,10.04.2024,/shenzhen-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/shenzhen-itf/2024/wta-women/,200,31,2024-04-10,2024-04-14
+ITF,WTA,2024,Mount Pleasant ITF,08.04.2024,/mount-pleasant-itf/2024/wta-women/,"100,000 $",0,https://www.tennisexplorer.com/mount-pleasant-itf/2024/wta-women/,200,0,,
+ITF,WTA,2024,Zaragoza ITF,08.04.2024,/zaragoza-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/zaragoza-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Bellinzona ITF,08.04.2024,/bellinzona-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bellinzona-itf/2024/wta-women/,200,31,2024-04-10,2024-04-14
+ITF,WTA,2024,Boca Raton ITF,08.04.2024,/boca-raton-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Bujumbura 2 ITF,08.04.2024,/bujumbura-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bujumbura-2-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Hammamet 4 ITF,08.04.2024,/hammamet-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-4-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Osaka ITF,08.04.2024,/osaka-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/osaka-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Santa Margherita Di Pula 3 ITF,08.04.2024,/santa-margherita-di-pula-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-3-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Sharm El Sheikh 11 ITF,08.04.2024,/sharm-el-sheikh-11-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2024/wta-women/,200,31,2024-04-10,2024-04-14
+ITF,WTA,2024,Antalya 14 ITF,08.04.2024,/antalya-14-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-14-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Monastir 31 ITF,08.04.2024,/monastir-31-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+ITF,WTA,2024,Telde 2 ITF,08.04.2024,/telde-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-2-itf/2024/wta-women/,200,31,2024-04-09,2024-04-14
+Billie Jean King Cup,WTA,2024,Billie Jean King Cup,08.04.2024,/billie-jean-king-cup/2024/wta-women/,-,425,https://www.tennisexplorer.com/billie-jean-king-cup/2024/wta-women/,200,599,2024-04-08,2024-11-30
+ITF,WTA,2024,Jackson ITF,02.04.2024,/jackson-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jackson-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Telde ITF,02.04.2024,/telde-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telde-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,La Bisbal,01.04.2024,/la-bisbal/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/la-bisbal/2024/wta-women/,200,31,2024-04-01,2024-04-07
+ITF,WTA,2024,Florianopolis 5 ITF,01.04.2024,/florianopolis-5-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/florianopolis-5-itf/2024/wta-women/,200,31,2024-04-01,2024-04-06
+ITF,WTA,2024,Split ITF,01.04.2024,/split-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/split-itf/2024/wta-women/,200,31,2024-04-02,2024-04-06
+ITF,WTA,2024,Kashiwa ITF,01.04.2024,/kashiwa-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kashiwa-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Bujumbura ITF,01.04.2024,/bujumbura-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bujumbura-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Hammamet 3 ITF,01.04.2024,/hammamet-3-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-3-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Santa Margherita Di Pula 2 ITF,01.04.2024,/santa-margherita-di-pula-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-2-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Antalya 13 ITF,01.04.2024,/antalya-13-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-13-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Monastir 30 ITF,01.04.2024,/monastir-30-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2024/wta-women/,200,31,2024-04-02,2024-04-07
+ITF,WTA,2024,Sharm El Sheikh 10 ITF,01.04.2024,/sharm-el-sheikh-10-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2024/wta-women/,200,31,2024-04-03,2024-04-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Antalya WTA,26.03.2024,/antalya-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-wta/2024/wta-women/,200,31,2024-03-26,2024-03-31
+ITF,WTA,2024,Sao Paulo 3 ITF,26.03.2024,/sao-paulo-3-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/sao-paulo-3-itf/2024/wta-women/,200,31,2024-03-26,2024-03-31
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,San Luis Potosi WTA,25.03.2024,/san-luis-potosi-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-wta/2024/wta-women/,200,31,2024-03-25,2024-04-01
+ITF,WTA,2024,Croissy-Beaubourg ITF,25.03.2024,/croissy-beaubourg-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/croissy-beaubourg-itf/2024/wta-women/,200,31,2024-03-26,2024-03-30
+ITF,WTA,2024,Kofu ITF,25.03.2024,/kofu-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kofu-itf/2024/wta-women/,200,31,2024-03-27,2024-03-31
+ITF,WTA,2024,Murska Sobota ITF,25.03.2024,/murska-sobota-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/murska-sobota-itf/2024/wta-women/,200,31,2024-03-26,2024-03-31
+ITF,WTA,2024,Santa Margherita Di Pula ITF,25.03.2024,/santa-margherita-di-pula-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-itf/2024/wta-women/,200,31,2024-03-26,2024-03-31
+ITF,WTA,2024,Terrassa ITF,25.03.2024,/terrassa-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/terrassa-itf/2024/wta-women/,200,31,2024-03-25,2024-03-30
+ITF,WTA,2024,Antalya 12 ITF,25.03.2024,/antalya-12-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-12-itf/2024/wta-women/,200,31,2024-03-26,2024-03-31
+ITF,WTA,2024,Monastir 29 ITF,25.03.2024,/monastir-29-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2024/wta-women/,200,31,2024-03-26,2024-03-31
+ITF,WTA,2024,Sharm El Sheikh 9 ITF,25.03.2024,/sharm-el-sheikh-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2024/wta-women/,200,31,2024-03-27,2024-03-31
+ITF,WTA,2024,Alaminos-Larnaca 2 ITF,19.03.2024,/alaminos-larnaca-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-2-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Monastir 28 ITF,19.03.2024,/monastir-28-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Maribor ITF,18.03.2024,/maribor-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/maribor-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Swan Hill ITF,18.03.2024,/swan-hill-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/swan-hill-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Antalya 11 ITF,18.03.2024,/antalya-11-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-11-itf/2024/wta-women/,200,31,2024-03-20,2024-03-24
+ITF,WTA,2024,Heraklion 3 ITF,18.03.2024,/heraklion-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-3-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Hinode ITF,18.03.2024,/hinode-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hinode-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Le Havre ITF,18.03.2024,/le-havre-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Sabadell ITF,18.03.2024,/sabadell-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sabadell-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Sao Paulo ITF,18.03.2024,/sao-paulo-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-paulo-itf/2024/wta-women/,200,31,2024-03-19,2024-03-24
+ITF,WTA,2024,Sharm El Sheikh 8 ITF,18.03.2024,/sharm-el-sheikh-8-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2024/wta-women/,200,31,2024-03-20,2024-03-24
+ITF,WTA,2024,Sao Paulo 2 ITF,12.03.2024,/sao-paulo-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-paulo-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Charleston 2,11.03.2024,/charleston-2/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/charleston-2/2024/wta-women/,200,31,2024-03-11,2024-03-16
+ITF,WTA,2024,Ricany 2 ITF,11.03.2024,/ricany-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/ricany-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Alaminos-Larnaca ITF,11.03.2024,/alaminos-larnaca-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Indore 2 ITF,11.03.2024,/indore-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/indore-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Mildura ITF,11.03.2024,/mildura-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mildura-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Santo Domingo 6 ITF,11.03.2024,/santo-domingo-6-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-6-itf/2024/wta-women/,200,47,2024-03-11,2024-03-17
+ITF,WTA,2024,Solarino ITF,11.03.2024,/solarino-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Antalya 10 ITF,11.03.2024,/antalya-10-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-10-itf/2024/wta-women/,200,31,2024-03-13,2024-03-17
+ITF,WTA,2024,Brossard 2 ITF,11.03.2024,/brossard-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brossard-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Gonesse ITF,11.03.2024,/gonesse-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Heraklion 2 ITF,11.03.2024,/heraklion-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Karaganda 2 ITF,11.03.2024,/karaganda-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/karaganda-2-itf/2024/wta-women/,200,31,2024-03-12,2024-03-17
+ITF,WTA,2024,Monastir 27 ITF,11.03.2024,/monastir-27-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2024/wta-women/,200,31,2024-03-13,2024-03-17
+ITF,WTA,2024,Sharm El Sheikh 7 ITF,11.03.2024,/sharm-el-sheikh-7-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2024/wta-women/,200,31,2024-03-13,2024-03-17
+ITF,WTA,2024,Trnava 2 ITF,05.03.2024,/trnava-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-2-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+Exhibition/other team,WTA,2024,UTR Pro Tennis Series 5,05.03.2024,/utr-pro-tennis-series-5/2024/wta-women/,"25,000 $",182,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2024/wta-women/,200,644,2024-03-05,2024-12-15
+ITF,WTA,2024,Brossard ITF,05.03.2024,/brossard-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brossard-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Nagpur ITF,04.03.2024,/nagpur-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nagpur-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Santo Domingo 5 ITF,04.03.2024,/santo-domingo-5-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-5-itf/2024/wta-women/,200,47,2024-03-04,2024-03-10
+ITF,WTA,2024,Solarino 5 ITF,04.03.2024,/solarino-5-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solarino-5-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Antalya 9 ITF,04.03.2024,/antalya-9-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-9-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Cordoba 2 ITF,04.03.2024,/cordoba-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cordoba-2-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Heraklion ITF,04.03.2024,/heraklion-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Karaganda ITF,04.03.2024,/karaganda-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/karaganda-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Kuala Lumpur ITF,04.03.2024,/kuala-lumpur-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kuala-lumpur-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Monastir 26 ITF,04.03.2024,/monastir-26-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2024/wta-women/,200,31,2024-03-05,2024-03-10
+ITF,WTA,2024,Sharm El Sheikh 6 ITF,04.03.2024,/sharm-el-sheikh-6-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2024/wta-women/,200,31,2024-03-06,2024-03-10
+Exhibition/other team,WTA,2024,UTR Pro Match Series,01.03.2024,/utr-pro-match-series/2024/wta-women/,"10,000 $",353,https://www.tennisexplorer.com/utr-pro-match-series/2024/wta-women/,200,1104,2024-03-01,2025-01-13
+Exhibition/other team,WTA,2024,UTR Pro Match Series 2,01.03.2024,/utr-pro-match-series-2/2024/wta-women/,"10,000 $",37,https://www.tennisexplorer.com/utr-pro-match-series-2/2024/wta-women/,200,71,2024-03-01,2024-12-01
+ITF,WTA,2024,Trnava ITF,27.02.2024,/trnava-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/trnava-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Manacor 3 ITF,27.02.2024,/manacor-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Tucuman ITF,27.02.2024,/tucuman-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tucuman-itf/2024/wta-women/,200,30,2024-02-27,2024-03-02
+ITF,WTA,2024,Macon ITF,26.02.2024,/macon-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/macon-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Pretoria 6 ITF,26.02.2024,/pretoria-6-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pretoria-6-itf/2024/wta-women/,200,31,2024-02-27,2024-03-02
+ITF,WTA,2024,Gurugram ITF,26.02.2024,/gurugram-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/gurugram-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Helsinki ITF,26.02.2024,/helsinki-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/helsinki-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Spring ITF,26.02.2024,/spring-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/spring-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Traralgon 4 ITF,26.02.2024,/traralgon-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/traralgon-4-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Antalya 8 ITF,26.02.2024,/antalya-8-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2024/wta-women/,200,31,2024-02-28,2024-03-03
+ITF,WTA,2024,Ipoh Perak ITF,26.02.2024,/ipoh-perak-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ipoh-perak-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Monastir 25 ITF,26.02.2024,/monastir-25-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Nakhon Si Thammarat 3 ITF,26.02.2024,/nakhon-si-thammarat-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-3-itf/2024/wta-women/,200,31,2024-02-27,2024-03-03
+ITF,WTA,2024,Sharm El Sheikh 5 ITF,26.02.2024,/sharm-el-sheikh-5-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2024/wta-women/,200,31,2024-02-28,2024-03-03
+ITF,WTA,2024,Monastir 24 ITF,20.02.2024,/monastir-24-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Puerto Vallarta,19.02.2024,/puerto-vallarta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/puerto-vallarta/2024/wta-women/,200,31,2024-02-19,2024-02-26
+ITF,WTA,2024,Porto 6 ITF,19.02.2024,/porto-6-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-6-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Mexico City ITF,19.02.2024,/mexico-city-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/mexico-city-itf/2024/wta-women/,200,31,2024-02-20,2024-02-24
+ITF,WTA,2024,Pretoria ITF,19.02.2024,/pretoria-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pretoria-itf/2024/wta-women/,200,31,2024-02-20,2024-02-24
+ITF,WTA,2024,Antalya 7 ITF,19.02.2024,/antalya-7-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Hammamet 2 ITF,19.02.2024,/hammamet-2-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-2-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Traralgon ITF,19.02.2024,/traralgon-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/traralgon-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Manacor 2 ITF,19.02.2024,/manacor-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Nakhon Si Thammarat 2 ITF,19.02.2024,/nakhon-si-thammarat-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-2-itf/2024/wta-women/,200,31,2024-02-20,2024-02-25
+ITF,WTA,2024,Sharm El Sheikh 4 ITF,19.02.2024,/sharm-el-sheikh-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2024/wta-women/,200,31,2024-02-21,2024-02-25
+ITF,WTA,2024,Antalya 6 ITF,15.02.2024,/antalya-6-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2024/wta-women/,200,31,2024-02-15,2024-02-18
+ITF,WTA,2024,Altenkirchen ITF,12.02.2024,/altenkirchen-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Morelia ITF,12.02.2024,/morelia-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/morelia-itf/2024/wta-women/,200,31,2024-02-13,2024-02-17
+ITF,WTA,2024,Roehampton 3 ITF,12.02.2024,/roehampton-3-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/roehampton-3-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Hammamet ITF,12.02.2024,/hammamet-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hammamet-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Nakhon Si Thammarat ITF,12.02.2024,/nakhon-si-thammarat-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nakhon-si-thammarat-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Manacor ITF,12.02.2024,/manacor-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Monastir 23 ITF,12.02.2024,/monastir-23-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2024/wta-women/,200,31,2024-02-13,2024-02-18
+ITF,WTA,2024,Sharm El Sheikh 3 ITF,12.02.2024,/sharm-el-sheikh-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2024/wta-women/,200,31,2024-02-14,2024-02-18
+ITF,WTA,2024,Irapuato ITF,06.02.2024,/irapuato-itf/2024/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/irapuato-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+ITF,WTA,2024,Burnie 2 ITF,06.02.2024,/burnie-2-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/burnie-2-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+ITF,WTA,2024,Wesley Chapel ITF,06.02.2024,/wesley-chapel-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/wesley-chapel-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2024,Mumbai WTA,05.02.2024,/mumbai-wta/2024/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/mumbai-wta/2024/wta-women/,200,31,2024-02-05,2024-02-11
+ITF,WTA,2024,Grenoble ITF,05.02.2024,/grenoble-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grenoble-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+ITF,WTA,2024,Edgbaston ITF,05.02.2024,/edgbaston-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/edgbaston-itf/2024/wta-women/,200,31,2024-02-06,2024-02-10
+ITF,WTA,2024,Antalya 5 ITF,05.02.2024,/antalya-5-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+ITF,WTA,2024,Monastir 22 ITF,05.02.2024,/monastir-22-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2024/wta-women/,200,31,2024-02-06,2024-02-11
+ITF,WTA,2024,Sharm El Sheikh 2 ITF,05.02.2024,/sharm-el-sheikh-2-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2024/wta-women/,200,31,2024-02-07,2024-02-11
+ITF,WTA,2024,Rome (USA) ITF,30.01.2024,/rome-usa-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-usa-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Indore ITF,30.01.2024,/indore-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/indore-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Andrezieux-Boutheon ITF,29.01.2024,/andrezieux-boutheon-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Burnie ITF,29.01.2024,/burnie-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/burnie-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Porto 5 ITF,29.01.2024,/porto-5-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/porto-5-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Sharm El Sheikh ITF,29.01.2024,/sharm-el-sheikh-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2024/wta-women/,200,31,2024-01-31,2024-02-04
+ITF,WTA,2024,Antalya 4 ITF,29.01.2024,/antalya-4-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Monastir 21 ITF,29.01.2024,/monastir-21-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2024/wta-women/,200,31,2024-01-30,2024-02-04
+ITF,WTA,2024,Porto 4 ITF,23.01.2024,/porto-4-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-4-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Vero Beach ITF,23.01.2024,/vero-beach-itf/2024/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vero-beach-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Pune ITF,23.01.2024,/pune-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pune-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Buenos Aires 2 ITF,22.01.2024,/buenos-aires-2-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/buenos-aires-2-itf/2024/wta-women/,200,47,2024-01-22,2024-01-28
+ITF,WTA,2024,Gosier ITF,22.01.2024,/gosier-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/gosier-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Monastir 20 ITF,22.01.2024,/monastir-20-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-20-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Antalya 3 ITF,22.01.2024,/antalya-3-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2024/wta-women/,200,31,2024-01-23,2024-01-28
+ITF,WTA,2024,Bangalore ITF,16.01.2024,/bangalore-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bangalore-itf/2024/wta-women/,200,31,2024-01-16,2024-01-21
+ITF,WTA,2024,Naples 5 ITF,16.01.2024,/naples-5-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-5-itf/2024/wta-women/,200,31,2024-01-16,2024-01-21
+ITF,WTA,2024,Petit Bourge ITF,16.01.2024,/petit-bourge-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/petit-bourge-itf/2024/wta-women/,200,31,2024-01-16,2024-01-21
+ITF,WTA,2024,Antalya 2 ITF,15.01.2024,/antalya-2-itf/2024/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/antalya-2-itf/2024/wta-women/,200,47,2024-01-15,2024-01-22
+ITF,WTA,2024,Boca Raton 2 ITF,15.01.2024,/boca-raton-2-itf/2024/wta-women/,"25,000 $",0,https://www.tennisexplorer.com/boca-raton-2-itf/2024/wta-women/,200,0,,
+ITF,WTA,2024,Buenos Aires ITF,15.01.2024,/buenos-aires-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/buenos-aires-itf/2024/wta-women/,200,47,2024-01-15,2024-01-21
+ITF,WTA,2024,Monastir 19 ITF,15.01.2024,/monastir-19-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-19-itf/2024/wta-women/,200,31,2024-01-16,2024-01-21
+ITF,WTA,2024,Sunderland ITF,15.01.2024,/sunderland-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sunderland-itf/2024/wta-women/,200,31,2024-01-16,2024-01-21
+Other (not in round one),WTA,2024,Kooyong - exh.,11.01.2024,/kooyong-exh/2024/wta-women/,"100,000 $",4,https://www.tennisexplorer.com/kooyong-exh/2024/wta-women/,200,2,2024-01-11,2024-01-12
+ITF,WTA,2024,Fort-de-France ITF,09.01.2024,/fort-de-france-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fort-de-france-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Monastir 18 ITF,09.01.2024,/monastir-18-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Nonthaburi 12 ITF,08.01.2024,/nonthaburi-12-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nonthaburi-12-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Antalya ITF,08.01.2024,/antalya-itf/2024/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/antalya-itf/2024/wta-women/,200,47,2024-01-08,2024-01-14
+ITF,WTA,2024,Loughborough ITF,08.01.2024,/loughborough-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loughborough-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Naples 4 ITF,08.01.2024,/naples-4-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-4-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Esch/Alzette ITF,08.01.2024,/esch-alzette-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/esch-alzette-itf/2024/wta-women/,200,31,2024-01-09,2024-01-14
+ITF,WTA,2024,Nonthaburi 10 ITF,02.01.2024,/nonthaburi-10-itf/2024/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nonthaburi-10-itf/2024/wta-women/,200,31,2024-01-02,2024-01-07
+ITF,WTA,2024,Arcadia ITF,02.01.2024,/arcadia-itf/2024/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/arcadia-itf/2024/wta-women/,200,31,2024-01-02,2024-01-07
+ITF,WTA,2024,Monastir 17 ITF,02.01.2024,/monastir-17-itf/2024/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2024/wta-women/,200,31,2024-01-02,2024-01-07
+Other (not in round one),WTA,2024,Canberra WTA,01.01.2024,/canberra-wta/2024/wta-women/,"164,000 $",32,https://www.tennisexplorer.com/canberra-wta/2024/wta-women/,200,31,2024-01-01,2024-01-06
+United Cup,WTA,2024,United Cup,29.12.2023,/united-cup/2024/wta-women/,"15,000,000 $",19,https://www.tennisexplorer.com/united-cup/2024/wta-women/,200,25,2023-12-29,2024-01-07

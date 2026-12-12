@@ -1,0 +1,134 @@
+stat_key,column_name,id,stat_name,property_name,description,category,category_num,unit_type,format
+thirdDownsConversionsPercentage,third_downs_conversions_percentage,263,3D %,thirdDownsConversionsPercentage,Third down conversion rate.,,0,,1
+thirdDownsConversions,third_downs_conversions,262,3D Con,thirdDownsConversions,Third down conversions.,,0,,1
+thirdDownsAttempted,third_downs_attempted,261,3D Att,thirdDownsAttempted,Third down attempts.,,0,,1
+secondDownsConversionsPercentageRank,second_downs_conversions_percentage_rank,251,2D % Rank,secondDownPctRank,Team league-wide ranking of secondDownsConversionsPercentage,,0,,1
+secondDownsConversionsPercentage,second_downs_conversions_percentage,250,2D %,secondDownPct,Second down conversion rate.,,0,,1
+passingYardsPerGameRank,passing_yards_per_game_rank,238,Pass Yds/Gm Rnk,passingYardsPerGameRank,Team league-wide ranking of passingYardsPerGame,,0,,1
+passingYardsPerGame,passing_yards_per_game,237,Pass Yds/Gm,passingYardsPerGame,Average passing yards per game.,,0,,1
+rushingYardsPerGameRank,rushing_yards_per_game_rank,236,Rsh Yds/Gm Rnk,rushingYardsPerGameRank,Team league-wide ranking of rusingYardsPerGame,,0,,1
+rushingYardsPerGame,rushing_yards_per_game,235,Rsh Yds/Gm,rushingYardsPerGame,Average rushing yards per game.,,0,,1
+yardsPerPlay,yards_per_play,234,Yds/Play,yardsPerPlay,Average yards gained per offensive play.,,0,,1
+plays,plays,233,Plays,offensivePlays,Total offensive plays run.,,0,,1
+yardsPerGameRank,yards_per_game_rank,232,Yds/Gm Rnk,yardsPerGameRank,Team league-wide ranking of yardsPerGame,,0,,1
+yardsPerGame,yards_per_game,231,Yds/Gm,yardsPerGame,Average net yards per game.,,0,,1
+offenseYards,offense_yards,230,Net Yds,netYards,Total net offensive yards.,,0,,1
+convertTwoMade,convert_two_made,229,C2 Md,convertTwoMade,Successful two point converts.,,0,,1
+pointsPerGameRank,points_per_game_rank,223,Pts/Gm Rnk,pointsPerGameRank,Team league-wide ranking of pointsPerGame,,0,,1
+pointsPerGame,points_per_game,222,Pts/Gm,pointsPerGame,Average points scored per game.,,0,,1
+safeties,safeties,221,Safeties,safeties,Safeties scored.,,0,,1
+secondDownsConversionsPercentageAllowedRank,second_downs_conversions_percentage_allowed_rank,216,2D % Rank,secondDownPctRankAllowed,Team league-wide ranking of secondDownsConversionsPercentage allowed,,0,,1
+secondDownsConversionsPercentageAllowed,second_downs_conversions_percentage_allowed,215,2D %,secondDownPct,Opponent second down conversion rate.,,0,,1
+rushingYardsLongestAllowed,rushing_yards_longest_allowed,211,Lng,longestRush,Longest opponent rushing play.,,0,,1
+rushesTwentyPlusYardsAllowed,rushes_twenty_plus_yards_allowed,210,20+,rushes20Plus,Rushes allowing 20 or more yards.,,0,,1
+rushesTenPlusYardsAllowed,rushes_ten_plus_yards_allowed,209,10+,rushes10Plus,Rushes allowing 10 or more yards.,,0,,1
+rushingYardsAverageAllowed,rushing_yards_average_allowed,208,Avg,yardsPerRush,Average yards allowed per rushing attempt.,,0,,1
+rushesAllowed,rushes_allowed,207,Att,rushAttempts,Number of opponent rushing attempts.,,0,,1
+sacksAllowed,sacks_allowed,202,Sck,sacks,Times the opposing QB was sacked.,,0,,1
+receptionsSecondDownForFirstDownAllowed,receptions_second_down_for_first_down_allowed,199,2D Con,twoPointConversions,Successful 2nd down conversion receptions.,,0,,1
+yardsAfterCatchAllowed,yards_after_catch_allowed,198,YAC,yardsAfterCatch,Yards allowed after the catch.,,0,,1
+passesSucceededYardsLongestAllowed,passes_succeeded_yards_longest_allowed,197,Lng,longestPass,Longest completed pass allowed.,,0,,1
+passesSucceededThirtyPlusYardsAllowed,passes_succeeded_thirty_plus_yards_allowed,196,30+,passes30Plus,Passes allowing 30 or more yards.,,0,,1
+passesRatingAllowed,passes_rating_allowed,194,Rate,efficiencyRating,Opponent quarterback efficiency rating.,,0,,1
+interceptionsReturnsAllowed,interceptions_returns_allowed,193,INT,interceptions,Total defensive interceptions.,,0,,1
+passesAttemptedYardsAverageAllowed,passes_attempted_yards_average_allowed,192,Yds/Att,yardsPerAttempt,Average yards allowed per pass attempt.,,0,,1
+passesSucceededPercentageAllowed,passes_succeeded_percentage_allowed,190,Cmp %,completionPct,Completion percentage by the opponent.,,0,,1
+passesSucceededAllowed,passes_succeeded_allowed,189,Cmp,completions,Total opponent completed passes.,,0,,1
+passesAttemptedAllowed,passes_attempted_allowed,188,Att,passAttempts,Total opponent pass attempts.,,0,,1
+passingYardsPerGameAllowedRank,passing_yards_per_game_allowed_rank,182,Pass Yds/Gm Rnk,passingYardsPerGameAllowedRank,Team league-wide ranking of passingYardsPerGame,,0,,1
+passingYardsPerGameAllowed,passing_yards_per_game_allowed,181,Pass Yds/Gm,passingYardsPerGame,Average passing yards allowed per game.,,0,,1
+passesSucceededYardsAllowed,passes_succeeded_yards_allowed,180,Pass Yds,passingYards,Total passing yards allowed.,,0,,1
+rushingYardsAllowed,rushing_yards_allowed,179,Rsh Yds,rushYards,Total rushing yards allowed.,,0,,1
+yardsPerPlayAllowed,yards_per_play_allowed,178,Yds/Play,yardsPerPlay,Average yards allowed per offensive play.,,0,,1
+yardsPerGameAllowedRank,yards_per_game_allowed_rank,176,Yds/Gm Rnk,yardsPerGameRank,Team league-wide ranking of yardsPerGame,,0,,1
+yardsPerGameAllowed,yards_per_game_allowed,175,Yds/Gm,yardsPerGame,Average net yards allowed per game.,,0,,1
+offenseYardsAllowed,offense_yards_allowed,174,Net Yds,netYardsAllowed,Total net offensive yards allowed.,,0,,1
+safetiesAllowed,safeties_allowed,173,Safeties,safeties,Safeties conceded.,,0,,1
+singlesAllowed,singles_allowed,172,Singles,singles,Single points allowed.,,0,,1
+convertTwoMadeAllowed,convert_two_made_allowed,171,C2 Md,convertTwoMade,Successful two point converts allowed.,,0,,1
+fieldGoalsSucceededAllowed,field_goals_succeeded_allowed,170,FG,fieldGoalsMade,Total field goals allowed,,0,,1
+touchdownsAllowed,touchdowns_allowed,169,Tot TD,totalTouchdowns,Total touchdowns allowed from all phases.,,0,,1
+touchdownsPassesAllowed,touchdowns_passes_allowed,166,TD,passingTouchdowns,Passing touchdowns allowed.,,0,,1
+touchdownsRushingAllowed,touchdowns_rushing_allowed,165,TD,rushTouchdowns,Rushing touchdowns allowed.,,0,,1
+pointsPerGameAllowedRank,points_per_game_allowed_rank,161,Pts/Gm Rnk,pointsPerGameRank,Team league-wide ranking of pointsPerGame,,0,,1
+pointsPerGameAllowed,points_per_game_allowed,160,Pts/Gm,pointsPerGame,Average points allowed per game.,,0,,1
+pointsAllowed,points_allowed,159,Pts,totalPoints,Total points allowed.,,0,,1
+interceptions,interceptions,158,INT,interceptions,Interceptions made.,,0,,1
+rushYardsPerGame,rush_yards_per_game,157,Rsh Yds/Gm,,Average rushing yards per game.,,0,,1
+secondDownsOneToThreeYardsAttemptedAllowed,second_downs_one_to_three_yards_attempted_allowed,145,2D 0-3 Yds Att,,Opponent second down attempts with 0 to 3 yards to go.,,0,,1
+rushingYardsPerGameAllowed,rushing_yards_per_game_allowed,138,Rsh Yds/Gm,,Average rushing yards allowed per game.,,0,,1
+points,points,132,Pts.,points,Total points scored.,Scoring,14,count,1
+touchdownsFieldGoalsReturns,touchdowns_field_goals_returns,122,TD,fgMissReturnTouchdowns,Touchdowns scored on missed field goal returns.,FG Miss Returns,12,count,1
+fieldGoalsMissedReturnsYardsLongest,field_goals_missed_returns_yards_longest,121,Lng,fgMissReturnLong,Longest missed field goal return.,FG Miss Returns,12,yard,1
+fieldGoalsMissedReturnsYards,field_goals_missed_returns_yards,120,Yds,fgMissReturnYards,Total yards gained on missed field goal returns.,FG Miss Returns,12,yard,1
+fieldGoalsMissedReturns,field_goals_missed_returns,119,Ret,fgMissReturns,Total returns of missed field goals.,FG Miss Returns,12,count,1
+touchdownsKickoffsReturns,touchdowns_kickoffs_returns,117,TD,kickoffReturnTouchdowns,Touchdowns scored on kickoff returns.,Kickoff Returns,11,count,1
+kickoffsReturnsYardsLongest,kickoffs_returns_yards_longest,116,Lng,kickoffReturnLong,Longest kickoff return.,Kickoff Returns,11,yard,1
+kickoffsReturnsYardsAverage,kickoffs_returns_yards_average,115,Avg,kickoffReturnAvg,Average yards per kickoff return.,Kickoff Returns,11,yard,1
+kickoffsReturnsYards,kickoffs_returns_yards,114,Yds,kickoffReturnYards,Total yards gained on kickoff returns.,Kickoff Returns,11,yard,1
+kickoffsReturns,kickoffs_returns,113,Ret,kickoffReturns,Total kickoff returns.,Kickoff Returns,11,count,1
+touchdownsPuntingReturns,touchdowns_punting_returns,111,TD,puntReturnTouchdowns,Touchdowns scored on punt returns.,Punt Returns,10,count,1
+puntingReturnsYardsLongest,punting_returns_yards_longest,110,Lng,puntReturnLong,Longest punt return.,Punt Returns,10,yard,1
+puntingReturnsYardsAverage,punting_returns_yards_average,109,Avg,puntReturnAvg,Average yards per punt return.,Punt Returns,10,yard,1
+puntingReturnsYards,punting_returns_yards,108,Yds,puntReturnYards,Total yards gained on punt returns.,Punt Returns,10,yard,1
+puntsReturns,punts_returns,107,Ret,puntReturns,Total punt returns.,Punt Returns,10,yard,1
+kickoffsYardsLongest,kickoffs_yards_longest,105,Lng,kickoffLong,Longest kickoff.,Kickoffs,9,yard,1
+kickoffsYardsAverage,kickoffs_yards_average,104,Avg,kickoffAvg,Average yards per kickoff.,Kickoffs,9,yard,1
+kickoffsYards,kickoffs_yards,103,Yds,kickoffYards,Total yards on all kickoffs.,Kickoffs,9,yard,1
+kickoffs,kickoffs,102,KO,kickoffs,Total kickoffs.,Kickoffs,9,count,1
+puntingInsideTen,punting_inside_ten,99,IN 10,inside10,Punts downed inside the 10 yard line.,Punting,8,count,1
+puntingYardsNetAverage,punting_yards_net_average,98,Net Avg,netPuntAvg,Average net yards per punt.,Punting,8,yard,1
+puntingYardsNet,punting_yards_net,97,Net Yds,netPuntYards,Punting yards minus opponent return yards and singles.,Punting,8,yard,1
+puntingYardsGrossAverage,punting_yards_gross_average,96,Avg,puntAvg,Average gross yards per punt.,Punting,8,yard,1
+puntingYardsLongest,punting_yards_longest,95,Lng,puntLong,Longest punt.,Punting,8,yard,1
+puntingYards,punting_yards,94,Yds,puntYards,Gross yards on punts.,Punting,8,yard,1
+punts,punts,93,Punts,punts,Total punts attempted.,Punting,8,count,1
+convertOnePct,convert_one_pct,92,C-1 Pct,convertOnePct,One point convert success rate.,Field Goals,7,percent,1
+extraPointsSucceeded,extra_points_succeeded,91,C-1 Md,convertOneMade,One point convert makes.,Field Goals,7,count,1
+extraPointsAttempted,extra_points_attempted,90,C-1 Att,convertOneAttempts,One point convert attempts.,Field Goals,7,count,1
+fieldGoalsSucceededYardsLongest,field_goals_succeeded_yards_longest,79,Lng,fieldGoalLong,Longest made field goal.,Field Goals,7,count,1
+fieldGoalsSucceededPercentage,field_goals_succeeded_percentage,78,Pct,fieldGoalPct,Field goal success percentage.,Field Goals,7,percent,1
+fieldGoalsSucceeded,field_goals_succeeded,77,Md,fieldGoalsMade,Total field goals made.,Field Goals,7,count,1
+fieldGoalsAttempted,field_goals_attempted,76,Att,fieldGoalAttempts,Total field goal attempts.,Field Goals,7,count,1
+touchdownsFumblesReturn,touchdowns_fumbles_return,70,TD ,fumbleReturnTouchdowns,Touchdowns scored on fumble returns.,Defence,6,count,1
+fumblesReturnsYardsLongest,fumbles_returns_yards_longest,69,Lng,fumbleReturnLong,Longest fumble return.,Defence,6,count,1
+fumblesReturnsYards,fumbles_returns_yards,68,Yds,fumbleReturnYards,Yards gained returning recovered fumbles.,Defence,6,yard,1
+fumblesRecoveriesFromOpponents,fumbles_recoveries_from_opponents,67,FR,fumbleRecoveries,Fumbles recovered.,Defence,6,count,1
+touchdownsInterceptionsReturns,touchdowns_interceptions_returns,66,TD ,interceptionReturnTouchdowns,Touchdowns scored on interception returns.,Defence,6,count,1
+interceptionsReturnsYardsLongest,interceptions_returns_yards_longest,65,Lng,interceptionReturnLong,Longest interception return.,Defence,6,count,1
+interceptionsReturnsYards,interceptions_returns_yards,64,Yds,interceptionReturnYards,Total yards gained on interception returns.,Defence,6,yard,1
+interceptionsReturns,interceptions_returns,63,INT,interceptions,Interceptions made.,Defence,6,count,1
+passesDefended,passes_defended,62,PKD,passesDefended,Passes broken up or knocked down.,Defence,6,count,1
+fumblesForced,fumbles_forced,61,FF,forcedFumbles,Fumbles caused by the defender.,Defence,6,count,1
+sacks,sacks,60,Sck,sacks,Quarterback sacks earned by the defence.,Defence,6,count,1
+tacklesForLoss,tackles_for_loss,59,TFL,tacklesForLoss,Tackles that result in a loss of yards.,Defence,6,count,1
+tackles,tackles,58,Tot Tkl,totalTackles,Combined defensive and special teams tackles.,Defence,6,count,1
+tacklesSpecialTeam,tackles_special_team,57,ST Tkl,specialTeamsTackles,Tackles made on special teams plays.,Defence,6,count,1
+tacklesSolo,tackles_solo,56,Def Tkl,defensiveTackles,Solo defensive tackles.,Defence,6,count,1
+passesTargetedAt,passes_targeted_at,39,Tgts,targets,Times the receiver was targeted.,Receiving,3,count,1
+receptionsSecondDownForFirstDown,receptions_second_down_for_first_down,38,2D Con,twoPointConversions,Successful 2nd down conversion receptions.,Receiving,3,count,1
+yardsAfterCatch,yards_after_catch,37,YAC,yardsAfterCatch,Yards gained after securing the catch.,Receiving,3,count,1
+receptionsYardsAverage,receptions_yards_average,36,Yds/Rec,yardsPerReception,Average yards per catch.,Receiving,3,yard,1
+receptionsYardsLongest,receptions_yards_longest,35,Lng,longestReception,Longest catch.,Receiving,3,count,1
+receptionsThirtyPlusYards,receptions_thirty_plus_yards,34,30+,receptions30Plus,Receptions gaining 30 or more yards.,Receiving,3,count,1
+touchdownsReceptions,touchdowns_receptions,33,TD ,receivingTouchdowns,Touchdowns scored on receptions.,Receiving,3,count,1
+receptionsYards,receptions_yards,32,Yds,receivingYards,Total yards gained on receptions.,Receiving,3,count,1
+receptions,receptions,31,Rec,receptions,Total completed catches.,Receiving,3,count,1
+rushingYardsLongest,rushing_yards_longest,26,Lng,longestRush,Longest rushing play.,Rushing,2,count,1
+rushesTwentyPlusYards,rushes_twenty_plus_yards,25,20+,rushes20Plus,Rushes gaining 20 or more yards.,Rushing,2,count,1
+rushesTenPlusYards,rushes_ten_plus_yards,24,10+,rushes10Plus,Rushes gaining 10 or more yards.,Rushing,2,count,1
+touchdownsRushing,touchdowns_rushing,23,TD,rushTouchdowns,Rushing touchdowns scored.,Rushing,2,count,1
+rushingYardsAverage,rushing_yards_average,22,Avg,yardsPerRush,Average yards per rushing attempt.,Rushing,2,yard,1
+rushes,rushes,21,Att,rushAttempts,Number of rushing attempts.,Rushing,2,count,1
+rushingYards,rushing_yards,20,Yds,rushYards,Total rushing yards gained.,Rushing,2,yard,1
+passesSacked,passes_sacked,15,Sck,sacks,Times the QB was sacked.,Passing,1,count,1
+passesSucceededYardsLongest,passes_succeeded_yards_longest,12,Lng,longestPass,Longest completed pass.,Passing,1,count,1
+passesSucceededThirtyPlusYards,passes_succeeded_thirty_plus_yards,11,30+,passes30Plus,Number of passes gaining 30 or more yards.,Passing,1,count,1
+passesRating,passes_rating,9,Rate,efficiency,Quarterback efficiency rating.,Passing,1,count,1
+passesIntercepted,passes_intercepted,8,INT,interceptions,Interceptions thrown.,Passing,1,count,1
+touchdownsPasses,touchdowns_passes,7,TD,touchdowns,Touchdowns thrown.,Passing,1,count,1
+passesAttemptedYardsAverage,passes_attempted_yards_average,6,Yds/Att,yardsPerAttempt,Average yards per pass attempt.,Passing,1,yard,1
+passesSucceededPercentage,passes_succeeded_percentage,4,Cmp %,completionPercentage,Completion percentage of pass attempts.,Passing,1,percent,1
+passesSucceeded,passes_succeeded,3,Cmp,completions,Number of completed passes.,Passing,1,count,1
+passesAttempted,passes_attempted,2,Att,passAttemps,Number of pass attempts.,Passing,1,count,1
+passesSucceededYards,passes_succeeded_yards,1,Yds,passYards,Total yards gained on completed passes.,Passing,1,yard,1

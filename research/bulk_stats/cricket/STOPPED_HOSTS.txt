@@ -1,0 +1,2 @@
+en.wikipedia.org
+cricmetric.com | 2026-12-12 | challenge/CAPTCHA page (HTTP 200) at https://cricmetric.com/ (cricket); no retry, no bypass

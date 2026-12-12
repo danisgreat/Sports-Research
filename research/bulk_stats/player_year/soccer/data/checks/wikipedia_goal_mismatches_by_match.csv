@@ -1,0 +1,28 @@
+source,match_key,competition,season_label,date,calendar_year,home_team,away_team,home_score,away_score,player_goals_home,player_goals_away,own_goals_by_home_players,own_goals_by_away_players,home_from_players,away_from_players,score_known,events_available,equal_with_og,equal_goals_only
+wikipedia,NED-ED-2025-26-wiki-2025–26-13,NED-ED,2025-26,2026-05-20,2026,Willem II,Volendam,,,1.0,2.0,0.0,0.0,1.0,2.0,False,True,False,False
+wikipedia,NED-ED-2025-26-wiki-2025–26-14,NED-ED,2025-26,2026-05-23,2026,Volendam,Willem II,,,1.0,2.0,0.0,0.0,1.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-18,UEFA-CL,2026-27,2026-10-13,2026,Lens,Sporting CP,,,0.0,2.0,0.0,0.0,0.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-19,UEFA-CL,2026-27,2026-10-13,2026,Sabah,Slavia Prague,,,2.0,0.0,0.0,0.0,2.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-20,UEFA-CL,2026-27,2026-10-13,2026,Arsenal,Lille,,,3.0,0.0,0.0,0.0,3.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-21,UEFA-CL,2026-27,2026-10-13,2026,Atlético Madrid,Manchester United,,,2.0,0.0,0.0,0.0,2.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-22,UEFA-CL,2026-27,2026-10-13,2026,Inter Milan,Club Brugge,,,3.0,4.0,0.0,0.0,3.0,4.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-23,UEFA-CL,2026-27,2026-10-13,2026,Galatasaray,Barcelona,,,1.0,4.0,0.0,0.0,1.0,4.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-24,UEFA-CL,2026-27,2026-10-13,2026,RB Leipzig,PSV Eindhoven,,,1.0,0.0,0.0,0.0,1.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-25,UEFA-CL,2026-27,2026-10-13,2026,Viking,Bayern Munich,,,3.0,3.0,0.0,0.0,3.0,3.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-26,UEFA-CL,2026-27,2026-10-13,2026,Villarreal,Napoli,,,3.0,1.0,0.0,0.0,3.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-36,UEFA-CL,2026-27,2026-10-20,2026,Fenerbahçe,Slavia Prague,,,2.0,2.0,0.0,0.0,2.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-37,UEFA-CL,2026-27,2026-10-20,2026,Sabah,Borussia Dortmund,,,1.0,2.0,0.0,0.0,1.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-38,UEFA-CL,2026-27,2026-10-20,2026,Roma,Slovan Bratislava,,,4.0,0.0,0.0,0.0,4.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-39,UEFA-CL,2026-27,2026-10-20,2026,Porto,PSV Eindhoven,,,0.0,1.0,0.0,0.0,0.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-40,UEFA-CL,2026-27,2026-10-20,2026,Liverpool,Villarreal,,,4.0,3.0,0.0,0.0,4.0,3.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-41,UEFA-CL,2026-27,2026-10-20,2026,Manchester City,AEK Athens,,,5.0,1.0,0.0,0.0,5.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-42,UEFA-CL,2026-27,2026-10-20,2026,Paris Saint-Germain,Barcelona,,,4.0,2.0,0.0,0.0,4.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-43,UEFA-CL,2026-27,2026-10-20,2026,Napoli,Bodø/Glimt,,,4.0,3.0,0.0,0.0,4.0,3.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-44,UEFA-CL,2026-27,2026-10-20,2026,VfB Stuttgart,Atlético Madrid,,,1.0,1.0,0.0,0.0,1.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-47,UEFA-CL,2026-27,2026-10-21,2026,Aston Villa,Viking,,,3.0,1.0,0.0,0.0,3.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-48,UEFA-CL,2026-27,2026-10-21,2026,Club Brugge,Lens,,,3.0,0.0,0.0,0.0,3.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-49,UEFA-CL,2026-27,2026-10-21,2026,Bayern Munich,Arsenal,,,2.0,2.0,0.0,0.0,2.0,2.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-50,UEFA-CL,2026-27,2026-10-21,2026,Inter Milan,Shakhtar Donetsk,,,1.0,0.0,0.0,0.0,1.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-51,UEFA-CL,2026-27,2026-10-21,2026,Real Madrid,RB Leipzig,,,4.0,1.0,0.0,0.0,4.0,1.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-52,UEFA-CL,2026-27,2026-10-21,2026,Real Betis,Feyenoord,,,1.0,0.0,0.0,0.0,1.0,0.0,False,True,False,False
+wikipedia,UEFA-CL-2026-27-wiki-league-53,UEFA-CL,2026-27,2026-10-21,2026,Sporting CP,LASK,,,2.0,3.0,0.0,0.0,2.0,3.0,False,True,False,False

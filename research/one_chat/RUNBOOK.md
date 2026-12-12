@@ -1,4 +1,4 @@
-# Current runbook: one chat per game (v29.2, with the v30.0 additions in §8)
+# Current runbook: one chat per game (v29.2, with the v30.0 additions in §8 and the reporting rule in §10)
 
 Authority for ONECHAT_V1 cards: this runbook, CORE and [EVALUATION_PLAN_v29.0](../external/EVALUATION_PLAN_v29.0.md). The reference-first PICKS_V2 and five-lane documents describe separate retained workflows and are not extra prerequisites for a one-chat card. One writer publishes each request/card. Historical records keep their original rules.
 
@@ -28,7 +28,7 @@ This preserves exact source bytes in Git staging storage and publishes only the 
 
 ## 2. Research and write the card
 
-Give the chat [ONE_CHAT_BRIEF_v29.5](../external/ONE_CHAT_BRIEF_v29.5.md), the kit, the sport's current permitted-source list and do-not-open list. Price both sides of each exact requested contract or retain UNPRICED. Supply the ONECHAT_V1 block, offset-aware research clocks and sport-specific FACTS rows. Keep missing values with their real reasons. No unsupported probability, absence effect, source or model execution is invented.
+Give the chat [ONE_CHAT_BRIEF_v30.0](../external/ONE_CHAT_BRIEF_v30.0.md), the kit, the sport's current permitted-source list and do-not-open list. Price both sides of each exact requested contract or retain UNPRICED. Supply the ONECHAT_V1 block, offset-aware research clocks and sport-specific FACTS rows. Keep missing values with their real reasons. No unsupported probability, absence effect, source or model execution is invented.
 
 Capture L5/L10/L20 history, opponent strength, venue, rest/travel, availability/lineup status and adjustment evidence where available. Use the existing LEARNLOG PRIOR_GAMES.csv and AVAILABILITY.csv schemas for raw histories/player rows; retained aggregates are not substitutes for raw game-level lineage. The feature builder preserves missingness and rejects incompatible types. Sources with prices may supply sporting fields only; retain access restrictions and exclude price/tip data from research.
 
@@ -70,9 +70,12 @@ python -m ml one-chat receipts
 Commit intakes, manifests and outcome files through a reviewed main-branch change. Scoring independently re-fetches GitHub activity and reconstructs forecast values from the exact published blobs. A locally edited push-receipt mirror cannot establish a server time. Fetch the `forecast-seals` branch before importing data from another checkout.
 
 ```text
-python -m ml one-chat score --intake <ALL intake folders> --outcomes <ALL outcomes files> --out research/one_chat/scores/<run>
-python -m ml.evidence_status --training research/card_training/<latest-run> --intake <ALL intake folders> --out research/verification/<new-evidence-run>
+python -m ml one-chat score --intake <latest intake folder> --outcomes <ALL outcomes files> --out research/one_chat/scores/<run>
+python -m ml.evidence_status --training research/card_training/<latest-run> --intake <latest intake folder> --out research/verification/<new-evidence-run>
 ```
+
+Pass only the latest intake folder: each `intake --from-seals` run already holds every sealed card, and passing several
+folders repeats cards and stops the scorer (found 6 December 2026). Pass every outcomes file.
 
 **v29.9 automation.**
 
@@ -118,7 +121,7 @@ check drop and a seal before first play. Between 18 and 22 November every reques
 within ten minutes of the scheduled start (one after it), and research ran as short as 81 seconds. The packet names the
 kit row each game reaches (v29.2) and any family-prior fallback.
 
-`prepare` reads every message exactly as written and writes, per game, REQUEST.txt (the message itself), EVENT.csv, CONTRACTS.csv and SKELETON.md, plus one CHAT_PACKET.md in start order; a message it cannot read is listed in PREPARE_REPORT.csv with the reason and is not registered. `register-requests` registers and publishes the whole mini in one push. Paste CHAT_PACKET.md and [ONE_CHAT_BRIEF_v29.5](../external/ONE_CHAT_BRIEF_v29.5.md) into the chat only after the publication shows on GitHub. Use a new mini key per chat per day (MINI21, MINI22, …); never give the same game to two chats.
+`prepare` reads every message exactly as written and writes, per game, REQUEST.txt (the message itself), EVENT.csv, CONTRACTS.csv and SKELETON.md, plus one CHAT_PACKET.md in start order; a message it cannot read is listed in PREPARE_REPORT.csv with the reason and is not registered. `register-requests` registers and publishes the whole mini in one push. Paste CHAT_PACKET.md and [ONE_CHAT_BRIEF_v30.0](../external/ONE_CHAT_BRIEF_v30.0.md) into the chat only after the publication shows on GitHub. Use a new mini key per chat per day (MINI21, MINI22, …); never give the same game to two chats.
 
 Save each chat's cumulative mini into one folder (for example `C:/chat-minis/MINI21.md`) whenever the chat hands over a card, and leave the sealer running:
 
@@ -204,3 +207,18 @@ when one refuses, fails or does not show the fact, and writes `MISSING` only aft
 - A competition with a thin list gets better by adding rows to `research/source_routes/PREGAME_SOURCES.csv`
   ([how](../source_routes/README.md)).
 
+
+## 10. Reporting a card to the owner (REPORT-v1, 6 December 2026)
+
+The [loss analysis of 6 December 2026](../verification/retrospective_2026-12-06-1/LOSS_ANALYSIS.md) found that chat replies
+showed unranked leans in a column headed "Pick", with "neither pick is ranked" below it. Since RANK-v6 began (4 December)
+no line had been ranked, so every "pick" the owner saw was a lean the ranker had excluded. A reply about a card now:
+
+- **leads with the RANK-v6 result.** The first line is either the ranked picks (rank, line, side, calibrated q) or
+  **"No pick"** with the exclusion reasons that applied (for example THIN_RESEARCH, UNMEASURED_AVAILABILITY_PRICED,
+  BELOW_MIN_Q);
+- **never labels an unranked side "Pick"**, "best bet" or anything like it. An excluded side is a "lean (not a pick)",
+  shown only below the result with its exclusion reason;
+- names any decisive fact still `MISSING` and any data-pack side marked `STALE`, because those are why lines go unranked.
+
+This changes no card, probability, rank or score: it is how the result is reported.

@@ -1,0 +1,5 @@
+# Fox Sports bundesliga scoreboard 2026-11-01: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-01
+# Original page SHA-256 96b7c91d832a18a2ba3bba2860584d0fb77c02a26163c26198ba7f602f8e09f1 (181952 B), retrieved 2026-12-06T03:21:56+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912611	2026-11-01	Eintracht Frankfurt (EF, 3-2-3) 3 - 1 Hamburger SV (HAM, 3-0-5)	FINAL	https://www.foxsports.com/soccer/bundesliga-eintracht-fran-vs-hamburg-sv-nov-01-2026-game-boxscore-912611
+FOX:SOC:912613	2026-11-01	1. FC Union Berlin (UB, 1-4-3) 1 - 1 1. FC Köln (KLN, 2-3-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-union-berlin-vs-fc-koln-nov-01-2026-game-boxscore-912613
