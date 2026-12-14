@@ -1,0 +1,113 @@
+gid,game,day,home,away,hometeam,visteam,hruns_events,vruns_events,hruns_mlb,vruns_mlb,link_state
+,413994.0,2015-05-01,Baltimore Orioles,Tampa Bay Rays,BAL,TBA,,,0.0,2.0,right_only
+TBA201505010,,2015-05-01,,,TBA,BAL,2.0,0.0,,,left_only
+,414009.0,2015-05-02,Baltimore Orioles,Tampa Bay Rays,BAL,TBA,,,4.0,0.0,right_only
+TBA201505020,,2015-05-02,,,TBA,BAL,0.0,4.0,,,left_only
+,414024.0,2015-05-03,Baltimore Orioles,Tampa Bay Rays,BAL,TBA,,,4.0,2.0,right_only
+TBA201505030,,2015-05-03,,,TBA,BAL,2.0,4.0,,,left_only
+,492302.0,2017-09-15,Miami Marlins,Milwaukee Brewers,MIA,MIL,,,2.0,10.0,right_only
+MIL201709150,,2017-09-15,,,MIL,MIA,10.0,2.0,,,left_only
+,492317.0,2017-09-16,Miami Marlins,Milwaukee Brewers,MIA,MIL,,,7.0,4.0,right_only
+MIL201709160,,2017-09-16,,,MIL,MIA,4.0,7.0,,,left_only
+,492332.0,2017-09-17,Miami Marlins,Milwaukee Brewers,MIA,MIL,,,3.0,10.0,right_only
+MIL201709170,,2017-09-17,,,MIL,MIA,10.0,3.0,,,left_only
+,630916.0,2020-07-29,Toronto Blue Jays,Washington Nationals,TOR,WAS,,,0.0,4.0,right_only
+WAS202007290,,2020-07-29,,,WAS,TOR,4.0,0.0,,,left_only
+,630917.0,2020-07-30,Toronto Blue Jays,Washington Nationals,TOR,WAS,,,4.0,6.0,right_only
+WAS202007300,,2020-07-30,,,WAS,TOR,6.0,4.0,,,left_only
+,630591.0,2020-08-05,Baltimore Orioles,Miami Marlins,BAL,MIA,,,0.0,1.0,right_only
+BAL202008051,,2020-08-05,,,BAL,MIA,0.0,1.0,,,left_only
+BAL202008052,,2020-08-05,,,BAL,MIA,1.0,2.0,,,left_only
+,631339.0,2020-08-05,Miami Marlins,Baltimore Orioles,MIA,BAL,,,2.0,1.0,right_only
+,631220.0,2020-08-05,New York Yankees,Philadelphia Phillies,NYA,PHI,,,7.0,11.0,right_only
+,631127.0,2020-08-05,Philadelphia Phillies,New York Yankees,PHI,NYA,,,1.0,3.0,right_only
+PHI202008051,,2020-08-05,,,PHI,NYA,11.0,7.0,,,left_only
+PHI202008052,,2020-08-05,,,PHI,NYA,1.0,3.0,,,left_only
+BAL202008060,,2020-08-06,,,BAL,MIA,7.0,8.0,,,left_only
+,631340.0,2020-08-06,Miami Marlins,Baltimore Orioles,MIA,BAL,,,8.0,7.0,right_only
+,631613.0,2020-08-17,Chicago Cubs,St. Louis Cardinals,CHN,SLN,,,1.0,3.0,right_only
+CHN202008171,,2020-08-17,,,CHN,SLN,1.0,3.0,,,left_only
+CHN202008172,,2020-08-17,,,CHN,SLN,5.0,4.0,,,left_only
+,630996.0,2020-08-17,St. Louis Cardinals,Chicago Cubs,SLN,CHN,,,4.0,5.0,right_only
+,631621.0,2020-08-19,Chicago Cubs,St. Louis Cardinals,CHN,SLN,,,3.0,9.0,right_only
+CHN202008191,,2020-08-19,,,CHN,SLN,3.0,9.0,,,left_only
+CHN202008192,,2020-08-19,,,CHN,SLN,4.0,2.0,,,left_only
+,630997.0,2020-08-19,St. Louis Cardinals,Chicago Cubs,SLN,CHN,,,2.0,4.0,right_only
+,631341.0,2020-08-22,Miami Marlins,Washington Nationals,MIA,WAS,,,5.0,3.0,right_only
+,630890.0,2020-08-22,Washington Nationals,Miami Marlins,WAS,MIA,,,5.0,4.0,right_only
+WAS202008221,,2020-08-22,,,WAS,MIA,5.0,4.0,,,left_only
+WAS202008222,,2020-08-22,,,WAS,MIA,3.0,5.0,,,left_only
+,631323.0,2020-08-25,Miami Marlins,New York Mets,MIA,NYN,,,3.0,0.0,right_only
+,631227.0,2020-08-25,New York Mets,Miami Marlins,NYN,MIA,,,0.0,4.0,right_only
+NYN202008251,,2020-08-25,,,NYN,MIA,0.0,4.0,,,left_only
+NYN202008252,,2020-08-25,,,NYN,MIA,0.0,3.0,,,left_only
+,631203.0,2020-08-28,New York Yankees,New York Mets,NYA,NYN,,,4.0,6.0,right_only
+NYA202008281,,2020-08-28,,,NYA,NYN,4.0,6.0,,,left_only
+NYA202008282,,2020-08-28,,,NYA,NYN,3.0,4.0,,,left_only
+,631230.0,2020-08-28,New York Mets,New York Yankees,NYN,NYA,,,4.0,3.0,right_only
+,631205.0,2020-08-30,New York Yankees,New York Mets,NYA,NYN,,,8.0,7.0,right_only
+NYA202008301,,2020-08-30,,,NYA,NYN,8.0,7.0,,,left_only
+NYA202008302,,2020-08-30,,,NYA,NYN,5.0,2.0,,,left_only
+,631229.0,2020-08-30,New York Mets,New York Yankees,NYN,NYA,,,2.0,5.0,right_only
+,631649.0,2020-09-04,Boston Red Sox,Toronto Blue Jays,BOS,TOR,,,7.0,8.0,right_only
+BOS202009041,,2020-09-04,,,BOS,TOR,7.0,8.0,,,left_only
+BOS202009042,,2020-09-04,,,BOS,TOR,3.0,2.0,,,left_only
+,631602.0,2020-09-04,Cincinnati Reds,Pittsburgh Pirates,CIN,PIT,,,3.0,4.0,right_only
+,631456.0,2020-09-04,Detroit Tigers,Minnesota Twins,DET,MIN,,,2.0,3.0,right_only
+,631262.0,2020-09-04,Minnesota Twins,Detroit Tigers,MIN,DET,,,2.0,0.0,right_only
+MIN202009041,,2020-09-04,,,MIN,DET,2.0,0.0,,,left_only
+MIN202009042,,2020-09-04,,,MIN,DET,3.0,2.0,,,left_only
+,631113.0,2020-09-04,Pittsburgh Pirates,Cincinnati Reds,PIT,CIN,,,2.0,4.0,right_only
+PIT202009041,,2020-09-04,,,PIT,CIN,2.0,4.0,,,left_only
+PIT202009042,,2020-09-04,,,PIT,CIN,4.0,3.0,,,left_only
+,630865.0,2020-09-04,Toronto Blue Jays,Boston Red Sox,TOR,BOS,,,2.0,3.0,right_only
+,631388.0,2020-09-05,Los Angeles Angels,Houston Astros,ANA,HOU,,,10.0,9.0,right_only
+ANA202009051,,2020-09-05,,,ANA,HOU,10.0,9.0,,,left_only
+ANA202009052,,2020-09-05,,,ANA,HOU,7.0,6.0,,,left_only
+,631607.0,2020-09-05,Chicago Cubs,St. Louis Cardinals,CHN,SLN,,,2.0,4.0,right_only
+CHN202009051,,2020-09-05,,,CHN,SLN,2.0,4.0,,,left_only
+CHN202009052,,2020-09-05,,,CHN,SLN,1.0,5.0,,,left_only
+,631440.0,2020-09-05,Houston Astros,Los Angeles Angels,HOU,ANA,,,6.0,7.0,right_only
+,630998.0,2020-09-05,St. Louis Cardinals,Chicago Cubs,SLN,CHN,,,5.0,1.0,right_only
+,631429.0,2020-09-08,Houston Astros,Oakland Athletics,HOU,OAK,,,2.0,4.0,right_only
+,631160.0,2020-09-08,Oakland Athletics,Houston Astros,OAK,HOU,,,4.0,5.0,right_only
+OAK202009081,,2020-09-08,,,OAK,HOU,4.0,2.0,,,left_only
+OAK202009082,,2020-09-08,,,OAK,HOU,4.0,5.0,,,left_only
+,631032.0,2020-09-16,Seattle Mariners,San Francisco Giants,SEA,SFN,,,3.0,9.0,right_only
+SFN202009160,,2020-09-16,,,SFN,SEA,9.0,3.0,,,left_only
+,631660.0,2020-09-17,Baltimore Orioles,Tampa Bay Rays,BAL,TBA,,,1.0,3.0,right_only
+BAL202009171,,2020-09-17,,,BAL,TBA,1.0,3.0,,,left_only
+BAL202009172,,2020-09-17,,,BAL,TBA,6.0,10.0,,,left_only
+,631034.0,2020-09-17,Seattle Mariners,San Francisco Giants,SEA,SFN,,,4.0,6.0,right_only
+SFN202009170,,2020-09-17,,,SFN,SEA,6.0,4.0,,,left_only
+,630953.0,2020-09-17,Tampa Bay Rays,Baltimore Orioles,TBA,BAL,,,10.0,6.0,right_only
+,631122.0,2020-09-18,Philadelphia Phillies,Toronto Blue Jays,PHI,TOR,,,8.0,7.0,right_only
+PHI202009181,,2020-09-18,,,PHI,TOR,7.0,0.0,,,left_only
+PHI202009182,,2020-09-18,,,PHI,TOR,8.0,7.0,,,left_only
+,631102.0,2020-09-18,Pittsburgh Pirates,St. Louis Cardinals,PIT,SLN,,,5.0,6.0,right_only
+PIT202009181,,2020-09-18,,,PIT,SLN,5.0,6.0,,,left_only
+PIT202009182,,2020-09-18,,,PIT,SLN,2.0,7.0,,,left_only
+SDN202009180,,2020-09-18,,,SDN,SEA,6.0,1.0,,,left_only
+,631040.0,2020-09-18,Seattle Mariners,San Diego Padres,SEA,SDN,,,1.0,6.0,right_only
+,630987.0,2020-09-18,St. Louis Cardinals,Pittsburgh Pirates,SLN,PIT,,,7.0,2.0,right_only
+,630907.0,2020-09-18,Toronto Blue Jays,Philadelphia Phillies,TOR,PHI,,,0.0,7.0,right_only
+SDN202009190,,2020-09-19,,,SDN,SEA,1.0,4.0,,,left_only
+,631036.0,2020-09-19,Seattle Mariners,San Diego Padres,SEA,SDN,,,4.0,1.0,right_only
+SDN202009200,,2020-09-20,,,SDN,SEA,7.0,4.0,,,left_only
+,631037.0,2020-09-20,Seattle Mariners,San Diego Padres,SEA,SDN,,,4.0,7.0,right_only
+,631292.0,2020-09-25,Milwaukee Brewers,St. Louis Cardinals,MIL,SLN,,,1.0,9.0,right_only
+,631059.0,2020-09-25,San Diego Padres,San Francisco Giants,SDN,SFN,,,6.0,5.0,right_only
+,631013.0,2020-09-25,San Francisco Giants,San Diego Padres,SFN,SDN,,,5.0,4.0,right_only
+SFN202009251,,2020-09-25,,,SFN,SDN,5.0,4.0,,,left_only
+SFN202009252,,2020-09-25,,,SFN,SDN,5.0,6.0,,,left_only
+,630963.0,2020-09-25,St. Louis Cardinals,Milwaukee Brewers,SLN,MIL,,,0.0,3.0,right_only
+SLN202009251,,2020-09-25,,,SLN,MIL,0.0,3.0,,,left_only
+SLN202009252,,2020-09-25,,,SLN,MIL,9.0,1.0,,,left_only
+,631169.0,2020-09-26,Oakland Athletics,Seattle Mariners,OAK,SEA,,,1.0,5.0,right_only
+OAK202009261,,2020-09-26,,,OAK,SEA,1.0,5.0,,,left_only
+OAK202009262,,2020-09-26,,,OAK,SEA,3.0,12.0,,,left_only
+,631055.0,2020-09-26,Seattle Mariners,Oakland Athletics,SEA,OAK,,,12.0,3.0,right_only
+,632940.0,2021-08-10,Los Angeles Angels,Toronto Blue Jays,ANA,TOR,,,0.0,4.0,right_only
+ANA202108101,,2021-08-10,,,ANA,TOR,6.0,3.0,,,left_only
+ANA202108102,,2021-08-10,,,ANA,TOR,0.0,4.0,,,left_only
+,632208.0,2021-08-10,Toronto Blue Jays,Los Angeles Angels,TOR,ANA,,,3.0,6.0,right_only

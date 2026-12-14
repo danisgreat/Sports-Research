@@ -1,0 +1,60 @@
+game_id,away_name,home_name,listing,url
+2015_03_CHI_SEA,Chicago Bears,Seattle Seahawks,https://www.nfl.com/games/bears-at-seahawks-2015-reg-3,https://static.www.nfl.com/image/upload/v1677630246/gamecenter/10012015-0927-1175-31a3-57a24c7c9934.pdf
+2015_04_DAL_NO,Dallas Cowboys,New Orleans Saints,https://www.nfl.com/games/cowboys-at-saints-2015-reg-4,https://static.www.nfl.com/image/upload/v1677630267/gamecenter/10012015-1004-1249-af99-51c365e46a61.pdf
+2015_05_STL_GB,St. Louis Rams,Green Bay Packers,https://www.nfl.com/games/rams-at-packers-2015-reg-5,https://static.www.nfl.com/image/upload/v1677630269/gamecenter/10012015-1011-07a8-5869-a181b8d080aa.pdf
+2015_07_ATL_TEN,Atlanta Falcons,Tennessee Titans,https://www.nfl.com/games/falcons-at-titans-2015-reg-7,https://static.www.nfl.com/image/upload/v1677630275/gamecenter/10012015-1025-0896-b7dc-2a987e00122f.pdf
+2015_09_DEN_IND,Denver Broncos,Indianapolis Colts,https://www.nfl.com/games/broncos-at-colts-2015-reg-9,https://static.www.nfl.com/image/upload/v1677630290/gamecenter/10012015-1108-0993-edca-e03d74598470.pdf
+2015_12_BAL_CLE,Baltimore Ravens,Cleveland Browns,https://www.nfl.com/games/ravens-at-browns-2015-reg-12,https://static.www.nfl.com/image/upload/v1677630281/gamecenter/10012015-1130-00ca-9123-d29f71f9fd0e.pdf
+2015_13_CAR_NO,Carolina Panthers,New Orleans Saints,https://www.nfl.com/games/panthers-at-saints-2015-reg-13,https://static.www.nfl.com/image/upload/v1677630304/gamecenter/10012015-1206-079b-6f12-d12f5155126c.pdf
+2015_15_CHI_MIN,Chicago Bears,Minnesota Vikings,https://www.nfl.com/games/bears-at-vikings-2015-reg-15,https://static.www.nfl.com/image/upload/v1677630298/gamecenter/10012015-1220-0250-72cf-44c4798d3838.pdf
+2015_16_HOU_TEN,Houston Texans,Tennessee Titans,https://www.nfl.com/games/texans-at-titans-2015-reg-16,https://static.www.nfl.com/image/upload/v1677630305/gamecenter/10012015-1227-03b5-3b8f-c8d3c817fd9a.pdf
+2015_17_SEA_ARI,Seattle Seahawks,Arizona Cardinals,https://www.nfl.com/games/seahawks-at-cardinals-2015-reg-17,https://static.www.nfl.com/image/upload/v1677630312/gamecenter/10012016-0103-14ab-9d44-46eabf1643ab.pdf
+2015_18_SEA_MIN,Seattle Seahawks,Minnesota Vikings,https://www.nfl.com/games/seahawks-at-vikings-2015-reg-18,
+2016_01_TB_ATL,Tampa Bay Buccaneers,Atlanta Falcons,https://www.nfl.com/games/buccaneers-at-falcons-2016-reg-1,https://static.www.nfl.com/image/upload/v1677630354/gamecenter/10012016-0911-0025-2ea5-0a37e3652435.pdf
+2016_02_SF_CAR,San Francisco 49ers,Carolina Panthers,https://www.nfl.com/games/49ers-at-panthers-2016-reg-2,https://static.www.nfl.com/image/upload/v1677630360/gamecenter/10012016-0918-00a5-2919-ced4d5deb698.pdf
+2016_03_MIN_CAR,Minnesota Vikings,Carolina Panthers,https://www.nfl.com/games/vikings-at-panthers-2016-reg-3,https://static.www.nfl.com/image/upload/v1677630365/gamecenter/10012016-0925-0162-0609-5c1f702a2a22.pdf
+2016_03_SF_SEA,San Francisco 49ers,Seattle Seahawks,https://www.nfl.com/games/49ers-at-seahawks-2016-reg-3,https://static.www.nfl.com/image/upload/v1677630352/gamecenter/10012016-0925-087a-c3dd-586aa85d83b5.pdf
+2016_04_DAL_SF,Dallas Cowboys,San Francisco 49ers,https://www.nfl.com/games/cowboys-at-49ers-2016-reg-4,https://static.www.nfl.com/image/upload/v1677630374/gamecenter/10012016-1002-11f5-b83d-8cdd88ac7bb3.pdf
+2016_06_NYJ_ARI,New York Jets,Arizona Cardinals,https://www.nfl.com/games/jets-at-cardinals-2016-reg-6,https://static.www.nfl.com/image/upload/v1677630360/gamecenter/10012016-1017-005f-d43b-39536ce097bd.pdf
+2016_09_DAL_CLE,Dallas Cowboys,Cleveland Browns,https://www.nfl.com/games/cowboys-at-browns-2016-reg-9,https://static.www.nfl.com/image/upload/v1677630401/gamecenter/10012016-1106-02cb-04a4-cbbfc5c593d1.pdf
+2016_10_GB_TEN,Green Bay Packers,Tennessee Titans,https://www.nfl.com/games/packers-at-titans-2016-reg-10,https://static.www.nfl.com/image/upload/v1677630382/gamecenter/10012016-1113-07e9-c262-4f687c6d35ea.pdf
+2016_11_NE_SF,New England Patriots,San Francisco 49ers,https://www.nfl.com/games/patriots-at-49ers-2016-reg-11,https://static.www.nfl.com/image/upload/v1677630374/gamecenter/10012016-1120-09e1-bb76-83f8c593fe19.pdf
+2016_12_SD_HOU,San Diego Chargers,Houston Texans,https://www.nfl.com/games/chargers-at-texans-2016-reg-12,https://static.www.nfl.com/image/upload/v1677630392/gamecenter/10012016-1127-05ea-3a83-2e4cf155962b.pdf
+2016_13_NYG_PIT,New York Giants,Pittsburgh Steelers,https://www.nfl.com/games/giants-at-steelers-2016-reg-13,https://static.www.nfl.com/image/upload/v1677630395/gamecenter/10012016-1204-10f0-bc9b-d12cfefdcda0.pdf
+2016_15_TB_DAL,Tampa Bay Buccaneers,Dallas Cowboys,https://www.nfl.com/games/buccaneers-at-cowboys-2016-reg-15,https://static.www.nfl.com/image/upload/v1677630401/gamecenter/10012016-1218-03cb-64fb-19d336387aa0.pdf
+2016_17_GB_DET,Green Bay Packers,Detroit Lions,https://www.nfl.com/games/packers-at-lions-2016-reg-17,https://static.www.nfl.com/image/upload/v1677630412/gamecenter/10012017-0101-0237-ee7d-c46c451a22d5.pdf
+2017_01_ATL_CHI,Atlanta Falcons,Chicago Bears,https://www.nfl.com/games/falcons-at-bears-2017-reg-1,https://static.www.nfl.com/image/upload/v1677629454/gamecenter/10012017-0910-0124-da5e-c8a0cd3f75eb.pdf
+2017_02_PHI_KC,Philadelphia Eagles,Kansas City Chiefs,https://www.nfl.com/games/eagles-at-chiefs-2017-reg-2,https://static.www.nfl.com/image/upload/v1677629450/gamecenter/10012017-0917-0455-fc64-468ee298d8d7.pdf
+2017_02_NYJ_OAK,New York Jets,Oakland Raiders,https://www.nfl.com/games/jets-at-raiders-2017-reg-2,https://static.www.nfl.com/image/upload/v1677629461/gamecenter/10012017-0917-094d-0900-cd87c253a1a2.pdf
+2017_02_WAS_LA,Washington,Los Angeles Rams,https://www.nfl.com/games/washington-at-rams-2017-reg-2,
+2017_03_LA_SF,Los Angeles Rams,San Francisco 49ers,https://www.nfl.com/games/rams-at-49ers-2017-reg-3,https://static.www.nfl.com/image/upload/v1677629463/gamecenter/10012017-0921-00ce-4e0a-d43490f0ebad.pdf
+2017_03_HOU_NE,Houston Texans,New England Patriots,https://www.nfl.com/games/texans-at-patriots-2017-reg-3,https://static.www.nfl.com/image/upload/v1677629457/gamecenter/10012017-0924-079a-f18e-e360e1889765.pdf
+2017_03_CIN_GB,Cincinnati Bengals,Green Bay Packers,https://www.nfl.com/games/bengals-at-packers-2017-reg-3,https://static.www.nfl.com/image/upload/v1677629459/gamecenter/10012017-0924-11b8-2160-19a7190e3181.pdf
+2017_04_TEN_HOU,Tennessee Titans,Houston Texans,https://www.nfl.com/games/titans-at-texans-2017-reg-4,https://static.www.nfl.com/image/upload/v1677629469/gamecenter/10012017-1001-0519-a03e-065fcaa9c965.pdf
+2017_04_OAK_DEN,Oakland Raiders,Denver Broncos,https://www.nfl.com/games/raiders-at-broncos-2017-reg-4,https://static.www.nfl.com/image/upload/v1677629473/gamecenter/10012017-1001-12db-99f1-543786e012a9.pdf
+2017_05_LAC_NYG,Los Angeles Chargers,New York Giants,https://www.nfl.com/games/chargers-at-giants-2017-reg-5,https://static.www.nfl.com/image/upload/v1677629467/gamecenter/10012017-1008-057c-fcfe-c87ab56ff0d4.pdf
+2017_08_MIN_CLE,Minnesota Vikings,Cleveland Browns,https://www.nfl.com/games/vikings-at-browns-2017-reg-8,https://static.www.nfl.com/image/upload/v1677629495/gamecenter/10012017-1029-005c-9f6e-eff3a4b813cb.pdf
+2017_09_BUF_NYJ,Buffalo Bills,New York Jets,https://www.nfl.com/games/bills-at-jets-2017-reg-9,https://static.www.nfl.com/image/upload/v1677629496/gamecenter/10012017-1102-0079-64f1-6ff1021d59bd.pdf
+2017_10_NO_BUF,New Orleans Saints,Buffalo Bills,https://www.nfl.com/games/saints-at-bills-2017-reg-10,https://static.www.nfl.com/image/upload/v1677629504/gamecenter/10012017-1112-00f2-d976-a6da7db61380.pdf
+2017_10_CIN_TEN,Cincinnati Bengals,Tennessee Titans,https://www.nfl.com/games/bengals-at-titans-2017-reg-10,https://static.www.nfl.com/image/upload/v1677629485/gamecenter/10012017-1112-0630-7ebe-b165f6951230.pdf
+2017_10_MIA_CAR,Miami Dolphins,Carolina Panthers,https://www.nfl.com/games/dolphins-at-panthers-2017-reg-10,https://static.www.nfl.com/image/upload/v1677629505/gamecenter/10012017-1113-00eb-cb98-868c83f587c9.pdf
+2017_11_BAL_GB,Baltimore Ravens,Green Bay Packers,https://www.nfl.com/games/ravens-at-packers-2017-reg-11,https://static.www.nfl.com/image/upload/v1677629489/gamecenter/10012017-1119-0254-c269-caab32bbad15.pdf
+2017_13_DET_BAL,Detroit Lions,Baltimore Ravens,https://www.nfl.com/games/lions-at-ravens-2017-reg-13,https://static.www.nfl.com/image/upload/v1677629500/gamecenter/10012017-1203-01af-6f26-ae1b6359bce1.pdf
+2017_14_WAS_LAC,Washington,Los Angeles Chargers,https://www.nfl.com/games/washington-at-chargers-2017-reg-14,
+2017_17_HOU_IND,Houston Texans,Indianapolis Colts,https://www.nfl.com/games/texans-at-colts-2017-reg-17,https://static.www.nfl.com/image/upload/v1677629535/gamecenter/10012017-1231-038b-2ad8-9a54b101573f.pdf
+2018_06_SF_GB,San Francisco 49ers,Green Bay Packers,https://www.nfl.com/games/49ers-at-packers-2018-reg-6,https://static.www.nfl.com/image/upload/v1677629123/gamecenter/10012018-1015-0055-3d37-3dc9a5c73b15.pdf
+2018_07_NO_BAL,New Orleans Saints,Baltimore Ravens,https://www.nfl.com/games/saints-at-ravens-2018-reg-7,https://static.www.nfl.com/image/upload/v1677629126/gamecenter/10012018-1021-0173-2a31-33ffb19849ae.pdf
+2018_13_LA_DET,Los Angeles Rams,Detroit Lions,https://www.nfl.com/games/rams-at-lions-2018-reg-13,https://static.www.nfl.com/image/upload/v1677629569/gamecenter/10012018-1202-0219-f249-0be608a8887e.pdf
+2018_15_MIA_MIN,Miami Dolphins,Minnesota Vikings,https://www.nfl.com/games/dolphins-at-vikings-2018-reg-15,https://static.www.nfl.com/image/upload/v1677629586/gamecenter/10012018-1216-07ad-ed03-30a9cb18cedd.pdf
+2018_16_CHI_SF,Chicago Bears,San Francisco 49ers,https://www.nfl.com/games/bears-at-49ers-2018-reg-16,https://static.www.nfl.com/image/upload/v1677629575/gamecenter/10012018-1223-12f6-7991-cab85ac8b3e1.pdf
+2019_02_CHI_DEN,Chicago Bears,Denver Broncos,https://www.nfl.com/games/bears-at-broncos-2019-reg-2,https://static.www.nfl.com/image/upload/v1677629175/gamecenter/10012019-0915-1156-9a5d-4821bb623e7a.pdf
+2019_03_MIA_DAL,Miami Dolphins,Dallas Cowboys,https://www.nfl.com/games/dolphins-at-cowboys-2019-reg-3,https://static.www.nfl.com/image/upload/v1677629162/gamecenter/10012019-0922-01b7-f9e3-2c6d04d5c95c.pdf
+2019_04_CAR_HOU,Carolina Panthers,Houston Texans,https://www.nfl.com/games/panthers-at-texans-2019-reg-4,https://static.www.nfl.com/image/upload/v1677629188/gamecenter/10012019-0929-0458-fe28-11860c9f695b.pdf
+2019_05_NYJ_PHI,New York Jets,Philadelphia Eagles,https://www.nfl.com/games/jets-at-eagles-2019-reg-5,https://static.www.nfl.com/image/upload/v1677629195/gamecenter/10012019-1006-0685-027d-a185bee1cadc.pdf
+2019_06_SEA_CLE,Seattle Seahawks,Cleveland Browns,https://www.nfl.com/games/seahawks-at-browns-2019-reg-6,https://static.www.nfl.com/image/upload/v1677629199/gamecenter/10012019-1013-0231-d5ee-575df785bf69.pdf
+2019_08_TB_TEN,Tampa Bay Buccaneers,Tennessee Titans,https://www.nfl.com/games/buccaneers-at-titans-2019-reg-8,https://static.www.nfl.com/image/upload/v1677629184/gamecenter/10012019-1027-08c3-1cf4-6873d12892ff.pdf
+2019_11_ATL_CAR,Atlanta Falcons,Carolina Panthers,https://www.nfl.com/games/falcons-at-panthers-2019-reg-11,https://static.www.nfl.com/image/upload/v1677629197/gamecenter/10012019-1117-0149-268b-63cccac21e9a.pdf
+2019_12_PIT_CIN,Pittsburgh Steelers,Cincinnati Bengals,https://www.nfl.com/games/steelers-at-bengals-2019-reg-12,https://static.www.nfl.com/image/upload/v1677629226/gamecenter/10012019-1124-0344-cadc-e52ac317b192.pdf
+2019_13_PHI_MIA,Philadelphia Eagles,Miami Dolphins,https://www.nfl.com/games/eagles-at-dolphins-2019-reg-13,https://static.www.nfl.com/image/upload/v1677629209/gamecenter/10012019-1201-0672-3fcd-670981e7bde7.pdf
+2019_16_JAX_ATL,Jacksonville Jaguars,Atlanta Falcons,https://www.nfl.com/games/jaguars-at-falcons-2019-reg-16,https://static.www.nfl.com/image/upload/v1677629245/gamecenter/10012019-1222-05af-f464-c9bb6467d147.pdf
+2019_17_CLE_CIN,Cleveland Browns,Cincinnati Bengals,https://www.nfl.com/games/browns-at-bengals-2019-reg-17,https://static.www.nfl.com/image/upload/v1677629248/gamecenter/10012019-1229-03f3-7271-9f358ec386b1.pdf

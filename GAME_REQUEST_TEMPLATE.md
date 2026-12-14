@@ -1,5 +1,11 @@
 # Game request template and how a request is read (REQ-v5)
 
+## Upcoming game logs · 14 December 2026
+
+Accept the compact Upcoming Game or Match format with a local start, time zone and the supplied lines. Resolve the remaining facts through research. For each game, show a separate table of each supplied side's win, push and loss probabilities. Also show a four-row joint probability table for each supported pair of different markets. Show push mass separately, retain unsupported lines as unavailable, and preserve both hockey handicap signs. Keep simulation frequencies and model probabilities distinct. After a scheduled start, verify a delay and that play has yet to begin. Hold if the current status is uncertain.
+
+Use the [local research model and evidence workflow](research/sport_models/refresh_2026_12_14/README.md) alongside the existing decision. Label hypothetical examples, missing evidence and PASS clearly. These additional tables do not authorize a change to ranking, issuance or settlement.
+
 **P-2026.10.22-v24.0 · CR-2026.10.22-R2.** Implements REV-21 and the request side of REV-15 of the [framework revamp review](research/verification/review_2026-10-22_framework_revamp/REPORT.md). The Upcoming game blocks in the prompt-1 sport files carry the owner's per-game formats (section 1, 2026-11-09) and are filled in by the owner; this page is how the agent reads them.
 
 ## 1. The owner's per-game requests (REQ-v5, owner instruction 2026-11-11; REQ-v4 of 2026-11-09 and 2026-11-10 is still read)

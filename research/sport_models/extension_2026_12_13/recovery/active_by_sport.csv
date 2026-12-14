@@ -1,0 +1,11 @@
+sport,alternate_only,annual_only,cancelled,dated_fixtures,draw_only,postponed,unlinked,week_only,newly_dated
+American football,0,11,1,70,0,0,58,0,50
+Australian rules,0,0,1,51,0,0,88,0,36
+Baseball,6,6,3,98,0,0,27,0,15
+Basketball,0,0,0,61,0,0,79,0,24
+Cricket,7,0,0,111,0,0,22,0,12
+Ice hockey,0,4,1,126,0,0,9,0,96
+Rugby league,0,11,0,88,0,0,41,0,68
+Rugby union,0,9,0,87,0,0,44,0,77
+Soccer,6,0,0,128,0,0,6,0,53
+Tennis,5,7,2,79,1,1,14,31,75

@@ -1,0 +1,16 @@
+league,season,url,sha256,source_games,retained,units
+nba,2015,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2015.parquet,53908b4b6933ef39506f90799105a0d5d72cb0d6f858d6e981694f1f0dd7a134,1308,796,148668
+nba,2016,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2016.parquet,99e3ec40969e96cf41457aa41d79b8da3182ea16a366937e83b4d50e1d69aa8c,1314,652,122844
+nba,2017,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2017.parquet,74956d388646fdaaca82a19d34dce356b3d2e3c88f2518f1ebb5ad0b491c7e29,1310,1275,242717
+nba,2018,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2018.parquet,7b3a3bb4b3f05da157ae9f1e7eb8dc04fb3327926e483dd9997da1a207d3b697,1307,1289,246302
+nba,2019,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2019.parquet,0775e8722d9960f4279de407742b35ca476c6c78e9da6225f19407118d0440ad,1313,1305,257006
+nba,2020,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2020.parquet,b4ce059444b8a96523d2c914997826eaa6f20b9499c3d3a496a929c80371a147,1140,1137,223663
+nba,2021,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2021.parquet,1b941efba601c417a3bc4fa9de7afe1e726d1592532228d631273ffff2b7a8ed,1166,1165,227233
+nba,2022,https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba/pbp/parquet/play_by_play_2022.parquet,5956ace7aeea8d56a91313cc5fef5cca9c75c1e6cbc5ae1a046065cd5f1a8375,1318,525,101741
+fbs,2015,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2015.parquet,0f717e649527b458c9e7064536ac5ed5248e4ac0bdf9a31c64a4b7386316b49b,773,741,19581
+fbs,2016,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2016.parquet,e5b10e46dca051c5daa16e4c41673b0a241f9d7d90aeca3a3c5600ca73ccd5fb,752,719,18847
+fbs,2017,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2017.parquet,1aa4cab756ab6e30e752578103e4d7694a8a7c9c61c52d425a0c4002d9255577,771,739,19049
+fbs,2018,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2018.parquet,4dbd48697f9c488821166921bf3513114718187a302c9b64927bcbb87db8273b,760,727,18796
+fbs,2019,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2019.parquet,bf1aecb9108307097b622936f93d10468974ac899919584c9570a3f11fefcfc1,796,773,19539
+fbs,2020,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2020.parquet,48e3aa3ae95b9d83e613f5455863c9f9b49716411bfb4fb18c420130a93894b2,510,482,11995
+fbs,2021,https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/pbp/parquet/play_by_play_2021.parquet,3b8069efb2b0d0a22c5e5d5ac0af935e5b8b24f980958487f649ae83cb0e7e39,558,524,12749

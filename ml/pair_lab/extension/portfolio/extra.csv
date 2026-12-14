@@ -1,0 +1,9 @@
+sport,league,date,a,b,score_a,score_b,score_basis,source
+Tennis,International Premier Tennis League,2015-12-20,Singapore Slammers,Indian Aces,26,21,team games,https://en.wikipedia.org/wiki/2015_International_Premier_Tennis_League_season
+Baseball,Futures Collegiate Baseball League,2020-08-22,Nashua Silver Knights,Worcester Bravehearts,5,3,runs,https://umassathletics.com/news/2020/8/24/baseball-pawloski-rounds-win-futures-league-championship
+Baseball,Florida Collegiate Summer League,2020-08-07,Sanford River Rats,Leesburg Lightning,6,3,runs,https://ufdcimages.uflib.ufl.edu/AA/00/06/49/74/00173/08-12-2020.pdf#page=10
+Cricket,National T20 Cup,2020-10-18,Khyber Pakhtunkhwa,Southern Punjab,206,196,runs (4 and 8 wickets),https://www.pcb.com.pk/match/33128.html
+Cricket,Bangabandhu T20 Cup,2020-12-18,Gemcon Khulna,Gazi Group Chattogram,155,150,runs,https://en.wikipedia.org/wiki/2020%E2%80%9321_Bangabandhu_T20_Cup
+American football,Vaahteraliiga,2020-09-12,Kuopio Steelers,Helsinki Wolverines,21,0,points,https://www.vaahteraliiga.fi/kuopio-steelers-uusi-mestari/
+Australian rules,State of Origin for Bushfire Relief,2020-02-28,Victoria,All-Stars,154,108,exhibition points,https://en.wikipedia.org/wiki/2020_AFL_season
+Australian rules,Haydn Bunton Junior Cup,2021-05-15,SANFL,WAFL,130,77,representative points,https://sanfl.com.au/league/news/west-end-state-team-retains-haydn-bunton-junior-cup/

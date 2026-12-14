@@ -1,0 +1,4 @@
+season,status,legacy_game_id,official_game_id,official_date,home_team,away_team,official_home_score,official_away_score,source_url
+2020-21,SCORE_CORRECTION,wiki:EuroLeague:2020-21:0236,E2020_236,2021-03-02,Zenit Saint Petersburg,ALBA Berlin,87,71,https://admin.euroleague.net/eurocup/games/results/showgame?gamecode=236&seasoncode=E2020
+2020-21,UNDATED_DUPLICATE,wiki:EuroLeague:2020-21:0329,E2020_236,2021-03-02,Zenit Saint Petersburg,ALBA Berlin,87,71,https://admin.euroleague.net/eurocup/games/results/showgame?gamecode=236&seasoncode=E2020
+2020-21,DATE_CORRECTION,wiki:EuroLeague:2020-21:0285,E2020_295,2021-04-02,ALBA Berlin,Valencia Basket,86,90,https://admin.euroleague.net/main/results/showgame?gamecode=295&seasoncode=E2020

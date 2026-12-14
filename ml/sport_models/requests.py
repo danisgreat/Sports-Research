@@ -123,7 +123,7 @@ def evidence_gaps(item, ctx, now):
     return gaps
 
 
-def process(text, contexts, folder, now=None):
+def process(text, contexts, folder, now=None, *, conditional=False):
     now = now or datetime.now(timezone.utc)
     events = research_plan(text, now)["events"]
     if len(events) != len(contexts):
@@ -174,9 +174,11 @@ def process(text, contexts, folder, now=None):
                     lines[f"FIRST_INNINGS_{tag}"],
                     ctx["venue"],
                     ctx.get("squads"),
+                    **({"conditional": True} if conditional and not gaps else {}),
                 )
             else:
-                result = game(folder, s, group, first, second, day, item["contracts"], ctx["neutral"])
+                options = {"conditional": True, "phase": ctx.get("phase")} if conditional and not gaps else {}
+                result = game(folder, s, group, first, second, day, item["contracts"], ctx["neutral"], **options)
             if gaps:
                 result["decision"] = "PASS"
             item["study"] = result

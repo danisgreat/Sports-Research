@@ -1,0 +1,250 @@
+sport,year,league,series_source,games,nested
+American football,2015,Arena Football League,secondary,7,False
+American football,2015,Eurobowl,secondary,1,False
+American football,2015,European Football League,secondary,1,False
+American football,2015,Koshien Bowl,secondary,1,False
+American football,2015,Mermaid Bowl,secondary,1,False
+American football,2015,Polish Bowl,secondary,1,False
+American football,2015,Rice Bowl,secondary,1,False
+American football,2015,Shamrock Bowl,secondary,1,False
+American football,2015,Swiss Bowl,secondary,1,False
+American football,2015,University football Canada,secondary,1,False
+American football,2016,Arena Football League,secondary,6,False
+American football,2016,Eurobowl,secondary,1,False
+American football,2016,European Football League,secondary,1,False
+American football,2016,Mermaid Bowl,secondary,1,False
+American football,2016,Polish Bowl,secondary,1,False
+American football,2016,Rice Bowl,secondary,1,False
+American football,2016,Swiss Bowl,secondary,1,False
+American football,2016,University football Canada,secondary,1,False
+American football,2017,Arena Football League,secondary,3,False
+American football,2017,IFAF Women's World Championship,secondary,3,False
+American football,2017,Eurobowl,secondary,1,False
+American football,2017,European Football League,secondary,1,False
+American football,2017,Mermaid Bowl,secondary,1,False
+American football,2017,Polish Bowl,secondary,1,False
+American football,2017,Rice Bowl,secondary,1,False
+American football,2017,Swiss Bowl,secondary,1,False
+American football,2017,University football Canada,secondary,1,False
+American football,2018,Arena Football League,secondary,4,False
+American football,2018,Polish Bowl,secondary,2,False
+American football,2018,Eurobowl,secondary,1,False
+American football,2018,European Football League,secondary,1,False
+American football,2018,Koshien Bowl,secondary,1,False
+American football,2018,Mermaid Bowl,secondary,1,False
+American football,2018,Rice Bowl,secondary,1,False
+American football,2018,Shamrock Bowl,secondary,1,False
+American football,2018,Swiss Bowl,secondary,1,False
+American football,2018,University football Canada,secondary,1,False
+American football,2019,Arena Football League,secondary,5,False
+American football,2019,Eurobowl,secondary,1,False
+American football,2019,Koshien Bowl,secondary,1,False
+American football,2019,Mermaid Bowl,secondary,1,False
+American football,2019,Polish Bowl,secondary,1,False
+American football,2019,Rice Bowl,secondary,1,False
+American football,2019,Shamrock Bowl,secondary,1,False
+American football,2019,Swiss Bowl,secondary,1,False
+American football,2019,University football Canada,secondary,1,False
+American football,2020,Koshien Bowl,secondary,1,False
+American football,2020,Polish Bowl,secondary,1,False
+American football,2020,Rice Bowl,secondary,1,False
+American football,2021,Indoor Football League,secondary,76,False
+American football,2021,Koshien Bowl,secondary,1,False
+American football,2021,Mermaid Bowl,secondary,1,False
+American football,2021,Rice Bowl,secondary,1,False
+American football,2021,Swiss Bowl,secondary,1,False
+American football,2021,University football Canada,secondary,1,False
+Australian rules,2015,VAFA Division 1,secondary,1,False
+Australian rules,2015,VAFA Division 2,secondary,1,False
+Australian rules,2015,VAFA Division 3,secondary,1,False
+Australian rules,2015,VAFA Division 4,secondary,1,False
+Australian rules,2015,VAFA Premier B,secondary,1,False
+Australian rules,2015,VAFA Premier C,secondary,1,False
+Australian rules,2016,VAFA Division 1,secondary,1,False
+Australian rules,2016,VAFA Division 2,secondary,1,False
+Australian rules,2016,VAFA Division 3,secondary,1,False
+Australian rules,2016,VAFA Division 4,secondary,1,False
+Australian rules,2016,VAFA Premier B,secondary,1,False
+Australian rules,2016,VAFA Premier C,secondary,1,False
+Australian rules,2017,VAFA Division 1,secondary,1,False
+Australian rules,2017,VAFA Division 2,secondary,1,False
+Australian rules,2017,VAFA Division 3,secondary,1,False
+Australian rules,2017,VAFA Division 4,secondary,1,False
+Australian rules,2017,VAFA Premier B,secondary,1,False
+Australian rules,2017,VAFA Premier C,secondary,1,False
+Australian rules,2018,VAFA Division 1,secondary,4,False
+Australian rules,2018,VAFA Division 2,secondary,4,False
+Australian rules,2018,VAFA Division 3,secondary,4,False
+Australian rules,2018,VAFA Division 4,secondary,4,False
+Australian rules,2018,VAFA Premier B,secondary,4,False
+Australian rules,2018,VAFA Premier C,secondary,4,False
+Australian rules,2019,VAFA Division 1,secondary,1,False
+Australian rules,2019,VAFA Division 2,secondary,1,False
+Australian rules,2019,VAFA Division 3,secondary,1,False
+Australian rules,2019,VAFA Division 4,secondary,1,False
+Australian rules,2019,VAFA Premier B,secondary,1,False
+Australian rules,2019,VAFA Premier C,secondary,1,False
+Baseball,2015,Dominican Summer League,milb,1079,False
+Baseball,2015,Gulf Coast League,milb,477,False
+Baseball,2015,Arizona League,milb,393,False
+Baseball,2015,Appalachian League,milb,345,False
+Baseball,2015,Pioneer League,milb,310,False
+Baseball,2016,Dominican Summer League,milb,1465,False
+Baseball,2016,Gulf Coast League,milb,488,False
+Baseball,2016,Arizona League,milb,392,False
+Baseball,2016,Appalachian League,milb,345,False
+Baseball,2016,Pioneer League,milb,308,False
+Baseball,2017,Dominican Summer League,milb,1423,False
+Baseball,2017,Gulf Coast League,milb,497,False
+Baseball,2017,Arizona League,milb,425,False
+Baseball,2017,Appalachian League,milb,344,False
+Baseball,2017,Pioneer League,milb,311,False
+Baseball,2018,Dominican Summer League,milb,1563,False
+Baseball,2018,Arizona League,milb,500,False
+Baseball,2018,Gulf Coast League,milb,495,False
+Baseball,2018,Appalachian League,milb,346,False
+Baseball,2018,Pioneer League,milb,310,False
+Baseball,2019,Dominican Summer League,milb,1573,False
+Baseball,2019,Arizona League,milb,593,False
+Baseball,2019,Gulf Coast League,milb,455,False
+Baseball,2020,Northwoods League,reviewed,1,False
+Baseball,2021,Dominican Summer League,milb,1318,False
+Baseball,2021,Arizona Complex League,milb,499,False
+Baseball,2021,Florida Complex League,milb,464,False
+Cricket,2015,Plunket Shield,annual,30,False
+Cricket,2015,ICC World Cricket League Division Two,annual,17,False
+Cricket,2015,ICC World Cricket League Division Six,annual,10,False
+Cricket,2015,ICC World Cricket League Championship,annual,7,False
+Cricket,2016,Plunket Shield,annual,33,False
+Cricket,2016,ICC World Cricket League Division Four,annual,15,False
+Cricket,2016,ICC World Cricket League Championship,annual,12,False
+Cricket,2016,ICC World Cricket League Division Five,annual,8,False
+Cricket,2016,Cricket Ireland Inter-Provincial Limited Over Cup,annual,4,False
+Cricket,2016,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,1,False
+Cricket,2017,Plunket Shield,annual,27,False
+Cricket,2017,ICC World Cricket League Championship,annual,16,False
+Cricket,2017,ICC World Cricket League Division Five,annual,16,False
+Cricket,2017,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,8,False
+Cricket,2017,ICC World Cricket League Division Three,annual,8,False
+Cricket,2017,Cricket Ireland Inter-Provincial Limited Over Cup,annual,4,False
+Cricket,2018,Plunket Shield,annual,27,False
+Cricket,2018,ICC World Cricket League Division Two,annual,17,False
+Cricket,2018,ICC World Cricket League Division Four,annual,14,False
+Cricket,2018,ICC World Cricket League Division Three,annual,13,False
+Cricket,2018,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,6,False
+Cricket,2018,Cricket Ireland Inter-Provincial Limited Over Cup,annual,5,False
+Cricket,2019,Plunket Shield,annual,19,False
+Cricket,2019,ICC World Cricket League Division Two,annual,18,False
+Cricket,2019,Cricket Ireland Inter-Provincial Limited Over Cup,annual,7,False
+Cricket,2019,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,4,False
+Cricket,2019,Women's T20 Blaze,annual,4,False
+Cricket,2019,Women's T20 Challenge,annual,4,False
+Cricket,2020,Plunket Shield,annual,20,False
+Cricket,2020,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,6,False
+Cricket,2020,Cricket Ireland Inter-Provincial Limited Over Cup,annual,4,False
+Cricket,2020,Women's T20 Challenge,annual,4,False
+Cricket,2021,Plunket Shield,annual,21,False
+Cricket,2021,Cricket Ireland Inter-Provincial Twenty20 Trophy,annual,15,False
+Cricket,2021,Cricket Ireland Inter-Provincial Limited Over Cup,annual,9,False
+Rugby league,2015,NRL Auckland Nines,secondary,30,False
+Rugby league,2015,Rugby League European Championship,secondary,6,False
+Rugby league,2015,World Club Challenge / Series,draw,3,False
+Rugby league,2015,Harvey Norman All Stars,draw,1,False
+Rugby league,2015,NRL State Championship,draw,1,False
+Rugby league,2016,NRL Auckland Nines,secondary,31,False
+Rugby league,2016,Rugby League Four Nations,secondary,7,False
+Rugby league,2016,World Club Challenge / Series,draw,2,False
+Rugby league,2016,Harvey Norman All Stars,draw,1,False
+Rugby league,2016,NRL State Championship,draw,1,False
+Rugby league,2016,Ampol Women’s State of Origin,draw,1,True
+Rugby league,2017,NRL Auckland Nines,secondary,30,False
+Rugby league,2017,World Club Challenge / Series,draw,2,False
+Rugby league,2017,Harvey Norman All Stars,draw,1,False
+Rugby league,2017,Harvey Norman Women's All Stars,draw,1,False
+Rugby league,2017,NRL State Championship,draw,1,False
+Rugby league,2017,Ampol Women’s State of Origin,draw,1,True
+Rugby league,2018,Rugby League European Championship,secondary,6,False
+Rugby league,2018,Women’s National Championship,draw,3,False
+Rugby league,2018,World Club Challenge / Series,draw,3,False
+Rugby league,2018,NRL State Championship,draw,1,False
+Rugby league,2018,Ampol Women’s State of Origin,draw,1,True
+Rugby league,2019,Women’s National Championship,draw,3,False
+Rugby league,2019,Harvey Norman All Stars,draw,1,False
+Rugby league,2019,Harvey Norman Women's All Stars,draw,1,False
+Rugby league,2019,NRL State Championship,draw,1,False
+Rugby league,2019,World Club Challenge / Series,draw,1,False
+Rugby league,2019,Ampol Women’s State of Origin,draw,1,True
+Rugby league,2020,Harvey Norman All Stars,draw,1,False
+Rugby league,2020,Harvey Norman Women's All Stars,draw,1,False
+Rugby league,2020,World Club Challenge / Series,draw,1,False
+Rugby league,2020,Ampol Women’s State of Origin,draw,1,True
+Rugby league,2021,Harvey Norman All Stars,draw,1,False
+Rugby league,2021,Harvey Norman Women's All Stars,draw,1,False
+Rugby league,2021,Women’s National Championship,draw,1,False
+Rugby league,2021,Ampol Women’s State of Origin,draw,1,True
+Rugby union,2015,National Rugby Championship,secondary,39,False
+Rugby union,2015,World Rugby Under 20 Championship,secondary,30,False
+Rugby union,2015,World Rugby Under 20 Trophy,secondary,16,False
+Rugby union,2015,World Rugby Pacific Nations Cup,secondary,12,False
+Rugby union,2015,Nations Cup,secondary,6,False
+Rugby union,2016,National Rugby Championship,secondary,31,False
+Rugby union,2016,World Rugby Under 20 Championship,secondary,30,False
+Rugby union,2016,Americas Rugby Championship,secondary,15,False
+Rugby union,2016,World Rugby Under 20 Trophy,secondary,15,False
+Rugby union,2016,Nations Cup,secondary,9,False
+Rugby union,2016,World Rugby Pacific Nations Cup,secondary,3,False
+Rugby union,2017,National Rugby Championship,secondary,39,False
+Rugby union,2017,World Rugby Under 20 Championship,secondary,30,False
+Rugby union,2017,World Rugby Under 20 Trophy,secondary,16,False
+Rugby union,2017,Americas Rugby Championship,secondary,15,False
+Rugby union,2017,Nations Cup,secondary,9,False
+Rugby union,2017,Rugby Europe Trophy,secondary,9,False
+Rugby union,2017,World Rugby Pacific Nations Cup,secondary,3,False
+Rugby union,2018,National Rugby Championship,secondary,31,False
+Rugby union,2018,World Rugby Under 20 Championship,secondary,30,False
+Rugby union,2018,World Rugby Under 20 Trophy,secondary,16,False
+Rugby union,2018,Americas Rugby Championship,secondary,15,False
+Rugby union,2018,World Rugby Pacific Nations Cup,secondary,4,False
+Rugby union,2019,National Rugby Championship,secondary,31,False
+Rugby union,2019,World Rugby Under 20 Championship,secondary,30,False
+Rugby union,2019,World Rugby Under 20 Trophy,secondary,16,False
+Rugby union,2019,Americas Rugby Championship,secondary,15,False
+Rugby union,2019,Rugby Europe Trophy,secondary,10,False
+Rugby union,2019,World Rugby Pacific Nations Cup,secondary,9,False
+Rugby union,2019,Nations Cup,secondary,6,False
+Rugby union,2020,Autumn Nations Cup,reviewed,1,False
+Rugby union,2020,Six Nations Under 20,reviewed,1,False
+Rugby union,2021,Rugby Europe Trophy,secondary,6,False
+Tennis,2015,World TeamTennis,reviewed,1,False
+Tennis,2015,atp-wimbledon-mixed-doubles,tennis,46,True
+Tennis,2015,atp-us-open-mixed-doubles,tennis,27,True
+Tennis,2015,atp-roland-garros-mixed-doubles,tennis,7,True
+Tennis,2016,World TeamTennis,reviewed,1,False
+Tennis,2016,atp-wimbledon-mixed-doubles,tennis,44,True
+Tennis,2016,atp-roland-garros-mixed-doubles,tennis,29,True
+Tennis,2016,atp-us-open-mixed-doubles,tennis,29,True
+Tennis,2016,atp-australian-open-mixed-doubles,tennis,28,True
+Tennis,2017,World TeamTennis,reviewed,1,False
+Tennis,2017,atp-wimbledon-mixed-doubles,tennis,44,True
+Tennis,2017,atp-us-open-mixed-doubles,tennis,31,True
+Tennis,2017,atp-roland-garros-mixed-doubles,tennis,30,True
+Tennis,2017,atp-australian-open-mixed-doubles,tennis,29,True
+Tennis,2018,atp-wimbledon-mixed-doubles,tennis,42,True
+Tennis,2018,atp-australian-open-mixed-doubles,tennis,30,True
+Tennis,2018,atp-roland-garros-mixed-doubles,tennis,29,True
+Tennis,2018,atp-us-open-mixed-doubles,tennis,27,True
+Tennis,2019,atp-wimbledon-mixed-doubles,tennis,44,True
+Tennis,2019,atp-us-open-mixed-doubles,tennis,31,True
+Tennis,2019,atp-australian-open-mixed-doubles,tennis,30,True
+Tennis,2019,atp-roland-garros-mixed-doubles,tennis,30,True
+Tennis,2020,exhibition-national-tennis-tour-poland,tennis,101,False
+Tennis,2020,Battle of the Brits,reviewed,1,False
+Tennis,2020,Ultimate Tennis Showdown,reviewed,1,False
+Tennis,2020,World TeamTennis,reviewed,1,False
+Tennis,2020,atp-australian-open-mixed-doubles,tennis,30,True
+Tennis,2021,exhibition-uk-premier-tennis-series,tennis,129,False
+Tennis,2021,exhibition-uk-premier-tennis-series-women,tennis,129,False
+Tennis,2021,atp-us-open-mixed-doubles,tennis,28,True
+Tennis,2021,atp-australian-open-mixed-doubles,tennis,25,True
+Tennis,2021,atp-wimbledon-mixed-doubles,tennis,25,True
+Tennis,2021,atp-roland-garros-mixed-doubles,tennis,12,True

@@ -83,6 +83,41 @@ MATCHES = {
 }
 
 
+def supplied_scores(pool, query, probabilities, contracts, grades, signs):
+    """Score the same supplied label pairs under both models, including pushes."""
+    from itertools import combinations
+
+    from ml.pair_lab.predict import signed
+
+    original = pool.components(query)[0][0]
+    available = {}
+    for contract in contracts:
+        key = contract["label"], contract["side"]
+        if key not in signs or key[0] in available:
+            continue
+        try:
+            driver, values = signed(pool.sport, contract, pool)
+        except (TypeError, ValueError):
+            continue
+        outcome = int(np.sign(signs[key])) + 1
+        if grades.get(key) != {("LOSS", "PUSH", "WIN")[outcome]}:
+            continue
+        available[key[0]] = (driver, np.sign(values).astype(int) + 1, outcome)
+    loss = []
+    for (left, a, actual_a), (right, b, actual_b) in combinations(available.values(), 2):
+        if left == right:
+            continue
+        observed = np.eye(9)[3 * actual_a + actual_b]
+        loss.append([
+            float(np.sum((np.bincount(3 * a + b, weights=w, minlength=9) - observed) ** 2))
+            for w in (original, probabilities)
+        ])
+    if not loss:
+        return {"supplied_pairs": 0}
+    baseline, challenger = np.mean(loss, axis=0)
+    return {"supplied_pairs": len(loss), "release_brier": baseline, "conditional_brier": challenger}
+
+
 def phase_history(folder):
     d, x, ok, _, y = cr.observations(cr.CUTOFF)
     method = read(folder, "t20_report.json")["chosen"]
@@ -96,18 +131,39 @@ def phase_history(folder):
     return d, np.column_stack([q, y])
 
 
-def run(folder=DEFAULT):
+def run(folder=DEFAULT, *, weighted=False, conditional=False, audit=None, recover=False):
+    from . import weighting
+
+    if audit is not None and not conditional:
+        raise ValueError("A policy audit needs the conditional model")
+    if weighted and conditional:
+        raise ValueError("Select one replay model")
+    if conditional:
+        from ml.pair_lab import model
+        from ml.pair_lab.conditional import ConditionalPool
+        from ml.pair_lab.predict import t20_rows
+        from ml.pair_lab.scenarios import weights_for
+
+        coefficients = {s: weights_for(s, model(s, folder))
+                        for s in ("basketball", "soccer", "ice_hockey", "cricket")}
+
     cards = pd.read_csv(INTAKE / "CARDS.csv")
     lines = pd.read_csv(INTAKE / "PICKS.csv", keep_default_na=False)
     facts = pd.read_csv(INTAKE / "FACTS.csv")
     outcomes = pd.concat([pd.read_csv(f) for f in (INTAKE.parent.parent / "outcomes").glob("*/OUTCOMES.csv")])
-    history = {s: pd.read_csv(folder / (s + "_history.csv.gz")) for s in ("basketball", "soccer", "ice_hockey")}
+    history = {
+        s: pd.read_csv(folder / (s + "_history.csv.gz")) for s in ("basketball", "soccer", "ice_hockey")
+    }
     with threadpool_limits(1):
         cricket, paths = phase_history(folder)
     results = []
     for card in cards.itertuples(index=False):
         key = card.card_key
-        record = {"card_key": key, "sport": card.sport, "status": "UNSUPPORTED_COMPETITION"}
+        record = {
+            "card_key": key,
+            "sport": card.sport,
+            "status": "UNSUPPORTED_COMPETITION",
+        }
         results.append(record)
         p = lines[lines.card_key.eq(key)].copy()
         s = card.sport.lower().replace(" ", "_")
@@ -130,7 +186,30 @@ def run(folder=DEFAULT):
             overs = p[p.side.eq("OVER")].set_index("label").line.astype(float)
             assert set(overs.index) == {"L1", "L2"}
             base = (cricket.competition == g.competition) & (cricket.date < "2026") & np.isfinite(paths[:, 0])
-            result = cr.pair(paths[base], paths[ix, :4], overs["L2"], overs["L1"])
+            if conditional:
+                pool = ConditionalPool(s, paths[base])
+                query = paths[ix, :4]
+                probabilities = pool.predict(query, coefficients[s])
+                contracts = t20_rows(overs["L2"], overs["L1"], ("L2", "L1"))
+                early, full = (pool.values - [overs["L2"], overs["L1"]]).T
+                directions = {"over": 1, "under": -1}
+                joint = {
+                    f"{a}/{b}": float(probabilities[(early * x > 0) & (full * y > 0)].sum())
+                    for a, x in directions.items() for b, y in directions.items()
+                }
+                result = {"best_pair": max(joint, key=joint.get), "both_win_6_then_20": joint}
+            elif weighted:
+                if read(folder, "t20_report.json")["chosen"] != "form":
+                    raise ValueError("Sampling fit is for the T20 form model only")
+                result = weighting.t20_pair(
+                    paths[base],
+                    paths[ix, :4],
+                    overs["L2"],
+                    overs["L1"],
+                    weighting.settings(s, cr.CUTOFF),
+                )
+            else:
+                result = cr.pair(paths[base], paths[ix, :4], overs["L2"], overs["L1"])
             early, full = result["best_pair"].upper().split("/")
             choice = [("L2", early), ("L1", full)]
             prob = max(result["both_win_6_then_20"].values())
@@ -145,6 +224,8 @@ def run(folder=DEFAULT):
             comp = LEAGUES[card.competition]
             d = history[s]
             a, b = [ALIASES.get(k, k) for k in [card.home, card.away]]
+            if recover and comp == "Basketball/NCAA Division I Men" and a == "USC Upstate":
+                a = "South Carolina Upstate"
             day = datetime.fromisoformat(card.scheduled_start)
             if comp != "Basketball/NBL":
                 day -= timedelta(hours=16 if comp.endswith(("/NBA", "/NHL", "Men")) else 10)
@@ -158,14 +239,27 @@ def run(folder=DEFAULT):
                 record["status"] = "INSUFFICIENT_HISTORY"
                 continue
             archive = old[["pred_u", "pred_v", "u", "v", "y"]].to_numpy(float)
-            values, w = distribution(s, archive, [g.pred_u, g.pred_v])
+            if conditional:
+                pool = ConditionalPool(s, archive)
+                values = pool.paths
+                query = [g.pred_u, g.pred_v]
+                probabilities = pool.predict(query, coefficients[s])
+                w = probabilities
+            elif weighted:
+                values, w = weighting.distribution(
+                    s, archive, [g.pred_u, g.pred_v], weighting.settings(s, cr.CUTOFF)
+                )
+            else:
+                values, w = distribution(s, archive, [g.pred_u, g.pred_v])
             p["period"] = np.where(p.family.eq("PERIOD") & (s == "soccer"), "FIRST_HALF", "")
             contracts = p.to_dict("records")
             result = summarize(s, values, w, contracts)
             if not result["best"]:
                 record["status"] = "NO_PAIR"
                 continue
-            choice = [(result["rows"][i]["label"], result["rows"][i]["side"]) for i in result["best"]["indices"]]
+            choice = [
+                (result["rows"][i]["label"], result["rows"][i]["side"]) for i in result["best"]["indices"]
+            ]
             prob = result["best"]["both_win"]
             signs = {}
             for r in contracts:
@@ -174,8 +268,12 @@ def run(folder=DEFAULT):
                 except ValueError:
                     continue
         record.update(event=g.game_id, model_pair=str(choice), p_both=prob)
-        original = list(p.loc[p["rank"].isin(["1", "2"]), ["label", "side"]].itertuples(index=False, name=None))
+        original = list(
+            p.loc[p["rank"].isin(["1", "2"]), ["label", "side"]].itertuples(index=False, name=None)
+        )
         grades = outcomes[outcomes.card_key.eq(key)].groupby(["label", "side"]).grade.agg(set).to_dict()
+        if conditional:
+            record.update(supplied_scores(pool, query, probabilities, contracts, grades, signs))
 
         def wins(pair, signs=signs, grades=grades):
             if len(pair) != 2 or len({x[0] for x in pair}) < 2:
@@ -188,6 +286,8 @@ def run(folder=DEFAULT):
             return int(sum(signs[k] > 0 for k in pair))
 
         record["model_wins"] = wins(choice)
+        if audit is not None:
+            audit(card, g, pool, query, coefficients[s], contracts, grades, signs, record)
         record["original_wins"] = wins(original)
         record["status"] = "GRADED" if record["model_wins"] is not None else "GRADE_MISSING_OR_CONFLICT"
     return pd.DataFrame(results)

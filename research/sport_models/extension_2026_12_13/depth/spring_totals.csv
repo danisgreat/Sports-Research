@@ -1,0 +1,3 @@
+game,day,home,hruns,away,vruns,line_ok,reference,source
+632172,2020-07-20,New York Yankees,2,Philadelphia Phillies,2,False,https://www.mlb.com/amp/news/aaron-judge-hits-home-run-after-inning-ends.html,"https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2020-07-01&endDate=2020-07-31&hydrate=officials,lineups,gameInfo,weather,linescore,decisions"
+632099,2020-07-20,Chicago White Sox,5,Chicago Cubs,3,False,https://www.cubsinsider.com/2020/07/20/chicago-cubs-score-and-recap-7-20-20-white-sox-5-cubs-3-darvish-pitches-well-after-very-rough-start/,"https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2020-07-01&endDate=2020-07-31&hydrate=officials,lineups,gameInfo,weather,linescore,decisions"

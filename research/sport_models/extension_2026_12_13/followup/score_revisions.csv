@@ -1,0 +1,83 @@
+game_id,day,home,away,shot_home_decision,shot_away_decision,final_home,final_away,home_win,winner_changed,final_basis
+2014020755,20150203,ANA,CAR,5,3,5.0,4.0,True,False,team and game log
+2014021025,20150314,VAN,TOR,4,0,4.0,1.0,True,False,team and game log
+2014021114,20150327,EDM,DAL,3,0,4.0,0.0,True,False,team and game log
+2014021151,20150401,ANA,EDM,4,1,5.0,1.0,True,False,team and game log
+2014021164,20150403,DAL,STL,4,7,5.0,7.0,False,False,team and game log
+2015020143,20151029,DAL,VAN,4,2,4.0,3.0,True,False,team and results
+2015020182,20151104,CHI,STL,4,6,5.0,6.0,False,False,team and game log
+2015020251,20151114,TBL,FLA,4,3,4.0,5.0,False,False,team and results
+2015020304,20151122,CAR,LAK,4,2,4.0,3.0,True,False,team and game log
+2015020385,20151204,CGY,BOS,5,3,5.0,4.0,True,False,team and game log
+2015020420,20151209,VAN,NYR,2,0,2.0,1.0,True,False,team and game log
+2015020459,20151215,NSH,CGY,0,2,1.0,2.0,False,False,team and results
+2015020681,20160118,SJS,OTT,3,2,3.0,4.0,False,False,team and results
+2015020722,20160124,CAR,CGY,4,2,5.0,2.0,True,False,team and results
+2015020797,20160209,PHI,ANA,1,3,1.0,4.0,False,False,team and game log
+2015020818,20160212,BUF,MTL,5,4,6.0,4.0,True,False,team and game log
+2015020850,20160216,CBJ,BOS,0,2,1.0,2.0,False,False,team and results
+2015020903,20160224,BOS,PIT,4,1,5.0,1.0,True,False,team and results
+2015020933,20160228,BOS,TBL,1,3,1.0,4.0,False,False,team and game log
+2016020003,20161012,EDM,CGY,6,4,7.0,4.0,True,False,team and results
+2016020117,20161029,PHI,PIT,3,5,4.0,5.0,False,False,team and game log
+2016020379,20161205,PIT,OTT,7,5,8.0,5.0,True,False,team and results
+2016020525,20161227,ARI,DAL,1,3,2.0,3.0,False,False,team and results
+2016020569,20170103,TBL,WPG,4,5,4.0,6.0,False,False,team and results
+2016020576,20170104,VAN,ARI,2,0,3.0,0.0,True,False,team and results
+2016020838,20170214,TOR,NYI,7,0,7.0,1.0,True,False,team and game log
+2016021016,20170313,NYI,CAR,4,7,4.0,8.0,False,False,team and results
+2016021063,20170319,NJD,CBJ,1,2,1.0,4.0,False,False,team and results
+2017020080,20171016,DET,TBL,1,3,2.0,3.0,False,False,team and results
+2017020127,20171024,PHI,ANA,2,5,2.0,6.0,False,False,team and results
+2017020178,20171031,NYR,VGK,6,3,6.0,4.0,True,False,team and results
+2017020197,20171102,LAK,TOR,5,2,5.0,3.0,True,False,team and results
+2017020260,20171111,SJS,VAN,4,0,5.0,0.0,True,False,team and results
+2017020285,20171116,COL,WSH,5,2,6.0,2.0,True,False,team and results
+2017020388,20171201,BUF,PIT,0,3,0.0,4.0,False,False,team and results
+2017020803,20180203,VAN,TBL,2,3,2.0,4.0,False,False,team and results
+2017020862,20180212,EDM,FLA,4,6,5.0,7.0,False,False,team and results
+2017021045,20180309,OTT,CGY,0,2,1.0,2.0,False,False,team and results
+2017021047,20180309,VAN,MIN,2,3,2.0,5.0,False,False,team and results
+2017021229,20180403,NJD,NYR,4,2,5.0,2.0,True,False,team and results
+2018020075,20181015,MTL,DET,6,3,7.0,3.0,True,False,team and results
+2018020191,20181101,SJS,CBJ,1,3,1.0,4.0,False,False,team and game log
+2018020205,20181103,LAK,CBJ,3,1,4.0,1.0,True,False,team and game log
+2018020437,20181206,VAN,NSH,4,3,5.0,3.0,True,False,team and results
+2018020511,20181216,VAN,EDM,3,2,4.0,2.0,True,False,team and results
+2018020517,20181218,BUF,FLA,2,4,2.0,5.0,False,False,team and results
+2018020526,20181218,VAN,TBL,1,3,2.0,5.0,False,False,team and results
+2018020616,20190102,DET,CGY,2,5,3.0,5.0,False,False,team and results
+2018020667,20190108,SJS,EDM,6,2,7.0,2.0,True,False,team and results
+2018020670,20190109,ANA,OTT,1,3,1.0,2.0,False,False,team and results
+2018020808,20190204,DAL,ARI,1,2,5.0,4.0,True,True,team and results
+2018020915,20190218,SJS,BOS,4,6,5.0,6.0,False,False,team and results
+2018021069,20190311,CHI,ARI,6,1,7.0,1.0,True,False,team and results
+2018021068,20190311,MIN,SJS,0,2,0.0,3.0,False,False,team and results
+2018021078,20190312,CGY,NJD,8,4,9.0,4.0,True,False,team and results
+2018030121,20190411,BOS,TOR,1,3,1.0,4.0,False,False,team and results
+2018030135,20190420,WSH,CAR,5,0,6.0,0.0,True,False,team and results
+2018030127,20190423,BOS,TOR,4,1,5.0,1.0,True,False,team and results
+2018030325,20190519,SJS,STL,0,4,0.0,5.0,False,False,team and results
+2019020019,20191005,TOR,MTL,5,4,5.0,6.0,False,False,team and results
+2019020122,20191019,LAK,CGY,4,0,4.0,1.0,True,False,team and game log
+2019020158,20191025,OTT,NYI,2,3,2.0,4.0,False,False,team and results
+2019020212,20191102,DAL,MTL,3,1,4.0,1.0,True,False,team and results
+2019020225,20191105,NYI,OTT,3,1,4.0,1.0,True,False,team and results
+2019020414,20191130,EDM,VAN,2,4,2.0,5.0,False,False,results and game log
+2019020548,20191220,FLA,DAL,6,4,7.0,4.0,True,False,team and results
+2019020615,20191231,VGK,ANA,4,2,5.0,2.0,True,False,team and results
+2019020663,20200107,TBL,VAN,6,2,9.0,2.0,True,False,results and game log
+2019020803,20200201,CGY,EDM,3,7,3.0,8.0,False,False,team and results
+2019020897,20200215,TBL,PHI,3,1,5.0,3.0,True,False,results and game log
+2019020958,20200222,LAK,COL,0,1,1.0,2.0,False,False,team and results
+2019020876,20200311,ANA,STL,1,2,2.0,4.0,False,False,results and game log
+2019030002,20200803,TBL,WSH,4,3,3.0,2.0,True,False,results and game log
+2020020256,20210215,TBL,FLA,4,5,4.0,6.0,False,False,team and results
+2020020568,20210316,COL,ANA,8,3,8.0,4.0,True,False,team and results
+2020020509,20210324,PIT,BUF,5,1,5.0,2.0,True,False,team and results
+2020020547,20210328,DAL,FLA,1,3,1.0,4.0,False,False,team and results
+2020020591,20210403,NSH,CHI,2,0,3.0,0.0,True,False,team and results
+2020020631,20210408,DET,NSH,1,6,1.0,7.0,False,False,team and results
+2020020347,20210429,TBL,DAL,2,0,3.0,0.0,True,False,team and results
+2021020020,20211016,BOS,DAL,2,1,3.0,1.0,True,False,team and results
+2021020119,20211030,PIT,NJD,2,3,2.0,4.0,False,False,team and results

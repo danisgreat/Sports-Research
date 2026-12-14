@@ -1,5 +1,7 @@
 # Test the sports models in another AI chat
 
+For an upcoming game in the local research workspace, follow the [14 December game log workflow](research/sport_models/refresh_2026_12_14/README.md). Run `python -m ml.sport_models.refresh.portable` to verify the nine new shareable fits. The AFL fit requires the original private workspace. Game logs return individual and four-way joint probabilities. The portable check below still tests the original release.
+
 The 12 December 2026 research release includes fitted models. You can run inference without the original training machine. Use a chat with repository access and a Python runtime. A chat with only a browser can review the [saved cricket results](research/sport_models/README.md).
 
 ## Prompt to paste

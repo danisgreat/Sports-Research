@@ -1,0 +1,999 @@
+sport,rank,year,feed,league,substitute,score_basis,samples,first,last,venues,officials,lineups,scoring_logs,reports_linked,mean_total,sd_total
+American football,3,2015,gridiron,CFL,False,published score,22,2015-06-12,2015-11-22,22,0,0,0,0,47.09090909090909,13.219426869318001
+American football,3,2016,gridiron,CFL,False,published score,22,2016-06-11,2016-11-27,22,0,0,0,0,53.27272727272727,15.657591550432436
+American football,3,2017,gridiron,CFL,False,published score,22,2017-06-06,2017-11-26,22,0,0,0,0,49.77272727272727,15.237584542307966
+American football,3,2017,league_cfl,CFL,False,published score,81,2017-06-22,2017-11-04,0,0,0,0,0,53.08641975308642,13.92946295704199
+American football,3,2018,gridiron,CFL,False,published score,16,2018-06-16,2018-11-03,0,0,0,0,0,48.875,17.92530799363477
+American football,3,2018,league_cfl,CFL,False,published score,81,2018-06-14,2018-11-03,0,0,0,0,0,50.839506172839506,13.23580068424598
+American football,3,2019,gridiron,CFL,False,published score,19,2019-05-31,2019-11-02,0,0,0,0,0,48.78947368421053,12.74353407884616
+American football,3,2019,league_cfl,CFL,False,published score,81,2019-06-13,2019-11-02,0,0,0,0,0,49.49382716049383,14.039340668982751
+American football,3,2021,gridiron,CFL,False,published score,14,2021-08-07,2021-11-20,0,0,0,0,0,41.285714285714285,9.441549509633317
+American football,3,2021,league_cfl,CFL,False,published score,63,2021-08-05,2021-11-20,0,0,0,0,0,43.095238095238095,11.294752258081122
+American football,4,2015,gridiron,NCAA FCS,False,published score,14,2015-08-29,2015-12-18,0,0,0,0,0,50.5,11.824030290374443
+American football,4,2016,gridiron,NCAA FCS,False,published score,13,2016-01-09,2016-12-16,0,0,0,0,0,46.15384615384615,16.811931050329274
+American football,4,2017,gridiron,NCAA FCS,False,published score,14,2017-09-02,2017-12-15,0,0,0,0,0,51.785714285714285,13.015839885005034
+American football,4,2018,gridiron,NCAA FCS,False,published score,15,2018-01-06,2018-12-14,0,0,0,0,0,51.93333333333333,18.675678096951458
+American football,4,2019,gridiron,NCAA FCS,False,published score,16,2019-01-05,2019-12-21,0,0,0,0,0,50.4375,19.001644665659864
+American football,4,2020,gridiron,NCAA FCS,False,published score,11,2020-01-11,2020-10-03,0,0,0,0,0,45.27272727272727,12.37005181145907
+American football,4,2021,gridiron,NCAA FCS,False,published score,14,2021-09-04,2021-12-17,0,0,0,0,0,45.0,15.96149212226823
+American football,7,2015,euro_bowls,German_Bowl,False,published score,1,2015-10-10,2015-10-10,1,0,0,0,0,72.0,
+American football,7,2016,euro_bowls,German_Bowl,False,published score,1,2016-10-08,2016-10-08,1,0,0,0,0,51.0,
+American football,7,2017,euro_bowls,German_Bowl,False,published score,1,2017-10-07,2017-10-07,1,0,0,0,0,27.0,
+American football,7,2018,euro_bowls,German_Bowl,False,published score,1,2018-10-13,2018-10-13,1,0,0,0,0,40.0,
+American football,7,2021,euro_bowls,German_Bowl,False,published score,1,2021-10-09,2021-10-09,1,0,0,0,0,47.0,
+American football,9,2016,cups,Tazon Mexico,False,published score,1,2016-04-10,2016-04-10,1,0,0,0,0,42.0,
+American football,9,2017,cups,Tazon Mexico,False,published score,1,2017-04-30,2017-04-30,1,0,0,0,0,42.0,
+American football,9,2018,cups,Tazon Mexico,False,published score,1,2018-04-22,2018-04-22,1,0,0,0,0,17.0,
+American football,9,2019,cups,Tazon Mexico,False,published score,1,2019-05-12,2019-05-12,1,0,0,0,0,36.0,
+American football,11,2015,championship,NCAA II,False,published score,1,2015-12-19,2015-12-19,1,1,0,0,0,41.0,
+American football,11,2015,clubs,NCAA II,False,published score,11,2015-09-12,2015-11-21,0,0,0,0,0,66.54545454545455,19.760382771412278
+American football,11,2015,gridiron,NCAA II,False,published score,15,2015-09-03,2015-12-19,0,0,0,0,0,53.666666666666664,12.652874696891537
+American football,11,2016,championship,NCAA II,False,published score,1,2016-12-17,2016-12-17,1,1,0,0,0,32.0,
+American football,11,2016,clubs,NCAA II,False,published score,15,2016-09-01,2016-12-10,0,0,0,0,0,61.06666666666667,15.021254782410667
+American football,11,2016,gridiron,NCAA II,False,published score,15,2016-09-01,2016-12-17,0,0,0,0,0,57.46666666666667,18.185027855223044
+American football,11,2017,championship,NCAA II,False,published score,1,2017-12-16,2017-12-16,1,1,0,0,0,64.0,
+American football,11,2017,clubs,NCAA II,False,published score,13,2017-09-09,2017-12-02,0,0,0,0,0,44.84615384615385,17.582406707872092
+American football,11,2018,championship,NCAA II,False,published score,1,2018-12-15,2018-12-15,1,1,0,0,0,96.0,
+American football,11,2018,clubs,NCAA II,False,published score,16,2018-08-30,2018-12-15,0,0,0,0,0,59.8125,13.663668370292559
+American football,11,2019,championship,NCAA II,False,published score,1,2019-12-21,2019-12-21,1,1,0,0,0,88.0,
+American football,11,2019,clubs,NCAA II,False,published score,13,2019-09-05,2019-12-14,0,0,0,0,0,50.07692307692308,16.147556773196058
+American football,11,2021,championship,NCAA II,False,published score,1,2021-12-18,2021-12-18,1,1,0,0,0,75.0,
+American football,11,2021,clubs,NCAA II,False,published score,14,2021-09-02,2021-12-18,0,0,0,0,0,65.5,15.169554529233368
+American football,12,2015,clubs,NCAA III,False,published score,14,2015-09-12,2015-12-12,0,0,0,0,0,52.214285714285715,17.169644821507035
+American football,12,2015,gridiron,NCAA III,False,published score,15,2015-09-05,2015-12-18,0,0,0,0,0,62.6,16.229602582934678
+American football,12,2016,clubs,NCAA III,False,published score,15,2016-09-03,2016-12-03,0,0,0,0,0,54.06666666666667,14.897107421369073
+American football,12,2017,gridiron,NCAA III,False,published score,15,2017-09-02,2017-12-15,0,0,0,0,0,63.4,23.240358984195698
+American football,12,2018,clubs,NCAA III,False,published score,2,2018-12-01,2018-12-14,0,0,0,0,0,39.5,0.7071067811865476
+American football,12,2018,gridiron,NCAA III,False,published score,15,2018-09-01,2018-12-14,0,0,0,0,0,61.13333333333333,15.619889640485697
+American football,12,2021,clubs,NCAA III,False,published score,15,2021-09-04,2021-12-17,0,0,0,0,0,58.86666666666667,22.090290907567343
+American football,13,2015,championship,NAIA,False,published score,1,2015-12-19,2015-12-19,1,0,0,0,0,45.0,
+American football,13,2015,clubs,NAIA,False,published score,12,2015-09-05,2015-12-05,0,0,0,0,0,69.75,13.383334276765128
+American football,13,2015,gridiron,NAIA,False,published score,14,2015-08-29,2015-12-19,0,0,0,0,0,56.07142857142857,17.00436272397033
+American football,13,2016,championship,NAIA,False,published score,1,2016-12-17,2016-12-17,1,1,0,0,0,55.0,
+American football,13,2016,clubs,NAIA,False,published score,14,2016-08-27,2016-12-17,0,0,0,0,0,61.285714285714285,16.66608057577551
+American football,13,2017,championship,NAIA,False,published score,1,2017-12-16,2017-12-16,1,0,0,0,0,37.0,
+American football,13,2017,clubs,NAIA,False,published score,14,2017-09-02,2017-12-16,0,0,0,0,0,60.857142857142854,16.924525412535516
+American football,13,2018,championship,NAIA,False,published score,1,2018-12-15,2018-12-15,1,0,0,0,0,63.0,
+American football,13,2018,clubs,NAIA,False,published score,27,2018-08-25,2018-12-15,0,0,0,0,0,62.851851851851855,17.913689873956315
+American football,13,2019,championship,NAIA,False,published score,1,2019-12-21,2019-12-21,1,1,0,0,0,78.0,
+American football,13,2019,clubs,NAIA,False,published score,24,2019-08-31,2019-12-21,0,0,0,0,0,60.083333333333336,14.452069707850839
+American football,13,2021,clubs,NAIA,False,published score,14,2021-09-04,2021-12-18,0,0,0,0,0,73.71428571428571,16.045265639762697
+American football,17,2017,euro_bowls,Austrian_Bowl,False,published score,1,2017-07-29,2017-07-29,1,0,0,0,0,71.0,
+American football,17,2018,euro_bowls,Austrian_Bowl,False,published score,1,2018-07-21,2018-07-21,1,0,0,0,0,99.0,
+American football,17,2019,euro_bowls,Austrian_Bowl,False,published score,1,2019-07-27,2019-07-27,1,0,0,0,0,76.0,
+American football,17,2021,euro_bowls,Austrian_Bowl,False,published score,1,2021-07-31,2021-07-31,1,0,0,0,0,49.0,
+American football,18,2015,cups,Casque de Diamant,False,published score,1,2015-06-20,2015-06-20,1,0,0,0,0,35.0,
+American football,18,2016,cups,Casque de Diamant,False,published score,1,2016-06-25,2016-06-25,1,0,0,0,0,45.0,
+American football,18,2017,cups,Casque de Diamant,False,published score,1,2017-06-24,2017-06-24,1,0,0,0,0,84.0,
+American football,18,2018,cups,Casque de Diamant,False,published score,1,2018-06-30,2018-06-30,1,0,0,0,0,34.0,
+American football,18,2019,cups,Casque de Diamant,False,published score,1,2019-06-29,2019-06-29,1,0,0,0,0,31.0,
+American football,19,2015,euro_bowls,BritBowl,False,published score,1,2015-09-05,2015-09-05,1,0,0,0,0,39.0,
+American football,19,2016,euro_bowls,BritBowl,False,published score,1,2016-08-27,2016-08-27,1,0,0,0,0,51.0,
+American football,19,2017,euro_bowls,BritBowl,False,published score,1,2017-08-26,2017-08-26,1,0,0,0,0,62.0,
+American football,19,2018,euro_bowls,BritBowl,False,published score,1,2018-09-08,2018-09-08,1,0,0,0,0,82.0,
+American football,19,2019,euro_bowls,BritBowl,False,published score,1,2019-09-01,2019-09-01,1,0,0,0,0,85.0,
+Australian rules,2,2017,aus,AFL_Women's,False,published score,29,2017-02-03,2017-03-25,29,0,0,0,0,65.75862068965517,18.821824665633308
+Australian rules,2,2018,aus,AFL_Women's,False,published score,29,2018-02-02,2018-03-24,29,0,0,0,0,69.79310344827586,18.976262070478676
+Australian rules,2,2019,aus,AFL_Women's,False,published score,38,2019-02-02,2019-03-31,38,0,0,0,0,72.47368421052632,20.55544491830507
+Australian rules,2,2020,aus,AFL_Women's,False,published score,46,2020-02-07,2020-03-22,46,0,0,0,0,64.97826086956522,19.088669274886357
+Australian rules,2,2021,aus,AFL_Women's,False,published score,68,2021-01-28,2021-04-17,68,0,0,0,0,70.44117647058823,19.178176615537556
+Australian rules,3,2015,aus,VFL,False,published score,143,2015-04-17,2015-09-27,143,1,0,0,0,167.6013986013986,32.84537823301135
+Australian rules,3,2016,aus,VFL,False,published score,143,2016-04-09,2016-09-25,143,1,0,0,0,165.74825174825176,32.07988895072902
+Australian rules,3,2017,aus,VFL,False,published score,135,2017-04-08,2017-09-24,135,1,0,0,0,170.0814814814815,30.170176994482247
+Australian rules,3,2018,aus,VFL,False,published score,8,2018-09-01,2018-09-23,8,1,0,0,0,154.125,23.79938474594909
+Australian rules,3,2019,aus,VFL,False,published score,8,2019-08-31,2019-09-15,8,0,0,0,0,140.0,35.552777669262355
+Australian rules,3,2021,aus,VFL,False,published score,107,2021-04-16,2021-08-01,107,0,0,0,0,162.09345794392524,32.72081234583469
+Australian rules,4,2015,aus,SANFL,False,published score,96,2015-04-02,2015-09-27,96,1,0,0,0,150.55208333333334,35.968954388813714
+Australian rules,4,2016,aus,SANFL,False,published score,95,2016-03-24,2016-09-25,95,1,0,0,0,164.3578947368421,29.577131688603142
+Australian rules,4,2017,aus,SANFL,False,published score,93,2017-04-07,2017-09-24,93,1,0,0,0,157.55913978494624,29.959560557811994
+Australian rules,4,2018,aus,SANFL,False,published score,96,2018-03-30,2018-09-23,96,1,0,0,0,158.97916666666666,32.533376923324255
+Australian rules,4,2019,aus,SANFL,False,published score,96,2019-03-29,2019-09-22,96,1,0,0,0,155.78125,32.83714300188608
+Australian rules,4,2020,aus,SANFL,False,published score,59,2020-06-27,2020-10-11,59,0,0,0,0,143.91525423728814,25.699381540655416
+Australian rules,4,2021,aus,SANFL,False,published score,93,2021-04-01,2021-10-03,93,0,0,0,0,144.81720430107526,29.180452896237682
+Australian rules,5,2015,aus,WAFL,False,published score,6,2015-09-06,2015-09-27,6,1,0,0,0,171.16666666666666,21.404828115793567
+Australian rules,5,2015,wafl,WAFL,False,published score,96,2015-03-20,2015-09-27,96,0,0,0,0,160.23958333333334,30.813443679723772
+Australian rules,5,2016,aus,WAFL,False,published score,6,2016-09-03,2016-09-25,6,1,0,0,0,154.83333333333334,25.529721241460248
+Australian rules,5,2016,wafl,WAFL,False,published score,96,2016-03-19,2016-09-25,96,0,0,0,0,151.83333333333334,32.81388238524942
+Australian rules,5,2017,aus,WAFL,False,published score,6,2017-09-02,2017-09-24,6,1,0,0,0,153.5,23.492552011222617
+Australian rules,5,2017,wafl,WAFL,False,published score,96,2017-03-18,2017-09-24,96,0,0,0,0,165.9375,32.42767255552611
+Australian rules,5,2018,aus,WAFL,False,published score,6,2018-09-01,2018-09-23,6,1,0,0,0,168.66666666666666,21.70407027879026
+Australian rules,5,2018,wafl,WAFL,False,published score,87,2018-03-30,2018-09-23,87,0,0,0,0,166.75862068965517,30.342603986474735
+Australian rules,5,2019,aus,WAFL,False,published score,5,2019-08-31,2019-09-15,5,0,0,0,0,120.8,29.676590100616345
+Australian rules,5,2019,wafl,WAFL,False,published score,96,2019-04-06,2019-09-22,96,0,0,0,0,141.70833333333334,28.046546524123514
+Australian rules,5,2020,aus,WAFL,False,published score,40,2020-07-18,2020-10-04,40,1,0,0,0,123.5,24.153356192972762
+Australian rules,5,2020,wafl,WAFL,False,published score,40,2020-07-18,2020-10-04,40,0,0,0,0,123.5,24.153356192972765
+Australian rules,5,2021,aus,WAFL,False,published score,94,2021-04-02,2021-10-02,94,1,0,0,0,150.72340425531914,30.10926491045113
+Australian rules,5,2021,wafl,WAFL,False,published score,94,2021-04-02,2021-10-02,94,0,0,0,0,151.40425531914894,29.958867554338774
+Australian rules,6,2016,aus,VFL_Women's,False,published score,4,2016-08-28,2016-09-18,4,0,0,0,0,102.5,19.55334583474995
+Australian rules,6,2017,aus,VFL_Women's,False,published score,4,2017-09-10,2017-09-24,4,0,0,0,0,69.75,20.02290355234891
+Australian rules,6,2018,aus,VFL_Women's,False,published score,4,2018-09-08,2018-09-23,4,0,0,0,0,66.25,20.02290355234891
+Australian rules,6,2019,aus,VFL_Women's,False,published score,7,2019-08-31,2019-09-22,7,0,0,0,0,70.42857142857143,30.42946566984673
+Australian rules,6,2021,aus,VFL_Women's,False,published score,6,2021-07-03,2021-07-31,6,0,0,0,0,59.5,18.8547076349648
+Australian rules,7,2017,aus,SANFL_Women's_League,False,published score,1,2017-04-01,2017-04-01,1,0,0,0,0,103.0,
+Australian rules,7,2018,aus,SANFL_Women's_League,False,published score,2,2018-04-14,2018-04-25,2,0,0,0,0,41.5,19.091883092036785
+Australian rules,7,2019,aus,SANFL_Women's_League,False,published score,4,2019-05-10,2019-05-26,4,0,0,0,0,44.25,9.17877987534291
+Australian rules,7,2019,aus,WAFL_Women's,False,published score,4,2019-09-01,2019-09-14,4,0,0,0,0,67.25,13.573871960498227
+Australian rules,7,2020,aus,SANFL_Women's_League,False,published score,2,2020-08-09,2020-08-09,2,0,0,0,0,57.5,21.920310216782973
+Australian rules,7,2020,aus,WAFL_Women's,False,published score,4,2020-09-06,2020-09-19,4,0,0,0,0,62.0,22.73030282830976
+Australian rules,7,2021,aus,SANFL_Women's_League,False,published score,3,2021-05-22,2021-06-05,3,1,0,0,0,50.0,9.643650760992955
+Australian rules,7,2021,aus,WAFL_Women's,False,published score,4,2021-06-20,2021-07-11,4,0,0,0,0,42.5,15.716233645501712
+Australian rules,9,2015,aus,TSL,False,published score,6,2015-04-03,2015-09-19,6,0,0,0,0,176.33333333333334,15.895492023421818
+Australian rules,9,2016,aus,TSL,False,published score,1,2016-09-17,2016-09-17,1,0,0,0,0,100.0,
+Australian rules,9,2017,aus,TSL,False,published score,81,2017-03-31,2017-09-23,81,0,0,0,0,159.1604938271605,35.541685662797235
+Australian rules,9,2018,aus,TSL,False,published score,63,2018-03-30,2018-08-18,63,0,0,0,0,159.9206349206349,31.00848041512015
+Australian rules,9,2019,aus,TSL,False,published score,69,2019-03-30,2019-09-21,69,0,0,0,0,145.7391304347826,28.216939100014255
+Australian rules,9,2020,aus,TSL,False,published score,3,2020-10-10,2020-10-17,3,0,0,0,0,123.66666666666667,35.837596645608556
+Australian rules,9,2021,aus,TSL,False,published score,65,2021-04-02,2021-09-12,65,0,0,0,0,146.52307692307693,27.90559290509011
+Australian rules,10,2017,international,Men's tournament,False,published score,45,2017-08-06,2017-08-19,45,0,0,0,0,82.73333333333333,25.060290936423346
+Australian rules,10,2017,international,Women's Tournament,False,published score,20,2017-08-06,2017-08-19,20,0,0,0,0,80.45,50.33202914541333
+Baseball,2,2015,npb_games,NPB,False,published score,878,2015-03-27,2015-10-29,0,0,0,0,0,7.5,4.0486635040167425
+Baseball,2,2016,npb_games,NPB,False,published score,880,2016-03-25,2016-10-29,0,0,0,0,0,7.992045454545455,4.114535448225059
+Baseball,2,2017,npb_games,NPB,False,published score,882,2017-03-31,2017-11-04,0,0,0,0,0,7.970521541950113,4.247885707660577
+Baseball,2,2018,npb_games,NPB,False,published score,879,2018-03-30,2018-11-03,0,0,0,0,0,8.639362912400456,4.407836007892376
+Baseball,2,2019,npb_games,NPB,False,published score,878,2019-03-29,2019-10-23,0,0,0,0,0,8.52619589977221,4.317620218275897
+Baseball,2,2020,npb_games,NPB,False,published score,726,2020-06-19,2020-11-25,0,0,0,0,0,8.225895316804408,4.184858283439784
+Baseball,2,2021,npb_games,NPB,False,published score,876,2021-03-26,2021-11-27,0,0,0,0,0,7.4714611872146115,4.206971972425963
+Baseball,3,2015,korean,Korean Series,False,published score,5,2015-10-26,2015-10-31,5,0,0,0,0,10.4,5.176871642217914
+Baseball,3,2016,korean,Korean Series,False,published score,4,2016-10-29,2016-11-02,4,0,0,0,0,5.5,3.3166247903554
+Baseball,3,2017,korean,Korean Series,False,published score,5,2017-10-25,2017-10-30,5,0,0,0,0,7.4,4.393176527297759
+Baseball,3,2018,korean,Korean Series,False,published score,6,2018-11-04,2018-11-12,6,0,0,0,0,7.666666666666667,2.943920288775949
+Baseball,3,2019,korean,Korean Series,False,published score,4,2019-10-22,2019-10-26,4,0,0,0,0,12.25,6.18465843842649
+Baseball,3,2020,korean,Korean Series,False,published score,6,2020-11-17,2020-11-24,6,0,0,0,0,7.333333333333333,3.5023801430836525
+Baseball,3,2021,korean,Korean Series,False,published score,4,2021-11-14,2021-11-18,4,0,0,0,0,7.25,3.4034296427770228
+Baseball,4,2017,classic,World Baseball Classic,False,published score,40,2017-03-06,2017-03-22,40,0,0,0,0,10.375,5.2851388163124255
+Baseball,9,2015,team_games,Premier12,False,published score,37,2015-11-08,2015-11-21,37,0,0,0,0,9.756756756756756,4.264878566757698
+Baseball,9,2019,team_games,Premier12,False,published score,28,2019-11-02,2019-11-17,28,0,0,0,0,6.0,2.523959264800121
+Baseball,12,2015,finals,Caribbean Series,False,published score,12,2015-02-02,2015-02-08,12,0,0,0,0,6.916666666666667,2.678477631835372
+Baseball,12,2016,finals,Caribbean Series,False,published score,10,2016-02-01,2016-02-07,10,0,0,0,0,9.3,4.2176876234364356
+Baseball,12,2017,finals,Caribbean Series,False,published score,12,2017-02-01,2017-02-06,12,0,0,0,0,7.416666666666667,3.848455022552045
+Baseball,12,2018,finals,Caribbean Series,False,published score,12,2018-02-02,2018-02-07,12,0,0,0,0,11.25,3.7446932147677026
+Baseball,12,2019,finals,Caribbean Series,False,published score,12,2019-02-04,2019-02-10,12,0,0,0,0,6.166666666666667,4.407294229370491
+Baseball,12,2020,finals,Caribbean Series,False,published score,15,2020-02-01,2020-02-06,15,0,0,0,0,5.6,3.3763886032268267
+Baseball,12,2021,finals,Caribbean Series,False,published score,16,2021-01-31,2021-02-05,16,0,0,0,0,7.75,5.144576432192126
+Basketball,2,2015,euro,EuroLeague,False,published score,257,2015-01-02,2015-12-30,257,257,0,0,0,154.1828793774319,16.95287640016583
+Basketball,2,2016,euro,EuroLeague,False,published score,242,2016-01-07,2016-12-30,242,242,0,0,0,158.21487603305786,18.109719364522114
+Basketball,2,2017,euro,EuroLeague,False,published score,259,2017-01-05,2017-12-29,259,259,0,0,0,157.22779922779924,16.849488737621222
+Basketball,2,2018,euro,EuroLeague,False,published score,260,2018-01-04,2018-12-28,260,260,0,0,0,163.47307692307692,16.091055039121958
+Basketball,2,2019,euro,EuroLeague,False,published score,284,2019-01-03,2019-12-27,284,284,0,0,0,160.60915492957747,18.14854452955617
+Basketball,2,2020,euro,EuroLeague,False,published score,257,2020-01-02,2020-12-30,257,257,0,0,0,159.16342412451363,16.748733182828243
+Basketball,2,2021,euro,EuroLeague,False,published score,335,2021-01-05,2021-12-30,335,335,0,0,0,156.76716417910447,16.76911178916508
+Basketball,3,2019,team_games,FIBA World Cup,False,published score,80,2019-08-31,2019-09-09,0,0,0,0,0,158.025,18.708946617709504
+Basketball,6,2015,nbl,NBL Australia,False,published score,136,2015-01-02,2015-12-31,136,0,0,0,0,167.53676470588235,19.012630534087275
+Basketball,6,2016,nbl,NBL Australia,False,published score,127,2016-01-02,2016-12-31,127,0,0,0,0,170.49606299212599,20.38240527254851
+Basketball,6,2017,nbl,NBL Australia,False,published score,160,2017-01-01,2017-12-31,160,0,0,0,0,168.5125,18.505136971652565
+Basketball,6,2018,nbl,NBL Australia,False,published score,150,2018-01-04,2018-12-31,150,0,0,0,0,172.32,21.592106437369296
+Basketball,6,2019,nbl,NBL Australia,False,published score,161,2019-01-03,2019-12-31,161,121,0,0,120,183.54037267080744,18.72965355686667
+Basketball,6,2020,nbl,NBL Australia,False,published score,50,2020-01-01,2020-12-31,50,50,0,0,50,180.14,18.64054172813568
+Basketball,6,2021,nbl,NBL Australia,False,published score,193,2021-01-09,2021-12-31,193,171,0,0,189,168.85492227979276,16.60414384521134
+Basketball,8,2016,japan_games,B1,False,published score,253,2016-09-22,2016-12-31,0,0,0,0,0,152.2608695652174,17.202664823178804
+Basketball,8,2017,japan_games,B1,False,published score,554,2017-01-01,2017-12-31,0,0,0,0,0,153.79061371841155,17.907523709583277
+Basketball,8,2018,japan_games,B1,False,published score,556,2018-01-04,2018-12-31,0,0,0,0,0,153.49460431654677,19.283049729495062
+Basketball,8,2019,japan_games,B1,False,published score,368,2019-01-04,2019-12-30,0,0,0,0,0,154.52717391304347,17.530800319405884
+Basketball,8,2020,japan_games,B1,False,published score,470,2020-01-02,2020-12-27,0,0,0,0,0,159.69787234042553,18.096466091910074
+Basketball,8,2021,japan_games,B1,False,published score,619,2021-01-01,2021-12-29,0,0,0,0,0,160.7221324717286,17.32696267597572
+Basketball,9,2015,euro,EuroCup,False,published score,306,2015-01-06,2015-12-16,306,306,0,0,0,157.22875816993465,16.974618171239058
+Basketball,9,2016,euro,EuroCup,False,published score,206,2016-01-05,2016-12-14,206,206,0,0,0,159.61650485436894,17.206734909940113
+Basketball,9,2017,euro,EuroCup,False,published score,186,2017-01-04,2017-12-27,186,186,0,0,0,162.2688172043011,18.451186022054493
+Basketball,9,2018,euro,EuroCup,False,published score,184,2018-01-02,2018-12-19,184,184,0,0,0,161.79347826086956,19.251875527668943
+Basketball,9,2019,euro,EuroCup,False,published score,186,2019-01-02,2019-12-18,186,186,0,0,0,157.10752688172042,17.401436638791292
+Basketball,9,2020,euro,EuroCup,False,published score,168,2020-01-07,2020-12-30,168,168,0,0,0,160.48214285714286,17.838588735527196
+Basketball,9,2021,euro,EuroCup,False,published score,144,2021-01-12,2021-12-22,144,144,0,0,0,162.00694444444446,20.461971047036474
+Cricket,8,2018,sheets,Mzansi Super League,True,aggregate innings runs,29,2018-11-16,2018-12-16,29,29,29,0,0,300.7241379310345,59.042899991521985
+Cricket,8,2019,sheets,Mzansi Super League,True,aggregate innings runs,25,2019-11-08,2019-12-16,25,25,25,0,0,315.68,56.312165648285976
+Cricket,11,2015,cricket_cards,Sheffield Shield,False,aggregate innings runs,26,2015-02-07,2015-12-06,0,26,0,0,0,980.6923076923077,188.26593302682653
+Cricket,11,2016,cricket_cards,Sheffield Shield,False,aggregate innings runs,31,2016-02-03,2016-12-05,0,31,0,0,0,1020.6774193548387,198.95181780132498
+Cricket,11,2017,cricket_cards,Sheffield Shield,False,aggregate innings runs,30,2017-02-01,2017-12-03,0,30,0,0,0,956.2666666666667,249.26760766269868
+Cricket,11,2017,sheets,Sheffield Shield,False,aggregate innings runs,5,2017-03-26,2017-12-03,5,5,5,0,0,961.6,309.97225682309056
+Cricket,11,2018,cricket_cards,Sheffield Shield,False,aggregate innings runs,34,2018-02-08,2018-12-07,0,34,0,0,0,999.0882352941177,171.07031473832689
+Cricket,11,2018,sheets,Sheffield Shield,False,aggregate innings runs,12,2018-02-08,2018-11-27,12,12,12,0,0,955.0,197.6581070250529
+Cricket,11,2019,cricket_cards,Sheffield Shield,False,aggregate innings runs,30,2019-02-23,2019-12-07,0,30,0,0,0,935.4333333333333,240.9935874570158
+Cricket,11,2019,sheets,Marsh Sheffield Shield,False,aggregate innings runs,9,2019-10-10,2019-12-07,9,9,9,0,0,973.0,147.61520924349225
+Cricket,11,2019,sheets,Sheffield Shield,False,aggregate innings runs,9,2019-02-23,2019-03-20,9,9,9,0,0,1010.8888888888889,221.4630016754742
+Cricket,11,2020,cricket_cards,Sheffield Shield,False,aggregate innings runs,18,2020-02-14,2020-11-08,0,18,0,0,0,1063.0555555555557,152.68671201562955
+Cricket,11,2020,sheets,Marsh Sheffield Shield,False,aggregate innings runs,9,2020-02-14,2020-03-06,9,9,9,0,0,1017.5555555555555,189.82696799395438
+Cricket,11,2020,sheets,Sheffield Shield,False,aggregate innings runs,9,2020-10-10,2020-11-08,9,9,9,0,0,1098.2222222222222,100.96630350985642
+Cricket,11,2021,cricket_cards,Sheffield Shield,False,aggregate innings runs,24,2021-02-17,2021-11-23,0,24,0,0,0,957.25,217.98529068843555
+Cricket,11,2021,sheets,Sheffield Shield,False,aggregate innings runs,20,2021-02-17,2021-11-23,20,20,20,0,0,945.5,222.97545297987165
+Cricket,12,2020,sheets,Bob Willis Trophy,True,aggregate innings runs,44,2020-08-01,2020-09-23,44,44,44,0,0,835.5909090909091,206.74085769633152
+Cricket,12,2021,sheets,Bob Willis Trophy,True,aggregate innings runs,1,2021-09-28,2021-09-28,1,1,1,0,0,837.0,
+Cricket,14,2015,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,21,2015-10-05,2015-10-21,0,21,0,0,0,439.42857142857144,101.45322637973196
+Cricket,14,2016,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,21,2016-10-01,2016-10-19,0,21,0,0,0,467.5238095238095,125.5303226505927
+Cricket,14,2017,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,21,2017-09-27,2017-10-17,0,21,0,0,0,527.4285714285714,104.71225879932656
+Cricket,14,2018,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,19,2018-09-16,2018-10-10,0,19,0,0,0,521.8947368421053,98.02488047930717
+Cricket,14,2019,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,22,2019-09-21,2019-11-26,0,22,0,0,0,500.8636363636364,88.45299825575671
+Cricket,14,2021,cricket_cards,Australian One-Day Cup,False,aggregate innings runs,23,2021-02-15,2021-11-28,0,23,0,0,0,493.0869565217391,124.63835431996417
+Cricket,14,2021,sheets,The Marsh Cup,False,aggregate innings runs,23,2021-02-15,2021-11-28,23,23,23,0,0,493.0869565217391,124.63835431996417
+Cricket,15,2015,cricket_cards,Super Smash men,False,aggregate innings runs,26,2015-11-05,2015-12-13,0,26,0,0,0,288.2692307692308,54.615424702043796
+Cricket,15,2016,cricket_cards,Super Smash men,False,aggregate innings runs,25,2016-12-04,2016-12-31,0,25,0,0,0,329.96,52.11084340134978
+Cricket,15,2017,cricket_cards,Super Smash men,False,aggregate innings runs,18,2017-01-01,2017-12-31,0,18,0,0,0,322.22222222222223,73.29437467825974
+Cricket,15,2017,sheets,Super Smash,False,aggregate innings runs,13,2017-12-13,2017-12-31,13,13,13,0,0,344.7692307692308,51.7496438734185
+Cricket,15,2018,cricket_cards,Super Smash men,False,aggregate innings runs,17,2018-01-01,2018-12-31,0,17,0,0,0,315.3529411764706,59.745231165833
+Cricket,15,2018,sheets,Super Smash,False,aggregate innings runs,19,2018-01-01,2018-12-31,19,19,19,0,0,305.10526315789474,60.27704071557346
+Cricket,15,2019,cricket_cards,Super Smash men,False,aggregate innings runs,32,2019-01-01,2019-12-30,0,32,0,0,0,329.875,57.46401398463047
+Cricket,15,2019,sheets,Super Smash,False,aggregate innings runs,34,2019-01-01,2019-12-30,34,34,34,0,0,326.4117647058824,58.61901524511134
+Cricket,15,2020,cricket_cards,Super Smash men,False,aggregate innings runs,20,2020-01-01,2020-12-31,0,20,0,0,0,342.5,42.79264570362283
+Cricket,15,2020,sheets,Super Smash,False,aggregate innings runs,22,2020-01-01,2020-12-31,22,22,22,0,0,341.6363636363636,41.21898020335207
+Cricket,15,2021,cricket_cards,Super Smash men,False,aggregate innings runs,41,2021-01-01,2021-12-31,0,41,0,0,0,306.1463414634146,61.08255109915177
+Cricket,15,2021,sheets,Super Smash,False,aggregate innings runs,43,2021-01-01,2021-12-31,43,41,43,0,0,308.51162790697674,60.59363949530365
+Cricket,16,2019,cricket_cards,Super Smash women,False,aggregate innings runs,1,2019-01-20,2019-01-20,0,1,0,0,0,261.0,
+Cricket,16,2020,cricket_cards,Super Smash women,False,aggregate innings runs,6,2020-12-24,2020-12-31,0,6,0,0,0,246.0,58.254613551202965
+Cricket,16,2020,sheets,New Zealand Cricket Women's Twenty20,False,aggregate innings runs,18,2020-01-02,2020-12-31,18,18,18,0,0,241.0,50.92324096704996
+Cricket,16,2021,cricket_cards,Super Smash women,False,aggregate innings runs,41,2021-01-01,2021-12-31,0,41,0,0,0,237.1951219512195,32.54859406502463
+Cricket,16,2021,sheets,New Zealand Cricket Women's Twenty20,False,aggregate innings runs,30,2021-01-01,2021-12-10,30,30,30,0,0,237.93333333333334,33.11102882552969
+Cricket,16,2021,sheets,Women's Super Smash,False,aggregate innings runs,13,2021-12-12,2021-12-31,13,13,13,0,0,238.69230769230768,30.957994700843205
+Cricket,17,2015,sheets,Ram Slam T20 Challenge,False,aggregate innings runs,23,2015-11-01,2015-12-12,23,23,23,0,0,293.2608695652174,48.507935050317805
+Cricket,17,2016,sheets,CSA T20 Challenge,False,aggregate innings runs,27,2016-11-12,2016-12-16,27,27,27,0,0,291.037037037037,77.7800060730863
+Cricket,17,2017,sheets,Ram Slam T20 Challenge,False,aggregate innings runs,23,2017-11-10,2017-12-16,23,23,23,0,0,294.39130434782606,48.85576092431754
+Cricket,17,2019,sheets,CSA T20 Challenge,False,aggregate innings runs,21,2019-04-05,2019-05-05,21,21,21,0,0,308.04761904761904,38.59206678901275
+Cricket,17,2021,sheets,CSA T20 Challenge,False,aggregate innings runs,16,2021-02-19,2021-02-28,16,16,16,0,0,275.875,36.54745773192257
+Cricket,18,2015,cricket_cards,Syed Mushtaq Ali,False,aggregate innings runs,1,2015-04-07,2015-04-07,0,1,0,0,0,240.0,
+Cricket,18,2016,cricket_cards,Syed Mushtaq Ali,False,aggregate innings runs,12,2016-01-15,2016-01-20,0,12,0,0,0,303.3333333333333,40.31542302064227
+Cricket,18,2016,sheets,Syed Mushtaq Ali Trophy,False,aggregate innings runs,83,2016-01-02,2016-01-20,83,0,83,0,0,270.0,54.611934727073596
+Cricket,18,2017,cricket_cards,Syed Mushtaq Ali,False,aggregate innings runs,26,2017-01-21,2017-02-17,0,26,0,0,0,308.7692307692308,42.64768007036977
+Cricket,18,2018,sheets,Syed Mushtaq Ali Trophy,False,aggregate innings runs,79,2018-01-07,2018-01-25,79,0,79,0,0,300.54430379746833,52.66312811912279
+Cricket,18,2019,cricket_cards,Syed Mushtaq Ali,False,aggregate innings runs,39,2019-03-08,2019-11-27,0,39,0,0,0,285.4871794871795,56.44740066500279
+Cricket,18,2019,sheets,Syed Mushtaq Ali Trophy,False,aggregate innings runs,257,2019-02-21,2019-12-01,257,0,257,0,0,273.9260700389105,68.23768190494678
+Cricket,18,2021,sheets,Syed Mushtaq Ali Trophy,False,aggregate innings runs,181,2021-01-10,2021-11-22,181,1,181,0,0,275.8232044198895,58.61978915678355
+Cricket,19,2016,sheets,Women's Cricket Super League,True,aggregate innings runs,14,2016-07-30,2016-08-14,14,14,14,0,0,249.64285714285714,54.70706204287192
+Cricket,19,2017,sheets,Women's Cricket Super League,True,aggregate innings runs,15,2017-08-10,2017-08-26,15,15,15,0,0,240.06666666666666,49.954932069769036
+Cricket,19,2018,sheets,Women's Cricket Super League,True,aggregate innings runs,28,2018-07-22,2018-08-18,28,28,28,0,0,264.67857142857144,60.99790741488358
+Cricket,19,2019,sheets,Women's Cricket Super League,True,aggregate innings runs,29,2019-08-06,2019-08-28,29,29,29,0,0,274.2068965517241,36.22684414150923
+Ice hockey,2,2015,ha,IIHF World Championship,False,published score,64,2015-05-01,2015-05-17,0,0,0,0,0,5.53125,2.4750741531299747
+Ice hockey,2,2016,ha,IIHF World Championship,False,published score,64,2016-05-06,2016-05-22,0,0,0,0,0,5.671875,2.0083530921770563
+Ice hockey,2,2017,ha,IIHF World Championship,False,published score,64,2017-05-05,2017-05-21,0,0,0,0,0,5.546875,2.144980759894471
+Ice hockey,2,2018,ha,IIHF World Championship,False,published score,63,2018-05-04,2018-05-20,0,0,0,0,0,5.9523809523809526,2.3991165808821364
+Ice hockey,2,2019,ha,IIHF World Championship,False,published score,64,2019-05-10,2019-05-26,0,0,0,0,0,6.4375,2.3896270546504654
+Ice hockey,2,2021,ha,IIHF World Championship,False,published score,64,2021-05-21,2021-06-06,0,0,0,0,0,5.296875,2.5303220668335404
+Ice hockey,3,2015,ha,KHL,False,published score,888,2015-01-03,2015-12-30,0,0,0,0,0,4.925675675675675,2.122275319214341
+Ice hockey,3,2016,ha,KHL,False,published score,859,2016-01-03,2016-12-29,0,0,0,0,0,4.956926658905704,2.1729976412076635
+Ice hockey,3,2017,ha,KHL,False,published score,785,2017-01-03,2017-12-30,0,0,0,0,0,4.898089171974522,2.1747176493244145
+Ice hockey,3,2018,ha,KHL,False,published score,674,2018-01-03,2018-12-30,0,0,0,0,0,4.968842729970326,2.102268532480758
+Ice hockey,3,2019,ha,KHL,False,published score,733,2019-01-03,2019-12-30,0,0,0,0,0,4.862210095497954,2.117157085621776
+Ice hockey,3,2020,ha,KHL,False,published score,648,2020-01-03,2020-12-30,0,0,0,0,0,5.367283950617284,2.1311650889603886
+Ice hockey,3,2021,ha,KHL,False,published score,695,2021-01-03,2021-12-30,0,0,0,0,0,5.250359712230216,2.238784860454549
+Ice hockey,4,2015,ha,SHL,False,published score,342,2015-01-03,2015-12-30,0,0,0,0,0,5.33625730994152,2.032240438643913
+Ice hockey,4,2016,ha,SHL,False,published score,364,2016-01-05,2016-12-30,0,0,0,0,0,4.997252747252747,2.0987975389485682
+Ice hockey,4,2017,ha,SHL,False,published score,368,2017-01-03,2017-12-30,0,0,0,0,0,5.244565217391305,2.178661145774091
+Ice hockey,4,2018,ha,SHL,False,published score,351,2018-01-02,2018-12-30,0,0,0,0,0,5.102564102564102,2.1976010896999814
+Ice hockey,4,2019,ha,SHL,False,published score,364,2019-01-05,2019-12-30,0,0,0,0,0,5.302197802197802,1.9446601619150607
+Ice hockey,4,2020,ha,SHL,False,published score,340,2020-01-02,2020-12-30,0,0,0,0,0,5.602941176470588,2.1392504537580947
+Ice hockey,4,2021,ha,SHL,False,published score,389,2021-01-02,2021-12-30,0,0,0,0,0,5.4910025706940875,2.1389963617454764
+Ice hockey,5,2015,ha,National League,False,published score,296,2015-01-02,2015-12-23,0,0,0,0,0,5.804054054054054,2.1711788059111448
+Ice hockey,5,2016,ha,National League,False,published score,304,2016-01-02,2016-12-23,0,0,0,0,0,5.884868421052632,2.0800564814754887
+Ice hockey,5,2017,ha,National League,False,published score,304,2017-01-02,2017-12-23,0,0,0,0,0,5.690789473684211,2.2003106670286323
+Ice hockey,5,2018,ha,National League,False,published score,259,2018-01-02,2018-12-23,0,0,0,0,0,5.420849420849421,2.3002590123178868
+Ice hockey,5,2019,ha,National League,False,published score,317,2019-01-02,2019-12-23,0,0,0,0,0,5.495268138801261,2.1592038076423785
+Ice hockey,5,2020,ha,National League,False,published score,233,2020-01-02,2020-12-30,0,0,0,0,0,5.592274678111588,2.3084048963745594
+Ice hockey,5,2021,ha,National League,False,published score,403,2021-01-02,2021-12-23,0,0,0,0,0,5.915632754342432,2.4692796669778727
+Ice hockey,6,2015,ha,Liiga,False,published score,449,2015-01-02,2015-12-30,0,0,0,0,0,4.913140311804009,2.037380842352875
+Ice hockey,6,2016,ha,Liiga,False,published score,450,2016-01-03,2016-12-30,0,0,0,0,0,4.924444444444444,2.1838805652295488
+Ice hockey,6,2017,ha,Liiga,False,published score,464,2017-01-03,2017-12-30,0,0,0,0,0,5.142241379310345,2.1672070335017444
+Ice hockey,6,2018,ha,Liiga,False,published score,436,2018-01-03,2018-12-29,0,0,0,0,0,5.426605504587156,2.1552669387685914
+Ice hockey,6,2019,ha,Liiga,False,published score,441,2019-01-02,2019-12-30,0,0,0,0,0,5.555555555555555,2.189275974592809
+Ice hockey,6,2020,ha,Liiga,False,published score,332,2020-01-03,2020-12-30,0,0,0,0,0,5.490963855421687,2.147838716656391
+Ice hockey,6,2021,ha,Liiga,False,published score,522,2021-01-05,2021-12-30,0,0,0,0,0,5.136015325670498,2.111727109633539
+Ice hockey,7,2015,ha,Czech Extraliga,False,published score,356,2015-01-02,2015-12-30,0,0,0,0,0,5.398876404494382,2.4143698624213403
+Ice hockey,7,2016,ha,Czech Extraliga,False,published score,377,2016-01-03,2016-12-30,0,0,0,0,0,5.36604774535809,2.260604684651323
+Ice hockey,7,2017,ha,Czech Extraliga,False,published score,370,2017-01-03,2017-12-30,0,0,0,0,0,5.221621621621622,2.2011496300433966
+Ice hockey,7,2018,ha,Czech Extraliga,False,published score,334,2018-01-03,2018-12-30,0,0,0,0,0,5.263473053892215,2.0786447213629624
+Ice hockey,7,2019,ha,Czech Extraliga,False,published score,370,2019-01-02,2019-12-30,0,0,0,0,0,5.645945945945946,2.4674679641794364
+Ice hockey,7,2020,ha,Czech Extraliga,False,published score,323,2020-01-02,2020-12-30,0,0,0,0,0,5.681114551083591,2.400928132363646
+Ice hockey,7,2021,ha,Czech Extraliga,False,published score,441,2021-01-03,2021-12-30,0,0,0,0,0,5.566893424036281,2.189996183055479
+Ice hockey,8,2015,ha,DEL,False,published score,336,2015-01-01,2015-12-30,0,0,0,0,0,5.934523809523809,2.4265690561997277
+Ice hockey,8,2016,ha,DEL,False,published score,372,2016-01-02,2016-12-30,0,0,0,0,0,5.505376344086022,2.249282154018849
+Ice hockey,8,2017,ha,DEL,False,published score,390,2017-01-01,2017-12-30,0,0,0,0,0,5.843589743589743,2.2885986408088286
+Ice hockey,8,2018,ha,DEL,False,published score,340,2018-01-02,2018-12-30,0,0,0,0,0,5.776470588235294,2.289524537923074
+Ice hockey,8,2019,ha,DEL,False,published score,352,2019-01-02,2019-12-30,0,0,0,0,0,5.917613636363637,2.3754506517744787
+Ice hockey,8,2020,ha,DEL,False,published score,158,2020-01-03,2020-12-30,0,0,0,0,0,5.569620253164557,2.169173398018241
+Ice hockey,8,2021,ha,DEL,False,published score,485,2021-01-02,2021-12-30,0,0,0,0,0,6.063917525773196,2.301193795782078
+Ice hockey,9,2015,ice_cups,AHL,False,published score,71,2015-04-22,2015-06-13,71,0,0,0,0,5.563380281690141,2.5226538994037733
+Ice hockey,9,2016,ice_cups,AHL,False,published score,67,2016-04-20,2016-06-11,67,0,0,0,0,5.492537313432836,2.2113559142858974
+Ice hockey,9,2017,ice_cups,AHL,False,published score,76,2017-04-20,2017-06-13,76,0,0,0,0,5.75,2.3783747952470957
+Ice hockey,9,2018,ice_cups,AHL,False,published score,66,2018-04-19,2018-06-14,66,0,0,0,0,5.9393939393939394,2.332900392735242
+Ice hockey,9,2019,ice_cups,AHL,False,published score,71,2019-04-17,2019-06-08,71,0,0,0,0,5.915492957746479,2.2850225311376784
+Ice hockey,9,2021,ice_cups,AHL,False,published score,11,2021-05-18,2021-05-29,11,0,0,0,0,5.818181818181818,2.088931871468374
+Ice hockey,10,2015,ha,Champions Hockey League,False,published score,99,2015-02-03,2015-09-29,0,0,0,0,0,5.454545454545454,2.3223524635053865
+Ice hockey,10,2015,ha,Denmark Metal Ligaen,False,published score,205,2015-01-03,2015-12-30,0,0,0,0,0,6.278048780487805,2.683602367020022
+Ice hockey,10,2016,ha,Champions Hockey League,False,published score,97,2016-02-09,2016-09-11,0,0,0,0,0,5.360824742268041,2.1025062772910124
+Ice hockey,10,2016,ha,Denmark Metal Ligaen,False,published score,218,2016-01-04,2016-12-30,0,0,0,0,0,5.81651376146789,2.4557470922136377
+Ice hockey,10,2017,ha,Champions Hockey League,False,published score,94,2017-02-07,2017-10-11,0,0,0,0,0,6.148936170212766,2.3231302890642977
+Ice hockey,10,2017,ha,Denmark Metal Ligaen,False,published score,267,2017-01-03,2017-12-30,0,0,0,0,0,5.617977528089888,2.3468373438076426
+Ice hockey,10,2018,ha,Champions Hockey League,False,published score,88,2018-02-06,2018-10-17,0,0,0,0,0,6.034090909090909,2.3166010755770357
+Ice hockey,10,2018,ha,Denmark Metal Ligaen,False,published score,234,2018-01-02,2018-12-29,0,0,0,0,0,5.82051282051282,2.3258775061586263
+Ice hockey,10,2019,ha,Champions Hockey League,False,published score,97,2019-02-05,2019-10-16,0,0,0,0,0,5.680412371134021,2.5558201217701852
+Ice hockey,10,2019,ha,Denmark Metal Ligaen,False,published score,193,2019-01-04,2019-12-30,0,0,0,0,0,6.072538860103627,2.424897394692013
+Ice hockey,10,2020,ha,Champions Hockey League,False,published score,1,2020-02-04,2020-02-04,0,0,0,0,0,4.0,
+Ice hockey,10,2020,ha,Denmark Metal Ligaen,False,published score,204,2020-01-03,2020-12-30,0,0,0,0,0,6.279411764705882,2.3055656897628505
+Ice hockey,10,2021,ha,Champions Hockey League,False,published score,98,2021-08-26,2021-11-24,0,0,0,0,0,5.612244897959184,2.2823060008847915
+Ice hockey,10,2021,ha,Denmark Metal Ligaen,False,published score,204,2021-01-05,2021-12-30,0,0,0,0,0,6.352941176470588,2.5272780147839753
+Ice hockey,11,2015,ha,Slovak Extraliga,False,published score,262,2015-01-04,2015-12-30,0,0,0,0,0,5.4465648854961835,2.1143116670149786
+Ice hockey,11,2016,ha,Slovak Extraliga,False,published score,269,2016-01-03,2016-12-30,0,0,0,0,0,5.795539033457249,2.2772025968968994
+Ice hockey,11,2017,ha,Slovak Extraliga,False,published score,108,2017-01-03,2017-09-08,0,0,0,0,0,5.324074074074074,2.1039735602248673
+Ice hockey,11,2019,ha,Slovak Extraliga,False,published score,215,2019-09-12,2019-12-30,0,0,0,0,0,5.432558139534883,2.35095138131458
+Ice hockey,11,2020,ha,Slovak Extraliga,False,published score,237,2020-01-04,2020-12-30,0,0,0,0,0,6.198312236286919,2.4509418155989207
+Ice hockey,11,2021,ha,Slovak Extraliga,False,published score,321,2021-01-03,2021-12-30,0,0,0,0,0,5.88785046728972,2.2022450312283803
+Ice hockey,12,2015,ha,ICE Hockey League,False,published score,286,2015-01-01,2015-12-30,0,0,0,0,0,5.681818181818182,2.2211467360277006
+Ice hockey,12,2016,ha,ICE Hockey League,False,published score,260,2016-01-01,2016-12-30,0,0,0,0,0,5.9884615384615385,2.256663564320221
+Ice hockey,12,2017,ha,ICE Hockey League,False,published score,243,2017-01-01,2017-12-30,0,0,0,0,0,5.777777777777778,2.4813352843556693
+Ice hockey,12,2018,ha,ICE Hockey League,False,published score,251,2018-01-01,2018-12-30,0,0,0,0,0,6.314741035856573,2.494903171000695
+Ice hockey,12,2019,ha,ICE Hockey League,False,published score,236,2019-01-01,2019-12-30,0,0,0,0,0,6.3474576271186445,2.6332638711717022
+Ice hockey,12,2020,ha,ICE Hockey League,False,published score,190,2020-01-01,2020-12-30,0,0,0,0,0,5.663157894736842,2.357518767018007
+Ice hockey,12,2021,ha,ICE Hockey League,False,published score,286,2021-01-01,2021-12-30,0,0,0,0,0,5.993006993006993,2.439431925520606
+Ice hockey,13,2015,ha,Allsvenskan,False,published score,358,2015-01-03,2015-12-30,0,0,0,0,0,5.365921787709497,2.1479351336582586
+Ice hockey,13,2016,ha,Allsvenskan,False,published score,336,2016-01-03,2016-12-30,0,0,0,0,0,5.333333333333333,2.2211108331943583
+Ice hockey,13,2017,ha,Allsvenskan,False,published score,363,2017-01-03,2017-12-30,0,0,0,0,0,5.206611570247934,2.0901664874814694
+Ice hockey,13,2018,ha,Allsvenskan,False,published score,371,2018-01-03,2018-12-29,0,0,0,0,0,5.242587601078167,2.242203980825481
+Ice hockey,13,2019,ha,Allsvenskan,False,published score,372,2019-01-03,2019-12-30,0,0,0,0,0,5.440860215053763,2.1704328538013637
+Ice hockey,13,2020,ha,Allsvenskan,False,published score,301,2020-01-03,2020-12-30,0,0,0,0,0,5.926910299003322,2.4154999665894388
+Ice hockey,13,2021,ha,Allsvenskan,False,published score,402,2021-01-03,2021-12-30,0,0,0,0,0,5.873134328358209,2.2963322434775377
+Ice hockey,14,2015,ha,Norway Eliteserien,False,published score,214,2015-01-04,2015-12-30,0,0,0,0,0,6.373831775700935,2.6661620337757173
+Ice hockey,14,2016,ha,Norway Eliteserien,False,published score,234,2016-01-03,2016-12-30,0,0,0,0,0,5.952991452991453,2.3017840682658184
+Ice hockey,14,2017,ha,Norway Eliteserien,False,published score,235,2017-01-03,2017-12-30,0,0,0,0,0,5.910638297872341,2.3814843143620834
+Ice hockey,14,2018,ha,Norway Eliteserien,False,published score,202,2018-01-04,2018-12-30,0,0,0,0,0,5.975247524752476,2.438166913610649
+Ice hockey,14,2019,ha,Norway Eliteserien,False,published score,207,2019-01-03,2019-12-30,0,0,0,0,0,6.57487922705314,2.616776876848151
+Ice hockey,14,2020,ha,Norway Eliteserien,False,published score,190,2020-01-04,2020-12-30,0,0,0,0,0,6.326315789473684,2.3946240727959625
+Ice hockey,14,2021,ha,Norway Eliteserien,False,published score,107,2021-01-02,2021-12-30,0,0,0,0,0,6.074766355140187,2.2849009498346877
+Ice hockey,15,2015,ice_cups,ECHL,False,published score,95,2015-04-14,2015-06-14,95,0,0,0,0,5.852631578947369,2.1780745989443586
+Ice hockey,15,2016,ice_cups,ECHL,False,published score,89,2016-04-13,2016-06-09,89,0,0,0,0,5.966292134831461,2.2786032314588485
+Ice hockey,15,2017,ice_cups,ECHL,False,published score,85,2017-04-12,2017-06-05,85,0,0,0,0,5.788235294117647,2.30472660111397
+Ice hockey,15,2018,ice_cups,ECHL,False,published score,80,2018-04-12,2018-06-09,80,0,0,0,0,5.625,2.3833547253473295
+Ice hockey,15,2019,ice_cups,ECHL,False,published score,86,2019-04-10,2019-06-04,86,0,0,0,0,5.4186046511627906,1.924853646256651
+Ice hockey,15,2021,ice_cups,ECHL,False,published score,29,2021-06-07,2021-07-02,29,0,0,0,0,5.827586206896552,1.9469567006198851
+Ice hockey,16,2015,college_hockey,NCAA Division I men,False,published score,1198,2015-01-02,2015-12-30,0,0,0,0,0,5.558430717863105,2.3816006372703624
+Ice hockey,16,2016,college_hockey,NCAA Division I men,False,published score,1236,2016-01-01,2016-12-31,0,0,0,0,0,5.76537216828479,2.445843856232634
+Ice hockey,16,2017,college_hockey,NCAA Division I men,False,published score,1168,2017-01-01,2017-12-30,0,0,0,0,0,5.779965753424658,2.325752994433004
+Ice hockey,16,2018,college_hockey,NCAA Division I men,False,published score,1136,2018-01-01,2018-12-31,0,0,0,0,0,5.631161971830986,2.4129709813841376
+Ice hockey,16,2019,college_hockey,NCAA Division I men,False,published score,1178,2019-01-01,2019-12-31,0,0,0,0,0,5.514431239388794,2.284790438592585
+Ice hockey,16,2020,college_hockey,NCAA Division I men,False,published score,699,2020-01-01,2020-12-31,0,0,0,0,0,5.625178826895565,2.3770020524546056
+Ice hockey,16,2021,college_hockey,NCAA Division I men,False,published score,969,2021-01-01,2021-12-31,0,0,0,0,0,5.733746130030959,2.3687240919771986
+Ice hockey,17,2015,ice_cups,QMJHL,False,published score,84,2015-03-26,2015-05-18,84,0,0,0,0,6.666666666666667,2.4264274563240527
+Ice hockey,17,2016,ice_cups,QMJHL,False,published score,81,2016-03-25,2016-05-12,81,0,0,0,0,6.691358024691358,2.7094370970214543
+Ice hockey,17,2017,ice_cups,QMJHL,False,published score,76,2017-03-23,2017-05-10,76,0,0,0,0,6.473684210526316,2.4137035676074023
+Ice hockey,17,2018,ice_cups,QMJHL,False,published score,80,2018-03-22,2018-05-13,80,0,0,0,0,6.2,2.241157024870543
+Ice hockey,17,2019,ice_cups,QMJHL,False,published score,81,2019-03-22,2019-05-11,81,0,0,0,0,6.444444444444445,2.1330729007701548
+Ice hockey,17,2021,ice_cups,QMJHL,False,published score,49,2021-04-23,2021-06-05,49,0,0,0,0,6.530612244897959,2.662251872759902
+Ice hockey,18,2015,ice_cups,WHL,False,published score,77,2015-03-26,2015-05-13,77,0,0,0,0,6.558441558441558,2.726543534324357
+Ice hockey,18,2016,ice_cups,WHL,False,published score,81,2016-03-22,2016-05-13,81,0,0,0,0,6.012345679012346,2.353156535169801
+Ice hockey,18,2017,ice_cups,WHL,False,published score,85,2017-03-24,2017-05-14,85,0,0,0,0,6.341176470588235,2.11318390550548
+Ice hockey,18,2018,ice_cups,WHL,False,published score,87,2018-03-22,2018-05-13,87,0,0,0,0,6.804597701149425,2.5646935555633426
+Ice hockey,18,2019,ice_cups,WHL,False,published score,81,2019-03-19,2019-05-13,81,0,0,0,0,6.0246913580246915,2.318271493171018
+Ice hockey,19,2015,ice_cups,OHL,False,published score,74,2015-03-26,2015-05-15,74,0,0,0,0,6.986486486486487,2.8787994227200406
+Ice hockey,19,2016,ice_cups,OHL,False,published score,75,2016-03-24,2016-05-11,75,0,0,0,0,6.84,2.6510579224355144
+Ice hockey,19,2017,ice_cups,OHL,False,published score,81,2017-03-23,2017-05-12,81,0,0,0,0,6.382716049382716,2.35354998478133
+Ice hockey,19,2018,ice_cups,OHL,False,published score,83,2018-03-22,2018-05-13,83,0,0,0,0,7.253012048192771,2.367685777056884
+Ice hockey,19,2019,ice_cups,OHL,False,published score,75,2019-03-21,2019-05-12,75,0,0,0,0,7.1466666666666665,2.44227039548955
+Ice hockey,20,2015,ice_cups,NWHL,False,published score,11,2015-10-11,2015-12-27,0,0,0,0,0,6.636363636363637,3.107176444063879
+Ice hockey,20,2016,ice_cups,NWHL,False,published score,15,2016-01-03,2016-03-12,0,0,0,0,0,6.333333333333333,1.3451854182690983
+Rugby league,2,2015,origin,State of Origin,False,published score,3,2015-05-27,2015-07-08,3,3,0,0,0,41.0,18.681541692269406
+Rugby league,2,2016,origin,State of Origin,False,published score,3,2016-06-01,2016-07-13,3,3,0,0,0,28.0,16.3707055437449
+Rugby league,2,2017,origin,State of Origin,False,published score,3,2017-05-31,2017-07-12,3,3,0,0,0,31.333333333333332,3.055050463303893
+Rugby league,2,2018,origin,State of Origin,False,published score,3,2018-06-06,2018-07-11,3,3,0,0,0,32.0,2.0
+Rugby league,2,2019,origin,State of Origin,False,published score,3,2019-06-05,2019-07-10,3,3,0,0,0,40.666666666666664,7.571877794400366
+Rugby league,2,2020,origin,State of Origin,False,published score,3,2020-11-04,2020-11-18,3,3,0,0,0,36.666666666666664,6.429100507328636
+Rugby league,2,2021,origin,State of Origin,False,published score,3,2021-06-09,2021-07-14,3,3,0,0,0,40.0,15.0996688705415
+Rugby league,3,2015,rlp,RLP 3,False,published score,163,2015-02-05,2015-10-10,163,163,0,0,0,47.65030674846626,14.315464202652436
+Rugby league,3,2016,rlp,RLP 3,False,published score,163,2016-02-04,2016-10-08,163,163,0,0,0,46.12883435582822,15.196306909726943
+Rugby league,3,2017,rlp,RLP 3,False,published score,163,2017-02-09,2017-10-07,163,163,0,0,0,45.28834355828221,14.157720018708964
+Rugby league,3,2018,rlp,RLP 3,False,published score,163,2018-02-01,2018-10-13,163,163,0,0,0,43.693251533742334,13.855217535012326
+Rugby league,3,2019,rlp,RLP 3,False,published score,174,2019-01-31,2019-10-12,174,174,0,0,0,44.49425287356322,13.731423447734882
+Rugby league,3,2020,rlp,RLP 3,False,published score,103,2020-01-30,2020-11-27,103,103,0,0,0,43.10679611650485,13.344538885471733
+Rugby league,3,2021,rlp,RLP 3,False,published score,132,2021-03-26,2021-10-09,132,132,0,0,0,42.57575757575758,15.349924142399635
+Rugby league,4,2017,rlp,RLP 4,False,published score,28,2017-10-27,2017-12-02,28,28,0,0,0,45.142857142857146,17.95614881936771
+Rugby league,5,2018,rlp,RLP 5,False,published score,7,2018-09-08,2018-09-30,7,7,0,0,0,30.285714285714285,11.799919289473772
+Rugby league,5,2019,rlp,RLP 5,False,published score,7,2019-09-14,2019-10-06,7,7,0,0,0,27.428571428571427,8.997354108424373
+Rugby league,5,2020,rlp,RLP 5,False,published score,7,2020-10-03,2020-10-25,7,7,0,0,0,31.714285714285715,7.867957924694432
+Rugby league,6,2015,rlp,RLP 6,False,published score,77,2015-01-31,2015-08-29,77,47,0,0,0,48.896103896103895,16.229103499889213
+Rugby league,6,2016,rlp,RLP 6,False,published score,74,2016-01-30,2016-08-27,74,47,0,0,0,48.9054054054054,17.913161090225085
+Rugby league,6,2017,rlp,RLP 6,False,published score,71,2017-01-28,2017-08-26,71,71,0,0,0,47.12676056338028,18.542560755088193
+Rugby league,6,2018,rlp,RLP 6,False,published score,83,2018-01-27,2018-08-25,83,72,0,0,0,42.963855421686745,18.42482801530251
+Rugby league,6,2019,rlp,RLP 6,False,published score,86,2019-01-26,2019-08-24,86,86,0,0,0,43.91860465116279,15.22939504130789
+Rugby league,6,2020,rlp,RLP 6,False,published score,73,2020-01-11,2020-10-17,73,40,0,0,0,45.75342465753425,14.927399138941531
+Rugby league,6,2021,rlp,RLP 6,False,published score,27,2021-03-19,2021-07-17,27,27,0,0,0,41.74074074074074,13.721383067182158
+Rugby league,7,2015,rlp,RLP 7,False,published score,141,2015-03-07,2015-09-27,141,141,0,0,0,46.836879432624116,12.521766256902522
+Rugby league,7,2016,rlp,RLP 7,False,published score,141,2016-03-05,2016-09-25,141,140,0,0,0,47.177304964539005,12.657738281351431
+Rugby league,7,2017,rlp,RLP 7,False,published score,141,2017-03-04,2017-09-24,141,140,0,0,0,45.06382978723404,13.857547075231217
+Rugby league,7,2018,rlp,RLP 7,False,published score,141,2018-03-09,2018-09-23,141,141,0,0,0,44.780141843971634,11.584529214542716
+Rugby league,7,2019,rlp,RLP 7,False,published score,141,2019-03-15,2019-09-29,141,141,0,0,0,44.93617021276596,12.041720787066849
+Rugby league,7,2020,rlp,RLP 7,False,published score,6,2020-03-14,2020-03-15,6,6,0,0,0,44.0,16.14930339054908
+Rugby league,7,2021,rlp,RLP 7,False,published score,70,2021-03-12,2021-06-20,70,70,0,0,0,47.91428571428571,11.808548680772326
+Rugby league,8,2015,rlp,RLP 8,False,published score,165,2015-03-07,2015-09-27,165,165,0,0,0,48.515151515151516,13.902362521022374
+Rugby league,8,2015,state,state 114,False,published score,163,2015-03-07,2015-09-27,163,0,0,0,0,48.3680981595092,13.44993324836101
+Rugby league,8,2016,rlp,RLP 8,False,published score,167,2016-03-05,2016-09-25,167,167,0,0,0,48.0,13.430319950615608
+Rugby league,8,2016,state,state 114,False,published score,167,2016-03-05,2016-09-25,167,0,0,0,0,48.0,13.430319950615612
+Rugby league,8,2017,rlp,RLP 8,False,published score,167,2017-03-04,2017-09-24,167,167,0,0,0,44.08982035928144,13.574793413993268
+Rugby league,8,2017,state,state 114,False,published score,167,2017-03-04,2017-09-24,167,0,0,0,0,44.08982035928144,13.57479341399327
+Rugby league,8,2018,rlp,RLP 8,False,published score,167,2018-03-10,2018-09-23,167,167,0,0,0,43.37125748502994,13.449813461314081
+Rugby league,8,2018,state,state 114,False,published score,167,2018-03-10,2018-09-23,167,0,0,0,0,43.37125748502994,13.449813461314085
+Rugby league,8,2019,rlp,RLP 8,False,published score,170,2019-03-09,2019-09-29,170,170,0,0,0,44.01764705882353,12.182766725247431
+Rugby league,8,2019,state,state 114,False,published score,170,2019-03-09,2019-09-29,170,0,0,0,0,44.01764705882353,12.182766725247435
+Rugby league,8,2020,rlp,RLP 8,False,published score,7,2020-03-14,2020-03-15,7,7,0,0,0,40.714285714285715,12.684824078589418
+Rugby league,8,2020,state,state 114,False,published score,7,2020-03-14,2020-03-15,7,0,0,0,0,40.714285714285715,12.684824078589418
+Rugby league,8,2021,rlp,RLP 8,False,published score,128,2021-03-20,2021-10-10,128,128,0,0,0,49.6953125,11.021495528334729
+Rugby league,9,2015,rlp,RLP 9,False,published score,163,2015-02-13,2015-10-04,163,163,0,0,0,48.95092024539877,15.164449850600505
+Rugby league,9,2016,rlp,RLP 9,False,published score,163,2016-02-07,2016-10-02,163,163,0,0,0,51.49693251533742,16.011714165961575
+Rugby league,9,2017,rlp,RLP 9,False,published score,169,2017-02-04,2017-09-30,169,169,0,0,0,51.33136094674556,15.280598457136017
+Rugby league,9,2018,rlp,RLP 9,False,published score,167,2018-02-02,2018-10-07,167,167,0,0,0,53.15568862275449,15.639760901595867
+Rugby league,9,2019,rlp,RLP 9,False,published score,195,2019-02-03,2019-10-05,195,195,0,0,0,48.89230769230769,14.421264808182539
+Rugby league,9,2020,rlp,RLP 9,False,published score,31,2020-01-31,2020-03-08,31,31,0,0,0,41.516129032258064,12.484312737036388
+Rugby league,9,2021,rlp,RLP 9,False,published score,146,2021-04-02,2021-10-10,146,146,0,0,0,50.88356164383562,15.399735901887997
+Rugby league,11,2015,rlp,RLP 11,False,published score,164,2015-03-01,2015-10-04,164,164,0,0,0,54.58536585365854,16.553279822182215
+Rugby league,11,2016,rlp,RLP 11,False,published score,159,2016-03-05,2016-10-01,159,159,0,0,0,55.20754716981132,14.550251410111251
+Rugby league,11,2017,rlp,RLP 11,False,published score,180,2017-03-04,2017-10-01,180,180,0,0,0,53.96111111111111,16.794639969925786
+Rugby league,11,2018,rlp,RLP 11,False,published score,185,2018-02-18,2018-10-07,184,185,0,0,0,56.086486486486486,21.60875127372867
+Rugby league,11,2019,rlp,RLP 11,False,published score,116,2019-02-16,2019-10-06,116,116,0,0,0,51.16379310344828,16.04934996138188
+Rugby league,11,2020,rlp,RLP 11,False,published score,10,2020-02-29,2020-03-08,10,10,0,0,0,48.2,11.20317415338667
+Rugby league,11,2021,rlp,RLP 11,False,published score,92,2021-05-08,2021-10-10,92,92,0,0,0,55.16304347826087,14.2638228110455
+Rugby league,12,2017,rlp,RLP 12,False,published score,14,2017-07-23,2017-10-07,14,13,0,0,0,56.214285714285715,18.50645862905734
+Rugby league,12,2018,rlp,RLP 12,False,published score,45,2018-04-15,2018-10-13,45,44,0,0,0,45.15555555555556,15.607334458160654
+Rugby league,12,2019,rlp,RLP 12,False,published score,58,2019-04-07,2019-10-11,58,57,0,0,0,45.689655172413794,16.962504466432566
+Rugby league,12,2021,rlp,RLP 12,False,published score,55,2021-04-18,2021-10-10,55,32,0,0,0,50.69090909090909,17.947322845104143
+Rugby league,14,2018,rlp,RLP 14,False,published score,60,2018-03-24,2018-08-10,60,55,0,0,0,41.46666666666667,18.688768191006464
+Rugby league,14,2018,state,state 162,False,published score,59,2018-03-24,2018-08-10,59,0,0,0,0,41.220338983050844,18.75069451275593
+Rugby league,14,2019,rlp,RLP 14,False,published score,59,2019-03-23,2019-08-10,59,53,0,0,0,33.66101694915254,10.042341685791742
+Rugby league,14,2019,state,state 162,False,published score,64,2019-03-23,2019-08-10,64,0,0,0,0,33.59375,9.805600521503086
+Rugby league,14,2020,rlp,RLP 14,False,published score,27,2020-07-18,2020-09-27,27,27,0,0,0,25.666666666666668,8.606795168756085
+Rugby league,14,2020,state,state 162,False,published score,31,2020-03-14,2020-09-26,31,0,0,0,0,26.741935483870968,9.165034067714402
+Rugby league,14,2021,rlp,RLP 14,False,published score,59,2021-03-13,2021-06-20,59,59,0,0,0,46.728813559322035,15.735782316739545
+Rugby league,15,2020,rlp,RLP 15,False,published score,4,2020-03-14,2020-03-15,4,4,0,0,0,31.0,7.393691004272944
+Rugby league,15,2020,state,state 179,False,published score,4,2020-03-14,2020-03-15,4,0,0,0,0,31.0,7.393691004272944
+Rugby league,15,2021,rlp,RLP 15,False,published score,31,2021-04-10,2021-06-06,31,31,0,0,0,40.96774193548387,12.836104993254356
+Rugby league,16,2018,state,state 159,False,published score,129,2018-03-10,2018-09-23,129,0,0,0,0,44.12403100775194,12.8221047852539
+Rugby league,16,2019,state,state 159,False,published score,149,2019-03-22,2019-09-29,149,0,0,0,0,44.993288590604024,12.481606274561774
+Rugby league,16,2020,state,state 159,False,published score,6,2020-03-14,2020-03-15,6,0,0,0,0,37.333333333333336,14.236104336041748
+Rugby league,17,2015,state,state 144,False,published score,81,2015-02-14,2015-07-18,81,0,0,0,0,46.358024691358025,11.744475980195228
+Rugby league,17,2016,state,state 144,False,published score,80,2016-02-13,2016-05-07,80,0,0,0,0,52.125,12.656488804591879
+Rugby league,17,2017,state,state 144,False,published score,73,2017-01-18,2017-05-06,73,0,0,0,0,52.50684931506849,14.609855204689016
+Rugby league,17,2018,state,state 144,False,published score,81,2018-02-07,2018-05-05,81,0,0,0,0,53.18518518518518,14.252290264297093
+Rugby league,17,2019,state,state 144,False,published score,80,2019-02-09,2019-05-04,80,0,0,0,0,47.2625,13.898131875192908
+Rugby league,17,2020,state,state 144,False,published score,44,2020-02-08,2020-03-15,44,0,0,0,0,52.0,12.735228561420792
+Rugby league,18,2015,state,state 143,False,published score,81,2015-02-14,2015-05-09,80,0,0,0,0,42.30864197530864,12.03395402113188
+Rugby league,18,2016,state,state 143,False,published score,81,2016-02-13,2016-05-07,81,0,0,0,0,47.06172839506173,13.160875425871513
+Rugby league,18,2017,state,state 143,False,published score,73,2017-02-11,2017-05-06,72,0,0,0,0,46.43835616438356,14.000978439390368
+Rugby league,18,2018,state,state 143,False,published score,72,2018-02-10,2018-05-05,72,0,0,0,0,44.083333333333336,11.249726131251775
+Rugby league,18,2019,state,state 143,False,published score,69,2019-02-09,2019-05-04,69,0,0,0,0,39.94202898550725,10.116794507984954
+Rugby league,18,2020,state,state 143,False,published score,35,2020-02-08,2020-03-14,35,0,0,0,0,38.457142857142856,12.010639541043348
+Rugby union,1,2015,rugby,rugby-world-cup,False,published score,48,2015-09-18,2015-10-31,48,0,40,38,0,50.8125,13.99035572069164
+Rugby union,1,2019,rugby,rugby-world-cup,False,published score,45,2019-09-20,2019-11-02,45,0,37,28,0,48.8,12.209534277470505
+Rugby union,2,2015,rugby,six-nations,False,published score,15,2015-02-06,2015-03-21,15,0,0,0,0,44.0,19.924858845171276
+Rugby union,2,2016,rugby,six-nations,False,published score,15,2016-02-06,2016-03-19,15,0,0,0,0,46.2,17.39950738218922
+Rugby union,2,2017,rugby,six-nations,False,published score,15,2017-02-04,2017-03-18,15,0,0,0,0,43.53333333333333,16.706998818573293
+Rugby union,2,2018,rugby,six-nations,False,published score,15,2018-02-03,2018-03-17,15,0,0,0,0,45.46666666666667,15.724715153752918
+Rugby union,2,2019,rugby,six-nations,False,published score,15,2019-02-01,2019-03-16,15,0,0,0,0,45.06666666666667,13.624907164384469
+Rugby union,2,2020,rugby,six-nations,False,published score,15,2020-02-01,2020-10-31,15,0,11,8,0,42.06666666666667,15.640910946555998
+Rugby union,2,2021,rugby,six-nations,False,published score,14,2021-02-06,2021-03-20,14,0,14,14,0,49.642857142857146,13.99234484586891
+Rugby union,3,2015,rugby,rugby-championship,False,published score,6,2015-07-17,2015-08-08,6,0,0,0,0,49.833333333333336,7.782458908768275
+Rugby union,3,2016,rugby,rugby-championship,False,published score,12,2016-08-20,2016-10-08,12,0,0,0,0,52.25,13.745247112431924
+Rugby union,3,2017,rugby,rugby-championship,False,published score,12,2017-08-19,2017-10-07,12,0,0,0,0,58.583333333333336,11.47692018660481
+Rugby union,3,2018,rugby,rugby-championship,False,published score,12,2018-08-18,2018-10-06,12,0,0,0,0,55.0,13.107943462579543
+Rugby union,3,2019,rugby,rugby-championship,False,published score,8,2019-07-20,2019-08-17,8,0,0,0,0,44.5,15.711688096991452
+Rugby union,3,2020,rugby,rugby-championship,False,published score,6,2020-10-31,2020-12-05,6,0,0,0,0,39.0,7.238784428341543
+Rugby union,4,2015,rugby,euro-champions,False,published score,64,2015-01-16,2015-12-20,46,0,64,63,0,43.59375,14.166491595556892
+Rugby union,4,2016,rugby,euro-champions,False,published score,71,2016-01-08,2016-12-18,44,0,71,71,0,45.859154929577464,14.710827668905152
+Rugby union,4,2017,rugby,euro-champions,False,published score,71,2017-01-07,2017-12-17,44,0,71,71,0,46.140845070422536,16.115915624577806
+Rugby union,4,2018,rugby,euro-champions,False,published score,67,2018-01-12,2018-12-16,36,0,67,65,0,46.701492537313435,14.437970693230398
+Rugby union,4,2019,rugby,euro-champions,False,published score,67,2019-01-11,2019-12-15,32,0,67,67,0,44.74626865671642,14.927443999257623
+Rugby union,4,2020,rugby,euro-champions,False,published score,51,2020-01-10,2020-12-20,30,0,51,42,0,46.07843137254902,14.27002892394392
+Rugby union,4,2021,rugby,euro-champions,False,published score,33,2021-04-02,2021-12-19,33,0,33,15,0,47.0,13.986600730699362
+Rugby union,5,2015,rugby,super-rugby,False,published score,125,2015-02-13,2015-07-04,0,0,125,0,0,45.28,14.038311634537363
+Rugby union,5,2016,rugby,super-rugby,False,published score,7,2016-07-22,2016-08-06,7,0,7,0,0,48.857142857142854,24.037668851399125
+Rugby union,5,2017,rugby,super-rugby,False,published score,7,2017-07-21,2017-08-05,0,0,7,1,0,42.142857142857146,17.65812911408012
+Rugby union,5,2018,rugby,super-rugby,False,published score,7,2018-07-20,2018-08-04,0,0,7,0,0,56.57142857142857,9.431456989902513
+Rugby union,5,2019,rugby,super-rugby,False,published score,7,2019-06-21,2019-07-06,4,0,7,3,0,46.714285714285715,13.561148989107151
+Rugby union,5,2020,rugby,super-rugby,False,published score,46,2020-01-31,2020-03-15,46,0,46,0,0,51.21739130434783,13.227770524297672
+Rugby union,6,2015,french,top-14,False,published score,152,2015-01-02,2015-12-27,0,0,0,0,0,44.01973684210526,14.04744580716095
+Rugby union,6,2015,rugby,top14,False,published score,166,2015-01-02,2015-12-27,85,0,155,166,0,43.903614457831324,13.779312080142882
+Rugby union,6,2016,french,top-14,False,published score,199,2016-01-02,2016-12-31,0,0,0,0,0,46.698492462311556,13.268765927206777
+Rugby union,6,2016,rugby,top14,False,published score,209,2016-01-02,2016-12-30,200,0,209,206,0,46.39234449760765,13.230905645058586
+Rugby union,6,2017,french,top-14,False,published score,175,2017-01-01,2017-12-31,0,0,0,0,0,49.16571428571429,14.464024790364858
+Rugby union,6,2017,rugby,top14,False,published score,182,2017-01-01,2017-12-31,126,0,178,181,0,49.10989010989011,14.304850276193784
+Rugby union,6,2018,french,top-14,False,published score,174,2018-01-06,2018-12-30,0,0,0,0,0,46.21264367816092,15.076132840018127
+Rugby union,6,2018,rugby,top14,False,published score,180,2018-01-06,2018-12-30,63,0,173,164,0,46.35,15.223649273636855
+Rugby union,6,2019,french,top-14,False,published score,169,2019-01-05,2019-12-29,0,0,0,0,0,46.81065088757396,15.093742953937497
+Rugby union,6,2019,rugby,top14,False,published score,179,2019-01-05,2019-12-29,113,0,179,115,0,47.07821229050279,15.000918516434322
+Rugby union,6,2020,french,top-14,False,published score,112,2020-01-04,2020-12-27,0,0,0,0,0,46.94642857142857,13.411598641510944
+Rugby union,6,2020,rugby,top14,False,published score,112,2020-01-04,2020-12-27,112,0,112,109,0,46.94642857142857,13.411598641510942
+Rugby union,6,2021,french,top-14,False,published score,198,2021-01-02,2021-12-27,0,0,0,0,0,47.44949494949495,13.970054076886818
+Rugby union,6,2021,rugby,top14,False,published score,197,2021-01-02,2021-12-27,197,0,197,189,0,47.64467005076142,13.779074437895593
+Rugby union,7,2015,rugby,celtic,False,published score,128,2015-01-01,2015-12-27,105,0,128,127,0,40.5234375,13.414626430273023
+Rugby union,7,2016,rugby,celtic,False,published score,144,2016-01-01,2016-12-31,92,0,144,144,0,41.94444444444444,14.336504229949277
+Rugby union,7,2017,rugby,celtic,False,published score,147,2017-01-01,2017-12-31,97,0,147,147,0,45.85034013605442,15.209204918965243
+Rugby union,7,2018,rugby,celtic,False,published score,155,2018-01-01,2018-12-30,115,0,155,136,0,46.23870967741936,13.931690433118888
+Rugby union,7,2019,rugby,celtic,False,published score,131,2019-01-05,2019-12-28,106,0,131,114,0,44.98473282442748,16.861875401136516
+Rugby union,7,2020,rugby,celtic,False,published score,89,2020-01-03,2020-12-27,74,0,89,76,0,44.47191011235955,15.627110684815177
+Rugby union,7,2021,rugby,celtic,False,published score,99,2021-01-01,2021-12-24,96,0,99,91,0,43.96969696969697,14.314581224105764
+Rugby union,8,2015,rugby,premiership,False,published score,110,2015-01-02,2015-12-27,81,0,110,107,0,46.372727272727275,16.105648385735282
+Rugby union,8,2016,rugby,premiership,False,published score,161,2016-01-01,2016-12-31,109,0,161,161,0,43.80124223602485,15.17185711925883
+Rugby union,8,2017,rugby,premiership,False,published score,139,2017-01-01,2017-12-31,97,0,138,133,0,49.63309352517986,14.300169191708171
+Rugby union,8,2018,rugby,premiership,False,published score,129,2018-01-05,2018-12-30,87,0,129,120,0,48.52713178294574,15.719751468783155
+Rugby union,8,2019,rugby,premiership,False,published score,111,2019-01-04,2019-12-29,75,0,111,100,0,45.52252252252252,13.048752533094596
+Rugby union,8,2020,rugby,premiership,False,published score,115,2020-01-03,2020-12-27,85,0,114,98,0,47.71304347826087,14.538976783774904
+Rugby union,8,2021,rugby,premiership,False,published score,168,2021-01-01,2021-12-27,168,0,168,161,0,51.06547619047619,16.24112466274448
+Rugby union,10,2015,rugby,euro-challenge,False,published score,66,2015-01-16,2015-12-20,39,0,66,65,0,46.42424242424242,17.871387192562313
+Rugby union,10,2016,rugby,currie-cup,False,published score,39,2016-08-05,2016-10-22,0,0,0,0,0,64.51282051282051,14.308392448732194
+Rugby union,10,2016,rugby,euro-challenge,False,published score,68,2016-01-09,2016-12-18,34,0,68,68,0,49.1764705882353,14.025500418316515
+Rugby union,10,2017,rugby,currie-cup,False,published score,3,2017-10-21,2017-10-27,0,0,0,0,0,57.666666666666664,30.98924544633724
+Rugby union,10,2017,rugby,euro-challenge,False,published score,66,2017-01-12,2017-12-17,35,0,66,66,0,53.303030303030305,16.145463470461003
+Rugby union,10,2018,rugby,currie-cup,False,published score,3,2018-10-20,2018-10-30,0,0,0,0,0,55.0,13.114877048604
+Rugby union,10,2018,rugby,euro-challenge,False,published score,65,2018-01-12,2018-12-15,35,0,65,62,0,50.93846153846154,18.687292576672352
+Rugby union,10,2019,rugby,currie-cup,False,published score,3,2019-08-31,2019-09-06,0,0,0,0,0,62.666666666666664,15.88500340992514
+Rugby union,10,2019,rugby,euro-challenge,False,published score,67,2019-01-11,2019-12-14,43,0,67,66,0,52.37313432835821,20.606586046989577
+Rugby union,10,2020,rugby,euro-challenge,False,published score,40,2020-01-11,2020-12-20,27,0,39,34,0,49.1,14.659905201358585
+Rugby union,10,2021,rugby,currie-cup,False,published score,7,2021-01-23,2021-11-06,1,0,1,4,0,58.142857142857146,24.55896693965072
+Rugby union,10,2021,rugby,euro-challenge,False,published score,26,2021-01-18,2021-12-18,26,0,26,5,0,53.53846153846154,16.74092176489878
+Rugby union,10,2021,rugby,npc,False,published score,47,2021-08-06,2021-11-07,47,0,47,1,0,55.08510638297872,14.597244807383943
+Rugby union,11,2015,french,pro-d2,False,published score,211,2015-01-10,2015-12-20,0,0,0,0,0,43.45023696682465,13.8158341678345
+Rugby union,11,2016,french,pro-d2,False,published score,251,2016-01-07,2016-12-18,0,0,0,0,0,42.86852589641434,12.726768852239234
+Rugby union,11,2017,french,pro-d2,False,published score,242,2017-01-05,2017-12-22,0,0,0,0,0,46.06611570247934,13.702975741995877
+Rugby union,11,2018,french,pro-d2,False,published score,214,2018-01-05,2018-12-23,0,0,0,0,0,44.07943925233645,14.527559939857472
+Rugby union,11,2019,french,pro-d2,False,published score,221,2019-01-10,2019-12-22,0,0,0,0,0,43.085972850678736,12.763827887617186
+Rugby union,11,2020,french,pro-d2,False,published score,170,2020-01-09,2020-12-22,0,0,0,0,0,41.694117647058825,12.061502677941197
+Rugby union,11,2021,french,pro-d2,False,published score,248,2021-01-07,2021-12-17,0,0,0,0,0,45.26209677419355,12.441598584700584
+Rugby union,12,2019,rugby,championship,False,published score,42,2019-10-12,2019-12-26,31,0,0,0,0,44.19047619047619,20.971802317651164
+Rugby union,12,2020,rugby,championship,False,published score,45,2020-01-10,2020-03-14,34,0,0,0,0,47.37777777777778,18.673375417822815
+Rugby union,12,2021,rugby,championship,False,published score,114,2021-03-06,2021-12-26,53,0,0,0,0,53.3421052631579,17.32246428716111
+Rugby union,13,2018,team_games,MLR,False,published score,31,2018-04-21,2018-07-07,31,0,0,0,0,57.16129032258065,15.686717893796963
+Rugby union,13,2019,team_games,MLR,False,published score,75,2019-01-26,2019-06-16,75,0,0,0,0,51.84,15.75834399311696
+Rugby union,13,2020,team_games,MLR,False,published score,42,2020-02-08,2020-06-27,30,0,0,0,0,45.333333333333336,16.21000393714562
+Rugby union,13,2021,team_games,MLR,False,published score,99,2021-03-20,2021-08-01,99,0,0,0,0,50.7979797979798,16.498595981068405
+Rugby union,15,2015,women,Women's Six Nations,False,published score,15,2015-02-06,2015-03-22,15,15,0,0,0,35.266666666666666,16.433705202012924
+Rugby union,15,2016,team_games,Women's Six Nations,False,published score,15,2016-02-05,2016-03-20,15,0,0,0,0,31.066666666666666,12.056217522605545
+Rugby union,15,2017,team_games,Women's Six Nations,False,published score,15,2017-02-03,2017-03-18,15,0,0,0,0,39.266666666666666,14.670021261386221
+Rugby union,15,2018,team_games,Women's Six Nations,False,published score,15,2018-02-02,2018-03-18,15,0,0,0,0,39.666666666666664,10.10421882657131
+Rugby union,15,2019,team_games,Women's Six Nations,False,published score,15,2019-02-01,2019-03-17,15,0,0,0,0,48.06666666666667,19.185063634678585
+Rugby union,15,2020,team_games,Women's Six Nations,False,published score,12,2020-02-02,2020-11-01,12,0,0,0,0,42.25,14.77174821930517
+Rugby union,15,2021,team_games,Women's Six Nations,False,published score,9,2021-04-03,2021-04-24,9,0,0,0,0,50.55555555555556,18.37873166945363
+Rugby union,17,2017,test_rugby,Rugby Europe Championship,False,published score,16,2017-02-11,2017-05-20,0,15,0,0,0,43.375,19.039870447738522
+Rugby union,17,2018,test_rugby,Rugby Europe Championship,False,published score,16,2018-02-10,2018-11-10,0,16,0,0,0,53.5,21.99696948824239
+Rugby union,17,2019,test_rugby,Rugby Europe Championship,False,published score,16,2019-02-09,2019-06-15,0,16,0,0,0,46.8125,13.536216852084879
+Rugby union,17,2020,test_rugby,Rugby Europe Championship,False,published score,9,2020-02-01,2020-03-07,0,9,0,0,0,47.333333333333336,10.641898326896381
+Rugby union,17,2021,test_rugby,Rugby Europe Championship,False,published score,15,2021-03-06,2021-12-18,0,15,0,0,0,54.6,17.294920806823193
+Rugby union,18,2017,test_rugby,Lions tour,False,published score,10,2017-06-03,2017-07-08,0,10,0,0,0,38.2,13.579396157414363
+Rugby union,18,2021,test_rugby,Lions tour,False,published score,9,2021-06-26,2021-08-07,0,9,0,0,0,51.44444444444444,23.173859794556837
+Soccer,7,2015,international,Copa América,False,published score,26,2015-06-11,2015-07-04,26,0,0,0,0,2.269230769230769,1.9299262640358528
+Soccer,7,2016,international,Copa América,False,published score,32,2016-06-03,2016-06-26,32,0,0,0,0,2.84375,2.0495377134148267
+Soccer,7,2016,international,UEFA Euro,False,published score,51,2016-06-10,2016-07-10,51,0,0,0,0,2.1176470588235294,1.36597304253824
+Soccer,7,2018,international,FIFA World Cup,False,published score,64,2018-06-14,2018-07-15,64,0,0,0,0,2.640625,1.5772911025623082
+Soccer,7,2019,international,Copa América,False,published score,26,2019-06-14,2019-07-07,26,0,0,0,0,2.3076923076923075,1.5689290811054724
+Soccer,7,2021,international,Copa América,False,published score,28,2021-06-13,2021-07-10,28,0,0,0,0,2.3214285714285716,1.588233853211413
+Soccer,7,2021,international,UEFA Euro,False,published score,51,2021-06-11,2021-07-11,51,0,0,0,0,2.784313725490196,1.6163381513804107
+Soccer,8,2015,football,Championship,False,published score,5,2015-05-08,2015-05-25,0,0,0,0,0,2.8,0.8366600265340756
+Soccer,8,2016,football,Championship,False,published score,5,2016-05-13,2016-05-28,0,0,0,0,0,2.0,0.7071067811865476
+Soccer,8,2017,football,Championship,False,published score,5,2017-05-13,2017-05-29,0,0,0,0,0,1.0,1.0
+Soccer,8,2018,football,Championship,False,published score,5,2018-05-11,2018-05-26,0,0,0,0,0,1.0,0.7071067811865476
+Soccer,8,2019,football,Championship,False,published score,5,2019-05-11,2019-05-27,0,0,0,0,0,2.8,2.04939015319192
+Soccer,8,2020,football,Championship,False,published score,5,2020-07-26,2020-08-04,0,0,0,0,0,2.6,1.1401754250991378
+Soccer,8,2021,football,Championship,False,published score,2,2021-05-17,2021-05-22,0,0,0,0,0,2.5,2.1213203435596424
+Soccer,9,2015,football,Brazil,False,published score,90,2015-05-09,2015-12-06,0,0,0,0,0,2.3555555555555556,1.5957183660096397
+Soccer,9,2016,football,Brazil,False,published score,379,2016-05-14,2016-12-11,0,0,0,0,0,2.4063324538258577,1.5747888093150657
+Soccer,9,2017,football,Brazil,False,published score,380,2017-05-13,2017-12-03,0,0,0,0,0,2.4289473684210527,1.5640094431043905
+Soccer,9,2018,football,Brazil,False,published score,380,2018-04-14,2018-12-02,0,0,0,0,0,2.1763157894736844,1.48447270571003
+Soccer,9,2019,football,Brazil,False,published score,379,2019-04-27,2019-12-08,0,0,0,0,0,2.3034300791556728,1.5601735937340158
+Soccer,9,2019,openf,br.1,False,published score,380,2019-04-27,2019-12-08,0,0,0,0,0,2.305263157894737,1.5585236516593377
+Soccer,9,2020,football,Brazil,False,published score,268,2020-08-08,2020-12-27,0,0,0,0,0,2.4402985074626864,1.4991193121488662
+Soccer,9,2020,openf,br.1,False,published score,268,2020-08-08,2020-12-27,0,0,0,0,0,2.4402985074626864,1.4991193121488657
+Soccer,9,2021,football,Brazil,False,published score,492,2021-01-06,2021-12-09,0,0,0,0,0,2.3008130081300813,1.5393545310599517
+Soccer,10,2015,football,Eredivisie,False,published score,328,2015-01-16,2015-12-20,0,0,0,0,0,2.975609756097561,1.7274584732802079
+Soccer,10,2016,football,Eredivisie,False,published score,328,2016-01-15,2016-12-18,0,0,0,0,0,2.817073170731707,1.599908627211185
+Soccer,10,2017,football,Eredivisie,False,published score,335,2017-01-13,2017-12-24,0,0,0,0,0,3.1074626865671644,1.6177637993322413
+Soccer,10,2018,football,Eredivisie,False,published score,321,2018-01-16,2018-12-23,0,0,0,0,0,3.305295950155763,1.7958989713413163
+Soccer,10,2019,football,Eredivisie,False,published score,337,2019-01-18,2019-12-22,0,0,0,0,0,3.3323442136498516,1.8149326434366517
+Soccer,10,2020,football,Eredivisie,False,published score,196,2020-01-17,2020-12-27,0,0,0,0,0,3.066326530612245,1.8675882639383368
+Soccer,10,2021,football,Eredivisie,False,published score,351,2021-01-09,2021-12-23,0,0,0,0,0,2.903133903133903,1.714398314033696
+Soccer,11,2015,football,Liga MX,False,published score,334,2015-01-09,2015-12-13,0,0,0,0,0,2.7964071856287425,1.689177428884994
+Soccer,11,2016,football,Liga MX,False,published score,334,2016-01-08,2016-12-25,0,0,0,0,0,2.802395209580838,1.7093261969397615
+Soccer,11,2017,football,Liga MX,False,published score,334,2017-01-06,2017-12-10,0,0,0,0,0,2.4880239520958085,1.58772704347748
+Soccer,11,2018,football,Liga MX,False,published score,334,2018-01-05,2018-12-16,0,0,0,0,0,2.6347305389221556,1.5839255656257816
+Soccer,11,2019,football,Liga MX,False,published score,352,2019-01-04,2019-12-29,0,0,0,0,0,2.821022727272727,1.6240047855968722
+Soccer,11,2020,football,Liga MX,False,published score,261,2020-01-10,2020-12-13,0,0,0,0,0,2.6475095785440614,1.487862278089522
+Soccer,11,2021,football,Liga MX,False,published score,341,2021-01-08,2021-12-12,0,0,0,0,0,2.2932551319648096,1.549833469994835
+Soccer,12,2016,football,Argentine Primera,False,published score,172,2016-08-26,2016-12-19,0,0,0,0,0,2.2151162790697674,1.4966643177303853
+Soccer,12,2017,football,Argentine Primera,False,published score,366,2017-03-09,2017-12-11,0,0,0,0,0,2.3224043715846996,1.5259906139435622
+Soccer,12,2018,football,Argentine Primera,False,published score,398,2018-01-24,2018-12-13,0,0,0,0,0,2.2437185929648242,1.4626838591247635
+Soccer,12,2019,football,Argentine Primera,False,published score,137,2019-01-19,2019-04-07,0,0,0,0,0,2.2773722627737225,1.5374249240747215
+Soccer,13,2015,football,AFC Champions League,False,"published leg, first listed club first",15,2015-02-10,2015-10-21,0,0,0,0,0,2.933333333333333,1.579632265825846
+Soccer,13,2015,football,AFC Champions League,False,published score,58,2015-02-24,2015-05-06,0,0,0,0,0,2.7758620689655173,1.8068398646340331
+Soccer,13,2016,football,AFC Champions League,False,"published leg, first listed club first",13,2016-01-27,2016-05-25,0,0,0,0,0,3.8461538461538463,2.1152680620571416
+Soccer,13,2016,football,AFC Champions League,False,published score,52,2016-02-23,2016-05-04,0,0,0,0,0,2.3461538461538463,1.519605410400427
+Soccer,13,2017,football,AFC Champions League,False,"published leg, first listed club first",28,2017-01-24,2017-11-25,0,0,0,0,0,3.0714285714285716,1.6313723245708385
+Soccer,13,2017,football,AFC Champions League,False,published score,50,2017-02-21,2017-05-10,0,0,0,0,0,3.2,1.9794866372215743
+Soccer,13,2018,football,AFC Champions League,False,"published leg, first listed club first",12,2018-05-09,2018-11-10,0,0,0,0,0,2.5,1.381698559415515
+Soccer,13,2018,football,AFC Champions League,False,published score,48,2018-02-13,2018-04-18,0,0,0,0,0,3.0,2.1036948245631106
+Soccer,13,2019,football,AFC Champions League,False,"published leg, first listed club first",27,2019-02-19,2019-11-24,0,0,0,0,0,3.074074074074074,2.0177276999697136
+Soccer,13,2019,football,AFC Champions League,False,published score,44,2019-03-05,2019-05-22,0,0,0,0,0,2.5454545454545454,1.4379336830868112
+Soccer,13,2020,football,AFC Champions League,False,"published leg, first listed club first",7,2020-01-21,2020-01-28,0,0,0,0,0,3.2857142857142856,1.3801311186847083
+Soccer,13,2020,football,AFC Champions League,False,published score,40,2020-02-11,2020-12-04,0,0,0,0,0,2.65,1.406030965847864
+Soccer,13,2021,football,AFC Champions League,False,published score,56,2021-04-18,2021-07-11,0,0,0,0,0,3.3214285714285716,2.0459018269981297
+Soccer,14,2015,football,CAF Champions League,False,"published leg, first listed club first",46,2015-02-13,2015-10-03,0,0,0,0,0,2.3043478260869565,1.3143577259954988
+Soccer,14,2015,football,CAF Champions League,False,published score,12,2015-06-27,2015-09-12,0,0,0,0,0,2.5833333333333335,1.6213537179739277
+Soccer,14,2016,football,CAF Champions League,False,"published leg, first listed club first",38,2016-02-12,2016-09-24,0,0,0,0,0,2.6052631578947367,1.5341072530991373
+Soccer,14,2016,football,CAF Champions League,False,published score,13,2016-06-18,2016-08-24,0,0,0,0,0,2.230769230769231,1.0919284281983377
+Soccer,14,2017,football,CAF Champions League,False,"published leg, first listed club first",40,2017-02-10,2017-11-04,0,0,0,0,0,2.3,1.7126976771553504
+Soccer,14,2017,football,CAF Champions League,False,published score,26,2017-05-12,2017-07-09,0,0,0,0,0,2.3461538461538463,1.4951202678663065
+Soccer,14,2018,football,CAF Champions League,False,"published leg, first listed club first",68,2018-02-10,2018-12-23,0,0,0,0,0,2.411764705882353,1.7124242579842026
+Soccer,14,2018,football,CAF Champions League,False,published score,36,2018-05-04,2018-08-28,0,0,0,0,0,2.138888888888889,1.268357267779926
+Soccer,14,2019,football,CAF Champions League,False,"published leg, first listed club first",46,2019-04-06,2019-11-04,0,0,0,0,0,2.6956521739130435,1.8362953673983125
+Soccer,14,2019,football,CAF Champions League,False,published score,61,2019-01-11,2019-12-28,0,0,0,0,0,2.2295081967213113,1.5852806546786473
+Soccer,14,2020,football,CAF Champions League,False,"published leg, first listed club first",26,2020-02-28,2020-12-28,0,0,0,0,0,2.3461538461538463,1.7191232112285073
+Soccer,14,2020,football,CAF Champions League,False,published score,19,2020-01-10,2020-02-01,0,0,0,0,0,2.4210526315789473,1.6095475373078614
+Soccer,14,2021,football,CAF Champions League,False,"published leg, first listed club first",10,2021-01-05,2021-06-26,0,0,0,0,0,2.3,1.2516655570345725
+Soccer,14,2021,football,CAF Champions League,False,published score,32,2021-02-12,2021-04-10,0,0,0,0,0,1.96875,1.616135873399982
+Soccer,15,2018,football,CONCACAF Champions League,False,"published leg, first listed club first",10,2018-02-21,2018-04-25,0,0,0,0,0,3.1,1.1972189997378646
+Soccer,15,2019,football,CONCACAF Champions League,False,"published leg, first listed club first",6,2019-02-20,2019-05-01,0,0,0,0,0,4.0,2.5298221281347035
+Soccer,15,2020,football,CONCACAF Champions League,False,"published leg, first listed club first",5,2020-02-19,2020-12-19,0,0,0,0,0,2.2,0.8366600265340756
+Soccer,15,2021,football,CONCACAF Champions League,False,"published leg, first listed club first",3,2021-08-11,2021-10-28,0,0,0,0,0,2.3333333333333335,2.3094010767585034
+Soccer,17,2015,football,J1,False,published score,306,2015-03-07,2015-11-22,0,0,0,0,0,2.679738562091503,1.7411268059440537
+Soccer,17,2016,football,J1,False,published score,306,2016-02-27,2016-11-03,0,0,0,0,0,2.630718954248366,1.6706445618089603
+Soccer,17,2017,football,J1,False,published score,306,2017-02-25,2017-12-02,0,0,0,0,0,2.5915032679738563,1.5991164655775036
+Soccer,17,2018,football,J1,False,published score,307,2018-02-23,2018-12-08,0,0,0,0,0,2.6547231270358305,1.8054027952665304
+Soccer,17,2019,football,J1,False,published score,307,2019-02-22,2019-12-14,0,0,0,0,0,2.6026058631921822,1.6083096262699041
+Soccer,17,2019,openf,jp.1,False,published score,306,2019-02-22,2019-12-07,0,0,0,0,0,2.604575163398693,1.61057325582065
+Soccer,17,2020,football,J1,False,published score,306,2020-02-21,2020-12-19,0,0,0,0,0,2.8300653594771243,1.7150858112573923
+Soccer,17,2020,openf,jp.1,False,published score,306,2020-02-21,2020-12-19,0,0,0,0,0,2.8300653594771243,1.7150858112573923
+Soccer,17,2021,football,J1,False,published score,379,2021-02-26,2021-12-04,0,0,0,0,0,2.4195250659630605,1.6005087770048332
+Soccer,18,2015,football,Scottish Premiership,False,published score,246,2015-01-01,2015-12-30,0,0,0,0,0,2.747967479674797,1.5364602623281938
+Soccer,18,2016,football,Scottish Premiership,False,published score,238,2016-01-02,2016-12-31,0,0,0,0,0,2.764705882352941,1.7048250332929962
+Soccer,18,2017,football,Scottish Premiership,False,published score,240,2017-01-25,2017-12-30,0,0,0,0,0,2.6875,1.5545351388463202
+Soccer,18,2018,football,Scottish Premiership,False,published score,229,2018-01-23,2018-12-29,0,0,0,0,0,2.5982532751091703,1.7232151983373676
+Soccer,18,2019,football,Scottish Premiership,False,published score,232,2019-01-23,2019-12-29,0,0,0,0,0,2.603448275862069,1.5535425811433639
+Soccer,18,2020,football,Scottish Premiership,False,published score,160,2020-01-22,2020-12-30,0,0,0,0,0,2.60625,1.6256469442721515
+Soccer,18,2021,football,Scottish Premiership,False,published score,223,2021-01-02,2021-12-26,0,0,0,0,0,2.3587443946188342,1.541177227051581
+Soccer,19,2015,football,Sudamericana,False,"published leg, first listed club first",58,2015-08-11,2015-12-09,0,0,0,0,0,1.706896551724138,1.4143205012792461
+Soccer,19,2016,football,Sudamericana,False,"published leg, first listed club first",44,2016-08-09,2016-11-24,0,0,0,0,0,2.159090909090909,1.4618112660633904
+Soccer,19,2017,football,Sudamericana,False,"published leg, first listed club first",78,2017-02-28,2017-11-30,0,0,0,0,0,2.4615384615384617,1.740967843174891
+Soccer,19,2018,football,Sudamericana,False,"published leg, first listed club first",84,2018-02-13,2018-12-12,0,0,0,0,0,2.238095238095238,1.3937817811519233
+Soccer,19,2019,football,Sudamericana,False,"published leg, first listed club first",94,2019-02-05,2019-09-26,0,0,0,0,0,2.0,1.3834661161819815
+Soccer,19,2020,football,Sudamericana,False,"published leg, first listed club first",70,2020-02-04,2020-12-15,0,0,0,0,0,2.414285714285714,1.6195620909553383
+Soccer,19,2021,football,Sudamericana,False,"published leg, first listed club first",54,2021-03-16,2021-09-30,0,0,0,0,0,2.6481481481481484,1.7500124787415727
+Soccer,19,2021,football,Sudamericana,False,published score,95,2021-04-20,2021-05-27,0,0,0,0,0,2.4526315789473685,1.7969739401408562
+Soccer,20,2015,football,Turkish Super Lig,False,published score,324,2015-01-03,2015-12-28,0,0,0,0,0,2.8364197530864197,1.717087900288621
+Soccer,20,2016,football,Turkish Super Lig,False,published score,297,2016-01-16,2016-12-26,0,0,0,0,0,2.612794612794613,1.6830548365022393
+Soccer,20,2017,football,Turkish Super Lig,False,published score,314,2017-01-13,2017-12-25,0,0,0,0,0,2.968152866242038,1.7010441528026516
+Soccer,20,2018,football,Turkish Super Lig,False,published score,306,2018-01-19,2018-12-24,0,0,0,0,0,2.7320261437908497,1.6396982367225323
+Soccer,20,2019,football,Turkish Super Lig,False,published score,305,2019-01-19,2019-12-29,0,0,0,0,0,2.859016393442623,1.7157721379412927
+Soccer,20,2020,football,Turkish Super Lig,False,published score,303,2020-01-17,2020-12-29,0,0,0,0,0,2.7491749174917492,1.620376554357607
+Soccer,20,2021,football,Turkish Super Lig,False,published score,460,2021-01-02,2021-12-27,0,0,0,0,0,2.6826086956521737,1.6968899332826084
+Tennis,1,2015,tennis,m Australian Open,False,sets,10,2015-01-21,2015-01-27,0,7,0,0,0,3.4,0.699205898780101
+Tennis,1,2015,tennis,w Australian Open,False,sets,15,2015-01-19,2015-01-29,0,2,0,0,0,2.1333333333333333,0.3518657752744984
+Tennis,1,2016,tennis,m Australian Open,False,sets,9,2016-01-19,2016-01-31,0,4,0,0,0,3.888888888888889,0.927960727138337
+Tennis,1,2016,tennis,w Australian Open,False,sets,7,2016-01-13,2016-01-28,0,3,0,0,0,2.2857142857142856,0.48795003647426655
+Tennis,1,2017,tennis,m Australian Open,False,sets,3,2017-01-21,2017-01-24,0,3,0,0,0,3.6666666666666665,0.5773502691896257
+Tennis,1,2017,tennis,w Australian Open,False,sets,8,2017-01-16,2017-01-22,0,3,0,0,0,2.375,0.5175491695067655
+Tennis,1,2018,tennis,m Australian Open,False,sets,8,2018-01-14,2018-01-24,0,7,0,0,0,3.625,0.9161253813129043
+Tennis,1,2018,tennis,w Australian Open,False,sets,7,2018-01-15,2018-01-27,0,4,0,0,0,2.2857142857142856,0.48795003647426666
+Tennis,1,2019,tennis,m Australian Open,False,sets,13,2019-01-14,2019-01-25,0,10,0,0,0,3.6153846153846154,0.6504436355879909
+Tennis,1,2019,tennis,w Australian Open,False,sets,15,2019-01-10,2019-01-23,0,10,0,0,0,2.3333333333333335,0.4879500364742666
+Tennis,1,2020,tennis,m Australian Open,False,sets,21,2020-01-18,2020-02-02,0,10,0,0,0,3.6666666666666665,0.9128709291752769
+Tennis,1,2020,tennis,w Australian Open,False,sets,28,2020-01-15,2020-02-01,0,13,0,0,0,2.357142857142857,0.48795003647426655
+Tennis,1,2021,tennis,m Australian Open,False,sets,14,2021-02-08,2021-02-21,0,8,0,0,0,3.857142857142857,0.8644378215075663
+Tennis,1,2021,tennis,w Australian Open,False,sets,17,2021-02-08,2021-02-20,0,8,0,0,0,2.1176470588235294,0.3321055820775357
+Tennis,2,2015,tennis,m Roland Garros,False,sets,7,2015-05-24,2015-06-07,0,7,0,0,0,3.5714285714285716,0.7867957924694431
+Tennis,2,2015,tennis,w Roland Garros,False,sets,12,2015-05-25,2015-06-04,0,7,0,0,0,2.3333333333333335,0.49236596391733073
+Tennis,2,2016,tennis,m Roland Garros,False,sets,2,2016-05-28,2016-06-01,0,1,0,0,0,4.0,0.0
+Tennis,2,2016,tennis,w Roland Garros,False,sets,6,2016-05-20,2016-06-03,0,1,0,0,0,2.0,0.0
+Tennis,2,2017,tennis,m Roland Garros,False,sets,5,2017-05-30,2017-06-11,0,4,0,0,0,3.4,0.8944271909999159
+Tennis,2,2017,tennis,w Roland Garros,False,sets,5,2017-05-29,2017-06-05,0,4,0,0,0,2.4,0.5477225575051661
+Tennis,2,2018,tennis,m Roland Garros,False,sets,6,2018-05-28,2018-06-10,0,5,0,0,0,3.8333333333333335,0.752772652709081
+Tennis,2,2018,tennis,w Roland Garros,False,sets,6,2018-05-24,2018-06-07,0,5,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,2,2019,tennis,m Roland Garros,False,sets,5,2019-05-26,2019-06-05,0,2,0,0,0,3.8,0.8366600265340756
+Tennis,2,2019,tennis,w Roland Garros,False,sets,3,2019-05-27,2019-05-31,0,3,0,0,0,2.6666666666666665,0.5773502691896257
+Tennis,2,2020,tennis,m Roland Garros,False,sets,10,2020-09-21,2020-10-09,0,8,0,0,0,3.4,0.9660917830792959
+Tennis,2,2020,tennis,w Roland Garros,False,sets,14,2020-09-27,2020-10-10,0,12,0,0,0,2.5714285714285716,0.5135525910130954
+Tennis,2,2021,tennis,m Roland Garros,False,sets,16,2021-05-25,2021-06-11,0,9,0,0,0,4.0,0.9660917830792958
+Tennis,2,2021,tennis,w Roland Garros,False,sets,11,2021-05-31,2021-06-09,0,10,0,0,0,2.727272727272727,0.4670993664969137
+Tennis,3,2015,tennis,m Wimbledon,False,sets,9,2015-06-30,2015-07-12,0,6,0,0,0,3.5555555555555554,0.7264831572567788
+Tennis,3,2015,tennis,w Wimbledon,False,sets,16,2015-06-30,2015-07-11,0,8,0,0,0,2.125,0.3415650255319867
+Tennis,3,2016,tennis,m Wimbledon,False,sets,6,2016-06-27,2016-07-10,0,4,0,0,0,3.6666666666666665,1.0327955589886446
+Tennis,3,2016,tennis,w Wimbledon,False,sets,3,2016-07-07,2016-07-09,0,1,0,0,0,2.0,0.0
+Tennis,3,2017,tennis,m Wimbledon,False,sets,4,2017-07-10,2017-07-16,0,3,0,0,0,3.75,0.9574271077563381
+Tennis,3,2017,tennis,w Wimbledon,False,sets,12,2017-07-03,2017-07-15,0,9,0,0,0,2.25,0.45226701686664544
+Tennis,3,2018,tennis,m Wimbledon,False,sets,6,2018-07-04,2018-07-15,0,4,0,0,0,3.0,0.0
+Tennis,3,2018,tennis,w Wimbledon,False,sets,8,2018-07-02,2018-07-10,0,7,0,0,0,2.375,0.5175491695067655
+Tennis,3,2019,tennis,m Wimbledon,False,sets,24,2019-06-26,2019-07-12,0,11,0,0,0,3.5,0.7801894976054939
+Tennis,3,2019,tennis,w Wimbledon,False,sets,24,2019-06-25,2019-07-08,0,13,0,0,0,2.2916666666666665,0.46430562148753646
+Tennis,3,2021,tennis,m Wimbledon,False,sets,14,2021-06-29,2021-07-11,0,12,0,0,0,3.357142857142857,0.49724515809884684
+Tennis,3,2021,tennis,w Wimbledon,False,sets,11,2021-06-28,2021-07-05,0,6,0,0,0,2.272727272727273,0.4670993664969137
+Tennis,4,2015,tennis,m US Open,False,sets,9,2015-09-02,2015-09-13,0,7,0,0,0,3.4444444444444446,0.5270462766947298
+Tennis,4,2015,tennis,w US Open,False,sets,9,2015-08-31,2015-09-12,0,3,0,0,0,2.6666666666666665,0.49999999999999994
+Tennis,4,2016,tennis,m US Open,False,sets,4,2016-09-04,2016-09-09,0,2,0,0,0,4.0,0.816496580927726
+Tennis,4,2016,tennis,w US Open,False,sets,5,2016-08-29,2016-09-06,0,0,0,0,0,2.0,0.0
+Tennis,4,2017,tennis,m US Open,False,sets,5,2017-08-28,2017-09-10,0,2,0,0,0,4.4,0.894427190999916
+Tennis,4,2017,tennis,w US Open,False,sets,4,2017-09-01,2017-09-07,0,0,0,0,0,2.25,0.49999999999999994
+Tennis,4,2018,tennis,m US Open,False,sets,14,2018-08-28,2018-09-09,0,8,0,0,0,3.5714285714285716,0.7559289460184545
+Tennis,4,2018,tennis,w US Open,False,sets,5,2018-08-28,2018-09-04,0,4,0,0,0,2.0,0.0
+Tennis,4,2019,tennis,m US Open,False,sets,10,2019-08-27,2019-09-06,0,7,0,0,0,3.6,0.699205898780101
+Tennis,4,2019,tennis,w US Open,False,sets,21,2019-08-26,2019-09-07,0,5,0,0,0,2.238095238095238,0.4364357804719848
+Tennis,4,2020,tennis,m US Open,False,sets,15,2020-08-31,2020-09-13,0,10,0,0,0,3.933333333333333,0.8837151016885368
+Tennis,4,2020,tennis,w US Open,False,sets,16,2020-08-31,2020-09-12,0,8,0,0,0,2.4375,0.5123475382979797
+Tennis,4,2021,tennis,m US Open,False,sets,30,2021-08-25,2021-09-12,0,24,0,0,0,3.933333333333333,0.9071871393197363
+Tennis,4,2021,tennis,w US Open,False,sets,28,2021-08-30,2021-09-09,0,15,0,0,0,2.2857142857142856,0.46004370622823615
+Tennis,5,2015,tennis,m Tour Finals,False,sets,11,2015-11-15,2015-11-22,0,5,0,0,0,2.090909090909091,0.30151134457776363
+Tennis,5,2016,tennis,m Tour Finals,False,sets,8,2016-11-13,2016-11-20,0,6,0,0,0,2.125,0.35355339059327384
+Tennis,5,2017,tennis,m Tour Finals,False,sets,1,2017-11-15,2017-11-15,0,0,0,0,0,2.0,
+Tennis,5,2018,tennis,m Tour Finals,False,sets,4,2018-11-11,2018-11-17,0,4,0,0,0,2.0,0.0
+Tennis,5,2019,tennis,m Tour Finals,False,sets,10,2019-11-10,2019-11-16,0,10,0,0,0,2.0,0.0
+Tennis,5,2019,tennis,w Shenzhen Finals,False,sets,4,2019-10-28,2019-10-30,0,4,0,0,0,2.5,0.5773502691896257
+Tennis,5,2020,tennis,m Tour Finals,False,sets,3,2020-11-15,2020-11-21,0,2,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,5,2021,tennis,m Tour Finals,False,sets,11,2021-11-14,2021-11-21,0,7,0,0,0,2.3636363636363638,0.5045249791095129
+Tennis,6,2015,tennis,m Canada Masters,False,sets,2,2015-08-13,2015-08-15,0,1,0,0,0,2.0,0.0
+Tennis,6,2015,tennis,m Cincinnati Masters,False,sets,3,2015-08-22,2015-08-23,0,3,0,0,0,2.0,0.0
+Tennis,6,2015,tennis,m Indian Wells Masters,False,sets,12,2015-03-12,2015-03-22,0,4,0,0,0,2.25,0.4522670168666453
+Tennis,6,2015,tennis,m Madrid Masters,False,sets,8,2015-05-05,2015-05-09,0,5,0,0,0,2.5,0.5345224838248487
+Tennis,6,2015,tennis,m Miami Masters,False,sets,8,2015-03-25,2015-04-05,0,1,0,0,0,2.375,0.5175491695067655
+Tennis,6,2015,tennis,m Monte Carlo Masters,False,sets,7,2015-04-13,2015-04-19,0,5,0,0,0,2.4285714285714284,0.5345224838248488
+Tennis,6,2015,tennis,m Paris Masters,False,sets,1,2015-11-04,2015-11-04,0,1,0,0,0,2.0,
+Tennis,6,2015,tennis,m Rome Masters,False,sets,11,2015-05-11,2015-05-17,0,8,0,0,0,2.090909090909091,0.30151134457776363
+Tennis,6,2015,tennis,m Shanghai Masters,False,sets,8,2015-10-14,2015-10-18,0,4,0,0,0,2.125,0.3535533905932738
+Tennis,6,2016,tennis,m Canada Masters,False,sets,1,2016-07-30,2016-07-30,0,0,0,0,0,2.0,
+Tennis,6,2016,tennis,m Cincinnati Masters,False,sets,2,2016-08-19,2016-08-20,0,2,0,0,0,2.0,0.0
+Tennis,6,2016,tennis,m Indian Wells Masters,False,sets,11,2016-03-10,2016-03-20,0,7,0,0,0,2.0,0.0
+Tennis,6,2016,tennis,m Madrid Masters,False,sets,4,2016-05-03,2016-05-06,0,4,0,0,0,2.25,0.5
+Tennis,6,2016,tennis,m Miami Masters,False,sets,5,2016-03-27,2016-04-03,0,4,0,0,0,2.2,0.4472135954999579
+Tennis,6,2016,tennis,m Monte Carlo Masters,False,sets,4,2016-04-12,2016-04-16,0,3,0,0,0,2.25,0.5
+Tennis,6,2016,tennis,m Paris Masters,False,sets,3,2016-11-03,2016-11-06,0,2,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,6,2016,tennis,m Rome Masters,False,sets,4,2016-05-11,2016-05-15,0,4,0,0,0,2.0,0.0
+Tennis,6,2016,tennis,m Shanghai Masters,False,sets,2,2016-10-15,2016-10-15,0,2,0,0,0,2.0,0.0
+Tennis,6,2017,tennis,m Canada Masters,False,sets,4,2017-08-08,2017-08-12,0,3,0,0,0,2.25,0.5
+Tennis,6,2017,tennis,m Cincinnati Masters,False,sets,6,2017-08-14,2017-08-18,0,5,0,0,0,2.0,0.0
+Tennis,6,2017,tennis,m Indian Wells Masters,False,sets,19,2017-03-11,2017-03-19,0,18,0,0,0,2.210526315789474,0.41885390829169544
+Tennis,6,2017,tennis,m Madrid Masters,False,sets,14,2017-05-08,2017-05-14,0,14,0,0,0,2.2857142857142856,0.4688072309384954
+Tennis,6,2017,tennis,m Miami Masters,False,sets,7,2017-03-27,2017-04-01,0,7,0,0,0,2.5714285714285716,0.5345224838248488
+Tennis,6,2017,tennis,m Monte Carlo Masters,False,sets,8,2017-04-19,2017-04-22,0,8,0,0,0,2.5,0.5345224838248488
+Tennis,6,2017,tennis,m Paris Masters,False,sets,9,2017-10-31,2017-11-05,0,9,0,0,0,2.5555555555555554,0.5270462766947299
+Tennis,6,2017,tennis,m Rome Masters,False,sets,4,2017-05-18,2017-05-21,0,2,0,0,0,2.0,0.0
+Tennis,6,2017,tennis,m Shanghai Masters,False,sets,5,2017-10-12,2017-10-15,0,3,0,0,0,2.2,0.4472135954999579
+Tennis,6,2018,tennis,m Canada Masters,False,sets,3,2018-08-07,2018-08-11,0,2,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,6,2018,tennis,m Cincinnati Masters,False,sets,5,2018-08-16,2018-08-19,0,4,0,0,0,2.4,0.5477225575051661
+Tennis,6,2018,tennis,m Indian Wells Masters,False,sets,7,2018-03-11,2018-03-18,0,7,0,0,0,2.142857142857143,0.37796447300922725
+Tennis,6,2018,tennis,m Madrid Masters,False,sets,3,2018-05-08,2018-05-13,0,3,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,6,2018,tennis,m Miami Masters,False,sets,7,2018-03-25,2018-04-01,0,2,0,0,0,2.2857142857142856,0.4879500364742665
+Tennis,6,2018,tennis,m Monte Carlo Masters,False,sets,12,2018-04-16,2018-04-21,0,12,0,0,0,2.5,0.5222329678670934
+Tennis,6,2018,tennis,m Paris Masters,False,sets,6,2018-10-31,2018-11-04,0,6,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,6,2018,tennis,m Rome Masters,False,sets,7,2018-05-14,2018-05-20,0,7,0,0,0,2.4285714285714284,0.5345224838248488
+Tennis,6,2018,tennis,m Shanghai Masters,False,sets,8,2018-10-08,2018-10-14,0,6,0,0,0,2.5,0.5345224838248487
+Tennis,6,2019,tennis,m Canada Masters,False,sets,6,2019-08-05,2019-08-09,0,5,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,6,2019,tennis,m Cincinnati Masters,False,sets,8,2019-08-12,2019-08-18,0,5,0,0,0,2.375,0.5175491695067657
+Tennis,6,2019,tennis,m Indian Wells Masters,False,sets,31,2019-03-07,2019-03-19,0,23,0,0,0,2.193548387096774,0.40160966445124935
+Tennis,6,2019,tennis,m Madrid Masters,False,sets,12,2019-05-05,2019-05-11,0,8,0,0,0,2.3333333333333335,0.49236596391733084
+Tennis,6,2019,tennis,m Miami Masters,False,sets,20,2019-03-20,2019-03-31,0,16,0,0,0,2.2,0.4103913408340617
+Tennis,6,2019,tennis,m Monte Carlo Masters,False,sets,11,2019-04-14,2019-04-21,0,5,0,0,0,2.4545454545454546,0.5222329678670935
+Tennis,6,2019,tennis,m Paris Masters,False,sets,11,2019-10-28,2019-11-03,0,9,0,0,0,2.272727272727273,0.46709936649691375
+Tennis,6,2019,tennis,m Rome Masters,False,sets,12,2019-05-12,2019-05-18,0,7,0,0,0,2.5833333333333335,0.5149286505444371
+Tennis,6,2019,tennis,m Shanghai Masters,False,sets,19,2019-10-07,2019-10-13,0,11,0,0,0,2.1052631578947367,0.3153017676423058
+Tennis,6,2020,tennis,m Paris Masters,False,sets,3,2020-11-06,2020-11-08,0,2,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,6,2020,tennis,m Rome Masters,False,sets,3,2020-09-16,2020-09-20,0,2,0,0,0,2.6666666666666665,0.5773502691896257
+Tennis,6,2021,tennis,m Canada Masters,False,sets,12,2021-08-03,2021-08-15,0,6,0,0,0,2.25,0.4522670168666455
+Tennis,6,2021,tennis,m Cincinnati Masters,False,sets,10,2021-08-16,2021-08-21,0,6,0,0,0,2.4,0.5163977794943222
+Tennis,6,2021,tennis,m Indian Wells Masters,False,sets,9,2021-10-09,2021-10-16,0,6,0,0,0,2.111111111111111,0.3333333333333334
+Tennis,6,2021,tennis,m Madrid Masters,False,sets,17,2021-05-03,2021-06-05,0,7,0,0,0,2.2941176470588234,0.46966821831386213
+Tennis,6,2021,tennis,m Miami Masters,False,sets,14,2021-03-22,2021-04-04,0,7,0,0,0,2.142857142857143,0.36313651960128146
+Tennis,6,2021,tennis,m Monte Carlo Masters,False,sets,2,2021-04-13,2021-04-17,0,0,0,0,0,2.0,0.0
+Tennis,6,2021,tennis,m Paris Masters,False,sets,13,2021-11-02,2021-11-07,0,7,0,0,0,2.230769230769231,0.4385290096535146
+Tennis,6,2021,tennis,m Rome Masters,False,sets,9,2021-05-09,2021-05-15,0,4,0,0,0,2.111111111111111,0.3333333333333333
+Tennis,7,2015,tennis,w Beijing,False,sets,5,2015-10-05,2015-10-11,0,4,0,0,0,2.4,0.5477225575051661
+Tennis,7,2015,tennis,w Cincinnati,False,sets,5,2015-08-18,2015-08-22,0,0,0,0,0,2.6,0.5477225575051662
+Tennis,7,2015,tennis,w Indian Wells,False,sets,8,2015-03-11,2015-03-17,0,1,0,0,0,2.125,0.3535533905932738
+Tennis,7,2015,tennis,w Madrid,False,sets,4,2015-05-03,2015-05-08,0,2,0,0,0,2.5,0.5773502691896257
+Tennis,7,2015,tennis,w Miami,False,sets,5,2015-03-25,2015-04-04,0,1,0,0,0,2.2,0.4472135954999579
+Tennis,7,2015,tennis,w Rome,False,sets,3,2015-05-12,2015-05-16,0,2,0,0,0,2.0,0.0
+Tennis,7,2015,tennis,w Toronto,False,sets,4,2015-08-11,2015-08-13,0,2,0,0,0,2.0,0.0
+Tennis,7,2016,tennis,w Cincinnati,False,sets,1,2016-08-20,2016-08-20,0,0,0,0,0,2.0,
+Tennis,7,2016,tennis,w Indian Wells,False,sets,4,2016-03-10,2016-03-16,0,2,0,0,0,2.25,0.5
+Tennis,7,2016,tennis,w Miami,False,sets,3,2016-03-24,2016-04-02,0,1,0,0,0,2.0,0.0
+Tennis,7,2016,tennis,w Montreal,False,sets,1,2016-07-25,2016-07-25,0,0,0,0,0,2.0,
+Tennis,7,2016,tennis,w Wuhan,False,sets,2,2016-09-28,2016-09-29,0,0,0,0,0,3.0,0.0
+Tennis,7,2017,tennis,w Beijing,False,sets,1,2017-10-02,2017-10-02,0,0,0,0,0,2.0,
+Tennis,7,2017,tennis,w Cincinnati,False,sets,1,2017-08-15,2017-08-15,0,0,0,0,0,2.0,
+Tennis,7,2017,tennis,w Indian Wells,False,sets,1,2017-03-08,2017-03-08,0,0,0,0,0,2.0,
+Tennis,7,2017,tennis,w Madrid,False,sets,2,2017-05-08,2017-05-09,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,7,2017,tennis,w Miami,False,sets,5,2017-03-21,2017-03-28,0,0,0,0,0,2.0,0.0
+Tennis,7,2017,tennis,w Rome,False,sets,1,2017-05-19,2017-05-19,0,0,0,0,0,2.0,
+Tennis,7,2017,tennis,w Toronto,False,sets,8,2017-08-08,2017-08-13,0,5,0,0,0,2.25,0.4629100498862757
+Tennis,7,2017,tennis,w Wuhan,False,sets,2,2017-09-26,2017-09-28,0,0,0,0,0,2.5,0.7071067811865476
+Tennis,7,2018,tennis,w Beijing,False,sets,5,2018-10-01,2018-10-06,0,4,0,0,0,2.0,0.0
+Tennis,7,2018,tennis,w Cincinnati,False,sets,1,2018-08-15,2018-08-15,0,0,0,0,0,3.0,
+Tennis,7,2018,tennis,w Indian Wells,False,sets,6,2018-03-11,2018-03-17,0,4,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,7,2018,tennis,w Miami,False,sets,5,2018-03-23,2018-03-25,0,4,0,0,0,2.6,0.5477225575051661
+Tennis,7,2019,tennis,w Beijing,False,sets,19,2019-09-28,2019-10-05,0,17,0,0,0,2.3684210526315788,0.49559462778335217
+Tennis,7,2019,tennis,w Cincinnati,False,sets,5,2019-08-12,2019-08-16,0,4,0,0,0,2.2,0.4472135954999579
+Tennis,7,2019,tennis,w Indian Wells,False,sets,18,2019-03-06,2019-03-17,0,13,0,0,0,2.5555555555555554,0.5113099925649136
+Tennis,7,2019,tennis,w Madrid,False,sets,7,2019-05-04,2019-05-09,0,7,0,0,0,2.142857142857143,0.37796447300922725
+Tennis,7,2019,tennis,w Miami,False,sets,14,2019-03-20,2019-03-28,0,8,0,0,0,2.4285714285714284,0.5135525910130955
+Tennis,7,2019,tennis,w Rome,False,sets,7,2019-05-13,2019-05-17,0,6,0,0,0,2.5714285714285716,0.5345224838248488
+Tennis,7,2019,tennis,w Toronto,False,sets,11,2019-08-05,2019-08-10,0,7,0,0,0,2.3636363636363638,0.504524979109513
+Tennis,7,2019,tennis,w Wuhan,False,sets,7,2019-09-24,2019-09-28,0,4,0,0,0,2.4285714285714284,0.5345224838248489
+Tennis,7,2020,tennis,w Cincinnati,False,sets,4,2020-08-22,2020-08-26,0,0,0,0,0,2.25,0.5
+Tennis,7,2020,tennis,w Rome,False,sets,4,2020-09-14,2020-09-18,0,3,0,0,0,2.25,0.49999999999999994
+Tennis,7,2021,tennis,w Cincinnati,False,sets,8,2021-08-16,2021-08-22,0,2,0,0,0,2.25,0.46291004988627565
+Tennis,7,2021,tennis,w Indian Wells,False,sets,18,2021-10-06,2021-10-14,0,14,0,0,0,2.3333333333333335,0.4850712500726659
+Tennis,7,2021,tennis,w Madrid,False,sets,13,2021-04-29,2021-05-05,0,11,0,0,0,2.3846153846153846,0.5063696835418331
+Tennis,7,2021,tennis,w Miami,False,sets,10,2021-03-24,2021-04-01,0,5,0,0,0,2.6,0.5163977794943222
+Tennis,7,2021,tennis,w Montreal,False,sets,9,2021-08-10,2021-08-15,0,4,0,0,0,2.6666666666666665,0.4999999999999999
+Tennis,7,2021,tennis,w Rome,False,sets,4,2021-05-12,2021-05-16,0,2,0,0,0,2.25,0.5
+Tennis,8,2015,tennis,m Barcelona,False,sets,4,2015-04-20,2015-04-26,0,4,0,0,0,2.0,0.0
+Tennis,8,2015,tennis,m Basel,False,sets,5,2015-10-27,2015-10-31,0,4,0,0,0,2.6,0.5477225575051662
+Tennis,8,2015,tennis,m Beijing,False,sets,5,2015-10-05,2015-10-11,0,1,0,0,0,2.0,0.0
+Tennis,8,2015,tennis,m Dubai,False,sets,1,2015-02-26,2015-02-26,0,1,0,0,0,2.0,
+Tennis,8,2015,tennis,m Halle,False,sets,1,2015-06-21,2015-06-21,0,1,0,0,0,2.0,
+Tennis,8,2015,tennis,m Queens Club,False,sets,2,2015-06-17,2015-06-21,0,1,0,0,0,2.0,0.0
+Tennis,8,2015,tennis,m Rio de Janeiro,False,sets,1,2015-02-19,2015-02-19,0,1,0,0,0,2.0,
+Tennis,8,2015,tennis,m Tokyo,False,sets,1,2015-10-08,2015-10-08,0,0,0,0,0,2.0,
+Tennis,8,2015,tennis,m Vienna,False,sets,1,2015-10-21,2015-10-21,0,1,0,0,0,2.0,
+Tennis,8,2015,tennis,m Washington,False,sets,4,2015-08-05,2015-08-09,0,3,0,0,0,2.75,0.49999999999999994
+Tennis,8,2015,tennis,w Charleston,False,sets,5,2015-04-06,2015-04-12,0,2,0,0,0,2.2,0.44721359549995787
+Tennis,8,2015,tennis,w Stuttgart,False,sets,6,2015-04-21,2015-04-25,0,2,0,0,0,2.0,0.0
+Tennis,8,2016,tennis,m Rio de Janeiro,False,sets,2,2016-02-18,2016-02-20,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,8,2016,tennis,m Rotterdam,False,sets,2,2016-02-08,2016-02-14,0,1,0,0,0,3.0,0.0
+Tennis,8,2016,tennis,m Tokyo,False,sets,3,2016-10-06,2016-10-06,0,3,0,0,0,2.0,0.0
+Tennis,8,2016,tennis,m Washington,False,sets,3,2016-07-19,2016-07-24,0,3,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,8,2016,tennis,w Charleston,False,sets,1,2016-04-06,2016-04-06,0,0,0,0,0,2.0,
+Tennis,8,2016,tennis,w Stuttgart,False,sets,1,2016-04-23,2016-04-23,0,1,0,0,0,3.0,
+Tennis,8,2017,tennis,m Acapulco,False,sets,10,2017-02-25,2017-03-02,0,7,0,0,0,2.3,0.48304589153964794
+Tennis,8,2017,tennis,m Barcelona,False,sets,4,2017-04-27,2017-04-29,0,4,0,0,0,2.0,0.0
+Tennis,8,2017,tennis,m Basel,False,sets,3,2017-10-25,2017-10-29,0,3,0,0,0,2.6666666666666665,0.5773502691896258
+Tennis,8,2017,tennis,m Beijing,False,sets,4,2017-10-03,2017-10-05,0,3,0,0,0,2.25,0.5
+Tennis,8,2017,tennis,m Dubai,False,sets,1,2017-02-27,2017-02-27,0,0,0,0,0,2.0,
+Tennis,8,2017,tennis,m Halle,False,sets,4,2017-06-19,2017-06-24,0,2,0,0,0,2.25,0.5
+Tennis,8,2017,tennis,m Queens Club,False,sets,2,2017-06-23,2017-06-24,0,1,0,0,0,3.0,0.0
+Tennis,8,2017,tennis,m Rio de Janeiro,False,sets,6,2017-02-21,2017-02-26,0,6,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,8,2017,tennis,m Rotterdam,False,sets,1,2017-02-19,2017-02-19,0,1,0,0,0,3.0,
+Tennis,8,2017,tennis,m Tokyo,False,sets,1,2017-10-03,2017-10-03,0,1,0,0,0,3.0,
+Tennis,8,2018,tennis,m Acapulco,False,sets,2,2018-02-27,2018-02-28,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,8,2018,tennis,m Barcelona,False,sets,3,2018-04-26,2018-04-28,0,3,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,8,2018,tennis,m Basel,False,sets,1,2018-10-28,2018-10-28,0,1,0,0,0,2.0,
+Tennis,8,2018,tennis,m Beijing,False,sets,3,2018-10-02,2018-10-05,0,3,0,0,0,2.0,0.0
+Tennis,8,2018,tennis,m Dubai,False,sets,1,2018-02-28,2018-02-28,0,1,0,0,0,3.0,
+Tennis,8,2018,tennis,m Halle,False,sets,4,2018-06-19,2018-06-24,0,4,0,0,0,2.5,0.5773502691896257
+Tennis,8,2018,tennis,m Queens Club,False,sets,4,2018-06-20,2018-06-22,0,3,0,0,0,2.5,0.5773502691896257
+Tennis,8,2018,tennis,m Rotterdam,False,sets,2,2018-02-13,2018-02-15,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,8,2018,tennis,m Tokyo,False,sets,3,2018-10-01,2018-10-03,0,3,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,8,2018,tennis,m Washington,False,sets,2,2018-08-03,2018-08-05,0,0,0,0,0,2.5,0.7071067811865476
+Tennis,8,2018,tennis,w Charleston,False,sets,6,2018-04-02,2018-04-07,0,4,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,8,2019,tennis,m Acapulco,False,sets,4,2019-02-27,2019-02-28,0,3,0,0,0,2.5,0.5773502691896257
+Tennis,8,2019,tennis,m Barcelona,False,sets,8,2019-04-22,2019-04-27,0,6,0,0,0,2.375,0.5175491695067655
+Tennis,8,2019,tennis,m Basel,False,sets,4,2019-10-22,2019-10-26,0,2,0,0,0,2.0,0.0
+Tennis,8,2019,tennis,m Beijing,False,sets,5,2019-09-30,2019-10-05,0,4,0,0,0,2.2,0.4472135954999579
+Tennis,8,2019,tennis,m Dubai,False,sets,12,2019-02-25,2019-03-02,0,11,0,0,0,2.3333333333333335,0.4923659639173309
+Tennis,8,2019,tennis,m Halle,False,sets,5,2019-06-17,2019-06-21,0,5,0,0,0,2.6,0.5477225575051661
+Tennis,8,2019,tennis,m Queens Club,False,sets,3,2019-06-20,2019-06-21,0,2,0,0,0,3.0,0.0
+Tennis,8,2019,tennis,m Rio de Janeiro,False,sets,6,2019-02-19,2019-02-22,0,5,0,0,0,2.0,0.0
+Tennis,8,2019,tennis,m Rotterdam,False,sets,16,2019-02-11,2019-02-17,0,8,0,0,0,2.4375,0.51234753829798
+Tennis,8,2019,tennis,m Tokyo,False,sets,2,2019-09-30,2019-10-01,0,1,0,0,0,2.0,0.0
+Tennis,8,2019,tennis,m Vienna,False,sets,4,2019-10-21,2019-10-24,0,2,0,0,0,2.0,0.0
+Tennis,8,2019,tennis,m Washington,False,sets,13,2019-07-29,2019-08-04,0,11,0,0,0,2.230769230769231,0.43852900965351466
+Tennis,8,2019,tennis,w Charleston,False,sets,6,2019-04-01,2019-04-06,0,5,0,0,0,2.3333333333333335,0.5163977794943223
+Tennis,8,2019,tennis,w Stuttgart,False,sets,4,2019-04-23,2019-04-26,0,4,0,0,0,2.5,0.5773502691896257
+Tennis,8,2020,tennis,m Acapulco,False,sets,2,2020-02-24,2020-02-28,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,8,2020,tennis,m Dubai,False,sets,3,2020-02-25,2020-02-29,0,3,0,0,0,2.0,0.0
+Tennis,8,2020,tennis,m Rio de Janeiro,False,sets,2,2020-02-18,2020-02-19,0,1,0,0,0,3.0,0.0
+Tennis,8,2020,tennis,m Rotterdam,False,sets,8,2020-02-10,2020-02-16,0,6,0,0,0,2.375,0.5175491695067655
+Tennis,8,2020,tennis,m Vienna,False,sets,4,2020-10-27,2020-11-01,0,3,0,0,0,2.0,0.0
+Tennis,8,2021,tennis,m Acapulco,False,sets,5,2021-03-17,2021-03-20,0,2,0,0,0,2.0,0.0
+Tennis,8,2021,tennis,m Barcelona,False,sets,4,2021-04-21,2021-04-25,0,1,0,0,0,2.25,0.5
+Tennis,8,2021,tennis,m Dubai,False,sets,4,2021-03-15,2021-03-17,0,2,0,0,0,2.0,0.0
+Tennis,8,2021,tennis,m Halle,False,sets,2,2021-06-15,2021-06-15,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,8,2021,tennis,m Queens Club,False,sets,1,2021-06-20,2021-06-20,0,1,0,0,0,3.0,
+Tennis,8,2021,tennis,m Rotterdam,False,sets,8,2021-03-01,2021-03-07,0,6,0,0,0,2.125,0.3535533905932739
+Tennis,8,2021,tennis,m Vienna,False,sets,5,2021-10-21,2021-10-30,0,2,0,0,0,2.4,0.5477225575051662
+Tennis,8,2021,tennis,m Washington,False,sets,5,2021-08-04,2021-08-08,0,1,0,0,0,2.2,0.44721359549995787
+Tennis,8,2021,tennis,w Stuttgart,False,sets,7,2021-04-19,2021-04-23,0,5,0,0,0,2.4285714285714284,0.5345224838248487
+Tennis,9,2015,tennis,m Davis Cup World Group F,False,sets,1,2015-11-29,2015-11-29,0,1,0,0,0,3.0,
+Tennis,9,2015,tennis,w Fed Cup World Group R1,False,sets,1,2015-02-07,2015-02-07,0,0,0,0,0,3.0,
+Tennis,9,2015,tennis,w Fed Cup World Group SF,False,sets,1,2015-04-18,2015-04-18,0,0,0,0,0,3.0,
+Tennis,9,2016,tennis,m Davis Cup World Group F,False,sets,1,2016-11-25,2016-11-25,0,1,0,0,0,4.0,
+Tennis,9,2016,tennis,m Davis Cup World Group R1,False,sets,1,2016-03-04,2016-03-04,0,1,0,0,0,3.0,
+Tennis,9,2016,tennis,w Fed Cup World Group F,False,sets,1,2016-11-12,2016-11-12,0,0,0,0,0,3.0,
+Tennis,9,2016,tennis,w Fed Cup World Group R1,False,sets,1,2016-02-07,2016-02-07,0,0,0,0,0,3.0,
+Tennis,9,2016,tennis,w Fed Cup World Group SF,False,sets,1,2016-04-16,2016-04-16,0,0,0,0,0,2.0,
+Tennis,9,2017,tennis,w Fed Cup World Group F,False,sets,1,2017-11-11,2017-11-11,0,1,0,0,0,2.0,
+Tennis,9,2017,tennis,w Fed Cup World Group QF,False,sets,1,2017-02-11,2017-02-11,0,1,0,0,0,3.0,
+Tennis,9,2017,tennis,w Fed Cup World Group R1,False,sets,1,2017-02-12,2017-02-12,0,0,0,0,0,2.0,
+Tennis,9,2018,tennis,m Davis Cup World Group F,False,sets,2,2018-11-23,2018-11-25,0,2,0,0,0,3.0,0.0
+Tennis,9,2018,tennis,m Davis Cup World Group QF,False,sets,1,2018-04-08,2018-04-08,0,1,0,0,0,5.0,
+Tennis,9,2019,tennis,m Davis Cup Finals,False,sets,8,2019-11-19,2019-11-24,0,7,0,0,0,2.375,0.5175491695067657
+Tennis,9,2019,tennis,m Davis Cup Qualifiers,False,sets,5,2019-02-01,2019-02-02,0,3,0,0,0,2.2,0.44721359549995787
+Tennis,9,2019,tennis,w Fed Cup World Group F,False,sets,1,2019-11-09,2019-11-09,0,0,0,0,0,2.0,
+Tennis,9,2019,tennis,w Fed Cup World Group II,False,sets,2,2019-02-09,2019-02-10,0,2,0,0,0,2.0,0.0
+Tennis,9,2019,tennis,w Fed Cup World Group SF,False,sets,1,2019-04-20,2019-04-20,0,1,0,0,0,2.0,
+Tennis,9,2020,tennis,m Davis Cup Qualifiers,False,sets,2,2020-03-06,2020-03-06,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,9,2020,tennis,w Fed Cup Qualifiers,False,sets,1,2020-02-08,2020-02-08,0,0,0,0,0,2.0,
+Tennis,9,2021,tennis,m Davis Cup Finals,False,sets,4,2021-11-25,2021-12-01,0,2,0,0,0,2.75,0.5
+Tennis,9,2021,tennis,m Davis Cup Group I,False,sets,2,2021-09-18,2021-09-18,0,1,0,0,0,2.0,0.0
+Tennis,9,2021,tennis,w BJK Cup,False,sets,4,2021-04-16,2021-04-17,0,4,0,0,0,2.75,0.5
+Tennis,9,2021,tennis,w BJK Cup Finals,False,sets,3,2021-11-01,2021-11-05,0,2,0,0,0,2.6666666666666665,0.5773502691896257
+Tennis,10,2015,tennis,m Brisbane,False,sets,2,2015-01-09,2015-01-11,0,1,0,0,0,2.5,0.7071067811865476
+Tennis,10,2015,tennis,m Delray Beach,False,sets,2,2015-02-18,2015-02-20,0,1,0,0,0,2.0,0.0
+Tennis,10,2015,tennis,m Doha,False,sets,1,2015-01-06,2015-01-06,0,1,0,0,0,2.0,
+Tennis,10,2015,tennis,m Marseille,False,sets,3,2015-02-17,2015-02-21,0,1,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,10,2015,tennis,m Metz,False,sets,3,2015-09-25,2015-09-27,0,1,0,0,0,2.6666666666666665,0.5773502691896257
+Tennis,10,2015,tennis,m Montpellier,False,sets,1,2015-02-06,2015-02-06,0,1,0,0,0,2.0,
+Tennis,10,2015,tennis,m Munich,False,sets,2,2015-04-30,2015-05-03,0,1,0,0,0,2.5,0.7071067811865476
+Tennis,10,2015,tennis,m Stockholm,False,sets,1,2015-10-23,2015-10-23,0,1,0,0,0,3.0,
+Tennis,10,2015,tennis,m Stuttgart,False,sets,2,2015-06-09,2015-06-11,0,2,0,0,0,2.0,0.0
+Tennis,10,2015,tennis,w Auckland,False,sets,3,2015-01-05,2015-01-09,0,2,0,0,0,2.0,0.0
+Tennis,10,2015,tennis,w Hobart,False,sets,4,2015-01-11,2015-01-16,0,1,0,0,0,2.25,0.5
+Tennis,10,2015,tennis,w Monterrey,False,sets,1,2015-03-07,2015-03-07,0,0,0,0,0,2.0,
+Tennis,10,2016,tennis,m Brisbane,False,sets,5,2016-01-08,2016-01-10,0,0,0,0,0,2.2,0.447213595499958
+Tennis,10,2016,tennis,m Chennai,False,sets,1,2016-01-16,2016-01-16,0,0,0,0,0,2.0,
+Tennis,10,2016,tennis,m Delray Beach,False,sets,1,2016-02-19,2016-02-19,0,0,0,0,0,2.0,
+Tennis,10,2016,tennis,m Doha,False,sets,3,2016-01-06,2016-01-10,0,0,0,0,0,2.0,0.0
+Tennis,10,2016,tennis,m Marseille,False,sets,2,2016-02-19,2016-02-20,0,0,0,0,0,2.0,0.0
+Tennis,10,2016,tennis,m Metz,False,sets,2,2016-09-19,2016-09-21,0,1,0,0,0,2.0,0.0
+Tennis,10,2016,tennis,m Munich,False,sets,1,2016-05-01,2016-05-01,0,1,0,0,0,3.0,
+Tennis,10,2016,tennis,m Sofia,False,sets,1,2016-02-06,2016-02-06,0,1,0,0,0,2.0,
+Tennis,10,2016,tennis,m Stockholm,False,sets,2,2016-10-17,2016-10-18,0,0,0,0,0,2.0,0.0
+Tennis,10,2016,tennis,m Stuttgart,False,sets,3,2016-06-07,2016-06-12,0,2,0,0,0,2.6666666666666665,0.5773502691896258
+Tennis,10,2016,tennis,w Auckland,False,sets,3,2016-01-04,2016-01-05,0,1,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,10,2016,tennis,w Hobart,False,sets,7,2016-01-11,2016-01-16,0,0,0,0,0,2.142857142857143,0.37796447300922725
+Tennis,10,2016,tennis,w Monterrey,False,sets,1,2016-03-03,2016-03-03,0,0,0,0,0,2.0,
+Tennis,10,2017,tennis,m Antwerp,False,sets,1,2017-10-20,2017-10-20,0,1,0,0,0,3.0,
+Tennis,10,2017,tennis,m Delray Beach,False,sets,2,2017-02-21,2017-02-26,0,0,0,0,0,2.0,0.0
+Tennis,10,2017,tennis,m Doha,False,sets,3,2017-01-02,2017-01-06,0,2,0,0,0,2.0,0.0
+Tennis,10,2017,tennis,m Marseille,False,sets,1,2017-02-26,2017-02-26,0,1,0,0,0,2.0,
+Tennis,10,2017,tennis,m Metz,False,sets,1,2017-09-21,2017-09-21,0,0,0,0,0,2.0,
+Tennis,10,2017,tennis,m Montpellier,False,sets,2,2017-02-06,2017-02-12,0,0,0,0,0,2.0,0.0
+Tennis,10,2017,tennis,m Sofia,False,sets,1,2017-02-12,2017-02-12,0,0,0,0,0,2.0,
+Tennis,10,2017,tennis,m Stockholm,False,sets,2,2017-10-19,2017-10-21,0,1,0,0,0,2.0,0.0
+Tennis,10,2017,tennis,m Stuttgart,False,sets,1,2017-06-13,2017-06-13,0,0,0,0,0,3.0,
+Tennis,10,2018,tennis,m Auckland,False,sets,2,2018-01-10,2018-01-11,0,2,0,0,0,2.0,0.0
+Tennis,10,2018,tennis,m Brisbane,False,sets,1,2018-01-07,2018-01-07,0,0,0,0,0,2.0,
+Tennis,10,2018,tennis,m Doha,False,sets,1,2018-01-01,2018-01-01,0,1,0,0,0,2.0,
+Tennis,10,2018,tennis,m Marseille,False,sets,1,2018-02-25,2018-02-25,0,1,0,0,0,3.0,
+Tennis,10,2018,tennis,m Munich,False,sets,4,2018-05-01,2018-05-05,0,3,0,0,0,2.0,0.0
+Tennis,10,2018,tennis,m Stockholm,False,sets,1,2018-10-21,2018-10-21,0,1,0,0,0,2.0,
+Tennis,10,2018,tennis,m Stuttgart,False,sets,4,2018-06-13,2018-06-17,0,4,0,0,0,2.5,0.5773502691896257
+Tennis,10,2018,tennis,w Bucharest,False,sets,1,2018-07-19,2018-07-19,0,0,0,0,0,3.0,
+Tennis,10,2019,tennis,m Antwerp,False,sets,2,2019-10-17,2019-10-19,0,2,0,0,0,2.0,0.0
+Tennis,10,2019,tennis,m Auckland,False,sets,1,2019-01-11,2019-01-11,0,1,0,0,0,2.0,
+Tennis,10,2019,tennis,m Brisbane,False,sets,5,2019-01-02,2019-01-05,0,3,0,0,0,2.4,0.5477225575051661
+Tennis,10,2019,tennis,m Delray Beach,False,sets,2,2019-02-20,2019-02-23,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,10,2019,tennis,m Doha,False,sets,5,2019-01-02,2019-01-04,0,4,0,0,0,2.2,0.44721359549995787
+Tennis,10,2019,tennis,m Marseille,False,sets,4,2019-02-21,2019-02-23,0,4,0,0,0,2.0,0.0
+Tennis,10,2019,tennis,m Montpellier,False,sets,3,2019-02-05,2019-02-09,0,2,0,0,0,2.0,0.0
+Tennis,10,2019,tennis,m Sofia,False,sets,7,2019-02-05,2019-02-10,0,2,0,0,0,2.2857142857142856,0.48795003647426655
+Tennis,10,2019,tennis,m Stockholm,False,sets,3,2019-10-14,2019-10-18,0,3,0,0,0,2.3333333333333335,0.5773502691896257
+Tennis,10,2019,tennis,m Stuttgart,False,sets,3,2019-06-11,2019-06-14,0,2,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,10,2019,tennis,w Auckland,False,sets,3,2019-01-01,2019-01-05,0,3,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,10,2019,tennis,w Bogota,False,sets,2,2019-04-09,2019-04-11,0,2,0,0,0,2.0,0.0
+Tennis,10,2019,tennis,w Bucharest,False,sets,6,2019-07-15,2019-07-21,0,4,0,0,0,2.3333333333333335,0.5163977794943222
+Tennis,10,2019,tennis,w Hobart,False,sets,3,2019-01-08,2019-01-10,0,3,0,0,0,2.6666666666666665,0.5773502691896257
+Tennis,10,2019,tennis,w Hua Hin,False,sets,5,2019-01-31,2019-02-02,0,5,0,0,0,2.2,0.447213595499958
+Tennis,10,2019,tennis,w Palermo,False,sets,9,2019-07-22,2019-07-28,0,7,0,0,0,2.111111111111111,0.3333333333333333
+Tennis,10,2019,tennis,w Strasbourg,False,sets,2,2019-05-20,2019-05-22,0,2,0,0,0,2.0,0.0
+Tennis,10,2020,tennis,m Auckland,False,sets,1,2020-01-16,2020-01-16,0,1,0,0,0,3.0,
+Tennis,10,2020,tennis,m Doha,False,sets,2,2020-01-10,2020-01-10,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,10,2020,tennis,m Marseille,False,sets,2,2020-02-20,2020-02-21,0,2,0,0,0,2.5,0.7071067811865476
+Tennis,10,2020,tennis,m Montpellier,False,sets,1,2020-02-04,2020-02-04,0,0,0,0,0,2.0,
+Tennis,10,2020,tennis,m Sofia,False,sets,1,2020-11-13,2020-11-13,0,1,0,0,0,2.0,
+Tennis,10,2020,tennis,w Auckland,False,sets,5,2020-01-06,2020-01-12,0,3,0,0,0,2.2,0.4472135954999579
+Tennis,10,2020,tennis,w Hobart,False,sets,1,2020-01-16,2020-01-16,0,1,0,0,0,3.0,
+Tennis,10,2020,tennis,w Hua Hin,False,sets,2,2020-02-10,2020-02-13,0,1,0,0,0,2.0,0.0
+Tennis,10,2020,tennis,w Monterrey,False,sets,4,2020-03-05,2020-03-08,0,3,0,0,0,2.25,0.5
+Tennis,10,2021,tennis,m Antwerp,False,sets,5,2021-10-20,2021-10-24,0,4,0,0,0,2.0,0.0
+Tennis,10,2021,tennis,m Delray Beach,False,sets,1,2021-01-10,2021-01-10,0,1,0,0,0,2.0,
+Tennis,10,2021,tennis,m Doha,False,sets,2,2021-03-10,2021-03-12,0,1,0,0,0,2.5,0.7071067811865476
+Tennis,10,2021,tennis,m Metz,False,sets,3,2021-09-23,2021-09-25,0,3,0,0,0,2.0,0.0
+Tennis,10,2021,tennis,m Montpellier,False,sets,1,2021-02-25,2021-02-25,0,1,0,0,0,2.0,
+Tennis,10,2021,tennis,m Sofia,False,sets,2,2021-10-02,2021-10-03,0,2,0,0,0,2.0,0.0
+Tennis,10,2021,tennis,m Stockholm,False,sets,1,2021-11-09,2021-11-09,0,1,0,0,0,2.0,
+Tennis,10,2021,tennis,w Bogota,False,sets,3,2021-04-06,2021-04-10,0,2,0,0,0,2.3333333333333335,0.5773502691896258
+Tennis,10,2021,tennis,w Monterrey,False,sets,2,2021-03-16,2021-03-21,0,2,0,0,0,2.0,0.0
+Tennis,10,2021,tennis,w Strasbourg,False,sets,4,2021-05-24,2021-05-27,0,4,0,0,0,2.0,0.0
+Tennis,11,2015,team_tennis,Hopman Cup,True,rubbers,13,2015-01-04,2015-01-10,13,0,0,0,0,3.0,0.0
+Tennis,11,2016,rio,m Olympics,True,sets,2,2016-08-08,2016-08-13,0,1,0,0,0,3.0,0.0
+Tennis,11,2017,team_tennis,Hopman Cup,True,rubbers,16,2017-01-01,2017-12-31,16,0,0,0,0,3.0,0.0
+Tennis,11,2018,team_tennis,Hopman Cup,True,rubbers,15,2018-01-01,2018-12-31,15,0,0,0,0,3.0,0.0
+Tennis,11,2019,team_tennis,Hopman Cup,True,rubbers,8,2019-01-01,2019-01-05,8,0,0,0,0,3.0,0.0
+Tennis,11,2021,tennis,m Olympics,False,sets,7,2021-07-24,2021-08-01,0,7,0,0,0,2.2857142857142856,0.4879500364742666
+Tennis,11,2021,tennis,m Tokyo Olympics,False,sets,3,2021-07-24,2021-07-29,0,1,0,0,0,2.0,0.0
+Tennis,11,2021,tennis,w Olympics,False,sets,7,2021-07-25,2021-07-31,0,6,0,0,0,2.4285714285714284,0.5345224838248488
+Tennis,11,2021,tennis,w Tokyo Olympics,False,sets,8,2021-07-24,2021-07-28,0,1,0,0,0,2.25,0.46291004988627565
+Tennis,12,2020,tennis,m ATP Cup,False,sets,15,2020-01-03,2020-01-12,0,12,0,0,0,2.533333333333333,0.5163977794943222
+Tennis,12,2021,tennis,m ATP Cup,False,sets,5,2021-02-02,2021-02-06,0,1,0,0,0,2.2,0.4472135954999579
+Tennis,13,2017,laver,Laver Cup,False,sets,12,2017-09-22,2017-09-24,0,0,0,0,0,2.5,0.5222329678670934
+Tennis,13,2018,laver,Laver Cup,False,sets,11,2018-09-21,2018-09-23,0,0,0,0,0,2.727272727272727,0.46709936649691386
+Tennis,13,2019,laver,Laver Cup,False,sets,2,2019-09-20,2019-09-20,0,0,0,0,0,2.5,0.7071067811865476
+Tennis,13,2019,tennis,m Laver Cup,False,sets,3,2019-09-20,2019-09-22,0,2,0,0,0,2.0,0.0
+Tennis,13,2021,laver,Laver Cup,False,sets,9,2021-09-24,2021-09-26,0,0,0,0,0,2.6666666666666665,0.5
+Tennis,14,2018,tennis,m NextGen Finals,False,sets,2,2018-11-06,2018-11-07,0,2,0,0,0,4.5,0.7071067811865476
+Tennis,14,2019,tennis,m NextGen Finals,False,sets,2,2019-11-05,2019-11-07,0,2,0,0,0,3.5,0.7071067811865476
+Tennis,14,2021,tennis,m NextGen Finals,False,sets,1,2021-11-09,2021-11-09,0,1,0,0,0,5.0,

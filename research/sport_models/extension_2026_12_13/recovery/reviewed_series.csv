@@ -1,0 +1,908 @@
+sport,rank,year,substitute,series,observations
+American football,3,2015,False,gridiron / CFL,22
+American football,3,2016,False,gridiron / CFL,22
+American football,3,2017,False,gridiron / CFL,22
+American football,3,2017,False,league_cfl / CFL,81
+American football,3,2018,False,gridiron / CFL,16
+American football,3,2018,False,league_cfl / CFL,81
+American football,3,2019,False,gridiron / CFL,19
+American football,3,2019,False,league_cfl / CFL,81
+American football,3,2021,False,gridiron / CFL,14
+American football,3,2021,False,league_cfl / CFL,63
+American football,4,2015,False,gridiron / NCAA FCS,14
+American football,4,2016,False,gridiron / NCAA FCS,13
+American football,4,2017,False,gridiron / NCAA FCS,14
+American football,4,2018,False,gridiron / NCAA FCS,15
+American football,4,2019,False,gridiron / NCAA FCS,16
+American football,4,2020,False,gridiron / NCAA FCS,11
+American football,4,2021,False,gridiron / NCAA FCS,14
+American football,11,2015,False,clubs / NCAA II,11
+American football,11,2015,False,gridiron / NCAA II,15
+American football,11,2016,False,clubs / NCAA II,15
+American football,11,2016,False,gridiron / NCAA II,15
+American football,11,2017,False,clubs / NCAA II,13
+American football,11,2018,False,clubs / NCAA II,16
+American football,11,2019,False,clubs / NCAA II,13
+American football,11,2021,False,clubs / NCAA II,14
+American football,12,2015,False,clubs / NCAA III,14
+American football,12,2015,False,gridiron / NCAA III,15
+American football,12,2016,False,clubs / NCAA III,15
+American football,12,2017,False,gridiron / NCAA III,15
+American football,12,2018,False,clubs / NCAA III,2
+American football,12,2018,False,gridiron / NCAA III,15
+American football,12,2021,False,clubs / NCAA III,15
+American football,13,2015,False,clubs / NAIA,12
+American football,13,2015,False,gridiron / NAIA,14
+American football,13,2016,False,clubs / NAIA,14
+American football,13,2017,False,clubs / NAIA,14
+American football,13,2018,False,clubs / NAIA,27
+American football,13,2019,False,clubs / NAIA,24
+American football,13,2021,False,clubs / NAIA,14
+Australian rules,2,2017,False,aus / AFL_Women's,29
+Australian rules,2,2018,False,aus / AFL_Women's,29
+Australian rules,2,2019,False,aus / AFL_Women's,38
+Australian rules,2,2020,False,aus / AFL_Women's,46
+Australian rules,2,2021,False,aus / AFL_Women's,68
+Australian rules,3,2015,False,aus / VFL,143
+Australian rules,3,2016,False,aus / VFL,143
+Australian rules,3,2017,False,aus / VFL,135
+Australian rules,3,2018,False,aus / VFL,8
+Australian rules,3,2019,False,aus / VFL,8
+Australian rules,3,2021,False,aus / VFL,107
+Australian rules,4,2015,False,aus / SANFL,96
+Australian rules,4,2016,False,aus / SANFL,95
+Australian rules,4,2017,False,aus / SANFL,93
+Australian rules,4,2018,False,aus / SANFL,96
+Australian rules,4,2019,False,aus / SANFL,96
+Australian rules,4,2020,False,aus / SANFL,59
+Australian rules,4,2021,False,aus / SANFL,93
+Australian rules,5,2015,False,aus / WAFL,6
+Australian rules,5,2015,False,wafl / WAFL,96
+Australian rules,5,2016,False,aus / WAFL,6
+Australian rules,5,2016,False,wafl / WAFL,96
+Australian rules,5,2017,False,aus / WAFL,6
+Australian rules,5,2017,False,wafl / WAFL,96
+Australian rules,5,2018,False,aus / WAFL,6
+Australian rules,5,2018,False,wafl / WAFL,87
+Australian rules,5,2019,False,aus / WAFL,5
+Australian rules,5,2019,False,wafl / WAFL,96
+Australian rules,5,2020,False,aus / WAFL,40
+Australian rules,5,2020,False,wafl / WAFL,40
+Australian rules,5,2021,False,aus / WAFL,94
+Australian rules,5,2021,False,wafl / WAFL,94
+Australian rules,6,2016,False,aus / VFL_Women's,4
+Australian rules,6,2017,False,aus / VFL_Women's,4
+Australian rules,6,2018,False,aus / VFL_Women's,4
+Australian rules,6,2019,False,aus / VFL_Women's,7
+Australian rules,6,2021,False,aus / VFL_Women's,6
+Australian rules,7,2017,False,aus / SANFL_Women's_League,1
+Australian rules,7,2018,False,aus / SANFL_Women's_League,2
+Australian rules,7,2019,False,aus / SANFL_Women's_League,4
+Australian rules,7,2019,False,aus / WAFL_Women's,4
+Australian rules,7,2020,False,aus / SANFL_Women's_League,2
+Australian rules,7,2020,False,aus / WAFL_Women's,4
+Australian rules,7,2021,False,aus / SANFL_Women's_League,3
+Australian rules,7,2021,False,aus / WAFL_Women's,4
+Australian rules,9,2015,False,aus / TSL,6
+Australian rules,9,2016,False,aus / TSL,1
+Australian rules,9,2017,False,aus / TSL,81
+Australian rules,9,2018,False,aus / TSL,63
+Australian rules,9,2019,False,aus / TSL,69
+Australian rules,9,2020,False,aus / TSL,3
+Australian rules,9,2021,False,aus / TSL,65
+Baseball,2,2015,False,npb_games / NPB,878
+Baseball,2,2016,False,npb_games / NPB,880
+Baseball,2,2017,False,npb_games / NPB,882
+Baseball,2,2018,False,npb_games / NPB,879
+Baseball,2,2019,False,npb_games / NPB,878
+Baseball,2,2020,False,npb_games / NPB,726
+Baseball,2,2021,False,npb_games / NPB,876
+Baseball,3,2015,False,korean / Korean Series,5
+Baseball,3,2016,False,korean / Korean Series,4
+Baseball,3,2017,False,korean / Korean Series,5
+Baseball,3,2018,False,korean / Korean Series,6
+Baseball,3,2019,False,korean / Korean Series,4
+Baseball,3,2020,False,korean / Korean Series,6
+Baseball,3,2021,False,korean / Korean Series,4
+Baseball,4,2017,False,classic / World Baseball Classic,40
+Baseball,9,2015,False,team_games / Premier12,37
+Baseball,9,2019,False,team_games / Premier12,28
+Baseball,12,2015,False,finals / Caribbean Series,12
+Baseball,12,2016,False,finals / Caribbean Series,10
+Baseball,12,2017,False,finals / Caribbean Series,12
+Baseball,12,2018,False,finals / Caribbean Series,12
+Baseball,12,2019,False,finals / Caribbean Series,12
+Baseball,12,2020,False,finals / Caribbean Series,15
+Baseball,12,2021,False,finals / Caribbean Series,16
+Basketball,2,2015,False,euro / EuroLeague,257
+Basketball,2,2016,False,euro / EuroLeague,242
+Basketball,2,2017,False,euro / EuroLeague,259
+Basketball,2,2018,False,euro / EuroLeague,260
+Basketball,2,2019,False,euro / EuroLeague,284
+Basketball,2,2020,False,euro / EuroLeague,257
+Basketball,2,2021,False,euro / EuroLeague,335
+Basketball,3,2019,False,team_games / FIBA World Cup,80
+Basketball,6,2015,False,nbl / NBL Australia,136
+Basketball,6,2016,False,nbl / NBL Australia,127
+Basketball,6,2017,False,nbl / NBL Australia,160
+Basketball,6,2018,False,nbl / NBL Australia,150
+Basketball,6,2019,False,nbl / NBL Australia,161
+Basketball,6,2020,False,nbl / NBL Australia,50
+Basketball,6,2021,False,nbl / NBL Australia,193
+Basketball,8,2016,False,japan_games / B1,253
+Basketball,8,2017,False,japan_games / B1,554
+Basketball,8,2018,False,japan_games / B1,556
+Basketball,8,2019,False,japan_games / B1,368
+Basketball,8,2020,False,japan_games / B1,470
+Basketball,8,2021,False,japan_games / B1,619
+Basketball,9,2015,False,euro / EuroCup,306
+Basketball,9,2016,False,euro / EuroCup,206
+Basketball,9,2017,False,euro / EuroCup,186
+Basketball,9,2018,False,euro / EuroCup,184
+Basketball,9,2019,False,euro / EuroCup,186
+Basketball,9,2020,False,euro / EuroCup,168
+Basketball,9,2021,False,euro / EuroCup,144
+Cricket,8,2018,True,sheets / Mzansi Super League,29
+Cricket,8,2019,True,sheets / Mzansi Super League,25
+Cricket,11,2015,False,cricket_cards / Sheffield Shield,26
+Cricket,11,2016,False,cricket_cards / Sheffield Shield,31
+Cricket,11,2017,False,cricket_cards / Sheffield Shield,30
+Cricket,11,2017,False,sheets / Sheffield Shield,5
+Cricket,11,2018,False,cricket_cards / Sheffield Shield,34
+Cricket,11,2018,False,sheets / Sheffield Shield,12
+Cricket,11,2019,False,cricket_cards / Sheffield Shield,30
+Cricket,11,2019,False,sheets / Marsh Sheffield Shield,9
+Cricket,11,2019,False,sheets / Sheffield Shield,9
+Cricket,11,2020,False,cricket_cards / Sheffield Shield,18
+Cricket,11,2020,False,sheets / Marsh Sheffield Shield,9
+Cricket,11,2020,False,sheets / Sheffield Shield,9
+Cricket,11,2021,False,cricket_cards / Sheffield Shield,24
+Cricket,11,2021,False,sheets / Sheffield Shield,20
+Cricket,12,2020,True,sheets / Bob Willis Trophy,44
+Cricket,12,2021,True,sheets / Bob Willis Trophy,1
+Cricket,14,2015,False,cricket_cards / Australian One-Day Cup,21
+Cricket,14,2016,False,cricket_cards / Australian One-Day Cup,21
+Cricket,14,2017,False,cricket_cards / Australian One-Day Cup,21
+Cricket,14,2018,False,cricket_cards / Australian One-Day Cup,19
+Cricket,14,2019,False,cricket_cards / Australian One-Day Cup,22
+Cricket,14,2021,False,cricket_cards / Australian One-Day Cup,23
+Cricket,14,2021,False,sheets / The Marsh Cup,23
+Cricket,15,2015,False,cricket_cards / Super Smash men,26
+Cricket,15,2016,False,cricket_cards / Super Smash men,25
+Cricket,15,2017,False,cricket_cards / Super Smash men,18
+Cricket,15,2017,False,sheets / Super Smash,13
+Cricket,15,2018,False,cricket_cards / Super Smash men,17
+Cricket,15,2018,False,sheets / Super Smash,19
+Cricket,15,2019,False,cricket_cards / Super Smash men,32
+Cricket,15,2019,False,sheets / Super Smash,34
+Cricket,15,2020,False,cricket_cards / Super Smash men,20
+Cricket,15,2020,False,sheets / Super Smash,22
+Cricket,15,2021,False,cricket_cards / Super Smash men,41
+Cricket,15,2021,False,sheets / Super Smash,43
+Cricket,16,2019,False,cricket_cards / Super Smash women,1
+Cricket,16,2020,False,cricket_cards / Super Smash women,6
+Cricket,16,2020,False,sheets / New Zealand Cricket Women's Twenty20,18
+Cricket,16,2021,False,cricket_cards / Super Smash women,41
+Cricket,16,2021,False,sheets / New Zealand Cricket Women's Twenty20,30
+Cricket,16,2021,False,sheets / Women's Super Smash,13
+Cricket,17,2015,False,sheets / Ram Slam T20 Challenge,23
+Cricket,17,2016,False,sheets / CSA T20 Challenge,27
+Cricket,17,2017,False,sheets / Ram Slam T20 Challenge,23
+Cricket,17,2019,False,sheets / CSA T20 Challenge,21
+Cricket,17,2021,False,sheets / CSA T20 Challenge,16
+Cricket,18,2015,False,cricket_cards / Syed Mushtaq Ali,1
+Cricket,18,2016,False,cricket_cards / Syed Mushtaq Ali,12
+Cricket,18,2016,False,sheets / Syed Mushtaq Ali Trophy,83
+Cricket,18,2017,False,cricket_cards / Syed Mushtaq Ali,26
+Cricket,18,2018,False,sheets / Syed Mushtaq Ali Trophy,79
+Cricket,18,2019,False,cricket_cards / Syed Mushtaq Ali,39
+Cricket,18,2019,False,sheets / Syed Mushtaq Ali Trophy,257
+Cricket,18,2021,False,sheets / Syed Mushtaq Ali Trophy,181
+Cricket,19,2016,True,sheets / Women's Cricket Super League,14
+Cricket,19,2017,True,sheets / Women's Cricket Super League,15
+Cricket,19,2018,True,sheets / Women's Cricket Super League,28
+Cricket,19,2019,True,sheets / Women's Cricket Super League,29
+Ice hockey,2,2015,False,ha / IIHF World Championship,64
+Ice hockey,2,2016,False,ha / IIHF World Championship,64
+Ice hockey,2,2017,False,ha / IIHF World Championship,64
+Ice hockey,2,2018,False,ha / IIHF World Championship,63
+Ice hockey,2,2019,False,ha / IIHF World Championship,64
+Ice hockey,2,2021,False,ha / IIHF World Championship,64
+Ice hockey,3,2015,False,ha / KHL,891
+Ice hockey,3,2016,False,ha / KHL,859
+Ice hockey,3,2017,False,ha / KHL,785
+Ice hockey,3,2018,False,ha / KHL,674
+Ice hockey,3,2019,False,ha / KHL,733
+Ice hockey,3,2020,False,ha / KHL,648
+Ice hockey,3,2021,False,ha / KHL,216
+Ice hockey,4,2015,False,ha / SHL,342
+Ice hockey,4,2016,False,ha / SHL,364
+Ice hockey,4,2017,False,ha / SHL,368
+Ice hockey,4,2018,False,ha / SHL,351
+Ice hockey,4,2019,False,ha / SHL,364
+Ice hockey,4,2020,False,ha / SHL,340
+Ice hockey,4,2021,False,ha / SHL,182
+Ice hockey,5,2015,False,ha / National League,296
+Ice hockey,5,2016,False,ha / National League,304
+Ice hockey,5,2017,False,ha / National League,304
+Ice hockey,5,2018,False,ha / National League,259
+Ice hockey,5,2019,False,ha / National League,317
+Ice hockey,5,2020,False,ha / National League,233
+Ice hockey,5,2021,False,ha / National League,187
+Ice hockey,6,2015,False,ha / Liiga,449
+Ice hockey,6,2016,False,ha / Liiga,450
+Ice hockey,6,2017,False,ha / Liiga,464
+Ice hockey,6,2018,False,ha / Liiga,436
+Ice hockey,6,2019,False,ha / Liiga,441
+Ice hockey,6,2020,False,ha / Liiga,332
+Ice hockey,6,2021,False,ha / Liiga,270
+Ice hockey,7,2015,False,ha / Czech Extraliga,356
+Ice hockey,7,2016,False,ha / Czech Extraliga,377
+Ice hockey,7,2017,False,ha / Czech Extraliga,370
+Ice hockey,7,2018,False,ha / Czech Extraliga,334
+Ice hockey,7,2019,False,ha / Czech Extraliga,370
+Ice hockey,7,2020,False,ha / Czech Extraliga,323
+Ice hockey,7,2021,False,ha / Czech Extraliga,184
+Ice hockey,8,2015,False,ha / DEL,336
+Ice hockey,8,2016,False,ha / DEL,372
+Ice hockey,8,2017,False,ha / DEL,390
+Ice hockey,8,2018,False,ha / DEL,340
+Ice hockey,8,2019,False,ha / DEL,352
+Ice hockey,8,2020,False,ha / DEL,158
+Ice hockey,8,2021,False,ha / DEL,243
+Ice hockey,10,2015,False,ha / Champions Hockey League,99
+Ice hockey,10,2015,False,ha / Denmark Metal Ligaen,205
+Ice hockey,10,2016,False,ha / Champions Hockey League,97
+Ice hockey,10,2016,False,ha / Denmark Metal Ligaen,218
+Ice hockey,10,2017,False,ha / Champions Hockey League,94
+Ice hockey,10,2017,False,ha / Denmark Metal Ligaen,267
+Ice hockey,10,2018,False,ha / Champions Hockey League,88
+Ice hockey,10,2018,False,ha / Denmark Metal Ligaen,234
+Ice hockey,10,2019,False,ha / Champions Hockey League,97
+Ice hockey,10,2019,False,ha / Denmark Metal Ligaen,193
+Ice hockey,10,2020,False,ha / Champions Hockey League,1
+Ice hockey,10,2020,False,ha / Denmark Metal Ligaen,204
+Ice hockey,10,2021,False,ha / Denmark Metal Ligaen,77
+Ice hockey,11,2015,False,ha / Slovak Extraliga,262
+Ice hockey,11,2016,False,ha / Slovak Extraliga,269
+Ice hockey,11,2017,False,ha / Slovak Extraliga,108
+Ice hockey,11,2019,False,ha / Slovak Extraliga,215
+Ice hockey,11,2020,False,ha / Slovak Extraliga,237
+Ice hockey,11,2021,False,ha / Slovak Extraliga,154
+Ice hockey,12,2015,False,ha / ICE Hockey League,286
+Ice hockey,12,2016,False,ha / ICE Hockey League,260
+Ice hockey,12,2017,False,ha / ICE Hockey League,243
+Ice hockey,12,2018,False,ha / ICE Hockey League,251
+Ice hockey,12,2019,False,ha / ICE Hockey League,236
+Ice hockey,12,2020,False,ha / ICE Hockey League,190
+Ice hockey,12,2021,False,ha / ICE Hockey League,77
+Ice hockey,13,2015,False,ha / Allsvenskan,358
+Ice hockey,13,2016,False,ha / Allsvenskan,336
+Ice hockey,13,2017,False,ha / Allsvenskan,363
+Ice hockey,13,2018,False,ha / Allsvenskan,371
+Ice hockey,13,2019,False,ha / Allsvenskan,372
+Ice hockey,13,2020,False,ha / Allsvenskan,301
+Ice hockey,13,2021,False,ha / Allsvenskan,193
+Ice hockey,14,2015,False,ha / Norway Eliteserien,214
+Ice hockey,14,2016,False,ha / Norway Eliteserien,234
+Ice hockey,14,2017,False,ha / Norway Eliteserien,235
+Ice hockey,14,2018,False,ha / Norway Eliteserien,202
+Ice hockey,14,2019,False,ha / Norway Eliteserien,207
+Ice hockey,14,2020,False,ha / Norway Eliteserien,190
+Ice hockey,14,2021,False,ha / Norway Eliteserien,8
+Ice hockey,16,2015,False,college_hockey / NCAA Division I men,1198
+Ice hockey,16,2016,False,college_hockey / NCAA Division I men,1236
+Ice hockey,16,2017,False,college_hockey / NCAA Division I men,1168
+Ice hockey,16,2018,False,college_hockey / NCAA Division I men,1136
+Ice hockey,16,2019,False,college_hockey / NCAA Division I men,1178
+Ice hockey,16,2020,False,college_hockey / NCAA Division I men,699
+Ice hockey,16,2021,False,college_hockey / NCAA Division I men,969
+Rugby league,2,2015,False,origin / State of Origin,3
+Rugby league,2,2016,False,origin / State of Origin,3
+Rugby league,2,2017,False,origin / State of Origin,3
+Rugby league,2,2018,False,origin / State of Origin,3
+Rugby league,2,2019,False,origin / State of Origin,3
+Rugby league,2,2020,False,origin / State of Origin,3
+Rugby league,2,2021,False,origin / State of Origin,3
+Rugby league,3,2015,False,rlp / RLP 3,163
+Rugby league,3,2016,False,rlp / RLP 3,163
+Rugby league,3,2017,False,rlp / RLP 3,163
+Rugby league,3,2018,False,rlp / RLP 3,163
+Rugby league,3,2019,False,rlp / RLP 3,174
+Rugby league,3,2020,False,rlp / RLP 3,103
+Rugby league,3,2021,False,rlp / RLP 3,132
+Rugby league,4,2017,False,rlp / RLP 4,28
+Rugby league,5,2018,False,rlp / RLP 5,7
+Rugby league,5,2019,False,rlp / RLP 5,7
+Rugby league,5,2020,False,rlp / RLP 5,7
+Rugby league,6,2015,False,rlp / RLP 6,77
+Rugby league,6,2016,False,rlp / RLP 6,74
+Rugby league,6,2017,False,rlp / RLP 6,71
+Rugby league,6,2018,False,rlp / RLP 6,83
+Rugby league,6,2019,False,rlp / RLP 6,86
+Rugby league,6,2020,False,rlp / RLP 6,73
+Rugby league,6,2021,False,rlp / RLP 6,27
+Rugby league,7,2015,False,rlp / RLP 7,141
+Rugby league,7,2016,False,rlp / RLP 7,141
+Rugby league,7,2017,False,rlp / RLP 7,141
+Rugby league,7,2018,False,rlp / RLP 7,141
+Rugby league,7,2019,False,rlp / RLP 7,141
+Rugby league,7,2020,False,rlp / RLP 7,6
+Rugby league,7,2021,False,rlp / RLP 7,70
+Rugby league,8,2015,False,rlp / RLP 8,165
+Rugby league,8,2015,False,state / state 114,163
+Rugby league,8,2016,False,rlp / RLP 8,167
+Rugby league,8,2016,False,state / state 114,167
+Rugby league,8,2017,False,rlp / RLP 8,167
+Rugby league,8,2017,False,state / state 114,167
+Rugby league,8,2018,False,rlp / RLP 8,167
+Rugby league,8,2018,False,state / state 114,167
+Rugby league,8,2019,False,rlp / RLP 8,170
+Rugby league,8,2019,False,state / state 114,170
+Rugby league,8,2020,False,rlp / RLP 8,7
+Rugby league,8,2020,False,state / state 114,7
+Rugby league,8,2021,False,rlp / RLP 8,128
+Rugby league,9,2015,False,rlp / RLP 9,163
+Rugby league,9,2016,False,rlp / RLP 9,163
+Rugby league,9,2017,False,rlp / RLP 9,169
+Rugby league,9,2018,False,rlp / RLP 9,167
+Rugby league,9,2019,False,rlp / RLP 9,195
+Rugby league,9,2020,False,rlp / RLP 9,31
+Rugby league,9,2021,False,rlp / RLP 9,146
+Rugby league,11,2015,False,rlp / RLP 11,164
+Rugby league,11,2016,False,rlp / RLP 11,159
+Rugby league,11,2017,False,rlp / RLP 11,180
+Rugby league,11,2018,False,rlp / RLP 11,185
+Rugby league,11,2019,False,rlp / RLP 11,116
+Rugby league,11,2020,False,rlp / RLP 11,10
+Rugby league,11,2021,False,rlp / RLP 11,92
+Rugby league,12,2017,False,rlp / RLP 12,14
+Rugby league,12,2018,False,rlp / RLP 12,45
+Rugby league,12,2019,False,rlp / RLP 12,58
+Rugby league,12,2021,False,rlp / RLP 12,55
+Rugby league,14,2018,False,rlp / RLP 14,60
+Rugby league,14,2018,False,state / state 162,59
+Rugby league,14,2019,False,rlp / RLP 14,59
+Rugby league,14,2019,False,state / state 162,64
+Rugby league,14,2020,False,rlp / RLP 14,27
+Rugby league,14,2020,False,state / state 162,31
+Rugby league,14,2021,False,rlp / RLP 14,59
+Rugby league,15,2020,False,rlp / RLP 15,4
+Rugby league,15,2020,False,state / state 179,4
+Rugby league,15,2021,False,rlp / RLP 15,31
+Rugby league,16,2018,False,state / state 159,129
+Rugby league,16,2019,False,state / state 159,149
+Rugby league,16,2020,False,state / state 159,6
+Rugby league,17,2015,False,state / state 144,81
+Rugby league,17,2016,False,state / state 144,80
+Rugby league,17,2017,False,state / state 144,73
+Rugby league,17,2018,False,state / state 144,81
+Rugby league,17,2019,False,state / state 144,80
+Rugby league,17,2020,False,state / state 144,44
+Rugby league,18,2015,False,state / state 143,81
+Rugby league,18,2016,False,state / state 143,81
+Rugby league,18,2017,False,state / state 143,73
+Rugby league,18,2018,False,state / state 143,72
+Rugby league,18,2019,False,state / state 143,69
+Rugby league,18,2020,False,state / state 143,35
+Rugby union,1,2015,False,rugby / rugby-world-cup,48
+Rugby union,1,2019,False,rugby / rugby-world-cup,45
+Rugby union,2,2015,False,rugby / six-nations,15
+Rugby union,2,2016,False,rugby / six-nations,15
+Rugby union,2,2017,False,rugby / six-nations,15
+Rugby union,2,2018,False,rugby / six-nations,15
+Rugby union,2,2019,False,rugby / six-nations,15
+Rugby union,2,2020,False,rugby / six-nations,15
+Rugby union,2,2021,False,rugby / six-nations,14
+Rugby union,3,2015,False,rugby / rugby-championship,6
+Rugby union,3,2016,False,rugby / rugby-championship,12
+Rugby union,3,2017,False,rugby / rugby-championship,12
+Rugby union,3,2018,False,rugby / rugby-championship,12
+Rugby union,3,2019,False,rugby / rugby-championship,8
+Rugby union,3,2020,False,rugby / rugby-championship,6
+Rugby union,4,2015,False,rugby / euro-champions,64
+Rugby union,4,2016,False,rugby / euro-champions,71
+Rugby union,4,2017,False,rugby / euro-champions,71
+Rugby union,4,2018,False,rugby / euro-champions,67
+Rugby union,4,2019,False,rugby / euro-champions,67
+Rugby union,4,2020,False,rugby / euro-champions,51
+Rugby union,4,2021,False,rugby / euro-champions,33
+Rugby union,5,2015,False,rugby / super-rugby,125
+Rugby union,5,2016,False,rugby / super-rugby,7
+Rugby union,5,2017,False,rugby / super-rugby,7
+Rugby union,5,2018,False,rugby / super-rugby,7
+Rugby union,5,2019,False,rugby / super-rugby,7
+Rugby union,5,2020,False,rugby / super-rugby,46
+Rugby union,6,2015,False,french / top-14,152
+Rugby union,6,2015,False,rugby / top14,166
+Rugby union,6,2016,False,french / top-14,199
+Rugby union,6,2016,False,rugby / top14,209
+Rugby union,6,2017,False,french / top-14,175
+Rugby union,6,2017,False,rugby / top14,182
+Rugby union,6,2018,False,french / top-14,174
+Rugby union,6,2018,False,rugby / top14,180
+Rugby union,6,2019,False,french / top-14,169
+Rugby union,6,2019,False,rugby / top14,179
+Rugby union,6,2020,False,french / top-14,112
+Rugby union,6,2020,False,rugby / top14,112
+Rugby union,6,2021,False,french / top-14,198
+Rugby union,6,2021,False,rugby / top14,197
+Rugby union,7,2015,False,rugby / celtic,128
+Rugby union,7,2016,False,rugby / celtic,144
+Rugby union,7,2017,False,rugby / celtic,147
+Rugby union,7,2018,False,rugby / celtic,155
+Rugby union,7,2019,False,rugby / celtic,131
+Rugby union,7,2020,False,rugby / celtic,89
+Rugby union,7,2021,False,rugby / celtic,99
+Rugby union,8,2015,False,rugby / premiership,110
+Rugby union,8,2016,False,rugby / premiership,161
+Rugby union,8,2017,False,rugby / premiership,139
+Rugby union,8,2018,False,rugby / premiership,129
+Rugby union,8,2019,False,rugby / premiership,111
+Rugby union,8,2020,False,rugby / premiership,115
+Rugby union,8,2021,False,rugby / premiership,168
+Rugby union,10,2015,False,rugby / euro-challenge,66
+Rugby union,10,2016,False,rugby / currie-cup,39
+Rugby union,10,2016,False,rugby / euro-challenge,68
+Rugby union,10,2017,False,rugby / currie-cup,3
+Rugby union,10,2017,False,rugby / euro-challenge,66
+Rugby union,10,2018,False,rugby / currie-cup,3
+Rugby union,10,2018,False,rugby / euro-challenge,65
+Rugby union,10,2019,False,rugby / currie-cup,3
+Rugby union,10,2019,False,rugby / euro-challenge,67
+Rugby union,10,2020,False,rugby / euro-challenge,40
+Rugby union,10,2021,False,rugby / currie-cup,7
+Rugby union,10,2021,False,rugby / euro-challenge,26
+Rugby union,10,2021,False,rugby / npc,47
+Rugby union,11,2015,False,french / pro-d2,211
+Rugby union,11,2016,False,french / pro-d2,251
+Rugby union,11,2017,False,french / pro-d2,242
+Rugby union,11,2018,False,french / pro-d2,214
+Rugby union,11,2019,False,french / pro-d2,221
+Rugby union,11,2020,False,french / pro-d2,170
+Rugby union,11,2021,False,french / pro-d2,248
+Rugby union,12,2019,False,rugby / championship,42
+Rugby union,12,2020,False,rugby / championship,45
+Rugby union,12,2021,False,rugby / championship,114
+Rugby union,13,2018,False,team_games / MLR,31
+Rugby union,13,2019,False,team_games / MLR,75
+Rugby union,13,2020,False,team_games / MLR,42
+Rugby union,13,2021,False,team_games / MLR,99
+Rugby union,15,2016,False,team_games / Women's Six Nations,15
+Rugby union,15,2017,False,team_games / Women's Six Nations,15
+Rugby union,15,2018,False,team_games / Women's Six Nations,15
+Rugby union,15,2019,False,team_games / Women's Six Nations,15
+Rugby union,15,2020,False,team_games / Women's Six Nations,12
+Rugby union,15,2021,False,team_games / Women's Six Nations,9
+Rugby union,17,2017,False,test_rugby / Rugby Europe Championship,16
+Rugby union,17,2018,False,test_rugby / Rugby Europe Championship,16
+Rugby union,17,2019,False,test_rugby / Rugby Europe Championship,16
+Rugby union,17,2020,False,test_rugby / Rugby Europe Championship,9
+Rugby union,17,2021,False,test_rugby / Rugby Europe Championship,15
+Rugby union,18,2017,False,test_rugby / Lions tour,10
+Rugby union,18,2021,False,test_rugby / Lions tour,9
+Soccer,7,2015,False,international / Copa América,26
+Soccer,7,2016,False,international / Copa América,32
+Soccer,7,2016,False,international / UEFA Euro,51
+Soccer,7,2018,False,international / FIFA World Cup,64
+Soccer,7,2019,False,international / Copa América,26
+Soccer,7,2021,False,international / Copa América,28
+Soccer,7,2021,False,international / UEFA Euro,51
+Soccer,8,2015,False,football / Championship,5
+Soccer,8,2016,False,football / Championship,5
+Soccer,8,2017,False,football / Championship,5
+Soccer,8,2018,False,football / Championship,5
+Soccer,8,2019,False,football / Championship,5
+Soccer,8,2020,False,football / Championship,5
+Soccer,8,2021,False,football / Championship,2
+Soccer,9,2015,False,football / Brazil,90
+Soccer,9,2016,False,football / Brazil,379
+Soccer,9,2017,False,football / Brazil,380
+Soccer,9,2018,False,football / Brazil,380
+Soccer,9,2019,False,football / Brazil,379
+Soccer,9,2019,False,openf / br.1,380
+Soccer,9,2020,False,football / Brazil,268
+Soccer,9,2020,False,openf / br.1,268
+Soccer,9,2021,False,football / Brazil,492
+Soccer,10,2015,False,football / Eredivisie,328
+Soccer,10,2016,False,football / Eredivisie,328
+Soccer,10,2017,False,football / Eredivisie,335
+Soccer,10,2018,False,football / Eredivisie,321
+Soccer,10,2019,False,football / Eredivisie,337
+Soccer,10,2020,False,football / Eredivisie,196
+Soccer,10,2021,False,football / Eredivisie,189
+Soccer,11,2015,False,football / Liga MX,334
+Soccer,11,2016,False,football / Liga MX,334
+Soccer,11,2017,False,football / Liga MX,334
+Soccer,11,2018,False,football / Liga MX,334
+Soccer,11,2019,False,football / Liga MX,352
+Soccer,11,2020,False,football / Liga MX,261
+Soccer,11,2021,False,football / Liga MX,170
+Soccer,12,2016,False,football / Argentine Primera,172
+Soccer,12,2017,False,football / Argentine Primera,366
+Soccer,12,2018,False,football / Argentine Primera,398
+Soccer,12,2019,False,football / Argentine Primera,137
+Soccer,13,2015,False,football / AFC Champions League,73
+Soccer,13,2016,False,football / AFC Champions League,65
+Soccer,13,2017,False,football / AFC Champions League,78
+Soccer,13,2018,False,football / AFC Champions League,60
+Soccer,13,2019,False,football / AFC Champions League,71
+Soccer,13,2020,False,football / AFC Champions League,47
+Soccer,13,2021,False,football / AFC Champions League,56
+Soccer,14,2015,False,football / CAF Champions League,58
+Soccer,14,2016,False,football / CAF Champions League,51
+Soccer,14,2017,False,football / CAF Champions League,66
+Soccer,14,2018,False,football / CAF Champions League,104
+Soccer,14,2019,False,football / CAF Champions League,107
+Soccer,14,2020,False,football / CAF Champions League,45
+Soccer,14,2021,False,football / CAF Champions League,42
+Soccer,15,2018,False,football / CONCACAF Champions League,10
+Soccer,15,2019,False,football / CONCACAF Champions League,6
+Soccer,15,2020,False,football / CONCACAF Champions League,5
+Soccer,15,2021,False,football / CONCACAF Champions League,3
+Soccer,17,2015,False,football / J1,306
+Soccer,17,2016,False,football / J1,306
+Soccer,17,2017,False,football / J1,306
+Soccer,17,2018,False,football / J1,307
+Soccer,17,2019,False,football / J1,307
+Soccer,17,2019,False,openf / jp.1,306
+Soccer,17,2020,False,football / J1,306
+Soccer,17,2020,False,openf / jp.1,306
+Soccer,17,2021,False,football / J1,379
+Soccer,18,2015,False,football / Scottish Premiership,246
+Soccer,18,2016,False,football / Scottish Premiership,238
+Soccer,18,2017,False,football / Scottish Premiership,240
+Soccer,18,2018,False,football / Scottish Premiership,229
+Soccer,18,2019,False,football / Scottish Premiership,232
+Soccer,18,2020,False,football / Scottish Premiership,160
+Soccer,18,2021,False,football / Scottish Premiership,115
+Soccer,19,2015,False,football / Sudamericana,58
+Soccer,19,2016,False,football / Sudamericana,44
+Soccer,19,2017,False,football / Sudamericana,78
+Soccer,19,2018,False,football / Sudamericana,84
+Soccer,19,2019,False,football / Sudamericana,94
+Soccer,19,2020,False,football / Sudamericana,70
+Soccer,19,2021,False,football / Sudamericana,149
+Soccer,20,2015,False,football / Turkish Super Lig,324
+Soccer,20,2016,False,football / Turkish Super Lig,297
+Soccer,20,2017,False,football / Turkish Super Lig,314
+Soccer,20,2018,False,football / Turkish Super Lig,306
+Soccer,20,2019,False,football / Turkish Super Lig,305
+Soccer,20,2020,False,football / Turkish Super Lig,303
+Soccer,20,2021,False,football / Turkish Super Lig,270
+Tennis,1,2015,False,tennis / m Australian Open,10
+Tennis,1,2015,False,tennis / w Australian Open,15
+Tennis,1,2016,False,tennis / m Australian Open,9
+Tennis,1,2016,False,tennis / w Australian Open,7
+Tennis,1,2017,False,tennis / m Australian Open,3
+Tennis,1,2017,False,tennis / w Australian Open,8
+Tennis,1,2018,False,tennis / m Australian Open,8
+Tennis,1,2018,False,tennis / w Australian Open,7
+Tennis,1,2019,False,tennis / m Australian Open,13
+Tennis,1,2019,False,tennis / w Australian Open,15
+Tennis,1,2020,False,tennis / m Australian Open,21
+Tennis,1,2020,False,tennis / w Australian Open,28
+Tennis,1,2021,False,tennis / m Australian Open,14
+Tennis,1,2021,False,tennis / w Australian Open,17
+Tennis,2,2015,False,tennis / m Roland Garros,7
+Tennis,2,2015,False,tennis / w Roland Garros,12
+Tennis,2,2016,False,tennis / m Roland Garros,2
+Tennis,2,2016,False,tennis / w Roland Garros,6
+Tennis,2,2017,False,tennis / m Roland Garros,5
+Tennis,2,2017,False,tennis / w Roland Garros,5
+Tennis,2,2018,False,tennis / m Roland Garros,6
+Tennis,2,2018,False,tennis / w Roland Garros,6
+Tennis,2,2019,False,tennis / m Roland Garros,5
+Tennis,2,2019,False,tennis / w Roland Garros,3
+Tennis,2,2020,False,tennis / m Roland Garros,10
+Tennis,2,2020,False,tennis / w Roland Garros,14
+Tennis,2,2021,False,tennis / m Roland Garros,16
+Tennis,2,2021,False,tennis / w Roland Garros,11
+Tennis,3,2015,False,tennis / m Wimbledon,9
+Tennis,3,2015,False,tennis / w Wimbledon,16
+Tennis,3,2016,False,tennis / m Wimbledon,6
+Tennis,3,2016,False,tennis / w Wimbledon,3
+Tennis,3,2017,False,tennis / m Wimbledon,4
+Tennis,3,2017,False,tennis / w Wimbledon,12
+Tennis,3,2018,False,tennis / m Wimbledon,6
+Tennis,3,2018,False,tennis / w Wimbledon,8
+Tennis,3,2019,False,tennis / m Wimbledon,24
+Tennis,3,2019,False,tennis / w Wimbledon,24
+Tennis,3,2021,False,tennis / m Wimbledon,14
+Tennis,3,2021,False,tennis / w Wimbledon,11
+Tennis,4,2015,False,tennis / m US Open,9
+Tennis,4,2015,False,tennis / w US Open,9
+Tennis,4,2016,False,tennis / m US Open,4
+Tennis,4,2016,False,tennis / w US Open,5
+Tennis,4,2017,False,tennis / m US Open,5
+Tennis,4,2017,False,tennis / w US Open,4
+Tennis,4,2018,False,tennis / m US Open,14
+Tennis,4,2018,False,tennis / w US Open,5
+Tennis,4,2019,False,tennis / m US Open,10
+Tennis,4,2019,False,tennis / w US Open,21
+Tennis,4,2020,False,tennis / m US Open,15
+Tennis,4,2020,False,tennis / w US Open,16
+Tennis,4,2021,False,tennis / m US Open,30
+Tennis,4,2021,False,tennis / w US Open,28
+Tennis,5,2015,False,tennis / m Tour Finals,11
+Tennis,5,2016,False,tennis / m Tour Finals,8
+Tennis,5,2017,False,tennis / m Tour Finals,1
+Tennis,5,2018,False,tennis / m Tour Finals,4
+Tennis,5,2019,False,tennis / m Tour Finals,10
+Tennis,5,2019,False,tennis / w Shenzhen Finals,4
+Tennis,5,2020,False,tennis / m Tour Finals,3
+Tennis,5,2021,False,tennis / m Tour Finals,11
+Tennis,6,2015,False,tennis / m Canada Masters,2
+Tennis,6,2015,False,tennis / m Cincinnati Masters,3
+Tennis,6,2015,False,tennis / m Indian Wells Masters,12
+Tennis,6,2015,False,tennis / m Madrid Masters,8
+Tennis,6,2015,False,tennis / m Miami Masters,8
+Tennis,6,2015,False,tennis / m Monte Carlo Masters,7
+Tennis,6,2015,False,tennis / m Paris Masters,1
+Tennis,6,2015,False,tennis / m Rome Masters,11
+Tennis,6,2015,False,tennis / m Shanghai Masters,8
+Tennis,6,2016,False,tennis / m Canada Masters,1
+Tennis,6,2016,False,tennis / m Cincinnati Masters,2
+Tennis,6,2016,False,tennis / m Indian Wells Masters,11
+Tennis,6,2016,False,tennis / m Madrid Masters,4
+Tennis,6,2016,False,tennis / m Miami Masters,5
+Tennis,6,2016,False,tennis / m Monte Carlo Masters,4
+Tennis,6,2016,False,tennis / m Paris Masters,3
+Tennis,6,2016,False,tennis / m Rome Masters,4
+Tennis,6,2016,False,tennis / m Shanghai Masters,2
+Tennis,6,2017,False,tennis / m Canada Masters,4
+Tennis,6,2017,False,tennis / m Cincinnati Masters,6
+Tennis,6,2017,False,tennis / m Indian Wells Masters,19
+Tennis,6,2017,False,tennis / m Madrid Masters,14
+Tennis,6,2017,False,tennis / m Miami Masters,7
+Tennis,6,2017,False,tennis / m Monte Carlo Masters,8
+Tennis,6,2017,False,tennis / m Paris Masters,9
+Tennis,6,2017,False,tennis / m Rome Masters,4
+Tennis,6,2017,False,tennis / m Shanghai Masters,5
+Tennis,6,2018,False,tennis / m Canada Masters,3
+Tennis,6,2018,False,tennis / m Cincinnati Masters,5
+Tennis,6,2018,False,tennis / m Indian Wells Masters,7
+Tennis,6,2018,False,tennis / m Madrid Masters,3
+Tennis,6,2018,False,tennis / m Miami Masters,7
+Tennis,6,2018,False,tennis / m Monte Carlo Masters,12
+Tennis,6,2018,False,tennis / m Paris Masters,6
+Tennis,6,2018,False,tennis / m Rome Masters,7
+Tennis,6,2018,False,tennis / m Shanghai Masters,8
+Tennis,6,2019,False,tennis / m Canada Masters,6
+Tennis,6,2019,False,tennis / m Cincinnati Masters,8
+Tennis,6,2019,False,tennis / m Indian Wells Masters,31
+Tennis,6,2019,False,tennis / m Madrid Masters,12
+Tennis,6,2019,False,tennis / m Miami Masters,20
+Tennis,6,2019,False,tennis / m Monte Carlo Masters,11
+Tennis,6,2019,False,tennis / m Paris Masters,11
+Tennis,6,2019,False,tennis / m Rome Masters,12
+Tennis,6,2019,False,tennis / m Shanghai Masters,19
+Tennis,6,2020,False,tennis / m Paris Masters,3
+Tennis,6,2020,False,tennis / m Rome Masters,3
+Tennis,6,2021,False,tennis / m Canada Masters,12
+Tennis,6,2021,False,tennis / m Cincinnati Masters,10
+Tennis,6,2021,False,tennis / m Indian Wells Masters,9
+Tennis,6,2021,False,tennis / m Madrid Masters,17
+Tennis,6,2021,False,tennis / m Miami Masters,14
+Tennis,6,2021,False,tennis / m Monte Carlo Masters,2
+Tennis,6,2021,False,tennis / m Paris Masters,13
+Tennis,6,2021,False,tennis / m Rome Masters,9
+Tennis,7,2015,False,tennis / w Beijing,5
+Tennis,7,2015,False,tennis / w Cincinnati,5
+Tennis,7,2015,False,tennis / w Indian Wells,8
+Tennis,7,2015,False,tennis / w Madrid,4
+Tennis,7,2015,False,tennis / w Miami,5
+Tennis,7,2015,False,tennis / w Rome,3
+Tennis,7,2015,False,tennis / w Toronto,4
+Tennis,7,2016,False,tennis / w Cincinnati,1
+Tennis,7,2016,False,tennis / w Indian Wells,4
+Tennis,7,2016,False,tennis / w Miami,3
+Tennis,7,2016,False,tennis / w Montreal,1
+Tennis,7,2016,False,tennis / w Wuhan,2
+Tennis,7,2017,False,tennis / w Beijing,1
+Tennis,7,2017,False,tennis / w Cincinnati,1
+Tennis,7,2017,False,tennis / w Indian Wells,1
+Tennis,7,2017,False,tennis / w Madrid,2
+Tennis,7,2017,False,tennis / w Miami,5
+Tennis,7,2017,False,tennis / w Rome,1
+Tennis,7,2017,False,tennis / w Toronto,8
+Tennis,7,2017,False,tennis / w Wuhan,2
+Tennis,7,2018,False,tennis / w Beijing,5
+Tennis,7,2018,False,tennis / w Cincinnati,1
+Tennis,7,2018,False,tennis / w Indian Wells,6
+Tennis,7,2018,False,tennis / w Miami,5
+Tennis,7,2019,False,tennis / w Beijing,19
+Tennis,7,2019,False,tennis / w Cincinnati,5
+Tennis,7,2019,False,tennis / w Indian Wells,18
+Tennis,7,2019,False,tennis / w Madrid,7
+Tennis,7,2019,False,tennis / w Miami,14
+Tennis,7,2019,False,tennis / w Rome,7
+Tennis,7,2019,False,tennis / w Toronto,11
+Tennis,7,2019,False,tennis / w Wuhan,7
+Tennis,7,2020,False,tennis / w Cincinnati,4
+Tennis,7,2020,False,tennis / w Rome,4
+Tennis,7,2021,False,tennis / w Cincinnati,8
+Tennis,7,2021,False,tennis / w Indian Wells,18
+Tennis,7,2021,False,tennis / w Madrid,13
+Tennis,7,2021,False,tennis / w Miami,10
+Tennis,7,2021,False,tennis / w Montreal,9
+Tennis,7,2021,False,tennis / w Rome,4
+Tennis,8,2015,False,tennis / m Barcelona,4
+Tennis,8,2015,False,tennis / m Basel,5
+Tennis,8,2015,False,tennis / m Beijing,5
+Tennis,8,2015,False,tennis / m Dubai,1
+Tennis,8,2015,False,tennis / m Halle,1
+Tennis,8,2015,False,tennis / m Queens Club,2
+Tennis,8,2015,False,tennis / m Rio de Janeiro,1
+Tennis,8,2015,False,tennis / m Tokyo,1
+Tennis,8,2015,False,tennis / m Vienna,1
+Tennis,8,2015,False,tennis / m Washington,4
+Tennis,8,2015,False,tennis / w Charleston,5
+Tennis,8,2015,False,tennis / w Stuttgart,6
+Tennis,8,2016,False,tennis / m Rio de Janeiro,2
+Tennis,8,2016,False,tennis / m Rotterdam,2
+Tennis,8,2016,False,tennis / m Tokyo,3
+Tennis,8,2016,False,tennis / m Washington,3
+Tennis,8,2016,False,tennis / w Charleston,1
+Tennis,8,2016,False,tennis / w Stuttgart,1
+Tennis,8,2017,False,tennis / m Acapulco,10
+Tennis,8,2017,False,tennis / m Barcelona,4
+Tennis,8,2017,False,tennis / m Basel,3
+Tennis,8,2017,False,tennis / m Beijing,4
+Tennis,8,2017,False,tennis / m Dubai,1
+Tennis,8,2017,False,tennis / m Halle,4
+Tennis,8,2017,False,tennis / m Queens Club,2
+Tennis,8,2017,False,tennis / m Rio de Janeiro,6
+Tennis,8,2017,False,tennis / m Rotterdam,1
+Tennis,8,2017,False,tennis / m Tokyo,1
+Tennis,8,2018,False,tennis / m Acapulco,2
+Tennis,8,2018,False,tennis / m Barcelona,3
+Tennis,8,2018,False,tennis / m Basel,1
+Tennis,8,2018,False,tennis / m Beijing,3
+Tennis,8,2018,False,tennis / m Dubai,1
+Tennis,8,2018,False,tennis / m Halle,4
+Tennis,8,2018,False,tennis / m Queens Club,4
+Tennis,8,2018,False,tennis / m Rotterdam,2
+Tennis,8,2018,False,tennis / m Tokyo,3
+Tennis,8,2018,False,tennis / m Washington,2
+Tennis,8,2018,False,tennis / w Charleston,6
+Tennis,8,2019,False,tennis / m Acapulco,4
+Tennis,8,2019,False,tennis / m Barcelona,8
+Tennis,8,2019,False,tennis / m Basel,4
+Tennis,8,2019,False,tennis / m Beijing,5
+Tennis,8,2019,False,tennis / m Dubai,12
+Tennis,8,2019,False,tennis / m Halle,5
+Tennis,8,2019,False,tennis / m Queens Club,3
+Tennis,8,2019,False,tennis / m Rio de Janeiro,6
+Tennis,8,2019,False,tennis / m Rotterdam,16
+Tennis,8,2019,False,tennis / m Tokyo,2
+Tennis,8,2019,False,tennis / m Vienna,4
+Tennis,8,2019,False,tennis / m Washington,13
+Tennis,8,2019,False,tennis / w Charleston,6
+Tennis,8,2019,False,tennis / w Stuttgart,4
+Tennis,8,2020,False,tennis / m Acapulco,2
+Tennis,8,2020,False,tennis / m Dubai,3
+Tennis,8,2020,False,tennis / m Rio de Janeiro,2
+Tennis,8,2020,False,tennis / m Rotterdam,8
+Tennis,8,2020,False,tennis / m Vienna,4
+Tennis,8,2021,False,tennis / m Acapulco,5
+Tennis,8,2021,False,tennis / m Barcelona,4
+Tennis,8,2021,False,tennis / m Dubai,4
+Tennis,8,2021,False,tennis / m Halle,2
+Tennis,8,2021,False,tennis / m Queens Club,1
+Tennis,8,2021,False,tennis / m Rotterdam,8
+Tennis,8,2021,False,tennis / m Vienna,5
+Tennis,8,2021,False,tennis / m Washington,5
+Tennis,8,2021,False,tennis / w Stuttgart,7
+Tennis,9,2015,False,tennis / m Davis Cup World Group F,1
+Tennis,9,2015,False,tennis / w Fed Cup World Group R1,1
+Tennis,9,2015,False,tennis / w Fed Cup World Group SF,1
+Tennis,9,2016,False,tennis / m Davis Cup World Group F,1
+Tennis,9,2016,False,tennis / m Davis Cup World Group R1,1
+Tennis,9,2016,False,tennis / w Fed Cup World Group F,1
+Tennis,9,2016,False,tennis / w Fed Cup World Group R1,1
+Tennis,9,2016,False,tennis / w Fed Cup World Group SF,1
+Tennis,9,2017,False,tennis / w Fed Cup World Group F,1
+Tennis,9,2017,False,tennis / w Fed Cup World Group QF,1
+Tennis,9,2017,False,tennis / w Fed Cup World Group R1,1
+Tennis,9,2018,False,tennis / m Davis Cup World Group F,2
+Tennis,9,2018,False,tennis / m Davis Cup World Group QF,1
+Tennis,9,2019,False,tennis / m Davis Cup Finals,8
+Tennis,9,2019,False,tennis / m Davis Cup Qualifiers,5
+Tennis,9,2019,False,tennis / w Fed Cup World Group F,1
+Tennis,9,2019,False,tennis / w Fed Cup World Group II,2
+Tennis,9,2019,False,tennis / w Fed Cup World Group SF,1
+Tennis,9,2020,False,tennis / m Davis Cup Qualifiers,2
+Tennis,9,2020,False,tennis / w Fed Cup Qualifiers,1
+Tennis,9,2021,False,tennis / m Davis Cup Finals,4
+Tennis,9,2021,False,tennis / m Davis Cup Group I,2
+Tennis,9,2021,False,tennis / w BJK Cup,4
+Tennis,9,2021,False,tennis / w BJK Cup Finals,3
+Tennis,10,2015,False,tennis / m Brisbane,2
+Tennis,10,2015,False,tennis / m Delray Beach,2
+Tennis,10,2015,False,tennis / m Doha,1
+Tennis,10,2015,False,tennis / m Marseille,3
+Tennis,10,2015,False,tennis / m Metz,3
+Tennis,10,2015,False,tennis / m Montpellier,1
+Tennis,10,2015,False,tennis / m Munich,2
+Tennis,10,2015,False,tennis / m Stockholm,1
+Tennis,10,2015,False,tennis / m Stuttgart,2
+Tennis,10,2015,False,tennis / w Auckland,3
+Tennis,10,2015,False,tennis / w Hobart,4
+Tennis,10,2015,False,tennis / w Monterrey,1
+Tennis,10,2016,False,tennis / m Brisbane,5
+Tennis,10,2016,False,tennis / m Chennai,1
+Tennis,10,2016,False,tennis / m Delray Beach,1
+Tennis,10,2016,False,tennis / m Doha,3
+Tennis,10,2016,False,tennis / m Marseille,2
+Tennis,10,2016,False,tennis / m Metz,2
+Tennis,10,2016,False,tennis / m Munich,1
+Tennis,10,2016,False,tennis / m Sofia,1
+Tennis,10,2016,False,tennis / m Stockholm,2
+Tennis,10,2016,False,tennis / m Stuttgart,3
+Tennis,10,2016,False,tennis / w Auckland,3
+Tennis,10,2016,False,tennis / w Hobart,7
+Tennis,10,2016,False,tennis / w Monterrey,1
+Tennis,10,2017,False,tennis / m Antwerp,1
+Tennis,10,2017,False,tennis / m Delray Beach,2
+Tennis,10,2017,False,tennis / m Doha,3
+Tennis,10,2017,False,tennis / m Marseille,1
+Tennis,10,2017,False,tennis / m Metz,1
+Tennis,10,2017,False,tennis / m Montpellier,2
+Tennis,10,2017,False,tennis / m Sofia,1
+Tennis,10,2017,False,tennis / m Stockholm,2
+Tennis,10,2017,False,tennis / m Stuttgart,1
+Tennis,10,2018,False,tennis / m Auckland,2
+Tennis,10,2018,False,tennis / m Brisbane,1
+Tennis,10,2018,False,tennis / m Doha,1
+Tennis,10,2018,False,tennis / m Marseille,1
+Tennis,10,2018,False,tennis / m Munich,4
+Tennis,10,2018,False,tennis / m Stockholm,1
+Tennis,10,2018,False,tennis / m Stuttgart,4
+Tennis,10,2018,False,tennis / w Bucharest,1
+Tennis,10,2019,False,tennis / m Antwerp,2
+Tennis,10,2019,False,tennis / m Auckland,1
+Tennis,10,2019,False,tennis / m Brisbane,5
+Tennis,10,2019,False,tennis / m Delray Beach,2
+Tennis,10,2019,False,tennis / m Doha,5
+Tennis,10,2019,False,tennis / m Marseille,4
+Tennis,10,2019,False,tennis / m Montpellier,3
+Tennis,10,2019,False,tennis / m Sofia,7
+Tennis,10,2019,False,tennis / m Stockholm,3
+Tennis,10,2019,False,tennis / m Stuttgart,3
+Tennis,10,2019,False,tennis / w Auckland,3
+Tennis,10,2019,False,tennis / w Bogota,2
+Tennis,10,2019,False,tennis / w Bucharest,6
+Tennis,10,2019,False,tennis / w Hobart,3
+Tennis,10,2019,False,tennis / w Hua Hin,5
+Tennis,10,2019,False,tennis / w Palermo,9
+Tennis,10,2019,False,tennis / w Strasbourg,2
+Tennis,10,2020,False,tennis / m Auckland,1
+Tennis,10,2020,False,tennis / m Doha,2
+Tennis,10,2020,False,tennis / m Marseille,2
+Tennis,10,2020,False,tennis / m Montpellier,1
+Tennis,10,2020,False,tennis / m Sofia,1
+Tennis,10,2020,False,tennis / w Auckland,5
+Tennis,10,2020,False,tennis / w Hobart,1
+Tennis,10,2020,False,tennis / w Hua Hin,2
+Tennis,10,2020,False,tennis / w Monterrey,4
+Tennis,10,2021,False,tennis / m Antwerp,5
+Tennis,10,2021,False,tennis / m Delray Beach,1
+Tennis,10,2021,False,tennis / m Doha,2
+Tennis,10,2021,False,tennis / m Metz,3
+Tennis,10,2021,False,tennis / m Montpellier,1
+Tennis,10,2021,False,tennis / m Sofia,2
+Tennis,10,2021,False,tennis / m Stockholm,1
+Tennis,10,2021,False,tennis / w Bogota,3
+Tennis,10,2021,False,tennis / w Monterrey,2
+Tennis,10,2021,False,tennis / w Strasbourg,4
+Tennis,11,2021,False,tennis / m Olympics,7
+Tennis,11,2021,False,tennis / m Tokyo Olympics,3
+Tennis,11,2021,False,tennis / w Olympics,7
+Tennis,11,2021,False,tennis / w Tokyo Olympics,8
+Tennis,12,2020,False,tennis / m ATP Cup,15
+Tennis,12,2021,False,tennis / m ATP Cup,5
+Tennis,13,2019,False,tennis / m Laver Cup,3
+Tennis,14,2018,False,tennis / m NextGen Finals,2
+Tennis,14,2019,False,tennis / m NextGen Finals,2
+Tennis,14,2021,False,tennis / m NextGen Finals,1

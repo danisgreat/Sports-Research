@@ -1,0 +1,211 @@
+year,team,retro,people_found,exact_roles,managers
+2015,ANA,7,7,6,Mike Scioscia
+2015,ARI,7,7,6,Chip Hale
+2015,ATL,7,7,6,Fredi González
+2015,BAL,7,7,6,Buck Showalter
+2015,BOS,10,9,6,John Farrell|Torey Lovullo
+2015,CHA,7,7,6,Robin Ventura
+2015,CHN,8,8,6,Joe Maddon
+2015,CIN,7,6,5,Bryan Price
+2015,CLE,7,7,6,Terry Francona
+2015,COL,6,6,6,Walt Weiss
+2015,DET,7,7,6,Brad Ausmus
+2015,HOU,7,6,5,A.J. Hinch
+2015,KCA,6,6,6,Ned Yost III
+2015,LAN,10,10,6,Don Mattingly
+2015,MIA,8,8,7,Dan Jennings|Mike Redmond
+2015,MIL,7,7,6,Craig Counsell|Ron Roenicke
+2015,MIN,7,7,6,Paul Molitor
+2015,NYA,7,7,6,Joe Girardi
+2015,NYN,7,6,6,Terry Collins
+2015,OAK,9,9,7,Bob Melvin
+2015,PHI,8,8,7,Pete Mackanin|Ryne Sandberg
+2015,PIT,7,7,5,Clint Hurdle
+2015,SDN,7,7,6,Bud Black|Dave Roberts|Pat Murphy
+2015,SEA,7,7,7,Lloyd McClendon
+2015,SFN,7,7,6,Bruce Bochy
+2015,SLN,7,7,6,Mike Matheny
+2015,TBA,7,7,6,Kevin Cash
+2015,TEX,7,7,5,Jeff Banister
+2015,TOR,7,7,6,John Gibbons
+2015,WAS,7,7,5,Matt Williams
+2016,ANA,8,8,6,Mike Scioscia
+2016,ARI,7,7,6,Chip Hale
+2016,ATL,10,9,8,Brian Snitker|Fredi González
+2016,BAL,7,7,6,Buck Showalter
+2016,BOS,7,6,5,John Farrell
+2016,CHA,7,7,6,Robin Ventura
+2016,CHN,8,8,6,Joe Maddon
+2016,CIN,9,7,5,Bryan Price
+2016,CLE,7,7,6,Terry Francona
+2016,COL,6,6,6,Walt Weiss
+2016,DET,7,7,6,Brad Ausmus
+2016,HOU,7,6,5,A.J. Hinch
+2016,KCA,6,6,6,Ned Yost III
+2016,LAN,7,7,6,Dave Roberts
+2016,MIA,7,7,6,Don Mattingly
+2016,MIL,7,6,5,Craig Counsell
+2016,MIN,7,7,6,Paul Molitor
+2016,NYA,7,7,6,Joe Girardi
+2016,NYN,7,6,6,Terry Collins
+2016,OAK,7,7,6,Bob Melvin
+2016,PHI,7,7,6,Pete Mackanin
+2016,PIT,7,7,6,Clint Hurdle
+2016,SDN,6,6,6,Andy Green
+2016,SEA,6,6,6,Scott Servais
+2016,SFN,7,7,6,Bruce Bochy
+2016,SLN,7,7,6,Mike Matheny
+2016,TBA,8,8,7,Kevin Cash
+2016,TEX,8,8,6,Jeff Banister
+2016,TOR,7,7,6,John Gibbons
+2016,WAS,7,7,6,Dusty Baker Jr.
+2017,ANA,7,7,5,Mike Scioscia
+2017,ARI,7,7,6,Torey Lovullo
+2017,ATL,7,6,5,Brian Snitker
+2017,BAL,7,7,6,Buck Showalter
+2017,BOS,7,6,5,John Farrell
+2017,CHA,7,7,6,Rick Renteria
+2017,CHN,8,8,6,Joe Maddon
+2017,CIN,7,6,4,Bryan Price
+2017,CLE,7,7,6,Terry Francona
+2017,COL,7,7,6,Bud Black
+2017,DET,7,7,6,Brad Ausmus
+2017,HOU,7,6,5,A.J. Hinch
+2017,KCA,7,7,6,Ned Yost III
+2017,LAN,7,7,6,Dave Roberts
+2017,MIA,7,7,6,Don Mattingly
+2017,MIL,7,6,5,Craig Counsell
+2017,MIN,7,7,6,Paul Molitor
+2017,NYA,7,7,6,Joe Girardi
+2017,NYN,7,6,6,Terry Collins
+2017,OAK,12,12,10,Bob Melvin
+2017,PHI,7,7,6,Pete Mackanin
+2017,PIT,7,7,6,Clint Hurdle
+2017,SDN,7,6,6,Andy Green
+2017,SEA,7,6,6,Scott Servais
+2017,SFN,7,7,6,Bruce Bochy
+2017,SLN,11,11,7,Mike Matheny
+2017,TBA,7,7,6,Kevin Cash
+2017,TEX,7,7,6,Jeff Banister
+2017,TOR,6,6,6,John Gibbons
+2017,WAS,7,7,6,Dusty Baker Jr.
+2018,ANA,7,7,6,Mike Scioscia
+2018,ARI,7,7,6,Torey Lovullo
+2018,ATL,8,7,5,Brian Snitker
+2018,BAL,7,7,6,Buck Showalter
+2018,BOS,7,6,5,Alex Cora
+2018,CHA,7,7,5,Rick Renteria
+2018,CHN,8,7,5,Joe Maddon
+2018,CIN,9,8,4,Bryan Price|Jim Riggleman
+2018,CLE,7,7,6,Terry Francona
+2018,COL,7,7,6,Bud Black
+2018,DET,10,10,9,Ron Gardenhire
+2018,HOU,7,6,5,A.J. Hinch
+2018,KCA,6,6,6,Ned Yost III
+2018,LAN,8,8,6,Dave Roberts
+2018,MIA,8,7,6,Don Mattingly
+2018,MIL,7,6,5,Craig Counsell
+2018,MIN,7,7,6,Paul Molitor
+2018,NYA,7,7,6,Aaron Boone
+2018,NYN,7,6,5,Mickey Callaway
+2018,OAK,7,7,6,Bob Melvin
+2018,PHI,7,7,6,Gabe Kapler
+2018,PIT,7,7,6,Clint Hurdle
+2018,SDN,7,7,6,Andy Green
+2018,SEA,6,6,6,Scott Servais
+2018,SFN,7,7,6,Bruce Bochy
+2018,SLN,11,11,8,Mike Matheny|Mike Shildt
+2018,TBA,7,6,6,Kevin Cash
+2018,TEX,8,8,6,Don Wakamatsu|Jeff Banister
+2018,TOR,6,6,6,John Gibbons
+2018,WAS,7,7,6,Dave Martinez
+2019,ANA,8,7,5,Brad Ausmus
+2019,ARI,7,7,6,Torey Lovullo
+2019,ATL,8,7,5,Brian Snitker
+2019,BAL,8,8,5,Brandon Hyde
+2019,BOS,7,6,5,Alex Cora
+2019,CHA,7,7,5,Rick Renteria
+2019,CHN,8,7,5,Joe Maddon
+2019,CIN,8,7,5,David Bell
+2019,CLE,7,7,6,Terry Francona
+2019,COL,7,7,6,Bud Black
+2019,DET,7,6,5,Ron Gardenhire
+2019,HOU,7,7,7,A.J. Hinch
+2019,KCA,6,6,6,Ned Yost III
+2019,LAN,8,8,6,Dave Roberts
+2019,MIA,8,8,6,Don Mattingly
+2019,MIL,7,7,6,Craig Counsell
+2019,MIN,8,7,4,Rocco Baldelli
+2019,NYA,7,7,6,Aaron Boone
+2019,NYN,10,10,6,Mickey Callaway
+2019,OAK,7,7,6,Bob Melvin
+2019,PHI,8,8,7,Gabe Kapler
+2019,PIT,7,7,6,Clint Hurdle
+2019,SDN,7,7,6,Andy Green|Rod Barajas
+2019,SEA,6,5,5,Scott Servais
+2019,SFN,7,7,6,Bruce Bochy
+2019,SLN,9,8,6,Mike Shildt
+2019,TBA,6,6,6,Kevin Cash
+2019,TEX,7,7,6,Chris Woodward
+2019,TOR,9,7,6,Charlie Montoyo
+2019,WAS,8,8,7,Dave Martinez
+2020,ANA,8,7,5,Joe Maddon
+2020,ARI,7,7,6,Torey Lovullo
+2020,ATL,8,7,5,Brian Snitker
+2020,BAL,8,8,5,Brandon Hyde
+2020,BOS,8,7,5,Ron Roenicke
+2020,CHA,6,6,4,Rick Renteria
+2020,CHN,8,7,5,David Ross
+2020,CIN,9,8,5,David Bell
+2020,CLE,10,10,5,Terry Francona
+2020,COL,7,7,6,Bud Black
+2020,DET,8,8,6,Lloyd McClendon|Ron Gardenhire
+2020,HOU,7,7,7,Dusty Baker Jr.
+2020,KCA,7,7,6,Mike Matheny
+2020,LAN,8,8,6,Dave Roberts
+2020,MIA,7,7,6,Don Mattingly
+2020,MIL,7,7,5,Craig Counsell
+2020,MIN,9,7,6,Rocco Baldelli
+2020,NYA,8,7,5,Aaron Boone
+2020,NYN,9,9,6,Luis Rojas
+2020,OAK,7,7,6,Bob Melvin
+2020,PHI,8,8,6,Joe Girardi
+2020,PIT,7,7,6,Derek Shelton
+2020,SDN,6,6,6,Jayce Tingler|Skip Schumaker
+2020,SEA,8,8,6,Scott Servais
+2020,SFN,9,9,7,Gabe Kapler
+2020,SLN,8,7,6,Mike Shildt
+2020,TBA,6,6,6,Kevin Cash
+2020,TEX,8,7,6,Chris Woodward
+2020,TOR,8,8,6,Charlie Montoyo
+2020,WAS,7,5,4,Dave Martinez
+2021,ANA,7,6,5,Joe Maddon
+2021,ARI,10,10,7,Torey Lovullo
+2021,ATL,9,8,5,Brian Snitker
+2021,BAL,8,8,4,Brandon Hyde
+2021,BOS,7,7,6,Alex Cora
+2021,CHA,7,7,6,Tony La Russa Jr.
+2021,CHN,8,7,5,David Ross
+2021,CIN,9,8,5,David Bell
+2021,CLE,10,10,8,DeMarlo Hale|Terry Francona
+2021,COL,8,7,6,Bud Black
+2021,DET,9,9,6,A.J. Hinch
+2021,HOU,9,8,5,Dusty Baker Jr.
+2021,KCA,8,8,6,Mike Matheny
+2021,LAN,8,8,6,Dave Roberts
+2021,MIA,7,7,6,Don Mattingly
+2021,MIL,7,7,6,Craig Counsell
+2021,MIN,8,6,4,Rocco Baldelli
+2021,NYA,8,7,5,Aaron Boone
+2021,NYN,12,11,7,Luis Rojas
+2021,OAK,7,7,6,Bob Melvin
+2021,PHI,9,9,6,Joe Girardi
+2021,PIT,8,8,6,Derek Shelton
+2021,SDN,7,7,4,Jayce Tingler|Skip Schumaker
+2021,SEA,7,7,6,Scott Servais
+2021,SFN,8,8,7,Gabe Kapler
+2021,SLN,9,8,6,Mike Shildt
+2021,TBA,6,6,6,Kevin Cash
+2021,TEX,7,7,6,Chris Woodward
+2021,TOR,7,7,6,Charlie Montoyo
+2021,WAS,7,6,6,Dave Martinez

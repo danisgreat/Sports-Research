@@ -1,0 +1,1401 @@
+sport,rank,competition,year,status,best_single_series,sources,draw_entries,alternate,alternate_best_series,exception,complete_schedule_verified
+Soccer,1,UEFA Champions League,2015,dated_fixtures,125,Champions League (statsbomb) 1 | uefa.cl (openfootball) 125,0,,,,False
+Soccer,1,UEFA Champions League,2016,dated_fixtures,125,Champions League (statsbomb) 1 | uefa.cl (openfootball) 125,0,,,,False
+Soccer,1,UEFA Champions League,2017,dated_fixtures,125,Champions League (statsbomb) 1 | uefa.cl (openfootball) 125,0,,,,False
+Soccer,1,UEFA Champions League,2018,dated_fixtures,125,Champions League (statsbomb) 1 | uefa.cl (openfootball) 125,0,,,,False
+Soccer,1,UEFA Champions League,2019,dated_fixtures,125,Champions League (statsbomb) 1 | uefa.cl (openfootball) 125,0,,,,False
+Soccer,1,UEFA Champions League,2020,dated_fixtures,96,UEFA Champions League (soccer) 96 | uefa.cl (openfootball) 23,0,,,,False
+Soccer,1,UEFA Champions League,2021,dated_fixtures,125,UEFA Champions League (soccer) 125,0,,,,False
+Soccer,2,Premier League,2015,dated_fixtures,380,Premier League (statsbomb) 190 | en.1 (openfootball) 380,0,,,,False
+Soccer,2,Premier League,2016,dated_fixtures,378,Premier League (statsbomb) 190 | en.1 (openfootball) 378,0,,,,False
+Soccer,2,Premier League,2017,dated_fixtures,401,en.1 (openfootball) 401,0,,,,False
+Soccer,2,Premier League,2018,dated_fixtures,371,en.1 (openfootball) 371,0,,,,False
+Soccer,2,Premier League,2019,dated_fixtures,445,en.1 (openfootball) 445,0,,,,False
+Soccer,2,Premier League,2020,dated_fixtures,270,Premier League (soccer) 155 | en.1 (openfootball) 270,0,,,,False
+Soccer,2,Premier League,2021,dated_fixtures,408,Premier League (soccer) 408 | en.1 (openfootball) 408,0,,,,False
+Soccer,3,La Liga,2015,dated_fixtures,390,La Liga (statsbomb) 191 | es.1 (openfootball) 390,0,,,,False
+Soccer,3,La Liga,2016,dated_fixtures,370,La Liga (statsbomb) 224 | es.1 (openfootball) 370,0,,,,False
+Soccer,3,La Liga,2017,dated_fixtures,390,La Liga (statsbomb) 38 | es.1 (openfootball) 390,0,,,,False
+Soccer,3,La Liga,2018,dated_fixtures,380,La Liga (statsbomb) 34 | es.1 (openfootball) 380,0,,,,False
+Soccer,3,La Liga,2019,dated_fixtures,391,La Liga (statsbomb) 32 | es.1 (openfootball) 391,0,,,,False
+Soccer,3,La Liga,2020,dated_fixtures,355,La Liga (soccer) 155 | La Liga (statsbomb) 34 | es.1 (openfootball) 355,0,,,,False
+Soccer,3,La Liga,2021,dated_fixtures,407,La Liga (soccer) 407 | La Liga (statsbomb) 21 | es.1 (openfootball) 407,0,,,,False
+Soccer,4,Serie A,2015,dated_fixtures,389,Serie A (statsbomb) 169 | it.1 (openfootball) 389,0,,,,False
+Soccer,4,Serie A,2016,dated_fixtures,389,Serie A (statsbomb) 211 | it.1 (openfootball) 389,0,,,,False
+Soccer,4,Serie A,2017,dated_fixtures,390,it.1 (openfootball) 390,0,,,,False
+Soccer,4,Serie A,2018,dated_fixtures,382,it.1 (openfootball) 382,0,,,,False
+Soccer,4,Serie A,2019,dated_fixtures,359,it.1 (openfootball) 359,0,,,,False
+Soccer,4,Serie A,2020,dated_fixtures,349,Serie A (soccer) 138 | it.1 (openfootball) 349,0,,,,False
+Soccer,4,Serie A,2021,dated_fixtures,431,Serie A (soccer) 431 | it.1 (openfootball) 431,0,,,,False
+Soccer,5,Bundesliga,2015,dated_fixtures,306,1. Bundesliga (statsbomb) 17 | de.1 (openfootball) 306,0,,,,False
+Soccer,5,Bundesliga,2016,dated_fixtures,297,1. Bundesliga (statsbomb) 17 | de.1 (openfootball) 297,0,,,,False
+Soccer,5,Bundesliga,2017,dated_fixtures,315,de.1 (openfootball) 315,0,,,,False
+Soccer,5,Bundesliga,2018,dated_fixtures,306,de.1 (openfootball) 306,0,,,,False
+Soccer,5,Bundesliga,2019,dated_fixtures,306,de.1 (openfootball) 306,0,,,,False
+Soccer,5,Bundesliga,2020,dated_fixtures,270,Bundesliga (soccer) 117 | de.1 (openfootball) 270,0,,,,False
+Soccer,5,Bundesliga,2021,dated_fixtures,342,Bundesliga (soccer) 342 | de.1 (openfootball) 342,0,,,,False
+Soccer,6,Ligue 1,2015,dated_fixtures,381,Ligue 1 (statsbomb) 189 | fr.1 (openfootball) 381,0,,,,False
+Soccer,6,Ligue 1,2016,dated_fixtures,378,Ligue 1 (statsbomb) 188 | fr.1 (openfootball) 378,0,,,,False
+Soccer,6,Ligue 1,2017,dated_fixtures,382,fr.1 (openfootball) 382,0,,,,False
+Soccer,6,Ligue 1,2018,dated_fixtures,369,fr.1 (openfootball) 369,0,,,,False
+Soccer,6,Ligue 1,2019,dated_fixtures,388,fr.1 (openfootball) 388,0,,,,False
+Soccer,6,Ligue 1,2020,dated_fixtures,260,Ligue 1 (soccer) 168 | fr.1 (openfootball) 260,0,,,,False
+Soccer,6,Ligue 1,2021,dated_fixtures,400,Ligue 1 (soccer) 400 | Ligue 1 (statsbomb) 11 | fr.1 (openfootball) 400,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2015,unlinked,0,,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2016,unlinked,0,,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2017,unlinked,0,,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2018,dated_fixtures,64,FIFA World Cup (statsbomb) 64,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2019,unlinked,0,,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2020,unlinked,0,,0,,,,False
+Soccer,7,World Cup / Euro / Copa América,2021,dated_fixtures,51,UEFA Euro (statsbomb) 51,0,,,,False
+Soccer,8,EFL Championship,2015,dated_fixtures,551,en.2 (openfootball) 551,0,,,,False
+Soccer,8,EFL Championship,2016,dated_fixtures,265,en.2 (openfootball) 265,0,,,,False
+Soccer,8,EFL Championship,2017,unlinked,0,,0,,,,False
+Soccer,8,EFL Championship,2018,dated_fixtures,300,en.2 (openfootball) 300,0,,,,False
+Soccer,8,EFL Championship,2019,dated_fixtures,628,en.2 (openfootball) 628,0,,,,False
+Soccer,8,EFL Championship,2020,dated_fixtures,436,EFL Championship (soccer) 260 | en.2 (openfootball) 436,0,,,,False
+Soccer,8,EFL Championship,2021,dated_fixtures,573,EFL Championship (soccer) 573 | en.2 (openfootball) 573,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2015,unlinked,0,,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2016,unlinked,0,,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2017,unlinked,0,,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2018,unlinked,0,,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2019,unlinked,0,,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2020,dated_fixtures,268,Brasileirao Serie A (soccer) 268 | Copa Libertadores (soccer) 150,0,,,,False
+Soccer,9,Brasileirão Série A / Libertadores,2021,dated_fixtures,492,Brasileirao Serie A (soccer) 492 | Copa Libertadores (soccer) 160,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2015,unlinked,0,,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2016,unlinked,0,,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2017,unlinked,0,,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2018,dated_fixtures,153,nl.1 (openfootball) 153 | pt.1 (openfootball) 126,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2019,dated_fixtures,315,nl.1 (openfootball) 315 | pt.1 (openfootball) 306,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2020,dated_fixtures,308,Eredivisie (soccer) 126 | MLS (soccer) 308 | Primeira Liga (soccer) 99 | UEFA Europa League (soccer) 144 | nl.1 (openfootball) 196 | pt.1 (openfootball) 279,0,,,,False
+Soccer,10,Eredivisie / Primeira Liga / MLS / Europa League,2021,dated_fixtures,472,Eredivisie (soccer) 342 | MLS (soccer) 472 | Primeira Liga (soccer) 348 | UEFA Europa League (soccer) 159 | nl.1 (openfootball) 342 | pt.1 (openfootball) 348,0,,,,False
+Soccer,11,Liga MX,2015,unlinked,0,,0,,,,False
+Soccer,11,Liga MX,2016,unlinked,0,,0,,,,False
+Soccer,11,Liga MX,2017,unlinked,0,,0,,,,False
+Soccer,11,Liga MX,2018,dated_fixtures,167,mx.1 (openfootball) 167,0,,,,False
+Soccer,11,Liga MX,2019,dated_fixtures,352,mx.1 (openfootball) 352,0,,,,False
+Soccer,11,Liga MX,2020,dated_fixtures,261,Liga MX (soccer) 171 | mx.1 (openfootball) 261,0,,,,False
+Soccer,11,Liga MX,2021,dated_fixtures,342,Liga MX (soccer) 342 | mx.1 (openfootball) 171,0,,,,False
+Soccer,12,Argentine Primera División,2015,unlinked,0,,0,,,,False
+Soccer,12,Argentine Primera División,2016,unlinked,0,,0,,,,False
+Soccer,12,Argentine Primera División,2017,unlinked,0,,0,,,,False
+Soccer,12,Argentine Primera División,2018,dated_fixtures,188,ar.1 (openfootball) 188,0,,,,False
+Soccer,12,Argentine Primera División,2019,dated_fixtures,328,ar.1 (openfootball) 328,0,,,,False
+Soccer,12,Argentine Primera División,2020,dated_fixtures,85,ar.1 (openfootball) 85,0,,,,False
+Soccer,12,Argentine Primera División,2021,dated_fixtures,352,argentina (prior archive) 352,0,,,,False
+Soccer,13,AFC Champions League,2015,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2016,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2017,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2018,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2019,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2020,unlinked,0,,0,,,,False
+Soccer,13,AFC Champions League,2021,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2015,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2016,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2017,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2018,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2019,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2020,unlinked,0,,0,,,,False
+Soccer,14,CAF Champions League,2021,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2015,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2016,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2017,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2018,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2019,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2020,unlinked,0,,0,,,,False
+Soccer,15,CONCACAF Champions League,2021,dated_fixtures,29,concacaf (prior archive) 29,0,,,,False
+Soccer,16,UEFA Conference League,2015,alternate_only,0,,0,FA Cup,149.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2016,alternate_only,0,,0,FA Cup,159.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2017,alternate_only,0,,0,FA Cup,146.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2018,alternate_only,0,,0,FA Cup,78.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2019,alternate_only,0,,0,FA Cup,151.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2020,alternate_only,0,,0,FA Cup,137.0,UEFA Conference League: PRE_LAUNCH,False
+Soccer,16,UEFA Conference League,2021,dated_fixtures,96,UEFA Conference League (soccer) 96,0,,,,False
+Soccer,17,J1 League,2015,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2016,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2017,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2018,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2019,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2020,unlinked,0,,0,,,,False
+Soccer,17,J1 League,2021,dated_fixtures,380,j1_openfootball (prior archive) 380,0,,,,False
+Soccer,18,Scottish Premiership,2015,unlinked,0,,0,,,,False
+Soccer,18,Scottish Premiership,2016,unlinked,0,,0,,,,False
+Soccer,18,Scottish Premiership,2017,unlinked,0,,0,,,,False
+Soccer,18,Scottish Premiership,2018,dated_fixtures,125,sco.1 (openfootball) 125,0,,,,False
+Soccer,18,Scottish Premiership,2019,dated_fixtures,196,sco.1 (openfootball) 196,0,,,,False
+Soccer,18,Scottish Premiership,2020,dated_fixtures,175,Scottish Premiership (soccer) 119 | sco.1 (openfootball) 175,0,,,,False
+Soccer,18,Scottish Premiership,2021,dated_fixtures,79,Scottish Premiership (soccer) 79 | sco.1 (openfootball) 79,0,,,,False
+Soccer,19,Copa Sudamericana,2015,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2016,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2017,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2018,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2019,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2020,unlinked,0,,0,,,,False
+Soccer,19,Copa Sudamericana,2021,unlinked,0,,0,,,,False
+Soccer,20,Turkish Süper Lig,2015,unlinked,0,,0,,,,False
+Soccer,20,Turkish Süper Lig,2016,unlinked,0,,0,,,,False
+Soccer,20,Turkish Süper Lig,2017,unlinked,0,,0,,,,False
+Soccer,20,Turkish Süper Lig,2018,dated_fixtures,153,tr.1 (openfootball) 153,0,,,,False
+Soccer,20,Turkish Süper Lig,2019,dated_fixtures,306,tr.1 (openfootball) 306,0,,,,False
+Soccer,20,Turkish Süper Lig,2020,dated_fixtures,303,Super Lig (soccer) 150 | tr.1 (openfootball) 303,0,,,,False
+Soccer,20,Turkish Süper Lig,2021,dated_fixtures,270,Super Lig (soccer) 270 | tr.1 (openfootball) 270,0,,,,False
+Basketball,1,NBA,2015,dated_fixtures,1320,NBA (nba_team_boxes_regular) 1238 | nba (espn_schedules) 1320,0,,,,False
+Basketball,1,NBA,2016,dated_fixtures,1334,NBA (nba_team_boxes_regular) 1247 | nba (espn_schedules) 1334,0,,,,False
+Basketball,1,NBA,2017,dated_fixtures,1348,NBA (nba_team_boxes_regular) 1268 | nba (espn_schedules) 1348,0,,,,False
+Basketball,1,NBA,2018,dated_fixtures,1318,NBA (nba_team_boxes_regular) 1234 | nba (espn_schedules) 1318,0,,,,False
+Basketball,1,NBA,2019,dated_fixtures,1269,NBA (nba_team_boxes_regular) 1185 | nba (espn_schedules) 1269,0,,,,False
+Basketball,1,NBA,2020,dated_fixtures,708,NBA (basketball) 67 | NBA (nba_team_boxes_regular) 623 | nba (espn_schedules) 708,0,,,,False
+Basketball,1,NBA,2021,dated_fixtures,1631,NBA (basketball) 1631 | NBA (nba_team_boxes_regular) 1540 | nba (espn_schedules) 1626,0,,,,False
+Basketball,2,EuroLeague,2015,unlinked,0,,0,,,,False
+Basketball,2,EuroLeague,2016,unlinked,0,,0,,,,False
+Basketball,2,EuroLeague,2017,unlinked,0,,0,,,,False
+Basketball,2,EuroLeague,2018,unlinked,0,,0,,,,False
+Basketball,2,EuroLeague,2019,unlinked,0,,0,,,,False
+Basketball,2,EuroLeague,2020,dated_fixtures,149,EuroLeague (basketball) 149,0,,,,False
+Basketball,2,EuroLeague,2021,dated_fixtures,335,EuroLeague (basketball) 335,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2015,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2016,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2017,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2018,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2019,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2020,unlinked,0,,0,,,,False
+Basketball,3,FIBA World Cup / Olympics,2021,dated_fixtures,26,Men's Olympic basketball (prior archive) 26 | Women's Olympic basketball (prior archive) 26,0,,,,False
+Basketball,4,Liga ACB,2015,unlinked,0,,0,,,,False
+Basketball,4,Liga ACB,2016,unlinked,0,,0,,,,False
+Basketball,4,Liga ACB,2017,unlinked,0,,0,,,,False
+Basketball,4,Liga ACB,2018,unlinked,0,,0,,,,False
+Basketball,4,Liga ACB,2019,unlinked,0,,0,,,,False
+Basketball,4,Liga ACB,2020,dated_fixtures,7,Liga ACB (basketball) 7,0,,,,False
+Basketball,4,Liga ACB,2021,dated_fixtures,29,Liga ACB (basketball) 29,0,,,,False
+Basketball,5,WNBA,2015,dated_fixtures,226,wnba (espn_schedules) 226,0,,,,False
+Basketball,5,WNBA,2016,dated_fixtures,220,wnba (espn_schedules) 220,0,,,,False
+Basketball,5,WNBA,2017,dated_fixtures,220,wnba (espn_schedules) 220,0,,,,False
+Basketball,5,WNBA,2018,dated_fixtures,221,wnba (espn_schedules) 221,0,,,,False
+Basketball,5,WNBA,2019,dated_fixtures,221,wnba (espn_schedules) 221,0,,,,False
+Basketball,5,WNBA,2020,dated_fixtures,147,wnba (espn_schedules) 147,0,,,,False
+Basketball,5,WNBA,2021,dated_fixtures,211,WNBA (basketball) 209 | wnba (espn_schedules) 211,0,,,,False
+Basketball,6,Australian NBL,2015,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2016,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2017,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2018,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2019,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2020,unlinked,0,,0,,,,False
+Basketball,6,Australian NBL,2021,dated_fixtures,196,NBL (basketball) 196,0,,,,False
+Basketball,7,NCAA Division I men,2015,dated_fixtures,5960,mbb (espn_schedules) 5960,0,,,,False
+Basketball,7,NCAA Division I men,2016,dated_fixtures,6111,mbb (espn_schedules) 6111,0,,,,False
+Basketball,7,NCAA Division I men,2017,dated_fixtures,5982,mbb (espn_schedules) 5982,0,,,,False
+Basketball,7,NCAA Division I men,2018,dated_fixtures,5718,mbb (espn_schedules) 5718,0,,,,False
+Basketball,7,NCAA Division I men,2019,dated_fixtures,6040,mbb (espn_schedules) 6040,0,,,,False
+Basketball,7,NCAA Division I men,2020,dated_fixtures,4625,NCAA Division I Men (basketball) 1362 | mbb (espn_schedules) 4625,0,,,,False
+Basketball,7,NCAA Division I men,2021,dated_fixtures,5355,NCAA Division I Men (basketball) 5349 | mbb (espn_schedules) 5355,0,,,,False
+Basketball,8,B.League,2015,unlinked,0,,0,,,,False
+Basketball,8,B.League,2016,unlinked,0,,0,,,,False
+Basketball,8,B.League,2017,unlinked,0,,0,,,,False
+Basketball,8,B.League,2018,unlinked,0,,0,,,,False
+Basketball,8,B.League,2019,unlinked,0,,0,,,,False
+Basketball,8,B.League,2020,unlinked,0,,0,,,,False
+Basketball,8,B.League,2021,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2015,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2016,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2017,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2018,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2019,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2020,unlinked,0,,0,,,,False
+Basketball,9,EuroCup / Turkish BSL / Greek Basket League,2021,dated_fixtures,63,Basketball/Greek Basket League (prior archive) 63,0,,,,False
+Basketball,10,NBA G League / KBL,2015,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2016,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2017,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2018,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2019,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2020,unlinked,0,,0,,,,False
+Basketball,10,NBA G League / KBL,2021,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2015,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2016,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2017,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2018,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2019,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2020,unlinked,0,,0,,,,False
+Basketball,11,Chinese Basketball Association,2021,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2015,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2016,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2017,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2018,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2019,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2020,unlinked,0,,0,,,,False
+Basketball,12,Basketball Champions League,2021,dated_fixtures,7,Basketball Champions League (basketball) 7,0,,,,False
+Basketball,13,Italian LBA Serie A,2015,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2016,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2017,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2018,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2019,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2020,unlinked,0,,0,,,,False
+Basketball,13,Italian LBA Serie A,2021,dated_fixtures,24,LBA Serie A (basketball) 24,0,,,,False
+Basketball,14,French LNB Pro A,2015,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2016,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2017,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2018,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2019,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2020,unlinked,0,,0,,,,False
+Basketball,14,French LNB Pro A,2021,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2015,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2016,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2017,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2018,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2019,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2020,unlinked,0,,0,,,,False
+Basketball,15,German Basketball Bundesliga,2021,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2015,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2016,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2017,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2018,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2019,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2020,unlinked,0,,0,,,,False
+Basketball,16,ABA League,2021,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2015,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2016,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2017,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2018,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2019,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2020,unlinked,0,,0,,,,False
+Basketball,17,VTB United League,2021,unlinked,0,,0,,,,False
+Basketball,18,NCAA Division I women,2015,dated_fixtures,5637,wbb (espn_schedules) 5637,0,,,,False
+Basketball,18,NCAA Division I women,2016,dated_fixtures,5685,wbb (espn_schedules) 5685,0,,,,False
+Basketball,18,NCAA Division I women,2017,dated_fixtures,5663,wbb (espn_schedules) 5663,0,,,,False
+Basketball,18,NCAA Division I women,2018,dated_fixtures,5460,wbb (espn_schedules) 5460,0,,,,False
+Basketball,18,NCAA Division I women,2019,dated_fixtures,5638,wbb (espn_schedules) 5638,0,,,,False
+Basketball,18,NCAA Division I women,2020,dated_fixtures,4261,wbb (espn_schedules) 4261,0,,,,False
+Basketball,18,NCAA Division I women,2021,dated_fixtures,4916,wbb (espn_schedules) 4916,0,,,,False
+Basketball,19,Lithuanian Basketball League,2015,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2016,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2017,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2018,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2019,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2020,unlinked,0,,0,,,,False
+Basketball,19,Lithuanian Basketball League,2021,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2015,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2016,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2017,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2018,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2019,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2020,unlinked,0,,0,,,,False
+Basketball,20,FIBA AfroBasket,2021,unlinked,0,,0,,,,False
+Ice hockey,1,NHL,2015,dated_fixtures,1238,NHL (moneypuck_regular) 1238,0,,,,False
+Ice hockey,1,NHL,2016,dated_fixtures,1223,NHL (moneypuck_regular) 1223,0,,,,False
+Ice hockey,1,NHL,2017,dated_fixtures,1273,NHL (moneypuck_regular) 1273,0,,,,False
+Ice hockey,1,NHL,2018,dated_fixtures,1282,NHL (moneypuck_regular) 1282,0,,,,False
+Ice hockey,1,NHL,2019,dated_fixtures,1285,NHL (moneypuck_regular) 1285,0,,,,False
+Ice hockey,1,NHL,2020,dated_fixtures,457,NHL (moneypuck_regular) 457,0,,,,False
+Ice hockey,1,NHL,2021,dated_fixtures,1445,NHL (ice_hockey) 1445 | NHL (moneypuck_regular) 1361,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2015,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2016,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2017,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2018,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2019,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2020,unlinked,0,,0,,,,False
+Ice hockey,2,IIHF Worlds / Winter Olympics,2021,dated_fixtures,64,IIHF World Championship (ice_hockey) 64,0,,,,False
+Ice hockey,3,KHL,2015,unlinked,0,,0,,,,False
+Ice hockey,3,KHL,2016,unlinked,0,,0,,,,False
+Ice hockey,3,KHL,2017,unlinked,0,,0,,,,False
+Ice hockey,3,KHL,2018,unlinked,0,,0,,,,False
+Ice hockey,3,KHL,2019,unlinked,0,,0,,,,False
+Ice hockey,3,KHL,2020,dated_fixtures,461,KHL (ice_hockey) 461,0,,,,False
+Ice hockey,3,KHL,2021,dated_fixtures,759,KHL (ice_hockey) 759,0,,,,False
+Ice hockey,4,SHL,2015,unlinked,0,,0,,,,False
+Ice hockey,4,SHL,2016,unlinked,0,,0,,,,False
+Ice hockey,4,SHL,2017,unlinked,0,,0,,,,False
+Ice hockey,4,SHL,2018,unlinked,0,,0,,,,False
+Ice hockey,4,SHL,2019,unlinked,0,,0,,,,False
+Ice hockey,4,SHL,2020,dated_fixtures,182,SHL (ice_hockey) 182,0,,,,False
+Ice hockey,4,SHL,2021,dated_fixtures,434,SHL (ice_hockey) 434,0,,,,False
+Ice hockey,5,Swiss National League,2015,unlinked,0,,0,,,,False
+Ice hockey,5,Swiss National League,2016,unlinked,0,,0,,,,False
+Ice hockey,5,Swiss National League,2017,unlinked,0,,0,,,,False
+Ice hockey,5,Swiss National League,2018,unlinked,0,,0,,,,False
+Ice hockey,5,Swiss National League,2019,unlinked,0,,0,,,,False
+Ice hockey,5,Swiss National League,2020,dated_fixtures,117,National League (ice_hockey) 117,0,,,,False
+Ice hockey,5,Swiss National League,2021,dated_fixtures,403,National League (ice_hockey) 403,0,,,,False
+Ice hockey,6,Liiga,2015,unlinked,0,,0,,,,False
+Ice hockey,6,Liiga,2016,unlinked,0,,0,,,,False
+Ice hockey,6,Liiga,2017,unlinked,0,,0,,,,False
+Ice hockey,6,Liiga,2018,unlinked,0,,0,,,,False
+Ice hockey,6,Liiga,2019,unlinked,0,,0,,,,False
+Ice hockey,6,Liiga,2020,dated_fixtures,153,Liiga (ice_hockey) 153,0,,,,False
+Ice hockey,6,Liiga,2021,dated_fixtures,555,Liiga (ice_hockey) 555,0,,,,False
+Ice hockey,7,Czech Extraliga,2015,unlinked,0,,0,,,,False
+Ice hockey,7,Czech Extraliga,2016,unlinked,0,,0,,,,False
+Ice hockey,7,Czech Extraliga,2017,unlinked,0,,0,,,,False
+Ice hockey,7,Czech Extraliga,2018,unlinked,0,,0,,,,False
+Ice hockey,7,Czech Extraliga,2019,unlinked,0,,0,,,,False
+Ice hockey,7,Czech Extraliga,2020,dated_fixtures,180,Czech Extraliga (ice_hockey) 180,0,,,,False
+Ice hockey,7,Czech Extraliga,2021,dated_fixtures,441,Czech Extraliga (ice_hockey) 441,0,,,,False
+Ice hockey,8,DEL,2015,unlinked,0,,0,,,,False
+Ice hockey,8,DEL,2016,unlinked,0,,0,,,,False
+Ice hockey,8,DEL,2017,unlinked,0,,0,,,,False
+Ice hockey,8,DEL,2018,unlinked,0,,0,,,,False
+Ice hockey,8,DEL,2019,unlinked,0,,0,,,,False
+Ice hockey,8,DEL,2020,dated_fixtures,22,DEL (ice_hockey) 22,0,,,,False
+Ice hockey,8,DEL,2021,dated_fixtures,487,DEL (ice_hockey) 487,0,,,,False
+Ice hockey,9,AHL,2015,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2016,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2017,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2018,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2019,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2020,unlinked,0,,0,,,,False
+Ice hockey,9,AHL,2021,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2015,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2016,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2017,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2018,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2019,unlinked,0,,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2020,dated_fixtures,125,Denmark Metal Ligaen (ice_hockey) 125,0,,,,False
+Ice hockey,10,CHL / Danish Metal Ligaen,2021,dated_fixtures,208,Champions Hockey League (ice_hockey) 99 | Denmark Metal Ligaen (ice_hockey) 208,0,,,,False
+Ice hockey,11,Slovak Extraliga,2015,unlinked,0,,0,,,,False
+Ice hockey,11,Slovak Extraliga,2016,unlinked,0,,0,,,,False
+Ice hockey,11,Slovak Extraliga,2017,unlinked,0,,0,,,,False
+Ice hockey,11,Slovak Extraliga,2018,unlinked,0,,0,,,,False
+Ice hockey,11,Slovak Extraliga,2019,unlinked,0,,0,,,,False
+Ice hockey,11,Slovak Extraliga,2020,dated_fixtures,169,Slovak Extraliga (ice_hockey) 169,0,,,,False
+Ice hockey,11,Slovak Extraliga,2021,dated_fixtures,321,Slovak Extraliga (ice_hockey) 321,0,,,,False
+Ice hockey,12,ICE Hockey League,2015,unlinked,0,,0,,,,False
+Ice hockey,12,ICE Hockey League,2016,unlinked,0,,0,,,,False
+Ice hockey,12,ICE Hockey League,2017,unlinked,0,,0,,,,False
+Ice hockey,12,ICE Hockey League,2018,unlinked,0,,0,,,,False
+Ice hockey,12,ICE Hockey League,2019,unlinked,0,,0,,,,False
+Ice hockey,12,ICE Hockey League,2020,dated_fixtures,140,ICE Hockey League (ice_hockey) 140,0,,,,False
+Ice hockey,12,ICE Hockey League,2021,dated_fixtures,339,ICE Hockey League (ice_hockey) 339,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2015,unlinked,0,,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2016,unlinked,0,,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2017,unlinked,0,,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2018,unlinked,0,,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2019,unlinked,0,,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2020,dated_fixtures,171,HockeyAllsvenskan (ice_hockey) 171,0,,,,False
+Ice hockey,13,HockeyAllsvenskan,2021,dated_fixtures,445,HockeyAllsvenskan (ice_hockey) 445,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2015,unlinked,0,,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2016,unlinked,0,,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2017,unlinked,0,,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2018,unlinked,0,,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2019,unlinked,0,,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2020,dated_fixtures,108,Norway Eliteserien (ice_hockey) 108,0,,,,False
+Ice hockey,14,Norwegian EliteHockey Ligaen,2021,dated_fixtures,140,Norway Eliteserien (ice_hockey) 140,0,,,,False
+Ice hockey,15,ECHL,2015,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2016,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2017,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2018,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2019,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2020,unlinked,0,,0,,,,False
+Ice hockey,15,ECHL,2021,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2015,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2016,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2017,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2018,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2019,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2020,unlinked,0,,0,,,,False
+Ice hockey,16,NCAA Division I men,2021,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2015,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2016,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2017,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2018,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2019,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2020,unlinked,0,,0,,,,False
+Ice hockey,17,Quebec Major Junior Hockey League,2021,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2015,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2016,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2017,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2018,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2019,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2020,unlinked,0,,0,,,,False
+Ice hockey,18,Western Hockey League,2021,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2015,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2016,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2017,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2018,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2019,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2020,unlinked,0,,0,,,,False
+Ice hockey,19,Ontario Hockey League,2021,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2015,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2016,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2017,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2018,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2019,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2020,unlinked,0,,0,,,,False
+Ice hockey,20,National Women's Hockey League / PHF,2021,unlinked,0,,0,,,,False
+Baseball,1,MLB,2015,dated_fixtures,2466,MLB (retrosheet) 2466,0,,,,False
+Baseball,1,MLB,2016,dated_fixtures,2464,MLB (retrosheet) 2464,0,,,,False
+Baseball,1,MLB,2017,dated_fixtures,2469,MLB (retrosheet) 2469,0,,,,False
+Baseball,1,MLB,2018,dated_fixtures,2465,MLB (retrosheet) 2465,0,,,,False
+Baseball,1,MLB,2019,dated_fixtures,2467,MLB (retrosheet) 2467,0,,,,False
+Baseball,1,MLB,2020,dated_fixtures,951,MLB (retrosheet) 951,0,,,,False
+Baseball,1,MLB,2021,dated_fixtures,2467,MLB (retrosheet) 2467,0,,,,False
+Baseball,2,NPB,2015,unlinked,0,,0,,,,False
+Baseball,2,NPB,2016,unlinked,0,,0,,,,False
+Baseball,2,NPB,2017,unlinked,0,,0,,,,False
+Baseball,2,NPB,2018,unlinked,0,,0,,,,False
+Baseball,2,NPB,2019,unlinked,0,,0,,,,False
+Baseball,2,NPB,2020,unlinked,0,,0,,,,False
+Baseball,2,NPB,2021,dated_fixtures,876,NPB (baseball) 876,0,,,,False
+Baseball,3,KBO,2015,unlinked,0,,0,,,,False
+Baseball,3,KBO,2016,unlinked,0,,0,,,,False
+Baseball,3,KBO,2017,unlinked,0,,0,,,,False
+Baseball,3,KBO,2018,unlinked,0,,0,,,,False
+Baseball,3,KBO,2019,unlinked,0,,0,,,,False
+Baseball,3,KBO,2020,unlinked,0,,0,,,,False
+Baseball,3,KBO,2021,dated_fixtures,11,KBO (baseball) 11,0,,,,False
+Baseball,4,World Baseball Classic,2015,alternate_only,0,,0,Arizona Fall League,90.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,4,World Baseball Classic,2016,alternate_only,0,,0,Arizona Fall League,97.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,4,World Baseball Classic,2017,unlinked,0,,0,,,,False
+Baseball,4,World Baseball Classic,2018,alternate_only,0,,0,Arizona Fall League,92.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,4,World Baseball Classic,2019,alternate_only,0,,0,Arizona Fall League,93.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,4,World Baseball Classic,2020,alternate_only,0,,0,American Association,183.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,4,World Baseball Classic,2021,alternate_only,0,,0,Arizona Fall League,92.0,World Baseball Classic: NO_FINALS_EDITION,False
+Baseball,5,MiLB / Triple-A,2015,dated_fixtures,1163,International League (mlb_schedule) 1021 | Pacific Coast League (mlb_schedule) 1163,0,,,,False
+Baseball,5,MiLB / Triple-A,2016,dated_fixtures,1152,International League (mlb_schedule) 1016 | Pacific Coast League (mlb_schedule) 1152,0,,,,False
+Baseball,5,MiLB / Triple-A,2017,dated_fixtures,1137,International League (mlb_schedule) 1004 | Pacific Coast League (mlb_schedule) 1137,0,,,,False
+Baseball,5,MiLB / Triple-A,2018,dated_fixtures,1128,International League (mlb_schedule) 987 | Pacific Coast League (mlb_schedule) 1128,0,,,,False
+Baseball,5,MiLB / Triple-A,2019,dated_fixtures,1129,International League (mlb_schedule) 990 | Pacific Coast League (mlb_schedule) 1129,0,,,,False
+Baseball,5,MiLB / Triple-A,2020,unlinked,0,,0,,,,False
+Baseball,5,MiLB / Triple-A,2021,dated_fixtures,1283,Triple-A East (mlb_schedule) 1283 | Triple-A West (mlb_schedule) 642,0,,,,False
+Baseball,6,CPBL,2015,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2016,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2017,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2018,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2019,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2020,unlinked,0,,0,,,,False
+Baseball,6,CPBL,2021,dated_fixtures,4,CPBL (baseball) 4,0,,,,False
+Baseball,7,LMB,2015,dated_fixtures,940,Mexican League (mlb_schedule) 940,0,,,,False
+Baseball,7,LMB,2016,dated_fixtures,929,Mexican League (mlb_schedule) 929,0,,,,False
+Baseball,7,LMB,2017,dated_fixtures,897,Mexican League (mlb_schedule) 897,0,,,,False
+Baseball,7,LMB,2018,dated_fixtures,982,Mexican League (mlb_schedule) 982,0,,,,False
+Baseball,7,LMB,2019,dated_fixtures,989,Mexican League (mlb_schedule) 989,0,,,,False
+Baseball,7,LMB,2020,unlinked,0,,0,,,,False
+Baseball,7,LMB,2021,dated_fixtures,656,LMB (baseball) 2 | Mexican League (mlb_schedule) 656,0,,,,False
+Baseball,8,LIDOM,2015,dated_fixtures,192,Liga de Beisbol Dominicano (mlb_schedule) 192,0,,,,False
+Baseball,8,LIDOM,2016,dated_fixtures,191,Liga de Beisbol Dominicano (mlb_schedule) 191,0,,,,False
+Baseball,8,LIDOM,2017,dated_fixtures,195,Liga de Beisbol Dominicano (mlb_schedule) 195,0,,,,False
+Baseball,8,LIDOM,2018,dated_fixtures,202,Liga de Beisbol Dominicano (mlb_schedule) 202,0,,,,False
+Baseball,8,LIDOM,2019,dated_fixtures,191,Liga de Beisbol Dominicano (mlb_schedule) 191,0,,,,False
+Baseball,8,LIDOM,2020,dated_fixtures,126,Liga de Beisbol Dominicano (mlb_schedule) 126,0,,,,False
+Baseball,8,LIDOM,2021,dated_fixtures,150,Liga de Beisbol Dominicano (mlb_schedule) 150,0,,,,False
+Baseball,9,Premier12,2015,unlinked,0,,0,,,,False
+Baseball,9,Premier12,2016,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False
+Baseball,9,Premier12,2017,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False
+Baseball,9,Premier12,2018,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False
+Baseball,9,Premier12,2019,unlinked,0,,0,,,,False
+Baseball,9,Premier12,2020,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False
+Baseball,9,Premier12,2021,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False
+Baseball,10,ABL / NCAA Division I,2015,dated_fixtures,172,Australian Baseball League (mlb_schedule) 172,0,,,,False
+Baseball,10,ABL / NCAA Division I,2016,dated_fixtures,122,Australian Baseball League (mlb_schedule) 122,0,,,,False
+Baseball,10,ABL / NCAA Division I,2017,dated_fixtures,123,Australian Baseball League (mlb_schedule) 123,0,,,,False
+Baseball,10,ABL / NCAA Division I,2018,dated_fixtures,171,Australian Baseball League (mlb_schedule) 171,0,,,,False
+Baseball,10,ABL / NCAA Division I,2019,dated_fixtures,154,Australian Baseball League (mlb_schedule) 154,0,,,,False
+Baseball,10,ABL / NCAA Division I,2020,dated_fixtures,74,Australian Baseball League (mlb_schedule) 74,0,,,,False
+Baseball,10,ABL / NCAA Division I,2021,dated_fixtures,68,Australian Baseball League (mlb_schedule) 68,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2015,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2016,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2017,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2018,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2019,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2020,unlinked,0,,0,,,,False
+Baseball,11,Tokyo Olympic baseball,2021,dated_fixtures,16,Olympic baseball (prior archive) 16,0,,,,False
+Baseball,12,Caribbean Series,2015,dated_fixtures,7,Caribbean Series (mlb_schedule) 7,0,,,,False
+Baseball,12,Caribbean Series,2016,dated_fixtures,7,Caribbean Series (mlb_schedule) 7,0,,,,False
+Baseball,12,Caribbean Series,2017,dated_fixtures,7,Caribbean Series (mlb_schedule) 7,0,,,,False
+Baseball,12,Caribbean Series,2018,dated_fixtures,9,Caribbean Series (mlb_schedule) 9,0,,,,False
+Baseball,12,Caribbean Series,2019,dated_fixtures,9,Caribbean Series (mlb_schedule) 9,0,,,,False
+Baseball,12,Caribbean Series,2020,dated_fixtures,12,Caribbean Series (mlb_schedule) 12,0,,,,False
+Baseball,12,Caribbean Series,2021,dated_fixtures,12,Caribbean Series (baseball) 1 | Caribbean Series (mlb_schedule) 12,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2015,dated_fixtures,301,Liga Venezuela Beisbol Profesional (mlb_schedule) 301,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2016,dated_fixtures,292,Liga Venezuela Beisbol Profesional (mlb_schedule) 292,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2017,dated_fixtures,286,Liga Venezuela Beisbol Profesional (mlb_schedule) 286,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2018,dated_fixtures,282,Liga Venezuela Beisbol Profesional (mlb_schedule) 282,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2019,dated_fixtures,203,Liga Venezuela Beisbol Profesional (mlb_schedule) 203,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2020,dated_fixtures,153,Liga Venezuela Beisbol Profesional (mlb_schedule) 153,0,,,,False
+Baseball,13,Venezuelan Professional Baseball League,2021,dated_fixtures,264,Liga Venezuela Beisbol Profesional (mlb_schedule) 264,0,,,,False
+Baseball,14,Mexican Pacific League,2015,dated_fixtures,307,Liga Mexicana del Pacifico (mlb_schedule) 307,0,,,,False
+Baseball,14,Mexican Pacific League,2016,dated_fixtures,307,Liga Mexicana del Pacifico (mlb_schedule) 307,0,,,,False
+Baseball,14,Mexican Pacific League,2017,dated_fixtures,310,Liga Mexicana del Pacifico (mlb_schedule) 310,0,,,,False
+Baseball,14,Mexican Pacific League,2018,dated_fixtures,306,Liga Mexicana del Pacifico (mlb_schedule) 306,0,,,,False
+Baseball,14,Mexican Pacific League,2019,dated_fixtures,371,Liga Mexicana del Pacifico (mlb_schedule) 371,0,,,,False
+Baseball,14,Mexican Pacific League,2020,dated_fixtures,332,Liga Mexicana del Pacifico (mlb_schedule) 332,0,,,,False
+Baseball,14,Mexican Pacific League,2021,dated_fixtures,401,Liga Mexicana del Pacifico (mlb_schedule) 401,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2015,dated_fixtures,115,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 115,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2016,dated_fixtures,125,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 125,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2017,dated_fixtures,19,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 19,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2018,dated_fixtures,111,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 111,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2019,dated_fixtures,100,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 100,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2020,dated_fixtures,51,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 51,0,,,,False
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,2021,dated_fixtures,87,Liga de Beisbol Profesional Roberto Clemente (mlb_schedule) 87,0,,,,False
+Baseball,16,Cuban National Series,2015,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2016,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2017,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2018,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2019,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2020,unlinked,0,,0,,,,False
+Baseball,16,Cuban National Series,2021,unlinked,0,,0,,,,False
+Baseball,17,MiLB Double-A,2015,dated_fixtures,861,Eastern League (mlb_schedule) 861 | Southern League (mlb_schedule) 702 | Texas League (mlb_schedule) 569,0,,,,False
+Baseball,17,MiLB Double-A,2016,dated_fixtures,858,Eastern League (mlb_schedule) 858 | Southern League (mlb_schedule) 708 | Texas League (mlb_schedule) 572,0,,,,False
+Baseball,17,MiLB Double-A,2017,dated_fixtures,849,Eastern League (mlb_schedule) 849 | Southern League (mlb_schedule) 703 | Texas League (mlb_schedule) 574,0,,,,False
+Baseball,17,MiLB Double-A,2018,dated_fixtures,843,Eastern League (mlb_schedule) 843 | Southern League (mlb_schedule) 704 | Texas League (mlb_schedule) 570,0,,,,False
+Baseball,17,MiLB Double-A,2019,dated_fixtures,847,Eastern League (mlb_schedule) 847 | Southern League (mlb_schedule) 702 | Texas League (mlb_schedule) 571,0,,,,False
+Baseball,17,MiLB Double-A,2020,unlinked,0,,0,,,,False
+Baseball,17,MiLB Double-A,2021,dated_fixtures,695,Double-A Central (mlb_schedule) 601 | Double-A Northeast (mlb_schedule) 695 | Double-A South (mlb_schedule) 456,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2015,dated_fixtures,1127,California League (mlb_schedule) 719 | Carolina League (mlb_schedule) 564 | Florida State League (mlb_schedule) 834 | Midwest League (mlb_schedule) 1127 | South Atlantic League (mlb_schedule) 982,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2016,dated_fixtures,1137,California League (mlb_schedule) 716 | Carolina League (mlb_schedule) 566 | Florida State League (mlb_schedule) 827 | Midwest League (mlb_schedule) 1137 | South Atlantic League (mlb_schedule) 985,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2017,dated_fixtures,1128,California League (mlb_schedule) 571 | Carolina League (mlb_schedule) 702 | Florida State League (mlb_schedule) 813 | Midwest League (mlb_schedule) 1128 | South Atlantic League (mlb_schedule) 977,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2018,dated_fixtures,1124,California League (mlb_schedule) 573 | Carolina League (mlb_schedule) 701 | Florida State League (mlb_schedule) 815 | Midwest League (mlb_schedule) 1124 | South Atlantic League (mlb_schedule) 962,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2019,dated_fixtures,1128,California League (mlb_schedule) 565 | Carolina League (mlb_schedule) 701 | Florida State League (mlb_schedule) 807 | Midwest League (mlb_schedule) 1128 | South Atlantic League (mlb_schedule) 976,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2020,unlinked,0,,0,,,,False
+Baseball,18,MiLB High-A / Low-A,2021,dated_fixtures,724,High-A Central (mlb_schedule) 723 | High-A East (mlb_schedule) 712 | High-A West (mlb_schedule) 351 | Low-A East (mlb_schedule) 724 | Low-A Southeast (mlb_schedule) 589 | Low-A West (mlb_schedule) 475,0,,,,False
+Baseball,19,Atlantic League,2015,dated_fixtures,558,Atlantic League (mlb_schedule) 558,0,,,,False
+Baseball,19,Atlantic League,2016,dated_fixtures,561,Atlantic League (mlb_schedule) 561,0,,,,False
+Baseball,19,Atlantic League,2017,dated_fixtures,560,Atlantic League (mlb_schedule) 560,0,,,,False
+Baseball,19,Atlantic League,2018,dated_fixtures,505,Atlantic League (mlb_schedule) 505,0,,,,False
+Baseball,19,Atlantic League,2019,dated_fixtures,571,Atlantic League (mlb_schedule) 571,0,,,,False
+Baseball,19,Atlantic League,2020,unlinked,0,,0,,,,False
+Baseball,19,Atlantic League,2021,dated_fixtures,489,Atlantic League (mlb_schedule) 489,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2015,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2016,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2017,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2018,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2019,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2020,unlinked,0,,0,,,,False
+Baseball,20,Nicaraguan Professional Baseball League,2021,unlinked,0,,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2015,dated_fixtures,45,Men's T20I (cricsheet) 45,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2016,dated_fixtures,82,Men's T20I (cricsheet) 82,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2017,dated_fixtures,53,Men's T20I (cricsheet) 53,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2018,dated_fixtures,74,Men's T20I (cricsheet) 74,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2019,dated_fixtures,206,Men's T20I (cricsheet) 206,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2020,dated_fixtures,72,Men's T20I (cricsheet) 72,0,,,,False
+Cricket,1,Men's T20 World Cup and T20Is,2021,dated_fixtures,289,Men's T20I (cricsheet) 289,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2015,dated_fixtures,127,Men's ODI (cricsheet) 127,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2016,dated_fixtures,85,Men's ODI (cricsheet) 85,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2017,dated_fixtures,107,Men's ODI (cricsheet) 107,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2018,dated_fixtures,105,Men's ODI (cricsheet) 105,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2019,dated_fixtures,127,Men's ODI (cricsheet) 127,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2020,dated_fixtures,44,Men's ODI (cricsheet) 44,0,,,,False
+Cricket,2,Men's ODI World Cup and ODIs,2021,dated_fixtures,65,Men's ODI (cricsheet) 65,0,,,,False
+Cricket,3,World Test Championship and Tests,2015,dated_fixtures,43,Men's Test (cricsheet) 43,0,,,,False
+Cricket,3,World Test Championship and Tests,2016,dated_fixtures,47,Men's Test (cricsheet) 47,0,,,,False
+Cricket,3,World Test Championship and Tests,2017,dated_fixtures,47,Men's Test (cricsheet) 47,0,,,,False
+Cricket,3,World Test Championship and Tests,2018,dated_fixtures,47,Men's Test (cricsheet) 47,0,,,,False
+Cricket,3,World Test Championship and Tests,2019,dated_fixtures,36,Men's Test (cricsheet) 36,0,,,,False
+Cricket,3,World Test Championship and Tests,2020,dated_fixtures,22,Men's Test (cricsheet) 22,0,,,,False
+Cricket,3,World Test Championship and Tests,2021,dated_fixtures,42,Men's Test (cricsheet) 42,0,,,,False
+Cricket,4,IPL,2015,dated_fixtures,59,IPL (cricsheet) 59,0,,,,False
+Cricket,4,IPL,2016,dated_fixtures,60,IPL (cricsheet) 60,0,,,,False
+Cricket,4,IPL,2017,dated_fixtures,59,IPL (cricsheet) 59,0,,,,False
+Cricket,4,IPL,2018,dated_fixtures,60,IPL (cricsheet) 60,0,,,,False
+Cricket,4,IPL,2019,dated_fixtures,60,IPL (cricsheet) 60,0,,,,False
+Cricket,4,IPL,2020,dated_fixtures,60,IPL (cricsheet) 60,0,,,,False
+Cricket,4,IPL,2021,dated_fixtures,60,IPL (cricsheet) 60,0,,,,False
+Cricket,5,BBL,2015,dated_fixtures,34,BBL (cricsheet) 34,0,,,,False
+Cricket,5,BBL,2016,dated_fixtures,31,BBL (cricsheet) 31,0,,,,False
+Cricket,5,BBL,2017,dated_fixtures,36,BBL (cricsheet) 36,0,,,,False
+Cricket,5,BBL,2018,dated_fixtures,45,BBL (cricsheet) 45,0,,,,False
+Cricket,5,BBL,2019,dated_fixtures,62,BBL (cricsheet) 62,0,,,,False
+Cricket,5,BBL,2020,dated_fixtures,65,BBL (cricsheet) 65,0,,,,False
+Cricket,5,BBL,2021,dated_fixtures,67,BBL (cricsheet) 67,0,,,,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2015,dated_fixtures,18,WBBL (cricsheet) 6 | Women's ODI (cricsheet) 11 | Women's T20I (cricsheet) 18,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2016,dated_fixtures,36,WBBL (cricsheet) 19 | Women's ODI (cricsheet) 27 | Women's T20I (cricsheet) 36,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2017,dated_fixtures,62,WBBL (cricsheet) 46 | Women's ODI (cricsheet) 62 | Women's T20I (cricsheet) 10,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2018,dated_fixtures,113,WBBL (cricsheet) 66 | Women's ODI (cricsheet) 31 | Women's T20I (cricsheet) 113,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2019,dated_fixtures,141,WBBL (cricsheet) 73 | Women's ODI (cricsheet) 40 | Women's T20I (cricsheet) 141,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2020,dated_fixtures,54,WBBL (cricsheet) 54 | Women's ODI (cricsheet) 6 | Women's T20I (cricsheet) 49,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,6,WBBL / Women's T20I / ODI / WPL,2021,dated_fixtures,101,WBBL (cricsheet) 55 | Women's ODI (cricsheet) 45 | Women's T20I (cricsheet) 101,0,,,Women's Premier League: PRE_LAUNCH,False
+Cricket,7,PSL,2015,unlinked,0,,0,,,,False
+Cricket,7,PSL,2016,dated_fixtures,23,PSL (cricsheet) 23,0,,,,False
+Cricket,7,PSL,2017,dated_fixtures,24,PSL (cricsheet) 24,0,,,,False
+Cricket,7,PSL,2018,dated_fixtures,33,PSL (cricsheet) 33,0,,,,False
+Cricket,7,PSL,2019,dated_fixtures,34,PSL (cricsheet) 34,0,,,,False
+Cricket,7,PSL,2020,dated_fixtures,32,PSL (cricsheet) 32,0,,,,False
+Cricket,7,PSL,2021,dated_fixtures,34,PSL (cricsheet) 34,0,,,,False
+Cricket,8,SA20,2015,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2016,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2017,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2018,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2019,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2020,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,8,SA20,2021,unlinked,0,,0,,,SA20: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2015,dated_fixtures,124,T20 Blast (cricsheet) 124,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2016,dated_fixtures,121,T20 Blast (cricsheet) 121,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2017,dated_fixtures,121,T20 Blast (cricsheet) 121,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2018,dated_fixtures,126,T20 Blast (cricsheet) 126,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2019,dated_fixtures,112,T20 Blast (cricsheet) 112,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2020,dated_fixtures,89,T20 Blast (cricsheet) 89,0,,,The Hundred: PRE_LAUNCH,False
+Cricket,9,T20 Blast / The Hundred,2021,dated_fixtures,120,T20 Blast (cricsheet) 120 | The Hundred Men (cricsheet) 32 | The Hundred Women (cricsheet) 32,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2015,dated_fixtures,32,BPL (cricsheet) 31 | CPL (cricsheet) 32,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2016,dated_fixtures,45,BPL (cricsheet) 45 | CPL (cricsheet) 29,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2017,dated_fixtures,44,BPL (cricsheet) 44 | CPL (cricsheet) 34,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2018,dated_fixtures,33,CPL (cricsheet) 33,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2019,dated_fixtures,73,BPL (cricsheet) 73 | CPL (cricsheet) 34,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2020,dated_fixtures,33,BPL (cricsheet) 18 | CPL (cricsheet) 33 | LPL (cricsheet) 23,0,,,,False
+Cricket,10,CPL / BPL / ILT20 / MLC / LPL,2021,dated_fixtures,33,CPL (cricsheet) 33 | LPL (cricsheet) 24,0,,,,False
+Cricket,11,Sheffield Shield,2015,unlinked,0,,0,,,,False
+Cricket,11,Sheffield Shield,2016,unlinked,0,,0,,,,False
+Cricket,11,Sheffield Shield,2017,dated_fixtures,5,Sheffield Shield (cricsheet) 5,0,,,,False
+Cricket,11,Sheffield Shield,2018,dated_fixtures,12,Sheffield Shield (cricsheet) 12,0,,,,False
+Cricket,11,Sheffield Shield,2019,dated_fixtures,19,Sheffield Shield (cricsheet) 19,0,,,,False
+Cricket,11,Sheffield Shield,2020,dated_fixtures,18,Sheffield Shield (cricsheet) 18,0,,,,False
+Cricket,11,Sheffield Shield,2021,dated_fixtures,21,Sheffield Shield (cricsheet) 21,0,,,,False
+Cricket,12,County Championship,2015,dated_fixtures,135,County Championship (cricsheet) 135,0,,,,False
+Cricket,12,County Championship,2016,dated_fixtures,134,County Championship (cricsheet) 134,0,,,,False
+Cricket,12,County Championship,2017,dated_fixtures,112,County Championship (cricsheet) 112,0,,,,False
+Cricket,12,County Championship,2018,dated_fixtures,111,County Championship (cricsheet) 111,0,,,,False
+Cricket,12,County Championship,2019,dated_fixtures,114,County Championship (cricsheet) 114,0,,,,False
+Cricket,12,County Championship,2020,unlinked,0,,0,,,,False
+Cricket,12,County Championship,2021,dated_fixtures,123,County Championship (cricsheet) 123,0,,,,False
+Cricket,13,England One-Day Cup,2015,dated_fixtures,71,England One-Day Cup (cricsheet) 71,0,,,,False
+Cricket,13,England One-Day Cup,2016,dated_fixtures,76,England One-Day Cup (cricsheet) 76,0,,,,False
+Cricket,13,England One-Day Cup,2017,dated_fixtures,74,England One-Day Cup (cricsheet) 74,0,,,,False
+Cricket,13,England One-Day Cup,2018,dated_fixtures,72,England One-Day Cup (cricsheet) 72,0,,,,False
+Cricket,13,England One-Day Cup,2019,dated_fixtures,73,England One-Day Cup (cricsheet) 73,0,,,,False
+Cricket,13,England One-Day Cup,2020,unlinked,0,,0,,,,False
+Cricket,13,England One-Day Cup,2021,dated_fixtures,72,England One-Day Cup (cricsheet) 72,0,,,,False
+Cricket,14,Australia One-Day Cup,2015,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2016,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2017,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2018,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2019,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2020,unlinked,0,,0,,,,False
+Cricket,14,Australia One-Day Cup,2021,dated_fixtures,23,Australia One-Day Cup (cricsheet) 23,0,,,,False
+Cricket,15,Men's Super Smash,2015,unlinked,0,,0,,,,False
+Cricket,15,Men's Super Smash,2016,unlinked,0,,0,,,,False
+Cricket,15,Men's Super Smash,2017,dated_fixtures,13,Men's Super Smash (cricsheet) 13,0,,,,False
+Cricket,15,Men's Super Smash,2018,dated_fixtures,19,Men's Super Smash (cricsheet) 19,0,,,,False
+Cricket,15,Men's Super Smash,2019,dated_fixtures,38,Men's Super Smash (cricsheet) 38,0,,,,False
+Cricket,15,Men's Super Smash,2020,dated_fixtures,22,Men's Super Smash (cricsheet) 22,0,,,,False
+Cricket,15,Men's Super Smash,2021,dated_fixtures,44,Men's Super Smash (cricsheet) 44,0,,,,False
+Cricket,16,Women's Super Smash,2015,unlinked,0,,0,,,,False
+Cricket,16,Women's Super Smash,2016,unlinked,0,,0,,,,False
+Cricket,16,Women's Super Smash,2017,unlinked,0,,0,,,,False
+Cricket,16,Women's Super Smash,2018,unlinked,0,,0,,,,False
+Cricket,16,Women's Super Smash,2019,unlinked,0,,0,,,,False
+Cricket,16,Women's Super Smash,2020,dated_fixtures,18,Women's Super Smash (cricsheet) 18,0,,,,False
+Cricket,16,Women's Super Smash,2021,dated_fixtures,44,Women's Super Smash (cricsheet) 44,0,,,,False
+Cricket,17,CSA T20 Challenge,2015,dated_fixtures,24,CSA T20 Challenge (cricsheet) 24,0,,,,False
+Cricket,17,CSA T20 Challenge,2016,dated_fixtures,27,CSA T20 Challenge (cricsheet) 27,0,,,,False
+Cricket,17,CSA T20 Challenge,2017,dated_fixtures,25,CSA T20 Challenge (cricsheet) 25,0,,,,False
+Cricket,17,CSA T20 Challenge,2018,unlinked,0,,0,,,,False
+Cricket,17,CSA T20 Challenge,2019,dated_fixtures,22,CSA T20 Challenge (cricsheet) 22,0,,,,False
+Cricket,17,CSA T20 Challenge,2020,unlinked,0,,0,,,,False
+Cricket,17,CSA T20 Challenge,2021,dated_fixtures,16,CSA T20 Challenge (cricsheet) 16,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2015,unlinked,0,,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2016,dated_fixtures,83,Syed Mushtaq Ali Trophy (cricsheet) 83,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2017,unlinked,0,,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2018,dated_fixtures,79,Syed Mushtaq Ali Trophy (cricsheet) 79,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2019,dated_fixtures,261,Syed Mushtaq Ali Trophy (cricsheet) 261,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2020,unlinked,0,,0,,,,False
+Cricket,18,Syed Mushtaq Ali Trophy,2021,dated_fixtures,181,Syed Mushtaq Ali Trophy (cricsheet) 181,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2015,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2016,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2017,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2018,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2019,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2020,unlinked,0,,0,,,,False
+Cricket,19,Charlotte Edwards Cup,2021,dated_fixtures,26,Charlotte Edwards Cup (cricsheet) 26,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2015,unlinked,0,,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2016,unlinked,0,,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2017,unlinked,0,,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2018,unlinked,0,,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2019,unlinked,0,,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2020,dated_fixtures,23,Rachael Heyhoe Flint Trophy (cricsheet) 23,0,,,,False
+Cricket,20,Rachael Heyhoe Flint Trophy,2021,dated_fixtures,30,Rachael Heyhoe Flint Trophy (cricsheet) 30,0,,,,False
+Tennis,1,Australian Open,2015,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2016,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2017,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2018,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2019,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2020,draw_only,0,,254,,,,False
+Tennis,1,Australian Open,2021,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2015,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2016,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2017,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2018,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2019,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2020,draw_only,0,,254,,,,False
+Tennis,2,Roland-Garros,2021,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2015,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2016,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2017,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2018,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2019,draw_only,0,,254,,,,False
+Tennis,3,Wimbledon,2020,unlinked,0,,0,,,,False
+Tennis,3,Wimbledon,2021,draw_only,0,,254,,,,False
+Tennis,4,US Open,2015,draw_only,0,,254,,,,False
+Tennis,4,US Open,2016,draw_only,0,,254,,,,False
+Tennis,4,US Open,2017,draw_only,0,,254,,,,False
+Tennis,4,US Open,2018,draw_only,0,,254,,,,False
+Tennis,4,US Open,2019,draw_only,0,,254,,,,False
+Tennis,4,US Open,2020,draw_only,0,,254,,,,False
+Tennis,4,US Open,2021,draw_only,0,,254,,,,False
+Tennis,5,ATP Finals / WTA Finals,2015,draw_only,0,,30,,,,False
+Tennis,5,ATP Finals / WTA Finals,2016,draw_only,0,,30,,,,False
+Tennis,5,ATP Finals / WTA Finals,2017,draw_only,0,,30,,,,False
+Tennis,5,ATP Finals / WTA Finals,2018,draw_only,0,,30,,,,False
+Tennis,5,ATP Finals / WTA Finals,2019,draw_only,0,,30,,,,False
+Tennis,5,ATP Finals / WTA Finals,2020,draw_only,0,,15,,,,False
+Tennis,5,ATP Finals / WTA Finals,2021,draw_only,0,,30,,,,False
+Tennis,6,ATP Masters 1000,2015,draw_only,0,,567,,,,False
+Tennis,6,ATP Masters 1000,2016,draw_only,0,,567,,,,False
+Tennis,6,ATP Masters 1000,2017,draw_only,0,,567,,,,False
+Tennis,6,ATP Masters 1000,2018,draw_only,0,,567,,,,False
+Tennis,6,ATP Masters 1000,2019,draw_only,0,,567,,,,False
+Tennis,6,ATP Masters 1000,2020,draw_only,0,,164,,,,False
+Tennis,6,ATP Masters 1000,2021,draw_only,0,,513,,,,False
+Tennis,7,WTA 1000,2015,draw_only,0,,585,,,,False
+Tennis,7,WTA 1000,2016,draw_only,0,,579,,,,False
+Tennis,7,WTA 1000,2017,draw_only,0,,588,,,,False
+Tennis,7,WTA 1000,2018,draw_only,0,,588,,,,False
+Tennis,7,WTA 1000,2019,draw_only,0,,587,,,,False
+Tennis,7,WTA 1000,2020,draw_only,0,,165,,,,False
+Tennis,7,WTA 1000,2021,draw_only,0,,473,,,,False
+Tennis,8,ATP 500 / WTA 500,2015,draw_only,0,,856,,,,False
+Tennis,8,ATP 500 / WTA 500,2016,draw_only,0,,817,,,,False
+Tennis,8,ATP 500 / WTA 500,2017,draw_only,0,,732,,,,False
+Tennis,8,ATP 500 / WTA 500,2018,draw_only,0,,817,,,,False
+Tennis,8,ATP 500 / WTA 500,2019,draw_only,0,,769,,,,False
+Tennis,8,ATP 500 / WTA 500,2020,draw_only,0,,358,,,,False
+Tennis,8,ATP 500 / WTA 500,2021,draw_only,0,,871,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2015,draw_only,0,,444,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2016,draw_only,0,,586,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2017,draw_only,0,,578,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2018,draw_only,0,,552,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2019,draw_only,0,,412,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2020,draw_only,0,,303,,,,False
+Tennis,9,Davis Cup / Billie Jean King Cup / United Cup,2021,draw_only,0,,188,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2015,draw_only,0,,6701,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2016,draw_only,0,,7084,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2017,draw_only,0,,6711,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2018,draw_only,0,,6754,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2019,draw_only,0,,5372,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2020,draw_only,0,,3072,,,,False
+Tennis,10,ATP 250 / WTA 250 / ATP Challenger,2021,draw_only,0,,6371,,,,False
+Tennis,11,Tokyo Olympic tennis,2015,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False
+Tennis,11,Tokyo Olympic tennis,2016,unlinked,0,,0,Rio Olympic tennis,,Tokyo Olympic tennis: ACTIVE_PREVIOUS_EDITION,False
+Tennis,11,Tokyo Olympic tennis,2017,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False
+Tennis,11,Tokyo Olympic tennis,2018,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False
+Tennis,11,Tokyo Olympic tennis,2019,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False
+Tennis,11,Tokyo Olympic tennis,2020,unlinked,0,,0,,,Tokyo Olympic tennis: POSTPONED,False
+Tennis,11,Tokyo Olympic tennis,2021,dated_fixtures,208,Tokyo Olympic tennis (tokyo2020_book) 208,128,,,,False
+Tennis,12,ATP Cup,2015,unlinked,0,,0,,,,False
+Tennis,12,ATP Cup,2016,unlinked,0,,0,,,,False
+Tennis,12,ATP Cup,2017,unlinked,0,,0,,,,False
+Tennis,12,ATP Cup,2018,unlinked,0,,0,,,,False
+Tennis,12,ATP Cup,2019,unlinked,0,,0,,,,False
+Tennis,12,ATP Cup,2020,draw_only,0,,86,,,,False
+Tennis,12,ATP Cup,2021,dated_fixtures,45,atp_cup (prior archive) 45,30,,,,False
+Tennis,13,Laver Cup,2015,unlinked,0,,0,,,,False
+Tennis,13,Laver Cup,2016,unlinked,0,,0,,,,False
+Tennis,13,Laver Cup,2017,draw_only,0,,9,,,,False
+Tennis,13,Laver Cup,2018,draw_only,0,,8,,,,False
+Tennis,13,Laver Cup,2019,draw_only,0,,9,,,,False
+Tennis,13,Laver Cup,2020,unlinked,0,,0,,,,False
+Tennis,13,Laver Cup,2021,dated_fixtures,12,laver_cup (prior archive) 12,6,,,,False
+Tennis,14,Next Gen ATP Finals,2015,unlinked,0,,0,,,,False
+Tennis,14,Next Gen ATP Finals,2016,unlinked,0,,0,,,,False
+Tennis,14,Next Gen ATP Finals,2017,draw_only,0,,16,,,,False
+Tennis,14,Next Gen ATP Finals,2018,draw_only,0,,16,,,,False
+Tennis,14,Next Gen ATP Finals,2019,draw_only,0,,15,,,,False
+Tennis,14,Next Gen ATP Finals,2020,unlinked,0,,0,,,,False
+Tennis,14,Next Gen ATP Finals,2021,dated_fixtures,15,next_gen (prior archive) 15,15,,,,False
+Tennis,15,WTA 125,2015,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2016,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2017,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2018,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2019,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2020,unlinked,0,,0,,,,False
+Tennis,15,WTA 125,2021,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2015,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2016,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2017,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2018,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2019,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2020,unlinked,0,,0,,,,False
+Tennis,16,Grand Slam men's and women's doubles,2021,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2015,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2016,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2017,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2018,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2019,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2020,unlinked,0,,0,,,,False
+Tennis,17,ITF Women's World Tennis Tour W100,2021,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2015,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2016,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2017,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2018,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2019,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2020,unlinked,0,,0,,,,False
+Tennis,18,ITF Women's World Tennis Tour W60,2021,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2015,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2016,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2017,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2018,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2019,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2020,unlinked,0,,0,,,,False
+Tennis,19,ITF Men's World Tennis Tour M25,2021,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2015,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2016,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2017,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2018,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2019,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2020,unlinked,0,,0,,,,False
+Tennis,20,ITF Men's World Tennis Tour M15,2021,unlinked,0,,0,,,,False
+American football,1,NFL,2015,dated_fixtures,251,NFL (nflverse) 251,0,,,,False
+American football,1,NFL,2016,dated_fixtures,267,NFL (nflverse) 267,0,,,,False
+American football,1,NFL,2017,dated_fixtures,283,NFL (nflverse) 283,0,,,,False
+American football,1,NFL,2018,dated_fixtures,267,NFL (nflverse) 267,0,,,,False
+American football,1,NFL,2019,dated_fixtures,267,NFL (nflverse) 267,0,,,,False
+American football,1,NFL,2020,dated_fixtures,251,NFL (nflverse) 251,0,,,,False
+American football,1,NFL,2021,dated_fixtures,269,NFL (nflverse) 269,0,,,,False
+American football,2,NCAA FBS,2015,dated_fixtures,829,fbs (espn_schedules) 829,0,,,,False
+American football,2,NCAA FBS,2016,dated_fixtures,832,fbs (espn_schedules) 832,0,,,,False
+American football,2,NCAA FBS,2017,dated_fixtures,834,fbs (espn_schedules) 834,0,,,,False
+American football,2,NCAA FBS,2018,dated_fixtures,844,fbs (espn_schedules) 844,0,,,,False
+American football,2,NCAA FBS,2019,dated_fixtures,848,fbs (espn_schedules) 848,0,,,,False
+American football,2,NCAA FBS,2020,dated_fixtures,542,fbs (espn_schedules) 542,0,,,,False
+American football,2,NCAA FBS,2021,dated_fixtures,848,fbs (espn_schedules) 848,0,,,,False
+American football,3,CFL,2015,unlinked,0,,0,,,,False
+American football,3,CFL,2016,unlinked,0,,0,,,,False
+American football,3,CFL,2017,unlinked,0,,0,,,,False
+American football,3,CFL,2018,unlinked,0,,0,,,,False
+American football,3,CFL,2019,unlinked,0,,0,,,,False
+American football,3,CFL,2020,unlinked,0,,0,,,,False
+American football,3,CFL,2021,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2015,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2016,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2017,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2018,dated_fixtures,1,fcs (espn_schedules) 1,0,,,,False
+American football,4,NCAA FCS,2019,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2020,unlinked,0,,0,,,,False
+American football,4,NCAA FCS,2021,dated_fixtures,1,fcs (espn_schedules) 1,0,,,,False
+American football,5,UFL,2015,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2016,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2017,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2018,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2019,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2020,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,5,UFL,2021,unlinked,0,,0,,,UFL: PRE_LAUNCH,False
+American football,6,ELF,2015,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2016,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2017,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2018,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2019,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2020,unlinked,0,,0,,,ELF: PRE_LAUNCH,False
+American football,6,ELF,2021,unlinked,0,,0,,,,False
+American football,7,GFL,2015,unlinked,0,,0,,,,False
+American football,7,GFL,2016,unlinked,0,,0,,,,False
+American football,7,GFL,2017,unlinked,0,,0,,,,False
+American football,7,GFL,2018,unlinked,0,,0,,,,False
+American football,7,GFL,2019,unlinked,0,,0,,,,False
+American football,7,GFL,2020,unlinked,0,,0,,,,False
+American football,7,GFL,2021,unlinked,0,,0,,,,False
+American football,8,X-League,2015,unlinked,0,,0,,,,False
+American football,8,X-League,2016,unlinked,0,,0,,,,False
+American football,8,X-League,2017,unlinked,0,,0,,,,False
+American football,8,X-League,2018,unlinked,0,,0,,,,False
+American football,8,X-League,2019,unlinked,0,,0,,,,False
+American football,8,X-League,2020,unlinked,0,,0,,,,False
+American football,8,X-League,2021,unlinked,0,,0,,,,False
+American football,9,LFA,2015,unlinked,0,,0,,,,False
+American football,9,LFA,2016,unlinked,0,,0,,,,False
+American football,9,LFA,2017,unlinked,0,,0,,,,False
+American football,9,LFA,2018,unlinked,0,,0,,,,False
+American football,9,LFA,2019,unlinked,0,,0,,,,False
+American football,9,LFA,2020,unlinked,0,,0,,,,False
+American football,9,LFA,2021,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2015,dated_fixtures,12,American Football/IFAF World Championship (prior archive) 12,0,,,,False
+American football,10,IFAF World Championship,2016,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2017,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2018,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2019,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2020,unlinked,0,,0,,,,False
+American football,10,IFAF World Championship,2021,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2015,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2016,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2017,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2018,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2019,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2020,unlinked,0,,0,,,,False
+American football,11,NCAA Division II,2021,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2015,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2016,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2017,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2018,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2019,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2020,unlinked,0,,0,,,,False
+American football,12,NCAA Division III,2021,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2015,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2016,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2017,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2018,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2019,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2020,unlinked,0,,0,,,,False
+American football,13,NAIA Football,2021,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2015,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2016,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2017,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2018,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2019,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2020,unlinked,0,,0,,,,False
+American football,14,NJCAA Football,2021,unlinked,0,,0,,,,False
+American football,15,The Spring League,2015,unlinked,0,,0,,,,False
+American football,15,The Spring League,2016,unlinked,0,,0,,,,False
+American football,15,The Spring League,2017,unlinked,0,,0,,,,False
+American football,15,The Spring League,2018,unlinked,0,,0,,,,False
+American football,15,The Spring League,2019,unlinked,0,,0,,,,False
+American football,15,The Spring League,2020,unlinked,0,,0,,,,False
+American football,15,The Spring League,2021,dated_fixtures,25,spring_league (prior archive) 25,0,,,,False
+American football,16,Italian Football League,2015,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2016,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2017,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2018,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2019,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2020,unlinked,0,,0,,,,False
+American football,16,Italian Football League,2021,dated_fixtures,29,italian_football (prior archive) 29,0,,,,False
+American football,17,Austrian Football League,2015,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2016,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2017,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2018,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2019,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2020,unlinked,0,,0,,,,False
+American football,17,Austrian Football League,2021,dated_fixtures,27,austrian_football (prior archive) 27,0,,,,False
+American football,18,French Division 1 Élite,2015,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2016,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2017,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2018,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2019,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2020,unlinked,0,,0,,,,False
+American football,18,French Division 1 Élite,2021,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2015,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2016,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2017,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2018,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2019,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2020,unlinked,0,,0,,,,False
+American football,19,BAFA National Leagues Premier Division,2021,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2015,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2016,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2017,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2018,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2019,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2020,unlinked,0,,0,,,,False
+American football,20,Fan Controlled Football,2021,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2015,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2016,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2017,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2018,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2019,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2020,unlinked,0,,0,,,,False
+Rugby union,1,Rugby World Cup,2021,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2015,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2016,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2017,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2018,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2019,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2020,unlinked,0,,0,,,,False
+Rugby union,2,Six Nations,2021,dated_fixtures,15,Six Nations (rugby_union) 15,0,,,,False
+Rugby union,3,The Rugby Championship,2015,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2016,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2017,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2018,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2019,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2020,unlinked,0,,0,,,,False
+Rugby union,3,The Rugby Championship,2021,dated_fixtures,12,The Rugby Championship (rugby_union) 12,0,,,,False
+Rugby union,4,Champions Cup,2015,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2016,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2017,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2018,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2019,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2020,unlinked,0,,0,,,,False
+Rugby union,4,Champions Cup,2021,dated_fixtures,24,Champions Cup (rugby_union) 24,0,,,,False
+Rugby union,5,Super Rugby,2015,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2016,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2017,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2018,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2019,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2020,unlinked,0,,0,,,,False
+Rugby union,5,Super Rugby,2021,dated_fixtures,43,Super Rugby (rugby_union) 43,0,,,,False
+Rugby union,6,Top 14,2015,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2016,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2017,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2018,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2019,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2020,unlinked,0,,0,,,,False
+Rugby union,6,Top 14,2021,unlinked,0,,0,,,,False
+Rugby union,7,URC,2015,unlinked,0,,0,,,,False
+Rugby union,7,URC,2016,unlinked,0,,0,,,,False
+Rugby union,7,URC,2017,unlinked,0,,0,,,,False
+Rugby union,7,URC,2018,unlinked,0,,0,,,,False
+Rugby union,7,URC,2019,unlinked,0,,0,,,,False
+Rugby union,7,URC,2020,unlinked,0,,0,,,,False
+Rugby union,7,URC,2021,dated_fixtures,49,United Rugby Championship (rugby_union) 49,0,,,,False
+Rugby union,8,Premiership,2015,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2016,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2017,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2018,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2019,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2020,unlinked,0,,0,,,,False
+Rugby union,8,Premiership,2021,dated_fixtures,66,Premiership (rugby_union) 66,0,,,,False
+Rugby union,9,Japan League One / predecessor,2015,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2016,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2017,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2018,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2019,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2020,unlinked,0,,0,,,,False
+Rugby union,9,Japan League One / predecessor,2021,dated_fixtures,73,Japan League One (rugby_union) 73,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2015,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2016,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2017,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2018,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2019,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2020,unlinked,0,,0,,,,False
+Rugby union,10,NPC / Currie Cup / Challenge Cup,2021,dated_fixtures,55,Challenge Cup (rugby_union) 12 | Currie Cup (rugby_union) 46 | NPC (rugby_union) 55,0,,,,False
+Rugby union,11,Pro D2,2015,unlinked,0,,0,,,,False
+Rugby union,11,Pro D2,2016,unlinked,0,,0,,,,False
+Rugby union,11,Pro D2,2017,unlinked,0,,0,,,,False
+Rugby union,11,Pro D2,2018,unlinked,0,,0,,,,False
+Rugby union,11,Pro D2,2019,unlinked,0,,0,,,,False
+Rugby union,11,Pro D2,2020,dated_fixtures,108,Pro D2 (prior archive) 108,0,,,,False
+Rugby union,11,Pro D2,2021,dated_fixtures,256,Pro D2 (prior archive) 256,0,,,,False
+Rugby union,12,RFU Championship,2015,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2016,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2017,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2018,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2019,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2020,unlinked,0,,0,,,,False
+Rugby union,12,RFU Championship,2021,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2015,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2016,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2017,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2018,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2019,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2020,unlinked,0,,0,,,,False
+Rugby union,13,Major League Rugby,2021,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2015,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2016,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2017,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2018,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2019,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2020,unlinked,0,,0,,,,False
+Rugby union,14,Súper Liga Americana de Rugby,2021,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2015,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2016,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2017,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2018,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2019,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2020,unlinked,0,,0,,,,False
+Rugby union,15,Women's Six Nations,2021,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2015,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2016,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2017,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2018,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2019,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2020,unlinked,0,,0,,,,False
+Rugby union,16,Premier 15s,2021,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2015,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2016,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2017,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2018,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2019,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2020,unlinked,0,,0,,,,False
+Rugby union,17,Rugby Europe Championship,2021,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2015,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2016,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2017,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2018,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2019,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2020,unlinked,0,,0,,,,False
+Rugby union,18,British and Irish Lions tour,2021,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2015,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2016,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2017,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2018,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2019,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2020,unlinked,0,,0,,,,False
+Rugby union,19,Italian Top10,2021,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2015,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2016,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2017,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2018,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2019,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2020,unlinked,0,,0,,,,False
+Rugby union,20,Russian Rugby Championship,2021,unlinked,0,,0,,,,False
+Rugby league,1,NRL,2015,dated_fixtures,201,NRL (rlp_early) 201,0,,,,False
+Rugby league,1,NRL,2016,dated_fixtures,201,NRL (rlp_early) 201,0,,,,False
+Rugby league,1,NRL,2017,dated_fixtures,201,NRL (rlp_early) 201,0,,,,False
+Rugby league,1,NRL,2018,dated_fixtures,201,NRL (rlp_early) 201,0,,,,False
+Rugby league,1,NRL,2019,dated_fixtures,201,NRL (rlp_early) 201,0,,,,False
+Rugby league,1,NRL,2020,dated_fixtures,169,NRL (rlp_early) 169,0,,,,False
+Rugby league,1,NRL,2021,dated_fixtures,201,NRL (rugby_league) 201,0,,,,False
+Rugby league,2,State of Origin,2015,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2016,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2017,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2018,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2019,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2020,unlinked,0,,0,,,,False
+Rugby league,2,State of Origin,2021,dated_fixtures,3,State of Origin (rugby_league) 3,0,,,,False
+Rugby league,3,Super League,2015,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2016,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2017,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2018,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2019,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2020,unlinked,0,,0,,,,False
+Rugby league,3,Super League,2021,dated_fixtures,138,Super League (rugby_league) 138,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2015,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2016,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2017,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2018,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2019,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2020,unlinked,0,,0,,,,False
+Rugby league,4,World Cup / Pacific Championships,2021,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2015,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2016,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2017,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2018,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2019,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2020,unlinked,0,,0,,,,False
+Rugby league,5,NRLW,2021,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2015,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2016,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2017,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2018,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2019,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2020,unlinked,0,,0,,,,False
+Rugby league,6,Challenge Cup,2021,dated_fixtures,27,Challenge Cup (rugby_league) 27,0,,,,False
+Rugby league,7,NSW Cup,2015,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2016,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2017,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2018,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2019,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2020,unlinked,0,,0,,,,False
+Rugby league,7,NSW Cup,2021,dated_fixtures,94,NSW Cup (rugby_league) 94,0,,,,False
+Rugby league,8,Queensland Cup,2015,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2016,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2017,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2018,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2019,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2020,unlinked,0,,0,,,,False
+Rugby league,8,Queensland Cup,2021,dated_fixtures,128,Queensland Cup (rugby_league) 128,0,,,,False
+Rugby league,9,RFL Championship,2015,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2016,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2017,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2018,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2019,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2020,unlinked,0,,0,,,,False
+Rugby league,9,RFL Championship,2021,dated_fixtures,146,Championship (rugby_league) 146,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2015,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2016,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2017,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2018,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2019,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2020,unlinked,0,,0,,,,False
+Rugby league,10,Elite 1 / Super XIII,2021,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2015,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2016,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2017,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2018,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2019,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2020,unlinked,0,,0,,,,False
+Rugby league,11,RFL League One,2021,dated_fixtures,92,League One (rugby_league) 92,0,,,,False
+Rugby league,12,Women's Super League,2015,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2016,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2017,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2018,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2019,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2020,unlinked,0,,0,,,,False
+Rugby league,12,Women's Super League,2021,dated_fixtures,57,Women's Super League (rugby_league) 57,0,,,,False
+Rugby league,13,Women's Challenge Cup,2015,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2016,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2017,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2018,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2019,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2020,unlinked,0,,0,,,,False
+Rugby league,13,Women's Challenge Cup,2021,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2015,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2016,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2017,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2018,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2019,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2020,unlinked,0,,0,,,,False
+Rugby league,14,NSW Women's Premiership,2021,dated_fixtures,61,NSW Women's Premiership (prior archive) 61,0,,,,False
+Rugby league,15,QRL Women's Premiership,2015,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2016,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2017,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2018,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2019,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2020,unlinked,0,,0,,,,False
+Rugby league,15,QRL Women's Premiership,2021,dated_fixtures,31,QRL Women's Premiership (prior archive) 31,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2015,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2016,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2017,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2018,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2019,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2020,unlinked,0,,0,,,,False
+Rugby league,16,Jersey Flegg Cup,2021,dated_fixtures,86,Jersey Flegg Cup (prior archive) 86,0,,,,False
+Rugby league,17,SG Ball Cup,2015,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2016,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2017,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2018,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2019,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2020,unlinked,0,,0,,,,False
+Rugby league,17,SG Ball Cup,2021,dated_fixtures,65,SG Ball Cup (prior archive) 65,0,,,,False
+Rugby league,18,Harold Matthews Cup,2015,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2016,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2017,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2018,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2019,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2020,unlinked,0,,0,,,,False
+Rugby league,18,Harold Matthews Cup,2021,dated_fixtures,65,Harold Matthews Cup (prior archive) 65,0,,,,False
+Rugby league,19,French Elite 2,2015,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2016,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2017,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2018,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2019,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2020,unlinked,0,,0,,,,False
+Rugby league,19,French Elite 2,2021,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2015,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2016,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2017,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2018,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2019,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2020,unlinked,0,,0,,,,False
+Rugby league,20,New Zealand National Premiership,2021,unlinked,0,,0,,,,False
+Australian rules,1,AFL,2015,dated_fixtures,206,AFL (afltables_early) 206,0,,,,False
+Australian rules,1,AFL,2016,dated_fixtures,207,AFL (afltables_early) 207,0,,,,False
+Australian rules,1,AFL,2017,dated_fixtures,207,AFL (afltables_early) 207,0,,,,False
+Australian rules,1,AFL,2018,dated_fixtures,207,AFL (afltables_early) 207,0,,,,False
+Australian rules,1,AFL,2019,dated_fixtures,207,AFL (afltables_early) 207,0,,,,False
+Australian rules,1,AFL,2020,dated_fixtures,162,AFL (afltables_early) 162,0,,,,False
+Australian rules,1,AFL,2021,dated_fixtures,216,AFL (afl_matches) 207 | AFL (wiki_matches) 216,0,,,,False
+Australian rules,2,AFLW,2015,unlinked,0,,0,Victorian Women's Football League,,AFLW: PRE_LAUNCH,False
+Australian rules,2,AFLW,2016,unlinked,0,,0,Victorian Women's Football League,,AFLW: PRE_LAUNCH,False
+Australian rules,2,AFLW,2017,unlinked,0,,0,,,,False
+Australian rules,2,AFLW,2018,unlinked,0,,0,,,,False
+Australian rules,2,AFLW,2019,unlinked,0,,0,,,,False
+Australian rules,2,AFLW,2020,unlinked,0,,0,,,,False
+Australian rules,2,AFLW,2021,dated_fixtures,68,AFLW (wiki_matches) 68,0,,,,False
+Australian rules,3,VFL,2015,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2016,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2017,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2018,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2019,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2020,unlinked,0,,0,,,,False
+Australian rules,3,VFL,2021,dated_fixtures,108,VFL (wiki_matches) 108,0,,,,False
+Australian rules,4,SANFL,2015,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2016,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2017,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2018,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2019,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2020,unlinked,0,,0,,,,False
+Australian rules,4,SANFL,2021,dated_fixtures,97,SANFL (wiki_matches) 97,0,,,,False
+Australian rules,5,WAFL,2015,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2016,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2017,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2018,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2019,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2020,unlinked,0,,0,,,,False
+Australian rules,5,WAFL,2021,dated_fixtures,97,WAFL (wiki_matches) 97,0,,,,False
+Australian rules,6,VFLW,2015,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2016,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2017,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2018,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2019,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2020,unlinked,0,,0,,,,False
+Australian rules,6,VFLW,2021,dated_fixtures,6,VFLW (wiki_matches) 6,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2015,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2016,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2017,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2018,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2019,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2020,unlinked,0,,0,,,,False
+Australian rules,7,SANFLW / WAFLW,2021,dated_fixtures,4,SANFLW (wiki_matches) 4 | WAFLW (wiki_matches) 4,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2015,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2016,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2017,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2018,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2019,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2020,unlinked,0,,0,,,,False
+Australian rules,8,Coates Talent League / predecessor,2021,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2015,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2016,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2017,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2018,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2019,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2020,unlinked,0,,0,,,,False
+Australian rules,9,TSL / QAFL / NTFL,2021,dated_fixtures,67,TSL (wiki_matches) 67,0,,,,False
+Australian rules,10,AFL International Cup,2015,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2016,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2017,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2018,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2019,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2020,unlinked,0,,0,,,,False
+Australian rules,10,AFL International Cup,2021,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2015,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2016,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2017,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2018,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2019,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2020,unlinked,0,,0,,,,False
+Australian rules,11,NAB League Girls,2021,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2015,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2016,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2017,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2018,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2019,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2020,unlinked,0,,0,,,,False
+Australian rules,12,AFL Women's Under-19 Championships,2021,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2015,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2016,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2017,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2018,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2019,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2020,unlinked,0,,0,,,,False
+Australian rules,13,AFL Men's Under-19 Championships,2021,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2015,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2016,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2017,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2018,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2019,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2020,unlinked,0,,0,,,,False
+Australian rules,14,WAFL Colts,2021,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2015,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2016,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2017,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2018,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2019,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2020,unlinked,0,,0,,,,False
+Australian rules,15,SANFL Under-18s,2021,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2015,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2016,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2017,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2018,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2019,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2020,unlinked,0,,0,,,,False
+Australian rules,16,Sydney AFL Premier Division,2021,dated_fixtures,50,sydney_afl (prior archive) 50,0,,,,False
+Australian rules,17,VAFA Premier Division,2015,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2016,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2017,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2018,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2019,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2020,unlinked,0,,0,,,,False
+Australian rules,17,VAFA Premier Division,2021,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2015,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2016,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2017,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2018,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2019,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2020,unlinked,0,,0,,,,False
+Australian rules,18,Eastern Football Netball League Premier Division,2021,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2015,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2016,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2017,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2018,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2019,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2020,unlinked,0,,0,,,,False
+Australian rules,19,Essendon District Football League Premier Division,2021,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2015,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2016,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2017,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2018,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2019,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2020,unlinked,0,,0,,,,False
+Australian rules,20,Geelong Football Netball League,2021,unlinked,0,,0,,,,False

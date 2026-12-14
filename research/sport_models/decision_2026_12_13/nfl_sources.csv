@@ -1,0 +1,13 @@
+season,url,sha256,rows
+2015,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2015.csv,0e5668d5b9002ddb444a33a5ee25607eff150cfec577e5f08c4cf9ed468d035f,534
+2016,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2016.csv,b4e298d7df011471b82d202dd87cd8717ee88d0e1fa0ec01398a153a684ee59f,534
+2017,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2017.csv,eced9fc2c1667322b1b486b73012fa71f6d0be8b472c36068cd203d08580175c,534
+2018,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2018.csv,9fb91360aedd66794f31cbe1828c9f4bd9b9b69b1c575c88fa563c42be98ca8c,534
+2019,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2019.csv,3644f4b8d2e0ddc16f01f2bc0ac0d64bdca2b0095d8c2f55d9df2f50d06b1426,534
+2020,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2020.csv,573ac2cd37bf316c35f55a2ae602cf03d8190252079b92613575ed7b5d946d9d,538
+2021,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2021.csv,a1ff086d9b220e547b7016ffe4d9090f28cd8c430e48509644e6dcd059c388bf,570
+2022,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2022.csv,388307f15cc7a9b6e2ba87a0822f4096ba8ee2b47ffe39640e87f096815a8750,568
+2023,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2023.csv,484ea1fd31d194177b51f734266c81bd1b32fbcd9e3d6f0bde0dca420fe5b038,570
+2024,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2024.csv,922b9ebdbb99b61b8ea628a9401abfb3083a0e946db63f40ee0a39bab17e8185,570
+2025,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2025.csv,f27f6ae1d97cd606b34f25e653b3e1f590c61b8c4b3a7b4e120fe51e82467064,570
+2026,https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv,9800c32b00fd9e1691fe1610755a8e156f8dd25f34f1a4c9020355a191d68b19,388
