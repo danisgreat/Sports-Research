@@ -14,7 +14,7 @@ import numpy as np
 from ml.pair_lab import trial
 from ml.pair_lab.predict import signed
 
-from . import chase, corrected, forecast, requests, roll
+from . import chase, corrected, forecast, requests, roll, t20_inputs
 from .data import PRIVATE, ROOT
 from .engine import predict
 from .refresh import log, outcomes
@@ -137,15 +137,9 @@ def batting_order(item, context):
 
 def ordered(blob, group, a, b, day, contracts, original, order):
     """The frozen record for a named side that chases or whose order is unknown. ``a`` is the named side."""
-    data = dict(blob, report={"cutoff": blob["through"]})
-    own, info = forecast.features(data, "cricket", group, a, b, day, True)
-    other, _ = forecast.features(data, "cricket", group, b, a, day, True)
+    info, pool, w_own, w_other, other_mean = chase.sides(blob, group, a, b, day)
     held = blob["archive"][group]
-    pool = Paths("cricket", held["paths"], held["known"], day.toordinal())
-    q_own, q_other = predict(blob["model"], own), predict(blob["model"], other)
-    w_own = pool.weights(q_own, blob["weights"])[0]
-    w_other = pool.weights(q_other, blob["weights"])[0]
-    rule = chase.rules()[group.endswith("T20I")]
+    rule = chase.rules(t20_inputs.REPORT if "inputs" in blob else chase.REPORT)[group.endswith("T20I")]
     line, sides = {}, {}
     for c, source in zip(contracts, original, strict=True):
         if c["side"] not in ("OVER", "UNDER") or line.setdefault(c["period"], (c["label"], float(c["line"]))) != (
@@ -160,7 +154,7 @@ def ordered(blob, group, a, b, day, contracts, original, order):
     for value in (six, twenty):
         if value < 0 or not float(2 * value).is_integer():
             raise ValueError("Invalid run line")
-    args = (w_other, w_own, pool.values, float(chase.totals(q_other)), six, twenty, rule)
+    args = (w_other, w_own, pool.values, other_mean, six, twenty, rule)
     # Rows: six-over result for OVER (loss, push, win). Columns: the same for twenty overs.
     matrix = chase.mass(order, *args)
     # Keep the request's label order, as the batting-first record does, and each label's first listed side.
@@ -213,6 +207,8 @@ def estimate(blob, s, group, a, b, day, contracts, neutral, original, order="fir
     x, info = forecast.features(
         blob, s, group, a, b, day, neutral or s in {"tennis", "cricket"}
     )
+    if s == "cricket":
+        x = t20_inputs.extend(blob, group, a, b, x)
     held = blob["archive"][group]
     pool = Paths(s, held["paths"], held["known"], day.toordinal())
     weights, parts = pool.weights(predict(blob["model"], x), blob["weights"])
@@ -300,19 +296,25 @@ def prepare(text, context, now):
     if now.date().isoformat() <= blob["through"]:
         raise ValueError("Review must follow the fit cutoff")
     carried = {}
+    earlier = None
     if s == "cricket":
-        # Stored innings completed after the fit's data ended update form and reference paths. No refit.
+        # The fit with added inputs is current and the corrected fit is the comparison. Stored innings
+        # completed after the fits' data ended update form and reference paths for both. No refit.
+        earlier = roll.forward(blob, start.date())[0], sha
+        blob, sha = t20_inputs.model(group)
         blob, receipt = roll.forward(blob, start.date())
         carried["carried_forward"] = receipt
     args = (s, group, a, b, start.date(), contracts, neutral, item["contracts"])
     current = estimate(blob, *args, order)
     comparison = {}
-    if order != "first":
-        comparison["comparison_unavailable"] = "No earlier model covers a chase or an unknown batting order"
+    if earlier:
+        try:
+            comparison["previous"] = estimate(earlier[0], *args, order)
+            comparison["previous_digest"] = earlier[1]
+        except ValueError as exc:
+            comparison["comparison_unavailable"] = str(exc)
     elif s in corrected.SPORTS:
         prior = outcomes.load(s)
-        if s == "cricket":
-            prior = roll.forward(prior, start.date())[0]
         if group in prior["archive"]:
             try:
                 comparison["previous"] = estimate(prior, *args)
@@ -340,6 +342,7 @@ def prepare(text, context, now):
                 Path(forecast.__file__),
                 Path(chase.__file__),
                 Path(roll.__file__),
+                Path(t20_inputs.__file__),
             ]
         },
         forecast=dict(current, status="SHADOW_ONLY"),

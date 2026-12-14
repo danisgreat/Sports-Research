@@ -27,7 +27,7 @@ The commands check **12 sport files** and **18 form files**. For the hypothetica
 
 - For pasted match text, follow [Pasted requests and evidence](research/sport_models/README.md#pasted-requests-and-evidence). Verify event identity, start status, supplied markets, toss, lineups, conditions and timestamped news separately. Leave missing evidence unavailable. Keep the model's decision visible even when it passes.
 - For other sports, see the [sport-specific commands](research/sport_models/README.md) and [game and card models](research/form_model/README.md). To list available T20 competitions use `python -m ml.sport_models groups cricket`.
-- Use dates after the fit cutoff. Check the latest contributing games in the output. The snapshot does not update with live scores or news. The T20 model assumes the named side bats first and a full innings or all out. For a side that chases, or before the toss, use the [batting order forecast](research/sport_models/batting_order_2026_12_14/README.md). Do not apply either to shortened games.
+- Use dates after the fit cutoff. Check the latest contributing games in the output. The snapshot does not update with live scores or news. The T20 model assumes the named side bats first and a full innings or all out. For a side that chases, or before the toss, use the batting order forecast with the [added inputs fit](research/sport_models/t20_inputs_2026_12_14/README.md). Do not apply either to shortened games.
 
 ## What is included
 

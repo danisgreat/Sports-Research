@@ -81,7 +81,13 @@ def both_rows(d, fields):
     return (np.asarray(forward, float), np.asarray(ok_forward), np.asarray(reverse, float), np.asarray(ok_reverse))
 
 
-def observations(cutoff=CUTOFF):
+def observations(cutoff=CUTOFF, inputs=False):
+    """``inputs`` appends the added inputs of ``t20_inputs`` to both batting orders."""
+    if inputs:
+        from . import t20_inputs
+
+        d, x, ok, reverse, ready_reverse, state, _, y = t20_inputs.observations(cutoff)
+        return d, x, ok, reverse, ready_reverse, state, y
     d, x, ok, state, y = cricket.observations(cutoff)
     _, fields = load("cricket", cutoff)
     forward, ready, reverse, ready_reverse = both_rows(d, fields)
@@ -127,8 +133,11 @@ def totals(q):
     return q[..., 0] + q[..., 2] + q[..., 3]
 
 
-def law(d, first, second, rows):
-    """Second-innings shifts from earlier chases. A censored normal fit: a won chase only bounds the total."""
+def law(d, first, second, rows, six_carry=False):
+    """Second-innings shifts from earlier chases. A censored normal fit: a won chase only bounds the total.
+
+    With ``six_carry`` the six-over shift also moves with the first innings' surprise: a side chasing a bigger
+    target than projected scores faster early (Davis, Perera and Swartz 2015 tie chase aggression to the target)."""
     use = rows & d.s_done.to_numpy() & np.isfinite(first[:, 0]) & np.isfinite(second[:, 0])
     six = use & d.s_six.notna().to_numpy()
     if use.sum() < 200:
@@ -150,9 +159,15 @@ def law(d, first, second, rows):
     if not opt.success:
         raise ValueError(opt.message)
     over = (seen - target)[won].astype(int)
+    gap = d.s_six.to_numpy()[six] - second[six, 0]
+    early = [float(gap.mean()), 0.0]
+    if six_carry:
+        design = np.column_stack([np.ones(six.sum()), d.v.to_numpy()[six] - totals(first[six])])
+        early = np.linalg.lstsq(design, gap, rcond=None)[0].tolist()
     return {
         "chases": int(use.sum()),
-        "six_shift": float((d.s_six.to_numpy()[six] - second[six, 0]).mean()),
+        "six_shift": early[0],
+        "six_carry": early[1],
         "total_shift": float(opt.x[0]),
         "carry": float(opt.x[1]),
         "sd": float(math.exp(opt.x[2])),
@@ -198,7 +213,7 @@ def second_mass(w_first, w_second, values, first_mean, six, twenty, rule, bins=B
 
         surprise = float(mass @ runs[chunk]) - first_mean
         potential = runs + round(rule["total_shift"] + rule["carry"] * surprise)
-        early = values[:, 0] + round(rule["six_shift"])
+        early = values[:, 0] + round(rule["six_shift"] + rule.get("six_carry", 0.0) * surprise)
         done = reached(potential)
         above = (potential > twenty) * (1 - done)
         level = (potential == twenty) * (1 - done)
@@ -235,8 +250,12 @@ def quadrants(m):
     return np.array([m[0, 0], m[0, 2], m[2, 0], m[2, 2]])
 
 
-def weights():
-    """Mixture weights of the reviewed corrected fit, by part."""
+def weights(inputs=False):
+    """Mixture weights of the reviewed corrected fit, by part, or of the fit with added inputs."""
+    if inputs:
+        from . import t20_inputs
+
+        return t20_inputs.weights()
     from ml import model_snapshot
 
     from . import corrected
@@ -253,16 +272,16 @@ def lines(values):
     ]
 
 
-def study(year, alpha=None, *, bins=BINS):
+def study(year, alpha=None, *, bins=BINS, inputs=False):
     """Score every chase of one calendar year from reference paths and shifts dated before it."""
-    alpha = alpha or weights()
-    d, x, ok, reverse, ok_reverse, _, y = observations()
+    alpha = alpha or weights(inputs)
+    d, x, ok, reverse, ok_reverse, _, y = observations(inputs=inputs)
     first, second = projections(d, x, ok, reverse, ok_reverse, y)
     start = date(year, 1, 1).toordinal()
     day, known = d.day.to_numpy(), d.known.to_numpy()
     past = (known <= start) & np.isfinite(first[:, 0])
     intl = international(d)
-    rules = {flag: law(d, first, second, past & (intl == flag)) for flag in (True, False)}
+    rules = {flag: law(d, first, second, past & (intl == flag), inputs) for flag in (True, False)}
     played = d.s_done.to_numpy() & d.s_six.notna().to_numpy()
     rows = []
     for group, ix in d.groupby("group").indices.items():
@@ -321,7 +340,8 @@ def study(year, alpha=None, *, bins=BINS):
 
 
 MODELS = ("flat", "as_if_first", "chase_plain", "chase")
-RULE_FIELDS = ("fit", "part", "chases", "six_shift", "total_shift", "carry", "sd", *[f"overshoot_{k}" for k in range(6)])
+RULE_FIELDS = ("fit", "part", "chases", "six_shift", "six_carry", "total_shift", "carry", "sd",
+               *[f"overshoot_{k}" for k in range(6)])
 
 
 def summary(table, year):
@@ -358,7 +378,7 @@ def by_group(table, year):
 def rule_rows(rules, fit):
     return [
         {"fit": fit, "part": "international" if flag else "domestic", "chases": r["chases"],
-         **{k: r[k] for k in ("six_shift", "total_shift", "carry", "sd")},
+         **{k: r[k] for k in ("six_shift", "six_carry", "total_shift", "carry", "sd")},
          **{f"overshoot_{k}": v for k, v in enumerate(r["overshoot"])}}
         for flag, r in rules.items()
     ]
@@ -373,25 +393,50 @@ def publish(path, frame):
             fp.write(raw)
 
 
-def run(folder=REPORT):
+def against(new, old, year):
+    """The chase forecast with added inputs against the earlier one, on the same games and lines."""
+    from ml.pair_lab.train import interval
+
+    keys = ["view", "group", "game_id", "side", "six", "twenty"]
+    both = new.merge(old[[*keys, "chase"]], on=keys, validate="one_to_one", suffixes=("", "_earlier"))
+    if len(both) != len(new) or len(new) != len(old):
+        raise ValueError("The two chase studies cover different games")
+    intl = both.group.str.endswith("T20I")
+    rows = []
+    for part, t in (("all", both), ("international", both[intl]), ("domestic", both[~intl])):
+        for view, q in t.groupby("view"):
+            delta = (q.chase - q.chase_earlier).to_numpy()
+            low, high = interval(delta, q.day.to_numpy())
+            rows.append({"year": year, "part": part, "view": view, "games": q.game_id.nunique(),
+                         "earlier": q.chase_earlier.mean(), "added": q.chase.mean(),
+                         "difference": delta.mean(), "low": low, "high": high})
+    return pd.DataFrame(rows)
+
+
+def run(folder=REPORT, inputs=False):
     """Validation year, test year and the shifts for later games. Writes CSV only."""
     folder.mkdir(parents=True, exist_ok=True)
-    alpha = weights()
-    totals_, groups, rules_ = [], [], []
+    alpha = weights(inputs)
+    totals_, groups, rules_, paired = [], [], [], []
     for year in (2025, 2026):
-        table, rules = study(year, alpha)
+        table, rules = study(year, alpha, inputs=inputs)
         totals_.append(summary(table, year))
         groups.append(by_group(table, year))
         rules_ += rule_rows(rules, f"before {year}")
-    d, x, ok, reverse, ok_reverse, _, y = observations()
+        if inputs:
+            paired.append(against(table, study(year)[0], year))
+    d, x, ok, reverse, ok_reverse, _, y = observations(inputs=inputs)
     first, second = projections(d, x, ok, reverse, ok_reverse, y)
     held = np.isfinite(first[:, 0])
-    rules_ += rule_rows({f: law(d, first, second, held & (international(d) == f)) for f in (True, False)},
+    rules_ += rule_rows({f: law(d, first, second, held & (international(d) == f), inputs) for f in (True, False)},
                         f"through {CUTOFF}")
-    publish(folder / "summary.csv", pd.concat(totals_))
-    publish(folder / "groups.csv", pd.concat(groups))
-    publish(folder / "second_innings_shifts.csv", pd.DataFrame(rules_)[list(RULE_FIELDS)])
-    return pd.concat(totals_)
+    fields = [k for k in RULE_FIELDS if inputs or k != "six_carry"]
+    publish(folder / ("chase_summary.csv" if inputs else "summary.csv"), pd.concat(totals_))
+    publish(folder / ("chase_groups.csv" if inputs else "groups.csv"), pd.concat(groups))
+    publish(folder / "second_innings_shifts.csv", pd.DataFrame(rules_)[fields])
+    if inputs:
+        publish(folder / "chase_against_earlier.csv", pd.concat(paired))
+    return pd.concat(paired if inputs else totals_)
 
 
 def rules(folder=REPORT):
@@ -402,7 +447,8 @@ def rules(folder=REPORT):
         raise ValueError("Missing second-innings shifts")
     return {
         r.part == "international": {
-            "six_shift": r.six_shift, "total_shift": r.total_shift, "carry": r.carry,
+            "six_shift": r.six_shift, "six_carry": getattr(r, "six_carry", 0.0),
+            "total_shift": r.total_shift, "carry": r.carry,
             "overshoot": [getattr(r, f"overshoot_{k}") for k in range(6)],
         }
         for r in table.itertuples()
@@ -422,42 +468,65 @@ def describe(m):
     }
 
 
-def forecast(group, team, opponent, day, six, twenty, order="unknown"):
-    """One named side's powerplay and innings lines for a later game. Research only."""
+FITS = ("added", "earlier")
+
+
+def fitted(group, fit="added"):
+    """One of the two research fits for a competition: the part, its digest and its second-innings shifts."""
+    from . import shadow, t20_inputs
+
+    if fit not in FITS:
+        raise ValueError("Fit is added or earlier")
+    if fit == "added":
+        blob, sha = t20_inputs.model(group)
+        return blob, sha, rules(t20_inputs.REPORT)[group.endswith("T20I")]
+    blob, sha = shadow.model("cricket", group)
+    return blob, sha, rules()[group.endswith("T20I")]
+
+
+def sides(blob, group, team, opponent, day):
+    """Reference paths, the named side's weights, the opponent's first-innings weights and projected total."""
     from . import forecast as base
-    from . import shadow
+    from . import t20_inputs
+
+    data = dict(blob, report={"cutoff": blob["through"]})
+    own, info = base.features(data, "cricket", group, team, opponent, day, True)
+    other, _ = base.features(data, "cricket", group, opponent, team, day, True)
+    held = blob["archive"][group]
+    pool = refresh.Paths("cricket", held["paths"], held["known"], day.toordinal())
+    q_own = engine.predict(blob["model"], t20_inputs.extend(blob, group, team, opponent, own))
+    q_other = engine.predict(blob["model"], t20_inputs.extend(blob, group, opponent, team, other))
+    w_own = pool.weights(q_own, blob["weights"])[0]
+    w_other = pool.weights(q_other, blob["weights"])[0]
+    return info, pool, w_own, w_other, float(totals(q_other))
+
+
+def forecast(group, team, opponent, day, six, twenty, order="unknown", fit="added"):
+    """One named side's powerplay and innings lines for a later game. Research only."""
+    from . import roll
 
     if order not in ORDERS:
         raise ValueError("Order is first, second or unknown")
     for v in (six, twenty):
         if not (np.isfinite(v) and v >= 0 and float(2 * v).is_integer()):
             raise ValueError("Expected nonnegative whole or half-run lines")
-    from . import roll
-
-    blob, sha = shadow.model("cricket", group)
+    blob, sha, rule = fitted(group, fit)
     blob, carried = roll.forward(blob, day)
-    blob = dict(blob, report={"cutoff": blob["through"]})
-    own, info = base.features(blob, "cricket", group, team, opponent, day, True)
-    other, _ = base.features(blob, "cricket", group, opponent, team, day, True)
-    held = blob["archive"][group]
-    pool = refresh.Paths("cricket", held["paths"], held["known"], day.toordinal())
-    q_own, q_other = engine.predict(blob["model"], own), engine.predict(blob["model"], other)
-    w_own = pool.weights(q_own, blob["weights"])[0]
-    w_other = pool.weights(q_other, blob["weights"])[0]
-    rule = rules()[group.endswith("T20I")]
-    args = (w_other, w_own, pool.values, float(totals(q_other)), six, twenty, rule)
+    info, pool, w_own, w_other, other_mean = sides(blob, group, team, opponent, day)
+    args = (w_other, w_own, pool.values, other_mean, six, twenty, rule)
     age = (day - date.fromisoformat(info["last_group_game"])).days
     return {
         **info,
         "status": "RESEARCH_ONLY",
         "decision": "PASS",
+        "fit": fit,
         "side": team,
         "opponent": opponent,
         "order": order,
         "lines": [six, twenty],
         "model_sha256": sha,
         "carried_forward": carried,
-        "history_games": len(held["known"]),
+        "history_games": len(blob["archive"][group]["known"]),
         "age_days": age,
         "stale_over_three_days": age > 3,
         "requested": describe(mass(order, *args)),
@@ -470,7 +539,7 @@ def forecast(group, team, opponent, day, six, twenty, order="unknown"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("study")
+    sub.add_parser("study").add_argument("--inputs", action="store_true", help="use the fit with added inputs")
     p = sub.add_parser("forecast")
     p.add_argument("group")
     p.add_argument("team")
@@ -479,13 +548,19 @@ def main():
     p.add_argument("--six", type=float, required=True)
     p.add_argument("--twenty", type=float, required=True)
     p.add_argument("--order", choices=ORDERS, default="unknown")
+    p.add_argument("--fit", choices=FITS, default="added")
     args = parser.parse_args()
     with threadpool_limits(1):
         if args.command == "study":
-            print(run().to_string(index=False))
+            if args.inputs:
+                from . import t20_inputs
+
+                print(run(t20_inputs.REPORT, True).to_string(index=False))
+            else:
+                print(run().to_string(index=False))
         else:
             print(json.dumps(forecast(args.group, args.team, args.opponent, args.date, args.six, args.twenty,
-                                      args.order), indent=2, allow_nan=False))
+                                      args.order, args.fit), indent=2, allow_nan=False))
 
 
 if __name__ == "__main__":
