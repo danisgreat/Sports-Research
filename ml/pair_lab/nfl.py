@@ -1,11 +1,11 @@
 """A reversible, source-bound NFL feature overlay. Original files remain intact."""
 
 import argparse
-from urllib.request import urlopen
 
 import numpy as np
 import pandas as pd
 
+from ml import source_access
 from ml.sport_models import engine
 from ml.sport_models.data import PRIVATE, games, load
 
@@ -22,8 +22,7 @@ def weekly(download=False):
     for year in range(2015, 2027):
         f = ROOT / f"stats_team_week_{year}.csv"
         if download and not f.exists():
-            with urlopen(BASE + f.name, timeout=45) as stream:
-                data = stream.read()
+            data = source_access.fetch_bytes(BASE + f.name, timeout=45)
             if b"passing_yards" not in data[:2000]:
                 raise ValueError("Unexpected NFL response")
             with f.open("xb") as fp:

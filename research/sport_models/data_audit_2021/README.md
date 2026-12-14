@@ -1,6 +1,8 @@
 # Sports Research data inventory for calendar 2021 and season 2020–21
 
-[Backfill results and remaining gaps](BACKFILL.md) records the subsequent downloads, confirmed corrections and current coverage. The [alternative-source report](ALTERNATIVE_SOURCES.md) records the latest match-level recoveries, source tests and access requirements.
+The [14 December review](../reconciled_2026_12_14/README.md) links the [joined 200-group inventory](../reconciled_2026_12_14/inventory_2021.csv) and [match decisions](../reconciled_2026_12_14/adjudications.csv). The original backfill register retains its acquisition-time statuses.
+
+[Backfill results and remaining gaps](BACKFILL.md) records the subsequent downloads, confirmed corrections and current coverage. The [alternative-source report](ALTERNATIVE_SOURCES.md) records match-level recoveries, source tests and access requirements.
 
 The [top-20 backfill](TOP20_BACKFILL.md) extends the original scope and links the 200-group register.
 

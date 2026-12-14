@@ -1,0 +1,8 @@
+competition,home,away,date,field,home_value,away_value,disposition,source
+Bundesliga,SV Werder Bremen,Hertha BSC,2020-09-19,half_time,0,2,KEEP_ORIGINAL,https://www.bundesliga.com/en/bundesliga/matchday/2020-2021/1/sv-werder-bremen-vs-hertha-bsc/liveticker
+UEFA Conference League,Tottenham Hotspur,Stade Rennais,2021-12-09,awarded,0,3,UNPLAYED,https://www.uefa.com/news-media/news/0270-14007af2f8de-3d6768ecc227-1000--ab-tottenham-hotspur-fc-v-stade-rennais-fc/
+UEFA Europa League,Villarreal CF,Qarabağ FK,2020-12-10,awarded,3,0,UNPLAYED,https://www.uefa.com/news-media/news/0264-111ec5a43f08-60d12c855894-1000--cedb-villarreal-cf-v-qarabag-fk/
+Top 14,Racing,Montpellier,2020-09-11,final,41,17,USE_LEAGUE,https://top14.lnr.fr/feuille-de-match/2020-2021/j2/9313-racing-92-montpellier
+Top 14,Lyon,Castres,2021-01-02,final,14,15,USE_LEAGUE,https://top14.lnr.fr/calendrier-et-resultats/2020-2021/j13
+Top 14,Castres,Toulon,2021-06-05,final,46,24,USE_LEAGUE,https://top14.lnr.fr/feuille-de-match/2020-2021/j26/9483-castres-toulon
+Top 14,Racing,Brive,2021-06-05,final,55,12,USE_LEAGUE,https://top14.lnr.fr/feuille-de-match/2020-2021/j26/9485-racing-92-brive/statistiques-du-match

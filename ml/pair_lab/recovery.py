@@ -6,12 +6,12 @@ import json
 import zipfile
 from datetime import date
 from pathlib import Path
-from urllib.request import urlopen
 
 import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 
+from ml import source_access
 from ml.sport_models import cricket, engine, forecast, replay
 from ml.sport_models.data import CUTOFF, PRIVATE, games, load
 
@@ -97,8 +97,7 @@ def fetch(s, event, dt, home, away):
         else "https://cricsheet.org/downloads/wbb_female_json.zip"
     )
     if not dest.exists():
-        with urlopen(url, timeout=30) as stream:
-            raw = stream.read()
+        raw = source_access.fetch_bytes(url, timeout=30)
         if not league:
             raw = zipfile.ZipFile(io.BytesIO(raw)).read(event + ".json")
         json.loads(raw)
