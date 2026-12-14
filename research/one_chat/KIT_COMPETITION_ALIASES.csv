@@ -5,3 +5,9 @@ Basketball,NBL Regular Season,Basketball/NBL,"Same competition, regular-season s
 Basketball,NBA Regular Season,Basketball/NBA,"Same competition, regular-season stage"
 Basketball,NBA Cup group stage,Basketball/NBA,"NBA Cup group games are 48-minute NBA regular-season games that count in the standings"
 Ice Hockey,NHL Regular Season,Ice Hockey/NHL,"Same competition, regular-season stage"
+Cricket,Big Bash League,Cricket T20/BBL,Cricsheet men's Big Bash League
+Cricket,BBL,Cricket T20/BBL,Cricsheet men's Big Bash League
+Cricket,WBBL,Cricket T20/WBBL,Cricsheet women's Big Bash League
+Cricket,Women's Big Bash League,Cricket T20/WBBL,Cricsheet women's Big Bash League
+Cricket,ILT20,Cricket T20/ILT20,Cricsheet International League T20
+Cricket,International League T20,Cricket T20/ILT20,Cricsheet International League T20

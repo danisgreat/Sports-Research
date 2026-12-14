@@ -45,12 +45,14 @@ def history(root=I.ROOT):
             if not r or r["status"] != "FINAL" or not r["hs"] or not r["as_"]: continue
             rows.append(dict(competition=e["competition"], date=e["event_at"][:10], home=e["home"], away=e["away"],
                              hs=float(r["hs"]), as_=float(r["as_"]), endpoint=e["endpoint"], kind="MATCH", event_id=e["event_uid"]))
-    path = root / "research/bulk_history/cricket/v24.15/INNINGS.csv"
-    if path.exists():
-        inputs.append(path)
-        for r in I.read(path):
+    from ml import cricket_history
+    held = [p for p in cricket_history.files(root) if p.exists()] + cricket_history.additions(root)
+    if held:
+        inputs.extend(held)
+        for r in cricket_history.history(root):
             if r["innings"] != "1" or r["reduced"] != "N" or r["result_type"] == "no_result": continue
             rows.append(dict(competition=r["competition"], date=r["start_date"], home=r["batting_team"], away=r["bowling_team"],
+                             six=int(r["runs_at_over6"]) if r.get("runs_at_over6") and r.get("format_overs") == "20" else None,
                              hs=float(r["runs"]), as_=0.0, endpoint="FIRST_INNINGS", kind="INNINGS", event_id="CRICSHEET:" + r["match_id"]))
     keys = [(r["competition"], r["event_id"], r["endpoint"]) for r in rows]
     if len(keys) != len(set(keys)): raise ValueError("duplicate history event/endpoint; reconcile before calculating centres")

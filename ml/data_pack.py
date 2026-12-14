@@ -47,6 +47,9 @@ def history_competition(sport: str, competition: str, competitions) -> str | Non
     words ("NBA Cup group stage" is Basketball/NBA; "NHL Regular Season" is Ice Hockey/NHL). The longest such name wins,
     so "NBA G League" is never read as the NBA. None when nothing matches exactly."""
     sport = KIT_SPORT.get(sport, sport)
+    if sport == "Cricket":
+        from ml import cricket_history
+        return cricket_history.resolve(competition, competitions)
     want = _words(competition)
     best = None
     for comp in competitions:
@@ -98,10 +101,18 @@ def side_facts(prior: list[dict], team: str, horizon: str, season_start: str, in
     """One side's figures from games dated before the horizon (for innings: that side batting first)."""
     if innings:
         games = [r for r in prior if r["home"] == team]
+        bowling = [r for r in prior if r["away"] == team]
         out = {}
         for n in (5, 10, 20):
             out[f"last{n}_first_innings_avg"] = _mean([r["hs"] for r in games[-n:]])
+            out[f"last{n}_bowling_first_conceded_avg"] = _mean([r["hs"] for r in bowling[-n:]])
+            for role, sample in (("bat", games), ("bowl", bowling)):
+                values = [r["six"] for r in sample[-n:] if r.get("six") is not None]
+                if values:
+                    out[f"last{n}_{role}_six_over_avg"] = _mean(values)
+                    out[f"last{n}_{role}_six_over_n"] = len(values)
         out["first_innings_games"] = len(games)
+        out["bowling_first_games"] = len(bowling)
         return out
     games = [r for r in prior if team in (r["home"], r["away"])]
     pf = lambda r: r["hs"] if r["home"] == team else r["as_"]
@@ -321,8 +332,9 @@ def history() -> list[dict]:
     """``team_strength.history()`` rows, read once per process and re-read when an input file changes."""
     from ml import research_intake as I
     root = Path(I.ROOT)
+    from ml import cricket_history
     sig = _signature([root / "research/bulk_history/soccer/MATCHES.csv", root / "research/learning_store/EVENTS.csv",
-                      root / "research/learning_store/RESULTS.csv", root / "research/bulk_history/cricket/v24.15/INNINGS.csv"])
+                      root / "research/learning_store/RESULTS.csv", *cricket_history.files(root), *cricket_history.additions(root)])
     if _CACHE.get("history_sig") != sig:
         rows = TS.history(root)[0]
         # Regulation scores, where the store has them (ice hockey: the kit adds the overtime or shootout goal itself).

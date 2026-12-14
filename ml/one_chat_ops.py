@@ -267,6 +267,8 @@ def kit_row_note(sport: str, competition: str, root=None) -> str:
 
     if key in params and usable(key):
         return f"Kit row: `{key}` (its own row, {params[key]['status']})."
+    if sport == "Basketball" and re.search(r"\b(?:NCAAB|NCAA|college basketball)\b", competition, re.IGNORECASE):
+        return "No validated college basketball kit row. Mark NOT_COVERED and do not substitute a FIBA prior."
     words = set(_words(competition))
     near = sorted(k for k in params if k.startswith(prefix + "/") and usable(k) and set(_words(k.split("/", 1)[1])) <= words)
     note = f"Kit row: no own row for `{key}`."
@@ -332,6 +334,9 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1, source_c
             comp = game["competition"].lower()
             prefix = max((k for k in routes if comp == k or comp.startswith(k + " ")), key=len, default="")
             source = game["schedule"] or routes.get(prefix, "")
+            if not source and game["sport"] == "Cricket":
+                from ml.cricket_history import schedule
+                source = schedule(game["competition"], game["scheduled_start"])
             if not re.match(r"https?://\S+$", source):
                 needed[game["competition"]] = game["sport"]
                 raise PrepareError(f"no official schedule page for {game['competition']!r}: add a 'Schedule: <url>' line "

@@ -1,0 +1,43 @@
+sport,segment,group,paths,scoreless_draws,tests,joint_brier
+soccer,all,Soccer/2. Bundesliga,1164,63,269,0.5828714579531799
+soccer,all,Soccer/3. Liga,1454,77,335,0.6409027841281586
+soccer,all,Soccer/A-League Men,443,19,0,
+soccer,all,Soccer/Brasileirao Serie A,1348,103,275,0.5853439135044031
+soccer,all,Soccer/Bundesliga,1148,61,271,0.6137630337590061
+soccer,all,Soccer/Copa Libertadores,345,34,73,0.5675539846172967
+soccer,all,Soccer/EFL Championship,1983,149,358,0.5967935291413999
+soccer,all,Soccer/Eredivisie,1117,54,213,0.6249808253258984
+soccer,all,Soccer/La Liga,1394,93,275,0.584956764234011
+soccer,all,Soccer/Liga MX,851,59,0,
+soccer,all,Soccer/Ligue 1,1130,86,202,0.5690469784176729
+soccer,all,Soccer/Ligue 2,1003,108,21,0.5369623954307153
+soccer,all,Soccer/MLS,2037,133,504,0.6101043896292975
+soccer,all,Soccer/Premier League,1405,71,251,0.5812920585278001
+soccer,all,Soccer/Primeira Liga,1130,77,225,0.5446309372419272
+soccer,all,Soccer/Scottish Premiership,536,40,23,0.5021865220364466
+soccer,all,Soccer/Segunda Division,1268,163,16,0.4981140006409115
+soccer,all,Soccer/Serie A,1377,103,268,0.5563757139954871
+soccer,all,Soccer/Serie B,1243,125,131,0.5820280507060867
+soccer,all,Soccer/Super Lig,820,83,26,0.4577488068510325
+soccer,all,Soccer/UEFA Champions League,451,24,93,0.6454417432156663
+soccer,all,Soccer/UEFA Conference League,424,22,51,0.5677618317198749
+soccer,all,Soccer/UEFA Europa League,508,29,114,0.574693549462567
+baseball,all,Baseball/MLB,9866,,2463,0.6427789610227145
+baseball,all,Baseball/NPB,3502,,876,0.6577298867261135
+basketball,all,Basketball/EuroCup,130,,0,
+basketball,all,Basketball/EuroLeague,1344,,355,0.6166454305434963
+basketball,all,Basketball/Liga ACB,97,,0,
+basketball,all,Basketball/NBA,5060,,1152,0.6209634545425677
+basketball,all,Basketball/NBL,633,,154,0.6076829635486803
+basketball,all,Basketball/NCAA Division I Men,22937,,5268,0.5737510564160498
+basketball,all,Basketball/WNBA,1168,,345,0.5855603521567355
+cricket,domestic,Cricket/BBL,155,,25,0.6557108661833291
+cricket,domestic,Cricket/BPL,97,,13,0.6759263169669525
+cricket,domestic,Cricket/CPL,108,,21,0.669299603203387
+cricket,domestic,Cricket/ILT20,91,,0,
+cricket,domestic,Cricket/IPL,278,,71,0.6560041025025304
+cricket,domestic,Cricket/PSL,123,,27,0.5999028627653518
+cricket,domestic,Cricket/T20 Blast,476,,106,0.6418058847090048
+cricket,domestic,Cricket/WBBL,173,,39,0.6890673692479401
+cricket,international,Cricket/Men's T20I,1637,,480,0.5308130112116983
+cricket,international,Cricket/Women's T20I,1067,,369,0.4982285582029801

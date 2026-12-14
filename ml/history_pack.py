@@ -21,6 +21,8 @@ import hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 
+from ml import cricket_history
+
 ROOT = Path(__file__).resolve().parents[1]
 SOCCER = ROOT / "research" / "bulk_history" / "soccer" / "MATCHES.csv"
 CRICKET = ROOT / "research" / "bulk_history" / "cricket" / "v24.15" / "INNINGS.csv"
@@ -52,7 +54,9 @@ def _resolve(team: str, names: set) -> str:
 
 def soccer_games(competition: str | None, team: str, as_of: str) -> list[dict]:
     if not competition: raise PackError("exact competition required; cross-competition form needs a separate declared view")
-    rows = [r for r in _read(SOCCER) if r["date"] < as_of[:10] and r["competition"] == competition]
+    rows = [r for r in _read(SOCCER) if r["date"] and r["date"] < as_of[:10] and r["competition"] == competition
+            and r.get("status","PLAYED")=="PLAYED" and r["ft_home"] and r["ft_away"]
+            and r.get("match_id") not in {"3c93c18b28a2f5eb", "c0ed3c5ae26e4b8c"}]
     names = {r["home"] for r in rows} | {r["away"] for r in rows}
     name = _resolve(team, names)
     out = []
@@ -62,6 +66,8 @@ def soccer_games(competition: str | None, team: str, as_of: str) -> list[dict]:
         home = r["home"] == name
         f, a = (int(r["ft_home"]), int(r["ft_away"])) if home else (int(r["ft_away"]), int(r["ft_home"]))
         hf, ha = (r["ht_home"], r["ht_away"]) if home else (r["ht_away"], r["ht_home"])
+        if f == a == 0 and hf in ("", "0") and ha in ("", "0"):
+            hf, ha = "0", "0"
         out.append(dict(date=r["date"], competition=r["competition"], season=r["season"], venue_role="HOME" if home else "AWAY",
                         opponent=r["away"] if home else r["home"], score_for=f, score_against=a, total=f + a,
                         result="W" if f > a else "D" if f == a else "L", ht_for=hf, ht_against=ha, checkpoint_for="", source=r["source_url"], sample_scope="EXACT_COMPETITION_MATCHES"))
@@ -72,7 +78,16 @@ def cricket_games(competition: str | None, team: str, as_of: str, view="BATTING_
     if not competition: raise PackError("exact cricket competition and format required")
     if view not in ("BATTING_FIRST", "CHASING", "BOWLING_FIRST"): raise PackError("invalid cricket innings view")
     innings = "2" if view == "CHASING" else "1"
-    rows = [r for r in _read(CRICKET) if r["start_date"] < as_of[:10] and r["innings"] == innings and r["competition"] == competition]
+    try:
+        data = cricket_history.history(ROOT, _read) if CRICKET == ROOT / cricket_history.LEGACY else _read(CRICKET)
+    except ValueError as exc:
+        raise PackError(str(exc)) from exc
+    competition = cricket_history.resolve(competition, {r["competition"] for r in data})
+    if not competition:
+        raise PackError("Unknown or ambiguous cricket competition")
+    rows = [r for r in data if r["start_date"] < as_of[:10] and r["innings"] == innings
+            and r["competition"] == competition and r.get("result_type") not in ("no_result", "no result")
+            and r.get("reduced") == "N"]
     names = {r["batting_team"] for r in rows} | {r["bowling_team"] for r in rows}
     name = _resolve(team, names)
     out = []
@@ -128,7 +143,7 @@ def windows(name: str, games: list[dict]) -> list[dict]:
                         for_pg=mean(num("score_for")), against_pg=mean(num("score_against")), total_pg=mean(num("total")),
                         win_rate=mean([1.0 if g["result"] == "W" else 0.0 for g in decided]),
                         draw_rate=mean([1.0 if g["result"] == "D" else 0.0 for g in decided]),
-                        ht_total_pg=mean([float(g["ht_for"]) + float(g["ht_against"]) for g in sel if g["ht_for"] != ""]),
+                        ht_total_pg=mean([float(g["ht_for"]) + float(g["ht_against"]) for g in sel if g["ht_for"] != "" and g["ht_against"] != ""]),
                         checkpoint_for_pg=mean(num("checkpoint_for")), sample_scope="|".join(sorted({g.get("sample_scope", "UNSPECIFIED") for g in sel}))))
     return out
 
@@ -139,7 +154,7 @@ def build(competition: str, team: str, as_of: str, *, cricket_view="BATTING_FIRS
     sport = competition.split("/")[0]
     if sport == "Soccer":
         name, games = soccer_games(competition, team, as_of)
-    elif sport.startswith("Cricket"):
+    elif sport.startswith("Cricket") or cricket_history.resolve(competition, {"Cricket T20/" + s for s in cricket_history.ALIASES.values()}):
         name, games = cricket_games(competition, team, as_of, cricket_view)
     elif sport == "Tennis":
         raise PackError("tennis has no pack: its bulk source may not be redistributed; the lane uses permitted player pages")
@@ -170,7 +185,7 @@ def main(argv=None):
         for team in args.team:
             name, games, wins = build(args.competition, team, args.as_of, cricket_view=args.cricket_view)
             stem = "".join(ch for ch in name if ch.isalnum())[:30] + "_" + hashlib.sha256(name.encode()).hexdigest()[:8]
-            if args.competition.startswith("Cricket"): stem += "_" + args.cricket_view
+            if games and games[0]["competition"].startswith("Cricket"): stem += "_" + args.cricket_view
             (args.out / f"PACK_{stem}_GAMES.csv").write_bytes(_csv(GAME_FIELDS, games))
             (args.out / f"PACK_{stem}_WINDOWS.csv").write_bytes(_csv(WINDOW_FIELDS, wins))
             latest = games[0]["date"] if games else "NONE"
