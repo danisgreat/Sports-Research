@@ -1,0 +1,61 @@
+host,reason,requests
+ak-static.cms.nba.com,HTTP Error 403: Forbidden,31
+api-web.nhle.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+api.euroleague.net,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+api.github.com,HTTP Error 404: Not Found,3
+basketball.realgm.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+college-football-results.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,2
+en.wikipedia.org,HTTP Error 404: Not Found,247
+masseyratings.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+mesonet.agron.iastate.edu,HTTP Error 422: Unprocessable Content,208
+mesonet.agron.iastate.edu,[WinError 10054] An existing connection was forcibly closed by the rem,1
+npb.jp,HTTP Error 404: Not Found,11
+pro-football-results.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+raw.githubusercontent.com,HTTP Error 404: Not Found,63
+site.api.espn.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,8
+stats.ncaa.org,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.aflq.com.au,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.aflsydney.com.au,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.allrugby.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.atptour.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.baseball-cuba.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.baseball-reference.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.basketball-reference.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,2
+www.basketballcl.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.cfbdatawarehouse.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,2
+www.cfl.ca,HTTP Error 404: Page not found,3
+www.collegehockeystats.net,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.cpbl.com.tw,HTTP Error 404: Not Found,1
+www.cricketarchive.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.d2football.com,HTTP Error 404: Not Found,1
+www.d3football.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.eliteprospects.com,HTTP Error 403: Forbidden,2
+www.espn.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,2
+www.espncricinfo.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.euroleaguebasketball.net,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.footballdb.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.hockey-reference.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.hockey.com,HTTP Error 404: Not Found,2
+www.hockeyarchives.info,HTTP Error 404: Not Found,13
+www.hockeycanada.ca,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.hockeydb.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,2
+www.itftennis.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.koreabaseball.com,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.livesport.com,HTTP Error 404: Not Found,1
+www.lnb.fr,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.mlb.com,HTTP Error 404: Not Found,1
+www.nbl.com.au,HTTP Error 404: Not Found,1
+www.nswrl.com.au,HTTP Error 404: Not Found,6
+www.playhq.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.prosportstransactions.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,2
+www.qrl.com.au,HTTP Error 404: Not Found,5
+www.rugbyarchiv.de,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.rugbyarchive.net,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.rugbydatabase.co.nz,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1
+www.rugbyleagueproject.org,HTTP Error 404: Not Found,3
+www.rugbyleagueproject.org,HTTP Error 429: Too Many Requests,12
+www.rugbyleagueproject.org,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,2
+www.rugbypass.com,HTTP Error 404: Not Found,1
+www.sports-reference.com,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.theroar.com.au,SOURCE_ACCESS_REFUSED: RULES_UNKNOWN,1
+www.worldfootball.net,SOURCE_ACCESS_REFUSED: BLOCKED_FOR_AI,1

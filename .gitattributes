@@ -209,3 +209,10 @@ research/verification/framework_change_2026-11-29-1/** -text
 # v29.9: baseline comparison runs keep exact bytes.
 research/baseline_compare/** -text
 research/verification/framework_change_2026-12-01-1/** -text
+# Keep published sports study receipts byte-identical across checkouts.
+ml/sport_models/refresh/** -text
+ml/sport_models/__main__.py -text
+ml/tests/test_refresh*.py -text
+ml/pair_lab/** -text
+research/pair_lab/** -text
+research/sport_models/** -text

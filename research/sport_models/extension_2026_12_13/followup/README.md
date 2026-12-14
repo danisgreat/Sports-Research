@@ -1,0 +1,61 @@
+# Sports research follow-up, 14 December 2026
+
+**Historical research only.** This update covers calendar years 2015–2021. Production forecasts and the prospective ledger remain unchanged. The [previous analysis](../depth/README.md) retains the other sports, match reports, derived statistics, staffing and first model comparisons.
+
+## Which gaps moved
+
+The [register](current.csv) and [sport totals](coverage.csv) count 1,400 inherited competition-year slots. Of these, 1,210 have some dated direct evidence, 188 rely on alternatives and two remain undated. Read `now_dated`, `partial_date_only`, `alternative_only`, `still_unresolved`, `status_now` and `action` for the current decision. Older evidence columns preserve prior findings. The 17 alternatives proposed in the previous review remain provisional. No full top-20 calendar has passed the original verification standard. Rankings, bundled competitions and alternate editions remain open.
+
+| Previously undated group | New evidence | Still required |
+| --- | --- | --- |
+| Geelong 2016 | Leopold 93–57 St Mary’s, 17 September derived from the club notice | Match sheet and full schedule |
+| Geelong 2017 | St Joseph’s 124–61 St Mary’s, 23 September derived from the club notice | Match sheet and full schedule |
+| Geelong 2018 | St Mary’s v Lara, 29 July fixture and hosting follow-up | Senior score for that fixture |
+| Geelong 2021 | St Mary’s v Leopold, 10 April handbook fixture and club account | Senior score for that fixture |
+| Women’s Challenge Cup 2015 | [Leeds](https://www.therhinos.co.uk/article/20443/match-preview-womens-challenge-cup-final-2024) confirms Thatto Heath 22–6 Featherstone at Odsal | Final date or another dated result |
+| Women’s Challenge Cup 2020 | [Round two draw](https://www.rugby-league.com/article/23177/hull-kr-to-host-hull-fc-in-coral-womens-challenge-cup-second-round) before cancellation | Played first-round result and date |
+
+[Geelong evidence](geelong.csv) links the notices, association records and handbook. All four entries are excluded from training. [Four unresolved date and score combinations](unresolved.csv) concern the six previously undated groups only. A known 2018 grand final score cannot be assigned to the July fixture.
+
+## NHL results, personnel and events
+
+Use [verified games](verified_games.csv) and the private `outcomes` table for final scores and winners. The [82 score differences](score_revisions.csv) compare shot-derived decisions, including one deciding goal on ties, with reconciled final scores. Dallas beat Arizona 5–4 on 4 February 2019. The incomplete shot record implied a 1–2 loss. This was the only winner change. The private working tables retain the original shot-derived winner. Intermediate files such as hockey_remaining and club_checks describe earlier steps.
+
+- [MoneyPuck.com](https://moneypuck.com/data.htm) supplied team and shot files for this non-commercial study. Of 8,771 regular and postseason games, 6,745 matched [published results](https://bet-done.com/en/knowledge/databases/ice-hockey/north-america-nhl/) by Eastern date and both teams. The importer selects result fields only. For 426 rows a retroactive Utah label was mapped to Arizona and flagged. Regulation totals agreed with the period check in 6,669 games. Other checks used linked team logs and contemporary reports, including the [21 January 2015 shootout](https://www.nhl.com/scores/htmlreports/20142015/SO020692.HTM). Sources can share upstream records.
+- The [final standings comparison](hockey_standings.csv) reconciles games played, wins, goals for and goals against for all 184 regular club-seasons from 2015–16 through 2020–21. The [earlier comparison](regular_teams.csv) retains differences against Hockey Archives. Partial endpoint seasons, exhibition and All-Star schedules are outside that check.
+- [Club histories](personnel.csv) include 246 season entries for coaches, general managers, captain fields and arenas. Vacancies and changes remain as published. Attendance is available in 197. The [coverage table](season_coverage.csv) includes only 55 explicitly dated injury entries from two clubs. Season context can extend beyond the calendar boundary. These histories provide no reliable pregame publication timestamp. Wikipedia contributors are credited by page in the source columns under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tables were extracted, normalized and joined.
+- [Annual team trends](team_years.csv) include every reconciled game for decisions and final scores. The separate regulation sample covers 8,662 games. Of 746,334 raw attempts, 724,471 are in the selected regulation periods, with 47,800 goals. The [109 exclusions](hockey_exceptions.csv) remain open for event recovery. The retained 3 August 2020 Tampa Bay–Washington game had corroborated 2–2 regulation and a 3–2 final. Only regulation enters the model.
+- Private shooter and goalie summaries retain 1,755 shooter IDs and 195 goalie IDs. Missing or zero identifiers account for 78 shooter attempts and 4,165 goalie attempts, including possible empty nets. Unattributed rows are retained separately. Expected goals sum MoneyPuck estimates for descriptive use. Neither model uses those estimates as historical pregame features.
+
+## Regulation forecasts
+
+[Model scores](rolling_scores.csv) compare the rolling model (unprefixed columns), shot simulation (`new_`) and pre-2021 phase distribution (`prior_`). Lower scores are better. Brier uses home win, regulation draw and away win. CRPS measures the full total-goals distribution.
+
+| 2021 group | Games | Reference Brier | Shot Brier | Rolling Brier | Reference CRPS | Shot CRPS | Rolling CRPS |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Regular | 1,349 | 0.6471 | 0.6477 | 0.6317 | 1.2924 | 1.2947 | 1.2893 |
+| Postseason | 84 | 0.6824 | 0.6822 | 0.6790 | 1.2856 | 1.2838 | 1.2867 |
+
+The [shot simulation](regulation_scores.csv) draws 20,000 paths per phase from pre-2021 games, sampling five-minute sequences by lead sign and converting shots by distance. The rolling model fits independent Poisson goal rates using the previous 365 days, holding out all games on the prediction date. It combines attack, opponent defense and phase-specific home and away averages. Shrinkage uses 30 league-average games, with neutral effects for unseen teams. These are research choices.
+
+[Paired differences](paired_intervals.csv) use 10,000 resamples of calendar weeks. The rolling regular-season Brier difference was −0.01545 with a descriptive 95% interval of −0.02344 to −0.00736. Its total-goals interval crosses zero. The shot simulation worsened regular-season CRPS. All playoff intervals cross zero with only nine weeks. The rolling model uses newer games than the static reference, so this comparison cannot isolate the effect of team strength. Historical selection, team dependence and testing several variants limit inference.
+
+## Availability and special games
+
+- [MLB transactions](roster_counts.csv) cover 84 monthly responses, 30 clubs, 1,862 players and 10,089 linked injured or disabled list transactions. Missing person links were skipped. The 47 records with effective dates after recording were ineligible for absence flags. Same-day transactions are withheld. The [hard exclusion](batter_error.csv) contradicted 278 appearances. The [revised test](revised_sensitivity.csv) accounts for earlier appearances, uses the first placement in a stint and reserves 15% of expected opportunities before rescaling to team totals. Of 3,286 flagged rows, 46 still played. Across 84,832 observations mean absolute error fell from 1.033 to 1.011 plate appearances. This is an outcome-informed heuristic. Dates alone cannot support a live injury claim.
+- [NBA special games](nba_events.csv) reconcile 17 exceptions with the [All-Star](https://www.nba.com/news/history-nba-all-star-game), [Rising Stars](https://www.nba.com/news/history-nba-rising-stars-challenge) and [play-in](https://www.nba.com/news/play-in-tournament-history) histories. Three earlier Rising Stars games were added. Thirteen MVP entries were recorded. The 21 May 2021 play-in now has Golden State hosting Memphis, 112–117. Exhibition side labels do not establish venue advantage.
+- For Toronto at Chicago on 13 May 2021 the [official bulletin](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2021-05-13_05PM.pdf) had Baynes out. [Raptors HQ](https://www.raptorshq.com/2021/5/13/22434245/game-thread-toronto-raptors-chicago-bulls-updates) listed him probable and Theis out 30 minutes before scheduled tipoff. The later official update was after tipoff. Nine of ten [reported statuses](media.csv) linked to players. The [alternative allocation](media_changes.csv) gives Baynes 10.72 minutes against 20.62 observed. The [rerun](nba_workload.csv) preserves minutes for other games. The [official-only run](../depth/nba_workload.csv) remains the comparison. Selecting this game after observing its outcome limits the interpretation.
+
+## Wind comparisons
+
+[Annual coverage](wind_years.csv) covers 1,138 outdoor NFL games. The [Iowa archive](https://mesonet.agron.iastate.edu/request/taf.php) provides terminal forecasts for 1,130. The [HRRR grid archive](https://hrrrzarr.s3.amazonaws.com/) provides 645 comparisons including the original eight. At the 637 overlapping games, mean absolute wind error was 2.69 mph for HRRR and 3.23 mph for terminal forecasts. [Unpaired games](wind_open.csv) include 493 missing grids and eight missing terminal winds. The 06 UTC grid cycle is evaluated at the hour containing kickoff, within 1.82 km of the airport. Stadium conditions can differ. Separate archives can share underlying atmospheric data. Cycle time alone cannot establish exact release time.
+
+## Outstanding evidence and reproduction
+
+The [six historical requests](../portfolio/pair_checks.csv) have 56 retrospective pairs, none eligible for live evaluation. [Prospective tracking](prospective.csv) still shows zero qualifying pairs and weeks. Each cohort needs at least 400 prospective settlements across 20 weeks plus the existing decision checks. Gaps also remain in full schedules, player participation and replacements, staffing and official timelines, detailed venue and pitch conditions, reports, awards, cross-source verification and phase-specific event models across sports.
+
+The [source receipts](verified_sources.csv) cover 1,905 successful cached responses from the selected domains, including search pages. [Local input hashes](input_hashes.csv) cover nine MoneyPuck files. Manual web checks and earlier source collections are linked separately. A first exploratory comparison used a hockey mirror excluded by the project’s source review. Nineteen exploratory files were isolated under the private excluded_hockey directory, outside the [manifest](manifest.csv). Neither that feed nor the related exploratory GitHub data enter the delivered calculations. The original shared cache remains intact.
+
+Run `python -m ml.pair_lab.extension.followup.verify` in the existing sports environment for offline verification. This checks the previous 114 artifacts, source receipts, joins, scoring totals, time cutoffs and output hashes. The private snapshot lives under `~/sports_private_data/expansion_20261213/followup`. Rebuilding requires the prior caches, linked manual observations and the same Python environment. Use the module prefix above with `geelong`, `special`, `baynes`, `availability`, `status`, `grid --write`, `vintages --write`, `vintages --2018 --write`, `nhl --extract --write`, `standings`, `season`, `correct`, `decisions --write`, `supplement`, `closing --write`, `people`, `ice`, `trends`, `intervals`, `register` and `verify --write`. For changed inputs use a separate snapshot. Byte checks establish reproducibility, while source quality requires separate review.
+
+The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at "www.retrosheet.org". The MLB crosswalk uses the [Chadwick Bureau register](https://github.com/chadwickbureau/register) under the [Open Data Commons Attribution License](https://opendatacommons.org/licenses/by/1-0/).

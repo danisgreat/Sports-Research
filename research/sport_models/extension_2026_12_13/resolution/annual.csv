@@ -1,0 +1,161 @@
+sport,rank,league,feed,phase,score_basis,year,games,first,last,mean_total,std_total,maximum,periods,venue
+American football,7,GFL,reviewed,playoff,final,2019,1,2019-10-12,2019-10-12,17.0,,17,0,1
+American football,9,LFA,season_table,regular,final,2020,20,2020-02-07,2020-03-14,35.2,11.687149938467055,59,0,20
+American football,11,NCAA Division II,season_table,regular,final,2020,2,2020-09-26,2020-10-24,46.0,21.213203435596427,61,0,2
+American football,12,NCAA Division III,reviewed,playoff,final,2019,1,2019-12-20,2019-12-20,55.0,,55,0,1
+American football,12,NCAA Division III,reviewed,regular,final,2020,1,2020-10-03,2020-10-03,71.0,,71,0,0
+American football,13,NAIA Football,reviewed,regular,final,2020,1,2020-09-12,2020-09-12,76.0,,76,0,0
+American football,14,NJCAA Football,reviewed,playoff,final,2015,1,2015-12-06,2015-12-06,79.0,,79,0,1
+American football,14,NJCAA Football,reviewed,playoff,final,2016,1,2016-12-03,2016-12-03,47.0,,47,0,0
+American football,14,NJCAA Football,reviewed,playoff,final,2017,1,2017-12-03,2017-12-03,59.0,,59,0,1
+American football,14,NJCAA Football,reviewed,playoff,final,2018,1,2018-12-05,2018-12-05,19.0,,19,0,1
+American football,14,NJCAA Football,reviewed,playoff,final,2019,1,2019-12-05,2019-12-05,37.0,,37,0,1
+American football,14,NJCAA Football,reviewed,playoff,final,2021,1,2021-06-05,2021-06-05,56.0,,56,0,1
+American football,14,NJCAA Football,reviewed,regular,final,2020,5,2020-10-16,2020-11-19,46.2,13.349157276772193,62,0,0
+American football,15,The Spring League,season_table,exhibition,final,2019,1,2019-04-07,2019-04-07,19.0,,19,0,0
+American football,15,The Spring League,season_table,playoff,final,2017,1,2017-04-25,2017-04-25,41.0,,41,0,0
+American football,15,The Spring League,season_table,playoff,final,2020,1,2020-12-15,2020-12-15,51.0,,51,0,0
+American football,15,The Spring League,season_table,regular,final,2017,2,2017-04-15,2017-04-16,20.0,5.656854249492381,24,0,0
+American football,15,The Spring League,season_table,regular,final,2018,4,2018-04-07,2018-04-12,37.25,14.056433876817168,51,0,0
+American football,15,The Spring League,season_table,regular,final,2019,3,2019-04-06,2019-04-15,47.333333333333336,6.8068592855540455,55,0,0
+American football,15,The Spring League,season_table,regular,final,2020,8,2020-10-27,2020-11-11,42.75,17.152675759609217,70,0,0
+American football,16,Italian Football League,reviewed,playoff,final,2016,1,2016-07-09,2016-07-09,62.0,,62,0,1
+American football,17,Austrian Football League,reviewed,championship_series,final,2020,3,2020-09-05,2020-09-26,61.0,12.767145334803704,75,0,3
+American football,17,Austrian Football League,reviewed,playoff,final,2016,1,2016-07-23,2016-07-23,58.0,,58,0,1
+American football,18,French Division 1 Élite,reviewed,regular,final,2020,1,2020-02-15,2020-02-15,34.0,,34,0,0
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,tournament,final,2015,1,2015-05-04,2015-05-04,86.0,,86,0,0
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,tournament,final,2017,1,2017-05-14,2017-05-14,70.0,,70,0,1
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,tournament,final,2019,1,2019-07-12,2019-07-12,78.0,,78,0,1
+Australian rules,12,Women's Under-18,national_championships,tournament,final,2017,15,2017-05-12,2017-07-14,70.66666666666667,20.845234695819798,111,0,15
+Australian rules,12,Women's Under-18,national_championships,tournament,final,2018,16,2018-05-25,2018-07-13,64.9375,17.867918177560586,105,0,16
+Australian rules,12,Women's Under-18,national_championships,tournament,final,2019,15,2019-05-31,2019-07-12,68.73333333333333,22.685636319885216,108,0,15
+Australian rules,12,Women's Under-19,national_championships,tournament,final,2021,7,2021-04-12,2021-05-23,70.14285714285714,18.933467471020474,98,0,7
+Australian rules,12,Youth Girls National,national_championships,tournament,final,2016,16,2016-05-02,2016-05-06,78.0625,15.039808287785227,107,0,16
+Australian rules,13,AFL Men's Under-19 Championships,reviewed,tournament,final,2016,1,2016-05-14,2016-05-14,195.0,,195,0,0
+Australian rules,13,AFL Men's Under-19 Championships,reviewed,tournament,final,2021,1,2021-08-28,2021-08-28,105.0,,105,0,1
+Australian rules,13,Under 18,national_championships,tournament,final,2015,18,2015-05-23,2015-07-02,139.94444444444446,27.914727764099542,183,0,18
+Australian rules,13,Under 18,national_championships,tournament,final,2016,15,2016-05-06,2016-06-29,155.06666666666666,24.67638161327162,197,0,15
+Australian rules,13,Under 18,national_championships,tournament,final,2017,10,2017-06-10,2017-07-05,152.1,18.929401000090365,176,0,10
+Australian rules,13,Under 18,national_championships,tournament,final,2018,10,2018-06-03,2018-07-04,141.3,25.122146051287533,177,0,10
+Australian rules,13,Under 18,national_championships,tournament,final,2019,10,2019-06-01,2019-07-03,118.9,21.020889081525024,155,0,10
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2015,6,2015-09-05,2015-09-27,136.5,35.30863916947239,177,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2016,6,2016-08-27,2016-09-17,150.66666666666666,21.266562173202015,181,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2017,6,2017-08-26,2017-09-16,149.5,28.556960622587273,187,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2018,6,2018-08-26,2018-09-15,120.0,34.52535300326414,162,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2019,6,2019-08-24,2019-09-14,140.66666666666666,24.097026095903765,171,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,playoff,final,2020,6,2020-09-19,2020-10-10,132.66666666666666,26.447432137481076,172,0,6
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,abandoned_draw,2017,1,2017-08-12,2017-08-12,29.0,,29,0,1
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2015,72,2015-04-10,2015-08-29,159.69444444444446,36.73032246549716,274,0,72
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2016,72,2016-04-02,2016-08-20,149.77777777777777,30.182180276775586,213,0,72
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2017,71,2017-04-01,2017-08-20,175.19718309859155,30.01648105306238,252,0,71
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2018,90,2018-04-07,2018-08-18,152.64444444444445,33.60855666565531,231,0,90
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2019,90,2019-04-06,2019-08-17,149.33333333333334,29.83776356953485,218,0,90
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2020,45,2020-07-18,2020-09-12,162.6888888888889,43.918220603868974,281,0,45
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,regular,final,2021,50,2021-04-10,2021-06-19,146.02,33.2132810907975,232,0,50
+Australian rules,17,VAFA Premier Division,reviewed,playoff,final,2015,1,2015-09-20,2015-09-20,218.0,,218,0,1
+Australian rules,17,VAFA Premier Division,reviewed,playoff,final,2016,1,2016-09-18,2016-09-18,115.0,,115,0,1
+Australian rules,17,VAFA Premier Division,reviewed,playoff,final,2017,1,2017-09-24,2017-09-24,137.0,,137,0,1
+Australian rules,17,VAFA Premier Division,reviewed,playoff,final,2018,1,2018-09-16,2018-09-16,165.0,,165,0,1
+Australian rules,17,VAFA Premier Division,reviewed,playoff,final,2019,1,2019-09-22,2019-09-22,192.0,,192,0,1
+Australian rules,17,VAFA Premier Division,reviewed,regular,final,2021,1,2021-04-10,2021-04-10,184.0,,184,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,playoff,final,2015,1,2015-09-19,2015-09-19,165.0,,165,0,1
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,playoff,final,2017,1,2017-09-23,2017-09-23,126.0,,126,0,1
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,playoff,final,2018,1,2018-09-22,2018-09-22,167.0,,167,0,1
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,playoff,final,2019,1,2019-09-21,2019-09-21,144.0,,144,0,1
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,regular,final,2016,1,2016-04-09,2016-04-09,216.0,,216,0,1
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,regular,final,2021,3,2021-04-17,2021-04-17,175.0,50.08991914547278,218,0,3
+Australian rules,19,Essendon District Football League Premier Division,reviewed,playoff,final,2015,1,2015-09-12,2015-09-12,256.0,,256,0,1
+Australian rules,19,Essendon District Football League Premier Division,reviewed,playoff,final,2016,1,2016-09-10,2016-09-10,153.0,,153,0,1
+Australian rules,19,Essendon District Football League Premier Division,reviewed,playoff,final,2017,1,2017-09-16,2017-09-16,153.0,,153,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,playoff,final,2018,4,2018-09-01,2018-09-16,143.75,36.426867373776005,176,0,1
+Australian rules,19,Essendon District Football League Premier Division,reviewed,playoff,final,2019,1,2019-09-21,2019-09-21,142.0,,142,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,regular,final,2021,1,2021-04-02,2021-04-02,208.0,,208,0,0
+Australian rules,20,Geelong Football Netball League,reviewed,playoff,final,2015,1,2015-09-26,2015-09-26,168.0,,168,0,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2015,248,2015-06-01,2015-12-21,158.51209677419354,17.6545762793088,203,248,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2016,572,2016-01-05,2016-12-21,157.36713286713288,16.584069228795077,221,572,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2017,419,2017-01-10,2017-12-23,161.53460620525058,17.72910510901676,217,419,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2018,405,2018-01-05,2018-12-22,160.99753086419753,17.176068252686672,203,405,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2019,479,2019-01-05,2019-12-23,159.84133611691024,16.36188176158521,212,479,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2020,279,2020-01-08,2020-12-24,158.7562724014337,18.96621632257196,216,279,0
+Basketball,0,argentina-argentina-liga-nacional,candidate_archive,unclassified,final,2021,344,2021-01-07,2021-12-23,155.11337209302326,16.339918610548082,199,344,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2015,63,2015-10-09,2015-12-31,150.03174603174602,15.642135253516335,185,63,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2016,102,2016-01-02,2016-12-31,149.3921568627451,16.364751339112733,190,102,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2017,120,2017-01-06,2017-12-31,151.59166666666667,17.262917868463987,190,120,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2018,56,2018-01-03,2018-12-30,152.35714285714286,16.71953519517983,186,56,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2019,72,2019-01-04,2019-12-29,154.79166666666666,16.498346054535624,192,72,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2020,85,2020-01-03,2020-12-20,154.03529411764706,18.52183207205276,199,85,0
+Basketball,0,australia-wnbl,candidate_archive,unclassified,final,2021,14,2021-12-04,2021-12-31,145.78571428571428,23.61934855946765,188,14,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2015,82,2015-11-02,2015-12-22,155.1951219512195,19.27221439056261,225,82,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2016,226,2016-01-08,2016-12-22,156.38053097345133,16.13268240233446,202,226,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2017,236,2017-01-03,2017-12-30,154.0593220338983,16.192875960706672,200,236,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2018,220,2018-01-03,2018-12-18,152.91363636363636,16.673791959678915,206,220,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2019,236,2019-01-05,2019-12-29,159.60593220338984,16.01387054292612,208,236,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2020,171,2020-01-13,2020-12-30,162.18713450292398,16.34085671595019,209,171,0
+Basketball,0,brazil-brazil-nbb,candidate_archive,unclassified,final,2021,255,2021-01-04,2021-12-30,156.45490196078433,16.19701918874539,203,255,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2015,77,2015-10-02,2015-12-30,159.8961038961039,18.614923565716968,204,77,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2016,203,2016-01-02,2016-12-31,160.99507389162562,15.989630778883171,201,203,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2017,222,2017-01-04,2017-12-31,166.3153153153153,16.44735574449884,209,222,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2018,198,2018-01-03,2018-12-30,171.41414141414143,15.14968301490106,215,198,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2019,273,2019-01-03,2019-12-30,171.98534798534797,15.834616466679684,221,273,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2020,142,2020-01-03,2020-12-30,174.42253521126761,16.918798116217737,245,142,0
+Basketball,0,finland-korisliiga,candidate_archive,unclassified,final,2021,91,2021-01-06,2021-04-25,177.73626373626374,19.2906627758009,228,91,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2015,84,2015-06-03,2015-12-31,157.66666666666666,13.956328903614427,189,84,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2016,187,2016-01-02,2016-12-29,160.3475935828877,15.597147246933948,202,187,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2017,191,2017-01-07,2017-12-18,160.56020942408378,15.582895074512917,196,191,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2018,199,2018-01-02,2018-12-26,164.4824120603015,14.47702611248844,200,199,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2019,204,2019-01-02,2019-12-30,166.61274509803923,16.39151631807261,207,204,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2020,162,2020-01-01,2020-12-31,169.70987654320987,15.523447341875062,227,162,0
+Basketball,0,israel-israeli-basketball-super-league,candidate_archive,unclassified,final,2021,210,2021-01-03,2021-12-30,168.65714285714284,17.711580063695614,220,210,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2015,145,2015-09-16,2015-12-30,5.731034482758621,2.522826821724748,13,145,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2016,296,2016-01-03,2016-12-30,5.655405405405405,2.191548753001913,13,296,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2017,315,2017-01-04,2017-12-30,5.809523809523809,2.4329030577571396,13,315,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2018,312,2018-01-03,2018-12-30,5.862179487179487,2.5175102013662274,15,312,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2019,337,2019-01-04,2019-12-29,6.382789317507418,2.465005178470331,14,337,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2020,263,2020-01-03,2020-11-28,6.422053231939164,2.4542781554524575,12,263,0
+Ice hockey,0,finland-mestis,candidate_archive,unclassified,regulation,2021,290,2021-02-11,2021-12-30,6.075862068965518,2.4539573536864823,14,290,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2015,160,2015-09-06,2015-12-22,6.81875,3.06711483257905,18,160,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2016,194,2016-01-03,2016-12-22,6.11340206185567,2.857138278629189,15,194,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2017,115,2017-01-03,2017-12-03,6.3130434782608695,2.6370012786699775,13,115,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2018,57,2018-01-05,2018-12-22,6.456140350877193,3.2241841461866447,17,57,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2019,72,2019-01-02,2019-12-22,6.430555555555555,3.061926066433794,15,72,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2020,76,2020-01-03,2020-12-11,6.197368421052632,3.1241841040165146,18,76,0
+Ice hockey,0,poland-polska-hokej-liga,candidate_archive,unclassified,regulation,2021,145,2021-01-05,2021-12-30,5.793103448275862,2.5273409163149503,13,145,0
+Rugby league,4,Oceania Cup,oceania,tournament,final,2019,6,2019-06-22,2019-11-09,40.0,13.386560424545209,62,0,6
+Rugby league,10,Elite 1,reviewed,playoff,final,2015,1,2015-05-09,2015-05-09,32.0,,32,0,1
+Rugby league,10,Elite 1,reviewed,playoff,final,2016,1,2016-05-21,2016-05-21,50.0,,50,0,1
+Rugby league,14,NSW Women's Premiership,league_unlimited,playoff,final,2017,6,2017-09-02,2017-09-24,42.666666666666664,5.7503623074260855,50,0,6
+Rugby league,14,NSW Women's Premiership,league_unlimited,regular,final,2017,53,2017-04-29,2017-08-20,53.0188679245283,18.025079287180507,100,0,53
+Rugby league,19,French Elite 2,reviewed,playoff,final,2015,1,2015-05-17,2015-05-17,35.0,,35,0,1
+Rugby league,19,French Elite 2,reviewed,playoff,final,2016,1,2016-05-15,2016-05-15,38.0,,38,0,1
+Rugby league,19,French Elite 2,reviewed,playoff,final,2017,1,2017-06-03,2017-06-03,23.0,,23,0,1
+Rugby league,20,New Zealand National Premiership,reviewed,playoff,final,2018,1,2018-10-05,2018-10-05,71.0,,71,0,0
+Rugby league,20,New Zealand National Premiership,reviewed,playoff,final,2019,1,2019-10-05,2019-10-05,38.0,,38,0,1
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2015,61,2015-10-08,2015-12-31,2.7540983606557377,1.6897311196846088,6,61,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2016,140,2016-01-01,2016-12-31,3.2785714285714285,1.6796190778446807,9,140,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2017,142,2017-01-01,2017-12-31,2.9225352112676055,1.6971981234913556,9,142,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2018,111,2018-01-01,2018-12-31,3.009009009009009,1.5045113703639676,10,111,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2019,150,2019-01-01,2019-12-31,3.1333333333333333,1.9375022551765755,10,150,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2020,93,2020-01-01,2020-12-31,2.806451612903226,1.895406716226322,8,93,0
+Soccer,0,australia-a-league-men,candidate_archive,unclassified,regulation,2021,188,2021-01-02,2021-12-26,2.856382978723404,1.6916314000749164,9,188,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2015,100,2015-07-25,2015-12-13,2.87,1.6246522549441,8,100,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2016,180,2016-02-06,2016-12-18,2.6166666666666667,1.4958975557192091,9,180,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2017,180,2017-02-11,2017-12-17,2.727777777777778,1.703858767311644,7,180,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2018,172,2018-02-03,2018-12-16,2.854651162790698,1.7923917815738863,8,172,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2019,195,2019-02-22,2019-12-15,3.287179487179487,1.7526385833082556,9,195,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2020,158,2020-02-14,2020-12-20,3.2025316455696204,1.83650004177805,10,158,0
+Soccer,0,austria-austrian-bundesliga,candidate_archive,unclassified,regulation,2021,234,2021-01-17,2021-12-12,2.905982905982906,1.7748017164612364,9,234,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2015,168,2015-07-24,2015-12-27,2.8154761904761907,1.5616660877055604,8,168,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2016,296,2016-01-15,2016-12-27,2.902027027027027,1.6976142619328787,7,296,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2017,332,2017-01-20,2017-12-27,2.852409638554217,1.725732098501402,8,332,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2018,305,2018-01-16,2018-12-27,2.960655737704918,1.683440896736248,8,305,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2019,329,2019-01-18,2019-12-27,2.939209726443769,1.5048541321103177,8,329,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2020,233,2020-01-17,2020-12-30,2.9570815450643777,1.7114860646105836,10,233,0
+Soccer,0,belgium-pro-league,candidate_archive,unclassified,regulation,2021,351,2021-01-06,2021-12-27,3.0854700854700856,1.6813565079898154,9,351,0
+Tennis,17,w100-cairo-1,umpiry,main_draw,sets,2020,31,2020-02-11,2020-02-16,2.3548387096774195,0.48637345711392,3,31,0
+Tennis,17,w100-charleston,reviewed,main_draw,sets,2021,1,2021-05-09,2021-05-09,2.0,,2,1,1
+Tennis,17,w100-nicholasville-1,umpiry,main_draw,sets,2020,30,2020-02-11,2020-02-16,2.3,0.46609159969939895,3,30,0
+Tennis,18,w60-andrezieux,reviewed,main_draw,sets,2021,1,2021-01-31,2021-01-31,3.0,,3,1,1
+Tennis,19,m25-los-angeles-1,umpiry,main_draw,sets,2020,30,2020-01-07,2020-01-12,2.4,0.4982728791224398,3,30,0
+Tennis,19,m25-rancho-santa-fe-1,umpiry,main_draw,sets,2020,30,2020-01-14,2020-01-19,2.2333333333333334,0.4301830671520763,3,30,0
+Tennis,19,m25-villena-1,umpiry,main_draw,sets,2021,30,2021-02-02,2021-02-07,2.3666666666666667,0.4901325178535611,3,30,0
+Tennis,20,m15-manacor,reviewed,main_draw,sets,2021,1,2021-01-11,2021-01-11,2.0,,2,1,1

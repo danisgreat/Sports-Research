@@ -1,0 +1,30 @@
+sport,lane,FIXTURE_CONFLICT,IDENTITY_UNCONFIRMED,NO_MATCH_PLAYED,NO_NARRATIVE,SEARCH_PENDING,VERIFIED_MATCH_REPORT,VERIFIED_MATCH_SECTION
+American football,austrian_football,0,0,0,0,26,1,0
+American football,italian_football,0,0,0,0,28,1,0
+American football,nfl,0,0,0,0,508,1,0
+American football,spring_league,0,0,0,0,24,1,0
+Australian rules,aflw,0,7,0,22,0,39,0
+Australian rules,sydney_afl,0,0,0,0,50,0,0
+Baseball,npb,0,0,0,0,875,1,0
+Baseball,olympic_team,0,0,0,0,10,6,0
+Basketball,euroleague,0,0,0,0,483,1,0
+Basketball,nba,0,0,0,0,1697,1,0
+Basketball,olympic_team,0,0,0,0,49,3,0
+Basketball,wnba,0,0,0,0,199,5,5
+Cricket,cricket_original,0,0,0,0,1199,0,0
+Cricket,cricket_top20,0,0,0,0,600,1,0
+Ice hockey,nhl_playoffs,0,0,0,0,61,1,22
+Rugby league,elite2,0,0,0,0,45,0,0
+Rugby league,elite_one,0,0,0,0,90,0,0
+Rugby league,state_rugby,5,0,0,0,302,1,0
+Rugby union,prod2,0,0,0,0,363,1,0
+Rugby union,rugby_union,0,0,0,0,475,1,0
+Soccer,argentina,0,0,0,0,352,0,0
+Soccer,concacaf,0,0,0,0,28,1,0
+Soccer,j1_openfootball,0,0,0,0,0,380,0
+Soccer,soccer_half_time,0,0,0,0,798,0,0
+Soccer,statsbomb_euro,0,0,0,0,43,8,0
+Tennis,atp_cup,0,0,0,0,37,0,6
+Tennis,laver_cup,0,0,0,0,8,1,0
+Tennis,next_gen,0,0,0,0,14,1,0
+Tennis,olympic_tennis,0,0,2,0,205,1,0

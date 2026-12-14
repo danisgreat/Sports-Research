@@ -1,0 +1,19 @@
+sport,rank,year,competition,status_now,action
+Baseball,11,2020,Tokyo Olympic baseball,off_cycle,identify and rank an active replacement
+Baseball,17,2020,MiLB Double-A,cancelled,identify and rank an active replacement
+Baseball,18,2020,MiLB High-A / Low-A,cancelled,identify and rank an active replacement
+Baseball,19,2020,Atlantic League,cancelled,identify and rank an active replacement
+American football,10,2020,IFAF World Championship,off_cycle,identify and rank an active replacement
+American football,16,2020,Italian Football League,cancelled,identify and rank an active replacement
+American football,19,2020,BAFA National Leagues Premier Division,cancelled,identify and rank an active replacement
+American football,20,2020,Fan Controlled Football,pre_launch,identify and rank an active replacement
+Rugby league,16,2015,Jersey Flegg Cup,hiatus,identify and rank an active replacement
+Australian rules,6,2020,VFLW,cancelled,identify and rank an active replacement
+Australian rules,8,2020,Coates Talent League / predecessor,cancelled,identify and rank an active replacement
+Australian rules,10,2020,AFL International Cup,cancelled,identify and rank an active replacement
+Australian rules,12,2020,AFL Women's Under-19 Championships,format_replaced,identify and rank an active replacement
+Australian rules,13,2020,AFL Men's Under-19 Championships,format_replaced,identify and rank an active replacement
+Australian rules,17,2020,VAFA Premier Division,cancelled,identify and rank an active replacement
+Australian rules,18,2020,Eastern Football Netball League Premier Division,cancelled,identify and rank an active replacement
+Australian rules,19,2020,Essendon District Football League Premier Division,cancelled,identify and rank an active replacement
+Australian rules,20,2020,Geelong Football Netball League,cancelled,identify and rank an active replacement

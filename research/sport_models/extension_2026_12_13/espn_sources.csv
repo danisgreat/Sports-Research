@@ -1,0 +1,13 @@
+url,sha256,records,error
+https://raw.githubusercontent.com/sportsdataverse/wehoop-data/main/wbb_schedule_master.parquet,d33cf79a406b97dba3db1ee7e00fe0bdf2293dabad23f9e16182d2eabd3e6ced,37279,
+https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/mbb_schedule_master.parquet,813e6f068c765ee5af12327412654d71e247857271d333d15a16d11b1c3a5a8a,39791,
+https://raw.githubusercontent.com/sportsdataverse/wehoop-data/main/wnba_schedule_master.parquet,7485c2ab6fe1d9ac42451b981d364d52bc4cb10c162355bbc8fb5924995a6a97,1466,
+https://raw.githubusercontent.com/sportsdataverse/hoopR-data/main/nba_schedule_master.parquet,eb0d49f9a08a23096e7d7863efce66fb3a755e7b5d98f37cf610df9a273bff89,8923,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2014.parquet,d8cf77379f82118da0ab6b3058be57f1a29ba45d57fb3b30f7f152fdec37c3b4,0,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2015.parquet,baa59fc3e7e88c7ba8919e8f2ca6759a766c128c5e842fcb6403edfbcc81f877,829,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2016.parquet,c7d6e512b176a6c5ef82dcd6eefcd29e0e920bb5f2eb96a76af00ebaf7e992eb,832,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2017.parquet,3f8423a78533841e0aa65c8e3c0111ad6aeabd0c230391e9d6fb1598fd31194d,834,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2018.parquet,73ed768e8066f9adaa4283ea6faa17be4d499e8f1cbd8b8f34014d2e2204a978,845,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2019.parquet,b5fa31ace72e15458e63641e9fae4de93847c31f06ddff2ab591001f7925e8eb,848,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2020.parquet,7790c46329f3e2df3ba14380c7c18012805ba91920acf054cdc0ad1e9bec61fe,542,
+https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/parquet/schedules_2021.parquet,0e4d88d35c1a0fa5ae9be5d9560bdce578a6ca5f35e3fcfe95ba0bdc4c415ee4,849,

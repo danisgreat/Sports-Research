@@ -1,0 +1,455 @@
+sport,competition,field,history,both_present,missing_either
+basketball,Basketball/Basketball Champions League,poss_est,149,0,149
+basketball,Basketball/Basketball Champions League,off_rating,149,0,149
+basketball,Basketball/Basketball Champions League,def_rating,149,0,149
+basketball,Basketball/Basketball Champions League,efg_pct,149,0,149
+basketball,Basketball/Basketball Champions League,tov_pct,149,0,149
+basketball,Basketball/Basketball Champions League,orb_pct,149,0,149
+basketball,Basketball/EuroCup,poss_est,220,0,220
+basketball,Basketball/EuroCup,off_rating,220,0,220
+basketball,Basketball/EuroCup,def_rating,220,0,220
+basketball,Basketball/EuroCup,efg_pct,220,0,220
+basketball,Basketball/EuroCup,tov_pct,220,0,220
+basketball,Basketball/EuroCup,orb_pct,220,0,220
+basketball,Basketball/EuroLeague,poss_est,2168,0,2168
+basketball,Basketball/EuroLeague,off_rating,2168,0,2168
+basketball,Basketball/EuroLeague,def_rating,2168,0,2168
+basketball,Basketball/EuroLeague,efg_pct,2168,0,2168
+basketball,Basketball/EuroLeague,tov_pct,2168,0,2168
+basketball,Basketball/EuroLeague,orb_pct,2168,0,2168
+basketball,Basketball/LBA Serie A,poss_est,89,0,89
+basketball,Basketball/LBA Serie A,off_rating,89,0,89
+basketball,Basketball/LBA Serie A,def_rating,89,0,89
+basketball,Basketball/LBA Serie A,efg_pct,89,0,89
+basketball,Basketball/LBA Serie A,tov_pct,89,0,89
+basketball,Basketball/LBA Serie A,orb_pct,89,0,89
+basketball,Basketball/Liga ACB,poss_est,202,0,202
+basketball,Basketball/Liga ACB,off_rating,202,0,202
+basketball,Basketball/Liga ACB,def_rating,202,0,202
+basketball,Basketball/Liga ACB,efg_pct,202,0,202
+basketball,Basketball/Liga ACB,tov_pct,202,0,202
+basketball,Basketball/Liga ACB,orb_pct,202,0,202
+basketball,Basketball/NBA,poss_est,8100,8100,0
+basketball,Basketball/NBA,off_rating,8100,8100,0
+basketball,Basketball/NBA,def_rating,8100,8100,0
+basketball,Basketball/NBA,efg_pct,8100,8100,0
+basketball,Basketball/NBA,tov_pct,8100,8100,0
+basketball,Basketball/NBA,orb_pct,8100,8100,0
+basketball,Basketball/NBL,poss_est,1045,784,261
+basketball,Basketball/NBL,off_rating,1045,784,261
+basketball,Basketball/NBL,def_rating,1045,784,261
+basketball,Basketball/NBL,efg_pct,1045,784,261
+basketball,Basketball/NBL,tov_pct,1045,784,261
+basketball,Basketball/NBL,orb_pct,1045,784,261
+basketball,Basketball/NCAA Division I Men,poss_est,37238,33949,3289
+basketball,Basketball/NCAA Division I Men,off_rating,37238,33943,3295
+basketball,Basketball/NCAA Division I Men,def_rating,37238,33943,3295
+basketball,Basketball/NCAA Division I Men,efg_pct,37238,33943,3295
+basketball,Basketball/NCAA Division I Men,tov_pct,37238,33943,3295
+basketball,Basketball/NCAA Division I Men,orb_pct,37238,33943,3295
+basketball,Basketball/Turkish Super League,poss_est,52,0,52
+basketball,Basketball/Turkish Super League,off_rating,52,0,52
+basketball,Basketball/Turkish Super League,def_rating,52,0,52
+basketball,Basketball/Turkish Super League,efg_pct,52,0,52
+basketball,Basketball/Turkish Super League,tov_pct,52,0,52
+basketball,Basketball/Turkish Super League,orb_pct,52,0,52
+basketball,Basketball/WNBA,poss_est,1632,1632,0
+basketball,Basketball/WNBA,off_rating,1632,1632,0
+basketball,Basketball/WNBA,def_rating,1632,1632,0
+basketball,Basketball/WNBA,efg_pct,1632,1632,0
+basketball,Basketball/WNBA,tov_pct,1632,1632,0
+basketball,Basketball/WNBA,orb_pct,1632,1632,0
+american_football,American Football/CFL,yards_per_play,498,0,498
+american_football,American Football/CFL,yards_per_rush,498,0,498
+american_football,American Football/CFL,yards_per_pass_att,498,0,498
+american_football,American Football/CFL,sack_rate_taken,498,0,498
+american_football,American Football/CFL,turnover_margin,498,0,498
+american_football,American Football/ELF,yards_per_play,421,0,421
+american_football,American Football/ELF,yards_per_rush,421,0,421
+american_football,American Football/ELF,yards_per_pass_att,421,0,421
+american_football,American Football/ELF,sack_rate_taken,421,0,421
+american_football,American Football/ELF,turnover_margin,421,0,421
+american_football,American Football/NCAA FBS,yards_per_play,5415,2287,3128
+american_football,American Football/NCAA FBS,yards_per_rush,5415,2280,3135
+american_football,American Football/NCAA FBS,yards_per_pass_att,5415,3341,2074
+american_football,American Football/NCAA FBS,sack_rate_taken,5415,0,5415
+american_football,American Football/NCAA FBS,turnover_margin,5415,1920,3495
+american_football,American Football/NCAA FCS,yards_per_play,4151,518,3633
+american_football,American Football/NCAA FCS,yards_per_rush,4151,501,3650
+american_football,American Football/NCAA FCS,yards_per_pass_att,4151,1161,2990
+american_football,American Football/NCAA FCS,sack_rate_taken,4151,0,4151
+american_football,American Football/NCAA FCS,turnover_margin,4151,569,3582
+american_football,American Football/NFL,yards_per_play,1604,0,1604
+american_football,American Football/NFL,yards_per_rush,1604,1604,0
+american_football,American Football/NFL,yards_per_pass_att,1604,1600,4
+american_football,American Football/NFL,sack_rate_taken,1604,1583,21
+american_football,American Football/NFL,turnover_margin,1604,0,1604
+american_football,American Football/UFL,yards_per_play,129,0,129
+american_football,American Football/UFL,yards_per_rush,129,0,129
+american_football,American Football/UFL,yards_per_pass_att,129,0,129
+american_football,American Football/UFL,sack_rate_taken,129,0,129
+american_football,American Football/UFL,turnover_margin,129,0,129
+american_football,American Football/USFL,yards_per_play,86,0,86
+american_football,American Football/USFL,yards_per_rush,86,0,86
+american_football,American Football/USFL,yards_per_pass_att,86,0,86
+american_football,American Football/USFL,sack_rate_taken,86,0,86
+american_football,American Football/USFL,turnover_margin,86,0,86
+american_football,American Football/XFL,yards_per_play,43,0,43
+american_football,American Football/XFL,yards_per_rush,43,0,43
+american_football,American Football/XFL,yards_per_pass_att,43,0,43
+american_football,American Football/XFL,sack_rate_taken,43,0,43
+american_football,American Football/XFL,turnover_margin,43,0,43
+ice_hockey,Ice Hockey/Champions Hockey League,regulation_goals,514,514,0
+ice_hockey,Ice Hockey/Champions Hockey League,corsi_for_pct,514,0,514
+ice_hockey,Ice Hockey/Champions Hockey League,xg_for_pct,514,0,514
+ice_hockey,Ice Hockey/Champions Hockey League,shooting_pct,514,0,514
+ice_hockey,Ice Hockey/Champions Hockey League,save_pct,514,0,514
+ice_hockey,Ice Hockey/Champions Hockey League,special_teams_net,514,0,514
+ice_hockey,Ice Hockey/Czech Extraliga,regulation_goals,2240,2240,0
+ice_hockey,Ice Hockey/Czech Extraliga,corsi_for_pct,2240,0,2240
+ice_hockey,Ice Hockey/Czech Extraliga,xg_for_pct,2240,0,2240
+ice_hockey,Ice Hockey/Czech Extraliga,shooting_pct,2240,0,2240
+ice_hockey,Ice Hockey/Czech Extraliga,save_pct,2240,0,2240
+ice_hockey,Ice Hockey/Czech Extraliga,special_teams_net,2240,0,2240
+ice_hockey,Ice Hockey/DEL,regulation_goals,2331,2331,0
+ice_hockey,Ice Hockey/DEL,corsi_for_pct,2331,0,2331
+ice_hockey,Ice Hockey/DEL,xg_for_pct,2331,0,2331
+ice_hockey,Ice Hockey/DEL,shooting_pct,2331,0,2331
+ice_hockey,Ice Hockey/DEL,save_pct,2331,0,2331
+ice_hockey,Ice Hockey/DEL,special_teams_net,2331,0,2331
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,regulation_goals,1289,1289,0
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,corsi_for_pct,1289,0,1289
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,xg_for_pct,1289,0,1289
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,shooting_pct,1289,0,1289
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,save_pct,1289,0,1289
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,special_teams_net,1289,0,1289
+ice_hockey,Ice Hockey/HockeyAllsvenskan,regulation_goals,2599,2599,0
+ice_hockey,Ice Hockey/HockeyAllsvenskan,corsi_for_pct,2599,0,2599
+ice_hockey,Ice Hockey/HockeyAllsvenskan,xg_for_pct,2599,0,2599
+ice_hockey,Ice Hockey/HockeyAllsvenskan,shooting_pct,2599,2599,0
+ice_hockey,Ice Hockey/HockeyAllsvenskan,save_pct,2599,2599,0
+ice_hockey,Ice Hockey/HockeyAllsvenskan,special_teams_net,2599,0,2599
+ice_hockey,Ice Hockey/ICE Hockey League,regulation_goals,1834,1834,0
+ice_hockey,Ice Hockey/ICE Hockey League,corsi_for_pct,1834,0,1834
+ice_hockey,Ice Hockey/ICE Hockey League,xg_for_pct,1834,0,1834
+ice_hockey,Ice Hockey/ICE Hockey League,shooting_pct,1834,0,1834
+ice_hockey,Ice Hockey/ICE Hockey League,save_pct,1834,0,1834
+ice_hockey,Ice Hockey/ICE Hockey League,special_teams_net,1834,0,1834
+ice_hockey,Ice Hockey/IIHF World Championship,regulation_goals,384,384,0
+ice_hockey,Ice Hockey/IIHF World Championship,corsi_for_pct,384,0,384
+ice_hockey,Ice Hockey/IIHF World Championship,xg_for_pct,384,0,384
+ice_hockey,Ice Hockey/IIHF World Championship,shooting_pct,384,0,384
+ice_hockey,Ice Hockey/IIHF World Championship,save_pct,384,0,384
+ice_hockey,Ice Hockey/IIHF World Championship,special_teams_net,384,0,384
+ice_hockey,Ice Hockey/KHL,regulation_goals,4303,4303,0
+ice_hockey,Ice Hockey/KHL,corsi_for_pct,4303,0,4303
+ice_hockey,Ice Hockey/KHL,xg_for_pct,4303,0,4303
+ice_hockey,Ice Hockey/KHL,shooting_pct,4303,0,4303
+ice_hockey,Ice Hockey/KHL,save_pct,4303,0,4303
+ice_hockey,Ice Hockey/KHL,special_teams_net,4303,0,4303
+ice_hockey,Ice Hockey/Liiga,regulation_goals,3266,3266,0
+ice_hockey,Ice Hockey/Liiga,corsi_for_pct,3266,0,3266
+ice_hockey,Ice Hockey/Liiga,xg_for_pct,3266,3265,1
+ice_hockey,Ice Hockey/Liiga,shooting_pct,3266,2993,273
+ice_hockey,Ice Hockey/Liiga,save_pct,3266,2993,273
+ice_hockey,Ice Hockey/Liiga,special_teams_net,3266,2473,793
+ice_hockey,Ice Hockey/NHL,regulation_goals,8405,8405,0
+ice_hockey,Ice Hockey/NHL,corsi_for_pct,8405,8405,0
+ice_hockey,Ice Hockey/NHL,xg_for_pct,8405,8405,0
+ice_hockey,Ice Hockey/NHL,shooting_pct,8405,8405,0
+ice_hockey,Ice Hockey/NHL,save_pct,8405,8405,0
+ice_hockey,Ice Hockey/NHL,special_teams_net,8405,0,8405
+ice_hockey,Ice Hockey/National League,regulation_goals,2260,2260,0
+ice_hockey,Ice Hockey/National League,corsi_for_pct,2260,0,2260
+ice_hockey,Ice Hockey/National League,xg_for_pct,2260,0,2260
+ice_hockey,Ice Hockey/National League,shooting_pct,2260,0,2260
+ice_hockey,Ice Hockey/National League,save_pct,2260,0,2260
+ice_hockey,Ice Hockey/National League,special_teams_net,2260,0,2260
+ice_hockey,Ice Hockey/Norway Eliteserien,regulation_goals,1228,1228,0
+ice_hockey,Ice Hockey/Norway Eliteserien,corsi_for_pct,1228,0,1228
+ice_hockey,Ice Hockey/Norway Eliteserien,xg_for_pct,1228,0,1228
+ice_hockey,Ice Hockey/Norway Eliteserien,shooting_pct,1228,0,1228
+ice_hockey,Ice Hockey/Norway Eliteserien,save_pct,1228,0,1228
+ice_hockey,Ice Hockey/Norway Eliteserien,special_teams_net,1228,0,1228
+ice_hockey,Ice Hockey/PWHL,regulation_goals,0,0,0
+ice_hockey,Ice Hockey/PWHL,corsi_for_pct,0,0,0
+ice_hockey,Ice Hockey/PWHL,xg_for_pct,0,0,0
+ice_hockey,Ice Hockey/PWHL,shooting_pct,0,0,0
+ice_hockey,Ice Hockey/PWHL,save_pct,0,0,0
+ice_hockey,Ice Hockey/PWHL,special_teams_net,0,0,0
+ice_hockey,Ice Hockey/SHL,regulation_goals,2636,2636,0
+ice_hockey,Ice Hockey/SHL,corsi_for_pct,2636,0,2636
+ice_hockey,Ice Hockey/SHL,xg_for_pct,2636,0,2636
+ice_hockey,Ice Hockey/SHL,shooting_pct,2636,2636,0
+ice_hockey,Ice Hockey/SHL,save_pct,2636,2636,0
+ice_hockey,Ice Hockey/SHL,special_teams_net,2636,0,2636
+ice_hockey,Ice Hockey/Slovak Extraliga,regulation_goals,1890,1890,0
+ice_hockey,Ice Hockey/Slovak Extraliga,corsi_for_pct,1890,0,1890
+ice_hockey,Ice Hockey/Slovak Extraliga,xg_for_pct,1890,0,1890
+ice_hockey,Ice Hockey/Slovak Extraliga,shooting_pct,1890,0,1890
+ice_hockey,Ice Hockey/Slovak Extraliga,save_pct,1890,0,1890
+ice_hockey,Ice Hockey/Slovak Extraliga,special_teams_net,1890,0,1890
+rugby_league,Rugby League/Challenge Cup,tries,365,296,69
+rugby_league,Rugby League/Challenge Cup,goals,365,296,69
+rugby_league,Rugby League/Challenge Cup,field_goals,365,296,69
+rugby_league,Rugby League/Challenge Cup,sin_bins,365,296,69
+rugby_league,Rugby League/Championship,tries,1135,1135,0
+rugby_league,Rugby League/Championship,goals,1135,1135,0
+rugby_league,Rugby League/Championship,field_goals,1135,1135,0
+rugby_league,Rugby League/Championship,sin_bins,1135,1135,0
+rugby_league,Rugby League/Internationals,tries,213,213,0
+rugby_league,Rugby League/Internationals,goals,213,213,0
+rugby_league,Rugby League/Internationals,field_goals,213,213,0
+rugby_league,Rugby League/Internationals,sin_bins,213,213,0
+rugby_league,Rugby League/League One,tries,489,489,0
+rugby_league,Rugby League/League One,goals,489,489,0
+rugby_league,Rugby League/League One,field_goals,489,489,0
+rugby_league,Rugby League/League One,sin_bins,489,489,0
+rugby_league,Rugby League/NRL,tries,1254,1254,0
+rugby_league,Rugby League/NRL,goals,1254,1254,0
+rugby_league,Rugby League/NRL,field_goals,1254,1254,0
+rugby_league,Rugby League/NRL,sin_bins,1254,1254,0
+rugby_league,Rugby League/NRLW,tries,274,274,0
+rugby_league,Rugby League/NRLW,goals,274,274,0
+rugby_league,Rugby League/NRLW,field_goals,274,274,0
+rugby_league,Rugby League/NRLW,sin_bins,274,274,0
+rugby_league,Rugby League/NSW Cup,tries,853,853,0
+rugby_league,Rugby League/NSW Cup,goals,853,853,0
+rugby_league,Rugby League/NSW Cup,field_goals,853,853,0
+rugby_league,Rugby League/NSW Cup,sin_bins,853,853,0
+rugby_league,Rugby League/Queensland Cup,tries,905,904,1
+rugby_league,Rugby League/Queensland Cup,goals,905,904,1
+rugby_league,Rugby League/Queensland Cup,field_goals,905,904,1
+rugby_league,Rugby League/Queensland Cup,sin_bins,905,904,1
+rugby_league,Rugby League/State of Origin,tries,18,18,0
+rugby_league,Rugby League/State of Origin,goals,18,18,0
+rugby_league,Rugby League/State of Origin,field_goals,18,18,0
+rugby_league,Rugby League/State of Origin,sin_bins,18,18,0
+rugby_league,Rugby League/Super League,tries,999,999,0
+rugby_league,Rugby League/Super League,goals,999,999,0
+rugby_league,Rugby League/Super League,field_goals,999,999,0
+rugby_league,Rugby League/Super League,sin_bins,999,999,0
+rugby_league,Rugby League/Women's State of Origin,tries,14,14,0
+rugby_league,Rugby League/Women's State of Origin,goals,14,14,0
+rugby_league,Rugby League/Women's State of Origin,field_goals,14,14,0
+rugby_league,Rugby League/Women's State of Origin,sin_bins,14,14,0
+rugby_league,Rugby League/Women's Super League,tries,281,222,59
+rugby_league,Rugby League/Women's Super League,goals,281,222,59
+rugby_league,Rugby League/Women's Super League,field_goals,281,222,59
+rugby_league,Rugby League/Women's Super League,sin_bins,281,222,59
+rugby_league,Rugby League/World Club Challenge,tries,3,3,0
+rugby_league,Rugby League/World Club Challenge,goals,3,3,0
+rugby_league,Rugby League/World Club Challenge,field_goals,3,3,0
+rugby_league,Rugby League/World Club Challenge,sin_bins,3,3,0
+rugby_union,Rugby Union/Challenge Cup,tries,256,228,28
+rugby_union,Rugby Union/Challenge Cup,conversions,256,228,28
+rugby_union,Rugby Union/Challenge Cup,penalty_goals,256,228,28
+rugby_union,Rugby Union/Challenge Cup,drop_goals,256,228,28
+rugby_union,Rugby Union/Champions Cup,tries,329,309,20
+rugby_union,Rugby Union/Champions Cup,conversions,329,309,20
+rugby_union,Rugby Union/Champions Cup,penalty_goals,329,309,20
+rugby_union,Rugby Union/Champions Cup,drop_goals,329,309,20
+rugby_union,Rugby Union/Currie Cup,tries,247,158,89
+rugby_union,Rugby Union/Currie Cup,conversions,247,158,89
+rugby_union,Rugby Union/Currie Cup,penalty_goals,247,158,89
+rugby_union,Rugby Union/Currie Cup,drop_goals,247,158,89
+rugby_union,Rugby Union/Japan League One,tries,111,35,76
+rugby_union,Rugby Union/Japan League One,conversions,111,35,76
+rugby_union,Rugby Union/Japan League One,penalty_goals,111,35,76
+rugby_union,Rugby Union/Japan League One,drop_goals,111,35,76
+rugby_union,Rugby Union/NPC,tries,450,449,1
+rugby_union,Rugby Union/NPC,conversions,450,449,1
+rugby_union,Rugby Union/NPC,penalty_goals,450,449,1
+rugby_union,Rugby Union/NPC,drop_goals,450,449,1
+rugby_union,Rugby Union/Nations Championship,tries,42,42,0
+rugby_union,Rugby Union/Nations Championship,conversions,42,42,0
+rugby_union,Rugby Union/Nations Championship,penalty_goals,42,42,0
+rugby_union,Rugby Union/Nations Championship,drop_goals,42,42,0
+rugby_union,Rugby Union/Other Tests,tries,414,369,45
+rugby_union,Rugby Union/Other Tests,conversions,414,369,45
+rugby_union,Rugby Union/Other Tests,penalty_goals,414,369,45
+rugby_union,Rugby Union/Other Tests,drop_goals,414,369,45
+rugby_union,Rugby Union/Premiership,tries,586,571,15
+rugby_union,Rugby Union/Premiership,conversions,586,571,15
+rugby_union,Rugby Union/Premiership,penalty_goals,586,571,15
+rugby_union,Rugby Union/Premiership,drop_goals,586,571,15
+rugby_union,Rugby Union/Pro D2,tries,4,0,4
+rugby_union,Rugby Union/Pro D2,conversions,4,0,4
+rugby_union,Rugby Union/Pro D2,penalty_goals,4,0,4
+rugby_union,Rugby Union/Pro D2,drop_goals,4,0,4
+rugby_union,Rugby Union/Rugby World Cup,tries,48,48,0
+rugby_union,Rugby Union/Rugby World Cup,conversions,48,48,0
+rugby_union,Rugby Union/Rugby World Cup,penalty_goals,48,48,0
+rugby_union,Rugby Union/Rugby World Cup,drop_goals,48,48,0
+rugby_union,Rugby Union/Six Nations,tries,90,90,0
+rugby_union,Rugby Union/Six Nations,conversions,90,90,0
+rugby_union,Rugby Union/Six Nations,penalty_goals,90,90,0
+rugby_union,Rugby Union/Six Nations,drop_goals,90,90,0
+rugby_union,Rugby Union/Super Rugby,tries,482,481,1
+rugby_union,Rugby Union/Super Rugby,conversions,482,481,1
+rugby_union,Rugby Union/Super Rugby,penalty_goals,482,481,1
+rugby_union,Rugby Union/Super Rugby,drop_goals,482,481,1
+rugby_union,Rugby Union/The Rugby Championship,tries,54,54,0
+rugby_union,Rugby Union/The Rugby Championship,conversions,54,54,0
+rugby_union,Rugby Union/The Rugby Championship,penalty_goals,54,54,0
+rugby_union,Rugby Union/The Rugby Championship,drop_goals,54,54,0
+rugby_union,Rugby Union/Top 14,tries,30,24,6
+rugby_union,Rugby Union/Top 14,conversions,30,24,6
+rugby_union,Rugby Union/Top 14,penalty_goals,30,24,6
+rugby_union,Rugby Union/Top 14,drop_goals,30,24,6
+rugby_union,Rugby Union/United Rugby Championship,tries,800,737,63
+rugby_union,Rugby Union/United Rugby Championship,conversions,800,737,63
+rugby_union,Rugby Union/United Rugby Championship,penalty_goals,800,737,63
+rugby_union,Rugby Union/United Rugby Championship,drop_goals,800,737,63
+afl,Australian Football/AFL,scoring_shots,1280,1280,0
+afl,Australian Football/AFL,accuracy,1280,1280,0
+afl,Australian Football/AFL,inside_50_share,1280,1280,0
+afl,Australian Football/AFL,clearance_differential,1280,1280,0
+afl,Australian Football/AFLW,scoring_shots,720,720,0
+afl,Australian Football/AFLW,accuracy,720,720,0
+afl,Australian Football/AFLW,inside_50_share,720,0,720
+afl,Australian Football/AFLW,clearance_differential,720,0,720
+afl,Australian Football/NTFL,scoring_shots,20,20,0
+afl,Australian Football/NTFL,accuracy,20,20,0
+afl,Australian Football/NTFL,inside_50_share,20,0,20
+afl,Australian Football/NTFL,clearance_differential,20,0,20
+afl,Australian Football/QAFL,scoring_shots,12,12,0
+afl,Australian Football/QAFL,accuracy,12,12,0
+afl,Australian Football/QAFL,inside_50_share,12,0,12
+afl,Australian Football/QAFL,clearance_differential,12,0,12
+afl,Australian Football/QAFLW,scoring_shots,7,7,0
+afl,Australian Football/QAFLW,accuracy,7,7,0
+afl,Australian Football/QAFLW,inside_50_share,7,0,7
+afl,Australian Football/QAFLW,clearance_differential,7,0,7
+afl,Australian Football/SANFL,scoring_shots,577,577,0
+afl,Australian Football/SANFL,accuracy,577,577,0
+afl,Australian Football/SANFL,inside_50_share,577,0,577
+afl,Australian Football/SANFL,clearance_differential,577,0,577
+afl,Australian Football/SANFLW,scoring_shots,135,135,0
+afl,Australian Football/SANFLW,accuracy,135,135,0
+afl,Australian Football/SANFLW,inside_50_share,135,0,135
+afl,Australian Football/SANFLW,clearance_differential,135,0,135
+afl,Australian Football/TSL,scoring_shots,79,79,0
+afl,Australian Football/TSL,accuracy,79,79,0
+afl,Australian Football/TSL,inside_50_share,79,0,79
+afl,Australian Football/TSL,clearance_differential,79,0,79
+afl,Australian Football/VFL,scoring_shots,1150,1150,0
+afl,Australian Football/VFL,accuracy,1150,1150,0
+afl,Australian Football/VFL,inside_50_share,1150,0,1150
+afl,Australian Football/VFL,clearance_differential,1150,0,1150
+afl,Australian Football/VFLW,scoring_shots,214,214,0
+afl,Australian Football/VFLW,accuracy,214,213,1
+afl,Australian Football/VFLW,inside_50_share,214,0,214
+afl,Australian Football/VFLW,clearance_differential,214,0,214
+afl,Australian Football/WAFL,scoring_shots,577,577,0
+afl,Australian Football/WAFL,accuracy,577,577,0
+afl,Australian Football/WAFL,inside_50_share,577,412,165
+afl,Australian Football/WAFL,clearance_differential,577,0,577
+afl,Australian Football/WAFLW,scoring_shots,223,223,0
+afl,Australian Football/WAFLW,accuracy,223,222,1
+afl,Australian Football/WAFLW,inside_50_share,223,0,223
+afl,Australian Football/WAFLW,clearance_differential,223,0,223
+baseball,Baseball/CPBL,shutout,38,38,0
+baseball,Baseball/CPBL,six_plus_runs,38,38,0
+baseball,Baseball/CPBL,close_game,38,38,0
+baseball,Baseball/Caribbean Series,shutout,6,6,0
+baseball,Baseball/Caribbean Series,six_plus_runs,6,6,0
+baseball,Baseball/Caribbean Series,close_game,6,6,0
+baseball,Baseball/KBO,shutout,78,78,0
+baseball,Baseball/KBO,six_plus_runs,78,78,0
+baseball,Baseball/KBO,close_game,78,78,0
+baseball,Baseball/LMB,shutout,0,0,0
+baseball,Baseball/LMB,six_plus_runs,0,0,0
+baseball,Baseball/LMB,close_game,0,0,0
+baseball,Baseball/MLB,shutout,14804,14804,0
+baseball,Baseball/MLB,six_plus_runs,14804,14804,0
+baseball,Baseball/MLB,close_game,14804,14804,0
+baseball,Baseball/NCAA Division I,shutout,13,13,0
+baseball,Baseball/NCAA Division I,six_plus_runs,13,13,0
+baseball,Baseball/NCAA Division I,close_game,13,13,0
+baseball,Baseball/NPB,shutout,5240,5240,0
+baseball,Baseball/NPB,six_plus_runs,5240,5240,0
+baseball,Baseball/NPB,close_game,5240,5240,0
+baseball,Baseball/World Baseball Classic,shutout,45,45,0
+baseball,Baseball/World Baseball Classic,six_plus_runs,45,45,0
+baseball,Baseball/World Baseball Classic,close_game,45,45,0
+soccer,Soccer/2. Bundesliga,first_half,1870,1870,0
+soccer,Soccer/3. Liga,first_half,2312,2312,0
+soccer,Soccer/A-League Men,first_half,787,787,0
+soccer,Soccer/Brasileirao Serie A,first_half,2356,2356,0
+soccer,Soccer/Bundesliga,first_half,1857,1857,0
+soccer,Soccer/Copa Libertadores,first_half,958,958,0
+soccer,Soccer/EFL Championship,first_half,3161,3161,0
+soccer,Soccer/Eredivisie,first_half,1804,1804,0
+soccer,Soccer/La Liga,first_half,2193,2193,0
+soccer,Soccer/Liga MX,first_half,1573,1573,0
+soccer,Soccer/Ligue 1,first_half,1980,1980,0
+soccer,Soccer/Ligue 2,first_half,1757,1757,0
+soccer,Soccer/MLS,first_half,3156,3156,0
+soccer,Soccer/Premier League,first_half,2233,2233,0
+soccer,Soccer/Primeira Liga,first_half,1769,1769,0
+soccer,Soccer/Scottish Premiership,first_half,712,712,0
+soccer,Soccer/Segunda Division,first_half,2161,2161,0
+soccer,Soccer/Serie A,first_half,2210,2210,0
+soccer,Soccer/Serie B,first_half,2038,2038,0
+soccer,Soccer/Super Lig,first_half,1162,1162,0
+soccer,Soccer/UEFA Champions League,first_half,1073,1073,0
+soccer,Soccer/UEFA Conference League,first_half,1207,1207,0
+soccer,Soccer/UEFA Europa League,first_half,1184,1184,0
+tennis,Tennis/ATP Challenger Tour,sets,30859,30859,0
+tennis,Tennis/ATP Challenger Tour,decider,30859,30859,0
+tennis,Tennis/ATP Challenger Tour,tiebreak,30859,30859,0
+tennis,Tennis/ATP Tour,sets,19986,19986,0
+tennis,Tennis/ATP Tour,decider,19986,19986,0
+tennis,Tennis/ATP Tour,tiebreak,19986,19986,0
+tennis,Tennis/WTA 125,sets,7406,7406,0
+tennis,Tennis/WTA 125,decider,7406,7406,0
+tennis,Tennis/WTA 125,tiebreak,7406,7406,0
+tennis,Tennis/WTA Tour,sets,19093,19093,0
+tennis,Tennis/WTA Tour,decider,19093,19093,0
+tennis,Tennis/WTA Tour,tiebreak,19093,19093,0
+cricket,Cricket/BBL,early_wickets,271,271,0
+cricket,Cricket/BBL,boundary_runs,271,271,0
+cricket,Cricket/BBL,dots,271,271,0
+cricket,Cricket/BPL,early_wickets,202,202,0
+cricket,Cricket/BPL,boundary_runs,202,202,0
+cricket,Cricket/BPL,dots,202,202,0
+cricket,Cricket/CPL,early_wickets,191,191,0
+cricket,Cricket/CPL,boundary_runs,191,191,0
+cricket,Cricket/CPL,dots,191,191,0
+cricket,Cricket/ILT20,early_wickets,150,150,0
+cricket,Cricket/ILT20,boundary_runs,150,150,0
+cricket,Cricket/ILT20,dots,150,150,0
+cricket,Cricket/IPL,early_wickets,420,420,0
+cricket,Cricket/IPL,boundary_runs,420,420,0
+cricket,Cricket/IPL,dots,420,420,0
+cricket,Cricket/LPL,early_wickets,113,113,0
+cricket,Cricket/LPL,boundary_runs,113,113,0
+cricket,Cricket/LPL,dots,113,113,0
+cricket,Cricket/MLC,early_wickets,104,104,0
+cricket,Cricket/MLC,boundary_runs,104,104,0
+cricket,Cricket/MLC,dots,104,104,0
+cricket,Cricket/Men's T20I,early_wickets,2496,2496,0
+cricket,Cricket/Men's T20I,boundary_runs,2496,2496,0
+cricket,Cricket/Men's T20I,dots,2496,2496,0
+cricket,Cricket/PSL,early_wickets,206,206,0
+cricket,Cricket/PSL,boundary_runs,206,206,0
+cricket,Cricket/PSL,dots,206,206,0
+cricket,Cricket/SA20,early_wickets,122,122,0
+cricket,Cricket/SA20,boundary_runs,122,122,0
+cricket,Cricket/SA20,dots,122,122,0
+cricket,Cricket/T20 Blast,early_wickets,720,720,0
+cricket,Cricket/T20 Blast,boundary_runs,720,720,0
+cricket,Cricket/T20 Blast,dots,720,720,0
+cricket,Cricket/WBBL,early_wickets,271,271,0
+cricket,Cricket/WBBL,boundary_runs,271,271,0
+cricket,Cricket/WBBL,dots,271,271,0
+cricket,Cricket/WPL,early_wickets,88,88,0
+cricket,Cricket/WPL,boundary_runs,88,88,0
+cricket,Cricket/WPL,dots,88,88,0
+cricket,Cricket/Women's T20I,early_wickets,1627,1627,0
+cricket,Cricket/Women's T20I,boundary_runs,1627,1627,0
+cricket,Cricket/Women's T20I,dots,1627,1627,0
+corners,Soccer/Brasileirao Serie A,shots,1140,1140,0
+corners,Soccer/Brasileirao Serie A,shots_on_target,1140,1140,0
+corners,Soccer/Brasileirao Serie A,corners,1140,1140,0

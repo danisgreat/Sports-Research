@@ -1,0 +1,16 @@
+gid,role,retro_id,game,season,mapped,pid,person,_merge,agreed,finding,feed,resume_date,news
+BOS201908070,First Base,carlm901,565085,2019,427053.0,483569.0,Vic Carapazza,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/565085/feed/live,2019-08-22,
+BOS201908070,Second Base,gibsh902,565085,2019,503586.0,427248.0,Dan Iassogna,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/565085/feed/live,2019-08-22,
+BOS201908070,Third Base,gormb901,565085,2019,427192.0,427537.0,Hunter Wendelstedt,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/565085/feed/live,2019-08-22,
+ATL201905160,First Base,wolfj901,567184,2019,427554.0,427248.0,Dan Iassogna,both,False,"Gonzalez exited after fourth, Wolf moved to plate",https://statsapi.mlb.com/api/v1.1/game/567184/feed/live,,https://www.closecallsports.com/2019_05_12_archive.html
+ATL201905160,Home Plate,gonzm901,567184,2019,484499.0,427554.0,Jim Wolf,both,False,"Gonzalez exited after fourth, Wolf moved to plate",https://statsapi.mlb.com/api/v1.1/game/567184/feed/live,,https://www.closecallsports.com/2019_05_12_archive.html
+ATL201905160,Second Base,iassd901,567184,2019,427248.0,433417.0,NO UMPIRE,both,False,"Gonzalez exited after fourth, Wolf moved to plate",https://statsapi.mlb.com/api/v1.1/game/567184/feed/live,,https://www.closecallsports.com/2019_05_12_archive.html
+NYA202009270,First Base,ortir901,631188,2020,577468.0,490319.0,Jordan Baker,both,False,unresolved,https://statsapi.mlb.com/api/v1.1/game/631188/feed/live,,
+NYA202008110,Third Base,rackd901,631192,2020,482663.0,503490.0,Chris Segal,both,False,unresolved,https://statsapi.mlb.com/api/v1.1/game/631192/feed/live,,
+KCA202009250,Third Base,segac901,631383,2020,503490.0,429805.0,Todd Tichenor,both,False,unresolved,https://statsapi.mlb.com/api/v1.1/game/631383/feed/live,,
+NYN202104110,First Base,blakr901,632192,2021,503502.0,639723.0,Brennan Miller,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/632192/feed/live,2021-08-31,
+NYN202104110,Home Plate,reybd901,632192,2021,482666.0,427509.0,Tim Timmons,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/632192/feed/live,2021-08-31,
+NYN202104110,Second Base,kulpr901,632192,2021,427292.0,483561.0,Lance Barrett,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/632192/feed/live,2021-08-31,
+NYN202104110,Third Base,onorb901,632192,2021,427366.0,547380.0,Carlos Torres,both,False,"suspended, opening and resumed crew may differ",https://statsapi.mlb.com/api/v1.1/game/632192/feed/live,2021-08-31,
+MIL202105110,First Base,ticht901,634159,2021,429805.0,596805.0,John Libka,both,False,"StatMuse supports Retrosheet, MLB reverses bases",https://statsapi.mlb.com/api/v1.1/game/634159/feed/live,,https://www.statmuse.com/mlb/game/5-11-2021-stl-at-mil-222721
+MIL202105110,Second Base,libkj901,634159,2021,596805.0,429805.0,Todd Tichenor,both,False,"StatMuse supports Retrosheet, MLB reverses bases",https://statsapi.mlb.com/api/v1.1/game/634159/feed/live,,https://www.statmuse.com/mlb/game/5-11-2021-stl-at-mil-222721

@@ -1,0 +1,101 @@
+sport,requested_group,status,backfill_or_remaining_gap,private_backfill_folder
+Soccer,UEFA Champions League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,Premier League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,La Liga,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,Serie A,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,Bundesliga,PARTIAL_BACKFILL,"OpenLigaDB supplied 26 missing half-time scores after matching the local date, clubs and final score. One disagreement remains held. Player events, xG and tracking remain open.",alternatives_2021/soccer
+Soccer,Ligue 1,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,World Cup / Euro / Copa América,PARTIAL_BACKFILL,"StatsBomb events, XIs and team/player metrics for all 51 UEFA Euro 2020 fixtures played in 2021. Other tournaments and all requested fields remain separate.",soccer
+Soccer,EFL Championship,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,Brasileirão Série A / Libertadores,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Soccer,Eredivisie / Primeira Liga / MLS / Europa League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Basketball,NBA,PLAYER_BOX_BACKFILL_VERIFIED,Player-game boxes verified for all 1171 season 2020-21 games and all 1631 calendar 2021 games in the held fixture spine. Includes six play-in boxes from PBP Stats. Tracking and dated pregame context remain open.,alternatives_2021/nba2; alternatives_2021/nba_playin
+Basketball,EuroLeague,PARTIAL_BACKFILL,Player and team boxes plus shots captured for 328 games in 2020-21 and 299 in 2021-22. One linked fixture has a score discrepancy.,euroleague
+Basketball,FIBA World Cup / Olympics,PARTIAL_BACKFILL,Standard player boxes reconcile to both team scores in all 52 Tokyo Olympic five-on-five basketball games. Other formats and advanced fields remain open.,top20/olympic_team
+Basketball,Liga ACB,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Basketball,WNBA,PARTIAL_BACKFILL,The held PBP Stats folder has verified player boxes for 102 of 209 fixtures. Service and access failures left 107 unverified. BigDataBall lists a paid 2021 player dataset.,wnba
+Basketball,Australian NBL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Basketball,NCAA Division I men,CANDIDATE_UNVERIFIED,The NCAA BigQuery catalog has player-game and event tables. Exact 2020-21 holdings need an authorized query. See ALTERNATIVE_SOURCES.md.,
+Basketball,B.League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Basketball,EuroCup / Turkish BSL / Greek Basket League,CANDIDATE_RESTRICTED,The EuroCup schedule endpoint responds for 2020-21. League statistics terms and an independent box archive access refusal prevent adoption. See ALTERNATIVE_SOURCES.md.,
+Basketball,NBA G League / KBL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,NHL,PARTIAL_BACKFILL,"MoneyPuck game-by-game skater and goalie rows added for the 2020-21 playoffs. This is not full deployment, lineups and pregame availability evidence.",nhl_playoffs
+Ice hockey,IIHF Worlds / Winter Olympics,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,KHL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,SHL,CANDIDATE_SAMPLED,One 2020-21 federation game-report PDF was acquired and a public results index responded. A season-wide field audit and stronger tracking coverage remain open.,
+Ice hockey,Swiss National League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,Liiga,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,Czech Extraliga,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,DEL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,AHL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Ice hockey,CHL / Danish Metal Ligaen,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Baseball,MLB,RESTRICTED_SOURCE,MLB Stats API bulk collection conflicts with the repository source rules. The already-held supplemental file is separately audited.,
+Baseball,NPB,BOX_BACKFILL_VERIFIED,"All 876 official calendar 2021 entries now have inning line scores, batting and pitching boxes, including the two All-Star games. Pitch and player tracking fields remain open.",npb
+Baseball,KBO,RESTRICTED_SOURCE,An alternate results export contains 720 completed records but uses the blocked official upstream. MyKBO Stats limits use for betting-related help. An independent or authorized game and player feed remains open.,
+Baseball,World Baseball Classic,NO_EDITION,No 2021 finals edition.,
+Baseball,MiLB / Triple-A,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Baseball,CPBL,PARTIAL_BACKFILL,Taiwan's government archive reports 300 games for calendar 2021 at annual grain. Fixture identities and player boxes remain open.,top20/cpbl_public
+Baseball,LMB,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Baseball,LIDOM,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Baseball,Premier12,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Baseball,ABL / NCAA Division I,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Cricket,Men's T20 World Cup and T20Is,PARTIAL_BACKFILL,"Earlier 2020/21 matches normalized, with complete fields as published in the available Cricsheet deliveries. Withheld scorecards remain.",cricket
+Cricket,Men's ODI World Cup and ODIs,PARTIAL_BACKFILL,Earlier 2020/21 matches normalized. Missing and withheld scorecards remain.,cricket
+Cricket,World Test Championship and Tests,PARTIAL_BACKFILL,"Earlier 2020/21 matches normalized, including six additional men’s Tests in 2020.",cricket
+Cricket,IPL,PARTIAL_BACKFILL,60 late-2020 matches with the requested source season label normalized.,cricket
+Cricket,BBL,PARTIAL_BACKFILL,21 late-2020 matches normalized across delivery and player tables.,cricket
+Cricket,WBBL / Women's T20I / ODI / WPL,PARTIAL_BACKFILL,54 late-2020 WBBL matches and early-season international matches normalized.,cricket
+Cricket,PSL,PARTIAL_BACKFILL,Four late-2020 matches normalized under the 2020/21 source season label.,cricket
+Cricket,SA20,NO_EDITION,Inaugural season was 2023.,
+Cricket,T20 Blast / The Hundred,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Cricket,CPL / BPL / ILT20 / MLC / LPL,PARTIAL_BACKFILL,23 late-2020 LPL matches normalized. The leagues have different season calendars.,cricket
+Tennis,Australian Open,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,Roland-Garros,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,Wimbledon,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,US Open,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,ATP Finals / WTA Finals,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,ATP Masters 1000,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,WTA 1000,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,ATP 500 / WTA 500,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+Tennis,Davis Cup / Billie Jean King Cup / United Cup,PARTIAL_BACKFILL,"New 2021 TennisMyLife compilations. Published tournament dates do not establish individual match dates, and event-level joins remain unverified.",tennis
+Tennis,ATP 250 / WTA 250 / ATP Challenger,PARTIAL_BACKFILL,2021 singles supplements add published individual-date links and TennisMyLife statistics where linked to a completed main-draw match. See ALTERNATIVE_SOURCES.md for tour-wide coverage and unresolved rows.,tennis; alternatives_2021/tennis
+American football,NFL,PARTIAL_BACKFILL,"Officially compiled nflverse schedule adds 269 previously absent season-2020 results, 29 played in calendar 2021. Release play-by-play path refused automated access.",football
+American football,NCAA FBS,CANDIDATE_AUTH_REQUIRED,CollegeFootballData and EndzoneAPI document 2020 and 2021 historical boxes or plays. The SportsDataverse route refused automation and no authenticated alternative extract is held.,
+American football,CFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+American football,NCAA FCS,CANDIDATE_AUTH_REQUIRED,CollegeFootballData is a token-based route. Exact FCS league and game-level coverage remains unverified. The SportsDataverse release refused automation.,
+American football,UFL,NO_EDITION,Current league’s inaugural season was 2024.,
+American football,ELF,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+American football,GFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+American football,X-League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+American football,LFA,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+American football,IFAF World Championship,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,Rugby World Cup,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,Six Nations,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,The Rugby Championship,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,Champions Cup,PARTIAL_BACKFILL,Supplemental 2020-21 fixtures and scoring where published. Top 14 round dates stay marked as approximate.,union
+Rugby union,Super Rugby,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,Top 14,PARTIAL_BACKFILL,Rugby All Games provided 178 score-verified exact dates for previously approximate 2020-21 rows and 87 dated 2021-22 results in calendar 2021. Four 2020-21 score conflicts are held. Full player stats remain open.,alternatives_2021/top14
+Rugby union,URC,PARTIAL_BACKFILL,Supplemental 2020-21 fixtures and scoring where published. Top 14 round dates stay marked as approximate.,union
+Rugby union,Premiership,PARTIAL_BACKFILL,Supplemental 2020-21 fixtures and scoring where published. Top 14 round dates stay marked as approximate.,union
+Rugby union,Japan League One / predecessor,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby union,NPC / Currie Cup / Challenge Cup,PARTIAL_BACKFILL,Supplemental 2020-21 fixtures and scoring where published. Top 14 round dates stay marked as approximate.,union
+Rugby league,NRL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,State of Origin,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,Super League,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,World Cup / Pacific Championships,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,NRLW,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,Challenge Cup,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,NSW Cup,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,Queensland Cup,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,RFL Championship,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Rugby league,Elite 1 / Super XIII,PARTIAL_BACKFILL,"95 dated 2020-21 fixtures including all five playoffs and 28 early 2021-22 fixtures. The 4109 player scoring rows reconcile both sides of 120 of 123 fixtures. Full player metrics still have gaps.",alternatives_2021/elite; alternatives_2021/elite_boxes
+Australian rules,AFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,AFLW,PARTIAL_BACKFILL,"381 season averages are held. Blueseum supplies 189 Carlton player-game rows linked to all nine of the club's 2021 fixtures. Opposition boxes and the rest of the league remain open.",aflw_season; alternatives_2021/blueseum
+Australian rules,VFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,SANFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,WAFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,VFLW,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,SANFLW / WAFLW,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,Coates Talent League / predecessor,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,TSL / QAFL / NTFL,NO_NEW_ACQUISITION,See the competition audit for baseline coverage. The original field gaps remain unresolved.,
+Australian rules,AFL International Cup,NO_EDITION,The postponed edition was not played in 2021.,

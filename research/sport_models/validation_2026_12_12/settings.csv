@@ -1,0 +1,11 @@
+sport,power,share,validation_games
+basketball,4.0,0.95,8186
+american_football,2.0,0.95,2061
+ice_hockey,1.0,0.95,5936
+rugby_league,2.0,0.95,989
+rugby_union,2.0,0.95,529
+afl,4.0,0.8110134104720544,734
+baseball,0.5,0.95,3346
+soccer,0.5,0.95,6212
+tennis,2.0,0.95,12514
+cricket,2.0,0.95,998

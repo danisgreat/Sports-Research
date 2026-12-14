@@ -1,0 +1,37 @@
+sport,rank,league,feed,score_basis,phase,n,history,crps,prior_crps
+Australian rules,8,Talent League,fixtures,final,regular,67,468,17.91773303880597,17.605510620794778
+Australian rules,11,Talent League Girls,fixtures,final,regular,57,131,12.407815009122809,12.288412015412343
+Australian rules,14,WAFL Colts,fixtures,final,playoff,4,30,17.92344408,17.698888888888888
+Australian rules,14,WAFL Colts,fixtures,final,regular,74,461,12.38280333081081,12.395839228352251
+Australian rules,15,SANFL U18,fixtures,final,regular,72,423,13.211929164444445,13.460633128224044
+Basketball,1,usa-nba-preseason,observations,final,preseason,63,433,9.739119481904762,9.77710065868838
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,76,418,10.307125728421052,10.297389024976534
+Basketball,4,spain-liga-acb,observations,final,unclassified,324,1568,8.92726528,8.901703845748427
+Basketball,8,japan-b-league,observations,final,unclassified,579,2124,10.483383716614854,10.352550446196828
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,278,1381,9.439367638848921,9.41986444622258
+Basketball,10,usa-nba-g-league,observations,final,unclassified,3,45,14.668195279999999,14.533827160493827
+Basketball,11,china-china-cba,observations,final,unclassified,433,2208,11.985090137736721,11.88048395339294
+Basketball,12,international-champions-league,observations,final,unclassified,175,1173,9.873924125714286,9.896733907470102
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,220,1265,9.502137436363634,9.448446780921433
+Basketball,14,france-lnb-elite,observations,final,unclassified,347,1518,9.617365208645534,9.618745914428152
+Basketball,15,germany-germany-bbl,observations,final,unclassified,353,1486,9.015532526798866,9.067879502751985
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,87,793,8.944527911264368,8.93198661455248
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,129,862,11.526856080620155,11.300912944777881
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,95,939,9.671419370526317,9.733840535187792
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,88,339,1.1888165636363635,1.1855720451440555
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,61,234,1.472511255737705,1.479088450820271
+Ice hockey,3,russia-khl,observations,regulation,unclassified,837,4409,1.232008734241338,1.2338938037445595
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,434,2071,1.2039650079262672,1.202268300130044
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,439,1769,1.3633279545330295,1.3633438067696833
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,550,2305,1.2002033563636363,1.1998090319202679
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,489,2162,1.2235997347239265,1.2245739852844617
+Ice hockey,8,germany-del,observations,regulation,unclassified,506,1921,1.3150607988932808,1.3138968794686723
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,823,3778,1.335233971470231,1.3345529844870905
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,363,1813,1.2528778025344354,1.2510104373271542
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,444,2023,1.3109034241441442,1.3097500628254228
+Rugby union,9,Top League,top_league,final,playoff,18,87,8.97452927111111,8.991148104108866
+Rugby union,9,Top League,top_league,final,regular,55,398,11.818144221818182,11.695629127822759
+Soccer,8,england-championship,observations,regulation,unclassified,578,3008,0.8374446956401385,0.8377173320836453
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,324,1898,0.9360645896296297,0.9350862697572284
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,29,210,0.9307775282758621,0.9349620767847369
+Soccer,17,japan-j1-league,observations,regulation,unclassified,379,1705,0.8849686607915566,0.8850590078410504

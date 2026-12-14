@@ -1,0 +1,247 @@
+season,team,source,gm,coach,captain,arena,attendance,injuries
+2014,ANA,https://en.wikipedia.org/wiki/2014%E2%80%9315_Anaheim_Ducks_season,Bob Murray,Bruce Boudreau,Ryan Getzlaf,Honda Center,"16,874 (98.3%) (41 games)",0
+2014,ARI,https://en.wikipedia.org/wiki/2014%E2%80%9315_Arizona_Coyotes_season,Don Maloney,Dave Tippett,Shane Doan,Gila River Arena,"13,345 (77.9%) 41 Games",0
+2014,BOS,https://en.wikipedia.org/wiki/2014%E2%80%9315_Boston_Bruins_season,Peter Chiarelli,Claude Julien,Zdeno Chara,TD Garden,"17,565(100%) (41 games)",0
+2014,BUF,https://en.wikipedia.org/wiki/2014%E2%80%9315_Buffalo_Sabres_season,Tim Murray,Ted Nolan,Brian Gionta,First Niagara Center,"18,580 (41 games)",0
+2014,CAR,https://en.wikipedia.org/wiki/2014%E2%80%9315_Carolina_Hurricanes_season,Ron Francis,Bill Peters,Eric Staal,PNC Arena,"12,594 (41 games)",0
+2014,CBJ,https://en.wikipedia.org/wiki/2014%E2%80%9315_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,Todd Richards,Vacant,Nationwide Arena,"15,391 (36 games)",0
+2014,CGY,https://en.wikipedia.org/wiki/2014%E2%80%9315_Calgary_Flames_season,Brad Treliving,Bob Hartley,Mark Giordano,Scotiabank Saddledome,"19,097 (99%)",0
+2014,CHI,https://en.wikipedia.org/wiki/2014%E2%80%9315_Chicago_Blackhawks_season,Stan Bowman,Joel Quenneville,Jonathan Toews,United Center,"21,769 (110.4%) Total: 892,532",0
+2014,COL,https://en.wikipedia.org/wiki/2014%E2%80%9315_Colorado_Avalanche_season,Joe Sakic,Patrick Roy,Gabriel Landeskog,Pepsi Center,"16,176 (41 games)",0
+2014,DAL,https://en.wikipedia.org/wiki/2014%E2%80%9315_Dallas_Stars_season,Jim Nill,Lindy Ruff,Jamie Benn,American Airlines Center,"17,273 (41 games)",0
+2014,DET,https://en.wikipedia.org/wiki/2014%E2%80%9315_Detroit_Red_Wings_season,Ken Holland,Mike Babcock,Henrik Zetterberg,Joe Louis Arena,"20,027 (100%) Total: 821,107",0
+2014,EDM,https://en.wikipedia.org/wiki/2014%E2%80%9315_Edmonton_Oilers_season,Craig MacTavish,"Dallas Eakins (Oct.–Dec.) Todd Nelson (interim, Dec.–Apr.)",Andrew Ference,Rexall Place,"16,839 (100%) (41 games)",0
+2014,FLA,https://en.wikipedia.org/wiki/2014%E2%80%9315_Florida_Panthers_season,Dale Tallon,Gerard Gallant,Willie Mitchell,BB&T Center,"11,265 (66.1%) (41 games)",0
+2014,LAK,https://en.wikipedia.org/wiki/2014%E2%80%9315_Los_Angeles_Kings_season,Dean Lombardi,Darryl Sutter,Dustin Brown,Staples Center,"18,265 (41 games)",0
+2014,MIN,https://en.wikipedia.org/wiki/2014%E2%80%9315_Minnesota_Wild_season,Chuck Fletcher,Mike Yeo,Mikko Koivu,Xcel Energy Center,"19,023 (106.0%) (41 games)",0
+2014,MTL,https://en.wikipedia.org/wiki/2014%E2%80%9315_Montreal_Canadiens_season,Marc Bergevin,Michel Therrien,Vacant,Bell Centre,"21,287 (100.0%)",0
+2014,NJD,https://en.wikipedia.org/wiki/2014%E2%80%9315_New_Jersey_Devils_season,Lou Lamoriello,Peter DeBoer (Oct.–Dec.) Adam Oates and Scott Stevens (Dec.–Apr.),Bryce Salvador,Prudential Center,"15,189",0
+2014,NSH,https://en.wikipedia.org/wiki/2014%E2%80%9315_Nashville_Predators_season,David Poile,Peter Laviolette,Shea Weber,Bridgestone Arena,"16,854 (41 games)",0
+2014,NYI,https://en.wikipedia.org/wiki/2014%E2%80%9315_New_York_Islanders_season,Garth Snow,Jack Capuano,John Tavares,Nassau Veterans Memorial Coliseum,"15,334 (41 games)",0
+2014,NYR,https://en.wikipedia.org/wiki/2014%E2%80%9315_New_York_Rangers_season,Glen Sather,Alain Vigneault,Ryan McDonagh,Madison Square Garden,"18,006 (37 games)",5
+2014,OTT,https://en.wikipedia.org/wiki/2014%E2%80%9315_Ottawa_Senators_season,Bryan Murray,Paul MacLean Dave Cameron,Erik Karlsson,Canadian Tire Centre,"18,247",0
+2014,PHI,https://en.wikipedia.org/wiki/2014%E2%80%9315_Philadelphia_Flyers_season,Ron Hextall,Craig Berube,Claude Giroux,Wells Fargo Center,"19,270 (98.6%)",0
+2014,PIT,https://en.wikipedia.org/wiki/2014%E2%80%9315_Pittsburgh_Penguins_season,Jim Rutherford,Mike Johnston,Sidney Crosby,Consol Energy Center,"18,617 (41 games)",18
+2014,SJS,https://en.wikipedia.org/wiki/2014%E2%80%9315_San_Jose_Sharks_season,Doug Wilson,Todd McLellan,Vacant,SAP Center,"18,707",0
+2014,STL,https://en.wikipedia.org/wiki/2014%E2%80%9315_St._Louis_Blues_season,Doug Armstrong,Ken Hitchcock,David Backes,Scottrade Center,"18,545 (96.8%) (41 games)",0
+2014,TBL,https://en.wikipedia.org/wiki/2014%E2%80%9315_Tampa_Bay_Lightning_season,Steve Yzerman,Jon Cooper,Steven Stamkos,Amalie Arena,"18,823 (98.0%)",0
+2014,TOR,https://en.wikipedia.org/wiki/2014%E2%80%9315_Toronto_Maple_Leafs_season,Dave Nonis,"Randy Carlyle (Oct.–Jan.) Peter Horachek (interim, Jan.–Apr.)",Dion Phaneuf,Air Canada Centre,"19,076 (94.1%) (36 games)",0
+2014,VAN,https://en.wikipedia.org/wiki/2014%E2%80%9315_Vancouver_Canucks_season,Jim Benning,Willie Desjardins,Henrik Sedin,Rogers Arena,"18,710 (98.9%)",0
+2014,WPG,https://en.wikipedia.org/wiki/2014%E2%80%9315_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Andrew Ladd,MTS Centre,"15,037 (100.2%) (41 games)",0
+2014,WSH,https://en.wikipedia.org/wiki/2014%E2%80%9315_Washington_Capitals_season,Brian MacLellan,Barry Trotz,Alexander Ovechkin,Verizon Center,"19,099 (41 games)",0
+2015,ANA,https://en.wikipedia.org/wiki/2015%E2%80%9316_Anaheim_Ducks_season,Bob Murray,Bruce Boudreau,Ryan Getzlaf,Honda Center,,0
+2015,ARI,https://en.wikipedia.org/wiki/2015%E2%80%9316_Arizona_Coyotes_season,Don Maloney,Dave Tippett,Shane Doan,Gila River Arena,,0
+2015,BOS,https://en.wikipedia.org/wiki/2015%E2%80%9316_Boston_Bruins_season,Don Sweeney,Claude Julien,Zdeno Chara,TD Garden,"17,565",0
+2015,BUF,https://en.wikipedia.org/wiki/2015%E2%80%9316_Buffalo_Sabres_season,Tim Murray,Dan Bylsma,Brian Gionta,First Niagara Center,,0
+2015,CAR,https://en.wikipedia.org/wiki/2015%E2%80%9316_Carolina_Hurricanes_season,Ron Francis,Bill Peters,Eric Staal (Oct.–Feb.) Vacant (Feb.–Apr.),PNC Arena,,0
+2015,CBJ,https://en.wikipedia.org/wiki/2015%E2%80%9316_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,Todd Richards (Oct. 9 – Oct. 21) John Tortorella (Oct. 21 – Apr. 10),Nick Foligno,Nationwide Arena,,0
+2015,CGY,https://en.wikipedia.org/wiki/2015%E2%80%9316_Calgary_Flames_season,Brad Treliving,Bob Hartley,Mark Giordano,Scotiabank Saddledome,"19,145 (99.3%)",0
+2015,CHI,https://en.wikipedia.org/wiki/2015%E2%80%9316_Chicago_Blackhawks_season,Stan Bowman,Joel Quenneville,Jonathan Toews,United Center,"21,859 (110.9%) Total: 896,240",0
+2015,COL,https://en.wikipedia.org/wiki/2015%E2%80%9316_Colorado_Avalanche_season,Joe Sakic,Patrick Roy,Gabriel Landeskog,Pepsi Center,"17,032",0
+2015,DAL,https://en.wikipedia.org/wiki/2015%E2%80%9316_Dallas_Stars_season,Jim Nill,Lindy Ruff,Jamie Benn,American Airlines Center,"18,342 (30 games)",0
+2015,DET,https://en.wikipedia.org/wiki/2015%E2%80%9316_Detroit_Red_Wings_season,Ken Holland,Jeff Blashill,Henrik Zetterberg,Joe Louis Arena,"20,027 (100%) Total: 821,107",0
+2015,EDM,https://en.wikipedia.org/wiki/2015%E2%80%9316_Edmonton_Oilers_season,Peter Chiarelli,Todd McLellan,Vacant,Rexall Place,"16,839 (100%)",0
+2015,FLA,https://en.wikipedia.org/wiki/2015%E2%80%9316_Florida_Panthers_season,Dale Tallon,Gerard Gallant,Willie Mitchell,BB&T Center,,0
+2015,LAK,https://en.wikipedia.org/wiki/2015%E2%80%9316_Los_Angeles_Kings_season,Dean Lombardi,Darryl Sutter,Dustin Brown,Staples Center,"18,230",0
+2015,MIN,https://en.wikipedia.org/wiki/2015%E2%80%9316_Minnesota_Wild_season,Chuck Fletcher,"Mike Yeo (Oct.–Feb.) John Torchetti (interim, Feb.–Apr.)",Mikko Koivu,Xcel Energy Center,"19,827 (113.2%) (41 games)",0
+2015,MTL,https://en.wikipedia.org/wiki/2015%E2%80%9316_Montreal_Canadiens_season,Marc Bergevin,Michel Therrien,Max Pacioretty,Bell Centre,"21,288 (100.0%)",0
+2015,NJD,https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Jersey_Devils_season,Ray Shero,John Hynes,Andy Greene,Prudential Center,"15,073",0
+2015,NSH,https://en.wikipedia.org/wiki/2015%E2%80%9316_Nashville_Predators_season,David Poile,Peter Laviolette,Shea Weber,Bridgestone Arena,,0
+2015,NYI,https://en.wikipedia.org/wiki/2015%E2%80%9316_New_York_Islanders_season,Garth Snow,Jack Capuano,John Tavares,Barclays Center,"13,626 (41 games)",0
+2015,NYR,https://en.wikipedia.org/wiki/2015%E2%80%9316_New_York_Rangers_season,Jeff Gorton,Alain Vigneault,Ryan McDonagh,Madison Square Garden,"18,006",0
+2015,OTT,https://en.wikipedia.org/wiki/2015%E2%80%9316_Ottawa_Senators_season,Bryan Murray,Dave Cameron,Erik Karlsson,Canadian Tire Centre,"18,085",0
+2015,PHI,https://en.wikipedia.org/wiki/2015%E2%80%9316_Philadelphia_Flyers_season,Ron Hextall,Dave Hakstol,Claude Giroux,Wells Fargo Center,"19,277 (98.4%)",0
+2015,PIT,https://en.wikipedia.org/wiki/2015%E2%80%9316_Pittsburgh_Penguins_season,Jim Rutherford,Mike Johnston (Oct.–Dec.) Mike Sullivan (Dec.–Jun.),Sidney Crosby,Consol Energy Center,"18,550 (100.9%) (41 games)",32
+2015,SJS,https://en.wikipedia.org/wiki/2015%E2%80%9316_San_Jose_Sharks_season,Doug Wilson,Peter DeBoer,Joe Pavelski,SAP Center,"16,746",0
+2015,STL,https://en.wikipedia.org/wiki/2015%E2%80%9316_St._Louis_Blues_season,Doug Armstrong,Ken Hitchcock,David Backes,Scottrade Center,"18,451 (96.3%)",0
+2015,TBL,https://en.wikipedia.org/wiki/2015%E2%80%9316_Tampa_Bay_Lightning_season,Steve Yzerman,Jon Cooper,Steven Stamkos,Amalie Arena,"19,092 (100%)",0
+2015,TOR,https://en.wikipedia.org/wiki/2015%E2%80%9316_Toronto_Maple_Leafs_season,Lou Lamoriello,Mike Babcock,Dion Phaneuf (Oct. – Feb.) Vacant (Feb. – Apr.),Air Canada Centre,"19,158",0
+2015,VAN,https://en.wikipedia.org/wiki/2015%E2%80%9316_Vancouver_Canucks_season,Jim Benning,Willie Desjardins,Henrik Sedin,Rogers Arena,"18,431 (97.5%)",0
+2015,WPG,https://en.wikipedia.org/wiki/2015%E2%80%9316_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Andrew Ladd (Oct.–Feb.) Vacant (Feb.–Apr.),MTS Centre,"15,294 (101.9%)",0
+2015,WSH,https://en.wikipedia.org/wiki/2015%E2%80%9316_Washington_Capitals_season,Brian MacLellan,Barry Trotz,Alexander Ovechkin,Verizon Center,"18,509 (27 games)",0
+2016,ANA,https://en.wikipedia.org/wiki/2016%E2%80%9317_Anaheim_Ducks_season,Bob Murray,Randy Carlyle,Ryan Getzlaf,Honda Center,,0
+2016,ARI,https://en.wikipedia.org/wiki/2016%E2%80%9317_Arizona_Coyotes_season,John Chayka,Dave Tippett,Shane Doan,Gila River Arena,"12,648 (74%)",0
+2016,BOS,https://en.wikipedia.org/wiki/2016%E2%80%9317_Boston_Bruins_season,Don Sweeney,Claude Julien (Oct. 13 – Feb. 7) Bruce Cassidy (Feb. 7 – Apr. 23),Zdeno Chara,TD Garden,,0
+2016,BUF,https://en.wikipedia.org/wiki/2016%E2%80%9317_Buffalo_Sabres_season,Tim Murray,Dan Bylsma,Brian Gionta,KeyBank Center,,0
+2016,CAR,https://en.wikipedia.org/wiki/2016%E2%80%9317_Carolina_Hurricanes_season,Ron Francis,Bill Peters,Vacant,PNC Arena,"11,152 (59.7%)",0
+2016,CBJ,https://en.wikipedia.org/wiki/2016%E2%80%9317_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,John Tortorella,Nick Foligno,Nationwide Arena,,0
+2016,CGY,https://en.wikipedia.org/wiki/2016%E2%80%9317_Calgary_Flames_season,Brad Treliving,Glen Gulutzan,Mark Giordano,Scotiabank Saddledome,"18,727 (97.1%)",0
+2016,CHI,https://en.wikipedia.org/wiki/2016%E2%80%9317_Chicago_Blackhawks_season,Stan Bowman,Joel Quenneville,Jonathan Toews,United Center,"21,751 (110.3%) Total: 891,827",0
+2016,COL,https://en.wikipedia.org/wiki/2016%E2%80%9317_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Pepsi Center,"14,835 (82.4%)",0
+2016,DAL,https://en.wikipedia.org/wiki/2016%E2%80%9317_Dallas_Stars_season,Jim Nill,Lindy Ruff,Jamie Benn,American Airlines Center,,0
+2016,DET,https://en.wikipedia.org/wiki/2016%E2%80%9317_Detroit_Red_Wings_season,Ken Holland,Jeff Blashill,Henrik Zetterberg,Joe Louis Arena,"20,027 (100%) Total: 821,107",0
+2016,EDM,https://en.wikipedia.org/wiki/2016%E2%80%9317_Edmonton_Oilers_season,Peter Chiarelli,Todd McLellan,Connor McDavid,Rogers Place,"18,369",0
+2016,FLA,https://en.wikipedia.org/wiki/2016%E2%80%9317_Florida_Panthers_season,Tom Rowe,Gerard Gallant (Oct. 13 – Nov. 27) Tom Rowe (Nov. 27 – Apr. 9),Derek MacKenzie,BB&T Center,,0
+2016,LAK,https://en.wikipedia.org/wiki/2016%E2%80%9317_Los_Angeles_Kings_season,Dean Lombardi,Darryl Sutter,Anze Kopitar,Staples Center,,0
+2016,MIN,https://en.wikipedia.org/wiki/2016%E2%80%9317_Minnesota_Wild_season,Chuck Fletcher,Bruce Boudreau,Mikko Koivu,Xcel Energy Center,,0
+2016,MTL,https://en.wikipedia.org/wiki/2016%E2%80%9317_Montreal_Canadiens_season,Marc Bergevin,"Michel Therrien (Oct. 13 – Feb. 14) Claude Julien (interim, Feb. 14 – Apr. 22)",Max Pacioretty,Bell Centre,"21,288 (100.0%)",0
+2016,NJD,https://en.wikipedia.org/wiki/2016%E2%80%9317_New_Jersey_Devils_season,Ray Shero,John Hynes,Andy Greene,Prudential Center,"14,567",0
+2016,NSH,https://en.wikipedia.org/wiki/2016%E2%80%9317_Nashville_Predators_season,David Poile,Peter Laviolette,Mike Fisher,Bridgestone Arena,,0
+2016,NYI,https://en.wikipedia.org/wiki/2016%E2%80%9317_New_York_Islanders_season,Garth Snow,Jack Capuano (Oct. 9 – Jan. 17) Doug Weight (Jan. 17 – Apr. 9),John Tavares,Barclays Center,,0
+2016,NYR,https://en.wikipedia.org/wiki/2016%E2%80%9317_New_York_Rangers_season,Jeff Gorton,Alain Vigneault,Ryan McDonagh,Madison Square Garden,"18,006",0
+2016,OTT,https://en.wikipedia.org/wiki/2016%E2%80%9317_Ottawa_Senators_season,Pierre Dorion,Guy Boucher,Erik Karlsson,Canadian Tire Centre,"16,744",0
+2016,PHI,https://en.wikipedia.org/wiki/2016%E2%80%9317_Philadelphia_Flyers_season,Ron Hextall,Dave Hakstol,Claude Giroux,Wells Fargo Center,"19,644 (100.5%)",0
+2016,PIT,https://en.wikipedia.org/wiki/2016%E2%80%9317_Pittsburgh_Penguins_season,Jim Rutherford,Mike Sullivan,Sidney Crosby,PPG Paints Arena,"19,762 (110.2%) (41 games)",0
+2016,SJS,https://en.wikipedia.org/wiki/2016%E2%80%9317_San_Jose_Sharks_season,Doug Wilson,Peter DeBoer,Joe Pavelski,SAP Center,"17,506",0
+2016,STL,https://en.wikipedia.org/wiki/2016%E2%80%9317_St._Louis_Blues_season,Doug Armstrong,Ken Hitchcock (Oct. 12 – Feb. 1) Mike Yeo (Feb. 1 – May 7),Alex Pietrangelo,Scottrade Center,"19,539",0
+2016,TBL,https://en.wikipedia.org/wiki/2016%E2%80%9317_Tampa_Bay_Lightning_season,Steve Yzerman,Jon Cooper,Steven Stamkos,Amalie Arena,"19,092 (100%)",0
+2016,TOR,https://en.wikipedia.org/wiki/2016%E2%80%9317_Toronto_Maple_Leafs_season,Lou Lamoriello,Mike Babcock,Vacant,Air Canada Centre,"19,764 (105.1%)",0
+2016,VAN,https://en.wikipedia.org/wiki/2016%E2%80%9317_Vancouver_Canucks_season,Jim Benning,Willie Desjardins,Henrik Sedin,Rogers Arena,"18,509 (97.9%)",0
+2016,WPG,https://en.wikipedia.org/wiki/2016%E2%80%9317_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Blake Wheeler,MTS Centre,"15,731 (107.5%) (41 games)",0
+2016,WSH,https://en.wikipedia.org/wiki/2016%E2%80%9317_Washington_Capitals_season,Brian MacLellan,Barry Trotz,Alexander Ovechkin,Verizon Center,,0
+2017,ANA,https://en.wikipedia.org/wiki/2017%E2%80%9318_Anaheim_Ducks_season,Bob Murray,Randy Carlyle,Ryan Getzlaf,Honda Center,"16,635",0
+2017,ARI,https://en.wikipedia.org/wiki/2017%E2%80%9318_Arizona_Coyotes_season,John Chayka,Rick Tocchet,Vacant,Gila River Arena,"13,040",0
+2017,BOS,https://en.wikipedia.org/wiki/2017%E2%80%9318_Boston_Bruins_season,Don Sweeney,Bruce Cassidy,Zdeno Chara,TD Garden,"17,565",0
+2017,BUF,https://en.wikipedia.org/wiki/2017%E2%80%9318_Buffalo_Sabres_season,Jason Botterill,Phil Housley,Vacant,KeyBank Center,"18,563",0
+2017,CAR,https://en.wikipedia.org/wiki/2017%E2%80%9318_Carolina_Hurricanes_season,Ron Francis (Oct.–Mar.) Vacant (Mar.–Apr.),Bill Peters,Justin Faulk Jordan Staal,PNC Arena,"13,320",0
+2017,CBJ,https://en.wikipedia.org/wiki/2017%E2%80%9318_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,John Tortorella,Nick Foligno,Nationwide Arena,"16,659",0
+2017,CGY,https://en.wikipedia.org/wiki/2017%E2%80%9318_Calgary_Flames_season,Brad Treliving,Glen Gulutzan,Mark Giordano,Scotiabank Saddledome,"18,905",0
+2017,CHI,https://en.wikipedia.org/wiki/2017%E2%80%9318_Chicago_Blackhawks_season,Stan Bowman,Joel Quenneville,Jonathan Toews,United Center,"21,653",0
+2017,COL,https://en.wikipedia.org/wiki/2017%E2%80%9318_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Pepsi Center,"15,586",0
+2017,DAL,https://en.wikipedia.org/wiki/2017%E2%80%9318_Dallas_Stars_season,Jim Nill,Ken Hitchcock,Jamie Benn,American Airlines Center,"18,110",0
+2017,DET,https://en.wikipedia.org/wiki/2017%E2%80%9318_Detroit_Red_Wings_season,Ken Holland,Jeff Blashill,Henrik Zetterberg,Little Caesars Arena,"19,515",0
+2017,EDM,https://en.wikipedia.org/wiki/2017%E2%80%9318_Edmonton_Oilers_season,Peter Chiarelli,Todd McLellan,Connor McDavid,Rogers Place,"18,347",0
+2017,FLA,https://en.wikipedia.org/wiki/2017%E2%80%9318_Florida_Panthers_season,Dale Tallon,Bob Boughner,Derek MacKenzie,BB&T Center,"13,851",0
+2017,LAK,https://en.wikipedia.org/wiki/2017%E2%80%9318_Los_Angeles_Kings_season,Rob Blake,John Stevens,Anze Kopitar,Staples Center,"18,240",0
+2017,MIN,https://en.wikipedia.org/wiki/2017%E2%80%9318_Minnesota_Wild_season,Chuck Fletcher,Bruce Boudreau,Mikko Koivu,Xcel Energy Center,"19,036",0
+2017,MTL,https://en.wikipedia.org/wiki/2017%E2%80%9318_Montreal_Canadiens_season,Marc Bergevin,Claude Julien,Max Pacioretty,Bell Centre,"21,299",0
+2017,NJD,https://en.wikipedia.org/wiki/2017%E2%80%9318_New_Jersey_Devils_season,Ray Shero,John Hynes,Andy Greene,Prudential Center,"15,200",0
+2017,NSH,https://en.wikipedia.org/wiki/2017%E2%80%9318_Nashville_Predators_season,David Poile,Peter Laviolette,Roman Josi,Bridgestone Arena,"17,307",0
+2017,NYI,https://en.wikipedia.org/wiki/2017%E2%80%9318_New_York_Islanders_season,Garth Snow,Doug Weight,John Tavares,Barclays Center,"12,002",0
+2017,NYR,https://en.wikipedia.org/wiki/2017%E2%80%9318_New_York_Rangers_season,Jeff Gorton,Alain Vigneault,Ryan McDonagh (Oct.–Feb.) Vacant (Feb.–Apr.),Madison Square Garden,"17,851",0
+2017,OTT,https://en.wikipedia.org/wiki/2017%E2%80%9318_Ottawa_Senators_season,Pierre Dorion,Guy Boucher,Erik Karlsson,Canadian Tire Centre,"15,829",0
+2017,PHI,https://en.wikipedia.org/wiki/2017%E2%80%9318_Philadelphia_Flyers_season,Ron Hextall,Dave Hakstol,Claude Giroux,Wells Fargo Center,"19,517",0
+2017,PIT,https://en.wikipedia.org/wiki/2017%E2%80%9318_Pittsburgh_Penguins_season,Jim Rutherford,Mike Sullivan,Sidney Crosby,PPG Paints Arena,"18,579",0
+2017,SJS,https://en.wikipedia.org/wiki/2017%E2%80%9318_San_Jose_Sharks_season,Doug Wilson,Peter DeBoer,Joe Pavelski,SAP Center,"17,365",0
+2017,STL,https://en.wikipedia.org/wiki/2017%E2%80%9318_St._Louis_Blues_season,Doug Armstrong,Mike Yeo,Alex Pietrangelo,Scottrade Center,"18,356",0
+2017,TBL,https://en.wikipedia.org/wiki/2017%E2%80%9318_Tampa_Bay_Lightning_season,Steve Yzerman,Jon Cooper,Steven Stamkos,Amalie Arena,"19,092",0
+2017,TOR,https://en.wikipedia.org/wiki/2017%E2%80%9318_Toronto_Maple_Leafs_season,Lou Lamoriello,Mike Babcock,Vacant,Air Canada Centre,"19,187",0
+2017,VAN,https://en.wikipedia.org/wiki/2017%E2%80%9318_Vancouver_Canucks_season,Jim Benning,Travis Green,Henrik Sedin,Rogers Arena,"18,078",0
+2017,VGK,https://en.wikipedia.org/wiki/2017%E2%80%9318_Vegas_Golden_Knights_season,George McPhee,Gerard Gallant,Vacant,T-Mobile Arena,"18,042",0
+2017,WPG,https://en.wikipedia.org/wiki/2017%E2%80%9318_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Blake Wheeler,Bell MTS Place,"15,321",0
+2017,WSH,https://en.wikipedia.org/wiki/2017%E2%80%9318_Washington_Capitals_season,Brian MacLellan,Barry Trotz,Alexander Ovechkin,Capital One Arena,"18,774",0
+2018,ANA,https://en.wikipedia.org/wiki/2018%E2%80%9319_Anaheim_Ducks_season,Bob Murray,"Randy Carlyle (Oct. 3 – Feb. 10) Bob Murray (interim, Feb. 10 – Apr. 6)",Ryan Getzlaf,Honda Center,"16,814",0
+2018,ARI,https://en.wikipedia.org/wiki/2018%E2%80%9319_Arizona_Coyotes_season,John Chayka,Rick Tocchet,Oliver Ekman-Larsson,Gila River Arena,"13,989",0
+2018,BOS,https://en.wikipedia.org/wiki/2018%E2%80%9319_Boston_Bruins_season,Don Sweeney,Bruce Cassidy,Zdeno Chara,TD Garden,"17,565",0
+2018,BUF,https://en.wikipedia.org/wiki/2018%E2%80%9319_Buffalo_Sabres_season,Jason Botterill,Phil Housley,Jack Eichel,KeyBank Center,"17,908",0
+2018,CAR,https://en.wikipedia.org/wiki/2018%E2%80%9319_Carolina_Hurricanes_season,Don Waddell,Rod Brind'Amour,Justin Williams,PNC Arena,"14,322",0
+2018,CBJ,https://en.wikipedia.org/wiki/2018%E2%80%9319_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,John Tortorella,Nick Foligno,Nationwide Arena,"16,658",0
+2018,CGY,https://en.wikipedia.org/wiki/2018%E2%80%9319_Calgary_Flames_season,Brad Treliving,Bill Peters,Mark Giordano,Scotiabank Saddledome,"18,501",0
+2018,CHI,https://en.wikipedia.org/wiki/2018%E2%80%9319_Chicago_Blackhawks_season,Stan Bowman,Joel Quenneville (Oct. 4 – Nov. 6) Jeremy Colliton (Nov. 6 – Apr. 6),Jonathan Toews,United Center Notre Dame Stadium ( 1 game ),"22,734",0
+2018,COL,https://en.wikipedia.org/wiki/2018%E2%80%9319_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Pepsi Center,"17,132",0
+2018,DAL,https://en.wikipedia.org/wiki/2018%E2%80%9319_Dallas_Stars_season,Jim Nill,Jim Montgomery,Jamie Benn,American Airlines Center,"18,178",0
+2018,DET,https://en.wikipedia.org/wiki/2018%E2%80%9319_Detroit_Red_Wings_season,Ken Holland,Jeff Blashill,Vacant,Little Caesars Arena,"19,120",0
+2018,EDM,https://en.wikipedia.org/wiki/2018%E2%80%9319_Edmonton_Oilers_season,Peter Chiarelli (Oct. 6 – Jan. 22) Keith Gretzky (Jan. 23 – April 6) (interim),Todd McLellan (Oct. 6 – Nov. 20) Ken Hitchcock (Nov. 20 – April 6),Connor McDavid,Rogers Place,"18,347",0
+2018,FLA,https://en.wikipedia.org/wiki/2018%E2%80%9319_Florida_Panthers_season,Dale Tallon,Bob Boughner,Aleksander Barkov,BB&T Center,"13,261",0
+2018,LAK,https://en.wikipedia.org/wiki/2018%E2%80%9319_Los_Angeles_Kings_season,Rob Blake,John Stevens (Oct. 5 – Nov. 4) Willie Desjardins (Nov. 4 – Apr. 6),Anze Kopitar,Staples Center,"18,000",0
+2018,MIN,https://en.wikipedia.org/wiki/2018%E2%80%9319_Minnesota_Wild_season,Paul Fenton,Bruce Boudreau,Mikko Koivu,Xcel Energy Center,"18,907",0
+2018,MTL,https://en.wikipedia.org/wiki/2018%E2%80%9319_Montreal_Canadiens_season,Marc Bergevin,Claude Julien,Shea Weber,Bell Centre,"21,046",0
+2018,NJD,https://en.wikipedia.org/wiki/2018%E2%80%9319_New_Jersey_Devils_season,Ray Shero,John Hynes,Andy Greene,Prudential Center,"14,834",0
+2018,NSH,https://en.wikipedia.org/wiki/2018%E2%80%9319_Nashville_Predators_season,David Poile,Peter Laviolette,Roman Josi,Bridgestone Arena,"17,445",0
+2018,NYI,https://en.wikipedia.org/wiki/2018%E2%80%9319_New_York_Islanders_season,Lou Lamoriello,Barry Trotz,Anders Lee,Barclays Center Nassau Veterans Memorial Coliseum,"12,442",0
+2018,NYR,https://en.wikipedia.org/wiki/2018%E2%80%9319_New_York_Rangers_season,Jeff Gorton,David Quinn,Vacant,Madison Square Garden,"17,318",0
+2018,OTT,https://en.wikipedia.org/wiki/2018%E2%80%9319_Ottawa_Senators_season,Pierre Dorion,"Guy Boucher (Oct. 4 – Mar. 1) Marc Crawford (interim, Mar. 1 – April 6)",Vacant,Canadian Tire Centre,"14,553",0
+2018,PHI,https://en.wikipedia.org/wiki/2018%E2%80%9319_Philadelphia_Flyers_season,Ron Hextall (Oct.–Nov.) Chuck Fletcher (Dec.–Apr.),Dave Hakstol (Oct.–Dec.) Scott Gordon (Dec.–Apr.),Claude Giroux,Wells Fargo Center,"20,371",0
+2018,PIT,https://en.wikipedia.org/wiki/2018%E2%80%9319_Pittsburgh_Penguins_season,Jim Rutherford,Mike Sullivan,Sidney Crosby,PPG Paints Arena,"18,565",0
+2018,SJS,https://en.wikipedia.org/wiki/2018%E2%80%9319_San_Jose_Sharks_season,Doug Wilson,Peter DeBoer,Joe Pavelski,SAP Center,"17,266",0
+2018,STL,https://en.wikipedia.org/wiki/2018%E2%80%9319_St._Louis_Blues_season,Doug Armstrong,Mike Yeo (Oct. 4 – Nov. 19) Craig Berube (Nov. 19 – Jun. 12),Alex Pietrangelo,Enterprise Center,"17,361",0
+2018,TBL,https://en.wikipedia.org/wiki/2018%E2%80%9319_Tampa_Bay_Lightning_season,Julien BriseBois,Jon Cooper,Steven Stamkos,Amalie Arena,"19,092",0
+2018,TOR,https://en.wikipedia.org/wiki/2018%E2%80%9319_Toronto_Maple_Leafs_season,Kyle Dubas,Mike Babcock,Vacant,Scotiabank Arena,"19,276",0
+2018,VAN,https://en.wikipedia.org/wiki/2018%E2%80%9319_Vancouver_Canucks_season,Jim Benning,Travis Green,Vacant,Rogers Arena,"18,022",0
+2018,VGK,https://en.wikipedia.org/wiki/2018%E2%80%9319_Vegas_Golden_Knights_season,George McPhee,Gerard Gallant,Vacant,T-Mobile Arena,"18,318",0
+2018,WPG,https://en.wikipedia.org/wiki/2018%E2%80%9319_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Blake Wheeler,Bell MTS Place,"15,276",0
+2018,WSH,https://en.wikipedia.org/wiki/2018%E2%80%9319_Washington_Capitals_season,Brian MacLellan,Todd Reirden,Alexander Ovechkin,Capital One Arena,"18,508",0
+2019,ANA,https://en.wikipedia.org/wiki/2019%E2%80%9320_Anaheim_Ducks_season,Bob Murray,Dallas Eakins,Ryan Getzlaf,Honda Center,"15,846",0
+2019,ARI,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arizona_Coyotes_season,"John Chayka (Oct. 3 – Jul. 26) Steve Sullivan (interim, Jul. 26 – Aug. 19)",Rick Tocchet,Oliver Ekman-Larsson,Gila River Arena,"14,605",0
+2019,BOS,https://en.wikipedia.org/wiki/2019%E2%80%9320_Boston_Bruins_season,Don Sweeney,Bruce Cassidy,Zdeno Chara,TD Garden,"17,681",0
+2019,BUF,https://en.wikipedia.org/wiki/2019%E2%80%9320_Buffalo_Sabres_season,Jason Botterill,Ralph Krueger,Jack Eichel,KeyBank Center,"17,167",0
+2019,CAR,https://en.wikipedia.org/wiki/2019%E2%80%9320_Carolina_Hurricanes_season,Don Waddell,Rod Brind'Amour,Jordan Staal,PNC Arena,"16,905",0
+2019,CBJ,https://en.wikipedia.org/wiki/2019%E2%80%9320_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,John Tortorella,Nick Foligno,Nationwide Arena,"16,898",0
+2019,CGY,https://en.wikipedia.org/wiki/2019%E2%80%9320_Calgary_Flames_season,Brad Treliving,"Bill Peters (Oct. 3 – Nov. 29) Geoff Ward (interim, Nov. 29 – Aug. 20)",Mark Giordano,Scotiabank Saddledome,"18,751",0
+2019,CHI,https://en.wikipedia.org/wiki/2019%E2%80%9320_Chicago_Blackhawks_season,Stan Bowman,Jeremy Colliton,Jonathan Toews,United Center,"21,441",0
+2019,COL,https://en.wikipedia.org/wiki/2019%E2%80%9320_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Pepsi Center,"18,708",0
+2019,DAL,https://en.wikipedia.org/wiki/2019%E2%80%9320_Dallas_Stars_season,Jim Nill,"Jim Montgomery (Oct. 3 – Dec. 10) Rick Bowness (interim, Dec. 10 – Sept. 28)",Jamie Benn,American Airlines Center,"20,326",0
+2019,DET,https://en.wikipedia.org/wiki/2019%E2%80%9320_Detroit_Red_Wings_season,Steve Yzerman,Jeff Blashill,Vacant,Little Caesars Arena,"18,716",0
+2019,EDM,https://en.wikipedia.org/wiki/2019%E2%80%9320_Edmonton_Oilers_season,Ken Holland,Dave Tippett,Connor McDavid,Rogers Place,"17,533",0
+2019,FLA,https://en.wikipedia.org/wiki/2019%E2%80%9320_Florida_Panthers_season,Dale Tallon,Joel Quenneville,Aleksander Barkov,BB&T Center,"14,104",0
+2019,LAK,https://en.wikipedia.org/wiki/2019%E2%80%9320_Los_Angeles_Kings_season,Rob Blake,Todd McLellan,Anze Kopitar,Staples Center,"16,916",0
+2019,MIN,https://en.wikipedia.org/wiki/2019%E2%80%9320_Minnesota_Wild_season,Bill Guerin,Bruce Boudreau (Oct. 3 – Feb. 14) Dean Evason (Feb. 14 – Aug. 7),Mikko Koivu,Xcel Energy Center,"17,472",0
+2019,MTL,https://en.wikipedia.org/wiki/2019%E2%80%9320_Montreal_Canadiens_season,Marc Bergevin,"Claude Julien Kirk Muller (interim, Aug. 13 – Aug. 21)",Shea Weber,Bell Centre,"21,085",0
+2019,NJD,https://en.wikipedia.org/wiki/2019%E2%80%9320_New_Jersey_Devils_season,"Ray Shero (Oct. 4 – Jan. 12) Tom Fitzgerald (interim, Jan. 12 – Mar. 12)","John Hynes (Oct. 4 – Dec. 3) Alain Nasreddine (interim, Dec. 3 – Mar. 12)",Andy Greene (Oct. 4 – Feb. 16) Vacant (Feb. 16 – Mar. 12),Prudential Center,"14,899",0
+2019,NSH,https://en.wikipedia.org/wiki/2019%E2%80%9320_Nashville_Predators_season,David Poile,Peter Laviolette (Oct. 3 – Jan. 6) John Hynes (Jan. 7 – Aug. 7),Roman Josi,Bridgestone Arena,"17,407",0
+2019,NYI,https://en.wikipedia.org/wiki/2019%E2%80%9320_New_York_Islanders_season,Lou Lamoriello,Barry Trotz,Anders Lee,Barclays Center Nassau Veterans Memorial Coliseum,"12,810",0
+2019,NYR,https://en.wikipedia.org/wiki/2019%E2%80%9320_New_York_Rangers_season,Jeff Gorton,David Quinn,Vacant,Madison Square Garden,"17,206",0
+2019,OTT,https://en.wikipedia.org/wiki/2019%E2%80%9320_Ottawa_Senators_season,Pierre Dorion,D. J. Smith,Vacant,Canadian Tire Centre,"12,618",0
+2019,PHI,https://en.wikipedia.org/wiki/2019%E2%80%9320_Philadelphia_Flyers_season,Chuck Fletcher,Alain Vigneault,Claude Giroux,Wells Fargo Center,"18,390",0
+2019,PIT,https://en.wikipedia.org/wiki/2019%E2%80%9320_Pittsburgh_Penguins_season,Jim Rutherford,Mike Sullivan,Sidney Crosby,PPG Paints Arena,"18,537",0
+2019,SJS,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Jose_Sharks_season,Doug Wilson,"Peter DeBoer (Oct. 2 – Dec. 11) Bob Boughner (interim, Dec. 11 – Mar. 12)",Logan Couture,SAP Center,"16,427",0
+2019,STL,https://en.wikipedia.org/wiki/2019%E2%80%9320_St._Louis_Blues_season,Doug Armstrong,Craig Berube,Alex Pietrangelo,Enterprise Center,"18,096",0
+2019,TBL,https://en.wikipedia.org/wiki/2019%E2%80%9320_Tampa_Bay_Lightning_season,Julien BriseBois,Jon Cooper,Steven Stamkos,Amalie Arena,"18,922",0
+2019,TOR,https://en.wikipedia.org/wiki/2019%E2%80%9320_Toronto_Maple_Leafs_season,Kyle Dubas,Mike Babcock (Oct. 2 – Nov. 20 Sheldon Keefe (Nov. 20 – Aug. 9),John Tavares,Scotiabank Arena,"19,302",0
+2019,VAN,https://en.wikipedia.org/wiki/2019%E2%80%9320_Vancouver_Canucks_season,Jim Benning,Travis Green,Bo Horvat,Rogers Arena,"18,679",0
+2019,VGK,https://en.wikipedia.org/wiki/2019%E2%80%9320_Vegas_Golden_Knights_season,Kelly McCrimmon,Gerard Gallant (Oct. 2 – Jan. 15) Peter DeBoer (Jan. 15 – Sep. 14),Vacant,T-Mobile Arena,"18,310",0
+2019,WPG,https://en.wikipedia.org/wiki/2019%E2%80%9320_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Blake Wheeler,Bell MTS Place,"15,794",0
+2019,WSH,https://en.wikipedia.org/wiki/2019%E2%80%9320_Washington_Capitals_season,Brian MacLellan,Todd Reirden,Alexander Ovechkin,Capital One Arena,"18,570",0
+2020,ANA,https://en.wikipedia.org/wiki/2020%E2%80%9321_Anaheim_Ducks_season,Bob Murray,Dallas Eakins,Ryan Getzlaf,Honda Center,,0
+2020,ARI,https://en.wikipedia.org/wiki/2020%E2%80%9321_Arizona_Coyotes_season,Bill Armstrong,Rick Tocchet,Oliver Ekman-Larsson,Gila River Arena,,0
+2020,BOS,https://en.wikipedia.org/wiki/2020%E2%80%9321_Boston_Bruins_season,Don Sweeney,Bruce Cassidy,Patrice Bergeron,TD Garden,,0
+2020,BUF,https://en.wikipedia.org/wiki/2020%E2%80%9321_Buffalo_Sabres_season,Kevyn Adams,"Ralph Krueger (Jan. 14 – Mar. 17) Don Granato (interim, Mar. 17 – May 8)",Jack Eichel,KeyBank Center,,0
+2020,CAR,https://en.wikipedia.org/wiki/2020%E2%80%9321_Carolina_Hurricanes_season,Don Waddell,Rod Brind'Amour,Jordan Staal,PNC Arena,,0
+2020,CBJ,https://en.wikipedia.org/wiki/2020%E2%80%9321_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,John Tortorella,Nick Foligno (Jan. 14 – Apr. 10) Vacant (Apr. 10 – May 8),Nationwide Arena,,0
+2020,CGY,https://en.wikipedia.org/wiki/2020%E2%80%9321_Calgary_Flames_season,Brad Treliving,Geoff Ward (Jan. 14 – Mar. 4) Darryl Sutter (Mar. 4 – May 19),Mark Giordano,Scotiabank Saddledome,,0
+2020,CHI,https://en.wikipedia.org/wiki/2020%E2%80%9321_Chicago_Blackhawks_season,Stan Bowman,Jeremy Colliton,Jonathan Toews,United Center,,0
+2020,COL,https://en.wikipedia.org/wiki/2020%E2%80%9321_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Ball Arena,,0
+2020,DAL,https://en.wikipedia.org/wiki/2020%E2%80%9321_Dallas_Stars_season,Jim Nill,Rick Bowness,Jamie Benn,American Airlines Center,,0
+2020,DET,https://en.wikipedia.org/wiki/2020%E2%80%9321_Detroit_Red_Wings_season,Steve Yzerman,Jeff Blashill,Dylan Larkin,Little Caesars Arena,,0
+2020,EDM,https://en.wikipedia.org/wiki/2020%E2%80%9321_Edmonton_Oilers_season,Ken Holland,Dave Tippett,Connor McDavid,Rogers Place,,0
+2020,FLA,https://en.wikipedia.org/wiki/2020%E2%80%9321_Florida_Panthers_season,Bill Zito,Joel Quenneville,Aleksander Barkov,BB&T Center,,0
+2020,LAK,https://en.wikipedia.org/wiki/2020%E2%80%9321_Los_Angeles_Kings_season,Rob Blake,Todd McLellan,Anze Kopitar,Staples Center,,0
+2020,MIN,https://en.wikipedia.org/wiki/2020%E2%80%9321_Minnesota_Wild_season,Bill Guerin,Dean Evason,Jared Spurgeon,Xcel Energy Center,,0
+2020,MTL,https://en.wikipedia.org/wiki/2020%E2%80%9321_Montreal_Canadiens_season,Marc Bergevin,"Claude Julien (Jan. 13 – Feb. 24) Dominique Ducharme (interim, Feb. 24 – Jul. 7)",Shea Weber,Bell Centre,,0
+2020,NJD,https://en.wikipedia.org/wiki/2020%E2%80%9321_New_Jersey_Devils_season,Tom Fitzgerald,Lindy Ruff,Vacant (Jan. 14 – Feb. 20) Nico Hischier (Feb. 20 – May 10),Prudential Center,,0
+2020,NSH,https://en.wikipedia.org/wiki/2020%E2%80%9321_Nashville_Predators_season,David Poile,John Hynes,Roman Josi,Bridgestone Arena,,0
+2020,NYI,https://en.wikipedia.org/wiki/2020%E2%80%9321_New_York_Islanders_season,Lou Lamoriello,Barry Trotz,Anders Lee,Nassau Veterans Memorial Coliseum,,0
+2020,NYR,https://en.wikipedia.org/wiki/2020%E2%80%9321_New_York_Rangers_season,Jeff Gorton (Jan. 14 – May 5) Chris Drury (May 5–8),David Quinn,Vacant,Madison Square Garden,,0
+2020,OTT,https://en.wikipedia.org/wiki/2020%E2%80%9321_Ottawa_Senators_season,Pierre Dorion,D. J. Smith,Vacant,Canadian Tire Centre,,0
+2020,PHI,https://en.wikipedia.org/wiki/2020%E2%80%9321_Philadelphia_Flyers_season,Chuck Fletcher,Alain Vigneault,Claude Giroux,Wells Fargo Center,,0
+2020,PIT,https://en.wikipedia.org/wiki/2020%E2%80%9321_Pittsburgh_Penguins_season,"Jim Rutherford (Jan. 13 – Jan. 27) Patrik Allvin (interim, Jan. 27 – Feb. 9) Ron Hextall (Feb. 9 – May 26)",Mike Sullivan,Sidney Crosby,PPG Paints Arena,,0
+2020,SJS,https://en.wikipedia.org/wiki/2020%E2%80%9321_San_Jose_Sharks_season,Doug Wilson,Bob Boughner,Logan Couture,SAP Center,,0
+2020,STL,https://en.wikipedia.org/wiki/2020%E2%80%9321_St._Louis_Blues_season,Doug Armstrong,Craig Berube,Ryan O'Reilly,Enterprise Center,,0
+2020,TBL,https://en.wikipedia.org/wiki/2020%E2%80%9321_Tampa_Bay_Lightning_season,Julien BriseBois,Jon Cooper,Steven Stamkos,Amalie Arena,,0
+2020,TOR,https://en.wikipedia.org/wiki/2020%E2%80%9321_Toronto_Maple_Leafs_season,Kyle Dubas,Sheldon Keefe,John Tavares,Scotiabank Arena,,0
+2020,VAN,https://en.wikipedia.org/wiki/2020%E2%80%9321_Vancouver_Canucks_season,Jim Benning,Travis Green,Bo Horvat,Rogers Arena,,0
+2020,VGK,https://en.wikipedia.org/wiki/2020%E2%80%9321_Vegas_Golden_Knights_season,Kelly McCrimmon,Peter DeBoer,Mark Stone,T-Mobile Arena,,0
+2020,WPG,https://en.wikipedia.org/wiki/2020%E2%80%9321_Winnipeg_Jets_season,Kevin Cheveldayoff,Paul Maurice,Blake Wheeler,Bell MTS Place,,0
+2020,WSH,https://en.wikipedia.org/wiki/2020%E2%80%9321_Washington_Capitals_season,Brian MacLellan,Peter Laviolette,Alexander Ovechkin,Capital One Arena,,0
+2021,ANA,https://en.wikipedia.org/wiki/2021%E2%80%9322_Anaheim_Ducks_season,"Bob Murray (Oct. 13 – Nov. 10) Jeff Solomon (interim, Nov. 10 – Feb. 3) Pat Verbeek (Feb. 3 – Apr. 29)",Dallas Eakins,Ryan Getzlaf,Honda Center,"13,083",0
+2021,ARI,https://en.wikipedia.org/wiki/2021%E2%80%9322_Arizona_Coyotes_season,Bill Armstrong,Andre Tourigny,Vacant,Gila River Arena,"11,601",0
+2021,BOS,https://en.wikipedia.org/wiki/2021%E2%80%9322_Boston_Bruins_season,Don Sweeney,Bruce Cassidy,Patrice Bergeron,TD Garden,"17,850",0
+2021,BUF,https://en.wikipedia.org/wiki/2021%E2%80%9322_Buffalo_Sabres_season,Kevyn Adams,Don Granato,Vacant,KeyBank Center,"9,997",0
+2021,CAR,https://en.wikipedia.org/wiki/2021%E2%80%9322_Carolina_Hurricanes_season,Don Waddell,Rod Brind'Amour,Jordan Staal,PNC Arena,"17,210",0
+2021,CBJ,https://en.wikipedia.org/wiki/2021%E2%80%9322_Columbus_Blue_Jackets_season,Jarmo Kekäläinen,Brad Larsen,Boone Jenner,Nationwide Arena,"16,237",0
+2021,CGY,https://en.wikipedia.org/wiki/2021%E2%80%9322_Calgary_Flames_season,Brad Treliving,Darryl Sutter,Vacant,Scotiabank Saddledome,"14,284",0
+2021,CHI,https://en.wikipedia.org/wiki/2021%E2%80%9322_Chicago_Blackhawks_season,Stan Bowman (Oct. 13 – Oct. 26) Kyle Davidson (Oct. 26 – Apr. 29),"Jeremy Colliton (Oct. 13 – Nov. 6) Derek King (interim, Nov. 6 – Apr. 29)",Jonathan Toews,United Center,"18,489",0
+2021,COL,https://en.wikipedia.org/wiki/2021%E2%80%9322_Colorado_Avalanche_season,Joe Sakic,Jared Bednar,Gabriel Landeskog,Ball Arena,"17,498",0
+2021,DAL,https://en.wikipedia.org/wiki/2021%E2%80%9322_Dallas_Stars_season,Jim Nill,Rick Bowness,Jamie Benn,American Airlines Center,"17,896",0
+2021,DET,https://en.wikipedia.org/wiki/2021%E2%80%9322_Detroit_Red_Wings_season,Steve Yzerman,Jeff Blashill,Dylan Larkin,Little Caesars Arena,"16,984",0
+2021,EDM,https://en.wikipedia.org/wiki/2021%E2%80%9322_Edmonton_Oilers_season,Ken Holland,Dave Tippett (Oct. 13 – Feb. 10) Jay Woodcroft (Feb. 10 – June 6),Connor McDavid,Rogers Place,"14,927",0
+2021,FLA,https://en.wikipedia.org/wiki/2021%E2%80%9322_Florida_Panthers_season,Bill Zito,"Joel Quenneville (Oct. 14 – Oct. 28) Andrew Brunette (interim, Oct. 29 – May 23)",Aleksander Barkov,FLA Live Arena,"14,811",0
+2021,LAK,https://en.wikipedia.org/wiki/2021%E2%80%9322_Los_Angeles_Kings_season,Rob Blake,Todd McLellan,Anze Kopitar,Staples Center/Crypto.com Arena,"14,828",0
+2021,MIN,https://en.wikipedia.org/wiki/2021%E2%80%9322_Minnesota_Wild_season,Bill Guerin,Dean Evason,Jared Spurgeon,Xcel Energy Center,"18,542",0
+2021,MTL,https://en.wikipedia.org/wiki/2021%E2%80%9322_Montreal_Canadiens_season,Marc Bergevin (Oct. 13 – Nov. 28) Kent Hughes (Jan. 18 – Apr. 29),"Dominique Ducharme (Oct. 13 – Feb. 9) Martin St. Louis (interim, Feb. 9 – Apr. 29)",Shea Weber,Bell Centre,"17,170",0
+2021,NJD,https://en.wikipedia.org/wiki/2021%E2%80%9322_New_Jersey_Devils_season,Tom Fitzgerald,Lindy Ruff,Nico Hischier,Prudential Center,"12,744",0
+2021,NSH,https://en.wikipedia.org/wiki/2021%E2%80%9322_Nashville_Predators_season,David Poile,John Hynes,Roman Josi,Bridgestone Arena,"18,495",0
+2021,NYI,https://en.wikipedia.org/wiki/2021%E2%80%9322_New_York_Islanders_season,Lou Lamoriello,Barry Trotz,Anders Lee,UBS Arena,"16,942",0
+2021,NYR,https://en.wikipedia.org/wiki/2021%E2%80%9322_New_York_Rangers_season,Chris Drury,Gerard Gallant,Vacant,Madison Square Garden,"16,839",0
+2021,OTT,https://en.wikipedia.org/wiki/2021%E2%80%9322_Ottawa_Senators_season,Pierre Dorion,D. J. Smith,Vacant (Oct 15 – Nov. 5) Brady Tkachuk (Nov. 5 – Apr. 29),Canadian Tire Centre,"10,145",0
+2021,PHI,https://en.wikipedia.org/wiki/2021%E2%80%9322_Philadelphia_Flyers_season,Chuck Fletcher,Alain Vigneault (Oct.–Dec.) Mike Yeo (Dec.–Apr.),Claude Giroux (Oct.–Mar.) Vacant (Mar.–Apr.),Wells Fargo Center,"16,540",0
+2021,PIT,https://en.wikipedia.org/wiki/2021%E2%80%9322_Pittsburgh_Penguins_season,Ron Hextall,Mike Sullivan,Sidney Crosby,PPG Paints Arena,"17,684",0
+2021,SEA,https://en.wikipedia.org/wiki/2021%E2%80%9322_Seattle_Kraken_season,Ron Francis,Dave Hakstol,Mark Giordano (Oct. – Mar.) Vacant (Mar. – May),Climate Pledge Arena,"17,151",0
+2021,SJS,https://en.wikipedia.org/wiki/2021%E2%80%9322_San_Jose_Sharks_season,Doug Wilson (Oct 16 – Apr. 7) Joe Will (acting) (Apr. 7 – Apr. 29),Bob Boughner,Logan Couture,SAP Center,"12,573",0
+2021,STL,https://en.wikipedia.org/wiki/2021%E2%80%9322_St._Louis_Blues_season,Doug Armstrong,Craig Berube,Ryan O'Reilly,Enterprise Center,"17,716",0
+2021,TBL,https://en.wikipedia.org/wiki/2021%E2%80%9322_Tampa_Bay_Lightning_season,Julien BriseBois,Jon Cooper,Steven Stamkos,Amalie Arena,"19,092",0
+2021,TOR,https://en.wikipedia.org/wiki/2021%E2%80%9322_Toronto_Maple_Leafs_season,Kyle Dubas,Sheldon Keefe,John Tavares,Scotiabank Arena,"15,586",0
+2021,VAN,https://en.wikipedia.org/wiki/2021%E2%80%9322_Vancouver_Canucks_season,"Jim Benning (Oct. 13 – Dec. 5) Stan Smyl (interim, Dec. 5 – Dec. 9) Jim Rutherford (interim, Dec. 9 – Jan. 26) Patrik Allvin (Jan. 26 – Apr. 29)",Travis Green (Oct. 13 – Dec. 5) Bruce Boudreau (Dec. 5 – Apr. 29),Bo Horvat,Rogers Arena,"17,285",0
+2021,VGK,https://en.wikipedia.org/wiki/2021%E2%80%9322_Vegas_Golden_Knights_season,Kelly McCrimmon,Peter DeBoer,Mark Stone,T-Mobile Arena,"18,100",0
+2021,WPG,https://en.wikipedia.org/wiki/2021%E2%80%9322_Winnipeg_Jets_season,Kevin Cheveldayoff,"Paul Maurice (Oct. 13 – Dec. 17) Dave Lowry (interim, Dec. 17 – May 1)",Blake Wheeler,Canada Life Centre,"12,716",0
+2021,WSH,https://en.wikipedia.org/wiki/2021%E2%80%9322_Washington_Capitals_season,Brian MacLellan,Peter Laviolette,Alexander Ovechkin,Capital One Arena,"18,573",0

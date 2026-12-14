@@ -1,0 +1,752 @@
+sport,rank,year,league,feed,score_basis,phase,records
+American football,6,2021,ELF,elf_archive,final,playoff,3
+American football,6,2021,ELF,elf_archive,final,regular,40
+American football,8,2015,Japan X League,reviewed,final,playoff,1
+American football,8,2016,Japan X League,reviewed,final,playoff,1
+American football,8,2017,Japan X League,reviewed,final,playoff,1
+American football,8,2018,Japan X League,xleague,final,cup,18
+American football,8,2018,Japan X League,xleague,final,playoff,8
+American football,8,2018,Japan X League,xleague,final,regular,46
+American football,8,2019,Japan X League,xleague,final,cup,14
+American football,8,2019,Japan X League,xleague,final,playoff,4
+American football,8,2019,Japan X League,xleague,final,regular,29
+American football,8,2020,Japan X League,xleague,final,playoff,1
+American football,8,2020,Japan X League,xleague,final,regular,9
+American football,8,2021,Japan X League,xleague,final,playoff,3
+American football,8,2021,Japan X League,xleague,final,regular,24
+American football,15,2021,The Spring League,spring,final,unclassified,22
+American football,16,2015,Italian Football League,parse_region,final,unknown,68
+American football,16,2017,Italian Football League,parse_region,final,unknown,57
+American football,16,2018,Italian Football League,parse_region,final,unknown,48
+American football,16,2019,Italian Football League,parse_region,final,unknown,39
+American football,16,2021,Italian Football League,parse_region,final,unknown,27
+American football,17,2015,Austrian Football League,parse_region,final,unknown,23
+American football,17,2017,Austrian Football League,parse_region,final,unknown,40
+American football,17,2018,Austrian Football League,parse_region,final,unknown,40
+American football,17,2021,Austrian Football League,parse_region,final,unknown,24
+American football,20,2021,Fan Controlled Football,reviewed,final,playoff,1
+Australian rules,8,2015,Talent League,fixtures,final,playoff,8
+Australian rules,8,2015,Talent League,fixtures,final,regular,101
+Australian rules,8,2016,Talent League,fixtures,final,playoff,8
+Australian rules,8,2016,Talent League,fixtures,final,regular,96
+Australian rules,8,2017,Talent League,fixtures,final,playoff,6
+Australian rules,8,2017,Talent League,fixtures,final,regular,84
+Australian rules,8,2018,Talent League,fixtures,final,playoff,5
+Australian rules,8,2018,Talent League,fixtures,final,regular,72
+Australian rules,8,2019,Talent League,fixtures,final,playoff,9
+Australian rules,8,2019,Talent League,fixtures,final,regular,115
+Australian rules,8,2021,Talent League,fixtures,final,regular,68
+Australian rules,11,2017,Talent League Girls,fixtures,final,regular,20
+Australian rules,11,2018,Talent League Girls,fixtures,final,regular,39
+Australian rules,11,2019,Talent League Girls,fixtures,final,playoff,3
+Australian rules,11,2019,Talent League Girls,fixtures,final,regular,56
+Australian rules,11,2020,Talent League Girls,fixtures,final,regular,16
+Australian rules,11,2021,Talent League Girls,fixtures,final,playoff,3
+Australian rules,11,2021,Talent League Girls,fixtures,final,regular,58
+Australian rules,14,2015,WAFL Colts,fixtures,final,playoff,6
+Australian rules,14,2015,WAFL Colts,fixtures,final,regular,90
+Australian rules,14,2016,WAFL Colts,fixtures,final,playoff,6
+Australian rules,14,2016,WAFL Colts,fixtures,final,regular,90
+Australian rules,14,2017,WAFL Colts,fixtures,final,playoff,6
+Australian rules,14,2017,WAFL Colts,fixtures,final,regular,90
+Australian rules,14,2018,WAFL Colts,fixtures,final,playoff,6
+Australian rules,14,2018,WAFL Colts,fixtures,final,regular,81
+Australian rules,14,2019,WAFL Colts,fixtures,final,playoff,4
+Australian rules,14,2019,WAFL Colts,fixtures,final,regular,74
+Australian rules,14,2020,WAFL Colts,fixtures,final,playoff,2
+Australian rules,14,2020,WAFL Colts,fixtures,final,regular,38
+Australian rules,14,2021,WAFL Colts,fixtures,final,playoff,4
+Australian rules,14,2021,WAFL Colts,fixtures,final,regular,74
+Australian rules,15,2015,SANFL U18,fixtures,final,regular,72
+Australian rules,15,2016,SANFL U18,fixtures,final,regular,80
+Australian rules,15,2017,SANFL U18,fixtures,final,playoff,3
+Australian rules,15,2017,SANFL U18,fixtures,final,regular,72
+Australian rules,15,2018,SANFL U18,fixtures,final,playoff,2
+Australian rules,15,2018,SANFL U18,fixtures,final,regular,72
+Australian rules,15,2019,SANFL U18,fixtures,final,playoff,4
+Australian rules,15,2019,SANFL U18,fixtures,final,regular,72
+Australian rules,15,2020,SANFL U18,fixtures,final,playoff,4
+Australian rules,15,2020,SANFL U18,fixtures,final,regular,56
+Australian rules,15,2021,SANFL U18,fixtures,final,playoff,4
+Australian rules,15,2021,SANFL U18,fixtures,final,regular,72
+Baseball,6,2015,CPBL Taiwan Series,parse_region,final,playoff,7
+Baseball,6,2016,CPBL Taiwan Series,parse_region,final,playoff,6
+Baseball,6,2017,CPBL Taiwan Series,parse_region,final,playoff,4
+Baseball,6,2018,CPBL Taiwan Series,parse_region,final,playoff,5
+Baseball,6,2019,CPBL Taiwan Series,parse_region,final,playoff,5
+Baseball,6,2020,CPBL Taiwan Series,parse_region,final,playoff,7
+Baseball,6,2021,CPBL Taiwan Series,parse_region,final,playoff,4
+Baseball,16,2015,Cuban National Series,beisbolencuba,final,playoff,18
+Baseball,16,2015,Cuban National Series,beisbolencuba,final,regular,574
+Baseball,16,2016,Cuban National Series,beisbolencuba,final,playoff,24
+Baseball,16,2016,Cuban National Series,beisbolencuba,final,regular,605
+Baseball,16,2017,Cuban National Series,beisbolencuba,final,playoff,22
+Baseball,16,2017,Cuban National Series,beisbolencuba,final,regular,492
+Baseball,16,2018,Cuban National Series,beisbolencuba,final,playoff,23
+Baseball,16,2018,Cuban National Series,beisbolencuba,final,regular,492
+Baseball,16,2019,Cuban National Series,beisbolencuba,final,playoff,20
+Baseball,16,2019,Cuban National Series,beisbolencuba,final,regular,493
+Baseball,16,2020,Cuban National Series,beisbolencuba,final,playoff,13
+Baseball,16,2020,Cuban National Series,beisbolencuba,final,regular,431
+Baseball,16,2021,Cuban National Series,beisbolencuba,final,playoff,32
+Baseball,16,2021,Cuban National Series,beisbolencuba,final,regular,32
+Baseball,20,2015,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2016,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2017,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2018,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2019,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2020,LBPN Nicaragua,reviewed,final,playoff,1
+Baseball,20,2021,LBPN Nicaragua,reviewed,final,playoff,1
+Basketball,1,2015,usa-nba-preseason,observations,final,preseason,96
+Basketball,1,2015,usa-nba-summer-league,observations,final,summer_league,89
+Basketball,1,2016,usa-nba-preseason,observations,final,preseason,84
+Basketball,1,2016,usa-nba-summer-league,observations,final,summer_league,85
+Basketball,1,2017,usa-nba-preseason,observations,final,preseason,72
+Basketball,1,2017,usa-nba-summer-league,observations,final,summer_league,84
+Basketball,1,2018,usa-nba-preseason,observations,final,preseason,69
+Basketball,1,2018,usa-nba-summer-league,observations,final,summer_league,89
+Basketball,1,2019,usa-nba-preseason,observations,final,preseason,64
+Basketball,1,2019,usa-nba-summer-league,observations,final,summer_league,71
+Basketball,1,2020,usa-nba-preseason,observations,final,preseason,48
+Basketball,1,2021,usa-nba-preseason,observations,final,preseason,63
+Basketball,1,2021,usa-nba-summer-league,observations,final,summer_league,76
+Basketball,3,2016,Olympic basketball,reviewed,final,playoff,1
+Basketball,3,2019,international-fiba-world-cup,observations,final,unclassified,85
+Basketball,4,2015,spain-liga-acb,observations,final,unclassified,121
+Basketball,4,2016,spain-liga-acb,observations,final,unclassified,315
+Basketball,4,2017,spain-liga-acb,observations,final,unclassified,287
+Basketball,4,2018,spain-liga-acb,observations,final,unclassified,286
+Basketball,4,2019,spain-liga-acb,observations,final,unclassified,317
+Basketball,4,2020,spain-liga-acb,observations,final,unclassified,242
+Basketball,4,2021,spain-liga-acb,observations,final,unclassified,324
+Basketball,8,2016,japan-b-league,observations,final,unclassified,239
+Basketball,8,2017,japan-b-league,observations,final,unclassified,525
+Basketball,8,2018,japan-b-league,observations,final,unclassified,490
+Basketball,8,2019,japan-b-league,observations,final,unclassified,502
+Basketball,8,2020,japan-b-league,observations,final,unclassified,368
+Basketball,8,2021,japan-b-league,observations,final,unclassified,579
+Basketball,10,2015,south-korea-korean-basketball-league,observations,final,unclassified,172
+Basketball,10,2015,usa-nba-g-league,observations,final,unclassified,3
+Basketball,10,2016,south-korea-korean-basketball-league,observations,final,unclassified,223
+Basketball,10,2016,usa-nba-g-league,observations,final,unclassified,11
+Basketball,10,2017,south-korea-korean-basketball-league,observations,final,unclassified,293
+Basketball,10,2017,usa-nba-g-league,observations,final,unclassified,5
+Basketball,10,2018,south-korea-korean-basketball-league,observations,final,unclassified,232
+Basketball,10,2018,usa-nba-g-league,observations,final,unclassified,20
+Basketball,10,2019,south-korea-korean-basketball-league,observations,final,unclassified,267
+Basketball,10,2019,usa-nba-g-league,observations,final,unclassified,3
+Basketball,10,2020,south-korea-korean-basketball-league,observations,final,unclassified,194
+Basketball,10,2020,usa-nba-g-league,observations,final,unclassified,3
+Basketball,10,2021,south-korea-korean-basketball-league,observations,final,unclassified,278
+Basketball,10,2021,usa-nba-g-league,observations,final,unclassified,3
+Basketball,11,2015,china-china-cba,observations,final,unclassified,230
+Basketball,11,2016,china-china-cba,observations,final,unclassified,371
+Basketball,11,2017,china-china-cba,observations,final,unclassified,373
+Basketball,11,2018,china-china-cba,observations,final,unclassified,347
+Basketball,11,2019,china-china-cba,observations,final,unclassified,442
+Basketball,11,2020,china-china-cba,observations,final,unclassified,445
+Basketball,11,2021,china-china-cba,observations,final,unclassified,433
+Basketball,12,2016,international-champions-league,observations,final,unclassified,213
+Basketball,12,2017,international-champions-league,observations,final,unclassified,291
+Basketball,12,2018,international-champions-league,observations,final,unclassified,227
+Basketball,12,2019,international-champions-league,observations,final,unclassified,269
+Basketball,12,2020,international-champions-league,observations,final,unclassified,173
+Basketball,12,2021,international-champions-league,observations,final,unclassified,175
+Basketball,13,2015,italy-lega-a-basket,observations,final,unclassified,116
+Basketball,13,2016,italy-lega-a-basket,observations,final,unclassified,245
+Basketball,13,2017,italy-lega-a-basket,observations,final,unclassified,252
+Basketball,13,2018,italy-lega-a-basket,observations,final,unclassified,235
+Basketball,13,2019,italy-lega-a-basket,observations,final,unclassified,275
+Basketball,13,2020,italy-lega-a-basket,observations,final,unclassified,142
+Basketball,13,2021,italy-lega-a-basket,observations,final,unclassified,220
+Basketball,14,2015,france-lnb-elite,observations,final,unclassified,137
+Basketball,14,2016,france-lnb-elite,observations,final,unclassified,312
+Basketball,14,2017,france-lnb-elite,observations,final,unclassified,319
+Basketball,14,2018,france-lnb-elite,observations,final,unclassified,289
+Basketball,14,2019,france-lnb-elite,observations,final,unclassified,330
+Basketball,14,2020,france-lnb-elite,observations,final,unclassified,131
+Basketball,14,2021,france-lnb-elite,observations,final,unclassified,347
+Basketball,15,2015,germany-germany-bbl,observations,final,unclassified,143
+Basketball,15,2016,germany-germany-bbl,observations,final,unclassified,306
+Basketball,15,2017,germany-germany-bbl,observations,final,unclassified,291
+Basketball,15,2018,germany-germany-bbl,observations,final,unclassified,266
+Basketball,15,2019,germany-germany-bbl,observations,final,unclassified,306
+Basketball,15,2020,germany-germany-bbl,observations,final,unclassified,174
+Basketball,15,2021,germany-germany-bbl,observations,final,unclassified,353
+Basketball,16,2015,international-admiralbet-aba-league,observations,final,unclassified,114
+Basketball,16,2016,international-admiralbet-aba-league,observations,final,unclassified,169
+Basketball,16,2017,international-admiralbet-aba-league,observations,final,unclassified,160
+Basketball,16,2018,international-admiralbet-aba-league,observations,final,unclassified,112
+Basketball,16,2019,international-admiralbet-aba-league,observations,final,unclassified,134
+Basketball,16,2020,international-admiralbet-aba-league,observations,final,unclassified,104
+Basketball,16,2021,international-admiralbet-aba-league,observations,final,unclassified,87
+Basketball,17,2015,russia-vtb-united-league,observations,final,unclassified,75
+Basketball,17,2016,russia-vtb-united-league,observations,final,unclassified,182
+Basketball,17,2017,russia-vtb-united-league,observations,final,unclassified,159
+Basketball,17,2018,russia-vtb-united-league,observations,final,unclassified,154
+Basketball,17,2019,russia-vtb-united-league,observations,final,unclassified,192
+Basketball,17,2020,russia-vtb-united-league,observations,final,unclassified,100
+Basketball,17,2021,russia-vtb-united-league,observations,final,unclassified,129
+Basketball,19,2015,lithuania-betsson-lkl,observations,final,unclassified,80
+Basketball,19,2016,lithuania-betsson-lkl,observations,final,unclassified,190
+Basketball,19,2017,lithuania-betsson-lkl,observations,final,unclassified,201
+Basketball,19,2018,lithuania-betsson-lkl,observations,final,unclassified,186
+Basketball,19,2019,lithuania-betsson-lkl,observations,final,unclassified,189
+Basketball,19,2020,lithuania-betsson-lkl,observations,final,unclassified,93
+Basketball,19,2021,lithuania-betsson-lkl,observations,final,unclassified,95
+Basketball,20,2015,international-fiba-afrobasket,observations,final,unclassified,39
+Basketball,20,2017,international-fiba-afrobasket,observations,final,unclassified,28
+Basketball,20,2021,FIBA AfroBasket,reviewed,final,playoff,1
+Cricket,16,2015,Women's domestic T20 NZ,reviewed,innings_runs,playoff,1
+Cricket,16,2016,Women's domestic T20 NZ,reviewed,innings_runs,regular,1
+Cricket,16,2017,Women's domestic T20 NZ,reviewed,innings_runs,playoff,1
+Cricket,16,2018,Women's domestic T20 NZ,reviewed,innings_runs,regular,1
+Ice hockey,1,2015,north-america-nhl-preseason,observations,regulation,preseason,18
+Ice hockey,1,2016,north-america-nhl-preseason,observations,regulation,preseason,31
+Ice hockey,1,2017,north-america-nhl-preseason,observations,regulation,preseason,98
+Ice hockey,1,2018,north-america-nhl-preseason,observations,regulation,preseason,100
+Ice hockey,1,2019,north-america-nhl-preseason,observations,regulation,preseason,92
+Ice hockey,1,2021,north-america-nhl-preseason,observations,regulation,preseason,88
+Ice hockey,2,2016,international-iihf-world-championship,observations,regulation,unclassified,62
+Ice hockey,2,2017,international-iihf-world-championship,observations,regulation,unclassified,57
+Ice hockey,2,2018,international-iihf-world-championship,observations,regulation,unclassified,56
+Ice hockey,2,2019,international-iihf-world-championship,observations,regulation,unclassified,59
+Ice hockey,2,2021,international-iihf-world-championship,observations,regulation,unclassified,61
+Ice hockey,3,2015,russia-khl,observations,regulation,unclassified,545
+Ice hockey,3,2016,russia-khl,observations,regulation,unclassified,776
+Ice hockey,3,2017,russia-khl,observations,regulation,unclassified,870
+Ice hockey,3,2018,russia-khl,observations,regulation,unclassified,675
+Ice hockey,3,2019,russia-khl,observations,regulation,unclassified,815
+Ice hockey,3,2020,russia-khl,observations,regulation,unclassified,728
+Ice hockey,3,2021,russia-khl,observations,regulation,unclassified,837
+Ice hockey,4,2015,sweden-shl,observations,regulation,unclassified,189
+Ice hockey,4,2016,sweden-shl,observations,regulation,unclassified,360
+Ice hockey,4,2017,sweden-shl,observations,regulation,unclassified,395
+Ice hockey,4,2018,sweden-shl,observations,regulation,unclassified,363
+Ice hockey,4,2019,sweden-shl,observations,regulation,unclassified,421
+Ice hockey,4,2020,sweden-shl,observations,regulation,unclassified,343
+Ice hockey,4,2021,sweden-shl,observations,regulation,unclassified,434
+Ice hockey,5,2015,switzerland-national-league-a,observations,regulation,unclassified,175
+Ice hockey,5,2016,switzerland-national-league-a,observations,regulation,unclassified,341
+Ice hockey,5,2017,switzerland-national-league-a,observations,regulation,unclassified,357
+Ice hockey,5,2018,switzerland-national-league-a,observations,regulation,unclassified,290
+Ice hockey,5,2019,switzerland-national-league-a,observations,regulation,unclassified,373
+Ice hockey,5,2020,switzerland-national-league-a,observations,regulation,unclassified,233
+Ice hockey,5,2021,switzerland-national-league-a,observations,regulation,unclassified,439
+Ice hockey,6,2015,finland-liiga,observations,regulation,unclassified,223
+Ice hockey,6,2016,finland-liiga,observations,regulation,unclassified,361
+Ice hockey,6,2017,finland-liiga,observations,regulation,unclassified,451
+Ice hockey,6,2018,finland-liiga,observations,regulation,unclassified,443
+Ice hockey,6,2019,finland-liiga,observations,regulation,unclassified,488
+Ice hockey,6,2020,finland-liiga,observations,regulation,unclassified,339
+Ice hockey,6,2021,finland-liiga,observations,regulation,unclassified,550
+Ice hockey,7,2015,czech-republic-extraliga,observations,regulation,unclassified,176
+Ice hockey,7,2016,czech-republic-extraliga,observations,regulation,unclassified,411
+Ice hockey,7,2017,czech-republic-extraliga,observations,regulation,unclassified,431
+Ice hockey,7,2018,czech-republic-extraliga,observations,regulation,unclassified,372
+Ice hockey,7,2019,czech-republic-extraliga,observations,regulation,unclassified,447
+Ice hockey,7,2020,czech-republic-extraliga,observations,regulation,unclassified,325
+Ice hockey,7,2021,czech-republic-extraliga,observations,regulation,unclassified,489
+Ice hockey,8,2015,germany-del,observations,regulation,unclassified,201
+Ice hockey,8,2016,germany-del,observations,regulation,unclassified,392
+Ice hockey,8,2017,germany-del,observations,regulation,unclassified,426
+Ice hockey,8,2018,germany-del,observations,regulation,unclassified,343
+Ice hockey,8,2019,germany-del,observations,regulation,unclassified,401
+Ice hockey,8,2020,germany-del,observations,regulation,unclassified,158
+Ice hockey,8,2021,germany-del,observations,regulation,unclassified,506
+Ice hockey,9,2015,north-america-ahl,observations,regulation,unclassified,151
+Ice hockey,9,2016,north-america-ahl,observations,regulation,unclassified,214
+Ice hockey,9,2017,north-america-ahl,observations,regulation,unclassified,728
+Ice hockey,9,2018,north-america-ahl,observations,regulation,unclassified,1064
+Ice hockey,9,2019,north-america-ahl,observations,regulation,unclassified,1193
+Ice hockey,9,2020,north-america-ahl,observations,regulation,unclassified,428
+Ice hockey,9,2021,north-america-ahl,observations,regulation,unclassified,823
+Ice hockey,11,2015,slovakia-tipsport-liga,observations,regulation,unclassified,168
+Ice hockey,11,2016,slovakia-tipsport-liga,observations,regulation,unclassified,299
+Ice hockey,11,2017,slovakia-tipsport-liga,observations,regulation,unclassified,326
+Ice hockey,11,2018,slovakia-tipsport-liga,observations,regulation,unclassified,364
+Ice hockey,11,2019,slovakia-tipsport-liga,observations,regulation,unclassified,376
+Ice hockey,11,2020,slovakia-tipsport-liga,observations,regulation,unclassified,280
+Ice hockey,11,2021,slovakia-tipsport-liga,observations,regulation,unclassified,363
+Ice hockey,13,2015,sweden-hockeyallsvenskan,observations,regulation,unclassified,212
+Ice hockey,13,2016,sweden-hockeyallsvenskan,observations,regulation,unclassified,338
+Ice hockey,13,2017,sweden-hockeyallsvenskan,observations,regulation,unclassified,385
+Ice hockey,13,2018,sweden-hockeyallsvenskan,observations,regulation,unclassified,370
+Ice hockey,13,2019,sweden-hockeyallsvenskan,observations,regulation,unclassified,422
+Ice hockey,13,2020,sweden-hockeyallsvenskan,observations,regulation,unclassified,296
+Ice hockey,13,2021,sweden-hockeyallsvenskan,observations,regulation,unclassified,444
+Ice hockey,15,2019,north-america-echl,observations,regulation,unclassified,7
+Ice hockey,15,2020,north-america-echl,observations,regulation,unclassified,5
+Ice hockey,15,2021,north-america-echl,observations,regulation,unclassified,116
+Ice hockey,17,2020,QMJHL,reviewed,final,regular,2
+Ice hockey,18,2020,WHL,reviewed,final,regular,1
+Ice hockey,18,2021,WHL,reviewed,final,regular,1
+Ice hockey,19,2020,OHL,reviewed,final,regular,1
+Ice hockey,19,2021,OHL,reviewed,final,regular,1
+Ice hockey,20,2016,NWHL / PHF,womens_hockey,final,regular,7
+Ice hockey,20,2017,NWHL / PHF,reviewed,final,playoff,1
+Ice hockey,20,2017,NWHL / PHF,womens_hockey,final,regular,9
+Ice hockey,20,2018,NWHL / PHF,reviewed,final,playoff,1
+Ice hockey,20,2018,NWHL / PHF,womens_hockey,final,regular,23
+Ice hockey,20,2019,NWHL / PHF,womens_hockey,final,regular,51
+Ice hockey,20,2020,NWHL / PHF,womens_hockey,final,regular,26
+Ice hockey,20,2021,NWHL / PHF,womens_hockey,final,regular,33
+Ice hockey,20,2021,NWHL / PHF,womens_hockey,final,seeded,5
+Rugby league,10,2017,Elite 1,treize,final,unclassified,15
+Rugby league,10,2018,Elite 1,treize,final,unclassified,110
+Rugby league,10,2019,Elite 1,treize,final,unclassified,100
+Rugby league,10,2020,Elite 1,treize,final,unclassified,59
+Rugby league,10,2021,Elite 1,treize,final,unclassified,96
+Rugby league,13,2016,Women's Challenge Cup,reviewed,final,cup,1
+Rugby league,13,2017,Women's Challenge Cup,reviewed,final,cup,1
+Rugby league,13,2018,Women's Challenge Cup,reviewed,final,cup,1
+Rugby league,13,2019,Women's Challenge Cup,reviewed,final,cup,1
+Rugby league,13,2021,Women's Challenge Cup,reviewed,final,cup,1
+Rugby league,19,2018,Elite 2,treize,final,unclassified,54
+Rugby league,19,2019,Elite 2,treize,final,unclassified,115
+Rugby league,19,2020,Elite 2,treize,final,unclassified,38
+Rugby league,19,2021,Elite 2,treize,final,unclassified,37
+Rugby league,20,2015,NZ National Competition,parse_region,final,unknown,1
+Rugby league,20,2016,NZ National Competition,parse_region,final,unknown,1
+Rugby league,20,2017,NZ National Competition,parse_region,final,unknown,1
+Rugby league,20,2020,NZ National Competition,parse_region,final,unknown,1
+Rugby union,9,2015,Top League,top_league,final,all_star,1
+Rugby union,9,2015,Top League,top_league,final,playoff,9
+Rugby union,9,2015,Top League,top_league,final,preseason,39
+Rugby union,9,2015,Top League,top_league,final,promotion,3
+Rugby union,9,2015,Top League,top_league,final,regular,72
+Rugby union,9,2016,Top League,top_league,final,all_star,1
+Rugby union,9,2016,Top League,top_league,final,playoff,24
+Rugby union,9,2016,Top League,top_league,final,promotion,4
+Rugby union,9,2016,Top League,top_league,final,regular,104
+Rugby union,9,2017,Top League,top_league,final,exhibition,1
+Rugby union,9,2017,Top League,top_league,final,promotion,3
+Rugby union,9,2017,Top League,top_league,final,regular,120
+Rugby union,9,2018,Top League,top_league,final,cup,24
+Rugby union,9,2018,Top League,top_league,final,playoff,40
+Rugby union,9,2018,Top League,top_league,final,promotion,7
+Rugby union,9,2018,Top League,top_league,final,regular,56
+Rugby union,9,2019,Top League,top_league,final,cup,58
+Rugby union,9,2019,Top League,top_league,final,playoff,16
+Rugby union,9,2019,Top League,top_league,final,unclassified,1
+Rugby union,9,2020,Top League,top_league,final,regular,48
+Rugby union,9,2021,Top League,top_league,final,playoff,18
+Rugby union,9,2021,Top League,top_league,final,regular,55
+Rugby union,12,2015,RFU Championship,union_games,final,unclassified,155
+Rugby union,12,2016,RFU Championship,union_games,final,unclassified,141
+Rugby union,12,2017,RFU Championship,union_games,final,unclassified,132
+Rugby union,12,2018,RFU Championship,union_games,final,unclassified,114
+Rugby union,12,2019,RFU Championship,union_games,final,unclassified,114
+Rugby union,12,2020,RFU Championship,union_games,final,unclassified,45
+Rugby union,12,2021,RFU Championship,union_games,final,unclassified,121
+Rugby union,14,2020,SLAR,union_games,final,unclassified,3
+Rugby union,14,2021,SLAR,union_games,final,unclassified,32
+Rugby union,16,2017,Premier 15s,union_games,final,unclassified,51
+Rugby union,16,2018,Premier 15s,union_games,final,unclassified,104
+Rugby union,16,2019,Premier 15s,union_games,final,unclassified,28
+Rugby union,16,2020,Premier 15s,union_games,final,unclassified,41
+Rugby union,16,2021,Premier 15s,union_games,final,unclassified,106
+Rugby union,17,2015,Rugby Europe Championship,union_games,final,unclassified,15
+Rugby union,17,2016,Rugby Europe Championship,union_games,final,unclassified,15
+Rugby union,19,2015,Italian Top10,parse_region,final,playoff,4
+Rugby union,19,2015,Italian Top10,parse_region,final,unknown,1
+Rugby union,19,2016,Italian Top10,parse_region,final,playoff,4
+Rugby union,19,2016,Italian Top10,parse_region,final,unknown,1
+Rugby union,19,2017,Italian Top10,parse_region,final,playoff,4
+Rugby union,19,2017,Italian Top10,parse_region,final,unknown,1
+Rugby union,19,2018,Italian Top10,parse_region,final,playoff,4
+Rugby union,19,2018,Italian Top10,parse_region,final,unknown,1
+Rugby union,19,2019,Italian Top10,reviewed,final,playoff,1
+Rugby union,19,2020,Italian Top10,reviewed,final,regular,1
+Rugby union,19,2021,Italian Top10,reviewed,final,playoff,1
+Rugby union,20,2015,Russian Rugby Championship,enisei,final,unclassified,57
+Rugby union,20,2016,Russian Rugby Championship,enisei,final,playoff,2
+Rugby union,20,2016,Russian Rugby Championship,enisei,final,unclassified,30
+Rugby union,20,2017,Russian Rugby Championship,enisei,final,playoff,6
+Rugby union,20,2017,Russian Rugby Championship,enisei,final,unclassified,30
+Rugby union,20,2018,Russian Rugby Championship,enisei,final,unclassified,50
+Rugby union,20,2019,Russian Rugby Championship,enisei,final,unclassified,68
+Rugby union,20,2020,Russian Rugby Championship,enisei,final,unclassified,49
+Rugby union,20,2021,Russian Rugby Championship,enisei,final,unclassified,66
+Soccer,8,2015,england-championship,observations,regulation,unclassified,287
+Soccer,8,2016,england-championship,observations,regulation,unclassified,556
+Soccer,8,2017,england-championship,observations,regulation,unclassified,571
+Soccer,8,2018,england-championship,observations,regulation,unclassified,521
+Soccer,8,2019,england-championship,observations,regulation,unclassified,555
+Soccer,8,2020,england-championship,observations,regulation,unclassified,518
+Soccer,8,2021,england-championship,observations,regulation,unclassified,578
+Soccer,12,2015,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,263
+Soccer,12,2016,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,452
+Soccer,12,2017,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,405
+Soccer,12,2018,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,365
+Soccer,12,2019,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,328
+Soccer,12,2020,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,85
+Soccer,12,2021,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,324
+Soccer,15,2015,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,48
+Soccer,15,2016,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,62
+Soccer,15,2017,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,14
+Soccer,15,2018,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,30
+Soccer,15,2019,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,30
+Soccer,15,2020,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,26
+Soccer,15,2021,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,29
+Soccer,17,2015,japan-j1-league,observations,regulation,unclassified,186
+Soccer,17,2016,japan-j1-league,observations,regulation,unclassified,309
+Soccer,17,2017,japan-j1-league,observations,regulation,unclassified,306
+Soccer,17,2018,japan-j1-league,observations,regulation,unclassified,288
+Soccer,17,2019,japan-j1-league,observations,regulation,unclassified,310
+Soccer,17,2020,japan-j1-league,observations,regulation,unclassified,306
+Soccer,17,2021,japan-j1-league,observations,regulation,unclassified,379
+Tennis,14,2017,atp-next-gen-finals,observations,sets,unclassified,15
+Tennis,14,2019,atp-next-gen-finals,observations,sets,unclassified,15
+Tennis,14,2021,atp-next-gen-finals,observations,sets,unclassified,15
+Tennis,15,2015,wta-125-bucharest,observations,sets,unclassified,57
+Tennis,15,2015,wta-125-dalian-china,observations,sets,unclassified,34
+Tennis,15,2015,wta-125-taipei-chinese-taipei,observations,sets,unclassified,34
+Tennis,15,2016,wta-125-bol-croatia,observations,sets,unclassified,30
+Tennis,15,2016,wta-125-bucharest,observations,sets,unclassified,57
+Tennis,15,2016,wta-125-dalian-china,observations,sets,unclassified,40
+Tennis,15,2016,wta-125-taipei-chinese-taipei,observations,sets,unclassified,34
+Tennis,15,2017,wta-125-bol-croatia,observations,sets,unclassified,32
+Tennis,15,2017,wta-125-bucharest,observations,sets,unclassified,58
+Tennis,15,2017,wta-125-dalian-china,observations,sets,unclassified,38
+Tennis,15,2017,wta-125-mumbai-india,observations,sets,unclassified,40
+Tennis,15,2017,wta-125-taipei-chinese-taipei,observations,sets,unclassified,39
+Tennis,15,2018,wta-125-bol-croatia,observations,sets,unclassified,27
+Tennis,15,2018,wta-125-bucharest,observations,sets,unclassified,53
+Tennis,15,2018,wta-125-chicago-usa,observations,sets,unclassified,46
+Tennis,15,2018,wta-125-indian-wells-usa,observations,sets,unclassified,47
+Tennis,15,2018,wta-125-mumbai-india,observations,sets,unclassified,24
+Tennis,15,2018,wta-125-newport-beach-usa,observations,sets,unclassified,48
+Tennis,15,2019,wta-125-bastad-sweden,observations,sets,unclassified,31
+Tennis,15,2019,wta-125-bol-croatia,observations,sets,unclassified,31
+Tennis,15,2019,wta-125-bucharest,observations,sets,unclassified,52
+Tennis,15,2019,wta-125-guadalajara-mexico,observations,sets,unclassified,39
+Tennis,15,2019,wta-125-indian-wells-usa,observations,sets,unclassified,49
+Tennis,15,2019,wta-125-newport-beach-usa,observations,sets,unclassified,48
+Tennis,15,2019,wta-125-taipei-chinese-taipei,observations,sets,unclassified,39
+Tennis,15,2020,wta-125-indian-wells-usa,observations,sets,unclassified,47
+Tennis,15,2020,wta-125-newport-beach-usa,observations,sets,unclassified,44
+Tennis,15,2020,wta-125-prague-czech-republic,observations,sets,unclassified,124
+Tennis,15,2021,wta-125-angers-france,observations,sets,unclassified,29
+Tennis,15,2021,wta-125-bastad-sweden,observations,sets,unclassified,30
+Tennis,15,2021,wta-125-bol-croatia,observations,sets,unclassified,29
+Tennis,15,2021,wta-125-buenos-aires-argentina,observations,sets,unclassified,30
+Tennis,15,2021,wta-125-chicago-usa,observations,sets,unclassified,24
+Tennis,15,2021,wta-125-midland-usa,observations,sets,unclassified,29
+Tennis,15,2021,wta-125-saint-malo-france,observations,sets,unclassified,29
+Tennis,16,2015,atp-roland-garros-men-doubles,observations,sets,unclassified,7
+Tennis,16,2015,atp-us-open-men-doubles,observations,sets,unclassified,52
+Tennis,16,2015,atp-wimbledon-men-doubles,observations,sets,unclassified,71
+Tennis,16,2015,wta-roland-garros-women-doubles,observations,sets,unclassified,10
+Tennis,16,2015,wta-us-open-women-doubles,observations,sets,unclassified,53
+Tennis,16,2015,wta-wimbledon-women-doubles,observations,sets,unclassified,74
+Tennis,16,2016,atp-australian-open-men-doubles,observations,sets,unclassified,61
+Tennis,16,2016,atp-roland-garros-men-doubles,observations,sets,unclassified,62
+Tennis,16,2016,atp-us-open-men-doubles,observations,sets,unclassified,60
+Tennis,16,2016,atp-wimbledon-men-doubles,observations,sets,unclassified,72
+Tennis,16,2016,wta-australian-open-women-doubles,observations,sets,unclassified,60
+Tennis,16,2016,wta-roland-garros-women-doubles,observations,sets,unclassified,62
+Tennis,16,2016,wta-us-open-women-doubles,observations,sets,unclassified,61
+Tennis,16,2016,wta-wimbledon-women-doubles,observations,sets,unclassified,73
+Tennis,16,2017,atp-australian-open-men-doubles,observations,sets,unclassified,62
+Tennis,16,2017,atp-roland-garros-men-doubles,observations,sets,unclassified,59
+Tennis,16,2017,atp-us-open-men-doubles,observations,sets,unclassified,60
+Tennis,16,2017,atp-wimbledon-men-doubles,observations,sets,unclassified,71
+Tennis,16,2017,wta-australian-open-women-doubles,observations,sets,unclassified,62
+Tennis,16,2017,wta-roland-garros-women-doubles,observations,sets,unclassified,59
+Tennis,16,2017,wta-us-open-women-doubles,observations,sets,unclassified,62
+Tennis,16,2017,wta-wimbledon-women-doubles,observations,sets,unclassified,73
+Tennis,16,2018,atp-australian-open-men-doubles,observations,sets,unclassified,59
+Tennis,16,2018,atp-roland-garros-men-doubles,observations,sets,unclassified,63
+Tennis,16,2018,atp-us-open-men-doubles,observations,sets,unclassified,62
+Tennis,16,2018,atp-wimbledon-men-doubles,observations,sets,unclassified,70
+Tennis,16,2018,wta-australian-open-women-doubles,observations,sets,unclassified,59
+Tennis,16,2018,wta-roland-garros-women-doubles,observations,sets,unclassified,62
+Tennis,16,2018,wta-us-open-women-doubles,observations,sets,unclassified,62
+Tennis,16,2018,wta-wimbledon-women-doubles,observations,sets,unclassified,62
+Tennis,16,2019,atp-australian-open-men-doubles,observations,sets,unclassified,61
+Tennis,16,2019,atp-roland-garros-men-doubles,observations,sets,unclassified,60
+Tennis,16,2019,atp-us-open-men-doubles,observations,sets,unclassified,60
+Tennis,16,2019,atp-wimbledon-men-doubles,observations,sets,unclassified,60
+Tennis,16,2019,wta-australian-open-women-doubles,observations,sets,unclassified,62
+Tennis,16,2019,wta-roland-garros-women-doubles,observations,sets,unclassified,59
+Tennis,16,2019,wta-us-open-women-doubles,observations,sets,unclassified,61
+Tennis,16,2019,wta-wimbledon-women-doubles,observations,sets,unclassified,60
+Tennis,16,2020,atp-australian-open-men-doubles,observations,sets,unclassified,61
+Tennis,16,2020,atp-roland-garros-men-doubles,observations,sets,unclassified,62
+Tennis,16,2020,atp-us-open-men-doubles,observations,sets,unclassified,31
+Tennis,16,2020,wta-australian-open-women-doubles,observations,sets,unclassified,60
+Tennis,16,2020,wta-roland-garros-women-doubles,observations,sets,unclassified,62
+Tennis,16,2020,wta-us-open-women-doubles,observations,sets,unclassified,29
+Tennis,16,2021,atp-australian-open-men-doubles,observations,sets,unclassified,61
+Tennis,16,2021,atp-roland-garros-men-doubles,observations,sets,unclassified,59
+Tennis,16,2021,atp-us-open-men-doubles,observations,sets,unclassified,53
+Tennis,16,2021,atp-wimbledon-men-doubles,observations,sets,unclassified,55
+Tennis,16,2021,wta-australian-open-women-doubles,observations,sets,unclassified,57
+Tennis,16,2021,wta-roland-garros-women-doubles,observations,sets,unclassified,58
+Tennis,16,2021,wta-us-open-women-doubles,observations,sets,unclassified,60
+Tennis,16,2021,wta-wimbledon-women-doubles,observations,sets,unclassified,59
+Tennis,17,2015,"Ando Securities Open Tokyo , Japan Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2015,"Engie Open de Biarritz Biarritz , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2015,"Internationaux Féminins de la Vienne Poitiers , France Hard (indoor) $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2015,"Lorraine Open 88 Contrexéville , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Ando Securities Open Tokyo , Japan Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Empire Slovak Open Trnava , Slovakia Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Engie Open de Biarritz Biarritz , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Engie Open de Cagnes-sur-Mer Alpes-Maritimes Cagnes-sur-Mer , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Internationaux Féminins de la Vienne Poitiers , France Hard (indoor) $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2016,"Lorraine Open 88 Contrexéville , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2017,"President's Cup Astana , Kazakhstan Hard $100,000+H Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2018,"Vancouver Open Vancouver , Canada Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,17,2019,"Al Habtoor Tennis Challenge Dubai , United Arab Emirates Hard W100+H Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,17,2019,"Empire Slovak Open Trnava , Slovakia Clay W100 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2017,"Boyd Tinsley Women's Clay Court Classic Charlottesville , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Bursa Cup Bursa , Turkey Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Engie Open Andrézieux-Bouthéon 42 Andrézieux-Bouthéon , France Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Engie Open de Seine-et-Marne Croissy-Beaubourg , France Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Hardee's Pro Classic Dothan , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"LTP Charleston Pro Tennis Charleston , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Mençuna Cup Artvin , Turkey Hard $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2017,"Nana Trophy Tunis , Tunisia Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2018,"Challenger de Saguenay Saguenay , Canada Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,1
+Tennis,18,2019,"Bella Cup Toruń , Poland Clay W60+H Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Central Coast Pro Tennis Open Templeton , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Fukuoka International Women's Cup Fukuoka , Japan Carpet W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Henderson Tennis Open Las Vegas , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Koser Jewelers Tennis Challenge Landisville , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Montreux Ladies Open Montreux , Switzerland Clay W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"Open Nantes Atlantique Nantes , France Hard (indoor) W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2019,"WSG Open Warsaw , Poland Clay W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2020,"Burnie International Burnie , Australia Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,18,2020,"Open Andrézieux-Bouthéon 42 Andrézieux-Bouthéon , France Hard (indoor) W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,1
+Tennis,19,2016,"Australia F5 Futures Alice Springs , Australia Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Australia F6 Futures Brisbane , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Australia F7 Futures Toowoomba , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Australia F8 Futures Cairns , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Australia F9 Futures Wollongong , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Canada F2 Futures Sherbrooke , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Canada F3 Futures Richmond , Canada Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Canada F5 Futures Saskatoon , Canada Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Canada F6 Futures Calgary , Canada Hard $25,000 Singles and doubles draws Archived 2016-09-06 at the Wayback Machine",matched_itf_final,sets,final,1
+Tennis,19,2016,"China F8 Futures Lu'an , China, P.R. Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"France F15 Futures Troyes , France Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"France F18 Futures Mulhouse , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"France F19 Futures Plaisir , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"France F21 Futures Nevers , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Germany F3 Futures Nußloch , Germany Carpet $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Italy F24 Futures Cornaiano , Italy Clay $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Kazakhstan F1 Futures Aktobe , Kazakhstan Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Kazakhstan F2 Futures Aktobe , Kazakhstan Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Poland F6 Futures Poznań , Poland Clay $25,000 Singles and doubles draws Archived 2017-09-15 at the Wayback Machine",matched_itf_final,sets,final,1
+Tennis,19,2016,"Portugal F11 Futures Oliveira de Azeméis , Portugal Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Sweden F4 Futures Stockholm , Sweden Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"Switzerland F1 Futures Oberentfelden , Switzerland Carpet $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"USA F26 Futures Decatur , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"USA F27 Futures Champaign , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"USA F31 Futures Houston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2016,"USA F39 Futures Waco , United States Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Australia F4 Futures Alice Springs , Australia Hard $25,000+H Singles and doubles draws Archived 2017-09-04 at the Wayback Machine",matched_itf_final,sets,final,1
+Tennis,19,2017,"Australia F7 Futures Cairns , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Canada F1 Futures Gatineau , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Canada F2 Futures Sherbrooke , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"China F4 Futures Luzhou , China Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Germany F3 Futures Nußloch , Germany Carpet $25,000 Singles and doubles draw",matched_itf_final,sets,final,1
+Tennis,19,2017,"Italy F10 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Italy F5 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Italy F6 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Italy F7 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Italy F9 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Kazakhstan F1 Futures Aktobe , Kazakhstan Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Kazakhstan F2 Futures Aktobe, Kazakhstan Hard (indoor) $25,000 Singles and doubles draw",matched_itf_final,sets,final,1
+Tennis,19,2017,"Spain F10 Futures Madrid , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Spain F9 Futures Madrid , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"Switzerland F1 Futures Oberentfelden , Switzerland Carpet $25,000 Singles and doubles draw",matched_itf_final,sets,final,1
+Tennis,19,2017,"USA F1 Futures Los Angeles, United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"USA F12 Futures Memphis , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2017,"USA F2 Futures Long Beach , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F1 Futures Renmark , Australia Grass $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F3 Futures Mornington , Australia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F4 Futures Mornington, Australia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F6 Futures Darwin , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F7 Futures Brisbane , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Australia F8 Futures Toowoomba , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Canada F6 Futures Niagara , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"France F16 Futures Bagnères-de-Bigorre , France Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"France F17 Futures Mulhouse , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"France F20 Futures Nevers , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"France F21 Futures Saint-Dizier , France Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"France F22 Futures Rodez , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Germany F10 Futures Essen , Germany Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F22 Futures Cornaiano , Italy Clay $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F26 Futures Trieste , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F27 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F28 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F29 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Italy F32 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Portugal F18 Futures Oliveira de Azeméis , Portugal Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Spain F25 Futures San Sebastián , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Spain F28 Futures Madrid , Spain Clay (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Sweden F5 Futures Falun , Sweden Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Switzerland F3 Futures Sion , Switzerland Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Switzerland F5 Futures Schlieren , Switzerland Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"Tunisia F29 Futures La Marsa , Tunisia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"USA F22 Futures Edwardsville , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"USA F23 Futures Boston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2018,"USA F27 Futures Houston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,19,2019,"Shrewsbury , United Kingdom Hard (indoor) M25 Singles and Doubles Draws",matched_itf_final,sets,final,1
+Tennis,20,2015,"Australia F10 Futures [ 68 ] Wollongong , Australia Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Australia F11 Futures [ 81 ] Wollongong , Australia Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Australia F6 Futures [ 194 ] Alice Springs , Australia Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Australia F7 Futures [ 1 ] Cairns , Australia Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Australia F8 Futures [ 15 ] Toowoomba , Australia Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Belarus F2 Futures [ 91 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Belarus F3 Futures [ 16 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Belarus F4 Futures [ 32 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Canada F10 Futures [ 166 ] Toronto , Canada Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Canada F8 Futures [ 130 ] Calgary , Canada Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"China F10 Futures [ 14 ] Xi'an , China Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"China F11 Futures [ 27 ] Xi'an , China Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Czech Republic F8 Futures [ 108 ] Opava , Czech Republic Carpet $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Dominican Republic F3 Futures [ 133 ] Santo Domingo Este , Dominican Republic Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"France F17 Futures [ 148 ] Bagnères-de-Bigorre , France Hard $15,000+H",matched_itf_final,sets,final,1
+Tennis,20,2015,"France F18 Futures [ 167 ] Mulhouse , France Hard (indoor) $15,000+H",matched_itf_final,sets,final,1
+Tennis,20,2015,"France F19 Futures [ 182 ] Plaisir , France Hard (indoor) $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"France F21 Futures [ 2 ] Nevers , France Clay $15,000+H",matched_itf_final,sets,final,1
+Tennis,20,2015,"France F23 Futures [ 33 ] Rodez , France Hard $15,000+H",matched_itf_final,sets,final,1
+Tennis,20,2015,"Italy F20 Futures [ 45 ] Pontedera , Italy Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Italy F21 Futures [ 59 ] Bolzano , Italy Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Netherlands F6 Futures [ 115 ] Rotterdam , Netherlands Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Russia F4 Futures [ 159 ] Kazan , Russia Clay $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"Sweden F5 Futures [ 196 ] Danderyd , Sweden Hard (indoor) $15,000",matched_itf_final,sets,final,1
+Tennis,20,2015,"USA F34 Futures [ 96 ] Waco , USA Hard $15,000",matched_itf_final,sets,final,1
+Tennis,20,2017,"China F3 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F1 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F10 Futures Sharm El Sheikh Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F11 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F12 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F13 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F15 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F2 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F3 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draw",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F6 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F7 Futures Sharm El Sheikh, Eypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F8 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Egypt F9 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"France F1 Futures Bagnoles-de-l'Orne , France Hard $15,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"France F2 Futures Bressuire , France Hard $15,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"France F3 Futures Veigy-Foncenex , France Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"France F7 Futures Villers-lès-Nancy , France Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Germany F1 Futures Schwieberdingen , Germany Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Germany F2 Futures Kaarst , Germany Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Great Britain F1 Futures Glasgow , Great Britain Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Greece F1 Futures Heraklion , Greece Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Greece F2 Futures Heraklion, Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Greece F4 Futures Heraklion , Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Greece F5 Futures Heraklion , Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Hong Kong F6 Futures Hong Kong, China Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Indonesia F1 Futures Jakarta , Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Indonesia F2 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Indonesia F3 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Indonesia F5 Futures Jakarta , Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Indonesia F6 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Israel F1 Futures Ramat HaSharon , Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Israel F2 Futures Ramat HaSharon, Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Israel F3 Futures Tel Aviv , Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Italy F11 Futures Pula, Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Italy F3 Futures Basiglio , Italy Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Italy F8 Futures Pula, Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Japan F1 Futures Nishitama , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Japan F2 Futures Nishitōkyō , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Japan F5 Futures Kashiwa , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Portugal F4 Futures Lisbon , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Portugal F6 Futures Porto , Portugal Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Qatar F1 Futures Doha , Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Qatar F2 Futures Doha, Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Qatar F3 Futures Doha, Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Spain F3 Futures Paguera, Spain Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F1 Futures Hammamet , Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F10 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F11 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F13 Futures Hammamet , Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F14 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F15 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F16 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F17 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F3 Futures Hammamet, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F5 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F7 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Tunisia F8 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F1 Futures Antalya , Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F10 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F11 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F12 Futures Antalya , Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F13 Futures Antalya , Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F15 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F16 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F17 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F4 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F5 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F6 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"Turkey F9 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"USA F3 Futures Plantation , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"USA F4 Futures Sunrise , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2017,"USA F6 Futures Palm Coast , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Austria F6 Futures Innsbruck , Austria Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Belgium F6 Futures Brussels , Belgium Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Belgium F9 Futures Huy , Belgium Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Brazil F6 Futures Curitiba , Brazil Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"China F12 Futures Anning , China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"China F13 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"China F14 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Czech Republic F7 Futures Liberec , Czech Republic Carpet (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F18 Futures Cairo , Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F19 Futures Cairo, Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F20 Futures Cairo, Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F21 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F22 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F23 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Egypt F24 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Finland F1 Futures Kaarina , Finland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Finland F2 Futures Hyvinkää , Finland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"France F18 Futures Plaisir , France Hard (indoor) $15,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"France F19 Futures Sarreguemines , France Carpet (indoor) $15,000+H Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Germany F11 Futures Trier , Germany Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Germany F13 Futures Überlingen , Germany Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Great Britain F6 Futures Barnstaple , United Kingdom Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Italy F24 Futures Cuneo , Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Italy F25 Futures Piombino , Italy Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Netherlands F5 Futures Rotterdam , Netherlands Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Peru F2 Futures Lima , Peru Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Poland F6 Futures Koszalin , Poland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F13 Futures Caldas da Rainha , Portugal Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F14 Futures Sintra , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F15 Futures Sintra, Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F17 Futures Setúbal , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F19 Futures Idanha-a-Nova , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Portugal F20 Futures Idanha-a-Nova, Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Romania F10 Futures Curtea de Argeș , Romania Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Romania F12 Futures Brașov , Romania Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Russia F4 Futures Kazan , Russia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Serbia F5 Futures Zlatibor , Serbia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F1 Futures Nonthaburi , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F2 Futures Nonthaburi, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F3 Futures Nonthaburi, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F4 Futures Hua Hin , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F5 Futures Hua Hin , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Thailand F6 Futures Hua Hin, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F31 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F32 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F34 Futures Monastir , Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F35 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F36 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Tunisia F37 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Turkey F29 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"Turkey F32 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"USA F25 Futures Laguna Niguel , United States Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2018,"USA F26 Futures Fountain Valley , United States Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2019,"Anning, China Clay M15 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2019,"Maldonado , Uruguay Clay M15 Singles and Doubles Draws",matched_itf_final,sets,final,1
+Tennis,20,2019,"Manacor, Spain Clay M15 Singles and doubles draws",matched_itf_final,sets,final,1
+Tennis,20,2019,itf-men-itf-m15-manacor-men,observations,sets,unclassified,19
+Tennis,20,2020,"Manacor, Spain Hard M15 Singles and Doubles Draws",matched_itf_final,sets,final,1
+Tennis,20,2020,itf-men-itf-m15-manacor-men,observations,sets,unclassified,30

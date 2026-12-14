@@ -1,0 +1,502 @@
+sport,rank,competition,year,status,best_single_series,sources,draw_entries,alternate,alternate_best_series,exception,complete_schedule_verified,direct_sample_max,direct_feeds,alt_sample_max,alt_feeds,updated_status,annual_result_only,cancellation_reference,newly_dated,edition_finals,weekly_finals,follow_up
+Soccer,7,World Cup / Euro / Copa América,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,7,World Cup / Euro / Copa América,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,12,Argentine Primera División,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,15,CONCACAF Champions League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,15,CONCACAF Champions League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,15,CONCACAF Champions League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Soccer,16,UEFA Conference League,2015,alternate_only,0,,0,FA Cup,149.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Soccer,16,UEFA Conference League,2016,alternate_only,0,,0,FA Cup,159.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Soccer,16,UEFA Conference League,2017,alternate_only,0,,0,FA Cup,146.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Soccer,16,UEFA Conference League,2018,alternate_only,0,,0,FA Cup,78.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Soccer,16,UEFA Conference League,2019,alternate_only,0,,0,FA Cup,151.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Soccer,16,UEFA Conference League,2020,alternate_only,0,,0,FA Cup,137.0,UEFA Conference League: PRE_LAUNCH,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Basketball,3,FIBA World Cup / Olympics,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,3,FIBA World Cup / Olympics,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,3,FIBA World Cup / Olympics,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,3,FIBA World Cup / Olympics,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,3,FIBA World Cup / Olympics,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,4,Liga ACB,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,4,Liga ACB,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,4,Liga ACB,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,4,Liga ACB,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,4,Liga ACB,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,8,B.League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,10,NBA G League / KBL,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,11,Chinese Basketball Association,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,12,Basketball Champions League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,13,Italian LBA Serie A,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,14,French LNB Pro A,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,15,German Basketball Bundesliga,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,16,ABA League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,17,VTB United League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,19,Lithuanian Basketball League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Basketball,20,FIBA AfroBasket,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,2,IIHF Worlds / Winter Olympics,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.iihf.com/medalists,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Ice hockey,9,AHL,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,11,Slovak Extraliga,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,15,ECHL,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,17,Quebec Major Junior Hockey League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,18,Western Hockey League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,18,Western Hockey League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,19,Ontario Hockey League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,19,Ontario Hockey League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,20,National Women's Hockey League / PHF,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Ice hockey,20,National Women's Hockey League / PHF,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Ice hockey,20,National Women's Hockey League / PHF,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Ice hockey,20,National Women's Hockey League / PHF,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Ice hockey,20,National Women's Hockey League / PHF,2021,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,4,World Baseball Classic,2015,alternate_only,0,,0,Arizona Fall League,90.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,4,World Baseball Classic,2016,alternate_only,0,,0,Arizona Fall League,97.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,4,World Baseball Classic,2018,alternate_only,0,,0,Arizona Fall League,92.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,4,World Baseball Classic,2019,alternate_only,0,,0,Arizona Fall League,93.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,4,World Baseball Classic,2020,alternate_only,0,,0,American Association,183.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,4,World Baseball Classic,2021,alternate_only,0,,0,Arizona Fall League,92.0,World Baseball Classic: NO_FINALS_EDITION,False,0,,0,,alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Baseball,5,MiLB / Triple-A,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.milb.com/news/2020-season-cancellation,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Baseball,6,CPBL,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,6,CPBL,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,6,CPBL,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,6,CPBL,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,6,CPBL,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,6,CPBL,2020,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Baseball,7,LMB,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,9,Premier12,2016,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Baseball,9,Premier12,2017,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Baseball,9,Premier12,2018,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Baseball,9,Premier12,2020,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Baseball,9,Premier12,2021,unlinked,0,,0,,,Premier12: NO_FINALS_EDITION,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Baseball,11,Tokyo Olympic baseball,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,11,Tokyo Olympic baseball,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,11,Tokyo Olympic baseball,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,11,Tokyo Olympic baseball,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,11,Tokyo Olympic baseball,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,11,Tokyo Olympic baseball,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,16,Cuban National Series,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,17,MiLB Double-A,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.milb.com/news/2020-season-cancellation,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Baseball,18,MiLB High-A / Low-A,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.milb.com/news/2020-season-cancellation,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Baseball,19,Atlantic League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Baseball,20,Nicaraguan Professional Baseball League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,7,PSL,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,8,SA20,2015,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Cricket,8,SA20,2016,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Cricket,8,SA20,2017,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Cricket,8,SA20,2018,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,29,sheets / Mzansi Super League (29),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,8,SA20,2019,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,25,sheets / Mzansi Super League (25),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,8,SA20,2020,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Cricket,8,SA20,2021,unlinked,0,,0,,,SA20: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Cricket,12,County Championship,2020,unlinked,0,,0,,,,False,0,,44,sheets / Bob Willis Trophy (44),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,13,England One-Day Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,14,Australia One-Day Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,16,Women's Super Smash,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,16,Women's Super Smash,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,16,Women's Super Smash,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,16,Women's Super Smash,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,17,CSA T20 Challenge,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,17,CSA T20 Challenge,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,18,Syed Mushtaq Ali Trophy,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,19,Charlotte Edwards Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,19,Charlotte Edwards Cup,2016,unlinked,0,,0,,,,False,0,,14,sheets / Women's Cricket Super League (14),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,19,Charlotte Edwards Cup,2017,unlinked,0,,0,,,,False,0,,15,sheets / Women's Cricket Super League (15),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,19,Charlotte Edwards Cup,2018,unlinked,0,,0,,,,False,0,,28,sheets / Women's Cricket Super League (28),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,19,Charlotte Edwards Cup,2019,unlinked,0,,0,,,,False,0,,29,sheets / Women's Cricket Super League (29),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Cricket,19,Charlotte Edwards Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,20,Rachael Heyhoe Flint Trophy,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,20,Rachael Heyhoe Flint Trophy,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,20,Rachael Heyhoe Flint Trophy,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,20,Rachael Heyhoe Flint Trophy,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Cricket,20,Rachael Heyhoe Flint Trophy,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,3,Wimbledon,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.wimbledon.com/pdf/2020_Compendium.pdf#page=22,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Tennis,11,Tokyo Olympic tennis,2015,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False,0,,13,team_tennis / Hopman Cup (13),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Tennis,11,Tokyo Olympic tennis,2016,unlinked,0,,0,Rio Olympic tennis,,Tokyo Olympic tennis: ACTIVE_PREVIOUS_EDITION,False,0,,2,rio / m Olympics (2),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Tennis,11,Tokyo Olympic tennis,2017,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False,0,,16,team_tennis / Hopman Cup (16),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Tennis,11,Tokyo Olympic tennis,2018,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False,0,,15,team_tennis / Hopman Cup (15),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Tennis,11,Tokyo Olympic tennis,2019,unlinked,0,,0,Hopman Cup,,Tokyo Olympic tennis: NO_EDITION,False,0,,8,team_tennis / Hopman Cup (8),alternate_only,0,,False,0,0,Keep substitute separate and check original edition
+Tennis,11,Tokyo Olympic tennis,2020,unlinked,0,,0,,,Tokyo Olympic tennis: POSTPONED,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Tennis,12,ATP Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,12,ATP Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,12,ATP Cup,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,12,ATP Cup,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,12,ATP Cup,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,13,Laver Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,13,Laver Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,13,Laver Cup,2020,unlinked,0,,0,,,,False,0,,0,,postponed,0,https://lavercup.com/news/2020/11/24/dominic-thiem-heading-to-boston-for-laver-cup-2021,False,0,0,Track rescheduled edition in actual year played
+Tennis,14,Next Gen ATP Finals,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,14,Next Gen ATP Finals,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,14,Next Gen ATP Finals,2017,draw_only,0,,16,,,,False,0,,0,,draw_only,0,,False,0,0,Recover individual dates and scores from daily orders of play
+Tennis,14,Next Gen ATP Finals,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.atptour.com/en/news/revised-atp-tour-calendar-13-august-2020,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Tennis,15,WTA 125,2015,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,6,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2016,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,6,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2017,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,8,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2018,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,10,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2019,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,11,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2020,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,3,Resolve tournament weeks to actual match dates using daily draws
+Tennis,15,WTA 125,2021,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,15,Resolve tournament weeks to actual match dates using daily draws
+Tennis,16,Grand Slam men's and women's doubles,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,7,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,8,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,8,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,8,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,8,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2020,unlinked,0,,0,,,,False,0,,0,,annual_only,6,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,16,Grand Slam men's and women's doubles,2021,unlinked,0,,0,,,,False,0,,0,,annual_only,8,,False,0,0,Recover calendar dates and full schedules from event records
+Tennis,17,ITF Women's World Tennis Tour W100,2015,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,10,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2016,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,14,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2017,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,19,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2018,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,14,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2019,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,14,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2020,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,3,Resolve tournament weeks to actual match dates using daily draws
+Tennis,17,ITF Women's World Tennis Tour W100,2021,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,6,Resolve tournament weeks to actual match dates using daily draws
+Tennis,18,ITF Women's World Tennis Tour W60,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,18,ITF Women's World Tennis Tour W60,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,18,ITF Women's World Tennis Tour W60,2017,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,39,Resolve tournament weeks to actual match dates using daily draws
+Tennis,18,ITF Women's World Tennis Tour W60,2018,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,39,Resolve tournament weeks to actual match dates using daily draws
+Tennis,18,ITF Women's World Tennis Tour W60,2019,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,51,Resolve tournament weeks to actual match dates using daily draws
+Tennis,18,ITF Women's World Tennis Tour W60,2020,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,5,Resolve tournament weeks to actual match dates using daily draws
+Tennis,18,ITF Women's World Tennis Tour W60,2021,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,30,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,19,ITF Men's World Tennis Tour M25,2016,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,106,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2017,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,139,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2018,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,157,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2019,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,154,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2020,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,35,Resolve tournament weeks to actual match dates using daily draws
+Tennis,19,ITF Men's World Tennis Tour M25,2021,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,108,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2015,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,174,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Tennis,20,ITF Men's World Tennis Tour M15,2017,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,475,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2018,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,415,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2019,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,381,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2020,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,103,Resolve tournament weeks to actual match dates using daily draws
+Tennis,20,ITF Men's World Tennis Tour M15,2021,unlinked,0,,0,,,,False,0,,0,,week_only,0,,False,0,274,Resolve tournament weeks to actual match dates using daily draws
+American football,3,CFL,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://static.cfl.ca/wp-content/uploads/2025-CFL-Guide-Final.pdf#page=195,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+American football,5,UFL,2015,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2016,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2017,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2018,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2019,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2020,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,5,UFL,2021,unlinked,0,,0,,,UFL: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2015,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2016,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2017,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2018,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2019,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2020,unlinked,0,,0,,,ELF: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+American football,6,ELF,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,7,GFL,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,7,GFL,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,8,X-League,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2020,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,8,X-League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,9,LFA,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,9,LFA,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,9,LFA,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,10,IFAF World Championship,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,11,NCAA Division II,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,12,NCAA Division III,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,12,NCAA Division III,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,13,NAIA Football,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,14,NJCAA Football,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,15,The Spring League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,16,Italian Football League,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,16,Italian Football League,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,16,Italian Football League,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,16,Italian Football League,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,16,Italian Football League,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+American football,16,Italian Football League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,17,Austrian Football League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,17,Austrian Football League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,17,Austrian Football League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,18,French Division 1 Élite,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,18,French Division 1 Élite,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,19,BAFA National Leagues Premier Division,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,19,BAFA National Leagues Premier Division,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+American football,20,Fan Controlled Football,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,1,Rugby World Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,1,Rugby World Cup,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,1,Rugby World Cup,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,1,Rugby World Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,1,Rugby World Cup,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,9,Japan League One / predecessor,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,12,RFU Championship,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,12,RFU Championship,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,12,RFU Championship,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,12,RFU Championship,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,13,Major League Rugby,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,13,Major League Rugby,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,13,Major League Rugby,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,14,Súper Liga Americana de Rugby,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,16,Premier 15s,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,16,Premier 15s,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,16,Premier 15s,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,16,Premier 15s,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,16,Premier 15s,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,16,Premier 15s,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,16,Premier 15s,2021,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,17,Rugby Europe Championship,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,17,Rugby Europe Championship,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,18,British and Irish Lions tour,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,18,British and Irish Lions tour,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,18,British and Irish Lions tour,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,18,British and Irish Lions tour,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,18,British and Irish Lions tour,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,19,Italian Top10,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,19,Italian Top10,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,19,Italian Top10,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,19,Italian Top10,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,19,Italian Top10,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,19,Italian Top10,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,19,Italian Top10,2021,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby union,20,Russian Rugby Championship,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby union,20,Russian Rugby Championship,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,4,World Cup / Pacific Championships,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,5,NRLW,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,5,NRLW,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,5,NRLW,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,5,NRLW,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,10,Elite 1 / Super XIII,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,10,Elite 1 / Super XIII,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,10,Elite 1 / Super XIII,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,10,Elite 1 / Super XIII,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,10,Elite 1 / Super XIII,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,10,Elite 1 / Super XIII,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,10,Elite 1 / Super XIII,2021,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,12,Women's Super League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,12,Women's Super League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,12,Women's Super League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,13,Women's Challenge Cup,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,14,NSW Women's Premiership,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,14,NSW Women's Premiership,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,14,NSW Women's Premiership,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,15,QRL Women's Premiership,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,15,QRL Women's Premiership,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,15,QRL Women's Premiership,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,15,QRL Women's Premiership,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,15,QRL Women's Premiership,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,16,Jersey Flegg Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,16,Jersey Flegg Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,16,Jersey Flegg Cup,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,19,French Elite 2,2015,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,19,French Elite 2,2016,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,19,French Elite 2,2017,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,19,French Elite 2,2018,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,19,French Elite 2,2019,unlinked,0,,0,,,,False,0,,0,,annual_only,0,,False,1,0,Recover calendar dates and full schedules from event records
+Rugby league,19,French Elite 2,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,19,French Elite 2,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Rugby league,20,New Zealand National Premiership,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,2,AFLW,2015,unlinked,0,,0,Victorian Women's Football League,,AFLW: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Australian rules,2,AFLW,2016,unlinked,0,,0,Victorian Women's Football League,,AFLW: PRE_LAUNCH,False,0,,0,,unlinked,0,,False,0,0,Check edition exception and seek a documented substitute
+Australian rules,3,VFL,2020,unlinked,0,,0,,,,False,0,,0,,cancelled,0,https://www.afl.com.au/news/462777/vfl-forced-to-cancel-season-after-covid-spike,False,0,0,No fixtures for cancelled edition. Keep any substitutes separate
+Australian rules,6,VFLW,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,6,VFLW,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,7,SANFLW / WAFLW,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,7,SANFLW / WAFLW,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,8,Coates Talent League / predecessor,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,10,AFL International Cup,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,11,NAB League Girls,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,12,AFL Women's Under-19 Championships,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,13,AFL Men's Under-19 Championships,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,14,WAFL Colts,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,15,SANFL Under-18s,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,16,Sydney AFL Premier Division,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,17,VAFA Premier Division,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,18,Eastern Football Netball League Premier Division,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,19,Essendon District Football League Premier Division,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2015,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2016,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2017,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2018,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2019,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2020,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores
+Australian rules,20,Geelong Football Netball League,2021,unlinked,0,,0,,,,False,0,,0,,unlinked,0,,False,0,0,Confirm edition and obtain dated schedule and scores

@@ -1,0 +1,245 @@
+sport,rank,year,league,feed,games,venues,first,last
+American football,2,2015,fbs,espn_schedules,829,829.0,2015-09-03,2015-12-12
+American football,2,2016,fbs,espn_schedules,832,832.0,2016-08-26,2016-12-10
+American football,2,2017,fbs,espn_schedules,834,834.0,2017-08-26,2017-12-09
+American football,2,2018,fbs,espn_schedules,844,844.0,2018-08-25,2018-12-08
+American football,2,2019,fbs,espn_schedules,848,848.0,2019-08-24,2019-12-14
+American football,2,2020,fbs,espn_schedules,542,542.0,2020-09-03,2020-12-19
+American football,2,2021,fbs,espn_schedules,848,848.0,2021-08-28,2021-12-11
+American football,4,2018,fcs,espn_schedules,1,1.0,2018-09-12,2018-09-12
+American football,4,2021,fcs,espn_schedules,1,1.0,2021-09-01,2021-09-01
+Baseball,5,2015,International League,mlb_schedule,1021,1021.0,2015-04-09,2015-09-19
+Baseball,5,2015,Pacific Coast League,mlb_schedule,1163,1163.0,2015-04-09,2015-09-20
+Baseball,5,2016,International League,mlb_schedule,1016,1016.0,2016-04-07,2016-09-16
+Baseball,5,2016,Pacific Coast League,mlb_schedule,1152,1152.0,2016-04-07,2016-09-17
+Baseball,5,2017,International League,mlb_schedule,1004,1004.0,2017-04-06,2017-09-15
+Baseball,5,2017,Pacific Coast League,mlb_schedule,1137,1137.0,2017-04-06,2017-09-17
+Baseball,5,2018,International League,mlb_schedule,987,987.0,2018-04-05,2018-09-15
+Baseball,5,2018,Pacific Coast League,mlb_schedule,1128,1128.0,2018-04-05,2018-09-15
+Baseball,5,2019,International League,mlb_schedule,990,990.0,2019-04-04,2019-09-12
+Baseball,5,2019,Pacific Coast League,mlb_schedule,1129,1129.0,2019-04-04,2019-09-13
+Baseball,5,2021,Triple-A East,mlb_schedule,1283,1283.0,2021-05-04,2021-10-03
+Baseball,5,2021,Triple-A West,mlb_schedule,642,642.0,2021-05-06,2021-10-03
+Baseball,7,2015,Mexican League,mlb_schedule,940,940.0,2015-04-03,2015-09-14
+Baseball,7,2016,Mexican League,mlb_schedule,929,929.0,2016-04-01,2016-09-14
+Baseball,7,2017,Mexican League,mlb_schedule,897,897.0,2017-03-31,2017-09-10
+Baseball,7,2018,Mexican League,mlb_schedule,982,982.0,2018-03-22,2018-10-09
+Baseball,7,2019,Mexican League,mlb_schedule,989,989.0,2019-04-04,2019-10-02
+Baseball,7,2021,Mexican League,mlb_schedule,656,656.0,2021-05-20,2021-09-15
+Baseball,8,2015,Liga de Beisbol Dominicano,mlb_schedule,192,192.0,2015-01-02,2015-12-30
+Baseball,8,2016,Liga de Beisbol Dominicano,mlb_schedule,191,191.0,2016-01-02,2016-12-30
+Baseball,8,2017,Liga de Beisbol Dominicano,mlb_schedule,195,195.0,2017-01-02,2017-12-30
+Baseball,8,2018,Liga de Beisbol Dominicano,mlb_schedule,202,202.0,2018-01-02,2018-12-30
+Baseball,8,2019,Liga de Beisbol Dominicano,mlb_schedule,191,191.0,2019-01-02,2019-12-30
+Baseball,8,2020,Liga de Beisbol Dominicano,mlb_schedule,126,126.0,2020-01-02,2020-12-28
+Baseball,8,2021,Liga de Beisbol Dominicano,mlb_schedule,150,150.0,2021-01-02,2021-12-30
+Baseball,10,2015,Australian Baseball League,mlb_schedule,172,172.0,2015-01-01,2015-12-31
+Baseball,10,2016,Australian Baseball League,mlb_schedule,122,122.0,2016-01-01,2016-12-31
+Baseball,10,2017,Australian Baseball League,mlb_schedule,123,123.0,2017-01-01,2017-12-31
+Baseball,10,2018,Australian Baseball League,mlb_schedule,171,171.0,2018-01-04,2018-12-31
+Baseball,10,2019,Australian Baseball League,mlb_schedule,154,154.0,2019-01-02,2019-12-30
+Baseball,10,2020,Australian Baseball League,mlb_schedule,74,74.0,2020-01-02,2020-12-31
+Baseball,10,2021,Australian Baseball League,mlb_schedule,68,68.0,2021-01-02,2021-02-12
+Baseball,12,2015,Caribbean Series,mlb_schedule,7,7.0,2015-02-02,2015-02-07
+Baseball,12,2016,Caribbean Series,mlb_schedule,7,7.0,2016-02-01,2016-02-06
+Baseball,12,2017,Caribbean Series,mlb_schedule,7,7.0,2017-02-01,2017-02-06
+Baseball,12,2018,Caribbean Series,mlb_schedule,9,9.0,2018-02-02,2018-02-08
+Baseball,12,2019,Caribbean Series,mlb_schedule,9,9.0,2019-02-04,2019-02-10
+Baseball,12,2020,Caribbean Series,mlb_schedule,12,12.0,2020-02-01,2020-02-07
+Baseball,12,2021,Caribbean Series,mlb_schedule,12,12.0,2021-01-31,2021-02-06
+Baseball,13,2015,Liga Venezuela Beisbol Profesional,mlb_schedule,301,301.0,2015-01-02,2015-12-30
+Baseball,13,2016,Liga Venezuela Beisbol Profesional,mlb_schedule,292,292.0,2016-01-02,2016-12-29
+Baseball,13,2017,Liga Venezuela Beisbol Profesional,mlb_schedule,286,286.0,2017-01-02,2017-12-29
+Baseball,13,2018,Liga Venezuela Beisbol Profesional,mlb_schedule,282,282.0,2018-01-02,2018-12-30
+Baseball,13,2019,Liga Venezuela Beisbol Profesional,mlb_schedule,203,203.0,2019-01-03,2019-12-29
+Baseball,13,2020,Liga Venezuela Beisbol Profesional,mlb_schedule,153,153.0,2020-01-03,2020-12-30
+Baseball,13,2021,Liga Venezuela Beisbol Profesional,mlb_schedule,264,264.0,2021-01-02,2021-12-30
+Baseball,14,2015,Liga Mexicana del Pacifico,mlb_schedule,307,307.0,2015-01-01,2015-12-29
+Baseball,14,2016,Liga Mexicana del Pacifico,mlb_schedule,307,307.0,2016-01-01,2016-12-30
+Baseball,14,2017,Liga Mexicana del Pacifico,mlb_schedule,310,310.0,2017-01-02,2017-12-29
+Baseball,14,2018,Liga Mexicana del Pacifico,mlb_schedule,306,306.0,2018-01-01,2018-12-30
+Baseball,14,2019,Liga Mexicana del Pacifico,mlb_schedule,371,371.0,2019-01-01,2019-12-30
+Baseball,14,2020,Liga Mexicana del Pacifico,mlb_schedule,332,332.0,2020-01-02,2020-12-30
+Baseball,14,2021,Liga Mexicana del Pacifico,mlb_schedule,401,401.0,2021-01-02,2021-12-30
+Baseball,15,2015,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,115,115.0,2015-01-02,2015-12-30
+Baseball,15,2016,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,125,125.0,2016-01-02,2016-12-30
+Baseball,15,2017,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,19,19.0,2017-01-03,2017-01-25
+Baseball,15,2018,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,111,111.0,2018-01-05,2018-12-30
+Baseball,15,2019,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,100,100.0,2019-01-02,2019-12-29
+Baseball,15,2020,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,51,51.0,2020-01-03,2020-12-30
+Baseball,15,2021,Liga de Beisbol Profesional Roberto Clemente,mlb_schedule,87,87.0,2021-01-02,2021-12-30
+Baseball,17,2015,Eastern League,mlb_schedule,861,861.0,2015-04-09,2015-09-19
+Baseball,17,2015,Southern League,mlb_schedule,702,702.0,2015-04-09,2015-09-21
+Baseball,17,2015,Texas League,mlb_schedule,569,569.0,2015-04-09,2015-09-18
+Baseball,17,2016,Eastern League,mlb_schedule,858,858.0,2016-04-07,2016-09-16
+Baseball,17,2016,Southern League,mlb_schedule,708,708.0,2016-04-07,2016-09-15
+Baseball,17,2016,Texas League,mlb_schedule,572,572.0,2016-04-07,2016-09-16
+Baseball,17,2017,Eastern League,mlb_schedule,849,849.0,2017-04-06,2017-09-14
+Baseball,17,2017,Southern League,mlb_schedule,703,703.0,2017-04-06,2017-09-10
+Baseball,17,2017,Texas League,mlb_schedule,574,574.0,2017-04-06,2017-09-17
+Baseball,17,2018,Eastern League,mlb_schedule,843,843.0,2018-04-05,2018-09-14
+Baseball,17,2018,Southern League,mlb_schedule,704,704.0,2018-04-05,2018-09-15
+Baseball,17,2018,Texas League,mlb_schedule,570,570.0,2018-04-05,2018-09-14
+Baseball,17,2019,Eastern League,mlb_schedule,847,847.0,2019-04-04,2019-09-13
+Baseball,17,2019,Southern League,mlb_schedule,702,702.0,2019-04-04,2019-09-15
+Baseball,17,2019,Texas League,mlb_schedule,571,571.0,2019-04-04,2019-09-15
+Baseball,17,2021,Double-A Central,mlb_schedule,601,601.0,2021-05-04,2021-09-24
+Baseball,17,2021,Double-A Northeast,mlb_schedule,695,695.0,2021-05-04,2021-09-24
+Baseball,17,2021,Double-A South,mlb_schedule,456,456.0,2021-05-05,2021-09-26
+Baseball,18,2015,California League,mlb_schedule,719,719.0,2015-04-09,2015-09-19
+Baseball,18,2015,Carolina League,mlb_schedule,564,564.0,2015-04-09,2015-09-16
+Baseball,18,2015,Florida State League,mlb_schedule,834,834.0,2015-04-09,2015-09-13
+Baseball,18,2015,Midwest League,mlb_schedule,1127,1127.0,2015-04-09,2015-09-21
+Baseball,18,2015,South Atlantic League,mlb_schedule,982,982.0,2015-04-09,2015-09-17
+Baseball,18,2016,California League,mlb_schedule,716,716.0,2016-04-07,2016-09-17
+Baseball,18,2016,Carolina League,mlb_schedule,566,566.0,2016-04-07,2016-09-14
+Baseball,18,2016,Florida State League,mlb_schedule,827,827.0,2016-04-07,2016-09-12
+Baseball,18,2016,Midwest League,mlb_schedule,1137,1137.0,2016-04-07,2016-09-18
+Baseball,18,2016,South Atlantic League,mlb_schedule,985,985.0,2016-04-07,2016-09-16
+Baseball,18,2017,California League,mlb_schedule,571,571.0,2017-04-06,2017-09-15
+Baseball,18,2017,Carolina League,mlb_schedule,702,702.0,2017-04-06,2017-09-09
+Baseball,18,2017,Florida State League,mlb_schedule,813,813.0,2017-04-06,2017-09-06
+Baseball,18,2017,Midwest League,mlb_schedule,1128,1128.0,2017-04-06,2017-09-16
+Baseball,18,2017,South Atlantic League,mlb_schedule,977,977.0,2017-04-06,2017-09-15
+Baseball,18,2018,California League,mlb_schedule,573,573.0,2018-04-05,2018-09-14
+Baseball,18,2018,Carolina League,mlb_schedule,701,701.0,2018-04-05,2018-09-11
+Baseball,18,2018,Florida State League,mlb_schedule,815,815.0,2018-04-05,2018-09-10
+Baseball,18,2018,Midwest League,mlb_schedule,1124,1124.0,2018-04-05,2018-09-16
+Baseball,18,2018,South Atlantic League,mlb_schedule,962,962.0,2018-04-05,2018-09-14
+Baseball,18,2019,California League,mlb_schedule,565,565.0,2019-04-04,2019-09-14
+Baseball,18,2019,Carolina League,mlb_schedule,701,701.0,2019-04-04,2019-09-14
+Baseball,18,2019,Florida State League,mlb_schedule,807,807.0,2019-04-04,2019-08-29
+Baseball,18,2019,Midwest League,mlb_schedule,1128,1128.0,2019-04-04,2019-09-14
+Baseball,18,2019,South Atlantic League,mlb_schedule,976,976.0,2019-04-04,2019-09-13
+Baseball,18,2021,High-A Central,mlb_schedule,723,723.0,2021-05-04,2021-09-26
+Baseball,18,2021,High-A East,mlb_schedule,712,712.0,2021-05-04,2021-09-28
+Baseball,18,2021,High-A West,mlb_schedule,351,351.0,2021-05-04,2021-09-24
+Baseball,18,2021,Low-A East,mlb_schedule,724,724.0,2021-05-04,2021-09-26
+Baseball,18,2021,Low-A Southeast,mlb_schedule,589,589.0,2021-05-04,2021-09-24
+Baseball,18,2021,Low-A West,mlb_schedule,475,475.0,2021-05-04,2021-09-24
+Baseball,19,2015,Atlantic League,mlb_schedule,558,558.0,2015-04-24,2015-09-20
+Baseball,19,2016,Atlantic League,mlb_schedule,561,561.0,2016-04-21,2016-09-18
+Baseball,19,2017,Atlantic League,mlb_schedule,560,560.0,2017-04-20,2017-09-17
+Baseball,19,2018,Atlantic League,mlb_schedule,505,505.0,2018-04-26,2018-09-16
+Baseball,19,2019,Atlantic League,mlb_schedule,571,571.0,2019-04-25,2019-10-06
+Baseball,19,2021,Atlantic League,mlb_schedule,489,489.0,2021-05-27,2021-10-19
+Basketball,1,2015,nba,espn_schedules,1320,1320.0,2015-01-01,2015-12-31
+Basketball,1,2016,nba,espn_schedules,1334,1334.0,2016-01-01,2016-12-31
+Basketball,1,2017,nba,espn_schedules,1348,1348.0,2017-01-01,2017-12-31
+Basketball,1,2018,nba,espn_schedules,1318,1318.0,2018-01-01,2018-12-31
+Basketball,1,2019,nba,espn_schedules,1269,1269.0,2019-01-01,2019-12-31
+Basketball,1,2020,nba,espn_schedules,708,708.0,2020-01-01,2020-12-31
+Basketball,1,2021,nba,espn_schedules,1626,1626.0,2021-01-01,2021-12-31
+Basketball,5,2015,wnba,espn_schedules,226,226.0,2015-06-05,2015-10-14
+Basketball,5,2016,wnba,espn_schedules,220,220.0,2016-05-14,2016-10-20
+Basketball,5,2017,wnba,espn_schedules,220,220.0,2017-05-13,2017-10-04
+Basketball,5,2018,wnba,espn_schedules,221,221.0,2018-05-18,2018-09-12
+Basketball,5,2019,wnba,espn_schedules,221,221.0,2019-05-24,2019-10-10
+Basketball,5,2020,wnba,espn_schedules,147,147.0,2020-07-25,2020-10-06
+Basketball,5,2021,wnba,espn_schedules,211,211.0,2021-05-14,2021-10-17
+Basketball,7,2015,mbb,espn_schedules,5960,5960.0,2015-01-01,2015-12-31
+Basketball,7,2016,mbb,espn_schedules,6111,6111.0,2016-01-01,2016-12-31
+Basketball,7,2017,mbb,espn_schedules,5982,5982.0,2017-01-01,2017-12-31
+Basketball,7,2018,mbb,espn_schedules,5718,5718.0,2018-01-01,2018-12-31
+Basketball,7,2019,mbb,espn_schedules,6040,6040.0,2019-01-01,2019-12-31
+Basketball,7,2020,mbb,espn_schedules,4625,4625.0,2020-01-01,2020-12-31
+Basketball,7,2021,mbb,espn_schedules,5355,5355.0,2021-01-01,2021-12-31
+Basketball,18,2015,wbb,espn_schedules,5637,5635.0,2015-01-01,2015-12-31
+Basketball,18,2016,wbb,espn_schedules,5685,5683.0,2016-01-01,2016-12-31
+Basketball,18,2017,wbb,espn_schedules,5663,5661.0,2017-01-01,2017-12-31
+Basketball,18,2018,wbb,espn_schedules,5460,5460.0,2018-01-01,2018-12-31
+Basketball,18,2019,wbb,espn_schedules,5638,5636.0,2019-01-01,2019-12-31
+Basketball,18,2020,wbb,espn_schedules,4261,4260.0,2020-01-01,2020-12-31
+Basketball,18,2021,wbb,espn_schedules,4916,4916.0,2021-01-01,2021-12-31
+Soccer,1,2015,uefa.cl,openfootball,125,0.0,2015-02-17,2015-12-09
+Soccer,1,2016,uefa.cl,openfootball,125,0.0,2016-02-16,2016-12-07
+Soccer,1,2017,uefa.cl,openfootball,125,0.0,2017-02-14,2017-12-06
+Soccer,1,2018,uefa.cl,openfootball,125,0.0,2018-02-13,2018-12-12
+Soccer,1,2019,uefa.cl,openfootball,125,0.0,2019-02-12,2019-12-11
+Soccer,1,2020,uefa.cl,openfootball,23,0.0,2020-02-18,2020-08-23
+Soccer,2,2015,en.1,openfootball,380,0.0,2015-01-01,2015-12-30
+Soccer,2,2016,en.1,openfootball,378,0.0,2016-01-02,2016-12-31
+Soccer,2,2017,en.1,openfootball,401,0.0,2017-01-01,2017-12-31
+Soccer,2,2018,en.1,openfootball,371,0.0,2018-01-01,2018-12-30
+Soccer,2,2019,en.1,openfootball,445,0.0,2019-01-01,2019-12-29
+Soccer,2,2020,en.1,openfootball,270,0.0,2020-01-01,2020-12-30
+Soccer,2,2021,en.1,openfootball,408,0.0,2021-01-01,2021-12-30
+Soccer,3,2015,es.1,openfootball,390,0.0,2015-01-03,2015-12-31
+Soccer,3,2016,es.1,openfootball,370,0.0,2016-01-02,2016-12-19
+Soccer,3,2017,es.1,openfootball,390,0.0,2017-01-06,2017-12-23
+Soccer,3,2018,es.1,openfootball,380,0.0,2018-01-06,2018-12-23
+Soccer,3,2019,es.1,openfootball,391,0.0,2019-01-03,2019-12-22
+Soccer,3,2020,es.1,openfootball,355,0.0,2020-01-03,2020-12-31
+Soccer,3,2021,es.1,openfootball,407,0.0,2021-01-02,2021-12-31
+Soccer,4,2015,it.1,openfootball,389,0.0,2015-01-05,2015-12-20
+Soccer,4,2016,it.1,openfootball,389,0.0,2016-01-05,2016-12-22
+Soccer,4,2017,it.1,openfootball,390,0.0,2017-01-07,2017-12-30
+Soccer,4,2018,it.1,openfootball,382,0.0,2018-01-05,2018-12-29
+Soccer,4,2019,it.1,openfootball,359,0.0,2019-01-19,2019-12-22
+Soccer,4,2020,it.1,openfootball,349,0.0,2020-01-05,2020-12-23
+Soccer,4,2021,it.1,openfootball,431,0.0,2021-01-03,2021-12-22
+Soccer,5,2015,de.1,openfootball,306,0.0,2015-01-30,2015-12-20
+Soccer,5,2016,de.1,openfootball,297,0.0,2016-01-22,2016-12-21
+Soccer,5,2017,de.1,openfootball,315,0.0,2017-01-20,2017-12-17
+Soccer,5,2018,de.1,openfootball,306,0.0,2018-01-12,2018-12-23
+Soccer,5,2019,de.1,openfootball,306,0.0,2019-01-18,2019-12-22
+Soccer,5,2020,de.1,openfootball,270,0.0,2020-01-17,2020-12-20
+Soccer,5,2021,de.1,openfootball,342,0.0,2021-01-02,2021-12-19
+Soccer,6,2015,fr.1,openfootball,381,0.0,2015-01-07,2015-12-20
+Soccer,6,2016,fr.1,openfootball,378,0.0,2016-01-08,2016-12-21
+Soccer,6,2017,fr.1,openfootball,382,0.0,2017-01-13,2017-12-20
+Soccer,6,2018,fr.1,openfootball,369,0.0,2018-01-12,2018-12-23
+Soccer,6,2019,fr.1,openfootball,388,0.0,2019-01-08,2019-12-21
+Soccer,6,2020,fr.1,openfootball,260,0.0,2020-01-10,2020-12-23
+Soccer,6,2021,fr.1,openfootball,400,0.0,2021-01-06,2021-12-22
+Soccer,8,2015,en.2,openfootball,551,0.0,2015-01-10,2015-12-29
+Soccer,8,2016,en.2,openfootball,265,0.0,2016-01-01,2016-05-07
+Soccer,8,2018,en.2,openfootball,300,0.0,2018-08-03,2018-12-29
+Soccer,8,2019,en.2,openfootball,628,0.0,2019-01-01,2019-12-30
+Soccer,8,2020,en.2,openfootball,436,0.0,2020-01-01,2020-12-30
+Soccer,8,2021,en.2,openfootball,573,0.0,2021-01-01,2021-12-30
+Soccer,10,2018,nl.1,openfootball,153,0.0,2018-08-10,2018-12-23
+Soccer,10,2018,pt.1,openfootball,126,0.0,2018-08-10,2018-12-23
+Soccer,10,2019,nl.1,openfootball,315,0.0,2019-01-18,2019-12-22
+Soccer,10,2019,pt.1,openfootball,306,0.0,2019-01-02,2019-12-16
+Soccer,10,2020,nl.1,openfootball,196,0.0,2020-01-17,2020-12-27
+Soccer,10,2020,pt.1,openfootball,279,0.0,2020-01-04,2020-12-29
+Soccer,10,2021,nl.1,openfootball,342,0.0,2021-01-09,2021-12-23
+Soccer,10,2021,pt.1,openfootball,348,0.0,2021-01-02,2021-12-30
+Soccer,11,2018,mx.1,openfootball,167,0.0,2018-07-20,2018-12-16
+Soccer,11,2019,mx.1,openfootball,352,0.0,2019-01-04,2019-12-29
+Soccer,11,2020,mx.1,openfootball,261,0.0,2020-01-10,2020-12-13
+Soccer,11,2021,mx.1,openfootball,171,0.0,2021-01-08,2021-05-30
+Soccer,12,2018,ar.1,openfootball,188,0.0,2018-08-10,2018-12-13
+Soccer,12,2019,ar.1,openfootball,328,0.0,2019-01-19,2019-12-13
+Soccer,12,2020,ar.1,openfootball,85,0.0,2020-01-19,2020-03-09
+Soccer,18,2018,sco.1,openfootball,125,0.0,2018-08-04,2018-12-29
+Soccer,18,2019,sco.1,openfootball,196,0.0,2019-01-23,2019-12-29
+Soccer,18,2020,sco.1,openfootball,175,0.0,2020-01-22,2020-12-30
+Soccer,18,2021,sco.1,openfootball,79,0.0,2021-01-02,2021-03-21
+Soccer,20,2018,tr.1,openfootball,153,0.0,2018-08-10,2018-12-24
+Soccer,20,2019,tr.1,openfootball,306,0.0,2019-01-18,2019-12-29
+Soccer,20,2020,tr.1,openfootball,303,0.0,2020-01-17,2020-12-29
+Soccer,20,2021,tr.1,openfootball,270,0.0,2021-01-02,2021-05-15
+Australian rules,16,2021,sydney_afl,prior archive,50,,,
+American football,15,2021,spring_league,prior archive,25,,,
+American football,16,2021,italian_football,prior archive,29,,,
+American football,17,2021,austrian_football,prior archive,27,,,
+Soccer,12,2021,argentina,prior archive,352,,,
+Soccer,15,2021,concacaf,prior archive,29,,,
+Soccer,17,2021,j1_openfootball,prior archive,380,,,
+Tennis,14,2021,next_gen,prior archive,15,,,
+Tennis,12,2021,atp_cup,prior archive,45,,,
+Tennis,13,2021,laver_cup,prior archive,12,,,
+Rugby union,11,2021,Pro D2,prior archive,256,,,
+Rugby union,11,2020,Pro D2,prior archive,108,,,
+Basketball,3,2021,Men's Olympic basketball,prior archive,26,,,
+Baseball,11,2021,Olympic baseball,prior archive,16,,,
+Basketball,3,2021,Women's Olympic basketball,prior archive,26,,,
+Rugby league,18,2021,Harold Matthews Cup,prior archive,65,,,
+Rugby league,16,2021,Jersey Flegg Cup,prior archive,86,,,
+Rugby league,14,2021,NSW Women's Premiership,prior archive,61,,,
+Rugby league,15,2021,QRL Women's Premiership,prior archive,31,,,
+Rugby league,17,2021,SG Ball Cup,prior archive,65,,,
+American football,10,2015,American Football/IFAF World Championship,prior archive,12,,,
+Basketball,9,2021,Basketball/Greek Basket League,prior archive,63,,,

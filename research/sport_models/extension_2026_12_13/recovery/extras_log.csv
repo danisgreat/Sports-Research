@@ -1,0 +1,10 @@
+parser,url,sha256,parsed,accepted,status
+women,https://en.wikipedia.org/wiki/2015_Women%27s_Six_Nations_Championship,2ae590c5373a35f939ce0eeeee0820b5486c2984aaf61397f1999ceadb457d92,15,15,parsed
+international,https://en.wikipedia.org/wiki/2017_Australian_Football_International_Cup,1cf3996fdf35bd33fb80efbd3220ceabc8c0c9a154e5e42d44c8939696b6016e,65,65,parsed
+cups,https://en.wikipedia.org/wiki/Casque_de_Diamant,b5ce9a6e5a9f9aef1729f6e43488c49394b14f20fa0a9d42e8c37131b587af51,39,5,parsed
+cups,https://en.wikipedia.org/wiki/Taz%C3%B3n_M%C3%A9xico,d25697aa6c60120a02a652dae6a27f366c0b0ef07ad75c455b945395d94929f8,9,4,parsed
+team_tennis,https://en.wikipedia.org/wiki/2015_Hopman_Cup,009d1c56aff669fba3097497302694ac8e50870f446fff0630e3be91f8fc8fe2,13,13,parsed
+team_tennis,https://en.wikipedia.org/wiki/2017_Hopman_Cup,ee779f0061e24cfdc26770fa9f97acd7c3278a7c5d93c28244e63e035f1ccdcb,13,13,parsed
+team_tennis,https://en.wikipedia.org/wiki/2018_Hopman_Cup,48dbca78eafceb7e24250dfaec6aca1602936c8e31b2e02486529e73997234ee,13,13,parsed
+team_tennis,https://en.wikipedia.org/wiki/2019_Hopman_Cup,4d4ae56e7adf3158e64a6d6e8ed9f8f8324d8b028ccd4b8447121473aa66cda3,13,13,parsed
+rio,https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-points-2010s.csv,c4c50893c5c5ba0576021365e58964eae45fdaef875091055799f30f7d1264f1,2,2,parsed

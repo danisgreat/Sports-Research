@@ -1,0 +1,21 @@
+sport,competition,venue,provider_venue_id,field,value,unit,context,evidence_date,source_url
+American football,NFL,Tottenham Hotspur Stadium,,nfl_surface,artificial,,Retractable football grass covers the separate NFL field.,2019-04-17,https://www.tottenhamhotspur.com/news/996644/first-nfl-games-at-new-stadium-revealed
+American football,NFL,Tottenham Hotspur Stadium,,first_nfl_match,2019-10-06,,First NFL match played at the new stadium.,2019-10-06,https://www.tottenhamhotspur.com/news/996269/historic-night-as-stadium-hosts-first-ever-nfl-match
+American football,NFL,Tottenham Hotspur Stadium,,reported_capacity,62214,seats,Capacity reported when the first NFL game was held.,2019-10-06,https://www.tottenhamhotspur.com/news/996269/historic-night-as-stadium-hosts-first-ever-nfl-match
+Baseball,MLB,Coors Field,DEN02,left_field_line,347,ft,MLB published ground rules.,,https://www.mlb.com/rockies/ballpark/ground-rules
+Baseball,MLB,Coors Field,DEN02,left_center,390,ft,MLB published ground rules.,,https://www.mlb.com/rockies/ballpark/ground-rules
+Baseball,MLB,Coors Field,DEN02,center_field,415,ft,MLB published ground rules.,,https://www.mlb.com/rockies/ballpark/ground-rules
+Baseball,MLB,Coors Field,DEN02,right_center,375,ft,MLB published ground rules.,,https://www.mlb.com/rockies/ballpark/ground-rules
+Baseball,MLB,Coors Field,DEN02,right_field_line,350,ft,MLB published ground rules.,,https://www.mlb.com/rockies/ballpark/ground-rules
+Baseball,MLB,Globe Life Field,ARL03,roof_type,retractable,,Roof capability from MLB's opening-year reporting.,2020-12-14,https://www.mlb.com/news/globe-life-field-best-facility-debut
+Baseball,MLB,Globe Life Field,ARL03,playing_surface,synthetic turf,,MLB's opening-year reporting.,2020-12-14,https://www.mlb.com/news/globe-life-field-best-facility-debut
+Australian rules,AFL,Marvel Stadium,,roof_type,retractable,,Stadium operator specifications.,,https://www.marvelstadium.com.au/about-the-stadium
+Australian rules,AFL,Marvel Stadium,,roof_travel_time,8,minutes,Published travel time in either direction.,,https://www.marvelstadium.com.au/about-the-stadium
+Australian rules,AFL,Marvel Stadium,,roof_height,38,m,Height above the playing surface reported by the club.,,https://www.westernbulldogs.com.au/about-us/venues/marvel-stadium
+Tennis,Tokyo Olympic tennis,Ariake Tennis Park,,playing_surface,DecoTurf hard courts,,Tokyo Olympic tennis competition regulations.,,https://www.itftennis.com/media/2451/tokyo-2020-olympic-tennis-event-regulations.pdf
+Tennis,Tokyo Olympic tennis,Ariake Tennis Park,,competition_courts,12,courts,Tokyo Olympic venue layout.,,https://www.itftennis.com/media/2451/tokyo-2020-olympic-tennis-event-regulations.pdf
+Tennis,Tokyo Olympic tennis,Ariake Tennis Park,,practice_courts,8,courts,Tokyo Olympic venue layout.,,https://www.itftennis.com/media/2451/tokyo-2020-olympic-tennis-event-regulations.pdf
+Tennis,Tokyo Olympic tennis,Ariake Tennis Park,,extreme_weather_wbgt_threshold,30.1,C,Threshold for possible modifications to play in the tournament's heat policy.,2021-07-28,https://www.itftennis.com/en/news-and-media/articles/itf-statement-start-times-at-the-tokyo-2020-olympic-tennis-event/
+Tennis,Tokyo Olympic tennis,Ariake Tennis Park,,revised_earliest_start,15:00,JST,Effective July 29 in response to increasing heat and humidity.,2021-07-28,https://www.itftennis.com/en/news-and-media/articles/itf-statement-start-times-at-the-tokyo-2020-olympic-tennis-event/
+American football,NFL,Raymond James Stadium,TAM00,super_bowl_lv_humidity,78,percent,Observed in the gamebook for the February 7 2021 game.,2021-02-07,https://static.www.nfl.com/gamecenter/10012021-0207-0069-5207-a78dd8bf8075.pdf#page=1
+American football,NFL,Raymond James Stadium,TAM00,super_bowl_lv_wind_direction,NW,,Observed in the gamebook for the February 7 2021 game.,2021-02-07,https://static.www.nfl.com/gamecenter/10012021-0207-0069-5207-a78dd8bf8075.pdf#page=1

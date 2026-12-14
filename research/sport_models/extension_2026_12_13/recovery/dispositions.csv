@@ -1,0 +1,27 @@
+stage,feed,reason,rows
+first,aus,ambiguous team date,2
+first,aus,interstate representative,5
+first,aus,two-source score disagreement,1
+first,ha,ambiguous team date,89
+first,ha,invalid or annotated side,6
+fourth,cricket_cards,two-source score disagreement,7
+fourth,gridiron,invalid or annotated side,1
+fourth,sheets,ambiguous team date,8
+fourth,sheets,two-source score disagreement,7
+fourth,team_games,ambiguous team date,4
+second,baseball,use official date and game ID in classic,46
+second,rlp,ambiguous team date,4
+second,rlp,different cup,39
+second,rlp,repeated event ID,18
+second,rlp,zero-score or cancelled,25
+second,rugby,zero-score or cancelled,1
+second,state,ambiguous team date,2
+second,state,zero-score or cancelled,4
+second,wafl,two-source score disagreement,1
+seventh,finals,replaced by complete Korean Series parsing,25
+sixth,clubs,"multi-season redirect, replaced by section",646
+sixth,clubs,spring season date differs from season year,11
+sixth,rlp,repeated event ID,103
+third,football,ambiguous side,2
+third,football,invalid or annotated side,1
+third,football,scorer annotation parser superseded,1358

@@ -1,5 +1,13 @@
 # Sport-specific prediction models · 12 December 2026
 
+[14 December update for all ten sports](refresh_2026_12_14/README.md) includes refitted local models, [supplied-line replay](refresh_2026_12_14/supplied.csv) and [example game logs](refresh_2026_12_14/examples.md). Use `python -m ml.sport_models log` with reviewed evidence for the separate individual and joint probability tables.
+
+[Projection ensembles, actual pair selection and prospective evaluation](decision_2026_12_13/README.md) covers the 38-request comparison, event simulations, new data and limitations.
+
+[Data gaps and model comparison](validation_2026_12_12/README.md) covers the ten sports, the supplied-line replay and optional `--compare` forecasts.
+
+[Conditional distributions, simulation and playoff effects](conditional_2026_12_13/README.md) covers the 13 December research fit for ten sports. Use `--conditional` to compare it on paired lines or `--draws 50000` to sample complete outcomes.
+
 **Research only.** The trained T20 model estimates all four combinations of over and under for one team's first innings. The current evidence does not support promising near-certain pairs. Live picks, ranking rules and original logs are unchanged.
 
 [Cricket results](../training_releases/models_2026_12_12/sport/t20_report.csv) · [All T20 tests](t20_tests.csv) · [Actual request replay](replay.csv) · [Sport results](sports.csv) · [Competition results](competitions.csv) · [Code](../../ml/sport_models/)

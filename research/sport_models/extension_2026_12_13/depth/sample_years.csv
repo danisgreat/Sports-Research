@@ -1,0 +1,842 @@
+sport,rank,league,feed,score_basis,phase,year,rows,sources,mean_total,median_margin,level_scores,period_rows,checked,venues,weather_fields,lineup_fields,reports,player_fields
+American football,6,ELF,elf_archive,final,playoff,2021,3,3,53.666666666666664,3.0,0,3,3,3,3,0,0,0
+American football,6,ELF,elf_archive,final,regular,2021,40,40,54.375,17.0,0,40,40,40,39,0,0,0
+American football,7,GFL,reviewed,final,playoff,2019,1,1,17.0,3.0,0,0,0,1,0,0,0,0
+American football,8,Japan X League,reviewed,final,playoff,2015,1,1,45.0,3.0,0,0,0,1,0,0,0,0
+American football,8,Japan X League,reviewed,final,playoff,2016,1,1,19.0,13.0,0,0,0,1,0,0,0,0
+American football,8,Japan X League,reviewed,final,playoff,2017,1,1,86.0,40.0,0,0,0,1,0,0,0,0
+American football,8,Japan X League,xleague,final,cup,2018,18,1,39.833333333333336,17.5,1,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,cup,2019,14,1,51.42857142857143,28.5,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,playoff,2018,8,1,41.375,14.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,playoff,2019,4,1,50.25,6.5,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,playoff,2020,1,1,20.0,6.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,playoff,2021,3,1,46.0,7.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,regular,2018,46,1,45.391304347826086,24.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,regular,2019,29,1,48.86206896551724,24.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,regular,2020,9,1,50.55555555555556,20.0,0,0,0,0,0,0,0,0
+American football,8,Japan X League,xleague,final,regular,2021,24,1,50.083333333333336,15.5,1,0,0,0,0,0,0,0
+American football,9,LFA,season_table,final,regular,2020,20,1,35.2,8.0,0,0,0,20,0,0,0,0
+American football,11,NCAA Division II,season_table,final,regular,2020,2,1,46.0,9.0,0,0,0,2,0,0,0,0
+American football,12,NCAA Division III,reviewed,final,playoff,2019,1,1,55.0,27.0,0,0,0,1,0,0,0,0
+American football,12,NCAA Division III,reviewed,final,regular,2020,1,1,71.0,17.0,0,0,0,0,0,0,0,0
+American football,13,NAIA Football,reviewed,final,regular,2020,1,1,76.0,14.0,0,0,0,0,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2015,1,1,79.0,53.0,0,0,0,1,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2016,1,1,47.0,3.0,0,0,0,0,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2017,1,1,59.0,3.0,0,0,0,1,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2018,1,1,19.0,1.0,0,0,0,1,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2019,1,1,37.0,11.0,0,0,0,1,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,playoff,2021,1,1,56.0,2.0,0,0,0,1,0,0,0,0
+American football,14,NJCAA Football,reviewed,final,regular,2020,5,1,46.2,17.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,exhibition,2019,1,1,19.0,7.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,playoff,2017,1,1,41.0,27.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,playoff,2020,1,1,51.0,23.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,regular,2017,2,1,20.0,4.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,regular,2018,4,1,37.25,17.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,regular,2019,3,1,47.333333333333336,19.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,season_table,final,regular,2020,8,1,42.75,14.0,0,0,0,0,0,0,0,0
+American football,15,The Spring League,spring,final,unclassified,2021,22,1,37.45454545454545,11.5,0,0,0,0,0,0,0,0
+American football,16,Italian Football League,parse_region,final,unknown,2015,68,1,42.60294117647059,17.0,0,0,0,65,0,0,0,0
+American football,16,Italian Football League,parse_region,final,unknown,2017,57,1,45.01754385964912,22.0,0,0,0,57,0,0,0,0
+American football,16,Italian Football League,parse_region,final,unknown,2018,48,1,46.916666666666664,20.0,0,0,0,48,0,0,0,0
+American football,16,Italian Football League,parse_region,final,unknown,2019,39,1,52.51282051282051,13.0,0,0,0,39,0,0,0,0
+American football,16,Italian Football League,parse_region,final,unknown,2021,27,1,58.370370370370374,15.0,0,0,0,27,0,0,0,0
+American football,16,Italian Football League,reviewed,final,playoff,2016,1,1,62.0,26.0,0,0,0,1,0,0,0,0
+American football,17,Austrian Football League,parse_region,final,unknown,2015,23,1,61.43478260869565,13.0,0,0,0,0,0,0,0,0
+American football,17,Austrian Football League,parse_region,final,unknown,2017,40,1,68.675,28.0,0,0,0,0,0,0,0,0
+American football,17,Austrian Football League,parse_region,final,unknown,2018,40,1,64.25,21.5,0,0,0,0,0,0,0,0
+American football,17,Austrian Football League,parse_region,final,unknown,2021,24,1,46.416666666666664,15.5,0,0,0,0,0,0,0,0
+American football,17,Austrian Football League,reviewed,final,championship_series,2020,3,1,61.0,17.0,0,0,0,3,0,0,0,0
+American football,17,Austrian Football League,reviewed,final,playoff,2016,1,1,58.0,44.0,0,0,0,1,0,0,0,0
+American football,18,French Division 1 Élite,reviewed,final,regular,2020,1,1,34.0,34.0,0,0,0,0,0,0,0,0
+American football,20,Fan Controlled Football,reviewed,final,playoff,2021,1,1,86.0,6.0,0,0,0,0,0,0,0,0
+Australian rules,8,Talent League,fixtures,final,playoff,2015,8,8,151.5,20.0,0,8,8,8,0,0,0,8
+Australian rules,8,Talent League,fixtures,final,playoff,2016,8,8,167.0,24.0,0,8,8,8,0,0,0,8
+Australian rules,8,Talent League,fixtures,final,playoff,2017,6,6,155.33333333333334,26.0,0,6,6,6,0,0,0,6
+Australian rules,8,Talent League,fixtures,final,playoff,2018,5,5,162.2,43.0,0,5,5,5,0,0,0,5
+Australian rules,8,Talent League,fixtures,final,playoff,2019,9,9,118.88888888888889,35.0,0,9,9,9,0,0,0,9
+Australian rules,8,Talent League,fixtures,final,regular,2015,101,101,147.13861386138615,26.0,4,101,101,101,0,0,0,101
+Australian rules,8,Talent League,fixtures,final,regular,2016,96,96,160.10416666666666,28.0,1,96,96,96,0,0,0,94
+Australian rules,8,Talent League,fixtures,final,regular,2017,84,84,149.39285714285714,28.0,0,84,84,84,0,0,0,82
+Australian rules,8,Talent League,fixtures,final,regular,2018,72,72,133.25,26.5,3,72,72,72,0,0,0,68
+Australian rules,8,Talent League,fixtures,final,regular,2019,115,115,133.2608695652174,25.0,1,115,115,115,0,0,0,115
+Australian rules,8,Talent League,fixtures,final,regular,2021,68,68,125.95588235294117,27.0,0,67,67,68,0,0,0,68
+Australian rules,11,Talent League Girls,fixtures,final,playoff,2019,3,3,64.66666666666667,33.0,0,3,3,3,0,0,0,3
+Australian rules,11,Talent League Girls,fixtures,final,playoff,2021,3,3,74.66666666666667,31.0,0,3,3,3,0,0,0,3
+Australian rules,11,Talent League Girls,fixtures,final,regular,2017,20,20,66.9,25.5,0,20,20,20,0,0,0,0
+Australian rules,11,Talent League Girls,fixtures,final,regular,2018,39,39,67.2051282051282,28.0,1,39,39,39,0,0,0,0
+Australian rules,11,Talent League Girls,fixtures,final,regular,2019,56,56,59.32142857142857,24.5,1,56,56,56,0,0,0,56
+Australian rules,11,Talent League Girls,fixtures,final,regular,2020,16,16,69.9375,29.0,1,16,16,16,0,0,0,16
+Australian rules,11,Talent League Girls,fixtures,final,regular,2021,58,58,67.32758620689656,24.5,0,57,57,58,0,0,0,58
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,final,tournament,2015,1,1,86.0,10.0,0,0,0,0,0,0,0,0
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,final,tournament,2017,1,1,70.0,12.0,0,0,0,1,0,0,0,0
+Australian rules,12,AFL Women's Under-19 Championships,reviewed,final,tournament,2019,1,1,78.0,72.0,0,0,0,1,0,0,0,0
+Australian rules,12,Women's Under-18,national_championships,final,tournament,2017,15,1,70.66666666666667,22.0,0,0,0,15,0,0,0,0
+Australian rules,12,Women's Under-18,national_championships,final,tournament,2018,16,1,64.9375,28.5,0,0,0,16,0,0,0,0
+Australian rules,12,Women's Under-18,national_championships,final,tournament,2019,15,1,68.73333333333333,30.0,0,0,0,15,0,0,0,0
+Australian rules,12,Women's Under-19,national_championships,final,tournament,2021,7,1,70.14285714285714,8.0,0,0,0,7,0,0,0,0
+Australian rules,12,Youth Girls National,national_championships,final,tournament,2016,16,1,78.0625,37.0,0,0,0,16,0,0,0,0
+Australian rules,13,AFL Men's Under-19 Championships,reviewed,final,tournament,2016,1,1,195.0,87.0,0,0,0,0,0,0,0,0
+Australian rules,13,AFL Men's Under-19 Championships,reviewed,final,tournament,2021,1,1,105.0,29.0,0,0,0,1,0,0,0,0
+Australian rules,13,Under 18,national_championships,final,tournament,2015,18,1,139.94444444444446,30.0,0,0,0,18,0,0,0,0
+Australian rules,13,Under 18,national_championships,final,tournament,2016,15,1,155.06666666666666,37.0,0,0,0,15,0,0,0,0
+Australian rules,13,Under 18,national_championships,final,tournament,2017,10,1,152.1,33.5,0,0,0,10,0,0,0,0
+Australian rules,13,Under 18,national_championships,final,tournament,2018,10,1,141.3,25.0,0,0,0,10,0,0,0,0
+Australian rules,13,Under 18,national_championships,final,tournament,2019,10,1,118.9,15.0,0,0,0,10,0,0,0,0
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2015,6,6,141.66666666666666,33.0,0,6,6,6,0,0,0,6
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2016,6,6,145.5,32.5,0,6,6,6,0,0,0,6
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2017,6,6,120.33333333333333,16.5,0,6,6,6,0,0,0,6
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2018,6,6,132.16666666666666,15.5,0,6,6,6,0,0,0,6
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2019,4,4,119.25,27.0,0,4,4,4,0,0,0,4
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2020,2,2,131.5,60.5,0,2,2,2,0,0,0,2
+Australian rules,14,WAFL Colts,fixtures,final,playoff,2021,4,4,132.0,8.5,0,4,4,4,0,0,0,4
+Australian rules,14,WAFL Colts,fixtures,final,regular,2015,90,90,126.54444444444445,29.5,0,90,90,90,0,0,0,90
+Australian rules,14,WAFL Colts,fixtures,final,regular,2016,90,90,124.6,31.0,2,90,90,90,0,0,0,90
+Australian rules,14,WAFL Colts,fixtures,final,regular,2017,90,90,122.61111111111111,24.0,1,90,90,90,0,0,0,90
+Australian rules,14,WAFL Colts,fixtures,final,regular,2018,81,81,124.49382716049382,26.0,0,80,80,81,0,0,0,81
+Australian rules,14,WAFL Colts,fixtures,final,regular,2019,74,74,118.13513513513513,24.0,0,73,73,74,0,0,0,70
+Australian rules,14,WAFL Colts,fixtures,final,regular,2020,38,38,126.15789473684211,22.5,0,38,38,38,0,0,0,38
+Australian rules,14,WAFL Colts,fixtures,final,regular,2021,74,74,126.06756756756756,32.5,0,74,74,74,0,0,0,74
+Australian rules,15,SANFL U18,fixtures,final,playoff,2017,3,3,159.33333333333334,23.0,0,0,0,3,0,0,0,0
+Australian rules,15,SANFL U18,fixtures,final,playoff,2018,2,2,162.0,5.0,0,0,0,2,0,0,0,0
+Australian rules,15,SANFL U18,fixtures,final,playoff,2019,4,4,156.75,25.0,0,4,4,4,0,0,0,4
+Australian rules,15,SANFL U18,fixtures,final,playoff,2020,4,4,169.25,40.0,0,4,4,4,0,0,0,4
+Australian rules,15,SANFL U18,fixtures,final,playoff,2021,4,4,156.25,24.0,0,4,4,4,0,0,0,4
+Australian rules,15,SANFL U18,fixtures,final,regular,2015,72,72,152.38888888888889,43.5,0,71,71,72,0,0,0,72
+Australian rules,15,SANFL U18,fixtures,final,regular,2016,80,80,153.425,48.5,2,80,80,80,0,0,0,80
+Australian rules,15,SANFL U18,fixtures,final,regular,2017,72,72,160.06944444444446,26.5,2,72,72,72,0,0,0,72
+Australian rules,15,SANFL U18,fixtures,final,regular,2018,72,72,148.77777777777777,32.5,0,72,72,72,0,0,0,72
+Australian rules,15,SANFL U18,fixtures,final,regular,2019,72,72,138.25,24.5,0,72,72,72,0,0,0,72
+Australian rules,15,SANFL U18,fixtures,final,regular,2020,56,56,143.98214285714286,34.5,0,56,56,56,0,0,0,56
+Australian rules,15,SANFL U18,fixtures,final,regular,2021,72,72,153.34722222222223,38.0,2,72,72,72,0,0,0,72
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,abandoned_draw,regular,2017,1,1,29.0,17.0,0,0,0,1,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2015,6,1,136.5,15.0,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2016,6,1,150.66666666666666,30.5,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2017,6,1,149.5,52.0,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2018,6,1,120.0,10.5,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2019,6,1,140.66666666666666,30.5,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,playoff,2020,6,1,132.66666666666666,9.0,0,0,0,6,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2015,72,1,159.69444444444446,41.5,1,0,0,72,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2016,72,1,149.77777777777777,37.5,0,0,0,72,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2017,71,1,175.19718309859155,30.0,1,0,0,71,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2018,90,1,152.64444444444445,39.5,0,0,0,90,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2019,90,1,149.33333333333334,41.5,0,0,0,90,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2020,45,1,162.6888888888889,70.0,0,0,0,45,0,0,0,0
+Australian rules,16,Sydney AFL Premier Division,elite_to_grassroots,final,regular,2021,50,1,146.02,54.5,1,0,0,50,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,playoff,2015,1,1,218.0,8.0,0,0,0,1,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,playoff,2016,1,1,115.0,7.0,0,0,0,1,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,playoff,2017,1,1,137.0,3.0,0,0,0,1,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,playoff,2018,1,1,165.0,5.0,0,0,0,1,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,playoff,2019,1,1,192.0,40.0,0,0,0,1,0,0,0,0
+Australian rules,17,VAFA Premier Division,reviewed,final,regular,2021,1,1,184.0,32.0,0,0,0,0,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,playoff,2015,1,1,165.0,111.0,0,0,0,1,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,playoff,2017,1,1,126.0,18.0,0,0,0,1,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,playoff,2018,1,1,167.0,35.0,0,0,0,1,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,playoff,2019,1,1,144.0,36.0,0,0,0,1,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,regular,2016,1,1,216.0,110.0,0,0,0,1,0,0,0,0
+Australian rules,18,Eastern Football Netball League Premier Division,reviewed,final,regular,2021,3,1,175.0,60.0,0,0,0,3,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,playoff,2015,1,1,256.0,76.0,0,0,0,1,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,playoff,2016,1,1,153.0,29.0,0,0,0,1,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,playoff,2017,1,1,153.0,61.0,0,0,0,0,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,playoff,2018,4,1,143.75,24.0,0,0,0,1,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,playoff,2019,1,1,142.0,8.0,0,0,0,0,0,0,0,0
+Australian rules,19,Essendon District Football League Premier Division,reviewed,final,regular,2021,1,1,208.0,38.0,0,0,0,0,0,0,0,0
+Australian rules,20,Geelong Football Netball League,reviewed,final,playoff,2015,1,1,168.0,18.0,0,0,0,0,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2015,7,1,13.142857142857142,2.0,0,0,0,7,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2016,6,1,12.5,4.0,0,0,0,6,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2017,4,1,15.0,6.0,0,0,0,4,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2018,5,1,13.4,7.0,0,0,0,5,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2019,5,1,17.6,7.0,0,0,0,5,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2020,7,1,8.714285714285714,4.0,0,0,0,7,0,0,0,0
+Baseball,6,CPBL Taiwan Series,parse_region,final,playoff,2021,4,1,7.25,4.0,0,0,0,4,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2015,18,2,10.5,3.5,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2016,24,3,10.666666666666666,2.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2017,22,3,9.318181818181818,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2018,23,3,9.869565217391305,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2019,20,3,10.45,5.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2020,13,2,10.23076923076923,2.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,playoff,2021,32,3,10.65625,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2015,574,3,9.566202090592334,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2016,605,3,9.578512396694215,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2017,492,2,9.987804878048781,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2018,492,2,10.414634146341463,4.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2019,493,2,9.959432048681542,3.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2020,431,1,11.023201856148491,4.0,0,0,0,0,0,0,0,0
+Baseball,16,Cuban National Series,beisbolencuba,final,regular,2021,32,1,10.84375,3.5,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2015,1,1,8.0,6.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2016,1,1,7.0,1.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2017,1,1,8.0,2.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2018,1,1,13.0,3.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2019,1,1,7.0,3.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2020,1,1,20.0,6.0,0,0,0,0,0,0,0,0
+Baseball,20,LBPN Nicaragua,reviewed,final,playoff,2021,1,1,19.0,13.0,0,0,0,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2015,96,1,197.09375,9.0,0,96,96,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2016,84,1,200.92857142857142,9.0,0,84,84,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2017,72,1,205.5,11.0,0,72,72,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2018,69,1,216.15942028985506,12.0,0,69,69,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2019,64,1,217.328125,14.0,0,64,64,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2020,48,1,217.02083333333334,10.5,0,48,48,0,0,0,0,0
+Basketball,1,usa-nba-preseason,observations,final,preseason,2021,63,1,216.4126984126984,11.0,0,63,63,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2015,89,1,161.7865168539326,8.0,0,89,89,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2016,85,1,158.16470588235293,8.0,0,85,85,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2017,84,1,170.28571428571428,7.0,0,84,84,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2018,89,1,168.73033707865167,9.0,0,89,89,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2019,71,1,170.32394366197184,10.0,0,71,71,0,0,0,0,0
+Basketball,1,usa-nba-summer-league,observations,final,summer_league,2021,76,1,169.1184210526316,9.5,0,76,76,0,0,0,0,0
+Basketball,3,Olympic basketball,reviewed,final,playoff,2016,1,1,162.0,30.0,0,0,0,1,0,0,0,0
+Basketball,3,international-fiba-world-cup,observations,final,unclassified,2019,85,1,158.04705882352943,13.0,0,85,85,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2015,121,1,155.74380165289256,9.0,0,121,121,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2016,315,1,160.13968253968255,11.0,0,315,315,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2017,287,1,159.09756097560975,10.0,0,287,287,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2018,286,1,161.96853146853147,10.0,0,286,286,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2019,317,1,163.5205047318612,9.0,0,317,317,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2020,242,1,162.75619834710744,10.0,0,242,242,0,0,0,0,0
+Basketball,4,spain-liga-acb,observations,final,unclassified,2021,324,1,163.70679012345678,10.0,0,324,324,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2016,239,1,151.30543933054392,12.0,0,239,239,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2017,525,1,152.01142857142858,10.0,0,525,525,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2018,490,1,153.31428571428572,10.0,0,490,490,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2019,502,1,152.8824701195219,11.0,0,502,502,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2020,368,1,156.03804347826087,10.0,0,368,368,0,0,0,0,0
+Basketball,8,japan-b-league,observations,final,unclassified,2021,579,1,160.36096718480138,11.0,0,579,579,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2015,172,1,156.88953488372093,9.0,0,172,172,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2016,223,1,159.61883408071748,8.0,0,223,223,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2017,293,1,158.5665529010239,8.0,0,293,293,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2018,232,1,169.8405172413793,9.0,0,232,232,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2019,267,1,161.58052434456928,8.0,0,267,267,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2020,194,1,159.03092783505156,8.0,0,194,194,0,0,0,0,0
+Basketball,10,south-korea-korean-basketball-league,observations,final,unclassified,2021,278,1,161.3273381294964,9.0,0,278,278,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2015,3,1,221.66666666666666,11.0,0,3,3,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2016,11,1,211.0909090909091,12.0,0,11,11,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2017,5,1,215.6,7.0,0,5,5,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2018,20,1,212.7,10.5,0,20,20,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2019,3,1,223.66666666666666,13.0,0,3,3,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2020,3,1,239.66666666666666,9.0,0,3,3,0,0,0,0,0
+Basketball,10,usa-nba-g-league,observations,final,unclassified,2021,3,1,202.66666666666666,19.0,0,3,3,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2015,230,1,209.9913043478261,11.0,0,230,230,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2016,371,1,210.02964959568735,11.0,0,371,371,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2017,373,1,211.15013404825737,11.0,0,373,373,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2018,347,1,211.94524495677234,11.0,0,347,347,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2019,442,1,213.9547511312217,12.0,0,442,442,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2020,445,1,204.37752808988765,12.0,0,445,445,0,0,0,0,0
+Basketball,11,china-china-cba,observations,final,unclassified,2021,433,1,204.22632794457274,12.0,0,433,433,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2016,213,1,147.07042253521126,11.0,0,213,213,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2017,291,1,150.10652920962198,9.0,0,291,291,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2018,227,1,155.3876651982379,10.0,0,227,227,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2019,269,1,155.22304832713755,10.0,0,269,269,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2020,173,1,159.45664739884393,9.0,0,173,173,0,0,0,0,0
+Basketball,12,international-champions-league,observations,final,unclassified,2021,175,1,157.46857142857144,10.0,0,175,175,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2015,116,1,149.80172413793105,8.0,0,116,116,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2016,245,1,155.19183673469388,8.0,0,245,245,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2017,252,1,155.84126984126985,8.0,0,252,252,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2018,235,1,162.2468085106383,9.0,0,235,235,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2019,275,1,159.83636363636364,9.0,0,275,275,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2020,142,1,162.40845070422534,10.0,0,142,142,0,0,0,0,0
+Basketball,13,italy-lega-a-basket,observations,final,unclassified,2021,220,1,161.10454545454544,10.0,0,220,220,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2015,137,1,148.63503649635035,11.0,0,137,137,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2016,312,1,152.23397435897436,9.0,0,312,312,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2017,319,1,154.11598746081503,10.0,0,319,319,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2018,289,1,159.74048442906573,10.0,0,289,289,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2019,330,1,161.38484848484848,10.0,0,330,330,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2020,131,1,161.06106870229007,10.0,0,131,131,0,0,0,0,0
+Basketball,14,france-lnb-elite,observations,final,unclassified,2021,347,1,161.87319884726224,10.0,0,347,347,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2015,143,1,159.2027972027972,11.0,0,143,143,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2016,306,1,159.6045751633987,11.5,0,306,306,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2017,291,1,158.2405498281787,10.0,0,291,291,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2018,266,1,164.39473684210526,12.0,0,266,266,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2019,306,1,171.08823529411765,9.0,0,306,306,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2020,174,1,167.38505747126436,12.0,0,174,174,0,0,0,0,0
+Basketball,15,germany-germany-bbl,observations,final,unclassified,2021,353,1,165.82436260623228,11.0,0,353,353,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2015,114,1,142.60526315789474,9.0,0,114,114,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2016,169,1,155.44970414201183,10.0,0,169,169,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2017,160,1,161.20625,9.0,0,160,160,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2018,112,1,162.55357142857142,9.0,0,112,112,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2019,134,1,157.29850746268656,10.5,0,134,134,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2020,104,1,160.79807692307693,9.0,0,104,104,0,0,0,0,0
+Basketball,16,international-admiralbet-aba-league,observations,final,unclassified,2021,87,1,159.26436781609195,9.0,0,87,87,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2015,75,1,164.33333333333334,12.0,0,75,75,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2016,182,1,165.4835164835165,13.0,0,182,182,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2017,159,1,165.0943396226415,11.0,0,159,159,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2018,154,1,166.14935064935065,11.0,0,154,154,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2019,192,1,168.40625,9.0,0,192,192,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2020,100,1,166.81,11.0,0,100,100,0,0,0,0,0
+Basketball,17,russia-vtb-united-league,observations,final,unclassified,2021,129,1,161.28682170542635,9.0,0,129,129,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2015,80,1,151.525,11.0,0,80,80,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2016,190,1,155.58947368421053,10.0,0,190,190,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2017,201,1,155.6865671641791,11.0,0,201,201,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2018,186,1,162.76344086021504,11.0,0,186,186,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2019,189,1,160.91534391534393,11.0,0,189,189,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2020,93,1,162.20430107526883,11.0,0,93,93,0,0,0,0,0
+Basketball,19,lithuania-betsson-lkl,observations,final,unclassified,2021,95,1,166.8842105263158,11.0,0,95,95,0,0,0,0,0
+Basketball,20,FIBA AfroBasket,reviewed,final,playoff,2021,1,1,153.0,3.0,0,0,0,1,0,0,0,0
+Basketball,20,international-fiba-afrobasket,observations,final,unclassified,2015,39,1,139.69230769230768,10.0,0,39,39,0,0,0,0,0
+Basketball,20,international-fiba-afrobasket,observations,final,unclassified,2017,28,1,137.5,13.5,0,28,28,0,0,0,0,0
+Cricket,16,Women's domestic T20 NZ,reviewed,innings_runs,playoff,2015,1,1,195.0,1.0,0,0,0,0,0,0,0,0
+Cricket,16,Women's domestic T20 NZ,reviewed,innings_runs,playoff,2017,1,1,261.0,5.0,0,0,0,1,0,0,0,0
+Cricket,16,Women's domestic T20 NZ,reviewed,innings_runs,regular,2016,1,1,356.0,2.0,0,0,0,1,0,0,0,0
+Cricket,16,Women's domestic T20 NZ,reviewed,innings_runs,regular,2018,1,1,162.0,2.0,0,0,0,1,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2015,18,1,5.277777777777778,1.5,6,18,18,0,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2016,31,1,4.612903225806452,1.0,11,31,31,0,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2017,98,1,5.530612244897959,2.0,19,98,98,0,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2018,100,1,6.31,2.0,18,100,100,0,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2019,92,1,5.282608695652174,2.0,22,92,92,0,0,0,0,0
+Ice hockey,1,north-america-nhl-preseason,observations,regulation,preseason,2021,88,1,5.965909090909091,2.0,19,88,88,0,0,0,0,0
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,2016,62,1,5.516129032258065,3.0,11,62,62,0,0,0,0,0
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,2017,57,1,5.315789473684211,2.0,15,57,57,0,0,0,0,0
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,2018,56,1,5.464285714285714,2.0,14,56,56,0,0,0,0,0
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,2019,59,1,6.169491525423729,3.0,8,59,59,0,0,0,0,0
+Ice hockey,2,international-iihf-world-championship,observations,regulation,unclassified,2021,61,1,5.032786885245901,2.0,12,61,61,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2015,545,1,4.631192660550458,2.0,130,545,545,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2016,776,1,4.735824742268041,2.0,157,776,776,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2017,870,1,4.720689655172414,2.0,200,870,870,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2018,675,1,4.734814814814815,2.0,139,675,675,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2019,815,1,4.6,2.0,199,815,815,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2020,728,1,5.096153846153846,2.0,162,728,728,0,0,0,0,0
+Ice hockey,3,russia-khl,observations,regulation,unclassified,2021,837,1,4.921146953405018,2.0,205,837,837,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2015,189,1,5.333333333333333,2.0,36,189,189,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2016,360,1,4.8,2.0,69,360,360,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2017,395,1,5.10379746835443,2.0,86,395,395,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2018,363,1,4.848484848484849,2.0,80,363,363,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2019,421,1,5.185273159144893,2.0,78,421,421,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2020,343,1,5.4169096209912535,2.0,65,343,343,0,0,0,0,0
+Ice hockey,4,sweden-shl,observations,regulation,unclassified,2021,434,1,5.202764976958525,2.0,98,434,434,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2015,175,1,5.897142857142857,2.0,27,175,175,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2016,341,1,5.60117302052786,2.0,81,341,341,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2017,357,1,5.450980392156863,2.0,75,357,357,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2018,290,1,5.248275862068965,2.0,48,290,290,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2019,373,1,5.2680965147453085,2.0,73,373,373,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2020,233,1,5.351931330472103,2.0,56,233,233,0,0,0,0,0
+Ice hockey,5,switzerland-national-league-a,observations,regulation,unclassified,2021,439,1,5.65375854214123,2.0,80,439,439,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2015,223,1,4.73542600896861,1.0,50,223,223,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2016,361,1,4.645429362880886,1.0,86,361,361,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2017,451,1,4.902439024390244,2.0,104,451,451,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2018,443,1,5.160270880361174,2.0,114,443,443,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2019,488,1,5.215163934426229,2.0,107,488,488,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2020,339,1,5.256637168141593,2.0,78,339,339,0,0,0,0,0
+Ice hockey,6,finland-liiga,observations,regulation,unclassified,2021,550,1,4.930909090909091,2.0,116,550,550,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2015,176,1,5.0625,2.0,38,176,176,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2016,411,1,5.170316301703163,2.0,92,411,411,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2017,431,1,5.048723897911833,2.0,111,431,431,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2018,372,1,4.938172043010753,2.0,68,372,372,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2019,447,1,5.344519015659955,2.0,87,447,447,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2020,325,1,5.452307692307692,2.0,74,325,325,0,0,0,0,0
+Ice hockey,7,czech-republic-extraliga,observations,regulation,unclassified,2021,489,1,5.245398773006135,2.0,99,489,489,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2015,201,1,5.72636815920398,2.0,34,201,201,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2016,392,1,5.321428571428571,2.0,67,392,392,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2017,426,1,5.582159624413146,2.0,90,426,426,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2018,343,1,5.65597667638484,2.0,68,343,343,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2019,401,1,5.596009975062344,2.0,96,401,401,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2020,158,1,5.360759493670886,2.0,33,158,158,0,0,0,0,0
+Ice hockey,8,germany-del,observations,regulation,unclassified,2021,506,1,5.822134387351778,2.0,115,506,506,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2015,151,1,5.3841059602649,2.0,30,151,151,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2016,214,1,5.616822429906542,2.0,44,214,214,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2017,728,1,5.799450549450549,2.0,153,728,728,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2018,1064,1,5.703007518796992,2.0,254,1064,1064,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2019,1193,1,5.72254819782062,2.0,283,1193,1193,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2020,428,1,5.759345794392523,2.0,93,428,428,0,0,0,0,0
+Ice hockey,9,north-america-ahl,observations,regulation,unclassified,2021,823,1,5.9696233292831105,2.0,170,823,823,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2015,168,1,5.232142857142857,2.0,29,168,168,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2016,299,1,5.511705685618729,2.0,61,299,299,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2017,326,1,5.325153374233129,2.0,65,326,326,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2018,364,1,5.535714285714286,2.0,66,364,364,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2019,376,1,5.242021276595745,2.0,75,376,376,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2020,280,1,5.928571428571429,2.0,58,280,280,0,0,0,0,0
+Ice hockey,11,slovakia-tipsport-liga,observations,regulation,unclassified,2021,363,1,5.669421487603306,2.0,64,363,363,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2015,212,1,4.981132075471698,2.0,51,212,212,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2016,338,1,5.2485207100591715,2.0,65,338,338,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2017,385,1,5.109090909090909,2.0,77,385,385,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2018,370,1,5.048648648648649,2.0,93,370,370,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2019,422,1,5.213270142180095,2.0,94,422,422,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2020,296,1,5.800675675675675,2.0,58,296,296,0,0,0,0,0
+Ice hockey,13,sweden-hockeyallsvenskan,observations,regulation,unclassified,2021,444,1,5.628378378378378,2.0,108,444,444,0,0,0,0,0
+Ice hockey,15,north-america-echl,observations,regulation,unclassified,2019,7,1,4.857142857142857,1.0,3,7,7,0,0,0,0,0
+Ice hockey,15,north-america-echl,observations,regulation,unclassified,2020,5,1,7.2,3.0,0,5,5,0,0,0,0,0
+Ice hockey,15,north-america-echl,observations,regulation,unclassified,2021,116,1,5.974137931034483,1.5,33,116,116,0,0,0,0,0
+Ice hockey,17,QMJHL,reviewed,final,regular,2020,2,1,8.5,2.5,0,0,0,1,0,0,0,0
+Ice hockey,18,WHL,reviewed,final,regular,2020,1,1,7.0,1.0,0,0,0,0,0,0,0,0
+Ice hockey,18,WHL,reviewed,final,regular,2021,1,1,7.0,1.0,0,0,0,0,0,0,0,0
+Ice hockey,19,OHL,reviewed,final,regular,2020,1,1,8.0,4.0,0,0,0,0,0,0,0,0
+Ice hockey,19,OHL,reviewed,final,regular,2021,1,1,9.0,1.0,0,0,0,1,0,0,0,0
+Ice hockey,20,NWHL / PHF,reviewed,final,playoff,2017,1,1,5.0,1.0,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,reviewed,final,playoff,2018,1,1,1.0,1.0,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2016,7,1,5.428571428571429,3.0,0,0,0,7,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2017,9,1,6.555555555555555,2.0,0,0,0,9,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2018,23,1,5.304347826086956,3.0,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2019,51,2,6.607843137254902,3.0,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2020,26,1,6.576923076923077,2.5,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,regular,2021,33,2,5.151515151515151,2.0,0,0,0,0,0,0,0,0
+Ice hockey,20,NWHL / PHF,womens_hockey,final,seeded,2021,5,1,6.0,6.0,0,0,0,0,0,0,0,0
+Rugby league,4,Oceania Cup,oceania,final,tournament,2019,6,1,40.0,19.0,0,0,0,6,0,0,0,0
+Rugby league,10,Elite 1,reviewed,final,playoff,2015,1,1,32.0,8.0,0,0,0,1,0,0,0,0
+Rugby league,10,Elite 1,reviewed,final,playoff,2016,1,1,50.0,2.0,0,0,0,1,0,0,0,0
+Rugby league,10,Elite 1,treize,final,unclassified,2017,15,1,48.86666666666667,8.0,0,0,0,0,0,0,0,0
+Rugby league,10,Elite 1,treize,final,unclassified,2018,110,2,49.054545454545455,10.0,0,0,0,0,0,0,0,0
+Rugby league,10,Elite 1,treize,final,unclassified,2019,100,2,52.27,14.0,0,0,0,0,0,0,0,0
+Rugby league,10,Elite 1,treize,final,unclassified,2020,59,2,51.33898305084746,14.0,0,0,0,0,0,0,0,0
+Rugby league,10,Elite 1,treize,final,unclassified,2021,96,2,50.166666666666664,15.0,0,0,0,0,0,0,0,0
+Rugby league,13,Women's Challenge Cup,reviewed,final,cup,2016,1,1,68.0,56.0,0,0,0,1,0,0,0,0
+Rugby league,13,Women's Challenge Cup,reviewed,final,cup,2017,1,1,66.0,34.0,0,0,0,1,0,0,0,0
+Rugby league,13,Women's Challenge Cup,reviewed,final,cup,2018,1,1,34.0,6.0,0,0,0,1,0,0,0,0
+Rugby league,13,Women's Challenge Cup,reviewed,final,cup,2019,1,1,26.0,6.0,0,0,0,1,0,0,0,0
+Rugby league,13,Women's Challenge Cup,reviewed,final,cup,2021,1,1,40.0,28.0,0,0,0,1,0,0,0,0
+Rugby league,14,NSW Women's Premiership,league_unlimited,final,playoff,2017,6,4,42.666666666666664,9.0,0,0,0,6,0,0,0,0
+Rugby league,14,NSW Women's Premiership,league_unlimited,final,regular,2017,53,8,53.0188679245283,28.0,2,0,0,53,0,0,0,0
+Rugby league,19,Elite 2,treize,final,unclassified,2018,54,1,53.53703703703704,11.5,2,0,0,0,0,0,0,0
+Rugby league,19,Elite 2,treize,final,unclassified,2019,115,2,55.278260869565216,16.0,3,0,0,0,0,0,0,0
+Rugby league,19,Elite 2,treize,final,unclassified,2020,38,2,55.0,17.0,0,0,0,0,0,0,0,0
+Rugby league,19,Elite 2,treize,final,unclassified,2021,37,1,56.189189189189186,18.0,0,0,0,0,0,0,0,0
+Rugby league,19,French Elite 2,reviewed,final,playoff,2015,1,1,35.0,7.0,0,0,0,1,0,0,0,0
+Rugby league,19,French Elite 2,reviewed,final,playoff,2016,1,1,38.0,2.0,0,0,0,1,0,0,0,0
+Rugby league,19,French Elite 2,reviewed,final,playoff,2017,1,1,23.0,3.0,0,0,0,1,0,0,0,0
+Rugby league,20,NZ National Competition,parse_region,final,unknown,2015,1,1,51.0,31.0,0,0,0,1,0,0,0,0
+Rugby league,20,NZ National Competition,parse_region,final,unknown,2016,1,1,52.0,24.0,0,0,0,1,0,0,0,0
+Rugby league,20,NZ National Competition,parse_region,final,unknown,2017,1,1,68.0,60.0,0,0,0,1,0,0,0,0
+Rugby league,20,NZ National Competition,parse_region,final,unknown,2020,1,1,82.0,46.0,0,0,0,1,0,0,0,0
+Rugby league,20,New Zealand National Premiership,reviewed,final,playoff,2018,1,1,71.0,31.0,0,0,0,0,0,0,0,0
+Rugby league,20,New Zealand National Premiership,reviewed,final,playoff,2019,1,1,38.0,18.0,0,0,0,1,0,0,0,0
+Rugby union,9,Top League,top_league,final,all_star,2015,1,1,87.0,9.0,0,1,1,1,1,1,1,0
+Rugby union,9,Top League,top_league,final,all_star,2016,1,1,76.0,28.0,0,1,1,1,1,1,0,0
+Rugby union,9,Top League,top_league,final,cup,2018,24,1,59.375,13.0,0,24,24,24,24,24,24,0
+Rugby union,9,Top League,top_league,final,cup,2019,58,1,53.36206896551724,28.0,0,58,58,58,58,58,58,0
+Rugby union,9,Top League,top_league,final,exhibition,2017,1,1,36.0,12.0,0,1,1,1,1,1,0,0
+Rugby union,9,Top League,top_league,final,playoff,2015,9,1,46.0,18.0,0,9,9,9,9,9,9,0
+Rugby union,9,Top League,top_league,final,playoff,2016,24,1,52.875,11.5,0,23,23,24,24,24,22,0
+Rugby union,9,Top League,top_league,final,playoff,2018,40,2,54.5,8.5,0,39,39,40,40,40,40,0
+Rugby union,9,Top League,top_league,final,playoff,2019,16,1,58.5625,10.0,0,16,16,16,16,16,16,0
+Rugby union,9,Top League,top_league,final,playoff,2021,18,1,57.666666666666664,16.0,0,18,18,18,18,18,16,0
+Rugby union,9,Top League,top_league,final,preseason,2015,39,1,43.92307692307692,10.0,1,39,39,39,39,39,38,0
+Rugby union,9,Top League,top_league,final,promotion,2015,3,1,53.333333333333336,45.0,0,3,3,3,3,3,3,0
+Rugby union,9,Top League,top_league,final,promotion,2016,4,1,39.5,9.0,1,4,4,4,4,4,4,0
+Rugby union,9,Top League,top_league,final,promotion,2017,3,1,51.666666666666664,12.0,0,3,3,3,3,3,0,0
+Rugby union,9,Top League,top_league,final,promotion,2018,7,2,50.57142857142857,10.0,1,7,7,7,7,7,7,0
+Rugby union,9,Top League,top_league,final,regular,2015,72,2,50.72222222222222,17.0,2,71,71,72,72,72,68,0
+Rugby union,9,Top League,top_league,final,regular,2016,104,1,50.5,16.5,1,104,104,104,104,104,94,0
+Rugby union,9,Top League,top_league,final,regular,2017,120,2,48.833333333333336,16.0,1,120,120,120,120,120,110,0
+Rugby union,9,Top League,top_league,final,regular,2018,56,1,53.607142857142854,16.0,2,55,55,56,56,56,55,0
+Rugby union,9,Top League,top_league,final,regular,2020,48,1,56.5,19.5,0,48,48,48,48,48,48,0
+Rugby union,9,Top League,top_league,final,regular,2021,55,1,61.89090909090909,22.0,2,55,55,55,55,55,55,0
+Rugby union,9,Top League,top_league,final,unclassified,2019,1,1,79.0,21.0,0,1,1,1,1,1,0,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2015,155,2,47.645161290322584,10.0,4,0,0,155,0,0,155,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2016,141,2,48.88652482269504,8.0,5,0,0,141,0,0,141,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2017,132,2,52.871212121212125,11.0,5,0,0,132,0,0,125,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2018,114,2,51.76315789473684,9.0,2,0,0,114,0,0,107,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2019,114,2,48.219298245614034,13.0,2,0,0,114,0,0,111,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2020,45,1,47.37777777777778,13.0,0,0,0,45,0,0,44,0
+Rugby union,12,RFU Championship,union_games,final,unclassified,2021,121,2,53.735537190082646,15.0,1,0,0,121,0,0,60,0
+Rugby union,14,SLAR,union_games,final,unclassified,2020,3,1,44.0,16.0,0,0,0,3,0,0,0,0
+Rugby union,14,SLAR,union_games,final,unclassified,2021,32,1,56.96875,18.5,0,0,0,32,0,0,0,0
+Rugby union,16,Premier 15s,union_games,final,unclassified,2017,51,1,47.411764705882355,23.0,1,0,0,0,0,0,0,0
+Rugby union,16,Premier 15s,union_games,final,unclassified,2018,104,2,48.77884615384615,19.5,3,0,0,6,0,0,15,0
+Rugby union,16,Premier 15s,union_games,final,unclassified,2019,28,1,48.964285714285715,18.5,1,0,0,3,0,0,3,0
+Rugby union,16,Premier 15s,union_games,final,unclassified,2020,41,1,45.90243902439025,19.0,0,0,0,41,0,0,41,0
+Rugby union,16,Premier 15s,union_games,final,unclassified,2021,106,2,48.5188679245283,19.0,1,0,0,106,0,0,106,0
+Rugby union,17,Rugby Europe Championship,union_games,final,unclassified,2015,15,1,40.46666666666667,13.0,0,0,0,15,0,0,15,0
+Rugby union,17,Rugby Europe Championship,union_games,final,unclassified,2016,15,1,49.93333333333333,26.0,1,0,0,15,0,0,1,0
+Rugby union,19,Italian Top10,parse_region,final,playoff,2015,4,1,45.75,4.5,0,0,0,4,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,playoff,2016,4,1,32.0,12.5,0,0,0,4,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,playoff,2017,4,1,46.25,15.5,0,0,0,4,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,playoff,2018,4,1,40.5,6.5,0,0,0,4,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,unknown,2015,1,1,21.0,1.0,0,0,0,1,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,unknown,2016,1,1,33.0,7.0,0,0,0,1,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,unknown,2017,1,1,72.0,14.0,0,0,0,1,0,0,0,0
+Rugby union,19,Italian Top10,parse_region,final,unknown,2018,1,1,30.0,8.0,0,0,0,1,0,0,0,0
+Rugby union,19,Italian Top10,reviewed,final,playoff,2019,1,1,43.0,23.0,0,0,0,1,0,0,0,0
+Rugby union,19,Italian Top10,reviewed,final,playoff,2021,1,1,43.0,3.0,0,0,0,0,0,0,0,0
+Rugby union,19,Italian Top10,reviewed,final,regular,2020,1,1,35.0,3.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,playoff,2016,2,1,36.0,10.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,playoff,2017,6,2,46.833333333333336,14.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2015,57,2,45.526315789473685,27.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2016,30,1,41.666666666666664,15.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2017,30,1,52.333333333333336,21.0,0,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2018,50,1,50.18,22.0,2,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2019,68,1,45.86764705882353,15.5,3,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2020,49,1,46.44897959183673,15.0,1,0,0,0,0,0,0,0
+Rugby union,20,Russian Rugby Championship,enisei,final,unclassified,2021,66,2,45.63636363636363,13.5,0,0,0,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2015,287,1,2.4006968641114983,1.0,93,287,287,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2016,556,1,2.5107913669064748,1.0,148,556,556,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2017,571,1,2.5726795096322244,1.0,146,571,571,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2018,521,1,2.5566218809980805,1.0,150,521,521,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2019,555,1,2.684684684684685,1.0,149,555,555,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2020,518,1,2.4054054054054053,1.0,143,518,518,0,0,0,0,0
+Soccer,8,england-championship,observations,regulation,unclassified,2021,578,1,2.413494809688581,1.0,141,578,578,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2015,263,1,2.220532319391635,1.0,71,263,263,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2016,452,1,2.336283185840708,1.0,134,452,452,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2017,405,1,2.3160493827160495,1.0,96,405,405,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2018,365,1,2.2465753424657535,1.0,111,365,365,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2019,328,1,2.274390243902439,1.0,93,328,328,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2020,85,1,2.3176470588235296,1.0,28,85,85,0,0,0,0,0
+Soccer,12,argentina-liga-profesional-de-futbol,observations,regulation,unclassified,2021,324,1,2.450617283950617,1.0,96,324,324,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2015,48,1,2.7291666666666665,1.0,10,48,48,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2016,62,1,3.0483870967741935,1.0,19,62,62,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2017,14,1,2.5,1.0,4,14,14,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2018,30,1,2.8,1.0,7,30,30,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2019,30,1,3.1,2.0,3,30,30,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2020,26,1,2.9615384615384617,1.0,7,26,26,0,0,0,0,0
+Soccer,15,north-central-america-concacaf-champions-cup,observations,regulation,unclassified,2021,29,1,2.7241379310344827,1.0,6,29,29,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2015,186,1,2.7795698924731185,1.0,48,186,186,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2016,309,1,2.621359223300971,1.0,70,309,309,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2017,306,1,2.5915032679738563,1.0,73,306,306,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2018,288,1,2.673611111111111,1.0,66,288,288,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2019,310,1,2.5935483870967744,1.0,74,310,310,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2020,306,1,2.8300653594771243,1.0,68,306,306,0,0,0,0,0
+Soccer,17,japan-j1-league,observations,regulation,unclassified,2021,379,1,2.4195250659630605,1.0,94,379,379,0,0,0,0,0
+Tennis,14,atp-next-gen-finals,observations,sets,unclassified,2017,15,1,4.066666666666666,2.0,0,15,15,0,0,0,0,0
+Tennis,14,atp-next-gen-finals,observations,sets,unclassified,2019,15,1,3.6666666666666665,2.0,0,15,15,0,0,0,0,0
+Tennis,14,atp-next-gen-finals,observations,sets,unclassified,2021,15,1,3.7333333333333334,2.0,0,15,15,0,0,0,0,0
+Tennis,15,wta-125-angers-france,observations,sets,unclassified,2021,29,1,2.2413793103448274,2.0,0,29,29,0,0,0,0,0
+Tennis,15,wta-125-bastad-sweden,observations,sets,unclassified,2019,31,1,2.3870967741935485,2.0,0,31,31,0,0,0,0,0
+Tennis,15,wta-125-bastad-sweden,observations,sets,unclassified,2021,30,1,2.2,2.0,0,30,30,0,0,0,0,0
+Tennis,15,wta-125-bol-croatia,observations,sets,unclassified,2016,30,1,2.2666666666666666,2.0,0,30,30,0,0,0,0,0
+Tennis,15,wta-125-bol-croatia,observations,sets,unclassified,2017,32,1,2.1875,2.0,0,32,32,0,0,0,0,0
+Tennis,15,wta-125-bol-croatia,observations,sets,unclassified,2018,27,1,2.3703703703703702,2.0,0,27,27,0,0,0,0,0
+Tennis,15,wta-125-bol-croatia,observations,sets,unclassified,2019,31,1,2.161290322580645,2.0,0,31,31,0,0,0,0,0
+Tennis,15,wta-125-bol-croatia,observations,sets,unclassified,2021,29,1,2.413793103448276,2.0,0,29,29,0,0,0,0,0
+Tennis,15,wta-125-bucharest,observations,sets,unclassified,2015,57,1,2.3333333333333335,2.0,0,57,57,0,0,0,0,0
+Tennis,15,wta-125-bucharest,observations,sets,unclassified,2016,57,1,2.3508771929824563,2.0,0,57,57,0,0,0,0,0
+Tennis,15,wta-125-bucharest,observations,sets,unclassified,2017,58,1,2.3448275862068964,2.0,0,58,58,0,0,0,0,0
+Tennis,15,wta-125-bucharest,observations,sets,unclassified,2018,53,1,2.2830188679245285,2.0,0,53,53,0,0,0,0,0
+Tennis,15,wta-125-bucharest,observations,sets,unclassified,2019,52,1,2.3461538461538463,2.0,0,52,52,0,0,0,0,0
+Tennis,15,wta-125-buenos-aires-argentina,observations,sets,unclassified,2021,30,1,2.3333333333333335,2.0,0,30,30,0,0,0,0,0
+Tennis,15,wta-125-chicago-usa,observations,sets,unclassified,2018,46,1,2.369565217391304,2.0,0,46,46,0,0,0,0,0
+Tennis,15,wta-125-chicago-usa,observations,sets,unclassified,2021,24,1,2.5,1.5,0,24,24,0,0,0,0,0
+Tennis,15,wta-125-dalian-china,observations,sets,unclassified,2015,34,1,2.235294117647059,2.0,0,34,34,0,0,0,0,0
+Tennis,15,wta-125-dalian-china,observations,sets,unclassified,2016,40,1,2.375,2.0,0,40,40,0,0,0,0,0
+Tennis,15,wta-125-dalian-china,observations,sets,unclassified,2017,38,1,2.289473684210526,2.0,0,38,38,0,0,0,0,0
+Tennis,15,wta-125-guadalajara-mexico,observations,sets,unclassified,2019,39,1,2.3333333333333335,2.0,0,39,39,0,0,0,0,0
+Tennis,15,wta-125-indian-wells-usa,observations,sets,unclassified,2018,47,1,2.2127659574468086,2.0,0,47,47,0,0,0,0,0
+Tennis,15,wta-125-indian-wells-usa,observations,sets,unclassified,2019,49,1,2.3877551020408165,2.0,0,49,49,0,0,0,0,0
+Tennis,15,wta-125-indian-wells-usa,observations,sets,unclassified,2020,47,1,2.4468085106382977,2.0,0,47,47,0,0,0,0,0
+Tennis,15,wta-125-midland-usa,observations,sets,unclassified,2021,29,1,2.413793103448276,2.0,0,29,29,0,0,0,0,0
+Tennis,15,wta-125-mumbai-india,observations,sets,unclassified,2017,40,1,2.175,2.0,0,40,40,0,0,0,0,0
+Tennis,15,wta-125-mumbai-india,observations,sets,unclassified,2018,24,1,2.3333333333333335,2.0,0,24,24,0,0,0,0,0
+Tennis,15,wta-125-newport-beach-usa,observations,sets,unclassified,2018,48,1,2.3541666666666665,2.0,0,48,48,0,0,0,0,0
+Tennis,15,wta-125-newport-beach-usa,observations,sets,unclassified,2019,48,1,2.25,2.0,0,48,48,0,0,0,0,0
+Tennis,15,wta-125-newport-beach-usa,observations,sets,unclassified,2020,44,1,2.3636363636363638,2.0,0,44,44,0,0,0,0,0
+Tennis,15,wta-125-prague-czech-republic,observations,sets,unclassified,2020,124,1,2.282258064516129,2.0,0,124,124,0,0,0,0,0
+Tennis,15,wta-125-saint-malo-france,observations,sets,unclassified,2021,29,1,2.586206896551724,1.0,0,29,29,0,0,0,0,0
+Tennis,15,wta-125-taipei-chinese-taipei,observations,sets,unclassified,2015,34,1,2.235294117647059,2.0,0,34,34,0,0,0,0,0
+Tennis,15,wta-125-taipei-chinese-taipei,observations,sets,unclassified,2016,34,1,2.235294117647059,2.0,0,34,34,0,0,0,0,0
+Tennis,15,wta-125-taipei-chinese-taipei,observations,sets,unclassified,2017,39,1,2.358974358974359,2.0,0,39,39,0,0,0,0,0
+Tennis,15,wta-125-taipei-chinese-taipei,observations,sets,unclassified,2019,39,1,2.358974358974359,2.0,0,39,39,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2016,61,1,2.4262295081967213,2.0,0,61,61,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2017,62,1,2.2903225806451615,2.0,0,62,62,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2018,59,1,2.406779661016949,2.0,0,59,59,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2019,61,1,2.442622950819672,2.0,0,61,61,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2020,61,1,2.3934426229508197,2.0,0,61,61,0,0,0,0,0
+Tennis,16,atp-australian-open-men-doubles,observations,sets,unclassified,2021,61,1,2.2950819672131146,2.0,0,61,61,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2015,7,1,2.4285714285714284,2.0,0,7,7,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2016,62,1,2.2903225806451615,2.0,0,62,62,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2017,59,1,2.5084745762711864,1.0,0,59,59,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2018,63,1,2.3015873015873014,2.0,0,63,63,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2019,60,1,2.4166666666666665,2.0,0,60,60,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2020,62,1,2.4838709677419355,2.0,0,62,62,0,0,0,0,0
+Tennis,16,atp-roland-garros-men-doubles,observations,sets,unclassified,2021,59,1,2.389830508474576,2.0,0,59,59,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2015,52,1,2.3653846153846154,2.0,0,52,52,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2016,60,1,2.4,2.0,0,60,60,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2017,60,1,2.283333333333333,2.0,0,60,60,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2018,62,1,2.3548387096774195,2.0,0,62,62,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2019,60,1,2.3666666666666667,2.0,0,60,60,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2020,31,1,2.3548387096774195,2.0,0,31,31,0,0,0,0,0
+Tennis,16,atp-us-open-men-doubles,observations,sets,unclassified,2021,53,1,2.3962264150943398,2.0,0,53,53,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2015,71,1,3.591549295774648,2.0,0,71,71,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2016,72,1,2.7777777777777777,2.0,0,72,72,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2017,71,1,3.6901408450704225,2.0,0,71,71,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2018,70,1,3.5714285714285716,2.0,0,70,70,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2019,60,1,3.716666666666667,2.0,0,60,60,0,0,0,0,0
+Tennis,16,atp-wimbledon-men-doubles,observations,sets,unclassified,2021,55,1,2.727272727272727,2.0,0,55,55,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2016,60,1,2.3,2.0,0,60,60,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2017,62,1,2.306451612903226,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2018,59,1,2.288135593220339,2.0,0,59,59,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2019,62,1,2.274193548387097,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2020,60,1,2.3,2.0,0,60,60,0,0,0,0,0
+Tennis,16,wta-australian-open-women-doubles,observations,sets,unclassified,2021,57,1,2.456140350877193,2.0,0,57,57,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2015,10,1,2.5,1.5,0,10,10,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2016,62,1,2.306451612903226,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2017,59,1,2.3389830508474576,2.0,0,59,59,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2018,62,1,2.403225806451613,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2019,59,1,2.389830508474576,2.0,0,59,59,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2020,62,1,2.3548387096774195,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-roland-garros-women-doubles,observations,sets,unclassified,2021,58,1,2.310344827586207,2.0,0,58,58,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2015,53,1,2.358490566037736,2.0,0,53,53,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2016,61,1,2.3442622950819674,2.0,0,61,61,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2017,62,1,2.274193548387097,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2018,62,1,2.2903225806451615,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2019,61,1,2.3442622950819674,2.0,0,61,61,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2020,29,1,2.3448275862068964,2.0,0,29,29,0,0,0,0,0
+Tennis,16,wta-us-open-women-doubles,observations,sets,unclassified,2021,60,1,2.283333333333333,2.0,0,60,60,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2015,74,1,2.310810810810811,2.0,0,74,74,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2016,73,1,2.3424657534246576,2.0,0,73,73,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2017,73,1,2.3972602739726026,2.0,0,73,73,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2018,62,1,2.306451612903226,2.0,0,62,62,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2019,60,1,2.3666666666666667,2.0,0,60,60,0,0,0,0,0
+Tennis,16,wta-wimbledon-women-doubles,observations,sets,unclassified,2021,59,1,2.288135593220339,2.0,0,59,59,0,0,0,0,0
+Tennis,17,"Al Habtoor Tennis Challenge Dubai , United Arab Emirates Hard W100+H Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Ando Securities Open Tokyo , Japan Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Ando Securities Open Tokyo , Japan Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,17,"Empire Slovak Open Trnava , Slovakia Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,17,"Empire Slovak Open Trnava , Slovakia Clay W100 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Engie Open de Biarritz Biarritz , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Engie Open de Biarritz Biarritz , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,17,"Engie Open de Cagnes-sur-Mer Alpes-Maritimes Cagnes-sur-Mer , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Internationaux Féminins de la Vienne Poitiers , France Hard (indoor) $100,000 Singles – Doubles",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Internationaux Féminins de la Vienne Poitiers , France Hard (indoor) $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Lorraine Open 88 Contrexéville , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,17,"Lorraine Open 88 Contrexéville , France Clay $100,000 Singles – Doubles",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"President's Cup Astana , Kazakhstan Hard $100,000+H Singles – Doubles",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,17,"Vancouver Open Vancouver , Canada Hard $100,000 Singles – Doubles",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,17,w100-cairo-1,umpiry,sets,main_draw,2020,31,1,2.3548387096774195,2.0,0,31,31,0,0,0,0,0
+Tennis,17,w100-charleston,reviewed,sets,main_draw,2021,1,1,2.0,2.0,0,1,1,1,0,0,0,0
+Tennis,17,w100-nicholasville-1,umpiry,sets,main_draw,2020,30,1,2.3,2.0,0,30,30,0,0,0,0,0
+Tennis,18,"Bella Cup Toruń , Poland Clay W60+H Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Boyd Tinsley Women's Clay Court Classic Charlottesville , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Burnie International Burnie , Australia Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2020,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Bursa Cup Bursa , Turkey Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Central Coast Pro Tennis Open Templeton , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Challenger de Saguenay Saguenay , Canada Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Engie Open Andrézieux-Bouthéon 42 Andrézieux-Bouthéon , France Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Engie Open de Seine-et-Marne Croissy-Beaubourg , France Hard (indoor) $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Fukuoka International Women's Cup Fukuoka , Japan Carpet W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Hardee's Pro Classic Dothan , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Henderson Tennis Open Las Vegas , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Koser Jewelers Tennis Challenge Landisville , United States Hard W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"LTP Charleston Pro Tennis Charleston , United States Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Mençuna Cup Artvin , Turkey Hard $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"Montreux Ladies Open Montreux , Switzerland Clay W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Nana Trophy Tunis , Tunisia Clay $60,000 Singles – Doubles",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Open Andrézieux-Bouthéon 42 Andrézieux-Bouthéon , France Hard (indoor) W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2020,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,"Open Nantes Atlantique Nantes , France Hard (indoor) W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,18,"WSG Open Warsaw , Poland Clay W60 Singles Draw – Doubles Draw",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,18,w60-andrezieux,reviewed,sets,main_draw,2021,1,1,3.0,1.0,0,1,1,1,0,0,0,0
+Tennis,19,"Australia F1 Futures Renmark , Australia Grass $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F3 Futures Mornington , Australia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F4 Futures Alice Springs , Australia Hard $25,000+H Singles and doubles draws Archived 2017-09-04 at the Wayback Machine",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F4 Futures Mornington, Australia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F5 Futures Alice Springs , Australia Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F6 Futures Brisbane , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F6 Futures Darwin , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F7 Futures Brisbane , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F7 Futures Cairns , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F7 Futures Toowoomba , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F8 Futures Cairns , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F8 Futures Toowoomba , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Australia F9 Futures Wollongong , Australia Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F1 Futures Gatineau , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F2 Futures Sherbrooke , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F2 Futures Sherbrooke , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F3 Futures Richmond , Canada Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F5 Futures Saskatoon , Canada Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F6 Futures Calgary , Canada Hard $25,000 Singles and doubles draws Archived 2016-09-06 at the Wayback Machine",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Canada F6 Futures Niagara , Canada Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"China F4 Futures Luzhou , China Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"China F8 Futures Lu'an , China, P.R. Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F15 Futures Troyes , France Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F16 Futures Bagnères-de-Bigorre , France Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F17 Futures Mulhouse , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F18 Futures Mulhouse , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F19 Futures Plaisir , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F20 Futures Nevers , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F21 Futures Nevers , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F21 Futures Saint-Dizier , France Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"France F22 Futures Rodez , France Hard (indoor) $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Germany F10 Futures Essen , Germany Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Germany F3 Futures Nußloch , Germany Carpet $25,000 Singles and doubles draw",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Germany F3 Futures Nußloch , Germany Carpet $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F10 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F22 Futures Cornaiano , Italy Clay $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F24 Futures Cornaiano , Italy Clay $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F26 Futures Trieste , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F27 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F28 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F29 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F32 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F5 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F6 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F7 Futures Pula , Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Italy F9 Futures Pula, Italy Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Kazakhstan F1 Futures Aktobe , Kazakhstan Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Kazakhstan F1 Futures Aktobe , Kazakhstan Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Kazakhstan F2 Futures Aktobe , Kazakhstan Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Kazakhstan F2 Futures Aktobe, Kazakhstan Hard (indoor) $25,000 Singles and doubles draw",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Poland F6 Futures Poznań , Poland Clay $25,000 Singles and doubles draws Archived 2017-09-15 at the Wayback Machine",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Portugal F11 Futures Oliveira de Azeméis , Portugal Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Portugal F18 Futures Oliveira de Azeméis , Portugal Hard $25,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Shrewsbury , United Kingdom Hard (indoor) M25 Singles and Doubles Draws",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Spain F10 Futures Madrid , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Spain F25 Futures San Sebastián , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Spain F28 Futures Madrid , Spain Clay (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"Spain F9 Futures Madrid , Spain Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Sweden F4 Futures Stockholm , Sweden Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Sweden F5 Futures Falun , Sweden Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Switzerland F1 Futures Oberentfelden , Switzerland Carpet $25,000 Singles and doubles draw",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Switzerland F1 Futures Oberentfelden , Switzerland Carpet $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Switzerland F3 Futures Sion , Switzerland Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Switzerland F5 Futures Schlieren , Switzerland Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"Tunisia F29 Futures La Marsa , Tunisia Clay $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F1 Futures Los Angeles, United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F12 Futures Memphis , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F2 Futures Long Beach , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F22 Futures Edwardsville , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F23 Futures Boston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F26 Futures Decatur , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F27 Futures Champaign , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F27 Futures Houston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F31 Futures Houston , United States Hard $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,19,"USA F39 Futures Waco , United States Hard (indoor) $25,000 Singles and doubles draws",matched_itf_final,sets,final,2016,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,19,m25-los-angeles-1,umpiry,sets,main_draw,2020,30,1,2.4,2.0,0,30,30,0,0,0,0,0
+Tennis,19,m25-rancho-santa-fe-1,umpiry,sets,main_draw,2020,30,1,2.2333333333333334,2.0,0,30,30,0,0,0,0,0
+Tennis,19,m25-villena-1,umpiry,sets,main_draw,2021,30,1,2.3666666666666667,2.0,0,30,30,0,0,0,0,0
+Tennis,20,"Anning, China Clay M15 Singles and doubles draws",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Australia F10 Futures [ 68 ] Wollongong , Australia Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Australia F11 Futures [ 81 ] Wollongong , Australia Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Australia F6 Futures [ 194 ] Alice Springs , Australia Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Australia F7 Futures [ 1 ] Cairns , Australia Clay $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Australia F8 Futures [ 15 ] Toowoomba , Australia Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Austria F6 Futures Innsbruck , Austria Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Belarus F2 Futures [ 91 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Belarus F3 Futures [ 16 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Belarus F4 Futures [ 32 ] Minsk , Belarus Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Belgium F6 Futures Brussels , Belgium Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Belgium F9 Futures Huy , Belgium Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Brazil F6 Futures Curitiba , Brazil Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Canada F10 Futures [ 166 ] Toronto , Canada Clay $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Canada F8 Futures [ 130 ] Calgary , Canada Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F10 Futures [ 14 ] Xi'an , China Hard $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F11 Futures [ 27 ] Xi'an , China Hard $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F12 Futures Anning , China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F13 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F14 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"China F3 Futures Anning, China Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Czech Republic F7 Futures Liberec , Czech Republic Carpet (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Czech Republic F8 Futures [ 108 ] Opava , Czech Republic Carpet $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Dominican Republic F3 Futures [ 133 ] Santo Domingo Este , Dominican Republic Hard $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F1 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F10 Futures Sharm El Sheikh Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F11 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F12 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F13 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F15 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F18 Futures Cairo , Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F19 Futures Cairo, Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F2 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F20 Futures Cairo, Egypt Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F21 Futures Sharm El Sheikh , Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F22 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F23 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F24 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F3 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draw",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F6 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F7 Futures Sharm El Sheikh, Eypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F8 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Egypt F9 Futures Sharm El Sheikh, Egypt Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Finland F1 Futures Kaarina , Finland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Finland F2 Futures Hyvinkää , Finland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F1 Futures Bagnoles-de-l'Orne , France Hard $15,000+H Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F17 Futures [ 148 ] Bagnères-de-Bigorre , France Hard $15,000+H",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F18 Futures Plaisir , France Hard (indoor) $15,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F18 Futures [ 167 ] Mulhouse , France Hard (indoor) $15,000+H",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F19 Futures Sarreguemines , France Carpet (indoor) $15,000+H Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F19 Futures [ 182 ] Plaisir , France Hard (indoor) $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F2 Futures Bressuire , France Hard $15,000+H Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F21 Futures [ 2 ] Nevers , France Clay $15,000+H",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F23 Futures [ 33 ] Rodez , France Hard $15,000+H",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F3 Futures Veigy-Foncenex , France Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"France F7 Futures Villers-lès-Nancy , France Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Germany F1 Futures Schwieberdingen , Germany Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Germany F11 Futures Trier , Germany Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Germany F13 Futures Überlingen , Germany Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Germany F2 Futures Kaarst , Germany Carpet $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Great Britain F1 Futures Glasgow , Great Britain Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Great Britain F6 Futures Barnstaple , United Kingdom Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Greece F1 Futures Heraklion , Greece Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Greece F2 Futures Heraklion, Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Greece F4 Futures Heraklion , Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Greece F5 Futures Heraklion , Greece Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Hong Kong F6 Futures Hong Kong, China Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Indonesia F1 Futures Jakarta , Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Indonesia F2 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Indonesia F3 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Indonesia F5 Futures Jakarta , Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Indonesia F6 Futures Jakarta, Indonesia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Israel F1 Futures Ramat HaSharon , Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Israel F2 Futures Ramat HaSharon, Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Israel F3 Futures Tel Aviv , Israel Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F11 Futures Pula, Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F20 Futures [ 45 ] Pontedera , Italy Clay $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F21 Futures [ 59 ] Bolzano , Italy Clay $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F24 Futures Cuneo , Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F25 Futures Piombino , Italy Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F3 Futures Basiglio , Italy Hard (indoor) $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Italy F8 Futures Pula, Italy Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Japan F1 Futures Nishitama , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Japan F2 Futures Nishitōkyō , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Japan F5 Futures Kashiwa , Japan Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Maldonado , Uruguay Clay M15 Singles and Doubles Draws",matched_itf_final,sets,final,2019,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Manacor, Spain Clay M15 Singles and doubles draws",matched_itf_final,sets,final,2019,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Manacor, Spain Hard M15 Singles and Doubles Draws",matched_itf_final,sets,final,2020,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Netherlands F5 Futures Rotterdam , Netherlands Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Netherlands F6 Futures [ 115 ] Rotterdam , Netherlands Clay $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Peru F2 Futures Lima , Peru Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Poland F6 Futures Koszalin , Poland Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F13 Futures Caldas da Rainha , Portugal Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F14 Futures Sintra , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F15 Futures Sintra, Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F17 Futures Setúbal , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F19 Futures Idanha-a-Nova , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F20 Futures Idanha-a-Nova, Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F4 Futures Lisbon , Portugal Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Portugal F6 Futures Porto , Portugal Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Qatar F1 Futures Doha , Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Qatar F2 Futures Doha, Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Qatar F3 Futures Doha, Qatar Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Romania F10 Futures Curtea de Argeș , Romania Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Romania F12 Futures Brașov , Romania Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Russia F4 Futures Kazan , Russia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Russia F4 Futures [ 159 ] Kazan , Russia Clay $15,000",matched_itf_final,sets,final,2015,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Serbia F5 Futures Zlatibor , Serbia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Spain F3 Futures Paguera, Spain Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Sweden F5 Futures [ 196 ] Danderyd , Sweden Hard (indoor) $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F1 Futures Nonthaburi , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F2 Futures Nonthaburi, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F3 Futures Nonthaburi, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F4 Futures Hua Hin , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F5 Futures Hua Hin , Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Thailand F6 Futures Hua Hin, Thailand Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F1 Futures Hammamet , Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F10 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F11 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F13 Futures Hammamet , Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F14 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F15 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F16 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F17 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F3 Futures Hammamet, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F31 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F32 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F34 Futures Monastir , Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F35 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F36 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F37 Futures Monastir, Tunisia Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F5 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F7 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Tunisia F8 Futures Hammamet, Tunisia Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F1 Futures Antalya , Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F10 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F11 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F12 Futures Antalya , Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F13 Futures Antalya , Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F15 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F16 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F17 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F29 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F32 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F4 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F5 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F6 Futures Antalya, Turkey Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"Turkey F9 Futures Antalya, Turkey Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F25 Futures Laguna Niguel , United States Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F26 Futures Fountain Valley , United States Hard $15,000 Singles and doubles draws",matched_itf_final,sets,final,2018,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F3 Futures Plantation , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F34 Futures [ 96 ] Waco , USA Hard $15,000",matched_itf_final,sets,final,2015,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F4 Futures Sunrise , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,2.0,2.0,0,1,1,0,0,0,0,0
+Tennis,20,"USA F6 Futures Palm Coast , United States Clay $15,000 Singles and doubles draws",matched_itf_final,sets,final,2017,1,1,3.0,1.0,0,1,1,0,0,0,0,0
+Tennis,20,itf-men-itf-m15-manacor-men,observations,sets,unclassified,2019,19,1,2.3684210526315788,2.0,0,19,19,0,0,0,0,0
+Tennis,20,itf-men-itf-m15-manacor-men,observations,sets,unclassified,2020,30,1,2.2666666666666666,2.0,0,30,30,0,0,0,0,0
+Tennis,20,m15-manacor,reviewed,sets,main_draw,2021,1,1,2.0,2.0,0,1,1,1,0,0,0,0

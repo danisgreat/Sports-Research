@@ -1,0 +1,105 @@
+url,sha256,records,error
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/uefa.cl.json,41d4dbfe60289e95510d77ca66fd7d9705f894eec38d9e58caa4580997ff047b,29,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json,2f24151bffd3d377810f3d2e85ead0f1b3dfef00153c6ea31f5e9ced63281a4d,190,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/es.1.json,f119fad44a4e1452a6725a2195e3ad8e6fc1b4c14c1882761af8ffebee7e5de7,221,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/it.1.json,3c9a4b2deec8206115e2ba6289705400157c9d47a287eab7ead6f773136f9a87,220,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/de.1.json,40754d0d77f251a17c47d27095499d83fc3c00904fb1ee5a8b6e82cb1f85870e,153,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json,b591f6135128249d81c950ccdb5f0d6d6662b63f9b9a8161afff328d3888a6d1,191,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.2.json,e99ea33060de1194095f1f0f4b115013aa8820f59bcfb94296b07d39c0a6ffef,264,
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/nl.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/pt.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/mx.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/sco.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/tr.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/uefa.cl.json,16fc9b06c3cc4ef34b4b387616d06dfaa935bfc3679f2f1191ae957dde58935a,125,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/en.1.json,4d8ab70f5d2c29231320be7404310bc1b0fbc6e6be0284e5ee667f581406fead,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/es.1.json,a5ded1e65f1e1a3f8fed6617c3287bac91a0855386b12fb236890ab624dec98e,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/it.1.json,641ac43494b76fd2f59845cac3f41c279441ced1e167bfec8fa9691b9a275fa7,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/de.1.json,dc8d2581ecbdd0752dfb50695c50ff29290e0442f07bf6b46d0d8ad07ac8e843,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/fr.1.json,6b1ffc6d4de265e57b2f6455e4e502e9bef70d7da407c137ba15dc5a49d44de2,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/en.2.json,1f6ceb12cbbf3b4d049ddf83e721ccd78ad90ba3843fc723143eb4af4975dfb9,552,
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/nl.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/pt.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/mx.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/sco.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/tr.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/uefa.cl.json,07b573059d5523b9bf11953bc8520dcf051bf3adadf682abbaf7537ee7b51293,125,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/en.1.json,9c8cdb27355678ab81aacbbabc34a08d00b399aacc28ef4b733da4954a344f17,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/es.1.json,e53da5e69849dc41fb5b192f882fe7bc0bc9710aa30f647e2b5b5faea24fbd75,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/it.1.json,39eb5e084d421af553b77fd14756fe54bf30c18cdb3ce1c77fd5941344e128c3,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/de.1.json,56a0d2f20e5050b6eeb0b40f2b32d93f6fe1bda0d52373121b90b6c812a95d4b,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/fr.1.json,adc7a228339a57392640851d002b993cd206e3036e771565b9fa90abf5352eda,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/en.2.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/nl.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/pt.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/mx.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/sco.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/tr.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/uefa.cl.json,e3fe437248d84c71a4b7ff4e09d4e9d41821cc5c26df7f9c8242474970164771,125,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/en.1.json,b635f2442a94aa91d85f282fc5e8f7f5dc4f0d04e3e30c4472102f5708d7548c,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/es.1.json,6814524c6867e6811f112d8c85e9f01d8ab3b9f26ee01d1c11297a98ff629473,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/it.1.json,195b61ec457e597ca149fca429459cb22f803ff400db1c5d63fffa8cff21695e,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/de.1.json,bfa1276bef6a5574f504f622a3d41833f65eee00de2c7591dfd375a457dbd311,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/fr.1.json,a7fc528ef12098acd01c5bc5b16df78a17806771e7850a0b23bd12f722e0898e,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/en.2.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/nl.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/pt.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/mx.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/sco.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/tr.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/uefa.cl.json,b1d18bcd2bfe79c8d094a29b016a8aa014e163b9373c5ca6f824ec4b91a12ca6,125,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/en.1.json,e2224d86f0605a5a1b5b019c845cdecb13aca1d88035686d4159b875250d4730,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/es.1.json,7b10a3922e9ba8a9d85d2828e07438a02d0ea5f675be6a14406921e91f605716,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/it.1.json,b8efba80e794bd3ce5805bf802ac98e0ca9938545e6800b5a8844529b43060d3,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/de.1.json,82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/fr.1.json,5add69e52b80732444cf8243a64dcf831e5ea267ee588d0b6996275a70eedd14,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/en.2.json,7a7c2243c4a40ea428598930142f62eff7fa140f69f2cf6b0caf73cb190e7f5b,552,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/nl.1.json,eaaaaeb9b37ce13b40e75997f25d029129e7b5f1844ee888f5c784f0233a7ceb,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/pt.1.json,d50e074303cdbd9f8c68e15a1472e0caa07227660ead18de03e8548d9dd742d3,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/mx.1.json,c2ca525e631c5fef698c3f392857cf55c3c97b1a1fc6fa510010d9179c36e798,334,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/ar.1.json,121a0080ee29c60b4c0ea234a6f78b38ffef6d4611078f56ca688f959bf4960b,325,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/sco.1.json,98a6e19402b3aa8ced4bae86fb10b6de5362618de834450022c0db7845877b29,198,
+https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/tr.1.json,407a582676db6d428d386e9c8c111c28fb20f3680fd257f55262cb3da6b317db,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/uefa.cl.json,a215e1f722bf32fab0d8c6470bd1e92559362418ac40572365201d61951c127a,119,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/en.1.json,9e1695f85ce5553f762e809dea357ec0a95838939be89569060a83c4e98a302d,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/es.1.json,8ade2e46a80a646159af590cb6bcca6a3739a6eebc168a4902aabeb0d1ce6c0d,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/it.1.json,cb3a8dfd4152a0d1dfa0638b25623a963fda47a35910ecb114517d2e20c4a8e2,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/de.1.json,76c7f65ef443681515b081e325a38cf0e8b6953b665bbcac20fdf328248e7206,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/fr.1.json,0c42a7b9ab70c7bd7003bcc7085f3896c95e19965941be2d04976e7bba440205,279,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/en.2.json,9f492b1689a636edce9012794540ff74e8ce26a22aa0a94e36a5b2499ce71852,552,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/nl.1.json,8fc6cd7b1059d56ff0957efceb11a881690106cd7b31604ce746c40ae0d4fba3,232,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/pt.1.json,5675c42696c1959e5b3772fee7c0b0637be3ca615ac2537e4410e28d40854557,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/mx.1.json,44a84459294d7c675142079ed762e138e9f7d20c3d74a5f9b9be0fcb6ee0dc86,275,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/ar.1.json,f535aa39e3ddbe2769bba2161d83ce7bd73f86a38b41fc6a58afc71ffbc76a48,276,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/sco.1.json,cdae163de9222307f2f31556227ef3671700f538f4877f2cba98b07391be7d03,179,
+https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/tr.1.json,c3a614f624716930f46df0f32b535c2de0576a3c6dca8e0c9b817097aadf641e,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/uefa.cl.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/en.1.json,21ddf26b48469da530c51ccc4857bf1a534bda3aed08766b55185efb142e9a20,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/es.1.json,817a41df564a1790147e97fc417922f6e9354b142b2baf6d376d809da2bd24b6,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/it.1.json,0e00abb3f9d03675c4bdde14b3bde34fed5713727282f82ed095b49e60fbcfea,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/de.1.json,74a709c3f800064f26c4d44ec92af9bcd32c6b94ec00ace7cc5b684e8c3c8e74,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/fr.1.json,27eceef1ea5b9b3b601074c3bfbb6a80f7e969d73d513f9dba104b688003c4e2,380,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/en.2.json,2983c041734c8c67ba9a5e9051bae8b6722ec7a3c8bba18a10fc3d74d386a577,552,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/nl.1.json,714f85624e40ee5f635841be5647d073d033807b38aa2aff5ece04d2d3b2a39a,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/pt.1.json,e80d030359a89f503cda349ae1716ca780b0510adaecf13c0e82d9a8440d9821,306,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/mx.1.json,ea450c56605f11966d8e776b77f28b7ab8f24ebb4213cbf4afccd48743667a04,342,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/sco.1.json,07912d6240d3036f2ca08133b2da1e90a606888a06e5ff381ac6bf89218d2fb4,198,
+https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/tr.1.json,d866888f862353a6858321c03159f9b84e880608c716cf8a29700acad1804ec9,420,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/uefa.cl.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/en.1.json,fbdfd426fa18fa2f8630b77de87c082734da495ac4668d6d72f29f76b73b9564,183,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/es.1.json,7beb67dd49d7132bf9f7baea540342439b97ed4a7b21ffb90d3231a402c54d02,182,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/it.1.json,a3e94b23cac768e4191e99312f4d48471c4000c5c2fe766b0325cee935754061,189,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/de.1.json,f1b9901cffb6b073f389e730213b5f8efe6a9a73b2f86058794f2d0f1dcc54dc,153,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/fr.1.json,8abb493061d32faaf413c403b440c043723d9743a9e69d6472bf5410e2d4e039,188,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/en.2.json,3c62d852dcc78649744d06902b2681cfea20cb93d79ea00958f47f566bbaf3b9,281,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/nl.1.json,6918998992aae77f498a1f39622f17032dde29649f0827822b9017699ee8212a,162,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/pt.1.json,053899d21effad8bc15aa74852631324276819673ad29ea9c3ed74ac02af2a51,141,
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/mx.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/ar.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/sco.1.json,,0,HTTP Error 404: Not Found
+https://raw.githubusercontent.com/openfootball/football.json/master/2021-22/tr.1.json,,0,HTTP Error 404: Not Found

@@ -1,0 +1,21 @@
+date,phase,home,away,points_a,points_b,mvp,reference,score_a_x,score_a_y,score_b_x,score_b_y,game_id_x,game_id_y,action,date_source,prior_order_reversed
+2015-02-13,rising_stars,USA,World,112,121,Andrew Wiggins,https://www.nba.com/news/history-nba-rising-stars-challenge,,,,,,,added,https://www.houstonchronicle.com/sports/rockets/article/NBA-All-Star-Weekend-report-Wiggins-World-win-6080889.php,False
+2015-02-15,all_star,Eastern Conf All-Stars,Western Conf All-Stars,158,163,Russell Westbrook,https://www.nba.com/news/history-nba-all-star-game,,158.0,,163.0,,400606285.0,reconciled,,False
+2016-02-12,rising_stars,USA,World,157,154,Zach LaVine,https://www.nba.com/news/history-nba-rising-stars-challenge,,,,,,,added,https://hoopshabit.com/2016/02/12/2016-nba-all-star-rising-stars-challenge-recap/,False
+2016-02-14,all_star,Eastern Conf All-Stars,Western Conf All-Stars,173,196,Russell Westbrook,https://www.nba.com/news/history-nba-all-star-game,,173.0,,196.0,,400829482.0,reconciled,,False
+2017-02-17,rising_stars,USA,World,141,150,Jamal Murray,https://www.nba.com/news/history-nba-rising-stars-challenge,,,,,,,added,https://www.nba.com/game/wld-vs-usa-0031600002,False
+2017-02-19,all_star,Western Conf All-Stars,Eastern Conf All-Stars,192,182,Anthony Davis,https://www.nba.com/news/history-nba-all-star-game,,192.0,,182.0,,400935635.0,reconciled,,False
+2018-02-16,rising_stars,USA,World,124,155,Bogdan Bogdanovic,https://www.nba.com/news/history-nba-rising-stars-challenge,,124.0,,155.0,,401018033.0,reconciled,,False
+2018-02-18,all_star,Team Stephen,Team LeBron,145,148,LeBron James,https://www.nba.com/news/history-nba-all-star-game,,145.0,,148.0,,401001760.0,reconciled,,False
+2019-02-15,rising_stars,USA,World,161,144,Kyle Kuzma,https://www.nba.com/news/history-nba-rising-stars-challenge,,161.0,,144.0,,401098038.0,reconciled,,False
+2019-02-17,all_star,Team Giannis,Team LeBron,164,178,Kevin Durant,https://www.nba.com/news/history-nba-all-star-game,,164.0,,178.0,,401098037.0,reconciled,,False
+2020-02-14,rising_stars,USA,World,151,131,Miles Bridges,https://www.nba.com/news/history-nba-rising-stars-challenge,,151.0,,131.0,,401197814.0,reconciled,,False
+2020-02-16,all_star,Team Giannis,Team LeBron,155,157,Kawhi Leonard,https://www.nba.com/news/history-nba-all-star-game,,155.0,,157.0,,401197813.0,reconciled,,False
+2020-08-15,play_in,POR,MEM,126,122,,https://www.nba.com/news/play-in-tournament-history,126.0,,122.0,,NBA:play_in:2020-08-15:Portland Trail Blazers,,reconciled,,False
+2021-03-07,all_star,Team Durant,Team LeBron,150,170,Giannis Antetokounmpo,https://www.nba.com/news/history-nba-all-star-game,,150.0,,170.0,,401306581.0,reconciled,,False
+2021-05-18,play_in,BOS,WAS,118,100,,https://www.nba.com/news/play-in-tournament-history,118.0,,100.0,,NBA:play_in:2021-05-18:Boston Celtics,,reconciled,,False
+2021-05-18,play_in,IND,CHA,144,117,,https://www.nba.com/news/play-in-tournament-history,144.0,,117.0,,NBA:play_in:2021-05-18:Indiana Pacers,,reconciled,,False
+2021-05-19,play_in,LAL,GSW,103,100,,https://www.nba.com/news/play-in-tournament-history,103.0,,100.0,,NBA:play_in:2021-05-19:Los Angeles Lakers,,reconciled,,False
+2021-05-19,play_in,MEM,SAS,100,96,,https://www.nba.com/news/play-in-tournament-history,100.0,,96.0,,NBA:play_in:2021-05-19:Memphis Grizzlies,,reconciled,,False
+2021-05-20,play_in,WAS,IND,142,115,,https://www.nba.com/news/play-in-tournament-history,142.0,,115.0,,NBA:play_in:2021-05-20:Washington Wizards,,reconciled,,False
+2021-05-21,play_in,GSW,MEM,112,117,,https://www.nba.com/news/play-in-tournament-history,112.0,,117.0,,NBA:play_in:2021-05-21:Memphis Grizzlies,,reconciled,https://www.nba.com/game/0052000211-grizzlies-vs-warriors-san-francisco-ca-05-21-2021,True

@@ -1,0 +1,7 @@
+card_key,competition,day,home,away,event,x,y,prior,home_games,away_games,through,expected_home,expected_away,source
+20261118DA6D9F6251746B979F5895FA-G0003,Japan B league Premier,2026-11-18,Chiba Jets,Akita Northern Happinets,506605,89,84,222,19,18,2026-11-17,95.23674,91.10114,https://www.bleague.jp/schedule/?tab=1&year=2026&mon=11&day=18
+20261118DA6D9F6251746B979F5895FA-G0005,AHL,2026-11-18,Syracuse Crunch,Rochester Americans,1029340,1,2,263,15,15,2026-11-17,2.53554,3.47056,https://www.hockey.com/ahl/teams/rochester-americans/schedule
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,Israel Super League,2026-11-20,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,2026-11-20 Hapoel Altshuler Shaham Beer Sheva/Dimona,90,80,39,6,5,2026-11-16,78.92336,87.94502,https://basket.co.il/results-by-date.asp?Board=5&lang=en
+202612019C4D7FA214524DB2-G0008,AHL,2026-12-02,Utica Comets,Hamilton Hammers,1029430,2,0,352,18,23,2026-12-01,3.28302,2.40442,https://www.hockey.com/ahl/teams/hamilton-hammers/schedule
+202612019C4D7FA214524DB2-G0009,AHL,2026-12-02,Grand Rapids Griffins,Manitoba Moose,1029426,2,4,352,24,25,2026-12-01,3.39262,2.841,https://www.hockey.com/ahl/teams/grand-rapids-griffins/schedule
+MINI20261206T0130A-G0001,Latvia Premjerliga,2026-12-05,Vilnaus Hockey Punks,HK Prizma,35893,3,4,78,19,17,2026-12-02,2.69394,4.90976,https://www.lhf.lv/en/tournaments/optibet-hokeja-liga/2026-2027/1245/teams/hc-hockey-punks-mototoja

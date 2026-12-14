@@ -1,0 +1,219 @@
+sport,competition,period,source_rows,scored_or_played_rows,distinct_scored_or_played_ids,dated_rows,exact_dates,start_date_as_written,end_date_as_written,games_with_team_rows,games_with_player_rows,games_with_detail_rows
+basketball,Basketball/Basketball Champions League,calendar_2021,7,7,7,7,7,2021-05-05,2021-05-09,0,0,0
+basketball,Basketball/EuroLeague,calendar_2021,335,335,335,335,335,2021-01-05,2021-12-30,0,0,0
+basketball,Basketball/LBA Serie A,calendar_2021,24,24,24,24,24,2021-05-13,2021-06-11,0,0,0
+basketball,Basketball/Liga ACB,calendar_2021,29,29,29,29,29,2021-01-24,2021-10-31,0,0,0
+basketball,Basketball/NBA,calendar_2021,1631,1631,1631,1631,1631,2021-01-01,2021-12-31,1631,10,0
+basketball,Basketball/NBL,calendar_2021,196,196,196,196,196,2021-01-15,2021-12-31,196,196,0
+basketball,Basketball/NCAA Division I Men,calendar_2021,5349,5349,5349,5349,5349,2021-01-01,2021-12-31,5349,0,0
+basketball,Basketball/WNBA,calendar_2021,209,209,209,209,209,2021-05-14,2021-10-17,209,0,0
+basketball,Basketball/Basketball Champions League,season_2020_21,151,151,151,7,7,2021-05-05,2021-05-09,0,0,0
+basketball,Basketball/EuroCup,season_2020_21,168,168,168,0,0,,,0,0,0
+basketball,Basketball/EuroLeague,season_2020_21,329,329,329,328,328,2020-10-01,2021-05-30,0,0,0
+basketball,Basketball/LBA Serie A,season_2020_21,243,243,243,24,24,2021-05-13,2021-06-11,0,0,0
+basketball,Basketball/Liga ACB,season_2020_21,390,390,390,32,32,2020-09-20,2021-06-15,0,0,0
+basketball,Basketball/NBA,season_2020_21,1171,1171,1171,1171,1171,2020-12-22,2021-07-20,1171,10,0
+basketball,Basketball/NBL,season_2020_21,171,171,171,171,171,2021-01-15,2021-06-25,171,171,0
+basketball,Basketball/NCAA Division I Men,season_2020_21,4274,4274,4274,4274,4274,2020-11-25,2021-04-05,4274,0,0
+basketball,Basketball/Turkish Super League,season_2020_21,240,240,240,0,0,,,0,0,0
+basketball,Basketball/WNBA,season_2021,209,209,209,209,209,2021-05-14,2021-10-17,209,0,0
+american_football,American Football/CFL,calendar_2021,68,68,68,68,68,2021-08-05,2021-12-12,0,0,0
+american_football,American Football/ELF,calendar_2021,41,41,41,41,41,2021-06-19,2021-09-05,0,0,0
+american_football,American Football/NCAA FBS,calendar_2021,879,879,879,879,879,2021-08-28,2021-12-31,316,0,473
+american_football,American Football/NCAA FCS,calendar_2021,669,669,669,669,669,2021-08-28,2021-12-18,55,0,67
+american_football,American Football/NFL,calendar_2021,240,240,240,240,240,2021-09-09,2021-12-27,240,240,240
+american_football,American Football/CFL,season_2021,68,68,68,68,68,2021-08-05,2021-12-12,0,0,0
+american_football,American Football/ELF,season_2021,41,41,41,41,41,2021-06-19,2021-09-05,0,0,0
+american_football,American Football/NCAA FBS,season_2021,887,887,887,887,887,2021-08-28,2022-01-10,320,0,477
+american_football,American Football/NCAA FCS,season_2021,670,670,670,670,670,2021-08-28,2022-01-08,56,0,68
+american_football,American Football/NFL,season_2021,285,285,285,285,285,2021-09-09,2022-02-13,285,285,285
+ice_hockey,Ice Hockey/Champions Hockey League,calendar_2021,99,99,99,99,99,2021-08-26,2021-11-24,0,0,0
+ice_hockey,Ice Hockey/Czech Extraliga,calendar_2021,441,441,441,441,441,2021-01-03,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/DEL,calendar_2021,487,487,487,487,487,2021-01-02,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,calendar_2021,208,208,208,208,208,2021-01-05,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/HockeyAllsvenskan,calendar_2021,445,445,445,445,445,2021-01-03,2021-12-30,445,445,0
+ice_hockey,Ice Hockey/ICE Hockey League,calendar_2021,339,339,339,339,339,2021-01-01,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/IIHF World Championship,calendar_2021,64,64,64,64,64,2021-05-21,2021-06-06,0,0,0
+ice_hockey,Ice Hockey/KHL,calendar_2021,759,759,759,759,759,2021-01-03,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/Liiga,calendar_2021,555,555,555,555,555,2021-01-05,2021-12-30,555,554,0
+ice_hockey,Ice Hockey/NHL,calendar_2021,1445,1445,1445,1445,1445,2021-01-13,2021-12-31,1445,1361,1445
+ice_hockey,Ice Hockey/National League,calendar_2021,403,403,403,403,403,2021-01-02,2021-12-23,0,0,0
+ice_hockey,Ice Hockey/Norway Eliteserien,calendar_2021,140,140,140,140,140,2021-01-02,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/SHL,calendar_2021,434,434,434,434,434,2021-01-02,2021-12-30,434,434,0
+ice_hockey,Ice Hockey/Slovak Extraliga,calendar_2021,321,321,321,321,321,2021-01-03,2021-12-30,0,0,0
+ice_hockey,Ice Hockey/Czech Extraliga,season_2020_21,414,414,414,364,364,2020-09-17,2021-03-07,0,0,0
+ice_hockey,Ice Hockey/DEL,season_2020_21,285,285,285,265,265,2020-12-17,2021-04-18,0,0,0
+ice_hockey,Ice Hockey/Denmark Metal Ligaen,season_2020_21,242,242,242,206,206,2020-09-18,2021-03-09,0,0,0
+ice_hockey,Ice Hockey/HockeyAllsvenskan,season_2020_21,407,407,407,407,407,2020-10-02,2021-05-12,407,407,0
+ice_hockey,Ice Hockey/ICE Hockey League,season_2020_21,306,306,306,270,270,2020-09-25,2021-03-07,0,0,0
+ice_hockey,Ice Hockey/KHL,season_2020_21,769,769,769,690,690,2020-09-02,2021-02-27,0,0,0
+ice_hockey,Ice Hockey/Liiga,season_2020_21,456,456,456,456,456,2020-10-01,2021-05-11,456,455,0
+ice_hockey,Ice Hockey/NHL,season_2020_21,952,952,952,952,952,2021-01-13,2021-07-07,952,868,952
+ice_hockey,Ice Hockey/National League,season_2020_21,341,341,341,304,304,2020-10-01,2021-04-05,0,0,0
+ice_hockey,Ice Hockey/Norway Eliteserien,season_2020_21,116,116,116,116,116,2020-10-03,2021-01-07,0,0,0
+ice_hockey,Ice Hockey/SHL,season_2020_21,408,408,408,408,408,2020-09-19,2021-05-10,408,408,0
+ice_hockey,Ice Hockey/Slovak Extraliga,season_2020_21,410,410,410,323,323,2020-09-07,2021-03-21,0,0,0
+ice_hockey,Ice Hockey/IIHF World Championship,season_2021,64,64,64,64,64,2021-05-21,2021-06-06,0,0,0
+baseball,Baseball/CPBL,calendar_2021,4,4,4,4,4,2021-11-27,2021-12-01,4,0,0
+baseball,Baseball/Caribbean Series,calendar_2021,1,1,1,1,1,2021-02-06,2021-02-06,1,0,0
+baseball,Baseball/KBO,calendar_2021,11,11,11,11,11,2021-11-01,2021-11-18,0,0,0
+baseball,Baseball/LMB,calendar_2021,2,2,2,2,2,2021-09-20,2021-09-20,2,0,0
+baseball,Baseball/MLB,calendar_2021,2466,2466,2466,2466,2466,2021-04-01,2021-11-02,37,0,0
+baseball,Baseball/NPB,calendar_2021,876,876,876,876,876,2021-03-26,2021-11-27,6,0,0
+baseball,Baseball/CPBL,season_2021,4,4,4,4,4,2021-11-27,2021-12-01,4,0,0
+baseball,Baseball/Caribbean Series,season_2021,1,1,1,1,1,2021-02-06,2021-02-06,1,0,0
+baseball,Baseball/KBO,season_2021,11,11,11,11,11,2021-11-01,2021-11-18,0,0,0
+baseball,Baseball/LMB,season_2021,2,2,2,2,2,2021-09-20,2021-09-20,2,0,0
+baseball,Baseball/MLB,season_2021,2466,2466,2466,2466,2466,2021-04-01,2021-11-02,37,0,0
+baseball,Baseball/NPB,season_2021,876,876,876,876,876,2021-03-26,2021-11-27,6,0,0
+cricket,Cricket/BBL,calendar_2021,67,67,67,67,67,2021-01-01,2021-12-31,67,67,67
+cricket,Cricket/CPL,calendar_2021,33,33,33,33,33,2021-08-26,2021-09-15,33,33,33
+cricket,Cricket/County Championship,calendar_2021,123,123,123,123,123,2021-04-08,2021-09-21,123,123,123
+cricket,Cricket/IPL,calendar_2021,60,60,60,60,60,2021-04-09,2021-10-15,60,60,60
+cricket,Cricket/LPL,calendar_2021,24,24,24,24,24,2021-12-05,2021-12-23,24,24,24
+cricket,Cricket/Men's ODI,calendar_2021,65,65,65,65,65,2021-01-08,2021-11-26,65,65,65
+cricket,Cricket/Men's T20I,calendar_2021,289,289,289,289,289,2021-02-11,2021-12-23,289,289,289
+cricket,Cricket/Men's Test,calendar_2021,42,42,42,42,42,2021-01-03,2021-12-26,42,42,42
+cricket,Cricket/PSL,calendar_2021,34,34,34,34,34,2021-02-20,2021-06-24,34,34,34
+cricket,Cricket/Sheffield Shield,calendar_2021,21,21,21,21,21,2021-02-17,2021-11-23,21,21,21
+cricket,Cricket/T20 Blast,calendar_2021,120,120,120,120,120,2021-06-09,2021-09-18,120,120,120
+cricket,Cricket/The Hundred Men,calendar_2021,32,32,32,32,32,2021-07-22,2021-08-21,32,32,32
+cricket,Cricket/The Hundred Women,calendar_2021,32,32,32,32,32,2021-07-21,2021-08-21,32,32,32
+cricket,Cricket/WBBL,calendar_2021,55,55,55,55,55,2021-10-14,2021-11-27,55,55,55
+cricket,Cricket/Women's ODI,calendar_2021,45,45,45,45,45,2021-01-20,2021-11-27,45,45,45
+cricket,Cricket/Women's T20I,calendar_2021,101,101,101,101,101,2021-01-29,2021-11-28,101,101,101
+cricket,Cricket/Women's Test,calendar_2021,2,2,2,2,2,2021-06-16,2021-09-30,2,2,2
+cricket,Cricket/BBL,season_2020_21,40,40,40,40,40,2021-01-01,2021-02-06,40,40,40
+cricket,Cricket/Men's ODI,season_2020_21,14,14,14,14,14,2021-01-08,2021-03-28,14,14,14
+cricket,Cricket/Men's T20I,season_2020_21,19,19,19,19,19,2021-02-11,2021-04-01,19,19,19
+cricket,Cricket/Men's Test,season_2020_21,16,16,16,16,16,2021-01-03,2021-03-29,16,16,16
+cricket,Cricket/PSL,season_2020_21,14,14,14,14,14,2021-02-20,2021-03-03,14,14,14
+cricket,Cricket/Sheffield Shield,season_2020_21,11,11,11,11,11,2021-02-17,2021-04-15,11,11,11
+cricket,Cricket/Women's ODI,season_2020_21,14,14,14,14,14,2021-01-20,2021-04-10,14,14,14
+cricket,Cricket/Women's T20I,season_2020_21,12,12,12,12,12,2021-01-29,2021-04-01,12,12,12
+cricket,Cricket/CPL,season_2021,33,33,33,33,33,2021-08-26,2021-09-15,33,33,33
+cricket,Cricket/County Championship,season_2021,123,123,123,123,123,2021-04-08,2021-09-21,123,123,123
+cricket,Cricket/IPL,season_2021,60,60,60,60,60,2021-04-09,2021-10-15,60,60,60
+cricket,Cricket/Men's ODI,season_2021,49,49,49,49,49,2021-04-02,2021-10-02,49,49,49
+cricket,Cricket/Men's T20I,season_2021,123,123,123,123,123,2021-04-03,2021-09-19,123,123,123
+cricket,Cricket/Men's Test,season_2021,16,16,16,16,16,2021-04-21,2021-09-02,16,16,16
+cricket,Cricket/PSL,season_2021,20,20,20,20,20,2021-06-09,2021-06-24,20,20,20
+cricket,Cricket/T20 Blast,season_2021,120,120,120,120,120,2021-06-09,2021-09-18,120,120,120
+cricket,Cricket/The Hundred Men,season_2021,32,32,32,32,32,2021-07-22,2021-08-21,32,32,32
+cricket,Cricket/The Hundred Women,season_2021,32,32,32,32,32,2021-07-21,2021-08-21,32,32,32
+cricket,Cricket/Women's ODI,season_2021,18,18,18,18,18,2021-06-27,2021-09-26,18,18,18
+cricket,Cricket/Women's T20I,season_2021,67,67,67,67,67,2021-05-24,2021-09-19,67,67,67
+cricket,Cricket/Women's Test,season_2021,1,1,1,1,1,2021-06-16,2021-06-16,1,1,1
+rugby_league,Rugby League/Challenge Cup,calendar_2021,27,27,27,27,27,2021-03-19,2021-07-17,27,27,0
+rugby_league,Rugby League/Championship,calendar_2021,146,146,146,146,146,2021-04-02,2021-10-10,146,146,0
+rugby_league,Rugby League/Internationals,calendar_2021,12,12,12,12,12,2021-06-06,2021-10-24,12,12,0
+rugby_league,Rugby League/League One,calendar_2021,92,92,92,92,92,2021-05-08,2021-10-10,92,92,0
+rugby_league,Rugby League/NRL,calendar_2021,201,201,201,201,201,2021-03-11,2021-10-03,201,201,0
+rugby_league,Rugby League/NSW Cup,calendar_2021,94,94,94,94,94,2021-03-12,2021-08-08,94,70,0
+rugby_league,Rugby League/Queensland Cup,calendar_2021,128,128,128,128,128,2021-03-20,2021-10-10,128,128,0
+rugby_league,Rugby League/State of Origin,calendar_2021,3,3,3,3,3,2021-06-09,2021-07-14,3,3,0
+rugby_league,Rugby League/Super League,calendar_2021,138,138,138,138,138,2021-03-26,2021-10-09,138,138,0
+rugby_league,Rugby League/Women's State of Origin,calendar_2021,1,1,1,1,1,2021-06-25,2021-06-25,1,1,0
+rugby_league,Rugby League/Women's Super League,calendar_2021,57,57,57,57,57,2021-04-18,2021-10-10,57,0,0
+rugby_league,Rugby League/Challenge Cup,season_2021,27,27,27,27,27,2021-03-19,2021-07-17,27,27,0
+rugby_league,Rugby League/Championship,season_2021,146,146,146,146,146,2021-04-02,2021-10-10,146,146,0
+rugby_league,Rugby League/Internationals,season_2021,12,12,12,12,12,2021-06-06,2021-10-24,12,12,0
+rugby_league,Rugby League/League One,season_2021,92,92,92,92,92,2021-05-08,2021-10-10,92,92,0
+rugby_league,Rugby League/NRL,season_2021,201,201,201,201,201,2021-03-11,2021-10-03,201,201,0
+rugby_league,Rugby League/NRLW,season_2021,18,18,18,18,18,2022-02-27,2022-04-10,18,18,0
+rugby_league,Rugby League/NSW Cup,season_2021,94,94,94,94,94,2021-03-12,2021-08-08,94,70,0
+rugby_league,Rugby League/Queensland Cup,season_2021,128,128,128,128,128,2021-03-20,2021-10-10,128,128,0
+rugby_league,Rugby League/State of Origin,season_2021,3,3,3,3,3,2021-06-09,2021-07-14,3,3,0
+rugby_league,Rugby League/Super League,season_2021,138,138,138,138,138,2021-03-26,2021-10-09,138,138,0
+rugby_league,Rugby League/Women's State of Origin,season_2021,2,2,2,2,2,2020-11-13,2022-06-24,2,2,0
+rugby_league,Rugby League/Women's Super League,season_2021,57,57,57,57,57,2021-04-18,2021-10-10,57,0,0
+rugby_union,Rugby Union/Challenge Cup,calendar_2021,12,12,12,12,12,2021-12-10,2021-12-19,12,9,0
+rugby_union,Rugby Union/Champions Cup,calendar_2021,24,24,24,24,24,2021-12-10,2021-12-19,24,16,0
+rugby_union,Rugby Union/Currie Cup,calendar_2021,46,46,46,46,46,2021-06-18,2021-11-06,46,39,0
+rugby_union,Rugby Union/Japan League One,calendar_2021,75,73,73,75,75,2021-02-20,2021-05-23,73,14,0
+rugby_union,Rugby Union/NPC,calendar_2021,55,55,55,55,55,2021-06-30,2021-11-20,55,55,0
+rugby_union,Rugby Union/Other Tests,calendar_2021,78,67,67,78,78,2021-06-02,2021-11-27,67,66,0
+rugby_union,Rugby Union/Premiership,calendar_2021,66,66,66,66,66,2021-09-17,2021-12-27,66,65,0
+rugby_union,Rugby Union/Pro D2,calendar_2021,120,120,120,120,0,2021-08-26,2021-12-16,120,0,0
+rugby_union,Rugby Union/Six Nations,calendar_2021,16,15,15,16,16,2021-02-06,2021-03-26,15,15,0
+rugby_union,Rugby Union/Super Rugby,calendar_2021,43,43,43,43,43,2021-02-19,2021-05-08,43,43,0
+rugby_union,Rugby Union/The Rugby Championship,calendar_2021,12,12,12,12,12,2021-08-14,2021-10-02,12,12,0
+rugby_union,Rugby Union/Top 14,calendar_2021,91,91,91,91,0,2021-09-05,2021-12-26,91,0,0
+rugby_union,Rugby Union/United Rugby Championship,calendar_2021,49,49,49,49,49,2021-09-24,2021-12-24,49,49,0
+rugby_union,Rugby Union/Currie Cup,season_2021,46,46,46,46,46,2021-06-18,2021-11-06,46,39,0
+rugby_union,Rugby Union/Japan League One,season_2021,75,73,73,75,75,2021-02-20,2021-05-23,73,14,0
+rugby_union,Rugby Union/NPC,season_2021,55,55,55,55,55,2021-06-30,2021-11-20,55,55,0
+rugby_union,Rugby Union/Other Tests,season_2021,78,67,67,78,78,2021-06-02,2021-11-27,67,66,0
+rugby_union,Rugby Union/Six Nations,season_2021,16,15,15,16,16,2021-02-06,2021-03-26,15,15,0
+rugby_union,Rugby Union/Super Rugby,season_2021,43,43,43,43,43,2021-02-19,2021-05-08,43,43,0
+rugby_union,Rugby Union/The Rugby Championship,season_2021,12,12,12,12,12,2021-08-14,2021-10-02,12,12,0
+soccer,Soccer/2. Bundesliga,calendar_2021,352,352,352,352,352,2021-01-02,2021-12-19,352,0,331
+soccer,Soccer/3. Liga,calendar_2021,419,418,418,419,419,2021-01-08,2021-12-20,418,0,368
+soccer,Soccer/A-League Men,calendar_2021,188,188,188,188,188,2021-01-02,2021-12-26,188,0,0
+soccer,Soccer/Brasileirao Serie A,calendar_2021,492,492,492,492,492,2021-01-06,2021-12-09,492,0,0
+soccer,Soccer/Bundesliga,calendar_2021,342,342,342,342,342,2021-01-02,2021-12-19,342,0,320
+soccer,Soccer/Copa Libertadores,calendar_2021,160,160,160,160,160,2021-01-05,2021-11-27,160,0,0
+soccer,Soccer/EFL Championship,calendar_2021,573,573,573,573,573,2021-01-01,2021-12-30,573,0,0
+soccer,Soccer/Eredivisie,calendar_2021,342,342,342,342,342,2021-01-09,2021-12-23,342,0,0
+soccer,Soccer/La Liga,calendar_2021,407,407,407,407,407,2021-01-02,2021-12-31,407,0,0
+soccer,Soccer/Liga MX,calendar_2021,342,342,342,342,342,2021-01-08,2021-12-12,341,0,0
+soccer,Soccer/Ligue 1,calendar_2021,400,400,400,400,400,2021-01-06,2021-12-22,400,0,0
+soccer,Soccer/Ligue 2,calendar_2021,400,400,400,400,400,2021-01-05,2021-12-21,400,0,0
+soccer,Soccer/MLS,calendar_2021,472,472,472,472,472,2021-04-16,2021-12-11,472,0,0
+soccer,Soccer/Premier League,calendar_2021,408,408,408,408,408,2021-01-01,2021-12-30,408,0,0
+soccer,Soccer/Primeira Liga,calendar_2021,348,348,348,348,348,2021-01-02,2021-12-30,348,0,0
+soccer,Soccer/Scottish Premiership,calendar_2021,79,79,79,79,79,2021-01-02,2021-03-21,79,0,0
+soccer,Soccer/Segunda Division,calendar_2021,486,486,486,486,486,2021-01-02,2021-12-31,486,0,0
+soccer,Soccer/Serie A,calendar_2021,431,431,431,431,431,2021-01-03,2021-12-22,431,0,0
+soccer,Soccer/Serie B,calendar_2021,410,410,410,410,410,2021-01-04,2021-12-19,410,0,0
+soccer,Soccer/Super Lig,calendar_2021,270,270,270,270,270,2021-01-02,2021-05-15,270,0,0
+soccer,Soccer/UEFA Champions League,calendar_2021,125,125,125,125,125,2021-02-16,2021-12-09,125,0,118
+soccer,Soccer/UEFA Conference League,calendar_2021,96,96,96,96,96,2021-09-14,2021-12-09,96,0,89
+soccer,Soccer/UEFA Europa League,calendar_2021,159,159,159,159,159,2021-02-18,2021-12-09,159,0,148
+soccer,Soccer/2. Bundesliga,season_2020_21,306,306,306,306,306,2020-09-18,2021-05-23,306,0,283
+soccer,Soccer/3. Liga,season_2020_21,380,380,380,380,380,2020-09-18,2021-05-22,380,0,355
+soccer,Soccer/A-League Men,season_2020_21,161,161,161,161,161,2020-12-28,2021-06-27,161,0,0
+soccer,Soccer/Bundesliga,season_2020_21,306,306,306,306,306,2020-09-18,2021-05-22,306,0,286
+soccer,Soccer/EFL Championship,season_2020_21,552,552,552,552,552,2020-09-11,2021-05-08,552,0,0
+soccer,Soccer/Eredivisie,season_2020_21,306,306,306,306,306,2020-09-12,2021-05-16,306,0,0
+soccer,Soccer/La Liga,season_2020_21,380,380,380,380,380,2020-09-12,2021-05-23,380,0,0
+soccer,Soccer/Liga MX,season_2020_21,342,342,342,342,342,2020-07-24,2021-05-30,341,0,0
+soccer,Soccer/Ligue 1,season_2020_21,380,380,380,380,380,2020-08-21,2021-05-23,380,0,0
+soccer,Soccer/Ligue 2,season_2020_21,380,380,380,380,380,2020-08-22,2021-05-15,379,0,0
+soccer,Soccer/Premier League,season_2020_21,380,380,380,380,380,2020-09-12,2021-05-23,380,0,0
+soccer,Soccer/Primeira Liga,season_2020_21,306,306,306,306,306,2020-09-18,2021-05-19,306,0,0
+soccer,Soccer/Scottish Premiership,season_2020_21,198,198,198,198,198,2020-08-01,2021-03-21,198,0,0
+soccer,Soccer/Segunda Division,season_2020_21,462,462,462,462,462,2020-09-12,2021-05-30,462,0,0
+soccer,Soccer/Serie A,season_2020_21,380,380,380,380,380,2020-09-19,2021-05-23,379,0,0
+soccer,Soccer/Serie B,season_2020_21,388,388,388,388,388,2020-09-25,2021-05-27,387,0,0
+soccer,Soccer/Super Lig,season_2020_21,420,420,420,420,420,2020-09-11,2021-05-15,420,0,0
+soccer,Soccer/UEFA Champions League,season_2020_21,125,125,125,125,125,2020-10-20,2021-05-29,125,0,119
+soccer,Soccer/UEFA Europa League,season_2020_21,205,205,205,205,205,2020-10-22,2021-05-26,205,0,191
+soccer,Soccer/Brasileirao Serie A,season_2021,380,380,380,380,380,2021-05-29,2021-12-09,380,0,0
+soccer,Soccer/Copa Libertadores,season_2021,155,155,155,155,155,2021-02-23,2021-11-27,155,0,0
+soccer,Soccer/MLS,season_2021,472,472,472,472,472,2021-04-16,2021-12-11,472,0,0
+soccer,Soccer/Brasileirao Serie A,season_2020,380,380,380,380,380,2020-08-08,2021-02-25,380,0,0
+soccer,Soccer/Copa Libertadores,season_2020,155,155,155,155,155,2020-01-21,2021-01-30,155,0,0
+soccer,Soccer/MLS,season_2020,316,308,308,316,316,2020-02-29,2020-12-12,308,0,0
+tennis,Tennis/ATP Challenger Tour,season_2021,4591,4397,4397,0,0,,,0,22,0
+tennis,Tennis/ATP Tour,season_2021,3394,3283,3283,0,0,,,0,261,0
+tennis,Tennis/WTA 125,season_2021,579,562,562,0,0,,,0,3,0
+tennis,Tennis/WTA Tour,season_2021,3406,3272,3272,0,0,,,0,244,0
+afl,Australian Football/AFL,calendar_2021,207,207,207,207,207,2021-03-18,2021-09-25,207,207,0
+afl,Australian Football/AFLW,calendar_2021,68,68,68,68,68,2021-01-28,2021-04-17,0,0,0
+afl,Australian Football/SANFL,calendar_2021,97,97,97,97,97,2021-04-01,2021-10-03,0,0,0
+afl,Australian Football/SANFLW,calendar_2021,4,4,4,4,4,2021-05-22,2021-06-05,0,0,0
+afl,Australian Football/TSL,calendar_2021,67,67,67,67,67,2021-04-02,2021-09-12,0,0,0
+afl,Australian Football/VFL,calendar_2021,108,108,108,108,108,2021-04-16,2021-08-01,0,0,0
+afl,Australian Football/VFLW,calendar_2021,6,6,6,6,6,2021-07-03,2021-07-31,0,0,0
+afl,Australian Football/WAFL,calendar_2021,97,97,97,97,97,2021-04-02,2021-10-02,0,0,0
+afl,Australian Football/WAFLW,calendar_2021,4,4,4,4,4,2021-06-20,2021-07-11,0,0,0
+afl,Australian Football/AFL,season_2021,207,207,207,207,207,2021-03-18,2021-09-25,207,207,0
+afl,Australian Football/AFLW,season_2021,68,68,68,68,68,2021-01-28,2021-04-17,0,0,0
+afl,Australian Football/SANFL,season_2021,97,97,97,97,97,2021-04-01,2021-10-03,0,0,0
+afl,Australian Football/SANFLW,season_2021,4,4,4,4,4,2021-05-22,2021-06-05,0,0,0
+afl,Australian Football/TSL,season_2021,67,67,67,67,67,2021-04-02,2021-09-12,0,0,0
+afl,Australian Football/VFL,season_2021,108,108,108,108,108,2021-04-16,2021-08-01,0,0,0
+afl,Australian Football/VFLW,season_2021,6,6,6,6,6,2021-07-03,2021-07-31,0,0,0
+afl,Australian Football/WAFL,season_2021,97,97,97,97,97,2021-04-02,2021-10-02,0,0,0
+afl,Australian Football/WAFLW,season_2021,4,4,4,4,4,2021-06-20,2021-07-11,0,0,0

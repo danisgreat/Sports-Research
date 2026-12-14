@@ -1,0 +1,792 @@
+year,gender,kind,league,games,decided,awards,balls_recorded
+2015,female,IT20,ICC Women's World Twenty20 Qualifier,15,15,15,3551
+2015,female,IT20,Zimbabwe Women tour of Bangladesh,2,2,2,449
+2015,female,ODI,Bangladesh Women in Pakistan ODI Series,1,1,1,544
+2015,female,ODI,ICC Women's Championship,8,8,6,4515
+2015,female,ODI,New Zealand Women in India ODI Series,2,2,0,992
+2015,female,T20,Australia Women in Ireland T20I Series,3,3,0,748
+2015,female,T20,Bangladesh Women in Pakistan T20I Series,2,2,2,495
+2015,female,T20,ICC Women's World Twenty20 Qualifier,1,1,1,250
+2015,female,T20,Pakistan Women in West Indies T20I Series,1,1,1,233
+2015,female,T20,Pakistan Women v South Africa Women T20I Series,3,3,3,711
+2015,female,T20,Pakistan Women v Sri Lanka Women T20I Series,2,2,2,462
+2015,female,T20,West Indies Women in Sri Lanka T20I Series,2,2,2,430
+2015,female,T20,West Indies Women tour of Sri Lanka,1,1,1,217
+2015,female,T20,Women's Ashes,3,3,3,713
+2015,female,T20,Women's Big Bash League,6,6,6,1412
+2015,female,Test,Women's Ashes,1,1,1,1813
+2015,male,IT20,ACC Twenty20 Cup,10,10,10,2333
+2015,male,IT20,Hong Kong tour of Namibia,1,1,1,249
+2015,male,IT20,ICC World Twenty20 Qualifier,26,25,25,5806
+2015,male,MDM,ICC Intercontinental Cup,2,2,2,3632
+2015,male,MDM,LV= County Championship,135,86,0,226450
+2015,male,MDM,Plunket Shield,30,22,0,58047
+2015,male,ODI,,2,1,1,504
+2015,male,ODI,Australia in England ODI Series,5,5,5,2681
+2015,male,ODI,Carlton Mid One-Day International Tri-Series,7,6,6,3407
+2015,male,ODI,Dubai Triangular Series,1,1,1,603
+2015,male,ODI,ICC Cricket World Cup,42,42,42,22541
+2015,male,ODI,ICC World Cricket League Championship,1,1,1,566
+2015,male,ODI,India in Bangladesh ODI Series,3,3,3,1693
+2015,male,ODI,India in Zimbabwe ODI Series,3,3,3,1788
+2015,male,ODI,Ireland in Zimbabwe ODI Series,3,3,3,1801
+2015,male,ODI,New Zealand in England ODI Series,5,5,5,2725
+2015,male,ODI,New Zealand in South Africa ODI Series,3,3,3,1798
+2015,male,ODI,New Zealand in Zimbabwe ODI Series,3,3,3,1785
+2015,male,ODI,Pakistan in Bangladesh ODI Series,3,3,3,1675
+2015,male,ODI,Pakistan in New Zealand ODI Series,2,2,2,1099
+2015,male,ODI,Pakistan in Sri Lanka ODI Series,5,5,5,2849
+2015,male,ODI,Pakistan in Zimbabwe ODI Series,3,3,3,1586
+2015,male,ODI,Pakistan v England ODI Series,4,4,4,2260
+2015,male,ODI,South Africa in Bangladesh ODI Series,3,3,3,1280
+2015,male,ODI,South Africa in India ODI Series,5,5,5,2952
+2015,male,ODI,Sri Lanka in New Zealand ODI Series,10,9,9,4901
+2015,male,ODI,West Indies in South Africa ODI Series,5,5,5,2561
+2015,male,ODI,West Indies in Sri Lanka ODI Series,3,3,3,1200
+2015,male,ODI,Zimbabwe in Bangladesh ODI Series,3,3,3,1676
+2015,male,ODI,Zimbabwe in Pakistan ODI Series,3,2,2,1561
+2015,male,ODM,ICC World Cricket League Championship,7,6,2,3771
+2015,male,ODM,ICC World Cricket League Division Six,10,10,10,5670
+2015,male,ODM,ICC World Cricket League Division Two,17,17,17,8935
+2015,male,ODM,Oman tour of United Arab Emirates,2,2,0,1049
+2015,male,ODM,Royal London One-Day Cup,71,64,10,35583
+2015,male,T20,,5,5,4,1170
+2015,male,T20,Bangladesh Premier League,31,31,31,7116
+2015,male,T20,Big Bash League,34,32,33,7903
+2015,male,T20,Caribbean Premier League,32,31,31,7268
+2015,male,T20,Hong Kong v Oman T20I Series,3,3,0,716
+2015,male,T20,ICC World Twenty20 Qualifier,10,10,10,2161
+2015,male,T20,India in Zimbabwe T20I Series,2,2,2,501
+2015,male,T20,Indian Premier League,59,56,57,13652
+2015,male,T20,NatWest T20 Blast,124,121,122,28753
+2015,male,T20,Nepal in Netherlands T20I Series,2,2,0,475
+2015,male,T20,New Zealand in South Africa T20I Series,2,2,2,480
+2015,male,T20,Pakistan in Sri Lanka T20I Series,2,2,2,488
+2015,male,T20,Pakistan in Zimbabwe T20I Series,2,2,2,489
+2015,male,T20,Pakistan v England T20I Series,3,2,3,765
+2015,male,T20,Ram Slam T20 Challenge,24,23,23,5459
+2015,male,T20,Scotland in Ireland T20I Series,1,1,0,237
+2015,male,T20,South Africa in Bangladesh T20I Series,2,2,2,485
+2015,male,T20,South Africa in India T20I Series,2,2,2,470
+2015,male,T20,West Indies in South Africa T20I Series,3,3,3,739
+2015,male,T20,West Indies in Sri Lanka T20I Series,2,2,2,500
+2015,male,T20,Zimbabwe in Bangladesh T20I Series,2,2,2,479
+2015,male,T20,Zimbabwe in Pakistan T20I Series,2,2,2,488
+2015,male,Test,,1,0,1,1110
+2015,male,Test,Basil D'Oliveira Trophy,1,1,1,2135
+2015,male,Test,Border-Gavaskar Trophy,1,0,1,2677
+2015,male,Test,Freedom Trophy,4,3,3,5976
+2015,male,Test,India in Sri Lanka Test Series,3,3,3,5903
+2015,male,Test,New Zealand in England Test Series,2,2,2,4777
+2015,male,Test,Pakistan in Bangladesh Test Series,2,1,2,4364
+2015,male,Test,Pakistan in Sri Lanka Test Series,3,3,3,5896
+2015,male,Test,Pakistan v England Test Series,3,2,3,7499
+2015,male,Test,Sir Vivian Richards Trophy,1,1,1,2063
+2015,male,Test,Sobers/Tissera Trophy,2,2,2,3473
+2015,male,Test,South Africa in Bangladesh Test Series,2,0,2,1859
+2015,male,Test,Sri Lanka in New Zealand Test Series,3,3,3,6232
+2015,male,Test,The Ashes,5,5,5,7963
+2015,male,Test,The Frank Worrell Trophy,4,4,4,6797
+2015,male,Test,The Wisden Trophy,3,2,3,6604
+2015,male,Test,Trans-Tasman Trophy,3,2,3,6114
+2016,female,IT20,Saudari Cup,3,3,0,786
+2016,female,ODI,Australia Women in Sri Lanka ODI Series,1,1,0,253
+2016,female,ODI,England Women in Sri Lanka ODI Series,1,1,0,484
+2016,female,ODI,ICC Women's Championship,18,18,14,10041
+2016,female,ODI,New Zealand Women in South Africa ODI Series,4,4,3,2047
+2016,female,ODI,Pakistan Women in New Zealand ODI Series,1,1,0,520
+2016,female,ODI,South Africa Women in Australia ODI Series,1,1,1,608
+2016,female,ODI,South Africa Women in Ireland ODI Series,1,1,0,512
+2016,female,ODM,ICC Women's World Cup Qualifying Series Europe Region,1,1,0,559
+2016,female,T20,,2,2,1,427
+2016,female,T20,Asian Cricket Council Women's Twenty20 Asia Cup,1,1,1,251
+2016,female,T20,Bangladesh Women in Ireland T20I Series,1,1,0,122
+2016,female,T20,England Women in South Africa T20I Series,2,2,2,459
+2016,female,T20,India Women in Australia T20I Series,2,2,2,416
+2016,female,T20,Pakistan Women in England T20I Series,3,3,3,736
+2016,female,T20,West Indies Women in South Africa T20I Series,2,2,2,502
+2016,female,T20,Women's Big Bash League,19,18,19,4378
+2016,female,T20,Women's Cricket Super League,16,16,0,3772
+2016,female,T20,Women's World T20,23,23,23,5448
+2016,male,IT20,East Asia Cup,1,1,1,223
+2016,male,IT20,ICC World Cricket League Europe Region Division Two Twenty20,4,4,0,765
+2016,male,IT20,Kenya T20 Quadrangular Series,5,5,0,1139
+2016,male,IT20,Stan Nagaiah Trophy,1,1,0,257
+2016,male,MDM,ICC Intercontinental Cup,3,2,0,4029
+2016,male,MDM,Plunket Shield,33,20,0,62671
+2016,male,MDM,Specsavers County Championship,134,65,1,237029
+2016,male,ODI,,2,2,2,969
+2016,male,ODI,Australia in South Africa ODI Series,5,5,5,2726
+2016,male,ODI,Australia in Sri Lanka ODI Series,5,5,5,2781
+2016,male,ODI,Bangladesh in New Zealand ODI Series,3,3,3,1724
+2016,male,ODI,Chappell-Hadlee Trophy,6,6,6,3307
+2016,male,ODI,England in Bangladesh ODI Series,3,3,3,1785
+2016,male,ODI,England in South Africa ODI Series,5,5,5,2836
+2016,male,ODI,Hong Kong in Scotland ODI Series,2,1,0,827
+2016,male,ODI,ICC World Cricket League Championship,2,2,0,1142
+2016,male,ODI,India in Australia ODI Series,5,5,5,3049
+2016,male,ODI,India in Zimbabwe ODI Series,3,3,3,1346
+2016,male,ODI,New Zealand in India ODI Series,5,5,5,2746
+2016,male,ODI,Pakistan in England ODI Series,5,5,5,2880
+2016,male,ODI,Pakistan in Ireland ODI Series,1,1,0,431
+2016,male,ODI,Pakistan in New Zealand ODI Series,2,2,2,1165
+2016,male,ODI,Pakistan v West Indies ODI Series,3,3,3,1724
+2016,male,ODI,Papua New Guinea in Hong Kong ODI Series,3,3,3,1642
+2016,male,ODI,Sri Lanka in England ODI Series,5,3,4,2525
+2016,male,ODI,Sri Lanka in Ireland ODI Series,1,1,0,584
+2016,male,ODI,Sri Lanka in New Zealand ODI Series,2,1,1,656
+2016,male,ODI,West Indies Tri-Nation Series,10,9,9,4978
+2016,male,ODI,Zimbabwe Tri-Nation Series,7,5,6,3207
+2016,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,5,4,0,2625
+2016,male,ODM,ICC World Cricket League Championship,10,10,1,5098
+2016,male,ODM,ICC World Cricket League Division Five,8,8,5,3756
+2016,male,ODM,ICC World Cricket League Division Four,15,15,15,8102
+2016,male,ODM,Royal London One-Day Cup,76,69,14,38436
+2016,male,ODM,Stan Nagaiah Trophy,1,1,0,572
+2016,male,T20,,4,4,4,920
+2016,male,T20,Asia Cup,14,14,12,3237
+2016,male,T20,Australia in South Africa T20I Series,3,3,3,738
+2016,male,T20,Australia in Sri Lanka T20I Series,2,2,2,482
+2016,male,T20,Bangladesh Premier League,45,45,45,10654
+2016,male,T20,Big Bash League,31,31,31,7351
+2016,male,T20,CSA T20 Challenge,27,26,25,5881
+2016,male,T20,Caribbean Premier League,29,28,28,6785
+2016,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,1,1,0,257
+2016,male,T20,England in South Africa T20I Series,2,2,2,463
+2016,male,T20,Hong Kong in Ireland T20I Series,1,1,0,249
+2016,male,T20,ICC World Twenty20,1,1,1,247
+2016,male,T20,India in Australia T20I Series,3,3,3,751
+2016,male,T20,India in Zimbabwe T20I Series,3,3,3,707
+2016,male,T20,Indian Premier League,60,60,60,14096
+2016,male,T20,Ireland in United Arab Emirates T20I Series,2,2,0,493
+2016,male,T20,NatWest T20 Blast,121,118,118,27631
+2016,male,T20,Pakistan Super League,23,23,23,5413
+2016,male,T20,Pakistan in New Zealand T20I Series,3,3,3,706
+2016,male,T20,Pakistan v West Indies T20I Series,3,3,3,684
+2016,male,T20,Papua New Guinea v Ireland T20I Series,2,2,0,375
+2016,male,T20,Scotland in Hong Kong T20I Series,2,2,2,343
+2016,male,T20,Sri Lanka in India T20I Series,3,3,3,676
+2016,male,T20,Sri Lanka in New Zealand T20I Series,2,2,2,432
+2016,male,T20,Syed Mushtaq Ali Trophy,83,83,1,19328
+2016,male,T20,Walton T20 Cricket Series,4,4,4,975
+2016,male,T20,West Indies v India T20I Series,2,1,1,385
+2016,male,T20,World T20,26,25,25,5791
+2016,male,Test,Basil D'Oliveira Trophy,3,2,3,5977
+2016,male,Test,England in Bangladesh Test Series,2,2,2,3675
+2016,male,Test,England in India Test Series,5,4,5,11957
+2016,male,Test,India in West Indies Test Series,4,2,3,6117
+2016,male,Test,New Zealand in India Test Series,3,3,3,6354
+2016,male,Test,New Zealand in South Africa Test Series,2,1,1,2514
+2016,male,Test,New Zealand in Zimbabwe Test Series,2,2,2,4361
+2016,male,Test,Pakistan in Australia Test Series,2,2,2,4176
+2016,male,Test,Pakistan in England Test Series,4,4,4,8390
+2016,male,Test,Pakistan in New Zealand Test Series,2,2,2,3343
+2016,male,Test,Pakistan v West Indies Test Series,3,3,3,6907
+2016,male,Test,South Africa in Australia Test Series,3,3,3,5616
+2016,male,Test,Sri Lanka in England Test Series,3,2,3,4884
+2016,male,Test,Sri Lanka in South Africa Test Series,1,1,1,2129
+2016,male,Test,Sri Lanka in Zimbabwe Test Series,2,2,2,4700
+2016,male,Test,The Frank Worrell Trophy,1,0,1,902
+2016,male,Test,Trans-Tasman Trophy,2,2,2,4165
+2016,male,Test,Warne-Muralitharan Trophy,3,3,3,5536
+2017,female,IT20,ICC Women's World Twenty20 Qualifying Series Africa Region,12,12,11,2948
+2017,female,IT20,ICC Women's World Twenty20 Qualifying Series Asia Region,15,14,14,3061
+2017,female,IT20,ICC Women's World Twenty20 Qualifying Series East Asia-Pacific Region,10,10,10,2270
+2017,female,IT20,ICC Women's World Twenty20 Qualifying Series European-Americas Region,3,3,3,756
+2017,female,ODI,ICC Women's Championship,5,5,5,2812
+2017,female,ODI,ICC Women's World Cup,30,30,30,16201
+2017,female,ODI,ICC Women's World Cup Qualifier,16,16,15,8699
+2017,female,ODI,Rose Bowl,3,3,3,1820
+2017,female,ODI,South Africa Women in Bangladesh ODI Series,2,2,2,894
+2017,female,ODI,Women's Quadrangular Series (in South Africa),6,6,6,3183
+2017,female,ODM,ICC Women's World Cup Qualifier,14,14,13,6659
+2017,female,ODM,Women's Quadrangular Series (in South Africa),6,6,6,2529
+2017,female,T20,England Women tour of Australia,3,3,3,700
+2017,female,T20,New Zealand Women in Australia T20I Series,3,3,3,665
+2017,female,T20,New Zealand Women tour of United Arab Emirates,3,3,3,674
+2017,female,T20,Sri Lanka Women tour of West Indies,1,1,1,245
+2017,female,T20,Women's Big Bash League,46,45,45,10793
+2017,female,T20,Women's Cricket Super League,17,17,17,3857
+2017,female,Test,Women's Ashes,1,0,1,2332
+2017,male,IT20,Desert T20 Challenge,2,2,2,492
+2017,male,MDM,ICC Intercontinental Cup,4,2,2,7691
+2017,male,MDM,Plunket Shield,27,22,0,46773
+2017,male,MDM,Sheffield Shield,5,2,5,9385
+2017,male,MDM,Specsavers County Championship,112,71,0,182849
+2017,male,ODI,Australia tour of India,5,5,5,2794
+2017,male,ODI,Bangladesh in Sri Lanka ODI Series,3,2,2,1476
+2017,male,ODI,Bangladesh tour of South Africa,3,3,3,1729
+2017,male,ODI,Chappell-Hadlee Trophy,2,2,2,1195
+2017,male,ODI,England in India ODI Series,3,3,3,1847
+2017,male,ODI,England in West Indies ODI Series,3,3,3,1744
+2017,male,ODI,ICC Champions Trophy,15,13,13,7844
+2017,male,ODI,ICC World Cricket League Championship,2,2,1,1195
+2017,male,ODI,India in West Indies ODI Series,5,4,4,2463
+2017,male,ODI,India tour of Sri Lanka,5,5,5,2772
+2017,male,ODI,Ireland Tri-Nation Series,6,5,5,2996
+2017,male,ODI,Ireland in England ODI Series,2,2,2,909
+2017,male,ODI,Ireland in United Arab Emirates ODI Series,2,2,2,1116
+2017,male,ODI,New Zealand tour of India,3,3,3,1818
+2017,male,ODI,Pakistan in Australia ODI Series,5,5,5,2927
+2017,male,ODI,Pakistan in West Indies ODI Series,3,3,3,1760
+2017,male,ODI,Pakistan tour of United Arab Emirates,5,5,5,2562
+2017,male,ODI,Papua New Guinea in United Arab Emirates ODI Series,1,1,0,521
+2017,male,ODI,South Africa in England ODI Series,3,3,3,1571
+2017,male,ODI,South Africa in New Zealand ODI Series,5,5,5,2569
+2017,male,ODI,Sri Lanka in South Africa ODI Series,5,5,5,2706
+2017,male,ODI,Sri Lanka tour of India,3,3,3,1457
+2017,male,ODI,United Arab Emirates Tri-Nation Series,3,3,3,1642
+2017,male,ODI,West Indies tour of England,5,4,4,2080
+2017,male,ODI,West Indies tour of New Zealand,3,3,3,1360
+2017,male,ODI,Zimbabwe in Scotland ODI Series,2,2,0,1050
+2017,male,ODI,Zimbabwe in Sri Lanka ODI Series,5,5,5,2635
+2017,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,6,4,0,2401
+2017,male,ODM,ICC World Cricket League Africa Region Qualifiers,15,14,14,6948
+2017,male,ODM,ICC World Cricket League Asia Region Division One,13,13,13,5390
+2017,male,ODM,ICC World Cricket League Championship,14,14,7,7391
+2017,male,ODM,ICC World Cricket League Division Five,16,16,16,8788
+2017,male,ODM,ICC World Cricket League Division Three,10,8,8,4474
+2017,male,ODM,ICC World Cricket League East Asia-Pacific Region Qualifiers,7,7,7,3312
+2017,male,ODM,ICC World Cricket League Europe Region Division One,3,3,2,1516
+2017,male,ODM,Royal London One-Day Cup,74,69,10,39334
+2017,male,T20,,2,2,2,457
+2017,male,T20,Australia tour of India,2,2,2,367
+2017,male,T20,Bangladesh Premier League,44,44,44,10455
+2017,male,T20,Bangladesh in New Zealand T20I Series,3,3,3,730
+2017,male,T20,Bangladesh in Sri Lanka T20I Series,2,2,2,477
+2017,male,T20,Bangladesh tour of South Africa,2,2,2,491
+2017,male,T20,Big Bash League,36,35,36,8506
+2017,male,T20,Caribbean Premier League,34,33,33,7708
+2017,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,8,8,0,1881
+2017,male,T20,Desert T20 Challenge,8,8,8,1849
+2017,male,T20,England in India T20I Series,3,3,3,717
+2017,male,T20,Independence Cup,3,3,3,741
+2017,male,T20,India tour of Sri Lanka,1,1,1,243
+2017,male,T20,Indian Premier League,59,58,59,13862
+2017,male,T20,NatWest T20 Blast,121,112,115,27406
+2017,male,T20,New Zealand tour of India,3,3,3,595
+2017,male,T20,Pakistan Super League,24,23,23,5418
+2017,male,T20,Pakistan in West Indies T20I Series,4,4,4,928
+2017,male,T20,Papua New Guinea in United Arab Emirates T20I Series,3,3,0,699
+2017,male,T20,Ram Slam T20 Challenge,25,22,21,5213
+2017,male,T20,South Africa in England T20I Series,3,3,3,707
+2017,male,T20,Sri Lanka in Australia T20I Series,3,3,3,737
+2017,male,T20,Sri Lanka in South Africa T20I Series,3,3,3,610
+2017,male,T20,Sri Lanka tour of India,3,3,3,705
+2017,male,T20,Sri Lanka tour of United Arab Emirates and Pakistan,3,3,3,710
+2017,male,T20,Super Smash,13,13,0,3080
+2017,male,T20,West Indies tour of England,1,1,1,248
+2017,male,T20,West Indies tour of New Zealand,1,1,1,239
+2017,male,Test,,1,1,1,2547
+2017,male,Test,Australia in India Test Series,1,1,1,1542
+2017,male,Test,Australia tour of Bangladesh,2,2,2,3750
+2017,male,Test,Bangladesh in New Zealand Test Series,2,2,2,3898
+2017,male,Test,Bangladesh in Sri Lanka Test Series,2,2,2,4676
+2017,male,Test,Bangladesh tour of South Africa,2,2,2,3188
+2017,male,Test,Basil D'Oliveira Trophy,1,1,1,2019
+2017,male,Test,Border-Gavaskar Trophy,3,2,3,6365
+2017,male,Test,England tour of Australia and New Zealand,4,3,4,8970
+2017,male,Test,India tour of Sri Lanka,3,3,3,5437
+2017,male,Test,Pakistan in Australia Test Series,1,1,1,2156
+2017,male,Test,Pakistan in West Indies Test Series,3,3,3,6593
+2017,male,Test,South Africa in New Zealand Test Series,3,1,3,5391
+2017,male,Test,South Africa tour of England,3,3,3,5588
+2017,male,Test,Sri Lanka in South Africa Test Series,2,2,2,2930
+2017,male,Test,Sri Lanka tour of India,3,1,3,5913
+2017,male,Test,Sri Lanka tour of United Arab Emirates and Pakistan,2,2,2,4823
+2017,male,Test,West Indies tour of England,3,3,3,5225
+2017,male,Test,West Indies tour of New Zealand,2,2,2,3717
+2017,male,Test,West Indies tour of Zimbabwe,2,1,2,4762
+2017,male,Test,Zimbabwe tour of South Africa,1,1,1,912
+2017,male,Test,Zimbabwe tour of Sri Lanka,1,1,1,2531
+2018,female,ODI,Bangladesh Women tour of South Africa,5,5,5,2315
+2018,female,ODI,England Women tour of India,2,2,2,990
+2018,female,ODI,ICC Women's Championship,23,23,18,12602
+2018,female,ODI,New Zealand Women tour of Ireland and England,1,1,0,546
+2018,female,T20,Australia Women v Pakistan Women T20I Series,3,3,3,674
+2018,female,T20,Bangladesh Women tour of Ireland,3,3,0,744
+2018,female,T20,Bangladesh Women tour of South Africa,2,2,2,358
+2018,female,T20,Botswana Cricket Association Women's T20I Series,13,13,1,2969
+2018,female,T20,England Tri-Nation T20 Women's Series,7,7,5,1623
+2018,female,T20,ICC Women's T20 Qualifier,19,18,19,4230
+2018,female,T20,ICC Women's T20 World Cup,22,22,22,5056
+2018,female,T20,India Tri-Nation Women's T20 Series,7,7,7,1597
+2018,female,T20,India Women tour of South Africa,5,4,3,1042
+2018,female,T20,India Women tour of Sri Lanka,4,3,0,727
+2018,female,T20,New Zealand Women tour of Australia,3,3,3,674
+2018,female,T20,New Zealand Women tour of Ireland and England,1,1,0,194
+2018,female,T20,Pakistan Women tour of Sri Lanka,2,2,2,453
+2018,female,T20,South Africa Women tour of West Indies,3,3,3,707
+2018,female,T20,West Indies Women tour of New Zealand,4,4,4,965
+2018,female,T20,Women's Big Bash League,66,64,65,15489
+2018,female,T20,Women's Cricket Super League,31,30,20,6732
+2018,female,T20,Women's T20 Challenge Match,1,1,1,246
+2018,female,T20,Women's Twenty20 Asia Cup,15,15,14,3440
+2018,male,IT20,East Asia Cup,3,3,3,601
+2018,male,IT20,ICC World Twenty20 Africa Region Qualifier A,5,5,0,1153
+2018,male,IT20,ICC World Twenty20 Africa Region Qualifier B,11,11,11,2568
+2018,male,IT20,ICC World Twenty20 Africa Region Qualifier C,15,15,15,3401
+2018,male,IT20,ICC World Twenty20 Americas Sub Regional Qualifier A,10,10,10,1659
+2018,male,IT20,ICC World Twenty20 Asia Region Qualifier A,17,17,17,3970
+2018,male,IT20,ICC World Twenty20 Asia Region Qualifier B,17,15,15,2529
+2018,male,IT20,ICC World Twenty20 East Asia-Pacific Region Qualifier A,11,11,11,2444
+2018,male,IT20,ICC World Twenty20 East Asia-Pacific Region Qualifier B,11,11,11,2671
+2018,male,IT20,ICC World Twenty20 Europe Region Qualifier A,8,8,7,1814
+2018,male,IT20,ICC World Twenty20 Europe Region Qualifier B,10,10,8,2314
+2018,male,IT20,ICC World Twenty20 Europe Region Qualifier C,9,8,6,1968
+2018,male,MDM,Plunket Shield,27,18,0,43507
+2018,male,MDM,Sheffield Shield,12,9,12,21470
+2018,male,MDM,Specsavers County Championship,111,87,0,177104
+2018,male,ODI,Asia Cup,8,8,8,4199
+2018,male,ODI,Asia Cup Qualifiers,1,1,1,611
+2018,male,ODI,Australia tour of England,5,5,5,2769
+2018,male,ODI,Bangladesh tour of West Indies and United States of America,3,3,3,1838
+2018,male,ODI,England tour of Australia and New Zealand,10,10,10,5744
+2018,male,ODI,England tour of Sri Lanka,5,4,4,1762
+2018,male,ODI,ICC Cricket World Cup Qualifier (ICC Trophy),16,15,16,8697
+2018,male,ODI,India tour of Ireland and England,3,3,3,1741
+2018,male,ODI,India tour of South Africa,6,6,6,2978
+2018,male,ODI,New Zealand tour of United Arab Emirates,3,2,3,1507
+2018,male,ODI,Pakistan tour of New Zealand,5,5,5,2618
+2018,male,ODI,Pakistan tour of Zimbabwe,5,5,5,2450
+2018,male,ODI,South Africa tour of Australia,3,3,3,1629
+2018,male,ODI,South Africa tour of Sri Lanka,5,5,5,2407
+2018,male,ODI,Tri-Nation Tournament in Bangladesh,7,7,7,3460
+2018,male,ODI,United Arab Emirates Tri-Nation Series,6,6,6,3575
+2018,male,ODI,West Indies tour of Bangladesh,3,3,3,1683
+2018,male,ODI,West Indies tour of India,5,4,5,2585
+2018,male,ODI,Zimbabwe tour of Bangladesh,3,3,3,1767
+2018,male,ODI,Zimbabwe tour of South Africa,3,3,3,1396
+2018,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,6,5,0,3058
+2018,male,ODM,ICC Cricket World Cup Qualifier,10,10,10,5282
+2018,male,ODM,ICC World Cricket League Division Four,15,14,14,7960
+2018,male,ODM,ICC World Cricket League Division Three,13,13,13,7007
+2018,male,ODM,ICC World Cricket League Division Two,18,17,17,9282
+2018,male,ODM,Royal London One-Day Cup,72,70,8,39254
+2018,male,T20,Australia tour of England,1,1,1,245
+2018,male,T20,Australia tour of United Arab Emirates,4,4,4,935
+2018,male,T20,Bangladesh tour of West Indies and United States of America,3,3,3,669
+2018,male,T20,Big Bash League,45,45,45,10640
+2018,male,T20,Caribbean Premier League,33,33,33,7890
+2018,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,6,6,0,1461
+2018,male,T20,England tour of Sri Lanka,1,1,1,243
+2018,male,T20,ICC World XI tour of England,1,1,1,232
+2018,male,T20,India tour of Australia,3,2,2,591
+2018,male,T20,India tour of Ireland and England,5,5,5,1172
+2018,male,T20,India tour of South Africa,3,3,3,741
+2018,male,T20,Indian Premier League,60,60,60,14286
+2018,male,T20,Marylebone Cricket Club Tri-Nation T20 Series,1,0,0,102
+2018,male,T20,Mzansi Super League,30,29,29,6757
+2018,male,T20,Netherlands Tri-Nation T20I Series,6,5,0,1441
+2018,male,T20,New Zealand tour of United Arab Emirates,3,3,3,713
+2018,male,T20,Nidahas Trophy,7,7,7,1715
+2018,male,T20,Pakistan Super League,33,31,33,7755
+2018,male,T20,"Pakistan tour of Ireland, England and Scotland",2,2,2,467
+2018,male,T20,Pakistan tour of New Zealand,3,3,3,711
+2018,male,T20,South Africa tour of Australia,1,1,1,128
+2018,male,T20,South Africa tour of Sri Lanka,1,1,1,203
+2018,male,T20,Sri Lanka tour of Bangladesh,2,2,2,489
+2018,male,T20,Super Smash,19,19,0,4373
+2018,male,T20,Syed Mushtaq Ali Trophy,79,77,0,18593
+2018,male,T20,Trans-Tasman Twenty20 Trophy,7,7,7,1618
+2018,male,T20,Vitality Blast,126,118,116,28492
+2018,male,T20,West Indies tour of Bangladesh,3,3,3,670
+2018,male,T20,West Indies tour of India,3,3,3,743
+2018,male,T20,West Indies tour of New Zealand,2,1,1,286
+2018,male,T20,West Indies tour of Pakistan,3,3,3,672
+2018,male,T20,Zimbabwe Twenty20 Tri-Series,7,7,7,1665
+2018,male,T20,Zimbabwe tour of South Africa,2,2,2,458
+2018,male,Test,Australia tour of South Africa,4,4,4,7826
+2018,male,Test,Australia tour of United Arab Emirates,2,1,2,4493
+2018,male,Test,Bangladesh tour of West Indies and United States of America,2,2,2,2671
+2018,male,Test,England tour of Australia and New Zealand,3,2,3,6636
+2018,male,Test,England tour of Sri Lanka,3,3,3,5965
+2018,male,Test,India tour of Australia,3,3,3,6872
+2018,male,Test,India tour of Ireland and England,5,5,5,9287
+2018,male,Test,India tour of South Africa,3,3,3,5273
+2018,male,Test,New Zealand tour of United Arab Emirates,3,3,3,6278
+2018,male,Test,"Pakistan tour of Ireland, England and Scotland",3,3,3,4741
+2018,male,Test,Pakistan tour of South Africa,1,1,1,1290
+2018,male,Test,South Africa tour of Sri Lanka,2,2,2,3176
+2018,male,Test,Sri Lanka tour of Bangladesh,2,1,2,3881
+2018,male,Test,Sri Lanka tour of New Zealand,2,1,2,4297
+2018,male,Test,Sri Lanka tour of West Indies,3,2,3,5434
+2018,male,Test,West Indies tour of Bangladesh,2,2,2,2881
+2018,male,Test,West Indies tour of India,2,2,2,3127
+2018,male,Test,Zimbabwe tour of Bangladesh,2,2,2,4206
+2019,female,ODI,Australia Women tour of England,3,3,3,1624
+2019,female,ODI,Australia Women tour of West Indies,1,1,1,551
+2019,female,ODI,England Women ODI tour of Malaysia,3,2,2,1403
+2019,female,ODI,England Women in Sri Lanka ODI Series,3,3,0,1531
+2019,female,ODI,England Women tour of India,3,3,3,1680
+2019,female,ODI,ICC Women's Championship,7,7,7,3574
+2019,female,ODI,India Women in West Indies,1,1,1,617
+2019,female,ODI,India Women tour of West Indies,2,2,2,1158
+2019,female,ODI,India in New Zealand ODI Series,3,3,3,1435
+2019,female,ODI,Pakistan Women tour of South Africa,3,2,3,1329
+2019,female,ODI,Pakistan vs West Indies ODI Series,2,2,2,1107
+2019,female,ODI,Rose Bowl,3,3,3,1756
+2019,female,ODI,South Africa Women tour of India,3,3,3,1712
+2019,female,ODI,Sri Lanka in South Africa ODI Series,3,3,3,1696
+2019,female,T20,Australia Women tour of England,3,3,3,719
+2019,female,T20,Australia Women tour of West Indies,3,3,3,630
+2019,female,T20,Bangladesh Women tour of Pakistan,1,1,1,248
+2019,female,T20,Botswana Women tour of Namibia,5,5,0,1181
+2019,female,T20,England Women tour of India,3,3,3,734
+2019,female,T20,England Women tour of Malaysia,3,3,3,730
+2019,female,T20,England Women tour of Sri Lanka,3,3,0,665
+2019,female,T20,ICC Women's T20 World Cup Africa Region Qualifier,12,12,12,2840
+2019,female,T20,ICC Women's T20 World Cup Americas Region Qualifier,2,2,2,499
+2019,female,T20,ICC Women's T20 World Cup Asia Region Qualifier,20,20,19,4360
+2019,female,T20,ICC Women's T20 World Cup East Asia-Pacific Region Qualifier,10,10,10,2116
+2019,female,T20,ICC Women's T20 World Cup Europe Region Qualifier,4,3,0,1056
+2019,female,T20,ICC Women's T20 World Cup Qualifier,17,17,17,3598
+2019,female,T20,India Women tour of New Zealand,3,3,3,728
+2019,female,T20,India Women tour of West Indies,5,5,5,1018
+2019,female,T20,Kwibuka Women's Twenty20 Tournament,3,3,3,566
+2019,female,T20,Nigeria Women tour of Rwanda,1,1,1,255
+2019,female,T20,Pakistan Women tour of South Africa,5,5,5,1181
+2019,female,T20,Saudari Cup,3,3,3,756
+2019,female,T20,South Africa Women tour of India,4,4,4,921
+2019,female,T20,South Asian Games Women's Cricket Competition,4,4,4,527
+2019,female,T20,Sri Lanka Women tour of Australia,3,3,3,686
+2019,female,T20,Sri Lanka Women tour of South Africa,2,2,2,459
+2019,female,T20,West Indies Women tour of England and Ireland,4,4,1,990
+2019,female,T20,West Indies Women tour of Pakistan and United Arab Emirates,3,2,3,738
+2019,female,T20,Women's Big Bash League,73,69,72,17147
+2019,female,T20,Women's Cricket Super League,31,30,31,7123
+2019,female,T20,Women's T20 Blaze,4,4,0,767
+2019,female,T20,Women's T20 Challenge,4,4,4,976
+2019,female,T20,Women's T20I Quadrangular Series (in Netherlands),10,9,0,1966
+2019,female,T20,Women's Twenty20 East Asia Cup,5,5,5,1317
+2019,female,Test,Australia Women tour of England,1,0,1,1962
+2019,male,MDM,Marsh Sheffield Shield,10,7,8,17968
+2019,male,MDM,Plunket Shield,19,12,0,32977
+2019,male,MDM,Sheffield Shield,9,8,9,17446
+2019,male,MDM,Specsavers County Championship,114,72,0,189587
+2019,male,ODI,Australia tour of India,5,5,5,3002
+2019,male,ODI,Australia tour of United Arab Emirates,5,5,5,3000
+2019,male,ODI,Bangladesh tour of New Zealand,3,3,3,1716
+2019,male,ODI,Bangladesh tour of Sri Lanka,3,3,3,1688
+2019,male,ODI,England tour of Ireland,1,1,1,527
+2019,male,ODI,England tour of West Indies,4,4,4,2098
+2019,male,ODI,ICC Men's Cricket World Cup League 2,16,16,15,9014
+2019,male,ODI,ICC World Cricket League Division Two,2,2,2,953
+2019,male,ODI,India tour of Australia,3,3,3,1826
+2019,male,ODI,India tour of New Zealand,5,5,5,2418
+2019,male,ODI,India tour of United States of America and West Indies,3,2,2,1070
+2019,male,ODI,Ireland Tri-Nation Series,6,6,6,3178
+2019,male,ODI,Nepal tour of United Arab Emirates,3,3,3,1420
+2019,male,ODI,Pakistan tour of England,5,4,4,2525
+2019,male,ODI,Pakistan tour of South Africa,5,5,5,2649
+2019,male,ODI,Sri Lanka tour of England and Scotland,1,1,1,513
+2019,male,ODI,Sri Lanka tour of New Zealand,3,3,3,1773
+2019,male,ODI,Sri Lanka tour of Pakistan,2,2,2,1191
+2019,male,ODI,Sri Lanka tour of South Africa,5,5,5,2378
+2019,male,ODI,United Arab Emirates tour of Zimbabwe,3,3,3,1281
+2019,male,ODI,West Indies tour of India,3,3,3,1789
+2019,male,ODI,World Cup,36,34,35,19933
+2019,male,ODI,Zimbabwe tour of Netherlands and Ireland,5,5,0,2918
+2019,male,ODM,CWC Challenge League,15,15,14,8252
+2019,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,7,7,0,3471
+2019,male,ODM,ICC World Cricket League Division Two,16,16,16,8580
+2019,male,ODM,Royal London One-Day Cup,73,69,11,38944
+2019,male,T20,Australia tour of India,2,2,2,495
+2019,male,T20,Bangladesh Premier League,73,72,73,17297
+2019,male,T20,Bangladesh Twenty20 Tri-Series,2,2,2,470
+2019,male,T20,Bangladesh tour of India,3,3,3,705
+2019,male,T20,Big Bash League,62,59,60,14219
+2019,male,T20,Botswana tour of Namibia,4,4,4,927
+2019,male,T20,CSA T20 Challenge,22,21,21,5045
+2019,male,T20,Caribbean Premier League,34,32,33,8076
+2019,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,4,4,0,842
+2019,male,T20,England tour of New Zealand,5,4,5,1115
+2019,male,T20,England tour of West Indies,3,3,3,586
+2019,male,T20,Germany tour of Netherlands,1,1,0,221
+2019,male,T20,ICC Men's T20 World Cup Africa Region Final,9,9,9,1966
+2019,male,T20,ICC Men's T20 World Cup Americas Region Final,11,10,8,2409
+2019,male,T20,ICC Men's T20 World Cup Asia Region Final,9,9,9,1961
+2019,male,T20,ICC Men's T20 World Cup Europe Region Final,13,12,6,2840
+2019,male,T20,ICC Men's T20 World Cup Qualifier,51,51,49,11859
+2019,male,T20,ICC World Twenty20 East Asia-Pacific Region Final,6,5,4,1031
+2019,male,T20,Iberia Cup,5,5,0,1152
+2019,male,T20,India tour of New Zealand,3,3,3,741
+2019,male,T20,India tour of United States of America and West Indies,3,3,3,699
+2019,male,T20,Indian Premier League,60,57,59,14312
+2019,male,T20,Ireland Tri-Nation T20I Series,4,4,3,953
+2019,male,T20,Ireland v Zimbabwe,1,1,0,225
+2019,male,T20,Malaysia Tri-Nation T20I Series,5,4,4,1045
+2019,male,T20,Mzansi Super League,26,24,24,5894
+2019,male,T20,Nepal tour of Malaysia,2,2,2,487
+2019,male,T20,Nepal tour of United Arab Emirates,3,3,3,607
+2019,male,T20,New Zealand tour of Sri Lanka,3,3,3,714
+2019,male,T20,Oman Pentangular T20I Series,9,9,0,2033
+2019,male,T20,Oman Quadrangular T20I Series,6,6,6,1440
+2019,male,T20,Pakistan Super League,34,34,33,8077
+2019,male,T20,Pakistan tour of Australia,3,2,2,548
+2019,male,T20,Pakistan tour of England,1,1,1,243
+2019,male,T20,Pakistan tour of South Africa,3,3,3,753
+2019,male,T20,Singapore Twenty20 Tri-Series,5,5,5,1191
+2019,male,T20,South Africa tour of India,2,2,2,469
+2019,male,T20,South Asian Games Men's Cricket Competition,4,4,4,945
+2019,male,T20,Sri Lanka tour of Australia,3,3,3,678
+2019,male,T20,Sri Lanka tour of New Zealand,1,1,1,237
+2019,male,T20,Sri Lanka tour of Pakistan,3,3,3,729
+2019,male,T20,Sri Lanka tour of South Africa,3,2,3,739
+2019,male,T20,Super Smash,38,34,0,8452
+2019,male,T20,Syed Mushtaq Ali Trophy,261,257,0,58038
+2019,male,T20,United Arab Emirates tour of Netherlands,2,2,0,493
+2019,male,T20,United States of America tour of United Arab Emirates,2,1,1,363
+2019,male,T20,Vanuatu tour of Malaysia,5,5,5,1231
+2019,male,T20,Vitality Blast,112,105,109,25540
+2019,male,T20,West Indies tour of India,3,3,3,744
+2019,male,T20,Zimbabwe tour of Netherlands and Ireland,3,2,0,657
+2019,male,Test,Bangladesh in India Test Series,2,2,2,2433
+2019,male,Test,Bangladesh tour of New Zealand,2,2,2,3183
+2019,male,Test,Basil D'Oliveira Trophy,1,1,1,1771
+2019,male,Test,England in New Zealand Test Series,2,1,2,4755
+2019,male,Test,England tour of West Indies,3,3,3,5305
+2019,male,Test,India in West Indies Test Series,2,2,2,3684
+2019,male,Test,India tour of Australia,1,0,1,1659
+2019,male,Test,Ireland tour of England,1,1,1,1062
+2019,male,Test,New Zealand in Sri Lanka Test Series,2,2,2,3878
+2019,male,Test,Pakistan in Australia Test Series,2,2,2,3807
+2019,male,Test,Pakistan tour of South Africa,2,2,2,3200
+2019,male,Test,South Africa in India Test Series,3,3,3,5714
+2019,male,Test,Sri Lanka in Pakistan Test Series,2,1,2,3050
+2019,male,Test,Sri Lanka tour of Australia,2,2,2,3110
+2019,male,Test,Sri Lanka tour of South Africa,2,2,2,2853
+2019,male,Test,The Ashes,5,4,5,9956
+2019,male,Test,Trans-Tasman Trophy,2,2,2,4068
+2020,female,ODI,New Zealand Women tour of Australia,3,3,3,1564
+2020,female,ODI,South Africa Women in New Zealand ODI Series,3,3,3,1439
+2020,female,ODM,Rachael Heyhoe Flint Trophy,23,23,3,13526
+2020,female,T20,Australia Tri-Nation Women's T20 Series,7,6,7,1711
+2020,female,T20,Germany Women tour of Austria,5,5,5,1231
+2020,female,T20,Germany Women tour of Oman,4,4,4,1026
+2020,female,T20,ICC Women's T20 World Cup,21,20,20,4873
+2020,female,T20,New Zealand Cricket Women's Twenty20,18,18,0,4102
+2020,female,T20,New Zealand Women tour of Australia,3,3,3,715
+2020,female,T20,South Africa Women tour of New Zealand,4,4,0,913
+2020,female,T20,West Indies Women tour of England,5,5,5,1062
+2020,female,T20,Women's Big Bash League,54,49,50,11664
+2020,female,T20,Women's T20 Challenge,4,4,4,880
+2020,male,MDM,Bob Willis Trophy,46,29,0,72091
+2020,male,MDM,Marsh Sheffield Shield,9,8,9,17762
+2020,male,MDM,Plunket Shield,20,17,0,34211
+2020,male,MDM,Sheffield Shield,9,5,9,19590
+2020,male,ODI,Australia tour of England,3,3,3,1831
+2020,male,ODI,Australia tour of India,3,3,3,1742
+2020,male,ODI,Australia tour of South Africa,3,3,3,1763
+2020,male,ODI,England tour of South Africa,3,2,2,1246
+2020,male,ODI,ICC Men's Cricket World Cup League 2,10,10,10,5038
+2020,male,ODI,India tour of Australia,3,3,3,1855
+2020,male,ODI,India tour of New Zealand,3,3,3,1827
+2020,male,ODI,Ireland tour of England,3,3,3,1565
+2020,male,ODI,Ireland tour of West Indies,3,3,3,1620
+2020,male,ODI,New Zealand tour of Australia,1,1,1,552
+2020,male,ODI,West Indies tour of Sri Lanka,3,3,3,1773
+2020,male,ODI,Zimbabwe tour of Bangladesh,3,3,3,1653
+2020,male,ODI,Zimbabwe tour of Pakistan,3,2,3,1730
+2020,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,4,4,0,1974
+2020,male,T20,ACC Eastern Region T20,8,8,5,1729
+2020,male,T20,ACC Western Region T20,7,7,7,1585
+2020,male,T20,Australia tour of England,3,3,3,730
+2020,male,T20,Australia tour of South Africa,3,3,3,693
+2020,male,T20,Balkan Cup,3,3,3,604
+2020,male,T20,Bangladesh Premier League,18,17,18,4360
+2020,male,T20,Bangladesh tour of Pakistan,2,2,2,472
+2020,male,T20,Big Bash League,65,63,63,14470
+2020,male,T20,Caribbean Premier League,33,32,32,7308
+2020,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,6,6,0,1091
+2020,male,T20,England tour of South Africa,6,6,6,1469
+2020,male,T20,Germany tour of Spain,2,2,0,492
+2020,male,T20,Hong Kong tour of Malaysia,5,5,5,1125
+2020,male,T20,India tour of Australia,3,3,3,743
+2020,male,T20,India tour of New Zealand,5,3,5,1241
+2020,male,T20,Indian Premier League,60,56,60,14559
+2020,male,T20,Ireland tour of West Indies,3,2,2,568
+2020,male,T20,Isle of Man tour of Guernsey,1,1,1,196
+2020,male,T20,Lanka Premier League,23,21,22,5158
+2020,male,T20,Luxembourg Twenty20 Tri-Series,3,3,0,746
+2020,male,T20,Pakistan Super League,32,30,31,7123
+2020,male,T20,Pakistan tour of England,3,2,2,591
+2020,male,T20,Pakistan tour of New Zealand,3,3,3,719
+2020,male,T20,Sri Lanka tour of India,2,2,2,450
+2020,male,T20,Super Smash,22,22,0,5397
+2020,male,T20,Vitality Blast,89,82,85,20254
+2020,male,T20,West Indies tour of New Zealand,3,2,2,485
+2020,male,T20,West Indies tour of Sri Lanka,2,2,2,484
+2020,male,T20,Zimbabwe tour of Bangladesh,2,2,2,466
+2020,male,T20,Zimbabwe tour of Pakistan,3,3,3,675
+2020,male,Test,Bangladesh in Pakistan Test Series,1,1,1,1617
+2020,male,Test,Basil D'Oliveira Trophy,3,3,3,6409
+2020,male,Test,India in New Zealand Test Series,2,2,2,2824
+2020,male,Test,India tour of Australia,2,2,2,3106
+2020,male,Test,Pakistan tour of England,3,1,3,4682
+2020,male,Test,Pakistan tour of New Zealand,1,1,1,2588
+2020,male,Test,Sri Lanka tour of South Africa,1,1,1,1730
+2020,male,Test,Sri Lanka tour of Zimbabwe,2,1,2,4910
+2020,male,Test,Trans-Tasman Trophy,1,1,1,2078
+2020,male,Test,West Indies tour of England,3,3,3,5845
+2020,male,Test,West Indies tour of New Zealand,2,2,2,3138
+2020,male,Test,Zimbabwe tour of Bangladesh,1,1,1,1923
+2021,female,ODI,Australia Women tour of New Zealand,3,3,3,1426
+2021,female,ODI,Bangladesh Women in Zimbabwe ODI Series,1,1,1,289
+2021,female,ODI,England Women tour of New Zealand,3,3,0,1599
+2021,female,ODI,ICC Women's Cricket World Cup Qualifier,2,2,2,1080
+2021,female,ODI,India Women tour of Australia,3,3,3,1811
+2021,female,ODI,India Women tour of England,3,3,3,1694
+2021,female,ODI,India Women v South Africa Women,2,2,2,1199
+2021,female,ODI,Ireland Women tour of Zimbabwe,4,4,4,2401
+2021,female,ODI,New Zealand Women tour of England,5,5,5,2852
+2021,female,ODI,Pakistan Women tour of South Africa,3,3,1,1834
+2021,female,ODI,Pakistan Women tour of West Indies,5,5,5,2649
+2021,female,ODI,South Africa Women tour of India,3,3,3,1585
+2021,female,ODI,South Africa Women tour of West Indies,5,4,4,2751
+2021,female,ODI,West Indies Women tour of Pakistan,3,3,3,1731
+2021,female,ODM,ICC Women's Cricket World Cup Qualifier,8,8,5,4248
+2021,female,ODM,Pakistan Women tour of Zimbabwe,1,1,1,523
+2021,female,ODM,Rachael Heyhoe Flint Trophy,30,30,3,16702
+2021,female,T20,Australia Women tour of New Zealand,3,2,2,496
+2021,female,T20,Charlotte Edwards Cup,26,25,3,6153
+2021,female,T20,England Women tour of New Zealand,3,3,3,683
+2021,female,T20,France Women tour of Germany,3,3,3,693
+2021,female,T20,ICC Women's T20 World Cup Africa Region Qualifier,20,20,19,4373
+2021,female,T20,ICC Women's T20 World Cup Americas Region Qualifier,3,3,3,558
+2021,female,T20,ICC Women's T20 World Cup Asia Region Qualifier,13,13,13,2986
+2021,female,T20,ICC Women's T20 World Cup Europe Region Qualifier,10,10,10,1938
+2021,female,T20,India Women tour of Australia,3,2,2,583
+2021,female,T20,India Women tour of England,3,3,3,670
+2021,female,T20,Kwibuka Women's Twenty20 Tournament,11,11,11,2570
+2021,female,T20,Nepal Women tour of Qatar,3,3,3,720
+2021,female,T20,Netherlands Women tour of Ireland,3,3,1,626
+2021,female,T20,New Zealand Cricket Women's Twenty20,31,30,0,6831
+2021,female,T20,New Zealand Women tour of England,3,3,3,730
+2021,female,T20,Norway Women tour of Sweden,1,1,1,184
+2021,female,T20,Pakistan Women tour of South Africa,3,3,1,688
+2021,female,T20,Pakistan Women tour of West Indies,3,3,3,739
+2021,female,T20,Scotland Women tour of Ireland,4,4,4,934
+2021,female,T20,South Africa Women tour of India,3,3,3,674
+2021,female,T20,South Africa Women tour of West Indies,3,2,0,583
+2021,female,T20,Thailand Women tour of Zimbabwe,3,3,0,736
+2021,female,T20,The Hundred Women's Competition,32,32,32,6328
+2021,female,T20,Women's Big Bash League,55,51,53,12699
+2021,female,T20,Women's Super Smash,13,13,0,3181
+2021,female,Test,India Women tour of Australia,1,0,1,1771
+2021,female,Test,India Women tour of England,1,0,1,1947
+2021,male,MDM,Bob Willis Trophy,1,1,0,1473
+2021,male,MDM,County Championship,123,77,1,201510
+2021,male,MDM,Plunket Shield,21,12,0,38810
+2021,male,MDM,Sheffield Shield,21,11,21,38511
+2021,male,ODI,Australia tour of West Indies,3,3,3,1463
+2021,male,ODI,Bangladesh tour of New Zealand,3,3,3,1572
+2021,male,ODI,Bangladesh tour of Zimbabwe,3,3,3,1715
+2021,male,ODI,England tour of India,3,3,3,1751
+2021,male,ODI,ICC Men's Cricket World Cup League 2,11,10,10,5574
+2021,male,ODI,ICC Men's Cricket World Cup Super League,2,2,2,877
+2021,male,ODI,India tour of Sri Lanka,3,3,3,1675
+2021,male,ODI,Ireland tour of Netherlands,3,3,3,1787
+2021,male,ODI,Ireland tour of United Arab Emirates,2,2,2,1140
+2021,male,ODI,Nepal v Papua New Guinea ODI Series,2,2,2,873
+2021,male,ODI,Netherlands tour of South Africa,1,0,0,322
+2021,male,ODI,Pakistan tour of England,3,3,3,1491
+2021,male,ODI,Pakistan tour of South Africa,3,3,3,1849
+2021,male,ODI,Papua New Guinea v United States of America ODI Series,2,2,2,983
+2021,male,ODI,Scotland tour of Netherlands,2,2,0,967
+2021,male,ODI,South Africa tour of Ireland,3,2,2,1449
+2021,male,ODI,South Africa tour of Sri Lanka,3,3,3,1627
+2021,male,ODI,Sri Lanka tour of Bangladesh,3,3,3,1705
+2021,male,ODI,Sri Lanka tour of England,3,2,2,1314
+2021,male,ODI,West Indies tour of Bangladesh,1,1,1,593
+2021,male,ODI,West Indies v Sri Lanka,3,3,3,1799
+2021,male,ODI,Zimbabwe tour of Ireland and Scotland,3,2,2,1262
+2021,male,ODM,Cricket Ireland Inter-Provincial Limited Over Cup,11,9,8,5831
+2021,male,ODM,Royal London One-Day Cup,72,63,0,34695
+2021,male,ODM,The Marsh Cup,23,23,23,11959
+2021,male,ODM,Uganda tour of Namibia,2,2,2,1211
+2021,male,T20,Australia tour of Bangladesh,5,5,5,1180
+2021,male,T20,Australia tour of New Zealand,5,5,5,1178
+2021,male,T20,Australia tour of West Indies,5,5,5,1220
+2021,male,T20,Bangladesh tour of New Zealand,3,3,3,582
+2021,male,T20,Bangladesh tour of Zimbabwe,3,3,3,731
+2021,male,T20,Belgium tour of Malta,5,5,4,1105
+2021,male,T20,Big Bash League,67,67,67,15734
+2021,male,T20,CSA T20 Challenge,16,16,16,3828
+2021,male,T20,Caribbean Premier League,33,32,33,8053
+2021,male,T20,Central Europe Cup,5,5,0,1204
+2021,male,T20,Continental Cup,9,9,8,2312
+2021,male,T20,Cricket Ireland Inter-Provincial Twenty20 Trophy,15,15,15,3356
+2021,male,T20,Cyprus T20 Tri-Series,5,5,3,1083
+2021,male,T20,England tour of India,4,4,4,970
+2021,male,T20,Estonia tour of Cyprus,2,2,2,466
+2021,male,T20,Germany T20 Tri-Series,7,7,7,1622
+2021,male,T20,Germany tour of Spain,3,3,0,731
+2021,male,T20,Ghana tour of Rwanda,4,4,3,899
+2021,male,T20,ICC Men's T20 World Cup,40,40,40,9023
+2021,male,T20,ICC Men's T20 World Cup Africa Region Qualifier,12,12,12,2586
+2021,male,T20,ICC Men's T20 World Cup Americas Region Qualifier,14,13,14,3111
+2021,male,T20,ICC Men's T20 World Cup Asia A Qualifier,7,7,4,1478
+2021,male,T20,ICC Men's T20 World Cup Europe Region Qualifier,12,12,12,2882
+2021,male,T20,ICC Men's T20 World Cup Sub Regional Africa Qualifier,24,24,23,5004
+2021,male,T20,ICC Men's T20 World Cup Sub Regional Africa Qualifier Group A & B,3,3,3,628
+2021,male,T20,India tour of Sri Lanka,3,3,3,701
+2021,male,T20,India v England,1,1,1,217
+2021,male,T20,Indian Premier League,60,59,60,14425
+2021,male,T20,Ireland tour of United Arab Emirates,3,3,2,707
+2021,male,T20,Ireland tour of United States of America and West Indies,2,2,2,491
+2021,male,T20,Lanka Premier League,24,23,23,5237
+2021,male,T20,Namibia v Papua New Guinea T20I Match,1,1,0,250
+2021,male,T20,Namibia v Scotland T20I Match,1,1,1,233
+2021,male,T20,Nepal Tri-Nation T20I Series,7,6,7,1544
+2021,male,T20,New Zealand tour of Bangladesh,5,5,5,1163
+2021,male,T20,New Zealand tour of India,3,3,3,712
+2021,male,T20,Pakistan Super League,34,34,34,8041
+2021,male,T20,Pakistan tour of Bangladesh,3,3,3,728
+2021,male,T20,Pakistan tour of England,3,3,3,735
+2021,male,T20,Pakistan tour of South Africa,4,4,4,936
+2021,male,T20,Pakistan tour of West Indies,4,1,1,331
+2021,male,T20,Pakistan tour of Zimbabwe,3,3,3,739
+2021,male,T20,Papua New Guinea v Scotland T20I Match,1,1,1,233
+2021,male,T20,Portugal T20 Tri-Series,3,3,3,766
+2021,male,T20,Sierra Leone tour of Nigeria,5,5,2,1180
+2021,male,T20,Sofia Twenty20,6,5,5,1231
+2021,male,T20,South Africa tour of Ireland,3,3,3,738
+2021,male,T20,South Africa tour of Pakistan,3,3,3,710
+2021,male,T20,South Africa tour of Sri Lanka,3,3,3,662
+2021,male,T20,South Africa tour of West Indies,5,5,5,1229
+2021,male,T20,Sri Lanka tour of England,3,3,3,701
+2021,male,T20,Sri Lanka tour of West Indies,3,3,3,688
+2021,male,T20,Super Smash,44,43,0,10032
+2021,male,T20,Sweden tour of Denmark,2,2,2,498
+2021,male,T20,Sweden tour of Finland,4,4,0,938
+2021,male,T20,Syed Mushtaq Ali Trophy,181,178,4,42021
+2021,male,T20,The Hundred Men's Competition,32,31,31,6155
+2021,male,T20,Uganda T20 Tri-Series,8,8,4,1884
+2021,male,T20,Uganda tour of Namibia,3,3,3,676
+2021,male,T20,Valletta Cup,6,6,5,1442
+2021,male,T20,Vitality Blast,120,115,118,27750
+2021,male,T20,West Indies tour of Pakistan,3,3,3,740
+2021,male,T20,Zimbabwe tour of Ireland and Scotland,8,8,5,1952
+2021,male,Test,Bangladesh tour of Sri Lanka,1,1,1,2139
+2021,male,Test,Bangladesh tour of Zimbabwe,1,1,1,2428
+2021,male,Test,England tour of India,4,4,4,6473
+2021,male,Test,England tour of Sri Lanka,2,2,2,3978
+2021,male,Test,ICC World Test Championship,1,1,1,1874
+2021,male,Test,India tour of Australia,2,1,2,4983
+2021,male,Test,India tour of England,4,3,4,8035
+2021,male,Test,India tour of South Africa,1,1,1,1748
+2021,male,Test,New Zealand tour of England,2,1,2,3736
+2021,male,Test,New Zealand tour of India,2,1,2,4203
+2021,male,Test,Pakistan tour of Bangladesh,2,2,2,3365
+2021,male,Test,Pakistan tour of New Zealand,1,1,1,1975
+2021,male,Test,Pakistan tour of West Indies,2,2,2,3477
+2021,male,Test,Pakistan tour of Zimbabwe,2,2,2,3104
+2021,male,Test,South Africa tour of Pakistan,2,2,2,4163
+2021,male,Test,South Africa tour of West Indies,2,2,2,2915
+2021,male,Test,Sri Lanka tour of South Africa,1,1,1,1124
+2021,male,Test,Sri Lanka tour of West Indies,2,0,2,4808
+2021,male,Test,Sri Lanka v Bangladesh,1,0,1,2334
+2021,male,Test,The Ashes,3,3,3,5160
+2021,male,Test,West Indies tour of Bangladesh,2,2,2,4802
+2021,male,Test,West Indies tour of Sri Lanka,2,2,2,4129

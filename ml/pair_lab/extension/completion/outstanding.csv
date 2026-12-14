@@ -1,0 +1,60 @@
+game_id,away_name,home_name
+2015_03_CHI_SEA,Chicago Bears,Seattle Seahawks
+2015_04_DAL_NO,Dallas Cowboys,New Orleans Saints
+2015_05_STL_GB,St. Louis Rams,Green Bay Packers
+2015_07_ATL_TEN,Atlanta Falcons,Tennessee Titans
+2015_09_DEN_IND,Denver Broncos,Indianapolis Colts
+2015_12_BAL_CLE,Baltimore Ravens,Cleveland Browns
+2015_13_CAR_NO,Carolina Panthers,New Orleans Saints
+2015_15_CHI_MIN,Chicago Bears,Minnesota Vikings
+2015_16_HOU_TEN,Houston Texans,Tennessee Titans
+2015_17_SEA_ARI,Seattle Seahawks,Arizona Cardinals
+2015_18_SEA_MIN,Seattle Seahawks,Minnesota Vikings
+2016_01_TB_ATL,Tampa Bay Buccaneers,Atlanta Falcons
+2016_02_SF_CAR,San Francisco 49ers,Carolina Panthers
+2016_03_MIN_CAR,Minnesota Vikings,Carolina Panthers
+2016_03_SF_SEA,San Francisco 49ers,Seattle Seahawks
+2016_04_DAL_SF,Dallas Cowboys,San Francisco 49ers
+2016_06_NYJ_ARI,New York Jets,Arizona Cardinals
+2016_09_DAL_CLE,Dallas Cowboys,Cleveland Browns
+2016_10_GB_TEN,Green Bay Packers,Tennessee Titans
+2016_11_NE_SF,New England Patriots,San Francisco 49ers
+2016_12_SD_HOU,San Diego Chargers,Houston Texans
+2016_13_NYG_PIT,New York Giants,Pittsburgh Steelers
+2016_15_TB_DAL,Tampa Bay Buccaneers,Dallas Cowboys
+2016_17_GB_DET,Green Bay Packers,Detroit Lions
+2017_01_ATL_CHI,Atlanta Falcons,Chicago Bears
+2017_02_PHI_KC,Philadelphia Eagles,Kansas City Chiefs
+2017_02_NYJ_OAK,New York Jets,Oakland Raiders
+2017_02_WAS_LA,Washington,Los Angeles Rams
+2017_03_LA_SF,Los Angeles Rams,San Francisco 49ers
+2017_03_HOU_NE,Houston Texans,New England Patriots
+2017_03_CIN_GB,Cincinnati Bengals,Green Bay Packers
+2017_04_TEN_HOU,Tennessee Titans,Houston Texans
+2017_04_OAK_DEN,Oakland Raiders,Denver Broncos
+2017_05_LAC_NYG,Los Angeles Chargers,New York Giants
+2017_08_MIN_CLE,Minnesota Vikings,Cleveland Browns
+2017_09_BUF_NYJ,Buffalo Bills,New York Jets
+2017_10_NO_BUF,New Orleans Saints,Buffalo Bills
+2017_10_CIN_TEN,Cincinnati Bengals,Tennessee Titans
+2017_10_MIA_CAR,Miami Dolphins,Carolina Panthers
+2017_11_BAL_GB,Baltimore Ravens,Green Bay Packers
+2017_13_DET_BAL,Detroit Lions,Baltimore Ravens
+2017_14_WAS_LAC,Washington,Los Angeles Chargers
+2017_17_HOU_IND,Houston Texans,Indianapolis Colts
+2018_06_SF_GB,San Francisco 49ers,Green Bay Packers
+2018_07_NO_BAL,New Orleans Saints,Baltimore Ravens
+2018_13_LA_DET,Los Angeles Rams,Detroit Lions
+2018_15_MIA_MIN,Miami Dolphins,Minnesota Vikings
+2018_16_CHI_SF,Chicago Bears,San Francisco 49ers
+2019_02_CHI_DEN,Chicago Bears,Denver Broncos
+2019_03_MIA_DAL,Miami Dolphins,Dallas Cowboys
+2019_04_CAR_HOU,Carolina Panthers,Houston Texans
+2019_05_NYJ_PHI,New York Jets,Philadelphia Eagles
+2019_06_SEA_CLE,Seattle Seahawks,Cleveland Browns
+2019_08_TB_TEN,Tampa Bay Buccaneers,Tennessee Titans
+2019_11_ATL_CAR,Atlanta Falcons,Carolina Panthers
+2019_12_PIT_CIN,Pittsburgh Steelers,Cincinnati Bengals
+2019_13_PHI_MIA,Philadelphia Eagles,Miami Dolphins
+2019_16_JAX_ATL,Jacksonville Jaguars,Atlanta Falcons
+2019_17_CLE_CIN,Cleveland Browns,Cincinnati Bengals

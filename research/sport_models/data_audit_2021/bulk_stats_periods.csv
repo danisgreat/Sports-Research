@@ -1,0 +1,786 @@
+collection,file,period,competition,season,rows,distinct_event_ids,date_field,event_id_field
+bulk_stats,american_football/data/coaches.csv,label_2021,NFL,2021,34,,,
+bulk_stats,american_football/data/draft_picks.csv,label_2021,NFL,2021,259,,,
+bulk_stats,american_football/data/games.csv,calendar_2021,NFL,2021,240,240,gameday,game_id
+bulk_stats,american_football/data/games.csv,label_2021,NFL,2021,285,285,gameday,game_id
+bulk_stats,american_football/data/standings.csv,label_2021,NFL,2021,32,,,
+bulk_stats,american_football/data/teams.csv,label_2021,NFL,2021,32,,,
+bulk_stats,american_football/data/trades.csv,label_2021,NFL,2021,280,,,
+bulk_stats,american_football_r2/data/cfl_coaches.csv,label_2021,CFL,2021,9,,,
+bulk_stats,american_football_r2/data/cfl_coaching_staff.csv,label_2021,CFL,2021,167,,,
+bulk_stats,american_football_r2/data/cfl_games.csv,calendar_2021,CFL,2021,68,68,date,game_id
+bulk_stats,american_football_r2/data/cfl_games.csv,label_2021,CFL,2021,68,68,date,game_id
+bulk_stats,american_football_r2/data/cfl_greycup_linescore.csv,label_2021,CFL,2021,2,,,
+bulk_stats,american_football_r2/data/cfl_greycup_officials.csv,label_2021,CFL,2021,11,,,
+bulk_stats,american_football_r2/data/cfl_greycup_player_stats.csv,label_2021,CFL,2021,310,,,
+bulk_stats,american_football_r2/data/cfl_rosters.csv,label_2021,CFL,2021,739,,,
+bulk_stats,american_football_r2/data/cfl_team_schedules.csv,calendar_2021,CFL,2021,136,,date,
+bulk_stats,american_football_r2/data/cfl_team_schedules.csv,label_2021,CFL,2021,136,,date,
+bulk_stats,american_football_r2/data/nfl_head_coaches_wiki.csv,label_2021,NFL,2021,32,,,
+bulk_stats,american_football_r2/data/nfl_rosters_2021_2026.csv,label_2021,NFL,2021,2592,,,
+bulk_stats,baseball_r2/data/coaches_mlb.csv,label_2021,,2021,396,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,ABL,2020,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,CARIBBEAN_SERIES,2020,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,LBPRC,2020,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,LIDOM,2020,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,LMP,2020,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2020,LVBP,2020,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,AAA_IL,2021,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,AAA_PCL,2021,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,AFL,2021,3,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,CARIBBEAN_SERIES,2021,1,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,LBPRC,2021,3,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,LIDOM,2021,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,LMB,2021,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,LMP,2021,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,LVBP,2021,2,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,MLB,2021,4,,,
+bulk_stats,baseball_r2/data/coverage.csv,label_2021,NCAA_D1,2021,1,,,
+bulk_stats,baseball_r2/data/crosscheck_statsapi_vs_retrosheet.csv,label_2021,,2021,1,,,
+bulk_stats,baseball_r2/data/draft_mlb.csv.gz,label_2021,,2021,612,,,
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,AAA_IL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,AAA_PCL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,ABL,2020,68,68,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,AFL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,CARIBBEAN_SERIES,2020,18,18,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LBPRC,2020,7,7,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LBPRC,2021,9,9,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LIDOM,2020,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LIDOM,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LMB,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LMP,2020,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LMP,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LVBP,2020,10,9,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,LVBP,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,MLB,2021,2474,2466,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,calendar_2021,NCAA_D1,2021,40,40,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,ABL,2020,68,68,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,CARIBBEAN_SERIES,2020,18,18,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,LBPRC,2020,7,7,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,LIDOM,2020,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,LMP,2020,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2020,LVBP,2020,10,9,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,AAA_IL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,AAA_PCL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,AFL,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,CARIBBEAN_SERIES,2021,18,18,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,LBPRC,2021,9,9,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,LIDOM,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,LMB,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,LMP,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,LVBP,2021,10,10,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,MLB,2021,2474,2466,date_local,game_pk
+bulk_stats,baseball_r2/data/game_details.csv.gz,label_2021,NCAA_D1,2021,40,40,date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,AAA_IL,2021,1387,1300,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,AAA_PCL,2021,670,650,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,ABL,2020,90,78,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,AFL,2021,92,92,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,CARIBBEAN_SERIES,2020,18,18,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LBPRC,2020,15,12,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LBPRC,2021,86,76,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LIDOM,2020,20,20,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LIDOM,2021,131,130,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LMB,2021,726,668,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LMP,2020,44,43,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LMP,2021,363,359,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LVBP,2020,64,60,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,LVBP,2021,210,207,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,MLB,2021,2968,2885,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,calendar_2021,NCAA_D1,2021,40,40,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,ABL,2020,90,78,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,CARIBBEAN_SERIES,2020,18,18,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,LBPRC,2020,15,12,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,LIDOM,2020,20,20,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,LMP,2020,44,43,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2020,LVBP,2020,64,60,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,AAA_IL,2021,1387,1300,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,AAA_PCL,2021,670,650,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,AFL,2021,92,92,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,CARIBBEAN_SERIES,2021,18,18,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,LBPRC,2021,112,97,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,LIDOM,2021,160,159,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,LMB,2021,726,668,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,LMP,2021,386,382,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,LVBP,2021,247,244,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,MLB,2021,2968,2885,game_date_local,game_pk
+bulk_stats,baseball_r2/data/games.csv.gz,label_2021,NCAA_D1,2021,40,40,game_date_local,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,ABL,2020,550,68,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,CARIBBEAN_SERIES,2020,163,18,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,LBPRC,2020,106,12,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,LIDOM,2020,181,20,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,LMP,2020,404,43,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2020,LVBP,2020,491,57,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,AAA_IL,2021,11508,1283,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,AAA_PCL,2021,5806,642,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,AFL,2021,804,92,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,CARIBBEAN_SERIES,2021,163,18,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,LBPRC,2021,864,96,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,LIDOM,2021,1450,159,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,LMB,2021,5821,656,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,LMP,2021,3495,381,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,LVBP,2021,2202,244,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,MLB,2021,25830,2882,,game_pk
+bulk_stats,baseball_r2/data/linescore_innings.csv.gz,label_2021,NCAA_D1,2021,345,40,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,ABL,2020,1325,68,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,CARIBBEAN_SERIES,2020,375,18,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,LBPRC,2020,156,7,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,LIDOM,2020,228,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,LMP,2020,203,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2020,LVBP,2020,219,9,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,AAA_IL,2021,217,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,AAA_PCL,2021,193,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,AFL,2021,199,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,CARIBBEAN_SERIES,2021,402,18,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,LBPRC,2021,190,9,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,LIDOM,2021,210,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,LMB,2021,208,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,LMP,2021,207,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,LVBP,2021,210,10,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,MLB,2021,62595,2466,,game_pk
+bulk_stats,baseball_r2/data/lineups.csv.gz,label_2021,NCAA_D1,2021,869,40,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,ABL,2020,230,68,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,CARIBBEAN_SERIES,2020,78,18,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,LBPRC,2020,28,7,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,LIDOM,2020,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,LMP,2020,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2020,LVBP,2020,40,9,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,AAA_IL,2021,31,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,AAA_PCL,2021,30,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,AFL,2021,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,CARIBBEAN_SERIES,2021,78,18,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,LBPRC,2021,36,9,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,LIDOM,2021,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,LMB,2021,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,LMP,2021,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,LVBP,2021,40,10,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,MLB,2021,9969,2466,,game_pk
+bulk_stats,baseball_r2/data/officials.csv.gz,label_2021,NCAA_D1,2021,154,40,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,ABL,2020,1326,68,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,CARIBBEAN_SERIES,2020,375,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,LBPRC,2020,156,7,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,LIDOM,2020,228,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,LMP,2020,203,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2020,LVBP,2020,219,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,AAA_IL,2021,217,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,AAA_PCL,2021,193,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,AFL,2021,199,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,CARIBBEAN_SERIES,2021,402,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,LBPRC,2021,190,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,LIDOM,2021,210,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,LMB,2021,208,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,LMP,2021,207,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,LVBP,2021,210,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,MLB,2021,62596,2466,,game_pk
+bulk_stats,baseball_r2/data/player_game_batting.csv.gz,label_2021,NCAA_D1,2021,869,40,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,ABL,2020,1788,68,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,CARIBBEAN_SERIES,2020,544,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,LBPRC,2020,227,7,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,LIDOM,2020,340,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,LMP,2020,300,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2020,LVBP,2020,337,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,AAA_IL,2021,290,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,AAA_PCL,2021,278,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,AFL,2021,305,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,CARIBBEAN_SERIES,2021,591,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,LBPRC,2021,282,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,LIDOM,2021,326,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,LMB,2021,319,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,LMP,2021,322,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,LVBP,2021,344,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,MLB,2021,73111,2466,,game_pk
+bulk_stats,baseball_r2/data/player_game_fielding.csv.gz,label_2021,NCAA_D1,2021,1194,40,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,ABL,2020,473,68,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,CARIBBEAN_SERIES,2020,169,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,LBPRC,2020,73,7,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,LIDOM,2020,112,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,LMP,2020,97,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2020,LVBP,2020,118,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,AAA_IL,2021,94,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,AAA_PCL,2021,92,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,AFL,2021,106,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,CARIBBEAN_SERIES,2021,189,18,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,LBPRC,2021,92,9,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,LIDOM,2021,116,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,LMB,2021,111,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,LMP,2021,115,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,LVBP,2021,134,10,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,MLB,2021,22041,2466,,game_pk
+bulk_stats,baseball_r2/data/player_game_pitching.csv.gz,label_2021,NCAA_D1,2021,328,40,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,ABL,2020,3301,68,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,CARIBBEAN_SERIES,2020,1011,18,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,LBPRC,2020,585,7,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,LIDOM,2020,1158,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,LMP,2020,630,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2020,LVBP,2020,998,9,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,AAA_IL,2021,591,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,AAA_PCL,2021,572,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,AFL,2021,760,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,CARIBBEAN_SERIES,2021,1156,18,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,LBPRC,2021,603,9,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,LIDOM,2021,884,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,LMB,2021,607,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,LMP,2021,611,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,LVBP,2021,748,10,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,MLB,2021,129670,2466,,game_pk
+bulk_stats,baseball_r2/data/players.csv.gz,label_2021,NCAA_D1,2021,3259,40,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,ABL,2020,4708,68,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,CARIBBEAN_SERIES,2020,1352,18,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,LBPRC,2020,563,7,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,LIDOM,2020,742,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,LMP,2020,767,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2020,LVBP,2020,815,9,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,AAA_IL,2021,789,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,AAA_PCL,2021,840,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,AFL,2021,791,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,CARIBBEAN_SERIES,2021,1338,18,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,LBPRC,2021,713,9,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,LIDOM,2021,735,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,LMB,2021,827,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,LMP,2021,746,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,LVBP,2021,813,10,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,MLB,2021,185563,2466,,game_pk
+bulk_stats,baseball_r2/data/plays.csv.gz,label_2021,NCAA_D1,2021,3063,40,,game_pk
+bulk_stats,baseball_r2/data/retrosheet_earned_runs.csv.gz,label_2021,,2021,21949,2466,,game_id
+bulk_stats,baseball_r2/data/retrosheet_game_info.csv.gz,label_2021,,2021,76445,2466,,game_id
+bulk_stats,baseball_r2/data/retrosheet_gamelog.csv.gz,calendar_2021,MLB,2021,2429,,date,
+bulk_stats,baseball_r2/data/retrosheet_gamelog.csv.gz,label_2021,MLB,2021,2429,,date,
+bulk_stats,baseball_r2/data/retrosheet_lineups.csv.gz,label_2021,,2021,77257,2466,,game_id
+bulk_stats,baseball_r2/data/retrosheet_plays.csv.gz,label_2021,,2021,220509,2466,,game_id
+bulk_stats,baseball_r2/data/retrosheet_rosters.csv,label_2021,,2021,1748,,,
+bulk_stats,baseball_r2/data/retrosheet_teams.csv,label_2021,A,2021,16,,,
+bulk_stats,baseball_r2/data/retrosheet_teams.csv,label_2021,N,2021,16,,,
+bulk_stats,baseball_r2/data/rosters_mlb.csv,label_2021,,2021,1702,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,AAA E,2021,2777,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,AAA W,2021,1364,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,AL,2021,1494,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,ALPB,2021,798,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,CBB,2021,796,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,MEX,2021,1318,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,MLBDL,2021,59,,,
+bulk_stats,baseball_r2/data/season_player_fielding.csv.gz,label_2021,NL,2021,1510,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,AAA E,2021,1006,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,AAA W,2021,500,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,AL,2021,670,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,ALPB,2021,377,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,CBB,2021,430,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,MEX,2021,357,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,MLBDL,2021,29,,,
+bulk_stats,baseball_r2/data/season_player_hitting.csv.gz,label_2021,NL,2021,904,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,AAA E,2021,772,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,AAA W,2021,406,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,AL,2021,502,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,ALPB,2021,251,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,CBB,2021,319,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,MEX,2021,407,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,MLBDL,2021,17,,,
+bulk_stats,baseball_r2/data/season_player_pitching.csv.gz,label_2021,NL,2021,522,,,
+bulk_stats,baseball_r2/data/season_team_fielding.csv,label_2021,,2021,60,,,
+bulk_stats,baseball_r2/data/season_team_hitting.csv,label_2021,,2021,60,,,
+bulk_stats,baseball_r2/data/season_team_pitching.csv,label_2021,,2021,60,,,
+bulk_stats,baseball_r2/data/standings.csv,label_2021,,2021,78,,,
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,ABL,2020,408,68,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,CARIBBEAN_SERIES,2020,108,18,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,LBPRC,2020,42,7,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,LIDOM,2020,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,LMP,2020,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2020,LVBP,2020,60,9,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,AAA_IL,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,AAA_PCL,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,AFL,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,CARIBBEAN_SERIES,2021,108,18,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,LBPRC,2021,54,9,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,LIDOM,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,LMB,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,LMP,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,LVBP,2021,60,10,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,MLB,2021,14844,2466,,game_pk
+bulk_stats,baseball_r2/data/team_game_stats.csv.gz,label_2021,NCAA_D1,2021,240,40,,game_pk
+bulk_stats,baseball_r2/data/teams.csv,label_2021,,2021,501,,,
+bulk_stats,baseball_r2/data/transactions_mlb.csv.gz,calendar_2021,,2021,17035,,date,
+bulk_stats,baseball_r2/data/transactions_mlb.csv.gz,label_2021,,2021,17035,,date,
+bulk_stats,baseball_r2/data/venues.csv,label_2020,,2020,10,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,CPBL,2021,24,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,KBO,2021,8,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,LMB,2021,14,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,MLB,2021,92,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,NCAA,2021,14,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,NPB,2021,29,,,
+bulk_stats,baseball_r2/data/wiki_linescores.csv,label_2021,WINTER,2021,2,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,AAA,2021,3,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,ABL,2021,2,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,CPBL,2021,3,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,KBO,2021,3,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,LMB,2021,2,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,MLB,2021,9,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,NCAA,2021,3,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,NPB,2021,4,,,
+bulk_stats,baseball_r2/data/wiki_pages.csv,label_2021,WINTER,2021,5,,,
+bulk_stats,baseball_r2/data/wiki_series_games.csv,label_2021,CPBL,2021,12,,date_text,
+bulk_stats,baseball_r2/data/wiki_series_games.csv,label_2021,KBO,2021,15,,date_text,
+bulk_stats,baseball_r2/data/wiki_series_games.csv,label_2021,LMB,2021,72,,date_text,
+bulk_stats,baseball_r2/data/wiki_series_games.csv,label_2021,MLB,2021,68,,date_text,
+bulk_stats,baseball_r2/data/wiki_series_games.csv,label_2021,NPB,2021,15,,date_text,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,ABL,2021,1,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,CPBL,2021,30,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,KBO,2021,10,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,LMB,2021,27,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,MLB,2021,84,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,NCAA,2021,22,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,NPB,2021,33,,,
+bulk_stats,baseball_r2/data/wiki_tables.jsonl.gz,label_2021,WINTER,2021,10,,,
+bulk_stats,basketball_r2/data/nbl_games.csv,calendar_2021,Australia NBL,2021-22,25,25,date,game_id
+bulk_stats,basketball_r2/data/wiki_games.csv,calendar_2021,EuroLeague,2021-22,156,,date,
+bulk_stats,basketball_r2/data/wiki_games.csv,calendar_2021,Spain Liga ACB,2021-22,4,,date,
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Australia Women tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Australia tour of Bangladesh,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Australia tour of New Zealand,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Australia tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Bangladesh Women in Zimbabwe ODI Series,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Bangladesh tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Bangladesh tour of Sri Lanka,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Bangladesh tour of Zimbabwe,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Belgium tour of Malta,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Big Bash League,2020/21,40,40,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Big Bash League,2021/22,27,27,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Bob Willis Trophy,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,CSA T20 Challenge,2020/21,16,16,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Caribbean Premier League,2021,33,33,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Central Europe Cup,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Charlotte Edwards Cup,2021,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Continental Cup,2021,9,9,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,County Championship,2021,123,123,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Cricket Ireland Inter-Provincial Limited Over Cup,2021,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Cricket Ireland Inter-Provincial Twenty20 Trophy,2021,15,15,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Cyprus T20 Tri-Series,2021/22,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,England Women tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,England tour of India,2020/21,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,England tour of Sri Lanka,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Estonia tour of Cyprus,2021/22,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,France Women tour of Germany,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Germany T20 Tri-Series,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Germany tour of Spain,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ghana tour of Rwanda,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's Cricket World Cup League 2,2021,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's Cricket World Cup League 2,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's Cricket World Cup Super League,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup,2021/22,40,40,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Africa Region Qualifier,2021/22,12,12,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Americas Region Qualifier,2021/22,14,14,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Asia A Qualifier,2021/22,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Europe Region Qualifier,2021/22,12,12,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Sub Regional Africa Qualifier,2021/22,24,24,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Men's T20 World Cup Sub Regional Africa Qualifier Group A & B,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Women's Cricket World Cup Qualifier,2021/22,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Women's T20 World Cup Africa Region Qualifier,2021,20,20,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Women's T20 World Cup Americas Region Qualifier,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Women's T20 World Cup Asia Region Qualifier,2021/22,13,13,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC Women's T20 World Cup Europe Region Qualifier,2021,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,ICC World Test Championship,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India Women tour of Australia,2021/22,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India Women tour of England,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India Women v South Africa Women,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India tour of Australia,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India tour of England,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India tour of South Africa,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India tour of Sri Lanka,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,India v England,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Indian Premier League,2021,60,60,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ireland Women tour of Zimbabwe,2021/22,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ireland tour of Netherlands,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ireland tour of United Arab Emirates,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ireland tour of United Arab Emirates,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Ireland tour of United States of America and West Indies,2021/22,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Kwibuka Women's Twenty20 Tournament,2021,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Lanka Premier League,2021/22,24,24,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Namibia v Papua New Guinea T20I Match,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Namibia v Scotland T20I Match,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Nepal Tri-Nation T20I Series,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Nepal Women tour of Qatar,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Nepal v Papua New Guinea ODI Series,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Netherlands Women tour of Ireland,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Netherlands tour of South Africa,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand Cricket Women's Twenty20,2020/21,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand Cricket Women's Twenty20,2021/22,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand Women tour of England,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand tour of Bangladesh,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand tour of England,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,New Zealand tour of India,2021/22,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Norway Women tour of Sweden,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan Super League,2020/21,14,14,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan Super League,2021,20,20,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan Women tour of South Africa,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan Women tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan Women tour of Zimbabwe,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of Bangladesh,2021/22,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of England,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of New Zealand,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of South Africa,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of West Indies,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Pakistan tour of Zimbabwe,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Papua New Guinea v Scotland T20I Match,2021/22,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Papua New Guinea v United States of America ODI Series,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Plunket Shield,2020/21,12,12,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Plunket Shield,2021/22,9,9,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Portugal T20 Tri-Series,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Rachael Heyhoe Flint Trophy,2021,30,30,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Royal London One-Day Cup,2021,72,72,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Scotland Women tour of Ireland,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Scotland tour of Netherlands,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sheffield Shield,2020/21,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sheffield Shield,2021/22,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sierra Leone tour of Nigeria,2021/22,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sofia Twenty20,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa Women tour of India,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa Women tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa tour of Ireland,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa tour of Pakistan,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa tour of Sri Lanka,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,South Africa tour of West Indies,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sri Lanka tour of Bangladesh,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sri Lanka tour of England,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sri Lanka tour of South Africa,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sri Lanka tour of West Indies,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sri Lanka v Bangladesh,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Super Smash,2020/21,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Super Smash,2021/22,18,18,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sweden tour of Denmark,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Sweden tour of Finland,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Syed Mushtaq Ali Trophy,2020/21,92,92,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Syed Mushtaq Ali Trophy,2021/22,89,89,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Thailand Women tour of Zimbabwe,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,The Ashes,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,The Hundred Men's Competition,2021,32,32,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,The Hundred Women's Competition,2021,32,32,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,The Marsh Cup,2020/21,14,14,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,The Marsh Cup,2021/22,9,9,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Uganda T20 Tri-Series,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Uganda tour of Namibia,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Valletta Cup,2021/22,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Vitality Blast,2021,120,120,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,West Indies Women tour of Pakistan,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,West Indies tour of Bangladesh,2020/21,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,West Indies tour of Pakistan,2021/22,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,West Indies tour of Sri Lanka,2021/22,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,West Indies v Sri Lanka,2020/21,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Women's Big Bash League,2021/22,55,55,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Women's Super Smash,2021/22,13,13,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,calendar_2021,Zimbabwe tour of Ireland and Scotland,2021,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Australia Women tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Australia tour of New Zealand,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Bangladesh tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Big Bash League,2020/21,40,40,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,CSA T20 Challenge,2020/21,16,16,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,England Women tour of New Zealand,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,England tour of India,2020/21,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,England tour of Sri Lanka,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,ICC Men's Cricket World Cup Super League,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,India Women v South Africa Women,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,India tour of Australia,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,India v England,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Ireland tour of United Arab Emirates,2020/21,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,New Zealand Cricket Women's Twenty20,2020/21,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Pakistan Super League,2020/21,14,14,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Pakistan Women tour of South Africa,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Pakistan Women tour of Zimbabwe,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Pakistan tour of New Zealand,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Plunket Shield,2020/21,12,12,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Sheffield Shield,2020/21,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,South Africa Women tour of India,2020/21,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,South Africa tour of Pakistan,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Sri Lanka tour of South Africa,2020/21,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Sri Lanka tour of West Indies,2020/21,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Super Smash,2020/21,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,Syed Mushtaq Ali Trophy,2020/21,92,92,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,The Marsh Cup,2020/21,14,14,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,West Indies tour of Bangladesh,2020/21,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2020_21,West Indies v Sri Lanka,2020/21,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Australia tour of Bangladesh,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Australia tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Bangladesh tour of Sri Lanka,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Bangladesh tour of Zimbabwe,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Belgium tour of Malta,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Bob Willis Trophy,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Caribbean Premier League,2021,33,33,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Central Europe Cup,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Charlotte Edwards Cup,2021,26,26,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Continental Cup,2021,9,9,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,County Championship,2021,123,123,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Cricket Ireland Inter-Provincial Limited Over Cup,2021,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Cricket Ireland Inter-Provincial Twenty20 Trophy,2021,15,15,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,France Women tour of Germany,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Germany T20 Tri-Series,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Germany tour of Spain,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Ghana tour of Rwanda,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,ICC Men's Cricket World Cup League 2,2021,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,ICC Women's T20 World Cup Africa Region Qualifier,2021,20,20,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,ICC Women's T20 World Cup Europe Region Qualifier,2021,10,10,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,ICC World Test Championship,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,India Women tour of England,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,India tour of England,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,India tour of Sri Lanka,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Indian Premier League,2021,60,60,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Ireland tour of Netherlands,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Kwibuka Women's Twenty20 Tournament,2021,11,11,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Nepal Tri-Nation T20I Series,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Nepal v Papua New Guinea ODI Series,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Netherlands Women tour of Ireland,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,New Zealand Women tour of England,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,New Zealand tour of Bangladesh,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,New Zealand tour of England,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Norway Women tour of Sweden,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan Super League,2021,20,20,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan Women tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan tour of England,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan tour of South Africa,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan tour of West Indies,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Pakistan tour of Zimbabwe,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Papua New Guinea v United States of America ODI Series,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Portugal T20 Tri-Series,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Rachael Heyhoe Flint Trophy,2021,30,30,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Royal London One-Day Cup,2021,72,72,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Scotland Women tour of Ireland,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Scotland tour of Netherlands,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sofia Twenty20,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,South Africa Women tour of West Indies,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,South Africa tour of Ireland,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,South Africa tour of Sri Lanka,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,South Africa tour of West Indies,2021,7,7,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sri Lanka tour of Bangladesh,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sri Lanka tour of England,2021,6,6,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sri Lanka v Bangladesh,2021,1,1,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sweden tour of Denmark,2021,2,2,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Sweden tour of Finland,2021,4,4,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Thailand Women tour of Zimbabwe,2021,3,3,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,The Hundred Men's Competition,2021,32,32,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,The Hundred Women's Competition,2021,32,32,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Uganda T20 Tri-Series,2021,8,8,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Uganda tour of Namibia,2021,5,5,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Vitality Blast,2021,120,120,start_date,match_id
+bulk_stats,cricket/data/matches.csv.gz,label_2021,Zimbabwe tour of Ireland and Scotland,2021,11,11,start_date,match_id
+bulk_stats,fox_r2/data/nfl/games.csv,calendar_2021,NFL,2021,1,1,date,game_id
+bulk_stats,fox_r2/data/nfl/games.csv,label_2021,NFL,2021,1,1,date,game_id
+bulk_stats,fox_r2/data/nfl/linescores.csv,label_2021,NFL,2021,10,1,,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_defensive.csv,calendar_2021,NFL,2021,37,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_defensive.csv,label_2021,NFL,2021,37,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_fumbles.csv,calendar_2021,NFL,2021,6,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_fumbles.csv,label_2021,NFL,2021,6,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_kick_return.csv,calendar_2021,NFL,2021,1,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_kick_return.csv,label_2021,NFL,2021,1,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_kicking.csv,calendar_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_kicking.csv,label_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_passing.csv,calendar_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_passing.csv,label_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_punt_return.csv,calendar_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_punt_return.csv,label_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_punting.csv,calendar_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_punting.csv,label_2021,NFL,2021,2,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_receiving.csv,calendar_2021,NFL,2021,15,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_receiving.csv,label_2021,NFL,2021,15,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_rushing.csv,calendar_2021,NFL,2021,11,1,date,game_id
+bulk_stats,fox_r2/data/nfl/player_game_stats_rushing.csv,label_2021,NFL,2021,11,1,date,game_id
+bulk_stats,fox_r2/data/nfl/team_game_stats.csv,label_2021,NFL,2021,162,1,,game_id
+bulk_stats,ice_hockey/data/games.csv,calendar_2021,Liiga,2021-22,252,252,date_local,game_id
+bulk_stats,ice_hockey_r2/data/games.csv.gz,calendar_2021,CHL,2021–22,24,24,date,game_id
+bulk_stats,ice_hockey_r2/data/games.csv.gz,calendar_2021,NCAA D1,2021–22,587,587,date,game_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,Men's Internationals,2021,12,12,,match_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,NRL,2021,201,201,,match_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,NRLW,2021,18,18,,match_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,State of Origin,2021,3,3,,match_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,Super League,2021,159,159,,match_id
+bulk_stats,rugby_league/data/_match_index.csv,label_2021,Women's State of Origin,2021,2,2,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,Men's Internationals,2021,12,7,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,NRL,2021,403,201,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,NRLW,2021,36,18,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,State of Origin,2021,6,3,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,Super League,2021,276,138,,match_id
+bulk_stats,rugby_league/data/coaches.csv,label_2021,Women's State of Origin,2021,2,1,,match_id
+bulk_stats,rugby_league/data/games.csv,calendar_2021,Men's Internationals,2021,12,12,date,match_id
+bulk_stats,rugby_league/data/games.csv,calendar_2021,NRL,2021,201,201,date,match_id
+bulk_stats,rugby_league/data/games.csv,calendar_2021,State of Origin,2021,3,3,date,match_id
+bulk_stats,rugby_league/data/games.csv,calendar_2021,Super League,2021,155,155,date,match_id
+bulk_stats,rugby_league/data/games.csv,calendar_2021,Women's State of Origin,2021,1,1,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,Men's Internationals,2021,12,12,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,NRL,2021,201,201,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,NRLW,2021,18,18,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,State of Origin,2021,3,3,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,Super League,2021,155,155,date,match_id
+bulk_stats,rugby_league/data/games.csv,label_2021,Women's State of Origin,2021,1,1,date,match_id
+bulk_stats,rugby_league/data/nrlcom_match_events.csv.gz,label_2021,NRL,2021,9903,201,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_match_events.csv.gz,label_2021,NRLW,2021,910,18,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_match_events.csv.gz,label_2021,State of Origin,2021,130,3,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_match_events.csv.gz,label_2021,Women's State of Origin,2021,51,1,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_matches.csv,label_2021,NRL,2021,201,201,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_matches.csv,label_2021,NRLW,2021,18,18,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_matches.csv,label_2021,State of Origin,2021,3,3,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_matches.csv,label_2021,Women's State of Origin,2021,1,1,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_player_match_stats.csv.gz,label_2021,NRL,2021,7172,201,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_player_match_stats.csv.gz,label_2021,NRLW,2021,648,18,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_player_match_stats.csv.gz,label_2021,State of Origin,2021,108,3,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_player_match_stats.csv.gz,label_2021,Women's State of Origin,2021,36,1,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_team_match_stats.csv.gz,label_2021,NRL,2021,12760,198,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_team_match_stats.csv.gz,label_2021,NRLW,2021,1074,18,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_team_match_stats.csv.gz,label_2021,State of Origin,2021,190,3,,nrl_match_id
+bulk_stats,rugby_league/data/nrlcom_team_match_stats.csv.gz,label_2021,Women's State of Origin,2021,60,1,,nrl_match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,Men's Internationals,2021,404,12,,match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,NRL,2021,6833,201,,match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,NRLW,2021,610,18,,match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,State of Origin,2021,102,3,,match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,Super League,2021,4678,138,,match_id
+bulk_stats,rugby_league/data/player_game_stats.csv.gz,label_2021,Women's State of Origin,2021,34,1,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,Men's Internationals,2021,129,12,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,NRL,2021,1923,201,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,NRLW,2021,162,18,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,State of Origin,2021,20,3,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,Super League,2021,1301,138,,match_id
+bulk_stats,rugby_league/data/scoresheet_events.csv.gz,label_2021,Women's State of Origin,2021,5,1,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,Men's Internationals,2021,24,12,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,NRL,2021,402,201,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,NRLW,2021,36,18,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,State of Origin,2021,6,3,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,Super League,2021,310,155,,match_id
+bulk_stats,rugby_league/data/team_game_stats.csv,label_2021,Women's State of Origin,2021,2,1,,match_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Challenge Cup,2021,45,45,,game_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Currie Cup,2021,36,36,,game_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Hilux NPC,2021,69,69,,game_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Investec Champions Cup,2021,71,71,,game_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Major League Rugby,2021,99,99,,game_id
+bulk_stats,rugby_r2/data/games.csv,label_2021,Pro D2,2021,245,245,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Challenge Cup,2021,1886,41,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Currie Cup,2021,1564,34,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Hilux NPC,2021,2438,53,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Investec Champions Cup,2021,2760,60,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Major League Rugby,2021,4554,99,,game_id
+bulk_stats,rugby_r2/data/player_game_stats.csv.gz,label_2021,Pro D2,2021,3772,82,,game_id
+bulk_stats,rugby_r2/data/scoring_events.csv.gz,label_2021,Challenge Cup,2021,1968,41,,game_id
+bulk_stats,rugby_r2/data/scoring_events.csv.gz,label_2021,Hilux NPC,2021,2644,53,,game_id
+bulk_stats,rugby_r2/data/scoring_events.csv.gz,label_2021,Investec Champions Cup,2021,2905,60,,game_id
+bulk_stats,rugby_r2/data/scoring_events.csv.gz,label_2021,Major League Rugby,2021,4484,99,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Challenge Cup,2021,90,45,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Currie Cup,2021,72,36,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Hilux NPC,2021,138,69,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Investec Champions Cup,2021,142,71,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Major League Rugby,2021,198,99,,game_id
+bulk_stats,rugby_r2/data/team_game_stats.csv,label_2021,Pro D2,2021,490,245,,game_id
+bulk_stats,rugby_r2/league/data/_match_index.csv,label_2021,Challenge Cup,2021,27,27,,match_id
+bulk_stats,rugby_r2/league/data/_match_index.csv,label_2021,Championship,2021,159,159,,match_id
+bulk_stats,rugby_r2/league/data/_match_index.csv,label_2021,NSW Cup,2021,110,110,,match_id
+bulk_stats,rugby_r2/league/data/_match_index.csv,label_2021,Queensland Cup,2021,142,142,,match_id
+bulk_stats,rugby_r2/league/data/coaches.csv,label_2021,Challenge Cup,2021,54,27,,match_id
+bulk_stats,rugby_r2/league/data/coaches.csv,label_2021,Championship,2021,292,146,,match_id
+bulk_stats,rugby_r2/league/data/coaches.csv,label_2021,NSW Cup,2021,140,70,,match_id
+bulk_stats,rugby_r2/league/data/coaches.csv,label_2021,Queensland Cup,2021,17,17,,match_id
+bulk_stats,rugby_r2/league/data/games.csv,calendar_2021,Challenge Cup,2021,27,27,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,calendar_2021,Championship,2021,159,159,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,calendar_2021,NSW Cup,2021,110,110,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,calendar_2021,Queensland Cup,2021,142,142,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,label_2021,Challenge Cup,2021,27,27,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,label_2021,Championship,2021,159,159,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,label_2021,NSW Cup,2021,110,110,date,match_id
+bulk_stats,rugby_r2/league/data/games.csv,label_2021,Queensland Cup,2021,142,142,date,match_id
+bulk_stats,rugby_r2/league/data/player_game_stats.csv.gz,label_2021,Challenge Cup,2021,918,27,,match_id
+bulk_stats,rugby_r2/league/data/player_game_stats.csv.gz,label_2021,Championship,2021,4958,146,,match_id
+bulk_stats,rugby_r2/league/data/player_game_stats.csv.gz,label_2021,NSW Cup,2021,2423,70,,match_id
+bulk_stats,rugby_r2/league/data/player_game_stats.csv.gz,label_2021,Queensland Cup,2021,4473,128,,match_id
+bulk_stats,rugby_r2/league/data/scoresheet_events.csv.gz,label_2021,Challenge Cup,2021,242,27,,match_id
+bulk_stats,rugby_r2/league/data/scoresheet_events.csv.gz,label_2021,Championship,2021,1517,146,,match_id
+bulk_stats,rugby_r2/league/data/scoresheet_events.csv.gz,label_2021,NSW Cup,2021,717,70,,match_id
+bulk_stats,rugby_r2/league/data/scoresheet_events.csv.gz,label_2021,Queensland Cup,2021,1380,128,,match_id
+bulk_stats,rugby_r2/league/data/team_game_stats.csv,label_2021,Challenge Cup,2021,54,27,,match_id
+bulk_stats,rugby_r2/league/data/team_game_stats.csv,label_2021,Championship,2021,318,159,,match_id
+bulk_stats,rugby_r2/league/data/team_game_stats.csv,label_2021,NSW Cup,2021,220,110,,match_id
+bulk_stats,rugby_r2/league/data/team_game_stats.csv,label_2021,Queensland Cup,2021,284,142,,match_id
+bulk_stats,rugby_r2/wiki/data/union_coaches.csv,label_2021,japan-rugby-league-one,2021,16,,,
+bulk_stats,rugby_r2/wiki/data/union_coaches.csv,label_2021,major-league-rugby,2021,12,,,
+bulk_stats,rugby_r2/wiki/data/union_coaches.csv,label_2021,the-rugby-championship,2021,4,,,
+bulk_stats,rugby_union/data/_page_index.csv,calendar_2021,,202100,63,63,date,game_id
+bulk_stats,rugby_union/data/_page_index.csv,calendar_2021,,202101,49,49,date,game_id
+bulk_stats,rugby_union/data/games.csv,label_2021,British & Irish Lions,2021,9,9,,game_id
+bulk_stats,rugby_union/data/games.csv,label_2021,Internationals,2021,30,30,,game_id
+bulk_stats,rugby_union/data/games.csv,label_2021,Rugby Championship,2021,12,12,,game_id
+bulk_stats,rugby_union/data/games.csv,label_2021,Six Nations,2021,15,15,,game_id
+bulk_stats,rugby_union/data/games.csv,label_2021,Super Rugby Pacific,2021,69,69,,game_id
+bulk_stats,rugby_union/data/player_game_stats.csv.gz,label_2021,British & Irish Lions,2021,417,9,,game_id
+bulk_stats,rugby_union/data/player_game_stats.csv.gz,label_2021,Internationals,2021,1380,30,,game_id
+bulk_stats,rugby_union/data/player_game_stats.csv.gz,label_2021,Rugby Championship,2021,552,12,,game_id
+bulk_stats,rugby_union/data/player_game_stats.csv.gz,label_2021,Six Nations,2021,690,15,,game_id
+bulk_stats,rugby_union/data/player_game_stats.csv.gz,label_2021,Super Rugby Pacific,2021,3174,69,,game_id
+bulk_stats,rugby_union/data/scoring_events.csv.gz,label_2021,British & Irish Lions,2021,434,9,,game_id
+bulk_stats,rugby_union/data/scoring_events.csv.gz,label_2021,Internationals,2021,1239,24,,game_id
+bulk_stats,rugby_union/data/scoring_events.csv.gz,label_2021,Rugby Championship,2021,603,12,,game_id
+bulk_stats,rugby_union/data/scoring_events.csv.gz,label_2021,Six Nations,2021,730,15,,game_id
+bulk_stats,rugby_union/data/scoring_events.csv.gz,label_2021,Super Rugby Pacific,2021,3359,69,,game_id
+bulk_stats,rugby_union/data/team_game_stats.csv,label_2021,British & Irish Lions,2021,18,9,,game_id
+bulk_stats,rugby_union/data/team_game_stats.csv,label_2021,Internationals,2021,60,30,,game_id
+bulk_stats,rugby_union/data/team_game_stats.csv,label_2021,Rugby Championship,2021,24,12,,game_id
+bulk_stats,rugby_union/data/team_game_stats.csv,label_2021,Six Nations,2021,30,15,,game_id
+bulk_stats,rugby_union/data/team_game_stats.csv,label_2021,Super Rugby Pacific,2021,138,69,,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,Bundesliga,2021-22,153,153,date,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,English Premier League,2021-22,183,183,date,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,La Liga,2021-22,182,182,date,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,Ligue 1,2021-22,188,188,date,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,Serie A,2021-22,189,189,date,game_id
+bulk_stats,soccer/data/games.csv,calendar_2021,UEFA Champions League,2021-22,96,96,date,game_id
+bulk_stats,soccer/data/player_game_stats.csv,calendar_2021,Ligue 1,2021-22,440,11,date,sb_match_id
+bulk_stats,soccer/data/statsbomb_games.csv,calendar_2021,Ligue 1,2021-22,11,11,date,sb_match_id
+bulk_stats,soccer/data/team_game_stats.csv,calendar_2021,Ligue 1,2021-22,22,11,date,sb_match_id
+bulk_stats,soccer_r2/data/_results_files_openfootball.csv,label_2021,BRA-SA,2021,1,,,
+bulk_stats,soccer_r2/data/_team_map_extras.csv,label_2021,BRA-SA,2021,20,,,
+bulk_stats,soccer_r2/data/_team_map_wikipedia.csv,label_2021,BRA-SA,2021,20,,,
+bulk_stats,soccer_r2/data/_team_map_wikipedia_manager_tables.csv,label_2021,BRA-SA,2021,20,,,
+bulk_stats,soccer_r2/data/_wiki_pages.csv,label_2021,BRA-SA,2021,1,,,
+bulk_stats,soccer_r2/data/_xcheck_extras_vs_openfootball.csv,label_2021,BRA-SA,2021,1,,,
+bulk_stats,soccer_r2/data/_xcheck_wikipedia_vs_openfootball.csv,label_2021,BRA-SA,2021,1,,,
+bulk_stats,soccer_r2/data/brasileirao_cards.csv,label_2021,BRA-SA,2021,1790,374,,source_game_id
+bulk_stats,soccer_r2/data/brasileirao_games.csv,calendar_2021,BRA-SA,2021,380,380,date,source_game_id
+bulk_stats,soccer_r2/data/brasileirao_games.csv,label_2021,BRA-SA,2021,380,380,date,source_game_id
+bulk_stats,soccer_r2/data/brasileirao_goals.csv,label_2021,BRA-SA,2021,842,336,,source_game_id
+bulk_stats,soccer_r2/data/brasileirao_team_game_stats.csv,label_2021,BRA-SA,2021,760,380,,source_game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,calendar_2021,A-League Men,2021-22,31,31,date,game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,calendar_2021,Brasileiro Serie A,2021,380,380,date,game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,calendar_2021,EFL Championship,2021-22,281,281,date,game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,calendar_2021,Eredivisie,2021-22,162,162,date,game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,calendar_2021,Primeira Liga,2021-22,141,141,date,game_id
+bulk_stats,soccer_r2/data/games_openfootball_r2.csv,label_2021,Brasileiro Serie A,2021,380,380,date,game_id
+bulk_stats,soccer_r2/data/m11_cards.csv,calendar_2021,ENG-PL,2021-22,716,172,date,source_game_id
+bulk_stats,soccer_r2/data/m11_cards.csv,calendar_2021,UEFA-CL,2021-22,36,19,date,source_game_id
+bulk_stats,soccer_r2/data/m11_goals.csv,calendar_2021,ENG-PL,2021-22,508,171,date,source_game_id
+bulk_stats,soccer_r2/data/m11_goals.csv,calendar_2021,UEFA-CL,2021-22,58,22,date,source_game_id
+bulk_stats,soccer_r2/data/m11_lineups.csv.gz,calendar_2021,ENG-PL,2021-22,5278,183,date,source_game_id
+bulk_stats,soccer_r2/data/m11_lineups.csv.gz,calendar_2021,UEFA-CL,2021-22,386,24,date,source_game_id
+bulk_stats,soccer_r2/data/m11_matches.csv,calendar_2021,EFL Championship,2021-22,281,281,date,source_game_id
+bulk_stats,soccer_r2/data/m11_matches.csv,calendar_2021,Premier League,2021-22,183,183,date,source_game_id
+bulk_stats,soccer_r2/data/m11_matches.csv,calendar_2021,UEFA Champions League,2021-22,96,96,date,source_game_id
+bulk_stats,soccer_r2/data/m11_subs.csv.gz,calendar_2021,ENG-PL,2021-22,1024,183,date,source_game_id
+bulk_stats,soccer_r2/data/m11_subs.csv.gz,calendar_2021,UEFA-CL,2021-22,103,24,date,source_game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,AUS-AL,2021-22,62,31,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,BRA-SA,2021,760,380,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,ENG-CH,2021-22,562,281,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,ENG-PL,2021-22,366,183,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,ESP-LL,2021-22,364,182,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,FRA-L1,2021-22,376,188,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,GER-BL,2021-22,306,153,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,ITA-SA,2021-22,378,189,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,NED-ED,2021-22,324,162,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,calendar_2021,POR-PL,2021-22,282,141,date,game_id
+bulk_stats,soccer_r2/data/managers_by_game_derived.csv.gz,label_2021,BRA-SA,2021,760,380,date,game_id
+bulk_stats,soccer_r2/data/wiki_cl_matches.csv,calendar_2021,UEFA-CL,2021-22,96,,date,
+bulk_stats,soccer_r2/data/wiki_footballbox_goals.csv,calendar_2021,UEFA-CL,2021-22,297,,date,
+bulk_stats,soccer_r2/data/wiki_footballbox_matches.csv,calendar_2021,UEFA-CL,2021-22,96,,date,
+bulk_stats,soccer_r2/data/wiki_managerial_changes.csv,label_2021,BRA-SA,2021,36,,,
+bulk_stats,soccer_r2/data/wiki_managers_season.csv,label_2021,BRA-SA,2021,20,,,
+bulk_stats,soccer_r2/data/wiki_results.csv.gz,label_2021,BRA-SA,2021,380,,,
+bulk_stats,soccer_r2/data/wiki_results_matrix.csv,label_2021,BRA-SA,2021,380,,,
+bulk_stats,tennis/data/_excluded_events.csv,label_2021,ATP,2021,176,,,
+bulk_stats,tennis/data/_excluded_events.csv,label_2021,WTA,2021,414,,,
+bulk_stats,tennis/data/matches.csv.gz,calendar_2021,ATP,2021,2380,2380,date,match_id
+bulk_stats,tennis/data/matches.csv.gz,calendar_2021,WTA,2021,2239,2239,date,match_id
+bulk_stats,tennis/data/matches.csv.gz,label_2021,ATP,2021,2380,2380,date,match_id
+bulk_stats,tennis/data/matches.csv.gz,label_2021,WTA,2021,2239,2239,date,match_id
+bulk_stats,tennis/data/tournaments.csv,label_2021,ATP,2021,58,,start_date,
+bulk_stats,tennis/data/tournaments.csv,label_2021,WTA,2021,48,,start_date,
+bulk_stats,tennis_r2/data/_coverage.csv,label_2021,ATP,2021,1,,,
+bulk_stats,tennis_r2/data/_coverage.csv,label_2021,WTA,2021,1,,,
+bulk_stats,tennis_r2/data/match_stats.csv.gz,calendar_2021,ATP,2021,2659,2359,date,te_match_id
+bulk_stats,tennis_r2/data/match_stats.csv.gz,calendar_2021,WTA,2021,251,251,date,te_match_id
+bulk_stats,tennis_r2/data/match_stats.csv.gz,label_2021,ATP,2021,2659,2359,date,te_match_id
+bulk_stats,tennis_r2/data/match_stats.csv.gz,label_2021,WTA,2021,251,251,date,te_match_id

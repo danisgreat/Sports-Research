@@ -1,0 +1,243 @@
+year,code,league,venue,city,weather,ground,games,mean_points,first_seen,last_seen
+2015,111,Telstra Premiership,1300SMILES Stadium,Townsville,Fine,Good,1,32.0,2015-03-07,2015-03-07
+2015,111,Telstra Premiership,1300SMILES Stadium,Townsville,,Good,1,39.0,2015-09-19,2015-09-19
+2015,111,Telstra Premiership,AAMI Park,Melbourne,,Good,1,44.0,2015-09-26,2015-09-26
+2015,111,Telstra Premiership,Accor Stadium,Sydney,,Good,1,21.0,2015-09-12,2015-09-12
+2015,111,Telstra Premiership,Allianz Stadium,Sydney,,Good,3,42.666666666666664,2015-09-11,2015-09-18
+2015,111,Telstra Premiership,BlueBet Stadium,Penrith,Fine,Good,1,42.0,2015-03-08,2015-03-08
+2015,111,Telstra Premiership,Cbus Super Stadium,Gold Coast,Fine,Good,1,37.0,2015-03-07,2015-03-07
+2015,111,Telstra Premiership,CommBank Stadium,Sydney,Fine,Good,1,54.0,2015-03-06,2015-03-06
+2015,111,Telstra Premiership,McDonald Jones Stadium,Newcastle,Fine,Good,1,38.0,2015-03-07,2015-03-07
+2015,111,Telstra Premiership,Netstrata Jubilee Stadium,Sydney,Fine,Good,1,16.0,2015-03-09,2015-03-09
+2015,111,Telstra Premiership,PointsBet Stadium,Sydney,,Fair,1,44.0,2015-03-08,2015-03-08
+2015,111,Telstra Premiership,Stadium Australia,Sydney,,Good,1,33.0,2015-10-04,2015-10-04
+2015,111,Telstra Premiership,Suncorp Stadium,Brisbane,Fine,Good,1,42.0,2015-03-05,2015-03-05
+2015,111,Telstra Premiership,Suncorp Stadium,Brisbane,,Good,2,35.5,2015-09-12,2015-09-25
+2015,115,NRL State Championship,ANZ Stadium,,,Good,1,38.0,2015-10-04,2015-10-04
+2015,116,Ampol State of Origin,ANZ Stadium,,,Good,1,21.0,2015-05-27,2015-05-27
+2015,116,Ampol State of Origin,Melbourne Cricket Ground,,,Good,1,48.0,2015-06-17,2015-06-17
+2015,116,Ampol State of Origin,Suncorp Stadium,,,Fair,1,58.0,2015-07-08,2015-07-08
+2015,119,Witzer Pre-Season Challenge,Aubrey Keech Reserve,Sydney,Fine,Good,1,52.0,2015-02-21,2015-02-21
+2015,119,Witzer Pre-Season Challenge,Barlow Park,Cairns,Fine,Good,1,70.0,2015-03-01,2015-03-01
+2015,119,Witzer Pre-Season Challenge,Central Coast Stadium,Gosford,Fine,Good,1,32.0,2015-02-21,2015-02-21
+2015,119,Witzer Pre-Season Challenge,Central Coast Stadium,Gosford,Fine,,1,40.0,2015-02-21,2015-02-21
+2015,119,Witzer Pre-Season Challenge,Panthers Stadium,Penrith,Fine,Fair,1,42.0,2015-02-21,2015-02-21
+2015,119,Witzer Pre-Season Challenge,Panthers Stadium,Penrith,Fine,Good,1,48.0,2015-02-25,2015-02-25
+2015,133,Internationals,Cbus Super Stadium,Gold Coast,Fine,Good,2,33.0,2015-05-02,2015-05-02
+2015,133,Internationals,DW Stadium,Wigan,Rain,,1,34.0,2015-11-14,2015-11-14
+2015,133,Internationals,Hull College Craven Park,Hull,Fine,Good,1,38.0,2015-11-01,2015-11-01
+2015,133,Internationals,Suncorp Stadium,Brisbane,Fine,Good,1,34.0,2015-05-03,2015-05-03
+2015,133,Internationals,The Stadium,London,Fine,Good,1,11.0,2015-11-07,2015-11-07
+2015,134,World Club Challenge,DW Stadium,,Fine,Muddy,1,26.0,2015-02-21,2015-02-21
+2015,134,World Club Challenge,Halliwell Jones Stadium,,Fine,Slippery,1,28.0,2015-02-20,2015-02-20
+2015,134,World Club Challenge,Langtree Park,,,Fair,1,38.0,2015-02-22,2015-02-22
+2015,135,Womenʼs Internationals,Suncorp Stadium,,Fine,Good,1,36.0,2015-05-03,2015-05-03
+2015,145,Harvey Norman All Stars,Cbus Super Stadium,Gold Coast,,Good,1,26.0,2015-02-13,2015-02-13
+2016,111,Telstra Premiership,1300SMILES Stadium,Townsville,Rain and Thunder,Good,1,34.0,2016-03-05,2016-03-05
+2016,111,Telstra Premiership,1300SMILES Stadium,,Fine,Good,1,46.0,2016-09-16,2016-09-16
+2016,111,Telstra Premiership,4 Pines Park,Sydney,Fine,Good,1,34.0,2016-03-04,2016-03-04
+2016,111,Telstra Premiership,AAMI Park,Melbourne,Cloudy,Good,1,26.0,2016-09-24,2016-09-24
+2016,111,Telstra Premiership,AAMI Park,Melbourne,Fine,Good,1,34.0,2016-03-07,2016-03-07
+2016,111,Telstra Premiership,AAMI Park,,Cloudy,Good,1,26.0,2016-09-10,2016-09-10
+2016,111,Telstra Premiership,Accor Stadium,Sydney,Fine,Good,1,26.0,2016-10-02,2016-10-02
+2016,111,Telstra Premiership,Allianz Stadium,Sydney,Fine,Good,2,46.0,2016-03-06,2016-09-11
+2016,111,Telstra Premiership,Allianz Stadium,,Fine,Good,1,52.0,2016-09-23,2016-09-23
+2016,111,Telstra Premiership,Campbelltown Sports Stadium,Sydney,Fine,Good,1,60.0,2016-03-05,2016-03-05
+2016,111,Telstra Premiership,Cbus Super Stadium,Gold Coast,Partly Cloudy,Good,1,42.0,2016-03-06,2016-03-06
+2016,111,Telstra Premiership,CommBank Stadium,Sydney,Fine,Good,1,21.0,2016-03-03,2016-03-03
+2016,111,Telstra Premiership,GIO Stadium,Canberra,Fine,Good,1,52.0,2016-03-05,2016-03-05
+2016,111,Telstra Premiership,GIO Stadium,Canberra,Rain,Good,1,34.0,2016-09-17,2016-09-17
+2016,111,Telstra Premiership,GIO Stadium,,Light Rain,Good,1,30.0,2016-09-10,2016-09-10
+2016,111,Telstra Premiership,Suncorp Stadium,,Rain,Good,1,72.0,2016-09-09,2016-09-09
+2016,115,NRL State Championship,ANZ Stadium,,Unknown,Good,1,66.0,2016-10-02,2016-10-02
+2016,116,Ampol State of Origin,ANZ Stadium,,Light Rain,,1,10.0,2016-06-01,2016-06-01
+2016,116,Ampol State of Origin,ANZ Stadium,,,Good,1,32.0,2016-07-13,2016-07-13
+2016,116,Ampol State of Origin,Suncorp Stadium,,,Good,1,42.0,2016-06-22,2016-06-22
+2016,133,Internationals,Apia Park,,Fine,Good,1,38.0,2016-10-08,2016-10-08
+2016,133,Internationals,Bankwest Stadium,,,Good,2,35.0,2016-05-07,2016-05-07
+2016,133,Internationals,McDonald Jones Stadium,,,Good,1,16.0,2016-05-06,2016-05-06
+2016,133,Internationals,nib Stadium,,Fine,Good,1,32.0,2016-10-15,2016-10-15
+2016,134,World Club Challenge,DW Stadium,,Unknown,,1,54.0,2016-02-20,2016-02-20
+2016,134,World Club Challenge,Headingley Carnegie Stadium,,Unknown,,1,42.0,2016-02-21,2016-02-21
+2016,145,Harvey Norman All Stars,Suncorp Stadium,Brisbane,Fine,,1,20.0,2016-02-13,2016-02-13
+2016,148,Australian Schoolboys,Dolphin Stadium,Brisbane,,,1,76.0,2016-07-31,2016-07-31
+2016,156,Ampol Women’s State of Origin,Cbus Super Stadium,Gold Coast,Fine,Good,1,12.0,2016-07-23,2016-07-23
+2017,111,Telstra Premiership,1300SMILES Stadium,Townsville,Rain and Thunder,Fair,1,36.0,2017-03-04,2017-03-04
+2017,111,Telstra Premiership,4 Pines Park,Sydney,Partly Cloudy,Good,1,32.0,2017-03-05,2017-03-05
+2017,111,Telstra Premiership,AAMI Park,Melbourne,Cloudy,Good,1,34.0,2017-09-09,2017-09-09
+2017,111,Telstra Premiership,AAMI Park,Melbourne,Fine,Good,1,30.0,2017-09-22,2017-09-22
+2017,111,Telstra Premiership,Accor Stadium,Sydney,Fine,Good,1,40.0,2017-10-01,2017-10-01
+2017,111,Telstra Premiership,Accor Stadium,Sydney,Partly Cloudy,Good,1,40.0,2017-09-16,2017-09-16
+2017,111,Telstra Premiership,Accor Stadium,Sydney,Rain,Slippery,1,52.0,2017-03-03,2017-03-03
+2017,111,Telstra Premiership,Allianz Stadium,Sydney,Fine,Good,3,35.333333333333336,2017-09-09,2017-09-23
+2017,111,Telstra Premiership,Allianz Stadium,Sydney,Partly Cloudy,Good,1,46.0,2017-09-08,2017-09-08
+2017,111,Telstra Premiership,Belmore Sports Ground,Sydney,Rain,Good,1,18.0,2017-03-03,2017-03-03
+2017,111,Telstra Premiership,Cbus Super Stadium,Gold Coast,Light Rain,Good,1,50.0,2017-03-04,2017-03-04
+2017,111,Telstra Premiership,Mt Smart Stadium,Auckland,Fine,Fair,1,48.0,2017-03-05,2017-03-05
+2017,111,Telstra Premiership,Netstrata Jubilee Stadium,Sydney,Showers,Fair,1,52.0,2017-03-04,2017-03-04
+2017,111,Telstra Premiership,PointsBet Stadium,Sydney,Fine,Fair,1,44.0,2017-03-02,2017-03-02
+2017,111,Telstra Premiership,Suncorp Stadium,Brisbane,Fine,Good,1,19.0,2017-09-15,2017-09-15
+2017,115,NRL Intrust Super Championship,ANZ Stadium,,,Good,1,60.0,2017-10-01,2017-10-01
+2017,116,Ampol State of Origin,ANZ Stadium,,,Good,1,34.0,2017-06-21,2017-06-21
+2017,116,Ampol State of Origin,Suncorp Stadium,,Fine,Good,1,32.0,2017-05-31,2017-05-31
+2017,116,Ampol State of Origin,Suncorp Stadium,,,Good,1,28.0,2017-07-12,2017-07-12
+2017,119,Witzer Pre-Season Challenge,Accor Stadium,Sydney,,Good,1,46.0,2017-02-19,2017-02-19
+2017,119,Witzer Pre-Season Challenge,Arena Manawatu,,,Good,1,32.0,2017-02-19,2017-02-19
+2017,119,Witzer Pre-Season Challenge,BlueBet Stadium,Penrith,,Good,1,24.0,2017-02-18,2017-02-18
+2017,119,Witzer Pre-Season Challenge,Campbelltown Stadium,,,Good,1,34.0,2017-02-17,2017-02-17
+2017,119,Witzer Pre-Season Challenge,Industree Group Stadium,Gosford,Showers,Slippery,1,46.0,2017-02-18,2017-02-18
+2017,119,Witzer Pre-Season Challenge,North Hobart Oval,Hobart,,Good,1,52.0,2017-02-18,2017-02-18
+2017,119,Witzer Pre-Season Challenge,Seiffert Oval,Queanbeyan,,,1,44.0,2017-02-18,2017-02-18
+2017,133,Internationals,Campbelltown Stadium,Sydney,Fine,Good,2,52.0,2017-05-06,2017-05-06
+2017,133,Internationals,Campbelltown Stadium,Sydney,Partly Cloudy,Good,1,40.0,2017-05-06,2017-05-06
+2017,133,Internationals,GIO Stadium,Canberra,Partly Cloudy,Good,1,42.0,2017-05-05,2017-05-05
+2017,134,World Club Challenge,DW Stadium,,Unknown,Good,1,28.0,2017-02-19,2017-02-19
+2017,134,World Club Challenge,Halliwell Jones Stadium,,Unknown,Good,1,45.0,2017-02-18,2017-02-18
+2017,145,Harvey Norman All Stars,McDonald Jones Stadium,Newcastle,,Good,1,42.0,2017-02-10,2017-02-10
+2017,156,Ampol Women’s State of Origin,WIN Stadium,Wollongong,,Good,1,28.0,2017-07-23,2017-07-23
+2017,169,Harvey Norman Women's All Stars,McDonald Jones Stadium,Newcastle,Fine,Good,1,18.0,2017-02-10,2017-02-10
+2018,111,Telstra Premiership,1300SMILES Stadium,Townsville,Partly Cloudy,Good,1,34.0,2018-03-09,2018-03-09
+2018,111,Telstra Premiership,AAMI Park,Melbourne,Partly Cloudy,Good,2,42.5,2018-09-07,2018-09-21
+2018,111,Telstra Premiership,Accor Stadium,Sydney,Cloudy,Good,1,39.0,2018-09-08,2018-09-08
+2018,111,Telstra Premiership,Accor Stadium,Sydney,Partly Cloudy,Good,3,23.333333333333332,2018-03-10,2018-09-30
+2018,111,Telstra Premiership,Allianz Stadium,Sydney,Cloudy,Good,1,33.0,2018-09-08,2018-09-08
+2018,111,Telstra Premiership,Allianz Stadium,Sydney,Partly Cloudy,Good,2,28.5,2018-09-14,2018-09-22
+2018,111,Telstra Premiership,BlueBet Stadium,Penrith,Fine,Good,1,38.0,2018-03-11,2018-03-11
+2018,111,Telstra Premiership,Cbus Super Stadium,Gold Coast,Light Rain,Good,1,58.0,2018-03-11,2018-03-11
+2018,111,Telstra Premiership,McDonald Jones Stadium,Newcastle,Partly Cloudy,Good,1,37.0,2018-03-09,2018-03-09
+2018,111,Telstra Premiership,Netstrata Jubilee Stadium,Sydney,,Good,1,46.0,2018-03-08,2018-03-08
+2018,111,Telstra Premiership,Optus Stadium,Perth,Partly Cloudy,Good,2,53.0,2018-03-10,2018-03-10
+2018,111,Telstra Premiership,Suncorp Stadium,Brisbane,Partly Cloudy,Good,1,66.0,2018-09-09,2018-09-09
+2018,115,NRL State Championship,ANZ Stadium,,Fine,Good,1,60.0,2018-09-30,2018-09-30
+2018,116,Ampol State of Origin,ANZ Stadium,,Fine,Good,1,32.0,2018-06-24,2018-06-24
+2018,116,Ampol State of Origin,Melbourne Cricket Ground,,Partly Cloudy,Good,1,34.0,2018-06-06,2018-06-06
+2018,116,Ampol State of Origin,Suncorp Stadium,,Light Rain,Good,1,30.0,2018-07-11,2018-07-11
+2018,119,Witzer Pre-Season Challenge,Belmore Sports Ground,Sydney,Fine,Good,1,34.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,Campbelltown Sports Stadium,Sydney,,Good,1,36.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,Central Coast Stadium,Gosford,,Good,1,54.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,Glen Willow Oval,Mudgee,,Good,1,40.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,Maitland Sports Ground,Newcastle,,Good,1,32.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,PNG Football Stadium,Port Moresby,Fine,Good,1,38.0,2018-02-24,2018-02-24
+2018,119,Witzer Pre-Season Challenge,Suncorp Stadium,Brisbane,,Slippery,1,30.0,2018-02-23,2018-02-23
+2018,119,Witzer Pre-Season Challenge,Sunshine Coast Stadium,Sunshine Coast,,Good,1,34.0,2018-02-24,2018-02-24
+2018,133,Internationals,Anfield,Liverpool,Light Rain,Good,1,34.0,2018-11-04,2018-11-04
+2018,133,Internationals,Campbelltown Sports Stadium,Sydney,Fine,Good,1,40.0,2018-06-23,2018-06-23
+2018,133,Internationals,Campbelltown Stadium,Sydney,Partly Cloudy,Good,1,60.0,2018-06-23,2018-06-23
+2018,133,Internationals,Elland Road,,,Good,1,34.0,2018-11-11,2018-11-11
+2018,133,Internationals,MKM Stadium,Hull,Partly Cloudy,Good,1,34.0,2018-10-27,2018-10-27
+2018,133,Internationals,Mile High Stadium,Denver,,Good,1,54.0,2018-06-23,2018-06-23
+2018,133,Internationals,Mt Smart Stadium,Auckland,Partly Cloudy,Good,3,54.666666666666664,2018-10-13,2018-10-20
+2018,133,Internationals,Oil Search National Football Stadium,Port Moresby,Fine,Good,1,52.0,2018-10-06,2018-10-06
+2018,134,World Club Challenge,AAMI Park,Melbourne,,Good,1,42.0,2018-02-16,2018-02-16
+2018,134,World Club Challenge,Accor Stadium,Sydney,,Good,2,34.0,2018-02-17,2018-02-17
+2018,135,Womenʼs Internationals,Mt Smart Stadium,,Partly Cloudy,Good,1,50.0,2018-10-13,2018-10-13
+2018,135,Womenʼs Internationals,Oil Search National Football Stadium,,Fine,Good,1,44.0,2018-10-06,2018-10-06
+2018,148,Australian Schoolboys,Belmore Sports Ground,,,,1,50.0,2018-07-28,2018-07-28
+2018,156,Ampol Women’s State of Origin,North Sydney Oval,Sydney,,Good,1,26.0,2018-06-22,2018-06-22
+2018,161,Telstra Women's Premiership,Accor Stadium,Sydney,Partly Cloudy,Good,1,46.0,2018-09-30,2018-09-30
+2018,167,Women’s National Championship,Owen Park,,Unknown,Good,3,28.666666666666668,2018-06-03,2018-06-03
+2019,111,Telstra Premiership,1300SMILES Stadium,Townsville,Partly Cloudy,Good,1,36.0,2019-03-16,2019-03-16
+2019,111,Telstra Premiership,4 Pines Park,Sydney,Fine,Good,1,44.0,2019-09-14,2019-09-14
+2019,111,Telstra Premiership,AAMI Park,Melbourne,Light Rain,Good,1,32.0,2019-09-21,2019-09-21
+2019,111,Telstra Premiership,AAMI Park,Melbourne,Partly Cloudy,Good,1,34.0,2019-03-14,2019-03-14
+2019,111,Telstra Premiership,Accor Stadium,Sydney,Cloudy,Good,1,60.0,2019-09-20,2019-09-20
+2019,111,Telstra Premiership,Accor Stadium,Sydney,Fine,Good,1,22.0,2019-10-06,2019-10-06
+2019,111,Telstra Premiership,BlueBet Stadium,Penrith,Light Rain,Slippery,1,32.0,2019-03-17,2019-03-17
+2019,111,Telstra Premiership,Cbus Super Stadium,Gold Coast,Rain,Slippery,1,21.0,2019-03-17,2019-03-17
+2019,111,Telstra Premiership,CommBank Stadium,Sydney,Fine,Good,1,58.0,2019-09-15,2019-09-15
+2019,111,Telstra Premiership,GIO Stadium,Canberra,Fine,Good,1,26.0,2019-09-27,2019-09-27
+2019,111,Telstra Premiership,Leichhardt Oval,Sydney,Rain,Good,1,26.0,2019-03-16,2019-03-16
+2019,111,Telstra Premiership,McDonald Jones Stadium,Newcastle,Partly Cloudy,Good,1,22.0,2019-03-15,2019-03-15
+2019,111,Telstra Premiership,Mt Smart Stadium,Auckland,Partly Cloudy,Good,1,46.0,2019-03-16,2019-03-16
+2019,111,Telstra Premiership,Sydney Cricket Ground,Sydney,Fine,Good,2,28.0,2019-09-13,2019-09-28
+2019,111,Telstra Premiership,Sydney Cricket Ground,Sydney,Light Rain,Fair,1,42.0,2019-03-15,2019-03-15
+2019,115,NRL State Championship,ANZ Stadium,Sydney,Fine,Good,1,36.0,2019-10-06,2019-10-06
+2019,116,Ampol State of Origin,ANZ Stadium,Sydney,Partly Cloudy,Good,1,46.0,2019-07-10,2019-07-10
+2019,116,Ampol State of Origin,Optus Stadium,Perth,Light Rain,Good,1,44.0,2019-06-23,2019-06-23
+2019,116,Ampol State of Origin,Suncorp Stadium,Brisbane,Partly Cloudy,Good,1,32.0,2019-06-05,2019-06-05
+2019,119,Witzer Pre-Season Challenge,BB Print Stadium,Mackay,,Good,1,20.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,BlueBet Stadium,Penrith,Fine,Good,1,20.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,Cbus Super Stadium,Gold Coast,,Good,1,47.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,Glen Willow Oval,Mudgee,,Good,1,60.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,Industree Group Stadium,Gosford,,Good,1,58.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,Maitland Sports Ground,Newcastle,,Good,1,36.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,New Era Stadium,Sydney,Fine,Good,1,34.0,2019-03-02,2019-03-02
+2019,119,Witzer Pre-Season Challenge,Northland Events Centre,Whangarei,,Good,1,42.0,2019-03-02,2019-03-02
+2019,133,Internationals,ANZ National Stadium,Suva,,Good,1,62.0,2019-10-11,2019-10-11
+2019,133,Internationals,Christchurch Stadium,Christchurch,Partly Cloudy,Good,1,31.0,2019-11-09,2019-11-09
+2019,133,Internationals,Eden Park,Auckland,Fine,Good,1,20.0,2019-11-02,2019-11-02
+2019,133,Internationals,Leichhardt Oval,Sydney,Light Rain,Good,1,72.0,2019-06-22,2019-06-22
+2019,133,Internationals,Oil Search National Football Stadium,Port Moresby,,Good,1,38.0,2019-11-16,2019-11-16
+2019,133,Internationals,WIN Stadium,Wollongong,Fine,Good,1,66.0,2019-10-25,2019-10-25
+2019,133,Internationals,Waikato Stadium,Hamilton,Partly Cloudy,Good,1,20.0,2019-10-26,2019-10-26
+2019,134,World Club Challenge,DW Stadium,Wigan,,Good,1,28.0,2019-02-17,2019-02-17
+2019,135,Womenʼs Internationals,ANZ National Stadium,Suva,,Good,1,36.0,2019-10-11,2019-10-11
+2019,135,Womenʼs Internationals,Leichhardt Oval,Sydney,Light Rain,Good,1,28.0,2019-06-22,2019-06-22
+2019,135,Womenʼs Internationals,Mt Smart Stadium,Auckland,Partly Cloudy,Good,1,54.0,2019-06-22,2019-06-22
+2019,135,Womenʼs Internationals,National Sports Institute,Goroka,Rain and Thunder,,1,34.0,2019-11-09,2019-11-09
+2019,135,Womenʼs Internationals,PNG Football Stadium,Port Moresby,Unknown,Good,1,36.0,2019-11-16,2019-11-16
+2019,135,Womenʼs Internationals,WIN Stadium,Wollongong,Fine,Good,1,36.0,2019-10-25,2019-10-25
+2019,145,Harvey Norman All Stars,AAMI Park,Melbourne,,Good,1,48.0,2019-02-15,2019-02-15
+2019,148,Australian Schoolboys,Dolphin Stadium,Brisbane,Unknown,Good,1,56.0,2019-09-29,2019-09-29
+2019,156,Ampol Women’s State of Origin,North Sydney Oval,Sydney,Fine,Good,1,18.0,2019-06-21,2019-06-21
+2019,161,Telstra Women's Premiership,Accor Stadium,Sydney,Fine,Good,1,36.0,2019-10-06,2019-10-06
+2019,167,Women’s National Championship,Pizzey Park,Gold Coast,Unknown,Good,2,23.0,2019-06-02,2019-06-02
+2019,167,Women’s National Championship,Pizzey Park,,Unknown,Good,1,38.0,2019-06-02,2019-06-02
+2019,169,Harvey Norman Women's All Stars,AAMI Park,Melbourne,,Good,1,12.0,2019-02-15,2019-02-15
+2020,111,Telstra Premiership,4 Pines Park,Sydney,Rain,Fair,1,22.0,2020-03-15,2020-03-15
+2020,111,Telstra Premiership,Accor Stadium,Sydney,Fine,Fair,1,40.0,2020-03-14,2020-03-14
+2020,111,Telstra Premiership,Accor Stadium,Sydney,Showers,Fair,1,46.0,2020-10-25,2020-10-25
+2020,111,Telstra Premiership,Accor Stadium,Sydney,,Good,2,51.0,2020-10-04,2020-10-17
+2020,111,Telstra Premiership,BlueBet Stadium,Penrith,,Good,2,45.5,2020-03-14,2020-10-02
+2020,111,Telstra Premiership,CommBank Stadium,Sydney,,Fair,1,10.0,2020-03-12,2020-03-12
+2020,111,Telstra Premiership,CommBank Stadium,Sydney,,Good,1,62.0,2020-10-10,2020-10-10
+2020,111,Telstra Premiership,GIO Stadium,Canberra,,Good,2,41.0,2020-03-13,2020-10-03
+2020,111,Telstra Premiership,McDonald Jones Stadium,Newcastle,,Good,1,20.0,2020-03-14,2020-03-14
+2020,111,Telstra Premiership,Queensland Country Bank Stadium,Townsville,,Good,1,49.0,2020-03-13,2020-03-13
+2020,111,Telstra Premiership,Suncorp Stadium,Brisbane,,Good,2,50.0,2020-10-03,2020-10-16
+2020,111,Telstra Premiership,Sydney Cricket Ground,Sydney,,Good,1,40.0,2020-10-09,2020-10-09
+2020,111,Telstra Premiership,WIN Stadium,Wollongong,,Good,1,38.0,2020-03-15,2020-03-15
+2020,116,Ampol State of Origin,ANZ Stadium,Sydney,,Good,1,44.0,2020-11-11,2020-11-11
+2020,116,Ampol State of Origin,Adelaide Oval,Adelaide,,Good,1,32.0,2020-11-04,2020-11-04
+2020,116,Ampol State of Origin,Suncorp Stadium,Brisbane,,Good,1,34.0,2020-11-18,2020-11-18
+2020,119,Witzer Pre-Season Challenge,Bega Recreation Ground,Bega,Fine,Good,1,44.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Casey Fields,Melbourne,Fine,Good,1,36.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Glen Willow Oval,Mudgee,Fine,Good,1,38.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Industree Group Stadium,Gosford,Fine,Good,1,58.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Kayo Stadium,Redcliffe,Fine,Good,1,50.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Netstrata Jubilee Stadium,Sydney,Fine,Good,1,44.0,2020-03-01,2020-03-01
+2020,119,Witzer Pre-Season Challenge,Port Macquarie Regional Stadium,Port Macquarie,Fine,Good,1,22.0,2020-02-29,2020-02-29
+2020,119,Witzer Pre-Season Challenge,Rotorua International Stadium,Rotorua,Fine,Good,1,26.0,2020-03-01,2020-03-01
+2020,134,World Club Challenge,Totally Wicked Stadium,St Helen's,Fine,Good,1,32.0,2020-02-22,2020-02-22
+2020,145,Harvey Norman All Stars,Cbus Super Stadium,Gold Coast,Fine,Good,1,46.0,2020-02-22,2020-02-22
+2020,156,Ampol Women’s State of Origin,Sunshine Coast Stadium,Sunshine Coast,Fine,Good,1,42.0,2020-11-13,2020-11-13
+2020,161,Telstra Women's Premiership,Accor Stadium,Sydney,Showers,Fair,1,30.0,2020-10-25,2020-10-25
+2020,169,Harvey Norman Women's All Stars,Cbus Super Stadium,Gold Coast,Fine,Good,1,14.0,2020-02-22,2020-02-22
+2021,111,Telstra Premiership,AAMI Park,Melbourne,,Good,1,44.0,2021-03-11,2021-03-11
+2021,111,Telstra Premiership,BB Print Stadium,Mackay,Fine,Good,2,31.0,2021-09-17,2021-09-18
+2021,111,Telstra Premiership,BlueBet Stadium,Penrith,,Good,1,24.0,2021-03-13,2021-03-13
+2021,111,Telstra Premiership,Browne Park,Rockhampton,Fine,Good,1,48.0,2021-09-12,2021-09-12
+2021,111,Telstra Premiership,GIO Stadium,Canberra,Fine,Fair,1,42.0,2021-03-14,2021-03-14
+2021,111,Telstra Premiership,Jubilee Stadium,Sydney,,Slippery,1,50.0,2021-03-14,2021-03-14
+2021,111,Telstra Premiership,McDonald Jones Stadium,Newcastle,,Good,1,48.0,2021-03-12,2021-03-12
+2021,111,Telstra Premiership,Polytec Stadium,Gosford,,Good,1,25.0,2021-03-13,2021-03-13
+2021,111,Telstra Premiership,Queensland Country Bank Stadium,Townsville,Fine,Good,2,37.5,2021-09-11,2021-09-11
+2021,111,Telstra Premiership,Suncorp Stadium,Brisbane,Fine,Good,3,31.333333333333332,2021-09-24,2021-10-03
+2021,111,Telstra Premiership,Suncorp Stadium,Brisbane,,Fair,1,40.0,2021-03-12,2021-03-12
+2021,111,Telstra Premiership,Sunshine Coast Stadium,Sunshine Coast,Fine,Good,1,52.0,2021-09-10,2021-09-10
+2021,111,Telstra Premiership,Sydney Cricket Ground,Sydney,,Good,1,50.0,2021-03-13,2021-03-13
+2021,116,Ampol State of Origin,Cbus Super Stadium,Gold Coast,Fine,Good,1,38.0,2021-07-14,2021-07-14
+2021,116,Ampol State of Origin,Queensland Country Bank Stadium,Townsville,Fine,Good,1,56.0,2021-06-09,2021-06-09
+2021,116,Ampol State of Origin,Suncorp Stadium,Brisbane,Fine,Good,1,26.0,2021-06-27,2021-06-27
+2021,119,Witzer Pre-Season Challenge,Albury Sports Ground,Albury,Fine,Good,1,40.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,BlueBet Stadium,Penrith,Fine,Good,1,22.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,Glen Willow Oval,Mudgee,Fine,Good,1,64.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,Kayo Stadium,Redcliffe,Fine,Good,1,52.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,Leichhardt Oval,Sydney,Fine,Good,1,70.0,2021-02-28,2021-02-28
+2021,119,Witzer Pre-Season Challenge,Netstrata Jubilee Stadium,Sydney,Fine,Good,1,28.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,Oakes Oval,Lismore,Fine,Good,1,24.0,2021-02-27,2021-02-27
+2021,119,Witzer Pre-Season Challenge,Seiffert Oval,Queanbeyan,Fine,Good,1,46.0,2021-02-27,2021-02-27
+2021,145,Harvey Norman All Stars,Queensland Country Bank Stadium,Townsville,Showers,Good,1,20.0,2021-02-20,2021-02-20
+2021,156,Ampol Women’s State of Origin,Sunshine Coast Stadium,Sunshine Coast,Rain,Good,1,14.0,2021-06-25,2021-06-25
+2021,167,Women’s National Championship,Moreton Daily Stadium,Redcliffe,Fine,Fair,1,16.0,2021-05-23,2021-05-23
+2021,169,Harvey Norman Women's All Stars,Queensland Country Bank Stadium,Townsville,Showers,Good,1,24.0,2021-02-20,2021-02-20

@@ -50,7 +50,11 @@ def verify(folder):
     for name, digest in report["source_hashes"].items():
         if games.digest(cricket.DIR / (name + ".csv")) != digest:
             raise ValueError(name)
-    return {"verified": True, "models": len(manifest["sports"]), "t20": report["chosen"]}
+    return {
+        "verified": True,
+        "models": len(manifest["sports"]),
+        "t20": report["chosen"],
+    }
 
 
 def features(blob, s, group, a, b, day, neutral):
@@ -80,7 +84,8 @@ def features(blob, s, group, a, b, day, neutral):
     return np.array(x), meta
 
 
-def t20(folder, comp, bat, bowl, day, six, twenty, venue="", squads=None):
+def t20(folder, comp, bat, bowl, day, six, twenty, venue="", squads=None, *, compare=False,
+        conditional=False, draws=0, seed=771):
     blob = read(folder, "t20_phases.json")
     x, meta = features(blob, "cricket", comp, bat, bowl, day, True)
     if comp not in blob["archives"]["form"]:
@@ -108,7 +113,8 @@ def t20(folder, comp, bat, bowl, day, six, twenty, venue="", squads=None):
         if min(known.values()) < 5:
             raise ValueError("Too few player histories to model XI sensitivity")
         inputs["lineups"] = np.r_[
-            inputs["venue"], *[cricket.squad_features(squads[r], players[r]) for r in ("bat", "bowl")]
+            inputs["venue"],
+            *[cricket.squad_features(squads[r], players[r]) for r in ("bat", "bowl")],
         ]
     scenarios = {}
     for name, vector in inputs.items():
@@ -117,6 +123,28 @@ def t20(folder, comp, bat, bowl, day, six, twenty, venue="", squads=None):
         q = predict(blob["models"][name], vector)
         scenarios[name] = cricket.pair(np.asarray(blob["archives"][name][comp]), q, six, twenty)
     result = scenarios[baseline]
+    if conditional or draws:
+        from ml.pair_lab.predict import t20_rows
+        from ml.pair_lab.scenarios import scenario
+
+        meta["conditional_form"] = scenario(
+            "cricket", blob, comp, blob["archives"]["form"][comp], predict(blob["models"]["form"], x),
+            t20_rows(six, twenty), draws=draws, seed=seed,
+        )
+    if compare:
+        from . import weighting
+
+        params = weighting.settings("cricket", meta["trained_through"])
+        meta["experimental_form"] = {
+            "decision": "RESEARCH_ONLY",
+            **weighting.t20_pair(
+                np.asarray(blob["archives"]["form"][comp]),
+                predict(blob["models"]["form"], x),
+                six,
+                twenty,
+                params,
+            ),
+        }
     warnings = [
         "Conditional on first team batting first, full 20-over allocation or all out. No chase or rain adjustment."
     ]
@@ -185,7 +213,12 @@ def summarize(s, values, weights, contracts):
     for i, j in combinations(range(len(rows)), 2):
         if rows[i]["label"] == rows[j]["label"] or used[i][0] == used[j][0]:
             continue
-        pairs.append({"indices": [i, j], "both_win": float(weights[used[i][1] & used[j][1]].sum())})
+        pairs.append(
+            {
+                "indices": [i, j],
+                "both_win": float(weights[used[i][1] & used[j][1]].sum()),
+            }
+        )
     best = max(pairs, key=lambda p: p["both_win"], default=None)
     return {
         "rows": rows,
@@ -195,7 +228,8 @@ def summarize(s, values, weights, contracts):
     }
 
 
-def game(folder, s, group, a, b, day, contracts, neutral=False):
+def game(folder, s, group, a, b, day, contracts, neutral=False, *, compare=False,
+         conditional=False, phase=None, draws=0, seed=771):
     if s not in SPORTS or s in {"cricket", "corners"}:
         raise ValueError("Use the dedicated T20 command. Brazilian corners are historical only.")
     blob = read(folder, s + ".json")
@@ -203,7 +237,23 @@ def game(folder, s, group, a, b, day, contracts, neutral=False):
         raise ValueError("No tested group for this endpoint")
     x, meta = features(blob, s, group, a, b, day, neutral or s == "tennis")
     query = predict(blob["model"], x)
-    outcomes, w = distribution(s, np.asarray(blob["archive"][group]), query)
+    archive = np.asarray(blob["archive"][group])
+    outcomes, w = distribution(s, archive, query)
+    if conditional or draws or phase:
+        from ml.pair_lab.scenarios import scenario
+
+        meta["conditional"] = scenario(s, blob, group, archive, query, contracts, phase, draws, seed)
+    if compare:
+        from . import weighting
+
+        params = weighting.settings(s, meta["trained_through"])
+        labels, weights = weighting.distribution(s, archive, query, params)
+        meta["experimental"] = {
+            **summarize(s, labels, weights, contracts),
+            "decision": "RESEARCH_ONLY",
+            "means": dict(zip(blob["targets"], (weights @ labels[:, :2]).tolist())),
+            "effective_sample": float(1 / (weights @ weights)),
+        }
     meta.update(
         endpoint=blob["endpoint"],
         means=dict(zip(blob["targets"], (w @ outcomes[:, :2]).tolist())),

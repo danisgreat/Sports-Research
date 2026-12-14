@@ -1,0 +1,29 @@
+year,series,source_url,archive_status,match_records,both_service_points
+2015,ATP main draw,https://stats.tennismylife.org/data/2015.csv,HELD,2945,2622
+2015,WTA main draw,https://stats.tennismylife.org/data/2015_wta.csv,HELD,2651,1945
+2015,ATP Challenger,https://stats.tennismylife.org/data/2015_challenger.csv,HELD,4603,4449
+2015,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2015_atp_quali.csv,HELD,1862,1745
+2016,ATP main draw,https://stats.tennismylife.org/data/2016.csv,HELD,2970,2915
+2016,WTA main draw,https://stats.tennismylife.org/data/2016_wta.csv,HELD,2923,2747
+2016,ATP Challenger,https://stats.tennismylife.org/data/2016_challenger.csv,HELD,4929,4828
+2016,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2016_atp_quali.csv,HELD,1292,1178
+2017,ATP main draw,https://stats.tennismylife.org/data/2017.csv,HELD,2936,2869
+2017,WTA main draw,https://stats.tennismylife.org/data/2017_wta.csv,HELD,2831,2813
+2017,ATP Challenger,https://stats.tennismylife.org/data/2017_challenger.csv,HELD,4495,4467
+2017,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2017_atp_quali.csv,HELD,1308,1304
+2018,ATP main draw,https://stats.tennismylife.org/data/2018.csv,HELD,2926,2858
+2018,WTA main draw,https://stats.tennismylife.org/data/2018_wta.csv,HELD,2756,2733
+2018,ATP Challenger,https://stats.tennismylife.org/data/2018_challenger.csv,HELD,4681,4638
+2018,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2018_atp_quali.csv,HELD,1305,1294
+2019,ATP main draw,https://stats.tennismylife.org/data/2019.csv,HELD,2806,2679
+2019,WTA main draw,https://stats.tennismylife.org/data/2019_wta.csv,HELD,2743,2684
+2019,ATP Challenger,https://stats.tennismylife.org/data/2019_challenger.csv,HELD,3243,3189
+2019,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2019_atp_quali.csv,HELD,1293,1286
+2020,ATP main draw,https://stats.tennismylife.org/data/2020.csv,HELD,1466,1388
+2020,WTA main draw,https://stats.tennismylife.org/data/2020_wta.csv,HELD,1276,1268
+2020,ATP Challenger,https://stats.tennismylife.org/data/2020_challenger.csv,HELD,2183,2162
+2020,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2020_atp_quali.csv,HELD,635,634
+2021,ATP main draw,https://stats.tennismylife.org/data/2021.csv,HELD,2735,2638
+2021,WTA main draw,https://stats.tennismylife.org/data/2021_wta.csv,HELD,2597,2484
+2021,ATP Challenger,https://stats.tennismylife.org/data/2021_challenger.csv,HELD,4340,4104
+2021,ATP qualifying,https://stats.tennismylife.org/data/atp_quali/2021_atp_quali.csv,HELD,1290,1287

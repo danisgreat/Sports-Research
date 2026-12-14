@@ -1,0 +1,2 @@
+group,test_year,initial,validation,games,released_brier,flat_brier,conditional_brier,low,high,model_sha256,original,flat,tilted,local_tilt,residual_t,sport_law
+Soccer/Brasileirao Serie A,2023,185,181,372,0.6652617621620353,0.6624723562468648,0.664984654091543,-0.0003606520992734057,-0.00018834545833469366,95099e8c7d9ef7166d0349ebdc8c42445d87a501b1ef4ddf5bb425639d458767,0.9138719412869365,0.08612805871306342,0.0,0.0,0.0,0.0

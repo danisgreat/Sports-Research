@@ -1,0 +1,136 @@
+collection,file,period,competition,season,rows,distinct_event_ids,date_field,event_id_field
+private,afl/COVERAGE.csv,label_2021,Australian Football/AFL,2021,5,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/AFLW,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/SANFL,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/SANFLW,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/TSL,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/VFL,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/VFLW,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/WAFL,2021,1,,,
+private,afl/COVERAGE.csv,label_2021,Australian Football/WAFLW,2021,1,,,
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/AFLW,2021,136,68,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/SANFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/SANFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/TSL,2021,134,67,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/VFL,2021,216,108,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/VFLW,2021,12,6,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/WAFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,calendar_2021,Australian Football/WAFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/AFLW,2021,136,68,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/SANFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/SANFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/TSL,2021,134,67,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/VFL,2021,216,108,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/VFLW,2021,12,6,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/WAFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME.csv,label_2021,Australian Football/WAFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/AFLW,2021,136,68,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/SANFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/SANFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/TSL,2021,134,67,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/VFL,2021,216,108,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/VFLW,2021,12,6,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/WAFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,calendar_2021,Australian Football/WAFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/AFLW,2021,136,68,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/SANFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/SANFLW,2021,8,4,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/TSL,2021,134,67,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/VFL,2021,216,108,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/VFLW,2021,12,6,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/WAFL,2021,194,97,date,game_id
+private,afl/derived/AFL_TEAM_GAME_FEATURES.csv,label_2021,Australian Football/WAFLW,2021,8,4,date,game_id
+private,afl/tables/AFL_MATCHES.csv,calendar_2021,Australian Football/AFL,2021,207,207,date,game_id
+private,afl/tables/AFL_MATCHES.csv,label_2021,Australian Football/AFL,2021,207,207,date,game_id
+private,afl/tables/AFL_PLAYER_STATS.csv,calendar_2021,Australian Football/AFL,2021,9522,207,date,game_id
+private,afl/tables/AFL_PLAYER_STATS.csv,label_2021,Australian Football/AFL,2021,9522,207,date,game_id
+private,afl/tables/AFL_SCORING_EVENTS.csv,calendar_2021,Australian Football/AFL,2021,9124,207,date,game_id
+private,afl/tables/AFL_SCORING_EVENTS.csv,label_2021,Australian Football/AFL,2021,9124,207,date,game_id
+private,afl/tables/AFL_TEAM_STATS.csv,calendar_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/tables/AFL_TEAM_STATS.csv,label_2021,Australian Football/AFL,2021,414,207,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/AFL,2021,216,216,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/AFLW,2021,68,68,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/SANFL,2021,97,97,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/SANFLW,2021,4,4,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/TSL,2021,67,67,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/VFL,2021,108,108,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/VFLW,2021,6,6,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/WAFL,2021,97,97,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,calendar_2021,Australian Football/WAFLW,2021,4,4,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/AFL,2021,216,216,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/AFLW,2021,68,68,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/SANFL,2021,97,97,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/SANFLW,2021,4,4,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/TSL,2021,67,67,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/VFL,2021,108,108,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/VFLW,2021,6,6,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/WAFL,2021,97,97,date,game_id
+private,afl/tables/WIKI_MATCHES.csv,label_2021,Australian Football/WAFLW,2021,4,4,date,game_id
+private,derived/EUROPE_BASKETBALL_PLAYER_GAME.csv,calendar_2021,Basketball/Greek Basket League,2021-22,1315,63,date,game_id
+private,derived/EUROPE_BASKETBALL_TEAM_GAME.csv,calendar_2021,Basketball/Greek Basket League,2021-22,126,63,date,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/NRL,2021,396,198,,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/NRLW,2021,36,18,,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/NSW Cup,2021,140,70,,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/Queensland Cup,2021,256,128,,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/State of Origin,2021,6,3,,game_id
+private,derived/NRL_TEAM_GAME.csv,label_2021,Rugby League/Women's State of Origin,2021,2,1,,game_id
+private,hockey_baseball/COVERAGE.csv,label_2021,Baseball/MLB,2021,9,,,
+private,hockey_baseball/tables/mlb_all_star_appearances.csv,label_2021,Baseball/MLB,2021,81,0,date,game_id
+private,hockey_baseball/tables/mlb_awards_managers.csv,label_2021,Baseball/MLB,2021,4,0,date,game_id
+private,hockey_baseball/tables/mlb_awards_players.csv,label_2021,Baseball/MLB,2021,238,0,date,game_id
+private,hockey_baseball/tables/mlb_fielding_outfield_splits.csv,label_2021,Baseball/MLB,2021,762,0,date,game_id
+private,hockey_baseball/tables/mlb_home_games_by_park.csv,label_2021,Baseball/MLB,2021,34,0,date,game_id
+private,hockey_baseball/tables/mlb_postseason_batting.csv,label_2021,Baseball/MLB,2021,419,0,date,game_id
+private,hockey_baseball/tables/mlb_postseason_fielding.csv,label_2021,Baseball/MLB,2021,416,0,date,game_id
+private,hockey_baseball/tables/mlb_postseason_pitching.csv,label_2021,Baseball/MLB,2021,188,0,date,game_id
+private,hockey_baseball/tables/mlb_postseason_series.csv,label_2021,Baseball/MLB,2021,9,0,date,game_id
+private,missing_comps/COVERAGE.csv,label_2021,Soccer/International (all tournaments),2021,3,,,
+private,missing_comps/tables/basketball_greek_games.csv,calendar_2021,Basketball/Greek Basket League,2021-22,63,63,date,game_id
+private,missing_comps/tables/basketball_greek_player_stats.csv,calendar_2021,Basketball/Greek Basket League,2021-22,1613,63,date,game_id
+private,missing_comps/tables/basketball_greek_team_stats.csv,calendar_2021,Basketball/Greek Basket League,2021-22,126,63,date,game_id
+private,missing_comps/tables/soccer_international_goalscorers.csv,calendar_2021,Soccer/International,2021,2073,679,date,game_id
+private,missing_comps/tables/soccer_international_goalscorers.csv,label_2021,Soccer/International,2021,2073,679,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: AFC Asian Cup qualification,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: AFF Championship,2021,25,25,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: African Cup of Nations qualification,2021,48,48,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Arab Cup,2021,32,32,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Arab Cup qualification,2021,6,6,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Baltic Cup,2021,3,3,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: CONCACAF Nations League,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: COSAFA Cup,2021,24,24,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Copa América,2021,28,28,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: FIFA World Cup qualification,2021,609,609,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Friendly,2021,215,215,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Gold Cup,2021,31,31,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Gold Cup qualification,2021,9,9,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Kirin Challenge Cup,2021,1,1,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Mahinda Rajapaksa Cup,2021,7,7,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: SAFF Cup,2021,11,11,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: Three Nations Cup,2021,3,3,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: UEFA Euro,2021,51,51,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,calendar_2021,Soccer/International: UEFA Nations League,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: AFC Asian Cup qualification,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: AFF Championship,2021,25,25,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: African Cup of Nations qualification,2021,48,48,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Arab Cup,2021,32,32,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Arab Cup qualification,2021,6,6,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Baltic Cup,2021,3,3,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: CONCACAF Nations League,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: COSAFA Cup,2021,24,24,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Copa América,2021,28,28,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: FIFA World Cup qualification,2021,609,609,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Friendly,2021,215,215,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Gold Cup,2021,31,31,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Gold Cup qualification,2021,9,9,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Kirin Challenge Cup,2021,1,1,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Mahinda Rajapaksa Cup,2021,7,7,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: SAFF Cup,2021,11,11,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: Three Nations Cup,2021,3,3,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: UEFA Euro,2021,51,51,date,game_id
+private,missing_comps/tables/soccer_international_results.csv,label_2021,Soccer/International: UEFA Nations League,2021,4,4,date,game_id
+private,missing_comps/tables/soccer_international_shootouts.csv,calendar_2021,Soccer/International,2021,17,17,date,game_id
+private,missing_comps/tables/soccer_international_shootouts.csv,label_2021,Soccer/International,2021,17,17,date,game_id

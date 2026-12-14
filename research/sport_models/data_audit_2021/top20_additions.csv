@@ -1,0 +1,101 @@
+sport,rank,competition,primary_keys,source_lane
+Soccer,11,Liga MX,Soccer/Liga MX,
+Soccer,12,Argentine Primera División,,argentina
+Soccer,13,AFC Champions League,,
+Soccer,14,CAF Champions League,,
+Soccer,15,CONCACAF Champions League,,concacaf
+Soccer,16,UEFA Conference League,Soccer/UEFA Conference League,
+Soccer,17,J1 League,,j1_openfootball
+Soccer,18,Scottish Premiership,Soccer/Scottish Premiership,
+Soccer,19,Copa Sudamericana,,
+Soccer,20,Turkish Süper Lig,Soccer/Super Lig,
+Basketball,11,Chinese Basketball Association,,
+Basketball,12,Basketball Champions League,Basketball/Basketball Champions League,
+Basketball,13,Italian LBA Serie A,Basketball/LBA Serie A,
+Basketball,14,French LNB Pro A,,
+Basketball,15,German Basketball Bundesliga,,
+Basketball,16,ABA League,,
+Basketball,17,VTB United League,,
+Basketball,18,NCAA Division I women,,
+Basketball,19,Lithuanian Basketball League,,
+Basketball,20,FIBA AfroBasket,,
+Ice hockey,11,Slovak Extraliga,Ice Hockey/Slovak Extraliga,
+Ice hockey,12,ICE Hockey League,Ice Hockey/ICE Hockey League,
+Ice hockey,13,HockeyAllsvenskan,Ice Hockey/HockeyAllsvenskan,
+Ice hockey,14,Norwegian EliteHockey Ligaen,Ice Hockey/Norway Eliteserien,
+Ice hockey,15,ECHL,,
+Ice hockey,16,NCAA Division I men,,
+Ice hockey,17,Quebec Major Junior Hockey League,,
+Ice hockey,18,Western Hockey League,,
+Ice hockey,19,Ontario Hockey League,,
+Ice hockey,20,National Women's Hockey League / PHF,,
+Baseball,11,Tokyo Olympic baseball,,olympic_baseball
+Baseball,12,Caribbean Series,Baseball/Caribbean Series,
+Baseball,13,Venezuelan Professional Baseball League,,
+Baseball,14,Mexican Pacific League,,
+Baseball,15,Puerto Rican Roberto Clemente Professional Baseball League,,
+Baseball,16,Cuban National Series,,
+Baseball,17,MiLB Double-A,,
+Baseball,18,MiLB High-A / Low-A,,
+Baseball,19,Atlantic League,,
+Baseball,20,Nicaraguan Professional Baseball League,,
+Cricket,11,Sheffield Shield,Cricket/Sheffield Shield,ssh_male
+Cricket,12,County Championship,Cricket/County Championship,cch_male
+Cricket,13,England One-Day Cup,,rlc_male
+Cricket,14,Australia One-Day Cup,,odc_male
+Cricket,15,Men's Super Smash,,ssm_male
+Cricket,16,Women's Super Smash,,ssm_female
+Cricket,17,CSA T20 Challenge,,ctc_male
+Cricket,18,Syed Mushtaq Ali Trophy,,sma_male
+Cricket,19,Charlotte Edwards Cup,,cec_female
+Cricket,20,Rachael Heyhoe Flint Trophy,,rhf_female
+Tennis,11,Tokyo Olympic tennis,,olympic_tennis
+Tennis,12,ATP Cup,,atp_cup
+Tennis,13,Laver Cup,,laver_cup
+Tennis,14,Next Gen ATP Finals,,next_gen
+Tennis,15,WTA 125,Tennis/WTA 125,
+Tennis,16,Grand Slam men's and women's doubles,,
+Tennis,17,ITF Women's World Tennis Tour W100,,
+Tennis,18,ITF Women's World Tennis Tour W60,,
+Tennis,19,ITF Men's World Tennis Tour M25,,
+Tennis,20,ITF Men's World Tennis Tour M15,,
+American football,11,NCAA Division II,,
+American football,12,NCAA Division III,,
+American football,13,NAIA Football,,
+American football,14,NJCAA Football,,
+American football,15,The Spring League,,spring_league
+American football,16,Italian Football League,,italian_football
+American football,17,Austrian Football League,,austrian_football
+American football,18,French Division 1 Élite,,
+American football,19,BAFA National Leagues Premier Division,,
+American football,20,Fan Controlled Football,,
+Rugby union,11,Pro D2,Rugby Union/Pro D2,prod2
+Rugby union,12,RFU Championship,,
+Rugby union,13,Major League Rugby,,mlr_held
+Rugby union,14,Súper Liga Americana de Rugby,,
+Rugby union,15,Women's Six Nations,,
+Rugby union,16,Premier 15s,,
+Rugby union,17,Rugby Europe Championship,,
+Rugby union,18,British and Irish Lions tour,,
+Rugby union,19,Italian Top10,,
+Rugby union,20,Russian Rugby Championship,,
+Rugby league,11,RFL League One,Rugby League/League One,
+Rugby league,12,Women's Super League,Rugby League/Women's Super League,
+Rugby league,13,Women's Challenge Cup,,
+Rugby league,14,NSW Women's Premiership,,state_162
+Rugby league,15,QRL Women's Premiership,,state_179
+Rugby league,16,Jersey Flegg Cup,,state_159
+Rugby league,17,SG Ball Cup,,state_144
+Rugby league,18,Harold Matthews Cup,,state_143
+Rugby league,19,French Elite 2,,elite2
+Rugby league,20,New Zealand National Premiership,,
+Australian rules,11,NAB League Girls,,
+Australian rules,12,AFL Women's Under-19 Championships,,
+Australian rules,13,AFL Men's Under-19 Championships,,
+Australian rules,14,WAFL Colts,,
+Australian rules,15,SANFL Under-18s,,
+Australian rules,16,Sydney AFL Premier Division,,sydney_afl
+Australian rules,17,VAFA Premier Division,,
+Australian rules,18,Eastern Football Netball League Premier Division,,
+Australian rules,19,Essendon District Football League Premier Division,,
+Australian rules,20,Geelong Football Netball League,,
