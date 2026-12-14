@@ -213,7 +213,10 @@ def test_shadow_scores_a_chase_record(tmp_path, monkeypatch):
     store = tmp_path / "private"
     key = shadow.action(store, "freeze", (text, ctx))
     record = shadow.trial.get(store, "forecast", key)
-    assert record["forecast"]["batting_order"] == "unknown" and "previous" not in record
+    # The fit with added inputs is frozen beside the corrected fit, for a later paired comparison.
+    assert record["forecast"]["batting_order"] == record["previous"]["batting_order"] == "unknown"
+    assert record["model_sha256"] != record["previous_digest"]
+    assert record["carried_forward"]["coefficients_refitted"] is False
     later = shadow.trial.stamp(record["start"]) + timedelta(hours=4)
     monkeypatch.setattr(shadow.trial, "utc", lambda: later)
     src = {"source": "https://sport.test/result", "observed": later.isoformat(), "published": later.isoformat()}
@@ -223,4 +226,4 @@ def test_shadow_scores_a_chase_record(tmp_path, monkeypatch):
     shadow.action(store, "settle", dict(src, event_id=ctx["event_id"], receipt=key, start_evidence=src,
                                         actual_start=record["start"], grades=grades))
     report = shadow.monitor(store)
-    assert report["settled"] == 1 and report["forecast"]["hit"] == 1 and report["paired_games"] == 0
+    assert report["settled"] == 1 and report["forecast"]["hit"] == 1 and report["paired_games"] == 1

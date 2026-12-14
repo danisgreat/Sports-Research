@@ -36,7 +36,28 @@ T20 = {
 }
 
 
-def recent(raw, league, url, start, end):
+def lines(result):
+    """Team sheets and player lines of one parsed match, as the T20 inputs read them."""
+    sheets = {}
+    for r in result["xi"]:
+        if r["role"] == "listed" and r["player_id"]:
+            sheets.setdefault(r["team"], []).append(r["player_id"])
+    return {
+        "sheets": sheets,
+        "batting": [
+            [r["player_id"], float(r["runs"]), float(r["balls"]), float(r["dismissed"] == "Y")]
+            for r in result["bat"]
+            if r["player_id"] and r["balls"] not in ("", None)
+        ],
+        "bowling": [
+            [r["player_id"], float(r["runs_conceded"]), float(r["legal_balls"]), float(r["wickets"])]
+            for r in result["bowl"]
+            if r["player_id"] and r["legal_balls"] not in ("", None)
+        ],
+    }
+
+
+def recent(raw, league, url, start, end, players=None):
     rows, matches = [], []
     source = {
         "source": "cricsheet",
@@ -59,6 +80,8 @@ def recent(raw, league, url, start, end):
                 raise ValueError("Unexpected match format")
             matches.append(result["match"])
             rows.extend(result["innings"])
+            if players is not None:
+                players[str(result["match"]["match_id"])] = lines(result)
     strings = lambda r: {k: str(v) for k, v in r.items()}
     return ch.combine([], list(map(strings, matches)), list(map(strings, rows)))
 
@@ -68,15 +91,24 @@ def update(league, now, days):
     receipts = []
     raw = fetch(url, PRIVATE / "slate" / "raw", league, receipts)
     end = now.date()
+    players = {}
     rows = recent(
-        raw, league, url, (end - timedelta(days=days)).isoformat(), end.isoformat()
+        raw, league, url, (end - timedelta(days=days)).isoformat(), end.isoformat(), players
     )
     if not rows:
         return {"league": league, "status": "NO_RECENT_COMPLETED_INNINGS"}
     additions = ch.new_rows(ch.history(ROOT), rows)
-    if additions:
+    # Team sheets and player lines for stored matches that lack them, including matches stored earlier.
+    stored, held = set(), set()
+    for path in ch.additions(ROOT):
+        data = json.loads(path.read_bytes())
+        stored.update(str(r["match_id"]) for r in data["innings"])
+        held.update(data.get("players", {}))
+    stored.update(str(r["match_id"]) for r in additions)
+    sheets = {k: v for k, v in players.items() if k in stored and k not in held and v["sheets"]}
+    if additions or sheets:
         payload = json.dumps(
-            {"receipt": receipts[0], "innings": additions}, sort_keys=True
+            {"receipt": receipts[0], "innings": additions, "players": sheets}, sort_keys=True
         ).encode()
         folder = ROOT / ch.UPDATES
         folder.mkdir(parents=True, exist_ok=True)
@@ -86,6 +118,7 @@ def update(league, now, days):
         "league": league,
         "status": "CHECKED",
         "added_innings": len(additions),
+        "added_team_sheets": sum(len(v["sheets"]) for v in sheets.values()),
         "latest_source_date": max(r["start_date"] for r in rows),
         "model_updated": False,
         "carried_into_t20_forecasts": True,

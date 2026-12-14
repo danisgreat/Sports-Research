@@ -1,5 +1,7 @@
 # T20 batting order · 14 December 2026
 
+**Newer fit.** The [added inputs fit](../t20_inputs_2026_12_14/README.md) of the same day improves on this forecast and is now the default. The results below describe the first forecast, which is still available with `--fit earlier` and still reproduces.
+
 **Research only. Decision PASS.** Nothing here changes a card, a rank, a baseline or a settlement. The [live freeze](../../../CURRENT_STATE.md) and [model separation](../../../ML_PIPELINE.md) still apply.
 
 ## The gap this closes
@@ -47,7 +49,7 @@ These are historical grids, not supplied lines. They show that the distribution 
 For a quick look at one named side, from the repository root:
 
 ```powershell
-python -m ml.sport_models.chase forecast "Cricket/Men's T20I" Australia England 2026-12-15 --six 58.5 --twenty 192.5 --order unknown
+python -m ml.sport_models.chase forecast "Cricket/Men's T20I" Australia England 2026-12-15 --six 58.5 --twenty 192.5 --order unknown --fit earlier
 ```
 
 The first team is the side the lines name. The output gives the requested order and all three orders side by side: over, push and under for each line, the four joint cells and the leading pair. For that example the 20-over under is 73.4% batting first, 88.4% chasing and 80.9% before the toss. Use exact model names (`python -m ml.sport_models groups cricket` lists the competitions).
