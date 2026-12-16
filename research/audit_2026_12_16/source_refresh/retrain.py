@@ -73,6 +73,29 @@ def data(lane):
         d.loc[d.group.eq(WNBA), ["a", "b"]] = d.loc[
             d.group.eq(WNBA), ["a", "b"]
         ].replace({"PHO": "PHX"})
+    if lane == "basketball":
+        review = pd.read_csv(HERE / "score_corrections.csv")
+        for r in review[review.group.eq(WNBA)].itertuples():
+            match = d.group.eq(r.group) & d.date.eq(r.date) & d.a.eq(r.a) & d.b.eq(r.b)
+            verified = pd.read_parquet(PRIVATE / "wnba.parquet")
+            verified = verified[
+                verified.date.eq(r.date) & verified.a.eq(r.a) & verified.b.eq(r.b)
+            ]
+            assert match.sum() == len(verified) == 1
+            assert d.loc[match, ["pf", "pa"]].values.tolist() == [
+                [r.archived_home, r.archived_away]
+            ]
+            assert verified[["pf", "pa"]].values.tolist() == [
+                [r.accepted_home, r.accepted_away]
+            ]
+            d.loc[match, ["pf", "pa", "u", "v", "y"]] = [
+                r.accepted_home,
+                r.accepted_away,
+                r.accepted_home - r.accepted_away,
+                r.accepted_home + r.accepted_away,
+                float(r.accepted_home > r.accepted_away),
+            ]
+            d.loc[match, "origin"] = "source_refresh_correction"
     extra, conflicts = addition(lane, d)
     match = d[ID + ["pf", "pa"]].merge(
         extra[ID + ["pf", "pa"]], on=ID + ["pf", "pa"], how="inner"

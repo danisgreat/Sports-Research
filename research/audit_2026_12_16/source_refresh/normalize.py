@@ -362,7 +362,27 @@ def soccer():
         k = ["date", "a", "b"]
         both = d.merge(b, on=k, suffixes=("", "_other"))
         conflict = both[both.pf.ne(both.pf_other) | both.pa.ne(both.pa_other)]
-        keys = pd.MultiIndex.from_frame(conflict[k])
+        # A conflict is admitted only after both published scores match the reviewed record.
+        corrections = pd.read_csv(HERE / "score_corrections.csv")
+        decisions = corrections[corrections.group.eq(group)].rename(
+            columns={
+                "archived_home": "pf_other",
+                "archived_away": "pa_other",
+                "accepted_home": "pf",
+                "accepted_away": "pa",
+            }
+        )
+        accepted = conflict.merge(
+            decisions, on=[*k, "pf", "pa", "pf_other", "pa_other"]
+        )
+        keys = pd.MultiIndex.from_frame(
+            conflict.loc[
+                ~pd.MultiIndex.from_frame(conflict[k]).isin(
+                    pd.MultiIndex.from_frame(accepted[k])
+                ),
+                k,
+            ]
+        )
         print(group, len(d), len(both), len(conflict))
         good = d.loc[~pd.MultiIndex.from_frame(d[k]).isin(keys)]
         tables.append(good)
