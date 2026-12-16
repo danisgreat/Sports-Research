@@ -14,6 +14,7 @@ DEFAULT = Path.home() / "sports_private_data/audit_20261216/prospective.jsonl"
 GENESIS = "0" * 64
 FIELDS = "card lane group a b date start lines"
 PICKS = "label1 side1 pick1 label2 side2 pick2 both_p"
+MODELS = ("published", "competition", "blend", "source-refresh")
 
 
 def check(cond, msg):
@@ -75,6 +76,7 @@ def validate(data, issued):
                 "HALF",
                 "CORNERS",
                 "SIX",
+                "Q1",
                 "MATCH",
                 "NO_DRAW",
                 "BTTS",
@@ -108,6 +110,8 @@ def predict(data, model="published"):
 
         choose = partial(revised.choose, model=model)
         forecast = partial(revised.forecast, model=model)
+    elif model == "source-refresh":
+        from ..source_refresh.forecast import choose, forecast
     else:
         from .joint import choose
         from .replay import forecast
@@ -133,7 +137,7 @@ def accept(entry, forecasts, graded):
         fields += " selected"
         if "model" in entry:
             check(
-                entry["model"] in {"competition-2026-12-15", "blend-2026-12-15"},
+                entry["model"] in {f"{m}-2026-12-15" for m in MODELS[1:]},
                 "Unknown model",
             )
             fields += " model"
@@ -212,8 +216,7 @@ def verify(path=DEFAULT, expected_head=None):
 
 def append(kind, data, path, expected_head, *, model="published"):
     check(
-        model == "published"
-        or (model in {"competition", "blend"} and kind == "freeze"),
+        model == "published" or (model in MODELS[1:] and kind == "freeze"),
         "Unknown model or use outside freeze",
     )
     path = Path(path)
@@ -269,9 +272,7 @@ def main():
     p.add_argument("input", nargs="?", type=Path)
     p.add_argument("--path", type=Path, default=DEFAULT)
     p.add_argument("--expected-head")
-    p.add_argument(
-        "--model", choices=["published", "competition", "blend"], default="published"
-    )
+    p.add_argument("--model", choices=MODELS, default="published")
     a = p.parse_args()
     if a.action == "verify":
         check(a.input is None and a.model == "published", "Unexpected input")
