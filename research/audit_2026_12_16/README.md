@@ -1,5 +1,7 @@
 # 16 December 2026 research audit
 
+[Online source backfill and retraining](source_refresh/README.md)
+
 [Updated fixture recovery and joint validation](improve/README.md) · [432 decisions](improve/resolved.csv) · [Selected pairs](improve/top_two.csv)
 
 [Actual-line replay and market comparisons](actual/README.md) · [Every replayed pair](actual/top_two_unique.csv)

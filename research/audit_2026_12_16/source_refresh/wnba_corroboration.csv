@@ -1,0 +1,12 @@
+game,date,a,b,espn_quarters_match,independent_final_matches
+espn:401857102,2026-07-31,ATL,SEA,True,
+espn:401857103,2026-07-31,WAS,DAL,True,
+espn:401857104,2026-07-31,PDX,IND,True,True
+espn:401857119,2026-08-06,IND,LVA,True,
+espn:401857120,2026-08-06,MIN,LAS,True,
+espn:401857121,2026-08-06,PDX,TOR,True,True
+espn:401857140,2026-08-13,CON,ATL,True,True
+espn:401857141,2026-08-13,NYL,LAS,True,
+espn:401857142,2026-08-13,LVA,WAS,True,
+espn:401857156,2026-08-19,WAS,TOR,True,True
+espn:401857157,2026-08-19,GSV,MIN,True,True
