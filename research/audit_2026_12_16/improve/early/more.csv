@@ -1,0 +1,41 @@
+card,lane,group,a,b,date,game_id,source,basis
+P-003,soccer,Soccer/UEFA Conference League Qualifying,FC København,Polissya Zhytomyr,2026-07-29,,prediction logs/PREDICTION_LOG_COMBINED.md:615,QUALIFIER_SPORT_PRIOR
+P-023,soccer,Soccer/UEFA Europa League Qualifying,Benfica,Heart of Midlothian,2026-08-06,,prediction logs/PREDICTION_LOG_COMBINED.md:4861,QUALIFIER_SPORT_PRIOR
+P-031,soccer,Soccer/Coupang Play Series,Manchester City,Atletico Madrid,2026-08-09,,prediction logs/PREDICTION_LOG_COMBINED.md:6625,LIVE_SCHEDULE_ONLY
+P-046,soccer,Soccer/Men's club friendly,Chelsea,Real Sociedad,2026-08-15,,prediction logs/PREDICTION_LOG_COMBINED.md:9549,CLUB_FRIENDLY
+P-047,soccer,Soccer/Men's club friendly,Bayern Munich,RB Leipzig,2026-08-15,,prediction logs/PREDICTION_LOG_COMBINED.md:9637,TELEKOM_CUP_FRIENDLY
+P-051,soccer,Soccer/Men's club friendly,FC Basel,FC Barcelona,2026-08-16,,prediction logs/PREDICTION_LOG_COMBINED.md:10090,CLUB_FRIENDLY
+P-070,soccer,Soccer/Argentina Primera C Reserves,Central Ballester Reserves,El Porvenir Reserves,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:12670,UNVERIFIED_START_STATE
+P-071,tennis,Tennis/ITF M25|3|Clay,Alejandro Juan Mano,Alejandro Turriziani Alvarez,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:12758,UNSUPPORTED_GROUP
+P-072,tennis,Tennis/ITF M25|3|Clay,Jelle Sels,Stijn Paardekooper,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:12854,UNSUPPORTED_GROUP
+P-074,soccer,Soccer/Israel U19 Elite Division,Maccabi Herzliya U19,Hapoel Rishon LeZion U19,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:13031,YOUTH_SPORT_PRIOR
+P-077,tennis,Tennis/UTR PTT Clemson Men|3|Hard,Vincent Weaver,Aryan Jit Singh,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:13323,UNSUPPORTED_GROUP
+P-085,basketball,Basketball/Mexico LNBP,Lobos Plateados,Fuerza Regia,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md:14642,LIVE_BETWEEN_P084_P086
+P-098,soccer,Soccer/ASEAN Cup,Vietnam,Thailand,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md:16717,SCHEDULE_ONLY
+P-110,tennis,Tennis/ATP Tour|3|Hard,Kei Nishikori,Michael Antonius,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md:18415,ATP_QUALIFYING_BEST_OF_THREE
+P-117,soccer,Soccer/Cambodia KCC Pre-Season Cup,ISI Dangkor Senchey FC,Life FC Sihanoukville,2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md:19359,SCHEDULE_ONLY
+P-119,tennis,Tennis/ITF M25|3|Clay,Noah Karma,Alessandro Hunziker,2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md:19587,UNSUPPORTED_GROUP
+P-123,soccer_ft,Soccer/Uzbekistan Pro Liga,BuxDU,Metallurg Bekabad,2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md:20008,KICKOFF_TIME_DISPUTED
+P-124,tennis,Tennis/ITF M15|3|Hard,Chase Ferguson,Fumin Jiang,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:20649,UNSUPPORTED_GROUP
+P-133,tennis,Tennis/ATP Tour|3|Hard,Arthur Géa,Nishesh Basavareddy,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:26299,ATP_QUALIFYING_BEST_OF_THREE
+P-136,tennis,Tennis/ATP Tour|3|Hard,James Duckworth,Arthur Fery,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:28386,ATP_HARD_SCHEDULE_ONLY
+P-139,american_football,American Football/NFL Preseason,Miami Dolphins,Atlanta Falcons,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:33290,PRESEASON_SPORT_PRIOR
+P-143,american_football,American Football/NFL Preseason,New York Jets,New York Giants,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:35925,PRESEASON_SPORT_PRIOR
+P-144,american_football,American Football/NFL Preseason,Jacksonville Jaguars,Tampa Bay Buccaneers,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:36523,PRESEASON_SPORT_PRIOR
+P-147,soccer,Soccer/NWSL,Gotham FC,Portland Thorns,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:38847,SCHEDULE_ONLY
+P-154,american_football,American Football/NFL Preseason,Denver Broncos,Minnesota Vikings,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:43118,PRESEASON_SPORT_PRIOR
+P-161,baseball,Baseball/Mexico LMB,Toros de Tijuana,Sultanes de Monterrey,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md:47482,SCHEDULE_ONLY
+P-162,tennis,Tennis/ITF M15|3|Hard,Rigele Te,Chase Ferguson,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md:47857,UNSUPPORTED_GROUP
+P-176,soccer,Soccer/France Ligue 3,Amiens SC,FC Versailles,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md:52448,SCHEDULE_ONLY
+P-177,soccer,Soccer/France Ligue 3,SC Aubagne Air Bel,Bourg-en-Bresse Péronnas,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md:52730,SCHEDULE_ONLY
+P-178,soccer,Soccer/France Ligue 3,AS Cannes,Le Puy-en-Velay,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md:53026,SCHEDULE_ONLY
+P-179,soccer,Soccer/France Ligue 3,Thionville Lusitanos,Paris 13 Atletico,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md:53374,SCHEDULE_ONLY
+P-188,baseball,Baseball/MLB,New York Yankees,Boston Red Sox,2026-08-29,MLB-2026-08-29-RedSox-at-Yankees-2,prediction logs/PREDICTION_LOG_COMBINED.md:56765,DOUBLEHEADER_GAME_TWO
+P-195,soccer,Soccer/Belgian Pro League,KAA Gent,Club Brugge KV,2026-08-30,,prediction logs/PREDICTION_LOG_COMBINED.md:58035,BELGIAN_PRO_LEAGUE_ALIAS
+P-225,tennis,Tennis/ATP Challenger Tour|3|Hard,Chun-Hsin Tseng,Tianhui Zhang,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md:2608,SCHEDULE_BETWEEN_P224_P226
+P-233,soccer,Soccer/China FA Cup,Beijing Guoan,Lanzhou Longyuan Athletic,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md:4504,SCHEDULE_ONLY
+P-234,soccer,Soccer/China FA Cup,Dalian Yingbo,Shanghai Shenhua,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md:4845,SCHEDULE_ONLY
+P-235,soccer,Soccer/China FA Cup,Shandong Taishan,Shanghai Port,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md:5135,SCHEDULE_ONLY
+P-265,soccer_ft,Soccer/Leagues Cup,Toluca,León,2026-09-02,gap/130,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md:5531,LEAGUES_CUP_SEMIFINAL
+P-290,soccer,Soccer/Liga MX,FC Juárez,CF Pachuca,2026-09-04,,prediction logs/PREDICTION_LOG_COMBINED_2.md:5164,SCHEDULE_ONLY
+P-304,soccer,Soccer/Czech Chance Liga,Slavia Praha,Zbrojovka Brno,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_11_P294_P305.md:32,MINI_INDEX_CUTOFF

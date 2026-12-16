@@ -1,0 +1,7 @@
+# Supplemental football match boxes
+
+This pass covers 10 more competition labels from the open soccer inventory. [Status](status.csv) gives counts and exact article links. [Receipts](receipts.csv) records page titles, redirect destinations and content hashes. Wikipedia contributors provided the source material under CC BY-SA. Fifty-three pages contributed 1,440 scored rows across 40 competition-year combinations, from 16 December 2014 through 9 December 2026.
+
+Run getpages.py then build.py with Beautiful Soup, lxml and the repository Python environment. New HTTP requests use the adjacent soccer capture module and ml.source_access.fetch. The private directory is ~/sports_private_data/audit_20261216/gaps/extra. matches.csv contains unique fixtures and SOCCER_TEAM_GAME_FEATURES.csv contains 2,880 derived team rows using earlier dates in each competition and season.
+
+Only unannotated numeric score fields with identifiable sides and dates were accepted. The parser rejects explicit extra time, shootout, void, award and abandonment labels. MLS Next Pro month and day labels use the single-year season from the article. Single-leg cup draws in the selected Australian, Leagues Cup, Intercontinental and MLS Next Pro sources were held out. The first listed side is not necessarily the venue host. Club spelling, omitted extra-time annotations and article corrections remain possible. The archive does not supply reliable player boxes, complete schedules or pre-issue observation times. No original soccer tables have been changed.

@@ -1,0 +1,166 @@
+sport,year,group,games,earlier,ratings
+basketball,2025,Basketball/EuroLeague,333,0.632079,0.630073
+basketball,2025,Basketball/NBA,1332,0.615636,0.613830
+basketball,2025,Basketball/NBL,168,0.650295,0.641856
+basketball,2025,Basketball/NCAA Division I Men,6055,0.565684,0.554906
+basketball,2025,Basketball/WNBA,302,0.628415,0.625883
+soccer,2025,Soccer/2. Bundesliga,306,0.589375,0.590916
+soccer,2025,Soccer/3. Liga,372,0.604487,0.604671
+soccer,2025,Soccer/A-League Men,109,0.648717,0.651670
+soccer,2025,Soccer/Brasileirao Serie A,368,0.588146,0.587448
+soccer,2025,Soccer/Bundesliga,281,0.602809,0.597676
+soccer,2025,Soccer/Copa Libertadores,119,0.596852,0.595965
+soccer,2025,Soccer/EFL Championship,551,0.555409,0.555448
+soccer,2025,Soccer/Eredivisie,302,0.589096,0.588139
+soccer,2025,Soccer/La Liga,336,0.551485,0.551202
+soccer,2025,Soccer/Liga MX,170,0.579582,0.578217
+soccer,2025,Soccer/Ligue 1,289,0.595987,0.595099
+soccer,2025,Soccer/Ligue 2,266,0.571125,0.571517
+soccer,2025,Soccer/MLS,494,0.594476,0.594794
+soccer,2025,Soccer/Premier League,378,0.571450,0.568479
+soccer,2025,Soccer/Primeira Liga,300,0.526139,0.526190
+soccer,2025,Soccer/Scottish Premiership,176,0.569797,0.568596
+soccer,2025,Soccer/Segunda Division,353,0.603028,0.599845
+soccer,2025,Soccer/Serie A,329,0.547292,0.546025
+soccer,2025,Soccer/Serie B,359,0.586989,0.588644
+soccer,2025,Soccer/Super Lig,285,0.584202,0.583237
+soccer,2025,Soccer/UEFA Champions League,187,0.622408,0.617438
+soccer,2025,Soccer/UEFA Conference League,186,0.576618,0.577740
+soccer,2025,Soccer/UEFA Europa League,149,0.606934,0.604942
+ice_hockey,2025,Ice Hockey/Champions Hockey League,52,0.608671,0.608756
+ice_hockey,2025,Ice Hockey/Czech Extraliga,397,0.640912,0.639922
+ice_hockey,2025,Ice Hockey/DEL,385,0.649703,0.650476
+ice_hockey,2025,Ice Hockey/Denmark Metal Ligaen,227,0.626454,0.624506
+ice_hockey,2025,Ice Hockey/HockeyAllsvenskan,423,0.611719,0.611540
+ice_hockey,2025,Ice Hockey/ICE Hockey League,304,0.658506,0.656796
+ice_hockey,2025,Ice Hockey/IIHF World Championship,66,0.576426,0.577455
+ice_hockey,2025,Ice Hockey/KHL,761,0.601801,0.599137
+ice_hockey,2025,Ice Hockey/Liiga,529,0.644149,0.645570
+ice_hockey,2025,Ice Hockey/NHL,1429,0.642803,0.642639
+ice_hockey,2025,Ice Hockey/National League,385,0.642646,0.640868
+ice_hockey,2025,Ice Hockey/Norway Eliteserien,218,0.579212,0.577830
+ice_hockey,2025,Ice Hockey/SHL,428,0.617947,0.617510
+ice_hockey,2025,Ice Hockey/Slovak Extraliga,332,0.652385,0.652286
+american_football,2025,American Football/CFL,86,0.657083,0.658920
+american_football,2025,American Football/ELF,93,0.522827,0.525361
+american_football,2025,American Football/NCAA FBS,912,0.575701,0.565771
+american_football,2025,American Football/NCAA FCS,687,0.583140,0.572878
+american_football,2025,American Football/NFL,285,0.648319,0.649054
+rugby_league,2025,Rugby League/Championship,158,0.576179,0.568267
+rugby_league,2025,Rugby League/League One,84,0.518071,0.511089
+rugby_league,2025,Rugby League/NRL,213,0.649204,0.649728
+rugby_league,2025,Rugby League/NSW Cup,158,0.653478,0.658765
+rugby_league,2025,Rugby League/Queensland Cup,159,0.615116,0.612921
+rugby_league,2025,Rugby League/Super League,166,0.570377,0.565442
+rugby_league,2025,Rugby League/Women's Super League,51,0.412675,0.395429
+rugby_union,2025,Rugby Union/Champions Cup,58,0.667703,0.659219
+rugby_union,2025,Rugby Union/Currie Cup,27,0.658816,0.651959
+rugby_union,2025,Rugby Union/NPC,70,0.648569,0.651875
+rugby_union,2025,Rugby Union/Other Tests,68,0.546498,0.526010
+rugby_union,2025,Rugby Union/Premiership,84,0.628018,0.627608
+rugby_union,2025,Rugby Union/Super Rugby,83,0.612690,0.611101
+rugby_union,2025,Rugby Union/United Rugby Championship,139,0.628403,0.623755
+baseball,2025,Baseball/MLB,2465,0.632543,0.632028
+baseball,2025,Baseball/NPB,881,0.646305,0.645259
+afl,2025,Australian Football/AFL,216,0.623991,0.621215
+afl,2025,Australian Football/AFLW,126,0.610302,0.599395
+afl,2025,Australian Football/SANFL,96,0.564073,0.557936
+afl,2025,Australian Football/VFL,200,0.606233,0.599209
+afl,2025,Australian Football/WAFL,96,0.619997,0.619635
+tennis,2025,Tennis/ATP Challenger Tour|3|Clay,2529,0.626232,0.623764
+tennis,2025,Tennis/ATP Challenger Tour|3|Grass,133,0.701926,0.700747
+tennis,2025,Tennis/ATP Challenger Tour|3|Hard,2434,0.610904,0.608493
+tennis,2025,Tennis/ATP Tour|3|Clay,843,0.591938,0.591163
+tennis,2025,Tennis/ATP Tour|3|Grass,233,0.613140,0.602110
+tennis,2025,Tennis/ATP Tour|3|Hard,1602,0.637576,0.635177
+tennis,2025,Tennis/ATP Tour|5|Clay,119,0.572221,0.570483
+tennis,2025,Tennis/ATP Tour|5|Grass,120,0.599672,0.597191
+tennis,2025,Tennis/ATP Tour|5|Hard,238,0.556227,0.558729
+tennis,2025,Tennis/WTA 125|3|Clay,909,0.637993,0.636180
+tennis,2025,Tennis/WTA 125|3|Hard,438,0.625344,0.628756
+tennis,2025,Tennis/WTA Tour|3|Clay,672,0.608185,0.606159
+tennis,2025,Tennis/WTA Tour|3|Grass,366,0.637337,0.634282
+tennis,2025,Tennis/WTA Tour|3|Hard,1907,0.618517,0.613543
+basketball,2026,Basketball/EuroLeague,355,0.616645,0.614784
+basketball,2026,Basketball/NBA,1152,0.620963,0.616369
+basketball,2026,Basketball/NBL,154,0.607683,0.604052
+basketball,2026,Basketball/NCAA Division I Men,5268,0.573751,0.564884
+basketball,2026,Basketball/WNBA,345,0.585560,0.582583
+soccer,2026,Soccer/2. Bundesliga,269,0.582872,0.582570
+soccer,2026,Soccer/3. Liga,335,0.640902,0.640262
+soccer,2026,Soccer/Brasileirao Serie A,275,0.585344,0.586773
+soccer,2026,Soccer/Bundesliga,271,0.613763,0.612924
+soccer,2026,Soccer/Copa Libertadores,73,0.567554,0.566445
+soccer,2026,Soccer/EFL Championship,358,0.596795,0.595978
+soccer,2026,Soccer/Eredivisie,213,0.624980,0.623497
+soccer,2026,Soccer/La Liga,275,0.584957,0.584259
+soccer,2026,Soccer/Ligue 1,202,0.569047,0.567193
+soccer,2026,Soccer/Ligue 2,21,0.536961,0.525647
+soccer,2026,Soccer/MLS,504,0.610105,0.608183
+soccer,2026,Soccer/Premier League,251,0.581293,0.580195
+soccer,2026,Soccer/Primeira Liga,225,0.544631,0.545100
+soccer,2026,Soccer/Scottish Premiership,23,0.502187,0.502620
+soccer,2026,Soccer/Segunda Division,16,0.498114,0.489208
+soccer,2026,Soccer/Serie A,268,0.556376,0.556297
+soccer,2026,Soccer/Serie B,131,0.582029,0.581397
+soccer,2026,Soccer/Super Lig,26,0.457749,0.451458
+soccer,2026,Soccer/UEFA Champions League,93,0.645441,0.647694
+soccer,2026,Soccer/UEFA Conference League,51,0.567763,0.564518
+soccer,2026,Soccer/UEFA Europa League,114,0.574693,0.576863
+ice_hockey,2026,Ice Hockey/Champions Hockey League,50,0.644506,0.648311
+ice_hockey,2026,Ice Hockey/Czech Extraliga,114,0.659818,0.660486
+ice_hockey,2026,Ice Hockey/DEL,265,0.675428,0.673299
+ice_hockey,2026,Ice Hockey/Denmark Metal Ligaen,77,0.610847,0.615567
+ice_hockey,2026,Ice Hockey/HockeyAllsvenskan,318,0.649143,0.650071
+ice_hockey,2026,Ice Hockey/ICE Hockey League,110,0.657834,0.656573
+ice_hockey,2026,Ice Hockey/IIHF World Championship,62,0.569957,0.568468
+ice_hockey,2026,Ice Hockey/KHL,306,0.626651,0.624312
+ice_hockey,2026,Ice Hockey/Liiga,507,0.631821,0.631099
+ice_hockey,2026,Ice Hockey/NHL,1225,0.638535,0.638929
+ice_hockey,2026,Ice Hockey/National League,283,0.634125,0.633516
+ice_hockey,2026,Ice Hockey/Norway Eliteserien,82,0.562247,0.563857
+ice_hockey,2026,Ice Hockey/SHL,349,0.643985,0.642977
+ice_hockey,2026,Ice Hockey/Slovak Extraliga,140,0.639948,0.636832
+american_football,2026,American Football/CFL,86,0.614808,0.621979
+american_football,2026,American Football/NCAA FBS,885,0.580194,0.574606
+american_football,2026,American Football/NCAA FCS,668,0.598127,0.585325
+american_football,2026,American Football/NFL,209,0.639076,0.640733
+rugby_league,2026,Rugby League/Challenge Cup,43,0.575021,0.543746
+rugby_league,2026,Rugby League/Championship,233,0.549683,0.550024
+rugby_league,2026,Rugby League/NRL,213,0.651291,0.644460
+rugby_league,2026,Rugby League/NRLW,71,0.578221,0.576086
+rugby_league,2026,Rugby League/NSW Cup,156,0.650801,0.651433
+rugby_league,2026,Rugby League/Queensland Cup,159,0.622445,0.622179
+rugby_league,2026,Rugby League/Super League,186,0.582980,0.584695
+rugby_league,2026,Rugby League/Women's Super League,53,0.452638,0.441192
+rugby_union,2026,Rugby Union/Challenge Cup,32,0.617266,0.612118
+rugby_union,2026,Rugby Union/Champions Cup,47,0.626474,0.626035
+rugby_union,2026,Rugby Union/Currie Cup,20,0.588856,0.608458
+rugby_union,2026,Rugby Union/NPC,70,0.638365,0.641310
+rugby_union,2026,Rugby Union/Other Tests,21,0.599536,0.581330
+rugby_union,2026,Rugby Union/Premiership,81,0.639692,0.637709
+rugby_union,2026,Rugby Union/Super Rugby,83,0.614410,0.612903
+rugby_union,2026,Rugby Union/United Rugby Championship,139,0.595253,0.593849
+baseball,2026,Baseball/MLB,2463,0.642779,0.641868
+baseball,2026,Baseball/NPB,876,0.657730,0.656078
+afl,2026,Australian Football/AFL,218,0.599307,0.596581
+afl,2026,Australian Football/AFLW,126,0.613167,0.607342
+afl,2026,Australian Football/SANFL,96,0.587150,0.568418
+afl,2026,Australian Football/VFL,233,0.662715,0.662371
+afl,2026,Australian Football/WAFL,96,0.623207,0.611494
+afl,2026,Australian Football/WAFLW,76,0.525842,0.524045
+tennis,2026,Tennis/ATP Challenger Tour|3|Clay,2579,0.632824,0.631102
+tennis,2026,Tennis/ATP Challenger Tour|3|Grass,159,0.623928,0.623280
+tennis,2026,Tennis/ATP Challenger Tour|3|Hard,2617,0.607880,0.604147
+tennis,2026,Tennis/ATP Tour|3|Clay,882,0.623391,0.621468
+tennis,2026,Tennis/ATP Tour|3|Grass,231,0.637667,0.640243
+tennis,2026,Tennis/ATP Tour|3|Hard,1631,0.630271,0.625435
+tennis,2026,Tennis/ATP Tour|5|Clay,118,0.602098,0.597560
+tennis,2026,Tennis/ATP Tour|5|Grass,122,0.592882,0.581647
+tennis,2026,Tennis/ATP Tour|5|Hard,245,0.592262,0.588791
+tennis,2026,Tennis/WTA 125|3|Clay,1010,0.609765,0.609625
+tennis,2026,Tennis/WTA 125|3|Grass,101,0.614181,0.601050
+tennis,2026,Tennis/WTA 125|3|Hard,675,0.635540,0.630080
+tennis,2026,Tennis/WTA Tour|3|Clay,742,0.622210,0.620874
+tennis,2026,Tennis/WTA Tour|3|Grass,359,0.613307,0.606599
+tennis,2026,Tennis/WTA Tour|3|Hard,1905,0.609979,0.604937

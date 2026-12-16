@@ -1,0 +1,16 @@
+competition,rows,first,last,years,basis,derived_team_rows
+American Football/NFL Preseason,91,2025-08-07,2026-08-29,2025 2026,team_schedule_away_row,0
+Basketball/NBA Preseason,131,2025-10-02,2026-10-16,2025 2026,team_schedule_away_row,0
+Cricket/European T20 Premier League,30,2026-08-26,2026-09-20,2026,innings_runs,0
+Cricket/Metro Bank One Day Cup Women,126,2025-04-23,2026-09-19,2025 2026,innings_runs,0
+Cricket/Namibia T20I Tri-Series,7,2026-08-28,2026-09-06,2026,innings_runs,0
+Cricket/ODI Tri-Series,8,2026-10-17,2026-10-31,2026,innings_runs,0
+Cricket/WCPL,32,2022-08-31,2026-09-17,2022 2023 2024 2025 2026,innings_runs,0
+Cricket/Women's T20 Asia Cup,53,2022-10-01,2026-09-13,2022 2024 2026,innings_runs,0
+Ice Hockey/AHL,417,2022-05-02,2026-06-19,2022 2023 2024 2025 2026,box_order_final,0
+Rugby Union/Bledisloe Cup,9,2021-08-13,2025-10-04,2021 2022 2023 2024 2025,rugby_championship_aus_nz_subset,0
+Soccer/ASEAN Cup,184,2012-11-24,2026-08-26,2012 2014 2016 2018 2021 2022 2023 2024 2025 2026,published_international_score,0
+Soccer/Men's international friendly,4325,2011-12-18,2026-11-17,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,published_international_score,0
+Soccer/UEFA Conference League Qualifying,512,2024-07-10,2025-08-28,2024 2025,published_qualifying_ft,1024
+Soccer/UEFA Europa League Qualifying,162,2024-07-11,2025-08-28,2024 2025,published_qualifying_ft,324
+Soccer/UEFA Nations League,814,2018-09-06,2026-11-17,2018 2019 2020 2021 2022 2023 2024 2025 2026,published_international_score,0

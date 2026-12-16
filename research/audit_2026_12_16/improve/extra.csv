@@ -1,0 +1,30 @@
+card,lane,group,a,b,date,game_id,source,basis
+P-001,unsupported,Cricket/The Hundred Women,Welsh Fire Women,Trent Rockets Women,2026-07-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-001,FIXTURE_ONLY_LOCAL_START_DATE
+P-004,unsupported,Cricket/The Hundred Men,MI London (Men),London Spirit (Men),2026-07-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-004,FIXTURE_ONLY_LOCAL_START_DATE
+P-006,unsupported,Cricket/The Hundred Men,Southern Brave (Men),Birmingham Phoenix (Men),2026-07-30,,prediction logs/PREDICTION_LOG_COMBINED.md#P-006,FIXTURE_ONLY_LOCAL_START_DATE
+P-007,unsupported,Cricket/The Hundred Men,Manchester Super Giants (Men),Trent Rockets (Men),2026-07-31,,prediction logs/PREDICTION_LOG_COMBINED.md#P-007,FIXTURE_ONLY_LOCAL_START_DATE
+P-012,unsupported,Cricket/The Hundred Women,Welsh Fire Women,Southern Brave Women,2026-08-03,,prediction logs/PREDICTION_LOG_COMBINED.md#P-012,FIXTURE_ONLY_LOCAL_START_DATE
+P-013,unsupported,Cricket/The Hundred Men,Welsh Fire Men,Southern Brave Men,2026-08-03,,prediction logs/PREDICTION_LOG_COMBINED.md#P-013,FIXTURE_ONLY_LOCAL_START_DATE
+P-017,unsupported,Cricket/The Hundred Women,Sunrisers Leeds Women,London Spirit Women,2026-08-04,,prediction logs/PREDICTION_LOG_COMBINED.md#P-017,FIXTURE_ONLY_MARKET_IDENTITY_CORRECTION
+P-018,unsupported,Cricket/The Hundred Men,Sunrisers Leeds Men,London Spirit Men,2026-08-04,,prediction logs/PREDICTION_LOG_COMBINED.md#P-018,FIXTURE_ONLY_LOCAL_START_DATE
+P-019,unsupported,Cricket/The Hundred Women,Manchester Super Giants Women,Welsh Fire Women,2026-08-05,,prediction logs/PREDICTION_LOG_COMBINED.md#P-019,FIXTURE_ONLY_LOCAL_START_DATE
+P-020,unsupported,Cricket/The Hundred Women,Trent Rockets Women,Birmingham Phoenix Women,2026-08-05,,prediction logs/PREDICTION_LOG_COMBINED.md#P-020,FIXTURE_ONLY_LOCAL_START_DATE
+P-026,unsupported,Cricket/The Hundred Women,Birmingham Phoenix Women,Sunrisers Leeds Women,2026-08-07,,prediction logs/PREDICTION_LOG_COMBINED.md#P-026,FIXTURE_ONLY_LOCAL_START_DATE
+P-030,unsupported,Cricket/The Hundred Women,Sunrisers Leeds Women,Welsh Fire Women,2026-08-09,,prediction logs/PREDICTION_LOG_COMBINED.md#P-030,FIXTURE_ONLY_LOCAL_START_DATE
+P-032,unsupported,Cricket/The Hundred Women,London Spirit Women,Birmingham Phoenix Women,2026-08-09,,prediction logs/PREDICTION_LOG_COMBINED.md#P-032,FIXTURE_ONLY_LOCAL_START_DATE
+P-038,unsupported,Cricket/Men's Test,Australia,Bangladesh,2026-08-13,,prediction logs/PREDICTION_LOG_COMBINED.md#P-038,TEST_START_DATE_DAY2_VIEW
+P-042,unsupported,Cricket/The Hundred Men,Manchester Super Giants Men,Sunrisers Leeds Men,2026-08-14,,prediction logs/PREDICTION_LOG_COMBINED.md#P-042,FIXTURE_ONLY_LOCAL_START_DATE
+P-050,unsupported,Cricket/The Hundred Women,Trent Rockets Women,Sunrisers Leeds Women,2026-08-16,,prediction logs/PREDICTION_LOG_COMBINED.md#P-050,FIXTURE_ONLY_LOCAL_START_DATE
+P-087,unsupported,Cricket/Men's Test,India,Sri Lanka,2026-08-23,,prediction logs/PREDICTION_LOG_COMBINED.md#P-087,TEST_START_DATE_DAY4_VIEW
+P-094,unsupported,Cricket/Metro Bank One Day Cup Women,Yorkshire Women,Surrey Women,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-094,FIXTURE_ONLY_LOCAL_START_DATE
+P-099,unsupported,Cricket/European T20 Premier League,Rotterdam Dockers,Amsterdam Flames,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-099,FIXTURE_ONLY_LOCAL_START_DATE
+P-114,unsupported,Cricket/Men's Test,India,Sri Lanka,2026-08-23,,prediction logs/PREDICTION_LOG_COMBINED.md#P-114,TEST_START_DATE_DAY5_VIEW
+P-115,unsupported,Cricket/European T20 Premier League,Belfast Wolves,Dublin Guardians,2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md#P-115,FIXTURE_ONLY_LOCAL_START_DATE
+P-171,unsupported,Cricket/European T20 Premier League,Glasgow Cosmic,Dublin Guardians,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-171,FIXTURE_ONLY_LOCAL_START_DATE
+P-236,unsupported,Cricket/Women's ODI,England Women,Ireland Women,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-236,FIXTURE_ONLY_LOCAL_START_DATE
+P-238,unsupported,Cricket/European T20 Premier League,Glasgow Cosmic,Rotterdam Dockers,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-238,FIXTURE_ONLY_LOCAL_START_DATE
+P-252,unsupported,Cricket/European T20 Premier League,Belfast Wolves,Edinburgh Castle Rockers,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-252,FIXTURE_ONLY_LOCAL_START_DATE
+P-286,unsupported,Cricket/European T20 Premier League,Glasgow Cosmic,Belfast Wolves,2026-09-04,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_RECONCILED_P293.md#P-286,FIXTURE_ONLY_LOCAL_START_DATE
+P-300,unsupported,Cricket/European T20 Premier League,Rotterdam Dockers,Edinburgh Castle Rockers,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-300,FIXTURE_ONLY_LOCAL_START_DATE
+P-305,unsupported,Cricket/European T20 Premier League,Dublin Guardians,Amsterdam Flames,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-305,FIXTURE_ONLY_LOCAL_START_DATE
+P-311,unsupported,Cricket/WCPL,Barbados Tridents Women,Trinbago Knight Riders Women,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-311,FIXTURE_ONLY_LOCAL_START_DATE

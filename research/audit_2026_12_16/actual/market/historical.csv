@@ -1,0 +1,16 @@
+record,source,line,book,reason
+P-003,prediction logs/PREDICTION_LOG_COMBINED.md,664,DraftKings,"Incomplete three-way winner, no matching supplied winner"
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,7520,DraftKings,"Different full-game total, source describes a close obtained after play"
+P-037,prediction logs/PREDICTION_LOG_COMBINED.md,7983,bet365,Match winner instead of supplied innings totals
+P-039,prediction logs/PREDICTION_LOG_COMBINED.md,8470,Sportsbet,Winner instead of supplied handicap or total
+P-047,prediction logs/PREDICTION_LOG_COMBINED.md,9643,DraftKings,"One winner price, no opposing side"
+P-070,prediction logs/PREDICTION_LOG_COMBINED.md,12700,Caliente,Three-way winner and single-sided derivatives only
+P-071,prediction logs/PREDICTION_LOG_COMBINED.md,12780,Cloudbet,Both match winner prices. No ranked numeric p or confirmed retirement terms
+P-076,prediction logs/PREDICTION_LOG_COMBINED.md,13246,Betfred,Three-way winner and single-sided derivatives only
+P-064,prediction logs/PREDICTION_LOG_COMBINED.md,12037,UNVERIFIED,Approximation or price range
+P-141,prediction logs/PREDICTION_LOG_COMBINED.md,35897,UNVERIFIED,Approximation or price range
+P-144,prediction logs/PREDICTION_LOG_COMBINED.md,37756,UNVERIFIED,Approximation or price range
+P-206,prediction logs/PREDICTION_LOG_COMBINED.md,61105,UNVERIFIED,Approximation or price range
+P-246,prediction logs/PREDICTION_LOG_COMBINED.md,67150,UNVERIFIED,Approximation or price range
+P-247,prediction logs/PREDICTION_LOG_COMBINED.md,67484,UNVERIFIED,Approximation or price range
+P-248,prediction logs/PREDICTION_LOG_COMBINED.md,67883,UNVERIFIED,Approximation or price range

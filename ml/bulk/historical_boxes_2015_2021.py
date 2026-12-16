@@ -127,9 +127,9 @@ def nba(out, offline):
     print(cross.score_check.value_counts().to_json(), flush=True)
 
 
-def nhl(out, offline):
+def nhl(out, offline, *, seasons=range(2014, 2022), cache_home=HOME):
     team_cap = Capture(HOME / "moneypuck_teams", offline)
-    player_cap = Capture(HOME / "moneypuck_player", offline)
+    player_cap = Capture(cache_home / "moneypuck_player", offline)
     teams_body = team_cap.get(MP_TEAMS, "MoneyPuck NHL team game stats")
     if not teams_body:
         return
@@ -149,7 +149,7 @@ def nhl(out, offline):
             "source_url": MP_TEAMS,
         }
     ]
-    for year in range(2014, 2022):
+    for year in seasons:
         for table, tail in (
             ("skaters", f"seasonPlayersSummary/skaters/{year}.zip"),
             ("goalies", f"seasonPlayersSummary/goalies/{year}.zip"),

@@ -63,6 +63,10 @@ def form(state, kind, comp, team):
 
 def row(state, comp, bat, bowl):
     """The twelve added inputs for one batting side against one bowling side."""
+    if "cells" in state:
+        from . import t20_scale
+
+        return t20_scale.row(state, comp, bat, bowl)
     sheets = state["sheets"].get(comp, {})
     return [
         *form(state, "chasing", comp, bat),
@@ -73,7 +77,17 @@ def row(state, comp, bat, bowl):
 
 
 def update(state, comp, match):
-    """Apply one completed T20 match. ``match`` holds team sheets, player lines and the chase, if normal."""
+    """Apply one completed T20 match by the rule of the fit the state belongs to."""
+    if "cells" in state:
+        from . import t20_scale
+
+        t20_scale.update(state, comp, match)
+    else:
+        apply(state, comp, match)
+
+
+def apply(state, comp, match):
+    """``match`` holds team sheets, player lines and the chase, if normal."""
     league = state["league"].setdefault(comp, [0.0] * 6)
     runs_rate = (league[0] + 130) / (league[1] + 100)
     out_rate = (league[2] + 5) / (league[1] + 100)
@@ -192,8 +206,8 @@ def extend(blob, group, bat, bowl, x):
     return np.r_[x, row(blob["inputs"], group, bat, bowl)]
 
 
-def build():
-    d, x, ok, _, _, state, inputs, y = observations()
+def build(data=None):
+    d, x, ok, _, _, state, inputs, y = observations() if data is None else data
     intl = chase.international(d)
     parts = {}
     for name, mask in (("international", intl), ("domestic", ~intl)):
@@ -236,14 +250,17 @@ def load():
 
 def model(group):
     """One part of the fit, in the shape the forecasts read, and a digest of the whole fit."""
+    return part(load(), group)
+
+
+def part(data, group):
     from ml.pair_lab import trial
 
-    data = load()
     selected = [p for p in data["parts"].values() if group in p["archive"]]
     if len(selected) != 1:
         raise ValueError("No exact group archive")
-    part = {**selected[0], "through": data["through"], "endpoint": data["endpoint"], "inputs": data["inputs"]}
-    return part, trial.digest(trial.encode(data))
+    blob = {**selected[0], "through": data["through"], "endpoint": data["endpoint"], "inputs": data["inputs"]}
+    return blob, trial.digest(trial.encode(data))
 
 
 def weights():
@@ -255,17 +272,21 @@ def compare(year=2026):
     """Batting-first paths of one year: the earlier fit against this one, game by game, each with its own mixture.
 
     Mixture weights for this fit are learned on the years from 2024 that precede the scored year."""
+    d, x, ok, _, _, _, _, y = observations()
+    return scores(d, ok, y, (("earlier", x[:, : -len(NAMES)], chase.weights()), ("added", x, None)), year)
+
+
+def scores(d, ok, y, fits, year):
+    """Every fit is (name, inputs, mixture weights by part, or None to learn them on earlier years)."""
     from ml.pair_lab.mixture import learn
     from ml.pair_lab.train import grade, grid
 
-    d, x, ok, _, _, _, _, y = observations()
-    width = x.shape[1] - len(NAMES)
     intl = chase.international(d)
     day, known = d.day.to_numpy(), d.known.to_numpy()
     blank_rows = np.full(len(d), False)
     rows = []
-    for name, columns in (("earlier", slice(0, width)), ("added", slice(None))):
-        pred = chase.projections(d, x[:, columns], ok, x[:, columns], blank_rows, y)[0]
+    for name, x, given in fits:
+        pred = chase.projections(d, x, ok, x, blank_rows, y)[0]
         values = np.column_stack([pred, y])
         finite = np.isfinite(pred[:, 0])
         for flag in (True, False):
@@ -280,8 +301,8 @@ def compare(year=2026):
                         pool = refresh.Paths("cricket", values[past], known[past], start)
                         yield group, test, *grid(pool, values[test], refresh.NAMES)
 
-            if name == "earlier":
-                alpha = np.asarray(chase.weights()[flag])
+            if given is not None:
+                alpha = np.asarray(given[flag])
             else:
                 training = [r for yr in (2024, 2025) if yr < year for r in folds(yr)]
                 alpha = learn(*(np.concatenate([r[k] for r in training]) for k in (2, 3)))

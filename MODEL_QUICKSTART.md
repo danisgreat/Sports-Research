@@ -1,5 +1,16 @@
 # Test the sports models in another AI chat
 
+## Competitions outside the fitted archive
+
+Use `python -m ml.sport_models.lines request.txt --json` for read-only calculations or `python -m ml.sport_models.shadow preview request.txt evidence.json` for reviewed research. For a competition without a fit, set the evidence group to the sport and exact competition in the request, such as `Basketball/Korea KBL`. Append the best-of and surface for tennis, such as `|3|Hard`. Preserve the supplied participant names. The older snapshot commands retain their historical behavior.
+
+Both current workflows prefer an exact fit. For an unseen group they report one of two research baselines, with decision **PASS**.
+
+- `COMPETITION_PRIOR` uses at least 80 dated, complete score pairs from the local December 16 audit tables for KBL, B.LEAGUE PREMIER, B.LEAGUE ONE, B1 or J1. The reader verifies the CSV against the local SHA256.json. It keeps B1 separate from PREMIER and requires both half-time and regulation scores for J1. The data window runs from 16 December 2011 through 15 December 2026 using recorded calendar dates. Date-only scores are excluded from same-day forecasts.
+- `SPORT_PRIOR` uses historical paths in the verified sport snapshot. Eligible competitions contribute equal weight. Tennis requires the same best-of and surface. T20 separates international and domestic archives. The output lists donor groups and warns if the gender category could not be matched.
+
+Both baselines use a one-year half-life within each competition and preserve dependence by settling each supplied line on the same observed score path. Neither models the two participants or current venue. Treat these probabilities as unvalidated references. Check source dates and identities before use. Missing evidence, unclear settlement, unsupported formats and inconsistent lines still require review. Retrospective runs never count as prospective forecasts.
+
 For an upcoming game in the local research workspace, follow the [reconciled comparison workflow](research/sport_models/reconciled_2026_12_14/README.md). Use `python -m ml.sport_models.shadow preview request.txt evidence.json` for a read-only estimate. Four sports have separate corrected research fits. The other six use the [original 14 December game logs](research/sport_models/refresh_2026_12_14/README.md). The older `log` command still runs the original fits.
 
 Run `python -m ml.sport_models.refresh.portable` to verify the nine shareable December 14 fits. The AFL fit requires the original private workspace. The portable check below still tests the 12 December release.

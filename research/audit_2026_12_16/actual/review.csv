@@ -1,0 +1,2 @@
+card,cohort,lane,group,a,b,date,method,label,metric,side,line,contract,p,push,observed,calculated,recorded
+P-040,HISTORICAL,afl,Australian Football/AFL,Fremantle,Adelaide,2026-08-14,JAN_REPLAY,R00191,MARGIN,AWAY,-23.5,Adelaide -23.5,0.15005730919802107,0.0,24.0,LOSS,VOID

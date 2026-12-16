@@ -1,0 +1,66 @@
+card,lane,group,a,b,date,game_id
+P-041,soccer,Soccer/EFL Championship,Wolverhampton Wanderers FC,Blackburn Rovers FC,2026-08-14,9db4b8ef6eb9919b
+P-063,soccer,Soccer/Premier League,Newcastle United FC,Liverpool FC,2026-08-23,e48a9ef4bc65993c
+P-118,tennis,Tennis/ATP Challenger Tour|3|Clay,Martin Krumich,Sandro Kopp (tennis),2026-08-24,2026-CH-2026-Schwaben-Open-Singles-M-QF-004
+P-172,soccer,Soccer/Premier League,Liverpool FC,Nottingham Forest FC,2026-08-29,4c13aadefff9ca34
+P-180,soccer,Soccer/Bundesliga,1. FC Köln,TSG 1899 Hoffenheim,2026-08-29,f652d6052dd7efe1
+P-181,soccer,Soccer/Premier League,Coventry City FC,Hull City AFC,2026-08-29,38526dd8a9736037
+P-182,soccer,Soccer/Eredivisie,SBV Excelsior,Sparta Rotterdam,2026-08-29,061cff362647024d
+P-183,soccer,Soccer/La Liga,Levante UD,Real Betis Balompié,2026-08-29,e62ec89a44be7737
+P-194,soccer,Soccer/2. Bundesliga,FC St. Pauli,1. FC Kaiserslautern,2026-08-30,fd5b3b014872b4d9
+P-197,soccer,Soccer/Eredivisie,Feyenoord Rotterdam,ADO Den Haag,2026-08-30,23031fc51df51ed1
+P-201,soccer,Soccer/Bundesliga,SC Freiburg,SV Werder Bremen,2026-08-30,32916b1238667ee2
+P-203,soccer,Soccer/La Liga,RC Deportivo La Coruña,Valencia CF,2026-08-30,3f4a9d14b8d0bb6f
+P-208,soccer,Soccer/Serie A,SS Lazio,Genoa CFC,2026-08-30,ea4d9a952f4d4ac2
+P-209,soccer,Soccer/Brasileirao Serie A,SC Corinthians Paulista,Santos FC,2026-08-30,d7a74c70010cec9a
+P-210,soccer,Soccer/Brasileirao Serie A,CR Flamengo,Botafogo FR,2026-08-30,f25e6cbe771c6e54
+P-211,tennis,Tennis/ATP Tour|5|Hard,Jaime Faria,Jenson Brooksby,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-063
+P-212,tennis,Tennis/WTA Tour|3|Hard,Ekaterina Alexandrova,McCartney Kessler,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-012
+P-213,tennis,Tennis/ATP Tour|5|Hard,Toby Samuel,Tomáš Macháč,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-054
+P-218,tennis,Tennis/WTA Tour|3|Hard,Ann Li (tennis),Antonia Ružić,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-013
+P-241,tennis,Tennis/ATP Tour|5|Hard,Daniel Altmaier,Zachary Svajda,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-011
+P-242,tennis,Tennis/ATP Tour|5|Hard,Fábián Marozsán,Michael Zheng,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-010
+P-243,tennis,Tennis/WTA Tour|3|Hard,Francesca Jones (tennis),Magda Linette,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-042
+P-245,tennis,Tennis/ATP Tour|5|Hard,Alexander Zverev,Lorenzo Sonego,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-001
+P-254,tennis,Tennis/ATP Tour|5|Hard,Botic van de Zandschulp,Jan Choinski,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-015
+P-263,tennis,Tennis/ATP Tour|5|Hard,Carlos Alcaraz,Jaime Faria,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R64-032
+P-267,tennis,Tennis/WTA Tour|3|Hard,Lanlana Tararudee,Linda Nosková,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R64-008
+P-272,tennis,Tennis/WTA Tour|3|Hard,Kateřina Siniaková,Naomi Osaka,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R64-029
+P-275,tennis,Tennis/ATP Tour|5|Hard,Alexander Zverev,Quentin Halys,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R64-001
+P-287,tennis,Tennis/ATP Tour|5|Hard,Alexander Bublik,Tommy Paul (tennis),2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-015
+P-291,tennis,Tennis/ATP Tour|5|Hard,Ben Shelton,Denis Shapovalov,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-013
+P-302,soccer,Soccer/Premier League,Newcastle United FC,AFC Bournemouth,2026-09-05,cb047630567907ab
+P-306,soccer,Soccer/Premier League,Manchester City FC,Coventry City FC,2026-09-05,4c5f4f85dab805e2
+P-308,tennis,Tennis/ATP Tour|5|Hard,Francisco Cerúndolo,Taylor Fritz,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-007
+P-310,tennis,Tennis/ATP Tour|5|Hard,Dane Sweeny,Luciano Darderi,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-002
+P-323,soccer,Soccer/Premier League,Everton FC,Manchester United FC,2026-09-06,8bee904fa2f4b064
+P-324,soccer,Soccer/La Liga,Valencia CF,FC Barcelona,2026-09-06,64f8cb23a06b55ad
+P-328,soccer,Soccer/Premier League,Arsenal FC,Chelsea FC,2026-09-06,5077c3e68b9f6a52
+P-332,soccer,Soccer/La Liga,Deportivo Alavés,CA Osasuna,2026-09-06,b88bd3c68788b8be
+P-338,tennis,Tennis/WTA Tour|3|Hard,Coco Gauff,Iva Jovic,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R16-006
+P-350,tennis,Tennis/ATP Tour|5|Hard,Ben Shelton,Carlos Alcaraz,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-QF-004
+P-374,soccer,Soccer/UEFA Champions League,Fenerbahçe,Roma,2026-09-10,7550a1da8e3b73b9
+P-375,tennis,Tennis/WTA Tour|3|Hard,Coco Gauff,Elena Rybakina,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-SF-002
+P-398,soccer,Soccer/La Liga,Real Racing Club de Santander,Deportivo Alavés,2026-09-12,67c176822ee2d6c3
+P-399,soccer,Soccer/Serie A,Genoa CFC,Frosinone Calcio,2026-09-12,f93e579a9593f6dd
+P-402,soccer,Soccer/Premier League,Tottenham Hotspur FC,Everton FC,2026-09-12,48180daca716b071
+P-440,soccer,Soccer/UEFA Europa League,Ararat-Armenia,Sparta Prague,2026-09-16,7f1c84c8321b2102
+P-441,soccer,Soccer/UEFA Europa League,Omonia,Celta Vigo,2026-09-16,8857682833b857fe
+P-461,tennis,Tennis/WTA 125|3|Clay,Clara Burel,Guiomar Maristany,2026-09-14,2026-W125-2026-BBVA-Open-Internacional-de-Valencia-Singles-M-QF-003
+P-481,soccer,Soccer/La Liga,Villarreal CF,Levante UD,2026-09-20,4d9b66de512d4ea0
+P-483,tennis,Tennis/WTA Tour|3|Hard,Elvina Kalieva,Katie Volynets,2026-09-21,2026-WTA-2026-Korea-Open-Singles-M-R32-014
+P-488,tennis,Tennis/WTA Tour|3|Hard,Oleksandra Oliynykova,Vivian Wolff,2026-09-21,2026-WTA-2026-Singapore-Tennis-Open-Singles-M-R32-005
+P-494,tennis,Tennis/WTA Tour|3|Hard,Aliaksandra Sasnovich,Mirra Andreeva,2026-09-21,2026-WTA-2026-Singapore-Tennis-Open-Singles-M-R16-001
+P-495,tennis,Tennis/WTA 125|3|Clay,Jessica Pieri,Leyre Romero Gormaz,2026-09-21,2026-W125-2026-Tolentino-Open-Singles-M-R16-004
+P-539,tennis,Tennis/ATP Tour|3|Hard,Aleksandar Kovacevic (tennis),Matteo Berrettini,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-004
+P-541,tennis,Tennis/ATP Tour|3|Hard,Mattia Bellucci,Zhou Yi (tennis),2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-014
+P-551,tennis,Tennis/ATP Tour|3|Hard,Adolfo Daniel Vallejo,Valentin Royer,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-029
+P-555,tennis,Tennis/ATP Tour|3|Hard,Vít Kopřiva,Zizou Bergs,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-031
+P-556,tennis,Tennis/ATP Tour|3|Hard,Cameron Norrie,Dalibor Svrčina,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-026
+P-567,soccer,Soccer/Bundesliga,FC Augsburg,FC Bayern München,2026-10-10,c6e5c092087eef39
+P-577,tennis,Tennis/ATP Tour|3|Hard,Alexander Bublik,Brandon Nakashima,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R32-002
+P-582,soccer,Soccer/Premier League,Liverpool FC,Manchester City FC,2026-10-11,313502a06b219270
+P-585,tennis,Tennis/ATP Tour|3|Hard,Arthur Géa,Jakub Menšík,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R16-003
+P-593,soccer,Soccer/MLS,Real Salt Lake,San Jose Earthquakes,2026-10-14,0659a60cc7068713
+P-595,tennis,Tennis/WTA 125|3|Clay,Joëlle Steur,Tamara Zidanšek,2026-10-12,2026-W125-2026-Mallorca-Women-s-Championships-Singles-M-R16-005
+P-624,tennis,Tennis/ATP Tour|3|Hard,Facundo Díaz Acosta,Nikoloz Basilashvili,2026-10-19,2026-ATP-2026-Almaty-Open-Singles-M-R16-005

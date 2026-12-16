@@ -1,0 +1,717 @@
+card,view,raw,priced,reason,lane,group,a,b,date,game_id
+P-001,P-001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-002,P-002,3,3,PAIR,baseball,Baseball/MLB,Miami Marlins,Philadelphia Phillies,2026-07-29,MLB-2026-07-29-Phillies-at-Marlins
+P-003,P-003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-004,P-004,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-005,P-005,4,4,PAIR,baseball,Baseball/MLB,Tampa Bay Rays,Texas Rangers,2026-07-30,MLB-2026-07-30-Rangers-at-Rays
+P-006,P-006,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-007,P-007,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-008,P-008,4,4,PAIR,baseball,Baseball/MLB,Chicago Cubs,New York Yankees,2026-07-31,MLB-2026-07-31-Yankees-at-Cubs
+P-009,P-009,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-010,P-010,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-011,P-011,4,4,PAIR,baseball,Baseball/MLB,Cleveland Guardians,Arizona Diamondbacks,2026-08-02,MLB-2026-08-02-Diamondbacks-at-Guardians
+P-012,P-012/ORIGINAL,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-013,P-013/ORIGINAL,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-014,P-014,3,2,PAIR,baseball,Baseball/MLB,Arizona Diamondbacks,San Diego Padres,2026-08-03,MLB-2026-08-03-Padres-at-Diamondbacks
+P-015,P-015,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-016,P-016,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-017,P-017,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-018,P-018/ORIGINAL_PRE_FIRST_BALL,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-019,P-019,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-020,P-020,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-021,P-021,1,0,NO_SUPPORTED_LINE,baseball,Baseball/MLB,Baltimore Orioles,Los Angeles Angels,2026-08-05,MLB-2026-08-05-Angels-at-Orioles
+P-022,P-022,4,4,PAIR,baseball,Baseball/MLB,Baltimore Orioles,Los Angeles Angels,2026-08-06,MLB-2026-08-06-Angels-at-Orioles
+P-023,P-023,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-024,P-024,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-025,P-025,4,4,PAIR,afl,Australian Football/AFL,Brisbane Lions,Hawthorn,2026-08-07,afltables:101920260807
+P-026,P-026,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-027,P-027,4,4,PAIR,afl,Australian Football/AFL,Melbourne,Fremantle,2026-08-08,afltables:081120260808
+P-028,P-028,4,3,PAIR,afl,Australian Football/AFL,West Coast,Collingwood,2026-08-09,afltables:041820260809
+P-029,P-029,4,4,PAIR,afl,Australian Football/AFL,St Kilda,Carlton,2026-08-09,afltables:031520260809
+P-030,P-030,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-031,P-031,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-032,P-032,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-033,P-033,4,4,PAIR,baseball,Baseball/MLB,Washington Nationals,Cincinnati Reds,2026-08-09,MLB-2026-08-09-Reds-at-Nationals
+P-034,P-034,4,4,PAIR,baseball,Baseball/MLB,Minnesota Twins,Baltimore Orioles,2026-08-10,MLB-2026-08-10-Orioles-at-Twins
+P-035,P-035/V01,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-036,P-036/V01,4,4,PAIR,baseball,Baseball/MLB,Minnesota Twins,Philadelphia Phillies,2026-08-13,MLB-2026-08-13-Phillies-at-Twins
+P-037,P-037,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-038,P-038,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-039,P-039,4,4,PAIR,rugby_league,Rugby League/NRL,Manly Warringah Sea Eagles,Dolphins,2026-08-14,rlp:120601
+P-040,P-040/V01,4,4,PAIR,afl,Australian Football/AFL,Fremantle,Adelaide,2026-08-14,afltables:010820260814
+P-041,P-041,4,2,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/EFL Championship,Wolverhampton Wanderers FC,Blackburn Rovers FC,2026-08-14,9db4b8ef6eb9919b
+P-042,P-042,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-043,P-043,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-044,P-044,4,4,PAIR,afl,Australian Football/AFLW,Richmond,Collingwood,2026-08-15,wiki:AFLW:2026:2026-08-15:Richmond:Collingwood
+P-045,P-045,4,4,PAIR,afl,Australian Football/AFL,Hawthorn,Collingwood,2026-08-15,afltables:041020260815
+P-046,P-046,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-047,P-047,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-048,P-048,4,4,PAIR,afl,Australian Football/AFL,Essendon,Sydney,2026-08-16,afltables:051620260816
+P-049,P-049,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-050,P-050,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-051,P-051,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-052,P-052,4,4,PAIR,baseball,Baseball/MLB,Kansas City Royals,Athletics,2026-08-17,MLB-2026-08-17-Athletics-at-Royals
+P-053,P-053,4,0,NO_SUPPORTED_LINE,baseball,Baseball/NPB,Yokohama DeNA BayStars,Yomiuri Giants,2026-08-18,NPB-2026-08-18-YomiuriGiants-at-YokohamaDeNABayStars
+P-054,P-054,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-055,P-055,4,4,PAIR,baseball,Baseball/MLB,Pittsburgh Pirates,Detroit Tigers,2026-08-19,MLB-2026-08-19-Tigers-at-Pirates
+P-056,P-056,4,4,PAIR,baseball,Baseball/MLB,Boston Red Sox,Arizona Diamondbacks,2026-08-19,MLB-2026-08-19-Diamondbacks-at-RedSox
+P-057,P-057,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-058,P-058,4,4,PAIR,afl,Australian Football/AFL,St Kilda,Gold Coast,2026-08-20,afltables:152020260820
+P-059,P-059,4,4,PAIR,baseball,Baseball/MLB,Cincinnati Reds,St. Louis Cardinals,2026-08-20,MLB-2026-08-20-Cardinals-at-Reds
+P-060,P-060/V01,4,4,PAIR,baseball,Baseball/MLB,Baltimore Orioles,New York Yankees,2026-08-20,MLB-2026-08-20-Yankees-at-Orioles
+P-061,P-061,4,4,PAIR,baseball,Baseball/NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,2026-08-23,NPB-2026-08-23-HokkaidoNipponHamFighter-at-ChibaLotteMarines
+P-062,P-062,4,4,PAIR,afl,Australian Football/AFL,West Coast,Hawthorn,2026-08-23,afltables:101820260823
+P-063,P-063,4,0,NO_SUPPORTED_LINE,soccer,Soccer/Premier League,Newcastle United FC,Liverpool FC,2026-08-23,e48a9ef4bc65993c
+P-064,P-064,4,4,PAIR,baseball,Baseball/MLB,Chicago White Sox,Texas Rangers,2026-08-24,MLB-2026-08-24-Rangers-at-WhiteSox
+P-065,P-065,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-066,P-066,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-067,P-067,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-068,P-068,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-069,P-069,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-070,P-070,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-071,P-071,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-072,P-072,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-073,P-073,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-074,P-074,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-075,P-075,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-076,P-076,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-077,P-077,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-078,P-078,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/UEFA Women's Champions League Qualifying,Brann,Austria Wien,2026-08-25,gap/1260
+P-079,P-079,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-080,P-080,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-081,P-081,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-082,P-082,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/Leagues Cup,Monterrey,Chicago Fire FC,2026-08-25,gap/126
+P-083,P-083,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-084,P-084,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-085,P-085,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-086,P-086,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/Leagues Cup,León,Real Salt Lake,2026-08-25,gap/127
+P-087,P-087,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-088,P-088,3,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/Sikkim SFA A Division S-League,Howlers Sporting Singtam,Sikkim Boys’ Football Club,2026-08-26,gap/402
+P-089,P-089,4,4,PAIR,baseball,Baseball/NPB,Chunichi Dragons,Hanshin Tigers,2026-08-26,NPB-2026-08-26-HanshinTigers-at-ChunichiDragons
+P-090,P-090,4,4,PAIR,baseball,Baseball/NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,2026-08-26,NPB-2026-08-26-HokkaidoNipponHamFighter-at-SaitamaSeibuLions
+P-091,P-091,4,4,PAIR,baseball,Baseball/NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,2026-08-26,NPB-2026-08-26-TohokuRakutenGoldenEagle-at-OrixBuffaloes
+P-092,P-092,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-093,P-093,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-094,P-094,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-095,P-095,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-096,P-096,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-097,P-097,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-098,P-098,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-099,P-099,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-100,P-100,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-101,P-101,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-102,P-102,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/UEFA Women's Champions League Qualifying,VfL Wolfsburg,Inter Milan,2026-08-26,gap/1267
+P-103,P-103,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-104,P-104,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/UEFA Women's Champions League Qualifying,Ajax,Real Madrid,2026-08-26,gap/1270
+P-105,P-105,4,0,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/FIFA Intercontinental Cup,Al-Ahli,Auckland FC,2026-08-26,gap/579
+P-106,P-106,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-107,P-107,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-108,P-108,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-109,P-109,4,4,PAIR,baseball,Baseball/MLB,Arizona Diamondbacks,Chicago Cubs,2026-08-26,MLB-2026-08-26-Cubs-at-Diamondbacks
+P-110,P-110,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-111,P-111,4,4,PAIR,baseball,Baseball/MLB,Miami Marlins,Boston Red Sox,2026-08-26,MLB-2026-08-26-RedSox-at-Marlins
+P-112,P-112,4,4,PAIR,baseball,Baseball/MLB,Athletics,Minnesota Twins,2026-08-26,MLB-2026-08-26-Twins-at-Athletics
+P-113,P-113,4,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/Leagues Cup,América,Columbus Crew,2026-08-26,gap/129
+P-114,P-114,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-115,P-115,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-116,P-116,4,2,SINGLE_AXIS_OR_SPARSE,rugby_league,Rugby League/NRL,Brisbane Broncos,Melbourne Storm,2026-08-27,rlp:120616
+P-117,P-117,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-118,P-118,4,1,SINGLE_AXIS_OR_SPARSE,tennis,Tennis/ATP Challenger Tour|3|Clay,Martin Krumich,Sandro Kopp (tennis),2026-08-24,2026-CH-2026-Schwaben-Open-Singles-M-QF-004
+P-119,P-119,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-120,P-120,4,2,SINGLE_AXIS_OR_SPARSE,basketball,Basketball/FIBA World Cup African Qualifiers,GUI,SSD,2026-08-27,gap/813
+P-121,P-121,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-122,P-122,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-123,P-123,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-124,P-124,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-125,P-125,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-126,P-126,4,2,PAIR,soccer_ft,Soccer/Sikkim SFA A Division S-League,Sikkim Aakraman FC,Sikkim Boys’ Football Club,2026-08-28,gap/405
+P-127,P-127,4,4,PAIR,basketball,Basketball/FIBA World Cup Asian Qualifiers,IRI,NZL,2026-08-28,gap/1018
+P-128,P-128,4,4,PAIR,rugby_union,Rugby Union/NPC,Auckland,Bay of Plenty,2026-08-28,wiki:NPC_2026_2026_08_28_Auckland_Bay_of_Plenty
+P-129,P-129,4,4,PAIR,rugby_league,Rugby League/NRL,Manly Warringah Sea Eagles,St George Illawarra Dragons,2026-08-28,rlp:120617
+P-130,P-130,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-131,P-131,4,4,PAIR,rugby_league,Rugby League/NRL,Penrith Panthers,Canterbury Bankstown Bulldogs,2026-08-28,rlp:120618
+P-132,P-132,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-133,P-133,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-134,P-134,4,4,PAIR,basketball,Basketball/FIBA World Cup African Qualifiers,CPV,GUI,2026-08-28,gap/818
+P-135,P-135,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-136,P-136,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-137,P-137,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-138,P-138,4,4,PAIR,baseball,Baseball/MLB,Washington Nationals,Miami Marlins,2026-08-28,MLB-2026-08-28-Marlins-at-Nationals
+P-139,P-139,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-140,P-140,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-141,P-141,4,4,PAIR,baseball,Baseball/MLB,New York Yankees,Boston Red Sox,2026-08-28,MLB-2026-08-28-RedSox-at-Yankees
+P-142,P-142,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-143,P-143,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-144,P-144,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-145,P-145,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-146,P-146,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-147,P-147,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-148,P-148,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-149,P-149,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-150,P-150,4,4,PAIR,american_football,American Football/CFL,Winnipeg Blue Bombers,Montreal Alouettes,2026-08-28,CFL_2026-08-28_montrealalouettes_winnipegbluebombers
+P-151,P-151,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-152,P-152,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-153,P-153,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-154,P-154,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-155,P-155,4,4,PAIR,baseball,Baseball/MLB,Los Angeles Angels,Philadelphia Phillies,2026-08-28,MLB-2026-08-28-Phillies-at-Angels
+P-156,P-156,4,4,PAIR,baseball,Baseball/MLB,Athletics,Baltimore Orioles,2026-08-28,MLB-2026-08-28-Orioles-at-Athletics
+P-157,P-157,4,4,PAIR,baseball,Baseball/Triple-A Pacific Coast League,Reno Aces,Sacramento River Cats,2026-08-28,gap/815110
+P-158,P-158,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-159,P-159,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-160,P-160,4,4,PAIR,baseball,Baseball/MLB,San Francisco Giants,Arizona Diamondbacks,2026-08-28,MLB-2026-08-28-Diamondbacks-at-Giants
+P-161,P-161,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-162,P-162,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-163,P-163,4,4,PAIR,afl,Australian Football/AFLW,Adelaide,West Coast,2026-08-29,wiki:AFLW:2026:2026-08-29:Adelaide:West Coast
+P-164,P-164,4,4,PAIR,baseball,Baseball/NPB,Hokkaido Nippon-Ham Fighters,Chiba Lotte Marines,2026-08-29,NPB-2026-08-29-ChibaLotteMarines-at-HokkaidoNipponHamFighter
+P-165,P-165,4,4,PAIR,baseball,Baseball/NPB,Saitama Seibu Lions,Tohoku Rakuten Golden Eagles,2026-08-29,NPB-2026-08-29-TohokuRakutenGoldenEagle-at-SaitamaSeibuLions
+P-166,P-166,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-167,P-167,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-168,P-168,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-169,P-169,4,4,PAIR,afl,Australian Football/AFL,Melbourne,Carlton,2026-08-29,afltables:031120260829
+P-170,P-170,4,4,PAIR,rugby_league,Rugby League/NRL,North Queensland Cowboys,Wests Tigers,2026-08-29,rlp:120621
+P-171,P-171,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-172,P-172,5,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Premier League,Liverpool FC,Nottingham Forest FC,2026-08-29,4c13aadefff9ca34
+P-173,P-173,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-174,P-174,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-175,P-175,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-176,P-176,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-177,P-177,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-178,P-178,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-179,P-179,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-180,P-180,5,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Bundesliga,1. FC Köln,TSG 1899 Hoffenheim,2026-08-29,f652d6052dd7efe1
+P-181,P-181,5,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Premier League,Coventry City FC,Hull City AFC,2026-08-29,38526dd8a9736037
+P-182,P-182,5,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Eredivisie,SBV Excelsior,Sparta Rotterdam,2026-08-29,061cff362647024d
+P-183,P-183,5,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/La Liga,Levante UD,Real Betis Balompié,2026-08-29,e62ec89a44be7737
+P-184,P-184,4,4,PAIR,american_football,American Football/NCAA FBS,North Carolina Tar Heels,TCU Horned Frogs,2026-08-29,NCAAFBS_2026-08-29_northcarolinatarheels_tcuhornedfrogs
+P-185,P-185,4,4,PAIR,american_football,American Football/NCAA FCS,Wagner Seahawks,Robert Morris Colonials,2026-08-29,NCAAFCS_2026-08-29_robertmorriscolonials_wagnerseahawks
+P-186,P-186,4,4,PAIR,baseball,Baseball/MLB,Detroit Tigers,Los Angeles Dodgers,2026-08-29,MLB-2026-08-29-Dodgers-at-Tigers
+P-187,P-187,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-188,P-188,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-189,P-189,4,4,PAIR,american_football,American Football/MEAC/SWAC Challenge,Howard Bison,Alabama A&M Bulldogs,2026-08-29,gap/2026
+P-190,P-190,4,4,PAIR,rugby_league,Rugby League/NRLW,Warriors (W),St George Illawarra Dragons (W),2026-08-30,rlp:120683
+P-191,P-191,1,1,SINGLE_AXIS_OR_SPARSE,afl,Australian Football/AFLW,Fremantle,Carlton,2026-08-30,wiki:AFLW:2026:2026-08-30:Fremantle:Carlton
+P-192,P-192,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-193,P-193,1,1,SINGLE_AXIS_OR_SPARSE,afl,Australian Football/AFLW,Essendon,Richmond,2026-08-30,wiki:AFLW:2026:2026-08-30:Essendon:Richmond
+P-194,P-194,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/2. Bundesliga,FC St. Pauli,1. FC Kaiserslautern,2026-08-30,fd5b3b014872b4d9
+P-195,P-195,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-196,P-196,1,1,SINGLE_AXIS_OR_SPARSE,basketball,Basketball/FIBA World Cup African Qualifiers,EGY,COD,2026-08-30,gap/824
+P-197,P-197,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Eredivisie,Feyenoord Rotterdam,ADO Den Haag,2026-08-30,23031fc51df51ed1
+P-198,P-198,1,1,SINGLE_AXIS_OR_SPARSE,basketball,Basketball/FIBA World Cup European Qualifiers,POL,GER,2026-08-30,gap/1367
+P-199,P-199,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-200,P-200,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-201,P-201,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Bundesliga,SC Freiburg,SV Werder Bremen,2026-08-30,32916b1238667ee2
+P-202,P-202,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-203,P-203,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/La Liga,RC Deportivo La Coruña,Valencia CF,2026-08-30,3f4a9d14b8d0bb6f
+P-204,P-204,1,1,SINGLE_AXIS_OR_SPARSE,baseball,Baseball/MLB,New York Yankees,Boston Red Sox,2026-08-30,MLB-2026-08-30-RedSox-at-Yankees
+P-205,P-205,1,1,SINGLE_AXIS_OR_SPARSE,baseball,Baseball/MLB,Minnesota Twins,Chicago White Sox,2026-08-30,MLB-2026-08-30-WhiteSox-at-Twins
+P-206,P-206,1,1,SINGLE_AXIS_OR_SPARSE,baseball,Baseball/MLB,Detroit Tigers,Los Angeles Dodgers,2026-08-30,MLB-2026-08-30-Dodgers-at-Tigers
+P-207,P-207,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-208,P-208,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Serie A,SS Lazio,Genoa CFC,2026-08-30,ea4d9a952f4d4ac2
+P-209,P-209,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Brasileirao Serie A,SC Corinthians Paulista,Santos FC,2026-08-30,d7a74c70010cec9a
+P-210,P-210,1,1,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Brasileirao Serie A,CR Flamengo,Botafogo FR,2026-08-30,f25e6cbe771c6e54
+P-211,P-211,1,1,SINGLE_AXIS_OR_SPARSE,tennis,Tennis/ATP Tour|5|Hard,Jaime Faria,Jenson Brooksby,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-063
+P-212,P-212,1,1,SINGLE_AXIS_OR_SPARSE,tennis,Tennis/WTA Tour|3|Hard,Ekaterina Alexandrova,McCartney Kessler,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-012
+P-213,P-213,1,1,SINGLE_AXIS_OR_SPARSE,tennis,Tennis/ATP Tour|5|Hard,Toby Samuel,Tomáš Macháč,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-054
+P-214,P-214,1,1,SINGLE_AXIS_OR_SPARSE,baseball,Baseball/MLB,Athletics,Baltimore Orioles,2026-08-30,MLB-2026-08-30-Orioles-at-Athletics
+P-215,P-215,4,4,PAIR,basketball,Basketball/FIBA World Cup Asian Qualifiers,JPN,QAT,2026-08-31,gap/1025
+P-216,P-216,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-217,P-217,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-218,P-218,4,3,PAIR,tennis,Tennis/WTA Tour|3|Hard,Ann Li (tennis),Antonia Ružić,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-013
+P-219,P-219,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-220,P-220,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-221,P-221,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-222,P-222,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-223,P-223,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-224,P-224,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-225,P-225,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-226,P-226,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-227,P-227,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-228,P-228,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-229,P-229,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-230,P-230,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-231,P-231,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-232,P-232,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-233,P-233,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-234,P-234,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-235,P-235,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-236,P-236,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-237,P-237,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-238,P-238,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-239,P-239,4,4,PAIR,baseball,Baseball/MLB,Texas Rangers,Athletics,2026-09-01,MLB-2026-09-01-Athletics-at-Rangers
+P-240,P-240,4,4,PAIR,baseball,Baseball/MLB,Houston Astros,Chicago White Sox,2026-09-01,MLB-2026-09-01-WhiteSox-at-Astros
+P-241,P-241,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Daniel Altmaier,Zachary Svajda,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-011
+P-242,P-242,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Fábián Marozsán,Michael Zheng,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-010
+P-243,P-243,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Francesca Jones (tennis),Magda Linette,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R128-042
+P-244,P-244,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-245,P-245,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Alexander Zverev,Lorenzo Sonego,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-001
+P-246,P-246,1,0,NO_SUPPORTED_LINE,baseball,Baseball/MLB,Los Angeles Angels,New York Yankees,2026-09-01,MLB-2026-09-01-Yankees-at-Angels
+P-247,P-247,4,4,PAIR,baseball,Baseball/MLB,Arizona Diamondbacks,Philadelphia Phillies,2026-09-01,MLB-2026-09-01-Phillies-at-Diamondbacks
+P-248,P-248,4,4,PAIR,baseball,Baseball/MLB,Los Angeles Dodgers,St. Louis Cardinals,2026-09-01,MLB-2026-09-01-Cardinals-at-Dodgers
+P-249,P-249,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-250,P-250,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-251,P-251,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-252,P-252,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-253,P-253,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-254,P-254,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Botic van de Zandschulp,Jan Choinski,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R128-015
+P-255,P-255,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-256,P-256,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-257,P-257,4,4,PAIR,baseball,Baseball/MLB,Cincinnati Reds,San Diego Padres,2026-09-02,MLB-2026-09-02-Padres-at-Reds
+P-258,P-258,4,4,PAIR,baseball,Baseball/MLB,Washington Nationals,Atlanta Braves,2026-09-02,MLB-2026-09-02-Braves-at-Nationals
+P-259,P-259,4,4,PAIR,baseball,Baseball/MLB,Tampa Bay Rays,New York Mets,2026-09-02,MLB-2026-09-02-Mets-at-Rays
+P-260,P-260,4,4,PAIR,baseball,Baseball/MLB,Pittsburgh Pirates,San Francisco Giants,2026-09-02,MLB-2026-09-02-Giants-at-Pirates
+P-261,P-261,4,4,PAIR,baseball,Baseball/MLB,Cleveland Guardians,Toronto Blue Jays,2026-09-02,MLB-2026-09-02-BlueJays-at-Guardians
+P-262,P-262,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-263,P-263,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Carlos Alcaraz,Jaime Faria,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R64-032
+P-264,P-264,4,4,PAIR,baseball,Baseball/MLB,Houston Astros,Chicago White Sox,2026-09-02,MLB-2026-09-02-WhiteSox-at-Astros
+P-265,P-265,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-266,P-266,4,4,PAIR,baseball,Baseball/MLB,Los Angeles Angels,New York Yankees,2026-09-02,MLB-2026-09-02-Yankees-at-Angels
+P-267,P-267,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Lanlana Tararudee,Linda Nosková,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R64-008
+P-268,P-268,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-269,P-269,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-270,P-270,4,4,PAIR,rugby_league,Rugby League/NRL,Canterbury Bankstown Bulldogs,Brisbane Broncos,2026-09-03,rlp:120624
+P-271,P-271,2,2,PAIR,afl,Australian Football/AFL,Fremantle,Hawthorn,2026-09-03,afltables:081020260903
+P-272,P-272,1,0,NO_SUPPORTED_LINE,tennis,Tennis/WTA Tour|3|Hard,Kateřina Siniaková,Naomi Osaka,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R64-029
+P-273,P-273,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-274,P-274,4,4,PAIR,baseball,Baseball/MLB,Pittsburgh Pirates,San Francisco Giants,2026-09-03,MLB-2026-09-03-Giants-at-Pirates
+P-275,P-275,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Alexander Zverev,Quentin Halys,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R64-001
+P-276,P-276,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-277,P-277,4,4,PAIR,baseball,Baseball/MLB,Seattle Mariners,Athletics,2026-09-03,MLB-2026-09-03-Athletics-at-Mariners
+P-278,P-278,4,4,PAIR,baseball,Baseball/MLB,Los Angeles Dodgers,St. Louis Cardinals,2026-09-03,MLB-2026-09-03-Cardinals-at-Dodgers
+P-279,P-279,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-280,P-280,4,4,PAIR,rugby_league,Rugby League/NRL,South Sydney Rabbitohs,Sydney Roosters,2026-09-04,rlp:120626
+P-281,P-281,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-282,P-282,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-283,P-283,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-284,P-284,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,USA,CHN,2026-09-04,gap/579
+P-285,P-285,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,KOR,NGA,2026-09-04,gap/578
+P-286,P-286,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-287,P-287,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Alexander Bublik,Tommy Paul (tennis),2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-015
+P-288,P-288,4,4,PAIR,baseball,Baseball/MLB,Seattle Mariners,Athletics,2026-09-04,MLB-2026-09-04-Athletics-at-Mariners
+P-289,P-289,4,4,PAIR,afl,Australian Football/AFLW,Western Bulldogs,Sydney,2026-09-05,wiki:AFLW:2026:2026-09-05:Western Bulldogs:Sydney
+P-290,P-290,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-291,P-291,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Ben Shelton,Denis Shapovalov,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-013
+P-292,P-292,4,4,PAIR,afl,Australian Football/AFLW,St Kilda,North Melbourne,2026-09-05,wiki:AFLW:2026:2026-09-05:St Kilda:North Melbourne
+P-293,P-293,4,4,PAIR,afl,Australian Football/AFLW,Port Adelaide,Gold Coast,2026-09-05,wiki:AFLW:2026:2026-09-05:Port Adelaide:Gold Coast
+P-294,P-294,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-295,P-295,4,4,PAIR,rugby_league,Rugby League/NRL,North Queensland Cowboys,Canberra Raiders,2026-09-05,rlp:120628
+P-296,P-296,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-297,P-297,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-298,P-298,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-299,P-299,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,MLI,ESP,2026-09-05,gap/581
+P-300,P-300,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-301,P-301,4,4,PAIR,rugby_league,Rugby League/NRL,Cronulla Sutherland Sharks,Melbourne Storm,2026-09-05,rlp:120629
+P-302,P-302,5,4,PAIR,soccer,Soccer/Premier League,Newcastle United FC,AFC Bournemouth,2026-09-05,cb047630567907ab
+P-303,P-303,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,NGA,HUN,2026-09-05,gap/582
+P-304,P-304,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-305,P-305,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-306,P-306,5,4,PAIR,soccer,Soccer/Premier League,Manchester City FC,Coventry City FC,2026-09-05,4c5f4f85dab805e2
+P-307,P-307,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-308,P-308,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Francisco Cerúndolo,Taylor Fritz,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-007
+P-309,P-309,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-310,P-310,4,4,PAIR,tennis,Tennis/ATP Tour|5|Hard,Dane Sweeny,Luciano Darderi,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-R32-002
+P-311,P-311,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-312,P-312,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-313,P-313,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-314,P-314,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-315,P-315,4,4,PAIR,afl,Australian Football/AFLW,West Coast,Melbourne,2026-09-06,wiki:AFLW:2026:2026-09-06:West Coast:Melbourne
+P-316,P-316,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-317,P-317,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-318,P-318,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-319,P-319,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-320,P-320,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-321,P-321,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-322,P-322,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-323,P-323,5,4,PAIR,soccer,Soccer/Premier League,Everton FC,Manchester United FC,2026-09-06,8bee904fa2f4b064
+P-324,P-324,1,0,NO_SUPPORTED_LINE,soccer,Soccer/La Liga,Valencia CF,FC Barcelona,2026-09-06,64f8cb23a06b55ad
+P-325,P-325,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-326,P-326,1,0,NO_SUPPORTED_LINE,american_football,American Football/NCAA FCS,Campbell Fighting Camels,Western Carolina Catamounts,2026-09-06,NCAAFCS_2026-09-06_campbellfightingcamels_westerncarolinacatamounts
+P-327,P-327,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-328,P-328,5,4,PAIR,soccer,Soccer/Premier League,Arsenal FC,Chelsea FC,2026-09-06,5077c3e68b9f6a52
+P-329,P-329,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-330,P-330,1,0,NO_SUPPORTED_LINE,basketball,Basketball/FIBA Women's World Cup,PUR,BEL,2026-09-06,gap/585
+P-331,P-331,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-332,P-332,5,4,PAIR,soccer,Soccer/La Liga,Deportivo Alavés,CA Osasuna,2026-09-06,b88bd3c68788b8be
+P-333,P-333,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-334,P-334,1,0,NO_SUPPORTED_LINE,basketball,Basketball/FIBA Women's World Cup,GER,MLI,2026-09-07,gap/588
+P-335,P-335,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-336,P-336,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-337,P-337,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-338,P-338,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Coco Gauff,Iva Jovic,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-R16-006
+P-339,P-339,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-340,P-340,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-341,P-341,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-342,P-342,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-343,P-343,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-344,P-344,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,HUN,JPN,2026-09-08,gap/596
+P-345,P-345,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-346,P-346,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-347,P-347,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-348,P-348,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-349,P-349,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-350,P-350,4,2,PAIR,tennis,Tennis/ATP Tour|5|Hard,Ben Shelton,Carlos Alcaraz,2026-08-31,2026-ATP-2026-US-Open-Men-s-singles-M-QF-004
+P-351,P-351,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-352,P-352,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-353,P-353,4,2,PAIR,baseball,Baseball/NPB,Yomiuri Giants,Chunichi Dragons,2026-09-09,NPB-2026-09-09-ChunichiDragons-at-YomiuriGiants
+P-354,P-354,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-355,P-355,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-356,P-356,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-357,P-357,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-358,P-358,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,PUR,CHN,2026-09-09,gap/598
+P-359,P-359,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-360,P-360,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-361,P-361,4,4,PAIR,baseball,Baseball/NPB,Yomiuri Giants,Chunichi Dragons,2026-09-10,NPB-2026-09-10-ChunichiDragons-at-YomiuriGiants
+P-362,P-362,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-363,P-363,4,4,PAIR,rugby_league,Rugby League/NRLW,Sydney Roosters (W),Canterbury Bankstown Bulldogs (W),2026-09-10,rlp:120692
+P-364,P-364,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-365,P-365,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-366,P-366,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-367,P-367,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,CHN,FRA,2026-09-10,gap/601
+P-368,P-368,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-369,P-369,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-370,P-370,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-371,P-371,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,BEL,GER,2026-09-10,gap/600
+P-372,P-372,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-373,P-373,4,4,PAIR,baseball,Baseball/MLB,Atlanta Braves,Tampa Bay Rays,2026-09-10,MLB-2026-09-10-Rays-at-Braves
+P-374,P-374,5,4,PAIR,soccer,Soccer/UEFA Champions League,Fenerbahçe,Roma,2026-09-10,7550a1da8e3b73b9
+P-375,P-375,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Coco Gauff,Elena Rybakina,2026-08-31,2026-WTA-2026-US-Open-Women-s-singles-M-SF-002
+P-376,P-376,4,2,SINGLE_AXIS_OR_SPARSE,american_football,American Football/NFL,LA,SF,2026-09-10,2026_01_SF_LA
+P-377,P-377,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-378,P-378,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-379,P-379,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-380,P-380,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-381,P-381,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-382,P-382,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-383,P-383,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-384,P-384,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-385,P-385,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-386,P-386,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-387,P-387,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-388,P-388,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-389,P-389,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-390,P-390,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-391,P-391,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-392,P-392,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-393,P-393,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-394,P-394,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-395,P-395,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-396,P-396,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-397,P-397,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-398,P-398,5,4,PAIR,soccer,Soccer/La Liga,Real Racing Club de Santander,Deportivo Alavés,2026-09-12,67c176822ee2d6c3
+P-399,P-399,5,2,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Serie A,Genoa CFC,Frosinone Calcio,2026-09-12,f93e579a9593f6dd
+P-400,P-400,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-401,P-401,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-402,P-402,5,2,PAIR,soccer,Soccer/Premier League,Tottenham Hotspur FC,Everton FC,2026-09-12,48180daca716b071
+P-403,P-403,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-404,P-404,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-405,P-405,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-406,P-406,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-407,P-407,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-408,P-408,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-409,P-409,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-410,P-410,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-411,P-411,4,4,PAIR,basketball,Basketball/FIBA Women's World Cup,ESP,GER,2026-09-13,gap/605
+P-412,P-412,4,4,PAIR,american_football,American Football/NFL,PIT,ATL,2026-09-13,2026_01_ATL_PIT
+P-413,P-413,4,2,SINGLE_AXIS_OR_SPARSE,american_football,American Football/NFL,IND,BAL,2026-09-13,2026_01_BAL_IND
+P-414,P-414,4,4,PAIR,american_football,American Football/NFL,HOU,BUF,2026-09-13,2026_01_BUF_HOU
+P-415,P-415,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-416,P-416,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-417,P-417,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-418,P-418,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-419,P-419,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-420,P-420,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-421,P-421,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-422,P-422,4,2,SINGLE_AXIS_OR_SPARSE,american_football,American Football/NFL,KC,DEN,2026-09-14,2026_01_DEN_KC
+P-423,P-423,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-424,P-424,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-425,P-425,5,2,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/AFC Champions League Elite,Daejeon Hana Citizen,Kyoto Sanga,2026-09-15,gap/630
+P-426,P-426,5,3,PAIR,soccer_ft,Soccer/AFC Champions League Elite,Gamba Osaka,Công An Hà Nội,2026-09-15,gap/631
+P-427,P-427,4,4,PAIR,basketball,Basketball/Basketball Champions League Qualification,Korfez Basket,Kolossos Rhodes,2026-09-15,gap/6
+P-428,P-428,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-429,P-429,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-430,P-430,5,1,SINGLE_AXIS_OR_SPARSE,soccer_ft,Soccer/AFC Champions League Elite,Al Ain,Al-Nassr,2026-09-15,gap/588
+P-431,P-431,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-432,P-432,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-433,P-433,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-434,P-434,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-435,P-435,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-436,P-436,5,2,PAIR,soccer_ft,Soccer/AFC Champions League Elite,Jeonbuk Hyundai Motors,Kashiwa Reysol,2026-09-16,gap/635
+P-437,P-437,5,3,PAIR,soccer_ft,Soccer/AFC Champions League Elite,Port,Vissel Kobe,2026-09-16,gap/636
+P-438,P-438,5,3,PAIR,soccer_ft,Soccer/AFC Champions League Two,Al Wahda,Al-Kuwait,2026-09-16,gap/674
+P-439,P-439,5,2,PAIR,soccer_ft,Soccer/AFC Champions League Two,Al-Khaldiya,Nasaf,2026-09-16,gap/675
+P-440,P-440,5,2,PAIR,soccer,Soccer/UEFA Europa League,Ararat-Armenia,Sparta Prague,2026-09-16,7f1c84c8321b2102
+P-441,P-441,5,2,PAIR,soccer,Soccer/UEFA Europa League,Omonia,Celta Vigo,2026-09-16,8857682833b857fe
+P-442,P-442,4,4,PAIR,baseball,Baseball/MLB,Cleveland Guardians,Chicago White Sox,2026-09-16,MLB-2026-09-16-WhiteSox-at-Guardians
+P-443,P-443,4,4,PAIR,baseball,Baseball/MLB,St. Louis Cardinals,San Francisco Giants,2026-09-16,MLB-2026-09-16-Giants-at-Cardinals
+P-444,P-444,4,4,PAIR,baseball,Baseball/MLB,Minnesota Twins,New York Yankees,2026-09-16,MLB-2026-09-16-Yankees-at-Twins
+P-445,P-445,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-446,P-446,4,4,PAIR,baseball,Baseball/MLB,Chicago Cubs,Atlanta Braves,2026-09-16,MLB-2026-09-16-Braves-at-Cubs
+P-447,P-447,4,4,PAIR,baseball,Baseball/MLB,Texas Rangers,Boston Red Sox,2026-09-16,MLB-2026-09-16-RedSox-at-Rangers
+P-448,P-448,4,4,PAIR,baseball,Baseball/MLB,Houston Astros,Kansas City Royals,2026-09-16,MLB-2026-09-16-Royals-at-Astros
+P-449,P-449,4,4,PAIR,baseball,Baseball/MLB,Colorado Rockies,San Diego Padres,2026-09-16,MLB-2026-09-16-Padres-at-Rockies
+P-450,P-450,4,4,PAIR,baseball,Baseball/MLB,Arizona Diamondbacks,Miami Marlins,2026-09-16,MLB-2026-09-16-Marlins-at-Diamondbacks
+P-451,P-451,1,0,NO_SUPPORTED_LINE,basketball,Basketball/Mexico LNBP,Dorados,El Calor de Cancun,2026-09-16,gap/6603
+P-452,P-452,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-453,P-453,4,4,PAIR,baseball,Baseball/MLB,Pittsburgh Pirates,Milwaukee Brewers,2026-09-17,MLB-2026-09-17-Brewers-at-Pirates
+P-454,P-454,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-455,P-455,4,4,PAIR,baseball,Baseball/MLB,Cincinnati Reds,Los Angeles Dodgers,2026-09-17,MLB-2026-09-17-Dodgers-at-Reds
+P-456,P-456,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-457,P-457,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-458,P-458,4,4,PAIR,baseball,Baseball/NPB,Yomiuri Giants,Chunichi Dragons,2026-09-18,NPB-2026-09-18-ChunichiDragons-at-YomiuriGiants
+P-459,P-459,4,1,SINGLE_AXIS_OR_SPARSE,afl,Australian Football/AFL,Sydney,Fremantle,2026-09-18,afltables:081620260918
+P-460,P-460,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-461,P-461,4,4,PAIR,tennis,Tennis/WTA 125|3|Clay,Clara Burel,Guiomar Maristany,2026-09-14,2026-W125-2026-BBVA-Open-Internacional-de-Valencia-Singles-M-QF-003
+P-462,P-462,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-463,P-463,4,4,PAIR,baseball,Baseball/MLB,Cincinnati Reds,Chicago Cubs,2026-09-18,MLB-2026-09-18-Cubs-at-Reds
+P-464,P-464,4,4,PAIR,baseball,Baseball/MLB,Baltimore Orioles,Milwaukee Brewers,2026-09-18,MLB-2026-09-18-Brewers-at-Orioles
+P-465,P-465,3,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-466,P-466,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-467,P-467,3,3,PAIR,baseball,Baseball/MLB,Texas Rangers,Toronto Blue Jays,2026-09-18,MLB-2026-09-18-BlueJays-at-Rangers
+P-468,P-468,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-469,P-469,4,4,PAIR,afl,Australian Football/AFL,Hawthorn,Brisbane Lions,2026-09-19,afltables:101920260919
+P-470,P-470,4,4,PAIR,baseball,Baseball/NPB,Chiba Lotte Marines,Saitama Seibu Lions,2026-09-19,NPB-2026-09-19-SaitamaSeibuLions-at-ChibaLotteMarines
+P-471,P-471,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-472,P-472,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-473,P-473,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-474,P-474,4,4,PAIR,baseball,Baseball/MLB,Cleveland Guardians,Athletics,2026-09-19,MLB-2026-09-19-Athletics-at-Guardians
+P-475,P-475,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-476,P-476,4,4,PAIR,baseball,Baseball/MLB,Los Angeles Angels,Minnesota Twins,2026-09-19,MLB-2026-09-19-Twins-at-Angels
+P-477,P-477,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-478,P-478,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-479,P-479,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-480,P-480,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-481,P-481,5,2,PAIR,soccer,Soccer/La Liga,Villarreal CF,Levante UD,2026-09-20,4d9b66de512d4ea0
+P-482,P-482,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-483,P-483,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Elvina Kalieva,Katie Volynets,2026-09-21,2026-WTA-2026-Korea-Open-Singles-M-R32-014
+P-484,P-484,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-485,P-485,4,1,SINGLE_AXIS_OR_SPARSE,american_football,American Football/NFL,LA,NYG,2026-09-21,2026_02_NYG_LA
+P-486,P-486,4,0,NO_SUPPORTED_LINE,baseball,Baseball/MLB,San Francisco Giants,Minnesota Twins,2026-09-21,MLB-2026-09-21-Twins-at-Giants
+P-487,P-487,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-488,P-488,4,1,SINGLE_AXIS_OR_SPARSE,tennis,Tennis/WTA Tour|3|Hard,Oleksandra Oliynykova,Vivian Wolff,2026-09-21,2026-WTA-2026-Singapore-Tennis-Open-Singles-M-R32-005
+P-489,P-489,4,3,PAIR,baseball,Baseball/NPB,Yokohama DeNA BayStars,Chunichi Dragons,2026-09-22,NPB-2026-09-22-ChunichiDragons-at-YokohamaDeNABayStars
+P-490,P-490,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-491,P-491,4,4,PAIR,baseball,Baseball/NPB,Chiba Lotte Marines,Orix Buffaloes,2026-09-23,NPB-2026-09-23-OrixBuffaloes-at-ChibaLotteMarines
+P-492,P-492,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-493,P-493,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-494,P-494,4,4,PAIR,tennis,Tennis/WTA Tour|3|Hard,Aliaksandra Sasnovich,Mirra Andreeva,2026-09-21,2026-WTA-2026-Singapore-Tennis-Open-Singles-M-R16-001
+P-495,P-495,4,4,PAIR,tennis,Tennis/WTA 125|3|Clay,Jessica Pieri,Leyre Romero Gormaz,2026-09-21,2026-W125-2026-Tolentino-Open-Singles-M-R16-004
+P-496,P-496,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-497,P-497,4,2,SINGLE_AXIS_OR_SPARSE,basketball,Basketball/Lithuania LKL,Neptunas,Juventus,2026-09-23,gap/5891
+P-498,P-498,4,4,PAIR,basketball,Basketball/Lithuania LKL,Siauliai,Lietkabelis,2026-09-23,gap/5890
+P-499,P-499,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-500,P-500,4,4,PAIR,baseball,Baseball/MLB,Detroit Tigers,Washington Nationals,2026-09-23,MLB-2026-09-23-Nationals-at-Tigers
+P-501,P-501,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-502,P-502,4,4,PAIR,baseball,Baseball/MLB,Kansas City Royals,Chicago White Sox,2026-09-23,MLB-2026-09-23-WhiteSox-at-Royals
+P-503,P-503,4,4,PAIR,ice_hockey,Ice Hockey/NHL Preseason,DALLAS STARS,MINNESOTA WILD,2026-09-23,gap/nhl2026_0034
+P-504,P-504,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-505,P-505,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-506,P-506,4,4,PAIR,baseball,Baseball/MLB,Seattle Mariners,Houston Astros,2026-09-23,MLB-2026-09-23-Astros-at-Mariners
+P-507,P-507,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-508,P-508,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-509,P-509,4,4,PAIR,basketball,Basketball/NBL,Perth Wildcats,Adelaide 36ers,2026-09-24,wiki:NBL:2026-27:0008
+P-510,P-510,4,4,PAIR,baseball,Baseball/MLB,Pittsburgh Pirates,St. Louis Cardinals,2026-09-24,MLB-2026-09-24-Cardinals-at-Pirates
+P-511,P-511,4,4,PAIR,baseball,Baseball/MLB,Seattle Mariners,Los Angeles Angels,2026-09-24,MLB-2026-09-24-Angels-at-Mariners
+P-512,P-512,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-513,P-513,4,3,PAIR,baseball,Baseball/NPB,Yokohama DeNA BayStars,Hanshin Tigers,2026-09-25,NPB-2026-09-25-HanshinTigers-at-YokohamaDeNABayStars
+P-514,P-514,4,4,PAIR,basketball,Basketball/NBL,Brisbane Bullets,Illawarra Hawks,2026-09-25,wiki:NBL:2026-27:0010
+P-515,P-515,4,4,PAIR,rugby_league,Rugby League/NRL,Dolphins,Sydney Roosters,2026-09-25,rlp:127675
+P-516,P-516,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-517,P-517,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-518,P-518,4,4,PAIR,baseball,Baseball/MLB,Washington Nationals,New York Mets,2026-09-26,MLB-2026-09-26-Mets-at-Nationals
+P-519,P-519,4,4,PAIR,afl,Australian Football/AFLW,Gold Coast,St Kilda,2026-09-27,wiki:AFLW:2026:2026-09-27:Gold Coast:St Kilda
+P-520,P-520,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-521,P-521,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-522,P-522,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-523,P-523,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-524,P-524,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-525,P-525,4,4,PAIR,baseball,Baseball/NPB,Hiroshima Toyo Carp,Chunichi Dragons,2026-10-01,NPB-2026-10-01-ChunichiDragons-at-HiroshimaToyoCarp
+P-526,P-526,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-527,P-527,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-528,P-528,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-529,P-529,4,4,PAIR,ice_hockey,Ice Hockey/NHL,NJD,PHI,2026-10-01,2026020009
+P-530,P-530,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-531,P-531,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-532,P-532,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-533,P-533,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-534,P-534,4,4,PAIR,rugby_league,Rugby League/NRL,Sydney Roosters,Newcastle Knights,2026-10-04,rlp:127676
+P-535,P-535,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-536,P-536,4,4,PAIR,basketball,Basketball/Germany Bundesliga,Bayern,Oldenburg,2026-10-04,gap/4256
+P-537,P-537,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-538,P-538,4,4,PAIR,ice_hockey,Ice Hockey/NHL,LAK,FLA,2026-10-06,2026020052
+P-539,P-539,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Aleksandar Kovacevic (tennis),Matteo Berrettini,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-004
+P-540,P-540,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-541,P-541,4,3,PAIR,tennis,Tennis/ATP Tour|3|Hard,Mattia Bellucci,Zhou Yi (tennis),2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-014
+P-542,P-542,4,4,PAIR,basketball,Basketball/NBL,Adelaide 36ers,Melbourne United,2026-10-07,wiki:NBL:2026-27:0023
+P-543,P-543,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-544,P-544,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-545,P-545,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-546,P-546,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-547,P-547,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-548,P-548,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-549,P-549,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-550,P-550,4,2,SINGLE_AXIS_OR_SPARSE,ice_hockey,Ice Hockey/NHL,ANA,EDM,2026-10-07,2026020055
+P-551,P-551,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Adolfo Daniel Vallejo,Valentin Royer,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-029
+P-552,P-552,4,4,PAIR,basketball,Basketball/NBL,Cairns Taipans,Brisbane Bullets,2026-10-08,wiki:NBL:2026-27:0024
+P-553,P-553,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-554,P-554,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-555,P-555,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Vít Kopřiva,Zizou Bergs,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-031
+P-556,P-556,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Cameron Norrie,Dalibor Svrčina,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R128-026
+P-557,P-557,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-558,P-558,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-559,P-559,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-560,P-560,4,4,PAIR,basketball,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,2026-10-09,wiki:NBL:2026-27:0025
+P-561,P-561,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-562,P-562,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-563,P-563,4,4,PAIR,basketball,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,2026-10-09,gap/1893
+P-564,P-564,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-565,P-565,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-566,P-566,4,4,PAIR,basketball,Basketball/NBL,Perth Wildcats,New Zealand Breakers,2026-10-10,wiki:NBL:2026-27:0026
+P-567,P-567,4,2,SINGLE_AXIS_OR_SPARSE,soccer,Soccer/Bundesliga,FC Augsburg,FC Bayern München,2026-10-10,c6e5c092087eef39
+P-568,P-568,4,1,SINGLE_AXIS_OR_SPARSE,basketball,Basketball/Germany Bundesliga,Chemnitz,Bayern,2026-10-10,gap/4262
+P-569,P-569,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-570,P-570,4,3,PAIR,ice_hockey,Ice Hockey/Liiga,HIFK,KalPa,2026-10-10,2027-2701375
+P-571,P-571,4,2,PAIR,ice_hockey,Ice Hockey/NHL,FLA,MIN,2026-10-10,2026020073
+P-572,P-572,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-573,P-573,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-574,P-574,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-575,P-575,4,4,PAIR,basketball,Basketball/NBL,Illawarra Hawks,Cairns Taipans,2026-10-11,wiki:NBL:2026-27:0028
+P-576,P-576,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-577,P-577,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Alexander Bublik,Brandon Nakashima,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R32-002
+P-578,P-578,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-579,P-579,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-580,P-580,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-581,P-581,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-582,P-582,4,3,PAIR,soccer,Soccer/Premier League,Liverpool FC,Manchester City FC,2026-10-11,313502a06b219270
+P-583,P-583,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-584,P-584,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-585,P-585,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Arthur Géa,Jakub Menšík,2026-10-05,2026-ATP-2026-Rolex-Shanghai-Masters-Singles-M-R16-003
+P-586,P-586,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-587,P-587,4,3,PAIR,ice_hockey,Ice Hockey/NHL,ANA,CGY,2026-10-13,2026020103
+P-588,P-588,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-589,P-589,4,3,PAIR,ice_hockey,Ice Hockey/NHL,SJS,BOS,2026-10-13,2026020105
+P-590,P-590,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-591,P-591,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-592,P-592,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-593,P-593,6,4,PAIR,soccer,Soccer/MLS,Real Salt Lake,San Jose Earthquakes,2026-10-14,0659a60cc7068713
+P-594,P-594,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-595,P-595,4,4,PAIR,tennis,Tennis/WTA 125|3|Clay,Joëlle Steur,Tamara Zidanšek,2026-10-12,2026-W125-2026-Mallorca-Women-s-Championships-Singles-M-R16-005
+P-596,P-596,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-597,P-597,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-598,P-598,4,3,PAIR,basketball,Basketball/Finland Men's I Divisioona A,Huima,Lappeenranta,2026-10-15,gap/2592
+P-599,P-599,4,2,SINGLE_AXIS_OR_SPARSE,american_football,American Football/NFL,DEN,SEA,2026-10-15,2026_06_SEA_DEN
+P-600,P-600,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-601,LOCAL-2026101679B3FBCC8D-G0001,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-602,LOCAL-2026101679B3FBCC8D-G0002,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-603,LOCAL-2026101679B3FBCC8D-G0003,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-604,LOCAL-2026101679B3FBCC8D-G0004,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-605,LOCAL-2026101679B3FBCC8D-G0005,4,4,PAIR,ice_hockey,Ice Hockey/Liiga,HPK,Ilves,2026-10-16,2027-2701384
+P-606,LOCAL-2026101679B3FBCC8D-G0006,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-607,LOCAL-2026101679B3FBCC8D-G0007,4,4,PAIR,ice_hockey,Ice Hockey/NHL,COL,PIT,2026-10-16,2026020119
+P-608,LOCAL-2026101679B3FBCC8D-G0008,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-609,LOCAL-2026101679B3FBCC8D-G0009,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-610,LOCAL-2026101679B3FBCC8D-G0010,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-611,LOCAL-2026101679B3FBCC8D-G0011,4,4,PAIR,basketball,Basketball/NBL,South East Melbourne Phoenix,Cairns Taipans,2026-10-17,wiki:NBL:2026-27:0033
+P-612,LOCAL-20261018MELILL01-G0001,4,4,PAIR,basketball,Basketball/NBL,Melbourne United,Illawarra Hawks,2026-10-18,wiki:NBL:2026-27:0035
+P-613,LOCAL-20261018MELILL01-G0002,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-614,LOCAL-20261018MELILL01-G0003,4,3,PAIR,basketball,Basketball/Czech women's 1. liga,KP Brno B W,Zabiny Brno B W,2026-10-18,gap/270
+P-615,LOCAL-20261018Q7N4T9B2-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-616,LOCAL-20261018Q7N4T9B2-G0002,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-617,LOCAL-20261018Q7N4T9B2-G0003,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-618,LOCAL-20261018Q7N4T9B2-G0004,4,4,PAIR,baseball,Baseball/KBO,LG Twins,Kia Tigers,2026-10-20,KBO-2026-10-20-KiaTigers-at-LGTwins
+P-619,LOCAL-20261018K9V4R2M7F6-G0001,8,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-620,LOCAL-20261018X7Q4M9R2-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-621,LOCAL-20261018X7Q4M9R2-G0002,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-622,LOCAL-20261018X7Q4M9R2-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-623,LOCAL-20261021OKCSASR01-G0001,4,4,PAIR,basketball,Basketball/NBA,SAS,OKC,2026-10-20,nba:0022600003
+P-624,LOCAL-20261022F6K3OJNO-G0001,4,4,PAIR,tennis,Tennis/ATP Tour|3|Hard,Facundo Díaz Acosta,Nikoloz Basilashvili,2026-10-19,2026-ATP-2026-Almaty-Open-Singles-M-R16-005
+P-625,LOCAL-20261022F6K3OJNO-G0002,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-626,LOCAL-20261022F6K3OJNO-G0003,4,4,PAIR,basketball,Basketball/NBA,ORL,ATL,2026-10-21,nba:0022600085
+P-627,LOCAL-20261022F6K3OJNO-G0004,4,2,PAIR,basketball,Basketball/NBA,WAS,MIL,2026-10-21,nba:0022600086
+P-628,LOCAL-20261022F6K3OJNO-G0005,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-629,LOCAL-20261016A691119714D1-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-630,LOCAL-20261016A691119714D1-G0002,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-631,LOCAL-20261016A691119714D1-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-632,LOCAL-20261016A691119714D1-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-633,LOCAL-20261016A691119714D1-G0005,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-634,LOCAL-20261016A691119714D1-G0006,12,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-635,LOCAL-20261016A691119714D1-G0007,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-636,LOCAL-20261016A691119714D1-G0008,4,4,PAIR,baseball,Baseball/KBO,Kia Tigers,LG Twins,2026-10-17,KBO-2026-10-17-LGTwins-at-KiaTigers
+P-637,LOCAL-20261018MELILL01-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-638,LOCAL-HIST20260904-G0001,4,4,PAIR,afl,Australian Football/AFL,Geelong,Carlton,2026-09-04,afltables:030920260904
+P-639,R3NEXT-B/DRAFT-001,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-640,R3NEXT-A/Perth_Lynx_Bendigo_Spirit_2026_READ_ONLY_RESEARCH_DRAFT.md,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-641,R3NEXT-A/Mobis_Phoebus_Goyang_Skygunners_KBL_2026_Read_Only_Research_Draft.md,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-642,R3NEXT-A/Colorado_Avalanche_Toronto_Maple_Leafs_2026_Read_Only_Research_Draft.md,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-643,R3NEXT-A/Creighton_Kansas_State_NCAAB_2026_READ_ONLY_RESEARCH_DRAFT.md,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-644,R3NEXT-A/Colorado_Eagles_Abbotsford_Canucks_AHL_2026_READ_ONLY_RESEARCH_DRAFT.md,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-645,R3NEXT-A/Akita_Ibaraki_BPremier_2026_v24.15_READ_ONLY_RESEARCH_DRAFT.md,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-646,R3NEXT-A/Hiroshima_Dragonflies_Sendai_89ers_BPremier_2026_v24.15_READ_ONLY_RESEARCH_DRAFT.md,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-647,R3NEXT-A/Urawa_Reds_Cerezo_Osaka_LevainCup_2026_v24.15_RESEARCH_DRAFT.md,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-648,R3NEXT-A/Tasmania_Jewels_Southside_Flyers_WNBL_2026_v24.16_READ_ONLY_RESEARCH_DRAFT.md,1,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-649,LOCAL-20261112EE4AFA68-G0001,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-650,LOCAL-20261112EE4AFA68-G0002,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-651,LOCAL-20261112EE4AFA68-G0003,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-652,LOCAL-20261112EE4AFA68-G0004,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-653,LOCAL-20261112EE4AFA68-G0005,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-654,LOCAL-20261112EE4AFA68-G0006,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-655,LOCAL-20261112EE4AFA68-G0007,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-656,LOCAL-20261112EE4AFA68-G0008,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-657,LOCAL-20261112EE4AFA68-G0009,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-658,LOCAL-20261112EE4AFA68-G0010,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-659,LOCAL-20261112EE4AFA68-G0011,2,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-660,LOCAL-20261114B4496A3F-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-661,LOCAL-20261114B4496A3F-G0002,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-662,LOCAL-20261114B4496A3F-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-663,LOCAL-20261114B4496A3F-G0005,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-664,LOCAL-20261114B4496A3F-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-665,LOCAL-20261114B4496A3F-G0006,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-666,LOCAL-20261114B4496A3F-G0007,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-667,LOCAL-20261114B4496A3F-G0008,4,4,PAIR,ice_hockey,Ice Hockey/HockeyAllsvenskan,Vimmerby HC,Nybro Vikings IF,2026-11-14,swe-1110448
+P-668,LOCAL-20261114B4496A3F-G0009,4,4,PAIR,ice_hockey,Ice Hockey/SHL,IF Malmö Redhawks,Växjö Lakers HC,2026-11-14,swe-1110047
+P-669,LOCAL-20261114B4496A3F-G0010,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-670,LOCAL-20261115CHAT48A8D395742B-G0001,7,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-671,LOCAL-20261115CHAT48A8D395742B-G0002,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-672,LOCAL-20261115CHAT48A8D395742B-G0003,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-673,LOCAL-20261115CHAT48A8D395742B-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-674,LOCAL-20261115CHAT48A8D395742B-G0005,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-675,LOCAL-20261115CHAT48A8D395742B-G0006,4,4,PAIR,ice_hockey,Ice Hockey/NHL,DAL,BUF,2026-11-14,2026020322
+P-676,LOCAL-20261115CHAT48A8D395742B-G0007,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-677,LOCAL-20261115CHAT48A8D395742B-G0008,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-678,LOCAL-20261115CHAT48A8D395742B-G0009,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-679,LOCAL-20261115CHAT48A8D395742B-G0011,5,5,PAIR,basketball,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,2026-11-15,wiki:NBL:2026-27:0067
+P-680,LOCAL-20261115CHAT48A8D395742B-G0010,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-681,LOCAL-20261115CHAT48A8D395742B-G0012,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-682,LOCAL-20261115CHAT48A8D395742B-G0013,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-683,LOCAL-20261115CHAT48A8D395742B-G0014,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-684,LOCAL-20261115CHAT48A8D395742B-G0015,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-685,LOCAL-20261115CHAT48A8D395742B-G0016,5,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-686,LOCAL-20261118DA6D9F6251746B979F5895FA-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-687,LOCAL-20261118DA6D9F6251746B979F5895FA-G0002,4,4,PAIR,basketball,Basketball/NCAA Division I Men,Tennessee,Michigan State,2026-11-17,wn2027:4785
+P-688,LOCAL-20261118DA6D9F6251746B979F5895FA-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-689,LOCAL-20261118DA6D9F6251746B979F5895FA-G0005,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-690,LOCAL-20261118DA6D9F6251746B979F5895FA-G0006,4,4,PAIR,basketball,Basketball/NBA,IND,HOU,2026-11-18,nba:0022600259
+P-691,LOCAL-20261118DA6D9F6251746B979F5895FA-G0008,4,4,PAIR,basketball,Basketball/NBA,OKC,ATL,2026-11-18,nba:0022600265
+P-692,LOCAL-20261118DA6D9F6251746B979F5895FA-G0009,4,4,PAIR,basketball,Basketball/NBA,NOP,DET,2026-11-18,nba:0022600264
+P-693,LOCAL-20261118DA6D9F6251746B979F5895FA-G0010,4,4,PAIR,basketball,Basketball/NCAA Division I Men,South Carolina Upstate,Samford,2026-11-18,wn2027:4855
+P-694,LOCAL-20261118DA6D9F6251746B979F5895FA-G0011,4,4,PAIR,basketball,Basketball/NBA,LAL,UTA,2026-11-18,nba:0022600268
+P-695,LOCAL-20261118DA6D9F6251746B979F5895FA-G0012,4,4,PAIR,basketball,Basketball/NBL,Illawarra Hawks,Adelaide 36ers,2026-11-19,wiki:NBL:2026-27:0070
+P-696,LOCAL-20261118DA6D9F6251746B979F5895FA-G0013,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-697,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-698,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0002,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-699,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-700,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-701,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0005,4,4,PAIR,basketball,Basketball/NBL,Brisbane Bullets,Sydney Kings,2026-11-22,wiki:NBL:2026-27:0074
+P-702,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0006,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-703,LOCAL-20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0007,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-704,LOCAL-MINI202611257E4F4FBD-G0002,4,4,PAIR,basketball,Basketball/NCAA Division I Men,Washington State,Sam Houston State,2026-11-24,wn2027:6295
+P-705,LOCAL-MINI202611257E4F4FBD-G0003,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-706,LOCAL-MINI202611257E4F4FBD-G0004,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-707,LOCAL-MINI202611257E4F4FBD-G0005,4,4,PAIR,ice_hockey,Ice Hockey/NHL,COL,MTL,2026-11-25,2026020397
+P-708,LOCAL-MINI202611257E4F4FBD-G0006,4,4,PAIR,basketball,Basketball/NBA,POR,SAS,2026-11-25,nba:0022600063
+P-709,LOCAL-MINI202611257E4F4FBD-G0008,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-710,LOCAL-MINI202611257E4F4FBD-G0009,4,4,PAIR,basketball,Basketball/NCAA Division I Men,Illinois,Western Kentucky,2026-11-27,wn2027:7220
+P-711,LOCAL-MINI202611257E4F4FBD-G0007,4,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-712,LOCAL-MINI20261129FROS7B21-G0001,6,0,NO_UNIQUE_MODEL_JOIN,,,,,,
+P-713,LOCAL-MINI20261129FROS7B21-G0002,4,4,PAIR,basketball,Basketball/NBA,CHA,BKN,2026-11-28,nba:0022600298
+P-714,LOCAL-MINI20261129T0949A-G0001,4,4,PAIR,ice_hockey,Ice Hockey/NHL,PHI,NYI,2026-11-28,2026020423
+P-715,LOCAL-MINI20261129T0949A-G0003,4,4,PAIR,basketball,Basketball/NBA,MIL,OKC,2026-11-28,nba:0022600300
+P-716,LOCAL-MINI20261129T0949A-G0004,4,4,PAIR,basketball,Basketball/NBA,HOU,PHI,2026-11-28,nba:0022600301

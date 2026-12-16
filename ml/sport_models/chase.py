@@ -81,12 +81,17 @@ def both_rows(d, fields):
     return (np.asarray(forward, float), np.asarray(ok_forward), np.asarray(reverse, float), np.asarray(ok_reverse))
 
 
-def observations(cutoff=CUTOFF, inputs=False):
-    """``inputs`` appends the added inputs of ``t20_inputs`` to both batting orders."""
-    if inputs:
-        from . import t20_inputs
+def source(inputs):
+    """The module behind a fit with added inputs: ``t20_scale`` for "scale", otherwise ``t20_inputs``."""
+    from . import t20_inputs, t20_scale
 
-        d, x, ok, reverse, ready_reverse, state, _, y = t20_inputs.observations(cutoff)
+    return t20_scale if inputs == "scale" else t20_inputs
+
+
+def observations(cutoff=CUTOFF, inputs=False):
+    """``inputs`` (True or "scale") appends the added inputs of one later fit to both batting orders."""
+    if inputs:
+        d, x, ok, reverse, ready_reverse, state, _, y = source(inputs).observations(cutoff)
         return d, x, ok, reverse, ready_reverse, state, y
     d, x, ok, state, y = cricket.observations(cutoff)
     _, fields = load("cricket", cutoff)
@@ -253,9 +258,7 @@ def quadrants(m):
 def weights(inputs=False):
     """Mixture weights of the reviewed corrected fit, by part, or of the fit with added inputs."""
     if inputs:
-        from . import t20_inputs
-
-        return t20_inputs.weights()
+        return source(inputs).weights()
     from ml import model_snapshot
 
     from . import corrected
@@ -281,7 +284,7 @@ def study(year, alpha=None, *, bins=BINS, inputs=False):
     day, known = d.day.to_numpy(), d.known.to_numpy()
     past = (known <= start) & np.isfinite(first[:, 0])
     intl = international(d)
-    rules = {flag: law(d, first, second, past & (intl == flag), inputs) for flag in (True, False)}
+    rules = {flag: law(d, first, second, past & (intl == flag), bool(inputs)) for flag in (True, False)}
     played = d.s_done.to_numpy() & d.s_six.notna().to_numpy()
     rows = []
     for group, ix in d.groupby("group").indices.items():
@@ -424,11 +427,12 @@ def run(folder=REPORT, inputs=False):
         groups.append(by_group(table, year))
         rules_ += rule_rows(rules, f"before {year}")
         if inputs:
-            paired.append(against(table, study(year)[0], year))
+            # The common-scale fit is compared with the added-inputs fit, and that one with the first fit.
+            paired.append(against(table, study(year, inputs=inputs == "scale")[0], year))
     d, x, ok, reverse, ok_reverse, _, y = observations(inputs=inputs)
     first, second = projections(d, x, ok, reverse, ok_reverse, y)
     held = np.isfinite(first[:, 0])
-    rules_ += rule_rows({f: law(d, first, second, held & (international(d) == f), inputs) for f in (True, False)},
+    rules_ += rule_rows({f: law(d, first, second, held & (international(d) == f), bool(inputs)) for f in (True, False)},
                         f"through {CUTOFF}")
     fields = [k for k in RULE_FIELDS if inputs or k != "six_carry"]
     publish(folder / ("chase_summary.csv" if inputs else "summary.csv"), pd.concat(totals_))
@@ -468,18 +472,25 @@ def describe(m):
     }
 
 
-FITS = ("added", "earlier")
+FITS = ("scale", "added", "earlier")
 
 
-def fitted(group, fit="added"):
-    """One of the two research fits for a competition: the part, its digest and its second-innings shifts."""
-    from . import shadow, t20_inputs
+def latest(group):
+    """The common player scale helped internationals on held-out games and did not help domestic leagues."""
+    return "scale" if group.endswith("T20I") else "added"
 
+
+def fitted(group, fit=None):
+    """One of the three research fits for a competition: the part, its digest and its second-innings shifts."""
+    from . import shadow
+
+    fit = fit or latest(group)
     if fit not in FITS:
-        raise ValueError("Fit is added or earlier")
-    if fit == "added":
-        blob, sha = t20_inputs.model(group)
-        return blob, sha, rules(t20_inputs.REPORT)[group.endswith("T20I")]
+        raise ValueError("Fit is scale, added or earlier")
+    if fit != "earlier":
+        made = source(fit)
+        blob, sha = made.model(group)
+        return blob, sha, rules(made.REPORT)[group.endswith("T20I")]
     blob, sha = shadow.model("cricket", group)
     return blob, sha, rules()[group.endswith("T20I")]
 
@@ -501,7 +512,7 @@ def sides(blob, group, team, opponent, day):
     return info, pool, w_own, w_other, float(totals(q_other))
 
 
-def forecast(group, team, opponent, day, six, twenty, order="unknown", fit="added"):
+def forecast(group, team, opponent, day, six, twenty, order="unknown", fit=None):
     """One named side's powerplay and innings lines for a later game. Research only."""
     from . import roll
 
@@ -519,7 +530,7 @@ def forecast(group, team, opponent, day, six, twenty, order="unknown", fit="adde
         **info,
         "status": "RESEARCH_ONLY",
         "decision": "PASS",
-        "fit": fit,
+        "fit": fit or latest(group),
         "side": team,
         "opponent": opponent,
         "order": order,
@@ -548,7 +559,7 @@ def main():
     p.add_argument("--six", type=float, required=True)
     p.add_argument("--twenty", type=float, required=True)
     p.add_argument("--order", choices=ORDERS, default="unknown")
-    p.add_argument("--fit", choices=FITS, default="added")
+    p.add_argument("--fit", choices=FITS, help="default: scale for internationals, added for leagues")
     args = parser.parse_args()
     with threadpool_limits(1):
         if args.command == "study":

@@ -1,0 +1,68 @@
+16 0804 Lotte Giants|Kiwoom Heroes
+49 0816 Kia Tigers|Doosan Bears
+54 0819 Lotte Giants|Kiwoom Heroes
+67 0825 KT Wiz|Doosan Bears
+68 0825 SSG Landers|Hanwha Eagles
+69 0825 Kia Tigers|Lotte Giants
+92 0826 KT Wiz|Doosan Bears
+93 0826 LG Twins|NC Dinos
+95 0826 Fubon Guardians|TSG Hawks
+96 0826 CTBC Brothers|Rakuten Monkeys
+97 0826 Uni-President Lions|Wei Chuan Dragons
+167 0829 Doosan Bears|Kiwoom Heroes
+168 0829 Lotte Giants|LG Twins
+229 0901 KT Wiz|Hanwha Eagles
+230 0901 NC Dinos|Kia Tigers
+231 0901 Doosan Bears|LG Twins
+232 0901 Samsung Lions|Lotte Giants
+268 0903 KT Wiz|Hanwha Eagles
+296 0905 SSG Landers|Doosan Bears
+297 0905 Lotte Giants|Hanwha Eagles
+317 0906 SSG Landers|Doosan Bears
+339 0908 Hanwha Eagles|Doosan Bears
+73 0825 Tobol Kostanay|Qaisar
+75 0825 OKS|Middelfart G&BK
+76 0825 FK Horní Ředice|FK Dukla Praha
+79 0825 Abha|Al Khaleej
+80 0825 Al-Taawon|Al Fayha
+106 0826 Newcastle United|West Bromwich Albion
+107 0826 Bradford City|Burnley
+108 0826 Tottenham Hotspur|Charlton Athletic
+121 0827 Sardarapat FC|Syunik (Kapan)
+122 0827 BHR|OMA
+125 0828 Canberra Brave|Sydney Bears
+132 0828 RC Vannes|Lyon OU
+166 0829 Melbourne Mustangs|Canberra Brave
+199 0830 Frederikshavn|SønderjyskE
+200 0830 Herning|Rungsted
+202 0830 Randers|AGF
+251 0902 Sassuolo|Frosinone
+255 0902 Inter Milan|VfL Wolfsburg
+256 0902 Paris Saint-Germain|Eintracht Frankfurt
+273 0903 Palermo|Mantova
+279 0903 Mineros|Abejas
+321 0906 SønderjyskE|Horsens
+336 0907 Carabobo FC|Estudiantes de Mérida
+342 0908 MŠK Novohrad Lučenec|KFC Komárno
+81 0825 Independiente del Valle|Deportes Tolima
+100 0826 Apollon Limassol|FH Hafnarfjordur
+130 0828 Beitar Haifa Yakov|Hapoel Bnei Arrara Ara
+135 0828 Unión de Santa Fe|Sarmiento
+148 0828 Toluca|León
+149 0828 Colorado Rapids 2|Ventura County
+151 0828 Boca Juniors|Lanús
+152 0828 Atlante|León
+153 0828 Necaxa|Cruz Azul
+173 0829 Chengdu Rongcheng|Liaoning Tieren
+174 0829 Henan|Chongqing Tonglianglong
+217 0831 Trinbago Knight Riders|Guyana Amazon Warriors
+250 0902 Yunnan Yukun|Chongqing Tonglianglong
+253 0902 El Gounah|Al Mokawloon Al Arab
+281 0904 Fubon Guardians|Rakuten Monkeys
+282 0904 Uni-President Lions|TSG Hawks
+318 0906 Henan|Chengdu Rongcheng
+319 0906 Yunnan Yukun|Liaoning Tieren
+320 0906 Tianjin Jinmen Tigers|Zhejiang
+337 0907 Barracas Central|Argentinos Juniors
+340 0908 Incheon United|Bucheon FC 1995
+341 0908 BUL|Ntugasaze FC
