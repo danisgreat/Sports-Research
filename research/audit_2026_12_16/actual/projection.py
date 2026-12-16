@@ -89,7 +89,8 @@ def estimate(lane, comp, a, b, day, neutral=False):
     ), "DEC15" if use_final else "JAN_REBUILT"
 
 
-def paths(lane, comp, a, b, day, neutral=False, *, pool=pool, estimate=estimate, load=load):
+def paths(lane, comp, a, b, day, neutral=False, *, pool=pool, estimate=estimate,
+          load=load, reweight=None, symmetric_tennis=False):
     part = pool(lane, comp)
     part = part[part.known.le(day)]
     if len(part) < 10:
@@ -122,17 +123,24 @@ def paths(lane, comp, a, b, day, neutral=False, *, pool=pool, estimate=estimate,
             {"MARGIN": donor.u.to_numpy(), "TOTAL": donor.v.to_numpy()},
             weights / weights.sum(),
         )
+    to_tilt = tilt if reweight is None else reweight
     pred = estimate(lane, comp, a, b, day, neutral)
     u = part.u.to_numpy(float)
     v = part.v.to_numpy(float)
     age = day - part.known.to_numpy(float)
     w = np.exp2(-age / 365.25)
     method = "LEAGUE_PRIOR"
+    if lane == "tennis" and symmetric_tennis:
+        u = np.r_[u, -u]
+        v = np.tile(v, 2)
+        w = np.tile(w, 2)
     if pred is not None:
         mean, method = pred
-        # Exponential tilt of legal observed score pairs toward forecast means.
-        w = tilt(w, np.column_stack((u, v)), mean)
+        w = to_tilt(w, np.column_stack((u, v)), mean)
     values = {"TOTAL": v, "MARGIN": u}
+    if lane == "tennis" and symmetric_tennis:
+        y = part.y.to_numpy(float)
+        values["MATCH"] = np.r_[y, 1-y]
     if lane == "soccer":
         values = {"TOTAL": v, "HALF": u, "MARGIN": (part.pf - part.pa).to_numpy(float)}
         if comp == "Soccer/J1 League":
@@ -143,7 +151,14 @@ def paths(lane, comp, a, b, day, neutral=False, *, pool=pool, estimate=estimate,
             w = w[valid]
             extra = estimate("corners", comp, a, b, day, neutral)
             if extra is not None:
-                w = tilt(w, values["CORNERS"][:, None], extra[0][:1])
+                if reweight is None or pred is None:
+                    w = to_tilt(w, values["CORNERS"][:, None], extra[0][:1])
+                else:
+                    w = to_tilt(
+                        np.exp2(-age[valid] / 365.25),
+                        np.column_stack([values["HALF"], values["TOTAL"], values["CORNERS"]]),
+                        np.r_[mean, extra[0][0]],
+                    )
     if lane == "cricket":
         values = {"TOTAL": v, "SIX": u}
     return method, values, w / w.sum()

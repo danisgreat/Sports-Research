@@ -3,6 +3,7 @@
 import json
 from datetime import date
 from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 
@@ -27,7 +28,12 @@ def rebuild(lane, comp, day):
     return engine.design(s, eligible, spec["fields"])[2]
 
 
-def estimate(lane, comp, a, b, day, neutral=False):
+@lru_cache(200)
+def coefficients(path):
+    return json.loads(path.read_bytes())
+
+
+def estimate(lane, comp, a, b, day, neutral=False, *, competition_adjustment=None):
     part = base.pool(lane, comp)
     _, _, spec, _, s = base.load(lane)
     dt = (
@@ -35,12 +41,29 @@ def estimate(lane, comp, a, b, day, neutral=False):
     )
     path = STORE / f"{lane}_{dt}.json"
     if not path.exists():
+        path = Path(__file__).parent / "coefficients" / path.name
+    if not path.exists():
         return
-    model = json.loads(path.read_bytes())
+    model = coefficients(path)
+
+    def predict(vector):
+        mu = engine.predict(model, vector)
+        return (
+            mu
+            if competition_adjustment is None
+            else competition_adjustment(lane, comp, dt, mu)
+        )
+
     hit = part[part.day.eq(day) & part.a.eq(a) & part.b.eq(b)]
     if len(hit) == 1 and hit.ready.iloc[0]:
-        return engine.predict(model, design(lane)[hit.index[0]]), "ROLLING"
-    if s == "tennis" or part.empty:
+        return predict(design(lane)[hit.index[0]]), "ROLLING"
+    if s == "tennis" and competition_adjustment is not None:
+        swapped = part[part.day.eq(day) & part.a.eq(b) & part.b.eq(a)]
+        if len(swapped) == 1 and swapped.ready.iloc[0]:
+            return predict(engine.reverse(design(lane)[swapped.index[0]])), "ROLLING"
+    if part.empty or (
+        s == "tennis" and (competition_adjustment is None or day < CUT.toordinal())
+    ):
         return
     state = spec["state"] if day >= CUT.toordinal() else rebuild(lane, comp, day)
     group, ka, kb = engine.keys(s, comp, a, b)
@@ -53,10 +76,10 @@ def estimate(lane, comp, a, b, day, neutral=False):
     vec = np.asarray(engine.row(s, lg, teams[ka], teams[kb], day, comp, neutral), float)
     if lane in GROUPS:
         vec = np.r_[vec, query(lane, comp, a, b, day)]
-    return engine.predict(model, vec), "REBUILT"
+    return predict(vec), "REBUILT"
 
 
-def paths(lane, comp, a, b, day, neutral):
+def paths(lane, comp, a, b, day, neutral, *, estimate=estimate, reweight=None):
     if lane == "cricket":
         if "Hundred" in comp or "ODI" in comp or "One Day" in comp:
             from .formats import paths as special
@@ -83,11 +106,21 @@ def paths(lane, comp, a, b, day, neutral):
             else "Tennis/ATP Challenger Tour|3|"
             + ("Clay" if comp.endswith("Clay") else "Hard")
         )
-        res = base.paths(lane, donor, a, b, day, neutral, estimate=lambda *args: None)
+        res = base.paths(
+            lane,
+            donor,
+            a,
+            b,
+            day,
+            neutral,
+            estimate=lambda *args: None,
+            symmetric_tennis=reweight is not None,
+        )
         if res is None:
             return
         prior = base.pool(lane, donor)
-        res[1]["MATCH"] = prior.loc[prior.known <= day, "y"].to_numpy(float)
+        if "MATCH" not in res[1]:
+            res[1]["MATCH"] = prior.loc[prior.known <= day, "y"].to_numpy(float)
         return "SPORT_PRIOR", *res[1:]
     if (
         lane == "basketball"
@@ -97,7 +130,17 @@ def paths(lane, comp, a, b, day, neutral):
         donor = "Basketball/NBA" if "NBA Preseason" in comp else "Basketball/WNBA"
         res = base.paths(lane, donor, a, b, day, neutral, estimate=lambda *args: None)
         return ("SPORT_PRIOR", *res[1:]) if res else None
-    res = base.paths(lane, comp, a, b, day, neutral, estimate=estimate)
+    res = base.paths(
+        lane,
+        comp,
+        a,
+        b,
+        day,
+        neutral,
+        estimate=estimate,
+        reweight=reweight,
+        symmetric_tennis=reweight is not None,
+    )
     if res is None:
         if lane not in {
             "baseball",
@@ -123,7 +166,7 @@ def paths(lane, comp, a, b, day, neutral):
     if lane not in ("cricket", "tennis", "corners"):
         v["HOME_TOTAL"] = (v["TOTAL"] + v["MARGIN"]) / 2
         v["AWAY_TOTAL"] = (v["TOTAL"] - v["MARGIN"]) / 2
-    if lane == "tennis":
+    if lane == "tennis" and "MATCH" not in v:
         prior = base.pool(lane, comp)
         v["MATCH"] = prior.loc[prior.known <= day, "y"].to_numpy(float)
     if lane.startswith("soccer"):
@@ -145,7 +188,7 @@ def paths(lane, comp, a, b, day, neutral):
     return method, v, w
 
 
-def forecast(card, cohort, lane, group, a, b, iso, lines):
+def forecast(card, cohort, lane, group, a, b, iso, lines, *, paths=paths):
     if lane == "corners":
         raise ValueError("Use J1 soccer for corners")
     return base.select(

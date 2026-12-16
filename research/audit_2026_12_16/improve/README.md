@@ -1,5 +1,7 @@
 # Actual-line replay after fixture recovery
 
+[Competition calibration and joint forecast follow-up](competition_fit/README.md)
+
 **Decision** — Keep the previous joint model available. The retrained research model improves coverage but does not beat its predecessor on the same logged lines. No deployed model, original forecast or original grade was overwritten.
 
 [All 432 decisions](resolved.csv) · [Selected pairs](top_two.csv) · [Comparisons](paired.csv) · [By sport and method](summary.csv) · [Prices after selection](market.csv) · [Model fits](fits.csv)

@@ -95,15 +95,23 @@ def validate(data, issued):
     return seen
 
 
-def predict(data):
-    from .joint import choose
-    from .replay import forecast
-
-    _, pairs = forecast(
+def predict(data, model="published"):
+    args = (
         data["card"],
         "PROSPECTIVE",
         *(data[k] for k in ["lane", "group", "a", "b", "date", "lines"]),
     )
+    if model in {"competition", "blend"}:
+        from functools import partial
+
+        from . import revised
+
+        choose = partial(revised.choose, model=model)
+        forecast = partial(revised.forecast, model=model)
+    else:
+        from .joint import choose
+        from .replay import forecast
+    _, pairs = forecast(*args)
     result = choose(pairs)
     check(bool(result), "No available pair")
     return {k: float(result[k]) if k == "both_p" else result[k] for k in PICKS.split()}
@@ -120,12 +128,16 @@ def digest(x):
 
 
 def accept(entry, forecasts, graded):
-    exact(
-        entry,
-        "kind recorded_at previous data selected"
-        if entry["kind"] == "freeze"
-        else "kind recorded_at previous data",
-    )
+    fields = "kind recorded_at previous data"
+    if entry["kind"] == "freeze":
+        fields += " selected"
+        if "model" in entry:
+            check(
+                entry["model"] in {"competition-2026-12-15", "blend-2026-12-15"},
+                "Unknown model",
+            )
+            fields += " model"
+    exact(entry, fields)
     issued = instant(entry["recorded_at"])
     d = entry["data"]
     card = d["card"]
@@ -198,7 +210,12 @@ def verify(path=DEFAULT, expected_head=None):
     return {"head": head, "issued": len(forecasts), "graded": len(graded)}
 
 
-def append(kind, data, path, expected_head):
+def append(kind, data, path, expected_head, *, model="published"):
+    check(
+        model == "published"
+        or (model in {"competition", "blend"} and kind == "freeze"),
+        "Unknown model or use outside freeze",
+    )
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     lock = path.with_name(path.name + ".lock")
@@ -211,7 +228,12 @@ def append(kind, data, path, expected_head):
         if kind == "freeze":
             validate(data, now())
             check(data["card"] not in forecasts, "Already issued")
-            entry["selected"] = predict(json.loads(encode(data)))
+            clean = json.loads(encode(data))
+            if model != "published":
+                entry["model"] = f"{model}-2026-12-15"
+                entry["selected"] = predict(clean, model)
+            else:
+                entry["selected"] = predict(clean)
         entry["recorded_at"] = now().isoformat()
         accept(entry, forecasts, graded)
         receipt = digest(entry)
@@ -227,8 +249,8 @@ def append(kind, data, path, expected_head):
         lock.unlink()
 
 
-def freeze(data, path=DEFAULT, expected_head=None):
-    return append("freeze", data, path, expected_head)
+def freeze(data, path=DEFAULT, expected_head=None, *, model="published"):
+    return append("freeze", data, path, expected_head, model=model)
 
 
 def grade(data, path=DEFAULT, expected_head=None):
@@ -247,9 +269,12 @@ def main():
     p.add_argument("input", nargs="?", type=Path)
     p.add_argument("--path", type=Path, default=DEFAULT)
     p.add_argument("--expected-head")
+    p.add_argument(
+        "--model", choices=["published", "competition", "blend"], default="published"
+    )
     a = p.parse_args()
     if a.action == "verify":
-        check(a.input is None, "Unexpected input")
+        check(a.input is None and a.model == "published", "Unexpected input")
         result = verify(a.path, a.expected_head)
     else:
         check(a.input is not None, "Missing input file")
@@ -258,6 +283,7 @@ def main():
             json.loads(a.input.read_bytes(), object_pairs_hook=unique),
             a.path,
             a.expected_head,
+            model=a.model,
         )
     print(json.dumps(result, allow_nan=False))
 

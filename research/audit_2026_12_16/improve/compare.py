@@ -8,9 +8,9 @@ from ..actual.projection import HERE as OLD
 from .train import HERE
 
 
-def market(selection):
+def market(selection, *, sides_path=HERE / "sides.csv", output=HERE / "market.csv"):
     bm = pd.read_csv(OLD / "benchmark_sides.csv")
-    sides = pd.read_csv(HERE / "sides.csv")
+    sides = pd.read_csv(sides_path)
     z = bm.merge(
         sides,
         left_on=["card", "label", "side_y"],
@@ -43,7 +43,7 @@ def market(selection):
             }
         )
     o = pd.DataFrame(out)
-    o.to_csv(HERE / "market.csv", index=False)
+    o.to_csv(output, index=False)
     print(
         o.groupby("timing").agg(
             n=("model", "size"),
