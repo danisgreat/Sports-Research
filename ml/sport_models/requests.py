@@ -28,6 +28,25 @@ NEEDS = {
 def research_plan(text, now=None):
     packet = plan(text, now)
     for item in packet["events"]:
+        # Preserve source text and hashes. A standalone OT note describes
+        # the full-game endpoint. Hockey still requires shootout confirmation.
+        raw = item["request"]
+        if "game" not in item and re.match(r"Upcoming\s+(Basketball|Ice Hockey)\s+(Game|Match)\s*:", raw, re.I):
+            stripped = re.sub(r"(?im)^[ \t]*\(including ot\)[ \t]*\r?$", "", raw)
+            original = {}
+            if re.match(r"Upcoming\s+Ice Hockey\b", raw, re.I):
+                for line in stripped.splitlines():
+                    canonical = re.sub(r"(?i)\s+-0\.5/ML$", " ML", line.strip())
+                    if canonical != line.strip():
+                        original[canonical] = line.strip()
+                stripped = "\n".join(next((k for k, v in original.items() if v == line.strip()), line)
+                                      for line in stripped.splitlines())
+            if stripped != raw:
+                (reviewed,) = plan(stripped, now)["events"]
+                for row in reviewed.get("contracts", []):
+                    row["request_excerpt"] = original.get(row["request_excerpt"], row["request_excerpt"])
+                item.clear()
+                item.update(reviewed, request=raw)
         sport = item.get("game", {}).get("sport")
         if sport == "Ice Hockey":
             item["warning"] = (

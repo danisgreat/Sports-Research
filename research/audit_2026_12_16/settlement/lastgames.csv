@@ -1,0 +1,13 @@
+fixture_id,contract,result,grade,source,capture_sha256,basis
+AHL:1029508,Rocket -0.5/ML,Laval 4 Toronto 1,WIN,https://insidetherink.com/ahl-game-recap-rocket-take-north-division-lead-with-win-over-marlies/,7eb442b77af6faad84b4393631453dbee502b817fca11d2bf00ac3100147be2d,CAPTURED_RECAP
+AHL:1029508,Marlies -0.5/ML,Laval 4 Toronto 1,LOSS,https://insidetherink.com/ahl-game-recap-rocket-take-north-division-lead-with-win-over-marlies/,7eb442b77af6faad84b4393631453dbee502b817fca11d2bf00ac3100147be2d,CAPTURED_RECAP
+AHL:1029508,Over 5.5,Laval 4 Toronto 1,LOSS,https://insidetherink.com/ahl-game-recap-rocket-take-north-division-lead-with-win-over-marlies/,7eb442b77af6faad84b4393631453dbee502b817fca11d2bf00ac3100147be2d,CAPTURED_RECAP
+AHL:1029508,Under 5.5,Laval 4 Toronto 1,WIN,https://insidetherink.com/ahl-game-recap-rocket-take-north-division-lead-with-win-over-marlies/,7eb442b77af6faad84b4393631453dbee502b817fca11d2bf00ac3100147be2d,CAPTURED_RECAP
+SPORTYBELL:3879999,Kuangfeng -7.5,Hefei 95 Jiangsu 90,LOSS,https://nba.zhiyunsports.com/cn/Normal.aspx?SclassID=41&matchSeason=2026-2027,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+SPORTYBELL:3879999,Suke +7.5,Hefei 95 Jiangsu 90,WIN,https://nba.zhiyunsports.com/cn/Normal.aspx?SclassID=41&matchSeason=2026-2027,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+SPORTYBELL:3879999,Over 182.5,Hefei 95 Jiangsu 90,WIN,https://nba.zhiyunsports.com/cn/Normal.aspx?SclassID=41&matchSeason=2026-2027,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+SPORTYBELL:3879999,Under 182.5,Hefei 95 Jiangsu 90,LOSS,https://nba.zhiyunsports.com/cn/Normal.aspx?SclassID=41&matchSeason=2026-2027,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+CA:40721,Over 166.5 runs,Adelaide 223/3 after 20 and 61/0 after six,WIN,https://thetopbookies.app/live-cricket-scores/scorecard/a-rz--cricket--vP2089614164887756805,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+CA:40721,Under 166.5 runs,Adelaide 223/3 after 20 and 61/0 after six,LOSS,https://thetopbookies.app/live-cricket-scores/scorecard/a-rz--cricket--vP2089614164887756805,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+CA:40721,Over 47.5 runs,Adelaide 223/3 after 20 and 61/0 after six,WIN,https://thetopbookies.app/live-cricket-scores/scorecard/a-rz--cricket--vP2089614164887756805,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD
+CA:40721,Under 47.5 runs,Adelaide 223/3 after 20 and 61/0 after six,LOSS,https://thetopbookies.app/live-cricket-scores/scorecard/a-rz--cricket--vP2089614164887756805,,MANUAL_SEARCH_ONLY_NO_ADMITTED_DOWNLOAD

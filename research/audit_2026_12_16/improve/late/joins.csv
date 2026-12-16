@@ -1,0 +1,226 @@
+card,lane,group,a,b,date,game_id,source,basis
+P-351,baseball,Baseball/MLB,Los Angeles Dodgers,Cincinnati Reds,2026-09-08,MLB-2026-09-08-Reds-at-Dodgers,PREDICTION_LOG_COMBINED_3.md:717,Reviewed schedule and teams
+P-352,cricket,Cricket/Men's ODI,Namibia,South Africa,2026-09-09,,PREDICTION_LOG_COMBINED_3.md:736,Original schedule; identity only
+P-354,baseball,Baseball/NPB,Hanshin Tigers,Hiroshima Toyo Carp,2026-09-09,NPB-2026-09-09-HiroshimaToyoCarp-at-HanshinTigers,PREDICTION_LOG_COMBINED_3.md:792,Reviewed schedule and teams
+P-355,soccer,Soccer/Australia Cup,Sydney FC,Melbourne Victory,2026-09-09,,PREDICTION_LOG_COMBINED_3.md:816,Original schedule; identity only
+P-356,baseball,Baseball/KBO,Samsung Lions,KT Wiz,2026-09-09,,PREDICTION_LOG_COMBINED_3.md:835,Original schedule; identity only
+P-357,cricket,Cricket/European T20 Premier League,Dublin Guardians,Belfast Wolves,2026-09-09,,PREDICTION_LOG_COMBINED_3.md:861,Original schedule; identity only
+P-359,basketball,Basketball/Asian Games Men,Jordan,Chinese Taipei,2026-09-10,,PREDICTION_LOG_COMBINED_3.md:938,Original schedule; identity only
+P-360,basketball,Basketball/Asian Games Men,South Korea,Saudi Arabia,2026-09-10,,PREDICTION_LOG_COMBINED_3.md:961,Original schedule; identity only
+P-362,baseball,Baseball/KBO,SSG Landers,Hanwha Eagles,2026-09-10,,PREDICTION_LOG_COMBINED_3.md:1007,Original schedule; identity only
+P-365,baseball,Baseball/CPBL,CTBC Brothers,Uni-Lions,2026-09-10,,PREDICTION_LOG_COMBINED_3.md:1086,Original schedule; identity only
+P-366,cricket,Cricket/European T20 Premier League,Rotterdam Dockers,Glasgow Cosmic,2026-09-10,,3fbf0c98:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P358_UPDATED_P371.md#P-366,Original schedule; identity only
+P-368,soccer,Soccer/UAE Pro League,Al Jazira,Al Nasr,2026-09-10,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3630,Original schedule; identity only
+P-369,soccer,Soccer/UAE Pro League,Dubai United,Shabab Al Ahli,2026-09-10,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3650,Original schedule; identity only
+P-370,cricket,Cricket/WCPL,Jamaica Empress Women,Trinbago Knight Riders Women,2026-09-10,,GAME_LOG_STATUS_CURRENT.md:421,Original schedule; identity only
+P-377,soccer,Soccer/Guatemala Liga Nacional,Xelajú MC,Cobán Imperial,2026-09-10,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3679,Original schedule; identity only
+P-378,basketball,Basketball/Asian Games Men,Philippines,Bahrain,2026-09-11,,PREDICTION_LOG_COMBINED_3.md:2321,Original schedule; identity only
+P-379,cricket,Cricket/Men's ODI,Namibia,South Africa,2026-09-11,,PREDICTION_LOG_COMBINED_3.md:2358,Original schedule; identity only
+P-380,rugby_league,Rugby League/NRLW,Wests Tigers (W),Canberra Raiders (W),2026-09-11,rlp:120693,PREDICTION_LOG_COMBINED_3.md:2395,Reviewed schedule and teams
+P-381,baseball,Baseball/NPB,Fukuoka SoftBank Hawks,Chiba Lotte Marines,2026-09-11,NPB-2026-09-11-ChibaLotteMarines-at-FukuokaSoftBankHawks,PREDICTION_LOG_COMBINED_3.md:2432,Reviewed schedule and teams
+P-382,baseball,Baseball/NPB,Orix Buffaloes,Saitama Seibu Lions,2026-09-11,NPB-2026-09-11-SaitamaSeibuLions-at-OrixBuffaloes,PREDICTION_LOG_COMBINED_3.md:2469,Reviewed schedule and teams
+P-383,baseball,Baseball/NPB,Hiroshima Toyo Carp,Yokohama DeNA BayStars,2026-09-11,NPB-2026-09-11-YokohamaDeNABayStars-at-HiroshimaToyoCarp,PREDICTION_LOG_COMBINED_3.md:2506,Reviewed schedule and teams
+P-384,baseball,Baseball/KBO,Samsung Lions,Kiwoom Heroes,2026-09-11,,PREDICTION_LOG_COMBINED_3.md:2543,Original schedule; identity only
+P-385,baseball,Baseball/KBO,Lotte Giants,KT Wiz,2026-09-11,,PREDICTION_LOG_COMBINED_3.md:2580,Original schedule; identity only
+P-386,rugby_league,Rugby League/NRL,South Sydney Rabbitohs,Newcastle Knights,2026-09-11,rlp:127666,PREDICTION_LOG_COMBINED_3.md:2617,Reviewed schedule and teams
+P-387,soccer_ft,Soccer/J1 League,京都,柏,2026-09-11,J1/JL34585,PREDICTION_LOG_COMBINED_3.md:2656,Reviewed schedule and teams
+P-388,afl,Australian Football/AFL,Fremantle,Geelong,2026-09-11,afltables:080920260911,PREDICTION_LOG_COMBINED_3.md:2694,Reviewed schedule and teams
+P-390,baseball,Baseball/MLB,Milwaukee Brewers,Cincinnati Reds,2026-09-11,MLB-2026-09-11-Reds-at-Brewers,PREDICTION_LOG_COMBINED_3.md:2921,Reviewed schedule and teams
+P-391,baseball,Baseball/MLB,Minnesota Twins,Cleveland Guardians,2026-09-11,MLB-2026-09-11-Guardians-at-Twins,PREDICTION_LOG_COMBINED_3.md:2953,Reviewed schedule and teams
+P-392,baseball,Baseball/MLB,St. Louis Cardinals,Chicago White Sox,2026-09-11,MLB-2026-09-11-WhiteSox-at-Cardinals,PREDICTION_LOG_COMBINED_3.md:2988,Reviewed schedule and teams
+P-393,baseball,Baseball/MLB,Athletics,Seattle Mariners,2026-09-11,MLB-2026-09-11-Mariners-at-Athletics,PREDICTION_LOG_COMBINED_3.md:3020,Reviewed schedule and teams
+P-394,rugby_league,Rugby League/NRLW,Parramatta Eels (W),North Queensland Cowboys (W),2026-09-12,rlp:120694,PREDICTION_LOG_COMBINED_3.md:3054,Reviewed schedule and teams
+P-395,cricket,Cricket/European T20 Premier League,Belfast Wolves,Rotterdam Dockers,2026-09-12,,PREDICTION_LOG_COMBINED_3.md:3088,Original schedule; identity only
+P-396,afl,Australian Football/AFL,Brisbane Lions,Adelaide,2026-09-12,afltables:011920260912,PREDICTION_LOG_COMBINED_3.md:3120,Reviewed schedule and teams
+P-397,rugby_league,Rugby League/NRL,Cronulla Sutherland Sharks,North Queensland Cowboys,2026-09-12,rlp:127665,PREDICTION_LOG_COMBINED_3.md:3156,Reviewed schedule and teams
+P-400,cricket,Cricket/WCPL,Trinbago Knight Riders Women,Guyana Amazon Warriors Women,2026-09-12,,PREDICTION_LOG_COMBINED_3.md:3225,Original schedule; identity only
+P-401,soccer,Soccer/Allsvenskan,IFK Göteborg,Halmstads BK,2026-09-12,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3728,Original schedule; identity only
+P-403,baseball,Baseball/MLB,Detroit Tigers,Colorado Rockies,2026-09-12,MLB-2026-09-12-Rockies-at-Tigers,PREDICTION_LOG_COMBINED_3.md:3257,Reviewed schedule and teams
+P-404,baseball,Baseball/MLB,Athletics,Seattle Mariners,2026-09-12,MLB-2026-09-12-Mariners-at-Athletics,PREDICTION_LOG_COMBINED_3.md:3291,Reviewed schedule and teams
+P-405,baseball,Baseball/NPB,Hanshin Tigers,Chunichi Dragons,2026-09-13,NPB-2026-09-13-ChunichiDragons-at-HanshinTigers,PREDICTION_LOG_COMBINED_3.md:3323,Reviewed schedule and teams
+P-406,cricket,Cricket/European T20 Premier League,Edinburgh Castle Rockers,Amsterdam Flames,2026-09-13,,PREDICTION_LOG_COMBINED_3.md:3602,Original schedule; identity only
+P-407,soccer,Soccer/Belgium First Division A,Club Brugge,Royal Antwerp FC,2026-09-13,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3748,Original schedule; identity only
+P-408,soccer,Soccer/Premier League,Coventry City FC,Brighton & Hove Albion FC,2026-09-13,5710f677183a47cf,PREDICTION_LOG_COMBINED_3.md:1797,Reviewed schedule and teams
+P-409,soccer,Soccer/Ligue 1,Lille OSC,ES Troyes AC,2026-09-13,02bc6fcbf5d29915,prediction logs/PREDICTION_LOG_COMBINED_7.md:3768,Reviewed schedule and teams
+P-410,soccer,Soccer/Bundesliga,RB Leipzig,Hamburger SV,2026-09-13,bc6732f246339958,prediction logs/PREDICTION_LOG_COMBINED_7.md:3788,Reviewed schedule and teams
+P-416,baseball,Baseball/MLB,New York Yankees,New York Mets,2026-09-13,MLB-2026-09-13-Mets-at-Yankees,PREDICTION_LOG_COMBINED_3.md:1908,Reviewed schedule and teams
+P-417,baseball,Baseball/NPB,Hanshin Tigers,Chunichi Dragons,2026-09-14,NPB-2026-09-14-ChunichiDragons-at-HanshinTigers,PREDICTION_LOG_COMBINED_3.md:1929,Reviewed schedule and teams
+P-418,soccer,Soccer/Bhutan Premier League,Drukpa FC,Royal Thimphu College FC,2026-09-14,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3796,Original schedule; identity only
+P-419,soccer,Soccer/Allsvenskan,Djurgårdens IF,GAIS,2026-09-14,,prediction logs/PREDICTION_LOG_COMBINED_7.md:3824,Original schedule; identity only
+P-420,baseball,Baseball/MLB,Chicago Cubs,Atlanta Braves,2026-09-14,MLB-2026-09-14-Braves-at-Cubs,PREDICTION_LOG_COMBINED_3.md:1975,Reviewed schedule and teams
+P-421,baseball,Baseball/MLB,Minnesota Twins,New York Yankees,2026-09-14,MLB-2026-09-14-Yankees-at-Twins,PREDICTION_LOG_COMBINED_3.md:1990,Reviewed schedule and teams
+P-423,baseball,Baseball/MLB,Colorado Rockies,San Diego Padres,2026-09-14,MLB-2026-09-14-Padres-at-Rockies,PREDICTION_LOG_COMBINED_3.md:2020,Reviewed schedule and teams
+P-428,cricket,Cricket/European T20 Premier League,Edinburgh Castle Rockers,Rotterdam Dockers,2026-09-15,,GAME_LOG_STATUS_CURRENT.md:479,Original schedule; identity only
+P-429,cricket,Cricket/Men's T20I,Afghanistan,India,2026-09-15,,PREDICTION_LOG_COMBINED_4.md:928,Original schedule; identity only
+P-431,cricket,Cricket/Men's T20I,England,Sri Lanka,2026-09-15,1496585,PREDICTION_LOG_COMBINED_4.md:974,Scheduled sides and series match; parquet innings order only
+P-432,baseball,Baseball/KBO,Hanwha Eagles,KT Wiz,2026-09-16,,PREDICTION_LOG_COMBINED_4.md:991,Original schedule; identity only
+P-433,baseball,Baseball/KBO,NC Dinos,LG Twins,2026-09-16,,PREDICTION_LOG_COMBINED_4.md:1006,Original schedule; identity only
+P-434,baseball,Baseball/KBO,Doosan Bears,Samsung Lions,2026-09-16,,PREDICTION_LOG_COMBINED_4.md:1021,Original schedule; identity only
+P-435,baseball,Baseball/KBO,Lotte Giants,SSG Landers,2026-09-16,,PREDICTION_LOG_COMBINED_4.md:1036,Original schedule; identity only
+P-445,cricket,Cricket/CPL,Barbados Tridents,Jamaica Kingsmen,2026-09-16,1534214,GAME_LOG_STATUS_CURRENT.md:496,Scheduled sides and series match; parquet innings order only
+P-452,cricket,Cricket/Men's T20I,Afghanistan,India,2026-09-17,,PREDICTION_LOG_COMBINED_4.md:1794,Original schedule; identity only
+P-454,soccer,Soccer/Denmark DBU Pokalen,Vejle Boldklub,Brøndby IF,2026-09-17,,PREDICTION_LOG_COMBINED_4.md:2329,Original schedule; identity only
+P-456,soccer,Soccer/La Liga,Real Betis Balompié,Getafe CF,2026-09-17,87b1b1800814504d,PREDICTION_LOG_COMBINED_4.md:2895,Reviewed schedule and teams
+P-457,cricket,Cricket/Men's ODI,Zimbabwe,Australia,2026-09-18,,PREDICTION_LOG_COMBINED_4.md:3161,Original schedule; identity only
+P-460,baseball,Baseball/CPBL,Fubon Guardians,Rakuten Monkeys,2026-09-18,,PREDICTION_LOG_COMBINED_4.md:3948,Original schedule; identity only
+P-462,soccer,Soccer/Chinese Super League,Zhejiang FC,Wuhan Three Towns,2026-09-18,,PREDICTION_LOG_COMBINED_4.md:4492,Original schedule; identity only
+P-465,basketball,Basketball/WNBA,TOR,IND,2026-09-18,wnba:1022600306,PREDICTION_LOG_COMBINED_4.md:5375,Reviewed schedule and teams
+P-466,soccer,Soccer/Argentina Liga Profesional,Racing Club,Sarmiento,2026-09-18,,PREDICTION_LOG_COMBINED_4.md:5682,Original schedule; identity only
+P-468,basketball,Basketball/WNBA,GSV,PDX,2026-09-18,wnba:1022600308,PREDICTION_LOG_COMBINED_4.md:6408,Reviewed schedule and teams
+P-471,basketball,Basketball/NBL,Melbourne United,Adelaide 36ers,2026-09-19,wiki:NBL:2026-27:0001,PREDICTION_LOG_COMBINED_4.md:7194,Reviewed schedule and teams
+P-472,american_football,American Football/NCAA FBS,Delaware Fightin' Blue Hens,Coastal Carolina Chanticleers,2026-09-19,NCAAFBS_2026-09-19_coastalcarolinachanticleers_delawarefightinbluehens,PREDICTION_LOG_COMBINED_4.md:7347,Reviewed schedule and teams
+P-473,soccer,Soccer/Premier League,Nottingham Forest FC,Coventry City FC,2026-09-19,8907ff12f59ed397,PREDICTION_LOG_COMBINED_4.md:7597,Reviewed schedule and teams
+P-475,basketball,Basketball/WNBA,ATL,CHI,2026-09-19,wnba:1022600310,PREDICTION_LOG_COMBINED_4.md:9056,Reviewed schedule and teams
+P-477,basketball,Basketball/NBL,Sydney Kings,Cairns Taipans,2026-09-20,wiki:NBL:2026-27:0004,PREDICTION_LOG_COMBINED_4.md:9843,Reviewed schedule and teams
+P-478,soccer,Soccer/Allsvenskan,Djurgårdens IF,IF Elfsborg,2026-09-20,,PREDICTION_LOG_COMBINED_4.md:10169,Original schedule; identity only
+P-479,cricket,Cricket/European T20 Premier League,Edinburgh Castle Rockers,Belfast Wolves,2026-09-20,,PREDICTION_LOG_COMBINED_4.md:10327,Original schedule; identity only
+P-480,soccer,Soccer/Denmark Superliga,Viborg FF,FC Nordsjælland,2026-09-20,,PREDICTION_LOG_COMBINED_4.md:10487,Original schedule; identity only
+P-482,cricket,Cricket/CPL,Jamaica Kingsmen,Antigua and Barbuda Falcons,2026-09-20,1534217,PREDICTION_LOG_COMBINED_5.md:217,Scheduled sides and series match; parquet innings order only
+P-484,basketball,Basketball/WNBA,NYL,ATL,2026-09-21,wnba:1022600317,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/originals_2026-09-23/PREDICTION_MINI_RUNNING_LOG_MERGED_P482_ONWARD_DOCUMENTS_COPY_2026-09-23.md:242,Reviewed schedule and teams
+P-487,basketball,Basketball/WNBA,PHX,DAL,2026-09-21,wnba:1022600318,PREDICTION_LOG_COMBINED_5.md:2647,Reviewed schedule and teams
+P-492,baseball,Baseball/MLB,Los Angeles Dodgers,San Diego Padres,2026-09-22,MLB-2026-09-22-Padres-at-Dodgers,prediction logs/PREDICTION_LOG_COMBINED_7.md:3872,Reviewed schedule and teams
+P-493,baseball,Baseball/KBO,Doosan Bears,Kia Tigers,2026-09-23,,PREDICTION_LOG_COMBINED_5.md:3521,Original schedule; identity only
+P-496,tennis,Tennis/ITF M25,Iiro Vasa,Wojciech Marek,2026-09-23,,PREDICTION_LOG_COMBINED_5.md:3653,Original schedule; identity only
+P-499,basketball,Basketball/EuroLeague Women Qualifiers,Flammes Carolo Basket (W),KP Brno (W),2026-09-23,,PREDICTION_LOG_COMBINED_5.md:5884,Original schedule; identity only
+P-501,baseball,Baseball/MLB,Baltimore Orioles,Toronto Blue Jays,2026-09-23,MLB-2026-09-23-BlueJays-at-Orioles-1,PREDICTION_LOG_COMBINED_5.md:3950,Doubleheader game 1
+P-504,basketball,Basketball/WNBA,NYL,ATL,2026-09-23,wnba:1022600324,PREDICTION_LOG_COMBINED_5.md:4111,Reviewed schedule and teams
+P-505,basketball,Basketball/El Salvador LMB,Salvadoreños BC,Cojute,2026-09-23,,PREDICTION_LOG_COMBINED_5.md:6831,Original schedule; identity only
+P-507,baseball,Baseball/KBO,KT Wiz,NC Dinos,2026-09-24,,PREDICTION_LOG_COMBINED_5.md:4272,Original schedule; identity only
+P-508,basketball,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,2026-09-24,wiki:NBL:2026-27:0009,PREDICTION_LOG_COMBINED_5.md:4325,Reviewed schedule and teams
+P-512,baseball,Baseball/KBO,NC Dinos,Hanwha Eagles,2026-09-25,,PREDICTION_LOG_COMBINED_5.md:11202,Original schedule; identity only
+P-516,baseball,Baseball/NPB,Yokohama DeNA BayStars,Chunichi Dragons,2026-09-23,NPB-2026-09-23-ChunichiDragons-at-YokohamaDeNABayStars,PREDICTION_LOG_COMBINED_5.md:3467,Reviewed schedule and teams
+P-517,basketball,Basketball/NBL,Cairns Taipans,Tasmania JackJumpers,2026-09-23,wiki:NBL:2026-27:0007,GAME_LOG_STATUS_CURRENT.md:570,Reviewed schedule and teams
+P-520,baseball,Baseball/KBO,Lotte Giants,Hanwha Eagles,2026-09-27,,PREDICTION_LOG_COMBINED_6.md:533,Original schedule; identity only
+P-521,basketball,Basketball/Liga ACB,Río Breogán,Asisa Joventut,2026-09-27,,PREDICTION_LOG_COMBINED_6.md:757,Original schedule; identity only
+P-522,basketball,Basketball/Liga ACB,La Laguna Tenerife,Casademont Zaragoza,2026-09-27,,PREDICTION_LOG_COMBINED_6.md:969,Original schedule; identity only
+P-523,soccer,Soccer/Bolivia Copa de la Division Profesional,Oriente Petrolero,The Strongest,2026-09-30,,PREDICTION_LOG_COMBINED_6.md:6759,Original schedule; identity only
+P-524,baseball,Baseball/KBO,Kia Tigers,KT Wiz,2026-10-01,,PREDICTION_LOG_COMBINED_7.md:4334,Original schedule; identity only
+P-526,baseball,Baseball/KBO,Samsung Lions,Hanwha Eagles,2026-10-01,,PREDICTION_LOG_COMBINED_7.md:4389,Original schedule; identity only
+P-527,basketball,Basketball/EuroLeague,Hapoel IBI Tel Aviv,Real Madrid,2026-10-01,wiki:EuroLeague:2026-27:0022,PREDICTION_LOG_COMBINED_7.md:4412,Reviewed schedule and teams
+P-528,ice_hockey,Ice Hockey/AHL,Cleveland Monsters,Grand Rapids Griffins,2026-10-02,,PREDICTION_LOG_COMBINED_7.md:4444,Original schedule; identity only
+P-530,baseball,Baseball/MLB,Atlanta Braves,Philadelphia Phillies,2026-10-01,MLB-2026-10-01-Phillies-at-Braves,PREDICTION_LOG_COMBINED_7.md:4490,Reviewed schedule and teams
+P-531,basketball,Basketball/WNBA,LVA,IND,2026-10-01,wnba:1042600123,PREDICTION_LOG_COMBINED_7.md:4513,Reviewed schedule and teams
+P-532,basketball,Basketball/NBL,Tasmania JackJumpers,Melbourne United,2026-10-01,wiki:NBL:2026-27:0016,PREDICTION_LOG_COMBINED_7.md:4542,Reviewed schedule and teams
+P-533,baseball,Baseball/KBO,LG Twins,Kia Tigers,2026-10-03,,PREDICTION_LOG_COMBINED_6.md:7916,Original schedule; identity only
+P-535,basketball,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,2026-10-04,,PREDICTION_LOG_COMBINED_6.md:8061,Original schedule; identity only
+P-537,soccer,Soccer/Men's international friendly,Kyrgyzstan,Lebanon,2026-10-04,,PREDICTION_LOG_COMBINED_6.md:8208,Original schedule; identity only
+P-540,tennis,Tennis/ATP Shanghai Masters,Adrian Mannarino,Nikoloz Basilashvili,2026-10-07,,PREDICTION_LOG_COMBINED_6.md:10485,Original schedule; identity only
+P-543,baseball,Baseball/NPB,Hanshin Tigers,Hiroshima Toyo Carp,2026-10-07,NPB-2026-10-07-HiroshimaToyoCarp-at-HanshinTigers,prediction logs/PREDICTION_LOG_COMBINED_7.md:4135,Reviewed schedule and teams
+P-544,baseball,Baseball/KBO,LG Twins,Doosan Bears,2026-10-07,,prediction logs/PREDICTION_LOG_COMBINED_7.md:4154,Original schedule; identity only
+P-545,baseball,Baseball/KBO,Kiwoom Heroes,Hanwha Eagles,2026-10-07,,prediction logs/PREDICTION_LOG_COMBINED_7.md:4182,Original schedule; identity only
+P-546,baseball,Baseball/KBO,KT Wiz,Samsung Lions,2026-10-07,,prediction logs/PREDICTION_LOG_COMBINED_7.md:4201,Original schedule; identity only
+P-547,baseball,Baseball/KBO,SSG Landers,NC Dinos,2026-10-07,,prediction logs/PREDICTION_LOG_COMBINED_7.md:4220,Original schedule; identity only
+P-548,basketball,Basketball/KBL,부산 KCC,대구 한국가스공사,2026-10-07,schedule/S49G01N9,prediction logs/PREDICTION_LOG_COMBINED_7.md:4248,Reviewed schedule and teams
+P-549,soccer,Soccer/China League One,Foshan Nanshi,Guangxi Hengchen,2026-10-07,,prediction logs/PREDICTION_LOG_COMBINED_7.md:4277,Original schedule; identity only
+P-553,basketball,Basketball/B.LEAGUE PREMIER,神戸,千葉J,2026-10-08,schedule/BJ506439,PREDICTION_LOG_COMBINED_7.md:4771,Reviewed schedule and teams
+P-554,basketball,Basketball/B.LEAGUE PREMIER,長崎,信州,2026-10-08,schedule/BJ506440,PREDICTION_LOG_COMBINED_7.md:4803,Reviewed schedule and teams
+P-557,baseball,Baseball/KBO,NC Dinos,Kia Tigers,2026-10-09,,PREDICTION_LOG_COMBINED_7.md:7924,Original schedule; identity only
+P-558,baseball,Baseball/KBO,Lotte Giants,LG Twins,2026-10-09,,PREDICTION_LOG_COMBINED_7.md:7962,Original schedule; identity only
+P-559,baseball,Baseball/KBO,SSG Landers,Samsung Lions,2026-10-09,,PREDICTION_LOG_COMBINED_7.md:8000,Original schedule; identity only
+P-561,soccer,Soccer/Chinese Super League,Qingdao Hainiu,Beijing Guoan,2026-10-09,,PREDICTION_LOG_COMBINED_7.md:8092,Original schedule; identity only
+P-562,ice_hockey,Ice Hockey/Czech Extraliga,HC Oceláři Třinec,Mountfield HK,2026-10-09,,PREDICTION_LOG_COMBINED_7.md:8130,Original schedule; identity only
+P-564,baseball,Baseball/KBO,Hanwha Eagles,NC Dinos,2026-10-10,,PREDICTION_LOG_COMBINED_7.md:8206,Original schedule; identity only
+P-565,basketball,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,2026-10-10,wiki:NBL:2026-27:0027,PREDICTION_LOG_COMBINED_7.md:8261,Reviewed schedule and teams
+P-569,soccer,Soccer/Eredivisie,Go Ahead Eagles,Sparta Rotterdam,2026-10-10,,PREDICTION_LOG_COMBINED_7.md:8413,Original schedule; identity only
+P-572,baseball,Baseball/KBO,Samsung Lions,KT Wiz,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:8537,Original schedule; identity only
+P-573,baseball,Baseball/KBO,Kia Tigers,Lotte Giants,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:8575,Original schedule; identity only
+P-574,basketball,Basketball/B.LEAGUE PREMIER,京都,三河,2026-10-11,schedule/BJ506458,PREDICTION_LOG_COMBINED_7.md:8613,Reviewed schedule and teams
+P-576,basketball,Basketball/B.LEAGUE PREMIER,東京SR,仙台,2026-10-11,schedule/BJ506457,PREDICTION_LOG_COMBINED_7.md:8689,Reviewed schedule and teams
+P-578,basketball,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:9730,Original schedule; identity only
+P-579,basketball,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:9770,Original schedule; identity only
+P-580,ice_hockey,Ice Hockey/Czech Extraliga,Motor České Budějovice,Bílí Tygři Liberec,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:9810,Original schedule; identity only
+P-581,soccer,Soccer/Denmark Superliga,Brøndby IF,Lyngby BK,2026-10-11,,PREDICTION_LOG_COMBINED_7.md:9850,Original schedule; identity only
+P-583,baseball,Baseball/KBO,Samsung Lions,KT Wiz,2026-10-12,,PREDICTION_LOG_COMBINED_7.md:9937,Original schedule; identity only
+P-584,soccer,Soccer/Mexico Liga Premier Serie A,Dragones de Oaxaca,Guerreros del Pacífico,2026-10-12,,research/verification/mini_import_P-584_settlement_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:5,Original schedule; identity only
+P-586,basketball,Basketball/EuroCup,Bahcesehir Koleji Istanbul,Kids&Us Manresa,2026-10-13,,research/verification/mini_import_P-585_P-589_2026-10-14-1/IMPORTED_ROW_INVENTORY.csv:9,Original schedule; identity only
+P-588,basketball,Basketball/NBA Preseason,Los Angeles Lakers,Golden State Warriors,2026-10-13,,research/verification/mini_import_P-585_P-589_2026-10-14-1/IMPORTED_ROW_INVENTORY.csv:17,Original schedule; identity only
+P-590,cricket,Cricket/Men's T20I,West Indies,India,2026-10-14,1529233,research/verification/mini_import_P-590_P-600_2026-10-16-1/EFFECTIVE_SETTLEMENT_ROWS.csv:5,Scheduled sides and series match; parquet innings order only
+P-591,basketball,Basketball/EuroCup,Šiauliai,U-BT Cluj-Napoca,2026-10-14,,PREDICTION_LOG_COMBINED_7.md:11670,Original schedule; identity only
+P-592,basketball,Basketball/EuroLeague Women,Casademont Zaragoza Women,Basket Landes Women,2026-10-14,,PREDICTION_LOG_COMBINED_7.md:11893,Original schedule; identity only
+P-594,basketball,Basketball/KBL,서울 삼성,창원 LG,2026-10-15,schedule/S49G01N21,research/verification/mini_import_P-590_P-600_2026-10-16-1/EFFECTIVE_SETTLEMENT_ROWS.csv:23,Reviewed schedule and teams
+P-596,ice_hockey,Ice Hockey/Kazakhstan Pro Hokei Ligasy,Arlan Kokshetau,HC Saryarka,2026-10-15,,PREDICTION_LOG_COMBINED_7.md:12555,Original schedule; identity only
+P-597,basketball,Basketball/Lithuania NKL,Alytaus Patriotai,Šakių Vytis-VDU,2026-10-15,,PREDICTION_LOG_COMBINED_7.md:12619,Original schedule; identity only
+P-600,basketball,Basketball/NBA Preseason,Houston Rockets,Oklahoma City Thunder,2026-10-15,,research/verification/mini_import_P-590_P-600_2026-10-16-1/EFFECTIVE_SETTLEMENT_ROWS.csv:47,Original schedule; identity only
+P-601,soccer,Soccer/Chinese Super League,Henan FC,Tianjin Jinmen Tiger,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:7,Original schedule; identity only
+P-602,soccer,Soccer/UAE Pro League,Al Dhafra SCC,Dubai United,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:13,Original schedule; identity only
+P-603,soccer,Soccer/Indian Super League,Sporting Club Delhi,Mohun Bagan SG,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:19,Original schedule; identity only
+P-604,soccer,Soccer/Algeria Ligue 1,Olympique Akbou,ES Ben Aknoun,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:25,Original schedule; identity only
+P-606,basketball,Basketball/NBA Preseason,Memphis Grizzlies,Charlotte Hornets,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:33,Original schedule; identity only
+P-608,basketball,Basketball/NBA Preseason,Golden State Warriors,Portland Trail Blazers,2026-10-16,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:41,Original schedule; identity only
+P-609,rugby_union,Rugby Union/Other Tests,Australia,New Zealand,2026-10-17,wiki:Other_Tests_2026_2026_10_17_Australia_New_Zealand,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:45,Reviewed schedule and teams
+P-610,basketball,Basketball/B.LEAGUE PREMIER,A千葉,広島,2026-10-17,schedule/BJ506470,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:49,Reviewed schedule and teams
+P-613,cricket,Cricket/ODI Tri-Series,Pakistan,Sri Lanka,2026-10-18,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:61,Original schedule; identity only
+P-615,basketball,Basketball/B.LEAGUE ONE,FE名古屋,岡山,2026-10-18,schedule/BJ507258,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:69,Reviewed schedule and teams
+P-616,basketball,Basketball/PBA Governors' Cup,TNT Tropang 5G,Converge FiberXers,2026-10-18,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:73,Original schedule; identity only
+P-617,soccer,Soccer/La Liga,CA Osasuna,Racing Santander,2026-10-18,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:79,Original schedule; identity only
+P-619,soccer_ft,Soccer/J1 League,町田,福岡,2026-10-18,J1/JL34612,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:87,Reviewed schedule and teams
+P-620,cricket,Cricket/Men's Test,South Africa,Australia,2026-10-18,,PREDICTION_LOG_COMBINED_8.md#P-620,Original schedule; identity only
+P-621,basketball,Basketball/LBA Serie A,Napoli Basketball,Olimpia Milano,2026-10-18,,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:99,Original schedule; identity only
+P-622,cricket,Cricket/Women's T20I,Zimbabwe,India,2026-10-18,1535653,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv:103,Scheduled sides and series match; parquet innings order only
+P-625,soccer,Soccer/Prva Liga Republike Srpske,Potkozarje,Drina Zvornik,2026-10-21,,research/verification/mini_import_P-623_P-628_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:13,Original schedule; identity only
+P-628,ice_hockey,Ice Hockey/AHL,Toronto Marlies,Hamilton Hammers,2026-10-21,,research/verification/mini_import_P-623_P-628_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:25,Original schedule; identity only
+P-629,ice_hockey,Ice Hockey/Kazakhstan Pro Hokei Ligasy,Beibarys Atyrau,Qulager,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:5,Original schedule; identity only
+P-630,soccer,Soccer/Lithuania I Lyga,FK Be1,FC Neptunas,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:11,Original schedule; identity only
+P-631,basketball,Basketball/Algeria Super Division,USM Blida,CSC Djasr Kasentina,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:15,Original schedule; identity only
+P-632,ice_hockey,Ice Hockey/Czech Extraliga,HC Olomouc,Karlovy Vary,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:19,Original schedule; identity only
+P-633,soccer,Soccer/Argentina Liga Profesional,Boca Juniors,Talleres,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:25,Original schedule; identity only
+P-635,basketball,Basketball/NBA Preseason,Phoenix Suns,Utah Jazz,2026-10-16,,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:41,Original schedule; identity only
+P-637,soccer,Soccer/Chinese Super League,Beijing Guoan,Qingdao West Coast,2026-10-18,,research/verification/mini_import_P-637_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv:5,Original schedule; identity only
+P-639,tennis,Tennis/WTA 125|3|Clay,Polona Hercog,Varvara Lepchenko,2026-11-09,2026-W125-2026-Cundinamarca-Open-Singles-M-R32-003,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:194,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-09
+P-640,basketball,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),2026-11-10,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:204,Original schedule; identity only
+P-641,basketball,Basketball/KBL,울산 현대모비스,고양 소노,2026-11-10,schedule/S49G01N63,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:214,Reviewed schedule and teams
+P-642,ice_hockey,Ice Hockey/NHL,TOR,COL,2026-11-10,2026020286,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:222,Reviewed schedule and teams
+P-643,basketball,Basketball/NCAA Division I Men,Kansas State,Creighton,2026-11-10,wn2027:2950,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:240,Reviewed schedule and teams
+P-644,ice_hockey,Ice Hockey/AHL,Abbotsford Canucks,Colorado Eagles,2026-11-10,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:232,Original schedule; identity only
+P-645,basketball,Basketball/B.LEAGUE PREMIER,秋田,茨城,2026-11-11,schedule/BJ506570,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:251,Reviewed schedule and teams
+P-646,basketball,Basketball/B.LEAGUE PREMIER,広島,仙台,2026-11-11,schedule/BJ506574,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:261,Reviewed schedule and teams
+P-647,soccer,Soccer/J.League Levain Cup,Urawa Red Diamonds,Cerezo Osaka,2026-11-11,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:271,Original schedule; identity only
+P-648,basketball,Basketball/WNBL,Tasmania Jewels (W),Southside Melbourne Flyers (W),2026-11-12,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:277,Original schedule; identity only
+P-649,tennis,Tennis/ATP Challenger Tour|3|Hard,Dalibor Svrčina,Otto Virtanen,2026-11-09,2026-CH-2026-Orl-ans-Open-Singles-M-R16-004,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:15,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-12
+P-650,ice_hockey,Ice Hockey/Kazakhstan Pro Hokei Ligasy,Torpedo Ust-Kamenogorsk,Arlan Kokshetau,2026-11-12,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:50,Original schedule; identity only
+P-651,tennis,Tennis/ATP Tour|3|Hard,Alexander Shevchenko (tennis),Thiago Agustín Tirante,2026-11-09,2026-ATP-2026-Stockholm-Open-Singles-M-QF-004,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:74,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-12
+P-652,basketball,Basketball/WNBL,Geelong Venom (W),Perth Lynx (W),2026-11-13,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:34,Original schedule; identity only
+P-653,basketball,Basketball/KBL,원주 DB,수원 KT,2026-11-13,schedule/S49G01N66,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:92,Reviewed schedule and teams
+P-654,basketball,Basketball/B.LEAGUE PREMIER,川崎,佐賀,2026-11-13,schedule/BJ506581,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:108,Reviewed schedule and teams
+P-655,ice_hockey,Ice Hockey/Czech U20 Extraliga,BANES Motor České Budějovice U20,Bílí Tygři Liberec U20,2026-11-13,,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:132,Original schedule; identity only
+P-656,tennis,Tennis/ATP Challenger Tour|3|Hard,Daniel Altmaier,Zsombor Piros,2026-11-09,2026-CH-2026-Orl-ans-Open-Singles-M-QF-004,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:152,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-13
+P-657,tennis,Tennis/ATP Tour|3|Hard,Alejandro Tabilo,Thiago Agustín Tirante,2026-11-09,2026-ATP-2026-Stockholm-Open-Singles-M-SF-002,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:168,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-13
+P-658,basketball,Basketball/NCAA Division I Men,Rutgers,Bryant,2026-11-13,wn2027:3535,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:182,Reviewed schedule and teams
+P-659,basketball,Basketball/NBA,IND,NYK,2026-11-13,nba:0022600034,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv:188,Reviewed schedule and teams
+P-660,basketball,Basketball/NCAA Division I Men,San Diego,Chicago State,2026-11-13,wn2027:3730,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:26,Reviewed schedule and teams
+P-661,cricket,Cricket/WBBL,Hobart Hurricanes,Brisbane Heat,2026-11-14,1543964,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:46,Scheduled sides and series match; parquet innings order only
+P-662,cricket,Cricket/WBBL,Adelaide Strikers,Perth Scorchers,2026-11-14,1543965,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:70,Scheduled sides and series match; parquet innings order only
+P-663,tennis,Tennis/ATP Challenger Tour|3|Hard,Jonáš Forejtek,Marvin Möller,2026-11-09,2026-CH-2026-Monastir-Open-Singles-M-SF-001,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:95,Tournament draw and opponents; parquet week anchor only; scheduled 2026-11-14
+P-664,ice_hockey,Ice Hockey/Finland U20 SM-sarja,Tappara U20,HPK U20,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:115,Original schedule; identity only
+P-665,ice_hockey,Ice Hockey/Czech U20 Extraliga,Mountfield HK U20,HC RT TORAX Poruba 2011 U20,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:145,Original schedule; identity only
+P-666,basketball,Basketball/Lithuania NKL,Alytaus Patriotai,Mažeikių M Basket,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:171,Original schedule; identity only
+P-669,basketball,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:239,Original schedule; identity only
+P-670,soccer,Soccer/UEFA Nations League,Norway,Wales,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:254,Original schedule; identity only
+P-671,american_football,American Football/NCAA FBS,Clemson Tigers,Georgia Tech Yellow Jackets,2026-11-14,NCAAFBS_2026-11-14_clemsontigers_georgiatechyellowjackets,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:259,Reviewed schedule and teams
+P-672,american_football,American Football/NCAA FBS,Vanderbilt Commodores,Alabama Crimson Tide,2026-11-14,NCAAFBS_2026-11-14_alabamacrimsontide_vanderbiltcommodores,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:265,Reviewed schedule and teams
+P-673,ice_hockey,Ice Hockey/AHL,Rochester Americans,Laval Rocket,2026-11-14,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:267,Original schedule; identity only
+P-674,basketball,Basketball/NBA,CLE,DAL,2026-11-14,nba:0022600232,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:273,Reviewed schedule and teams
+P-676,basketball,Basketball/NBA,MEM,BKN,2026-11-14,nba:0022600234,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:282,Reviewed schedule and teams
+P-677,basketball,Basketball/NBA,MIN,CHI,2026-11-14,nba:0022600235,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:286,Reviewed schedule and teams
+P-678,cricket,Cricket/Men's ODI,Australia,England,2026-11-15,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:292,Original schedule; identity only
+P-680,basketball,Basketball/B.LEAGUE ONE,新潟,岐阜,2026-11-15,schedule/BJ507356,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:296,Reviewed schedule and teams
+P-681,basketball,Basketball/KBL,창원 LG,수원 KT,2026-11-15,schedule/S49G01N71,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:303,Reviewed schedule and teams
+P-682,basketball,Basketball/KBL,부산 KCC,대구 한국가스공사,2026-11-15,schedule/S49G01N72,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:310,Reviewed schedule and teams
+P-683,soccer,Soccer/J.League Levain Cup,Kashiwa Reysol,Kawasaki Frontale,2026-11-15,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:315,Original schedule; identity only
+P-684,rugby_league,Rugby League/Internationals,Australia,New Zealand,2026-11-15,rlp:120716,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:318,Reviewed schedule and teams
+P-685,basketball,Basketball/ABA League,Dubai Basketball,Spartak Office Shoes Subotica,2026-11-15,,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv:325,Original schedule; identity only
+P-686,basketball,Basketball/NBA,MIN,POR,2026-11-17,nba:0022600254,research/verification/mini_import_P-686_P-696_2026-11-22-1/EFFECTIVE_SETTLEMENT_ROWS.csv:5,Reviewed schedule and teams
+P-688,basketball,Basketball/B.LEAGUE PREMIER,千葉J,秋田,2026-11-18,schedule/BJ506605,research/verification/mini_import_P-686_P-696_2026-11-22-1/EFFECTIVE_SETTLEMENT_ROWS.csv:12,Reviewed schedule and teams
+P-689,ice_hockey,Ice Hockey/AHL,Syracuse Crunch,Rochester Americans,2026-11-18,,research/verification/mini_import_P-686_P-696_2026-11-22-1/EFFECTIVE_SETTLEMENT_ROWS.csv:18,Original schedule; identity only
+P-696,cricket,Cricket/WBBL,Melbourne Renegades,Adelaide Strikers,2026-11-20,1543971,research/verification/mini_import_P-686_P-696_2026-11-22-1/EFFECTIVE_SETTLEMENT_ROWS.csv:45,Scheduled sides and series match; parquet innings order only
+P-697,basketball,Basketball/Israel Super League,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,2026-11-20,,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:4,Original schedule; identity only
+P-698,soccer,Soccer/China FA Cup,Beijing Guoan,Shanghai Port,2026-11-20,,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:11,Original schedule; identity only
+P-699,basketball,Basketball/NBA,CLE,IND,2026-11-20,nba:0022600045,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:12,Reviewed schedule and teams
+P-700,ice_hockey,Ice Hockey/NHL,TOR,CBJ,2026-11-21,2026020364,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:16,Reviewed schedule and teams
+P-702,ice_hockey,Ice Hockey/Jastar Hokei Ligasy,MHK Aktobe U20,MHK Torpedo Ust-Kamenogorsk U20,2026-11-22,,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:26,Original schedule; identity only
+P-703,cricket,Cricket/WBBL,Melbourne Stars,Melbourne Renegades,2026-11-22,1543975,research/verification/mini_import_P-697_P-703_2026-11-22-2/EFFECTIVE_SETTLEMENT_ROWS.csv:29,Scheduled sides and series match; parquet innings order only
+P-705,cricket,Cricket/WBBL,Brisbane Heat,Melbourne Renegades,2026-11-25,1543976,research/verification/mini_import_P-704_P-716_2026-11-29-1/EFFECTIVE_SETTLEMENT_ROWS.csv:6,Scheduled sides and series match; parquet innings order only
+P-706,ice_hockey,Ice Hockey/NHL,TBL,CAR,2026-11-25,2026020388,research/verification/mini_import_P-704_P-716_2026-11-29-1/EFFECTIVE_SETTLEMENT_ROWS.csv:12,Reviewed schedule and teams
+P-709,cricket,Cricket/Men's T20I,Australia,England,2026-11-27,1528708,research/verification/mini_import_P-704_P-716_2026-11-29-1/EFFECTIVE_SETTLEMENT_ROWS.csv:23,Scheduled sides and series match; parquet innings order only
+P-711,basketball,Basketball/NBA,NYK,MIA,2026-11-27,nba:0022600064,research/verification/mini_import_P-704_P-716_2026-11-29-1/EFFECTIVE_SETTLEMENT_ROWS.csv:33,Reviewed schedule and teams
+P-712,soccer,Soccer/Serie A,Frosinone,Parma,2026-11-28,,research/verification/mini_import_P-704_P-716_2026-11-29-1/EFFECTIVE_SETTLEMENT_ROWS.csv:38,Original schedule; identity only

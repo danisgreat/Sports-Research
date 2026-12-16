@@ -1,0 +1,9 @@
+card,competition,fixture,local_date,final_first_second,source,line,training_eligible,prospective_eligible
+P-070,Soccer/Argentina Primera C Reserves,Central Ballester Reserves vs El Porvenir Reserves — START PASSED / LIVE STATE NOT VERIFIED,2026-08-25,0-1,prediction logs/PREDICTION_LOG_COMBINED.md,13757,false,false
+P-074,Soccer/Israel U19 Elite Division,Maccabi Herzliya U19 vs Hapoel Rishon LeZion U19 — PREGAME FORECAST,2026-08-25,4-3,prediction logs/PREDICTION_LOG_COMBINED.md,13761,false,false
+P-117,Soccer/Cambodia KCC Pre-Season Cup,ISI Dangkor Senchey FC vs Life FC Sihanoukville — PREGAME,2026-08-27,1-2,prediction logs/PREDICTION_LOG_COMBINED.md,20184,false,false
+P-176,Soccer/France Ligue 3,Amiens SC vs FC Versailles — France Ligue 3,2026-08-29,3-0,prediction logs/PREDICTION_LOG_COMBINED.md,56359,false,false
+P-177,Soccer/France Ligue 3,SC Aubagne Air Bel vs Bourg-en-Bresse Péronnas — France Ligue 3,2026-08-29,2-0,prediction logs/PREDICTION_LOG_COMBINED.md,56360,false,false
+P-178,Soccer/France Ligue 3,AS Cannes vs Le Puy-en-Velay — France Ligue 3,2026-08-29,2-0,prediction logs/PREDICTION_LOG_COMBINED.md,56361,false,false
+P-179,Soccer/France Ligue 3,Thionville Lusitanos vs Paris 13 Atletico — France Ligue 3,2026-08-29,1-1,prediction logs/PREDICTION_LOG_COMBINED.md,56362,false,false
+P-584,Soccer/Mexico Liga Premier Serie A,"Soccer / Mexico Liga Premier Serie A (Group 2, Round 7) · Dragones de Oaxaca vs Guerreros del Pacífico · 2026-10-12 Oaxaca / 2026-10-13 Melbourne",2026-10-12,5-1,prediction logs/PREDICTION_LOG_COMBINED_9.md,3954,false,false

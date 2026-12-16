@@ -1,0 +1,36 @@
+card,training_sport,reviewed_sport,competition,title,source,line
+P-041,Cricket,Soccer,Soccer/EFL Championship,"Wolverhampton Wanderers v Blackburn Rovers, EFL Championship Round 1 — PREGAME FORECAST (appended 2026-08-15T02:07:19+10:00)",research/SETTLED_OUTCOMES_LEDGER.csv,42
+P-077,UNCLASSIFIED,Tennis,Tennis/UTR PTT Clemson Men,Vincent Weaver vs Aryan Jit Singh — PREGAME FORECAST,research/SETTLED_OUTCOMES_LEDGER.csv,78
+P-101,Soccer,Basketball,Basketball/Women's international friendly,"Germany Women vs Türkiye Women, international friendly — PREGAME FORECAST",research/SETTLED_OUTCOMES_LEDGER.csv,102
+P-102,Australian Rules,Soccer,Soccer/UEFA Women's Champions League Qualifying,"VfL Wolfsburg Women vs Inter Women, UEFA Women's Champions League 2026/27 — PREGAME FORECAST",research/SETTLED_OUTCOMES_LEDGER.csv,103
+P-115,Baseball,Cricket,Cricket/European T20 Premier League,"Belfast Wolves vs Dublin Guardians, European T20 Premier League 2026 — START-CROSSED / NOT STARTED",research/SETTLED_OUTCOMES_LEDGER.csv,116
+P-120,UNCLASSIFIED,Basketball,Basketball/FIBA World Cup African Qualifiers,Guinea vs South Sudan — PREGAME,research/SETTLED_OUTCOMES_LEDGER.csv,121
+P-122,UNCLASSIFIED,Basketball,Basketball/FIBA Asia Cup Pre-Qualifiers,Bahrain vs Oman — PREGAME,research/SETTLED_OUTCOMES_LEDGER.csv,123
+P-123,American Football,Soccer,Soccer/Uzbekistan Pro Liga,BuxDU vs Metallurg Bekabad — SCHEDULE-CONFLICT / NO VERIFIED LIVE SCORE,research/SETTLED_OUTCOMES_LEDGER.csv,124
+P-125,Soccer,Ice Hockey,Ice Hockey/AIHL Goodall Cup,Canberra Brave vs Sydney Bears — 2026 AIHL Goodall Cup Preliminary Final,research/SETTLED_OUTCOMES_LEDGER.csv,126
+P-166,Soccer,Ice Hockey,Ice Hockey/AIHL Goodall Cup,Melbourne Mustangs vs Canberra Brave — AIHL Goodall Cup Semifinal,research/SETTLED_OUTCOMES_LEDGER.csv,167
+P-171,Baseball,Cricket,Cricket/European T20 Premier League,Glasgow Cosmic vs Dublin Guardians — European T20 Premier League,research/SETTLED_OUTCOMES_LEDGER.csv,172
+P-173,Rugby League,Soccer,Soccer/Chinese Super League,Chengdu Rongcheng vs Liaoning Tieren (Ironman) — Chinese Super League,research/SETTLED_OUTCOMES_LEDGER.csv,174
+P-200,Soccer,Ice Hockey,Ice Hockey/Denmark Metal Ligaen,Herning Blue Fox vs Rungsted Seier Capital — Danish Metal Ligaen,research/SETTLED_OUTCOMES_LEDGER.csv,201
+P-255,Australian Rules,Soccer,Soccer/UEFA Women's Champions League Qualifying,Inter Women vs VfL Wolfsburg Women,research/SETTLED_OUTCOMES_LEDGER.csv,256
+P-262,American Football,Cricket,Cricket/CPL,Trinbago Knight Riders vs Antigua & Barbuda Falcons,research/SETTLED_OUTCOMES_LEDGER.csv,263
+P-276,Basketball,American Football,American Football/NCAA FBS,UAlbany @ Buffalo,research/SETTLED_OUTCOMES_LEDGER.csv,277
+P-284,Soccer,Basketball,Basketball/FIBA Women's World Cup,USA vs China — Women’s World Cup,research/SETTLED_OUTCOMES_LEDGER.csv,285
+P-285,Soccer,Basketball,Basketball/FIBA Women's World Cup,Korea vs Nigeria — Women’s World Cup,research/SETTLED_OUTCOMES_LEDGER.csv,286
+P-305,Baseball,Cricket,Cricket/European T20 Premier League,Dublin Guardians vs Amsterdam Flames — ETPL,research/SETTLED_OUTCOMES_LEDGER.csv,306
+P-307,Soccer,Cricket,Cricket/Women's T20 Asia Cup,India Women v Pakistan Women,research/SETTLED_OUTCOMES_LEDGER.csv,308
+P-357,Baseball,Cricket,Cricket/European T20 Premier League,Dublin Guardians v Belfast Wolves — ETPL M18,research/SETTLED_OUTCOMES_LEDGER.csv,358
+P-389,Baseball,Cricket,Cricket/European T20 Premier League,Dublin Guardians vs Edinburgh Castle Rockers — ETPL 2026 Match 21,research/SETTLED_OUTCOMES_LEDGER.csv,390
+P-424,Baseball,Cricket,Cricket/European T20 Premier League,Amsterdam Flames vs Dublin Guardians — ETPL 2026 Match 26,research/SETTLED_OUTCOMES_LEDGER.csv,425
+P-505,Baseball,Basketball,Basketball/El Salvador LMB,El Salvador LMB (Clausura R1) — Salvadoreños vs Cojute,research/SETTLED_OUTCOMES_LEDGER.csv,506
+P-528,Soccer,Ice Hockey,Ice Hockey/AHL,"Grand Rapids Griffins @ Cleveland Monsters — October 2, 2026",prediction logs/PREDICTION_LOG_COMBINED_6.md,7629
+P-529,Soccer,Ice Hockey,Ice Hockey/NHL,"Philadelphia Flyers @ New Jersey Devils — October 1, 2026",prediction logs/PREDICTION_LOG_COMBINED_6.md,7649
+P-535,American Football,Basketball,Basketball/Greek Basket League,"Panathinaikos AKTOR vs Vikos Falcons (Greek Basket League 2026-27, Round 1)",prediction logs/PREDICTION_LOG_COMBINED_6.md,8061
+P-536,Cricket,Basketball,Basketball/Germany Bundesliga,"FC Bayern München vs EWE Baskets Oldenburg (easyCredit BBL 2026-27, Round 4)",prediction logs/PREDICTION_LOG_COMBINED_6.md,8134
+P-538,UNCLASSIFIED,Ice Hockey,Ice Hockey/NHL,NHL — Florida Panthers @ Los Angeles Kings,prediction logs/PREDICTION_LOG_COMBINED_6.md,9897
+P-542,UNCLASSIFIED,Basketball,Basketball/NBL,BASKETBALL / AUSTRALIA NBL — Adelaide 36ers vs Melbourne United,prediction logs/PREDICTION_LOG_COMBINED_6.md,10990
+P-548,UNCLASSIFIED,Basketball,Basketball/KBL,Busan KCC Egis vs Daegu Korea Gas Corporation Pegasus — Korea KBL — 2026-10-07,prediction logs/PREDICTION_LOG_COMBINED_6.md,11913
+P-587,Soccer,Ice Hockey,Ice Hockey/NHL,Calgary Flames @ Anaheim Ducks - source event date 2026-10-13,prediction logs/PREDICTION_LOG_COMBINED_7.md,10339
+P-589,Soccer,Ice Hockey,Ice Hockey/NHL,Boston Bruins @ San Jose Sharks - source event date 2026-10-13,prediction logs/PREDICTION_LOG_COMBINED_7.md,10859
+P-627,UNCLASSIFIED,Basketball,Basketball/NBA,Milwaukee Bucks @ Washington Wizards · 2026-10-21,prediction logs/PREDICTION_LOG_COMBINED_9.md,1172
+P-628,UNCLASSIFIED,Ice Hockey,Ice Hockey/AHL,Hamilton Hammers @ Toronto Marlies · 2026-10-21,prediction logs/PREDICTION_LOG_COMBINED_9.md,1891

@@ -1,0 +1,8 @@
+host,status,paths
+cricsheet.org,ALLOWED,1
+en.wikipedia.org,ALLOWED,128
+raw.githubusercontent.com,NO_RULES_FILE,5
+www.football-data.co.uk,BLOCKED_FOR_AI,11
+www.rugbypass.com,ALLOWED,9
+www.tennis-data.co.uk,BLOCKED_FOR_AI,17
+www.tennisexplorer.com,RULES_UNKNOWN,38

@@ -1,0 +1,12 @@
+competition,source,rows,reason
+American Football/MEAC/SWAC Challenge,MEAC/SWAC Challenge and FCS team schedules,13,MEAC first on neutral fields. Excludes 2016 no contest and 2020 cancellation.
+Baseball/Triple-A Pacific Coast League,MLB Stats API league 112,12871,PCL regular season schedules including interleague. Excludes 2020 and 2021.
+Ice Hockey/AIHL Goodall Cup,AIHL season postseason tables,40,Dated finals with period splits only. Second team coded home on neutral fields.
+Ice Hockey/Finland U20 SM-sarja,Flashscore results,109,Published Finnish U20 results page. Local date must agree in both offsets.
+Ice Hockey/NHL Preseason,Official NHL GS01 summaries,1155,Only final records with matching season and game number.
+Rugby Union/In Extenso SuperSevens,French Supersevens season tables,239,"2021-25 qualifying stages, first-listed team coded home on neutral fields."
+Tennis/ITF M15,No confirmed daily source,0,No verified match-date scores yet.
+Tennis/ITF M25,No confirmed daily source,0,No verified match-date scores yet.
+Tennis/UTR PTT Clemson Men,No confirmed daily source,0,No verified match-date scores yet.
+Tennis/WTA 125,existing tennis release,0,"7434 tournament-dated rows already in release, excluded from daily matches."
+Tennis/WTA Limoges (date conflict),No confirmed daily source,0,Calendar conflict. No inferred identity.

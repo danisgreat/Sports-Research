@@ -1,0 +1,73 @@
+fixture_id,source_fixture_id,direct_package,sport,competition,home,away,venue,research_at,scheduled,club_start,reported_start,decision,reason,training_eligible,forecast_scoring_eligible,original_request
+B.LEAGUE:506660,B.LEAGUE:506660,09bd30,basketball,Japan B.LEAGUE PREMIER,Chiba Jets,Nagoya Diamond Dolphins,LaLa arena TOKYO-BAY,2026-12-16T20:46:56.8577068+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Chiba Jets vs Nagoya Diamond Dolphins, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Jets +10.5
+Dolphins -10.5
+Combined Total: Over/Under 178.5 Points"
+B.LEAGUE:506668,B.LEAGUE:506668,59c284,basketball,Japan B.LEAGUE PREMIER,Kobe Storks,Shimane Susanoo Magic,GLION ARENA KOBE,2026-12-16T20:49:39.9355139+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Kobe Storks vs Shimane Susanoo Magic, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Storks +9.5
+Magic -9.5
+Combined Total: Over/Under 168.5 Points"
+B.LEAGUE:506669,B.LEAGUE:506669,b1a62c,basketball,Japan B.LEAGUE PREMIER,Nagasaki Velca,Altiri Chiba,Happiness Arena,2026-12-16T20:50:12.8652095+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Nagasaki Velca vs Altiri Chiba, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Chiba +12.5
+Velca -12.5
+Combined Total: Over/Under 158.5 Points"
+B.LEAGUE:506667,B.LEAGUE:506667,30695f,basketball,Japan B.LEAGUE PREMIER,Osaka Evessa,Toyama Grouses,Ookini Arena Maishima,2026-12-16T20:50:47.6868482+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Osaka Evessa vs Toyama Grouses, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Evessa +5.5
+Grouses -5.5
+Combined Total: Over/Under 162.5 Points"
+B.LEAGUE:506663,B.LEAGUE:506663,09bd30,basketball,Japan B.LEAGUE PREMIER,San-en NeoPhoenix,Akita Northern Happinets,Toyohashi City General Gymnasium,2026-12-16T20:51:31.3069067+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: San En Neo Phoenix vs Akita Northern Happinets, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Phoenix -9.5
+Happinets +9.5
+Combined Total: Over/Under 175.5 Points"
+B.LEAGUE:506659,B.LEAGUE:506659,b1a62c,basketball,Japan B.LEAGUE PREMIER,Sendai 89ERS,Levanga Hokkaido,Xebio Arena Sendai,2026-12-16T20:52:12.7446551+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Dendai 89ers vs Levanga Hokkaido, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+89ers -8.5
+Hokkaido +8.5
+Combined Total: Over/Under 179.5 Points"
+B.LEAGUE:506665,B.LEAGUE:506665,09bd30,basketball,Japan B.LEAGUE PREMIER,Shiga Lakes,Ibaraki Robots,Shiga Daihatsu Arena,2026-12-16T20:53:11.0092425+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Shiga Lakes vs Ibaraki Robots, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Lakes +3.0
+Robots -3.0
+Combined Total: Over/Under 173.5 Points"
+B.LEAGUE:506661,B.LEAGUE:506661,59c284,basketball,Japan B.LEAGUE PREMIER,Tokyo Sunrockers,Saga Ballooners,TOYOTA ARENA TOKYO,2026-12-16T20:54:36.3821258+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Tokyo Sun Rockers vs Saga Ballooners, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Rockers -12.5
+Ballooners +12.5
+Combined Total: Over/Under 169.5 Points"
+B.LEAGUE:506662,B.LEAGUE:506662,b1a62c,basketball,Japan B.LEAGUE PREMIER,Yokohama B-Corsairs,Hiroshima Dragonflies,Yokohama BUNTAI,2026-12-16T20:55:12.5608506+11:00,2026-12-16T21:05:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: Yokohama B-Corsairs vs Hiroshima Dragonflies, Japan B League Premier,
+Estimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+B-Corsairs +16.5
+Dragonflies -16.5
+Combined Total: Over/Under 165.5 Points"
+KBL:2026-12-16:BUSAN-KCC:ANYANG,KBL:2026-12-16:BUSAN-KCC:ANYANG,59c284,basketball,Korean Basketball League,Busan KCC Egis,Anyang Jung Kwan Jang Red Boosters,Busan Sajik Gymnasium,2026-12-16T20:56:52.5193276+11:00,2026-12-16T21:00:00+11:00,,,PASS / NO_FORECAST / RESEARCH_ONLY,Competition absent from fitted basketball groups,False,False,"Upcoming Basketball Game: KCC Egis vs Anyang Red Boosters, Korea KBL,
+Estimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Egis +2.5
+Boosters -2.5
+Combined Total: Over/Under 167.5 Points"
+J.LEAGUE:J1:2026:121602,J.LEAGUE:J1:2026:121602,30695f,soccer,Japan J1 League,Gamba Osaka,Kashiwa Reysol,Panasonic Stadium Suita,2026-12-16T20:58:01.5432880+11:00,2026-12-16T21:00:00+11:00,2026-12-16T21:03:00+11:00,2026-12-16T21:04:00+11:00,PASS / NO_FORECAST / RESEARCH_ONLY,J1 competition absent; corners unsupported,False,False,"Upcoming Soccer/Football Game: Gamba Osaka vs Kashiwa Reysol, Japan J-League,
+Estimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)
+
+Combined First Half Goals: Over/Under 0.5 Goals;
+Combined Total Goals: Over/Under 2.5 Goals;
+Combined Total Corners: Over/Under 10.5 Corners;"
+J.LEAGUE:J1:2026:121601,JLEAGUE:J1:2026:121601,b1a62c,soccer,Japan J1 League,Kashima Antlers,FC Machida Zelvia,Mercari Stadium,2026-12-16T20:58:13.5924803+11:00,2026-12-16T21:00:00+11:00,,2026-12-16T21:04:00+11:00,PASS / NO_FORECAST / RESEARCH_ONLY,J1 competition absent; corners unsupported,False,False,"Upcoming Soccer/Football Game: Kashima Antlers vs Machida Zelvia, Japan J-League,
+Estimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)
+
+Combined First Half Goals: Over/Under 0.5 Goals;
+Combined Total Goals: Over/Under 2.5 Goals;
+Combined Total Corners: Over/Under 10.5 Corners;"

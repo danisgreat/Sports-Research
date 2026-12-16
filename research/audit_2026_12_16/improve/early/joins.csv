@@ -1,0 +1,128 @@
+card,lane,group,a,b,date,game_id,source,basis
+P-009,basketball,Basketball/WNBA,PDX,IND,2026-07-31,wnba:1022600215,prediction logs/PREDICTION_LOG_COMBINED.md#P-009,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-010,afl,Australian Football/AFL,Carlton,Brisbane Lions,2026-08-01,afltables:031920260801,prediction logs/PREDICTION_LOG_COMBINED.md#P-010,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-015,cricket,Cricket/Women's T20I,Sri Lanka,Pakistan,2026-08-04,1540545,prediction logs/PREDICTION_LOG_COMBINED.md#P-015,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-016,baseball,Baseball/KBO,Lotte Giants,Kiwoom Heroes,2026-08-04,,prediction logs/PREDICTION_LOG_COMBINED.md#P-016,SCHEDULE_ONLY_PRIOR_FEATURES
+P-024,basketball,Basketball/WNBA,PDX,TOR,2026-08-06,wnba:1022600232,prediction logs/PREDICTION_LOG_COMBINED.md#P-024,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-035,basketball,Basketball/WNBA,CON,ATL,2026-08-13,wnba:1022600251,prediction logs/PREDICTION_LOG_COMBINED.md#P-035,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-037,cricket,Cricket/CPL,Jamaica Kingsmen,Guyana Amazon Warriors,2026-08-13,1534184,prediction logs/PREDICTION_LOG_COMBINED.md#P-037,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-043,baseball,Baseball/MLB,Chicago Cubs,St. Louis Cardinals,2026-08-14,MLB-2026-08-14-Cardinals-at-Cubs,prediction logs/PREDICTION_LOG_COMBINED.md#P-043,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-049,baseball,Baseball/KBO,Kia Tigers,Doosan Bears,2026-08-16,,prediction logs/PREDICTION_LOG_COMBINED.md#P-049,SCHEDULE_ONLY_PRIOR_FEATURES
+P-054,baseball,Baseball/KBO,Lotte Giants,Kiwoom Heroes,2026-08-19,,prediction logs/PREDICTION_LOG_COMBINED.md#P-054,SCHEDULE_ONLY_PRIOR_FEATURES
+P-057,basketball,Basketball/WNBA,GSV,MIN,2026-08-19,wnba:1022600268,prediction logs/PREDICTION_LOG_COMBINED.md#P-057,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-065,basketball,Basketball/WNBA,MIN,GSV,2026-08-24,wnba:1022600282,prediction logs/PREDICTION_LOG_COMBINED.md#P-065,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-066,basketball,Basketball/WNBA,LAS,ATL,2026-08-24,wnba:1022600283,prediction logs/PREDICTION_LOG_COMBINED.md#P-066,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-067,baseball,Baseball/KBO,KT Wiz,Doosan Bears,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-067,SCHEDULE_ONLY_PRIOR_FEATURES
+P-068,baseball,Baseball/KBO,SSG Landers,Hanwha Eagles,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-068,SCHEDULE_ONLY_PRIOR_FEATURES
+P-069,baseball,Baseball/KBO,Kia Tigers,Lotte Giants,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-069,SCHEDULE_ONLY_PRIOR_FEATURES
+P-073,soccer_ft,Soccer/Kazakhstan Premier League,Tobol Kostanay,Qaisar,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-073,SCHEDULE_ONLY_PRIOR_FEATURES
+P-075,soccer_ft,Soccer/Denmark DBU Pokalen,OKS,Middelfart G&BK,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-075,SCHEDULE_ONLY_PRIOR_FEATURES
+P-076,soccer_ft,Soccer/Czech MOL Cup,FK Horní Ředice,FK Dukla Praha,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-076,SCHEDULE_ONLY_PRIOR_FEATURES
+P-079,soccer_ft,Soccer/Saudi Pro League,Abha,Al Khaleej,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-079,SCHEDULE_ONLY_PRIOR_FEATURES
+P-080,soccer_ft,Soccer/Saudi Pro League,Al-Taawon,Al Fayha,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-080,SCHEDULE_ONLY_PRIOR_FEATURES
+P-081,soccer,Soccer/Copa Libertadores,Independiente del Valle,Deportes Tolima,2026-08-25,,prediction logs/PREDICTION_LOG_COMBINED.md#P-081,SCHEDULE_ONLY_PRIOR_FEATURES
+P-083,baseball,Baseball/MLB,Los Angeles Angels,Cleveland Guardians,2026-08-25,MLB-2026-08-25-Guardians-at-Angels,prediction logs/PREDICTION_LOG_COMBINED.md#P-083,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-084,basketball,Basketball/WNBA,PHX,WAS,2026-08-25,wnba:1022600286,prediction logs/PREDICTION_LOG_COMBINED.md#P-084,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-092,baseball,Baseball/KBO,KT Wiz,Doosan Bears,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-092,SCHEDULE_ONLY_PRIOR_FEATURES
+P-093,baseball,Baseball/KBO,LG Twins,NC Dinos,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-093,SCHEDULE_ONLY_PRIOR_FEATURES
+P-095,baseball,Baseball/CPBL,Fubon Guardians,TSG Hawks,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-095,SCHEDULE_ONLY_PRIOR_FEATURES
+P-096,baseball,Baseball/CPBL,CTBC Brothers,Rakuten Monkeys,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-096,SCHEDULE_ONLY_PRIOR_FEATURES
+P-097,baseball,Baseball/CPBL,Uni-President Lions,Wei Chuan Dragons,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-097,SCHEDULE_ONLY_PRIOR_FEATURES
+P-100,soccer_ft,Soccer/UEFA Women's Europa Cup,Apollon Limassol,FH Hafnarfjordur,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-100,SCHEDULE_ONLY_PRIOR_FEATURES
+P-101,basketball,Basketball/Women's international friendly,Germany W,Turkey W,2026-08-27,gap/7471,prediction logs/PREDICTION_LOG_COMBINED.md#P-101,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-103,baseball,Baseball/MLB,Detroit Tigers,Tampa Bay Rays,2026-08-26,MLB-2026-08-26-Rays-at-Tigers,prediction logs/PREDICTION_LOG_COMBINED.md#P-103,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-106,soccer_ft,Soccer/EFL Cup,Newcastle United,West Bromwich Albion,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-106,SCHEDULE_ONLY_PRIOR_FEATURES
+P-107,soccer_ft,Soccer/EFL Cup,Bradford City,Burnley,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-107,SCHEDULE_ONLY_PRIOR_FEATURES
+P-108,soccer_ft,Soccer/EFL Cup,Tottenham Hotspur,Charlton Athletic,2026-08-26,,prediction logs/PREDICTION_LOG_COMBINED.md#P-108,SCHEDULE_ONLY_PRIOR_FEATURES
+P-121,soccer_ft,Soccer/Armenian Cup,Sardarapat FC,Syunik (Kapan),2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md#P-121,SCHEDULE_ONLY_PRIOR_FEATURES
+P-122,basketball,Basketball/FIBA Asia Cup Pre-Qualifiers,BHR,OMA,2026-08-27,,prediction logs/PREDICTION_LOG_COMBINED.md#P-122,SCHEDULE_ONLY_PRIOR_FEATURES
+P-125,ice_hockey,Ice Hockey/AIHL Goodall Cup,Canberra Brave,Sydney Bears,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-125,SCHEDULE_ONLY_PRIOR_FEATURES
+P-130,soccer_ft,Soccer/Israel State Cup,Beitar Haifa Yakov,Hapoel Bnei Arrara Ara,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-130,SCHEDULE_ONLY_PRIOR_FEATURES
+P-132,sevens,Rugby Union/In Extenso SuperSevens,RC Vannes,Lyon OU,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-132,SCHEDULE_ONLY_PRIOR_FEATURES
+P-135,soccer,Soccer/Argentina Liga Profesional,Unión de Santa Fe,Sarmiento,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-135,SCHEDULE_ONLY_PRIOR_FEATURES
+P-137,baseball,Baseball/MLB,Detroit Tigers,Los Angeles Dodgers,2026-08-28,MLB-2026-08-28-Dodgers-at-Tigers,prediction logs/PREDICTION_LOG_COMBINED.md#P-137,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-140,baseball,Baseball/MLB,New York Mets,Houston Astros,2026-08-28,MLB-2026-08-28-Astros-at-Mets,prediction logs/PREDICTION_LOG_COMBINED.md#P-140,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-142,baseball,Baseball/MLB,Atlanta Braves,Colorado Rockies,2026-08-28,MLB-2026-08-28-Rockies-at-Braves,prediction logs/PREDICTION_LOG_COMBINED.md#P-142,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-145,baseball,Baseball/MLB,Milwaukee Brewers,Texas Rangers,2026-08-28,MLB-2026-08-28-Rangers-at-Brewers,prediction logs/PREDICTION_LOG_COMBINED.md#P-145,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-146,basketball,Basketball/WNBA,IND,CON,2026-08-28,wnba:1022600292,prediction logs/PREDICTION_LOG_COMBINED.md#P-146,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-148,soccer_ft,Soccer/Liga MX Femenil,Toluca,León,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-148,SCHEDULE_ONLY_PRIOR_FEATURES
+P-149,soccer_ft,Soccer/MLS NEXT Pro,Colorado Rapids 2,Ventura County,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-149,SCHEDULE_ONLY_PRIOR_FEATURES
+P-151,soccer,Soccer/Argentina Liga Profesional,Boca Juniors,Lanús,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-151,SCHEDULE_ONLY_PRIOR_FEATURES
+P-152,soccer,Soccer/Liga MX,Atlante,León,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-152,SCHEDULE_ONLY_PRIOR_FEATURES
+P-153,soccer,Soccer/Liga MX,Necaxa,Cruz Azul,2026-08-28,,prediction logs/PREDICTION_LOG_COMBINED.md#P-153,SCHEDULE_ONLY_PRIOR_FEATURES
+P-158,basketball,Basketball/WNBA,LVA,TOR,2026-08-28,wnba:1022600293,prediction logs/PREDICTION_LOG_COMBINED.md#P-158,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-159,basketball,Basketball/WNBA,LAS,WAS,2026-08-28,wnba:1022600294,prediction logs/PREDICTION_LOG_COMBINED.md#P-159,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-166,ice_hockey,Ice Hockey/AIHL Goodall Cup,Melbourne Mustangs,Canberra Brave,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-166,SCHEDULE_ONLY_PRIOR_FEATURES
+P-167,baseball,Baseball/KBO,Doosan Bears,Kiwoom Heroes,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-167,SCHEDULE_ONLY_PRIOR_FEATURES
+P-168,baseball,Baseball/KBO,Lotte Giants,LG Twins,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-168,SCHEDULE_ONLY_PRIOR_FEATURES
+P-173,soccer,Soccer/Chinese Super League,Chengdu Rongcheng,Liaoning Tieren,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-173,SCHEDULE_ONLY_PRIOR_FEATURES
+P-174,soccer,Soccer/Chinese Super League,Henan,Chongqing Tonglianglong,2026-08-29,,prediction logs/PREDICTION_LOG_COMBINED.md#P-174,SCHEDULE_ONLY_PRIOR_FEATURES
+P-175,cricket,Cricket/Men's T20I,Zimbabwe,South Africa,2026-08-29,1549525,prediction logs/PREDICTION_LOG_COMBINED.md#P-175,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-187,cricket,Cricket/CPL,Trinbago Knight Riders,Jamaica Kingsmen,2026-08-29,1534198,prediction logs/PREDICTION_LOG_COMBINED.md#P-187,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-199,ice_hockey,Ice Hockey/Denmark Metal Ligaen,Frederikshavn,SønderjyskE,2026-08-30,,prediction logs/PREDICTION_LOG_COMBINED.md#P-199,SCHEDULE_ONLY_PRIOR_FEATURES
+P-200,ice_hockey,Ice Hockey/Denmark Metal Ligaen,Herning,Rungsted,2026-08-30,,prediction logs/PREDICTION_LOG_COMBINED.md#P-200,SCHEDULE_ONLY_PRIOR_FEATURES
+P-202,soccer_ft,Soccer/Denmark Superliga,Randers,AGF,2026-08-30,,prediction logs/PREDICTION_LOG_COMBINED.md#P-202,SCHEDULE_ONLY_PRIOR_FEATURES
+P-207,soccer,Soccer/Serie A,Cagliari Calcio,FC Internazionale Milano,2026-08-30,ed6ea6353c3baa9e,prediction logs/PREDICTION_LOG_COMBINED.md#P-207,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-216,cricket,Cricket/Men's T20I,Zimbabwe,Namibia,2026-08-31,1549526,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_6.md#P-216,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-217,cricket,Cricket/CPL,Trinbago Knight Riders,Guyana Amazon Warriors,2026-08-31,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-217,SCHEDULE_ONLY_PRIOR_FEATURES
+P-219,baseball,Baseball/MLB,Tampa Bay Rays,New York Mets,2026-08-31,MLB-2026-08-31-Mets-at-Rays,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-219,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-220,baseball,Baseball/MLB,Cincinnati Reds,San Diego Padres,2026-08-31,MLB-2026-08-31-Padres-at-Reds,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-220,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-221,baseball,Baseball/MLB,Washington Nationals,Miami Marlins,2026-08-31,MLB-2026-08-31-Marlins-at-Nationals,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-221,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-222,baseball,Baseball/MLB,Boston Red Sox,Seattle Mariners,2026-08-31,MLB-2026-08-31-Mariners-at-RedSox,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-222,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-223,baseball,Baseball/MLB,Los Angeles Angels,New York Yankees,2026-08-31,MLB-2026-08-31-Yankees-at-Angels,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-223,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-224,baseball,Baseball/MLB,Arizona Diamondbacks,Philadelphia Phillies,2026-08-31,MLB-2026-08-31-Phillies-at-Diamondbacks,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-224,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-226,baseball,Baseball/NPB,Tokyo Yakult Swallows,Hanshin Tigers,2026-09-01,NPB-2026-09-01-HanshinTigers-at-TokyoYakultSwallows,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-226,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-227,baseball,Baseball/NPB,Chunichi Dragons,Hiroshima Toyo Carp,2026-09-01,NPB-2026-09-01-HiroshimaToyoCarp-at-ChunichiDragons,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-227,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-228,baseball,Baseball/NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,2026-09-01,NPB-2026-09-01-TohokuRakutenGoldenEagle-at-OrixBuffaloes,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-228,ORDER_CONFLICT_TOTAL_ONLY
+P-229,baseball,Baseball/KBO,KT Wiz,Hanwha Eagles,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-229,SCHEDULE_ONLY_PRIOR_FEATURES
+P-230,baseball,Baseball/KBO,NC Dinos,Kia Tigers,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-230,SCHEDULE_ONLY_PRIOR_FEATURES
+P-231,baseball,Baseball/KBO,Doosan Bears,LG Twins,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-231,SCHEDULE_ONLY_PRIOR_FEATURES
+P-232,baseball,Baseball/KBO,Samsung Lions,Lotte Giants,2026-09-01,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-232,SCHEDULE_ONLY_PRIOR_FEATURES
+P-237,cricket,Cricket/Men's T20I,South Africa,Zimbabwe,2026-09-01,1549527,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P238.md#P-237,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-244,baseball,Baseball/MLB,Colorado Rockies,Baltimore Orioles,2026-09-01,MLB-2026-09-01-Orioles-at-Rockies,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_7.md#P-244,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-250,soccer,Soccer/China FA Cup,Yunnan Yukun,Chongqing Tonglianglong,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-250,SCHEDULE_ONLY_PRIOR_FEATURES
+P-251,soccer_ft,Soccer/Coppa Italia,Sassuolo,Frosinone,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-251,SCHEDULE_ONLY_PRIOR_FEATURES
+P-253,soccer,Soccer/Egyptian Premier League,El Gounah,Al Mokawloon Al Arab,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-253,SCHEDULE_ONLY_PRIOR_FEATURES
+P-255,soccer_ft,Soccer/UEFA Women's Champions League Qualifying,Inter Milan,VfL Wolfsburg,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-255,SCHEDULE_ONLY_PRIOR_FEATURES
+P-256,soccer_ft,Soccer/UEFA Women's Champions League Qualifying,Paris Saint-Germain,Eintracht Frankfurt,2026-09-02,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-256,SCHEDULE_ONLY_PRIOR_FEATURES
+P-262,cricket,Cricket/CPL,Antigua and Barbuda Falcons,Trinbago Knight Riders,2026-09-02,1534202,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_8.md#P-262,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-268,baseball,Baseball/KBO,KT Wiz,Hanwha Eagles,2026-09-03,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_9_P268_P271_PENDING.md#P-268,SCHEDULE_ONLY_PRIOR_FEATURES
+P-273,soccer_ft,Soccer/Coppa Italia,Palermo,Mantova,2026-09-03,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_10_P272_P279.md#P-273,SCHEDULE_ONLY_PRIOR_FEATURES
+P-276,american_football,American Football/NCAA FBS,Buffalo Bulls,Albany Great Danes,2026-09-03,NCAAFBS_2026-09-03_albanygreatdanes_buffalobulls,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_10_P272_P279.md#P-276,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-279,basketball,Basketball/Mexico LNBP,Mineros,Abejas,2026-09-03,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_10_P272_P279.md#P-279,SCHEDULE_ONLY_PRIOR_FEATURES
+P-281,baseball,Baseball/CPBL,Fubon Guardians,Rakuten Monkeys,2026-09-04,,prediction logs/PREDICTION_LOG_COMBINED_2.md#P-281,SCHEDULE_ONLY_PRIOR_FEATURES
+P-282,baseball,Baseball/CPBL,Uni-President Lions,TSG Hawks,2026-09-04,,prediction logs/PREDICTION_LOG_COMBINED_2.md#P-282,SCHEDULE_ONLY_PRIOR_FEATURES
+P-283,cricket,Cricket/Men's T20I,South Africa,Namibia,2026-09-04,1549529,prediction logs/PREDICTION_LOG_COMBINED_2.md#P-283,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-294,rugby_league,Rugby League/NRLW,Newcastle Knights (W),Canterbury Bankstown Bulldogs (W),2026-09-05,rlp:120688,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-294,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-296,baseball,Baseball/KBO,SSG Landers,Doosan Bears,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-296,SCHEDULE_ONLY_PRIOR_FEATURES
+P-297,baseball,Baseball/KBO,Lotte Giants,Hanwha Eagles,2026-09-05,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-297,SCHEDULE_ONLY_PRIOR_FEATURES
+P-298,afl,Australian Football/AFLW,Brisbane,Greater Western Sydney,2026-09-05,wiki:AFLW:2026:2026-09-05:Brisbane:Greater Western Sydney,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-298,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-307,cricket,Cricket/Women's T20I,Pakistan,India,2026-09-05,1548899,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-307,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-309,american_football,American Football/NCAA FCS,Wofford Terriers,Gardner–Webb Runnin' Bulldogs,2026-09-05,NCAAFCS_2026-09-05_gardnerwebbrunninbulldogs_woffordterriers,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-309,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-312,baseball,Baseball/MLB,Cleveland Guardians,Detroit Tigers,2026-09-05,MLB-2026-09-05-Tigers-at-Guardians,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-312,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-313,baseball,Baseball/MLB,Cincinnati Reds,Milwaukee Brewers,2026-09-05,MLB-2026-09-05-Brewers-at-Reds,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-313,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-314,baseball,Baseball/MLB,Pittsburgh Pirates,Los Angeles Angels,2026-09-05,MLB-2026-09-05-Angels-at-Pirates,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-314,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-317,baseball,Baseball/KBO,SSG Landers,Doosan Bears,2026-09-06,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P317.md#P-317,SCHEDULE_ONLY_PRIOR_FEATURES
+P-318,soccer,Soccer/Chinese Super League,Henan,Chengdu Rongcheng,2026-09-06,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-318,SCHEDULE_ONLY_PRIOR_FEATURES
+P-319,soccer,Soccer/Chinese Super League,Yunnan Yukun,Liaoning Tieren,2026-09-06,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-319,SCHEDULE_ONLY_PRIOR_FEATURES
+P-320,soccer,Soccer/Chinese Super League,Tianjin Jinmen Tigers,Zhejiang,2026-09-06,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-320,SCHEDULE_ONLY_PRIOR_FEATURES
+P-321,soccer_ft,Soccer/Denmark Superliga,SønderjyskE,Horsens,2026-09-06,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-321,SCHEDULE_ONLY_PRIOR_FEATURES
+P-322,cricket,Cricket/Men's T20I,South Africa,Zimbabwe,2026-09-06,1549530,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-322,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-325,cricket,Cricket/Women's T20I,Bangladesh,Sri Lanka,2026-09-06,1548900,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-325,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-327,soccer,Soccer/Ligue 1,Angers SCO,Stade Rennais FC 1901,2026-09-06,d8f2b19b85442c42,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-327,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-329,soccer,Soccer/Serie A,Bologna FC 1909,US Sassuolo Calcio,2026-09-06,cd1c9544d94f6f50,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-329,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-331,baseball,Baseball/MLB,Cincinnati Reds,Milwaukee Brewers,2026-09-06,MLB-2026-09-06-Brewers-at-Reds,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P332.md#P-331,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-333,cricket,Cricket/Women's T20I,Pakistan,Hong Kong,2026-09-07,1548901,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-333,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-335,baseball,Baseball/MLB,San Diego Padres,Washington Nationals,2026-09-07,MLB-2026-09-07-Nationals-at-Padres,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-335,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-336,soccer_ft,Soccer/Venezuela Primera Division,Carabobo FC,Estudiantes de Mérida,2026-09-07,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-336,SCHEDULE_ONLY_PRIOR_FEATURES
+P-337,soccer,Soccer/Argentina Liga Profesional,Barracas Central,Argentinos Juniors,2026-09-07,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-337,SCHEDULE_ONLY_PRIOR_FEATURES
+P-339,baseball,Baseball/KBO,Hanwha Eagles,Doosan Bears,2026-09-08,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-339,SCHEDULE_ONLY_PRIOR_FEATURES
+P-340,soccer_ft,Soccer/K League 1,Incheon United,Bucheon FC 1995,2026-09-08,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-340,SCHEDULE_ONLY_PRIOR_FEATURES
+P-341,soccer_ft,Soccer/Uganda Premier League,BUL,Ntugasaze FC,2026-09-08,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-341,SCHEDULE_ONLY_PRIOR_FEATURES
+P-342,soccer_ft,Soccer/Slovakia Slovnaft Cup,MŠK Novohrad Lučenec,KFC Komárno,2026-09-08,,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-342,SCHEDULE_ONLY_PRIOR_FEATURES
+P-343,cricket,Cricket/Women's T20I,Bangladesh,United Arab Emirates,2026-09-08,1548902,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P344_RETROSPECTIVE_UPDATED.md#P-343,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-345,soccer,Soccer/UEFA Champions League,Club Brugge,Aston Villa,2026-09-08,ad604539e1d5e9dd,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P357_RETROSPECTIVE_SETTLED_2026-09-10.md#P-345,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-346,soccer,Soccer/UEFA Champions League,AEK Athens,LASK,2026-09-08,991975238a342a92,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P357_RETROSPECTIVE_SETTLED_2026-09-10.md#P-346,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-347,baseball,Baseball/MLB,Seattle Mariners,Texas Rangers,2026-09-08,MLB-2026-09-08-Rangers-at-Mariners,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P357_RETROSPECTIVE_SETTLED_2026-09-10.md#P-347,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-348,baseball,Baseball/MLB,Athletics,Toronto Blue Jays,2026-09-08,MLB-2026-09-08-BlueJays-at-Athletics,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P357_RETROSPECTIVE_SETTLED_2026-09-10.md#P-348,REVIEWED_DATE_PARTICIPANTS_OBSERVATION
+P-349,baseball,Baseball/MLB,San Francisco Giants,St. Louis Cardinals,2026-09-08,MLB-2026-09-08-Cardinals-at-Giants,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_RUNNING_LOG_P357_RETROSPECTIVE_SETTLED_2026-09-10.md#P-349,REVIEWED_DATE_PARTICIPANTS_OBSERVATION

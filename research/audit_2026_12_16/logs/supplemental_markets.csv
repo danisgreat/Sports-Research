@@ -1,0 +1,85 @@
+fixture_id,market_id,outcome_id,label,side,market_type,participant_as_requested,original_outcome_text,line,period,units,model_variant,probability,probability_reported_percent,precision_provenance,push_probability,is_highest_ranked_individual,forecast_timing,forecast_source,note,recomputed_grade,forecast_scoring_eligible
+ESPN:401920764,ESPN:401920764:L1,ESPN:401920764:L1:A,L1,A,spread,College of Charleston,Charleston -1.5,-1.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401920764,ESPN:401920764:L1,ESPN:401920764:L1:B,L1,B,spread,Belmont,Belmont +1.5,1.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401920764,ESPN:401920764:L2,ESPN:401920764:L2:O,L2,O,total,Combined,Over 152.5,152.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401920764,ESPN:401920764:L2,ESPN:401920764:L2:U,L2,U,total,Combined,Under 152.5,152.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910108,ESPN:401910108:L1,ESPN:401910108:L1:A,L1,A,spread,Miami Heat,Heat -8.5,-8.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910108,ESPN:401910108:L1,ESPN:401910108:L1:B,L1,B,spread,Chicago Bulls,Bulls +8.5,8.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910108,ESPN:401910108:L2,ESPN:401910108:L2:O,L2,O,total,Combined,Over 233.5,233.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910108,ESPN:401910108:L2,ESPN:401910108:L2:U,L2,U,total,Combined,Under 233.5,233.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910110,ESPN:401910110:L1,ESPN:401910110:L1:A,L1,A,spread,Golden State Warriors,Warriors -1.5,-1.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910110,ESPN:401910110:L1,ESPN:401910110:L1:B,L1,B,spread,Memphis Grizzlies,Grizzlies +1.5,1.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910110,ESPN:401910110:L2,ESPN:401910110:L2:O,L2,O,total,Combined,Over 224.5,224.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910110,ESPN:401910110:L2,ESPN:401910110:L2:U,L2,U,total,Combined,Under 224.5,224.5,full_game,points,primary,,,,,,,,,LOSS,False
+NHL:2026020534,NHL:2026020534:L1,NHL:2026020534:L1:A,L1,A,spread,Utah Mammoth,Mammoth +1.5,1.5,full_game,goals,primary,,,,,,,,,WIN,False
+NHL:2026020534,NHL:2026020534:L1,NHL:2026020534:L1:B,L1,B,spread,Colorado Avalanche,Avalanche -0.5/ML,-0.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020534,NHL:2026020534:L2,NHL:2026020534:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020534,NHL:2026020534:L2,NHL:2026020534:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,,,,,,,,,WIN,False
+ESPN:401921737,ESPN:401921737:L1,ESPN:401921737:L1:A,L1,A,spread,Arizona State,Arizona -1.5,-1.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401921737,ESPN:401921737:L1,ESPN:401921737:L1:B,L1,B,spread,Oregon State,Oregon +1.5,1.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401921737,ESPN:401921737:L2,ESPN:401921737:L2:O,L2,O,total,Combined,Over 156.5,156.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401921737,ESPN:401921737:L2,ESPN:401921737:L2:U,L2,U,total,Combined,Under 156.5,156.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401921730,ESPN:401921730:L1,ESPN:401921730:L1:A,L1,A,spread,Northern Colorado,Northern Colarado +21.5,21.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401921730,ESPN:401921730:L1,ESPN:401921730:L1:B,L1,B,spread,Stanford,Stanford -21.5,-21.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401921730,ESPN:401921730:L2,ESPN:401921730:L2:O,L2,O,total,Combined,Over 144.5,144.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401921730,ESPN:401921730:L2,ESPN:401921730:L2:U,L2,U,total,Combined,Under 144.5,144.5,full_game,points,primary,,,,,,,,,LOSS,False
+SPORTYBELL:3879999,SPORTYBELL:3879999:L1,SPORTYBELL:3879999:L1:A,L1,A,spread,Hefei Kuangfeng,Kuangfeng -7.5,-7.5,full_game,points,primary,,,,,,,,,LOSS,False
+SPORTYBELL:3879999,SPORTYBELL:3879999:L1,SPORTYBELL:3879999:L1:B,L1,B,spread,Jiangsu Yannan Suke,Suke +7.5,7.5,full_game,points,primary,,,,,,,,,WIN,False
+SPORTYBELL:3879999,SPORTYBELL:3879999:L2,SPORTYBELL:3879999:L2:O,L2,O,total,Combined,Over 182.5,182.5,full_game,points,primary,,,,,,,,,WIN,False
+SPORTYBELL:3879999,SPORTYBELL:3879999:L2,SPORTYBELL:3879999:L2:U,L2,U,total,Combined,Under 182.5,182.5,full_game,points,primary,,,,,,,,,LOSS,False
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1:A,L1,A,spread,Alice Tubello,Tubello Handicap Games Spread: +3.5,3.5,full_match,games,primary,,,,,,,,,,False
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1:B,L1,B,spread,Jil Teichmann,Teichmann Handicap Games Spread: -3.5,-3.5,full_match,games,primary,,,,,,,,,,False
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2:O,L2,O,total,Combined,Over 20.5 games,20.5,full_match,games,primary,,,,,,,,,,False
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2:U,L2,U,total,Combined,Under 20.5 games,20.5,full_match,games,primary,,,,,,,,,,False
+NHL:2026020541,NHL:2026020541:L1,NHL:2026020541:L1:A,L1,A,spread,Carolina Hurricanes,Hurricanes -1.5,-1.5,full_game,goals,primary,0.5179,51.79,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020541,NHL:2026020541:L1,NHL:2026020541:L1:B,L1,B,spread,Columbus Blue Jackets,Jackets +1.5,1.5,full_game,goals,primary,0.48210000000000003,48.21,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020541,NHL:2026020541:L2,NHL:2026020541:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,0.4707,47.07,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020541,NHL:2026020541:L2,NHL:2026020541:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,0.5293,52.93,reported_percent_2dp,,true,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020537,NHL:2026020537:L1,NHL:2026020537:L1:A,L1,A,spread,Calgary Flames,Flames +0.5,0.5,full_game,goals,primary,0.3732,37.32,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020537,NHL:2026020537:L1,NHL:2026020537:L1:B,L1,B,spread,Buffalo Sabres,Sabres -0.5/ML,-0.5,full_game,goals,primary,0.6268,62.68,reported_percent_2dp,,true,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020537,NHL:2026020537:L2,NHL:2026020537:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,0.4935,49.35,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020537,NHL:2026020537:L2,NHL:2026020537:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,0.5065,50.65,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020536,NHL:2026020536:L1,NHL:2026020536:L1:A,L1,A,moneyline,Florida Panthers,Panthers -0.5/ML,-0.5,full_game,goals,primary,0.5015,50.15,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020536,NHL:2026020536:L1,NHL:2026020536:L1:B,L1,B,moneyline,Boston Bruins,Bruins -0.5/ML,-0.5,full_game,goals,primary,0.4985,49.85,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020536,NHL:2026020536:L2,NHL:2026020536:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,0.5017,50.17,reported_percent_2dp,,true,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020536,NHL:2026020536:L2,NHL:2026020536:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,0.49829999999999997,49.83,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+NHL:2026020540,NHL:2026020540:L1,NHL:2026020540:L1:A,L1,A,moneyline,Tampa Bay Lightning,Lightning -0.5/ML,-0.5,full_game,goals,primary,0.5401180887841415,54.01,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,LOSS,False
+NHL:2026020540,NHL:2026020540:L1,NHL:2026020540:L1:B,L1,B,moneyline,Pittsburgh Penguins,Penguins -0.5/ML,-0.5,full_game,goals,primary,0.4598819112158586,45.99,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,WIN,False
+NHL:2026020540,NHL:2026020540:L2,NHL:2026020540:L2:O,L2,O,total,Combined,Over 5.5,5.5,full_game,goals,primary,0.6148297422131773,61.48,raw_model_tool_output,0,true,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,WIN,False
+NHL:2026020540,NHL:2026020540:L2,NHL:2026020540:L2:U,L2,U,total,Combined,Under 5.5,5.5,full_game,goals,primary,0.3851702577868227,38.52,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,LOSS,False
+ESPN:401912713,ESPN:401912713:L1,ESPN:401912713:L1:A,L1,A,spread,North Carolina,North Carolina +1.5,1.5,full_game,points,primary,0.5735,57.35,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+ESPN:401912713,ESPN:401912713:L1,ESPN:401912713:L1:B,L1,B,spread,NC State,NC State -1.5,-1.5,full_game,points,primary,0.4265,42.65,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,LOSS,False
+ESPN:401912713,ESPN:401912713:L2,ESPN:401912713:L2:O,L2,O,total,Combined,Over 150.5,150.5,full_game,points,primary,0.6122,61.22,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+ESPN:401912713,ESPN:401912713:L2,ESPN:401912713:L2:U,L2,U,total,Combined,Under 150.5,150.5,full_game,points,primary,,,,,,,,,LOSS,False
+AHL:1029508,AHL:1029508:L1,AHL:1029508:L1:A,L1,A,moneyline,Laval Rocket,Rocket -0.5/ML,-0.5,full_game,goals,primary,,,,,,,,,WIN,False
+AHL:1029508,AHL:1029508:L1,AHL:1029508:L1:B,L1,B,moneyline,Toronto Marlies,Marlies -0.5/ML,-0.5,full_game,goals,primary,,,,,,,,,LOSS,False
+AHL:1029508,AHL:1029508:L2,AHL:1029508:L2:O,L2,O,total,Combined,Over 5.5,5.5,full_game,goals,primary,,,,,,,,,LOSS,False
+AHL:1029508,AHL:1029508:L2,AHL:1029508:L2:U,L2,U,total,Combined,Under 5.5,5.5,full_game,goals,primary,,,,,,,,,WIN,False
+NHL:2026020539,NHL:2026020539:L1,NHL:2026020539:L1:A,L1,A,spread,New York Rangers,Rangers +1.5,1.5,full_game,goals,primary,,,,,,,,,WIN,False
+NHL:2026020539,NHL:2026020539:L1,NHL:2026020539:L1:B,L1,B,spread,New Jersey Devils,Devils -1.5,-1.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020539,NHL:2026020539:L2,NHL:2026020539:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020539,NHL:2026020539:L2,NHL:2026020539:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,,,,,,,,,WIN,False
+NHL:2026020538,NHL:2026020538:L1,NHL:2026020538:L1:A,L1,A,moneyline,Los Angeles Kings,Kings -0.5/ML,-0.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020538,NHL:2026020538:L1,NHL:2026020538:L1:B,L1,B,moneyline,Detroit Red Wings,Red Wings -0.5/ML,-0.5,full_game,goals,primary,0.5246,52.46,reported_percent_2dp,,,reported_pre_match_not_formally_registered,Earlier conversation summary; raw receipt unavailable,,WIN,False
+NHL:2026020538,NHL:2026020538:L2,NHL:2026020538:L2:O,L2,O,total,Combined,Over 6.5,6.5,full_game,goals,primary,,,,,,,,,LOSS,False
+NHL:2026020538,NHL:2026020538:L2,NHL:2026020538:L2:U,L2,U,total,Combined,Under 6.5,6.5,full_game,goals,primary,,,,,,,,,WIN,False
+ESPN:401917943,ESPN:401917943:L1,ESPN:401917943:L1:A,L1,A,spread,East Texas A&M,East Texas A&M +12.5,12.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401917943,ESPN:401917943:L1,ESPN:401917943:L1:B,L1,B,spread,Central Arkansas,Central Arkansas -12.5,-12.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401917943,ESPN:401917943:L2,ESPN:401917943:L2:O,L2,O,total,Combined,Over 143.5,143.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401917943,ESPN:401917943:L2,ESPN:401917943:L2:U,L2,U,total,Combined,Under 143.5,143.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910115,ESPN:401910115:L1,ESPN:401910115:L1:A,L1,A,spread,San Antonio Spurs,Spurs -3.5,-3.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910115,ESPN:401910115:L1,ESPN:401910115:L1:B,L1,B,spread,Cleveland Cavaliers,Cavaliers +3.5,3.5,full_game,points,primary,,,,,,,,,LOSS,False
+ESPN:401910115,ESPN:401910115:L2,ESPN:401910115:L2:O,L2,O,total,Combined,Over 223.5,223.5,full_game,points,primary,,,,,,,,,WIN,False
+ESPN:401910115,ESPN:401910115:L2,ESPN:401910115:L2:U,L2,U,total,Combined,Under 223.5,223.5,full_game,points,primary,,,,,,,,,LOSS,False
+NHL:2026020546,NHL:2026020546:L1,NHL:2026020546:L1:A,L1,A,moneyline,Washington Capitals,Capitals -0.5/ML,-0.5,full_game,goals,primary,0.43718956755568966,43.72,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,WIN,False
+NHL:2026020546,NHL:2026020546:L1,NHL:2026020546:L1:B,L1,B,moneyline,Dallas Stars,Stars -0.5/ML,-0.5,full_game,goals,primary,0.5628104324443104,56.28,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,LOSS,False
+NHL:2026020546,NHL:2026020546:L2,NHL:2026020546:L2:O,L2,O,total,Combined,Over 5.5,5.5,full_game,goals,primary,0.6260403480584084,62.6,raw_model_tool_output,0,true,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,LOSS,False
+NHL:2026020546,NHL:2026020546:L2,NHL:2026020546:L2:U,L2,U,total,Combined,Under 5.5,5.5,full_game,goals,primary,0.37395965194159175,37.4,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Historical diagnostic output in prior turn,,WIN,False
+CA:40721,CA:40721:L1,CA:40721:L1:O,L1,O,innings_total,Adelaide Strikers,Over 166.5 runs,166.5,first_innings_end_20,runs,primary,0.4559257813183635,45.59,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Refreshed added-input batting first T20 model output,,WIN,False
+CA:40721,CA:40721:L1,CA:40721:L1:U,L1,U,innings_total,Adelaide Strikers,Under 166.5 runs,166.5,first_innings_end_20,runs,primary,0.5440742186816365,54.41,raw_model_tool_output,0,true,reported_pre_match_not_formally_registered,Refreshed added-input batting first T20 model output,,LOSS,False
+CA:40721,CA:40721:L2,CA:40721:L2:O,L2,O,innings_total,Adelaide Strikers,Over 47.5 runs,47.5,first_innings_end_6,runs,primary,0.46376132846841944,46.38,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Refreshed added-input batting first T20 model output,,WIN,False
+CA:40721,CA:40721:L2,CA:40721:L2:U,L2,U,innings_total,Adelaide Strikers,Under 47.5 runs,47.5,first_innings_end_6,runs,primary,0.5362386715315806,53.62,raw_model_tool_output,0,false,reported_pre_match_not_formally_registered,Refreshed added-input batting first T20 model output,,LOSS,False
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1:O,L1,O,innings_total,Strikers,Over 362.5 runs,362.5,first_innings_end_50,runs,primary,,,,,,,,,,False
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1:U,L1,U,innings_total,Strikers,Under 362.5 runs,362.5,first_innings_end_50,runs,primary,,,,,,,,,,False
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2:O,L2,O,innings_total,Strikers,Over 32.5 runs,32.5,first_innings_end_5,runs,primary,,,,,,,,,,False
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2:U,L2,U,innings_total,Strikers,Under 32.5 runs,32.5,first_innings_end_5,runs,primary,,,,,,,,,,False

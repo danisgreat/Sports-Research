@@ -1,0 +1,45 @@
+n|md|lane|a|b|ref|line|basis
+3|0729|soccer|FC København|Polissya Zhytomyr|combined|615|QUALIFIER_SPORT_PRIOR
+23|0806|soccer|Benfica|Heart of Midlothian|combined|4861|QUALIFIER_SPORT_PRIOR
+31|0809|soccer|Manchester City|Atletico Madrid|combined|6625|LIVE_SCHEDULE_ONLY
+46|0815|soccer|Chelsea|Real Sociedad|combined|9549|CLUB_FRIENDLY
+47|0815|soccer|Bayern Munich|RB Leipzig|combined|9637|TELEKOM_CUP_FRIENDLY
+51|0816|soccer|FC Basel|FC Barcelona|combined|10090|CLUB_FRIENDLY
+70|0825|soccer|Central Ballester Reserves|El Porvenir Reserves|combined|12670|UNVERIFIED_START_STATE
+71|0825|tennis|Alejandro Juan Mano|Alejandro Turriziani Alvarez|combined|12758|UNSUPPORTED_GROUP
+72|0825|tennis|Jelle Sels|Stijn Paardekooper|combined|12854|UNSUPPORTED_GROUP
+74|0825|soccer|Maccabi Herzliya U19|Hapoel Rishon LeZion U19|combined|13031|YOUTH_SPORT_PRIOR
+77|0825|tennis|Vincent Weaver|Aryan Jit Singh|combined|13323|UNSUPPORTED_GROUP
+85|0825|basketball|Lobos Plateados|Fuerza Regia|combined|14642|LIVE_BETWEEN_P084_P086
+98|0826|soccer|Vietnam|Thailand|combined|16717|SCHEDULE_ONLY
+110|0826|tennis|Kei Nishikori|Michael Antonius|combined|18415|ATP_QUALIFYING_BEST_OF_THREE
+117|0827|soccer|ISI Dangkor Senchey FC|Life FC Sihanoukville|combined|19359|SCHEDULE_ONLY
+119|0827|tennis|Noah Karma|Alessandro Hunziker|combined|19587|UNSUPPORTED_GROUP
+123|0827|soccer_ft|BuxDU|Metallurg Bekabad|combined|20008|KICKOFF_TIME_DISPUTED
+124|0828|tennis|Chase Ferguson|Fumin Jiang|combined|20649|UNSUPPORTED_GROUP
+133|0828|tennis|Arthur Géa|Nishesh Basavareddy|combined|26299|ATP_QUALIFYING_BEST_OF_THREE
+136|0828|tennis|James Duckworth|Arthur Fery|combined|28386|ATP_HARD_SCHEDULE_ONLY
+139|0828|american_football|Miami Dolphins|Atlanta Falcons|combined|33290|PRESEASON_SPORT_PRIOR
+143|0828|american_football|New York Jets|New York Giants|combined|35925|PRESEASON_SPORT_PRIOR
+144|0828|american_football|Jacksonville Jaguars|Tampa Bay Buccaneers|combined|36523|PRESEASON_SPORT_PRIOR
+147|0828|soccer|Gotham FC|Portland Thorns|combined|38847|SCHEDULE_ONLY
+154|0828|american_football|Denver Broncos|Minnesota Vikings|combined|43118|PRESEASON_SPORT_PRIOR
+161|0828|baseball|Toros de Tijuana|Sultanes de Monterrey|combined|47482|SCHEDULE_ONLY
+162|0829|tennis|Rigele Te|Chase Ferguson|combined|47857|UNSUPPORTED_GROUP
+176|0829|soccer|Amiens SC|FC Versailles|combined|52448|SCHEDULE_ONLY
+177|0829|soccer|SC Aubagne Air Bel|Bourg-en-Bresse Péronnas|combined|52730|SCHEDULE_ONLY
+178|0829|soccer|AS Cannes|Le Puy-en-Velay|combined|53026|SCHEDULE_ONLY
+179|0829|soccer|Thionville Lusitanos|Paris 13 Atletico|combined|53374|SCHEDULE_ONLY
+188|0829|baseball|New York Yankees|Boston Red Sox|combined|56765|DOUBLEHEADER_GAME_TWO
+192|0830|baseball|Kia Tigers|SSG Landers|combined|57606|HOLD_POSTPONED
+195|0830|soccer|KAA Gent|Club Brugge KV|combined|58035|BELGIAN_PRO_LEAGUE_ALIAS
+225|0901|tennis|Chun-Hsin Tseng|Tianhui Zhang|P238|2608|SCHEDULE_BETWEEN_P224_P226
+233|0901|soccer|Beijing Guoan|Lanzhou Longyuan Athletic|P238|4504|SCHEDULE_ONLY
+234|0901|soccer|Dalian Yingbo|Shanghai Shenhua|P238|4845|SCHEDULE_ONLY
+235|0901|soccer|Shandong Taishan|Shanghai Port|P238|5135|SCHEDULE_ONLY
+249|0902|baseball|KT Wiz|Hanwha Eagles|LOG_8|643|HOLD_LIVE_ADMIN
+265|0902|soccer_ft|Toluca|León|LOG_8|5531|LEAGUES_CUP_SEMIFINAL
+269|0903|baseball|NC Dinos|Kia Tigers|LOG_9_P268_P271_PENDING|1258|HOLD_CANCELLED
+290|0904|soccer|FC Juárez|CF Pachuca|combined2|5164|SCHEDULE_ONLY
+304|0905|soccer|Slavia Praha|Zbrojovka Brno|LOG_11_P294_P305|32|MINI_INDEX_CUTOFF
+316|0906|baseball|SSG Landers|Doosan Bears|P317|5571|HOLD_SUPERSEDED

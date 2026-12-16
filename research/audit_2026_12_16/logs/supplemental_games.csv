@@ -1,0 +1,127 @@
+sequence,fixture_id,sport,competition,team_1,team_2,user_estimated_start_aedt,verified_scheduled_start_aedt,verified_actual_start_aedt,venue,home_team,away_team,original_request,original_market_lines,settlement_definition,match_identity_status,forecast_coverage,formal_registration_status,decision,research_status,notes,result_status,selected_joint_id,source_conversation,score_1,score_2,source_quality,score_check,selected_legs_correct,training_eligible,forecast_scoring_eligible
+1,ESPN:401920764,Basketball,NCAAB,College of Charleston,Belmont,2026-12-15T11:30:00+11:00,2026-12-15T11:30:00+11:00,,Curb Event Center Arena,Belmont,College of Charleston,"Upcoming Basketball Game: Coll of Charleston vs Belmont, NCAAB,
+Estimated Game Time Start: 15 December 2026, 11:30 AM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Charleston -1.5
+Belmont +1.5
+Combined Total Points: Over/Under 152.5 Points","[""Charleston -1.5"",""Belmont +1.5"",""Combined Total Points: Over/Under 152.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,,FINAL,,Sports Latest — current conversation,74,81,independent_scoreboard,SCORE_MATCH,,False,False
+2,ESPN:401910108,Basketball,NBA,Miami Heat,Chicago Bulls,2026-12-15T12:10:00+11:00,2026-12-15T12:00:00+11:00,,United Center,Chicago Bulls,Miami Heat,"Upcoming Basketball Game: MIA Heat @ CHI Bulls, NBA,
+Estimated Game Time Start: 15 December 2026, 12:10 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Heat -8.5
+Bulls +8.5
+Combined Total Points: Over/Under 233.5 Points","[""Heat -8.5"",""Bulls +8.5"",""Combined Total Points: Over/Under 233.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,,FINAL,,Sports Latest — current conversation,125,120,independent_scoreboard,SCORE_MATCH,,False,False
+3,ESPN:401910110,Basketball,NBA,Golden State Warriors,Memphis Grizzlies,2026-12-15T12:10:00+11:00,2026-12-15T12:00:00+11:00,,FedExForum,Memphis Grizzlies,Golden State Warriors,"Upcoming Basketball Game: GS Warriors @ MEM Grizzlies, NBA,
+Estimated Game Time Start: 15 December 2026, 12:10 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Warriors -1.5
+Grizzlies +1.5
+Combined Total Points: Over/Under 224.5 Points","[""Warriors -1.5"",""Grizzlies +1.5"",""Combined Total Points: Over/Under 224.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,,FINAL,,Sports Latest — current conversation,129,135,independent_scoreboard,SCORE_MATCH,,False,False
+4,NHL:2026020534,Ice Hockey,NHL,Utah Mammoth,Colorado Avalanche,2026-12-15T13:07:00+11:00,2026-12-15T13:00:00+11:00,,Ball Arena,Colorado Avalanche,Utah Mammoth,"Upcoming Ice Hockey Game: UTA Mammoth @ COL Avalanche, NHL,
+Estimated Game Time Start: 15 December 2026, 1:07 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Mammoth +1.5
+Avalanche -0.5/ML
+Combined Total Goals: Over/Under 6.5 goals","[""Mammoth +1.5"",""Avalanche -0.5/ML"",""Combined Total Goals: Over/Under 6.5 goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,Asymmetric handicap/ML sides overlap and are not complements; preserve separately.,FINAL,,Sports Latest — current conversation,3,2,official_league,SCORE_MATCH,,False,False
+5,ESPN:401921737,Basketball,NCAAB,Arizona State,Oregon State,2026-12-15T14:00:00+11:00,2026-12-15T14:00:00+11:00,,Gill Coliseum,Oregon State,Arizona State,"Upcoming Basketball Game: Arizona State vs Oregon State, NCAAB,
+Estimated Game Time Start: 15 December 2026, 2:00 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Arizona -1.5
+Oregon +1.5
+Combined Total Points: Over/Under 156.5 Points","[""Arizona -1.5"",""Oregon +1.5"",""Combined Total Points: Over/Under 156.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,Team shorthands mapped to explicit matchup; not Arizona Wildcats or Oregon Ducks.,FINAL,,Sports Latest — current conversation,81,83,independent_scoreboard,SCORE_MATCH,,False,False
+6,ESPN:401921730,Basketball,NCAAB,Northern Colorado,Stanford,2026-12-15T14:00:00+11:00,2026-12-15T14:00:00+11:00,,Maples Pavilion,Stanford,Northern Colorado,"Upcoming Basketball Game: Northern Colarado vs Stanford, NCAAB,
+Estimated Game Time Start: 15 December 2026, 2:00 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Stanford -21.5
+Northern Colarado +21.5
+Combined Total Points: Over/Under 144.5 Points","[""Stanford -21.5"",""Northern Colarado +21.5"",""Combined Total Points: Over/Under 144.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,missing_original_output,UNKNOWN,,,,FINAL,,Sports Latest — current conversation,80,92,independent_scoreboard,SCORE_MATCH,,False,False
+7,SPORTYBELL:3879999,Basketball,China NBL,Hefei Kuangfeng,Jiangsu Yannan Suke,2026-12-15T22:35:00+11:00,2026-12-15T22:30:00+11:00,,,Hefei Kuangfeng,Jiangsu Yannan Suke,"Upcoming Basketball Game: Hefel Kuangfeng vs Jiansu Yannan Suke, China NBL,
+Estimated Game Time Start: 15 December 2026, 10:35 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Kuangfeng -7.5
+Suke +7.5
+Combined Total: Over/Under 182.5 Points","[""Kuangfeng -7.5"",""Suke +7.5"",""Combined Total: Over/Under 182.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED_SECONDARY,missing_original_output,UNKNOWN,,,Name mapped from user spelling; alternate display Chongqing Suke/Suke Lions. Final corroborated by independent providers; league-official result unavailable.,FINAL,,Sports Latest — current conversation,95,90,corroborated_secondary,SOURCE_ARCHIVE_ONLY,,False,False
+8,REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,Tennis,WTA Limoges,Alice Tubello,Jil Teichmann,2026-11-16T00:00:00+11:00,,,,,,"Upcoming Tennis Match: Alice Tubello vs Jil Teichmann, WTA Limoges,
+Estimated Game Time Start: 16 November 2026, 12:00 AM AEDT (can be delayed so continue the process as normal)
+
+Tubello Handicap Games Spread: +3.5
+Teichmann Handicap Games Spread: -3.5
+Combined Total: Over/Under 20.5 Games","[""Tubello Handicap Games Spread: +3.5"",""Teichmann Handicap Games Spread: -3.5"",""Combined Total: Over/Under 20.5 Games""]",Full match games handicap and games total; retirement/void terms unverified.,DATE_CONFLICT,missing_original_output,UNKNOWN,,,Original November 16 00:00 AEDT vs matching players in Limoges on 15 Dec 2026 local. No confirmation of typo. Candidate outcome only; not settled.,IDENTITY_UNRESOLVED,,Sports Latest — current conversation,,,candidate_only,SOURCE_ARCHIVE_ONLY,,False,False
+9,NHL:2026020541,Ice Hockey,NHL,Carolina Hurricanes,Columbus Blue Jackets,2026-12-16T10:07:00+11:00,2026-12-16T11:00:00+11:00,,Nationwide Arena,Columbus Blue Jackets,Carolina Hurricanes,"Upcoming Ice Hockey Game: CAR hurricans @ CLB Blue Jackets, NHL,
+Estimated Game Time Start: 16 December 2026, 10:07 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Hurricanes -1.5
+Jackets +1.5
+Combined Total: Over/Under 6.5 Goals","[""Hurricanes -1.5"",""Jackets +1.5"",""Combined Total: Over/Under 6.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020541:primary:L1A+L2U,Sports Latest — current conversation,8,2,official_league,SCORE_MATCH,1,False,False
+10,NHL:2026020537,Ice Hockey,NHL,Calgary Flames,Buffalo Sabres,2026-12-16T10:07:00+11:00,2026-12-16T11:00:00+11:00,,KeyBank Center,Buffalo Sabres,Calgary Flames,"Upcoming Ice Hockey Game: CGY Flames @ BUF Sabres, NHL,
+Estimated Game Time Start: 16 December 2026, 10:07 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Sabres -0.5/ML
+Flames +0.5
+Combined Total: Over/Under 6.5 Goals","[""Sabres -0.5/ML"",""Flames +0.5"",""Combined Total: Over/Under 6.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020537:primary:L1B+L2U,Sports Latest — current conversation,3,4,official_league,SCORE_MATCH,1,False,False
+11,NHL:2026020536,Ice Hockey,NHL,Florida Panthers,Boston Bruins,2026-12-16T10:07:00+11:00,2026-12-16T11:00:00+11:00,,TD Garden,Boston Bruins,Florida Panthers,"Upcoming Ice Hockey Game: FLA Panthers @ BOIS Bruins, NHL,
+Estimated Game Time Start: 16 December 2026, 10:07 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Panthers -0.5/ML
+Bruins -0.5/ML
+Combined Total: Over/Under 6.5 Goals","[""Panthers -0.5/ML"",""Bruins -0.5/ML"",""Combined Total: Over/Under 6.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020536:primary:L1B+L2O,Sports Latest — current conversation,3,4,official_league,SCORE_MATCH,2,False,False
+12,NHL:2026020540,Ice Hockey,NHL,Tampa Bay Lightning,Pittsburgh Penguins,2026-12-16T10:07:00+11:00,2026-12-16T11:00:00+11:00,,PPG Paints Arena,Pittsburgh Penguins,Tampa Bay Lightning,"Upcoming Ice Hockey Game: TB Lightning @ PIT Penguins, NHL,
+Estimated Game Time Start: 16 December 2026, 10:07 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Lightning -0.5/ML
+Penguins -0.5/ML
+Combined Total: Over/Under 5.5 Goals","[""Lightning -0.5/ML"",""Penguins -0.5/ML"",""Combined Total: Over/Under 5.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,full_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020540:primary:L1A+L2O,Sports Latest — current conversation,2,6,official_league,SCORE_MATCH,1,False,False
+13,ESPN:401912713,Basketball,NCAAB,North Carolina,NC State,2026-12-16T10:00:00+11:00,2026-12-16T11:00:00+11:00,,First Horizon Coliseum,NC State,North Carolina,"Upcoming Basketball Game: North Carolina vs NC State, NCAAB,
+Estimated Game Time Start: 16 December 2026, 10:00 AM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+North Carolina +1.5
+NC State -1.5
+Combined Total: Over/Under 150.5 Points","[""North Carolina +1.5"",""NC State -1.5"",""Combined Total: Over/Under 150.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY, ESPN lists neutral site; home and away are designated only.,FINAL,ESPN:401912713:primary:L1A+L2O,Sports Latest — current conversation,86,84,independent_scoreboard,SCORE_MATCH,2,False,False
+14,AHL:1029508,Ice Hockey,AHL,Laval Rocket,Toronto Marlies,2026-12-16T10:00:00+11:00,2026-12-16T11:00:00+11:00,2026-12-16T11:08:00+11:00,Coca-Cola Coliseum,Toronto Marlies,Laval Rocket,"Upcoming Ice Hockey Game: LAV Rocket vs TOR Marlies, AHL,
+Estimated Game Time Start: 16 December 2026, 10:00 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Rocket -0.5/ML
+Marlies -0.5/ML
+Combined Total: Over/Under 5.5 Goals","[""Rocket -0.5/ML"",""Marlies -0.5/ML"",""Combined Total: Over/Under 5.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,unsupported,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,,Sports Latest — current conversation,4,1,official_league,SOURCE_ARCHIVE_ONLY,,False,False
+15,NHL:2026020539,Ice Hockey,NHL,New York Rangers,New Jersey Devils,2026-12-16T11:07:00+11:00,2026-12-16T11:00:00+11:00,,Prudential Center,New Jersey Devils,New York Rangers,"Upcoming Ice Hockey Game: NY Rangers @ NJ Devils, NHL,
+Estimated Game Time Start: 16 December 2026, 11:07 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Rangers +1.5
+Devils -1.5
+Combined Total: Over/Under 6.5 Goals","[""Rangers +1.5"",""Devils -1.5"",""Combined Total: Over/Under 6.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020539:primary:L1A+L2O,Sports Latest — current conversation,3,2,official_league,SCORE_MATCH,1,False,False
+16,NHL:2026020538,Ice Hockey,NHL,Los Angeles Kings,Detroit Red Wings,2026-12-16T11:37:00+11:00,2026-12-16T11:30:00+11:00,,Little Caesars Arena,Detroit Red Wings,Los Angeles Kings,"Upcoming Ice Hockey Game: LA Kings @ DET Red Wings, NHL,
+Estimated Game Time Start: 16 December 2026, 11:37 AM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Kings -0.5/ML
+Red Wings -0.5/ML
+Combined Total: Over/Under 6.5 Goals","[""Kings -0.5/ML"",""Red Wings -0.5/ML"",""Combined Total: Over/Under 6.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020538:primary:L1B+L2U,Sports Latest — current conversation,0,3,official_league,SCORE_MATCH,2,False,False
+17,ESPN:401917943,Basketball,NCAAB,East Texas A&M,Central Arkansas,2026-12-16T11:30:00+11:00,2026-12-16T11:30:00+11:00,,Farris Center,Central Arkansas,East Texas A&M,"Upcoming Basketball Game: East Texas A&M vs Central Arkansas, NCAAB,
+Estimated Game Time Start: 16 December 2026, 11:30 AM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+East Texas A&M +12.5
+Central Arkansas -12.5
+Combined Total: Over/Under 143.5 Points","[""East Texas A&M +12.5"",""Central Arkansas -12.5"",""Combined Total: Over/Under 143.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,ESPN:401917943:primary:L1A+L2O,Sports Latest — current conversation,87,93,independent_scoreboard,SCORE_MATCH,2,False,False
+18,ESPN:401910115,Basketball,NBA,San Antonio Spurs,Cleveland Cavaliers,2026-12-16T12:10:00+11:00,2026-12-16T12:00:00+11:00,,Rocket Arena,Cleveland Cavaliers,San Antonio Spurs,"Upcoming Basketball Game: SA Spurs @ CLE Cavaliers, NBA,
+Estimated Game Time Start: 16 December 2026, 12:10 PM AEDT (can be delayed so continue the process as normal)
+(Including OT)
+Spurs -3.5
+Cavaliers +3.5
+Combined Total: Over/Under 223.5 Points","[""Spurs -3.5"",""Cavaliers +3.5"",""Combined Total: Over/Under 223.5 Points""]",Full game including overtime; bookmaker-specific rules unverified,VERIFIED,partial_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,ESPN:401910115:primary:L1A+L2O,Sports Latest — current conversation,117,113,independent_scoreboard,SCORE_MATCH,2,False,False
+19,NHL:2026020546,Ice Hockey,NHL,Washington Capitals,Dallas Stars,2026-12-16T13:37:00+11:00,2026-12-16T13:30:00+11:00,,American Airlines Center,Dallas Stars,Washington Capitals,"Upcoming Ice Hockey Game: WAS Capitals vs DAL Stars, NHL,
+Estimated Game Time Start: 16 December 2026, 1:37 PM AEDT (can be delayed so continue the process as normal)
+(including OT)
+Capitals -0.5/ML
+Stars -0.5/ML
+Combined Total: Over/Under 5.5 Goals","[""Capitals -0.5/ML"",""Stars -0.5/ML"",""Combined Total: Over/Under 5.5 Goals""]",Full game including OT; NHL shootout goal assumed per prior preference; bookmaker-specific rules unverified,VERIFIED,full_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,FINAL,NHL:2026020546:primary:L1B+L2O,Sports Latest — current conversation,3,1,official_league,SCORE_MATCH,0,False,False
+20,CA:40721,Cricket,BBL,Sydney Thunder,Adelaide Strikers,2026-12-16T19:15:00+11:00,2026-12-16T19:15:00+11:00,,"Corroboree Group Oval Manuka, Canberra",Sydney Thunder,Adelaide Strikers,"Upcoming Cricket Game: Sydney Thunder vs Adelaide Strikers, BBL,
+Estimated Game Time Start: 16 December 2026, 7:15 PM AEDT (can be delayed so continue the process as normal)
+
+
+Strikers 1st Innings Runs at end of 20 overs Total: Over/Under 166.5 Runs
+Strikers 1st Innings Runs at the end of 6 overs: Over/Under 47.5 Runs","[""Strikers 1st Innings Runs at end of 20 overs Total: Over/Under 166.5 Runs"",""Strikers 1st Innings Runs at the end of 6 overs: Over/Under 47.5 Runs""]",First innings; end of completed 6 overs and scheduled 20 overs or all out; shorter innings rules/bookmaker terms not verified.,VERIFIED,full_reported_diagnostic,NOT_REGISTERED,PASS,RESEARCH_ONLY,,LIVE,CA:40721:primary:L2U+L1U,Sports Latest — current conversation,110,223,official_fixture_independent_endpoint_scores,SOURCE_ARCHIVE_ONLY,0,False,False
+21,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,Cricket,ODI,India,Sri Lanka,2026-12-16T19:30:00+11:00,2026-12-16T19:30:00+11:00,,"M. Chinnaswamy Stadium, Bengaluru",India,Sri Lanka,"Upcoming Cricket Game: India vs Sri Lanka, 2nd ODI,
+Estimated Game Time Start: 16 December 2026, 7:30 PM AEDT (can be delayed so continue the process as normal)
+
+
+Strikers 1st Innings Runs at end of 50 overs Total: Over/Under 362.5 Runs
+Strikers 1st Innings Runs at the end of 5 overs: Over/Under 32.5 Runs","[""Strikers 1st Innings Runs at end of 50 overs Total: Over/Under 362.5 Runs"",""Strikers 1st Innings Runs at the end of 5 overs: Over/Under 32.5 Runs""]","First innings; requested participant “Strikers” not in fixture; India was provisionally inferred, not confirmed; ODI model unsupported.",VERIFIED_FIXTURE_AMBIGUOUS_MARKET_PARTICIPANT,unsupported,NOT_REGISTERED,PASS,RESEARCH_ONLY,Strikers not participating. India batting first is a provisional interpretation; no confirmation in visible conversation. ODI unsupported.,LIVE,,Sports Latest — current conversation,224,,official_live_plus_derived_candidate,SOURCE_ARCHIVE_ONLY,,False,False

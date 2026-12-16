@@ -47,6 +47,8 @@ One-chat preparation does not suggest request times: the standing owner rule is 
 
 ## Private comparison
 
+From 15 December the forecast side of this comparison is the [opponent-adjusted fit](../ratings_2026_12_15/README.md) for nine sports and the [one-scale T20 fit](../t20_scale_2026_12_15/README.md) for internationals. `previous` is the fit before it.
+
 Use one genuine request per text file. Keep the UTF-8 request, evidence and result files in a private folder. In PowerShell set `$work` to that folder and run these steps separately.
 
 ```powershell

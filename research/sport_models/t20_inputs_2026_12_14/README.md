@@ -2,6 +2,8 @@
 
 **Research only. Decision PASS.** Nothing here changes a card, a rank, a baseline or a settlement. The [live freeze](../../../CURRENT_STATE.md) and [model separation](../../../ML_PIPELINE.md) still apply. The [corrected fit](../reconciled_2026_12_14/README.md) and the [first batting order forecast](../batting_order_2026_12_14/README.md) are unchanged and still reproduce.
 
+**Newer fit for internationals.** [Players on one scale](../t20_scale_2026_12_15/README.md) is now the default there. This fit stays the default for domestic leagues.
+
 ## Why
 
 The batting order test showed the T20 model adding nothing over plain league history in domestic leagues. Two causes were visible in the model itself. It read a side's batting only from games where that side batted first, so half of each game was unused. And it knew a side only by its name, which says little about a franchise whose players change every season.
@@ -67,7 +69,7 @@ These are historical grids, not supplied lines. They show the forecast distribut
 
 ## Use it
 
-The batting order forecast now uses this fit by default. `--fit earlier` gives the first one.
+The batting order forecast uses this fit by default for domestic leagues. `--fit earlier` gives the first one.
 
 ```powershell
 python -m ml.slate --refresh BBL

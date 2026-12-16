@@ -1,0 +1,3 @@
+card,lane,group,a,b,date,game_id,source,basis
+P-634,baseball,Baseball/MLB,Cleveland Guardians,Tampa Bay Rays,2026-10-18,MLB-2026-10-18-Rays-at-Guardians,research/verification/mini_import_P-629_P-636_2026-11-09-1/SETTLEMENT.md:221,REVISED_GAME5_849817_REPLAY_ONLY
+P-364,cricket,Cricket/Men's Test,England,Pakistan,2026-09-09,,prediction logs/PREDICTION_LOG_COMBINED_3.md:1041,DAY_TWO_IN_PROGRESS

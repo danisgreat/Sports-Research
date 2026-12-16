@@ -14,7 +14,7 @@ import numpy as np
 from ml.pair_lab import trial
 from ml.pair_lab.predict import signed
 
-from . import chase, corrected, forecast, requests, roll, t20_inputs
+from . import chase, corrected, forecast, prior, ratings, requests, roll, t20_inputs, t20_scale
 from .data import PRIVATE, ROOT
 from .engine import predict
 from .refresh import log, outcomes
@@ -25,7 +25,25 @@ REPORT = ROOT / "research/sport_models/reconciled_2026_12_14"
 GRADES = ("LOSS", "PUSH", "WIN")
 
 
+def newest(s, group):
+    """The newest research fit: the T20 fit for that kind of cricket, opponent-adjusted ratings elsewhere."""
+    if s != "cricket":
+        blob = ratings.load(s)
+        return blob, trial.digest(trial.encode(blob))
+    data = chase.source(chase.latest(group)).load()
+    if any(group in part["archive"] for part in data["parts"].values()):
+        return t20_inputs.part(data, group)
+    part = data["parts"]["international" if group.endswith("T20I") else "domestic"]
+    return dict(part, through=data["through"], endpoint=data["endpoint"], inputs=data["inputs"]), trial.digest(trial.encode(data))
+
+
+def previous(s, group):
+    """The release before it, kept for the paired comparison."""
+    return t20_inputs.model(group) if s == "cricket" and chase.latest(group) == "scale" else model(s, group)
+
+
 def model(s, group):
+    """The reconciled fit, or the 14 December refresh for sports it did not change."""
     hashes = corrected.reviewed()
     if s not in corrected.SPORTS:
         blob = outcomes.load(s)
@@ -56,13 +74,61 @@ def model(s, group):
     }, trial.digest(trial.encode(data))
 
 
+def corner_delta(pool, contract):
+    if contract["side"] not in ("OVER", "UNDER") or not np.isfinite(float(contract["line"])):
+        raise ValueError("Invalid corner line")
+    return (pool.corners - float(contract["line"])) * (1 if contract["side"] == "OVER" else -1)
+
+
+def add_corners(table, pool, weights, contracts, teams):
+    """Extend the research table only when each paired path has observed corners."""
+    from itertools import product
+
+    extra = [c for c in contracts if c["family"] == "CORNERS"]
+    if not extra or not hasattr(pool, "corners"):
+        return
+    draws = table["draws"]
+    sample = np.random.default_rng(table["seed"]).multinomial(draws, weights) / draws
+    labels = {r["label"] for r in table["sides"]}
+    markets = {}
+    for c in contracts:
+        corner = c["family"] == "CORNERS"
+        if not corner and c["label"] not in labels:
+            continue
+        z = corner_delta(pool, c) if corner else signed(pool.sport, c, pool)[1]
+        name = outcomes.title(c, teams)
+        markets.setdefault(c["label"], []).append((name, np.sign(z)))
+        if corner:
+            table["sides"].append(dict(label=c["label"], name=name, win=float(weights[z>0].sum()),
+                                       push=float(weights[z==0].sum()), loss=float(weights[z<0].sum())))
+    for label, values in markets.items():
+        if len(values) != 2 or not np.array_equal(values[0][1], -values[1][1]):
+            raise ValueError("Expected opposite sides for each market")
+    table["unavailable"] = [r for r in table["unavailable"] if r["reason"] != "No verified competition corner distribution"]
+    for i, j in combinations(markets, 2):
+        if (i in labels) == (j in labels):
+            continue
+        cells = []
+        for (first, a), (second, b) in product(markets[i], markets[j]):
+            hit = (a > 0) & (b > 0)
+            p = float(weights[hit].sum())
+            cells.append(dict(first=first,second=second,probability=p,simulation=float(sample[hit].sum()),
+                              mc_se=float(np.sqrt(max(0,p*(1-p))/draws)),component_min=p,component_max=p))
+        push = (markets[i][0][1]==0) | (markets[j][0][1]==0)
+        table["pairs"].append(dict(labels=[i,j], cells=cells, any_push=float(weights[push].sum()),
+                                   simulated_push=float(sample[push].sum())))
+
+
 def distribution(pool, weights, contracts, original):
     """Freeze all nine outcomes for each label pair. Preserve original side names."""
     sides = {}
     for c, source in zip(contracts, original, strict=True):
         if c["family"] == "CORNERS":
-            continue
-        driver, z = signed(pool.sport, c, pool)
+            if not hasattr(pool, "corners"):
+                continue
+            driver, z = "CORNERS", corner_delta(pool, c)
+        else:
+            driver, z = signed(pool.sport, c, pool)
         sides.setdefault(c["label"], []).append(
             (source["side"], driver, np.sign(z).astype(int) + 1)
         )
@@ -137,9 +203,17 @@ def batting_order(item, context):
 
 def ordered(blob, group, a, b, day, contracts, original, order):
     """The frozen record for a named side that chases or whose order is unknown. ``a`` is the named side."""
-    info, pool, w_own, w_other, other_mean = chase.sides(blob, group, a, b, day)
-    held = blob["archive"][group]
-    rule = chase.rules(t20_inputs.REPORT if "inputs" in blob else chase.REPORT)[group.endswith("T20I")]
+    if group in blob["archive"]:
+        info, pool, w_own, w_other, other_mean = chase.sides(blob, group, a, b, day)
+        games = len(blob["archive"][group]["known"])
+    else:
+        info, pool, w_own = prior.reference(blob, "cricket", group, a, b, day)
+        games = sum(info["reference_groups"].values())
+        w_other, other_mean = w_own, float(w_own @ pool.values[:, 1])
+    folder = chase.REPORT
+    if "inputs" in blob:
+        folder = chase.source("scale" if "cells" in blob["inputs"] else True).REPORT
+    rule = chase.rules(folder)[group.endswith("T20I")]
     line, sides = {}, {}
     for c, source in zip(contracts, original, strict=True):
         if c["side"] not in ("OVER", "UNDER") or line.setdefault(c["period"], (c["label"], float(c["line"]))) != (
@@ -177,13 +251,13 @@ def ordered(blob, group, a, b, day, contracts, original, order):
                     "loss": float(loss if kind == "OVER" else win),
                 }
             )
-    age = (day - date.fromisoformat(info["last_group_game"])).days
+    age = (day - date.fromisoformat(info["last_group_game"] or info["reference_available_through"])).days
     return dict(
         **info,
         endpoint="named side's T20 innings, six and twenty overs, all out or target reached",
         batting_order=order,
         by_order={o: chase.describe(chase.mass(o, *args)) for o in chase.ORDERS},
-        history_games=len(held["known"]),
+        history_games=games,
         sides=rows,
         unavailable=[],
         decision="PASS",
@@ -204,15 +278,24 @@ def estimate(blob, s, group, a, b, day, contracts, neutral, original, order="fir
         return ordered(blob, group, a, b, day, contracts, original, order)
     if s == "cricket":
         blob = dict(blob, report={"cutoff": blob["through"]})
-    x, info = forecast.features(
-        blob, s, group, a, b, day, neutral or s in {"tennis", "cricket"}
-    )
-    if s == "cricket":
-        x = t20_inputs.extend(blob, group, a, b, x)
-    held = blob["archive"][group]
-    pool = Paths(s, held["paths"], held["known"], day.toordinal())
-    weights, parts = pool.weights(predict(blob["model"], x), blob["weights"])
+    if group not in blob["archive"]:
+        info, pool, weights = prior.reference(blob, s, group, a, b, day, need_corners=any(c["family"]=="CORNERS" for c in contracts))
+        parts = weights[None, :]
+        games = sum(info["reference_groups"].values())
+    else:
+        x, info = forecast.features(
+            blob, s, group, a, b, day, neutral or s in {"tennis", "cricket"}
+        )
+        if s == "cricket":
+            x = t20_inputs.extend(blob, group, a, b, x)
+        else:
+            x = ratings.extend(blob, s, group, a, b, neutral or s == "tennis", x)
+        held = blob["archive"][group]
+        games = len(held["known"])
+        pool = Paths(s, held["paths"], held["known"], day.toordinal())
+        weights, parts = pool.weights(predict(blob["model"], x), blob["weights"])
     table = outcomes.table(pool, weights, parts, contracts, [a, b])
+    add_corners(table, pool, weights, contracts, [a, b])
     supported = {row["label"] for row in table["sides"]}
     included = [
         (c, r)
@@ -223,18 +306,18 @@ def estimate(blob, s, group, a, b, day, contracts, neutral, original, order="fir
         pool, weights, [c for c, _ in included], [r for _, r in included]
     )
     warnings = {}
-    for c in contracts:
+    for c, _ in included:
         if c["family"] in ("WINNER", "CORNERS"):
             continue
         _, delta = signed(s, c, pool)
         std = float(np.sqrt(weights @ (delta - weights @ delta) ** 2))
         if std and abs(weights @ delta) > 0.4 * std:
             warnings[c["label"]] = float(abs(weights @ delta) / std)
-    age = (day - date.fromisoformat(info["last_group_game"])).days
+    age = (day - date.fromisoformat(info["last_group_game"] or info["reference_available_through"])).days
     return dict(
         **info,
         endpoint=blob["endpoint"],
-        history_games=len(held["known"]),
+        history_games=games,
         **table,
         age_days=age,
         stale_over_three_days=age > 3,
@@ -290,22 +373,32 @@ def prepare(text, context, now):
             "Cricket T20/" + key.split("/", 1)[1] for key in outcomes.load(s)["archive"]
         }
         resolved = resolve(context["competition"], choices)
-        if not resolved or resolved.split("/", 1)[1] != group.split("/", 1)[1]:
+        if (resolved or "Cricket T20/" + context["competition"]).split("/", 1)[1] != group.split("/", 1)[1]:
             raise ValueError("Wrong T20 competition")
-    blob, sha = model(s, group)
+    blob, sha = newest(s, group)
     if now.date().isoformat() <= blob["through"]:
         raise ValueError("Review must follow the fit cutoff")
     carried = {}
     earlier = None
-    if s == "cricket":
-        # The fit with added inputs is current and the corrected fit is the comparison. Stored innings
-        # completed after the fits' data ended update form and reference paths for both. No refit.
-        earlier = roll.forward(blob, start.date())[0], sha
-        blob, sha = t20_inputs.model(group)
+    fallback = group not in blob["archive"]
+    if fallback:
+        if group.partition("/")[2].split("|")[0] != context["competition"]:
+            raise ValueError("Use the exact requested competition for the sport prior")
+        missing = "No competition fit"
+    else:
+        try:
+            earlier = previous(s, group)
+        except ValueError as exc:
+            missing = str(exc)
+    if s == "cricket" and not fallback:
+        # Stored innings completed after the fits' data ended update form and reference paths for both. No refit.
+        earlier = earlier and (roll.forward(earlier[0], start.date())[0], earlier[1])
         blob, receipt = roll.forward(blob, start.date())
         carried["carried_forward"] = receipt
     args = (s, group, a, b, start.date(), contracts, neutral, item["contracts"])
     current = estimate(blob, *args, order)
+    if now.date().isoformat() <= current["trained_through"]:
+        raise ValueError("Review must follow the reference cutoff")
     comparison = {}
     if earlier:
         try:
@@ -313,16 +406,8 @@ def prepare(text, context, now):
             comparison["previous_digest"] = earlier[1]
         except ValueError as exc:
             comparison["comparison_unavailable"] = str(exc)
-    elif s in corrected.SPORTS:
-        prior = outcomes.load(s)
-        if group in prior["archive"]:
-            try:
-                comparison["previous"] = estimate(prior, *args)
-                comparison["previous_digest"] = trial.digest(
-                    trial.encode({k: v for k, v in prior.items() if k != "inputs"})
-                )
-            except ValueError as exc:
-                comparison["comparison_unavailable"] = str(exc)
+    else:
+        comparison["comparison_unavailable"] = missing
     return dict(
         request=text,
         game=item["game"],
@@ -330,7 +415,7 @@ def prepare(text, context, now):
         context=context,
         cutoff=now.isoformat(),
         start=start.isoformat(),
-        fit_through=blob["through"],
+        fit_through=current["trained_through"],
         model_sha256=sha,
         code_sha256={
             p.name: digest(p)
@@ -343,6 +428,10 @@ def prepare(text, context, now):
                 Path(chase.__file__),
                 Path(roll.__file__),
                 Path(t20_inputs.__file__),
+                Path(t20_scale.__file__),
+                Path(ratings.__file__),
+                Path(prior.__file__),
+                Path(requests.__file__),
             ]
         },
         forecast=dict(current, status="SHADOW_ONLY"),

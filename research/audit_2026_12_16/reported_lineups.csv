@@ -1,0 +1,6 @@
+evidence_id,fixture_id,evidence_type,source_url,observed_at_utc,published_at_utc,detail,source_quality
+E0032,NHL:2026020540,pregame_goalies,https://www.dailyfaceoff.com/starting-goalies,2026-12-15T23:53:33+00:00,,Vasilevskiy and Silovs confirmed per prior report.,independent_goalie_news
+E0034,NHL:2026020546,pregame_goalies,https://www.dailyfaceoff.com/starting-goalies,2026-12-16T02:27:09+00:00,,Thompson and Oettinger confirmed. Prior team report Thompson 22:11:46.123 UTC; Oettinger 17:40:14.606 UTC.,independent_goalie_news
+E0035,NHL:2026020546,pregame_projected_lineups,https://www.nhl.com/news/washington-capitals-dallas-stars-game-preview-december-15-2026,2026-12-16T02:27:09+00:00,2026-12-15T19:07:46.067+00:00,Projected dress lists; lineup gate not satisfied.,league_official_preview
+E0036,CA:40721,pregame_toss_lineups,https://www.cricbuzz.com/live-cricket-scores/167440,2026-12-16T08:14:40+00:00,,XI posts 07:40:37.731 UTC and 07:41:55.971 UTC; toss 07:32:15.747 UTC.,independent_commentary
+E0038,BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,pregame_toss_lineups,https://www.cricbuzz.com/live-cricket-scores/151624/ind-vs-sl-2nd-odi-sri-lanka-tour-of-india-2026,2026-12-16T08:24:04+00:00,,Confirmed Xi and toss; Sri Lanka fielded. Pre-match.,independent_commentary

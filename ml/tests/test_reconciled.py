@@ -142,6 +142,7 @@ def test_trial_mass_and_grade(tmp_path, monkeypatch):
     monkeypatch.setattr(shadow, "evidence_source", lambda row: None)
     blob = shadow.outcomes.load("basketball")
     monkeypatch.setattr(shadow, "model", lambda s, g: (blob, "test"))
+    monkeypatch.setattr(shadow, "newest", lambda s, g: (blob, "test"))
     key = shadow.action(path, "freeze", (text, ctx))
     record = shadow.trial.get(path, "forecast", key)
     assert record["decision"] == "PASS"

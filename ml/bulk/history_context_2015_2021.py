@@ -249,7 +249,7 @@ def retrosheet(out, offline, *, include_box_scores=False):
     role_ids["fixture_key"] = "retrosheet:" + role_ids.gid
 
     coaches = biographies["coaches0.csv"]
-    coaches = coaches.loc[coaches.year.between("2015", "2021")].copy()
+    coaches = coaches.loc[coaches.year.between(PERIOD[0][:4], PERIOD[1][:4])].copy()
     coaches["name_as_published"] = coaches.id.map(names).fillna("")
     coaches["source_url"] = RETRO_BIO
     for col in ("first_g", "last_g"):

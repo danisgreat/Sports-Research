@@ -1,0 +1,865 @@
+{
+  "schema_version": "1.0",
+  "project": "Sports Latest",
+  "scope": "Current research conversation; no historical forecasts imported without original pre-match records and custody evidence",
+  "initialization": {
+    "date_aedt": "2026-12-16",
+    "repository": "https://github.com/danisgreat/Sports-Research",
+    "verified_remote_main_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+    "runtime_status": "BLOCKED_MISSING_EXACT_CHECKOUT",
+    "python": "3.14.6",
+    "verification": "NOT_RUN: GitHub DNS resolution failed; available older checkouts do not contain exact SHA; ml.sport_models unavailable in workspace",
+    "decision_policy": "RESEARCH_ONLY / PASS; no model prediction or formal registration claimed"
+  },
+  "forecast_entry_fields": [
+    "date",
+    "fixture_id",
+    "original_user_request",
+    "original_market_lines_and_settlement",
+    "repository_sha",
+    "model_version",
+    "forecast_timestamp",
+    "individual_probabilities",
+    "joint_probabilities",
+    "highest_ranked_joint_outcome",
+    "decision",
+    "evidence_status",
+    "registration_status",
+    "registration_receipt"
+  ],
+  "settlement_entry_fields": [
+    "fixture_id",
+    "official_final_result",
+    "official_result_sources",
+    "settlement_timestamp",
+    "individual_market_grades",
+    "joint_outcome_grade",
+    "both_one_neither",
+    "registration_eligibility"
+  ],
+  "forecasts": [],
+  "settlements": [],
+  "audit": {
+    "registered_forecasts": 0,
+    "informal_diagnostics": 0,
+    "resolved_registered_forecasts": 0,
+    "individual_market_accuracy": null,
+    "joint_outcome_accuracy": null,
+    "both_correct": 0,
+    "one_correct": 0,
+    "neither_correct": 0,
+    "by_sport": [],
+    "by_competition": [],
+    "brier_scores": null,
+    "calibration": null
+  },
+  "rules": [
+    "Forecasts are immutable after issuance; settlements are separate entries.",
+    "Unsupported, void, unresolved and unregistered forecasts do not count toward formally registered results.",
+    "Model joint probabilities must be directly computed from the joint distribution, not multiplied marginals.",
+    "Audits require verified official results and exact original pre-match records."
+  ],
+  "requests_without_forecast": [
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506660",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Chiba Jets",
+      "away": "Nagoya Diamond Dolphins",
+      "venue": "LaLa arena TOKYO-BAY",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Chiba Jets vs Nagoya Diamond Dolphins, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nJets +10.5\nDolphins -10.5\nCombined Total: Over/Under 178.5 Points",
+      "original_market_lines_and_settlement": [
+        "Jets +10.5 including OT",
+        "Dolphins -10.5 including OT",
+        "Over 178.5 combined points including OT",
+        "Under 178.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:46:56.8577068+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Fixture and pregame listing verified; lineups unconfirmed; Japan B.PREMIER absent from refreshed and reconciled basketball model groups; no model executed",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506660",
+        "https://www.bleague-db.com/en/schedule",
+        "https://www.bleague.jp/club_detail/?TeamID=704&tab=1",
+        "https://www.bleague.jp/club_detail/?TeamID=729",
+        "https://www.bleague.jp/news/injury.html",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506668",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Kobe Storks",
+      "away": "Shimane Susanoo Magic",
+      "venue": "GLION ARENA KOBE",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Kobe Storks vs Shimane Susanoo Magic, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nStorks +9.5\nMagic -9.5\nCombined Total: Over/Under 168.5 Points",
+      "original_market_lines_and_settlement": [
+        "Storks +9.5 including OT",
+        "Magic -9.5 including OT",
+        "Over 168.5 combined points including OT",
+        "Under 168.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:49:39.9355139+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Fixture identity, venue, scheduled start and pregame listing corroborated; no independent first-play capture, starters unconfirmed; Japan B.PREMIER absent from refreshed and reconciled basketball groups; no model executed.",
+      "runtime_verification": "Not executed successfully: git ls-remote DNS failure; exact checkout absent; python and py launcher inaccessible; verification commands attempted but unable to start.",
+      "descriptive_statistics": {
+        "through": "2026-12-13",
+        "Kobe": {
+          "record": "5-17",
+          "ppg": 78.9,
+          "fg_pct": 40.6,
+          "three_pct": 29.3,
+          "ft_pct": 68.9,
+          "rpg": 42.5,
+          "apg": 18.7,
+          "recent": [
+            "2026-12-11 L 82-92 at Kyoto",
+            "2026-12-13 L 65-73 at Kyoto"
+          ]
+        },
+        "Shimane": {
+          "record": "9-12",
+          "ppg": 85.1,
+          "fg_pct": 46.8,
+          "three_pct": 35.5,
+          "ft_pct": 76.4,
+          "rpg": 36.0,
+          "apg": 20.2,
+          "recent": [
+            "2026-12-11 L 101-106 vs Ryukyu",
+            "2026-12-13 W 90-80 vs Ryukyu"
+          ]
+        }
+      },
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506668",
+        "https://game.storks.jp/gamelp/game_20261216",
+        "https://www.bleague.jp/club_detail/?TeamID=718",
+        "https://www.bleague.jp/club_detail/?TeamID=720",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506636",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506655",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506637",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506656",
+        "https://www.bleague.jp/news/injury.html",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/refresh_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null,
+      "prior_audit": {
+        "fixture_id": "B.LEAGUE:506660",
+        "status": "UPCOMING_NO_FINAL",
+        "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506660",
+        "registration_eligible": false
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506669",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Nagasaki Velca",
+      "away": "Altiri Chiba",
+      "venue": "Happiness Arena",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Nagasaki Velca vs Altiri Chiba, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nChiba +12.5\nVelca -12.5\nCombined Total: Over/Under 158.5 Points",
+      "original_market_lines_and_settlement": [
+        "Chiba +12.5 including OT",
+        "Velca -12.5 including OT",
+        "Over 158.5 combined points including OT",
+        "Under 158.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:50:12.8652095+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official pregame listing and venue verified; lineup unconfirmed; official club injury report confirms D.J. Newbill unavailable. Japan B.PREMIER absent from original, refreshed and reconciled basketball model competition tables. Exact executable checkout unavailable (GitHub DNS failure); no model executed.",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506669",
+        "https://www.velca.jp/lp/game_20261216/",
+        "https://www.bleague.jp/club_detail/?TeamID=2488",
+        "https://www.bleague.jp/club_detail/?TeamID=2486",
+        "https://altiri.jp/news/2026-27/1208-1",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/refresh_2026_12_14/groups.csv",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506667",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Osaka Evessa",
+      "away": "Toyama Grouses",
+      "venue": "Ookini Arena Maishima",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Osaka Evessa vs Toyama Grouses, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nEvessa +5.5\nGrouses -5.5\nCombined Total: Over/Under 162.5 Points",
+      "original_market_lines_and_settlement": [
+        "Evessa +5.5 including OT",
+        "Grouses -5.5 including OT",
+        "Over 162.5 combined points including OT",
+        "Under 162.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official fixture, venue and start corroborated by club; pregame listing and NS status found but no independently timestamped first-play evidence; starting lineups and availability unconfirmed; B.PREMIER absent from refresh/reconciled basketball groups.",
+      "runtime_verification": "Remote main commit verified via GitHub connector; local git ls-remote DNS failed. Exact checkout unavailable; python verification commands attempted but launcher failed. No model executed.",
+      "descriptive_statistics": {
+        "through": "2026-12-13 or latest official pregame page",
+        "Osaka": {
+          "record": "2-19",
+          "ppg": 70.1,
+          "fg_pct": 38.2,
+          "three_pct": 28.8,
+          "ft_pct": 62.2,
+          "rpg": 37,
+          "apg": 16.2,
+          "last_5": "1-4",
+          "recent": [
+            "2026-12-13 W 72-66 at Shinshu",
+            "2026-12-11 L 72-76 at Shinshu"
+          ]
+        },
+        "Toyama": {
+          "record": "13-9",
+          "ppg": 84.1,
+          "fg_pct": 41.9,
+          "three_pct": 30,
+          "ft_pct": 75.8,
+          "rpg": 38.6,
+          "apg": 19.5,
+          "last_5": "4-1",
+          "recent": [
+            "2026-12-13 W 101-75 vs Yokohama",
+            "2026-12-12 W 86-62 vs Yokohama"
+          ]
+        }
+      },
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506667",
+        "https://www.evessa.com/lp/game_20261216/",
+        "https://www.thesportsdb.com/event/2587139",
+        "https://www.evessa.com/stats/?Year=22",
+        "https://grouses.jp/stats/",
+        "https://www.lvscore.com/basketball/match/osaka-evessa-0016cx9f/toyama-grouses-10wwjn52/",
+        "https://www.bleague.jp/news/injury.html",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/refresh_2026_12_14/groups.csv",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null,
+      "prior_audit": [
+        {
+          "fixture_id": "B.LEAGUE:506660",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506660",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506668",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506668",
+          "registration_eligible": false
+        },
+        {
+          "registration_eligible": false,
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506669",
+          "fixture_id": "B.LEAGUE:506669"
+        }
+      ],
+      "research_timestamp": "2026-12-16T20:50:47.6868482+11:00"
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506663",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "San-en NeoPhoenix",
+      "away": "Akita Northern Happinets",
+      "venue": "Toyohashi City General Gymnasium",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: San En Neo Phoenix vs Akita Northern Happinets, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nPhoenix -9.5\nHappinets +9.5\nCombined Total: Over/Under 175.5 Points",
+      "original_market_lines_and_settlement": [
+        "Phoenix -9.5 including OT",
+        "Happinets +9.5 including OT",
+        "Over 175.5 combined points including OT",
+        "Under 175.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:51:31.3069067+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official fixture and pregame listing verified; starting lineups unconfirmed; Japan B.PREMIER absent from refreshed and reconciled model groups; no model executed",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506663&tab=1",
+        "https://www.neophoenix.jp/lp/game_20261216/",
+        "https://www.bleague.jp/club_detail/?TeamID=697",
+        "https://www.bleague.jp/club_detail/?TeamID=693",
+        "https://www.bleague.jp/news/injury.html",
+        "https://www.neophoenix.jp/news/detail/id=25823",
+        "https://www.neophoenix.jp/news/detail/id=25822",
+        "https://northern-happinets.com/news/detail/id=23196",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506659",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Sendai 89ERS",
+      "away": "Levanga Hokkaido",
+      "venue": "Xebio Arena Sendai",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Dendai 89ers vs Levanga Hokkaido, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\n89ers -8.5\nHokkaido +8.5\nCombined Total: Over/Under 179.5 Points",
+      "original_market_lines_and_settlement": [
+        "89ers -8.5 including OT",
+        "Hokkaido +8.5 including OT",
+        "Over 179.5 combined points including OT",
+        "Under 179.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:52:12.7446551+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official fixture and pregame listing verified; starting lineups and complete player availability unconfirmed. Japan B.PREMIER absent from original, refreshed and reconciled basketball model coverage; exact executable checkout unavailable; no model executed.",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506659&tab=1",
+        "https://www.89ers.jp/lp/game_20261216/",
+        "https://www.bleague.jp/club_detail/?TeamID=692",
+        "https://www.bleague.jp/club_detail/?TeamID=702",
+        "https://www.bleague.jp/news/injury.html",
+        "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506665",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Shiga Lakes",
+      "away": "Ibaraki Robots",
+      "venue": "Shiga Daihatsu Arena",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Shiga Lakes vs Ibaraki Robots, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nLakes +3.0\nRobots -3.0\nCombined Total: Over/Under 173.5 Points",
+      "original_market_lines_and_settlement": [
+        "Lakes +3.0 including OT",
+        "Robots -3.0 including OT",
+        "Over 173.5 combined points including OT",
+        "Under 173.5 combined points including OT"
+      ],
+      "push_definition": "Both handicap sides push if Ibaraki win by exactly 3 points; no total push at 173.5.",
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:53:11.0092425+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official fixture and pregame listing verified; starting lineups unconfirmed; Japan B.PREMIER absent from refreshed and reconciled model groups; no model executed. Ibaraki 0-20 forfeit excluded from played-game recent scoring statistics.",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506665&tab=1",
+        "https://shigalakes.com/lp/game_20261216/",
+        "https://www.bleague.jp/club_detail/?TeamID=698&tab=1",
+        "https://www.bleague.jp/club_detail/?TeamID=712",
+        "https://www.bleague.jp/news/injury.html",
+        "https://www.bleague.jp/news_detail/id=536309",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506661",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Tokyo Sunrockers",
+      "away": "Saga Ballooners",
+      "venue": "TOYOTA ARENA TOKYO",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Tokyo Sun Rockers vs Saga Ballooners, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nRockers -12.5\nBallooners +12.5\nCombined Total: Over/Under 169.5 Points",
+      "original_market_lines_and_settlement": [
+        "Rockers -12.5 including OT",
+        "Ballooners +12.5 including OT",
+        "Over 169.5 combined points including OT",
+        "Under 169.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:54:36.3821258+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official league and Tokyo home club corroborate fixture, venue and pregame listing; actual first-play time not independently captured; starters unconfirmed; Saga David Dudzinski remains on published injury list; Japan B.PREMIER absent from refreshed and reconciled basketball groups; no model executed.",
+      "descriptive_statistics": {
+        "through": "2026-12-13",
+        "Tokyo": {
+          "record": "16-6",
+          "ppg": 90.3,
+          "fg_pct": 46.6,
+          "three_pct": 34.9,
+          "ft_pct": 71.0,
+          "rpg": 43.0,
+          "apg": 24.9,
+          "recent": [
+            "2026-12-12 W 101-79 at Utsunomiya",
+            "2026-12-13 W 82-72 at Utsunomiya"
+          ]
+        },
+        "Saga": {
+          "record": "2-19",
+          "ppg": 77.4,
+          "fg_pct": 40.9,
+          "three_pct": 31.2,
+          "ft_pct": 74.0,
+          "rpg": 33.6,
+          "apg": 17.7,
+          "recent": [
+            "2026-12-12 L 75-93 at Nagoya D",
+            "2026-12-13 L 62-79 at Nagoya D"
+          ]
+        }
+      },
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506661",
+        "https://www.sunrockers.jp/schedule/list/",
+        "https://www.bleague.jp/club_detail/?TeamID=726",
+        "https://www.bleague.jp/club_detail/?TeamID=1638&tab=1",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506640",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506648",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506643",
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506654",
+        "https://www.bleague.jp/news/injury.html",
+        "https://ballooners.jp/news/detail/id%3D52366",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null,
+      "prior_audit": {
+        "checked_fixture_ids": [
+          "B.LEAGUE:506659",
+          "B.LEAGUE:506660",
+          "B.LEAGUE:506663",
+          "B.LEAGUE:506665",
+          "B.LEAGUE:506667",
+          "B.LEAGUE:506668",
+          "B.LEAGUE:506669"
+        ],
+        "status": "UPCOMING_NO_FINAL",
+        "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+        "registration_eligible": false
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "B.LEAGUE:506662",
+      "competition": "Japan B.LEAGUE PREMIER 2026-27",
+      "home": "Yokohama B-Corsairs",
+      "away": "Hiroshima Dragonflies",
+      "venue": "Yokohama BUNTAI",
+      "scheduled_start": "2026-12-16T21:05:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: Yokohama B-Corsairs vs Hiroshima Dragonflies, Japan B League Premier,\nEstimated Game Time Start: 16 December 2026, 9:05 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nB-Corsairs +16.5\nDragonflies -16.5\nCombined Total: Over/Under 165.5 Points",
+      "original_market_lines_and_settlement": [
+        "B-Corsairs +16.5 including OT",
+        "Dragonflies -16.5 including OT",
+        "Over 165.5 combined points including OT",
+        "Under 165.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:55:12.5608506+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official fixture and pregame listing confirmed; starters and full player availability unconfirmed. B.PREMIER absent from model coverage; exact executable checkout unavailable; no model executed.",
+      "sources": [
+        "https://www.bleague.jp/game_detail/?ScheduleKey=506662",
+        "https://ticket.bleague.jp/clubs/yb/events/11Twk646JSEvY7MyPjq8",
+        "https://www.bleague.jp/record/?club1=694&club2=0",
+        "https://www.bleague.jp/club_detail/?TeamID=721",
+        "https://www.bleague.jp/news/injury.html",
+        "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "KBL:2026-12-16:BUSAN-KCC:ANYANG",
+      "fixture_id_type": "LOCAL_COMPOSITE; official numeric ID not verified",
+      "competition": "Korean Basketball League 2026-27 regular season",
+      "home": "Busan KCC Egis",
+      "away": "Anyang Jung Kwan Jang Red Boosters",
+      "venue": "Busan Sajik Gymnasium",
+      "scheduled_start": "2026-12-16T21:00:00+11:00",
+      "original_user_request": "Upcoming Basketball Game: KCC Egis vs Anyang Red Boosters, Korea KBL,\nEstimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)\n(Including OT)\nEgis +2.5\nBoosters -2.5\nCombined Total: Over/Under 167.5 Points",
+      "original_market_lines_and_settlement": [
+        "Egis +2.5 including OT",
+        "Boosters -2.5 including OT",
+        "Over 167.5 combined points including OT",
+        "Under 167.5 combined points including OT"
+      ],
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:56:52.5193276+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official KCC schedule and official KBL-hosted Anyang schedule corroborate venue, start and upcoming listing; official numeric fixture ID, independent first play, current lineups and full availability not verified; KBL absent from refreshed and reconciled basketball model groups; no model executed.",
+      "descriptive_statistics": {
+        "through": "2026-12-13",
+        "Busan": {
+          "record": "9-12",
+          "rank": 8,
+          "last_two": [
+            "2026-12-11 L 81-87 at Seoul SK",
+            "2026-12-13 L 79-100 vs Daegu KOGAS"
+          ],
+          "head_to_head_ppg": 78.0,
+          "head_to_head_rpg": 35.0,
+          "head_to_head_apg": 16.5,
+          "head_to_head_to": 15.0
+        },
+        "Anyang": {
+          "record": "15-6",
+          "rank": 1,
+          "last_two": [
+            "2026-12-12 W 81-76 vs Goyang Sono",
+            "2026-12-13 L 64-69 at Seoul SK"
+          ],
+          "head_to_head_ppg": 83.5,
+          "head_to_head_rpg": 28.0,
+          "head_to_head_apg": 22.5,
+          "head_to_head_to": 7.5
+        },
+        "head_to_head": [
+          "2026-10-18 Anyang 81-74 Busan",
+          "2026-11-19 Anyang 86-82 Busan"
+        ]
+      },
+      "sources": [
+        "https://www.kccegis.com/scheduleCalendar?selectMonth=12&selectYear=2026",
+        "https://kgc.kbl.or.kr/",
+        "https://egis.kbl.or.kr/",
+        "https://www.kccegis.com/teamRecord?team_code=70",
+        "https://www.kccegis.com/scheduleResult?game_code=01&game_no=28&season_code=49",
+        "https://kccegis.com/scheduleList",
+        "https://www.kccegis.com/scheduleResult?game_code=01&game_no=92&season_code=49",
+        "https://kccegis.com/scheduleResult?game_code=01&game_no=98&season_code=49",
+        "https://www.yna.co.kr/view/AKR20261213036300007",
+        "https://www.sporbiz.kr/news/articleView.html?idxno=50334",
+        "https://www.jumpball.co.kr/news/newsview.php?ncode=1065585075278283",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null,
+      "prior_audit": {
+        "checked_fixture_ids": [
+          "B.LEAGUE:506659",
+          "B.LEAGUE:506660",
+          "B.LEAGUE:506661",
+          "B.LEAGUE:506662",
+          "B.LEAGUE:506663",
+          "B.LEAGUE:506665",
+          "B.LEAGUE:506667",
+          "B.LEAGUE:506668",
+          "B.LEAGUE:506669"
+        ],
+        "status": "UPCOMING_NO_FINAL",
+        "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+        "registration_eligible": false
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "J.LEAGUE:J1:2026:121602",
+      "competition": "Meiji Yasuda J1 League 2026/27, Matchweek 16",
+      "home": "Gamba Osaka",
+      "away": "Kashiwa Reysol",
+      "venue": "Panasonic Stadium Suita",
+      "scheduled_start": "2026-12-16T21:00:00+11:00",
+      "club_announced_kickoff": "2026-12-16T21:03:00+11:00",
+      "original_user_request": "Upcoming Soccer/Football Game: Gamba Osaka vs Kashiwa Reysol, Japan J-League,\nEstimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)\n\nCombined First Half Goals: Over/Under 0.5 Goals;\nCombined Total Goals: Over/Under 2.5 Goals;\nCombined Total Corners: Over/Under 10.5 Corners;",
+      "original_market_lines_and_settlement": [
+        "Combined First Half Goals: Over/Under 0.5 Goals",
+        "Combined Total Goals: Over/Under 2.5 Goals",
+        "Combined Total Corners: Over/Under 10.5 Corners"
+      ],
+      "settlement_assumption": "First half including first-half stoppage time; full-time goals and corners regulation including stoppage time; no extra time in regular-season J1 fixture. Specific operator corner rules not verified.",
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official J1 fixture and pre-match starting lineups confirmed; league lists 19:00 JST, club announced 19:03 JST in advance, not evidence of a post-start delay. J1 absent from both fitted competition groups; soccer model does not cover corners.",
+      "runtime_verification": "Same verified remote commit as prior; exact checkout and working Python runtime unavailable; previous required tests failed to launch. No model executed or rerun claimed.",
+      "descriptive_statistics": {
+        "through": "2026-12-13",
+        "Gamba": {
+          "record": "4-7-7",
+          "rank": 16,
+          "points": 19,
+          "gf": 19,
+          "ga": 26,
+          "gf_per_game": 1.056,
+          "ga_per_game": 1.444,
+          "recent_j1": [
+            "2026-12-12 W 1-0 Tokyo Verdy",
+            "2026-12-06 D 0-0 Yokohama F Marinos",
+            "2026-11-29 W 2-1 Kawasaki Frontale",
+            "2026-11-21 L 0-1 Okayama",
+            "2026-11-08 L 2-3 Cerezo Osaka"
+          ],
+          "last_5_j1_own_corners": 4.6
+        },
+        "Kashiwa": {
+          "record": "12-2-4",
+          "rank": 2,
+          "points": 38,
+          "gf": 35,
+          "ga": 22,
+          "gf_per_game": 1.944,
+          "ga_per_game": 1.222,
+          "recent_j1": [
+            "2026-12-13 D 0-0 Okayama",
+            "2026-12-06 W 1-0 Avispa Fukuoka",
+            "2026-11-28 W 3-1 Hiroshima",
+            "2026-11-20 L 0-1 Chiba",
+            "2026-11-07 W 2-1 Kawasaki Frontale"
+          ],
+          "last_5_j1_own_corners": 6.2
+        }
+      },
+      "starting_lineups": {
+        "Gamba": [
+          "Jun Ichimori",
+          "Shinnosuke Nakatani",
+          "Ginjiro Ikegaya",
+          "Soya Fujiwara",
+          "Shinya Nakano",
+          "Shuto Abe",
+          "Tokuma Suzuki",
+          "Taiki Tono",
+          "Ryotaro Meshino",
+          "Issam Jebali",
+          "Ryoya Yamashita"
+        ],
+        "Kashiwa": [
+          "Kengo Nagai",
+          "Hiromu Mitsumaru",
+          "Taiyo Koga",
+          "Wataru Harada",
+          "Kenshin Yuba",
+          "Keita Endo",
+          "Yuto Yamada",
+          "Masaki Watai",
+          "Nobuteru Nakagawa",
+          "Mao Hosoya",
+          "Hinata Yamauchi"
+        ]
+      },
+      "availability": "Kashiwa's Yoshio Koizumi suspended (official 14 December notice); top scorer Yusuke Segawa absent from starting XI; other injuries/bench not verified.",
+      "conditions": "Suita weather forecast approximately 11 C/cloudy at kickoff; pitch status not verified.",
+      "sources": [
+        "https://www.jleague.jp/en/match/j1/2026/121602/",
+        "https://www.gamba-osaka.net/english/news/index/no/21474/c/0/year/2026/month/12/",
+        "https://www.jleague.jp/en/j1/standings/",
+        "https://www.jleague.jp/en/club/gosaka/?simple=True",
+        "https://www.jleague.jp/en/club/kashiwa/",
+        "https://www.jleague.jp/news/article/35607/",
+        "https://www.gamba-osaka.net/english/gameinfo/news/no/21513/",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/refresh_2026_12_14/groups.csv",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null,
+      "prior_audit": [
+        {
+          "fixture_id": "B.LEAGUE:506660",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506668",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506669",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506667",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506663",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506659",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506665",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506661",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "B.LEAGUE:506662",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.bleague.jp/schedule/?fb=1&mon=12&tab=1&year=2026",
+          "registration_eligible": false
+        },
+        {
+          "fixture_id": "KBL:2026-12-16:BUSAN-KCC:ANYANG",
+          "status": "UPCOMING_NO_FINAL",
+          "source": "https://www.kccegis.com/scheduleCalendar?selectMonth=12&selectYear=2026",
+          "registration_eligible": false
+        }
+      ],
+      "research_timestamp": "2026-12-16T20:58:01.5432880+11:00"
+    },
+    {
+      "date": "2026-12-16",
+      "fixture_id": "JLEAGUE:J1:2026:121601",
+      "competition": "Japan Meiji Yasuda J1 League 2026-27",
+      "home": "Kashima Antlers",
+      "away": "FC Machida Zelvia",
+      "venue": "Mercari Stadium",
+      "scheduled_start": "2026-12-16T21:00:00+11:00",
+      "original_user_request": "Upcoming Soccer/Football Game: Kashima Antlers vs Machida Zelvia, Japan J-League,\nEstimated Game Time Start: 16 December 2026, 9:00 PM AEDT (can be delayed so continue the process as normal)\n\nCombined First Half Goals: Over/Under 0.5 Goals;\nCombined Total Goals: Over/Under 2.5 Goals;\nCombined Total Corners: Over/Under 10.5 Corners;",
+      "original_market_lines_and_settlement": [
+        "Over 0.5 combined first-half goals",
+        "Under 0.5 combined first-half goals",
+        "Over 2.5 combined total goals",
+        "Under 2.5 combined total goals",
+        "Over 10.5 combined total corners",
+        "Under 10.5 combined total corners"
+      ],
+      "settlement_interpretation": "First half including first-half stoppage time, full-time including regulation stoppage time; no extra time assumed for a league match; specific corners operator terms not independently verified.",
+      "repository_sha": "3442cc8463e6b311fe57917c50cd69c8b33e9b75",
+      "model_version": null,
+      "research_timestamp": "2026-12-16T20:58:13.5924803+11:00",
+      "forecast_timestamp": null,
+      "individual_probabilities": null,
+      "joint_probabilities": null,
+      "highest_ranked_joint_outcome": null,
+      "decision": "PASS / NO_FORECAST / RESEARCH_ONLY",
+      "evidence_status": "Official pregame match page and both starting XIs verified before scheduled kick-off; full injury/suspension status incomplete. J1 absent from original, refreshed and reconciled soccer fitted groups; corners market unsupported; exact executable checkout unavailable; no model executed.",
+      "sources": [
+        "https://www.jleague.jp/match/j1/2026/121601/",
+        "https://www.jleague.jp/j1/game/",
+        "https://www.antlers.co.jp/en/blogs/mdp/2026-27-j116-mp",
+        "https://www.jleague.jp/club/kashima/",
+        "https://www.jleague.jp/club/machida/",
+        "https://weather.yahoo.co.jp/weather/jp/8/4020/8222.html",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/reconciled_2026_12_14/groups.csv",
+        "https://github.com/danisgreat/Sports-Research/blob/3442cc8463e6b311fe57917c50cd69c8b33e9b75/research/sport_models/README.md"
+      ],
+      "registration_status": "UNREGISTERED_UNSUPPORTED",
+      "registration_receipt": null,
+      "official_final_result": null,
+      "individual_market_grades": null,
+      "joint_outcome_grade": null
+    }
+  ]
+}

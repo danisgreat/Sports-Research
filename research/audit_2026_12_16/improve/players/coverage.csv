@@ -1,0 +1,8 @@
+lane,group,games,either_prior,both_prior
+basketball,Basketball/KBL,4254,4181,4167
+basketball,Basketball/NBA,15321,5226,4997
+basketball,Basketball/NBL,1045,763,755
+basketball,Basketball/WNBA,1632,905,902
+soccer,Soccer/J1 League,4692,4620,4600
+soccer_ft,Soccer/J1 League,4693,4621,4601
+corners,Soccer/J1 League,4692,4620,4600

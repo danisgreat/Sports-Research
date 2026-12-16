@@ -1,5 +1,7 @@
 # Sport-specific prediction models · 12 December 2026
 
+[Opponent-adjusted ratings for all ten sports, and a command for pasted requests](ratings_2026_12_15/README.md) is the newest research fit.
+
 [14 December update for all ten sports](refresh_2026_12_14/README.md) includes refitted local models, [supplied-line replay](refresh_2026_12_14/supplied.csv) and [example game logs](refresh_2026_12_14/examples.md). Use `python -m ml.sport_models log` with reviewed evidence for the separate individual and joint probability tables.
 
 [Projection ensembles, actual pair selection and prospective evaluation](decision_2026_12_13/README.md) covers the 38-request comparison, event simulations, new data and limitations.
