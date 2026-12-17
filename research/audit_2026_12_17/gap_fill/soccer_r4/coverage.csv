@@ -1,0 +1,123 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/Armenian Cup,2012,flashscore_results,5,2012-03-17,2012-04-29,FT_90:5
+Soccer/Bhutan Premier League,2012,flashscore_results,7,2012-12-15,2012-12-30,FT_90:7
+Soccer/Bhutan Premier League,2013,flashscore_results,23,2013-01-05,2013-02-24,FT_90:23
+Soccer/China FA Cup,2012,flashscore_results,30,2012-06-26,2012-11-18,FT_90:30
+Soccer/China FA Cup,2013,flashscore_results,42,2013-04-24,2013-12-07,FT_90:42
+Soccer/China FA Cup,2014,flashscore_results,50,2014-04-15,2014-11-22,FT_90:50
+Soccer/China FA Cup,2015,flashscore_results,50,2015-04-15,2015-11-29,FT_90:50
+Soccer/China FA Cup,2016,flashscore_results,69,2016-03-19,2016-11-27,FT_90:69
+Soccer/China FA Cup,2017,flashscore_results,70,2017-03-18,2017-11-26,FT_90:70
+Soccer/China League One,2012,flashscore_results,240,2012-03-17,2012-10-28,FT_90:240
+Soccer/China League One,2013,flashscore_results,240,2013-03-16,2013-11-02,FT_90:240
+Soccer/China League One,2014,flashscore_results,240,2014-03-15,2014-11-01,FT_90:240
+Soccer/China League One,2015,flashscore_results,240,2015-03-14,2015-11-01,FT_90:240
+Soccer/China League One,2016,flashscore_results,240,2016-03-12,2016-10-22,FT_90:240
+Soccer/China League One,2017,flashscore_results,240,2017-03-11,2017-10-28,FT_90:240
+Soccer/China League One,2018,flashscore_results,242,2018-03-10,2018-11-11,FT_90:242
+Soccer/China League One,2019,flashscore_results,243,2019-03-09,2019-11-10,FT_90:243
+Soccer/China League One,2020,flashscore_results,139,2020-09-12,2020-11-21,FT_90:139
+Soccer/China League One,2021,flashscore_results,310,2021-04-24,2021-12-30,FT_90:310
+Soccer/China League One,2022,flashscore_results,303,2022-06-08,2022-12-08,FT_90:303
+Soccer/China League One,2023,flashscore_results,240,2023-04-22,2023-11-05,FT_90:240
+Soccer/China League One,2024,flashscore_results,240,2024-03-09,2024-11-03,FT_90:240
+Soccer/China League One,2025,flashscore_results,240,2025-03-15,2025-11-08,FT_90:240
+Soccer/China League One,2026,flashscore_results,242,2026-03-14,2026-11-22,FT_90:242
+Soccer/Czech MOL Cup,2012,flashscore_results,15,2012-03-07,2012-05-02,FT_90:15
+Soccer/Denmark DBU Pokalen,2012,flashscore_results,5,2012-04-18,2012-05-17,FT_90:5
+Soccer/France Ligue 3,2011,flashscore_results,16,2011-12-16,2011-12-21,FT_90:16
+Soccer/France Ligue 3,2012,flashscore_results,370,2012-01-13,2012-12-22,FT_90:370
+Soccer/France Ligue 3,2013,flashscore_results,347,2013-01-05,2013-12-20,FT_90:347
+Soccer/France Ligue 3,2014,flashscore_results,302,2014-01-10,2014-12-19,FT_90:302
+Soccer/France Ligue 3,2015,flashscore_results,304,2015-01-09,2015-12-18,FT_90:304
+Soccer/France Ligue 3,2016,flashscore_results,317,2016-01-08,2016-12-21,FT_90:317
+Soccer/France Ligue 3,2017,flashscore_results,286,2017-01-13,2017-12-20,FT_90:286
+Soccer/France Ligue 3,2018,flashscore_results,286,2018-01-06,2018-12-21,FT_90:286
+Soccer/France Ligue 3,2019,flashscore_results,309,2019-01-06,2019-12-20,FT_90:309
+Soccer/France Ligue 3,2020,flashscore_results,216,2020-01-10,2020-12-18,FT_90:216
+Soccer/France Ligue 3,2021,flashscore_results,305,2021-01-08,2021-12-13,FT_90:305
+Soccer/France Ligue 3,2022,flashscore_results,300,2022-01-07,2022-12-16,FT_90:300
+Soccer/France Ligue 3,2023,flashscore_results,303,2023-01-06,2023-12-18,FT_90:303
+Soccer/France Ligue 3,2024,flashscore_results,286,2024-01-12,2024-12-14,FT_90:286
+Soccer/France Ligue 3,2025,flashscore_results,280,2025-01-10,2025-12-12,FT_90:280
+Soccer/France Ligue 3,2026,flashscore_results,279,2026-01-16,2026-12-12,FT_90:279
+Soccer/Israel State Cup,2012,flashscore_results,47,2012-01-03,2012-05-15,FT_90:47
+Soccer/Leagues Cup,2019,flashscore_results,7,2019-07-24,2019-09-19,FT_90:7
+Soccer/Leagues Cup,2021,flashscore_results,7,2021-08-11,2021-09-23,FT_90:7
+Soccer/Leagues Cup,2022,flashscore_results,5,2022-08-04,2022-09-23,FT_90:5
+Soccer/Leagues Cup,2023,flashscore_results,77,2023-07-22,2023-08-20,FT_90:77
+Soccer/Leagues Cup,2024,flashscore_results,77,2024-07-27,2024-08-25,FT_90:77
+Soccer/Leagues Cup,2025,flashscore_results,62,2025-07-29,2025-09-01,FT_90:62
+Soccer/Leagues Cup,2026,flashscore_results,62,2026-08-04,2026-09-07,FT_90:62
+Soccer/Lithuania I Lyga,2012,flashscore_results,135,2012-03-31,2012-10-27,FT_90:135
+Soccer/Lithuania I Lyga,2013,flashscore_results,160,2013-04-08,2013-10-27,FT_90:160
+Soccer/Lithuania I Lyga,2014,flashscore_results,194,2014-04-11,2014-11-02,FT_90:194
+Soccer/Lithuania I Lyga,2015,flashscore_results,294,2015-03-28,2015-10-31,FT_90:294
+Soccer/Lithuania I Lyga,2016,flashscore_results,240,2016-03-25,2016-10-23,FT_90:240
+Soccer/Lithuania I Lyga,2017,flashscore_results,210,2017-03-24,2017-10-21,FT_90:210
+Soccer/Lithuania I Lyga,2018,flashscore_results,172,2018-03-25,2018-10-20,FT_90:172
+Soccer/Lithuania I Lyga,2019,flashscore_results,216,2019-03-22,2019-10-27,FT_90:216
+Soccer/Lithuania I Lyga,2020,flashscore_results,129,2020-06-05,2020-10-31,FT_90:129
+Soccer/Lithuania I Lyga,2021,flashscore_results,184,2021-03-20,2021-11-06,FT_90:184
+Soccer/Lithuania I Lyga,2022,flashscore_results,242,2022-03-18,2022-11-26,FT_90:242
+Soccer/Lithuania I Lyga,2023,flashscore_results,234,2023-03-10,2023-11-21,FT_90:234
+Soccer/Lithuania I Lyga,2024,flashscore_results,240,2024-03-07,2024-11-08,FT_90:240
+Soccer/Lithuania I Lyga,2025,flashscore_results,242,2025-03-07,2025-11-23,FT_90:242
+Soccer/Lithuania I Lyga,2026,flashscore_results,240,2026-03-13,2026-11-22,FT_90:240
+Soccer/Men's club friendly,2011,flashscore_results,2,2011-12-23,2011-12-30,FT_90:2
+Soccer/Men's club friendly,2012,flashscore_results,3090,2012-01-03,2012-12-31,FT_90:3090
+Soccer/Men's club friendly,2013,flashscore_results,3058,2013-01-02,2013-11-18,FT_90:3058
+Soccer/Men's club friendly,2014,flashscore_results,2899,2014-01-02,2014-12-30,FT_90:2899
+Soccer/Men's club friendly,2015,flashscore_results,2991,2015-01-03,2015-12-30,FT_90:2991
+Soccer/Men's club friendly,2016,flashscore_results,1840,2016-07-09,2016-12-30,FT_90:1840
+Soccer/Men's club friendly,2017,flashscore_results,1696,2017-07-15,2017-12-31,FT_90:1696
+Soccer/Men's club friendly,2018,flashscore_results,1006,2018-07-28,2018-12-30,FT_90:1006
+Soccer/Men's club friendly,2019,flashscore_results,1679,2019-07-27,2019-12-29,FT_90:1679
+Soccer/Men's club friendly,2020,flashscore_results,1237,2020-08-29,2020-12-31,FT_90:1237
+Soccer/Men's club friendly,2021,flashscore_results,1013,2021-08-07,2021-12-31,FT_90:1013
+Soccer/Men's club friendly,2022,flashscore_results,1641,2022-07-30,2022-12-31,FT_90:1641
+Soccer/Men's club friendly,2023,flashscore_results,1104,2023-08-05,2023-12-31,FT_90:1104
+Soccer/Men's club friendly,2024,flashscore_results,1384,2024-08-03,2024-12-31,FT_90:1384
+Soccer/Men's club friendly,2025,flashscore_results,1154,2025-08-02,2025-12-31,FT_90:1154
+Soccer/Men's club friendly,2026,flashscore_results,938,2026-08-08,2026-12-13,FT_90:938
+Soccer/Mexico Liga Premier Serie A,2019,flashscore_results,182,2019-08-17,2019-11-24,FT_90:182
+Soccer/Mexico Liga Premier Serie A,2020,flashscore_results,260,2020-01-11,2020-12-16,FT_90:260
+Soccer/Mexico Liga Premier Serie A,2021,flashscore_results,340,2021-01-15,2021-12-18,FT_90:340
+Soccer/Mexico Liga Premier Serie A,2022,flashscore_results,363,2022-01-15,2022-11-13,FT_90:363
+Soccer/Mexico Liga Premier Serie A,2023,flashscore_results,485,2023-01-06,2023-11-29,FT_90:485
+Soccer/Mexico Liga Premier Serie A,2024,flashscore_results,566,2024-01-09,2024-12-22,FT_90:566
+Soccer/Mexico Liga Premier Serie A,2025,flashscore_results,528,2025-01-10,2025-11-23,FT_90:528
+Soccer/Mexico Liga Premier Serie A,2026,flashscore_results,423,2026-01-09,2026-11-29,FT_90:423
+Soccer/Prva Liga Republike Srpske,2012,flashscore_results,182,2012-03-10,2012-11-03,FT_90:182
+Soccer/Prva Liga Republike Srpske,2013,flashscore_results,182,2013-03-09,2013-11-09,FT_90:182
+Soccer/Prva Liga Republike Srpske,2014,flashscore_results,182,2014-03-08,2014-11-08,FT_90:182
+Soccer/Prva Liga Republike Srpske,2015,flashscore_results,187,2015-03-14,2015-11-26,FT_90:187
+Soccer/Prva Liga Republike Srpske,2016,flashscore_results,192,2016-03-05,2016-11-19,FT_90:192
+Soccer/Prva Liga Republike Srpske,2017,flashscore_results,192,2017-03-11,2017-11-25,FT_90:192
+Soccer/Prva Liga Republike Srpske,2018,flashscore_results,192,2018-03-17,2018-11-24,FT_90:192
+Soccer/Prva Liga Republike Srpske,2019,flashscore_results,154,2019-03-09,2019-11-09,FT_90:154
+Soccer/Prva Liga Republike Srpske,2020,flashscore_results,124,2020-03-07,2020-11-14,FT_90:124
+Soccer/Prva Liga Republike Srpske,2021,flashscore_results,240,2021-03-06,2021-11-21,FT_90:240
+Soccer/Prva Liga Republike Srpske,2022,flashscore_results,273,2022-03-05,2022-11-13,FT_90:273
+Soccer/Prva Liga Republike Srpske,2023,flashscore_results,308,2023-03-10,2023-12-01,FT_90:308
+Soccer/Prva Liga Republike Srpske,2024,flashscore_results,305,2024-03-02,2024-11-30,FT_90:305
+Soccer/Prva Liga Republike Srpske,2025,flashscore_results,258,2025-03-01,2025-11-30,FT_90:258
+Soccer/Prva Liga Republike Srpske,2026,flashscore_results,208,2026-02-28,2026-11-22,FT_90:208
+Soccer/Slovakia Slovnaft Cup,2012,flashscore_results,7,2012-03-07,2012-05-08,FT_90:7
+Soccer/UEFA Women's Champions League Qualifying,2024,flashscore_results,68,2024-09-04,2024-09-26,FT_90:68
+Soccer/UEFA Women's Champions League Qualifying,2025,flashscore_results,65,2025-07-30,2025-09-18,FT_90:65
+Soccer/UEFA Women's Champions League Qualifying,2026,flashscore_results,65,2026-07-22,2026-09-02,FT_90:65
+Soccer/UEFA Women's Europa Cup,2025,flashscore_results,69,2025-09-10,2025-11-20,FT_90:69
+Soccer/UEFA Women's Europa Cup,2026,flashscore_results,86,2026-02-11,2026-11-12,FT_90:86
+Soccer/Uganda Premier League,2011,flashscore_results,18,2011-12-16,2011-12-23,FT_90:18
+Soccer/Uganda Premier League,2012,flashscore_results,217,2012-01-03,2012-12-28,FT_90:217
+Soccer/Uganda Premier League,2013,flashscore_results,148,2013-01-01,2013-05-10,FT_90:148
+Soccer/Uzbekistan Pro Liga,2018,flashscore_results,146,2018-04-06,2018-11-26,FT_90:146
+Soccer/Uzbekistan Pro Liga,2019,flashscore_results,106,2019-04-03,2019-11-13,FT_90:106
+Soccer/Uzbekistan Pro Liga,2020,flashscore_results,80,2020-07-03,2020-12-01,FT_90:80
+Soccer/Uzbekistan Pro Liga,2021,flashscore_results,68,2021-03-22,2021-11-21,FT_90:68
+Soccer/Uzbekistan Pro Liga,2022,flashscore_results,130,2022-03-05,2022-11-21,FT_90:130
+Soccer/Uzbekistan Pro Liga,2023,flashscore_results,110,2023-03-15,2023-10-25,FT_90:110
+Soccer/Uzbekistan Pro Liga,2024,flashscore_results,112,2024-03-12,2024-11-28,FT_90:112
+Soccer/Uzbekistan Pro Liga,2025,flashscore_results,59,2025-04-03,2025-11-09,FT_90:59
+Soccer/Uzbekistan Pro Liga,2026,flashscore_results,178,2026-04-05,2026-12-05,FT_90:178

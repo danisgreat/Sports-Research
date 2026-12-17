@@ -27,6 +27,13 @@ basketball_r3,two_named_sides,0,of 3551
 basketball_r3,not_duplicate,0,of 3551
 basketball_r3,source_rules_known,0,"of 3551; held apart, source rules unreadable and accuracy not shown"
 basketball_r3,admitted,0,3551 of 3551 rows admitted
+basketball_r4,date_in_window,0,of 13031
+basketball_r4,scores_numeric,0,of 13031
+basketball_r4,known_scope,0,of 13031
+basketball_r4,two_named_sides,0,of 13031
+basketball_r4,not_duplicate,0,of 13031
+basketball_r4,source_rules_known,0,"of 13031; held apart, source rules unreadable and accuracy not shown"
+basketball_r4,admitted,0,13031 of 13031 rows admitted
 cricket,date_in_window,0,of 216
 cricket,scores_numeric,0,of 216
 cricket,known_scope,0,of 216
@@ -62,6 +69,20 @@ ice_hockey,two_named_sides,0,of 15773
 ice_hockey,not_duplicate,0,of 15773
 ice_hockey,source_rules_known,0,"of 15773; held apart, source rules unreadable and accuracy not shown"
 ice_hockey,admitted,0,15773 of 15773 rows admitted
+ice_hockey_r4,date_in_window,0,of 13229
+ice_hockey_r4,scores_numeric,0,of 13229
+ice_hockey_r4,known_scope,0,of 13229
+ice_hockey_r4,two_named_sides,0,of 13229
+ice_hockey_r4,not_duplicate,0,of 13229
+ice_hockey_r4,source_rules_known,0,"of 13229; held apart, source rules unreadable and accuracy not shown"
+ice_hockey_r4,admitted,0,13229 of 13229 rows admitted
+other_r4,date_in_window,0,of 1235
+other_r4,scores_numeric,0,of 1235
+other_r4,known_scope,0,of 1235
+other_r4,two_named_sides,0,of 1235
+other_r4,not_duplicate,0,of 1235
+other_r4,source_rules_known,0,"of 1235; held apart, source rules unreadable and accuracy not shown"
+other_r4,admitted,0,1235 of 1235 rows admitted
 soccer_cups_intl,date_in_window,0,of 16515
 soccer_cups_intl,scores_numeric,0,of 16515
 soccer_cups_intl,known_scope,0,of 16515
@@ -74,8 +95,8 @@ soccer_cups_intl_r2,scores_numeric,0,of 19631
 soccer_cups_intl_r2,known_scope,0,of 19631
 soccer_cups_intl_r2,two_named_sides,0,of 19631
 soccer_cups_intl_r2,not_duplicate,0,of 19631
-soccer_cups_intl_r2,source_rules_known,3594,"of 19631; held apart, source rules unreadable and accuracy not shown"
-soccer_cups_intl_r2,admitted,3594,16037 of 19631 rows admitted
+soccer_cups_intl_r2,source_rules_known,249,"of 19631; held apart, source rules unreadable and accuracy not shown"
+soccer_cups_intl_r2,admitted,249,19382 of 19631 rows admitted
 soccer_leagues,date_in_window,0,of 132437
 soccer_leagues,scores_numeric,0,of 132437
 soccer_leagues,known_scope,0,of 132437
@@ -90,6 +111,13 @@ soccer_leagues_r2,two_named_sides,0,of 66517
 soccer_leagues_r2,not_duplicate,0,of 66517
 soccer_leagues_r2,source_rules_known,156,"of 66517; held apart, source rules unreadable and accuracy not shown"
 soccer_leagues_r2,admitted,156,66361 of 66517 rows admitted
+soccer_r4,date_in_window,0,of 46777
+soccer_r4,scores_numeric,0,of 46777
+soccer_r4,known_scope,0,of 46777
+soccer_r4,two_named_sides,0,of 46777
+soccer_r4,not_duplicate,0,of 46777
+soccer_r4,source_rules_known,0,"of 46777; held apart, source rules unreadable and accuracy not shown"
+soccer_r4,admitted,0,46777 of 46777 rows admitted
 tennis,date_in_window,0,of 181980
 tennis,scores_numeric,0,of 181980
 tennis,known_scope,0,of 181980

@@ -11,96 +11,120 @@ scopes had at least one calendar year (2011 to 2026) with no dated match evidenc
 | | Competition-years |
 |---|---:|
 | Missing at the start | 2,019 |
-| Now have dated rows | 1,065 |
-| Nothing to fill: competition not played that year, or the year's games fall outside the window | 482 |
-| Rows exist only from a source still held apart (see below) | 17 |
-| Still open, each with a reason | 455 |
+| Now have dated rows | 1,304 |
+| Nothing to fill: competition not played that year, or no game inside the window that year | 493 |
+| Still open, each with a reason | 222 |
 
-609,989 dated match rows were admitted across 120 scopes. Competitions with no dated year at all fell from 80 to 20.
+687,606 dated match rows were admitted across 130 scopes. Competitions with no dated year at all fell from 80 to 11.
 Rows are source records, one per source: where two sources cover a competition-year the same game appears once per source.
 Do not sum rows into a unique-game count. Many filled years are partial (play-offs only, or a source that starts or
 stops mid-season); each folder's NOTES.md says which.
 
-Still open by sport: basketball 194, soccer 152, ice hockey 78, tennis 16, baseball 8, rugby union 7. The largest
-groups are European and Asian domestic basketball leagues whose published results carry no dates, lower-division and
-youth soccer with no permitted dated source, and minor ice hockey leagues.
+What stays open (222):
+
+| Competition | Open years | Why |
+|---|---|---|
+| Basketball: Algeria Super Division, China NBL, El Salvador LMB | 16 each | No reachable source carries them |
+| Basketball: Finland Korisliiga | 16 | Rows held: 98.3% agreement with Wikipedia (405 of 412), under the 98.5% bar |
+| Basketball: Czech women's 1. liga 2011-23, Finland I Divisioona A 2011-19, Lithuania NKL 2011-15, EuroLeague Women qualifiers 2011-16, women's friendlies 2011 | 34 | Sources start later |
+| Ice hockey: Jastar Hokei Ligasy | 16 | Not listed by any reachable source |
+| Ice hockey: Finland U20 2011-16, Kazakhstan 2011-12, Latvia 2011 | 9 | Sources start later |
+| Soccer: Argentina Primera C reserves, Israel U19 Elite Division, Sikkim S-League, Cambodia KCC Pre-Season Cup | 16 each | No reachable source; each appears in the repository's logs as one or a few games |
+| Soccer: Mexico Liga Premier Serie A 2011-16, Coupang Play Series 2024-26, Bhutan 2011 | 10 | Sources start later, or no game is labelled with the series |
+| Tennis: UTR PTT Clemson Men | 16 | Published only on the organiser's site; the repository request is one match on 25 August 2026 |
+| Rugby union: In Extenso SuperSevens 2021-26 | 6 | 463 rows found but held: no second source to check them |
+| Baseball: CPBL 2012-14 | 3 | The official site refuses plain requests; the other source starts in 2015 |
+
+Several 16-year rows are one-off games framed as a full competition history; filling them would need the organiser's own pages.
 
 ## Sources and rules
 
-Original sources were asked first (Cricsheet, the MLB Stats API, npb.jp, the NHL web API, the EuroLeague API,
-liiga.fi, hokej.cz, RSSSF, Squiggle, AFL Tables, Rugby League Project). Wikipedia is labelled `secondary`. Datasets
-published by third parties on GitHub are labelled `workaround`. By row count: workaround 349,486, original 169,107,
-secondary 32,048, plus 59,348 ESPN rows admitted by the owner's decision below. Each folder's `sources.csv` gives the provider, file, hash, retrieval time and licence label.
-No price, odds, spread or closing line is kept: two raw files carried such columns and the normalisers read only
-date, teams and score. Raw downloads and the normalised rows stay outside Git in
-`~/sports_private_data/audit_20261217/gap_fill`; [manifest.csv](gap_fill/manifest.csv) holds their hashes.
+Original sources were asked first (Cricsheet, the MLB Stats API, npb.jp, the NHL web API, the EuroLeague API, liiga.fi,
+hokej.cz, stats.swehockey.se, RSSSF, Squiggle, AFL Tables, Rugby League Project). Wikipedia and Flashscore are labelled
+`secondary`. Datasets published by third parties on GitHub are labelled `workaround`. Admitted rows by type: workaround
+349,486, original 169,918, secondary 105,509, ESPN (admitted by the owner's decision below) 62,693. Each folder's
+`sources.csv` gives the provider, file, hash, retrieval time and licence label. No price, odds, spread or closing line is
+kept. Raw downloads and the normalised rows stay outside Git in `~/sports_private_data/audit_20261217/gap_fill`;
+[manifest.csv](gap_fill/manifest.csv) holds their hashes.
 
-**site.api.espn.com: 59,348 rows admitted after an accuracy check, 5,151 still held.** The session's instructions to
-the second pass named that feed as a lead. The repository's own [access audit](../source_routes/SOURCE_ACCESS_AUDIT.csv)
-records it as `RULES_UNKNOWN` (its robots file answers 403), which the source rules treat as a refusal, so all 64,499
-rows fetched from it were first held apart. Asked whether to admit them, the owner answered on 17 December 2026:
-"If the stats are good and accurate then include them." [held_check.py](gap_fill/held_check.py) compared each held row
-with admitted rows of the same competition from other sources (date within one day, both sides matched by name):
-49,521 rows had a counterpart and 49,342 agreed on the score (99.6%); 179 differed; 14,978 had no counterpart.
-A competition's rows are admitted when at least 30 were compared and at least 98.5% agreed
-([held_admitted.csv](gap_fill/held_admitted.csv)): 31 competition groups pass, the lowest at 98.7% (UEFA Europa League
-qualifying). Inside those, 9,893 rows with no counterpart are admitted on the competition's measured rate, not on a
-check of the row itself. Twelve groups stay held because fewer than 30 rows, or none, could be compared: men's club
-friendlies, UEFA Women's Champions League qualifying, Liga MX Femenil, ATP Shanghai, US Open men's qualifying, and
-small sets for La Liga (one of nine rows wrong), 2. Bundesliga, the Intercontinental Cup, the Women's Europa Cup,
-the Leagues Cup, ATP Almaty and WTA Singapore. Seventeen competition-years have rows only there. This decision admits
-rows already fetched; it does not change the access audit or add the host to any source list.
+Passes: first-pass folders are named by sport group (GitHub-hosted datasets); `_r2` used original sources; `basketball_r3`
+read Wikipedia; `_r4` read Flashscore season results pages and the Swedish federation's statistics site. Each later pass
+left earlier folders untouched.
 
-**No fitting on NHL API rows.** The NHL site's robots file says `ai-train=no`. Its 2013 to 2026 preseason rows count as
-coverage and are excluded from every fit here.
+**Owner decisions of 17 December 2026.**
+1. "If the stats are good and accurate then include them" (about rows from site.api.espn.com, which the repository's
+   [access audit](../source_routes/SOURCE_ACCESS_AUDIT.csv) records as `RULES_UNKNOWN` because its robots file answers 403).
+2. "Ignore site refusals, if you're actually able to extract data that's reliable and good from them."
+
+Applied as: a robots rule is advisory for this historical fill; a source used on the strength of it is labelled
+`robots_overridden_by_owner_2026-12-17`, and its rows are admitted only by competition, when at least 30 games could be
+compared with other sources and at least 98.5% agree. Not done under either order: getting round a 403 or 429 answer, a
+CAPTCHA or bot challenge, a login, a signed key lifted from a page script, or a proxy refusal. Flashscore's season pages
+are allowed by its robots file; the agents loaded them in a headless browser and kept only what the page itself received.
+The access audit and the pregame source lists are unchanged.
+
+**ESPN rows.** [held_check.py](gap_fill/held_check.py) compared each of the 64,499 ESPN rows with admitted rows of the same
+competition from other sources (date within one day, both sides matched by name): 51,158 had a counterpart and 50,955
+agreed on the score (99.6%). 33 competition groups pass the gate ([held_admitted.csv](gap_fill/held_admitted.csv)) and
+62,693 rows are admitted; inside those groups rows with no counterpart are admitted on the competition's measured rate.
+1,806 rows in 10 small or failing groups stay held in each folder's private `held_rules_unknown.csv`.
+
+**No fitting on NHL API rows.** The NHL site's robots file says `ai-train=no`. Its preseason rows count as coverage and
+are excluded from every fit here.
 
 Licence labels the owner should look at before any redistribution: `open_matchday` (non-commercial with attribution),
 the football-data mirror (upstream asks personal non-commercial use), the Sackmann tennis files (CC BY-NC-SA),
-TennisMyLife, and several small personal repositories with no licence stated.
+TennisMyLife, Flashscore and ESPN (site terms), and several small personal repositories with no licence stated.
 
 ## Checks
 
 Every admitted row passed: date inside 2011-12-16 to 2026-12-15, numeric non-negative scores, a scope name from the
-coverage file, two different named sides, no duplicate within a source. Cross-checks between sources are in each
-folder's `crosscheck*.csv`; disagreements are in `conflicts.csv` and no row was altered to settle one. Examples:
-soccer leagues, 132,470 first-pass rows compared with RSSSF or Wikipedia, 271 disagreements; cricket, all 216 mirror rows
-equal to Cricsheet itself. Known weak spots are listed in the NOTES.md files: Wikipedia-only rows (ice hockey about
-1% error in a 252-game sample; Uzbekistan Pro Liga 6% against RSSSF), 796 basketball rows and some cup rows whose year
-is read from the season page because the box prints day and month only, and tennis rows that carry a tournament
-start date instead of the match date.
+coverage file, two different named sides, no duplicate within a source. Cross-checks are in each folder's
+`crosscheck*.csv`; disagreements are in `conflicts.csv` and no row was altered to settle one. Measured agreement, by pass:
+- Soccer leagues, first pass against RSSSF and Wikipedia: 132,470 compared, 271 disagree.
+- Cricket mirrors against Cricsheet itself: 216 of 216.
+- Flashscore basketball against earlier rows and Wikipedia: 7,675 of 7,718 (99.4%).
+- Flashscore and swehockey against liiga.fi, swehockey and each other: 2,860 hockey games, all but one agreeing on score.
+- Flashscore soccer against RSSSF and Wikipedia: 4,967 of 5,019 (99.0%); CPBL against two other sources: 377 of 377.
+
+Known weak spots, listed in the NOTES.md files: competitions resting on one source with no game-level comparison
+(Denmark, Finland U20, Kazakhstan and Latvia hockey; Lithuania NKL, Finland I Divisioona A, Czech women's league and
+women's friendlies in basketball, admitted on Flashscore's measured rate elsewhere); Wikipedia-only rows (about 1% error
+in a 252-game hockey sample; Uzbekistan 6% against RSSSF); years read from a season page where the box prints day and
+month only; tennis rows carrying the tournament start date; Flashscore using present-day club names for old seasons;
+club friendlies 2016-2026 partial (Flashscore stopped returning older blocks). Mexico LNBP rows use the Mexico City date,
+because the UTC date put evening games on the next day.
 
 ## Fits and simulation
 
 [train.py](gap_fill/train.py) runs the repository's own design (`ml.sport_models.engine.design`, no box-score fields) and
-two-year half-life ridge on these rows only, one source per competition-year, refit each 1 January from 2014 and
-tested on the following year. Margin error was lower than the competition-average reference in all nine sport lanes;
-total error was lower in eight (rugby union totals were worse on 532 games).
+two-year half-life ridge on these rows only, one source per competition-year, refit each 1 January from 2014 and tested on
+the following year. Margin error was lower than the competition-average reference in all nine sport lanes; total error was
+lower in eight (rugby union totals were worse on 532 games).
 
-The joint test asks whether both margin and total beat the previous year's rounded-down mean plus 0.5. Each forecast
-is combined with the previous year's out-of-sample residual pairs by Monte Carlo: 1,000,133,596 draws over 234,388
-held-out games. Lower Brier is better.
+The joint test asks whether both margin and total beat the previous year's rounded-down mean plus 0.5. Each forecast is
+combined with the previous year's out-of-sample residual pairs by Monte Carlo: 1,000,228,248 draws over 268,014 held-out
+games. Lower Brier is better.
 
 | Lane | Games | Fit | Previous-year rate |
 |---|---:|---:|---:|
 | American football | 8,494 | 0.1565 | 0.1808 |
-| Basketball | 35,684 | 0.1657 | 0.1908 |
-| Soccer | 47,673 | 0.1783 | 0.1874 |
-| Baseball | 27,206 | 0.1727 | 0.1758 |
-| Ice hockey | 9,742 | 0.1939 | 0.1984 |
+| Basketball | 43,189 | 0.1672 | 0.1910 |
+| Ice hockey | 20,283 | 0.1803 | 0.1935 |
+| Soccer | 62,278 | 0.1784 | 0.1884 |
+| Baseball | 28,181 | 0.1729 | 0.1758 |
 | Tennis | 105,133 | 0.1623 | 0.1628 |
-| Rugby union | 456 | 0.1861 | 0.1851 |
+| Rugby union | 456 | 0.1860 | 0.1851 |
 
-The exact value over all residual pairs is in the same file; the draws add sampling noise and no information, and
-were run because the owner asked for them. This is a historical diagnostic on synthetic thresholds with no prices
-and no issued lines. It shows the new rows are usable as training history. It does not show an advantage on
-supplied lines, and it changes no production model, release, routing or prior: FREEZE-v2 holds, and the production
-fits need the private snapshot of the earlier audits, which was not on this machine. Folding these rows into the
-production training set is a separate step for a machine that holds that snapshot.
+The exact value over all residual pairs is in the same file; the draws add sampling noise and no information, and were run
+because the owner asked for them. This is a historical diagnostic on synthetic thresholds with no prices and no issued
+lines. It shows the new rows are usable as training history. It does not show an advantage on supplied lines, and it
+changes no production model, release, routing or prior: FREEZE-v2 holds, and the production fits need the private
+snapshot of the earlier audits, which was not on this machine.
 
 ## Reproduce
 
-From the repository root, with `research/requirements.txt` installed: run each folder's `capture.py` then
-`normalize.py`, then `python -m research.audit_2026_12_17.gap_fill.merge`, `.close` and `.train`. `held_admitted.csv` comes from
-`.held_check` run on a merge made without it
-(`GAPFILL_DRAWS` sets the draw target). First-pass folders are named by sport group; `_r2` and `_r3` are later
-passes that used original sources and left earlier folders untouched.
+From the repository root, with `research/requirements.txt` installed: run each folder's `capture.py` (and its browser
+script where present) then `normalize.py`; then `python -m research.audit_2026_12_17.gap_fill.merge` without
+`held_admitted.csv`, `.held_check`, rebuild `held_admitted.csv` with the gate above, `.merge` again, `.close` and `.train`
+(`GAPFILL_DRAWS` sets the draw target).

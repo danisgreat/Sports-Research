@@ -1,11 +1,11 @@
-sport,HELD,NOT_PLAYED,OPEN
-American Football,0,7,0
-Australian Football,0,7,0
-Baseball,0,8,8
-Basketball,0,110,194
-Cricket,0,112,0
-Ice Hockey,0,7,78
-Rugby League,0,21,0
-Rugby Union,0,11,7
-Soccer,17,138,152
-Tennis,0,61,16
+sport,NOT_PLAYED,OPEN
+American Football,7,0
+Australian Football,7,0
+Baseball,8,3
+Basketball,111,98
+Cricket,112,0
+Ice Hockey,7,25
+Rugby League,21,0
+Rugby Union,12,6
+Soccer,147,74
+Tennis,61,16
