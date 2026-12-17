@@ -5,7 +5,7 @@ import glob, html, os, re
 SCOPES = [(r"_K_League_1$", "Soccer/K League 1"), (r"Liga_MX_Femenil_season$", "Soccer/Liga MX Femenil"),
           (r"MLS_Next_Pro_season$", "Soccer/MLS NEXT Pro"), (r"Uzbekistan_Pro_League$", "Soccer/Uzbekistan Pro Liga"),
           (r"Serie_A_de_M.xico_season$", "Soccer/Mexico Liga Premier Serie A")]
-OTHER = re.compile(r"promotion|relegation play|campe[oó]n de campe|super ?cup|supercopa|friendl|pre-?season|serie b|"
+OTHER = re.compile(r"promotion|relegation play|camp.{1,2}n de campe|super ?cup|supercopa|friendl|pre-?season|serie b|"
                    r"final de ascenso|all-star|^play-off$", re.I)
 PO = re.compile(r"play-?off|liguilla|final|semi|quarter|reclass|round of|knockout|cup", re.I)
 
@@ -79,10 +79,18 @@ def run(RAW, admit, excluded, undated):
                    "", "wiki", ref]
             if not m:
                 continue  # fixture not played / no numeric score
-            if OTHER.search(label):
+            if OTHER.search(re.sub(r"Liguilla de Ascenso \(Promotion Playoffs\)", "Liguilla de Ascenso", label)):
                 excluded.append(rec + ["OTHER_COMPETITION_ON_SEASON_PAGE"]); continue
             if re.search(r"awarded|walkover|w/o|abandon|annul|forfeit", sc + " " + txt(ch)[:0], re.I):
                 excluded.append(rec + ["AWARDED_OR_ABANDONED_OR_VOID"]); continue
+            if not date and scope == "Soccer/MLS NEXT Pro" and re.match(r"^\d{4}_", key):
+                # box shows day and month only; the page is one calendar-year season, the year is the page's season year
+                fd = re.search(r'<div class="fdate">(.*?)</div>', ch, re.S)
+                md = re.search(r"\b([A-Z][a-z]+) (\d{1,2})\b", txt(fd.group(1))) if fd else None
+                if md and md.group(1) in MONTHS:
+                    date = "%s-%02d-%02d" % (key[:4], MONTHS[md.group(1)], int(md.group(2)))
+                    rec[3] = date
+                    ref += " | year_from_season_page_title"
             if not date:
                 undated.append(rec + ["NO_ISO_DATE_IN_BOX"]); continue
             body = txt(ch)
@@ -93,4 +101,6 @@ def run(RAW, admit, excluded, undated):
                 ep = ("AET" if aet else "UNKNOWN_ET") + ";PENS_SEPARATE"
                 ref += f" | pens={pens.group(1)}-{pens.group(2)}"
             stage = "PLAYOFF" if PO.search(label) else "REG"
+            if scope == "Soccer/K League 1":
+                stage = "REG"  # "Final Round" is the league's split round; relegation play-offs are excluded above
             admit(scope, season, date, home, away, int(m.group(1)), int(m.group(2)), "", stage, ep, "wiki", ref)

@@ -160,6 +160,12 @@ def wiki_rows():
         h = re.sub(r"\sdata-mw='[^']*'", "", h)
         h = re.sub(r'\sdata-mw="[^"]*"', "", h)
         # tokens: headings and the two kinds of football box
+        # year stated once for the whole tournament: infobox "Dates 8 January–27 November 2016" (both ends in one year)
+        ib = h.find('class="infobox')
+        mi = re.search(r"Dates\s*(\d{1,2}\s+[A-Z][a-z]+)\s*[–-]\s*(\d{1,2}\s+[A-Z][a-z]+)\s+(\d{4})", text(h[ib:h.find("</table>", ib)])) if ib >= 0 else None
+        ibox_year = mi.group(3) if mi else None
+        ibox_lo = full_date(mi.group(1) + " " + mi.group(3)) if mi else None
+        ibox_hi = full_date(mi.group(2) + " " + mi.group(3)) if mi else None
         toks = [(m.start(), "H" + m.group(1), m.group(2)) for m in re.finditer(r"<h([234])\b[^>]*>(.*?)</h\1>", h, flags=re.S)]
         toks += [(m.start(), "FB", "") for m in re.finditer(r'<div[^>]*class="footballbox"', h)]
         toks += [(m.start(), "CB", "") for m in re.finditer(r'<table[^>]*class="[^"]*football-box-collapsible[^"]*"', h)]
@@ -193,6 +199,12 @@ def wiki_rows():
                     continue
                 dt, hn, sc, an = text(tds[0]), text(tds[1]), text(tds[2]), text(tds[3])
             date = full_date(dt)
+            yflag = ""
+            if not date and ibox_year and re.fullmatch(r"\d{1,2}\s+[A-Z][a-z]+", dt.strip()):
+                date = full_date(dt.strip() + " " + ibox_year)
+                if not (date and ibox_lo and ibox_hi and ibox_lo <= date <= ibox_hi):
+                    date = None  # outside the stated tournament dates: the year is not certain
+                yflag = " year_from_infobox_dates=" + ibox_year if date else ""
             ps = wiki_score(sc)
             hn, an = clean_team(hn), clean_team(an)
             if not date:
@@ -223,12 +235,44 @@ def wiki_rows():
             ref = f"wiki:{key} box#{stats[(key, 'boxes')]} score_cell='{sc}'"
             if has_pens and pens:
                 ref += f" pens={pens.group(1)}-{pens.group(2)}"
+            ref += yflag
             rows.append(dict(scope=scope, sport="Soccer", season=season, date=date, home=hn, away=an, home_score=str(ps[0]),
                              away_score=str(ps[1]), neutral="", stage=stage, endpoint=ep, source_id="wikipedia_en",
                              source_ref=ref, _key=key))
     for k, v in sorted(stats.items()):
         if k[1] != "boxes":
             log("wiki", k[0], k[1], v)
+    return rows
+
+
+def coupang_rows():
+    """K League All-Star Game page: a box is admitted only when its own year section names the 'Coupang Play Series'."""
+    f = os.path.join(RAW, "wiki", "x_kleague_allstar.html")
+    rows = []
+    if not os.path.exists(f):
+        return rows
+    h = open(f, encoding="utf8").read()
+    h = re.sub(r"\sdata-mw='[^']*'", "", h)
+    h = re.sub(r'\sdata-mw="[^"]*"', "", h)
+    hs = [(m.start(), text(m.group(2))) for m in re.finditer(r"<h([234])\b[^>]*>(.*?)</h\1>", h, flags=re.S)]
+    for i, (p, t) in enumerate(hs):
+        if not re.fullmatch(r"20\d\d", t):
+            continue
+        seg = h[p:hs[i + 1][0] if i + 1 < len(hs) else len(h)]
+        named = "Coupang Play Series" in text(seg)
+        for n, b in enumerate(re.finditer(r'<div[^>]*class="footballbox"', seg), 1):
+            s = seg[b.start():b.start() + 20000]
+            g = lambda c, tag: text(re.search(r'class="%s"[^>]*>(.*?)</%s>' % (c, tag), s, flags=re.S).group(1))
+            date, ps = full_date(g("fdate", "div")), wiki_score(g("fscore", "th"))
+            if not (date and ps):
+                continue
+            if not named:
+                log("coupang: box not admitted, section does not name the series", t, date, g("fhome", "th"), g("fscore", "th"), g("faway", "th"))
+                continue
+            rows.append(dict(scope="Soccer/Coupang Play Series", sport="Soccer", season=t, date=date, home=clean_team(g("fhome", "th")),
+                             away=clean_team(g("faway", "th")), home_score=str(ps[0]), away_score=str(ps[1]), neutral="", stage="",
+                             endpoint="FT_90" if not ps[2].strip() else "UNKNOWN_ET", source_id="wikipedia_en",
+                             source_ref=f"wiki:x_kleague_allstar section {t} box#{n} score_cell='{g('fscore', 'th')}'", _key="x_kleague_allstar"))
     return rows
 
 
@@ -366,7 +410,26 @@ def compare(scope, A, B, tol, conflicts, label_a, label_b):
 
 def main():
     espn = espn_rows()
-    wiki = wiki_rows()
+    wiki = wiki_rows() + coupang_rows()
+    # quarantine: a box dated after the same page's Final (and not itself in a Final section) has an impossible date
+    fin = {}
+    for r in wiki:
+        if re.fullmatch(r"finals?", r["stage"].split(" / ")[-1].strip().lower()):
+            fin[r["_key"]] = max(fin.get(r["_key"], ""), r["date"])
+    keep, susp = [], []
+    for r in wiki:
+        last = r["stage"].split(" / ")[-1].strip().lower()
+        if r["_key"] in fin and r["date"] > fin[r["_key"]] and "final" not in r["stage"].lower().replace("semi-final", "").replace("quarter-final", "").replace("semifinal", "").replace("quarterfinal", ""):
+            susp.append(r)
+        else:
+            keep.append(r)
+    with open(os.path.join(PRIV, "suspect_rows.csv"), "w", newline="", encoding="utf8") as f:
+        w = csv.DictWriter(f, fieldnames=HDR + ["reason"], extrasaction="ignore")
+        w.writeheader()
+        for r in susp:
+            w.writerow(dict(r, reason="DATE_AFTER_FINAL_ON_SAME_PAGE final=" + fin[r["_key"]]))
+    log("wiki rows quarantined (dated after the page's own Final)", len(susp), dict(collections.Counter(r["_key"] for r in susp)))
+    wiki = keep
     rs = rsssf_rows()
     log("espn completed events parsed", len(espn), "| wiki boxes with full date+score", len(wiki), "| rsssf cup lines", len(rs))
     conflicts = []

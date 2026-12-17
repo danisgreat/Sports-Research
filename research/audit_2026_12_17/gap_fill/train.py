@@ -7,6 +7,7 @@ model, release, routing or prior is changed, and nothing here uses a price.
 """
 
 import json
+import os
 import re
 import sys
 import zlib
@@ -26,7 +27,6 @@ PRIVATE = Path.home() / "sports_private_data/audit_20261217/gap_fill"
 OUT = PRIVATE / "models"
 R = HERE / "results"
 CUT = date(2026, 12, 16)
-import os
 DRAWS_TARGET = int(os.environ.get("GAPFILL_DRAWS", 1_000_000_000))
 LANES = {
     "Soccer": "soccer",
@@ -151,7 +151,7 @@ def train(sport, d, draws):
     known = d.known.to_numpy()
     d["ready"] = ok
     folds = []
-    for yr in range(2021, 2027):
+    for yr in range(2014, 2027):
         cut = date(yr, 1, 1).toordinal()
         tr = ok & (known <= cut)
         test = ok & d.year.eq(yr).to_numpy()
@@ -187,7 +187,8 @@ def train(sport, d, draws):
     joint, used = simulate(pred, rng, draws)
     for r in joint:
         r["sport"] = s
-    final = fit(s, x[ok], y[ok], known[ok], CUT.toordinal())
+    last = ok & (known <= CUT.toordinal())
+    final = fit(s, x[last], y[last], known[last], CUT.toordinal())
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / (s + "_model.json")
     path.write_text(json.dumps({"sport": s, "through": CUT.isoformat(), "endpoint": ["margin", "total"], "fields": [],
@@ -202,6 +203,7 @@ def train(sport, d, draws):
 
 def main():
     d = pd.read_csv(PRIVATE / "combined.csv", dtype=str, keep_default_na=False)
+    d = d[d.fit_allowed.eq("1")].copy()
     sports = sys.argv[1:] or list(LANES)
     # First pass counts held games so the draws per game can be set to reach the target in total.
     dry = {sp: train(sp, d, 1) for sp in sports}

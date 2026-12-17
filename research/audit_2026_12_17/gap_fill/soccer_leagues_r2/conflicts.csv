@@ -1,5 +1,4 @@
 scope,conflict_type,source_a,date_a,home_a,away_a,score_a,endpoint_a,source_b,date_b,home_b,away_b,score_b,endpoint_b,resolution
-Soccer/Algeria Ligue 1,DATE,schochastics,2015-08-25,USM Alger,ES Sétif,2-1,FT_90,rsssf,2015-08-15,USM Alger,ES Sétif,2-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Algeria Ligue 1,SCORE,schochastics,2021-07-04,Olympique Medea,ES Sétif,3-1,FT_90,rsssf,2021-07-04,Olympique Médéa,ES Sétif,3-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Allsvenskan,SCORE,fdcouk_mirror,2013-03-31,Syrianska,Kalmar,0-3,FT_90,espn,2013-03-31,Syrianska FC,Kalmar FF,0-1,FT_90,THIRD_SOURCE: schochastics agrees with first_pass; swe_tm agrees with first_pass (no row changed)
 Soccer/Allsvenskan,SCORE,fdcouk_mirror,2014-10-05,Halmstad,Atvidabergs,1-3,FT_90,espn,2014-10-05,Halmstad,Atvidabergs FF,1-2,FT_90,THIRD_SOURCE: schochastics agrees with first_pass; swe_tm agrees with first_pass; wfr_fbref agrees with first_pass (no row changed)
@@ -95,6 +94,20 @@ Soccer/Denmark Superliga,SCORE,schochastics,2016-05-21,Nordsjælland,AGF,3-3,FT_
 Soccer/Denmark Superliga,SCORE,wfr_fbref,2014-11-09,SønderjyskE,Odense,2-1,FT_90,espn,2014-11-09,Sønderjyske Fodbold,Odense BK,1-0,FT_90,THIRD_SOURCE: fdcouk_mirror agrees with first_pass; schochastics agrees with first_pass (no row changed)
 Soccer/Denmark Superliga,SCORE,wfr_fbref,2015-10-23,Hobro,AGF,3-1,FT_90,espn,2015-10-23,Hobro IK,AGF,3-0,FT_90,THIRD_SOURCE: fdcouk_mirror agrees with first_pass; schochastics agrees with first_pass (no row changed)
 Soccer/Denmark Superliga,SCORE,wfr_fbref,2016-05-21,Nordsjælland,AGF,3-3,FT_90,espn,2016-05-21,FC Nordsjælland,AGF,2-0,FT_90,THIRD_SOURCE: fdcouk_mirror agrees with first_pass; schochastics agrees with first_pass (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,of_world,2023-10-27,Al Masry Club,Pyramids FC,2-3,FT_90,rsssf,2023-10-27,Pyramids,Masry,3-2,FT_90,THIRD_SOURCE: schochastics agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2013-02-02,Ghazl El Mehalla,Al Ahly,0-1,FT_90,rsssf,2013-02-02,Ahly,G Mehalla,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2013-03-21,El Entag El Harby,Ismaily,0-1,FT_90,rsssf,2013-03-21,Ismaily,Intag Harby,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2014-12-02,Al Mokawloon,Wady Degla,0-1,FT_90,rsssf,2014-12-02,Wadi Degla,Mokawloon,1-0,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2017-09-30,El Daklyeh,Misr El Maqasha,2-1,FT_90,rsssf,2017-09-30,Misr Maqasah,Dakhleya,1-2,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2018-03-30,Misr El Maqasha,ENPPI,0-0,FT_90,rsssf,2018-03-30,ENPPI,Misr Maqasah,0-0,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2018-04-27,Al Ittihad,El Raja,2-2,FT_90,rsssf,2018-04-27,Razja'h,Ittihad,2-2,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2018-09-21,Misr El Maqasha,El Entag El Harby,2-1,FT_90,rsssf,2018-09-21,Intag Harby,Misr Maqasah,1-2,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2018-11-03,Al Masry,Ismaily,0-0,FT_90,rsssf,2018-11-03,Ismaily,Masry,0-0,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2018-11-21,Haras El Hodood,Al Masry,3-0,FT_90,rsssf,2018-11-21,Masry,Haras Hodoud,0-3,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2019-03-03,El Entag El Harby,Misr El Maqasha,1-3,FT_90,rsssf,2019-03-03,Misr Maqasah,Intag Harby,3-1,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2019-05-10,Al Masry,Haras El Hodood,0-1,FT_90,rsssf,2019-05-10,Haras Hodoud,Masry,1-0,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2021-01-14,Ghazl El Mehalla,Aswan,1-1,FT_90,rsssf,2021-01-14,Aswan,Ghazl Mehalla,1-1,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
+Soccer/Egyptian Premier League,HOME_AWAY_SWAPPED,schochastics,2021-10-26,ENPPI,Zamalek,0-2,FT_90,rsssf,2021-10-26,Zamalek,ENPPI,2-0,FT_90,THIRD_SOURCE: of_world agrees with original (no row changed)
 Soccer/Eredivisie,SCORE,schochastics,2012-05-10,NEC Nijmegen,Vitesse,3-2,FT_90,espn,2012-05-10,NEC Nijmegen,Vitesse,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Guatemala Liga Nacional,SCORE,schochastics,2012-02-25,CD Marquense,Juventud Retalteca,4-0,FT_90,espn,2012-02-25,Marquense,Juventud Retalteca,2-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Guatemala Liga Nacional,SCORE,schochastics,2012-04-16,Municipal,Club Deportivo Zacapa,3-0,FT_90,espn,2012-04-15,Municipal,Zacapa,2-1,FT_90,UNRESOLVED_BOTH_KEPT
@@ -128,11 +141,11 @@ Soccer/Guatemala Liga Nacional,SCORE,schochastics,2023-05-14,Municipal,Antigua G
 Soccer/Guatemala Liga Nacional,SCORE,schochastics,2023-08-20,Malacateco,Xinabajul,3-1,FT_90,espn,2023-08-20,CD Malacateco,Xinabajul,4-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Guatemala Liga Nacional,SCORE,schochastics,2024-02-03,Municipal,Mixco,0-0,FT_90,espn,2024-02-03,Municipal,Deportivo Mixco,0-3,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Guatemala Liga Nacional,SCORE,schochastics,2025-01-19,CD Marquense,Xinabajul,2-0,FT_90,espn,2025-01-19,Marquense,Xinabajul,0-3,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/Indian Super League,SCORE_ENDPOINT_DIFFERS,wfr_fbref,2023-03-12,Bengaluru,Mumbai City,1-1,FT_90,espn,2023-03-12,Bengaluru FC,Mumbai City FC,1-2,UNKNOWN_ET;PENS_SEPARATE,UNRESOLVED_BOTH_KEPT
+Soccer/Indian Super League,HOME_AWAY_SWAPPED,r2:rsssf,2015-10-07,Atlético de Kolkata,FC Goa,1-1,FT_90,espn,2015-10-07,FC GOA,ATK,1-1,FT_90,THIRD_SOURCE: wfr_fbref agrees with original (no row changed)
+Soccer/Indian Super League,SCORE_ENDPOINT_DIFFERS,wfr_fbref,2023-03-12,Bengaluru,Mumbai City,1-1,FT_90,espn,2023-03-12,Bengaluru FC,Mumbai City FC,1-2,UNKNOWN_ET;PENS_SEPARATE,THIRD_SOURCE: r2:rsssf agrees with original (no row changed)
+Soccer/Indian Super League,HOME_AWAY_SWAPPED,wfr_fbref,2015-10-07,Goa,Kolkata,1-1,FT_90,rsssf,2015-10-07,Atlético de Kolkata,FC Goa,1-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Indian Super League,SCORE_ENDPOINT_DIFFERS,wfr_fbref,2023-03-12,Bengaluru,Mumbai City,1-1,FT_90,rsssf,2023-03-12,Bengaluru FC,Mumbai City FC,1-2,AET;PENS_SEPARATE,UNRESOLVED_BOTH_KEPT
 Soccer/K League 1,SCORE,wfr_fbref,2017-07-19,Jeonbuk,Gwangju,4-1,FT_90,rsssf,2017-07-19,Jeonbuk,Gwangju,3-1,FT_90,THIRD_SOURCE: schochastics agrees with original (no row changed)
-Soccer/Kazakhstan Premier League,DATE,schochastics,2016-05-09,Aktobe,Atyrau,1-0,FT_90,rsssf,2016-05-01,Aqtöbe,Atirau,1-0,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/Kazakhstan Premier League,DATE,schochastics,2016-05-09,Irtysh Pavlodar,FC Taraz,2-1,FT_90,rsssf,2016-05-01,Yertis,Taraz,2-1,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/Kazakhstan Premier League,DATE,schochastics,2016-05-09,Ordabasy Shymkent,FC Shakhter Karagandy,2-0,FT_90,rsssf,2016-05-01,Ordabasi,Shakhtyor,2-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/La Liga,SCORE,fdcouk_mirror,2011-12-18,Granada,Levante,2-1,FT_90,espn,2011-12-18,Granada,Levante,0-0,FT_90,THIRD_SOURCE: wfr_fbref agrees with first_pass (no row changed)
 Soccer/La Liga,SCORE,wfr_fbref,2011-12-18,Granada,Levante,2-1,FT_90,espn,2011-12-18,Granada,Levante,0-0,FT_90,THIRD_SOURCE: fdcouk_mirror agrees with first_pass (no row changed)
 Soccer/Liga MX,HOME_AWAY_SWAPPED,of_world,2012-10-04,Monarcas Morelia,Jaguares Chiapas,1-1,FT_90,espn,2012-10-05,Chiapas,Club Atlético Morelia,1-1,FT_90,UNRESOLVED_BOTH_KEPT
@@ -163,7 +176,6 @@ Soccer/NWSL,SCORE,wfr_fbref,2013-08-24,Flash,Sky Blue,2-0,FT_90,espn,2013-08-25,
 Soccer/NWSL,SCORE_ENDPOINT_DIFFERS,wfr_fbref,2013-08-24,Kansas City,Thorns,2-3,AET,espn,2013-08-24,FC Kansas City,Portland Thorns FC,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/NWSL,SCORE,wfr_fbref,2013-08-31,Flash,Thorns,0-2,FT_90,espn,2013-09-01,North Carolina Courage,Portland Thorns FC,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/NWSL,SCORE,wfr_fbref,2014-04-26,Thorns,Kansas City,3-1,FT_90,espn,2014-04-27,Portland Thorns FC,FC Kansas City,0-0,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/NWSL,SCORE,wfr_fbref,2015-10-01,Kansas City,Reign,1-0,FT_90,espn,2015-10-02,FC Kansas City,Seattle Reign FC,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/NWSL,SCORE,wfr_fbref,2017-06-17,Kansas City,Reign,2-2,FT_90,espn,2017-06-18,FC Kansas City,Seattle Reign FC,1-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/NWSL,HOME_AWAY_SWAPPED,wfr_fbref,2017-10-14,Courage,Thorns,0-1,FT_90,espn,2017-10-14,Portland Thorns FC,North Carolina Courage,1-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/NWSL,SCORE,wfr_fbref,2025-09-16,Reign,Louisville,0-0,FT_90,espn,2025-09-17,Seattle Reign FC,Racing Louisville FC,1-0,FT_90,UNRESOLVED_BOTH_KEPT
@@ -188,11 +200,42 @@ Soccer/Uganda Premier League,HOME_AWAY_SWAPPED,schochastics,2015-05-08,Bright St
 Soccer/Uganda Premier League,HOME_AWAY_SWAPPED,schochastics,2015-05-08,KCCA,URA,1-0,FT_90,rsssf,2015-05-08,URA,KCCA,0-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Uganda Premier League,SCORE,schochastics,2015-05-19,Rwenshama,Entebbe Young FC,2-1,FT_90,rsssf,2015-05-19,Rwenshama,Entebbe,2-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Uganda Premier League,DATE,schochastics,2015-12-15,BUL,KCCA,1-0,FT_90,rsssf,2015-12-18,BUL,KCCA,1-0,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/Uganda Premier League,DATE,schochastics,2015-12-15,Express,Simba FC,1-3,FT_90,rsssf,2015-12-18,Express,Simba,1-3,FT_90,UNRESOLVED_BOTH_KEPT
-Soccer/Uganda Premier League,DATE,schochastics,2015-12-15,SC Villa,Jmc Hippos,1-0,FT_90,rsssf,2015-12-18,Villa,JMC,1-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Uganda Premier League,DATE,schochastics,2015-12-15,Sadolin Paints,Vipers,0-0,FT_90,rsssf,2015-12-18,Sadolin Paints,Vipers,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Uganda Premier League,DATE,schochastics,2015-12-15,Soana,The Saints,0-0,FT_90,rsssf,2015-12-18,Soana,The Saints,0-0,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Uganda Premier League,SCORE,schochastics,2015-12-22,Bright Stars,SC Victoria University,2-0,FT_90,rsssf,2015-12-22,Bright Stars,SCVU,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-03-13,Andijon,Yangiyer,0-0,FT_90,rsssf,2022-03-13,Andijon,Yangiyer,2-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-03-26,Mashʼal,Xorazm,2-1,FT_90,rsssf,2022-03-26,Mash'al,Xorazm,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-05-06,Xorazm,Zomin,1-2,FT_90,rsssf,2022-05-06,Xorazm,Zomin,4-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-06-05,Xorazm,Gʻijduvon,2-2,FT_90,rsssf,2022-06-05,Xorazm,G'ijduvon,3-2,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-08-28,Aral Samalı,Zomin,1-1,FT_90,rsssf,2022-08-28,Aral Sama,Zomin,2-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-09-05,Shoʻrtan,Gʻijduvon,1-1,FT_90,rsssf,2022-09-05,Sho'rtan,G'ijduvon,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-09-06,Mashʼal,Andijon,1-1,FT_90,rsssf,2022-09-07,Mash'al,Andijon,1-2,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2022-09-06,Turon,Yangiyer,2-1,FT_90,rsssf,2022-09-06,Turon,Yangiyer,2-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2023-04-06,Navbahor Farm,Gʻijduvon,4-0,FT_90,rsssf,2023-04-12,Navbahor Fa,G'ijduvon,4-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2023-04-08,Aral,Xorazm,1-1,FT_90,rsssf,2023-04-13,Aral 2022,Xorazm,1-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2023-04-24,Dinamo,Aral,2-0,FT_90,rsssf,2023-04-22,Dinamo,Aral 2022,2-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2023-05-15,Lokomotiv,Mashʼal,0-0,FT_90,rsssf,2023-05-20,Lokomotiv,Mash'al,0-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2023-05-20,Aral,Shoʻrtan,0-0,FT_90,rsssf,2023-05-15,Aral 2022,Sho'rtan,0-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2023-08-03,Kokand 1912,Shoʻrtan,1-0,FT_90,rsssf,2023-08-03,Qo'qon-1912,Sho'rtan,2-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2023-08-03,Xorazm,Unired,0-1,FT_90,rsssf,2023-08-03,Xorazm,Uni Red,1-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2024-05-17,Doʻstlik,Aral,1-0,FT_90,rsssf,2024-05-17,Do'stlik,Aral 2022,1-3,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2024-05-17,Xorazm,Olimpik Mobiuz,2-4,FT_90,rsssf,2024-05-17,Xorazm,Olimpik M,0-2,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2024-08-28,Aral,Olimpik MobiUz,3-1,FT_90,rsssf,2024-08-27,Aral 2022,Olimpik M,1-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2024-09-24,Buxoro,Olimpik MobiUz,2-1,FT_90,rsssf,2024-09-24,FC Buxoro,Olimpik M,5-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2024-09-24,Xorazm,Aral,1-1,FT_90,rsssf,2024-09-24,Xorazm,Aral 2022,3-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2025-04-18,Lokomotiv,Jayxun,4-0,FT_90,rsssf,2025-04-20,Lokomotiv,Jayxun,4-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,HOME_AWAY_SWAPPED_AND_SCORE,r2:wiki,2025-08-18,Olimpik,Jayxun,3-1,FT_90,rsssf,2025-08-18,Jayxun,Olimpik,3-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2025-11-05,Olimpik MobiUz,Lokomotiv,2-0,FT_90,rsssf,2025-11-05,Olympic MUz,Lokomotiv,1-1,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-04-06,Gazalkent,BuxDU,1-0,FT_90,rsssf,2026-04-06,G'azalkent,BuxDU,3-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-04-30,Kattakurgan,BuxDU,0-1,FT_90,rsssf,2026-04-30,Kattaqo'rg'on,BuxDU,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,HOME_AWAY_SWAPPED_AND_SCORE,r2:wiki,2026-05-01,Jaykhun,Pakhtakor FM,0-3,FT_90,rsssf,2026-05-01,Paxtakor Farm,Jayxun,0-3,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-08-04,Kattakurgan,Pakhtakor FM,0-2,FT_90,rsssf,2026-08-04,Kattaqo'rg'on,Paxtakor Farm,2-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,DATE,r2:wiki,2026-08-05,Gazalkent,Aral,0-2,FT_90,rsssf,2026-07-31,G'azalkent,Aral,0-2,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-08-15,Shurtan,Kattakurgan,0-1,FT_90,rsssf,2026-08-15,Sho'rtan,Kattaqo'rg'on,1-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-08-28,Pakhtakor FM,TerDU,0-3,FT_90,rsssf,2026-08-28,Paxtakor Farm,TerDU,3-0,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,HOME_AWAY_SWAPPED_AND_SCORE,r2:wiki,2026-09-06,Shurtan,Yaypan,1-4,FT_90,rsssf,2026-09-06,Yaypan,Sho'rtan,1-4,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-09-17,BuxDU,Republic FA,3-1,FT_90,rsssf,2026-09-17,BuxDU,Respublika FA,1-2,FT_90,UNRESOLVED_BOTH_KEPT
+Soccer/Uzbekistan Pro Liga,SCORE,r2:wiki,2026-10-13,Metallurg,Shurtan,1-2,FT_90,rsssf,2026-10-13,Metallurg,Sho'rtan,1-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Venezuela Primera Division,SCORE,schochastics,2012-03-04,Deportivo Lara,Tucanes FC,6-1,FT_90,espn,2012-03-04,CD Lara,Tucanes,5-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Venezuela Primera Division,SCORE,schochastics,2012-03-18,Estudiantes De Merida,Deportivo Lara,1-2,FT_90,espn,2012-03-18,Estudiantes de Mérida,CD Lara,1-1,FT_90,UNRESOLVED_BOTH_KEPT
 Soccer/Venezuela Primera Division,SCORE,schochastics,2012-03-25,Tucanes FC,Mineros De Guayana,1-2,FT_90,espn,2012-03-25,Tucanes,A.C. Mineros,0-2,FT_90,UNRESOLVED_BOTH_KEPT

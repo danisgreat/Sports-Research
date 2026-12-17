@@ -1,0 +1,160 @@
+scope,date,home,away,source_a,score_a,source_b,score_b,kind,note
+American Football/CFL,2012-11-18,Montreal Alouettes,Toronto Argonauts,wikipedia_en,20-27,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2012 Montreal Alouettes season article (Toronto Argonauts / Loss 27–20); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2012-11-25,Calgary Stampeders,Toronto Argonauts,wikipedia_en,22-35,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2012 Calgary Stampeders season article (Toronto Argonauts / Loss 35–22); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2017-11-26,Calgary Stampeders,Toronto Argonauts,wikipedia_en,24-27,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2017 Calgary Stampeders season article (Toronto Argonauts / L 24–27); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2017-11-26,Toronto Argonauts,Calgary Stampeders,wikipedia_en,27-24,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2017 Toronto Argonauts season article (Calgary Stampeders / W 27–24); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2018-10-20,Calgary Stampeders,Saskatchewan Roughriders,wikipedia_en,24-29,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2018 Calgary Stampeders season article (Saskatchewan Roughriders / L 29–24); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2018-10-20,Calgary Stampeders,Saskatchewan Roughriders,wikipedia_en,25-29,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2018 Saskatchewan Roughriders season article (at Calgary Stampeders / W 29–25); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2018-11-11,BC Lions,Hamilton Tiger-Cats,wikipedia_en,8-48,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2018 BC Lions season article (vs. Hamilton Tiger-Cats / L 8–48); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2018-11-11,Hamilton Tiger-Cats,BC Lions,wikipedia_en,48-8,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2018 Hamilton Tiger-Cats season article (BC Lions / W 48–8); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2018-11-27,Calgary Stampeders,Ottawa Redblacks,wikipedia_en,27-16,calendar,Tue,WIKI_WEEKDAY_MISMATCH,"the 2018 Calgary Stampeders season article writes ""Sun"" for this date, which is a Tue; date not trusted, row not admitted"
+American Football/CFL,2019-08-25,Montreal Alouettes,Toronto Argonauts,wikipedia_en,28-22,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2019 Montreal Alouettes season article (vs. Toronto Argonauts / W 28–22); the opponent article gives a different date/score or no row; not admitted
+American Football/CFL,2019-08-25,Toronto Argonauts,Montreal Alouettes,wikipedia_en,22-28,wikipedia_en,,WIKI_PAGES_DISAGREE_OR_SINGLE,reported only by the 2019 Toronto Argonauts season article (Montreal Alouettes / L 22–28); the opponent article gives a different date/score or no row; not admitted
+Baseball/Mexico LMB,2025-05-15,QRO,TIG,pickgold_lmb,9-4,statsapi_mlb,9-4 on 2025-05-14,DATE,gamePk=809177
+Baseball/Mexico LMB,2025-06-30,MEX,LMB,pickgold_lmb,4-3,statsapi_mlb,,MISSING_IN_ORIGINAL,gamePk=809333 is in the first-pass file but is not a Final regular/post-season league game in the Stats API schedule
+Baseball/Mexico LMB,2025-08-18,CAM,PUE,pickgold_lmb,8-2,statsapi_mlb,8-2 on 2025-08-17,DATE,gamePk=810046
+Baseball/Mexico LMB,2025-08-24,PUE,MEX,pickgold_lmb,6-13,statsapi_mlb,6-13 on 2025-08-23,DATE,gamePk=810107
+Baseball/Mexico LMB,2025-08-25,JAL,LAG,pickgold_lmb,3-9,statsapi_mlb,3-9 on 2025-08-24,DATE,gamePk=810109
+Baseball/Mexico LMB,2025-08-25,MTY,LAR,pickgold_lmb,8-6,statsapi_mlb,8-6 on 2025-08-24,DATE,gamePk=810119
+Baseball/Mexico LMB,2026-04-25,Piratas de Campeche,Pericos de Puebla,pickgold_lmb,5-10,statsapi_mlb,3-12 on 2026-04-25,SCORE,gamePk=846560
+Baseball/Mexico LMB,2026-05-13,Caliente de Durango,Acereros del Norte,pickgold_lmb,0-12,statsapi_mlb,0-12 on 2026-05-12,DATE,gamePk=846129
+Baseball/Mexico LMB,2026-06-07,Diablos Rojos del Mexico,Olmecas de Tabasco,pickgold_lmb,4-0,statsapi_mlb,4-0 on 2026-06-06,DATE,gamePk=846445
+Baseball/Mexico LMB,2026-06-07,Guerreros de Oaxaca,El Aguila de Veracruz,pickgold_lmb,1-7,statsapi_mlb,1-7 on 2026-06-06,DATE,gamePk=846172
+Baseball/Mexico LMB,2026-06-13,Charros de Jalisco,Diablos Rojos del Mexico,pickgold_lmb,4-7,statsapi_mlb,4-7 on 2026-06-12,DATE,gamePk=845938
+Baseball/Mexico LMB,2026-06-20,Caliente de Durango,Conspiradores de Queretaro,pickgold_lmb,11-7,statsapi_mlb,11-7 on 2026-06-19,DATE,gamePk=846112
+Baseball/Mexico LMB,2026-06-20,Tecos de los Dos Laredos,El Aguila de Veracruz,pickgold_lmb,1-2,statsapi_mlb,1-2 on 2026-06-19,DATE,gamePk=846399
+Baseball/Mexico LMB,2026-07-01,Bravos de Leon,Olmecas de Tabasco,pickgold_lmb,14-4,statsapi_mlb,14-4 on 2026-06-30,DATE,gamePk=846814
+Baseball/Mexico LMB,2026-07-09,Bravos de Leon,Pericos de Puebla,pickgold_lmb,1-7,statsapi_mlb,1-7 on 2026-07-08,DATE,gamePk=846808
+Baseball/Mexico LMB,2026-07-21,Piratas de Campeche,El Aguila de Veracruz,pickgold_lmb,6-5,statsapi_mlb,6-5 on 2026-06-04,DATE,gamePk=846534
+Baseball/Mexico LMB,2026-07-21,Saraperos de Saltillo,Sultanes de Monterrey,pickgold_lmb,17-5,statsapi_mlb,17-5 on 2026-06-04,DATE,gamePk=846633
+Baseball/Mexico LMB,2026-07-29,Diablos Rojos del Mexico,Leones de Yucatan,pickgold_lmb,14-2,statsapi_mlb,14-2 on 2026-07-28,DATE,gamePk=846421
+Baseball/Mexico LMB,2026-08-01,Caliente de Durango,Charros de Jalisco,pickgold_lmb,3-6,statsapi_mlb,3-6 on 2026-07-02,DATE,gamePk=846108
+Baseball/Mexico LMB,2026-08-01,Diablos Rojos del Mexico,Guerreros de Oaxaca,pickgold_lmb,15-5,statsapi_mlb,15-5 on 2026-07-31,DATE,gamePk=846418
+Baseball/Mexico LMB,2026-08-02,Conspiradores de Queretaro,Piratas de Campeche,pickgold_lmb,6-12,statsapi_mlb,6-12 on 2026-07-02,DATE,gamePk=845978
+Baseball/Mexico LMB,2026-08-14,Bravos de Leon,Olmecas de Tabasco,pickgold_lmb,9-14,statsapi_mlb,9-14 on 2026-08-13,DATE,gamePk=862944
+Baseball/Mexico LMB,2026-08-23,Charros de Jalisco,Toros de Tijuana,pickgold_lmb,2-7,statsapi_mlb,2-7 on 2026-08-22,DATE,gamePk=867441
+Baseball/NPB,2013-09-04,Hokkaido Nippon-Ham Fighters,Fukuoka SoftBank Hawks,dentearl_npb,6-9,npb_official,7-9,SCORE_OR_MISSING_IN_ORIGINAL,no identical row in the official calendar
+American Football/CFL,2016-06-25,Winnipeg Blue Bombers,Montreal Alouettes,cq_cfl,14-22,wikipedia_en,14-22 on 2016-06-24,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-06-26,British Columbia Lions,Calgary Stampeders,cq_cfl,20-18,wikipedia_en,20-18 on 2016-06-25,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-01,Saskatchewan Roughriders,Toronto Argonauts,cq_cfl,30-17,wikipedia_en,,MISSING_IN_SECONDARY,no row for this pairing on this date in the club articles
+American Football/CFL,2016-07-02,Calgary Stampeders,Winnipeg Blue Bombers,cq_cfl,36-22,wikipedia_en,36-22 on 2016-07-01,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-08,British Columbia Lions,Toronto Argonauts,cq_cfl,14-25,wikipedia_en,14-25 on 2016-07-07,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-09,Edmonton Elks,Saskatchewan Roughriders,cq_cfl,39-36,wikipedia_en,39-36 on 2016-07-08,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-15,Winnipeg Blue Bombers,Edmonton Elks,cq_cfl,16-20,wikipedia_en,16-20 on 2016-07-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-22,Winnipeg Blue Bombers,Calgary Stampeders,cq_cfl,18-33,wikipedia_en,18-33 on 2016-07-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-23,Saskatchewan Roughriders,Ottawa Redblacks,cq_cfl,30-29,wikipedia_en,30-29 on 2016-07-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-29,Edmonton Elks,Winnipeg Blue Bombers,cq_cfl,23-30,wikipedia_en,23-30 on 2016-07-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-07-30,Calgary Stampeders,British Columbia Lions,cq_cfl,44-41,wikipedia_en,44-41 on 2016-07-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-04,Winnipeg Blue Bombers,Hamilton Tiger-Cats,cq_cfl,37-11,wikipedia_en,37-11 on 2016-08-03,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-05,Calgary Stampeders,Saskatchewan Roughriders,cq_cfl,35-15,wikipedia_en,35-15 on 2016-08-04,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-12,Edmonton Elks,Montreal Alouettes,cq_cfl,23-12,wikipedia_en,23-12 on 2016-08-11,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-14,British Columbia Lions,Hamilton Tiger-Cats,cq_cfl,45-38,wikipedia_en,45-38 on 2016-08-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-20,British Columbia Lions,Calgary Stampeders,cq_cfl,9-37,wikipedia_en,9-37 on 2016-08-19,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-08-27,Edmonton Elks,Saskatchewan Roughriders,cq_cfl,33-25,wikipedia_en,33-25 on 2016-08-26,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-09-10,British Columbia Lions,Montreal Alouettes,cq_cfl,38-27,wikipedia_en,38-27 on 2016-09-09,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-09-24,Edmonton Elks,British Columbia Lions,cq_cfl,27-23,wikipedia_en,27-23 on 2016-09-23,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-09-25,Saskatchewan Roughriders,Hamilton Tiger-Cats,cq_cfl,20-18,wikipedia_en,20-18 on 2016-09-24,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-10-01,Winnipeg Blue Bombers,Edmonton Elks,cq_cfl,26-40,wikipedia_en,26-40 on 2016-09-30,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-10-02,British Columbia Lions,Ottawa Redblacks,cq_cfl,40-33,wikipedia_en,40-33 on 2016-10-01,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-10-15,British Columbia Lions,Winnipeg Blue Bombers,cq_cfl,32-35,wikipedia_en,32-35 on 2016-10-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2016-10-22,Calgary Stampeders,Toronto Argonauts,cq_cfl,31-13,wikipedia_en,31-13 on 2016-10-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-06-25,British Columbia Lions,Edmonton Elks,cq_cfl,27-30,wikipedia_en,27-30 on 2017-06-24,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-06-30,Calgary Stampeders,Ottawa Redblacks,cq_cfl,43-39,wikipedia_en,43-39 on 2017-06-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-01,Edmonton Elks,Montreal Alouettes,cq_cfl,23-19,wikipedia_en,23-19 on 2017-06-30,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-02,Saskatchewan Roughriders,Winnipeg Blue Bombers,cq_cfl,40-43,wikipedia_en,40-43 on 2017-07-01,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-08,Winnipeg Blue Bombers,Calgary Stampeders,cq_cfl,10-29,wikipedia_en,10-29 on 2017-07-07,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-09,Saskatchewan Roughriders,Hamilton Tiger-Cats,cq_cfl,37-20,wikipedia_en,37-20 on 2017-07-08,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-14,Winnipeg Blue Bombers,Toronto Argonauts,cq_cfl,33-25,wikipedia_en,33-25 on 2017-07-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-15,Edmonton Elks,Ottawa Redblacks,cq_cfl,23-21,wikipedia_en,23-21 on 2017-07-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-22,British Columbia Lions,Winnipeg Blue Bombers,cq_cfl,45-42,wikipedia_en,45-42 on 2017-07-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-23,Calgary Stampeders,Saskatchewan Roughriders,cq_cfl,27-10,wikipedia_en,27-10 on 2017-07-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-28,Winnipeg Blue Bombers,Montreal Alouettes,cq_cfl,41-40,wikipedia_en,41-40 on 2017-07-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-29,Edmonton Elks,British Columbia Lions,cq_cfl,37-26,wikipedia_en,37-26 on 2017-07-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-07-30,Calgary Stampeders,Hamilton Tiger-Cats,cq_cfl,60-1,wikipedia_en,60-1 on 2017-07-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-05,Edmonton Elks,Hamilton Tiger-Cats,cq_cfl,33-28,wikipedia_en,33-28 on 2017-08-04,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-14,Saskatchewan Roughriders,British Columbia Lions,cq_cfl,41-8,wikipedia_en,41-8 on 2017-08-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-18,Winnipeg Blue Bombers,Edmonton Elks,cq_cfl,33-26,wikipedia_en,33-26 on 2017-08-17,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-19,British Columbia Lions,Calgary Stampeders,cq_cfl,17-21,wikipedia_en,17-21 on 2017-08-18,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-26,Edmonton Elks,Saskatchewan Roughriders,cq_cfl,31-54,wikipedia_en,31-54 on 2017-08-25,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-08-27,Calgary Stampeders,Toronto Argonauts,cq_cfl,23-7,wikipedia_en,23-7 on 2017-08-26,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-09-09,British Columbia Lions,Montreal Alouettes,cq_cfl,41-18,wikipedia_en,41-18 on 2017-09-08,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-09-10,Edmonton Elks,Calgary Stampeders,cq_cfl,22-25,wikipedia_en,22-25 on 2017-09-09,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-09-23,British Columbia Lions,Hamilton Tiger-Cats,cq_cfl,23-24,wikipedia_en,23-24 on 2017-09-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-09-23,Winnipeg Blue Bombers,Ottawa Redblacks,cq_cfl,29-9,wikipedia_en,29-9 on 2017-09-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-09-30,Calgary Stampeders,Montreal Alouettes,cq_cfl,59-11,wikipedia_en,59-11 on 2017-09-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-01,Edmonton Elks,Winnipeg Blue Bombers,cq_cfl,19-28,wikipedia_en,19-28 on 2017-09-30,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-07,Winnipeg Blue Bombers,Hamilton Tiger-Cats,cq_cfl,13-30,wikipedia_en,13-30 on 2017-10-06,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-14,Saskatchewan Roughriders,Ottawa Redblacks,cq_cfl,32-33,wikipedia_en,32-33 on 2017-10-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-21,Calgary Stampeders,Saskatchewan Roughriders,cq_cfl,7-30,wikipedia_en,7-30 on 2017-10-20,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-22,British Columbia Lions,Edmonton Elks,cq_cfl,29-35,wikipedia_en,29-35 on 2017-10-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-10-28,Saskatchewan Roughriders,Montreal Alouettes,cq_cfl,37-12,wikipedia_en,37-12 on 2017-10-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-11-04,Calgary Stampeders,Winnipeg Blue Bombers,cq_cfl,5-23,wikipedia_en,5-23 on 2017-11-03,DATE,same sides and score on another date in the club articles
+American Football/CFL,2017-11-05,British Columbia Lions,Toronto Argonauts,cq_cfl,13-40,wikipedia_en,13-40 on 2017-11-04,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-15,Winnipeg Blue Bombers,Edmonton Elks,cq_cfl,30-33,wikipedia_en,30-33 on 2018-06-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-16,Saskatchewan Roughriders,Toronto Argonauts,cq_cfl,27-19,wikipedia_en,27-19 on 2018-06-15,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-17,British Columbia Lions,Montreal Alouettes,cq_cfl,22-10,wikipedia_en,22-10 on 2018-06-16,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-23,Edmonton Elks,Hamilton Tiger-Cats,cq_cfl,21-38,wikipedia_en,21-38 on 2018-06-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-29,Calgary Stampeders,Ottawa Redblacks,cq_cfl,24-14,wikipedia_en,24-14 on 2018-06-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-06-30,Edmonton Elks,British Columbia Lions,cq_cfl,41-22,wikipedia_en,41-22 on 2018-06-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-01,Saskatchewan Roughriders,Montreal Alouettes,cq_cfl,17-23,wikipedia_en,17-23 on 2018-06-30,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-06,Saskatchewan Roughriders,Hamilton Tiger-Cats,cq_cfl,18-13,wikipedia_en,18-13 on 2018-07-05,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-08,Winnipeg Blue Bombers,British Columbia Lions,cq_cfl,41-19,wikipedia_en,41-19 on 2018-07-07,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-14,Edmonton Elks,Toronto Argonauts,cq_cfl,16-15,wikipedia_en,16-15 on 2018-07-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-15,British Columbia Lions,Winnipeg Blue Bombers,cq_cfl,20-17,wikipedia_en,20-17 on 2018-07-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-22,Calgary Stampeders,Montreal Alouettes,cq_cfl,25-8,wikipedia_en,25-8 on 2018-07-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-28,Winnipeg Blue Bombers,Toronto Argonauts,cq_cfl,40-14,wikipedia_en,40-14 on 2018-07-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-07-29,Saskatchewan Roughriders,Calgary Stampeders,cq_cfl,22-34,wikipedia_en,22-34 on 2018-07-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-03,Edmonton Elks,Saskatchewan Roughriders,cq_cfl,26-19,wikipedia_en,26-19 on 2018-08-02,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-05,Calgary Stampeders,British Columbia Lions,cq_cfl,27-18,wikipedia_en,27-18 on 2018-08-04,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-10,British Columbia Lions,Edmonton Elks,cq_cfl,31-23,wikipedia_en,31-23 on 2018-08-09,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-11,Winnipeg Blue Bombers,Hamilton Tiger-Cats,cq_cfl,29-23,wikipedia_en,29-23 on 2018-08-10,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-12,Ottawa Redblacks,Montreal Alouettes,cq_cfl,24-17,wikipedia_en,24-17 on 2018-08-11,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-18,Winnipeg Blue Bombers,Ottawa Redblacks,cq_cfl,21-44,wikipedia_en,21-44 on 2018-08-17,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-19,Edmonton Elks,Montreal Alouettes,cq_cfl,40-24,wikipedia_en,40-24 on 2018-08-18,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-08-26,British Columbia Lions,Saskatchewan Roughriders,cq_cfl,21-24,wikipedia_en,21-24 on 2018-08-25,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-09-08,British Columbia Lions,Ottawa Redblacks,cq_cfl,26-14,wikipedia_en,26-14 on 2018-09-07,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-09-16,Saskatchewan Roughriders,Ottawa Redblacks,cq_cfl,25-30,wikipedia_en,25-30 on 2018-09-15,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-09-22,Winnipeg Blue Bombers,Montreal Alouettes,cq_cfl,31-14,wikipedia_en,31-14 on 2018-09-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-09-23,British Columbia Lions,Hamilton Tiger-Cats,cq_cfl,35-32,wikipedia_en,35-32 on 2018-09-22,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-09-29,Calgary Stampeders,Toronto Argonauts,cq_cfl,38-16,wikipedia_en,38-16 on 2018-09-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-10-14,Calgary Stampeders,British Columbia Lions,cq_cfl,21-26,wikipedia_en,21-26 on 2018-10-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-10-20,British Columbia Lions,Edmonton Elks,cq_cfl,42-32,wikipedia_en,42-32 on 2018-10-19,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-10-20,Calgary Stampeders,Saskatchewan Roughriders,cq_cfl,24-29,wikipedia_en,,MISSING_IN_SECONDARY,no row for this pairing on this date in the club articles
+American Football/CFL,2018-10-27,Winnipeg Blue Bombers,Calgary Stampeders,cq_cfl,29-21,wikipedia_en,29-21 on 2018-10-26,DATE,same sides and score on another date in the club articles
+American Football/CFL,2018-11-04,British Columbia Lions,Calgary Stampeders,cq_cfl,9-26,wikipedia_en,9-26 on 2018-11-03,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-06-15,Edmonton Elks,Montreal Alouettes,cq_cfl,32-25,wikipedia_en,32-25 on 2019-06-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-06-16,British Columbia Lions,Winnipeg Blue Bombers,cq_cfl,23-33,wikipedia_en,23-33 on 2019-06-15,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-06-22,Edmonton Elks,British Columbia Lions,cq_cfl,39-23,wikipedia_en,39-23 on 2019-06-21,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-06-28,Winnipeg Blue Bombers,Edmonton Elks,cq_cfl,28-21,wikipedia_en,28-21 on 2019-06-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-06-30,Calgary Stampeders,British Columbia Lions,cq_cfl,36-32,wikipedia_en,36-32 on 2019-06-29,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-02,Saskatchewan Roughriders,Toronto Argonauts,cq_cfl,32-7,wikipedia_en,32-7 on 2019-07-01,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-07,Saskatchewan Roughriders,Calgary Stampeders,cq_cfl,10-37,wikipedia_en,10-37 on 2019-07-06,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-12,British Columbia Lions,Edmonton Elks,cq_cfl,6-33,wikipedia_en,6-33 on 2019-07-11,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-13,Winnipeg Blue Bombers,Toronto Argonauts,cq_cfl,48-21,wikipedia_en,48-21 on 2019-07-12,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-19,Calgary Stampeders,Toronto Argonauts,cq_cfl,26-16,wikipedia_en,26-16 on 2019-07-18,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-20,Winnipeg Blue Bombers,Ottawa Redblacks,cq_cfl,31-1,wikipedia_en,31-1 on 2019-07-19,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-21,Saskatchewan Roughriders,British Columbia Lions,cq_cfl,38-25,wikipedia_en,38-25 on 2019-07-20,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-26,Edmonton Elks,Toronto Argonauts,cq_cfl,26-0,wikipedia_en,26-0 on 2019-07-25,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-07-28,British Columbia Lions,Saskatchewan Roughriders,cq_cfl,18-45,wikipedia_en,18-45 on 2019-07-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-02,Saskatchewan Roughriders,Hamilton Tiger-Cats,cq_cfl,24-19,wikipedia_en,24-19 on 2019-08-01,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-04,Calgary Stampeders,Edmonton Elks,cq_cfl,24-18,wikipedia_en,24-18 on 2019-08-03,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-09,Winnipeg Blue Bombers,Calgary Stampeders,cq_cfl,26-24,wikipedia_en,26-24 on 2019-08-08,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-10,Edmonton Elks,Ottawa Redblacks,cq_cfl,16-12,wikipedia_en,16-12 on 2019-08-09,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-16,Winnipeg Blue Bombers,British Columbia Lions,cq_cfl,32-16,wikipedia_en,32-16 on 2019-08-15,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-18,Calgary Stampeders,Montreal Alouettes,cq_cfl,34-40,wikipedia_en,34-40 on 2019-08-17,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-24,Edmonton Elks,Winnipeg Blue Bombers,cq_cfl,28-34,wikipedia_en,28-34 on 2019-08-23,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-25,British Columbia Lions,Hamilton Tiger-Cats,cq_cfl,10-13,wikipedia_en,10-13 on 2019-08-24,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-25,Saskatchewan Roughriders,Ottawa Redblacks,cq_cfl,40-18,wikipedia_en,40-18 on 2019-08-24,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-08-25,Toronto Argonauts,Montreal Alouettes,cq_cfl,22-28,wikipedia_en,,MISSING_IN_SECONDARY,no row for this pairing on this date in the club articles
+American Football/CFL,2019-09-08,Edmonton Elks,Calgary Stampeders,cq_cfl,17-33,wikipedia_en,17-33 on 2019-09-07,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-09-14,British Columbia Lions,Ottawa Redblacks,cq_cfl,29-5,wikipedia_en,29-5 on 2019-09-13,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-09-15,Saskatchewan Roughriders,Montreal Alouettes,cq_cfl,27-25,wikipedia_en,27-25 on 2019-09-14,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-09-21,Edmonton Elks,Hamilton Tiger-Cats,cq_cfl,27-30,wikipedia_en,27-30 on 2019-09-20,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-09-28,Winnipeg Blue Bombers,Hamilton Tiger-Cats,cq_cfl,13-33,wikipedia_en,13-33 on 2019-09-27,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-09-29,British Columbia Lions,Montreal Alouettes,cq_cfl,25-23,wikipedia_en,25-23 on 2019-09-28,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-10-06,British Columbia Lions,Toronto Argonauts,cq_cfl,55-8,wikipedia_en,55-8 on 2019-10-05,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-10-12,Calgary Stampeders,Saskatchewan Roughriders,cq_cfl,30-28,wikipedia_en,30-28 on 2019-10-11,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-10-19,British Columbia Lions,Saskatchewan Roughriders,cq_cfl,19-27,wikipedia_en,19-27 on 2019-10-18,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-10-26,Winnipeg Blue Bombers,Calgary Stampeders,cq_cfl,29-28,wikipedia_en,29-28 on 2019-10-25,DATE,same sides and score on another date in the club articles
+American Football/CFL,2019-11-03,British Columbia Lions,Calgary Stampeders,cq_cfl,16-21,wikipedia_en,16-21 on 2019-11-02,DATE,same sides and score on another date in the club articles
+American Football/NCAA FCS,2014-11-22,North Dakota State,Youngstown State,espn_cfb_sched,38-14,wikipedia_en,North Dakota State 38-10 vs Youngstown State,SCORE_OR_OPPONENT,2014_North_Dakota_State_Bison_football_team.html

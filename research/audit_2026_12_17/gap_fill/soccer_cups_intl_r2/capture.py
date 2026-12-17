@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Second-pass capture (agent soccer_cups_intl_r2). Re-runnable; every response is cached in the private raw/ folder.
 Hosts: site.api.espn.com, en.wikipedia.org (/wiki/ pages only), www.rsssf.org. Plain User-Agent, <= 2 requests/second per host.
-Usage: python3 capture.py espn | wiki | rsssf | all
+Usage: python3 capture.py robots | espn | wiki | rsssf | all
 wiki / rsssf URL lists are read from capture_urls.csv (source_id,key,url). A cached .err file marks a non-200 answer."""
 import csv, gzip, hashlib, os, sys, time, urllib.request, urllib.error, datetime
 
@@ -76,8 +76,28 @@ def from_list(which):
                 print(which, row["key"], fetch(row["url"], os.path.join(RAW, which, row["key"] + ".html"), which), flush=True)
 
 
+def robots():
+    """robots.txt of each host, kept in raw/robots/ (any status: the answer itself is the record)."""
+    for host in ("site.api.espn.com", "en.wikipedia.org", "www.rsssf.org"):
+        dest = os.path.join(RAW, "robots", host + ".txt")
+        if os.path.exists(dest):
+            print("robots", host, "cached"); continue
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        req = urllib.request.Request(f"https://{host}/robots.txt", headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                code, body = r.status, r.read()
+        except urllib.error.HTTPError as e:
+            code, body = e.code, e.read()
+        open(dest, "wb").write(body)
+        print("robots", host, code)
+        time.sleep(1)
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if what in ("robots", "all"):
+        robots()
     if what in ("espn", "all"):
         espn()
     if what in ("wiki", "all"):

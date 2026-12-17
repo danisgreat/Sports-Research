@@ -1,0 +1,32 @@
+scope,years,reason
+Tennis/ATP Almaty,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window; no ATP tour event then
+Tennis/ATP Almaty,2012 2013 2014 2015 2016 2017 2018 2019,COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'Almaty Open' infobox gives founded = 2020; ESPN has no event of this id (708) before 2020
+Tennis/ATP Almaty,2020 2021 2022 2023,"NOT_PLAYED_IN_ALMATY: the event existed as the Astana Open in Nur-Sultan/Astana (ESPN venue field; Wikipedia: 'formerly the Astana Open', Almaty Arena from 2024). ESPN names the 2022-23 editions 'Almaty Open' but with venue Astana. 112 real-dated rows are held back in the private candidates_astana.csv, not in matches.csv; the owner must decide whether the scope means the city or the tournament licence"
+Tennis/ATP Challenger Tour,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window; no Challenger rows in any source for those days
+Tennis/ATP Shanghai Masters,2011,OUT_OF_WINDOW: the 2011 event was played in October 2011
+Tennis/ATP Shanghai Masters,2020 2021 2022,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'Shanghai Masters (tennis)': 'The tournament was not held from 2020 to 2022 due to Chinese travel restrictions related to the COVID-19 pandemic'; ESPN ATP scoreboards for every Thursday of Aug-mid Nov 2020-2022 list no Shanghai event"
+Tennis/ATP Stockholm Open,2011,OUT_OF_WINDOW: the 2011 event was played in October 2011
+Tennis/ATP Stockholm Open,2020,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'Stockholm Open': 'In 2020, the event was canceled due to the COVID-19 pandemic'; no Stockholm event in the ESPN ATP scoreboards of Aug-mid Nov 2020"
+Tennis/ATP Winston-Salem,2011,OUT_OF_WINDOW: the 2011 event was played in August 2011
+Tennis/ATP Winston-Salem,2020,"COMPETITION_NOT_HELD_THAT_YEAR: no Winston-Salem event in the ESPN ATP scoreboards of 6 Aug-12 Nov 2020; the Wikipedia 'Winston-Salem Open' finals table goes from 2019 straight to 2021 (it gives no reason)"
+Tennis/ITF M15,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window
+Tennis/ITF M15,2012 2013 2014 2015 2016 2017 2018,"COMPETITION_NOT_HELD_UNDER_THIS_NAME: the M15/M25 tiers start with the 2019 season; earlier events are ITF Futures and were not mapped. The first pass has 31 rows dated 31 Dec 2018, which are 2019-season events: 2018 is not really filled. NO_PERMITTED_SOURCE for an original feed either way (itftennis.com is not on the allowed host list)"
+Tennis/ITF M25,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window
+Tennis/ITF M25,2012 2013 2014 2015 2016 2017 2018,"COMPETITION_NOT_HELD_UNDER_THIS_NAME: as ITF M15 (the first pass has 60 rows dated 31 Dec 2018, 2019-season events)"
+Tennis/US Open Men,2011,OUT_OF_WINDOW: the 2011 US Open was played Aug-Sep 2011
+Tennis/US Open Men's Qualifying,2011,OUT_OF_WINDOW: the 2011 qualifying was played in August 2011
+Tennis/US Open Men's Qualifying,2020,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia '2020 US Open (tennis)': 'the qualifying rounds of the tournament, in addition to the mixed doubles and juniors draws, were not held due to the pandemic'"
+Tennis/US Open Women,2011,OUT_OF_WINDOW: the 2011 US Open was played Aug-Sep 2011
+Tennis/UTR PTT Clemson Men,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,"NO_PERMITTED_SOURCE: UTR Pro Tennis Tour results are published only on the organiser's own site, which is not on the allowed host list; ESPN does not carry the tour; Wikipedia has no 'UTR Pro Tennis Tour' article (HTTP 404, 17 Dec 2026); the first pass found no usable GitHub dataset"
+Tennis/WTA 125,2011,"COMPETITION_NOT_HELD_THAT_YEAR: the series began in 2012 (Wikipedia '2012 WTA 125K series': first event the week of 29 Oct 2012)"
+Tennis/WTA Korea Open,2011,OUT_OF_WINDOW: the 2011 event was played in September 2011
+Tennis/WTA Korea Open,2020,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'Korea Open (tennis)': 'In 2020, the tournament was cancelled due to the COVID-19 pandemic'; no Seoul event in the ESPN WTA scoreboards of 2020"
+Tennis/WTA Limoges (date conflict),2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window
+Tennis/WTA Limoges (date conflict),2012 2013,"NOT_A_WTA_EVENT_THAT_YEAR: Wikipedia 'Open de Limoges' infobox: ITF Women's Circuit 2007-2013, WTA 125 since 2014"
+Tennis/WTA Limoges (date conflict),2020,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'Open de Limoges' finals table: 2020 'cancelled due to the COVID-19 pandemic'; not in the 2020 WTA 125K series calendar; no Limoges event in the ESPN WTA scoreboards of Dec 2020"
+Tennis/WTA Singapore,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window
+Tennis/WTA Singapore,2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024,"COMPETITION_NOT_HELD_THAT_YEAR: Wikipedia 'WTA Singapore Open' finals table: '1995-2024 Not held', resumed 2025. The 2014-2018 WTA Finals in Singapore are a different competition (ESPN event 'WTA Finals') and were not mapped"
+Tennis/ITF M15,2026 (part),"PARTIAL, NO_PERMITTED_SOURCE for the rest: first pass has full draws to late May 2026; for June-December 2026 only the singles finals are available (Wikipedia ITF calendar pages, 250 finals, tournament-week date). Full draws need itftennis.com, which is not on the allowed host list"
+Tennis/ITF M25,2026 (part),"PARTIAL, NO_PERMITTED_SOURCE for the rest: as ITF M15 (143 finals for June-December 2026)"
+Tennis/ATP Challenger Tour,2026 (part),"SOURCE_HAS_NO_DATES for June-December 2026: 154 tournaments (4,689 matches) come from Wikipedia draw pages with the calendar 'week of' date only; no permitted source gives Challenger match dates. The 4 tournaments of the week of 14 Dec 2026 are left out (still in play when the window closes, no match dates)"
+Tennis/WTA Limoges (date conflict),2026 (part),"PARTIAL_BY_WINDOW: the 2026 event runs 14-20 Dec 2026; 12 main-draw matches with ESPN start times on 14-15 Dec are in, the rest fall after the window end (15 Dec 2026)"

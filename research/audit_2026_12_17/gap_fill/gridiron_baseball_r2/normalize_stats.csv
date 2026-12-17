@@ -1,0 +1,28 @@
+item,value
+statsapi_exhibition_allstar_aaa_title_left_out,75
+statsapi_not_final_left_out,1175
+statsapi_duplicate_gamePk_skipped,132
+dropped_not_gap_year,658
+npb_bis_links_without_score,299
+npb_allstar_asia_series_left_out,34
+npb_new_layout_non_league_team_rows,8
+wiki_cfl_2012_pages_games,"8 pages, 74 games confirmed by both articles"
+wiki_cfl_2013_pages_games,"8 pages, 77 games confirmed by both articles"
+wiki_cfl_2014_pages_games,"9 pages, 86 games confirmed by both articles"
+wiki_cfl_2015_pages_games,"9 pages, 86 games confirmed by both articles"
+wiki_cfl_2016_pages_games,"9 pages, 86 games confirmed by both articles"
+wiki_cfl_2017_pages_games,"9 pages, 85 games confirmed by both articles"
+wiki_cfl_weekday_mismatch_not_admitted,1
+wiki_cfl_2018_pages_games,"9 pages, 83 games confirmed by both articles"
+wiki_cfl_2019_pages_games,"9 pages, 85 games confirmed by both articles"
+wiki_nfl2013_games_confirmed_by_both_articles,65
+dropped_out_of_window,48
+meac_swac_2016,"club season articles list the game as ""No contest"" (table shows 7-13 at the stoppage); not admitted"
+meac_swac_2020,table says: Game canceled due to COVID-19. Originally South Carolina State v Grambling State.
+npb_calendar_vs_new_layout_2016_2020,calendar games 4237; identical in new-layout pages 4237; calendar-only 0; new-layout-only 0
+college_crosscheck_opponent_spelled_differently,[2015-09-26: UL Monroe / Louisiana–Monroe] [2013-09-21: Bethune-Cookman / Bethune–Cookman]
+check_duplicate_keys_incl_stage,0
+check_duplicate_keys_without_stage,815
+check_dates_out_of_window,0
+check_negative_or_non_int_scores,0
+rows_total,34340

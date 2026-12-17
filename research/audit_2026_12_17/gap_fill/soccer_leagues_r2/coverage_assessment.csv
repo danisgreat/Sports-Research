@@ -1,0 +1,329 @@
+scope,year,r2_source,r2_rows,r2_first_date,r2_last_date,largest_first_pass_source_rows,first_pass_rows_by_source,flag
+Soccer/2. Bundesliga,2011,espn,9,2011-12-16,2011-12-19,9,engsoccerdata=9;fdcouk_mirror=9,16_31_DEC_ONLY
+Soccer/Algeria Ligue 1,2011,rsssf,16,2011-12-17,2011-12-24,16,schochastics=16,16_31_DEC_ONLY
+Soccer/Algeria Ligue 1,2012,rsssf,239,2012-01-21,2012-12-22,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2013,rsssf,239,2013-01-15,2013-12-28,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2014,rsssf,239,2014-01-17,2014-12-31,239,schochastics=239,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2015,rsssf,238,2015-01-16,2015-12-26,241,schochastics=241,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2016,rsssf,239,2016-01-14,2016-12-27,239,schochastics=239,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2017,rsssf,240,2017-01-21,2017-12-16,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2018,rsssf,239,2018-01-05,2018-11-29,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2019,rsssf,231,2019-01-04,2019-12-21,232,schochastics=232,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2020,rsssf,116,2020-01-02,2020-12-31,116,schochastics=116,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2021,rsssf,406,2021-01-01,2021-12-29,409,schochastics=409,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2022,rsssf,338,2022-01-02,2022-12-28,341,schochastics=341,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2023,rsssf,202,2023-02-08,2023-12-29,202,of_world=81;schochastics=202,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Algeria Ligue 1,2026,rsssf,132,2026-01-02,2026-06-06,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Allsvenskan,2012,espn,240,2012-03-31,2012-11-04,242,fdcouk_mirror=242;schochastics=240;swe_tm=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2013,espn,232,2013-03-31,2013-10-28,242,fdcouk_mirror=242;schochastics=240;swe_tm=240,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2014,espn,235,2014-03-31,2014-11-01,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=239,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2015,espn,232,2015-04-04,2015-10-26,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=242,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2016,espn,239,2016-04-02,2016-11-06,242,fdcouk_mirror=242;schochastics=239;swe_tm=240;wfr_fbref=238,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2017,espn,240,2017-04-01,2017-11-05,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2018,espn,240,2018-04-01,2018-11-11,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2019,espn,240,2019-03-31,2019-11-02,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=242,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2020,espn,240,2020-06-14,2020-12-06,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2021,espn,240,2021-04-10,2021-12-04,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=242,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2022,espn,240,2022-04-02,2022-11-06,242,fdcouk_mirror=242;schochastics=240;swe_tm=240;wfr_fbref=242,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2023,espn,240,2023-04-01,2023-11-12,240,fdcouk_mirror=240;of_europe=240;schochastics=240;swe_tm=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2024,espn,240,2024-03-30,2024-11-10,242,fdcouk_mirror=242;of_europe=240;schochastics=240;swe_tm=240;wfr_fbref=242,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2025,espn,240,2025-03-29,2025-11-09,240,fdcouk_mirror=240;of_europe=53;schochastics=192;swe_tm=240;wfr_fbref=184,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Allsvenskan,2026,espn,240,2026-04-04,2026-11-29,240,fdcouk_mirror=240;open_matchday=107,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2012,espn,378,2012-02-11,2012-12-09,379,schochastics=379,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2013,espn,381,2013-02-03,2013-12-15,383,schochastics=383,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2014,espn,381,2014-02-07,2014-12-14,382,schochastics=382,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2015,espn,469,2015-01-29,2015-12-07,468,schochastics=468;wfr_fbref=468,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2016,espn,452,2016-02-05,2016-12-20,452,schochastics=452;wfr_fbref=452,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2017,espn,406,2017-03-10,2017-12-12,406,schochastics=406;wfr_fbref=406,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2021,espn,352,2021-01-02,2021-12-13,487,of_southamerica=352;schochastics=487;wfr_fbref=325,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2022,espn,378,2022-06-03,2022-10-25,540,of_southamerica=378;schochastics=540;wfr_fbref=378,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2023,espn,378,2023-01-27,2023-07-30,541,of_southamerica=378;schochastics=541;wfr_fbref=378,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2024,espn,378,2024-05-10,2024-12-17,542,of_southamerica=378;schochastics=542;wfr_fbref=378,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Argentina Liga Profesional,2026,espn,510,2026-01-22,2026-12-12,510,open_matchday=510,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2011,espn,16,2011-12-17,2011-12-27,16,engsoccerdata=16;fdcouk_mirror=16;schochastics=16,16_31_DEC_ONLY
+Soccer/Belgium First Division A,2012,espn,296,2012-01-14,2012-12-27,326,engsoccerdata=264;fdcouk_mirror=264;schochastics=326,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2013,espn,270,2013-01-19,2013-12-27,294,engsoccerdata=232;fdcouk_mirror=232;schochastics=294,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2014,espn,293,2014-01-18,2014-12-27,298,engsoccerdata=239;fdcouk_mirror=239;schochastics=298;wfr_fbref=167,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2015,espn,299,2015-01-16,2015-12-27,315,engsoccerdata=241;fdcouk_mirror=241;schochastics=303;wfr_fbref=315,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2016,espn,294,2016-01-15,2016-12-27,297,engsoccerdata=239;fdcouk_mirror=239;schochastics=296;wfr_fbref=297,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2017,espn,332,2017-01-20,2017-12-27,270,engsoccerdata=240;fdcouk_mirror=240;schochastics=270;wfr_fbref=270,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2022,espn,304,2022-01-14,2022-12-27,304,engsoccerdata=281;fdcouk_mirror=281;schochastics=304;wfr_fbref=303,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2023,espn,328,2023-01-06,2023-12-27,328,engsoccerdata=304;fdcouk_mirror=304;schochastics=328;wfr_fbref=328,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Belgium First Division A,2026,espn,279,2026-01-16,2026-12-13,151,fdcouk_mirror=151;open_matchday=126,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Bhutan Premier League,2012,rsssf,7,2012-12-15,2012-12-30,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2013,rsssf,53,2013-01-05,2013-11-23,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2014,rsssf,25,2014-07-05,2014-09-07,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2015,rsssf,30,2015-07-05,2015-09-23,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2016,rsssf,24,2016-06-03,2016-08-11,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2017,rsssf,30,2017-07-15,2017-09-30,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2018,rsssf,30,2018-09-18,2018-11-04,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2019,rsssf,90,2019-06-22,2019-11-23,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2020,rsssf,56,2020-08-01,2020-11-20,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2021,rsssf,90,2021-05-22,2021-10-02,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2022,rsssf,84,2022-08-13,2022-12-29,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2023,rsssf,96,2023-01-01,2023-12-09,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2024,rsssf,90,2024-05-11,2024-10-20,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2025,rsssf,91,2025-04-19,2025-11-01,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Bhutan Premier League,2026,rsssf,90,2026-05-02,2026-10-08,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Brasileirao Serie A,2012,espn,380,2012-05-19,2012-12-02,380,fdcouk_mirror=380;schochastics=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2013,espn,380,2013-05-25,2013-12-08,380,fdcouk_mirror=380;schochastics=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2014,espn,380,2014-04-19,2014-12-07,380,fdcouk_mirror=380;schochastics=380;wfr_fbref=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2015,espn,380,2015-05-09,2015-12-06,380,fdcouk_mirror=380;schochastics=380;wfr_fbref=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2016,espn,379,2016-05-14,2016-12-11,379,fdcouk_mirror=379;schochastics=379;wfr_fbref=379,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2017,espn,380,2017-05-13,2017-12-03,380,fdcouk_mirror=380;schochastics=380;wfr_fbref=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Brasileirao Serie A,2018,espn,380,2018-04-14,2018-12-02,380,fdcouk_mirror=380;of_southamerica=380;schochastics=380;wfr_fbref=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/China League One,2014,rsssf,240,2014-03-15,2014-11-01,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/China League One,2015,rsssf,240,2015-03-14,2015-11-01,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Chinese Super League,2012,rsssf,240,2012-03-10,2012-11-03,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2013,rsssf,240,2013-03-08,2013-11-03,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2014,rsssf,240,2014-03-07,2014-11-02,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2015,rsssf,240,2015-03-07,2015-10-31,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2016,espn,240,2016-03-04,2016-10-30,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2016,rsssf,240,2016-03-04,2016-10-30,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2017,espn,240,2017-03-03,2017-11-04,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2017,rsssf,240,2017-03-03,2017-11-04,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2018,espn,240,2018-03-02,2018-11-11,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2018,rsssf,240,2018-03-02,2018-11-11,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2021,espn,164,2021-04-20,2021-12-31,164,of_world=164;schochastics=164;wfr_fbref=164,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2021,rsssf,164,2021-04-20,2021-12-31,164,of_world=164;schochastics=164;wfr_fbref=164,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2022,espn,318,2022-01-01,2022-12-31,318,of_world=318;schochastics=318;wfr_fbref=313,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2022,rsssf,309,2022-01-01,2022-12-31,318,of_world=318;schochastics=318;wfr_fbref=313,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2023,espn,240,2023-04-15,2023-11-04,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2023,rsssf,240,2023-04-15,2023-11-04,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2024,espn,240,2024-03-01,2024-11-02,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2024,rsssf,240,2024-03-01,2024-11-02,240,of_world=240;schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Chinese Super League,2026,espn,240,2026-03-06,2026-11-08,240,open_matchday=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2012,rsssf,240,2012-02-17,2012-11-26,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2013,rsssf,240,2013-02-22,2013-12-02,240,schochastics=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2014,rsssf,241,2014-02-21,2014-11-30,240,schochastics=240;wfr_fbref=128,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2015,rsssf,240,2015-02-20,2015-12-06,240,schochastics=240;wfr_fbref=240,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2016,rsssf,238,2016-02-12,2016-12-04,238,schochastics=238;wfr_fbref=238,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2017,rsssf,242,2017-02-18,2017-12-03,242,schochastics=242;wfr_fbref=242,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2022,rsssf,252,2022-02-05,2022-11-13,256,schochastics=252;wfr_fbref=256,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2023,rsssf,296,2023-01-28,2023-12-17,296,of_europe=148;schochastics=296;wfr_fbref=152,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2024,rsssf,281,2024-02-10,2024-12-15,281,of_europe=281;schochastics=281;wfr_fbref=152,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2025,rsssf,124,2025-02-01,2025-05-25,195,of_europe=124;schochastics=195;wfr_fbref=189,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Czech Chance Liga,2026,rsssf,6,2026-05-02,2026-05-23,106,of_europe=71;open_matchday=106,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2012,espn,203,2012-03-03,2012-12-10,209,fdcouk_mirror=119;schochastics=209,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2013,espn,168,2013-03-01,2013-12-09,187,fdcouk_mirror=187;schochastics=187,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2014,espn,191,2014-02-21,2014-12-08,192,fdcouk_mirror=192;schochastics=192;wfr_fbref=102,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2015,espn,197,2015-02-20,2015-12-07,203,fdcouk_mirror=203;schochastics=203;wfr_fbref=203,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2016,espn,238,2016-02-26,2016-12-12,238,fdcouk_mirror=238;schochastics=238;wfr_fbref=238,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2017,espn,229,2017-02-17,2017-12-11,241,fdcouk_mirror=241;schochastics=229;wfr_fbref=229,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2018,espn,250,2018-02-09,2018-12-17,262,fdcouk_mirror=262;schochastics=250;wfr_fbref=258,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2019,espn,243,2019-02-08,2019-12-16,251,fdcouk_mirror=251;schochastics=243;wfr_fbref=251,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2020,espn,179,2020-02-14,2020-12-21,181,fdcouk_mirror=181;schochastics=181;wfr_fbref=181,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2021,espn,217,2021-02-02,2021-11-29,217,fdcouk_mirror=217;schochastics=217;wfr_fbref=216,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2022,espn,193,2022-02-18,2022-11-13,193,fdcouk_mirror=193;schochastics=193;wfr_fbref=192,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2023,espn,193,2023-02-17,2023-12-04,193,fdcouk_mirror=193;of_europe=102;schochastics=193;wfr_fbref=91,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2024,espn,193,2024-02-16,2024-12-02,193,fdcouk_mirror=193;of_europe=193;schochastics=193;wfr_fbref=102,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2025,espn,199,2025-02-14,2025-12-08,198,fdcouk_mirror=198;of_europe=90;schochastics=136;wfr_fbref=139,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Denmark Superliga,2026,espn,187,2026-02-08,2026-12-07,186,fdcouk_mirror=186;open_matchday=102,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/EFL Championship,2017,espn,571,2017-01-02,2017-12-30,569,engsoccerdata=566;fdcouk_mirror=566;wfr_fbref=569,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2011,,0,,,32,schochastics=32,FIRST_PASS_ONLY
+Soccer/Egyptian Premier League,2012,,0,,,50,schochastics=50,FIRST_PASS_ONLY
+Soccer/Egyptian Premier League,2013,rsssf,155,2013-02-02,2013-12-30,155,of_world=19;schochastics=155,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2014,rsssf,353,2014-01-02,2014-12-29,353,of_world=353;schochastics=349,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2015,rsssf,324,2015-01-01,2015-12-30,325,of_world=325;schochastics=325,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2016,rsssf,367,2016-01-02,2016-12-30,367,of_world=367;schochastics=367,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2017,rsssf,295,2017-02-13,2017-12-30,296,of_world=296;schochastics=296,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2018,rsssf,314,2018-01-02,2018-12-30,314,of_world=312;schochastics=314,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2019,rsssf,247,2019-01-02,2019-12-30,247,of_world=159;schochastics=247,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2020,rsssf,251,2020-01-01,2020-12-30,252,of_world=36;schochastics=252,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2021,rsssf,337,2021-01-01,2021-12-26,337,of_world=337;schochastics=337,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2022,rsssf,329,2022-02-09,2022-12-30,329,of_world=329;schochastics=329,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2023,rsssf,299,2023-01-02,2023-12-30,299,of_world=299;schochastics=299,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Egyptian Premier League,2026,,0,,,107,open_matchday=107,FIRST_PASS_ONLY
+Soccer/Eredivisie,2011,espn,9,2011-12-16,2011-12-18,9,engsoccerdata=9;fdcouk_mirror=9;schochastics=9;wfr_fbref=9,16_31_DEC_ONLY
+Soccer/Eredivisie,2012,espn,321,2012-01-20,2012-12-23,321,engsoccerdata=315;fdcouk_mirror=315;schochastics=321;wfr_fbref=315,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Eredivisie,2013,espn,312,2013-01-18,2013-12-22,312,engsoccerdata=306;fdcouk_mirror=306;schochastics=312;wfr_fbref=306,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Eredivisie,2014,espn,303,2014-01-17,2014-12-21,303,engsoccerdata=297;fdcouk_mirror=297;schochastics=303;wfr_fbref=297,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Eredivisie,2015,espn,312,2015-01-16,2015-12-20,312,engsoccerdata=306;fdcouk_mirror=306;schochastics=312;wfr_fbref=312,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Eredivisie,2016,espn,310,2016-01-15,2016-12-18,328,engsoccerdata=306;fdcouk_mirror=306;schochastics=312;wfr_fbref=328,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Eredivisie,2017,espn,319,2017-01-13,2017-12-24,334,engsoccerdata=313;fdcouk_mirror=313;schochastics=319;wfr_fbref=334,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/France Ligue 3,2026,,0,,,117,open_matchday=117,FIRST_PASS_ONLY
+Soccer/Guatemala Liga Nacional,2011,espn,2,2011-12-16,2011-12-18,2,schochastics=2,16_31_DEC_ONLY
+Soccer/Guatemala Liga Nacional,2012,espn,221,2012-01-15,2012-12-18,288,schochastics=288,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2013,espn,273,2013-01-19,2013-12-15,292,schochastics=292,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2014,espn,266,2014-01-18,2014-12-20,287,schochastics=287,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2015,espn,268,2015-01-17,2015-12-17,284,schochastics=284,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2016,espn,277,2016-01-23,2016-12-18,284,schochastics=284,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2017,espn,281,2017-01-14,2017-12-17,284,schochastics=284,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2018,espn,284,2018-01-13,2018-12-15,286,schochastics=286,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2019,espn,284,2019-01-12,2019-12-29,284,schochastics=284,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2020,espn,178,2020-01-18,2020-12-31,178,schochastics=178,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2021,espn,265,2021-01-03,2021-12-30,265,schochastics=265,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2022,espn,293,2022-01-03,2022-12-19,293,schochastics=293,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2023,espn,256,2023-01-21,2023-12-24,256,schochastics=256,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2024,espn,220,2024-01-20,2024-12-22,220,schochastics=220,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2025,espn,270,2025-01-18,2025-12-28,178,schochastics=178,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Guatemala Liga Nacional,2026,espn,286,2026-01-21,2026-12-14,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Indian Super League,2015,espn,61,2015-10-03,2015-12-20,61,wfr_fbref=61,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2015,rsssf,61,2015-10-03,2015-12-20,61,wfr_fbref=61,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2021,espn,117,2021-01-02,2021-12-30,117,wfr_fbref=117,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2021,rsssf,117,2021-01-02,2021-12-30,117,wfr_fbref=117,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2022,espn,133,2022-01-02,2022-12-30,132,wfr_fbref=132,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2022,rsssf,133,2022-01-02,2022-12-30,132,wfr_fbref=132,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2023,espn,122,2023-01-02,2023-12-29,120,wfr_fbref=120,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2023,rsssf,122,2023-01-02,2023-12-29,120,wfr_fbref=120,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2024,espn,155,2024-01-31,2024-12-30,155,wfr_fbref=155,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2024,rsssf,154,2024-01-31,2024-12-30,155,wfr_fbref=155,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2025,espn,79,2025-01-02,2025-04-12,79,wfr_fbref=79,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2025,rsssf,79,2025-01-02,2025-04-12,79,wfr_fbref=79,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Indian Super League,2026,espn,135,2026-02-14,2026-12-14,53,open_matchday=53,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/K League 1,2012,,0,,,352,schochastics=352,FIRST_PASS_ONLY
+Soccer/K League 1,2013,rsssf,266,2013-03-02,2013-12-01,266,schochastics=266,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2014,rsssf,228,2014-03-08,2014-11-30,230,schochastics=228;wfr_fbref=230,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2015,rsssf,228,2015-03-07,2015-11-29,230,schochastics=228;wfr_fbref=230,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2016,rsssf,228,2016-03-12,2016-11-06,230,schochastics=228;wfr_fbref=230,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2017,rsssf,228,2017-03-04,2017-11-19,229,schochastics=228;wfr_fbref=229,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2018,rsssf,228,2018-03-01,2018-12-02,230,schochastics=228;wfr_fbref=230,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2019,rsssf,228,2019-03-01,2019-12-01,230,schochastics=228;wfr_fbref=230,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2020,rsssf,162,2020-05-08,2020-11-01,162,schochastics=162;wfr_fbref=162,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2021,rsssf,227,2021-02-27,2021-12-05,229,schochastics=228;wfr_fbref=229,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2022,rsssf,228,2022-02-19,2022-10-23,232,schochastics=228;wfr_fbref=232,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2023,rsssf,228,2023-02-25,2023-12-03,228,schochastics=228;wfr_fbref=228,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2024,rsssf,228,2024-03-01,2024-11-24,228,schochastics=228;wfr_fbref=228,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/K League 1,2025,wiki,228,2025-02-15,2025-11-30,180,schochastics=180;wfr_fbref=174,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/K League 1,2026,wiki,228,2026-02-28,2026-12-06,107,open_matchday=107,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2012,,0,,,182,schochastics=182,FIRST_PASS_ONLY
+Soccer/Kazakhstan Premier League,2013,rsssf,191,2013-03-09,2013-11-02,192,schochastics=192,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2014,rsssf,191,2014-03-15,2014-11-09,192,schochastics=192,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2015,rsssf,191,2015-03-07,2015-11-08,192,schochastics=192,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2016,rsssf,184,2016-03-12,2016-10-29,192,schochastics=192,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2017,rsssf,198,2017-03-08,2017-11-05,198,schochastics=198,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2018,rsssf,198,2018-03-11,2018-11-11,198,schochastics=198,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2019,rsssf,198,2019-03-09,2019-11-10,198,schochastics=198,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2020,rsssf,110,2020-03-07,2020-11-30,110,schochastics=110,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2021,rsssf,182,2021-03-13,2021-10-30,182,schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2022,rsssf,182,2022-03-05,2022-11-06,182,schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2023,rsssf,182,2023-03-04,2023-10-29,182,of_world=182;schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2024,rsssf,156,2024-03-01,2024-11-10,156,of_world=156;schochastics=156,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2025,rsssf,182,2025-03-01,2025-10-26,160,of_world=14;schochastics=160,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Kazakhstan Premier League,2026,rsssf,240,2026-03-07,2026-10-31,107,open_matchday=107,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/La Liga,2011,espn,9,2011-12-17,2011-12-18,9,engsoccerdata=9;fdcouk_mirror=9;schochastics=9;wfr_fbref=9,16_31_DEC_ONLY
+Soccer/Liga MX,2012,espn,334,2012-01-07,2012-12-03,334,of_world=334;schochastics=204,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2013,espn,334,2013-01-05,2013-12-16,334,of_world=334;schochastics=202,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2014,espn,334,2014-01-04,2014-12-15,334,of_world=334;schochastics=198;wfr_fbref=167,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2015,espn,334,2015-01-10,2015-12-14,334,of_world=334;schochastics=194;wfr_fbref=333,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2016,espn,334,2016-01-09,2016-12-26,334,of_world=334;schochastics=198;wfr_fbref=333,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2017,espn,334,2017-01-07,2017-12-11,334,of_world=334;schochastics=192;wfr_fbref=334,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Liga MX,2026,espn,334,2026-01-10,2026-12-14,167,open_matchday=167,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Liga MX Femenil,2017,wiki,6,2017-11-04,2017-11-24,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2018,wiki,20,2018-04-15,2018-12-15,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2019,wiki,28,2019-04-24,2019-12-07,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2020,wiki,14,2020-11-27,2020-12-14,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2021,wiki,28,2021-05-07,2021-12-20,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2022,wiki,28,2022-05-05,2022-11-14,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2023,wiki,28,2023-05-18,2023-11-27,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2024,wiki,28,2024-05-09,2024-11-25,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2025,wiki,28,2025-04-23,2025-11-23,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Liga MX Femenil,2026,espn,138,2026-08-01,2026-12-15,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Liga MX Femenil,2026,wiki,14,2026-04-29,2026-05-17,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Ligue 1,2011,espn,20,2011-12-17,2011-12-21,20,engsoccerdata=20;fdcouk_mirror=20;schochastics=20;wfr_fbref=20,16_31_DEC_ONLY
+Soccer/Ligue 1,2012,espn,380,2012-01-14,2012-12-23,380,engsoccerdata=380;fdcouk_mirror=380;schochastics=380;wfr_fbref=380,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Ligue 1,2013,espn,379,2013-01-11,2013-12-22,379,engsoccerdata=379;fdcouk_mirror=379;schochastics=379;wfr_fbref=378,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Lithuania I Lyga,2021,rsssf,1,2021-10-29,2021-10-29,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Lithuania I Lyga,2022,rsssf,240,2022-03-18,2022-11-12,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Lithuania I Lyga,2026,rsssf,240,2026-03-13,2026-11-07,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/MLS,2012,espn,338,2012-03-10,2012-12-01,338,engsoccerdata=338;fdcouk_mirror=338;of_world=338;schochastics=338;wfr_fbref=338,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2013,espn,338,2013-03-02,2013-12-07,338,engsoccerdata=338;fdcouk_mirror=338;of_world=338;schochastics=338;wfr_fbref=337,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2014,espn,338,2014-03-08,2014-12-07,338,engsoccerdata=337;fdcouk_mirror=338;of_world=338;schochastics=338;wfr_fbref=338,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2015,espn,357,2015-03-07,2015-12-06,357,engsoccerdata=357;fdcouk_mirror=357;of_world=357;schochastics=357;wfr_fbref=355,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2016,espn,357,2016-03-06,2016-12-11,357,engsoccerdata=357;fdcouk_mirror=357;of_world=357;schochastics=357;wfr_fbref=355,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2017,espn,391,2017-03-04,2017-12-09,391,fdcouk_mirror=391;of_world=391;schochastics=391;wfr_fbref=390,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2018,espn,408,2018-03-03,2018-12-09,408,fdcouk_mirror=408;of_world=408;schochastics=408;wfr_fbref=406,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS,2019,espn,421,2019-03-02,2019-11-10,421,fdcouk_mirror=421;of_world=421;schochastics=421;wfr_fbref=421,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/MLS NEXT Pro,2022,wiki,7,2022-09-24,2022-10-08,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/MLS NEXT Pro,2023,wiki,13,2023-09-29,2023-10-22,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/MLS NEXT Pro,2024,wiki,15,2024-10-20,2024-11-09,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/MLS NEXT Pro,2025,wiki,15,2025-10-19,2025-11-08,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/MLS NEXT Pro,2026,wiki,17,2026-10-11,2026-11-08,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2017,wiki,14,2017-11-29,2017-12-16,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2018,wiki,13,2018-04-25,2018-05-12,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2021,wiki,12,2021-12-01,2021-12-18,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2022,wiki,34,2022-04-15,2022-11-13,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2023,wiki,20,2023-03-24,2023-04-29,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2024,wiki,50,2024-05-01,2024-12-22,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2025,wiki,20,2025-04-18,2025-05-10,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/Mexico Liga Premier Serie A,2026,wiki,30,2026-04-15,2026-05-09,0,,PARTIAL_PLAYOFF_MATCHES_ONLY
+Soccer/NWSL,2013,espn,56,2013-04-14,2013-09-01,91,wfr_fbref=91,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/NWSL,2014,espn,53,2014-04-13,2014-08-31,111,wfr_fbref=111,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/NWSL,2015,espn,84,2015-04-11,2015-09-14,93,wfr_fbref=93,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/NWSL,2016,espn,102,2016-04-16,2016-10-09,102,wfr_fbref=102,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2017,espn,122,2017-04-15,2017-10-14,123,wfr_fbref=123,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2019,espn,111,2019-04-13,2019-10-27,111,wfr_fbref=111,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2021,espn,125,2021-05-15,2021-11-20,123,wfr_fbref=123,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2022,espn,137,2022-04-30,2022-10-30,137,wfr_fbref=137,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2023,espn,137,2023-03-25,2023-11-12,137,wfr_fbref=137,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2024,espn,189,2024-03-16,2024-11-24,188,wfr_fbref=188,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/NWSL,2025,espn,189,2025-03-15,2025-11-23,140,wfr_fbref=140,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/NWSL,2026,espn,247,2026-03-14,2026-11-22,247,nwslfan_espn=247,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Prva Liga Republike Srpske,2012,rsssf,91,2012-03-10,2012-05-26,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Saudi Pro League,2019,,0,,,222,schochastics=222;wfr_fbref=222,FIRST_PASS_ONLY
+Soccer/Saudi Pro League,2020,,0,,,221,schochastics=221;wfr_fbref=221,FIRST_PASS_ONLY
+Soccer/Saudi Pro League,2021,,0,,,271,schochastics=271;wfr_fbref=271,FIRST_PASS_ONLY
+Soccer/Saudi Pro League,2022,espn,86,2022-08-25,2022-12-31,212,schochastics=212;wfr_fbref=212,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Saudi Pro League,2023,espn,324,2023-01-05,2023-12-30,324,schochastics=324;wfr_fbref=324,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Saudi Pro League,2024,espn,253,2024-02-07,2024-12-07,253,of_world=117;schochastics=253;wfr_fbref=253,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Saudi Pro League,2025,espn,288,2025-01-09,2025-12-31,213,of_world=150;schochastics=213;wfr_fbref=188,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Saudi Pro League,2026,espn,342,2026-01-02,2026-12-15,135,open_matchday=135,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Serie A,2011,espn,20,2011-12-17,2011-12-21,20,engsoccerdata=20;fdcouk_mirror=20;schochastics=20;wfr_fbref=20,16_31_DEC_ONLY
+Soccer/Serie A,2012,espn,400,2012-01-07,2012-12-22,400,engsoccerdata=400;fdcouk_mirror=400;schochastics=400;wfr_fbref=399,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2011,,0,,,12,schochastics=12,FIRST_PASS_ONLY
+Soccer/UAE Pro League,2012,rsssf,91,2012-09-23,2012-12-16,169,schochastics=169,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2013,rsssf,174,2013-01-26,2013-12-27,175,schochastics=175,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2014,rsssf,187,2014-01-02,2014-12-22,188,schochastics=188,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2015,rsssf,182,2015-02-04,2015-12-30,182,schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2016,rsssf,181,2016-01-04,2016-12-31,181,schochastics=181,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2017,rsssf,158,2017-01-10,2017-12-08,158,schochastics=158,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2018,rsssf,157,2018-01-08,2018-12-14,157,schochastics=157,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2019,rsssf,169,2019-02-04,2019-12-28,169,schochastics=169,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2020,rsssf,136,2020-01-01,2020-12-31,137,schochastics=137,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2021,rsssf,184,2021-01-01,2021-12-31,185,schochastics=185,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2022,rsssf,182,2022-01-08,2022-12-25,182,schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2023,rsssf,181,2023-01-22,2023-12-24,182,schochastics=182,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2024,rsssf,166,2024-02-16,2024-12-17,167,schochastics=167,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2025,rsssf,113,2025-01-05,2025-05-25,141,schochastics=141,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/UAE Pro League,2026,,0,,,71,open_matchday=71,FIRST_PASS_ONLY
+Soccer/Uganda Premier League,2012,rsssf,92,2012-09-25,2012-12-28,92,schochastics=92,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2013,rsssf,265,2013-01-01,2013-12-06,268,schochastics=268,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2014,rsssf,239,2014-02-07,2014-12-27,225,schochastics=225,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2015,rsssf,234,2015-02-17,2015-12-29,210,schochastics=210,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2016,rsssf,239,2016-02-23,2016-12-10,181,schochastics=181,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2017,rsssf,238,2017-02-07,2017-12-23,225,schochastics=225,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2018,rsssf,221,2018-02-10,2018-12-30,222,schochastics=222,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2019,rsssf,255,2019-01-03,2019-12-03,258,schochastics=258,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2020,rsssf,116,2020-01-07,2020-12-20,118,schochastics=118,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2021,rsssf,277,2021-02-06,2021-12-29,275,schochastics=275,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2022,rsssf,244,2022-01-04,2022-12-21,245,schochastics=245,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2023,rsssf,210,2023-02-09,2023-12-30,209,of_world=104;schochastics=209,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2024,rsssf,225,2024-01-02,2024-12-30,225,of_world=225;schochastics=225,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2025,rsssf,222,2025-01-02,2025-12-18,224,of_world=224;schochastics=136,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Uganda Premier League,2026,rsssf,236,2026-01-06,2026-11-12,152,of_world=152,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Uzbekistan Pro Liga,2022,rsssf,130,2022-03-05,2022-11-21,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2022,wiki,108,2022-03-05,2022-11-21,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2023,rsssf,110,2023-03-15,2023-10-25,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2023,wiki,108,2023-03-15,2023-10-25,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2024,rsssf,112,2024-03-12,2024-11-28,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2024,wiki,104,2024-03-12,2024-11-28,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2025,rsssf,60,2025-04-03,2025-11-09,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2025,wiki,58,2025-04-03,2025-11-09,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2026,rsssf,182,2026-04-05,2026-11-09,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Uzbekistan Pro Liga,2026,wiki,171,2026-04-05,2026-12-11,0,,NO_FIRST_PASS_ROWS_TO_COMPARE
+Soccer/Venezuela Primera Division,2011,espn,9,2011-12-17,2011-12-18,9,schochastics=9,16_31_DEC_ONLY
+Soccer/Venezuela Primera Division,2012,espn,306,2012-01-14,2012-12-09,318,schochastics=318,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2013,espn,307,2013-01-19,2013-12-15,320,schochastics=320,FEWER_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2014,espn,319,2014-01-11,2014-12-14,320,schochastics=320;wfr_fbref=152,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2015,espn,371,2015-01-10,2015-12-13,372,schochastics=371;wfr_fbref=372,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2016,espn,410,2016-01-29,2016-12-11,410,schochastics=410;wfr_fbref=408,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2017,espn,336,2017-01-28,2017-12-17,336,schochastics=336;wfr_fbref=331,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2018,espn,336,2018-01-27,2018-12-05,336,schochastics=336;wfr_fbref=336,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2019,espn,391,2019-01-26,2019-12-15,391,schochastics=391;wfr_fbref=384,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2020,espn,184,2020-01-30,2020-12-15,130,schochastics=130;wfr_fbref=130,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2021,espn,303,2021-04-11,2021-12-11,303,schochastics=303;wfr_fbref=301,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2022,espn,277,2022-02-24,2022-10-30,277,schochastics=277;wfr_fbref=276,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2023,espn,219,2023-02-03,2023-11-25,222,schochastics=195;wfr_fbref=222,SAME_SIZE_AS_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2024,espn,232,2024-02-02,2024-11-24,201,schochastics=201,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2025,espn,233,2025-01-24,2025-12-06,186,schochastics=178;wfr_fbref=186,MORE_ROWS_THAN_FIRST_PASS_SOURCE
+Soccer/Venezuela Primera Division,2026,espn,233,2026-01-29,2026-12-12,0,,NO_FIRST_PASS_ROWS_TO_COMPARE

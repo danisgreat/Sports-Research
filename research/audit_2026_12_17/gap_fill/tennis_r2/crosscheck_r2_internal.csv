@@ -1,0 +1,4 @@
+scope,source_a,source_b,compared,agree,disagree,a_rows_not_found_in_b
+Tennis/WTA 125,wikipedia_draws,espn_scoreboard,6633,6627,6,1193
+Tennis/WTA Korea Open,wikipedia_draws,espn_scoreboard,19,19,0,8
+Tennis/WTA Limoges (date conflict),wikipedia_draws,espn_scoreboard,208,208,0,5

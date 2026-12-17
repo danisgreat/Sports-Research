@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Second-pass capture (agent soccer_leagues_r2). Re-runnable; caches every response in the private raw/ folder.
 Hosts used: site.api.espn.com, www.rsssf.org, en.wikipedia.org. Plain User-Agent, <= 2 requests/second per host.
-Usage: python3 capture.py espn | rsssf | wiki | all
+Usage: python3 capture.py meta | espn | rsssf | wiki | all
 URL lists for rsssf/wiki are read from capture_urls.csv (source_id,key,url)."""
 import csv, gzip, hashlib, os, sys, time, urllib.request, urllib.error, datetime
 
@@ -78,8 +78,28 @@ def from_list(which):
             print(which, row["key"], st)
 
 
+def meta():
+    """robots.txt answers (kept whatever the status) and the ESPN league-code list"""
+    for h in ("www.rsssf.org", "site.api.espn.com", "en.wikipedia.org", "fixturedownload.com"):
+        dest = os.path.join(RAW, "robots", h + ".txt")
+        if os.path.exists(dest):
+            continue
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        req = urllib.request.Request("https://%s/robots.txt" % h, headers={"User-Agent": UA})
+        try:
+            body = urllib.request.urlopen(req, timeout=60).read()
+        except urllib.error.HTTPError as e:
+            body = e.read()
+        open(dest, "wb").write(body)
+        time.sleep(1)
+    fetch("https://site.api.espn.com/apis/site/v2/leagues/dropdown?sport=soccer&limit=1000",
+          os.path.join(RAW, "espn_meta", "dropdown.json"), "espn")
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if what in ("meta", "all"):
+        meta()
     if what in ("espn", "all"):
         espn()
     if what in ("rsssf", "all"):

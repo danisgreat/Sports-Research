@@ -15,11 +15,26 @@ PRIVATE = Path.home() / "sports_private_data/audit_20261217/gap_fill"
 BASE = HERE.parents[1] / "audit_2026_12_16/settlement/coverage.csv"
 START, END = "2011-12-16", "2026-12-15"
 COLS = "scope,sport,season,date,home,away,home_score,away_score,neutral,stage,endpoint,source_id,source_ref".split(",")
+# The repository's own access audit (research/source_routes/SOURCE_ACCESS_AUDIT.csv) records site.api.espn.com as
+# RULES_UNKNOWN: its robots file answers 403. Rows fetched directly from it in this round are held apart, not admitted.
+HELD_HOSTS = ("site.api.espn.com",)
+# api-web.nhle.com's robots file carries "ai-train=no": its rows count as coverage but never enter a fit.
+NO_FIT_HOSTS = ("api-web.nhle.com",)
 BANNED = ("odds", "spread", "moneyline", "closing", "salary", "price", "bet")
+
+
+def by_host(hosts):
+    found = set()
+    for p in HERE.glob("*/sources.csv"):
+        s = pd.read_csv(p, dtype=str, keep_default_na=False)
+        text = s.astype(str).agg(" ".join, axis=1)
+        found |= set(s.source_id[text.map(lambda t: any(h in t for h in hosts))])
+    return found
 
 
 def load():
     parts, checks = [], []
+    held = by_host(HELD_HOSTS)
     scopes = set(pd.read_csv(BASE).competition)
     for path in sorted(PRIVATE.glob("*/matches.csv")):
         key = path.parent.name
@@ -40,7 +55,10 @@ def load():
         dup = d.duplicated(["scope", "date", "home", "away", "source_id", "stage", "home_score", "away_score"], keep="first")
         for name, ok in [("date_in_window", date_ok), ("scores_numeric", score_ok), ("known_scope", scope_ok), ("two_named_sides", names_ok), ("not_duplicate", ~dup)]:
             checks.append({"key": key, "check": name, "failed_rows": int((~ok).sum()), "note": f"of {n}"})
-        keep = date_ok & score_ok & scope_ok & names_ok & ~dup
+        not_held = ~d.source_id.isin(held)
+        checks.append({"key": key, "check": "source_rules_known", "failed_rows": int((~not_held).sum()), "note": f"of {n}; held apart, source rules unreadable"})
+        d[~not_held].to_csv(path.parent / "held_rules_unknown.csv", index=False)
+        keep = not_held & date_ok & score_ok & scope_ok & names_ok & ~dup
         checks.append({"key": key, "check": "admitted", "failed_rows": int((~keep).sum()), "note": f"{int(keep.sum())} of {n} rows admitted"})
         parts.append(d[keep])
     return pd.concat(parts, ignore_index=True), pd.DataFrame(checks)
@@ -49,6 +67,7 @@ def load():
 def main():
     d, checks = load()
     d["year"] = d.date.str[:4]
+    d["fit_allowed"] = (~d.source_id.isin(by_host(NO_FIT_HOSTS))).astype(int)
     d.drop(columns="key").to_csv(PRIVATE / "combined.csv", index=False)
     checks.to_csv(HERE / "checks.csv", index=False)
     by = d.groupby(["scope", "year"]).agg(rows=("date", "size"), sources=("source_id", lambda s: " ".join(sorted(set(s)))), first=("date", "min"), last=("date", "max")).reset_index()

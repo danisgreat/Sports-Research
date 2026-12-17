@@ -7,7 +7,7 @@ alg2016,Championnat National de 1ère Division,Soccer/Algeria Ligue 1,2015/16,24
 alg2017,Championnat National de 1ère Division,Soccer/Algeria Ligue 1,2016/17,240,239,0,0,0,2016-08-19,2017-06-14
 alg2018,Championnat National de 1ère Division,Soccer/Algeria Ligue 1,2017/18,240,240,0,0,0,2017-08-25,2018-05-19
 alg2019,Championnat National de 1ère Division,Soccer/Algeria Ligue 1,2018/19,240,239,0,0,0,2018-08-10,2019-05-26
-alg2020,Ligue 1,Soccer/Algeria Ligue 1,2019/20,120,179,7,0,0,2019-08-15,2020-03-15
+alg2020,Ligue 1,Soccer/Algeria Ligue 1,2019/20,120,172,0,0,0,2019-08-15,2020-03-15
 alg2021,Ligue 1,Soccer/Algeria Ligue 1,2020/21,380,377,0,2,0,2020-11-27,2021-08-28
 alg2022,Ligue 1,Soccer/Algeria Ligue 1,2021/22,306,303,3,0,0,2021-10-23,2022-06-17
 alg2023,Ligue 1,Soccer/Algeria Ligue 1,2022/23,240,240,0,0,0,2022-08-26,2023-07-15
@@ -22,13 +22,14 @@ tsje2016,Synot liga,Soccer/Czech Chance Liga,2015/16,240,240,0,0,0,2015-07-24,20
 tsje2017,Synot liga,Soccer/Czech Chance Liga,2016/17,240,240,0,0,0,2016-07-29,2017-05-27
 tsje2018,HET liga,Soccer/Czech Chance Liga,2017/18,240,240,0,0,0,2017-07-28,2018-05-26
 tsje2019,HET liga,Soccer/Czech Chance Liga,2018/19,240,277,0,0,4,2018-07-20,2019-06-01
-tsje2020,HET liga,Soccer/Czech Chance Liga,2019/20,240,271,0,0,0,2019-07-04,2020-06-28
+tsje2020,HET liga,Soccer/Czech Chance Liga,2019/20,240,271,0,0,0,2019-07-12,2020-07-12
 tsje2021,HET liga,Soccer/Czech Chance Liga,2020/21,306,306,0,0,0,2020-08-21,2021-05-29
 tsje2022,HET liga,Soccer/Czech Chance Liga,2021/22,240,276,0,0,4,2021-07-24,2022-05-15
 tsje2023,HET liga,Soccer/Czech Chance Liga,2022/23,240,276,0,0,4,2022-07-30,2023-05-28
 tsje2024,HET liga,Soccer/Czech Chance Liga,2023/24,240,277,0,0,4,2023-07-22,2024-05-31
 tsje2025,Chance liga,Soccer/Czech Chance Liga,2024/25,240,276,0,0,4,2024-07-19,2025-05-25
 tsje2026,Chance liga,Soccer/Czech Chance Liga,2025/26,240,6,0,0,4,2026-05-02,2026-05-23
+uae2012,Professional League,Soccer/UAE Pro League,2011/12,132,0,0,0,6,,
 uae2013,Professional League,Soccer/UAE Pro League,2012/13,182,181,0,0,0,2012-09-23,2013-05-29
 uae2014,Professional League,Soccer/UAE Pro League,2013/14,182,181,0,0,0,2013-09-14,2014-05-11
 uae2015,Professional League,Soccer/UAE Pro League,2014/15,182,182,0,0,0,2014-09-15,2015-05-10
@@ -42,9 +43,11 @@ uae2022,Professional League,Soccer/UAE Pro League,2021/22,182,181,0,0,0,2021-08-
 uae2023,Professional League,Soccer/UAE Pro League,2022/23,182,181,0,1,0,2022-09-02,2023-05-13
 uae2024,Professional League,Soccer/UAE Pro League,2023/24,182,181,0,0,0,2023-08-18,2024-06-07
 uae2025,Professional League,Soccer/UAE Pro League,2024/25,182,182,0,0,0,2024-08-23,2025-05-25
+uae2026,Professional League,Soccer/UAE Pro League,2025/26,182,0,0,0,0,,
+oeg2012,Ecobank Super League,Soccer/Uganda Premier League,2011/12,210,0,0,0,0,,
 oeg2013,FUFA Super League,Soccer/Uganda Premier League,2012/13,240,239,0,0,0,2012-09-25,2013-05-10
-oeg2014,FUFA Super League,Soccer/Uganda Premier League,2013/14,240,241,0,0,0,2013-08-20,2014-05-09
-oeg2015,FUFA Super League,Soccer/Uganda Premier League,2014/15,240,236,0,1,0,2014-09-19,2015-05-19
+oeg2014,FUFA Super League,Soccer/Uganda Premier League,2013/14,240,239,0,2,0,2013-08-20,2014-05-09
+oeg2015,FUFA Super League,Soccer/Uganda Premier League,2014/15,240,235,0,2,0,2014-09-19,2015-05-19
 oeg2016,FUFA Super League,Soccer/Uganda Premier League,2015/16,240,240,0,0,0,2015-08-22,2016-05-27
 oeg2017,Azam Uganda Premier League,Soccer/Uganda Premier League,2016/17,240,238,0,0,0,2016-08-19,2017-05-20
 oeg2018,Azam Uganda Premier League,Soccer/Uganda Premier League,2017/18,240,238,0,0,0,2017-09-12,2018-05-25
@@ -57,6 +60,8 @@ oeg2024,StarTimes Uganda Premier League,Soccer/Uganda Premier League,2023/24,217
 oeg2025,StarTimes Uganda Premier League,Soccer/Uganda Premier League,2024/25,240,239,0,0,0,2024-09-13,2025-05-24
 oeg2026,StarTimes Uganda Premier League,Soccer/Uganda Premier League,2025/26,240,238,0,0,0,2025-09-26,2026-05-23
 oeg2027,StarTimes Uganda Premier League,Soccer/Uganda Premier League,2026/27,84,85,0,0,0,2026-08-28,2026-11-12
+kaz2011,Premier Liga,Soccer/Kazakhstan Premier League,2011,132,0,0,0,0,,
+kaz2012,Premier Liga,Soccer/Kazakhstan Premier League,2012,182,0,0,0,0,,
 kaz2013,Premier Liga,Soccer/Kazakhstan Premier League,2013,132,191,0,0,1,2013-03-09,2013-11-02
 kaz2014,Premier Liga,Soccer/Kazakhstan Premier League,2014,132,191,0,0,1,2014-03-15,2014-11-09
 kaz2015,Premier Liga,Soccer/Kazakhstan Premier League,2015,132,191,0,0,1,2015-03-07,2015-11-08
@@ -71,6 +76,8 @@ kaz2023,Olimpbet Çempïonati (Premier League),Soccer/Kazakhstan Premier League,
 kaz2024,Premier League,Soccer/Kazakhstan Premier League,2024,156,156,0,0,0,2024-03-01,2024-11-10
 kaz2025,QFL Olimpbet Premier League,Soccer/Kazakhstan Premier League,2025,182,182,0,0,0,2025-03-01,2025-10-26
 kaz2026,QFL Olimpbet Premier League,Soccer/Kazakhstan Premier League,2026,240,240,0,0,0,2026-03-07,2026-10-31
+skor2011,K-League,Soccer/K League 1,2011,240,6,0,0,0,2011-11-19,2011-12-04
+skor2012,K-League,Soccer/K League 1,2012,240,0,0,0,0,,
 skor2013,K-League,Soccer/K League 1,2013,182,266,0,0,2,2013-03-02,2013-12-01
 skor2014,K-League,Soccer/K League 1,2014,198,228,0,0,2,2014-03-08,2014-11-30
 skor2015,K-League,Soccer/K League 1,2015,198,228,0,0,2,2015-03-07,2015-11-29
@@ -83,6 +90,8 @@ skor2021,K League 1,Soccer/K League 1,2021,198,227,0,0,2,2021-02-27,2021-12-05
 skor2022,K League 1,Soccer/K League 1,2022,198,228,0,0,4,2022-02-19,2022-10-23
 skor2023,K League 1,Soccer/K League 1,2023,198,228,0,0,4,2023-02-25,2023-12-03
 skor2024,K League 1,Soccer/K League 1,2024,198,228,0,0,4,2024-03-01,2024-11-24
+skor2025,K League 1,Soccer/K League 1,2025,198,0,0,0,4,,
+china2011,China Super League,Soccer/Chinese Super League,2011,240,0,0,0,0,,
 china2012,China Super League,Soccer/Chinese Super League,2012,240,240,0,0,0,2012-03-10,2012-11-03
 china2013,China Super League,Soccer/Chinese Super League,2013,240,240,0,0,0,2013-03-08,2013-11-03
 china2014,China Super League,Soccer/Chinese Super League,2014,240,240,0,0,0,2014-03-07,2014-11-02
@@ -96,11 +105,22 @@ china2021,China Super League,Soccer/Chinese Super League,2021/22,56,176,0,0,4,20
 china2022,China Super League,Soccer/Chinese Super League,2022,306,297,0,0,0,2022-06-03,2022-12-31
 china2023,China Super League,Soccer/Chinese Super League,2023,240,240,0,0,0,2023-04-15,2023-11-04
 china2024,China Super League,Soccer/Chinese Super League,2024,240,240,0,0,0,2024-03-01,2024-11-02
+china2012,China League One,Soccer/China League One,2012,240,0,0,0,0,,
+china2013,China League One,Soccer/China League One,2013,240,0,0,0,0,,
 china2014,China League One,Soccer/China League One,2014,240,240,0,0,0,2014-03-15,2014-11-01
 china2015,China League One,Soccer/China League One,2015,240,240,0,0,0,2015-03-14,2015-11-01
+china2016,China League One,Soccer/China League One,2016,240,0,0,0,0,,
+china2017,China League One,Soccer/China League One,2017,240,0,0,0,0,,
+china2018,China League One,Soccer/China League One,2018,240,0,0,0,2,,
+china2019,China League One,Soccer/China League One,2019,240,0,0,0,4,,
+china2021,China League One,Soccer/China League One,2021/22,306,0,0,0,4,,
+china2022,China League One,Soccer/China League One,2022,306,0,0,0,0,,
+china2023,China League One,Soccer/China League One,2023,240,0,0,0,0,,
+china2024,China League One,Soccer/China League One,2024,240,0,0,0,0,,
+china2025,China League One,Soccer/China League One,2025,240,0,0,0,0,,
 bhutan2012,National League 2012/13,Soccer/Bhutan Premier League,2012/13,30,30,0,0,0,2012-12-15,2013-02-24
 bhutan2013,National League 2013,Soccer/Bhutan Premier League,2013,30,30,0,0,0,2013-09-14,2013-11-23
-bhutan2014,National League 2014,Soccer/Bhutan Premier League,2014,30,30,0,0,0,2014-07-02,2014-09-07
+bhutan2014,National League 2014,Soccer/Bhutan Premier League,2014,30,25,0,5,0,2014-07-05,2014-09-07
 bhutan2015,Bank of Bhutan National League 2015,Soccer/Bhutan Premier League,2015,30,30,0,0,0,2015-07-05,2015-09-23
 bhutan2016,Bank of Bhutan National League 2016,Soccer/Bhutan Premier League,2016,30,24,0,1,0,2016-06-03,2016-08-11
 bhutan2017,Bank of Bhutan National League 2017,Soccer/Bhutan Premier League,2017,30,30,0,0,0,2017-07-15,2017-09-30
@@ -113,6 +133,85 @@ bhutan2023,Premier League 2023,Soccer/Bhutan Premier League,2023,90,90,0,0,0,202
 bhutan2024,Premier League 2024,Soccer/Bhutan Premier League,2024,90,90,0,0,0,2024-05-11,2024-10-20
 bhutan2025,Premier League 2025,Soccer/Bhutan Premier League,2025,90,91,0,0,0,2025-04-19,2025-11-01
 bhutan2026,Premier League 2026,Soccer/Bhutan Premier League,2026,90,90,0,0,0,2026-05-02,2026-10-08
+lito2011,LFF 1 Lyga,Soccer/Lithuania I Lyga,2011,108,0,18,0,0,,
+lito2012,LFF 1 Lyga,Soccer/Lithuania I Lyga,2012,135,0,20,0,0,,
+lito2013,LFF 1 Lyga,Soccer/Lithuania I Lyga,2013,132,0,0,0,0,,
+lito2014,LFF 1 Lyga,Soccer/Lithuania I Lyga,2014,156,0,0,0,0,,
+lito2015,LFF 1 Lyga,Soccer/Lithuania I Lyga,2015,289,0,0,0,0,,
+lito2016,LFF 1 Lyga,Soccer/Lithuania I Lyga,2016,240,0,0,0,0,,
+lito2017,LFF 1 Lyga,Soccer/Lithuania I Lyga,2017,210,0,0,0,0,,
+lito2018,LFF 1 Lyga,Soccer/Lithuania I Lyga,2018,182,0,0,0,0,,
+lito2019,LFF 1 Lyga,Soccer/Lithuania I Lyga,2019,210,0,0,0,0,,
+lito2020,LFF 1 Lyga,Soccer/Lithuania I Lyga,2020,91,0,0,0,0,,
+lito2021,LFF I Lyga,Soccer/Lithuania I Lyga,2021,182,1,0,0,0,2021-10-29,2021-10-29
 lito2022,Optibet I Lyga,Soccer/Lithuania I Lyga,2022,240,240,0,0,2,2022-03-18,2022-11-12
+lito2023,Optibet I Lyga,Soccer/Lithuania I Lyga,2023,240,0,0,0,2,,
+lito2024,Optibet I Lyga,Soccer/Lithuania I Lyga,2024,240,0,0,0,0,,
+lito2025,I Lyga,Soccer/Lithuania I Lyga,2025,240,0,0,0,2,,
 lito2026,I Lyga,Soccer/Lithuania I Lyga,2026,240,240,0,0,1,2026-03-13,2026-11-07
 bih2012,Prva Liga,Soccer/Prva Liga Republike Srpske,2011/12,182,182,0,0,0,2011-08-13,2012-05-26
+bih2013,Prva Liga,Soccer/Prva Liga Republike Srpske,2012/13,182,0,0,0,0,,
+bih2014,Prva Liga,Soccer/Prva Liga Republike Srpske,2013/14,182,0,0,0,0,,
+bih2015,Prva Liga,Soccer/Prva Liga Republike Srpske,2014/15,182,0,0,0,0,,
+bih2016,Prva Liga,Soccer/Prva Liga Republike Srpske,2015/16,132,0,0,0,0,,
+bih2017,Prva Liga,Soccer/Prva Liga Republike Srpske,2016/17,132,0,0,0,0,,
+bih2018,Prva Liga,Soccer/Prva Liga Republike Srpske,2017/18,132,0,0,0,0,,
+bih2019,Prva Liga,Soccer/Prva Liga Republike Srpske,2018/19,132,0,0,0,0,,
+bih2020,Prva Liga,Soccer/Prva Liga Republike Srpske,2019/20,60,0,0,0,0,,
+bih2021,Prva Liga,Soccer/Prva Liga Republike Srpske,2020/21,240,0,0,0,0,,
+bih2022,Prva Liga,Soccer/Prva Liga Republike Srpske,2021/22,240,0,0,0,0,,
+bih2023,Prva Liga,Soccer/Prva Liga Republike Srpske,2022/23,306,0,0,0,0,,
+bih2024,Prva Liga,Soccer/Prva Liga Republike Srpske,2023/24,306,0,0,0,0,,
+bih2025,Prva Liga,Soccer/Prva Liga Republike Srpske,2024/25,306,0,0,0,0,,
+bih2026,Prva Liga,Soccer/Prva Liga Republike Srpske,2025/26,156,0,0,0,0,,
+egy2012,First Level,Soccer/Egyptian Premier League,2011/12,143,0,0,0,0,,
+egy2013,First Level,Soccer/Egyptian Premier League,2013,68,136,0,0,0,2013-02-02,2013-06-23
+egy2014,First Level,Soccer/Egyptian Premier League,2013/14,110,227,0,0,0,2013-12-24,2014-07-07
+egy2015,First Level,Soccer/Egyptian Premier League,2014/15,380,379,0,0,0,2014-09-15,2015-08-03
+egy2016,First Level,Soccer/Egyptian Premier League,2015/16,306,306,0,0,0,2015-10-20,2016-07-09
+egy2017,First Level,Soccer/Egyptian Premier League,2016/17,306,305,0,0,0,2016-09-15,2017-07-17
+egy2018,First Level,Soccer/Egyptian Premier League,2017/18,306,306,0,0,0,2017-09-08,2018-05-20
+egy2019,First Level,Soccer/Egyptian Premier League,2018/19,306,306,0,0,0,2018-07-31,2019-07-28
+egy2020,First Level,Soccer/Egyptian Premier League,2019/20,306,305,0,0,0,2019-09-21,2020-10-31
+egy2021,First Level,Soccer/Egyptian Premier League,2020/21,306,306,0,0,0,2020-12-11,2021-08-28
+egy2022,First Level,Soccer/Egyptian Premier League,2021/22,306,306,0,0,0,2021-10-25,2022-08-30
+egy2023,First Level,Soccer/Egyptian Premier League,2022/23,306,306,0,0,0,2022-10-18,2023-07-26
+egy2024,First Level,Soccer/Egyptian Premier League,2023/24,306,306,0,0,0,2023-09-18,2024-08-18
+egy2025,First Level,Soccer/Egyptian Premier League,2024/25,153,223,0,0,0,2024-10-30,2025-05-31
+egy2026,First Level,Soccer/Egyptian Premier League,2025/26,210,0,0,0,0,,
+fran2012,National,Soccer/France Ligue 3,2011/12,380,0,0,0,0,,
+fran2013,National,Soccer/France Ligue 3,2012/13,380,0,0,0,0,,
+fran2014,National,Soccer/France Ligue 3,2013/14,306,0,0,0,0,,
+fran2015,National,Soccer/France Ligue 3,2014/15,306,0,0,0,0,,
+fran2016,National,Soccer/France Ligue 3,2015/16,306,0,0,0,0,,
+fran2017,National,Soccer/France Ligue 3,2016/17,306,0,0,0,0,,
+fran2018,National,Soccer/France Ligue 3,2017/18,272,0,0,0,0,,
+fran2019,National,Soccer/France Ligue 3,2018/19,306,0,0,0,0,,
+fran2020,National,Soccer/France Ligue 3,2019/20,223,0,0,0,0,,
+fran2021,National,Soccer/France Ligue 3,2020/21,306,0,0,0,0,,
+fran2022,National,Soccer/France Ligue 3,2021/22,306,0,0,0,0,,
+fran2023,National,Soccer/France Ligue 3,2022/23,306,0,0,0,0,,
+fran2024,National,Soccer/France Ligue 3,2023/24,306,0,0,0,0,,
+fran2025,National,Soccer/France Ligue 3,2024/25,272,0,0,0,0,,
+fran2026,National,Soccer/France Ligue 3,2025/26,272,0,0,0,0,,
+oez2018,Pro Liga,Soccer/Uzbekistan Pro Liga,2018,144,0,0,0,0,,
+oez2019,Pro Liga A,Soccer/Uzbekistan Pro Liga,2019,112,0,0,0,0,,
+oez2020,Pro Liga,Soccer/Uzbekistan Pro Liga,2020,56,0,0,0,0,,
+oez2021,Pro Liga,Soccer/Uzbekistan Pro Liga,2021,56,0,0,0,0,,
+oez2022,Pro Liga,Soccer/Uzbekistan Pro Liga,2022,90,130,0,0,0,2022-03-05,2022-11-21
+oez2023,Pro Liga,Soccer/Uzbekistan Pro Liga,2023,110,110,0,0,3,2023-03-15,2023-10-25
+oez2024,Pro Liga,Soccer/Uzbekistan Pro Liga,2024,112,112,0,0,0,2024-03-12,2024-11-28
+oez2025,Pro Liga,Soccer/Uzbekistan Pro Liga,2025,60,60,0,0,0,2025-04-03,2025-11-09
+oez2026,Pro Liga,Soccer/Uzbekistan Pro Liga,2026,182,182,0,0,3,2026-04-05,2026-11-09
+india2015,ISL 2014,Soccer/Indian Super League,2014,56,61,0,0,0,2014-10-12,2014-12-20
+india2016,ISL 2015,Soccer/Indian Super League,2015,56,61,0,0,0,2015-10-03,2015-12-20
+india2017,ISL 2016,Soccer/Indian Super League,2016,56,61,0,0,0,2016-09-30,2016-12-18
+india2018,ISL 2017/18,Soccer/Indian Super League,2017/18,90,95,0,0,0,2017-11-17,2018-03-17
+india2019,ISL 2018/19,Soccer/Indian Super League,2018/19,90,95,0,0,0,2018-09-29,2019-03-17
+india2020,ISL 2019/20,Soccer/Indian Super League,2019/20,90,95,0,0,0,2019-10-20,2020-03-14
+india2021,ISL 2020/21,Soccer/Indian Super League,2020/21,110,115,0,0,0,2020-11-20,2021-03-13
+india2022,ISL 2021/22,Soccer/Indian Super League,2021/22,110,115,0,0,0,2021-11-19,2022-03-20
+india2023,ISL 2022/23,Soccer/Indian Super League,2022/23,110,117,0,0,0,2022-10-07,2023-03-18
+india2024,ISL 2023/24,Soccer/Indian Super League,2023/24,132,138,0,0,0,2023-09-21,2024-05-04
+india2025,ISL 2024/25,Soccer/Indian Super League,2024/25,156,163,0,0,0,2024-09-13,2025-04-12
+india2026,ISL 2025/26,Soccer/Indian Super League,2025/26,91,0,0,0,0,,

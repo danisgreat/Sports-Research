@@ -43,10 +43,15 @@ WIKI_PAGES = {
                        "2021_Men's_Rugby_League_World_Cup_Group_C", "2021_Men's_Rugby_League_World_Cup_Group_D",
                        "2021_Men's_Rugby_League_World_Cup_knockout_stage",
                        "2026_Men's_Rugby_League_World_Cup_group_stage",
-                       "2026_Men's_Rugby_League_World_Cup_knockout_stage"],
+                       "2026_Men's_Rugby_League_World_Cup_knockout_stage",
+                       "2026_Men's_Rugby_League_World_Cup_Pool_A",
+                       "2026_Men's_Rugby_League_World_Cup_Pools_B_&_C",
+                       "2017_Rugby_League_World_Cup_inter-group_matches",
+                       "2021_Men's_Rugby_League_World_Cup_final", "2026_Men's_Rugby_League_World_Cup_final"],
     # NRL / NRLW cross-check pages
     "wikipedia_nrl": ["2012_NRL_season_results", "2013_NRL_season_results", "2014_NRL_season_results",
-                      "2012_NRL_finals_series", "2013_NRL_finals_series", "2014_NRL_finals_series"],
+                      "2012_NRL_finals_series", "2013_NRL_finals_series", "2014_NRL_finals_series",
+                      "2012_NRL_Grand_Final", "2014_NRL_Grand_Final"],
     "wikipedia_nrlw": ["2018_NRL_Women's_season", "2019_NRL_Women's_season", "2020_NRL_Women's_season",
                        "2018_NRL_Women's_Premiership_season", "2019_NRL_Women's_Premiership_season",
                        "2020_NRL_Women's_Premiership_season", "2018_NRL_Women's_season_results",
@@ -56,7 +61,10 @@ WIKI_PAGES = {
                               "2023_Supersevens", "2024_Supersevens", "2025_Supersevens", "2026_Supersevens",
                               "2020_In_Extenso_Supersevens", "2021_In_Extenso_Supersevens",
                               "2022_In_Extenso_Supersevens", "2023_In_Extenso_Supersevens",
-                              "2024_In_Extenso_Supersevens", "2025_In_Extenso_Supersevens"],
+                              "2024_In_Extenso_Supersevens", "2025_In_Extenso_Supersevens",
+                              "2020_Supersevens_season", "2021_Supersevens_season", "2022_Supersevens_season",
+                              "2023_Supersevens_season", "2024_Supersevens_season", "2025_Supersevens_season",
+                              "2026_Supersevens_season"],
 }
 
 def jobs():

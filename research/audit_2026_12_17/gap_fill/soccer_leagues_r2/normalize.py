@@ -2,7 +2,7 @@
 """raw -> matches.csv for agent soccer_leagues_r2. Deterministic. Run: python3 -I normalize.py
 Sources: espn (site.api.espn.com scoreboard JSON), rsssf (www.rsssf.org season pages), wiki (en.wikipedia.org).
 No odds are read: only date, status, teams, scores, shoot-out score, neutral flag and season label are taken."""
-import csv, glob, json, os, re, sys, collections, datetime, hashlib, html
+import csv, glob, json, os, re, sys, collections, datetime, hashlib, html, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRIV = os.path.expanduser("~/sports_private_data/audit_20261217/gap_fill/soccer_leagues_r2")
@@ -154,6 +154,9 @@ def rs_expected(body):
 
 def rs_parse(key, head, body, scope, y0, cross, sub=None):
     lines = body.split("\n")
+    if key.startswith("oez"):  # these pages write scores as 3:1
+        lines = [re.sub(r"^(\S.*?\S)\s+(\d{1,2}):(\d{1,2})(\s|$)", r"\1 \2-\3\4", l) for l in lines]
+        body = "\n".join(lines)
     if sub:  # keep only the sub-block that starts at a line equal to `sub`
         idx = [i for i, l in enumerate(lines) if l.strip() == sub]
         if not idx:
@@ -171,11 +174,15 @@ def rs_parse(key, head, body, scope, y0, cross, sub=None):
     if cross and first_mon and first_mon < 7 and not key.startswith("china"):
         first_mon = 7  # page has no opening rounds to anchor on: Jul-Dec = first year, Jan-Jun = second year
     cur, block, major, n, und, bad, other, dates = None, "", "", 0, 0, 0, 0, []
+    prev = anchor = rnd = None
+    max_rnd = 0
     for ln, line in enumerate(lines):
         s = line.rstrip()
         if not s.strip() or s[0] in " \t":
             continue  # indented lines are scorer notes / table rows
         mm = RS_LINE.match(s)
+        if mm and re.match(r"^\d{1,2}\.\s*\S", mm.group("h")):
+            continue  # numbered league-table row, not a match
         if mm and (":" in mm.group("h") or not mm.group("rest")
                    or re.match(r"^-?\d+(\s|$)", mm.group("rest"))):
             continue
@@ -187,6 +194,10 @@ def rs_parse(key, head, body, scope, y0, cross, sub=None):
                 lab = re.sub(r"\[.*$", "", s.strip()).strip()
                 if re.match(r"^(Round|Week|Matchday|First Leg|Second Leg|Third Leg|Replay)", lab, re.I):
                     block = (major + " / " + lab) if major else lab
+                    mr = re.match(r"^(?:Round|Week|Matchday)\s+(\d+)", lab, re.I)
+                    rnd = int(mr.group(1)) if mr else None
+                    if rnd is not None:
+                        max_rnd = max(max_rnd, rnd)
                 else:
                     major = "" if re.search(r"table|^top", lab, re.I) else lab
                     block = major
@@ -195,11 +206,34 @@ def rs_parse(key, head, body, scope, y0, cross, sub=None):
                 mon = MON.get(md.group(1))
                 cur = None
                 if mon and first_mon:
-                    y = y0 if (not cross or mon >= first_mon) else y0 + 1
-                    try:
-                        cur = datetime.date(y, mon, int(md.group(2))).isoformat()
-                    except ValueError:
-                        cur = None
+                    cand = []
+                    for y in ((y0, y0 + 1) if cross else (y0,)):
+                        try:
+                            cand.append(datetime.date(y, mon, int(md.group(2))))
+                        except ValueError:
+                            pass
+                    dt = None
+                    if cand and prev is None:  # first date of the section anchors the season
+                        want = y0 if (not cross or mon >= first_mon) else y0 + 1
+                        dt = next((c for c in cand if c.year == want), None)
+                        anchor = dt
+                    elif cand:
+                        want = y0 if (not cross or mon >= first_mon) else y0 + 1
+                        dt = next((c for c in cand if c.year == want), None)
+                        alt = next((c for c in cand if c.year == y0 + 1), None)
+                        # a season that runs past its starting month (2018/19 and 2019/20 finishes): in the second half
+                        # of the section, in the latest round so far, when the previous date line is already in the second year and the
+                        # second-year reading follows it within 200 days, stay in that year
+                        if (cross and alt and dt and dt.year == y0 and ln > 0.5 * len(lines) and prev.year == y0 + 1
+                                and -45 <= (alt - prev).days <= 200
+                                and ((rnd is not None and rnd >= max_rnd - 1) or (alt - prev).days <= 60)):
+                            dt = alt
+                        # a date more than three weeks before the first date of the season belongs to the second year
+                        if cross and alt and dt and dt < anchor - datetime.timedelta(days=21):
+                            dt = alt
+                    if dt:
+                        prev = dt
+                        cur = dt.isoformat()
             elif s.startswith("[") and not md:
                 if re.match(r"^\[[A-Z][a-z]{2}\b", s) or re.search(r"\d{4}", s[:12]):
                     cur = None  # a date-like line we cannot read: do not carry the previous date forward
@@ -214,6 +248,8 @@ def rs_parse(key, head, body, scope, y0, cross, sub=None):
             excluded.append(rec + ["OTHER_COMPETITION:PROMOTION_RELEGATION_OR_QUALIFIER"]); other += 1; continue
         if RS_BAD.search(note):
             excluded.append(rec + ["AWARDED_OR_ABANDONED_OR_VOID"]); bad += 1; continue
+        if re.search(r"also reported|or \d+-\d+\b|\?", note):
+            excluded.append(rec + ["SCORE_UNCERTAIN_IN_SOURCE"]); bad += 1; continue
         if not cur:
             undated.append(rec + ["NO_DATE_LINE_IN_BLOCK"]); und += 1; continue
         low = note.lower()
@@ -234,15 +270,19 @@ def rs_parse(key, head, body, scope, y0, cross, sub=None):
 RS_CFG = [  # stem, years, heading regex, scope, sub-block
     ("alg", range(2012, 2027), 0, "Soccer/Algeria Ligue 1", None),
     ("tsje", range(2012, 2027), 0, "Soccer/Czech Chance Liga", None),
-    ("uae", range(2013, 2026), 0, "Soccer/UAE Pro League", None),
-    ("oeg", range(2013, 2028), 0, "Soccer/Uganda Premier League", None),
-    ("kaz", range(2013, 2027), 0, "Soccer/Kazakhstan Premier League", None),
-    ("skor", range(2013, 2025), 0, "Soccer/K League 1", None),
-    ("china", range(2012, 2025), r"China Super League", "Soccer/Chinese Super League", None),
-    ("china", range(2014, 2016), r"China League One", "Soccer/China League One", None),
+    ("uae", range(2012, 2027), 0, "Soccer/UAE Pro League", None),
+    ("oeg", range(2012, 2028), 0, "Soccer/Uganda Premier League", None),
+    ("kaz", range(2011, 2027), 0, "Soccer/Kazakhstan Premier League", None),
+    ("skor", range(2011, 2027), 0, "Soccer/K League 1", None),
+    ("china", range(2011, 2025), r"China Super League", "Soccer/Chinese Super League", None),
+    ("china", range(2012, 2027), r"China League One", "Soccer/China League One", None),
     ("bhutan", range(2012, 2027), 0, "Soccer/Bhutan Premier League", None),
-    ("lito", (2022, 2026), r"^(Optibet )?I Lyga", "Soccer/Lithuania I Lyga", None),
-    ("bih", (2012,), r"^Prva Liga", "Soccer/Prva Liga Republike Srpske", "Prva Liga RS"),
+    ("lito", range(2011, 2027), r"^(Optibet |LFF )?(I|1) Lyga", "Soccer/Lithuania I Lyga", None),
+    ("bih", range(2012, 2027), r"^Prva Liga", "Soccer/Prva Liga Republike Srpske", "Prva Liga RS"),
+    ("egy", range(2012, 2027), r"^First Level", "Soccer/Egyptian Premier League", None),
+    ("fran", range(2012, 2027), r"^National", "Soccer/France Ligue 3", None),
+    ("oez", range(2018, 2027), r"^Pro Liga( A)?$", "Soccer/Uzbekistan Pro Liga", None),
+    ("india", range(2015, 2027), r"^ISL", "Soccer/Indian Super League", None),
 ]
 
 
@@ -280,6 +320,7 @@ def main():
     espn()
     rsssf()
     if os.path.isdir(os.path.join(RAW, "wiki")):
+        sys.path.insert(0, HERE)
         import wiki_parse
         wiki_parse.run(RAW, admit, excluded, undated)
     # de-duplicate exact repeats inside one source
@@ -289,6 +330,27 @@ def main():
         if k in seen:
             excluded.append(r + ["DUPLICATE_KEY_IN_SOURCE"]); dup += 1; continue
         seen.add(k); out.append(r)
+    # ESPN lists a few matches twice under two event ids (club name spelt with / without accents): keep the lower id
+    def fold(x):
+        return unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+    seen2, tmp = {}, []
+    for r in sorted(out, key=lambda r: (r[0], r[3], r[11], r[12])):
+        k = (r[0], r[3], fold(r[4]), fold(r[5]), r[6], r[7], r[11])
+        if r[11] == "espn" and k in seen2:
+            excluded.append(r + ["DUPLICATE_EVENT_IN_SOURCE"]); dup += 1; continue
+        seen2[k] = 1; tmp.append(r)
+    out = tmp
+    # a club with two matches on one date inside one source: at least one date is wrong, neither row is admitted
+    cnt = collections.Counter()
+    for r in out:
+        cnt[(r[0], r[11], r[3], r[4])] += 1; cnt[(r[0], r[11], r[3], r[5])] += 1
+    tmp, twice = [], 0
+    for r in out:
+        if cnt[(r[0], r[11], r[3], r[4])] > 1 or cnt[(r[0], r[11], r[3], r[5])] > 1:
+            excluded.append(r + ["CLUB_TWICE_SAME_DAY_IN_SOURCE"]); twice += 1; continue
+        tmp.append(r)
+    out = tmp
+    print("club-twice-same-day rows excluded", twice)
     out.sort(key=lambda r: (r[0], r[3], r[11], r[4], r[5]))
     for r in out:
         assert WIN0 <= r[3] <= WIN1 and int(r[6]) >= 0 and int(r[7]) >= 0
