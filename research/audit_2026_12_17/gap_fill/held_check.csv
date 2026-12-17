@@ -1,0 +1,44 @@
+key,scope,AGREE,AGREE_SIDES_REVERSED,NO_COUNTERPART,SCORE_DIFFERS,compared,agree_rate
+soccer_cups_intl_r2,Soccer/AFC Champions League Elite,1361,0,330,17,1378,0.9877
+soccer_cups_intl_r2,Soccer/AFC Champions League Two,324,0,232,0,324,1.0
+soccer_cups_intl_r2,Soccer/Bolivia Copa de la Division Profesional,36,0,176,0,36,1.0
+soccer_cups_intl_r2,Soccer/Copa Libertadores,1123,0,24,9,1132,0.992
+soccer_cups_intl_r2,Soccer/Coppa Italia,723,1,246,5,729,0.9931
+soccer_cups_intl_r2,Soccer/EFL Cup,1208,1,178,0,1209,1.0
+soccer_cups_intl_r2,Soccer/FIFA Intercontinental Cup,14,0,0,0,14,1.0
+soccer_cups_intl_r2,Soccer/Leagues Cup,8,2,282,0,10,1.0
+soccer_cups_intl_r2,Soccer/Men's club friendly,0,0,3053,0,0,
+soccer_cups_intl_r2,Soccer/UEFA Conference League Qualifying,778,0,312,0,778,1.0
+soccer_cups_intl_r2,Soccer/UEFA Europa League,1618,0,22,0,1618,1.0
+soccer_cups_intl_r2,Soccer/UEFA Europa League Qualifying,2249,1,276,29,2279,0.9873
+soccer_cups_intl_r2,Soccer/UEFA Women's Champions League Qualifying,0,0,80,0,0,
+soccer_cups_intl_r2,Soccer/UEFA Women's Europa Cup,2,0,153,0,2,1.0
+soccer_leagues_r2,Soccer/2. Bundesliga,9,0,0,0,9,1.0
+soccer_leagues_r2,Soccer/Allsvenskan,3574,0,0,4,3578,0.9989
+soccer_leagues_r2,Soccer/Argentina Liga Profesional,4362,0,101,0,4362,1.0
+soccer_leagues_r2,Soccer/Belgium First Division A,2618,0,84,9,2627,0.9966
+soccer_leagues_r2,Soccer/Brasileirao Serie A,2657,0,0,2,2659,0.9992
+soccer_leagues_r2,Soccer/Chinese Super League,1846,15,58,3,1864,0.9984
+soccer_leagues_r2,Soccer/Denmark Superliga,2992,0,82,6,2998,0.998
+soccer_leagues_r2,Soccer/EFL Championship,569,0,2,0,569,1.0
+soccer_leagues_r2,Soccer/Eredivisie,1885,0,0,1,1886,0.9995
+soccer_leagues_r2,Soccer/Guatemala Liga Nacional,3482,0,411,31,3513,0.9912
+soccer_leagues_r2,Soccer/Indian Super League,678,0,123,1,679,0.9985
+soccer_leagues_r2,Soccer/La Liga,8,0,0,1,9,0.8889
+soccer_leagues_r2,Soccer/Liga MX,1973,2,363,0,1975,1.0
+soccer_leagues_r2,Soccer/Liga MX Femenil,0,0,138,0,0,
+soccer_leagues_r2,Soccer/Ligue 1,779,0,0,0,779,1.0
+soccer_leagues_r2,Soccer/MLS,2576,0,364,8,2584,0.9969
+soccer_leagues_r2,Soccer/NWSL,1122,1,425,4,1127,0.9965
+soccer_leagues_r2,Soccer/Saudi Pro League,1010,0,282,1,1011,0.999
+soccer_leagues_r2,Soccer/Serie A,420,0,0,0,420,1.0
+soccer_leagues_r2,Soccer/Venezuela Primera Division,3576,2,844,44,3622,0.9879
+tennis_r2,Tennis/ATP Almaty,9,0,71,0,9,1.0
+tennis_r2,Tennis/ATP Shanghai Masters,0,0,708,0,0,
+tennis_r2,Tennis/ATP Stockholm Open,32,0,286,0,32,1.0
+tennis_r2,Tennis/ATP Winston-Salem,227,0,418,0,227,1.0
+tennis_r2,Tennis/US Open Men's Qualifying,0,0,557,0,0,
+tennis_r2,Tennis/WTA 125,3213,0,3853,4,3217,0.9988
+tennis_r2,Tennis/WTA Korea Open,155,0,264,0,155,1.0
+tennis_r2,Tennis/WTA Limoges (date conflict),88,0,137,0,88,1.0
+tennis_r2,Tennis/WTA Singapore,13,0,43,0,13,1.0

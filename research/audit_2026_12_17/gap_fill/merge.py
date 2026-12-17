@@ -56,7 +56,15 @@ def load():
         for name, ok in [("date_in_window", date_ok), ("scores_numeric", score_ok), ("known_scope", scope_ok), ("two_named_sides", names_ok), ("not_duplicate", ~dup)]:
             checks.append({"key": key, "check": name, "failed_rows": int((~ok).sum()), "note": f"of {n}"})
         not_held = ~d.source_id.isin(held)
-        checks.append({"key": key, "check": "source_rules_known", "failed_rows": int((~not_held).sum()), "note": f"of {n}; held apart, source rules unreadable"})
+        # Owner decision, 17 December 2026: "If the stats are good and accurate then include them". A held row is
+        # admitted when its competition passed held_check (held_admitted.csv: at least 30 rows compared with
+        # other sources and at least 98.5% agreeing). held_admitted.csv is made from a merge run without it.
+        allow = HERE / "held_admitted.csv"
+        if allow.exists():
+            a = pd.read_csv(allow)
+            ok_scopes = set(a.scope[a.admitted.eq(1) & a.key.eq(key)])
+            not_held |= d.scope.isin(ok_scopes)
+        checks.append({"key": key, "check": "source_rules_known", "failed_rows": int((~not_held).sum()), "note": f"of {n}; held apart, source rules unreadable and accuracy not shown"})
         d[~not_held].to_csv(path.parent / "held_rules_unknown.csv", index=False)
         keep = not_held & date_ok & score_ok & scope_ok & names_ok & ~dup
         checks.append({"key": key, "check": "admitted", "failed_rows": int((~keep).sum()), "note": f"{int(keep.sum())} of {n} rows admitted"})
