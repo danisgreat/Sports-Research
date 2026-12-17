@@ -1,0 +1,8 @@
+scope,date,home,away,source_a,score_a,source_b,score_b,status,note
+Basketball/Algeria Super Division,2012-03-13,CSM Constantine,GS Pétroliers,algeriepatriotique (APS) post 24368,81-75,en.wikipedia 2011-12 matrix (basketball_r5 undated.csv),81-76,UNSETTLED,row kept in matches.csv with the press score; press prints 81-75 twice
+Basketball/Algeria Super Division,2012-06-02,WA Boufarik,GS Pétroliers,algeriepatriotique (APS) post 25340,68-76 (GSP 'victoire (76-68) obtenue samedi à Boufarik'),en.wikipedia 2011-12 matrix (basketball_r5 undated.csv),76-68 (cell WA Boufarik v GS Pétroliers),UNSETTLED,winner differs; row kept with the press reading
+Basketball/El Salvador LMB,2016-12-03,Halcones de Sonzacate,Canarios,colatino post 123577 (text),83-85 ('le ganó de visita 85-83'),colatino post 123577 (series summary),82-85,NOT_ADMITTED,same article disagrees with itself
+Basketball/El Salvador LMB,2016-12-10,Halcones de Sonzacate,Santa Tecla,colatino post 124190 (text),61-67,colatino post 124190 (later in text),61-68,NOT_ADMITTED,same article disagrees with itself; venue La Jaula (Halcones home) per 123917
+Basketball/El Salvador LMB,2016-11-13,Brujos de Izalco,San Miguel,colatino post 121531 (lead),79-98,colatino post 121531 (later),78-98,NOT_ADMITTED,same article disagrees with itself
+Basketball/El Salvador LMB,2016-06-01,Santa Tecla,Canarios,colatino post 105940,91-86,colatino post 106062,95-86,NOT_ADMITTED,a third recap (106405) gives 89-86 and 90-88 for this series; not settled
+Basketball/El Salvador LMB,2016-06-01,Brujos de Izalco,Quezaltepeque,colatino posts 105940/106062/106283,106-104,colatino post 106405 (season recap),106-102,KEPT_106-104,three reports incl. the game report give 106-104; the recap also garbles other series scores

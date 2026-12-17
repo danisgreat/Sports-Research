@@ -1,0 +1,28 @@
+post_id,date,home,away,home_score,away_score,neutral,stage,basis,date_phrase
+24157,2012-02-17,USM Blida,WA Boufarik,64,65,0,REG,list order 'USM Blida – WA Boufarik'; played à la salle Hocine Chalane de Blida; after overtime (a.prol),hier vendredi (pub Sat 18 Feb 2012)
+24368,2012-03-13,CRB Témouchent,CRB Dar Beida,75,88,0,REG,venue list 'Témouchent : CRBT – CRBDB',"20e journée programme moved to mardi 13 mars (24318, 24350); results 'qui s'est jouée' (pub Wed 14 Mar)"
+24368,2012-03-13,CSM Constantine,GS Pétroliers,81,75,0,REG,venue list 'Constantine : CSMC – GSP'; GSP 'est tombé au CSM Constantine',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,NA Hussein-Dey,WA Boufarik,55,57,0,REG,venue list 'Alger (Kherouba) : NAHD – WAB'; after overtime,"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,NB Staoueli,AB Skikda,66,73,0,REG,venue list 'Staouéli : NBS – ABS',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,USM Blida,O. Batna,82,70,0,REG,venue list 'Blida : USMB – OB',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,MS Cherchell,TBB Blida,63,76,0,REG,venue list 'Cherchell : MSC – TBBB'; TBB 'revenu de Cherchell avec la victoire',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,US Sétif,IRBB Arreridj,88,71,0,REG,venue list 'Sétif : USS – IRBBA',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24368,2012-03-13,AU Annaba,OM Bel-Abbes,90,73,0,REG,venue list 'Annaba : AUA – OMBA',"20e journée, mardi 13 mars (24318, 24350, 24368)"
+24675,2012-04-03,US Sétif,CRB Témouchent,86,83,0,REG,federation result list order (home first),"23e journée: CSMC lost 'mardi lors de la 23e journée' (pub Tue 3 Apr 22:22, same evening); round results list"
+24675,2012-04-03,AB Skikda,CRB Dar Beida,81,73,0,REG,federation result list order (home first),"23e journée, mardi (pub Tue 3 Apr 22:22)"
+24675,2012-04-03,O. Batna,CSM Constantine,91,89,0,REG,en match joué à Batna,s'inclinant mardi lors de la 23e journée (pub Tue 3 Apr 22:22)
+24675,2012-04-03,TBB Blida,NA Hussein-Dey,75,78,0,REG,federation result list order (home first),"23e journée, mardi (pub Tue 3 Apr 22:22)"
+24675,2012-04-03,IRBB Arreridj,NB Staoueli,87,77,0,REG,federation result list order (home first); after overtime,"23e journée, mardi (pub Tue 3 Apr 22:22)"
+24675,2012-04-03,OM Bel-Abbes,USM Blida,65,63,0,REG,federation result list order (home first),"23e journée, mardi (pub Tue 3 Apr 22:22)"
+24675,2012-04-03,AU Annaba,MS Cherchell,65,54,0,REG,federation result list order (home first),"23e journée, mardi (pub Tue 3 Apr 22:22)"
+24955,2012-04-21,O. Batna,GS Pétroliers,58,101,1,REG,"NEUTRAL venue Aïn-Kebira (Sétif), GSP match avancé; designated home side O. Batna per en.wikipedia 2011-12 matrix cell 'Olympique Batna v GS Pétroliers 58–101' (press does not say which side was home)","24955 (Fri 27 Apr): 'battu samedi et dimanche derniers à Aïn-Kebira, l'O. Batna (101-58) et l'IRBBA (110-70)'"
+24899,2012-04-22,IRBB Arreridj,GS Pétroliers,70,110,1,REG,NEUTRAL: 'disputé dimanche à Ain-Kebira' (GSP match avancé); designated home side IRBB Arreridj per en.wikipedia 2011-12 matrix cell 'IRB Bordj Bou Arreridj v GS Pétroliers 70–110',disputé dimanche (pub Sun 22 Apr 17:31); 24955: dimanche dernier
+24955,2012-04-27,GS Pétroliers,OM Bel-Abbes,87,41,1,REG,NEUTRAL venue Cherchell; 24899: GSP 'se déplacera à Cherchell pour y recevoir l'OM Bel-Abbes' (GSP home side),disputé vendredi à Cherchell (pub Fri 27 Apr 20:57); 24899: 'Le 27 avril'
+25137,2012-05-15,MS Cherchell,CRB Témouchent,50,49,0,REG,federation result list order (home first); huis clos,25e journée (mise à jour) jouée mardi; 'cette journée qui a commencé en début d'après-midi' (pub Tue 15 May 19:03)
+25137,2012-05-15,AB Skikda,WA Boufarik,95,104,0,REG,federation result list order (home first),25e journée jouée mardi (pub Tue 15 May 19:03)
+25137,2012-05-15,IRBB Arreridj,CSM Constantine,61,67,0,REG,federation result list order (home first),25e journée jouée mardi (pub Tue 15 May 19:03)
+25137,2012-05-15,OM Bel-Abbes,NA Hussein-Dey,56,59,0,REG,federation result list order (home first),25e journée jouée mardi (pub Tue 15 May 19:03)
+25137,2012-05-15,AU Annaba,NB Staoueli,68,76,0,REG,federation result list order (home first),25e journée jouée mardi (pub Tue 15 May 19:03)
+25137,2012-05-15,US Sétif,USM Blida,63,67,0,REG,federation result list order (home first),25e journée jouée mardi (pub Tue 15 May 19:03)
+25137,2012-05-15,TBB Blida,CRB Dar Beida,54,85,0,REG,federation result list order (home first),25e journée jouée mardi; 'dernier match' (pub Tue 15 May 19:03)
+25340,2012-06-02,WA Boufarik,GS Pétroliers,68,76,0,REG,obtenue samedi à Boufarik (25277: 'à Boufarik à huis-clos'),"sa victoire (76-68) obtenue samedi à Boufarik, match retard de la 23e journée (pub Mon 4 Jun)"

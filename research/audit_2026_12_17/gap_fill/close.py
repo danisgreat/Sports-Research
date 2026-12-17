@@ -22,7 +22,11 @@ def years(text):
 
 def main():
     reasons = {}
-    for p in sorted(HERE.glob("*/still_open.csv")):  # second-pass folders sort after first-pass ones
+    def rank(p):  # later passes (_r2, _r3, ...) override earlier ones, whatever the folder's sport-group name
+        m = re.search(r"_r(\d+)", p.parent.name)
+        return (int(m.group(1)) if m else 1, p.parent.name)
+
+    for p in sorted(HERE.glob("*/still_open.csv"), key=rank):
         s = pd.read_csv(p, dtype=str, keep_default_na=False)
         for r in s.itertuples():
             for y in years(r.years):

@@ -1,0 +1,38 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Basketball/Algeria Super Division,2013,wikipedia_en,25,2013-03-29,2013-05-04,FINAL_INCL_OT:25
+Basketball/Algeria Super Division,2014,wikipedia_en,29,2014-02-21,2014-05-30,FINAL_INCL_OT:29
+Basketball/Algeria Super Division,2015,algerie360,10,2015-10-30,2015-12-19,FINAL_INCL_OT:10
+Basketball/Algeria Super Division,2015,wikipedia_en,3,2015-05-26,2015-05-30,FINAL_INCL_OT:3
+Basketball/Algeria Super Division,2016,algerie360,5,2016-03-04,2016-12-27,FINAL_INCL_OT:5
+Basketball/Algeria Super Division,2017,wikipedia_en,87,2017-10-08,2017-12-30,FINAL_INCL_OT:87
+Basketball/Algeria Super Division,2018,wikipedia_en,178,2018-01-05,2018-05-31,FINAL_INCL_OT:178
+Basketball/Algeria Super Division,2019,algerie360,18,2019-01-05,2019-11-05,FINAL_INCL_OT:18
+Basketball/Algeria Super Division,2021,radioalgerie,7,2021-12-03,2021-12-04,FINAL_INCL_OT:7
+Basketball/Algeria Super Division,2022,radioalgerie,76,2022-03-01,2022-12-30,FINAL_INCL_OT:76
+Basketball/Algeria Super Division,2023,radioalgerie,20,2023-01-06,2023-06-10,FINAL_INCL_OT:20
+Basketball/Algeria Super Division,2023,wikipedia_en,52,2023-10-07,2023-12-09,FINAL_INCL_OT:52
+Basketball/Algeria Super Division,2024,wikipedia_en,252,2024-01-09,2024-12-31,FINAL_INCL_OT:252
+Basketball/Algeria Super Division,2025,genius_fabb,111,2025-09-12,2025-12-27,FINAL_INCL_OT:111
+Basketball/Algeria Super Division,2025,wikipedia_en,284,2025-01-02,2025-12-27,FINAL_INCL_OT:284
+Basketball/Algeria Super Division,2026,genius_fabb,177,2026-01-01,2026-12-15,FINAL_INCL_OT:177
+Basketball/Algeria Super Division,2026,wikipedia_en,173,2026-01-01,2026-12-15,FINAL_INCL_OT:173
+Basketball/China NBL,2012,wikipedia_zh,163,2012-05-01,2012-09-10,FINAL_INCL_OT:163
+Basketball/China NBL,2013,wikipedia_zh,108,2013-05-26,2013-07-28,FINAL_INCL_OT:108
+Basketball/China NBL,2014,wikipedia_zh,116,2014-05-16,2014-08-03,FINAL_INCL_OT:116
+Basketball/China NBL,2016,china_news,1,2016-05-27,2016-05-27,FINAL_INCL_OT:1
+Basketball/China NBL,2017,china_news,7,2017-06-25,2017-06-25,FINAL_INCL_OT:7
+Basketball/China NBL,2018,china_news,29,2018-06-10,2018-09-21,FINAL_INCL_OT:29
+Basketball/China NBL,2019,china_news,1,2019-05-18,2019-05-18,FINAL_INCL_OT:1
+Basketball/China NBL,2020,cba_datahub,110,2020-10-25,2020-12-18,FINAL_INCL_OT:110
+Basketball/China NBL,2021,cba_datahub,198,2021-01-07,2021-11-17,FINAL_INCL_OT:198
+Basketball/China NBL,2022,cba_datahub,12,2022-12-19,2022-12-25,FINAL_INCL_OT:12
+Basketball/China NBL,2023,cba_datahub,221,2023-01-01,2023-09-22,FINAL_INCL_OT:221
+Basketball/China NBL,2024,cba_datahub,150,2024-06-15,2024-09-24,FINAL_INCL_OT:150
+Basketball/China NBL,2025,cba_datahub,117,2025-06-28,2025-12-31,FINAL_INCL_OT:117
+Basketball/China NBL,2026,cba_datahub,213,2026-01-01,2026-12-15,FINAL_INCL_OT:213
+Basketball/El Salvador LMB,2021,elsalvador_news,1,2021-11-21,2021-11-21,FINAL_INCL_OT:1
+Basketball/El Salvador LMB,2022,elsalvador_news,1,2022-12-02,2022-12-02,FINAL_INCL_OT:1
+Basketball/El Salvador LMB,2023,elsalvador_news,2,2023-04-24,2023-05-27,FINAL_INCL_OT:2
+Basketball/El Salvador LMB,2024,elsalvador_news,2,2024-03-19,2024-05-08,FINAL_INCL_OT:2
+Basketball/El Salvador LMB,2025,elsalvador_news,1,2025-05-02,2025-05-02,FINAL_INCL_OT:1
+Basketball/El Salvador LMB,2026,elsalvador_news,1,2026-07-08,2026-07-08,FINAL_INCL_OT:1

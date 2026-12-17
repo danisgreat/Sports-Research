@@ -7,19 +7,19 @@ American Football/NFL,0,0,0,0,
 American Football/NFL Preseason,14,12,2,719,2011 2020
 Australian Football/AFL,4,3,1,1242,2011
 Australian Football/AFLW,10,4,6,142,2011 2012 2013 2014 2015 2016
-Baseball/CPBL,11,7,4,1612,2011 2012 2013 2014
+Baseball/CPBL,11,10,1,1626,2011
 Baseball/KBO,10,9,1,6004,2011
 Baseball/MLB,1,0,1,0,2011
 Baseball/Mexico LMB,15,13,2,21632,2011 2020
 Baseball/NPB,10,9,1,15367,2011
 Baseball/Triple-A Pacific Coast League,16,14,2,27332,2011 2020
 Basketball/ABA League,16,16,0,712,
-Basketball/Algeria Super Division,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Basketball/Algeria Super Division,16,14,2,1534,2011 2020
 Basketball/Asian Games Men,16,4,12,138,2011 2012 2013 2015 2016 2017 2019 2020 2021 2022 2024 2025
 Basketball/Basketball Champions League Qualification,16,11,5,287,2011 2012 2013 2014 2015
-Basketball/China NBL,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
-Basketball/Czech women's 1. liga,16,3,13,364,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
-Basketball/El Salvador LMB,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Basketball/China NBL,16,15,1,1458,2011
+Basketball/Czech women's 1. liga,16,16,0,2121,
+Basketball/El Salvador LMB,16,10,6,172,2011 2012 2013 2014 2019 2020
 Basketball/EuroCup,11,11,0,2159,
 Basketball/EuroLeague,9,9,0,4020,
 Basketball/EuroLeague Women,16,15,1,340,2011
@@ -29,7 +29,7 @@ Basketball/FIBA Women's World Cup,16,4,12,154,2011 2012 2013 2015 2016 2017 2019
 Basketball/FIBA World Cup African Qualifiers,16,8,8,228,2011 2012 2013 2014 2015 2016 2020 2024
 Basketball/FIBA World Cup Asian Qualifiers,16,8,8,233,2011 2012 2013 2014 2015 2016 2020 2024
 Basketball/FIBA World Cup European Qualifiers,16,8,8,468,2011 2012 2013 2014 2015 2016 2020 2024
-Basketball/Finland Korisliiga,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Basketball/Finland Korisliiga,16,16,0,3521,
 Basketball/Finland Men's I Divisioona A,16,7,9,990,2011 2012 2013 2014 2015 2016 2017 2018 2019
 Basketball/Germany Bundesliga,16,16,0,762,
 Basketball/Greek Basket League,10,10,0,951,
@@ -40,7 +40,7 @@ Basketball/KBL,0,0,0,0,
 Basketball/LBA Serie A,10,10,0,935,
 Basketball/Liga ACB,9,9,0,230,
 Basketball/Lithuania LKL,16,16,0,1155,
-Basketball/Lithuania NKL,16,11,5,3297,2011 2012 2013 2014 2015
+Basketball/Lithuania NKL,16,16,0,4567,
 Basketball/Mexico LNBP,16,16,0,3657,
 Basketball/NBA,0,0,0,0,
 Basketball/NBA Cup,16,4,12,268,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
@@ -73,11 +73,11 @@ Ice Hockey/AIHL Goodall Cup,16,13,3,48,2011 2020 2021
 Ice Hockey/Czech Extraliga,9,9,0,3412,
 Ice Hockey/Czech U20 Extraliga,16,16,0,6142,
 Ice Hockey/Denmark Metal Ligaen,9,9,0,1992,
-Ice Hockey/Finland U20 SM-sarja,16,10,6,4164,2011 2012 2013 2014 2015 2016
+Ice Hockey/Finland U20 SM-sarja,16,15,1,5785,2011
 Ice Hockey/HockeyAllsvenskan,9,9,0,835,
-Ice Hockey/Jastar Hokei Ligasy,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
-Ice Hockey/Kazakhstan Pro Hokei Ligasy,16,14,2,4210,2011 2012
-Ice Hockey/Latvia Premjerliga,16,15,1,2047,2011
+Ice Hockey/Jastar Hokei Ligasy,16,7,9,2003,2011 2012 2013 2014 2015 2016 2017 2018 2019
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,16,16,0,4524,
+Ice Hockey/Latvia Premjerliga,16,16,0,2055,
 Ice Hockey/Liiga,9,9,0,3886,
 Ice Hockey/NHL,0,0,0,0,
 Ice Hockey/NHL Preseason,16,14,2,1335,2011 2012
@@ -86,9 +86,9 @@ Rugby League/Men's Rugby League World Cup,16,4,12,210,2011 2012 2014 2015 2016 2
 Rugby League/NRL,4,3,1,1809,2011
 Rugby League/NRLW,11,3,8,63,2011 2012 2013 2014 2015 2016 2017 2021
 Rugby Union/Bledisloe Cup,11,10,1,54,2011
-Rugby Union/In Extenso SuperSevens,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Rugby Union/In Extenso SuperSevens,16,7,9,463,2011 2012 2013 2014 2015 2016 2017 2018 2019
 Rugby Union/NPC,10,9,1,684,2011
-Soccer/2. Bundesliga,1,1,0,18,
+Soccer/2. Bundesliga,1,1,0,27,
 Soccer/AFC Champions League Elite,16,15,1,3488,2011
 Soccer/AFC Champions League Two,16,15,1,2015,2011
 Soccer/ASEAN Cup,6,0,6,0,2011 2013 2015 2017 2019 2020
@@ -103,13 +103,13 @@ Soccer/Bhutan Premier League,16,15,1,916,2011
 Soccer/Bolivia Copa de la Division Profesional,16,3,13,262,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2024
 Soccer/Brasileirao Serie A,8,7,1,10256,2011
 Soccer/Bundesliga,0,0,0,0,
-Soccer/Cambodia KCC Pre-Season Cup,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Soccer/Cambodia KCC Pre-Season Cup,16,1,15,2,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
 Soccer/China FA Cup,16,15,1,1124,2011
 Soccer/China League One,16,15,1,4119,2011
 Soccer/Chinese Super League,13,12,1,10796,2011
 Soccer/Copa Libertadores,9,8,1,4259,2011
 Soccer/Coppa Italia,16,15,1,1958,2011
-Soccer/Coupang Play Series,16,2,14,2,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2024 2025 2026
+Soccer/Coupang Play Series,16,5,11,8,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021
 Soccer/Czech Chance Liga,12,11,1,7191,2011
 Soccer/Czech MOL Cup,16,15,1,760,2011
 Soccer/Denmark DBU Pokalen,16,15,1,1326,2011
@@ -118,33 +118,33 @@ Soccer/EFL Championship,1,1,0,2272,
 Soccer/EFL Cup,16,15,1,3705,2011
 Soccer/Egyptian Premier League,14,14,0,9562,
 Soccer/Eredivisie,7,7,0,9379,
-Soccer/FIFA Intercontinental Cup,16,3,13,15,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
+Soccer/FIFA Intercontinental Cup,16,3,13,29,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
 Soccer/France Ligue 3,16,16,0,4623,
 Soccer/Guatemala Liga Nacional,16,16,0,7605,
 Soccer/Indian Super League,10,7,3,2185,2011 2012 2013
 Soccer/Israel State Cup,16,15,1,362,2011
-Soccer/Israel U19 Elite Division,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Soccer/Israel U19 Elite Division,16,16,0,3689,
 Soccer/J.League Levain Cup,1,0,1,0,2011
 Soccer/J1 League,1,0,1,0,2011
 Soccer/K League 1,16,15,1,9142,2011
 Soccer/Kazakhstan Premier League,16,15,1,5560,2011
-Soccer/La Liga,1,1,0,36,
+Soccer/La Liga,1,1,0,45,
 Soccer/Leagues Cup,16,7,9,600,2011 2012 2013 2014 2015 2016 2017 2018 2020
 Soccer/Liga MX,8,7,1,6864,2011
-Soccer/Liga MX Femenil,16,10,6,222,2011 2012 2013 2014 2015 2016
+Soccer/Liga MX Femenil,16,10,6,360,2011 2012 2013 2014 2015 2016
 Soccer/Ligue 1,3,3,0,3894,
 Soccer/Lithuania I Lyga,16,15,1,3613,2011
 Soccer/MLS,9,8,1,16459,2011
 Soccer/MLS NEXT Pro,16,5,11,67,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021
 Soccer/Men's club friendly,16,16,0,29785,
 Soccer/Men's international friendly,0,0,0,0,
-Soccer/Mexico Liga Premier Serie A,16,10,6,3340,2011 2012 2013 2014 2015 2016
+Soccer/Mexico Liga Premier Serie A,16,16,0,4853,
 Soccer/NWSL,15,12,3,3155,2011 2012 2020
 Soccer/Premier League,0,0,0,0,
 Soccer/Prva Liga Republike Srpske,16,15,1,3270,2011
 Soccer/Saudi Pro League,8,8,0,5102,
 Soccer/Serie A,2,2,0,2099,
-Soccer/Sikkim SFA A Division S-League,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Soccer/Sikkim SFA A Division S-League,16,7,9,75,2011 2013 2014 2015 2016 2017 2020 2021 2022
 Soccer/Slovakia Slovnaft Cup,16,15,1,330,2011
 Soccer/UAE Pro League,16,16,0,4717,
 Soccer/UEFA Champions League,1,0,1,0,2011
@@ -157,18 +157,18 @@ Soccer/UEFA Women's Europa Cup,16,2,14,157,2011 2012 2013 2014 2015 2016 2017 20
 Soccer/Uganda Premier League,16,16,0,7290,
 Soccer/Uzbekistan Pro Liga,16,9,7,2132,2011 2012 2013 2014 2015 2016 2017
 Soccer/Venezuela Primera Division,16,16,0,11659,
-Tennis/ATP Almaty,14,1,13,54,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
+Tennis/ATP Almaty,14,1,13,134,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
 Tennis/ATP Challenger Tour,13,12,1,69913,2011
-Tennis/ATP Shanghai Masters,4,0,4,0,2011 2020 2021 2022
+Tennis/ATP Shanghai Masters,4,0,4,708,2011 2020 2021 2022
 Tennis/ATP Stockholm Open,5,3,2,477,2011 2020
 Tennis/ATP Winston-Salem,9,7,2,1623,2011 2020
 Tennis/ITF M15,16,9,7,70719,2011 2012 2013 2014 2015 2016 2017
 Tennis/ITF M25,16,9,7,40260,2011 2012 2013 2014 2015 2016 2017
 Tennis/US Open Men,1,0,1,0,2011
-Tennis/US Open Men's Qualifying,12,10,2,1120,2011 2020
+Tennis/US Open Men's Qualifying,12,10,2,1677,2011 2020
 Tennis/US Open Women,1,0,1,0,2011
-Tennis/UTR PTT Clemson Men,16,0,16,0,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+Tennis/UTR PTT Clemson Men,16,2,14,182,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
 Tennis/WTA 125,16,15,1,22727,2011
 Tennis/WTA Korea Open,11,9,2,902,2011 2020
 Tennis/WTA Limoges (date conflict),16,12,4,896,2011 2012 2013 2020
-Tennis/WTA Singapore,15,1,14,31,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
+Tennis/WTA Singapore,15,1,14,87,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024

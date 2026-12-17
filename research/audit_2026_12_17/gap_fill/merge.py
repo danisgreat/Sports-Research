@@ -36,9 +36,16 @@ def load():
     parts, checks = [], []
     held = by_host(HELD_HOSTS)
     scopes = set(pd.read_csv(BASE).competition)
-    for path in sorted(PRIVATE.glob("*/matches.csv")):
+    # Owner decision, 17 December 2026: "admitting even single source is now fine". Rows an agent held in
+    # unverified.csv for want of a second source are read too; source_ref is tagged single_source_by_owner.
+    paths = sorted(PRIVATE.glob("*/matches.csv")) + sorted(PRIVATE.glob("*/unverified.csv"))
+    for path in paths:
         key = path.parent.name
         d = pd.read_csv(path, dtype=str, keep_default_na=False)
+        if path.name == "unverified.csv":
+            if not len(d):
+                continue
+            d["source_ref"] = d["source_ref"] + " | single_source_by_owner_2026-12-17"
         bad_cols = [c for c in d.columns if any(b in c.lower() for b in BANNED)]
         missing = [c for c in COLS if c not in d.columns]
         if missing or bad_cols:
@@ -63,9 +70,12 @@ def load():
         if allow.exists():
             a = pd.read_csv(allow)
             ok_scopes = set(a.scope[a.admitted.eq(1) & a.key.eq(key)])
+            # Same day: groups with fewer than 30 comparable rows are single-source in effect and are admitted;
+            # a group that was compared on 30 or more and agreed under 98.5% stays held.
             not_held |= d.scope.isin(ok_scopes)
         checks.append({"key": key, "check": "source_rules_known", "failed_rows": int((~not_held).sum()), "note": f"of {n}; held apart, source rules unreadable and accuracy not shown"})
-        d[~not_held].to_csv(path.parent / "held_rules_unknown.csv", index=False)
+        if path.name == "matches.csv":
+            d[~not_held].to_csv(path.parent / "held_rules_unknown.csv", index=False)
         keep = not_held & date_ok & score_ok & scope_ok & names_ok & ~dup
         checks.append({"key": key, "check": "admitted", "failed_rows": int((~keep).sum()), "note": f"{int(keep.sum())} of {n} rows admitted"})
         parts.append(d[keep])
@@ -90,7 +100,7 @@ def main():
         rows.append({"competition": r.competition, "missing_before": len(before), "filled_now": len(before) - len(after), "missing_after": len(after), "rows_added": int((d.scope == r.competition).sum()), "years_still_missing": " ".join(after)})
     out = pd.DataFrame(rows)
     out.to_csv(HERE / "coverage_after.csv", index=False)
-    files = [p for p in sorted(PRIVATE.glob("*/matches.csv"))] + [PRIVATE / "combined.csv"]
+    files = sorted(PRIVATE.glob("*/matches.csv")) + [p for p in sorted(PRIVATE.glob("*/unverified.csv")) if p.stat().st_size > 200] + [PRIVATE / "combined.csv"]
     pd.DataFrame([{"file": str(p.relative_to(PRIVATE)), "bytes": p.stat().st_size, "sha256": sha256(p.read_bytes()).hexdigest()} for p in files]).to_csv(HERE / "manifest.csv", index=False)
     print(len(d), "rows;", d.scope.nunique(), "scopes; scope-years missing", out.missing_before.sum(), "->", out.missing_after.sum(), "; scopes with no dated year:", int((out.missing_before == 16).sum()), "->", int((out.missing_after == 16).sum()))
 

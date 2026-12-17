@@ -59,6 +59,9 @@ Australian Football/AFLW,2017,29,wikipedia_aflw,2017-02-03,2017-03-25
 Australian Football/AFLW,2018,29,wikipedia_aflw,2018-02-02,2018-03-24
 Australian Football/AFLW,2019,38,wikipedia_aflw,2019-02-02,2019-03-31
 Australian Football/AFLW,2020,46,wikipedia_aflw,2020-02-07,2020-03-22
+Baseball/CPBL,2012,5,zhwiki_taiwan_series,2012-10-13,2012-10-18
+Baseball/CPBL,2013,4,zhwiki_taiwan_series,2013-10-26,2013-10-30
+Baseball/CPBL,2014,5,zhwiki_taiwan_series,2014-10-18,2014-10-23
 Baseball/CPBL,2015,247,flashscore,2015-03-21,2015-10-25
 Baseball/CPBL,2016,246,flashscore,2016-03-19,2016-10-29
 Baseball/CPBL,2017,248,flashscore,2017-03-25,2017-11-02
@@ -127,6 +130,20 @@ Basketball/ABA League,2023,3,wikipedia_raw,2023-04-25,2023-05-02
 Basketball/ABA League,2024,3,wikipedia_raw,2024-05-13,2024-05-19
 Basketball/ABA League,2025,243,flashscore,2025-01-03,2025-12-29
 Basketball/ABA League,2026,250,flashscore,2026-01-02,2026-12-13
+Basketball/Algeria Super Division,2012,27,algeriepatriotique,2012-02-17,2012-06-02
+Basketball/Algeria Super Division,2013,25,wikipedia_en,2013-03-29,2013-05-04
+Basketball/Algeria Super Division,2014,29,wikipedia_en,2014-02-21,2014-05-30
+Basketball/Algeria Super Division,2015,13,algerie360 wikipedia_en,2015-05-26,2015-12-19
+Basketball/Algeria Super Division,2016,5,algerie360,2016-03-04,2016-12-27
+Basketball/Algeria Super Division,2017,87,wikipedia_en,2017-10-08,2017-12-30
+Basketball/Algeria Super Division,2018,178,wikipedia_en,2018-01-05,2018-05-31
+Basketball/Algeria Super Division,2019,18,algerie360,2019-01-05,2019-11-05
+Basketball/Algeria Super Division,2021,7,radioalgerie,2021-12-03,2021-12-04
+Basketball/Algeria Super Division,2022,76,radioalgerie,2022-03-01,2022-12-30
+Basketball/Algeria Super Division,2023,72,radioalgerie wikipedia_en,2023-01-06,2023-12-09
+Basketball/Algeria Super Division,2024,252,wikipedia_en,2024-01-09,2024-12-31
+Basketball/Algeria Super Division,2025,395,genius_fabb wikipedia_en,2025-01-02,2025-12-27
+Basketball/Algeria Super Division,2026,350,genius_fabb wikipedia_en,2026-01-01,2026-12-15
 Basketball/Asian Games Men,2014,44,wikipedia_raw,2014-09-20,2014-10-03
 Basketball/Asian Games Men,2018,28,wikipedia,2018-08-14,2018-09-01
 Basketball/Asian Games Men,2023,40,wikipedia_raw,2023-09-26,2023-10-06
@@ -142,9 +159,47 @@ Basketball/Basketball Champions League Qualification,2023,22,flashscore,2023-09-
 Basketball/Basketball Champions League Qualification,2024,20,flashscore,2024-09-17,2024-09-22
 Basketball/Basketball Champions League Qualification,2025,21,flashscore,2025-09-19,2025-09-25
 Basketball/Basketball Champions League Qualification,2026,22,flashscore,2026-09-14,2026-09-20
+Basketball/China NBL,2012,163,wikipedia_zh,2012-05-01,2012-09-10
+Basketball/China NBL,2013,108,wikipedia_zh,2013-05-26,2013-07-28
+Basketball/China NBL,2014,116,wikipedia_zh,2014-05-16,2014-08-03
+Basketball/China NBL,2015,12,chinanews,2015-07-18,2015-09-23
+Basketball/China NBL,2016,1,china_news,2016-05-27,2016-05-27
+Basketball/China NBL,2017,7,china_news,2017-06-25,2017-06-25
+Basketball/China NBL,2018,29,china_news,2018-06-10,2018-09-21
+Basketball/China NBL,2019,1,china_news,2019-05-18,2019-05-18
+Basketball/China NBL,2020,110,cba_datahub,2020-10-25,2020-12-18
+Basketball/China NBL,2021,198,cba_datahub,2021-01-07,2021-11-17
+Basketball/China NBL,2022,12,cba_datahub,2022-12-19,2022-12-25
+Basketball/China NBL,2023,221,cba_datahub,2023-01-01,2023-09-22
+Basketball/China NBL,2024,150,cba_datahub,2024-06-15,2024-09-24
+Basketball/China NBL,2025,117,cba_datahub,2025-06-28,2025-12-31
+Basketball/China NBL,2026,213,cba_datahub,2026-01-01,2026-12-15
+Basketball/Czech women's 1. liga,2011,12,cbf,2011-12-17,2011-12-18
+Basketball/Czech women's 1. liga,2012,167,cbf,2012-01-14,2012-12-16
+Basketball/Czech women's 1. liga,2013,177,cbf,2013-01-12,2013-12-22
+Basketball/Czech women's 1. liga,2014,157,cbf,2014-01-18,2014-12-14
+Basketball/Czech women's 1. liga,2015,167,cbf,2015-01-10,2015-12-13
+Basketball/Czech women's 1. liga,2016,166,cbf,2016-01-09,2016-12-18
+Basketball/Czech women's 1. liga,2017,155,cbf,2017-01-14,2017-12-20
+Basketball/Czech women's 1. liga,2018,165,cbf,2018-01-12,2018-12-16
+Basketball/Czech women's 1. liga,2019,161,cbf,2019-01-12,2019-12-15
+Basketball/Czech women's 1. liga,2020,66,cbf,2020-01-18,2020-10-04
+Basketball/Czech women's 1. liga,2021,63,cbf,2021-09-25,2021-12-12
+Basketball/Czech women's 1. liga,2022,156,cbf,2022-01-08,2022-12-04
+Basketball/Czech women's 1. liga,2023,145,cbf,2023-01-07,2023-12-10
 Basketball/Czech women's 1. liga,2024,72,flashscore,2024-09-21,2024-12-15
 Basketball/Czech women's 1. liga,2025,147,flashscore,2025-01-17,2025-12-14
 Basketball/Czech women's 1. liga,2026,145,flashscore,2026-01-16,2026-12-13
+Basketball/El Salvador LMB,2015,77,colatino,2015-04-08,2015-12-16
+Basketball/El Salvador LMB,2016,85,colatino,2016-02-27,2016-12-07
+Basketball/El Salvador LMB,2017,1,colatino,2017-05-31,2017-05-31
+Basketball/El Salvador LMB,2018,1,colatino,2018-05-16,2018-05-16
+Basketball/El Salvador LMB,2021,1,elsalvador_news,2021-11-21,2021-11-21
+Basketball/El Salvador LMB,2022,1,elsalvador_news,2022-12-02,2022-12-02
+Basketball/El Salvador LMB,2023,2,elsalvador_news,2023-04-24,2023-05-27
+Basketball/El Salvador LMB,2024,2,elsalvador_news,2024-03-19,2024-05-08
+Basketball/El Salvador LMB,2025,1,elsalvador_news,2025-05-02,2025-05-02
+Basketball/El Salvador LMB,2026,1,elsalvador_news,2026-07-08,2026-07-08
 Basketball/EuroCup,2011,16,euroleague_api,2011-12-20,2011-12-20
 Basketball/EuroCup,2012,156,euroleague_api,2012-01-17,2012-12-12
 Basketball/EuroCup,2013,301,euroleague_api,2013-01-08,2013-12-18
@@ -222,6 +277,22 @@ Basketball/FIBA World Cup European Qualifiers,2022,104,wikipedia_raw,2022-02-24,
 Basketball/FIBA World Cup European Qualifiers,2023,24,wikipedia_raw,2023-02-23,2023-02-27
 Basketball/FIBA World Cup European Qualifiers,2025,32,wikipedia_raw,2025-11-27,2025-12-01
 Basketball/FIBA World Cup European Qualifiers,2026,112,wikipedia_raw,2026-02-27,2026-11-30
+Basketball/Finland Korisliiga,2011,14,flashscore,2011-12-16,2011-12-30
+Basketball/Finland Korisliiga,2012,258,flashscore,2012-01-04,2012-12-30
+Basketball/Finland Korisliiga,2013,284,flashscore,2013-01-02,2013-12-30
+Basketball/Finland Korisliiga,2014,282,flashscore,2014-01-02,2014-12-30
+Basketball/Finland Korisliiga,2015,243,flashscore,2015-01-02,2015-12-30
+Basketball/Finland Korisliiga,2016,217,flashscore,2016-01-02,2016-12-31
+Basketball/Finland Korisliiga,2017,232,flashscore,2017-01-04,2017-12-31
+Basketball/Finland Korisliiga,2018,239,flashscore,2018-01-03,2018-12-30
+Basketball/Finland Korisliiga,2019,287,flashscore,2019-01-03,2019-12-30
+Basketball/Finland Korisliiga,2020,151,flashscore,2020-01-03,2020-12-30
+Basketball/Finland Korisliiga,2021,201,flashscore,2021-01-06,2021-12-28
+Basketball/Finland Korisliiga,2022,227,flashscore,2022-01-18,2022-12-31
+Basketball/Finland Korisliiga,2023,213,flashscore,2023-01-03,2023-12-31
+Basketball/Finland Korisliiga,2024,239,flashscore,2024-01-02,2024-12-31
+Basketball/Finland Korisliiga,2025,214,flashscore,2025-01-03,2025-12-30
+Basketball/Finland Korisliiga,2026,220,flashscore,2026-01-03,2026-12-15
 Basketball/Finland Men's I Divisioona A,2020,45,flashscore,2020-10-15,2020-12-20
 Basketball/Finland Men's I Divisioona A,2021,176,flashscore,2021-01-03,2021-12-19
 Basketball/Finland Men's I Divisioona A,2022,153,flashscore,2022-01-07,2022-12-18
@@ -306,6 +377,11 @@ Basketball/Lithuania LKL,2023,26,wikipedia_raw,2023-05-12,2023-06-10
 Basketball/Lithuania LKL,2024,26,wikipedia_raw,2024-05-12,2024-06-12
 Basketball/Lithuania LKL,2025,25,wikipedia_raw,2025-05-24,2025-06-21
 Basketball/Lithuania LKL,2026,82,krepsinis_lkl wikipedia_raw,2026-05-20,2026-12-06
+Basketball/Lithuania NKL,2011,16,nkl,2011-12-16,2011-12-17
+Basketball/Lithuania NKL,2012,399,nkl,2012-01-06,2012-12-22
+Basketball/Lithuania NKL,2013,281,nkl,2013-01-10,2013-12-21
+Basketball/Lithuania NKL,2014,282,nkl,2014-01-10,2014-12-20
+Basketball/Lithuania NKL,2015,292,nkl,2015-01-09,2015-12-30
 Basketball/Lithuania NKL,2016,165,flashscore,2016-10-06,2016-12-30
 Basketball/Lithuania NKL,2017,315,flashscore,2017-01-03,2017-12-30
 Basketball/Lithuania NKL,2018,303,flashscore,2018-01-04,2018-12-22
@@ -493,6 +569,11 @@ Ice Hockey/Denmark Metal Ligaen,2016,264,flashscore_results,2016-01-04,2016-12-3
 Ice Hockey/Denmark Metal Ligaen,2017,310,flashscore_results,2017-01-03,2017-12-30
 Ice Hockey/Denmark Metal Ligaen,2018,282,flashscore_results,2018-01-02,2018-12-29
 Ice Hockey/Denmark Metal Ligaen,2019,233,flashscore_results,2019-01-04,2019-12-30
+Ice Hockey/Finland U20 SM-sarja,2012,28,hockeyarchives,2012-03-02,2012-03-27
+Ice Hockey/Finland U20 SM-sarja,2013,294,hockeyarchives leijonat,2013-03-05,2013-12-22
+Ice Hockey/Finland U20 SM-sarja,2014,418,leijonat,2014-01-03,2014-12-17
+Ice Hockey/Finland U20 SM-sarja,2015,415,leijonat,2015-01-03,2015-12-13
+Ice Hockey/Finland U20 SM-sarja,2016,466,leijonat,2016-01-06,2016-12-10
 Ice Hockey/Finland U20 SM-sarja,2017,321,flashscore_results,2017-08-25,2017-12-16
 Ice Hockey/Finland U20 SM-sarja,2018,431,flashscore_results,2018-01-05,2018-12-16
 Ice Hockey/Finland U20 SM-sarja,2019,429,flashscore_results,2019-01-03,2019-12-14
@@ -512,6 +593,15 @@ Ice Hockey/HockeyAllsvenskan,2016,7,wikipedia_en,2016-03-01,2016-03-15
 Ice Hockey/HockeyAllsvenskan,2017,6,wikipedia_en,2017-03-05,2017-03-20
 Ice Hockey/HockeyAllsvenskan,2018,6,wikipedia_en,2018-03-09,2018-03-24
 Ice Hockey/HockeyAllsvenskan,2019,7,wikipedia_en,2019-03-11,2019-03-24
+Ice Hockey/Jastar Hokei Ligasy,2020,82,jas_ligasy,2020-11-06,2020-12-26
+Ice Hockey/Jastar Hokei Ligasy,2021,322,jas_ligasy,2021-01-08,2021-12-26
+Ice Hockey/Jastar Hokei Ligasy,2022,297,jas_ligasy,2022-01-05,2022-12-27
+Ice Hockey/Jastar Hokei Ligasy,2023,304,jas_ligasy,2023-01-04,2023-12-26
+Ice Hockey/Jastar Hokei Ligasy,2024,325,jas_ligasy,2024-01-09,2024-12-29
+Ice Hockey/Jastar Hokei Ligasy,2025,356,jas_ligasy,2025-01-07,2025-12-26
+Ice Hockey/Jastar Hokei Ligasy,2026,317,jas_ligasy,2026-01-04,2026-12-15
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2011,18,shaiba,2011-12-17,2011-12-26
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2012,296,shaiba,2012-01-09,2012-12-28
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013,180,flashscore_results,2013-09-07,2013-12-28
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2014,307,flashscore_results,2014-01-08,2014-12-27
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2015,310,flashscore_results,2015-01-08,2015-12-29
@@ -526,6 +616,7 @@ Ice Hockey/Kazakhstan Pro Hokei Ligasy,2023,321,flashscore_results,2023-01-06,20
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2024,249,flashscore_results,2024-01-06,2024-12-28
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2025,275,flashscore_results,2025-01-05,2025-12-27
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2026,299,flashscore_results,2026-01-06,2026-12-12
+Ice Hockey/Latvia Premjerliga,2011,8,lhf,2011-12-17,2011-12-29
 Ice Hockey/Latvia Premjerliga,2012,69,flashscore_results,2012-09-08,2012-12-27
 Ice Hockey/Latvia Premjerliga,2013,109,flashscore_results,2013-01-04,2013-12-21
 Ice Hockey/Latvia Premjerliga,2014,123,flashscore_results,2014-01-04,2014-12-23
@@ -593,6 +684,13 @@ Rugby Union/Bledisloe Cup,2018,6,gh_intl_rugby_results wikipedia_bledisloe,2018-
 Rugby Union/Bledisloe Cup,2019,4,gh_intl_rugby_results wikipedia_bledisloe,2019-08-10,2019-08-17
 Rugby Union/Bledisloe Cup,2020,8,gh_intl_rugby_results wikipedia_bledisloe,2020-10-11,2020-11-07
 Rugby Union/Bledisloe Cup,2026,2,wikipedia_bledisloe,2026-10-10,2026-10-17
+Rugby Union/In Extenso SuperSevens,2020,28,flashscore,2020-02-01,2020-02-01
+Rugby Union/In Extenso SuperSevens,2021,76,flashscore,2021-08-14,2021-11-13
+Rugby Union/In Extenso SuperSevens,2022,78,flashscore,2022-08-13,2022-11-19
+Rugby Union/In Extenso SuperSevens,2023,78,flashscore,2023-09-15,2023-10-22
+Rugby Union/In Extenso SuperSevens,2024,66,flashscore,2024-08-17,2024-08-31
+Rugby Union/In Extenso SuperSevens,2025,78,flashscore,2025-02-01,2025-08-30
+Rugby Union/In Extenso SuperSevens,2026,59,flashscore,2026-02-07,2026-08-29
 Rugby Union/NPC,2012,76,wikipedia_npc,2012-08-23,2012-10-27
 Rugby Union/NPC,2013,76,wikipedia_npc,2013-08-15,2013-10-26
 Rugby Union/NPC,2014,76,wikipedia_npc,2014-08-14,2014-10-25
@@ -602,7 +700,7 @@ Rugby Union/NPC,2017,76,wikipedia_npc,2017-08-17,2017-10-28
 Rugby Union/NPC,2018,76,wikipedia_npc,2018-08-16,2018-10-27
 Rugby Union/NPC,2019,76,wikipedia_npc,2019-08-08,2019-10-26
 Rugby Union/NPC,2020,76,wikipedia_npc,2020-09-11,2020-11-28
-Soccer/2. Bundesliga,2011,18,engsoccerdata fdcouk_mirror,2011-12-16,2011-12-19
+Soccer/2. Bundesliga,2011,27,engsoccerdata espn fdcouk_mirror,2011-12-16,2011-12-19
 Soccer/AFC Champions League Elite,2012,234,espn_site_api schochastics_football_data,2012-02-10,2012-11-10
 Soccer/AFC Champions League Elite,2013,239,espn_site_api schochastics_football_data,2013-02-09,2013-11-09
 Soccer/AFC Champions League Elite,2014,248,espn_site_api schochastics_football_data,2014-01-29,2014-11-01
@@ -735,6 +833,7 @@ Soccer/Brasileirao Serie A,2015,1520,espn fdcouk_mirror schochastics wfr_fbref,2
 Soccer/Brasileirao Serie A,2016,1516,espn fdcouk_mirror schochastics wfr_fbref,2016-05-14,2016-12-11
 Soccer/Brasileirao Serie A,2017,1520,espn fdcouk_mirror schochastics wfr_fbref,2017-05-13,2017-12-03
 Soccer/Brasileirao Serie A,2018,1900,espn fdcouk_mirror of_southamerica schochastics wfr_fbref,2018-04-14,2018-12-02
+Soccer/Cambodia KCC Pre-Season Cup,2026,2,sppthmey,2026-08-27,2026-08-27
 Soccer/China FA Cup,2012,30,flashscore_results,2012-06-26,2012-11-18
 Soccer/China FA Cup,2013,42,flashscore_results,2013-04-24,2013-12-07
 Soccer/China FA Cup,2014,50,flashscore_results,2014-04-15,2014-11-22
@@ -802,6 +901,9 @@ Soccer/Coppa Italia,2025,52,espn_site_api openfootball_italy,2025-02-04,2025-12-
 Soccer/Coppa Italia,2026,43,espn_site_api,2026-01-13,2026-12-15
 Soccer/Coupang Play Series,2022,1,wikipedia_en,2022-07-13,2022-07-13
 Soccer/Coupang Play Series,2023,1,wikipedia_en,2023-07-27,2023-07-27
+Soccer/Coupang Play Series,2024,2,kowiki,2024-07-31,2024-08-03
+Soccer/Coupang Play Series,2025,2,kowiki,2025-07-30,2025-08-03
+Soccer/Coupang Play Series,2026,2,kowiki,2026-08-05,2026-08-09
 Soccer/Czech Chance Liga,2012,480,rsssf schochastics,2012-02-17,2012-11-26
 Soccer/Czech Chance Liga,2013,480,rsssf schochastics,2013-02-22,2013-12-02
 Soccer/Czech Chance Liga,2014,609,rsssf schochastics wfr_fbref,2014-02-21,2014-11-30
@@ -895,9 +997,9 @@ Soccer/Eredivisie,2014,1497,engsoccerdata espn fdcouk_mirror schochastics wfr_fb
 Soccer/Eredivisie,2015,1548,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2015-01-16,2015-12-20
 Soccer/Eredivisie,2016,1562,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2016-01-15,2016-12-18
 Soccer/Eredivisie,2017,1598,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2017-01-13,2017-12-24
-Soccer/FIFA Intercontinental Cup,2024,5,schochastics_football_data,2024-09-22,2024-12-18
-Soccer/FIFA Intercontinental Cup,2025,6,schochastics_football_data wikipedia_en,2025-09-14,2025-12-17
-Soccer/FIFA Intercontinental Cup,2026,4,wikipedia_en,2026-08-26,2026-12-12
+Soccer/FIFA Intercontinental Cup,2024,10,espn_site_api schochastics_football_data,2024-09-22,2024-12-18
+Soccer/FIFA Intercontinental Cup,2025,11,espn_site_api schochastics_football_data wikipedia_en,2025-09-14,2025-12-17
+Soccer/FIFA Intercontinental Cup,2026,8,espn_site_api wikipedia_en,2026-08-26,2026-12-12
 Soccer/France Ligue 3,2011,16,flashscore_results,2011-12-16,2011-12-21
 Soccer/France Ligue 3,2012,370,flashscore_results,2012-01-13,2012-12-22
 Soccer/France Ligue 3,2013,347,flashscore_results,2013-01-05,2013-12-20
@@ -952,6 +1054,22 @@ Soccer/Israel State Cup,2023,3,wikipedia_en,2023-05-02,2023-05-23
 Soccer/Israel State Cup,2024,17,openfootball_world wikipedia_en,2024-05-30,2024-12-30
 Soccer/Israel State Cup,2025,15,openfootball_world wikipedia_en,2025-01-14,2025-05-29
 Soccer/Israel State Cup,2026,1,wikipedia_en,2026-05-26,2026-05-26
+Soccer/Israel U19 Elite Division,2011,25,sport5,2011-12-17,2011-12-31
+Soccer/Israel U19 Elite Division,2012,240,sport5,2012-01-07,2012-12-29
+Soccer/Israel U19 Elite Division,2013,224,sport5,2013-01-05,2013-12-24
+Soccer/Israel U19 Elite Division,2014,256,sport5,2014-01-04,2014-12-27
+Soccer/Israel U19 Elite Division,2015,222,sport5,2015-01-10,2015-12-26
+Soccer/Israel U19 Elite Division,2016,258,sport5,2016-01-02,2016-12-31
+Soccer/Israel U19 Elite Division,2017,240,sport5,2017-01-07,2017-12-30
+Soccer/Israel U19 Elite Division,2018,247,sport5,2018-01-06,2018-12-29
+Soccer/Israel U19 Elite Division,2019,240,sport5,2019-01-05,2019-12-31
+Soccer/Israel U19 Elite Division,2020,144,sport5,2020-01-04,2020-12-26
+Soccer/Israel U19 Elite Division,2021,255,sport5,2021-03-13,2021-12-29
+Soccer/Israel U19 Elite Division,2022,285,sport5,2022-01-01,2022-12-31
+Soccer/Israel U19 Elite Division,2023,192,sport5,2023-01-07,2023-12-30
+Soccer/Israel U19 Elite Division,2024,295,sport5,2024-01-06,2024-12-31
+Soccer/Israel U19 Elite Division,2025,300,sport5,2025-01-01,2025-12-28
+Soccer/Israel U19 Elite Division,2026,266,sport5,2026-01-03,2026-12-12
 Soccer/K League 1,2012,352,schochastics,2012-03-03,2012-12-02
 Soccer/K League 1,2013,532,rsssf schochastics,2013-03-02,2013-12-01
 Soccer/K League 1,2014,686,rsssf schochastics wfr_fbref,2014-03-08,2014-12-06
@@ -982,7 +1100,7 @@ Soccer/Kazakhstan Premier League,2023,546,of_world rsssf schochastics,2023-03-04
 Soccer/Kazakhstan Premier League,2024,468,of_world rsssf schochastics,2024-03-01,2024-11-10
 Soccer/Kazakhstan Premier League,2025,356,of_world rsssf schochastics,2025-03-01,2025-10-26
 Soccer/Kazakhstan Premier League,2026,347,open_matchday rsssf,2026-03-07,2026-10-31
-Soccer/La Liga,2011,36,engsoccerdata fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-18
+Soccer/La Liga,2011,45,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-18
 Soccer/Leagues Cup,2019,21,espn_site_api flashscore_results wikipedia_en,2019-07-23,2019-09-19
 Soccer/Leagues Cup,2021,14,espn_site_api flashscore_results,2021-08-11,2021-09-23
 Soccer/Leagues Cup,2022,5,flashscore_results,2022-08-04,2022-09-23
@@ -1006,7 +1124,7 @@ Soccer/Liga MX Femenil,2022,28,wiki,2022-05-05,2022-11-14
 Soccer/Liga MX Femenil,2023,28,wiki,2023-05-18,2023-11-27
 Soccer/Liga MX Femenil,2024,28,wiki,2024-05-09,2024-11-25
 Soccer/Liga MX Femenil,2025,28,wiki,2025-04-23,2025-11-23
-Soccer/Liga MX Femenil,2026,14,wiki,2026-04-29,2026-05-17
+Soccer/Liga MX Femenil,2026,152,espn wiki,2026-04-29,2026-12-15
 Soccer/Ligue 1,2011,100,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-21
 Soccer/Ligue 1,2012,1900,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-14,2012-12-23
 Soccer/Ligue 1,2013,1894,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2013-01-11,2013-12-22
@@ -1054,6 +1172,12 @@ Soccer/Men's club friendly,2023,1314,espn_site_api flashscore_results,2023-01-08
 Soccer/Men's club friendly,2024,1576,espn_site_api flashscore_results,2024-01-06,2024-12-31
 Soccer/Men's club friendly,2025,1290,espn_site_api flashscore_results,2025-01-05,2025-12-31
 Soccer/Men's club friendly,2026,1785,espn_site_api flashscore_results,2026-01-05,2026-12-13
+Soccer/Mexico Liga Premier Serie A,2011,1,ligamx,2011-12-18,2011-12-18
+Soccer/Mexico Liga Premier Serie A,2012,507,ligamx,2012-01-13,2012-12-22
+Soccer/Mexico Liga Premier Serie A,2013,271,ligamx,2013-02-01,2013-12-14
+Soccer/Mexico Liga Premier Serie A,2014,205,ligamx,2014-01-03,2014-12-13
+Soccer/Mexico Liga Premier Serie A,2015,282,ligamx,2015-01-30,2015-12-12
+Soccer/Mexico Liga Premier Serie A,2016,247,ligamx,2016-01-15,2016-12-17
 Soccer/Mexico Liga Premier Serie A,2017,14,wiki,2017-11-29,2017-12-16
 Soccer/Mexico Liga Premier Serie A,2018,13,wiki,2018-04-25,2018-05-12
 Soccer/Mexico Liga Premier Serie A,2019,182,flashscore_results,2019-08-17,2019-11-24
@@ -1101,6 +1225,13 @@ Soccer/Saudi Pro League,2025,839,espn of_world schochastics wfr_fbref,2025-01-09
 Soccer/Saudi Pro League,2026,477,espn open_matchday,2026-01-02,2026-12-15
 Soccer/Serie A,2011,100,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-21
 Soccer/Serie A,2012,1999,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-07,2012-12-22
+Soccer/Sikkim SFA A Division S-League,2012,2,sikkimnow_blog,2012-07-26,2012-08-02
+Soccer/Sikkim SFA A Division S-League,2018,2,nenow,2018-08-18,2018-08-24
+Soccer/Sikkim SFA A Division S-League,2019,4,theawayend,2019-08-24,2019-09-11
+Soccer/Sikkim SFA A Division S-League,2023,2,indiatodayne sikkimexpress,2023-06-21,2023-07-23
+Soccer/Sikkim SFA A Division S-League,2024,2,sikkimexpress,2024-09-09,2024-09-09
+Soccer/Sikkim SFA A Division S-League,2025,2,sikkimexpress,2025-02-12,2025-02-12
+Soccer/Sikkim SFA A Division S-League,2026,61,theawayend,2026-07-16,2026-10-01
 Soccer/Slovakia Slovnaft Cup,2012,57,flashscore_results wikipedia_en,2012-03-07,2012-11-06
 Soccer/Slovakia Slovnaft Cup,2013,56,wikipedia_en,2013-04-09,2013-11-06
 Soccer/Slovakia Slovnaft Cup,2014,60,wikipedia_en,2014-04-08,2014-11-25
@@ -1215,7 +1346,9 @@ Soccer/Venezuela Primera Division,2023,636,espn schochastics wfr_fbref,2023-02-0
 Soccer/Venezuela Primera Division,2024,433,espn schochastics,2024-02-02,2024-12-08
 Soccer/Venezuela Primera Division,2025,597,espn schochastics wfr_fbref,2025-01-24,2025-12-06
 Soccer/Venezuela Primera Division,2026,233,espn,2026-01-29,2026-12-12
-Tennis/ATP Almaty,2024,54,sackmann_atp_fork tml_atp,2024-10-14,2024-10-14
+Tennis/ATP Almaty,2024,81,espn_scoreboard sackmann_atp_fork tml_atp,2024-10-14,2024-10-20
+Tennis/ATP Almaty,2025,27,espn_scoreboard,2025-10-13,2025-10-19
+Tennis/ATP Almaty,2026,26,espn_scoreboard,2026-10-19,2026-10-25
 Tennis/ATP Challenger Tour,2015,4993,sackmann_atp_fork,2015-01-05,2015-11-23
 Tennis/ATP Challenger Tour,2016,5127,sackmann_atp_fork,2016-01-04,2016-11-21
 Tennis/ATP Challenger Tour,2017,4783,sackmann_atp_fork,2017-01-02,2017-11-20
@@ -1228,6 +1361,17 @@ Tennis/ATP Challenger Tour,2023,6030,sackmann_atp_fork,2023-01-01,2023-11-27
 Tennis/ATP Challenger Tour,2024,6425,sackmann_atp_fork,2024-01-01,2024-12-30
 Tennis/ATP Challenger Tour,2025,6559,sackmann_atp_fork,2025-01-06,2025-11-24
 Tennis/ATP Challenger Tour,2026,11253,sackmann_atp_fork wikipedia_draws,2026-01-05,2026-12-07
+Tennis/ATP Shanghai Masters,2012,52,espn_scoreboard,2012-10-07,2012-10-14
+Tennis/ATP Shanghai Masters,2013,54,espn_scoreboard,2013-10-06,2013-10-13
+Tennis/ATP Shanghai Masters,2014,55,espn_scoreboard,2014-10-05,2014-10-12
+Tennis/ATP Shanghai Masters,2015,53,espn_scoreboard,2015-10-11,2015-10-18
+Tennis/ATP Shanghai Masters,2016,50,espn_scoreboard,2016-10-09,2016-10-16
+Tennis/ATP Shanghai Masters,2017,54,espn_scoreboard,2017-10-08,2017-10-15
+Tennis/ATP Shanghai Masters,2018,51,espn_scoreboard,2018-10-07,2018-10-14
+Tennis/ATP Shanghai Masters,2019,55,espn_scoreboard,2019-10-06,2019-10-13
+Tennis/ATP Shanghai Masters,2023,95,espn_scoreboard,2023-10-04,2023-10-15
+Tennis/ATP Shanghai Masters,2024,95,espn_scoreboard,2024-10-02,2024-10-13
+Tennis/ATP Shanghai Masters,2026,94,espn_scoreboard,2026-10-07,2026-10-18
 Tennis/ATP Stockholm Open,2012,27,espn_scoreboard,2012-10-15,2012-10-21
 Tennis/ATP Stockholm Open,2013,104,espn_scoreboard sackmann_atp_fork tdcouk_dagbolade tml_atp,2013-10-14,2013-10-20
 Tennis/ATP Stockholm Open,2014,27,espn_scoreboard,2014-10-13,2014-10-19
@@ -1280,8 +1424,13 @@ Tennis/US Open Men's Qualifying,2016,112,sackmann_atp_fork,2016-08-29,2016-08-29
 Tennis/US Open Men's Qualifying,2017,112,sackmann_atp_fork,2017-08-28,2017-08-28
 Tennis/US Open Men's Qualifying,2018,112,sackmann_atp_fork,2018-08-27,2018-08-27
 Tennis/US Open Men's Qualifying,2019,112,sackmann_atp_fork,2019-08-26,2019-08-26
-Tennis/US Open Men's Qualifying,2023,112,sackmann_atp_fork,2023-08-28,2023-08-28
-Tennis/US Open Men's Qualifying,2025,112,sackmann_atp_fork,2025-08-25,2025-08-25
+Tennis/US Open Men's Qualifying,2022,112,espn_scoreboard,2022-08-23,2022-08-26
+Tennis/US Open Men's Qualifying,2023,223,espn_scoreboard sackmann_atp_fork,2023-08-22,2023-08-28
+Tennis/US Open Men's Qualifying,2024,111,espn_scoreboard,2024-08-19,2024-08-22
+Tennis/US Open Men's Qualifying,2025,224,espn_scoreboard sackmann_atp_fork,2025-08-18,2025-08-25
+Tennis/US Open Men's Qualifying,2026,111,espn_scoreboard,2026-08-24,2026-08-28
+Tennis/UTR PTT Clemson Men,2025,91,scores24 scores24_rapi,2025-10-06,2025-10-31
+Tennis/UTR PTT Clemson Men,2026,91,scores24 scores24_rapi,2026-04-21,2026-08-30
 Tennis/WTA 125,2012,92,sackmann_wta_fork wikipedia_draws,2012-10-29,2012-11-05
 Tennis/WTA 125,2013,304,espn_scoreboard sackmann_wta_fork wikipedia_draws,2013-02-11,2013-11-04
 Tennis/WTA 125,2014,308,sackmann_wta_fork wikipedia_draws,2014-07-21,2014-11-03
@@ -1323,4 +1472,5 @@ Tennis/WTA Limoges (date conflict),2023,88,espn_scoreboard sackmann_wta_fork wik
 Tennis/WTA Limoges (date conflict),2024,92,espn_scoreboard sackmann_wta_fork wikipedia_draws,2024-12-09,2024-12-15
 Tennis/WTA Limoges (date conflict),2025,93,espn_scoreboard sackmann_wta_fork wikipedia_draws,2025-12-08,2025-12-14
 Tennis/WTA Limoges (date conflict),2026,12,espn_scoreboard,2026-12-14,2026-12-15
-Tennis/WTA Singapore,2025,31,sackmann_wta_fork,2025-01-27,2025-01-27
+Tennis/WTA Singapore,2025,62,espn_scoreboard sackmann_wta_fork,2025-01-27,2025-02-02
+Tennis/WTA Singapore,2026,25,espn_scoreboard,2026-09-21,2026-09-27
