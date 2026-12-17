@@ -45,7 +45,7 @@ pending an owner decision. Thirty competition-years have rows only there.
 coverage and are excluded from every fit here.
 
 Licence labels the owner should look at before any redistribution: `open_matchday` (non-commercial with attribution),
-the football-data mirror (upstream asks personal non-commercial use), Match-style tennis files under CC BY-NC-SA,
+the football-data mirror (upstream asks personal non-commercial use), the Sackmann tennis files (CC BY-NC-SA),
 TennisMyLife, and several small personal repositories with no licence stated.
 
 ## Checks
