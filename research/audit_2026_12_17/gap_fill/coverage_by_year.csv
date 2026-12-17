@@ -59,9 +59,9 @@ Australian Football/AFLW,2017,29,wikipedia_aflw,2017-02-03,2017-03-25
 Australian Football/AFLW,2018,29,wikipedia_aflw,2018-02-02,2018-03-24
 Australian Football/AFLW,2019,38,wikipedia_aflw,2019-02-02,2019-03-31
 Australian Football/AFLW,2020,46,wikipedia_aflw,2020-02-07,2020-03-22
-Baseball/CPBL,2012,5,zhwiki_taiwan_series,2012-10-13,2012-10-18
-Baseball/CPBL,2013,4,zhwiki_taiwan_series,2013-10-26,2013-10-30
-Baseball/CPBL,2014,5,zhwiki_taiwan_series,2014-10-18,2014-10-23
+Baseball/CPBL,2012,245,zhwiki_taiwan_series zxc22,2012-03-17,2012-10-18
+Baseball/CPBL,2013,244,zhwiki_taiwan_series zxc22,2013-03-23,2013-10-30
+Baseball/CPBL,2014,245,zhwiki_taiwan_series zxc22,2014-03-22,2014-10-23
 Baseball/CPBL,2015,247,flashscore,2015-03-21,2015-10-25
 Baseball/CPBL,2016,246,flashscore,2016-03-19,2016-10-29
 Baseball/CPBL,2017,248,flashscore,2017-03-25,2017-11-02
@@ -115,21 +115,22 @@ Baseball/Triple-A Pacific Coast League,2024,1502,armstjc_milb statsapi_mlb,2024-
 Baseball/Triple-A Pacific Coast League,2025,1549,armstjc_milb statsapi_mlb,2025-03-28,2025-09-24
 Baseball/Triple-A Pacific Coast League,2026,1547,armstjc_milb statsapi_mlb,2026-03-27,2026-09-24
 Basketball/ABA League,2011,14,flashscore,2011-12-16,2011-12-29
-Basketball/ABA League,2012,3,wikipedia_raw,2012-04-28,2012-04-30
-Basketball/ABA League,2013,3,wikipedia_raw,2013-04-25,2013-04-27
-Basketball/ABA League,2014,3,wikipedia_raw,2014-04-24,2014-04-27
-Basketball/ABA League,2015,13,wikipedia,2015-04-14,2015-04-30
-Basketball/ABA League,2016,7,wikipedia_raw,2016-03-14,2016-05-02
-Basketball/ABA League,2017,9,wikipedia_raw,2017-03-18,2017-04-13
-Basketball/ABA League,2018,10,wikipedia_raw,2018-03-18,2018-04-14
-Basketball/ABA League,2019,11,wikipedia_raw,2019-03-23,2019-04-22
+Basketball/ABA League,2012,202,flashscore wikipedia_raw,2012-01-03,2012-12-24
+Basketball/ABA League,2013,181,flashscore wikipedia_raw,2013-01-05,2013-12-30
+Basketball/ABA League,2014,194,flashscore wikipedia_raw,2014-01-03,2014-12-29
+Basketball/ABA League,2015,221,flashscore wikipedia,2015-01-03,2015-12-30
+Basketball/ABA League,2016,185,flashscore wikipedia_raw,2016-01-02,2016-12-30
+Basketball/ABA League,2017,175,flashscore wikipedia_raw,2017-01-02,2017-12-30
+Basketball/ABA League,2018,147,flashscore wikipedia_raw,2018-01-02,2018-12-30
+Basketball/ABA League,2019,156,flashscore wikipedia_raw,2019-01-04,2019-12-30
 Basketball/ABA League,2020,113,flashscore,2020-01-04,2020-12-30
-Basketball/ABA League,2021,10,wikipedia_raw,2021-05-03,2021-05-28
-Basketball/ABA League,2022,17,wikipedia_raw,2022-04-30,2022-06-06
-Basketball/ABA League,2023,3,wikipedia_raw,2023-04-25,2023-05-02
-Basketball/ABA League,2024,3,wikipedia_raw,2024-05-13,2024-05-19
+Basketball/ABA League,2021,204,flashscore wikipedia_raw,2021-01-02,2021-12-28
+Basketball/ABA League,2022,212,flashscore wikipedia_raw,2022-01-02,2022-12-30
+Basketball/ABA League,2023,220,flashscore wikipedia_raw,2023-01-02,2023-12-31
+Basketball/ABA League,2024,216,flashscore wikipedia_raw,2024-01-04,2024-12-30
 Basketball/ABA League,2025,243,flashscore,2025-01-03,2025-12-29
 Basketball/ABA League,2026,250,flashscore,2026-01-02,2026-12-13
+Basketball/Algeria Super Division,2011,6,afriquebasket,2011-12-30,2011-12-30
 Basketball/Algeria Super Division,2012,27,algeriepatriotique,2012-02-17,2012-06-02
 Basketball/Algeria Super Division,2013,25,wikipedia_en,2013-03-29,2013-05-04
 Basketball/Algeria Super Division,2014,29,wikipedia_en,2014-02-21,2014-05-30
@@ -138,6 +139,7 @@ Basketball/Algeria Super Division,2016,5,algerie360,2016-03-04,2016-12-27
 Basketball/Algeria Super Division,2017,87,wikipedia_en,2017-10-08,2017-12-30
 Basketball/Algeria Super Division,2018,178,wikipedia_en,2018-01-05,2018-05-31
 Basketball/Algeria Super Division,2019,18,algerie360,2019-01-05,2019-11-05
+Basketball/Algeria Super Division,2020,35,radioalgerie_old,2020-01-31,2020-03-14
 Basketball/Algeria Super Division,2021,7,radioalgerie,2021-12-03,2021-12-04
 Basketball/Algeria Super Division,2022,76,radioalgerie,2022-03-01,2022-12-30
 Basketball/Algeria Super Division,2023,72,radioalgerie wikipedia_en,2023-01-06,2023-12-09
@@ -194,6 +196,7 @@ Basketball/El Salvador LMB,2015,77,colatino,2015-04-08,2015-12-16
 Basketball/El Salvador LMB,2016,85,colatino,2016-02-27,2016-12-07
 Basketball/El Salvador LMB,2017,1,colatino,2017-05-31,2017-05-31
 Basketball/El Salvador LMB,2018,1,colatino,2018-05-16,2018-05-16
+Basketball/El Salvador LMB,2019,215,genius_esbf,2019-05-04,2019-12-08
 Basketball/El Salvador LMB,2021,1,elsalvador_news,2021-11-21,2021-11-21
 Basketball/El Salvador LMB,2022,1,elsalvador_news,2022-12-02,2022-12-02
 Basketball/El Salvador LMB,2023,2,elsalvador_news,2023-04-24,2023-05-27
@@ -220,31 +223,31 @@ Basketball/EuroLeague,2016,484,euroleague_api euroleaguer_results,2016-01-07,201
 Basketball/EuroLeague,2017,518,euroleague_api euroleaguer_results,2017-01-05,2017-12-29
 Basketball/EuroLeague,2018,520,euroleague_api euroleaguer_results,2018-01-04,2018-12-28
 Basketball/EuroLeague,2019,568,euroleague_api euroleaguer_results,2019-01-03,2019-12-27
-Basketball/EuroLeague Women,2012,16,wikipedia_raw,2012-03-28,2012-04-01
-Basketball/EuroLeague Women,2013,4,wikipedia_raw,2013-03-22,2013-03-24
-Basketball/EuroLeague Women,2014,4,wikipedia_raw,2014-04-11,2014-04-13
-Basketball/EuroLeague Women,2015,4,wikipedia_raw,2015-04-10,2015-04-12
-Basketball/EuroLeague Women,2016,4,wikipedia_raw,2016-04-15,2016-04-17
-Basketball/EuroLeague Women,2017,4,wikipedia_raw,2017-04-14,2017-04-16
-Basketball/EuroLeague Women,2018,13,wikipedia_raw,2018-02-28,2018-04-22
-Basketball/EuroLeague Women,2019,12,wikipedia_raw,2019-03-05,2019-04-14
-Basketball/EuroLeague Women,2020,2,wikipedia_raw,2020-03-11,2020-03-11
-Basketball/EuroLeague Women,2021,12,wikipedia_raw,2021-03-17,2021-04-18
-Basketball/EuroLeague Women,2022,4,wikipedia_raw,2022-04-08,2022-04-10
-Basketball/EuroLeague Women,2023,4,wikipedia_raw,2023-04-14,2023-04-16
-Basketball/EuroLeague Women,2024,75,wikipedia_raw,2024-02-21,2024-12-18
-Basketball/EuroLeague Women,2025,94,wikipedia_raw,2025-01-07,2025-12-18
-Basketball/EuroLeague Women,2026,88,francaises_europe wikipedia_raw,2026-01-14,2026-12-02
+Basketball/EuroLeague Women,2012,171,flashscore wikipedia_raw,2012-01-11,2012-12-20
+Basketball/EuroLeague Women,2013,138,flashscore wikipedia_raw,2013-01-08,2013-12-19
+Basketball/EuroLeague Women,2014,143,flashscore wikipedia_raw,2014-01-15,2014-12-18
+Basketball/EuroLeague Women,2015,131,flashscore wikipedia_raw,2015-01-07,2015-12-16
+Basketball/EuroLeague Women,2016,113,flashscore wikipedia_raw,2016-01-05,2016-12-15
+Basketball/EuroLeague Women,2017,154,flashscore wikipedia_raw,2017-01-04,2017-12-20
+Basketball/EuroLeague Women,2018,122,flashscore wikipedia_raw,2018-01-03,2018-12-20
+Basketball/EuroLeague Women,2019,144,flashscore wikipedia_raw,2019-01-09,2019-12-19
+Basketball/EuroLeague Women,2020,70,flashscore wikipedia_raw,2020-01-08,2020-12-17
+Basketball/EuroLeague Women,2021,131,flashscore wikipedia_raw,2021-01-18,2021-12-21
+Basketball/EuroLeague Women,2022,107,flashscore wikipedia_raw,2022-01-12,2022-12-22
+Basketball/EuroLeague Women,2023,155,flashscore wikipedia_raw,2023-01-04,2023-12-20
+Basketball/EuroLeague Women,2024,182,flashscore wikipedia_raw,2024-01-10,2024-12-18
+Basketball/EuroLeague Women,2025,180,flashscore wikipedia_raw,2025-01-07,2025-12-18
+Basketball/EuroLeague Women,2026,166,flashscore francaises_europe wikipedia_raw,2026-01-14,2026-12-02
 Basketball/EuroLeague Women Qualifiers,2017,4,flashscore,2017-09-26,2017-10-03
 Basketball/EuroLeague Women Qualifiers,2018,8,flashscore,2018-10-08,2018-10-17
 Basketball/EuroLeague Women Qualifiers,2019,6,flashscore,2019-09-25,2019-10-02
 Basketball/EuroLeague Women Qualifiers,2020,2,flashscore,2020-10-28,2020-10-28
 Basketball/EuroLeague Women Qualifiers,2021,6,flashscore,2021-09-21,2021-09-23
 Basketball/EuroLeague Women Qualifiers,2022,8,flashscore,2022-10-11,2022-10-19
-Basketball/EuroLeague Women Qualifiers,2023,6,wikipedia_raw,2023-09-20,2023-09-27
-Basketball/EuroLeague Women Qualifiers,2024,6,wikipedia_raw,2024-09-17,2024-09-25
-Basketball/EuroLeague Women Qualifiers,2025,10,wikipedia_raw,2025-09-17,2025-09-24
-Basketball/EuroLeague Women Qualifiers,2026,8,francaises_europe wikipedia_raw,2026-09-23,2026-09-30
+Basketball/EuroLeague Women Qualifiers,2023,12,flashscore wikipedia_raw,2023-09-20,2023-09-27
+Basketball/EuroLeague Women Qualifiers,2024,12,flashscore wikipedia_raw,2024-09-17,2024-09-25
+Basketball/EuroLeague Women Qualifiers,2025,20,flashscore wikipedia_raw,2025-09-17,2025-09-24
+Basketball/EuroLeague Women Qualifiers,2026,16,flashscore francaises_europe wikipedia_raw,2026-09-23,2026-09-30
 Basketball/FIBA Asia Cup Pre-Qualifiers,2018,65,wikipedia_raw,2018-02-23,2018-12-01
 Basketball/FIBA Asia Cup Pre-Qualifiers,2022,19,wikipedia_raw,2022-06-02,2022-11-14
 Basketball/FIBA Asia Cup Pre-Qualifiers,2023,18,wikipedia_raw,2023-02-20,2023-02-26
@@ -293,6 +296,14 @@ Basketball/Finland Korisliiga,2023,213,flashscore,2023-01-03,2023-12-31
 Basketball/Finland Korisliiga,2024,239,flashscore,2024-01-02,2024-12-31
 Basketball/Finland Korisliiga,2025,214,flashscore,2025-01-03,2025-12-30
 Basketball/Finland Korisliiga,2026,220,flashscore,2026-01-03,2026-12-15
+Basketball/Finland Men's I Divisioona A,2012,56,pena,2012-10-05,2012-12-16
+Basketball/Finland Men's I Divisioona A,2013,121,pena,2013-01-04,2013-12-16
+Basketball/Finland Men's I Divisioona A,2014,135,pena,2014-01-05,2014-12-21
+Basketball/Finland Men's I Divisioona A,2015,140,pena,2015-01-02,2015-12-20
+Basketball/Finland Men's I Divisioona A,2016,131,pena,2016-01-03,2016-12-17
+Basketball/Finland Men's I Divisioona A,2017,152,pena,2017-01-07,2017-12-17
+Basketball/Finland Men's I Divisioona A,2018,153,pena,2018-01-05,2018-12-16
+Basketball/Finland Men's I Divisioona A,2019,153,pena,2019-01-03,2019-12-20
 Basketball/Finland Men's I Divisioona A,2020,45,flashscore,2020-10-15,2020-12-20
 Basketball/Finland Men's I Divisioona A,2021,176,flashscore,2021-01-03,2021-12-19
 Basketball/Finland Men's I Divisioona A,2022,153,flashscore,2022-01-07,2022-12-18
@@ -302,13 +313,13 @@ Basketball/Finland Men's I Divisioona A,2025,159,flashscore,2025-01-02,2025-12-2
 Basketball/Finland Men's I Divisioona A,2026,153,flashscore,2026-01-03,2026-12-15
 Basketball/Germany Bundesliga,2011,28,flashscore,2011-12-17,2011-12-30
 Basketball/Germany Bundesliga,2012,341,flashscore,2012-01-02,2012-12-30
-Basketball/Germany Bundesliga,2013,28,wikipedia_raw,2013-05-04,2013-06-16
+Basketball/Germany Bundesliga,2013,219,flashscore wikipedia_raw,2013-01-05,2013-06-16
 Basketball/Germany Bundesliga,2014,30,wikipedia_raw,2014-05-10,2014-06-18
-Basketball/Germany Bundesliga,2015,28,wikipedia_raw,2015-05-06,2015-06-21
-Basketball/Germany Bundesliga,2016,25,wikipedia_raw,2016-05-07,2016-06-12
+Basketball/Germany Bundesliga,2015,171,flashscore wikipedia_raw,2015-05-06,2015-12-30
+Basketball/Germany Bundesliga,2016,213,flashscore wikipedia_raw,2016-01-02,2016-06-12
 Basketball/Germany Bundesliga,2017,28,wikipedia_raw,2017-05-05,2017-06-11
-Basketball/Germany Bundesliga,2018,28,wikipedia_raw,2018-05-05,2018-06-16
-Basketball/Germany Bundesliga,2019,22,wikipedia_raw,2019-05-18,2019-06-23
+Basketball/Germany Bundesliga,2018,140,flashscore wikipedia_raw,2018-05-05,2018-12-30
+Basketball/Germany Bundesliga,2019,238,flashscore wikipedia_raw,2019-01-02,2019-06-23
 Basketball/Germany Bundesliga,2020,35,wikipedia_raw,2020-06-06,2020-06-28
 Basketball/Germany Bundesliga,2021,28,wikipedia_raw,2021-05-19,2021-06-13
 Basketball/Germany Bundesliga,2022,24,wikipedia_raw,2022-05-13,2022-06-19
@@ -317,24 +328,25 @@ Basketball/Germany Bundesliga,2024,30,wikipedia_raw,2024-05-14,2024-06-14
 Basketball/Germany Bundesliga,2025,32,wikipedia_raw,2025-05-13,2025-06-26
 Basketball/Germany Bundesliga,2026,32,wikipedia_raw,2026-05-12,2026-06-21
 Basketball/Greek Basket League,2011,12,flashscore,2011-12-17,2011-12-28
-Basketball/Greek Basket League,2012,25,wikipedia_raw,2012-04-18,2012-06-02
+Basketball/Greek Basket League,2012,216,flashscore wikipedia_raw,2012-01-04,2012-12-19
 Basketball/Greek Basket League,2013,211,flashscore,2013-01-05,2013-12-29
 Basketball/Greek Basket League,2014,128,flashscore,2014-01-04,2014-06-04
-Basketball/Greek Basket League,2015,3,wikipedia_raw,2015-06-07,2015-06-14
-Basketball/Greek Basket League,2016,25,wikipedia_raw,2016-04-16,2016-05-30
-Basketball/Greek Basket League,2017,24,wikipedia_raw,2017-04-19,2017-06-11
+Basketball/Greek Basket League,2015,79,flashscore wikipedia_raw,2015-06-07,2015-12-24
+Basketball/Greek Basket League,2016,240,flashscore wikipedia_raw,2016-01-02,2016-12-26
+Basketball/Greek Basket League,2017,216,flashscore wikipedia_raw,2017-01-07,2017-12-31
 Basketball/Greek Basket League,2018,209,flashscore,2018-01-06,2018-12-30
 Basketball/Greek Basket League,2019,219,flashscore,2019-01-05,2019-12-29
 Basketball/Greek Basket League,2020,95,flashscore,2020-01-04,2020-12-27
+Basketball/Greek Basket League,2021,112,flashscore,2021-01-02,2021-06-10
 Basketball/Israel Super League,2011,10,flashscore,2011-12-17,2011-12-26
-Basketball/Israel Super League,2012,4,wikipedia_raw,2012-05-22,2012-05-24
+Basketball/Israel Super League,2012,107,flashscore wikipedia_raw,2012-01-01,2012-05-24
 Basketball/Israel Super League,2013,1,wikipedia_raw,2013-06-13,2013-06-13
 Basketball/Israel Super League,2014,2,wikipedia_raw,2014-06-08,2014-06-11
 Basketball/Israel Super League,2015,2,wikipedia_raw,2015-06-22,2015-06-25
 Basketball/Israel Super League,2016,72,plusminus_il,2016-10-08,2016-12-29
-Basketball/Israel Super League,2017,206,plusminus_il,2017-01-07,2017-12-18
-Basketball/Israel Super League,2018,223,plusminus_il,2018-01-02,2018-12-27
-Basketball/Israel Super League,2019,221,plusminus_il,2019-01-02,2019-12-30
+Basketball/Israel Super League,2017,266,flashscore plusminus_il,2017-01-07,2017-12-18
+Basketball/Israel Super League,2018,446,flashscore plusminus_il,2018-01-02,2018-12-27
+Basketball/Israel Super League,2019,371,flashscore plusminus_il,2019-01-02,2019-12-30
 Basketball/Israel Super League,2020,170,plusminus_il,2020-01-01,2020-12-31
 Basketball/Israel Super League,2021,219,plusminus_il,2021-01-03,2021-12-30
 Basketball/Israel Super League,2022,181,plusminus_il,2022-01-01,2022-12-31
@@ -345,38 +357,39 @@ Basketball/Israel Super League,2026,135,plusminus_il,2026-01-03,2026-06-23
 Basketball/LBA Serie A,2011,24,flashscore,2011-12-17,2011-12-30
 Basketball/LBA Serie A,2012,299,flashscore,2012-01-03,2012-12-30
 Basketball/LBA Serie A,2013,284,flashscore,2013-01-06,2013-12-30
-Basketball/LBA Serie A,2014,34,wikipedia_raw,2014-05-02,2014-06-27
+Basketball/LBA Serie A,2014,204,flashscore wikipedia_raw,2014-01-04,2014-06-27
 Basketball/LBA Serie A,2015,7,wikipedia_raw,2015-06-14,2015-06-26
-Basketball/LBA Serie A,2016,33,wikipedia_raw,2016-05-07,2016-10-16
-Basketball/LBA Serie A,2017,33,wikipedia_raw,2017-02-05,2017-11-11
-Basketball/LBA Serie A,2018,34,wikipedia_raw,2018-03-17,2018-12-30
-Basketball/LBA Serie A,2019,39,wikipedia_raw,2019-02-03,2019-06-22
+Basketball/LBA Serie A,2016,137,flashscore wikipedia_raw,2016-05-07,2016-12-27
+Basketball/LBA Serie A,2017,298,flashscore wikipedia_raw,2017-01-01,2017-12-30
+Basketball/LBA Serie A,2018,203,flashscore wikipedia_raw,2018-01-02,2018-12-30
+Basketball/LBA Serie A,2019,167,flashscore wikipedia_raw,2019-02-03,2019-12-30
 Basketball/LBA Serie A,2020,148,flashscore,2020-01-04,2020-12-30
+Basketball/LBA Serie A,2021,144,flashscore,2021-01-02,2021-06-11
 Basketball/Liga ACB,2011,17,flashscore,2011-12-17,2011-12-29
-Basketball/Liga ACB,2012,23,wikipedia_raw,2012-05-17,2012-06-16
+Basketball/Liga ACB,2012,236,flashscore wikipedia_raw,2012-01-03,2012-06-16
 Basketball/Liga ACB,2013,21,wikipedia_raw,2013-05-23,2013-06-19
-Basketball/Liga ACB,2014,24,wikipedia_raw,2014-05-29,2014-12-28
-Basketball/Liga ACB,2015,23,wikipedia_raw,2015-04-12,2015-06-24
-Basketball/Liga ACB,2016,28,wikipedia_raw,2016-05-26,2016-12-27
-Basketball/Liga ACB,2017,36,wikipedia_raw,2017-01-08,2017-12-03
+Basketball/Liga ACB,2014,149,flashscore wikipedia_raw,2014-05-29,2014-12-30
+Basketball/Liga ACB,2015,226,flashscore wikipedia_raw,2015-01-03,2015-06-24
+Basketball/Liga ACB,2016,146,flashscore wikipedia_raw,2016-05-26,2016-12-30
+Basketball/Liga ACB,2017,213,flashscore wikipedia_raw,2017-01-02,2017-12-03
 Basketball/Liga ACB,2018,36,wikipedia_raw,2018-01-03,2018-11-25
 Basketball/Liga ACB,2019,22,wikipedia_raw,2019-03-17,2019-06-21
 Basketball/Lithuania LKL,2011,12,flashscore,2011-12-16,2011-12-29
 Basketball/Lithuania LKL,2012,145,flashscore,2012-01-06,2012-12-30
-Basketball/Lithuania LKL,2013,24,wikipedia_raw,2013-04-15,2013-12-22
-Basketball/Lithuania LKL,2014,5,wikipedia_raw,2014-01-28,2014-04-26
+Basketball/Lithuania LKL,2013,168,flashscore wikipedia_raw,2013-01-03,2013-12-29
+Basketball/Lithuania LKL,2014,231,flashscore wikipedia_raw,2014-01-03,2014-12-30
 Basketball/Lithuania LKL,2015,231,flashscore,2015-01-03,2015-12-30
 Basketball/Lithuania LKL,2016,211,flashscore,2016-01-02,2016-12-30
-Basketball/Lithuania LKL,2017,2,wikipedia_raw,2017-10-08,2017-12-10
-Basketball/Lithuania LKL,2018,14,wikipedia_raw,2018-02-11,2018-06-18
+Basketball/Lithuania LKL,2017,211,flashscore wikipedia_raw,2017-01-02,2017-12-30
+Basketball/Lithuania LKL,2018,221,flashscore wikipedia_raw,2018-01-02,2018-12-30
 Basketball/Lithuania LKL,2019,200,flashscore,2019-01-02,2019-12-30
 Basketball/Lithuania LKL,2020,97,flashscore,2020-01-02,2020-12-30
-Basketball/Lithuania LKL,2021,22,wikipedia_raw,2021-05-12,2021-06-11
-Basketball/Lithuania LKL,2022,33,wikipedia_raw,2022-05-01,2022-06-07
-Basketball/Lithuania LKL,2023,26,wikipedia_raw,2023-05-12,2023-06-10
-Basketball/Lithuania LKL,2024,26,wikipedia_raw,2024-05-12,2024-06-12
-Basketball/Lithuania LKL,2025,25,wikipedia_raw,2025-05-24,2025-06-21
-Basketball/Lithuania LKL,2026,82,krepsinis_lkl wikipedia_raw,2026-05-20,2026-12-06
+Basketball/Lithuania LKL,2021,242,flashscore wikipedia_raw,2021-01-02,2021-12-29
+Basketball/Lithuania LKL,2022,239,flashscore wikipedia_raw,2022-01-02,2022-12-28
+Basketball/Lithuania LKL,2023,256,flashscore wikipedia_raw,2023-01-07,2023-12-30
+Basketball/Lithuania LKL,2024,210,flashscore wikipedia_raw,2024-01-06,2024-12-29
+Basketball/Lithuania LKL,2025,222,flashscore wikipedia_raw,2025-01-04,2025-12-28
+Basketball/Lithuania LKL,2026,257,flashscore krepsinis_lkl wikipedia_raw,2026-01-03,2026-12-13
 Basketball/Lithuania NKL,2011,16,nkl,2011-12-16,2011-12-17
 Basketball/Lithuania NKL,2012,399,nkl,2012-01-06,2012-12-22
 Basketball/Lithuania NKL,2013,281,nkl,2013-01-10,2013-12-21
@@ -399,7 +412,7 @@ Basketball/Mexico LNBP,2013,253,flashscore,2013-01-03,2013-12-31
 Basketball/Mexico LNBP,2014,314,flashscore,2014-01-03,2014-12-29
 Basketball/Mexico LNBP,2015,266,flashscore,2015-01-03,2015-12-29
 Basketball/Mexico LNBP,2016,239,flashscore,2016-01-04,2016-12-29
-Basketball/Mexico LNBP,2017,31,wikipedia_raw,2017-02-14,2017-04-03
+Basketball/Mexico LNBP,2017,252,flashscore wikipedia_raw,2017-01-02,2017-12-29
 Basketball/Mexico LNBP,2018,287,flashscore,2018-01-04,2018-12-30
 Basketball/Mexico LNBP,2019,458,flashscore,2019-01-03,2019-12-29
 Basketball/Mexico LNBP,2020,160,flashscore,2020-01-08,2020-11-19
@@ -453,11 +466,11 @@ Basketball/PBA Governors' Cup,2015,17,wikipedia_raw,2015-06-26,2015-07-17
 Basketball/PBA Governors' Cup,2016,22,wikipedia_raw,2016-07-30,2016-10-19
 Basketball/PBA Governors' Cup,2017,20,wikipedia_raw,2017-09-26,2017-10-27
 Basketball/PBA Governors' Cup,2018,20,wikipedia_raw,2018-10-14,2018-12-19
-Basketball/PBA Governors' Cup,2019,15,wikipedia_raw,2019-11-03,2019-12-23
-Basketball/PBA Governors' Cup,2020,5,wikipedia_raw,2020-01-07,2020-01-17
+Basketball/PBA Governors' Cup,2019,95,flashscore wikipedia_raw,2019-09-20,2019-12-23
+Basketball/PBA Governors' Cup,2020,10,flashscore wikipedia_raw,2020-01-07,2020-01-17
 Basketball/PBA Governors' Cup,2021,26,flashscore,2021-12-08,2021-12-26
-Basketball/PBA Governors' Cup,2022,23,wikipedia_raw,2022-02-13,2022-04-22
-Basketball/PBA Governors' Cup,2023,18,wikipedia_raw,2023-03-17,2023-04-21
+Basketball/PBA Governors' Cup,2022,85,flashscore wikipedia_raw,2022-02-11,2022-04-22
+Basketball/PBA Governors' Cup,2023,101,flashscore wikipedia_raw,2023-01-22,2023-04-21
 Basketball/PBA Governors' Cup,2024,34,wikipedia_raw,2024-09-25,2024-11-08
 Basketball/PBA Governors' Cup,2026,24,wikipedia_raw,2026-08-04,2026-12-11
 Basketball/WNBA,2012,223,sdv_espn_wnba,2012-05-18,2012-10-21
@@ -470,19 +483,19 @@ Basketball/WNBA,2018,220,sdv_espn_wnba,2018-05-18,2018-09-12
 Basketball/WNBA,2019,220,sdv_espn_wnba,2019-05-24,2019-10-10
 Basketball/WNBA,2020,147,sdv_espn_wnba,2020-07-25,2020-10-06
 Basketball/WNBL,2011,6,flashscore,2011-12-16,2011-12-18
-Basketball/WNBL,2012,5,wikipedia_raw,2012-02-22,2012-03-11
+Basketball/WNBL,2012,52,flashscore wikipedia_raw,2012-01-06,2012-03-11
 Basketball/WNBL,2013,4,wikipedia_raw,2013-02-23,2013-03-10
 Basketball/WNBL,2014,4,wikipedia_raw,2014-02-22,2014-03-09
 Basketball/WNBL,2015,9,wikipedia_raw,2015-02-21,2015-12-31
 Basketball/WNBL,2016,9,wikipedia_raw,2016-01-02,2016-03-18
 Basketball/WNBL,2017,7,wikipedia_raw,2017-02-25,2017-03-17
 Basketball/WNBL,2018,7,wikipedia_raw,2018-01-03,2018-01-21
-Basketball/WNBL,2019,7,wikipedia_raw,2019-01-25,2019-02-16
-Basketball/WNBL,2020,63,vass_wnbl wikipedia_raw,2020-02-16,2020-12-20
+Basketball/WNBL,2019,64,flashscore wikipedia_raw,2019-01-25,2019-12-29
+Basketball/WNBL,2020,153,flashscore vass_wnbl wikipedia_raw,2020-01-03,2020-12-20
 Basketball/WNBL,2021,14,flashscore,2021-12-04,2021-12-31
-Basketball/WNBL,2022,6,wikipedia_raw,2022-03-24,2022-04-09
-Basketball/WNBL,2023,54,wikipedia_raw,2023-03-08,2023-12-31
-Basketball/WNBL,2024,93,wikipedia_raw,2024-01-03,2024-12-31
+Basketball/WNBL,2022,64,flashscore wikipedia_raw,2022-01-02,2022-04-09
+Basketball/WNBL,2023,101,flashscore wikipedia_raw,2023-03-08,2023-12-31
+Basketball/WNBL,2024,138,flashscore wikipedia_raw,2024-01-03,2024-12-31
 Basketball/WNBL,2025,80,wikipedia_raw,2025-01-02,2025-12-12
 Basketball/WNBL,2026,10,wikipedia_raw,2026-01-11,2026-03-01
 Basketball/Women's international friendly,2012,26,flashscore,2012-06-07,2012-07-20
@@ -530,10 +543,10 @@ Ice Hockey/AIHL Goodall Cup,2016,3,wikipedia_en,2016-08-27,2016-08-28
 Ice Hockey/AIHL Goodall Cup,2017,3,wikipedia_en,2017-09-02,2017-09-03
 Ice Hockey/AIHL Goodall Cup,2018,3,wikipedia_en,2018-09-01,2018-09-02
 Ice Hockey/AIHL Goodall Cup,2019,3,wikipedia_en,2019-08-31,2019-09-01
-Ice Hockey/AIHL Goodall Cup,2022,4,wikipedia_en,2022-09-02,2022-09-04
-Ice Hockey/AIHL Goodall Cup,2023,5,wikipedia_en,2023-08-19,2023-08-27
-Ice Hockey/AIHL Goodall Cup,2024,5,wikipedia_en,2024-08-23,2024-08-25
-Ice Hockey/AIHL Goodall Cup,2025,5,wikipedia_en,2025-08-29,2025-08-31
+Ice Hockey/AIHL Goodall Cup,2022,8,flashscore_results wikipedia_en,2022-09-02,2022-09-04
+Ice Hockey/AIHL Goodall Cup,2023,10,flashscore_results wikipedia_en,2023-08-19,2023-08-27
+Ice Hockey/AIHL Goodall Cup,2024,10,flashscore_results wikipedia_en,2024-08-23,2024-08-25
+Ice Hockey/AIHL Goodall Cup,2025,10,flashscore_results wikipedia_en,2025-08-29,2025-08-31
 Ice Hockey/AIHL Goodall Cup,2026,5,flashscore_results,2026-08-28,2026-08-30
 Ice Hockey/Czech Extraliga,2011,25,hokejcz_elh,2011-12-20,2011-12-30
 Ice Hockey/Czech Extraliga,2012,438,hokejcz_elh,2012-01-03,2012-12-30
@@ -569,12 +582,14 @@ Ice Hockey/Denmark Metal Ligaen,2016,264,flashscore_results,2016-01-04,2016-12-3
 Ice Hockey/Denmark Metal Ligaen,2017,310,flashscore_results,2017-01-03,2017-12-30
 Ice Hockey/Denmark Metal Ligaen,2018,282,flashscore_results,2018-01-02,2018-12-29
 Ice Hockey/Denmark Metal Ligaen,2019,233,flashscore_results,2019-01-04,2019-12-30
+Ice Hockey/Denmark Metal Ligaen,2020,80,flashscore_results,2020-01-03,2020-03-10
+Ice Hockey/Finland U20 SM-sarja,2011,11,urheilusuomi,2011-12-16,2011-12-18
 Ice Hockey/Finland U20 SM-sarja,2012,28,hockeyarchives,2012-03-02,2012-03-27
 Ice Hockey/Finland U20 SM-sarja,2013,294,hockeyarchives leijonat,2013-03-05,2013-12-22
 Ice Hockey/Finland U20 SM-sarja,2014,418,leijonat,2014-01-03,2014-12-17
 Ice Hockey/Finland U20 SM-sarja,2015,415,leijonat,2015-01-03,2015-12-13
 Ice Hockey/Finland U20 SM-sarja,2016,466,leijonat,2016-01-06,2016-12-10
-Ice Hockey/Finland U20 SM-sarja,2017,321,flashscore_results,2017-08-25,2017-12-16
+Ice Hockey/Finland U20 SM-sarja,2017,521,flashscore_results leijonat,2017-01-06,2017-12-16
 Ice Hockey/Finland U20 SM-sarja,2018,431,flashscore_results,2018-01-05,2018-12-16
 Ice Hockey/Finland U20 SM-sarja,2019,429,flashscore_results,2019-01-03,2019-12-14
 Ice Hockey/Finland U20 SM-sarja,2020,307,flashscore_results,2020-01-03,2020-11-29
@@ -585,10 +600,10 @@ Ice Hockey/Finland U20 SM-sarja,2024,459,flashscore_results,2024-01-04,2024-12-2
 Ice Hockey/Finland U20 SM-sarja,2025,434,flashscore_results,2025-01-03,2025-12-20
 Ice Hockey/Finland U20 SM-sarja,2026,419,flashscore_results,2026-01-03,2026-12-13
 Ice Hockey/HockeyAllsvenskan,2011,21,swehockey_stats,2011-12-16,2011-12-30
-Ice Hockey/HockeyAllsvenskan,2012,12,wikipedia_en,2012-03-04,2012-03-12
+Ice Hockey/HockeyAllsvenskan,2012,370,swehockey_stats wikipedia_en,2012-01-04,2012-12-29
 Ice Hockey/HockeyAllsvenskan,2013,363,swehockey_stats,2013-01-03,2013-12-29
 Ice Hockey/HockeyAllsvenskan,2014,409,swehockey_stats,2014-01-03,2014-12-30
-Ice Hockey/HockeyAllsvenskan,2015,4,wikipedia_en,2015-03-04,2015-03-10
+Ice Hockey/HockeyAllsvenskan,2015,117,swehockey_stats wikipedia_en,2015-01-03,2015-03-10
 Ice Hockey/HockeyAllsvenskan,2016,7,wikipedia_en,2016-03-01,2016-03-15
 Ice Hockey/HockeyAllsvenskan,2017,6,wikipedia_en,2017-03-05,2017-03-20
 Ice Hockey/HockeyAllsvenskan,2018,6,wikipedia_en,2018-03-09,2018-03-24
@@ -602,7 +617,7 @@ Ice Hockey/Jastar Hokei Ligasy,2025,356,jas_ligasy,2025-01-07,2025-12-26
 Ice Hockey/Jastar Hokei Ligasy,2026,317,jas_ligasy,2026-01-04,2026-12-15
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2011,18,shaiba,2011-12-17,2011-12-26
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2012,296,shaiba,2012-01-09,2012-12-28
-Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013,180,flashscore_results,2013-09-07,2013-12-28
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013,309,flashscore_results shaiba,2013-01-09,2013-12-28
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2014,307,flashscore_results,2014-01-08,2014-12-27
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2015,310,flashscore_results,2015-01-08,2015-12-29
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2016,303,flashscore_results,2016-01-07,2016-12-24
@@ -617,7 +632,7 @@ Ice Hockey/Kazakhstan Pro Hokei Ligasy,2024,249,flashscore_results,2024-01-06,20
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2025,275,flashscore_results,2025-01-05,2025-12-27
 Ice Hockey/Kazakhstan Pro Hokei Ligasy,2026,299,flashscore_results,2026-01-06,2026-12-12
 Ice Hockey/Latvia Premjerliga,2011,8,lhf,2011-12-17,2011-12-29
-Ice Hockey/Latvia Premjerliga,2012,69,flashscore_results,2012-09-08,2012-12-27
+Ice Hockey/Latvia Premjerliga,2012,144,flashscore_results lhf,2012-01-03,2012-12-27
 Ice Hockey/Latvia Premjerliga,2013,109,flashscore_results,2013-01-04,2013-12-21
 Ice Hockey/Latvia Premjerliga,2014,123,flashscore_results,2014-01-04,2014-12-23
 Ice Hockey/Latvia Premjerliga,2015,126,flashscore_results,2015-01-06,2015-12-30
@@ -656,7 +671,7 @@ Ice Hockey/NHL Preseason,2024,104,nhl_api_web,2024-09-21,2024-10-05
 Ice Hockey/NHL Preseason,2025,103,nhl_api_web,2025-09-20,2025-10-04
 Ice Hockey/NHL Preseason,2026,65,nhl_api_web,2026-09-19,2026-09-26
 Ice Hockey/SHL,2011,18,swehockey_stats,2011-12-20,2011-12-30
-Ice Hockey/SHL,2012,41,wikipedia_en,2012-03-10,2012-04-19
+Ice Hockey/SHL,2012,170,swehockey_stats wikipedia_en,2012-01-03,2012-04-19
 Ice Hockey/SHL,2013,34,wikipedia_en,2013-03-12,2013-04-18
 Ice Hockey/SHL,2014,43,wikipedia_en,2014-03-10,2014-04-21
 Ice Hockey/SHL,2015,45,wikipedia_en,2015-03-07,2015-04-23
@@ -771,6 +786,7 @@ Soccer/Argentina Liga Profesional,2022,1674,espn of_southamerica schochastics wf
 Soccer/Argentina Liga Profesional,2023,1675,espn of_southamerica schochastics wfr_fbref,2023-01-27,2023-12-17
 Soccer/Argentina Liga Profesional,2024,1676,espn of_southamerica schochastics wfr_fbref,2024-01-25,2024-12-17
 Soccer/Argentina Liga Profesional,2026,1020,espn open_matchday,2026-01-22,2026-12-12
+Soccer/Argentina Primera C Reserves,2026,42,sporty_c_res,2026-08-25,2026-11-19
 Soccer/Armenian Cup,2012,6,flashscore_results wikipedia_en,2012-03-17,2012-04-29
 Soccer/Armenian Cup,2013,1,wikipedia_en,2013-05-07,2013-05-07
 Soccer/Armenian Cup,2014,1,wikipedia_en,2014-05-07,2014-05-07
@@ -833,6 +849,7 @@ Soccer/Brasileirao Serie A,2015,1520,espn fdcouk_mirror schochastics wfr_fbref,2
 Soccer/Brasileirao Serie A,2016,1516,espn fdcouk_mirror schochastics wfr_fbref,2016-05-14,2016-12-11
 Soccer/Brasileirao Serie A,2017,1520,espn fdcouk_mirror schochastics wfr_fbref,2017-05-13,2017-12-03
 Soccer/Brasileirao Serie A,2018,1900,espn fdcouk_mirror of_southamerica schochastics wfr_fbref,2018-04-14,2018-12-02
+Soccer/Cambodia KCC Pre-Season Cup,2023,3,flashscore,2023-06-22,2023-07-02
 Soccer/Cambodia KCC Pre-Season Cup,2026,2,sppthmey,2026-08-27,2026-08-27
 Soccer/China FA Cup,2012,30,flashscore_results,2012-06-26,2012-11-18
 Soccer/China FA Cup,2013,42,flashscore_results,2013-04-24,2013-12-07
@@ -1226,7 +1243,9 @@ Soccer/Saudi Pro League,2026,477,espn open_matchday,2026-01-02,2026-12-15
 Soccer/Serie A,2011,100,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-21
 Soccer/Serie A,2012,1999,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-07,2012-12-22
 Soccer/Sikkim SFA A Division S-League,2012,2,sikkimnow_blog,2012-07-26,2012-08-02
-Soccer/Sikkim SFA A Division S-League,2018,2,nenow,2018-08-18,2018-08-24
+Soccer/Sikkim SFA A Division S-League,2014,1,goalie365_cc,2014-09-29,2014-09-29
+Soccer/Sikkim SFA A Division S-League,2017,28,goalie365_cc,2017-09-11,2017-09-25
+Soccer/Sikkim SFA A Division S-League,2018,30,goalie365_cc nenow,2018-07-21,2018-08-24
 Soccer/Sikkim SFA A Division S-League,2019,4,theawayend,2019-08-24,2019-09-11
 Soccer/Sikkim SFA A Division S-League,2023,2,indiatodayne sikkimexpress,2023-06-21,2023-07-23
 Soccer/Sikkim SFA A Division S-League,2024,2,sikkimexpress,2024-09-09,2024-09-09

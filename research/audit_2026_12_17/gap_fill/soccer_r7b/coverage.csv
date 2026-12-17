@@ -1,0 +1,4 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/Cambodia KCC Pre-Season Cup,2023,flashscore,3,2023-06-22,2023-07-02,FT_90:3
+Soccer/Sikkim SFA A Division S-League,2014,goalie365_cc,1,2014-09-29,2014-09-29,FT_90:1
+Soccer/Sikkim SFA A Division S-League,2017,goalie365_cc,28,2017-09-11,2017-09-25,FT_90:28

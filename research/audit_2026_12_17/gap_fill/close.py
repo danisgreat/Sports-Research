@@ -24,6 +24,8 @@ def main():
     reasons = {}
     def rank(p):  # later passes (_r2, _r3, ...) override earlier ones, whatever the folder's sport-group name
         m = re.search(r"_r(\d+)", p.parent.name)
+        if p.parent.name == "coordinator_extra":  # the coordinator's own overrides are read last
+            return (99, "")
         return (int(m.group(1)) if m else 1, p.parent.name)
 
     for p in sorted(HERE.glob("*/still_open.csv"), key=rank):

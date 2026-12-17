@@ -55,6 +55,20 @@ basketball_r6,two_named_sides,0,of 203
 basketball_r6,not_duplicate,0,of 203
 basketball_r6,source_rules_known,0,"of 203; held apart, source rules unreadable and accuracy not shown"
 basketball_r6,admitted,0,203 of 203 rows admitted
+basketball_r7,date_in_window,0,of 1052
+basketball_r7,scores_numeric,0,of 1052
+basketball_r7,known_scope,0,of 1052
+basketball_r7,two_named_sides,0,of 1052
+basketball_r7,not_duplicate,0,of 1052
+basketball_r7,source_rules_known,0,"of 1052; held apart, source rules unreadable and accuracy not shown"
+basketball_r7,admitted,0,1052 of 1052 rows admitted
+coordinator_extra,date_in_window,524,of 12454
+coordinator_extra,scores_numeric,0,of 12454
+coordinator_extra,known_scope,0,of 12454
+coordinator_extra,two_named_sides,0,of 12454
+coordinator_extra,not_duplicate,0,of 12454
+coordinator_extra,source_rules_known,0,"of 12454; held apart, source rules unreadable and accuracy not shown"
+coordinator_extra,admitted,524,11930 of 12454 rows admitted
 cricket,date_in_window,0,of 216
 cricket,scores_numeric,0,of 216
 cricket,known_scope,0,of 216
@@ -132,6 +146,13 @@ other_r6,two_named_sides,0,of 72
 other_r6,not_duplicate,0,of 72
 other_r6,source_rules_known,0,"of 72; held apart, source rules unreadable and accuracy not shown"
 other_r6,admitted,0,72 of 72 rows admitted
+other_r7,date_in_window,0,of 976
+other_r7,scores_numeric,0,of 976
+other_r7,known_scope,0,of 976
+other_r7,two_named_sides,0,of 976
+other_r7,not_duplicate,0,of 976
+other_r7,source_rules_known,0,"of 976; held apart, source rules unreadable and accuracy not shown"
+other_r7,admitted,0,976 of 976 rows admitted
 soccer_cups_intl,date_in_window,0,of 16515
 soccer_cups_intl,scores_numeric,0,of 16515
 soccer_cups_intl,known_scope,0,of 16515
@@ -188,6 +209,20 @@ soccer_r6,two_named_sides,0,of 2
 soccer_r6,not_duplicate,0,of 2
 soccer_r6,source_rules_known,0,"of 2; held apart, source rules unreadable and accuracy not shown"
 soccer_r6,admitted,0,2 of 2 rows admitted
+soccer_r7a,date_in_window,0,of 42
+soccer_r7a,scores_numeric,0,of 42
+soccer_r7a,known_scope,0,of 42
+soccer_r7a,two_named_sides,0,of 42
+soccer_r7a,not_duplicate,0,of 42
+soccer_r7a,source_rules_known,0,"of 42; held apart, source rules unreadable and accuracy not shown"
+soccer_r7a,admitted,0,42 of 42 rows admitted
+soccer_r7b,date_in_window,0,of 32
+soccer_r7b,scores_numeric,0,of 32
+soccer_r7b,known_scope,0,of 32
+soccer_r7b,two_named_sides,0,of 32
+soccer_r7b,not_duplicate,0,of 32
+soccer_r7b,source_rules_known,0,"of 32; held apart, source rules unreadable and accuracy not shown"
+soccer_r7b,admitted,0,32 of 32 rows admitted
 tennis,date_in_window,0,of 181980
 tennis,scores_numeric,0,of 181980
 tennis,known_scope,0,of 181980

@@ -11,40 +11,45 @@ scopes had at least one calendar year (2011 to 2026) with no dated match evidenc
 | | Competition-years |
 |---|---:|
 | Missing at the start | 2,019 |
-| Now have dated rows | 1,437 |
-| Nothing to fill: competition not played that year, or no game inside the window that year | 545 |
-| Still open, each with a reason | 37 |
+| Now have dated rows | 1,453 |
+| Nothing to fill: competition not played that year, or no game inside the window that year | 544 |
+| Still open, each with a reason | 22 |
 
-708,779 dated match rows were admitted across 141 scopes. Only one competition (the Cambodian KCC Pre-Season Cup) has
-no dated year at all. Rows are source records, one per source: where two sources cover a competition-year the same game
-appears once per source. Do not sum rows into a unique-game count. Many filled years are partial (play-offs only, a few
-press-reported games, or a source that starts or stops mid-season); each folder's NOTES.md and coverage.csv say which.
-Examples of thin years: El Salvador LMB 2017-18 and 2021-26 (one or two games each), Sikkim S-League, China NBL 2015-19,
-CPBL 2012-14 (Taiwan Series only, 0 of 240 regular-season games), Mexico Liga Premier 2013-16 (regular season partial).
+722,811 dated match rows were admitted across 142 scopes; every competition now has at least one dated year. Rows are source
+records, one per source: where two sources cover a competition-year the same game appears once per source. Do not sum rows
+into a unique-game count. Many filled years are partial (play-offs only, a few press-reported games, or a source that starts
+or stops mid-season); each folder's NOTES.md and coverage.csv say which. Thin examples: El Salvador LMB 2017-18 and 2021-26
+(one or two games each), China NBL 2015-19, Sikkim S-League 2012, 2014, 2019 and 2023-26, Mexico Liga Premier 2013-16
+(regular season partial), Argentina Primera C reserves 2026 (42 games), Algeria 2011 and 2020.
 
-What stays open (37):
+What stays open (22):
 
 | Competition | Open years | Why |
 |---|---|---|
-| Soccer: Argentina Primera C reserves | 15 | AFA publishes rules, not results; no reachable site lists dated reserve results. Held in 2024-26; 2022 not held; other years unknown |
-| Basketball: Finland I Divisioona A 2012-19 | 8 | The federation results service starts in 2021; old pages and other archives answer 403 or not at all |
-| Soccer: Sikkim S-League 2013-17 | 5 | Played (champions known); no dated results found |
-| Soccer: Cambodia KCC Pre-Season Cup 2022-25 | 4 | 2023 edition held 17 June-9 July; the one report site serves a bot challenge |
-| Basketball: Algeria 2011 and 2020, El Salvador 2019, women's friendlies 16-31 Dec 2011 | 4 | No dated source found |
-| Ice hockey: Finland U20 16-31 Dec 2011 | 1 | Season played; no dated results found |
+| Soccer: Argentina Primera C reserves 2011-2025 | 15 | AFA publishes rules, not results. Held in 2024 and 2025 (23 and 25 clubs) but no reachable site lists those results; for 2011-2023 it is not established that the tournament ran. 2022 was reopened after a closer reading of the AFA bulletin |
+| Soccer: Sikkim S-League 2013, 2015, 2016 | 3 | Seasons were played; no dated results found, even in Common Crawl captures |
+| Soccer: Cambodia KCC Pre-Season Cup 2022, 2024, 2025 | 3 | No dated match found (the 2025 pre-season games online belong to a different cup) |
+| Basketball: women's international friendlies, 16-31 Dec 2011 | 1 | No game found; absence cannot be proven |
 
-The Internet Archive (web.archive.org), the likeliest home for several of these, drops connections from this session at
-the network level; it was not tried another way.
+The Internet Archive was asked for at the owner's request (17 December 2026) and could not be used: web.archive.org resets
+connections from this session and refuses the agents' outside fetch tool too; the Portuguese archive's replay answered "busy";
+the Library of Congress and archive.ph answered bot challenges, which were left alone. Common Crawl's public index files did
+work and supplied the Sikkim 2017 season (labelled `archive`). Round 7 then searched the open web: CPBL 2012-14 complete
+(720 games, a long-running Taiwanese stats site, checked against standings and play-by-play), Finland I Divisioona A
+2012-19 complete (the federation's own statistics service), El Salvador LMB 2019 complete (federation results), Finnish
+U20 hockey December 2011.
 
 ## Sources and rules
 
 Original sources were asked first (Cricsheet, the MLB Stats API, npb.jp, the NHL web API, the EuroLeague API, liiga.fi,
 hokej.cz, stats.swehockey.se, RSSSF, Squiggle, AFL Tables, Rugby League Project). Wikipedia and Flashscore are labelled
 `secondary`. Datasets published by third parties on GitHub are labelled `workaround`. Admitted rows by type: workaround
-349,486, original 179,335, secondary 115,694, ESPN (admitted by the owner's decision below) 64,264. Each folder's
+349,486, original 181,466, secondary 127,538, archive 57, ESPN (admitted by the owner's decision below) 64,264. Each folder's
 `sources.csv` gives the provider, file, hash, retrieval time and licence label. No price, odds, spread or closing line is
 kept. Raw downloads and the normalised rows stay outside Git in `~/sports_private_data/audit_20261217/gap_fill`;
 [manifest.csv](gap_fill/manifest.csv) holds their hashes.
+
+`coordinator_extra` admits rows agents had set aside for years already filled (12,454) and reopens Argentina 2022.
 
 Passes: first-pass folders are named by sport group (GitHub-hosted datasets); `_r2` used original sources; `basketball_r3`
 read Wikipedia; `_r4` read Flashscore season results pages and the Swedish federation's statistics site; `_r5` and `_r6`
@@ -114,18 +119,18 @@ the following year. Margin error was lower than the competition-average referenc
 lower in eight (rugby union totals were worse on 871 games).
 
 The joint test asks whether both margin and total beat the previous year's rounded-down mean plus 0.5. Each forecast is
-combined with the previous year's out-of-sample residual pairs by Monte Carlo: 1,000,275,144 draws over 279,719 held-out
+combined with the previous year's out-of-sample residual pairs by Monte Carlo: 1,000,278,496 draws over 288,764 held-out
 games. Lower Brier is better.
 
 | Lane | Games | Fit | Previous-year rate |
 |---|---:|---:|---:|
 | American football | 8,494 | 0.1567 | 0.1808 |
-| Basketball | 48,574 | 0.1680 | 0.1912 |
-| Ice hockey | 22,999 | 0.1783 | 0.1928 |
+| Basketball | 57,319 | 0.1688 | 0.1923 |
+| Ice hockey | 23,062 | 0.1784 | 0.1929 |
 | Soccer | 65,617 | 0.1782 | 0.1882 |
-| Baseball | 28,181 | 0.1728 | 0.1758 |
+| Baseball | 28,418 | 0.1734 | 0.1766 |
 | Tennis | 105,133 | 0.1623 | 0.1628 |
-| Rugby union | 721 | 0.1812 | 0.1802 |
+| Rugby union | 721 | 0.1810 | 0.1802 |
 
 The exact value over all residual pairs is in the same file; the draws add sampling noise and no information, and were run
 because the owner asked for them. This is a historical diagnostic on synthetic thresholds with no prices and no issued
