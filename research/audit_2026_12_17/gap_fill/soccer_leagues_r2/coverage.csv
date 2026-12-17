@@ -1,0 +1,288 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/2. Bundesliga,2011,espn,9,2011-12-16,2011-12-19,FT_90=9
+Soccer/Algeria Ligue 1,2011,rsssf,16,2011-12-17,2011-12-24,FT_90=16
+Soccer/Algeria Ligue 1,2012,rsssf,239,2012-01-21,2012-12-22,FT_90=239
+Soccer/Algeria Ligue 1,2013,rsssf,239,2013-01-15,2013-12-28,FT_90=239
+Soccer/Algeria Ligue 1,2014,rsssf,239,2014-01-17,2014-12-31,FT_90=239
+Soccer/Algeria Ligue 1,2015,rsssf,241,2015-01-16,2015-12-26,FT_90=241
+Soccer/Algeria Ligue 1,2016,rsssf,239,2016-01-14,2016-12-27,FT_90=239
+Soccer/Algeria Ligue 1,2017,rsssf,240,2017-01-21,2017-12-16,FT_90=240
+Soccer/Algeria Ligue 1,2018,rsssf,239,2018-01-05,2018-11-29,FT_90=239
+Soccer/Algeria Ligue 1,2019,rsssf,231,2019-01-04,2019-12-21,FT_90=231
+Soccer/Algeria Ligue 1,2020,rsssf,123,2020-01-02,2020-12-31,FT_90=123
+Soccer/Algeria Ligue 1,2021,rsssf,406,2021-01-01,2021-12-29,FT_90=406
+Soccer/Algeria Ligue 1,2022,rsssf,338,2022-01-02,2022-12-28,FT_90=338
+Soccer/Algeria Ligue 1,2023,rsssf,202,2023-02-08,2023-12-29,FT_90=202
+Soccer/Algeria Ligue 1,2026,rsssf,132,2026-01-02,2026-06-06,FT_90=132
+Soccer/Allsvenskan,2012,espn,240,2012-03-31,2012-11-04,FT_90=240
+Soccer/Allsvenskan,2013,espn,232,2013-03-31,2013-10-28,FT_90=232
+Soccer/Allsvenskan,2014,espn,235,2014-03-31,2014-11-01,FT_90=235
+Soccer/Allsvenskan,2015,espn,232,2015-04-04,2015-10-26,FT_90=232
+Soccer/Allsvenskan,2016,espn,251,2016-04-02,2016-11-06,FT_90=251
+Soccer/Allsvenskan,2017,espn,240,2017-04-01,2017-11-05,FT_90=240
+Soccer/Allsvenskan,2018,espn,240,2018-04-01,2018-11-11,FT_90=240
+Soccer/Allsvenskan,2019,espn,240,2019-03-31,2019-11-02,FT_90=240
+Soccer/Allsvenskan,2020,espn,240,2020-06-14,2020-12-06,FT_90=240
+Soccer/Allsvenskan,2021,espn,240,2021-04-10,2021-12-04,FT_90=240
+Soccer/Allsvenskan,2022,espn,240,2022-04-02,2022-11-06,FT_90=240
+Soccer/Allsvenskan,2023,espn,240,2023-04-01,2023-11-12,FT_90=240
+Soccer/Allsvenskan,2024,espn,240,2024-03-30,2024-11-10,FT_90=240
+Soccer/Allsvenskan,2025,espn,240,2025-03-29,2025-11-09,FT_90=240
+Soccer/Allsvenskan,2026,espn,240,2026-04-04,2026-11-29,FT_90=240
+Soccer/Argentina Liga Profesional,2012,espn,378,2012-02-11,2012-12-09,FT_90=378
+Soccer/Argentina Liga Profesional,2013,espn,381,2013-02-03,2013-12-15,FT_90=381
+Soccer/Argentina Liga Profesional,2014,espn,381,2014-02-07,2014-12-14,FT_90=381
+Soccer/Argentina Liga Profesional,2015,espn,469,2015-01-29,2015-12-07,FT_90=469
+Soccer/Argentina Liga Profesional,2016,espn,452,2016-02-05,2016-12-20,FT_90=452
+Soccer/Argentina Liga Profesional,2017,espn,406,2017-03-10,2017-12-12,FT_90=406
+Soccer/Argentina Liga Profesional,2021,espn,352,2021-01-02,2021-12-13,FT_90=351;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Argentina Liga Profesional,2022,espn,378,2022-06-03,2022-10-25,FT_90=378
+Soccer/Argentina Liga Profesional,2023,espn,378,2023-01-27,2023-07-30,FT_90=378
+Soccer/Argentina Liga Profesional,2024,espn,378,2024-05-10,2024-12-17,FT_90=378
+Soccer/Argentina Liga Profesional,2026,espn,510,2026-01-22,2026-12-12,AET=5;FT_90=499;UNKNOWN_ET;PENS_SEPARATE=6
+Soccer/Belgium First Division A,2011,espn,16,2011-12-17,2011-12-27,FT_90=16
+Soccer/Belgium First Division A,2012,espn,296,2012-01-14,2012-12-27,FT_90=296
+Soccer/Belgium First Division A,2013,espn,270,2013-01-19,2013-12-27,FT_90=270
+Soccer/Belgium First Division A,2014,espn,293,2014-01-18,2014-12-27,FT_90=293
+Soccer/Belgium First Division A,2015,espn,299,2015-01-16,2015-12-27,FT_90=299
+Soccer/Belgium First Division A,2016,espn,294,2016-01-15,2016-12-27,FT_90=294
+Soccer/Belgium First Division A,2017,espn,332,2017-01-20,2017-12-27,FT_90=332
+Soccer/Belgium First Division A,2022,espn,304,2022-01-14,2022-12-27,FT_90=304
+Soccer/Belgium First Division A,2023,espn,328,2023-01-06,2023-12-27,FT_90=328
+Soccer/Belgium First Division A,2026,espn,279,2026-01-16,2026-12-13,FT_90=278;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Bhutan Premier League,2012,rsssf,7,2012-12-15,2012-12-30,FT_90=7
+Soccer/Bhutan Premier League,2013,rsssf,53,2013-01-05,2013-11-23,FT_90=53
+Soccer/Bhutan Premier League,2014,rsssf,30,2014-07-02,2014-09-07,FT_90=30
+Soccer/Bhutan Premier League,2015,rsssf,30,2015-07-05,2015-09-23,FT_90=30
+Soccer/Bhutan Premier League,2016,rsssf,24,2016-06-03,2016-08-11,FT_90=24
+Soccer/Bhutan Premier League,2017,rsssf,30,2017-07-15,2017-09-30,FT_90=30
+Soccer/Bhutan Premier League,2018,rsssf,30,2018-09-18,2018-11-04,FT_90=30
+Soccer/Bhutan Premier League,2019,rsssf,90,2019-06-22,2019-11-23,FT_90=90
+Soccer/Bhutan Premier League,2020,rsssf,56,2020-08-01,2020-11-20,FT_90=56
+Soccer/Bhutan Premier League,2021,rsssf,90,2021-05-22,2021-10-02,FT_90=90
+Soccer/Bhutan Premier League,2022,rsssf,84,2022-08-13,2022-12-29,FT_90=84
+Soccer/Bhutan Premier League,2023,rsssf,96,2023-01-01,2023-12-09,FT_90=96
+Soccer/Bhutan Premier League,2024,rsssf,90,2024-05-11,2024-10-20,FT_90=90
+Soccer/Bhutan Premier League,2025,rsssf,91,2025-04-19,2025-11-01,FT_90=91
+Soccer/Bhutan Premier League,2026,rsssf,90,2026-05-02,2026-10-08,FT_90=90
+Soccer/Brasileirao Serie A,2012,espn,380,2012-05-19,2012-12-02,FT_90=380
+Soccer/Brasileirao Serie A,2013,espn,380,2013-05-25,2013-12-08,FT_90=380
+Soccer/Brasileirao Serie A,2014,espn,380,2014-04-19,2014-12-07,FT_90=380
+Soccer/Brasileirao Serie A,2015,espn,380,2015-05-09,2015-12-06,FT_90=380
+Soccer/Brasileirao Serie A,2016,espn,379,2016-05-14,2016-12-11,FT_90=379
+Soccer/Brasileirao Serie A,2017,espn,380,2017-05-13,2017-12-03,FT_90=380
+Soccer/Brasileirao Serie A,2018,espn,380,2018-04-14,2018-12-02,FT_90=380
+Soccer/China League One,2014,rsssf,240,2014-03-15,2014-11-01,FT_90=240
+Soccer/China League One,2015,rsssf,240,2015-03-14,2015-11-01,FT_90=240
+Soccer/Chinese Super League,2012,rsssf,240,2012-03-10,2012-11-03,FT_90=240
+Soccer/Chinese Super League,2013,rsssf,240,2013-03-08,2013-11-03,FT_90=240
+Soccer/Chinese Super League,2014,rsssf,240,2014-03-07,2014-11-02,FT_90=240
+Soccer/Chinese Super League,2015,rsssf,240,2015-03-07,2015-10-31,FT_90=240
+Soccer/Chinese Super League,2016,espn,240,2016-03-04,2016-10-30,FT_90=240
+Soccer/Chinese Super League,2016,rsssf,240,2016-03-04,2016-10-30,FT_90=240
+Soccer/Chinese Super League,2017,espn,240,2017-03-03,2017-11-04,FT_90=240
+Soccer/Chinese Super League,2017,rsssf,240,2017-03-03,2017-11-04,FT_90=240
+Soccer/Chinese Super League,2018,espn,240,2018-03-02,2018-11-11,FT_90=240
+Soccer/Chinese Super League,2018,rsssf,240,2018-03-02,2018-11-11,FT_90=240
+Soccer/Chinese Super League,2021,espn,164,2021-04-20,2021-12-31,FT_90=164
+Soccer/Chinese Super League,2021,rsssf,164,2021-04-20,2021-12-31,FT_90=164
+Soccer/Chinese Super League,2022,espn,318,2022-01-01,2022-12-31,FT_90=318
+Soccer/Chinese Super League,2022,rsssf,309,2022-01-01,2022-12-31,FT_90=309
+Soccer/Chinese Super League,2023,espn,240,2023-04-15,2023-11-04,FT_90=240
+Soccer/Chinese Super League,2023,rsssf,240,2023-04-15,2023-11-04,FT_90=240
+Soccer/Chinese Super League,2024,espn,240,2024-03-01,2024-11-02,FT_90=240
+Soccer/Chinese Super League,2024,rsssf,240,2024-03-01,2024-11-02,FT_90=240
+Soccer/Chinese Super League,2026,espn,240,2026-03-06,2026-11-08,FT_90=240
+Soccer/Czech Chance Liga,2012,rsssf,240,2012-02-17,2012-11-26,FT_90=240
+Soccer/Czech Chance Liga,2013,rsssf,240,2013-02-22,2013-12-02,FT_90=240
+Soccer/Czech Chance Liga,2014,rsssf,241,2014-02-21,2014-11-30,FT_90=241
+Soccer/Czech Chance Liga,2015,rsssf,240,2015-02-20,2015-12-06,FT_90=240
+Soccer/Czech Chance Liga,2016,rsssf,238,2016-02-12,2016-12-04,FT_90=238
+Soccer/Czech Chance Liga,2017,rsssf,242,2017-02-18,2017-12-03,FT_90=242
+Soccer/Czech Chance Liga,2022,rsssf,252,2022-02-05,2022-11-13,FT_90=252
+Soccer/Czech Chance Liga,2023,rsssf,296,2023-01-28,2023-12-17,FT_90=296
+Soccer/Czech Chance Liga,2024,rsssf,281,2024-02-10,2024-12-15,FT_90=281
+Soccer/Czech Chance Liga,2025,rsssf,124,2025-02-01,2025-05-25,FT_90=124
+Soccer/Czech Chance Liga,2026,rsssf,6,2026-05-02,2026-05-23,AET=2;FT_90=4
+Soccer/Denmark Superliga,2012,espn,203,2012-03-03,2012-12-10,FT_90=203
+Soccer/Denmark Superliga,2013,espn,168,2013-03-01,2013-12-09,FT_90=168
+Soccer/Denmark Superliga,2014,espn,191,2014-02-21,2014-12-08,FT_90=191
+Soccer/Denmark Superliga,2015,espn,197,2015-02-20,2015-12-07,FT_90=197
+Soccer/Denmark Superliga,2016,espn,238,2016-02-26,2016-12-12,FT_90=238
+Soccer/Denmark Superliga,2017,espn,229,2017-02-17,2017-12-11,FT_90=229
+Soccer/Denmark Superliga,2018,espn,250,2018-02-09,2018-12-17,FT_90=250
+Soccer/Denmark Superliga,2019,espn,243,2019-02-08,2019-12-16,FT_90=243
+Soccer/Denmark Superliga,2020,espn,179,2020-02-14,2020-12-21,FT_90=179
+Soccer/Denmark Superliga,2021,espn,217,2021-02-02,2021-11-29,FT_90=216;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Denmark Superliga,2022,espn,193,2022-02-18,2022-11-13,FT_90=192;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Denmark Superliga,2023,espn,193,2023-02-17,2023-12-04,FT_90=193
+Soccer/Denmark Superliga,2024,espn,193,2024-02-16,2024-12-02,FT_90=193
+Soccer/Denmark Superliga,2025,espn,199,2025-02-14,2025-12-08,FT_90=199
+Soccer/Denmark Superliga,2026,espn,187,2026-02-08,2026-12-07,AET=1;FT_90=186
+Soccer/EFL Championship,2017,espn,571,2017-01-02,2017-12-30,FT_90=569;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/Eredivisie,2011,espn,9,2011-12-16,2011-12-18,FT_90=9
+Soccer/Eredivisie,2012,espn,321,2012-01-20,2012-12-23,FT_90=321
+Soccer/Eredivisie,2013,espn,312,2013-01-18,2013-12-22,FT_90=312
+Soccer/Eredivisie,2014,espn,303,2014-01-17,2014-12-21,FT_90=303
+Soccer/Eredivisie,2015,espn,312,2015-01-16,2015-12-20,FT_90=312
+Soccer/Eredivisie,2016,espn,310,2016-01-15,2016-12-18,AET=1;FT_90=309
+Soccer/Eredivisie,2017,espn,319,2017-01-13,2017-12-24,FT_90=318;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Guatemala Liga Nacional,2011,espn,2,2011-12-16,2011-12-18,FT_90=2
+Soccer/Guatemala Liga Nacional,2012,espn,221,2012-01-15,2012-12-18,FT_90=221
+Soccer/Guatemala Liga Nacional,2013,espn,273,2013-01-19,2013-12-15,FT_90=273
+Soccer/Guatemala Liga Nacional,2014,espn,266,2014-01-18,2014-12-20,FT_90=266
+Soccer/Guatemala Liga Nacional,2015,espn,268,2015-01-17,2015-12-17,FT_90=268
+Soccer/Guatemala Liga Nacional,2016,espn,277,2016-01-23,2016-12-18,FT_90=277
+Soccer/Guatemala Liga Nacional,2017,espn,281,2017-01-14,2017-12-17,FT_90=273;UNKNOWN_ET=8
+Soccer/Guatemala Liga Nacional,2018,espn,284,2018-01-13,2018-12-15,FT_90=284
+Soccer/Guatemala Liga Nacional,2019,espn,284,2019-01-12,2019-12-29,FT_90=284
+Soccer/Guatemala Liga Nacional,2020,espn,178,2020-01-18,2020-12-31,FT_90=178
+Soccer/Guatemala Liga Nacional,2021,espn,265,2021-01-03,2021-12-30,FT_90=265
+Soccer/Guatemala Liga Nacional,2022,espn,293,2022-01-03,2022-12-19,FT_90=293
+Soccer/Guatemala Liga Nacional,2023,espn,256,2023-01-21,2023-12-24,FT_90=254;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/Guatemala Liga Nacional,2024,espn,220,2024-01-20,2024-12-22,AET=2;FT_90=214;UNKNOWN_ET;PENS_SEPARATE=4
+Soccer/Guatemala Liga Nacional,2025,espn,270,2025-01-18,2025-12-28,FT_90=270
+Soccer/Guatemala Liga Nacional,2026,espn,286,2026-01-21,2026-12-14,FT_90=286
+Soccer/Indian Super League,2015,espn,61,2015-10-03,2015-12-20,FT_90=61
+Soccer/Indian Super League,2021,espn,117,2021-01-02,2021-12-30,FT_90=116;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Indian Super League,2022,espn,133,2022-01-02,2022-12-30,FT_90=132;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Indian Super League,2023,espn,122,2023-01-02,2023-12-29,AET=1;FT_90=118;UNKNOWN_ET;PENS_SEPARATE=3
+Soccer/Indian Super League,2024,espn,155,2024-01-31,2024-12-30,AET=1;FT_90=154
+Soccer/Indian Super League,2025,espn,79,2025-01-02,2025-04-12,AET=1;FT_90=78
+Soccer/Indian Super League,2026,espn,135,2026-02-14,2026-12-14,FT_90=135
+Soccer/K League 1,2013,rsssf,266,2013-03-02,2013-12-01,FT_90=266
+Soccer/K League 1,2014,rsssf,228,2014-03-08,2014-11-30,FT_90=228
+Soccer/K League 1,2015,rsssf,228,2015-03-07,2015-11-29,FT_90=228
+Soccer/K League 1,2016,rsssf,228,2016-03-12,2016-11-06,FT_90=228
+Soccer/K League 1,2017,rsssf,228,2017-03-04,2017-11-19,FT_90=228
+Soccer/K League 1,2018,rsssf,228,2018-03-01,2018-12-02,FT_90=228
+Soccer/K League 1,2019,rsssf,228,2019-03-01,2019-12-01,FT_90=228
+Soccer/K League 1,2020,rsssf,162,2020-05-08,2020-11-01,FT_90=162
+Soccer/K League 1,2021,rsssf,227,2021-02-27,2021-12-05,FT_90=227
+Soccer/K League 1,2022,rsssf,228,2022-02-19,2022-10-23,FT_90=228
+Soccer/K League 1,2023,rsssf,228,2023-02-25,2023-12-03,FT_90=228
+Soccer/K League 1,2024,rsssf,228,2024-03-01,2024-11-24,FT_90=228
+Soccer/K League 1,2025,wiki,228,2025-02-15,2025-11-30,FT_90=228
+Soccer/K League 1,2026,wiki,228,2026-02-28,2026-12-06,FT_90=228
+Soccer/Kazakhstan Premier League,2013,rsssf,191,2013-03-09,2013-11-02,FT_90=191
+Soccer/Kazakhstan Premier League,2014,rsssf,191,2014-03-15,2014-11-09,FT_90=191
+Soccer/Kazakhstan Premier League,2015,rsssf,191,2015-03-07,2015-11-08,FT_90=191
+Soccer/Kazakhstan Premier League,2016,rsssf,192,2016-03-12,2016-10-29,FT_90=192
+Soccer/Kazakhstan Premier League,2017,rsssf,198,2017-03-08,2017-11-05,FT_90=198
+Soccer/Kazakhstan Premier League,2018,rsssf,198,2018-03-11,2018-11-11,FT_90=198
+Soccer/Kazakhstan Premier League,2019,rsssf,198,2019-03-09,2019-11-10,FT_90=198
+Soccer/Kazakhstan Premier League,2020,rsssf,110,2020-03-07,2020-11-30,FT_90=110
+Soccer/Kazakhstan Premier League,2021,rsssf,182,2021-03-13,2021-10-30,FT_90=182
+Soccer/Kazakhstan Premier League,2022,rsssf,182,2022-03-05,2022-11-06,FT_90=182
+Soccer/Kazakhstan Premier League,2023,rsssf,182,2023-03-04,2023-10-29,FT_90=182
+Soccer/Kazakhstan Premier League,2024,rsssf,156,2024-03-01,2024-11-10,FT_90=156
+Soccer/Kazakhstan Premier League,2025,rsssf,182,2025-03-01,2025-10-26,FT_90=182
+Soccer/Kazakhstan Premier League,2026,rsssf,240,2026-03-07,2026-10-31,FT_90=240
+Soccer/La Liga,2011,espn,9,2011-12-17,2011-12-18,FT_90=9
+Soccer/Liga MX,2012,espn,334,2012-01-07,2012-12-03,FT_90=334
+Soccer/Liga MX,2013,espn,334,2013-01-05,2013-12-16,FT_90=333;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX,2014,espn,334,2014-01-04,2014-12-15,AET=1;FT_90=333
+Soccer/Liga MX,2015,espn,334,2015-01-10,2015-12-14,FT_90=333;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX,2016,espn,334,2016-01-09,2016-12-26,FT_90=333;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX,2017,espn,334,2017-01-07,2017-12-11,FT_90=334
+Soccer/Liga MX,2026,espn,334,2026-01-10,2026-12-14,FT_90=333;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX Femenil,2017,wiki,6,2017-11-04,2017-11-24,FT_90=6
+Soccer/Liga MX Femenil,2018,wiki,20,2018-04-15,2018-12-15,FT_90=19;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX Femenil,2019,wiki,28,2019-04-24,2019-12-07,FT_90=28
+Soccer/Liga MX Femenil,2020,wiki,14,2020-11-27,2020-12-14,FT_90=14
+Soccer/Liga MX Femenil,2021,wiki,28,2021-05-07,2021-12-20,FT_90=28
+Soccer/Liga MX Femenil,2022,wiki,28,2022-05-05,2022-11-14,FT_90=28
+Soccer/Liga MX Femenil,2023,wiki,28,2023-05-18,2023-11-27,FT_90=28
+Soccer/Liga MX Femenil,2024,wiki,28,2024-05-09,2024-11-25,FT_90=27;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Liga MX Femenil,2025,wiki,28,2025-04-23,2025-11-23,FT_90=28
+Soccer/Liga MX Femenil,2026,espn,138,2026-08-01,2026-12-15,FT_90=138
+Soccer/Liga MX Femenil,2026,wiki,14,2026-04-29,2026-05-17,FT_90=14
+Soccer/Ligue 1,2011,espn,20,2011-12-17,2011-12-21,FT_90=20
+Soccer/Ligue 1,2012,espn,380,2012-01-14,2012-12-23,FT_90=380
+Soccer/Ligue 1,2013,espn,379,2013-01-11,2013-12-22,FT_90=379
+Soccer/Lithuania I Lyga,2022,rsssf,240,2022-03-18,2022-11-12,FT_90=240
+Soccer/Lithuania I Lyga,2026,rsssf,240,2026-03-13,2026-11-07,FT_90=240
+Soccer/MLS,2012,espn,338,2012-03-10,2012-12-01,FT_90=338
+Soccer/MLS,2013,espn,338,2013-03-02,2013-12-07,AET=3;FT_90=334;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/MLS,2014,espn,338,2014-03-08,2014-12-07,AET=1;FT_90=337
+Soccer/MLS,2015,espn,357,2015-03-07,2015-12-06,AET=1;FT_90=354;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/MLS,2016,espn,357,2016-03-06,2016-12-11,AET=1;FT_90=354;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/MLS,2017,espn,391,2017-03-04,2017-12-09,AET=1;FT_90=389;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/MLS,2018,espn,408,2018-03-03,2018-12-09,FT_90=406;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/MLS,2019,espn,421,2019-03-02,2019-11-10,AET=3;FT_90=418
+Soccer/Mexico Liga Premier Serie A,2021,wiki,12,2021-12-01,2021-12-18,FT_90=12
+Soccer/Mexico Liga Premier Serie A,2022,wiki,34,2022-04-15,2022-11-13,FT_90=34
+Soccer/Mexico Liga Premier Serie A,2023,wiki,20,2023-03-24,2023-04-29,AET=2;FT_90=18
+Soccer/Mexico Liga Premier Serie A,2024,wiki,50,2024-05-01,2024-12-22,FT_90=48;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/Mexico Liga Premier Serie A,2025,wiki,22,2025-04-18,2025-05-11,FT_90=22
+Soccer/Mexico Liga Premier Serie A,2026,wiki,30,2026-04-15,2026-05-09,FT_90=29;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/NWSL,2013,espn,56,2013-04-14,2013-09-01,FT_90=56
+Soccer/NWSL,2014,espn,53,2014-04-13,2014-08-31,FT_90=53
+Soccer/NWSL,2015,espn,86,2015-04-11,2015-10-02,FT_90=86
+Soccer/NWSL,2016,espn,102,2016-04-16,2016-10-09,AET=2;FT_90=99;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/NWSL,2017,espn,122,2017-04-15,2017-10-14,FT_90=122
+Soccer/NWSL,2019,espn,111,2019-04-13,2019-10-27,AET=1;FT_90=110
+Soccer/NWSL,2021,espn,125,2021-05-15,2021-11-20,AET=2;FT_90=123
+Soccer/NWSL,2022,espn,137,2022-04-30,2022-10-30,AET=1;FT_90=136
+Soccer/NWSL,2023,espn,137,2023-03-25,2023-11-12,AET=1;FT_90=136
+Soccer/NWSL,2024,espn,189,2024-03-16,2024-11-24,AET=1;FT_90=187;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/NWSL,2025,espn,189,2025-03-15,2025-11-23,AET=2;FT_90=186;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/NWSL,2026,espn,247,2026-03-14,2026-11-22,AET=1;FT_90=246
+Soccer/Prva Liga Republike Srpske,2012,rsssf,91,2012-03-10,2012-05-26,FT_90=91
+Soccer/Saudi Pro League,2022,espn,86,2022-08-25,2022-12-31,FT_90=86
+Soccer/Saudi Pro League,2023,espn,324,2023-01-05,2023-12-30,FT_90=324
+Soccer/Saudi Pro League,2024,espn,253,2024-02-07,2024-12-07,FT_90=253
+Soccer/Saudi Pro League,2025,espn,288,2025-01-09,2025-12-31,FT_90=288
+Soccer/Saudi Pro League,2026,espn,342,2026-01-02,2026-12-15,FT_90=342
+Soccer/Serie A,2011,espn,20,2011-12-17,2011-12-21,FT_90=20
+Soccer/Serie A,2012,espn,400,2012-01-07,2012-12-22,FT_90=400
+Soccer/UAE Pro League,2012,rsssf,91,2012-09-23,2012-12-16,FT_90=91
+Soccer/UAE Pro League,2013,rsssf,174,2013-01-26,2013-12-27,FT_90=174
+Soccer/UAE Pro League,2014,rsssf,187,2014-01-02,2014-12-22,FT_90=186;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/UAE Pro League,2015,rsssf,182,2015-02-04,2015-12-30,FT_90=182
+Soccer/UAE Pro League,2016,rsssf,181,2016-01-04,2016-12-31,FT_90=181
+Soccer/UAE Pro League,2017,rsssf,158,2017-01-10,2017-12-08,FT_90=158
+Soccer/UAE Pro League,2018,rsssf,157,2018-01-08,2018-12-14,FT_90=157
+Soccer/UAE Pro League,2019,rsssf,169,2019-02-04,2019-12-28,FT_90=169
+Soccer/UAE Pro League,2020,rsssf,136,2020-01-01,2020-12-31,FT_90=136
+Soccer/UAE Pro League,2021,rsssf,184,2021-01-01,2021-12-31,FT_90=184
+Soccer/UAE Pro League,2022,rsssf,182,2022-01-08,2022-12-25,FT_90=182
+Soccer/UAE Pro League,2023,rsssf,181,2023-01-22,2023-12-24,FT_90=181
+Soccer/UAE Pro League,2024,rsssf,166,2024-02-16,2024-12-17,FT_90=166
+Soccer/UAE Pro League,2025,rsssf,113,2025-01-05,2025-05-25,FT_90=113
+Soccer/Uganda Premier League,2012,rsssf,92,2012-09-25,2012-12-28,FT_90=92
+Soccer/Uganda Premier League,2013,rsssf,267,2013-01-01,2013-12-06,FT_90=267
+Soccer/Uganda Premier League,2014,rsssf,240,2014-02-07,2014-12-27,FT_90=240
+Soccer/Uganda Premier League,2015,rsssf,237,2015-02-17,2015-12-29,FT_90=237
+Soccer/Uganda Premier League,2016,rsssf,239,2016-02-23,2016-12-10,FT_90=239
+Soccer/Uganda Premier League,2017,rsssf,238,2017-02-07,2017-12-23,FT_90=238
+Soccer/Uganda Premier League,2018,rsssf,221,2018-02-10,2018-12-30,FT_90=220;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Uganda Premier League,2019,rsssf,255,2019-01-03,2019-12-03,FT_90=255
+Soccer/Uganda Premier League,2020,rsssf,116,2020-01-07,2020-12-20,FT_90=116
+Soccer/Uganda Premier League,2021,rsssf,277,2021-02-06,2021-12-29,FT_90=277
+Soccer/Uganda Premier League,2022,rsssf,244,2022-01-04,2022-12-21,FT_90=244
+Soccer/Uganda Premier League,2023,rsssf,210,2023-02-09,2023-12-30,FT_90=210
+Soccer/Uganda Premier League,2024,rsssf,225,2024-01-02,2024-12-30,FT_90=225
+Soccer/Uganda Premier League,2025,rsssf,222,2025-01-02,2025-12-18,FT_90=221;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Uganda Premier League,2026,rsssf,236,2026-01-06,2026-11-12,FT_90=236
+Soccer/Uzbekistan Pro Liga,2022,wiki,110,2022-03-05,2022-11-21,FT_90=110
+Soccer/Uzbekistan Pro Liga,2023,wiki,110,2023-03-15,2023-10-25,FT_90=110
+Soccer/Uzbekistan Pro Liga,2024,wiki,112,2024-03-12,2024-11-28,FT_90=112
+Soccer/Uzbekistan Pro Liga,2025,wiki,60,2025-04-03,2025-11-09,FT_90=60
+Soccer/Uzbekistan Pro Liga,2026,wiki,180,2026-04-05,2026-12-11,FT_90=180
+Soccer/Venezuela Primera Division,2011,espn,9,2011-12-17,2011-12-18,FT_90=9
+Soccer/Venezuela Primera Division,2012,espn,306,2012-01-14,2012-12-09,FT_90=306
+Soccer/Venezuela Primera Division,2013,espn,307,2013-01-19,2013-12-15,FT_90=307
+Soccer/Venezuela Primera Division,2014,espn,319,2014-01-11,2014-12-14,FT_90=318;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Venezuela Primera Division,2015,espn,371,2015-01-10,2015-12-13,FT_90=370;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Venezuela Primera Division,2016,espn,410,2016-01-29,2016-12-11,FT_90=410
+Soccer/Venezuela Primera Division,2017,espn,336,2017-01-28,2017-12-17,FT_90=334;UNKNOWN_ET;PENS_SEPARATE=2
+Soccer/Venezuela Primera Division,2018,espn,336,2018-01-27,2018-12-05,FT_90=336
+Soccer/Venezuela Primera Division,2019,espn,391,2019-01-26,2019-12-15,FT_90=388;UNKNOWN_ET;PENS_SEPARATE=3
+Soccer/Venezuela Primera Division,2020,espn,184,2020-01-30,2020-12-15,FT_90=184
+Soccer/Venezuela Primera Division,2021,espn,303,2021-04-11,2021-12-11,FT_90=302;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Venezuela Primera Division,2022,espn,277,2022-02-24,2022-10-30,FT_90=276;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Venezuela Primera Division,2023,espn,219,2023-02-03,2023-11-25,FT_90=218;UNKNOWN_ET;PENS_SEPARATE=1
+Soccer/Venezuela Primera Division,2024,espn,232,2024-02-02,2024-11-24,FT_90=232
+Soccer/Venezuela Primera Division,2025,espn,233,2025-01-24,2025-12-06,FT_90=233
+Soccer/Venezuela Primera Division,2026,espn,233,2026-01-29,2026-12-12,FT_90=233

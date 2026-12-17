@@ -1,0 +1,21 @@
+scope,years,reason
+American Football/CFL,2011,"OUT_OF_WINDOW: the 2011 season ended 27 Nov 2011, before the window opens on 16 Dec 2011"
+American Football/CFL,2012,NO_GITHUB_HOSTED_SOURCE: no dated 2012 CFL results file found on GitHub (searched repositories and code)
+American Football/CFL,2020,COMPETITION_NOT_HELD: 2020 CFL season cancelled
+American Football/MEAC/SWAC Challenge,2011,"OUT_OF_WINDOW: played 4 Sep 2011 (row exists in espn_cfb_sched), before the window opens"
+American Football/MEAC/SWAC Challenge,2012 2013 2014 2015 2016 2018 2023,SOURCE_NOT_LABELLED: neither college schedule table carries a MEAC/SWAC Challenge note for this year; the game was not picked out by guessing teams or dates
+American Football/MEAC/SWAC Challenge,2020,"COMPETITION_NOT_HELD: 2020 game cancelled (from memory, not from a source file); no labelled row in either schedule table"
+American Football/NCAA FCS,2011,"SOURCE_GAP: espn_cfb_sched has no FCS playoff rows for the 2011 season (semi-finals 16-17 Dec 2011), the only FCS games inside the window that year"
+American Football/NFL Preseason,2011,"OUT_OF_WINDOW: 2011 preseason was played in Aug-Sep 2011, before the window opens"
+American Football/NFL Preseason,2013,SOURCE_HAS_NO_SCORES: ngs_sched lists the 65 preseason games of 2013 but both score fields are empty
+American Football/NFL Preseason,2020,COMPETITION_NOT_HELD: no 2020 preseason (ngs_sched has no PRE rows for 2020)
+Baseball/CPBL,2011,OUT_OF_WINDOW: 2011 season ended in Oct 2011; and no dated game file found anyway
+Baseball/CPBL,2012 2013 2014 2015 2016 2017 2018 2019 2020,"NO_GITHUB_HOSTED_SOURCE: only season totals (ldkrsi/cpbl-opendata standings and player lines) found for these years, no dated game results"
+Baseball/KBO,2011,"OUT_OF_WINDOW: 2011 season ended in Oct 2011, before the window opens"
+Baseball/MLB,2011,OUT_OF_WINDOW: no MLB game is played between 16 and 31 Dec 2011
+Baseball/Mexico LMB,2011,"OUT_OF_WINDOW: 2011 season ended in Aug 2011, before the window opens"
+Baseball/Mexico LMB,2020,COMPETITION_NOT_HELD: 2020 season cancelled; armstjc_milb has no 2020 Triple-A schedule file
+Baseball/Mexico LMB,2022 2023 2024,NO_GITHUB_HOSTED_SOURCE: the Triple-A schedule release stops carrying the Mexican League after 2019; no other dated LMB results file for this year found on GitHub
+Baseball/NPB,2011,"OUT_OF_WINDOW: 2011 season ended in Nov 2011, before the window opens"
+Baseball/Triple-A Pacific Coast League,2011,"OUT_OF_WINDOW: 2011 season ended in Sep 2011, before the window opens"
+Baseball/Triple-A Pacific Coast League,2020,COMPETITION_NOT_HELD: 2020 minor league season cancelled; no 2020 file in the source release

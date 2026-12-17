@@ -1,0 +1,860 @@
+scope,year,rows,sources,first,last
+American Football/CFL,2013,75,daattali_cfl,2013-06-27,2013-11-24
+American Football/CFL,2014,85,daattali_cfl,2014-06-26,2014-11-30
+American Football/CFL,2015,17,daattali_cfl,2015-06-25,2015-07-26
+American Football/CFL,2016,81,cq_cfl,2016-06-23,2016-11-05
+American Football/CFL,2017,81,cq_cfl,2017-06-22,2017-11-05
+American Football/CFL,2018,81,cq_cfl,2018-06-15,2018-11-04
+American Football/CFL,2019,81,cq_cfl,2019-06-13,2019-11-03
+American Football/MEAC/SWAC Challenge,2017,1,espn_cfb_sched,2017-09-03,2017-09-03
+American Football/MEAC/SWAC Challenge,2019,1,espn_cfb_sched,2019-09-01,2019-09-01
+American Football/MEAC/SWAC Challenge,2021,1,espn_cfb_sched,2021-08-28,2021-08-28
+American Football/MEAC/SWAC Challenge,2022,1,espn_cfb_sched,2022-08-27,2022-08-27
+American Football/MEAC/SWAC Challenge,2024,1,espn_cfb_sched,2024-08-24,2024-08-24
+American Football/MEAC/SWAC Challenge,2025,1,espn_cfb_sched,2025-08-23,2025-08-23
+American Football/MEAC/SWAC Challenge,2026,1,espn_cfb_sched,2026-08-29,2026-08-29
+American Football/NCAA FBS,2011,23,espn_cfb_sched,2011-12-17,2011-12-31
+American Football/NCAA FBS,2012,840,espn_cfb_sched,2012-01-02,2012-12-31
+American Football/NCAA FBS,2013,848,espn_cfb_sched,2013-01-01,2013-12-31
+American Football/NCAA FBS,2014,868,espn_cfb_sched,2014-01-01,2014-12-31
+American Football/NCAA FBS,2015,872,espn_cfb_sched,2015-01-01,2015-12-31
+American Football/NCAA FBS,2016,878,espn_cfb_sched,2016-01-01,2016-12-31
+American Football/NCAA FBS,2017,873,espn_cfb_sched,2017-01-02,2017-12-30
+American Football/NCAA FBS,2018,884,espn_cfb_sched,2018-01-01,2018-12-31
+American Football/NCAA FBS,2019,884,espn_cfb_sched,2019-01-01,2019-12-31
+American Football/NCAA FBS,2020,569,espn_cfb_sched,2020-01-01,2020-12-31
+American Football/NCAA FCS,2012,539,espn_cfb_sched,2012-08-30,2012-12-01
+American Football/NCAA FCS,2013,685,espn_cfb_sched,2013-08-29,2013-12-21
+American Football/NCAA FCS,2014,716,espn_cfb_sched,2014-01-04,2014-12-20
+American Football/NCAA FCS,2015,666,espn_cfb_sched,2015-01-10,2015-12-19
+American Football/NCAA FCS,2016,674,espn_cfb_sched,2016-01-09,2016-12-17
+American Football/NCAA FCS,2017,675,espn_cfb_sched,2017-01-07,2017-12-16
+American Football/NCAA FCS,2018,670,espn_cfb_sched,2018-01-06,2018-12-15
+American Football/NCAA FCS,2019,733,espn_cfb_sched,2019-01-05,2019-12-21
+American Football/NCAA FCS,2020,22,espn_cfb_sched,2020-01-11,2020-11-21
+American Football/NFL Preseason,2012,65,ngs_sched,2012-08-05,2012-08-30
+American Football/NFL Preseason,2014,64,ngs_sched,2014-08-07,2014-08-28
+American Football/NFL Preseason,2015,65,ngs_sched,2015-08-09,2015-09-03
+American Football/NFL Preseason,2016,64,ngs_sched,2016-08-11,2016-09-01
+American Football/NFL Preseason,2017,63,ngs_sched,2017-08-09,2017-08-31
+American Football/NFL Preseason,2018,64,ngs_sched,2018-08-09,2018-08-30
+American Football/NFL Preseason,2019,64,ngs_sched,2019-08-08,2019-08-29
+American Football/NFL Preseason,2021,48,ngs_sched,2021-08-05,2021-08-29
+American Football/NFL Preseason,2022,49,ngs_sched,2022-08-04,2022-08-28
+American Football/NFL Preseason,2023,49,ngs_sched,2023-08-03,2023-08-27
+American Football/NFL Preseason,2024,49,ngs_sched,2024-08-01,2024-08-25
+Baseball/CPBL,2026,370,derek_cpbl lokcyi_cpbl,2026-03-28,2026-10-26
+Baseball/KBO,2012,532,dentearl_kbo,2012-04-07,2012-10-06
+Baseball/KBO,2013,576,dentearl_kbo,2013-03-30,2013-10-05
+Baseball/KBO,2014,576,dentearl_kbo,2014-03-29,2014-10-17
+Baseball/KBO,2015,720,dentearl_kbo,2015-03-28,2015-10-06
+Baseball/KBO,2016,720,dentearl_kbo,2016-04-01,2016-10-09
+Baseball/KBO,2017,720,dentearl_kbo,2017-03-31,2017-10-03
+Baseball/KBO,2018,720,dentearl_kbo,2018-03-24,2018-10-14
+Baseball/KBO,2019,720,dentearl_kbo,2019-03-23,2019-10-01
+Baseball/KBO,2020,720,dentearl_kbo,2020-05-05,2020-10-31
+Baseball/Mexico LMB,2012,930,armstjc_milb,2012-03-16,2012-08-29
+Baseball/Mexico LMB,2013,919,armstjc_milb,2013-03-22,2013-08-29
+Baseball/Mexico LMB,2014,924,armstjc_milb,2014-04-03,2014-09-11
+Baseball/Mexico LMB,2015,942,armstjc_milb,2015-04-03,2015-09-14
+Baseball/Mexico LMB,2016,932,armstjc_milb,2016-04-01,2016-09-14
+Baseball/Mexico LMB,2017,857,armstjc_milb,2017-04-06,2017-09-10
+Baseball/Mexico LMB,2018,966,armstjc_milb,2018-03-22,2018-09-18
+Baseball/Mexico LMB,2019,989,armstjc_milb,2019-04-04,2019-10-02
+Baseball/Mexico LMB,2025,987,pickgold_lmb,2025-04-17,2025-09-14
+Baseball/Mexico LMB,2026,997,pickgold_lmb,2026-04-16,2026-09-15
+Baseball/NPB,2012,864,dentearl_npb,2012-03-30,2012-10-09
+Baseball/NPB,2013,864,dentearl_npb,2013-03-29,2013-10-13
+Baseball/NPB,2014,864,dentearl_npb,2014-03-28,2014-10-07
+Baseball/NPB,2015,858,dentearl_npb,2015-03-27,2015-10-07
+Baseball/NPB,2016,858,dentearl_npb,2016-03-25,2016-10-05
+Baseball/NPB,2017,858,dentearl_npb,2017-03-31,2017-10-10
+Baseball/NPB,2018,858,dentearl_npb,2018-03-30,2018-10-13
+Baseball/NPB,2019,858,dentearl_npb,2019-03-29,2019-09-30
+Baseball/NPB,2020,720,dentearl_npb,2020-06-19,2020-11-14
+Baseball/Triple-A Pacific Coast League,2012,1166,armstjc_milb,2012-04-05,2012-09-15
+Baseball/Triple-A Pacific Coast League,2013,1172,armstjc_milb,2013-04-04,2013-09-14
+Baseball/Triple-A Pacific Coast League,2014,1170,armstjc_milb,2014-04-03,2014-09-14
+Baseball/Triple-A Pacific Coast League,2015,1171,armstjc_milb,2015-04-09,2015-09-20
+Baseball/Triple-A Pacific Coast League,2016,1154,armstjc_milb,2016-04-07,2016-09-17
+Baseball/Triple-A Pacific Coast League,2017,1144,armstjc_milb,2017-04-06,2017-09-17
+Baseball/Triple-A Pacific Coast League,2018,1137,armstjc_milb,2018-04-05,2018-09-15
+Baseball/Triple-A Pacific Coast League,2019,1138,armstjc_milb,2019-04-04,2019-09-13
+Baseball/Triple-A Pacific Coast League,2021,649,armstjc_milb,2021-05-06,2021-10-03
+Baseball/Triple-A Pacific Coast League,2022,750,armstjc_milb,2022-04-05,2022-09-30
+Baseball/Triple-A Pacific Coast League,2023,751,armstjc_milb,2023-03-31,2023-09-27
+Baseball/Triple-A Pacific Coast League,2024,753,armstjc_milb,2024-03-29,2024-09-25
+Baseball/Triple-A Pacific Coast League,2025,775,armstjc_milb,2025-03-28,2025-09-24
+Baseball/Triple-A Pacific Coast League,2026,775,armstjc_milb,2026-03-27,2026-09-24
+Basketball/EuroLeague,2011,12,euroleaguer_results,2011-12-21,2011-12-22
+Basketball/EuroLeague,2012,196,euroleaguer_results,2012-01-18,2012-12-28
+Basketball/EuroLeague,2013,245,euroleaguer_results,2013-01-03,2013-12-20
+Basketball/EuroLeague,2014,255,euroleaguer_results,2014-01-02,2014-12-30
+Basketball/EuroLeague,2015,257,euroleaguer_results,2015-01-02,2015-12-30
+Basketball/EuroLeague,2016,242,euroleaguer_results,2016-01-07,2016-12-30
+Basketball/EuroLeague,2017,259,euroleaguer_results,2017-01-05,2017-12-29
+Basketball/EuroLeague,2018,260,euroleaguer_results,2018-01-04,2018-12-28
+Basketball/EuroLeague,2019,284,euroleaguer_results,2019-01-03,2019-12-27
+Basketball/EuroLeague Women,2026,40,francaises_europe,2026-10-14,2026-12-02
+Basketball/EuroLeague Women Qualifiers,2026,6,francaises_europe,2026-09-23,2026-09-30
+Basketball/FIBA Women's World Cup,2026,36,wwc2026_viewer,2026-09-04,2026-09-13
+Basketball/Israel Super League,2016,72,plusminus_il,2016-10-08,2016-12-29
+Basketball/Israel Super League,2017,206,plusminus_il,2017-01-07,2017-12-18
+Basketball/Israel Super League,2018,223,plusminus_il,2018-01-02,2018-12-27
+Basketball/Israel Super League,2019,221,plusminus_il,2019-01-02,2019-12-30
+Basketball/Israel Super League,2020,170,plusminus_il,2020-01-01,2020-12-31
+Basketball/Israel Super League,2021,219,plusminus_il,2021-01-03,2021-12-30
+Basketball/Israel Super League,2022,181,plusminus_il,2022-01-01,2022-12-31
+Basketball/Israel Super League,2023,155,plusminus_il,2023-01-01,2023-12-31
+Basketball/Israel Super League,2024,257,plusminus_il,2024-01-01,2024-12-30
+Basketball/Israel Super League,2025,213,plusminus_il,2025-01-01,2025-12-31
+Basketball/Israel Super League,2026,135,plusminus_il,2026-01-03,2026-06-23
+Basketball/Lithuania LKL,2026,60,krepsinis_lkl,2026-09-17,2026-12-06
+Basketball/NBA Cup,2023,67,sdv_espn_nba,2023-11-03,2023-12-09
+Basketball/NBA Cup,2024,67,sdv_espn_nba,2024-11-12,2024-12-17
+Basketball/NBA Cup,2025,67,sdv_espn_nba,2025-10-31,2025-12-16
+Basketball/NBA Cup,2026,67,sdv_espn_nba,2026-10-30,2026-12-11
+Basketball/NBL,2011,13,nblr_results,2011-12-16,2011-12-31
+Basketball/NBL,2012,126,nblr_results,2012-01-06,2012-12-31
+Basketball/NBL,2013,117,nblr_results,2013-01-04,2013-12-31
+Basketball/NBL,2014,136,nblr_results,2014-01-03,2014-12-31
+Basketball/NBL,2015,124,nblr_results,2015-01-02,2015-12-31
+Basketball/NBL,2016,118,nblr_results,2016-01-02,2016-12-31
+Basketball/NBL,2017,117,nblr_results,2017-01-01,2017-12-31
+Basketball/NBL,2018,116,nblr_results,2018-01-04,2018-12-31
+Basketball/NBL,2019,137,nblr_results,2019-01-03,2019-12-31
+Basketball/NBL,2020,52,nblr_results,2020-01-01,2020-03-15
+Basketball/NCAA Division I Men,2011,683,sdv_espn_mbb,2011-12-16,2011-12-31
+Basketball/NCAA Division I Men,2012,5640,sdv_espn_mbb,2012-01-01,2012-12-31
+Basketball/NCAA Division I Men,2013,5897,sdv_espn_mbb,2013-01-01,2013-12-31
+Basketball/NCAA Division I Men,2014,5920,sdv_espn_mbb,2014-01-01,2014-12-31
+Basketball/NCAA Division I Men,2015,5891,sdv_espn_mbb,2015-01-01,2015-12-31
+Basketball/NCAA Division I Men,2016,6100,sdv_espn_mbb,2016-01-01,2016-12-31
+Basketball/NCAA Division I Men,2017,6017,sdv_espn_mbb,2017-01-01,2017-12-31
+Basketball/NCAA Division I Men,2018,5843,sdv_espn_mbb,2018-01-01,2018-12-31
+Basketball/NCAA Division I Men,2019,6030,sdv_espn_mbb,2019-01-01,2019-12-31
+Basketball/WNBA,2012,223,sdv_espn_wnba,2012-05-18,2012-10-21
+Basketball/WNBA,2013,221,sdv_espn_wnba,2013-05-24,2013-10-10
+Basketball/WNBA,2014,222,sdv_espn_wnba,2014-05-16,2014-09-12
+Basketball/WNBA,2015,225,sdv_espn_wnba,2015-06-05,2015-10-14
+Basketball/WNBA,2016,220,sdv_espn_wnba,2016-05-14,2016-10-20
+Basketball/WNBA,2017,219,sdv_espn_wnba,2017-05-13,2017-10-04
+Basketball/WNBA,2018,220,sdv_espn_wnba,2018-05-18,2018-09-12
+Basketball/WNBA,2019,220,sdv_espn_wnba,2019-05-24,2019-10-10
+Basketball/WNBA,2020,147,sdv_espn_wnba,2020-07-25,2020-10-06
+Basketball/WNBL,2020,52,vass_wnbl,2020-11-11,2020-12-13
+Cricket/Namibia T20I Tri-Series,2024,24,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2024-09-29,2024-10-05
+Cricket/ODI Tri-Series,2012,60,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2012-02-05,2012-03-08
+Cricket/ODI Tri-Series,2013,28,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2013-06-28,2013-07-11
+Cricket/ODI Tri-Series,2014,28,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2014-08-25,2014-09-06
+Cricket/ODI Tri-Series,2015,32,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2015-01-08,2015-02-01
+Cricket/ODI Tri-Series,2016,60,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2016-06-03,2016-11-27
+Cricket/ODI Tri-Series,2017,32,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2017-01-22,2017-05-24
+Cricket/ODI Tri-Series,2018,52,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2018-01-11,2018-01-27
+Cricket/ODI Tri-Series,2019,24,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2019-05-05,2019-05-17
+Cricket/ODI Tri-Series,2025,16,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2025-02-08,2025-02-14
+Cricket/Women's T20 Asia Cup,2012,26,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2012-10-24,2012-10-31
+Cricket/Women's T20 Asia Cup,2016,19,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2016-11-26,2016-12-04
+Cricket/Women's T20 Asia Cup,2018,61,cricsheet_mirror_saravanan_2025_08 cricsheet_mirror_yash006_2026_02 cricsheet_org_all_json_2026_12_16 wikipedia_en_cricket_pages_2026_12_17,2018-06-03,2018-06-10
+Ice Hockey/AHL,2012,67,wikipedia_en,2012-04-19,2012-06-09
+Ice Hockey/AHL,2013,72,wikipedia_en,2013-04-26,2013-06-18
+Ice Hockey/AHL,2014,73,wikipedia_en,2014-04-23,2014-06-17
+Ice Hockey/AHL,2015,71,wikipedia_en,2015-04-22,2015-06-13
+Ice Hockey/AHL,2016,67,wikipedia_en,2016-04-20,2016-06-11
+Ice Hockey/AHL,2017,76,wikipedia_en,2017-04-20,2017-06-13
+Ice Hockey/AHL,2018,66,wikipedia_en,2018-04-19,2018-06-14
+Ice Hockey/AHL,2019,71,wikipedia_en,2019-04-17,2019-06-08
+Ice Hockey/AHL,2021,11,wikipedia_en,2021-05-18,2021-05-29
+Ice Hockey/AIHL Goodall Cup,2012,3,wikipedia_en,2012-09-01,2012-09-02
+Ice Hockey/AIHL Goodall Cup,2013,3,wikipedia_en,2013-09-07,2013-09-08
+Ice Hockey/AIHL Goodall Cup,2014,3,wikipedia_en,2014-08-30,2014-08-31
+Ice Hockey/AIHL Goodall Cup,2015,3,wikipedia_en,2015-08-29,2015-08-30
+Ice Hockey/AIHL Goodall Cup,2016,3,wikipedia_en,2016-08-27,2016-08-28
+Ice Hockey/AIHL Goodall Cup,2017,3,wikipedia_en,2017-09-02,2017-09-03
+Ice Hockey/AIHL Goodall Cup,2018,3,wikipedia_en,2018-09-01,2018-09-02
+Ice Hockey/AIHL Goodall Cup,2019,3,wikipedia_en,2019-08-31,2019-09-01
+Ice Hockey/AIHL Goodall Cup,2022,4,wikipedia_en,2022-09-02,2022-09-04
+Ice Hockey/AIHL Goodall Cup,2023,5,wikipedia_en,2023-08-19,2023-08-27
+Ice Hockey/AIHL Goodall Cup,2024,5,wikipedia_en,2024-08-23,2024-08-25
+Ice Hockey/AIHL Goodall Cup,2025,5,wikipedia_en,2025-08-29,2025-08-31
+Ice Hockey/Czech Extraliga,2011,25,hokejcz_elh,2011-12-20,2011-12-30
+Ice Hockey/Czech Extraliga,2012,438,hokejcz_elh,2012-01-03,2012-12-30
+Ice Hockey/Czech Extraliga,2013,428,hokejcz_elh,2013-01-03,2013-12-30
+Ice Hockey/Czech Extraliga,2014,416,hokejcz_elh,2014-01-03,2014-12-30
+Ice Hockey/Czech Extraliga,2015,416,hokejcz_elh,2015-01-02,2015-12-30
+Ice Hockey/Czech Extraliga,2016,434,hokejcz_elh,2016-01-03,2016-12-30
+Ice Hockey/Czech Extraliga,2017,430,hokejcz_elh,2017-01-03,2017-12-30
+Ice Hockey/Czech Extraliga,2018,393,hokejcz_elh,2018-01-03,2018-12-30
+Ice Hockey/Czech Extraliga,2019,432,hokejcz_elh,2019-01-02,2019-12-30
+Ice Hockey/Czech U20 Extraliga,2011,11,hokejcz_elj,2011-12-16,2011-12-19
+Ice Hockey/Czech U20 Extraliga,2012,393,hokejcz_elj,2012-01-05,2012-12-15
+Ice Hockey/Czech U20 Extraliga,2013,334,hokejcz_elj,2013-01-03,2013-12-14
+Ice Hockey/Czech U20 Extraliga,2014,456,hokejcz_elj,2014-01-06,2014-12-18
+Ice Hockey/Czech U20 Extraliga,2015,400,hokejcz_elj,2015-01-05,2015-12-22
+Ice Hockey/Czech U20 Extraliga,2016,454,hokejcz_elj,2016-01-04,2016-12-22
+Ice Hockey/Czech U20 Extraliga,2017,410,hokejcz_elj,2017-01-05,2017-12-22
+Ice Hockey/Czech U20 Extraliga,2018,500,hokejcz_elj,2018-01-04,2018-12-22
+Ice Hockey/Czech U20 Extraliga,2019,446,hokejcz_elj,2019-01-03,2019-12-22
+Ice Hockey/Czech U20 Extraliga,2020,138,hokejcz_elj,2020-01-05,2020-10-10
+Ice Hockey/Czech U20 Extraliga,2021,258,hokejcz_elj,2021-09-10,2021-12-20
+Ice Hockey/Czech U20 Extraliga,2022,486,hokejcz_elj,2022-01-02,2022-12-22
+Ice Hockey/Czech U20 Extraliga,2023,474,hokejcz_elj,2023-01-02,2023-12-30
+Ice Hockey/Czech U20 Extraliga,2024,468,hokejcz_elj,2024-01-03,2024-12-21
+Ice Hockey/Czech U20 Extraliga,2025,471,hokejcz_elj,2025-01-03,2025-12-20
+Ice Hockey/Czech U20 Extraliga,2026,443,hokejcz_elj,2026-01-03,2026-12-13
+Ice Hockey/HockeyAllsvenskan,2012,12,wikipedia_en,2012-03-04,2012-03-12
+Ice Hockey/HockeyAllsvenskan,2015,4,wikipedia_en,2015-03-04,2015-03-10
+Ice Hockey/HockeyAllsvenskan,2016,7,wikipedia_en,2016-03-01,2016-03-15
+Ice Hockey/HockeyAllsvenskan,2017,6,wikipedia_en,2017-03-05,2017-03-20
+Ice Hockey/HockeyAllsvenskan,2018,6,wikipedia_en,2018-03-09,2018-03-24
+Ice Hockey/HockeyAllsvenskan,2019,7,wikipedia_en,2019-03-11,2019-03-24
+Ice Hockey/Liiga,2011,14,liiga_api_v2,2011-12-27,2011-12-29
+Ice Hockey/Liiga,2012,472,liiga_api_v2,2012-01-03,2012-12-29
+Ice Hockey/Liiga,2013,466,liiga_api_v2,2013-01-02,2013-12-30
+Ice Hockey/Liiga,2014,451,liiga_api_v2,2014-01-03,2014-12-30
+Ice Hockey/Liiga,2015,498,liiga_api_v2,2015-01-02,2015-12-30
+Ice Hockey/Liiga,2016,498,liiga_api_v2,2016-01-03,2016-12-30
+Ice Hockey/Liiga,2017,513,liiga_api_v2,2017-01-03,2017-12-30
+Ice Hockey/Liiga,2018,486,liiga_api_v2,2018-01-03,2018-12-29
+Ice Hockey/Liiga,2019,488,liiga_api_v2,2019-01-02,2019-12-30
+Ice Hockey/NHL Preseason,2013,103,nhl_api_web,2013-09-14,2013-09-29
+Ice Hockey/NHL Preseason,2014,103,nhl_api_web,2014-09-21,2014-10-05
+Ice Hockey/NHL Preseason,2015,103,nhl_api_web,2015-09-20,2015-10-04
+Ice Hockey/NHL Preseason,2016,104,nhl_api_web,2016-09-25,2016-10-09
+Ice Hockey/NHL Preseason,2017,107,nhl_api_web,2017-09-16,2017-10-01
+Ice Hockey/NHL Preseason,2018,109,nhl_api_web,2018-09-15,2018-10-03
+Ice Hockey/NHL Preseason,2019,105,nhl_api_web,2019-09-15,2019-09-30
+Ice Hockey/NHL Preseason,2020,12,nhl_api_web,2020-07-28,2020-07-30
+Ice Hockey/NHL Preseason,2021,102,nhl_api_web,2021-09-25,2021-10-09
+Ice Hockey/NHL Preseason,2022,105,nhl_api_web,2022-09-24,2022-10-08
+Ice Hockey/NHL Preseason,2023,110,nhl_api_web,2023-09-23,2023-10-07
+Ice Hockey/NHL Preseason,2024,104,nhl_api_web,2024-09-21,2024-10-05
+Ice Hockey/NHL Preseason,2025,103,nhl_api_web,2025-09-20,2025-10-04
+Ice Hockey/NHL Preseason,2026,65,nhl_api_web,2026-09-19,2026-09-26
+Ice Hockey/SHL,2012,41,wikipedia_en,2012-03-10,2012-04-19
+Ice Hockey/SHL,2013,34,wikipedia_en,2013-03-12,2013-04-18
+Ice Hockey/SHL,2014,43,wikipedia_en,2014-03-10,2014-04-21
+Ice Hockey/SHL,2015,45,wikipedia_en,2015-03-07,2015-04-23
+Ice Hockey/SHL,2016,43,wikipedia_en,2016-03-10,2016-04-24
+Ice Hockey/SHL,2017,47,wikipedia_en,2017-03-11,2017-04-29
+Ice Hockey/SHL,2018,41,wikipedia_en,2018-03-12,2018-04-22
+Ice Hockey/SHL,2019,45,wikipedia_en,2019-03-16,2019-05-02
+Soccer/2. Bundesliga,2011,27,engsoccerdata espn fdcouk_mirror,2011-12-16,2011-12-19
+Soccer/AFC Champions League Elite,2012,234,espn_site_api schochastics_football_data,2012-02-10,2012-11-10
+Soccer/AFC Champions League Elite,2013,239,espn_site_api schochastics_football_data,2013-02-09,2013-11-09
+Soccer/AFC Champions League Elite,2014,248,espn_site_api schochastics_football_data,2014-01-29,2014-11-01
+Soccer/AFC Champions League Elite,2015,166,espn_site_api schochastics_football_data,2015-02-04,2015-11-21
+Soccer/AFC Champions League Elite,2016,278,espn_site_api schochastics_football_data,2016-01-27,2016-11-26
+Soccer/AFC Champions League Elite,2017,267,espn_site_api schochastics_football_data,2017-01-24,2017-11-25
+Soccer/AFC Champions League Elite,2018,266,espn_site_api schochastics_football_data,2018-01-16,2018-11-10
+Soccer/AFC Champions League Elite,2019,271,espn_site_api schochastics_football_data,2019-02-05,2019-11-24
+Soccer/AFC Champions League Elite,2020,215,espn_site_api schochastics_football_data,2020-01-14,2020-12-19
+Soccer/AFC Champions League Elite,2021,273,espn_site_api schochastics_football_data,2021-04-07,2021-11-23
+Soccer/AFC Champions League Elite,2022,243,espn_site_api schochastics_football_data,2022-03-08,2022-08-25
+Soccer/AFC Champions League Elite,2023,271,espn_site_api schochastics_football_data,2023-02-19,2023-12-13
+Soccer/AFC Champions League Elite,2024,202,espn_site_api schochastics_football_data,2024-02-13,2024-12-04
+Soccer/AFC Champions League Elite,2025,177,espn_site_api schochastics_football_data,2025-02-03,2025-12-23
+Soccer/AFC Champions League Elite,2026,138,espn_site_api,2026-02-09,2026-12-08
+Soccer/AFC Champions League Two,2012,118,schochastics_football_data,2012-02-18,2012-11-03
+Soccer/AFC Champions League Two,2013,112,schochastics_football_data,2013-02-09,2013-11-02
+Soccer/AFC Champions League Two,2014,119,schochastics_football_data,2014-02-02,2014-10-18
+Soccer/AFC Champions League Two,2015,129,schochastics_football_data,2015-02-09,2015-10-31
+Soccer/AFC Champions League Two,2016,128,schochastics_football_data,2016-02-09,2016-11-05
+Soccer/AFC Champions League Two,2017,133,schochastics_football_data,2017-01-30,2017-11-04
+Soccer/AFC Champions League Two,2018,143,schochastics_football_data,2018-01-22,2018-10-27
+Soccer/AFC Champions League Two,2019,141,schochastics_football_data,2019-02-05,2019-11-04
+Soccer/AFC Champions League Two,2020,50,schochastics_football_data,2020-01-21,2020-03-11
+Soccer/AFC Champions League Two,2021,90,espn_site_api schochastics_football_data,2021-04-07,2021-11-05
+Soccer/AFC Champions League Two,2022,129,espn_site_api schochastics_football_data,2022-04-05,2022-10-22
+Soccer/AFC Champions League Two,2023,218,espn_site_api schochastics_football_data,2023-08-08,2023-12-14
+Soccer/AFC Champions League Two,2024,215,espn_site_api schochastics_football_data,2024-02-12,2024-12-05
+Soccer/AFC Champions League Two,2025,168,espn_site_api schochastics_football_data,2025-02-11,2025-12-24
+Soccer/AFC Champions League Two,2026,122,espn_site_api,2026-02-10,2026-12-09
+Soccer/Algeria Ligue 1,2011,32,rsssf schochastics,2011-12-17,2011-12-24
+Soccer/Algeria Ligue 1,2012,479,rsssf schochastics,2012-01-21,2012-12-22
+Soccer/Algeria Ligue 1,2013,479,rsssf schochastics,2013-01-15,2013-12-28
+Soccer/Algeria Ligue 1,2014,478,rsssf schochastics,2014-01-17,2014-12-31
+Soccer/Algeria Ligue 1,2015,482,rsssf schochastics,2015-01-16,2015-12-26
+Soccer/Algeria Ligue 1,2016,478,rsssf schochastics,2016-01-14,2016-12-27
+Soccer/Algeria Ligue 1,2017,480,rsssf schochastics,2017-01-21,2017-12-16
+Soccer/Algeria Ligue 1,2018,479,rsssf schochastics,2018-01-05,2018-11-29
+Soccer/Algeria Ligue 1,2019,463,rsssf schochastics,2019-01-04,2019-12-21
+Soccer/Algeria Ligue 1,2020,239,rsssf schochastics,2020-01-02,2020-12-31
+Soccer/Algeria Ligue 1,2021,815,rsssf schochastics,2021-01-01,2021-12-29
+Soccer/Algeria Ligue 1,2022,679,rsssf schochastics,2022-01-02,2022-12-28
+Soccer/Algeria Ligue 1,2023,485,of_world rsssf schochastics,2023-02-08,2023-12-29
+Soccer/Algeria Ligue 1,2026,132,rsssf,2026-01-02,2026-06-06
+Soccer/Allsvenskan,2012,962,espn fdcouk_mirror schochastics swe_tm,2012-03-31,2012-11-17
+Soccer/Allsvenskan,2013,954,espn fdcouk_mirror schochastics swe_tm,2013-03-31,2013-11-10
+Soccer/Allsvenskan,2014,1196,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2014-03-30,2014-11-09
+Soccer/Allsvenskan,2015,1196,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2015-04-04,2015-11-08
+Soccer/Allsvenskan,2016,1210,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2016-04-02,2016-11-20
+Soccer/Allsvenskan,2017,1202,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2017-04-01,2017-11-19
+Soccer/Allsvenskan,2018,1202,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2018-04-01,2018-11-25
+Soccer/Allsvenskan,2019,1204,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2019-03-31,2019-11-10
+Soccer/Allsvenskan,2020,1202,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2020-06-14,2020-12-13
+Soccer/Allsvenskan,2021,1204,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2021-04-10,2021-12-14
+Soccer/Allsvenskan,2022,1204,espn fdcouk_mirror schochastics swe_tm wfr_fbref,2022-04-02,2022-11-13
+Soccer/Allsvenskan,2023,1440,espn fdcouk_mirror of_europe schochastics swe_tm wfr_fbref,2023-04-01,2023-11-12
+Soccer/Allsvenskan,2024,1444,espn fdcouk_mirror of_europe schochastics swe_tm wfr_fbref,2024-03-30,2024-11-24
+Soccer/Allsvenskan,2025,1149,espn fdcouk_mirror of_europe schochastics swe_tm wfr_fbref,2025-03-29,2025-11-09
+Soccer/Allsvenskan,2026,587,espn fdcouk_mirror open_matchday,2026-04-04,2026-12-06
+Soccer/Argentina Liga Profesional,2012,757,espn schochastics,2012-02-04,2012-12-09
+Soccer/Argentina Liga Profesional,2013,764,espn schochastics,2013-02-03,2013-12-15
+Soccer/Argentina Liga Profesional,2014,763,espn schochastics,2014-02-07,2014-12-15
+Soccer/Argentina Liga Profesional,2015,1405,espn schochastics wfr_fbref,2015-01-29,2015-12-07
+Soccer/Argentina Liga Profesional,2016,1356,espn schochastics wfr_fbref,2016-02-05,2016-12-20
+Soccer/Argentina Liga Profesional,2017,1218,espn schochastics wfr_fbref,2017-03-09,2017-12-12
+Soccer/Argentina Liga Profesional,2021,1516,espn of_southamerica schochastics wfr_fbref,2021-01-02,2021-12-14
+Soccer/Argentina Liga Profesional,2022,1674,espn of_southamerica schochastics wfr_fbref,2022-02-10,2022-10-26
+Soccer/Argentina Liga Profesional,2023,1675,espn of_southamerica schochastics wfr_fbref,2023-01-27,2023-12-17
+Soccer/Argentina Liga Profesional,2024,1676,espn of_southamerica schochastics wfr_fbref,2024-01-25,2024-12-17
+Soccer/Argentina Liga Profesional,2026,1020,espn open_matchday,2026-01-22,2026-12-12
+Soccer/Armenian Cup,2012,1,wikipedia_en,2012-04-29,2012-04-29
+Soccer/Armenian Cup,2013,1,wikipedia_en,2013-05-07,2013-05-07
+Soccer/Armenian Cup,2014,1,wikipedia_en,2014-05-07,2014-05-07
+Soccer/Armenian Cup,2015,1,wikipedia_en,2015-05-06,2015-05-06
+Soccer/Armenian Cup,2016,13,wikipedia_en,2016-03-15,2016-10-19
+Soccer/Armenian Cup,2017,13,wikipedia_en,2017-04-11,2017-10-25
+Soccer/Armenian Cup,2018,21,wikipedia_en,2018-03-07,2018-11-08
+Soccer/Armenian Cup,2019,19,wikipedia_en,2019-04-03,2019-11-27
+Soccer/Armenian Cup,2020,15,wikipedia_en,2020-03-11,2020-11-22
+Soccer/Armenian Cup,2021,22,wikipedia_en,2021-02-25,2021-11-25
+Soccer/Armenian Cup,2022,13,wikipedia_en,2022-04-02,2022-11-26
+Soccer/Armenian Cup,2023,15,wikipedia_en,2023-04-05,2023-11-26
+Soccer/Armenian Cup,2024,18,wikipedia_en,2024-03-10,2024-10-03
+Soccer/Armenian Cup,2025,25,wikipedia_en,2025-02-19,2025-10-30
+Soccer/Armenian Cup,2026,13,wikipedia_en,2026-03-03,2026-05-14
+Soccer/Australia Cup,2014,31,wikipedia_en,2014-07-29,2014-12-16
+Soccer/Australia Cup,2015,31,wikipedia_en,2015-07-29,2015-11-07
+Soccer/Australia Cup,2016,31,wikipedia_en,2016-07-27,2016-11-30
+Soccer/Australia Cup,2017,31,wikipedia_en,2017-07-26,2017-11-21
+Soccer/Australia Cup,2018,31,wikipedia_en,2018-07-25,2018-10-30
+Soccer/Australia Cup,2019,31,wikipedia_en,2019-07-24,2019-10-23
+Soccer/Australia Cup,2021,24,wikipedia_en,2021-09-14,2021-12-30
+Soccer/Australia Cup,2022,37,wikipedia_en,2022-01-05,2022-10-01
+Soccer/Australia Cup,2023,31,wikipedia_en,2023-08-04,2023-10-07
+Soccer/Australia Cup,2024,31,wikipedia_en,2024-07-30,2024-09-29
+Soccer/Australia Cup,2025,17,wikipedia_en,2025-07-22,2025-10-04
+Soccer/Australia Cup,2026,45,wikipedia_en,2026-07-14,2026-10-10
+Soccer/Belgium First Division A,2011,64,engsoccerdata espn fdcouk_mirror schochastics,2011-12-17,2011-12-27
+Soccer/Belgium First Division A,2012,1150,engsoccerdata espn fdcouk_mirror schochastics,2012-01-14,2012-12-27
+Soccer/Belgium First Division A,2013,1028,engsoccerdata espn fdcouk_mirror schochastics,2013-01-19,2013-12-27
+Soccer/Belgium First Division A,2014,1236,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2014-01-18,2014-12-27
+Soccer/Belgium First Division A,2015,1399,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2015-01-16,2015-12-27
+Soccer/Belgium First Division A,2016,1365,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2016-01-15,2016-12-27
+Soccer/Belgium First Division A,2017,1352,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2017-01-20,2017-12-27
+Soccer/Belgium First Division A,2022,1473,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2022-01-14,2022-12-27
+Soccer/Belgium First Division A,2023,1592,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2023-01-06,2023-12-27
+Soccer/Belgium First Division A,2026,556,espn fdcouk_mirror open_matchday,2026-01-16,2026-12-13
+Soccer/Bhutan Premier League,2012,7,rsssf,2012-12-15,2012-12-30
+Soccer/Bhutan Premier League,2013,53,rsssf,2013-01-05,2013-11-23
+Soccer/Bhutan Premier League,2014,30,rsssf,2014-07-02,2014-09-07
+Soccer/Bhutan Premier League,2015,30,rsssf,2015-07-05,2015-09-23
+Soccer/Bhutan Premier League,2016,24,rsssf,2016-06-03,2016-08-11
+Soccer/Bhutan Premier League,2017,30,rsssf,2017-07-15,2017-09-30
+Soccer/Bhutan Premier League,2018,30,rsssf,2018-09-18,2018-11-04
+Soccer/Bhutan Premier League,2019,90,rsssf,2019-06-22,2019-11-23
+Soccer/Bhutan Premier League,2020,56,rsssf,2020-08-01,2020-11-20
+Soccer/Bhutan Premier League,2021,90,rsssf,2021-05-22,2021-10-02
+Soccer/Bhutan Premier League,2022,84,rsssf,2022-08-13,2022-12-29
+Soccer/Bhutan Premier League,2023,96,rsssf,2023-01-01,2023-12-09
+Soccer/Bhutan Premier League,2024,90,rsssf,2024-05-11,2024-10-20
+Soccer/Bhutan Premier League,2025,91,rsssf,2025-04-19,2025-11-01
+Soccer/Bhutan Premier League,2026,90,rsssf,2026-05-02,2026-10-08
+Soccer/Bolivia Copa de la Division Profesional,2023,14,wikipedia_en,2023-11-28,2023-12-18
+Soccer/Bolivia Copa de la Division Profesional,2025,156,espn_site_api wikipedia_en,2025-04-29,2025-12-22
+Soccer/Bolivia Copa de la Division Profesional,2026,92,espn_site_api wikipedia_en,2026-08-18,2026-11-25
+Soccer/Brasileirao Serie A,2012,1140,espn fdcouk_mirror schochastics,2012-05-19,2012-12-02
+Soccer/Brasileirao Serie A,2013,1140,espn fdcouk_mirror schochastics,2013-05-25,2013-12-08
+Soccer/Brasileirao Serie A,2014,1520,espn fdcouk_mirror schochastics wfr_fbref,2014-04-19,2014-12-07
+Soccer/Brasileirao Serie A,2015,1520,espn fdcouk_mirror schochastics wfr_fbref,2015-05-09,2015-12-06
+Soccer/Brasileirao Serie A,2016,1516,espn fdcouk_mirror schochastics wfr_fbref,2016-05-14,2016-12-11
+Soccer/Brasileirao Serie A,2017,1520,espn fdcouk_mirror schochastics wfr_fbref,2017-05-13,2017-12-03
+Soccer/Brasileirao Serie A,2018,1900,espn fdcouk_mirror of_southamerica schochastics wfr_fbref,2018-04-14,2018-12-02
+Soccer/China FA Cup,2016,12,wikipedia_en,2016-11-12,2016-12-31
+Soccer/China FA Cup,2017,104,wikipedia_en,2017-01-01,2017-12-31
+Soccer/China FA Cup,2018,102,wikipedia_en,2018-01-01,2018-12-31
+Soccer/China FA Cup,2019,90,wikipedia_en,2019-03-09,2019-12-06
+Soccer/China FA Cup,2020,25,wikipedia_en,2020-09-18,2020-12-19
+Soccer/China FA Cup,2021,62,wikipedia_en,2021-07-31,2021-11-07
+Soccer/China FA Cup,2022,30,wikipedia_en,2022-01-09,2022-12-19
+Soccer/China FA Cup,2023,74,wikipedia_en,2023-01-04,2023-11-25
+Soccer/China FA Cup,2024,79,wikipedia_en,2024-03-15,2024-11-23
+Soccer/China FA Cup,2025,63,wikipedia_en,2025-03-14,2025-12-06
+Soccer/China FA Cup,2026,79,wikipedia_en,2026-03-13,2026-12-06
+Soccer/China League One,2014,240,rsssf,2014-03-15,2014-11-01
+Soccer/China League One,2015,240,rsssf,2015-03-14,2015-11-01
+Soccer/Chinese Super League,2012,480,rsssf schochastics,2012-03-10,2012-11-03
+Soccer/Chinese Super League,2013,480,rsssf schochastics,2013-03-08,2013-11-03
+Soccer/Chinese Super League,2014,720,rsssf schochastics wfr_fbref,2014-03-07,2014-11-02
+Soccer/Chinese Super League,2015,720,rsssf schochastics wfr_fbref,2015-03-07,2015-10-31
+Soccer/Chinese Super League,2016,960,espn rsssf schochastics wfr_fbref,2016-03-04,2016-10-30
+Soccer/Chinese Super League,2017,960,espn rsssf schochastics wfr_fbref,2017-03-03,2017-11-04
+Soccer/Chinese Super League,2018,1200,espn of_world rsssf schochastics wfr_fbref,2018-03-02,2018-11-11
+Soccer/Chinese Super League,2021,820,espn of_world rsssf schochastics wfr_fbref,2021-04-20,2021-12-31
+Soccer/Chinese Super League,2022,1576,espn of_world rsssf schochastics wfr_fbref,2022-01-01,2022-12-31
+Soccer/Chinese Super League,2023,1200,espn of_world rsssf schochastics wfr_fbref,2023-04-15,2023-11-04
+Soccer/Chinese Super League,2024,1200,espn of_world rsssf schochastics wfr_fbref,2024-03-01,2024-11-02
+Soccer/Chinese Super League,2026,480,espn open_matchday,2026-03-06,2026-11-08
+Soccer/Copa Libertadores,2012,414,espn_site_api openfootball_south_america schochastics_football_data,2012-01-24,2012-07-05
+Soccer/Copa Libertadores,2013,414,espn_site_api openfootball_south_america schochastics_football_data,2013-01-22,2013-07-25
+Soccer/Copa Libertadores,2014,550,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2014-01-28,2014-08-14
+Soccer/Copa Libertadores,2015,551,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2015-02-03,2015-08-06
+Soccer/Copa Libertadores,2016,552,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2016-02-02,2016-07-28
+Soccer/Copa Libertadores,2017,594,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2017-01-23,2017-11-30
+Soccer/Copa Libertadores,2018,594,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2018-01-22,2018-12-09
+Soccer/Copa Libertadores,2019,590,espn_site_api openfootball_south_america schochastics_football_data worldfootballr_fbref,2019-01-22,2019-11-23
+Soccer/Coppa Italia,2012,83,espn_site_api,2012-01-10,2012-12-19
+Soccer/Coppa Italia,2013,70,espn_site_api,2013-01-08,2013-12-18
+Soccer/Coppa Italia,2014,140,espn_site_api worldfootballr_fbref,2014-01-08,2014-12-04
+Soccer/Coppa Italia,2015,174,espn_site_api worldfootballr_fbref,2015-01-13,2015-12-17
+Soccer/Coppa Italia,2016,142,espn_site_api worldfootballr_fbref,2016-01-13,2016-12-01
+Soccer/Coppa Italia,2017,178,espn_site_api worldfootballr_fbref,2017-01-10,2017-12-27
+Soccer/Coppa Italia,2018,136,espn_site_api worldfootballr_fbref,2018-01-02,2018-12-06
+Soccer/Coppa Italia,2019,158,espn_site_api worldfootballr_fbref,2019-01-12,2019-12-05
+Soccer/Coppa Italia,2020,220,espn_site_api openfootball_italy worldfootballr_fbref,2020-01-09,2020-11-26
+Soccer/Coppa Italia,2021,135,espn_site_api openfootball_italy worldfootballr_fbref,2021-01-12,2021-12-16
+Soccer/Coppa Italia,2022,135,espn_site_api openfootball_italy worldfootballr_fbref,2022-01-12,2022-10-20
+Soccer/Coppa Italia,2023,147,espn_site_api openfootball_italy worldfootballr_fbref,2023-01-10,2023-12-20
+Soccer/Coppa Italia,2024,145,espn_site_api openfootball_italy worldfootballr_fbref,2024-01-02,2024-12-19
+Soccer/Coppa Italia,2025,52,espn_site_api openfootball_italy,2025-02-04,2025-12-04
+Soccer/Coppa Italia,2026,43,espn_site_api,2026-01-13,2026-12-15
+Soccer/Czech Chance Liga,2012,480,rsssf schochastics,2012-02-17,2012-11-26
+Soccer/Czech Chance Liga,2013,480,rsssf schochastics,2013-02-22,2013-12-02
+Soccer/Czech Chance Liga,2014,609,rsssf schochastics wfr_fbref,2014-02-21,2014-11-30
+Soccer/Czech Chance Liga,2015,720,rsssf schochastics wfr_fbref,2015-02-20,2015-12-06
+Soccer/Czech Chance Liga,2016,714,rsssf schochastics wfr_fbref,2016-02-12,2016-12-04
+Soccer/Czech Chance Liga,2017,726,rsssf schochastics wfr_fbref,2017-02-18,2017-12-03
+Soccer/Czech Chance Liga,2022,760,rsssf schochastics wfr_fbref,2022-02-05,2022-11-13
+Soccer/Czech Chance Liga,2023,892,of_europe rsssf schochastics wfr_fbref,2023-01-28,2023-12-17
+Soccer/Czech Chance Liga,2024,995,of_europe rsssf schochastics wfr_fbref,2024-02-10,2024-12-15
+Soccer/Czech Chance Liga,2025,632,of_europe rsssf schochastics wfr_fbref,2025-02-01,2025-09-21
+Soccer/Czech Chance Liga,2026,183,of_europe open_matchday rsssf,2026-05-02,2026-12-14
+Soccer/Czech MOL Cup,2012,13,wikipedia_en,2012-03-21,2012-05-02
+Soccer/Czech MOL Cup,2013,13,wikipedia_en,2013-04-02,2013-05-17
+Soccer/Czech MOL Cup,2014,13,wikipedia_en,2014-03-26,2014-05-17
+Soccer/Czech MOL Cup,2015,13,wikipedia_en,2015-03-17,2015-05-27
+Soccer/Czech MOL Cup,2016,116,wikipedia_en,2016-03-02,2016-11-30
+Soccer/Czech MOL Cup,2017,141,wikipedia_en,2017-03-01,2017-11-10
+Soccer/Czech MOL Cup,2018,58,wikipedia_en,2018-03-07,2018-11-28
+Soccer/Czech MOL Cup,2019,155,wikipedia_en,2019-04-02,2019-11-06
+Soccer/Czech MOL Cup,2020,67,wikipedia_en,2020-03-04,2020-10-09
+Soccer/Czech MOL Cup,2021,21,wikipedia_en,2021-01-19,2021-05-20
+Soccer/Czech MOL Cup,2022,7,wikipedia_en,2022-02-09,2022-05-18
+Soccer/Czech MOL Cup,2023,7,wikipedia_en,2023-03-01,2023-05-03
+Soccer/Czech MOL Cup,2024,93,openfootball_europe wikipedia_en,2024-02-25,2024-11-06
+Soccer/Czech MOL Cup,2025,21,openfootball_europe wikipedia_en,2025-02-25,2025-05-14
+Soccer/Czech MOL Cup,2026,7,wikipedia_en,2026-03-03,2026-05-20
+Soccer/Denmark DBU Pokalen,2012,9,wikipedia_en,2012-04-18,2012-12-05
+Soccer/Denmark DBU Pokalen,2013,15,wikipedia_en,2013-03-13,2013-12-04
+Soccer/Denmark DBU Pokalen,2014,15,wikipedia_en,2014-02-26,2014-12-04
+Soccer/Denmark DBU Pokalen,2015,107,wikipedia_en,2015-03-04,2015-10-29
+Soccer/Denmark DBU Pokalen,2016,100,wikipedia_en,2016-03-01,2016-11-02
+Soccer/Denmark DBU Pokalen,2017,107,wikipedia_en,2017-02-28,2017-12-06
+Soccer/Denmark DBU Pokalen,2018,102,wikipedia_en,2018-02-04,2018-12-05
+Soccer/Denmark DBU Pokalen,2019,101,wikipedia_en,2019-02-27,2019-11-27
+Soccer/Denmark DBU Pokalen,2020,103,wikipedia_en,2020-03-03,2020-12-17
+Soccer/Denmark DBU Pokalen,2021,117,wikipedia_en,2021-02-10,2021-12-12
+Soccer/Denmark DBU Pokalen,2022,101,wikipedia_en,2022-04-27,2022-11-10
+Soccer/Denmark DBU Pokalen,2023,116,wikipedia_en,2023-02-28,2023-12-10
+Soccer/Denmark DBU Pokalen,2024,212,openfootball_europe wikipedia_en,2024-03-29,2024-12-16
+Soccer/Denmark DBU Pokalen,2025,112,openfootball_europe wikipedia_en,2025-04-30,2025-12-14
+Soccer/Denmark DBU Pokalen,2026,5,wikipedia_en,2026-02-11,2026-05-14
+Soccer/Denmark Superliga,2012,531,espn fdcouk_mirror schochastics,2012-03-03,2012-12-10
+Soccer/Denmark Superliga,2013,542,espn fdcouk_mirror schochastics,2013-03-01,2013-12-09
+Soccer/Denmark Superliga,2014,677,espn fdcouk_mirror schochastics wfr_fbref,2014-02-21,2014-12-08
+Soccer/Denmark Superliga,2015,806,espn fdcouk_mirror schochastics wfr_fbref,2015-02-20,2015-12-07
+Soccer/Denmark Superliga,2016,952,espn fdcouk_mirror schochastics wfr_fbref,2016-02-26,2016-12-12
+Soccer/Denmark Superliga,2017,928,espn fdcouk_mirror schochastics wfr_fbref,2017-02-17,2017-12-11
+Soccer/Denmark Superliga,2018,1020,espn fdcouk_mirror schochastics wfr_fbref,2018-02-09,2018-12-17
+Soccer/Denmark Superliga,2019,988,espn fdcouk_mirror schochastics wfr_fbref,2019-02-08,2019-12-16
+Soccer/Denmark Superliga,2020,722,espn fdcouk_mirror schochastics wfr_fbref,2020-02-14,2020-12-21
+Soccer/Denmark Superliga,2021,867,espn fdcouk_mirror schochastics wfr_fbref,2021-02-02,2021-11-29
+Soccer/Denmark Superliga,2022,771,espn fdcouk_mirror schochastics wfr_fbref,2022-02-18,2022-11-13
+Soccer/Denmark Superliga,2023,772,espn fdcouk_mirror of_europe schochastics wfr_fbref,2023-02-17,2023-12-04
+Soccer/Denmark Superliga,2024,874,espn fdcouk_mirror of_europe schochastics wfr_fbref,2024-02-16,2024-12-02
+Soccer/Denmark Superliga,2025,762,espn fdcouk_mirror of_europe schochastics wfr_fbref,2025-02-14,2025-12-08
+Soccer/Denmark Superliga,2026,475,espn fdcouk_mirror open_matchday,2026-02-08,2026-12-07
+Soccer/EFL Championship,2017,2272,engsoccerdata espn fdcouk_mirror wfr_fbref,2017-01-02,2017-12-30
+Soccer/EFL Cup,2012,186,engsoccerdata espn_site_api,2012-01-10,2012-12-19
+Soccer/EFL Cup,2013,186,engsoccerdata espn_site_api,2013-01-08,2013-12-18
+Soccer/EFL Cup,2014,274,engsoccerdata espn_site_api worldfootballr_fbref,2014-01-07,2014-12-17
+Soccer/EFL Cup,2015,279,engsoccerdata espn_site_api worldfootballr_fbref,2015-01-20,2015-12-02
+Soccer/EFL Cup,2016,279,engsoccerdata espn_site_api worldfootballr_fbref,2016-01-05,2016-11-30
+Soccer/EFL Cup,2017,279,engsoccerdata espn_site_api worldfootballr_fbref,2017-01-10,2017-12-20
+Soccer/EFL Cup,2018,367,engsoccerdata espn_site_api openfootball_england worldfootballr_fbref,2018-01-09,2018-12-19
+Soccer/EFL Cup,2019,281,engsoccerdata espn_site_api openfootball_england worldfootballr_fbref,2019-01-08,2019-12-18
+Soccer/EFL Cup,2020,277,espn_site_api openfootball_england worldfootballr_fbref,2020-01-07,2020-12-23
+Soccer/EFL Cup,2021,270,espn_site_api openfootball_england worldfootballr_fbref,2021-01-05,2021-12-22
+Soccer/EFL Cup,2022,267,espn_site_api openfootball_england worldfootballr_fbref,2022-01-05,2022-12-22
+Soccer/EFL Cup,2023,291,espn_site_api openfootball_england worldfootballr_fbref,2023-01-10,2023-12-20
+Soccer/EFL Cup,2024,279,espn_site_api openfootball_england worldfootballr_fbref,2024-01-09,2024-12-19
+Soccer/EFL Cup,2025,100,espn_site_api openfootball_england worldfootballr_fbref,2025-01-07,2025-12-23
+Soccer/EFL Cup,2026,90,espn_site_api,2026-01-13,2026-12-15
+Soccer/Egyptian Premier League,2011,32,schochastics,2011-12-17,2011-12-31
+Soccer/Egyptian Premier League,2012,50,schochastics,2012-01-01,2012-02-01
+Soccer/Egyptian Premier League,2013,174,of_world schochastics,2013-02-02,2013-12-30
+Soccer/Egyptian Premier League,2014,702,of_world schochastics,2014-01-02,2014-12-29
+Soccer/Egyptian Premier League,2015,650,of_world schochastics,2015-01-01,2015-12-30
+Soccer/Egyptian Premier League,2016,734,of_world schochastics,2016-01-02,2016-12-30
+Soccer/Egyptian Premier League,2017,592,of_world schochastics,2017-02-13,2017-12-30
+Soccer/Egyptian Premier League,2018,626,of_world schochastics,2018-01-02,2018-12-30
+Soccer/Egyptian Premier League,2019,406,of_world schochastics,2019-01-02,2019-12-30
+Soccer/Egyptian Premier League,2020,288,of_world schochastics,2020-01-01,2020-12-30
+Soccer/Egyptian Premier League,2021,674,of_world schochastics,2021-01-01,2021-12-26
+Soccer/Egyptian Premier League,2022,658,of_world schochastics,2022-02-09,2022-12-30
+Soccer/Egyptian Premier League,2023,598,of_world schochastics,2023-01-02,2023-12-30
+Soccer/Egyptian Premier League,2026,107,open_matchday,2026-08-21,2026-12-15
+Soccer/Eredivisie,2011,45,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-16,2011-12-18
+Soccer/Eredivisie,2012,1587,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-20,2012-12-23
+Soccer/Eredivisie,2013,1542,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2013-01-18,2013-12-22
+Soccer/Eredivisie,2014,1497,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2014-01-17,2014-12-21
+Soccer/Eredivisie,2015,1548,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2015-01-16,2015-12-20
+Soccer/Eredivisie,2016,1562,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2016-01-15,2016-12-18
+Soccer/Eredivisie,2017,1598,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2017-01-13,2017-12-24
+Soccer/FIFA Intercontinental Cup,2024,10,espn_site_api schochastics_football_data,2024-09-22,2024-12-18
+Soccer/FIFA Intercontinental Cup,2025,11,espn_site_api schochastics_football_data wikipedia_en,2025-09-14,2025-12-17
+Soccer/FIFA Intercontinental Cup,2026,8,espn_site_api wikipedia_en,2026-08-26,2026-12-12
+Soccer/France Ligue 3,2026,117,open_matchday,2026-08-20,2026-12-12
+Soccer/Guatemala Liga Nacional,2011,4,espn schochastics,2011-12-16,2011-12-18
+Soccer/Guatemala Liga Nacional,2012,509,espn schochastics,2012-01-15,2012-12-18
+Soccer/Guatemala Liga Nacional,2013,565,espn schochastics,2013-01-19,2013-12-15
+Soccer/Guatemala Liga Nacional,2014,553,espn schochastics,2014-01-18,2014-12-20
+Soccer/Guatemala Liga Nacional,2015,552,espn schochastics,2015-01-17,2015-12-20
+Soccer/Guatemala Liga Nacional,2016,561,espn schochastics,2016-01-17,2016-12-18
+Soccer/Guatemala Liga Nacional,2017,565,espn schochastics,2017-01-14,2017-12-17
+Soccer/Guatemala Liga Nacional,2018,570,espn schochastics,2018-01-13,2018-12-15
+Soccer/Guatemala Liga Nacional,2019,568,espn schochastics,2019-01-12,2019-12-29
+Soccer/Guatemala Liga Nacional,2020,356,espn schochastics,2020-01-18,2020-12-31
+Soccer/Guatemala Liga Nacional,2021,530,espn schochastics,2021-01-03,2021-12-30
+Soccer/Guatemala Liga Nacional,2022,586,espn schochastics,2022-01-03,2022-12-19
+Soccer/Guatemala Liga Nacional,2023,512,espn schochastics,2023-01-21,2023-12-24
+Soccer/Guatemala Liga Nacional,2024,440,espn schochastics,2024-01-20,2024-12-22
+Soccer/Guatemala Liga Nacional,2025,448,espn schochastics,2025-01-18,2025-12-28
+Soccer/Guatemala Liga Nacional,2026,286,espn,2026-01-21,2026-12-14
+Soccer/Indian Super League,2015,122,espn wfr_fbref,2015-10-03,2015-12-20
+Soccer/Indian Super League,2021,234,espn wfr_fbref,2021-01-02,2021-12-30
+Soccer/Indian Super League,2022,265,espn wfr_fbref,2022-01-02,2022-12-30
+Soccer/Indian Super League,2023,242,espn wfr_fbref,2023-01-02,2023-12-29
+Soccer/Indian Super League,2024,310,espn wfr_fbref,2024-01-31,2024-12-30
+Soccer/Indian Super League,2025,158,espn wfr_fbref,2025-01-02,2025-04-12
+Soccer/Indian Super League,2026,188,espn open_matchday,2026-02-14,2026-12-14
+Soccer/Israel State Cup,2012,1,wikipedia_en,2012-05-15,2012-05-15
+Soccer/Israel State Cup,2013,1,wikipedia_en,2013-05-08,2013-05-08
+Soccer/Israel State Cup,2014,45,wikipedia_en,2014-01-07,2014-05-07
+Soccer/Israel State Cup,2015,3,wikipedia_en,2015-04-29,2015-05-20
+Soccer/Israel State Cup,2016,3,wikipedia_en,2016-04-20,2016-05-24
+Soccer/Israel State Cup,2017,33,wikipedia_en,2017-04-04,2017-12-20
+Soccer/Israel State Cup,2018,81,wikipedia_en,2018-01-04,2018-12-23
+Soccer/Israel State Cup,2019,49,wikipedia_en,2019-01-15,2019-12-22
+Soccer/Israel State Cup,2020,29,wikipedia_en,2020-01-14,2020-12-17
+Soccer/Israel State Cup,2021,31,wikipedia_en,2021-02-19,2021-06-02
+Soccer/Israel State Cup,2022,3,wikipedia_en,2022-04-19,2022-05-24
+Soccer/Israel State Cup,2023,3,wikipedia_en,2023-05-02,2023-05-23
+Soccer/Israel State Cup,2024,17,openfootball_world wikipedia_en,2024-05-30,2024-12-30
+Soccer/Israel State Cup,2025,15,openfootball_world wikipedia_en,2025-01-14,2025-05-29
+Soccer/Israel State Cup,2026,1,wikipedia_en,2026-05-26,2026-05-26
+Soccer/K League 1,2012,352,schochastics,2012-03-03,2012-12-02
+Soccer/K League 1,2013,532,rsssf schochastics,2013-03-02,2013-12-01
+Soccer/K League 1,2014,686,rsssf schochastics wfr_fbref,2014-03-08,2014-12-06
+Soccer/K League 1,2015,686,rsssf schochastics wfr_fbref,2015-03-07,2015-12-05
+Soccer/K League 1,2016,686,rsssf schochastics wfr_fbref,2016-03-12,2016-11-20
+Soccer/K League 1,2017,685,rsssf schochastics wfr_fbref,2017-03-04,2017-11-22
+Soccer/K League 1,2018,686,rsssf schochastics wfr_fbref,2018-03-01,2018-12-09
+Soccer/K League 1,2019,686,rsssf schochastics wfr_fbref,2019-03-01,2019-12-08
+Soccer/K League 1,2020,486,rsssf schochastics wfr_fbref,2020-05-08,2020-11-01
+Soccer/K League 1,2021,684,rsssf schochastics wfr_fbref,2021-02-27,2021-12-12
+Soccer/K League 1,2022,688,rsssf schochastics wfr_fbref,2022-02-19,2022-10-29
+Soccer/K League 1,2023,684,rsssf schochastics wfr_fbref,2023-02-25,2023-12-03
+Soccer/K League 1,2024,684,rsssf schochastics wfr_fbref,2024-03-01,2024-11-24
+Soccer/K League 1,2025,582,schochastics wfr_fbref wiki,2025-02-15,2025-11-30
+Soccer/K League 1,2026,335,open_matchday wiki,2026-02-28,2026-12-12
+Soccer/Kazakhstan Premier League,2012,182,schochastics,2012-03-10,2012-10-28
+Soccer/Kazakhstan Premier League,2013,383,rsssf schochastics,2013-03-09,2013-11-02
+Soccer/Kazakhstan Premier League,2014,383,rsssf schochastics,2014-03-15,2014-11-09
+Soccer/Kazakhstan Premier League,2015,383,rsssf schochastics,2015-03-07,2015-11-08
+Soccer/Kazakhstan Premier League,2016,384,rsssf schochastics,2016-03-12,2016-10-29
+Soccer/Kazakhstan Premier League,2017,396,rsssf schochastics,2017-03-08,2017-11-05
+Soccer/Kazakhstan Premier League,2018,396,rsssf schochastics,2018-03-11,2018-11-11
+Soccer/Kazakhstan Premier League,2019,396,rsssf schochastics,2019-03-09,2019-11-10
+Soccer/Kazakhstan Premier League,2020,220,rsssf schochastics,2020-03-07,2020-11-30
+Soccer/Kazakhstan Premier League,2021,364,rsssf schochastics,2021-03-13,2021-10-30
+Soccer/Kazakhstan Premier League,2022,364,rsssf schochastics,2022-03-05,2022-11-06
+Soccer/Kazakhstan Premier League,2023,546,of_world rsssf schochastics,2023-03-04,2023-10-29
+Soccer/Kazakhstan Premier League,2024,468,of_world rsssf schochastics,2024-03-01,2024-11-10
+Soccer/Kazakhstan Premier League,2025,356,of_world rsssf schochastics,2025-03-01,2025-10-26
+Soccer/Kazakhstan Premier League,2026,347,open_matchday rsssf,2026-03-07,2026-10-31
+Soccer/La Liga,2011,45,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-18
+Soccer/Leagues Cup,2019,14,espn_site_api wikipedia_en,2019-07-23,2019-09-19
+Soccer/Leagues Cup,2021,7,espn_site_api,2021-08-11,2021-09-23
+Soccer/Leagues Cup,2023,79,espn_site_api wikipedia_en,2023-07-22,2023-08-20
+Soccer/Leagues Cup,2024,78,espn_site_api wikipedia_en,2024-07-27,2024-08-25
+Soccer/Leagues Cup,2025,63,espn_site_api wikipedia_en,2025-07-29,2025-09-01
+Soccer/Leagues Cup,2026,62,espn_site_api,2026-08-04,2026-09-07
+Soccer/Liga MX,2012,872,espn of_world schochastics,2012-01-06,2012-12-03
+Soccer/Liga MX,2013,870,espn of_world schochastics,2013-01-04,2013-12-16
+Soccer/Liga MX,2014,1033,espn of_world schochastics wfr_fbref,2014-01-03,2014-12-15
+Soccer/Liga MX,2015,1195,espn of_world schochastics wfr_fbref,2015-01-09,2015-12-14
+Soccer/Liga MX,2016,1199,espn of_world schochastics wfr_fbref,2016-01-08,2016-12-26
+Soccer/Liga MX,2017,1194,espn of_world schochastics wfr_fbref,2017-01-06,2017-12-11
+Soccer/Liga MX,2026,501,espn open_matchday,2026-01-10,2026-12-14
+Soccer/Liga MX Femenil,2017,6,wiki,2017-11-04,2017-11-24
+Soccer/Liga MX Femenil,2018,20,wiki,2018-04-15,2018-12-15
+Soccer/Liga MX Femenil,2019,28,wiki,2019-04-24,2019-12-07
+Soccer/Liga MX Femenil,2020,14,wiki,2020-11-27,2020-12-14
+Soccer/Liga MX Femenil,2021,28,wiki,2021-05-07,2021-12-20
+Soccer/Liga MX Femenil,2022,28,wiki,2022-05-05,2022-11-14
+Soccer/Liga MX Femenil,2023,28,wiki,2023-05-18,2023-11-27
+Soccer/Liga MX Femenil,2024,28,wiki,2024-05-09,2024-11-25
+Soccer/Liga MX Femenil,2025,28,wiki,2025-04-23,2025-11-23
+Soccer/Liga MX Femenil,2026,152,espn wiki,2026-04-29,2026-12-15
+Soccer/Ligue 1,2011,100,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-21
+Soccer/Ligue 1,2012,1900,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-14,2012-12-23
+Soccer/Ligue 1,2013,1894,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2013-01-11,2013-12-22
+Soccer/Lithuania I Lyga,2022,240,rsssf,2022-03-18,2022-11-12
+Soccer/Lithuania I Lyga,2026,240,rsssf,2026-03-13,2026-11-07
+Soccer/MLS,2012,2028,engsoccerdata espn fdcouk_mirror of_world schochastics wfr_fbref,2012-03-10,2012-12-01
+Soccer/MLS,2013,2027,engsoccerdata espn fdcouk_mirror of_world schochastics wfr_fbref,2013-03-02,2013-12-07
+Soccer/MLS,2014,2027,engsoccerdata espn fdcouk_mirror of_world schochastics wfr_fbref,2014-03-08,2014-12-07
+Soccer/MLS,2015,2140,engsoccerdata espn fdcouk_mirror of_world schochastics wfr_fbref,2015-03-06,2015-12-06
+Soccer/MLS,2016,2140,engsoccerdata espn fdcouk_mirror of_world schochastics wfr_fbref,2016-03-06,2016-12-11
+Soccer/MLS,2017,1954,espn fdcouk_mirror of_world schochastics wfr_fbref,2017-03-03,2017-12-09
+Soccer/MLS,2018,2038,espn fdcouk_mirror of_world schochastics wfr_fbref,2018-03-03,2018-12-09
+Soccer/MLS,2019,2105,espn fdcouk_mirror of_world schochastics wfr_fbref,2019-03-02,2019-11-10
+Soccer/Men's club friendly,2014,98,espn_site_api,2014-07-23,2014-08-18
+Soccer/Men's club friendly,2015,173,espn_site_api,2015-07-13,2015-09-05
+Soccer/Men's club friendly,2016,238,espn_site_api,2016-07-02,2016-10-25
+Soccer/Men's club friendly,2017,138,espn_site_api,2017-01-04,2017-12-30
+Soccer/Men's club friendly,2018,216,espn_site_api,2018-01-06,2018-12-15
+Soccer/Men's club friendly,2019,231,espn_site_api,2019-01-07,2019-11-13
+Soccer/Men's club friendly,2020,135,espn_site_api,2020-01-07,2020-11-15
+Soccer/Men's club friendly,2021,128,espn_site_api,2021-06-27,2021-12-14
+Soccer/Men's club friendly,2022,311,espn_site_api,2022-01-14,2022-12-30
+Soccer/Men's club friendly,2023,210,espn_site_api,2023-01-08,2023-12-22
+Soccer/Men's club friendly,2024,192,espn_site_api,2024-01-06,2024-11-15
+Soccer/Men's club friendly,2025,136,espn_site_api,2025-01-05,2025-11-14
+Soccer/Men's club friendly,2026,847,espn_site_api,2026-01-05,2026-12-13
+Soccer/Mexico Liga Premier Serie A,2021,12,wiki,2021-12-01,2021-12-18
+Soccer/Mexico Liga Premier Serie A,2022,34,wiki,2022-04-15,2022-11-13
+Soccer/Mexico Liga Premier Serie A,2023,20,wiki,2023-03-24,2023-04-29
+Soccer/Mexico Liga Premier Serie A,2024,50,wiki,2024-05-01,2024-12-22
+Soccer/Mexico Liga Premier Serie A,2025,22,wiki,2025-04-18,2025-05-11
+Soccer/Mexico Liga Premier Serie A,2026,30,wiki,2026-04-15,2026-05-09
+Soccer/NWSL,2013,147,espn wfr_fbref,2013-04-13,2013-09-01
+Soccer/NWSL,2014,164,espn wfr_fbref,2014-04-12,2014-08-31
+Soccer/NWSL,2015,179,espn wfr_fbref,2015-04-10,2015-10-02
+Soccer/NWSL,2016,204,espn wfr_fbref,2016-04-16,2016-10-09
+Soccer/NWSL,2017,245,espn wfr_fbref,2017-04-15,2017-10-14
+Soccer/NWSL,2019,222,espn wfr_fbref,2019-04-13,2019-10-27
+Soccer/NWSL,2021,248,espn wfr_fbref,2021-05-15,2021-11-20
+Soccer/NWSL,2022,274,espn wfr_fbref,2022-04-29,2022-10-30
+Soccer/NWSL,2023,274,espn wfr_fbref,2023-03-25,2023-11-12
+Soccer/NWSL,2024,377,espn wfr_fbref,2024-03-16,2024-11-24
+Soccer/NWSL,2025,329,espn wfr_fbref,2025-03-14,2025-11-23
+Soccer/NWSL,2026,494,espn nwslfan_espn,2026-03-14,2026-11-22
+Soccer/Prva Liga Republike Srpske,2012,91,rsssf,2012-03-10,2012-05-26
+Soccer/Saudi Pro League,2019,444,schochastics wfr_fbref,2019-01-10,2019-12-30
+Soccer/Saudi Pro League,2020,442,schochastics wfr_fbref,2020-01-07,2020-12-31
+Soccer/Saudi Pro League,2021,542,schochastics wfr_fbref,2021-01-01,2021-12-31
+Soccer/Saudi Pro League,2022,510,espn schochastics wfr_fbref,2022-01-01,2022-12-31
+Soccer/Saudi Pro League,2023,972,espn schochastics wfr_fbref,2023-01-05,2023-12-30
+Soccer/Saudi Pro League,2024,876,espn of_world schochastics wfr_fbref,2024-02-07,2024-12-07
+Soccer/Saudi Pro League,2025,839,espn of_world schochastics wfr_fbref,2025-01-09,2025-12-31
+Soccer/Saudi Pro League,2026,477,espn open_matchday,2026-01-02,2026-12-15
+Soccer/Serie A,2011,100,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2011-12-17,2011-12-21
+Soccer/Serie A,2012,1999,engsoccerdata espn fdcouk_mirror schochastics wfr_fbref,2012-01-07,2012-12-22
+Soccer/Slovakia Slovnaft Cup,2012,50,wikipedia_en,2012-03-07,2012-11-06
+Soccer/Slovakia Slovnaft Cup,2013,56,wikipedia_en,2013-04-09,2013-11-06
+Soccer/Slovakia Slovnaft Cup,2014,60,wikipedia_en,2014-04-08,2014-11-25
+Soccer/Slovakia Slovnaft Cup,2015,66,wikipedia_en,2015-03-03,2015-11-11
+Soccer/Slovakia Slovnaft Cup,2016,9,wikipedia_en,2016-03-15,2016-04-29
+Soccer/Slovakia Slovnaft Cup,2017,9,wikipedia_en,2017-03-07,2017-05-01
+Soccer/Slovakia Slovnaft Cup,2018,9,wikipedia_en,2018-03-13,2018-05-01
+Soccer/Slovakia Slovnaft Cup,2019,9,wikipedia_en,2019-03-12,2019-05-01
+Soccer/Slovakia Slovnaft Cup,2020,9,wikipedia_en,2020-03-04,2020-07-08
+Soccer/Slovakia Slovnaft Cup,2021,9,wikipedia_en,2021-04-13,2021-05-19
+Soccer/Slovakia Slovnaft Cup,2022,9,wikipedia_en,2022-03-15,2022-05-08
+Soccer/Slovakia Slovnaft Cup,2023,9,wikipedia_en,2023-02-28,2023-05-01
+Soccer/Slovakia Slovnaft Cup,2024,9,wikipedia_en,2024-02-28,2024-05-01
+Soccer/Slovakia Slovnaft Cup,2025,5,wikipedia_en,2025-04-01,2025-05-01
+Soccer/Slovakia Slovnaft Cup,2026,5,wikipedia_en,2026-03-17,2026-05-01
+Soccer/UAE Pro League,2011,12,schochastics,2011-12-22,2011-12-30
+Soccer/UAE Pro League,2012,260,rsssf schochastics,2012-01-04,2012-12-16
+Soccer/UAE Pro League,2013,349,rsssf schochastics,2013-01-26,2013-12-27
+Soccer/UAE Pro League,2014,375,rsssf schochastics,2014-01-02,2014-12-22
+Soccer/UAE Pro League,2015,364,rsssf schochastics,2015-02-04,2015-12-30
+Soccer/UAE Pro League,2016,362,rsssf schochastics,2016-01-04,2016-12-31
+Soccer/UAE Pro League,2017,316,rsssf schochastics,2017-01-10,2017-12-08
+Soccer/UAE Pro League,2018,314,rsssf schochastics,2018-01-08,2018-12-14
+Soccer/UAE Pro League,2019,338,rsssf schochastics,2019-02-04,2019-12-28
+Soccer/UAE Pro League,2020,273,rsssf schochastics,2020-01-01,2020-12-31
+Soccer/UAE Pro League,2021,369,rsssf schochastics,2021-01-01,2021-12-31
+Soccer/UAE Pro League,2022,364,rsssf schochastics,2022-01-08,2022-12-25
+Soccer/UAE Pro League,2023,363,rsssf schochastics,2023-01-22,2023-12-24
+Soccer/UAE Pro League,2024,333,rsssf schochastics,2024-02-13,2024-12-17
+Soccer/UAE Pro League,2025,254,rsssf schochastics,2025-01-05,2025-09-21
+Soccer/UAE Pro League,2026,71,open_matchday,2026-08-14,2026-12-13
+Soccer/UEFA Conference League Qualifying,2021,564,espn_site_api schochastics_football_data,2021-07-06,2021-08-26
+Soccer/UEFA Conference League Qualifying,2022,548,espn_site_api schochastics_football_data,2022-07-05,2022-08-25
+Soccer/UEFA Conference League Qualifying,2023,552,espn_site_api schochastics_football_data,2023-07-12,2023-08-31
+Soccer/UEFA Conference League Qualifying,2026,258,espn_site_api,2026-07-07,2026-08-27
+Soccer/UEFA Europa League,2012,615,espn_site_api schochastics_football_data worldfootballr_fbref,2012-02-14,2012-12-07
+Soccer/UEFA Europa League,2013,615,espn_site_api schochastics_football_data worldfootballr_fbref,2013-02-14,2013-12-12
+Soccer/UEFA Europa League,2014,615,espn_site_api schochastics_football_data worldfootballr_fbref,2014-02-20,2014-12-11
+Soccer/UEFA Europa League,2015,615,espn_site_api schochastics_football_data worldfootballr_fbref,2015-02-19,2015-12-10
+Soccer/UEFA Europa League,2016,615,espn_site_api schochastics_football_data worldfootballr_fbref,2016-02-16,2016-12-09
+Soccer/UEFA Europa League,2017,615,espn_site_api schochastics_football_data worldfootballr_fbref,2017-02-16,2017-12-07
+Soccer/UEFA Europa League,2018,615,espn_site_api schochastics_football_data worldfootballr_fbref,2018-02-13,2018-12-13
+Soccer/UEFA Europa League,2019,615,espn_site_api schochastics_football_data worldfootballr_fbref,2019-02-12,2019-12-12
+Soccer/UEFA Europa League Qualifying,2012,545,espn_site_api schochastics_football_data,2012-07-03,2012-08-30
+Soccer/UEFA Europa League Qualifying,2013,510,espn_site_api schochastics_football_data,2013-07-02,2013-08-30
+Soccer/UEFA Europa League Qualifying,2014,554,espn_site_api schochastics_football_data,2014-07-01,2014-08-28
+Soccer/UEFA Europa League Qualifying,2015,540,espn_site_api schochastics_football_data,2015-06-30,2015-08-27
+Soccer/UEFA Europa League Qualifying,2016,526,espn_site_api schochastics_football_data,2016-06-28,2016-08-25
+Soccer/UEFA Europa League Qualifying,2017,536,espn_site_api schochastics_football_data,2017-06-29,2017-08-24
+Soccer/UEFA Europa League Qualifying,2018,628,espn_site_api schochastics_football_data,2018-06-26,2018-08-30
+Soccer/UEFA Europa League Qualifying,2019,628,espn_site_api schochastics_football_data,2019-06-27,2019-08-29
+Soccer/UEFA Europa League Qualifying,2020,314,espn_site_api schochastics_football_data,2020-08-18,2020-10-01
+Soccer/UEFA Europa League Qualifying,2021,72,espn_site_api schochastics_football_data,2021-08-03,2021-08-26
+Soccer/UEFA Europa League Qualifying,2022,68,espn_site_api schochastics_football_data,2022-08-04,2022-08-25
+Soccer/UEFA Europa League Qualifying,2023,68,espn_site_api schochastics_football_data,2023-08-08,2023-08-31
+Soccer/UEFA Europa League Qualifying,2026,80,espn_site_api,2026-07-09,2026-08-27
+Soccer/UEFA Women's Champions League Qualifying,2012,48,wikipedia_en,2012-08-11,2012-08-16
+Soccer/UEFA Women's Champions League Qualifying,2013,48,wikipedia_en,2013-08-08,2013-08-13
+Soccer/UEFA Women's Champions League Qualifying,2014,48,wikipedia_en,2014-08-09,2014-08-14
+Soccer/UEFA Women's Champions League Qualifying,2015,48,wikipedia_en,2015-08-11,2015-08-16
+Soccer/UEFA Women's Champions League Qualifying,2016,54,wikipedia_en,2016-08-23,2016-08-28
+Soccer/UEFA Women's Champions League Qualifying,2017,60,wikipedia_en,2017-08-22,2017-08-28
+Soccer/UEFA Women's Champions League Qualifying,2018,60,wikipedia_en,2018-08-07,2018-08-13
+Soccer/UEFA Women's Champions League Qualifying,2019,60,wikipedia_en,2019-08-07,2019-08-13
+Soccer/UEFA Women's Champions League Qualifying,2020,30,wikipedia_en,2020-11-03,2020-11-19
+Soccer/UEFA Women's Champions League Qualifying,2021,81,wikipedia_en,2021-08-17,2021-09-09
+Soccer/UEFA Women's Champions League Qualifying,2022,80,wikipedia_en,2022-08-18,2022-09-29
+Soccer/UEFA Women's Champions League Qualifying,2023,78,wikipedia_en,2023-09-06,2023-10-18
+Soccer/UEFA Women's Champions League Qualifying,2024,82,wikipedia_en,2024-09-04,2024-09-26
+Soccer/UEFA Women's Champions League Qualifying,2025,78,wikipedia_en,2025-07-30,2025-09-18
+Soccer/UEFA Women's Champions League Qualifying,2026,80,espn_site_api,2026-07-22,2026-09-02
+Soccer/UEFA Women's Europa Cup,2025,69,espn_site_api,2025-09-10,2025-11-20
+Soccer/UEFA Women's Europa Cup,2026,88,espn_site_api wikipedia_en,2026-02-11,2026-11-12
+Soccer/Uganda Premier League,2012,184,rsssf schochastics,2012-09-25,2012-12-28
+Soccer/Uganda Premier League,2013,535,rsssf schochastics,2013-01-01,2013-12-06
+Soccer/Uganda Premier League,2014,465,rsssf schochastics,2014-02-07,2014-12-27
+Soccer/Uganda Premier League,2015,447,rsssf schochastics,2015-02-17,2015-12-29
+Soccer/Uganda Premier League,2016,420,rsssf schochastics,2016-02-23,2016-12-10
+Soccer/Uganda Premier League,2017,463,rsssf schochastics,2017-02-07,2017-12-23
+Soccer/Uganda Premier League,2018,443,rsssf schochastics,2018-02-10,2018-12-30
+Soccer/Uganda Premier League,2019,513,rsssf schochastics,2019-01-03,2019-12-03
+Soccer/Uganda Premier League,2020,234,rsssf schochastics,2020-01-07,2020-12-20
+Soccer/Uganda Premier League,2021,552,rsssf schochastics,2021-02-06,2021-12-29
+Soccer/Uganda Premier League,2022,489,rsssf schochastics,2022-01-04,2022-12-21
+Soccer/Uganda Premier League,2023,523,of_world rsssf schochastics,2023-02-09,2023-12-30
+Soccer/Uganda Premier League,2024,675,of_world rsssf schochastics,2024-01-02,2024-12-30
+Soccer/Uganda Premier League,2025,582,of_world rsssf schochastics,2025-01-02,2025-12-18
+Soccer/Uganda Premier League,2026,388,of_world rsssf,2026-01-06,2026-11-12
+Soccer/Uzbekistan Pro Liga,2022,110,wiki,2022-03-05,2022-11-21
+Soccer/Uzbekistan Pro Liga,2023,110,wiki,2023-03-15,2023-10-25
+Soccer/Uzbekistan Pro Liga,2024,112,wiki,2024-03-12,2024-11-28
+Soccer/Uzbekistan Pro Liga,2025,60,wiki,2025-04-03,2025-11-09
+Soccer/Uzbekistan Pro Liga,2026,180,wiki,2026-04-05,2026-12-11
+Soccer/Venezuela Primera Division,2011,18,espn schochastics,2011-12-17,2011-12-18
+Soccer/Venezuela Primera Division,2012,624,espn schochastics,2012-01-14,2012-12-09
+Soccer/Venezuela Primera Division,2013,627,espn schochastics,2013-01-19,2013-12-15
+Soccer/Venezuela Primera Division,2014,791,espn schochastics wfr_fbref,2014-01-11,2014-12-14
+Soccer/Venezuela Primera Division,2015,1114,espn schochastics wfr_fbref,2015-01-10,2015-12-13
+Soccer/Venezuela Primera Division,2016,1228,espn schochastics wfr_fbref,2016-01-28,2016-12-11
+Soccer/Venezuela Primera Division,2017,1003,espn schochastics wfr_fbref,2017-01-28,2017-12-17
+Soccer/Venezuela Primera Division,2018,1008,espn schochastics wfr_fbref,2018-01-27,2018-12-06
+Soccer/Venezuela Primera Division,2019,1166,espn schochastics wfr_fbref,2019-01-26,2019-12-16
+Soccer/Venezuela Primera Division,2020,444,espn schochastics wfr_fbref,2020-01-30,2020-12-16
+Soccer/Venezuela Primera Division,2021,907,espn schochastics wfr_fbref,2021-04-11,2021-12-11
+Soccer/Venezuela Primera Division,2022,830,espn schochastics wfr_fbref,2022-02-24,2022-10-30
+Soccer/Venezuela Primera Division,2023,636,espn schochastics wfr_fbref,2023-02-03,2023-11-25
+Soccer/Venezuela Primera Division,2024,433,espn schochastics,2024-02-02,2024-12-08
+Soccer/Venezuela Primera Division,2025,597,espn schochastics wfr_fbref,2025-01-24,2025-12-06
+Soccer/Venezuela Primera Division,2026,233,espn,2026-01-29,2026-12-12
+Tennis/ATP Almaty,2024,54,sackmann_atp_fork tml_atp,2024-10-14,2024-10-14
+Tennis/ATP Challenger Tour,2015,4993,sackmann_atp_fork,2015-01-05,2015-11-23
+Tennis/ATP Challenger Tour,2016,5127,sackmann_atp_fork,2016-01-04,2016-11-21
+Tennis/ATP Challenger Tour,2017,4783,sackmann_atp_fork,2017-01-02,2017-11-20
+Tennis/ATP Challenger Tour,2018,5039,sackmann_atp_fork,2018-01-01,2018-12-31
+Tennis/ATP Challenger Tour,2019,7241,sackmann_atp_fork,2019-01-07,2019-11-18
+Tennis/ATP Challenger Tour,2020,2242,sackmann_atp_fork,2020-01-06,2020-11-30
+Tennis/ATP Challenger Tour,2021,4533,sackmann_atp_fork,2021-01-17,2021-12-13
+Tennis/ATP Challenger Tour,2022,5688,sackmann_atp_fork,2022-01-03,2022-11-28
+Tennis/ATP Challenger Tour,2023,6030,sackmann_atp_fork,2023-01-01,2023-11-27
+Tennis/ATP Challenger Tour,2024,6425,sackmann_atp_fork,2024-01-01,2024-12-30
+Tennis/ATP Challenger Tour,2025,6559,sackmann_atp_fork,2025-01-06,2025-11-24
+Tennis/ATP Challenger Tour,2026,3374,sackmann_atp_fork,2026-01-05,2026-06-01
+Tennis/ATP Stockholm Open,2013,78,sackmann_atp_fork tdcouk_dagbolade tml_atp,2013-10-14,2013-10-20
+Tennis/ATP Stockholm Open,2023,81,sackmann_atp_fork tdcouk_dagbolade tml_atp,2023-10-16,2023-10-22
+Tennis/ATP Winston-Salem,2012,141,sackmann_atp_fork tdcouk_dagbolade tml_atp,2012-08-19,2012-08-25
+Tennis/ATP Winston-Salem,2013,141,sackmann_atp_fork tdcouk_dagbolade tml_atp,2013-08-18,2013-08-24
+Tennis/ATP Winston-Salem,2014,138,sackmann_atp_fork tdcouk_dagbolade tml_atp,2014-08-17,2014-08-23
+Tennis/ATP Winston-Salem,2016,138,sackmann_atp_fork tdcouk_dagbolade tml_atp,2016-08-21,2016-08-27
+Tennis/ATP Winston-Salem,2017,141,sackmann_atp_fork tdcouk_dagbolade tml_atp,2017-08-20,2017-08-26
+Tennis/ATP Winston-Salem,2018,138,sackmann_atp_fork tdcouk_dagbolade tml_atp,2018-08-19,2018-08-25
+Tennis/ATP Winston-Salem,2021,141,sackmann_atp_fork tdcouk_dagbolade tml_atp,2021-08-22,2021-08-28
+Tennis/ITF M15,2018,31,sackmann_atp_fork,2018-12-31,2018-12-31
+Tennis/ITF M15,2019,11660,sackmann_atp_fork,2019-01-07,2019-12-30
+Tennis/ITF M15,2020,3486,sackmann_atp_fork,2020-01-06,2020-12-28
+Tennis/ITF M15,2021,8492,sackmann_atp_fork,2021-01-04,2021-12-27
+Tennis/ITF M15,2022,9882,sackmann_atp_fork,2022-01-03,2022-12-26
+Tennis/ITF M15,2023,9720,sackmann_atp_fork,2023-01-02,2023-12-25
+Tennis/ITF M15,2024,11093,sackmann_atp_fork,2024-01-01,2024-12-16
+Tennis/ITF M15,2025,11258,sackmann_atp_fork,2025-01-06,2025-12-29
+Tennis/ITF M15,2026,4353,sackmann_atp_fork,2026-01-05,2026-06-01
+Tennis/ITF M25,2018,60,sackmann_atp_fork,2018-12-31,2018-12-31
+Tennis/ITF M25,2019,4775,sackmann_atp_fork,2019-01-07,2019-11-18
+Tennis/ITF M25,2020,1075,sackmann_atp_fork,2020-01-06,2020-10-26
+Tennis/ITF M25,2021,3293,sackmann_atp_fork,2021-02-01,2021-12-06
+Tennis/ITF M25,2022,6371,sackmann_atp_fork,2022-01-03,2022-11-28
+Tennis/ITF M25,2023,7843,sackmann_atp_fork,2023-01-02,2023-11-27
+Tennis/ITF M25,2024,7311,sackmann_atp_fork,2024-01-01,2024-12-30
+Tennis/ITF M25,2025,6550,sackmann_atp_fork,2025-01-06,2025-12-29
+Tennis/ITF M25,2026,2526,sackmann_atp_fork,2026-01-05,2026-06-01
+Tennis/US Open Men's Qualifying,2012,112,sackmann_atp_fork,2012-08-27,2012-08-27
+Tennis/US Open Men's Qualifying,2013,112,sackmann_atp_fork,2013-08-26,2013-08-26
+Tennis/US Open Men's Qualifying,2014,112,sackmann_atp_fork,2014-08-25,2014-08-25
+Tennis/US Open Men's Qualifying,2015,112,sackmann_atp_fork,2015-08-31,2015-08-31
+Tennis/US Open Men's Qualifying,2016,112,sackmann_atp_fork,2016-08-29,2016-08-29
+Tennis/US Open Men's Qualifying,2017,112,sackmann_atp_fork,2017-08-28,2017-08-28
+Tennis/US Open Men's Qualifying,2018,112,sackmann_atp_fork,2018-08-27,2018-08-27
+Tennis/US Open Men's Qualifying,2019,112,sackmann_atp_fork,2019-08-26,2019-08-26
+Tennis/US Open Men's Qualifying,2023,112,sackmann_atp_fork,2023-08-28,2023-08-28
+Tennis/US Open Men's Qualifying,2025,112,sackmann_atp_fork,2025-08-25,2025-08-25
+Tennis/WTA 125,2012,61,sackmann_wta_fork,2012-10-29,2012-11-05
+Tennis/WTA 125,2013,123,sackmann_wta_fork,2013-02-11,2013-11-04
+Tennis/WTA 125,2014,155,sackmann_wta_fork,2014-07-21,2014-11-03
+Tennis/WTA 125,2015,124,sackmann_wta_fork,2015-07-27,2015-11-09
+Tennis/WTA 125,2016,155,sackmann_wta_fork,2016-03-14,2016-11-21
+Tennis/WTA 125,2017,186,sackmann_wta_fork,2017-09-04,2017-11-20
+Tennis/WTA 125,2018,308,sackmann_wta_fork,2018-01-22,2018-11-12
+Tennis/WTA 125,2019,371,sackmann_wta_fork,2019-01-21,2019-11-11
+Tennis/WTA 125,2020,216,sackmann_wta_fork,2020-01-27,2020-08-31
+Tennis/WTA 125,2021,454,sackmann_wta_fork,2021-05-03,2021-12-20
+Tennis/WTA 125,2022,739,sackmann_wta_fork,2022-03-28,2022-12-12
+Tennis/WTA 125,2023,906,sackmann_wta_fork,2023-01-30,2023-12-11
+Tennis/WTA 125,2024,1110,sackmann_wta_fork,2024-01-01,2024-12-30
+Tennis/WTA 125,2025,1568,sackmann_wta_fork,2025-02-03,2025-12-08
+Tennis/WTA 125,2026,557,sackmann_wta_fork,2026-01-05,2026-04-27
+Tennis/WTA Korea Open,2012,60,sackmann_wta_fork tdcouk_dagbolade,2012-09-17,2012-09-23
+Tennis/WTA Korea Open,2013,62,sackmann_wta_fork tdcouk_dagbolade,2013-09-16,2013-09-22
+Tennis/WTA Korea Open,2014,62,sackmann_wta_fork tdcouk_dagbolade,2014-09-15,2014-09-21
+Tennis/WTA Korea Open,2016,62,sackmann_wta_fork tdcouk_dagbolade,2016-09-19,2016-09-25
+Tennis/WTA Korea Open,2017,62,sackmann_wta_fork tdcouk_dagbolade,2017-09-18,2017-09-24
+Tennis/WTA Korea Open,2018,62,sackmann_wta_fork tdcouk_dagbolade,2018-09-17,2018-09-23
+Tennis/WTA Korea Open,2021,24,sackmann_wta_fork,2021-12-20,2021-12-20
+Tennis/WTA Korea Open,2023,62,sackmann_wta_fork tdcouk_dagbolade,2023-10-09,2023-10-15
+Tennis/WTA Limoges (date conflict),2014,31,sackmann_wta_fork,2014-11-03,2014-11-03
+Tennis/WTA Limoges (date conflict),2015,31,sackmann_wta_fork,2015-11-09,2015-11-09
+Tennis/WTA Limoges (date conflict),2016,31,sackmann_wta_fork,2016-11-14,2016-11-14
+Tennis/WTA Limoges (date conflict),2017,31,sackmann_wta_fork,2017-11-06,2017-11-06
+Tennis/WTA Limoges (date conflict),2018,31,sackmann_wta_fork,2018-11-05,2018-11-05
+Tennis/WTA Limoges (date conflict),2019,31,sackmann_wta_fork,2019-12-16,2019-12-16
+Tennis/WTA Limoges (date conflict),2021,31,sackmann_wta_fork,2021-12-13,2021-12-13
+Tennis/WTA Limoges (date conflict),2022,29,sackmann_wta_fork,2022-12-12,2022-12-12
+Tennis/WTA Limoges (date conflict),2023,28,sackmann_wta_fork,2023-12-11,2023-12-11
+Tennis/WTA Limoges (date conflict),2024,31,sackmann_wta_fork,2024-12-09,2024-12-09
+Tennis/WTA Limoges (date conflict),2025,31,sackmann_wta_fork,2025-12-08,2025-12-08
+Tennis/WTA Singapore,2025,31,sackmann_wta_fork,2025-01-27,2025-01-27

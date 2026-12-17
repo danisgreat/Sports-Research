@@ -1,0 +1,43 @@
+scope,years,reason
+Soccer/AFC Champions League Elite,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16; no match of this competition between 16 and 31 Dec 2011 in the source
+Soccer/AFC Champions League Elite,2026,SOURCE_ENDS_2025: schochastics results end 2025-09-18
+Soccer/AFC Champions League Two,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16; no match of this competition between 16 and 31 Dec 2011 in the source
+Soccer/AFC Champions League Two,2026,SOURCE_ENDS_2025: schochastics results end 2025-09-18
+Soccer/ASEAN Cup,2011 2013 2015 2017 2019 2020,"COMPETITION_NOT_HELD: no AFF/ASEAN Championship finals match is dated in this year in martj42/international_results (finals were played 2012, 2014, 2016, 2018, Dec 2021-Jan 2022, Dec 2022-Jan 2023, 2024); qualification is a separate scope"
+Soccer/Armenian Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Australia Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Bolivia Copa de la Division Profesional,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,COMPETITION_NOT_HELD_OR_NO_SOURCE: to my knowledge this cup was introduced in 2023; no GitHub-hosted source found for any year
+Soccer/Bolivia Copa de la Division Profesional,2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Cambodia KCC Pre-Season Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/China FA Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Copa Libertadores,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16 and the sources held here (schochastics; fbref-derived) have no match of this competition dated 16-31 Dec 2011
+Soccer/Coppa Italia,2011,SOURCE_STARTS_2014: no GitHub-hosted source found before Aug 2014 (not checked whether any 2011-12 tie fell on 16-31 Dec 2011)
+Soccer/Coppa Italia,2012 2013,SOURCE_STARTS_2014: fbref-derived file starts with the 2014-15 season (Aug 2014); openfootball starts 2020-21
+Soccer/Coppa Italia,2026,SOURCE_ENDS_2025: openfootball ends with the May 2025 final; no 2025-26 or later file
+Soccer/Coupang Play Series,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021,"COMPETITION_NOT_HELD: the Coupang Play Series exhibition matches began in July 2022 (general knowledge, not from a captured file)"
+Soccer/Coupang Play Series,2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Czech MOL Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,SOURCE_STARTS_2024: openfootball has only the 2024-25 season file for this cup; nothing GitHub-hosted found for earlier seasons
+Soccer/Czech MOL Cup,2026,SOURCE_ENDS_2025: openfootball has only the 2024-25 season file
+Soccer/Denmark DBU Pokalen,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,SOURCE_STARTS_2024: openfootball has only the 2024-25 season file for this cup; nothing GitHub-hosted found for earlier seasons
+Soccer/Denmark DBU Pokalen,2026,SOURCE_ENDS_2025: openfootball has only the 2024-25 season file
+Soccer/EFL Cup,2011,NO_MATCHES_IN_WINDOW: no EFL Cup match between 16 and 31 Dec 2011 (2011-12 semi-finals were in Jan 2012)
+Soccer/EFL Cup,2026,SOURCE_ENDS_2025: openfootball ends with the Mar 2025 final; no 2025-26 or later file
+Soccer/FIFA Intercontinental Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,"COMPETITION_NOT_HELD: FIFA Intercontinental Cup first played Sep-Dec 2024; its predecessor (annual FIFA Club World Cup, 2011-2023) is in the schochastics raw file under 'Fifa Club' but was not mapped to this scope"
+Soccer/FIFA Intercontinental Cup,2026,SOURCE_ENDS_2025: schochastics ends 2025-09 (only the first 2025 match is present); no source for 2026
+Soccer/Israel State Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,SOURCE_STARTS_2024: openfootball has only the 2024-25 season file for this cup; nothing GitHub-hosted found for earlier seasons
+Soccer/Israel State Cup,2026,SOURCE_ENDS_2025: openfootball has only the 2024-25 season file
+Soccer/J.League Levain Cup,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16; the 2011 edition ended in October 2011 (competition calendar from general knowledge; no source file held for this cup)
+Soccer/Leagues Cup,2011 2012 2013 2014 2015 2016 2017 2018 2020 2022,"COMPETITION_NOT_HELD: Leagues Cup was first played in 2019; the 2020 edition was cancelled and none was held in 2022 (stated from general knowledge, not from a captured file)"
+Soccer/Leagues Cup,2019 2021 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Men's club friendly,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/Slovakia Slovnaft Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)
+Soccer/UEFA Champions League,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16 and the sources held here (schochastics; fbref-derived) have no match of this competition dated 16-31 Dec 2011
+Soccer/UEFA Conference League Qualifying,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020,COMPETITION_NOT_HELD: first UEFA Conference League qualifying round was July 2021
+Soccer/UEFA Conference League Qualifying,2026,SOURCE_ENDS_2025: schochastics results end 2025-09; openfootball has qualifying files only for 2024-25 and 2025-26; nothing GitHub-hosted for summer 2026 found
+Soccer/UEFA Europa League,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16 and the sources held here (schochastics; fbref-derived) have no match of this competition dated 16-31 Dec 2011
+Soccer/UEFA Europa League Qualifying,2011,NO_MATCHES_IN_WINDOW: the window opens 2011-12-16; no match of this competition between 16 and 31 Dec 2011 in the source
+Soccer/UEFA Europa League Qualifying,2026,SOURCE_ENDS_2025: schochastics results end 2025-09; openfootball has qualifying files only for 2024-25 and 2025-26; nothing GitHub-hosted for summer 2026 found
+Soccer/UEFA Nations League,2011 2012 2013 2014 2015 2016 2017,COMPETITION_NOT_HELD: first UEFA Nations League match was 6 Sep 2018 (martj42/international_results has no earlier row)
+Soccer/UEFA Women's Champions League Qualifying,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17); the fbref-derived UEFA Women's Champions League file has only the main rounds (round of 32 / group stage onward)
+Soccer/UEFA Women's Europa Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024,"COMPETITION_NOT_HELD: the UEFA Women's Europa Cup started in the 2025-26 season (general knowledge, not from a captured file)"
+Soccer/UEFA Women's Europa Cup,2025 2026,NO_GITHUB_HOSTED_SOURCE: no openly published GitHub-hosted results dataset found for this competition (searched repositories and code search on 2026-12-17)

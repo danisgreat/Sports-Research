@@ -1,0 +1,27 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Cricket/Namibia T20I Tri-Series,2024,cricsheet_org_all_json_2026_12_16,6,2024-09-29,2024-10-05,T20:6
+Cricket/Namibia T20I Tri-Series,2024,wikipedia_en_cricket_pages_2026_12_17,6,2024-09-29,2024-10-05,T20:6
+Cricket/ODI Tri-Series,2012,cricsheet_org_all_json_2026_12_16,15,2012-02-05,2012-03-08,ODI:12 ODI_DLS:2 ODI_TIE:1
+Cricket/ODI Tri-Series,2012,wikipedia_en_cricket_pages_2026_12_17,15,2012-02-05,2012-03-08,ODI:12 ODI_DLS:2 ODI_TIE:1
+Cricket/ODI Tri-Series,2013,cricsheet_org_all_json_2026_12_16,7,2013-06-28,2013-07-11,ODI:4 ODI_DLS:3
+Cricket/ODI Tri-Series,2013,wikipedia_en_cricket_pages_2026_12_17,7,2013-06-28,2013-07-11,ODI:4 ODI_DLS:3
+Cricket/ODI Tri-Series,2014,cricsheet_org_all_json_2026_12_16,7,2014-08-25,2014-09-06,ODI:7
+Cricket/ODI Tri-Series,2014,wikipedia_en_cricket_pages_2026_12_17,7,2014-08-25,2014-09-06,ODI:7
+Cricket/ODI Tri-Series,2015,cricsheet_org_all_json_2026_12_16,7,2015-01-12,2015-02-01,ODI:7
+Cricket/ODI Tri-Series,2015,wikipedia_en_cricket_pages_2026_12_17,11,2015-01-08,2015-02-01,ODI:11
+Cricket/ODI Tri-Series,2016,cricsheet_org_all_json_2026_12_16,15,2016-06-03,2016-11-27,ODI:13 ODI_DLS:1 ODI_TIE:1
+Cricket/ODI Tri-Series,2016,wikipedia_en_cricket_pages_2026_12_17,15,2016-06-03,2016-11-27,ODI:13 ODI_DLS:1 ODI_TIE:1
+Cricket/ODI Tri-Series,2017,cricsheet_org_all_json_2026_12_16,8,2017-01-22,2017-05-24,ODI:8
+Cricket/ODI Tri-Series,2017,wikipedia_en_cricket_pages_2026_12_17,8,2017-01-22,2017-05-24,ODI:8
+Cricket/ODI Tri-Series,2018,cricsheet_org_all_json_2026_12_16,13,2018-01-11,2018-01-27,ODI:13
+Cricket/ODI Tri-Series,2018,wikipedia_en_cricket_pages_2026_12_17,13,2018-01-11,2018-01-27,ODI:13
+Cricket/ODI Tri-Series,2019,cricsheet_org_all_json_2026_12_16,6,2019-05-05,2019-05-17,ODI:5 ODI_DLS:1
+Cricket/ODI Tri-Series,2019,wikipedia_en_cricket_pages_2026_12_17,6,2019-05-05,2019-05-17,ODI:5 ODI_DLS:1
+Cricket/ODI Tri-Series,2025,cricsheet_org_all_json_2026_12_16,4,2025-02-08,2025-02-14,ODI:4
+Cricket/ODI Tri-Series,2025,wikipedia_en_cricket_pages_2026_12_17,4,2025-02-08,2025-02-14,ODI:4
+Cricket/Women's T20 Asia Cup,2012,cricsheet_org_all_json_2026_12_16,4,2012-10-28,2012-10-31,T20:4
+Cricket/Women's T20 Asia Cup,2012,wikipedia_en_cricket_pages_2026_12_17,14,2012-10-24,2012-10-31,T20:14
+Cricket/Women's T20 Asia Cup,2016,cricsheet_org_all_json_2026_12_16,1,2016-12-04,2016-12-04,T20:1
+Cricket/Women's T20 Asia Cup,2016,wikipedia_en_cricket_pages_2026_12_17,16,2016-11-26,2016-12-04,T20:16
+Cricket/Women's T20 Asia Cup,2018,cricsheet_org_all_json_2026_12_16,15,2018-06-03,2018-06-10,T20:15
+Cricket/Women's T20 Asia Cup,2018,wikipedia_en_cricket_pages_2026_12_17,16,2018-06-03,2018-06-10,T20:16

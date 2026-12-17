@@ -1,0 +1,2 @@
+scope,date,home,away,source_a,score_a,source_b,score_b,ref,note
+Basketball/NCAA Division I Men,2013-02-09,New Orleans Privateers,Houston Christian Huskies,sdv_espn_mbb,68-75,sdv_espn_mbb,68-75,ESPN:330402443 vs ESPN:400419060,"same game listed under two ids in one source, same score; first id kept in matches.csv, second dropped"

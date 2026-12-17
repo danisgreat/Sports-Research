@@ -1,0 +1,26 @@
+check,item,value
+espn_cfb_sched,skipped_rows,"{""not_completed"": 62, ""no_score"": 8, ""zero_zero"": 31, ""offseason_allstar"": 37, ""cancelled_or_postponed"": 168}"
+espn_cfb_sched vs cfbd_sched,games_in_both_with_scores,30413
+espn_cfb_sched vs cfbd_sched,score_disagreements,0
+espn_cfb_sched vs cfbd_sched,home_team_name_differs,3332
+espn_cfb_sched vs cfbd_sched,start_date_differs,0
+espn_cfb_sched vs cfbd_sched,cfbd_game_ids_missing_from_espn_table,0
+ngs_sched,preseason_rows_without_scores,69
+ngs_sched,preseason_rows_with_scores_but_no_team_names,1
+ngs_sched,preseason_rows_final_0_0_left_out,1
+daattali_cfl,preseason_rows_left_out,26
+dentearl_npb vs armstjc_npb 2018-2020,agree,2425
+dentearl_npb vs armstjc_npb 2018-2020,agree_on_date_and_score_but_armstjc_team_names_are_undecided,11
+dentearl_npb vs armstjc_npb 2018-2020,in_dentearl_only,0
+dentearl_npb vs armstjc_npb 2018-2020,in_armstjc_only,5
+armstjc_milb,rows_not_final_left_out,"{""Cancelled"": 212, ""Forfeit: Willful rule violation"": 2, ""Postponed"": 701}"
+pickgold_lmb,rows_left_out,"{""not_statsapi_id_winter_rows"": 122, ""exhibition_or_allstar"": 3, ""before_opening_day"": 0, ""not_final"": 4}"
+"pickgold_lmb vs axelmora_lmb (2025 to 6 Jul, 2026 to 10 May)",axelmora_games,845
+"pickgold_lmb vs axelmora_lmb (2025 to 6 Jul, 2026 to 10 May)",agree_date_and_score,843
+"pickgold_lmb vs axelmora_lmb (2025 to 6 Jul, 2026 to 10 May)",missing_in_pickgold,0
+lokcyi_cpbl vs derek_cpbl 2026,finished_in_both_and_agree,349
+lokcyi_cpbl vs derek_cpbl 2026,finished_only_in_lokcyi,19
+lokcyi_cpbl vs derek_cpbl 2026,finished_only_in_derek,2
+all,rows_outside_window_dropped,4862
+all,rows_in_years_that_are_not_gaps_dropped,10505
+all,doubleheader_later_games_tagged,850

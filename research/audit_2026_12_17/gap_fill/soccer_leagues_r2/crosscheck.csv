@@ -1,0 +1,92 @@
+scope,first_pass_source,original_source,compared,agree,disagree,first_pass_source_type,first_pass_rows_in_shared_years,original_rows_in_shared_years,shared_years,agree_with_date_off_by_1,first_pass_rows_team_not_matched,first_pass_rows_not_found_in_original,disagreement_types
+Soccer/2. Bundesliga,engsoccerdata,espn,9,9,0,original,9,9,2011,0,0,0,
+Soccer/2. Bundesliga,fdcouk_mirror,espn,7,7,0,workaround,9,9,2011,0,2,0,
+Soccer/Algeria Ligue 1,of_world,rsssf,81,81,0,original,81,202,2023,0,0,0,
+Soccer/Algeria Ligue 1,schochastics,rsssf,2961,2959,2,original,2995,2992,"2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",13,0,34,DATE=1;SCORE=1
+Soccer/Allsvenskan,fdcouk_mirror,espn,3578,3574,4,workaround,3624,3590,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",0,6,40,SCORE=4
+Soccer/Allsvenskan,of_europe,espn,533,533,0,original,533,720,"2023,2024,2025",0,0,0,
+Soccer/Allsvenskan,open_matchday,espn,103,103,0,workaround,107,240,2026,0,4,0,
+Soccer/Allsvenskan,schochastics,espn,3289,3287,2,original,3311,3350,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",0,0,22,SCORE=2
+Soccer/Allsvenskan,swe_tm,espn,3338,3335,3,workaround,3360,3350,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",3,0,22,SCORE=3
+Soccer/Allsvenskan,wfr_fbref,espn,2809,2808,1,workaround,2831,2878,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",0,4,18,SCORE=1
+Soccer/Argentina Liga Profesional,of_southamerica,espn,1485,1484,1,original,1486,1486,"2021,2022,2023,2024",328,0,1,HOME_AWAY_SWAPPED=1
+Soccer/Argentina Liga Profesional,open_matchday,espn,510,510,0,workaround,510,510,2026,0,0,0,
+Soccer/Argentina Liga Profesional,schochastics,espn,3844,3843,1,original,4580,3953,"2012,2013,2014,2015,2016,2017,2021,2022,2023,2024",906,0,736,SCORE=1
+Soccer/Argentina Liga Profesional,wfr_fbref,espn,2785,2785,0,workaround,2785,2813,"2015,2016,2017,2021,2022,2023,2024",578,0,0,
+Soccer/Belgium First Division A,engsoccerdata,espn,2013,2005,8,original,2056,2432,"2011,2012,2013,2014,2015,2016,2017,2022,2023",3,0,43,SCORE=8
+Soccer/Belgium First Division A,fdcouk_mirror,espn,2164,2156,8,workaround,2207,2711,"2011,2012,2013,2014,2015,2016,2017,2022,2023,2026",3,0,43,SCORE=8
+Soccer/Belgium First Division A,open_matchday,espn,126,126,0,workaround,126,279,2026,0,0,0,
+Soccer/Belgium First Division A,schochastics,espn,2369,2361,8,original,2435,2432,"2011,2012,2013,2014,2015,2016,2017,2022,2023",0,0,66,SCORE=8
+Soccer/Belgium First Division A,wfr_fbref,espn,1659,1655,4,workaround,1680,1850,"2014,2015,2016,2017,2022,2023",0,6,15,SCORE=4
+Soccer/Brasileirao Serie A,fdcouk_mirror,espn,2659,2658,1,workaround,2659,2659,"2012,2013,2014,2015,2016,2017,2018",110,0,0,SCORE=1
+Soccer/Brasileirao Serie A,of_southamerica,espn,380,380,0,original,380,380,2018,53,0,0,
+Soccer/Brasileirao Serie A,schochastics,espn,2659,2658,1,original,2659,2659,"2012,2013,2014,2015,2016,2017,2018",527,0,0,SCORE=1
+Soccer/Brasileirao Serie A,wfr_fbref,espn,1899,1899,0,workaround,1899,1899,"2014,2015,2016,2017,2018",313,0,0,
+Soccer/Chinese Super League,of_world,espn,1202,1186,16,original,1202,1202,"2018,2021,2022,2023,2024",5,0,0,HOME_AWAY_SWAPPED=15;SCORE_ENDPOINT_DIFFERS=1
+Soccer/Chinese Super League,open_matchday,espn,240,240,0,workaround,240,240,2026,0,0,0,
+Soccer/Chinese Super League,r2:rsssf,espn,1673,1673,0,second_pass,1673,1682,"2016,2017,2018,2021,2022,2023,2024",8,0,0,
+Soccer/Chinese Super League,schochastics,espn,1682,1681,1,original,1682,1682,"2016,2017,2018,2021,2022,2023,2024",5,0,0,SCORE=1
+Soccer/Chinese Super League,wfr_fbref,espn,1673,1673,0,workaround,1677,1682,"2016,2017,2018,2021,2022,2023,2024",0,0,4,
+Soccer/Chinese Super League,of_world,rsssf,1192,1177,15,original,1202,1193,"2018,2021,2022,2023,2024",8,0,10,HOME_AWAY_SWAPPED=15
+Soccer/Chinese Super League,schochastics,rsssf,2581,2580,1,original,2642,2633,"2012,2013,2014,2015,2016,2017,2018,2021,2022,2023,2024",11,0,61,DATE=1
+Soccer/Chinese Super League,wfr_fbref,rsssf,2131,2130,1,workaround,2157,2153,"2014,2015,2016,2017,2018,2021,2022,2023,2024",10,0,26,HOME_AWAY_SWAPPED=1
+Soccer/Czech Chance Liga,of_europe,rsssf,553,553,0,original,624,707,"2023,2024,2025,2026",3,45,26,
+Soccer/Czech Chance Liga,open_matchday,rsssf,0,0,0,workaround,106,6,2026,0,105,1,
+Soccer/Czech Chance Liga,schochastics,rsssf,2388,2387,1,original,2464,2394,"2012,2013,2014,2015,2016,2017,2022,2023,2024,2025",7,0,76,DATE=1
+Soccer/Czech Chance Liga,wfr_fbref,rsssf,1524,1523,1,workaround,1597,1914,"2014,2015,2016,2017,2022,2023,2024,2025",4,10,63,DATE=1
+Soccer/Denmark Superliga,fdcouk_mirror,espn,2988,2981,7,workaround,3054,3080,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1,0,66,SCORE=6;SCORE_ENDPOINT_DIFFERS=1
+Soccer/Denmark Superliga,of_europe,espn,385,385,0,original,385,585,"2023,2024,2025",0,0,0,
+Soccer/Denmark Superliga,open_matchday,espn,102,102,0,workaround,102,187,2026,0,0,0,
+Soccer/Denmark Superliga,schochastics,espn,2830,2824,6,original,2864,2893,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",1,0,34,SCORE=6
+Soccer/Denmark Superliga,wfr_fbref,espn,2177,2174,3,workaround,2202,2522,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",0,0,25,SCORE=3
+Soccer/EFL Championship,engsoccerdata,espn,566,566,0,original,566,571,2017,0,0,0,
+Soccer/EFL Championship,fdcouk_mirror,espn,566,566,0,workaround,566,571,2017,0,0,0,
+Soccer/EFL Championship,wfr_fbref,espn,569,569,0,workaround,569,571,2017,0,0,0,
+Soccer/Eredivisie,engsoccerdata,espn,1850,1850,0,original,1852,1886,"2011,2012,2013,2014,2015,2016,2017",1,0,2,
+Soccer/Eredivisie,fdcouk_mirror,espn,1850,1850,0,workaround,1852,1886,"2011,2012,2013,2014,2015,2016,2017",2,0,2,
+Soccer/Eredivisie,schochastics,espn,1886,1885,1,original,1888,1886,"2011,2012,2013,2014,2015,2016,2017",1,0,2,SCORE=1
+Soccer/Eredivisie,wfr_fbref,espn,1867,1867,0,workaround,1901,1886,"2011,2012,2013,2014,2015,2016,2017",1,24,10,
+Soccer/Guatemala Liga Nacional,schochastics,espn,3546,3514,32,original,3681,3638,"2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",167,0,135,DATE=1;SCORE=31
+Soccer/Indian Super League,open_matchday,espn,44,44,0,workaround,53,135,2026,0,9,0,
+Soccer/Indian Super League,wfr_fbref,espn,664,663,1,workaround,664,667,"2015,2021,2022,2023,2024,2025",0,0,0,SCORE_ENDPOINT_DIFFERS=1
+Soccer/K League 1,schochastics,rsssf,2707,2707,0,original,2708,2707,"2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024",5,0,1,
+Soccer/K League 1,wfr_fbref,rsssf,2441,2440,1,workaround,2458,2441,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024",4,2,15,SCORE=1
+Soccer/K League 1,open_matchday,wiki,105,105,0,workaround,107,228,2026,0,2,0,
+Soccer/K League 1,schochastics,wiki,180,180,0,original,180,228,2025,0,0,0,
+Soccer/K League 1,wfr_fbref,wiki,174,174,0,workaround,174,228,2025,0,0,0,
+Soccer/Kazakhstan Premier League,of_world,rsssf,352,352,0,original,352,520,"2023,2024,2025",1,0,0,
+Soccer/Kazakhstan Premier League,open_matchday,rsssf,97,97,0,workaround,107,240,2026,0,0,10,
+Soccer/Kazakhstan Premier League,schochastics,rsssf,2009,2006,3,original,2334,2353,"2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",1,0,325,DATE=3
+Soccer/La Liga,engsoccerdata,espn,5,5,0,original,9,9,2011,0,4,0,
+Soccer/La Liga,fdcouk_mirror,espn,6,5,1,workaround,9,9,2011,0,3,0,SCORE=1
+Soccer/La Liga,schochastics,espn,8,8,0,original,9,9,2011,0,1,0,
+Soccer/La Liga,wfr_fbref,espn,7,6,1,workaround,9,9,2011,0,2,0,SCORE=1
+Soccer/Liga MX,of_world,espn,2004,2001,3,original,2004,2004,"2012,2013,2014,2015,2016,2017",1316,0,0,HOME_AWAY_SWAPPED=3
+Soccer/Liga MX,open_matchday,espn,167,167,0,workaround,167,334,2026,0,0,0,
+Soccer/Liga MX,schochastics,espn,1188,1187,1,original,1188,2004,"2012,2013,2014,2015,2016,2017",278,0,0,HOME_AWAY_SWAPPED=1
+Soccer/Liga MX,wfr_fbref,espn,1167,1165,2,workaround,1167,1336,"2014,2015,2016,2017",811,0,0,SCORE=2
+Soccer/Liga MX Femenil,r2:wiki,espn,0,0,0,second_pass,14,138,2026,0,2,12,
+Soccer/Ligue 1,engsoccerdata,espn,779,779,0,original,779,779,"2011,2012,2013",0,0,0,
+Soccer/Ligue 1,fdcouk_mirror,espn,779,778,1,workaround,779,779,"2011,2012,2013",0,0,0,SCORE=1
+Soccer/Ligue 1,schochastics,espn,779,779,0,original,779,779,"2011,2012,2013",0,0,0,
+Soccer/Ligue 1,wfr_fbref,espn,778,778,0,workaround,778,779,"2011,2012,2013",0,0,0,
+Soccer/MLS,engsoccerdata,espn,1727,1724,3,original,1727,1728,"2012,2013,2014,2015,2016",612,0,0,SCORE=3
+Soccer/MLS,fdcouk_mirror,espn,2948,2934,14,workaround,2948,2948,"2012,2013,2014,2015,2016,2017,2018,2019",743,0,0,HOME_AWAY_SWAPPED=1;SCORE_ENDPOINT_DIFFERS=13
+Soccer/MLS,of_world,espn,2948,2948,0,original,2948,2948,"2012,2013,2014,2015,2016,2017,2018,2019",1383,0,0,
+Soccer/MLS,schochastics,espn,2948,2948,0,original,2948,2948,"2012,2013,2014,2015,2016,2017,2018,2019",856,0,0,
+Soccer/MLS,wfr_fbref,espn,2940,2940,0,workaround,2940,2948,"2012,2013,2014,2015,2016,2017,2018,2019",1377,0,0,
+Soccer/NWSL,nwslfan_espn,espn,247,247,0,workaround,247,247,2026,0,0,0,
+Soccer/NWSL,wfr_fbref,espn,1253,1245,8,workaround,1356,1307,"2013,2014,2015,2016,2017,2019,2021,2022,2023,2024,2025",478,0,103,HOME_AWAY_SWAPPED=1;SCORE=6;SCORE_ENDPOINT_DIFFERS=1
+Soccer/Saudi Pro League,of_world,espn,267,266,1,original,267,541,"2024,2025",0,0,0,SCORE=1
+Soccer/Saudi Pro League,open_matchday,espn,135,135,0,workaround,135,342,2026,0,0,0,
+Soccer/Saudi Pro League,schochastics,espn,876,875,1,original,1002,951,"2022,2023,2024,2025",0,16,110,SCORE=1
+Soccer/Saudi Pro League,wfr_fbref,espn,851,851,0,workaround,977,951,"2022,2023,2024,2025",0,16,110,
+Soccer/Serie A,engsoccerdata,espn,420,420,0,original,420,420,"2011,2012",0,0,0,
+Soccer/Serie A,fdcouk_mirror,espn,420,420,0,workaround,420,420,"2011,2012",1,0,0,
+Soccer/Serie A,schochastics,espn,420,420,0,original,420,420,"2011,2012",0,0,0,
+Soccer/Serie A,wfr_fbref,espn,418,418,0,workaround,419,420,"2011,2012",0,0,1,
+Soccer/UAE Pro League,schochastics,rsssf,2235,2232,3,original,2373,2261,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",12,0,138,DATE=3
+Soccer/Uganda Premier League,of_world,rsssf,701,701,0,original,705,893,"2023,2024,2025,2026",4,0,4,
+Soccer/Uganda Premier League,schochastics,rsssf,2864,2843,21,original,2889,3083,"2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",20,0,25,DATE=5;HOME_AWAY_SWAPPED=14;SCORE=2
+Soccer/Venezuela Primera Division,schochastics,espn,3984,3944,40,original,4095,4233,"2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",853,0,111,SCORE=39;SCORE_ENDPOINT_DIFFERS=1
+Soccer/Venezuela Primera Division,wfr_fbref,espn,3092,3064,28,workaround,3098,3379,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2025",220,0,6,SCORE=28

@@ -1,0 +1,465 @@
+scope,year,source_id,completed_matches_in_window
+Soccer/AFC Champions League Elite,2011,espn_site_api,0
+Soccer/AFC Champions League Elite,2012,espn_site_api,112
+Soccer/AFC Champions League Elite,2013,espn_site_api,110
+Soccer/AFC Champions League Elite,2014,espn_site_api,107
+Soccer/AFC Champions League Elite,2015,espn_site_api,23
+Soccer/AFC Champions League Elite,2016,espn_site_api,151
+Soccer/AFC Champions League Elite,2017,espn_site_api,126
+Soccer/AFC Champions League Elite,2018,espn_site_api,126
+Soccer/AFC Champions League Elite,2019,espn_site_api,126
+Soccer/AFC Champions League Elite,2020,espn_site_api,102
+Soccer/AFC Champions League Elite,2021,espn_site_api,135
+Soccer/AFC Champions League Elite,2022,espn_site_api,121
+Soccer/AFC Champions League Elite,2023,espn_site_api,129
+Soccer/AFC Champions League Elite,2024,espn_site_api,97
+Soccer/AFC Champions League Elite,2025,espn_site_api,117
+Soccer/AFC Champions League Elite,2026,espn_site_api,138
+Soccer/AFC Champions League Two,2011,espn_site_api,0
+Soccer/AFC Champions League Two,2012,espn_site_api,0
+Soccer/AFC Champions League Two,2013,espn_site_api,0
+Soccer/AFC Champions League Two,2014,espn_site_api,0
+Soccer/AFC Champions League Two,2015,espn_site_api,0
+Soccer/AFC Champions League Two,2016,espn_site_api,0
+Soccer/AFC Champions League Two,2017,espn_site_api,0
+Soccer/AFC Champions League Two,2018,espn_site_api,0
+Soccer/AFC Champions League Two,2019,espn_site_api,0
+Soccer/AFC Champions League Two,2020,espn_site_api,0
+Soccer/AFC Champions League Two,2021,espn_site_api,43
+Soccer/AFC Champions League Two,2022,espn_site_api,62
+Soccer/AFC Champions League Two,2023,espn_site_api,103
+Soccer/AFC Champions League Two,2024,espn_site_api,106
+Soccer/AFC Champions League Two,2025,espn_site_api,120
+Soccer/AFC Champions League Two,2026,espn_site_api,122
+Soccer/ASEAN Cup,2011,espn_site_api,0
+Soccer/ASEAN Cup,2012,espn_site_api,0
+Soccer/ASEAN Cup,2013,espn_site_api,0
+Soccer/ASEAN Cup,2014,espn_site_api,18
+Soccer/ASEAN Cup,2015,espn_site_api,0
+Soccer/ASEAN Cup,2016,espn_site_api,18
+Soccer/ASEAN Cup,2017,espn_site_api,0
+Soccer/ASEAN Cup,2018,espn_site_api,26
+Soccer/ASEAN Cup,2019,espn_site_api,0
+Soccer/ASEAN Cup,2020,espn_site_api,0
+Soccer/ASEAN Cup,2021,espn_site_api,25
+Soccer/ASEAN Cup,2022,espn_site_api,17
+Soccer/ASEAN Cup,2023,espn_site_api,10
+Soccer/ASEAN Cup,2024,espn_site_api,24
+Soccer/ASEAN Cup,2025,espn_site_api,2
+Soccer/ASEAN Cup,2026,espn_site_api,26
+Soccer/Armenian Cup,2011,wikipedia_en,0
+Soccer/Armenian Cup,2012,wikipedia_en,1
+Soccer/Armenian Cup,2013,wikipedia_en,1
+Soccer/Armenian Cup,2014,wikipedia_en,1
+Soccer/Armenian Cup,2015,wikipedia_en,1
+Soccer/Armenian Cup,2016,wikipedia_en,13
+Soccer/Armenian Cup,2017,wikipedia_en,13
+Soccer/Armenian Cup,2018,wikipedia_en,21
+Soccer/Armenian Cup,2019,wikipedia_en,19
+Soccer/Armenian Cup,2020,wikipedia_en,15
+Soccer/Armenian Cup,2021,wikipedia_en,22
+Soccer/Armenian Cup,2022,wikipedia_en,13
+Soccer/Armenian Cup,2023,wikipedia_en,15
+Soccer/Armenian Cup,2024,wikipedia_en,18
+Soccer/Armenian Cup,2025,wikipedia_en,25
+Soccer/Armenian Cup,2026,wikipedia_en,13
+Soccer/Australia Cup,2011,wikipedia_en,0
+Soccer/Australia Cup,2012,wikipedia_en,0
+Soccer/Australia Cup,2013,wikipedia_en,0
+Soccer/Australia Cup,2014,wikipedia_en,31
+Soccer/Australia Cup,2015,wikipedia_en,31
+Soccer/Australia Cup,2016,wikipedia_en,31
+Soccer/Australia Cup,2017,wikipedia_en,31
+Soccer/Australia Cup,2018,wikipedia_en,31
+Soccer/Australia Cup,2019,wikipedia_en,31
+Soccer/Australia Cup,2020,wikipedia_en,0
+Soccer/Australia Cup,2021,wikipedia_en,24
+Soccer/Australia Cup,2022,wikipedia_en,37
+Soccer/Australia Cup,2023,wikipedia_en,31
+Soccer/Australia Cup,2024,wikipedia_en,31
+Soccer/Australia Cup,2025,wikipedia_en,17
+Soccer/Australia Cup,2026,wikipedia_en,45
+Soccer/Bolivia Copa de la Division Profesional,2011,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2011,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2012,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2012,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2013,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2013,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2014,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2014,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2015,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2015,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2016,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2016,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2017,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2017,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2018,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2018,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2019,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2019,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2020,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2020,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2021,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2021,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2022,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2022,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2023,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2023,wikipedia_en,14
+Soccer/Bolivia Copa de la Division Profesional,2024,espn_site_api,0
+Soccer/Bolivia Copa de la Division Profesional,2024,wikipedia_en,0
+Soccer/Bolivia Copa de la Division Profesional,2025,espn_site_api,134
+Soccer/Bolivia Copa de la Division Profesional,2025,wikipedia_en,22
+Soccer/Bolivia Copa de la Division Profesional,2026,espn_site_api,78
+Soccer/Bolivia Copa de la Division Profesional,2026,wikipedia_en,14
+Soccer/China FA Cup,2011,wikipedia_en,0
+Soccer/China FA Cup,2012,wikipedia_en,0
+Soccer/China FA Cup,2013,wikipedia_en,0
+Soccer/China FA Cup,2014,wikipedia_en,0
+Soccer/China FA Cup,2015,wikipedia_en,0
+Soccer/China FA Cup,2016,wikipedia_en,12
+Soccer/China FA Cup,2017,wikipedia_en,104
+Soccer/China FA Cup,2018,wikipedia_en,102
+Soccer/China FA Cup,2019,wikipedia_en,90
+Soccer/China FA Cup,2020,wikipedia_en,25
+Soccer/China FA Cup,2021,wikipedia_en,62
+Soccer/China FA Cup,2022,wikipedia_en,30
+Soccer/China FA Cup,2023,wikipedia_en,74
+Soccer/China FA Cup,2024,wikipedia_en,79
+Soccer/China FA Cup,2025,wikipedia_en,63
+Soccer/China FA Cup,2026,wikipedia_en,79
+Soccer/Copa Libertadores,2011,espn_site_api,0
+Soccer/Copa Libertadores,2012,espn_site_api,138
+Soccer/Copa Libertadores,2013,espn_site_api,138
+Soccer/Copa Libertadores,2014,espn_site_api,138
+Soccer/Copa Libertadores,2015,espn_site_api,137
+Soccer/Copa Libertadores,2016,espn_site_api,138
+Soccer/Copa Libertadores,2017,espn_site_api,156
+Soccer/Copa Libertadores,2018,espn_site_api,156
+Soccer/Copa Libertadores,2019,espn_site_api,155
+Soccer/Copa Libertadores,2020,espn_site_api,150
+Soccer/Copa Libertadores,2021,espn_site_api,160
+Soccer/Copa Libertadores,2022,espn_site_api,155
+Soccer/Copa Libertadores,2023,espn_site_api,155
+Soccer/Copa Libertadores,2024,espn_site_api,155
+Soccer/Copa Libertadores,2025,espn_site_api,154
+Soccer/Copa Libertadores,2026,espn_site_api,155
+Soccer/Coppa Italia,2011,espn_site_api,0
+Soccer/Coppa Italia,2012,espn_site_api,83
+Soccer/Coppa Italia,2013,espn_site_api,70
+Soccer/Coppa Italia,2014,espn_site_api,78
+Soccer/Coppa Italia,2015,espn_site_api,87
+Soccer/Coppa Italia,2016,espn_site_api,71
+Soccer/Coppa Italia,2017,espn_site_api,89
+Soccer/Coppa Italia,2018,espn_site_api,67
+Soccer/Coppa Italia,2019,espn_site_api,79
+Soccer/Coppa Italia,2020,espn_site_api,79
+Soccer/Coppa Italia,2021,espn_site_api,45
+Soccer/Coppa Italia,2022,espn_site_api,45
+Soccer/Coppa Italia,2023,espn_site_api,49
+Soccer/Coppa Italia,2024,espn_site_api,47
+Soccer/Coppa Italia,2025,espn_site_api,43
+Soccer/Coppa Italia,2026,espn_site_api,43
+Soccer/Czech MOL Cup,2011,wikipedia_en,0
+Soccer/Czech MOL Cup,2012,wikipedia_en,13
+Soccer/Czech MOL Cup,2013,wikipedia_en,13
+Soccer/Czech MOL Cup,2014,wikipedia_en,13
+Soccer/Czech MOL Cup,2015,wikipedia_en,13
+Soccer/Czech MOL Cup,2016,wikipedia_en,116
+Soccer/Czech MOL Cup,2017,wikipedia_en,141
+Soccer/Czech MOL Cup,2018,wikipedia_en,58
+Soccer/Czech MOL Cup,2019,wikipedia_en,155
+Soccer/Czech MOL Cup,2020,wikipedia_en,67
+Soccer/Czech MOL Cup,2021,wikipedia_en,21
+Soccer/Czech MOL Cup,2022,wikipedia_en,7
+Soccer/Czech MOL Cup,2023,wikipedia_en,7
+Soccer/Czech MOL Cup,2024,wikipedia_en,7
+Soccer/Czech MOL Cup,2025,wikipedia_en,7
+Soccer/Czech MOL Cup,2026,wikipedia_en,7
+Soccer/Denmark DBU Pokalen,2011,wikipedia_en,0
+Soccer/Denmark DBU Pokalen,2012,wikipedia_en,9
+Soccer/Denmark DBU Pokalen,2013,wikipedia_en,15
+Soccer/Denmark DBU Pokalen,2014,wikipedia_en,15
+Soccer/Denmark DBU Pokalen,2015,wikipedia_en,107
+Soccer/Denmark DBU Pokalen,2016,wikipedia_en,100
+Soccer/Denmark DBU Pokalen,2017,wikipedia_en,107
+Soccer/Denmark DBU Pokalen,2018,wikipedia_en,102
+Soccer/Denmark DBU Pokalen,2019,wikipedia_en,101
+Soccer/Denmark DBU Pokalen,2020,wikipedia_en,103
+Soccer/Denmark DBU Pokalen,2021,wikipedia_en,117
+Soccer/Denmark DBU Pokalen,2022,wikipedia_en,101
+Soccer/Denmark DBU Pokalen,2023,wikipedia_en,116
+Soccer/Denmark DBU Pokalen,2024,wikipedia_en,108
+Soccer/Denmark DBU Pokalen,2025,wikipedia_en,110
+Soccer/Denmark DBU Pokalen,2026,wikipedia_en,5
+Soccer/EFL Cup,2011,espn_site_api,0
+Soccer/EFL Cup,2012,espn_site_api,93
+Soccer/EFL Cup,2013,espn_site_api,93
+Soccer/EFL Cup,2014,espn_site_api,93
+Soccer/EFL Cup,2015,espn_site_api,93
+Soccer/EFL Cup,2016,espn_site_api,93
+Soccer/EFL Cup,2017,espn_site_api,93
+Soccer/EFL Cup,2018,espn_site_api,93
+Soccer/EFL Cup,2019,espn_site_api,92
+Soccer/EFL Cup,2020,espn_site_api,92
+Soccer/EFL Cup,2021,espn_site_api,90
+Soccer/EFL Cup,2022,espn_site_api,89
+Soccer/EFL Cup,2023,espn_site_api,97
+Soccer/EFL Cup,2024,espn_site_api,93
+Soccer/EFL Cup,2025,espn_site_api,93
+Soccer/EFL Cup,2026,espn_site_api,90
+Soccer/FIFA Intercontinental Cup,2011,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2011,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2012,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2012,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2013,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2013,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2014,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2014,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2015,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2015,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2016,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2016,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2017,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2017,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2018,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2018,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2019,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2019,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2020,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2020,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2021,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2021,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2022,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2022,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2023,espn_site_api,0
+Soccer/FIFA Intercontinental Cup,2023,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2024,espn_site_api,5
+Soccer/FIFA Intercontinental Cup,2024,wikipedia_en,0
+Soccer/FIFA Intercontinental Cup,2025,espn_site_api,5
+Soccer/FIFA Intercontinental Cup,2025,wikipedia_en,5
+Soccer/FIFA Intercontinental Cup,2026,espn_site_api,4
+Soccer/FIFA Intercontinental Cup,2026,wikipedia_en,4
+Soccer/Israel State Cup,2011,wikipedia_en,0
+Soccer/Israel State Cup,2012,wikipedia_en,1
+Soccer/Israel State Cup,2013,wikipedia_en,1
+Soccer/Israel State Cup,2014,wikipedia_en,45
+Soccer/Israel State Cup,2015,wikipedia_en,3
+Soccer/Israel State Cup,2016,wikipedia_en,3
+Soccer/Israel State Cup,2017,wikipedia_en,33
+Soccer/Israel State Cup,2018,wikipedia_en,81
+Soccer/Israel State Cup,2019,wikipedia_en,49
+Soccer/Israel State Cup,2020,wikipedia_en,29
+Soccer/Israel State Cup,2021,wikipedia_en,31
+Soccer/Israel State Cup,2022,wikipedia_en,3
+Soccer/Israel State Cup,2023,wikipedia_en,3
+Soccer/Israel State Cup,2024,wikipedia_en,1
+Soccer/Israel State Cup,2025,wikipedia_en,1
+Soccer/Israel State Cup,2026,wikipedia_en,1
+Soccer/Leagues Cup,2011,espn_site_api,0
+Soccer/Leagues Cup,2011,wikipedia_en,0
+Soccer/Leagues Cup,2012,espn_site_api,0
+Soccer/Leagues Cup,2012,wikipedia_en,0
+Soccer/Leagues Cup,2013,espn_site_api,0
+Soccer/Leagues Cup,2013,wikipedia_en,0
+Soccer/Leagues Cup,2014,espn_site_api,0
+Soccer/Leagues Cup,2014,wikipedia_en,0
+Soccer/Leagues Cup,2015,espn_site_api,0
+Soccer/Leagues Cup,2015,wikipedia_en,0
+Soccer/Leagues Cup,2016,espn_site_api,0
+Soccer/Leagues Cup,2016,wikipedia_en,0
+Soccer/Leagues Cup,2017,espn_site_api,0
+Soccer/Leagues Cup,2017,wikipedia_en,0
+Soccer/Leagues Cup,2018,espn_site_api,0
+Soccer/Leagues Cup,2018,wikipedia_en,0
+Soccer/Leagues Cup,2019,espn_site_api,7
+Soccer/Leagues Cup,2019,wikipedia_en,7
+Soccer/Leagues Cup,2020,espn_site_api,0
+Soccer/Leagues Cup,2020,wikipedia_en,0
+Soccer/Leagues Cup,2021,espn_site_api,7
+Soccer/Leagues Cup,2021,wikipedia_en,0
+Soccer/Leagues Cup,2022,espn_site_api,0
+Soccer/Leagues Cup,2022,wikipedia_en,0
+Soccer/Leagues Cup,2023,espn_site_api,77
+Soccer/Leagues Cup,2023,wikipedia_en,2
+Soccer/Leagues Cup,2024,espn_site_api,77
+Soccer/Leagues Cup,2024,wikipedia_en,1
+Soccer/Leagues Cup,2025,espn_site_api,62
+Soccer/Leagues Cup,2025,wikipedia_en,1
+Soccer/Leagues Cup,2026,espn_site_api,62
+Soccer/Leagues Cup,2026,wikipedia_en,0
+Soccer/Men's club friendly,2011,espn_site_api,0
+Soccer/Men's club friendly,2012,espn_site_api,0
+Soccer/Men's club friendly,2013,espn_site_api,0
+Soccer/Men's club friendly,2014,espn_site_api,98
+Soccer/Men's club friendly,2015,espn_site_api,173
+Soccer/Men's club friendly,2016,espn_site_api,238
+Soccer/Men's club friendly,2017,espn_site_api,138
+Soccer/Men's club friendly,2018,espn_site_api,216
+Soccer/Men's club friendly,2019,espn_site_api,231
+Soccer/Men's club friendly,2020,espn_site_api,135
+Soccer/Men's club friendly,2021,espn_site_api,129
+Soccer/Men's club friendly,2022,espn_site_api,311
+Soccer/Men's club friendly,2023,espn_site_api,210
+Soccer/Men's club friendly,2024,espn_site_api,192
+Soccer/Men's club friendly,2025,espn_site_api,137
+Soccer/Men's club friendly,2026,espn_site_api,849
+Soccer/Slovakia Slovnaft Cup,2011,wikipedia_en,0
+Soccer/Slovakia Slovnaft Cup,2012,wikipedia_en,50
+Soccer/Slovakia Slovnaft Cup,2013,wikipedia_en,56
+Soccer/Slovakia Slovnaft Cup,2014,wikipedia_en,60
+Soccer/Slovakia Slovnaft Cup,2015,wikipedia_en,66
+Soccer/Slovakia Slovnaft Cup,2016,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2017,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2018,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2019,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2020,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2021,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2022,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2023,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2024,wikipedia_en,9
+Soccer/Slovakia Slovnaft Cup,2025,wikipedia_en,5
+Soccer/Slovakia Slovnaft Cup,2026,wikipedia_en,5
+Soccer/UEFA Champions League,2011,espn_site_api,0
+Soccer/UEFA Champions League,2012,espn_site_api,125
+Soccer/UEFA Champions League,2013,espn_site_api,125
+Soccer/UEFA Champions League,2014,espn_site_api,125
+Soccer/UEFA Champions League,2015,espn_site_api,125
+Soccer/UEFA Champions League,2016,espn_site_api,125
+Soccer/UEFA Champions League,2017,espn_site_api,125
+Soccer/UEFA Champions League,2018,espn_site_api,125
+Soccer/UEFA Champions League,2019,espn_site_api,125
+Soccer/UEFA Champions League,2020,espn_site_api,119
+Soccer/UEFA Champions League,2021,espn_site_api,125
+Soccer/UEFA Champions League,2022,espn_site_api,125
+Soccer/UEFA Champions League,2023,espn_site_api,125
+Soccer/UEFA Champions League,2024,espn_site_api,137
+Soccer/UEFA Champions League,2025,espn_site_api,189
+Soccer/UEFA Champions League,2026,espn_site_api,189
+Soccer/UEFA Conference League Qualifying,2011,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2012,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2013,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2014,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2015,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2016,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2017,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2018,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2019,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2020,espn_site_api,0
+Soccer/UEFA Conference League Qualifying,2021,espn_site_api,282
+Soccer/UEFA Conference League Qualifying,2022,espn_site_api,274
+Soccer/UEFA Conference League Qualifying,2023,espn_site_api,276
+Soccer/UEFA Conference League Qualifying,2024,espn_site_api,256
+Soccer/UEFA Conference League Qualifying,2025,espn_site_api,256
+Soccer/UEFA Conference League Qualifying,2026,espn_site_api,258
+Soccer/UEFA Europa League,2011,espn_site_api,0
+Soccer/UEFA Europa League,2012,espn_site_api,205
+Soccer/UEFA Europa League,2013,espn_site_api,205
+Soccer/UEFA Europa League,2014,espn_site_api,205
+Soccer/UEFA Europa League,2015,espn_site_api,205
+Soccer/UEFA Europa League,2016,espn_site_api,205
+Soccer/UEFA Europa League,2017,espn_site_api,205
+Soccer/UEFA Europa League,2018,espn_site_api,205
+Soccer/UEFA Europa League,2019,espn_site_api,205
+Soccer/UEFA Europa League,2020,espn_site_api,197
+Soccer/UEFA Europa League,2021,espn_site_api,157
+Soccer/UEFA Europa League,2022,espn_site_api,139
+Soccer/UEFA Europa League,2023,espn_site_api,141
+Soccer/UEFA Europa League,2024,espn_site_api,153
+Soccer/UEFA Europa League,2025,espn_site_api,189
+Soccer/UEFA Europa League,2026,espn_site_api,189
+Soccer/UEFA Europa League Qualifying,2011,espn_site_api,0
+Soccer/UEFA Europa League Qualifying,2012,espn_site_api,273
+Soccer/UEFA Europa League Qualifying,2013,espn_site_api,236
+Soccer/UEFA Europa League Qualifying,2014,espn_site_api,276
+Soccer/UEFA Europa League Qualifying,2015,espn_site_api,270
+Soccer/UEFA Europa League Qualifying,2016,espn_site_api,263
+Soccer/UEFA Europa League Qualifying,2017,espn_site_api,268
+Soccer/UEFA Europa League Qualifying,2018,espn_site_api,314
+Soccer/UEFA Europa League Qualifying,2019,espn_site_api,314
+Soccer/UEFA Europa League Qualifying,2020,espn_site_api,157
+Soccer/UEFA Europa League Qualifying,2021,espn_site_api,36
+Soccer/UEFA Europa League Qualifying,2022,espn_site_api,34
+Soccer/UEFA Europa League Qualifying,2023,espn_site_api,34
+Soccer/UEFA Europa League Qualifying,2024,espn_site_api,80
+Soccer/UEFA Europa League Qualifying,2025,espn_site_api,82
+Soccer/UEFA Europa League Qualifying,2026,espn_site_api,80
+Soccer/UEFA Nations League,2011,espn_site_api,0
+Soccer/UEFA Nations League,2012,espn_site_api,0
+Soccer/UEFA Nations League,2013,espn_site_api,0
+Soccer/UEFA Nations League,2014,espn_site_api,0
+Soccer/UEFA Nations League,2015,espn_site_api,0
+Soccer/UEFA Nations League,2016,espn_site_api,0
+Soccer/UEFA Nations League,2017,espn_site_api,0
+Soccer/UEFA Nations League,2018,espn_site_api,138
+Soccer/UEFA Nations League,2019,espn_site_api,4
+Soccer/UEFA Nations League,2020,espn_site_api,162
+Soccer/UEFA Nations League,2021,espn_site_api,4
+Soccer/UEFA Nations League,2022,espn_site_api,160
+Soccer/UEFA Nations League,2023,espn_site_api,4
+Soccer/UEFA Nations League,2024,espn_site_api,158
+Soccer/UEFA Nations League,2025,espn_site_api,28
+Soccer/UEFA Nations League,2026,espn_site_api,160
+Soccer/UEFA Women's Champions League Qualifying,2011,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2011,wikipedia_en,0
+Soccer/UEFA Women's Champions League Qualifying,2012,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2012,wikipedia_en,48
+Soccer/UEFA Women's Champions League Qualifying,2013,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2013,wikipedia_en,48
+Soccer/UEFA Women's Champions League Qualifying,2014,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2014,wikipedia_en,48
+Soccer/UEFA Women's Champions League Qualifying,2015,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2015,wikipedia_en,48
+Soccer/UEFA Women's Champions League Qualifying,2016,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2016,wikipedia_en,54
+Soccer/UEFA Women's Champions League Qualifying,2017,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2017,wikipedia_en,60
+Soccer/UEFA Women's Champions League Qualifying,2018,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2018,wikipedia_en,60
+Soccer/UEFA Women's Champions League Qualifying,2019,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2019,wikipedia_en,60
+Soccer/UEFA Women's Champions League Qualifying,2020,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2020,wikipedia_en,30
+Soccer/UEFA Women's Champions League Qualifying,2021,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2021,wikipedia_en,81
+Soccer/UEFA Women's Champions League Qualifying,2022,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2022,wikipedia_en,80
+Soccer/UEFA Women's Champions League Qualifying,2023,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2023,wikipedia_en,78
+Soccer/UEFA Women's Champions League Qualifying,2024,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2024,wikipedia_en,82
+Soccer/UEFA Women's Champions League Qualifying,2025,espn_site_api,0
+Soccer/UEFA Women's Champions League Qualifying,2025,wikipedia_en,78
+Soccer/UEFA Women's Champions League Qualifying,2026,espn_site_api,80
+Soccer/UEFA Women's Champions League Qualifying,2026,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2011,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2011,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2012,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2012,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2013,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2013,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2014,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2014,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2015,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2015,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2016,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2016,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2017,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2017,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2018,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2018,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2019,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2019,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2020,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2020,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2021,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2021,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2022,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2022,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2023,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2023,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2024,espn_site_api,0
+Soccer/UEFA Women's Europa Cup,2024,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2025,espn_site_api,69
+Soccer/UEFA Women's Europa Cup,2025,wikipedia_en,0
+Soccer/UEFA Women's Europa Cup,2026,espn_site_api,86
+Soccer/UEFA Women's Europa Cup,2026,wikipedia_en,2

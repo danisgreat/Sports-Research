@@ -1,0 +1,61 @@
+key,check,failed_rows,note
+basketball,date_in_window,0,of 55518
+basketball,scores_numeric,0,of 55518
+basketball,known_scope,0,of 55518
+basketball,two_named_sides,0,of 55518
+basketball,not_duplicate,0,of 55518
+basketball,admitted,0,55518 of 55518 rows admitted
+cricket,date_in_window,0,of 216
+cricket,scores_numeric,0,of 216
+cricket,known_scope,0,of 216
+cricket,two_named_sides,0,of 216
+cricket,not_duplicate,0,of 216
+cricket,admitted,0,216 of 216 rows admitted
+cricket_r2,date_in_window,0,of 246
+cricket_r2,scores_numeric,0,of 246
+cricket_r2,known_scope,0,of 246
+cricket_r2,two_named_sides,0,of 246
+cricket_r2,not_duplicate,0,of 246
+cricket_r2,admitted,0,246 of 246 rows admitted
+gridiron_baseball,date_in_window,0,of 51195
+gridiron_baseball,scores_numeric,0,of 51195
+gridiron_baseball,known_scope,0,of 51195
+gridiron_baseball,two_named_sides,0,of 51195
+gridiron_baseball,not_duplicate,0,of 51195
+gridiron_baseball,admitted,0,51195 of 51195 rows admitted
+ice_hockey,date_in_window,0,of 15773
+ice_hockey,scores_numeric,0,of 15773
+ice_hockey,known_scope,0,of 15773
+ice_hockey,two_named_sides,0,of 15773
+ice_hockey,not_duplicate,0,of 15773
+ice_hockey,admitted,0,15773 of 15773 rows admitted
+soccer_cups_intl,date_in_window,0,of 16515
+soccer_cups_intl,scores_numeric,0,of 16515
+soccer_cups_intl,known_scope,0,of 16515
+soccer_cups_intl,two_named_sides,4,of 16515
+soccer_cups_intl,not_duplicate,0,of 16515
+soccer_cups_intl,admitted,4,16511 of 16515 rows admitted
+soccer_cups_intl_r2,date_in_window,0,of 19551
+soccer_cups_intl_r2,scores_numeric,0,of 19551
+soccer_cups_intl_r2,known_scope,0,of 19551
+soccer_cups_intl_r2,two_named_sides,0,of 19551
+soccer_cups_intl_r2,not_duplicate,0,of 19551
+soccer_cups_intl_r2,admitted,0,19551 of 19551 rows admitted
+soccer_leagues,date_in_window,0,of 132437
+soccer_leagues,scores_numeric,0,of 132437
+soccer_leagues,known_scope,0,of 132437
+soccer_leagues,two_named_sides,0,of 132437
+soccer_leagues,not_duplicate,0,of 132437
+soccer_leagues,admitted,0,132437 of 132437 rows admitted
+soccer_leagues_r2,date_in_window,0,of 61959
+soccer_leagues_r2,scores_numeric,0,of 61959
+soccer_leagues_r2,known_scope,0,of 61959
+soccer_leagues_r2,two_named_sides,0,of 61959
+soccer_leagues_r2,not_duplicate,0,of 61959
+soccer_leagues_r2,admitted,0,61959 of 61959 rows admitted
+tennis,date_in_window,0,of 181980
+tennis,scores_numeric,0,of 181980
+tennis,known_scope,0,of 181980
+tennis,two_named_sides,0,of 181980
+tennis,not_duplicate,0,of 181980
+tennis,admitted,0,181980 of 181980 rows admitted

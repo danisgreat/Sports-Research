@@ -1,0 +1,13 @@
+scope,source_a,source_b,compared,agree,disagree,a_rows,not_paired,note
+Soccer/Bolivia Copa de la Division Profesional,wikipedia_en,espn_site_api,36,36,0,36,0,date+teams+score; 8 pairs one day apart (ESPN date is UTC)
+Soccer/FIFA Intercontinental Cup,wikipedia_en,espn_site_api,10,10,0,10,0,date+teams+score; 0 pairs one day apart (ESPN date is UTC)
+Soccer/Leagues Cup,wikipedia_en,espn_site_api,10,8,2,11,1,date+teams+score; 9 pairs one day apart (ESPN date is UTC)
+Soccer/UEFA Women's Champions League Qualifying,wikipedia_en,espn_site_api,0,0,0,0,0,date+teams+score; 0 pairs one day apart (ESPN date is UTC)
+Soccer/UEFA Women's Europa Cup,wikipedia_en,espn_site_api,2,2,0,2,0,date+teams+score; 0 pairs one day apart (ESPN date is UTC)
+Soccer/Armenian Cup,wikipedia_en,rsssf,161,161,0,192,31,season+day+month+teams+score; RSSSF cup lines with a date: 234
+Soccer/Australia Cup,wikipedia_en,rsssf,232,231,1,371,139,season+day+month+teams+score; RSSSF cup lines with a date: 238
+Soccer/China FA Cup,wikipedia_en,rsssf,454,453,1,749,295,season+day+month+teams+score; RSSSF cup lines with a date: 836
+Soccer/Czech MOL Cup,wikipedia_en,rsssf,135,135,0,645,510,season+day+month+teams+score; RSSSF cup lines with a date: 591
+Soccer/Denmark DBU Pokalen,wikipedia_en,rsssf,105,103,2,1220,1115,season+day+month+teams+score; RSSSF cup lines with a date: 1169
+Soccer/Israel State Cup,wikipedia_en,rsssf,49,48,1,285,236,season+day+month+teams+score; RSSSF cup lines with a date: 153
+Soccer/Slovakia Slovnaft Cup,wikipedia_en,rsssf,110,110,0,368,258,season+day+month+teams+score; RSSSF cup lines with a date: 315

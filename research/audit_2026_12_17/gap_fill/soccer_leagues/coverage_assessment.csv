@@ -1,0 +1,258 @@
+scope,year,sources,best_source,best_rows,first_date,last_date,scope_median_rows_2012_2024,assessment
+Soccer/2. Bundesliga,2011,2,engsoccerdata,9,2011-12-16,2011-12-19,,SLICE_16_31_DEC_ONLY
+Soccer/Algeria Ligue 1,2011,1,schochastics,16,2011-12-17,2011-12-24,240,SLICE_16_31_DEC_ONLY
+Soccer/Algeria Ligue 1,2012,1,schochastics,240,2012-01-21,2012-12-22,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2013,1,schochastics,240,2013-01-15,2013-12-28,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2014,1,schochastics,239,2014-01-17,2014-12-31,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2015,1,schochastics,241,2015-01-16,2015-12-26,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2016,1,schochastics,239,2016-01-14,2016-12-27,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2017,1,schochastics,240,2017-01-21,2017-12-16,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2018,1,schochastics,240,2018-01-05,2018-11-29,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2019,1,schochastics,232,2019-01-04,2019-12-21,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2020,1,schochastics,116,2020-01-02,2020-12-31,240,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Algeria Ligue 1,2021,1,schochastics,409,2021-01-01,2021-12-29,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2022,1,schochastics,341,2022-01-02,2022-12-28,240,LOOKS_COMPLETE
+Soccer/Algeria Ligue 1,2023,2,schochastics,202,2023-02-08,2023-12-29,240,BELOW_USUAL (84% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Allsvenskan,2012,3,fdcouk_mirror,242,2012-03-31,2012-11-17,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2013,3,fdcouk_mirror,242,2013-03-31,2013-11-10,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2014,4,fdcouk_mirror,242,2014-03-30,2014-11-09,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2015,4,fdcouk_mirror,242,2015-04-04,2015-11-08,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2016,4,fdcouk_mirror,242,2016-04-02,2016-11-20,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2017,4,fdcouk_mirror,242,2017-04-01,2017-11-19,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2018,4,fdcouk_mirror,242,2018-04-01,2018-11-25,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2019,4,fdcouk_mirror,242,2019-03-31,2019-11-10,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2020,4,fdcouk_mirror,242,2020-06-14,2020-12-13,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2021,4,fdcouk_mirror,242,2021-04-10,2021-12-14,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2022,4,fdcouk_mirror,242,2022-04-02,2022-11-13,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2023,5,fdcouk_mirror,240,2023-04-01,2023-11-12,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2024,5,fdcouk_mirror,242,2024-03-30,2024-11-24,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2025,5,fdcouk_mirror,240,2025-03-29,2025-11-09,242,LOOKS_COMPLETE
+Soccer/Allsvenskan,2026,2,fdcouk_mirror,240,2026-04-04,2026-11-29,242,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2012,1,schochastics,379,2012-02-04,2012-12-09,468,BELOW_USUAL (81% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Argentina Liga Profesional,2013,1,schochastics,383,2013-02-03,2013-12-15,468,BELOW_USUAL (82% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Argentina Liga Profesional,2014,1,schochastics,382,2014-02-07,2014-12-15,468,BELOW_USUAL (82% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Argentina Liga Profesional,2015,2,schochastics,468,2015-02-13,2015-12-07,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2016,2,schochastics,452,2016-02-05,2016-12-20,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2017,2,wfr_fbref,406,2017-03-09,2017-12-11,468,BELOW_USUAL (87% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Argentina Liga Profesional,2021,3,schochastics,487,2021-01-02,2021-12-14,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2022,3,schochastics,540,2022-02-10,2022-10-26,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2023,3,schochastics,541,2023-01-27,2023-12-17,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2024,3,schochastics,542,2024-01-25,2024-12-17,468,LOOKS_COMPLETE
+Soccer/Argentina Liga Profesional,2026,1,open_matchday,510,2026-01-22,2026-12-12,468,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2011,3,engsoccerdata,16,2011-12-17,2011-12-27,304,SLICE_16_31_DEC_ONLY
+Soccer/Belgium First Division A,2012,3,schochastics,326,2012-01-14,2012-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2013,3,schochastics,294,2013-01-19,2013-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2014,4,schochastics,298,2014-01-18,2014-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2015,4,wfr_fbref,315,2015-01-16,2015-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2016,4,wfr_fbref,297,2016-01-15,2016-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2017,4,schochastics,270,2017-01-20,2017-12-27,304,BELOW_USUAL (89% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Belgium First Division A,2022,4,schochastics,304,2022-01-14,2022-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2023,4,schochastics,328,2023-01-06,2023-12-27,304,LOOKS_COMPLETE
+Soccer/Belgium First Division A,2026,2,fdcouk_mirror,151,2026-01-16,2026-05-24,304,BELOW_USUAL (50% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Brasileirao Serie A,2012,2,fdcouk_mirror,380,2012-05-19,2012-12-02,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2013,2,fdcouk_mirror,380,2013-05-25,2013-12-08,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2014,3,fdcouk_mirror,380,2014-04-19,2014-12-07,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2015,3,fdcouk_mirror,380,2015-05-09,2015-12-06,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2016,3,fdcouk_mirror,379,2016-05-14,2016-12-11,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2017,3,fdcouk_mirror,380,2017-05-13,2017-12-03,380,LOOKS_COMPLETE
+Soccer/Brasileirao Serie A,2018,4,fdcouk_mirror,380,2018-04-14,2018-12-02,380,LOOKS_COMPLETE
+Soccer/Chinese Super League,2012,1,schochastics,240,2012-03-10,2012-11-03,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2013,1,schochastics,240,2013-03-08,2013-11-03,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2014,2,schochastics,240,2014-03-07,2014-11-02,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2015,2,schochastics,240,2015-03-07,2015-10-31,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2016,2,schochastics,240,2016-03-04,2016-10-30,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2017,2,schochastics,240,2017-03-03,2017-11-04,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2018,3,of_world,240,2018-03-02,2018-11-11,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2021,3,of_world,164,2021-04-20,2021-12-31,240,BELOW_USUAL (68% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Chinese Super League,2022,3,of_world,318,2022-01-01,2022-12-31,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2023,3,of_world,240,2023-04-15,2023-11-04,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2024,3,of_world,240,2024-03-01,2024-11-02,240,LOOKS_COMPLETE
+Soccer/Chinese Super League,2026,1,open_matchday,240,2026-03-06,2026-11-08,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2012,1,schochastics,240,2012-02-17,2012-11-26,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2013,1,schochastics,240,2013-02-22,2013-12-02,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2014,2,schochastics,240,2014-02-21,2014-11-30,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2015,2,schochastics,240,2015-02-20,2015-12-06,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2016,2,schochastics,238,2016-02-12,2016-12-04,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2017,2,schochastics,242,2017-02-18,2017-12-03,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2022,2,wfr_fbref,256,2022-02-05,2022-11-13,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2023,3,schochastics,296,2023-01-28,2023-12-17,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2024,3,of_europe,281,2024-02-10,2024-12-15,240,LOOKS_COMPLETE
+Soccer/Czech Chance Liga,2025,3,schochastics,195,2025-02-01,2025-09-21,240,BELOW_USUAL (81% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Czech Chance Liga,2026,2,open_matchday,106,2026-08-29,2026-12-14,240,BELOW_USUAL (44% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Denmark Superliga,2012,2,schochastics,209,2012-03-03,2012-12-10,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2013,2,fdcouk_mirror,187,2013-03-01,2013-12-09,209,BELOW_USUAL (89% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Denmark Superliga,2014,3,fdcouk_mirror,192,2014-02-21,2014-12-08,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2015,3,fdcouk_mirror,203,2015-02-20,2015-12-07,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2016,3,fdcouk_mirror,238,2016-02-26,2016-12-12,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2017,3,fdcouk_mirror,241,2017-02-17,2017-12-11,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2018,3,fdcouk_mirror,262,2018-02-09,2018-12-17,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2019,3,fdcouk_mirror,251,2019-02-08,2019-12-16,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2020,3,fdcouk_mirror,181,2020-02-14,2020-12-21,209,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Denmark Superliga,2021,3,fdcouk_mirror,217,2021-02-02,2021-11-29,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2022,3,fdcouk_mirror,193,2022-02-18,2022-11-13,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2023,4,fdcouk_mirror,193,2023-02-17,2023-12-04,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2024,4,fdcouk_mirror,193,2024-02-16,2024-12-02,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2025,4,fdcouk_mirror,198,2025-02-14,2025-12-08,209,LOOKS_COMPLETE
+Soccer/Denmark Superliga,2026,2,fdcouk_mirror,186,2026-02-08,2026-12-07,209,BELOW_USUAL (89% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/EFL Championship,2017,3,wfr_fbref,569,2017-01-02,2017-12-30,569,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2011,1,schochastics,32,2011-12-17,2011-12-31,314,SLICE_16_31_DEC_ONLY
+Soccer/Egyptian Premier League,2012,1,schochastics,50,2012-01-01,2012-02-01,314,BELOW_USUAL (16% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Egyptian Premier League,2013,2,schochastics,155,2013-02-02,2013-12-30,314,BELOW_USUAL (49% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Egyptian Premier League,2014,2,of_world,353,2014-01-02,2014-12-29,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2015,2,of_world,325,2015-01-01,2015-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2016,2,of_world,367,2016-01-02,2016-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2017,2,of_world,296,2017-02-13,2017-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2018,2,schochastics,314,2018-01-02,2018-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2019,2,schochastics,247,2019-01-02,2019-12-30,314,BELOW_USUAL (79% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Egyptian Premier League,2020,2,schochastics,252,2020-01-01,2020-12-30,314,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Egyptian Premier League,2021,2,of_world,337,2021-01-01,2021-12-26,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2022,2,of_world,329,2022-02-09,2022-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2023,2,of_world,299,2023-01-02,2023-12-30,314,LOOKS_COMPLETE
+Soccer/Egyptian Premier League,2026,1,open_matchday,107,2026-08-21,2026-12-15,314,BELOW_USUAL (34% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Eredivisie,2011,4,engsoccerdata,9,2011-12-16,2011-12-18,321,SLICE_16_31_DEC_ONLY
+Soccer/Eredivisie,2012,4,schochastics,321,2012-01-20,2012-12-23,321,LOOKS_COMPLETE
+Soccer/Eredivisie,2013,4,schochastics,312,2013-01-18,2013-12-22,321,LOOKS_COMPLETE
+Soccer/Eredivisie,2014,4,schochastics,303,2014-01-17,2014-12-21,321,LOOKS_COMPLETE
+Soccer/Eredivisie,2015,4,schochastics,312,2015-01-16,2015-12-20,321,LOOKS_COMPLETE
+Soccer/Eredivisie,2016,4,wfr_fbref,328,2016-01-15,2016-12-18,321,LOOKS_COMPLETE
+Soccer/Eredivisie,2017,4,wfr_fbref,334,2017-01-13,2017-12-24,321,LOOKS_COMPLETE
+Soccer/France Ligue 3,2026,1,open_matchday,117,2026-08-20,2026-12-12,,NO_BASELINE (row count cannot be compared with other years)
+Soccer/Guatemala Liga Nacional,2011,1,schochastics,2,2011-12-16,2011-12-18,284,SLICE_16_31_DEC_ONLY
+Soccer/Guatemala Liga Nacional,2012,1,schochastics,288,2012-01-15,2012-12-18,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2013,1,schochastics,292,2013-01-19,2013-12-15,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2014,1,schochastics,287,2014-01-18,2014-12-20,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2015,1,schochastics,284,2015-01-17,2015-12-20,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2016,1,schochastics,284,2016-01-17,2016-12-18,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2017,1,schochastics,284,2017-01-14,2017-12-17,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2018,1,schochastics,286,2018-01-13,2018-12-15,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2019,1,schochastics,284,2019-01-12,2019-12-29,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2020,1,schochastics,178,2020-01-18,2020-12-31,284,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Guatemala Liga Nacional,2021,1,schochastics,265,2021-01-03,2021-12-30,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2022,1,schochastics,293,2022-01-03,2022-12-19,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2023,1,schochastics,256,2023-01-21,2023-12-24,284,LOOKS_COMPLETE
+Soccer/Guatemala Liga Nacional,2024,1,schochastics,220,2024-01-20,2024-12-22,284,BELOW_USUAL (77% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Guatemala Liga Nacional,2025,1,schochastics,178,2025-01-18,2025-09-21,284,BELOW_USUAL (63% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Indian Super League,2015,1,wfr_fbref,61,2015-10-03,2015-12-20,120,BELOW_USUAL (51% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Indian Super League,2021,1,wfr_fbref,117,2021-01-02,2021-12-30,120,LOOKS_COMPLETE
+Soccer/Indian Super League,2022,1,wfr_fbref,132,2022-01-02,2022-12-30,120,LOOKS_COMPLETE
+Soccer/Indian Super League,2023,1,wfr_fbref,120,2023-01-02,2023-12-29,120,LOOKS_COMPLETE
+Soccer/Indian Super League,2024,1,wfr_fbref,155,2024-01-31,2024-12-30,120,LOOKS_COMPLETE
+Soccer/Indian Super League,2025,1,wfr_fbref,79,2025-01-02,2025-04-12,120,BELOW_USUAL (66% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Indian Super League,2026,1,open_matchday,53,2026-10-10,2026-12-14,120,BELOW_USUAL (44% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/K League 1,2012,1,schochastics,352,2012-03-03,2012-12-02,230,LOOKS_COMPLETE
+Soccer/K League 1,2013,1,schochastics,266,2013-03-02,2013-12-01,230,LOOKS_COMPLETE
+Soccer/K League 1,2014,2,wfr_fbref,230,2014-03-08,2014-12-06,230,LOOKS_COMPLETE
+Soccer/K League 1,2015,2,wfr_fbref,230,2015-03-07,2015-12-05,230,LOOKS_COMPLETE
+Soccer/K League 1,2016,2,wfr_fbref,230,2016-03-12,2016-11-20,230,LOOKS_COMPLETE
+Soccer/K League 1,2017,2,wfr_fbref,229,2017-03-04,2017-11-22,230,LOOKS_COMPLETE
+Soccer/K League 1,2018,2,wfr_fbref,230,2018-03-01,2018-12-09,230,LOOKS_COMPLETE
+Soccer/K League 1,2019,2,wfr_fbref,230,2019-03-01,2019-12-08,230,LOOKS_COMPLETE
+Soccer/K League 1,2020,2,schochastics,162,2020-05-08,2020-11-01,230,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/K League 1,2021,2,wfr_fbref,229,2021-02-27,2021-12-12,230,LOOKS_COMPLETE
+Soccer/K League 1,2022,2,wfr_fbref,232,2022-02-19,2022-10-29,230,LOOKS_COMPLETE
+Soccer/K League 1,2023,2,schochastics,228,2023-02-25,2023-12-03,230,LOOKS_COMPLETE
+Soccer/K League 1,2024,2,schochastics,228,2024-03-01,2024-11-24,230,LOOKS_COMPLETE
+Soccer/K League 1,2025,2,schochastics,180,2025-02-15,2025-09-21,230,BELOW_USUAL (78% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/K League 1,2026,1,open_matchday,107,2026-08-02,2026-12-12,230,BELOW_USUAL (47% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Kazakhstan Premier League,2012,1,schochastics,182,2012-03-10,2012-10-28,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2013,1,schochastics,192,2013-03-09,2013-11-02,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2014,1,schochastics,192,2014-03-15,2014-11-09,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2015,1,schochastics,192,2015-03-07,2015-11-08,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2016,1,schochastics,192,2016-03-12,2016-10-29,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2017,1,schochastics,198,2017-03-08,2017-11-05,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2018,1,schochastics,198,2018-03-11,2018-11-11,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2019,1,schochastics,198,2019-03-09,2019-11-10,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2020,1,schochastics,110,2020-03-07,2020-11-30,192,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Kazakhstan Premier League,2021,1,schochastics,182,2021-03-13,2021-10-30,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2022,1,schochastics,182,2022-03-05,2022-11-06,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2023,2,of_world,182,2023-03-04,2023-10-29,192,LOOKS_COMPLETE
+Soccer/Kazakhstan Premier League,2024,2,of_world,156,2024-03-01,2024-11-10,192,BELOW_USUAL (81% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Kazakhstan Premier League,2025,2,schochastics,160,2025-03-01,2025-09-22,192,BELOW_USUAL (83% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Kazakhstan Premier League,2026,1,open_matchday,107,2026-07-12,2026-10-31,192,BELOW_USUAL (56% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/La Liga,2011,4,engsoccerdata,9,2011-12-17,2011-12-18,,SLICE_16_31_DEC_ONLY
+Soccer/Liga MX,2012,2,of_world,334,2012-01-06,2012-12-02,334,LOOKS_COMPLETE
+Soccer/Liga MX,2013,2,of_world,334,2013-01-04,2013-12-15,334,LOOKS_COMPLETE
+Soccer/Liga MX,2014,3,of_world,334,2014-01-03,2014-12-14,334,LOOKS_COMPLETE
+Soccer/Liga MX,2015,3,of_world,334,2015-01-09,2015-12-13,334,LOOKS_COMPLETE
+Soccer/Liga MX,2016,3,of_world,334,2016-01-08,2016-12-25,334,LOOKS_COMPLETE
+Soccer/Liga MX,2017,3,of_world,334,2017-01-06,2017-12-10,334,LOOKS_COMPLETE
+Soccer/Liga MX,2026,1,open_matchday,167,2026-07-17,2026-12-14,334,BELOW_USUAL (50% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Ligue 1,2011,4,engsoccerdata,20,2011-12-17,2011-12-21,380,SLICE_16_31_DEC_ONLY
+Soccer/Ligue 1,2012,4,engsoccerdata,380,2012-01-14,2012-12-23,380,LOOKS_COMPLETE
+Soccer/Ligue 1,2013,4,engsoccerdata,379,2013-01-11,2013-12-22,380,LOOKS_COMPLETE
+Soccer/MLS,2012,5,engsoccerdata,338,2012-03-10,2012-12-01,357,LOOKS_COMPLETE
+Soccer/MLS,2013,5,engsoccerdata,338,2013-03-02,2013-12-07,357,LOOKS_COMPLETE
+Soccer/MLS,2014,5,fdcouk_mirror,338,2014-03-08,2014-12-07,357,LOOKS_COMPLETE
+Soccer/MLS,2015,5,engsoccerdata,357,2015-03-06,2015-12-06,357,LOOKS_COMPLETE
+Soccer/MLS,2016,5,engsoccerdata,357,2016-03-06,2016-12-10,357,LOOKS_COMPLETE
+Soccer/MLS,2017,4,of_world,391,2017-03-03,2017-12-09,357,LOOKS_COMPLETE
+Soccer/MLS,2018,4,fdcouk_mirror,408,2018-03-03,2018-12-09,357,LOOKS_COMPLETE
+Soccer/MLS,2019,4,fdcouk_mirror,421,2019-03-02,2019-11-10,357,LOOKS_COMPLETE
+Soccer/NWSL,2013,1,wfr_fbref,91,2013-04-13,2013-08-31,123,BELOW_USUAL (74% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/NWSL,2014,1,wfr_fbref,111,2014-04-12,2014-08-31,123,LOOKS_COMPLETE
+Soccer/NWSL,2015,1,wfr_fbref,93,2015-04-10,2015-10-01,123,BELOW_USUAL (76% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/NWSL,2016,1,wfr_fbref,102,2016-04-16,2016-10-02,123,BELOW_USUAL (83% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/NWSL,2017,1,wfr_fbref,123,2017-04-15,2017-10-14,123,LOOKS_COMPLETE
+Soccer/NWSL,2019,1,wfr_fbref,111,2019-04-13,2019-10-27,123,LOOKS_COMPLETE
+Soccer/NWSL,2021,1,wfr_fbref,123,2021-05-15,2021-11-20,123,LOOKS_COMPLETE
+Soccer/NWSL,2022,1,wfr_fbref,137,2022-04-29,2022-10-29,123,LOOKS_COMPLETE
+Soccer/NWSL,2023,1,wfr_fbref,137,2023-03-25,2023-11-11,123,LOOKS_COMPLETE
+Soccer/NWSL,2024,1,wfr_fbref,188,2024-03-16,2024-11-23,123,LOOKS_COMPLETE
+Soccer/NWSL,2025,1,wfr_fbref,140,2025-03-14,2025-09-16,123,LOOKS_COMPLETE
+Soccer/NWSL,2026,1,nwslfan_espn,247,2026-03-14,2026-11-22,123,LOOKS_COMPLETE
+Soccer/Saudi Pro League,2019,2,schochastics,222,2019-01-10,2019-12-30,253,BELOW_USUAL (88% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Saudi Pro League,2020,2,schochastics,221,2020-01-07,2020-12-31,253,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Saudi Pro League,2021,2,schochastics,271,2021-01-01,2021-12-31,253,LOOKS_COMPLETE
+Soccer/Saudi Pro League,2022,2,schochastics,212,2022-01-01,2022-12-31,253,BELOW_USUAL (84% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Saudi Pro League,2023,2,schochastics,324,2023-01-05,2023-12-30,253,LOOKS_COMPLETE
+Soccer/Saudi Pro League,2024,3,schochastics,253,2024-02-07,2024-12-07,253,LOOKS_COMPLETE
+Soccer/Saudi Pro League,2025,3,schochastics,213,2025-01-09,2025-09-20,253,BELOW_USUAL (84% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Saudi Pro League,2026,1,open_matchday,135,2026-08-13,2026-12-15,253,BELOW_USUAL (53% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Serie A,2011,4,engsoccerdata,20,2011-12-17,2011-12-21,400,SLICE_16_31_DEC_ONLY
+Soccer/Serie A,2012,4,engsoccerdata,400,2012-01-07,2012-12-22,400,LOOKS_COMPLETE
+Soccer/UAE Pro League,2011,1,schochastics,12,2011-12-22,2011-12-30,181,SLICE_16_31_DEC_ONLY
+Soccer/UAE Pro League,2012,1,schochastics,169,2012-01-04,2012-12-16,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2013,1,schochastics,175,2013-01-26,2013-12-27,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2014,1,schochastics,188,2014-01-02,2014-12-22,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2015,1,schochastics,182,2015-02-04,2015-12-30,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2016,1,schochastics,181,2016-01-04,2016-12-31,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2017,1,schochastics,158,2017-01-10,2017-12-08,181,BELOW_USUAL (87% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/UAE Pro League,2018,1,schochastics,157,2018-01-08,2018-12-14,181,BELOW_USUAL (87% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/UAE Pro League,2019,1,schochastics,169,2019-02-04,2019-12-28,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2020,1,schochastics,137,2020-01-01,2020-12-31,181,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/UAE Pro League,2021,1,schochastics,185,2021-01-01,2021-12-31,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2022,1,schochastics,182,2022-01-08,2022-12-25,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2023,1,schochastics,182,2023-01-22,2023-12-24,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2024,1,schochastics,167,2024-02-13,2024-12-17,181,LOOKS_COMPLETE
+Soccer/UAE Pro League,2025,1,schochastics,141,2025-01-05,2025-09-21,181,BELOW_USUAL (78% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/UAE Pro League,2026,1,open_matchday,71,2026-08-14,2026-12-13,181,BELOW_USUAL (39% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Uganda Premier League,2012,1,schochastics,92,2012-09-25,2012-12-28,225,BELOW_USUAL (41% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Uganda Premier League,2013,1,schochastics,268,2013-01-01,2013-12-06,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2014,1,schochastics,225,2014-02-07,2014-12-27,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2015,1,schochastics,210,2015-02-17,2015-12-29,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2016,1,schochastics,181,2016-02-23,2016-12-10,225,BELOW_USUAL (80% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Uganda Premier League,2017,1,schochastics,225,2017-02-07,2017-12-23,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2018,1,schochastics,222,2018-02-10,2018-12-30,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2019,1,schochastics,258,2019-01-03,2019-12-03,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2020,1,schochastics,118,2020-01-07,2020-12-20,225,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Uganda Premier League,2021,1,schochastics,275,2021-02-06,2021-12-29,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2022,1,schochastics,245,2022-01-04,2022-12-21,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2023,2,schochastics,209,2023-02-09,2023-12-30,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2024,2,of_world,225,2024-01-02,2024-12-30,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2025,2,of_world,224,2025-01-02,2025-12-18,225,LOOKS_COMPLETE
+Soccer/Uganda Premier League,2026,1,of_world,152,2026-01-06,2026-05-23,225,BELOW_USUAL (68% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Venezuela Primera Division,2011,1,schochastics,9,2011-12-17,2011-12-18,320,SLICE_16_31_DEC_ONLY
+Soccer/Venezuela Primera Division,2012,1,schochastics,318,2012-01-14,2012-12-09,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2013,1,schochastics,320,2013-01-19,2013-12-15,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2014,2,schochastics,320,2014-01-11,2014-12-14,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2015,2,wfr_fbref,372,2015-01-10,2015-12-13,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2016,2,schochastics,410,2016-01-29,2016-12-11,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2017,2,schochastics,336,2017-01-28,2017-12-17,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2018,2,schochastics,336,2018-01-27,2018-12-06,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2019,2,schochastics,391,2019-01-26,2019-12-16,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2020,2,schochastics,130,2020-10-14,2020-12-16,320,REDUCED_2020 (shortened/abandoned seasons; not checked match by match)
+Soccer/Venezuela Primera Division,2021,2,schochastics,303,2021-04-12,2021-12-11,320,LOOKS_COMPLETE
+Soccer/Venezuela Primera Division,2022,2,schochastics,277,2022-02-24,2022-10-30,320,BELOW_USUAL (87% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Venezuela Primera Division,2023,2,wfr_fbref,222,2023-02-03,2023-11-12,320,BELOW_USUAL (69% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Venezuela Primera Division,2024,1,schochastics,201,2024-02-02,2024-12-08,320,BELOW_USUAL (63% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
+Soccer/Venezuela Primera Division,2025,2,wfr_fbref,186,2025-01-24,2025-09-14,320,BELOW_USUAL (58% of the scope's median calendar-year row count: partial coverage or a genuinely smaller season)
