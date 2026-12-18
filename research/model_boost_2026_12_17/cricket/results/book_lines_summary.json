@@ -1,0 +1,230 @@
+{
+ "rows_cricket": 307,
+ "rows_covered_after_dedup": 224,
+ "contracts": 112,
+ "games": 48,
+ "excluded_result_mismatch": 8,
+ "not_covered": {
+  "match not found in Cricsheet (0 candidates)": 54,
+  "Test match out of scope": 16,
+  "family not modelled": 5
+ },
+ "by_family": {
+  "PERIOD": 57,
+  "TEAM_TOTAL": 55
+ },
+ "p_pre_toss": {
+  "brier": 0.24054,
+  "brier_coinflip": 0.25,
+  "fav_TEAM_TOTAL": {
+   "n": 55,
+   "wins": 30,
+   "hit": 0.5455,
+   "wilson95": [
+    0.4152,
+    0.6697
+   ]
+  },
+  "fav_PERIOD": {
+   "n": 57,
+   "wins": 38,
+   "hit": 0.6667,
+   "wilson95": [
+    0.5372,
+    0.7751
+   ]
+  },
+  "fav_ge_0.00": {
+   "n": 112,
+   "wins": 68,
+   "hit": 0.6071,
+   "wilson95": [
+    0.5146,
+    0.6926
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5196,
+    0.6887
+   ],
+   "p_boot_le_52_38": 0.0306
+  },
+  "fav_ge_0.03": {
+   "n": 97,
+   "wins": 62,
+   "hit": 0.6392,
+   "wilson95": [
+    0.54,
+    0.7278
+   ],
+   "beats_52_38": true,
+   "bootstrap95": [
+    0.5464,
+    0.7273
+   ],
+   "p_boot_le_52_38": 0.0081
+  },
+  "fav_ge_0.05": {
+   "n": 85,
+   "wins": 53,
+   "hit": 0.6235,
+   "wilson95": [
+    0.5173,
+    0.7191
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5244,
+    0.7176
+   ],
+   "p_boot_le_52_38": 0.024
+  },
+  "fav_ge_0.08": {
+   "n": 75,
+   "wins": 47,
+   "hit": 0.6267,
+   "wilson95": [
+    0.5135,
+    0.7274
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.52,
+    0.725
+   ],
+   "p_boot_le_52_38": 0.0302
+  }
+ },
+ "p_actual_order": {
+  "brier": 0.23812,
+  "brier_coinflip": 0.25,
+  "fav_ge_0.00": {
+   "n": 112,
+   "wins": 66,
+   "hit": 0.5893,
+   "wilson95": [
+    0.4967,
+    0.676
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5,
+    0.6726
+   ],
+   "p_boot_le_52_38": 0.0736
+  },
+  "fav_ge_0.03": {
+   "n": 93,
+   "wins": 57,
+   "hit": 0.6129,
+   "wilson95": [
+    0.5113,
+    0.7055
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5135,
+    0.7053
+   ],
+   "p_boot_le_52_38": 0.0398
+  },
+  "fav_ge_0.05": {
+   "n": 86,
+   "wins": 53,
+   "hit": 0.6163,
+   "wilson95": [
+    0.5106,
+    0.712
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5125,
+    0.7143
+   ],
+   "p_boot_le_52_38": 0.0383
+  },
+  "fav_ge_0.08": {
+   "n": 67,
+   "wins": 41,
+   "hit": 0.6119,
+   "wilson95": [
+    0.4922,
+    0.7195
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5,
+    0.7162
+   ],
+   "p_boot_le_52_38": 0.059
+  }
+ },
+ "p_first": {
+  "brier": 0.23838,
+  "brier_coinflip": 0.25,
+  "fav_ge_0.00": {
+   "n": 112,
+   "wins": 66,
+   "hit": 0.5893,
+   "wilson95": [
+    0.4967,
+    0.676
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5,
+    0.6729
+   ],
+   "p_boot_le_52_38": 0.0753
+  },
+  "fav_ge_0.03": {
+   "n": 92,
+   "wins": 56,
+   "hit": 0.6087,
+   "wilson95": [
+    0.5065,
+    0.7021
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5109,
+    0.703
+   ],
+   "p_boot_le_52_38": 0.0447
+  },
+  "fav_ge_0.05": {
+   "n": 85,
+   "wins": 52,
+   "hit": 0.6118,
+   "wilson95": [
+    0.5055,
+    0.7084
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5063,
+    0.7105
+   ],
+   "p_boot_le_52_38": 0.0488
+  },
+  "fav_ge_0.08": {
+   "n": 67,
+   "wins": 41,
+   "hit": 0.6119,
+   "wilson95": [
+    0.4922,
+    0.7195
+   ],
+   "beats_52_38": false,
+   "bootstrap95": [
+    0.5,
+    0.7125
+   ],
+   "p_boot_le_52_38": 0.0568
+  }
+ },
+ "result_check": {
+  "agree": 224
+ },
+ "draws": 24420000
+}

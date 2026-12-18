@@ -1,0 +1,7 @@
+model,period,metric,value
+"PRS online ratings, default rates (team off/def, park, home edge, starter)",validation 2011-2015,mean Poisson deviance per team-game (sqrt-games weighted),2.2909
+PRS after rate search rounds 1-2 (starter rating from own line + FIP terms),validation 2011-2015,same,2.27267
+PRS after round 3 (park and home-edge priors) = chosen,validation 2011-2015,same,2.271336
+"Stage-2 HistGradientBoosting (Poisson) on rating components + starter/bullpen/rest features, alone",validation 2011-2015,"mean Poisson deviance, all team-games",1.12212
+PRS ratings alone (same engine version),validation 2011-2015,same,1.11759
+"Blend 0.8 PRS + 0.2 GBM (log scale), best blend",validation 2011-2015,same,1.11713

@@ -1,0 +1,8 @@
+{
+ "draws_joint_monte_carlo": 251776000,
+ "draws_chase": 92042000,
+ "draws_validate": 343818000,
+ "draws": 368238000,
+ "seed": 20261217,
+ "draws_book_lines": 24420000
+}

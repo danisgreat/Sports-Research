@@ -1,0 +1,7 @@
+{
+ "draws": 155067000,
+ "score_draws": 135553000,
+ "bootstrap_permutation_draws": 19514000,
+ "max_abs_diff_mc_vs_exact_home_win": 0.06746790103206035,
+ "max_abs_diff_mc_vs_exact_total_mid": 0.06166224744103549
+}

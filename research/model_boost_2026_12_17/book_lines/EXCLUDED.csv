@@ -1,0 +1,217 @@
+card_id,source_file,competition,cohort,contract,reason,row_ref
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Tubello Handicap Games Spread: +3.5,result unresolved in the register (identity conflict / team named Strikers),REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1:A
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Teichmann Handicap Games Spread: -3.5,result unresolved in the register (identity conflict / team named Strikers),REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L1:B
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Over 20.5 games,result unresolved in the register (identity conflict / team named Strikers),REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2:O
+REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Under 20.5 games,result unresolved in the register (identity conflict / team named Strikers),REQUEST:TENNIS:TUBELLO-TEICHMANN:2026-11-16:L2:U
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Over 362.5 runs,result unresolved in the register (identity conflict / team named Strikers),BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1:O
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Under 362.5 runs,result unresolved in the register (identity conflict / team named Strikers),BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L1:U
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Over 32.5 runs,result unresolved in the register (identity conflict / team named Strikers),BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2:O
+BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075,research/audit_2026_12_16/logs/supplemental_markets.csv,,ZIP_SUPPLEMENT,Under 32.5 runs,result unresolved in the register (identity conflict / team named Strikers),BCCI:ee1fba4f-cc43-4e48-bdfb-82ebed42b075:L2:U
+P-003,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Conference League Qualifying,RANK_LOG_LITERAL,Both Teams To Score — Yes,family BTTS,R00008
+P-003,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Conference League Qualifying,LEGACY_ANALYST_NOT_PRIMARY,Copenhagen — more corners than Polissya,result not known (UNATTAINABLE),R00010
+P-003,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Conference League Qualifying,RANK_LOG_LITERAL,Robert (KBH #16) — anytime goalscorer,family PLAYER,R00011
+P-009,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,Q1 Under 49.0,non-standard period total,R00033
+P-009,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,Q1 Over 49.0,non-standard period total,R00034
+P-021,GAME_LOG_STATUS_CURRENT.md,MLB,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R00084
+P-024,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,Combined Q1 Over 43.5,non-standard period total,R00093
+P-024,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,Combined Q1 Under 47.5,non-standard period total,R00098
+P-031,prediction logs/PREDICTION_LOG_COMBINED.md,Coupang Play Series,RANK_LOG_LITERAL,Manchester City team corners Over 3.5,team corners,R00125
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Over 42.5,non-standard period total,R00140
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Over 42.5,non-standard period total,R00141
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Over 42.5,non-standard period total,R00145
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Under 42.5,non-standard period total,R00148
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Under 42.5,non-standard period total,R00152
+P-035,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,LEGACY_VIEW_NOT_PRIMARY,Q1 Under 42.5,non-standard period total,R00153
+P-038,prediction logs/PREDICTION_LOG_COMBINED.md,Men's Test,RANK_LOG_LITERAL,Tanzid Hasan Tamim 100+,family PLAYER,R00174
+P-046,prediction logs/PREDICTION_LOG_COMBINED.md,Men's club friendly,RANK_LOG_LITERAL,Chelsea Over 3.5 team corners,team corners,R00222
+P-047,prediction logs/PREDICTION_LOG_COMBINED.md,Men's club friendly,RANK_LOG_LITERAL,Bayern Over 3.5 team corners,team corners,R00224
+P-051,prediction logs/PREDICTION_LOG_COMBINED.md,Men's club friendly,RANK_LOG_LITERAL,Barcelona or draw (X2),prop/double-chance/draw/other market,R00237
+P-053,prediction logs/PREDICTION_LOG_COMBINED.md,NPB,RANK_LOG_LITERAL,P-053/V01 C01,family OTHER,R00245
+P-053,prediction logs/PREDICTION_LOG_COMBINED.md,NPB,RANK_LOG_LITERAL,P-053/V01 C04,family OTHER,R00246
+P-053,prediction logs/PREDICTION_LOG_COMBINED.md,NPB,RANK_LOG_LITERAL,P-053/V01 C02,family OTHER,R00247
+P-053,prediction logs/PREDICTION_LOG_COMBINED.md,NPB,RANK_LOG_LITERAL,P-053/V01 C03,family OTHER,R00248
+P-057,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,1st Quarter Under 42.5,non-standard period total,R00261
+P-057,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,1st Quarter Over 42.5,non-standard period total,R00265
+P-063,prediction logs/PREDICTION_LOG_COMBINED.md,Premier League,RANK_LOG_LITERAL,1 Liverpool or Draw X2,prop/double-chance/draw/other market,R00291
+P-063,prediction logs/PREDICTION_LOG_COMBINED.md,Premier League,RANK_LOG_LITERAL,3 BTTS Yes,family BTTS,R00293
+P-063,prediction logs/PREDICTION_LOG_COMBINED.md,Premier League,RANK_LOG_LITERAL,4 Osula 1+ SOT,family PLAYER,R00294
+P-070,prediction logs/PREDICTION_LOG_COMBINED.md,Argentina Primera C Reserves,RANK_LOG_LITERAL,El Porvenir or Draw — X2,prop/double-chance/draw/other market,R00319
+P-070,prediction logs/PREDICTION_LOG_COMBINED.md,Argentina Primera C Reserves,RANK_LOG_LITERAL,El Porvenir DNB,prop/double-chance/draw/other market,R00321
+P-072,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M25,RANK_LOG_LITERAL,Paardekooper +1.5 sets,tennis sets market,R00326
+P-072,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M25,RANK_LOG_LITERAL,Sels +1.5 sets,tennis sets market,R00327
+P-072,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M25,RANK_LOG_LITERAL,Over 2.5 total sets,tennis sets market,R00329
+P-073,prediction logs/PREDICTION_LOG_COMBINED.md,Kazakhstan Premier League,RANK_LOG_LITERAL,Tobol or Draw — 1X,prop/double-chance/draw/other market,R00330
+P-075,prediction logs/PREDICTION_LOG_COMBINED.md,Denmark DBU Pokalen,RANK_LOG_LITERAL,Middelfart or Draw — X2,prop/double-chance/draw/other market,R00337
+P-076,prediction logs/PREDICTION_LOG_COMBINED.md,Czech MOL Cup,RANK_LOG_LITERAL,Draw or Dukla — X2,prop/double-chance/draw/other market,R00341
+P-077,prediction logs/PREDICTION_LOG_COMBINED.md,UTR PTT Clemson Men,RANK_LOG_LITERAL,Aryan Jit Singh — Set 2 Winner,tennis sets market,R00346
+P-077,prediction logs/PREDICTION_LOG_COMBINED.md,UTR PTT Clemson Men,RANK_LOG_LITERAL,Aryan Jit Singh — Set 1 Winner,tennis sets market,R00347
+P-078,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Women's Champions League Qualifying,RANK_LOG_LITERAL,Brann or Draw — 1X,prop/double-chance/draw/other market,R00349
+P-079,prediction logs/PREDICTION_LOG_COMBINED.md,Saudi Pro League,RANK_LOG_LITERAL,Al Khaleej or Draw — X2,prop/double-chance/draw/other market,R00354
+P-080,prediction logs/PREDICTION_LOG_COMBINED.md,Saudi Pro League,RANK_LOG_LITERAL,Al Taawoun or Draw — 1X,prop/double-chance/draw/other market,R00357
+P-081,prediction logs/PREDICTION_LOG_COMBINED.md,Copa Libertadores,RANK_LOG_LITERAL,IDV or Draw — 1X,prop/double-chance/draw/other market,R00361
+P-082,prediction logs/PREDICTION_LOG_COMBINED.md,Leagues Cup,RANK_LOG_LITERAL,Chicago Fire or Draw — X2,prop/double-chance/draw/other market,R00367
+P-086,prediction logs/PREDICTION_LOG_COMBINED.md,Leagues Cup,RANK_LOG_LITERAL,Real Salt Lake or Draw (X2),prop/double-chance/draw/other market,R00383
+P-088,prediction logs/PREDICTION_LOG_COMBINED.md,Sikkim SFA A Division S-League,RANK_LOG_LITERAL,Howlers or Draw — 1X,prop/double-chance/draw/other market,R00387
+P-098,prediction logs/PREDICTION_LOG_COMBINED.md,ASEAN Cup,RANK_LOG_LITERAL,Thailand more corners than Vietnam,team not matched to home/away,R00427
+P-100,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Women's Europa Cup,RANK_LOG_LITERAL,"Total Corners Over 9.5 (research-grade line, 90 + stoppage)",result not known (UNATTAINABLE),R00437
+P-102,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Women's Champions League Qualifying,RANK_LOG_LITERAL,Wolfsburg to record more regulation corners than Inter,result not known (UNATTAINABLE),R00445
+P-104,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Women's Champions League Qualifying,RANK_LOG_LITERAL,Real Madrid or Draw (X2),prop/double-chance/draw/other market,R00450
+P-104,prediction logs/PREDICTION_LOG_COMBINED.md,UEFA Women's Champions League Qualifying,RANK_LOG_LITERAL,Total Corners Over 7.5,result not known (UNATTAINABLE),R00453
+P-107,prediction logs/PREDICTION_LOG_COMBINED.md,EFL Cup,RANK_LOG_LITERAL,"Bradford or Draw (1X), 90 min",prop/double-chance/draw/other market,R00462
+P-110,prediction logs/PREDICTION_LOG_COMBINED.md,US Open Men's Qualifying,RANK_LOG_LITERAL,Nishikori +1.5 sets / Nishikori to win a set,tennis sets market,R00474
+P-110,prediction logs/PREDICTION_LOG_COMBINED.md,US Open Men's Qualifying,RANK_LOG_LITERAL,Antonius +1.5 sets / Antonius to win a set,tennis sets market,R00475
+P-113,prediction logs/PREDICTION_LOG_COMBINED.md,Leagues Cup,RANK_LOG_LITERAL,"Club América or Draw (1X), 90 min",prop/double-chance/draw/other market,R00486
+P-114,prediction logs/PREDICTION_LOG_COMBINED.md,Men's Test,RANK_LOG_LITERAL,Draw,prop/double-chance/draw/other market,R00492
+P-117,prediction logs/PREDICTION_LOG_COMBINED.md,Cambodia KCC Pre-Season Cup,RANK_LOG_LITERAL,ISI 1X,prop/double-chance/draw/other market,R00504
+P-118,prediction logs/PREDICTION_LOG_COMBINED.md,ATP Challenger Tour,RANK_LOG_LITERAL,Krumich +1.5 sets,tennis sets market,R00506
+P-119,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M25,RANK_LOG_LITERAL,Karma +1.5 sets,tennis sets market,R00510
+P-119,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M25,RANK_LOG_LITERAL,Hunziker +1.5 sets,tennis sets market,R00512
+P-121,prediction logs/PREDICTION_LOG_COMBINED.md,Armenian Cup,RANK_LOG_LITERAL,Sardarapat 1X,prop/double-chance/draw/other market,R00519
+P-121,prediction logs/PREDICTION_LOG_COMBINED.md,Armenian Cup,RANK_LOG_LITERAL,Over 7.5 total corners,result not known (UNATTAINABLE),R00521
+P-123,prediction logs/PREDICTION_LOG_COMBINED.md,Uzbekistan Pro Liga,RANK_LOG_LITERAL,Metallurg X2,prop/double-chance/draw/other market,R00526
+P-123,prediction logs/PREDICTION_LOG_COMBINED.md,Uzbekistan Pro Liga,RANK_LOG_LITERAL,Over 7.5 total corners,result not known (UNATTAINABLE),R00529
+P-124,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M15,RANK_LOG_LITERAL,Chase Ferguson — 1st Set Winner,tennis sets market,R00531
+P-124,prediction logs/PREDICTION_LOG_COMBINED.md,ITF M15,RANK_LOG_LITERAL,Chase Ferguson -1.5 Sets / Ferguson 2-0,tennis sets market,R00533
+P-126,prediction logs/PREDICTION_LOG_COMBINED_7.md,Sikkim SFA A Division S-League,RANK_LOG_LITERAL,1st Half Over 0.5 goals,result not known (UNATTAINABLE),R00539
+P-126,prediction logs/PREDICTION_LOG_COMBINED_7.md,Sikkim SFA A Division S-League,RANK_LOG_LITERAL,Total corners Over 7.5 (research threshold),result not known (UNATTAINABLE),R00541
+P-130,prediction logs/PREDICTION_LOG_COMBINED.md,Israel State Cup,RANK_LOG_LITERAL,Beitar Haifa Yakov or Draw — Double Chance 1X,prop/double-chance/draw/other market,R00554
+P-135,prediction logs/PREDICTION_LOG_COMBINED.md,Argentina Liga Profesional,RANK_LOG_LITERAL,Sarmiento or Draw — X2,prop/double-chance/draw/other market,R00575
+P-147,prediction logs/PREDICTION_LOG_COMBINED.md,NWSL,RANK_LOG_LITERAL,Gotham FC Team Corners Over 4.5,team corners,R00622
+P-148,prediction logs/PREDICTION_LOG_COMBINED_7.md,Liga MX Femenil,RANK_LOG_LITERAL,Toluca team corners Over 4.5,team corners,R00627
+P-149,prediction logs/PREDICTION_LOG_COMBINED_7.md,MLS NEXT Pro,RANK_LOG_LITERAL,Ventura County team corners Over 3.5,team corners,R00632
+P-151,prediction logs/PREDICTION_LOG_COMBINED.md,Argentina Liga Profesional,RANK_LOG_LITERAL,Boca Juniors Team Corners Over 4.5,team corners,R00641
+P-158,prediction logs/PREDICTION_LOG_COMBINED.md,WNBA,RANK_LOG_LITERAL,Las Vegas Aces -14.5,prop/double-chance/draw/other market,R00673
+P-166,prediction logs/PREDICTION_LOG_COMBINED_7.md,AIHL Goodall Cup,RANK_LOG_LITERAL,Canberra -1.5,team not matched to home/away,R00706
+P-172,prediction logs/PREDICTION_LOG_COMBINED.md,Premier League,RANK_LOG_LITERAL,Nottingham Forest Team Corners Under 3.5,team corners,R00730
+P-177,prediction logs/PREDICTION_LOG_COMBINED.md,France Ligue 3,RANK_LOG_LITERAL,BTTS — No,family BTTS,R00754
+P-178,prediction logs/PREDICTION_LOG_COMBINED_7.md,France Ligue 3,RANK_LOG_LITERAL,Both teams to score - No,family BTTS,R00759
+P-180,prediction logs/PREDICTION_LOG_COMBINED.md,Bundesliga,RANK_LOG_LITERAL,Hoffenheim or Draw X2,prop/double-chance/draw/other market,R00768
+P-181,prediction logs/PREDICTION_LOG_COMBINED.md,Premier League,RANK_LOG_LITERAL,Coventry or Draw 1X,prop/double-chance/draw/other market,R00771
+P-182,prediction logs/PREDICTION_LOG_COMBINED.md,Eredivisie,RANK_LOG_LITERAL,Excelsior or Draw 1X,prop/double-chance/draw/other market,R00780
+P-183,prediction logs/PREDICTION_LOG_COMBINED.md,La Liga,RANK_LOG_LITERAL,Real Betis or Draw X2,prop/double-chance/draw/other market,R00782
+P-192,GAME_LOG_STATUS_CURRENT.md,KBO,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R00812
+P-233,prediction logs/PREDICTION_LOG_COMBINED_7.md,China FA Cup,RANK_LOG_LITERAL,Both teams to score - No,family BTTS,R00913
+P-234,prediction logs/PREDICTION_LOG_COMBINED_7.md,China FA Cup,RANK_LOG_LITERAL,Both teams to score - Yes,family BTTS,R00918
+P-235,prediction logs/PREDICTION_LOG_COMBINED_7.md,China FA Cup,RANK_LOG_LITERAL,Both teams to score - Yes,family BTTS,R00922
+P-246,GAME_LOG_STATUS_CURRENT.md,MLB,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R00965
+P-249,GAME_LOG_STATUS_CURRENT.md,KBO,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R00974
+P-269,GAME_LOG_STATUS_CURRENT.md,KBO,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01055
+P-272,GAME_LOG_STATUS_CURRENT.md,US Open Women,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01062
+P-273,prediction logs/PREDICTION_LOG_COMBINED_2.md,Coppa Italia,RANK_LOG_LITERAL,Palermo Over 4.5 team corners,team corners,R01064
+P-286,prediction logs/PREDICTION_LOG_COMBINED_2.md,European T20 Premier League,RANK_LOG_LITERAL,Belfast Under 120.5 — 12 overs,prop/double-chance/draw/other market,R01116
+P-286,prediction logs/PREDICTION_LOG_COMBINED_2.md,European T20 Premier League,RANK_LOG_LITERAL,Belfast Over 120.5 — 12 overs,prop/double-chance/draw/other market,R01119
+P-290,prediction logs/PREDICTION_LOG_COMBINED_2.md,Liga MX,RANK_LOG_LITERAL,Pachuca X2,prop/double-chance/draw/other market,R01134
+P-302,prediction logs/PREDICTION_LOG_COMBINED_2.md,Premier League,RANK_LOG_LITERAL,Bournemouth Over 2.5 team corners,team corners,R01181
+P-304,GAME_LOG_STATUS_CURRENT.md,Czech Chance Liga,RANK_LOG_LITERAL,Slavia Over 4.5 corners,team corners,R01191
+P-306,GAME_LOG_STATUS_CURRENT.md,Premier League,LEGACY_ANALYST_NOT_PRIMARY,Man City Over 5.5 team corners,team corners,R01200
+P-307,GAME_LOG_STATUS_CURRENT.md,Women's T20 Asia Cup,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01204
+P-316,GAME_LOG_STATUS_CURRENT.md,KBO,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01239
+P-318,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_SETTLEMENT_2026-09-06.md,Chinese Super League,RANK_LOG_LITERAL,Chengdu Over 4.5 team corners,team corners,R01245
+P-320,git:3fbf0c981b40a1d0e3ffff9725dcc8e383ff05fa:archive/mini_logs/PREDICTION_MINI_LOG_SETTLEMENT_2026-09-06.md,Chinese Super League,RANK_LOG_LITERAL,Zhejiang Over 4.5 team corners,team corners,R01255
+P-323,prediction logs/PREDICTION_LOG_COMBINED_2.md,Premier League,RANK_LOG_LITERAL,Man United Over 4.5 team corners,team corners,R01269
+P-324,GAME_LOG_STATUS_CURRENT.md,La Liga,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01273
+P-326,GAME_LOG_STATUS_CURRENT.md,NCAA FCS,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01278
+P-328,prediction logs/PREDICTION_LOG_COMBINED_2.md,Premier League,RANK_LOG_LITERAL,Arsenal Over 4.5 team corners,team corners,R01285
+P-330,GAME_LOG_STATUS_CURRENT.md,FIBA Women's World Cup,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01294
+P-333,GAME_LOG_STATUS_CURRENT.md,Women's T20 Asia Cup,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01304
+P-334,GAME_LOG_STATUS_CURRENT.md,FIBA Women's World Cup,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01305
+P-337,prediction logs/PREDICTION_LOG_COMBINED_3.md,Argentina Liga Profesional,RANK_LOG_LITERAL,Argentinos team corners Over 4.5,team corners,R01317
+P-341,prediction logs/PREDICTION_LOG_COMBINED_7.md,Uganda Premier League,RANK_LOG_LITERAL,Total corners Over 7.5,result not known (UNATTAINABLE),R01335
+P-343,GAME_LOG_STATUS_CURRENT.md,Women's T20 Asia Cup,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01343
+P-345,prediction logs/PREDICTION_LOG_COMBINED_3.md,UEFA Champions League,RANK_LOG_LITERAL,Club Brugge +0.5 / double chance 1X,prop/double-chance/draw/other market,R01348
+P-345,prediction logs/PREDICTION_LOG_COMBINED_3.md,UEFA Champions League,RANK_LOG_LITERAL,Club Brugge Over 3.5 team corners,team corners,R01350
+P-346,prediction logs/PREDICTION_LOG_COMBINED_3.md,UEFA Champions League,RANK_LOG_LITERAL,AEK +0.5 / 1X,prop/double-chance/draw/other market,R01353
+P-350,prediction logs/PREDICTION_LOG_COMBINED_3.md,US Open Men,RANK_LOG_LITERAL,Over 3.5 sets,tennis sets market,R01371
+P-352,prediction logs/PREDICTION_LOG_COMBINED_3.md,Men's ODI,RANK_LOG_LITERAL,SA 1st innings 250+,family OTHER,R01380
+P-355,prediction logs/PREDICTION_LOG_COMBINED_3.md,Australia Cup,RANK_LOG_LITERAL,Sydney +0.5 / 1X,prop/double-chance/draw/other market,R01392
+P-356,prediction logs/PREDICTION_LOG_COMBINED_3.md,KBO,RANK_LOG_LITERAL,Under 10.5 (normalised edge 0.12 printed),prop/double-chance/draw/other market,R01398
+P-357,prediction logs/PREDICTION_LOG_COMBINED_3.md,European T20 Premier League,RANK_LOG_LITERAL,Belfast 1st innings 150+,family OTHER,R01399
+P-360,prediction logs/PREDICTION_LOG_COMBINED_3.md,Asian Games Men,RANK_LOG_LITERAL,Saudi Arabia +12.5,prop/double-chance/draw/other market,R01412
+P-360,prediction logs/PREDICTION_LOG_COMBINED_3.md,Asian Games Men,RANK_LOG_LITERAL,Korea −12.5,prop/double-chance/draw/other market,R01413
+P-366,prediction logs/PREDICTION_LOG_COMBINED_3.md,European T20 Premier League,RANK_LOG_LITERAL,W C C L; winner W; Brier 0.1936 (2 rows),team not matched to home/away,R01436
+P-370,GAME_LOG_STATUS_CURRENT.md,WCPL,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01452
+P-372,GAME_LOG_STATUS_CURRENT.md,,RANK_LOG_LITERAL,,no sport/competition,R01457
+P-387,prediction logs/PREDICTION_LOG_COMBINED_3.md,J1 League,RANK_LOG_LITERAL,Kyoto team corners Under 4.5,team corners,R01518
+P-389,GAME_LOG_STATUS_CURRENT.md,European T20 Premier League,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01525
+P-401,prediction logs/PREDICTION_LOG_COMBINED_7.md,Allsvenskan,RANK_LOG_LITERAL,IFK team corners Over 4.5,team corners,R01574
+P-402,prediction logs/PREDICTION_LOG_COMBINED_3.md,Premier League,RANK_LOG_LITERAL,Tottenham team corners Over 4.5,team corners,R01579
+P-407,prediction logs/PREDICTION_LOG_COMBINED_7.md,Belgium First Division A,RANK_LOG_LITERAL,Club Brugge team corners Over 4.5,team corners,R01598
+P-408,prediction logs/PREDICTION_LOG_COMBINED_3.md,Premier League,RANK_LOG_LITERAL,Brighton team corners Over 3.5,team corners,R01603
+P-408,prediction logs/PREDICTION_LOG_COMBINED_3.md,Premier League,RANK_LOG_LITERAL,Brighton or Draw (90 min),prop/double-chance/draw/other market,R01604
+P-409,prediction logs/PREDICTION_LOG_COMBINED_7.md,Ligue 1,RANK_LOG_LITERAL,Troyes team corners Over 2.5,team corners,R01609
+P-409,prediction logs/PREDICTION_LOG_COMBINED_7.md,Ligue 1,RANK_LOG_LITERAL,Lille or Draw (90 min),prop/double-chance/draw/other market,R01610
+P-410,prediction logs/PREDICTION_LOG_COMBINED_7.md,Bundesliga,RANK_LOG_LITERAL,RB Leipzig or Draw (90 min),prop/double-chance/draw/other market,R01614
+P-410,prediction logs/PREDICTION_LOG_COMBINED_7.md,Bundesliga,RANK_LOG_LITERAL,RB Leipzig team corners Over 4.5,team corners,R01617
+P-415,GAME_LOG_STATUS_CURRENT.md,MLB,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01634
+P-418,prediction logs/PREDICTION_LOG_COMBINED_7.md,Bhutan Premier League,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01643
+P-419,prediction logs/PREDICTION_LOG_COMBINED_7.md,Allsvenskan,RANK_LOG_LITERAL,Djurgarden or Draw (1X),prop/double-chance/draw/other market,R01645
+P-421,prediction logs/PREDICTION_LOG_COMBINED_3.md,MLB,RANK_LOG_LITERAL,Over 8.0 (50 / 12 / 38),prop/double-chance/draw/other market,R01654
+P-421,prediction logs/PREDICTION_LOG_COMBINED_3.md,MLB,RANK_LOG_LITERAL,Under 8.0 (38 / 12 / 50),prop/double-chance/draw/other market,R01656
+P-424,GAME_LOG_STATUS_CURRENT.md,European T20 Premier League,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01665
+P-425,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFC Champions League Elite,RANK_LOG_LITERAL,Daejeon +0.5 / 1X,prop/double-chance/draw/other market,R01668
+P-425,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFC Champions League Elite,RANK_LOG_LITERAL,Daejeon team corners Over 3.5,team corners,R01670
+P-426,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFC Champions League Elite,RANK_LOG_LITERAL,Gamba team corners Over 2.5,team corners,R01674
+P-428,GAME_LOG_STATUS_CURRENT.md,European T20 Premier League,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01680
+P-429,prediction logs/PREDICTION_LOG_COMBINED_4.md,Men's T20I,RANK_LOG_LITERAL,Afghanistan lose 1+ wicket in first 6 overs,prop/double-chance/draw/other market,R01681
+P-429,prediction logs/PREDICTION_LOG_COMBINED_4.md,Men's T20I,RANK_LOG_LITERAL,Arshdeep Singh 1+ wicket,family PLAYER,R01682
+P-430,prediction logs/PREDICTION_LOG_COMBINED_7.md,AFC Champions League Elite,RANK_LOG_LITERAL,Al Nassr +0.5 / X2,prop/double-chance/draw/other market,R01688
+P-430,prediction logs/PREDICTION_LOG_COMBINED_7.md,AFC Champions League Elite,RANK_LOG_LITERAL,Al Ain team corners Over 3.5,team corners,R01689
+P-431,prediction logs/PREDICTION_LOG_COMBINED_4.md,Men's T20I,RANK_LOG_LITERAL,Adil Rashid 1+ wicket,family PLAYER,R01691
+P-434,prediction logs/PREDICTION_LOG_COMBINED_4.md,KBO,RANK_LOG_LITERAL,Chris Paddack 3+ strikeouts,family PLAYER,R01702
+P-435,prediction logs/PREDICTION_LOG_COMBINED_4.md,KBO,RANK_LOG_LITERAL,Pedro Avila 4+ strikeouts,family PLAYER,R01706
+P-436,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFC Champions League Elite,RANK_LOG_LITERAL,Kashiwa team corners Over 3.5,team corners,R01714
+P-445,GAME_LOG_STATUS_CURRENT.md,CPL,RANK_LOG_LITERAL,Jamaica first 6 overs Under 55.5,result not known (UNRESOLVED),R01752
+P-445,GAME_LOG_STATUS_CURRENT.md,CPL,RANK_LOG_LITERAL,Jamaica first innings Under 169.5,result not known (UNRESOLVED),R01753
+P-445,GAME_LOG_STATUS_CURRENT.md,CPL,RANK_LOG_LITERAL,Jamaica first 6 overs Over 34.5,result not known (UNRESOLVED),R01754
+P-445,GAME_LOG_STATUS_CURRENT.md,CPL,RANK_LOG_LITERAL,Jamaica first innings Under 157.5,result not known (UNRESOLVED),R01755
+P-451,GAME_LOG_STATUS_CURRENT.md,Mexico LNBP,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R01776
+P-454,prediction logs/PREDICTION_LOG_COMBINED_4.md,Denmark DBU Pokalen,RANK_LOG_LITERAL,"Brøndby or Draw X2, 90 min",prop/double-chance/draw/other market,R01787
+P-456,prediction logs/PREDICTION_LOG_COMBINED_4.md,La Liga,RANK_LOG_LITERAL,Getafe team corners Under 5.5,team corners,R01797
+P-459,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFL,RANK_LOG_LITERAL,Charlie Curnow 1+ goal,family PLAYER,R01807
+P-459,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFL,RANK_LOG_LITERAL,Jye Amiss 1+ goal,family PLAYER,R01808
+P-459,prediction logs/PREDICTION_LOG_COMBINED_4.md,AFL,RANK_LOG_LITERAL,Logan McDonald 1+ goal,family PLAYER,R01809
+P-462,prediction logs/PREDICTION_LOG_COMBINED_4.md,Chinese Super League,RANK_LOG_LITERAL,Zhejiang or Draw (1X),prop/double-chance/draw/other market,R01820
+P-466,prediction logs/PREDICTION_LOG_COMBINED_4.md,Argentina Liga Profesional,RANK_LOG_LITERAL,Racing or Draw (1X),prop/double-chance/draw/other market,R01836
+P-468,prediction logs/PREDICTION_LOG_COMBINED_4.md,WNBA,RANK_LOG_LITERAL,Golden State -12.5,prop/double-chance/draw/other market,R01843
+P-468,prediction logs/PREDICTION_LOG_COMBINED_4.md,WNBA,RANK_LOG_LITERAL,Portland +12.5,prop/double-chance/draw/other market,R01844
+P-473,prediction logs/PREDICTION_LOG_COMBINED_4.md,Premier League,RANK_LOG_LITERAL,"Nottingham Forest or Draw (1X), 90 min",prop/double-chance/draw/other market,R01862
+P-478,prediction logs/PREDICTION_LOG_COMBINED_4.md,Allsvenskan,RANK_LOG_LITERAL,Djurgården or Draw (1X),prop/double-chance/draw/other market,R01884
+P-480,prediction logs/PREDICTION_LOG_COMBINED_4.md,Denmark Superliga,RANK_LOG_LITERAL,FC Nordsjælland or Draw (X2),prop/double-chance/draw/other market,R01896
+P-481,prediction logs/PREDICTION_LOG_COMBINED_4.md,La Liga,RANK_LOG_LITERAL,Villarreal or Draw (1X),prop/double-chance/draw/other market,R01899
+P-481,prediction logs/PREDICTION_LOG_COMBINED_4.md,La Liga,RANK_LOG_LITERAL,Villarreal Over 4.5 corners,team corners,R01901
+P-489,prediction logs/PREDICTION_LOG_COMBINED_5.md,NPB,RANK_LOG_LITERAL,BayStars ML / outright win (three-way distribution DeNA .60 / CHU .35 / tie .05),prop/double-chance/draw/other market,R01929
+P-490,GAME_LOG_STATUS_CURRENT.md,,RANK_LOG_LITERAL,,no sport/competition,R01932
+P-492,prediction logs/PREDICTION_LOG_COMBINED_7.md,MLB,RANK_LOG_LITERAL,Michael King Over 14.5 pitching outs,family PLAYER,R01937
+P-523,prediction logs/PREDICTION_LOG_COMBINED_7.md,Bolivia Copa de la Division Profesional,RANK_LOG_LITERAL,Corners (threshold never defined),team not matched to home/away,R02065
+P-531,prediction logs/PREDICTION_LOG_COMBINED_7.md,WNBA,RANK_LOG_LITERAL,Aces -4.5,prop/double-chance/draw/other market,R02097
+P-532,prediction logs/PREDICTION_LOG_COMBINED_7.md,NBL,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R02098
+P-537,prediction logs/PREDICTION_LOG_COMBINED_7.md,Men's international friendly,RANK_LOG_LITERAL,Corners Over 9.5 (unranked alternative),result not known (UNATTAINABLE),R02118
+P-549,prediction logs/PREDICTION_LOG_COMBINED_7.md,China League One,RANK_LOG_LITERAL,Guangxi double chance X2,prop/double-chance/draw/other market,R02164
+P-557,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,KIA Tigers three-way win — KBO full game incl. extras to 11; a draw is not a win,prop/double-chance/draw/other market,R02200
+P-558,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,LG Twins +1.5 — KBO full game incl. extras through 11 (draw covers),prop/double-chance/draw/other market,R02204
+P-559,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,Samsung Lions +1.5 runs — KBO full game through 11 innings (draw covers),prop/double-chance/draw/other market,R02208
+P-567,prediction logs/PREDICTION_LOG_COMBINED_7.md,Bundesliga,RANK_LOG_LITERAL,Bayern Munich or draw (X2) — 90 min incl. stoppage,prop/double-chance/draw/other market,R02240
+P-572,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,KT Wiz +4.5 runs — KBO official final including up to 11 innings/tie,prop/double-chance/draw/other market,R02257
+P-572,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,KT Wiz +3.5 runs — KBO official final including up to 11 innings/tie,prop/double-chance/draw/other market,R02260
+P-581,prediction logs/PREDICTION_LOG_COMBINED_7.md,Denmark Superliga,RANK_LOG_LITERAL,"Either team wins in regulation (12), draw loses",prop/double-chance/draw/other market,R02295
+P-583,prediction logs/PREDICTION_LOG_COMBINED_7.md,KBO,RANK_LOG_LITERAL,,result not known (UNRESOLVED),R02301
+P-584,research/verification/mini_import_P-584_settlement_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Mexico Liga Premier Serie A,RESEARCH_ONLY_NOT_PRIMARY,Dragones de Oaxaca win or draw in regulation (1X),prop/double-chance/draw/other market,R02303
+P-598,research/verification/mini_import_P-590_P-600_2026-10-16-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Finland Men's I Divisioona A,RANK_LOG_LITERAL,NMKY +8.5 points,team not matched to home/away,R02361
+P-619,research/verification/mini_import_P-601_P-622_2026-10-21-1/EFFECTIVE_SETTLEMENT_ROWS.csv,J1 League,ANALYST_PRIMARY_V1,Machida or draw,prop/double-chance/draw/other market,R02459
+P-630,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania I Lyga,RESEARCH_ONLY_NOT_PRIMARY,Under 10.5 full-match corners,result not known (UNATTAINABLE),R02502
+P-630,research/verification/mini_import_P-629_P-636_2026-11-09-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania I Lyga,RESEARCH_ONLY_NOT_PRIMARY,Over 10.5 full-match corners,result not known (UNATTAINABLE),R02507
+P-652,research/verification/mini_import_P-639_P-659_2026-11-14-1/EFFECTIVE_SETTLEMENT_ROWS.csv,WNBL,RESEARCH_ONLY_NOT_PRIMARY,Perth outright [LOCAL-20261112CHAT17C8C881-G0004],family OTHER,R02707
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-20261114EA6B2758F0-G0006],prop/double-chance/draw/other market,R02972
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-CHAT20261114DDA525E495-G0007],prop/double-chance/draw/other market,R02975
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-CHAT20261114DDA525E495-G0007],prop/double-chance/draw/other market,R02976
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-202611148A011BE83FCC-G0007],prop/double-chance/draw/other market,R02980
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-202611148C6C0822-G0007],prop/double-chance/draw/other market,R02982
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-20261114CHAT2988664A-G0007],prop/double-chance/draw/other market,R02984
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Alytus -12.5 [LOCAL-20261114B4496A3F-G0007],prop/double-chance/draw/other market,R02988
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-20261114EA6B2758F0-G0006],prop/double-chance/draw/other market,R02989
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-202611148A011BE83FCC-G0007],prop/double-chance/draw/other market,R02990
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-202611148C6C0822-G0007],prop/double-chance/draw/other market,R02991
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-20261114CHAT2988664A-G0007],prop/double-chance/draw/other market,R02992
+P-666,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,Lithuania NKL,RESEARCH_ONLY_NOT_PRIMARY,Mazeikiai +12.5 [LOCAL-20261114B4496A3F-G0007],prop/double-chance/draw/other market,R02993
+P-685,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,ABA League,RESEARCH_ONLY_NOT_PRIMARY,Dubai -12.5 [LOCAL-20261115CHAT48A8D395742B-G0016],prop/double-chance/draw/other market,R03146
+P-685,research/verification/mini_import_P-660_P-685_2026-11-15-1/EFFECTIVE_SETTLEMENT_ROWS.csv,ABA League,RESEARCH_ONLY_NOT_PRIMARY,Spartak +12.5 [LOCAL-20261115CHAT48A8D395742B-G0016],prop/double-chance/draw/other market,R03149

@@ -1,0 +1,4 @@
+check,rows_other,matched_by_match_id,agree_date_score_orientation,note
+repository RLP games.csv 2021-2026 (branch claude/dreamy-ramanujan-t028gt),2771,2769,2768,"2 unmatched: Women's State of Origin 2021, 2022 single matches"
+"uselessnrlstats mirror (GitHub, commit 7077ff4) NRL 1998-2026",5744,5744,5728,all disagreements are 2026 rows of the mirror (season in progress when it was cut)
+"17 Dec gap-fill rows (RLP + Wikipedia, fit_allowed=1)",1458,1458,1458,matched on date +-1 day and score (team names differ by source)

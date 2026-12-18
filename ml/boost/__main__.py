@@ -1,0 +1,33 @@
+"""python -m ml.boost <request file> [--as-of YYYY-MM-DD] [--json]"""
+
+import argparse
+import json
+from pathlib import Path
+
+from ml.boost import predict_message
+
+
+def main():
+    ap = argparse.ArgumentParser(prog="python -m ml.boost")
+    ap.add_argument("request", help="text file in the owner's request format (one or many games)")
+    ap.add_argument("--as-of", default=None, help="use only results before this date (research replay)")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+    games = predict_message(Path(a.request).read_text(encoding="utf-8-sig"), as_of=a.as_of)
+    if a.json:
+        print(json.dumps(games, indent=1, default=str))
+        return
+    for g in games:
+        print(g["request"])
+        if g["error"]:
+            print("   REFUSED:", g["error"])
+            continue
+        for r in g["rows"]:
+            push = f"  push {float(r['p_push']):.3f}" if r.get("p_push") not in (None, "", 0, 0.0) else ""
+            line = r.get("line", "")
+            print(f"   {r['label']} {r['family']:<10} {r['side']:<5} {line:>7}  p={float(r['p']):.3f}{push}   {str(r.get('basis', ''))[:90]}")
+        print()
+
+
+if __name__ == "__main__":
+    main()
