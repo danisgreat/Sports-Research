@@ -1,0 +1,70 @@
+{
+ "HANDICAP": {
+  "chosen": "market",
+  "threshold": 0.0,
+  "deploy_blend": {
+   "intercept": -0.008609906647245891,
+   "a_market": 0.05197089660660324,
+   "b_model": 0.09564340846449233,
+   "fitted_on": "events before 2024-08-11",
+   "n": 809
+  }
+ },
+ "TOTAL": {
+  "chosen": "blend+x C=1",
+  "threshold": 0.06,
+  "deploy_blend": {
+   "intercept": -0.03477794655140448,
+   "a_market": 0.8562898163471211,
+   "b_model": 0.2891516311394116,
+   "fitted_on": "events before 2024-08-11",
+   "n": 815
+  },
+  "chosen_coef": [
+   2.8085987366489817,
+   0.646684368624739,
+   -0.1496097562734726,
+   0.14621399382396907,
+   -1.2312435125922014,
+   0.0,
+   -0.4279744596133579,
+   0.0,
+   -0.15774274898518745,
+   0.3024331297706018,
+   -0.6719417721513569,
+   0.047148179596158094,
+   -0.4804561336939681
+  ],
+  "chosen_features": [
+   "intercept",
+   "logit_market",
+   "logit_model",
+   "gapz",
+   "absline_s",
+   "fav",
+   "move_s",
+   "rest_s",
+   "short_turn",
+   "origin",
+   "early",
+   "final",
+   "nrlw"
+  ]
+ },
+ "WINNER": {
+  "chosen": "market",
+  "threshold": 0.0,
+  "deploy_blend": {
+   "intercept": 0.08086539393880832,
+   "a_market": 1.0736647933349293,
+   "b_model": -0.11956463898013342,
+   "fitted_on": "events before 2024-08-11",
+   "n": 821
+  }
+ },
+ "meta": {
+  "source": "Betfair exchange NRL/NRLW ladders 2021-2026 (1 minute before start)",
+  "split": "development = events before 2024-08-11 (first 60% of priced events)",
+  "note": "deploy_blend: logit p = intercept + a_market*logit(market_p) + b_model*logit(p_model)"
+ }
+}
