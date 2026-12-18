@@ -20,6 +20,11 @@ def main():
     ap.add_argument("--json", action="store_true")
     models = ap.add_mutually_exclusive_group()
     models.add_argument(
+        "--specific",
+        action="store_true",
+        help="Sport-specific joint model and supplied-menu calibration (research)",
+    )
+    models.add_argument(
         "--reviewed",
         action="store_true",
         help="Retrained score and joint-outcome research model with sport-level calibration",
@@ -41,6 +46,7 @@ def main():
         refit=a.refit,
         trained=a.trained,
         reviewed=a.reviewed,
+        specific=a.specific,
     )
     if a.json:
         print(json.dumps(games, indent=1, default=str))

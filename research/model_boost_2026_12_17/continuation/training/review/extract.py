@@ -41,10 +41,12 @@ def table(lane):
     return d
 
 
-def replay(book, ledger):
+def replay(book, ledger, *, history_table=table):
     lines, pairs = [], []
     for card, q in book[ALLOW].groupby("card_id"):
-        rows, choices = ev.run_card(q, ledger.get(card, {}), history_table=table)
+        rows, choices = ev.run_card(
+            q, ledger.get(card, {}), history_table=history_table
+        )
         lines.extend(rows)
         sides = {x["row_id"]: x for x in rows}
         for pair in choices:

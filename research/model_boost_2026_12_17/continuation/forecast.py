@@ -16,12 +16,17 @@ from .refit import CUT, ROOT, STORE, sport
 
 
 @lru_cache(None)
-def state(lane, trained=False, reviewed=False):
+def state(lane, trained=False, reviewed=False, specific=False):
     root, store = ROOT, STORE
     if trained:
         root, store = ROOT / "training", STORE.parent / "training"
     if reviewed:
         root, store = ROOT / "training" / "review", STORE.parent / "review"
+    if specific:
+        root, store = (
+            ROOT / "training" / "review" / "specific",
+            STORE.parent / "specific",
+        )
     model = json.loads((root / "coefficients" / f"{lane}.json").read_text())
     data = json.loads((store / f"{lane}_state.json").read_text())
     if model["cut"] != str(CUT) or model["lane"] != lane:
@@ -29,11 +34,11 @@ def state(lane, trained=False, reviewed=False):
     return model["model"], data
 
 
-def query(lane, group, game, day, *, trained=False, reviewed=False):
+def query(lane, group, game, day, *, trained=False, reviewed=False, specific=False):
     # The final state is usable only after its availability boundary.
     if day < CUT.toordinal() or (lane == "cricket" and not covered(lane, group, day)):
         return None
-    model, data = state(lane, trained, reviewed)
+    model, data = state(lane, trained, reviewed, specific)
     comp = group.split("|")[0]
     pool, ka, kb = engine.keys(sport(lane), comp, game["home"], game["away"])
     teams = data["teams"].get(pool, {})
@@ -77,7 +82,9 @@ def scope(game):
     return lane, group
 
 
-def predict(game, contracts, as_of=None, *, trained=False, reviewed=False):
+def predict(
+    game, contracts, as_of=None, *, trained=False, reviewed=False, specific=False
+):
     from . import selection
 
     day = min(
@@ -116,6 +123,10 @@ def predict(game, contracts, as_of=None, *, trained=False, reviewed=False):
         from .training.review.extract import table
 
         history_table = table
+    if specific:
+        from .training.review.specific.extract import table
+
+        history_table = table
     pools = {}
     rows = []
     candidates = []
@@ -127,7 +138,15 @@ def predict(game, contracts, as_of=None, *, trained=False, reviewed=False):
             point = (
                 None
                 if key == "cricket" and len(subjects) != 1
-                else query(key, group, game, day, trained=trained, reviewed=reviewed)
+                else query(
+                    key,
+                    group,
+                    game,
+                    day,
+                    trained=trained,
+                    reviewed=reviewed,
+                    specific=specific,
+                )
             )
             names = (
                 (game["home"], game["away"])
@@ -179,7 +198,7 @@ def predict(game, contracts, as_of=None, *, trained=False, reviewed=False):
         ):
             continue
         scores = selection.masses(pools[k][1], h, t)
-        if trained or reviewed:
+        if trained or reviewed or specific:
             from .training.rank import attributes
 
             ranked.append(
@@ -209,6 +228,10 @@ def predict(game, contracts, as_of=None, *, trained=False, reviewed=False):
                 "second": [y["label"], y["side"]],
                 **scores,
             }
+    if specific:
+        from .training.review.specific import model
+
+        return rows, model.live(ranked, date.fromordinal(cutoff))
     if reviewed:
         from .training.review import joint
 

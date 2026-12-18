@@ -54,3 +54,5 @@ python -m research.model_boost_2026_12_17.continuation.training.review.validate
 python -m research.model_boost_2026_12_17.continuation.training.review.readback
 python -m pytest -q research/model_boost_2026_12_17/continuation
 ```
+
+The [sport calibration follow-up](specific/README.md) traces all 66 misses and evaluates direct training on the chance of at least one win.
