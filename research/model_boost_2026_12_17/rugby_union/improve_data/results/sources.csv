@@ -1,0 +1,4 @@
+host,source_type,requests,ok,bytes,first,last,licence_or_basis
+api.wr-rims-prod.pulselive.com,original (World Rugby public match API),4234,4234,142502342,2026-12-18T16:19:35+00:00,2026-12-18T16:50:36+00:00,World Rugby public match API; no robots file (SOURCE_ACCESS_AUDIT NO_RULES_FILE)
+site.api.espn.com,"original (ESPN site API, owner override 17 Dec 2026)",1510,1508,103950592,2026-12-18T16:20:20+00:00,2026-12-18T17:03:59+00:00,"ESPN site API; robots unreadable (RULES_UNKNOWN), owner override 17 Dec 2026 with cross-check"
+www.kaggle.com,"original (Kaggle dataset, re-used file)",0,0,0,2026-12-18,2026-12-18,"archangel0x01/rugby-results-closing-odds-and-match-stats v4 (MIT); latest version checked 18 Dec 2026 (lastUpdated 2026-10-22), files already in the private closing/ and best/ folders"

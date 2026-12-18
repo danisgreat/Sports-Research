@@ -1,0 +1,113 @@
+venue_id,place,lat,lon,tz
+1,Sydney Football Stadium (Moore Park),-33.8892,151.2251,Australia/Sydney
+3,Penrith Stadium,-33.7570,150.6800,Australia/Sydney
+4,Canberra Stadium (Bruce),-35.2500,149.1027,Australia/Sydney
+5,Brookvale Oval,-33.7660,151.2690,Australia/Sydney
+6,Mt Smart Stadium (Auckland),-36.9183,174.8122,Pacific/Auckland
+7,Leichhardt Oval,-33.8730,151.1600,Australia/Sydney
+8,Parramatta Stadium (old),-33.8080,151.0030,Australia/Sydney
+9,Shark Park (Woolooware),-34.0460,151.1440,Australia/Sydney
+11,Newcastle International Sports Centre,-32.9180,151.7260,Australia/Sydney
+14,Townsville (old stadium),-19.2590,146.7860,Australia/Brisbane
+18,Wellington Regional Stadium,-41.2730,174.7860,Pacific/Auckland
+19,Campbelltown Sports Stadium,-34.0790,150.8190,Australia/Sydney
+20,Stadium Australia (Olympic Park),-33.8470,151.0630,Australia/Sydney
+21,WIN Stadium (Wollongong),-34.4310,150.9010,Australia/Sydney
+23,Jubilee Oval (Kogarah),-33.9670,151.1340,Australia/Sydney
+24,Sydney Cricket Ground,-33.8917,151.2247,Australia/Sydney
+26,Central Coast Stadium (Gosford),-33.4280,151.3420,Australia/Sydney
+27,Belmore Sports Ground,-33.9200,151.0870,Australia/Sydney
+30,Docklands Stadium (Melbourne),-37.8165,144.9475,Australia/Melbourne
+33,Adelaide Oval,-34.9156,138.5961,Australia/Adelaide
+37,Melbourne Cricket Ground,-37.8200,144.9834,Australia/Melbourne
+45,Christchurch (Addington),-43.5450,172.6170,Pacific/Auckland
+47,Perth Rectangular Stadium,-31.9450,115.8690,Australia/Perth
+51,Kirklees Stadium (Huddersfield),53.6543,-1.7684,Europe/London
+52,Headingley (Leeds),53.8177,-1.5820,Europe/London
+53,Twickenham Stoop,51.4500,-0.3430,Europe/London
+57,Odsal (Bradford),53.7680,-1.7590,Europe/London
+58,Wheldon Road (Castleford),53.7270,-1.3530,Europe/London
+59,The Shay (Halifax),53.7140,-1.8540,Europe/London
+63,Hull City Stadium,53.7460,-0.3680,Europe/London
+64,Wigan Stadium,53.5476,-2.6538,Europe/London
+67,Belle Vue (Wakefield),53.6710,-1.4820,Europe/London
+68,Halliwell Jones (Warrington),53.3950,-2.5960,Europe/London
+69,Halton Stadium (Widnes),53.3640,-2.7310,Europe/London
+70,Waikato Stadium (Hamilton),-37.7800,175.2700,Pacific/Auckland
+73,City of Manchester Stadium,53.4831,-2.2004,Europe/London
+74,Elland Road (Leeds),53.7778,-1.5722,Europe/London
+75,Anfield (Liverpool),53.4308,-2.9608,Europe/London
+85,Old Trafford (Manchester),53.4631,-2.2913,Europe/London
+97,Apex Oval (Dubbo),-32.2440,148.6040,Australia/Sydney
+98,Stade Ernest-Wallon (Toulouse),43.6240,1.4150,Europe/Paris
+99,Bolton Stadium,53.5806,-2.5354,Europe/London
+101,St James' Park (Newcastle),54.9756,-1.6217,Europe/London
+108,Carrington Park (Bathurst),-33.4180,149.5780,Australia/Sydney
+116,Craven Park (Hull),53.7450,-0.2860,Europe/London
+119,The Gabba (Brisbane),-27.4858,153.0381,Australia/Brisbane
+125,Stade Gilbert Brutus (Perpignan),42.7130,2.8820,Europe/Paris
+130,Coffs Harbour,-30.3000,153.1100,Australia/Sydney
+134,Christchurch (Addington),-43.5450,172.6170,Pacific/Auckland
+149,Robina Stadium (Gold Coast),-28.0790,153.3820,Australia/Brisbane
+167,Eden Park (Auckland),-36.8750,174.7450,Pacific/Auckland
+172,Derwent Park (Workington),54.6440,-3.5450,Europe/London
+190,Palmerston North,-40.3600,175.6150,Pacific/Auckland
+198,Browne Park (Rockhampton),-23.3850,150.5100,Australia/Brisbane
+208,Stade Jean-Bouin (Paris),48.8430,2.2530,Europe/Paris
+210,Bramall Lane (Sheffield),53.3703,-1.4709,Europe/London
+211,Post Office Road (Featherstone),53.6790,-1.3590,Europe/London
+212,Spotland (Rochdale),53.6040,-2.1790,Europe/London
+213,Recreation Ground (Whitehaven),54.5450,-3.5790,Europe/London
+214,Doncaster Stadium,53.5100,-1.1140,Europe/London
+215,Mount Pleasant (Batley),53.7090,-1.6340,Europe/London
+217,Crown Flatt (Dewsbury),53.6900,-1.6350,Europe/London
+226,Wembley Stadium,51.5560,-0.2796,Europe/London
+251,Melbourne Rectangular Stadium,-37.8250,144.9834,Australia/Melbourne
+294,Craven Park (Barrow),54.1270,-3.2260,Europe/London
+296,South Leeds Stadium,53.7590,-1.5440,Europe/London
+309,Lavington (Albury),-36.0500,146.9300,Australia/Sydney
+330,Leigh Sports Village,53.4930,-2.5200,Europe/London
+367,Bower Fold (Stalybridge),53.4830,-2.0480,Europe/London
+389,Bootham Crescent (York),53.9690,-1.0880,Europe/London
+393,Barlow Park (Cairns),-16.9330,145.7560,Australia/Brisbane
+394,Stade Pierre-Fabre (Castres),43.6000,2.2400,Europe/Paris
+395,Stade Michel-Bendichou (Colomiers),43.6050,1.3360,Europe/Paris
+396,Salford Community Stadium,53.4680,-2.3760,Europe/London
+397,St Helens Stadium,53.4390,-2.7300,Europe/London
+409,Scully Park (Tamworth),-31.0950,150.9300,Australia/Sydney
+423,TIO Stadium (Darwin),-12.4000,130.8870,Australia/Darwin
+432,Glen Willow (Mudgee),-32.6000,149.5880,Australia/Sydney
+438,Mackay Stadium,-21.1600,149.1700,Australia/Brisbane
+466,The Hive (Barnet),51.6010,-0.2830,Europe/London
+475,McLean Park (Napier),-39.5040,176.9120,Pacific/Auckland
+485,Clive Berghofer Stadium (Toowoomba),-27.5590,151.9530,Australia/Brisbane
+492,Forsyth Barr Stadium (Dunedin),-45.8690,170.5240,Pacific/Auckland
+498,McDonalds Park (Wagga Wagga),-35.1100,147.3700,Australia/Sydney
+695,The Den (London),51.4859,-0.0509,Europe/London
+713,Yarrow Stadium (New Plymouth),-39.0700,174.0750,Pacific/Auckland
+718,Stade Ernest-Argeles (Blagnac),43.6370,1.3900,Europe/Paris
+719,Trailfinders Sports Ground (Ealing),51.5220,-0.3240,Europe/London
+746,Heywood Road (Sale),53.4210,-2.3220,Europe/London
+803,Marley Brown Oval (Gladstone),-23.8600,151.2450,Australia/Brisbane
+804,Perth Stadium,-31.9512,115.8890,Australia/Perth
+824,Lamport Stadium (Toronto),43.6380,-79.4240,America/Toronto
+939,Sunshine Coast Stadium,-26.7090,153.1230,Australia/Brisbane
+940,Western Sydney Stadium (Parramatta),-33.8080,151.0030,Australia/Sydney
+949,Olympic Legacy Stadium (Sheffield),53.3990,-1.4280,Europe/London
+968,Moreton Bay (Redcliffe),-27.2470,153.1050,Australia/Brisbane
+972,Langlands Park (Brisbane),-27.4920,153.0600,Australia/Brisbane
+974,Camp Nou (Barcelona),41.3809,2.1228,Europe/Madrid
+985,North Queensland Stadium (Townsville),-19.2620,146.8150,Australia/Brisbane
+1038,York Community Stadium,53.9860,-1.0560,Europe/London
+1048,Eirias Stadium (Colwyn Bay),53.2930,-3.7110,Europe/London
+1051,Plough Lane (Wimbledon),51.4310,-0.1870,Europe/London
+1079,Tottenham Hotspur Stadium,51.6043,-0.0664,Europe/London
+1091,Kuflink Stadium (Ebbsfleet),51.4470,0.3200,Europe/London
+1092,Salter Oval (Bundaberg),-24.8770,152.3480,Australia/Brisbane
+1096,Sydney Football Stadium (Moore Park),-33.8892,151.2251,Australia/Sydney
+1097,Lang Park (Brisbane),-27.4648,153.0095,Australia/Brisbane
+1164,Alexander Stadium (Birmingham),52.5280,-1.9050,Europe/London
+1290,Allegiant Stadium (Las Vegas),36.0908,-115.1833,America/Los_Angeles
+1293,Eric Tweedale Stadium (Merrylands),-33.8330,150.9930,Australia/Sydney
+1429,Everton Stadium (Liverpool),53.4240,-3.0010,Europe/London
+1463,Christchurch Stadium (Te Kaha),-43.5340,172.6430,Pacific/Auckland

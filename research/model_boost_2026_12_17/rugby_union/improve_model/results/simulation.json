@@ -1,0 +1,6 @@
+{
+ "draws": 466470000,
+ "test_pass": 341980000,
+ "validate_distance_stage": 124490000,
+ "note": "game-bootstrap resample draws; the dev stage and the shopping stage draws were not logged, so this is a lower bound"
+}

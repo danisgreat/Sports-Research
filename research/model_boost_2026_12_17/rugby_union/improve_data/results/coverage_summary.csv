@@ -1,0 +1,7 @@
+table,rows,games,first,last,note
+wr_list.parquet,11681,11681,2005-02-05,2026-12-28,"World Rugby men's 15s match listings (venue, venue country)"
+wr_join.parquet,6034,6034,2005-02-05,2026-12-13,World Rugby matches joined to games.csv
+referees.parquet,1880,1880,,,227 referees (World Rugby match summaries)
+lineups.parquet,664660,14392,2005-02-05,2026-12-13,clubs: Kaggle v4 12510 games + ESPN rosters 116 games; internationals: World Rugby team lists 1766 games
+extra_games.csv,1538,1538,2020-09-03,2026-10-17,Pro D2 2020-21..2026-27 and League One 2021-22 (Kaggle v4)
+game_features.parquet,23100,23100,,,features.FEATURES per games.csv game

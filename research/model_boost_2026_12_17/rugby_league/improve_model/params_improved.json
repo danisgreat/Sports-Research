@@ -1,0 +1,12626 @@
+{
+"version": "improve 2026-12-18",
+"chosen": [
+"venue",
+"players_change",
+"weather_wet"
+],
+"keep_rule": "development (2016-2021) log loss lower by >= 0.0005",
+"n_candidates_tried": 7,
+"lump_pow": 1.0,
+"venue": {
+"names": [
+"MEN_CLUB:away_ground",
+"MEN_CLUB:at_opponent_ground",
+"MEN_CLUB:neutral",
+"MEN_REP:away_ground",
+"MEN_REP:at_opponent_ground",
+"MEN_REP:neutral",
+"WOMEN:away_ground",
+"WOMEN:at_opponent_ground",
+"WOMEN:neutral"
+],
+"coef": [
+-1.0042622895129805,
+-3.5348758466511514,
+-1.977318268827762,
+2.4161040793649446,
+0.0,
+7.678091690950862,
+0.2071740579681778,
+-0.05196080974955757,
+1.6980298119870207
+],
+"home_venue_shares": {
+"INTL:1005": {
+"n": 1,
+"share": {
+"uni of ghana": 1.0
+}
+},
+"INTL:1024": {
+"n": 3,
+"share": {
+"camioneros": 1.0
+}
+},
+"INTL:1166": {
+"n": 1,
+"share": {
+"parku": 1.0
+}
+},
+"INTL:1181": {
+"n": 2,
+"share": {
+"ask showgrounds": 1.0
+}
+},
+"INTL:119": {
+"n": 4,
+"share": {
+"pasian di prato": 0.5,
+"juvenilia": 0.25,
+"invernizzi": 0.25
+}
+},
+"INTL:1272": {
+"n": 1,
+"share": {
+"i vor s": 1.0
+}
+},
+"INTL:139": {
+"n": 4,
+"share": {
+"zemun": 0.5,
+"konstantin": 0.25,
+"vizelj": 0.25
+}
+},
+"INTL:180": {
+"n": 1,
+"share": {
+"rc dordtsche": 1.0
+}
+},
+"INTL:181": {
+"n": 2,
+"share": {
+"hiroo green park": 1.0
+}
+},
+"INTL:204": {
+"n": 2,
+"share": {
+"lamport stadium": 0.5,
+"terry fox": 0.5
+}
+},
+"INTL:289": {
+"n": 2,
+"share": {
+"uwi mona bowl": 0.5,
+"uni west indies": 0.5
+}
+},
+"INTL:31": {
+"n": 5,
+"share": {
+"go media": 0.4,
+"apollo": 0.2,
+"eden park": 0.2,
+"one nz": 0.2
+}
+},
+"INTL:421": {
+"n": 2,
+"share": {
+"santos": 1.0
+}
+},
+"INTL:47": {
+"n": 7,
+"share": {
+"suncorp": 0.429,
+"allianz": 0.286,
+"commbank": 0.143,
+"qld c bank": 0.143
+}
+},
+"INTL:472": {
+"n": 3,
+"share": {
+"intl school": 1.0
+}
+},
+"INTL:476": {
+"n": 2,
+"share": {
+"marsa complex": 0.5,
+"tony bezzina": 0.5
+}
+},
+"INTL:483": {
+"n": 2,
+"share": {
+"agios dimitrios": 0.5,
+"elena venizelou": 0.5
+}
+},
+"INTL:53": {
+"n": 5,
+"share": {
+"ernest wallon": 0.2,
+"d albert domec": 0.2,
+"stade st esteve": 0.2,
+"parc des sports": 0.2,
+"municipal d albi": 0.2
+}
+},
+"INTL:55": {
+"n": 3,
+"share": {
+"mansfield": 0.667,
+"hartree mill": 0.333
+}
+},
+"INTL:56": {
+"n": 2,
+"share": {
+"harlequins": 0.5,
+"naka bulls": 0.5
+}
+},
+"INTL:60": {
+"n": 5,
+"share": {
+"amt headingley": 0.4,
+"brick community": 0.2,
+"wembley": 0.2,
+"hill dickinson": 0.2
+}
+},
+"INTL:61": {
+"n": 5,
+"share": {
+"santos": 1.0
+}
+},
+"INTL:65": {
+"n": 2,
+"share": {
+"hfc bank": 1.0
+}
+},
+"INTL:67": {
+"n": 4,
+"share": {
+"gnoll": 0.5,
+"the wern": 0.5
+}
+},
+"INTL:877": {
+"n": 2,
+"share": {
+"welper": 1.0
+}
+},
+"INTL:879": {
+"n": 4,
+"share": {
+"city": 0.5,
+"stadion hzs": 0.5
+}
+},
+"INTL:88": {
+"n": 3,
+"share": {
+"valley high": 0.333,
+"silver bowl": 0.333,
+"cougar": 0.333
+}
+},
+"INTL:885": {
+"n": 3,
+"share": {
+"str mmen": 0.333,
+"vigernesjordet": 0.333,
+"ster hus": 0.333
+}
+},
+"INTL:965": {
+"n": 2,
+"share": {
+"miejsko gminny": 0.5,
+"majkowskie": 0.5
+}
+},
+"NRL:brisbane-broncos": {
+"n": 37,
+"share": {
+"suncorp": 1.0
+}
+},
+"NRL:canberra-raiders": {
+"n": 38,
+"share": {
+"gio": 0.947,
+"suncorp": 0.026,
+"allegiant": 0.026
+}
+},
+"NRL:canterbury-bankstown-bulldogs": {
+"n": 38,
+"share": {
+"accor": 0.842,
+"belmore": 0.079,
+"salter": 0.026,
+"allianz": 0.026,
+"allegiant": 0.026
+}
+},
+"NRL:cronulla-sutherland-sharks": {
+"n": 39,
+"share": {
+"sharks": 0.538,
+"ocean protect": 0.256,
+"suncorp": 0.077,
+"allianz": 0.051,
+"optus stadium": 0.051,
+"c ex coffs": 0.026
+}
+},
+"NRL:dolphins": {
+"n": 37,
+"share": {
+"suncorp": 0.73,
+"kayo": 0.189,
+"hbf": 0.054,
+"tio": 0.027
+}
+},
+"NRL:gold-coast-titans": {
+"n": 36,
+"share": {
+"cbus super": 0.917,
+"suncorp": 0.083
+}
+},
+"NRL:manly-warringah-sea-eagles": {
+"n": 36,
+"share": {
+"4 pines": 0.944,
+"allegiant": 0.028,
+"suncorp": 0.028
+}
+},
+"NRL:melbourne-storm": {
+"n": 42,
+"share": {
+"aami": 0.881,
+"suncorp": 0.048,
+"accor": 0.048,
+"hbf": 0.024
+}
+},
+"NRL:newcastle-knights": {
+"n": 36,
+"share": {
+"mcd jones": 0.972,
+"allegiant": 0.028
+}
+},
+"NRL:north-queensland-cowboys": {
+"n": 37,
+"share": {
+"qld c bank": 1.0
+}
+},
+"NRL:parramatta-eels": {
+"n": 36,
+"share": {
+"commbank": 0.917,
+"tio": 0.056,
+"suncorp": 0.028
+}
+},
+"NRL:penrith-panthers": {
+"n": 40,
+"share": {
+"commbank": 0.45,
+"bluebet": 0.3,
+"carrington": 0.075,
+"accor": 0.05,
+"suncorp": 0.05,
+"glen willow": 0.05,
+"allegiant": 0.025
+}
+},
+"NRL:south-sydney-rabbitohs": {
+"n": 37,
+"share": {
+"accor": 0.649,
+"allianz": 0.108,
+"suncorp": 0.081,
+"optus stadium": 0.054,
+"polytec": 0.054,
+"industree": 0.027,
+"commbank": 0.027
+}
+},
+"NRL:st-george-illawarra-dragons": {
+"n": 36,
+"share": {
+"win": 0.472,
+"netstrata": 0.167,
+"jubilee": 0.139,
+"sgv jubilee": 0.139,
+"allianz": 0.083
+}
+},
+"NRL:sydney-roosters": {
+"n": 39,
+"share": {
+"allianz": 0.821,
+"industree": 0.051,
+"suncorp": 0.051,
+"allegiant": 0.026,
+"polytec": 0.026,
+"accor": 0.026
+}
+},
+"NRL:warriors": {
+"n": 39,
+"share": {
+"go media": 0.769,
+"suncorp": 0.077,
+"apollo": 0.051,
+"shaun johnson": 0.026,
+"hnry": 0.026,
+"one nz": 0.026,
+"eden park": 0.026
+}
+},
+"NRL:wests-tigers": {
+"n": 36,
+"share": {
+"campbelltown": 0.361,
+"leichhardt": 0.306,
+"commbank": 0.194,
+"suncorp": 0.083,
+"scully": 0.028,
+"allianz": 0.028
+}
+},
+"NRLW:brisbane-broncos-w": {
+"n": 19,
+"share": {
+"totally workwear": 0.632,
+"suncorp": 0.263,
+"cbus super": 0.053,
+"mcd jones": 0.053
+}
+},
+"NRLW:canberra-raiders-w": {
+"n": 16,
+"share": {
+"gio": 0.875,
+"commbank": 0.062,
+"geohex": 0.062
+}
+},
+"NRLW:canterbury-bankstown-bulldogs-w": {
+"n": 11,
+"share": {
+"accor": 0.636,
+"belmore": 0.273,
+"geohex": 0.091
+}
+},
+"NRLW:cronulla-sutherland-sharks-w": {
+"n": 15,
+"share": {
+"sharks": 0.6,
+"ocean protect": 0.267,
+"geohex": 0.067,
+"allianz": 0.067
+}
+},
+"NRLW:gold-coast-titans-w": {
+"n": 16,
+"share": {
+"cbus super": 0.938,
+"mcd jones": 0.062
+}
+},
+"NRLW:newcastle-knights-w": {
+"n": 16,
+"share": {
+"mcd jones": 1.0
+}
+},
+"NRLW:north-qld-cowboys-cowgirls-w": {
+"n": 17,
+"share": {
+"qld c bank": 0.882,
+"totally workwear": 0.059,
+"mcd jones": 0.059
+}
+},
+"NRLW:parramatta-eels-w": {
+"n": 17,
+"share": {
+"commbank": 0.588,
+"eric tweedale": 0.235,
+"allianz": 0.059,
+"mcd jones": 0.059,
+"geohex": 0.059
+}
+},
+"NRLW:st-george-illawarra-dragons-w": {
+"n": 16,
+"share": {
+"win": 0.438,
+"jubilee": 0.188,
+"sgv jubilee": 0.125,
+"netstrata": 0.062,
+"qld c bank": 0.062,
+"geohex": 0.062,
+"allianz": 0.062
+}
+},
+"NRLW:sydney-roosters-w": {
+"n": 20,
+"share": {
+"allianz": 0.55,
+"polytec": 0.2,
+"accor": 0.15,
+"industree": 0.1
+}
+},
+"NRLW:warriors-w": {
+"n": 11,
+"share": {
+"go media": 0.455,
+"fmg": 0.455,
+"geohex": 0.091
+}
+},
+"NRLW:wests-tigers-w": {
+"n": 16,
+"share": {
+"campbelltown": 0.438,
+"leichhardt": 0.375,
+"mcd jones": 0.062,
+"allianz": 0.062,
+"commbank": 0.062
+}
+},
+"NSW_CUP:blacktown-workers": {
+"n": 12,
+"share": {
+"4 pines": 0.5,
+"he laybutt field": 0.417,
+"north sydney": 0.083
+}
+},
+"NSW_CUP:canberra-raiders-reserves": {
+"n": 37,
+"share": {
+"gio": 0.595,
+"belconnen": 0.162,
+"seiffert": 0.135,
+"leichhardt": 0.081,
+"north sydney": 0.027
+}
+},
+"NSW_CUP:canterbury-bulldogs-reserves": {
+"n": 33,
+"share": {
+"belmore": 0.576,
+"accor": 0.333,
+"sharks": 0.03,
+"leichhardt": 0.03,
+"mccreadie park": 0.03
+}
+},
+"NSW_CUP:manly-warringah-sea-eagles-r": {
+"n": 24,
+"share": {
+"4 pines": 0.75,
+"scully": 0.083,
+"lionel watts": 0.083,
+"parker st": 0.042,
+"wentworth": 0.042
+}
+},
+"NSW_CUP:melbourne-storm-r": {
+"n": 11,
+"share": {
+"seabrook": 0.545,
+"aami": 0.455
+}
+},
+"NSW_CUP:newcastle-knights-reserves": {
+"n": 35,
+"share": {
+"mcd jones": 0.714,
+"newcastle coe": 0.143,
+"lakeside": 0.029,
+"scully": 0.029,
+"cessnock": 0.029,
+"north sydney": 0.029,
+"sgv jubilee": 0.029
+}
+},
+"NSW_CUP:newtown-jets-reserves": {
+"n": 40,
+"share": {
+"henson": 0.825,
+"sharks": 0.05,
+"north sydney": 0.025,
+"leichhardt": 0.025,
+"scully": 0.025,
+"jubilee": 0.025,
+"sgv jubilee": 0.025
+}
+},
+"NSW_CUP:north-sydney-bears-reserves": {
+"n": 40,
+"share": {
+"north sydney": 0.825,
+"leichhardt": 0.05,
+"commbank": 0.025,
+"industree": 0.025,
+"scully": 0.025,
+"newcastle coe": 0.025,
+"sgv jubilee": 0.025
+}
+},
+"NSW_CUP:parramatta-eels-reserves": {
+"n": 37,
+"share": {
+"commbank": 0.432,
+"james hardie": 0.189,
+"kellyville park": 0.162,
+"eric tweedale": 0.054,
+"lidcombe": 0.054,
+"scully": 0.054,
+"ringrose park": 0.027,
+"leichhardt": 0.027
+}
+},
+"NSW_CUP:penrith-panthers-reserves": {
+"n": 37,
+"share": {
+"parker st": 0.297,
+"bluebet": 0.27,
+"st marys": 0.135,
+"commbank": 0.135,
+"north sydney": 0.054,
+"best hub": 0.054,
+"scully": 0.027,
+"leichhardt": 0.027
+}
+},
+"NSW_CUP:south-sydney-rabbitohs-reserves": {
+"n": 35,
+"share": {
+"redfern": 0.514,
+"accor": 0.314,
+"coogee": 0.086,
+"industree": 0.029,
+"polytec": 0.029,
+"north sydney": 0.029
+}
+},
+"NSW_CUP:st-george-illawarra-dragons-reserves": {
+"n": 36,
+"share": {
+"collegians": 0.417,
+"win": 0.194,
+"netstrata": 0.083,
+"jubilee": 0.083,
+"croome rd": 0.056,
+"sid parrish": 0.028,
+"commbank": 0.028,
+"m cronin": 0.028,
+"north sydney": 0.028,
+"sgv jubilee": 0.028,
+"scully": 0.028
+}
+},
+"NSW_CUP:sydney-roosters-r": {
+"n": 34,
+"share": {
+"wentworth": 0.735,
+"allianz": 0.118,
+"industree": 0.059,
+"mascot": 0.029,
+"redfern": 0.029,
+"scully": 0.029
+}
+},
+"NSW_CUP:warriors-r": {
+"n": 38,
+"share": {
+"go media": 0.553,
+"north harbour": 0.105,
+"trusts": 0.079,
+"leichhardt": 0.053,
+"nav homes": 0.026,
+"bruce pullman": 0.026,
+"shaun johnson": 0.026,
+"collegians": 0.026,
+"jubilee": 0.026,
+"fmg": 0.026,
+"north sydney": 0.026,
+"one nz": 0.026
+}
+},
+"NSW_CUP:western-suburbs-magpies-reserves": {
+"n": 35,
+"share": {
+"lidcombe": 0.743,
+"campbelltown": 0.2,
+"north sydney": 0.029,
+"leichhardt": 0.029
+}
+},
+"ORIGIN:27": {
+"n": 3,
+"share": {
+"suncorp": 1.0
+}
+},
+"ORIGIN:28": {
+"n": 3,
+"share": {
+"accor": 1.0
+}
+},
+"QLD_CUP:brisbane-tigers": {
+"n": 29,
+"share": {
+"totally workwear": 0.966,
+"alec inch oval": 0.034
+}
+},
+"QLD_CUP:burleigh-bears": {
+"n": 33,
+"share": {
+"uaa": 0.939,
+"jilara oval": 0.03,
+"kayo": 0.03
+}
+},
+"QLD_CUP:central-queensland-capras": {
+"n": 32,
+"share": {
+"rugby park": 0.562,
+"aurizon": 0.312,
+"browne park": 0.031,
+"norm blanche": 0.031,
+"maurie webb park": 0.031,
+"hinricks oval": 0.031
+}
+},
+"QLD_CUP:ipswich-jets": {
+"n": 30,
+"share": {
+"nth ipswich res": 0.567,
+"richardson park": 0.233,
+"cbus super": 0.067,
+"gilbert": 0.033,
+"stafford": 0.033,
+"pete albrow": 0.033,
+"bmd kougari": 0.033
+}
+},
+"QLD_CUP:mackay-cutters": {
+"n": 32,
+"share": {
+"bb print": 0.812,
+"qld c bank": 0.062,
+"whitsundays": 0.031,
+"denison": 0.031,
+"darryl bourke": 0.031,
+"clermont": 0.031
+}
+},
+"QLD_CUP:northern-pride": {
+"n": 33,
+"share": {
+"barlow": 0.909,
+"qld c bank": 0.03,
+"john street": 0.03,
+"callendar park": 0.03
+}
+},
+"QLD_CUP:norths-devils": {
+"n": 35,
+"share": {
+"bishop park": 0.657,
+"premiers": 0.286,
+"kayo": 0.029,
+"brassington": 0.029
+}
+},
+"QLD_CUP:papua-new-guinea-hunters": {
+"n": 31,
+"share": {
+"santos": 1.0
+}
+},
+"QLD_CUP:redcliffe-qrl": {
+"n": 33,
+"share": {
+"kayo": 1.0
+}
+},
+"QLD_CUP:souths-logan-magpies": {
+"n": 29,
+"share": {
+"davies park": 0.793,
+"logan metro": 0.103,
+"bmd kougari": 0.034,
+"tambourine": 0.034,
+"marsden shs": 0.034
+}
+},
+"QLD_CUP:sunshine-coast-falcons": {
+"n": 35,
+"share": {
+"sunshine coast": 0.914,
+"south kolan": 0.029,
+"albert park": 0.029,
+"kayo": 0.029
+}
+},
+"QLD_CUP:townsville-blackhawks": {
+"n": 33,
+"share": {
+"jack manski": 0.939,
+"bill lewis oval": 0.03,
+"burdekin rl park": 0.03
+}
+},
+"QLD_CUP:tweed-seagulls": {
+"n": 31,
+"share": {
+"piggabeen": 0.419,
+"preston building": 0.323,
+"cbus super": 0.065,
+"seagulls": 0.065,
+"betty diamond": 0.032,
+"peter dunn": 0.032,
+"tully showground": 0.032,
+"fr ranger": 0.032
+}
+},
+"QLD_CUP:western-clydesdales": {
+"n": 32,
+"share": {
+"toowoomba sg": 0.531,
+"clive berghofer": 0.219,
+"fr ranger": 0.062,
+"bulldog park": 0.031,
+"tully showground": 0.031,
+"dalby": 0.031,
+"mcindoe park": 0.031,
+"centenary": 0.031,
+"arthur beetson": 0.031
+}
+},
+"QLD_CUP:wynnum-manly": {
+"n": 29,
+"share": {
+"bmd kougari": 0.931,
+"ron stark oval": 0.069
+}
+},
+"UK:1339": {
+"n": 1,
+"share": {
+"victoria pleasure grounds": 1.0
+}
+},
+"UK:147": {
+"n": 2,
+"share": {
+"lock lane sports centre": 0.5,
+"sewell group craven park": 0.5
+}
+},
+"UK:151": {
+"n": 1,
+"share": {
+"sewell group craven park": 1.0
+}
+},
+"UK:156": {
+"n": 2,
+"share": {
+"crusader park": 1.0
+}
+},
+"UK:157": {
+"n": 1,
+"share": {
+"elm park way": 1.0
+}
+},
+"UK:196": {
+"n": 1,
+"share": {
+"parsons meadow playing fields": 1.0
+}
+},
+"UK:280": {
+"n": 1,
+"share": {
+"siddal sports community centre": 1.0
+}
+},
+"UK:310": {
+"n": 1,
+"share": {
+"blackbrook sports recreation club": 1.0
+}
+},
+"UK:477": {
+"n": 1,
+"share": {
+"ince rose bridge sports and community club": 1.0
+}
+},
+"UK:636": {
+"n": 1,
+"share": {
+"fox s biscuits stadium": 1.0
+}
+},
+"UK:775": {
+"n": 1,
+"share": {
+"victory stadium": 1.0
+}
+},
+"UK:794": {
+"n": 1,
+"share": {
+"the arthur miller stadium": 1.0
+}
+},
+"UK:827": {
+"n": 2,
+"share": {
+"waterhead park": 0.5,
+"manor park oldham rufc": 0.5
+}
+},
+"UK:847": {
+"n": 1,
+"share": {
+"millennium stadium": 1.0
+}
+},
+"UK:862": {
+"n": 1,
+"share": {
+"amt headingley stadium": 1.0
+}
+},
+"UK:906": {
+"n": 1,
+"share": {
+"dukes meadows": 1.0
+}
+},
+"UK:barrow-raiders": {
+"n": 41,
+"share": {
+"northern competitions stadium": 0.732,
+"speed competitions stadium": 0.268
+}
+},
+"UK:batley-bulldogs": {
+"n": 45,
+"share": {
+"fox s biscuits stadium": 0.956,
+"fox s biscuits": 0.044
+}
+},
+"UK:bradford-bulls": {
+"n": 47,
+"share": {
+"bartercard odsal stadium": 0.894,
+"bartercard odsal": 0.064,
+"odsal stadium": 0.043
+}
+},
+"UK:castleford-tigers": {
+"n": 42,
+"share": {
+"the jungle castleford": 0.595,
+"onebore stadium": 0.381,
+"st james park": 0.024
+}
+},
+"UK:catalans-dragons": {
+"n": 45,
+"share": {
+"stade gilbert brutus": 0.933,
+"elland road": 0.022,
+"stade jean bouin": 0.022,
+"stade pierre fabre": 0.022
+}
+},
+"UK:cornwall-rlfc": {
+"n": 14,
+"share": {
+"memorial ground cornwall": 1.0
+}
+},
+"UK:dewsbury-rams": {
+"n": 38,
+"share": {
+"flair stadium": 0.947,
+"flair": 0.053
+}
+},
+"UK:doncaster-rlfc": {
+"n": 43,
+"share": {
+"eco power stadium": 0.767,
+"club doncaster sports village": 0.163,
+"eco power": 0.047,
+"millennium stadium": 0.023
+}
+},
+"UK:featherstone-rovers": {
+"n": 30,
+"share": {
+"millennium stadium": 0.9,
+"millennium": 0.067,
+"wembley": 0.033
+}
+},
+"UK:goole-vikings": {
+"n": 26,
+"share": {
+"victoria pleasure grounds": 0.731,
+"victoria grounds": 0.115,
+"diy kitchens stadium": 0.038,
+"westfield banks": 0.038,
+"millennium stadium": 0.038,
+"halliwell jones stadium": 0.038
+}
+},
+"UK:halifax-panthers": {
+"n": 45,
+"share": {
+"the shay stadium": 0.889,
+"bartercard odsal stadium": 0.111
+}
+},
+"UK:huddersfield-giants": {
+"n": 46,
+"share": {
+"john smith s stadium": 0.478,
+"accu stadium": 0.391,
+"flair stadium": 0.043,
+"totally wicked stadium": 0.022,
+"elland road": 0.022,
+"st james park": 0.022,
+"hill dickinson stadium": 0.022
+}
+},
+"UK:hull-fc": {
+"n": 41,
+"share": {
+"mkm stadium": 0.976,
+"elland road": 0.024
+}
+},
+"UK:hull-kingston-rovers": {
+"n": 50,
+"share": {
+"sewell group craven park": 0.88,
+"eco power stadium": 0.02,
+"st james park": 0.02,
+"lner community stadium": 0.02,
+"old trafford": 0.02,
+"allegiant stadium": 0.02,
+"hill dickinson stadium": 0.02
+}
+},
+"UK:hunslet-rlfc": {
+"n": 41,
+"share": {
+"south leeds stadium": 0.927,
+"south leeds": 0.073
+}
+},
+"UK:keighley-cougars": {
+"n": 39,
+"share": {
+"cougar park": 0.872,
+"cougar": 0.077,
+"fox s biscuits stadium": 0.026,
+"rose cottage": 0.026
+}
+},
+"UK:leeds-rhinos": {
+"n": 43,
+"share": {
+"amt headingley stadium": 0.977,
+"hill dickinson stadium": 0.023
+}
+},
+"UK:leigh-leopards": {
+"n": 46,
+"share": {
+"leigh sports village stadium": 0.609,
+"progress with unity stadium": 0.326,
+"elland road": 0.022,
+"st james park": 0.022,
+"hill dickinson stadium": 0.022
+}
+},
+"UK:london-broncos": {
+"n": 48,
+"share": {
+"cherry red records stadium": 0.688,
+"kuflink stadium": 0.104,
+"athletic ground": 0.062,
+"the rock": 0.042,
+"athletic ground richmond": 0.042,
+"twickenham stoop stadium": 0.021,
+"new river": 0.021,
+"halliwell jones": 0.021
+}
+},
+"UK:midlands-hurricanes": {
+"n": 40,
+"share": {
+"alexander stadium": 0.525,
+"avery fields": 0.35,
+"alexander": 0.075,
+"sheffield olympic legacy stadium": 0.025,
+"avery": 0.025
+}
+},
+"UK:newcastle-thunder": {
+"n": 38,
+"share": {
+"crow trees": 0.711,
+"gateshead international stadium": 0.184,
+"kingston park": 0.079,
+"millennium": 0.026
+}
+},
+"UK:north-wales-crusaders": {
+"n": 35,
+"share": {
+"stadiwm csm": 0.629,
+"eirias stadium": 0.371
+}
+},
+"UK:oldham": {
+"n": 48,
+"share": {
+"boundary park": 0.688,
+"bower fold": 0.146,
+"boundary": 0.125,
+"park lane": 0.021,
+"flair stadium": 0.021
+}
+},
+"UK:rochdale-hornets": {
+"n": 42,
+"share": {
+"crown oil arena": 0.881,
+"crown oil": 0.095,
+"mayfield sports": 0.024
+}
+},
+"UK:salford-red-devils": {
+"n": 40,
+"share": {
+"salford community stadium": 0.65,
+"corpacq stadium": 0.325,
+"the brick community stadium": 0.025
+}
+},
+"UK:sheffield-eagles": {
+"n": 46,
+"share": {
+"sheffield olympic legacy stadium": 0.37,
+"steel city stadium": 0.348,
+"meps international home of football stadium": 0.196,
+"olympic legacy": 0.043,
+"wembley": 0.022,
+"halliwell jones stadium": 0.022
+}
+},
+"UK:st-helens": {
+"n": 44,
+"share": {
+"totally wicked stadium": 0.636,
+"brewdog stadium": 0.318,
+"st james park": 0.023,
+"halliwell jones stadium": 0.023
+}
+},
+"UK:swinton-lions": {
+"n": 41,
+"share": {
+"heywood road": 0.659,
+"morson stadium": 0.293,
+"morson": 0.024,
+"edge hall road community stadium": 0.024
+}
+},
+"UK:toulouse-olympique": {
+"n": 40,
+"share": {
+"stade ernest wallon": 0.9,
+"stade michel b nichou": 0.05,
+"stade des minimes": 0.05
+}
+},
+"UK:wakefield-trinity": {
+"n": 48,
+"share": {
+"diy kitchens stadium": 0.958,
+"diy kitchens": 0.021,
+"hill dickinson stadium": 0.021
+}
+},
+"UK:warrington-wolves": {
+"n": 49,
+"share": {
+"halliwell jones stadium": 0.898,
+"elland road": 0.02,
+"totally wicked stadium": 0.02,
+"wembley stadium": 0.02,
+"eco power stadium": 0.02,
+"old trafford": 0.02
+}
+},
+"UK:whitehaven-rlfc": {
+"n": 37,
+"share": {
+"the ortus rec": 0.973,
+"ortus rec": 0.027
+}
+},
+"UK:widnes-vikings": {
+"n": 44,
+"share": {
+"dcbl stadium": 0.955,
+"robin park": 0.023,
+"dcbl": 0.023
+}
+},
+"UK:wigan-warriors": {
+"n": 51,
+"share": {
+"the brick community stadium": 0.784,
+"dw stadium": 0.078,
+"wembley stadium": 0.039
+}
+},
+"UK:workington-town": {
+"n": 37,
+"share": {
+"fibrus community stadium": 0.892,
+"fibrus": 0.108
+}
+},
+"UK:york-knights": {
+"n": 50,
+"share": {
+"lner community stadium": 0.88,
+"lner": 0.12
+}
+},
+"W_INTL:1134": {
+"n": 9,
+"share": {
+"commbank": 0.444,
+"suncorp": 0.333,
+"hbf": 0.111,
+"allianz": 0.111
+}
+},
+"W_INTL:1135": {
+"n": 2,
+"share": {
+"terry fox": 1.0
+}
+},
+"W_INTL:1137": {
+"n": 1,
+"share": {
+"amt headingley": 1.0
+}
+},
+"W_INTL:1138": {
+"n": 1,
+"share": {
+"hfc bank": 1.0
+}
+},
+"W_INTL:1139": {
+"n": 4,
+"share": {
+"ernest wallon": 0.5,
+"stade dartiailh": 0.25,
+"gilbert brutus": 0.25
+}
+},
+"W_INTL:1142": {
+"n": 1,
+"share": {
+"maurizio quaggia": 1.0
+}
+},
+"W_INTL:1143": {
+"n": 4,
+"share": {
+"apollo": 0.25,
+"go media": 0.25,
+"eden park": 0.25,
+"one nz": 0.25
+}
+},
+"W_INTL:1147": {
+"n": 4,
+"share": {
+"santos": 1.0
+}
+},
+"W_INTL:1150": {
+"n": 1,
+"share": {
+"fk radnicki": 1.0
+}
+},
+"W_INTL:1154": {
+"n": 4,
+"share": {
+"gnoll": 0.75,
+"cardiff uni": 0.25
+}
+},
+"W_INTL:1158": {
+"n": 2,
+"share": {
+"energia": 0.5,
+"garda": 0.5
+}
+},
+"W_INTL:1160": {
+"n": 4,
+"share": {
+"gkorytsa": 0.5,
+"agios dimitrios": 0.25,
+"elena venizelou": 0.25
+}
+},
+"W_INTL:1167": {
+"n": 3,
+"share": {
+"hodges stadium": 0.333,
+"silver bowl": 0.333,
+"cougar": 0.333
+}
+},
+"W_INTL:1289": {
+"n": 2,
+"share": {
+"uni of ghana": 1.0
+}
+},
+"W_INTL:1290": {
+"n": 2,
+"share": {
+"alaro": 1.0
+}
+},
+"W_INTL:1293": {
+"n": 1,
+"share": {
+"castricum": 1.0
+}
+},
+"W_INTL:1294": {
+"n": 2,
+"share": {
+"elite": 1.0
+}
+},
+"W_INTL:1295": {
+"n": 3,
+"share": {
+"impala club": 0.667,
+"kisumu": 0.333
+}
+},
+"W_INTL:1379": {
+"n": 1,
+"share": {
+"mansfield": 1.0
+}
+},
+"W_ORIGIN:1131": {
+"n": 1,
+"share": {
+"allianz": 1.0
+}
+},
+"W_ORIGIN:1132": {
+"n": 3,
+"share": {
+"suncorp": 1.0
+}
+},
+"W_SL:1191": {
+"n": 1,
+"share": {
+"millennium stadium": 1.0
+}
+},
+"W_SL:1194": {
+"n": 1,
+"share": {
+"bartercard odsal stadium": 1.0
+}
+},
+"W_SL:1235": {
+"n": 2,
+"share": {
+"salford community stadium": 1.0
+}
+},
+"W_SL:1236": {
+"n": 2,
+"share": {
+"the rock": 0.5,
+"dukes meadows": 0.5
+}
+},
+"W_SL:1237": {
+"n": 2,
+"share": {
+"cardiff university sports fields": 1.0
+}
+},
+"W_SL:1238": {
+"n": 1,
+"share": {
+"sewell group craven park": 1.0
+}
+},
+"W_SL:1239": {
+"n": 2,
+"share": {
+"twist lane": 1.0
+}
+},
+"W_SL:1303": {
+"n": 2,
+"share": {
+"sheffield olympic legacy stadium": 0.5,
+"steel city stadium": 0.5
+}
+},
+"W_SL:barrow-raiders-womens": {
+"n": 23,
+"share": {
+"northern competitions stadium": 0.696,
+"speed competitions stadium": 0.304
+}
+},
+"W_SL:cardiff-demons-w": {
+"n": 1,
+"share": {
+"cardiff university sports fields": 1.0
+}
+},
+"W_SL:featherstone-rovers-womens": {
+"n": 15,
+"share": {
+"millennium stadium": 1.0
+}
+},
+"W_SL:huddersfield-giants-womens": {
+"n": 25,
+"share": {
+"laund hill": 0.96,
+"john smith s stadium": 0.04
+}
+},
+"W_SL:leeds-rhinos-womens": {
+"n": 31,
+"share": {
+"amt headingley stadium": 0.806,
+"west park": 0.097,
+"totally wicked stadium": 0.032,
+"wembley stadium": 0.032,
+"lner community stadium": 0.032
+}
+},
+"W_SL:leigh-leopards-w": {
+"n": 15,
+"share": {
+"leigh sports village stadium": 0.333,
+"twist lane": 0.333,
+"golborne parkside sports community club": 0.133,
+"leigh miners welfare sports club": 0.133,
+"the brick community stadium": 0.067
+}
+},
+"W_SL:london-broncos-w": {
+"n": 1,
+"share": {
+"the hazelwood centre": 1.0
+}
+},
+"W_SL:st-helens-womens": {
+"n": 32,
+"share": {
+"totally wicked stadium": 0.625,
+"brewdog stadium": 0.219,
+"crusader park": 0.062,
+"eco power stadium": 0.062,
+"wembley stadium": 0.031
+}
+},
+"W_SL:warrington-wolves-womens": {
+"n": 13,
+"share": {
+"victoria park warrington": 0.692,
+"halliwell jones stadium": 0.231,
+"dallam playing fields": 0.077
+}
+},
+"W_SL:wigan-warriors-womens": {
+"n": 31,
+"share": {
+"robin park arena": 0.355,
+"edge hall road community stadium": 0.29,
+"the brick community stadium": 0.194,
+"leigh miners welfare sports club": 0.032,
+"millennium stadium": 0.032,
+"twist lane": 0.032,
+"halliwell jones stadium": 0.032,
+"wembley stadium": 0.032
+}
+},
+"W_SL:york-valkyrie-womens": {
+"n": 28,
+"share": {
+"lner community stadium": 0.893,
+"york st john university sports park": 0.071,
+"totally wicked stadium": 0.036
+}
+},
+"W_STATE:brisbane-tigers-w": {
+"n": 19,
+"share": {
+"totally workwear": 0.947,
+"kayo": 0.053
+}
+},
+"W_STATE:burleigh-bears-w": {
+"n": 17,
+"share": {
+"uaa": 0.941,
+"kayo": 0.059
+}
+},
+"W_STATE:canterbury-bankstown-bulldogs-w": {
+"n": 7,
+"share": {
+"belmore": 0.714,
+"nswrl coe": 0.143,
+"accor": 0.143
+}
+},
+"W_STATE:canterbury-bankstown-bulldogs-wr": {
+"n": 11,
+"share": {
+"belmore": 0.182,
+"hammondville": 0.182,
+"nswrl coe": 0.091,
+"jubilee": 0.091,
+"kirkham oval": 0.091,
+"parker st": 0.091,
+"henson": 0.091,
+"campbelltown": 0.091,
+"redfern": 0.091
+}
+},
+"W_STATE:central-coast-roosters-w": {
+"n": 15,
+"share": {
+"woy woy": 0.4,
+"edsacc north": 0.133,
+"industree": 0.133,
+"ccrsrc": 0.133,
+"berkeley vale": 0.067,
+"eric tweedale": 0.067,
+"polytec": 0.067
+}
+},
+"W_STATE:central-queensland-capras-w": {
+"n": 17,
+"share": {
+"rugby park": 0.529,
+"aurizon": 0.412,
+"browne park": 0.059
+}
+},
+"W_STATE:cronulla-sutherland-sharks-wr": {
+"n": 15,
+"share": {
+"sharks": 0.4,
+"ocean protect": 0.333,
+"nswrl coe": 0.133,
+"cronulla hs": 0.067,
+"henson": 0.067
+}
+},
+"W_STATE:illawarra-steelers-w": {
+"n": 18,
+"share": {
+"collegians": 0.444,
+"ziems park": 0.222,
+"win": 0.111,
+"sid parrish": 0.056,
+"rex jackson oval": 0.056,
+"leichhardt": 0.056,
+"centenary field": 0.056
+}
+},
+"W_STATE:ipswich-jets-w": {
+"n": 12,
+"share": {
+"nth ipswich res": 0.583,
+"richardson park": 0.417
+}
+},
+"W_STATE:mackay-cutters-w": {
+"n": 16,
+"share": {
+"bb print": 0.938,
+"kayo": 0.062
+}
+},
+"W_STATE:manly-warringah-sea-eagles-w": {
+"n": 5,
+"share": {
+"4 pines": 1.0
+}
+},
+"W_STATE:mounties-w": {
+"n": 18,
+"share": {
+"aubrey keech": 0.778,
+"gio": 0.111,
+"jubilee": 0.056,
+"leichhardt": 0.056
+}
+},
+"W_STATE:newcastle-knights-wr": {
+"n": 23,
+"share": {
+"newcastle coe": 0.652,
+"commbank": 0.13,
+"cessnock": 0.043,
+"jubilee": 0.043,
+"maitland": 0.043,
+"mcd jones": 0.043,
+"leichhardt": 0.043
+}
+},
+"W_STATE:northern-pride-w": {
+"n": 11,
+"share": {
+"barlow": 1.0
+}
+},
+"W_STATE:norths-devils-w": {
+"n": 16,
+"share": {
+"bishop park": 0.625,
+"premiers": 0.312,
+"harry kirby park": 0.062
+}
+},
+"W_STATE:parramatta-eels-wr": {
+"n": 16,
+"share": {
+"eric tweedale": 0.5,
+"james hardie": 0.312,
+"kellyville park": 0.188
+}
+},
+"W_STATE:penrith-panthers-w": {
+"n": 12,
+"share": {
+"best hub": 0.667,
+"parker st": 0.167,
+"commbank": 0.083,
+"leichhardt": 0.083
+}
+},
+"W_STATE:south-sydney-rabbitohs-w": {
+"n": 18,
+"share": {
+"redfern": 0.889,
+"leichhardt": 0.056,
+"sgv jubilee": 0.056
+}
+},
+"W_STATE:souths-logan-magpies-w": {
+"n": 19,
+"share": {
+"davies park": 0.632,
+"logan metro": 0.263,
+"bmd kougari": 0.053,
+"noffke park": 0.053
+}
+},
+"W_STATE:st-george-dragons-w": {
+"n": 17,
+"share": {
+"sgv jubilee": 0.353,
+"hurstville": 0.235,
+"jubilee": 0.235,
+"netstrata": 0.059,
+"cronulla hs": 0.059,
+"win": 0.059
+}
+},
+"W_STATE:sunshine-coast-falcons-w": {
+"n": 14,
+"share": {
+"sunshine coast": 0.929,
+"kawana precint": 0.071
+}
+},
+"W_STATE:tweed-seagulls-w": {
+"n": 16,
+"share": {
+"piggabeen": 0.438,
+"preston building": 0.312,
+"seagulls": 0.188,
+"betty diamond": 0.062
+}
+},
+"W_STATE:wentworthville-magpies-w": {
+"n": 18,
+"share": {
+"ringrose park": 0.833,
+"nswrl coe": 0.111,
+"leichhardt": 0.056
+}
+},
+"W_STATE:western-clydesdales-w": {
+"n": 15,
+"share": {
+"toowoomba sg": 0.467,
+"clive berghofer": 0.267,
+"pittsworth": 0.067,
+"athletic field": 0.067,
+"glenhome": 0.067,
+"cahill park": 0.067
+}
+},
+"W_STATE:wests-tigers-wr": {
+"n": 17,
+"share": {
+"lidcombe": 0.706,
+"henson": 0.059,
+"campbelltown": 0.059,
+"concord": 0.059,
+"nswrl coe": 0.059,
+"leichhardt": 0.059
+}
+},
+"W_STATE:wynnum-manly-seagulls-w": {
+"n": 16,
+"share": {
+"bmd kougari": 0.812,
+"stafford": 0.125,
+"kitchener park": 0.062
+}
+}
+}
+},
+"players": {
+"variant": "players_change",
+"cols": [
+"dS"
+],
+"coef": [
+0.9202519629489883
+],
+"rookie": -2.7049489936173003,
+"rookie_games": 8,
+"w_bench": 0.45,
+"w_spine": 1.5,
+"players": {
+"30740": {
+"name": "Jake SIMPKIN",
+"v": -0.2959,
+"n": 95
+},
+"30741": {
+"name": "Wiremu GREIG",
+"v": 0.1558,
+"n": 30
+},
+"30750": {
+"name": "Morgan GANNON",
+"v": 0.2275,
+"n": 3
+},
+"28703": {
+"name": "Billy WALTERS",
+"v": 0.4689,
+"n": 116
+},
+"28704": {
+"name": "Tino FA'ASUAMALEAUI",
+"v": -0.5037,
+"n": 132
+},
+"28705": {
+"name": "Phoenix CROSSLAND",
+"v": 0.0233,
+"n": 132
+},
+"28706": {
+"name": "Herbie FARNWORTH",
+"v": 0.9858,
+"n": 143
+},
+"28707": {
+"name": "Keenan PALASIA",
+"v": 0.1097,
+"n": 68
+},
+"28724": {
+"name": "Jed CARTWRIGHT",
+"v": 0.0995,
+"n": 34
+},
+"28725": {
+"name": "Adam POMPEY",
+"v": -0.3208,
+"n": 137
+},
+"28726": {
+"name": "Murray TAULAGI",
+"v": -0.0378,
+"n": 125
+},
+"47161": {
+"name": "Tony SUKKAR",
+"v": -0.4006,
+"n": 25
+},
+"47163": {
+"name": "Lachlan CROUCH",
+"v": 0.1691,
+"n": 12
+},
+"28736": {
+"name": "Jason SAAB",
+"v": 0.1104,
+"n": 129
+},
+"32835": {
+"name": "Zac WOOLFORD",
+"v": -0.1907,
+"n": 39
+},
+"32836": {
+"name": "Junior TUPOU",
+"v": -0.7846,
+"n": 44
+},
+"47172": {
+"name": "Thomas FLETCHER",
+"v": -0.0109,
+"n": 7
+},
+"47171": {
+"name": "Angus HINCHEY",
+"v": 0.1249,
+"n": 6
+},
+"22605": {
+"name": "Adam ELLIOTT",
+"v": 0.389,
+"n": 180
+},
+"22606": {
+"name": "James FISHER-HARRIS",
+"v": 1.3392,
+"n": 245
+},
+"22607": {
+"name": "Josh ALOIAI",
+"v": 0.0252,
+"n": 164
+},
+"49231": {
+"name": "Cameron BUKOWSKI",
+"v": -0.0025,
+"n": 1
+},
+"22609": {
+"name": "Latrell MITCHELL",
+"v": 0.6691,
+"n": 194
+},
+"22612": {
+"name": "Cody WALKER",
+"v": 0.6134,
+"n": 247
+},
+"20570": {
+"name": "Corey OATES",
+"v": -0.1816,
+"n": 207
+},
+"22619": {
+"name": "Lachlan CROKER",
+"v": -0.0664,
+"n": 126
+},
+"22622": {
+"name": "Te Maire MARTIN",
+"v": -0.3346,
+"n": 123
+},
+"22623": {
+"name": "Jazz TEVAGA",
+"v": -0.3833,
+"n": 162
+},
+"20577": {
+"name": "Kyle FELDT",
+"v": -0.0014,
+"n": 214
+},
+"20580": {
+"name": "Luke BROOKS",
+"v": 0.3876,
+"n": 269
+},
+"20581": {
+"name": "Nathan BROWN",
+"v": 0.2832,
+"n": 200
+},
+"20585": {
+"name": "Clinton GUTHERSON",
+"v": 0.2539,
+"n": 251
+},
+"20586": {
+"name": "Jake TRBOJEVIC",
+"v": 0.119,
+"n": 264
+},
+"39019": {
+"name": "John RADEL",
+"v": 0.059,
+"n": 4
+},
+"39025": {
+"name": "Hugo SAVALA",
+"v": 1.0825,
+"n": 43
+},
+"53362": {
+"name": "Moses LEO",
+"v": 0.5759,
+"n": 19
+},
+"39026": {
+"name": "Nicholas TSOUGRANIS",
+"v": 0.0227,
+"n": 1
+},
+"53363": {
+"name": "Joey WALSH",
+"v": -0.5812,
+"n": 10
+},
+"47243": {
+"name": "Noah MARTIN",
+"v": 0.1152,
+"n": 17
+},
+"47233": {
+"name": "Luke SMITH",
+"v": -0.058,
+"n": 2
+},
+"47239": {
+"name": "Stanley HUEN",
+"v": 0.026,
+"n": 4
+},
+"47241": {
+"name": "Lehi HOPOATE",
+"v": 0.2528,
+"n": 59
+},
+"30858": {
+"name": "Reece WALSH",
+"v": 0.2765,
+"n": 111
+},
+"30859": {
+"name": "Rocco BERRY",
+"v": -0.0895,
+"n": 52
+},
+"47242": {
+"name": "Ethan SANDERS",
+"v": -0.459,
+"n": 27
+},
+"28813": {
+"name": "Stephen CRICHTON",
+"v": 0.6813,
+"n": 162
+},
+"28814": {
+"name": "Matt BURTON",
+"v": -0.3169,
+"n": 146
+},
+"28815": {
+"name": "Spencer LENIU",
+"v": 0.4388,
+"n": 143
+},
+"28816": {
+"name": "Jackson FORD",
+"v": 0.0064,
+"n": 112
+},
+"28817": {
+"name": "Nicho HYNES",
+"v": 0.4477,
+"n": 149
+},
+"30866": {
+"name": "Tuku HAU TAPUHA",
+"v": 0.2665,
+"n": 22
+},
+"47250": {
+"name": "Lachlan GALVIN",
+"v": -0.5803,
+"n": 69
+},
+"47245": {
+"name": "Blaize TALAGI",
+"v": 0.1204,
+"n": 63
+},
+"47247": {
+"name": "Jye GRAY",
+"v": -0.0093,
+"n": 48
+},
+"28822": {
+"name": "Tommy TALAU",
+"v": 0.3935,
+"n": 88
+},
+"30864": {
+"name": "Edward KOSI",
+"v": -0.171,
+"n": 42
+},
+"30867": {
+"name": "Mathew FEAGAI",
+"v": -0.7572,
+"n": 86
+},
+"47254": {
+"name": "Jaxon PURDUE",
+"v": -0.8136,
+"n": 57
+},
+"47249": {
+"name": "Heath MASON",
+"v": -0.3566,
+"n": 20
+},
+"47248": {
+"name": "Luke HANSON",
+"v": 0.6971,
+"n": 3
+},
+"28828": {
+"name": "Bradman BEST",
+"v": 0.1033,
+"n": 123
+},
+"28829": {
+"name": "Tristan SAILOR",
+"v": -0.1703,
+"n": 21
+},
+"28830": {
+"name": "Billy SMITH",
+"v": 0.2799,
+"n": 63
+},
+"28831": {
+"name": "Tanah BOYD",
+"v": 0.1067,
+"n": 88
+},
+"28832": {
+"name": "Billy BURNS",
+"v": 0.4283,
+"n": 88
+},
+"28834": {
+"name": "Sean KEPPIE",
+"v": 0.0243,
+"n": 139
+},
+"28835": {
+"name": "Morgan HARPER",
+"v": 0.2006,
+"n": 64
+},
+"28836": {
+"name": "Starford TO'A",
+"v": -0.7443,
+"n": 91
+},
+"30885": {
+"name": "Joe CHAN",
+"v": -0.2598,
+"n": 46
+},
+"59557": {
+"name": "Rex BASSINGTHWAIGHTE",
+"v": -0.245,
+"n": 3
+},
+"14505": {
+"name": "Jesse BROMWICH",
+"v": -0.0219,
+"n": 256
+},
+"20657": {
+"name": "Siliva HAVILI",
+"v": -0.1093,
+"n": 173
+},
+"53425": {
+"name": "Toby RODWELL",
+"v": -0.1646,
+"n": 2
+},
+"30902": {
+"name": "Jock MADDEN",
+"v": -0.5653,
+"n": 47
+},
+"30903": {
+"name": "Jakob ARTHUR",
+"v": -1.0832,
+"n": 34
+},
+"30904": {
+"name": "J'maine HOPGOOD",
+"v": -0.0558,
+"n": 71
+},
+"24761": {
+"name": "Tevita TATOLA",
+"v": 0.267,
+"n": 183
+},
+"30905": {
+"name": "Heilum LUKI",
+"v": 0.0459,
+"n": 82
+},
+"22715": {
+"name": "Addin FONUA-BLAKE",
+"v": -0.3609,
+"n": 232
+},
+"22716": {
+"name": "Josh KING",
+"v": 0.4625,
+"n": 205
+},
+"30909": {
+"name": "Joseph-Aukuso SUA'ALI'I",
+"v": 0.0953,
+"n": 66
+},
+"30910": {
+"name": "Kobe HETHERINGTON",
+"v": 0.393,
+"n": 122
+},
+"14527": {
+"name": "Martin TAUPAU",
+"v": -0.1017,
+"n": 235
+},
+"16573": {
+"name": "Dane GAGAI",
+"v": -0.0616,
+"n": 299
+},
+"24765": {
+"name": "Sione KATOA",
+"v": 0.2859,
+"n": 148
+},
+"22717": {
+"name": "Josh ADDO-CARR",
+"v": 0.5091,
+"n": 224
+},
+"22720": {
+"name": "Connor WATSON",
+"v": 0.0031,
+"n": 193
+},
+"30911": {
+"name": "Brad SCHNEIDER",
+"v": -0.3183,
+"n": 57
+},
+"30908": {
+"name": "Aaron SCHOUPP",
+"v": 0.0143,
+"n": 58
+},
+"22726": {
+"name": "Taane MILNE",
+"v": 0.173,
+"n": 88
+},
+"16582": {
+"name": "Daly CHERRY-EVANS",
+"v": 0.1019,
+"n": 298
+},
+"22727": {
+"name": "Ryan MATTERSON",
+"v": -0.0631,
+"n": 181
+},
+"53444": {
+"name": "Jaxen EDGAR",
+"v": 0.1156,
+"n": 4
+},
+"47298": {
+"name": "Vena PATUKI-CASE",
+"v": 0.0779,
+"n": 2
+},
+"22731": {
+"name": "Toafofoa SIPLEY",
+"v": 0.0414,
+"n": 99
+},
+"22732": {
+"name": "Jacob HOST",
+"v": -0.2753,
+"n": 119
+},
+"26829": {
+"name": "Tom STARLING",
+"v": 0.1573,
+"n": 156
+},
+"26828": {
+"name": "Scott DRINKWATER",
+"v": -0.3682,
+"n": 169
+},
+"16588": {
+"name": "Aaron WOODS",
+"v": -0.1397,
+"n": 205
+},
+"53456": {
+"name": "Wilson DE COURCEY",
+"v": -0.0979,
+"n": 2
+},
+"53457": {
+"name": "Tyrone THOMPSON",
+"v": -0.0907,
+"n": 3
+},
+"53458": {
+"name": "Fletcher HUNT",
+"v": -1.0177,
+"n": 30
+},
+"53459": {
+"name": "Malachi SMITH",
+"v": 0.0934,
+"n": 1
+},
+"53460": {
+"name": "Te Hurinui TWIDLE",
+"v": 0.3177,
+"n": 4
+},
+"53461": {
+"name": "Teancum BROWN",
+"v": 0.0716,
+"n": 12
+},
+"53464": {
+"name": "Tevita NAUFAHU",
+"v": -0.3196,
+"n": 15
+},
+"53466": {
+"name": "Hugo PEEL",
+"v": -0.0375,
+"n": 3
+},
+"22748": {
+"name": "Jack COGGER",
+"v": -0.5416,
+"n": 110
+},
+"22749": {
+"name": "Jai ARROW",
+"v": 0.2728,
+"n": 180
+},
+"22750": {
+"name": "Jack GOSIEWSKI",
+"v": -0.6242,
+"n": 101
+},
+"22751": {
+"name": "Justin OLAM",
+"v": 0.2689,
+"n": 117
+},
+"53468": {
+"name": "Preston CONN",
+"v": 0.1326,
+"n": 1
+},
+"53472": {
+"name": "Talanoa PENITANI",
+"v": -0.1016,
+"n": 1
+},
+"53479": {
+"name": "Zane HARRISON",
+"v": 0.2589,
+"n": 11
+},
+"22760": {
+"name": "Tui KAMIKAMICA",
+"v": 0.5513,
+"n": 142
+},
+"20713": {
+"name": "Isaah YEO",
+"v": 1.088,
+"n": 286
+},
+"53481": {
+"name": "Cooper BAI",
+"v": 0.0898,
+"n": 24
+},
+"22763": {
+"name": "Erin CLARK",
+"v": 0.2592,
+"n": 146
+},
+"53483": {
+"name": "Ratu RINAKAMA",
+"v": 0.2421,
+"n": 16
+},
+"53485": {
+"name": "Jed REARDON",
+"v": 0.0125,
+"n": 2
+},
+"53484": {
+"name": "Cooper TOY",
+"v": -0.0081,
+"n": 1
+},
+"22771": {
+"name": "Jaydn SU'A",
+"v": 0.1052,
+"n": 162
+},
+"22772": {
+"name": "Tevita PANGAI JUNIOR",
+"v": -0.4706,
+"n": 147
+},
+"22773": {
+"name": "Reimis SMITH",
+"v": 0.25,
+"n": 117
+},
+"47350": {
+"name": "Solomon ALAIMALO",
+"v": -0.0935,
+"n": 8
+},
+"22775": {
+"name": "Siosifa TALAKAI",
+"v": -0.0536,
+"n": 156
+},
+"22776": {
+"name": "Nathan CLEARY",
+"v": 1.5095,
+"n": 217
+},
+"22777": {
+"name": "Moses LEOTA",
+"v": 0.894,
+"n": 227
+},
+"47347": {
+"name": "Taylor LOSALU",
+"v": -0.0063,
+"n": 8
+},
+"22779": {
+"name": "Joseph MANU",
+"v": 0.3825,
+"n": 181
+},
+"53495": {
+"name": "Ethan ROBERTS",
+"v": -0.425,
+"n": 5
+},
+"22781": {
+"name": "Liam KNIGHT",
+"v": -0.0588,
+"n": 83
+},
+"53505": {
+"name": "Jacob HALANGAHU",
+"v": -0.4208,
+"n": 15
+},
+"53506": {
+"name": "Kade REED",
+"v": -0.4892,
+"n": 2
+},
+"22795": {
+"name": "Bunty AFOA",
+"v": -0.4429,
+"n": 155
+},
+"22796": {
+"name": "Karl LAWTON",
+"v": -0.4021,
+"n": 115
+},
+"30989": {
+"name": "Ben TRBOJEVIC",
+"v": 0.6886,
+"n": 90
+},
+"30987": {
+"name": "Egan BUTCHER",
+"v": -0.3108,
+"n": 90
+},
+"22806": {
+"name": "Jacob LIDDLE",
+"v": -0.5756,
+"n": 156
+},
+"22807": {
+"name": "Dylan EDWARDS",
+"v": 1.6311,
+"n": 194
+},
+"22808": {
+"name": "Kurt CAPEWELL",
+"v": 0.7282,
+"n": 194
+},
+"39203": {
+"name": "Tyrone MUNRO",
+"v": -0.2975,
+"n": 19
+},
+"33065": {
+"name": "Ezra MAM",
+"v": -0.2092,
+"n": 91
+},
+"33066": {
+"name": "Michael MOLO",
+"v": -0.0101,
+"n": 36
+},
+"33067": {
+"name": "Terrell MAY",
+"v": -0.4063,
+"n": 100
+},
+"28981": {
+"name": "Klese HAAS",
+"v": -0.2652,
+"n": 83
+},
+"22840": {
+"name": "Angus CRICHTON",
+"v": 0.2462,
+"n": 214
+},
+"22841": {
+"name": "Luciano LEILUA",
+"v": -0.132,
+"n": 178
+},
+"20794": {
+"name": "Dallin WATENE-ZELEZNIAK",
+"v": 0.2698,
+"n": 250
+},
+"22847": {
+"name": "Nat BUTCHER",
+"v": 0.1131,
+"n": 179
+},
+"35137": {
+"name": "Iszac FA'ASUAMALEAUI",
+"v": 0.1994,
+"n": 28
+},
+"20802": {
+"name": "Alex JOHNSTON",
+"v": 0.7685,
+"n": 265
+},
+"47429": {
+"name": "Latrell SIEGWALT",
+"v": 0.299,
+"n": 8
+},
+"35142": {
+"name": "Alofiana KHAN-PEREIRA",
+"v": 0.4869,
+"n": 73
+},
+"47431": {
+"name": "Va'a SEMU",
+"v": -0.3182,
+"n": 13
+},
+"35147": {
+"name": "Josh ROGERS",
+"v": -0.346,
+"n": 11
+},
+"47437": {
+"name": "Luron PATEA",
+"v": -0.1023,
+"n": 21
+},
+"20817": {
+"name": "Joseph TAPINE",
+"v": 0.2582,
+"n": 260
+},
+"35156": {
+"name": "Tristan HOPE",
+"v": -0.5844,
+"n": 10
+},
+"39254": {
+"name": "Ryley SMITH",
+"v": 0.0221,
+"n": 32
+},
+"39255": {
+"name": "Zac LIPOWICZ",
+"v": -0.0122,
+"n": 1
+},
+"35162": {
+"name": "Harrison GRAHAM",
+"v": 0.0835,
+"n": 31
+},
+"35163": {
+"name": "Taine TUAUPIKI",
+"v": 0.2861,
+"n": 47
+},
+"20827": {
+"name": "Francis MOLO",
+"v": 0.0434,
+"n": 176
+},
+"20829": {
+"name": "Bryce CARTWRIGHT",
+"v": -0.066,
+"n": 185
+},
+"35164": {
+"name": "Tony FRANCIS",
+"v": -0.0241,
+"n": 10
+},
+"20831": {
+"name": "Cameron MUNSTER",
+"v": 1.2941,
+"n": 255
+},
+"35166": {
+"name": "Tristan POWELL",
+"v": -0.0012,
+"n": 1
+},
+"51552": {
+"name": "Jermaine McEWEN",
+"v": -0.2603,
+"n": 40
+},
+"20835": {
+"name": "Fa'amanu BROWN",
+"v": -0.17,
+"n": 62
+},
+"31079": {
+"name": "Selwyn COBBO",
+"v": 0.6395,
+"n": 103
+},
+"31080": {
+"name": "Lindsay SMITH",
+"v": 0.8118,
+"n": 106
+},
+"31081": {
+"name": "Izack TAGO",
+"v": -0.0392,
+"n": 114
+},
+"31082": {
+"name": "Jayden CAMPBELL",
+"v": -0.2225,
+"n": 100
+},
+"31083": {
+"name": "Greg MARZHEW",
+"v": 0.2818,
+"n": 114
+},
+"31084": {
+"name": "Mat CROKER",
+"v": 0.1063,
+"n": 110
+},
+"35180": {
+"name": "Sean MULLANY",
+"v": -0.0792,
+"n": 3
+},
+"37230": {
+"name": "Jesse McLEAN",
+"v": -0.2474,
+"n": 4
+},
+"37231": {
+"name": "Joash PAPALII",
+"v": -0.5646,
+"n": 26
+},
+"37233": {
+"name": "Clayton FAULALO",
+"v": 0.9552,
+"n": 25
+},
+"37234": {
+"name": "Samuela FAINU",
+"v": 0.0995,
+"n": 65
+},
+"20851": {
+"name": "Mitchell MOSES",
+"v": 0.3327,
+"n": 257
+},
+"20852": {
+"name": "Matt LODGE",
+"v": -0.5109,
+"n": 148
+},
+"37236": {
+"name": "Ali LEIATAUA",
+"v": 0.9732,
+"n": 37
+},
+"37238": {
+"name": "Demitric VAIMAUGA",
+"v": 0.0625,
+"n": 53
+},
+"37241": {
+"name": "Thomas CANT",
+"v": -0.6343,
+"n": 40
+},
+"37242": {
+"name": "Sebastian SU'A",
+"v": 0.028,
+"n": 2
+},
+"47294": {
+"name": "Fletcher SHARPE",
+"v": 0.6902,
+"n": 52
+},
+"51581": {
+"name": "Connor VOTANO",
+"v": -0.1737,
+"n": 1
+},
+"37246": {
+"name": "Gordon CHAN KUM TONG",
+"v": 0.1825,
+"n": 15
+},
+"37248": {
+"name": "Jahream BULA",
+"v": -0.5177,
+"n": 78
+},
+"20864": {
+"name": "Tepai MOEROA",
+"v": 0.0121,
+"n": 134
+},
+"20869": {
+"name": "Valentine HOLMES",
+"v": -0.3181,
+"n": 241
+},
+"45449": {
+"name": "Caleb NAVALE",
+"v": 0.2448,
+"n": 12
+},
+"53644": {
+"name": "Aston WARWICK",
+"v": -0.0203,
+"n": 1
+},
+"20880": {
+"name": "Junior PAULO",
+"v": -0.1641,
+"n": 269
+},
+"35222": {
+"name": "Trai FULLER",
+"v": -0.2462,
+"n": 23
+},
+"20893": {
+"name": "Scott SORENSEN",
+"v": 0.4707,
+"n": 164
+},
+"37277": {
+"name": "Zyon MAIU'U",
+"v": -0.0092,
+"n": 1
+},
+"35232": {
+"name": "Jack HOWARTH",
+"v": 0.5706,
+"n": 50
+},
+"35233": {
+"name": "Will WARBRICK",
+"v": -0.3613,
+"n": 74
+},
+"35240": {
+"name": "Lazarus VAALEPU",
+"v": -0.0113,
+"n": 12
+},
+"35247": {
+"name": "Brent WOOLF",
+"v": -0.0404,
+"n": 1
+},
+"24102": {
+"name": "Adam DOUEIHI",
+"v": 0.0175,
+"n": 129
+},
+"39348": {
+"name": "Tallyn DA SILVA",
+"v": -0.1524,
+"n": 55
+},
+"22966": {
+"name": "Kalyn PONGA",
+"v": 1.0062,
+"n": 165
+},
+"29112": {
+"name": "Tesi NIU",
+"v": -0.2837,
+"n": 56
+},
+"35258": {
+"name": "Bronson GARLICK",
+"v": 0.3638,
+"n": 50
+},
+"20926": {
+"name": "Jackson HASTINGS",
+"v": 0.0836,
+"n": 106
+},
+"20927": {
+"name": "Michael CHEE-KAM",
+"v": -0.0327,
+"n": 133
+},
+"37313": {
+"name": "Thomas DUFFY",
+"v": -0.9904,
+"n": 16
+},
+"33219": {
+"name": "Thomas HAZELTON",
+"v": 0.5559,
+"n": 81
+},
+"37315": {
+"name": "Emarly BITUNGANE",
+"v": -0.005,
+"n": 2
+},
+"37321": {
+"name": "Keano KINI",
+"v": -0.3406,
+"n": 52
+},
+"37323": {
+"name": "Jaylan DE GROOT",
+"v": -0.276,
+"n": 27
+},
+"22989": {
+"name": "Marcelo MONTOYA",
+"v": -0.1391,
+"n": 162
+},
+"35288": {
+"name": "Lachlan HUBNER",
+"v": 0.0075,
+"n": 47
+},
+"35296": {
+"name": "Riley PRICE",
+"v": 0.0851,
+"n": 4
+},
+"35310": {
+"name": "Max PLATH",
+"v": 0.4067,
+"n": 52
+},
+"16889": {
+"name": "Thomas BURGESS",
+"v": 0.1705,
+"n": 240
+},
+"35322": {
+"name": "Solomona FAATAAPE",
+"v": 0.0767,
+"n": 19
+},
+"35327": {
+"name": "Joshua PATSTON",
+"v": -0.2131,
+"n": 22
+},
+"35335": {
+"name": "Setu TU",
+"v": -0.2797,
+"n": 19
+},
+"35337": {
+"name": "Blake WILSON",
+"v": -0.2992,
+"n": 30
+},
+"35345": {
+"name": "Charlie MURRAY",
+"v": -0.3127,
+"n": 7
+},
+"55827": {
+"name": "Heamasi MAKASINI",
+"v": -0.0475,
+"n": 15
+},
+"59536": {
+"name": "Cooper CLARKE",
+"v": -0.5356,
+"n": 24
+},
+"51737": {
+"name": "Vaka AHO",
+"v": -0.0271,
+"n": 1
+},
+"31263": {
+"name": "Blake TAAFFE",
+"v": -0.1667,
+"n": 43
+},
+"31265": {
+"name": "Tyrell SLOAN",
+"v": -0.2165,
+"n": 97
+},
+"31266": {
+"name": "Xavier SAVAGE",
+"v": 0.4949,
+"n": 86
+},
+"31267": {
+"name": "Sean RUSSELL",
+"v": -0.3825,
+"n": 79
+},
+"37436": {
+"name": "Jack BOSTOCK",
+"v": 1.2907,
+"n": 56
+},
+"35390": {
+"name": "Sualauvi FA'ALOGO",
+"v": 0.3096,
+"n": 46
+},
+"37441": {
+"name": "Ryan COUCHMAN",
+"v": -0.5342,
+"n": 32
+},
+"53441": {
+"name": "Riley POLLARD",
+"v": 0.1214,
+"n": 1
+},
+"35406": {
+"name": "Blake MOZER",
+"v": -0.2498,
+"n": 16
+},
+"35408": {
+"name": "Yee-Huang TONUMAIPE'A",
+"v": 0.0862,
+"n": 65
+},
+"35410": {
+"name": "Zac LAYBUTT",
+"v": -0.5279,
+"n": 42
+},
+"35412": {
+"name": "Jonah PEZET",
+"v": -0.3485,
+"n": 25
+},
+"35413": {
+"name": "Oliver PASCOE",
+"v": 0.0054,
+"n": 20
+},
+"53443": {
+"name": "Jett CLEARY",
+"v": 0.1655,
+"n": 1
+},
+"28207": {
+"name": "Corey ALLAN",
+"v": 0.1808,
+"n": 75
+},
+"35425": {
+"name": "Thomas WEAVER",
+"v": -0.2062,
+"n": 11
+},
+"35426": {
+"name": "Benjamin TE KURA",
+"v": -0.0939,
+"n": 5
+},
+"35429": {
+"name": "Sione FINAU",
+"v": 0.0899,
+"n": 7
+},
+"35431": {
+"name": "Kulikefu FINEFEUIAKI",
+"v": 0.4831,
+"n": 81
+},
+"31336": {
+"name": "Chris PATOLO",
+"v": -0.0489,
+"n": 27
+},
+"31337": {
+"name": "Junior PAUGA",
+"v": -0.4893,
+"n": 26
+},
+"31338": {
+"name": "Tukimihia SIMPKINS",
+"v": -0.0469,
+"n": 9
+},
+"31339": {
+"name": "Will PENISINI",
+"v": 0.1824,
+"n": 112
+},
+"31340": {
+"name": "Kane BRADLEY",
+"v": -0.2113,
+"n": 13
+},
+"31341": {
+"name": "Toby SEXTON",
+"v": 0.2305,
+"n": 65
+},
+"31345": {
+"name": "Viliami VAILEA",
+"v": 0.2962,
+"n": 49
+},
+"31346": {
+"name": "Kelma TUILAGI",
+"v": -0.5186,
+"n": 89
+},
+"31347": {
+"name": "Xavier WILLISON",
+"v": -0.5227,
+"n": 75
+},
+"31348": {
+"name": "Davvy MOALE",
+"v": -0.0531,
+"n": 80
+},
+"31349": {
+"name": "Luke METCALF",
+"v": 0.0678,
+"n": 45
+},
+"31350": {
+"name": "Will PRYCE",
+"v": 0.025,
+"n": 5
+},
+"30247": {
+"name": "Lewis DODD",
+"v": -0.3525,
+"n": 6
+},
+"31352": {
+"name": "Taylan MAY",
+"v": 0.1584,
+"n": 46
+},
+"31353": {
+"name": "Naufahu WHYTE",
+"v": 0.2336,
+"n": 84
+},
+"31354": {
+"name": "Jeremiah NANAI",
+"v": 0.2232,
+"n": 94
+},
+"31355": {
+"name": "Griffin NEAME",
+"v": 0.1442,
+"n": 112
+},
+"33403": {
+"name": "Trey MOONEY",
+"v": -0.2081,
+"n": 47
+},
+"53887": {
+"name": "Simione LAIAFI",
+"v": -0.1659,
+"n": 15
+},
+"35456": {
+"name": "Jackson SHEREB",
+"v": -0.0665,
+"n": 4
+},
+"35458": {
+"name": "Joshua CORIC",
+"v": 0.0013,
+"n": 1
+},
+"35462": {
+"name": "Connor MUHLEISEN",
+"v": -0.1152,
+"n": 13
+},
+"31367": {
+"name": "Moala GRAHAM-TAUFA",
+"v": -0.1047,
+"n": 7
+},
+"31368": {
+"name": "Brendan PIAKURA",
+"v": 0.4793,
+"n": 66
+},
+"35465": {
+"name": "Brendan HANDS",
+"v": -0.1499,
+"n": 40
+},
+"31369": {
+"name": "Daniel ATKINSON",
+"v": -0.7931,
+"n": 58
+},
+"47752": {
+"name": "Jordan MILLER",
+"v": 0.0191,
+"n": 2
+},
+"31372": {
+"name": "Lachlan ILIAS",
+"v": 0.1953,
+"n": 73
+},
+"35467": {
+"name": "Dan KEIR",
+"v": -0.0022,
+"n": 7
+},
+"51850": {
+"name": "Francis MANULELEUA",
+"v": 0.3851,
+"n": 15
+},
+"35471": {
+"name": "Jensen TAUMOEPEAU",
+"v": 0.2451,
+"n": 6
+},
+"27280": {
+"name": "Peter MAMOUZELOS",
+"v": -0.2764,
+"n": 50
+},
+"35472": {
+"name": "Jayden BERRELL",
+"v": 0.15,
+"n": 7
+},
+"35476": {
+"name": "Samuel STONESTREET",
+"v": 0.3458,
+"n": 28
+},
+"35477": {
+"name": "Utuloa ASOMUA",
+"v": -0.0685,
+"n": 1
+},
+"35481": {
+"name": "Jordan MARTIN",
+"v": -0.0039,
+"n": 1
+},
+"35485": {
+"name": "Jacob GAGAI",
+"v": 0.021,
+"n": 17
+},
+"35490": {
+"name": "Jake TAGO",
+"v": -0.117,
+"n": 9
+},
+"35492": {
+"name": "Josiah KARAPANI",
+"v": -0.276,
+"n": 45
+},
+"33447": {
+"name": "Grant ANDERSON",
+"v": -0.3395,
+"n": 62
+},
+"35495": {
+"name": "Eli CLARK",
+"v": -0.1248,
+"n": 1
+},
+"33449": {
+"name": "Kurtis MORRIN",
+"v": -0.2049,
+"n": 68
+},
+"35497": {
+"name": "Niwhai PURU",
+"v": 0.0371,
+"n": 7
+},
+"33451": {
+"name": "Sosefo FIFITA",
+"v": -0.1685,
+"n": 78
+},
+"35499": {
+"name": "Trent TOELAU",
+"v": -0.0676,
+"n": 22
+},
+"33452": {
+"name": "Ronald VOLKMAN",
+"v": -0.5177,
+"n": 26
+},
+"49839": {
+"name": "Hayden BUCHANAN",
+"v": -0.142,
+"n": 8
+},
+"17077": {
+"name": "John BATEMAN",
+"v": -0.2139,
+"n": 92
+},
+"35512": {
+"name": "Aitasi JAMES",
+"v": -0.0471,
+"n": 6
+},
+"15034": {
+"name": "Jason TAUMALOLO",
+"v": 0.275,
+"n": 274
+},
+"53947": {
+"name": "Kain ANDERSON",
+"v": -0.0308,
+"n": 1
+},
+"51903": {
+"name": "Araz NANVA",
+"v": -0.205,
+"n": 3
+},
+"15041": {
+"name": "Ben MURDOCH-MASILA",
+"v": -0.2743,
+"n": 69
+},
+"35525": {
+"name": "Matt FRENCH",
+"v": -0.016,
+"n": 1
+},
+"35529": {
+"name": "Dylan LUCAS",
+"v": 0.4979,
+"n": 60
+},
+"35531": {
+"name": "Ben TALTY",
+"v": 0.0318,
+"n": 30
+},
+"35538": {
+"name": "Ethan KING",
+"v": -0.2293,
+"n": 8
+},
+"35539": {
+"name": "Sandon SMITH",
+"v": 0.6976,
+"n": 71
+},
+"35545": {
+"name": "Hohepa PURU",
+"v": 0.6737,
+"n": 19
+},
+"35546": {
+"name": "Preston RIKI",
+"v": -0.6381,
+"n": 13
+},
+"49886": {
+"name": "Gabriel SATRICK",
+"v": -0.046,
+"n": 1
+},
+"51935": {
+"name": "Carter GORDON",
+"v": 0.0508,
+"n": 1
+},
+"39655": {
+"name": "Samuel HEALEY",
+"v": 0.7088,
+"n": 29
+},
+"35561": {
+"name": "Ativalu LISATI",
+"v": 0.3498,
+"n": 25
+},
+"35568": {
+"name": "Mavrik GEYER",
+"v": -0.3957,
+"n": 17
+},
+"51956": {
+"name": "Faaletino TAVANA",
+"v": -0.4432,
+"n": 7
+},
+"49908": {
+"name": "Hayden BARTON",
+"v": -0.0203,
+"n": 1
+},
+"35580": {
+"name": "Alexander LOBB",
+"v": -0.2196,
+"n": 3
+},
+"17155": {
+"name": "Josh PAPALII",
+"v": 0.5373,
+"n": 281
+},
+"35592": {
+"name": "Lipoi HOPOI",
+"v": 0.1116,
+"n": 17
+},
+"35595": {
+"name": "Jacob PRESTON",
+"v": -0.1328,
+"n": 80
+},
+"49932": {
+"name": "Alekolasimi JONES",
+"v": -0.0672,
+"n": 6
+},
+"35601": {
+"name": "David ARMSTRONG",
+"v": 0.0149,
+"n": 5
+},
+"35602": {
+"name": "Tim JOHANNSSEN",
+"v": -0.0086,
+"n": 1
+},
+"35606": {
+"name": "Harry HAYES",
+"v": -0.0706,
+"n": 53
+},
+"35607": {
+"name": "Paul ALAMOTI",
+"v": 0.1855,
+"n": 75
+},
+"33570": {
+"name": "Tallis DUNCAN",
+"v": -0.1573,
+"n": 73
+},
+"35618": {
+"name": "Chris VEA'ILA",
+"v": 0.0446,
+"n": 2
+},
+"33578": {
+"name": "Robert DERBY",
+"v": -0.1893,
+"n": 20
+},
+"33581": {
+"name": "Jacob ALICK-WIENCKE",
+"v": 0.3064,
+"n": 19
+},
+"17199": {
+"name": "Chad TOWNSEND",
+"v": -0.1508,
+"n": 249
+},
+"35631": {
+"name": "Jesse MARSCHKE",
+"v": 0.0563,
+"n": 6
+},
+"35632": {
+"name": "Lorenzo MULITALO",
+"v": 0.0005,
+"n": 1
+},
+"17202": {
+"name": "Shaun JOHNSON",
+"v": -0.4295,
+"n": 206
+},
+"33587": {
+"name": "Sunia TURUVA",
+"v": -0.1476,
+"n": 97
+},
+"35633": {
+"name": "Jamie HUMPHREYS",
+"v": 0.6904,
+"n": 37
+},
+"35637": {
+"name": "Samuel HUGHES",
+"v": -0.2582,
+"n": 48
+},
+"35641": {
+"name": "Isaiah IONGI",
+"v": 0.2117,
+"n": 35
+},
+"39738": {
+"name": "Eddie IEREMIA-TOEAVA",
+"v": 0.4568,
+"n": 18
+},
+"39739": {
+"name": "Jordan SAMRANI",
+"v": 0.2227,
+"n": 28
+},
+"39740": {
+"name": "Liam ISON",
+"v": -0.0272,
+"n": 1
+},
+"35645": {
+"name": "Viliami FIFITA",
+"v": 0.0549,
+"n": 4
+},
+"35644": {
+"name": "Jack TODD",
+"v": 0.1083,
+"n": 4
+},
+"17216": {
+"name": "Jack DE BELIN",
+"v": -0.2923,
+"n": 228
+},
+"35651": {
+"name": "Sione FAINU",
+"v": -0.3866,
+"n": 59
+},
+"35653": {
+"name": "Brock GREACEN",
+"v": 0.0269,
+"n": 1
+},
+"35654": {
+"name": "Luke SOMMERTON",
+"v": -0.1305,
+"n": 17
+},
+"53491": {
+"name": "Jared HAYWOOD",
+"v": -0.4127,
+"n": 3
+},
+"54090": {
+"name": "Siulagi TUIMALATU-BROWN",
+"v": -0.3789,
+"n": 13
+},
+"35659": {
+"name": "Xavier VA'A",
+"v": 0.0641,
+"n": 1
+},
+"35666": {
+"name": "Jeral SKELTON",
+"v": -0.0029,
+"n": 36
+},
+"47955": {
+"name": "Luke LAULILII",
+"v": 0.3381,
+"n": 18
+},
+"35668": {
+"name": "Toby COUCHMAN",
+"v": -0.7115,
+"n": 61
+},
+"35667": {
+"name": "Toni MATAELE",
+"v": 0.11,
+"n": 7
+},
+"35673": {
+"name": "Jed STUART",
+"v": 0.4935,
+"n": 28
+},
+"23398": {
+"name": "Jayden BRAILEY",
+"v": -0.8623,
+"n": 170
+},
+"23400": {
+"name": "Moses SULI",
+"v": -0.361,
+"n": 172
+},
+"23402": {
+"name": "Nick COTRIC",
+"v": -0.1141,
+"n": 149
+},
+"23403": {
+"name": "Isaiah PAPALI'I",
+"v": 0.3625,
+"n": 203
+},
+"35691": {
+"name": "Jacob WEBSTER",
+"v": -0.0786,
+"n": 5
+},
+"23406": {
+"name": "Brian KELLY",
+"v": -0.612,
+"n": 212
+},
+"23407": {
+"name": "Joe STIMSON",
+"v": 0.0993,
+"n": 114
+},
+"37744": {
+"name": "Liam SUTTON",
+"v": 0.1684,
+"n": 4
+},
+"23409": {
+"name": "Braidon BURNS",
+"v": -0.8189,
+"n": 100
+},
+"52078": {
+"name": "Jezaiah FUNA-IUTA",
+"v": -0.0151,
+"n": 1
+},
+"35704": {
+"name": "Tom RODWELL",
+"v": -0.0785,
+"n": 2
+},
+"52088": {
+"name": "Cody HOPWOOD",
+"v": 0.3105,
+"n": 19
+},
+"23418": {
+"name": "Max KING",
+"v": 0.3027,
+"n": 159
+},
+"23420": {
+"name": "Jesse RAMIEN",
+"v": 0.8272,
+"n": 184
+},
+"48001": {
+"name": "Max McCATHIE",
+"v": -0.0262,
+"n": 1
+},
+"17283": {
+"name": "Tyson FRIZELL",
+"v": -0.4256,
+"n": 272
+},
+"35716": {
+"name": "Luke GALE",
+"v": 0.0013,
+"n": 1
+},
+"35717": {
+"name": "Mason TEAGUE",
+"v": -0.0269,
+"n": 8
+},
+"35718": {
+"name": "Robert TOIA",
+"v": 0.5936,
+"n": 46
+},
+"31625": {
+"name": "Toluta'u KOULA",
+"v": 0.0461,
+"n": 101
+},
+"31626": {
+"name": "James SCHILLER",
+"v": -0.4697,
+"n": 33
+},
+"31627": {
+"name": "Leo THOMPSON",
+"v": -0.7831,
+"n": 99
+},
+"31628": {
+"name": "Tyran WISHART",
+"v": -0.1299,
+"n": 100
+},
+"31629": {
+"name": "Alec MacDONALD",
+"v": 0.0135,
+"n": 85
+},
+"52106": {
+"name": "Mark NAWAQANITAWASE",
+"v": 0.8003,
+"n": 47
+},
+"39834": {
+"name": "Hamish STEWART",
+"v": -0.247,
+"n": 43
+},
+"39835": {
+"name": "Lyhkan KING-TOGIA",
+"v": -0.4083,
+"n": 31
+},
+"52129": {
+"name": "Jai BOWDEN",
+"v": -0.0344,
+"n": 1
+},
+"52134": {
+"name": "Ashton WARD",
+"v": 0.2338,
+"n": 19
+},
+"33712": {
+"name": "Declan CASEY",
+"v": 0.0485,
+"n": 7
+},
+"33713": {
+"name": "Fonua POLE",
+"v": -0.6134,
+"n": 101
+},
+"23473": {
+"name": "Hame SELE",
+"v": -0.0824,
+"n": 94
+},
+"23475": {
+"name": "Corey JENSEN",
+"v": 0.458,
+"n": 153
+},
+"23476": {
+"name": "Cameron MURRAY",
+"v": 0.4317,
+"n": 182
+},
+"33714": {
+"name": "Austin DIAS",
+"v": -0.0637,
+"n": 9
+},
+"33719": {
+"name": "Justin MATAMUA",
+"v": -0.0417,
+"n": 14
+},
+"33720": {
+"name": "Zac HOSKING",
+"v": 0.4902,
+"n": 75
+},
+"39873": {
+"name": "David FALE",
+"v": -0.1916,
+"n": 3
+},
+"33731": {
+"name": "Tom CHESTER",
+"v": -0.4329,
+"n": 36
+},
+"33732": {
+"name": "Jesse COLQUHOUN",
+"v": -0.1597,
+"n": 52
+},
+"23502": {
+"name": "Marata NIUKORE",
+"v": -0.1027,
+"n": 166
+},
+"23505": {
+"name": "Reuben PORTER",
+"v": -0.0334,
+"n": 8
+},
+"64470": {
+"name": "Dayne JENNINGS",
+"v": -0.0103,
+"n": 3
+},
+"33751": {
+"name": "Kaeo WEEKES",
+"v": -0.1052,
+"n": 78
+},
+"19417": {
+"name": "Adam REYNOLDS",
+"v": 0.2451,
+"n": 270
+},
+"21466": {
+"name": "Siosiua TAUKEIAHO",
+"v": -0.0009,
+"n": 194
+},
+"21468": {
+"name": "Reagan CAMPBELL-GILLARD",
+"v": 0.0746,
+"n": 245
+},
+"33757": {
+"name": "Deine MARINER",
+"v": 0.1611,
+"n": 64
+},
+"33758": {
+"name": "Harrison EDWARDS",
+"v": -0.4788,
+"n": 66
+},
+"21472": {
+"name": "Felise KAUFUSI",
+"v": 0.8777,
+"n": 242
+},
+"33761": {
+"name": "Ata MARIOTA",
+"v": 0.1825,
+"n": 90
+},
+"21473": {
+"name": "Joe OFAHENGAUE",
+"v": -0.7267,
+"n": 202
+},
+"21474": {
+"name": "Kodi NIKORIMA",
+"v": 0.093,
+"n": 244
+},
+"21476": {
+"name": "Euan AITKEN",
+"v": -0.2959,
+"n": 224
+},
+"33760": {
+"name": "Izaac THOMPSON",
+"v": -0.1624,
+"n": 14
+},
+"21479": {
+"name": "Delouise HOETER",
+"v": -0.0931,
+"n": 16
+},
+"21482": {
+"name": "Jack BIRD",
+"v": -0.3952,
+"n": 173
+},
+"21487": {
+"name": "Tom TRBOJEVIC",
+"v": 1.0134,
+"n": 184
+},
+"39924": {
+"name": "John FINEANGANOFO",
+"v": 0.0011,
+"n": 1
+},
+"50170": {
+"name": "Xavier KERRISK",
+"v": 0.0457,
+"n": 1
+},
+"50171": {
+"name": "Lewis SYMONDS",
+"v": 0.0203,
+"n": 1
+},
+"21508": {
+"name": "Raymond FAITALA-MARINER",
+"v": -0.5092,
+"n": 138
+},
+"21509": {
+"name": "Nelson ASOFA-SOLOMONA",
+"v": 0.5745,
+"n": 215
+},
+"21515": {
+"name": "Jacob SAIFITI",
+"v": -1.007,
+"n": 192
+},
+"21516": {
+"name": "Daniel SAIFITI",
+"v": -0.2655,
+"n": 191
+},
+"21517": {
+"name": "Viliame KIKAU",
+"v": 0.4179,
+"n": 192
+},
+"19474": {
+"name": "James TEDESCO",
+"v": 1.2908,
+"n": 277
+},
+"37907": {
+"name": "Jacob LABAN",
+"v": 0.7715,
+"n": 44
+},
+"56342": {
+"name": "Sione FONUA",
+"v": -0.0122,
+"n": 1
+},
+"25627": {
+"name": "Wayde EGAN",
+"v": 0.3299,
+"n": 175
+},
+"37918": {
+"name": "Leka HALASIMA",
+"v": 0.7521,
+"n": 50
+},
+"37919": {
+"name": "Chevy STEWART",
+"v": -0.2477,
+"n": 5
+},
+"37920": {
+"name": "Josiah PAHULU",
+"v": 0.0228,
+"n": 23
+},
+"37923": {
+"name": "Harrison HASSETT",
+"v": -0.0544,
+"n": 1
+},
+"21542": {
+"name": "Christian WELCH",
+"v": 0.2925,
+"n": 163
+},
+"60469": {
+"name": "Antonio VERHOEVEN",
+"v": -0.3888,
+"n": 3
+},
+"19515": {
+"name": "Jack WIGHTON",
+"v": -0.5622,
+"n": 270
+},
+"29757": {
+"name": "Jordan RIKI",
+"v": -0.0762,
+"n": 135
+},
+"29761": {
+"name": "Jaimin JOLLIFFE",
+"v": -0.4228,
+"n": 102
+},
+"29764": {
+"name": "Eliesa KATOA",
+"v": 0.4781,
+"n": 118
+},
+"29765": {
+"name": "Toby RUDOLF",
+"v": 0.388,
+"n": 133
+},
+"29766": {
+"name": "Jake AVERILLO",
+"v": -1.2268,
+"n": 135
+},
+"29767": {
+"name": "Ethan BULLEMOR",
+"v": -0.135,
+"n": 123
+},
+"44117": {
+"name": "Kyle McCARTHY",
+"v": 0.0048,
+"n": 6
+},
+"56418": {
+"name": "Javon ANDREWS",
+"v": -0.3401,
+"n": 1
+},
+"44133": {
+"name": "Josh FELEDY",
+"v": 0.0077,
+"n": 15
+},
+"37997": {
+"name": "Dion TEAUPA",
+"v": 0.002,
+"n": 4
+},
+"37998": {
+"name": "Ethan STRANGE",
+"v": 0.1312,
+"n": 67
+},
+"29823": {
+"name": "Alex SEYFARTH",
+"v": -0.7972,
+"n": 114
+},
+"29825": {
+"name": "Chris RANDALL",
+"v": -1.0478,
+"n": 118
+},
+"29826": {
+"name": "Brodie JONES",
+"v": -0.0506,
+"n": 92
+},
+"29827": {
+"name": "Cory PAIX",
+"v": 0.0091,
+"n": 85
+},
+"29828": {
+"name": "Chris LEWIS",
+"v": 0.1524,
+"n": 45
+},
+"29829": {
+"name": "Keaon KOLOAMATANGI",
+"v": 0.0704,
+"n": 151
+},
+"29830": {
+"name": "Tom GILBERT",
+"v": 0.2319,
+"n": 93
+},
+"29833": {
+"name": "Hamiso TABUAI-FIDOW",
+"v": 0.1,
+"n": 128
+},
+"25749": {
+"name": "Taniela PASEKA",
+"v": 0.2042,
+"n": 143
+},
+"38038": {
+"name": "Jett LIU",
+"v": 0.0297,
+"n": 2
+},
+"38045": {
+"name": "Michael GABRAEL",
+"v": 0.0809,
+"n": 1
+},
+"38051": {
+"name": "Latu FAINU",
+"v": -0.6431,
+"n": 36
+},
+"23717": {
+"name": "Zach DOCKAR-CLAY",
+"v": -0.0246,
+"n": 37
+},
+"38056": {
+"name": "Savelio TAMALE",
+"v": -0.0784,
+"n": 34
+},
+"38057": {
+"name": "Dylan EGAN",
+"v": -0.1415,
+"n": 24
+},
+"25770": {
+"name": "Jack HETHERINGTON",
+"v": -0.1436,
+"n": 105
+},
+"23732": {
+"name": "Lindsay COLLINS",
+"v": 0.1443,
+"n": 150
+},
+"23735": {
+"name": "Brandon SMITH",
+"v": 0.9059,
+"n": 170
+},
+"33975": {
+"name": "Oryn KEELEY",
+"v": 0.5983,
+"n": 38
+},
+"33976": {
+"name": "Krystian MAPAPALANGI",
+"v": -0.1738,
+"n": 6
+},
+"23749": {
+"name": "Royce HUNT",
+"v": 0.1237,
+"n": 104
+},
+"23750": {
+"name": "Phillip SAMI",
+"v": -0.3311,
+"n": 166
+},
+"23753": {
+"name": "Matt EISENHUTH",
+"v": 0.04,
+"n": 145
+},
+"21706": {
+"name": "Richard KENNAR",
+"v": 0.0091,
+"n": 50
+},
+"21710": {
+"name": "Shaun LANE",
+"v": -0.2614,
+"n": 186
+},
+"21711": {
+"name": "Danny LEVI",
+"v": -0.3423,
+"n": 141
+},
+"23760": {
+"name": "Jamal FOGARTY",
+"v": 0.6542,
+"n": 140
+},
+"29904": {
+"name": "Sam McINTYRE",
+"v": -0.489,
+"n": 97
+},
+"29906": {
+"name": "Beau FERMOR",
+"v": -0.0224,
+"n": 115
+},
+"29905": {
+"name": "Connelly LEMUELU",
+"v": -0.1074,
+"n": 109
+},
+"23762": {
+"name": "Alex TWAL",
+"v": -0.386,
+"n": 181
+},
+"23761": {
+"name": "Blake LAWRIE",
+"v": -0.6388,
+"n": 171
+},
+"34003": {
+"name": "Raymond TUAIMALO VAEGA",
+"v": 0.0427,
+"n": 12
+},
+"34005": {
+"name": "Kitione KAUTOGA",
+"v": -0.316,
+"n": 37
+},
+"29912": {
+"name": "Stefano UTOIKAMANU",
+"v": -0.2601,
+"n": 127
+},
+"29913": {
+"name": "Semi VALEMEI",
+"v": 0.1456,
+"n": 46
+},
+"29914": {
+"name": "Jaxson PAULO",
+"v": -0.0495,
+"n": 66
+},
+"29910": {
+"name": "Kai O'DONNELL",
+"v": -0.3344,
+"n": 29
+},
+"29916": {
+"name": "Daejarn ASI",
+"v": -0.4381,
+"n": 42
+},
+"48352": {
+"name": "Reece FOLEY",
+"v": -0.2831,
+"n": 2
+},
+"19687": {
+"name": "Aidan SEZER",
+"v": 0.3103,
+"n": 132
+},
+"34024": {
+"name": "Liam HENRY",
+"v": -0.2944,
+"n": 67
+},
+"34023": {
+"name": "Thomas JENKINS",
+"v": 0.2681,
+"n": 58
+},
+"34025": {
+"name": "Jack COLE",
+"v": -0.4229,
+"n": 23
+},
+"34031": {
+"name": "Charlie STAINES",
+"v": -0.4008,
+"n": 77
+},
+"25859": {
+"name": "Payne HAAS",
+"v": -0.2104,
+"n": 159
+},
+"21764": {
+"name": "Drew HUTCHISON",
+"v": 0.0899,
+"n": 88
+},
+"25860": {
+"name": "Moeaki FOTUAIKA",
+"v": -0.5804,
+"n": 187
+},
+"25861": {
+"name": "Reece ROBSON",
+"v": 0.837,
+"n": 163
+},
+"23815": {
+"name": "Jamayne ISAAKO",
+"v": 0.0276,
+"n": 186
+},
+"54531": {
+"name": "Sialetili FAEAMANI",
+"v": -0.0225,
+"n": 10
+},
+"29962": {
+"name": "Shawn BLORE",
+"v": 0.3577,
+"n": 94
+},
+"29963": {
+"name": "Teig WILTON",
+"v": 0.3749,
+"n": 129
+},
+"29964": {
+"name": "Harley SMITH-SHIELDS",
+"v": -0.0379,
+"n": 20
+},
+"29966": {
+"name": "Braydon TRINDALL",
+"v": 0.276,
+"n": 120
+},
+"29967": {
+"name": "Daniel SULUKA-FIFITA",
+"v": 0.4201,
+"n": 46
+},
+"29969": {
+"name": "Haumole OLAKAU'ATU",
+"v": 0.3931,
+"n": 130
+},
+"29970": {
+"name": "Asu KEPAOA",
+"v": -0.3649,
+"n": 43
+},
+"29971": {
+"name": "Daine LAURIE",
+"v": -0.7657,
+"n": 90
+},
+"29973": {
+"name": "Christian TUIPULOTU",
+"v": -0.8854,
+"n": 63
+},
+"29974": {
+"name": "Matt DOOREY",
+"v": -0.0897,
+"n": 54
+},
+"29977": {
+"name": "Freddy LUSSICK",
+"v": 0.4487,
+"n": 73
+},
+"29980": {
+"name": "Albert HOPOATE",
+"v": 0.0041,
+"n": 42
+},
+"29981": {
+"name": "Matthew TIMOKO",
+"v": 0.2509,
+"n": 130
+},
+"29985": {
+"name": "Cody RAMSEY",
+"v": -0.6523,
+"n": 48
+},
+"36135": {
+"name": "Kalani GOING",
+"v": 0.1228,
+"n": 5
+},
+"38188": {
+"name": "Tanner STOWERS-SMITH",
+"v": 0.2843,
+"n": 34
+},
+"19786": {
+"name": "Dale FINUCANE",
+"v": 0.2833,
+"n": 212
+},
+"23898": {
+"name": "Victor RADLEY",
+"v": 0.9398,
+"n": 181
+},
+"19802": {
+"name": "Jarrod WALLACE",
+"v": -0.0865,
+"n": 204
+},
+"38235": {
+"name": "Nicholas LENAZ",
+"v": -0.2301,
+"n": 5
+},
+"23901": {
+"name": "Joey LUSSICK",
+"v": -0.4299,
+"n": 39
+},
+"23900": {
+"name": "Matt DUFTY",
+"v": -0.0545,
+"n": 109
+},
+"23912": {
+"name": "Braden HAMLIN-UELE",
+"v": 0.2686,
+"n": 136
+},
+"23913": {
+"name": "Campbell GRAHAM",
+"v": 0.3394,
+"n": 161
+},
+"23919": {
+"name": "Enari TUALA",
+"v": 0.0325,
+"n": 133
+},
+"30068": {
+"name": "Ben CONDON",
+"v": -0.0548,
+"n": 17
+},
+"30069": {
+"name": "Tom ALE",
+"v": 0.0388,
+"n": 42
+},
+"30070": {
+"name": "Max FEAGAI",
+"v": 0.0301,
+"n": 34
+},
+"30073": {
+"name": "Adam COOK",
+"v": -0.2538,
+"n": 8
+},
+"34170": {
+"name": "Bailey HAYWARD",
+"v": 0.2849,
+"n": 70
+},
+"30076": {
+"name": "Jayden SULLIVAN",
+"v": -0.278,
+"n": 64
+},
+"21898": {
+"name": "Mitchell BARNETT",
+"v": 0.3824,
+"n": 194
+},
+"38289": {
+"name": "Jonathan SU'A",
+"v": -0.4336,
+"n": 7
+},
+"34197": {
+"name": "Isaiya KATOA",
+"v": 1.0834,
+"n": 90
+},
+"34199": {
+"name": "Luca MORETTI",
+"v": 0.0158,
+"n": 52
+},
+"28072": {
+"name": "Ryan GRAY",
+"v": -0.1849,
+"n": 5
+},
+"19894": {
+"name": "Matty NICHOLSON",
+"v": 0.2651,
+"n": 16
+},
+"23993": {
+"name": "Jeremy MARSHALL-KING",
+"v": 0.0107,
+"n": 169
+},
+"5563": {
+"name": "Michael JENNINGS",
+"v": 0.0147,
+"n": 159
+},
+"28099": {
+"name": "Josh KERR",
+"v": -0.5334,
+"n": 135
+},
+"56780": {
+"name": "Ryda TALAGI",
+"v": 0.0943,
+"n": 1
+},
+"44509": {
+"name": "Aublix TAWHA",
+"v": -0.3182,
+"n": 18
+},
+"19963": {
+"name": "Mark NICHOLLS",
+"v": 0.329,
+"n": 180
+},
+"22019": {
+"name": "Coen HESS",
+"v": -0.3933,
+"n": 211
+},
+"19974": {
+"name": "Roger TUIVASA-SHECK",
+"v": -0.286,
+"n": 211
+},
+"34315": {
+"name": "Siua WONG",
+"v": 0.5735,
+"n": 67
+},
+"22035": {
+"name": "Morgan KNOWLES",
+"v": 0.4529,
+"n": 25
+},
+"36375": {
+"name": "Paul BRYAN",
+"v": -0.0631,
+"n": 3
+},
+"20005": {
+"name": "Daniel TUPOU",
+"v": 0.5227,
+"n": 278
+},
+"30246": {
+"name": "Kai PEARCE-PAUL",
+"v": -0.3279,
+"n": 56
+},
+"20007": {
+"name": "Tom EISENHUTH",
+"v": 0.1605,
+"n": 82
+},
+"26152": {
+"name": "Zac LOMAX",
+"v": -0.1172,
+"n": 133
+},
+"26153": {
+"name": "Jack WILLIAMS",
+"v": -0.0748,
+"n": 169
+},
+"24106": {
+"name": "Jarome LUAI",
+"v": 0.0512,
+"n": 172
+},
+"26150": {
+"name": "AJ BRIMSON",
+"v": -0.8021,
+"n": 157
+},
+"26156": {
+"name": "Kotoni STAGGS",
+"v": 0.4951,
+"n": 166
+},
+"28205": {
+"name": "Briton NIKORA",
+"v": -0.3145,
+"n": 180
+},
+"28206": {
+"name": "Blayke BRAILEY",
+"v": 0.1525,
+"n": 185
+},
+"26157": {
+"name": "Harry GRANT",
+"v": 0.8055,
+"n": 141
+},
+"28204": {
+"name": "Thomas FLEGLER",
+"v": 0.2833,
+"n": 121
+},
+"28209": {
+"name": "Thomas MIKAELE",
+"v": -0.112,
+"n": 110
+},
+"28210": {
+"name": "Reuben GARRICK",
+"v": -0.1175,
+"n": 180
+},
+"26162": {
+"name": "Reed MAHONEY",
+"v": 0.7167,
+"n": 197
+},
+"28211": {
+"name": "Mikaele RAVALAWA",
+"v": -0.1508,
+"n": 101
+},
+"28213": {
+"name": "Dylan BROWN",
+"v": 0.7708,
+"n": 157
+},
+"28214": {
+"name": "Bailey SIMONSSON",
+"v": -0.8005,
+"n": 106
+},
+"13876": {
+"name": "Jared WAEREA-HARGREAVES",
+"v": 0.3555,
+"n": 226
+},
+"28215": {
+"name": "Corey HORSBURGH",
+"v": 0.138,
+"n": 134
+},
+"26169": {
+"name": "Tyson GAMBLE",
+"v": 0.0379,
+"n": 70
+},
+"28212": {
+"name": "Maika SIVO",
+"v": 0.1126,
+"n": 115
+},
+"22069": {
+"name": "Charnze NICOLL-KLOKSTAD",
+"v": 0.3826,
+"n": 152
+},
+"22074": {
+"name": "Makahesi MAKATOA",
+"v": 0.1242,
+"n": 61
+},
+"44602": {
+"name": "Bayleigh BENTLEY-HAPE",
+"v": -0.1463,
+"n": 10
+},
+"28812": {
+"name": "Peter HOLA",
+"v": -0.0078,
+"n": 18
+},
+"26196": {
+"name": "Sitili TUPOUNIUA",
+"v": -0.3158,
+"n": 133
+},
+"28244": {
+"name": "Marion SEVE",
+"v": -0.0859,
+"n": 52
+},
+"26199": {
+"name": "Ofahiki OGDEN",
+"v": 0.0694,
+"n": 58
+},
+"28248": {
+"name": "Corey WADDELL",
+"v": -0.7014,
+"n": 146
+},
+"13912": {
+"name": "Kieran FORAN",
+"v": -0.3077,
+"n": 212
+},
+"13914": {
+"name": "Ben HUNT",
+"v": -0.0029,
+"n": 284
+},
+"26200": {
+"name": "David FIFITA",
+"v": -0.0295,
+"n": 151
+},
+"48731": {
+"name": "Casey McLEAN",
+"v": 0.7403,
+"n": 50
+},
+"28257": {
+"name": "Hudson YOUNG",
+"v": -0.0363,
+"n": 155
+},
+"28258": {
+"name": "Liam MARTIN",
+"v": 0.5542,
+"n": 165
+},
+"28261": {
+"name": "Morgan SMITHIES",
+"v": -0.1464,
+"n": 70
+},
+"28262": {
+"name": "Chanel HARRIS-TAVITA",
+"v": 0.5678,
+"n": 117
+},
+"28263": {
+"name": "Bronson XERRI",
+"v": 0.0836,
+"n": 81
+},
+"28264": {
+"name": "Ryan PAPENHUYZEN",
+"v": 0.8477,
+"n": 113
+},
+"50791": {
+"name": "Owen PATTIE",
+"v": 0.3242,
+"n": 41
+},
+"50789": {
+"name": "Jordan UTA",
+"v": -0.0245,
+"n": 1
+},
+"56955": {
+"name": "Josese LANYON",
+"v": -0.137,
+"n": 4
+},
+"32382": {
+"name": "Isaiah TASS",
+"v": -0.2989,
+"n": 70
+},
+"13950": {
+"name": "Elliott WHITEHEAD",
+"v": -0.4178,
+"n": 205
+},
+"30863": {
+"name": "Dean IEREMIA",
+"v": -0.1479,
+"n": 28
+},
+"26262": {
+"name": "Jake TURPIN",
+"v": -0.7828,
+"n": 89
+},
+"26266": {
+"name": "Nick MEANEY",
+"v": 0.318,
+"n": 179
+},
+"26267": {
+"name": "Luke GARNER",
+"v": 0.1252,
+"n": 145
+},
+"26270": {
+"name": "Sean O'SULLIVAN",
+"v": -0.4735,
+"n": 66
+},
+"26271": {
+"name": "Poasa FA'AMAUSILI",
+"v": -0.0809,
+"n": 47
+},
+"26274": {
+"name": "Jake CLIFFORD",
+"v": 0.2301,
+"n": 113
+},
+"44709": {
+"name": "Saxon PRYKE",
+"v": 0.1389,
+"n": 10
+},
+"63025": {
+"name": "Hayden WATSON",
+"v": 0.1736,
+"n": 2
+},
+"7848": {
+"name": "Jordan RAPANA",
+"v": -0.1311,
+"n": 214
+},
+"63151": {
+"name": "Toby WINTER",
+"v": 0.0075,
+"n": 1
+},
+"38577": {
+"name": "Jamal SHIBASAKI",
+"v": 0.001,
+"n": 2
+},
+"20149": {
+"name": "Luke KEARY",
+"v": 0.2948,
+"n": 221
+},
+"20150": {
+"name": "Apisai KOROISAU",
+"v": 0.1412,
+"n": 254
+},
+"20170": {
+"name": "Cameron McINNES",
+"v": 0.2904,
+"n": 245
+},
+"36562": {
+"name": "Brock GRAY",
+"v": 0.017,
+"n": 6
+},
+"38615": {
+"name": "Adam CHRISTENSEN",
+"v": 0.1476,
+"n": 1
+},
+"44764": {
+"name": "Charlie GUYMER",
+"v": -0.2421,
+"n": 26
+},
+"38622": {
+"name": "Manaia WAITERE",
+"v": -0.6547,
+"n": 9
+},
+"38634": {
+"name": "Arama HAU",
+"v": 0.1564,
+"n": 29
+},
+"44785": {
+"name": "Kit LAULILII",
+"v": 0.0498,
+"n": 3
+},
+"36596": {
+"name": "Paul ROACHE",
+"v": 0.0361,
+"n": 4
+},
+"20217": {
+"name": "Dylan WALKER",
+"v": -0.2818,
+"n": 258
+},
+"44793": {
+"name": "Elijah SALESA LEAUMOANA",
+"v": -0.2102,
+"n": 9
+},
+"28411": {
+"name": "Patrick CARRIGAN",
+"v": 0.0477,
+"n": 148
+},
+"20221": {
+"name": "Tohu HARRIS",
+"v": -0.0801,
+"n": 209
+},
+"20223": {
+"name": "David KLEMMER",
+"v": -0.3785,
+"n": 256
+},
+"20227": {
+"name": "Damien COOK",
+"v": -0.2589,
+"n": 261
+},
+"44804": {
+"name": "Salesi FOKETI",
+"v": 0.3392,
+"n": 45
+},
+"26374": {
+"name": "Jaeman SALMON",
+"v": 0.1505,
+"n": 125
+},
+"44819": {
+"name": "Billy SCOTT",
+"v": 0.0286,
+"n": 9
+},
+"44820": {
+"name": "Loko Jnr PASIFIKI TONGA",
+"v": -0.3433,
+"n": 28
+},
+"36631": {
+"name": "Temple KALEPO",
+"v": 0.0116,
+"n": 1
+},
+"20252": {
+"name": "Tyrone PEACHEY",
+"v": 0.0245,
+"n": 202
+},
+"44829": {
+"name": "Matthew ARTHUR",
+"v": -0.1161,
+"n": 5
+},
+"44830": {
+"name": "Sam TUIVAITI",
+"v": -0.2022,
+"n": 25
+},
+"20255": {
+"name": "Kenny BROMWICH",
+"v": -0.1048,
+"n": 251
+},
+"28451": {
+"name": "William KENNEDY",
+"v": 0.427,
+"n": 160
+},
+"20260": {
+"name": "Kurt MANN",
+"v": 0.0756,
+"n": 235
+},
+"28453": {
+"name": "Josh CURRAN",
+"v": -0.2908,
+"n": 122
+},
+"28452": {
+"name": "Sam VERRILLS",
+"v": 0.2186,
+"n": 117
+},
+"20262": {
+"name": "Jordan McLEAN",
+"v": 0.0452,
+"n": 228
+},
+"36646": {
+"name": "Allan FITZGIBBON",
+"v": -0.0393,
+"n": 6
+},
+"59179": {
+"name": "Brian POUNIU",
+"v": 0.0927,
+"n": 3
+},
+"59180": {
+"name": "Onitoni LARGE",
+"v": 0.0823,
+"n": 1
+},
+"28463": {
+"name": "Patrick HERBERT",
+"v": -0.3673,
+"n": 72
+},
+"28464": {
+"name": "Hayze PERHAM",
+"v": -0.5309,
+"n": 42
+},
+"28465": {
+"name": "Ronaldo MULITALO",
+"v": 0.7083,
+"n": 153
+},
+"20275": {
+"name": "Jahrome HUGHES",
+"v": 1.6325,
+"n": 187
+},
+"53047": {
+"name": "Nathan LAWSON",
+"v": 0.0292,
+"n": 4
+},
+"44856": {
+"name": "Benaiah IOELU",
+"v": 0.256,
+"n": 17
+},
+"28479": {
+"name": "Tom DEARDEN",
+"v": -0.1681,
+"n": 140
+},
+"28480": {
+"name": "Jesse ARTHARS",
+"v": -0.5253,
+"n": 108
+},
+"20316": {
+"name": "Isaac LIU",
+"v": -0.0349,
+"n": 257
+},
+"30906": {
+"name": "Simi SASAGI",
+"v": 0.3269,
+"n": 65
+},
+"30907": {
+"name": "Jaiyden HUNT",
+"v": -0.0613,
+"n": 40
+},
+"20350": {
+"name": "Anthony MILFORD",
+"v": -0.4043,
+"n": 201
+},
+"53119": {
+"name": "Solomone SAUKURU",
+"v": 0.0021,
+"n": 4
+},
+"49036": {
+"name": "Liam LE BLANC",
+"v": -0.0877,
+"n": 27
+},
+"26512": {
+"name": "Gehamat SHIBASAKI",
+"v": 0.113,
+"n": 71
+},
+"26513": {
+"name": "Pasami SAULO",
+"v": -0.0325,
+"n": 75
+},
+"26515": {
+"name": "Mawene HIROTI",
+"v": -0.8991,
+"n": 46
+},
+"26516": {
+"name": "Oregon KAUFUSI",
+"v": 0.5567,
+"n": 159
+},
+"26517": {
+"name": "Ray STONE",
+"v": 0.0018,
+"n": 113
+},
+"26518": {
+"name": "Emre GULER",
+"v": -0.4636,
+"n": 126
+},
+"49043": {
+"name": "Kaiden LAHRS",
+"v": -0.1726,
+"n": 9
+},
+"26529": {
+"name": "Kyle FLANAGAN",
+"v": -0.5071,
+"n": 144
+},
+"44963": {
+"name": "Keagan RUSSELL-SMITH",
+"v": -0.1546,
+"n": 2
+},
+"49067": {
+"name": "Billy PHILLIPS",
+"v": 0.2803,
+"n": 24
+},
+"44975": {
+"name": "Makaia TAFUA",
+"v": 0.0249,
+"n": 3
+},
+"32691": {
+"name": "Soni LUKE",
+"v": -0.8016,
+"n": 45
+},
+"28598": {
+"name": "Brian TO'O",
+"v": 1.2555,
+"n": 157
+},
+"28599": {
+"name": "Sebastian KRIS",
+"v": -0.5,
+"n": 124
+},
+"32698": {
+"name": "Shaq MITCHELL",
+"v": -0.0807,
+"n": 20
+},
+"28602": {
+"name": "Mitch KENNY",
+"v": 0.6967,
+"n": 138
+},
+"44988": {
+"name": "Coby BLACK",
+"v": 0.3114,
+"n": 1
+},
+"28613": {
+"name": "Brent NADEN",
+"v": -0.5488,
+"n": 80
+},
+"28614": {
+"name": "Connor TRACEY",
+"v": 0.1965,
+"n": 134
+},
+"49094": {
+"name": "Jack UNDERHILL",
+"v": -0.0582,
+"n": 7
+},
+"28619": {
+"name": "Reuben COTTER",
+"v": 0.0615,
+"n": 122
+},
+"30668": {
+"name": "Tyson SMOOTHY",
+"v": 0.496,
+"n": 46
+},
+"30670": {
+"name": "Fletcher BAKER",
+"v": -0.4049,
+"n": 61
+},
+"45008": {
+"name": "Joseph RODDY",
+"v": 0.0774,
+"n": 8
+},
+"30673": {
+"name": "Trent LOIERO",
+"v": 0.1244,
+"n": 121
+},
+"30674": {
+"name": "Sam WALKER",
+"v": 0.7437,
+"n": 109
+},
+"36819": {
+"name": "Kurt DONOGHOE",
+"v": 0.4463,
+"n": 55
+},
+"30677": {
+"name": "Dean HAWKINS",
+"v": -0.6506,
+"n": 26
+},
+"49113": {
+"name": "Blake STEEP",
+"v": -0.2826,
+"n": 28
+},
+"49114": {
+"name": "De La Salle VA'A",
+"v": -0.0378,
+"n": 3
+},
+"28635": {
+"name": "Dominic YOUNG",
+"v": 0.0955,
+"n": 119
+},
+"28641": {
+"name": "KL IRO",
+"v": 0.7104,
+"n": 61
+},
+"57319": {
+"name": "Bodhi SHARPLEY",
+"v": -0.0848,
+"n": 3
+},
+"36840": {
+"name": "Riley JONES",
+"v": 0.1358,
+"n": 3
+},
+"36841": {
+"name": "Fletcher MYERS",
+"v": -0.0326,
+"n": 8
+},
+"28655": {
+"name": "Brandon WAKEHAM",
+"v": 0.2637,
+"n": 57
+},
+"57332": {
+"name": "Phillip COATES",
+"v": -0.1001,
+"n": 1
+},
+"20470": {
+"name": "Jake GRANVILLE",
+"v": 0.0329,
+"n": 215
+},
+"28663": {
+"name": "Jacob KIRAZ",
+"v": 0.5011,
+"n": 98
+},
+"28667": {
+"name": "Xavier COATES",
+"v": 0.5966,
+"n": 108
+}
+},
+"teams": {
+"NRL:brisbane-broncos": [
+[
+[
+"30858",
+"FB",
+109
+],
+[
+"35492",
+"W",
+40
+],
+[
+"26156",
+"C",
+161
+],
+[
+"33757",
+"C",
+59
+],
+[
+"33447",
+"W",
+57
+],
+[
+"33065",
+"FE",
+86
+],
+[
+"37313",
+"HB",
+13
+],
+[
+"31347",
+"FR",
+70
+],
+[
+"28703",
+"HK",
+111
+],
+[
+"25859",
+"FR",
+154
+],
+[
+"30907",
+"2R",
+35
+],
+[
+"29757",
+"2R",
+130
+],
+[
+"28411",
+"L",
+143
+],
+[
+"47431",
+"B",
+9
+],
+[
+"35531",
+"B",
+29
+],
+[
+"26512",
+"B",
+69
+],
+[
+"35406",
+"B",
+12
+]
+],
+[
+[
+"30858",
+"FB",
+110
+],
+[
+"35492",
+"W",
+41
+],
+[
+"26156",
+"C",
+162
+],
+[
+"33757",
+"C",
+60
+],
+[
+"33447",
+"W",
+58
+],
+[
+"33065",
+"FE",
+87
+],
+[
+"37313",
+"HB",
+14
+],
+[
+"31347",
+"FR",
+71
+],
+[
+"28703",
+"HK",
+112
+],
+[
+"25859",
+"FR",
+155
+],
+[
+"30907",
+"2R",
+36
+],
+[
+"29757",
+"2R",
+131
+],
+[
+"28411",
+"L",
+144
+],
+[
+"44509",
+"B",
+15
+],
+[
+"22750",
+"B",
+98
+],
+[
+"35406",
+"B",
+13
+],
+[
+"26512",
+"B",
+70
+]
+],
+[
+[
+"28464",
+"FB",
+39
+],
+[
+"35492",
+"W",
+42
+],
+[
+"26156",
+"C",
+163
+],
+[
+"33757",
+"C",
+61
+],
+[
+"33447",
+"W",
+59
+],
+[
+"33065",
+"FE",
+88
+],
+[
+"13914",
+"HB",
+281
+],
+[
+"31347",
+"FR",
+72
+],
+[
+"28703",
+"HK",
+113
+],
+[
+"25859",
+"FR",
+156
+],
+[
+"30907",
+"2R",
+37
+],
+[
+"29757",
+"2R",
+132
+],
+[
+"28411",
+"L",
+145
+],
+[
+"35406",
+"B",
+14
+],
+[
+"22750",
+"B",
+99
+],
+[
+"47431",
+"B",
+10
+]
+],
+[
+[
+"28464",
+"FB",
+40
+],
+[
+"35492",
+"W",
+43
+],
+[
+"26156",
+"C",
+164
+],
+[
+"33757",
+"C",
+62
+],
+[
+"33447",
+"W",
+60
+],
+[
+"33065",
+"FE",
+89
+],
+[
+"13914",
+"HB",
+282
+],
+[
+"31347",
+"FR",
+73
+],
+[
+"28703",
+"HK",
+114
+],
+[
+"25859",
+"FR",
+157
+],
+[
+"30907",
+"2R",
+38
+],
+[
+"29757",
+"2R",
+133
+],
+[
+"28411",
+"L",
+146
+],
+[
+"35406",
+"B",
+15
+],
+[
+"44509",
+"B",
+16
+],
+[
+"22750",
+"B",
+100
+],
+[
+"47431",
+"B",
+11
+]
+],
+[
+[
+"28464",
+"FB",
+41
+],
+[
+"35492",
+"W",
+44
+],
+[
+"26156",
+"C",
+165
+],
+[
+"33757",
+"C",
+63
+],
+[
+"33447",
+"W",
+61
+],
+[
+"33065",
+"FE",
+90
+],
+[
+"13914",
+"HB",
+283
+],
+[
+"31347",
+"FR",
+74
+],
+[
+"28703",
+"HK",
+115
+],
+[
+"25859",
+"FR",
+158
+],
+[
+"30907",
+"2R",
+39
+],
+[
+"29757",
+"2R",
+134
+],
+[
+"28411",
+"L",
+147
+],
+[
+"37313",
+"B",
+15
+],
+[
+"47431",
+"B",
+12
+],
+[
+"44509",
+"B",
+17
+]
+]
+],
+"NRL:canberra-raiders": [
+[
+[
+"33751",
+"FB",
+73
+],
+[
+"35673",
+"W",
+23
+],
+[
+"29981",
+"C",
+125
+],
+[
+"31266",
+"W",
+81
+],
+[
+"37998",
+"FE",
+62
+],
+[
+"47242",
+"HB",
+23
+],
+[
+"28215",
+"FR",
+131
+],
+[
+"50791",
+"HK",
+36
+],
+[
+"20817",
+"FR",
+255
+],
+[
+"33720",
+"2R",
+71
+],
+[
+"33761",
+"2R",
+85
+],
+[
+"28261",
+"L",
+66
+],
+[
+"26829",
+"B",
+152
+],
+[
+"19894",
+"B",
+12
+],
+[
+"17155",
+"B",
+276
+],
+[
+"29971",
+"B",
+86
+],
+[
+"28599",
+"C",
+123
+]
+],
+[
+[
+"33751",
+"FB",
+74
+],
+[
+"35673",
+"W",
+24
+],
+[
+"30906",
+"C",
+62
+],
+[
+"29981",
+"C",
+126
+],
+[
+"31266",
+"W",
+82
+],
+[
+"37998",
+"FE",
+63
+],
+[
+"47242",
+"HB",
+24
+],
+[
+"28215",
+"FR",
+132
+],
+[
+"50791",
+"B",
+37
+],
+[
+"20817",
+"FR",
+256
+],
+[
+"33720",
+"2R",
+72
+],
+[
+"33761",
+"2R",
+86
+],
+[
+"28261",
+"L",
+67
+],
+[
+"26829",
+"HK",
+153
+],
+[
+"45008",
+"B",
+4
+],
+[
+"17155",
+"B",
+277
+],
+[
+"29971",
+"B",
+87
+]
+],
+[
+[
+"33751",
+"FB",
+75
+],
+[
+"35673",
+"W",
+25
+],
+[
+"38056",
+"C",
+33
+],
+[
+"29981",
+"C",
+127
+],
+[
+"31266",
+"W",
+83
+],
+[
+"37998",
+"FE",
+64
+],
+[
+"47242",
+"HB",
+25
+],
+[
+"33761",
+"FR",
+87
+],
+[
+"50791",
+"HK",
+38
+],
+[
+"20817",
+"FR",
+257
+],
+[
+"33720",
+"2R",
+73
+],
+[
+"19894",
+"2R",
+13
+],
+[
+"28261",
+"L",
+68
+],
+[
+"26829",
+"B",
+154
+],
+[
+"45008",
+"B",
+5
+],
+[
+"17155",
+"B",
+278
+],
+[
+"29971",
+"B",
+88
+]
+],
+[
+[
+"33751",
+"FB",
+76
+],
+[
+"35673",
+"W",
+26
+],
+[
+"30906",
+"C",
+63
+],
+[
+"29981",
+"C",
+128
+],
+[
+"31266",
+"W",
+84
+],
+[
+"37998",
+"FE",
+65
+],
+[
+"47242",
+"HB",
+26
+],
+[
+"17155",
+"FR",
+279
+],
+[
+"50791",
+"HK",
+39
+],
+[
+"20817",
+"FR",
+258
+],
+[
+"33720",
+"2R",
+74
+],
+[
+"19894",
+"2R",
+14
+],
+[
+"33761",
+"L",
+88
+],
+[
+"26829",
+"B",
+155
+],
+[
+"45008",
+"B",
+6
+],
+[
+"28215",
+"B",
+133
+],
+[
+"29971",
+"B",
+89
+]
+],
+[
+[
+"33751",
+"FB",
+77
+],
+[
+"35673",
+"W",
+27
+],
+[
+"30906",
+"C",
+64
+],
+[
+"29981",
+"C",
+129
+],
+[
+"31266",
+"W",
+85
+],
+[
+"37998",
+"FE",
+66
+],
+[
+"44988",
+"HB",
+0
+],
+[
+"17155",
+"FR",
+280
+],
+[
+"50791",
+"HK",
+40
+],
+[
+"20817",
+"FR",
+259
+],
+[
+"47243",
+"2R",
+16
+],
+[
+"19894",
+"2R",
+15
+],
+[
+"33761",
+"L",
+89
+],
+[
+"53459",
+"B",
+0
+],
+[
+"45008",
+"B",
+7
+],
+[
+"28261",
+"B",
+69
+],
+[
+"47298",
+"B",
+1
+]
+]
+],
+"NRL:canterbury-bankstown-bulldogs": [
+[
+[
+"28614",
+"FB",
+129
+],
+[
+"28663",
+"W",
+93
+],
+[
+"28814",
+"C",
+141
+],
+[
+"23919",
+"C",
+129
+],
+[
+"53483",
+"W",
+14
+],
+[
+"28813",
+"FE",
+157
+],
+[
+"47250",
+"HB",
+64
+],
+[
+"23418",
+"FR",
+154
+],
+[
+"34170",
+"HK",
+65
+],
+[
+"31627",
+"FR",
+94
+],
+[
+"21517",
+"2R",
+187
+],
+[
+"35595",
+"2R",
+75
+],
+[
+"26374",
+"L",
+120
+],
+[
+"20260",
+"B",
+232
+],
+[
+"35606",
+"B",
+48
+],
+[
+"26196",
+"B",
+132
+],
+[
+"26262",
+"B",
+85
+]
+],
+[
+[
+"28614",
+"FB",
+130
+],
+[
+"28663",
+"W",
+94
+],
+[
+"28814",
+"C",
+142
+],
+[
+"23919",
+"C",
+130
+],
+[
+"53483",
+"W",
+15
+],
+[
+"28813",
+"FE",
+158
+],
+[
+"47250",
+"HB",
+65
+],
+[
+"23418",
+"FR",
+155
+],
+[
+"34170",
+"HK",
+66
+],
+[
+"31627",
+"FR",
+95
+],
+[
+"21517",
+"2R",
+188
+],
+[
+"35595",
+"2R",
+76
+],
+[
+"26374",
+"L",
+121
+],
+[
+"20260",
+"B",
+233
+],
+[
+"28453",
+"B",
+120
+],
+[
+"35606",
+"B",
+49
+],
+[
+"28263",
+"B",
+77
+]
+],
+[
+[
+"28614",
+"FB",
+131
+],
+[
+"28663",
+"W",
+95
+],
+[
+"28814",
+"C",
+143
+],
+[
+"28263",
+"C",
+78
+],
+[
+"28813",
+"FE",
+159
+],
+[
+"47250",
+"HB",
+66
+],
+[
+"23418",
+"FR",
+156
+],
+[
+"34170",
+"HK",
+67
+],
+[
+"31627",
+"FR",
+96
+],
+[
+"21517",
+"2R",
+189
+],
+[
+"35595",
+"2R",
+77
+],
+[
+"26374",
+"L",
+122
+],
+[
+"20260",
+"B",
+234
+],
+[
+"35606",
+"B",
+50
+],
+[
+"49932",
+"B",
+3
+],
+[
+"26262",
+"B",
+86
+],
+[
+"38289",
+"W",
+6
+]
+],
+[
+[
+"28614",
+"FB",
+132
+],
+[
+"28663",
+"W",
+96
+],
+[
+"28814",
+"C",
+144
+],
+[
+"28263",
+"C",
+79
+],
+[
+"23919",
+"W",
+131
+],
+[
+"28813",
+"FE",
+160
+],
+[
+"47250",
+"HB",
+67
+],
+[
+"23418",
+"FR",
+157
+],
+[
+"34170",
+"HK",
+68
+],
+[
+"31627",
+"FR",
+97
+],
+[
+"21517",
+"2R",
+190
+],
+[
+"35595",
+"2R",
+78
+],
+[
+"26374",
+"L",
+123
+],
+[
+"26262",
+"B",
+87
+],
+[
+"49932",
+"B",
+4
+],
+[
+"35606",
+"B",
+51
+],
+[
+"53484",
+"B",
+0
+]
+],
+[
+[
+"28614",
+"FB",
+133
+],
+[
+"28663",
+"W",
+97
+],
+[
+"28814",
+"C",
+145
+],
+[
+"28263",
+"C",
+80
+],
+[
+"23919",
+"W",
+132
+],
+[
+"28813",
+"FE",
+161
+],
+[
+"47250",
+"HB",
+68
+],
+[
+"23418",
+"FR",
+158
+],
+[
+"34170",
+"HK",
+69
+],
+[
+"31627",
+"FR",
+98
+],
+[
+"21517",
+"2R",
+191
+],
+[
+"35595",
+"2R",
+79
+],
+[
+"26374",
+"L",
+124
+],
+[
+"26262",
+"B",
+88
+],
+[
+"49932",
+"B",
+5
+],
+[
+"35606",
+"B",
+52
+],
+[
+"28453",
+"B",
+121
+]
+]
+],
+"NRL:cronulla-sutherland-sharks": [
+[
+[
+"28451",
+"FB",
+155
+],
+[
+"24765",
+"W",
+143
+],
+[
+"26515",
+"C",
+43
+],
+[
+"28641",
+"C",
+57
+],
+[
+"28465",
+"W",
+148
+],
+[
+"35497",
+"FE",
+3
+],
+[
+"28817",
+"HB",
+145
+],
+[
+"22715",
+"FR",
+227
+],
+[
+"28206",
+"HK",
+181
+],
+[
+"33732",
+"FR",
+48
+],
+[
+"28205",
+"2R",
+175
+],
+[
+"29963",
+"2R",
+125
+],
+[
+"20170",
+"B",
+240
+],
+[
+"22775",
+"B",
+151
+],
+[
+"28832",
+"B",
+83
+],
+[
+"26516",
+"B",
+155
+],
+[
+"33219",
+"L",
+77
+]
+],
+[
+[
+"28451",
+"FB",
+156
+],
+[
+"24765",
+"W",
+144
+],
+[
+"26515",
+"C",
+44
+],
+[
+"28641",
+"C",
+58
+],
+[
+"28465",
+"W",
+149
+],
+[
+"35497",
+"FE",
+4
+],
+[
+"28817",
+"HB",
+146
+],
+[
+"22715",
+"FR",
+228
+],
+[
+"28206",
+"HK",
+182
+],
+[
+"33732",
+"FR",
+49
+],
+[
+"28205",
+"2R",
+176
+],
+[
+"29963",
+"2R",
+126
+],
+[
+"20170",
+"L",
+241
+],
+[
+"22775",
+"B",
+152
+],
+[
+"28832",
+"B",
+84
+],
+[
+"26516",
+"B",
+156
+],
+[
+"33219",
+"B",
+78
+]
+],
+[
+[
+"28451",
+"FB",
+157
+],
+[
+"24765",
+"W",
+145
+],
+[
+"36840",
+"C",
+1
+],
+[
+"38045",
+"C",
+0
+],
+[
+"28465",
+"W",
+150
+],
+[
+"53441",
+"FE",
+0
+],
+[
+"35497",
+"HB",
+5
+],
+[
+"22715",
+"FR",
+229
+],
+[
+"35545",
+"HK",
+18
+],
+[
+"28205",
+"2R",
+177
+],
+[
+"28832",
+"2R",
+85
+],
+[
+"20170",
+"L",
+242
+],
+[
+"22775",
+"B",
+153
+],
+[
+"29765",
+"FR",
+132
+],
+[
+"26516",
+"B",
+157
+],
+[
+"23912",
+"B",
+135
+]
+],
+[
+[
+"28451",
+"FB",
+158
+],
+[
+"24765",
+"W",
+146
+],
+[
+"36840",
+"C",
+2
+],
+[
+"28641",
+"C",
+59
+],
+[
+"28465",
+"W",
+151
+],
+[
+"29966",
+"FE",
+118
+],
+[
+"28817",
+"HB",
+147
+],
+[
+"22715",
+"FR",
+230
+],
+[
+"28206",
+"HK",
+183
+],
+[
+"33732",
+"FR",
+50
+],
+[
+"28205",
+"2R",
+178
+],
+[
+"29963",
+"2R",
+127
+],
+[
+"20170",
+"L",
+243
+],
+[
+"22775",
+"B",
+154
+],
+[
+"28832",
+"B",
+86
+],
+[
+"26516",
+"B",
+158
+],
+[
+"33219",
+"B",
+79
+]
+],
+[
+[
+"28451",
+"FB",
+159
+],
+[
+"24765",
+"W",
+147
+],
+[
+"28641",
+"C",
+60
+],
+[
+"28465",
+"W",
+152
+],
+[
+"29966",
+"FE",
+119
+],
+[
+"28817",
+"HB",
+148
+],
+[
+"22715",
+"FR",
+231
+],
+[
+"28206",
+"HK",
+184
+],
+[
+"33732",
+"FR",
+51
+],
+[
+"28205",
+"2R",
+179
+],
+[
+"29963",
+"2R",
+128
+],
+[
+"20170",
+"L",
+244
+],
+[
+"22775",
+"B",
+155
+],
+[
+"28832",
+"B",
+87
+],
+[
+"33219",
+"B",
+80
+],
+[
+"35497",
+"B",
+6
+],
+[
+"26515",
+"C",
+45
+]
+]
+],
+"NRL:dolphins": [
+[
+[
+"29833",
+"FB",
+123
+],
+[
+"23815",
+"W",
+181
+],
+[
+"37436",
+"C",
+51
+],
+[
+"28706",
+"C",
+138
+],
+[
+"31079",
+"W",
+99
+],
+[
+"21474",
+"FE",
+240
+],
+[
+"34197",
+"HB",
+85
+],
+[
+"28204",
+"FR",
+116
+],
+[
+"23993",
+"HK",
+164
+],
+[
+"29830",
+"FR",
+88
+],
+[
+"35310",
+"B",
+47
+],
+[
+"35431",
+"2R",
+77
+],
+[
+"22035",
+"L",
+20
+],
+[
+"26517",
+"B",
+108
+],
+[
+"20827",
+"B",
+171
+],
+[
+"21472",
+"B",
+241
+],
+[
+"59179",
+"2R",
+1
+]
+],
+[
+[
+"29833",
+"FB",
+124
+],
+[
+"23815",
+"W",
+182
+],
+[
+"37436",
+"C",
+52
+],
+[
+"28706",
+"C",
+139
+],
+[
+"31079",
+"W",
+100
+],
+[
+"21474",
+"FE",
+241
+],
+[
+"34197",
+"HB",
+86
+],
+[
+"28204",
+"FR",
+117
+],
+[
+"23993",
+"HK",
+165
+],
+[
+"29830",
+"FR",
+89
+],
+[
+"35310",
+"2R",
+48
+],
+[
+"35431",
+"2R",
+78
+],
+[
+"22035",
+"L",
+21
+],
+[
+"26517",
+"B",
+109
+],
+[
+"20827",
+"B",
+172
+],
+[
+"36819",
+"B",
+51
+]
+],
+[
+[
+"29833",
+"FB",
+125
+],
+[
+"23815",
+"W",
+183
+],
+[
+"37436",
+"C",
+53
+],
+[
+"28706",
+"C",
+140
+],
+[
+"53464",
+"W",
+14
+],
+[
+"34197",
+"HB",
+87
+],
+[
+"28204",
+"FR",
+118
+],
+[
+"23993",
+"HK",
+166
+],
+[
+"29830",
+"FR",
+90
+],
+[
+"35310",
+"2R",
+49
+],
+[
+"22035",
+"L",
+22
+],
+[
+"36819",
+"B",
+52
+],
+[
+"26517",
+"B",
+110
+],
+[
+"20827",
+"B",
+173
+],
+[
+"59179",
+"2R",
+2
+],
+[
+"29766",
+"FE",
+134
+],
+[
+"29905",
+"B",
+106
+]
+],
+[
+[
+"29833",
+"FB",
+126
+],
+[
+"23815",
+"W",
+184
+],
+[
+"37436",
+"C",
+54
+],
+[
+"28706",
+"C",
+141
+],
+[
+"31079",
+"W",
+101
+],
+[
+"21474",
+"FE",
+242
+],
+[
+"34197",
+"HB",
+88
+],
+[
+"28204",
+"FR",
+119
+],
+[
+"23993",
+"HK",
+167
+],
+[
+"29830",
+"FR",
+91
+],
+[
+"35310",
+"2R",
+50
+],
+[
+"35431",
+"2R",
+79
+],
+[
+"22035",
+"L",
+23
+],
+[
+"36819",
+"B",
+53
+],
+[
+"26517",
+"B",
+111
+],
+[
+"20827",
+"B",
+174
+],
+[
+"29905",
+"B",
+107
+]
+],
+[
+[
+"29833",
+"FB",
+127
+],
+[
+"23815",
+"W",
+185
+],
+[
+"37436",
+"C",
+55
+],
+[
+"28706",
+"C",
+142
+],
+[
+"31079",
+"W",
+102
+],
+[
+"21474",
+"FE",
+243
+],
+[
+"34197",
+"HB",
+89
+],
+[
+"28204",
+"FR",
+120
+],
+[
+"23993",
+"HK",
+168
+],
+[
+"29830",
+"FR",
+92
+],
+[
+"35310",
+"2R",
+51
+],
+[
+"35431",
+"2R",
+80
+],
+[
+"22035",
+"L",
+24
+],
+[
+"36819",
+"B",
+54
+],
+[
+"26517",
+"B",
+112
+],
+[
+"20827",
+"B",
+175
+],
+[
+"29905",
+"B",
+108
+]
+]
+],
+"NRL:gold-coast-titans": [
+[
+[
+"37321",
+"FB",
+47
+],
+[
+"30863",
+"W",
+27
+],
+[
+"33451",
+"C",
+75
+],
+[
+"26150",
+"HB",
+152
+],
+[
+"23750",
+"W",
+161
+],
+[
+"31082",
+"FE",
+95
+],
+[
+"25860",
+"FR",
+182
+],
+[
+"35413",
+"B",
+16
+],
+[
+"28704",
+"FR",
+127
+],
+[
+"29906",
+"2R",
+111
+],
+[
+"29825",
+"L",
+113
+],
+[
+"33449",
+"B",
+63
+],
+[
+"35327",
+"2R",
+18
+],
+[
+"28981",
+"B",
+78
+],
+[
+"53481",
+"B",
+19
+],
+[
+"28452",
+"HK",
+115
+],
+[
+"37323",
+"C",
+23
+]
+],
+[
+[
+"37321",
+"FB",
+48
+],
+[
+"33451",
+"C",
+76
+],
+[
+"26150",
+"C",
+153
+],
+[
+"23750",
+"W",
+162
+],
+[
+"31082",
+"FE",
+96
+],
+[
+"31372",
+"HB",
+69
+],
+[
+"25860",
+"FR",
+183
+],
+[
+"35413",
+"HK",
+17
+],
+[
+"28704",
+"FR",
+128
+],
+[
+"35327",
+"2R",
+19
+],
+[
+"29906",
+"2R",
+112
+],
+[
+"29825",
+"L",
+114
+],
+[
+"33449",
+"B",
+64
+],
+[
+"28981",
+"B",
+79
+],
+[
+"53481",
+"B",
+20
+],
+[
+"57319",
+"B",
+0
+],
+[
+"37323",
+"W",
+24
+]
+],
+[
+[
+"37321",
+"FB",
+49
+],
+[
+"37323",
+"W",
+25
+],
+[
+"33451",
+"C",
+77
+],
+[
+"26150",
+"C",
+154
+],
+[
+"23750",
+"W",
+163
+],
+[
+"31082",
+"FE",
+97
+],
+[
+"31372",
+"HB",
+70
+],
+[
+"25860",
+"B",
+184
+],
+[
+"35413",
+"HK",
+18
+],
+[
+"28704",
+"FR",
+129
+],
+[
+"29906",
+"2R",
+113
+],
+[
+"53481",
+"L",
+21
+],
+[
+"33449",
+"2R",
+65
+],
+[
+"28981",
+"FR",
+80
+],
+[
+"29825",
+"B",
+115
+],
+[
+"57319",
+"B",
+1
+],
+[
+"35654",
+"B",
+15
+]
+],
+[
+[
+"37321",
+"FB",
+50
+],
+[
+"37323",
+"C",
+26
+],
+[
+"26150",
+"C",
+155
+],
+[
+"23750",
+"W",
+164
+],
+[
+"31082",
+"FE",
+98
+],
+[
+"31372",
+"HB",
+71
+],
+[
+"28981",
+"FR",
+81
+],
+[
+"35413",
+"HK",
+19
+],
+[
+"28704",
+"FR",
+130
+],
+[
+"35327",
+"2R",
+20
+],
+[
+"33449",
+"2R",
+66
+],
+[
+"53481",
+"L",
+22
+],
+[
+"25860",
+"B",
+185
+],
+[
+"29825",
+"B",
+116
+],
+[
+"57319",
+"B",
+2
+],
+[
+"54531",
+"W",
+8
+],
+[
+"38634",
+"B",
+27
+]
+],
+[
+[
+"37321",
+"FB",
+51
+],
+[
+"54531",
+"W",
+9
+],
+[
+"26150",
+"C",
+156
+],
+[
+"23750",
+"W",
+165
+],
+[
+"31082",
+"FE",
+99
+],
+[
+"31372",
+"HB",
+72
+],
+[
+"25860",
+"FR",
+186
+],
+[
+"35654",
+"HK",
+16
+],
+[
+"28704",
+"FR",
+131
+],
+[
+"33449",
+"2R",
+67
+],
+[
+"29906",
+"C",
+114
+],
+[
+"29825",
+"L",
+117
+],
+[
+"28981",
+"B",
+82
+],
+[
+"53481",
+"B",
+23
+],
+[
+"28452",
+"B",
+116
+],
+[
+"35327",
+"2R",
+21
+],
+[
+"38634",
+"B",
+28
+]
+]
+],
+"NRL:manly-warringah-sea-eagles": [
+[
+[
+"47241",
+"FB",
+54
+],
+[
+"28736",
+"W",
+124
+],
+[
+"31625",
+"C",
+98
+],
+[
+"28210",
+"C",
+175
+],
+[
+"35337",
+"W",
+29
+],
+[
+"53363",
+"FE",
+8
+],
+[
+"23760",
+"HB",
+135
+],
+[
+"25749",
+"FR",
+142
+],
+[
+"28655",
+"HK",
+52
+],
+[
+"29969",
+"2R",
+125
+],
+[
+"28248",
+"2R",
+142
+],
+[
+"20586",
+"L",
+259
+],
+[
+"30740",
+"B",
+90
+],
+[
+"20581",
+"B",
+195
+],
+[
+"53887",
+"FR",
+10
+],
+[
+"30670",
+"B",
+59
+],
+[
+"44133",
+"B",
+11
+]
+],
+[
+[
+"37233",
+"FB",
+21
+],
+[
+"28736",
+"W",
+125
+],
+[
+"31625",
+"C",
+99
+],
+[
+"28210",
+"C",
+176
+],
+[
+"47241",
+"W",
+55
+],
+[
+"53363",
+"FE",
+9
+],
+[
+"23760",
+"HB",
+136
+],
+[
+"53887",
+"FR",
+11
+],
+[
+"28655",
+"HK",
+53
+],
+[
+"20581",
+"B",
+196
+],
+[
+"29969",
+"2R",
+126
+],
+[
+"28248",
+"2R",
+143
+],
+[
+"20586",
+"L",
+260
+],
+[
+"30740",
+"B",
+91
+],
+[
+"38235",
+"B",
+2
+],
+[
+"30670",
+"FR",
+60
+]
+],
+[
+[
+"21487",
+"FB",
+181
+],
+[
+"28736",
+"W",
+126
+],
+[
+"31625",
+"C",
+100
+],
+[
+"28210",
+"C",
+177
+],
+[
+"47241",
+"W",
+56
+],
+[
+"37233",
+"FE",
+22
+],
+[
+"23760",
+"HB",
+137
+],
+[
+"53887",
+"FR",
+12
+],
+[
+"28655",
+"HK",
+54
+],
+[
+"20581",
+"FR",
+197
+],
+[
+"29969",
+"2R",
+127
+],
+[
+"30989",
+"2R",
+87
+],
+[
+"20586",
+"L",
+261
+],
+[
+"30740",
+"B",
+92
+],
+[
+"38235",
+"B",
+3
+],
+[
+"28248",
+"B",
+144
+],
+[
+"45449",
+"B",
+9
+],
+[
+"44133",
+"B",
+12
+]
+],
+[
+[
+"21487",
+"FB",
+182
+],
+[
+"28736",
+"W",
+127
+],
+[
+"44133",
+"C",
+13
+],
+[
+"28210",
+"C",
+178
+],
+[
+"47241",
+"W",
+57
+],
+[
+"37233",
+"FE",
+23
+],
+[
+"23760",
+"HB",
+138
+],
+[
+"53887",
+"FR",
+13
+],
+[
+"28655",
+"HK",
+55
+],
+[
+"20581",
+"FR",
+198
+],
+[
+"29969",
+"2R",
+128
+],
+[
+"30989",
+"2R",
+88
+],
+[
+"20586",
+"L",
+262
+],
+[
+"30740",
+"B",
+93
+],
+[
+"38235",
+"B",
+4
+],
+[
+"45449",
+"B",
+10
+],
+[
+"59180",
+"B",
+0
+]
+],
+[
+[
+"21487",
+"FB",
+183
+],
+[
+"28736",
+"W",
+128
+],
+[
+"44133",
+"C",
+14
+],
+[
+"28210",
+"C",
+179
+],
+[
+"47241",
+"W",
+58
+],
+[
+"37233",
+"FE",
+24
+],
+[
+"23760",
+"HB",
+139
+],
+[
+"53887",
+"FR",
+14
+],
+[
+"28655",
+"HK",
+56
+],
+[
+"20581",
+"FR",
+199
+],
+[
+"29969",
+"2R",
+129
+],
+[
+"30989",
+"2R",
+89
+],
+[
+"20586",
+"L",
+263
+],
+[
+"30740",
+"B",
+94
+],
+[
+"28248",
+"B",
+145
+],
+[
+"45449",
+"B",
+11
+]
+]
+],
+"NRL:melbourne-storm": [
+[
+[
+"35390",
+"FB",
+41
+],
+[
+"54090",
+"W",
+8
+],
+[
+"38622",
+"C",
+8
+],
+[
+"26266",
+"C",
+174
+],
+[
+"53362",
+"W",
+14
+],
+[
+"31628",
+"FE",
+95
+],
+[
+"29912",
+"FR",
+122
+],
+[
+"35499",
+"HK",
+19
+],
+[
+"22716",
+"FR",
+200
+],
+[
+"59536",
+"2R",
+19
+],
+[
+"33975",
+"2R",
+33
+],
+[
+"30673",
+"L",
+116
+],
+[
+"63025",
+"HB",
+0
+],
+[
+"31629",
+"B",
+81
+],
+[
+"47171",
+"B",
+1
+],
+[
+"52129",
+"B",
+0
+]
+],
+[
+[
+"35390",
+"FB",
+42
+],
+[
+"54090",
+"W",
+9
+],
+[
+"26266",
+"C",
+175
+],
+[
+"53362",
+"W",
+15
+],
+[
+"20831",
+"FE",
+251
+],
+[
+"63025",
+"HB",
+1
+],
+[
+"29912",
+"FR",
+123
+],
+[
+"31628",
+"HK",
+96
+],
+[
+"22716",
+"FR",
+201
+],
+[
+"59536",
+"B",
+20
+],
+[
+"33975",
+"2R",
+34
+],
+[
+"30673",
+"L",
+117
+],
+[
+"35499",
+"B",
+20
+],
+[
+"29962",
+"2R",
+90
+],
+[
+"31348",
+"B",
+79
+],
+[
+"47171",
+"B",
+2
+],
+[
+"30885",
+"C",
+45
+]
+],
+[
+[
+"35390",
+"FB",
+43
+],
+[
+"54090",
+"W",
+10
+],
+[
+"35232",
+"C",
+49
+],
+[
+"26266",
+"C",
+176
+],
+[
+"53362",
+"W",
+16
+],
+[
+"20831",
+"FE",
+252
+],
+[
+"29912",
+"FR",
+124
+],
+[
+"26157",
+"HK",
+138
+],
+[
+"22716",
+"FR",
+202
+],
+[
+"29962",
+"2R",
+91
+],
+[
+"33975",
+"2R",
+35
+],
+[
+"30673",
+"L",
+118
+],
+[
+"31628",
+"HB",
+97
+],
+[
+"31629",
+"B",
+82
+],
+[
+"47171",
+"B",
+3
+],
+[
+"59536",
+"B",
+21
+]
+],
+[
+[
+"35390",
+"FB",
+44
+],
+[
+"54090",
+"W",
+11
+],
+[
+"31628",
+"C",
+98
+],
+[
+"26266",
+"C",
+177
+],
+[
+"53362",
+"W",
+17
+],
+[
+"20831",
+"FE",
+253
+],
+[
+"20275",
+"HB",
+185
+],
+[
+"29912",
+"FR",
+125
+],
+[
+"26157",
+"HK",
+139
+],
+[
+"22716",
+"FR",
+203
+],
+[
+"29962",
+"2R",
+92
+],
+[
+"33975",
+"2R",
+36
+],
+[
+"30673",
+"L",
+119
+],
+[
+"31629",
+"B",
+83
+],
+[
+"59536",
+"B",
+22
+],
+[
+"47171",
+"B",
+4
+],
+[
+"28244",
+"B",
+51
+]
+],
+[
+[
+"35390",
+"FB",
+45
+],
+[
+"54090",
+"W",
+12
+],
+[
+"31628",
+"C",
+99
+],
+[
+"26266",
+"C",
+178
+],
+[
+"53362",
+"W",
+18
+],
+[
+"20831",
+"FE",
+254
+],
+[
+"20275",
+"HB",
+186
+],
+[
+"29912",
+"FR",
+126
+],
+[
+"26157",
+"HK",
+140
+],
+[
+"22716",
+"FR",
+204
+],
+[
+"29962",
+"2R",
+93
+],
+[
+"33975",
+"2R",
+37
+],
+[
+"30673",
+"L",
+120
+],
+[
+"35499",
+"B",
+21
+],
+[
+"59536",
+"B",
+23
+],
+[
+"31629",
+"B",
+84
+],
+[
+"47171",
+"B",
+5
+],
+[
+"53466",
+"B",
+2
+]
+]
+],
+"NRL:newcastle-knights": [
+[
+[
+"22966",
+"FB",
+160
+],
+[
+"53458",
+"W",
+29
+],
+[
+"16573",
+"C",
+294
+],
+[
+"28828",
+"C",
+118
+],
+[
+"31083",
+"W",
+109
+],
+[
+"47294",
+"FE",
+47
+],
+[
+"35539",
+"HB",
+66
+],
+[
+"21515",
+"FR",
+191
+],
+[
+"35162",
+"HK",
+26
+],
+[
+"33403",
+"FR",
+46
+],
+[
+"51552",
+"2R",
+35
+],
+[
+"51850",
+"2R",
+10
+],
+[
+"31084",
+"L",
+105
+],
+[
+"37241",
+"B",
+37
+],
+[
+"52088",
+"B",
+14
+],
+[
+"47163",
+"B",
+7
+],
+[
+"26513",
+"B",
+70
+]
+],
+[
+[
+"22966",
+"FB",
+161
+],
+[
+"28635",
+"W",
+115
+],
+[
+"16573",
+"C",
+295
+],
+[
+"28828",
+"C",
+119
+],
+[
+"31083",
+"W",
+110
+],
+[
+"47294",
+"FE",
+48
+],
+[
+"35539",
+"HB",
+67
+],
+[
+"17283",
+"FR",
+268
+],
+[
+"28705",
+"HK",
+129
+],
+[
+"52088",
+"FR",
+15
+],
+[
+"51552",
+"2R",
+36
+],
+[
+"51850",
+"2R",
+11
+],
+[
+"31084",
+"L",
+106
+],
+[
+"35162",
+"B",
+27
+],
+[
+"47163",
+"B",
+8
+],
+[
+"26513",
+"B",
+71
+],
+[
+"37241",
+"B",
+38
+]
+],
+[
+[
+"22966",
+"FB",
+162
+],
+[
+"28635",
+"W",
+116
+],
+[
+"16573",
+"C",
+296
+],
+[
+"28828",
+"C",
+120
+],
+[
+"31083",
+"W",
+111
+],
+[
+"47294",
+"FE",
+49
+],
+[
+"35539",
+"HB",
+68
+],
+[
+"17283",
+"FR",
+269
+],
+[
+"28705",
+"HK",
+130
+],
+[
+"52088",
+"FR",
+16
+],
+[
+"51552",
+"2R",
+37
+],
+[
+"51850",
+"2R",
+12
+],
+[
+"31084",
+"L",
+107
+],
+[
+"35162",
+"B",
+28
+],
+[
+"47163",
+"B",
+9
+],
+[
+"26513",
+"B",
+72
+],
+[
+"35529",
+"B",
+57
+]
+],
+[
+[
+"22966",
+"FB",
+163
+],
+[
+"28635",
+"W",
+117
+],
+[
+"16573",
+"C",
+297
+],
+[
+"28828",
+"C",
+121
+],
+[
+"31083",
+"W",
+112
+],
+[
+"47294",
+"FE",
+50
+],
+[
+"35539",
+"HB",
+69
+],
+[
+"17283",
+"FR",
+270
+],
+[
+"28705",
+"HK",
+131
+],
+[
+"52088",
+"FR",
+17
+],
+[
+"51552",
+"2R",
+38
+],
+[
+"51850",
+"2R",
+13
+],
+[
+"31084",
+"L",
+108
+],
+[
+"35162",
+"B",
+29
+],
+[
+"47163",
+"B",
+10
+],
+[
+"26513",
+"B",
+73
+],
+[
+"35529",
+"B",
+58
+]
+],
+[
+[
+"22966",
+"FB",
+164
+],
+[
+"28635",
+"W",
+118
+],
+[
+"16573",
+"C",
+298
+],
+[
+"28828",
+"C",
+122
+],
+[
+"31083",
+"W",
+113
+],
+[
+"47294",
+"FE",
+51
+],
+[
+"35539",
+"HB",
+70
+],
+[
+"17283",
+"FR",
+271
+],
+[
+"52088",
+"FR",
+18
+],
+[
+"51552",
+"2R",
+39
+],
+[
+"51850",
+"2R",
+14
+],
+[
+"31084",
+"L",
+109
+],
+[
+"35162",
+"B",
+30
+],
+[
+"47163",
+"B",
+11
+],
+[
+"26513",
+"B",
+74
+],
+[
+"35529",
+"B",
+59
+],
+[
+"37241",
+"HK",
+39
+]
+]
+],
+"NRL:north-queensland-cowboys": [
+[
+[
+"26828",
+"FB",
+164
+],
+[
+"23409",
+"W",
+95
+],
+[
+"35410",
+"C",
+38
+],
+[
+"33731",
+"C",
+31
+],
+[
+"28726",
+"W",
+123
+],
+[
+"26274",
+"FE",
+108
+],
+[
+"47254",
+"HB",
+52
+],
+[
+"31355",
+"FR",
+108
+],
+[
+"32691",
+"HK",
+40
+],
+[
+"15034",
+"FR",
+269
+],
+[
+"30905",
+"2R",
+77
+],
+[
+"29910",
+"2R",
+27
+],
+[
+"28619",
+"L",
+117
+],
+[
+"35538",
+"B",
+6
+],
+[
+"28209",
+"B",
+106
+],
+[
+"22019",
+"B",
+206
+],
+[
+"17077",
+"B",
+88
+]
+],
+[
+[
+"26828",
+"FB",
+165
+],
+[
+"23409",
+"W",
+96
+],
+[
+"35410",
+"C",
+39
+],
+[
+"33731",
+"C",
+32
+],
+[
+"28726",
+"W",
+124
+],
+[
+"26274",
+"FE",
+109
+],
+[
+"47254",
+"HB",
+53
+],
+[
+"31355",
+"FR",
+109
+],
+[
+"26162",
+"HK",
+193
+],
+[
+"15034",
+"FR",
+270
+],
+[
+"30905",
+"2R",
+78
+],
+[
+"29910",
+"2R",
+28
+],
+[
+"28619",
+"L",
+118
+],
+[
+"32691",
+"B",
+41
+],
+[
+"28209",
+"B",
+107
+],
+[
+"17077",
+"B",
+89
+],
+[
+"22019",
+"B",
+207
+]
+],
+[
+[
+"26828",
+"FB",
+166
+],
+[
+"23409",
+"W",
+97
+],
+[
+"47254",
+"C",
+54
+],
+[
+"33731",
+"C",
+33
+],
+[
+"35410",
+"W",
+40
+],
+[
+"26274",
+"FE",
+110
+],
+[
+"28479",
+"HB",
+137
+],
+[
+"31355",
+"FR",
+110
+],
+[
+"26162",
+"HK",
+194
+],
+[
+"15034",
+"FR",
+271
+],
+[
+"30905",
+"2R",
+79
+],
+[
+"31354",
+"2R",
+92
+],
+[
+"28619",
+"L",
+119
+],
+[
+"32691",
+"B",
+42
+],
+[
+"28209",
+"B",
+108
+],
+[
+"22019",
+"B",
+208
+],
+[
+"35538",
+"B",
+7
+]
+],
+[
+[
+"26828",
+"FB",
+167
+],
+[
+"23409",
+"W",
+98
+],
+[
+"47254",
+"C",
+55
+],
+[
+"33731",
+"C",
+34
+],
+[
+"33578",
+"W",
+19
+],
+[
+"26274",
+"FE",
+111
+],
+[
+"28479",
+"HB",
+138
+],
+[
+"22019",
+"FR",
+209
+],
+[
+"26162",
+"HK",
+195
+],
+[
+"15034",
+"FR",
+272
+],
+[
+"30905",
+"2R",
+80
+],
+[
+"17077",
+"2R",
+90
+],
+[
+"28619",
+"L",
+120
+],
+[
+"32691",
+"B",
+43
+],
+[
+"29904",
+"B",
+95
+],
+[
+"28209",
+"B",
+109
+],
+[
+"49043",
+"B",
+8
+]
+],
+[
+[
+"26828",
+"FB",
+168
+],
+[
+"23409",
+"W",
+99
+],
+[
+"47254",
+"C",
+56
+],
+[
+"33731",
+"C",
+35
+],
+[
+"35410",
+"W",
+41
+],
+[
+"26274",
+"FE",
+112
+],
+[
+"28479",
+"HB",
+139
+],
+[
+"31355",
+"FR",
+111
+],
+[
+"26162",
+"HK",
+196
+],
+[
+"15034",
+"FR",
+273
+],
+[
+"30905",
+"2R",
+81
+],
+[
+"31354",
+"B",
+93
+],
+[
+"28619",
+"L",
+121
+],
+[
+"32691",
+"B",
+44
+],
+[
+"17077",
+"2R",
+91
+],
+[
+"22019",
+"B",
+210
+],
+[
+"29904",
+"B",
+96
+]
+]
+],
+"NRL:parramatta-eels": [
+[
+[
+"35641",
+"FB",
+34
+],
+[
+"23406",
+"W",
+207
+],
+[
+"31339",
+"C",
+107
+],
+[
+"39739",
+"C",
+25
+],
+[
+"22717",
+"W",
+219
+],
+[
+"33452",
+"FE",
+21
+],
+[
+"20851",
+"HB",
+252
+],
+[
+"44830",
+"FR",
+24
+],
+[
+"39348",
+"B",
+50
+],
+[
+"34199",
+"FR",
+47
+],
+[
+"26153",
+"2R",
+164
+],
+[
+"34005",
+"2R",
+32
+],
+[
+"17216",
+"L",
+226
+],
+[
+"44709",
+"B",
+5
+],
+[
+"20880",
+"B",
+264
+],
+[
+"53461",
+"B",
+7
+],
+[
+"39254",
+"HK",
+31
+]
+],
+[
+[
+"53460",
+"FB",
+1
+],
+[
+"23406",
+"W",
+208
+],
+[
+"31339",
+"C",
+108
+],
+[
+"39739",
+"C",
+26
+],
+[
+"22717",
+"W",
+220
+],
+[
+"33452",
+"FE",
+22
+],
+[
+"20851",
+"HB",
+253
+],
+[
+"34199",
+"FR",
+48
+],
+[
+"39348",
+"HK",
+51
+],
+[
+"20880",
+"FR",
+265
+],
+[
+"26153",
+"2R",
+165
+],
+[
+"34005",
+"2R",
+33
+],
+[
+"20217",
+"B",
+255
+],
+[
+"44709",
+"L",
+6
+],
+[
+"53461",
+"B",
+8
+],
+[
+"31267",
+"B",
+75
+],
+[
+"33758",
+"B",
+62
+]
+],
+[
+[
+"53460",
+"C",
+2
+],
+[
+"23406",
+"W",
+209
+],
+[
+"31339",
+"C",
+109
+],
+[
+"22717",
+"W",
+221
+],
+[
+"33452",
+"FE",
+23
+],
+[
+"20851",
+"HB",
+254
+],
+[
+"34199",
+"FR",
+49
+],
+[
+"39348",
+"HK",
+52
+],
+[
+"20880",
+"FR",
+266
+],
+[
+"26153",
+"2R",
+166
+],
+[
+"34005",
+"2R",
+34
+],
+[
+"33758",
+"B",
+63
+],
+[
+"44709",
+"L",
+7
+],
+[
+"53461",
+"B",
+9
+],
+[
+"52078",
+"B",
+0
+],
+[
+"31267",
+"FB",
+76
+],
+[
+"31346",
+"B",
+88
+]
+],
+[
+[
+"53460",
+"FB",
+3
+],
+[
+"23406",
+"W",
+210
+],
+[
+"31339",
+"C",
+110
+],
+[
+"31267",
+"C",
+77
+],
+[
+"22717",
+"W",
+222
+],
+[
+"33452",
+"FE",
+24
+],
+[
+"20851",
+"HB",
+255
+],
+[
+"34199",
+"FR",
+50
+],
+[
+"39348",
+"HK",
+53
+],
+[
+"20880",
+"FR",
+267
+],
+[
+"26153",
+"2R",
+167
+],
+[
+"34005",
+"2R",
+35
+],
+[
+"44709",
+"L",
+8
+],
+[
+"33758",
+"B",
+64
+],
+[
+"56780",
+"B",
+0
+],
+[
+"53461",
+"B",
+10
+],
+[
+"20217",
+"B",
+256
+]
+],
+[
+[
+"23406",
+"W",
+211
+],
+[
+"31339",
+"C",
+111
+],
+[
+"39739",
+"C",
+27
+],
+[
+"22717",
+"W",
+223
+],
+[
+"33452",
+"FE",
+25
+],
+[
+"20851",
+"HB",
+256
+],
+[
+"34199",
+"FR",
+51
+],
+[
+"39348",
+"HK",
+54
+],
+[
+"20880",
+"FR",
+268
+],
+[
+"26153",
+"2R",
+168
+],
+[
+"34005",
+"2R",
+36
+],
+[
+"44709",
+"L",
+9
+],
+[
+"33758",
+"B",
+65
+],
+[
+"17216",
+"B",
+227
+],
+[
+"53461",
+"B",
+11
+],
+[
+"20217",
+"B",
+257
+],
+[
+"31267",
+"FB",
+78
+]
+]
+],
+"NRL:penrith-panthers": [
+[
+[
+"22807",
+"FB",
+189
+],
+[
+"34023",
+"W",
+53
+],
+[
+"31081",
+"C",
+112
+],
+[
+"48731",
+"C",
+45
+],
+[
+"28598",
+"W",
+152
+],
+[
+"22748",
+"FE",
+108
+],
+[
+"22776",
+"HB",
+212
+],
+[
+"22777",
+"FR",
+222
+],
+[
+"29977",
+"HK",
+71
+],
+[
+"34024",
+"FR",
+62
+],
+[
+"23403",
+"2R",
+198
+],
+[
+"28258",
+"2R",
+160
+],
+[
+"31080",
+"L",
+101
+],
+[
+"44819",
+"B",
+5
+],
+[
+"20893",
+"B",
+160
+],
+[
+"49067",
+"B",
+19
+],
+[
+"26267",
+"B",
+141
+]
+],
+[
+[
+"22807",
+"FB",
+190
+],
+[
+"34023",
+"W",
+54
+],
+[
+"31081",
+"C",
+113
+],
+[
+"48731",
+"C",
+46
+],
+[
+"28598",
+"W",
+153
+],
+[
+"34025",
+"FE",
+19
+],
+[
+"22776",
+"HB",
+213
+],
+[
+"22777",
+"FR",
+223
+],
+[
+"29977",
+"HK",
+72
+],
+[
+"34024",
+"FR",
+63
+],
+[
+"23403",
+"2R",
+199
+],
+[
+"28258",
+"2R",
+161
+],
+[
+"31080",
+"L",
+102
+],
+[
+"44819",
+"B",
+6
+],
+[
+"20893",
+"B",
+161
+],
+[
+"26267",
+"B",
+142
+],
+[
+"49067",
+"B",
+20
+]
+],
+[
+[
+"22807",
+"FB",
+191
+],
+[
+"34023",
+"W",
+55
+],
+[
+"26267",
+"C",
+143
+],
+[
+"48731",
+"C",
+47
+],
+[
+"28598",
+"W",
+154
+],
+[
+"34025",
+"FE",
+20
+],
+[
+"22776",
+"HB",
+214
+],
+[
+"22777",
+"FR",
+224
+],
+[
+"28602",
+"HK",
+135
+],
+[
+"34024",
+"FR",
+64
+],
+[
+"23403",
+"2R",
+200
+],
+[
+"28258",
+"2R",
+162
+],
+[
+"31080",
+"L",
+103
+],
+[
+"47437",
+"B",
+20
+],
+[
+"49067",
+"B",
+21
+],
+[
+"44819",
+"B",
+7
+],
+[
+"20713",
+"B",
+283
+]
+],
+[
+[
+"22807",
+"FB",
+192
+],
+[
+"34023",
+"W",
+56
+],
+[
+"48731",
+"C",
+48
+],
+[
+"28598",
+"W",
+155
+],
+[
+"34025",
+"FE",
+21
+],
+[
+"22776",
+"HB",
+215
+],
+[
+"22777",
+"FR",
+225
+],
+[
+"28602",
+"HK",
+136
+],
+[
+"31080",
+"L",
+104
+],
+[
+"23403",
+"2R",
+201
+],
+[
+"28258",
+"2R",
+163
+],
+[
+"20713",
+"B",
+284
+],
+[
+"20893",
+"B",
+162
+],
+[
+"34024",
+"FR",
+65
+],
+[
+"49067",
+"B",
+22
+],
+[
+"47245",
+"C",
+61
+],
+[
+"44819",
+"B",
+8
+]
+],
+[
+[
+"22807",
+"FB",
+193
+],
+[
+"34023",
+"W",
+57
+],
+[
+"47245",
+"C",
+62
+],
+[
+"48731",
+"C",
+49
+],
+[
+"28598",
+"W",
+156
+],
+[
+"34025",
+"FE",
+22
+],
+[
+"22776",
+"B",
+216
+],
+[
+"22777",
+"FR",
+226
+],
+[
+"28602",
+"HK",
+137
+],
+[
+"31080",
+"B",
+105
+],
+[
+"23403",
+"B",
+202
+],
+[
+"28258",
+"2R",
+164
+],
+[
+"20713",
+"L",
+285
+],
+[
+"22748",
+"HB",
+109
+],
+[
+"20893",
+"2R",
+163
+],
+[
+"34024",
+"FR",
+66
+],
+[
+"49067",
+"B",
+23
+],
+[
+"26267",
+"B",
+144
+]
+]
+],
+"NRL:south-sydney-rabbitohs": [
+[
+[
+"23900",
+"FB",
+105
+],
+[
+"20802",
+"W",
+260
+],
+[
+"33570",
+"C",
+69
+],
+[
+"19515",
+"C",
+265
+],
+[
+"23913",
+"W",
+156
+],
+[
+"22612",
+"FE",
+242
+],
+[
+"30076",
+"HB",
+59
+],
+[
+"24761",
+"FR",
+178
+],
+[
+"23735",
+"HK",
+165
+],
+[
+"29829",
+"FR",
+146
+],
+[
+"26200",
+"2R",
+146
+],
+[
+"22605",
+"2R",
+178
+],
+[
+"23476",
+"L",
+177
+],
+[
+"35288",
+"B",
+42
+],
+[
+"28834",
+"B",
+134
+],
+[
+"21476",
+"B",
+220
+],
+[
+"27280",
+"B",
+48
+]
+],
+[
+[
+"23900",
+"FB",
+106
+],
+[
+"20802",
+"W",
+261
+],
+[
+"33570",
+"C",
+70
+],
+[
+"19515",
+"C",
+266
+],
+[
+"23913",
+"W",
+157
+],
+[
+"22612",
+"FE",
+243
+],
+[
+"30076",
+"HB",
+60
+],
+[
+"24761",
+"FR",
+179
+],
+[
+"23735",
+"HK",
+166
+],
+[
+"29829",
+"FR",
+147
+],
+[
+"26200",
+"2R",
+147
+],
+[
+"21476",
+"2R",
+221
+],
+[
+"23476",
+"L",
+178
+],
+[
+"35288",
+"B",
+43
+],
+[
+"28834",
+"B",
+135
+],
+[
+"27280",
+"B",
+49
+]
+],
+[
+[
+"23900",
+"FB",
+107
+],
+[
+"20802",
+"W",
+262
+],
+[
+"33570",
+"C",
+71
+],
+[
+"19515",
+"C",
+267
+],
+[
+"23913",
+"W",
+158
+],
+[
+"22612",
+"FE",
+244
+],
+[
+"30076",
+"HB",
+61
+],
+[
+"24761",
+"FR",
+180
+],
+[
+"23735",
+"HK",
+167
+],
+[
+"29829",
+"FR",
+148
+],
+[
+"26200",
+"2R",
+148
+],
+[
+"21476",
+"2R",
+222
+],
+[
+"23476",
+"B",
+179
+],
+[
+"35288",
+"B",
+44
+],
+[
+"28834",
+"B",
+136
+],
+[
+"35633",
+"B",
+34
+],
+[
+"22609",
+"B",
+191
+],
+[
+"22749",
+"L",
+178
+]
+],
+[
+[
+"47247",
+"FB",
+46
+],
+[
+"20802",
+"W",
+263
+],
+[
+"22609",
+"C",
+192
+],
+[
+"19515",
+"C",
+268
+],
+[
+"23913",
+"W",
+159
+],
+[
+"22612",
+"B",
+245
+],
+[
+"30076",
+"HB",
+62
+],
+[
+"24761",
+"FR",
+181
+],
+[
+"23735",
+"HK",
+168
+],
+[
+"29829",
+"FR",
+149
+],
+[
+"26200",
+"2R",
+149
+],
+[
+"22605",
+"2R",
+179
+],
+[
+"23476",
+"L",
+180
+],
+[
+"35288",
+"B",
+45
+],
+[
+"28834",
+"B",
+137
+],
+[
+"35633",
+"B",
+35
+],
+[
+"21476",
+"B",
+223
+],
+[
+"22749",
+"FE",
+179
+]
+],
+[
+[
+"23900",
+"FB",
+108
+],
+[
+"20802",
+"W",
+264
+],
+[
+"22609",
+"C",
+193
+],
+[
+"19515",
+"C",
+269
+],
+[
+"23913",
+"W",
+160
+],
+[
+"22612",
+"FE",
+246
+],
+[
+"30076",
+"HB",
+63
+],
+[
+"24761",
+"FR",
+182
+],
+[
+"23735",
+"HK",
+169
+],
+[
+"29829",
+"FR",
+150
+],
+[
+"26200",
+"2R",
+150
+],
+[
+"33570",
+"2R",
+72
+],
+[
+"23476",
+"L",
+181
+],
+[
+"47247",
+"B",
+47
+],
+[
+"35288",
+"B",
+46
+],
+[
+"28834",
+"B",
+138
+],
+[
+"35633",
+"B",
+36
+]
+]
+],
+"NRL:st-george-illawarra-dragons": [
+[
+[
+"20585",
+"FB",
+250
+],
+[
+"35335",
+"B",
+17
+],
+[
+"23400",
+"C",
+167
+],
+[
+"20869",
+"C",
+236
+],
+[
+"31265",
+"W",
+92
+],
+[
+"39835",
+"FE",
+26
+],
+[
+"26529",
+"HB",
+139
+],
+[
+"44820",
+"FR",
+23
+],
+[
+"26518",
+"FR",
+124
+],
+[
+"38057",
+"2R",
+19
+],
+[
+"39834",
+"2R",
+38
+],
+[
+"37441",
+"L",
+27
+],
+[
+"22806",
+"HK",
+153
+],
+[
+"53505",
+"B",
+12
+],
+[
+"35691",
+"B",
+0
+],
+[
+"30867",
+"W",
+81
+]
+],
+[
+[
+"23400",
+"C",
+168
+],
+[
+"20869",
+"C",
+237
+],
+[
+"31265",
+"W",
+93
+],
+[
+"39835",
+"FE",
+27
+],
+[
+"26529",
+"HB",
+140
+],
+[
+"44820",
+"FR",
+24
+],
+[
+"20227",
+"B",
+257
+],
+[
+"26518",
+"FR",
+125
+],
+[
+"38057",
+"2R",
+20
+],
+[
+"39834",
+"2R",
+39
+],
+[
+"37441",
+"L",
+28
+],
+[
+"22806",
+"HK",
+154
+],
+[
+"35668",
+"B",
+57
+],
+[
+"53505",
+"B",
+13
+],
+[
+"35691",
+"B",
+1
+],
+[
+"31369",
+"W",
+54
+],
+[
+"30867",
+"FB",
+82
+]
+],
+[
+[
+"31369",
+"FB",
+55
+],
+[
+"30867",
+"W",
+83
+],
+[
+"23400",
+"C",
+169
+],
+[
+"20869",
+"C",
+238
+],
+[
+"31265",
+"W",
+94
+],
+[
+"39835",
+"FE",
+28
+],
+[
+"26529",
+"HB",
+141
+],
+[
+"44820",
+"FR",
+25
+],
+[
+"22806",
+"HK",
+155
+],
+[
+"38057",
+"2R",
+21
+],
+[
+"39834",
+"2R",
+40
+],
+[
+"37441",
+"L",
+29
+],
+[
+"20227",
+"B",
+258
+],
+[
+"35668",
+"FR",
+58
+],
+[
+"53505",
+"B",
+14
+],
+[
+"35691",
+"B",
+2
+],
+[
+"28099",
+"B",
+133
+]
+],
+[
+[
+"31369",
+"FB",
+56
+],
+[
+"30867",
+"W",
+84
+],
+[
+"23400",
+"C",
+170
+],
+[
+"20869",
+"C",
+239
+],
+[
+"31265",
+"W",
+95
+],
+[
+"39835",
+"FE",
+29
+],
+[
+"26529",
+"HB",
+142
+],
+[
+"44820",
+"FR",
+26
+],
+[
+"20227",
+"HK",
+259
+],
+[
+"35668",
+"FR",
+59
+],
+[
+"38057",
+"2R",
+22
+],
+[
+"39834",
+"2R",
+41
+],
+[
+"37441",
+"L",
+30
+],
+[
+"35462",
+"B",
+11
+],
+[
+"28099",
+"B",
+134
+],
+[
+"35691",
+"B",
+3
+],
+[
+"23761",
+"B",
+169
+]
+],
+[
+[
+"31369",
+"FB",
+57
+],
+[
+"30867",
+"W",
+85
+],
+[
+"23400",
+"C",
+171
+],
+[
+"20869",
+"C",
+240
+],
+[
+"31265",
+"W",
+96
+],
+[
+"39835",
+"FE",
+30
+],
+[
+"26529",
+"HB",
+143
+],
+[
+"35668",
+"FR",
+60
+],
+[
+"20227",
+"HK",
+260
+],
+[
+"23761",
+"FR",
+170
+],
+[
+"38057",
+"2R",
+23
+],
+[
+"39834",
+"2R",
+42
+],
+[
+"44820",
+"L",
+27
+],
+[
+"35462",
+"B",
+12
+],
+[
+"37441",
+"B",
+31
+],
+[
+"35691",
+"B",
+4
+],
+[
+"35335",
+"B",
+18
+]
+]
+],
+"NRL:sydney-roosters": [
+[
+[
+"29985",
+"FB",
+47
+],
+[
+"20005",
+"W",
+273
+],
+[
+"31337",
+"C",
+25
+],
+[
+"28822",
+"C",
+87
+],
+[
+"59557",
+"W",
+2
+],
+[
+"48352",
+"FE",
+1
+],
+[
+"53425",
+"HB",
+1
+],
+[
+"28815",
+"FR",
+139
+],
+[
+"44856",
+"HK",
+16
+],
+[
+"44804",
+"2R",
+40
+],
+[
+"30987",
+"2R",
+88
+],
+[
+"22720",
+"L",
+189
+],
+[
+"35704",
+"B",
+1
+],
+[
+"47347",
+"FR",
+7
+],
+[
+"49114",
+"B",
+2
+],
+[
+"53644",
+"B",
+0
+],
+[
+"49908",
+"B",
+0
+]
+],
+[
+[
+"19474",
+"FB",
+273
+],
+[
+"20005",
+"W",
+274
+],
+[
+"28830",
+"C",
+59
+],
+[
+"35718",
+"C",
+42
+],
+[
+"52106",
+"W",
+43
+],
+[
+"39025",
+"FE",
+40
+],
+[
+"16582",
+"HB",
+294
+],
+[
+"31353",
+"FR",
+80
+],
+[
+"25861",
+"HK",
+159
+],
+[
+"23732",
+"FR",
+146
+],
+[
+"44804",
+"B",
+41
+],
+[
+"34315",
+"2R",
+63
+],
+[
+"23898",
+"L",
+177
+],
+[
+"22720",
+"B",
+190
+],
+[
+"28815",
+"B",
+140
+],
+[
+"22847",
+"B",
+175
+],
+[
+"30987",
+"2R",
+89
+]
+],
+[
+[
+"19474",
+"FB",
+274
+],
+[
+"20005",
+"W",
+275
+],
+[
+"28830",
+"C",
+60
+],
+[
+"35718",
+"C",
+43
+],
+[
+"52106",
+"W",
+44
+],
+[
+"39025",
+"FE",
+41
+],
+[
+"16582",
+"HB",
+295
+],
+[
+"31353",
+"FR",
+81
+],
+[
+"25861",
+"HK",
+160
+],
+[
+"23732",
+"FR",
+147
+],
+[
+"44804",
+"2R",
+42
+],
+[
+"34315",
+"2R",
+64
+],
+[
+"23898",
+"L",
+178
+],
+[
+"22720",
+"B",
+191
+],
+[
+"28815",
+"B",
+141
+],
+[
+"22847",
+"B",
+176
+],
+[
+"22840",
+"B",
+211
+]
+],
+[
+[
+"19474",
+"FB",
+275
+],
+[
+"20005",
+"W",
+276
+],
+[
+"28830",
+"C",
+61
+],
+[
+"35718",
+"C",
+44
+],
+[
+"52106",
+"W",
+45
+],
+[
+"16582",
+"FE",
+296
+],
+[
+"30674",
+"HB",
+107
+],
+[
+"31353",
+"FR",
+82
+],
+[
+"25861",
+"HK",
+161
+],
+[
+"23732",
+"FR",
+148
+],
+[
+"44804",
+"2R",
+43
+],
+[
+"34315",
+"2R",
+65
+],
+[
+"23898",
+"L",
+179
+],
+[
+"22720",
+"B",
+192
+],
+[
+"22840",
+"B",
+212
+],
+[
+"22847",
+"B",
+177
+],
+[
+"39025",
+"B",
+42
+]
+],
+[
+[
+"19474",
+"FB",
+276
+],
+[
+"20005",
+"W",
+277
+],
+[
+"28830",
+"C",
+62
+],
+[
+"35718",
+"C",
+45
+],
+[
+"52106",
+"W",
+46
+],
+[
+"16582",
+"FE",
+297
+],
+[
+"30674",
+"HB",
+108
+],
+[
+"31353",
+"FR",
+83
+],
+[
+"25861",
+"HK",
+162
+],
+[
+"23732",
+"FR",
+149
+],
+[
+"44804",
+"2R",
+44
+],
+[
+"34315",
+"2R",
+66
+],
+[
+"23898",
+"L",
+180
+],
+[
+"22840",
+"B",
+213
+],
+[
+"22847",
+"B",
+178
+],
+[
+"28815",
+"B",
+142
+]
+]
+],
+"NRL:warriors": [
+[
+[
+"35163",
+"FB",
+42
+],
+[
+"20794",
+"W",
+248
+],
+[
+"37918",
+"C",
+47
+],
+[
+"35142",
+"W",
+68
+],
+[
+"47248",
+"FE",
+1
+],
+[
+"28262",
+"HB",
+113
+],
+[
+"22606",
+"FR",
+240
+],
+[
+"25627",
+"HK",
+171
+],
+[
+"21898",
+"FR",
+189
+],
+[
+"22808",
+"2R",
+190
+],
+[
+"37907",
+"2R",
+39
+],
+[
+"22763",
+"L",
+141
+],
+[
+"39655",
+"B",
+25
+],
+[
+"38188",
+"B",
+29
+],
+[
+"37238",
+"B",
+48
+],
+[
+"39738",
+"B",
+14
+],
+[
+"28725",
+"C",
+133
+]
+],
+[
+[
+"35163",
+"FB",
+43
+],
+[
+"47955",
+"W",
+17
+],
+[
+"37236",
+"C",
+33
+],
+[
+"37918",
+"C",
+48
+],
+[
+"35142",
+"W",
+69
+],
+[
+"22606",
+"FR",
+241
+],
+[
+"25627",
+"HK",
+172
+],
+[
+"21898",
+"FR",
+190
+],
+[
+"22808",
+"2R",
+191
+],
+[
+"37907",
+"2R",
+40
+],
+[
+"22763",
+"L",
+142
+],
+[
+"39655",
+"B",
+26
+],
+[
+"38188",
+"B",
+30
+],
+[
+"37238",
+"B",
+49
+],
+[
+"39738",
+"B",
+15
+],
+[
+"28725",
+"B",
+134
+],
+[
+"47248",
+"FE",
+2
+],
+[
+"53443",
+"HB",
+0
+]
+],
+[
+[
+"22069",
+"W",
+149
+],
+[
+"28725",
+"C",
+135
+],
+[
+"37236",
+"C",
+34
+],
+[
+"35142",
+"W",
+70
+],
+[
+"28262",
+"FE",
+114
+],
+[
+"22622",
+"HB",
+120
+],
+[
+"22606",
+"FR",
+242
+],
+[
+"39655",
+"HK",
+27
+],
+[
+"21898",
+"FR",
+191
+],
+[
+"39738",
+"2R",
+16
+],
+[
+"37907",
+"2R",
+41
+],
+[
+"22763",
+"L",
+143
+],
+[
+"44975",
+"B",
+2
+],
+[
+"38188",
+"B",
+31
+],
+[
+"37238",
+"B",
+50
+],
+[
+"30750",
+"B",
+2
+],
+[
+"35163",
+"FB",
+44
+]
+],
+[
+[
+"35163",
+"FB",
+45
+],
+[
+"22069",
+"W",
+150
+],
+[
+"37236",
+"C",
+35
+],
+[
+"35142",
+"W",
+71
+],
+[
+"28262",
+"FE",
+115
+],
+[
+"22622",
+"HB",
+121
+],
+[
+"22606",
+"FR",
+243
+],
+[
+"25627",
+"HK",
+173
+],
+[
+"21898",
+"FR",
+192
+],
+[
+"22808",
+"2R",
+192
+],
+[
+"37907",
+"2R",
+42
+],
+[
+"22763",
+"L",
+144
+],
+[
+"39655",
+"B",
+28
+],
+[
+"38188",
+"B",
+32
+],
+[
+"37238",
+"B",
+51
+],
+[
+"28816",
+"B",
+111
+],
+[
+"28725",
+"C",
+136
+]
+],
+[
+[
+"35163",
+"FB",
+46
+],
+[
+"22069",
+"W",
+151
+],
+[
+"37236",
+"C",
+36
+],
+[
+"35142",
+"B",
+72
+],
+[
+"28262",
+"FE",
+116
+],
+[
+"22622",
+"HB",
+122
+],
+[
+"22606",
+"FR",
+244
+],
+[
+"25627",
+"HK",
+174
+],
+[
+"21898",
+"FR",
+193
+],
+[
+"22808",
+"2R",
+193
+],
+[
+"37907",
+"2R",
+43
+],
+[
+"22763",
+"L",
+145
+],
+[
+"38188",
+"B",
+33
+],
+[
+"37238",
+"B",
+52
+],
+[
+"39738",
+"B",
+17
+],
+[
+"37918",
+"C",
+49
+],
+[
+"20794",
+"W",
+249
+]
+]
+],
+"NRL:wests-tigers": [
+[
+[
+"37248",
+"FB",
+73
+],
+[
+"32836",
+"W",
+39
+],
+[
+"55827",
+"C",
+14
+],
+[
+"28463",
+"C",
+67
+],
+[
+"33587",
+"W",
+95
+],
+[
+"24106",
+"FE",
+167
+],
+[
+"24102",
+"HB",
+127
+],
+[
+"33067",
+"FR",
+95
+],
+[
+"20150",
+"HK",
+249
+],
+[
+"33713",
+"B",
+96
+],
+[
+"37234",
+"2R",
+60
+],
+[
+"35651",
+"2R",
+54
+],
+[
+"23762",
+"L",
+179
+],
+[
+"35345",
+"B",
+6
+],
+[
+"29823",
+"FR",
+109
+],
+[
+"47161",
+"B",
+21
+]
+],
+[
+[
+"37248",
+"FB",
+74
+],
+[
+"32836",
+"W",
+40
+],
+[
+"53119",
+"C",
+0
+],
+[
+"28463",
+"C",
+68
+],
+[
+"33587",
+"W",
+96
+],
+[
+"24106",
+"FE",
+168
+],
+[
+"24102",
+"HB",
+128
+],
+[
+"33067",
+"FR",
+96
+],
+[
+"20150",
+"HK",
+250
+],
+[
+"33713",
+"FR",
+97
+],
+[
+"37234",
+"2R",
+61
+],
+[
+"47161",
+"2R",
+22
+],
+[
+"47249",
+"B",
+17
+],
+[
+"35651",
+"L",
+55
+],
+[
+"29823",
+"B",
+110
+],
+[
+"22795",
+"B",
+152
+],
+[
+"51956",
+"B",
+6
+]
+],
+[
+[
+"37248",
+"FB",
+75
+],
+[
+"32836",
+"W",
+41
+],
+[
+"53119",
+"C",
+1
+],
+[
+"28463",
+"C",
+69
+],
+[
+"35666",
+"W",
+33
+],
+[
+"24106",
+"FE",
+169
+],
+[
+"30902",
+"HB",
+44
+],
+[
+"33067",
+"B",
+97
+],
+[
+"20150",
+"HK",
+251
+],
+[
+"33713",
+"FR",
+98
+],
+[
+"37234",
+"2R",
+62
+],
+[
+"47161",
+"2R",
+23
+],
+[
+"23762",
+"L",
+180
+],
+[
+"35651",
+"B",
+56
+],
+[
+"29823",
+"FR",
+111
+],
+[
+"22795",
+"B",
+153
+]
+],
+[
+[
+"37248",
+"FB",
+76
+],
+[
+"32836",
+"W",
+42
+],
+[
+"53119",
+"C",
+2
+],
+[
+"28463",
+"C",
+70
+],
+[
+"35666",
+"W",
+34
+],
+[
+"24106",
+"FE",
+170
+],
+[
+"30902",
+"HB",
+45
+],
+[
+"33067",
+"FR",
+98
+],
+[
+"20150",
+"HK",
+252
+],
+[
+"33713",
+"FR",
+99
+],
+[
+"37234",
+"2R",
+63
+],
+[
+"47161",
+"2R",
+24
+],
+[
+"29823",
+"L",
+112
+],
+[
+"47249",
+"B",
+18
+],
+[
+"35651",
+"B",
+57
+],
+[
+"53495",
+"B",
+3
+],
+[
+"22795",
+"B",
+154
+]
+],
+[
+[
+"37248",
+"FB",
+77
+],
+[
+"32836",
+"W",
+43
+],
+[
+"53119",
+"C",
+3
+],
+[
+"28463",
+"C",
+71
+],
+[
+"35666",
+"W",
+35
+],
+[
+"24106",
+"FE",
+171
+],
+[
+"30902",
+"HB",
+46
+],
+[
+"33067",
+"FR",
+99
+],
+[
+"20150",
+"HK",
+253
+],
+[
+"33713",
+"FR",
+100
+],
+[
+"37234",
+"2R",
+64
+],
+[
+"35651",
+"2R",
+58
+],
+[
+"29823",
+"L",
+113
+],
+[
+"38051",
+"B",
+35
+],
+[
+"51737",
+"B",
+0
+],
+[
+"53495",
+"B",
+4
+],
+[
+"47249",
+"B",
+19
+]
+]
+]
+},
+"values_as_of": "2026-11-21",
+"window": 5,
+"jersey_pos": {
+"1": "FB",
+"2": "W",
+"3": "C",
+"4": "C",
+"5": "W",
+"6": "FE",
+"7": "HB",
+"8": "FR",
+"9": "HK",
+"10": "FR",
+"11": "2R",
+"12": "2R",
+"13": "L"
+}
+},
+"weather": {
+"variant": "weather_wet",
+"coef": [
+-3.6784145451174575
+],
+"names": [
+"wet"
+],
+"source": "improve_data weather_table (station observations)"
+},
+"market_shape": {
+"mode": "improved",
+"k_m": 0.9,
+"k_t": 1.05
+},
+"acceptance": {
+"better_families": [
+"H2H_SCORE_MODEL"
+],
+"worse_families": [],
+"accept": true,
+"improved_mode": "improved",
+"k_m": 0.9,
+"k_t": 1.05,
+"p_model_better": [
+"PMODEL_HC: score model at the closing handicap line",
+"PMODEL_LM: margin / handicap thresholds, pool ALL",
+"H2H_SCORE_MODEL: head to head (served as p when no price and no handicap line is given), pool ALL",
+"PMODEL_LM: margin / handicap thresholds, pool NRL",
+"H2H_SCORE_MODEL: head to head (served as p when no price and no handicap line is given), pool NRL",
+"PMODEL_LT: total thresholds, pool UK",
+"PMODEL_LM: margin / handicap thresholds, pool INTL",
+"H2H_SCORE_MODEL: head to head (served as p when no price and no handicap line is given), pool INTL",
+"PMODEL_LT: total thresholds, pool NSW_CUP"
+],
+"p_model_worse": []
+}
+}
