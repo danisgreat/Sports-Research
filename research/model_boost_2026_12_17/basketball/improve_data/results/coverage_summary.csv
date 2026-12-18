@@ -1,0 +1,48 @@
+table,slice,games_in_boost_table,before_close_spread,before_open_spread,fetched_games,added_close_spread,added_open_spread,added_close_total,added_open_total,note
+ncaa_lines,2021-22,5966.0,0.0,0.0,40,40.0,0.0,40.0,0.0,ESPN core odds; 2021-22/2022-23 hold each book's last pre-tip line only (no opener)
+ncaa_lines,2022-23,6222.0,0.0,0.0,40,40.0,0.0,39.0,0.0,ESPN core odds; 2021-22/2022-23 hold each book's last pre-tip line only (no opener)
+ncaa_lines,2023-24,6243.0,0.0,0.0,0,0.0,0.0,0.0,0.0,ESPN core odds; 2021-22/2022-23 hold each book's last pre-tip line only (no opener)
+ncaa_lines,2024-25,6292.0,0.0,0.0,4526,3999.0,3999.0,3998.0,3998.0,ESPN core odds; 2021-22/2022-23 hold each book's last pre-tip line only (no opener)
+ncaa_lines,2025-26,6300.0,4766.0,4751.0,0,0.0,0.0,0.0,0.0,ESPN core odds; 2021-22/2022-23 hold each book's last pre-tip line only (no opener)
+nbl_lines,2025-26,179.0,0.0,0.0,13,13.0,0.0,13.0,0.0,"betexplorer, one book (BetMGM US) main handicap/total line, closing-type; 13 joined to boost game ids"
+nbl_lines,2026-27,107.0,0.0,0.0,92,92.0,0.0,92.0,0.0,"betexplorer, one book (BetMGM US) main handicap/total line, closing-type; 90 joined to boost game ids"
+bleague_results,Basketball/Japan B.LEAGUE B1 2016-17,0.0,,,555,,,,,"2016-09-22..2017-05-27; stages {'REG': 540, 'PO': 15}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2017-18,0.0,,,555,,,,,"2017-09-29..2018-05-26; stages {'REG': 540, 'PO': 15}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2018-19,0.0,,,555,,,,,"2018-10-04..2019-05-11; stages {'REG': 540, 'PO': 15}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2019-20,0.0,,,367,,,,,2019-10-03..2020-03-15; stages {'REG': 367}
+bleague_results,Basketball/Japan B.LEAGUE B1 2020-21,0.0,,,591,,,,,"2020-10-02..2021-06-01; stages {'REG': 574, 'PO': 17}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2021-22,0.0,,,619,,,,,"2021-09-30..2022-05-29; stages {'REG': 604, 'PO': 15}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2022-23,0.0,,,734,,,,,"2022-09-29..2023-05-28; stages {'REG': 718, 'PO': 16}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2023-24,0.0,,,739,,,,,"2023-10-05..2024-05-28; stages {'REG': 720, 'PO': 19}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2024-25,0.0,,,736,,,,,"2024-10-03..2025-05-27; stages {'REG': 719, 'PO': 17}"
+bleague_results,Basketball/Japan B.LEAGUE B1 2025-26,0.0,,,796,,,,,"2025-10-03..2026-05-26; stages {'REG': 780, 'PO': 16}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2016-17,0.0,,,547,,,,,"2016-09-24..2017-05-20; stages {'REG': 433, 'PO': 114}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2017-18,0.0,,,549,,,,,"2017-09-30..2018-05-20; stages {'REG': 432, 'PO': 117}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2018-19,0.0,,,549,,,,,"2018-09-28..2019-05-05; stages {'REG': 486, 'PO': 63}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2019-20,0.0,,,423,,,,,2019-09-20..2020-03-15; stages {'REG': 423}
+bleague_results,Basketball/Japan B.LEAGUE B2 2020-21,0.0,,,482,,,,,"2020-10-02..2021-05-24; stages {'REG': 392, 'PO': 90}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2021-22,0.0,,,378,,,,,"2021-10-01..2022-05-22; stages {'REG': 308, 'PO': 70}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2022-23,0.0,,,438,,,,,"2022-09-30..2023-05-21; stages {'REG': 364, 'PO': 74}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2023-24,0.0,,,438,,,,,"2023-10-05..2024-05-19; stages {'REG': 378, 'PO': 60}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2024-25,0.0,,,439,,,,,"2024-10-05..2025-05-19; stages {'REG': 378, 'PO': 61}"
+bleague_results,Basketball/Japan B.LEAGUE B2 2025-26,0.0,,,439,,,,,"2025-10-02..2026-05-17; stages {'REG': 357, 'PO': 82}"
+bleague_results,Basketball/Japan B.LEAGUE ONE 2026-27,0.0,,,317,,,,,2026-09-22..2026-12-15; stages {'REG': 317}
+bleague_results,Basketball/Japan B.LEAGUE PREMIER 2026-27,0.0,,,291,,,,,2026-09-22..2026-12-16; stages {'REG': 291}
+kbl_results,Basketball/KBL 2012-13,0.0,,,289,,,,,"2012-10-13..2013-04-17; stages {'REG': 270, 'PO': 15, 'FINAL': 4}"
+kbl_results,Basketball/KBL 2013-14,0.0,,,292,,,,,"2013-10-12..2014-04-10; stages {'REG': 270, 'PO': 16, 'FINAL': 6}"
+kbl_results,Basketball/KBL 2014-15,0.0,,,292,,,,,"2014-10-11..2015-04-04; stages {'REG': 270, 'PO': 18, 'FINAL': 4}"
+kbl_results,Basketball/KBL 2015-16,0.0,,,292,,,,,"2015-09-03..2016-03-29; stages {'REG': 270, 'PO': 14, 'FINAL': 6, 'CUP': 2}"
+kbl_results,Basketball/KBL 2016-17,0.0,,,293,,,,,"2016-10-02..2017-05-02; stages {'REG': 270, 'PO': 16, 'FINAL': 6, 'CUP': 1}"
+kbl_results,Basketball/KBL 2017-18,0.0,,,292,,,,,"2017-10-14..2018-04-18; stages {'REG': 270, 'PO': 16, 'FINAL': 6}"
+kbl_results,Basketball/KBL 2018-19,0.0,,,291,,,,,"2018-10-13..2019-04-21; stages {'REG': 270, 'PO': 16, 'FINAL': 5}"
+kbl_results,Basketball/KBL 2019-20,0.0,,,213,,,,,2019-10-05..2020-02-29; stages {'REG': 213}
+kbl_results,Basketball/KBL 2020-21,0.0,,,301,,,,,"2020-09-20..2021-05-09; stages {'REG': 270, 'PO': 15, 'CUP': 12, 'FINAL': 4}"
+kbl_results,Basketball/KBL 2021-22,0.0,,,300,,,,,"2021-09-11..2022-05-10; stages {'REG': 270, 'PO': 13, 'CUP': 12, 'FINAL': 5}"
+kbl_results,Basketball/KBL 2022-23,0.0,,,304,,,,,"2022-10-01..2023-05-07; stages {'REG': 270, 'PO': 15, 'CUP': 12, 'FINAL': 7}"
+kbl_results,Basketball/KBL 2023-24,0.0,,,303,,,,,"2023-10-08..2024-05-05; stages {'REG': 270, 'PO': 16, 'CUP': 12, 'FINAL': 5}"
+kbl_results,Basketball/KBL 2024-25,0.0,,,304,,,,,"2024-10-05..2025-05-17; stages {'REG': 270, 'PO': 15, 'CUP': 12, 'FINAL': 7}"
+kbl_results,Basketball/KBL 2025-26,0.0,,,288,,,,,"2025-10-03..2026-05-13; stages {'REG': 270, 'PO': 13, 'FINAL': 5}"
+kbl_results,Basketball/KBL 2026-27,0.0,,,102,,,,,2026-10-03..2026-12-17; stages {'REG': 102}
+ncaa_rest_travel,2003-2015,,,,74213,,,,,site geocoded 0.922; exact city 0.922; travel known both sides 0.884
+ncaa_rest_travel,2016-2026,,,,64956,,,,,site geocoded 1.000; exact city 0.999; travel known both sides 0.949
+nba_availability,2007-10-30..2026-12-15,,,,24876,,,,,report deltas present 1.000 (reports from Oct 2021); prediction-time path: features.nba_availability (cache from refresh_daily.py)

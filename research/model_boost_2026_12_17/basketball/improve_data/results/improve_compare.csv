@@ -1,0 +1,21 @@
+input,comp,family,period,games,baseline,baseline_value,with_input,diff,lo,hi,verdict
+NBA availability: edge table lag,NBA,margin MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,11.5952,11.5105,-0.0847,-0.166,-0.004,better
+NBA availability: edge table lag,NBA,total MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,14.6313,14.5806,-0.0507,-0.1324,0.0325,no clear change
+NBA availability: edge table report (full-season name match),NBA,margin MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,11.5952,11.4525,-0.1427,-0.2698,-0.0198,better
+NBA availability: edge table report (full-season name match),NBA,total MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,14.6314,14.5333,-0.0981,-0.2133,0.027,no clear change
+"NBA availability: features.py lag, replayed as at prediction time",NBA,margin MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,11.5952,11.5094,-0.0858,-0.1655,-0.0054,better
+"NBA availability: features.py lag, replayed as at prediction time",NBA,total MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,14.6313,14.5847,-0.0466,-0.1295,0.0378,no clear change
+"NBA availability: features.py cached report, replayed",NBA,margin MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,11.5952,11.4387,-0.1565,-0.2813,-0.0357,better
+"NBA availability: features.py cached report, replayed",NBA,total MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,14.6313,14.5383,-0.093,-0.2087,0.0288,no clear change
+"NBA availability: features.py request Out line, replayed",NBA,margin MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,11.5952,11.4387,-0.1565,-0.2813,-0.0357,better
+"NBA availability: features.py request Out line, replayed",NBA,total MAE,2026-01-01..2026-12-15,1205,boost GBM forecast,14.6313,14.5383,-0.093,-0.2087,0.0288,no clear change
+NCAA travel / time zone / altitude / distance from home (walk-forward ridge),NCAA,margin MAE,dev 2012-2022,63332,boost GBM forecast,9.02004,9.01829,-0.00174,-0.00457,0.00113,no clear change
+NCAA travel / time zone / altitude / distance from home (walk-forward ridge),NCAA,total MAE,dev 2012-2022,63332,boost GBM forecast,13.51511,13.5181,0.00299,-0.00014,0.006,no clear change
+NCAA travel / time zone / altitude / distance from home (walk-forward ridge),NCAA,margin MAE,test 2023-2026,24215,boost GBM forecast,9.36994,9.36463,-0.0053,-0.0095,-0.001,better
+NCAA travel / time zone / altitude / distance from home (walk-forward ridge),NCAA,total MAE,test 2023-2026,24215,boost GBM forecast,13.30355,13.30675,0.00319,0.00062,0.00565,worse
+league ratings from the new results table,Basketball/Japan B.LEAGUE,margin MAE,test 2023-01-01..2026-12-17,2991,league-only prior (running home edge and mean total),12.3281,10.35725,-1.97085,-2.20476,-1.73154,better
+league ratings from the new results table,Basketball/Japan B.LEAGUE,total MAE,test 2023-01-01..2026-12-17,2991,league-only prior (running home edge and mean total),14.0541,12.99933,-1.05477,-1.27901,-0.82809,better
+league ratings from the new results table,Basketball/Japan B.LEAGUE,winner log loss,test 2023-01-01..2026-12-17,2991,league-only prior (running home edge and mean total),0.69356,0.58586,-0.1077,-0.12122,-0.09367,better
+league ratings from the new results table,Basketball/KBL,margin MAE,test 2023-01-01..2026-12-17,1133,league-only prior (running home edge and mean total),10.34801,9.78407,-0.56394,-0.79954,-0.30464,better
+league ratings from the new results table,Basketball/KBL,total MAE,test 2023-01-01..2026-12-17,1133,league-only prior (running home edge and mean total),14.04808,13.23188,-0.8162,-1.13046,-0.50394,better
+league ratings from the new results table,Basketball/KBL,winner log loss,test 2023-01-01..2026-12-17,1133,league-only prior (running home edge and mean total),0.68987,0.6515,-0.03836,-0.05655,-0.01961,better

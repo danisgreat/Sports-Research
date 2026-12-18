@@ -1,0 +1,424 @@
+team,lat,lon,tz,alt,season
+John Jay College of Criminal Justice  Bloodhounds,44.88,-68.67,-5.0,200.0,2002
+Morris Brown Wolverines,25.775,-81.019,-5.0,200.0,2002
+Maine-Machias Clippers,44.88,-68.67,-5.0,200.0,2002
+Husson Braves,44.88,-68.67,-5.0,200.0,2002
+Maine-Fort Kent Bengals,44.88,-68.67,-5.0,200.0,2003
+Hillsdale Chargers,41.478,-81.679,-5.0,200.0,2004
+Colorado at Colorado Springs Mountain Lions,39.549,-119.85,-8.0,1373.0,2004
+BYU Hawaii Seasiders,21.646,-157.923,-10.0,200.0,2005
+Concordia University Irvine Eagles,37.846,-122.123,-8.0,200.0,2005
+Arkansas-Monticello Weevils,44.479,-88.087,-6.0,200.0,2005
+Bowie State Bulldogs,44.057,-123.119,-8.0,200.0,2005
+St. Pauls College Tigers,39.161,-75.522,-5.0,200.0,2007
+Alaska Nanooks,64.837,-147.652,-9.0,200.0,2007
+Rollins College Tars,29.191,-81.097,-5.0,200.0,2008
+Winston Salem Rams,36.103,-80.261,-5.0,200.0,2009
+Webber International Warriors,27.834,-81.528,-5.0,200.0,2010
+Birmingham-Southern Panthers,33.527,-86.797,-6.0,200.0,2010
+Northwood University Knights,32.584,-96.959,-6.0,200.0,2013
+Southwestern University (TX) Pirates,30.668,-97.699,-6.0,200.0,2013
+Grinnell Pioneers,41.735,-92.725,-6.0,200.0,2013
+Trinity University (TX) Tigers,29.463,-98.525,-6.0,200.0,2013
+Huston-Tillotson Rams,30.299,-97.754,-6.0,200.0,2013
+Morehouse College Tigers,33.763,-84.423,-5.0,200.0,2013
+LSU Alexandria Generals,31.293,-92.47,-6.0,200.0,2014
+Centenary Louisiana Gentlemen,32.467,-93.792,-6.0,200.0,2015
+Rowan University Profs,39.7,-75.11,-5.0,200.0,2015
+Mid-Atlantic Christian Mustangs,36.294,-76.238,-5.0,200.0,2015
+Ave Maria Gyrenes,26.323,-81.439,-5.0,200.0,2016
+Alaska Anchorage Seawolves,61.174,-149.284,-9.0,200.0,2017
+Southwest Mustang,32.729,-103.161,-7.0,200.0,2018
+Savannah State Tigers,32.018,-81.196,-5.0,200.0,2018
+Arizona Christian Firestorm,33.533,-112.19,-7.0,200.0,2020
+Westmont Warriors,34.404,-119.714,-8.0,200.0,2020
+Miami (OH) Redhawks,39.506,-84.744,-5.0,200.0,2021
+George Washington Colonials,38.9,-77.02,-5.0,200.0,2021
+UMass Minutemen,42.38,-72.52,-5.0,200.0,2021
+St. Thomas - Minnesota Tommies,44.949,-93.104,-6.0,200.0,2021
+Tarleton Texans,32.215,-98.22,-6.0,200.0,2021
+Albany Great Danes,42.666,-73.798,-5.0,200.0,2021
+UVI Uvi,18.34,-64.93,-4.0,200.0,2021
+Morehouse Maroon Tigers,33.763,-84.423,-5.0,200.0,2022
+St. Francis Brooklyn Terriers,40.68,-73.98,-5.0,200.0,2022
+Hartford Hawks,41.76,-72.74,-5.0,200.0,2022
+Immaculata Mighty Macs,40.031,-75.327,-5.0,200.0,2022
+Appalachian State Mountaineers,36.214,-81.665,-5.0,200.0,2023
+IUPUI Jaguars,39.777,-86.146,-5.0,200.0,2023
+Texas A&M-Commerce Lions,33.241,-95.899,-6.0,200.0,2023
+St. Francis (PA) Red Flash,40.5,-78.63,-5.0,200.0,2023
+Maryland-Eastern Shore Hawks,38.2,-75.69,-5.0,200.0,2023
+Saint Francis Red Flash,40.5,-78.63,-5.0,200.0,2024
+Aquinas Saints,42.961,-85.656,-5.0,200.0,2024
+Xavier (LA) Gold Nuggets,30.053,-89.935,-6.0,200.0,2024
+Saint Francis Red Wolves,40.5,-78.63,-5.0,200.0,2025
+Arkansas-Pine Bluff Golden Lions,34.212,-92.018,-6.0,200.0,2025
+Mississippi Valley State Delta Devils,33.49,-90.32,-6.0,200.0,2025
+Jackson State Tigers,32.316,-90.213,-6.0,200.0,2025
+New Orleans Privateers,30.053,-89.935,-6.0,200.0,2025
+St. Thomas-Minnesota Tommies,44.949,-93.104,-6.0,200.0,2025
+Chaminade Silverswords,20.88,-156.68,-10.0,200.0,2025
+Wright State Raiders,39.785,-84.2,-5.0,200.0,2026
+Wofford Terriers,34.946,-81.926,-5.0,200.0,2026
+Wyoming Cowboys,41.306,-105.609,-7.0,2184.0,2026
+Winthrop Eagles,34.938,-81.019,-5.0,200.0,2026
+Georgia Bulldogs,33.95,-83.37,-5.0,200.0,2026
+La Salle Explorers,40.009,-75.133,-5.0,200.0,2026
+Sam Houston Bearkats,30.701,-95.555,-6.0,200.0,2026
+Davidson Wildcats,35.5,-80.85,-5.0,200.0,2026
+Utah Tech Trailblazers,37.077,-113.577,-7.0,860.0,2026
+UT Martin Skyhawks,36.338,-88.851,-6.0,200.0,2026
+North Texas Mean Green,33.217,-97.141,-6.0,200.0,2026
+North Dakota Fighting Hawks,47.92,-97.087,-6.0,200.0,2026
+Georgia Tech Yellow Jackets,33.763,-84.423,-5.0,200.0,2026
+USC Trojans,34.019,-118.411,-8.0,200.0,2026
+Georgia State Panthers,33.763,-84.423,-5.0,200.0,2026
+Georgia Southern Eagles,32.438,-81.776,-5.0,200.0,2026
+Utah State Aggies,41.74,-111.842,-7.0,1382.0,2026
+UTSA Roadrunners,29.463,-98.525,-6.0,200.0,2026
+Elon Phoenix,36.1,-79.51,-5.0,200.0,2026
+Mercyhurst Lakers,42.117,-80.074,-5.0,200.0,2026
+Merrimack Warriors,42.7,-71.13,-5.0,200.0,2026
+LSU New Orleans Privateers,30.053,-89.935,-6.0,200.0,2026
+Mercer Bears,32.84,-83.63,-5.0,200.0,2026
+Miami (OH) RedHawks,39.506,-84.744,-5.0,200.0,2026
+Monmouth Hawks,40.29,-74.02,-5.0,200.0,2026
+Bryant Bulldogs,41.92,-71.55,-5.0,200.0,2026
+LSU Tigers,30.44,-91.133,-6.0,200.0,2026
+Kennesaw State Owls,34.027,-84.617,-5.0,200.0,2026
+Kentucky Wildcats,38.041,-84.458,-5.0,200.0,2026
+San Diego State Aztecs,32.815,-117.136,-8.0,200.0,2026
+San Diego Toreros,32.815,-117.136,-8.0,200.0,2026
+Montana Grizzlies,46.874,-114.026,-7.0,978.0,2026
+Washington State Cougars,46.733,-117.168,-8.0,200.0,2026
+Fordham Rams,40.86,-73.88,-5.0,200.0,2026
+Loyola Chicago Ramblers,41.837,-87.685,-6.0,200.0,2026
+Pittsburgh Panthers,40.44,-79.976,-5.0,200.0,2026
+Cornell Big Red,42.444,-76.503,-5.0,200.0,2026
+Louisiana Tech Bulldogs,32.533,-92.635,-6.0,200.0,2026
+Stetson Hatters,29.023,-81.286,-5.0,200.0,2026
+Nevada Wolf Pack,39.549,-119.85,-8.0,1373.0,2026
+Tennessee Tech Golden Eagles,36.147,-85.513,-6.0,200.0,2026
+Illinois Fighting Illini,40.114,-88.275,-6.0,200.0,2026
+Penn State Nittany Lions,40.8,-77.86,-5.0,200.0,2026
+Pepperdine Waves,34.026,-118.76,-8.0,200.0,2026
+Middle Tennessee Blue Raiders,35.854,-86.421,-6.0,200.0,2026
+Tennessee State Tigers,36.172,-86.785,-6.0,200.0,2026
+Idaho Vandals,46.731,-116.999,-7.0,200.0,2026
+Cal State Northridge Matadors,34.24,-118.53,-8.0,200.0,2026
+Florida State Seminoles,30.454,-84.252,-5.0,200.0,2026
+Minnesota Golden Gophers,44.963,-93.268,-6.0,200.0,2026
+Misericordia Cougars,41.332,-75.973,-5.0,200.0,2026
+Fresno State Bulldogs,36.783,-119.793,-8.0,200.0,2026
+Maine Black Bears,44.88,-68.67,-5.0,200.0,2026
+Wagner Seahawks,40.58,-74.15,-5.0,200.0,2026
+California Baptist Lancers,33.938,-117.393,-8.0,200.0,2026
+Coppin State Eagles,39.3,-76.61,-5.0,200.0,2026
+Idaho State Bengals,42.873,-112.464,-7.0,1360.0,2026
+New Hampshire Wildcats,43.13,-70.93,-5.0,200.0,2026
+Texas A&M-Corpus Christi Islanders,27.754,-97.173,-6.0,200.0,2026
+Drake Bulldogs,41.573,-93.61,-6.0,200.0,2026
+Loyola Maryland Greyhounds,39.3,-76.61,-5.0,200.0,2026
+Villanova Wildcats,40.04,-75.34,-5.0,200.0,2026
+California Golden Bears,37.866,-122.299,-8.0,200.0,2026
+Pennsylvania Quakers,40.009,-75.133,-5.0,200.0,2026
+Pacific Tigers,37.977,-121.309,-8.0,200.0,2026
+Tennessee Volunteers,35.971,-83.949,-6.0,200.0,2026
+New Haven Chargers,41.272,-72.967,-5.0,200.0,2026
+Virginia Tech Hokies,37.23,-80.42,-5.0,200.0,2026
+IU Indianapolis Jaguars,39.777,-86.146,-5.0,200.0,2026
+Bellarmine Knights,38.165,-85.647,-5.0,200.0,2026
+Baylor Bears,31.558,-97.19,-6.0,200.0,2026
+Furman Paladins,34.837,-82.363,-5.0,200.0,2026
+Ball State Cardinals,40.199,-85.395,-5.0,200.0,2026
+Houston Christian Huskies,29.786,-95.389,-6.0,200.0,2026
+Howard Bison,38.9,-77.02,-5.0,200.0,2026
+Omaha Mavericks,41.263,-96.053,-6.0,200.0,2026
+Texas Southern Tigers,29.786,-95.389,-6.0,200.0,2026
+Texas State Bobcats,29.872,-97.936,-6.0,200.0,2026
+Virginia Cavaliers,38.038,-78.485,-5.0,200.0,2026
+Binghamton Bearcats,42.101,-75.909,-5.0,200.0,2026
+Prairie View A&M Panthers,30.09,-95.99,-6.0,200.0,2026
+Syracuse Orange,43.041,-76.144,-5.0,200.0,2026
+Illinois State Redbirds,40.52,-88.991,-6.0,200.0,2026
+Indiana State Sycamores,39.464,-87.376,-5.0,200.0,2026
+Indiana Hoosiers,39.164,-86.524,-5.0,200.0,2026
+Wake Forest Demon Deacons,36.103,-80.261,-5.0,200.0,2026
+Temple Owls,40.009,-75.133,-5.0,200.0,2026
+Tarleton State Texans,32.215,-98.22,-6.0,200.0,2026
+Bethune-Cookman Wildcats,29.191,-81.097,-5.0,200.0,2026
+Stony Brook Seawolves,40.908,-73.127,-5.0,200.0,2026
+TCU Horned Frogs,32.782,-97.349,-6.0,200.0,2026
+Detroit Mercy Titans,42.383,-83.102,-5.0,200.0,2026
+Belmont Bruins,36.172,-86.785,-6.0,200.0,2026
+Washington Huskies,47.619,-122.352,-8.0,200.0,2026
+Eastern Kentucky Colonels,37.729,-84.299,-5.0,200.0,2026
+Texas A&M Aggies,30.585,-96.296,-6.0,200.0,2026
+Alcorn State Braves,31.87,-91.05,-6.0,200.0,2026
+Charleston Southern Buccaneers,32.828,-79.973,-5.0,200.0,2026
+Towson Tigers,39.4,-76.61,-5.0,200.0,2026
+Oregon State Beavers,44.57,-123.278,-8.0,200.0,2026
+Campbell Fighting Camels,35.41,-78.74,-5.0,200.0,2026
+Texas Longhorns,30.299,-97.754,-6.0,200.0,2026
+Oral Roberts Golden Eagles,36.128,-95.902,-6.0,200.0,2026
+The Citadel Bulldogs,32.828,-79.973,-5.0,200.0,2026
+Toledo Rockets,41.664,-83.582,-5.0,200.0,2026
+Ole Miss Rebels,34.37,-89.52,-6.0,200.0,2026
+Manhattan Jaspers,40.89,-73.91,-5.0,200.0,2026
+Canisius Golden Griffins,42.892,-78.86,-5.0,200.0,2026
+Michigan Wolverines,42.276,-83.731,-5.0,200.0,2026
+Houston Cougars,29.786,-95.389,-6.0,200.0,2026
+Old Dominion Monarchs,36.923,-76.245,-5.0,200.0,2026
+Nebraska Cornhuskers,40.809,-96.678,-6.0,200.0,2026
+West Georgia Wolves,33.582,-85.084,-5.0,200.0,2026
+Iona Gaels,40.923,-73.779,-5.0,200.0,2026
+Cal State Fullerton Titans,33.886,-117.928,-8.0,200.0,2026
+Purdue Boilermakers,40.43,-86.91,-5.0,200.0,2026
+Florida International Panthers,25.775,-80.209,-5.0,200.0,2026
+Portland Pilots,45.537,-122.65,-8.0,200.0,2026
+Denver Pioneers,39.762,-104.881,-7.0,1609.0,2026
+Stonehill Skyhawks,42.03,-71.1,-5.0,200.0,2026
+Stephen F. Austin Lumberjacks,31.612,-94.652,-6.0,200.0,2026
+Milwaukee Panthers,43.063,-87.967,-6.0,200.0,2026
+Incarnate Word Cardinals,29.463,-98.525,-6.0,200.0,2026
+Chattanooga Mocs,35.066,-85.248,-6.0,200.0,2026
+Mississippi State Bulldogs,33.45,-88.82,-6.0,200.0,2026
+Chicago Maroons,41.837,-87.685,-6.0,200.0,2026
+Navy Midshipmen,38.98,-76.49,-5.0,200.0,2026
+Florida Atlantic Owls,26.373,-80.104,-5.0,200.0,2026
+Weber State Wildcats,41.228,-111.968,-7.0,1310.0,2026
+West Florida Argonauts,30.441,-87.191,-5.0,200.0,2026
+Florida Gators,29.68,-82.347,-5.0,200.0,2026
+Portland State Vikings,45.537,-122.65,-8.0,200.0,2026
+St. John's Red Storm,40.75,-73.85,-5.0,200.0,2026
+Alabama State Hornets,32.349,-86.267,-6.0,200.0,2026
+Delaware State Hornets,39.161,-75.522,-5.0,200.0,2026
+Southern Utah Thunderbirds,37.684,-113.095,-7.0,1780.0,2026
+Southern Jaguars,30.44,-91.133,-6.0,200.0,2026
+Stanford Cardinal,37.427,-122.168,-8.0,200.0,2026
+Louisville Cardinals,38.165,-85.647,-5.0,200.0,2026
+Louisiana Ragin' Cajuns,30.206,-92.028,-6.0,200.0,2026
+Eastern Michigan Eagles,42.244,-83.621,-5.0,200.0,2026
+St. Thomas Tommies,44.949,-93.104,-6.0,200.0,2026
+Presbyterian Blue Hose,34.474,-81.861,-5.0,200.0,2026
+Boise State Broncos,43.62,-116.2,-7.0,824.0,2026
+NJIT Highlanders,40.724,-74.173,-5.0,200.0,2026
+Texas Tech Red Raiders,33.562,-101.889,-6.0,992.0,2026
+New Mexico Lobos,35.105,-106.647,-7.0,1619.0,2026
+Charlotte 49ers,35.209,-80.831,-5.0,200.0,2026
+Vermont Catamounts,44.48,-73.21,-5.0,200.0,2026
+Loyola Marymount Lions,34.019,-118.411,-8.0,200.0,2026
+Columbia Lions,40.663,-73.939,-5.0,200.0,2026
+Oregon Ducks,44.057,-123.119,-8.0,200.0,2026
+Auburn Tigers,32.608,-85.495,-6.0,200.0,2026
+UC Davis Aggies,38.556,-121.738,-8.0,200.0,2026
+UAB Blazers,33.527,-86.797,-6.0,200.0,2026
+Tulane Green Wave,30.053,-89.935,-6.0,200.0,2026
+George Mason Patriots,38.853,-77.299,-5.0,200.0,2026
+Holy Cross Crusaders,42.27,-71.8,-5.0,200.0,2026
+Troy Trojans,31.802,-85.967,-6.0,200.0,2026
+Oklahoma State Cowboys,36.131,-97.074,-6.0,200.0,2026
+Niagara Purple Eagles,43.093,-79.015,-5.0,200.0,2026
+Missouri State Bears,37.194,-93.293,-6.0,200.0,2026
+NC State Wolfpack,35.832,-78.641,-5.0,200.0,2026
+Iowa Hawkeyes,41.656,-91.531,-6.0,200.0,2026
+Southern Illinois Salukis,37.722,-89.224,-6.0,200.0,2026
+Cal State Bakersfield Roadrunners,35.353,-119.038,-8.0,200.0,2026
+Long Island University Sharks,40.68,-73.98,-5.0,200.0,2026
+Queens University Royals,35.209,-80.831,-5.0,200.0,2026
+West Virginia Mountaineers,39.637,-79.947,-5.0,200.0,2026
+St. Bonaventure Bonnies,42.08,-78.47,-5.0,200.0,2026
+Princeton Tigers,40.358,-74.667,-5.0,200.0,2026
+Southern Miss Golden Eagles,31.307,-89.317,-6.0,200.0,2026
+Longwood Lancers,37.296,-78.4,-5.0,200.0,2026
+Florida Gulf Coast Eagles,26.62,-81.83,-5.0,200.0,2026
+Creighton Bluejays,41.263,-96.053,-6.0,200.0,2026
+Long Beach State Beach,33.781,-118.168,-8.0,200.0,2026
+Purdue Fort Wayne Mastodons,41.089,-85.144,-5.0,200.0,2026
+Marist Red Foxes,41.695,-73.92,-5.0,200.0,2026
+Coastal Carolina Chanticleers,33.842,-79.046,-5.0,200.0,2026
+New Mexico State Aggies,32.326,-106.79,-7.0,1191.0,2026
+Vanderbilt Commodores,36.172,-86.785,-6.0,200.0,2026
+Eastern Illinois Panthers,39.484,-88.178,-6.0,200.0,2026
+Drexel Dragons,40.009,-75.133,-5.0,200.0,2026
+BYU Cougars,40.245,-111.645,-7.0,1387.0,2026
+High Point Panthers,35.991,-79.993,-5.0,200.0,2026
+Colorado State Rams,40.548,-105.065,-7.0,1525.0,2026
+UAlbany Great Danes,42.666,-73.798,-5.0,200.0,2026
+UC Irvine Anteaters,33.678,-117.771,-8.0,200.0,2026
+VCU Rams,37.531,-77.476,-5.0,200.0,2026
+Austin Peay Governors,36.566,-87.345,-6.0,200.0,2026
+Hofstra Pride,40.71,-73.6,-5.0,200.0,2026
+Tulsa Golden Hurricane,36.128,-95.902,-6.0,200.0,2026
+Marquette Golden Eagles,43.063,-87.967,-6.0,200.0,2026
+Oklahoma Sooners,35.241,-97.345,-6.0,200.0,2026
+Nicholls Colonels,29.795,-90.815,-6.0,200.0,2026
+Valparaiso Beacons,41.48,-87.052,-5.0,200.0,2026
+App State Mountaineers,36.214,-81.665,-5.0,200.0,2026
+American University Eagles,38.9,-77.02,-5.0,200.0,2026
+Duke Blue Devils,35.978,-78.899,-5.0,200.0,2026
+Hawai'i Rainbow Warriors,21.3,-157.84,-10.0,200.0,2026
+Ohio State Buckeyes,39.984,-82.985,-5.0,200.0,2026
+North Alabama Lions,34.83,-87.666,-6.0,200.0,2026
+Marshall Thundering Herd,38.411,-82.435,-5.0,200.0,2026
+Maryland Eastern Shore Hawks,38.2,-75.69,-5.0,200.0,2026
+Massachusetts Minutemen,42.38,-72.52,-5.0,200.0,2026
+UC Santa Barbara Gauchos,34.404,-119.714,-8.0,200.0,2026
+Norfolk State Spartans,36.923,-76.245,-5.0,200.0,2026
+Richmond Spiders,37.531,-77.476,-5.0,200.0,2026
+Little Rock Trojans,34.725,-92.359,-6.0,200.0,2026
+Rice Owls,29.786,-95.389,-6.0,200.0,2026
+South Dakota State Jackrabbits,44.303,-96.787,-6.0,200.0,2026
+South Carolina State Bulldogs,33.494,-80.867,-5.0,200.0,2026
+Delaware Blue Hens,39.678,-75.757,-5.0,200.0,2026
+Cleveland State Vikings,41.478,-81.679,-5.0,200.0,2026
+Western Carolina Catamounts,35.31,-83.18,-5.0,200.0,2026
+Boston University Terriers,42.339,-71.018,-5.0,200.0,2026
+Providence Friars,41.823,-71.419,-5.0,200.0,2026
+Quinnipiac Bobcats,41.42,-72.9,-5.0,200.0,2026
+Boston College Eagles,42.33,-71.17,-5.0,200.0,2026
+Iowa State Cyclones,42.026,-93.621,-6.0,200.0,2026
+Rhode Island Rams,41.48,-71.53,-5.0,200.0,2026
+Southern Indiana Screaming Eagles,37.988,-87.535,-5.0,200.0,2026
+Jacksonville Dolphins,30.337,-81.662,-5.0,200.0,2026
+Rutgers Scarlet Knights,40.52,-74.46,-5.0,200.0,2026
+Alabama Crimson Tide,33.234,-87.528,-6.0,200.0,2026
+Florida A&M Rattlers,30.454,-84.252,-5.0,200.0,2026
+South Florida Bulls,27.966,-82.478,-5.0,200.0,2026
+Bradley Braves,40.752,-89.617,-6.0,200.0,2026
+Kansas Jayhawks,38.96,-95.263,-6.0,200.0,2026
+Dartmouth Big Green,43.7,-72.29,-5.0,200.0,2026
+Rider Broncs,40.3,-74.73,-5.0,200.0,2026
+Western Illinois Leathernecks,40.47,-90.683,-6.0,200.0,2026
+Bowling Green Falcons,41.378,-83.65,-5.0,200.0,2026
+Southeast Missouri State Redhawks,37.309,-89.558,-6.0,200.0,2026
+Jacksonville State Gamecocks,33.81,-85.755,-6.0,200.0,2026
+Radford Highlanders,37.12,-80.559,-5.0,200.0,2026
+South Dakota Coyotes,42.781,-96.925,-6.0,200.0,2026
+Chicago State Cougars,41.837,-87.685,-6.0,200.0,2026
+Western Kentucky Hilltoppers,36.976,-86.436,-5.0,200.0,2026
+Harvard Crimson,42.376,-71.119,-5.0,200.0,2026
+Central Arkansas Bears,35.074,-92.467,-6.0,200.0,2026
+Miami Hurricanes,25.683,-80.262,-5.0,200.0,2026
+Gardner-Webb Runnin' Bulldogs,35.25,-81.67,-5.0,200.0,2026
+Oakland Golden Grizzlies,42.687,-83.12,-5.0,200.0,2026
+Colorado Buffaloes,40.024,-105.251,-7.0,1655.0,2026
+VMI Keydets,37.782,-79.444,-5.0,200.0,2026
+Ohio Bobcats,39.326,-82.1,-5.0,200.0,2026
+UC San Diego Tritons,32.815,-117.136,-8.0,200.0,2026
+UC Riverside Highlanders,33.938,-117.393,-8.0,200.0,2026
+Michigan State Spartans,42.749,-84.482,-5.0,200.0,2026
+Green Bay Phoenix,44.522,-87.987,-6.0,200.0,2026
+UIC Flames,41.837,-87.685,-6.0,200.0,2026
+Army Black Knights,41.39,-73.96,-5.0,200.0,2026
+UCLA Bruins,34.019,-118.411,-8.0,200.0,2026
+Utah Utes,40.777,-111.931,-7.0,1288.0,2026
+Utah Valley Wolverines,40.298,-111.699,-7.0,1440.0,2026
+Arizona State Sun Devils,33.388,-111.932,-7.0,200.0,2026
+Le Moyne Dolphins,43.041,-76.144,-5.0,200.0,2026
+Seton Hall Pirates,40.724,-74.173,-5.0,200.0,2026
+Kansas State Wildcats,39.188,-96.606,-6.0,200.0,2026
+SE Louisiana Lions,30.506,-90.456,-6.0,200.0,2026
+Liberty Flames,37.399,-79.195,-5.0,200.0,2026
+South Carolina Gamecocks,34.041,-80.906,-5.0,200.0,2026
+Seattle U Redhawks,47.619,-122.352,-8.0,200.0,2026
+San José State Spartans,37.296,-121.815,-8.0,200.0,2026
+Santa Clara Broncos,37.365,-121.968,-8.0,200.0,2026
+Missouri Tigers,38.947,-92.326,-6.0,200.0,2026
+Butler Bulldogs,39.777,-86.146,-5.0,200.0,2026
+Kansas City Roos,39.122,-94.555,-6.0,200.0,2026
+South Carolina Upstate Spartans,34.946,-81.926,-5.0,200.0,2026
+South Alabama Jaguars,30.668,-88.1,-6.0,200.0,2026
+Cal Poly Mustangs,35.266,-120.668,-8.0,200.0,2026
+James Madison Dukes,38.436,-78.873,-5.0,200.0,2026
+Lipscomb Bisons,36.172,-86.785,-6.0,200.0,2026
+Notre Dame Fighting Irish,41.677,-86.269,-5.0,200.0,2026
+George Washington Revolutionaries,38.9,-77.02,-5.0,200.0,2026
+Northwestern Wildcats,42.046,-87.694,-6.0,200.0,2026
+Central Connecticut Blue Devils,41.66,-72.78,-5.0,200.0,2026
+UCF Knights,28.409,-81.255,-5.0,200.0,2026
+UConn Huskies,41.81,-72.25,-5.0,200.0,2026
+Hampton Pirates,37.048,-76.297,-5.0,200.0,2026
+Grand Canyon Lopes,33.572,-112.09,-7.0,200.0,2026
+North Carolina Central Eagles,35.978,-78.899,-5.0,200.0,2026
+Memphis Tigers,35.109,-89.967,-6.0,200.0,2026
+UNC Asheville Bulldogs,35.571,-82.553,-5.0,200.0,2026
+UMass Lowell River Hawks,42.64,-71.32,-5.0,200.0,2026
+UMBC Retrievers,39.3,-76.61,-5.0,200.0,2026
+Northern Iowa Panthers,42.519,-92.454,-6.0,200.0,2026
+Northern Colorado Bears,40.414,-104.771,-7.0,1430.0,2026
+Arkansas State Red Wolves,35.82,-90.679,-6.0,200.0,2026
+William & Mary Tribe,37.269,-76.708,-5.0,200.0,2026
+Montana State Bobcats,45.683,-111.054,-7.0,1461.0,2026
+Mount St. Mary's Mountaineers,39.7,-77.33,-5.0,200.0,2026
+Fairfield Stags,41.16,-73.26,-5.0,200.0,2026
+Lafayette Leopards,40.686,-75.219,-5.0,200.0,2026
+Sacramento State Hornets,38.568,-121.468,-8.0,200.0,2026
+San Francisco Dons,37.727,-123.032,-8.0,200.0,2026
+SIU Edwardsville Cougars,38.791,-89.989,-6.0,200.0,2026
+Siena Saints,42.666,-73.798,-5.0,200.0,2026
+Robert Morris Colonials,40.52,-80.22,-5.0,200.0,2026
+Wichita State Shockers,37.691,-97.346,-6.0,200.0,2026
+Fairleigh Dickinson Knights,40.889,-74.046,-5.0,200.0,2026
+Murray State Racers,36.614,-88.322,-5.0,200.0,2026
+Western Michigan Broncos,42.275,-85.589,-5.0,200.0,2026
+UL Monroe Warhawks,32.519,-92.077,-6.0,200.0,2026
+UTEP Miners,31.848,-106.431,-6.0,1140.0,2026
+Georgetown Hoyas,38.9,-77.02,-5.0,200.0,2026
+Charleston Cougars,32.828,-79.973,-5.0,200.0,2026
+Grambling Tigers,32.526,-92.708,-6.0,200.0,2026
+McNeese Cowboys,30.199,-93.211,-6.0,200.0,2026
+Maryland Terrapins,38.99,-76.94,-5.0,200.0,2026
+Northwestern State Demons,31.735,-93.101,-6.0,200.0,2026
+Northern Kentucky Norse,39.036,-84.457,-5.0,200.0,2026
+East Tennessee State Buccaneers,36.342,-82.381,-6.0,200.0,2026
+North Dakota State Bison,46.865,-96.829,-6.0,200.0,2026
+Arkansas Razorbacks,36.071,-94.167,-6.0,200.0,2026
+Gonzaga Bulldogs,47.667,-117.433,-8.0,200.0,2026
+UNC Greensboro Spartans,36.095,-79.824,-5.0,200.0,2026
+Duquesne Dukes,40.44,-79.976,-5.0,200.0,2026
+North Carolina A&T Aggies,36.095,-79.824,-5.0,200.0,2026
+North Carolina Tar Heels,35.91,-79.05,-5.0,200.0,2026
+Central Michigan Chippewas,43.6,-84.78,-5.0,200.0,2026
+UT Rio Grande Valley Vaqueros,26.321,-98.163,-6.0,200.0,2026
+UNLV Rebels,36.233,-115.264,-8.0,200.0,2026
+UT Arlington Mavericks,32.701,-97.125,-6.0,200.0,2026
+SMU Mustangs,32.793,-96.767,-6.0,200.0,2026
+Lehigh Mountain Hawks,40.626,-75.368,-5.0,200.0,2026
+UNC Wilmington Seahawks,34.209,-77.886,-5.0,200.0,2026
+North Florida Ospreys,30.337,-81.662,-5.0,200.0,2026
+Morgan State Bears,39.3,-76.61,-5.0,200.0,2026
+Lindenwood Lions,38.796,-90.515,-6.0,200.0,2026
+Kent State Golden Flashes,41.148,-81.362,-5.0,200.0,2026
+Morehead State Eagles,38.19,-83.449,-5.0,200.0,2026
+DePaul Blue Demons,41.837,-87.685,-6.0,200.0,2026
+Dayton Flyers,39.785,-84.2,-5.0,200.0,2026
+Brown Bears,41.823,-71.419,-5.0,200.0,2026
+Northern Arizona Lumberjacks,35.185,-111.621,-7.0,2106.0,2026
+East Texas A&M Lions,33.241,-95.899,-6.0,200.0,2026
+Colgate Raiders,42.828,-75.553,-5.0,200.0,2026
+Northeastern Huskies,42.339,-71.018,-5.0,200.0,2026
+Clemson Tigers,34.684,-82.811,-5.0,200.0,2026
+Akron Zips,41.08,-81.521,-5.0,200.0,2026
+East Carolina Pirates,35.596,-77.375,-5.0,200.0,2026
+Northern Illinois Huskies,41.929,-88.746,-6.0,200.0,2026
+Abilene Christian Wildcats,32.455,-99.738,-6.0,200.0,2026
+Saint Louis Billikens,38.636,-90.245,-6.0,200.0,2026
+Cincinnati Bearcats,39.14,-84.506,-5.0,200.0,2026
+Yale Bulldogs,41.311,-72.925,-5.0,200.0,2026
+Arizona Wildcats,32.153,-110.871,-7.0,200.0,2026
+Air Force Falcons,38.867,-104.761,-7.0,1839.0,2026
+Youngstown State Penguins,41.099,-80.646,-5.0,200.0,2026
+Xavier Musketeers,39.14,-84.506,-5.0,200.0,2026
+Lamar Cardinals,30.085,-94.145,-6.0,200.0,2026
+Evansville Purple Aces,37.988,-87.535,-5.0,200.0,2026
+Alabama A&M Bulldogs,34.698,-86.677,-6.0,200.0,2026
+Eastern Washington Eagles,47.491,-117.582,-8.0,200.0,2026
+Wisconsin Badgers,43.088,-89.43,-6.0,200.0,2026
+Sacred Heart Pioneers,41.16,-73.26,-5.0,200.0,2026
+Saint Peter's Peacocks,40.711,-74.065,-5.0,200.0,2026
+Saint Mary's Gaels,37.846,-122.123,-8.0,200.0,2026
+Samford Bulldogs,33.459,-86.81,-6.0,200.0,2026
+Saint Joseph's Hawks,40.009,-75.133,-5.0,200.0,2026
+Bucknell Bison,40.96,-76.88,-5.0,200.0,2026
+Buffalo Bulls,42.892,-78.86,-5.0,200.0,2026

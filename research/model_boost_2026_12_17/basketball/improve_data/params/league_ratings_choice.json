@@ -1,0 +1,20 @@
+{
+ "Basketball/Japan B.LEAGUE": {
+  "k_m": 0.05,
+  "k_t": 0.04,
+  "carry": 0.7,
+  "sd_margin": 12.872567943400115,
+  "sd_total": 17.04349703947511,
+  "dev_games": 2993,
+  "test_games": 2991
+ },
+ "Basketball/KBL": {
+  "k_m": 0.05,
+  "k_t": 0.04,
+  "carry": 0.5,
+  "sd_margin": 11.685968316717892,
+  "sd_total": 16.42921938343555,
+  "dev_games": 2699,
+  "test_games": 1133
+ }
+}

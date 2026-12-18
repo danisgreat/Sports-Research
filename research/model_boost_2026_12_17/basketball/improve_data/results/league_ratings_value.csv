@@ -1,0 +1,7 @@
+league,family,period,games,baseline_league_prior,rating,diff,lo,hi
+Basketball/Japan B.LEAGUE,margin MAE,test 2023-01-01..2026-12-17,2991,12.3281,10.35725,-1.97085,-2.20476,-1.73154
+Basketball/Japan B.LEAGUE,total MAE,test 2023-01-01..2026-12-17,2991,14.0541,12.99933,-1.05477,-1.27901,-0.82809
+Basketball/Japan B.LEAGUE,winner log loss,test 2023-01-01..2026-12-17,2991,0.69356,0.58586,-0.1077,-0.12122,-0.09367
+Basketball/KBL,margin MAE,test 2023-01-01..2026-12-17,1133,10.34801,9.78407,-0.56394,-0.79954,-0.30464
+Basketball/KBL,total MAE,test 2023-01-01..2026-12-17,1133,14.04808,13.23188,-0.8162,-1.13046,-0.50394
+Basketball/KBL,winner log loss,test 2023-01-01..2026-12-17,1133,0.68987,0.6515,-0.03836,-0.05655,-0.01961

@@ -1,0 +1,10 @@
+comp,source,season,games,close_margin_mae,home_cover_rate,close_total_mae,over_rate,median_books,open_margin_mae,mean_abs_open_close_move
+NCAA,market round (SBR / ESPN DK),2019-20,5058,8.75,0.5045,13.128,0.4997,,,
+NCAA,market round (SBR / ESPN DK),2020-21,3927,9.042,0.4991,13.112,0.5041,,,
+NCAA,market round (SBR / ESPN DK),2025-26,4766,8.863,0.4933,13.323,0.4911,,,
+NCAA,market round (SBR / ESPN DK),2026-27,1893,9.252,0.4812,13.095,0.4955,,,
+NCAA,this round (ESPN core),2021-22,40,9.375,0.525,12.838,0.5897,10.0,,
+NCAA,this round (ESPN core),2022-23,40,7.638,0.4359,12.269,0.4359,11.0,,
+NCAA,this round (ESPN core),2024-25,3999,8.944,0.4936,12.707,0.5008,1.0,9.073,1.191
+NBL,betexplorer (BetMGM US),2025-26,13,10.115,0.8462,14.115,0.4615,,,
+NBL,betexplorer (BetMGM US),2026-27,92,10.815,0.5109,15.011,0.5326,,,
