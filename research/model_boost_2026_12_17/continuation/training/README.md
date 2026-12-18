@@ -1,5 +1,7 @@
 # Two-pick research training · 18 December 2026
 
+A [follow-up review of all 68 misses](review/README.md) adds the `--reviewed` option and an updated calibration model.
+
 **The measured change was one fewer game with neither pick winning.** The 95% interval for the change in the hit rate covers zero. This replay cannot establish a future advantage. Use the new model as a research option with the local histories installed.
 
 ```powershell
