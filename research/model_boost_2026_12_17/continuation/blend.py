@@ -85,6 +85,7 @@ def main():
     (ROOT / "blend.json").write_text(
         json.dumps({"cut": str(CUT), "weights": params}, indent=2) + "\n",
         encoding="utf8",
+        newline="\n",
     )
     print(out.to_string())
     print("improved", int((out.delta < 0).sum()), "worse", int((out.delta > 0).sum()))

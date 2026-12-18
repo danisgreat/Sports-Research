@@ -73,6 +73,8 @@ def scope(game):
 
 
 def predict(game, contracts, as_of=None):
+    from . import selection
+
     day = min(
         date.fromisoformat(str(v)[:10]) for v in (game["scheduled_start"], as_of) if v
     ).toordinal()
@@ -159,11 +161,14 @@ def predict(game, contracts, as_of=None):
             and x["period"].split("_OVER_")[0] != y["period"].split("_OVER_")[0]
         ):
             continue
-        both = float(pools[k][1] @ (h & t))
-        if best is None or both > best["p_both"]:
+        scores = selection.masses(pools[k][1], h, t)
+        if best is None or (scores["p_either"], scores["p_both"]) > (
+            best["p_either"],
+            best["p_both"],
+        ):
             best = {
                 "first": [x["label"], x["side"]],
                 "second": [y["label"], y["side"]],
-                "p_both": both,
+                **scores,
             }
-    return rows, best
+    return rows, selection.live(best, date.fromordinal(cutoff)) if best else None

@@ -19,7 +19,7 @@ from threadpoolctl import threadpool_limits
 from . import evaluate as ev
 
 ROOT = ev.ROOT
-PAIRS = ROOT / "pairs.csv"
+PAIRS = ROOT / "either_pairs.csv"
 BOOK = ROOT.parent / "book_lines/BOOK_LINES.csv"
 LEDGER = ev.OLD / "improve/ledger.csv"
 SEED = 2026121801
@@ -41,6 +41,7 @@ def inputs():
         LEDGER,
         ROOT / "simulate.py",
         ROOT / "evaluate.py",
+        ROOT / "selection.py",
         *sorted(ev.STORE.glob("*.parquet")),
     ]
     return {path.name: sha(path) for path in files}
@@ -48,22 +49,29 @@ def inputs():
 
 def cdf(weights):
     w = np.asarray(weights, dtype=np.float64)
-    if w.ndim != 1 or not np.isfinite(w).all() or np.any(w < 0) or abs(w.sum() - 1) > 1e-10:
+    if (
+        w.ndim != 1
+        or not np.isfinite(w).all()
+        or np.any(w < 0)
+        or abs(w.sum() - 1) > 1e-10
+    ):
         raise ValueError("Expected normalized path weights")
     out = w.cumsum()
     return out / out[-1]
 
 
-def sample(cumulative, joint, draws, key):
+def sample(cumulative, joint, draws, key, either=None):
     """Use a separate PCG64 stream per pair. Thread scheduling cannot change results."""
     rng = np.random.Generator(np.random.PCG64([SEED, *key]))
-    hits = 0
+    hits = any_hits = 0
     while draws:
         size = min(250_000, draws)
         ix = np.searchsorted(cumulative, rng.random(size), side="right")
         hits += int(np.count_nonzero(joint[ix]))
+        if either is not None:
+            any_hits += int(np.count_nonzero(either[ix]))
         draws -= size
-    return hits
+    return hits if either is None else (hits, any_hits)
 
 
 def reconstruct(pair, book, identities):
@@ -84,8 +92,12 @@ def reconstruct(pair, book, identities):
 
     # Only on the main thread. The simulation workers use arrays and never run the evaluator.
     with patch.object(ev, "distribution", remember):
-        lines, rebuilt = ev.run_card(book[book.card_id.eq(pair.card)], identities.get(pair.card, {}))
-    rebuilt = [x for x in rebuilt if (x["first"], x["second"]) == (pair.first, pair.second)]
+        lines, rebuilt = ev.run_card(
+            book[book.card_id.eq(pair.card)], identities.get(pair.card, {})
+        )
+    rebuilt = [
+        x for x in rebuilt if (x["first"], x["second"]) == (pair.first, pair.second)
+    ]
     lines = [x for x in lines if x["row_id"] in (pair.first, pair.second)]
     if (
         len(rebuilt) != 1
@@ -96,7 +108,11 @@ def reconstruct(pair, book, identities):
     lane = lines[0]["lane"]
     history, w, _ = captured[lane]
     as_of = date.fromisoformat(lines[0]["as_of"]).toordinal()
-    played = history.day if "day" in history else pd.to_datetime(history.date).map(date.toordinal)
+    played = (
+        history.day
+        if "day" in history
+        else pd.to_datetime(history.date).map(date.toordinal)
+    )
     if not (history.known.le(as_of) & played.lt(history.known)).all():
         raise ValueError(f"Unavailable history {pair.card}")
     wins = []
@@ -107,12 +123,15 @@ def reconstruct(pair, book, identities):
     p = float(w @ joint)
     if not np.isfinite(p) or abs(p - pair.p_both) > 1e-12:
         raise ValueError(f"Path probability mismatch {pair.card}")
-    return lines[0], cdf(w), joint, p
+    either = wins[0] | wins[1]
+    if not np.isfinite(pair.p_either) or abs(float(w @ either) - pair.p_either) > 1e-12:
+        raise ValueError(f"Either probability mismatch {pair.card}")
+    return lines[0], cdf(w), joint, p, either
 
 
 def simulate(job):
-    pair, draws, (line, cumulative, joint, p) = job
-    hits = sample(cumulative, joint, draws, (pair.first, pair.second))
+    pair, draws, (line, cumulative, joint, p, either) = job
+    hits, any_hits = sample(cumulative, joint, draws, (pair.first, pair.second), either)
     error = abs(hits / draws - pair.p_both)
     se = np.sqrt(max(0.0, p * (1 - p)) / draws)
     return {
@@ -128,6 +147,9 @@ def simulate(job):
         "history": len(joint),
         "draws": draws,
         "both_win_draws": hits,
+        "either_win_draws": any_hits,
+        "p_either": pair.p_either,
+        "either_error": abs(any_hits / draws - pair.p_either),
         "p_both": pair.p_both,
         "path_mass": p,
         "simulated": hits / draws,
@@ -140,6 +162,8 @@ def simulate(job):
 def stats(frame):
     return {
         "pairs": len(frame),
+        "either_win_draws": int(frame.either_win_draws.sum()),
+        "max_either_error": float(frame.either_error.max()),
         "draws": int(frame.draws.sum()),
         "both_win_draws": int(frame.both_win_draws.sum()),
         "max_abs_error": float(frame.abs_error.max()),
@@ -153,7 +177,17 @@ def main():
     before = inputs()
     pairs = pd.read_csv(
         PAIRS,
-        usecols=["game_key", "card", "sport", "date", "first", "second", "basis", "p_both"],
+        usecols=[
+            "game_key",
+            "card",
+            "sport",
+            "date",
+            "first",
+            "second",
+            "basis",
+            "p_both",
+            "p_either",
+        ],
         float_precision="round_trip",
     )
     if (
@@ -161,11 +195,17 @@ def main():
         or set(pairs.sport) != set(ev.FOLDER)
         or not pairs.p_both.between(0, 1).all()
     ):
-        raise ValueError("Expect unique selected games, all ten sports and valid probabilities")
+        raise ValueError(
+            "Expect unique selected games, all ten sports and valid probabilities"
+        )
     book = pd.read_csv(BOOK, keep_default_na=False, dtype=str).drop(
         columns=["result", "observed_value", "card_p", "rank", "result_basis", "notes"]
     )
-    identities = pd.read_csv(LEDGER, keep_default_na=False, dtype=str).set_index("card").to_dict("index")
+    identities = (
+        pd.read_csv(LEDGER, keep_default_na=False, dtype=str)
+        .set_index("card")
+        .to_dict("index")
+    )
     n, extra = divmod(DRAWS, len(pairs))
     with threadpool_limits(1):
         jobs = [
@@ -184,7 +224,7 @@ def main():
         "seed": SEED,
         "numpy": np.__version__,
         "pandas": pd.__version__,
-        "allocation": "Equal integer allocation plus one draw to earliest rows in pairs.csv for the remainder.",
+        "allocation": "Equal integer allocation plus one draw to earliest rows in either_pairs.csv for the remainder.",
         "inputs_sha256": before,
         "all": stats(result),
         "sports": {sport: stats(frame) for sport, frame in result.groupby("sport")},

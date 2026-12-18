@@ -15,6 +15,8 @@ from research.audit_2026_12_16.improve.train import CUT, OUT, SPORTS, sport
 from research.audit_2026_12_16.source_refresh import retrain
 from research.audit_2026_12_17.gap_fill.train import LANES, one_source_per_year
 
+from . import intake
+
 ROOT = Path(__file__).resolve().parent
 PRIVATE = Path.home() / "sports_private_data" / "claude_20261218"
 STORE = PRIVATE / "refit"
@@ -27,7 +29,14 @@ ENDPOINTS = {
     "basketball": ["FINAL_INCL_OT"],
     "rugby_league": ["FINAL_INCL_OT"],
     "rugby_union": ["FT_REG"],
-    "ice_hockey": ["FINAL_INCL_SO", "FINAL_INCL_OT_OR_SO"],
+    # Feed labels specify how the game actually ended. A shootout-only
+    # sample selects for tied regulation scores and one-goal margins.
+    "ice_hockey": [
+        "FINAL_REG",
+        "FINAL_INCL_OT",
+        "FINAL_INCL_SO",
+        "FINAL_INCL_OT_OR_SO",
+    ],
     "soccer_ft": ["FT_90"],
 }
 COLS = [
@@ -74,7 +83,16 @@ def extra(lane, raw, d):
     q = q[q.a.ne(q.b) & q.a.ne("") & q.b.ne("") & (q.pf >= 0) & (q.pa >= 0)]
     if lane in ("baseball", "basketball", "ice_hockey"):
         q = q[q.u.ne(0)]
-    return q.drop_duplicates(["group", "date", "a", "b"], keep=False)[COLS]
+    q = q.drop_duplicates(["group", "date", "a", "b"], keep=False)
+    admitted = (
+        q[q.replacement.notna()]
+        .groupby(["replacement", "scope", "year", "endpoint"])
+        .size()
+        .rename("admitted")
+    )
+    if not admitted.empty:
+        admitted.to_csv(ROOT / f"admitted_{lane}.csv", lineterminator="\n")
+    return q[COLS]
 
 
 def source_data(lane, raw):
@@ -155,7 +173,7 @@ def recovered(raw):
         raise ValueError("round seven source failed manifest verification")
     add = pd.read_csv(source, dtype=str, keep_default_na=False)
     add["fit_allowed"] = "1"
-    return pd.concat([raw, add], ignore_index=True)
+    return intake.combine(pd.concat([raw, add], ignore_index=True))
 
 
 def main():
@@ -170,6 +188,7 @@ def main():
         raise ValueError("combined data differs from the recovered archive")
     raw = pd.read_csv(SOURCE, dtype=str, keep_default_na=False)
     raw = recovered(raw)
+    intake.audit()
     STORE.mkdir(parents=True, exist_ok=True)
     (ROOT / "coefficients").mkdir(exist_ok=True)
     rows = []

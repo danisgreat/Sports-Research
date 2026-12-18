@@ -10,6 +10,7 @@ from threadpoolctl import threadpool_limits
 
 from ml.boost import FOLDER
 
+from . import selection
 from .refit import CUT, ROOT, STORE
 
 OLD = ROOT.parents[1] / "audit_2026_12_16"
@@ -327,7 +328,7 @@ def run_card(block, identity):
                 "first": s["row_id"],
                 "second": t["row_id"],
                 "basis": s["status"],
-                "p_both": joint,
+                **selection.masses(w, x, y),
                 "conditional": joint / float(w @ valid),
                 "product": s["p"] * t["p"],
             }
@@ -337,7 +338,12 @@ def run_card(block, identity):
 
 def select(pairs, field):
     return (
-        pairs.sort_values([field, "first", "second"], ascending=[False, True, True])
+        pairs.sort_values(
+            ([field, "p_both"] if field == "p_either" else [field])
+            + ["first", "second"],
+            ascending=([False, False] if field == "p_either" else [False])
+            + [True, True],
+        )
         .drop_duplicates("game_key")
         .copy()
     )
@@ -350,6 +356,8 @@ def grade(pairs, book):
         p[col + "_contract"] = p[col].map(book.contract)
     g = p[["first_grade", "second_grade"]]
     p["decided"] = g.isin(["WIN", "LOSS"]).all(axis=1)
+    p["settled"] = g.isin(["WIN", "LOSS", "PUSH"]).all(axis=1)
+    p["either"] = g.eq("WIN").any(axis=1).astype(int)
     p["both"] = g.eq("WIN").all(axis=1).astype(int)
     return p.set_index("game_key")
 
@@ -357,8 +365,8 @@ def grade(pairs, book):
 def report(pairs, book):
     joint = grade(select(pairs, "p_both"), book)
     product = grade(select(pairs, "product"), book).reindex(joint.index)
-    product.to_csv(ROOT / "independent_pairs.csv", lineterminator="\n")
-    joint.to_csv(ROOT / "pairs.csv", lineterminator="\n")
+    either = grade(select(pairs, "p_either"), book)
+    selection.comparisons(either, joint, product)
     groups = [
         ("ALL", joint),
         ("NOVEMBER_ONWARD", joint[joint.date >= "2026-11-01"]),

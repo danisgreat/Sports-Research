@@ -21,7 +21,7 @@ def main():
     ap.add_argument(
         "--refit",
         action="store_true",
-        help="Local research challenger with joint probabilities and frozen 15 Dec 2026 history",
+        help="Research pair ranked by at least one win with joint probabilities and frozen 15 Dec 2026 history",
     )
     a = ap.parse_args()
     games = predict_message(
@@ -56,7 +56,7 @@ def main():
                 *pair["first"],
                 "+",
                 *pair["second"],
-                f"both win {pair['p_both']:.3f}",
+                f"at least one win {pair['calibrated_either']:.3f}, both win {pair['calibrated_both']:.3f} (research calibration, n={pair['calibration_games']})",
             )
         for r in g["rows"]:
             push = (

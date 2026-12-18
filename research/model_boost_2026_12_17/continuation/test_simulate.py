@@ -10,7 +10,9 @@ import pytest
 from research.model_boost_2026_12_17.continuation import simulate as sim
 
 
-@pytest.mark.parametrize("weights", [[], [0, 0], [1.1, -0.1], [float("nan")], [[0.5, 0.5]]])
+@pytest.mark.parametrize(
+    "weights", [[], [0, 0], [1.1, -0.1], [float("nan")], [[0.5, 0.5]]]
+)
 def test_bad_distribution(weights):
     with pytest.raises(ValueError):
         sim.cdf(weights)
@@ -30,7 +32,13 @@ def test_weighted_sampling_replays_across_batches():
 def test_reconstruct_shared_outcomes_and_reject_leakage(monkeypatch):
     # On path two the first contract wins but the second pushes. On the last both lose.
     h = pd.DataFrame(
-        {"pf": [12, 9, 5], "pa": [5, 6, 9], "v": [17, 15, 14], "known": [20, 19, 18], "day": [19, 18, 17]}
+        {
+            "pf": [12, 9, 5],
+            "pa": [5, 6, 9],
+            "v": [17, 15, 14],
+            "known": [20, 19, 18],
+            "day": [19, 18, 17],
+        }
     )
     w = np.array([0.2, 0.5, 0.3])
 
@@ -47,6 +55,7 @@ def test_reconstruct_shared_outcomes_and_reject_leakage(monkeypatch):
         date="2026-08-01",
         basis="COMPETITION_PRIOR",
         p_both=0.2,
+        p_either=0.7,
     )
     book = pd.DataFrame(
         {
@@ -66,7 +75,8 @@ def test_reconstruct_shared_outcomes_and_reject_leakage(monkeypatch):
             "contract": "Test",
         }
     )
-    _, cdf, joint, p = sim.reconstruct(pair, book, {})
+    _, cdf, joint, p, either = sim.reconstruct(pair, book, {})
+    assert either.tolist() == [True, True, False]
     assert joint.tolist() == [True, False, False] and p == 0.2
     assert np.allclose(cdf, [0.2, 0.7, 1])
     assert sim.ev.distribution is history
@@ -78,7 +88,7 @@ def test_reconstruct_shared_outcomes_and_reject_leakage(monkeypatch):
     del h["day"]
     h["date"] = "2026-01-01"
     h["known"] = 739620
-    line, _, selected, _ = sim.reconstruct(pair, book, {})
+    line, _, selected, _, _ = sim.reconstruct(pair, book, {})
     assert line["lane"] == "wnba_half" and np.array_equal(joint, selected)
     pair.p_both = 0.5
     with pytest.raises(ValueError, match="Stale"):
@@ -96,10 +106,17 @@ def test_saved_simulation_if_available():
     meta = json.loads(report.read_text(encoding="utf8"))
     path = sim.ROOT / "simulation.csv"
     assert meta["simulation_csv_sha256"] == sim.sha(path)
-    assert meta["inputs_sha256"]["pairs.csv"] == sim.sha(sim.PAIRS)
+    assert meta["inputs_sha256"]["either_pairs.csv"] == sim.sha(sim.PAIRS)
     d = pd.read_csv(path)
     assert d.draws.sum() == sim.DRAWS == 1_000_000_000
     assert d.game_key.is_unique and set(d.sport) == set(sim.ev.FOLDER)
+    assert d.either_win_draws.between(d.both_win_draws, d.draws).all()
+    assert np.allclose(
+        d.either_error, (d.either_win_draws / d.draws - d.p_either).abs()
+    )
+    assert (
+        d.either_error <= 7 * np.sqrt(d.p_either * (1 - d.p_either) / d.draws) + 1e-12
+    ).all()
     assert d.both_win_draws.between(0, d.draws).all()
     assert np.allclose(d.simulated, d.both_win_draws / d.draws)
     assert np.allclose(d.p_both, d.path_mass, rtol=0, atol=1e-12)

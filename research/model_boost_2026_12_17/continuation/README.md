@@ -1,23 +1,30 @@
-# Ten-sport continuation · 18 December 2026
+# At least one win from two supplied picks · 18 December 2026
 
-## Decision
+## Research decision
 
-Keep this model in research. On 415 games with decisive results for both selectors, both picks won on 157 games (37.83%) under joint ranking and 149 (35.90%) under independent ranking. The gain was 1.93 percentage points. A game-level paired bootstrap gave a 95% interval of −0.96 to +4.82 points. On those games the average conditional forecast was 44.40%, indicating overconfidence. Both methods used the same forecast distribution. This comparison measures selection, and cannot establish profitability or superiority to the previous release.
+Use `python -m ml.boost request.txt --refit` for the new research ranking. The [selector](selection.py) maximizes the weighted chance of at least one win on shared score paths. Ties favor the chance of both winning. Quotes, ranks and grades are excluded from selection. Each game contributes at most one pair. Both picks must be supplied, use distinct score measures and share a compatible historical distribution. The default base route is unchanged.
 
-| Sport | Matched games | Both won using joint ranking | Both won using independent ranking |
-|---|---:|---:|---:|
-| American football | 11 | 1 | 1 |
-| Australian rules | 21 | 4 | 3 |
-| Baseball | 142 | 56 | 56 |
-| Basketball | 85 | 31 | 31 |
-| Cricket | 43 | 15 | 11 |
-| Ice hockey | 37 | 13 | 10 |
-| Rugby league | 18 | 5 | 6 |
-| Rugby union | 2 | 2 | 1 |
-| Soccer | 52 | 29 | 29 |
-| Tennis | 4 | 1 | 1 |
+| Ranking | At least one win, 420 settled | Both win | At least one, last 58 | Both, last 58 |
+|---|---:|---:|---:|---:|
+| [New objective](either_pairs.csv) | 351 (83.57%) | 139 (33.10%) | 47 | 19 |
+| [Both wins, refitted](pairs.csv) | 337 (80.24%) | 156 (37.14%) | 48 | 22 |
+| [Product of marginal probabilities](independent_pairs.csv) | 344 (81.90%) | 152 (36.19%) | 49 | 21 |
+| Saved both-win picks before this refit, commit 622977bc4 | 338 (80.48%) | 157 (37.38%) | 48 | 23 |
 
-[Comparison](comparison.csv) includes the November-onward subset, 23 versus 21 on 58 games. All outcomes had already been accessible during research. The intervals assume independent games and are exploratory, especially in small samples. An interval of zero width means the resampling had no variation. It does not prove equivalence.
+[Results by sport](either_comparison.csv) include 212 single wins, 139 double wins and 69 pairs without a win for the new ranking. A push counts as a nonwin. One void game is excluded. Removing push games too gives 349 hits on 416 games. The same-refit comparison gained 42 hits and lost 28, a net 3.33 percentage points. The exploratory 95% game bootstrap interval spans −0.48 to +7.38 points. It assumes independent games. The later sample from 1 November was one hit behind both-win ranking. A pick winning does not ensure a profit across the two picks.
+
+## Calibration
+
+Raw probabilities remain available. The displayed pair estimates mix 1% weight on two independent even chances to avoid absolute certainty from finite histories. Two ridge-regularized log-odds offsets adjust the chance of any win, then the conditional chance of both given a win. Multiplying gives a coherent probability of both winning. The same monotone adjustment applies to each candidate for the primary objective. Single-line estimates remain raw.
+
+Each month's [offsets](offsets.json) use settled games dated at least 21 days before the first of that month. The 1 November fit is frozen through the cutoff and uses 330 games dated through 11 October. Scores enter on a date-based lag because the archive lacks exact grade receipt timestamps. The score fits never use exam grades as features. This separate calibration experiment reuses earlier exam outcomes. The historical archive had already been seen in research, including before the smoothing change. This is retrospective evidence only.
+
+| At least one win | Observed | Raw forecast | Adjusted forecast | Raw Brier | Adjusted Brier |
+|---|---:|---:|---:|---:|---:|
+| All 420 settled games | 83.57% | 87.66% | 87.19% | 0.13627 | 0.13558 |
+| November onward, 58 games | 81.03% | 87.35% | 85.27% | 0.15397 | 0.15173 |
+
+Overconfidence remains. Lower Brier is better. On the same 58 games, both-win Brier went from 0.22100 to 0.22103. Keep this research-only pending new pregame evidence.
 
 ## How to run
 
@@ -37,9 +44,20 @@ The [input adapter](../../../ml/boost/context.py) separates optional model field
 
 ## Evidence and training
 
-The starting checkpoint was 57ca2e955702385f4e298dc88707f5816e2aceec. The later cloud-only best-model files were unavailable. The recovered ZIP's combined table has 708,779 rows across 141 scopes. It predates the 722,811-row table in the final cloud report. Of 36 input CSVs, 31 matched the manifest from the archive. One further 976-row source matched after recovery. Four partial sources stay outside the fit. Original captures and private histories stay outside Git.
+The starting checkpoint was 57ca2e955702385f4e298dc88707f5816e2aceec. The later cloud-only best-model files were unavailable. The recovered ZIP's combined table has 708,779 rows across 141 scopes. It predates the 722,811-row table in the final cloud report. Of 36 input CSVs, 31 matched the manifest from the archive. One further 976-row source matched after recovery. The four remaining sources have separately hashed [replacement files](replacements.csv). Exact recovery of the originals is unverified. Original captures and private histories stay outside Git.
 
-[Refits](fits.csv) use the 16 December observations, including the source refresh, plus 187,718 eligible observations in uncovered competition-years. The 13 final fits total 636,211 training observations, with overlap between different score targets. These counts do not represent distinct games. Each output covers only its available seasons. The requested window starts 16 December 2011. The last permitted availability day is 15 December 2026 AEDT. Date-only scores enter from the next day and tournament-only tennis results retain a 21-day lag. Date-level records do not certify exact historical release times.
+| Recovery | Rebuilt rows | Previous reference | Admitted observations |
+|---|---:|---:|---:|
+| [Finnish basketball and U20 hockey](recovery/basketball_r7/README.md) | 1,046 | 1,052 | 1,046 |
+| [Additional competitions](recovery/sikkim/README.md) | 12,435 | 12,454 | 7,574 |
+| [Argentina reserves](recovery/soccer_r7a/README.md) | 43 | 42 | 43 |
+| [Sikkim and Cambodia](recovery/sikkim/README.md) | 30 | 32 | 28 |
+
+See [year and endpoint counts](source_coverage.csv) and admission ledgers for [basketball](admitted_basketball.csv), [hockey](admitted_ice_hockey.csv) and [soccer](admitted_soccer_ft.csv). The 8,691 admitted observations precede model warm-up and include two previously recorded Sikkim results once each. The screen excludes 524 early rows, six ambiguous hockey rows, a 2014 annotation and an inferred Cambodian group match. Existing histories take priority for covered years. The Argentine reconstruction has one more row than the earlier export and uncertain exact overlap. Six Finnish basketball fixtures and 21 Sikkim results remain unidentified. Some U20 team totals disagree with the archive. See source notes for limitations and rights.
+
+A hockey feed labels the way a game ended. All decisive regulation, overtime and shootout finals are now eligible. Restricting this feed to shootout-labelled rows had biased the added sample toward narrow margins. Unknown endings, awards and tied finals are excluded.
+
+[Refits](fits.csv) use the 16 December observations, including the source refresh, plus 222,934 eligible observations in uncovered competition-years. The 13 final fits total 670,818 training observations, with overlap between different score targets. These counts do not represent distinct games. Each output covers only its available seasons. The requested window starts 16 December 2011. The last permitted availability day is 15 December 2026 AEDT. Date-only scores enter from the next day and tournament-only tennis results retain a 21-day lag. Date-level records do not certify exact historical release times.
 
 The sports engine updates ratings, recent scoring, rest and opponent histories after results become available. Each year gets a ridge model fitted on prior outcomes, with a two-year weighting half-life. The joint model weights intact past score pairs by recency and similarity of out-of-year forecasts. A sparse sample falls back to an empirical prior. Tennis outcomes are mirrored for neutral side order. The new score model does not retrain the separate legacy player or lineup modules.
 
@@ -49,9 +67,9 @@ The sports engine updates ratings, recent scoring, rest and opponent histories a
 
 [Exam corrections](../book_lines/CORRECTIONS.md) leave 3,559 rows across 716 cards. [Replay](replay.csv) accounts for every row. Of 2,781 original sides, 2,755 have estimates and 26 are held for timing, endpoint or orientation. The 778 synthetic complements cannot be selected. The replay holds three most-corners contracts and five cricket match winners. Sevens uses its own scores. The reversed baseball cards P-228 and P-317 retain totals only. Results on tentative reporting dates or dates chosen via score agreement are excluded from primary pair selection. Where possible those rows receive a diagnostic prior frozen on 1 July 2026.
 
-[Joint picks](pairs.csv) and [independent picks](independent_pairs.csv) use the same candidates. Row numbers refer to zero-based data positions in BOOK_LINES.csv. The 421 unique selected games include 265 team replays and 156 priors. Six games lack a matched decisive outcome. All 421 unconditional forecasts are included in the [simulation](simulation.json). The 1,000,000,000 seeded draws each sample one shared historical outcome for both legs. Maximum absolute error versus direct weighted summation was 0.08754 percentage points. This checks computation. It adds no newly observed games.
+Row numbers refer to zero-based data positions in BOOK_LINES.csv. The 421 unique selected games include 265 team replays and 156 priors. [Simulation](simulation.json) checks the raw probabilities using 1,000,000,000 seeded draws across all 421 games, each with one shared historical outcome for both legs. Maximum absolute error against direct summation was 0.07532 percentage points for at least one win and 0.08754 for both. Simulations add no observed games. [Legacy comparison](comparison.csv) uses a different denominator, requiring decisive grades for the both-win and product selectors.
 
-The report includes the names and hashes of required private inputs. The archived ZIP must remain in Downloads, with its gap_fill_data folder extracted under ~/sports_private_data/claude_20261218. The verified additional file lives at recovery/other_r7/matches.csv there. Source models require the 16 December private parquet observations. For an installation with a separate bulk cricket store, cache the 16 December improve.formats.history() table as refit/formats.parquet. The public coefficients require the corresponding private states and histories.
+The report includes the names and hashes of required private inputs. The archived ZIP must remain in Downloads, with its gap_fill_data folder extracted under ~/sports_private_data/claude_20261218. The four replacement files must match replacements.csv and live in round8/<folder>/matches.csv under the same private root. The verified additional file lives at recovery/other_r7/matches.csv there. Source models require the 16 December private parquet observations. For an installation with a separate bulk cricket store, cache the 16 December improve.formats.history() table as refit/formats.parquet. The public coefficients require the corresponding private states and histories.
 
 ```powershell
 python -m research.model_boost_2026_12_17.continuation.refit

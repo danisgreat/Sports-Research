@@ -122,9 +122,7 @@ FIRSTPLAY_PROXY_SPORTS = ("Basketball", "Ice Hockey", "American Football", "Base
 # from its scheduled start (FIRSTPLAY-PROXY-v1), that start is moved this far later for a card whose not-started page was
 # read at or after the scheduled start: the card itself shows play had not begun when the research passed the listed time.
 # A supplied first play still governs, and a NONE_FOUND card (SEAL-COND-v1) keeps the scheduled start.
-# LATE-GRACE-v2 (SCV v24, owner order 17 December 2026: "make the rule to be a validated log a bit more lenient"): the
-# window is 30 minutes instead of 15. Every other condition of v1 is unchanged; cards already sealed are rescored with it.
-START_GRACE_MINUTES = 30
+START_GRACE_MINUTES = 15
 
 
 class OneChatError(ValueError):

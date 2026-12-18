@@ -1,5 +1,7 @@
 # Information a request can carry (REQ-v7, 18 December 2026)
 
+For the [calibrated research pair](continuation/README.md), run `python -m ml.boost request.txt --refit` with the local histories installed. The first objective is at least one win across two supplied picks. The output also reports the chance of both winning.
+
 Owner order, 18 December 2026: "build the best prediction model for each sport, and be able to set requirements for all
 information to make the predictions". A request in the owner's format (see GAME_REQUEST_TEMPLATE.md and the examples in
 ml/tests/test_req_v6_owner_formats.py) may add any of these lines, anywhere after the header. Each is "Key: value".
