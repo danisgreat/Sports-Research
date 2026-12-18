@@ -1,0 +1,134 @@
+{
+  "purpose": "Numerical agreement with unconditional selected-pair probabilities. No new game outcomes or predictive evidence.",
+  "method": "Weighted empirical CDF, one shared historical path per draw with replacement. Pushes are nonwins.",
+  "rng": "NumPy PCG64([seed, first, second])",
+  "seed": 2026121801,
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "allocation": "Equal integer allocation plus one draw to earliest rows in pairs.csv for the remainder.",
+  "inputs_sha256": {
+    "wnba.parquet": "f90ed2ede3dd6a8b9c461a4b37a3029c93a61b1c6e5a802effcb700f357c0041",
+    "test.parquet": "b368cebaac248c01d77f204354f5e9a7aa9fde2c86aba1454881295e214bc80a",
+    "pairs.csv": "3f3ea9890fe2468faa46241fdaceaaa1751d4a385a56e29a167f2dc26ec09d1d",
+    "BOOK_LINES.csv": "26db3b776cfe48572774d03e0baa3c9ceee539417d88fc02e3ddef69e4ecf91a",
+    "ledger.csv": "c2dfe257a34dda96feebc3b8ba6be353b4b4fdec504b5a0cf130a10f62e081f6",
+    "simulate.py": "151e7622497093495e685db51c72e55c55e6ea3256bb6eeece03c6aa5392157b",
+    "evaluate.py": "c73f7a8447bd769988c84977e224ec82f412b454a56228efd319b0c2c659277b",
+    "afl.parquet": "0ed2f01d390062de804106c46d1e71470a2fe7194fc094bf72973d8cf57bc0a5",
+    "american_football.parquet": "8be6bccccbb15d394738fd299596ad7873b2a948fcd0b43b4722f815ab248a8a",
+    "baseball.parquet": "82b954bece9914007bdd7d9d1a33ccbfc2a9b8b55fbd3e0543dfa6752082f335",
+    "basketball.parquet": "19c0b6f9aff55f67354031dc7b5b66564cc375c74f03ecc20f929ccb032363ac",
+    "corners.parquet": "116a99f7daa3dcc03f2595737f460fec71d775b31b21b9c9c8f2e4dee3709b92",
+    "cricket.parquet": "f34c0b4496f6ad2df43904afec9edc86698208162874d413231ee82e6fbfef85",
+    "formats.parquet": "b90be2f6fd2a78ebca58b5e6c1e9338494085216a43fc18a4c3a2039a33bbeda",
+    "ice_hockey.parquet": "255ed77f53da216707f59788ffd23f70c431c25bc40b118145abdd65ab477b6f",
+    "rugby_league.parquet": "b16d9d36d64b714fc2ddae1868d2b95075f9f1fffb88c26dd195abdaf7e89de2",
+    "rugby_union.parquet": "3a95d7be4ebc584c39e6ac84a8c34010d832fd2be42645e6c25d050b455a2ff0",
+    "sevens.parquet": "8faa746ef0aaba30445e424234fa30f075da88a3c98eeb47482860b0efbd69cf",
+    "soccer.parquet": "ba374a022ce489f84143c01602e7be5c88312e1c8ab16b27de731c2c5a8fef14",
+    "soccer_ft.parquet": "2925ae1988b8ae10007082e98ce7a28f6b14744c0da7a30cf750357ba898c8a6",
+    "tennis.parquet": "3eecf231255d3d613c50b2db6fea933ef21da24b7bfe02d823c81f1e297e5522"
+  },
+  "all": {
+    "pairs": 421,
+    "draws": 1000000000,
+    "both_win_draws": 439398797,
+    "max_abs_error": 0.0008753397038402944,
+    "mean_abs_error": 0.00024196002720966244,
+    "max_abs_z": 2.88219511200355,
+    "max_reconstruction_error": 0.0
+  },
+  "sports": {
+    "American Football": {
+      "pairs": 11,
+      "draws": 26128265,
+      "both_win_draws": 8733540,
+      "max_abs_error": 0.0007630961999415264,
+      "mean_abs_error": 0.00027986037147920644,
+      "max_abs_z": 2.451814277419557,
+      "max_reconstruction_error": 0.0
+    },
+    "Australian Rules": {
+      "pairs": 21,
+      "draws": 49881236,
+      "both_win_draws": 23588033,
+      "max_abs_error": 0.0007540323148785832,
+      "mean_abs_error": 0.000237546681906276,
+      "max_abs_z": 2.4517828185952855,
+      "max_reconstruction_error": 0.0
+    },
+    "Baseball": {
+      "pairs": 144,
+      "draws": 342042755,
+      "both_win_draws": 121357105,
+      "max_abs_error": 0.0008753397038402944,
+      "mean_abs_error": 0.00022531713500308737,
+      "max_abs_z": 2.88219511200355,
+      "max_reconstruction_error": 0.0
+    },
+    "Basketball": {
+      "pairs": 86,
+      "draws": 204275538,
+      "both_win_draws": 97186430,
+      "max_abs_error": 0.0007994548358835063,
+      "mean_abs_error": 0.00023838673084827208,
+      "max_abs_z": 2.619373432664854,
+      "max_reconstruction_error": 0.0
+    },
+    "Cricket": {
+      "pairs": 43,
+      "draws": 102137768,
+      "both_win_draws": 54819801,
+      "max_abs_error": 0.0007163259191635962,
+      "mean_abs_error": 0.000259171232487939,
+      "max_abs_z": 2.3335488435971876,
+      "max_reconstruction_error": 0.0
+    },
+    "Ice Hockey": {
+      "pairs": 38,
+      "draws": 90261280,
+      "both_win_draws": 39417293,
+      "max_abs_error": 0.0007626682029434062,
+      "mean_abs_error": 0.00023509873161211967,
+      "max_abs_z": 2.402031018522687,
+      "max_reconstruction_error": 0.0
+    },
+    "Rugby League": {
+      "pairs": 18,
+      "draws": 42755345,
+      "both_win_draws": 19576527,
+      "max_abs_error": 0.0006336938679003534,
+      "mean_abs_error": 0.0002451916186157384,
+      "max_abs_z": 2.1615800485056766,
+      "max_reconstruction_error": 0.0
+    },
+    "Rugby Union": {
+      "pairs": 2,
+      "draws": 4750593,
+      "both_win_draws": 1494824,
+      "max_abs_error": 0.0007090673441098594,
+      "mean_abs_error": 0.0003611570760055638,
+      "max_abs_z": 2.290717852304419,
+      "max_reconstruction_error": 0.0
+    },
+    "Soccer": {
+      "pairs": 52,
+      "draws": 123515442,
+      "both_win_draws": 67973383,
+      "max_abs_error": 0.0007141087210829067,
+      "mean_abs_error": 0.0002695737924139928,
+      "max_abs_z": 2.2021840706529874,
+      "max_reconstruction_error": 0.0
+    },
+    "Tennis": {
+      "pairs": 6,
+      "draws": 14251778,
+      "both_win_draws": 5251861,
+      "max_abs_error": 0.00044976760198017773,
+      "mean_abs_error": 0.0002699309107841441,
+      "max_abs_z": 1.526028902184641,
+      "max_reconstruction_error": 0.0
+    }
+  },
+  "simulation_csv_sha256": "5231d9cf3f32bb44ba362ee53c96ee0a2303157c1c72111597a2a322756ca953"
+}

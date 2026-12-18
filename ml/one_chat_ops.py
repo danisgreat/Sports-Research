@@ -156,7 +156,7 @@ def parse_message(message: str) -> dict:
                 schedule=schedule, neutral=venue.lower().startswith("neutral"), lines=kept, info=info)
 
 
-def contracts_for(game: dict) -> list[dict]:
+def contracts_for(game: dict, *, mark_supplied: bool = False) -> list[dict]:
     """Contract rows (both sides of every supplied line) from the message's own lines; each excerpt is the exact line."""
     sport, home, away = game["sport"], game["home"], game["away"]
     items, seen = [], set()
@@ -256,6 +256,12 @@ def contracts_for(game: dict) -> list[dict]:
             rows.append(dict(label=f"L{n}", family=family, side=side, line=line, period=period, endpoint=endpoint,
                              action="STANDARD", unit=unit, request_excerpt=item[2] if len(item) > 2 else excerpt, baseline_p="",
                              baseline_id="UNAVAILABLE:NO_FROZEN_LEAGUE_BASELINE"))
+            if mark_supplied:
+                # Preserve the normal card schema. A one-sided spread or ML may have a computed opposite.
+                rows[-1]["supplied"] = family not in {"WINNER", "HANDICAP"} or any(
+                    s == side and ln == rows[-1]["request_excerpt"]
+                    for entries in side_lines.values() for s, _, ln in entries
+                )
     return rows
 
 

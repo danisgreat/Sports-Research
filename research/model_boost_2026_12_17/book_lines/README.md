@@ -1,4 +1,6 @@
-# Book-lines test set (17 December 2026)
+# Book-lines test set
+
+**Current version through 15 December 2026 AEDT.** [Correction report](CORRECTIONS.md) covers the rebuilt exam, schedule crosswalk, testing and limitations. There are 3,559 rows across 716 cards, of which 778 rows are synthetic. [HELD_OUT.csv](HELD_OUT.csv) preserves 104 additional rows outside the verified window. The counts and results originally published on 17 December are retained below for reproducibility.
 
 [BOOK_LINES.csv](BOOK_LINES.csv) holds one row for each supplied side of every logged card whose result is known. These are the lines the owner supplied in his requests, which come from sportsbooks. No price, odds or closing line is read or stored.
 
@@ -11,7 +13,9 @@ python research/model_boost_2026_12_17/book_lines/build.py        # offline, fro
 python research/model_boost_2026_12_17/book_lines/match.py --fetch  # optional: refresh MATCHES.csv (network + private gap-fill)
 ```
 
-`build.py` writes BOOK_LINES.csv, [EXCLUDED.csv](EXCLUDED.csv) and [DUPLICATES.csv](DUPLICATES.csv). It reads:
+`build.py` writes BOOK_LINES.csv, [EXCLUDED.csv](EXCLUDED.csv) [DUPLICATES.csv](DUPLICATES.csv) and [HELD_OUT.csv](HELD_OUT.csv). It reads:
+
+- [AHL_SCHEDULE.csv](AHL_SCHEDULE.csv) plus the reviewed early and late schedules linked in the correction report,
 
 - the OneChat intake cards and outcomes (`research/one_chat/intake/*/CARDS.csv`, `PICKS.csv`, `outcomes/*/OUTCOMES.csv`);
 - the archived owner requests (`archive/settled_minis_*/*/requests/*/EVENT.csv`, `CONTRACTS.csv`);
@@ -55,7 +59,7 @@ The extra columns are:
 - `duplicates`: other card ids carrying the same line;
 - `notes`: the register view and row id, any conflicts, and observed text.
 
-## Counts
+## Historical counts before corrections
 
 There are 3,666 rows from 741 cards and 738 games. All of them are 2026 games, from 29 July to 16 December.
 
@@ -93,7 +97,7 @@ There are 3,666 rows from 741 cards and 738 games. All of them are 2026 games, f
 
 **Sources.** The numbered register gives 3,344 rows. The OneChat cards give 192. The ZIP register gives 130: 52 from the first export and 78 from the supplement.
 
-## Using it safely
+## Historical date basis and usage notes
 
 `date_basis` says how far the date can be trusted:
 
@@ -126,7 +130,7 @@ Other rules for using the file:
 - **Batting first.** `subject=BATTING_FIRST` (cricket, 46 rows) means the card named no team: the line is the first innings of the match, whichever team batted.
 - **Hockey ±0.5.** Hockey lines supplied as ±0.5 or ML are stored as WINNER, including OT/SO.
 
-## Deduplication and checks
+## Historical deduplication and checks
 
 [DUPLICATES.csv](DUPLICATES.csv) lists 513 dropped copies. 508 of them carry the same result as the row that was kept. The order of preference is OneChat card, then ZIP register, then register cohort (rank log, analyst, legacy, research-only).
 

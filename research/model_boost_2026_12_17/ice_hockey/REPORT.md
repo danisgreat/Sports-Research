@@ -212,7 +212,9 @@ against 0.322.
 | AIHL | 1085 | 0.5275 | 0.37 | 0.63 | 0.8096 | 0.1486 | 0.529 | 0.3908 | 0.6092 | 0.8046 | 0.1281 |
 | NHL Preseason | 1029 | 0.5843 | 0.3549 | 0.6451 | 0.5114 | 0.2107 | 0.586 | 0.3673 | 0.6327 | 0.5053 | 0.206 |
 
-## Book-line test (final exam)
+## Book-line test (historical exam)
+
+**Superseded inputs.** These scores and the procedures described below refer to the original 284-row test. The [corrected exam](../book_lines/CORRECTIONS.md) contains 250 hockey rows. The updated validator uses local schedules for AHL fixtures and skips ambiguous joins. Recomputing the performance figures requires the private game table.
 
 `BOOK_LINES.csv` has 284 ice hockey rows from 56 games, July-December 2026. The model gives p(side wins | decided)
 using only results dated before the matched game's UTC date. The two unmatched upper-bound rows, if there were any,

@@ -1,5 +1,7 @@
 # Tennis: beat-the-book round (18 December 2026)
 
+> Historical results predate the [quarterfinal and known-date repairs](../SCHEDULE_AUDIT.md). These metrics do not validate the repaired code.
+
 ## Verdict first
 
 - **It is not shown that the tennis model beats the sportsbook.** No rule could be tested against prices we could

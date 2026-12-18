@@ -391,7 +391,12 @@ def parse_contract(text: str, sport: str, home: str, away: str, first_innings_de
         return None, "prop/double-chance/draw/other market"
     if re.search(r"\bsets?\b", low) and sport == "Tennis" and not re.search(r"\bgames?\b", low):
         return None, "tennis sets market"
-    ou = re.search(r"(?i)(?:\b(over|under)\b|(?<![a-z])([ou])(?=\s?\d))\s*:?\s*(\d+(?:\.\d+)?)", t)
+    # Age markers belong to the club name. Mask them only when the text also
+    # carries a market, so standalone U20 and U20.5 remain valid unders.
+    ou_text = t
+    if re.search(r"(?i)(?:[+-]\d|\b(?:over|under|win|winner|ml|moneyline)\b|\b[ou]\s*\d+\.\d+)", t):
+        ou_text = re.sub(r"(?i)\bu(?:1[0-9]|2[0-3])\b(?!\.\d)", "", t)
+    ou = re.search(r"(?i)(?:\b(over|under)\b|(?<![a-z])([ou])(?=\s?\d))\s*:?\s*(\d+(?:\.\d+)?)", ou_text)
     if ou:
         side = (ou.group(1) or ou.group(2)).upper()
         side = "OVER" if side.startswith("O") else "UNDER"
@@ -680,6 +685,9 @@ def register_rows(matches: dict, excluded: list):
     for r in read(R / "data/GAME_PREDICTION_RANK_LOG.csv"):
         ranklog[r["card_id"]].append(r)
     starts = scheduled_starts()
+    # Original local schedules outrank a reporting date or a series lower bound.
+    schedules = {r["card"]: r for fn in ("early/joins.csv", "late/forecast_order.csv")
+                 for r in read(A / "improve" / fn)}
     # archived owner requests: tag -> (EVENT row, CONTRACTS rows)
     req_event = {}
     for f in glob.glob(str(ROOT / "archive/settled_minis_*/*/requests/*/EVENT.csv")):
@@ -764,6 +772,11 @@ def register_rows(matches: dict, excluded: list):
             near = next((repdate[f"P-{n + k:03d}"] for k in (-1, 1, -2, 2) if f"P-{n + k:03d}" in repdate), "")
             if near:
                 day, dbasis = near, "NEIGHBOUR_CARD_REPORTING_DATE"
+        if card in schedules and (dbasis in {"REPORTING_DATE_UPPER_BOUND", "NEIGHBOUR_CARD_REPORTING_DATE"}
+                                  or dbasis.endswith("_SERIES_EARLIEST")
+                                  or card in {"P-148", "P-377", "P-523", "P-584"}):
+            day = schedules[card]["date"]
+            dbasis = "REVIEWED_LOCAL_SCHEDULE"
         # contract: the audit's own parser first
         fc = forecasts.get(r["row_id"])
         parsed = None
@@ -792,6 +805,10 @@ def register_rows(matches: dict, excluded: list):
                         parsed = (fam, "", "", ns, line, per, end, std)
         if parsed is None:
             parsed, reason = parse_contract(r["contract"], sport, home, away)
+        # The Czech provider omits the club name Motor. Resolve the nickname
+        # against the original fixture when the provider has retained the order.
+        if parsed is None and r["home"] and mt and mt["orientation"] == "SAME":
+            parsed, reason = parse_contract(r["contract"], sport, r["home"], r["away"])
         if parsed is None and tag in req_event:  # the owner's own words for the same line
             text = clean_contract(r["contract"])
             ln = re.search(r"(\d+(?:\.\d+)?)\s*$", text) or re.search(r"(\d+(?:\.\d+)?)", text)
@@ -964,6 +981,30 @@ def write(path, rows, fields):
         w.writerows(rows)
 
 
+def split_cutoff(rows):
+    """Keep evidence beyond the exam window in a separate, unscored ledger."""
+    sydney = ZoneInfo("Australia/Sydney")
+    end = datetime(2026, 12, 16, tzinfo=sydney)
+    times = {r["fixture_id"]: r["scheduled"] for r in read(A / "logs/games.csv")}
+    times.update({r["fixture_id"]: r["verified_actual_start_aedt"] or r["verified_scheduled_start_aedt"]
+                  for r in read(A / "logs/supplemental_games.csv")})
+    kept, held = [], []
+    for row in rows:
+        t = times.get(row["card_id"])
+        start = datetime.fromisoformat(t).astimezone(sydney) if t else None
+        if start and start >= end:
+            reason = "START_AFTER_CUTOFF"
+        elif row["date"] >= "2026-12-15":
+            # In particular, the 22:30 AEDT China NBL game lacks a verified
+            # final timestamp by midnight. Never infer one from duration.
+            reason = "FINISH_BY_CUTOFF_UNVERIFIED"
+        else:
+            kept.append(row)
+            continue
+        held.append(dict(row, scheduled_aedt=start.isoformat() if start else "", cutoff_reason=reason))
+    return kept, held
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(HERE))
@@ -992,12 +1033,24 @@ def main(argv=None):
             r["family"], r["line"] = "WINNER", ""
             if r["result"] == "PUSH":
                 r["result"] = "VOID"
+    ahl = {event["card_id"]: event for event in read(HERE / "AHL_SCHEDULE.csv")}
+    for r in oc + zp + rg:
+        event = ahl.get(r["card_id"])
+        if not event:
+            continue
+        if (r["competition"], r["home"], r["away"]) != ("AHL", event["home"], event["away"]):
+            raise ValueError(f"AHL participant mismatch: {r['card_id']}")
+        r["date"] = event["local_date"]
+        r["date_basis"] = "AHL_VENUE_SCHEDULE"
+        r["notes"] = (r["notes"] + "; " if r["notes"] else "") + "AHL:" + event["fixture_id"]
     rows = complete_sides(oc + zp + rg)
     recheck(rows)
     kept, dups = consolidate(rows)
     kept = [r for r in kept if r["result"] in ("WIN", "LOSS", "PUSH", "VOID")]
     kept.sort(key=lambda r: (r["date"], r["card_id"], r["family"], r["period"], r["subject"], r["line"], r["side"]))
     out = Path(args.out)
+    kept, held = split_cutoff(kept)
+    write(out / "HELD_OUT.csv", held, FIELDS + ["scheduled_aedt", "cutoff_reason"])
     write(out / "BOOK_LINES.csv", kept, FIELDS)
     write(out / "EXCLUDED.csv", excluded, ["card_id", "source_file", "competition", "cohort", "contract", "reason", "row_ref"])
     write(out / "DUPLICATES.csv", dups, ["kept_card", "kept_cohort", "dropped_card", "dropped_cohort", "family", "side",

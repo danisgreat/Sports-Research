@@ -64,6 +64,17 @@ def hgb_predict(j, X):
     return out
 
 
+def gbm_columns(X: pd.DataFrame, train):
+    """Keep the original feature order, excluding columns absent throughout this training fold.
+
+    Replays without player stats can have entirely missing lagged inputs. Histogram
+    binning has no values from which to construct their thresholds. Retain partially
+    observed inputs so trees can still learn missing-value directions.
+    """
+    available = X.loc[train].notna().any()
+    return [c for c in X.columns if c != "L" and available[c]]
+
+
 def gbm_matrix(X: pd.DataFrame, cols):
     Z = X.copy()
     Lv = Z["L"].to_numpy()
@@ -87,7 +98,7 @@ def fit_all(games: pd.DataFrame, p: dict, as_of: str, stats=None, resid=None, wi
     warm = (((d.comp == "AFL") & (d.year >= 1995)) | ((d.comp == "AFLW") & (d.year >= 2018))).to_numpy()
     w_all = 0.5 ** ((cut - d.day.to_numpy()) / (365.25 * HALF_LIFE))
     out = dict(as_of=as_of, params=p, comps={})
-    gbm_cols = [c for c in X.columns if c != "L"]
+    gbm_cols = gbm_columns(X, warm)
     gj = None
     if with_gbm and warm.sum() > 500:
         Z, Lv = gbm_matrix(X, gbm_cols)

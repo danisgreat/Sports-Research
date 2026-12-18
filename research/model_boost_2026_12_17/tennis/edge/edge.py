@@ -8,18 +8,8 @@ Run order (private outputs in ~/sports_private_data/model_boost_2026_12_17/tenni
   OMP_NUM_THREADS=1 python3 -I edge.py test       # test years 2023-01-01..2026-12-15, touched once
   OMP_NUM_THREADS=1 python3 -I edge.py booklines  # the frozen rule on the owner's logged lines (final exam)
 
-Why these features. The boosted model learns only from results known by the playing day, and a tournament-dated row
-(no true match date in the source) becomes "known" 21 days after the tournament start. In the real world a player's
-own earlier matches are always over before his next match starts (earlier rounds of the same event, earlier weeks),
-so the following facts are knowable before the match and are NOT in the model's ratings:
-  * schedule / fatigue: games, sets and tiebreaks in the player's previous match when it was within 3 days, games
-    and matches in the last 7 and 14 days, days since the previous match, a long lay-off, and a retirement/walkover
-    given by the player in the last 60 days (the order of a player's matches is certain: earlier rounds, earlier
-    weeks; the estimated playing day orders them);
-  * in-tournament form: the player's wins/game shares minus their pre-match expectations over his own matches whose
-    result the ratings have not absorbed yet (known date after this match's playing day);
-  * surface serve/return: the player's serve- and return-point residuals on this surface minus his all-surface ones
-    (online, from results known before the playing day, same 21-day rule as the ratings).
+Only completed earlier days with an admissible known date enter schedule features.
+The earlier unabsorbed-form experiment is retired because its residuals preceded the known date.
 Bookmaker prices are never an input (owner rule); this file reads none.
 """
 from __future__ import annotations
@@ -40,6 +30,7 @@ HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 sys.path.insert(0, str(BASE))
 import validate as V  # noqa: E402
+import tennis_schedule as TS  # noqa: E402
 
 PRIVATE = Path.home() / "sports_private_data/model_boost_2026_12_17/tennis"
 EP = PRIVATE / "edge"
@@ -71,78 +62,36 @@ SCHED = ["g_prev", "tb_prev", "dec_prev", "g7", "n7", "n14", "lnrest", "layoff",
 
 
 def schedule_features(t, X, pseudo=None):
-    """Per row and side: schedule / fatigue / unabsorbed-form features from the player's own earlier matches."""
+    """Use the same admissibility and fatigue calculations as inference."""
     n = len(t)
-    elo_d = X[:, V.M.FEATURES.index("elo_diff")]
-    gelo_d = X[:, V.M.FEATURES.index("gelo_diff")]
     key = np.concatenate([(t.tour + "|" + t.pa).to_numpy(), (t.tour + "|" + t.pb).to_numpy()])
-    opp = np.concatenate([(t.tour + "|" + t.pb).to_numpy(), (t.tour + "|" + t.pa).to_numpy()])
-    side = np.r_[np.zeros(n, int), np.ones(n, int)]
-    idx = np.r_[np.arange(n), np.arange(n)]
-    day = np.r_[t.day_ord.to_numpy(), t.day_ord.to_numpy()]
-    known = np.r_[t.known_ord.to_numpy(), t.known_ord.to_numpy()]
-    rr = t["round"].map(ROUND_RANK).fillna(6).to_numpy()
-    rr = np.r_[rr, rr]
-    ga, gb = t.ga.to_numpy(), t.gb.to_numpy()
-    g = np.r_[ga + gb, ga + gb].astype(float)
-    myg = np.r_[ga, gb].astype(float)
-    ntb = np.r_[t.n_tb.to_numpy(), t.n_tb.to_numpy()].astype(float)
-    ns = t.nsets.to_numpy()
-    dec = (ns == t.best_of.to_numpy()).astype(float)
-    dec = np.r_[dec, dec]
-    won = np.r_[t.a_won.to_numpy(), 1 - t.a_won.to_numpy()].astype(float)
-    st = t.status.to_numpy()
-    comp = (t.complete.to_numpy() & ~t.winner_conflict.fillna(False).to_numpy().astype(bool))
-    comp = np.r_[comp, comp]
-    gave_up = np.r_[np.isin(st, ["RET", "WO", "DEF"]), np.isin(st, ["RET", "WO", "DEF"])] & (won == 0)
-    wo = np.r_[st == "WO", st == "WO"]
-    e_win = 1 / (1 + 10 ** (-np.r_[elo_d, -elo_d] / 400))
-    e_gs = 1 / (1 + 10 ** (-np.r_[gelo_d, -gelo_d] / 400))
-    gshare = np.where(g > 0, myg / np.maximum(g, 1), 0.5)
-    order = np.lexsort((idx, rr, day, key))
-    out = np.zeros((2 * n, 12))
+    opp = np.concatenate([key[n:], key[:n]])
+    day = t.day_ord.to_numpy()
+    known = t.known_ord.to_numpy()
+    games = (t.ga + t.gb).to_numpy()
+    tiebreaks = t.n_tb.to_numpy()
+    decider = (t.nsets == t.best_of).to_numpy()
+    status = t.status.to_numpy()
+    won_a = t.a_won.to_numpy()
+    conflicts = t.winner_conflict.fillna(False).to_numpy()
+    order = np.lexsort((np.tile(day, 2), key))
+    out = np.zeros((2 * n, 12))  # final three legacy form columns stay zero
     prev_key = None
     hist = deque()
-    last_ret = -10 ** 9
     for o in order:
-        k = key[o]
-        d = day[o]
-        if k != prev_key:
-            hist = deque()
-            last_ret = -10 ** 9
-            prev_key = k
-        while hist and hist[0][0] < d - 30:
+        i = o % n
+        d = day[i]
+        if key[o] != prev_key:
+            hist.clear()
+            prev_key = key[o]
+        while hist and hist[0][0] < d - 60:
             hist.popleft()
-        g_prev = tb_prev = dec_prev = g7 = n7 = n14 = uw = ug = nu = 0.0
-        # a same-pairing row within 3 days may be a second copy of THIS match (two sources): never use it
-        hh = [h for h in hist if not (h[9] == opp[o] and d - h[0] <= 3)]
-        if hh:
-            h = hh[-1]
-            if d - h[0] <= 3 and not h[7]:
-                g_prev, tb_prev, dec_prev = h[1], h[2], h[3]
-            rest = d - h[0]
-        else:
-            rest = 60
-        for h in hh:
-            dd = d - h[0]
-            if h[7]:  # walkover: no games played
-                continue
-            if dd <= 7:
-                g7 += h[1]
-                n7 += 1
-            if dd <= 14:
-                n14 += 1
-            if h[4] > d and h[8]:  # result not yet in the ratings (known after this playing day), complete
-                uw += h[5]
-                ug += h[6]
-                nu += 1
-        out[o] = (g_prev, tb_prev, dec_prev, g7, n7, n14, math.log1p(min(rest, 60)), float(rest > 45 or not hh),
-                  float(d - last_ret <= 60), uw, ug, nu)
-        if pseudo is not None and pseudo[o % n]:
-            continue  # query rows (book-line cards) are read, never added to anyone's history
-        hist.append((d, g[o], ntb[o], dec[o], known[o], won[o] - e_win[o], gshare[o] - e_gs[o], wo[o], comp[o], opp[o]))
-        if gave_up[o]:
-            last_ret = d
+        out[o, :9] = list(TS.features(hist, opp[o], d).values())
+        if conflicts[i] or (pseudo is not None and pseudo[i]):
+            continue
+        lost = won_a[i] == int(o >= n)
+        gave_up = status[i] in ("RET", "WO", "DEF") and lost
+        hist.append((d, known[i], games[i], tiebreaks[i], decider[i], status[i] == "WO", gave_up, opp[o]))
     a, b = out[:n], out[n:]
     cols = SCHED[:12]
     df = pd.DataFrame(np.c_[a, b], columns=[f"a_{c}" for c in cols] + [f"b_{c}" for c in cols])
@@ -231,6 +180,7 @@ def build():
     fp = pd.read_parquet(PRIVATE / f"fold_pred_{WV}.parquet")
     fr2 = fp.merge(F, on="row_id", how="left")
     assert fr2.ga.notna().all()
+    fr2["availability_rule"] = "strict_known_v1"
     fr2.to_parquet(EP / "frame.parquet")
     print("frame", fr2.shape, round(time.time() - t0, 1), "s", flush=True)
     desc = F[[c for c in F.columns if c.startswith("a_")]].describe().T
@@ -245,9 +195,8 @@ VARIANTS = {
     "base": dict(cal=False, fat=False, form=False, surf=False),
     "cal": dict(cal=True, fat=False, form=False, surf=False),
     "cal_fat": dict(cal=True, fat=True, form=False, surf=False),
-    "cal_form": dict(cal=True, fat=False, form=True, surf=False),
     "cal_surf": dict(cal=True, fat=False, form=False, surf=True),
-    "cal_all": dict(cal=True, fat=True, form=True, surf=True),
+    "cal_known": dict(cal=True, fat=True, form=False, surf=True),
 }
 SCALE = {"g_prev": 10.0, "tb_prev": 1.0, "dec_prev": 1.0, "g7": 30.0, "n7": 2.0, "n14": 3.0, "lnrest": 1.0,
          "layoff": 1.0, "ret60": 1.0, "unk_win": 1.0, "unk_gs": 0.2, "n_unk": 2.0, "sv_dev": 0.2, "rt_dev": 0.2}
@@ -349,6 +298,8 @@ def scores(p, y):
 
 def load_frame():
     fr = pd.read_parquet(EP / "frame.parquet")
+    if "availability_rule" not in fr or not fr.availability_rule.eq("strict_known_v1").all():
+        raise ValueError("Rebuild the legacy feature frame before development and evaluation.")
     return fr
 
 
@@ -395,7 +346,8 @@ def dev():
     for market in ("m", "t"):
         for vname in VARIANTS:
             for y in range(2018, 2023):
-                r = run_variant(fr, (yr >= 2016) & (yr < y), yr == y, market, vname)
+                admitted = fr.known_ord.to_numpy() <= date(y, 1, 1).toordinal()
+                r = run_variant(fr, (yr >= 2016) & (yr < y) & admitted, yr == y, market, vname)
                 rows.append(summarise(r, {"market": market, "variant": vname, "year": y}))
                 if y == 2022:
                     betas.append({"market": market, "variant": vname, **r["beta"]})
@@ -429,11 +381,11 @@ def freeze():
     fr = load_frame()
     yr = fr.year.to_numpy()
     pick = choose()
-    out = {"rule": "dev 2018-2022 walk-forward; lowest pooled log loss on thresholds with base p in (0.1,0.9) and "
+    out = {"strict_known": True, "rule": "dev 2018-2022 walk-forward; lowest pooled log loss on thresholds with base p in (0.1,0.9) and "
                    "better than base in >=4 of 5 dev years; refit on 2016-2022 held-out predictions",
            "variants_tried": list(VARIANTS), "pick": pick, "scale": SCALE, "near": [0.1, 0.9]}
     for market, vname in pick.items():
-        tr = fr[(yr >= 2016) & (yr <= 2022)].reset_index(drop=True)
+        tr = fr[(yr >= 2016) & (yr <= 2022) & (fr.known_ord <= TEST_START)].reset_index(drop=True)
         mi, p, y, _ = stack(tr, market)
         off, D, names = design(tr, market, VARIANTS[vname], mi, p)
         b = fit_logit(off, D, y)
@@ -451,6 +403,8 @@ def apply_frozen(fr, market, js, mi, p):
 
 def test():
     js = json.loads((RES / "edge_frozen.json").read_text())
+    if not js.get("strict_known"):
+        raise ValueError("Repeat development and freeze with the known-date gate before using this fit.")
     fr = load_frame()
     te_mask = (fr.year.to_numpy() >= 2023) & (fr.day_ord.to_numpy() <= TEST_END)
     te = fr[te_mask].reset_index(drop=True)
@@ -519,6 +473,8 @@ def booklines():
     results/booklines_rows.csv). Features come from query rows at each card's evaluation day: only matches played on
     earlier days enter; the card's own match never does."""
     js = json.loads((RES / "edge_frozen.json").read_text())
+    if not js.get("strict_known"):
+        raise ValueError("Repeat development and freeze with the known-date gate before using this fit.")
     rows = pd.read_csv(BASE / "results/booklines_rows.csv")
     rows = rows[rows.variant == WV].reset_index(drop=True)
     cards = pd.read_csv(BASE / "results/booklines_cards.csv")
@@ -679,6 +635,8 @@ def export():
     """Committed inputs for predict_v2.py (< 5 MB): recent per-player match log, surface-dev snapshots, frozen rule."""
     import gzip
     js = json.loads((RES / "edge_frozen.json").read_text())
+    if not js.get("strict_known"):
+        raise ValueError("Repeat development and freeze with the known-date gate before using this fit.")
     t = V.load_table()
     X = np.load(PRIVATE / "features.npy")
     n = len(t)
@@ -689,7 +647,9 @@ def export():
     won_a = t.a_won.to_numpy()
     comp = t.complete.to_numpy() & ~t.winner_conflict.fillna(False).to_numpy().astype(bool)
     dec = (t.nsets.to_numpy() == t.best_of.to_numpy()).astype(int)
-    keep = t.day_ord.to_numpy() >= date(2026, 8, 1).toordinal()
+    keep = ((t.day_ord.to_numpy() >= date(2026, 8, 1).toordinal())
+            & (t.known_ord.to_numpy() <= TEST_END)
+            & ~t.winner_conflict.fillna(False).to_numpy().astype(bool))
     src = t.src_list.to_numpy()  # provenance of each row (sackmann / tml / espn / wiki / scores24)
     recs = []
     for side in (0, 1):
@@ -725,7 +685,7 @@ def export():
         pd.DataFrame(srows, columns=scol).to_csv(fp, index=False)
     # coverage end per tour and level group (staleness guard) and neutral feature values (dev-years means)
     F = pd.read_parquet(EP / "features_edge.parquet")
-    cov = F[F.day_ord <= TEST_END].groupby(["tour", "lg"]).day_ord.max()
+    cov = F[(F.day_ord <= TEST_END) & (F.known_ord <= TEST_END)].groupby(["tour", "lg"]).day_ord.max()
     fr = load_frame()
     dv = fr[fr.year <= 2022]
     neutral = {c: float(np.clip(dv[f"a_{c}"], -CLIP.get(c, np.inf), CLIP.get(c, np.inf)).mean()) for c in SCHED[:12]}

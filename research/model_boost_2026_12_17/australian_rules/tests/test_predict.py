@@ -119,3 +119,18 @@ def test_leakage_as_of_uses_only_earlier_rows():
     diff = P.predict(g, c, as_of=as_of, history=earlier, draws=20000)
     assert [r["p"] for r in base] != [r["p"] for r in diff]
     assert "refitted on games known by 2023-06-01" in base[0]["basis"]
+
+
+def test_gbm_columns_use_training_availability_only():
+    from fitting import gbm_columns
+
+    X = pd.DataFrame({
+        "L": [80, 80, 80],
+        "partial": [np.nan, 12, 13],
+        "future_only": [np.nan, np.nan, 44],
+        "regular": [1, 2, 3],
+    })
+    train = np.array([True, True, False])
+    assert gbm_columns(X, train) == ["partial", "regular"]
+    X.loc[2, "future_only"] = np.nan
+    assert gbm_columns(X, train) == ["partial", "regular"]

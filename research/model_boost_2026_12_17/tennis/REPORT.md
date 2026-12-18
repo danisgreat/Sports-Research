@@ -1,5 +1,7 @@
 # Tennis model boost (17-18 December 2026)
 
+> Historical results predate the [quarterfinal and known-date repairs](SCHEDULE_AUDIT.md). These metrics do not validate the repaired code.
+
 ## Summary
 
 - **Winner: `full_ixcal`.** It has three stages:

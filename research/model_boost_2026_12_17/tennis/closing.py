@@ -260,9 +260,8 @@ def _explode_keys(t, col, side):
 def join():
     td = read_td()
     t = load_table()
-    # note: in the results table a tour quarter-final carries level TQ/GQ (its round 'QF' starts with Q), so
-    # levels are not used to drop qualifying; rounds Q1-Q4 are.
-    t = t[(pd.to_datetime(t.tdate) >= "2015-12-01") & ~t["round"].astype(str).str.match(r"^Q\d")
+    # Use round codes so both the legacy and corrected tables retain main-draw quarterfinals.
+    t = t[(pd.to_datetime(t.tdate) >= "2015-12-01") & ~t["round"].astype(str).isin(["Q1", "Q2", "Q3", "Q4"])
           & ~t.level.isin(["ITF", "UTR", "CH", "CHQ", "D"])].copy()
     t["day_ts"], t["tdate_ts"] = pd.to_datetime(t.day), pd.to_datetime(t.tdate)
     A = _explode_keys(t, "name_a", "a")

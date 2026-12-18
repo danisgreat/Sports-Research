@@ -38,7 +38,7 @@ def competition(text: str, surfaces: dict | None = None) -> dict:
     elif re.search(r"\b(atp|men|mens|m15|m25|challenger|davis)\b", tl):
         tour = "M"
     slam = next((k for k in SLAMS if k in tl), None)
-    qual = bool(re.search(r"\bqualif", tl))
+    qual = bool(re.search(r"\b(?:qualif\w*|q[1-4])\b", tl))
     if slam:
         level = "GQ" if qual else "G"
     elif "utr" in tk:

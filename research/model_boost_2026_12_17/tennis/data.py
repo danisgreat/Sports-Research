@@ -116,9 +116,23 @@ def surface_of(x):
     return x if x in ("Hard", "Clay", "Grass", "Carpet") else ""
 
 
+QUALIFYING_ROUNDS = frozenset({"Q1", "Q2", "Q3", "Q4"})
+QUALIFYING_LEVELS = {"G": "GQ", "T": "TQ", "CH": "CHQ", "W125": "W125Q"}
+
+
+def canonical_round(value):
+    """Only numbered qualifying stages are Q rounds. QF means main-draw quarterfinal."""
+    code = str(value).strip().upper()
+    if re.fullmatch(r"QUARTER[- ]?FINALS?", code):
+        return "QF"
+    if code in QUALIFYING_ROUNDS or code in ROUND_OFFSET:
+        return code
+    return str(value).strip()
+
+
 def level_label(tour, lvl, rnd, src_file):
     lvl = str(lvl)
-    q = str(rnd).startswith("Q")
+    q = canonical_round(rnd) in QUALIFYING_ROUNDS
     if tour == "M":
         if src_file == "futures":
             return "ITF"
@@ -188,7 +202,7 @@ def load_tml():
             tour, kind = "M", "main"
         d = read_sackmann_like(p, tour, "tml", kind)
         if kind == "quali":
-            d.loc[~d["round"].astype(str).str.startswith("Q"), "round"] = "Q1"  # 2 stray 'R128' rows in quali file
+            d.loc[d["round"].eq("R128"), "round"] = "Q1"  # 2 stray 'R128' rows in quali file
         frames.append(d)
     return pd.concat(frames, ignore_index=True)
 
@@ -242,6 +256,9 @@ ESPN_ROUND = {"round 1": "R1", "round of 128": "R128", "round of 64": "R64", "ro
 
 
 def espn_round(r):
+    stage = canonical_round(r)
+    if stage in QUALIFYING_ROUNDS or stage in ROUND_OFFSET:
+        return stage
     r0 = str(r).lower().strip()
     if "qualifying" in r0:
         if "final" in r0:
@@ -289,7 +306,7 @@ def build():
     d = d[d.tdate.notna()].copy()
     d["year"] = d.tdate.dt.year
     d = d[(d.tdate >= "2005-01-01") & (d.tdate <= WINDOW_END)].copy()
-    d["round"] = d["round"].astype(str)
+    d["round"] = d["round"].map(canonical_round)
     # Challenger qualifying in TML challenger files is not present; Sackmann qual_chall has it.
     d["level"] = [level_label(t, l, r, k) for t, l, r, k in zip(d.tour, d.tourney_level, d["round"], d.file_kind)]
     # surfaces for ESPN / wiki rows from the same tournament name in Sackmann/TML (latest year), else blank
@@ -309,7 +326,8 @@ def build():
     d.loc[ex & scope.str.contains("WTA 125"), "level"] = "W125"
     d.loc[ex & scope.str.contains("ITF"), "level"] = "ITF"
     d.loc[d.source.eq("scores24"), "level"] = "UTR"
-    d.loc[ex & d["round"].str.startswith("Q") & d.level.eq("T"), "level"] = "TQ"
+    qual = ex & d["round"].isin(QUALIFYING_ROUNDS) & d.level.isin(QUALIFYING_LEVELS)
+    d.loc[qual, "level"] = d.loc[qual, "level"].map(QUALIFYING_LEVELS)
     # Score parsing and status
     parsed = [parse_score(s) for s in d.score]
     d["sets"] = [p[0] for p in parsed]
@@ -425,13 +443,19 @@ def build():
     lv = t.loc[e, "tourney_id"].map(ev_level)
     base = lv.fillna("").str.replace("Q", "", regex=False)
     base = base.where(base.ne(""), np.where(t.loc[e, "tour"].eq("W") & (t.loc[e, "tdate"] > "2026-05-06"), "W125", "T"))
-    qual = t.loc[e, "round"].astype(str).str.startswith("Q")
+    qual = t.loc[e, "round"].isin(QUALIFYING_ROUNDS)
     base = base.replace({"G": "G", "T": "T", "W125": "W125", "CH": "CH"})
-    t.loc[e, "level"] = np.where(qual, base.map({"G": "GQ", "T": "TQ", "W125": "W125Q", "CH": "CHQ"}).fillna("TQ"), base)
+    t.loc[e, "level"] = np.where(qual, base.map(QUALIFYING_LEVELS).fillna("TQ"), base)
     t["date_kind"] = np.where(t.match_date.notna(), "MATCH", "TOURNEY")
     t["day"] = t.match_date.fillna(t.day_est)
     t["known"] = np.where(t.match_date.notna(), t.match_date + pd.Timedelta(days=1), t.tdate + pd.Timedelta(days=21))
     t["known"] = pd.to_datetime(t["known"])
+    # An estimated playing day never shortens the 21-day reporting delay.
+    cutoff = pd.Timestamp(WINDOW_END)
+    eligible = (t.day <= cutoff) & (t.known <= cutoff)
+    receipt["outside_cutoff"] = int((~eligible).sum())
+    t = t.loc[eligible].copy()
+    assert not (t["round"].eq("QF") & t.level.isin(QUALIFYING_LEVELS.values())).any()
     # orientation: randomised (deterministic hash) so player A is not always the winner
     h = np.array([int(hashlib.md5(f"{a}|{b}|{x}".encode()).hexdigest()[:8], 16) for a, b, x in
                   zip(t.a_norm, t.b_norm, t.tdate.astype(str))])

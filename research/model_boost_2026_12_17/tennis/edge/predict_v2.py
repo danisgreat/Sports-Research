@@ -1,22 +1,8 @@
-"""Tennis predictions v2: the boosted model (../predict.py, unchanged) plus the frozen edge correction of 18 Dec 2026.
+"""Price-free tennis schedule challenger, using the baseline signature.
 
-    from predict_v2 import predict
-    rows = predict(game, contracts, as_of=None)        # same signature and output as ../predict.py
-
-What v2 adds (rule frozen on 2016-2022, tested once on 2023-2026; see REPORT_EDGE.md):
-  * games HANDICAP: a logistic correction of P(cover | decided) from each player's schedule and recent form that the
-    ratings have not absorbed yet (previous match within 3 days: games, tiebreaks, deciding set; games and matches in
-    the last 7/14 days; days since the previous match; a lay-off of more than 45 days; a retirement/walkover given in
-    the last 60 days; wins and game shares minus expectation in matches not yet in the ratings) and the player's
-    surface-relative serve/return residuals, plus a slope recalibration by level group;
-  * games TOTAL: the same family of features as sums (symmetric), with a level-group intercept and slope;
-  * WINNER rows are returned unchanged.
-Facts are read from committed files only: recent_matches.csv.gz (matches played from 1 Aug 2026 to the data end),
-surface_dev.csv.gz (at each rating snapshot date) and params_v2.json. Only matches played on days BEFORE the playing
-day enter. When the results data does not reach the playing day (more than 3 days after the data end for the
-player's tour and level, or before 1 Sep 2026), the schedule/form features are set to their 2016-2022 averages for
-both players, so the correction reduces to the recalibration and surface terms, and the basis says so.
-Bookmaker prices are never read.
+Use only prior days whose declared known date has passed. The committed legacy fit used
+estimated match order. Until a strict refit, take only its separate development fatigue
+variant and leave the base probabilities unchanged when availability is uncertain.
 """
 from __future__ import annotations
 
@@ -34,17 +20,29 @@ BASE = HERE.parent
 if str(BASE) not in sys.path:
     sys.path.insert(0, str(BASE))
 import predict as P0  # noqa: E402
+import tennis_schedule as TS  # noqa: E402
 
 GROUPS = ["ITF/UTR", "Challenger/125", "Tour", "Slam main"]
 SURF = {"Hard": 0, "Clay": 1, "Grass": 2, "Carpet": 3}
 LEVEL_GROUP = {"ITF": 0, "UTR": 0, "CH": 1, "CHQ": 1, "W125": 1, "W125Q": 1, "T": 2, "TQ": 2, "GQ": 2, "D": 2,
                "O": 2, "F": 2, "G": 3}
-LOG_START = date(2026, 9, 1).toordinal()  # the log starts 1 Aug; 30 days of history are needed
+LOG_START = date(2026, 8, 1).toordinal() + 60  # full retirement window
 
 
 @lru_cache(maxsize=1)
 def params_v2():
-    return json.loads((HERE / "params_v2.json").read_text(encoding="utf8"))
+    pv = json.loads((HERE / "params_v2.json").read_text(encoding="utf8"))
+    if pv.get("strict_known"):
+        return pv
+    # The old cal_all fit includes results earlier than their admissibility dates.
+    # Its separate fatigue-only fit provides a reproducible research comparator.
+    with (HERE / "results/edge_dev_betas_2022fit.csv").open(encoding="utf8") as fp:
+        fatigue = {row["market"]: row for row in csv.DictReader(fp) if row["variant"] == "cal_fat"}
+    for market in ("m", "t"):
+        pv["beta_" + market] = {k: float(v) for k, v in fatigue[market].items()
+                                if k not in {"market", "variant"} and v}
+    pv["sched"] = list(TS.FIELDS)
+    return pv
 
 
 @lru_cache(maxsize=1)
@@ -54,8 +52,7 @@ def recent():
         for r in csv.DictReader(fp):
             out.setdefault(r["key"], []).append((date.fromisoformat(r["day"]).toordinal(),
                                                  date.fromisoformat(r["known"]).toordinal(), float(r["games"]),
-                                                 float(r["n_tb"]), float(r["decider"]), float(r["res_win"]),
-                                                 float(r["res_gs"]), r["wo"] == "1", r["complete"] == "1",
+                                                 float(r["n_tb"]), float(r["decider"]), r["wo"] == "1",
                                                  r["gave_up"] == "1", r["opp"]))
     for v in out.values():
         v.sort(key=lambda x: x[0])
@@ -73,34 +70,7 @@ def surface_dev(snapshot_date):
 
 
 def schedule(key, opp, d):
-    """Same definitions as edge.schedule_features, from matches played on days before d."""
-    hist = [h for h in recent().get(key, []) if h[0] < d and d - h[0] <= 60]
-    last_ret = max([h[0] for h in hist if h[9]], default=-10 ** 9)
-    hh = [h for h in hist if d - h[0] <= 30 and not (h[10] == opp and d - h[0] <= 3)]
-    g_prev = tb_prev = dec_prev = g7 = n7 = n14 = uw = ug = nu = 0.0
-    if hh:
-        h = hh[-1]
-        if d - h[0] <= 3 and not h[7]:
-            g_prev, tb_prev, dec_prev = h[2], h[3], h[4]
-        rest = d - h[0]
-    else:
-        rest = 60
-    for h in hh:
-        dd = d - h[0]
-        if h[7]:
-            continue
-        if dd <= 7:
-            g7 += h[2]
-            n7 += 1
-        if dd <= 14:
-            n14 += 1
-        if h[1] > d and h[8]:
-            uw += h[5]
-            ug += h[6]
-            nu += 1
-    return {"g_prev": g_prev, "tb_prev": tb_prev, "dec_prev": dec_prev, "g7": g7, "n7": n7, "n14": n14,
-            "lnrest": math.log1p(min(rest, 60)), "layoff": float(rest > 45 or not hh), "ret60": float(d - last_ret <= 60),
-            "unk_win": uw, "unk_gs": ug, "n_unk": nu}
+    return TS.features(recent().get(key, ()), opp, d)
 
 
 def _sig(x):
@@ -146,6 +116,7 @@ def corrected(p, market, fa, fb, lg, pv):
 
 
 def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list[dict]:
+    as_of = P0.forecast_date(game, as_of)
     rows = P0.predict(game, contracts, as_of=as_of)
     pv = params_v2()
     snap = P0.pick_snapshot(as_of)
@@ -174,19 +145,20 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
         notes.append("committed match log starts 1 Aug 2026")
     else:
         fresh = True
-    neutral = pv["neutral_means_2016_2022"]
-    if fresh:
-        fa, fb = schedule(ka, kb, day), schedule(kb, ka, day)
+    if not fresh:
+        return [dict(r, basis=r["basis"] + "; v2 edge correction neutral (base retained: "
+                     + "; ".join(notes) + ")") for r in rows]
+    fa, fb = schedule(ka, kb, day), schedule(kb, ka, day)
+    tag = "v2 edge correction (research only; prior days gated by known date)"
+    if pv.get("strict_known"):
+        s = SURF.get(info.get("surface") or "", -1)
+        sd = surface_dev(snap["date"])
+        for f, k in ((fa, ka), (fb, kb)):
+            f.update(unk_win=0.0, unk_gs=0.0, n_unk=0.0)
+            v = sd.get(k) if s >= 0 else None
+            f["sv_dev"], f["rt_dev"] = (v[2 * s], v[2 * s + 1]) if v else (0.0, 0.0)
     else:
-        fa, fb = dict(neutral), dict(neutral)
-    s = SURF.get(info.get("surface") or "", -1)
-    sd = surface_dev(snap["date"])
-    for f, k in ((fa, ka), (fb, kb)):
-        v = sd.get(k) if (k and s >= 0) else None
-        f["sv_dev"], f["rt_dev"] = (v[2 * s], v[2 * s + 1]) if v else (0.0, 0.0)
-    tag = ("v2 edge correction (frozen 2016-2022): schedule/form features " +
-           ("from matches before the playing day" if fresh else "neutral (" + "; ".join(notes) + ")") +
-           f"; surface {'term on' if s >= 0 else 'unknown, term off'}")
+        tag += "; legacy fatigue-only development coefficients, strict refit pending"
     out = []
     for r in rows:
         r = dict(r)
@@ -197,7 +169,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
             out.append(r)
             continue
         pdec = p / (1 - push)
-        if not 0.03 < pdec < 0.97:
+        if not pv["near"][0] < pdec < pv["near"][1]:
             r["basis"] = (r.get("basis") or "") + "; v2: far from the line, unchanged"
             out.append(r)
             continue
@@ -208,7 +180,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
             pover = pdec if side == "OVER" else 1 - pdec
             qo = corrected(pover, "t", fa, fb, lg, pv)
             q = qo if side == "OVER" else 1 - qo
-        r["p"] = round(min(max(q * (1 - push), 1e-6), 1 - 1e-6), 6)
+        r["p"] = round(min(max(q * (1 - push), 1e-6), 1 - 1e-6), 10)
         r["basis"] = (r.get("basis") or "") + "; " + tag
         out.append(r)
     return out

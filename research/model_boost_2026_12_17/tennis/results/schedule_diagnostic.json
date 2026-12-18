@@ -1,0 +1,15 @@
+{
+  "status": "EXPOSED_REPLAY_NO_PROMOTION",
+  "matches": 48,
+  "rows": 166,
+  "changed_rows": 52,
+  "changed_matches": 14,
+  "base": {
+    "log_loss": 0.6809581485523237,
+    "brier": 0.24348575853435567
+  },
+  "schedule": {
+    "log_loss": 0.6741625350312398,
+    "brier": 0.240201620216794
+  }
+}

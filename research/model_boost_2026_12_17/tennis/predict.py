@@ -9,7 +9,8 @@ p(side) + p(other side) + p_push = 1) and "basis". Families: HANDICAP (games, co
 completed match), WINNER (match). Retirements and walkovers are outside the model (completed matches only).
 
 as_of (ISO date): use the newest committed rating snapshot taken on or before that date (every result in it was
-known by the snapshot date). Without as_of the live snapshot (results through 15 Dec 2026) is used.
+known by the snapshot date). A supplied start date also bounds the snapshot. The legacy live snapshot
+shortens the reporting delay and is excluded. variant="schedule" selects the experimental price-free correction.
 """
 from __future__ import annotations
 
@@ -58,14 +59,18 @@ def load_snapshot(fname):
     return rows
 
 
+def forecast_date(game, as_of=None):
+    """A clock later than the scheduled day cannot turn a historical request into a live-state forecast."""
+    limits = [date.fromisoformat(str(v)[:10]) for v in (as_of, game.get("scheduled_start")) if v]
+    return min(limits).isoformat() if limits else None
+
+
 def pick_snapshot(as_of):
     snaps = params()["snapshots"]
-    if as_of is None:
-        return max(snaps, key=lambda s: (s["live"], s["date"]))
-    day = date.fromisoformat(str(as_of)[:10])
-    ok = [s for s in snaps if not s["live"] and date.fromisoformat(s["date"]) <= day]
-    live = [s for s in snaps if s["live"] and date.fromisoformat(s["date"]) <= day]
-    ok += live
+    cutoff = date(2026, 12, 15)
+    day = min(cutoff, date.fromisoformat(str(as_of)[:10])) if as_of else cutoff
+    ok = [s for s in snaps if date.fromisoformat(s["date"]) <= day
+          and (not s["live"] or s.get("strict_known"))]
     if not ok:
         raise ValueError(f"No rating snapshot on or before {as_of}; earliest is "
                          f"{min(s['date'] for s in snaps)}")
@@ -132,7 +137,8 @@ def distribution(game_info, R, ka, kb, day):
 
 
 def game_info_for(game, R, index, by_token):
-    comp = resolve.competition(game.get("competition", ""), surfaces())
+    event = " ".join(str(game.get(k) or "") for k in ("competition", "round", "stage"))
+    comp = resolve.competition(event, surfaces())
     notes = []
     names = (game.get("home", ""), game.get("away", ""))
     tours = [comp["tour"]] if comp["tour"] else ["M", "W"]
@@ -156,7 +162,16 @@ def game_info_for(game, R, index, by_token):
     return info, keys, notes
 
 
-def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list[dict]:
+def predict(game: dict, contracts: list[dict], as_of: str | None = None, *, variant="base") -> list[dict]:
+    if variant == "schedule":
+        edge_dir = str(HERE / "edge")
+        if edge_dir not in sys.path:
+            sys.path.insert(0, edge_dir)
+        import predict_v2
+        return predict_v2.predict(game, contracts, as_of=as_of)
+    if variant != "base":
+        raise ValueError(f"Unknown tennis variant: {variant}")
+    as_of = forecast_date(game, as_of)
     snap = pick_snapshot(as_of)
     R, index, by_token = state(snap)
     info, keys, notes = game_info_for(game, R, index, by_token)
@@ -209,7 +224,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
         if p is None:
             row.update(p=None, p_push=None, basis="unsupported contract for the tennis model; " + base)
         else:
-            row.update(p=round(min(max(p, 1e-6), 1 - 1e-6), 6), p_push=round(push, 6), basis=base)
+            row.update(p=round(min(max(p, 1e-6), 1 - 1e-6), 10), p_push=round(push, 10), basis=base)
         out.append(row)
     return out
 

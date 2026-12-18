@@ -163,11 +163,9 @@ def walk_boost(d, X, variants=("rating", "ridge_core", "ridge_full", "gbm"), hal
             te = (d.year == Y).to_numpy() & warm
             tr = tr_all
             if tr.sum() > 500 and te.any():
-                Lv = X["L"].to_numpy()
-                Z = X.copy()
-                for c in ["m_rate", "t_rate", "hga", "rdiff", "rsum"]:
-                    Z[c] = Z[c] / Lv
-                Z = Z.drop(columns=["L"]).to_numpy(float)
+                from fitting import gbm_columns, gbm_matrix
+
+                Z, Lv = gbm_matrix(X, gbm_columns(X, tr))
                 for j in range(2):
                     base = X[["m_rate", "t_rate"][j]].to_numpy()
                     tgt = (y[:, j] - base) / Lv

@@ -94,7 +94,8 @@ def test_leakage_as_of_uses_only_earlier_snapshot():
     rows_live = P.predict(g, c)
     check_rows(rows_past)
     assert rows_past[0]["basis"].split("snapshot ")[1][:10] == snap["date"]
-    assert rows_live[0]["basis"].split("snapshot ")[1][:10] == "2026-12-15"
+    assert rows_live[0]["basis"].split("snapshot ")[1][:10] == "2026-11-01"
+    assert rows_live == P.predict(g, c, as_of="2026-12-20")
     with pytest.raises(ValueError):
         P.pick_snapshot("2020-01-01")
 

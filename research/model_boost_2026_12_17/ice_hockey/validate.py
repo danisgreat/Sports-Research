@@ -481,7 +481,7 @@ def cmd_mc(d, params, draws_per_game=1500, seed=20261217):
 
 
 # ------------------------------------------------------------------ book-line final exam
-BOOK = "/tmp/claude-0/s/040641852826/scratchpad/book_lines/BOOK_LINES.csv"
+BOOK = os.path.join(HERE, "..", "book_lines", "BOOK_LINES.csv")
 
 
 def wilson(k, n, z=1.96):
@@ -509,8 +509,9 @@ def _teams(r):
 
 
 def match_games(b, d):
-    """Find each card's game in the results table: same competition, both clubs (either orientation), UTC date
-    within [date-2, date+1] for audited local dates and [date-10, date] for reporting-date upper bounds."""
+    """Use schedule and identity only. Ambiguity leaves the game unmatched."""
+    with open(os.path.join(os.path.dirname(BOOK), "AHL_SCHEDULE.csv"), encoding="utf-8-sig") as f:
+        ahl = {r["card_id"]: r for r in csv.DictReader(f)}
     import predict as PR
     day = (d.ts.to_numpy() // 86400)
     comps = d.comp.to_numpy()
@@ -523,7 +524,7 @@ def match_games(b, d):
         lo, hi = (dday - 10, dday) if "UPPER" in str(r.get("date_basis", "")) else (dday - 2, dday + 1)
         m = np.isin(comps, pool_c) & (day >= lo) & (day <= hi)
         ix = np.where(m)[0]
-        key = (comp, str(r["home"]), str(r["away"]))
+        key = (comp, str(r["home"]), str(r["away"]), dday)
         if key not in cache:
             sub = d.loc[np.isin(comps, pool_c) & (day < dday + 2)]
             lastd = pd.concat([sub[["home", "ts"]].set_axis(["n", "ts"], axis=1),
@@ -532,67 +533,25 @@ def match_games(b, d):
             cache[key] = (PR.resolve_team(str(r["home"]), names, dday), PR.resolve_team(str(r["away"]), names, dday))
         h, a = cache[key]
         hit = [i for i in ix if {d.home.iat[i], d.away.iat[i]} == {h, a}]
-        if hit:
-            i = min(hit, key=lambda j: abs(day[j] - dday))
-            out.append(dict(idx=i, mdate=d.date.iat[i], swapped=d.home.iat[i] != h, mh=h, ma=a, cands=tuple(hit)))
+        if comp == "AHL":
+            # AHL games played late in North America can fall on the following
+            # UTC day. An adjacent game on the same rink is a different fixture.
+            event = ahl.get(r["card_id"])
+            if not event or (event["home"], event["away"]) != (r["home"], r["away"]):
+                hit = []
+            else:
+                hit = [
+                    i for i in hit
+                    if d.home.iat[i] == h and d.away.iat[i] == a
+                    and pd.Timestamp(int(d.ts.iat[i]), unit="s", tz="UTC")
+                    .tz_convert(event["venue_zone"]).date().isoformat() == event["local_date"]
+                ]
+        if len(hit) == 1:
+            i = hit[0]
+            out.append(dict(idx=i, mdate=d.date.iat[i], swapped=d.home.iat[i] != h, mh=h, ma=a))
         else:
-            out.append(dict(idx=-1, mdate=None, swapped=False, mh=h, ma=a, cands=()))
-    m = pd.DataFrame(out, index=b.index)
-    # series (same two clubs on consecutive days): the logged grades identify which game the card was about. Each
-    # card's game is the candidate whose final score reproduces the most logged grades (ties: nearest date, then
-    # the earlier game). The score is used only to identify the game, never in a prediction.
-    for _, grp in b.groupby(["card_id", "home", "away"]).groups.items():
-        cands = m.loc[grp[0], "cands"]
-        if len(cands) < 2:
-            continue
-        dday = int(pd.Timestamp(str(b.loc[grp[0], "date"])[:10]).timestamp() // 86400)
-        h = m.loc[grp[0], "mh"]
-        best = None
-        for i in cands:
-            sw = d.home.iat[i] != h
-            g = d.iloc[i]
-            sc = 0
-            for j in grp:
-                r = b.loc[j]
-                res = str(r["result"]).upper()
-                if res not in ("WIN", "LOSS", "PUSH") or str(r["family"]).upper() not in ("HANDICAP", "WINNER", "TOTAL"):
-                    continue
-                sc += _actual(dict(swapped=sw, family=str(r["family"]).upper(), side=str(r["side"]).upper(),
-                                   line="" if pd.isna(r["line"]) else str(r["line"])), g) == res
-            key = (sc, -abs(day[i] - dday), -day[i])
-            if best is None or key > best[0]:
-                best = (key, i, sw)
-        for j in grp:
-            m.loc[j, ["idx", "mdate", "swapped"]] = [best[1], d.date.iat[best[1]], best[2]]
-    m["idx"] = m["idx"].astype(int)
-    return m.drop(columns="cands")
-
-
-def repair_book_rows(b):
-    """BOOK_LINES rows whose line is 20.0 on a goals TOTAL/TEAM_TOTAL are team handicaps that the builder mis-parsed
-    (contract text "Liberec U20 +1.5 goals", "complement of: MHK Aktobe U20 +4.5"). Rebuild them as HANDICAP rows
-    on the named club with the signed line from the text (complements: the other club, line negated). The logged
-    result and synthetic flag are kept."""
-    import re as _re
-    import difflib as _dl
-    b = b.copy()
-    b["repaired"] = 0
-    bad = b.family.isin(["TOTAL", "TEAM_TOTAL"]) & (pd.to_numeric(b.line, errors="coerce") >= 15)
-    for j in b.index[bad]:
-        txt = str(b.at[j, "contract"])
-        comp = txt.startswith("complement of:")
-        body = txt.split(":", 1)[1].strip() if comp else txt
-        mm = _re.search(r"^(.*?)\s([+-]\d+(?:\.\d+)?)\b", body)
-        if not mm:
-            b.at[j, "repaired"] = -1
-            continue
-        team, ln = mm.group(1).strip(), float(mm.group(2))
-        sim = lambda x: _dl.SequenceMatcher(None, team.lower(), str(x).lower()).ratio()  # noqa: E731
-        side = "HOME" if sim(b.at[j, "home"]) >= sim(b.at[j, "away"]) else "AWAY"
-        if comp:
-            side, ln = ("AWAY" if side == "HOME" else "HOME"), -ln
-        b.loc[j, ["family", "side", "line", "repaired"]] = ["HANDICAP", side, ln, 1]
-    return b
+            out.append(dict(idx=-1, mdate=None, swapped=False, mh=h, ma=a))
+    return pd.DataFrame(out, index=b.index)
 
 
 def _actual(row, g):
@@ -617,7 +576,11 @@ def cmd_book(path=BOOK, seed=7, n_boot=200000):
         return None
     b = pd.read_csv(path)
     b = b[b["sport"].astype(str).str.contains("hockey", case=False)].copy()
-    b = repair_book_rows(b)
+    if b.empty:
+        raise ValueError("No hockey rows in exam")
+    if (b.family.isin(["TOTAL", "TEAM_TOTAL"]) & b.contract.str.contains(
+            r"(?i)\bu\d{2}\s*[+−-]\d", na=False)).any():
+        raise ValueError("Stale youth handicaps. Rebuild the exam with book_lines/build.py")
     d = load()
     mt = match_games(b, d)
     b = b.join(mt)

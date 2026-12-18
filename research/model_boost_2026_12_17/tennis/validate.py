@@ -85,6 +85,9 @@ def mtb_flags(t):
 
 def load_table():
     t = pd.read_parquet(PRIVATE / "table.parquet")
+    stale_rounds = t["round"].eq("QF") & t.level.isin(["GQ", "TQ", "CHQ", "W125Q"])
+    if stale_rounds.any() or (pd.to_datetime(t.known) > LIVE_DATE).any():
+        raise ValueError("Legacy tennis table: rebuild data and features before fitting.")
     t["mtb"], t["mtb_event"] = mtb_flags(t)
     return M.prepare(t)
 
@@ -393,13 +396,12 @@ def final():
         snaps_meta.append({"date": d, "file": f, "live": False, "ctx": ctx, "players": len(df),
                            "rule": "results known on or before the date (tournament-dated rows +21 days)"})
     live_o = date.fromisoformat(LIVE_DATE).toordinal()
-    t2 = t[t.day_ord <= live_o].copy()
-    t2["known_live"] = np.minimum(t2.known_ord, t2.day_ord + 1)
-    _, _, snaps2 = MM.run_online(t2, TUNED, checkpoints=[live_o], known_col="known_live")
+    t2 = t[(t.day_ord <= live_o) & (t.known_ord <= live_o)].copy()
+    _, _, snaps2 = MM.run_online(t2, TUNED, checkpoints=[live_o])
     df, ctx = snaps2[live_o]
     write_state(df, HERE / f"state_{LIVE_DATE}_live.csv.gz")
     snaps_meta.append({"date": LIVE_DATE, "file": f"state_{LIVE_DATE}_live.csv.gz", "live": True, "ctx": ctx,
-                       "players": len(df), "rule": "every result played up to 14 Dec 2026 (estimated playing day)"})
+                       "players": len(df), "rule": "results known on or before the date (tournament-dated rows +21 days)", "strict_known": True})
     # surfaces: tournament-name tokens -> surface of the latest tournament using that token
     # surfaces and levels: tournament-name tokens -> surface and main-draw level of the latest tournament using it
     s = t[t.surface.ne("")].assign(base=t.level.str.replace("Q", "", regex=False))
