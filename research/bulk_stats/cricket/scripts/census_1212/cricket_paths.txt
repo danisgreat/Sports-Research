@@ -1,0 +1,213 @@
+13263
+13263 .info.balls_per_over 6
+13005 .info.city 'Albergaria'
+17273 .info.dates[] '2025-04-07'
+3589 .info.event.group 1
+9967 .info.event.match_number 1
+13263 .info.event.name 'Norway Women tour of Portugal'
+940 .info.event.stage 'Final'
+13263 .info.gender 'female'
+13263 .info.match_type 'T20'
+5927 .info.match_type_number 2223
+1185 .info.missing[] 'umpires'
+128 .info.missing[].powerplays.1[] 'batting'
+112 .info.missing[].powerplays.2[] 'batting'
+11733 .info.officials.match_referees[] 'JJ Crowe'
+8694 .info.officials.reserve_umpires[] 'Rob White'
+5786 .info.officials.tv_umpires[] 'James Middlebrook'
+25310 .info.officials.umpires[] 'GD Lloyd'
+201 .info.outcome.by.innings 1
+6087 .info.outcome.by.runs 16
+6264 .info.outcome.by.wickets 5
+63 .info.outcome.eliminator 'Jharkhand'
+556 .info.outcome.method 'D/L'
+908 .info.outcome.result 'draw'
+12355 .info.outcome.winner 'Portugal'
+11817 .info.overs 20
+9397 .info.player_of_match[] 'K Sequiera'
+293071 .info.players.*[] 'SV Collyer'
+346150 .info.registry.people.* 'e113c6c7'
+13263 .info.registry.venues.* 'ba05ccb6'
+13263 .info.season '2025'
+2 .info.supersubs.Adelaide Strikers 'JW Wells'
+12 .info.supersubs.Brisbane Heat 'SD Heazlett'
+8 .info.supersubs.Hobart Hurricanes 'TH David'
+2 .info.supersubs.Melbourne Renegades 'J Seymour'
+3 .info.supersubs.Melbourne Stars 'LR Morris'
+2 .info.supersubs.Perth Scorchers 'KR Patterson'
+5 .info.supersubs.Sydney Sixers 'L Pope'
+1 .info.supersubs.Sydney Thunder 'AI Ross'
+13263 .info.team_type 'international'
+26526 .info.teams[] 'Portugal'
+13263 .info.toss.decision 'bat'
+42 .info.toss.uncontested True
+13263 .info.toss.winner 'Portugal'
+13263 .info.venue 'Santarem Cricket Ground'
+183 .innings[].absent_hurt[] 'SM Elliott'
+745 .innings[].declared True
+5 .innings[].forfeited True
+2 .innings[].miscounted_overs.0.balls '7'
+7 .innings[].miscounted_overs.1.balls '5'
+1 .innings[].miscounted_overs.1.umpire 'LDVV Silva'
+8 .innings[].miscounted_overs.10.balls 7
+1 .innings[].miscounted_overs.10.umpire 'C Phiri'
+1 .innings[].miscounted_overs.102.balls '7'
+1 .innings[].miscounted_overs.105.balls '7'
+2 .innings[].miscounted_overs.107.balls '7'
+1 .innings[].miscounted_overs.108.balls '7'
+8 .innings[].miscounted_overs.11.balls '7'
+1 .innings[].miscounted_overs.11.umpire 'LS Reifer'
+1 .innings[].miscounted_overs.115.balls '5'
+1 .innings[].miscounted_overs.118.balls '7'
+9 .innings[].miscounted_overs.12.balls '5'
+1 .innings[].miscounted_overs.126.balls '5'
+12 .innings[].miscounted_overs.13.balls '7'
+3 .innings[].miscounted_overs.13.umpire 'CM Tuckett'
+1 .innings[].miscounted_overs.130.balls '5'
+7 .innings[].miscounted_overs.14.balls 7
+1 .innings[].miscounted_overs.14.umpire 'NR Johnstone'
+1 .innings[].miscounted_overs.140.balls '7'
+13 .innings[].miscounted_overs.15.balls 7
+3 .innings[].miscounted_overs.15.umpire 'RSA Palliyaguruge'
+6 .innings[].miscounted_overs.16.balls 7
+1 .innings[].miscounted_overs.16.umpire 'Sharfuddoula'
+1 .innings[].miscounted_overs.160.balls 7
+1 .innings[].miscounted_overs.160.umpire 'Aleem Dar'
+10 .innings[].miscounted_overs.17.balls '5'
+3 .innings[].miscounted_overs.17.umpire 'IO Oyieko'
+12 .innings[].miscounted_overs.18.balls '5'
+1 .innings[].miscounted_overs.18.umpire 'Simon Burns'
+5 .innings[].miscounted_overs.19.balls '5'
+1 .innings[].miscounted_overs.19.umpire 'C Phiri'
+15 .innings[].miscounted_overs.2.balls '6'
+2 .innings[].miscounted_overs.2.umpire 'Morshed Ali Khan'
+2 .innings[].miscounted_overs.20.balls '5'
+1 .innings[].miscounted_overs.20.umpire 'JS Wilson'
+2 .innings[].miscounted_overs.21.balls '7'
+2 .innings[].miscounted_overs.22.balls '7'
+2 .innings[].miscounted_overs.23.balls 7
+1 .innings[].miscounted_overs.23.umpire 'JS Wilson'
+3 .innings[].miscounted_overs.24.balls '5'
+3 .innings[].miscounted_overs.25.balls '5'
+2 .innings[].miscounted_overs.26.balls 7
+2 .innings[].miscounted_overs.26.umpire 'Sharfuddoula'
+2 .innings[].miscounted_overs.27.balls '5'
+1 .innings[].miscounted_overs.27.umpire 'Saleema Imtiaz'
+4 .innings[].miscounted_overs.28.balls '5'
+1 .innings[].miscounted_overs.28.umpire 'Claus Schumacher'
+5 .innings[].miscounted_overs.29.balls '5'
+8 .innings[].miscounted_overs.3.balls '5'
+1 .innings[].miscounted_overs.30.balls '7'
+4 .innings[].miscounted_overs.31.balls '5'
+2 .innings[].miscounted_overs.31.umpire 'AT Holdstock'
+3 .innings[].miscounted_overs.32.balls '7'
+1 .innings[].miscounted_overs.32.umpire 'Mahfuzur Rahman'
+3 .innings[].miscounted_overs.33.balls 5
+1 .innings[].miscounted_overs.33.umpire 'Ahsan Raza'
+2 .innings[].miscounted_overs.34.balls '5'
+1 .innings[].miscounted_overs.34.umpire 'I Chabi'
+3 .innings[].miscounted_overs.35.balls '7'
+1 .innings[].miscounted_overs.35.umpire 'S Redfern'
+4 .innings[].miscounted_overs.36.balls '7'
+1 .innings[].miscounted_overs.37.balls 5
+1 .innings[].miscounted_overs.37.umpire 'LB Gcuma'
+3 .innings[].miscounted_overs.38.balls 5
+1 .innings[].miscounted_overs.38.umpire 'IN Ramage'
+3 .innings[].miscounted_overs.39.balls '7'
+1 .innings[].miscounted_overs.39.umpire 'PA Reynolds'
+7 .innings[].miscounted_overs.4.balls '7'
+2 .innings[].miscounted_overs.40.balls '5'
+2 .innings[].miscounted_overs.41.balls '7'
+3 .innings[].miscounted_overs.42.balls '5'
+2 .innings[].miscounted_overs.43.balls '5'
+1 .innings[].miscounted_overs.43.umpire 'Adriaan van den Dries'
+1 .innings[].miscounted_overs.44.balls '7'
+1 .innings[].miscounted_overs.45.balls '7'
+2 .innings[].miscounted_overs.46.balls 7
+1 .innings[].miscounted_overs.46.umpire 'Sharfuddoula'
+2 .innings[].miscounted_overs.47.balls '5'
+4 .innings[].miscounted_overs.49.balls 7
+1 .innings[].miscounted_overs.49.umpire 'M Erasmus'
+5 .innings[].miscounted_overs.5.balls '7'
+1 .innings[].miscounted_overs.50.balls 7
+1 .innings[].miscounted_overs.50.umpire 'CB Gaffaney'
+2 .innings[].miscounted_overs.54.balls '7'
+1 .innings[].miscounted_overs.55.balls '7'
+1 .innings[].miscounted_overs.56.balls '7'
+1 .innings[].miscounted_overs.59.balls '5'
+8 .innings[].miscounted_overs.6.balls '7'
+1 .innings[].miscounted_overs.6.umpire 'JM Williams'
+1 .innings[].miscounted_overs.60.balls '5'
+1 .innings[].miscounted_overs.61.balls '5'
+1 .innings[].miscounted_overs.66.balls '7'
+9 .innings[].miscounted_overs.7.balls 5
+2 .innings[].miscounted_overs.7.umpire 'TJ Matibiri'
+1 .innings[].miscounted_overs.70.balls '5'
+1 .innings[].miscounted_overs.72.balls '5'
+1 .innings[].miscounted_overs.73.balls '7'
+3 .innings[].miscounted_overs.74.balls '7'
+1 .innings[].miscounted_overs.75.balls '5'
+1 .innings[].miscounted_overs.76.balls '7'
+1 .innings[].miscounted_overs.78.balls '5'
+14 .innings[].miscounted_overs.8.balls 7
+2 .innings[].miscounted_overs.8.umpire 'C Tlou'
+1 .innings[].miscounted_overs.81.balls '5'
+1 .innings[].miscounted_overs.83.balls '7'
+1 .innings[].miscounted_overs.85.balls '5'
+1 .innings[].miscounted_overs.89.balls '7'
+10 .innings[].miscounted_overs.9.balls '5'
+3 .innings[].miscounted_overs.93.balls '7'
+1 .innings[].miscounted_overs.97.balls 7
+1 .innings[].miscounted_overs.97.umpire 'SJ Nogajski'
+5833365 .innings[].overs[].deliveries[].actual_delivery '0.1'
+5833365 .innings[].overs[].deliveries[].batter 'SV Collyer'
+5833365 .innings[].overs[].deliveries[].bowler 'Alina Aslam'
+18927 .innings[].overs[].deliveries[].extras.byes 4
+54306 .innings[].overs[].deliveries[].extras.legbyes 1
+29466 .innings[].overs[].deliveries[].extras.noballs 1
+110 .innings[].overs[].deliveries[].extras.penalty 5
+126354 .innings[].overs[].deliveries[].extras.wides 1
+5833365 .innings[].overs[].deliveries[].non_striker 'SG Luijke'
+3068 .innings[].overs[].deliveries[].over 0
+1272 .innings[].overs[].deliveries[].replacements.match[].in 'TAR Scriven'
+1272 .innings[].overs[].deliveries[].replacements.match[].out 'JH Davey'
+1272 .innings[].overs[].deliveries[].replacements.match[].reason 'injury_substitute'
+1272 .innings[].overs[].deliveries[].replacements.match[].team 'Leicestershire'
+849 .innings[].overs[].deliveries[].replacements.role[].in 'Rehan Ahmed'
+849 .innings[].overs[].deliveries[].replacements.role[].out 'JC Buttler'
+849 .innings[].overs[].deliveries[].replacements.role[].reason 'injury'
+849 .innings[].overs[].deliveries[].replacements.role[].role 'batter'
+11459 .innings[].overs[].deliveries[].review.batter 'BM Duckett'
+11459 .innings[].overs[].deliveries[].review.by 'England'
+11459 .innings[].overs[].deliveries[].review.decision 'struck down'
+7039 .innings[].overs[].deliveries[].review.type 'wicket'
+11326 .innings[].overs[].deliveries[].review.umpire 'GD Lloyd'
+1714 .innings[].overs[].deliveries[].review.umpires_call True
+5833365 .innings[].overs[].deliveries[].runs.batter 0
+5833365 .innings[].overs[].deliveries[].runs.extras 0
+623 .innings[].overs[].deliveries[].runs.non_boundary True
+5833365 .innings[].overs[].deliveries[].runs.total 0
+136419 .innings[].overs[].deliveries[].wickets[].fielders[].name 'Bijeyata Kumari'
+2310 .innings[].overs[].deliveries[].wickets[].fielders[].substitute True
+198923 .innings[].overs[].deliveries[].wickets[].kind 'bowled'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.from 'ikhan'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.ikhan_id 'ec5160d7-8e7c-4f37-8dd5-5f51a54e895f'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.ikhan_short_id 'ec5160d7'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.name 'J Broad'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.original_name 'J Broad'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.type 'person'
+1 .innings[].overs[].deliveries[].wickets[].playeer_out.unique_name 'J Broad'
+198923 .innings[].overs[].deliveries[].wickets[].player_out 'SG Luijke'
+955019 .innings[].overs[].over 0
+9 .innings[].penalty_runs.post 5
+8 .innings[].penalty_runs.pre 5
+30126 .innings[].powerplays[].from 0.1
+30126 .innings[].powerplays[].to 5.6
+30126 .innings[].powerplays[].type 'mandatory'
+132 .innings[].super_over True
+10920 .innings[].target.overs 20
+10920 .innings[].target.runs 110
+28737 .innings[].team 'Portugal'
+13263 .meta.created '2025-04-07'
+13263 .meta.data_version '1.3.0'
+13263 .meta.revision 2

@@ -1,0 +1,1417 @@
+11:44:56 season 2026 listed 380 fulltime 140
+12:04:46 season done 2026
+12:06:36 season 2025 listed 375 fulltime 375
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1331, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1386, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1432, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1381, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1141, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1085, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1527, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 471, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/ssl.py", line 1099, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1395, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/soccer_r2/scripts/off_pl_sdp.py", line 26, in <module>
+    st, b = get(u, f"official/premierleague/sdp/{sea}/{mid}_{kind}.json")
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/soccer_r2/scripts/off_lib.py", line 21, in get
+    st, body = F.get(url, name, refetch=refetch)
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/soccer_r2/scripts/fetchlib.py", line 85, in get
+    with urllib.request.urlopen(req, timeout=60) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1334, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>
+12:12:53 season 2026 listed 380 fulltime 140
+12:12:53 season done 2026
+12:12:53 season 2025 listed 375 fulltime 375
+13:05:24 season done 2025
+13:07:13 season 2024 listed 379 fulltime 379
+14:01:10 season done 2024
+14:03:03 season 2023 listed 380 fulltime 380
+14:57:10 season done 2023
+14:58:58 season 2022 listed 380 fulltime 380
+15:53:02 season done 2022
+15:54:51 season 2021 listed 380 fulltime 380
+16:48:56 season done 2021
+16:48:56 all done
+16:53:33 season 2026 listed 380 fulltime 140
+16:53:34 season done 2026
+16:53:34 season 2025 listed 375 fulltime 375
+16:53:35 season done 2025
+16:53:36 season 2024 listed 379 fulltime 379
+16:53:37 season done 2024
+16:53:37 season 2023 listed 380 fulltime 380
+16:53:38 season done 2023
+16:53:38 season 2022 listed 380 fulltime 380
+16:53:39 season done 2022
+16:53:39 season 2021 listed 380 fulltime 380
+16:53:40 season done 2021
+16:53:40 all done
+17:03:33 season 2026 listed 380 fulltime 140
+17:03:34 season done 2026
+17:03:35 season 2025 listed 375 fulltime 375
+17:03:37 season done 2025
+17:03:37 season 2024 listed 379 fulltime 379
+17:03:40 season done 2024
+17:03:40 season 2023 listed 380 fulltime 380
+17:03:42 season done 2023
+17:03:42 season 2022 listed 380 fulltime 380
+17:03:43 season done 2022
+17:03:43 season 2021 listed 380 fulltime 380
+17:03:44 season done 2021
+17:03:44 all done
+17:23:40 season 2026 listed 380 fulltime 140
+17:23:41 season done 2026
+17:23:41 season 2025 listed 375 fulltime 375
+17:23:43 season done 2025
+17:23:43 season 2024 listed 379 fulltime 379
+17:23:45 season done 2024
+17:23:45 season 2023 listed 380 fulltime 380
+17:23:46 season done 2023
+17:23:46 season 2022 listed 380 fulltime 380
+17:23:47 season done 2022
+17:23:47 season 2021 listed 380 fulltime 380
+17:23:48 season done 2021
+17:23:48 all done
+17:33:40 season 2026 listed 380 fulltime 140
+17:33:41 season done 2026
+17:33:41 season 2025 listed 375 fulltime 375
+17:33:43 season done 2025
+17:33:43 season 2024 listed 379 fulltime 379
+17:33:44 season done 2024
+17:33:44 season 2023 listed 380 fulltime 380
+17:33:45 season done 2023
+17:33:45 season 2022 listed 380 fulltime 380
+17:33:46 season done 2022
+17:33:46 season 2021 listed 380 fulltime 380
+17:33:47 season done 2021
+17:33:47 all done
+17:53:45 season 2026 listed 380 fulltime 140
+17:53:46 season done 2026
+17:53:46 season 2025 listed 375 fulltime 375
+17:53:47 season done 2025
+17:53:47 season 2024 listed 379 fulltime 379
+17:53:48 season done 2024
+17:53:48 season 2023 listed 380 fulltime 380
+17:53:49 season done 2023
+17:53:49 season 2022 listed 380 fulltime 380
+17:53:50 season done 2022
+17:53:50 season 2021 listed 380 fulltime 380
+17:53:51 season done 2021
+17:53:51 all done
+18:03:47 season 2026 listed 380 fulltime 140
+18:03:47 season done 2026
+18:03:47 season 2025 listed 375 fulltime 375
+18:03:49 season done 2025
+18:03:49 season 2024 listed 379 fulltime 379
+18:03:50 season done 2024
+18:03:50 season 2023 listed 380 fulltime 380
+18:03:50 season done 2023
+18:03:51 season 2022 listed 380 fulltime 380
+18:03:52 season done 2022
+18:03:52 season 2021 listed 380 fulltime 380
+18:03:52 season done 2021
+18:03:52 all done
+18:12:22 season 2026 listed 380 fulltime 140
+18:12:23 season done 2026
+18:12:23 season 2025 listed 375 fulltime 375
+18:12:24 season done 2025
+18:12:25 season 2024 listed 379 fulltime 379
+18:12:25 season done 2024
+18:12:25 season 2023 listed 380 fulltime 380
+18:12:26 season done 2023
+18:12:26 season 2022 listed 380 fulltime 380
+18:12:27 season done 2022
+18:12:27 season 2021 listed 380 fulltime 380
+18:12:27 season done 2021
+18:12:27 all done
+18:23:50 season 2026 listed 380 fulltime 140
+18:23:50 season done 2026
+18:23:50 season 2025 listed 375 fulltime 375
+18:23:51 season done 2025
+18:23:51 season 2024 listed 379 fulltime 379
+18:23:52 season done 2024
+18:23:52 season 2023 listed 380 fulltime 380
+18:23:53 season done 2023
+18:23:53 season 2022 listed 380 fulltime 380
+18:23:54 season done 2022
+18:23:54 season 2021 listed 380 fulltime 380
+18:23:55 season done 2021
+18:23:55 all done
+18:28:53 season 2026 listed 380 fulltime 140
+18:29:52 season done 2026
+18:29:56 season 2025 listed 375 fulltime 375
+18:30:50 season done 2025
+18:30:52 season 2024 listed 379 fulltime 379
+18:31:21 season done 2024
+18:31:21 season 2023 listed 380 fulltime 380
+18:31:27 season done 2023
+18:31:27 season 2022 listed 380 fulltime 380
+18:31:29 season done 2022
+18:31:29 season 2021 listed 380 fulltime 380
+18:31:32 season done 2021
+18:31:32 all done
+18:39:47 season 2026 listed 380 fulltime 140
+18:39:47 season done 2026
+18:39:47 season 2025 listed 375 fulltime 375
+18:39:49 season done 2025
+18:39:49 season 2024 listed 379 fulltime 379
+18:39:50 season done 2024
+18:39:50 season 2023 listed 380 fulltime 380
+18:39:51 season done 2023
+18:39:51 season 2022 listed 380 fulltime 380
+18:39:52 season done 2022
+18:39:52 season 2021 listed 380 fulltime 380
+18:39:53 season done 2021
+18:39:53 all done
+18:49:48 season 2026 listed 380 fulltime 140
+18:49:49 season done 2026
+18:49:49 season 2025 listed 375 fulltime 375
+18:49:51 season done 2025
+18:49:51 season 2024 listed 379 fulltime 379
+18:49:52 season done 2024
+18:49:52 season 2023 listed 380 fulltime 380
+18:49:53 season done 2023
+18:49:53 season 2022 listed 380 fulltime 380
+18:49:54 season done 2022
+18:49:54 season 2021 listed 380 fulltime 380
+18:49:55 season done 2021
+18:49:55 all done
+19:09:53 season 2026 listed 380 fulltime 140
+19:09:53 season done 2026
+19:09:53 season 2025 listed 375 fulltime 375
+19:09:55 season done 2025
+19:09:55 season 2024 listed 379 fulltime 379
+19:09:56 season done 2024
+19:09:56 season 2023 listed 380 fulltime 380
+19:09:57 season done 2023
+19:09:57 season 2022 listed 380 fulltime 380
+19:09:58 season done 2022
+19:09:58 season 2021 listed 380 fulltime 380
+19:09:59 season done 2021
+19:09:59 all done
+19:19:54 season 2026 listed 380 fulltime 140
+19:19:55 season done 2026
+19:19:56 season 2025 listed 375 fulltime 375
+19:19:57 season done 2025
+19:19:57 season 2024 listed 379 fulltime 379
+19:19:58 season done 2024
+19:19:58 season 2023 listed 380 fulltime 380
+19:19:59 season done 2023
+19:19:59 season 2022 listed 380 fulltime 380
+19:20:00 season done 2022
+19:20:00 season 2021 listed 380 fulltime 380
+19:20:01 season done 2021
+19:20:01 all done
+19:39:58 season 2026 listed 380 fulltime 140
+19:39:59 season done 2026
+19:39:59 season 2025 listed 375 fulltime 375
+19:40:00 season done 2025
+19:40:00 season 2024 listed 379 fulltime 379
+19:40:02 season done 2024
+19:40:02 season 2023 listed 380 fulltime 380
+19:40:03 season done 2023
+19:40:03 season 2022 listed 380 fulltime 380
+19:40:04 season done 2022
+19:40:04 season 2021 listed 380 fulltime 380
+19:40:05 season done 2021
+19:40:05 all done
+19:49:59 season 2026 listed 380 fulltime 140
+19:50:00 season done 2026
+19:50:00 season 2025 listed 375 fulltime 375
+19:50:01 season done 2025
+19:50:01 season 2024 listed 379 fulltime 379
+19:50:02 season done 2024
+19:50:02 season 2023 listed 380 fulltime 380
+19:50:03 season done 2023
+19:50:03 season 2022 listed 380 fulltime 380
+19:50:04 season done 2022
+19:50:04 season 2021 listed 380 fulltime 380
+19:50:05 season done 2021
+19:50:05 all done
+20:10:04 season 2026 listed 380 fulltime 140
+20:10:04 season done 2026
+20:10:04 season 2025 listed 375 fulltime 375
+20:10:06 season done 2025
+20:10:06 season 2024 listed 379 fulltime 379
+20:10:07 season done 2024
+20:10:07 season 2023 listed 380 fulltime 380
+20:10:08 season done 2023
+20:10:08 season 2022 listed 380 fulltime 380
+20:10:09 season done 2022
+20:10:09 season 2021 listed 380 fulltime 380
+20:10:10 season done 2021
+20:10:10 all done
+20:20:05 season 2026 listed 380 fulltime 140
+20:20:05 season done 2026
+20:20:05 season 2025 listed 375 fulltime 375
+20:20:07 season done 2025
+20:20:07 season 2024 listed 379 fulltime 379
+20:20:08 season done 2024
+20:20:08 season 2023 listed 380 fulltime 380
+20:20:09 season done 2023
+20:20:09 season 2022 listed 380 fulltime 380
+20:20:10 season done 2022
+20:20:10 season 2021 listed 380 fulltime 380
+20:20:11 season done 2021
+20:20:11 all done
+20:40:12 season 2026 listed 380 fulltime 140
+20:40:12 season done 2026
+20:40:13 season 2025 listed 375 fulltime 375
+20:40:14 season done 2025
+20:40:14 season 2024 listed 379 fulltime 379
+20:40:15 season done 2024
+20:40:15 season 2023 listed 380 fulltime 380
+20:40:16 season done 2023
+20:40:16 season 2022 listed 380 fulltime 380
+20:40:17 season done 2022
+20:40:17 season 2021 listed 380 fulltime 380
+20:40:18 season done 2021
+20:40:18 all done
+20:50:13 season 2026 listed 380 fulltime 140
+20:50:14 season done 2026
+20:50:14 season 2025 listed 375 fulltime 375
+20:50:15 season done 2025
+20:50:15 season 2024 listed 379 fulltime 379
+20:50:16 season done 2024
+20:50:16 season 2023 listed 380 fulltime 380
+20:50:17 season done 2023
+20:50:17 season 2022 listed 380 fulltime 380
+20:50:18 season done 2022
+20:50:18 season 2021 listed 380 fulltime 380
+20:50:18 season done 2021
+20:50:18 all done
+21:10:20 season 2026 listed 380 fulltime 140
+21:10:21 season done 2026
+21:10:21 season 2025 listed 375 fulltime 375
+21:10:23 season done 2025
+21:10:23 season 2024 listed 379 fulltime 379
+21:10:24 season done 2024
+21:10:24 season 2023 listed 380 fulltime 380
+21:10:25 season done 2023
+21:10:25 season 2022 listed 380 fulltime 380
+21:10:25 season done 2022
+21:10:25 season 2021 listed 380 fulltime 380
+21:10:26 season done 2021
+21:10:26 all done
+21:12:20 season 2026 listed 380 fulltime 140
+21:12:21 season done 2026
+21:12:21 season 2025 listed 375 fulltime 375
+21:12:22 season done 2025
+21:12:22 season 2024 listed 379 fulltime 379
+21:12:23 season done 2024
+21:12:23 season 2023 listed 380 fulltime 380
+21:12:23 season done 2023
+21:12:23 season 2022 listed 380 fulltime 380
+21:12:24 season done 2022
+21:12:24 season 2021 listed 380 fulltime 380
+21:12:24 season done 2021
+21:12:24 all done
+21:20:21 season 2026 listed 380 fulltime 140
+21:20:22 season done 2026
+21:20:22 season 2025 listed 375 fulltime 375
+21:20:24 season done 2025
+21:20:24 season 2024 listed 379 fulltime 379
+21:20:25 season done 2024
+21:20:25 season 2023 listed 380 fulltime 380
+21:20:26 season done 2023
+21:20:26 season 2022 listed 380 fulltime 380
+21:20:27 season done 2022
+21:20:27 season 2021 listed 380 fulltime 380
+21:20:28 season done 2021
+21:20:28 all done
+21:49:46 season 2026 listed 380 fulltime 140
+21:49:46 season done 2026
+21:49:46 season 2025 listed 375 fulltime 375
+21:49:48 season done 2025
+21:49:48 season 2024 listed 379 fulltime 379
+21:49:49 season done 2024
+21:49:49 season 2023 listed 380 fulltime 380
+21:49:49 season done 2023
+21:49:49 season 2022 listed 380 fulltime 380
+21:49:50 season done 2022
+21:49:50 season 2021 listed 380 fulltime 380
+21:49:50 season done 2021
+21:49:50 all done
+21:56:48 season 2026 listed 380 fulltime 140
+21:56:58 season done 2026
+21:57:05 season 2025 listed 380 fulltime 380
+21:57:49 season done 2025
+21:57:52 season 2024 listed 380 fulltime 380
+21:58:01 season done 2024
+21:58:01 all done
+21:58:06 season 2023 listed 380 fulltime 380
+21:58:07 season done 2023
+21:58:07 season 2022 listed 380 fulltime 380
+21:58:07 season done 2022
+21:58:07 season 2021 listed 380 fulltime 380
+21:58:07 season done 2021
+21:58:07 all done
+21:59:47 season 2026 listed 380 fulltime 140
+21:59:48 season done 2026
+21:59:48 season 2025 listed 380 fulltime 380
+21:59:50 season done 2025
+21:59:50 season 2024 listed 380 fulltime 380
+21:59:50 season done 2024
+21:59:51 season 2023 listed 380 fulltime 380
+21:59:51 season done 2023
+21:59:51 season 2022 listed 380 fulltime 380
+21:59:52 season done 2022
+21:59:52 season 2021 listed 380 fulltime 380
+21:59:53 season done 2021
+21:59:53 all done
+22:19:56 season 2026 listed 380 fulltime 140
+22:19:57 season done 2026
+22:19:57 season 2025 listed 380 fulltime 380
+22:19:58 season done 2025
+22:19:58 season 2024 listed 380 fulltime 380
+22:19:59 season done 2024
+22:19:59 season 2023 listed 380 fulltime 380
+22:20:00 season done 2023
+22:20:00 season 2022 listed 380 fulltime 380
+22:20:01 season done 2022
+22:20:01 season 2021 listed 380 fulltime 380
+22:20:01 season done 2021
+22:20:01 all done
+22:29:57 season 2026 listed 380 fulltime 140
+22:29:58 season done 2026
+22:29:58 season 2025 listed 380 fulltime 380
+22:29:59 season done 2025
+22:29:59 season 2024 listed 380 fulltime 380
+22:30:00 season done 2024
+22:30:00 season 2023 listed 380 fulltime 380
+22:30:00 season done 2023
+22:30:00 season 2022 listed 380 fulltime 380
+22:30:01 season done 2022
+22:30:01 season 2021 listed 380 fulltime 380
+22:30:02 season done 2021
+22:30:02 all done
+22:50:02 season 2026 listed 380 fulltime 140
+22:50:03 season done 2026
+22:50:03 season 2025 listed 380 fulltime 380
+22:50:05 season done 2025
+22:50:05 season 2024 listed 380 fulltime 380
+22:50:06 season done 2024
+22:50:06 season 2023 listed 380 fulltime 380
+22:50:07 season done 2023
+22:50:07 season 2022 listed 380 fulltime 380
+22:50:07 season done 2022
+22:50:07 season 2021 listed 380 fulltime 380
+22:50:08 season done 2021
+22:50:08 all done
+23:00:04 season 2026 listed 380 fulltime 140
+23:00:05 season done 2026
+23:00:05 season 2025 listed 380 fulltime 380
+23:00:06 season done 2025
+23:00:06 season 2024 listed 380 fulltime 380
+23:00:07 season done 2024
+23:00:07 season 2023 listed 380 fulltime 380
+23:00:08 season done 2023
+23:00:08 season 2022 listed 380 fulltime 380
+23:00:09 season done 2022
+23:00:09 season 2021 listed 380 fulltime 380
+23:00:10 season done 2021
+23:00:10 all done
+23:20:12 season 2026 listed 380 fulltime 140
+23:20:13 season done 2026
+23:20:13 season 2025 listed 380 fulltime 380
+23:20:15 season done 2025
+23:20:15 season 2024 listed 380 fulltime 380
+23:20:16 season done 2024
+23:20:16 season 2023 listed 380 fulltime 380
+23:20:17 season done 2023
+23:20:17 season 2022 listed 380 fulltime 380
+23:20:18 season done 2022
+23:20:18 season 2021 listed 380 fulltime 380
+23:20:19 season done 2021
+23:20:19 all done
+23:30:14 season 2026 listed 380 fulltime 140
+23:30:15 season done 2026
+23:30:15 season 2025 listed 380 fulltime 380
+23:30:17 season done 2025
+23:30:17 season 2024 listed 380 fulltime 380
+23:30:18 season done 2024
+23:30:18 season 2023 listed 380 fulltime 380
+23:30:19 season done 2023
+23:30:19 season 2022 listed 380 fulltime 380
+23:30:20 season done 2022
+23:30:20 season 2021 listed 380 fulltime 380
+23:30:21 season done 2021
+23:30:21 all done
+23:50:19 season 2026 listed 380 fulltime 140
+23:50:20 season done 2026
+23:50:20 season 2025 listed 380 fulltime 380
+23:50:22 season done 2025
+23:50:22 season 2024 listed 380 fulltime 380
+23:50:23 season done 2024
+23:50:23 season 2023 listed 380 fulltime 380
+23:50:24 season done 2023
+23:50:24 season 2022 listed 380 fulltime 380
+23:50:25 season done 2022
+23:50:25 season 2021 listed 380 fulltime 380
+23:50:26 season done 2021
+23:50:26 all done
+00:00:21 season 2026 listed 380 fulltime 140
+00:00:22 season done 2026
+00:00:22 season 2025 listed 380 fulltime 380
+00:00:23 season done 2025
+00:00:23 season 2024 listed 380 fulltime 380
+00:00:24 season done 2024
+00:00:24 season 2023 listed 380 fulltime 380
+00:00:25 season done 2023
+00:00:25 season 2022 listed 380 fulltime 380
+00:00:26 season done 2022
+00:00:26 season 2021 listed 380 fulltime 380
+00:00:27 season done 2021
+00:00:27 all done
+00:12:28 season 2026 listed 380 fulltime 140
+00:12:29 season done 2026
+00:12:30 season 2025 listed 380 fulltime 380
+00:12:31 season done 2025
+00:12:31 season 2024 listed 380 fulltime 380
+00:12:32 season done 2024
+00:12:32 season 2023 listed 380 fulltime 380
+00:12:33 season done 2023
+00:12:33 season 2022 listed 380 fulltime 380
+00:12:34 season done 2022
+00:12:34 season 2021 listed 380 fulltime 380
+00:12:35 season done 2021
+00:12:35 all done
+00:20:25 season 2026 listed 380 fulltime 140
+00:20:26 season done 2026
+00:20:27 season 2025 listed 380 fulltime 380
+00:20:28 season done 2025
+00:20:28 season 2024 listed 380 fulltime 380
+00:20:29 season done 2024
+00:20:29 season 2023 listed 380 fulltime 380
+00:20:30 season done 2023
+00:20:30 season 2022 listed 380 fulltime 380
+00:20:31 season done 2022
+00:20:31 season 2021 listed 380 fulltime 380
+00:20:32 season done 2021
+00:20:32 all done
+00:30:27 season 2026 listed 380 fulltime 140
+00:30:27 season done 2026
+00:30:28 season 2025 listed 380 fulltime 380
+00:30:29 season done 2025
+00:30:29 season 2024 listed 380 fulltime 380
+00:30:29 season done 2024
+00:30:29 season 2023 listed 380 fulltime 380
+00:30:30 season done 2023
+00:30:30 season 2022 listed 380 fulltime 380
+00:30:30 season done 2022
+00:30:31 season 2021 listed 380 fulltime 380
+00:30:31 season done 2021
+00:30:31 all done
+00:43:56 season 2026 listed 380 fulltime 140
+00:44:58 season done 2026
+00:45:06 season 2025 listed 380 fulltime 380
+00:46:21 season done 2025
+00:46:23 season 2024 listed 380 fulltime 380
+00:46:51 season done 2024
+00:46:51 season 2023 listed 380 fulltime 380
+00:46:56 season done 2023
+00:46:57 season 2022 listed 380 fulltime 380
+00:47:00 season done 2022
+00:47:00 season 2021 listed 380 fulltime 380
+00:47:02 season done 2021
+00:47:02 all done
+00:53:26 season 2026 listed 380 fulltime 140
+00:53:27 season done 2026
+00:53:27 season 2025 listed 380 fulltime 380
+00:53:29 season done 2025
+00:53:29 season 2024 listed 380 fulltime 380
+00:53:30 season done 2024
+00:53:30 season 2023 listed 380 fulltime 380
+00:53:31 season done 2023
+00:53:31 season 2022 listed 380 fulltime 380
+00:53:33 season done 2022
+00:53:33 season 2021 listed 380 fulltime 380
+00:53:33 season done 2021
+00:53:33 all done
+01:03:28 season 2026 listed 380 fulltime 140
+01:03:29 season done 2026
+01:03:29 season 2025 listed 380 fulltime 380
+01:03:31 season done 2025
+01:03:31 season 2024 listed 380 fulltime 380
+01:03:32 season done 2024
+01:03:32 season 2023 listed 380 fulltime 380
+01:03:33 season done 2023
+01:03:33 season 2022 listed 380 fulltime 380
+01:03:33 season done 2022
+01:03:33 season 2021 listed 380 fulltime 380
+01:03:34 season done 2021
+01:03:34 all done
+01:23:32 season 2026 listed 380 fulltime 140
+01:23:32 season done 2026
+01:23:33 season 2025 listed 380 fulltime 380
+01:23:34 season done 2025
+01:23:34 season 2024 listed 380 fulltime 380
+01:23:35 season done 2024
+01:23:35 season 2023 listed 380 fulltime 380
+01:23:36 season done 2023
+01:23:36 season 2022 listed 380 fulltime 380
+01:23:37 season done 2022
+01:23:37 season 2021 listed 380 fulltime 380
+01:23:38 season done 2021
+01:23:38 all done
+01:33:33 season 2026 listed 380 fulltime 140
+01:33:34 season done 2026
+01:33:34 season 2025 listed 380 fulltime 380
+01:33:36 season done 2025
+01:33:36 season 2024 listed 380 fulltime 380
+01:33:37 season done 2024
+01:33:37 season 2023 listed 380 fulltime 380
+01:33:37 season done 2023
+01:33:37 season 2022 listed 380 fulltime 380
+01:33:38 season done 2022
+01:33:38 season 2021 listed 380 fulltime 380
+01:33:39 season done 2021
+01:33:39 all done
+01:53:36 season 2026 listed 380 fulltime 140
+01:53:37 season done 2026
+01:53:38 season 2025 listed 380 fulltime 380
+01:53:40 season done 2025
+01:53:40 season 2024 listed 380 fulltime 380
+01:53:41 season done 2024
+01:53:41 season 2023 listed 380 fulltime 380
+01:53:42 season done 2023
+01:53:42 season 2022 listed 380 fulltime 380
+01:53:43 season done 2022
+01:53:43 season 2021 listed 380 fulltime 380
+01:53:44 season done 2021
+01:53:44 all done
+02:03:38 season 2026 listed 380 fulltime 140
+02:03:39 season done 2026
+02:03:39 season 2025 listed 380 fulltime 380
+02:03:41 season done 2025
+02:03:41 season 2024 listed 380 fulltime 380
+02:03:42 season done 2024
+02:03:42 season 2023 listed 380 fulltime 380
+02:03:43 season done 2023
+02:03:43 season 2022 listed 380 fulltime 380
+02:03:44 season done 2022
+02:03:44 season 2021 listed 380 fulltime 380
+02:03:45 season done 2021
+02:03:45 all done
+02:23:42 season 2026 listed 380 fulltime 140
+02:23:43 season done 2026
+02:23:43 season 2025 listed 380 fulltime 380
+02:23:44 season done 2025
+02:23:44 season 2024 listed 380 fulltime 380
+02:23:46 season done 2024
+02:23:46 season 2023 listed 380 fulltime 380
+02:23:47 season done 2023
+02:23:47 season 2022 listed 380 fulltime 380
+02:23:47 season done 2022
+02:23:47 season 2021 listed 380 fulltime 380
+02:23:48 season done 2021
+02:23:48 all done
+02:33:43 season 2026 listed 380 fulltime 140
+02:33:44 season done 2026
+02:33:44 season 2025 listed 380 fulltime 380
+02:33:46 season done 2025
+02:33:46 season 2024 listed 380 fulltime 380
+02:33:47 season done 2024
+02:33:47 season 2023 listed 380 fulltime 380
+02:33:48 season done 2023
+02:33:48 season 2022 listed 380 fulltime 380
+02:33:49 season done 2022
+02:33:49 season 2021 listed 380 fulltime 380
+02:33:49 season done 2021
+02:33:49 all done
+02:53:49 season 2026 listed 380 fulltime 140
+02:53:49 season done 2026
+02:53:50 season 2025 listed 380 fulltime 380
+02:53:52 season done 2025
+02:53:52 season 2024 listed 380 fulltime 380
+02:53:53 season done 2024
+02:53:53 season 2023 listed 380 fulltime 380
+02:53:54 season done 2023
+02:53:54 season 2022 listed 380 fulltime 380
+02:53:54 season done 2022
+02:53:54 season 2021 listed 380 fulltime 380
+02:53:55 season done 2021
+02:53:55 all done
+03:03:50 season 2026 listed 380 fulltime 140
+03:03:51 season done 2026
+03:03:51 season 2025 listed 380 fulltime 380
+03:03:53 season done 2025
+03:03:53 season 2024 listed 380 fulltime 380
+03:03:55 season done 2024
+03:03:55 season 2023 listed 380 fulltime 380
+03:03:55 season done 2023
+03:03:55 season 2022 listed 380 fulltime 380
+03:03:56 season done 2022
+03:03:56 season 2021 listed 380 fulltime 380
+03:03:57 season done 2021
+03:03:57 all done
+03:12:18 season 2026 listed 380 fulltime 140
+03:12:19 season done 2026
+03:12:19 season 2025 listed 380 fulltime 380
+03:12:21 season done 2025
+03:12:21 season 2024 listed 380 fulltime 380
+03:12:27 season done 2024
+03:12:27 season 2023 listed 380 fulltime 380
+03:12:28 season done 2023
+03:12:29 season 2022 listed 380 fulltime 380
+03:12:30 season done 2022
+03:12:30 season 2021 listed 380 fulltime 380
+03:12:31 season done 2021
+03:12:31 all done
+03:23:54 season 2026 listed 380 fulltime 140
+03:23:55 season done 2026
+03:23:55 season 2025 listed 380 fulltime 380
+03:23:57 season done 2025
+03:23:57 season 2024 listed 380 fulltime 380
+03:23:58 season done 2024
+03:23:58 season 2023 listed 380 fulltime 380
+03:23:59 season done 2023
+03:23:59 season 2022 listed 380 fulltime 380
+03:24:00 season done 2022
+03:24:00 season 2021 listed 380 fulltime 380
+03:24:01 season done 2021
+03:24:01 all done
+03:33:55 season 2026 listed 380 fulltime 140
+03:33:57 season done 2026
+03:33:57 season 2025 listed 380 fulltime 380
+03:33:59 season done 2025
+03:33:59 season 2024 listed 380 fulltime 380
+03:34:00 season done 2024
+03:34:00 season 2023 listed 380 fulltime 380
+03:34:00 season done 2023
+03:34:00 season 2022 listed 380 fulltime 380
+03:34:01 season done 2022
+03:34:01 season 2021 listed 380 fulltime 380
+03:34:02 season done 2021
+03:34:02 all done
+03:53:58 season 2026 listed 380 fulltime 140
+03:53:59 season done 2026
+03:53:59 season 2025 listed 380 fulltime 380
+03:54:01 season done 2025
+03:54:01 season 2024 listed 380 fulltime 380
+03:54:02 season done 2024
+03:54:02 season 2023 listed 380 fulltime 380
+03:54:03 season done 2023
+03:54:03 season 2022 listed 380 fulltime 380
+03:54:04 season done 2022
+03:54:04 season 2021 listed 380 fulltime 380
+03:54:05 season done 2021
+03:54:05 all done
+04:04:00 season 2026 listed 380 fulltime 140
+04:04:01 season done 2026
+04:04:01 season 2025 listed 380 fulltime 380
+04:04:03 season done 2025
+04:04:03 season 2024 listed 380 fulltime 380
+04:04:05 season done 2024
+04:04:05 season 2023 listed 380 fulltime 380
+04:04:07 season done 2023
+04:04:07 season 2022 listed 380 fulltime 380
+04:04:09 season done 2022
+04:04:09 season 2021 listed 380 fulltime 380
+04:04:14 season done 2021
+04:04:14 all done
+04:24:03 season 2026 listed 380 fulltime 140
+04:24:04 season done 2026
+04:24:04 season 2025 listed 380 fulltime 380
+04:24:06 season done 2025
+04:24:06 season 2024 listed 380 fulltime 380
+04:24:07 season done 2024
+04:24:07 season 2023 listed 380 fulltime 380
+04:24:08 season done 2023
+04:24:08 season 2022 listed 380 fulltime 380
+04:24:09 season done 2022
+04:24:09 season 2021 listed 380 fulltime 380
+04:24:10 season done 2021
+04:24:10 all done
+04:34:05 season 2026 listed 380 fulltime 140
+04:34:07 season done 2026
+04:34:07 season 2025 listed 380 fulltime 380
+04:34:09 season done 2025
+04:34:09 season 2024 listed 380 fulltime 380
+04:34:10 season done 2024
+04:34:10 season 2023 listed 380 fulltime 380
+04:34:11 season done 2023
+04:34:11 season 2022 listed 380 fulltime 380
+04:34:12 season done 2022
+04:34:12 season 2021 listed 380 fulltime 380
+04:34:13 season done 2021
+04:34:13 all done
+04:54:08 season 2026 listed 380 fulltime 140
+04:54:10 season done 2026
+04:54:10 season 2025 listed 380 fulltime 380
+04:54:12 season done 2025
+04:54:12 season 2024 listed 380 fulltime 380
+04:54:13 season done 2024
+04:54:13 season 2023 listed 380 fulltime 380
+04:54:14 season done 2023
+04:54:14 season 2022 listed 380 fulltime 380
+04:54:15 season done 2022
+04:54:15 season 2021 listed 380 fulltime 380
+04:54:16 season done 2021
+04:54:16 all done
+05:04:10 season 2026 listed 380 fulltime 140
+05:04:11 season done 2026
+05:04:11 season 2025 listed 380 fulltime 380
+05:04:13 season done 2025
+05:04:13 season 2024 listed 380 fulltime 380
+05:04:14 season done 2024
+05:04:14 season 2023 listed 380 fulltime 380
+05:04:15 season done 2023
+05:04:15 season 2022 listed 380 fulltime 380
+05:04:16 season done 2022
+05:04:16 season 2021 listed 380 fulltime 380
+05:04:17 season done 2021
+05:04:17 all done
+05:24:36 season 2026 listed 380 fulltime 140
+05:24:37 season done 2026
+05:24:37 season 2025 listed 380 fulltime 380
+05:24:39 season done 2025
+05:24:39 season 2024 listed 380 fulltime 380
+05:24:40 season done 2024
+05:24:40 season 2023 listed 380 fulltime 380
+05:24:41 season done 2023
+05:24:41 season 2022 listed 380 fulltime 380
+05:24:42 season done 2022
+05:24:42 season 2021 listed 380 fulltime 380
+05:24:43 season done 2021
+05:24:43 all done
+05:34:38 season 2026 listed 380 fulltime 140
+05:34:39 season done 2026
+05:34:39 season 2025 listed 380 fulltime 380
+05:34:41 season done 2025
+05:34:41 season 2024 listed 380 fulltime 380
+05:34:42 season done 2024
+05:34:42 season 2023 listed 380 fulltime 380
+05:34:43 season done 2023
+05:34:43 season 2022 listed 380 fulltime 380
+05:34:44 season done 2022
+05:34:44 season 2021 listed 380 fulltime 380
+05:34:45 season done 2021
+05:34:45 all done
+05:54:40 season 2026 listed 380 fulltime 140
+05:54:42 season done 2026
+05:54:42 season 2025 listed 380 fulltime 380
+05:54:44 season done 2025
+05:54:44 season 2024 listed 380 fulltime 380
+05:54:45 season done 2024
+05:54:45 season 2023 listed 380 fulltime 380
+05:54:46 season done 2023
+05:54:46 season 2022 listed 380 fulltime 380
+05:54:47 season done 2022
+05:54:47 season 2021 listed 380 fulltime 380
+05:54:48 season done 2021
+05:54:48 all done
+06:04:42 season 2026 listed 380 fulltime 140
+06:04:44 season done 2026
+06:04:44 season 2025 listed 380 fulltime 380
+06:04:46 season done 2025
+06:04:46 season 2024 listed 380 fulltime 380
+06:04:47 season done 2024
+06:04:47 season 2023 listed 380 fulltime 380
+06:04:48 season done 2023
+06:04:48 season 2022 listed 380 fulltime 380
+06:04:49 season done 2022
+06:04:49 season 2021 listed 380 fulltime 380
+06:04:50 season done 2021
+06:04:50 all done
+06:12:27 season 2026 listed 380 fulltime 140
+06:12:28 season done 2026
+06:12:28 season 2025 listed 380 fulltime 380
+06:12:29 season done 2025
+06:12:30 season 2024 listed 380 fulltime 380
+06:12:31 season done 2024
+06:12:31 season 2023 listed 380 fulltime 380
+06:12:32 season done 2023
+06:12:32 season 2022 listed 380 fulltime 380
+06:12:33 season done 2022
+06:12:33 season 2021 listed 380 fulltime 380
+06:12:34 season done 2021
+06:12:34 all done
+06:24:45 season 2026 listed 380 fulltime 140
+06:24:46 season done 2026
+06:24:46 season 2025 listed 380 fulltime 380
+06:24:49 season done 2025
+06:24:49 season 2024 listed 380 fulltime 380
+06:24:50 season done 2024
+06:24:50 season 2023 listed 380 fulltime 380
+06:24:51 season done 2023
+06:24:51 season 2022 listed 380 fulltime 380
+06:24:52 season done 2022
+06:24:52 season 2021 listed 380 fulltime 380
+06:24:53 season done 2021
+06:24:53 all done
+06:34:47 season 2026 listed 380 fulltime 140
+06:34:48 season done 2026
+06:34:48 season 2025 listed 380 fulltime 380
+06:34:50 season done 2025
+06:34:50 season 2024 listed 380 fulltime 380
+06:34:51 season done 2024
+06:34:51 season 2023 listed 380 fulltime 380
+06:34:52 season done 2023
+06:34:52 season 2022 listed 380 fulltime 380
+06:34:53 season done 2022
+06:34:53 season 2021 listed 380 fulltime 380
+06:34:54 season done 2021
+06:34:54 all done
+06:54:50 season 2026 listed 380 fulltime 140
+06:54:51 season done 2026
+06:54:51 season 2025 listed 380 fulltime 380
+06:54:53 season done 2025
+06:54:53 season 2024 listed 380 fulltime 380
+06:54:54 season done 2024
+06:54:54 season 2023 listed 380 fulltime 380
+06:54:55 season done 2023
+06:54:55 season 2022 listed 380 fulltime 380
+06:54:56 season done 2022
+06:54:56 season 2021 listed 380 fulltime 380
+06:54:57 season done 2021
+06:54:57 all done
+07:04:51 season 2026 listed 380 fulltime 140
+07:04:52 season done 2026
+07:04:53 season 2025 listed 380 fulltime 380
+07:04:55 season done 2025
+07:04:55 season 2024 listed 380 fulltime 380
+07:04:57 season done 2024
+07:04:57 season 2023 listed 380 fulltime 380
+07:04:58 season done 2023
+07:04:58 season 2022 listed 380 fulltime 380
+07:04:59 season done 2022
+07:04:59 season 2021 listed 380 fulltime 380
+07:05:00 season done 2021
+07:05:00 all done
+07:24:54 season 2026 listed 380 fulltime 140
+07:24:55 season done 2026
+07:24:55 season 2025 listed 380 fulltime 380
+07:24:58 season done 2025
+07:24:58 season 2024 listed 380 fulltime 380
+07:24:59 season done 2024
+07:24:59 season 2023 listed 380 fulltime 380
+07:25:00 season done 2023
+07:25:00 season 2022 listed 380 fulltime 380
+07:25:01 season done 2022
+07:25:01 season 2021 listed 380 fulltime 380
+07:25:02 season done 2021
+07:25:02 all done
+07:34:56 season 2026 listed 380 fulltime 140
+07:34:57 season done 2026
+07:34:57 season 2025 listed 380 fulltime 380
+07:34:59 season done 2025
+07:34:59 season 2024 listed 380 fulltime 380
+07:35:01 season done 2024
+07:35:01 season 2023 listed 380 fulltime 380
+07:35:01 season done 2023
+07:35:01 season 2022 listed 380 fulltime 380
+07:35:02 season done 2022
+07:35:02 season 2021 listed 380 fulltime 380
+07:35:03 season done 2021
+07:35:03 all done
+07:54:59 season 2026 listed 380 fulltime 140
+07:55:00 season done 2026
+07:55:00 season 2025 listed 380 fulltime 380
+07:55:02 season done 2025
+07:55:02 season 2024 listed 380 fulltime 380
+07:55:04 season done 2024
+07:55:04 season 2023 listed 380 fulltime 380
+07:55:04 season done 2023
+07:55:04 season 2022 listed 380 fulltime 380
+07:55:05 season done 2022
+07:55:05 season 2021 listed 380 fulltime 380
+07:55:06 season done 2021
+07:55:06 all done
+08:05:01 season 2026 listed 380 fulltime 140
+08:05:02 season done 2026
+08:05:02 season 2025 listed 380 fulltime 380
+08:05:04 season done 2025
+08:05:04 season 2024 listed 380 fulltime 380
+08:05:05 season done 2024
+08:05:05 season 2023 listed 380 fulltime 380
+08:05:06 season done 2023
+08:05:06 season 2022 listed 380 fulltime 380
+08:05:07 season done 2022
+08:05:07 season 2021 listed 380 fulltime 380
+08:05:08 season done 2021
+08:05:08 all done
+08:25:04 season 2026 listed 380 fulltime 140
+08:25:05 season done 2026
+08:25:05 season 2025 listed 380 fulltime 380
+08:25:07 season done 2025
+08:25:07 season 2024 listed 380 fulltime 380
+08:25:08 season done 2024
+08:25:08 season 2023 listed 380 fulltime 380
+08:25:09 season done 2023
+08:25:09 season 2022 listed 380 fulltime 380
+08:25:10 season done 2022
+08:25:10 season 2021 listed 380 fulltime 380
+08:25:11 season done 2021
+08:25:11 all done
+08:35:06 season 2026 listed 380 fulltime 140
+08:35:07 season done 2026
+08:35:07 season 2025 listed 380 fulltime 380
+08:35:09 season done 2025
+08:35:09 season 2024 listed 380 fulltime 380
+08:35:10 season done 2024
+08:35:11 season 2023 listed 380 fulltime 380
+08:35:12 season done 2023
+08:35:12 season 2022 listed 380 fulltime 380
+08:35:13 season done 2022
+08:35:13 season 2021 listed 380 fulltime 380
+08:35:14 season done 2021
+08:35:14 all done
+08:55:09 season 2026 listed 380 fulltime 140
+08:55:10 season done 2026
+08:55:10 season 2025 listed 380 fulltime 380
+08:55:12 season done 2025
+08:55:12 season 2024 listed 380 fulltime 380
+08:55:13 season done 2024
+08:55:13 season 2023 listed 380 fulltime 380
+08:55:14 season done 2023
+08:55:14 season 2022 listed 380 fulltime 380
+08:55:15 season done 2022
+08:55:15 season 2021 listed 380 fulltime 380
+08:55:16 season done 2021
+08:55:16 all done
+09:05:10 season 2026 listed 380 fulltime 140
+09:05:11 season done 2026
+09:05:11 season 2025 listed 380 fulltime 380
+09:05:13 season done 2025
+09:05:13 season 2024 listed 380 fulltime 380
+09:05:15 season done 2024
+09:05:15 season 2023 listed 380 fulltime 380
+09:05:16 season done 2023
+09:05:16 season 2022 listed 380 fulltime 380
+09:05:17 season done 2022
+09:05:17 season 2021 listed 380 fulltime 380
+09:05:18 season done 2021
+09:05:18 all done
+09:12:21 season 2026 listed 380 fulltime 140
+09:12:22 season done 2026
+09:12:22 season 2025 listed 380 fulltime 380
+09:12:24 season done 2025
+09:12:24 season 2024 listed 380 fulltime 380
+09:12:25 season done 2024
+09:12:25 season 2023 listed 380 fulltime 380
+09:12:26 season done 2023
+09:12:26 season 2022 listed 380 fulltime 380
+09:12:27 season done 2022
+09:12:27 season 2021 listed 380 fulltime 380
+09:12:28 season done 2021
+09:12:28 all done
+09:25:14 season 2026 listed 380 fulltime 140
+09:25:15 season done 2026
+09:25:15 season 2025 listed 380 fulltime 380
+09:25:17 season done 2025
+09:25:17 season 2024 listed 380 fulltime 380
+09:25:18 season done 2024
+09:25:18 season 2023 listed 380 fulltime 380
+09:25:19 season done 2023
+09:25:19 season 2022 listed 380 fulltime 380
+09:25:20 season done 2022
+09:25:20 season 2021 listed 380 fulltime 380
+09:25:21 season done 2021
+09:25:21 all done
+09:35:16 season 2026 listed 380 fulltime 140
+09:35:17 season done 2026
+09:35:17 season 2025 listed 380 fulltime 380
+09:35:19 season done 2025
+09:35:19 season 2024 listed 380 fulltime 380
+09:35:20 season done 2024
+09:35:20 season 2023 listed 380 fulltime 380
+09:35:21 season done 2023
+09:35:21 season 2022 listed 380 fulltime 380
+09:35:22 season done 2022
+09:35:22 season 2021 listed 380 fulltime 380
+09:35:23 season done 2021
+09:35:23 all done
+09:55:18 season 2026 listed 380 fulltime 140
+09:55:19 season done 2026
+09:55:19 season 2025 listed 380 fulltime 380
+09:55:21 season done 2025
+09:55:21 season 2024 listed 380 fulltime 380
+09:55:22 season done 2024
+09:55:22 season 2023 listed 380 fulltime 380
+09:55:24 season done 2023
+09:55:24 season 2022 listed 380 fulltime 380
+09:55:24 season done 2022
+09:55:25 season 2021 listed 380 fulltime 380
+09:55:25 season done 2021
+09:55:25 all done
+10:05:20 season 2026 listed 380 fulltime 140
+10:05:21 season done 2026
+10:05:21 season 2025 listed 380 fulltime 380
+10:05:23 season done 2025
+10:05:23 season 2024 listed 380 fulltime 380
+10:05:24 season done 2024
+10:05:24 season 2023 listed 380 fulltime 380
+10:05:25 season done 2023
+10:05:25 season 2022 listed 380 fulltime 380
+10:05:26 season done 2022
+10:05:26 season 2021 listed 380 fulltime 380
+10:05:27 season done 2021
+10:05:27 all done
+10:25:34 season 2026 listed 380 fulltime 140
+10:25:35 season done 2026
+10:25:35 season 2025 listed 380 fulltime 380
+10:25:38 season done 2025
+10:25:38 season 2024 listed 380 fulltime 380
+10:25:39 season done 2024
+10:25:39 season 2023 listed 380 fulltime 380
+10:25:40 season done 2023
+10:25:40 season 2022 listed 380 fulltime 380
+10:25:41 season done 2022
+10:25:41 season 2021 listed 380 fulltime 380
+10:25:42 season done 2021
+10:25:42 all done
+10:35:36 season 2026 listed 380 fulltime 140
+10:35:37 season done 2026
+10:35:37 season 2025 listed 380 fulltime 380
+10:35:39 season done 2025
+10:35:39 season 2024 listed 380 fulltime 380
+10:35:40 season done 2024
+10:35:40 season 2023 listed 380 fulltime 380
+10:35:41 season done 2023
+10:35:41 season 2022 listed 380 fulltime 380
+10:35:42 season done 2022
+10:35:42 season 2021 listed 380 fulltime 380
+10:35:43 season done 2021
+10:35:43 all done
+10:55:38 season 2026 listed 380 fulltime 140
+10:55:39 season done 2026
+10:55:39 season 2025 listed 380 fulltime 380
+10:55:42 season done 2025
+10:55:42 season 2024 listed 380 fulltime 380
+10:55:43 season done 2024
+10:55:43 season 2023 listed 380 fulltime 380
+10:55:44 season done 2023
+10:55:44 season 2022 listed 380 fulltime 380
+10:55:45 season done 2022
+10:55:45 season 2021 listed 380 fulltime 380
+10:55:46 season done 2021
+10:55:46 all done
+11:05:41 season 2026 listed 380 fulltime 140
+11:05:42 season done 2026
+11:05:42 season 2025 listed 380 fulltime 380
+11:05:44 season done 2025
+11:05:44 season 2024 listed 380 fulltime 380
+11:05:45 season done 2024
+11:05:45 season 2023 listed 380 fulltime 380
+11:05:46 season done 2023
+11:05:46 season 2022 listed 380 fulltime 380
+11:05:47 season done 2022
+11:05:47 season 2021 listed 380 fulltime 380
+11:05:48 season done 2021
+11:05:48 all done
+11:25:45 season 2026 listed 380 fulltime 140
+11:25:46 season done 2026
+11:25:46 season 2025 listed 380 fulltime 380
+11:25:48 season done 2025
+11:25:48 season 2024 listed 380 fulltime 380
+11:25:49 season done 2024
+11:25:49 season 2023 listed 380 fulltime 380
+11:25:50 season done 2023
+11:25:50 season 2022 listed 380 fulltime 380
+11:25:51 season done 2022
+11:25:51 season 2021 listed 380 fulltime 380
+11:25:52 season done 2021
+11:25:52 all done
+11:35:46 season 2026 listed 380 fulltime 140
+11:35:47 season done 2026
+11:35:47 season 2025 listed 380 fulltime 380
+11:35:49 season done 2025
+11:35:49 season 2024 listed 380 fulltime 380
+11:35:51 season done 2024
+11:35:51 season 2023 listed 380 fulltime 380
+11:35:52 season done 2023
+11:35:52 season 2022 listed 380 fulltime 380
+11:35:52 season done 2022
+11:35:52 season 2021 listed 380 fulltime 380
+11:35:53 season done 2021
+11:35:53 all done
+11:55:50 season 2026 listed 380 fulltime 140
+11:55:51 season done 2026
+11:55:51 season 2025 listed 380 fulltime 380
+11:55:53 season done 2025
+11:55:53 season 2024 listed 380 fulltime 380
+11:55:54 season done 2024
+11:55:54 season 2023 listed 380 fulltime 380
+11:55:55 season done 2023
+11:55:55 season 2022 listed 380 fulltime 380
+11:55:56 season done 2022
+11:55:56 season 2021 listed 380 fulltime 380
+11:55:57 season done 2021
+11:55:57 all done
+12:05:52 season 2026 listed 380 fulltime 140
+12:05:53 season done 2026
+12:05:53 season 2025 listed 380 fulltime 380
+12:05:55 season done 2025
+12:05:55 season 2024 listed 380 fulltime 380
+12:05:56 season done 2024
+12:05:56 season 2023 listed 380 fulltime 380
+12:05:57 season done 2023
+12:05:57 season 2022 listed 380 fulltime 380
+12:05:58 season done 2022
+12:05:58 season 2021 listed 380 fulltime 380
+12:05:59 season done 2021
+12:05:59 all done
+12:12:25 season 2026 listed 380 fulltime 140
+12:12:26 season done 2026
+12:12:26 season 2025 listed 380 fulltime 380
+12:12:28 season done 2025
+12:12:28 season 2024 listed 380 fulltime 380
+12:12:30 season done 2024
+12:12:30 season 2023 listed 380 fulltime 380
+12:12:31 season done 2023
+12:12:31 season 2022 listed 380 fulltime 380
+12:12:32 season done 2022
+12:12:32 season 2021 listed 380 fulltime 380
+12:12:33 season done 2021
+12:12:33 all done
+12:25:57 season 2026 listed 380 fulltime 140
+12:25:58 season done 2026
+12:25:58 season 2025 listed 380 fulltime 380
+12:26:00 season done 2025
+12:26:00 season 2024 listed 380 fulltime 380
+12:26:02 season done 2024
+12:26:02 season 2023 listed 380 fulltime 380
+12:26:02 season done 2023
+12:26:02 season 2022 listed 380 fulltime 380
+12:26:03 season done 2022
+12:26:03 season 2021 listed 380 fulltime 380
+12:26:04 season done 2021
+12:26:04 all done
+12:35:59 season 2026 listed 380 fulltime 140
+12:36:00 season done 2026
+12:36:00 season 2025 listed 380 fulltime 380
+12:36:03 season done 2025
+12:36:03 season 2024 listed 380 fulltime 380
+12:36:04 season done 2024
+12:36:04 season 2023 listed 380 fulltime 380
+12:36:05 season done 2023
+12:36:05 season 2022 listed 380 fulltime 380
+12:36:07 season done 2022
+12:36:07 season 2021 listed 380 fulltime 380
+12:36:08 season done 2021
+12:36:08 all done
+12:56:03 season 2026 listed 380 fulltime 140
+12:56:04 season done 2026
+12:56:04 season 2025 listed 380 fulltime 380
+12:56:06 season done 2025
+12:56:07 season 2024 listed 380 fulltime 380
+12:56:08 season done 2024
+12:56:08 season 2023 listed 380 fulltime 380
+12:56:10 season done 2023
+12:56:10 season 2022 listed 380 fulltime 380
+12:56:11 season done 2022
+12:56:11 season 2021 listed 380 fulltime 380
+12:56:11 season done 2021
+12:56:11 all done
+13:06:05 season 2026 listed 380 fulltime 140
+13:06:07 season done 2026
+13:06:07 season 2025 listed 380 fulltime 380
+13:06:09 season done 2025
+13:06:09 season 2024 listed 380 fulltime 380
+13:06:11 season done 2024
+13:06:11 season 2023 listed 380 fulltime 380
+13:06:12 season done 2023
+13:06:12 season 2022 listed 380 fulltime 380
+13:06:13 season done 2022
+13:06:13 season 2021 listed 380 fulltime 380
+13:06:15 season done 2021
+13:06:15 all done
+15:14:29 season 2026 listed 380 fulltime 140
+15:15:44 season done 2026
+15:15:50 season 2025 listed 380 fulltime 380
+15:17:17 season done 2025
+15:17:20 season 2024 listed 380 fulltime 380
+15:17:55 season done 2024
+15:17:56 season 2023 listed 380 fulltime 380
+15:18:06 season done 2023
+15:18:06 season 2022 listed 380 fulltime 380
+15:18:12 season done 2022
+15:18:13 season 2021 listed 380 fulltime 380
+15:18:15 season done 2021
+15:18:15 all done
+18:13:26 season 2026 listed 380 fulltime 140
+18:14:27 season done 2026
+18:14:35 season 2025 listed 380 fulltime 380
+18:15:54 season done 2025
+18:15:55 season 2024 listed 380 fulltime 380
+18:16:23 season done 2024
+18:16:24 season 2023 listed 380 fulltime 380
+18:16:34 season done 2023
+18:16:34 season 2022 listed 380 fulltime 380
+18:16:38 season done 2022
+18:16:38 season 2021 listed 380 fulltime 380
+18:16:41 season done 2021
+18:16:41 all done
+21:13:31 season 2026 listed 380 fulltime 140
+21:14:23 season done 2026
+21:14:29 season 2025 listed 380 fulltime 380
+21:15:34 season done 2025
+21:15:36 season 2024 listed 380 fulltime 380
+21:16:04 season done 2024
+21:16:05 season 2023 listed 380 fulltime 380
+21:16:15 season done 2023
+21:16:16 season 2022 listed 380 fulltime 380
+21:16:19 season done 2022
+21:16:20 season 2021 listed 380 fulltime 380
+21:16:26 season done 2021
+21:16:26 all done
+00:13:58 season 2026 listed 380 fulltime 140
+00:14:56 season done 2026
+00:15:00 season 2025 listed 380 fulltime 380
+00:16:16 season done 2025
+00:16:18 season 2024 listed 380 fulltime 380
+00:16:46 season done 2024
+00:16:47 season 2023 listed 380 fulltime 380
+00:16:58 season done 2023
+00:16:58 season 2022 listed 380 fulltime 380
+00:17:01 season done 2022
+00:17:01 season 2021 listed 380 fulltime 380
+00:17:13 season done 2021
+00:17:13 all done
+03:12:45 season 2026 listed 380 fulltime 140
+03:13:18 season done 2026
+03:13:20 season 2025 listed 380 fulltime 380
+03:14:07 season done 2025
+03:14:08 season 2024 listed 380 fulltime 380
+03:14:26 season done 2024
+03:14:26 season 2023 listed 380 fulltime 380
+03:14:32 season done 2023
+03:14:32 season 2022 listed 380 fulltime 380
+03:14:38 season done 2022
+03:14:38 season 2021 listed 380 fulltime 380
+03:14:41 season done 2021
+03:14:41 all done
+06:16:04 season 2026 listed 380 fulltime 140
+06:17:46 season done 2026
+06:17:55 season 2025 listed 380 fulltime 380
+06:19:51 season done 2025
+06:19:55 season 2024 listed 380 fulltime 380
+06:20:33 season done 2024
+06:20:33 season 2023 listed 380 fulltime 380
+06:20:44 season done 2023
+06:20:45 season 2022 listed 380 fulltime 380
+06:20:53 season done 2022
+06:20:54 season 2021 listed 380 fulltime 380
+06:21:08 season done 2021
+06:21:08 all done
+07:21:59 season 2026 listed 380 fulltime 140
+07:22:02 season done 2026
+07:22:02 season 2025 listed 380 fulltime 380
+07:22:07 season done 2025
+07:22:07 season 2024 listed 380 fulltime 380
+07:22:11 season done 2024
+07:22:11 season 2023 listed 380 fulltime 380
+07:22:13 season done 2023
+07:22:13 season 2022 listed 380 fulltime 380
+07:22:15 season done 2022
+07:22:15 season 2021 listed 380 fulltime 380
+07:22:17 season done 2021
+07:22:17 all done
+07:33:29 season 2026 listed 380 fulltime 140
+07:33:32 season done 2026
+07:33:32 season 2025 listed 380 fulltime 380
+07:33:36 season done 2025
+07:33:37 season 2024 listed 380 fulltime 380
+07:33:40 season done 2024
+07:33:40 season 2023 listed 380 fulltime 380
+07:33:42 season done 2023
+07:33:42 season 2022 listed 380 fulltime 380
+07:33:44 season done 2022
+07:33:44 season 2021 listed 380 fulltime 380
+07:33:47 season done 2021
+07:33:47 all done
+08:03:18 season 2026 listed 380 fulltime 140
+08:03:20 season done 2026
+08:03:21 season 2025 listed 380 fulltime 380
+08:03:26 season done 2025
+08:03:28 season 2024 listed 380 fulltime 380
+08:03:31 season done 2024
+08:03:31 season 2023 listed 380 fulltime 380
+08:03:34 season done 2023
+08:03:34 season 2022 listed 380 fulltime 380
+08:03:36 season done 2022
+08:03:36 season 2021 listed 380 fulltime 380
+08:03:39 season done 2021
+08:03:39 all done
+08:11:49 season 2026 listed 380 fulltime 140
+08:11:51 season done 2026
+08:11:52 season 2025 listed 380 fulltime 380
+08:11:57 season done 2025
+08:11:57 season 2024 listed 380 fulltime 380
+08:12:01 season done 2024
+08:12:01 season 2023 listed 380 fulltime 380
+08:12:03 season done 2023
+08:12:03 season 2022 listed 380 fulltime 380
+08:12:05 season done 2022
+08:12:05 season 2021 listed 380 fulltime 380
+08:12:08 season done 2021
+08:12:08 all done
+08:39:57 season 2026 listed 380 fulltime 140
+08:40:01 season done 2026
+08:40:01 season 2025 listed 380 fulltime 380
+08:40:08 season done 2025
+08:40:09 season 2024 listed 380 fulltime 380
+08:40:13 season done 2024
+08:40:13 season 2023 listed 380 fulltime 380
+08:40:17 season done 2023
+08:40:17 season 2022 listed 380 fulltime 380
+08:40:20 season done 2022
+08:40:21 season 2021 listed 380 fulltime 380
+08:40:26 season done 2021
+08:40:26 all done

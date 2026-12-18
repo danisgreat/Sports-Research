@@ -1,0 +1,161 @@
+season,team,league,city,name,source_url
+2021,ALS,A,American League,All Stars(A),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,ANA,A,Anaheim,Angels,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,ARI,N,Arizona,Diamondbacks,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,ATL,N,Atlanta,Braves,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,BAL,A,Baltimore,Orioles,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,BOS,A,Boston,Red Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,CHA,A,Chicago,White Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,CHN,N,Chicago,Cubs,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,CIN,N,Cincinnati,Reds,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,CLE,A,Cleveland,Indians,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,COL,N,Colorado,Rockies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,DET,A,Detroit,Tigers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,HOU,A,Houston,Astros,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,KCA,A,Kansas City,Royals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,LAN,N,Los Angeles,Dodgers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,MIA,N,Miami,Marlins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,MIL,N,Milwaukee,Brewers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,MIN,A,Minnesota,Twins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,NLS,N,National League,All Stars(N),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,NYA,A,New York,Yankees,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,NYN,N,New York,Mets,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,OAK,A,Oakland,Athletics,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,PHI,N,Philadelphia,Phillies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,PIT,N,Pittsburgh,Pirates,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,SDN,N,San Diego,Padres,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,SEA,A,Seattle,Mariners,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,SFN,N,San Francisco,Giants,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,SLN,N,St. Louis,Cardinals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,TBA,A,Tampa Bay,Rays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,TEX,A,Texas,Rangers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,TOR,A,Toronto,Blue Jays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2021,WAS,N,Washington,Nationals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2021/TEAM2021
+2022,ALS,A,American League,All Stars(A),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,ANA,A,Anaheim,Angels,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,ARI,N,Arizona,Diamondbacks,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,ATL,N,Atlanta,Braves,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,BAL,A,Baltimore,Orioles,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,BOS,A,Boston,Red Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,CHA,A,Chicago,White Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,CHN,N,Chicago,Cubs,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,CIN,N,Cincinnati,Reds,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,CLE,A,Cleveland,Guardians,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,COL,N,Colorado,Rockies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,DET,A,Detroit,Tigers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,HOU,A,Houston,Astros,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,KCA,A,Kansas City,Royals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,MIN,A,Minnesota,Twins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,LAN,N,Los Angeles,Dodgers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,MIA,N,Miami,Marlins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,MIL,N,Milwaukee,Brewers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,NLS,N,National League,All Stars(N),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,NYA,A,New York,Yankees,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,NYN,N,New York,Mets,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,OAK,A,Oakland,Athletics,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,PHI,N,Philadelphia,Phillies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,PIT,N,Pittsburgh,Pirates,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,SDN,N,San Diego,Padres,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,SEA,A,Seattle,Mariners,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,SFN,N,San Francisco,Giants,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,SLN,N,St. Louis,Cardinals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,TBA,A,Tampa Bay,Rays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,TEX,A,Texas,Rangers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,TOR,A,Toronto,Blue Jays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2022,WAS,N,Washington,Nationals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2022/TEAM2022
+2023,ALS,A,American League,All Stars(A),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,ANA,A,Anaheim,Angels,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,ARI,N,Arizona,Diamondbacks,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,ATL,N,Atlanta,Braves,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,BAL,A,Baltimore,Orioles,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,BOS,A,Boston,Red Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,CHA,A,Chicago,White Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,CHN,N,Chicago,Cubs,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,CIN,N,Cincinnati,Reds,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,CLE,A,Cleveland,Guardians,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,COL,N,Colorado,Rockies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,DET,A,Detroit,Tigers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,HOU,A,Houston,Astros,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,KCA,A,Kansas City,Royals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,LAN,N,Los Angeles,Dodgers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,MIA,N,Miami,Marlins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,MIL,N,Milwaukee,Brewers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,MIN,A,Minnesota,Twins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,NYA,A,New York,Yankees,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,NLS,N,National League,All Stars(N),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,NYN,N,New York,Mets,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,OAK,A,Oakland,Athletics,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,PHI,N,Philadelphia,Phillies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,PIT,N,Pittsburgh,Pirates,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,SDN,N,San Diego,Padres,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,SEA,A,Seattle,Mariners,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,SFN,N,San Francisco,Giants,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,SLN,N,St. Louis,Cardinals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,TBA,A,Tampa Bay,Rays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,TEX,A,Texas,Rangers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,TOR,A,Toronto,Blue Jays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2023,WAS,N,Washington,Nationals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2023/TEAM2023
+2024,ALS,A,American League,All-Stars (A),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,ANA,A,Anaheim,Angels,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,BAL,A,Baltimore,Orioles,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,BOS,A,Boston,Red Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,CHA,A,Chicago,White Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,CLE,A,Cleveland,Guardians,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,DET,A,Detroit,Tigers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,HOU,A,Houston,Astros,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,KCA,A,Kansas City,Royals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,MIN,A,Minnesota,Twins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,NYA,A,New York,Yankees,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,OAK,A,Oakland,Athletics,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,SEA,A,Seattle,Mariners,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,TBA,A,Tampa Bay,Rays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,TEX,A,Texas,Rangers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,TOR,A,Toronto,Blue Jays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,ARI,N,Arizona,Diamondbacks,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,ATL,N,Atlanta,Braves,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,CHN,N,Chicago,Cubs,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,CIN,N,Cincinnati,Reds,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,COL,N,Colorado,Rockies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,LAN,N,Los Angeles,Dodgers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,MIA,N,Miami,Marlins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,MIL,N,Milwaukee,Brewers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,NLS,N,National League,All-Stars (N),https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,NYN,N,New York,Mets,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,PHI,N,Philadelphia,Phillies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,PIT,N,Pittsburgh,Pirates,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,SDN,N,San Diego,Padres,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,SFN,N,San Francisco,Giants,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,SLN,N,St. Louis,Cardinals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2024,WAS,N,Washington,Nationals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2024/TEAM2024
+2025,ALS,A,American League,All-Stars,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,ANA,A,Anaheim,Angels,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,ATH,A,Sacramento,Athletics,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,BAL,A,Baltimore,Orioles,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,BOS,A,Boston,Red Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,CHA,A,Chicago,White Sox,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,CLE,A,Cleveland,Guardians,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,DET,A,Detroit,Tigers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,HOU,A,Houston,Astros,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,KCA,A,Kansas City,Royals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,MIN,A,Minnesota,Twins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,NLS,A,National League,All-Stars,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,NYA,A,New York,Yankees,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,SEA,A,Seattle,Mariners,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,TBA,A,Tampa Bay,Rays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,TEX,A,Texas,Rangers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,TOR,A,Toronto,Blue Jays,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,ARI,N,Arizona,Diamondbacks,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,ATL,N,Atlanta,Braves,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,CHN,N,Chicago,Cubs,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,CIN,N,Cincinnati,Reds,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,COL,N,Colorado,Rockies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,LAN,N,Los Angeles,Dodgers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,MIA,N,Miami,Marlins,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,MIL,N,Milwaukee,Brewers,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,NYN,N,New York,Mets,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,PHI,N,Philadelphia,Phillies,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,PIT,N,Pittsburgh,Pirates,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,SDN,N,San Diego,Padres,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,SFN,N,San Francisco,Giants,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,SLN,N,St. Louis,Cardinals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025
+2025,WAS,N,Washington,Nationals,https://raw.githubusercontent.com/chadwickbureau/retrosheet/master/seasons/2025/TEAM2025

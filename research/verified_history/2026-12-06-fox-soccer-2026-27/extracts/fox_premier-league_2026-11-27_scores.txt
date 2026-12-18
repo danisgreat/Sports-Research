@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-11-27: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-27
+# Original page SHA-256 a7bd6ff2d715b974b73d368504ff81f37d8941fef2914eacf8336a7ef4ea6740 (182258 B), retrieved 2026-12-06T03:26:47+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891184	2026-11-27	Nottingham Forest FC (NF, 3-3-6) 3 - 2 Chelsea FC (CHE, 5-1-6)	FINAL	https://www.foxsports.com/soccer/premier-league-nottingham-vs-chelsea-nov-27-2026-game-boxscore-891184

@@ -1,0 +1,767 @@
+game_id,source_table,sport,competition,game_date,home,away,score,status
+44600,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Toronto Maple Leafs,Nashville Predators,4-5,not_attempted
+44601,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,New Jersey Devils,Utah Mammoth,5-3,not_attempted
+44602,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Montreal Canadiens,Carolina Hurricanes,6-4,not_attempted
+44603,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,New York Rangers,New York Islanders,2-5,not_attempted
+44604,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Detroit Red Wings,Ottawa Senators,3-5,not_attempted
+44605,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Chicago Blackhawks,St. Louis Blues,2-4,not_attempted
+44606,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Buffalo Sabres,Minnesota Wild,2-3,not_attempted
+44607,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Seattle Kraken,Vegas Golden Knights,6-2,not_attempted
+44608,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-06,Los Angeles Kings,Florida Panthers,2-1,not_attempted
+44609,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-07,Washington Capitals,Pittsburgh Penguins,3-5,not_attempted
+44610,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-07,Winnipeg Jets,Colorado Avalanche,2-3,not_attempted
+44611,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-07,Anaheim Ducks,Edmonton Oilers,5-2,not_attempted
+44612,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Montreal Canadiens,Nashville Predators,5-2,not_attempted
+44613,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Buffalo Sabres,Dallas Stars,4-0,not_attempted
+44614,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Ottawa Senators,Philadelphia Flyers,1-2,not_attempted
+44615,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Boston Bruins,Utah Mammoth,1-6,not_attempted
+44616,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Carolina Hurricanes,Vancouver Canucks,2-7,not_attempted
+44617,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Tampa Bay Lightning,Minnesota Wild,2-3,not_attempted
+44618,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,New York Islanders,Chicago Blackhawks,1-4,not_attempted
+44619,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,St. Louis Blues,San Jose Sharks,3-2,not_attempted
+44620,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Calgary Flames,Colorado Avalanche,7-3,not_attempted
+44621,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-08,Vegas Golden Knights,Toronto Maple Leafs,3-4,not_attempted
+44622,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-09,Washington Capitals,New York Rangers,1-3,not_attempted
+44623,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-09,Columbus Blue Jackets,Pittsburgh Penguins,2-3,not_attempted
+44624,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-09,Detroit Red Wings,Seattle Kraken,6-3,not_attempted
+44625,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-09,Winnipeg Jets,Anaheim Ducks,5-1,not_attempted
+44626,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Boston Bruins,Philadelphia Flyers,1-5,not_attempted
+44627,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,New Jersey Devils,Vancouver Canucks,1-4,not_attempted
+44628,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,San Jose Sharks,Edmonton Oilers,3-1,not_attempted
+44629,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Florida Panthers,Minnesota Wild,4-1,not_attempted
+44630,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,St. Louis Blues,Columbus Blue Jackets,3-5,not_attempted
+44631,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Chicago Blackhawks,Carolina Hurricanes,5-2,not_attempted
+44632,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Ottawa Senators,Nashville Predators,2-3,not_attempted
+44633,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Buffalo Sabres,Utah Mammoth,4-1,not_attempted
+44634,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Montreal Canadiens,Detroit Red Wings,0-1,not_attempted
+44635,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Pittsburgh Penguins,Dallas Stars,1-2,not_attempted
+44636,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Colorado Avalanche,Toronto Maple Leafs,6-3,not_attempted
+44637,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,New York Islanders,Tampa Bay Lightning,5-3,not_attempted
+44638,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Calgary Flames,Anaheim Ducks,4-2,not_attempted
+44639,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-10,Vegas Golden Knights,Los Angeles Kings,1-2,not_attempted
+44640,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-11,Washington Capitals,Seattle Kraken,5-3,not_attempted
+44641,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-11,New York Rangers,Vancouver Canucks,2-6,not_attempted
+44642,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-11,Philadelphia Flyers,Carolina Hurricanes,4-1,not_attempted
+44643,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-12,Buffalo Sabres,Florida Panthers,3-5,not_attempted
+44644,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-12,New Jersey Devils,Ottawa Senators,4-1,not_attempted
+44645,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-12,Minnesota Wild,Vegas Golden Knights,2-4,not_attempted
+44646,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Detroit Red Wings,New Jersey Devils,5-4,not_attempted
+44647,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Columbus Blue Jackets,Florida Panthers,7-3,not_attempted
+44648,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Montreal Canadiens,Buffalo Sabres,3-4,not_attempted
+44649,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Carolina Hurricanes,Washington Capitals,2-4,not_attempted
+44650,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Philadelphia Flyers,Seattle Kraken,3-2,not_attempted
+44651,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,New York Rangers,Tampa Bay Lightning,1-4,not_attempted
+44652,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Ottawa Senators,St. Louis Blues,7-2,not_attempted
+44653,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,New York Islanders,Vancouver Canucks,2-3,not_attempted
+44654,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Chicago Blackhawks,Pittsburgh Penguins,3-5,not_attempted
+44655,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Winnipeg Jets,Minnesota Wild,2-5,not_attempted
+44656,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Dallas Stars,Colorado Avalanche,3-2,not_attempted
+44657,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Nashville Predators,Vegas Golden Knights,5-2,not_attempted
+44658,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Utah Mammoth,Toronto Maple Leafs,4-5,not_attempted
+44659,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Anaheim Ducks,Calgary Flames,4-2,not_attempted
+44660,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,Los Angeles Kings,Edmonton Oilers,4-1,not_attempted
+44661,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-13,San Jose Sharks,Boston Bruins,6-3,not_attempted
+44662,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-14,Washington Capitals,Montreal Canadiens,4-5,not_attempted
+44663,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-14,Colorado Avalanche,Dallas Stars,3-2,not_attempted
+44664,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Toronto Maple Leafs,Buffalo Sabres,5-4,not_attempted
+44665,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Tampa Bay Lightning,Seattle Kraken,3-4,not_attempted
+44666,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Ottawa Senators,New York Islanders,1-2,not_attempted
+44667,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Detroit Red Wings,Philadelphia Flyers,1-2,not_attempted
+44668,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,New Jersey Devils,New York Rangers,1-7,not_attempted
+44669,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Florida Panthers,Vancouver Canucks,2-3,not_attempted
+44670,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Chicago Blackhawks,Winnipeg Jets,3-4,not_attempted
+44671,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Minnesota Wild,St. Louis Blues,4-5,not_attempted
+44672,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Nashville Predators,San Jose Sharks,3-2,not_attempted
+44673,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Edmonton Oilers,Utah Mammoth,4-2,not_attempted
+44674,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-15,Vegas Golden Knights,Calgary Flames,2-6,not_attempted
+44675,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-16,Colorado Avalanche,Pittsburgh Penguins,2-5,not_attempted
+44676,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-16,Anaheim Ducks,Boston Bruins,4-2,not_attempted
+44677,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Washington Capitals,New Jersey Devils,2-4,not_attempted
+44678,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Winnipeg Jets,Carolina Hurricanes,3-2,not_attempted
+44679,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Tampa Bay Lightning,Vancouver Canucks,2-4,not_attempted
+44680,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Florida Panthers,Seattle Kraken,3-8,not_attempted
+44681,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Montreal Canadiens,Buffalo Sabres,3-4,not_attempted
+44682,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Toronto Maple Leafs,New York Islanders,4-1,not_attempted
+44683,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Detroit Red Wings,San Jose Sharks,3-4,not_attempted
+44684,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Columbus Blue Jackets,New York Rangers,0-1,not_attempted
+44685,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Philadelphia Flyers,Ottawa Senators,1-3,not_attempted
+44686,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Chicago Blackhawks,Dallas Stars,4-0,not_attempted
+44687,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Nashville Predators,St. Louis Blues,2-5,not_attempted
+44688,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Los Angeles Kings,Boston Bruins,4-1,not_attempted
+44689,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Vegas Golden Knights,Pittsburgh Penguins,2-6,not_attempted
+44690,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-17,Utah Mammoth,Edmonton Oilers,6-2,not_attempted
+44691,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-18,Minnesota Wild,Columbus Blue Jackets,1-2,not_attempted
+44692,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-18,Calgary Flames,Carolina Hurricanes,2-3,not_attempted
+44693,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-19,Philadelphia Flyers,Colorado Avalanche,2-3,not_attempted
+44694,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-19,New York Rangers,Anaheim Ducks,2-5,not_attempted
+44695,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-19,Toronto Maple Leafs,San Jose Sharks,1-3,not_attempted
+44696,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-19,Utah Mammoth,Pittsburgh Penguins,4-5,not_attempted
+44697,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,New Jersey Devils,Colorado Avalanche,3-4,not_attempted
+44698,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Washington Capitals,Los Angeles Kings,5-2,not_attempted
+44699,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,New York Islanders,Anaheim Ducks,2-3,not_attempted
+44700,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Montreal Canadiens,San Jose Sharks,4-3,not_attempted
+44701,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Columbus Blue Jackets,Toronto Maple Leafs,6-2,not_attempted
+44702,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Dallas Stars,Boston Bruins,2-3,not_attempted
+44703,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,St. Louis Blues,Winnipeg Jets,1-2,not_attempted
+44704,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Edmonton Oilers,Minnesota Wild,3-4,not_attempted
+44705,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Seattle Kraken,Detroit Red Wings,3-4,not_attempted
+44706,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Vancouver Canucks,Carolina Hurricanes,6-3,not_attempted
+44707,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-20,Vegas Golden Knights,Tampa Bay Lightning,6-2,not_attempted
+44708,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-21,Buffalo Sabres,Philadelphia Flyers,3-1,not_attempted
+44709,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-21,Ottawa Senators,Florida Panthers,1-5,not_attempted
+44710,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,New Jersey Devils,Anaheim Ducks,1-4,not_attempted
+44711,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Ottawa Senators,San Jose Sharks,6-2,not_attempted
+44712,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Pittsburgh Penguins,Florida Panthers,0-4,not_attempted
+44713,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Boston Bruins,Nashville Predators,0-6,not_attempted
+44714,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Toronto Maple Leafs,New York Rangers,4-5,not_attempted
+44715,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,New York Islanders,Los Angeles Kings,3-2,not_attempted
+44716,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Dallas Stars,Winnipeg Jets,2-3,not_attempted
+44717,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,St. Louis Blues,Vegas Golden Knights,2-6,not_attempted
+44718,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Calgary Flames,Minnesota Wild,1-2,not_attempted
+44719,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Edmonton Oilers,Carolina Hurricanes,5-6,not_attempted
+44720,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Seattle Kraken,Utah Mammoth,3-5,not_attempted
+44721,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-22,Vancouver Canucks,Detroit Red Wings,5-2,not_attempted
+44722,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-23,Chicago Blackhawks,Montreal Canadiens,4-1,not_attempted
+44723,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-23,Colorado Avalanche,Tampa Bay Lightning,3-6,not_attempted
+44724,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Philadelphia Flyers,Anaheim Ducks,5-4,not_attempted
+44725,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,New Jersey Devils,Los Angeles Kings,1-3,not_attempted
+44726,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Pittsburgh Penguins,Nashville Predators,2-3,not_attempted
+44727,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Washington Capitals,Buffalo Sabres,3-4,not_attempted
+44728,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Edmonton Oilers,Toronto Maple Leafs,7-2,not_attempted
+44729,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Boston Bruins,San Jose Sharks,4-6,not_attempted
+44730,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Columbus Blue Jackets,Vegas Golden Knights,1-2,not_attempted
+44731,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,St. Louis Blues,Carolina Hurricanes,4-0,not_attempted
+44732,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Ottawa Senators,New York Rangers,4-7,not_attempted
+44733,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Utah Mammoth,Tampa Bay Lightning,4-5,not_attempted
+44734,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Calgary Flames,Detroit Red Wings,1-4,not_attempted
+44735,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-24,Seattle Kraken,Minnesota Wild,5-1,not_attempted
+44736,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-25,Chicago Blackhawks,Florida Panthers,3-2,not_attempted
+44737,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-25,Dallas Stars,New York Islanders,3-6,not_attempted
+44738,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-25,Nashville Predators,Colorado Avalanche,2-6,not_attempted
+44739,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-25,Vancouver Canucks,Minnesota Wild,4-2,not_attempted
+44740,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-26,New York Rangers,Los Angeles Kings,6-3,not_attempted
+44741,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-26,Calgary Flames,Toronto Maple Leafs,2-5,not_attempted
+44742,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-26,Edmonton Oilers,Detroit Red Wings,4-3,not_attempted
+44743,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Philadelphia Flyers,Columbus Blue Jackets,4-3,not_attempted
+44744,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Winnipeg Jets,Florida Panthers,5-1,not_attempted
+44745,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Nashville Predators,New York Islanders,4-3,not_attempted
+44746,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Carolina Hurricanes,Boston Bruins,1-2,not_attempted
+44747,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Dallas Stars,New Jersey Devils,5-1,not_attempted
+44748,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Chicago Blackhawks,Los Angeles Kings,1-2,not_attempted
+44749,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,St. Louis Blues,Montreal Canadiens,2-0,not_attempted
+44750,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Utah Mammoth,Minnesota Wild,3-1,not_attempted
+44751,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Anaheim Ducks,Vancouver Canucks,6-5,not_attempted
+44752,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,Vegas Golden Knights,Ottawa Senators,1-4,not_attempted
+44753,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-27,San Jose Sharks,Buffalo Sabres,2-0,not_attempted
+44754,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-28,Washington Capitals,Philadelphia Flyers,2-5,not_attempted
+44755,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-28,Edmonton Oilers,Calgary Flames,0-4,not_attempted
+44756,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-28,Colorado Avalanche,New Jersey Devils,2-5,not_attempted
+44757,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-28,Seattle Kraken,Toronto Maple Leafs,4-5,not_attempted
+44758,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Tampa Bay Lightning,Winnipeg Jets,4-6,not_attempted
+44759,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Pittsburgh Penguins,Utah Mammoth,4-3,not_attempted
+44760,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Detroit Red Wings,Chicago Blackhawks,1-4,not_attempted
+44761,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Carolina Hurricanes,Columbus Blue Jackets,2-3,not_attempted
+44762,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Minnesota Wild,New York Islanders,4-3,not_attempted
+44763,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Dallas Stars,Montreal Canadiens,5-2,not_attempted
+44764,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,St. Louis Blues,Boston Bruins,1-4,not_attempted
+44765,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Nashville Predators,Washington Capitals,4-3,not_attempted
+44766,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Los Angeles Kings,Ottawa Senators,5-6,not_attempted
+44767,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,Anaheim Ducks,Buffalo Sabres,7-6,not_attempted
+44768,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-29,San Jose Sharks,Vancouver Canucks,2-3,not_attempted
+44769,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-30,Vegas Golden Knights,New Jersey Devils,5-2,not_attempted
+44770,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-30,Florida Panthers,Winnipeg Jets,2-5,not_attempted
+44771,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-30,Calgary Flames,Seattle Kraken,2-6,not_attempted
+44772,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Boston Bruins,Chicago Blackhawks,4-5,not_attempted
+44773,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Detroit Red Wings,St. Louis Blues,5-4,not_attempted
+44774,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Nashville Predators,Tampa Bay Lightning,4-5,not_attempted
+44775,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,New York Islanders,Edmonton Oilers,4-0,not_attempted
+44776,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Los Angeles Kings,Buffalo Sabres,3-2,not_attempted
+44777,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,San Jose Sharks,Ottawa Senators,5-1,not_attempted
+44778,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Montreal Canadiens,Pittsburgh Penguins,4-5,not_attempted
+44779,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Vancouver Canucks,Toronto Maple Leafs,4-2,not_attempted
+44780,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Dallas Stars,Columbus Blue Jackets,1-3,not_attempted
+44781,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-31,Colorado Avalanche,Calgary Flames,2-5,not_attempted
+44782,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-01,Carolina Hurricanes,Winnipeg Jets,0-7,not_attempted
+44783,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-01,Washington Capitals,Minnesota Wild,5-1,not_attempted
+44784,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-01,Philadelphia Flyers,Utah Mammoth,3-6,not_attempted
+44785,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-01,New York Rangers,Edmonton Oilers,4-1,not_attempted
+44786,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-01,Anaheim Ducks,Ottawa Senators,3-6,not_attempted
+44787,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-02,Florida Panthers,Detroit Red Wings,5-3,not_attempted
+44788,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-02,Boston Bruins,Vegas Golden Knights,2-3,not_attempted
+44789,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-02,Chicago Blackhawks,Colorado Avalanche,5-2,not_attempted
+44790,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-02,San Jose Sharks,Calgary Flames,2-1,not_attempted
+44791,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Philadelphia Flyers,Minnesota Wild,4-2,not_attempted
+44792,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Montreal Canadiens,Winnipeg Jets,5-4,not_attempted
+44793,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Tampa Bay Lightning,Detroit Red Wings,2-4,not_attempted
+44794,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Pittsburgh Penguins,Vegas Golden Knights,3-2,not_attempted
+44795,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Columbus Blue Jackets,Colorado Avalanche,2-7,not_attempted
+44796,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,New York Rangers,St. Louis Blues,1-3,not_attempted
+44797,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Washington Capitals,Dallas Stars,6-5,not_attempted
+44798,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,New Jersey Devils,Edmonton Oilers,3-4,not_attempted
+44799,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Toronto Maple Leafs,Utah Mammoth,3-2,not_attempted
+44800,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Nashville Predators,Carolina Hurricanes,1-4,not_attempted
+44801,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-03,Vancouver Canucks,Anaheim Ducks,5-4,not_attempted
+44802,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-04,Buffalo Sabres,Ottawa Senators,2-1,not_attempted
+44803,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-04,Florida Panthers,Chicago Blackhawks,3-5,not_attempted
+44804,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-04,Seattle Kraken,Calgary Flames,1-2,not_attempted
+44805,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-04,Los Angeles Kings,San Jose Sharks,2-7,not_attempted
+44806,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Detroit Red Wings,Vegas Golden Knights,2-1,not_attempted
+44807,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,New Jersey Devils,St. Louis Blues,4-5,not_attempted
+44808,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Pittsburgh Penguins,Boston Bruins,6-2,not_attempted
+44809,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,New York Rangers,Philadelphia Flyers,2-3,not_attempted
+44810,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Montreal Canadiens,Utah Mammoth,4-5,not_attempted
+44811,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,New York Islanders,Carolina Hurricanes,5-3,not_attempted
+44812,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Columbus Blue Jackets,Dallas Stars,1-2,not_attempted
+44813,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Tampa Bay Lightning,Chicago Blackhawks,1-4,not_attempted
+44814,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Edmonton Oilers,Anaheim Ducks,5-4,not_attempted
+44815,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Winnipeg Jets,Vancouver Canucks,2-6,not_attempted
+44816,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-05,Colorado Avalanche,Nashville Predators,3-2,not_attempted
+44817,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-06,Buffalo Sabres,Columbus Blue Jackets,2-5,not_attempted
+44818,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-06,Calgary Flames,Anaheim Ducks,5-3,not_attempted
+44819,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-06,Minnesota Wild,San Jose Sharks,1-4,not_attempted
+44820,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Washington Capitals,Florida Panthers,3-4,not_attempted
+44821,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Nashville Predators,St. Louis Blues,1-3,not_attempted
+44822,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Seattle Kraken,New York Rangers,4-3,not_attempted
+44823,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Toronto Maple Leafs,Montreal Canadiens,4-2,not_attempted
+44824,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,New York Islanders,New Jersey Devils,5-4,not_attempted
+44825,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Ottawa Senators,Utah Mammoth,2-4,not_attempted
+44826,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Carolina Hurricanes,Chicago Blackhawks,2-9,not_attempted
+44827,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Minnesota Wild,Tampa Bay Lightning,4-3,not_attempted
+44828,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Dallas Stars,San Jose Sharks,3-4,not_attempted
+44829,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Los Angeles Kings,Pittsburgh Penguins,5-2,not_attempted
+44830,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Colorado Avalanche,Detroit Red Wings,0-4,not_attempted
+44831,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-07,Edmonton Oilers,Vancouver Canucks,2-4,not_attempted
+44832,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Boston Bruins,Florida Panthers,1-4,not_attempted
+44833,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Buffalo Sabres,Vegas Golden Knights,4-1,not_attempted
+44834,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Toronto Maple Leafs,New Jersey Devils,4-0,not_attempted
+44835,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Calgary Flames,Philadelphia Flyers,3-4,not_attempted
+44836,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Winnipeg Jets,Tampa Bay Lightning,3-4,not_attempted
+44837,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-08,Anaheim Ducks,Pittsburgh Penguins,2-5,not_attempted
+44838,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-09,Edmonton Oilers,New York Rangers,1-3,not_attempted
+44839,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-09,Vancouver Canucks,Philadelphia Flyers,3-1,not_attempted
+44840,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-09,San Jose Sharks,New York Islanders,2-3,not_attempted
+44841,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Toronto Maple Leafs,Colorado Avalanche,6-3,not_attempted
+44842,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Montreal Canadiens,Minnesota Wild,2-1,not_attempted
+44843,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Ottawa Senators,Washington Capitals,3-2,not_attempted
+44844,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Columbus Blue Jackets,Florida Panthers,4-1,not_attempted
+44845,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Winnipeg Jets,New Jersey Devils,2-4,not_attempted
+44846,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,St. Louis Blues,Detroit Red Wings,2-3,not_attempted
+44847,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-10,Los Angeles Kings,Nashville Predators,3-0,not_attempted
+44848,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,Calgary Flames,New York Rangers,3-1,not_attempted
+44849,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,Buffalo Sabres,Tampa Bay Lightning,8-3,not_attempted
+44850,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,Edmonton Oilers,Philadelphia Flyers,2-3,not_attempted
+44851,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,San Jose Sharks,Pittsburgh Penguins,3-2,not_attempted
+44852,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,Vegas Golden Knights,Utah Mammoth,3-5,not_attempted
+44853,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-11,Anaheim Ducks,Nashville Predators,4-2,not_attempted
+44854,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Boston Bruins,Montreal Canadiens,5-2,not_attempted
+44855,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Toronto Maple Leafs,Minnesota Wild,5-2,not_attempted
+44856,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,New Jersey Devils,Washington Capitals,2-5,not_attempted
+44857,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Columbus Blue Jackets,Tampa Bay Lightning,3-1,not_attempted
+44858,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Ottawa Senators,Colorado Avalanche,3-4,not_attempted
+44859,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Florida Panthers,Detroit Red Wings,4-5,not_attempted
+44860,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Dallas Stars,Winnipeg Jets,8-3,not_attempted
+44861,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Chicago Blackhawks,Buffalo Sabres,2-3,not_attempted
+44862,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Utah Mammoth,St. Louis Blues,1-0,not_attempted
+44863,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Los Angeles Kings,New York Islanders,5-2,not_attempted
+44864,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-13,Vancouver Canucks,New York Rangers,5-1,not_attempted
+44865,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-13,Vegas Golden Knights,Nashville Predators,3-2,not_attempted
+44866,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Chicago Blackhawks,Winnipeg Jets,5-4,not_attempted
+44867,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Montreal Canadiens,Colorado Avalanche,4-1,not_attempted
+44868,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Toronto Maple Leafs,Edmonton Oilers,1-0,not_attempted
+44869,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Tampa Bay Lightning,Detroit Red Wings,2-0,not_attempted
+44870,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Boston Bruins,Minnesota Wild,6-2,not_attempted
+44871,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Washington Capitals,New Jersey Devils,7-4,not_attempted
+44872,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Pittsburgh Penguins,Ottawa Senators,4-1,not_attempted
+44873,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,St. Louis Blues,Florida Panthers,4-1,not_attempted
+44874,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Columbus Blue Jackets,Philadelphia Flyers,4-3,not_attempted
+44875,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Dallas Stars,Buffalo Sabres,0-2,not_attempted
+44876,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Utah Mammoth,San Jose Sharks,6-5,not_attempted
+44877,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Los Angeles Kings,Calgary Flames,3-2,not_attempted
+44878,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Anaheim Ducks,New York Islanders,6-2,not_attempted
+44879,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-15,Philadelphia Flyers,Edmonton Oilers,5-2,not_attempted
+44880,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-15,Dallas Stars,Florida Panthers,1-2,not_attempted
+44881,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-15,Anaheim Ducks,Calgary Flames,1-6,not_attempted
+44882,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-15,Vegas Golden Knights,Vancouver Canucks,6-3,not_attempted
+44883,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-15,San Jose Sharks,Nashville Predators,2-4,not_attempted
+44884,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-16,New York Rangers,Montreal Canadiens,1-3,not_attempted
+44885,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-16,Utah Mammoth,Vancouver Canucks,3-2,not_attempted
+44886,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Florida Panthers,Edmonton Oilers,5-2,not_attempted
+44887,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Philadelphia Flyers,Buffalo Sabres,3-4,not_attempted
+44888,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Boston Bruins,Los Angeles Kings,3-0,not_attempted
+44889,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,New York Islanders,Columbus Blue Jackets,1-5,not_attempted
+44890,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Tampa Bay Lightning,Washington Capitals,2-5,not_attempted
+44891,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Chicago Blackhawks,Toronto Maple Leafs,3-6,not_attempted
+44892,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Winnipeg Jets,Ottawa Senators,2-1,not_attempted
+44893,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,St. Louis Blues,Anaheim Ducks,6-8,not_attempted
+44894,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Minnesota Wild,Nashville Predators,3-7,not_attempted
+44895,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,Vegas Golden Knights,Dallas Stars,4-3,not_attempted
+44896,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-17,San Jose Sharks,Calgary Flames,5-2,not_attempted
+44897,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-18,Detroit Red Wings,Boston Bruins,4-1,not_attempted
+44898,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-18,New Jersey Devils,Montreal Canadiens,3-2,not_attempted
+44899,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-18,Utah Mammoth,Colorado Avalanche,1-4,not_attempted
+44900,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Tampa Bay Lightning,Edmonton Oilers,1-3,not_attempted
+44901,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Toronto Maple Leafs,Los Angeles Kings,4-3,not_attempted
+44902,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Ottawa Senators,Philadelphia Flyers,6-5,not_attempted
+44903,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Pittsburgh Penguins,St. Louis Blues,5-2,not_attempted
+44904,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Carolina Hurricanes,Montreal Canadiens,2-1,not_attempted
+44905,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Washington Capitals,Buffalo Sabres,6-3,not_attempted
+44906,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Chicago Blackhawks,Columbus Blue Jackets,4-2,not_attempted
+44907,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Winnipeg Jets,New York Islanders,3-4,not_attempted
+44908,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Calgary Flames,Minnesota Wild,4-1,not_attempted
+44909,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Colorado Avalanche,Anaheim Ducks,0-4,not_attempted
+44910,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Seattle Kraken,Vancouver Canucks,1-5,not_attempted
+44911,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-19,Vegas Golden Knights,Dallas Stars,4-3,not_attempted
+44912,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Carolina Hurricanes,Edmonton Oilers,4-7,not_attempted
+44913,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Calgary Flames,Chicago Blackhawks,4-3,not_attempted
+44914,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Nashville Predators,Pittsburgh Penguins,3-4,not_attempted
+44915,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Florida Panthers,Buffalo Sabres,3-4,not_attempted
+44916,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Detroit Red Wings,New York Islanders,3-2,not_attempted
+44917,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Toronto Maple Leafs,Columbus Blue Jackets,4-3,not_attempted
+44918,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Boston Bruins,Washington Capitals,5-7,not_attempted
+44919,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Montreal Canadiens,Philadelphia Flyers,4-3,not_attempted
+44920,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Winnipeg Jets,Vegas Golden Knights,5-4,not_attempted
+44921,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Ottawa Senators,Los Angeles Kings,2-4,not_attempted
+44922,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,St. Louis Blues,New Jersey Devils,6-9,not_attempted
+44923,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Utah Mammoth,Anaheim Ducks,2-3,not_attempted
+44924,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Vancouver Canucks,Minnesota Wild,3-4,not_attempted
+44925,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,San Jose Sharks,Seattle Kraken,3-4,not_attempted
+44926,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,New York Rangers,Carolina Hurricanes,5-2,not_attempted
+44927,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Tampa Bay Lightning,Buffalo Sabres,6-2,not_attempted
+44928,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Dallas Stars,Pittsburgh Penguins,0-1,not_attempted
+44929,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,St. Louis Blues,Edmonton Oilers,4-5,not_attempted
+44930,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Vancouver Canucks,Chicago Blackhawks,6-3,not_attempted
+44931,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,New Jersey Devils,Columbus Blue Jackets,2-3,not_attempted
+44932,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Winnipeg Jets,Utah Mammoth,2-4,not_attempted
+44933,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Montreal Canadiens,Los Angeles Kings,2-1,not_attempted
+44934,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,New York Islanders,Toronto Maple Leafs,4-2,not_attempted
+44935,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Ottawa Senators,Calgary Flames,1-2,not_attempted
+44936,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Seattle Kraken,Anaheim Ducks,2-3,not_attempted
+44937,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,San Jose Sharks,Minnesota Wild,5-2,not_attempted
+44938,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-24,Edmonton Oilers,Vegas Golden Knights,5-3,not_attempted
+44939,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Buffalo Sabres,New York Rangers,1-5,not_attempted
+44940,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,New York Islanders,St. Louis Blues,2-3,not_attempted
+44941,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Washington Capitals,Philadelphia Flyers,3-7,not_attempted
+44942,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Boston Bruins,Winnipeg Jets,4-2,not_attempted
+44943,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Tampa Bay Lightning,Carolina Hurricanes,3-1,not_attempted
+44944,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Florida Panthers,Ottawa Senators,3-5,not_attempted
+44945,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Columbus Blue Jackets,New Jersey Devils,3-2,not_attempted
+44946,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Pittsburgh Penguins,Calgary Flames,6-3,not_attempted
+44947,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Detroit Red Wings,Vancouver Canucks,1-5,not_attempted
+44948,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Minnesota Wild,Utah Mammoth,4-3,not_attempted
+44949,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Dallas Stars,Nashville Predators,3-1,not_attempted
+44950,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Anaheim Ducks,San Jose Sharks,0-7,not_attempted
+44951,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Colorado Avalanche,Montreal Canadiens,0-6,not_attempted
+44952,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Seattle Kraken,Chicago Blackhawks,3-1,not_attempted
+44953,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Boston Bruins,Toronto Maple Leafs,3-1,not_attempted
+44954,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,New Jersey Devils,Calgary Flames,3-5,not_attempted
+44955,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Nashville Predators,Utah Mammoth,6-5,not_attempted
+44956,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,St. Louis Blues,Dallas Stars,3-5,not_attempted
+44957,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Columbus Blue Jackets,Detroit Red Wings,2-0,not_attempted
+44958,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Philadelphia Flyers,Vancouver Canucks,2-5,not_attempted
+44959,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Washington Capitals,Florida Panthers,3-2,not_attempted
+44960,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Tampa Bay Lightning,Ottawa Senators,6-2,not_attempted
+44961,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Minnesota Wild,Colorado Avalanche,4-3,not_attempted
+44962,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,San Jose Sharks,Vegas Golden Knights,1-4,not_attempted
+44963,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Anaheim Ducks,Los Angeles Kings,5-3,not_attempted
+44964,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Chicago Blackhawks,New York Rangers,1-2,not_attempted
+44965,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,New York Islanders,Winnipeg Jets,3-1,not_attempted
+44966,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Buffalo Sabres,Pittsburgh Penguins,6-3,not_attempted
+44967,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Edmonton Oilers,Seattle Kraken,4-2,not_attempted
+44968,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Vegas Golden Knights,Montreal Canadiens,2-6,not_attempted
+44969,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Florida Panthers,Tampa Bay Lightning,2-1,not_attempted
+44970,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,New York Rangers,Calgary Flames,0-1,not_attempted
+44971,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,St. Louis Blues,Washington Capitals,4-1,not_attempted
+44972,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Carolina Hurricanes,Ottawa Senators,2-3,not_attempted
+44973,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,New Jersey Devils,Winnipeg Jets,1-2,not_attempted
+44974,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Detroit Red Wings,Nashville Predators,3-2,not_attempted
+44975,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Pittsburgh Penguins,Toronto Maple Leafs,2-3,not_attempted
+44976,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Philadelphia Flyers,New York Islanders,2-1,not_attempted
+44977,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Dallas Stars,Utah Mammoth,4-7,not_attempted
+44978,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Colorado Avalanche,San Jose Sharks,3-6,not_attempted
+44979,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Los Angeles Kings,Anaheim Ducks,4-5,not_attempted
+44980,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Seattle Kraken,Edmonton Oilers,3-2,not_attempted
+44981,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-29,Chicago Blackhawks,Minnesota Wild,2-3,not_attempted
+44982,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-29,Boston Bruins,Vancouver Canucks,3-4,not_attempted
+44983,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Nashville Predators,Ottawa Senators,3-2,not_attempted
+44984,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,New York Rangers,Carolina Hurricanes,5-0,not_attempted
+44985,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Pittsburgh Penguins,Columbus Blue Jackets,5-3,not_attempted
+44986,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Winnipeg Jets,Chicago Blackhawks,3-2,not_attempted
+44987,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Toronto Maple Leafs,Philadelphia Flyers,2-3,not_attempted
+44988,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Utah Mammoth,Montreal Canadiens,0-1,not_attempted
+44989,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,New Jersey Devils,San Jose Sharks,2-5,not_attempted
+44990,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Washington Capitals,Vancouver Canucks,0-3,not_attempted
+44991,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Detroit Red Wings,Calgary Flames,3-1,not_attempted
+44992,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,New York Islanders,Florida Panthers,6-3,not_attempted
+44993,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Boston Bruins,Colorado Avalanche,6-3,not_attempted
+44994,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Edmonton Oilers,Buffalo Sabres,2-3,not_attempted
+44995,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Seattle Kraken,Dallas Stars,4-2,not_attempted
+44996,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Anaheim Ducks,Minnesota Wild,5-4,not_attempted
+44997,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Los Angeles Kings,Vegas Golden Knights,3-4,not_attempted
+44998,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,Montreal Canadiens,Tampa Bay Lightning,2-1,not_attempted
+44999,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,St. Louis Blues,Pittsburgh Penguins,3-2,not_attempted
+45000,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,Utah Mammoth,Winnipeg Jets,5-6,not_attempted
+45001,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,New York Rangers,San Jose Sharks,3-10,not_attempted
+45002,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Philadelphia Flyers,New York Islanders,3-2,not_attempted
+45003,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Toronto Maple Leafs,Florida Panthers,2-1,not_attempted
+45004,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Carolina Hurricanes,Columbus Blue Jackets,3-2,not_attempted
+45005,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Detroit Red Wings,Colorado Avalanche,4-0,not_attempted
+45006,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Ottawa Senators,New Jersey Devils,5-1,not_attempted
+45007,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Edmonton Oilers,Washington Capitals,2-4,not_attempted
+45008,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Nashville Predators,Chicago Blackhawks,0-6,not_attempted
+45009,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Calgary Flames,Buffalo Sabres,4-0,not_attempted
+45010,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Seattle Kraken,Dallas Stars,3-4,not_attempted
+45011,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Vegas Golden Knights,Utah Mammoth,1-6,not_attempted
+45012,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Los Angeles Kings,Minnesota Wild,5-3,not_attempted
+45013,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,New York Islanders,San Jose Sharks,3-2,not_attempted
+45014,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,St. Louis Blues,Chicago Blackhawks,0-3,not_attempted
+45015,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,Vancouver Canucks,Buffalo Sabres,6-4,not_attempted
+45016,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,Anaheim Ducks,Seattle Kraken,4-7,not_attempted
+45017,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Boston Bruins,Detroit Red Wings,3-6,not_attempted
+45018,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Montreal Canadiens,Florida Panthers,2-4,not_attempted
+45019,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Nashville Predators,Columbus Blue Jackets,2-1,not_attempted
+45020,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Pittsburgh Penguins,New Jersey Devils,7-4,not_attempted
+45021,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Calgary Flames,Washington Capitals,10-3,not_attempted
+45022,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,New York Rangers,Colorado Avalanche,4-3,not_attempted
+45023,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Vegas Golden Knights,Winnipeg Jets,2-3,not_attempted
+45024,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Ottawa Senators,Tampa Bay Lightning,0-4,not_attempted
+45025,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Carolina Hurricanes,Toronto Maple Leafs,3-4,not_attempted
+45026,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Minnesota Wild,Philadelphia Flyers,1-2,not_attempted
+45894,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-12,Seattle Kraken,Carolina Hurricanes,4-1,not_attempted
+45895,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-14,Carolina Hurricanes,Seattle Kraken,1-5,not_attempted
+45896,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-10-25,Winnipeg Jets,Montreal Canadiens,2-1,not_attempted
+2701274,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,Jukurit,HPK,1-4,not_attempted
+2701275,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,K-Espoo,KalPa,5-1,not_attempted
+2701276,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,Kärpät,Ässät,3-1,not_attempted
+2701277,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,Lukko,Ilves,0-2,not_attempted
+2701278,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,SaiPa,Tappara,4-2,not_attempted
+2701279,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,TPS,KooKoo,4-2,not_attempted
+2701280,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-01,Sport,Jokerit,5-4,not_attempted
+2701282,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-04,KalPa,Jukurit,4-0,not_attempted
+2701341,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-04,Pelicans,Sport,6-3,not_attempted
+2701285,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-04,Ässät,Ilves,5-1,not_attempted
+2701284,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-04,HIFK,HPK,5-3,not_attempted
+2701286,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-05,Jukurit,Sport,4-0,not_attempted
+2701287,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-05,K-Espoo,Pelicans,1-2,not_attempted
+2701288,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-05,Kärpät,JYP,3-4,not_attempted
+2701289,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-05,Lukko,Jokerit,7-2,not_attempted
+2701290,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-05,TPS,HIFK,5-1,not_attempted
+2701291,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-08,HPK,Ilves,0-4,not_attempted
+2701292,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,Pelicans,KalPa,2-0,not_attempted
+2701293,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,Jukurit,HIFK,3-1,not_attempted
+2701294,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,K-Espoo,KooKoo,6-2,not_attempted
+2701295,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,Lukko,JYP,0-5,not_attempted
+2701296,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,Sport,TPS,2-1,not_attempted
+2701297,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-09,Ässät,Jokerit,3-2,not_attempted
+2701298,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-15,KalPa,HPK,7-0,not_attempted
+2701299,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-15,Pelicans,Tappara,2-3,not_attempted
+2701300,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-15,SaiPa,K-Espoo,2-1,not_attempted
+2701301,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-15,TPS,Jukurit,1-4,not_attempted
+2701302,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-15,Ässät,Sport,5-1,not_attempted
+2701303,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-16,KooKoo,JYP,3-5,not_attempted
+2701304,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-16,Kärpät,Ilves,3-4,not_attempted
+2701305,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-16,HIFK,Jukurit,4-7,not_attempted
+2701306,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-17,Lukko,Sport,1-2,not_attempted
+2701307,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-17,TPS,Tappara,4-0,not_attempted
+2701308,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-17,Jokerit,JYP,2-4,not_attempted
+2701309,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-18,Jukurit,Pelicans,3-1,not_attempted
+2701310,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-18,KalPa,Ilves,1-2,not_attempted
+2701311,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-18,KooKoo,SaiPa,0-4,not_attempted
+2701316,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,HIFK,Lukko,2-3,not_attempted
+2701312,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,HPK,TPS,3-1,not_attempted
+2701313,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,Kärpät,Sport,3-2,not_attempted
+2701314,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,Pelicans,JYP,1-3,not_attempted
+2701315,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,SaiPa,KooKoo,2-1,not_attempted
+2701317,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,Ässät,K-Espoo,2-1,not_attempted
+2701318,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-19,Jokerit,Tappara,0-6,not_attempted
+2701319,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-22,HPK,Lukko,1-3,not_attempted
+2701320,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-22,Tappara,Kärpät,4-0,not_attempted
+2701321,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-22,Jokerit,Pelicans,3-0,not_attempted
+2701322,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-23,KooKoo,KalPa,4-5,not_attempted
+2701323,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-23,SaiPa,Ässät,1-2,not_attempted
+2701324,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-23,Sport,K-Espoo,0-1,not_attempted
+2701325,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-23,HIFK,Kärpät,3-1,not_attempted
+2701326,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-24,Lukko,Tappara,3-2,not_attempted
+2701327,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-25,Ilves,KooKoo,6-0,not_attempted
+2701328,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-25,Jukurit,K-Espoo,2-1,not_attempted
+2701329,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-25,HIFK,JYP,3-4,not_attempted
+2701330,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-25,Ässät,SaiPa,0-5,not_attempted
+2701331,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-25,Jokerit,TPS,1-2,not_attempted
+2701332,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,HPK,Ässät,5-4,not_attempted
+2701333,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,KalPa,Lukko,1-2,not_attempted
+2701334,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,K-Espoo,Jokerit,4-1,not_attempted
+2701335,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,KooKoo,Jukurit,3-5,not_attempted
+2701336,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,Pelicans,HIFK,2-1,not_attempted
+2701337,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,Sport,Kärpät,1-2,not_attempted
+2701338,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-26,Tappara,SaiPa,2-4,not_attempted
+2701339,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-27,Ilves,TPS,3-2,not_attempted
+2701340,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-29,Ilves,Jukurit,3-2,not_attempted
+2701342,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-29,Jokerit,HPK,3-0,not_attempted
+2701343,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-30,K-Espoo,TPS,4-2,not_attempted
+2701344,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-30,Kärpät,SaiPa,4-1,not_attempted
+2701345,ice_hockey/data/games.csv,ice hockey,Liiga,2026-09-30,Tappara,KooKoo,3-0,not_attempted
+2701347,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-02,HPK,JYP,2-1,not_attempted
+2701348,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-02,KalPa,SaiPa,4-3,not_attempted
+2701349,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-02,K-Espoo,Kärpät,1-3,not_attempted
+2701350,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-02,Tappara,Jokerit,3-2,not_attempted
+2701351,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-02,Ässät,Lukko,0-3,not_attempted
+2701281,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,HPK,Kärpät,2-1,not_attempted
+2701352,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,Ilves,K-Espoo,6-4,not_attempted
+2701353,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,Jukurit,KalPa,2-1,not_attempted
+2701354,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,KooKoo,Pelicans,3-6,not_attempted
+2701355,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,Lukko,Ässät,2-5,not_attempted
+2701356,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,SaiPa,Jokerit,3-2,not_attempted
+2701357,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,TPS,JYP,4-1,not_attempted
+2701358,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-03,Sport,HIFK,2-3,not_attempted
+2701361,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-07,Jukurit,Ässät,0-1,not_attempted
+2701359,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-07,Kärpät,K-Espoo,8-7,not_attempted
+2701362,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-07,Sport,Ilves,2-1,not_attempted
+2701363,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-08,SaiPa,JYP,1-2,not_attempted
+2701364,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-08,Jokerit,HIFK,3-2,not_attempted
+2701367,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,K-Espoo,JYP,6-1,not_attempted
+2701365,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,Ilves,Lukko,1-5,not_attempted
+2701368,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,KooKoo,Jukurit,4-1,not_attempted
+2701369,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,Pelicans,Kärpät,2-3,not_attempted
+2701371,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,Ässät,HPK,2-3,not_attempted
+2701366,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-09,KalPa,Tappara,2-3,not_attempted
+2701372,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-10,HPK,KooKoo,5-3,not_attempted
+2701373,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-10,Jukurit,Kärpät,2-1,not_attempted
+2701376,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-10,Tappara,TPS,4-3,not_attempted
+2701377,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-10,Jokerit,Ilves,0-3,not_attempted
+2701375,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-10,HIFK,KalPa,6-1,not_attempted
+2701360,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-14,HIFK,TPS,3-4,not_attempted
+2701378,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-14,KalPa,Ässät,0-1,not_attempted
+2701380,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-14,JYP,Lukko,3-2,not_attempted
+2701382,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-15,SaiPa,HPK,2-1,not_attempted
+2701383,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-15,Sport,KooKoo,4-3,not_attempted
+2701384,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,HPK,Ilves,3-1,not_attempted
+2701386,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,TPS,K-Espoo,4-2,not_attempted
+2701387,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,Tappara,Lukko,1-2,not_attempted
+2701388,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,Jokerit,Ässät,2-4,not_attempted
+2701523,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,Pelicans,Sport,1-2,not_attempted
+2701385,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-16,JYP,Kärpät,4-5,not_attempted
+2701389,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,Ilves,Jokerit,4-3,not_attempted
+2701391,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,KalPa,Pelicans,3-1,not_attempted
+2701392,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,Kärpät,KooKoo,4-3,not_attempted
+2701393,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,Lukko,K-Espoo,3-1,not_attempted
+2701394,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,SaiPa,HIFK,7-1,not_attempted
+2701395,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,Ässät,TPS,2-4,not_attempted
+2701390,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-17,Jukurit,Tappara,3-2,not_attempted
+2701379,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,TPS,Ilves,4-3,not_attempted
+2701396,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,HPK,Pelicans,1-3,not_attempted
+2701398,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,KooKoo,Tappara,3-2,not_attempted
+2701399,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,Lukko,HIFK,3-2,not_attempted
+2701400,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,SaiPa,Kärpät,2-1,not_attempted
+2701767,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-20,Sport,Jukurit,0-3,not_attempted
+2701401,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-21,K-Espoo,KooKoo,4-2,not_attempted
+2701403,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-21,Tappara,Ässät,3-0,not_attempted
+2701402,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-22,JYP,HPK,3-2,not_attempted
+2701405,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-23,Kärpät,KalPa,5-2,not_attempted
+2701406,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-23,Lukko,TPS,4-1,not_attempted
+2701407,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-23,Sport,SaiPa,3-5,not_attempted
+2701409,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-23,Jukurit,Ilves,0-3,not_attempted
+2701404,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-23,K-Espoo,HIFK,0-3,not_attempted
+2701397,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,Ilves,Jukurit,1-2,not_attempted
+2701408,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,HPK,HIFK,3-6,not_attempted
+2701410,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,JYP,Ässät,4-1,not_attempted
+2701411,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,KooKoo,Jokerit,3-6,not_attempted
+2701412,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,Kärpät,KalPa,1-5,not_attempted
+2701413,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,Pelicans,Tappara,5-4,not_attempted
+2701414,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,TPS,Lukko,1-3,not_attempted
+2701415,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-24,Sport,SaiPa,1-3,not_attempted
+2701416,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-27,KalPa,Sport,5-2,not_attempted
+2701417,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,Jukurit,Lukko,3-4,not_attempted
+2701418,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,JYP,Tappara,4-6,not_attempted
+2701419,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,K-Espoo,TPS,5-4,not_attempted
+2701420,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,KooKoo,Ässät,5-3,not_attempted
+2701421,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,Kärpät,HPK,1-0,not_attempted
+2701422,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,Pelicans,SaiPa,5-0,not_attempted
+2701423,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-28,HIFK,Ilves,2-1,not_attempted
+2701424,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,HPK,K-Espoo,1-4,not_attempted
+2701426,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,Lukko,KooKoo,3-1,not_attempted
+2701427,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,SaiPa,JYP,3-6,not_attempted
+2701428,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,TPS,Pelicans,2-1,not_attempted
+2701430,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,Ässät,HIFK,3-2,not_attempted
+2701429,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,Tappara,Ilves,1-2,not_attempted
+2701425,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-30,KalPa,Jokerit,4-1,not_attempted
+2701431,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,Ilves,KalPa,1-0,not_attempted
+2701432,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,JYP,Jokerit,5-4,not_attempted
+2701433,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,KooKoo,HIFK,1-3,not_attempted
+2701434,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,Kärpät,Jukurit,1-2,not_attempted
+2701435,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,Pelicans,K-Espoo,0-3,not_attempted
+2701436,ice_hockey/data/games.csv,ice hockey,Liiga,2026-10-31,Sport,Ässät,1-2,not_attempted
+2701437,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-01,Tappara,HPK,0-3,not_attempted
+2701477,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-09,TPS,KalPa,3-2,not_attempted
+2701438,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,Jukurit,Ässät,3-1,not_attempted
+2701439,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,Ilves,Pelicans,4-1,not_attempted
+2701440,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,JYP,Kärpät,7-1,not_attempted
+2701441,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,K-Espoo,Sport,3-5,not_attempted
+2701442,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,Lukko,KalPa,4-1,not_attempted
+2701443,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-11,HIFK,Jokerit,2-5,not_attempted
+2701444,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,HPK,Jukurit,3-2,not_attempted
+2701445,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,KalPa,K-Espoo,1-4,not_attempted
+2701446,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,KooKoo,JYP,0-1,not_attempted
+2701448,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,SaiPa,Ilves,4-3,not_attempted
+2701449,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,TPS,Jokerit,4-3,not_attempted
+2701450,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,Tappara,HIFK,1-3,not_attempted
+2701447,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-13,Pelicans,Ässät,2-5,not_attempted
+2701451,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-14,Jukurit,KooKoo,6-2,not_attempted
+2701452,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-14,JYP,Pelicans,4-3,not_attempted
+2701453,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-14,Kärpät,Tappara,5-1,not_attempted
+2701454,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-14,Sport,HPK,3-2,not_attempted
+2701455,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-14,Ässät,Jokerit,3-0,not_attempted
+2701526,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-15,Ilves,SaiPa,3-1,not_attempted
+2701456,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,JYP,Sport,3-2,not_attempted
+2701458,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,Jukurit,Jokerit,2-3,not_attempted
+2701459,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,KalPa,Lukko,3-7,not_attempted
+2701460,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,K-Espoo,Ilves,2-5,not_attempted
+2701461,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,TPS,Kärpät,3-6,not_attempted
+2701462,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-18,Ässät,Pelicans,2-5,not_attempted
+2701463,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-19,Tappara,Sport,2-3,not_attempted
+2701467,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,KooKoo,Kärpät,5-4,not_attempted
+2701283,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,Pelicans,Lukko,2-5,not_attempted
+2701464,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,HPK,Jokerit,2-1,not_attempted
+2701466,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,JYP,HIFK,2-3,not_attempted
+2701468,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,SaiPa,TPS,7-2,not_attempted
+2701465,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-20,Ilves,Tappara,6-2,not_attempted
+2701472,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,K-Espoo,Ässät,6-1,not_attempted
+2701469,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,Sport,Pelicans,1-0,not_attempted
+2701470,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,Jukurit,TPS,1-3,not_attempted
+2701471,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,KalPa,HIFK,2-3,not_attempted
+2701473,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,Kärpät,Jokerit,3-5,not_attempted
+2701474,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-21,Lukko,HPK,4-3,not_attempted
+2701475,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-24,Ilves,Ässät,4-2,not_attempted
+2701476,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-24,SaiPa,Lukko,6-1,not_attempted
+2701478,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-24,Sport,K-Espoo,3-2,not_attempted
+2701480,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-25,HIFK,TPS,3-1,not_attempted
+2701481,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-25,Jokerit,KooKoo,3-4,not_attempted
+2701482,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-25,Kärpät,Pelicans,2-6,not_attempted
+2701494,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-25,Tappara,Jukurit,1-2,not_attempted
+2701486,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-26,Sport,Ilves,2-3,not_attempted
+2701485,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-27,Lukko,Jukurit,4-1,not_attempted
+2701483,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-27,KalPa,JYP,0-3,not_attempted
+2701484,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-27,KooKoo,HPK,1-4,not_attempted
+2701488,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-27,Tappara,K-Espoo,2-0,not_attempted
+2701487,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-27,HIFK,SaiPa,4-3,not_attempted
+2701489,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,Ilves,HIFK,3-1,not_attempted
+2701490,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,JYP,KalPa,2-4,not_attempted
+2701491,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,Pelicans,KooKoo,7-1,not_attempted
+2701492,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,SaiPa,Jokerit,4-3,not_attempted
+2701493,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,TPS,K-Espoo,5-4,not_attempted
+2701495,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,Ässät,Kärpät,3-1,not_attempted
+2701615,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-28,Jukurit,Lukko,1-3,not_attempted
+2701370,ice_hockey/data/games.csv,ice hockey,Liiga,2026-11-29,TPS,Sport,4-2,not_attempted
+2701630,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-01,Jukurit,HPK,4-2,not_attempted
+2701496,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,Ässät,JYP,1-3,not_attempted
+2701497,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,Ilves,Kärpät,3-1,not_attempted
+2701498,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,KalPa,HPK,5-4,not_attempted
+2701499,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,K-Espoo,SaiPa,3-2,not_attempted
+2701500,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,KooKoo,Lukko,2-5,not_attempted
+2701501,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,Pelicans,TPS,1-2,not_attempted
+2701502,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-02,Jokerit,Sport,4-1,not_attempted
+2701503,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-03,Tappara,JYP,3-1,not_attempted
+2701504,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-04,Jukurit,SaiPa,2-5,not_attempted
+2701507,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-04,Sport,KalPa,3-2,not_attempted
+2701506,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-04,TPS,Ässät,2-0,not_attempted
+2701505,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-04,Lukko,Kärpät,6-0,not_attempted
+2701508,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-04,HIFK,KooKoo,4-0,not_attempted
+2701509,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,HPK,Tappara,3-1,not_attempted
+2701510,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,JYP,Ilves,3-2,not_attempted
+2701511,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,KooKoo,K-Espoo,1-4,not_attempted
+2701512,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,Lukko,Kärpät,2-4,not_attempted
+2701514,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,SaiPa,Jukurit,2-3,not_attempted
+2701513,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,Pelicans,Jokerit,5-2,not_attempted
+2701515,ice_hockey/data/games.csv,ice hockey,Liiga,2026-12-05,Ässät,KalPa,3-4,not_attempted
+wiki:2026–27 Champions Hockey League#1,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-10,HC Davos,Škoda Plzeň,5-4,not_attempted
+wiki:2026–27 Champions Hockey League#2,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-17,Škoda Plzeň,HC Davos,2-2,not_attempted
+wiki:2026–27 Champions Hockey League#3,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-10,Rögle BK,Skellefteå AIK,2-2,not_attempted
+wiki:2026–27 Champions Hockey League#4,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-17,Skellefteå AIK,Rögle BK,3-2,not_attempted
+wiki:2026–27 Champions Hockey League#5,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-11,Kölner Haie,Bílí Tygři Liberec,4-2,not_attempted
+wiki:2026–27 Champions Hockey League#6,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-17,Bílí Tygři Liberec,Kölner Haie,3-4,not_attempted
+wiki:2026–27 Champions Hockey League#7,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-11,SaiPa,Dynamo Pardubice,2-3,not_attempted
+wiki:2026–27 Champions Hockey League#8,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-18,Dynamo Pardubice,SaiPa,5-2,not_attempted
+wiki:2026–27 Champions Hockey League#9,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-10,KooKoo,Eisbären Berlin,3-5,not_attempted
+wiki:2026–27 Champions Hockey League#10,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-18,Eisbären Berlin,KooKoo,9-2,not_attempted
+wiki:2026–27 Champions Hockey League#11,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-10,Växjö Lakers,Frölunda HC,3-4,not_attempted
+wiki:2026–27 Champions Hockey League#12,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-17,Frölunda HC,Växjö Lakers,3-3,not_attempted
+wiki:2026–27 Champions Hockey League#13,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-11,Genève-Servette,HC Fribourg-Gottéron,1-6,not_attempted
+wiki:2026–27 Champions Hockey League#14,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-18,HC Fribourg-Gottéron,Genève-Servette,3-3,not_attempted
+wiki:2026–27 Champions Hockey League#15,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-10,Adler Mannheim,Tappara,4-2,not_attempted
+wiki:2026–27 Champions Hockey League#16,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-11-17,Tappara,Adler Mannheim,2-2,not_attempted
+wiki:2026–27 Champions Hockey League#17,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-12-01,Adler Mannheim,HC Davos,4-1,not_attempted
+wiki:2026–27 Champions Hockey League#19,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-12-01,HC Fribourg-Gottéron,Skellefteå AIK,0-3,not_attempted
+wiki:2026–27 Champions Hockey League#21,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-12-01,Frölunda HC,Kölner Haie,6-2,not_attempted
+wiki:2026–27 Champions Hockey League#23,ice_hockey_r2/data/games.csv,ice hockey,CHL,2026-12-02,Eisbären Berlin,Dynamo Pardubice,7-3,not_attempted
+ncaa:2026-10-02:Wisconsin Badgers|Robert Morris Colonials,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-02,Wisconsin Badgers,Robert Morris Colonials,4-2,not_attempted
+ncaa:2026-10-03:Wisconsin Badgers|Robert Morris Colonials,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-03,Wisconsin Badgers,Robert Morris Colonials,1-0,not_attempted
+ncaa:2026-10-09:Minnesota State Mavericks|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-09,Minnesota State Mavericks,Wisconsin Badgers,0-4,not_attempted
+ncaa:2026-10-10:Minnesota State Mavericks|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-10,Minnesota State Mavericks,Wisconsin Badgers,1-4,not_attempted
+ncaa:2026-10-24:Western Michigan Broncos|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-24,Western Michigan Broncos,Wisconsin Badgers,0-4,not_attempted
+ncaa:2026-10-30:Wisconsin Badgers|Notre Dame Fighting Irish,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-30,Wisconsin Badgers,Notre Dame Fighting Irish,7-1,not_attempted
+ncaa:2026-10-31:Wisconsin Badgers|Notre Dame Fighting Irish,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-31,Wisconsin Badgers,Notre Dame Fighting Irish,9-1,not_attempted
+ncaa:2026-11-05:Minnesota Golden Gophers|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-05,Minnesota Golden Gophers,Wisconsin Badgers,1-1,not_attempted
+ncaa:2026-11-07:Minnesota Golden Gophers|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-07,Minnesota Golden Gophers,Wisconsin Badgers,0-6,not_attempted
+ncaa:2026-11-13:Wisconsin Badgers|Ohio State Buckeyes,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-13,Wisconsin Badgers,Ohio State Buckeyes,5-2,not_attempted
+ncaa:2026-11-14:Wisconsin Badgers|Ohio State Buckeyes,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-14,Wisconsin Badgers,Ohio State Buckeyes,1-2,not_attempted
+ncaa:2026-11-20:Wisconsin Badgers|Penn State Nittany Lions,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-20,Wisconsin Badgers,Penn State Nittany Lions,2-1,not_attempted
+ncaa:2026-11-21:Wisconsin Badgers|Penn State Nittany Lions,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-21,Wisconsin Badgers,Penn State Nittany Lions,4-3,not_attempted
+ncaa:2026-11-28:Wisconsin Badgers|Canisius Golden Griffins,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-28,Wisconsin Badgers,Canisius Golden Griffins,7-2,not_attempted
+ncaa:2026-11-29:Wisconsin Badgers|Canisius Golden Griffins,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-29,Wisconsin Badgers,Canisius Golden Griffins,8-0,not_attempted
+ncaa:2026-10-02:Michigan Wolverines|Bowling Green Falcons,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-02,Michigan Wolverines,Bowling Green Falcons,7-2,not_attempted
+ncaa:2026-10-03:Bowling Green Falcons|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-03,Bowling Green Falcons,Michigan Wolverines,3-4,not_attempted
+ncaa:2026-10-09:Michigan Wolverines|Alaska Anchorage Seawolves,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-09,Michigan Wolverines,Alaska Anchorage Seawolves,10-1,not_attempted
+ncaa:2026-10-10:Michigan Wolverines|Alaska Anchorage Seawolves,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-10,Michigan Wolverines,Alaska Anchorage Seawolves,7-2,not_attempted
+ncaa:2026-10-16:Denver Pioneers|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-16,Denver Pioneers,Michigan Wolverines,1-4,not_attempted
+ncaa:2026-10-17:Denver Pioneers|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-17,Denver Pioneers,Michigan Wolverines,3-4,not_attempted
+ncaa:2026-10-23:Michigan Wolverines|Western Michigan Broncos,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-23,Michigan Wolverines,Western Michigan Broncos,3-2,not_attempted
+ncaa:2026-10-31:Ohio State Buckeyes|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-31,Ohio State Buckeyes,Michigan Wolverines,5-2,not_attempted
+ncaa:2026-11-01:Ohio State Buckeyes|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-01,Ohio State Buckeyes,Michigan Wolverines,4-5,not_attempted
+ncaa:2026-11-13:Michigan Wolverines|Penn State Nittany Lions,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-13,Michigan Wolverines,Penn State Nittany Lions,6-3,not_attempted
+ncaa:2026-11-14:Michigan Wolverines|Penn State Nittany Lions,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-14,Michigan Wolverines,Penn State Nittany Lions,8-3,not_attempted
+ncaa:2026-11-20:Michigan Wolverines|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-20,Michigan Wolverines,Michigan State Spartans,5-1,not_attempted
+ncaa:2026-11-21:Michigan State Spartans|Michigan Wolverines,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-21,Michigan State Spartans,Michigan Wolverines,2-0,not_attempted
+ncaa:2026-11-27:Michigan Wolverines|Ferris State Bulldogs,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-27,Michigan Wolverines,Ferris State Bulldogs,3-1,not_attempted
+ncaa:2026-11-28:Michigan Wolverines|Ferris State Bulldogs,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-28,Michigan Wolverines,Ferris State Bulldogs,8-3,not_attempted
+ncaa:2026-12-04:Michigan Wolverines|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-04,Michigan Wolverines,Wisconsin Badgers,1-3,not_attempted
+ncaa:2026-12-05:Michigan Wolverines|Wisconsin Badgers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-05,Michigan Wolverines,Wisconsin Badgers,4-5,not_attempted
+ncaa:2026-10-02:Michigan State Spartans|Boston College Eagles,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-02,Michigan State Spartans,Boston College Eagles,5-2,not_attempted
+ncaa:2026-10-09:Michigan State Spartans|Northern Michigan Wildcats,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-09,Michigan State Spartans,Northern Michigan Wildcats,6-2,not_attempted
+ncaa:2026-10-10:Michigan State Spartans|Northern Michigan Wildcats,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-10,Michigan State Spartans,Northern Michigan Wildcats,5-1,not_attempted
+ncaa:2026-10-17:RIT Tigers|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-17,RIT Tigers,Michigan State Spartans,1-5,not_attempted
+ncaa:2026-10-23:New Hampshire Wildcats|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-23,New Hampshire Wildcats,Michigan State Spartans,1-0,not_attempted
+ncaa:2026-10-24:New Hampshire Wildcats|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-24,New Hampshire Wildcats,Michigan State Spartans,1-2,not_attempted
+ncaa:2026-10-31:Michigan State Spartans|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-31,Michigan State Spartans,North Dakota Fighting Hawks,5-3,not_attempted
+ncaa:2026-11-06:Michigan State Spartans|Boston University Terriers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-06,Michigan State Spartans,Boston University Terriers,2-6,not_attempted
+ncaa:2026-11-07:Michigan State Spartans|Boston University Terriers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-07,Michigan State Spartans,Boston University Terriers,5-0,not_attempted
+ncaa:2026-11-12:Notre Dame Fighting Irish|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-12,Notre Dame Fighting Irish,Michigan State Spartans,3-2,not_attempted
+ncaa:2026-11-13:Notre Dame Fighting Irish|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-13,Notre Dame Fighting Irish,Michigan State Spartans,1-1,not_attempted
+ncaa:2026-12-03:Ohio State Buckeyes|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-03,Ohio State Buckeyes,Michigan State Spartans,3-4,not_attempted
+ncaa:2026-12-04:Ohio State Buckeyes|Michigan State Spartans,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-04,Ohio State Buckeyes,Michigan State Spartans,4-5,not_attempted
+ncaa:2026-10-17:Cornell Big Red|Waterloo Warriors,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-17,Cornell Big Red,Waterloo Warriors,4-1,not_attempted
+ncaa:2026-10-30:Cornell Big Red|Sacred Heart Pioneers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-30,Cornell Big Red,Sacred Heart Pioneers,5-2,not_attempted
+ncaa:2026-10-31:Cornell Big Red|Sacred Heart Pioneers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-31,Cornell Big Red,Sacred Heart Pioneers,2-3,not_attempted
+ncaa:2026-11-06:Cornell Big Red|Quinnipiac Bobcats,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-06,Cornell Big Red,Quinnipiac Bobcats,1-4,not_attempted
+ncaa:2026-11-07:Cornell Big Red|Princeton Tigers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-07,Cornell Big Red,Princeton Tigers,3-2,not_attempted
+ncaa:2026-11-13:Brown Bears|Cornell Big Red,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-13,Brown Bears,Cornell Big Red,3-1,not_attempted
+ncaa:2026-11-14:Yale Bulldogs|Cornell Big Red,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-14,Yale Bulldogs,Cornell Big Red,3-1,not_attempted
+ncaa:2026-11-20:Cornell Big Red|Clarkson Golden Knights,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-20,Cornell Big Red,Clarkson Golden Knights,2-4,not_attempted
+ncaa:2026-11-21:Cornell Big Red|St. Lawrence Saints,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-21,Cornell Big Red,St. Lawrence Saints,5-2,not_attempted
+ncaa:2026-11-28:Cornell Big Red|Maine Black Bears,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-28,Cornell Big Red,Maine Black Bears,3-2,not_attempted
+ncaa:2026-10-03:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-03,North Dakota Fighting Hawks,,4-1,not_attempted
+ncaa:2026-10-04:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-04,North Dakota Fighting Hawks,,5-1,not_attempted
+ncaa:2026-10-09:|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-09,,North Dakota Fighting Hawks,2-3,not_attempted
+ncaa:2026-10-10:North Dakota Fighting Hawks|Bemidji State Beavers,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-10,North Dakota Fighting Hawks,Bemidji State Beavers,4-3,not_attempted
+ncaa:2026-10-16:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-16,North Dakota Fighting Hawks,,5-0,not_attempted
+ncaa:2026-10-17:North Dakota Fighting Hawks|Bentley Falcons,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-17,North Dakota Fighting Hawks,Bentley Falcons,5-0,not_attempted
+ncaa:2026-10-22:|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-22,,North Dakota Fighting Hawks,3-5,not_attempted
+ncaa:2026-10-23:Minnesota Golden Gophers|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-23,Minnesota Golden Gophers,North Dakota Fighting Hawks,3-5,not_attempted
+ncaa:2026-11-06:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-06,North Dakota Fighting Hawks,,2-2,not_attempted
+ncaa:2026-11-07:North Dakota Fighting Hawks|Western Michigan Broncos,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-07,North Dakota Fighting Hawks,Western Michigan Broncos,4-1,not_attempted
+ncaa:2026-11-13:|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-13,,North Dakota Fighting Hawks,0-2,not_attempted
+ncaa:2026-11-14:St. Thomas Tommies|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-14,St. Thomas Tommies,North Dakota Fighting Hawks,2-6,not_attempted
+ncaa:2026-11-20:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-20,North Dakota Fighting Hawks,,5-3,not_attempted
+ncaa:2026-11-21:North Dakota Fighting Hawks|St. Cloud State Huskies,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-21,North Dakota Fighting Hawks,St. Cloud State Huskies,3-0,not_attempted
+ncaa:2026-11-27:North Dakota Fighting Hawks|,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-27,North Dakota Fighting Hawks,,2-3,not_attempted
+ncaa:2026-11-28:North Dakota Fighting Hawks|Lindenwood Lions,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-11-28,North Dakota Fighting Hawks,Lindenwood Lions,7-0,not_attempted
+ncaa:2026-12-04:|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-04,,North Dakota Fighting Hawks,2-3,not_attempted
+ncaa:2026-12-05:Denver Pioneers|North Dakota Fighting Hawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-12-05,Denver Pioneers,North Dakota Fighting Hawks,1-2,not_attempted
+ncaa:2026-10-02:Northern Michigan Wildcats|Miami RedHawks,ice_hockey_r2/data/games.csv,ice hockey,NCAA D1,2026-10-02,Northern Michigan Wildcats,Miami RedHawks,3-0,not_attempted

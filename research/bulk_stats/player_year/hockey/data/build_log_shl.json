@@ -1,0 +1,82 @@
+{
+ "source": "shl",
+ "games": 2228,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "team_code_to_name": {
+  "SKE": "Skellefteå AIK",
+  "FBK": "Färjestad BK",
+  "LHF": "Luleå HF",
+  "FRÖ": "Frölunda HC",
+  "RBK": "Rögle BK",
+  "VÄX": "Växjö Lakers HC",
+  "ÖHK": "Örebro HK",
+  "MIF": "IF Malmö Redhawks",
+  "TIK": "Timrå IK",
+  "LHC": "Linköping HC",
+  "LIF": "Leksands IF",
+  "BIF": "Brynäs IF",
+  "HV71": "HV 71",
+  "IKO": "IK Oskarshamn",
+  "DIF": "Djurgårdens IF",
+  "MoDo": "MoDo Hockey",
+  "IFB": "IF Björklöven"
+ },
+ "team_code_ambiguous": [
+  {
+   "team": "FRÖ",
+   "team_name": "Frölunda HC",
+   "n": 1977
+  },
+  {
+   "team": "TIK",
+   "team_name": "Timrå IK",
+   "n": 1671
+  },
+  {
+   "team": "FRÖ",
+   "team_name": "Timrå IK",
+   "n": 1
+  },
+  {
+   "team": "TIK",
+   "team_name": "Frölunda HC",
+   "n": 1
+  }
+ ],
+ "event_player_games_that_are_goalies_dropped": 186,
+ "event_player_games_not_in_lineup_page": 249,
+ "team_penalty_event_rows_not_attributed": 584,
+ "skaters_rows": 6853,
+ "tables": {
+  "shl_skaters_by_year": {
+   "rows": 6853,
+   "files": [
+    {
+     "file": "shl_skaters_by_year.csv",
+     "bytes": 2778283
+    }
+   ]
+  },
+  "shl_goalies_by_year": {
+   "rows": 816,
+   "files": [
+    {
+     "file": "shl_goalies_by_year.csv",
+     "bytes": 291204
+    }
+   ]
+  }
+ },
+ "goalkeeper_summary_rows_team_code_unmapped": 0,
+ "goalkeeper_summary_rows_without_lineup_row": 0,
+ "goalies_rows": 816,
+ "notes": [
+  "SHL pages have no per-player box-score table and no player id. Skater goals, assists, penalties and PIM are COUNTS OF EVENT ROWS (goals incl. PP/SH/EN/PS, shootout goals separately), games_in_lineup = line-up page appearances.",
+  "players are keyed by team + name string (no id): same name on two teams = two rows; two players with the same name on a team would merge.",
+  "goalie saves / shots_against come from the goalkeeper summary block (only goalkeepers who played); no TOI, no goals against column (not derived)."
+ ]
+}

@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+skillcorner,20,0,0,0,20,date = date column of skillcorner_games.csv

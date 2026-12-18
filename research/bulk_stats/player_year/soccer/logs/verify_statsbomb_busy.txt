@@ -1,0 +1,23 @@
+verify statsbomb [busy sample]: 20 rows (seed 7) of 2120 output rows, columns compared: 35
+OK   competition=Major League Soccer | season_label=2023 | calendar_year=2023 | team=Inter Miami | player_name=Diego Alexander Gómez Amarilla | source_player_id=222155
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Germany | player_name=Leroy Sané | source_player_id=3053
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Denmark | player_name=Kasper Dolberg | source_player_id=6302
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Austria | player_name=Patrick Wimmer | source_player_id=33297
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Paraguay | player_name=Damián Josué Bobadilla Benítez | source_player_id=87449
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Brazil | player_name=Vinícius José Paixão de Oliveira Júnior | source_player_id=18395
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=France | player_name=William Saliba | source_player_id=17592
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Mexico | player_name=Jorge Eduardo Sánchez Ramos | source_player_id=26406
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Spain | player_name=Daniel Olmo Carvajal | source_player_id=16532
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Portugal | player_name=João Pedro Cavaco Cancelo | source_player_id=7005
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Colombia | player_name=Andrés Mateus Uribe Villa | source_player_id=6193
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Scotland | player_name=Che Adams | source_player_id=9466
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Portugal | player_name=Bernardo Mota Veiga de Carvalho e Silva | source_player_id=3193
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Ecuador | player_name=Kevin José Rodríguez Cortez | source_player_id=348757
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Uruguay | player_name=José María Giménez de Vargas | source_player_id=5259
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Russia | player_name=Artem Dzyuba | source_player_id=5195
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Croatia | player_name=Ivan Perišić | source_player_id=5474
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Argentina | player_name=Nicolás Alejandro Tagliafico | source_player_id=5507
+OK   competition=FIFA World Cup | season_label=2022 | calendar_year=2022 | team=Uruguay | player_name=Federico Santiago Valverde Dipetta | source_player_id=6773
+OK   competition=Copa America | season_label=2024 | calendar_year=2024 | team=Peru | player_name=Marcos Johan López Lanfranco | source_player_id=23749
+cells compared: 700, of which non-blank and non-zero in the output: 491
+RESULT statsbomb [busy]: 20/20 rows equal

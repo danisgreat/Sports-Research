@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+wikipedia,1094,119,37,0,938,football boxes of saved Wikipedia season pages; boxes without a date are excluded; score = home_score / away_score as parsed (extra-time score; shoot-outs excluded)

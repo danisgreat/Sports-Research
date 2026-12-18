@@ -1,0 +1,664 @@
+competition,season,team,coach_column,coach,captain,stadium,source_url
+premiership,2026-27,Bath,Director of Rugby / Head Coach,Johann van Graan,Ben Spencer,The Recreation Ground,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Bristol Bears,Director of Rugby / Head Coach,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Exeter Chiefs,Director of Rugby / Head Coach,Rob Baxter,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Gloucester,Director of Rugby / Head Coach,Chris Boyd George Skivington,Dewi Lake,Kingsholm,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Harlequins,Director of Rugby / Head Coach,Jason Gilmore,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Leicester Tigers,Director of Rugby / Head Coach,Geoff Parling,Ollie Chessum,Welford Road,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Newcastle Red Bulls,Director of Rugby / Head Coach,Dan McFarland,Tom Christie,Kingston Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Northampton Saints,Director of Rugby / Head Coach,Phil Dowson,Fraser Dingwall,Franklin's Gardens,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Sale Sharks,Director of Rugby / Head Coach,Alex Sanderson,Ernst van Rhyn,CorpAcq Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2026-27,Saracens,Director of Rugby / Head Coach,Brendan Venter Joe Shaw,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premiership_Rugby
+premiership,2025-26,Bath,Director of Rugby / Head Coach,Johann van Graan,Ben Spencer,The Recreation Ground,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Bristol Bears,Director of Rugby / Head Coach,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Exeter Chiefs,Director of Rugby / Head Coach,Rob Baxter,Jack Yeandle,Sandy Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Gloucester,Director of Rugby / Head Coach,George Skivington,Tomos Williams,Kingsholm,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Harlequins,Director of Rugby / Head Coach,Jason Gilmore,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Leicester Tigers,Director of Rugby / Head Coach,Geoff Parling,Ollie Chessum,Welford Road,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Newcastle Red Bulls,Director of Rugby / Head Coach,Stephen Jones,George McGuigan,Kingston Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Northampton Saints,Director of Rugby / Head Coach,Phil Dowson,George Furbank,Franklin's Gardens,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Sale Sharks,Director of Rugby / Head Coach,Alex Sanderson,Ernst van Rhyn,CorpAcq Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2025-26,Saracens,Director of Rugby / Head Coach,Mark McCall,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_Premiership_Rugby
+premiership,2023-24,Bath,Director of Rugby/ Head coach,Johann van Graan,Ben Spencer,The Recreation Ground,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Bristol Bears,Director of Rugby/ Head coach,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Exeter Chiefs,Director of Rugby/ Head coach,Rob Baxter Ali Hepher,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Gloucester,Director of Rugby/ Head coach,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Harlequins,Director of Rugby/ Head coach,Billy Millard,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Leicester Tigers,Director of Rugby/ Head coach,Dan McKellar,Julián Montoya,Welford Road,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Newcastle Falcons,Director of Rugby/ Head coach,Alex Codling Steve Diamond,Callum Chick,Kingston Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Northampton Saints,Director of Rugby/ Head coach,Phil Dowson Sam Vesty,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Sale Sharks,Director of Rugby/ Head coach,Alex Sanderson Paul Deacon,Ben Curry,Salford Community Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2023-24,Saracens,Director of Rugby/ Head coach,Mark McCall Joe Shaw,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premiership_Rugby
+premiership,2024-25,Bath,Director of Rugby/ Head Coach,Johann van Graan,Ben Spencer,The Recreation Ground,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Bristol Bears,Director of Rugby/ Head Coach,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Exeter Chiefs,Director of Rugby/ Head Coach,Rob Baxter,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Gloucester,Director of Rugby/ Head Coach,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Harlequins,Director of Rugby/ Head Coach,Billy Millard,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Harlequins,Director of Rugby/ Head Coach,Danny Wilson,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Leicester Tigers,Director of Rugby/ Head Coach,Michael Cheika,Julián Montoya,Welford Road,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Newcastle Falcons,Director of Rugby/ Head Coach,Steve Diamond,Callum Chick,Kingston Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Northampton Saints,Director of Rugby/ Head Coach,Phil Dowson,George Furbank,Franklin's Gardens,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Northampton Saints,Director of Rugby/ Head Coach,Sam Vesty,George Furbank,Franklin's Gardens,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Sale Sharks,Director of Rugby/ Head Coach,Alex Sanderson,Ben Curry,Salford Community Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Sale Sharks,Director of Rugby/ Head Coach,Paul Deacon,Ben Curry,Salford Community Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Saracens,Director of Rugby/ Head Coach,Mark McCall,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2024-25,Saracens,Director of Rugby/ Head Coach,Joe Shaw,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_Premiership_Rugby
+premiership,2022-23,Bath,Director of Rugby/ Head Coach,Johann van Graan,Ben Spencer,The Recreation Ground,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Bristol Bears,Director of Rugby/ Head Coach,Pat Lam,Steve Luatua,Ashton Gate,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Exeter Chiefs,Director of Rugby/ Head Coach,Rob Baxter Ali Hepher,Jack Yeandle,Sandy Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Gloucester,Director of Rugby/ Head Coach,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Harlequins,Director of Rugby/ Head Coach,Billy Millard Tabai Matson,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Leicester Tigers,Director of Rugby/ Head Coach,Richard Wigglesworth,Hanro Liebenberg,Welford Road,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,London Irish,Director of Rugby/ Head Coach,Declan Kidney Les Kiss,Matt Rogerson,Gtech Community Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Newcastle Falcons,Director of Rugby/ Head Coach,Dave Walder,Will Welch,Kingston Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Northampton Saints,Director of Rugby/ Head Coach,Phil Dowson Sam Vesty,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Sale Sharks,Director of Rugby/ Head Coach,Alex Sanderson Paul Deacon,Jono Ross,AJ Bell Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Saracens,Director of Rugby/ Head Coach,Mark McCall Joe Shaw,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Wasps,Director of Rugby/ Head Coach,Lee Blackett,Joe Launchbury,Coventry Building Society Arena,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2022-23,Worcester Warriors,Director of Rugby/ Head Coach,Steve Diamond,Ted Hill,Sixways Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premiership_Rugby
+premiership,2021-22,Bath,Director of Rugby/ Head Coach,Stuart Hooper,Charlie Ewels,The Recreation Ground,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Bristol Bears,Director of Rugby/ Head Coach,Pat Lam,Steve Luatua,Ashton Gate,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Exeter Chiefs,Director of Rugby/ Head Coach,Rob Baxter Ali Hepher,Jack Yeandle,Sandy Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Gloucester,Director of Rugby/ Head Coach,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Harlequins,Director of Rugby/ Head Coach,Billy Millard Tabai Matson,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Leicester Tigers,Director of Rugby/ Head Coach,Steve Borthwick,Ellis Genge,Welford Road,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,London Irish,Director of Rugby/ Head Coach,Declan Kidney Les Kiss,Matt Rogerson,Brentford Community Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Newcastle Falcons,Director of Rugby/ Head Coach,Dean Richards Dave Walder,Mark Wilson,Kingston Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Northampton Saints,Director of Rugby/ Head Coach,Chris Boyd,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Sale Sharks,Director of Rugby/ Head Coach,Alex Sanderson Paul Deacon,Jono Ross,AJ Bell Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Saracens,Director of Rugby/ Head Coach,Mark McCall Joe Shaw,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Wasps,Director of Rugby/ Head Coach,Lee Blackett,Joe Launchbury,Coventry Building Society Arena,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+premiership,2021-22,Worcester Warriors,Director of Rugby/ Head Coach,Alan Solomons Steve Diamond,Ted Hill,Sixways Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premiership_Rugby
+united-rugby-championship,2026-27,Benetton current season,Coach / Director of Rugby,Wayne Pivac,Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Bulls current season,Coach / Director of Rugby,Johan Ackermann,Marcell Coetzee,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Cardiff current season,Coach / Director of Rugby,Corniel van Zyl,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Connacht current season,Coach / Director of Rugby,Stuart Lancaster,Cian Prendergast,The Sportsground,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Dragons current season,Coach / Director of Rugby,Filo Tiatia,Ben Carter Angus O'Brien,Rodney Parade,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Edinburgh current season,Coach / Director of Rugby,Sean Everitt,Magnus Bradbury,Edinburgh Rugby Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Glasgow Warriors current season,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium Hampden Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Leinster current season,Coach / Director of Rugby,Leo Cullen,Caelan Doris,RDS Arena,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Lions current season,Coach / Director of Rugby,Ivan van Rooyen,Francke Horn,Ellis Park Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Munster current season,Coach / Director of Rugby,Clayton McMillan,Tadhg Beirne,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Ospreys current season,Coach / Director of Rugby,Mark Jones,Sam Parry Owen Watkin,St Helen's,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Scarlets current season,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Sharks current season,Coach / Director of Rugby,JP Pietersen,André Esterhuizen,Kings Park Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Stormers current season,Coach / Director of Rugby,John Dobson,Ruhan Nel,Cape Town Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Ulster current season,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2026-27,Zebre current season,Coach / Director of Rugby,Massimo Brunello,Alessandro Fusco,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Rugby_Championship
+united-rugby-championship,2025-26,Benetton current season,Coach / Director of Rugby,Calum MacRae,Michele Lamaro Sebastian Negri,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Bulls current season,Coach / Director of Rugby,Johan Ackermann,Ruan Nortjé,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Cardiff current season,Coach / Director of Rugby,Corniel van Zyl,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Connacht current season,Coach / Director of Rugby,Stuart Lancaster,Cian Prendergast,The Sportsground,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Dragons current season,Coach / Director of Rugby,Filo Tiatia,Ben Carter Angus O'Brien,Rodney Parade,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Edinburgh current season,Coach / Director of Rugby,Sean Everitt,Magnus Bradbury,Edinburgh Rugby Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Glasgow Warriors current season,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium Hampden Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Leinster current season,Coach / Director of Rugby,Leo Cullen,Caelan Doris,Aviva Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Lions current season,Coach / Director of Rugby,Ivan van Rooyen,Francke Horn,Ellis Park Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Munster current season,Coach / Director of Rugby,Clayton McMillan,Tadhg Beirne,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Ospreys current season,Coach / Director of Rugby,Mark Jones,Jac Morgan,Brewery Field,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Scarlets current season,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Sharks current season,Coach / Director of Rugby,John Plumtree,Siya Kolisi,Kings Park Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Stormers current season,Coach / Director of Rugby,John Dobson,Salmaan Moerat,Cape Town Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Ulster current season,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2025-26,Zebre current season,Coach / Director of Rugby,Massimo Brunello,Giovanni Licata,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2025%E2%80%9326_United_Rugby_Championship
+united-rugby-championship,2021-22,Benetton,Coach / Director of Rugby,Marco Bortolami,Dewaldt Duvenage Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Bulls,Coach / Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Cardiff,Coach / Director of Rugby,Dai Young,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Connacht,Coach / Director of Rugby,Andy Friend,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Dragons,Coach / Director of Rugby,Dean Ryan,Rhodri Williams,Rodney Parade,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Edinburgh,Coach / Director of Rugby,Mike Blair,Grant Gilchrist Stuart McInally,Edinburgh Rugby Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Glasgow Warriors,Coach / Director of Rugby,Danny Wilson,Fraser Brown Ryan Wilson,Scotstoun Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Leinster,Coach / Director of Rugby,Leo Cullen,Johnny Sexton,RDS Arena,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Lions,Coach / Director of Rugby,Ivan van Rooyen,Burger Odendaal,Ellis Park Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Munster,Coach / Director of Rugby,Johann van Graan,Peter O'Mahony,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Scarlets,Coach / Director of Rugby,Dwayne Peel,Jonathan Davies,Parc y Scarlets,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Sharks,Coach / Director of Rugby,Sean Everitt,Lukhanyo Am Phepsi Buthelezi,Kings Park Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Stormers,Coach / Director of Rugby,John Dobson,Steven Kitshoff,DHL Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Ulster,Coach / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2021-22,Zebre Parma,Coach / Director of Rugby,Fabio Roselli,Giulio Bisegni,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2021%E2%80%9322_United_Rugby_Championship
+united-rugby-championship,2022-23,Benetton,Coach / Director of Rugby,Marco Bortolami,Dewaldt Duvenage Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Bulls,Coach / Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Cardiff,Coach / Director of Rugby,Dai Young,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Connacht,Coach / Director of Rugby,Andy Friend,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Dragons,Coach / Director of Rugby,Dean Ryan,Harrison Keddie Will Rowlands,Rodney Parade,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Edinburgh,Coach / Director of Rugby,Steve Diamond,Grant Gilchrist Jamie Ritchie,Edinburgh Rugby Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Glasgow Warriors,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Leinster,Coach / Director of Rugby,Leo Cullen,Johnny Sexton,RDS Arena Aviva Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Lions,Coach / Director of Rugby,Ivan van Rooyen,Reinhard Nothnagel,Ellis Park Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Munster,Coach / Director of Rugby,Graham Rowntree,Peter O'Mahony,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Scarlets,Coach / Director of Rugby,Dwayne Peel,Jonathan Davies,Parc y Scarlets,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Sharks,Coach / Director of Rugby,Sean Everitt,Siya Kolisi,Kings Park Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Stormers,Coach / Director of Rugby,John Dobson,Steven Kitshoff,Cape Town Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Ulster,Coach / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2022-23,Zebre Parma,Coach / Director of Rugby,Fabio Roselli,Dave Sisi,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2022%E2%80%9323_United_Rugby_Championship
+united-rugby-championship,2023-24,Benetton,Coach / Director of Rugby,Marco Bortolami,Eli Snyman Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Bulls,Coach / Director of Rugby,Jake White,Marcell Coetzee Ruan Nortjé,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Cardiff,Coach / Director of Rugby,Matt Sherratt,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Connacht,Coach / Director of Rugby,Peter Wilkins,Jack Carty,The Sportsground,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Dragons,Coach / Director of Rugby,Dai Flanagan,Steffan Hughes,Rodney Parade,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Edinburgh,Coach / Director of Rugby,Sean Everitt,Grant Gilchrist Jamie Ritchie,Edinburgh Rugby Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Glasgow Warriors,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Leinster,Coach / Director of Rugby,Leo Cullen,Caelan Doris,RDS Arena Aviva Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Lions,Coach / Director of Rugby,Ivan van Rooyen,Marius Louw,Ellis Park Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Munster,Coach / Director of Rugby,Graham Rowntree,Peter O'Mahony,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Scarlets,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Sharks,Coach / Director of Rugby,John Plumtree,Siya Kolisi,Kings Park Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Stormers,Coach / Director of Rugby,John Dobson,Salmaan Moerat,DHL Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Ulster,Coach / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2023-24,Zebre Parma,Coach / Director of Rugby,Fabio Roselli,David Sisi,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2023%E2%80%9324_United_Rugby_Championship
+united-rugby-championship,2024-25,Benetton current season,Coach / Director of Rugby,Marco Bortolami,Eli Snyman Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Bulls current season,Coach / Director of Rugby,Jake White,Marcell Coetzee Ruan Nortjé,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Cardiff current season,Coach / Director of Rugby,Matt Sherratt,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Connacht current season,Coach / Director of Rugby,Peter Wilkins,Cian Prendergast,The Sportsground MacHale Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Dragons current season,Coach / Director of Rugby,Dai Flanagan,Ben Carter,Rodney Parade,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Edinburgh current season,Coach / Director of Rugby,Sean Everitt,Grant Gilchrist Ben Vellacott,Hive Stadium Murrayfield Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Glasgow Warriors current season,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium Hampden Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Leinster current season,Coach / Director of Rugby,Leo Cullen,Caelan Doris,RDS Arena Aviva Stadium Croke Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Lions current season,Coach / Director of Rugby,Ivan van Rooyen,Marius Louw,Ellis Park Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Munster current season,Coach / Director of Rugby,Graham Rowntree,Tadhg Beirne,Thomond Park Musgrave Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Ospreys current season,Coach / Director of Rugby,Mark Jones,Jac Morgan,Swansea.com Stadium Brewery Field,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Scarlets current season,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Sharks current season,Coach / Director of Rugby,John Plumtree,Siya Kolisi,Kings Park Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Stormers current season,Coach / Director of Rugby,John Dobson,Salmaan Moerat,DHL Stadium Danie Craven Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Ulster current season,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+united-rugby-championship,2024-25,Zebre Parma current season,Coach / Director of Rugby,Massimo Brunello,Danilo Fischetti,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2024%E2%80%9325_United_Rugby_Championship
+top-14,2026-27,Bayonne,Coach,Gerard Fraser,Arthur Iturria Léo Coly,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Bordeaux Bègles,Coach,Yannick Bru,Maxime Lucu,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Castres,Coach,Xavier Sadourny,Baptiste Delaporte,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Clermont,Coach,Christophe Urios,Baptiste Jauneau,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,La Rochelle,Coach,Ronan O'Gara,Grégory Alldritt,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Lyon,Coach,Karim Ghezal,Baptiste Couilloud Antoine Déliance,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Montpellier,Coach,Joan Caudullo,Lenni Nouchi,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Pau,Coach,Sébastien Piqueronies,Beka Gorgadze,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Perpignan,Coach,Laurent Labit,Jerónimo de la Fuente,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Racing 92,Coach,Patrice Collazo,Ibrahim Diallo,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Stade Français Paris,Coach,Paul Gustard,Paul Gabrillagues,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Toulon,Coach,Franck Azéma,David Ribbans Lewis Ludlam Gaël Fickou,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Toulouse,Coach,Ugo Mola,Antoine Dupont,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Vannes,Coach,Jean-Noël Spitzer,Francisco Gorrissen,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Toulon,Outgoing coach,Pierre Mignoni,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+top-14,2026-27,Bayonne,Outgoing coach,Grégory Patat,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Top_14_season
+super-rugby,2026,Australia,Coach,Stephen Larkham,Allan Alaalatoa Ryan Lonergan,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Australia,Coach,Simon Cron,Jeremy Williams,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Australia,Coach,Simon Cron,Jeremy Williams,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Australia,Coach,Les Kiss,Fraser McReight,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Australia,Coach,Dan McKellar,Matt Philip,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Fiji,Coach,Glen Jackson,Frank Lomani Temo Mayanavanua,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Fiji,Coach,Glen Jackson,Frank Lomani Temo Mayanavanua,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Fiji,Coach,Glen Jackson,Frank Lomani Temo Mayanavanua,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Vern Cotter,Patrick Tuipulotu Dalton Papali'i,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Jono Gibbes,Luke Jacobson,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Rob Penney,David Havili,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Rob Penney,David Havili,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Jamie Joseph,Hugh Renton Timoci Tavatavanawai,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Clark Laidlaw,Jordie Barrett Du'Plessis Kirifi,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,New Zealand,Coach,Clark Laidlaw,Jordie Barrett Du'Plessis Kirifi,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Pacific Islands,Coach,Tana Umaga,Miracle Faiʻilagi,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Pacific Islands,Coach,Tana Umaga,Miracle Faiʻilagi,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+super-rugby,2026,Pacific Islands,Coach,Tana Umaga,Miracle Faiʻilagi,,https://en.wikipedia.org/wiki/2026_Super_Rugby_Pacific_season
+european-champions-cup,2026-27,Bath,Coach(es)/ Director of Rugby,Johann van Graan,Ben Spencer,The Rec,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Bordeaux Bègles,Coach(es)/ Director of Rugby,Yannick Bru,Maxime Lucu,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Bristol Bears,Coach(es)/ Director of Rugby,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Bulls,Coach(es)/ Director of Rugby,Johan Ackermann,Marcell Coetzee,Loftus Versfeld,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Clermont,Coach(es)/ Director of Rugby,Christophe Urios,Baptiste Jauneau,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Cardiff,Coach(es)/ Director of Rugby,Corniel van Zyl,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Connacht,Coach(es)/ Director of Rugby,Stuart Lancaster,Cian Prendergast,Dexcom Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Exeter Chiefs,Coach(es)/ Director of Rugby,Rob Baxter,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Glasgow Warriors,Coach(es)/ Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Gloucester,Coach(es)/ Director of Rugby,George Skivington,Dewi Lake,Kingsholm Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,La Rochelle,Coach(es)/ Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Leicester Tigers,Coach(es)/ Director of Rugby,Geoff Parling,Ollie Chessum,Mattioli Woods Welford Road,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Leinster,Coach(es)/ Director of Rugby,Leo Cullen,Caelan Doris,"Laya Arena, Dublin",https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Lions,Coach(es)/ Director of Rugby,Ivan van Rooyen,Francke Horn,Emirates Airline Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Montpellier,Coach(es)/ Director of Rugby,Joan Caudullo [fr],Lenni Nouchi,Septeo Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Munster,Coach(es)/ Director of Rugby,Clayton McMillan,Tadhg Beirne,"Thomond Park, Limerick SuperValu Páirc Uí Chaoimh, Cork",https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Northampton Saints,Coach(es)/ Director of Rugby,Phil Dowson,Fraser Dingwall,Franklin's Gardens,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Pau,Coach(es)/ Director of Rugby,Sébastien Piqueronies,Beka Gorgadze,Stade du Hameau,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Racing 92,Coach(es)/ Director of Rugby,Patrice Collazo,Ibrahim Diallo,Plenitude Arena Stade Dominique Duvauchelle,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Sale Sharks,Coach(es)/ Director of Rugby,Alex Sanderson,Ernst van Rhyn,CorpAcq Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Saracens,Coach(es)/ Director of Rugby,Brendan Venter,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Stade Français Paris,Coach(es)/ Director of Rugby,Paul Gustard,Paul Gabrillagues,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Stormers,Coach(es)/ Director of Rugby,John Dobson,Ruhan Nel,DHL Stadium Nelson Mandela Bay Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2026-27,Toulouse,Coach(es)/ Director of Rugby,Ugo Mola,Antoine Dupont,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2026%E2%80%9327_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Bath,Coach(es)/ Director of Rugby,Johann van Graan,Ben Spencer,Recreation Ground,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Bayonne,Coach(es)/ Director of Rugby,Grégory Patat [fr],Arthur Iturria,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Bordeaux Bègles,Coach(es)/ Director of Rugby,Yannick Bru,Jefferson Poirot,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Bristol Bears,Coach(es)/ Director of Rugby,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Bulls,Coach(es)/ Director of Rugby,Johan Ackermann,Ruan Nortjé,Loftus Versfeld,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Castres,Coach(es)/ Director of Rugby,Xavier Sadourny [fr],Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Clermont,Coach(es)/ Director of Rugby,Christophe Urios,Baptiste Jauneau,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Edinburgh,Coach(es)/ Director of Rugby,Sean Everitt,Magnus Bradbury,Edinburgh Rugby Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Glasgow Warriors,Coach(es)/ Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Gloucester,Coach(es)/ Director of Rugby,George Skivington,Tomos Williams,Kingsholm Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Harlequins,Coach(es)/ Director of Rugby,Jason Gilmore,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,La Rochelle,Coach(es)/ Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Leicester Tigers,Coach(es)/ Director of Rugby,Geoff Parling,Ollie Chessum,Welford Road Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Leinster,Coach(es)/ Director of Rugby,Leo Cullen,Caelan Doris,"Aviva Stadium, Dublin",https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Munster,Coach(es)/ Director of Rugby,Clayton McMillan,Tadhg Beirne,"Thomond Park, Limerick Páirc Uí Chaoimh, Cork",https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Northampton Saints,Coach(es)/ Director of Rugby,Phil Dowson,George Furbank,Franklin's Gardens,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Pau,Coach(es)/ Director of Rugby,Sébastien Piqueronies,Lucas Rey,Stade du Hameau,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Sale Sharks,Coach(es)/ Director of Rugby,Alex Sanderson,Ernst van Rhyn,Salford Community Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Saracens,Coach(es)/ Director of Rugby,Mark McCall,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Scarlets,Coach(es)/ Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Sharks,Coach(es)/ Director of Rugby,JP Pietersen (for John Plumtree),André Esterhuizen,Kings Park Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Stormers,Coach(es)/ Director of Rugby,John Dobson,Salmaan Moerat,Cape Town Stadium Nelson Mandela Bay Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Toulon,Coach(es)/ Director of Rugby,Pierre Mignoni,Charles Ollivon,Stade Mayol,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2025-26,Toulouse,Coach(es)/ Director of Rugby,Ugo Mola,Julien Marchand,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2025%E2%80%9326_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Bath,Coach / Director of Rugby,Stuart Hooper,Charlie Ewels,The Recreation Ground,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Bordeaux Bègles,Coach / Director of Rugby,Christophe Urios,Jefferson Poirot,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Bristol Bears,Coach / Director of Rugby,Pat Lam,Steve Luatua,Ashton Gate,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Cardiff Rugby,Coach / Director of Rugby,Dai Young,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Castres,Coach / Director of Rugby,Mauricio Reggiardo,Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Clermont,Coach / Director of Rugby,Jono Gibbes,Camille Lopez,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Connacht,Coach / Director of Rugby,Andy Friend,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Exeter Chiefs,Coach / Director of Rugby,Rob Baxter,Jack Yeandle Joe Simmonds,Sandy Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Glasgow Warriors,Coach / Director of Rugby,Danny Wilson,Fraser Brown Ryan Wilson,Scotstoun Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Harlequins,Coach / Director of Rugby,Billy Millard,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,La Rochelle,Coach / Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Leicester Tigers,Coach / Director of Rugby,Steve Borthwick,Ellis Genge,Mattioli Woods Welford Road,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Leinster,Coach / Director of Rugby,Leo Cullen,Johnny Sexton,RDS Arena Aviva Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Montpellier,Coach / Director of Rugby,Philippe Saint-André,Fulgence Ouedraogo,Altrad Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Munster,Coach / Director of Rugby,Johann van Graan,Peter O'Mahony,Thomond Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Northampton Saints,Coach / Director of Rugby,Chris Boyd,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Racing 92,Coach / Director of Rugby,Laurent Travers,Henry Chavancy,Paris La Défense Arena,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Sale Sharks,Coach / Director of Rugby,Alex Sanderson,Jono Ross,AJ Bell Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Scarlets,Coach / Director of Rugby,Dwayne Peel,Jonathan Davies,Parc y Scarlets,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Stade Français Paris,Coach / Director of Rugby,Gonzalo Quesada,Yoann Maestri,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Toulouse,Coach / Director of Rugby,Ugo Mola,Julien Marchand,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Ulster,Coach / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2021-22,Wasps,Coach / Director of Rugby,Lee Blackett,Joe Launchbury,Ricoh Arena,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Bordeaux Bègles,Coach / Director of Rugby,Frédéric Charrier Julien Laïrle,Mahamadou Diaby,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Bulls,Coach / Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Castres,Coach / Director of Rugby,Pierre-Henry Broncan,Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Clermont,Coach / Director of Rugby,Christophe Urios,Arthur Iturria,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Edinburgh,Coach / Director of Rugby,Steve Diamond,Grant Gilchrist Jamie Ritchie,Edinburgh Rugby Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Exeter Chiefs,Coach / Director of Rugby,Rob Baxter,Jack Yeandle,Sandy Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Gloucester,Coach / Director of Rugby,George Skivington,Lewis Ludlow,Kingsholm Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Harlequins,Coach / Director of Rugby,Tabai Matson,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,La Rochelle,Coach / Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Leicester Tigers,Coach / Director of Rugby,Richard Wigglesworth,Hanro Liebenberg,Mattioli Woods Welford Road,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Leinster,Coach / Director of Rugby,Leo Cullen,Johnny Sexton,RDS Arena Aviva Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,London Irish,Coach / Director of Rugby,Declan Kidney,Matt Rogerson,Gtech Community Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Lyon,Coach / Director of Rugby,Xavier Garbajosa,Jean-Marc Doussain,Matmut Stadium de Gerland,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Montpellier,Coach / Director of Rugby,Philippe Saint-André,Yacouba Camara,GGL Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Munster,Coach / Director of Rugby,Graham Rowntree,Peter O'Mahony,Thomond Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Northampton Saints,Coach / Director of Rugby,Phil Dowson,Lewis Ludlam,cinch Stadium at Franklin's Gardens,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Racing 92,Coach / Director of Rugby,Laurent Travers,Henry Chavancy,Paris La Défense Arena,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Sale Sharks,Coach / Director of Rugby,Alex Sanderson,Jono Ross,AJ Bell Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Saracens,Coach / Director of Rugby,Mark McCall,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Sharks,Coach / Director of Rugby,Sean Everitt,Thomas du Toit,Kings Park Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Stormers,Coach / Director of Rugby,John Dobson,Ernst van Rhyn,Cape Town Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Toulouse,Coach / Director of Rugby,Ugo Mola,Julien Marchand,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2022-23,Ulster,Coach / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Bayonne,Coach(es) / Director of Rugby,Grégory Patat,Denis Marchois,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Bath,Coach(es) / Director of Rugby,Johann van Graan,Ben Spencer,Recreation Ground,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Bordeaux,Coach(es) / Director of Rugby,Yannick Bru,Jefferson Poirot,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Bristol Bears,Coach(es) / Director of Rugby,Pat Lam,Steve Luatua,Ashton Gate Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Bulls,Coach(es) / Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Cardiff,Coach(es) / Director of Rugby,Matt Sherratt,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Connacht,Coach(es) / Director of Rugby,Peter Wilkins,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Exeter Chiefs,Coach(es) / Director of Rugby,Rob Baxter,Jack Yeandle,Sandy Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Glasgow Warriors,Coach(es) / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Harlequins,Coach(es) / Director of Rugby,Billy Millard,Stephan Lewies,Twickenham Stoop,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,La Rochelle,Coach(es) / Director of Rugby,Ronan O'Gara,Grégory Alldritt Uini Atonio,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Leicester Tigers,Coach(es) / Director of Rugby,Dan McKellar,Julián Montoya,Welford Road Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Leinster,Coach(es) / Director of Rugby,Leo Cullen,James Ryan Garry Ringrose,RDS Arena Aviva Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Lyon,Coach(es) / Director of Rugby,Fabien Gengenbacher,Baptiste Couilloud Jordan Taufua,Stade de Gerland,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Munster,Coach(es) / Director of Rugby,Graham Rowntree,Peter O'Mahony,Thomond Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Northampton Saints,Coach(es) / Director of Rugby,Phil Dowson,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Racing 92,Coach(es) / Director of Rugby,Stuart Lancaster,Henry Chavancy,Paris La Défense Arena,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Sale Sharks,Coach(es) / Director of Rugby,Alex Sanderson,Ben Curry,AJ Bell Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Saracens,Coach(es) / Director of Rugby,Mark McCall,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Stade Français Paris,Coach(es) / Director of Rugby,Laurent Labit,Paul Gabrillagues,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Stormers,Coach(es) / Director of Rugby,John Dobson,Salmaan Moerat,Cape Town Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Toulon,Coach(es) / Director of Rugby,Pierre Mignoni,Charles Ollivon,Stade Mayol,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Toulouse,Coach(es) / Director of Rugby,Ugo Mola,Antoine Dupont Julien Marchand,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2023-24,Ulster,Coach(es) / Director of Rugby,Dan McFarland,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Bath,Coach(es)/ Director of Rugby,Johann van Graan,Ben Spencer,Recreation Ground,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Benetton,Coach(es)/ Director of Rugby,Marco Bortolami,Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Bordeaux Bègles,Coach(es)/ Director of Rugby,Yannick Bru,Jefferson Poirot,Stade Chaban-Delmas,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Bristol Bears,Coach(es)/ Director of Rugby,Pat Lam,Fitz Harding,Ashton Gate,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Bulls,Coach(es)/ Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Castres,Coach(es)/ Director of Rugby,Jeremy Davidson,Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Clermont,Coach(es)/ Director of Rugby,Christophe Urios,Baptiste Jauneau,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Exeter Chiefs,Coach(es)/ Director of Rugby,Rob Baxter,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Glasgow Warriors,Coach(es)/ Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Harlequins,Coach(es)/ Director of Rugby,Billy Millard,Alex Dombrandt,Twickenham Stoop,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,La Rochelle,Coach(es)/ Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Leicester Tigers,Coach(es)/ Director of Rugby,Michael Cheika,Julián Montoya,Welford Road Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Leinster,Coach(es)/ Director of Rugby,Leo Cullen,Caelan Doris,Aviva Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Munster,Coach(es)/ Director of Rugby,Ian Costello,Tadhg Beirne,Thomond Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Northampton Saints,Coach(es)/ Director of Rugby,Phil Dowson,George Furbank,Franklin's Gardens,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Racing 92,Coach(es)/ Director of Rugby,Stuart Lancaster,Henry Chavancy,Paris La Défense Arena,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Sale Sharks,Coach(es)/ Director of Rugby,Alex Sanderson,Ben Curry,Salford Community Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Saracens,Coach(es)/ Director of Rugby,Mark McCall,Maro Itoje,StoneX Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Sharks,Coach(es)/ Director of Rugby,John Plumtree,Lukhanyo Am,Kings Park Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Stade Français Paris,Coach(es)/ Director of Rugby,Laurent Labit,Paul Gabrillagues,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Stormers,Coach(es)/ Director of Rugby,John Dobson,Salmaan Moerat,Cape Town Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Toulon,Coach(es)/ Director of Rugby,Pierre Mignoni,Charles Ollivon,Stade Mayol,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Toulouse,Coach(es)/ Director of Rugby,Ugo Mola,Antoine Dupont,Stade Ernest-Wallon,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+european-champions-cup,2024-25,Ulster,Coach(es)/ Director of Rugby,Richie Murphy,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_European_Rugby_Champions_Cup
+challenge-cup,2026-27,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Bayonne,Coach / Director of Rugby,Grégory Patat [fr],Arthur Iturria,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Benetton,Coach / Director of Rugby,Wayne Pivac,Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Black Lion,Coach / Director of Rugby,Pierre-Henry Broncan,Mikheil Babunashvili,Avchala Rugby Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Castres,Coach / Director of Rugby,Xavier Sadourny [fr],Baptiste Delaporte,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Cheetahs,Coach / Director of Rugby,François Steyn,Neels Volschenk,"St Helen's (Swansea, Wales)",https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Dragons,Coach / Director of Rugby,Filo Tiatia,Ben Carter Angus O'Brien,Rodney Parade,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Edinburgh,Coach / Director of Rugby,Sean Everitt,Magnus Bradbury Matt Currie,Hive Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Harlequins,Coach / Director of Rugby,Jason Gilmore,Cadan Murley,Twickenham Stoop,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Sharks,Coach / Director of Rugby,JP Pietersen,André Esterhuizen,Hollywoodbets Kings Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Lyon,Coach / Director of Rugby,Karim Ghezal [fr],Baptiste Couilloud,Mahmut Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Newcastle Red Bulls,Coach / Director of Rugby,Dan McFarland,Tom Christie,Kingston Park,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Ospreys,Coach / Director of Rugby,Mark Jones,Sam Parry Owen Watkin,St Helen's,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Perpignan,Coach / Director of Rugby,Laurent Labit,Jerónimo de la Fuente,Stade Aimé Giral,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Scarlets,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Toulon,Coach / Director of Rugby,Franck Azéma,Gaël Fickou Lewis Ludlam David Ribbans,Stade Mayol,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Ulster,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Affidea Stadium,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Vannes,Coach / Director of Rugby,Jean-Noël Spitzer [fr],Francisco Gorrissen,Stade de la Rabine,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2026-27,Zebre Parma,Coach / Director of Rugby,Massimo Brunello,Alessandro Fusco,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2026%E2%80%9327_EPCR_Challenge_Cup
+challenge-cup,2025-26,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Benetton,Coach / Director of Rugby,Calum MacRae,Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Black Lion,Coach / Director of Rugby,Marco Bortolami (interim) (for Richard Cockerill),Mikheil Babunashvili,Mikheil Meskhi Stadium Avchala Rugby Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Cardiff,Coach / Director of Rugby,Matt Sherratt,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Cheetahs,Coach / Director of Rugby,François Steyn,Louis van der Westhuizen,NRCA Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Connacht,Coach / Director of Rugby,Stuart Lancaster,Cian Prendergast,Dexcom Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Dragons,Coach / Director of Rugby,Filo Tiatia,Ben Carter,Rodney Parade,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Exeter Chiefs,Coach / Director of Rugby,Rob Baxter,Dafydd Jenkins,Sandy Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Lions,Coach / Director of Rugby,Ivan van Rooyen,Francke Horn,Emirates Airline Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Lyon,Coach / Director of Rugby,Karim Ghezal [fr],Baptiste Couilloud,Mahmut Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Montauban,Coach / Director of Rugby,Sébastien Tillous-Borde,Fred Quercy,Stade Sapiac,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Montpellier,Coach / Director of Rugby,Joan Caudullo [fr],Lenni Nouchi,GGL Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Newcastle Red Bulls,Coach / Director of Rugby,Steve Diamond,George McGuigan,Kingston Park,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Ospreys,Coach / Director of Rugby,Mark Jones,Jac Morgan,Dunraven Brewery Field,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Perpignan,Coach / Director of Rugby,Mathieu Cidre,Jamie Ritchie,Stade Aimé Giral,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Racing 92,Coach / Director of Rugby,Patrice Collazo,Romain Taofifénua,Paris La Défense Arena Stade Dominique Duvauchelle,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Stade Français Paris,Coach / Director of Rugby,Paul Gustard,Paul Gabrillagues,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Ulster,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Affidea Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Zebre Parma,Coach / Director of Rugby,Massimo Brunello,Giovanni Licata,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Entering at Knockout Stage (transferred from Champions Cup),Coach / Director of Rugby,Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,La Rochelle,Coach / Director of Rugby,Ronan O'Gara,Grégory Alldritt,Stade Marcel-Deflandre,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Munster,Coach / Director of Rugby,Clayton McMillan,Tadhg Beirne,"Thomond Park, Limerick Páirc Uí Chaoimh, Cork",https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Sharks,Coach / Director of Rugby,JP Pietersen,André Esterhuizen,Kings Park Stadium,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2025-26,Pau,Coach / Director of Rugby,Sébastien Piqueronies,Lucas Rey,Stade du Hameau,https://en.wikipedia.org/wiki/2025%E2%80%9326_EPCR_Challenge_Cup
+challenge-cup,2023-24,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Benetton,Coach / Director of Rugby,Marco Bortolami,Dewaldt Duvenage Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Black Lion,Coach / Director of Rugby,Levan Maisashvili,Merab Sharikadze,Mikheil Meskhi Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Castres,Coach / Director of Rugby,Jeremy Davidson,Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Cheetahs,Coach / Director of Rugby,Hawies Fourie,Victor Sekekete,"Free State Stadium, South Africa",https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Cheetahs,Coach / Director of Rugby,Hawies Fourie,Victor Sekekete,"NRCA Stadium, Netherlands",https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Clermont,Coach / Director of Rugby,Christophe Urios,Arthur Iturria,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Dragons,Coach / Director of Rugby,Dai Flanagan,Steffan Hughes,Rodney Parade,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Edinburgh,Coach / Director of Rugby,Sean Everitt,Grant Gilchrist Jamie Ritchie,Edinburgh Rugby Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Gloucester,Coach / Director of Rugby,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Lions,Coach / Director of Rugby,Ivan van Rooyen,Marius Louw,Emirates Airline Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Montpellier,Coach / Director of Rugby,Richard Cockerill Patrice Collazo,Paul Willemse,GGL Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Newcastle Falcons,Coach / Director of Rugby,Alex Codling Micky Ward (interim),Callum Chick,Kingston Park,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Ospreys,Coach / Director of Rugby,Toby Booth,Justin Tipuric,Swansea.com Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Oyonnax,Coach / Director of Rugby,Joe El Abd,Tommy Raynaud,Stade Charles-Mathon,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Pau,Coach / Director of Rugby,Sébastien Piqueronies,Beka Gorgadze,Stade du Hameau,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Perpignan,Coach / Director of Rugby,Franck Azéma,Mathieu Acebes,Stade Aimé Giral,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Scarlets,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Sharks,Coach / Director of Rugby,John Plumtree,Lukhanyo Am,Hollywoodbets Kings Park Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Zebre Parma,Coach / Director of Rugby,Fabio Roselli,Dave Sisi,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Entering at Knockout Stage (transferred from Champions Cup),Coach / Director of Rugby,Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Bayonne,Coach / Director of Rugby,Grégory Patat,Denis Marchois,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Connacht,Coach / Director of Rugby,Peter Wilkins,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Sale Sharks,Coach / Director of Rugby,Alex Sanderson,Ben Curry,Salford Community Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2023-24,Ulster,Coach / Director of Rugby,Richie Murphy,Iain Henderson,Ravenhill Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_EPCR_Challenge_Cup
+challenge-cup,2021-22,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Benetton,Coach / Director of Rugby,Marco Bortolami,Dewaldt Duvenage Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Biarritz,Coach / Director of Rugby,Nicolas Nadau,Steffon Armitage,Parc des Sports Aguiléra,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Brive,Coach / Director of Rugby,Jeremy Davidson,Saïd Hireche,Stade Amédée-Domenech,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Dragons,Coach / Director of Rugby,Dean Ryan,Rhodri Williams,Rodney Parade,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Edinburgh,Coach / Director of Rugby,Mike Blair,Grant Gilchrist Stuart McInally,Edinburgh Rugby Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Gloucester,Coach / Director of Rugby,George Skivington,Lewis Ludlow,Kingsholm Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,London Irish,Coach / Director of Rugby,Declan Kidney,Matt Rogerson,Brentford Community Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Lyon,Coach / Director of Rugby,Pierre Mignoni,Jean-Marc Doussain,Stade de Gerland,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Newcastle Falcons,Coach / Director of Rugby,Dean Richards,Micky Young George McGuigan,Kingston Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Pau,Coach / Director of Rugby,Thomas Domingo,Quentin Lespiaucq-Brettes,Stade du Hameau,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Perpignan,Coach / Director of Rugby,Patrick Arlettaz,Mathieu Acebes,Stade Aimé Giral,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Saracens,Coach / Director of Rugby,Mark McCall,Owen Farrell,StoneX Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Toulon,Coach / Director of Rugby,Franck Azéma,Raphaël Lakafia,Stade Mayol,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Worcester Warriors,Coach / Director of Rugby,Alan Solomons,Ted Hill,Sixways Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Zebre,Coach / Director of Rugby,Emiliano Bergamaschi (Replaces Michael Bradley),Giulio Bisegni,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Entering at Knockout Stage (transferred from Champions Cup),Coach / Director of Rugby,Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Bath,Coach / Director of Rugby,Stuart Hooper,Charlie Ewels,The Recreation Ground,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Cardiff Rugby,Coach / Director of Rugby,Dai Young,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Castres,Coach / Director of Rugby,Mauricio Reggiardo,Mathieu Babillot,Stade Pierre-Fabre,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Glasgow Warriors,Coach / Director of Rugby,Danny Wilson,Fraser Brown Ryan Wilson,Scotstoun Stadium,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Northampton Saints,Coach / Director of Rugby,Chris Boyd,Lewis Ludlam,Franklin's Gardens,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2021-22,Wasps,Coach / Director of Rugby,Lee Blackett,Joe Launchbury,Ricoh Arena,https://en.wikipedia.org/wiki/2021%E2%80%9322_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Bath,Coach / Director of Rugby,Johann van Graan,Ben Spencer,Recreation Ground,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Bayonne,Coach / Director of Rugby,Grégory Patat,Antoine Battut,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Benetton,Coach / Director of Rugby,Marco Bortolami,Dewaldt Duvenage Michele Lamaro,Stadio Comunale di Monigo,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Bristol Bears,Coach / Director of Rugby,Pat Lam,Steve Luatua,Ashton Gate Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Brive,Coach / Director of Rugby,Patrice Collazo,Saïd Hireche,Stade Amédée-Domenech,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Cardiff,Coach / Director of Rugby,Dai Young,Josh Turnbull,Cardiff Arms Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Cheetahs,Coach / Director of Rugby,Hawies Fourie,Victor Sekekete,Free State Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Connacht,Coach / Director of Rugby,Andy Friend,Jack Carty,Galway Sportsgrounds,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Dragons,Coach / Director of Rugby,Dai Flanagan,Harrison Keddie Will Rowlands,Rodney Parade,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Glasgow Warriors,Coach / Director of Rugby,Franco Smith,Kyle Steyn,Scotstoun Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Lions,Coach / Director of Rugby,Ivan van Rooyen,Reinhard Nothnagel,Ellis Park Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Newcastle Falcons,Coach / Director of Rugby,Dave Walder,Will Welch,Kingston Park,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Pau,Coach / Director of Rugby,Sébastien Piqueronies,Lucas Rey,Stade du Hameau,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Perpignan,Coach / Director of Rugby,Patrick Arlettaz,Mathieu Acebes,Stade Aimé Giral,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Scarlets,Coach / Director of Rugby,Dwayne Peel,Jonathan Davies,Parc y Scarlets,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Stade Français Paris,Coach / Director of Rugby,Gonzalo Quesada,Romain Briatte,Stade Jean-Bouin,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Toulon,Coach / Director of Rugby,Pierre Mignoni,Charles Ollivon,Stade Mayol,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Zebre,Coach / Director of Rugby,Fabio Roselli,Dave Sisi,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Entering at Knockout Stage (transferred from Champions Cup),Coach / Director of Rugby,Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Clermont,Coach / Director of Rugby,Christophe Urios,Arthur Iturria,Stade Marcel-Michelin,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Lyon,Coach / Director of Rugby,Xavier Garbajosa,Jean-Marc Doussain,Matmut Stadium de Gerland,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Racing 92,Coach / Director of Rugby,Laurent Travers,Henry Chavancy,Paris La Défense Arena,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2022-23,Sale Sharks,Coach / Director of Rugby,Alex Sanderson,Jono Ross,AJ Bell Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_European_Rugby_Challenge_Cup
+challenge-cup,2024-25,Entering at Pool stage,Coach / Director of Rugby,Entering at Pool stage,Entering at Pool stage,Entering at Pool stage,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Bayonne,Coach / Director of Rugby,Grégory Patat,Denis Marchois,Stade Jean-Dauger,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Black Lion,Coach / Director of Rugby,Richard Cockerill,Luka Matkava,Mikheil Meskhi Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Cardiff,Coach / Director of Rugby,Matt Sherratt,Liam Belcher,Cardiff Arms Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Cheetahs,Coach / Director of Rugby,Izak van der Westhuizen,Victor Sekekete,"NRCA Stadium, Netherlands",https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Connacht,Coach / Director of Rugby,Peter Wilkins,Cian Prendergast,The Sportsground,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Dragons,Coach / Director of Rugby,Filo Tiatia,Ben Carter,Rodney Parade,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Edinburgh,Coach / Director of Rugby,Sean Everitt,Grant Gilchrist Ben Vellacott,Edinburgh Rugby Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Gloucester,Coach / Director of Rugby,George Skivington,Lewis Ludlow,Kingsholm,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Lions,Coach / Director of Rugby,Ivan van Rooyen,Marius Louw,Emirates Airline Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Lyon,Coach / Director of Rugby,Fabien Gengenbacher,Baptiste Couilloud Jordan Taufua,Stade de Gerland,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Montpellier,Coach / Director of Rugby,Joan Caudullo,Alexandre Bécognée Yacouba Camara Arthur Vincent,GGL Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Newcastle Falcons,Coach / Director of Rugby,Steve Diamond,Callum Chick,Kingston Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Ospreys,Coach / Director of Rugby,Mark Jones,Jac Morgan,Swansea.com Stadium,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Scarlets,Coach / Director of Rugby,Dwayne Peel,Josh Macleod,Parc y Scarlets,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Pau,Coach / Director of Rugby,Sébastien Piqueronies,Luke Whitelock,Stade du Hameau,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Perpignan,Coach / Director of Rugby,Franck Azéma,Mathieu Acebes,Stade Aimé Giral,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Vannes,Coach / Director of Rugby,Jean-Noël Spitzer,Clément Payen,Stade de la Rabine,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Zebre Parma,Coach / Director of Rugby,Massimo Brunello,Danilo Fischetti,Stadio Sergio Lanfranchi,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Entering at Knockout Stage (transferred from Champions Cup),Coach / Director of Rugby,Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),Entering at Knockout Stage (transferred from Champions Cup),https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Bath,Coach / Director of Rugby,Johann van Graan,Ben Spencer,Recreation Ground,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Bulls,Coach / Director of Rugby,Jake White,Marcell Coetzee,Loftus Versfeld,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Racing 92,Coach / Director of Rugby,Patrice Collazo,Henry Chavancy,París La Défense Arena,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+challenge-cup,2024-25,Sharks,Coach / Director of Rugby,John Plumtree,Lukhanyo Am,Hollywoodbets Kings Park,https://en.wikipedia.org/wiki/2024%E2%80%9325_EPCR_Challenge_Cup
+japan-rugby-league-one,2025-26,Black Rams Tokyo リコーブラックラムズ東京,Coach,Tabai Matson,TJ Perenara,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Kobe Steelers コベルコ神戸スティーラーズ,Coach,Dave Rennie,Brodie Retallick Lee Seung-sin,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Kubota Spears クボタスピアーズ船橋・東京ベイ,Coach,Frans Ludeke,Faulua Makisi,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Mie Honda Heat 三重ホンダヒート,Coach,Kieran Crowley,Waimana Riedlinger-Kapa,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Sagamihara DynaBoars 三菱重工相模原ダイナボアーズ,Coach,Glenn Delaney,Kyo Yoshida,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Saitama Wild Knights 埼玉パナソニックワイルドナイツ,Coach,Atsushi Kanazawa,Atsushi Sakate,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Shizuoka Blue Revs 静岡ブルーレヴズ,Coach,Yuichiro Fujii [ja],Kwagga Smith,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Tokyo Sungoliath 東京サントリーサンゴリアス,Coach,Kosei Ono,Sam Cane,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Toshiba Brave Lupus 東芝ブレイブルーパス東京,Coach,Todd Blackadder,Michael Leitch,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Toyota Verblitz トヨタヴェルブリッツ,Coach,Steve Hansen Ian Foster,Kazuki Himeno,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Urayasu D-Rocks 浦安ディーロックス,Coach,Graham Rowntree,Ryuji Fujimura [ja],,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2025-26,Yokohama Canon Eagles 横浜キヤノンイーグルス,Coach,Leon MacDonald,Jesse Kriel,,https://en.wikipedia.org/wiki/2025%E2%80%9326_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2021,Canon Eagles,Head Coach,Keisuke Sawaki,Yu Tamura,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Hino Red Dolphins,Head Coach,Takuro Miuchi,Kyosuke Horie,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Honda Heat,Head Coach,Danny Lee,Ryota Kobayashi,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Kobelco Steelers,Head Coach,Dave Dillon,Tom Franklin,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Kubota Spears,Head Coach,Frans Ludeke,Harumichi Tatekawa,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Mitsubishi Sagamihara Dynaboars,Head Coach,Greg Cooper,Heiden Bedwell-Curtis,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Munakata Sanix Blues,Head Coach,Corey Brown,Ryuichiro Fukutsubo,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,NEC Green Rockets,Head Coach,Ryota Asano,Ryoi Kamei,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,NTT Communications Shining Arcs,Head Coach,Hugh Reece-Edwards,Shokei Kin,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,NTT DoCoMo Red Hurricanes,Head Coach,Johan Ackermann,Lourens Erasmus,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Panasonic Wild Knights,Head Coach,Robbie Deans,Atsushi Sakate,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Ricoh Black Rams,Head Coach,Damien Hill,Shuhei Matsuhashi,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Suntory Sungoliath,Head Coach,Milton Haig,Ryoto Nakamura,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Toshiba Brave Lupus,Head Coach,Todd Blackadder,Michael Leitch,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Toyota Verblitz,Head Coach,Simon Cron,Kaito Shigeno,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2021,Yamaha Jubilo,Head Coach,Naoya Okubo,Yuya Odo,,https://en.wikipedia.org/wiki/2021_Top_League
+japan-rugby-league-one,2022,Black Rams Tokyo リコーブラックラムズ東京,Coach,Peter Hewat,,Komazawa Olympic Park Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Green Rockets Tokatsu NECグリーンロケッツ東葛,Coach,Robert Taylor,,Kashiwanoha Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Kobe Steelers コベルコ神戸スティーラーズ,Coach,Dave Dillon,,Noevir Stadium Kobe,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Spears Funabashi クボタスピアーズ船橋・東京ベイ,Coach,Frans Ludeke,,Edogawa Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Red Hurricanes Osaka NTTドコモレッドハリケーンズ大阪,Coach,Johan Ackermann,,Yodoko Sakura Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Saitama Wild Knights 埼玉パナソニックワイルドナイツ,Coach,Robbie Deans,,Kumagaya Rugby Ground,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Shining Arcs Urayasu NTTコミュニケーションズ シャイニングアークス東京ベイ浦安,Coach,Hugh Reece-Edwards,,Chichibunomiya Rugby Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Shizuoka Blue Revs 静岡ブルーレヴズ,Coach,Naoya Okubo,,Yamaha Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Tokyo Sungoliath 東京サントリーサンゴリアス,Coach,Milton Haig,,Chichibunomiya Rugby Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Brave Lupus Tokyo 東芝ブレイブルーパス東京,Coach,Todd Blackadder,,Ajinomoto Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Toyota Verblitz トヨタヴェルブリッツ,Coach,Simon Cron,,Paloma Mizuho Rugby Stadium,https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022,Yokohama Eagles 横浜キヤノンイーグルス,Coach,Keisuke Sawaki,,Nissan Stadium (Yokohama),https://en.wikipedia.org/wiki/2022_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Black Rams Tokyo リコーブラックラムズ東京,Coach,Peter Hewat,,Komazawa Olympic Park Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Green Rockets Tokatsu NECグリーンロケッツ東葛,Coach,Robert Taylor,,Kashiwanoha Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Hanazono Liners 花園近鉄ライナーズ,Coach,Yoshitake Mizuma,,Hanazono Rugby Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Kobe Steelers コベルコ神戸スティーラーズ,Coach,Nick Holten,,Noevir Stadium Kobe,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Spears Tokyo Bay クボタスピアーズ船橋・東京ベイ,Coach,Frans Ludeke,,Edogawa Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Sagamihara DynaBoars 三菱重工相模原ダイナボアーズ,Coach,Glenn Delaney,,Sagamihara Gion Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Saitama Wild Knights 埼玉パナソニックワイルドナイツ,Coach,Robbie Deans,,Kumagaya Rugby Ground,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Shizuoka Blue Revs 静岡ブルーレヴズ,Coach,Naoya Okubo,,Yamaha Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Tokyo Sungoliath 東京サントリーサンゴリアス,Coach,Milton Haig,,Chichibunomiya Rugby Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Brave Lupus Tokyo 東芝ブレイブルーパス東京,Coach,Todd Blackadder,,Ajinomoto Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Toyota Verblitz トヨタヴェルブリッツ,Coach,Ben Herring,,Paloma Mizuho Rugby Stadium,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Yokohama Eagles 横浜キヤノンイーグルス,Coach,Keisuke Sawaki,,Nissan Stadium (Yokohama),https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Kobe Steelers コベルコ神戸スティーラーズ,Outgoing coach,Dave Dillon,,,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Sagamihara Dynaboars 三菱重工相模原ダイナボアーズ,Outgoing coach,Greg Cooper,,,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2022-23,Toyota Verblitz トヨタヴェルブリッツ,Outgoing coach,Simon Cron,,,https://en.wikipedia.org/wiki/2022%E2%80%9323_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Black Rams Tokyo リコーブラックラムズ東京,Coach,Peter Hewat,,Komazawa Olympic Park Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Brave Lupus Tokyo 東芝ブレイブルーパス東京,Coach,Todd Blackadder,,Ajinomoto Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Hanazono Liners 花園近鉄ライナーズ,Coach,Yoshitake Mizuma,,Hanazono Rugby Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Kobe Steelers コベルコ神戸スティーラーズ,Coach,Dave Rennie,,Noevir Stadium Kobe,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Mie Heat 三重ホンダヒート,Coach,Kieran Crowley,,Mie Suzuka Sports Garden,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Sagamihara DynaBoars 三菱重工相模原ダイナボアーズ,Coach,Glenn Delaney,,Sagamihara Gion Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Saitama Wild Knights 埼玉パナソニックワイルドナイツ,Coach,Robbie Deans,,Kumagaya Rugby Ground,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Shizuoka Blue Revs 静岡ブルーレヴズ,Coach,Yuichiro Fujii,,Yamaha Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Spears Tokyo Bay クボタスピアーズ船橋・東京ベイ,Coach,Frans Ludeke,,Edogawa Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Tokyo Sungoliath 東京サントリーサンゴリアス,Coach,Tanka Kiyonori,,Chichibunomiya Rugby Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Toyota Verblitz トヨタヴェルブリッツ,Coach,Ben Herring,,Paloma Mizuho Rugby Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2023-24,Yokohama Eagles 横浜キヤノンイーグルス,Coach,Keisuke Sawaki,,NHK Spring Mitsuzawa Football Stadium,https://en.wikipedia.org/wiki/2023%E2%80%9324_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Black Rams Tokyo リコーブラックラムズ東京,Coach,Tabai Matson,TJ Perenara,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Kobe Steelers コベルコ神戸スティーラーズ,Coach,Andy Ellis,Brodie Retallick Lee Seung-sin,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Kubota Spears クボタスピアーズ船橋・東京ベイ,Coach,Frans Ludeke,TBC,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Sagamihara DynaBoars 三菱重工相模原ダイナボアーズ,Coach,Glenn Delaney,Kyo Yoshida,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Saitama Wild Knights 埼玉パナソニックワイルドナイツ,Coach,Atsushi Kanazawa,TBC,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Shizuoka Blue Revs 静岡ブルーレヴズ,Coach,Yuichiro Fujii [ja],Eishin Kuwano [ja],,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Tochigi Honda Heat 栃木ホンダヒート,Coach,Marius Goosen,Waimana Riedlinger-Kapa,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Tokyo Sungoliath 東京サントリーサンゴリアス,Coach,Keisuke Sawaki,Naoto Saitō,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Toshiba Brave Lupus 東芝ブレイブルーパス武蔵,Coach,Josh Syms,Michael Leitch,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Toyota Verblitz トヨタヴェルブリッツ,Coach,Ian Foster,Yoshikatsu Hikosaka Mark Tele'a,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Urayasu D-Rocks 浦安ディーロックス,Coach,Graham Rowntree,Quinten Strange Ryuji Fujimura [ja],,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Yokohama Canon Eagles 横浜キヤノンイーグルス,Coach,Leon MacDonald,TBC,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Tokyo Sungoliath,Outgoing coach,Kosei Ono,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Tochigi Honda Heat,Outgoing coach,Kieran Crowley,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Toshiba Brave Lupus,Outgoing coach,Todd Blackadder,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Kobe Steelers,Outgoing coach,Dave Rennie,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+japan-rugby-league-one,2026-27,Toyota Verblitz,Outgoing coach,Steve Hansen,,,https://en.wikipedia.org/wiki/2026%E2%80%9327_Japan_Rugby_League_One_%E2%80%93_Division_1
+major-league-rugby,2026,Anthem RC,Coach,Agustín Cavalieri,Sam Golla,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,California Legion,Coach,Stephen Hoiles,Jason Damm,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,California Legion,Coach,Stephen Hoiles,Jason Damm,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,California Legion,Coach,Stephen Hoiles,Jason Damm,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,California Legion,Coach,Stephen Hoiles,Jason Damm,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,California Legion,Coach,Stephen Hoiles,Jason Damm,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,Chicago Hounds,Coach,Chris Latham,Lucas Rumball,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,New England Free Jacks,Coach,Ryan Martin,Joe Johnston,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,Old Glory DC,Coach,Simon Cross,Rob Harley,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2026,Seattle Seawolves,Coach,Allen Clarke,Riekert Hattingh,,https://en.wikipedia.org/wiki/2026_Major_League_Rugby_season
+major-league-rugby,2022,Austin Gilgronis,Coach,Sam Harris,Bryce Campbell,Bold Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Dallas Jackals,Coach,Elaine Vassie (interim),Chris Pennell,Choctaw Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Houston SaberCats,Coach,Pote Human,Dean Muir,Aveva Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,LA Giltinis,Coach,Stephen Hoiles,Dave Dennis,Los Angeles Memorial Coliseum,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,San Diego Legion,Coach,Danny Lee,Nate Augspurger,SDSU Sports Deck,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Seattle Seawolves,Coach,Allen Clarke,Riekert Hattingh,Starfire Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Utah Warriors,Coach,"Shawn Pittman (1-7) Brandon Sparks (Interim, 8–18)",Bailey Wilson,Zions Bank Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,New England Free Jacks,Coach,Scott Mathie,Josh Larsen,Veterans Memorial Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,New Orleans Gold,Coach,Kane Thompson,Cam Dolan,Gold Mine,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Old Glory DC,Coach,Andrew Douglas (1-7) Nate Osborne (9-18),Danny Tusitala,Segra Field,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Rugby New York,Coach,Marty Veale,Nate Brakeley,Cochrane Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Rugby ATL,Coach,Stephen Brett,Matt Heaton Ryan Nell,Silverbacks Park,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2022,Toronto Arrows,Coach,Peter Smith,Mike Sheppard,York Lions Stadium Starlight Stadium,https://en.wikipedia.org/wiki/2022_Major_League_Rugby_season
+major-league-rugby,2021,Austin Gilgronis,Coach,Sam Harris,Bryce Campbell,Bold Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Houston SaberCats,Coach,Paul Healy,Luke Beauchamp De Wet Roos,Aveva Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,LA Giltinis,Coach,Darren Coleman,Dave Dennis,Los Angeles Memorial Coliseum,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,San Diego Legion,Coach,Scott Murray Zack Test,Joe Pietersen,Torero Stadium James Regional Sports Park Dignity Health Track & Facility Chula Vista Elite Athlete Training Center,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Seattle Seawolves,Coach,"Kees Lensing (to April 23, 2021) Pate Tuilevuka (from April 23, 2021, to May 27, 2021) Allen Clarke (from May 27, 2021)",Riekert Hattingh,Starfire Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Utah Warriors,Coach,Shawn Pittman,Bailey Wilson,Zions Bank Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,New England Free Jacks,Coach,Ryan Martin,Josh Larsen,Union Point Sports Complex Veterans Memorial Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,New Orleans Gold,Coach,Nate Osborne,Kyle Baillie,Gold Mine,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Old Glory DC,Coach,Andrew Douglas,Mungo Mason Thretton Palamo,Segra Field,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Rugby United New York,Coach,Marty Veale,Dylan Fawsitt,MCU Park Cochrane Stadium,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Rugby ATL,Coach,Scott Lawrence,Matt Heaton Ryan Nell,Lupo Family Field,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2021,Toronto Arrows,Coach,Chris Silverthorn,Ben LeSage Lucas Rumball,Lupo Family Field,https://en.wikipedia.org/wiki/2021_Major_League_Rugby_season
+major-league-rugby,2023,Chicago Hounds,Coach,Sam Harris,Bryce Campbell,SeatGeek Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Dallas Jackals,Coach,Agustín Cavalieri,JP Aguirre,Choctaw Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Houston SaberCats,Coach,Pote Human,Dean Muir,SaberCats Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,San Diego Legion,Coach,Danny Lee,Blair Cowan,Snapdragon Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Seattle Seawolves,Coach,Allen Clarke,Riekert Hattingh,Starfire Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Utah Warriors,Coach,Greg Cooper,Bailey Wilson,Zions Bank Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,New England Free Jacks,Coach,Scott Mathie,Josh Larsen,Veterans Memorial Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,New Orleans Gold,Coach,Kane Thompson,Cam Dolan,Gold Mine,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Old Glory DC,Coach,Josh Syms,Jamason Faʻanana-Schultz,Segra Field,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Rugby New York,Coach,James Semple,Nate Brakeley,Memorial Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Rugby ATL,Coach,Stephen Brett,Matt Heaton,Silverbacks Park,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2023,Toronto Arrows,Coach,Peter Smith,Lucas Rumball,York Lions Stadium,https://en.wikipedia.org/wiki/2023_Major_League_Rugby_season
+major-league-rugby,2024,Dallas Jackals,Coach,Agustín Cavalieri,Jerónimo Gómez Vara,Choctaw Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Houston SaberCats,Coach,Pote Human,Johan Momsen,SaberCats Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Rugby Football Club Los Angeles,Coach,Stephen Brett,Niall Saunders,Dignity Health Sports Park,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,San Diego Legion,Coach,Danny Lee,Blair Cowan,Snapdragon Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Seattle Seawolves,Coach,Allen Clarke,Riekert Hattingh,Starfire Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Utah Warriors,Coach,Greg Cooper,Bailey Wilson,Zions Bank Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Anthem Rugby Carolina,Coach,Alama Ieremia,Jake Turnbull,American Legion Memorial Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Chicago Hounds,Coach,Sam Harris,Bill Meakes,SeatGeek Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Miami Sharks,Coach,José Pellicena,Tomás Cubelli,AutoNation Sports Field,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,New England Free Jacks,Coach,Scott Mathie,Josh Larsen,Veterans Memorial Stadium,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,New Orleans Gold,Coach,Cory Brown,Moni Tongaʻuiha,Gold Mine,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2024,Old Glory DC,Coach,Simon Cross,Jamason Faʻanana-Schultz,Maryland SoccerPlex,https://en.wikipedia.org/wiki/2024_Major_League_Rugby_season
+major-league-rugby,2025,Houston SaberCats,Coach,Pote Human,Nathan Den Hoedt,SaberCats Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Rugby Football Club Los Angeles,Coach,Stephen Hoiles,Jason Damm,Wallis Annenberg Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,San Diego Legion,Coach,John Manenti,Brad Wilkin,Torero Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Seattle Seawolves,Coach,Allen Clarke,Riekert Hattingh,Starfire Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Utah Warriors,Coach,Greg Cooper,Gavin Thornbury,Zions Bank Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Anthem Rugby Carolina,Coach,Alama Ieremia,Jake Turnbull,American Legion Memorial Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Chicago Hounds,Coach,Chris Latham,Lucas Rumball,SeatGeek Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Miami Sharks,Coach,José Pellicena,Tomás Cubelli,AutoNation Sports Field,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,New England Free Jacks,Coach,Ryan Martin,Joe Johnson,Veterans Memorial Stadium,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,New Orleans Gold,Coach,Danny Lee,Moni Tongaʻuiha,Gold Mine,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+major-league-rugby,2025,Old Glory DC,Coach,Simon Cross,Rob Harley,Maryland SoccerPlex,https://en.wikipedia.org/wiki/2025_Major_League_Rugby_season
+the-rugby-championship,2025,Argentina,Coach,Felipe Contepomi,Julián Montoya,Estadio Mario Alberto Kempes,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,Argentina,Coach,Felipe Contepomi,Julián Montoya,José Amalfitani Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,Argentina,Coach,Felipe Contepomi,Julián Montoya,Twickenham Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,Australia,Coach,Joe Schmidt,Harry Wilson,North Queensland Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,Australia,Coach,Joe Schmidt,Harry Wilson,Perth Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,Australia,Coach,Joe Schmidt,Harry Wilson,Sydney Football Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,New Zealand,Coach,Scott Robertson,Scott Barrett,Eden Park,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,New Zealand,Coach,Scott Robertson,Scott Barrett,Wellington Regional Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,South Africa,Coach,Rassie Erasmus,Siya Kolisi,DHL Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,South Africa,Coach,Rassie Erasmus,Siya Kolisi,Ellis Park Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2025,South Africa,Coach,Rassie Erasmus,Siya Kolisi,Kings Park Stadium,https://en.wikipedia.org/wiki/2025_Rugby_Championship
+the-rugby-championship,2021,Argentina,Head coach,Mario Ledesma,Julián Montoya,,https://en.wikipedia.org/wiki/2021_Rugby_Championship
+the-rugby-championship,2021,Australia,Head coach,Dave Rennie,Michael Hooper,,https://en.wikipedia.org/wiki/2021_Rugby_Championship
+the-rugby-championship,2021,New Zealand,Head coach,Ian Foster,Sam Whitelock,,https://en.wikipedia.org/wiki/2021_Rugby_Championship
+the-rugby-championship,2021,South Africa,Head coach,Jacques Nienaber,Siya Kolisi,,https://en.wikipedia.org/wiki/2021_Rugby_Championship
+the-rugby-championship,2024,Argentina,Coach,Felipe Contepomi,Julian Montoya/Pablo Matera,Jorge Luis Hirschi,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,Argentina,Coach,Felipe Contepomi,Julian Montoya/Pablo Matera,Estadio Brigadier General Estanislao López,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,Argentina,Coach,Felipe Contepomi,Julian Montoya/Pablo Matera,Estadio Único Madre de Ciudades,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,Australia,Coach,Joe Schmidt,Allan Alaalatoa/Harry Wilson,Lang Park,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,Australia,Coach,Joe Schmidt,Allan Alaalatoa/Harry Wilson,Perth Stadium,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,Australia,Coach,Joe Schmidt,Allan Alaalatoa/Harry Wilson,Stadium Australia,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,New Zealand,Coach,Scott Robertson,Scott Barrett/Ardie Savea,Eden Park,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,New Zealand,Coach,Scott Robertson,Scott Barrett/Ardie Savea,Wellington Regional Stadium,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,South Africa,Coach,Rassie Erasmus,Siya Kolisi/Salmaan Moerat,Cape Town Stadium,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,South Africa,Coach,Rassie Erasmus,Siya Kolisi/Salmaan Moerat,Ellis Park Stadium,https://en.wikipedia.org/wiki/2024_Rugby_Championship
+the-rugby-championship,2024,South Africa,Coach,Rassie Erasmus,Siya Kolisi/Salmaan Moerat,Mbombela Stadium,https://en.wikipedia.org/wiki/2024_Rugby_Championship

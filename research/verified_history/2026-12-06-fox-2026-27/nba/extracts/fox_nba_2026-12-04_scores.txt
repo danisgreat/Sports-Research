@@ -1,0 +1,4 @@
+# Fox Sports NBA scoreboard 2026-12-04: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-12-04
+# Original page SHA-256 0af0bca80d059163b76f160d4479a8a9a18afa6c0df4192a6ecad6d7ad37839f (209403 B), retrieved 2026-12-06T02:52:23+00:00
+FOX:NBA:107733	2026-12-04	Philadelphia 76ers 98 @ Atlanta Hawks 107	FINAL	https://www.foxsports.com/nba/in-season-tournament-quarterfinals-philadelphia-76ers-vs-atlanta-hawks-dec-04-2026-game-boxscore-107733
+FOX:NBA:107735	2026-12-04	San Antonio Spurs 129 @ Dallas Mavericks 122	FINAL	https://www.foxsports.com/nba/in-season-tournament-quarterfinals-san-antonio-spurs-vs-dallas-mavericks-dec-04-2026-game-boxscore-107735

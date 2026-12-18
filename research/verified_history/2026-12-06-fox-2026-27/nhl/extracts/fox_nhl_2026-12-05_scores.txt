@@ -1,0 +1,7 @@
+# Fox Sports NHL scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-12-05
+# Original page SHA-256 cb5b77ff9ec40efa54875a0b04dff428825c02e76588be0ec96aab8b5446188b (243040 B), retrieved 2026-12-06T02:52:41+00:00
+FOX:NHL:45017	2026-12-05	DET 3 @ BOS 6	FINAL	https://www.foxsports.com/nhl/detroit-red-wings-vs-boston-bruins-dec-05-2026-game-boxscore-45017
+FOX:NHL:45018	2026-12-05	FLA 2 @ MTL 4	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-montreal-canadiens-dec-05-2026-game-boxscore-45018
+FOX:NHL:45019	2026-12-05	CBJ 2 @ NSH 1	FINAL	https://www.foxsports.com/nhl/columbus-blue-jackets-vs-nashville-predators-dec-05-2026-game-boxscore-45019
+FOX:NHL:45020	2026-12-05	NJD 7 @ PIT 4	FINAL	https://www.foxsports.com/nhl/new-jersey-devils-vs-pittsburgh-penguins-dec-05-2026-game-boxscore-45020
+FOX:NHL:45021	2026-12-05	WSH 10 @ CGY 3	FINAL	https://www.foxsports.com/nhl/washington-capitals-vs-calgary-flames-dec-05-2026-game-boxscore-45021

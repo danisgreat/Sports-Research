@@ -1,0 +1,23 @@
+verify openfootball [busy sample]: 20 rows (seed 7) of 2084 output rows, columns compared: 3
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2025 | team=Hamburger SV | player_name=Robert Glatzel
+OK   competition=ESP-LL | season_label=2025-26 | calendar_year=2025 | team=Villarreal | player_name=Manor Solomon
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2026 | team=VfB Stuttgart | player_name=Chris FUEHRICH
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2025 | team=Tottenham Hotspur | player_name=Micky VAN DE VEN
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Crystal Palace | player_name=Chris RICHARDS
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Nottingham Forest | player_name=IGOR JESUS
+OK   competition=GER-BL | season_label=2025-26 | calendar_year=2026 | team=Eintracht Frankfurt | player_name=Rasmus KRISTENSEN
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Aston Villa | player_name=Emiliano BUENDIA
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2026 | team=Udinese | player_name=Jurgen Ekkelenkamp
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2025 | team=FC Lorient | player_name=Igor Silva
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2025 | team=Manchester United | player_name=RODRIGO MUNIZ
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Manchester City | player_name=Jeremy DOKU
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2025 | team=Lecce | player_name=Konan N’Dri
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2025 | team=Cremonese | player_name=Martin PAYERO
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Chelsea FC | player_name=ANDREY SANTOS
+OK   competition=FRA-L1 | season_label=2025-26 | calendar_year=2025 | team=Paris Saint-Germain FC | player_name=LEE Kangin
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Newcastle United | player_name=Anthony GORDON
+OK   competition=ITA-SA | season_label=2025-26 | calendar_year=2025 | team=Genoa | player_name=Leo OSTIGARD
+OK   competition=ENG-PL | season_label=2025-26 | calendar_year=2026 | team=Aston Villa | player_name=Ollie WATKINS
+OK   competition=ESP-LL | season_label=2025-26 | calendar_year=2025 | team=Girona FC | player_name=Viktor TSYHANKOV
+cells compared: 60, of which non-blank and non-zero in the output: 21
+RESULT openfootball [busy]: 20/20 rows equal

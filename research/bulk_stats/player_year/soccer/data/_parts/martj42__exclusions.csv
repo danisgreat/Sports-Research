@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+martj42,50092,0,0,43731,6361,date = results date; the source has no season label (season_label = not_in_source); 1 duplicate date+home+away key(s) in results dropped; goalscorer file lists scorers for only some matches

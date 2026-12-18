@@ -1,0 +1,8 @@
+# Fox Sports serie-a scoreboard 2026-11-01: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-01
+# Original page SHA-256 99c8e7bcb36a370291277e7c15f027e053189900862ec7504ac06417b2a9167b (195649 B), retrieved 2026-12-06T03:22:03+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869477	2026-11-01	Como 1907 (COM, 7-2-1) 1 - 0 Venezia FC (VEN, 1-0-9)	FINAL	https://www.foxsports.com/soccer/serie-a-como-1907-vs-venezia-fc-nov-01-2026-game-boxscore-869477
+FOX:SOC:869478	2026-11-01	Frosinone Calcio (FRO, 6-2-2) 2 - 0 Torino FC (TOR, 4-1-5)	FINAL	https://www.foxsports.com/soccer/serie-a-frosinone-vs-torino-nov-01-2026-game-boxscore-869478
+FOX:SOC:869479	2026-11-01	Juventus FC (JUV, 5-2-3) 2 - 0 SSC Napoli (NAP, 4-2-4)	FINAL	https://www.foxsports.com/soccer/serie-a-juventus-vs-napoli-nov-01-2026-game-boxscore-869479
+FOX:SOC:869480	2026-11-01	SS Lazio (LAZ, 9-1-0) 2 - 1 Cagliari Calcio (CAG, 4-1-5)	FINAL	https://www.foxsports.com/soccer/serie-a-lazio-vs-cagliari-nov-01-2026-game-boxscore-869480
+FOX:SOC:869481	2026-11-01	US Lecce (LEC, 3-0-7) 1 - 2 Genoa CFC (GEN, 4-1-5)	FINAL	https://www.foxsports.com/soccer/serie-a-us-lecce-vs-genoa-nov-01-2026-game-boxscore-869481

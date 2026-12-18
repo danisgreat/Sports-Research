@@ -1,0 +1,91 @@
+== build_fotmob
+fotmob {'source': 'fotmob', 'output_rows': 23138, 'distinct_players': 10038, 'matches_checked': 6863, 'matches_equal_with_og': 6862, 'matches_equal_goals_only': 6284, 'comp_years': 38, 'comp_years_goal_total_equal': 37, 'comp_years_all_matches_equal': 37, 'matches_events_available': 6863, 'matches_equal_with_og_events_available': 6862, 'player_match_rows': 213596, 'unused_bench_rows_dropped': 78765, 'card_events_total': 29242, 'card_events_matched_to_player_stats_row': 28601, 'starter_rows_without_minutes': 5}
+== build_fox
+fox_soccer {'source': 'fox_soccer', 'output_rows': 10588, 'distinct_players': 5877, 'matches_checked': 2476, 'matches_equal_with_og': 1867, 'matches_equal_goals_only': 1711, 'comp_years': 25, 'comp_years_goal_total_equal': 11, 'comp_years_all_matches_equal': 10, 'matches_events_available': 1835, 'matches_equal_with_og_events_available': 1832, 'player_match_rows': 71261, 'unused_substitute_rows_dropped': 0, 'bench_rows_dropped_no_event_text_in_match': 0, 'duplicate_player_rows_merged': 4, 'lineup_rows_team_blank_filled_from_game': 51, 'matches_with_lineup_rows_but_no_event_text': 641, 'matches_without_any_lineup_rows': 65}
+== build_futbol24
+futbol24 {'source': 'futbol24', 'output_rows': 22338, 'distinct_players': 10876, 'matches_checked': 3048, 'matches_equal_with_og': 3047, 'matches_equal_goals_only': 2813, 'comp_years': 46, 'comp_years_goal_total_equal': 45, 'comp_years_all_matches_equal': 45, 'matches_events_available': 3048, 'matches_equal_with_og_events_available': 3047, 'player_match_rows': 94128, 'event_credits': 24070, 'event_attach_exact': 22131, 'event_attach_same_words': 13, 'event_attach_unique_surname': 1355, 'event_attach_unique_subset': 134, 'event_unattached': 437, 'bench_rows_never_on_dropped': 31450, 'duplicate_lineup_names_in_match': 21}
+== build_pl_sdp
+pl_sdp {'source': 'pl_sdp', 'output_rows': 5441, 'distinct_players': 1363, 'matches_checked': 2040, 'matches_equal_with_og': 2027, 'matches_equal_goals_only': 1822, 'comp_years': 11, 'comp_years_goal_total_equal': 9, 'comp_years_all_matches_equal': 9, 'matches_events_available': 2040, 'matches_equal_with_og_events_available': 2027, 'player_match_rows': 60607, 'squad_rows_without_appearance_dropped': 20922, 'event_players_not_in_lineup_table': 0}
+== build_statsbomb
+statsbomb {'source': 'statsbomb', 'output_rows': 2120, 'distinct_players': 1603, 'matches_checked': 204, 'matches_equal_with_og': 204, 'matches_equal_goals_only': 181, 'comp_years': 5, 'comp_years_goal_total_equal': 5, 'comp_years_all_matches_equal': 5, 'matches_events_available': 204, 'matches_equal_with_og_events_available': 204, 'player_match_rows': 6356, 'unused_squad_rows_dropped': 3678}
+statsbomb_r1 {'source': 'statsbomb_r1', 'output_rows': 1538, 'distinct_players': 906, 'matches_checked': 92, 'matches_equal_with_og': 92, 'matches_equal_goals_only': 83, 'comp_years': 6, 'comp_years_goal_total_equal': 6, 'comp_years_all_matches_equal': 6, 'matches_events_available': 92, 'matches_equal_with_og_events_available': 92, 'player_match_rows': 2794}
+== build_11v11
+11v11 {'source': '11v11', 'output_rows': 10330, 'distinct_players': 3131, 'matches_checked': 2770, 'matches_equal_with_og': 2517, 'matches_equal_goals_only': 2266, 'comp_years': 39, 'comp_years_goal_total_equal': 16, 'comp_years_all_matches_equal': 15, 'matches_events_available': 2770, 'matches_equal_with_og_events_available': 2517, 'player_match_rows': 65397, 'bench_rows_never_on_dropped': 29734, 'matches_without_lineup_table': 4371, 'other_card_rows': 0}
+== build_small
+skillcorner {'source': 'skillcorner', 'output_rows': 369, 'distinct_players': 271, 'matches_checked': 20, 'matches_equal_with_og': 20, 'matches_equal_goals_only': 18, 'comp_years': 2, 'comp_years_goal_total_equal': 2, 'comp_years_all_matches_equal': 2, 'matches_events_available': 20, 'matches_equal_with_og_events_available': 20, 'player_match_rows': 623, 'non_playing_rows_dropped': 96}
+brasileirao {'source': 'brasileirao', 'output_rows': 2362, 'distinct_players': 1292, 'matches_checked': 1520, 'matches_equal_with_og': 1520, 'matches_equal_goals_only': 1438, 'comp_years': 4, 'comp_years_goal_total_equal': 4, 'comp_years_all_matches_equal': 4, 'matches_events_available': 1520, 'matches_equal_with_og_events_available': 1520, 'player_match_rows': 10522, 'card_rows_without_player_name': 3}
+openfootball {'source': 'openfootball', 'output_rows': 2084, 'distinct_players': 1440, 'matches_checked': 1751, 'matches_equal_with_og': 1749, 'matches_equal_goals_only': 1668, 'comp_years': 10, 'comp_years_goal_total_equal': 9, 'comp_years_all_matches_equal': 9, 'matches_events_available': 1751, 'matches_equal_with_og_events_available': 1749, 'player_match_rows': 4418}
+martj42 {'source': 'martj42', 'output_rows': 5268, 'distinct_players': 3007, 'matches_checked': 6361, 'matches_equal_with_og': 3148, 'matches_equal_goals_only': 2908, 'comp_years': 151, 'comp_years_goal_total_equal': 29, 'comp_years_all_matches_equal': 29, 'matches_events_available': 3148, 'matches_equal_with_og_events_available': 3148, 'player_match_rows': 7204, 'scorer_rows_in_window': 7846, 'results_duplicate_keys': 1}
+wikipedia {'source': 'wikipedia', 'output_rows': 1874, 'distinct_players': 1041, 'matches_checked': 890, 'matches_equal_with_og': 863, 'matches_equal_goals_only': 863, 'comp_years': 22, 'comp_years_goal_total_equal': 20, 'comp_years_all_matches_equal': 20, 'matches_events_available': 890, 'matches_equal_with_og_events_available': 863, 'player_match_rows': 2665}
+          source  output_rows  distinct_players  matches_checked  matches_equal_with_og  match_rate_with_og  comp_years  comp_years_goal_total_equal
+0          11v11        10330              3131             2770                   2517              0.9087          39                           16
+1    brasileirao         2362              1292             1520                   1520              1.0000           4                            4
+2         fotmob        23138             10038             6863                   6862              0.9999          38                           37
+3     fox_soccer        10588              5877             2476                   1867              0.7540          25                           11
+4       futbol24        22338             10876             3048                   3047              0.9997          46                           45
+5        martj42         5268              3007             6361                   3148              0.4949         151                           29
+6   openfootball         2084              1440             1751                   1749              0.9989          10                            9
+7         pl_sdp         5441              1363             2040                   2027              0.9936          11                            9
+8    skillcorner          369               271               20                     20              1.0000           2                            2
+9      statsbomb         2120              1603              204                    204              1.0000           5                            5
+10  statsbomb_r1         1538               906               92                     92              1.0000           6                            6
+11     wikipedia         1874              1041              890                    863              0.9697          22                           20
+   std_competition      years_without_player_data  team_level_matches    years_with_player_data
+0           AUS-AL                 2021,2022,2023                 385                 2024,2025
+1          AUS-ALW                           2025                   6                          
+2            BEL-1  2021,2022,2023,2024,2025,2026                1721                          
+3    CLUB-FRIENDLY                      2025,2026                  11                          
+4           ENG-CH                           2021                 573  2022,2023,2024,2025,2026
+5           ENG-L1  2021,2022,2023,2024,2025,2026                3129                          
+6           ENG-L2  2021,2022,2023,2024,2025,2026                3112                          
+7          ENG-NAT  2021,2022,2023,2024,2025,2026                2721                          
+8           ESP-L2       2021,2022,2023,2024,2026                2154                      2025
+9           ESP-LL            2021,2022,2023,2024                1546                 2025,2026
+10       FIFA-ARAB                           2025                   6                          
+11          FRA-L2  2021,2022,2023,2024,2025,2026                1996                          
+12        FRIENDLY                           2025                   3                          
+13          GER-B2  2021,2022,2023,2024,2025,2026                1747                          
+14          GER-BL                      2021,2022                 630       2023,2024,2025,2026
+15           GRE-1       2021,2022,2024,2025,2026                 799                          
+16          ITA-CI                           2025                   2                          
+17          ITA-SA            2021,2022,2023,2024                1560                 2025,2026
+18          ITA-SB  2021,2022,2023,2024,2025,2026                2144                          
+19          NED-ED                           2021                 342  2022,2023,2024,2025,2026
+20          POR-PL                           2021                 348  2022,2023,2024,2025,2026
+21           SCO-1  2021,2022,2023,2024,2025,2026                1246                          
+22           SCO-2  2021,2022,2023,2024,2025,2026                 986                          
+23           SCO-3  2021,2022,2023,2024,2025,2026                 971                          
+24           SCO-4  2021,2022,2023,2024,2025,2026                 980                          
+25         SCO-CUP                           2025                   1                          
+26           TUR-1  2021,2022,2023,2024,2025,2026                2019                          
+27        USA-NCAA                           2025                   2                          
+28     XGABORA-ARG            2021,2022,2023,2024                2130                          
+29     XGABORA-AUT            2021,2022,2023,2024                 763                          
+30     XGABORA-CHN            2021,2022,2023,2024                 942                          
+31     XGABORA-DEN            2021,2022,2023,2024                 760                          
+32     XGABORA-FIN            2021,2022,2023,2024                 657                          
+33     XGABORA-IRL            2021,2022,2023,2024                 713                          
+34     XGABORA-JAP            2021,2022,2023,2024                1322                          
+35     XGABORA-MEX            2021,2022,2023,2024                1296                          
+36     XGABORA-NOR            2021,2022,2023,2024                 917                          
+37     XGABORA-POL            2021,2022,2023,2024                1143                          
+38     XGABORA-ROM            2021,2022,2023,2024                1258                          
+39     XGABORA-RUS            2021,2022,2023,2024                 908                          
+40     XGABORA-SUI            2021,2022,2023,2024                 762                          
+41     XGABORA-SWE            2021,2022,2023,2024                 932                          
+RESULT fotmob: 20/20 rows equal
+RESULT fox_soccer: 20/20 rows equal
+RESULT futbol24: 20/20 rows equal
+RESULT pl_sdp: 20/20 rows equal
+RESULT statsbomb: 20/20 rows equal
+RESULT statsbomb_r1: 20/20 rows equal
+RESULT 11v11: 20/20 rows equal
+RESULT skillcorner: 20/20 rows equal
+RESULT brasileirao: 20/20 rows equal
+RESULT openfootball: 20/20 rows equal
+RESULT martj42: 20/20 rows equal
+RESULT wikipedia: 20/20 rows equal
+
+real	2m4.190s
+user	1m48.627s
+sys	0m3.907s

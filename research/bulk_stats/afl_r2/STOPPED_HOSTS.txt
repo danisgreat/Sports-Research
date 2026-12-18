@@ -1,0 +1,2 @@
+# Hosts stopped for this folder (never retried). Format: host | when | reason
+www.footywire.com | 2026-12-09 | Cloudflare Turnstile challenge (HTTP 503) on /afl/footy/ft_match_list and /afl/footy/ft_match_statistics; treated as an access block, not worked around

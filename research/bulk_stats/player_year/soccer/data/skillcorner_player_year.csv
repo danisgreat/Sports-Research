@@ -1,0 +1,370 @@
+source,competition,season_label,calendar_year,team,player_name,source_player_id,appearances,starts,sub_appearances,minutes,goals,own_goals,yellow_cards,red_cards,first_match_date,last_match_date,matches_in_group,n_variants_player_name,n_variants_team,source_tables
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,B. Folami,18811,1,0,1,52.12,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,R. Kitto,23925,1,1,0,100.46,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,B. Vriends,26766,1,1,0,100.46,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,Z. Clough,42513,1,1,0,80.08,1,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,J. Barnett,50949,1,1,0,92.73,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,S. Mauk,50959,1,1,0,70.4,1,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,J. Delianov,50968,1,1,0,100.46,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,D. Pierias,51005,1,1,0,100.46,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,J. Yull,51646,1,0,1,30.06,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,A. Goodwin,51686,1,0,1,52.12,1,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,E. Alagich,560893,1,1,0,100.46,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,Isaias,560895,1,0,1,20.38,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,P. Madanha,795500,1,0,1,7.73,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,L. Jovanovic,797295,1,1,0,48.35,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,A. Ayoubi,808608,1,1,0,48.35,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Adelaide United Football Club,P. Kikianis,809759,1,1,0,100.46,0,0,1,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,C. Howieson,133495,1,0,1,79.16,0,0,1,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,F. De Vries,133498,2,2,0,199.25,1,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,L. Rogerson,133501,2,2,0,133.83,0,0,1,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,L. Verstraete,14736,2,2,0,120.08,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,M. Mata,163972,1,0,1,20.48,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,F. Gallegos,23418,2,2,0,199.25,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,A. Paulsen,285188,2,2,0,199.25,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,T. Smith,31147,2,0,2,39.5,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,N. Pijnaker,33697,2,2,0,199.25,1,0,1,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,G. May,38673,2,2,0,187.5,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,H. Sakai,4322,1,1,0,100.85,0,0,0,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,N. Moreno,43829,2,0,2,65.42,1,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,J. Brimmer,50951,2,2,0,151.01,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,D. Hall,51667,2,2,0,199.25,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,C. Elliott,51713,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,L. Toomey,965684,1,0,1,38.2,0,0,0,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Auckland FC,L. Gillion,965685,2,2,0,161.05,0,0,0,0,2024-11-30,2024-12-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,Rafael Struick,155687,1,0,1,28.86,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,Walid Shour,287934,2,2,0,186.88,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,N. Acosta,333110,1,0,1,12.58,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,B. Halloran,50966,1,1,0,71.6,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,J. Caletti,50973,1,1,0,57.92,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,C. Brown,50994,1,1,0,84.75,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,M. Freke,50999,2,2,0,202.59,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,J. O'Shea,51002,2,2,0,202.59,1,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,H. Van Der Saag,51043,2,1,1,114.65,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,B. Warland,51050,2,2,0,133.56,0,0,1,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,J. Hingert,51722,1,0,1,30.03,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,F. Bérenguer,560882,2,1,1,100.96,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,A. Burke-Gilroy,560983,2,2,0,202.59,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,K. Jelacic,560986,2,2,0,190.01,1,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,H. Bility,69111,2,1,1,169.49,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,T. Waddingham,795537,2,2,0,173.73,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,Q. MacNicol,795541,1,0,1,30.03,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,A. Zimarino,797298,1,1,0,72.1,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,S. Klein,965695,1,0,1,15.72,0,0,0,0,2024-11-23,2024-11-23,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,L. Herrington,965697,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Brisbane Roar FC,J. Brazete,965698,2,0,2,45.75,0,0,0,0,2024-11-23,2024-12-21,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,T. Sainsbury,10549,1,1,0,76.86,0,0,1,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,S. Roux,23930,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,A. McCalmont,29856,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,D. Herrington,330380,1,0,1,21.85,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,Mikael Doka,34423,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,N. Smith,51039,1,1,0,57.11,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,A. Kuol,51668,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,H. Steele,795508,1,1,0,87.28,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,C. Theoharous,795509,1,0,1,50.45,0,0,1,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,B. Kaltak,795510,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,N. Paull,795511,1,1,0,98.72,1,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,W. Wilson,795515,1,0,1,41.6,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,B. Brandtman,808609,1,1,0,48.26,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,D. Peraic-Cullen,923862,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Central Coast Mariners Football Club,H. Eames,923864,1,0,1,11.43,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,N. Atkinson,104563,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,G. Ferreyra,114464,1,0,1,21.75,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,A. Behich,11891,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,Y. Cohen,22937,1,1,0,39.65,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,K. Trewin,50992,1,1,0,98.72,0,0,1,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,C. Talbot,51051,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,S. Ugarković,51681,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,B. Mazzeo,771856,1,0,1,59.06,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,H. Politidis,771857,1,1,0,76.96,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,P. Beach,771859,1,1,0,98.72,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,Z. Schreiber,771861,1,1,0,76.96,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,M. Memeti,795151,1,1,0,90.22,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,S. Souprayen,9520,1,1,0,98.72,1,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,K. Rahmani,963054,1,0,1,21.75,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Melbourne City FC,M. Ghossaini,972981,1,0,1,8.5,0,0,0,0,2024-12-31,2024-12-31,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,P. Cancar,176224,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,C. Timmins,50978,1,1,0,86.26,0,0,1,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,D. Ingham,50983,1,1,0,98.4,0,0,1,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,R. Scott,51009,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,A. Šušnjar,51649,1,1,0,98.4,0,0,1,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,D. Wilmering,560992,1,0,1,36.85,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,T. Aquilina,735573,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,K. Grozos,735574,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,M. Natta,735578,1,1,0,98.4,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,E. Adams,795505,1,1,0,86.26,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,C. Taylor,795506,1,0,1,29.38,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,L. Bayliss,795507,1,1,0,61.55,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,M. Scarcella,797297,1,0,1,12.13,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,J. Vidic,800320,1,0,1,12.13,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Newcastle United Jets FC,B. Gibson,966120,1,1,0,69.02,0,0,0,0,2024-11-30,2024-11-30,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,J. Risdon,11897,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,R. Warland,50982,1,1,0,85.36,0,0,1,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,T. Gomulka,51694,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,D. Williams,560984,1,1,0,99.1,1,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,C. Cook,560985,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,T. Ostler,560987,1,1,0,67.75,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,N. Blair,560988,1,0,1,34.38,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,T. Mrčela,560989,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,N. Pennington,795530,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,J. Carluccio,795533,1,0,1,34.38,0,0,1,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,A. Lebib,809166,1,1,0,102.13,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,J. Anasmo,809869,1,0,1,16.76,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,A. Bugarija,966112,1,1,0,67.75,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,W. Freney,966113,1,0,1,3.03,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,A. Faisal,966114,1,1,0,67.75,0,0,1,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Perth Glory Football Club,K. Ngo,966115,1,0,1,34.38,0,0,0,0,2024-12-21,2024-12-21,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,S. Colakovski,159938,1,0,1,36.1,0,0,0,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,K. Barbarouses,23909,2,2,0,199.27,1,0,1,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,H. Ishige,26969,2,2,0,177.8,1,0,1,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,K. Nagasawa,27003,2,2,0,161.28,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,J. Oluwayemi,34718,2,2,0,199.27,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,S. Wootton,42510,2,2,0,199.27,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,A. Rufer,51015,2,2,0,199.27,0,0,1,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,T. Payne,51017,2,2,0,163.17,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,S. Sutton,51028,2,2,0,146.48,0,0,1,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,P. Retre,51046,2,2,0,112.03,0,0,1,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,M. Rojas,6799,1,0,1,36.1,0,0,0,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,I. Hughes,698137,2,2,0,177.8,0,1,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,L. Kelly-Heald,698141,1,0,1,21.46,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,M. Al-Taay,735576,1,0,1,21.46,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,O. Van Hattum,799091,1,0,1,16.52,0,0,0,0,2024-12-07,2024-12-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,M. Sheridan,799092,2,1,1,151.98,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,N. Walker,799453,1,0,1,51.13,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,C. Piper,957734,2,1,1,100.07,0,0,0,0,2024-12-07,2024-12-22,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Wellington Phoenix FC,L. Brooke-Smith,972687,1,0,1,21.46,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,B. Kraev,13542,1,1,0,66.02,1,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,M. Antonsson,13567,1,0,1,32.4,1,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,B. Borrello,19052,1,1,0,79.06,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,L. Thomas,23885,1,1,0,98.42,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,G. Cléùr,33430,1,1,0,98.42,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,Nicolas Milanovic,51036,1,1,0,98.42,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,J. Clisby,51664,1,1,0,86.76,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,J. Brillante,5468,1,1,0,79.06,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,Juan Mata,5521,1,0,1,19.35,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,A. Bonetig,560990,1,1,0,98.42,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,D. Scicluna,795524,1,1,0,98.42,1,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,O. Priestman,795525,1,0,1,11.65,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,Z. Sapsford,795526,1,1,0,66.02,1,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,A. Hammond,809826,1,0,1,32.4,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,D. Pelekanos,957034,1,1,0,98.42,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2024,Western Sydney Wanderers FC,J. Temelkovski,969676,1,0,1,19.35,0,0,0,0,2024-12-22,2024-12-22,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,H. Crawford,1002177,1,0,1,14.16,0,0,0,0,2025-05-09,2025-05-09,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,R. Kitto,23925,1,1,0,100.06,0,0,0,0,2025-05-09,2025-05-09,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,B. Vriends,26766,2,2,0,171.68,0,1,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,Z. Clough,42513,2,2,0,172.26,0,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,Javi López,4792,1,1,0,75.68,0,0,0,0,2025-05-09,2025-05-09,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,J. Barnett,50949,2,1,1,85.03,0,0,1,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,S. Mauk,50959,2,2,0,172.51,1,0,1,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,J. Elsey,50963,1,0,1,6.56,0,0,0,0,2025-05-09,2025-05-09,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,Y. Dukuly,50971,2,0,2,47.93,0,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,D. Pierias,51005,2,2,0,196.06,1,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,J. Yull,51646,2,1,1,100.52,0,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,A. Goodwin,51686,1,1,0,60.65,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,E. Alagich,560893,2,2,0,181.9,0,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,Isaias,560895,2,1,1,135.41,0,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,L. Jovanovic,797295,2,1,1,128.85,1,0,0,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,A. Ayoubi,808608,1,0,1,9.63,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,E. Cox,809070,1,1,0,96.0,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,P. Kikianis,809759,2,2,0,196.06,0,0,1,0,2025-02-01,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,R. White,962802,1,0,1,9.63,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,M. Vartuli,969677,1,1,0,100.06,0,0,0,0,2025-05-09,2025-05-09,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Adelaide United Football Club,F. Talladira,973078,1,1,0,96.0,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,C. Howieson,133495,3,0,3,58.35,0,0,0,0,2025-01-26,2025-03-16,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,F. De Vries,133498,5,5,0,423.65,0,0,1,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,L. Rogerson,133501,5,5,0,424.1,1,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,L. Verstraete,14736,4,4,0,396.13,1,0,1,0,2025-01-26,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,M. Mata,163972,3,3,0,217.56,0,0,0,0,2025-01-26,2025-05-03,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,F. Gallegos,23418,5,3,2,278.33,0,0,1,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,A. Paulsen,285188,5,5,0,492.03,0,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,T. Smith,31147,5,3,2,332.46,0,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,N. Pijnaker,33697,4,4,0,301.5,0,0,0,0,2025-01-26,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,G. May,38673,5,5,0,476.09,1,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,H. Sakai,4322,5,5,0,492.03,0,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,N. Moreno,43829,5,2,3,270.29,3,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,J. Brimmer,50951,5,3,2,305.25,0,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,D. Hall,51667,3,3,0,293.15,0,0,0,0,2025-03-16,2025-05-17,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,C. Elliott,51713,4,0,4,168.96,1,0,0,0,2025-02-01,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,M. Francois,582974,5,2,3,199.18,0,0,1,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,J. Randall,624628,5,3,2,229.06,1,0,0,0,2025-01-26,2025-05-17,5,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,L. Toomey,965684,1,0,1,4.32,0,0,0,0,2025-03-16,2025-03-16,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,L. Gillion,965685,1,0,1,33.9,0,0,0,0,2025-05-17,2025-05-17,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Auckland FC,J. Bidois,965691,2,0,2,15.94,0,0,0,0,2025-01-26,2025-03-16,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,Walid Shour,287934,1,0,1,0.85,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,Asumah Abubakar,37087,1,1,0,74.85,1,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,M. Acton,50950,1,1,0,96.76,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,B. Halloran,50966,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,J. O'Shea,51002,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,J. Hingert,51722,1,1,0,63.63,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,F. Bérenguer,560882,1,0,1,21.92,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,L. Zabala,560898,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,H. Hore,560901,1,1,0,74.85,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,A. Burke-Gilroy,560983,1,0,1,33.13,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,K. Jelacic,560986,1,1,0,96.76,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,H. Bility,69111,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,N. Amanatidis,800913,1,0,1,21.92,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,S. Klein,965695,1,1,0,95.92,2,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Brisbane Roar FC,L. Herrington,965697,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,T. Sainsbury,10549,3,3,0,258.48,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,Vitor Feijão,170488,3,3,0,196.85,1,0,1,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,S. Roux,23930,3,1,2,87.79,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,A. McCalmont,29856,2,2,0,194.18,0,0,0,0,2025-03-16,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,D. Herrington,330380,1,0,1,22.73,0,0,0,0,2025-03-08,2025-03-08,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,Mikael Doka,34423,3,3,0,280.53,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,A. Kuol,51668,2,2,0,147.9,0,0,1,0,2025-03-16,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,L. Mauragis,51683,3,3,0,269.9,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,H. Steele,795508,3,2,1,197.41,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,C. Theoharous,795509,3,2,1,194.36,0,0,2,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,B. Kaltak,795510,3,3,0,292.63,0,0,1,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,N. Paull,795511,3,3,0,292.63,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,M. Di Pizio,795514,3,1,2,104.28,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,N. Duarte,797424,3,0,3,96.5,1,0,1,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,D. Peraic-Cullen,923862,3,3,0,292.63,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,S. Kuzevski,923863,1,0,1,50.22,0,0,0,0,2025-03-08,2025-03-08,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,H. Eames,923864,2,2,0,182.25,0,0,0,0,2025-03-08,2025-03-16,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,A. Faisal,966114,3,0,3,46.25,0,0,0,0,2025-03-08,2025-04-05,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Central Coast Mariners Football Club,L. Scicluna,967295,1,0,1,11.42,0,0,0,0,2025-04-05,2025-04-05,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,V. Germain,10623,1,1,0,100.43,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,M. Jurman,11895,1,1,0,64.92,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,S. Khaoui,12120,1,1,0,47.45,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,P. Makrillos,179963,1,0,1,33.83,0,0,1,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,F. Kurto,3443,2,2,0,199.18,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,C. Ikonomidis,50980,2,2,0,135.75,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,T. Uskok,51006,2,2,0,199.18,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,I. Vujica,51014,2,2,0,199.18,0,0,1,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,L. Brattan,51044,2,2,0,199.18,0,0,1,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,J. Hollman,51648,2,2,0,157.98,1,0,1,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,L. Rose,51655,1,0,1,51.3,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,W. Scott,51717,1,0,1,14.42,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,K. Boli,5805,1,1,0,98.75,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,M. Jakoliš,6871,2,2,0,199.18,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,Y. Nicolaou,795516,1,0,1,14.05,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,K. Adamson,808580,2,2,0,185.13,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,J. Damevski,966116,1,1,0,86.02,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,D. Bosnjak,966117,2,0,2,63.43,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,H. Sawyer,966118,2,0,2,63.43,0,0,0,0,2025-02-01,2025-03-07,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,O. Randazzo,966608,1,0,1,7.36,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Macarthur FC,F. Deli,970049,1,1,0,70.83,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,N. Atkinson,104563,2,2,0,197.03,0,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,G. Ferreyra,114464,2,2,0,197.03,0,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,A. Behich,11891,2,2,0,197.03,0,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,M. Tilio,159941,2,2,0,172.78,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,M. Caputo,159945,2,2,0,184.41,2,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,Y. Cohen,22937,2,0,2,24.24,0,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,A. Kuen,26095,2,2,0,147.63,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,K. Trewin,50992,2,2,0,197.03,0,0,1,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,C. Talbot,51051,1,0,1,19.4,0,0,0,0,2025-04-05,2025-04-05,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,S. Ugarković,51681,2,0,2,49.39,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,M. Leckie,7252,1,1,0,86.13,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,A. Lopane,771855,1,1,0,70.65,0,0,0,0,2025-04-05,2025-04-05,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,H. Politidis,771857,1,0,1,34.63,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,P. Beach,771859,2,2,0,197.03,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,M. Memeti,795151,1,1,0,78.88,1,0,0,0,2025-04-05,2025-04-05,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,S. Souprayen,9520,2,2,0,177.63,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,K. Rahmani,963054,2,1,1,83.52,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,L. Wong,972648,2,0,2,40.25,0,0,0,0,2025-03-07,2025-04-05,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne City FC,M. Ghossaini,973077,1,0,1,12.62,0,0,0,0,2025-03-07,2025-03-07,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,Z. Machach,11117,4,3,1,291.96,2,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,D. Arzani,11885,4,4,0,281.71,0,0,1,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,R. Teague,157294,4,4,0,352.5,0,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,J. Valadon,159688,4,4,0,392.24,0,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,A. Traoré,218,1,1,0,76.48,0,0,1,0,2025-01-10,2025-01-10,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,J. Geria,23884,1,1,0,97.55,0,0,0,0,2025-01-10,2025-01-10,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,N. Vergos,29075,4,2,2,185.41,1,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,N. Velupillay,50955,4,3,1,290.93,2,0,1,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,J. Rawlins,50977,4,2,2,245.42,0,0,1,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,B. Fornaroli,50979,4,2,2,206.81,2,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,B. Hamill,51013,4,3,1,285.74,1,0,1,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,J. Duncan,51678,2,2,0,194.97,0,0,0,0,2025-01-10,2025-05-17,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,L. Jackson,51685,3,2,1,227.74,0,0,2,0,2025-03-08,2025-05-17,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,R. Piscopo,51714,4,2,2,181.88,0,0,0,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,Clarismario Rodrigues,745320,3,0,3,69.19,1,0,0,0,2025-01-10,2025-05-17,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,M. Langerak,7698,2,2,0,197.27,0,0,0,0,2025-03-08,2025-04-12,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,A. Badolato,795521,3,0,3,75.31,0,0,0,0,2025-03-08,2025-05-17,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,F. Monge,796012,1,0,1,15.7,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,J. Inserra,800322,1,1,0,97.42,0,0,0,0,2025-05-17,2025-05-17,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,K. Bos,811820,4,3,1,315.75,0,0,1,0,2025-01-10,2025-05-17,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Melbourne Victory Football Club,Roderick Miranda,9175,3,3,0,232.55,0,0,0,0,2025-01-10,2025-04-12,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,L. Amos,12185,1,1,0,78.22,1,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,A. Taggart,211,1,1,0,96.76,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,N. Mileusnić,23926,1,1,0,47.56,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,Y. Misao,26920,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,T. Okamoto,26981,1,1,0,78.22,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,T. Mourdoukoutas,458606,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,L. Wales,51007,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,O. Sail,51021,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,P. Wood,51053,1,0,1,18.55,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,T. Ostler,560987,1,0,1,49.2,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,T. Mrčela,560989,1,1,0,96.76,0,0,1,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,N. Pennington,795530,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,J. Anasmo,809869,1,0,1,18.55,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Perth Glory Football Club,J. Pearman,966111,1,1,0,96.76,0,0,0,0,2025-03-15,2025-03-15,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,C. Hollman,133852,1,1,0,96.0,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,J. Kucharski,133853,2,1,1,79.8,0,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,A. Segecic,133854,2,1,1,121.18,1,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,P. Klimala,17231,1,1,0,83.4,1,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,J. Lolley,18573,2,2,0,158.23,1,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,A. Ouahim,25534,2,1,1,110.85,0,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,Léo Sena,28293,1,1,0,96.0,0,0,0,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,Douglas Costa,2858,2,1,1,107.25,0,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,J. Courtney-Perkins,51000,2,2,0,190.65,0,0,1,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,A. Cáceres,51045,2,2,0,190.65,1,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,J. King,51048,1,1,0,82.78,0,0,0,0,2025-04-27,2025-04-27,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,R. Grant,51644,2,2,0,190.65,0,0,1,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,A. Popovic,560894,1,1,0,94.65,0,0,1,0,2025-04-27,2025-04-27,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,W. Kamijo,795544,1,1,0,94.65,0,0,1,0,2025-04-27,2025-04-27,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,Z. de Jesus,795547,1,1,0,69.46,0,0,1,0,2025-02-01,2025-02-01,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,T. Quintal,813317,1,0,1,11.86,0,0,0,0,2025-04-27,2025-04-27,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,H. Devenish-Meares,931987,2,2,0,190.65,0,0,0,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Sydney Football Club,K. Shaw,998256,2,1,1,128.42,0,0,1,0,2025-02-01,2025-04-27,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,K. Barbarouses,23909,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,H. Ishige,26969,1,1,0,58.68,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,K. Nagasawa,27003,1,1,0,58.68,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,J. Oluwayemi,34718,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,S. Wootton,42510,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,A. Rufer,51015,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,T. Payne,51017,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,S. Sutton,51028,1,1,0,98.82,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,P. Retre,51046,1,0,1,23.42,1,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,I. Hughes,698137,1,1,0,90.08,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,L. Kelly-Heald,698141,1,0,1,40.13,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,F. Conchie,698142,1,0,1,8.73,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,M. Sheridan,799092,1,1,0,58.68,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,N. Walker,799453,1,0,1,16.72,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,C. Piper,957734,1,1,0,98.82,1,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Wellington Phoenix FC,L. Brooke-Smith,972687,1,0,1,40.13,0,0,0,0,2025-04-12,2025-04-12,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,B. Kraev,13542,1,1,0,91.38,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,M. Antonsson,13567,1,1,0,69.23,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,L. Thomas,23885,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,Nicolas Milanovic,51036,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,J. Clisby,51664,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,J. Brillante,5468,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,Juan Mata,5521,1,1,0,79.41,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,A. Bonetig,560990,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,A. Simmons,560991,1,0,1,7.06,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,M. Al-Taay,735576,1,0,1,19.03,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,A. Pantazopoulos,795523,1,1,0,98.45,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,O. Priestman,795525,1,1,0,79.41,0,0,1,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,Z. Sapsford,795526,1,1,0,69.23,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,A. Hammond,809826,1,0,1,29.22,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,D. Pelekanos,957034,1,0,1,19.03,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western Sydney Wanderers FC,J. Temelkovski,969676,1,0,1,29.22,0,0,0,0,2025-01-26,2025-01-26,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,M. Sutton,159946,4,4,0,392.09,0,0,0,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,J. Donachie,23883,3,3,0,207.54,0,0,0,0,2025-04-27,2025-05-09,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,B. Garuccio,23922,4,4,0,392.09,0,0,2,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,R. Danzaki,26844,4,3,1,262.54,0,0,2,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,H. Ibusuki,26994,2,1,1,115.45,2,0,1,0,2025-01-10,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,T. Imai,51008,4,4,0,373.37,0,0,0,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,A. Thurgate,51675,4,4,0,377.92,1,0,2,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,R. Najjarine,51690,3,0,3,36.45,0,0,1,0,2025-04-27,2025-05-09,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,N. Botić,560916,4,4,0,374.19,4,0,1,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,R. Bozinovski,560917,4,4,0,300.42,0,0,0,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,T. Russell,795520,2,1,1,184.55,0,0,0,0,2025-01-10,2025-05-09,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,M. Grimaldi,795527,4,3,1,253.33,1,0,1,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,M. Ruhs,795529,3,3,0,216.46,1,0,1,0,2025-04-27,2025-05-09,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,J. Lauton,809670,3,0,3,91.66,0,0,1,0,2025-01-10,2025-05-03,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,C. Shamoon,810406,2,0,2,32.88,0,0,0,0,2025-04-27,2025-05-03,2,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,L. Vickery,811052,1,1,0,79.25,0,0,0,0,2025-01-10,2025-01-10,1,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,O. Lavale,818284,3,0,3,78.07,1,0,0,0,2025-04-27,2025-05-09,3,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,A. Walatee,818554,4,1,3,152.61,1,0,1,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv
+skillcorner,AUS-AL,2024-25,2025,Western United,D. Leonard,957737,4,4,0,392.09,0,0,1,0,2025-01-10,2025-05-09,4,1,1,soccer_r2/data/skillcorner_player_game.csv; skillcorner_games.csv

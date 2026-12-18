@@ -1,0 +1,26 @@
+row_index,kind,player,player_id,competition,year,team,match_type,matches,runs,wickets,balls_bowled,catches,columns_compared,match_list_ok,all_ok,diffs
+1733,random,Babar Hayat,fbb657bb,Asian Games Men's Cricket Competition,2026,Hong Kong,T20,2,23,0,0,0,42,True,True,{}
+10911,random,IA De Silva,58973aaf,Continental Cup,2021,Bulgaria,T20,2,24,0,0,0,42,True,True,{}
+12865,random,JT Ball,3d0ed2f9,County Championship,2025,Durham,MDM,1,13,7,146,1,42,True,True,{}
+13023,random,TAR Scriven,ac3c3cab,County Championship,2025,Leicestershire,MDM,8,236,22,1177,2,42,True,True,{}
+17150,random,NG Collins,be3bdc15,Finland tour of Denmark,2022,Finland,T20,3,54,0,0,1,42,True,True,{}
+20628,random,Raghav Dhawan,ac64c2ef,ICC Men's T20 World Cup Africa Region Final,2025,Uganda,T20,5,186,0,0,3,42,True,True,{}
+30396,random,FA Allen,b52ffbbd,Indian Premier League,2022,Mumbai Indians,T20,1,8,1,24,0,42,True,True,{}
+35404,random,Amshi de Silva,dbe38f35,Major Clubs Limited Over Tournament,2024,Tamil Union Cricket and Athletic Club,ODM,2,10,1,36,0,42,True,True,{}
+37306,random,M Subasingha,5d499f67,Major League Tournament,2025,Burgher Recreation Club,MDM,8,210,20,1100,9,42,True,True,{}
+38634,random,Adil Butt,fde53ec1,Mozambique tour of Eswatini,2025,Eswatini,T20,5,227,7,78,2,42,True,True,{}
+39871,random,T Kale,bc9bd4c6,Nepal Women tour of Qatar,2021,Qatar,T20,1,0,0,0,0,42,True,True,{}
+48038,random,Yasin Patel,ecdd8d60,Quadrangular Twenty20 Series (Hong Kong),2023,Kuwait,T20,1,0,0,12,0,42,True,True,{}
+49339,random,WT Root,72898514,Royal London One-Day Cup,2022,Glamorgan,ODM,6,136,0,0,2,42,True,True,{}
+56797,random,Shoaib Mohammed Khan,8dfc706f,Syed Mushtaq Ali Trophy,2022,Andhra,T20,1,9,0,18,0,42,True,True,{}
+56810,random,Roshan Alam,7cc093f4,Syed Mushtaq Ali Trophy,2022,Assam,T20,3,0,4,72,2,42,True,True,{}
+60862,random,S Sesazi,c2c975f9,Uganda tour of Namibia,2022,Uganda,T20,3,112,0,0,0,42,True,True,{}
+63849,random,A Munisar,a811cb83,West Indies Women tour of England,2025,West Indies,ODI,1,0,0,11,0,42,True,True,{}
+64403,random,G Motie,97bdec3d,West Indies tour of Bangladesh,2025,West Indies,T20,1,3,0,6,2,42,True,True,{}
+64555,random,N Pooran,3241e3fd,West Indies tour of India,2022,West Indies,ODI,3,61,0,0,0,42,True,True,{}
+66727,random,CA Henry,75820733,Women's Caribbean Premier League,2025,Barbados Royals,T20,5,89,3,48,2,42,True,True,{}
+50322,edge: has super-over tallies,LN Rajbanshi,6ad2d5f7,Scotland T20 Tri-Series,2025,Nepal,T20,4,1,4,96,0,42,True,True,{}
+46805,edge: has super-over tallies,S Jimmy,2daa8e40,Papua New Guinea Women tour of Zimbabwe,2024,Papua New Guinea,T20,3,15,3,70,1,42,True,True,{}
+68432,edge: has super-over tallies,SA Wittmann,531aef3b,Women's T20 Quadrangular Series (in Namibia),2026,Namibia,T20,7,238,0,0,1,42,True,True,{}
+30288,edge: has super-over tallies,Rashid Khan,5f547c8b,Indian Premier League,2021,Sunrisers Hyderabad,T20,14,83,18,336,2,42,True,True,{}
+7945,edge: has super-over tallies,FD Adams,f277f531,CSA T20 Challenge,2022,Boland,T20,15,157,14,290,3,42,True,True,{}

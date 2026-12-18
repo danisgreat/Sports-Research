@@ -1,0 +1,4 @@
+# Fox Sports serie-a scoreboard 2026-10-16: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-16
+# Original page SHA-256 34245a1587170aa203a08253bb1fbbf8a8f4d070f4cc9dc95123843585700e97 (180831 B), retrieved 2026-12-06T03:18:57+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869447	2026-10-16	Frosinone Calcio (FRO, 4-1-2) 4 - 2 US Sassuolo Calcio (SAS, 2-2-3)	FINAL	https://www.foxsports.com/soccer/serie-a-frosinone-vs-sassuolo-oct-16-2026-game-boxscore-869447

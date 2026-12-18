@@ -1,0 +1,23 @@
+verify brasileirao [random sample]: 20 rows (seed 20261212) of 2362 output rows, columns compared: 5
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Palmeiras | player_name=Marcelo Lomba
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Atletico-MG | player_name=Edenílson Andrade dos Santos
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Sao Paulo | player_name=Pablo Maia
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Internacional | player_name=Paulo Victor
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Atletico-GO | player_name=Rhaldney
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Criciuma | player_name=Luiz Gustavo de Almeida
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Juventude | player_name=Diego Gonçalves
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Athletico-PR | player_name=Vitor Hugo Naum dos Santos
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Fortaleza | player_name=Matheus Jussa
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Sport | player_name=Everaldo
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Fluminense | player_name=Alan Carvalho
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Botafogo-RJ | player_name=Fernando Marçal
+OK   competition=BRA-SA | season_label=2022 | calendar_year=2022 | team=Fluminense | player_name=John Kennedy
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Cruzeiro | player_name=João Marcelo
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Fortaleza | player_name=Hércules
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=America-MG | player_name=Óscar Méndez
+OK   competition=BRA-SA | season_label=2021 | calendar_year=2021 | team=Internacional | player_name=Maurício
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Flamengo | player_name=Lorran Lucas Pereira de Souza
+OK   competition=BRA-SA | season_label=2023 | calendar_year=2023 | team=Vasco | player_name=Zé Vitor
+OK   competition=BRA-SA | season_label=2024 | calendar_year=2024 | team=Palmeiras | player_name=Fabinho
+cells compared: 100, of which non-blank and non-zero in the output: 30
+RESULT brasileirao [random]: 20/20 rows equal

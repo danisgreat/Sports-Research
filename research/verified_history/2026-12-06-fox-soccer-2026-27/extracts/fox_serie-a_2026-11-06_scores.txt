@@ -1,0 +1,4 @@
+# Fox Sports serie-a scoreboard 2026-11-06: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-06
+# Original page SHA-256 e415e8b98190f1ab46524ae918f6f3c6c4d8ca4311f741710b3aa66df72f65ca (180754 B), retrieved 2026-12-06T03:22:58+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869494	2026-11-06	Venezia FC (VEN, 2-0-9) 2 - 1 Udinese Calcio (UDN, 1-2-8)	FINAL	https://www.foxsports.com/soccer/serie-a-venezia-fc-vs-udinese-nov-06-2026-game-boxscore-869494

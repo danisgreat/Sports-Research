@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-12: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-12
+# Original page SHA-256 b963ede5e9deed4545a48163fa23df8289361fed1ae684c1af78bccbaf852ddc (183517 B), retrieved 2026-12-06T03:18:12+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909025	2026-10-12	Levante UD (LEV, 1-3-3) 3 - 3 Sevilla FC (SEV, 4-2-2)	FINAL	https://www.foxsports.com/soccer/la-liga-levante-vs-sevilla-oct-12-2026-game-boxscore-909025

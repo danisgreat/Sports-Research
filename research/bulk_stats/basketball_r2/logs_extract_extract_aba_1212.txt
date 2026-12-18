@@ -1,0 +1,5 @@
+  aba_games: 1215 rows -> aba_games.csv (0.42 MB)
+  aba_player_box: 28159 rows -> aba_player_box.csv.gz (0.95 MB)
+  aba_team_box: 2423 rows -> aba_team_box.csv (0.65 MB)
+{'games': 1215, 'sides': 2430, 'players_sum_eq_final': 2428}
+discrepancies (kept as recorded): 2 [('1', '21', '8', 'home', 0, 85), ('1', '21', '8', 'away', 0, 80)]

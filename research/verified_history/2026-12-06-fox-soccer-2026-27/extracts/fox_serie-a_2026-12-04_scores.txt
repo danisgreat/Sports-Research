@@ -1,0 +1,4 @@
+# Fox Sports serie-a scoreboard 2026-12-04: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-12-04
+# Original page SHA-256 2988388145b743120bb18c4663ed4985f140ac35e825cebef6d1eca1c530e8f0 (180761 B), retrieved 2026-12-06T03:28:09+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869515	2026-12-04	Bologna FC 1909 (BGN, 6-4-4) 1 - 0 AS Roma (ROM, 10-3-1)	FINAL	https://www.foxsports.com/soccer/serie-a-bologna-vs-roma-dec-04-2026-game-boxscore-869515

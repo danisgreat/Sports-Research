@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-10-23: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-23
+# Original page SHA-256 2213c7b3cc2134d61a8a119d07ddb7eabf37688327e4786c6aa221d19321052e (178325 B), retrieved 2026-12-06T03:20:13+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912602	2026-10-23	VfB Stuttgart (SGT, 2-0-5) 2 - 3 Borussia Mönchengladbach (BM, 1-0-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-vfb-stuttgart-vs-b-mgladbach-oct-23-2026-game-boxscore-912602

@@ -1,0 +1,5 @@
+source esake: team-games in window 1750 (games 875). ref1 = box 'total' row points (esake_team_box); ref2 = headline score on the round list page (esake_games home_score, away_score)
+  ref1: available 1750, equal to summed player points 1750, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 1750, equal to summed player points 1748, differ 2, match rate 0.9989; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 200.0, p99 225.0, max 250.0
+  mismatch rows written to verify/points_mismatches_esake.csv.gz: 2

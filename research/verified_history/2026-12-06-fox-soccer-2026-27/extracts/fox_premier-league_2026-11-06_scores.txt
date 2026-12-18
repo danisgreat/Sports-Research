@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-11-06: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-06
+# Original page SHA-256 4d37d138b5c1c8e5c023b457e51c48df73addbc88e05d9096ad66e1a496eef30 (182271 B), retrieved 2026-12-06T03:22:53+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891159	2026-11-06	Everton FC (EVE, 4-4-2) 3 - 1 Coventry City FC (COV, 3-0-7)	FINAL	https://www.foxsports.com/soccer/premier-league-everton-vs-coventry-city-nov-06-2026-game-boxscore-891159

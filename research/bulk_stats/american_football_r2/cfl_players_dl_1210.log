@@ -1,0 +1,2812 @@
+22:05:38 list 2026 passing 200 32
+22:05:41 list 2026 rushing 200 87
+22:05:44 list 2026 receiving 200 137
+22:05:47 list 2026 defence 200 482
+22:05:50 list 2026 kicking 200 0
+22:05:53 list 2026 punting 200 13
+22:05:56 list 2026 returns 200 0
+22:05:59 list 2026 kickoffs 200 15
+22:06:02 list 2026 field-goals 200 0
+22:06:04 list 2026 punt-returns 200 0
+22:06:07 list 2026 kickoff-returns 200 0
+22:06:10 list 2026 missed-field-goal-returns 200 0
+22:06:12 list 2026 special-teams 200 0
+22:06:15 list 2026 offensive-line 200 0
+22:06:18 list 2026 fumbles 200 0
+22:06:21 list 2025 passing 200 36
+22:06:24 list 2025 rushing 200 96
+22:06:27 list 2025 receiving 200 129
+22:06:30 list 2025 defence 200 462
+22:06:33 list 2025 kicking 200 0
+22:06:36 list 2025 punting 200 21
+22:06:39 list 2025 returns 200 0
+22:06:42 list 2025 kickoffs 200 16
+22:06:45 list 2025 field-goals 200 0
+22:06:47 list 2025 punt-returns 200 0
+22:06:50 list 2025 kickoff-returns 200 0
+22:06:53 list 2025 missed-field-goal-returns 200 0
+22:06:56 list 2025 special-teams 200 0
+22:06:58 list 2025 offensive-line 200 0
+22:07:01 list 2025 fumbles 200 0
+22:07:01 2026 players 566
+22:11:59 progress 100 / 566
+22:17:08 progress 200 / 566
+22:22:25 progress 300 / 566
+22:27:33 progress 400 / 566
+22:33:05 progress 500 / 566
+22:36:27 finished
+22:50:03 list 2026 passing 200 32
+22:50:03 list 2026 rushing 200 87
+22:50:03 list 2026 receiving 200 137
+22:50:03 list 2026 defence 200 482
+22:50:03 list 2026 kicking 200 0
+22:50:03 list 2026 punting 200 13
+22:50:03 list 2026 returns 200 0
+22:50:03 list 2026 kickoffs 200 15
+22:50:03 list 2026 field-goals 200 0
+22:50:03 list 2026 punt-returns 200 0
+22:50:03 list 2026 kickoff-returns 200 0
+22:50:03 list 2026 missed-field-goal-returns 200 0
+22:50:03 list 2026 special-teams 200 0
+22:50:03 list 2026 offensive-line 200 0
+22:50:03 list 2026 fumbles 200 0
+22:50:03 list 2025 passing 200 36
+22:50:03 list 2025 rushing 200 96
+22:50:03 list 2025 receiving 200 129
+22:50:03 list 2025 defence 200 462
+22:50:03 list 2025 kicking 200 0
+22:50:03 list 2025 punting 200 21
+22:50:03 list 2025 returns 200 0
+22:50:03 list 2025 kickoffs 200 16
+22:50:03 list 2025 field-goals 200 0
+22:50:03 list 2025 punt-returns 200 0
+22:50:03 list 2025 kickoff-returns 200 0
+22:50:03 list 2025 missed-field-goal-returns 200 0
+22:50:03 list 2025 special-teams 200 0
+22:50:03 list 2025 offensive-line 200 0
+22:50:03 list 2025 fumbles 200 0
+22:50:03 2026 players 566
+22:50:03 progress 100 / 566
+22:50:03 progress 200 / 566
+22:50:04 progress 300 / 566
+22:50:04 progress 400 / 566
+22:50:04 progress 500 / 566
+22:50:04 finished
+23:00:05 list 2026 passing 200 32
+23:00:05 list 2026 rushing 200 87
+23:00:05 list 2026 receiving 200 137
+23:00:05 list 2026 defence 200 482
+23:00:05 list 2026 kicking 200 0
+23:00:05 list 2026 punting 200 13
+23:00:05 list 2026 returns 200 0
+23:00:05 list 2026 kickoffs 200 15
+23:00:05 list 2026 field-goals 200 0
+23:00:05 list 2026 punt-returns 200 0
+23:00:05 list 2026 kickoff-returns 200 0
+23:00:05 list 2026 missed-field-goal-returns 200 0
+23:00:05 list 2026 special-teams 200 0
+23:00:05 list 2026 offensive-line 200 0
+23:00:05 list 2026 fumbles 200 0
+23:00:05 list 2025 passing 200 36
+23:00:05 list 2025 rushing 200 96
+23:00:05 list 2025 receiving 200 129
+23:00:05 list 2025 defence 200 462
+23:00:05 list 2025 kicking 200 0
+23:00:05 list 2025 punting 200 21
+23:00:05 list 2025 returns 200 0
+23:00:05 list 2025 kickoffs 200 16
+23:00:05 list 2025 field-goals 200 0
+23:00:05 list 2025 punt-returns 200 0
+23:00:05 list 2025 kickoff-returns 200 0
+23:00:05 list 2025 missed-field-goal-returns 200 0
+23:00:05 list 2025 special-teams 200 0
+23:00:05 list 2025 offensive-line 200 0
+23:00:05 list 2025 fumbles 200 0
+23:00:05 2026 players 566
+23:00:05 progress 100 / 566
+23:00:06 progress 200 / 566
+23:00:06 progress 300 / 566
+23:00:06 progress 400 / 566
+23:00:06 progress 500 / 566
+23:00:06 finished
+23:20:13 list 2026 passing 200 32
+23:20:13 list 2026 rushing 200 87
+23:20:13 list 2026 receiving 200 137
+23:20:13 list 2026 defence 200 482
+23:20:13 list 2026 kicking 200 0
+23:20:13 list 2026 punting 200 13
+23:20:13 list 2026 returns 200 0
+23:20:13 list 2026 kickoffs 200 15
+23:20:13 list 2026 field-goals 200 0
+23:20:13 list 2026 punt-returns 200 0
+23:20:13 list 2026 kickoff-returns 200 0
+23:20:13 list 2026 missed-field-goal-returns 200 0
+23:20:13 list 2026 special-teams 200 0
+23:20:13 list 2026 offensive-line 200 0
+23:20:13 list 2026 fumbles 200 0
+23:20:13 list 2025 passing 200 36
+23:20:13 list 2025 rushing 200 96
+23:20:13 list 2025 receiving 200 129
+23:20:13 list 2025 defence 200 462
+23:20:13 list 2025 kicking 200 0
+23:20:13 list 2025 punting 200 21
+23:20:13 list 2025 returns 200 0
+23:20:13 list 2025 kickoffs 200 16
+23:20:13 list 2025 field-goals 200 0
+23:20:13 list 2025 punt-returns 200 0
+23:20:13 list 2025 kickoff-returns 200 0
+23:20:13 list 2025 missed-field-goal-returns 200 0
+23:20:13 list 2025 special-teams 200 0
+23:20:13 list 2025 offensive-line 200 0
+23:20:13 list 2025 fumbles 200 0
+23:20:13 2026 players 566
+23:20:13 progress 100 / 566
+23:20:13 progress 200 / 566
+23:20:14 progress 300 / 566
+23:20:14 progress 400 / 566
+23:20:14 progress 500 / 566
+23:20:15 finished
+23:30:15 list 2026 passing 200 32
+23:30:15 list 2026 rushing 200 87
+23:30:15 list 2026 receiving 200 137
+23:30:15 list 2026 defence 200 482
+23:30:15 list 2026 kicking 200 0
+23:30:15 list 2026 punting 200 13
+23:30:15 list 2026 returns 200 0
+23:30:15 list 2026 kickoffs 200 15
+23:30:15 list 2026 field-goals 200 0
+23:30:15 list 2026 punt-returns 200 0
+23:30:15 list 2026 kickoff-returns 200 0
+23:30:15 list 2026 missed-field-goal-returns 200 0
+23:30:15 list 2026 special-teams 200 0
+23:30:15 list 2026 offensive-line 200 0
+23:30:15 list 2026 fumbles 200 0
+23:30:15 list 2025 passing 200 36
+23:30:15 list 2025 rushing 200 96
+23:30:15 list 2025 receiving 200 129
+23:30:15 list 2025 defence 200 462
+23:30:15 list 2025 kicking 200 0
+23:30:15 list 2025 punting 200 21
+23:30:15 list 2025 returns 200 0
+23:30:15 list 2025 kickoffs 200 16
+23:30:15 list 2025 field-goals 200 0
+23:30:15 list 2025 punt-returns 200 0
+23:30:15 list 2025 kickoff-returns 200 0
+23:30:15 list 2025 missed-field-goal-returns 200 0
+23:30:15 list 2025 special-teams 200 0
+23:30:15 list 2025 offensive-line 200 0
+23:30:15 list 2025 fumbles 200 0
+23:30:15 2026 players 566
+23:30:15 progress 100 / 566
+23:30:16 progress 200 / 566
+23:30:16 progress 300 / 566
+23:30:16 progress 400 / 566
+23:30:16 progress 500 / 566
+23:30:17 finished
+23:50:20 list 2026 passing 200 32
+23:50:20 list 2026 rushing 200 87
+23:50:20 list 2026 receiving 200 137
+23:50:20 list 2026 defence 200 482
+23:50:20 list 2026 kicking 200 0
+23:50:20 list 2026 punting 200 13
+23:50:20 list 2026 returns 200 0
+23:50:20 list 2026 kickoffs 200 15
+23:50:20 list 2026 field-goals 200 0
+23:50:20 list 2026 punt-returns 200 0
+23:50:20 list 2026 kickoff-returns 200 0
+23:50:20 list 2026 missed-field-goal-returns 200 0
+23:50:20 list 2026 special-teams 200 0
+23:50:20 list 2026 offensive-line 200 0
+23:50:20 list 2026 fumbles 200 0
+23:50:20 list 2025 passing 200 36
+23:50:20 list 2025 rushing 200 96
+23:50:20 list 2025 receiving 200 129
+23:50:20 list 2025 defence 200 462
+23:50:20 list 2025 kicking 200 0
+23:50:20 list 2025 punting 200 21
+23:50:20 list 2025 returns 200 0
+23:50:20 list 2025 kickoffs 200 16
+23:50:20 list 2025 field-goals 200 0
+23:50:20 list 2025 punt-returns 200 0
+23:50:20 list 2025 kickoff-returns 200 0
+23:50:20 list 2025 missed-field-goal-returns 200 0
+23:50:20 list 2025 special-teams 200 0
+23:50:20 list 2025 offensive-line 200 0
+23:50:20 list 2025 fumbles 200 0
+23:50:20 2026 players 566
+23:50:20 progress 100 / 566
+23:50:20 progress 200 / 566
+23:50:21 progress 300 / 566
+23:50:21 progress 400 / 566
+23:50:21 progress 500 / 566
+23:50:22 finished
+00:00:21 list 2026 passing 200 32
+00:00:21 list 2026 rushing 200 87
+00:00:21 list 2026 receiving 200 137
+00:00:21 list 2026 defence 200 482
+00:00:21 list 2026 kicking 200 0
+00:00:21 list 2026 punting 200 13
+00:00:21 list 2026 returns 200 0
+00:00:21 list 2026 kickoffs 200 15
+00:00:21 list 2026 field-goals 200 0
+00:00:21 list 2026 punt-returns 200 0
+00:00:21 list 2026 kickoff-returns 200 0
+00:00:22 list 2026 missed-field-goal-returns 200 0
+00:00:22 list 2026 special-teams 200 0
+00:00:22 list 2026 offensive-line 200 0
+00:00:22 list 2026 fumbles 200 0
+00:00:22 list 2025 passing 200 36
+00:00:22 list 2025 rushing 200 96
+00:00:22 list 2025 receiving 200 129
+00:00:22 list 2025 defence 200 462
+00:00:22 list 2025 kicking 200 0
+00:00:22 list 2025 punting 200 21
+00:00:22 list 2025 returns 200 0
+00:00:22 list 2025 kickoffs 200 16
+00:00:22 list 2025 field-goals 200 0
+00:00:22 list 2025 punt-returns 200 0
+00:00:22 list 2025 kickoff-returns 200 0
+00:00:22 list 2025 missed-field-goal-returns 200 0
+00:00:22 list 2025 special-teams 200 0
+00:00:22 list 2025 offensive-line 200 0
+00:00:22 list 2025 fumbles 200 0
+00:00:22 2026 players 566
+00:00:22 progress 100 / 566
+00:00:23 progress 200 / 566
+00:00:23 progress 300 / 566
+00:00:23 progress 400 / 566
+00:00:24 progress 500 / 566
+00:00:24 finished
+00:12:29 list 2026 passing 200 32
+00:12:29 list 2026 rushing 200 87
+00:12:29 list 2026 receiving 200 137
+00:12:29 list 2026 defence 200 482
+00:12:29 list 2026 kicking 200 0
+00:12:29 list 2026 punting 200 13
+00:12:29 list 2026 returns 200 0
+00:12:29 list 2026 kickoffs 200 15
+00:12:29 list 2026 field-goals 200 0
+00:12:29 list 2026 punt-returns 200 0
+00:12:29 list 2026 kickoff-returns 200 0
+00:12:29 list 2026 missed-field-goal-returns 200 0
+00:12:29 list 2026 special-teams 200 0
+00:12:29 list 2026 offensive-line 200 0
+00:12:29 list 2026 fumbles 200 0
+00:12:29 list 2025 passing 200 36
+00:12:29 list 2025 rushing 200 96
+00:12:29 list 2025 receiving 200 129
+00:12:29 list 2025 defence 200 462
+00:12:29 list 2025 kicking 200 0
+00:12:29 list 2025 punting 200 21
+00:12:29 list 2025 returns 200 0
+00:12:29 list 2025 kickoffs 200 16
+00:12:29 list 2025 field-goals 200 0
+00:12:29 list 2025 punt-returns 200 0
+00:12:29 list 2025 kickoff-returns 200 0
+00:12:29 list 2025 missed-field-goal-returns 200 0
+00:12:29 list 2025 special-teams 200 0
+00:12:29 list 2025 offensive-line 200 0
+00:12:29 list 2025 fumbles 200 0
+00:12:29 2026 players 566
+00:12:30 progress 100 / 566
+00:12:30 progress 200 / 566
+00:12:30 progress 300 / 566
+00:12:31 progress 400 / 566
+00:12:31 progress 500 / 566
+00:12:31 finished
+00:20:26 list 2026 passing 200 32
+00:20:26 list 2026 rushing 200 87
+00:20:26 list 2026 receiving 200 137
+00:20:26 list 2026 defence 200 482
+00:20:26 list 2026 kicking 200 0
+00:20:26 list 2026 punting 200 13
+00:20:26 list 2026 returns 200 0
+00:20:26 list 2026 kickoffs 200 15
+00:20:26 list 2026 field-goals 200 0
+00:20:26 list 2026 punt-returns 200 0
+00:20:26 list 2026 kickoff-returns 200 0
+00:20:26 list 2026 missed-field-goal-returns 200 0
+00:20:26 list 2026 special-teams 200 0
+00:20:26 list 2026 offensive-line 200 0
+00:20:26 list 2026 fumbles 200 0
+00:20:26 list 2025 passing 200 36
+00:20:26 list 2025 rushing 200 96
+00:20:26 list 2025 receiving 200 129
+00:20:26 list 2025 defence 200 462
+00:20:26 list 2025 kicking 200 0
+00:20:26 list 2025 punting 200 21
+00:20:26 list 2025 returns 200 0
+00:20:26 list 2025 kickoffs 200 16
+00:20:26 list 2025 field-goals 200 0
+00:20:26 list 2025 punt-returns 200 0
+00:20:26 list 2025 kickoff-returns 200 0
+00:20:26 list 2025 missed-field-goal-returns 200 0
+00:20:26 list 2025 special-teams 200 0
+00:20:26 list 2025 offensive-line 200 0
+00:20:26 list 2025 fumbles 200 0
+00:20:26 2026 players 566
+00:20:26 progress 100 / 566
+00:20:27 progress 200 / 566
+00:20:27 progress 300 / 566
+00:20:27 progress 400 / 566
+00:20:27 progress 500 / 566
+00:20:27 finished
+00:30:27 list 2026 passing 200 32
+00:30:27 list 2026 rushing 200 87
+00:30:27 list 2026 receiving 200 137
+00:30:27 list 2026 defence 200 482
+00:30:27 list 2026 kicking 200 0
+00:30:27 list 2026 punting 200 13
+00:30:27 list 2026 returns 200 0
+00:30:27 list 2026 kickoffs 200 15
+00:30:27 list 2026 field-goals 200 0
+00:30:27 list 2026 punt-returns 200 0
+00:30:27 list 2026 kickoff-returns 200 0
+00:30:27 list 2026 missed-field-goal-returns 200 0
+00:30:27 list 2026 special-teams 200 0
+00:30:27 list 2026 offensive-line 200 0
+00:30:27 list 2026 fumbles 200 0
+00:30:27 list 2025 passing 200 36
+00:30:27 list 2025 rushing 200 96
+00:30:27 list 2025 receiving 200 129
+00:30:27 list 2025 defence 200 462
+00:30:27 list 2025 kicking 200 0
+00:30:27 list 2025 punting 200 21
+00:30:27 list 2025 returns 200 0
+00:30:27 list 2025 kickoffs 200 16
+00:30:27 list 2025 field-goals 200 0
+00:30:27 list 2025 punt-returns 200 0
+00:30:27 list 2025 kickoff-returns 200 0
+00:30:27 list 2025 missed-field-goal-returns 200 0
+00:30:27 list 2025 special-teams 200 0
+00:30:27 list 2025 offensive-line 200 0
+00:30:27 list 2025 fumbles 200 0
+00:30:27 2026 players 566
+00:30:28 progress 100 / 566
+00:30:28 progress 200 / 566
+00:30:28 progress 300 / 566
+00:30:28 progress 400 / 566
+00:30:29 progress 500 / 566
+00:30:29 finished
+00:43:47 list 2026 passing 200 32
+00:43:48 list 2026 rushing 200 87
+00:43:48 list 2026 receiving 200 137
+00:43:49 list 2026 defence 200 482
+00:43:50 list 2026 kicking 200 0
+00:43:51 list 2026 punting 200 13
+00:43:51 list 2026 returns 200 0
+00:43:53 list 2026 kickoffs 200 15
+00:43:53 list 2026 field-goals 200 0
+00:43:54 list 2026 punt-returns 200 0
+00:43:55 list 2026 kickoff-returns 200 0
+00:43:55 list 2026 missed-field-goal-returns 200 0
+00:43:55 list 2026 special-teams 200 0
+00:43:55 list 2026 offensive-line 200 0
+00:43:55 list 2026 fumbles 200 0
+00:43:55 list 2025 passing 200 36
+00:43:56 list 2025 rushing 200 96
+00:43:56 list 2025 receiving 200 129
+00:43:56 list 2025 defence 200 462
+00:43:57 list 2025 kicking 200 0
+00:43:57 list 2025 punting 200 21
+00:43:58 list 2025 returns 200 0
+00:43:58 list 2025 kickoffs 200 16
+00:43:59 list 2025 field-goals 200 0
+00:44:02 list 2025 punt-returns 200 0
+00:44:02 list 2025 kickoff-returns 200 0
+00:44:02 list 2025 missed-field-goal-returns 200 0
+00:44:02 list 2025 special-teams 200 0
+00:44:03 list 2025 offensive-line 200 0
+00:44:08 list 2025 fumbles 200 0
+00:44:08 2026 players 566
+00:44:36 progress 100 / 566
+00:44:59 progress 200 / 566
+00:45:21 progress 300 / 566
+00:45:35 progress 400 / 566
+00:45:51 progress 500 / 566
+00:45:58 finished
+00:53:27 list 2026 passing 200 32
+00:53:27 list 2026 rushing 200 87
+00:53:27 list 2026 receiving 200 137
+00:53:27 list 2026 defence 200 482
+00:53:27 list 2026 kicking 200 0
+00:53:27 list 2026 punting 200 13
+00:53:27 list 2026 returns 200 0
+00:53:27 list 2026 kickoffs 200 15
+00:53:27 list 2026 field-goals 200 0
+00:53:27 list 2026 punt-returns 200 0
+00:53:27 list 2026 kickoff-returns 200 0
+00:53:27 list 2026 missed-field-goal-returns 200 0
+00:53:27 list 2026 special-teams 200 0
+00:53:27 list 2026 offensive-line 200 0
+00:53:27 list 2026 fumbles 200 0
+00:53:27 list 2025 passing 200 36
+00:53:27 list 2025 rushing 200 96
+00:53:27 list 2025 receiving 200 129
+00:53:27 list 2025 defence 200 462
+00:53:27 list 2025 kicking 200 0
+00:53:27 list 2025 punting 200 21
+00:53:27 list 2025 returns 200 0
+00:53:27 list 2025 kickoffs 200 16
+00:53:27 list 2025 field-goals 200 0
+00:53:27 list 2025 punt-returns 200 0
+00:53:27 list 2025 kickoff-returns 200 0
+00:53:27 list 2025 missed-field-goal-returns 200 0
+00:53:27 list 2025 special-teams 200 0
+00:53:27 list 2025 offensive-line 200 0
+00:53:27 list 2025 fumbles 200 0
+00:53:27 2026 players 566
+00:53:27 progress 100 / 566
+00:53:28 progress 200 / 566
+00:53:28 progress 300 / 566
+00:53:28 progress 400 / 566
+00:53:28 progress 500 / 566
+00:53:28 finished
+01:03:29 list 2026 passing 200 32
+01:03:29 list 2026 rushing 200 87
+01:03:29 list 2026 receiving 200 137
+01:03:29 list 2026 defence 200 482
+01:03:29 list 2026 kicking 200 0
+01:03:29 list 2026 punting 200 13
+01:03:29 list 2026 returns 200 0
+01:03:29 list 2026 kickoffs 200 15
+01:03:29 list 2026 field-goals 200 0
+01:03:29 list 2026 punt-returns 200 0
+01:03:29 list 2026 kickoff-returns 200 0
+01:03:29 list 2026 missed-field-goal-returns 200 0
+01:03:29 list 2026 special-teams 200 0
+01:03:29 list 2026 offensive-line 200 0
+01:03:29 list 2026 fumbles 200 0
+01:03:29 list 2025 passing 200 36
+01:03:29 list 2025 rushing 200 96
+01:03:29 list 2025 receiving 200 129
+01:03:29 list 2025 defence 200 462
+01:03:29 list 2025 kicking 200 0
+01:03:29 list 2025 punting 200 21
+01:03:29 list 2025 returns 200 0
+01:03:29 list 2025 kickoffs 200 16
+01:03:29 list 2025 field-goals 200 0
+01:03:29 list 2025 punt-returns 200 0
+01:03:29 list 2025 kickoff-returns 200 0
+01:03:29 list 2025 missed-field-goal-returns 200 0
+01:03:29 list 2025 special-teams 200 0
+01:03:29 list 2025 offensive-line 200 0
+01:03:29 list 2025 fumbles 200 0
+01:03:29 2026 players 566
+01:03:29 progress 100 / 566
+01:03:29 progress 200 / 566
+01:03:30 progress 300 / 566
+01:03:30 progress 400 / 566
+01:03:30 progress 500 / 566
+01:03:30 finished
+01:23:32 list 2026 passing 200 32
+01:23:32 list 2026 rushing 200 87
+01:23:32 list 2026 receiving 200 137
+01:23:32 list 2026 defence 200 482
+01:23:32 list 2026 kicking 200 0
+01:23:32 list 2026 punting 200 13
+01:23:32 list 2026 returns 200 0
+01:23:32 list 2026 kickoffs 200 15
+01:23:32 list 2026 field-goals 200 0
+01:23:32 list 2026 punt-returns 200 0
+01:23:32 list 2026 kickoff-returns 200 0
+01:23:32 list 2026 missed-field-goal-returns 200 0
+01:23:32 list 2026 special-teams 200 0
+01:23:32 list 2026 offensive-line 200 0
+01:23:32 list 2026 fumbles 200 0
+01:23:32 list 2025 passing 200 36
+01:23:32 list 2025 rushing 200 96
+01:23:32 list 2025 receiving 200 129
+01:23:32 list 2025 defence 200 462
+01:23:32 list 2025 kicking 200 0
+01:23:32 list 2025 punting 200 21
+01:23:32 list 2025 returns 200 0
+01:23:32 list 2025 kickoffs 200 16
+01:23:32 list 2025 field-goals 200 0
+01:23:32 list 2025 punt-returns 200 0
+01:23:32 list 2025 kickoff-returns 200 0
+01:23:32 list 2025 missed-field-goal-returns 200 0
+01:23:32 list 2025 special-teams 200 0
+01:23:32 list 2025 offensive-line 200 0
+01:23:32 list 2025 fumbles 200 0
+01:23:32 2026 players 566
+01:23:33 progress 100 / 566
+01:23:33 progress 200 / 566
+01:23:33 progress 300 / 566
+01:23:34 progress 400 / 566
+01:23:34 progress 500 / 566
+01:23:34 finished
+01:33:34 list 2026 passing 200 32
+01:33:34 list 2026 rushing 200 87
+01:33:34 list 2026 receiving 200 137
+01:33:34 list 2026 defence 200 482
+01:33:34 list 2026 kicking 200 0
+01:33:34 list 2026 punting 200 13
+01:33:34 list 2026 returns 200 0
+01:33:34 list 2026 kickoffs 200 15
+01:33:34 list 2026 field-goals 200 0
+01:33:34 list 2026 punt-returns 200 0
+01:33:34 list 2026 kickoff-returns 200 0
+01:33:34 list 2026 missed-field-goal-returns 200 0
+01:33:34 list 2026 special-teams 200 0
+01:33:34 list 2026 offensive-line 200 0
+01:33:34 list 2026 fumbles 200 0
+01:33:34 list 2025 passing 200 36
+01:33:34 list 2025 rushing 200 96
+01:33:34 list 2025 receiving 200 129
+01:33:34 list 2025 defence 200 462
+01:33:34 list 2025 kicking 200 0
+01:33:34 list 2025 punting 200 21
+01:33:34 list 2025 returns 200 0
+01:33:34 list 2025 kickoffs 200 16
+01:33:34 list 2025 field-goals 200 0
+01:33:34 list 2025 punt-returns 200 0
+01:33:34 list 2025 kickoff-returns 200 0
+01:33:34 list 2025 missed-field-goal-returns 200 0
+01:33:34 list 2025 special-teams 200 0
+01:33:34 list 2025 offensive-line 200 0
+01:33:34 list 2025 fumbles 200 0
+01:33:34 2026 players 566
+01:33:34 progress 100 / 566
+01:33:34 progress 200 / 566
+01:33:35 progress 300 / 566
+01:33:35 progress 400 / 566
+01:33:35 progress 500 / 566
+01:33:35 finished
+01:53:37 list 2026 passing 200 32
+01:53:37 list 2026 rushing 200 87
+01:53:37 list 2026 receiving 200 137
+01:53:37 list 2026 defence 200 482
+01:53:37 list 2026 kicking 200 0
+01:53:37 list 2026 punting 200 13
+01:53:37 list 2026 returns 200 0
+01:53:37 list 2026 kickoffs 200 15
+01:53:37 list 2026 field-goals 200 0
+01:53:37 list 2026 punt-returns 200 0
+01:53:37 list 2026 kickoff-returns 200 0
+01:53:37 list 2026 missed-field-goal-returns 200 0
+01:53:37 list 2026 special-teams 200 0
+01:53:37 list 2026 offensive-line 200 0
+01:53:37 list 2026 fumbles 200 0
+01:53:37 list 2025 passing 200 36
+01:53:37 list 2025 rushing 200 96
+01:53:37 list 2025 receiving 200 129
+01:53:37 list 2025 defence 200 462
+01:53:37 list 2025 kicking 200 0
+01:53:37 list 2025 punting 200 21
+01:53:37 list 2025 returns 200 0
+01:53:37 list 2025 kickoffs 200 16
+01:53:37 list 2025 field-goals 200 0
+01:53:37 list 2025 punt-returns 200 0
+01:53:37 list 2025 kickoff-returns 200 0
+01:53:37 list 2025 missed-field-goal-returns 200 0
+01:53:37 list 2025 special-teams 200 0
+01:53:37 list 2025 offensive-line 200 0
+01:53:37 list 2025 fumbles 200 0
+01:53:37 2026 players 566
+01:53:38 progress 100 / 566
+01:53:38 progress 200 / 566
+01:53:38 progress 300 / 566
+01:53:39 progress 400 / 566
+01:53:39 progress 500 / 566
+01:53:39 finished
+02:03:39 list 2026 passing 200 32
+02:03:39 list 2026 rushing 200 87
+02:03:39 list 2026 receiving 200 137
+02:03:39 list 2026 defence 200 482
+02:03:39 list 2026 kicking 200 0
+02:03:39 list 2026 punting 200 13
+02:03:39 list 2026 returns 200 0
+02:03:39 list 2026 kickoffs 200 15
+02:03:39 list 2026 field-goals 200 0
+02:03:39 list 2026 punt-returns 200 0
+02:03:39 list 2026 kickoff-returns 200 0
+02:03:39 list 2026 missed-field-goal-returns 200 0
+02:03:39 list 2026 special-teams 200 0
+02:03:39 list 2026 offensive-line 200 0
+02:03:39 list 2026 fumbles 200 0
+02:03:39 list 2025 passing 200 36
+02:03:39 list 2025 rushing 200 96
+02:03:39 list 2025 receiving 200 129
+02:03:39 list 2025 defence 200 462
+02:03:39 list 2025 kicking 200 0
+02:03:39 list 2025 punting 200 21
+02:03:39 list 2025 returns 200 0
+02:03:39 list 2025 kickoffs 200 16
+02:03:39 list 2025 field-goals 200 0
+02:03:39 list 2025 punt-returns 200 0
+02:03:39 list 2025 kickoff-returns 200 0
+02:03:39 list 2025 missed-field-goal-returns 200 0
+02:03:39 list 2025 special-teams 200 0
+02:03:39 list 2025 offensive-line 200 0
+02:03:39 list 2025 fumbles 200 0
+02:03:39 2026 players 566
+02:03:39 progress 100 / 566
+02:03:40 progress 200 / 566
+02:03:40 progress 300 / 566
+02:03:40 progress 400 / 566
+02:03:41 progress 500 / 566
+02:03:41 finished
+02:23:42 list 2026 passing 200 32
+02:23:42 list 2026 rushing 200 87
+02:23:42 list 2026 receiving 200 137
+02:23:42 list 2026 defence 200 482
+02:23:42 list 2026 kicking 200 0
+02:23:42 list 2026 punting 200 13
+02:23:42 list 2026 returns 200 0
+02:23:42 list 2026 kickoffs 200 15
+02:23:42 list 2026 field-goals 200 0
+02:23:42 list 2026 punt-returns 200 0
+02:23:42 list 2026 kickoff-returns 200 0
+02:23:42 list 2026 missed-field-goal-returns 200 0
+02:23:42 list 2026 special-teams 200 0
+02:23:42 list 2026 offensive-line 200 0
+02:23:42 list 2026 fumbles 200 0
+02:23:42 list 2025 passing 200 36
+02:23:42 list 2025 rushing 200 96
+02:23:42 list 2025 receiving 200 129
+02:23:42 list 2025 defence 200 462
+02:23:42 list 2025 kicking 200 0
+02:23:42 list 2025 punting 200 21
+02:23:42 list 2025 returns 200 0
+02:23:42 list 2025 kickoffs 200 16
+02:23:42 list 2025 field-goals 200 0
+02:23:42 list 2025 punt-returns 200 0
+02:23:42 list 2025 kickoff-returns 200 0
+02:23:42 list 2025 missed-field-goal-returns 200 0
+02:23:42 list 2025 special-teams 200 0
+02:23:42 list 2025 offensive-line 200 0
+02:23:42 list 2025 fumbles 200 0
+02:23:42 2026 players 566
+02:23:43 progress 100 / 566
+02:23:43 progress 200 / 566
+02:23:44 progress 300 / 566
+02:23:44 progress 400 / 566
+02:23:44 progress 500 / 566
+02:23:44 finished
+02:33:44 list 2026 passing 200 32
+02:33:44 list 2026 rushing 200 87
+02:33:44 list 2026 receiving 200 137
+02:33:44 list 2026 defence 200 482
+02:33:44 list 2026 kicking 200 0
+02:33:44 list 2026 punting 200 13
+02:33:44 list 2026 returns 200 0
+02:33:44 list 2026 kickoffs 200 15
+02:33:44 list 2026 field-goals 200 0
+02:33:44 list 2026 punt-returns 200 0
+02:33:44 list 2026 kickoff-returns 200 0
+02:33:44 list 2026 missed-field-goal-returns 200 0
+02:33:44 list 2026 special-teams 200 0
+02:33:44 list 2026 offensive-line 200 0
+02:33:44 list 2026 fumbles 200 0
+02:33:44 list 2025 passing 200 36
+02:33:44 list 2025 rushing 200 96
+02:33:44 list 2025 receiving 200 129
+02:33:44 list 2025 defence 200 462
+02:33:44 list 2025 kicking 200 0
+02:33:44 list 2025 punting 200 21
+02:33:44 list 2025 returns 200 0
+02:33:44 list 2025 kickoffs 200 16
+02:33:44 list 2025 field-goals 200 0
+02:33:44 list 2025 punt-returns 200 0
+02:33:44 list 2025 kickoff-returns 200 0
+02:33:44 list 2025 missed-field-goal-returns 200 0
+02:33:44 list 2025 special-teams 200 0
+02:33:44 list 2025 offensive-line 200 0
+02:33:44 list 2025 fumbles 200 0
+02:33:44 2026 players 566
+02:33:45 progress 100 / 566
+02:33:45 progress 200 / 566
+02:33:45 progress 300 / 566
+02:33:46 progress 400 / 566
+02:33:46 progress 500 / 566
+02:33:46 finished
+02:53:49 list 2026 passing 200 32
+02:53:49 list 2026 rushing 200 87
+02:53:49 list 2026 receiving 200 137
+02:53:49 list 2026 defence 200 482
+02:53:49 list 2026 kicking 200 0
+02:53:49 list 2026 punting 200 13
+02:53:49 list 2026 returns 200 0
+02:53:49 list 2026 kickoffs 200 15
+02:53:49 list 2026 field-goals 200 0
+02:53:49 list 2026 punt-returns 200 0
+02:53:49 list 2026 kickoff-returns 200 0
+02:53:49 list 2026 missed-field-goal-returns 200 0
+02:53:49 list 2026 special-teams 200 0
+02:53:49 list 2026 offensive-line 200 0
+02:53:49 list 2026 fumbles 200 0
+02:53:49 list 2025 passing 200 36
+02:53:49 list 2025 rushing 200 96
+02:53:49 list 2025 receiving 200 129
+02:53:49 list 2025 defence 200 462
+02:53:49 list 2025 kicking 200 0
+02:53:49 list 2025 punting 200 21
+02:53:49 list 2025 returns 200 0
+02:53:49 list 2025 kickoffs 200 16
+02:53:49 list 2025 field-goals 200 0
+02:53:49 list 2025 punt-returns 200 0
+02:53:49 list 2025 kickoff-returns 200 0
+02:53:49 list 2025 missed-field-goal-returns 200 0
+02:53:49 list 2025 special-teams 200 0
+02:53:49 list 2025 offensive-line 200 0
+02:53:49 list 2025 fumbles 200 0
+02:53:49 2026 players 566
+02:53:50 progress 100 / 566
+02:53:50 progress 200 / 566
+02:53:50 progress 300 / 566
+02:53:51 progress 400 / 566
+02:53:51 progress 500 / 566
+02:53:51 finished
+03:03:51 list 2026 passing 200 32
+03:03:51 list 2026 rushing 200 87
+03:03:51 list 2026 receiving 200 137
+03:03:51 list 2026 defence 200 482
+03:03:51 list 2026 kicking 200 0
+03:03:51 list 2026 punting 200 13
+03:03:51 list 2026 returns 200 0
+03:03:51 list 2026 kickoffs 200 15
+03:03:51 list 2026 field-goals 200 0
+03:03:51 list 2026 punt-returns 200 0
+03:03:51 list 2026 kickoff-returns 200 0
+03:03:51 list 2026 missed-field-goal-returns 200 0
+03:03:51 list 2026 special-teams 200 0
+03:03:51 list 2026 offensive-line 200 0
+03:03:51 list 2026 fumbles 200 0
+03:03:51 list 2025 passing 200 36
+03:03:51 list 2025 rushing 200 96
+03:03:51 list 2025 receiving 200 129
+03:03:51 list 2025 defence 200 462
+03:03:51 list 2025 kicking 200 0
+03:03:51 list 2025 punting 200 21
+03:03:51 list 2025 returns 200 0
+03:03:51 list 2025 kickoffs 200 16
+03:03:51 list 2025 field-goals 200 0
+03:03:51 list 2025 punt-returns 200 0
+03:03:51 list 2025 kickoff-returns 200 0
+03:03:51 list 2025 missed-field-goal-returns 200 0
+03:03:51 list 2025 special-teams 200 0
+03:03:51 list 2025 offensive-line 200 0
+03:03:51 list 2025 fumbles 200 0
+03:03:51 2026 players 566
+03:03:51 progress 100 / 566
+03:03:52 progress 200 / 566
+03:03:52 progress 300 / 566
+03:03:52 progress 400 / 566
+03:03:53 progress 500 / 566
+03:03:53 finished
+03:12:19 list 2026 passing 200 32
+03:12:19 list 2026 rushing 200 87
+03:12:19 list 2026 receiving 200 137
+03:12:19 list 2026 defence 200 482
+03:12:19 list 2026 kicking 200 0
+03:12:19 list 2026 punting 200 13
+03:12:19 list 2026 returns 200 0
+03:12:19 list 2026 kickoffs 200 15
+03:12:19 list 2026 field-goals 200 0
+03:12:19 list 2026 punt-returns 200 0
+03:12:19 list 2026 kickoff-returns 200 0
+03:12:19 list 2026 missed-field-goal-returns 200 0
+03:12:19 list 2026 special-teams 200 0
+03:12:19 list 2026 offensive-line 200 0
+03:12:19 list 2026 fumbles 200 0
+03:12:19 list 2025 passing 200 36
+03:12:19 list 2025 rushing 200 96
+03:12:19 list 2025 receiving 200 129
+03:12:19 list 2025 defence 200 462
+03:12:19 list 2025 kicking 200 0
+03:12:19 list 2025 punting 200 21
+03:12:19 list 2025 returns 200 0
+03:12:19 list 2025 kickoffs 200 16
+03:12:19 list 2025 field-goals 200 0
+03:12:19 list 2025 punt-returns 200 0
+03:12:19 list 2025 kickoff-returns 200 0
+03:12:19 list 2025 missed-field-goal-returns 200 0
+03:12:19 list 2025 special-teams 200 0
+03:12:19 list 2025 offensive-line 200 0
+03:12:19 list 2025 fumbles 200 0
+03:12:19 2026 players 566
+03:12:19 progress 100 / 566
+03:12:19 progress 200 / 566
+03:12:20 progress 300 / 566
+03:12:20 progress 400 / 566
+03:12:20 progress 500 / 566
+03:12:21 finished
+03:23:54 list 2026 passing 200 32
+03:23:54 list 2026 rushing 200 87
+03:23:54 list 2026 receiving 200 137
+03:23:54 list 2026 defence 200 482
+03:23:54 list 2026 kicking 200 0
+03:23:54 list 2026 punting 200 13
+03:23:54 list 2026 returns 200 0
+03:23:54 list 2026 kickoffs 200 15
+03:23:54 list 2026 field-goals 200 0
+03:23:54 list 2026 punt-returns 200 0
+03:23:54 list 2026 kickoff-returns 200 0
+03:23:54 list 2026 missed-field-goal-returns 200 0
+03:23:54 list 2026 special-teams 200 0
+03:23:54 list 2026 offensive-line 200 0
+03:23:54 list 2026 fumbles 200 0
+03:23:54 list 2025 passing 200 36
+03:23:54 list 2025 rushing 200 96
+03:23:54 list 2025 receiving 200 129
+03:23:54 list 2025 defence 200 462
+03:23:54 list 2025 kicking 200 0
+03:23:54 list 2025 punting 200 21
+03:23:54 list 2025 returns 200 0
+03:23:54 list 2025 kickoffs 200 16
+03:23:54 list 2025 field-goals 200 0
+03:23:54 list 2025 punt-returns 200 0
+03:23:54 list 2025 kickoff-returns 200 0
+03:23:54 list 2025 missed-field-goal-returns 200 0
+03:23:54 list 2025 special-teams 200 0
+03:23:54 list 2025 offensive-line 200 0
+03:23:54 list 2025 fumbles 200 0
+03:23:54 2026 players 566
+03:23:55 progress 100 / 566
+03:23:55 progress 200 / 566
+03:23:55 progress 300 / 566
+03:23:56 progress 400 / 566
+03:23:56 progress 500 / 566
+03:23:56 finished
+03:33:56 list 2026 passing 200 32
+03:33:56 list 2026 rushing 200 87
+03:33:56 list 2026 receiving 200 137
+03:33:56 list 2026 defence 200 482
+03:33:56 list 2026 kicking 200 0
+03:33:56 list 2026 punting 200 13
+03:33:56 list 2026 returns 200 0
+03:33:56 list 2026 kickoffs 200 15
+03:33:56 list 2026 field-goals 200 0
+03:33:56 list 2026 punt-returns 200 0
+03:33:56 list 2026 kickoff-returns 200 0
+03:33:56 list 2026 missed-field-goal-returns 200 0
+03:33:56 list 2026 special-teams 200 0
+03:33:56 list 2026 offensive-line 200 0
+03:33:56 list 2026 fumbles 200 0
+03:33:56 list 2025 passing 200 36
+03:33:56 list 2025 rushing 200 96
+03:33:56 list 2025 receiving 200 129
+03:33:56 list 2025 defence 200 462
+03:33:56 list 2025 kicking 200 0
+03:33:56 list 2025 punting 200 21
+03:33:56 list 2025 returns 200 0
+03:33:56 list 2025 kickoffs 200 16
+03:33:56 list 2025 field-goals 200 0
+03:33:56 list 2025 punt-returns 200 0
+03:33:56 list 2025 kickoff-returns 200 0
+03:33:56 list 2025 missed-field-goal-returns 200 0
+03:33:56 list 2025 special-teams 200 0
+03:33:56 list 2025 offensive-line 200 0
+03:33:56 list 2025 fumbles 200 0
+03:33:56 2026 players 566
+03:33:57 progress 100 / 566
+03:33:57 progress 200 / 566
+03:33:57 progress 300 / 566
+03:33:58 progress 400 / 566
+03:33:58 progress 500 / 566
+03:33:58 finished
+03:53:58 list 2026 passing 200 32
+03:53:58 list 2026 rushing 200 87
+03:53:58 list 2026 receiving 200 137
+03:53:58 list 2026 defence 200 482
+03:53:59 list 2026 kicking 200 0
+03:53:59 list 2026 punting 200 13
+03:53:59 list 2026 returns 200 0
+03:53:59 list 2026 kickoffs 200 15
+03:53:59 list 2026 field-goals 200 0
+03:53:59 list 2026 punt-returns 200 0
+03:53:59 list 2026 kickoff-returns 200 0
+03:53:59 list 2026 missed-field-goal-returns 200 0
+03:53:59 list 2026 special-teams 200 0
+03:53:59 list 2026 offensive-line 200 0
+03:53:59 list 2026 fumbles 200 0
+03:53:59 list 2025 passing 200 36
+03:53:59 list 2025 rushing 200 96
+03:53:59 list 2025 receiving 200 129
+03:53:59 list 2025 defence 200 462
+03:53:59 list 2025 kicking 200 0
+03:53:59 list 2025 punting 200 21
+03:53:59 list 2025 returns 200 0
+03:53:59 list 2025 kickoffs 200 16
+03:53:59 list 2025 field-goals 200 0
+03:53:59 list 2025 punt-returns 200 0
+03:53:59 list 2025 kickoff-returns 200 0
+03:53:59 list 2025 missed-field-goal-returns 200 0
+03:53:59 list 2025 special-teams 200 0
+03:53:59 list 2025 offensive-line 200 0
+03:53:59 list 2025 fumbles 200 0
+03:53:59 2026 players 566
+03:53:59 progress 100 / 566
+03:53:59 progress 200 / 566
+03:54:00 progress 300 / 566
+03:54:00 progress 400 / 566
+03:54:00 progress 500 / 566
+03:54:00 finished
+04:04:00 list 2026 passing 200 32
+04:04:00 list 2026 rushing 200 87
+04:04:00 list 2026 receiving 200 137
+04:04:00 list 2026 defence 200 482
+04:04:00 list 2026 kicking 200 0
+04:04:00 list 2026 punting 200 13
+04:04:00 list 2026 returns 200 0
+04:04:00 list 2026 kickoffs 200 15
+04:04:00 list 2026 field-goals 200 0
+04:04:00 list 2026 punt-returns 200 0
+04:04:00 list 2026 kickoff-returns 200 0
+04:04:00 list 2026 missed-field-goal-returns 200 0
+04:04:00 list 2026 special-teams 200 0
+04:04:00 list 2026 offensive-line 200 0
+04:04:00 list 2026 fumbles 200 0
+04:04:00 list 2025 passing 200 36
+04:04:00 list 2025 rushing 200 96
+04:04:00 list 2025 receiving 200 129
+04:04:00 list 2025 defence 200 462
+04:04:00 list 2025 kicking 200 0
+04:04:00 list 2025 punting 200 21
+04:04:00 list 2025 returns 200 0
+04:04:00 list 2025 kickoffs 200 16
+04:04:00 list 2025 field-goals 200 0
+04:04:00 list 2025 punt-returns 200 0
+04:04:01 list 2025 kickoff-returns 200 0
+04:04:01 list 2025 missed-field-goal-returns 200 0
+04:04:01 list 2025 special-teams 200 0
+04:04:01 list 2025 offensive-line 200 0
+04:04:01 list 2025 fumbles 200 0
+04:04:01 2026 players 566
+04:04:01 progress 100 / 566
+04:04:01 progress 200 / 566
+04:04:02 progress 300 / 566
+04:04:02 progress 400 / 566
+04:04:02 progress 500 / 566
+04:04:03 finished
+04:24:04 list 2026 passing 200 32
+04:24:04 list 2026 rushing 200 87
+04:24:04 list 2026 receiving 200 137
+04:24:04 list 2026 defence 200 482
+04:24:04 list 2026 kicking 200 0
+04:24:04 list 2026 punting 200 13
+04:24:04 list 2026 returns 200 0
+04:24:04 list 2026 kickoffs 200 15
+04:24:04 list 2026 field-goals 200 0
+04:24:04 list 2026 punt-returns 200 0
+04:24:04 list 2026 kickoff-returns 200 0
+04:24:04 list 2026 missed-field-goal-returns 200 0
+04:24:04 list 2026 special-teams 200 0
+04:24:04 list 2026 offensive-line 200 0
+04:24:04 list 2026 fumbles 200 0
+04:24:04 list 2025 passing 200 36
+04:24:04 list 2025 rushing 200 96
+04:24:04 list 2025 receiving 200 129
+04:24:04 list 2025 defence 200 462
+04:24:04 list 2025 kicking 200 0
+04:24:04 list 2025 punting 200 21
+04:24:04 list 2025 returns 200 0
+04:24:04 list 2025 kickoffs 200 16
+04:24:04 list 2025 field-goals 200 0
+04:24:04 list 2025 punt-returns 200 0
+04:24:04 list 2025 kickoff-returns 200 0
+04:24:04 list 2025 missed-field-goal-returns 200 0
+04:24:04 list 2025 special-teams 200 0
+04:24:04 list 2025 offensive-line 200 0
+04:24:04 list 2025 fumbles 200 0
+04:24:04 2026 players 566
+04:24:04 progress 100 / 566
+04:24:05 progress 200 / 566
+04:24:05 progress 300 / 566
+04:24:05 progress 400 / 566
+04:24:05 progress 500 / 566
+04:24:06 finished
+04:34:06 list 2026 passing 200 32
+04:34:06 list 2026 rushing 200 87
+04:34:06 list 2026 receiving 200 137
+04:34:06 list 2026 defence 200 482
+04:34:06 list 2026 kicking 200 0
+04:34:06 list 2026 punting 200 13
+04:34:06 list 2026 returns 200 0
+04:34:06 list 2026 kickoffs 200 15
+04:34:06 list 2026 field-goals 200 0
+04:34:06 list 2026 punt-returns 200 0
+04:34:06 list 2026 kickoff-returns 200 0
+04:34:06 list 2026 missed-field-goal-returns 200 0
+04:34:06 list 2026 special-teams 200 0
+04:34:06 list 2026 offensive-line 200 0
+04:34:06 list 2026 fumbles 200 0
+04:34:06 list 2025 passing 200 36
+04:34:06 list 2025 rushing 200 96
+04:34:06 list 2025 receiving 200 129
+04:34:06 list 2025 defence 200 462
+04:34:06 list 2025 kicking 200 0
+04:34:06 list 2025 punting 200 21
+04:34:06 list 2025 returns 200 0
+04:34:06 list 2025 kickoffs 200 16
+04:34:06 list 2025 field-goals 200 0
+04:34:06 list 2025 punt-returns 200 0
+04:34:06 list 2025 kickoff-returns 200 0
+04:34:06 list 2025 missed-field-goal-returns 200 0
+04:34:06 list 2025 special-teams 200 0
+04:34:06 list 2025 offensive-line 200 0
+04:34:06 list 2025 fumbles 200 0
+04:34:06 2026 players 566
+04:34:07 progress 100 / 566
+04:34:07 progress 200 / 566
+04:34:07 progress 300 / 566
+04:34:08 progress 400 / 566
+04:34:08 progress 500 / 566
+04:34:08 finished
+04:54:09 list 2026 passing 200 32
+04:54:09 list 2026 rushing 200 87
+04:54:09 list 2026 receiving 200 137
+04:54:09 list 2026 defence 200 482
+04:54:09 list 2026 kicking 200 0
+04:54:09 list 2026 punting 200 13
+04:54:09 list 2026 returns 200 0
+04:54:09 list 2026 kickoffs 200 15
+04:54:09 list 2026 field-goals 200 0
+04:54:09 list 2026 punt-returns 200 0
+04:54:09 list 2026 kickoff-returns 200 0
+04:54:09 list 2026 missed-field-goal-returns 200 0
+04:54:09 list 2026 special-teams 200 0
+04:54:09 list 2026 offensive-line 200 0
+04:54:09 list 2026 fumbles 200 0
+04:54:09 list 2025 passing 200 36
+04:54:09 list 2025 rushing 200 96
+04:54:09 list 2025 receiving 200 129
+04:54:09 list 2025 defence 200 462
+04:54:09 list 2025 kicking 200 0
+04:54:09 list 2025 punting 200 21
+04:54:09 list 2025 returns 200 0
+04:54:09 list 2025 kickoffs 200 16
+04:54:09 list 2025 field-goals 200 0
+04:54:09 list 2025 punt-returns 200 0
+04:54:09 list 2025 kickoff-returns 200 0
+04:54:09 list 2025 missed-field-goal-returns 200 0
+04:54:09 list 2025 special-teams 200 0
+04:54:09 list 2025 offensive-line 200 0
+04:54:09 list 2025 fumbles 200 0
+04:54:09 2026 players 566
+04:54:10 progress 100 / 566
+04:54:10 progress 200 / 566
+04:54:10 progress 300 / 566
+04:54:11 progress 400 / 566
+04:54:11 progress 500 / 566
+04:54:11 finished
+05:04:11 list 2026 passing 200 32
+05:04:11 list 2026 rushing 200 87
+05:04:11 list 2026 receiving 200 137
+05:04:11 list 2026 defence 200 482
+05:04:11 list 2026 kicking 200 0
+05:04:11 list 2026 punting 200 13
+05:04:11 list 2026 returns 200 0
+05:04:11 list 2026 kickoffs 200 15
+05:04:11 list 2026 field-goals 200 0
+05:04:11 list 2026 punt-returns 200 0
+05:04:11 list 2026 kickoff-returns 200 0
+05:04:11 list 2026 missed-field-goal-returns 200 0
+05:04:11 list 2026 special-teams 200 0
+05:04:11 list 2026 offensive-line 200 0
+05:04:11 list 2026 fumbles 200 0
+05:04:11 list 2025 passing 200 36
+05:04:11 list 2025 rushing 200 96
+05:04:11 list 2025 receiving 200 129
+05:04:11 list 2025 defence 200 462
+05:04:11 list 2025 kicking 200 0
+05:04:11 list 2025 punting 200 21
+05:04:11 list 2025 returns 200 0
+05:04:11 list 2025 kickoffs 200 16
+05:04:11 list 2025 field-goals 200 0
+05:04:11 list 2025 punt-returns 200 0
+05:04:11 list 2025 kickoff-returns 200 0
+05:04:11 list 2025 missed-field-goal-returns 200 0
+05:04:11 list 2025 special-teams 200 0
+05:04:11 list 2025 offensive-line 200 0
+05:04:11 list 2025 fumbles 200 0
+05:04:11 2026 players 566
+05:04:11 progress 100 / 566
+05:04:12 progress 200 / 566
+05:04:12 progress 300 / 566
+05:04:12 progress 400 / 566
+05:04:12 progress 500 / 566
+05:04:13 finished
+05:24:37 list 2026 passing 200 32
+05:24:37 list 2026 rushing 200 87
+05:24:37 list 2026 receiving 200 137
+05:24:37 list 2026 defence 200 482
+05:24:37 list 2026 kicking 200 0
+05:24:37 list 2026 punting 200 13
+05:24:37 list 2026 returns 200 0
+05:24:37 list 2026 kickoffs 200 15
+05:24:37 list 2026 field-goals 200 0
+05:24:37 list 2026 punt-returns 200 0
+05:24:37 list 2026 kickoff-returns 200 0
+05:24:37 list 2026 missed-field-goal-returns 200 0
+05:24:37 list 2026 special-teams 200 0
+05:24:37 list 2026 offensive-line 200 0
+05:24:37 list 2026 fumbles 200 0
+05:24:37 list 2025 passing 200 36
+05:24:37 list 2025 rushing 200 96
+05:24:37 list 2025 receiving 200 129
+05:24:37 list 2025 defence 200 462
+05:24:37 list 2025 kicking 200 0
+05:24:37 list 2025 punting 200 21
+05:24:37 list 2025 returns 200 0
+05:24:37 list 2025 kickoffs 200 16
+05:24:37 list 2025 field-goals 200 0
+05:24:37 list 2025 punt-returns 200 0
+05:24:37 list 2025 kickoff-returns 200 0
+05:24:37 list 2025 missed-field-goal-returns 200 0
+05:24:37 list 2025 special-teams 200 0
+05:24:37 list 2025 offensive-line 200 0
+05:24:37 list 2025 fumbles 200 0
+05:24:37 2026 players 566
+05:24:37 progress 100 / 566
+05:24:38 progress 200 / 566
+05:24:38 progress 300 / 566
+05:24:38 progress 400 / 566
+05:24:39 progress 500 / 566
+05:24:39 finished
+05:34:39 list 2026 passing 200 32
+05:34:39 list 2026 rushing 200 87
+05:34:39 list 2026 receiving 200 137
+05:34:39 list 2026 defence 200 482
+05:34:39 list 2026 kicking 200 0
+05:34:39 list 2026 punting 200 13
+05:34:39 list 2026 returns 200 0
+05:34:39 list 2026 kickoffs 200 15
+05:34:39 list 2026 field-goals 200 0
+05:34:39 list 2026 punt-returns 200 0
+05:34:39 list 2026 kickoff-returns 200 0
+05:34:39 list 2026 missed-field-goal-returns 200 0
+05:34:39 list 2026 special-teams 200 0
+05:34:39 list 2026 offensive-line 200 0
+05:34:39 list 2026 fumbles 200 0
+05:34:39 list 2025 passing 200 36
+05:34:39 list 2025 rushing 200 96
+05:34:39 list 2025 receiving 200 129
+05:34:39 list 2025 defence 200 462
+05:34:39 list 2025 kicking 200 0
+05:34:39 list 2025 punting 200 21
+05:34:39 list 2025 returns 200 0
+05:34:39 list 2025 kickoffs 200 16
+05:34:39 list 2025 field-goals 200 0
+05:34:39 list 2025 punt-returns 200 0
+05:34:39 list 2025 kickoff-returns 200 0
+05:34:39 list 2025 missed-field-goal-returns 200 0
+05:34:39 list 2025 special-teams 200 0
+05:34:39 list 2025 offensive-line 200 0
+05:34:39 list 2025 fumbles 200 0
+05:34:39 2026 players 566
+05:34:39 progress 100 / 566
+05:34:40 progress 200 / 566
+05:34:40 progress 300 / 566
+05:34:40 progress 400 / 566
+05:34:41 progress 500 / 566
+05:34:41 finished
+05:54:41 list 2026 passing 200 32
+05:54:41 list 2026 rushing 200 87
+05:54:41 list 2026 receiving 200 137
+05:54:41 list 2026 defence 200 482
+05:54:41 list 2026 kicking 200 0
+05:54:41 list 2026 punting 200 13
+05:54:41 list 2026 returns 200 0
+05:54:41 list 2026 kickoffs 200 15
+05:54:41 list 2026 field-goals 200 0
+05:54:41 list 2026 punt-returns 200 0
+05:54:41 list 2026 kickoff-returns 200 0
+05:54:41 list 2026 missed-field-goal-returns 200 0
+05:54:41 list 2026 special-teams 200 0
+05:54:41 list 2026 offensive-line 200 0
+05:54:41 list 2026 fumbles 200 0
+05:54:41 list 2025 passing 200 36
+05:54:41 list 2025 rushing 200 96
+05:54:41 list 2025 receiving 200 129
+05:54:41 list 2025 defence 200 462
+05:54:41 list 2025 kicking 200 0
+05:54:41 list 2025 punting 200 21
+05:54:41 list 2025 returns 200 0
+05:54:41 list 2025 kickoffs 200 16
+05:54:41 list 2025 field-goals 200 0
+05:54:41 list 2025 punt-returns 200 0
+05:54:41 list 2025 kickoff-returns 200 0
+05:54:41 list 2025 missed-field-goal-returns 200 0
+05:54:41 list 2025 special-teams 200 0
+05:54:41 list 2025 offensive-line 200 0
+05:54:41 list 2025 fumbles 200 0
+05:54:41 2026 players 566
+05:54:42 progress 100 / 566
+05:54:42 progress 200 / 566
+05:54:42 progress 300 / 566
+05:54:43 progress 400 / 566
+05:54:43 progress 500 / 566
+05:54:43 finished
+06:04:43 list 2026 passing 200 32
+06:04:43 list 2026 rushing 200 87
+06:04:43 list 2026 receiving 200 137
+06:04:43 list 2026 defence 200 482
+06:04:43 list 2026 kicking 200 0
+06:04:43 list 2026 punting 200 13
+06:04:43 list 2026 returns 200 0
+06:04:43 list 2026 kickoffs 200 15
+06:04:43 list 2026 field-goals 200 0
+06:04:43 list 2026 punt-returns 200 0
+06:04:43 list 2026 kickoff-returns 200 0
+06:04:43 list 2026 missed-field-goal-returns 200 0
+06:04:43 list 2026 special-teams 200 0
+06:04:43 list 2026 offensive-line 200 0
+06:04:43 list 2026 fumbles 200 0
+06:04:43 list 2025 passing 200 36
+06:04:43 list 2025 rushing 200 96
+06:04:43 list 2025 receiving 200 129
+06:04:43 list 2025 defence 200 462
+06:04:43 list 2025 kicking 200 0
+06:04:43 list 2025 punting 200 21
+06:04:43 list 2025 returns 200 0
+06:04:43 list 2025 kickoffs 200 16
+06:04:43 list 2025 field-goals 200 0
+06:04:43 list 2025 punt-returns 200 0
+06:04:43 list 2025 kickoff-returns 200 0
+06:04:43 list 2025 missed-field-goal-returns 200 0
+06:04:43 list 2025 special-teams 200 0
+06:04:43 list 2025 offensive-line 200 0
+06:04:43 list 2025 fumbles 200 0
+06:04:43 2026 players 566
+06:04:43 progress 100 / 566
+06:04:44 progress 200 / 566
+06:04:44 progress 300 / 566
+06:04:44 progress 400 / 566
+06:04:45 progress 500 / 566
+06:04:45 finished
+06:12:27 list 2026 passing 200 32
+06:12:27 list 2026 rushing 200 87
+06:12:27 list 2026 receiving 200 137
+06:12:27 list 2026 defence 200 482
+06:12:27 list 2026 kicking 200 0
+06:12:27 list 2026 punting 200 13
+06:12:27 list 2026 returns 200 0
+06:12:27 list 2026 kickoffs 200 15
+06:12:27 list 2026 field-goals 200 0
+06:12:27 list 2026 punt-returns 200 0
+06:12:27 list 2026 kickoff-returns 200 0
+06:12:27 list 2026 missed-field-goal-returns 200 0
+06:12:27 list 2026 special-teams 200 0
+06:12:27 list 2026 offensive-line 200 0
+06:12:27 list 2026 fumbles 200 0
+06:12:27 list 2025 passing 200 36
+06:12:27 list 2025 rushing 200 96
+06:12:27 list 2025 receiving 200 129
+06:12:27 list 2025 defence 200 462
+06:12:27 list 2025 kicking 200 0
+06:12:27 list 2025 punting 200 21
+06:12:27 list 2025 returns 200 0
+06:12:27 list 2025 kickoffs 200 16
+06:12:27 list 2025 field-goals 200 0
+06:12:27 list 2025 punt-returns 200 0
+06:12:27 list 2025 kickoff-returns 200 0
+06:12:27 list 2025 missed-field-goal-returns 200 0
+06:12:28 list 2025 special-teams 200 0
+06:12:28 list 2025 offensive-line 200 0
+06:12:28 list 2025 fumbles 200 0
+06:12:28 2026 players 566
+06:12:28 progress 100 / 566
+06:12:28 progress 200 / 566
+06:12:29 progress 300 / 566
+06:12:29 progress 400 / 566
+06:12:29 progress 500 / 566
+06:12:29 finished
+06:24:46 list 2026 passing 200 32
+06:24:46 list 2026 rushing 200 87
+06:24:46 list 2026 receiving 200 137
+06:24:46 list 2026 defence 200 482
+06:24:46 list 2026 kicking 200 0
+06:24:46 list 2026 punting 200 13
+06:24:46 list 2026 returns 200 0
+06:24:46 list 2026 kickoffs 200 15
+06:24:46 list 2026 field-goals 200 0
+06:24:46 list 2026 punt-returns 200 0
+06:24:46 list 2026 kickoff-returns 200 0
+06:24:46 list 2026 missed-field-goal-returns 200 0
+06:24:46 list 2026 special-teams 200 0
+06:24:46 list 2026 offensive-line 200 0
+06:24:46 list 2026 fumbles 200 0
+06:24:46 list 2025 passing 200 36
+06:24:46 list 2025 rushing 200 96
+06:24:46 list 2025 receiving 200 129
+06:24:46 list 2025 defence 200 462
+06:24:46 list 2025 kicking 200 0
+06:24:46 list 2025 punting 200 21
+06:24:46 list 2025 returns 200 0
+06:24:46 list 2025 kickoffs 200 16
+06:24:46 list 2025 field-goals 200 0
+06:24:46 list 2025 punt-returns 200 0
+06:24:46 list 2025 kickoff-returns 200 0
+06:24:46 list 2025 missed-field-goal-returns 200 0
+06:24:46 list 2025 special-teams 200 0
+06:24:46 list 2025 offensive-line 200 0
+06:24:46 list 2025 fumbles 200 0
+06:24:46 2026 players 566
+06:24:46 progress 100 / 566
+06:24:47 progress 200 / 566
+06:24:47 progress 300 / 566
+06:24:48 progress 400 / 566
+06:24:48 progress 500 / 566
+06:24:48 finished
+06:34:48 list 2026 passing 200 32
+06:34:48 list 2026 rushing 200 87
+06:34:48 list 2026 receiving 200 137
+06:34:48 list 2026 defence 200 482
+06:34:48 list 2026 kicking 200 0
+06:34:48 list 2026 punting 200 13
+06:34:48 list 2026 returns 200 0
+06:34:48 list 2026 kickoffs 200 15
+06:34:48 list 2026 field-goals 200 0
+06:34:48 list 2026 punt-returns 200 0
+06:34:48 list 2026 kickoff-returns 200 0
+06:34:48 list 2026 missed-field-goal-returns 200 0
+06:34:48 list 2026 special-teams 200 0
+06:34:48 list 2026 offensive-line 200 0
+06:34:48 list 2026 fumbles 200 0
+06:34:48 list 2025 passing 200 36
+06:34:48 list 2025 rushing 200 96
+06:34:48 list 2025 receiving 200 129
+06:34:48 list 2025 defence 200 462
+06:34:48 list 2025 kicking 200 0
+06:34:48 list 2025 punting 200 21
+06:34:48 list 2025 returns 200 0
+06:34:48 list 2025 kickoffs 200 16
+06:34:48 list 2025 field-goals 200 0
+06:34:48 list 2025 punt-returns 200 0
+06:34:48 list 2025 kickoff-returns 200 0
+06:34:48 list 2025 missed-field-goal-returns 200 0
+06:34:48 list 2025 special-teams 200 0
+06:34:48 list 2025 offensive-line 200 0
+06:34:48 list 2025 fumbles 200 0
+06:34:48 2026 players 566
+06:34:48 progress 100 / 566
+06:34:49 progress 200 / 566
+06:34:49 progress 300 / 566
+06:34:49 progress 400 / 566
+06:34:50 progress 500 / 566
+06:34:50 finished
+06:54:50 list 2026 passing 200 32
+06:54:50 list 2026 rushing 200 87
+06:54:50 list 2026 receiving 200 137
+06:54:50 list 2026 defence 200 482
+06:54:50 list 2026 kicking 200 0
+06:54:50 list 2026 punting 200 13
+06:54:50 list 2026 returns 200 0
+06:54:50 list 2026 kickoffs 200 15
+06:54:50 list 2026 field-goals 200 0
+06:54:50 list 2026 punt-returns 200 0
+06:54:50 list 2026 kickoff-returns 200 0
+06:54:50 list 2026 missed-field-goal-returns 200 0
+06:54:50 list 2026 special-teams 200 0
+06:54:50 list 2026 offensive-line 200 0
+06:54:50 list 2026 fumbles 200 0
+06:54:50 list 2025 passing 200 36
+06:54:50 list 2025 rushing 200 96
+06:54:50 list 2025 receiving 200 129
+06:54:50 list 2025 defence 200 462
+06:54:50 list 2025 kicking 200 0
+06:54:50 list 2025 punting 200 21
+06:54:50 list 2025 returns 200 0
+06:54:50 list 2025 kickoffs 200 16
+06:54:50 list 2025 field-goals 200 0
+06:54:50 list 2025 punt-returns 200 0
+06:54:50 list 2025 kickoff-returns 200 0
+06:54:50 list 2025 missed-field-goal-returns 200 0
+06:54:50 list 2025 special-teams 200 0
+06:54:50 list 2025 offensive-line 200 0
+06:54:50 list 2025 fumbles 200 0
+06:54:50 2026 players 566
+06:54:51 progress 100 / 566
+06:54:51 progress 200 / 566
+06:54:51 progress 300 / 566
+06:54:52 progress 400 / 566
+06:54:52 progress 500 / 566
+06:54:52 finished
+07:04:52 list 2026 passing 200 32
+07:04:52 list 2026 rushing 200 87
+07:04:52 list 2026 receiving 200 137
+07:04:52 list 2026 defence 200 482
+07:04:52 list 2026 kicking 200 0
+07:04:52 list 2026 punting 200 13
+07:04:53 list 2026 returns 200 0
+07:04:53 list 2026 kickoffs 200 15
+07:04:53 list 2026 field-goals 200 0
+07:04:53 list 2026 punt-returns 200 0
+07:04:53 list 2026 kickoff-returns 200 0
+07:04:53 list 2026 missed-field-goal-returns 200 0
+07:04:53 list 2026 special-teams 200 0
+07:04:53 list 2026 offensive-line 200 0
+07:04:53 list 2026 fumbles 200 0
+07:04:53 list 2025 passing 200 36
+07:04:53 list 2025 rushing 200 96
+07:04:53 list 2025 receiving 200 129
+07:04:53 list 2025 defence 200 462
+07:04:53 list 2025 kicking 200 0
+07:04:53 list 2025 punting 200 21
+07:04:53 list 2025 returns 200 0
+07:04:53 list 2025 kickoffs 200 16
+07:04:53 list 2025 field-goals 200 0
+07:04:53 list 2025 punt-returns 200 0
+07:04:53 list 2025 kickoff-returns 200 0
+07:04:53 list 2025 missed-field-goal-returns 200 0
+07:04:53 list 2025 special-teams 200 0
+07:04:53 list 2025 offensive-line 200 0
+07:04:53 list 2025 fumbles 200 0
+07:04:53 2026 players 566
+07:04:53 progress 100 / 566
+07:04:54 progress 200 / 566
+07:04:54 progress 300 / 566
+07:04:54 progress 400 / 566
+07:04:55 progress 500 / 566
+07:04:55 finished
+07:24:55 list 2026 passing 200 32
+07:24:55 list 2026 rushing 200 87
+07:24:55 list 2026 receiving 200 137
+07:24:55 list 2026 defence 200 482
+07:24:55 list 2026 kicking 200 0
+07:24:55 list 2026 punting 200 13
+07:24:55 list 2026 returns 200 0
+07:24:55 list 2026 kickoffs 200 15
+07:24:55 list 2026 field-goals 200 0
+07:24:55 list 2026 punt-returns 200 0
+07:24:55 list 2026 kickoff-returns 200 0
+07:24:55 list 2026 missed-field-goal-returns 200 0
+07:24:55 list 2026 special-teams 200 0
+07:24:55 list 2026 offensive-line 200 0
+07:24:55 list 2026 fumbles 200 0
+07:24:55 list 2025 passing 200 36
+07:24:55 list 2025 rushing 200 96
+07:24:55 list 2025 receiving 200 129
+07:24:55 list 2025 defence 200 462
+07:24:55 list 2025 kicking 200 0
+07:24:55 list 2025 punting 200 21
+07:24:55 list 2025 returns 200 0
+07:24:55 list 2025 kickoffs 200 16
+07:24:55 list 2025 field-goals 200 0
+07:24:55 list 2025 punt-returns 200 0
+07:24:55 list 2025 kickoff-returns 200 0
+07:24:55 list 2025 missed-field-goal-returns 200 0
+07:24:55 list 2025 special-teams 200 0
+07:24:55 list 2025 offensive-line 200 0
+07:24:55 list 2025 fumbles 200 0
+07:24:55 2026 players 566
+07:24:56 progress 100 / 566
+07:24:56 progress 200 / 566
+07:24:57 progress 300 / 566
+07:24:57 progress 400 / 566
+07:24:57 progress 500 / 566
+07:24:57 finished
+07:34:57 list 2026 passing 200 32
+07:34:57 list 2026 rushing 200 87
+07:34:57 list 2026 receiving 200 137
+07:34:57 list 2026 defence 200 482
+07:34:57 list 2026 kicking 200 0
+07:34:57 list 2026 punting 200 13
+07:34:57 list 2026 returns 200 0
+07:34:57 list 2026 kickoffs 200 15
+07:34:57 list 2026 field-goals 200 0
+07:34:57 list 2026 punt-returns 200 0
+07:34:57 list 2026 kickoff-returns 200 0
+07:34:57 list 2026 missed-field-goal-returns 200 0
+07:34:57 list 2026 special-teams 200 0
+07:34:57 list 2026 offensive-line 200 0
+07:34:57 list 2026 fumbles 200 0
+07:34:57 list 2025 passing 200 36
+07:34:57 list 2025 rushing 200 96
+07:34:57 list 2025 receiving 200 129
+07:34:57 list 2025 defence 200 462
+07:34:57 list 2025 kicking 200 0
+07:34:57 list 2025 punting 200 21
+07:34:57 list 2025 returns 200 0
+07:34:57 list 2025 kickoffs 200 16
+07:34:57 list 2025 field-goals 200 0
+07:34:57 list 2025 punt-returns 200 0
+07:34:57 list 2025 kickoff-returns 200 0
+07:34:57 list 2025 missed-field-goal-returns 200 0
+07:34:57 list 2025 special-teams 200 0
+07:34:57 list 2025 offensive-line 200 0
+07:34:57 list 2025 fumbles 200 0
+07:34:57 2026 players 566
+07:34:58 progress 100 / 566
+07:34:58 progress 200 / 566
+07:34:58 progress 300 / 566
+07:34:59 progress 400 / 566
+07:34:59 progress 500 / 566
+07:34:59 finished
+07:55:00 list 2026 passing 200 32
+07:55:00 list 2026 rushing 200 87
+07:55:00 list 2026 receiving 200 137
+07:55:00 list 2026 defence 200 482
+07:55:00 list 2026 kicking 200 0
+07:55:00 list 2026 punting 200 13
+07:55:00 list 2026 returns 200 0
+07:55:00 list 2026 kickoffs 200 15
+07:55:00 list 2026 field-goals 200 0
+07:55:00 list 2026 punt-returns 200 0
+07:55:00 list 2026 kickoff-returns 200 0
+07:55:00 list 2026 missed-field-goal-returns 200 0
+07:55:00 list 2026 special-teams 200 0
+07:55:00 list 2026 offensive-line 200 0
+07:55:00 list 2026 fumbles 200 0
+07:55:00 list 2025 passing 200 36
+07:55:00 list 2025 rushing 200 96
+07:55:00 list 2025 receiving 200 129
+07:55:00 list 2025 defence 200 462
+07:55:00 list 2025 kicking 200 0
+07:55:00 list 2025 punting 200 21
+07:55:00 list 2025 returns 200 0
+07:55:00 list 2025 kickoffs 200 16
+07:55:00 list 2025 field-goals 200 0
+07:55:00 list 2025 punt-returns 200 0
+07:55:00 list 2025 kickoff-returns 200 0
+07:55:00 list 2025 missed-field-goal-returns 200 0
+07:55:00 list 2025 special-teams 200 0
+07:55:00 list 2025 offensive-line 200 0
+07:55:00 list 2025 fumbles 200 0
+07:55:00 2026 players 566
+07:55:01 progress 100 / 566
+07:55:01 progress 200 / 566
+07:55:01 progress 300 / 566
+07:55:02 progress 400 / 566
+07:55:02 progress 500 / 566
+07:55:02 finished
+08:05:02 list 2026 passing 200 32
+08:05:02 list 2026 rushing 200 87
+08:05:02 list 2026 receiving 200 137
+08:05:02 list 2026 defence 200 482
+08:05:02 list 2026 kicking 200 0
+08:05:02 list 2026 punting 200 13
+08:05:02 list 2026 returns 200 0
+08:05:02 list 2026 kickoffs 200 15
+08:05:02 list 2026 field-goals 200 0
+08:05:02 list 2026 punt-returns 200 0
+08:05:02 list 2026 kickoff-returns 200 0
+08:05:02 list 2026 missed-field-goal-returns 200 0
+08:05:02 list 2026 special-teams 200 0
+08:05:02 list 2026 offensive-line 200 0
+08:05:02 list 2026 fumbles 200 0
+08:05:02 list 2025 passing 200 36
+08:05:02 list 2025 rushing 200 96
+08:05:02 list 2025 receiving 200 129
+08:05:02 list 2025 defence 200 462
+08:05:02 list 2025 kicking 200 0
+08:05:02 list 2025 punting 200 21
+08:05:02 list 2025 returns 200 0
+08:05:02 list 2025 kickoffs 200 16
+08:05:02 list 2025 field-goals 200 0
+08:05:02 list 2025 punt-returns 200 0
+08:05:02 list 2025 kickoff-returns 200 0
+08:05:02 list 2025 missed-field-goal-returns 200 0
+08:05:02 list 2025 special-teams 200 0
+08:05:02 list 2025 offensive-line 200 0
+08:05:02 list 2025 fumbles 200 0
+08:05:02 2026 players 566
+08:05:03 progress 100 / 566
+08:05:03 progress 200 / 566
+08:05:03 progress 300 / 566
+08:05:04 progress 400 / 566
+08:05:04 progress 500 / 566
+08:05:04 finished
+08:25:05 list 2026 passing 200 32
+08:25:05 list 2026 rushing 200 87
+08:25:05 list 2026 receiving 200 137
+08:25:05 list 2026 defence 200 482
+08:25:05 list 2026 kicking 200 0
+08:25:05 list 2026 punting 200 13
+08:25:05 list 2026 returns 200 0
+08:25:05 list 2026 kickoffs 200 15
+08:25:05 list 2026 field-goals 200 0
+08:25:05 list 2026 punt-returns 200 0
+08:25:05 list 2026 kickoff-returns 200 0
+08:25:05 list 2026 missed-field-goal-returns 200 0
+08:25:05 list 2026 special-teams 200 0
+08:25:05 list 2026 offensive-line 200 0
+08:25:05 list 2026 fumbles 200 0
+08:25:05 list 2025 passing 200 36
+08:25:05 list 2025 rushing 200 96
+08:25:05 list 2025 receiving 200 129
+08:25:05 list 2025 defence 200 462
+08:25:05 list 2025 kicking 200 0
+08:25:05 list 2025 punting 200 21
+08:25:05 list 2025 returns 200 0
+08:25:05 list 2025 kickoffs 200 16
+08:25:05 list 2025 field-goals 200 0
+08:25:05 list 2025 punt-returns 200 0
+08:25:05 list 2025 kickoff-returns 200 0
+08:25:05 list 2025 missed-field-goal-returns 200 0
+08:25:05 list 2025 special-teams 200 0
+08:25:05 list 2025 offensive-line 200 0
+08:25:05 list 2025 fumbles 200 0
+08:25:05 2026 players 566
+08:25:05 progress 100 / 566
+08:25:06 progress 200 / 566
+08:25:06 progress 300 / 566
+08:25:06 progress 400 / 566
+08:25:07 progress 500 / 566
+08:25:07 finished
+08:35:07 list 2026 passing 200 32
+08:35:07 list 2026 rushing 200 87
+08:35:07 list 2026 receiving 200 137
+08:35:07 list 2026 defence 200 482
+08:35:07 list 2026 kicking 200 0
+08:35:07 list 2026 punting 200 13
+08:35:07 list 2026 returns 200 0
+08:35:07 list 2026 kickoffs 200 15
+08:35:07 list 2026 field-goals 200 0
+08:35:07 list 2026 punt-returns 200 0
+08:35:07 list 2026 kickoff-returns 200 0
+08:35:07 list 2026 missed-field-goal-returns 200 0
+08:35:07 list 2026 special-teams 200 0
+08:35:07 list 2026 offensive-line 200 0
+08:35:07 list 2026 fumbles 200 0
+08:35:07 list 2025 passing 200 36
+08:35:07 list 2025 rushing 200 96
+08:35:07 list 2025 receiving 200 129
+08:35:07 list 2025 defence 200 462
+08:35:07 list 2025 kicking 200 0
+08:35:07 list 2025 punting 200 21
+08:35:07 list 2025 returns 200 0
+08:35:07 list 2025 kickoffs 200 16
+08:35:07 list 2025 field-goals 200 0
+08:35:07 list 2025 punt-returns 200 0
+08:35:07 list 2025 kickoff-returns 200 0
+08:35:07 list 2025 missed-field-goal-returns 200 0
+08:35:07 list 2025 special-teams 200 0
+08:35:07 list 2025 offensive-line 200 0
+08:35:07 list 2025 fumbles 200 0
+08:35:07 2026 players 566
+08:35:07 progress 100 / 566
+08:35:08 progress 200 / 566
+08:35:08 progress 300 / 566
+08:35:08 progress 400 / 566
+08:35:09 progress 500 / 566
+08:35:09 finished
+08:55:09 list 2026 passing 200 32
+08:55:09 list 2026 rushing 200 87
+08:55:09 list 2026 receiving 200 137
+08:55:09 list 2026 defence 200 482
+08:55:09 list 2026 kicking 200 0
+08:55:09 list 2026 punting 200 13
+08:55:09 list 2026 returns 200 0
+08:55:09 list 2026 kickoffs 200 15
+08:55:09 list 2026 field-goals 200 0
+08:55:09 list 2026 punt-returns 200 0
+08:55:09 list 2026 kickoff-returns 200 0
+08:55:09 list 2026 missed-field-goal-returns 200 0
+08:55:09 list 2026 special-teams 200 0
+08:55:09 list 2026 offensive-line 200 0
+08:55:09 list 2026 fumbles 200 0
+08:55:09 list 2025 passing 200 36
+08:55:09 list 2025 rushing 200 96
+08:55:09 list 2025 receiving 200 129
+08:55:09 list 2025 defence 200 462
+08:55:09 list 2025 kicking 200 0
+08:55:09 list 2025 punting 200 21
+08:55:09 list 2025 returns 200 0
+08:55:09 list 2025 kickoffs 200 16
+08:55:09 list 2025 field-goals 200 0
+08:55:09 list 2025 punt-returns 200 0
+08:55:09 list 2025 kickoff-returns 200 0
+08:55:09 list 2025 missed-field-goal-returns 200 0
+08:55:09 list 2025 special-teams 200 0
+08:55:09 list 2025 offensive-line 200 0
+08:55:09 list 2025 fumbles 200 0
+08:55:09 2026 players 566
+08:55:10 progress 100 / 566
+08:55:10 progress 200 / 566
+08:55:11 progress 300 / 566
+08:55:11 progress 400 / 566
+08:55:11 progress 500 / 566
+08:55:12 finished
+09:05:11 list 2026 passing 200 32
+09:05:11 list 2026 rushing 200 87
+09:05:11 list 2026 receiving 200 137
+09:05:11 list 2026 defence 200 482
+09:05:11 list 2026 kicking 200 0
+09:05:11 list 2026 punting 200 13
+09:05:11 list 2026 returns 200 0
+09:05:11 list 2026 kickoffs 200 15
+09:05:11 list 2026 field-goals 200 0
+09:05:11 list 2026 punt-returns 200 0
+09:05:11 list 2026 kickoff-returns 200 0
+09:05:11 list 2026 missed-field-goal-returns 200 0
+09:05:11 list 2026 special-teams 200 0
+09:05:11 list 2026 offensive-line 200 0
+09:05:11 list 2026 fumbles 200 0
+09:05:11 list 2025 passing 200 36
+09:05:11 list 2025 rushing 200 96
+09:05:11 list 2025 receiving 200 129
+09:05:11 list 2025 defence 200 462
+09:05:11 list 2025 kicking 200 0
+09:05:11 list 2025 punting 200 21
+09:05:11 list 2025 returns 200 0
+09:05:11 list 2025 kickoffs 200 16
+09:05:11 list 2025 field-goals 200 0
+09:05:11 list 2025 punt-returns 200 0
+09:05:11 list 2025 kickoff-returns 200 0
+09:05:11 list 2025 missed-field-goal-returns 200 0
+09:05:11 list 2025 special-teams 200 0
+09:05:11 list 2025 offensive-line 200 0
+09:05:11 list 2025 fumbles 200 0
+09:05:11 2026 players 566
+09:05:12 progress 100 / 566
+09:05:12 progress 200 / 566
+09:05:12 progress 300 / 566
+09:05:13 progress 400 / 566
+09:05:13 progress 500 / 566
+09:05:13 finished
+09:12:22 list 2026 passing 200 32
+09:12:22 list 2026 rushing 200 87
+09:12:22 list 2026 receiving 200 137
+09:12:22 list 2026 defence 200 482
+09:12:22 list 2026 kicking 200 0
+09:12:22 list 2026 punting 200 13
+09:12:22 list 2026 returns 200 0
+09:12:22 list 2026 kickoffs 200 15
+09:12:22 list 2026 field-goals 200 0
+09:12:22 list 2026 punt-returns 200 0
+09:12:22 list 2026 kickoff-returns 200 0
+09:12:22 list 2026 missed-field-goal-returns 200 0
+09:12:22 list 2026 special-teams 200 0
+09:12:22 list 2026 offensive-line 200 0
+09:12:22 list 2026 fumbles 200 0
+09:12:22 list 2025 passing 200 36
+09:12:22 list 2025 rushing 200 96
+09:12:22 list 2025 receiving 200 129
+09:12:22 list 2025 defence 200 462
+09:12:22 list 2025 kicking 200 0
+09:12:22 list 2025 punting 200 21
+09:12:22 list 2025 returns 200 0
+09:12:22 list 2025 kickoffs 200 16
+09:12:22 list 2025 field-goals 200 0
+09:12:22 list 2025 punt-returns 200 0
+09:12:22 list 2025 kickoff-returns 200 0
+09:12:22 list 2025 missed-field-goal-returns 200 0
+09:12:22 list 2025 special-teams 200 0
+09:12:22 list 2025 offensive-line 200 0
+09:12:22 list 2025 fumbles 200 0
+09:12:22 2026 players 566
+09:12:22 progress 100 / 566
+09:12:23 progress 200 / 566
+09:12:23 progress 300 / 566
+09:12:23 progress 400 / 566
+09:12:23 progress 500 / 566
+09:12:24 finished
+09:25:15 list 2026 passing 200 32
+09:25:15 list 2026 rushing 200 87
+09:25:15 list 2026 receiving 200 137
+09:25:15 list 2026 defence 200 482
+09:25:15 list 2026 kicking 200 0
+09:25:15 list 2026 punting 200 13
+09:25:15 list 2026 returns 200 0
+09:25:15 list 2026 kickoffs 200 15
+09:25:15 list 2026 field-goals 200 0
+09:25:15 list 2026 punt-returns 200 0
+09:25:15 list 2026 kickoff-returns 200 0
+09:25:15 list 2026 missed-field-goal-returns 200 0
+09:25:15 list 2026 special-teams 200 0
+09:25:15 list 2026 offensive-line 200 0
+09:25:15 list 2026 fumbles 200 0
+09:25:15 list 2025 passing 200 36
+09:25:15 list 2025 rushing 200 96
+09:25:15 list 2025 receiving 200 129
+09:25:15 list 2025 defence 200 462
+09:25:15 list 2025 kicking 200 0
+09:25:15 list 2025 punting 200 21
+09:25:15 list 2025 returns 200 0
+09:25:15 list 2025 kickoffs 200 16
+09:25:15 list 2025 field-goals 200 0
+09:25:15 list 2025 punt-returns 200 0
+09:25:15 list 2025 kickoff-returns 200 0
+09:25:15 list 2025 missed-field-goal-returns 200 0
+09:25:15 list 2025 special-teams 200 0
+09:25:15 list 2025 offensive-line 200 0
+09:25:15 list 2025 fumbles 200 0
+09:25:15 2026 players 566
+09:25:15 progress 100 / 566
+09:25:15 progress 200 / 566
+09:25:16 progress 300 / 566
+09:25:16 progress 400 / 566
+09:25:16 progress 500 / 566
+09:25:16 finished
+09:35:16 list 2026 passing 200 32
+09:35:16 list 2026 rushing 200 87
+09:35:16 list 2026 receiving 200 137
+09:35:16 list 2026 defence 200 482
+09:35:16 list 2026 kicking 200 0
+09:35:16 list 2026 punting 200 13
+09:35:16 list 2026 returns 200 0
+09:35:16 list 2026 kickoffs 200 15
+09:35:16 list 2026 field-goals 200 0
+09:35:16 list 2026 punt-returns 200 0
+09:35:16 list 2026 kickoff-returns 200 0
+09:35:16 list 2026 missed-field-goal-returns 200 0
+09:35:16 list 2026 special-teams 200 0
+09:35:16 list 2026 offensive-line 200 0
+09:35:16 list 2026 fumbles 200 0
+09:35:16 list 2025 passing 200 36
+09:35:16 list 2025 rushing 200 96
+09:35:16 list 2025 receiving 200 129
+09:35:16 list 2025 defence 200 462
+09:35:16 list 2025 kicking 200 0
+09:35:16 list 2025 punting 200 21
+09:35:16 list 2025 returns 200 0
+09:35:16 list 2025 kickoffs 200 16
+09:35:16 list 2025 field-goals 200 0
+09:35:16 list 2025 punt-returns 200 0
+09:35:16 list 2025 kickoff-returns 200 0
+09:35:16 list 2025 missed-field-goal-returns 200 0
+09:35:16 list 2025 special-teams 200 0
+09:35:16 list 2025 offensive-line 200 0
+09:35:16 list 2025 fumbles 200 0
+09:35:16 2026 players 566
+09:35:17 progress 100 / 566
+09:35:17 progress 200 / 566
+09:35:18 progress 300 / 566
+09:35:18 progress 400 / 566
+09:35:18 progress 500 / 566
+09:35:18 finished
+09:55:19 list 2026 passing 200 32
+09:55:19 list 2026 rushing 200 87
+09:55:19 list 2026 receiving 200 137
+09:55:19 list 2026 defence 200 482
+09:55:19 list 2026 kicking 200 0
+09:55:19 list 2026 punting 200 13
+09:55:19 list 2026 returns 200 0
+09:55:19 list 2026 kickoffs 200 15
+09:55:19 list 2026 field-goals 200 0
+09:55:19 list 2026 punt-returns 200 0
+09:55:19 list 2026 kickoff-returns 200 0
+09:55:19 list 2026 missed-field-goal-returns 200 0
+09:55:19 list 2026 special-teams 200 0
+09:55:19 list 2026 offensive-line 200 0
+09:55:19 list 2026 fumbles 200 0
+09:55:19 list 2025 passing 200 36
+09:55:19 list 2025 rushing 200 96
+09:55:19 list 2025 receiving 200 129
+09:55:19 list 2025 defence 200 462
+09:55:19 list 2025 kicking 200 0
+09:55:19 list 2025 punting 200 21
+09:55:19 list 2025 returns 200 0
+09:55:19 list 2025 kickoffs 200 16
+09:55:19 list 2025 field-goals 200 0
+09:55:19 list 2025 punt-returns 200 0
+09:55:19 list 2025 kickoff-returns 200 0
+09:55:19 list 2025 missed-field-goal-returns 200 0
+09:55:19 list 2025 special-teams 200 0
+09:55:19 list 2025 offensive-line 200 0
+09:55:19 list 2025 fumbles 200 0
+09:55:19 2026 players 566
+09:55:20 progress 100 / 566
+09:55:20 progress 200 / 566
+09:55:20 progress 300 / 566
+09:55:21 progress 400 / 566
+09:55:21 progress 500 / 566
+09:55:21 finished
+10:05:21 list 2026 passing 200 32
+10:05:21 list 2026 rushing 200 87
+10:05:21 list 2026 receiving 200 137
+10:05:21 list 2026 defence 200 482
+10:05:21 list 2026 kicking 200 0
+10:05:21 list 2026 punting 200 13
+10:05:21 list 2026 returns 200 0
+10:05:21 list 2026 kickoffs 200 15
+10:05:21 list 2026 field-goals 200 0
+10:05:21 list 2026 punt-returns 200 0
+10:05:21 list 2026 kickoff-returns 200 0
+10:05:21 list 2026 missed-field-goal-returns 200 0
+10:05:21 list 2026 special-teams 200 0
+10:05:21 list 2026 offensive-line 200 0
+10:05:21 list 2026 fumbles 200 0
+10:05:21 list 2025 passing 200 36
+10:05:21 list 2025 rushing 200 96
+10:05:21 list 2025 receiving 200 129
+10:05:21 list 2025 defence 200 462
+10:05:21 list 2025 kicking 200 0
+10:05:21 list 2025 punting 200 21
+10:05:21 list 2025 returns 200 0
+10:05:21 list 2025 kickoffs 200 16
+10:05:21 list 2025 field-goals 200 0
+10:05:21 list 2025 punt-returns 200 0
+10:05:21 list 2025 kickoff-returns 200 0
+10:05:21 list 2025 missed-field-goal-returns 200 0
+10:05:21 list 2025 special-teams 200 0
+10:05:21 list 2025 offensive-line 200 0
+10:05:21 list 2025 fumbles 200 0
+10:05:21 2026 players 566
+10:05:22 progress 100 / 566
+10:05:22 progress 200 / 566
+10:05:22 progress 300 / 566
+10:05:23 progress 400 / 566
+10:05:23 progress 500 / 566
+10:05:23 finished
+10:25:35 list 2026 passing 200 32
+10:25:35 list 2026 rushing 200 87
+10:25:35 list 2026 receiving 200 137
+10:25:35 list 2026 defence 200 482
+10:25:35 list 2026 kicking 200 0
+10:25:35 list 2026 punting 200 13
+10:25:35 list 2026 returns 200 0
+10:25:35 list 2026 kickoffs 200 15
+10:25:35 list 2026 field-goals 200 0
+10:25:35 list 2026 punt-returns 200 0
+10:25:35 list 2026 kickoff-returns 200 0
+10:25:35 list 2026 missed-field-goal-returns 200 0
+10:25:35 list 2026 special-teams 200 0
+10:25:35 list 2026 offensive-line 200 0
+10:25:35 list 2026 fumbles 200 0
+10:25:35 list 2025 passing 200 36
+10:25:35 list 2025 rushing 200 96
+10:25:35 list 2025 receiving 200 129
+10:25:35 list 2025 defence 200 462
+10:25:35 list 2025 kicking 200 0
+10:25:35 list 2025 punting 200 21
+10:25:35 list 2025 returns 200 0
+10:25:35 list 2025 kickoffs 200 16
+10:25:35 list 2025 field-goals 200 0
+10:25:35 list 2025 punt-returns 200 0
+10:25:35 list 2025 kickoff-returns 200 0
+10:25:35 list 2025 missed-field-goal-returns 200 0
+10:25:35 list 2025 special-teams 200 0
+10:25:35 list 2025 offensive-line 200 0
+10:25:35 list 2025 fumbles 200 0
+10:25:35 2026 players 566
+10:25:35 progress 100 / 566
+10:25:36 progress 200 / 566
+10:25:36 progress 300 / 566
+10:25:36 progress 400 / 566
+10:25:37 progress 500 / 566
+10:25:37 finished
+10:35:37 list 2026 passing 200 32
+10:35:37 list 2026 rushing 200 87
+10:35:37 list 2026 receiving 200 137
+10:35:37 list 2026 defence 200 482
+10:35:37 list 2026 kicking 200 0
+10:35:37 list 2026 punting 200 13
+10:35:37 list 2026 returns 200 0
+10:35:37 list 2026 kickoffs 200 15
+10:35:37 list 2026 field-goals 200 0
+10:35:37 list 2026 punt-returns 200 0
+10:35:37 list 2026 kickoff-returns 200 0
+10:35:37 list 2026 missed-field-goal-returns 200 0
+10:35:37 list 2026 special-teams 200 0
+10:35:37 list 2026 offensive-line 200 0
+10:35:37 list 2026 fumbles 200 0
+10:35:37 list 2025 passing 200 36
+10:35:37 list 2025 rushing 200 96
+10:35:37 list 2025 receiving 200 129
+10:35:37 list 2025 defence 200 462
+10:35:37 list 2025 kicking 200 0
+10:35:37 list 2025 punting 200 21
+10:35:37 list 2025 returns 200 0
+10:35:37 list 2025 kickoffs 200 16
+10:35:37 list 2025 field-goals 200 0
+10:35:37 list 2025 punt-returns 200 0
+10:35:37 list 2025 kickoff-returns 200 0
+10:35:37 list 2025 missed-field-goal-returns 200 0
+10:35:37 list 2025 special-teams 200 0
+10:35:37 list 2025 offensive-line 200 0
+10:35:37 list 2025 fumbles 200 0
+10:35:37 2026 players 566
+10:35:37 progress 100 / 566
+10:35:38 progress 200 / 566
+10:35:38 progress 300 / 566
+10:35:38 progress 400 / 566
+10:35:38 progress 500 / 566
+10:35:38 finished
+10:55:39 list 2026 passing 200 32
+10:55:39 list 2026 rushing 200 87
+10:55:39 list 2026 receiving 200 137
+10:55:39 list 2026 defence 200 482
+10:55:39 list 2026 kicking 200 0
+10:55:39 list 2026 punting 200 13
+10:55:39 list 2026 returns 200 0
+10:55:39 list 2026 kickoffs 200 15
+10:55:39 list 2026 field-goals 200 0
+10:55:39 list 2026 punt-returns 200 0
+10:55:39 list 2026 kickoff-returns 200 0
+10:55:39 list 2026 missed-field-goal-returns 200 0
+10:55:39 list 2026 special-teams 200 0
+10:55:39 list 2026 offensive-line 200 0
+10:55:39 list 2026 fumbles 200 0
+10:55:39 list 2025 passing 200 36
+10:55:39 list 2025 rushing 200 96
+10:55:39 list 2025 receiving 200 129
+10:55:39 list 2025 defence 200 462
+10:55:39 list 2025 kicking 200 0
+10:55:39 list 2025 punting 200 21
+10:55:39 list 2025 returns 200 0
+10:55:39 list 2025 kickoffs 200 16
+10:55:39 list 2025 field-goals 200 0
+10:55:39 list 2025 punt-returns 200 0
+10:55:39 list 2025 kickoff-returns 200 0
+10:55:39 list 2025 missed-field-goal-returns 200 0
+10:55:39 list 2025 special-teams 200 0
+10:55:39 list 2025 offensive-line 200 0
+10:55:39 list 2025 fumbles 200 0
+10:55:39 2026 players 566
+10:55:40 progress 100 / 566
+10:55:40 progress 200 / 566
+10:55:40 progress 300 / 566
+10:55:41 progress 400 / 566
+10:55:41 progress 500 / 566
+10:55:41 finished
+11:05:41 list 2026 passing 200 32
+11:05:41 list 2026 rushing 200 87
+11:05:41 list 2026 receiving 200 137
+11:05:41 list 2026 defence 200 482
+11:05:41 list 2026 kicking 200 0
+11:05:41 list 2026 punting 200 13
+11:05:41 list 2026 returns 200 0
+11:05:41 list 2026 kickoffs 200 15
+11:05:41 list 2026 field-goals 200 0
+11:05:41 list 2026 punt-returns 200 0
+11:05:41 list 2026 kickoff-returns 200 0
+11:05:41 list 2026 missed-field-goal-returns 200 0
+11:05:41 list 2026 special-teams 200 0
+11:05:41 list 2026 offensive-line 200 0
+11:05:41 list 2026 fumbles 200 0
+11:05:41 list 2025 passing 200 36
+11:05:41 list 2025 rushing 200 96
+11:05:41 list 2025 receiving 200 129
+11:05:41 list 2025 defence 200 462
+11:05:41 list 2025 kicking 200 0
+11:05:41 list 2025 punting 200 21
+11:05:41 list 2025 returns 200 0
+11:05:41 list 2025 kickoffs 200 16
+11:05:41 list 2025 field-goals 200 0
+11:05:41 list 2025 punt-returns 200 0
+11:05:41 list 2025 kickoff-returns 200 0
+11:05:41 list 2025 missed-field-goal-returns 200 0
+11:05:41 list 2025 special-teams 200 0
+11:05:41 list 2025 offensive-line 200 0
+11:05:41 list 2025 fumbles 200 0
+11:05:41 2026 players 566
+11:05:42 progress 100 / 566
+11:05:42 progress 200 / 566
+11:05:42 progress 300 / 566
+11:05:43 progress 400 / 566
+11:05:43 progress 500 / 566
+11:05:43 finished
+11:25:45 list 2026 passing 200 32
+11:25:45 list 2026 rushing 200 87
+11:25:45 list 2026 receiving 200 137
+11:25:45 list 2026 defence 200 482
+11:25:45 list 2026 kicking 200 0
+11:25:45 list 2026 punting 200 13
+11:25:45 list 2026 returns 200 0
+11:25:45 list 2026 kickoffs 200 15
+11:25:45 list 2026 field-goals 200 0
+11:25:45 list 2026 punt-returns 200 0
+11:25:45 list 2026 kickoff-returns 200 0
+11:25:45 list 2026 missed-field-goal-returns 200 0
+11:25:45 list 2026 special-teams 200 0
+11:25:45 list 2026 offensive-line 200 0
+11:25:45 list 2026 fumbles 200 0
+11:25:45 list 2025 passing 200 36
+11:25:45 list 2025 rushing 200 96
+11:25:45 list 2025 receiving 200 129
+11:25:45 list 2025 defence 200 462
+11:25:45 list 2025 kicking 200 0
+11:25:45 list 2025 punting 200 21
+11:25:45 list 2025 returns 200 0
+11:25:45 list 2025 kickoffs 200 16
+11:25:45 list 2025 field-goals 200 0
+11:25:45 list 2025 punt-returns 200 0
+11:25:45 list 2025 kickoff-returns 200 0
+11:25:45 list 2025 missed-field-goal-returns 200 0
+11:25:45 list 2025 special-teams 200 0
+11:25:45 list 2025 offensive-line 200 0
+11:25:45 list 2025 fumbles 200 0
+11:25:45 2026 players 566
+11:25:46 progress 100 / 566
+11:25:46 progress 200 / 566
+11:25:46 progress 300 / 566
+11:25:47 progress 400 / 566
+11:25:47 progress 500 / 566
+11:25:47 finished
+11:35:47 list 2026 passing 200 32
+11:35:47 list 2026 rushing 200 87
+11:35:47 list 2026 receiving 200 137
+11:35:47 list 2026 defence 200 482
+11:35:47 list 2026 kicking 200 0
+11:35:47 list 2026 punting 200 13
+11:35:47 list 2026 returns 200 0
+11:35:47 list 2026 kickoffs 200 15
+11:35:47 list 2026 field-goals 200 0
+11:35:47 list 2026 punt-returns 200 0
+11:35:47 list 2026 kickoff-returns 200 0
+11:35:47 list 2026 missed-field-goal-returns 200 0
+11:35:47 list 2026 special-teams 200 0
+11:35:47 list 2026 offensive-line 200 0
+11:35:47 list 2026 fumbles 200 0
+11:35:47 list 2025 passing 200 36
+11:35:47 list 2025 rushing 200 96
+11:35:47 list 2025 receiving 200 129
+11:35:47 list 2025 defence 200 462
+11:35:47 list 2025 kicking 200 0
+11:35:47 list 2025 punting 200 21
+11:35:47 list 2025 returns 200 0
+11:35:47 list 2025 kickoffs 200 16
+11:35:47 list 2025 field-goals 200 0
+11:35:47 list 2025 punt-returns 200 0
+11:35:47 list 2025 kickoff-returns 200 0
+11:35:47 list 2025 missed-field-goal-returns 200 0
+11:35:47 list 2025 special-teams 200 0
+11:35:47 list 2025 offensive-line 200 0
+11:35:47 list 2025 fumbles 200 0
+11:35:47 2026 players 566
+11:35:48 progress 100 / 566
+11:35:48 progress 200 / 566
+11:35:48 progress 300 / 566
+11:35:49 progress 400 / 566
+11:35:49 progress 500 / 566
+11:35:49 finished
+11:55:50 list 2026 passing 200 32
+11:55:50 list 2026 rushing 200 87
+11:55:50 list 2026 receiving 200 137
+11:55:50 list 2026 defence 200 482
+11:55:50 list 2026 kicking 200 0
+11:55:50 list 2026 punting 200 13
+11:55:50 list 2026 returns 200 0
+11:55:50 list 2026 kickoffs 200 15
+11:55:50 list 2026 field-goals 200 0
+11:55:50 list 2026 punt-returns 200 0
+11:55:50 list 2026 kickoff-returns 200 0
+11:55:50 list 2026 missed-field-goal-returns 200 0
+11:55:50 list 2026 special-teams 200 0
+11:55:50 list 2026 offensive-line 200 0
+11:55:50 list 2026 fumbles 200 0
+11:55:50 list 2025 passing 200 36
+11:55:50 list 2025 rushing 200 96
+11:55:50 list 2025 receiving 200 129
+11:55:50 list 2025 defence 200 462
+11:55:50 list 2025 kicking 200 0
+11:55:50 list 2025 punting 200 21
+11:55:50 list 2025 returns 200 0
+11:55:50 list 2025 kickoffs 200 16
+11:55:50 list 2025 field-goals 200 0
+11:55:50 list 2025 punt-returns 200 0
+11:55:50 list 2025 kickoff-returns 200 0
+11:55:50 list 2025 missed-field-goal-returns 200 0
+11:55:50 list 2025 special-teams 200 0
+11:55:50 list 2025 offensive-line 200 0
+11:55:50 list 2025 fumbles 200 0
+11:55:50 2026 players 566
+11:55:51 progress 100 / 566
+11:55:51 progress 200 / 566
+11:55:52 progress 300 / 566
+11:55:52 progress 400 / 566
+11:55:52 progress 500 / 566
+11:55:52 finished
+12:05:52 list 2026 passing 200 32
+12:05:52 list 2026 rushing 200 87
+12:05:52 list 2026 receiving 200 137
+12:05:52 list 2026 defence 200 482
+12:05:52 list 2026 kicking 200 0
+12:05:52 list 2026 punting 200 13
+12:05:52 list 2026 returns 200 0
+12:05:52 list 2026 kickoffs 200 15
+12:05:52 list 2026 field-goals 200 0
+12:05:52 list 2026 punt-returns 200 0
+12:05:52 list 2026 kickoff-returns 200 0
+12:05:52 list 2026 missed-field-goal-returns 200 0
+12:05:52 list 2026 special-teams 200 0
+12:05:52 list 2026 offensive-line 200 0
+12:05:52 list 2026 fumbles 200 0
+12:05:52 list 2025 passing 200 36
+12:05:52 list 2025 rushing 200 96
+12:05:52 list 2025 receiving 200 129
+12:05:52 list 2025 defence 200 462
+12:05:52 list 2025 kicking 200 0
+12:05:52 list 2025 punting 200 21
+12:05:52 list 2025 returns 200 0
+12:05:52 list 2025 kickoffs 200 16
+12:05:52 list 2025 field-goals 200 0
+12:05:52 list 2025 punt-returns 200 0
+12:05:52 list 2025 kickoff-returns 200 0
+12:05:52 list 2025 missed-field-goal-returns 200 0
+12:05:52 list 2025 special-teams 200 0
+12:05:52 list 2025 offensive-line 200 0
+12:05:52 list 2025 fumbles 200 0
+12:05:52 2026 players 566
+12:05:53 progress 100 / 566
+12:05:53 progress 200 / 566
+12:05:54 progress 300 / 566
+12:05:54 progress 400 / 566
+12:05:54 progress 500 / 566
+12:05:55 finished
+12:12:26 list 2026 passing 200 32
+12:12:26 list 2026 rushing 200 87
+12:12:26 list 2026 receiving 200 137
+12:12:26 list 2026 defence 200 482
+12:12:26 list 2026 kicking 200 0
+12:12:26 list 2026 punting 200 13
+12:12:26 list 2026 returns 200 0
+12:12:26 list 2026 kickoffs 200 15
+12:12:26 list 2026 field-goals 200 0
+12:12:26 list 2026 punt-returns 200 0
+12:12:26 list 2026 kickoff-returns 200 0
+12:12:26 list 2026 missed-field-goal-returns 200 0
+12:12:26 list 2026 special-teams 200 0
+12:12:26 list 2026 offensive-line 200 0
+12:12:26 list 2026 fumbles 200 0
+12:12:26 list 2025 passing 200 36
+12:12:26 list 2025 rushing 200 96
+12:12:26 list 2025 receiving 200 129
+12:12:26 list 2025 defence 200 462
+12:12:26 list 2025 kicking 200 0
+12:12:26 list 2025 punting 200 21
+12:12:26 list 2025 returns 200 0
+12:12:26 list 2025 kickoffs 200 16
+12:12:26 list 2025 field-goals 200 0
+12:12:26 list 2025 punt-returns 200 0
+12:12:26 list 2025 kickoff-returns 200 0
+12:12:26 list 2025 missed-field-goal-returns 200 0
+12:12:26 list 2025 special-teams 200 0
+12:12:26 list 2025 offensive-line 200 0
+12:12:26 list 2025 fumbles 200 0
+12:12:26 2026 players 566
+12:12:26 progress 100 / 566
+12:12:27 progress 200 / 566
+12:12:27 progress 300 / 566
+12:12:27 progress 400 / 566
+12:12:27 progress 500 / 566
+12:12:27 finished
+12:25:58 list 2026 passing 200 32
+12:25:58 list 2026 rushing 200 87
+12:25:58 list 2026 receiving 200 137
+12:25:58 list 2026 defence 200 482
+12:25:58 list 2026 kicking 200 0
+12:25:58 list 2026 punting 200 13
+12:25:58 list 2026 returns 200 0
+12:25:58 list 2026 kickoffs 200 15
+12:25:58 list 2026 field-goals 200 0
+12:25:58 list 2026 punt-returns 200 0
+12:25:58 list 2026 kickoff-returns 200 0
+12:25:58 list 2026 missed-field-goal-returns 200 0
+12:25:58 list 2026 special-teams 200 0
+12:25:58 list 2026 offensive-line 200 0
+12:25:58 list 2026 fumbles 200 0
+12:25:58 list 2025 passing 200 36
+12:25:58 list 2025 rushing 200 96
+12:25:58 list 2025 receiving 200 129
+12:25:58 list 2025 defence 200 462
+12:25:58 list 2025 kicking 200 0
+12:25:58 list 2025 punting 200 21
+12:25:58 list 2025 returns 200 0
+12:25:58 list 2025 kickoffs 200 16
+12:25:58 list 2025 field-goals 200 0
+12:25:58 list 2025 punt-returns 200 0
+12:25:58 list 2025 kickoff-returns 200 0
+12:25:58 list 2025 missed-field-goal-returns 200 0
+12:25:58 list 2025 special-teams 200 0
+12:25:58 list 2025 offensive-line 200 0
+12:25:58 list 2025 fumbles 200 0
+12:25:58 2026 players 566
+12:25:58 progress 100 / 566
+12:25:58 progress 200 / 566
+12:25:59 progress 300 / 566
+12:25:59 progress 400 / 566
+12:25:59 progress 500 / 566
+12:25:59 finished
+12:36:00 list 2026 passing 200 32
+12:36:00 list 2026 rushing 200 87
+12:36:00 list 2026 receiving 200 137
+12:36:00 list 2026 defence 200 482
+12:36:00 list 2026 kicking 200 0
+12:36:00 list 2026 punting 200 13
+12:36:00 list 2026 returns 200 0
+12:36:00 list 2026 kickoffs 200 15
+12:36:00 list 2026 field-goals 200 0
+12:36:00 list 2026 punt-returns 200 0
+12:36:00 list 2026 kickoff-returns 200 0
+12:36:00 list 2026 missed-field-goal-returns 200 0
+12:36:00 list 2026 special-teams 200 0
+12:36:00 list 2026 offensive-line 200 0
+12:36:00 list 2026 fumbles 200 0
+12:36:00 list 2025 passing 200 36
+12:36:00 list 2025 rushing 200 96
+12:36:00 list 2025 receiving 200 129
+12:36:00 list 2025 defence 200 462
+12:36:00 list 2025 kicking 200 0
+12:36:00 list 2025 punting 200 21
+12:36:00 list 2025 returns 200 0
+12:36:00 list 2025 kickoffs 200 16
+12:36:00 list 2025 field-goals 200 0
+12:36:00 list 2025 punt-returns 200 0
+12:36:00 list 2025 kickoff-returns 200 0
+12:36:00 list 2025 missed-field-goal-returns 200 0
+12:36:00 list 2025 special-teams 200 0
+12:36:00 list 2025 offensive-line 200 0
+12:36:00 list 2025 fumbles 200 0
+12:36:00 2026 players 566
+12:36:00 progress 100 / 566
+12:36:01 progress 200 / 566
+12:36:01 progress 300 / 566
+12:36:01 progress 400 / 566
+12:36:02 progress 500 / 566
+12:36:02 finished
+12:56:04 list 2026 passing 200 32
+12:56:04 list 2026 rushing 200 87
+12:56:04 list 2026 receiving 200 137
+12:56:04 list 2026 defence 200 482
+12:56:04 list 2026 kicking 200 0
+12:56:04 list 2026 punting 200 13
+12:56:04 list 2026 returns 200 0
+12:56:04 list 2026 kickoffs 200 15
+12:56:04 list 2026 field-goals 200 0
+12:56:04 list 2026 punt-returns 200 0
+12:56:04 list 2026 kickoff-returns 200 0
+12:56:04 list 2026 missed-field-goal-returns 200 0
+12:56:04 list 2026 special-teams 200 0
+12:56:04 list 2026 offensive-line 200 0
+12:56:04 list 2026 fumbles 200 0
+12:56:04 list 2025 passing 200 36
+12:56:04 list 2025 rushing 200 96
+12:56:04 list 2025 receiving 200 129
+12:56:04 list 2025 defence 200 462
+12:56:04 list 2025 kicking 200 0
+12:56:04 list 2025 punting 200 21
+12:56:04 list 2025 returns 200 0
+12:56:04 list 2025 kickoffs 200 16
+12:56:04 list 2025 field-goals 200 0
+12:56:04 list 2025 punt-returns 200 0
+12:56:04 list 2025 kickoff-returns 200 0
+12:56:04 list 2025 missed-field-goal-returns 200 0
+12:56:04 list 2025 special-teams 200 0
+12:56:04 list 2025 offensive-line 200 0
+12:56:04 list 2025 fumbles 200 0
+12:56:04 2026 players 566
+12:56:05 progress 100 / 566
+12:56:05 progress 200 / 566
+12:56:05 progress 300 / 566
+12:56:06 progress 400 / 566
+12:56:06 progress 500 / 566
+12:56:06 finished
+13:06:07 list 2026 passing 200 32
+13:06:07 list 2026 rushing 200 87
+13:06:07 list 2026 receiving 200 137
+13:06:07 list 2026 defence 200 482
+13:06:07 list 2026 kicking 200 0
+13:06:07 list 2026 punting 200 13
+13:06:07 list 2026 returns 200 0
+13:06:07 list 2026 kickoffs 200 15
+13:06:07 list 2026 field-goals 200 0
+13:06:07 list 2026 punt-returns 200 0
+13:06:07 list 2026 kickoff-returns 200 0
+13:06:07 list 2026 missed-field-goal-returns 200 0
+13:06:07 list 2026 special-teams 200 0
+13:06:07 list 2026 offensive-line 200 0
+13:06:07 list 2026 fumbles 200 0
+13:06:07 list 2025 passing 200 36
+13:06:07 list 2025 rushing 200 96
+13:06:07 list 2025 receiving 200 129
+13:06:07 list 2025 defence 200 462
+13:06:07 list 2025 kicking 200 0
+13:06:07 list 2025 punting 200 21
+13:06:07 list 2025 returns 200 0
+13:06:07 list 2025 kickoffs 200 16
+13:06:07 list 2025 field-goals 200 0
+13:06:07 list 2025 punt-returns 200 0
+13:06:07 list 2025 kickoff-returns 200 0
+13:06:07 list 2025 missed-field-goal-returns 200 0
+13:06:07 list 2025 special-teams 200 0
+13:06:07 list 2025 offensive-line 200 0
+13:06:07 list 2025 fumbles 200 0
+13:06:07 2026 players 566
+13:06:07 progress 100 / 566
+13:06:08 progress 200 / 566
+13:06:08 progress 300 / 566
+13:06:08 progress 400 / 566
+13:06:09 progress 500 / 566
+13:06:09 finished
+15:14:17 list 2026 passing 200 32
+15:14:20 list 2026 rushing 200 87
+15:14:21 list 2026 receiving 200 137
+15:14:21 list 2026 defence 200 482
+15:14:22 list 2026 kicking 200 0
+15:14:23 list 2026 punting 200 13
+15:14:24 list 2026 returns 200 0
+15:14:24 list 2026 kickoffs 200 15
+15:14:24 list 2026 field-goals 200 0
+15:14:24 list 2026 punt-returns 200 0
+15:14:25 list 2026 kickoff-returns 200 0
+15:14:26 list 2026 missed-field-goal-returns 200 0
+15:14:26 list 2026 special-teams 200 0
+15:14:26 list 2026 offensive-line 200 0
+15:14:27 list 2026 fumbles 200 0
+15:14:27 list 2025 passing 200 36
+15:14:29 list 2025 rushing 200 96
+15:14:29 list 2025 receiving 200 129
+15:14:30 list 2025 defence 200 462
+15:14:30 list 2025 kicking 200 0
+15:14:31 list 2025 punting 200 21
+15:14:32 list 2025 returns 200 0
+15:14:32 list 2025 kickoffs 200 16
+15:14:33 list 2025 field-goals 200 0
+15:14:34 list 2025 punt-returns 200 0
+15:14:37 list 2025 kickoff-returns 200 0
+15:14:39 list 2025 missed-field-goal-returns 200 0
+15:14:40 list 2025 special-teams 200 0
+15:14:40 list 2025 offensive-line 200 0
+15:14:40 list 2025 fumbles 200 0
+15:14:40 2026 players 566
+15:15:13 progress 100 / 566
+15:15:40 progress 200 / 566
+15:16:00 progress 300 / 566
+15:16:15 progress 400 / 566
+15:16:30 progress 500 / 566
+15:16:43 finished
+18:13:20 list 2026 passing 200 32
+18:13:21 list 2026 rushing 200 87
+18:13:22 list 2026 receiving 200 137
+18:13:22 list 2026 defence 200 482
+18:13:23 list 2026 kicking 200 0
+18:13:23 list 2026 punting 200 13
+18:13:25 list 2026 returns 200 0
+18:13:25 list 2026 kickoffs 200 15
+18:13:26 list 2026 field-goals 200 0
+18:13:26 list 2026 punt-returns 200 0
+18:13:26 list 2026 kickoff-returns 200 0
+18:13:26 list 2026 missed-field-goal-returns 200 0
+18:13:26 list 2026 special-teams 200 0
+18:13:27 list 2026 offensive-line 200 0
+18:13:28 list 2026 fumbles 200 0
+18:13:28 list 2025 passing 200 36
+18:13:29 list 2025 rushing 200 96
+18:13:30 list 2025 receiving 200 129
+18:13:30 list 2025 defence 200 462
+18:13:30 list 2025 kicking 200 0
+18:13:31 list 2025 punting 200 21
+18:13:31 list 2025 returns 200 0
+18:13:32 list 2025 kickoffs 200 16
+18:13:32 list 2025 field-goals 200 0
+18:13:35 list 2025 punt-returns 200 0
+18:13:36 list 2025 kickoff-returns 200 0
+18:13:36 list 2025 missed-field-goal-returns 200 0
+18:13:37 list 2025 special-teams 200 0
+18:13:37 list 2025 offensive-line 200 0
+18:13:37 list 2025 fumbles 200 0
+18:13:37 2026 players 566
+18:14:05 progress 100 / 566
+18:14:31 progress 200 / 566
+18:14:47 progress 300 / 566
+18:15:01 progress 400 / 566
+18:15:18 progress 500 / 566
+18:15:24 finished
+21:13:19 list 2026 passing 200 32
+21:13:21 list 2026 rushing 200 87
+21:13:23 list 2026 receiving 200 137
+21:13:23 list 2026 defence 200 482
+21:13:24 list 2026 kicking 200 0
+21:13:24 list 2026 punting 200 13
+21:13:25 list 2026 returns 200 0
+21:13:26 list 2026 kickoffs 200 15
+21:13:27 list 2026 field-goals 200 0
+21:13:28 list 2026 punt-returns 200 0
+21:13:28 list 2026 kickoff-returns 200 0
+21:13:29 list 2026 missed-field-goal-returns 200 0
+21:13:29 list 2026 special-teams 200 0
+21:13:30 list 2026 offensive-line 200 0
+21:13:30 list 2026 fumbles 200 0
+21:13:31 list 2025 passing 200 36
+21:13:31 list 2025 rushing 200 96
+21:13:31 list 2025 receiving 200 129
+21:13:31 list 2025 defence 200 462
+21:13:32 list 2025 kicking 200 0
+21:13:33 list 2025 punting 200 21
+21:13:33 list 2025 returns 200 0
+21:13:34 list 2025 kickoffs 200 16
+21:13:34 list 2025 field-goals 200 0
+21:13:34 list 2025 punt-returns 200 0
+21:13:35 list 2025 kickoff-returns 200 0
+21:13:35 list 2025 missed-field-goal-returns 200 0
+21:13:35 list 2025 special-teams 200 0
+21:13:35 list 2025 offensive-line 200 0
+21:13:35 list 2025 fumbles 200 0
+21:13:35 2026 players 566
+21:14:04 progress 100 / 566
+21:14:21 progress 200 / 566
+21:14:37 progress 300 / 566
+21:14:48 progress 400 / 566
+21:15:02 progress 500 / 566
+21:15:10 finished
+00:13:42 list 2026 passing 200 32
+00:13:44 list 2026 rushing 200 87
+00:13:47 list 2026 receiving 200 137
+00:13:48 list 2026 defence 200 482
+00:13:49 list 2026 kicking 200 0
+00:13:50 list 2026 punting 200 13
+00:13:51 list 2026 returns 200 0
+00:13:51 list 2026 kickoffs 200 15
+00:13:51 list 2026 field-goals 200 0
+00:13:52 list 2026 punt-returns 200 0
+00:13:52 list 2026 kickoff-returns 200 0
+00:13:52 list 2026 missed-field-goal-returns 200 0
+00:13:52 list 2026 special-teams 200 0
+00:13:53 list 2026 offensive-line 200 0
+00:13:54 list 2026 fumbles 200 0
+00:13:55 list 2025 passing 200 36
+00:13:56 list 2025 rushing 200 96
+00:13:56 list 2025 receiving 200 129
+00:13:57 list 2025 defence 200 462
+00:13:57 list 2025 kicking 200 0
+00:13:58 list 2025 punting 200 21
+00:13:58 list 2025 returns 200 0
+00:13:58 list 2025 kickoffs 200 16
+00:13:59 list 2025 field-goals 200 0
+00:13:59 list 2025 punt-returns 200 0
+00:14:00 list 2025 kickoff-returns 200 0
+00:14:00 list 2025 missed-field-goal-returns 200 0
+00:14:00 list 2025 special-teams 200 0
+00:14:01 list 2025 offensive-line 200 0
+00:14:02 list 2025 fumbles 200 0
+00:14:02 2026 players 566
+00:14:35 progress 100 / 566
+00:14:54 progress 200 / 566
+00:15:15 progress 300 / 566
+00:15:29 progress 400 / 566
+00:15:46 progress 500 / 566
+00:15:51 finished
+03:12:26 list 2026 passing 200 32
+03:12:31 list 2026 rushing 200 87
+03:12:32 list 2026 receiving 200 137
+03:12:33 list 2026 defence 200 482
+03:12:35 list 2026 kicking 200 0
+03:12:36 list 2026 punting 200 13
+03:12:37 list 2026 returns 200 0
+03:12:38 list 2026 kickoffs 200 15
+03:12:38 list 2026 field-goals 200 0
+03:12:39 list 2026 punt-returns 200 0
+03:12:39 list 2026 kickoff-returns 200 0
+03:12:39 list 2026 missed-field-goal-returns 200 0
+03:12:40 list 2026 special-teams 200 0
+03:12:40 list 2026 offensive-line 200 0
+03:12:40 list 2026 fumbles 200 0
+03:12:40 list 2025 passing 200 36
+03:12:40 list 2025 rushing 200 96
+03:12:40 list 2025 receiving 200 129
+03:12:40 list 2025 defence 200 462
+03:12:40 list 2025 kicking 200 0
+03:12:40 list 2025 punting 200 21
+03:12:40 list 2025 returns 200 0
+03:12:40 list 2025 kickoffs 200 16
+03:12:40 list 2025 field-goals 200 0
+03:12:40 list 2025 punt-returns 200 0
+03:12:40 list 2025 kickoff-returns 200 0
+03:12:40 list 2025 missed-field-goal-returns 200 0
+03:12:40 list 2025 special-teams 200 0
+03:12:40 list 2025 offensive-line 200 0
+03:12:40 list 2025 fumbles 200 0
+03:12:40 2026 players 566
+03:12:57 progress 100 / 566
+03:13:13 progress 200 / 566
+03:13:26 progress 300 / 566
+03:13:34 progress 400 / 566
+03:13:48 progress 500 / 566
+03:13:52 finished
+06:15:42 list 2026 passing 200 32
+06:15:46 list 2026 rushing 200 87
+06:15:46 list 2026 receiving 200 137
+06:15:47 list 2026 defence 200 482
+06:15:49 list 2026 kicking 200 0
+06:15:52 list 2026 punting 200 13
+06:15:53 list 2026 returns 200 0
+06:15:55 list 2026 kickoffs 200 15
+06:15:57 list 2026 field-goals 200 0
+06:15:58 list 2026 punt-returns 200 0
+06:15:59 list 2026 kickoff-returns 200 0
+06:16:00 list 2026 missed-field-goal-returns 200 0
+06:16:01 list 2026 special-teams 200 0
+06:16:01 list 2026 offensive-line 200 0
+06:16:02 list 2026 fumbles 200 0
+06:16:02 list 2025 passing 200 36
+06:16:02 list 2025 rushing 200 96
+06:16:02 list 2025 receiving 200 129
+06:16:02 list 2025 defence 200 462
+06:16:02 list 2025 kicking 200 0
+06:16:02 list 2025 punting 200 21
+06:16:02 list 2025 returns 200 0
+06:16:02 list 2025 kickoffs 200 16
+06:16:02 list 2025 field-goals 200 0
+06:16:02 list 2025 punt-returns 200 0
+06:16:02 list 2025 kickoff-returns 200 0
+06:16:02 list 2025 missed-field-goal-returns 200 0
+06:16:02 list 2025 special-teams 200 0
+06:16:02 list 2025 offensive-line 200 0
+06:16:02 list 2025 fumbles 200 0
+06:16:02 2026 players 566
+06:17:01 progress 100 / 566
+06:17:31 progress 200 / 566
+06:18:05 progress 300 / 566
+06:18:26 progress 400 / 566
+06:18:48 progress 500 / 566
+06:19:00 finished
+07:21:59 list 2026 passing 200 32
+07:21:59 list 2026 rushing 200 87
+07:21:59 list 2026 receiving 200 137
+07:21:59 list 2026 defence 200 482
+07:21:59 list 2026 kicking 200 0
+07:21:59 list 2026 punting 200 13
+07:21:59 list 2026 returns 200 0
+07:21:59 list 2026 kickoffs 200 15
+07:21:59 list 2026 field-goals 200 0
+07:21:59 list 2026 punt-returns 200 0
+07:21:59 list 2026 kickoff-returns 200 0
+07:21:59 list 2026 missed-field-goal-returns 200 0
+07:21:59 list 2026 special-teams 200 0
+07:21:59 list 2026 offensive-line 200 0
+07:21:59 list 2026 fumbles 200 0
+07:21:59 list 2025 passing 200 36
+07:21:59 list 2025 rushing 200 96
+07:21:59 list 2025 receiving 200 129
+07:21:59 list 2025 defence 200 462
+07:21:59 list 2025 kicking 200 0
+07:21:59 list 2025 punting 200 21
+07:21:59 list 2025 returns 200 0
+07:21:59 list 2025 kickoffs 200 16
+07:21:59 list 2025 field-goals 200 0
+07:21:59 list 2025 punt-returns 200 0
+07:21:59 list 2025 kickoff-returns 200 0
+07:21:59 list 2025 missed-field-goal-returns 200 0
+07:21:59 list 2025 special-teams 200 0
+07:21:59 list 2025 offensive-line 200 0
+07:21:59 list 2025 fumbles 200 0
+07:21:59 2026 players 566
+07:22:00 progress 100 / 566
+07:22:02 progress 200 / 566
+07:22:02 progress 300 / 566
+07:22:03 progress 400 / 566
+07:22:04 progress 500 / 566
+07:22:05 finished
+07:33:29 list 2026 passing 200 32
+07:33:29 list 2026 rushing 200 87
+07:33:29 list 2026 receiving 200 137
+07:33:29 list 2026 defence 200 482
+07:33:29 list 2026 kicking 200 0
+07:33:29 list 2026 punting 200 13
+07:33:29 list 2026 returns 200 0
+07:33:29 list 2026 kickoffs 200 15
+07:33:29 list 2026 field-goals 200 0
+07:33:29 list 2026 punt-returns 200 0
+07:33:29 list 2026 kickoff-returns 200 0
+07:33:29 list 2026 missed-field-goal-returns 200 0
+07:33:29 list 2026 special-teams 200 0
+07:33:29 list 2026 offensive-line 200 0
+07:33:30 list 2026 fumbles 200 0
+07:33:30 list 2025 passing 200 36
+07:33:30 list 2025 rushing 200 96
+07:33:30 list 2025 receiving 200 129
+07:33:30 list 2025 defence 200 462
+07:33:30 list 2025 kicking 200 0
+07:33:30 list 2025 punting 200 21
+07:33:30 list 2025 returns 200 0
+07:33:30 list 2025 kickoffs 200 16
+07:33:30 list 2025 field-goals 200 0
+07:33:30 list 2025 punt-returns 200 0
+07:33:30 list 2025 kickoff-returns 200 0
+07:33:30 list 2025 missed-field-goal-returns 200 0
+07:33:30 list 2025 special-teams 200 0
+07:33:30 list 2025 offensive-line 200 0
+07:33:30 list 2025 fumbles 200 0
+07:33:30 2026 players 566
+07:33:31 progress 100 / 566
+07:33:32 progress 200 / 566
+07:33:33 progress 300 / 566
+07:33:34 progress 400 / 566
+07:33:34 progress 500 / 566
+07:33:35 finished
+08:03:19 list 2026 passing 200 32
+08:03:19 list 2026 rushing 200 87
+08:03:19 list 2026 receiving 200 137
+08:03:19 list 2026 defence 200 482
+08:03:19 list 2026 kicking 200 0
+08:03:19 list 2026 punting 200 13
+08:03:19 list 2026 returns 200 0
+08:03:19 list 2026 kickoffs 200 15
+08:03:19 list 2026 field-goals 200 0
+08:03:19 list 2026 punt-returns 200 0
+08:03:19 list 2026 kickoff-returns 200 0
+08:03:19 list 2026 missed-field-goal-returns 200 0
+08:03:19 list 2026 special-teams 200 0
+08:03:19 list 2026 offensive-line 200 0
+08:03:19 list 2026 fumbles 200 0
+08:03:19 list 2025 passing 200 36
+08:03:19 list 2025 rushing 200 96
+08:03:19 list 2025 receiving 200 129
+08:03:19 list 2025 defence 200 462
+08:03:19 list 2025 kicking 200 0
+08:03:19 list 2025 punting 200 21
+08:03:19 list 2025 returns 200 0
+08:03:19 list 2025 kickoffs 200 16
+08:03:19 list 2025 field-goals 200 0
+08:03:19 list 2025 punt-returns 200 0
+08:03:19 list 2025 kickoff-returns 200 0
+08:03:19 list 2025 missed-field-goal-returns 200 0
+08:03:19 list 2025 special-teams 200 0
+08:03:19 list 2025 offensive-line 200 0
+08:03:19 list 2025 fumbles 200 0
+08:03:19 2026 players 566
+08:03:21 progress 100 / 566
+08:03:22 progress 200 / 566
+08:03:23 progress 300 / 566
+08:03:24 progress 400 / 566
+08:03:24 progress 500 / 566
+08:03:25 finished
+08:11:49 list 2026 passing 200 32
+08:11:49 list 2026 rushing 200 87
+08:11:49 list 2026 receiving 200 137
+08:11:49 list 2026 defence 200 482
+08:11:49 list 2026 kicking 200 0
+08:11:49 list 2026 punting 200 13
+08:11:49 list 2026 returns 200 0
+08:11:49 list 2026 kickoffs 200 15
+08:11:49 list 2026 field-goals 200 0
+08:11:49 list 2026 punt-returns 200 0
+08:11:49 list 2026 kickoff-returns 200 0
+08:11:49 list 2026 missed-field-goal-returns 200 0
+08:11:49 list 2026 special-teams 200 0
+08:11:49 list 2026 offensive-line 200 0
+08:11:49 list 2026 fumbles 200 0
+08:11:49 list 2025 passing 200 36
+08:11:49 list 2025 rushing 200 96
+08:11:49 list 2025 receiving 200 129
+08:11:49 list 2025 defence 200 462
+08:11:49 list 2025 kicking 200 0
+08:11:49 list 2025 punting 200 21
+08:11:49 list 2025 returns 200 0
+08:11:49 list 2025 kickoffs 200 16
+08:11:49 list 2025 field-goals 200 0
+08:11:49 list 2025 punt-returns 200 0
+08:11:49 list 2025 kickoff-returns 200 0
+08:11:49 list 2025 missed-field-goal-returns 200 0
+08:11:49 list 2025 special-teams 200 0
+08:11:49 list 2025 offensive-line 200 0
+08:11:49 list 2025 fumbles 200 0
+08:11:49 2026 players 566
+08:11:50 progress 100 / 566
+08:11:51 progress 200 / 566
+08:11:52 progress 300 / 566
+08:11:53 progress 400 / 566
+08:11:54 progress 500 / 566
+08:11:55 finished
+08:39:57 list 2026 passing 200 32
+08:39:57 list 2026 rushing 200 87
+08:39:57 list 2026 receiving 200 137
+08:39:57 list 2026 defence 200 482
+08:39:57 list 2026 kicking 200 0
+08:39:57 list 2026 punting 200 13
+08:39:57 list 2026 returns 200 0
+08:39:57 list 2026 kickoffs 200 15
+08:39:57 list 2026 field-goals 200 0
+08:39:57 list 2026 punt-returns 200 0
+08:39:57 list 2026 kickoff-returns 200 0
+08:39:57 list 2026 missed-field-goal-returns 200 0
+08:39:57 list 2026 special-teams 200 0
+08:39:57 list 2026 offensive-line 200 0
+08:39:57 list 2026 fumbles 200 0
+08:39:57 list 2025 passing 200 36
+08:39:57 list 2025 rushing 200 96
+08:39:57 list 2025 receiving 200 129
+08:39:57 list 2025 defence 200 462
+08:39:57 list 2025 kicking 200 0
+08:39:57 list 2025 punting 200 21
+08:39:57 list 2025 returns 200 0
+08:39:57 list 2025 kickoffs 200 16
+08:39:57 list 2025 field-goals 200 0
+08:39:57 list 2025 punt-returns 200 0
+08:39:57 list 2025 kickoff-returns 200 0
+08:39:57 list 2025 missed-field-goal-returns 200 0
+08:39:57 list 2025 special-teams 200 0
+08:39:57 list 2025 offensive-line 200 0
+08:39:57 list 2025 fumbles 200 0
+08:39:57 2026 players 566
+08:39:59 progress 100 / 566
+08:40:01 progress 200 / 566
+08:40:02 progress 300 / 566
+08:40:03 progress 400 / 566
+08:40:04 progress 500 / 566
+08:40:05 finished

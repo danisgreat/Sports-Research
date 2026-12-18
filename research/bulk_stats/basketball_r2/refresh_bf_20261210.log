@@ -1,0 +1,86 @@
+MONTH 1 11 200 14
+MONTH 2 11 200 17
+MONTH 3 11 200 9
+MONTH 1 12 200 15
+DAY 1 12 05 200 4 new 0
+DAY 1 12 06 200 6 new 0
+DAY 1 12 07 200 5 new 0
+MONTH 2 12 200 15
+DAY 2 12 05 200 11 new 0
+DAY 2 12 06 200 12 new 0
+DAY 2 12 07 200 1 new 0
+DAY 2 12 09 200 12 new 0
+MONTH 3 12 200 10
+DAY 3 12 05 200 2 new 0
+DAY 3 12 06 200 1 new 0
+EVENTS 69
+200 event basketball-champions-league-americas-26-27
+200 event fiba-womens-afrobasket-qualifiers-2027
+200 event fiba-afrocan-2027-qualifiers
+200 event fiba-womens-basketball-league-africa-qualifiers-2026
+200 event fiba-womens-asiacup-2027
+200 event fiba-europe-cup-26-27
+200 event basketball-champions-league-asia-east-2026
+200 event fiba-womens-eurobasket-2029-pre-qualifiers
+200 event world-finals-2026
+200 event fiba-womens-olympic-pre-qualifying-tournament-2026-guadalajara-mexico
+200 event north-america-qualifiers-2026
+200 event south-america-qualifiers-2026
+200 event fiba-asia-cup-2029-pre-qualifiers
+200 event africa-qualifiers-2026
+200 event fiba-womens-americup-2027
+200 event middle-east-qualifiers-2026
+200 event asia-qualifiers-2026
+200 event fiba-americup-2029-pre-qualifiers
+200 event fiba-americup-2029-central-american-pre-qualifiers
+200 event fiba-americup-2029-caribbean-pre-qualifiers
+200 event fiba-womens-eurobasket-2027
+200 event fiba-women-basketball-league-africa-2025-qualifiers
+200 event basketball-champions-league-americas-25-26
+200 event fiba-eurobasket-2029-pre-qualifiers
+200 event fiba-womens-eurobasket-2027-qualifiers
+200 event fiba-europe-cup-25-26
+200 event fiba-womens-basketball-world-cup-2026-qualifying-tournament-wuhan-china
+200 event fiba-womens-basketball-world-cup-2026-qualifying-tournament-san-juan-puerto-rico
+200 event fiba-womens-basketball-world-cup-2026-qualifying-tournament-villeurbanne-france
+200 event fiba-womens-basketball-world-cup-2026-qualifying-tournament-istanbul-turkiye
+200 event basketball-champions-league-asia-2025
+200 event fiba-basketball-world-cup-2027-americas-qualifiers
+200 event fiba-basketball-world-cup-2027-african-qualifiers
+200 event fiba-basketball-world-cup-2027-european-qualifiers
+200 event fiba-basketball-world-cup-2027-asian-qualifiers
+200 event fiba-afrobasket-2025
+200 event fiba-womens-afrobasket-2025
+200 event basketball-champions-league-asia-east-2025
+200 event fiba-basketball-world-cup-2027-americas-pre-qualifiers
+200 event basketball-champions-league-americas-24-25
+200 event fiba-womens-asiacup-2025
+200 event fiba-basketball-world-cup-2027
+200 event europe-qualifiers-2026
+200 event fiba-womens-basketball-world-cup-2026
+200 event fiba-europe-cup-24-25
+200 event fiba-womens-eurobasket-2025
+200 event fiba-eurobasket-2025
+200 event fiba-womens-afrobasket-2025-qualifiers
+200 event fiba-americup-2025
+200 event fiba-womens-eurobasket-2025-qualifiers
+200 event fiba-afrobasket-2025-qualifiers
+200 event fiba-basketball-world-cup-2027-european-pre-qualifiers
+200 event fiba-americup-2025-qualifiers
+200 event fiba-eurobasket-2025-qualifiers
+200 event fiba-asiacup-2025
+200 event fiba-womens-asiacup-2025-division-b
+200 event fiba-womens-americup-2025
+200 event womens-basketball-champions-league-africa-2024
+200 event fiba-womens-basketball-world-cup-2026-pre-qualifying-tournament-kigali-rwanda
+200 event fiba-womens-basketball-world-cup-2026-pre-qualifying-tournament-mexico-city-mexico
+200 event fiba-olympic-qualifying-tournament-2024-san-juan-puerto-rico
+200 event fiba-olympic-qualifying-tournament-2024-piraeus-greece
+200 event fiba-olympic-qualifying-tournament-2024-riga-latvia
+200 event fiba-olympic-qualifying-tournament-2024-valencia-spain
+200 event fiba-basketball-world-cup-2027-central-american-pre-qualifiers
+200 event womens-olympic-basketball-tournament-paris-2024
+200 event mens-olympic-basketball-tournament-paris-2024
+200 event fiba-asiacup-2025-qualifiers
+200 event womens-basketball-league-africa-qualifiers-2024
+DONE

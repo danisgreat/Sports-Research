@@ -1,0 +1,13 @@
+host,url,robots_http,status,agents_blocked,content_signal,claude_agent,chatgpt_browsing,script,checked_at
+abl.com.au,https://abl.com.au/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+en.wikipedia.org,https://en.wikipedia.org/wiki/2024_WBSC_Premier12,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-09T07:51:04+00:00
+npb.jp,https://npb.jp/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+premier12.wbsc.org,https://premier12.wbsc.org/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+stats.ncaa.org,https://stats.ncaa.org/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+statsapi.mlb.com,https://statsapi.mlb.com/api/v1.1/game/745000/feed/live,404,NO_RULES_FILE,,,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE,2026-12-09T07:51:04+00:00
+www.baseball-reference.com,https://www.baseball-reference.com/,200,BLOCKED_FOR_AI,GPTBot,,ALLOWED,ALLOWED,BLOCKED,2026-12-09T07:51:04+00:00
+www.cpbl.com.tw,https://www.cpbl.com.tw/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+www.fangraphs.com,https://www.fangraphs.com/,200,ALLOWED,,,ALLOWED,ALLOWED,ALLOWED,2026-12-09T07:51:04+00:00
+www.koreabaseball.com,https://www.koreabaseball.com/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+www.mykbostats.com,https://www.mykbostats.com/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00
+www.wbsc.org,https://www.wbsc.org/,ERROR:URLError,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN,2026-12-09T07:51:04+00:00

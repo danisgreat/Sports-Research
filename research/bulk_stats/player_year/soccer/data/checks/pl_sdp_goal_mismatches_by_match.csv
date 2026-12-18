@@ -1,0 +1,14 @@
+source,match_key,competition,season_label,date,calendar_year,home_team,away_team,home_score,away_score,player_goals_home,player_goals_away,own_goals_by_home_players,own_goals_by_away_players,home_from_players,away_from_players,score_known,events_available,equal_with_og,equal_goals_only
+pl_sdp,2444573,Premier League,2024-25,2024-11-09,2024,Crystal Palace,Fulham,0,2,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+pl_sdp,2444579,Premier League,2024-25,2024-11-09,2024,Wolverhampton Wanderers,Southampton,2,0,2.0,1.0,0.0,0.0,2.0,1.0,True,True,False,False
+pl_sdp,2444591,Premier League,2024-25,2024-11-29,2024,Brighton and Hove Albion,Southampton,1,1,1.0,2.0,0.0,0.0,1.0,2.0,True,True,False,False
+pl_sdp,2444600,Premier League,2024-25,2024-12-05,2024,Bournemouth,Tottenham Hotspur,1,0,2.0,0.0,0.0,0.0,2.0,0.0,True,True,False,False
+pl_sdp,2444642,Premier League,2024-25,2024-12-27,2024,Brighton and Hove Albion,Brentford,0,0,0.0,1.0,0.0,0.0,0.0,1.0,True,True,False,False
+pl_sdp,2444655,Premier League,2024-25,2024-12-30,2024,Ipswich Town,Chelsea,2,0,2.0,1.0,0.0,0.0,2.0,1.0,True,True,False,False
+pl_sdp,2444679,Premier League,2024-25,2025-01-15,2025,Newcastle United,Wolverhampton Wanderers,3,0,3.0,1.0,0.0,0.0,3.0,1.0,True,True,False,False
+pl_sdp,2444688,Premier League,2024-25,2025-01-19,2025,Nottingham Forest,Southampton,3,2,4.0,2.0,0.0,0.0,4.0,2.0,True,True,False,False
+pl_sdp,2444694,Premier League,2024-25,2025-01-26,2025,Fulham,Manchester United,0,1,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+pl_sdp,2444697,Premier League,2024-25,2025-01-25,2025,Southampton,Newcastle United,1,3,2.0,3.0,0.0,0.0,2.0,3.0,True,True,False,False
+pl_sdp,2444719,Premier League,2024-25,2025-02-15,2025,West Ham United,Brentford,0,1,0.0,2.0,0.0,0.0,0.0,2.0,True,True,False,False
+pl_sdp,2444727,Premier League,2024-25,2025-02-23,2025,Manchester City,Liverpool,0,2,0.0,3.0,0.0,0.0,0.0,3.0,True,True,False,False
+pl_sdp,2444765,Premier League,2024-25,2025-04-03,2025,Chelsea,Tottenham Hotspur,1,0,2.0,1.0,0.0,0.0,2.0,1.0,True,True,False,False

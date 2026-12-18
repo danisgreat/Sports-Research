@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-11-02: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-02
+# Original page SHA-256 dfe8d60d17308e246abf878f1f1bcbdbb1ee2cc7f54e668f1644b5ee3ae128be (183556 B), retrieved 2026-12-06T03:22:11+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909053	2026-11-02	RC Deportivo La Coruña (DEP, 3-5-3) 2 - 1 CA Osasuna (OSA, 3-2-6)	FINAL	https://www.foxsports.com/soccer/la-liga-deportivo-vs-osasuna-nov-02-2026-game-boxscore-909053

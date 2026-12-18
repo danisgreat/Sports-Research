@@ -1,0 +1,8 @@
+# Fox Sports serie-a scoreboard 2026-11-22: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-22
+# Original page SHA-256 d04c2f9d1f0543ba07d6bb45eedceb4672e8f3e719a6c3e803bdc1d7bae36559 (195814 B), retrieved 2026-12-06T03:25:56+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869495	2026-11-22	Atalanta BC (ATA, 4-3-5) 4 - 4 FC Internazionale Milano (INT, 9-2-1)	FINAL	https://www.foxsports.com/soccer/serie-a-atalanta-vs-inter-milan-nov-22-2026-game-boxscore-869495
+FOX:SOC:869496	2026-11-22	Bologna FC 1909 (BGN, 5-3-4) 1 - 1 Udinese Calcio (UDN, 1-3-8)	FINAL	https://www.foxsports.com/soccer/serie-a-bologna-vs-udinese-nov-22-2026-game-boxscore-869496
+FOX:SOC:869498	2026-11-22	Juventus FC (JUV, 6-3-3) 4 - 0 Venezia FC (VEN, 2-0-10)	FINAL	https://www.foxsports.com/soccer/serie-a-juventus-vs-venezia-fc-nov-22-2026-game-boxscore-869498
+FOX:SOC:869500	2026-11-22	AC Milan (MIL, 8-3-1) 5 - 1 Frosinone Calcio (FRO, 6-2-4)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-milan-vs-frosinone-nov-22-2026-game-boxscore-869500
+FOX:SOC:869504	2026-11-22	US Sassuolo Calcio (SAS, 2-2-8) 0 - 2 Genoa CFC (GEN, 5-1-6)	FINAL	https://www.foxsports.com/soccer/serie-a-sassuolo-vs-genoa-nov-22-2026-game-boxscore-869504

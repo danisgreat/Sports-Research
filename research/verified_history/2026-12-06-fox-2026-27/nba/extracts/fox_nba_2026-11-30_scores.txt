@@ -1,0 +1,9 @@
+# Fox Sports NBA scoreboard 2026-11-30: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-11-30
+# Original page SHA-256 e0aa020b6d937605f37f6ec4be46ee705b2b7dbe42af06a85a7840e01aff477f (228337 B), retrieved 2026-12-06T02:52:13+00:00
+FOX:NBA:106828	2026-11-30	Washington Wizards 103 @ Charlotte Hornets 115	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-charlotte-hornets-nov-30-2026-game-boxscore-106828
+FOX:NBA:106829	2026-11-30	Denver Nuggets 99 @ Detroit Pistons 112	FINAL	https://www.foxsports.com/nba/denver-nuggets-vs-detroit-pistons-nov-30-2026-game-boxscore-106829
+FOX:NBA:106830	2026-11-30	Los Angeles Lakers 105 @ Houston Rockets 110	FINAL	https://www.foxsports.com/nba/los-angeles-lakers-vs-houston-rockets-nov-30-2026-game-boxscore-106830
+FOX:NBA:106831	2026-11-30	Oklahoma City Thunder 109 @ Brooklyn Nets 101	FINAL	https://www.foxsports.com/nba/oklahoma-city-thunder-vs-brooklyn-nets-nov-30-2026-game-boxscore-106831
+FOX:NBA:106832	2026-11-30	Boston Celtics 125 @ Dallas Mavericks 101	FINAL	https://www.foxsports.com/nba/boston-celtics-vs-dallas-mavericks-nov-30-2026-game-boxscore-106832
+FOX:NBA:106833	2026-11-30	San Antonio Spurs 125 @ Milwaukee Bucks 132	FINAL	https://www.foxsports.com/nba/san-antonio-spurs-vs-milwaukee-bucks-nov-30-2026-game-boxscore-106833
+FOX:NBA:106834	2026-11-30	New Orleans Pelicans 113 @ Sacramento Kings 105	FINAL	https://www.foxsports.com/nba/new-orleans-pelicans-vs-sacramento-kings-nov-30-2026-game-boxscore-106834

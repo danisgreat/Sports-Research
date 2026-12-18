@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+statsbomb,204,0,0,0,204,date = match_date as published (local match date)

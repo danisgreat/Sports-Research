@@ -1,0 +1,434 @@
+competition_code,season,source,source_team,openfootball_team,shared_games,agreeing_games,how
+ENG-CH,2021-22,11v11,AFC Bournemouth,AFC Bournemouth,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Barnsley,Barnsley FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Birmingham City,Birmingham City FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Blackburn Rovers,Blackburn Rovers FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Blackpool,Blackpool FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Bristol City,Bristol City FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Cardiff City,Cardiff City FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Coventry City,Coventry City FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Derby County,Derby County FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Fulham,Fulham FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Huddersfield Town,Huddersfield Town AFC,49,49,verified_this_season
+ENG-CH,2021-22,11v11,Hull City,Hull City AFC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Luton Town,Luton Town FC,48,48,verified_this_season
+ENG-CH,2021-22,11v11,Middlesbrough,Middlesbrough FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Millwall,Millwall FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Nottingham Forest,Nottingham Forest FC,49,48,verified_this_season
+ENG-CH,2021-22,11v11,Peterborough United,Peterborough United FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Preston North End,Preston North End FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Queens Park Rangers,Queens Park Rangers FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Reading,Reading FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Sheffield United,Sheffield United FC,48,47,verified_this_season
+ENG-CH,2021-22,11v11,Stoke City,Stoke City FC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,Swansea City,Swansea City AFC,46,46,verified_this_season
+ENG-CH,2021-22,11v11,West Bromwich Albion,West Bromwich Albion FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Birmingham City,Birmingham City FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Blackburn Rovers,Blackburn Rovers FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Blackpool,Blackpool FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Bristol City,Bristol City FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Burnley,Burnley FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Cardiff City,Cardiff City FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Coventry City,Coventry City FC,49,48,verified_this_season
+ENG-CH,2022-23,11v11,Huddersfield Town,Huddersfield Town AFC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Hull City,Hull City AFC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Luton Town,Luton Town FC,49,48,verified_this_season
+ENG-CH,2022-23,11v11,Middlesbrough,Middlesbrough FC,48,48,verified_this_season
+ENG-CH,2022-23,11v11,Millwall,Millwall FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Norwich City,Norwich City FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Preston North End,Preston North End FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Queens Park Rangers,Queens Park Rangers FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Reading,Reading FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Rotherham United,Rotherham United FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Sheffield United,Sheffield United FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Stoke City,Stoke City FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Sunderland,Sunderland AFC,48,48,verified_this_season
+ENG-CH,2022-23,11v11,Swansea City,Swansea City AFC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Watford,Watford FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,West Bromwich Albion,West Bromwich Albion FC,46,46,verified_this_season
+ENG-CH,2022-23,11v11,Wigan Athletic,Wigan Athletic FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Birmingham City,Birmingham City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Blackburn Rovers,Blackburn Rovers FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Bristol City,Bristol City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Cardiff City,Cardiff City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Coventry City,Coventry City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Huddersfield Town,Huddersfield Town AFC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Hull City,Hull City AFC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Ipswich Town,Ipswich Town FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Leeds United,Leeds United FC,49,49,verified_this_season
+ENG-CH,2023-24,11v11,Leicester City,Leicester City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Middlesbrough,Middlesbrough FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Millwall,Millwall FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Norwich City,Norwich City FC,48,48,verified_this_season
+ENG-CH,2023-24,11v11,Plymouth Argyle,Plymouth Argyle FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Preston North End,Preston North End FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Queens Park Rangers,Queens Park Rangers FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Rotherham United,Rotherham United FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Sheffield Wednesday,Sheffield Wednesday FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Southampton,Southampton FC,49,49,verified_this_season
+ENG-CH,2023-24,11v11,Stoke City,Stoke City FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Sunderland,Sunderland AFC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Swansea City,Swansea City AFC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,Watford,Watford FC,46,46,verified_this_season
+ENG-CH,2023-24,11v11,West Bromwich Albion,West Bromwich Albion FC,48,48,verified_this_season
+ENG-CH,2024-25,11v11,Blackburn Rovers,Blackburn Rovers FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Bristol City,Bristol City FC,48,48,verified_this_season
+ENG-CH,2024-25,11v11,Burnley,Burnley FC,45,45,verified_this_season
+ENG-CH,2024-25,11v11,Cardiff City,Cardiff City FC,45,45,verified_this_season
+ENG-CH,2024-25,11v11,Coventry City,Coventry City FC,48,48,verified_this_season
+ENG-CH,2024-25,11v11,Derby County,Derby County FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Hull City,Hull City AFC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Leeds United,Leeds United FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Luton Town,Luton Town FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Middlesbrough,Middlesbrough FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Millwall,Millwall FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Norwich City,Norwich City FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Oxford United,Oxford United FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Plymouth Argyle,Plymouth Argyle FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Portsmouth,Portsmouth FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Preston North End,Preston North End FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Queens Park Rangers,Queens Park Rangers FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Sheffield United,Sheffield United FC,49,49,verified_this_season
+ENG-CH,2024-25,11v11,Sheffield Wednesday,Sheffield Wednesday FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Stoke City,Stoke City FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Sunderland,Sunderland AFC,49,49,verified_this_season
+ENG-CH,2024-25,11v11,Swansea City,Swansea City AFC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,Watford,Watford FC,46,46,verified_this_season
+ENG-CH,2024-25,11v11,West Bromwich Albion,West Bromwich Albion FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Birmingham City,Birmingham City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Blackburn Rovers,Blackburn Rovers FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Bristol City,Bristol City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Charlton Athletic,Charlton Athletic FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Coventry City,Coventry City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Derby County,Derby County FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Hull City,Hull City AFC,49,49,verified_this_season
+ENG-CH,2025-26,11v11,Ipswich Town,Ipswich Town FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Leicester City,Leicester City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Middlesbrough,Middlesbrough FC,49,48,verified_this_season
+ENG-CH,2025-26,11v11,Millwall,Millwall FC,48,48,verified_this_season
+ENG-CH,2025-26,11v11,Norwich City,Norwich City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Oxford United,Oxford United FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Portsmouth,Portsmouth FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Preston North End,Preston North End FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Queens Park Rangers,Queens Park Rangers FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Sheffield United,Sheffield United FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Sheffield Wednesday,Sheffield Wednesday FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Southampton,Southampton FC,48,47,verified_this_season
+ENG-CH,2025-26,11v11,Stoke City,Stoke City FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Swansea City,Swansea City AFC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Watford,Watford FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,West Bromwich Albion,West Bromwich Albion FC,46,46,verified_this_season
+ENG-CH,2025-26,11v11,Wrexham,Wrexham AFC,46,46,verified_this_season
+ENG-CH,2026-27,11v11,Birmingham City,Birmingham City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Blackburn Rovers,Blackburn Rovers FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Bolton Wanderers,Bolton Wanderers FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Bristol City,Bristol City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Burnley,Burnley FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Cardiff City,Cardiff City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Charlton Athletic,Charlton Athletic FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Derby County,Derby County FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Lincoln City,Lincoln City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Middlesbrough,Middlesbrough FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Millwall,Millwall FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Norwich City,Norwich City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Portsmouth,Portsmouth FC,7,7,verified_this_season
+ENG-CH,2026-27,11v11,Preston North End,Preston North End FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Queens Park Rangers,Queens Park Rangers FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Sheffield United,Sheffield United FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Southampton,Southampton FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Stoke City,Stoke City FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Swansea City,Swansea City AFC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Watford,Watford FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,West Bromwich Albion,West Bromwich Albion FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,West Ham United,West Ham United FC,8,8,verified_this_season
+ENG-CH,2026-27,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers FC,7,7,verified_this_season
+ENG-CH,2026-27,11v11,Wrexham,Wrexham AFC,8,8,verified_this_season
+ENG-PL,2021-22,11v11,Arsenal,Arsenal FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Aston Villa,Aston Villa FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Brentford,Brentford FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Brighton and Hove Albion,Brighton & Hove Albion FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Burnley,Burnley FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Chelsea,Chelsea FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Crystal Palace,Crystal Palace FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Everton,Everton FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Leeds United,Leeds United FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Leicester City,Leicester City FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Liverpool,Liverpool FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Manchester City,Manchester City FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Manchester United,Manchester United FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Newcastle United,Newcastle United FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Norwich City,Norwich City FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Southampton,Southampton FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Tottenham Hotspur,Tottenham Hotspur FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Watford,Watford FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,West Ham United,West Ham United FC,38,38,verified_this_season
+ENG-PL,2021-22,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,AFC Bournemouth,AFC Bournemouth,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Arsenal,Arsenal FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Aston Villa,Aston Villa FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Brentford,Brentford FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Brighton and Hove Albion,Brighton & Hove Albion FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Chelsea,Chelsea FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Crystal Palace,Crystal Palace FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Everton,Everton FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Fulham,Fulham FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Leeds United,Leeds United FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Leicester City,Leicester City FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Liverpool,Liverpool FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Manchester City,Manchester City FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Manchester United,Manchester United FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Newcastle United,Newcastle United FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Nottingham Forest,Nottingham Forest FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Southampton,Southampton FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Tottenham Hotspur,Tottenham Hotspur FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,West Ham United,West Ham United FC,38,38,verified_this_season
+ENG-PL,2022-23,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,AFC Bournemouth,AFC Bournemouth,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Arsenal,Arsenal FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Aston Villa,Aston Villa FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Brentford,Brentford FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Brighton and Hove Albion,Brighton & Hove Albion FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Burnley,Burnley FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Chelsea,Chelsea FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Crystal Palace,Crystal Palace FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Everton,Everton FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Fulham,Fulham FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Liverpool,Liverpool FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Luton Town,Luton Town FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Manchester City,Manchester City FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Manchester United,Manchester United FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Newcastle United,Newcastle United FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Nottingham Forest,Nottingham Forest FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Sheffield United,Sheffield United FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Tottenham Hotspur,Tottenham Hotspur FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,West Ham United,West Ham United FC,38,38,verified_this_season
+ENG-PL,2023-24,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,AFC Bournemouth,AFC Bournemouth,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Arsenal,Arsenal FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Aston Villa,Aston Villa FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Brentford,Brentford FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Brighton and Hove Albion,Brighton & Hove Albion FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Chelsea,Chelsea FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Crystal Palace,Crystal Palace FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Everton,Everton FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Fulham,Fulham FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Ipswich Town,Ipswich Town FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Leicester City,Leicester City FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Liverpool,Liverpool FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Manchester City,Manchester City FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Manchester United,Manchester United FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Newcastle United,Newcastle United FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Nottingham Forest,Nottingham Forest FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Southampton,Southampton FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Tottenham Hotspur,Tottenham Hotspur FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,West Ham United,West Ham United FC,38,38,verified_this_season
+ENG-PL,2024-25,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers FC,38,38,verified_this_season
+ENG-PL,2025-26,11v11,AFC Bournemouth,Bournemouth,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Arsenal,Arsenal,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Aston Villa,Aston Villa,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Brentford,Brentford,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Brighton and Hove Albion,Brighton & Hove Albion,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Burnley,Burnley,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Chelsea,Chelsea FC,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Crystal Palace,Crystal Palace,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Everton,Everton,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Fulham,Fulham,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Leeds United,Leeds United,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Liverpool,Liverpool,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Manchester City,Manchester City,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Manchester United,Manchester United,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Newcastle United,Newcastle United,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Nottingham Forest,Nottingham Forest,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Sunderland,Sunderland,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Tottenham Hotspur,Tottenham Hotspur,38,38,verified_this_season
+ENG-PL,2025-26,11v11,West Ham United,West Ham United,38,38,verified_this_season
+ENG-PL,2025-26,11v11,Wolverhampton Wanderers,Wolverhampton Wanderers,38,38,verified_this_season
+ENG-PL,2026-27,11v11,AFC Bournemouth,AFC Bournemouth,5,5,verified_this_season
+ENG-PL,2026-27,11v11,Arsenal,Arsenal FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Aston Villa,Aston Villa FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Brentford,Brentford FC,5,5,verified_this_season
+ENG-PL,2026-27,11v11,Brighton and Hove Albion,Brighton & Hove Albion FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Chelsea,Chelsea FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Coventry City,Coventry City FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Crystal Palace,Crystal Palace FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Everton,Everton FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Fulham,Fulham FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Hull City,Hull City AFC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Ipswich Town,Ipswich Town FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Leeds United,Leeds United FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Liverpool,Liverpool FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Manchester City,Manchester City FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Manchester United,Manchester United FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Newcastle United,Newcastle United FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Nottingham Forest,Nottingham Forest FC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Sunderland,Sunderland AFC,6,6,verified_this_season
+ENG-PL,2026-27,11v11,Tottenham Hotspur,Tottenham Hotspur FC,6,6,verified_this_season
+UEFA-CL,2021-22,11v11,AC Milan,AC Milan (ITA),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Ajax,AFC Ajax (NED),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Atalanta,Atalanta (ITA),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Atletico Madrid,,0,0,unverified (proposed: )
+UEFA-CL,2021-22,11v11,Atlético Madrid,Atlético Madrid (ESP),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Barcelona,FC Barcelona (ESP),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Bayern München,Bayern München (GER),10,10,verified_this_season
+UEFA-CL,2021-22,11v11,Benfica,SL Benfica (POR),10,10,verified_this_season
+UEFA-CL,2021-22,11v11,Beşiktaş,Beşiktaş (TUR),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Borussia Dortmund,Borussia Dortmund (GER),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Chelsea,Chelsea FC (ENG),10,10,verified_this_season
+UEFA-CL,2021-22,11v11,Club Brugge,Club Brugge KV (BEL),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Dynamo Kiev,Dinamo Kiev (UKR),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,FC Porto,FC Porto (POR),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,FC Sheriff Tiraspol,FC Sheriff (MDA),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Internazionale,Inter (ITA),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Juventus,Juventus (ITA),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Lille OSC,Lille OSC (FRA),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Liverpool,Liverpool FC (ENG),11,11,verified_this_season
+UEFA-CL,2021-22,11v11,Malmö FF,Malmö FF (SWE),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Manchester City,Manchester City (ENG),12,12,verified_this_season
+UEFA-CL,2021-22,11v11,Manchester United,Manchester United (ENG),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Paris St Germain,Paris Saint-Germain (FRA),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,RB Leipzig,RB Leipzig (GER),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Real Madrid,Real Madrid (ESP),13,13,verified_this_season
+UEFA-CL,2021-22,11v11,Red Bull Salzburg,RB Salzburg (AUT),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,Sevilla,Sevilla FC (ESP),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Shakhtar Donetsk,Shakhtar Donetsk (UKR),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Sporting Clube Portugal,Sporting CP (POR),8,8,verified_this_season
+UEFA-CL,2021-22,11v11,VfL Wolfsburg,VfL Wolfsburg (GER),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Villarreal,Villarreal CF (ESP),12,12,verified_this_season
+UEFA-CL,2021-22,11v11,Young Boys Berne,BSC Young Boys (SUI),6,6,verified_this_season
+UEFA-CL,2021-22,11v11,Zenit St Petersburg,Zenit St. Petersburg (RUS),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,AC Milan,AC Milan (ITA),12,12,verified_this_season
+UEFA-CL,2022-23,11v11,Ajax,AFC Ajax (NED),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Atletico Madrid,Atlético Madrid (ESP),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Barcelona,FC Barcelona (ESP),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Bayer Leverkusen,Bayer Leverkusen (GER),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Bayern Munchen,Bayern München (GER),10,10,verified_this_season
+UEFA-CL,2022-23,11v11,Benfica,SL Benfica (POR),10,10,verified_this_season
+UEFA-CL,2022-23,11v11,Borussia Dortmund,Borussia Dortmund (GER),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Celtic,Celtic FC (SCO),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Chelsea,Chelsea FC (ENG),10,10,verified_this_season
+UEFA-CL,2022-23,11v11,Club Brugge,Club Brugge KV (BEL),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Dinamo Zagreb,Dinamo Zagreb (CRO),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Eintracht Frankfurt,Eintracht Frankfurt (GER),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,FC Kobenhavn,FC København (DEN),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,FC Porto,FC Porto (POR),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Internazionale,Inter (ITA),13,13,verified_this_season
+UEFA-CL,2022-23,11v11,Juventus,Juventus (ITA),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Liverpool,Liverpool FC (ENG),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Maccabi Haifa,Maccabi Haifa (ISR),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Manchester City,Manchester City (ENG),13,13,verified_this_season
+UEFA-CL,2022-23,11v11,Napoli,SSC Napoli (ITA),10,10,verified_this_season
+UEFA-CL,2022-23,11v11,Olympique Marseille,Olympique Marseille (FRA),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Paris St Germain,Paris Saint-Germain (FRA),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,RB Leipzig,RB Leipzig (GER),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Rangers,Rangers FC (SCO),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Real Madrid,Real Madrid (ESP),12,12,verified_this_season
+UEFA-CL,2022-23,11v11,Red Bull Salzburg,RB Salzburg (AUT),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Sevilla,Sevilla FC (ESP),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Shakhtar Donetsk,Shakhtar Donetsk (UKR),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Sporting Clube Portugal,Sporting CP (POR),6,6,verified_this_season
+UEFA-CL,2022-23,11v11,Tottenham Hotspur,Tottenham Hotspur (ENG),8,8,verified_this_season
+UEFA-CL,2022-23,11v11,Viktoria Plzen,Viktoria Plzeň (CZE),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,1.FC Union Berlin,1. FC Union Berlin (GER),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,AC Milan,AC Milan (ITA),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Arsenal,Arsenal FC (ENG),10,9,verified_this_season
+UEFA-CL,2023-24,11v11,Atletico Madrid,Club Atlético de Madrid (ESP),10,9,verified_this_season
+UEFA-CL,2023-24,11v11,Barcelona,FC Barcelona (ESP),10,10,verified_this_season
+UEFA-CL,2023-24,11v11,Bayern Munchen,FC Bayern München (GER),12,12,verified_this_season
+UEFA-CL,2023-24,11v11,Benfica,Sport Lisboa e Benfica (POR),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Borussia Dortmund,Borussia Dortmund (GER),13,13,verified_this_season
+UEFA-CL,2023-24,11v11,Celtic,Celtic FC (SCO),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Crvena Zvezda,FK Crvena Zvezda (SRB),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,FC Kobenhavn,FC København (DEN),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,FC Porto,FC Porto (POR),8,7,verified_this_season
+UEFA-CL,2023-24,11v11,Feyenoord,Feyenoord Rotterdam (NED),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Galatasaray,Galatasaray SK (TUR),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Internazionale,FC Internazionale Milano (ITA),8,7,verified_this_season
+UEFA-CL,2023-24,11v11,Lazio,SS Lazio (ITA),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,Manchester City,Manchester City FC (ENG),10,9,verified_this_season
+UEFA-CL,2023-24,11v11,Manchester United,Manchester United FC (ENG),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Napoli,SSC Napoli (ITA),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,Newcastle United,Newcastle United FC (ENG),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,PSV Eindhoven,PSV (NED),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,Paris St Germain,Paris Saint-Germain FC (FRA),12,12,verified_this_season
+UEFA-CL,2023-24,11v11,RB Leipzig,RB Leipzig (GER),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,RC Lens,Racing Club de Lens (FRA),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Real Madrid,Real Madrid CF (ESP),13,12,verified_this_season
+UEFA-CL,2023-24,11v11,Real Sociedad,Real Sociedad de Fútbol (ESP),8,8,verified_this_season
+UEFA-CL,2023-24,11v11,Red Bull Salzburg,FC Red Bull Salzburg (AUT),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Royal Antwerp,Royal Antwerp FC (BEL),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Sevilla,Sevilla FC (ESP),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Shakhtar Donetsk,FK Shakhtar Donetsk (UKR),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Sporting Braga,Sporting Clube de Braga (POR),6,6,verified_this_season
+UEFA-CL,2023-24,11v11,Young Boys Berne,BSC Young Boys (SUI),6,6,verified_this_season
+UEFA-CL,2024-25,11v11,AC Milan,AC Milan (ITA),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,AS Monaco,AS Monaco FC (MCO),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Arsenal,Arsenal FC (ENG),14,14,verified_this_season
+UEFA-CL,2024-25,11v11,Aston Villa,Aston Villa FC (ENG),12,12,verified_this_season
+UEFA-CL,2024-25,11v11,Atalanta,Atalanta BC (ITA),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Atletico Madrid,Club Atlético de Madrid (ESP),10,9,verified_this_season
+UEFA-CL,2024-25,11v11,Barcelona,FC Barcelona (ESP),14,14,verified_this_season
+UEFA-CL,2024-25,11v11,Bayer Leverkusen,Bayer 04 Leverkusen (GER),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Bayern Munchen,FC Bayern München (GER),14,14,verified_this_season
+UEFA-CL,2024-25,11v11,Benfica,Sport Lisboa e Benfica (POR),12,12,verified_this_season
+UEFA-CL,2024-25,11v11,Bologna,Bologna FC 1909 (ITA),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Borussia Dortmund,Borussia Dortmund (GER),14,14,verified_this_season
+UEFA-CL,2024-25,11v11,Brest,Stade Brestois 29 (FRA),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Celtic,Celtic FC (SCO),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Club Brugge,Club Brugge KV (BEL),12,12,verified_this_season
+UEFA-CL,2024-25,11v11,Crvena Zvezda,FK Crvena Zvezda (SRB),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Dinamo Zagreb,GNK Dinamo Zagreb (CRO),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Feyenoord,Feyenoord Rotterdam (NED),12,12,verified_this_season
+UEFA-CL,2024-25,11v11,Girona,Girona FC (ESP),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Internazionale,FC Internazionale Milano (ITA),15,15,verified_this_season
+UEFA-CL,2024-25,11v11,Juventus,Juventus FC (ITA),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Lille OSC,Lille OSC (FRA),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Liverpool,Liverpool FC (ENG),10,9,verified_this_season
+UEFA-CL,2024-25,11v11,Manchester City,Manchester City FC (ENG),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,PSV Eindhoven,PSV (NED),12,12,verified_this_season
+UEFA-CL,2024-25,11v11,Paris St Germain,Paris Saint-Germain FC (FRA),17,16,verified_this_season
+UEFA-CL,2024-25,11v11,RB Leipzig,RB Leipzig (GER),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Real Madrid,Real Madrid CF (ESP),14,13,verified_this_season
+UEFA-CL,2024-25,11v11,Red Bull Salzburg,FC Red Bull Salzburg (AUT),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Shakhtar Donetsk,FK Shakhtar Donetsk (UKR),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Slovan Bratislava,ŠK Slovan Bratislava (SVK),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Sparta Praha,AC Sparta Praha (CZE),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Sporting Clube Portugal,Sporting Clube de Portugal (POR),10,10,verified_this_season
+UEFA-CL,2024-25,11v11,Sturm Graz,SK Sturm Graz (AUT),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,VfB Stuttgart,VfB Stuttgart (GER),8,8,verified_this_season
+UEFA-CL,2024-25,11v11,Young Boys Berne,BSC Young Boys (SUI),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,AS Monaco,AS Monaco FC (MCO),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Ajax,AFC Ajax (NED),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Arsenal,Arsenal FC (ENG),15,14,verified_this_season
+UEFA-CL,2025-26,11v11,Atalanta,Atalanta BC (ITA),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Athletic Bilbao,Athletic Club (ESP),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Atletico Madrid,Club Atlético de Madrid (ESP),16,16,verified_this_season
+UEFA-CL,2025-26,11v11,Barcelona,FC Barcelona (ESP),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Bayer Leverkusen,Bayer 04 Leverkusen (GER),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Bayern Munchen,FC Bayern München (GER),14,14,verified_this_season
+UEFA-CL,2025-26,11v11,Benfica,Sport Lisboa e Benfica (POR),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Borussia Dortmund,Borussia Dortmund (GER),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Chelsea,Chelsea FC (ENG),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Club Brugge,Club Brugge KV (BEL),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Eintracht Frankfurt,Eintracht Frankfurt (GER),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,FC Kairat Almaty,FK Kairat (KAZ),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,FC Kobenhavn,FC København (DEN),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,FK Bodo Glimt,FK Bodø/Glimt (NOR),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,FK Qarabag Agdam,Qarabağ Ağdam FK (AZE),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Galatasaray,Galatasaray SK (TUR),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Internazionale,FC Internazionale Milano (ITA),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Juventus,Juventus FC (ITA),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Liverpool,Liverpool FC (ENG),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Manchester City,Manchester City FC (ENG),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Napoli,SSC Napoli (ITA),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Newcastle United,Newcastle United FC (ENG),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Olympiakos,PAE Olympiakos SFP (GRE),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Olympique Marseille,Olympique de Marseille (FRA),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,PSV Eindhoven,PSV (NED),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Pafos,Paphos FC (CYP),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Paris St Germain,Paris Saint-Germain FC (FRA),17,16,verified_this_season
+UEFA-CL,2025-26,11v11,Real Madrid,Real Madrid CF (ESP),14,14,verified_this_season
+UEFA-CL,2025-26,11v11,Slavia Praha,SK Slavia Praha (CZE),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Sporting Clube Portugal,Sporting Clube de Portugal (POR),12,12,verified_this_season
+UEFA-CL,2025-26,11v11,Tottenham Hotspur,Tottenham Hotspur FC (ENG),10,10,verified_this_season
+UEFA-CL,2025-26,11v11,Union St Gilloise,Royale Union Saint-Gilloise (BEL),8,8,verified_this_season
+UEFA-CL,2025-26,11v11,Villarreal,Villarreal CF (ESP),8,8,verified_this_season

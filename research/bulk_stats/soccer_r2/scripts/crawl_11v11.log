@@ -1,0 +1,220 @@
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list premier-league 2024 380
+list premier-league 2025 380
+list premier-league 2026 380
+list league-championship 2027 288
+list league-championship 2022 557
+list league-championship 2023 557
+list league-championship 2024 557
+list league-championship 2025 557
+list league-championship 2026 557
+fetched 100 ('uefa-champions-league', 2027)
+fetched 200 ('premier-league', 2027)
+fetched 300 ('premier-league', 2027)
+fetched 400 ('premier-league', 2026)
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list premier-league 2024 380
+list premier-league 2025 380
+list premier-league 2026 380
+list league-championship 2027 288
+list league-championship 2022 557
+list league-championship 2023 557
+list league-championship 2024 557
+list league-championship 2025 557
+list league-championship 2026 557
+fetched 100 ('premier-league', 2026)
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list premier-league 2024 380
+list premier-league 2025 380
+list premier-league 2026 380
+list league-championship 2027 288
+list league-championship 2022 557
+list league-championship 2023 557
+list league-championship 2024 557
+list league-championship 2025 557
+list league-championship 2026 557
+fetched 100 ('premier-league', 2026)
+fetched 200 ('premier-league', 2025)
+fetched 300 ('premier-league', 2025)
+fetched 400 ('premier-league', 2025)
+fetched 500 ('premier-league', 2025)
+fetched 600 ('premier-league', 2024)
+fetched 700 ('premier-league', 2024)
+fetched 800 ('premier-league', 2024)
+fetched 900 ('premier-league', 2023)
+fetched 1000 ('premier-league', 2023)
+fetched 1100 ('premier-league', 2023)
+fetched 1200 ('premier-league', 2023)
+fetched 1300 ('premier-league', 2022)
+fetched 1400 ('premier-league', 2022)
+fetched 1500 ('premier-league', 2022)
+fetched 1600 ('premier-league', 2022)
+fetched 1700 ('uefa-champions-league', 2026)
+fetched 1800 ('uefa-champions-league', 2026)
+fetched 1900 ('uefa-champions-league', 2025)
+fetched 2000 ('uefa-champions-league', 2025)
+fetched 2100 ('uefa-champions-league', 2024)
+fetched 2200 ('uefa-champions-league', 2023)
+ERR UnicodeEncodeError https://www.11v11.com/matches/ac-milan-v-atlético-madrid-28-september-2021-371888/
+ERR UnicodeEncodeError https://www.11v11.com/matches/ajax-v-beşiktaş-28-september-2021-371892/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-ac-milan-24-november-2021-372507/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-fc-porto-15-september-2021-371886/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-manchester-city-13-april-2022-374924/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-manchester-united-23-february-2022-373826/
+ERR UnicodeEncodeError https://www.11v11.com/matches/barcelona-v-bayern-münchen-14-september-2021-371898/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-barcelona-08-december-2021-373350/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-benfica-02-november-2021-372516/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-dynamo-kiev-29-september-2021-371900/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-red-bull-salzburg-08-march-2022-373828/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-villarreal-12-april-2022-374922/
+ERR UnicodeEncodeError https://www.11v11.com/matches/benfica-v-bayern-münchen-20-october-2021-372343/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-ajax-24-november-2021-372510/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-borussia-dortmund-15-september-2021-371890/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-sporting-clube-portugal-19-october-2021-372339/
+ERR UnicodeEncodeError https://www.11v11.com/matches/borussia-dortmund-v-beşiktaş-07-december-2021-373347/
+ERR UnicodeEncodeError https://www.11v11.com/matches/chelsea-v-malmö-ff-20-october-2021-372348/
+fetched 2300 ('uefa-champions-league', 2022)
+ERR UnicodeEncodeError https://www.11v11.com/matches/dynamo-kiev-v-bayern-münchen-23-november-2021-372518/
+ERR UnicodeEncodeError https://www.11v11.com/matches/fc-porto-v-atlético-madrid-07-december-2021-373344/
+ERR UnicodeEncodeError https://www.11v11.com/matches/juventus-v-malmö-ff-08-december-2021-373357/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-chelsea-02-november-2021-372528/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-juventus-14-september-2021-371911/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-zenit-st-petersburg-23-november-2021-372531/
+ERR UnicodeEncodeError https://www.11v11.com/matches/manchester-city-v-atlético-madrid-05-april-2022-374919/
+ERR UnicodeEncodeError https://www.11v11.com/matches/manchester-united-v-atlético-madrid-15-march-2022-373833/
+ERR UnicodeEncodeError https://www.11v11.com/matches/red-bull-salzburg-v-bayern-münchen-16-february-2022-373823/
+ERR UnicodeEncodeError https://www.11v11.com/matches/sporting-clube-portugal-v-beşiktaş-03-november-2021-372509/
+ERR UnicodeEncodeError https://www.11v11.com/matches/villarreal-v-bayern-münchen-06-april-2022-374921/
+ERR UnicodeEncodeError https://www.11v11.com/matches/zenit-st-petersburg-v-malmö-ff-29-september-2021-371913/
+fetched 2400 ('league-championship', 2027)
+fetched 2500 ('league-championship', 2027)
+fetched 2600 ('league-championship', 2027)
+fetched 2700 ('league-championship', 2026)
+fetched 2800 ('league-championship', 2026)
+fetched 2900 ('league-championship', 2026)
+fetched 3000 ('league-championship', 2026)
+fetched 3100 ('league-championship', 2026)
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list premier-league 2024 380
+list premier-league 2025 380
+list premier-league 2026 380
+list league-championship 2027 288
+list league-championship 2022 557
+list league-championship 2023 557
+list league-championship 2024 557
+list league-championship 2025 557
+list league-championship 2026 557
+ERR UnicodeEncodeError https://www.11v11.com/matches/ac-milan-v-atlético-madrid-28-september-2021-371888/
+ERR UnicodeEncodeError https://www.11v11.com/matches/ajax-v-beşiktaş-28-september-2021-371892/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-ac-milan-24-november-2021-372507/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-fc-porto-15-september-2021-371886/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-manchester-city-13-april-2022-374924/
+ERR UnicodeEncodeError https://www.11v11.com/matches/atlético-madrid-v-manchester-united-23-february-2022-373826/
+ERR UnicodeEncodeError https://www.11v11.com/matches/barcelona-v-bayern-münchen-14-september-2021-371898/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-barcelona-08-december-2021-373350/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-benfica-02-november-2021-372516/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-dynamo-kiev-29-september-2021-371900/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-red-bull-salzburg-08-march-2022-373828/
+ERR UnicodeEncodeError https://www.11v11.com/matches/bayern-münchen-v-villarreal-12-april-2022-374922/
+ERR UnicodeEncodeError https://www.11v11.com/matches/benfica-v-bayern-münchen-20-october-2021-372343/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-ajax-24-november-2021-372510/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-borussia-dortmund-15-september-2021-371890/
+ERR UnicodeEncodeError https://www.11v11.com/matches/beşiktaş-v-sporting-clube-portugal-19-october-2021-372339/
+ERR UnicodeEncodeError https://www.11v11.com/matches/borussia-dortmund-v-beşiktaş-07-december-2021-373347/
+ERR UnicodeEncodeError https://www.11v11.com/matches/chelsea-v-malmö-ff-20-october-2021-372348/
+ERR UnicodeEncodeError https://www.11v11.com/matches/dynamo-kiev-v-bayern-münchen-23-november-2021-372518/
+ERR UnicodeEncodeError https://www.11v11.com/matches/fc-porto-v-atlético-madrid-07-december-2021-373344/
+ERR UnicodeEncodeError https://www.11v11.com/matches/juventus-v-malmö-ff-08-december-2021-373357/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-chelsea-02-november-2021-372528/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-juventus-14-september-2021-371911/
+ERR UnicodeEncodeError https://www.11v11.com/matches/malmö-ff-v-zenit-st-petersburg-23-november-2021-372531/
+ERR UnicodeEncodeError https://www.11v11.com/matches/manchester-city-v-atlético-madrid-05-april-2022-374919/
+ERR UnicodeEncodeError https://www.11v11.com/matches/manchester-united-v-atlético-madrid-15-march-2022-373833/
+ERR UnicodeEncodeError https://www.11v11.com/matches/red-bull-salzburg-v-bayern-münchen-16-february-2022-373823/
+ERR UnicodeEncodeError https://www.11v11.com/matches/sporting-clube-portugal-v-beşiktaş-03-november-2021-372509/
+ERR UnicodeEncodeError https://www.11v11.com/matches/villarreal-v-bayern-münchen-06-april-2022-374921/
+ERR UnicodeEncodeError https://www.11v11.com/matches/zenit-st-petersburg-v-malmö-ff-29-september-2021-371913/
+fetched 100 ('league-championship', 2026)
+fetched 200 ('league-championship', 2025)
+fetched 300 ('league-championship', 2025)
+fetched 400 ('league-championship', 2025)
+fetched 500 ('league-championship', 2025)
+fetched 600 ('league-championship', 2025)
+fetched 700 ('league-championship', 2024)
+fetched 800 ('league-championship', 2024)
+fetched 900 ('league-championship', 2024)
+fetched 1000 ('league-championship', 2024)
+fetched 1100 ('league-championship', 2024)
+fetched 1200 ('league-championship', 2024)
+fetched 1300 ('league-championship', 2023)
+fetched 1400 ('league-championship', 2023)
+fetched 1500 ('league-championship', 2023)
+fetched 1600 ('league-championship', 2023)
+fetched 1700 ('league-championship', 2023)
+fetched 1800 ('league-championship', 2022)
+fetched 1900 ('league-championship', 2022)
+fetched 2000 ('league-championship', 2022)
+fetched 2100 ('league-championship', 2022)
+fetched 2200 ('league-championship', 2022)
+fetched 2300 ('league-championship', 2022)
+DONE 2338
+list uefa-champions-league 2027 144
+list uefa-champions-league 2022 125
+list uefa-champions-league 2023 125
+list uefa-champions-league 2024 125
+list uefa-champions-league 2025 189
+list uefa-champions-league 2026 189
+list premier-league 2027 180
+list premier-league 2022 380
+list premier-league 2023 380
+list premier-league 2024 380
+list premier-league 2025 380
+list premier-league 2026 380
+list league-championship 2027 288
+list league-championship 2022 557
+list league-championship 2023 557
+list league-championship 2024 557
+list league-championship 2025 557
+list league-championship 2026 557
+DONE 30

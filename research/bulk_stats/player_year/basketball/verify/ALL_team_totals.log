@@ -1,0 +1,45 @@
+source acb: team-games in window 2141 (games 1071). ref1 = box 'total' row points (acb_team_box); ref2 = match header score (acb_games home_score, away_score)
+  ref1: available 2141, equal to summed player points 2141, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 2141, equal to summed player points 2108, differ 33, match rate 0.9846; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 182.4, p99 225.0, max 250.0
+  mismatch rows written to verify/points_mismatches_acb.csv.gz: 33
+source esake: team-games in window 1750 (games 875). ref1 = box 'total' row points (esake_team_box); ref2 = headline score on the round list page (esake_games home_score, away_score)
+  ref1: available 1750, equal to summed player points 1750, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 1750, equal to summed player points 1748, differ 2, match rate 0.9989; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 200.0, p99 225.0, max 250.0
+  mismatch rows written to verify/points_mismatches_esake.csv.gz: 2
+source espn_mbb: team-games in window 72008 (games 36004). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 71986, equal to summed player points 71906, differ 80, match rate 0.9989; team-games with no ref1: 22
+  ref2: available 72008, equal to summed player points 71926, differ 82, match rate 0.9989; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 200.0, p99 225.0, max 300.0
+  mismatch rows written to verify/points_mismatches_espn_mbb.csv.gz: 82
+source espn_nba: team-games in window 16124 (games 8062). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 16112, equal to summed player points 16105, differ 7, match rate 0.9996; team-games with no ref1: 12
+  ref2: available 16124, equal to summed player points 16105, differ 19, match rate 0.9988; team-games with no ref2: 0
+  summed player minutes per team-game: median 240.0, p1 238.0, p99 266.0, max 316.0
+  mismatch rows written to verify/points_mismatches_espn_nba.csv.gz: 19
+source espn_wnba: team-games in window 3288 (games 1644). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 3288, equal to summed player points 3288, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 3288, equal to summed player points 3288, differ 0, match rate 1.0000; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 198.0, p99 226.0, max 302.0
+  mismatch rows written to verify/points_mismatches_espn_wnba.csv.gz: 0
+source fox_nba: team-games in window 3436 (games 1719). ref1 = final score in games.csv (Fox game header); ref2 = (none)
+  ref1: available 3436, equal to summed player points 3425, differ 11, match rate 0.9968; team-games with no ref1: 0
+  ref2: available 0, equal to summed player points 0, differ 0, match rate n/a; team-games with no ref2: 3436
+  summed player minutes per team-game: median 240.0, p1 238.0, p99 266.0, max 316.0
+  mismatch rows written to verify/points_mismatches_fox_nba.csv.gz: 11
+source gleague: team-games in window 7964 (games 3982). ref1 = team box PTS (boxscoretraditionalv2 TeamStats); ref2 = game log / line-score points (gleague_games home_pts, visitor_pts)
+  ref1: available 7964, equal to summed player points 7964, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 7964, equal to summed player points 7926, differ 38, match rate 0.9952; team-games with no ref2: 0
+  summed player minutes per team-game: median 240.0, p1 240.0, p99 259.5, max 735.0
+  mismatch rows written to verify/points_mismatches_gleague.csv.gz: 38
+source nbl: team-games in window 1754 (games 877). ref1 = team box PTS (nbl_team_box, fancrew); ref2 = game table final score (nbl_games home_pts, away_pts)
+  ref1: available 1754, equal to summed player points 1751, differ 3, match rate 0.9983; team-games with no ref1: 0
+  ref2: available 1754, equal to summed player points 1748, differ 6, match rate 0.9966; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.1, p1 194.9, p99 225.1, max 250.1
+  mismatch rows written to verify/points_mismatches_nbl.csv.gz: 6
+source ncaa_mbb: team-games in window 71998 (games 35999). ref1 = team_box pts (stats.ncaa.org team box); ref2 = schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)
+  ref1: available 71998, equal to summed player points 71996, differ 2, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 71998, equal to summed player points 71154, differ 844, match rate 0.9883; team-games with no ref2: 0
+  summed player minutes per team-game: median 199.7, p1 197.5, p99 225.0, max 300.0
+  mismatch rows written to verify/points_mismatches_ncaa_mbb.csv.gz: 844

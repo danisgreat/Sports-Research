@@ -1,0 +1,30 @@
+games to find: 88
+285751 1 Miami Sharks | Old Glory DC -> OK
+285752 1 NOLA Gold | Anthem Rugby Carolina -> OK
+285750 1 Houston Sabercats | Chicago Hounds -> OK
+285749 1 Rugby FC Los Angeles | New England Free Jacks -> none
+285753 1 San Diego Legion | Seattle Seawolves -> OK
+285754 2 Anthem Rugby Carolina | San Diego Legion -> OK
+285756 2 Chicago Hounds | Utah Warriors -> OK
+285755 2 Miami Sharks | NOLA Gold -> OK
+285757 2 Rugby FC Los Angeles | Houston Sabercats -> none
+285758 3 Anthem Rugby Carolina | Miami Sharks -> OK
+285760 3 Old Glory DC | San Diego Legion -> OK
+285759 3 Utah Warriors | NOLA Gold -> OK
+285761 3 Houston Sabercats | Seattle Seawolves -> OK
+285762 3 Chicago Hounds | New England Free Jacks -> OK
+285765 4 Miami Sharks | Chicago Hounds -> OK
+285764 4 Old Glory DC | Anthem Rugby Carolina -> OK
+285763 4 Utah Warriors | Houston Sabercats -> OK
+STOPPED HOST www.majorleague.rugby HTTP 403 at https://www.majorleague.rugby/matches/season-2025-major-league-rugby-4-california-legion-vs-la-giltinis
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/rugby_r2/scripts/gap1212/dl_mlr_1212.py", line 31, in <module>
+    try: st, body, _ = f.get(url, max_hops=1)
+                       ~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/gap_common/gapx.py", line 136, in get
+    st, body, loc = self.get_one(cur, headers)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/gap_common/gapx.py", line 113, in get_one
+    self._record(url, status, body, ""); self.stop(host, f"HTTP {status} at {url}"); raise HostStopped(host)
+                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^
+gapx.HostStopped: www.majorleague.rugby

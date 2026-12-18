@@ -1,0 +1,77 @@
+building fox_nfl
+building cfb
+building cfl
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:268: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["date"] = dt.dt.strftime("%Y-%m-%d")
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:278: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["starts"] = allg.was_starter.astype(float)
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:279: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["participated"] = allg.has_participated.astype(float)
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:280: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["year"] = allg.date.str[:4].astype(int)
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:281: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["competition"] = "CFL regular season (stats.cfl.ca game logs)"
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:282: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["game_key"] = allg.fixture_id
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:283: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["source_player_id"] = allg.player_id.astype(str)
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:284: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["player_name"] = allg.player_id.map(nm)
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:285: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  allg["team_key"] = allg.team_abbreviation
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:67: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t = gb.agg(**spec).join(gb[stat_cols].sum(min_count=1)).reset_index()
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:67: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t = gb.agg(**spec).join(gb[stat_cols].sum(min_count=1)).reset_index()
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:67: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t = gb.agg(**spec).join(gb[stat_cols].sum(min_count=1)).reset_index()
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:67: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t = gb.agg(**spec).join(gb[stat_cols].sum(min_count=1)).reset_index()
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:68: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t["source_name"] = meta["source_name"]
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/scripts/build_af_player_year.py:69: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  t["provenance"] = meta["provenance"]
+building greycup
+{
+ "fox_nfl_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/fox_nfl_player_year.csv.gz",
+  "rows": 21128,
+  "bytes": 554154,
+  "player_game_rows": 101914,
+  "raw_rows_all_tables": 128222,
+  "duplicates_dropped": 0,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0
+ },
+ "cfb_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfb_player_year.csv.gz",
+  "rows": 74365,
+  "bytes": 2415203,
+  "player_game_rows": 300075,
+  "raw_rows": 379279,
+  "duplicates_dropped": 0,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0
+ },
+ "cfl_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfl_player_year.csv",
+  "rows": 1762,
+  "bytes": 1451280,
+  "player_game_rows": 22211,
+  "raw_rows": 25753,
+  "duplicates_dropped": 0,
+  "undated_excluded": 196,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 3346
+ },
+ "cfl_greycup_player_year": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/american_football/data/cfl_greycup_player_year.csv",
+  "rows": 347,
+  "bytes": 179072,
+  "raw_rows": 2080,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0
+ }
+}

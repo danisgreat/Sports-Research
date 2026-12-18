@@ -1,0 +1,4 @@
+max match date: 2026-09-20  matches: 450
+player sums == team totals, of 896 team rows: {'kicks': 812, 'handballs': 812, 'disposals': 812, 'marks': 812, 'tackles': 812, 'goals': 812, 'behinds': 812}
+20 random player rows: player_id and stat_row_id present in raw page: 20 / 20
+PSA: 42 matches have no player or team stats (blank on site); all other 812/812 team rows equal player sums

@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-11-21: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-21
+# Original page SHA-256 158b3d6a58c30806f121d954428354ab279b6d2fb4d9187d2b82a9ee0691f43d (194826 B), retrieved 2026-12-06T03:25:42+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909071	2026-11-21	Deportivo Alavés (ALA, 4-4-5) 3 - 1 RC Deportivo La Coruña (DEP, 3-6-4)	FINAL	https://www.foxsports.com/soccer/la-liga-alaves-vs-deportivo-nov-21-2026-game-boxscore-909071
+FOX:SOC:909078	2026-11-21	Rayo Vallecano de Madrid (RAY, 3-3-6) 0 - 1 Valencia CF (VAL, 3-3-7)	FINAL	https://www.foxsports.com/soccer/la-liga-rayo-vallecano-vs-valencia-nov-21-2026-game-boxscore-909078
+FOX:SOC:909079	2026-11-21	Real Madrid CF (RMD, 11-0-2) 2 - 1 RC Celta de Vigo (CEL, 2-7-4)	FINAL	https://www.foxsports.com/soccer/la-liga-real-madrid-vs-celta-vigo-nov-21-2026-game-boxscore-909079
+FOX:SOC:909080	2026-11-21	Sevilla FC (SEV, 5-4-4) 1 - 1 Real Betis Balompié (BET, 8-3-2)	FINAL	https://www.foxsports.com/soccer/la-liga-sevilla-vs-betis-nov-21-2026-game-boxscore-909080

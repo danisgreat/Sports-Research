@@ -1,0 +1,610 @@
+source,match_key,competition,season_label,date,calendar_year,home_team,away_team,home_score,away_score,player_goals_home,player_goals_away,own_goals_by_home_players,own_goals_by_away_players,home_from_players,away_from_players,score_known,events_available,equal_with_og,equal_goals_only
+fox_soccer,891191,Premier League,2026-27,2026-12-02,2026,HULL CITY,NOTTINGHAM FOREST,1,1,1.0,0.0,0.0,0.0,1.0,0.0,True,True,False,False
+fox_soccer,909007,La Liga,2026-27,2026-09-16,2026,LEVANTE,ATHLETIC,,,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False
+fox_soccer,626860,Premier League,2025-26,2025-12-27,2025,CHELSEA,ASTON VILLA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626861,Premier League,2025-26,2025-12-28,2025,CRYSTAL PALACE,TOTTENHAM HOTSPUR,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626862,Premier League,2025-26,2025-12-27,2025,LIVERPOOL,WOLVERHAMPTON,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626863,Premier League,2025-26,2025-12-26,2025,MANCHESTER UNITED,NEWCASTLE UNITED,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626864,Premier League,2025-26,2025-12-27,2025,NOTTINGHAM FOREST,MANCHESTER CITY,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626865,Premier League,2025-26,2025-12-28,2025,SUNDERLAND,LEEDS UNITED,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626866,Premier League,2025-26,2025-12-27,2025,WEST HAM UNITED,FULHAM,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626867,Premier League,2025-26,2025-12-30,2025,ARSENAL,ASTON VILLA,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626869,Premier League,2025-26,2025-12-30,2025,BURNLEY,NEWCASTLE UNITED,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626870,Premier League,2025-26,2025-12-30,2025,CHELSEA,BOURNEMOUTH,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626871,Premier League,2025-26,2026-01-01,2026,CRYSTAL PALACE,FULHAM,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626873,Premier League,2025-26,2025-12-30,2025,MANCHESTER UNITED,WOLVERHAMPTON,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626874,Premier League,2025-26,2025-12-30,2025,NOTTINGHAM FOREST,EVERTON,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626876,Premier League,2025-26,2025-12-30,2025,WEST HAM UNITED,BRIGHTON & HOVE ALBION,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626877,Premier League,2025-26,2026-01-03,2026,BOURNEMOUTH,ARSENAL,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626878,Premier League,2025-26,2026-01-03,2026,ASTON VILLA,NOTTINGHAM FOREST,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626879,Premier League,2025-26,2026-01-03,2026,BRIGHTON & HOVE ALBION,BURNLEY,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626880,Premier League,2025-26,2026-01-04,2026,EVERTON,BRENTFORD,2,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626881,Premier League,2025-26,2026-01-04,2026,FULHAM,LIVERPOOL,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626882,Premier League,2025-26,2026-01-04,2026,LEEDS UNITED,MANCHESTER UNITED,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626883,Premier League,2025-26,2026-01-04,2026,MANCHESTER CITY,CHELSEA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626884,Premier League,2025-26,2026-01-04,2026,NEWCASTLE UNITED,CRYSTAL PALACE,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626885,Premier League,2025-26,2026-01-04,2026,TOTTENHAM HOTSPUR,SUNDERLAND,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626886,Premier League,2025-26,2026-01-03,2026,WOLVERHAMPTON,WEST HAM UNITED,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626887,Premier League,2025-26,2026-01-07,2026,BOURNEMOUTH,TOTTENHAM HOTSPUR,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626889,Premier League,2025-26,2026-01-07,2026,BRENTFORD,SUNDERLAND,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626890,Premier League,2025-26,2026-01-07,2026,BURNLEY,MANCHESTER UNITED,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626891,Premier League,2025-26,2026-01-07,2026,EVERTON,WOLVERHAMPTON,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626892,Premier League,2025-26,2026-01-07,2026,FULHAM,CHELSEA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626893,Premier League,2025-26,2026-01-07,2026,NEWCASTLE UNITED,LEEDS UNITED,4,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626894,Premier League,2025-26,2026-01-06,2026,WEST HAM UNITED,NOTTINGHAM FOREST,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626896,Premier League,2025-26,2026-01-07,2026,MANCHESTER CITY,BRIGHTON & HOVE ALBION,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626897,Premier League,2025-26,2026-01-18,2026,ASTON VILLA,EVERTON,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626899,Premier League,2025-26,2026-01-17,2026,CHELSEA,BRENTFORD,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626900,Premier League,2025-26,2026-01-17,2026,LEEDS UNITED,FULHAM,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626901,Premier League,2025-26,2026-01-17,2026,LIVERPOOL,BURNLEY,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626902,Premier League,2025-26,2026-01-17,2026,MANCHESTER UNITED,MANCHESTER CITY,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626904,Premier League,2025-26,2026-01-17,2026,SUNDERLAND,CRYSTAL PALACE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626905,Premier League,2025-26,2026-01-17,2026,TOTTENHAM HOTSPUR,WEST HAM UNITED,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626907,Premier League,2025-26,2026-01-24,2026,BOURNEMOUTH,LIVERPOOL,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626908,Premier League,2025-26,2026-01-25,2026,ARSENAL,MANCHESTER UNITED,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626909,Premier League,2025-26,2026-01-25,2026,BRENTFORD,NOTTINGHAM FOREST,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626910,Premier League,2025-26,2026-01-24,2026,BURNLEY,TOTTENHAM HOTSPUR,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626911,Premier League,2025-26,2026-01-25,2026,CRYSTAL PALACE,CHELSEA,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626913,Premier League,2025-26,2026-01-24,2026,FULHAM,BRIGHTON & HOVE ALBION,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626914,Premier League,2025-26,2026-01-24,2026,MANCHESTER CITY,WOLVERHAMPTON,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626915,Premier League,2025-26,2026-01-25,2026,NEWCASTLE UNITED,ASTON VILLA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626916,Premier League,2025-26,2026-01-24,2026,WEST HAM UNITED,SUNDERLAND,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626917,Premier League,2025-26,2026-02-01,2026,ASTON VILLA,BRENTFORD,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626918,Premier League,2025-26,2026-01-31,2026,BRIGHTON & HOVE ALBION,EVERTON,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626919,Premier League,2025-26,2026-01-31,2026,CHELSEA,WEST HAM UNITED,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626920,Premier League,2025-26,2026-01-31,2026,LEEDS UNITED,ARSENAL,0,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626921,Premier League,2025-26,2026-01-31,2026,LIVERPOOL,NEWCASTLE UNITED,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626922,Premier League,2025-26,2026-02-01,2026,MANCHESTER UNITED,FULHAM,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626923,Premier League,2025-26,2026-02-01,2026,NOTTINGHAM FOREST,CRYSTAL PALACE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626925,Premier League,2025-26,2026-02-01,2026,TOTTENHAM HOTSPUR,MANCHESTER CITY,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626926,Premier League,2025-26,2026-01-31,2026,WOLVERHAMPTON,BOURNEMOUTH,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626927,Premier League,2025-26,2026-02-07,2026,BOURNEMOUTH,ASTON VILLA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626928,Premier League,2025-26,2026-02-07,2026,ARSENAL,SUNDERLAND,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626929,Premier League,2025-26,2026-02-08,2026,BRIGHTON & HOVE ALBION,CRYSTAL PALACE,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626930,Premier League,2025-26,2026-02-07,2026,BURNLEY,WEST HAM UNITED,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626931,Premier League,2025-26,2026-02-07,2026,FULHAM,EVERTON,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626932,Premier League,2025-26,2026-02-06,2026,LEEDS UNITED,NOTTINGHAM FOREST,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626933,Premier League,2025-26,2026-02-08,2026,LIVERPOOL,MANCHESTER CITY,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626934,Premier League,2025-26,2026-02-07,2026,MANCHESTER UNITED,TOTTENHAM HOTSPUR,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626935,Premier League,2025-26,2026-02-07,2026,NEWCASTLE UNITED,BRENTFORD,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626936,Premier League,2025-26,2026-02-07,2026,WOLVERHAMPTON,CHELSEA,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626937,Premier League,2025-26,2026-02-12,2026,BRENTFORD,ARSENAL,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626938,Premier League,2025-26,2026-02-10,2026,CHELSEA,LEEDS UNITED,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626939,Premier League,2025-26,2026-02-10,2026,EVERTON,BOURNEMOUTH,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626941,Premier League,2025-26,2026-02-11,2026,SUNDERLAND,LIVERPOOL,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626942,Premier League,2025-26,2026-02-10,2026,TOTTENHAM HOTSPUR,NEWCASTLE UNITED,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626943,Premier League,2025-26,2026-02-10,2026,WEST HAM UNITED,MANCHESTER UNITED,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626944,Premier League,2025-26,2026-02-11,2026,ASTON VILLA,BRIGHTON & HOVE ALBION,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626945,Premier League,2025-26,2026-02-11,2026,CRYSTAL PALACE,BURNLEY,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626946,Premier League,2025-26,2026-02-11,2026,MANCHESTER CITY,FULHAM,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626947,Premier League,2025-26,2026-02-21,2026,ASTON VILLA,LEEDS UNITED,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626948,Premier League,2025-26,2026-02-21,2026,BRENTFORD,BRIGHTON & HOVE ALBION,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626949,Premier League,2025-26,2026-02-21,2026,CHELSEA,BURNLEY,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626950,Premier League,2025-26,2026-02-22,2026,CRYSTAL PALACE,WOLVERHAMPTON,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626952,Premier League,2025-26,2026-02-21,2026,MANCHESTER CITY,NEWCASTLE UNITED,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626953,Premier League,2025-26,2026-02-22,2026,NOTTINGHAM FOREST,LIVERPOOL,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626954,Premier League,2025-26,2026-02-22,2026,SUNDERLAND,FULHAM,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626955,Premier League,2025-26,2026-02-22,2026,TOTTENHAM HOTSPUR,ARSENAL,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626957,Premier League,2025-26,2026-02-28,2026,BOURNEMOUTH,SUNDERLAND,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626958,Premier League,2025-26,2026-03-01,2026,ARSENAL,CHELSEA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626959,Premier League,2025-26,2026-03-01,2026,BRIGHTON & HOVE ALBION,NOTTINGHAM FOREST,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626960,Premier League,2025-26,2026-02-28,2026,BURNLEY,BRENTFORD,3,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626961,Premier League,2025-26,2026-03-01,2026,FULHAM,TOTTENHAM HOTSPUR,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626962,Premier League,2025-26,2026-02-28,2026,LEEDS UNITED,MANCHESTER CITY,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626963,Premier League,2025-26,2026-02-28,2026,LIVERPOOL,WEST HAM UNITED,5,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626964,Premier League,2025-26,2026-03-01,2026,MANCHESTER UNITED,CRYSTAL PALACE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626965,Premier League,2025-26,2026-02-28,2026,NEWCASTLE UNITED,EVERTON,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626966,Premier League,2025-26,2026-02-27,2026,WOLVERHAMPTON,ASTON VILLA,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626968,Premier League,2025-26,2026-03-04,2026,BRIGHTON & HOVE ALBION,ARSENAL,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626969,Premier League,2025-26,2026-03-03,2026,EVERTON,BURNLEY,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626970,Premier League,2025-26,2026-03-04,2026,FULHAM,WEST HAM UNITED,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626971,Premier League,2025-26,2026-03-03,2026,LEEDS UNITED,SUNDERLAND,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626972,Premier League,2025-26,2026-03-04,2026,NEWCASTLE UNITED,MANCHESTER UNITED,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626973,Premier League,2025-26,2026-03-05,2026,TOTTENHAM HOTSPUR,CRYSTAL PALACE,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626974,Premier League,2025-26,2026-03-03,2026,WOLVERHAMPTON,LIVERPOOL,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626975,Premier League,2025-26,2026-03-04,2026,ASTON VILLA,CHELSEA,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626976,Premier League,2025-26,2026-03-04,2026,MANCHESTER CITY,NOTTINGHAM FOREST,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626977,Premier League,2025-26,2026-03-14,2026,ARSENAL,EVERTON,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626980,Premier League,2025-26,2026-03-14,2026,CHELSEA,NEWCASTLE UNITED,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626982,Premier League,2025-26,2026-03-15,2026,LIVERPOOL,TOTTENHAM HOTSPUR,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626983,Premier League,2025-26,2026-03-15,2026,MANCHESTER UNITED,ASTON VILLA,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626985,Premier League,2025-26,2026-03-14,2026,SUNDERLAND,BRIGHTON & HOVE ALBION,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626986,Premier League,2025-26,2026-03-14,2026,WEST HAM UNITED,MANCHESTER CITY,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626987,Premier League,2025-26,2026-03-20,2026,BOURNEMOUTH,MANCHESTER UNITED,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626988,Premier League,2025-26,2026-03-22,2026,ASTON VILLA,WEST HAM UNITED,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626989,Premier League,2025-26,2026-03-21,2026,BRIGHTON & HOVE ALBION,LIVERPOOL,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626990,Premier League,2025-26,2026-03-21,2026,EVERTON,CHELSEA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626991,Premier League,2025-26,2026-03-21,2026,FULHAM,BURNLEY,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626994,Premier League,2025-26,2026-03-22,2026,NEWCASTLE UNITED,SUNDERLAND,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626995,Premier League,2025-26,2026-03-22,2026,TOTTENHAM HOTSPUR,NOTTINGHAM FOREST,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626996,Premier League,2025-26,2026-02-18,2026,WOLVERHAMPTON,ARSENAL,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626997,Premier League,2025-26,2026-04-11,2026,ARSENAL,BOURNEMOUTH,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626998,Premier League,2025-26,2026-04-11,2026,BRENTFORD,EVERTON,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,626999,Premier League,2025-26,2026-04-11,2026,BURNLEY,BRIGHTON & HOVE ALBION,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627000,Premier League,2025-26,2026-04-12,2026,CHELSEA,MANCHESTER CITY,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627001,Premier League,2025-26,2026-04-12,2026,CRYSTAL PALACE,NEWCASTLE UNITED,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627002,Premier League,2025-26,2026-04-11,2026,LIVERPOOL,FULHAM,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627003,Premier League,2025-26,2026-04-13,2026,MANCHESTER UNITED,LEEDS UNITED,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627004,Premier League,2025-26,2026-04-12,2026,NOTTINGHAM FOREST,ASTON VILLA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627005,Premier League,2025-26,2026-04-12,2026,SUNDERLAND,TOTTENHAM HOTSPUR,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,627006,Premier League,2025-26,2026-04-10,2026,WEST HAM UNITED,WOLVERHAMPTON,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631691,Bundesliga,2025-26,2025-11-29,2025,BAYER LEVERKUSEN,BORUSSIA DORTMUND,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631692,Bundesliga,2025-26,2025-11-30,2025,EINTRACHT FRANKFURT,VFL WOLFSBURG,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631693,Bundesliga,2025-26,2025-11-30,2025,SC FREIBURG,FSV MAINZ 05,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631694,Bundesliga,2025-26,2025-11-29,2025,WERDER BREMEN,1. FC KÖLN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631696,Bundesliga,2025-26,2025-11-29,2025,1. FC UNION BERLIN,HEIDENHEIM,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631697,Bundesliga,2025-26,2025-11-29,2025,1899 HOFFENHEIM,FC AUGSBURG,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631698,Bundesliga,2025-26,2025-11-30,2025,HAMBURGER SV,VFB STUTTGART,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631699,Bundesliga,2025-26,2025-12-07,2025,BORUSSIA DORTMUND,1899 HOFFENHEIM,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631700,Bundesliga,2025-26,2025-12-05,2025,FSV MAINZ 05,MÖNCHENGLADBACH,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631701,Bundesliga,2025-26,2025-12-06,2025,RB LEIPZIG,EINTRACHT FRANKFURT,6,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631702,Bundesliga,2025-26,2025-12-06,2025,VFB STUTTGART,BAYERN MUNICH,0,5,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631703,Bundesliga,2025-26,2025-12-06,2025,VFL WOLFSBURG,1. FC UNION BERLIN,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631704,Bundesliga,2025-26,2025-12-06,2025,FC AUGSBURG,BAYER LEVERKUSEN,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631705,Bundesliga,2025-26,2025-12-06,2025,HEIDENHEIM,SC FREIBURG,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631706,Bundesliga,2025-26,2025-12-06,2025,1. FC KÖLN,FC ST. PAULI,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631707,Bundesliga,2025-26,2025-12-07,2025,HAMBURGER SV,WERDER BREMEN,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631708,Bundesliga,2025-26,2025-12-14,2025,BAYERN MUNICH,FSV MAINZ 05,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631709,Bundesliga,2025-26,2025-12-13,2025,BAYER LEVERKUSEN,1. FC KÖLN,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631710,Bundesliga,2025-26,2025-12-13,2025,EINTRACHT FRANKFURT,FC AUGSBURG,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631711,Bundesliga,2025-26,2025-12-14,2025,SC FREIBURG,BORUSSIA DORTMUND,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631712,Bundesliga,2025-26,2025-12-14,2025,WERDER BREMEN,VFB STUTTGART,0,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631713,Bundesliga,2025-26,2025-12-13,2025,MÖNCHENGLADBACH,VFL WOLFSBURG,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631714,Bundesliga,2025-26,2025-12-12,2025,1. FC UNION BERLIN,RB LEIPZIG,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631715,Bundesliga,2025-26,2025-12-13,2025,FC ST. PAULI,HEIDENHEIM,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631716,Bundesliga,2025-26,2025-12-13,2025,1899 HOFFENHEIM,HAMBURGER SV,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631717,Bundesliga,2025-26,2025-12-19,2025,BORUSSIA DORTMUND,MÖNCHENGLADBACH,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631719,Bundesliga,2025-26,2025-12-20,2025,RB LEIPZIG,BAYER LEVERKUSEN,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631721,Bundesliga,2025-26,2025-12-20,2025,VFL WOLFSBURG,SC FREIBURG,3,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631723,Bundesliga,2025-26,2025-12-21,2025,HEIDENHEIM,BAYERN MUNICH,0,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631724,Bundesliga,2025-26,2025-12-20,2025,1. FC KÖLN,1. FC UNION BERLIN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631725,Bundesliga,2025-26,2025-12-20,2025,HAMBURGER SV,EINTRACHT FRANKFURT,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631726,Bundesliga,2025-26,2026-01-11,2026,BAYERN MUNICH,VFL WOLFSBURG,8,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631727,Bundesliga,2025-26,2026-01-10,2026,BAYER LEVERKUSEN,VFB STUTTGART,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631728,Bundesliga,2025-26,2026-01-09,2026,EINTRACHT FRANKFURT,BORUSSIA DORTMUND,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631729,Bundesliga,2025-26,2026-01-10,2026,SC FREIBURG,HAMBURGER SV,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631731,Bundesliga,2025-26,2026-01-11,2026,MÖNCHENGLADBACH,FC AUGSBURG,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631732,Bundesliga,2025-26,2026-01-10,2026,1. FC UNION BERLIN,FSV MAINZ 05,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631734,Bundesliga,2025-26,2026-01-10,2026,HEIDENHEIM,1. FC KÖLN,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631735,Bundesliga,2025-26,2026-01-13,2026,BORUSSIA DORTMUND,WERDER BREMEN,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631736,Bundesliga,2025-26,2026-01-13,2026,FSV MAINZ 05,HEIDENHEIM,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631737,Bundesliga,2025-26,2026-01-14,2026,RB LEIPZIG,SC FREIBURG,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631738,Bundesliga,2025-26,2026-01-13,2026,VFB STUTTGART,EINTRACHT FRANKFURT,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631739,Bundesliga,2025-26,2026-01-14,2026,VFL WOLFSBURG,FC ST. PAULI,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631740,Bundesliga,2025-26,2026-01-15,2026,FC AUGSBURG,1. FC UNION BERLIN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631741,Bundesliga,2025-26,2026-01-14,2026,1899 HOFFENHEIM,MÖNCHENGLADBACH,5,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631742,Bundesliga,2025-26,2026-01-14,2026,1. FC KÖLN,BAYERN MUNICH,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631744,Bundesliga,2025-26,2026-01-17,2026,BORUSSIA DORTMUND,FC ST. PAULI,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631745,Bundesliga,2025-26,2026-01-17,2026,RB LEIPZIG,BAYERN MUNICH,1,5,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631746,Bundesliga,2025-26,2026-01-16,2026,WERDER BREMEN,EINTRACHT FRANKFURT,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631747,Bundesliga,2025-26,2026-01-18,2026,VFB STUTTGART,1. FC UNION BERLIN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631748,Bundesliga,2025-26,2026-01-17,2026,VFL WOLFSBURG,HEIDENHEIM,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631749,Bundesliga,2025-26,2026-01-18,2026,FC AUGSBURG,SC FREIBURG,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631750,Bundesliga,2025-26,2026-01-17,2026,1899 HOFFENHEIM,BAYER LEVERKUSEN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631751,Bundesliga,2025-26,2026-01-17,2026,1. FC KÖLN,FSV MAINZ 05,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631753,Bundesliga,2025-26,2026-01-24,2026,BAYERN MUNICH,FC AUGSBURG,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631754,Bundesliga,2025-26,2026-01-24,2026,BAYER LEVERKUSEN,WERDER BREMEN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631756,Bundesliga,2025-26,2026-01-25,2026,SC FREIBURG,1. FC KÖLN,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631757,Bundesliga,2025-26,2026-01-24,2026,FSV MAINZ 05,VFL WOLFSBURG,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631758,Bundesliga,2025-26,2026-01-25,2026,MÖNCHENGLADBACH,VFB STUTTGART,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631759,Bundesliga,2025-26,2026-01-24,2026,1. FC UNION BERLIN,BORUSSIA DORTMUND,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631761,Bundesliga,2025-26,2026-01-24,2026,HEIDENHEIM,RB LEIPZIG,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631762,Bundesliga,2025-26,2026-01-31,2026,EINTRACHT FRANKFURT,BAYER LEVERKUSEN,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631763,Bundesliga,2025-26,2026-02-01,2026,BORUSSIA DORTMUND,HEIDENHEIM,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631764,Bundesliga,2025-26,2026-01-31,2026,RB LEIPZIG,FSV MAINZ 05,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631765,Bundesliga,2025-26,2026-01-31,2026,WERDER BREMEN,MÖNCHENGLADBACH,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631766,Bundesliga,2025-26,2026-02-01,2026,VFB STUTTGART,SC FREIBURG,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631767,Bundesliga,2025-26,2026-01-31,2026,FC AUGSBURG,FC ST. PAULI,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631768,Bundesliga,2025-26,2026-01-31,2026,1899 HOFFENHEIM,1. FC UNION BERLIN,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631769,Bundesliga,2025-26,2026-01-30,2026,1. FC KÖLN,VFL WOLFSBURG,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631770,Bundesliga,2025-26,2026-01-31,2026,HAMBURGER SV,BAYERN MUNICH,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631771,Bundesliga,2025-26,2026-02-08,2026,BAYERN MUNICH,1899 HOFFENHEIM,5,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631772,Bundesliga,2025-26,2026-02-07,2026,SC FREIBURG,WERDER BREMEN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631773,Bundesliga,2025-26,2026-02-07,2026,FSV MAINZ 05,FC AUGSBURG,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631774,Bundesliga,2025-26,2026-02-07,2026,MÖNCHENGLADBACH,BAYER LEVERKUSEN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631775,Bundesliga,2025-26,2026-02-07,2026,VFL WOLFSBURG,BORUSSIA DORTMUND,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631776,Bundesliga,2025-26,2026-02-06,2026,1. FC UNION BERLIN,EINTRACHT FRANKFURT,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631777,Bundesliga,2025-26,2026-02-07,2026,FC ST. PAULI,VFB STUTTGART,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631778,Bundesliga,2025-26,2026-02-07,2026,HEIDENHEIM,HAMBURGER SV,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631779,Bundesliga,2025-26,2026-02-08,2026,1. FC KÖLN,RB LEIPZIG,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631780,Bundesliga,2025-26,2026-02-14,2026,BAYER LEVERKUSEN,FC ST. PAULI,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631781,Bundesliga,2025-26,2026-02-14,2026,EINTRACHT FRANKFURT,MÖNCHENGLADBACH,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631782,Bundesliga,2025-26,2026-02-13,2026,BORUSSIA DORTMUND,FSV MAINZ 05,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631783,Bundesliga,2025-26,2026-02-15,2026,RB LEIPZIG,VFL WOLFSBURG,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631784,Bundesliga,2025-26,2026-02-14,2026,WERDER BREMEN,BAYERN MUNICH,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631785,Bundesliga,2025-26,2026-02-14,2026,VFB STUTTGART,1. FC KÖLN,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631787,Bundesliga,2025-26,2026-02-14,2026,1899 HOFFENHEIM,SC FREIBURG,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631788,Bundesliga,2025-26,2026-02-14,2026,HAMBURGER SV,1. FC UNION BERLIN,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631789,Bundesliga,2025-26,2026-02-21,2026,BAYERN MUNICH,EINTRACHT FRANKFURT,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631790,Bundesliga,2025-26,2026-02-22,2026,SC FREIBURG,MÖNCHENGLADBACH,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631791,Bundesliga,2025-26,2026-02-20,2026,FSV MAINZ 05,HAMBURGER SV,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631792,Bundesliga,2025-26,2026-02-21,2026,RB LEIPZIG,BORUSSIA DORTMUND,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631793,Bundesliga,2025-26,2026-02-21,2026,VFL WOLFSBURG,FC AUGSBURG,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631794,Bundesliga,2025-26,2026-02-21,2026,1. FC UNION BERLIN,BAYER LEVERKUSEN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631796,Bundesliga,2025-26,2026-02-22,2026,HEIDENHEIM,VFB STUTTGART,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631797,Bundesliga,2025-26,2026-02-21,2026,1. FC KÖLN,1899 HOFFENHEIM,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631798,Bundesliga,2025-26,2026-02-28,2026,BAYER LEVERKUSEN,FSV MAINZ 05,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631799,Bundesliga,2025-26,2026-03-01,2026,EINTRACHT FRANKFURT,SC FREIBURG,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631800,Bundesliga,2025-26,2026-02-28,2026,BORUSSIA DORTMUND,BAYERN MUNICH,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631801,Bundesliga,2025-26,2026-02-28,2026,WERDER BREMEN,HEIDENHEIM,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631802,Bundesliga,2025-26,2026-03-01,2026,VFB STUTTGART,VFL WOLFSBURG,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631803,Bundesliga,2025-26,2026-02-28,2026,MÖNCHENGLADBACH,1. FC UNION BERLIN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631804,Bundesliga,2025-26,2026-02-27,2026,FC AUGSBURG,1. FC KÖLN,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631805,Bundesliga,2025-26,2026-02-28,2026,1899 HOFFENHEIM,FC ST. PAULI,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631806,Bundesliga,2025-26,2026-03-01,2026,HAMBURGER SV,RB LEIPZIG,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631807,Bundesliga,2025-26,2026-03-06,2026,BAYERN MUNICH,MÖNCHENGLADBACH,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631808,Bundesliga,2025-26,2026-03-07,2026,SC FREIBURG,BAYER LEVERKUSEN,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631809,Bundesliga,2025-26,2026-03-07,2026,FSV MAINZ 05,VFB STUTTGART,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631810,Bundesliga,2025-26,2026-03-07,2026,RB LEIPZIG,FC AUGSBURG,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631811,Bundesliga,2025-26,2026-03-07,2026,VFL WOLFSBURG,HAMBURGER SV,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631812,Bundesliga,2025-26,2026-03-08,2026,1. FC UNION BERLIN,WERDER BREMEN,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631814,Bundesliga,2025-26,2026-03-07,2026,HEIDENHEIM,1899 HOFFENHEIM,2,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631815,Bundesliga,2025-26,2026-03-07,2026,1. FC KÖLN,BORUSSIA DORTMUND,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631816,Bundesliga,2025-26,2026-03-14,2026,BAYER LEVERKUSEN,BAYERN MUNICH,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631817,Bundesliga,2025-26,2026-03-14,2026,EINTRACHT FRANKFURT,HEIDENHEIM,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631818,Bundesliga,2025-26,2026-03-14,2026,BORUSSIA DORTMUND,FC AUGSBURG,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631819,Bundesliga,2025-26,2026-03-15,2026,SC FREIBURG,1. FC UNION BERLIN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631820,Bundesliga,2025-26,2026-03-15,2026,WERDER BREMEN,FSV MAINZ 05,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631821,Bundesliga,2025-26,2026-03-15,2026,VFB STUTTGART,RB LEIPZIG,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631822,Bundesliga,2025-26,2026-03-13,2026,MÖNCHENGLADBACH,FC ST. PAULI,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631823,Bundesliga,2025-26,2026-03-14,2026,1899 HOFFENHEIM,VFL WOLFSBURG,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631824,Bundesliga,2025-26,2026-03-14,2026,HAMBURGER SV,1. FC KÖLN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631825,Bundesliga,2025-26,2026-03-21,2026,BAYERN MUNICH,1. FC UNION BERLIN,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631826,Bundesliga,2025-26,2026-03-21,2026,BORUSSIA DORTMUND,HAMBURGER SV,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631828,Bundesliga,2025-26,2026-03-20,2026,RB LEIPZIG,1899 HOFFENHEIM,5,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631829,Bundesliga,2025-26,2026-03-21,2026,VFL WOLFSBURG,WERDER BREMEN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631830,Bundesliga,2025-26,2026-03-22,2026,FC AUGSBURG,VFB STUTTGART,2,5,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631831,Bundesliga,2025-26,2026-03-22,2026,FC ST. PAULI,SC FREIBURG,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631832,Bundesliga,2025-26,2026-03-21,2026,HEIDENHEIM,BAYER LEVERKUSEN,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631833,Bundesliga,2025-26,2026-03-21,2026,1. FC KÖLN,MÖNCHENGLADBACH,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631834,Bundesliga,2025-26,2026-04-04,2026,BAYER LEVERKUSEN,VFL WOLFSBURG,6,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631835,Bundesliga,2025-26,2026-04-05,2026,EINTRACHT FRANKFURT,1. FC KÖLN,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631836,Bundesliga,2025-26,2026-04-04,2026,SC FREIBURG,BAYERN MUNICH,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631837,Bundesliga,2025-26,2026-04-04,2026,WERDER BREMEN,RB LEIPZIG,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631838,Bundesliga,2025-26,2026-04-04,2026,VFB STUTTGART,BORUSSIA DORTMUND,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631839,Bundesliga,2025-26,2026-04-04,2026,MÖNCHENGLADBACH,HEIDENHEIM,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631840,Bundesliga,2025-26,2026-04-05,2026,1. FC UNION BERLIN,FC ST. PAULI,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631841,Bundesliga,2025-26,2026-04-04,2026,1899 HOFFENHEIM,FSV MAINZ 05,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631842,Bundesliga,2025-26,2026-04-04,2026,HAMBURGER SV,FC AUGSBURG,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631843,Bundesliga,2025-26,2026-04-11,2026,BORUSSIA DORTMUND,BAYER LEVERKUSEN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631844,Bundesliga,2025-26,2026-04-12,2026,FSV MAINZ 05,SC FREIBURG,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631845,Bundesliga,2025-26,2026-04-11,2026,RB LEIPZIG,MÖNCHENGLADBACH,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631846,Bundesliga,2025-26,2026-04-12,2026,VFB STUTTGART,HAMBURGER SV,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631847,Bundesliga,2025-26,2026-04-11,2026,VFL WOLFSBURG,EINTRACHT FRANKFURT,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631848,Bundesliga,2025-26,2026-04-10,2026,FC AUGSBURG,1899 HOFFENHEIM,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631849,Bundesliga,2025-26,2026-04-11,2026,FC ST. PAULI,BAYERN MUNICH,0,5,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631850,Bundesliga,2025-26,2026-04-11,2026,HEIDENHEIM,1. FC UNION BERLIN,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631851,Bundesliga,2025-26,2026-04-12,2026,1. FC KÖLN,WERDER BREMEN,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,631893,Bundesliga,2025-26,2026-05-16,2026,MÖNCHENGLADBACH,1899 HOFFENHEIM,4,0,3.0,0.0,0.0,0.0,3.0,0.0,True,True,False,False
+fox_soccer,632236,La Liga,2025-26,2025-12-22,2025,ATHLETIC,ESPANYOL,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632237,La Liga,2025-26,2025-12-21,2025,BETIS,GETAFE,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632238,La Liga,2025-26,2025-12-21,2025,ELCHE,RAYO VALLECANO,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632239,La Liga,2025-26,2025-12-20,2025,LEVANTE,REAL SOCIEDAD,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632240,La Liga,2025-26,2025-12-20,2025,REAL MADRID,SEVILLA,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632241,La Liga,2025-26,2025-12-20,2025,OSASUNA,ALAVÉS,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632242,La Liga,2025-26,2025-12-21,2025,GIRONA,ATLÉTICO MADRID,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632243,La Liga,2025-26,2025-12-21,2025,VILLARREAL,BARCELONA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632245,La Liga,2025-26,2025-12-19,2025,VALÈNCIA,MALLORCA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632246,La Liga,2025-26,2026-01-04,2026,ALAVÉS,OVIEDO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632247,La Liga,2025-26,2026-01-03,2026,CELTA VIGO,VALÈNCIA,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632248,La Liga,2025-26,2026-01-03,2026,ELCHE,VILLARREAL,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632249,La Liga,2025-26,2026-01-03,2026,OSASUNA,ATHLETIC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632250,La Liga,2025-26,2026-01-04,2026,REAL SOCIEDAD,ATLÉTICO MADRID,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632251,La Liga,2025-26,2026-01-03,2026,ESPANYOL,BARCELONA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632252,La Liga,2025-26,2026-01-04,2026,REAL MADRID,BETIS,5,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632253,La Liga,2025-26,2026-01-02,2026,RAYO VALLECANO,GETAFE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632254,La Liga,2025-26,2026-01-04,2026,MALLORCA,GIRONA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632255,La Liga,2025-26,2026-01-04,2026,SEVILLA,LEVANTE,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632256,La Liga,2025-26,2025-12-03,2025,ATHLETIC,REAL MADRID,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632257,La Liga,2025-26,2026-01-09,2026,GETAFE,REAL SOCIEDAD,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632258,La Liga,2025-26,2026-01-10,2026,GIRONA,OSASUNA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632259,La Liga,2025-26,2026-01-10,2026,VILLARREAL,ALAVÉS,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632260,La Liga,2025-26,2025-12-02,2025,BARCELONA,ATLÉTICO MADRID,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632261,La Liga,2025-26,2026-01-10,2026,OVIEDO,BETIS,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632262,La Liga,2025-26,2026-01-12,2026,SEVILLA,CELTA VIGO,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632263,La Liga,2025-26,2026-01-10,2026,VALÈNCIA,ELCHE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632264,La Liga,2025-26,2026-01-11,2026,LEVANTE,ESPANYOL,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632265,La Liga,2025-26,2026-01-11,2026,RAYO VALLECANO,MALLORCA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632266,La Liga,2025-26,2026-01-17,2026,BETIS,VILLARREAL,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632267,La Liga,2025-26,2026-01-18,2026,CELTA VIGO,RAYO VALLECANO,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632268,La Liga,2025-26,2026-01-19,2026,ELCHE,SEVILLA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632269,La Liga,2025-26,2026-01-16,2026,ESPANYOL,GIRONA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632270,La Liga,2025-26,2026-01-18,2026,GETAFE,VALÈNCIA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632271,La Liga,2025-26,2026-01-17,2026,OSASUNA,OVIEDO,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632272,La Liga,2025-26,2026-01-18,2026,ATLÉTICO MADRID,ALAVÉS,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632273,La Liga,2025-26,2026-01-17,2026,MALLORCA,ATHLETIC,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632274,La Liga,2025-26,2026-01-18,2026,REAL SOCIEDAD,BARCELONA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632275,La Liga,2025-26,2026-01-17,2026,REAL MADRID,LEVANTE,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632276,La Liga,2025-26,2026-01-25,2026,ALAVÉS,BETIS,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632277,La Liga,2025-26,2026-01-25,2026,ATLÉTICO MADRID,MALLORCA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632278,La Liga,2025-26,2026-01-25,2026,BARCELONA,OVIEDO,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632279,La Liga,2025-26,2026-01-24,2026,SEVILLA,ATHLETIC,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632280,La Liga,2025-26,2026-01-25,2026,REAL SOCIEDAD,CELTA VIGO,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632281,La Liga,2025-26,2026-01-23,2026,LEVANTE,ELCHE,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632282,La Liga,2025-26,2026-01-24,2026,VALÈNCIA,ESPANYOL,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632283,La Liga,2025-26,2026-01-26,2026,GIRONA,GETAFE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632284,La Liga,2025-26,2026-01-24,2026,RAYO VALLECANO,OSASUNA,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632285,La Liga,2025-26,2026-01-24,2026,VILLARREAL,REAL MADRID,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632286,La Liga,2025-26,2026-02-01,2026,ATHLETIC,REAL SOCIEDAD,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632287,La Liga,2025-26,2026-02-01,2026,BETIS,VALÈNCIA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632288,La Liga,2025-26,2026-02-02,2026,MALLORCA,SEVILLA,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632289,La Liga,2025-26,2026-01-31,2026,OSASUNA,VILLARREAL,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632290,La Liga,2025-26,2026-01-30,2026,ESPANYOL,ALAVÉS,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632292,La Liga,2025-26,2026-01-31,2026,ELCHE,BARCELONA,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632294,La Liga,2025-26,2026-01-31,2026,OVIEDO,GIRONA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632295,La Liga,2025-26,2026-02-01,2026,REAL MADRID,RAYO VALLECANO,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632296,La Liga,2025-26,2026-02-08,2026,ALAVÉS,GETAFE,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632297,La Liga,2025-26,2026-02-08,2026,ATHLETIC,LEVANTE,4,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632298,La Liga,2025-26,2026-02-08,2026,ATLÉTICO MADRID,BETIS,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632299,La Liga,2025-26,2026-02-07,2026,BARCELONA,MALLORCA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632300,La Liga,2025-26,2026-02-06,2026,CELTA VIGO,OSASUNA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632301,La Liga,2025-26,2026-02-07,2026,REAL SOCIEDAD,ELCHE,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632302,La Liga,2025-26,2026-02-09,2026,VILLARREAL,ESPANYOL,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632303,La Liga,2025-26,2026-02-08,2026,SEVILLA,GIRONA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632304,La Liga,2025-26,2026-02-08,2026,VALÈNCIA,REAL MADRID,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632307,La Liga,2025-26,2026-02-14,2026,GETAFE,VILLARREAL,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632308,La Liga,2025-26,2026-02-15,2026,LEVANTE,VALÈNCIA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632309,La Liga,2025-26,2026-02-14,2026,REAL MADRID,REAL SOCIEDAD,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632310,La Liga,2025-26,2026-02-14,2026,SEVILLA,ALAVÉS,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632311,La Liga,2025-26,2026-02-15,2026,OVIEDO,ATHLETIC,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632312,La Liga,2025-26,2026-02-15,2026,RAYO VALLECANO,ATLÉTICO MADRID,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632313,La Liga,2025-26,2026-02-16,2026,GIRONA,BARCELONA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632314,La Liga,2025-26,2026-02-15,2026,MALLORCA,BETIS,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632315,La Liga,2025-26,2026-02-14,2026,ESPANYOL,CELTA VIGO,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632316,La Liga,2025-26,2026-02-23,2026,ALAVÉS,GIRONA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632317,La Liga,2025-26,2026-02-20,2026,ATHLETIC,ELCHE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632318,La Liga,2025-26,2026-02-21,2026,ATLÉTICO MADRID,ESPANYOL,4,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632319,La Liga,2025-26,2026-02-22,2026,BARCELONA,LEVANTE,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632320,La Liga,2025-26,2026-02-21,2026,BETIS,RAYO VALLECANO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632321,La Liga,2025-26,2026-02-22,2026,CELTA VIGO,MALLORCA,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632322,La Liga,2025-26,2026-02-22,2026,GETAFE,SEVILLA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632323,La Liga,2025-26,2026-02-21,2026,OSASUNA,REAL MADRID,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632324,La Liga,2025-26,2026-02-22,2026,VILLARREAL,VALÈNCIA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632325,La Liga,2025-26,2026-02-21,2026,REAL SOCIEDAD,OVIEDO,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632326,La Liga,2025-26,2026-02-28,2026,BARCELONA,VILLARREAL,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632327,La Liga,2025-26,2026-03-01,2026,BETIS,SEVILLA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632328,La Liga,2025-26,2026-03-01,2026,ELCHE,ESPANYOL,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632329,La Liga,2025-26,2026-02-28,2026,MALLORCA,REAL SOCIEDAD,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632330,La Liga,2025-26,2026-02-27,2026,LEVANTE,ALAVÉS,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632331,La Liga,2025-26,2026-02-28,2026,RAYO VALLECANO,ATHLETIC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632332,La Liga,2025-26,2026-02-28,2026,OVIEDO,ATLÉTICO MADRID,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632333,La Liga,2025-26,2026-03-01,2026,GIRONA,CELTA VIGO,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632334,La Liga,2025-26,2026-03-02,2026,REAL MADRID,GETAFE,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632335,La Liga,2025-26,2026-03-01,2026,VALÈNCIA,OSASUNA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632336,La Liga,2025-26,2026-03-07,2026,ATHLETIC,BARCELONA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632337,La Liga,2025-26,2026-03-07,2026,ATLÉTICO MADRID,REAL SOCIEDAD,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632338,La Liga,2025-26,2026-03-06,2026,CELTA VIGO,REAL MADRID,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632339,La Liga,2025-26,2026-03-09,2026,ESPANYOL,OVIEDO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632340,La Liga,2025-26,2026-03-08,2026,VALÈNCIA,ALAVÉS,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632341,La Liga,2025-26,2026-03-08,2026,GETAFE,BETIS,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632342,La Liga,2025-26,2026-03-08,2026,VILLARREAL,ELCHE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632343,La Liga,2025-26,2026-03-07,2026,LEVANTE,GIRONA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632344,La Liga,2025-26,2026-03-07,2026,OSASUNA,MALLORCA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632345,La Liga,2025-26,2026-03-08,2026,SEVILLA,RAYO VALLECANO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632346,La Liga,2025-26,2026-03-13,2026,ALAVÉS,VILLARREAL,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632347,La Liga,2025-26,2026-03-14,2026,ATLÉTICO MADRID,GETAFE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632348,La Liga,2025-26,2026-03-15,2026,BARCELONA,SEVILLA,5,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632349,La Liga,2025-26,2026-03-15,2026,BETIS,CELTA VIGO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632350,La Liga,2025-26,2026-03-14,2026,OVIEDO,VALÈNCIA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632351,La Liga,2025-26,2026-03-14,2026,GIRONA,ATHLETIC,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632352,La Liga,2025-26,2026-03-14,2026,REAL MADRID,ELCHE,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632353,La Liga,2025-26,2026-03-15,2026,MALLORCA,ESPANYOL,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632354,La Liga,2025-26,2026-03-16,2026,RAYO VALLECANO,LEVANTE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632355,La Liga,2025-26,2026-03-15,2026,REAL SOCIEDAD,OSASUNA,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632356,La Liga,2025-26,2026-03-22,2026,ATHLETIC,BETIS,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632357,La Liga,2025-26,2026-03-22,2026,BARCELONA,RAYO VALLECANO,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632359,La Liga,2025-26,2026-03-21,2026,ESPANYOL,GETAFE,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632360,La Liga,2025-26,2026-03-21,2026,LEVANTE,OVIEDO,4,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632361,La Liga,2025-26,2026-03-21,2026,SEVILLA,VALÈNCIA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632362,La Liga,2025-26,2026-03-22,2026,CELTA VIGO,ALAVÉS,3,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632363,La Liga,2025-26,2026-03-22,2026,REAL MADRID,ATLÉTICO MADRID,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632364,La Liga,2025-26,2026-03-21,2026,OSASUNA,GIRONA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632365,La Liga,2025-26,2026-03-20,2026,VILLARREAL,REAL SOCIEDAD,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632366,La Liga,2025-26,2026-04-05,2026,ALAVÉS,OSASUNA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632367,La Liga,2025-26,2026-04-04,2026,ATLÉTICO MADRID,BARCELONA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632369,La Liga,2025-26,2026-04-06,2026,GIRONA,VILLARREAL,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632370,La Liga,2025-26,2026-04-04,2026,MALLORCA,REAL MADRID,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632371,La Liga,2025-26,2026-04-05,2026,OVIEDO,SEVILLA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632372,La Liga,2025-26,2026-04-05,2026,GETAFE,ATHLETIC,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632373,La Liga,2025-26,2026-04-05,2026,VALÈNCIA,CELTA VIGO,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632375,La Liga,2025-26,2026-04-04,2026,REAL SOCIEDAD,LEVANTE,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632376,La Liga,2025-26,2026-04-12,2026,ATHLETIC,VILLARREAL,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632377,La Liga,2025-26,2026-04-11,2026,BARCELONA,ESPANYOL,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632378,La Liga,2025-26,2026-04-12,2026,CELTA VIGO,OVIEDO,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632379,La Liga,2025-26,2026-04-11,2026,ELCHE,VALÈNCIA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632380,La Liga,2025-26,2026-04-12,2026,MALLORCA,RAYO VALLECANO,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632381,La Liga,2025-26,2026-04-11,2026,REAL SOCIEDAD,ALAVÉS,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632382,La Liga,2025-26,2026-04-11,2026,SEVILLA,ATLÉTICO MADRID,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632383,La Liga,2025-26,2026-04-12,2026,OSASUNA,BETIS,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632384,La Liga,2025-26,2026-04-13,2026,LEVANTE,GETAFE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632385,La Liga,2025-26,2026-04-10,2026,REAL MADRID,GIRONA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,632402,La Liga,2025-26,2026-04-22,2026,ELCHE,ATLÉTICO MADRID,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625356,Serie A,2025-26,2025-12-21,2025,SASSUOLO,TORINO,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625358,Serie A,2025-26,2025-12-21,2025,CAGLIARI,SC PISA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625360,Serie A,2025-26,2025-12-27,2025,UDINESE,LAZIO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625362,Serie A,2025-26,2025-12-29,2025,ROMA,GENOA,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625363,Serie A,2025-26,2025-12-27,2025,SC PISA,JUVENTUS,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625364,Serie A,2025-26,2025-12-27,2025,PARMA,FIORENTINA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625365,Serie A,2025-26,2025-12-28,2025,AC MILAN,VERONA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625366,Serie A,2025-26,2025-12-27,2025,US LECCE,COMO 1907,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625367,Serie A,2025-26,2025-12-28,2025,BOLOGNA,SASSUOLO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625368,Serie A,2025-26,2025-12-28,2025,ATALANTA,INTER MILAN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625369,Serie A,2025-26,2026-01-03,2026,ATALANTA,ROMA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625370,Serie A,2025-26,2026-01-04,2026,VERONA,TORINO,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625371,Serie A,2025-26,2026-01-03,2026,SASSUOLO,PARMA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625372,Serie A,2025-26,2026-01-04,2026,LAZIO,NAPOLI,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625373,Serie A,2025-26,2026-01-03,2026,JUVENTUS,US LECCE,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625374,Serie A,2025-26,2026-01-04,2026,INTER MILAN,BOLOGNA,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625375,Serie A,2025-26,2026-01-03,2026,GENOA,SC PISA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625376,Serie A,2025-26,2026-01-04,2026,FIORENTINA,US CREMONESE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625377,Serie A,2025-26,2026-01-03,2026,COMO 1907,UDINESE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625378,Serie A,2025-26,2026-01-02,2026,CAGLIARI,AC MILAN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625379,Serie A,2025-26,2026-01-07,2026,BOLOGNA,ATALANTA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625381,Serie A,2025-26,2026-01-07,2026,LAZIO,FIORENTINA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625382,Serie A,2025-26,2026-01-06,2026,US LECCE,ROMA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625384,Serie A,2025-26,2026-01-07,2026,NAPOLI,VERONA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625385,Serie A,2025-26,2026-01-07,2026,PARMA,INTER MILAN,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625387,Serie A,2025-26,2026-01-06,2026,SASSUOLO,JUVENTUS,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625388,Serie A,2025-26,2026-01-07,2026,TORINO,UDINESE,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625389,Serie A,2025-26,2026-01-10,2026,ATALANTA,TORINO,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625390,Serie A,2025-26,2026-01-10,2026,COMO 1907,BOLOGNA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625391,Serie A,2025-26,2026-01-11,2026,FIORENTINA,AC MILAN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625392,Serie A,2025-26,2026-01-12,2026,GENOA,CAGLIARI,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625393,Serie A,2025-26,2026-01-11,2026,INTER MILAN,NAPOLI,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625394,Serie A,2025-26,2026-01-12,2026,JUVENTUS,US CREMONESE,5,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625395,Serie A,2025-26,2026-01-11,2026,US LECCE,PARMA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625396,Serie A,2025-26,2026-01-10,2026,ROMA,SASSUOLO,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625397,Serie A,2025-26,2026-01-10,2026,UDINESE,SC PISA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625398,Serie A,2025-26,2026-01-11,2026,VERONA,LAZIO,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625399,Serie A,2025-26,2026-01-18,2026,BOLOGNA,FIORENTINA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625400,Serie A,2025-26,2026-01-17,2026,CAGLIARI,JUVENTUS,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625402,Serie A,2025-26,2026-01-19,2026,LAZIO,COMO 1907,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625403,Serie A,2025-26,2026-01-18,2026,AC MILAN,US LECCE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625404,Serie A,2025-26,2026-01-17,2026,NAPOLI,SASSUOLO,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625406,Serie A,2025-26,2026-01-16,2026,SC PISA,ATALANTA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625407,Serie A,2025-26,2026-01-18,2026,TORINO,ROMA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625408,Serie A,2025-26,2026-01-17,2026,UDINESE,INTER MILAN,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625409,Serie A,2025-26,2026-01-25,2026,ATALANTA,PARMA,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625410,Serie A,2025-26,2026-01-24,2026,COMO 1907,TORINO,6,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625411,Serie A,2025-26,2026-01-24,2026,FIORENTINA,CAGLIARI,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625412,Serie A,2025-26,2026-01-25,2026,GENOA,BOLOGNA,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625413,Serie A,2025-26,2026-01-23,2026,INTER MILAN,SC PISA,6,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625414,Serie A,2025-26,2026-01-25,2026,JUVENTUS,NAPOLI,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625416,Serie A,2025-26,2026-01-25,2026,ROMA,AC MILAN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625417,Serie A,2025-26,2026-01-25,2026,SASSUOLO,US CREMONESE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625418,Serie A,2025-26,2026-01-26,2026,VERONA,UDINESE,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625420,Serie A,2025-26,2026-01-31,2026,CAGLIARI,VERONA,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625422,Serie A,2025-26,2026-02-01,2026,US CREMONESE,INTER MILAN,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625423,Serie A,2025-26,2026-01-30,2026,LAZIO,GENOA,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625424,Serie A,2025-26,2026-01-31,2026,NAPOLI,FIORENTINA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625425,Serie A,2025-26,2026-02-01,2026,PARMA,JUVENTUS,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625426,Serie A,2025-26,2026-01-31,2026,SC PISA,SASSUOLO,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625427,Serie A,2025-26,2026-02-01,2026,TORINO,US LECCE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625428,Serie A,2025-26,2026-02-02,2026,UDINESE,ROMA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625429,Serie A,2025-26,2026-02-09,2026,ATALANTA,US CREMONESE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625430,Serie A,2025-26,2026-02-08,2026,BOLOGNA,PARMA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625431,Serie A,2025-26,2026-02-07,2026,FIORENTINA,TORINO,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625432,Serie A,2025-26,2026-02-07,2026,GENOA,NAPOLI,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625433,Serie A,2025-26,2026-02-08,2026,JUVENTUS,LAZIO,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625434,Serie A,2025-26,2026-02-08,2026,US LECCE,UDINESE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625436,Serie A,2025-26,2026-02-09,2026,ROMA,CAGLIARI,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625437,Serie A,2025-26,2026-02-08,2026,SASSUOLO,INTER MILAN,0,5,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625439,Serie A,2025-26,2026-02-16,2026,CAGLIARI,US LECCE,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625440,Serie A,2025-26,2026-02-14,2026,COMO 1907,FIORENTINA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625442,Serie A,2025-26,2026-02-14,2026,INTER MILAN,JUVENTUS,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625443,Serie A,2025-26,2026-02-14,2026,LAZIO,ATALANTA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625444,Serie A,2025-26,2026-02-15,2026,NAPOLI,ROMA,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625445,Serie A,2025-26,2026-02-15,2026,PARMA,VERONA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625446,Serie A,2025-26,2026-02-13,2026,SC PISA,AC MILAN,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625447,Serie A,2025-26,2026-02-15,2026,TORINO,BOLOGNA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625448,Serie A,2025-26,2026-02-15,2026,UDINESE,SASSUOLO,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625449,Serie A,2025-26,2026-02-22,2026,ATALANTA,NAPOLI,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625450,Serie A,2025-26,2026-02-23,2026,BOLOGNA,UDINESE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625452,Serie A,2025-26,2026-02-23,2026,FIORENTINA,SC PISA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625453,Serie A,2025-26,2026-02-22,2026,GENOA,TORINO,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625454,Serie A,2025-26,2026-02-21,2026,JUVENTUS,COMO 1907,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625455,Serie A,2025-26,2026-02-21,2026,US LECCE,INTER MILAN,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625456,Serie A,2025-26,2026-02-22,2026,AC MILAN,PARMA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625457,Serie A,2025-26,2026-02-22,2026,ROMA,US CREMONESE,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625458,Serie A,2025-26,2026-02-20,2026,SASSUOLO,VERONA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625459,Serie A,2025-26,2026-02-28,2026,COMO 1907,US LECCE,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625460,Serie A,2025-26,2026-03-01,2026,US CREMONESE,AC MILAN,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625461,Serie A,2025-26,2026-02-28,2026,INTER MILAN,GENOA,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625462,Serie A,2025-26,2026-02-27,2026,PARMA,CAGLIARI,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625463,Serie A,2025-26,2026-03-02,2026,SC PISA,BOLOGNA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625464,Serie A,2025-26,2026-03-01,2026,ROMA,JUVENTUS,3,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625465,Serie A,2025-26,2026-03-01,2026,SASSUOLO,ATALANTA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625466,Serie A,2025-26,2026-03-01,2026,TORINO,LAZIO,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625467,Serie A,2025-26,2026-03-02,2026,UDINESE,FIORENTINA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625468,Serie A,2025-26,2026-02-28,2026,VERONA,NAPOLI,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625469,Serie A,2025-26,2026-03-07,2026,ATALANTA,UDINESE,2,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625470,Serie A,2025-26,2026-03-08,2026,BOLOGNA,VERONA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625471,Serie A,2025-26,2026-03-07,2026,CAGLIARI,COMO 1907,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625473,Serie A,2025-26,2026-03-08,2026,GENOA,ROMA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625474,Serie A,2025-26,2026-03-07,2026,JUVENTUS,SC PISA,4,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625475,Serie A,2025-26,2026-03-09,2026,LAZIO,SASSUOLO,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625476,Serie A,2025-26,2026-03-08,2026,US LECCE,US CREMONESE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625477,Serie A,2025-26,2026-03-08,2026,AC MILAN,INTER MILAN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625478,Serie A,2025-26,2026-03-06,2026,NAPOLI,TORINO,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625479,Serie A,2025-26,2026-03-15,2026,COMO 1907,ROMA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625480,Serie A,2025-26,2026-03-16,2026,US CREMONESE,FIORENTINA,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625481,Serie A,2025-26,2026-03-14,2026,INTER MILAN,ATALANTA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625482,Serie A,2025-26,2026-03-15,2026,LAZIO,AC MILAN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625483,Serie A,2025-26,2026-03-14,2026,NAPOLI,US LECCE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625484,Serie A,2025-26,2026-03-15,2026,SC PISA,CAGLIARI,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625485,Serie A,2025-26,2026-03-15,2026,SASSUOLO,BOLOGNA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625486,Serie A,2025-26,2026-03-13,2026,TORINO,PARMA,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625487,Serie A,2025-26,2026-03-14,2026,UDINESE,JUVENTUS,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625488,Serie A,2025-26,2026-03-15,2026,VERONA,GENOA,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625489,Serie A,2025-26,2026-03-22,2026,ATALANTA,VERONA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625490,Serie A,2025-26,2026-03-22,2026,BOLOGNA,LAZIO,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625491,Serie A,2025-26,2026-03-20,2026,CAGLIARI,NAPOLI,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625492,Serie A,2025-26,2026-03-22,2026,COMO 1907,SC PISA,5,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625493,Serie A,2025-26,2026-03-22,2026,FIORENTINA,INTER MILAN,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625494,Serie A,2025-26,2026-03-20,2026,GENOA,UDINESE,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625495,Serie A,2025-26,2026-03-21,2026,JUVENTUS,SASSUOLO,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625496,Serie A,2025-26,2026-03-21,2026,AC MILAN,TORINO,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625497,Serie A,2025-26,2026-03-21,2026,PARMA,US CREMONESE,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625498,Serie A,2025-26,2026-03-22,2026,ROMA,US LECCE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625499,Serie A,2025-26,2026-04-05,2026,US CREMONESE,BOLOGNA,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625500,Serie A,2025-26,2026-04-05,2026,INTER MILAN,ROMA,5,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625501,Serie A,2025-26,2026-04-06,2026,JUVENTUS,GENOA,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625502,Serie A,2025-26,2026-04-04,2026,LAZIO,PARMA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625503,Serie A,2025-26,2026-04-06,2026,US LECCE,ATALANTA,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625504,Serie A,2025-26,2026-04-06,2026,NAPOLI,AC MILAN,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625505,Serie A,2025-26,2026-04-05,2026,SC PISA,TORINO,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625506,Serie A,2025-26,2026-04-04,2026,SASSUOLO,CAGLIARI,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625508,Serie A,2025-26,2026-04-04,2026,VERONA,FIORENTINA,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625509,Serie A,2025-26,2026-04-11,2026,ATALANTA,JUVENTUS,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625510,Serie A,2025-26,2026-04-12,2026,BOLOGNA,US LECCE,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625511,Serie A,2025-26,2026-04-11,2026,CAGLIARI,US CREMONESE,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625512,Serie A,2025-26,2026-04-12,2026,COMO 1907,INTER MILAN,3,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625513,Serie A,2025-26,2026-04-13,2026,FIORENTINA,LAZIO,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625514,Serie A,2025-26,2026-04-12,2026,GENOA,SASSUOLO,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625515,Serie A,2025-26,2026-04-11,2026,AC MILAN,UDINESE,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625516,Serie A,2025-26,2026-04-12,2026,PARMA,NAPOLI,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625517,Serie A,2025-26,2026-04-10,2026,ROMA,SC PISA,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,625518,Serie A,2025-26,2026-04-11,2026,TORINO,VERONA,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644320,UEFA Champions League,2025-26,2025-12-10,2025,CLUB BRUGGE,ARSENAL,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644321,UEFA Champions League,2025-26,2025-12-10,2025,JUVENTUS,PAFOS FC,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644322,UEFA Champions League,2025-26,2025-12-10,2025,REAL MADRID,MANCHESTER CITY,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644323,UEFA Champions League,2025-26,2025-12-10,2025,BENFICA,NAPOLI,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644324,UEFA Champions League,2025-26,2026-01-20,2026,KAIRAT,CLUB BRUGGE,1,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644325,UEFA Champions League,2025-26,2026-01-20,2026,BODO/GLIMT,MANCHESTER CITY,3,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644326,UEFA Champions League,2025-26,2026-01-20,2026,FC COPENHAGEN,NAPOLI,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644327,UEFA Champions League,2025-26,2026-01-20,2026,INTER MILAN,ARSENAL,1,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644328,UEFA Champions League,2025-26,2026-01-20,2026,OLYMPIACOS,BAYER LEVERKUSEN,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644329,UEFA Champions League,2025-26,2026-01-20,2026,REAL MADRID,MONACO,6,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644330,UEFA Champions League,2025-26,2026-01-20,2026,SPORTING CP,PARIS SG,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644331,UEFA Champions League,2025-26,2026-01-20,2026,TOTTENHAM HOTSPUR,BORUSSIA DORTMUND,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644332,UEFA Champions League,2025-26,2026-01-20,2026,VILLARREAL,AJAX,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644333,UEFA Champions League,2025-26,2026-01-21,2026,GALATASARAY,ATLÉTICO MADRID,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644334,UEFA Champions League,2025-26,2026-01-21,2026,FK QARABAG,EINTRACHT FRANKFURT,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644335,UEFA Champions League,2025-26,2026-01-21,2026,BAYERN MUNICH,UNION SAINT-GILLOISE,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644336,UEFA Champions League,2025-26,2026-01-21,2026,SLAVIA PRAGUE,BARCELONA,2,4,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644337,UEFA Champions League,2025-26,2026-01-21,2026,MARSEILLE,LIVERPOOL,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644338,UEFA Champions League,2025-26,2026-01-21,2026,NEWCASTLE UNITED,PSV EINDHOVEN,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644340,UEFA Champions League,2025-26,2026-01-21,2026,CHELSEA,PAFOS FC,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644341,UEFA Champions League,2025-26,2026-01-21,2026,ATALANTA,ATHLETIC,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644342,UEFA Champions League,2025-26,2026-01-28,2026,NAPOLI,CHELSEA,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644343,UEFA Champions League,2025-26,2026-01-28,2026,BENFICA,REAL MADRID,4,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644344,UEFA Champions League,2025-26,2026-01-28,2026,UNION SAINT-GILLOISE,ATALANTA,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644345,UEFA Champions League,2025-26,2026-01-28,2026,PSV EINDHOVEN,BAYERN MUNICH,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644346,UEFA Champions League,2025-26,2026-01-28,2026,PARIS SG,NEWCASTLE UNITED,1,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644347,UEFA Champions League,2025-26,2026-01-28,2026,PAFOS FC,SLAVIA PRAGUE,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644348,UEFA Champions League,2025-26,2026-01-28,2026,MANCHESTER CITY,GALATASARAY,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644349,UEFA Champions League,2025-26,2026-01-28,2026,LIVERPOOL,FK QARABAG,6,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644350,UEFA Champions League,2025-26,2026-01-28,2026,BARCELONA,FC COPENHAGEN,4,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644351,UEFA Champions League,2025-26,2026-01-28,2026,EINTRACHT FRANKFURT,TOTTENHAM HOTSPUR,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644352,UEFA Champions League,2025-26,2026-01-28,2026,CLUB BRUGGE,MARSEILLE,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644353,UEFA Champions League,2025-26,2026-01-28,2026,BORUSSIA DORTMUND,INTER MILAN,0,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644354,UEFA Champions League,2025-26,2026-01-28,2026,BAYER LEVERKUSEN,VILLARREAL,3,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644355,UEFA Champions League,2025-26,2026-01-28,2026,ATLÉTICO MADRID,BODO/GLIMT,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644356,UEFA Champions League,2025-26,2026-01-28,2026,ATHLETIC,SPORTING CP,2,3,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644358,UEFA Champions League,2025-26,2026-01-28,2026,ARSENAL,KAIRAT,3,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644359,UEFA Champions League,2025-26,2026-01-28,2026,AJAX,OLYMPIACOS,1,2,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644493,La Liga,2025-26,2025-10-03,2025,OSASUNA,GETAFE,2,1,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,644495,OTHER:ligue1,2025-26,2025-10-03,2025,PARIS FC,LORIENT,2,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,878315,OTHER:eredivisie,2026-27,2026-10-25,2026,FORTUNA SITTARD,EXCELSIOR,1,0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,False,False
+fox_soccer,647300,MLS,2026,2026-09-05,2026,FC CINCINNATI,D.C. UNITED,,,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,False
+fox_soccer,647359,MLS,2026,2026-09-26,2026,CHARLOTTE FC,CHICAGO FIRE,0,1,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False

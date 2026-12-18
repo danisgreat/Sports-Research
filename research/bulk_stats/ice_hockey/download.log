@@ -1,0 +1,1148 @@
+200 https://liiga.fi/api/v2/standings/?season=2022
+200 https://liiga.fi/api/v2/games?tournament=runkosarja&season=2022
+200 https://liiga.fi/api/v2/games?tournament=playoffs&season=2022
+200 https://liiga.fi/api/v2/standings/?season=2023
+200 https://liiga.fi/api/v2/games?tournament=runkosarja&season=2023
+200 https://liiga.fi/api/v2/games?tournament=playoffs&season=2023
+200 https://liiga.fi/api/v2/standings/?season=2024
+200 https://liiga.fi/api/v2/games?tournament=runkosarja&season=2024
+200 https://liiga.fi/api/v2/games?tournament=playoffs&season=2024
+200 https://liiga.fi/api/v2/standings/?season=2025
+200 https://liiga.fi/api/v2/games?tournament=runkosarja&season=2025
+200 https://liiga.fi/api/v2/games?tournament=playoffs&season=2025
+200 https://liiga.fi/api/v2/standings/?season=2027
+200 https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+game urls: 5626 total, 5624 to fetch
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py:39: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if i % 100 == 0: print(f"{i}/{len(left)} {datetime.utcnow().isoformat(timespec='seconds')}", flush=True)
+100/5624 2026-12-06T01:17:07
+200/5624 2026-12-06T01:20:14
+300/5624 2026-12-06T01:23:16
+400/5624 2026-12-06T01:26:22
+500/5624 2026-12-06T01:29:25
+600/5624 2026-12-06T01:32:32
+700/5624 2026-12-06T01:35:35
+800/5624 2026-12-06T01:38:39
+900/5624 2026-12-06T01:41:44
+1000/5624 2026-12-06T01:44:47
+1100/5624 2026-12-06T01:47:49
+1200/5624 2026-12-06T01:50:50
+1300/5624 2026-12-06T01:53:56
+1400/5624 2026-12-06T01:56:58
+1500/5624 2026-12-06T02:00:03
+1600/5624 2026-12-06T02:03:06
+1700/5624 2026-12-06T02:06:12
+1800/5624 2026-12-06T02:09:13
+1900/5624 2026-12-06T02:12:18
+2000/5624 2026-12-06T02:15:25
+2100/5624 2026-12-06T02:18:31
+2200/5624 2026-12-06T02:21:35
+2300/5624 2026-12-06T02:24:36
+2400/5624 2026-12-06T02:27:38
+2500/5624 2026-12-06T02:30:48
+2600/5624 2026-12-06T02:33:55
+2700/5624 2026-12-06T02:37:02
+2800/5624 2026-12-06T02:40:07
+2900/5624 2026-12-06T02:43:14
+3000/5624 2026-12-06T02:46:19
+3100/5624 2026-12-06T02:49:26
+=== resumed 2026-12-06T02:51:29Z on coordinator clearance ===
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2022
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2022
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2023
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2023
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2024
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2024
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2025
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2025
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2026
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2026
+200 https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5646 total, 2503 to fetch
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py:39: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if i % 100 == 0: print(f"{i}/{len(left)} {datetime.utcnow().isoformat(timespec='seconds')}", flush=True)
+100/2503 2026-12-06T02:54:59
+200/2503 2026-12-06T02:58:03
+300/2503 2026-12-06T03:01:13
+400/2503 2026-12-06T03:04:21
+500/2503 2026-12-06T03:07:30
+600/2503 2026-12-06T03:10:38
+700/2503 2026-12-06T03:13:46
+800/2503 2026-12-06T03:16:54
+900/2503 2026-12-06T03:19:55
+1000/2503 2026-12-06T03:22:54
+1100/2503 2026-12-06T03:25:56
+1200/2503 2026-12-06T03:28:59
+1300/2503 2026-12-06T03:32:04
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py", line 42, in <module>
+    try: main()
+         ~~~~^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py", line 37, in main
+    s, _ = fetch.get(u)
+           ~~~~~~~~~^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/fetch.py", line 20, in get
+    with urllib.request.urlopen(req, timeout=45) as r: status, body = r.status, r.read()
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1335, in do_open
+    r = h.getresponse()
+  File "/usr/local/lib/python3.13/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1327, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1161, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+=== restarted 2026-12-06T03:41:25Z after one connection reset (no HTTP error) ===
+game urls: 5646 total, 1175 to fetch
+/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py:39: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  if i % 100 == 0: print(f"{i}/{len(left)} {datetime.utcnow().isoformat(timespec='seconds')}", flush=True)
+100/1175 2026-12-06T03:44:27
+200/1175 2026-12-06T03:47:35
+300/1175 2026-12-06T03:50:35
+400/1175 2026-12-06T03:53:41
+500/1175 2026-12-06T03:56:49
+600/1175 2026-12-06T03:59:52
+700/1175 2026-12-06T04:03:02
+800/1175 2026-12-06T04:06:38
+900/1175 2026-12-06T04:10:13
+1000/1175 2026-12-06T04:13:47
+1100/1175 2026-12-06T04:17:24
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 20 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1331, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1386, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1432, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1381, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1141, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1085, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1527, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 471, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/ssl.py", line 1099, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1395, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py", line 55, in <module>
+    try: main()
+         ~~~~^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py", line 37, in main
+    fresh(f"{B}/{t}")
+    ~~~~~^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/download_liiga.py", line 34, in fresh
+    s, _ = fetch.get(url); print(s, "refresh", url, flush=True)
+           ~~~~~~~~~^^^^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey/scripts/fetch.py", line 20, in get
+    with urllib.request.urlopen(req, timeout=45) as r: status, body = r.status, r.read()
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1334, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE
+200 refresh https://liiga.fi/api/v2/standings/?season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=runkosarja&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playoffs&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=playout&season=2027
+200 refresh https://liiga.fi/api/v2/games?tournament=qualifications&season=2027
+game urls: 5666 total, 0 to fetch
+DONE

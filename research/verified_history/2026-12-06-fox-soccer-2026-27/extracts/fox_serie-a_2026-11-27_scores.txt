@@ -1,0 +1,4 @@
+# Fox Sports serie-a scoreboard 2026-11-27: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-27
+# Original page SHA-256 950a87b2642b27f0ed1d40772b91e2aa5c3c6136c8e9abcd9960be30f369852e (180827 B), retrieved 2026-12-06T03:26:52+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869514	2026-11-27	Venezia FC (VEN, 2-1-10) 0 - 0 Bologna FC 1909 (BGN, 5-4-4)	FINAL	https://www.foxsports.com/soccer/serie-a-venezia-fc-vs-bologna-nov-27-2026-game-boxscore-869514

@@ -1,0 +1,94 @@
+competition_code,season,source,source_team,openfootball_team,shared_games,agreeing_games,how
+BRA-SA,2021,Brasileirao_Dataset,America-MG,América MG,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Athletico-PR,Athletico Paranaense,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Atletico-GO,Atlético Goianiense,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Atletico-MG,Atlético Mineiro,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Bahia,Bahia BA,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Bragantino,Red Bull Bragantino,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Ceara,Ceará CE,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Chapecoense,Chapecoense,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Corinthians,Corinthians SP,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Cuiaba,Cuiabá MT,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Flamengo,Flamengo RJ,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Fluminense,Fluminense RJ,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Fortaleza,Fortaleza CE,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Gremio,Grêmio Porto Alegre,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Internacional,Internacional,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Juventude,Juventude RS,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Palmeiras,Palmeiras,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Santos,Santos FC,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Sao Paulo,São Paulo FC,38,38,verified_this_season
+BRA-SA,2021,Brasileirao_Dataset,Sport,Sport Recife PE,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,America-MG,América MG,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Athletico-PR,Athletico Paranaense,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Atletico-GO,Atlético Goianiense,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Atletico-MG,Atlético Mineiro,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Avai,Avaí SC,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Botafogo-RJ,Botafogo RJ,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Bragantino,Red Bull Bragantino,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Ceara,Ceará CE,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Corinthians,Corinthians SP,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Coritiba,Coritiba PR,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Cuiaba,Cuiabá MT,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Flamengo,Flamengo RJ,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Fluminense,Fluminense RJ,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Fortaleza,Fortaleza CE,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Goias,Goiás GO,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Internacional,Internacional,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Juventude,Juventude RS,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Palmeiras,Palmeiras,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Santos,Santos FC,38,38,verified_this_season
+BRA-SA,2022,Brasileirao_Dataset,Sao Paulo,São Paulo FC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,America-MG,América Mineiro,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Athletico-PR,CA Paranaense,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Atletico-MG,CA Mineiro,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Bahia,EC Bahia,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Botafogo-RJ,Botafogo FR,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Bragantino,RB Bragantino,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Corinthians,SC Corinthians Paulista,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Coritiba,Coritiba FBC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Cruzeiro,Cruzeiro EC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Cuiaba,Cuiabá EC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Flamengo,CR Flamengo,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Fluminense,Fluminense FC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Fortaleza,Fortaleza EC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Goias,Goiás EC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Gremio,Grêmio FBPA,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Internacional,SC Internacional,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Palmeiras,SE Palmeiras,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Santos,Santos FC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Sao Paulo,São Paulo FC,38,38,verified_this_season
+BRA-SA,2023,Brasileirao_Dataset,Vasco,CR Vasco da Gama,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Athletico-PR,CA Paranaense,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Atletico-GO,AC Goianiense,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Atletico-MG,CA Mineiro,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Bahia,EC Bahia,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Botafogo-RJ,Botafogo FR,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Bragantino,RB Bragantino,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Corinthians,SC Corinthians Paulista,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Criciuma,Criciúma EC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Cruzeiro,Cruzeiro EC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Cuiaba,Cuiabá EC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Flamengo,CR Flamengo,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Fluminense,Fluminense FC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Fortaleza,Fortaleza EC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Gremio,Grêmio FBPA,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Internacional,SC Internacional,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Juventude,EC Juventude,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Palmeiras,SE Palmeiras,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Sao Paulo,São Paulo FC,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Vasco,CR Vasco da Gama,38,38,verified_this_season
+BRA-SA,2024,Brasileirao_Dataset,Vitoria,EC Vitória,38,38,verified_this_season
+AUS-AL,2024-25,SkillCorner,Adelaide United Football Club,Adelaide United,2,2,verified_this_season
+AUS-AL,2024-25,SkillCorner,Auckland FC,Auckland FC,6,6,verified_this_season
+AUS-AL,2024-25,SkillCorner,Brisbane Roar FC,Brisbane Roar,3,3,verified_this_season
+AUS-AL,2024-25,SkillCorner,Central Coast Mariners Football Club,Central Coast Mariners,4,4,verified_this_season
+AUS-AL,2024-25,SkillCorner,Macarthur FC,Macarthur FC,2,2,verified_this_season
+AUS-AL,2024-25,SkillCorner,Melbourne City FC,Melbourne City FC,3,3,verified_this_season
+AUS-AL,2024-25,SkillCorner,Melbourne Victory Football Club,Melbourne Victory,3,3,verified_this_season
+AUS-AL,2024-25,SkillCorner,Newcastle United Jets FC,,1,1,unverified (proposed: Newcastle United Jets)
+AUS-AL,2024-25,SkillCorner,Perth Glory Football Club,Perth Glory,2,2,verified_this_season
+AUS-AL,2024-25,SkillCorner,Sydney Football Club,Sydney FC,2,2,verified_this_season
+AUS-AL,2024-25,SkillCorner,Wellington Phoenix FC,Wellington Phoenix,3,3,verified_this_season
+AUS-AL,2024-25,SkillCorner,Western Sydney Wanderers FC,Western Sydney Wanderers,2,2,verified_this_season
+AUS-AL,2024-25,SkillCorner,Western United,Western United,3,3,verified_this_season

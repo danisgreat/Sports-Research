@@ -1,0 +1,4 @@
+source gleague: output rows 7973; game-level rows used 91420; dropped {}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 11 rows, 2 games -> verify/minutes_anomalies_gleague.csv
+conservation: 23/23 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal

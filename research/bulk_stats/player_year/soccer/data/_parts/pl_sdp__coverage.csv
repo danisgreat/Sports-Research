@@ -1,0 +1,12 @@
+source,competition,season_label,calendar_year,matches_in_source,first_match_date,last_match_date,matches_with_player_rows,output_rows,distinct_players,distinct_teams,matches_without_player_rows
+pl_sdp,Premier League,2021-22,2021,183,2021-08-13,2021-12-30,183,480,479,20,0
+pl_sdp,Premier League,2021-22,2022,197,2022-01-01,2022-05-22,197,482,478,20,0
+pl_sdp,Premier League,2022-23,2022,164,2022-08-05,2022-12-31,164,480,474,20,0
+pl_sdp,Premier League,2022-23,2023,216,2023-01-01,2023-05-28,216,514,508,20,0
+pl_sdp,Premier League,2023-24,2023,196,2023-08-11,2023-12-31,196,514,507,20,0
+pl_sdp,Premier League,2023-24,2024,184,2024-01-01,2024-05-19,184,498,497,20,0
+pl_sdp,Premier League,2024-25,2024,188,2024-08-16,2024-12-30,188,501,496,20,0
+pl_sdp,Premier League,2024-25,2025,192,2025-01-01,2025-05-25,192,516,512,20,0
+pl_sdp,Premier League,2025-26,2025,186,2025-08-15,2025-12-30,186,483,480,20,0
+pl_sdp,Premier League,2025-26,2026,194,2026-01-01,2026-05-24,194,502,496,20,0
+pl_sdp,Premier League,2026-27,2026,140,2026-08-21,2026-12-06,140,471,466,20,0

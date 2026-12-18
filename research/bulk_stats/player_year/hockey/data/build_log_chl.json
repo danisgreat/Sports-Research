@@ -1,0 +1,39 @@
+{
+ "source": "chl",
+ "matches": 643,
+ "exact_duplicate_rows_removed": 8,
+ "dup_match_player_rows_removed": 0,
+ "rows_without_match": 0,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "skaters_rows": 6678,
+ "tables": {
+  "chl_skaters_by_year": {
+   "rows": 6678,
+   "files": [
+    {
+     "file": "chl_skaters_by_year.csv",
+     "bytes": 2421386
+    }
+   ]
+  },
+  "chl_goalies_by_year": {
+   "rows": 731,
+   "files": [
+    {
+     "file": "chl_goalies_by_year.csv",
+     "bytes": 254305
+    }
+   ]
+  }
+ },
+ "goalies_rows": 731,
+ "notes": [
+  "calendar year = UTC date of the scheduled start (feed gives UTC only).",
+  "stage: group_or_regular = Regular Season + Group A-H; knockout = Round of 16 / Quarter-Finals / Semi-Finals / Final.",
+  "The feed has no points column and no goalie shots-against: not derived. games counts every player row of a match (players with toi 0 included); games_toi_gt0 counts those with time on ice."
+ ]
+}

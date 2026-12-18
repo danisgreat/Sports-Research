@@ -1,0 +1,8 @@
+# Fox Sports premier-league scoreboard 2026-10-25: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-25
+# Original page SHA-256 541e31caadebb3c4b0cced21f7e35d46864e5da56e2161e7ab93e7d64797d8b7 (197227 B), retrieved 2026-12-06T03:20:39+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891140	2026-10-25	Crystal Palace FC (CRY, 2-1-5) 0 - 2 Newcastle United FC (NEW, 3-2-3)	FINAL	https://www.foxsports.com/soccer/premier-league-crystal-palace-vs-newcastle-oct-25-2026-game-boxscore-891140
+FOX:SOC:891141	2026-10-25	Hull City AFC (HUL, 2-4-2) 1 - 1 Brentford FC (BRE, 2-5-1)	FINAL	https://www.foxsports.com/soccer/premier-league-hull-city-vs-brentford-oct-25-2026-game-boxscore-891141
+FOX:SOC:891143	2026-10-25	Liverpool FC (LIV, 4-3-1) 2 - 0 Brighton & Hove Albion FC (BHA, 5-1-2)	FINAL	https://www.foxsports.com/soccer/premier-league-liverpool-vs-brighton-oct-25-2026-game-boxscore-891143
+FOX:SOC:891144	2026-10-25	Manchester United FC (MUN, 1-4-3) 0 - 3 AFC Bournemouth (BOU, 2-3-3)	FINAL	https://www.foxsports.com/soccer/premier-league-manchester-utd-vs-bournemouth-oct-25-2026-game-boxscore-891144
+FOX:SOC:891145	2026-10-25	Sunderland AFC (SUN, 1-2-5) 0 - 0 Leeds United FC (LEE, 2-5-1)	FINAL	https://www.foxsports.com/soccer/premier-league-sunderland-vs-leeds-united-oct-25-2026-game-boxscore-891145

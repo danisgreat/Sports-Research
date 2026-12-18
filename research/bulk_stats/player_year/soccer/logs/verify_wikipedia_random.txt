@@ -1,0 +1,23 @@
+verify wikipedia [random sample]: 20 rows (seed 20261212) of 1874 output rows, columns compared: 3
+OK   competition=UEFA-CL | season_label=2022-23 | calendar_year=2022 | team=Shakhtar Donetsk | player_name=Zubkov
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2023 | team=Arsenal | player_name=Nketiah
+OK   competition=UEFA-CL | season_label=2022-23 | calendar_year=2023 | team=Chelsea | player_name=Sterling
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Benfica | player_name=Silva
+OK   competition=UEFA-CL | season_label=2026-27 | calendar_year=2026 | team=Shakhtar Donetsk | player_name=Pedrinho
+OK   competition=UEFA-CL | season_label=2026-27 | calendar_year=2026 | team=Real Madrid | player_name=Bellingham
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Villarreal | player_name=Moreno
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Paris Saint-Germain | player_name=Kvaratskhelia
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Club Brugge | player_name=Vanaken
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2024 | team=Manchester City | player_name=Nunes
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Borussia Dortmund | player_name=Svensson
+OK   competition=UEFA-CL | season_label=2024-25 | calendar_year=2025 | team=Atlético Madrid | player_name=Gallagher
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Atlético Madrid | player_name=Raspadori
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2025 | team=Copenhagen | player_name=Cornelius
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2026 | team=Real Madrid | player_name=Mastantuono
+OK   competition=NED-ED | season_label=2022-23 | calendar_year=2023 | team=NAC Breda | player_name=Omgba
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Ajax | player_name=Blind
+OK   competition=UEFA-CL | season_label=2021-22 | calendar_year=2021 | team=Milan | player_name=Brahim
+OK   competition=UEFA-CL | season_label=2023-24 | calendar_year=2023 | team=Porto | player_name=Galeno
+OK   competition=UEFA-CL | season_label=2025-26 | calendar_year=2026 | team=Chelsea | player_name=Caicedo
+cells compared: 60, of which non-blank and non-zero in the output: 20
+RESULT wikipedia [random]: 20/20 rows equal

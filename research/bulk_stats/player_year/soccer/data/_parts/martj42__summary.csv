@@ -1,0 +1,2 @@
+source,output_rows,distinct_players,matches_checked,matches_equal_with_og,matches_equal_goals_only,comp_years,comp_years_goal_total_equal,comp_years_all_matches_equal,matches_events_available,matches_equal_with_og_events_available,player_match_rows,scorer_rows_in_window,results_duplicate_keys
+martj42,5268,3007,6361,3148,2908,151,29,29,3148,3148,7204,7846,1

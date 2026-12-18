@@ -1,0 +1,4 @@
+# Fox Sports serie-a scoreboard 2026-11-23: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-23
+# Original page SHA-256 45f7ce4c60cd502a4d13b9b6a28cbc409ff4bcb91fc3fa06f86338eaa8c9ab16 (180738 B), retrieved 2026-12-06T03:26:08+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869501	2026-11-23	AC Monza (MON, 3-1-8) 3 - 0 ACF Fiorentina (FIO, 2-3-7)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-monza-vs-fiorentina-nov-23-2026-game-boxscore-869501

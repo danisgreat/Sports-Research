@@ -1,0 +1,9 @@
+# Fox Sports bundesliga scoreboard 2026-10-24: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-24
+# Original page SHA-256 38d00056ff717f9f1dd160e6236ba5d31dd168f55bf582868eeb73300a6b2ca0 (197162 B), retrieved 2026-12-06T03:20:25+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912600	2026-10-24	Borussia Dortmund (DOR, 5-2-0) 1 - 0 Eintracht Frankfurt (EF, 2-2-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-dortmund-vs-eintracht-fran-oct-24-2026-game-boxscore-912600
+FOX:SOC:912601	2026-10-24	RB Leipzig (RBL, 4-0-3) 4 - 0 SV 07 Elversberg (ELV, 3-1-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-rb-leipzig-vs-sv-elversberg-oct-24-2026-game-boxscore-912601
+FOX:SOC:912605	2026-10-24	FC Augsburg (AUG, 2-3-2) 1 - 1 1. FC Union Berlin (UB, 1-3-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-augsburg-vs-fc-union-berlin-oct-24-2026-game-boxscore-912605
+FOX:SOC:912606	2026-10-24	1. FSV Mainz 05 (MAI, 3-1-3) 2 - 3 SV Werder Bremen (BRE, 3-3-1)	FINAL	https://www.foxsports.com/soccer/bundesliga-fsv-mainz-05-vs-werder-bremen-oct-24-2026-game-boxscore-912606
+FOX:SOC:912607	2026-10-24	1. FC Köln (KLN, 2-2-3) 0 - 0 FC Schalke 04 (SKE, 1-3-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-koln-vs-fc-schalke-04-oct-24-2026-game-boxscore-912607
+FOX:SOC:912608	2026-10-24	SC Paderborn 07 (PAD, 2-2-3) 1 - 0 Hamburger SV (HAM, 3-0-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-paderborn-vs-hamburg-sv-oct-24-2026-game-boxscore-912608

@@ -1,0 +1,373 @@
+sample_no,game_id,source_table,sport,competition,game_date,home,away,home_score,away_score
+1,2026_11_MIA_BUF,american_football/data/games.csv,american football,NFL,2026-11-22,Buffalo Bills,Miami Dolphins,26.0,9.0
+2,2026_11_BAL_CAR,american_football/data/games.csv,american football,NFL,2026-11-22,Carolina Panthers,Baltimore Ravens,35.0,33.0
+3,2026_11_NO_CHI,american_football/data/games.csv,american football,NFL,2026-11-22,Chicago Bears,New Orleans Saints,21.0,13.0
+4,2026_11_TEN_DAL,american_football/data/games.csv,american football,NFL,2026-11-22,Dallas Cowboys,Tennessee Titans,51.0,30.0
+5,2026_11_TB_DET,american_football/data/games.csv,american football,NFL,2026-11-22,Detroit Lions,Tampa Bay Buccaneers,31.0,21.0
+6,2026_11_ARI_KC,american_football/data/games.csv,american football,NFL,2026-11-22,Kansas City Chiefs,Arizona Cardinals,34.0,7.0
+7,2026_11_PIT_PHI,american_football/data/games.csv,american football,NFL,2026-11-22,Philadelphia Eagles,Pittsburgh Steelers,19.0,16.0
+8,2026_11_NYJ_LAC,american_football/data/games.csv,american football,NFL,2026-11-22,Los Angeles Chargers,New York Jets,24.0,27.0
+9,2026_11_LV_DEN,american_football/data/games.csv,american football,NFL,2026-11-22,Denver Broncos,Las Vegas Raiders,38.0,24.0
+10,2026_11_JAX_NYG,american_football/data/games.csv,american football,NFL,2026-11-22,New York Giants,Jacksonville Jaguars,23.0,18.0
+11,2026_11_MIN_SF,american_football/data/games.csv,american football,NFL,2026-11-22,San Francisco 49ers,Minnesota Vikings,35.0,10.0
+12,2026_11_CIN_WAS,american_football/data/games.csv,american football,NFL,2026-11-23,Washington Commanders,Cincinnati Bengals,22.0,20.0
+13,2026_12_GB_LA,american_football/data/games.csv,american football,NFL,2026-11-25,Los Angeles Rams,Green Bay Packers,26.0,13.0
+14,2026_12_CHI_DET,american_football/data/games.csv,american football,NFL,2026-11-26,Detroit Lions,Chicago Bears,35.0,39.0
+15,2026_12_PHI_DAL,american_football/data/games.csv,american football,NFL,2026-11-26,Dallas Cowboys,Philadelphia Eagles,38.0,39.0
+16,2026_12_KC_BUF,american_football/data/games.csv,american football,NFL,2026-11-26,Buffalo Bills,Kansas City Chiefs,13.0,10.0
+17,2026_12_DEN_PIT,american_football/data/games.csv,american football,NFL,2026-11-27,Pittsburgh Steelers,Denver Broncos,27.0,5.0
+18,2026_12_NO_CIN,american_football/data/games.csv,american football,NFL,2026-11-29,Cincinnati Bengals,New Orleans Saints,19.0,9.0
+19,2026_12_BAL_HOU,american_football/data/games.csv,american football,NFL,2026-11-29,Houston Texans,Baltimore Ravens,26.0,23.0
+20,2026_12_NYG_IND,american_football/data/games.csv,american football,NFL,2026-11-29,Indianapolis Colts,New York Giants,30.0,34.0
+21,2026_12_TEN_JAX,american_football/data/games.csv,american football,NFL,2026-11-29,Jacksonville Jaguars,Tennessee Titans,37.0,20.0
+22,2026_12_NYJ_MIA,american_football/data/games.csv,american football,NFL,2026-11-29,Miami Dolphins,New York Jets,12.0,23.0
+23,2026_12_ATL_MIN,american_football/data/games.csv,american football,NFL,2026-11-29,Minnesota Vikings,Atlanta Falcons,28.0,14.0
+24,2026_12_NE_LAC,american_football/data/games.csv,american football,NFL,2026-11-29,Los Angeles Chargers,New England Patriots,10.0,35.0
+25,2026_12_WAS_ARI,american_football/data/games.csv,american football,NFL,2026-11-29,Arizona Cardinals,Washington Commanders,17.0,27.0
+26,2026_12_SEA_SF,american_football/data/games.csv,american football,NFL,2026-11-29,San Francisco 49ers,Seattle Seahawks,20.0,17.0
+27,2026_12_LV_CLE,american_football/data/games.csv,american football,NFL,2026-11-29,Cleveland Browns,Las Vegas Raiders,13.0,16.0
+28,2026_12_CAR_TB,american_football/data/games.csv,american football,NFL,2026-11-30,Tampa Bay Buccaneers,Carolina Panthers,20.0,38.0
+29,2026_13_KC_LA,american_football/data/games.csv,american football,NFL,2026-12-03,Los Angeles Rams,Kansas City Chiefs,10.0,17.0
+30,106769,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Minnesota Timberwolves,Memphis Grizzlies,104.0,95.0
+31,106772,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Sacramento Kings,Boston Celtics,97.0,96.0
+32,106768,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,New York Knicks,Portland Trail Blazers,97.0,96.0
+33,106770,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,San Antonio Spurs,New Orleans Pelicans,114.0,91.0
+34,106771,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Dallas Mavericks,La Clippers,110.0,100.0
+35,106779,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Golden State Warriors,Boston Celtics,88.0,87.0
+36,106778,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,New York Knicks,Indiana Pacers,113.0,106.0
+37,106777,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Washington Wizards,Orlando Magic,116.0,96.0
+38,106787,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Houston Rockets,La Clippers,116.0,104.0
+39,106782,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Toronto Raptors,Milwaukee Bucks,111.0,116.0
+40,106780,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Charlotte Hornets,Memphis Grizzlies,111.0,117.0
+41,106789,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Los Angeles Lakers,Utah Jazz,109.0,94.0
+42,106785,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,New Orleans Pelicans,Phoenix Suns,119.0,123.0
+43,106784,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Minnesota Timberwolves,Brooklyn Nets,142.0,116.0
+44,106788,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Sacramento Kings,San Antonio Spurs,107.0,123.0
+45,106783,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Indiana Pacers,Oklahoma City Thunder,125.0,120.0
+46,106793,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Philadelphia 76ers,Miami Heat,111.0,104.0
+47,106800,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Golden State Warriors,Sacramento Kings,129.0,110.0
+48,106797,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Memphis Grizzlies,La Clippers,115.0,97.0
+49,106794,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Charlotte Hornets,Chicago Bulls,105.0,107.0
+50,106799,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Houston Rockets,Phoenix Suns,116.0,104.0
+51,106795,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,New York Knicks,Cleveland Cavaliers,121.0,102.0
+52,106796,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Oklahoma City Thunder,Minnesota Timberwolves,106.0,113.0
+53,106798,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Milwaukee Bucks,Brooklyn Nets,97.0,104.0
+54,106804,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Toronto Raptors,Brooklyn Nets,124.0,100.0
+55,106803,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Detroit Pistons,Milwaukee Bucks,113.0,98.0
+56,106807,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Minnesota Timberwolves,Memphis Grizzlies,109.0,114.0
+57,106812,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Portland Trail Blazers,Golden State Warriors,116.0,94.0
+58,106810,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,San Antonio Spurs,Los Angeles Lakers,99.0,96.0
+59,106808,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Phoenix Suns,Dallas Mavericks,109.0,113.0
+60,106802,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,New York Knicks,Miami Heat,105.0,108.0
+61,106805,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Indiana Pacers,Philadelphia 76ers,87.0,111.0
+62,106817,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Houston Rockets,Philadelphia 76ers,131.0,93.0
+63,106816,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Milwaukee Bucks,Oklahoma City Thunder,119.0,111.0
+64,106813,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Washington Wizards,Orlando Magic,91.0,116.0
+65,106826,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Golden State Warriors,La Clippers,105.0,103.0
+66,106818,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Memphis Grizzlies,Los Angeles Lakers,95.0,103.0
+67,106825,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Portland Trail Blazers,New Orleans Pelicans,112.0,109.0
+68,106819,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,San Antonio Spurs,Boston Celtics,126.0,105.0
+69,106821,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Detroit Pistons,Orlando Magic,101.0,108.0
+70,106831,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Brooklyn Nets,Oklahoma City Thunder,101.0,109.0
+71,106829,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Detroit Pistons,Denver Nuggets,112.0,99.0
+72,106833,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Milwaukee Bucks,San Antonio Spurs,132.0,125.0
+73,106832,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Dallas Mavericks,Boston Celtics,101.0,125.0
+74,106840,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Phoenix Suns,La Clippers,94.0,104.0
+75,106837,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Miami Heat,Atlanta Hawks,105.0,100.0
+76,106836,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Philadelphia 76ers,Memphis Grizzlies,103.0,97.0
+77,106838,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Chicago Bulls,New York Knicks,123.0,117.0
+78,106847,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Dallas Mavericks,Orlando Magic,96.0,104.0
+79,106849,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Oklahoma City Thunder,Brooklyn Nets,111.0,119.0
+80,106844,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Detroit Pistons,Memphis Grizzlies,97.0,89.0
+81,106845,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Boston Celtics,Charlotte Hornets,105.0,99.0
+82,106855,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,San Antonio Spurs,Toronto Raptors,120.0,109.0
+83,106848,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,New Orleans Pelicans,Los Angeles Lakers,123.0,129.0
+84,106851,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,La Clippers,Minnesota Timberwolves,122.0,124.0
+85,106852,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Atlanta Hawks,Indiana Pacers,119.0,127.0
+86,106856,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Portland Trail Blazers,Utah Jazz,118.0,109.0
+87,106853,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Miami Heat,Washington Wizards,125.0,121.0
+88,107733,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-04,Atlanta Hawks,Philadelphia 76ers,107.0,98.0
+89,107735,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-04,Dallas Mavericks,San Antonio Spurs,122.0,129.0
+90,1562348,cricket/data/matches.csv,cricket,"Asia Cup Rising Stars (50 Overs) (ODI, male)",2026-11-22,United Arab Emirates,Nepal,,
+91,1525664,cricket/data/matches.csv,cricket,"Bangladesh tour of South Africa (ODI, male)",2026-12-01,Bangladesh,South Africa,,
+92,1525665,cricket/data/matches.csv,cricket,"Bangladesh tour of South Africa (ODI, male)",2026-12-04,South Africa,Bangladesh,,
+93,1525663,cricket/data/matches.csv,cricket,"Bangladesh tour of South Africa (Test, male)",2026-11-23,Bangladesh,South Africa,,
+94,1528706,cricket/data/matches.csv,cricket,"England tour of Australia (T20, male)",2026-11-21,England,Australia,,
+95,1528707,cricket/data/matches.csv,cricket,"England tour of Australia (T20, male)",2026-11-24,Australia,England,,
+96,1528708,cricket/data/matches.csv,cricket,"England tour of Australia (T20, male)",2026-11-27,Australia,England,,
+97,1528709,cricket/data/matches.csv,cricket,"England tour of Australia (T20, male)",2026-11-29,England,Australia,,
+98,1528710,cricket/data/matches.csv,cricket,"England tour of Australia (T20, male)",2026-12-02,Australia,England,,
+99,1565442,cricket/data/matches.csv,cricket,"Gelephu Men's T20I Series (T20, male)",2026-12-04,Maldives,Thailand,,
+100,1561100,cricket/data/matches.csv,cricket,"ICC Cricket World Cup Qualifier Play-off (ODI, male)",2026-12-04,Nepal,Italy,,
+101,1561101,cricket/data/matches.csv,cricket,"ICC Cricket World Cup Qualifier Play-off (ODI, male)",2026-12-04,Namibia,Uganda,,
+102,1557568,cricket/data/matches.csv,cricket,"ICC Women's Emerging Nations Trophy (T20, female)",2026-11-22,Zimbabwe,Ireland,,
+103,1557566,cricket/data/matches.csv,cricket,"ICC Women's Emerging Nations Trophy (T20, female)",2026-11-22,Netherlands,Sri Lanka,,
+104,1557571,cricket/data/matches.csv,cricket,"ICC Women's Emerging Nations Trophy (T20, female)",2026-11-23,Ireland,Netherlands,,
+105,1539443,cricket/data/matches.csv,cricket,"India tour of New Zealand (Test, male)",2026-11-27,New Zealand,India,,
+106,1557445,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-11-22,Abu Dhabi Knight Riders,Dubai Capitals,,
+107,1557444,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-11-22,Gulf Giants,Sharjah Warriorz,,
+108,1557448,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-11-25,Dubai Capitals,Desert Vipers,,
+109,1557451,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-11-28,MI Emirates,Desert Vipers,,
+110,1557455,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-11-30,Abu Dhabi Knight Riders,MI Emirates,,
+111,1557457,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-12-02,Desert Vipers,Abu Dhabi Knight Riders,,
+112,1557459,cricket/data/matches.csv,cricket,"International League T20 (T20, male)",2026-12-03,Gulf Giants,Abu Dhabi Knight Riders,,
+113,1562326,cricket/data/matches.csv,cricket,"Malaysia Women's T20I Tri-Series (T20, female)",2026-11-21,Indonesia,China,,
+114,1562329,cricket/data/matches.csv,cricket,"Malaysia Women's T20I Tri-Series (T20, female)",2026-11-24,Indonesia,China,,
+115,1562331,cricket/data/matches.csv,cricket,"Malaysia Women's T20I Tri-Series (T20, female)",2026-11-27,Malaysia,Indonesia,,
+116,1558613,cricket/data/matches.csv,cricket,"Nepal Premier League (T20, male)",2026-11-21,Lumbini Lions,Sudur Paschim Royals,,
+117,1552536,cricket/data/matches.csv,cricket,"Plunket Shield (MDM, male)",2026-11-27,Central Stags,Northern Districts,,
+118,1552537,cricket/data/matches.csv,cricket,"Plunket Shield (MDM, male)",2026-11-27,Wellington Firebirds,Otago Volts,,
+119,1552538,cricket/data/matches.csv,cricket,"Plunket Shield (MDM, male)",2026-11-28,Canterbury,Auckland Aces,,
+120,1544876,cricket/data/matches.csv,cricket,"Sheffield Shield (MDM, male)",2026-11-22,Queensland,New South Wales,,
+121,1544877,cricket/data/matches.csv,cricket,"Sheffield Shield (MDM, male)",2026-11-23,Tasmania,Western Australia,,
+122,1544878,cricket/data/matches.csv,cricket,"Sheffield Shield (MDM, male)",2026-11-24,South Australia,Victoria,,
+123,1546745,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-22,Madhya Pradesh,Maharashtra,,
+124,1546770,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Services,Meghalaya,,
+125,1546759,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Saurashtra,Punjab,,
+126,1546756,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Rajasthan,Karnataka,,
+127,1546754,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Bengal,Uttar Pradesh,,
+128,1546760,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Railways,Jammu & Kashmir,,
+129,1546769,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-24,Mumbai,Odisha,,
+130,1546783,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Mumbai,Uttarakhand,,
+131,1546773,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-11-26,Chandigarh,Jharkhand,,
+132,1546798,cricket/data/matches.csv,cricket,"Syed Mushtaq Ali Trophy (T20, male)",2026-12-04,Keralam,Delhi,,
+133,1543972,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-21,Sydney Thunder,Hobart Hurricanes,,
+134,1543973,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-21,Perth Scorchers,Sydney Sixers,,
+135,1543974,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-22,Adelaide Strikers,Brisbane Heat,,
+136,1543977,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-26,Sydney Thunder,Adelaide Strikers,,
+137,1543983,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-11-29,Adelaide Strikers,Hobart Hurricanes,,
+138,1543984,cricket/data/matches.csv,cricket,"Women's Big Bash League (T20, female)",2026-12-01,Melbourne Renegades,Brisbane Heat,,
+139,44917,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Toronto Maple Leafs,Columbus Blue Jackets,3.0,4.0
+140,44925,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,San Jose Sharks,Seattle Kraken,4.0,3.0
+141,44924,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Vancouver Canucks,Minnesota Wild,4.0,3.0
+142,44923,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Utah Mammoth,Anaheim Ducks,3.0,2.0
+143,44914,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Nashville Predators,Pittsburgh Penguins,4.0,3.0
+144,44915,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,Florida Panthers,Buffalo Sabres,4.0,3.0
+145,44922,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-21,St. Louis Blues,New Jersey Devils,9.0,6.0
+146,44927,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Tampa Bay Lightning,Buffalo Sabres,2.0,6.0
+147,44930,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Vancouver Canucks,Chicago Blackhawks,3.0,6.0
+148,44929,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,St. Louis Blues,Edmonton Oilers,5.0,4.0
+149,44928,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-22,Dallas Stars,Pittsburgh Penguins,1.0,0.0
+150,44932,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Winnipeg Jets,Utah Mammoth,4.0,2.0
+151,44934,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,New York Islanders,Toronto Maple Leafs,2.0,4.0
+152,44933,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-23,Montreal Canadiens,Los Angeles Kings,1.0,2.0
+153,44938,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-24,Edmonton Oilers,Vegas Golden Knights,3.0,5.0
+154,44952,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Seattle Kraken,Chicago Blackhawks,1.0,3.0
+155,44941,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Washington Capitals,Philadelphia Flyers,7.0,3.0
+156,44949,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Dallas Stars,Nashville Predators,1.0,3.0
+157,44942,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Boston Bruins,Winnipeg Jets,2.0,4.0
+158,44939,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Buffalo Sabres,New York Rangers,5.0,1.0
+159,44945,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Columbus Blue Jackets,New Jersey Devils,2.0,3.0
+160,44948,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Minnesota Wild,Utah Mammoth,3.0,4.0
+161,44944,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Florida Panthers,Ottawa Senators,5.0,3.0
+162,44940,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,New York Islanders,St. Louis Blues,3.0,2.0
+163,44947,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Detroit Red Wings,Vancouver Canucks,5.0,1.0
+164,44943,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-25,Tampa Bay Lightning,Carolina Hurricanes,1.0,3.0
+165,44966,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Buffalo Sabres,Pittsburgh Penguins,3.0,6.0
+166,44958,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Philadelphia Flyers,Vancouver Canucks,5.0,2.0
+167,44955,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Nashville Predators,Utah Mammoth,5.0,6.0
+168,44963,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Anaheim Ducks,Los Angeles Kings,3.0,5.0
+169,44957,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Columbus Blue Jackets,Detroit Red Wings,0.0,2.0
+170,44961,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Minnesota Wild,Colorado Avalanche,3.0,4.0
+171,44962,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,San Jose Sharks,Vegas Golden Knights,4.0,1.0
+172,44964,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Chicago Blackhawks,New York Rangers,2.0,1.0
+173,44953,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-27,Boston Bruins,Toronto Maple Leafs,1.0,3.0
+174,44971,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,St. Louis Blues,Washington Capitals,1.0,4.0
+175,44978,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Colorado Avalanche,San Jose Sharks,6.0,3.0
+176,44970,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,New York Rangers,Calgary Flames,1.0,0.0
+177,44974,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Detroit Red Wings,Nashville Predators,2.0,3.0
+178,44977,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-28,Dallas Stars,Utah Mammoth,7.0,4.0
+179,44982,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-29,Boston Bruins,Vancouver Canucks,4.0,3.0
+180,44988,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Utah Mammoth,Montreal Canadiens,1.0,0.0
+181,44983,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Nashville Predators,Ottawa Senators,2.0,3.0
+182,44986,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-11-30,Winnipeg Jets,Chicago Blackhawks,2.0,3.0
+183,44992,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,New York Islanders,Florida Panthers,3.0,6.0
+184,44990,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Washington Capitals,Vancouver Canucks,3.0,0.0
+185,44993,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Boston Bruins,Colorado Avalanche,3.0,6.0
+186,44997,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Los Angeles Kings,Vegas Golden Knights,4.0,3.0
+187,44989,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,New Jersey Devils,San Jose Sharks,5.0,2.0
+188,44994,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Edmonton Oilers,Buffalo Sabres,3.0,2.0
+189,44991,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-01,Detroit Red Wings,Calgary Flames,1.0,3.0
+190,45000,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,Utah Mammoth,Winnipeg Jets,6.0,5.0
+191,44998,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,Montreal Canadiens,Tampa Bay Lightning,1.0,2.0
+192,44999,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-02,St. Louis Blues,Pittsburgh Penguins,2.0,3.0
+193,45010,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Seattle Kraken,Dallas Stars,4.0,3.0
+194,45012,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Los Angeles Kings,Minnesota Wild,3.0,5.0
+195,45011,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Vegas Golden Knights,Utah Mammoth,6.0,1.0
+196,45009,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Calgary Flames,Buffalo Sabres,0.0,4.0
+197,45007,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Edmonton Oilers,Washington Capitals,4.0,2.0
+198,45005,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-03,Detroit Red Wings,Colorado Avalanche,0.0,4.0
+199,45013,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,New York Islanders,San Jose Sharks,2.0,3.0
+200,45014,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,St. Louis Blues,Chicago Blackhawks,3.0,0.0
+201,45016,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-04,Anaheim Ducks,Seattle Kraken,7.0,4.0
+202,45024,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Ottawa Senators,Tampa Bay Lightning,4.0,0.0
+203,45022,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,New York Rangers,Colorado Avalanche,3.0,4.0
+204,45026,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Minnesota Wild,Philadelphia Flyers,2.0,1.0
+205,45017,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Boston Bruins,Detroit Red Wings,6.0,3.0
+206,45019,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Nashville Predators,Columbus Blue Jackets,1.0,2.0
+207,45018,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Montreal Canadiens,Florida Panthers,4.0,2.0
+208,45020,fox_r2/data/nhl/games.csv,ice hockey,NHL,2026-12-05,Pittsburgh Penguins,New Jersey Devils,4.0,7.0
+209,128059,rugby_league/data/games.csv,rugby league,Men's Internationals,2026-11-21,Philippines,Japan,30.0,6.0
+210,294933,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-12-04,Bath Rugby,Bristol Bears,26.0,38.0
+211,294935,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-12-05,Gloucester Rugby,Newcastle Red Bulls,53.0,21.0
+212,294936,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-12-05,Harlequins,Leicester Tigers,28.0,32.0
+213,294934,rugby_union/data/games.csv,rugby union,Gallagher Premiership,2026-12-05,Saracens,Northampton Saints,31.0,28.0
+214,291607,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,England,All Blacks,37.0,12.0
+215,291608,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,Scotland,Japan,67.0,5.0
+216,291612,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,Italy,Fiji,16.0,21.0
+217,291611,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,Ireland,Springboks,20.0,17.0
+218,291610,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,France,Argentina,45.0,17.0
+219,291609,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-21,Wales,Wallabies,26.0,29.0
+220,291613,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-27,Fiji,Italy,21.0,23.0
+221,291616,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-27,Ireland,Wallabies,38.0,14.0
+222,291614,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-28,Wales,Japan,40.0,10.0
+223,291617,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-28,England,All Blacks,8.0,26.0
+224,291615,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-29,Scotland,Argentina,26.0,34.0
+225,291618,rugby_union/data/games.csv,rugby union,Nations Championship,2026-11-29,Springboks,France,34.0,40.0
+226,293565,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Bordeaux,Montpellier,40.0,10.0
+227,293564,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Bayonne,Castres,41.0,12.0
+228,293567,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Stade Rochelais,Perpignan,34.0,23.0
+229,293570,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Racing 92,Pau,29.0,27.0
+230,293569,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Stade Francais,Vannes,28.0,28.0
+231,293568,rugby_union/data/games.csv,rugby union,Top 14,2026-11-28,Lyon,Toulouse,35.0,22.0
+232,293566,rugby_union/data/games.csv,rugby union,Top 14,2026-11-29,Clermont,Toulon,40.0,14.0
+233,293577,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Toulouse,Racing 92,29.0,12.0
+234,293572,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Vannes,Bayonne,38.0,22.0
+235,293573,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Castres,Lyon,18.0,20.0
+236,293571,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Perpignan,Clermont,16.0,17.0
+237,293574,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Montpellier,Stade Rochelais,45.0,25.0
+238,293575,rugby_union/data/games.csv,rugby union,Top 14,2026-12-05,Pau,Stade Francais,45.0,9.0
+239,292625,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-04,Edinburgh,Dragons RFC,26.0,21.0
+240,292624,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-04,Ospreys,Leinster,7.0,45.0
+241,292626,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Lions,Bulls,39.0,30.0
+242,292628,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Cardiff Rugby,Ulster,21.0,31.0
+243,292627,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Sharks,Stormers,38.0,24.0
+244,292629,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Scarlets,Connacht,24.0,34.0
+245,292630,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Glasgow Warriors,Benetton,10.0,10.0
+246,292631,rugby_union/data/games.csv,rugby union,United Rugby Championship,2026-12-05,Zebre,Munster,5.0,26.0
+247,295273,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-11-21,Hong Kong China,Tonga,19.0,55.0
+248,295274,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-11-21,Georgia,USA,38.0,10.0
+249,295276,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-11-21,Spain,Samoa,22.0,90.0
+250,295277,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-11-21,Zimbabwe,Chile,29.0,34.0
+251,GER-BL-2026-27-2026-11-21-1-fc-union-berlin-vs-rb-leipzig,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,1. FC Union Berlin,RB Leipzig,1.0,5.0
+252,GER-BL-2026-27-2026-11-21-sv-07-elversberg-vs-sc-freiburg,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,SV 07 Elversberg,SC Freiburg,0.0,1.0
+253,GER-BL-2026-27-2026-11-21-eintracht-frankfurt-vs-tsg-1899-hoffenheim,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,Eintracht Frankfurt,TSG 1899 Hoffenheim,1.0,0.0
+254,GER-BL-2026-27-2026-11-21-bayer-04-leverkusen-vs-sc-paderborn-07,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,Bayer 04 Leverkusen,SC Paderborn 07,4.0,0.0
+255,GER-BL-2026-27-2026-11-21-borussia-monchengladbach-vs-borussia-dortmund,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,Borussia Mönchengladbach,Borussia Dortmund,0.0,1.0
+256,GER-BL-2026-27-2026-11-21-fc-schalke-04-vs-vfb-stuttgart,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-21,FC Schalke 04,VfB Stuttgart,0.0,0.0
+257,GER-BL-2026-27-2026-11-22-fc-augsburg-vs-1-fsv-mainz-05,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-22,FC Augsburg,1. FSV Mainz 05,3.0,1.0
+258,GER-BL-2026-27-2026-11-22-sv-werder-bremen-vs-hamburger-sv,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-22,SV Werder Bremen,Hamburger SV,4.0,0.0
+259,GER-BL-2026-27-2026-11-27-sv-werder-bremen-vs-borussia-monchengladbach,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-27,SV Werder Bremen,Borussia Mönchengladbach,3.0,3.0
+260,GER-BL-2026-27-2026-11-28-hamburger-sv-vs-fc-bayern-munchen,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-28,Hamburger SV,FC Bayern München,0.0,0.0
+261,GER-BL-2026-27-2026-11-28-1-fc-koln-vs-sv-07-elversberg,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-28,1. FC Köln,SV 07 Elversberg,5.0,0.0
+262,GER-BL-2026-27-2026-11-28-1-fsv-mainz-05-vs-1-fc-union-berlin,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-28,1. FSV Mainz 05,1. FC Union Berlin,2.0,1.0
+263,GER-BL-2026-27-2026-11-28-sc-paderborn-07-vs-fc-schalke-04,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-28,SC Paderborn 07,FC Schalke 04,8.0,1.0
+264,GER-BL-2026-27-2026-11-28-vfb-stuttgart-vs-eintracht-frankfurt,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-28,VfB Stuttgart,Eintracht Frankfurt,2.0,2.0
+265,GER-BL-2026-27-2026-11-29-borussia-dortmund-vs-bayer-04-leverkusen,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-29,Borussia Dortmund,Bayer 04 Leverkusen,1.0,2.0
+266,GER-BL-2026-27-2026-11-29-sc-freiburg-vs-rb-leipzig,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-29,SC Freiburg,RB Leipzig,2.0,2.0
+267,GER-BL-2026-27-2026-11-29-tsg-1899-hoffenheim-vs-fc-augsburg,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-11-29,TSG 1899 Hoffenheim,FC Augsburg,0.0,4.0
+268,GER-BL-2026-27-2026-12-05-fc-augsburg-vs-1-fc-koln,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,FC Augsburg,1. FC Köln,2.0,0.0
+269,GER-BL-2026-27-2026-12-05-1-fc-union-berlin-vs-hamburger-sv,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,1. FC Union Berlin,Hamburger SV,1.0,2.0
+270,GER-BL-2026-27-2026-12-05-eintracht-frankfurt-vs-sv-werder-bremen,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,Eintracht Frankfurt,SV Werder Bremen,2.0,1.0
+271,GER-BL-2026-27-2026-12-05-sc-freiburg-vs-tsg-1899-hoffenheim,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,SC Freiburg,TSG 1899 Hoffenheim,1.0,1.0
+272,GER-BL-2026-27-2026-12-05-rb-leipzig-vs-1-fsv-mainz-05,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,RB Leipzig,1. FSV Mainz 05,1.0,3.0
+273,GER-BL-2026-27-2026-12-05-bayer-04-leverkusen-vs-borussia-monchengladbach,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,Bayer 04 Leverkusen,Borussia Mönchengladbach,3.0,1.0
+274,GER-BL-2026-27-2026-12-05-fc-bayern-munchen-vs-sc-paderborn-07,soccer_r2/data/wiki_results.csv,soccer,Bundesliga,2026-12-05,FC Bayern München,SC Paderborn 07,1.0,0.0
+275,UEFA-CL-2026-27-2026-11-24-Bodø/Glimt-vs-LASK,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Bodø/Glimt,LASK,1.0,0.0
+276,UEFA-CL-2026-27-2026-11-24-Galatasaray-vs-Aston Villa,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Galatasaray,Aston Villa,1.0,0.0
+277,UEFA-CL-2026-27-2026-11-24-Arsenal-vs-Borussia Dortmund,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Arsenal,Borussia Dortmund,1.0,1.0
+278,UEFA-CL-2026-27-2026-11-24-Como-vs-AEK Athens,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Como,AEK Athens,1.0,0.0
+279,UEFA-CL-2026-27-2026-11-24-Feyenoord-vs-Porto,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Feyenoord,Porto,0.0,1.0
+280,UEFA-CL-2026-27-2026-11-24-Manchester City-vs-Napoli,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Manchester City,Napoli,2.0,2.0
+281,UEFA-CL-2026-27-2026-11-24-RB Leipzig-vs-Lens,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,RB Leipzig,Lens,3.0,1.0
+282,UEFA-CL-2026-27-2026-11-24-Real Madrid-vs-PSV Eindhoven,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Real Madrid,PSV Eindhoven,5.0,1.0
+283,UEFA-CL-2026-27-2026-11-24-Slovan Bratislava-vs-Real Betis,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-24,Slovan Bratislava,Real Betis,0.0,2.0
+284,UEFA-CL-2026-27-2026-11-25-Sabah-vs-Barcelona,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Sabah,Barcelona,1.0,4.0
+285,UEFA-CL-2026-27-2026-11-25-Slavia Prague-vs-Villarreal,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Slavia Prague,Villarreal,0.0,1.0
+286,UEFA-CL-2026-27-2026-11-25-Atlético Madrid-vs-Viking,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Atlético Madrid,Viking,2.0,0.0
+287,UEFA-CL-2026-27-2026-11-25-Club Brugge-vs-Liverpool,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Club Brugge,Liverpool,0.0,3.0
+288,UEFA-CL-2026-27-2026-11-25-Inter Milan-vs-VfB Stuttgart,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Inter Milan,VfB Stuttgart,2.0,0.0
+289,UEFA-CL-2026-27-2026-11-25-Shakhtar Donetsk-vs-Fenerbahçe,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Shakhtar Donetsk,Fenerbahçe,0.0,1.0
+290,UEFA-CL-2026-27-2026-11-25-Lille-vs-Bayern Munich,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Lille,Bayern Munich,2.0,1.0
+291,UEFA-CL-2026-27-2026-11-25-Paris Saint-Germain-vs-Roma,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Paris Saint-Germain,Roma,2.0,2.0
+292,UEFA-CL-2026-27-2026-11-25-Sporting CP-vs-Manchester United,soccer_r2/data/wiki_cl_matches.csv (no id column; composite),soccer,Champions League,2026-11-25,Sporting CP,Manchester United,2.0,2.0
+293,ESP-LL-2026-27-2026-11-22-deportivo-alaves-vs-rc-deportivo-la-coruna,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Deportivo Alavés,RC Deportivo La Coruña,3.0,1.0
+294,ESP-LL-2026-27-2026-11-22-athletic-club-vs-rcd-espanyol-de-barcelona,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Athletic Club,RCD Espanyol de Barcelona,0.0,1.0
+295,ESP-LL-2026-27-2026-11-22-fc-barcelona-vs-villarreal-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,FC Barcelona,Villarreal CF,3.0,2.0
+296,ESP-LL-2026-27-2026-11-22-getafe-cf-vs-club-atletico-de-madrid,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Getafe CF,Club Atlético de Madrid,0.0,3.0
+297,ESP-LL-2026-27-2026-11-22-levante-ud-vs-elche-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Levante UD,Elche CF,1.0,1.0
+298,ESP-LL-2026-27-2026-11-22-ca-osasuna-vs-malaga-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,CA Osasuna,Málaga CF,1.0,0.0
+299,ESP-LL-2026-27-2026-11-22-real-racing-club-de-santander-vs-real-sociedad-de-futbol,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Real Racing Club de Santander,Real Sociedad de Fútbol,3.0,2.0
+300,ESP-LL-2026-27-2026-11-22-rayo-vallecano-de-madrid-vs-valencia-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Rayo Vallecano de Madrid,Valencia CF,0.0,1.0
+301,ESP-LL-2026-27-2026-11-22-real-madrid-cf-vs-rc-celta-de-vigo,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Real Madrid CF,RC Celta de Vigo,2.0,1.0
+302,ESP-LL-2026-27-2026-11-22-sevilla-fc-vs-real-betis-balompie,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-22,Sevilla FC,Real Betis Balompié,1.0,1.0
+303,ESP-LL-2026-27-2026-11-29-rc-celta-de-vigo-vs-villarreal-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,RC Celta de Vigo,Villarreal CF,1.0,2.0
+304,ESP-LL-2026-27-2026-11-29-rc-deportivo-la-coruna-vs-fc-barcelona,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,RC Deportivo La Coruña,FC Barcelona,1.0,5.0
+305,ESP-LL-2026-27-2026-11-29-elche-cf-vs-club-atletico-de-madrid,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Elche CF,Club Atlético de Madrid,2.0,3.0
+306,ESP-LL-2026-27-2026-11-29-rcd-espanyol-de-barcelona-vs-getafe-cf,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,RCD Espanyol de Barcelona,Getafe CF,0.0,0.0
+307,ESP-LL-2026-27-2026-11-29-levante-ud-vs-real-racing-club-de-santander,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Levante UD,Real Racing Club de Santander,1.0,3.0
+308,ESP-LL-2026-27-2026-11-29-malaga-cf-vs-athletic-club,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Málaga CF,Athletic Club,3.0,4.0
+309,ESP-LL-2026-27-2026-11-29-real-betis-balompie-vs-rayo-vallecano-de-madrid,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Real Betis Balompié,Rayo Vallecano de Madrid,0.0,1.0
+310,ESP-LL-2026-27-2026-11-29-real-madrid-cf-vs-deportivo-alaves,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Real Madrid CF,Deportivo Alavés,1.0,2.0
+311,ESP-LL-2026-27-2026-11-29-real-sociedad-de-futbol-vs-sevilla-fc,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Real Sociedad de Fútbol,Sevilla FC,2.0,4.0
+312,ESP-LL-2026-27-2026-11-29-valencia-cf-vs-ca-osasuna,soccer_r2/data/wiki_results.csv,soccer,La Liga,2026-11-29,Valencia CF,CA Osasuna,1.0,1.0
+313,ENG-PL-2026-27-2026-11-21-aston-villa-fc-vs-sunderland-afc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Aston Villa FC,Sunderland AFC,0.0,0.0
+314,ENG-PL-2026-27-2026-11-21-afc-bournemouth-vs-nottingham-forest-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,AFC Bournemouth,Nottingham Forest FC,2.0,0.0
+315,ENG-PL-2026-27-2026-11-21-brentford-fc-vs-everton-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Brentford FC,Everton FC,4.0,0.0
+316,ENG-PL-2026-27-2026-11-21-chelsea-fc-vs-leeds-united-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Chelsea FC,Leeds United FC,1.0,4.0
+317,ENG-PL-2026-27-2026-11-21-coventry-city-fc-vs-crystal-palace-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Coventry City FC,Crystal Palace FC,3.0,2.0
+318,ENG-PL-2026-27-2026-11-21-hull-city-afc-vs-brighton-hove-albion-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Hull City AFC,Brighton & Hove Albion FC,2.0,0.0
+319,ENG-PL-2026-27-2026-11-21-liverpool-fc-vs-manchester-united-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Liverpool FC,Manchester United FC,4.0,0.0
+320,ENG-PL-2026-27-2026-11-21-manchester-city-fc-vs-fulham-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Manchester City FC,Fulham FC,1.0,1.0
+321,ENG-PL-2026-27-2026-11-21-newcastle-united-fc-vs-arsenal-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Newcastle United FC,Arsenal FC,2.0,2.0
+322,ENG-PL-2026-27-2026-11-21-tottenham-hotspur-fc-vs-ipswich-town-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-21,Tottenham Hotspur FC,Ipswich Town FC,2.0,0.0
+323,ENG-PL-2026-27-2026-11-28-arsenal-fc-vs-manchester-city-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Arsenal FC,Manchester City FC,2.0,2.0
+324,ENG-PL-2026-27-2026-11-28-brighton-hove-albion-fc-vs-newcastle-united-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Brighton & Hove Albion FC,Newcastle United FC,0.0,1.0
+325,ENG-PL-2026-27-2026-11-28-crystal-palace-fc-vs-hull-city-afc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Crystal Palace FC,Hull City AFC,2.0,3.0
+326,ENG-PL-2026-27-2026-11-28-everton-fc-vs-liverpool-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Everton FC,Liverpool FC,1.0,1.0
+327,ENG-PL-2026-27-2026-11-28-fulham-fc-vs-afc-bournemouth,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Fulham FC,AFC Bournemouth,1.0,2.0
+328,ENG-PL-2026-27-2026-11-28-ipswich-town-fc-vs-aston-villa-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Ipswich Town FC,Aston Villa FC,2.0,2.0
+329,ENG-PL-2026-27-2026-11-28-leeds-united-fc-vs-coventry-city-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Leeds United FC,Coventry City FC,3.0,0.0
+330,ENG-PL-2026-27-2026-11-28-manchester-united-fc-vs-brentford-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Manchester United FC,Brentford FC,0.0,4.0
+331,ENG-PL-2026-27-2026-11-28-nottingham-forest-fc-vs-chelsea-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Nottingham Forest FC,Chelsea FC,3.0,2.0
+332,ENG-PL-2026-27-2026-11-28-sunderland-afc-vs-tottenham-hotspur-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-11-28,Sunderland AFC,Tottenham Hotspur FC,0.0,2.0
+333,ENG-PL-2026-27-2026-12-02-aston-villa-fc-vs-everton-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Aston Villa FC,Everton FC,2.0,1.0
+334,ENG-PL-2026-27-2026-12-02-afc-bournemouth-vs-brighton-hove-albion-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,AFC Bournemouth,Brighton & Hove Albion FC,0.0,0.0
+335,ENG-PL-2026-27-2026-12-02-brentford-fc-vs-arsenal-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Brentford FC,Arsenal FC,1.0,1.0
+336,ENG-PL-2026-27-2026-12-02-chelsea-fc-vs-crystal-palace-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Chelsea FC,Crystal Palace FC,2.0,1.0
+337,ENG-PL-2026-27-2026-12-02-coventry-city-fc-vs-ipswich-town-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Coventry City FC,Ipswich Town FC,2.0,0.0
+338,ENG-PL-2026-27-2026-12-02-hull-city-afc-vs-nottingham-forest-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Hull City AFC,Nottingham Forest FC,1.0,1.0
+339,ENG-PL-2026-27-2026-12-02-liverpool-fc-vs-sunderland-afc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Liverpool FC,Sunderland AFC,2.0,1.0
+340,ENG-PL-2026-27-2026-12-02-manchester-city-fc-vs-leeds-united-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Manchester City FC,Leeds United FC,2.0,0.0
+341,ENG-PL-2026-27-2026-12-02-newcastle-united-fc-vs-manchester-united-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Newcastle United FC,Manchester United FC,2.0,1.0
+342,ENG-PL-2026-27-2026-12-02-tottenham-hotspur-fc-vs-fulham-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-02,Tottenham Hotspur FC,Fulham FC,1.0,1.0
+343,ENG-PL-2026-27-2026-12-05-aston-villa-fc-vs-crystal-palace-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Aston Villa FC,Crystal Palace FC,3.0,3.0
+344,ENG-PL-2026-27-2026-12-05-afc-bournemouth-vs-hull-city-afc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,AFC Bournemouth,Hull City AFC,0.0,2.0
+345,ENG-PL-2026-27-2026-12-05-brentford-fc-vs-manchester-city-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Brentford FC,Manchester City FC,1.0,1.0
+346,ENG-PL-2026-27-2026-12-05-chelsea-fc-vs-liverpool-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Chelsea FC,Liverpool FC,3.0,0.0
+347,ENG-PL-2026-27-2026-12-05-leeds-united-fc-vs-ipswich-town-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Leeds United FC,Ipswich Town FC,2.0,1.0
+348,ENG-PL-2026-27-2026-12-05-manchester-united-fc-vs-coventry-city-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Manchester United FC,Coventry City FC,3.0,1.0
+349,ENG-PL-2026-27-2026-12-05-nottingham-forest-fc-vs-brighton-hove-albion-fc,soccer_r2/data/wiki_results.csv,soccer,Premier League,2026-12-05,Nottingham Forest FC,Brighton & Hove Albion FC,0.0,0.0
+350,ITA-SA-2026-27-2026-11-21-como-1907-vs-cagliari-calcio,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-21,Como 1907,Cagliari Calcio,2.0,0.0
+351,ITA-SA-2026-27-2026-11-21-ss-lazio-vs-us-lecce,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-21,SS Lazio,US Lecce,3.0,0.0
+352,ITA-SA-2026-27-2026-11-21-ssc-napoli-vs-torino-fc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-21,SSC Napoli,Torino FC,1.0,0.0
+353,ITA-SA-2026-27-2026-11-21-parma-calcio-1913-vs-as-roma,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-21,Parma Calcio 1913,AS Roma,1.0,5.0
+354,ITA-SA-2026-27-2026-11-22-atalanta-bc-vs-fc-internazionale-milano,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-22,Atalanta BC,FC Internazionale Milano,4.0,4.0
+355,ITA-SA-2026-27-2026-11-22-bologna-fc-1909-vs-udinese-calcio,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-22,Bologna FC 1909,Udinese Calcio,1.0,1.0
+356,ITA-SA-2026-27-2026-11-22-ac-milan-vs-frosinone-calcio,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-22,AC Milan,Frosinone Calcio,5.0,1.0
+357,ITA-SA-2026-27-2026-11-22-us-sassuolo-calcio-vs-genoa-cfc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-22,US Sassuolo Calcio,Genoa CFC,0.0,2.0
+358,ITA-SA-2026-27-2026-11-23-juventus-fc-vs-venezia-fc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-23,Juventus FC,Venezia FC,4.0,0.0
+359,ITA-SA-2026-27-2026-11-23-ac-monza-vs-acf-fiorentina,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-23,AC Monza,ACF Fiorentina,3.0,0.0
+360,ITA-SA-2026-27-2026-11-29-cagliari-calcio-vs-ac-milan,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Cagliari Calcio,AC Milan,0.0,1.0
+361,ITA-SA-2026-27-2026-11-29-como-1907-vs-juventus-fc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Como 1907,Juventus FC,3.0,0.0
+362,ITA-SA-2026-27-2026-11-29-frosinone-calcio-vs-parma-calcio-1913,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Frosinone Calcio,Parma Calcio 1913,3.0,0.0
+363,ITA-SA-2026-27-2026-11-29-fc-internazionale-milano-vs-genoa-cfc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,FC Internazionale Milano,Genoa CFC,4.0,0.0
+364,ITA-SA-2026-27-2026-11-29-us-lecce-vs-atalanta-bc,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,US Lecce,Atalanta BC,1.0,2.0
+365,ITA-SA-2026-27-2026-11-29-as-roma-vs-ac-monza,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,AS Roma,AC Monza,4.0,0.0
+366,ITA-SA-2026-27-2026-11-29-us-sassuolo-calcio-vs-ssc-napoli,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,US Sassuolo Calcio,SSC Napoli,0.0,0.0
+367,ITA-SA-2026-27-2026-11-29-torino-fc-vs-ss-lazio,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Torino FC,SS Lazio,1.0,2.0
+368,ITA-SA-2026-27-2026-11-29-udinese-calcio-vs-acf-fiorentina,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Udinese Calcio,ACF Fiorentina,1.0,0.0
+369,ITA-SA-2026-27-2026-11-29-venezia-fc-vs-bologna-fc-1909,soccer_r2/data/wiki_results.csv,soccer,Serie A,2026-11-29,Venezia FC,Bologna FC 1909,0.0,0.0
+370,3386298,tennis/data/matches.csv,tennis,ATP Masters Cup ATP (F),2026-11-22,Alcaraz,Zverev,,
+371,3385109,tennis/data/matches.csv,tennis,ATP Masters Cup ATP (SF),2026-11-21,Zverev,Medvedev,,
+372,3384755,tennis/data/matches.csv,tennis,ATP Masters Cup ATP (SF),2026-11-21,Alcaraz,Shelton,,

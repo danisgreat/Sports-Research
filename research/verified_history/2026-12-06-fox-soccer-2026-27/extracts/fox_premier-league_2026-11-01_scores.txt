@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-11-01: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-01
+# Original page SHA-256 4c004254e7866ee2ec1426b62db696c37e9bfeba8f6665785cea7e19f8137f1d (182241 B), retrieved 2026-12-06T03:21:58+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891152	2026-11-01	Liverpool FC (LIV, 4-3-2) 0 - 1 Arsenal FC (ARS, 8-0-1)	FINAL	https://www.foxsports.com/soccer/premier-league-liverpool-vs-arsenal-nov-01-2026-game-boxscore-891152

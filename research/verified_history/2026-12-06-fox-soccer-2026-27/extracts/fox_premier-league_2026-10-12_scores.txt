@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-10-12: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-12
+# Original page SHA-256 8a39c2783e65ae4e0bbb7df8ea5bcf6a446027ef41b2b62df2479f9bc95e8185 (182211 B), retrieved 2026-12-06T03:18:09+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891119	2026-10-12	Coventry City FC (COV, 2-0-4) 4 - 1 Newcastle United FC (NEW, 2-2-2)	FINAL	https://www.foxsports.com/soccer/premier-league-coventry-city-vs-newcastle-oct-12-2026-game-boxscore-891119

@@ -1,0 +1,5 @@
+source espn_mbb: team-games in window 72008 (games 36004). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 71986, equal to summed player points 71906, differ 80, match rate 0.9989; team-games with no ref1: 22
+  ref2: available 72008, equal to summed player points 71926, differ 82, match rate 0.9989; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 200.0, p99 225.0, max 300.0
+  mismatch rows written to verify/points_mismatches_espn_mbb.csv.gz: 82

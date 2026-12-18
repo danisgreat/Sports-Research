@@ -1,0 +1,792 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Other (not in round one),ATP,2022,Battle of the Brits,21.12.2022,/battle-of-the-brits/2022/atp-men/,"10,000 $",5,https://www.tennisexplorer.com/battle-of-the-brits/2022/atp-men/,200,4,2022-12-21,2022-12-22
+Exhibition/other team,ATP,2022,World Tennis League,19.12.2022,/world-tennis-league/2022/atp-men/,"100,000 $",8,https://www.tennisexplorer.com/world-tennis-league/2022/atp-men/,200,7,2022-12-19,2022-12-24
+Other (not in round one),ATP,2022,Waikiki Cup,18.12.2022,/waikiki-cup/2022/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/waikiki-cup/2022/atp-men/,200,1,2022-12-18,2022-12-18
+Other (not in round one),ATP,2022,Abu Dhabi - exh.,16.12.2022,/abu-dhabi-exh/2022/atp-men/,"100,000 $",6,https://www.tennisexplorer.com/abu-dhabi-exh/2022/atp-men/,200,7,2022-12-16,2022-12-18
+Other (not in round one),ATP,2022,Netherlands - Championship,13.12.2022,/netherlands-championship/2022/atp-men/,"10,000 $",16,https://www.tennisexplorer.com/netherlands-championship/2022/atp-men/,200,15,2022-12-13,2022-12-18
+Other (not in round one),ATP,2022,Czech league,11.12.2022,/czech-league/2022/atp-men/,"100,000 $",34,https://www.tennisexplorer.com/czech-league/2022/atp-men/,200,35,2022-12-11,2022-12-16
+Other (not in round one),ATP,2022,Diriyah Tennis Cup,08.12.2022,/diriyah-tennis-cup/2022/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/diriyah-tennis-cup/2022/atp-men/,200,11,2022-12-08,2022-12-10
+Other (not in round one),ATP,2022,German Championships,06.12.2022,/german-championships/2022/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2022/atp-men/,200,31,2022-12-06,2022-12-11
+ATP Challenger,ATP,2022,Maia challenger,28.11.2022,/maia-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/maia-challenger/2022/atp-men/,200,31,2022-11-28,2022-12-04
+ATP Challenger,ATP,2022,Mas Palomas chall.,28.11.2022,/mas-palomas-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/mas-palomas-challenger/2022/atp-men/,200,31,2022-11-28,2022-12-04
+ATP Challenger,ATP,2022,Temuco challenger,21.11.2022,/temuco-challenger/2022/atp-men/,"106,240 $",32,https://www.tennisexplorer.com/temuco-challenger/2022/atp-men/,200,31,2022-11-21,2022-11-27
+ATP Challenger,ATP,2022,Valencie chall.,21.11.2022,/valencie-challenger/2022/atp-men/,"67,960 $",32,https://www.tennisexplorer.com/valencie-challenger/2022/atp-men/,200,31,2022-11-21,2022-11-27
+ATP Challenger,ATP,2022,Yokkaichi chall.,21.11.2022,/yokkaichi-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/yokkaichi-challenger/2022/atp-men/,200,31,2022-11-21,2022-11-27
+ATP Challenger,ATP,2022,Andria challenger,21.11.2022,/andria-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/andria-challenger/2022/atp-men/,200,31,2022-11-21,2022-11-27
+ATP Challenger,ATP,2022,Sao Leopoldo chall.,15.11.2022,/sao-leopoldo-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/sao-leopoldo-challenger/2022/atp-men/,200,31,2022-11-15,2022-11-20
+ATP Challenger,ATP,2022,Helsinki chall.,14.11.2022,/helsinki-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/helsinki-challenger/2022/atp-men/,200,31,2022-11-14,2022-11-20
+ATP Challenger,ATP,2022,Champaign chall.,14.11.2022,/champaign-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/champaign-challenger/2022/atp-men/,200,31,2022-11-14,2022-11-20
+ATP Challenger,ATP,2022,Drummondville chall.,14.11.2022,/drummondville-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/drummondville-challenger/2022/atp-men/,200,31,2022-11-14,2022-11-20
+ATP Challenger,ATP,2022,Kobe challenger,14.11.2022,/kobe-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/kobe-challenger/2022/atp-men/,200,31,2022-11-14,2022-11-20
+Exhibition/other team,ATP,2022,Next Gen ATP Finals,08.11.2022,/next-gen-atp-finals/2022/atp-men/,"1,400,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2022/atp-men/,200,15,2022-11-08,2022-11-12
+ATP Challenger,ATP,2022,Roanne challenger,07.11.2022,/roanne-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/roanne-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-13
+ATP Challenger,ATP,2022,Bratislava chall.,07.11.2022,/bratislava-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/bratislava-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-13
+ATP Challenger,ATP,2022,Calgary challenger,07.11.2022,/calgary-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/calgary-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-13
+ATP Challenger,ATP,2022,Knoxville chall.,07.11.2022,/knoxville-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/knoxville-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-13
+ATP Challenger,ATP,2022,Matsuyama chall.,07.11.2022,/matsuyama-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/matsuyama-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-13
+ATP Challenger,ATP,2022,Montevideo chall.,07.11.2022,/montevideo-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/montevideo-challenger/2022/atp-men/,200,31,2022-11-07,2022-11-14
+ATP Challenger,ATP,2022,Guayaquil chall.,01.11.2022,/guayaquil-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2022/atp-men/,200,31,2022-11-01,2022-11-06
+ATP Challenger,ATP,2022,Charlottesville chall.,31.10.2022,/charlottesville-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2022/atp-men/,200,31,2022-10-31,2022-11-06
+ATP Challenger,ATP,2022,Sydney challenger,31.10.2022,/sydney-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/sydney-challenger/2022/atp-men/,200,31,2022-10-31,2022-11-06
+ATP Challenger,ATP,2022,Yokohama chall.,31.10.2022,/yokohama-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/yokohama-challenger/2022/atp-men/,200,31,2022-10-31,2022-11-06
+ATP Challenger,ATP,2022,Bergamo challenger,31.10.2022,/bergamo-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/bergamo-challenger/2022/atp-men/,200,31,2022-10-31,2022-11-06
+ATP Challenger,ATP,2022,Playford 2 chall.,25.10.2022,/playford-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/playford-2-challenger/2022/atp-men/,200,31,2022-10-25,2022-10-30
+ATP Challenger,ATP,2022,Brest challenger,24.10.2022,/brest-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/brest-challenger/2022/atp-men/,200,31,2022-10-24,2022-10-30
+ATP Challenger,ATP,2022,Las Vegas chall.,24.10.2022,/las-vegas-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/las-vegas-challenger/2022/atp-men/,200,31,2022-10-24,2022-10-30
+ATP Challenger,ATP,2022,Lima challenger,24.10.2022,/lima-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/lima-challenger/2022/atp-men/,200,31,2022-10-24,2022-10-30
+ATP Challenger,ATP,2022,Ortisei challenger,24.10.2022,/ortisei-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/ortisei-challenger/2022/atp-men/,200,31,2022-10-24,2022-10-30
+ATP Challenger,ATP,2022,Busan challenger,18.10.2022,/busan-challenger/2022/atp-men/,"159,360 $",32,https://www.tennisexplorer.com/busan-challenger/2022/atp-men/,200,31,2022-10-18,2022-10-23
+ATP Challenger,ATP,2022,Ambato challenger,17.10.2022,/ambato-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/ambato-challenger/2022/atp-men/,200,31,2022-10-17,2022-10-23
+ATP Challenger,ATP,2022,Coquimbo 2 chall.,17.10.2022,/coquimbo-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/coquimbo-2-challenger/2022/atp-men/,200,31,2022-10-17,2022-10-23
+ATP Challenger,ATP,2022,Hamburg challenger,17.10.2022,/hamburg-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/hamburg-challenger/2022/atp-men/,200,31,2022-10-17,2022-10-23
+ATP Challenger,ATP,2022,Vilnius challenger,17.10.2022,/vilnius-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/vilnius-challenger/2022/atp-men/,200,31,2022-10-17,2022-10-23
+ATP Challenger,ATP,2022,Seoul challenger,11.10.2022,/seoul-challenger/2022/atp-men/,"132,800 $",32,https://www.tennisexplorer.com/seoul-challenger/2022/atp-men/,200,31,2022-10-11,2022-10-16
+ATP Challenger,ATP,2022,St. Tropez chall.,11.10.2022,/st-tropez-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2022/atp-men/,200,31,2022-10-11,2022-10-16
+ATP Challenger,ATP,2022,Fairfield chall.,10.10.2022,/fairfield-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/fairfield-challenger/2022/atp-men/,200,31,2022-10-10,2022-10-16
+ATP Challenger,ATP,2022,Rio de Janeiro chall.,10.10.2022,/rio-de-janeiro-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/rio-de-janeiro-challenger/2022/atp-men/,200,31,2022-10-10,2022-10-16
+ATP Challenger,ATP,2022,Ismaning chall.,10.10.2022,/ismaning-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/ismaning-challenger/2022/atp-men/,200,31,2022-10-10,2022-10-16
+ATP Challenger,ATP,2022,Parma challenger,03.10.2022,/parma-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/parma-challenger/2022/atp-men/,200,31,2022-10-03,2022-10-09
+ATP Challenger,ATP,2022,Mouilleron-Le-Captif chall.,03.10.2022,/mouilleron-le-captif-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2022/atp-men/,200,31,2022-10-03,2022-10-09
+ATP Challenger,ATP,2022,Campinas chall.,03.10.2022,/campinas-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/campinas-challenger/2022/atp-men/,200,31,2022-10-04,2022-10-10
+ATP Challenger,ATP,2022,Gwangju challenger,03.10.2022,/gwangju-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/gwangju-challenger/2022/atp-men/,200,31,2022-10-03,2022-10-09
+ATP Challenger,ATP,2022,Tiburon challenger,03.10.2022,/tiburon-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/tiburon-challenger/2022/atp-men/,200,31,2022-10-03,2022-10-09
+ATP Challenger,ATP,2022,Alicante chall.,03.10.2022,/alicante-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/alicante-challenger/2022/atp-men/,200,31,2022-10-03,2022-10-09
+ATP Challenger,ATP,2022,Orleans challenger,26.09.2022,/orleans-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/orleans-challenger/2022/atp-men/,200,31,2022-09-26,2022-10-02
+ATP Challenger,ATP,2022,Buenos Aires chall.,26.09.2022,/buenos-aires-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2022/atp-men/,200,31,2022-09-26,2022-10-02
+ATP Challenger,ATP,2022,Charleston chall.,26.09.2022,/charleston-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/charleston-challenger/2022/atp-men/,200,20,2022-09-26,2022-09-28
+ATP Challenger,ATP,2022,Lisbon challenger,26.09.2022,/lisbon-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/lisbon-challenger/2022/atp-men/,200,31,2022-09-26,2022-10-02
+Exhibition/other team,ATP,2022,Laver Cup,23.09.2022,/laver-cup/2022/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2022/atp-men/,200,8,2022-09-23,2022-09-25
+ITF,ATP,2022,Villa Maria ITF,20.09.2022,/villa-maria-itf/2022/atp-men/,"45,730 $",32,https://www.tennisexplorer.com/villa-maria-itf/2022/atp-men/,200,31,2022-09-20,2022-09-25
+ATP Challenger,ATP,2022,Genoa challenger,19.09.2022,/genoa-challenger/2022/atp-men/,"134,920 $",32,https://www.tennisexplorer.com/genoa-challenger/2022/atp-men/,200,31,2022-09-19,2022-09-25
+ATP Challenger,ATP,2022,Braga challenger,19.09.2022,/braga-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/braga-challenger/2022/atp-men/,200,31,2022-09-19,2022-09-25
+ATP Challenger,ATP,2022,Columbus 3 chall.,19.09.2022,/columbus-3-challenger/2022/atp-men/,"45,730 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2022/atp-men/,200,31,2022-09-19,2022-09-25
+ATP Challenger,ATP,2022,Sibiu challenger,19.09.2022,/sibiu-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/sibiu-challenger/2022/atp-men/,200,31,2022-09-19,2022-09-25
+ATP Challenger,ATP,2022,Szczecin chall.,12.09.2022,/szczecin-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/szczecin-challenger/2022/atp-men/,200,31,2022-09-12,2022-09-18
+ATP Challenger,ATP,2022,Rennes challenger,12.09.2022,/rennes-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/rennes-challenger/2022/atp-men/,200,31,2022-09-12,2022-09-18
+ATP Challenger,ATP,2022,Cary 2 challenger,12.09.2022,/cary-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/cary-2-challenger/2022/atp-men/,200,31,2022-09-12,2022-09-18
+ATP Challenger,ATP,2022,Istanbul chall.,12.09.2022,/istanbul-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/istanbul-challenger/2022/atp-men/,200,31,2022-09-12,2022-09-18
+ATP Challenger,ATP,2022,Tulln challenger,05.09.2022,/tulln-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/tulln-challenger/2022/atp-men/,200,31,2022-09-05,2022-09-10
+ATP Challenger,ATP,2022,Sevilla challenger,05.09.2022,/sevilla-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/sevilla-challenger/2022/atp-men/,200,31,2022-09-05,2022-09-10
+ATP Challenger,ATP,2022,Cassis challenger,05.09.2022,/cassis-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/cassis-challenger/2022/atp-men/,200,31,2022-09-05,2022-09-11
+ATP Challenger,ATP,2022,Nonthaburi 3 chall.,05.09.2022,/nonthaburi-3-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/nonthaburi-3-challenger/2022/atp-men/,200,31,2022-09-05,2022-09-11
+ATP Challenger,ATP,2022,Mallorca chall.,30.08.2022,/mallorca-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/mallorca-challenger/2022/atp-men/,200,31,2022-08-30,2022-09-04
+ATP Challenger,ATP,2022,Como challenger,29.08.2022,/como-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/como-challenger/2022/atp-men/,200,31,2022-08-29,2022-09-04
+ATP Challenger,ATP,2022,Toulouse chall.,29.08.2022,/toulouse-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/toulouse-challenger/2022/atp-men/,200,31,2022-08-29,2022-09-04
+ATP Challenger,ATP,2022,Nonthaburi 2 chall.,29.08.2022,/nonthaburi-2-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/nonthaburi-2-challenger/2022/atp-men/,200,31,2022-08-29,2022-09-04
+ATP Challenger,ATP,2022,Granby challenger,23.08.2022,/granby-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/granby-challenger/2022/atp-men/,200,31,2022-08-23,2022-08-28
+ATP Challenger,ATP,2022,Banja Luka chall.,22.08.2022,/banja-luka-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/banja-luka-challenger/2022/atp-men/,200,31,2022-08-22,2022-08-28
+ATP Challenger,ATP,2022,Nonthaburi chall.,22.08.2022,/nonthaburi-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/nonthaburi-challenger/2022/atp-men/,200,31,2022-08-22,2022-08-28
+ATP Challenger,ATP,2022,Prague 5 chall.,22.08.2022,/prague-5-challenger/2022/atp-men/,"32,160 €",32,https://www.tennisexplorer.com/prague-5-challenger/2022/atp-men/,200,31,2022-08-22,2022-08-28
+ATP Challenger,ATP,2022,Santo Domingo chall.,16.08.2022,/santo-domingo-challenger/2022/atp-men/,"159,360 $",32,https://www.tennisexplorer.com/santo-domingo-challenger/2022/atp-men/,200,31,2022-08-16,2022-08-22
+ATP Challenger,ATP,2022,Vancouver chall.,15.08.2022,/vancouver-challenger/2022/atp-men/,"159,360 $",32,https://www.tennisexplorer.com/vancouver-challenger/2022/atp-men/,200,31,2022-08-15,2022-08-21
+ATP Challenger,ATP,2022,Grodzisk Mazowiecki chall.,15.08.2022,/grodzisk-mazowiecki-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-challenger/2022/atp-men/,200,31,2022-08-15,2022-08-21
+ATP Challenger,ATP,2022,Chicago challenger,09.08.2022,/chicago-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/chicago-challenger/2022/atp-men/,200,31,2022-08-09,2022-08-14
+ATP Challenger,ATP,2022,San Marino chall.,08.08.2022,/san-marino-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/san-marino-challenger/2022/atp-men/,200,31,2022-08-08,2022-08-14
+ATP Challenger,ATP,2022,Lima 2 challenger,08.08.2022,/lima-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/lima-2-challenger/2022/atp-men/,200,31,2022-08-08,2022-08-14
+ATP Challenger,ATP,2022,Meerbusch chall.,08.08.2022,/meerbusch-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/meerbusch-challenger/2022/atp-men/,200,31,2022-08-08,2022-08-14
+ATP Challenger,ATP,2022,Lexington chall.,01.08.2022,/lexington-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/lexington-challenger/2022/atp-men/,200,31,2022-08-01,2022-08-07
+ATP Challenger,ATP,2022,Cordenons chall.,01.08.2022,/cordenons-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/cordenons-challenger/2022/atp-men/,200,31,2022-08-01,2022-08-07
+ATP Challenger,ATP,2022,Liberec challenger,01.08.2022,/liberec-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/liberec-challenger/2022/atp-men/,200,31,2022-08-01,2022-08-07
+ATP Challenger,ATP,2022,Zug challenger,25.07.2022,/zug-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/zug-challenger/2022/atp-men/,200,31,2022-07-25,2022-07-31
+ATP Challenger,ATP,2022,Segovia challenger,25.07.2022,/segovia-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/segovia-challenger/2022/atp-men/,200,31,2022-07-25,2022-07-31
+ATP Challenger,ATP,2022,Winnipeg chall.,25.07.2022,/winnipeg-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/winnipeg-challenger/2022/atp-men/,200,31,2022-07-25,2022-07-31
+ATP Challenger,ATP,2022,San Benedetto chall.,25.07.2022,/san-benedetto-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/san-benedetto-challenger/2022/atp-men/,200,31,2022-07-25,2022-07-31
+ATP Challenger,ATP,2022,Trieste challenger,18.07.2022,/trieste-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/trieste-challenger/2022/atp-men/,200,31,2022-07-18,2022-07-24
+ATP Challenger,ATP,2022,Astana 5 chall.,18.07.2022,/astana-5-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/astana-5-challenger/2022/atp-men/,200,31,2022-07-18,2022-07-24
+ATP Challenger,ATP,2022,Indianapolis chall.,18.07.2022,/indianapolis-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/indianapolis-challenger/2022/atp-men/,200,31,2022-07-18,2022-07-24
+ATP Challenger,ATP,2022,Pozoblanco chall.,18.07.2022,/pozoblanco-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2022/atp-men/,200,31,2022-07-18,2022-07-24
+ATP Challenger,ATP,2022,Tampere challenger,18.07.2022,/tampere-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/tampere-challenger/2022/atp-men/,200,31,2022-07-18,2022-07-24
+ATP Challenger,ATP,2022,Iasi challenger,11.07.2022,/iasi-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/iasi-challenger/2022/atp-men/,200,31,2022-07-11,2022-07-17
+ATP Challenger,ATP,2022,Rome challenger,11.07.2022,/rome-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/rome-challenger/2022/atp-men/,200,31,2022-07-11,2022-07-17
+ATP Challenger,ATP,2022,Amersfoort chall.,11.07.2022,/amersfoort-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/amersfoort-challenger/2022/atp-men/,200,31,2022-07-11,2022-07-17
+ATP Challenger,ATP,2022,Verona challenger,11.07.2022,/verona-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/verona-challenger/2022/atp-men/,200,31,2022-07-11,2022-07-17
+Other (not in round one),ATP,2022,Polish national championship,10.07.2022,/polish-national-championship/2022/atp-men/,"10,000 $",48,https://www.tennisexplorer.com/polish-national-championship/2022/atp-men/,200,47,2022-07-10,2022-07-16
+ATP Challenger,ATP,2022,Braunschweig chall.,04.07.2022,/braunschweig-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/braunschweig-challenger/2022/atp-men/,200,31,2022-07-04,2022-07-09
+ATP Challenger,ATP,2022,Salzburg chall.,04.07.2022,/salzburg-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/salzburg-challenger/2022/atp-men/,200,31,2022-07-04,2022-07-10
+ATP Challenger,ATP,2022,Bogotá 3 chall.,04.07.2022,/bogota-3-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/bogota-3-challenger/2022/atp-men/,200,31,2022-07-04,2022-07-10
+ATP Challenger,ATP,2022,Porto challenger,04.07.2022,/porto-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/porto-challenger/2022/atp-men/,200,31,2022-07-04,2022-07-10
+ATP Challenger,ATP,2022,Todi challenger,04.07.2022,/todi-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/todi-challenger/2022/atp-men/,200,31,2022-07-04,2022-07-10
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series 8,04.07.2022,/utr-pro-tennis-series-8/2022/atp-men/,"10,000 $",39,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2022/atp-men/,200,99,2022-07-04,2022-12-11
+Other (not in round one),ATP,2022,Bundesliga - men,03.07.2022,/bundesliga-men/2022/atp-men/,"100,000 $",335,https://www.tennisexplorer.com/bundesliga-men/2022/atp-men/,200,667,2022-07-03,2022-08-14
+ATP Challenger,ATP,2022,Cali challenger,27.06.2022,/cali-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/cali-challenger/2022/atp-men/,200,31,2022-06-27,2022-07-02
+ATP Challenger,ATP,2022,Quito challenger,27.06.2022,/quito-challenger/2022/atp-men/,"53,120 $",0,https://www.tennisexplorer.com/quito-challenger/2022/atp-men/,200,0,,
+ATP Challenger,ATP,2022,Luedenscheid chall.,27.06.2022,/luedenscheid-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/luedenscheid-challenger/2022/atp-men/,200,31,2022-06-27,2022-07-03
+ATP Challenger,ATP,2022,Malaga challenger,27.06.2022,/malaga-challenger/2022/atp-men/,"45,730 $",32,https://www.tennisexplorer.com/malaga-challenger/2022/atp-men/,200,31,2022-06-27,2022-07-03
+ATP Challenger,ATP,2022,Troyes challenger,27.06.2022,/troyes-challenger/2022/atp-men/,"32,160 €",32,https://www.tennisexplorer.com/troyes-challenger/2022/atp-men/,200,31,2022-06-27,2022-07-03
+Other (not in round one),ATP,2022,Mediterranean Games,27.06.2022,/mediterranean-games/2022/atp-men/,"10,000 $",28,https://www.tennisexplorer.com/mediterranean-games/2022/atp-men/,200,27,2022-06-27,2022-07-01
+Exhibition/other team,ATP,2022,Hurlingham - exhibition,21.06.2022,/hurlingham-exhibition/2022/atp-men/,"100,000 $",11,https://www.tennisexplorer.com/hurlingham-exhibition/2022/atp-men/,200,8,2022-06-21,2022-06-25
+ATP Challenger,ATP,2022,Milan challenger,20.06.2022,/milan-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/milan-challenger/2022/atp-men/,200,31,2022-06-20,2022-06-26
+ATP Challenger,ATP,2022,Oeiras 3 chall.,20.06.2022,/oeiras-3-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/oeiras-3-challenger/2022/atp-men/,200,31,2022-06-20,2022-06-26
+ATP Challenger,ATP,2022,Buenos Aires 5 chall.,20.06.2022,/buenos-aires-5-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/buenos-aires-5-challenger/2022/atp-men/,200,31,2022-06-20,2022-06-26
+Exhibition/other team,ATP,2022,Liverpool - exhibition,16.06.2022,/liverpool-exhibition/2022/atp-men/,"15,000 $",4,https://www.tennisexplorer.com/liverpool-exhibition/2022/atp-men/,200,5,2022-06-16,2022-06-18
+ATP Challenger,ATP,2022,Ilkley challenger,13.06.2022,/ilkley-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/ilkley-challenger/2022/atp-men/,200,31,2022-06-13,2022-06-19
+ATP Challenger,ATP,2022,Parma 3 challenger,13.06.2022,/parma-3-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/parma-3-challenger/2022/atp-men/,200,31,2022-06-13,2022-06-19
+ATP Challenger,ATP,2022,Blois challenger,13.06.2022,/blois-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/blois-challenger/2022/atp-men/,200,31,2022-06-13,2022-06-19
+ATP Challenger,ATP,2022,Corrientes chall.,13.06.2022,/corrientes-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/corrientes-challenger/2022/atp-men/,200,31,2022-06-13,2022-06-19
+ATP Challenger,ATP,2022,Nottingham chall.,06.06.2022,/nottingham-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/nottingham-challenger/2022/atp-men/,200,31,2022-06-06,2022-06-12
+ATP Challenger,ATP,2022,Perugia challenger,06.06.2022,/perugia-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/perugia-challenger/2022/atp-men/,200,31,2022-06-06,2022-06-12
+ATP Challenger,ATP,2022,Orlando challenger,06.06.2022,/orlando-challenger/2022/atp-men/,"106,240 $",32,https://www.tennisexplorer.com/orlando-challenger/2022/atp-men/,200,31,2022-06-06,2022-06-12
+ATP Challenger,ATP,2022,Lyon challenger,06.06.2022,/lyon-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/lyon-challenger/2022/atp-men/,200,31,2022-06-06,2022-06-12
+ATP Challenger,ATP,2022,Bratislava 2 chall.,06.06.2022,/bratislava-2-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2022/atp-men/,200,31,2022-06-06,2022-06-12
+ATP Challenger,ATP,2022,Forli 9 challenger,30.05.2022,/forli-9-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/forli-9-challenger/2022/atp-men/,200,31,2022-05-30,2022-06-05
+ATP Challenger,ATP,2022,Surbiton chall.,30.05.2022,/surbiton-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/surbiton-challenger/2022/atp-men/,200,31,2022-05-30,2022-06-05
+ATP Challenger,ATP,2022,Little Rock chall.,30.05.2022,/little-rock-challenger/2022/atp-men/,"106,240 $",32,https://www.tennisexplorer.com/little-rock-challenger/2022/atp-men/,200,31,2022-05-30,2022-06-05
+ATP Challenger,ATP,2022,Prostejov chall.,30.05.2022,/prostejov-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/prostejov-challenger/2022/atp-men/,200,31,2022-05-30,2022-06-04
+ATP Challenger,ATP,2022,Poznan challenger,30.05.2022,/poznan-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/poznan-challenger/2022/atp-men/,200,31,2022-05-30,2022-06-05
+ATP Challenger,ATP,2022,Troisdorf chall.,23.05.2022,/troisdorf-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/troisdorf-challenger/2022/atp-men/,200,31,2022-05-24,2022-05-29
+ATP Challenger,ATP,2022,Vicenza challenger,23.05.2022,/vicenza-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/vicenza-challenger/2022/atp-men/,200,31,2022-05-23,2022-05-29
+Other (not in round one),ATP,2022,Austrian Bundesliga,22.05.2022,/austrian-bundesliga/2022/atp-men/,"25,000 $",98,https://www.tennisexplorer.com/austrian-bundesliga/2022/atp-men/,200,174,2022-05-22,2022-06-18
+ATP Challenger,ATP,2022,Shymkent 2 chall.,16.05.2022,/shymkent-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/shymkent-2-challenger/2022/atp-men/,200,31,2022-05-16,2022-05-21
+ATP Challenger,ATP,2022,Tunis challenger,16.05.2022,/tunis-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/tunis-challenger/2022/atp-men/,200,31,2022-05-16,2022-05-21
+ATP Challenger,ATP,2022,Francavilla chall.,16.05.2022,/francavilla-challenger/2022/atp-men/,"32,160 €",32,https://www.tennisexplorer.com/francavilla-challenger/2022/atp-men/,200,31,2022-05-16,2022-05-22
+ATP Challenger,ATP,2022,Bordeaux chall.,09.05.2022,/bordeaux-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/bordeaux-challenger/2022/atp-men/,200,31,2022-05-09,2022-05-15
+ATP Challenger,ATP,2022,Heilbronn chall.,09.05.2022,/heilbronn-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2022/atp-men/,200,31,2022-05-09,2022-05-14
+ATP Challenger,ATP,2022,Coquimbo chall.,09.05.2022,/coquimbo-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/coquimbo-challenger/2022/atp-men/,200,31,2022-05-09,2022-05-14
+ATP Challenger,ATP,2022,Shymkent chall.,09.05.2022,/shymkent-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/shymkent-challenger/2022/atp-men/,200,31,2022-05-09,2022-05-14
+ATP Challenger,ATP,2022,Zagreb challenger,09.05.2022,/zagreb-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/zagreb-challenger/2022/atp-men/,200,31,2022-05-09,2022-05-14
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series,09.05.2022,/utr-pro-tennis-series/2022/atp-men/,"10,000 $",63,https://www.tennisexplorer.com/utr-pro-tennis-series/2022/atp-men/,200,296,2022-05-09,2022-12-18
+Other (not in round one),ATP,2022,Swiss Nationalliga A,07.05.2022,/swiss-nationalliga-a/2022/atp-men/,"25,000 $",160,https://www.tennisexplorer.com/swiss-nationalliga-a/2022/atp-men/,200,294,2022-05-07,2022-08-14
+ATP Challenger,ATP,2022,Aix en Provence chall.,02.05.2022,/aix-en-provence-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/aix-en-provence-challenger/2022/atp-men/,200,31,2022-05-02,2022-05-09
+ATP Challenger,ATP,2022,Mauthausen chall.,02.05.2022,/mauthausen-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/mauthausen-challenger/2022/atp-men/,200,31,2022-05-02,2022-05-08
+ATP Challenger,ATP,2022,Salvador De Bahia chall.,02.05.2022,/salvador-de-bahia-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/salvador-de-bahia-challenger/2022/atp-men/,200,31,2022-05-02,2022-05-08
+ATP Challenger,ATP,2022,Prague 2 chall.,02.05.2022,/prague-2-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/prague-2-challenger/2022/atp-men/,200,31,2022-05-02,2022-05-08
+ATP Challenger,ATP,2022,Buenos Aires 4 chall.,25.04.2022,/buenos-aires-4-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/buenos-aires-4-challenger/2022/atp-men/,200,31,2022-04-25,2022-05-01
+ATP Challenger,ATP,2022,Morelos challenger,25.04.2022,/morelos-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/morelos-challenger/2022/atp-men/,200,31,2022-04-25,2022-05-01
+ATP Challenger,ATP,2022,Savannah chall.,25.04.2022,/savannah-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/savannah-challenger/2022/atp-men/,200,31,2022-04-25,2022-05-01
+ATP Challenger,ATP,2022,Ostrava challenger,25.04.2022,/ostrava-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/ostrava-challenger/2022/atp-men/,200,31,2022-04-25,2022-05-01
+ATP Challenger,ATP,2022,Rome 2 challenger,25.04.2022,/rome-2-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/rome-2-challenger/2022/atp-men/,200,31,2022-04-25,2022-05-01
+ATP Challenger,ATP,2022,Aguascalientes chall.,18.04.2022,/aguascalientes-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/aguascalientes-challenger/2022/atp-men/,200,31,2022-04-18,2022-04-24
+ATP Challenger,ATP,2022,Tallahassee chall.,18.04.2022,/tallahassee-chall/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/tallahassee-chall/2022/atp-men/,200,31,2022-04-18,2022-04-24
+ATP Challenger,ATP,2022,Prague 4 chall.,18.04.2022,/prague-4-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/prague-4-challenger/2022/atp-men/,200,31,2022-04-18,2022-04-24
+ATP Challenger,ATP,2022,Split challenger,18.04.2022,/split-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/split-challenger/2022/atp-men/,200,31,2022-04-18,2022-04-24
+ATP Challenger,ATP,2022,San Luis Potosi chall.,12.04.2022,/san-luis-potosi-chall/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/san-luis-potosi-chall/2022/atp-men/,200,31,2022-04-12,2022-04-17
+ATP Challenger,ATP,2022,Sarasota chall.,11.04.2022,/sarasota-challenger/2022/atp-men/,"106,240 $",32,https://www.tennisexplorer.com/sarasota-challenger/2022/atp-men/,200,31,2022-04-11,2022-04-17
+ATP Challenger,ATP,2022,Barletta chall.,11.04.2022,/barletta-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/barletta-challenger/2022/atp-men/,200,31,2022-04-11,2022-04-17
+ATP Challenger,ATP,2022,Madrid challenger,11.04.2022,/madrid-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/madrid-challenger/2022/atp-men/,200,31,2022-04-11,2022-04-17
+ATP Challenger,ATP,2022,Mexico City chall.,04.04.2022,/mexico-city-challenger/2022/atp-men/,"159,360 $",32,https://www.tennisexplorer.com/mexico-city-challenger/2022/atp-men/,200,31,2022-04-04,2022-04-09
+ATP Challenger,ATP,2022,Salinas challenger,04.04.2022,/salinas-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/salinas-challenger/2022/atp-men/,200,31,2022-04-04,2022-04-10
+ATP Challenger,ATP,2022,Murcia challenger,04.04.2022,/murcia-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/murcia-challenger/2022/atp-men/,200,31,2022-04-04,2022-04-10
+ATP Challenger,ATP,2022,Oeiras 2 chall.,04.04.2022,/oeiras-2-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2022/atp-men/,200,31,2022-04-04,2022-04-10
+ATP Challenger,ATP,2022,San Remo chall.,04.04.2022,/san-remo-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/san-remo-challenger/2022/atp-men/,200,31,2022-04-04,2022-04-09
+ATP Challenger,ATP,2022,Pereira challenger,29.03.2022,/pereira-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/pereira-challenger/2022/atp-men/,200,31,2022-03-29,2022-04-03
+ATP Challenger,ATP,2022,Marbella chall.,28.03.2022,/marbella-challenger/2022/atp-men/,"134,920 €",32,https://www.tennisexplorer.com/marbella-challenger/2022/atp-men/,200,31,2022-03-28,2022-04-03
+ATP Challenger,ATP,2022,Lugano challenger,28.03.2022,/lugano-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/lugano-challenger/2022/atp-men/,200,31,2022-03-28,2022-04-03
+ATP Challenger,ATP,2022,Oeiras challenger,28.03.2022,/oeiras-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/oeiras-challenger/2022/atp-men/,200,31,2022-03-28,2022-04-03
+ATP Challenger,ATP,2022,Saint Brieuc chall.,28.03.2022,/saint-brieuc-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/saint-brieuc-challenger/2022/atp-men/,200,31,2022-03-28,2022-04-03
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series 7,28.03.2022,/utr-pro-tennis-series-7/2022/atp-men/,"10,000 $",42,https://www.tennisexplorer.com/utr-pro-tennis-series-7/2022/atp-men/,200,170,2022-03-28,2022-08-14
+ATP Challenger,ATP,2022,Santa Cruz 2 chall.,22.03.2022,/santa-cruz-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/santa-cruz-2-challenger/2022/atp-men/,200,31,2022-03-22,2022-03-27
+ATP Challenger,ATP,2022,Lille challenger,21.03.2022,/lille-challenger/2022/atp-men/,"67,960 €",32,https://www.tennisexplorer.com/lille-challenger/2022/atp-men/,200,31,2022-03-21,2022-03-27
+ATP Challenger,ATP,2022,Biel challenger,21.03.2022,/biel-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/biel-challenger/2022/atp-men/,200,31,2022-03-21,2022-03-27
+ATP Challenger,ATP,2022,Zadar challenger,21.03.2022,/zadar-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/zadar-challenger/2022/atp-men/,200,31,2022-03-21,2022-03-27
+ATP Challenger,ATP,2022,Phoenix challenger,15.03.2022,/phoenix-challenger/2022/atp-men/,"159,360 $",32,https://www.tennisexplorer.com/phoenix-challenger/2022/atp-men/,200,31,2022-03-15,2022-03-20
+ATP Challenger,ATP,2022,Concepcion 2 chall.,14.03.2022,/concepcion-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/concepcion-2-challenger/2022/atp-men/,200,31,2022-03-14,2022-03-20
+ATP Challenger,ATP,2022,Roseto Degli Abruzzi 2 chall.,14.03.2022,/roseto-degli-abruzzi-2-chall/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/roseto-degli-abruzzi-2-chall/2022/atp-men/,200,31,2022-03-14,2022-03-20
+ATP Challenger,ATP,2022,Monterrey chall.,07.03.2022,/monterrey-challenger/2022/atp-men/,"106,240 $",32,https://www.tennisexplorer.com/monterrey-challenger/2022/atp-men/,200,31,2022-03-07,2022-03-12
+ATP Challenger,ATP,2022,Santiago chall.,07.03.2022,/santiago-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/santiago-challenger/2022/atp-men/,200,31,2022-03-07,2022-03-13
+ATP Challenger,ATP,2022,Roseto Degli Abruzzi chall.,07.03.2022,/roseto-degli-abruzzi-chall/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/roseto-degli-abruzzi-chall/2022/atp-men/,200,31,2022-03-07,2022-03-13
+Davis Cup,ATP,2022,Davis Cup,04.03.2022,/davis-cup/2022/atp-men/,-,473,https://www.tennisexplorer.com/davis-cup/2022/atp-men/,200,585,2022-03-04,2022-11-27
+ATP Challenger,ATP,2022,Moscow challenger,28.02.2022,/moscow-challenger/2022/atp-men/,"53,120 $",0,https://www.tennisexplorer.com/moscow-challenger/2022/atp-men/,200,0,,
+ATP Challenger,ATP,2022,Gran Canaria chall.,28.02.2022,/gran-canaria-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/gran-canaria-challenger/2022/atp-men/,200,31,2022-02-28,2022-03-06
+ATP Challenger,ATP,2022,Turin challenger,28.02.2022,/turin-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/turin-challenger/2022/atp-men/,200,31,2022-02-28,2022-03-06
+ATP Challenger,ATP,2022,Pau challenger,21.02.2022,/pau-challenger/2022/atp-men/,"90,280 €",32,https://www.tennisexplorer.com/pau-challenger/2022/atp-men/,200,31,2022-02-21,2022-02-27
+ATP Challenger,ATP,2022,Forli 8 challenger,21.02.2022,/forli-8-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/forli-8-challenger/2022/atp-men/,200,31,2022-02-21,2022-02-27
+ATP Challenger,ATP,2022,Bangalore 2 chall.,14.02.2022,/bangalore-2-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/bangalore-2-challenger/2022/atp-men/,200,31,2022-02-14,2022-02-20
+ATP Challenger,ATP,2022,Forli 7 challenger,14.02.2022,/forli-7-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/forli-7-challenger/2022/atp-men/,200,31,2022-02-14,2022-02-20
+ATP Challenger,ATP,2022,Bangalore chall.,07.02.2022,/bangalore-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/bangalore-challenger/2022/atp-men/,200,31,2022-02-07,2022-02-13
+ATP Challenger,ATP,2022,Cherbourg chall.,07.02.2022,/cherbourg-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2022/atp-men/,200,31,2022-02-07,2022-02-13
+ATP Challenger,ATP,2022,Cleveland chall.,31.01.2022,/cleveland-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/cleveland-challenger/2022/atp-men/,200,31,2022-01-31,2022-02-06
+ATP Challenger,ATP,2022,Santa Cruz chall.,24.01.2022,/santa-cruz-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/santa-cruz-challenger/2022/atp-men/,200,31,2022-01-24,2022-01-29
+ATP Challenger,ATP,2022,Columbus chall.,24.01.2022,/columbus-challenger/2022/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/columbus-challenger/2022/atp-men/,200,31,2022-01-24,2022-01-30
+ATP Challenger,ATP,2022,Quimper challenger,24.01.2022,/quimper-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/quimper-challenger/2022/atp-men/,200,31,2022-01-24,2022-01-30
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series 5,23.01.2022,/utr-pro-tennis-series-5/2022/atp-men/,"10,000 $",374,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2022/atp-men/,200,1567,2022-01-23,2022-12-18
+ATP Challenger,ATP,2022,Concepcion chall.,17.01.2022,/concepcion-challenger/2022/atp-men/,"53,120 $",32,https://www.tennisexplorer.com/concepcion-challenger/2022/atp-men/,200,31,2022-01-17,2022-01-23
+ATP Challenger,ATP,2022,Forli 6 challenger,17.01.2022,/forli-6-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/forli-6-challenger/2022/atp-men/,200,31,2022-01-17,2022-01-23
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series 2,17.01.2022,/utr-pro-tennis-series-2/2022/atp-men/,"10,000 $",58,https://www.tennisexplorer.com/utr-pro-tennis-series-2/2022/atp-men/,200,187,2022-01-17,2022-06-12
+Other (not in round one),ATP,2022,UK Pro Series,16.01.2022,/uk-pro-series/2022/atp-men/,"10,000 $",52,https://www.tennisexplorer.com/uk-pro-series/2022/atp-men/,200,239,2022-01-16,2022-11-27
+ATP Challenger,ATP,2022,Forli 5 challenger,10.01.2022,/forli-5-challenger/2022/atp-men/,"45,730 €",32,https://www.tennisexplorer.com/forli-5-challenger/2022/atp-men/,200,31,2022-01-10,2022-01-16
+ATP Challenger,ATP,2022,Blumenau chall.,10.01.2022,/blumenau-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/blumenau-challenger/2022/atp-men/,200,31,2022-01-10,2022-01-16
+ATP Challenger,ATP,2022,Bendigo challenger,03.01.2022,/bendigo-challenger/2022/atp-men/,"58,320 $",48,https://www.tennisexplorer.com/bendigo-challenger/2022/atp-men/,200,47,2022-01-03,2022-01-09
+ATP Challenger,ATP,2022,Traralgon chall.,03.01.2022,/traralgon-challenger/2022/atp-men/,"58,320 $",48,https://www.tennisexplorer.com/traralgon-challenger/2022/atp-men/,200,47,2022-01-03,2022-01-09
+ATP Challenger,ATP,2022,Buenos Aires 3 chall.,03.01.2022,/buenos-aires-3-challenger/2022/atp-men/,"37,520 $",32,https://www.tennisexplorer.com/buenos-aires-3-challenger/2022/atp-men/,200,31,2022-01-03,2022-01-09
+ATP Challenger,ATP,2022,Forli 4 challenger,03.01.2022,/forli-4-challenger/2022/atp-men/,"32,160 €",32,https://www.tennisexplorer.com/forli-4-challenger/2022/atp-men/,200,31,2022-01-03,2022-01-09
+Exhibition/other team,ATP,2022,UTR Pro Tennis Series 6,03.01.2022,/utr-pro-tennis-series-6/2022/atp-men/,"10,000 $",50,https://www.tennisexplorer.com/utr-pro-tennis-series-6/2022/atp-men/,200,187,2022-01-03,2022-12-11
+ATP Cup,ATP,2022,ATP Cup,01.01.2022,/atp-cup/2022/atp-men/,"10,000,000 $",37,https://www.tennisexplorer.com/atp-cup/2022/atp-men/,200,54,2022-01-01,2022-01-09
+Exhibition/other team,ATP,2022,UTR Pro Match Series,01.01.2022,/utr-pro-match-series/2022/atp-men/,"10,000 $",631,https://www.tennisexplorer.com/utr-pro-match-series/2022/atp-men/,503,0,,
+ITF,WTA,2022,Gwalior ITF,27.12.2022,/gwalior-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gwalior-itf/2022/wta-women/,200,31,2022-12-27,2023-01-01
+ITF,WTA,2022,Monastir 15 ITF,27.12.2022,/monastir-15-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-15-itf/2022/wta-women/,200,31,2022-12-27,2023-01-01
+ITF,WTA,2022,Kyoto ITF,20.12.2022,/kyoto-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kyoto-itf/2022/wta-women/,200,31,2022-12-20,2022-12-25
+ITF,WTA,2022,Navi Mumbai ITF,20.12.2022,/navi-mumbai-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/navi-mumbai-itf/2022/wta-women/,200,31,2022-12-20,2022-12-24
+ITF,WTA,2022,Monastir 14 ITF,20.12.2022,/monastir-14-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-14-itf/2022/wta-women/,200,31,2022-12-20,2022-12-25
+ITF,WTA,2022,Sharm El Sheikh 25 ITF,20.12.2022,/sharm-el-sheikh-25-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-25-itf/2022/wta-women/,200,31,2022-12-20,2022-12-25
+Exhibition/other team,WTA,2022,World Tennis League,19.12.2022,/world-tennis-league/2022/wta-women/,"100,000 $",6,https://www.tennisexplorer.com/world-tennis-league/2022/wta-women/,200,7,2022-12-19,2022-12-24
+Other (not in round one),WTA,2022,Waikiki Cup,18.12.2022,/waikiki-cup/2022/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/waikiki-cup/2022/wta-women/,200,1,2022-12-18,2022-12-18
+ITF,WTA,2022,Tauranga ITF,18.12.2022,/tauranga-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tauranga-itf/2022/wta-women/,200,31,2022-12-18,2022-12-23
+Other (not in round one),WTA,2022,Abu Dhabi - exh.,16.12.2022,/abu-dhabi-exh/2022/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/abu-dhabi-exh/2022/wta-women/,200,1,2022-12-16,2022-12-16
+ITF,WTA,2022,Antalya 36 ITF,14.12.2022,/antalya-36-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2022/wta-women/,200,31,2022-12-14,2022-12-18
+ITF,WTA,2022,Monastir 13 ITF,13.12.2022,/monastir-13-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-13-itf/2022/wta-women/,200,31,2022-12-13,2022-12-18
+Other (not in round one),WTA,2022,Netherlands - Championship,13.12.2022,/netherlands-championship/2022/wta-women/,"10,000 $",16,https://www.tennisexplorer.com/netherlands-championship/2022/wta-women/,200,15,2022-12-13,2022-12-18
+ITF,WTA,2022,Solapur ITF,12.12.2022,/solapur-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/solapur-itf/2022/wta-women/,200,31,2022-12-13,2022-12-18
+ITF,WTA,2022,Sharm El Sheikh 24 ITF,12.12.2022,/sharm-el-sheikh-24-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-24-itf/2022/wta-women/,200,31,2022-12-14,2022-12-18
+ITF,WTA,2022,Wellington ITF,12.12.2022,/wellington-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wellington-itf/2022/wta-women/,200,31,2022-12-12,2022-12-17
+Exhibition/other team,WTA,2022,UTR Pro Tennis Series 8,12.12.2022,/utr-pro-tennis-series-8/2022/wta-women/,-,19,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2022/wta-women/,200,40,2022-12-12,2022-12-18
+Other (not in round one),WTA,2022,Czech league,11.12.2022,/czech-league/2022/wta-women/,"100,000 $",18,https://www.tennisexplorer.com/czech-league/2022/wta-women/,200,16,2022-12-11,2022-12-16
+Other (not in round one),WTA,2022,Limoges,11.12.2022,/limoges/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/limoges/2022/wta-women/,200,31,2022-12-11,2022-12-17
+ITF,WTA,2022,Antalya 35 ITF,06.12.2022,/antalya-35-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2022/wta-women/,200,31,2022-12-06,2022-12-12
+ITF,WTA,2022,Dubai ITF,05.12.2022,/dubai-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/dubai-itf/2022/wta-women/,200,31,2022-12-05,2022-12-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,German Championships,05.12.2022,/german-championships/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2022/wta-women/,200,31,2022-12-05,2022-12-11
+Other (not in round one),WTA,2022,Angers,05.12.2022,/angers/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/angers/2022/wta-women/,200,31,2022-12-05,2022-12-11
+ITF,WTA,2022,Monastir 12 ITF,05.12.2022,/monastir-12-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-12-itf/2022/wta-women/,200,31,2022-12-06,2022-12-11
+ITF,WTA,2022,Oberpullendorf 2 ITF,05.12.2022,/oberpullendorf-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oberpullendorf-2-itf/2022/wta-women/,200,31,2022-12-06,2022-12-11
+ITF,WTA,2022,Sharm El Sheikh 23 ITF,05.12.2022,/sharm-el-sheikh-23-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-23-itf/2022/wta-women/,200,31,2022-12-07,2022-12-11
+ITF,WTA,2022,Valencia 6 ITF,05.12.2022,/valencia-6-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/valencia-6-itf/2022/wta-women/,200,31,2022-12-06,2022-12-10
+ITF,WTA,2022,Lousada 2 ITF,29.11.2022,/lousada-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+ITF,WTA,2022,Oberpullendorf ITF,29.11.2022,/oberpullendorf-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oberpullendorf-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+Other (not in round one),WTA,2022,Andorra WTA,28.11.2022,/andorra-wta/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/andorra-wta/2022/wta-women/,200,31,2022-11-28,2022-12-04
+ITF,WTA,2022,Rio de Janeiro 3 ITF,28.11.2022,/rio-de-janeiro-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rio-de-janeiro-3-itf/2022/wta-women/,200,31,2022-11-28,2022-12-03
+ITF,WTA,2022,Selva Gardena ITF,28.11.2022,/selva-gardena-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2022/wta-women/,200,31,2022-11-28,2022-12-03
+ITF,WTA,2022,Antalya 50 ITF,28.11.2022,/antalya-50-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+ITF,WTA,2022,Buenos Aires 10 ITF,28.11.2022,/buenos-aires-10-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/buenos-aires-10-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+ITF,WTA,2022,Monastir 11 ITF,28.11.2022,/monastir-11-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-11-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+ITF,WTA,2022,Santo Domingo 4 ITF,28.11.2022,/santo-domingo-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-4-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+ITF,WTA,2022,Sharm El Sheikh 22 ITF,28.11.2022,/sharm-el-sheikh-22-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-22-itf/2022/wta-women/,200,31,2022-11-30,2022-12-04
+ITF,WTA,2022,Valencia 3 ITF,28.11.2022,/valencia-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/valencia-3-itf/2022/wta-women/,200,31,2022-11-29,2022-12-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Montevideo WTA,22.11.2022,/montevideo-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montevideo-wta/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Valencia 2 ITF,22.11.2022,/valencia-2-itf/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/valencia-2-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Monastir 10 ITF,22.11.2022,/monastir-10-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-10-itf/2022/wta-women/,200,31,2022-11-22,2022-11-28
+ITF,WTA,2022,Santo Domingo 3 ITF,22.11.2022,/santo-domingo-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-3-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Heraklion 11 ITF,21.11.2022,/heraklion-11-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-11-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Ortisei ITF,21.11.2022,/ortisei-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2022/wta-women/,200,31,2022-11-21,2022-11-26
+ITF,WTA,2022,Petange 2 ITF,21.11.2022,/petange-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Traralgon 3 ITF,21.11.2022,/traralgon-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/traralgon-3-itf/2022/wta-women/,200,31,2022-11-23,2022-11-27
+ITF,WTA,2022,Antalya 33 ITF,21.11.2022,/antalya-33-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Lousada ITF,21.11.2022,/lousada-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Mar del Plata ITF,21.11.2022,/mar-del-plata-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mar-del-plata-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Nairobi 4 ITF,21.11.2022,/nairobi-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nairobi-4-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+ITF,WTA,2022,Sharm El Sheikh 21 ITF,21.11.2022,/sharm-el-sheikh-21-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-21-itf/2022/wta-women/,200,31,2022-11-22,2022-11-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,France - Championship,20.11.2022,/france-championship/2022/wta-women/,"100,000 $",114,https://www.tennisexplorer.com/france-championship/2022/wta-women/,200,128,2022-11-20,2022-12-04
+ITF,WTA,2022,Sharm El Sheikh 20 ITF,16.11.2022,/sharm-el-sheikh-20-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-20-itf/2022/wta-women/,200,31,2022-11-16,2022-11-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Buenos Aires WTA,15.11.2022,/buenos-aires-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Traralgon 2 ITF,15.11.2022,/traralgon-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/traralgon-2-itf/2022/wta-women/,200,31,2022-11-15,2022-11-21
+ITF,WTA,2022,Nairobi 3 ITF,15.11.2022,/nairobi-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nairobi-3-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Madrid 18 ITF,14.11.2022,/madrid-18-itf/2022/wta-women/,"80,000 $",0,https://www.tennisexplorer.com/madrid-18-itf/2022/wta-women/,200,0,,
+ITF,WTA,2022,Bratislava 6 ITF,14.11.2022,/bratislava-6-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bratislava-6-itf/2022/wta-women/,200,31,2022-11-14,2022-11-20
+ITF,WTA,2022,Meitar ITF,14.11.2022,/meitar-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/meitar-itf/2022/wta-women/,200,31,2022-11-14,2022-11-19
+ITF,WTA,2022,Tokyo 4 ITF,14.11.2022,/tokyo-4-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/tokyo-4-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Funchal ITF,14.11.2022,/funchal-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/funchal-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Helsinki ITF,14.11.2022,/helsinki-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/helsinki-itf/2022/wta-women/,200,31,2022-11-15,2022-11-19
+ITF,WTA,2022,Heraklion 10 ITF,14.11.2022,/heraklion-10-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-10-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,St. Etienne ITF,14.11.2022,/st-etienne-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/st-etienne-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Antalya 32 ITF,14.11.2022,/antalya-32-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Lima 2 ITF,14.11.2022,/lima-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-2-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Monastir 9 ITF,14.11.2022,/monastir-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-9-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Nules ITF,14.11.2022,/nules-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nules-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Solarino 3 ITF,14.11.2022,/solarino-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-3-itf/2022/wta-women/,200,31,2022-11-15,2022-11-20
+ITF,WTA,2022,Waco ITF,14.11.2022,/waco-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/waco-itf/2022/wta-women/,200,31,2022-11-16,2022-11-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Colina WTA,07.11.2022,/colina-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/colina-wta/2022/wta-women/,200,31,2022-11-07,2022-11-13
+ITF,WTA,2022,Calgary ITF,07.11.2022,/calgary-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/calgary-itf/2022/wta-women/,200,31,2022-11-07,2022-11-13
+ITF,WTA,2022,Kiryat Motzkin ITF,07.11.2022,/kiryat-motzkin-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kiryat-motzkin-itf/2022/wta-women/,200,31,2022-11-07,2022-11-12
+ITF,WTA,2022,Sharm El Sheikh 19 ITF,07.11.2022,/sharm-el-sheikh-19-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-19-itf/2022/wta-women/,200,31,2022-11-09,2022-11-13
+ITF,WTA,2022,Yokohama ITF,07.11.2022,/yokohama-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/yokohama-itf/2022/wta-women/,200,31,2022-11-09,2022-11-13
+ITF,WTA,2022,Antalya 30 ITF,07.11.2022,/antalya-30-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-30-itf/2022/wta-women/,200,31,2022-11-08,2022-11-13
+ITF,WTA,2022,Champaign ITF,07.11.2022,/champaign-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/champaign-itf/2022/wta-women/,200,31,2022-11-08,2022-11-12
+ITF,WTA,2022,Heraklion 9 ITF,07.11.2022,/heraklion-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-9-itf/2022/wta-women/,200,31,2022-11-08,2022-11-13
+ITF,WTA,2022,Lima ITF,07.11.2022,/lima-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-itf/2022/wta-women/,200,31,2022-11-08,2022-11-13
+ITF,WTA,2022,Monastir 8 ITF,07.11.2022,/monastir-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-8-itf/2022/wta-women/,200,31,2022-11-08,2022-11-13
+ITF,WTA,2022,Solarino 2 ITF,07.11.2022,/solarino-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-2-itf/2022/wta-women/,200,31,2022-11-08,2022-11-13
+ITF,WTA,2022,Shrewsbury ITF,01.11.2022,/shrewsbury-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/shrewsbury-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Barranquilla ITF,01.11.2022,/barranquilla-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/barranquilla-itf/2022/wta-women/,200,47,2022-11-01,2022-11-06
+ITF,WTA,2022,Sydney 3 ITF,01.11.2022,/sydney-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sydney-3-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Solarino ITF,01.11.2022,/solarino-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Midland WTA,31.10.2022,/midland-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/midland-wta/2022/wta-women/,200,31,2022-10-31,2022-11-06
+ITF,WTA,2022,Nantes ITF,31.10.2022,/nantes-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nantes-itf/2022/wta-women/,200,31,2022-10-31,2022-11-05
+ITF,WTA,2022,Haabneeme ITF,31.10.2022,/haabneeme-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/haabneeme-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Jerusalem ITF,31.10.2022,/jerusalem-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jerusalem-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Trnava 5 ITF,31.10.2022,/trnava-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trnava-5-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Antalya 29 ITF,31.10.2022,/antalya-29-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-29-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Castellon ITF,31.10.2022,/castellon-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/castellon-itf/2022/wta-women/,200,31,2022-11-01,2022-11-05
+ITF,WTA,2022,Heraklion 8 ITF,31.10.2022,/heraklion-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Monastir 7 ITF,31.10.2022,/monastir-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-7-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Sharm El Sheikh 18 ITF,31.10.2022,/sharm-el-sheikh-18-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-18-itf/2022/wta-women/,200,31,2022-11-01,2022-11-06
+ITF,WTA,2022,Playford ITF,25.10.2022,/playford-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/playford-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Tampico WTA,24.10.2022,/tampico-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/tampico-wta/2022/wta-women/,200,31,2022-10-24,2022-10-30
+ITF,WTA,2022,Les Franqueses ITF,24.10.2022,/les-franqueses-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/les-franqueses-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Poitiers ITF,24.10.2022,/poitiers-itf/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Tyler ITF,24.10.2022,/tyler-itf/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/tyler-itf/2022/wta-women/,200,31,2022-10-26,2022-10-30
+ITF,WTA,2022,Toronto ITF,24.10.2022,/toronto-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/toronto-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Ibague ITF,24.10.2022,/ibague-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ibague-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Loughborough 2 ITF,24.10.2022,/loughborough-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loughborough-2-itf/2022/wta-women/,200,31,2022-10-25,2022-10-29
+ITF,WTA,2022,Trnava 2 ITF,24.10.2022,/trnava-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trnava-2-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Antalya 28 ITF,24.10.2022,/antalya-28-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-28-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Heraklion 7 ITF,24.10.2022,/heraklion-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-7-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Monastir 6 ITF,24.10.2022,/monastir-6-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-6-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Sharm El Sheikh 17 ITF,24.10.2022,/sharm-el-sheikh-17-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2022/wta-women/,200,31,2022-10-25,2022-10-30
+ITF,WTA,2022,Istanbul ITF,23.10.2022,/istanbul-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2022/wta-women/,200,31,2022-10-25,2022-10-29
+ITF,WTA,2022,Hamburg 2 ITF,18.10.2022,/hamburg-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hamburg-2-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Loule ITF,18.10.2022,/loule-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loule-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Antalya 27 ITF,18.10.2022,/antalya-27-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-27-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Bucaramanga ITF,18.10.2022,/bucaramanga-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucaramanga-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Rouen WTA,17.10.2022,/rouen-wta/2022/wta-women/,"115,000 €",32,https://www.tennisexplorer.com/rouen-wta/2022/wta-women/,200,31,2022-10-17,2022-10-23
+ITF,WTA,2022,Glasgow 2 ITF,17.10.2022,/glasgow-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/glasgow-2-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Macon 2 ITF,17.10.2022,/macon-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/macon-2-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Saguenay ITF,17.10.2022,/saguenay-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saguenay-itf/2022/wta-women/,200,31,2022-10-17,2022-10-23
+ITF,WTA,2022,Fort Worth ITF,17.10.2022,/fort-worth-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/fort-worth-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Santa Margherita Di Pula 17 ITF,17.10.2022,/santa-margherita-di-pula-17-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-17-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Sevilla ITF,17.10.2022,/sevilla-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2022/wta-women/,200,31,2022-10-18,2022-10-22
+ITF,WTA,2022,Sozopol 3 ITF,17.10.2022,/sozopol-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sozopol-3-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Heraklion 6 ITF,17.10.2022,/heraklion-6-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-6-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Monastir 5 ITF,17.10.2022,/monastir-5-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-5-itf/2022/wta-women/,200,31,2022-10-18,2022-10-23
+ITF,WTA,2022,Sharm El Sheikh 16 ITF,17.10.2022,/sharm-el-sheikh-16-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2022/wta-women/,200,31,2022-10-19,2022-10-23
+ITF,WTA,2022,Las Vegas ITF,11.10.2022,/las-vegas-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/las-vegas-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Florence (USA) ITF,11.10.2022,/florence-usa-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/florence-usa-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Monastir 3 ITF,10.10.2022,/monastir-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/monastir-3-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Trnava ITF,10.10.2022,/trnava-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Cairns 2 ITF,10.10.2022,/cairns-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-2-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Cherbourg-en-Cotentin ITF,10.10.2022,/cherbourg-en-cotentin-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Fredericton ITF,10.10.2022,/fredericton-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/fredericton-itf/2022/wta-women/,200,31,2022-10-10,2022-10-16
+ITF,WTA,2022,Hamamatsu ITF,10.10.2022,/hamamatsu-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hamamatsu-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Hua Hin 3 ITF,10.10.2022,/hua-hin-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hua-hin-3-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Quinta do Lago ITF,10.10.2022,/quinta-do-lago-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/quinta-do-lago-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Santa Margherita Di Pula 16 ITF,10.10.2022,/santa-margherita-di-pula-16-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-16-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Sozopol 2 ITF,10.10.2022,/sozopol-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sozopol-2-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Tucuman 3 ITF,10.10.2022,/tucuman-3-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tucuman-3-itf/2022/wta-women/,200,47,2022-10-10,2022-10-16
+ITF,WTA,2022,Heraklion 5 ITF,10.10.2022,/heraklion-5-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-5-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Monastir 4 ITF,10.10.2022,/monastir-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-4-itf/2022/wta-women/,200,31,2022-10-11,2022-10-16
+ITF,WTA,2022,Sharm El Sheikh 15 ITF,10.10.2022,/sharm-el-sheikh-15-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2022/wta-women/,200,31,2022-10-12,2022-10-16
+ITF,WTA,2022,Redding ITF,04.10.2022,/redding-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/redding-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Santa Margherita Di Pula 14 ITF,04.10.2022,/santa-margherita-di-pula-14-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-14-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Sozopol ITF,04.10.2022,/sozopol-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sozopol-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Eldorado 2 ITF,04.10.2022,/eldorado-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/eldorado-2-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Rancho Santa Fe 2 ITF,03.10.2022,/rancho-santa-fe-2-itf/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-2-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Trnava 4 ITF,03.10.2022,/trnava-4-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-4-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Cairns ITF,03.10.2022,/cairns-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairns-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Hua Hin ITF,03.10.2022,/hua-hin-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hua-hin-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Makinohara ITF,03.10.2022,/makinohara-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/makinohara-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Sibenik ITF,03.10.2022,/sibenik-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sibenik-itf/2022/wta-women/,200,31,2022-10-05,2022-10-09
+ITF,WTA,2022,Baza ITF,03.10.2022,/baza-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/baza-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Monastir 2 ITF,03.10.2022,/monastir-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-2-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Reims ITF,03.10.2022,/reims-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/reims-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Sharm El Sheikh 14 ITF,03.10.2022,/sharm-el-sheikh-14-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2022/wta-women/,200,31,2022-10-04,2022-10-09
+ITF,WTA,2022,Templeton ITF,28.09.2022,/templeton-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/templeton-itf/2022/wta-women/,200,31,2022-09-28,2022-10-02
+ITF,WTA,2022,Nanao ITF,27.09.2022,/nanao-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nanao-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Hilton Head Island ITF,27.09.2022,/hilton-head-island-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2022/wta-women/,200,24,2022-09-27,2022-09-28
+ITF,WTA,2022,San Sebastian ITF,26.09.2022,/san-sebastian-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/san-sebastian-itf/2022/wta-women/,200,31,2022-09-26,2022-10-02
+ITF,WTA,2022,Austin ITF,26.09.2022,/austin-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/austin-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Lisabon 2 ITF,26.09.2022,/lisabon-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lisabon-2-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Otocec 2 ITF,26.09.2022,/otocec-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/otocec-2-itf/2022/wta-women/,200,31,2022-09-28,2022-10-02
+ITF,WTA,2022,Santa Margherita Di Pula 13 ITF,26.09.2022,/santa-margherita-di-pula-13-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-13-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Cancun 13 ITF,26.09.2022,/cancun-13-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-13-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Eldorado ITF,26.09.2022,/eldorado-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/eldorado-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Guayaquil ITF,26.09.2022,/guayaquil-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/guayaquil-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Monastir 55 ITF,26.09.2022,/monastir-55-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-55-itf/2022/wta-women/,200,31,2022-09-27,2022-10-02
+ITF,WTA,2022,Sharm El Sheikh 13 ITF,26.09.2022,/sharm-el-sheikh-13-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2022/wta-women/,200,31,2022-09-28,2022-10-02
+ITF,WTA,2022,Vrnjacka Banja 2 ITF,20.09.2022,/vrnjacka-banja-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vrnjacka-banja-2-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Darwin 2 ITF,20.09.2022,/darwin-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/darwin-2-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Cancun 12 ITF,20.09.2022,/cancun-12-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-12-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Guayaquil 2 ITF,20.09.2022,/guayaquil-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/guayaquil-2-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+Other (not in round one),WTA,2022,Budapest 2 WTA,19.09.2022,/budapest-2-wta/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/budapest-2-wta/2022/wta-women/,200,31,2022-09-19,2022-09-24
+ITF,WTA,2022,Berkeley ITF,19.09.2022,/berkeley-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Otocec ITF,19.09.2022,/otocec-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/otocec-itf/2022/wta-women/,200,31,2022-09-21,2022-09-25
+ITF,WTA,2022,Santa Margherita Di Pula 12 ITF,19.09.2022,/santa-margherita-di-pula-12-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-12-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Ceuta ITF,19.09.2022,/ceuta-itf/2022/wta-women/,"15,000 $",29,https://www.tennisexplorer.com/ceuta-itf/2022/wta-women/,200,28,2022-09-19,2022-09-24
+ITF,WTA,2022,Lubbock ITF,19.09.2022,/lubbock-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lubbock-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Monastir 54 ITF,19.09.2022,/monastir-54-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-54-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Sharm El Sheikh 12 ITF,19.09.2022,/sharm-el-sheikh-12-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2022/wta-women/,200,31,2022-09-20,2022-09-25
+ITF,WTA,2022,Caldas da Rainha ITF,13.09.2022,/caldas-da-rainha-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caldas-da-rainha-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Darwin ITF,13.09.2022,/darwin-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/darwin-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Cancun 11 ITF,13.09.2022,/cancun-11-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-11-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Varna ITF,13.09.2022,/varna-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varna-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Bucharest 2 WTA,12.09.2022,/bucharest-2-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bucharest-2-wta/2022/wta-women/,200,31,2022-09-12,2022-09-18
+ITF,WTA,2022,Le Neubourg ITF,12.09.2022,/le-neubourg-itf/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Jablonec 2 ITF,12.09.2022,/jablonec-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jablonec-2-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Santa Margherita Di Pula 11 ITF,12.09.2022,/santa-margherita-di-pula-11-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-11-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Casablanca 3 ITF,12.09.2022,/casablanca-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-3-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Dijon 2 ITF,12.09.2022,/dijon-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2022/wta-women/,200,31,2022-09-13,2022-09-17
+ITF,WTA,2022,Melilla ITF,12.09.2022,/melilla-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Monastir 53 ITF,12.09.2022,/monastir-53-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-53-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Sharm El Sheikh 11 ITF,12.09.2022,/sharm-el-sheikh-11-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2022/wta-women/,200,31,2022-09-13,2022-09-18
+ITF,WTA,2022,Saint Palais sur Mer ITF,06.09.2022,/saint-palais-sur-mer-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Cancun 10 ITF,06.09.2022,/cancun-10-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-10-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Bari WTA,05.09.2022,/bari-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bari-wta/2022/wta-women/,200,31,2022-09-05,2022-09-11
+ITF,WTA,2022,Montreaux ITF,05.09.2022,/montreaux-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montreaux-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Cairo 13 ITF,05.09.2022,/cairo-13-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairo-13-itf/2022/wta-women/,200,31,2022-09-07,2022-09-11
+ITF,WTA,2022,Frydek Mistek ITF,05.09.2022,/frydek-mistek-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/frydek-mistek-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Marbella ITF,05.09.2022,/marbella-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/marbella-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Santarem ITF,05.09.2022,/santarem-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santarem-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Casablanca 7 ITF,05.09.2022,/casablanca-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-7-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Monastir 52 ITF,05.09.2022,/monastir-52-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Yeongwol 2 ITF,05.09.2022,/yeongwol-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-2-itf/2022/wta-women/,200,31,2022-09-06,2022-09-11
+ITF,WTA,2022,Collonge-Bellerive ITF,30.08.2022,/collonge-bellerive-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/collonge-bellerive-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Almaty 7 ITF,30.08.2022,/almaty-7-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/almaty-7-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Prague 4 ITF,29.08.2022,/prague-4-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/prague-4-itf/2022/wta-women/,200,47,2022-08-29,2022-09-04
+ITF,WTA,2022,Leiria ITF,29.08.2022,/leiria-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leiria-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Trieste ITF,29.08.2022,/trieste-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trieste-itf/2022/wta-women/,200,31,2022-08-29,2022-09-03
+ITF,WTA,2022,Vídeň ITF,29.08.2022,/viden-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/viden-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Brasov 3 ITF,29.08.2022,/brasov-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-3-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Cairo 12 ITF,29.08.2022,/cairo-12-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-12-itf/2022/wta-women/,200,31,2022-08-31,2022-09-04
+ITF,WTA,2022,Haren ITF,29.08.2022,/haren-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/haren-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Monastir 51 ITF,29.08.2022,/monastir-51-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Yeongwol ITF,29.08.2022,/yeongwol-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-itf/2022/wta-women/,200,31,2022-08-30,2022-09-04
+ITF,WTA,2022,Goyang ITF,23.08.2022,/goyang-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/goyang-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Roehampton 2 ITF,23.08.2022,/roehampton-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-2-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Bad Waltersdorf 2 ITF,23.08.2022,/bad-waltersdorf-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bad-waltersdorf-2-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Cancun 9 ITF,23.08.2022,/cancun-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-9-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Prerov ITF,22.08.2022,/prerov-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prerov-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Braunschweig ITF,22.08.2022,/braunschweig-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/braunschweig-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Oldenzaal ITF,22.08.2022,/oldenzaal-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Verbier ITF,22.08.2022,/verbier-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/verbier-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Vigo ITF,22.08.2022,/vigo-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vigo-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Cairo 32 ITF,22.08.2022,/cairo-32-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-32-itf/2022/wta-women/,200,31,2022-08-24,2022-08-28
+ITF,WTA,2022,Monastir 50 ITF,22.08.2022,/monastir-50-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Norrkoping ITF,22.08.2022,/norrkoping-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norrkoping-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Wanfercee-Baulet ITF,22.08.2022,/wanfercee-baulet-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2022/wta-women/,200,31,2022-08-23,2022-08-28
+ITF,WTA,2022,Cairo 31 ITF,17.08.2022,/cairo-31-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-31-itf/2022/wta-women/,200,31,2022-08-17,2022-08-21
+ITF,WTA,2022,Ourense ITF,16.08.2022,/ourense-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ourense-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Vrnjacka Banja ITF,16.08.2022,/vrnjacka-banja-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vrnjacka-banja-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Bad Waltersdorf ITF,16.08.2022,/bad-waltersdorf-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bad-waltersdorf-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Duffel ITF,16.08.2022,/duffel-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/duffel-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Vancouver WTA,15.08.2022,/vancouver-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/vancouver-wta/2022/wta-women/,200,31,2022-08-15,2022-08-21
+ITF,WTA,2022,Bronx ITF,15.08.2022,/bronx-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bronx-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Aldershot ITF,15.08.2022,/aldershot-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aldershot-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Mogyorod ITF,15.08.2022,/mogyorod-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/mogyorod-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Bydgoszcz ITF,15.08.2022,/bydgoszcz-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2022/wta-women/,200,31,2022-08-17,2022-08-21
+ITF,WTA,2022,Cancun 8 ITF,15.08.2022,/cancun-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-8-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Eindhoven ITF,15.08.2022,/eindhoven-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/eindhoven-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Erwitte ITF,15.08.2022,/erwitte-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Monastir 49 ITF,15.08.2022,/monastir-49-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2022/wta-women/,200,31,2022-08-16,2022-08-21
+ITF,WTA,2022,Leipzig ITF,09.08.2022,/leipzig-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leipzig-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Ust-Kamenogorsk ITF,09.08.2022,/ust-kamenogorsk-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ust-kamenogorsk-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Padova ITF,09.08.2022,/padova-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/padova-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Concord WTA,08.08.2022,/concord-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/concord-wta/2022/wta-women/,200,31,2022-08-08,2022-08-14
+ITF,WTA,2022,Landisville 2 ITF,08.08.2022,/landisville-2-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2022/wta-women/,200,31,2022-08-10,2022-08-14
+ITF,WTA,2022,San Bartolomé de Tirajana 2 ITF,08.08.2022,/san-bartolome-de-tirajana-2-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/san-bartolome-de-tirajana-2-itf/2022/wta-women/,200,47,2022-08-08,2022-08-14
+ITF,WTA,2022,Brasov 2 ITF,08.08.2022,/brasov-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/brasov-2-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Danderyd ITF,08.08.2022,/danderyd-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/danderyd-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Koksijde ITF,08.08.2022,/koksijde-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2022/wta-women/,200,31,2022-08-08,2022-08-14
+ITF,WTA,2022,Parnu ITF,08.08.2022,/parnu-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/parnu-itf/2022/wta-women/,200,31,2022-08-10,2022-08-14
+ITF,WTA,2022,Radom ITF,08.08.2022,/radom-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/radom-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Cairo 26 ITF,08.08.2022,/cairo-26-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-26-itf/2022/wta-women/,200,31,2022-08-10,2022-08-14
+ITF,WTA,2022,Cancun 7 ITF,08.08.2022,/cancun-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-7-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Monastir 48 ITF,08.08.2022,/monastir-48-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2022/wta-women/,200,31,2022-08-09,2022-08-14
+ITF,WTA,2022,Hechingen ITF,02.08.2022,/hechingen-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hechingen-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Lexington ITF,02.08.2022,/lexington-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lexington-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Eupen ITF,02.08.2022,/eupen-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/eupen-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Rio de Janeiro ITF,02.08.2022,/rio-de-janeiro-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/rio-de-janeiro-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Iasi WTA,01.08.2022,/iasi-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/iasi-wta/2022/wta-women/,200,31,2022-08-01,2022-08-07
+ITF,WTA,2022,Grodzisk Mazowiecki ITF,01.08.2022,/grodzisk-mazowiecki-itf/2022/wta-women/,"100,000 $",48,https://www.tennisexplorer.com/grodzisk-mazowiecki-itf/2022/wta-women/,200,47,2022-08-01,2022-08-07
+ITF,WTA,2022,San Bartolomé de Tirajana ITF,01.08.2022,/san-bartolome-de-tirajana-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/san-bartolome-de-tirajana-itf/2022/wta-women/,200,47,2022-08-01,2022-08-07
+ITF,WTA,2022,Agadir ITF,01.08.2022,/agadir-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/agadir-itf/2022/wta-women/,200,31,2022-08-03,2022-08-07
+ITF,WTA,2022,Foxhills ITF,01.08.2022,/foxhills-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/foxhills-itf/2022/wta-women/,200,31,2022-08-02,2022-08-06
+ITF,WTA,2022,Frederiksberg ITF,01.08.2022,/frederiksberg-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/frederiksberg-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Kottingbrunn 2 ITF,01.08.2022,/kottingbrunn-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kottingbrunn-2-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Monastir 47 ITF,01.08.2022,/monastir-47-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2022/wta-women/,200,31,2022-08-02,2022-08-07
+ITF,WTA,2022,Pescara ITF,01.08.2022,/pescara-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pescara-itf/2022/wta-women/,200,31,2022-08-01,2022-08-06
+ITF,WTA,2022,Savitaipale ITF,01.08.2022,/savitaipale-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2022/wta-women/,200,31,2022-08-03,2022-08-07
+ITF,WTA,2022,Dallas 2 ITF,26.07.2022,/dallas-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/dallas-2-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Horb ITF,26.07.2022,/horb-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/horb-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Nottingham 4 ITF,26.07.2022,/nottingham-4-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-4-itf/2022/wta-women/,200,31,2022-07-26,2022-07-30
+ITF,WTA,2022,Vejle ITF,26.07.2022,/vejle-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/vejle-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Cordenons 2 ITF,25.07.2022,/cordenons-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2022/wta-women/,200,31,2022-07-25,2022-07-30
+ITF,WTA,2022,El Espinar ITF,25.07.2022,/el-espinar-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/el-espinar-itf/2022/wta-women/,200,31,2022-07-25,2022-07-31
+ITF,WTA,2022,Caloundra 2 ITF,25.07.2022,/caloundra-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/caloundra-2-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Kottingbrunn ITF,25.07.2022,/kottingbrunn-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kottingbrunn-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Monastir 46 ITF,25.07.2022,/monastir-46-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-46-itf/2022/wta-women/,200,31,2022-07-26,2022-07-31
+ITF,WTA,2022,Vitoria-Gasteiz ITF,19.07.2022,/vitoria-gasteiz-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Caloundra ITF,19.07.2022,/caloundra-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/caloundra-itf/2022/wta-women/,200,31,2022-07-19,2022-07-25
+ITF,WTA,2022,Astana 14 ITF,18.07.2022,/astana-14-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Evansville ITF,18.07.2022,/evansville-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/evansville-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Olomouc ITF,18.07.2022,/olomouc-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/olomouc-itf/2022/wta-women/,200,47,2022-07-18,2022-07-24
+ITF,WTA,2022,Darmstadt ITF,18.07.2022,/darmstadt-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/darmstadt-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Figueira Da Foz ITF,18.07.2022,/figueira-da-foz-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/figueira-da-foz-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Perugia ITF,18.07.2022,/perugia-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perugia-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Saskatoon ITF,18.07.2022,/saskatoon-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/saskatoon-itf/2022/wta-women/,200,31,2022-07-18,2022-07-24
+ITF,WTA,2022,Cancun 6 ITF,18.07.2022,/cancun-6-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-6-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Les Contamines ITF,18.07.2022,/les-contamines-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/les-contamines-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Monastir 45 ITF,18.07.2022,/monastir-45-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-45-itf/2022/wta-women/,200,31,2022-07-19,2022-07-24
+ITF,WTA,2022,Aschaffenburg ITF,13.07.2022,/aschaffenburg-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aschaffenburg-itf/2022/wta-women/,200,31,2022-07-13,2022-07-17
+ITF,WTA,2022,Nur-Sultan ITF,13.07.2022,/nur-sultan-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nur-sultan-itf/2022/wta-women/,200,31,2022-07-13,2022-07-17
+ITF,WTA,2022,Rome 2 ITF,12.07.2022,/rome-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-2-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Guimaraes ITF,12.07.2022,/guimaraes-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/guimaraes-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Don Benito ITF,12.07.2022,/don-benito-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Monastir 44 ITF,12.07.2022,/monastir-44-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Liepaja ITF,11.07.2022,/liepaja-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/liepaja-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Roehampton ITF,11.07.2022,/roehampton-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/roehampton-itf/2022/wta-women/,200,31,2022-07-12,2022-07-16
+ITF,WTA,2022,Cancun 5 ITF,11.07.2022,/cancun-5-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-5-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Casablanca 2 ITF,11.07.2022,/casablanca-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-2-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+ITF,WTA,2022,Lakewood ITF,11.07.2022,/lakewood-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-itf/2022/wta-women/,200,31,2022-07-12,2022-07-17
+Other (not in round one),WTA,2022,Polish national championship,10.07.2022,/polish-national-championship/2022/wta-women/,"10,000 $",48,https://www.tennisexplorer.com/polish-national-championship/2022/wta-women/,200,47,2022-07-10,2022-07-16
+ITF,WTA,2022,Fountain Valley ITF,06.07.2022,/fountain-valley-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fountain-valley-itf/2022/wta-women/,200,31,2022-07-06,2022-07-10
+ITF,WTA,2022,Versmold ITF,05.07.2022,/versmold-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/versmold-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+ITF,WTA,2022,Getxo ITF,05.07.2022,/getxo-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/getxo-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+ITF,WTA,2022,Casablanca ITF,05.07.2022,/casablanca-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Bastad WTA,04.07.2022,/bastad-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2022/wta-women/,200,31,2022-07-04,2022-07-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Contrexeville WTA,04.07.2022,/contrexeville-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/contrexeville-wta/2022/wta-women/,200,31,2022-07-04,2022-07-10
+ITF,WTA,2022,Amstelveen ITF,04.07.2022,/amstelveen-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/amstelveen-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+ITF,WTA,2022,Corroios-Seixal ITF,04.07.2022,/corroios-seixal-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/corroios-seixal-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+ITF,WTA,2022,Monastir 43 ITF,04.07.2022,/monastir-43-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2022/wta-women/,200,31,2022-07-05,2022-07-10
+ITF,WTA,2022,Charleston 3 ITF,29.06.2022,/charleston-3-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charleston-3-itf/2022/wta-women/,200,31,2022-06-29,2022-07-03
+ITF,WTA,2022,Montpellier ITF,28.06.2022,/montpellier-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montpellier-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Den Haag ITF,28.06.2022,/den-haag-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/den-haag-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Gurugram 3 ITF,28.06.2022,/gurugram-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/gurugram-3-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Palma del Rio ITF,28.06.2022,/palma-del-rio-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Porto 3 ITF,28.06.2022,/porto-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/porto-3-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Vaihingen ITF,28.06.2022,/vaihingen-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vaihingen-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Prokuplje 2 ITF,28.06.2022,/prokuplje-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/prokuplje-2-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Columbus ITF,27.06.2022,/columbus-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/columbus-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Tarvisio ITF,27.06.2022,/tarvisio-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2022/wta-women/,200,31,2022-06-27,2022-07-02
+ITF,WTA,2022,Los Angeles ITF,27.06.2022,/los-angeles-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/los-angeles-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+ITF,WTA,2022,Monastir 42 ITF,27.06.2022,/monastir-42-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2022/wta-women/,200,31,2022-06-28,2022-07-03
+Other (not in round one),WTA,2022,Mediterranean Games,27.06.2022,/mediterranean-games/2022/wta-women/,-,21,https://www.tennisexplorer.com/mediterranean-games/2022/wta-women/,200,20,2022-06-27,2022-07-01
+ITF,WTA,2022,Gurugram 2 ITF,21.06.2022,/gurugram-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/gurugram-2-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Klosters ITF,21.06.2022,/klosters-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/klosters-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Raanana 2 ITF,21.06.2022,/raanana-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/raanana-2-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Wichita ITF,21.06.2022,/wichita-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/wichita-itf/2022/wta-women/,200,31,2022-06-22,2022-06-26
+ITF,WTA,2022,Alkmaar ITF,21.06.2022,/alkmaar-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Bucharest 4 ITF,21.06.2022,/bucharest-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-4-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Chiang Rai 8 ITF,21.06.2022,/chiang-rai-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chiang-rai-8-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Colorado Springs ITF,21.06.2022,/colorado-springs-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/colorado-springs-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Monastir 41 ITF,21.06.2022,/monastir-41-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Cantanhede ITF,20.06.2022,/cantanhede-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cantanhede-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Perigueux ITF,20.06.2022,/perigueux-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perigueux-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Prokuplje ITF,20.06.2022,/prokuplje-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/prokuplje-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+ITF,WTA,2022,Ystad ITF,20.06.2022,/ystad-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ystad-itf/2022/wta-women/,200,31,2022-06-21,2022-06-26
+Exhibition/other team,WTA,2022,Liverpool - exhibition,16.06.2022,/liverpool-exhibition/2022/wta-women/,"15,000 $",5,https://www.tennisexplorer.com/liverpool-exhibition/2022/wta-women/,200,5,2022-06-16,2022-06-18
+ITF,WTA,2022,Santo Domingo 2 ITF,14.06.2022,/santo-domingo-2-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-2-itf/2022/wta-women/,200,47,2022-06-14,2022-06-19
+ITF,WTA,2022,Sumter ITF,14.06.2022,/sumter-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sumter-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Chiang Rai 7 ITF,14.06.2022,/chiang-rai-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chiang-rai-7-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,San Diego 2 ITF,14.06.2022,/san-diego-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-2-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Gaiba WTA,13.06.2022,/gaiba-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/gaiba-wta/2022/wta-women/,200,31,2022-06-13,2022-06-19
+ITF,WTA,2022,Ilkley ITF,13.06.2022,/ilkley-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/ilkley-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Ceska Lipa ITF,13.06.2022,/ceska-lipa-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/ceska-lipa-itf/2022/wta-women/,200,47,2022-06-13,2022-06-19
+ITF,WTA,2022,Madrid 9 ITF,13.06.2022,/madrid-9-itf/2022/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/madrid-9-itf/2022/wta-women/,200,47,2022-06-13,2022-06-19
+ITF,WTA,2022,Denain ITF,13.06.2022,/denain-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/denain-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Portschach 2 ITF,13.06.2022,/portschach-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/portschach-2-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Raanana ITF,13.06.2022,/raanana-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/raanana-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Monastir 40 ITF,13.06.2022,/monastir-40-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2022/wta-women/,200,31,2022-06-14,2022-06-19
+ITF,WTA,2022,Biarritz ITF,07.06.2022,/biarritz-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/biarritz-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Caserta ITF,07.06.2022,/caserta-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caserta-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Chiang Rai 6 ITF,07.06.2022,/chiang-rai-6-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/chiang-rai-6-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Incheon ITF,07.06.2022,/incheon-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/incheon-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Santo Domingo ITF,07.06.2022,/santo-domingo-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-itf/2022/wta-women/,200,47,2022-06-07,2022-06-12
+ITF,WTA,2022,Banja Luka ITF,07.06.2022,/banja-luka-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Monastir 39 ITF,07.06.2022,/monastir-39-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Norges-la-Ville ITF,07.06.2022,/norges-la-ville-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norges-la-ville-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Valencia WTA,06.06.2022,/valencia-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/valencia-wta/2022/wta-women/,200,31,2022-06-06,2022-06-12
+ITF,WTA,2022,Portschach ITF,06.06.2022,/portschach-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/portschach-itf/2022/wta-women/,200,31,2022-06-06,2022-06-11
+ITF,WTA,2022,Madrid 2 ITF,06.06.2022,/madrid-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+ITF,WTA,2022,Tbilisi 3 ITF,06.06.2022,/tbilisi-3-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tbilisi-3-itf/2022/wta-women/,200,47,2022-06-06,2022-06-12
+ITF,WTA,2022,San Diego ITF,06.06.2022,/san-diego-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-itf/2022/wta-women/,200,31,2022-06-07,2022-06-12
+Exhibition/other team,WTA,2022,UTR Pro Tennis Series 2,06.06.2022,/utr-pro-tennis-series-2/2022/wta-women/,"10,000 $",24,https://www.tennisexplorer.com/utr-pro-tennis-series-2/2022/wta-women/,200,73,2022-06-06,2022-06-19
+ITF,WTA,2022,Surbiton ITF,01.06.2022,/surbiton-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/surbiton-itf/2022/wta-women/,200,31,2022-06-01,2022-06-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Makarska,31.05.2022,/makarska/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/makarska/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Annenheim 2 ITF,31.05.2022,/annenheim-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/annenheim-2-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Changwon ITF,31.05.2022,/changwon-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/changwon-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Chiang Rai 5 ITF,31.05.2022,/chiang-rai-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/chiang-rai-5-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Cancun 4 ITF,31.05.2022,/cancun-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-4-itf/2022/wta-women/,200,31,2022-05-31,2022-06-06
+ITF,WTA,2022,Catez Ob Savi ITF,31.05.2022,/catez-ob-savi-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/catez-ob-savi-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Monastir 38 ITF,31.05.2022,/monastir-38-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Rancho Santa Fe ITF,31.05.2022,/rancho-santa-fe-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Brasov ITF,30.05.2022,/brasov-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brasov-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Brescia ITF,30.05.2022,/brescia-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brescia-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Tbilisi 2 ITF,30.05.2022,/tbilisi-2-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tbilisi-2-itf/2022/wta-women/,200,47,2022-05-30,2022-06-05
+ITF,WTA,2022,Heraklion 4 ITF,30.05.2022,/heraklion-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-4-itf/2022/wta-women/,200,31,2022-05-31,2022-06-05
+ITF,WTA,2022,Santa Margarita de Montbui ITF,25.05.2022,/santa-margarita-de-montbui-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santa-margarita-de-montbui-itf/2022/wta-women/,200,31,2022-05-25,2022-05-29
+ITF,WTA,2022,Netanya ITF,24.05.2022,/netanya-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/netanya-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Annenheim ITF,24.05.2022,/annenheim-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/annenheim-itf/2022/wta-women/,200,31,2022-05-24,2022-05-30
+ITF,WTA,2022,Antalya 20 ITF,24.05.2022,/antalya-20-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-20-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Cancun 3 ITF,24.05.2022,/cancun-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-3-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Heraklion 3 ITF,24.05.2022,/heraklion-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-3-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Monastir 37 ITF,24.05.2022,/monastir-37-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Grado ITF,23.05.2022,/grado-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grado-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Orlando ITF,23.05.2022,/orlando-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/orlando-itf/2022/wta-women/,200,31,2022-05-25,2022-05-29
+ITF,WTA,2022,Tbilisi ITF,23.05.2022,/tbilisi-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/tbilisi-itf/2022/wta-women/,200,47,2022-05-23,2022-05-29
+ITF,WTA,2022,Krsko ITF,23.05.2022,/krsko-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krsko-itf/2022/wta-women/,200,31,2022-05-24,2022-05-29
+ITF,WTA,2022,Oran 2 ITF,23.05.2022,/oran-2-itf/2022/wta-women/,"15,000 $",27,https://www.tennisexplorer.com/oran-2-itf/2022/wta-women/,200,26,2022-05-23,2022-05-28
+Other (not in round one),WTA,2022,Austrian Bundesliga,22.05.2022,/austrian-bundesliga/2022/wta-women/,"25,000 $",86,https://www.tennisexplorer.com/austrian-bundesliga/2022/wta-women/,200,143,2022-05-22,2022-06-18
+ITF,WTA,2022,Pelham ITF,17.05.2022,/pelham-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pelham-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Rome ITF,17.05.2022,/rome-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Naples 3 ITF,17.05.2022,/naples-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-3-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Platja D'Aro ITF,17.05.2022,/platja-d-aro-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Warmbad-Villach ITF,17.05.2022,/warmbad-villach-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Cancun 2 ITF,17.05.2022,/cancun-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-2-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Heraklion 2 ITF,17.05.2022,/heraklion-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-2-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Akko ITF,16.05.2022,/akko-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/akko-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Montemor-O-Novo ITF,16.05.2022,/montemor-o-novo-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Antalya 19 ITF,16.05.2022,/antalya-19-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-19-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Cairo 30 ITF,16.05.2022,/cairo-30-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-30-itf/2022/wta-women/,200,31,2022-05-18,2022-05-22
+ITF,WTA,2022,Monastir 36 ITF,16.05.2022,/monastir-36-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2022/wta-women/,200,31,2022-05-17,2022-05-22
+ITF,WTA,2022,Oran ITF,16.05.2022,/oran-itf/2022/wta-women/,"15,000 $",21,https://www.tennisexplorer.com/oran-itf/2022/wta-women/,200,20,2022-05-16,2022-05-21
+ITF,WTA,2022,Cairo 29 ITF,11.05.2022,/cairo-29-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-29-itf/2022/wta-women/,200,31,2022-05-11,2022-05-15
+Other (not in round one),WTA,2022,Karlsruhe,10.05.2022,/karlsruhe/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/karlsruhe/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Nottingham 9 ITF,10.05.2022,/nottingham-9-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-9-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Osijek ITF,10.05.2022,/osijek-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/osijek-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Varberg ITF,10.05.2022,/varberg-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/varberg-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Antalya 18 ITF,10.05.2022,/antalya-18-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-18-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Sao Paulo 9 ITF,10.05.2022,/sao-paulo-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-paulo-9-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,La Bisbal ITF,09.05.2022,/la-bisbal-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/la-bisbal-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+Other (not in round one),WTA,2022,Paris WTA,09.05.2022,/paris-wta/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/paris-wta/2022/wta-women/,200,31,2022-05-09,2022-05-15
+ITF,WTA,2022,Saint-Gaudens ITF,09.05.2022,/saint-gaudens-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Santa Margherita Di Pula 5 ITF,09.05.2022,/santa-margherita-di-pula-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-5-itf/2022/wta-women/,200,31,2022-05-11,2022-05-15
+ITF,WTA,2022,Sarasota ITF,09.05.2022,/sarasota-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sarasota-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Cancun ITF,09.05.2022,/cancun-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Heraklion ITF,09.05.2022,/heraklion-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+ITF,WTA,2022,Monastir 35 ITF,09.05.2022,/monastir-35-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2022/wta-women/,200,31,2022-05-10,2022-05-15
+Exhibition/other team,WTA,2022,UTR Pro Tennis Series,09.05.2022,/utr-pro-tennis-series/2022/wta-women/,"10,000 $",53,https://www.tennisexplorer.com/utr-pro-tennis-series/2022/wta-women/,200,223,2022-05-09,2022-12-18
+Other (not in round one),WTA,2022,Swiss Nationalliga A,07.05.2022,/swiss-nationalliga-a/2022/wta-women/,"25,000 $",66,https://www.tennisexplorer.com/swiss-nationalliga-a/2022/wta-women/,200,112,2022-05-07,2022-08-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Bundesliga - women,06.05.2022,/bundesliga-women/2022/wta-women/,"100,000 $",247,https://www.tennisexplorer.com/bundesliga-women/2022/wta-women/,200,371,2022-05-06,2022-07-09
+ITF,WTA,2022,Bonita Springs ITF,03.05.2022,/bonita-springs-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Wiesbaden ITF,03.05.2022,/wiesbaden-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Daytona Beach ITF,03.05.2022,/daytona-beach-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/daytona-beach-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Monastir 34 ITF,03.05.2022,/monastir-34-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Santa Margherita Di Pula 4 ITF,03.05.2022,/santa-margherita-di-pula-4-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-4-itf/2022/wta-women/,200,31,2022-05-03,2022-05-10
+ITF,WTA,2022,Split ITF,03.05.2022,/split-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/split-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Tossa de Mar ITF,03.05.2022,/tossa-de-mar-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tossa-de-mar-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2022,Saint-Malo WTA,02.05.2022,/saint-malo-wta/2022/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/saint-malo-wta/2022/wta-women/,200,31,2022-05-02,2022-05-08
+ITF,WTA,2022,Koper ITF,02.05.2022,/koper-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/koper-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Prague 2 ITF,02.05.2022,/prague-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-2-itf/2022/wta-women/,200,31,2022-05-02,2022-05-08
+ITF,WTA,2022,Bastad ITF,02.05.2022,/bastad-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bastad-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Nottingham 8 ITF,02.05.2022,/nottingham-8-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-8-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Antalya 17 ITF,02.05.2022,/antalya-17-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-17-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Cairo 23 ITF,02.05.2022,/cairo-23-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-23-itf/2022/wta-women/,200,31,2022-05-04,2022-05-08
+ITF,WTA,2022,Curitiba ITF,02.05.2022,/curitiba-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/curitiba-itf/2022/wta-women/,200,31,2022-05-03,2022-05-08
+ITF,WTA,2022,Santa Margherita Di Pula 3 ITF,26.04.2022,/santa-margherita-di-pula-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-3-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Antalya 16 ITF,26.04.2022,/antalya-16-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-16-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Charleston ITF,25.04.2022,/charleston-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charleston-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Istanbul 3 ITF,25.04.2022,/istanbul-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/istanbul-3-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Zagreb ITF,25.04.2022,/zagreb-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2022/wta-women/,200,31,2022-04-25,2022-04-30
+ITF,WTA,2022,Cairo 22 ITF,25.04.2022,/cairo-22-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairo-22-itf/2022/wta-women/,200,31,2022-04-27,2022-05-01
+ITF,WTA,2022,Monastir 33 ITF,25.04.2022,/monastir-33-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Chiang Rai 4 ITF,25.04.2022,/chiang-rai-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chiang-rai-4-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Sao Paulo 3 ITF,25.04.2022,/sao-paulo-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-paulo-3-itf/2022/wta-women/,200,31,2022-04-26,2022-05-01
+ITF,WTA,2022,Shymkent 2 ITF,25.04.2022,/shymkent-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-2-itf/2022/wta-women/,200,31,2022-04-27,2022-05-01
+ITF,WTA,2022,Charlottesville ITF,20.04.2022,/charlottesville-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2022/wta-women/,200,31,2022-04-20,2022-04-24
+ITF,WTA,2022,Káhira 21 ITF,20.04.2022,/kahira-21-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kahira-21-itf/2022/wta-women/,200,31,2022-04-20,2022-04-24
+ITF,WTA,2022,Chiasso ITF,19.04.2022,/chiasso-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/chiasso-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Nottingham 7 ITF,19.04.2022,/nottingham-7-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-7-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Antalya 15 ITF,19.04.2022,/antalya-15-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-15-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Monastir 32 ITF,18.04.2022,/monastir-32-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Orlando 2 ITF,18.04.2022,/orlando-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/orlando-2-itf/2022/wta-women/,200,31,2022-04-20,2022-04-24
+ITF,WTA,2022,Santa Margherita Di Pula 2 ITF,18.04.2022,/santa-margherita-di-pula-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-2-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Chiang Rai 3 ITF,18.04.2022,/chiang-rai-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chiang-rai-3-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Piracicaba ITF,18.04.2022,/piracicaba-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/piracicaba-itf/2022/wta-women/,200,31,2022-04-19,2022-04-24
+ITF,WTA,2022,Shymkent ITF,18.04.2022,/shymkent-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-itf/2022/wta-women/,200,31,2022-04-20,2022-04-24
+ITF,WTA,2022,Cairo 20 ITF,13.04.2022,/cairo-20-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-20-itf/2022/wta-women/,200,31,2022-04-13,2022-04-17
+ITF,WTA,2022,Bellinzona ITF,12.04.2022,/bellinzona-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bellinzona-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Chiang Rai 2 ITF,12.04.2022,/chiang-rai-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/chiang-rai-2-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Santa Margherita Di Pula ITF,12.04.2022,/santa-margherita-di-pula-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Antalya 14 ITF,12.04.2022,/antalya-14-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-14-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Monastir 31 ITF,12.04.2022,/monastir-31-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Palm Harbor ITF,11.04.2022,/palm-harbor-itf/2022/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/palm-harbor-itf/2022/wta-women/,200,31,2022-04-13,2022-04-17
+ITF,WTA,2022,Calvi ITF,11.04.2022,/calvi-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/calvi-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Nottingham 6 ITF,11.04.2022,/nottingham-6-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nottingham-6-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+ITF,WTA,2022,Oeiras 3 ITF,11.04.2022,/oeiras-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/oeiras-3-itf/2022/wta-women/,200,31,2022-04-12,2022-04-17
+Billie Jean King Cup,WTA,2022,Billie Jean King Cup,11.04.2022,/billie-jean-king-cup/2022/wta-women/,-,347,https://www.tennisexplorer.com/billie-jean-king-cup/2022/wta-women/,200,462,2022-04-11,2022-11-13
+ITF,WTA,2022,Pretoria 6 ITF,06.04.2022,/pretoria-6-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pretoria-6-itf/2022/wta-women/,200,30,2022-04-06,2022-04-10
+Other (not in round one),WTA,2022,Oeiras WTA,05.04.2022,/oeiras-wta/2022/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/oeiras-wta/2022/wta-women/,200,31,2022-04-05,2022-04-10
+ITF,WTA,2022,Antalya 13 ITF,05.04.2022,/antalya-13-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-13-itf/2022/wta-women/,200,31,2022-04-05,2022-04-10
+ITF,WTA,2022,Monastir 30 ITF,05.04.2022,/monastir-30-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2022/wta-women/,200,31,2022-04-05,2022-04-10
+ITF,WTA,2022,Sharm El Sheikh 10 ITF,05.04.2022,/sharm-el-sheikh-10-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2022/wta-women/,200,31,2022-04-05,2022-04-10
+ITF,WTA,2022,Chiang Rai ITF,04.04.2022,/chiang-rai-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/chiang-rai-itf/2022/wta-women/,200,31,2022-04-05,2022-04-10
+ITF,WTA,2022,Pretoria ITF,30.03.2022,/pretoria-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pretoria-itf/2022/wta-women/,200,31,2022-03-30,2022-04-05
+ITF,WTA,2022,Sharm El Sheikh 9 ITF,30.03.2022,/sharm-el-sheikh-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2022/wta-women/,200,31,2022-03-30,2022-04-03
+ITF,WTA,2022,Canberra 3 ITF,29.03.2022,/canberra-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-3-itf/2022/wta-women/,200,31,2022-03-29,2022-04-03
+ITF,WTA,2022,Antalya 12 ITF,29.03.2022,/antalya-12-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-12-itf/2022/wta-women/,200,31,2022-03-29,2022-04-03
+Other (not in round one),WTA,2022,Marbella WTA,28.03.2022,/marbella-wta/2022/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/marbella-wta/2022/wta-women/,200,31,2022-03-28,2022-04-03
+ITF,WTA,2022,Croissy-Beaubourg ITF,28.03.2022,/croissy-beaubourg-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/croissy-beaubourg-itf/2022/wta-women/,200,31,2022-03-29,2022-04-02
+ITF,WTA,2022,Monastir 29 ITF,28.03.2022,/monastir-29-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2022/wta-women/,200,31,2022-03-29,2022-04-03
+Exhibition/other team,WTA,2022,UTR Pro Match Series 2,28.03.2022,/utr-pro-match-series-2/2022/wta-women/,"10,000 $",50,https://www.tennisexplorer.com/utr-pro-match-series-2/2022/wta-women/,200,202,2022-03-28,2022-11-27
+ITF,WTA,2022,Monastir 28 ITF,24.03.2022,/monastir-28-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2022/wta-women/,200,31,2022-03-24,2022-03-27
+ITF,WTA,2022,Marrakech 2 ITF,23.03.2022,/marrakech-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/marrakech-2-itf/2022/wta-women/,200,31,2022-03-23,2022-03-27
+ITF,WTA,2022,Canberra 2 ITF,22.03.2022,/canberra-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-2-itf/2022/wta-women/,200,31,2022-03-22,2022-03-27
+ITF,WTA,2022,Le Havre ITF,22.03.2022,/le-havre-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2022/wta-women/,200,31,2022-03-22,2022-03-27
+ITF,WTA,2022,Medellin 2 ITF,22.03.2022,/medellin-2-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/medellin-2-itf/2022/wta-women/,200,47,2022-03-22,2022-03-27
+ITF,WTA,2022,Palmanova 2 ITF,22.03.2022,/palmanova-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/palmanova-2-itf/2022/wta-women/,200,31,2022-03-22,2022-03-27
+ITF,WTA,2022,Antalya 11 ITF,21.03.2022,/antalya-11-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-11-itf/2022/wta-women/,200,31,2022-03-22,2022-03-27
+ITF,WTA,2022,Sharm El Sheikh 8 ITF,21.03.2022,/sharm-el-sheikh-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2022/wta-women/,200,31,2022-03-23,2022-03-27
+ITF,WTA,2022,Sharm El Sheikh 7 ITF,16.03.2022,/sharm-el-sheikh-7-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2022/wta-women/,200,31,2022-03-16,2022-03-20
+ITF,WTA,2022,Antalya 10 ITF,15.03.2022,/antalya-10-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-10-itf/2022/wta-women/,200,31,2022-03-15,2022-03-20
+ITF,WTA,2022,Gonesse ITF,15.03.2022,/gonesse-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2022/wta-women/,200,31,2022-03-15,2022-03-20
+ITF,WTA,2022,Marrakech ITF,15.03.2022,/marrakech-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/marrakech-itf/2022/wta-women/,200,31,2022-03-15,2022-03-20
+ITF,WTA,2022,Palmanova ITF,15.03.2022,/palmanova-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/palmanova-itf/2022/wta-women/,200,31,2022-03-15,2022-03-20
+ITF,WTA,2022,Anapoima ITF,14.03.2022,/anapoima-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/anapoima-itf/2022/wta-women/,200,47,2022-03-15,2022-03-20
+ITF,WTA,2022,Monastir 27 ITF,14.03.2022,/monastir-27-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2022/wta-women/,200,31,2022-03-15,2022-03-20
+ITF,WTA,2022,Irapuato ITF,08.03.2022,/irapuato-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/irapuato-itf/2022/wta-women/,200,31,2022-03-08,2022-03-13
+ITF,WTA,2022,Antalya 9 ITF,07.03.2022,/antalya-9-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-9-itf/2022/wta-women/,200,31,2022-03-08,2022-03-13
+ITF,WTA,2022,Bendigo 6 ITF,07.03.2022,/bendigo-6-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bendigo-6-itf/2022/wta-women/,200,31,2022-03-07,2022-03-13
+ITF,WTA,2022,Salinas ITF,07.03.2022,/salinas-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/salinas-itf/2022/wta-women/,200,47,2022-03-07,2022-03-13
+ITF,WTA,2022,Amiens ITF,07.03.2022,/amiens-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/amiens-itf/2022/wta-women/,200,31,2022-03-08,2022-03-13
+ITF,WTA,2022,Monastir 26 ITF,07.03.2022,/monastir-26-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2022/wta-women/,200,31,2022-03-08,2022-03-13
+ITF,WTA,2022,Naples 4 ITF,07.03.2022,/naples-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/naples-4-itf/2022/wta-women/,200,31,2022-03-08,2022-03-13
+ITF,WTA,2022,Sharm El Sheikh 6 ITF,07.03.2022,/sharm-el-sheikh-6-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2022/wta-women/,200,31,2022-03-09,2022-03-13
+ITF,WTA,2022,Guayaquil 4 ITF,01.03.2022,/guayaquil-4-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/guayaquil-4-itf/2022/wta-women/,200,47,2022-03-01,2022-03-06
+ITF,WTA,2022,Santo Domingo 7 ITF,01.03.2022,/santo-domingo-7-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-7-itf/2022/wta-women/,200,47,2022-03-01,2022-03-06
+ITF,WTA,2022,Antalya 8 ITF,01.03.2022,/antalya-8-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2022/wta-women/,200,31,2022-03-01,2022-03-06
+ITF,WTA,2022,Arcadia ITF,28.02.2022,/arcadia-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/arcadia-itf/2022/wta-women/,200,31,2022-03-01,2022-03-06
+ITF,WTA,2022,Bendigo 5 ITF,28.02.2022,/bendigo-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bendigo-5-itf/2022/wta-women/,200,31,2022-03-01,2022-03-06
+ITF,WTA,2022,Joue-Les-Tours ITF,28.02.2022,/joue-les-tours-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/joue-les-tours-itf/2022/wta-women/,200,31,2022-03-01,2022-03-06
+ITF,WTA,2022,Nur-Sultan 4 ITF,28.02.2022,/nur-sultan-4-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nur-sultan-4-itf/2022/wta-women/,200,31,2022-03-02,2022-03-06
+ITF,WTA,2022,Monastir 25 ITF,28.02.2022,/monastir-25-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2022/wta-women/,200,31,2022-03-02,2022-03-06
+ITF,WTA,2022,Nagpur ITF,28.02.2022,/nagpur-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nagpur-itf/2022/wta-women/,200,31,2022-03-01,2022-03-06
+ITF,WTA,2022,Sharm El Sheikh 5 ITF,28.02.2022,/sharm-el-sheikh-5-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2022/wta-women/,200,31,2022-03-02,2022-03-06
+ITF,WTA,2022,Nur-Sultan 3 ITF,23.02.2022,/nur-sultan-3-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nur-sultan-3-itf/2022/wta-women/,200,31,2022-02-23,2022-02-27
+ITF,WTA,2022,Antalya 7 ITF,22.02.2022,/antalya-7-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2022/wta-women/,200,31,2022-02-22,2022-02-27
+ITF,WTA,2022,Santo Domingo 5 ITF,22.02.2022,/santo-domingo-5-itf/2022/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/santo-domingo-5-itf/2022/wta-women/,200,47,2022-02-22,2022-02-27
+ITF,WTA,2022,Ahmedabad ITF,22.02.2022,/ahmedabad-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ahmedabad-itf/2022/wta-women/,200,31,2022-02-22,2022-02-27
+ITF,WTA,2022,Monastir 24 ITF,22.02.2022,/monastir-24-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2022/wta-women/,200,31,2022-02-22,2022-02-27
+ITF,WTA,2022,Macon ITF,21.02.2022,/macon-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/macon-itf/2022/wta-women/,200,31,2022-02-22,2022-02-27
+ITF,WTA,2022,Sharm El Sheikh 4 ITF,21.02.2022,/sharm-el-sheikh-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2022/wta-women/,200,31,2022-02-23,2022-02-27
+ITF,WTA,2022,Altenkirchen ITF,15.02.2022,/altenkirchen-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Antalya 6 ITF,15.02.2022,/antalya-6-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Canberra 5 ITF,15.02.2022,/canberra-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/canberra-5-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Cancun 32 ITF,15.02.2022,/cancun-32-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cancun-32-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Gurugram ITF,15.02.2022,/gurugram-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Monastir 23 ITF,15.02.2022,/monastir-23-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Glasgow ITF,14.02.2022,/glasgow-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/glasgow-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Porto 5 ITF,14.02.2022,/porto-5-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/porto-5-itf/2022/wta-women/,200,31,2022-02-15,2022-02-20
+ITF,WTA,2022,Sharm El Sheikh 3 ITF,14.02.2022,/sharm-el-sheikh-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2022/wta-women/,200,31,2022-02-16,2022-02-20
+ITF,WTA,2022,Sharm El Sheikh 2 ITF,09.02.2022,/sharm-el-sheikh-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2022/wta-women/,200,31,2022-02-09,2022-02-13
+ITF,WTA,2022,Canberra ITF,08.02.2022,/canberra-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/canberra-itf/2022/wta-women/,200,31,2022-02-07,2022-02-13
+ITF,WTA,2022,Grenoble ITF,08.02.2022,/grenoble-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grenoble-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Birmingham ITF,08.02.2022,/birmingham-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/birmingham-itf/2022/wta-women/,200,31,2022-02-08,2022-02-12
+ITF,WTA,2022,Tucuman 2 ITF,08.02.2022,/tucuman-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tucuman-2-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Jhajjar ITF,08.02.2022,/jhajjar-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jhajjar-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Monastir 22 ITF,08.02.2022,/monastir-22-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Cancun 31 ITF,07.02.2022,/cancun-31-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cancun-31-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Porto 4 ITF,07.02.2022,/porto-4-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/porto-4-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Antalya 5 ITF,07.02.2022,/antalya-5-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Villena ITF,07.02.2022,/villena-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2022/wta-women/,200,31,2022-02-08,2022-02-13
+ITF,WTA,2022,Sharm El Sheikh ITF,02.02.2022,/sharm-el-sheikh-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2022/wta-women/,200,31,2022-02-02,2022-02-06
+ITF,WTA,2022,Monastir 21 ITF,01.02.2022,/monastir-21-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2022/wta-women/,200,31,2022-02-01,2022-02-06
+ITF,WTA,2022,Rome (USA) ITF,31.01.2022,/rome-usa-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-usa-itf/2022/wta-women/,200,31,2022-02-01,2022-02-06
+ITF,WTA,2022,Manacor 3 ITF,31.01.2022,/manacor-3-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2022/wta-women/,200,31,2022-02-01,2022-02-06
+ITF,WTA,2022,Tucuman ITF,31.01.2022,/tucuman-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tucuman-itf/2022/wta-women/,200,31,2022-02-02,2022-02-06
+ITF,WTA,2022,Antalya 4 ITF,31.01.2022,/antalya-4-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2022/wta-women/,200,31,2022-02-01,2022-02-06
+ITF,WTA,2022,Cancun 30 ITF,31.01.2022,/cancun-30-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-30-itf/2022/wta-women/,200,31,2022-02-01,2022-02-06
+ITF,WTA,2022,Antalya 3 ITF,28.01.2022,/antalya-3-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2022/wta-women/,200,31,2022-01-28,2022-01-31
+ITF,WTA,2022,Orlando 4 ITF,27.01.2022,/orlando-4-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/orlando-4-itf/2022/wta-women/,200,31,2022-01-27,2022-01-30
+ITF,WTA,2022,Cairo 19 ITF,26.01.2022,/cairo-19-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cairo-19-itf/2022/wta-women/,200,31,2022-01-26,2022-01-30
+ITF,WTA,2022,Andrezieux-Boutheon ITF,25.01.2022,/andrezieux-boutheon-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2022/wta-women/,200,31,2022-01-25,2022-01-30
+ITF,WTA,2022,Loughborough ITF,25.01.2022,/loughborough-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loughborough-itf/2022/wta-women/,200,31,2022-01-25,2022-01-30
+ITF,WTA,2022,Manacor 2 ITF,25.01.2022,/manacor-2-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2022/wta-women/,200,31,2022-01-25,2022-01-30
+ITF,WTA,2022,Florianopolis 4 ITF,24.01.2022,/florianopolis-4-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/florianopolis-4-itf/2022/wta-women/,200,31,2022-01-25,2022-01-30
+ITF,WTA,2022,Monastir 20 ITF,24.01.2022,/monastir-20-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-20-itf/2022/wta-women/,200,31,2022-01-26,2022-01-30
+ITF,WTA,2022,Cancun 29 ITF,24.01.2022,/cancun-29-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-29-itf/2022/wta-women/,200,31,2022-01-25,2022-01-30
+ITF,WTA,2022,Florianopolis ITF,18.01.2022,/florianopolis-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/florianopolis-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Cancun 28 ITF,18.01.2022,/cancun-28-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-28-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Kazaň ITF,18.01.2022,/kazan-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kazan-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Manacor ITF,17.01.2022,/manacor-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/manacor-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Monastir 19 ITF,17.01.2022,/monastir-19-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-19-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Antalya 2 ITF,17.01.2022,/antalya-2-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-2-itf/2022/wta-women/,200,31,2022-01-18,2022-01-23
+ITF,WTA,2022,Cairo 11 ITF,17.01.2022,/cairo-11-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-11-itf/2022/wta-women/,200,31,2022-01-19,2022-01-23
+Other (not in round one),WTA,2022,UK Pro Series,16.01.2022,/uk-pro-series/2022/wta-women/,"10,000 $",42,https://www.tennisexplorer.com/uk-pro-series/2022/wta-women/,200,239,2022-01-16,2022-11-27
+ITF,WTA,2022,Antalya ITF,13.01.2022,/antalya-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-itf/2022/wta-women/,200,31,2022-01-13,2022-01-16
+ITF,WTA,2022,Vero Beach ITF,11.01.2022,/vero-beach-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vero-beach-itf/2022/wta-women/,200,31,2022-01-11,2022-01-16
+ITF,WTA,2022,Bath ITF,10.01.2022,/bath-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bath-itf/2022/wta-women/,200,31,2022-01-11,2022-01-16
+ITF,WTA,2022,Blumenau-Gaspar ITF,10.01.2022,/blumenau-gaspar-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/blumenau-gaspar-itf/2022/wta-women/,200,31,2022-01-11,2022-01-16
+ITF,WTA,2022,Monastir 18 ITF,10.01.2022,/monastir-18-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2022/wta-women/,200,31,2022-01-12,2022-01-16
+Exhibition/other team,WTA,2022,UTR Pro Tennis Series 5,10.01.2022,/utr-pro-tennis-series-5/2022/wta-women/,"25,000 $",304,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2022/wta-women/,200,1710,2022-01-10,2022-12-18
+ITF,WTA,2022,Cairo 10 ITF,10.01.2022,/cairo-10-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-10-itf/2022/wta-women/,200,31,2022-01-12,2022-01-16
+ITF,WTA,2022,Bendigo 2 ITF,03.01.2022,/bendigo-2-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bendigo-2-itf/2022/wta-women/,200,31,2022-01-03,2022-01-09
+ITF,WTA,2022,Traralgon ITF,03.01.2022,/traralgon-itf/2022/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/traralgon-itf/2022/wta-women/,200,31,2022-01-03,2022-01-09
+ITF,WTA,2022,Monastir 17 ITF,03.01.2022,/monastir-17-itf/2022/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2022/wta-women/,200,31,2022-01-04,2022-01-09
+ITF,WTA,2022,Cairo 9 ITF,03.01.2022,/cairo-9-itf/2022/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-9-itf/2022/wta-women/,200,31,2022-01-05,2022-01-09
+Exhibition/other team,WTA,2022,UTR Pro Match Series,01.01.2022,/utr-pro-match-series/2022/wta-women/,"10,000 $",573,https://www.tennisexplorer.com/utr-pro-match-series/2022/wta-women/,200,2159,2022-01-01,2022-12-23

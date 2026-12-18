@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,note
+fox_soccer,2542,0,0,0,2541,"date = games.csv date column (local date as written, not the UTC kickoff date); 1 non-final game(s) kept in the match table: 912648"

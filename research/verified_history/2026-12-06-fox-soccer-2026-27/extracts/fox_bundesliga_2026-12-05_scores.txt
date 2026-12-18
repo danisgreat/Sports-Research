@@ -1,0 +1,9 @@
+# Fox Sports bundesliga scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-12-05
+# Original page SHA-256 d0300a014df3b5e436aa69731050e1dada02b527531ad15b37c0068d97ed7f8c (197096 B), retrieved 2026-12-06T03:28:13+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912646	2026-12-05	RB Leipzig (RBL, 7-1-4) 1 - 3 1. FSV Mainz 05 (MAI, 5-1-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-rb-leipzig-vs-fsv-mainz-05-dec-05-2026-game-boxscore-912646
+FOX:SOC:912647	2026-12-05	Bayer 04 Leverkusen (LEV, 8-1-3) 3 - 1 Borussia Mönchengladbach (BM, 1-2-9)	FINAL	https://www.foxsports.com/soccer/bundesliga-leverkusen-vs-b-mgladbach-dec-05-2026-game-boxscore-912647
+FOX:SOC:912648	2026-12-05	SC Freiburg (FBG, 7-3-2) 1 - 1 TSG 1899 Hoffenheim (HOF, 4-1-7)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-freiburg-vs-hoffenheim-dec-05-2026-game-boxscore-912648
+FOX:SOC:912649	2026-12-05	Eintracht Frankfurt (EF, 5-4-3) 2 - 1 SV Werder Bremen (BRE, 5-4-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-eintracht-fran-vs-werder-bremen-dec-05-2026-game-boxscore-912649
+FOX:SOC:912650	2026-12-05	FC Augsburg (AUG, 5-3-4) 2 - 0 1. FC Köln (KLN, 3-4-5)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-augsburg-vs-fc-koln-dec-05-2026-game-boxscore-912650
+FOX:SOC:912651	2026-12-05	1. FC Union Berlin (UB, 1-4-7) 1 - 2 Hamburger SV (HAM, 5-1-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-union-berlin-vs-hamburg-sv-dec-05-2026-game-boxscore-912651

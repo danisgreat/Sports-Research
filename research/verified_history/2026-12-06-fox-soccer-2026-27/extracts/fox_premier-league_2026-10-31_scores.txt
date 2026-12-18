@@ -1,0 +1,11 @@
+# Fox Sports premier-league scoreboard 2026-10-31: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-31
+# Original page SHA-256 8b287091ad2b38aff6666de9231d3cfe3a8b929477ec3b476fd1c4483bc5e51b (208775 B), retrieved 2026-12-06T03:21:46+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891146	2026-10-31	Aston Villa FC (AVL, 3-3-3) 1 - 1 Fulham FC (FUL, 2-3-4)	FINAL	https://www.foxsports.com/soccer/premier-league-aston-villa-vs-fulham-oct-31-2026-game-boxscore-891146
+FOX:SOC:891147	2026-10-31	AFC Bournemouth (BOU, 3-3-3) 2 - 0 Leeds United FC (LEE, 2-5-2)	FINAL	https://www.foxsports.com/soccer/premier-league-bournemouth-vs-leeds-united-oct-31-2026-game-boxscore-891147
+FOX:SOC:891148	2026-10-31	Brentford FC (BRE, 3-5-1) 2 - 0 Nottingham Forest FC (NF, 1-3-5)	FINAL	https://www.foxsports.com/soccer/premier-league-brentford-vs-nottingham-oct-31-2026-game-boxscore-891148
+FOX:SOC:891149	2026-10-31	Chelsea FC (CHE, 5-1-3) 2 - 0 Manchester United FC (MUN, 1-4-4)	FINAL	https://www.foxsports.com/soccer/premier-league-chelsea-vs-manchester-utd-oct-31-2026-game-boxscore-891149
+FOX:SOC:891150	2026-10-31	Coventry City FC (COV, 3-0-6) 3 - 1 Sunderland AFC (SUN, 1-2-6)	FINAL	https://www.foxsports.com/soccer/premier-league-coventry-city-vs-sunderland-oct-31-2026-game-boxscore-891150
+FOX:SOC:891151	2026-10-31	Hull City AFC (HUL, 2-5-2) 2 - 2 Ipswich Town FC (IPS, 3-2-4)	FINAL	https://www.foxsports.com/soccer/premier-league-hull-city-vs-ipswich-town-oct-31-2026-game-boxscore-891151
+FOX:SOC:891153	2026-10-31	Manchester City FC (MCI, 7-0-2) 0 - 1 Brighton & Hove Albion FC (BHA, 6-1-2)	FINAL	https://www.foxsports.com/soccer/premier-league-man-city-vs-brighton-oct-31-2026-game-boxscore-891153
+FOX:SOC:891155	2026-10-31	Tottenham Hotspur FC (TOT, 3-3-3) 2 - 0 Crystal Palace FC (CRY, 2-1-6)	FINAL	https://www.foxsports.com/soccer/premier-league-tottenham-hotspur-vs-crystal-palace-oct-31-2026-game-boxscore-891155

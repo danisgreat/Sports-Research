@@ -1,0 +1,5 @@
+source espn_nba: team-games in window 16124 (games 8062). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 16112, equal to summed player points 16105, differ 7, match rate 0.9996; team-games with no ref1: 12
+  ref2: available 16124, equal to summed player points 16105, differ 19, match rate 0.9988; team-games with no ref2: 0
+  summed player minutes per team-game: median 240.0, p1 238.0, p99 266.0, max 316.0
+  mismatch rows written to verify/points_mismatches_espn_nba.csv.gz: 19

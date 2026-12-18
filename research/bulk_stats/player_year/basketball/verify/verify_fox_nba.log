@@ -1,0 +1,4 @@
+source fox_nba: output rows 2928; game-level rows used 37678; dropped {'before_2021': 1525}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_fox_nba.csv
+conservation: 20/20 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal

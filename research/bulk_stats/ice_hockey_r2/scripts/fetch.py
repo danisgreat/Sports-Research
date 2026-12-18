@@ -1,0 +1,51 @@
+"""Polite fetcher: per-host gap, raw gz + RECEIPTS.csv. Stops a host for good on 403/429.
+A `scrub` callable may remove named odds/betting elements before the raw body is stored."""
+import csv, gzip, hashlib, os, re, sys, time, urllib.request, urllib.error, urllib.parse
+from datetime import datetime, timezone
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REC = os.path.join(ROOT, "RECEIPTS.csv")
+STOPPED = os.path.join(ROOT, "STOPPED_HOSTS.txt")
+UA = "Mozilla/5.0 (research data download)"
+_last = {}
+DELAY = {"www.del.org": 3.0, "theahl.com": 10.0, "en.wikipedia.org": 2.0}
+class Stop(Exception): pass
+def stopped():
+    return set(open(STOPPED).read().split()) if os.path.exists(STOPPED) else set()
+def done_urls():
+    if not os.path.exists(REC): return {}
+    with open(REC) as f: return {r["url"]: r for r in csv.DictReader(f) if r["http_status"] == "200"}
+def raw_name(url):
+    n = re.sub(r"[^A-Za-z0-9._-]+", "_", url.split("://", 1)[1])[:180]
+    return os.path.join("raw", n + ".gz")
+def get(url, delay=None, accept="*/*", scrub=None):
+    host = urllib.parse.urlsplit(url).hostname
+    if host in stopped(): raise Stop(f"host stopped: {host}")
+    if "foxsports.com" in host: raise Stop("foxsports reserved")
+    d = delay if delay is not None else DELAY.get(host, 1.2)
+    wait = _last.get(host, 0) + d - time.time()
+    if wait > 0: time.sleep(wait)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r: status, body = r.status, r.read()
+    except urllib.error.HTTPError as e: status, body = e.code, e.read() or b""
+    _last[host] = time.time()
+    sha = hashlib.sha256(body).hexdigest(); n = len(body)
+    if scrub: body = scrub(body)
+    rp = raw_name(url)
+    with gzip.open(os.path.join(ROOT, rp), "wb") as f: f.write(body)
+    new = not os.path.exists(REC)
+    with open(REC, "a", newline="") as f:
+        w = csv.writer(f)
+        if new: w.writerow(["url", "retrieved_at", "http_status", "bytes", "sha256", "raw_path"])
+        w.writerow([url, datetime.now(timezone.utc).isoformat(timespec="seconds"), status, n, sha, rp])
+    if status in (403, 429):
+        with open(STOPPED, "a") as f: f.write(host + "\n")
+        raise Stop(f"{status} on {url}")
+    return status, body
+def cached(url):
+    rp = os.path.join(ROOT, raw_name(url))
+    if url in done_urls() and os.path.exists(rp):
+        with gzip.open(rp) as f: return f.read()
+    return None
+if __name__ == "__main__":
+    s, b = get(sys.argv[1]); print(s, len(b))

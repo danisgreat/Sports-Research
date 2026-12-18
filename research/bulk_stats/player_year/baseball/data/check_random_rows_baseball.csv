@@ -1,0 +1,341 @@
+source,table,row_key,columns_compared,columns_equal,verdict,differences,recomputed_from
+statsapi,statsapi_batters_by_year,AAA_IL|R|2022|2022|team 556|player 501659 Abraham Almonte,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 48 game rows
+statsapi,statsapi_batters_by_year,AAA_IL|R|2025|2025|team 422|player 683021 Michael Stefanic,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 106 game rows
+statsapi,statsapi_batters_by_year,AAA_PCL|R|2021|2021|team 105|player 474832 Brandon Belt,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 5 game rows
+statsapi,statsapi_batters_by_year,AAA_PCL|R|2021|2021|team 400|player 687013 Cooper Uhl,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_batters_by_year,AFL|L|2026|2026|team 527|player 823918 Kyle West,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_batters_by_year,AFL|W|2025|2025|team 490|player 810838 Ryan Jackson,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_batters_by_year,LIDOM|L|2022|2022|team 669|player 658668 Edward Olivares,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 8 game rows
+statsapi,statsapi_batters_by_year,LMB|R|2024|2024|team 575|player 524648 Alejandro Gonzalez,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 11 game rows
+statsapi,statsapi_batters_by_year,LMP|L|2021|2022|team 678|player 546366 Francisco Lugo,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_batters_by_year,LMP|R|2025|2025|team 678|player 679589 Fernando Villegas,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 57 game rows
+statsapi,statsapi_batters_by_year,MLB|F|2023|2023|team 158|player 655316 Andruw Monasterio,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_batters_by_year,MLB|R|2024|2024|team 111|player 502624 Chase Anderson,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2021|2021|team 108|player 666176 Jo Adell,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 16 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2023|2023|team 158|player 687783 Matthew Wood,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2024|2024|team 147|player 670351 Jose Rojas,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 17 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2025|2025|team 136|player 682988 Tyler Locklear,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 11 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2026|2026|team 134|player 828335 Titus Dumitru,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 3 game rows
+statsapi,statsapi_batters_by_year,MLB|S|2026|2026|team 140|player 702550 Chandler Pollard,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 5 game rows
+statsapi,statsapi_batters_by_year,NCAA_D1|R|2024|2024|team 4807|player 807721 Ryan Cooney,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 3 game rows
+statsapi,statsapi_batters_by_year,NCAA_D1|R|2026|2026|team 6267|player 807076 Philip Cheong,32,32,match,,player_game_batting.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_pitchers_by_year,AAA_IL|R|2021|2021|team 431|player 669276 Dylan Lee,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 35 game rows
+statsapi,statsapi_pitchers_by_year,AAA_IL|R|2022|2022|team 534|player 640451 Hunter Harvey,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 4 game rows
+statsapi,statsapi_pitchers_by_year,AAA_PCL|R|2022|2022|team 238|player 669952 Mitch White,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,ABL|R|2025|2026|team 4069|player 837251 Josh Bishopp,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 3 game rows
+statsapi,statsapi_pitchers_by_year,LBPRC|L|2020|2021|team 688|player 571772 Hector Hernandez,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_pitchers_by_year,LIDOM|L|2023|2024|team 669|player 642563 Raffi Vizcaíno,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 3 game rows
+statsapi,statsapi_pitchers_by_year,LIDOM|R|2023|2023|team 672|player 592411 Ben Holmes,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,LMB|A|2023|2023|team 732|player 666627 Faustino Carrera,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_pitchers_by_year,LMP|R|2026|2026|team 677|player 664977 Blake Cederlind,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 4 game rows
+statsapi,statsapi_pitchers_by_year,LVBP|R|2021|2021|team 692|player 607724 Arik Sikula,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 9 game rows
+statsapi,statsapi_pitchers_by_year,LVBP|W|2025|2026|team 694|player 642496 Emilio Vargas,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,MLB|L|2024|2024|team 119|player 683618 Edgardo Henriquez,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,MLB|R|2024|2024|team 109|player 686796 Blake Walston,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 7 game rows
+statsapi,statsapi_pitchers_by_year,MLB|R|2024|2024|team 146|player 667725 Kyle Tyler,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 8 game rows
+statsapi,statsapi_pitchers_by_year,MLB|S|2026|2026|team 133|player 800018 Chen Zhong-Ao Zhuang,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,NCAA_D1|R|2022|2022|team 5377|player 801070 Damon Elarton,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_pitchers_by_year,NCAA_D1|R|2023|2023|team 6049|player 808178 Noah Takac,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 1 game rows
+statsapi,statsapi_pitchers_by_year,NCAA_D1|R|2024|2024|team 2350|player 701836 Kyle Robinson,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,NCAA_D1|R|2024|2024|team 6027|player 802694 Matt Poston,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 2 game rows
+statsapi,statsapi_pitchers_by_year,WBC26|R|2025|2025|team 792|player 672550 Danis Correa,51,51,match,,player_game_pitching.csv.gz + games.csv.gz; 1 game rows
+npb,npb_batters_by_year,central_league_regular_season|2021|team db|player 01305132 今永,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 16 game rows
+npb,npb_batters_by_year,central_league_regular_season|2022|team d|player 61365118 大野奨,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 8 game rows
+npb,npb_batters_by_year,central_league_regular_season|2022|team db|player 91995134 佐野,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 116 game rows
+npb,npb_batters_by_year,central_league_regular_season|2022|team g|player 13315136 若林,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 43 game rows
+npb,npb_batters_by_year,central_league_regular_season|2024|team db|player 81185116 伊藤,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 34 game rows
+npb,npb_batters_by_year,central_league_regular_season|2026|team t|player 73975152 ルーカス,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 7 game rows
+npb,npb_batters_by_year,climax_series_final_stage|2024|team g|player 51855132 増田大,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 4 game rows
+npb,npb_batters_by_year,interleague|2022|team b|player 81485155 野口,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 15 game rows
+npb,npb_batters_by_year,interleague|2022|team g|player 73775155 アンドリース,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 1 game rows
+npb,npb_batters_by_year,interleague|2023|team b|player 01105153 阿部,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 3 game rows
+npb,npb_batters_by_year,interleague|2023|team db|player 01905139 平良,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 1 game rows
+npb,npb_batters_by_year,interleague|2023|team db|player 51555155 梶原,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 2 game rows
+npb,npb_batters_by_year,interleague|2024|team l|player 71775134 源田,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 18 game rows
+npb,npb_batters_by_year,interleague|2024|team m|player 11515138 小島,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 2 game rows
+npb,npb_batters_by_year,interleague|2025|team f|player 21825130 山﨑福也,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 2 game rows
+npb,npb_batters_by_year,interleague|2026|team b|player 51955153 来田,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 12 game rows
+npb,npb_batters_by_year,pacific_league_regular_season|2021|team f|player 01005130 髙濱,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 91 game rows
+npb,npb_batters_by_year,pacific_league_regular_season|2024|team b|player 51955153 来田,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 47 game rows
+npb,npb_batters_by_year,pacific_league_regular_season|2024|team f|player 21125134 石井,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 67 game rows
+npb,npb_batters_by_year,pacific_league_regular_season|2026|team e|player 11815132 堀内,6,6,match,,npb_batting_box.csv.gz + npb_games.csv.gz; 40 game rows
+npb,npb_pitchers_by_year,central_league_regular_season|2022|team c|player 91995153 栗林,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 43 game rows
+npb,npb_pitchers_by_year,central_league_regular_season|2023|team s|player 11315115 石川,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 10 game rows
+npb,npb_pitchers_by_year,central_league_regular_season|2025|team d|player 41645132 福,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 12 game rows
+npb,npb_pitchers_by_year,central_league_regular_season|2026|team d|player 11515133 大野,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 20 game rows
+npb,npb_pitchers_by_year,climax_series_final_stage|2023|team b|player 31535153 宇田川,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 2 game rows
+npb,npb_pitchers_by_year,climax_series_final_stage|2025|team f|player 51555157 金村,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 1 game rows
+npb,npb_pitchers_by_year,interleague|2021|team e|player 71475133 福山,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 3 game rows
+npb,npb_pitchers_by_year,interleague|2021|team m|player 71675135 益田,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 8 game rows
+npb,npb_pitchers_by_year,interleague|2022|team db|player 51255139 平田,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 6 game rows
+npb,npb_pitchers_by_year,interleague|2023|team e|player 11215114 田中将,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 3 game rows
+npb,npb_pitchers_by_year,interleague|2024|team d|player 23925134 マルティネス,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 7 game rows
+npb,npb_pitchers_by_year,interleague|2025|team b|player 61065138 富山,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 1 game rows
+npb,npb_pitchers_by_year,interleague|2025|team c|player 11415134 床田,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 3 game rows
+npb,npb_pitchers_by_year,interleague|2025|team f|player 03105136 山本拓,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 5 game rows
+npb,npb_pitchers_by_year,japan_series|2023|team b|player 71875151 宮城,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 2 game rows
+npb,npb_pitchers_by_year,pacific_league_regular_season|2022|team b|player 11915130 齋藤,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 5 game rows
+npb,npb_pitchers_by_year,pacific_league_regular_season|2024|team e|player 31835153 早川,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 22 game rows
+npb,npb_pitchers_by_year,pacific_league_regular_season|2024|team l|player 63165136 與座,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 4 game rows
+npb,npb_pitchers_by_year,pacific_league_regular_season|2024|team m|player 13315132 吉田,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 7 game rows
+npb,npb_pitchers_by_year,pacific_league_regular_season|2025|team h|player 31735150 川口,17,17,match,,npb_pitching_box.csv.gz + npb_games.csv.gz; 4 game rows
+kbo,kbo_pitcher_decisions_by_year,2021|team DOOSAN|pitcher LEE Young Ha,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2021|team KIWOOM|pitcher HAN Hyun Hee,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2022|team HANWHA|pitcher KIM Ki Joong,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2022|team LG|pitcher PLUTKO Adam,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2022|team LG|pitcher SONG Seung Ki,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2023|team HANWHA|pitcher JANG Min Je,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2023|team LG|pitcher KELLY Casey,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2023|team LOTTE|pitcher KIM Jin Uk,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team HANWHA|pitcher LEE Sang Kyu,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team KIA|pitcher NAILE James,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team KT|pitcher YOOK Chung Myoung,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team LG|pitcher HAM Deok Ju,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team LOTTE|pitcher LEE Min Seok,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team SAMSUNG|pitcher BAEK Jung Hyun,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2024|team SAMSUNG|pitcher KIM Jae Yoon,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2025|team KT|pitcher KANG Geon,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2025|team SAMSUNG|pitcher BAEK Jung Hyun,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2025|team SSG|pitcher LEE Ro Un,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2026|team NC|pitcher CHOI Sung Young,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+kbo,kbo_pitcher_decisions_by_year,2026|team SAMSUNG|pitcher PADDACK Chris,6,6,match,,kbo_pitcher_decisions.csv + kbo_games.csv (team derived from final score)
+fox_mlb,fox_mlb_batters_by_year,exhibition|2026|team NL|player baseball/mlb/athletes/11292 I. Herrera,8,8,match,,player_game_stats_batters.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_batters_by_year,postseason|2026|team ATL|player baseball/mlb/athletes/7214 O. Albies,8,8,match,,player_game_stats_batters.csv + games.csv; 3 game rows
+fox_mlb,fox_mlb_batters_by_year,postseason|2026|team CHC|player baseball/mlb/athletes/5816 C. Kelly,8,8,match,,player_game_stats_batters.csv + games.csv; 2 game rows
+fox_mlb,fox_mlb_batters_by_year,postseason|2026|team SD|player baseball/mlb/athletes/10775 S. Taylor,8,8,match,,player_game_stats_batters.csv + games.csv; 2 game rows
+fox_mlb,fox_mlb_batters_by_year,postseason|2026|team SD|player baseball/mlb/athletes/13506 E. Salas,8,8,match,,player_game_stats_batters.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team AZ|player baseball/mlb/athletes/12505 J. Lawlar,8,8,match,,player_game_stats_batters.csv + games.csv; 44 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team COL|player baseball/mlb/athletes/12151 T. Johnston,8,8,match,,player_game_stats_batters.csv + games.csv; 128 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team COL|player baseball/mlb/athletes/14610 R. Ritter,8,8,match,,player_game_stats_batters.csv + games.csv; 16 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team CWS|player baseball/mlb/athletes/13157 E. Quero,8,8,match,,player_game_stats_batters.csv + games.csv; 70 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team HOU|player baseball/mlb/athletes/11519 N. Allen,8,8,match,,player_game_stats_batters.csv + games.csv; 95 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team KC|player baseball/mlb/athletes/11682 C. Seabold,8,8,match,,player_game_stats_batters.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team PHI|player baseball/mlb/athletes/11112 R. Marchán,8,8,match,,player_game_stats_batters.csv + games.csv; 35 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team PIT|player baseball/mlb/athletes/15277 K. Griffin,8,8,match,,player_game_stats_batters.csv + games.csv; 80 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team SEA|player baseball/mlb/athletes/13986 C. Emerson,8,8,match,,player_game_stats_batters.csv + games.csv; 68 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team SF|player baseball/mlb/athletes/13411 B. Harris,8,8,match,,player_game_stats_batters.csv + games.csv; 15 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team TEX|player baseball/mlb/athletes/11316 J. Jung,8,8,match,,player_game_stats_batters.csv + games.csv; 104 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team TOR|player baseball/mlb/athletes/6931 G. Springer,8,8,match,,player_game_stats_batters.csv + games.csv; 127 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team TOR|player baseball/mlb/athletes/8396 N. Lukes,8,8,match,,player_game_stats_batters.csv + games.csv; 125 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team WSH|player baseball/mlb/athletes/12527 J. Wood,8,8,match,,player_game_stats_batters.csv + games.csv; 135 game rows
+fox_mlb,fox_mlb_batters_by_year,regular_season|2026|team WSH|player baseball/mlb/athletes/12710 Z. Kent,8,8,match,,player_game_stats_batters.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_pitchers_by_year,exhibition|2026|team NL|player baseball/mlb/athletes/6968 R. Iglesias,13,13,match,,player_game_stats_pitchers.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_pitchers_by_year,postseason|2026|team ATL|player baseball/mlb/athletes/13106 D. Dodd,13,13,match,,player_game_stats_pitchers.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_pitchers_by_year,postseason|2026|team PHI|player baseball/mlb/athletes/7041 A. Nola,13,13,match,,player_game_stats_pitchers.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team AZ|player baseball/mlb/athletes/12114 R. Nelson,13,13,match,,player_game_stats_pitchers.csv + games.csv; 19 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team AZ|player baseball/mlb/athletes/15719 J. Cabrera,13,13,match,,player_game_stats_pitchers.csv + games.csv; 8 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team BAL|player baseball/mlb/athletes/14710 G. Wolfram,13,13,match,,player_game_stats_pitchers.csv + games.csv; 60 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team BOS|player baseball/mlb/athletes/14164 C. Early,13,13,match,,player_game_stats_pitchers.csv + games.csv; 17 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team BOS|player baseball/mlb/athletes/15077 W. Olds,13,13,match,,player_game_stats_pitchers.csv + games.csv; 14 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team CIN|player baseball/mlb/athletes/15595 L. Mey,13,13,match,,player_game_stats_pitchers.csv + games.csv; 29 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team COL|player baseball/mlb/athletes/15181 Z. Agnos,13,13,match,,player_game_stats_pitchers.csv + games.csv; 41 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team MIA|player baseball/mlb/athletes/10701 T. Phillips,13,13,match,,player_game_stats_pitchers.csv + games.csv; 36 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team MIN|player baseball/mlb/athletes/7647 A. Banda,13,13,match,,player_game_stats_pitchers.csv + games.csv; 39 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team NYM|player baseball/mlb/athletes/10399 Z. Short,13,13,match,,player_game_stats_pitchers.csv + games.csv; 1 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team NYY|player baseball/mlb/athletes/15736 C. Schlittler,13,13,match,,player_game_stats_pitchers.csv + games.csv; 34 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team NYY|player baseball/mlb/athletes/16789 B. Beck,13,13,match,,player_game_stats_pitchers.csv + games.csv; 4 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team PIT|player baseball/mlb/athletes/12190 C. Mlodzinski,13,13,match,,player_game_stats_pitchers.csv + games.csv; 37 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team PIT|player baseball/mlb/athletes/8034 L. Weaver,13,13,match,,player_game_stats_pitchers.csv + games.csv; 18 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team SF|player baseball/mlb/athletes/8647 T. Mahle,13,13,match,,player_game_stats_pitchers.csv + games.csv; 18 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team STL|player baseball/mlb/athletes/12577 R. Fernandez,13,13,match,,player_game_stats_pitchers.csv + games.csv; 17 game rows
+fox_mlb,fox_mlb_pitchers_by_year,regular_season|2026|team TOR|player baseball/mlb/athletes/13093 R. Tiedemann,13,13,match,,player_game_stats_pitchers.csv + games.csv; 5 game rows
+retrosheet,retrosheet_batters_by_year,HOU|2021|player mccoc001 Chas McCormick (all 4 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,PHI|2024|player harpb003 Bryce Harper (all 2 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,ATL|2021|player darnt001 Travis d'Arnaud (all 4 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,HOU|2022|player brega001 Alex Bregman (all 4 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,ARI|2021|player reddj001 Josh Reddick (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,CIN|2021|player gutiv001 Vladimir Gutierrez (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,PHI|2021|player bonij002 Jorge Bonifacio (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,SEA|2021|player charj001 JT Chargois (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,MIN|2022|player miraj002 Jose Miranda (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,MIN|2022|player sancg002 Gary Sanchez (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,SFN|2022|player beltb001 Brandon Belt (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,CIN|2023|player encac001 Christian Encarnacion-Strand (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,CHA|2024|player lopen001 Nicky Lopez (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,HOU|2024|player dubom001 Mauricio Dubon (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,MIA|2024|player bethc001 Christian Bethancourt (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,TEX|2024|player durae002 Ezequiel Duran (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,TBA|2025|player fortn001 Nick Fortes (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,TEX|2025|player ornej001 Jonathan Ornelas (all 1 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,BOS|2021|player shawt001 Travis Shaw (all 4 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_batters_by_year,ATL|2021|player hereg002 Guillermo Heredia (all 4 stage row(s) summed),17,17,match,,plays/lineups/game_info recomputed over all stages; plain regex classifier
+retrosheet,retrosheet_pitchers_by_year,MIL|2021|pitcher ashba003 Aaron Ashby (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,TBA|2021|pitcher mccls003 Shane McClanahan (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,ARI|2023|pitcher ginkk001 Kevin Ginkel (all 4 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,NYA|2022|pitcher germd001 Domingo German (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,ATL|2021|pitcher wilsb003 Bryse Wilson (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,BAL|2021|pitcher hanhe001 Eric Hanhold (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,BAL|2021|pitcher jannm001 Mickey Jannis (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,HOU|2021|pitcher baezp001 Pedro Baez (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,ATL|2022|pitcher friem001 Max Fried (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,PHI|2022|pitcher duron001 Nick Duron (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,MIN|2023|pitcher keucd001 Dallas Keuchel (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,OAK|2023|pitcher watks003 Spenser Watkins (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,SEA|2023|pitcher castd002 Diego Castillo (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,TEX|2023|pitcher andeg002 Grant Anderson (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,ANA|2024|pitcher zunig001 Guillo Zuniga (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,PHI|2024|pitcher bankt001 Tanner Banks (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,SDN|2024|pitcher matsy001 Yuki Matsui (all 2 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,PIT|2025|pitcher borur001 Ryan Borucki (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,SEA|2025|pitcher thort002 Trent Thornton (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+retrosheet,retrosheet_pitchers_by_year,TOR|2025|pitcher barnj002 Jacob Barnes (all 1 stage row(s) summed),7,7,match,,"lineups (field pos 1), earned-run lines, game_info wp/lp/save"
+savant,savant_batters_by_year,L|2024|team CLE|batter 700932,28,28,match,,"54 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2021|team DET|batter 503449,28,28,match,,"6 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2021|team HOU|batter 677651,28,28,match,,"14 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2022|team AZ|batter 677950,28,28,match,,"1483 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2022|team BAL|batter 642721,28,28,match,,"133 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2022|team BAL|batter 663527,28,28,match,,"793 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2022|team CHC|batter 666624,28,28,match,,"1648 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2022|team HOU|batter 656695,28,28,match,,"274 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2023|team CIN|batter 621028,28,28,match,,"914 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2023|team CLE|batter 677587,28,28,match,,"343 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2023|team TB|batter 622534,28,28,match,,"1228 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2023|team WSH|batter 669023,28,28,match,,"43 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team COL|batter 688760,28,28,match,,"241 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team CWS|batter 666915,28,28,match,,"87 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team DET|batter 668731,28,28,match,,"54 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team HOU|batter 694728,28,28,match,,"179 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team PIT|batter 685301,28,28,match,,"181 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team TOR|batter 695238,28,28,match,,"559 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2025|team TOR|batter 702176,28,28,match,,"413 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_batters_by_year,R|2026|team HOU|batter 694728,28,28,match,,"961 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,D|2021|team HOU|pitcher 664208,31,31,match,,"43 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,D|2026|team ATL|pitcher 669276,31,31,match,,"39 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,D|2026|team SD|pitcher 650633,31,31,match,,"112 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,L|2025|team SEA|pitcher 622491,31,31,match,,"48 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,L|2026|team CLE|pitcher 682982,31,31,match,,"60 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team DET|pitcher 665621,31,31,match,,"56 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team MIA|pitcher 669622,31,31,match,,"985 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team MIL|pitcher 607219,31,31,match,,"27 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team MIN|pitcher 573668,31,31,match,,"659 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team PIT|pitcher 593140,31,31,match,,"135 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2021|team WSH|pitcher 641907,31,31,match,,"318 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2022|team BOS|pitcher 448179,31,31,match,,"1990 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2022|team CHC|pitcher 657770,31,31,match,,"59 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2022|team KC|pitcher 663903,31,31,match,,"2376 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2024|team BOS|pitcher 683068,31,31,match,,"86 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2024|team CHC|pitcher 687863,31,31,match,,"643 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2024|team TEX|pitcher 641540,31,31,match,,"1693 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2026|team AZ|pitcher 703615,31,31,match,,"464 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,R|2026|team COL|pitcher 687312,31,31,match,,"1145 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+savant,savant_pitchers_by_year,W|2026|team MIL|pitcher 675660,31,31,match,,"15 pitch rows from statcast_pitches_*_part*.csv.gz (de-duplicated on game_pk, at_bat_number, pitch_number)"
+fangraphs,fangraphs_mlb_batters_season,2021|STL|player 670912 Johan Oviedo,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2021|TOR|player 592662 Robbie Ray,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2021|LAD|player 545333 Trevor Bauer,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2021|OAK|player 572039 Stephen Piscotty,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2022|LAD|player 518692 Freddie Freeman,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2022|SFG|player 596103 Austin Slater,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2022|- - -|player 545343 Louis Head,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2022|KCR|player 663460 Kris Bubic,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2022|- - -|player 666160 Mickey Moniak,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2023|ARI|player 572233 Christian Walker,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2023|CHW|player 656302 Dylan Cease,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2024|PHI|player 605513 Spencer Turnbull,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2024|PHI|player 663465 Kolby Allard,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2024|KCR|player 671221 Drew Waters,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2025|ARI|player 640462 A.J. Puk,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2025|SEA|player 672841 Carlos Vargas,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2025|CLE|player 657041 Lane Thomas,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2025|TEX|player 592626 Joc Pederson,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2026|BAL|player 694212 Samuel Basallo,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_batters_season,2026|COL|player 605353 Vimael Machin,20,20,match,,"fangraphs_mlb_batting.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2021|STL|player 676831 Kodi Whitley,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2021|SEA|player 667465 Aaron Fletcher,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2022|MIL|player 642547 Freddy Peralta,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2022|TEX|player 667463 John King,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2022|- - -|player 621366 Ryan Borucki,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|PIT|player 656605 Mitch Keller,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|TOR|player 554340 Yimi Garcia,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|BOS|player 676477 Garrett Whitlock,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|ARI|player 669194 Ryne Nelson,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|KCR|player 680735 Austin Cox,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2023|PIT|player 681882 Colin Selby,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2024|PHI|player 656546 Jeff Hoffman,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2024|ARI|player 518876 Merrill Kelly,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2024|PIT|player 669387 Carmen Mlodzinski,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2024|OAK|player 547184 Michael Kelly,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2025|- - -|player 670280 David Bednar,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2025|- - -|player 690953 Mick Abel,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2025|CHC|player 681432 Luke Little,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2026|TOR|player 669456 Shane Bieber,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_mlb_pitchers_season,2026|SFG|player 671345 Jason Foley,27,27,match,,"fangraphs_mlb_pitching.csv.gz: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2021|Tigers (KBO)|player 13633 Preston Tucker 터커,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2021|Wiz (KBO)|player sa3012419 Min-hyuck Kim 김민혁,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2021|Lions (KBO)|player sa3012721 Seung-kyu Park 박승규,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2021|Giants (KBO)|player sa3012727 Jun-won Seo 서준원,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2021|- - -|player sa3013066 Won-seok Lee 이원석,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2022|Bears (KBO)|player sa3012636 Myeong-sin Kim 김명신,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Eagles (KBO)|player 17581 Ricardo Sánchez 산체스,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Wiz (KBO)|player 19243 Wes Benjamin 벤자민,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Lions (KBO)|player sa3012166 Seung-hyun Lee 이승현,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Twins (KBO)|player sa3012220 Chan-kyu Im 임찬규,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Tigers (KBO)|player sa3012352 Sung-bum Na 나성범,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Eagles (KBO)|player sa3012398 Chung-ho Lee 이충호,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Wiz (KBO)|player sa3012567 Tae-oh Kim 김태오,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2023|Twins (KBO)|player sa3020673 Hyo Jong Kang 강효종,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2024|Giants (KBO)|player sa3012686 Dong-hui Han 한동희,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2024|Wiz (KBO)|player sa3023680 Hyun Min Ahn 안현민,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2025|Wiz (KBO)|player sa3012504 Min-su Kim 김민수,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2025|Bears (KBO)|player sa3018256 Hyun Gu Kang 강현구,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2026|Wiz (KBO)|player 19736 Caleb Boushley 보쉴리,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_batters_season,2026|Heroes (KBO)|player sa3012451 Yeong-min Ha 하영민,20,20,match,,"fangraphs_kbo_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2021|Dinos (KBO)|player sa3012173 Jae-hak Lee 이재학,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2021|Tigers (KBO)|player sa3012291 Si-won Byeon 변시원,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2021|- - -|player sa3012548 Jung-soo Park 박정수,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2022|Tigers (KBO)|player sa3012323 Gi-yeong Im 임기영,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2022|Giants (KBO)|player sa3012469 Yu-yeong Kim 김유영,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2022|Giants (KBO)|player sa3012510 Mu-geun Cho 조무근,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2022|Dinos (KBO)|player sa3012564 Chang-mo Koo 구창모,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2022|Tigers (KBO)|player sa3012654 Seung-cheol Yoo 유승철,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2023|Bears (KBO)|player sa3012021 Won-Jun Chang 장원준,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2023|Lions (KBO)|player sa3014405 Won Pyo Hong 홍원표,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2023|Heroes (KBO)|player sa3018002 Joon Hyoung Kim 김준형,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2023|Dinos (KBO)|player sa3019750 Jun Su Ha 하준수,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2024|Heroes (KBO)|player 17030 Ariel Jurado ,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2024|Tigers (KBO)|player sa3012179 Dae-yu Kim 김대유,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2024|Landers (KBO)|player sa3012614 Dong-yoon Chung 정동윤,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2024|Landers (KBO)|player sa3023648 Hyun Seok Choi 최현석,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2025|Lions (KBO)|player sa3025675 Dae Ho Kim 김대호,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2025|Tigers (KBO)|player sa3025680 Min Ju Kim 김민주,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2025|Tigers (KBO)|player sa3068740 Ho Min Lee 이호민,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_kbo_pitchers_season,2026|Lions (KBO)|player sa3014405 Won Pyo Hong 홍원표,24,24,match,,"fangraphs_kbo_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2021|Marines (NPB)|player sa3063155 Hiromi Oka,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2022|Swallows (NPB)|player 10348 Domingo Santana,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2022|BayStars (NPB)|player sa3063092 Ryosuke Miyaguni,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2022|Lions (NPB)|player sa3063798 Takeru Sasaki,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2022|Golden Eagles (NPB)|player sa3063831 Koichi Takada,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2023|Dragons (NPB)|player 11903 Michael Feliz,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2023|Marines (NPB)|player sa3063152 Shingo Ishikawa,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2023|Golden Eagles (NPB)|player sa3063896 Yuma Yasuda,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2023|Golden Eagles (NPB)|player sa3063988 Shota Watanabe,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2024|Lions (NPB)|player sa3063038 Shuta Tonosaki,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2024|Golden Eagles (NPB)|player sa3063830 Takahisa Hayakawa,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2024|Golden Eagles (NPB)|player sa3064047 Daisuke Nakashima,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2025|Swallows (NPB)|player 18864 Pedro Avila,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2025|Lions (NPB)|player sa3063827 Shinya Hasegawa,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2025|Lions (NPB)|player sa3066944 Seiya Watanabe,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2025|Buffaloes (NPB)|player sa3069197 Shuna Hori,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2026|Carp (NPB)|player 27461 Shogo Akiyama,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2026|Fighters (NPB)|player sa3063648 Shun Mizutani,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2026|Lions (NPB)|player sa3063972 Tokumasa Chano,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_batters_season,2026|Lions (NPB)|player sa3077732 Haruse Narita,20,20,match,,"fangraphs_npb_batting.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|Lions (NPB)|player sa3063010 Kaito Yoza ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|Golden Eagles (NPB)|player sa3063110 Hosei Takata ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|Carp (NPB)|player sa3063295 Daichi Ohsera ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|Golden Eagles (NPB)|player sa3063467 Takahiro Shiomi ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|BayStars (NPB)|player sa3063572 Kenta Ishida ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2021|BayStars (NPB)|player sa3063583 Shuto Sakurai ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2022|Hawks (NPB)|player 31838 Kodai Senga ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2022|Dragons (NPB)|player 3263 Kosuke Fukudome ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2023|Tigers (NPB)|player 12997 Colten Brewer ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2024|Golden Eagles (NPB)|player 17920 Cody Ponce ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2025|Carp (NPB)|player sa3063295 Daichi Ohsera ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2025|Buffaloes (NPB)|player sa3063816 Shunpeita Yamashita ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2025|Marines (NPB)|player sa3066968 Yuto Kimura ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Tigers (NPB)|player sa3063175 Yuta Iwasada ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Lions (NPB)|player sa3063290 Yuta Nakamura ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Golden Eagles (NPB)|player sa3063457 Takayuki Kishi ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Fighters (NPB)|player sa3063736 Ryusei Kawano ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Dragons (NPB)|player sa3063791 Yuki Hashimoto ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Hawks (NPB)|player sa3064056 Shunsuke Iwai ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"
+fangraphs,fangraphs_npb_pitchers_season,2026|Marines (NPB)|player sa3077820 Yamato Tanaka ,24,24,match,,"fangraphs_npb_pitching.csv: 1 raw row(s) with the same season / id / team (copied verbatim, not summed)"

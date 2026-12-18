@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-11-30: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-30
+# Original page SHA-256 75fa3c568c40811c9b463818480be8ee250420dbba133576b8ce827cf4eb80ef (183514 B), retrieved 2026-12-06T03:27:23+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909085	2026-11-30	RCD Espanyol de Barcelona (ESP, 4-4-6) 0 - 0 Getafe CF (GET, 3-4-7)	FINAL	https://www.foxsports.com/soccer/la-liga-espanyol-vs-getafe-nov-30-2026-game-boxscore-909085

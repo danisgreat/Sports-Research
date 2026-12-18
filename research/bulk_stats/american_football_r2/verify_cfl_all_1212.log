@@ -1,0 +1,4 @@
+player-season rows in both tables: 1731
+game-log sum == season-table value: {'points': '462/462', 'field_goals_succeeded': '50/50', 'games_played': '1691/1731', 'rushing_yards': '300/300', 'tackles_solo': '1163/1163', 'sacks': '390/390', 'receptions_yards': '412/412', 'receptions': '409/409', 'punting_yards': '56/56', 'punts': '52/52'}
+duplicate player-fixture rows: 0
+20 random log rows: fixture_id and stats record id present in raw page: 20 / 20

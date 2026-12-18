@@ -1,0 +1,3 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+skillcorner,AUS-AL,2024-25,2024,6,6,5,17,1,18,6,6,1.0,0.8333,18,0,True
+skillcorner,AUS-AL,2024-25,2025,14,14,13,47,1,48,14,14,1.0,0.9286,48,0,True

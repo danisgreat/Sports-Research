@@ -1,0 +1,954 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Exhibition/other team,ATP,2025,Macau - exhibition,27.12.2025,/macau-exhibition/2025/atp-men/,"100,000 $",4,https://www.tennisexplorer.com/macau-exhibition/2025/atp-men/,200,4,2025-12-27,2025-12-28
+Exhibition/other team,ATP,2025,Shenzhen - exhibition,27.12.2025,/shenzhen-exhibition/2025/atp-men/,"100,000 $",4,https://www.tennisexplorer.com/shenzhen-exhibition/2025/atp-men/,200,4,2025-12-27,2025-12-28
+Exhibition/other team,ATP,2025,Next Gen ATP Finals,17.12.2025,/next-gen-atp-finals/2025/atp-men/,"2,000,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2025/atp-men/,200,15,2025-12-17,2025-12-21
+Exhibition/other team,ATP,2025,World Tennis League,17.12.2025,/world-tennis-league/2025/atp-men/,"100,000 $",5,https://www.tennisexplorer.com/world-tennis-league/2025/atp-men/,200,7,2025-12-17,2025-12-20
+Other (not in round one),ATP,2025,Czech league,14.12.2025,/czech-league/2025/atp-men/,"100,000 $",48,https://www.tennisexplorer.com/czech-league/2025/atp-men/,200,44,2025-12-14,2025-12-19
+Exhibition/other team,ATP,2025,Miami Invitational,09.12.2025,/miami-invitational/2025/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/miami-invitational/2025/atp-men/,200,1,2025-12-09,2025-12-09
+Other (not in round one),ATP,2025,The Garden Cup,09.12.2025,/the-garden-cup/2025/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/the-garden-cup/2025/atp-men/,200,1,2025-12-09,2025-12-09
+Other (not in round one),ATP,2025,A Racquet at The Rock,08.12.2025,/a-racquet-at-the-rock/2025/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/a-racquet-at-the-rock/2025/atp-men/,200,1,2025-12-08,2025-12-08
+Exhibition/other team,ATP,2025,Atlanta - exhibition,07.12.2025,/atlanta-exhibition/2025/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/atlanta-exhibition/2025/atp-men/,200,1,2025-12-07,2025-12-07
+Exhibition/other team,ATP,2025,Charlotte Invitational,05.12.2025,/charlotte-invitational/2025/atp-men/,"100,000 $",2,https://www.tennisexplorer.com/charlotte-invitational/2025/atp-men/,200,1,2025-12-05,2025-12-05
+ATP Challenger,ATP,2025,Temuco challenger,24.11.2025,/temuco-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/temuco-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Maia challenger,24.11.2025,/maia-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/maia-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Bogotá challenger,24.11.2025,/bogota-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/bogota-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Playford 2 chall.,24.11.2025,/playford-2-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/playford-2-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Islamabad chall.,24.11.2025,/islamabad-challenger/2025/atp-men/,"60,000 $",30,https://www.tennisexplorer.com/islamabad-challenger/2025/atp-men/,200,29,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Manama 2 chall.,24.11.2025,/manama-2-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/manama-2-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Athens challenger,24.11.2025,/athens-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/athens-challenger/2025/atp-men/,200,31,2025-11-24,2025-11-30
+ATP Challenger,ATP,2025,Bergamo challenger,17.11.2025,/bergamo-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/bergamo-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Florianopolis chall.,17.11.2025,/florianopolis-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/florianopolis-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Guayaquil chall.,17.11.2025,/guayaquil-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Sydney challenger,17.11.2025,/sydney-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/sydney-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Yokohama chall.,17.11.2025,/yokohama-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/yokohama-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Montemar chall.,17.11.2025,/montemar-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/montemar-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+ATP Challenger,ATP,2025,Soma Bay chall.,17.11.2025,/soma-bay-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/soma-bay-challenger/2025/atp-men/,200,31,2025-11-17,2025-11-23
+Other (not in round one),ATP,2025,France - Championship,15.11.2025,/france-championship/2025/atp-men/,"175,000 $",140,https://www.tennisexplorer.com/france-championship/2025/atp-men/,200,194,2025-11-15,2025-12-06
+ATP Challenger,ATP,2025,Montevideo chall.,10.11.2025,/montevideo-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/montevideo-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-16
+ATP Challenger,ATP,2025,Brisbane 4 chall.,10.11.2025,/brisbane-4-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/brisbane-4-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-16
+ATP Challenger,ATP,2025,Champaign chall.,10.11.2025,/champaign-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/champaign-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-16
+ATP Challenger,ATP,2025,Drummondville chall.,10.11.2025,/drummondville-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/drummondville-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-16
+ATP Challenger,ATP,2025,Kobe challenger,10.11.2025,/kobe-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/kobe-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-16
+ATP Challenger,ATP,2025,Lyon 2 challenger,10.11.2025,/lyon-2-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/lyon-2-challenger/2025/atp-men/,200,31,2025-11-10,2025-11-15
+ATP Challenger,ATP,2025,Helsinki chall.,03.11.2025,/helsinki-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/helsinki-challenger/2025/atp-men/,200,31,2025-11-03,2025-11-09
+ATP Challenger,ATP,2025,Taipei challenger,03.11.2025,/taipei-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/taipei-challenger/2025/atp-men/,200,31,2025-11-03,2025-11-09
+ATP Challenger,ATP,2025,Lima 3 challenger,03.11.2025,/lima-3-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/lima-3-challenger/2025/atp-men/,200,31,2025-11-03,2025-11-09
+ATP Challenger,ATP,2025,Matsuyama chall.,03.11.2025,/matsuyama-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/matsuyama-challenger/2025/atp-men/,200,31,2025-11-03,2025-11-09
+ATP Challenger,ATP,2025,Knoxville chall.,03.11.2025,/knoxville-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/knoxville-challenger/2025/atp-men/,200,31,2025-11-03,2025-11-09
+ATP Challenger,ATP,2025,Bratislava chall.,27.10.2025,/bratislava-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/bratislava-challenger/2025/atp-men/,200,31,2025-10-27,2025-11-02
+ATP Challenger,ATP,2025,Seoul challenger,27.10.2025,/seoul-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/seoul-challenger/2025/atp-men/,200,31,2025-10-27,2025-11-02
+ATP Challenger,ATP,2025,Charlottesville chall.,27.10.2025,/charlottesville-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2025/atp-men/,200,31,2025-10-27,2025-11-02
+ATP Challenger,ATP,2025,Lima challenger,27.10.2025,/lima-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/lima-challenger/2025/atp-men/,200,31,2025-10-27,2025-11-02
+ATP Challenger,ATP,2025,Monastir chall.,27.10.2025,/monastir-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/monastir-challenger/2025/atp-men/,200,31,2025-10-27,2025-11-02
+ATP Challenger,ATP,2025,Costa do Sauipe chall.,20.10.2025,/costa-do-sauipe-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/costa-do-sauipe-challenger/2025/atp-men/,200,31,2025-10-20,2025-10-26
+ATP Challenger,ATP,2025,Sioux Falls chall.,20.10.2025,/sioux-falls-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/sioux-falls-challenger/2025/atp-men/,200,31,2025-10-20,2025-10-26
+ATP Challenger,ATP,2025,Brest challenger,20.10.2025,/brest-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/brest-challenger/2025/atp-men/,200,31,2025-10-20,2025-10-26
+ATP Challenger,ATP,2025,Suzhou challenger,20.10.2025,/suzhou-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/suzhou-challenger/2025/atp-men/,200,31,2025-10-20,2025-10-26
+ATP Challenger,ATP,2025,Hamburg challenger,20.10.2025,/hamburg-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hamburg-challenger/2025/atp-men/,200,31,2025-10-20,2025-10-26
+Exhibition/other team,ATP,2025,Six Kings Slam,15.10.2025,/six-kings-slam/2025/atp-men/,"100,000 $",6,https://www.tennisexplorer.com/six-kings-slam/2025/atp-men/,200,6,2025-10-15,2025-10-18
+ATP Challenger,ATP,2025,Olbia challenger,13.10.2025,/olbia-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/olbia-challenger/2025/atp-men/,200,31,2025-10-13,2025-10-19
+ATP Challenger,ATP,2025,Curitiba chall.,13.10.2025,/curitiba-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/curitiba-challenger/2025/atp-men/,200,31,2025-10-13,2025-10-19
+ATP Challenger,ATP,2025,Lincoln challenger,13.10.2025,/lincoln-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/lincoln-challenger/2025/atp-men/,200,31,2025-10-13,2025-10-19
+ATP Challenger,ATP,2025,Shenzhen 2 chall.,13.10.2025,/shenzhen-2-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/shenzhen-2-challenger/2025/atp-men/,200,31,2025-10-13,2025-10-19
+ATP Challenger,ATP,2025,Hersonissos 6 chall.,13.10.2025,/hersonissos-6-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hersonissos-6-challenger/2025/atp-men/,200,31,2025-10-13,2025-10-19
+ATP Challenger,ATP,2025,Jinan challenger,07.10.2025,/jinan-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/jinan-challenger/2025/atp-men/,200,31,2025-10-07,2025-10-12
+ATP Challenger,ATP,2025,Valencie chall.,06.10.2025,/valencie-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/valencie-challenger/2025/atp-men/,200,31,2025-10-06,2025-10-12
+ATP Challenger,ATP,2025,Roanne challenger,06.10.2025,/roanne-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/roanne-challenger/2025/atp-men/,200,31,2025-10-06,2025-10-12
+ATP Challenger,ATP,2025,Cali challenger,06.10.2025,/cali-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/cali-challenger/2025/atp-men/,200,31,2025-10-06,2025-10-12
+ATP Challenger,ATP,2025,Fairfield chall.,06.10.2025,/fairfield-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/fairfield-challenger/2025/atp-men/,200,31,2025-10-06,2025-10-12
+ATP Challenger,ATP,2025,Hersonissos 5 chall.,06.10.2025,/hersonissos-5-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hersonissos-5-challenger/2025/atp-men/,200,31,2025-10-06,2025-10-12
+ATP Challenger,ATP,2025,Villena challenger,29.09.2025,/villena-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/villena-challenger/2025/atp-men/,200,31,2025-09-30,2025-10-05
+ATP Challenger,ATP,2025,Antofagasta chall.,29.09.2025,/antofagasta-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/antofagasta-challenger/2025/atp-men/,200,31,2025-09-29,2025-10-05
+ATP Challenger,ATP,2025,Tiburon challenger,29.09.2025,/tiburon-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/tiburon-challenger/2025/atp-men/,200,31,2025-09-29,2025-10-05
+ATP Challenger,ATP,2025,Braga challenger,29.09.2025,/braga-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/braga-challenger/2025/atp-men/,200,31,2025-09-29,2025-10-05
+ATP Challenger,ATP,2025,Mouilleron-Le-Captif chall.,29.09.2025,/mouilleron-le-captif-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2025/atp-men/,200,31,2025-09-29,2025-10-05
+ATP Challenger,ATP,2025,Jingshan chall.,23.09.2025,/jingshan-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/jingshan-challenger/2025/atp-men/,200,31,2025-09-23,2025-09-28
+ATP Challenger,ATP,2025,Orleans challenger,22.09.2025,/orleans-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/orleans-challenger/2025/atp-men/,200,31,2025-09-22,2025-09-28
+ATP Challenger,ATP,2025,Lisbon challenger,22.09.2025,/lisbon-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/lisbon-challenger/2025/atp-men/,200,31,2025-09-22,2025-09-28
+ATP Challenger,ATP,2025,Buenos Aires chall.,22.09.2025,/buenos-aires-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2025/atp-men/,200,31,2025-09-22,2025-09-28
+ATP Challenger,ATP,2025,Las Vegas chall.,22.09.2025,/las-vegas-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/las-vegas-challenger/2025/atp-men/,200,31,2025-09-22,2025-09-28
+Exhibition/other team,ATP,2025,Laver Cup,19.09.2025,/laver-cup/2025/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2025/atp-men/,200,9,2025-09-19,2025-09-22
+ATP Challenger,ATP,2025,Targu Mures 2 chall.,16.09.2025,/targu-mures-2-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/targu-mures-2-challenger/2025/atp-men/,200,31,2025-09-16,2025-09-21
+ATP Challenger,ATP,2025,Bad Waltersdorf chall.,15.09.2025,/bad-waltersdorf-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/bad-waltersdorf-challenger/2025/atp-men/,200,31,2025-09-15,2025-09-21
+ATP Challenger,ATP,2025,St. Tropez chall.,15.09.2025,/st-tropez-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2025/atp-men/,200,31,2025-09-15,2025-09-21
+ATP Challenger,ATP,2025,Columbus 3 chall.,15.09.2025,/columbus-3-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2025/atp-men/,200,31,2025-09-15,2025-09-21
+ATP Challenger,ATP,2025,Villa Maria chall.,15.09.2025,/villa-maria-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/villa-maria-challenger/2025/atp-men/,200,31,2025-09-15,2025-09-21
+ATP Challenger,ATP,2025,Guangzhou 2 chall.,09.09.2025,/guangzhou-2-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/guangzhou-2-challenger/2025/atp-men/,200,31,2025-09-09,2025-09-14
+ATP Challenger,ATP,2025,Szczecin chall.,08.09.2025,/szczecin-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/szczecin-challenger/2025/atp-men/,200,31,2025-09-08,2025-09-14
+ATP Challenger,ATP,2025,Rennes challenger,08.09.2025,/rennes-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/rennes-challenger/2025/atp-men/,200,31,2025-09-08,2025-09-14
+ATP Challenger,ATP,2025,Winston Salem chall.,08.09.2025,/winston-salem-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/winston-salem-challenger/2025/atp-men/,200,31,2025-09-08,2025-09-14
+ATP Challenger,ATP,2025,Biella challenger,08.09.2025,/biella-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/biella-challenger/2025/atp-men/,200,31,2025-09-08,2025-09-14
+ATP Challenger,ATP,2025,Targu Mures chall.,08.09.2025,/targu-mures-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/targu-mures-challenger/2025/atp-men/,200,31,2025-09-08,2025-09-14
+ATP Challenger,ATP,2025,Cassis challenger,02.09.2025,/cassis-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/cassis-challenger/2025/atp-men/,200,31,2025-09-02,2025-09-07
+ATP Challenger,ATP,2025,Genoa challenger,01.09.2025,/genoa-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/genoa-challenger/2025/atp-men/,200,31,2025-09-01,2025-09-07
+ATP Challenger,ATP,2025,Sevilla challenger,01.09.2025,/sevilla-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/sevilla-challenger/2025/atp-men/,200,31,2025-09-01,2025-09-06
+ATP Challenger,ATP,2025,Shanghai chall.,01.09.2025,/shanghai-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/shanghai-challenger/2025/atp-men/,200,31,2025-09-01,2025-09-07
+ATP Challenger,ATP,2025,Tulln challenger,01.09.2025,/tulln-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/tulln-challenger/2025/atp-men/,200,31,2025-09-01,2025-09-07
+ATP Challenger,ATP,2025,Istanbul chall.,01.09.2025,/istanbul-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/istanbul-challenger/2025/atp-men/,200,31,2025-09-01,2025-09-07
+ATP Challenger,ATP,2025,Zhangjiagang chall.,26.08.2025,/zhangjiagang-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/zhangjiagang-challenger/2025/atp-men/,200,31,2025-08-26,2025-08-31
+ATP Challenger,ATP,2025,Mallorca chall.,26.08.2025,/mallorca-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/mallorca-challenger/2025/atp-men/,200,31,2025-08-26,2025-08-31
+ATP Challenger,ATP,2025,Como challenger,25.08.2025,/como-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/como-challenger/2025/atp-men/,200,31,2025-08-25,2025-08-31
+ATP Challenger,ATP,2025,Porto 2 challenger,25.08.2025,/porto-2-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/porto-2-challenger/2025/atp-men/,200,31,2025-08-25,2025-08-31
+ATP Challenger,ATP,2025,Sofia 3 challenger,18.08.2025,/sofia-3-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/sofia-3-challenger/2025/atp-men/,200,31,2025-08-18,2025-08-23
+ATP Challenger,ATP,2025,Augsburg chall.,18.08.2025,/augsburg-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/augsburg-challenger/2025/atp-men/,200,31,2025-08-18,2025-08-23
+ATP Challenger,ATP,2025,Hersonissos 4 chall.,18.08.2025,/hersonissos-4-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hersonissos-4-challenger/2025/atp-men/,200,31,2025-08-18,2025-08-23
+ATP Challenger,ATP,2025,Cancun challenger,13.08.2025,/cancun-challenger/2025/atp-men/,"200,000 $",28,https://www.tennisexplorer.com/cancun-challenger/2025/atp-men/,200,27,2025-08-13,2025-08-18
+ATP Challenger,ATP,2025,Sumter challenger,12.08.2025,/sumter-challenger/2025/atp-men/,"200,000 $",28,https://www.tennisexplorer.com/sumter-challenger/2025/atp-men/,200,27,2025-08-12,2025-08-17
+ATP Challenger,ATP,2025,Barranquilla chall.,11.08.2025,/barranquilla-chall/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/barranquilla-chall/2025/atp-men/,200,31,2025-08-11,2025-08-17
+ATP Challenger,ATP,2025,Todi challenger,11.08.2025,/todi-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/todi-challenger/2025/atp-men/,200,31,2025-08-11,2025-08-16
+ATP Challenger,ATP,2025,Hersonissos 3 chall.,11.08.2025,/hersonissos-3-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/hersonissos-3-challenger/2025/atp-men/,200,31,2025-08-11,2025-08-16
+ATP Challenger,ATP,2025,Sofia challenger,11.08.2025,/sofia-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/sofia-challenger/2025/atp-men/,200,31,2025-08-11,2025-08-16
+ATP Challenger,ATP,2025,Chicago challenger,04.08.2025,/chicago-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/chicago-challenger/2025/atp-men/,200,31,2025-08-04,2025-08-10
+ATP Challenger,ATP,2025,Bonn challenger,04.08.2025,/bonn-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/bonn-challenger/2025/atp-men/,200,31,2025-08-04,2025-08-10
+ATP Challenger,ATP,2025,Cordenons chall.,04.08.2025,/cordenons-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/cordenons-challenger/2025/atp-men/,200,31,2025-08-04,2025-08-10
+ATP Challenger,ATP,2025,Grodzisk Mazowiecki chall.,04.08.2025,/grodzisk-mazowiecki-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-challenger/2025/atp-men/,200,31,2025-08-04,2025-08-10
+ATP Challenger,ATP,2025,Porto challenger,28.07.2025,/porto-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/porto-challenger/2025/atp-men/,200,31,2025-07-28,2025-08-03
+ATP Challenger,ATP,2025,Lexington chall.,28.07.2025,/lexington-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/lexington-challenger/2025/atp-men/,200,31,2025-07-28,2025-08-03
+ATP Challenger,ATP,2025,Liberec challenger,28.07.2025,/liberec-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/liberec-challenger/2025/atp-men/,200,31,2025-07-29,2025-08-03
+ATP Challenger,ATP,2025,Luedenscheid chall.,28.07.2025,/luedenscheid-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/luedenscheid-challenger/2025/atp-men/,200,31,2025-07-28,2025-08-03
+ATP Challenger,ATP,2025,Astana 5 chall.,28.07.2025,/astana-5-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/astana-5-challenger/2025/atp-men/,200,31,2025-07-28,2025-08-03
+ATP Challenger,ATP,2025,Zug challenger,21.07.2025,/zug-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/zug-challenger/2025/atp-men/,200,31,2025-07-21,2025-07-27
+ATP Challenger,ATP,2025,Bloomfield Hills chall.,21.07.2025,/bloomfield-hills-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/bloomfield-hills-challenger/2025/atp-men/,200,31,2025-07-21,2025-07-27
+ATP Challenger,ATP,2025,Segovia challenger,21.07.2025,/segovia-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/segovia-challenger/2025/atp-men/,200,31,2025-07-21,2025-07-27
+ATP Challenger,ATP,2025,Tampere challenger,21.07.2025,/tampere-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/tampere-challenger/2025/atp-men/,200,31,2025-07-21,2025-07-27
+Other (not in round one),ATP,2025,World University Games,17.07.2025,/world-university-games/2025/atp-men/,"10,000 $",71,https://www.tennisexplorer.com/world-university-games/2025/atp-men/,200,70,2025-07-17,2025-07-24
+Exhibition/other team,ATP,2025,Hopman Cup,16.07.2025,/hopman-cup/2025/atp-men/,-,6,https://www.tennisexplorer.com/hopman-cup/2025/atp-men/,200,7,2025-07-16,2025-07-20
+ATP Challenger,ATP,2025,Granby challenger,15.07.2025,/granby-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/granby-challenger/2025/atp-men/,200,31,2025-07-15,2025-07-20
+ATP Challenger,ATP,2025,San Marino chall.,14.07.2025,/san-marino-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/san-marino-challenger/2025/atp-men/,200,31,2025-07-14,2025-07-20
+ATP Challenger,ATP,2025,Bunschoten chall.,14.07.2025,/bunschoten-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/bunschoten-challenger/2025/atp-men/,200,31,2025-07-14,2025-07-20
+ATP Challenger,ATP,2025,Pozoblanco chall.,14.07.2025,/pozoblanco-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2025/atp-men/,200,31,2025-07-14,2025-07-20
+ATP Challenger,ATP,2025,Winnipeg chall.,08.07.2025,/winnipeg-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/winnipeg-challenger/2025/atp-men/,200,31,2025-07-08,2025-07-13
+ATP Challenger,ATP,2025,Nottingham 3 chall.,08.07.2025,/nottingham-3-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/nottingham-3-challenger/2025/atp-men/,200,31,2025-07-08,2025-07-13
+ATP Challenger,ATP,2025,Newport challenger,07.07.2025,/newport-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/newport-challenger/2025/atp-men/,200,31,2025-07-07,2025-07-13
+ATP Challenger,ATP,2025,Braunschweig chall.,07.07.2025,/braunschweig-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/braunschweig-challenger/2025/atp-men/,200,31,2025-07-08,2025-07-12
+ATP Challenger,ATP,2025,Iasi challenger,07.07.2025,/iasi-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/iasi-challenger/2025/atp-men/,200,31,2025-07-07,2025-07-13
+ATP Challenger,ATP,2025,Trieste challenger,07.07.2025,/trieste-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/trieste-challenger/2025/atp-men/,200,31,2025-07-07,2025-07-13
+Other (not in round one),ATP,2025,Bundesliga - men,06.07.2025,/bundesliga-men/2025/atp-men/,"100,000 $",342,https://www.tennisexplorer.com/bundesliga-men/2025/atp-men/,200,666,2025-07-06,2025-08-10
+ATP Challenger,ATP,2025,Cary challenger,30.06.2025,/cary-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/cary-challenger/2025/atp-men/,200,31,2025-06-30,2025-07-06
+ATP Challenger,ATP,2025,Brasov challenger,30.06.2025,/brasov-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/brasov-challenger/2025/atp-men/,200,31,2025-06-30,2025-07-06
+ATP Challenger,ATP,2025,Modena challenger,30.06.2025,/modena-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/modena-challenger/2025/atp-men/,200,31,2025-06-30,2025-07-06
+ATP Challenger,ATP,2025,Troyes challenger,30.06.2025,/troyes-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/troyes-challenger/2025/atp-men/,200,31,2025-06-30,2025-07-06
+ATP Challenger,ATP,2025,Boodles Tennis Challenge,24.06.2025,/boodles-tennis-challenge/2025/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/boodles-tennis-challenge/2025/atp-men/,200,9,2025-06-24,2025-06-27
+Exhibition/other team,ATP,2025,Hurlingham - exhibition,24.06.2025,/hurlingham-exhibition/2025/atp-men/,"100,000 $",13,https://www.tennisexplorer.com/hurlingham-exhibition/2025/atp-men/,200,8,2025-06-24,2025-06-28
+ATP Challenger,ATP,2025,Milan challenger,23.06.2025,/milan-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/milan-challenger/2025/atp-men/,200,31,2025-06-23,2025-06-28
+ATP Challenger,ATP,2025,Lima 2 challenger,23.06.2025,/lima-2-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/lima-2-challenger/2025/atp-men/,200,31,2025-06-23,2025-06-28
+ATP Challenger,ATP,2025,Santa Cruz chall.,17.06.2025,/santa-cruz-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/santa-cruz-challenger/2025/atp-men/,200,31,2025-06-17,2025-06-21
+ATP Challenger,ATP,2025,Sassuolo chall.,16.06.2025,/sassuolo-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/sassuolo-challenger/2025/atp-men/,200,31,2025-06-17,2025-06-21
+ATP Challenger,ATP,2025,Poznan challenger,16.06.2025,/poznan-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/poznan-challenger/2025/atp-men/,200,31,2025-06-16,2025-06-21
+ATP Challenger,ATP,2025,Royan challenger,16.06.2025,/royan-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/royan-challenger/2025/atp-men/,200,31,2025-06-16,2025-06-21
+ATP Challenger,ATP,2025,Nottingham chall.,15.06.2025,/nottingham-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/nottingham-challenger/2025/atp-men/,200,31,2025-06-15,2025-06-21
+ATP Challenger,ATP,2025,Bratislava 2 chall.,10.06.2025,/bratislava-2-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2025/atp-men/,200,31,2025-06-10,2025-06-15
+ATP Challenger,ATP,2025,Ilkley challenger,09.06.2025,/ilkley-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/ilkley-challenger/2025/atp-men/,200,31,2025-06-09,2025-06-15
+ATP Challenger,ATP,2025,Perugia challenger,09.06.2025,/perugia-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/perugia-challenger/2025/atp-men/,200,31,2025-06-09,2025-06-15
+ATP Challenger,ATP,2025,Lyon challenger,09.06.2025,/lyon-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/lyon-challenger/2025/atp-men/,200,31,2025-06-09,2025-06-15
+ATP Challenger,ATP,2025,Santa Fe chall.,09.06.2025,/santa-fe-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/santa-fe-challenger/2025/atp-men/,200,31,2025-06-09,2025-06-15
+ATP Challenger,ATP,2025,Birmingham chall.,02.06.2025,/birmingham-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/birmingham-challenger/2025/atp-men/,200,31,2025-06-02,2025-06-08
+ATP Challenger,ATP,2025,Heilbronn chall.,02.06.2025,/heilbronn-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2025/atp-men/,200,31,2025-06-02,2025-06-08
+ATP Challenger,ATP,2025,Prostejov chall.,02.06.2025,/prostejov-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/prostejov-challenger/2025/atp-men/,200,31,2025-06-02,2025-06-07
+ATP Challenger,ATP,2025,Tyler challenger,02.06.2025,/tyler-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/tyler-challenger/2025/atp-men/,200,31,2025-06-02,2025-06-08
+ATP Challenger,ATP,2025,Little Rock chall.,28.05.2025,/little-rock-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/little-rock-challenger/2025/atp-men/,200,31,2025-05-28,2025-06-01
+ATP Challenger,ATP,2025,Chisinau chall.,27.05.2025,/chisinau-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/chisinau-challenger/2025/atp-men/,200,31,2025-05-27,2025-06-01
+ATP Challenger,ATP,2025,Vicenza challenger,26.05.2025,/vicenza-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/vicenza-challenger/2025/atp-men/,200,31,2025-05-26,2025-06-01
+ATP Challenger,ATP,2025,Skopje challenger,19.05.2025,/skopje-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/skopje-challenger/2025/atp-men/,200,31,2025-05-19,2025-05-24
+ATP Challenger,ATP,2025,Tbilisi challenger,19.05.2025,/tbilisi-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/tbilisi-challenger/2025/atp-men/,200,31,2025-05-19,2025-05-24
+ATP Challenger,ATP,2025,Bordeaux chall.,13.05.2025,/bordeaux-challenger/2025/atp-men/,"227,270 €",28,https://www.tennisexplorer.com/bordeaux-challenger/2025/atp-men/,200,27,2025-05-13,2025-05-18
+ATP Challenger,ATP,2025,Turin challenger,13.05.2025,/turin-challenger/2025/atp-men/,"227,270 €",28,https://www.tennisexplorer.com/turin-challenger/2025/atp-men/,200,27,2025-05-13,2025-05-18
+ATP Challenger,ATP,2025,Oeiras 2 chall.,12.05.2025,/oeiras-2-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2025/atp-men/,200,31,2025-05-12,2025-05-17
+ATP Challenger,ATP,2025,Tunis challenger,12.05.2025,/tunis-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/tunis-challenger/2025/atp-men/,200,31,2025-05-12,2025-05-17
+ATP Challenger,ATP,2025,Zagreb challenger,12.05.2025,/zagreb-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/zagreb-challenger/2025/atp-men/,200,31,2025-05-12,2025-05-17
+ATP Challenger,ATP,2025,Bogotá 5 chall.,12.05.2025,/bogota-5-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/bogota-5-challenger/2025/atp-men/,200,31,2025-05-12,2025-05-17
+Other (not in round one),ATP,2025,Austrian Bundesliga,10.05.2025,/austrian-bundesliga/2025/atp-men/,"25,000 $",261,https://www.tennisexplorer.com/austrian-bundesliga/2025/atp-men/,200,445,2025-05-10,2025-09-21
+ATP Challenger,ATP,2025,Wuxi challenger,05.05.2025,/wuxi-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/wuxi-challenger/2025/atp-men/,200,31,2025-05-05,2025-05-11
+ATP Challenger,ATP,2025,Francavilla chall.,05.05.2025,/francavilla-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/francavilla-challenger/2025/atp-men/,200,31,2025-05-05,2025-05-11
+ATP Challenger,ATP,2025,Prague 2 chall.,05.05.2025,/prague-2-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/prague-2-challenger/2025/atp-men/,200,31,2025-05-05,2025-05-11
+ATP Challenger,ATP,2025,Santos challenger,05.05.2025,/santos-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/santos-challenger/2025/atp-men/,200,31,2025-05-05,2025-05-11
+Other (not in round one),ATP,2025,Swiss Nationalliga A,03.05.2025,/swiss-nationalliga-a/2025/atp-men/,"25,000 $",148,https://www.tennisexplorer.com/swiss-nationalliga-a/2025/atp-men/,200,230,2025-05-03,2025-08-06
+ATP Challenger,ATP,2025,Aix en Provence chall.,29.04.2025,/aix-en-provence-challenger/2025/atp-men/,"227,270 €",28,https://www.tennisexplorer.com/aix-en-provence-challenger/2025/atp-men/,200,27,2025-04-29,2025-05-04
+ATP Challenger,ATP,2025,Estoril challenger,29.04.2025,/estoril-challenger/2025/atp-men/,"227,270 €",28,https://www.tennisexplorer.com/estoril-challenger/2025/atp-men/,200,27,2025-04-29,2025-05-04
+ATP Challenger,ATP,2025,Mauthausen chall.,28.04.2025,/mauthausen-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/mauthausen-challenger/2025/atp-men/,200,31,2025-04-28,2025-05-04
+ATP Challenger,ATP,2025,Guangzhou chall.,28.04.2025,/guangzhou-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/guangzhou-challenger/2025/atp-men/,200,31,2025-04-28,2025-05-04
+ATP Challenger,ATP,2025,Ostrava challenger,28.04.2025,/ostrava-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/ostrava-challenger/2025/atp-men/,200,31,2025-04-28,2025-05-04
+ATP Challenger,ATP,2025,Porto Alegre chall.,28.04.2025,/porto-alegre-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/porto-alegre-challenger/2025/atp-men/,200,31,2025-04-28,2025-05-04
+Other (not in round one),ATP,2025,Slovenská extraliga,27.04.2025,/slovenska-extraliga/2025/atp-men/,"100,000 $",0,https://www.tennisexplorer.com/slovenska-extraliga/2025/atp-men/,200,0,,
+ATP Challenger,ATP,2025,San Miguel de Tucuman chall.,22.04.2025,/san-miguel-de-tucuman-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/san-miguel-de-tucuman-challenger/2025/atp-men/,200,31,2025-04-22,2025-04-27
+ATP Challenger,ATP,2025,Gwangju challenger,21.04.2025,/gwangju-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/gwangju-challenger/2025/atp-men/,200,31,2025-04-21,2025-04-27
+ATP Challenger,ATP,2025,Savannah chall.,21.04.2025,/savannah-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/savannah-challenger/2025/atp-men/,200,31,2025-04-21,2025-04-27
+ATP Challenger,ATP,2025,Abidjan 2 chall.,21.04.2025,/abidjan-2-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/abidjan-2-challenger/2025/atp-men/,200,31,2025-04-21,2025-04-27
+ATP Challenger,ATP,2025,Rome 2 challenger,21.04.2025,/rome-2-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/rome-2-challenger/2025/atp-men/,200,31,2025-04-21,2025-04-27
+ATP Challenger,ATP,2025,Busan challenger,15.04.2025,/busan-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/busan-challenger/2025/atp-men/,200,31,2025-04-15,2025-04-20
+ATP Challenger,ATP,2025,Oeiras challenger,15.04.2025,/oeiras-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/oeiras-challenger/2025/atp-men/,200,31,2025-04-15,2025-04-20
+ATP Challenger,ATP,2025,San Luis Potosi chall.,14.04.2025,/san-luis-potosi-chall/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/san-luis-potosi-chall/2025/atp-men/,200,31,2025-04-14,2025-04-21
+ATP Challenger,ATP,2025,Tallahassee chall.,14.04.2025,/tallahassee-chall/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/tallahassee-chall/2025/atp-men/,200,31,2025-04-14,2025-04-20
+ATP Challenger,ATP,2025,Abidjan challenger,14.04.2025,/abidjan-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/abidjan-challenger/2025/atp-men/,200,31,2025-04-14,2025-04-20
+ATP Challenger,ATP,2025,Mexico City chall.,07.04.2025,/mexico-city-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/mexico-city-challenger/2025/atp-men/,200,31,2025-04-07,2025-04-13
+ATP Challenger,ATP,2025,Madrid challenger,07.04.2025,/madrid-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/madrid-challenger/2025/atp-men/,200,31,2025-04-07,2025-04-13
+ATP Challenger,ATP,2025,Monza challenger,07.04.2025,/monza-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/monza-challenger/2025/atp-men/,200,31,2025-04-07,2025-04-13
+ATP Challenger,ATP,2025,Sarasota chall.,07.04.2025,/sarasota-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/sarasota-challenger/2025/atp-men/,200,31,2025-04-07,2025-04-13
+ATP Challenger,ATP,2025,Menorca challenger,01.04.2025,/menorca-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/menorca-challenger/2025/atp-men/,200,31,2025-04-01,2025-04-06
+ATP Challenger,ATP,2025,Barletta chall.,01.04.2025,/barletta-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/barletta-challenger/2025/atp-men/,200,31,2025-04-01,2025-04-06
+ATP Challenger,ATP,2025,Campinas chall.,31.03.2025,/campinas-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/campinas-challenger/2025/atp-men/,200,31,2025-03-31,2025-04-06
+ATP Challenger,ATP,2025,Morelos challenger,31.03.2025,/morelos-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/morelos-challenger/2025/atp-men/,200,31,2025-03-31,2025-04-06
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series,31.03.2025,/utr-pro-tennis-series/2025/atp-men/,"10,000 $",118,https://www.tennisexplorer.com/utr-pro-tennis-series/2025/atp-men/,200,659,2025-03-31,2025-12-20
+ATP Challenger,ATP,2025,Girona challenger,25.03.2025,/girona-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/girona-challenger/2025/atp-men/,200,31,2025-03-25,2025-03-30
+ATP Challenger,ATP,2025,Morelia challenger,24.03.2025,/morelia-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/morelia-challenger/2025/atp-men/,200,31,2025-03-24,2025-03-31
+ATP Challenger,ATP,2025,Neapol challenger,24.03.2025,/neapol-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/neapol-challenger/2025/atp-men/,200,31,2025-03-24,2025-03-30
+ATP Challenger,ATP,2025,Concepcion chall.,24.03.2025,/concepcion-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/concepcion-challenger/2025/atp-men/,200,31,2025-03-24,2025-03-30
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series 9,24.03.2025,/utr-pro-tennis-series-9/2025/atp-men/,"10,000 $",245,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2025/atp-men/,200,811,2025-03-24,2026-01-04
+ATP Challenger,ATP,2025,Asuncion chall.,18.03.2025,/asuncion-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/asuncion-challenger/2025/atp-men/,200,31,2025-03-18,2025-03-23
+ATP Challenger,ATP,2025,Murcia challenger,18.03.2025,/murcia-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/murcia-challenger/2025/atp-men/,200,31,2025-03-18,2025-03-23
+ATP Challenger,ATP,2025,Merida challenger,17.03.2025,/merida-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/merida-challenger/2025/atp-men/,200,31,2025-03-17,2025-03-24
+ATP Challenger,ATP,2025,Zadar challenger,17.03.2025,/zadar-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/zadar-challenger/2025/atp-men/,200,31,2025-03-17,2025-03-23
+ATP Challenger,ATP,2025,Cap Cana chall.,11.03.2025,/cap-cana-challenger/2025/atp-men/,"250,000 $",28,https://www.tennisexplorer.com/cap-cana-challenger/2025/atp-men/,200,27,2025-03-11,2025-03-16
+ATP Challenger,ATP,2025,Phoenix challenger,11.03.2025,/phoenix-challenger/2025/atp-men/,"250,000 $",28,https://www.tennisexplorer.com/phoenix-challenger/2025/atp-men/,200,27,2025-03-11,2025-03-16
+ATP Challenger,ATP,2025,Santiago chall.,10.03.2025,/santiago-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/santiago-challenger/2025/atp-men/,200,31,2025-03-10,2025-03-16
+ATP Challenger,ATP,2025,Cherbourg chall.,10.03.2025,/cherbourg-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2025/atp-men/,200,31,2025-03-10,2025-03-16
+ATP Challenger,ATP,2025,Hersonissos 2 chall.,10.03.2025,/hersonissos-2-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hersonissos-2-challenger/2025/atp-men/,200,31,2025-03-10,2025-03-16
+ATP Challenger,ATP,2025,Kigali 2 chall.,03.03.2025,/kigali-2-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/kigali-2-challenger/2025/atp-men/,200,31,2025-03-03,2025-03-09
+ATP Challenger,ATP,2025,Cordoba challenger,03.03.2025,/cordoba-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/cordoba-challenger/2025/atp-men/,200,31,2025-03-03,2025-03-09
+ATP Challenger,ATP,2025,Thionville chall.,03.03.2025,/thionville-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/thionville-challenger/2025/atp-men/,200,31,2025-03-03,2025-03-09
+ATP Challenger,ATP,2025,Hersonissos chall.,03.03.2025,/hersonissos-challenger/2025/atp-men/,"54,000 €",32,https://www.tennisexplorer.com/hersonissos-challenger/2025/atp-men/,200,31,2025-03-03,2025-03-09
+ATP Challenger,ATP,2025,Bangalore chall.,24.02.2025,/bangalore-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/bangalore-challenger/2025/atp-men/,200,31,2025-02-24,2025-03-02
+ATP Challenger,ATP,2025,San Diego chall.,24.02.2025,/san-diego-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/san-diego-challenger/2025/atp-men/,200,31,2025-02-24,2025-03-02
+ATP Challenger,ATP,2025,Kigali challenger,24.02.2025,/kigali-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/kigali-challenger/2025/atp-men/,200,31,2025-02-24,2025-03-01
+ATP Challenger,ATP,2025,Lugano challenger,24.02.2025,/lugano-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/lugano-challenger/2025/atp-men/,200,31,2025-02-24,2025-03-02
+ATP Challenger,ATP,2025,Pau challenger,17.02.2025,/pau-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/pau-challenger/2025/atp-men/,200,31,2025-02-17,2025-02-23
+ATP Challenger,ATP,2025,Pune challenger,17.02.2025,/pune-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/pune-challenger/2025/atp-men/,200,31,2025-02-17,2025-02-23
+ATP Challenger,ATP,2025,Glasgow challenger,17.02.2025,/glasgow-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/glasgow-challenger/2025/atp-men/,200,31,2025-02-17,2025-02-23
+Exhibition/other team,ATP,2025,Ultimate Tennis Showdown,15.02.2025,/ultimate-tennis-showdown/2025/atp-men/,"10,000 $",19,https://www.tennisexplorer.com/ultimate-tennis-showdown/2025/atp-men/,200,40,2025-02-15,2025-12-07
+ATP Challenger,ATP,2025,Manama challenger,10.02.2025,/manama-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/manama-challenger/2025/atp-men/,200,31,2025-02-10,2025-02-15
+ATP Challenger,ATP,2025,New Delhi chall.,10.02.2025,/new-delhi-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/new-delhi-challenger/2025/atp-men/,200,31,2025-02-10,2025-02-16
+ATP Challenger,ATP,2025,Tenerife 2 chall.,10.02.2025,/tenerife-2-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/tenerife-2-challenger/2025/atp-men/,200,31,2025-02-10,2025-02-16
+ATP Challenger,ATP,2025,Lille challenger,03.02.2025,/lille-challenger/2025/atp-men/,"200,000 €",32,https://www.tennisexplorer.com/lille-challenger/2025/atp-men/,200,31,2025-02-03,2025-02-09
+ATP Challenger,ATP,2025,Rosario challenger,03.02.2025,/rosario-challenger/2025/atp-men/,"200,000 $",32,https://www.tennisexplorer.com/rosario-challenger/2025/atp-men/,200,31,2025-02-03,2025-02-09
+ATP Challenger,ATP,2025,Chennai challenger,03.02.2025,/chennai-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/chennai-challenger/2025/atp-men/,200,31,2025-02-03,2025-02-09
+ATP Challenger,ATP,2025,Brisbane 3 chall.,03.02.2025,/brisbane-3-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/brisbane-3-challenger/2025/atp-men/,200,31,2025-02-03,2025-02-09
+ATP Challenger,ATP,2025,Tenerife chall.,03.02.2025,/tenerife-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/tenerife-challenger/2025/atp-men/,200,31,2025-02-03,2025-02-09
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series 6,03.02.2025,/utr-pro-tennis-series-6/2025/atp-men/,"10,000 $",42,https://www.tennisexplorer.com/utr-pro-tennis-series-6/2025/atp-men/,200,213,2025-02-03,2025-03-23
+Davis Cup,ATP,2025,Davis Cup,30.01.2025,/davis-cup/2025/atp-men/,-,405,https://www.tennisexplorer.com/davis-cup/2025/atp-men/,200,443,2025-01-30,2025-11-23
+ATP Challenger,ATP,2025,Piracicaba chall.,27.01.2025,/piracicaba-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/piracicaba-challenger/2025/atp-men/,200,31,2025-01-28,2025-02-02
+ATP Challenger,ATP,2025,Koblenz challenger,27.01.2025,/koblenz-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/koblenz-challenger/2025/atp-men/,200,31,2025-01-27,2025-02-02
+ATP Challenger,ATP,2025,Brisbane chall.,27.01.2025,/brisbane-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/brisbane-challenger/2025/atp-men/,200,31,2025-01-27,2025-02-02
+ATP Challenger,ATP,2025,Cleveland chall.,27.01.2025,/cleveland-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/cleveland-challenger/2025/atp-men/,200,31,2025-01-27,2025-02-02
+ATP Challenger,ATP,2025,Quimper challenger,21.01.2025,/quimper-challenger/2025/atp-men/,"181,250 €",32,https://www.tennisexplorer.com/quimper-challenger/2025/atp-men/,200,31,2025-01-21,2025-01-26
+ATP Challenger,ATP,2025,Oeiras 7 chall.,21.01.2025,/oeiras-7-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/oeiras-7-challenger/2025/atp-men/,200,31,2025-01-21,2025-01-26
+ATP Challenger,ATP,2025,Punta del Este 2 chall.,20.01.2025,/punta-del-este-2-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/punta-del-este-2-challenger/2025/atp-men/,200,31,2025-01-20,2025-01-26
+ATP Challenger,ATP,2025,Oeiras 6 chall.,13.01.2025,/oeiras-6-challenger/2025/atp-men/,"145,250 €",32,https://www.tennisexplorer.com/oeiras-6-challenger/2025/atp-men/,200,31,2025-01-13,2025-01-19
+ATP Challenger,ATP,2025,Nonthaburi 3 chall.,13.01.2025,/nonthaburi-3-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/nonthaburi-3-challenger/2025/atp-men/,200,31,2025-01-13,2025-01-19
+ATP Challenger,ATP,2025,Buenos Aires 3 chall.,13.01.2025,/buenos-aires-3-challenger/2025/atp-men/,"60,000 $",32,https://www.tennisexplorer.com/buenos-aires-3-challenger/2025/atp-men/,200,31,2025-01-13,2025-01-20
+ATP Challenger,ATP,2025,Nonthaburi 2 chall.,06.01.2025,/nonthaburi-2-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/nonthaburi-2-challenger/2025/atp-men/,200,31,2025-01-06,2025-01-11
+ATP Challenger,ATP,2025,Nottingham 5 chall.,06.01.2025,/nottingham-5-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/nottingham-5-challenger/2025/atp-men/,200,31,2025-01-06,2025-01-11
+ATP Challenger,ATP,2025,Oeiras 5 chall.,06.01.2025,/oeiras-5-challenger/2025/atp-men/,"91,250 €",32,https://www.tennisexplorer.com/oeiras-5-challenger/2025/atp-men/,200,31,2025-01-06,2025-01-11
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series 3,06.01.2025,/utr-pro-tennis-series-3/2025/atp-men/,"10,000 $",1055,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2025/atp-men/,503,0,,
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series 5,06.01.2025,/utr-pro-tennis-series-5/2025/atp-men/,"10,000 $",734,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2025/atp-men/,503,0,,
+Exhibition/other team,ATP,2025,UTR Pro Tennis Series 8,06.01.2025,/utr-pro-tennis-series-8/2025/atp-men/,"10,000 $",106,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2025/atp-men/,200,523,2025-01-06,2025-08-24
+ATP Challenger,ATP,2025,Noumea challenger,30.12.2024,/noumea-challenger/2025/atp-men/,"160,000 $",32,https://www.tennisexplorer.com/noumea-challenger/2025/atp-men/,200,31,2024-12-30,2025-01-04
+ATP Challenger,ATP,2025,Canberra 2 chall.,30.12.2024,/canberra-2-challenger/2025/atp-men/,"130,000 $",32,https://www.tennisexplorer.com/canberra-2-challenger/2025/atp-men/,200,31,2024-12-30,2025-01-04
+ATP Challenger,ATP,2025,Nonthaburi chall.,30.12.2024,/nonthaburi-challenger/2025/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/nonthaburi-challenger/2025/atp-men/,200,31,2024-12-30,2025-01-04
+United Cup,ATP,2025,United Cup,27.12.2024,/united-cup/2025/atp-men/,"15,000,000 $",19,https://www.tennisexplorer.com/united-cup/2025/atp-men/,200,25,2024-12-27,2025-01-05
+ITF,WTA,2025,Nairobi 3 ITF,29.12.2025,/nairobi-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nairobi-3-itf/2025/wta-women/,200,31,2025-12-30,2026-01-04
+ITF,WTA,2025,Ahmedabad ITF,29.12.2025,/ahmedabad-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ahmedabad-itf/2025/wta-women/,200,31,2025-12-30,2026-01-04
+ITF,WTA,2025,Monastir 14 ITF,29.12.2025,/monastir-14-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-14-itf/2025/wta-women/,200,31,2025-12-30,2026-01-04
+Exhibition/other team,WTA,2025,Macau - exhibition,28.12.2025,/macau-exhibition/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/macau-exhibition/2025/wta-women/,200,1,2025-12-28,2025-12-28
+Exhibition/other team,WTA,2025,Shenzhen - exhibition,26.12.2025,/shenzhen-exhibition/2025/wta-women/,"100,000 $",4,https://www.tennisexplorer.com/shenzhen-exhibition/2025/wta-women/,200,4,2025-12-26,2025-12-28
+ITF,WTA,2025,Antalya 39 ITF,25.12.2025,/antalya-39-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-39-itf/2025/wta-women/,200,31,2025-12-25,2025-12-28
+ITF,WTA,2025,Solapur ITF,22.12.2025,/solapur-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/solapur-itf/2025/wta-women/,200,31,2025-12-23,2025-12-28
+ITF,WTA,2025,Monastir 13 ITF,22.12.2025,/monastir-13-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-13-itf/2025/wta-women/,200,31,2025-12-23,2025-12-28
+Exhibition/other team,WTA,2025,World Tennis League,17.12.2025,/world-tennis-league/2025/wta-women/,"100,000 $",6,https://www.tennisexplorer.com/world-tennis-league/2025/wta-women/,200,7,2025-12-17,2025-12-20
+ITF,WTA,2025,New Delhi 11 ITF,16.12.2025,/new-delhi-11-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/new-delhi-11-itf/2025/wta-women/,200,31,2025-12-16,2025-12-21
+ITF,WTA,2025,Antalya 38 ITF,16.12.2025,/antalya-38-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-38-itf/2025/wta-women/,200,31,2025-12-16,2025-12-21
+ITF,WTA,2025,Lima 14 ITF,16.12.2025,/lima-14-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-14-itf/2025/wta-women/,200,31,2025-12-16,2025-12-21
+ITF,WTA,2025,Tauranga ITF,15.12.2025,/tauranga-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tauranga-itf/2025/wta-women/,200,31,2025-12-15,2025-12-20
+ITF,WTA,2025,Monastir 12 ITF,15.12.2025,/monastir-12-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-12-itf/2025/wta-women/,200,31,2025-12-16,2025-12-21
+Other (not in round one),WTA,2025,Czech league,14.12.2025,/czech-league/2025/wta-women/,"100,000 $",25,https://www.tennisexplorer.com/czech-league/2025/wta-women/,200,22,2025-12-14,2025-12-19
+ITF,WTA,2025,Sharm El Sheikh 25 ITF,10.12.2025,/sharm-el-sheikh-25-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-25-itf/2025/wta-women/,200,31,2025-12-10,2025-12-14
+Exhibition/other team,WTA,2025,Miami Invitational,09.12.2025,/miami-invitational/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/miami-invitational/2025/wta-women/,200,1,2025-12-09,2025-12-09
+Other (not in round one),WTA,2025,The Garden Cup,09.12.2025,/the-garden-cup/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/the-garden-cup/2025/wta-women/,200,1,2025-12-09,2025-12-09
+ITF,WTA,2025,Antalya 37 ITF,09.12.2025,/antalya-37-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-37-itf/2025/wta-women/,200,31,2025-12-09,2025-12-14
+ITF,WTA,2025,Lima 13 ITF,09.12.2025,/lima-13-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-13-itf/2025/wta-women/,200,31,2025-12-09,2025-12-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Limoges,08.12.2025,/limoges/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/limoges/2025/wta-women/,200,31,2025-12-08,2025-12-14
+ITF,WTA,2025,Hamilton (NZ) ITF,08.12.2025,/hamilton-nz-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hamilton-nz-itf/2025/wta-women/,200,31,2025-12-08,2025-12-13
+ITF,WTA,2025,Monastir 11 ITF,08.12.2025,/monastir-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-11-itf/2025/wta-women/,200,31,2025-12-09,2025-12-14
+Other (not in round one),WTA,2025,A Racquet at The Rock,07.12.2025,/a-racquet-at-the-rock/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/a-racquet-at-the-rock/2025/wta-women/,200,1,2025-12-07,2025-12-07
+Exhibition/other team,WTA,2025,Atlanta - exhibition,07.12.2025,/atlanta-exhibition/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/atlanta-exhibition/2025/wta-women/,200,1,2025-12-07,2025-12-07
+Exhibition/other team,WTA,2025,Charlotte Invitational,05.12.2025,/charlotte-invitational/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/charlotte-invitational/2025/wta-women/,200,1,2025-12-05,2025-12-05
+ITF,WTA,2025,Melilla ITF,02.12.2025,/melilla-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2025/wta-women/,200,31,2025-12-02,2025-12-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Quito WTA,01.12.2025,/quito-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/quito-wta/2025/wta-women/,200,31,2025-12-01,2025-12-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Angers,01.12.2025,/angers/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/angers/2025/wta-women/,200,31,2025-12-01,2025-12-07
+ITF,WTA,2025,Dubai ITF,01.12.2025,/dubai-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/dubai-itf/2025/wta-women/,200,31,2025-12-01,2025-12-07
+ITF,WTA,2025,Selva Gardena ITF,01.12.2025,/selva-gardena-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2025/wta-women/,200,31,2025-12-01,2025-12-06
+ITF,WTA,2025,Daytona Beach ITF,01.12.2025,/daytona-beach-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/daytona-beach-itf/2025/wta-women/,200,31,2025-12-02,2025-12-07
+ITF,WTA,2025,Monastir 10 ITF,01.12.2025,/monastir-10-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-10-itf/2025/wta-women/,200,31,2025-12-02,2025-12-07
+ITF,WTA,2025,Sharm El Sheikh 24 ITF,01.12.2025,/sharm-el-sheikh-24-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-24-itf/2025/wta-women/,200,31,2025-12-03,2025-12-07
+ITF,WTA,2025,Antalya 36 ITF,01.12.2025,/antalya-36-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2025/wta-women/,200,31,2025-12-02,2025-12-07
+ITF,WTA,2025,Lima 11 ITF,01.12.2025,/lima-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lima-11-itf/2025/wta-women/,200,31,2025-12-02,2025-12-07
+ITF,WTA,2025,Stellenbosch ITF,01.12.2025,/stellenbosch-itf/2025/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/stellenbosch-itf/2025/wta-women/,200,0,,
+ITF,WTA,2025,Trnava 8 ITF,25.11.2025,/trnava-8-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-8-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Heraklion 12 ITF,25.11.2025,/heraklion-12-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-12-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Buenos Aires WTA,24.11.2025,/buenos-aires-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2025/wta-women/,200,31,2025-11-24,2025-11-30
+ITF,WTA,2025,Fujairah ITF,24.11.2025,/fujairah-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/fujairah-itf/2025/wta-women/,200,31,2025-11-24,2025-11-29
+ITF,WTA,2025,Playford ITF,24.11.2025,/playford-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/playford-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Ortisei ITF,24.11.2025,/ortisei-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2025/wta-women/,200,31,2025-11-24,2025-11-29
+ITF,WTA,2025,Yokohama ITF,24.11.2025,/yokohama-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yokohama-itf/2025/wta-women/,200,31,2025-11-26,2025-11-30
+ITF,WTA,2025,Antalya 35 ITF,24.11.2025,/antalya-35-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Monastir 9 ITF,24.11.2025,/monastir-9-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-9-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Lousada 2 ITF,24.11.2025,/lousada-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Ribeirao Preto ITF,24.11.2025,/ribeirao-preto-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ribeirao-preto-itf/2025/wta-women/,200,31,2025-11-26,2025-11-30
+ITF,WTA,2025,Sharm El Sheikh 23 ITF,24.11.2025,/sharm-el-sheikh-23-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-23-itf/2025/wta-women/,200,31,2025-11-26,2025-11-30
+ITF,WTA,2025,Torello ITF,24.11.2025,/torello-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/torello-itf/2025/wta-women/,200,31,2025-11-25,2025-11-30
+ITF,WTA,2025,Sharm El Sheikh 22 ITF,19.11.2025,/sharm-el-sheikh-22-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-22-itf/2025/wta-women/,200,31,2025-11-19,2025-11-23
+ITF,WTA,2025,Sydney 3 ITF,18.11.2025,/sydney-3-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sydney-3-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Monastir 8 ITF,18.11.2025,/monastir-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-8-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Colina WTA,17.11.2025,/colina-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/colina-wta/2025/wta-women/,200,31,2025-11-17,2025-11-23
+ITF,WTA,2025,Takasaki ITF,17.11.2025,/takasaki-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/takasaki-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Petange 2 ITF,17.11.2025,/petange-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Chihuahua 3 ITF,17.11.2025,/chihuahua-3-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-3-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Trnava 5 ITF,17.11.2025,/trnava-5-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/trnava-5-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Antalya 50 ITF,17.11.2025,/antalya-50-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Boca Raton 5 ITF,17.11.2025,/boca-raton-5-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-5-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Heraklion 11 ITF,17.11.2025,/heraklion-11-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-11-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Alcala de Henares ITF,17.11.2025,/alcala-de-henares-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alcala-de-henares-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Hua Hin 7 ITF,17.11.2025,/hua-hin-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hua-hin-7-itf/2025/wta-women/,200,31,2025-11-17,2025-11-23
+ITF,WTA,2025,Lousada ITF,17.11.2025,/lousada-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+ITF,WTA,2025,Mogi Das Cruzes ITF,17.11.2025,/mogi-das-cruzes-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogi-das-cruzes-itf/2025/wta-women/,200,31,2025-11-19,2025-11-23
+ITF,WTA,2025,Phan Thiet 2 ITF,17.11.2025,/phan-thiet-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/phan-thiet-2-itf/2025/wta-women/,200,31,2025-11-18,2025-11-23
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,France - Championship,16.11.2025,/france-championship/2025/wta-women/,"100,000 $",116,https://www.tennisexplorer.com/france-championship/2025/wta-women/,200,167,2025-11-16,2025-12-07
+ITF,WTA,2025,Phan Thiet ITF,11.11.2025,/phan-thiet-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/phan-thiet-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Austin ITF,10.11.2025,/austin-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/austin-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Brisbane 5 ITF,10.11.2025,/brisbane-5-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/brisbane-5-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Chihuahua ITF,10.11.2025,/chihuahua-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Funchal ITF,10.11.2025,/funchal-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/funchal-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Heraklion 10 ITF,10.11.2025,/heraklion-10-itf/2025/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-10-itf/2025/wta-women/,200,47,2025-11-10,2025-11-16
+ITF,WTA,2025,Orlando 7 ITF,10.11.2025,/orlando-7-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/orlando-7-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Antalya 33 ITF,10.11.2025,/antalya-33-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Clemson ITF,10.11.2025,/clemson-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/clemson-itf/2025/wta-women/,200,31,2025-11-12,2025-11-16
+ITF,WTA,2025,Criciuma ITF,10.11.2025,/criciuma-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/criciuma-itf/2025/wta-women/,200,31,2025-11-10,2025-11-16
+ITF,WTA,2025,Hua Hin 6 ITF,10.11.2025,/hua-hin-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hua-hin-6-itf/2025/wta-women/,200,31,2025-11-10,2025-11-16
+ITF,WTA,2025,Monastir 7 ITF,10.11.2025,/monastir-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-7-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Nules ITF,10.11.2025,/nules-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nules-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Sharm El Sheikh 21 ITF,10.11.2025,/sharm-el-sheikh-21-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-21-itf/2025/wta-women/,200,31,2025-11-12,2025-11-16
+ITF,WTA,2025,Solarino 7 ITF,10.11.2025,/solarino-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-7-itf/2025/wta-women/,200,31,2025-11-11,2025-11-16
+ITF,WTA,2025,Sharm El Sheikh 20 ITF,05.11.2025,/sharm-el-sheikh-20-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-20-itf/2025/wta-women/,200,31,2025-11-05,2025-11-09
+ITF,WTA,2025,Orlando 3 ITF,04.11.2025,/orlando-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/orlando-3-itf/2025/wta-women/,200,31,2025-11-04,2025-11-10
+ITF,WTA,2025,Solarino 4 ITF,04.11.2025,/solarino-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-4-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Austin 3 WTA,03.11.2025,/austin-3-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/austin-3-wta/2025/wta-women/,200,31,2025-11-03,2025-11-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Tucuman,03.11.2025,/tucuman/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/tucuman/2025/wta-women/,200,31,2025-11-03,2025-11-09
+ITF,WTA,2025,Faro ITF,03.11.2025,/faro-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/faro-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Hamamatsu ITF,03.11.2025,/hamamatsu-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/hamamatsu-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Liberec ITF,03.11.2025,/liberec-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/liberec-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Antalya 32 ITF,03.11.2025,/antalya-32-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Castellon 2 ITF,03.11.2025,/castellon-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/castellon-2-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Heraklion 9 ITF,03.11.2025,/heraklion-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-9-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Lincoln ITF,03.11.2025,/lincoln-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lincoln-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Monastir 6 ITF,03.11.2025,/monastir-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-6-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Neuquén 2 ITF,03.11.2025,/neuquen-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/neuquen-2-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Szabolcsveresmart ITF,03.11.2025,/szabolcsveresmart-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/szabolcsveresmart-itf/2025/wta-women/,200,31,2025-11-04,2025-11-09
+ITF,WTA,2025,Irapuato ITF,28.10.2025,/irapuato-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/irapuato-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Cali,27.10.2025,/cali/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/cali/2025/wta-women/,200,31,2025-10-27,2025-11-01
+ITF,WTA,2025,Glasgow 2 ITF,27.10.2025,/glasgow-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/glasgow-2-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Toronto ITF,27.10.2025,/toronto-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/toronto-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Brisbane 4 ITF,27.10.2025,/brisbane-4-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/brisbane-4-itf/2025/wta-women/,200,31,2025-10-29,2025-11-02
+ITF,WTA,2025,Istanbul ITF,27.10.2025,/istanbul-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Loule ITF,27.10.2025,/loule-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/loule-itf/2025/wta-women/,200,31,2025-10-29,2025-11-02
+ITF,WTA,2025,Makinohara ITF,27.10.2025,/makinohara-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/makinohara-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Neuquén ITF,27.10.2025,/neuquen-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/neuquen-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Villeneuve d'Ascq ITF,27.10.2025,/villeneuve-d-ascq-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/villeneuve-d-ascq-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Bol 15 ITF,27.10.2025,/bol-15-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-15-itf/2025/wta-women/,200,31,2025-10-28,2025-11-01
+ITF,WTA,2025,Malta ITF,27.10.2025,/malta-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/malta-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Monastir 5 ITF,27.10.2025,/monastir-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-5-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Sharm El Sheikh 19 ITF,27.10.2025,/sharm-el-sheikh-19-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-19-itf/2025/wta-women/,200,31,2025-10-29,2025-11-02
+ITF,WTA,2025,Solarino 3 ITF,27.10.2025,/solarino-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-3-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Sumter 2 ITF,27.10.2025,/sumter-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sumter-2-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Taby ITF,27.10.2025,/taby-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/taby-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Tashkent 4 ITF,27.10.2025,/tashkent-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tashkent-4-itf/2025/wta-women/,200,31,2025-10-28,2025-11-02
+ITF,WTA,2025,Santa Margherita Di Pula 16 ITF,22.10.2025,/santa-margherita-di-pula-16-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-16-itf/2025/wta-women/,200,31,2025-10-22,2025-10-26
+ITF,WTA,2025,Tyler ITF,21.10.2025,/tyler-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tyler-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Wrexham ITF,21.10.2025,/wrexham-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wrexham-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Brisbane ITF,21.10.2025,/brisbane-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/brisbane-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Monastir 4 ITF,21.10.2025,/monastir-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-4-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Florianopolis WTA,20.10.2025,/florianopolis-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/florianopolis-wta/2025/wta-women/,200,31,2025-10-20,2025-10-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Queretaro,20.10.2025,/queretaro/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/queretaro/2025/wta-women/,200,31,2025-10-20,2025-10-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Rovereto,20.10.2025,/rovereto/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/rovereto/2025/wta-women/,200,31,2025-10-20,2025-10-26
+ITF,WTA,2025,Hamburg 2 ITF,20.10.2025,/hamburg-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hamburg-2-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Poitiers ITF,20.10.2025,/poitiers-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Saguenay ITF,20.10.2025,/saguenay-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saguenay-itf/2025/wta-women/,200,31,2025-10-20,2025-10-26
+ITF,WTA,2025,Ibague ITF,20.10.2025,/ibague-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ibague-itf/2025/wta-women/,200,31,2025-10-21,2025-10-25
+ITF,WTA,2025,Lagos (Port.) ITF,20.10.2025,/lagos-port-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/lagos-port-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Norman ITF,20.10.2025,/norman-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/norman-itf/2025/wta-women/,200,31,2025-10-22,2025-10-26
+ITF,WTA,2025,Qian Daohu ITF,20.10.2025,/qian-daohu-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/qian-daohu-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Bol 12 ITF,20.10.2025,/bol-12-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bol-12-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Hilton Head Island ITF,20.10.2025,/hilton-head-island-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Sharm El Sheikh 18 ITF,20.10.2025,/sharm-el-sheikh-18-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-18-itf/2025/wta-women/,200,31,2025-10-22,2025-10-26
+ITF,WTA,2025,Tashkent 3 ITF,20.10.2025,/tashkent-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tashkent-3-itf/2025/wta-women/,200,31,2025-10-21,2025-10-26
+ITF,WTA,2025,Villena ITF,20.10.2025,/villena-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2025/wta-women/,200,31,2025-10-20,2025-10-25
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Jinan,13.10.2025,/jinan/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/jinan/2025/wta-women/,200,31,2025-10-13,2025-10-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Rio de Janeiro WTA,13.10.2025,/rio-de-janeiro-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/rio-de-janeiro-wta/2025/wta-women/,200,31,2025-10-13,2025-10-19
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Tampico WTA,13.10.2025,/tampico-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/tampico-wta/2025/wta-women/,200,31,2025-10-13,2025-10-19
+ITF,WTA,2025,Les Franqueses ITF,13.10.2025,/les-franqueses-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/les-franqueses-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Macon 2 ITF,13.10.2025,/macon-2-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/macon-2-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Quinta do Lago ITF,13.10.2025,/quinta-do-lago-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/quinta-do-lago-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Cherbourg-en-Cotentin ITF,13.10.2025,/cherbourg-en-cotentin-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Bakersfield ITF,13.10.2025,/bakersfield-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bakersfield-itf/2025/wta-women/,200,31,2025-10-15,2025-10-19
+ITF,WTA,2025,Edgbaston ITF,13.10.2025,/edgbaston-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/edgbaston-itf/2025/wta-women/,200,31,2025-10-14,2025-10-18
+ITF,WTA,2025,Huzhou ITF,13.10.2025,/huzhou-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/huzhou-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Quebec City ITF,13.10.2025,/quebec-city-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/quebec-city-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Santa Margherita Di Pula 15 ITF,13.10.2025,/santa-margherita-di-pula-15-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-15-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Heraklion 8 ITF,13.10.2025,/heraklion-8-itf/2025/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Essen ITF,13.10.2025,/essen-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/essen-itf/2025/wta-women/,200,31,2025-10-13,2025-10-18
+ITF,WTA,2025,Monastir 3 ITF,13.10.2025,/monastir-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-3-itf/2025/wta-women/,200,31,2025-10-14,2025-10-19
+ITF,WTA,2025,Sharm El Sheikh 17 ITF,13.10.2025,/sharm-el-sheikh-17-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2025/wta-women/,200,31,2025-10-15,2025-10-19
+ITF,WTA,2025,Redding ITF,07.10.2025,/redding-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/redding-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Edmond ITF,06.10.2025,/edmond-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/edmond-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Heraklion 20 ITF,06.10.2025,/heraklion-20-itf/2025/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/heraklion-20-itf/2025/wta-women/,200,47,2025-10-06,2025-10-12
+ITF,WTA,2025,Darwin 2 ITF,06.10.2025,/darwin-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/darwin-2-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Kunshan ITF,06.10.2025,/kunshan-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kunshan-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Santa Margherita Di Pula 14 ITF,06.10.2025,/santa-margherita-di-pula-14-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-14-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Sevilla ITF,06.10.2025,/sevilla-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2025/wta-women/,200,31,2025-10-06,2025-10-11
+ITF,WTA,2025,Monastir 2 ITF,06.10.2025,/monastir-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-2-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Santa Tecla 2 ITF,06.10.2025,/santa-tecla-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santa-tecla-2-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Sao Joao da Boa Vista ITF,06.10.2025,/sao-joao-da-boa-vista-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-joao-da-boa-vista-itf/2025/wta-women/,200,31,2025-10-07,2025-10-12
+ITF,WTA,2025,Sharm El Sheikh 16 ITF,06.10.2025,/sharm-el-sheikh-16-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2025/wta-women/,200,31,2025-10-08,2025-10-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Mallorca WTA,05.10.2025,/mallorca-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/mallorca-wta/2025/wta-women/,200,31,2025-10-05,2025-10-12
+ITF,WTA,2025,Santa Margherita Di Pula 13 ITF,01.10.2025,/santa-margherita-di-pula-13-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-13-itf/2025/wta-women/,200,31,2025-10-01,2025-10-05
+ITF,WTA,2025,Sharm El Sheikh 15 ITF,01.10.2025,/sharm-el-sheikh-15-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2025/wta-women/,200,31,2025-10-01,2025-10-05
+ITF,WTA,2025,Baza ITF,30.09.2025,/baza-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/baza-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Darwin ITF,30.09.2025,/darwin-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/darwin-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Santa Tecla ITF,30.09.2025,/santa-tecla-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santa-tecla-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Rende,29.09.2025,/rende/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/rende/2025/wta-women/,200,31,2025-09-29,2025-10-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Samsun,29.09.2025,/samsun/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/samsun/2025/wta-women/,200,31,2025-09-29,2025-10-05
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Suzhou,29.09.2025,/suzhou/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/suzhou/2025/wta-women/,200,31,2025-09-29,2025-10-05
+ITF,WTA,2025,Bratislava 6 ITF,29.09.2025,/bratislava-6-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bratislava-6-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Bucharest 7 ITF,29.09.2025,/bucharest-7-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bucharest-7-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Rancho Santa Fe 2 ITF,29.09.2025,/rancho-santa-fe-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-2-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Monastir 55 ITF,29.09.2025,/monastir-55-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-55-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Reims ITF,29.09.2025,/reims-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/reims-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,San Rafael ITF,29.09.2025,/san-rafael-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/san-rafael-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Sao Paulo 6 ITF,29.09.2025,/sao-paulo-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sao-paulo-6-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Kayseri 11 ITF,29.09.2025,/kayseri-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-11-itf/2025/wta-women/,200,31,2025-10-01,2025-10-05
+ITF,WTA,2025,Sibenik ITF,29.09.2025,/sibenik-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sibenik-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+ITF,WTA,2025,Varna ITF,29.09.2025,/varna-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varna-itf/2025/wta-women/,200,31,2025-09-30,2025-10-05
+Other (not in round one),WTA,2025,Jingshan,22.09.2025,/jingshan/2025/wta-women/,"160,000 $",32,https://www.tennisexplorer.com/jingshan/2025/wta-women/,200,31,2025-09-22,2025-09-28
+ITF,WTA,2025,Incheon ITF,22.09.2025,/incheon-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/incheon-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Lisbon ITF,22.09.2025,/lisbon-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/lisbon-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Templeton ITF,22.09.2025,/templeton-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/templeton-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Pazardzhik 2 ITF,22.09.2025,/pazardzhik-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pazardzhik-2-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Berkeley ITF,22.09.2025,/berkeley-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2025/wta-women/,200,31,2025-09-23,2025-09-29
+ITF,WTA,2025,Monastir 54 ITF,22.09.2025,/monastir-54-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-54-itf/2025/wta-women/,200,31,2025-09-24,2025-09-28
+ITF,WTA,2025,Reus ITF,22.09.2025,/reus-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/reus-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Santa Margherita Di Pula 12 ITF,22.09.2025,/santa-margherita-di-pula-12-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-12-itf/2025/wta-women/,200,31,2025-09-24,2025-09-28
+ITF,WTA,2025,Campulung ITF,22.09.2025,/campulung-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/campulung-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Cap d'Agde ITF,22.09.2025,/cap-d-agde-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cap-d-agde-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Gurugram 3 ITF,22.09.2025,/gurugram-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-3-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Kayseri 10 ITF,22.09.2025,/kayseri-10-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-10-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Lujan 2 ITF,22.09.2025,/lujan-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lujan-2-itf/2025/wta-women/,200,31,2025-09-23,2025-09-28
+ITF,WTA,2025,Sharm El Sheikh 14 ITF,22.09.2025,/sharm-el-sheikh-14-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2025/wta-women/,200,31,2025-09-24,2025-09-28
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Caldas da Rainha,15.09.2025,/caldas-da-rainha/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/caldas-da-rainha/2025/wta-women/,200,31,2025-09-15,2025-09-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Tolentino,15.09.2025,/tolentino/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/tolentino/2025/wta-women/,200,31,2025-09-15,2025-09-21
+ITF,WTA,2025,Kursumlijska Banja 20 ITF,15.09.2025,/kursumlijska-banja-20-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-20-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Pazardzhik ITF,15.09.2025,/pazardzhik-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pazardzhik-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Monastir 53 ITF,15.09.2025,/monastir-53-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-53-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Santa Margherita Di Pula 11 ITF,15.09.2025,/santa-margherita-di-pula-11-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-11-itf/2025/wta-women/,200,31,2025-09-17,2025-09-21
+ITF,WTA,2025,Shenyang ITF,15.09.2025,/shenyang-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/shenyang-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Wagga Wagga 2 ITF,15.09.2025,/wagga-wagga-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wagga-wagga-2-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Ceuta ITF,15.09.2025,/ceuta-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ceuta-itf/2025/wta-women/,200,31,2025-09-15,2025-09-20
+ITF,WTA,2025,Gurugram 2 ITF,15.09.2025,/gurugram-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gurugram-2-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Heraklion 7 ITF,15.09.2025,/heraklion-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-7-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Hurghada 3 ITF,15.09.2025,/hurghada-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-3-itf/2025/wta-women/,200,31,2025-09-17,2025-09-21
+ITF,WTA,2025,Kayseri 9 ITF,15.09.2025,/kayseri-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-9-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Lujan ITF,15.09.2025,/lujan-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lujan-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+ITF,WTA,2025,Nogent-sur-Marne ITF,15.09.2025,/nogent-sur-marne-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nogent-sur-marne-itf/2025/wta-women/,200,31,2025-09-16,2025-09-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,San Sebastian WTA,09.09.2025,/san-sebastian-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/san-sebastian-wta/2025/wta-women/,200,31,2025-09-09,2025-09-13
+ITF,WTA,2025,Wagga Wagga ITF,09.09.2025,/wagga-wagga-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wagga-wagga-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Dijon 2 ITF,09.09.2025,/dijon-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2025/wta-women/,200,31,2025-09-09,2025-09-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Huzhou,08.09.2025,/huzhou/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/huzhou/2025/wta-women/,200,31,2025-09-08,2025-09-14
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Ljubljana WTA,08.09.2025,/ljubljana-wta/2025/wta-women/,"115,000 €",32,https://www.tennisexplorer.com/ljubljana-wta/2025/wta-women/,200,31,2025-09-08,2025-09-14
+ITF,WTA,2025,Bucharest 9 ITF,08.09.2025,/bucharest-9-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bucharest-9-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Le Neubourg ITF,08.09.2025,/le-neubourg-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Evora ITF,08.09.2025,/evora-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/evora-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Guiyang ITF,08.09.2025,/guiyang-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guiyang-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Uvero Alto 2 ITF,08.09.2025,/uvero-alto-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/uvero-alto-2-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Heraklion 6 ITF,08.09.2025,/heraklion-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-6-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Hurghada 2 ITF,08.09.2025,/hurghada-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-2-itf/2025/wta-women/,200,31,2025-09-10,2025-09-14
+ITF,WTA,2025,Kayseri 8 ITF,08.09.2025,/kayseri-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-8-itf/2025/wta-women/,200,31,2025-09-10,2025-09-14
+ITF,WTA,2025,Kursumlijska Banja 19 ITF,08.09.2025,/kursumlijska-banja-19-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-19-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Madrid ITF,08.09.2025,/madrid-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Monastir 52 ITF,08.09.2025,/monastir-52-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Radom ITF,08.09.2025,/radom-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/radom-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Sao Luis do Maranhao ITF,08.09.2025,/sao-luis-do-maranhao-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sao-luis-do-maranhao-itf/2025/wta-women/,200,31,2025-09-08,2025-09-14
+ITF,WTA,2025,Viserba ITF,08.09.2025,/viserba-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/viserba-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Yeongwol 2 ITF,08.09.2025,/yeongwol-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-2-itf/2025/wta-women/,200,31,2025-09-09,2025-09-14
+ITF,WTA,2025,Saint Palais sur Mer ITF,03.09.2025,/saint-palais-sur-mer-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2025/wta-women/,200,31,2025-09-03,2025-09-07
+ITF,WTA,2025,Yeongwol ITF,02.09.2025,/yeongwol-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/yeongwol-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Changsha WTA,01.09.2025,/changsha-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/changsha-wta/2025/wta-women/,200,31,2025-09-01,2025-09-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Guadalajara WTA,01.09.2025,/guadalajara-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/guadalajara-wta/2025/wta-women/,200,31,2025-09-01,2025-09-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Montreux WTA,01.09.2025,/montreux-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montreux-wta/2025/wta-women/,200,31,2025-09-01,2025-09-07
+ITF,WTA,2025,Vídeň ITF,01.09.2025,/viden-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/viden-itf/2025/wta-women/,200,31,2025-09-03,2025-09-07
+ITF,WTA,2025,Leiria ITF,01.09.2025,/leiria-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/leiria-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Slobozia ITF,01.09.2025,/slobozia-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/slobozia-itf/2025/wta-women/,200,31,2025-09-01,2025-09-06
+ITF,WTA,2025,Cuiabá ITF,01.09.2025,/cuiaba-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/cuiaba-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Nakhon Pathom 6 ITF,01.09.2025,/nakhon-pathom-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-6-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Uvero Alto ITF,01.09.2025,/uvero-alto-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/uvero-alto-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Denia ITF,01.09.2025,/denia-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/denia-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Dinard ITF,01.09.2025,/dinard-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dinard-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Fiano Romano ITF,01.09.2025,/fiano-romano-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fiano-romano-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Haren ITF,01.09.2025,/haren-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/haren-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Heraklion 5 ITF,01.09.2025,/heraklion-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-5-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Hurghada ITF,01.09.2025,/hurghada-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hurghada-itf/2025/wta-women/,200,31,2025-09-03,2025-09-07
+ITF,WTA,2025,Kayseri 7 ITF,01.09.2025,/kayseri-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-7-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Kursumlijska Banja 18 ITF,01.09.2025,/kursumlijska-banja-18-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-18-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Luan 9 ITF,01.09.2025,/luan-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-9-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Monastir 51 ITF,01.09.2025,/monastir-51-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Telavi 8 ITF,01.09.2025,/telavi-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telavi-8-itf/2025/wta-women/,200,31,2025-09-02,2025-09-07
+ITF,WTA,2025,Verbier 2 ITF,26.08.2025,/verbier-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/verbier-2-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Bytom ITF,25.08.2025,/bytom-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bytom-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Oldenzaal ITF,25.08.2025,/oldenzaal-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Brasov 2 ITF,25.08.2025,/brasov-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/brasov-2-itf/2025/wta-women/,200,31,2025-08-27,2025-08-31
+ITF,WTA,2025,Heraklion 4 ITF,25.08.2025,/heraklion-4-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/heraklion-4-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Nakhon Pathom 5 ITF,25.08.2025,/nakhon-pathom-5-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-5-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Trieste ITF,25.08.2025,/trieste-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/trieste-itf/2025/wta-women/,200,31,2025-08-25,2025-08-30
+ITF,WTA,2025,Ankara 3 ITF,25.08.2025,/ankara-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ankara-3-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Kaltenkirchen ITF,25.08.2025,/kaltenkirchen-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kaltenkirchen-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Luan 8 ITF,25.08.2025,/luan-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-8-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Monastir 50 ITF,25.08.2025,/monastir-50-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Telavi 7 ITF,25.08.2025,/telavi-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/telavi-7-itf/2025/wta-women/,200,31,2025-08-26,2025-08-31
+ITF,WTA,2025,Ankara 2 ITF,19.08.2025,/ankara-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ankara-2-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Bistrita ITF,18.08.2025,/bistrita-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bistrita-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Verbier ITF,18.08.2025,/verbier-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/verbier-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Kraków ITF,18.08.2025,/krakow-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krakow-itf/2025/wta-women/,200,31,2025-08-19,2025-08-23
+ITF,WTA,2025,Logrono ITF,18.08.2025,/logrono-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/logrono-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Luan 7 ITF,18.08.2025,/luan-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-7-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Monastir 49 ITF,18.08.2025,/monastir-49-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Nakhon Pathom 4 ITF,18.08.2025,/nakhon-pathom-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-4-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Santiago ITF,18.08.2025,/santiago-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santiago-itf/2025/wta-women/,200,31,2025-08-19,2025-08-23
+ITF,WTA,2025,Wanfercee-Baulet ITF,18.08.2025,/wanfercee-baulet-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2025/wta-women/,200,31,2025-08-19,2025-08-24
+ITF,WTA,2025,Tweed Heads 2 ITF,12.08.2025,/tweed-heads-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tweed-heads-2-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Kursumlijska Banja 17 ITF,11.08.2025,/kursumlijska-banja-17-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-17-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Saskatoon ITF,11.08.2025,/saskatoon-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/saskatoon-itf/2025/wta-women/,200,31,2025-08-11,2025-08-17
+ITF,WTA,2025,Aldershot ITF,11.08.2025,/aldershot-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/aldershot-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Bydgoszcz ITF,11.08.2025,/bydgoszcz-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Erwitte ITF,11.08.2025,/erwitte-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Vigo ITF,11.08.2025,/vigo-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/vigo-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Astana 8 ITF,11.08.2025,/astana-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-8-itf/2025/wta-women/,200,31,2025-08-12,2025-08-16
+ITF,WTA,2025,Huntsville ITF,11.08.2025,/huntsville-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huntsville-itf/2025/wta-women/,200,31,2025-08-11,2025-08-16
+ITF,WTA,2025,Luan 6 ITF,11.08.2025,/luan-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-6-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Monastir 48 ITF,11.08.2025,/monastir-48-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Otopeni ITF,11.08.2025,/otopeni-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/otopeni-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Santiago 5 ITF,11.08.2025,/santiago-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santiago-5-itf/2025/wta-women/,200,31,2025-08-12,2025-08-16
+ITF,WTA,2025,Singapore ITF,11.08.2025,/singapore-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-itf/2025/wta-women/,200,31,2025-08-12,2025-08-17
+ITF,WTA,2025,Landisville 2 ITF,05.08.2025,/landisville-2-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Chacabuco ITF,05.08.2025,/chacabuco-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/chacabuco-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Amstetten ITF,04.08.2025,/amstetten-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/amstetten-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Koksijde ITF,04.08.2025,/koksijde-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2025/wta-women/,200,31,2025-08-04,2025-08-10
+ITF,WTA,2025,Leipzig ITF,04.08.2025,/leipzig-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/leipzig-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Ourense ITF,04.08.2025,/ourense-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/ourense-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Kursumlijska Banja 16 ITF,04.08.2025,/kursumlijska-banja-16-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-16-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Roehampton 2 ITF,04.08.2025,/roehampton-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/roehampton-2-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Southaven ITF,04.08.2025,/southaven-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/southaven-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Astana 14 ITF,04.08.2025,/astana-14-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2025/wta-women/,200,31,2025-08-06,2025-08-10
+ITF,WTA,2025,Bielsko Biala ITF,04.08.2025,/bielsko-biala-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bielsko-biala-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Brasov 3 ITF,04.08.2025,/brasov-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/brasov-3-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Hameenlinna ITF,04.08.2025,/hameenlinna-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hameenlinna-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Luan 5 ITF,04.08.2025,/luan-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-5-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Monastir 47 ITF,04.08.2025,/monastir-47-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Singapore 5 ITF,04.08.2025,/singapore-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/singapore-5-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Slovenske Konjice ITF,04.08.2025,/slovenske-konjice-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/slovenske-konjice-itf/2025/wta-women/,200,31,2025-08-05,2025-08-10
+ITF,WTA,2025,Tweed Heads ITF,04.08.2025,/tweed-heads-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tweed-heads-itf/2025/wta-women/,200,31,2025-08-05,2025-08-11
+ITF,WTA,2025,Maspalomas ITF,29.07.2025,/maspalomas-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/maspalomas-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Hechingen ITF,29.07.2025,/hechingen-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/hechingen-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Warsaw 2 WTA,28.07.2025,/warsaw-2-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/warsaw-2-wta/2025/wta-women/,200,31,2025-07-28,2025-08-02
+ITF,WTA,2025,Cordenons 2 ITF,28.07.2025,/cordenons-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2025/wta-women/,200,31,2025-07-28,2025-08-02
+ITF,WTA,2025,Lexington ITF,28.07.2025,/lexington-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/lexington-itf/2025/wta-women/,200,31,2025-07-30,2025-08-03
+ITF,WTA,2025,Knokke ITF,28.07.2025,/knokke-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/knokke-itf/2025/wta-women/,200,31,2025-07-28,2025-08-02
+ITF,WTA,2025,Nakhon Pathom 3 ITF,28.07.2025,/nakhon-pathom-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-3-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Pergamino ITF,28.07.2025,/pergamino-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/pergamino-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Roehampton ITF,28.07.2025,/roehampton-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/roehampton-itf/2025/wta-women/,200,31,2025-07-29,2025-08-02
+ITF,WTA,2025,Cluj-Napoca ITF,28.07.2025,/cluj-napoca-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cluj-napoca-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Dublin ITF,28.07.2025,/dublin-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dublin-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Huamantla 4 ITF,28.07.2025,/huamantla-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-4-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Kursumlijska Banja 15 ITF,28.07.2025,/kursumlijska-banja-15-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-15-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Luan 4 ITF,28.07.2025,/luan-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-4-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Monastir 46 ITF,28.07.2025,/monastir-46-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-46-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Rogaska Slatina ITF,28.07.2025,/rogaska-slatina-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rogaska-slatina-itf/2025/wta-women/,200,31,2025-07-29,2025-08-03
+ITF,WTA,2025,Savitaipale ITF,28.07.2025,/savitaipale-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2025/wta-women/,200,31,2025-07-30,2025-08-03
+ITF,WTA,2025,Monastir 45 ITF,22.07.2025,/monastir-45-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-45-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Evansville ITF,21.07.2025,/evansville-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/evansville-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Figueira Da Foz ITF,21.07.2025,/figueira-da-foz-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/figueira-da-foz-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Palermo,21.07.2025,/palermo/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/palermo/2025/wta-women/,200,31,2025-07-21,2025-07-27
+ITF,WTA,2025,Florence (USA) ITF,21.07.2025,/florence-usa-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/florence-usa-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Horb ITF,21.07.2025,/horb-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/horb-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Mohammedia ITF,21.07.2025,/mohammedia-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/mohammedia-itf/2025/wta-women/,200,31,2025-07-23,2025-07-27
+ITF,WTA,2025,Campina ITF,21.07.2025,/campina-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/campina-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Gran Canaria ITF,21.07.2025,/gran-canaria-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gran-canaria-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Huamantla 3 ITF,21.07.2025,/huamantla-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-3-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Kursumlijska Banja 14 ITF,21.07.2025,/kursumlijska-banja-14-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-14-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Luan 3 ITF,21.07.2025,/luan-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-3-itf/2025/wta-women/,200,31,2025-07-22,2025-07-27
+ITF,WTA,2025,Nakhon Pathom 2 ITF,21.07.2025,/nakhon-pathom-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-2-itf/2025/wta-women/,200,31,2025-07-23,2025-07-27
+Other (not in round one),WTA,2025,World University Games,17.07.2025,/world-university-games/2025/wta-women/,"10,000 $",62,https://www.tennisexplorer.com/world-university-games/2025/wta-women/,200,61,2025-07-17,2025-07-24
+Exhibition/other team,WTA,2025,Hopman Cup,16.07.2025,/hopman-cup/2025/wta-women/,-,6,https://www.tennisexplorer.com/hopman-cup/2025/wta-women/,200,7,2025-07-16,2025-07-20
+ITF,WTA,2025,Nottingham 3 ITF,15.07.2025,/nottingham-3-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nottingham-3-itf/2025/wta-women/,200,31,2025-07-15,2025-07-19
+ITF,WTA,2025,Sao Paulo 4 ITF,15.07.2025,/sao-paulo-4-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sao-paulo-4-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Porto WTA,14.07.2025,/porto-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/porto-wta/2025/wta-women/,200,31,2025-07-14,2025-07-20
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Rome 2 WTA,14.07.2025,/rome-2-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/rome-2-wta/2025/wta-women/,200,31,2025-07-14,2025-07-20
+ITF,WTA,2025,Olomouc ITF,14.07.2025,/olomouc-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/olomouc-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Vitoria-Gasteiz ITF,14.07.2025,/vitoria-gasteiz-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2025/wta-women/,200,31,2025-07-16,2025-07-20
+ITF,WTA,2025,Casablanca 2 ITF,14.07.2025,/casablanca-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/casablanca-2-itf/2025/wta-women/,200,31,2025-07-16,2025-07-20
+ITF,WTA,2025,Darmstadt ITF,14.07.2025,/darmstadt-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/darmstadt-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Monastir 44 ITF,14.07.2025,/monastir-44-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Turin ITF,14.07.2025,/turin-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/turin-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Hillcrest 3 ITF,14.07.2025,/hillcrest-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-3-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Huamantla 2 ITF,14.07.2025,/huamantla-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-2-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Krsko ITF,14.07.2025,/krsko-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/krsko-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Kursumlijska Banja 13 ITF,14.07.2025,/kursumlijska-banja-13-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-13-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Luan 2 ITF,14.07.2025,/luan-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/luan-2-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Nakhon Pathom ITF,14.07.2025,/nakhon-pathom-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nakhon-pathom-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Granby ITF,13.07.2025,/granby-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/granby-itf/2025/wta-women/,200,31,2025-07-15,2025-07-20
+ITF,WTA,2025,Rio Claro ITF,08.07.2025,/rio-claro-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/rio-claro-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Kursumlijska Banja 12 ITF,08.07.2025,/kursumlijska-banja-12-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-12-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Maanshan 9 ITF,08.07.2025,/maanshan-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-9-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Bastad WTA,07.07.2025,/bastad-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2025/wta-women/,200,31,2025-07-07,2025-07-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Contrexeville WTA,07.07.2025,/contrexeville-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/contrexeville-wta/2025/wta-women/,200,31,2025-07-07,2025-07-13
+ITF,WTA,2025,Haag 2 ITF,07.07.2025,/haag-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/haag-2-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Aschaffenburg ITF,07.07.2025,/aschaffenburg-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/aschaffenburg-itf/2025/wta-women/,200,31,2025-07-09,2025-07-13
+ITF,WTA,2025,Corroios-Seixal ITF,07.07.2025,/corroios-seixal-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/corroios-seixal-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Buzau ITF,07.07.2025,/buzau-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/buzau-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Don Benito ITF,07.07.2025,/don-benito-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Hillcrest 2 ITF,07.07.2025,/hillcrest-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/hillcrest-2-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Monastir 43 ITF,07.07.2025,/monastir-43-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Casablanca ITF,07.07.2025,/casablanca-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/casablanca-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Grodzisk Mazowiecki ITF,07.07.2025,/grodzisk-mazowiecki-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Huamantla ITF,07.07.2025,/huamantla-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/huamantla-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Nonthaburi 4 ITF,07.07.2025,/nonthaburi-4-itf/2025/wta-women/,"15,000 $",0,https://www.tennisexplorer.com/nonthaburi-4-itf/2025/wta-women/,200,0,,
+ITF,WTA,2025,San Diego 4 ITF,07.07.2025,/san-diego-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-4-itf/2025/wta-women/,200,31,2025-07-08,2025-07-13
+ITF,WTA,2025,Monastir 42 ITF,01.07.2025,/monastir-42-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Cary ITF,30.06.2025,/cary-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/cary-itf/2025/wta-women/,200,31,2025-07-02,2025-07-06
+ITF,WTA,2025,Bucharest 6 ITF,30.06.2025,/bucharest-6-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bucharest-6-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Amstelveen ITF,30.06.2025,/amstelveen-itf/2025/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/amstelveen-itf/2025/wta-women/,200,47,2025-07-01,2025-07-06
+ITF,WTA,2025,Rome 2 ITF,30.06.2025,/rome-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/rome-2-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Vaihingen ITF,30.06.2025,/vaihingen-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/vaihingen-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Bissy-Chambéry ITF,30.06.2025,/bissy-chambery-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bissy-chambery-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Getxo ITF,30.06.2025,/getxo-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/getxo-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Hillcrest ITF,30.06.2025,/hillcrest-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hillcrest-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Hongkong 9 ITF,30.06.2025,/hongkong-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hongkong-9-itf/2025/wta-women/,200,31,2025-07-02,2025-07-06
+ITF,WTA,2025,Kayseri 6 ITF,30.06.2025,/kayseri-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-6-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Kursumlijska Banja 11 ITF,30.06.2025,/kursumlijska-banja-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-11-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Los Angeles ITF,30.06.2025,/los-angeles-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/los-angeles-itf/2025/wta-women/,200,31,2025-07-02,2025-07-06
+ITF,WTA,2025,Maanshan 8 ITF,30.06.2025,/maanshan-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-8-itf/2025/wta-women/,200,31,2025-07-01,2025-07-06
+ITF,WTA,2025,Mogyorod ITF,30.06.2025,/mogyorod-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/mogyorod-itf/2025/wta-women/,200,31,2025-07-02,2025-07-06
+ITF,WTA,2025,Palma del Rio ITF,23.06.2025,/palma-del-rio-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2025/wta-women/,200,31,2025-06-23,2025-06-29
+ITF,WTA,2025,Perigueux ITF,23.06.2025,/perigueux-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/perigueux-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Taipei 3 ITF,23.06.2025,/taipei-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/taipei-3-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Tarvisio ITF,23.06.2025,/tarvisio-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2025/wta-women/,200,31,2025-06-23,2025-06-28
+ITF,WTA,2025,Alkmaar ITF,23.06.2025,/alkmaar-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Galati ITF,23.06.2025,/galati-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/galati-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Hong Kong ITF,23.06.2025,/hong-kong-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hong-kong-itf/2025/wta-women/,200,31,2025-06-25,2025-06-29
+ITF,WTA,2025,Kamen ITF,23.06.2025,/kamen-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kamen-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Kayseri 5 ITF,23.06.2025,/kayseri-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-5-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Kursumlijska Banja 10 ITF,23.06.2025,/kursumlijska-banja-10-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-10-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Lakewood ITF,23.06.2025,/lakewood-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lakewood-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Maanshan 7 ITF,23.06.2025,/maanshan-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-7-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Monastir 41 ITF,23.06.2025,/monastir-41-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Sapporo 2 ITF,23.06.2025,/sapporo-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-2-itf/2025/wta-women/,200,31,2025-06-24,2025-06-29
+ITF,WTA,2025,Taipei 2 ITF,17.06.2025,/taipei-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/taipei-2-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Blois ITF,16.06.2025,/blois-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/blois-itf/2025/wta-women/,200,31,2025-06-17,2025-06-21
+ITF,WTA,2025,Zagreb 2 ITF,16.06.2025,/zagreb-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-2-itf/2025/wta-women/,200,31,2025-06-17,2025-06-21
+ITF,WTA,2025,Taizhou ITF,16.06.2025,/taizhou-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/taizhou-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Klosters ITF,16.06.2025,/klosters-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/klosters-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Tauste-Zaragoza ITF,16.06.2025,/tauste-zaragoza-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/tauste-zaragoza-itf/2025/wta-women/,200,31,2025-06-16,2025-06-21
+ITF,WTA,2025,Wichita ITF,16.06.2025,/wichita-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/wichita-itf/2025/wta-women/,200,31,2025-06-18,2025-06-22
+ITF,WTA,2025,Ystad ITF,16.06.2025,/ystad-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/ystad-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Bolszewo ITF,16.06.2025,/bolszewo-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bolszewo-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Bucharest 4 ITF,16.06.2025,/bucharest-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-4-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Kayseri 4 ITF,16.06.2025,/kayseri-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-4-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Kursumlijska Banja 9 ITF,16.06.2025,/kursumlijska-banja-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-9-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Monastir 40 ITF,16.06.2025,/monastir-40-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Rancho Santa Fe ITF,16.06.2025,/rancho-santa-fe-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Sapporo ITF,16.06.2025,/sapporo-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sapporo-itf/2025/wta-women/,200,31,2025-06-17,2025-06-22
+ITF,WTA,2025,Decatur ITF,11.06.2025,/decatur-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/decatur-itf/2025/wta-women/,200,31,2025-06-11,2025-06-15
+ITF,WTA,2025,Biarritz ITF,10.06.2025,/biarritz-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/biarritz-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Kursumlijska Banja 8 ITF,10.06.2025,/kursumlijska-banja-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-8-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Grado,09.06.2025,/grado/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/grado/2025/wta-women/,200,31,2025-06-09,2025-06-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Valencia WTA,09.06.2025,/valencia-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/valencia-wta/2025/wta-women/,200,31,2025-06-09,2025-06-15
+ITF,WTA,2025,Ceska Lipa ITF,09.06.2025,/ceska-lipa-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/ceska-lipa-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Guimaraes ITF,09.06.2025,/guimaraes-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/guimaraes-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Luzhou ITF,09.06.2025,/luzhou-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/luzhou-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Santo Domingo 9 ITF,09.06.2025,/santo-domingo-9-itf/2025/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/santo-domingo-9-itf/2025/wta-women/,200,47,2025-06-09,2025-06-15
+ITF,WTA,2025,Gdansk ITF,09.06.2025,/gdansk-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gdansk-itf/2025/wta-women/,200,31,2025-06-11,2025-06-15
+ITF,WTA,2025,Kayseri 3 ITF,09.06.2025,/kayseri-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-3-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Madrid 2 ITF,09.06.2025,/madrid-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Monastir 39 ITF,09.06.2025,/monastir-39-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Norges-la-Ville ITF,09.06.2025,/norges-la-ville-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norges-la-ville-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,San Diego 3 ITF,09.06.2025,/san-diego-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-3-itf/2025/wta-women/,200,31,2025-06-10,2025-06-15
+ITF,WTA,2025,Tashkent 2 ITF,09.06.2025,/tashkent-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tashkent-2-itf/2025/wta-women/,200,31,2025-06-11,2025-06-15
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Makarska,03.06.2025,/makarska/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/makarska/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Klagenfurt ITF,03.06.2025,/klagenfurt-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/klagenfurt-itf/2025/wta-women/,200,31,2025-06-03,2025-06-07
+Other (not in round one),WTA,2025,Birmingham,02.06.2025,/birmingham/2025/wta-women/,"168,100 $",32,https://www.tennisexplorer.com/birmingham/2025/wta-women/,200,31,2025-06-02,2025-06-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Bari WTA,02.06.2025,/bari-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/bari-wta/2025/wta-women/,200,31,2025-06-02,2025-06-08
+ITF,WTA,2025,Caserta ITF,02.06.2025,/caserta-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caserta-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Sumter ITF,02.06.2025,/sumter-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/sumter-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Montemor-O-Novo ITF,02.06.2025,/montemor-o-novo-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Troisdorf ITF,02.06.2025,/troisdorf-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/troisdorf-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Santo Domingo 8 ITF,02.06.2025,/santo-domingo-8-itf/2025/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/santo-domingo-8-itf/2025/wta-women/,200,47,2025-06-02,2025-06-08
+ITF,WTA,2025,Banja Luka ITF,02.06.2025,/banja-luka-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Focsani ITF,02.06.2025,/focsani-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/focsani-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Kayseri 2 ITF,02.06.2025,/kayseri-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-2-itf/2025/wta-women/,200,31,2025-06-04,2025-06-08
+ITF,WTA,2025,Kursumlijska Banja 7 ITF,02.06.2025,/kursumlijska-banja-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-7-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Maanshan 6 ITF,02.06.2025,/maanshan-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-6-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Monastir 38 ITF,02.06.2025,/monastir-38-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Osaka 4 ITF,02.06.2025,/osaka-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osaka-4-itf/2025/wta-women/,200,31,2025-06-04,2025-06-08
+ITF,WTA,2025,Osijek ITF,02.06.2025,/osijek-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/osijek-itf/2025/wta-women/,200,31,2025-06-04,2025-06-08
+ITF,WTA,2025,San Diego 2 ITF,02.06.2025,/san-diego-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-2-itf/2025/wta-women/,200,31,2025-06-03,2025-06-08
+ITF,WTA,2025,Tashkent ITF,02.06.2025,/tashkent-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tashkent-itf/2025/wta-women/,200,31,2025-06-04,2025-06-08
+ITF,WTA,2025,San Diego ITF,27.05.2025,/san-diego-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/san-diego-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Brescia ITF,26.05.2025,/brescia-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brescia-itf/2025/wta-women/,200,31,2025-05-28,2025-06-01
+ITF,WTA,2025,Otocec ITF,26.05.2025,/otocec-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/otocec-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Bol 3 ITF,26.05.2025,/bol-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bol-3-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Kursumlijska Banja 6 ITF,26.05.2025,/kursumlijska-banja-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-6-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Santo Domingo 4 ITF,26.05.2025,/santo-domingo-4-itf/2025/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/santo-domingo-4-itf/2025/wta-women/,200,47,2025-05-26,2025-06-01
+ITF,WTA,2025,Warmbad-Villach ITF,26.05.2025,/warmbad-villach-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2025/wta-women/,200,31,2025-05-26,2025-05-31
+ITF,WTA,2025,Castellon ITF,26.05.2025,/castellon-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/castellon-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Daegu ITF,26.05.2025,/daegu-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/daegu-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Kayseri ITF,26.05.2025,/kayseri-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kayseri-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Maanshan 5 ITF,26.05.2025,/maanshan-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-5-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Merzig ITF,26.05.2025,/merzig-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/merzig-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Monastir 37 ITF,26.05.2025,/monastir-37-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2025/wta-women/,200,31,2025-05-27,2025-06-01
+ITF,WTA,2025,Trelew 2 ITF,20.05.2025,/trelew-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trelew-2-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Kursumlijska Banja 5 ITF,19.05.2025,/kursumlijska-banja-5-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-5-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Pelham ITF,19.05.2025,/pelham-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/pelham-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Portoroz ITF,19.05.2025,/portoroz-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/portoroz-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Andong ITF,19.05.2025,/andong-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/andong-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Bol 2 ITF,19.05.2025,/bol-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bol-2-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Orlando 6 ITF,19.05.2025,/orlando-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/orlando-6-itf/2025/wta-women/,200,31,2025-05-21,2025-05-25
+ITF,WTA,2025,Santo Domingo 3 ITF,19.05.2025,/santo-domingo-3-itf/2025/wta-women/,"30,000 $",48,https://www.tennisexplorer.com/santo-domingo-3-itf/2025/wta-women/,200,47,2025-05-19,2025-05-25
+ITF,WTA,2025,Estepona ITF,19.05.2025,/estepona-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/estepona-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Fukui ITF,19.05.2025,/fukui-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/fukui-itf/2025/wta-women/,200,31,2025-05-20,2025-05-26
+ITF,WTA,2025,Maanshan 4 ITF,19.05.2025,/maanshan-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-4-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Monastir 36 ITF,19.05.2025,/monastir-36-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Tsaghkadzor 2 ITF,19.05.2025,/tsaghkadzor-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-2-itf/2025/wta-women/,200,31,2025-05-20,2025-05-25
+ITF,WTA,2025,Maanshan 3 ITF,13.05.2025,/maanshan-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-3-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Paris WTA,12.05.2025,/paris-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/paris-wta/2025/wta-women/,200,31,2025-05-12,2025-05-18
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Parma,12.05.2025,/parma/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/parma/2025/wta-women/,200,31,2025-05-12,2025-05-17
+ITF,WTA,2025,Trnava 6 ITF,12.05.2025,/trnava-6-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-6-itf/2025/wta-women/,200,31,2025-05-12,2025-05-17
+ITF,WTA,2025,Zagreb ITF,12.05.2025,/zagreb-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2025/wta-women/,200,31,2025-05-12,2025-05-17
+ITF,WTA,2025,Kurume ITF,12.05.2025,/kurume-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kurume-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Bastad ITF,12.05.2025,/bastad-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bastad-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Bethany Beach ITF,12.05.2025,/bethany-beach-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/bethany-beach-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Changwon ITF,12.05.2025,/changwon-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/changwon-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Bucharest 3 ITF,12.05.2025,/bucharest-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-3-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Kotka ITF,12.05.2025,/kotka-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kotka-itf/2025/wta-women/,200,31,2025-05-14,2025-05-18
+ITF,WTA,2025,Kursumlijska Banja 4 ITF,12.05.2025,/kursumlijska-banja-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-4-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Monastir 35 ITF,12.05.2025,/monastir-35-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Monzon ITF,12.05.2025,/monzon-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monzon-itf/2025/wta-women/,200,31,2025-05-12,2025-05-17
+ITF,WTA,2025,Orlando 5 ITF,12.05.2025,/orlando-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/orlando-5-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Toyama ITF,12.05.2025,/toyama-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/toyama-itf/2025/wta-women/,200,31,2025-05-13,2025-05-18
+ITF,WTA,2025,Trelew ITF,12.05.2025,/trelew-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trelew-itf/2025/wta-women/,200,31,2025-05-12,2025-05-17
+ITF,WTA,2025,Tsaghkadzor ITF,12.05.2025,/tsaghkadzor-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tsaghkadzor-itf/2025/wta-women/,200,31,2025-05-13,2025-05-19
+Other (not in round one),WTA,2025,Austrian Bundesliga,10.05.2025,/austrian-bundesliga/2025/wta-women/,"25,000 $",233,https://www.tennisexplorer.com/austrian-bundesliga/2025/wta-women/,200,375,2025-05-10,2025-09-21
+ITF,WTA,2025,Indian Harbour Beach ITF,06.05.2025,/indian-harbour-beach-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/indian-harbour-beach-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Boca Raton 6 ITF,06.05.2025,/boca-raton-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-6-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Monastir 34 ITF,06.05.2025,/monastir-34-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Prague 2 ITF,05.05.2025,/prague-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-2-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Saint-Gaudens ITF,05.05.2025,/saint-gaudens-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2025/wta-women/,200,31,2025-05-07,2025-05-11
+ITF,WTA,2025,Lopota 2 ITF,05.05.2025,/lopota-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lopota-2-itf/2025/wta-women/,200,31,2025-05-07,2025-05-10
+ITF,WTA,2025,Fukuoka ITF,05.05.2025,/fukuoka-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/fukuoka-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Goyang 2 ITF,05.05.2025,/goyang-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/goyang-2-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Nottingham 7 ITF,05.05.2025,/nottingham-7-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nottingham-7-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Platja D'Aro ITF,05.05.2025,/platja-d-aro-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Santa Margherita Di Pula 6 ITF,05.05.2025,/santa-margherita-di-pula-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-6-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Bucharest 2 ITF,05.05.2025,/bucharest-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-2-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Kalmar ITF,05.05.2025,/kalmar-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kalmar-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+ITF,WTA,2025,Kursumlijska Banja 3 ITF,05.05.2025,/kursumlijska-banja-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-3-itf/2025/wta-women/,200,31,2025-05-06,2025-05-11
+Other (not in round one),WTA,2025,Swiss Nationalliga A,03.05.2025,/swiss-nationalliga-a/2025/wta-women/,"25,000 $",61,https://www.tennisexplorer.com/swiss-nationalliga-a/2025/wta-women/,200,100,2025-05-03,2025-08-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Bundesliga - women,02.05.2025,/bundesliga-women/2025/wta-women/,"100,000 $",275,https://www.tennisexplorer.com/bundesliga-women/2025/wta-women/,200,502,2025-05-02,2025-07-12
+ITF,WTA,2025,Lopota ITF,29.04.2025,/lopota-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/lopota-itf/2025/wta-women/,200,31,2025-04-29,2025-05-05
+ITF,WTA,2025,Monastir 33 ITF,29.04.2025,/monastir-33-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Bonita Springs ITF,28.04.2025,/bonita-springs-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Gifu ITF,28.04.2025,/gifu-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/gifu-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Saint-Malo WTA,28.04.2025,/saint-malo-wta/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/saint-malo-wta/2025/wta-women/,200,31,2025-04-28,2025-05-04
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Vic,28.04.2025,/vic/2025/wta-women/,"100,000 €",32,https://www.tennisexplorer.com/vic/2025/wta-women/,200,31,2025-04-28,2025-05-03
+ITF,WTA,2025,Wiesbaden ITF,28.04.2025,/wiesbaden-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Yecla ITF,28.04.2025,/yecla-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/yecla-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Boca Raton 3 ITF,28.04.2025,/boca-raton-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-3-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Goyang ITF,28.04.2025,/goyang-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/goyang-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Nottingham 6 ITF,28.04.2025,/nottingham-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nottingham-6-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Santa Margherita Di Pula 5 ITF,28.04.2025,/santa-margherita-di-pula-5-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-5-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Kursumlijska Banja 2 ITF,28.04.2025,/kursumlijska-banja-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-2-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Oegstgeest ITF,28.04.2025,/oegstgeest-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oegstgeest-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+ITF,WTA,2025,Shymkent 2 ITF,28.04.2025,/shymkent-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-2-itf/2025/wta-women/,200,31,2025-04-29,2025-05-04
+Other (not in round one),WTA,2025,Slovenská extraliga,27.04.2025,/slovenska-extraliga/2025/wta-women/,"100,000 $",0,https://www.tennisexplorer.com/slovenska-extraliga/2025/wta-women/,200,0,,
+ITF,WTA,2025,Charlottesville ITF,21.04.2025,/charlottesville-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2025/wta-women/,200,31,2025-04-23,2025-04-27
+ITF,WTA,2025,Oeiras 3 ITF,21.04.2025,/oeiras-3-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/oeiras-3-itf/2025/wta-women/,200,31,2025-04-23,2025-04-27
+ITF,WTA,2025,Tokyo 6 ITF,21.04.2025,/tokyo-6-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/tokyo-6-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Chiasso ITF,21.04.2025,/chiasso-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/chiasso-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Charlotte ITF,21.04.2025,/charlotte-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/charlotte-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Santa Margherita Di Pula 4 ITF,21.04.2025,/santa-margherita-di-pula-4-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-4-itf/2025/wta-women/,200,31,2025-04-23,2025-04-27
+ITF,WTA,2025,Sharm El Sheikh 13 ITF,21.04.2025,/sharm-el-sheikh-13-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2025/wta-women/,200,31,2025-04-23,2025-04-27
+ITF,WTA,2025,Antalya 53 ITF,21.04.2025,/antalya-53-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-53-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Kursumlijska Banja ITF,21.04.2025,/kursumlijska-banja-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kursumlijska-banja-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Monastir 32 ITF,21.04.2025,/monastir-32-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2025/wta-women/,200,31,2025-04-23,2025-04-27
+ITF,WTA,2025,Shymkent ITF,21.04.2025,/shymkent-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Wuning 3 ITF,21.04.2025,/wuning-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wuning-3-itf/2025/wta-women/,200,31,2025-04-22,2025-04-27
+ITF,WTA,2025,Calvi ITF,15.04.2025,/calvi-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/calvi-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Santa Margherita Di Pula 3 ITF,15.04.2025,/santa-margherita-di-pula-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-3-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+Other (not in round one),WTA,2025,Oeiras WTA,14.04.2025,/oeiras-wta/2025/wta-women/,"146,174 €",32,https://www.tennisexplorer.com/oeiras-wta/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Madrid 19 ITF,14.04.2025,/madrid-19-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/madrid-19-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Koper ITF,14.04.2025,/koper-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/koper-itf/2025/wta-women/,200,31,2025-04-16,2025-04-20
+ITF,WTA,2025,Zephyrhills ITF,14.04.2025,/zephyrhills-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/zephyrhills-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Leme ITF,14.04.2025,/leme-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/leme-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Sharm El Sheikh 12 ITF,14.04.2025,/sharm-el-sheikh-12-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2025/wta-women/,200,31,2025-04-16,2025-04-20
+ITF,WTA,2025,Antalya 52 ITF,14.04.2025,/antalya-52-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-52-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Monastir 31 ITF,14.04.2025,/monastir-31-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Wuning 2 ITF,14.04.2025,/wuning-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wuning-2-itf/2025/wta-women/,200,31,2025-04-15,2025-04-20
+ITF,WTA,2025,Sharm El Sheikh 11 ITF,09.04.2025,/sharm-el-sheikh-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2025/wta-women/,200,31,2025-04-09,2025-04-13
+ITF,WTA,2025,Sao Paulo 3 ITF,08.04.2025,/sao-paulo-3-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sao-paulo-3-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Zaragoza ITF,07.04.2025,/zaragoza-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/zaragoza-itf/2025/wta-women/,200,31,2025-04-09,2025-04-13
+ITF,WTA,2025,Bellinzona ITF,07.04.2025,/bellinzona-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/bellinzona-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Boca Raton ITF,07.04.2025,/boca-raton-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/boca-raton-itf/2025/wta-women/,200,31,2025-04-09,2025-04-13
+ITF,WTA,2025,Osaka ITF,07.04.2025,/osaka-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/osaka-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Santa Margherita Di Pula 2 ITF,07.04.2025,/santa-margherita-di-pula-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-2-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Antalya 51 ITF,07.04.2025,/antalya-51-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-51-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Monastir 30 ITF,07.04.2025,/monastir-30-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+ITF,WTA,2025,Wuning ITF,07.04.2025,/wuning-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wuning-itf/2025/wta-women/,200,31,2025-04-08,2025-04-13
+Billie Jean King Cup,WTA,2025,Billie Jean King Cup,07.04.2025,/billie-jean-king-cup/2025/wta-women/,-,403,https://www.tennisexplorer.com/billie-jean-king-cup/2025/wta-women/,200,606,2025-04-07,2025-11-17
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Antalya 3 WTA,01.04.2025,/antalya-3-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-3-wta/2025/wta-women/,200,31,2025-04-02,2025-04-06
+Other (not in round one),WTA,2025,Antalya 4 WTA,01.04.2025,/antalya-4-wta/2025/wta-women/,"115,000 $",0,https://www.tennisexplorer.com/antalya-4-wta/2025/wta-women/,200,0,,
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,La Bisbal,31.03.2025,/la-bisbal/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/la-bisbal/2025/wta-women/,200,31,2025-03-31,2025-04-06
+ITF,WTA,2025,Bujumbura 2 ITF,31.03.2025,/bujumbura-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bujumbura-2-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Nantes ITF,31.03.2025,/nantes-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/nantes-itf/2025/wta-women/,200,31,2025-03-31,2025-04-05
+ITF,WTA,2025,Jackson ITF,31.03.2025,/jackson-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/jackson-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Santa Margherita Di Pula ITF,31.03.2025,/santa-margherita-di-pula-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/santa-margherita-di-pula-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Antalya 13 ITF,31.03.2025,/antalya-13-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-13-itf/2025/wta-women/,200,31,2025-04-02,2025-04-06
+ITF,WTA,2025,Heraklion 3 ITF,31.03.2025,/heraklion-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-3-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Kashiwa ITF,31.03.2025,/kashiwa-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kashiwa-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Monastir 29 ITF,31.03.2025,/monastir-29-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2025/wta-women/,200,31,2025-04-01,2025-04-06
+ITF,WTA,2025,Sharm El Sheikh 10 ITF,31.03.2025,/sharm-el-sheikh-10-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2025/wta-women/,200,31,2025-04-02,2025-04-06
+Exhibition/other team,WTA,2025,UTR Pro Tennis Series,31.03.2025,/utr-pro-tennis-series/2025/wta-women/,"10,000 $",81,https://www.tennisexplorer.com/utr-pro-tennis-series/2025/wta-women/,200,431,2025-03-31,2025-12-20
+ITF,WTA,2025,Antalya 12 ITF,26.03.2025,/antalya-12-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-12-itf/2025/wta-women/,200,31,2025-03-26,2025-03-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Antalya 2 WTA,25.03.2025,/antalya-2-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-2-wta/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Terrassa ITF,25.03.2025,/terrassa-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/terrassa-itf/2025/wta-women/,200,31,2025-03-25,2025-03-29
+ITF,WTA,2025,Heraklion 2 ITF,25.03.2025,/heraklion-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-2-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Puerto Vallarta,24.03.2025,/puerto-vallarta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/puerto-vallarta/2025/wta-women/,200,31,2025-03-24,2025-03-31
+ITF,WTA,2025,Murska Sobota ITF,24.03.2025,/murska-sobota-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/murska-sobota-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Vacaria 2 ITF,24.03.2025,/vacaria-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vacaria-2-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Bujumbura ITF,24.03.2025,/bujumbura-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/bujumbura-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Santo Domingo 6 ITF,24.03.2025,/santo-domingo-6-itf/2025/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/santo-domingo-6-itf/2025/wta-women/,200,47,2025-03-24,2025-03-30
+Exhibition/other team,WTA,2025,UTR Pro Tennis Series 9,24.03.2025,/utr-pro-tennis-series-9/2025/wta-women/,"25,000 $",155,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2025/wta-women/,200,469,2025-03-24,2025-12-28
+ITF,WTA,2025,Alaminos-Larnaca 3 ITF,24.03.2025,/alaminos-larnaca-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-3-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Monastir 28 ITF,24.03.2025,/monastir-28-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Nonthaburi 3 ITF,24.03.2025,/nonthaburi-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nonthaburi-3-itf/2025/wta-women/,200,31,2025-03-25,2025-03-30
+ITF,WTA,2025,Sharm El Sheikh 9 ITF,24.03.2025,/sharm-el-sheikh-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2025/wta-women/,200,31,2025-03-26,2025-03-30
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Antalya WTA,18.03.2025,/antalya-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/antalya-wta/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Vacaria ITF,18.03.2025,/vacaria-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/vacaria-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Sabadell ITF,18.03.2025,/sabadell-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sabadell-itf/2025/wta-women/,200,31,2025-03-18,2025-03-24
+ITF,WTA,2025,Swan Hill ITF,18.03.2025,/swan-hill-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/swan-hill-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Luan ITF,17.03.2025,/luan-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/luan-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Maribor ITF,17.03.2025,/maribor-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/maribor-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Kofu ITF,17.03.2025,/kofu-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kofu-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Santo Domingo 5 ITF,17.03.2025,/santo-domingo-5-itf/2025/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/santo-domingo-5-itf/2025/wta-women/,200,47,2025-03-17,2025-03-23
+ITF,WTA,2025,Solarino 2 ITF,17.03.2025,/solarino-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/solarino-2-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Alaminos-Larnaca 2 ITF,17.03.2025,/alaminos-larnaca-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-2-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Antalya 11 ITF,17.03.2025,/antalya-11-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-11-itf/2025/wta-women/,200,31,2025-03-19,2025-03-23
+ITF,WTA,2025,Heraklion ITF,17.03.2025,/heraklion-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Le Havre ITF,17.03.2025,/le-havre-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Monastir 27 ITF,17.03.2025,/monastir-27-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Nonthaburi 2 ITF,17.03.2025,/nonthaburi-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/nonthaburi-2-itf/2025/wta-women/,200,31,2025-03-18,2025-03-23
+ITF,WTA,2025,Sharm El Sheikh 8 ITF,17.03.2025,/sharm-el-sheikh-8-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2025/wta-women/,200,31,2025-03-19,2025-03-23
+ITF,WTA,2025,Szekesfehervar ITF,10.03.2025,/szekesfehervar-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/szekesfehervar-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Targu Mures ITF,10.03.2025,/targu-mures-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/targu-mures-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Kyoto 2 ITF,10.03.2025,/kyoto-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/kyoto-2-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Shenzhen ITF,10.03.2025,/shenzhen-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/shenzhen-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Mildura ITF,10.03.2025,/mildura-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/mildura-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Nonthaburi ITF,10.03.2025,/nonthaburi-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nonthaburi-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Solarino ITF,10.03.2025,/solarino-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/solarino-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Alaminos-Larnaca ITF,10.03.2025,/alaminos-larnaca-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alaminos-larnaca-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Antalya 10 ITF,10.03.2025,/antalya-10-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-10-itf/2025/wta-women/,200,31,2025-03-12,2025-03-16
+ITF,WTA,2025,Gonesse ITF,10.03.2025,/gonesse-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Monastir 26 ITF,10.03.2025,/monastir-26-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Montreal ITF,10.03.2025,/montreal-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/montreal-itf/2025/wta-women/,200,31,2025-03-11,2025-03-16
+ITF,WTA,2025,Sharm El Sheikh 7 ITF,10.03.2025,/sharm-el-sheikh-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2025/wta-women/,200,31,2025-03-12,2025-03-16
+ITF,WTA,2025,Porto 6 ITF,03.03.2025,/porto-6-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-6-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Trnava 2 ITF,03.03.2025,/trnava-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-2-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Chihuahua 2 ITF,03.03.2025,/chihuahua-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/chihuahua-2-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Gurugram ITF,03.03.2025,/gurugram-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/gurugram-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Helsinki ITF,03.03.2025,/helsinki-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/helsinki-itf/2025/wta-women/,200,31,2025-03-05,2025-03-09
+ITF,WTA,2025,Solarino 5 ITF,03.03.2025,/solarino-5-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/solarino-5-itf/2025/wta-women/,200,31,2025-03-04,2025-03-10
+ITF,WTA,2025,Antalya 9 ITF,03.03.2025,/antalya-9-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-9-itf/2025/wta-women/,200,31,2025-03-05,2025-03-09
+ITF,WTA,2025,Hagetmau ITF,03.03.2025,/hagetmau-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hagetmau-itf/2025/wta-women/,200,31,2025-03-04,2025-03-08
+ITF,WTA,2025,Maanshan 2 ITF,03.03.2025,/maanshan-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-2-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Monastir 25 ITF,03.03.2025,/monastir-25-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2025/wta-women/,200,31,2025-03-04,2025-03-09
+ITF,WTA,2025,Sharm El Sheikh 6 ITF,03.03.2025,/sharm-el-sheikh-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2025/wta-women/,200,31,2025-03-05,2025-03-09
+ITF,WTA,2025,Trois-Rivieres ITF,03.03.2025,/trois-rivieres-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/trois-rivieres-itf/2025/wta-women/,200,31,2025-03-03,2025-03-09
+Exhibition/other team,WTA,2025,Las Vegas - exhibition,01.03.2025,/las-vegas-exhibition/2025/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/las-vegas-exhibition/2025/wta-women/,200,1,2025-03-02,2025-03-02
+ITF,WTA,2025,Arcadia ITF,26.02.2025,/arcadia-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/arcadia-itf/2025/wta-women/,200,31,2025-02-26,2025-03-01
+ITF,WTA,2025,Ahmedabad 2 ITF,25.02.2025,/ahmedabad-2-itf/2025/wta-women/,"40,000 $",48,https://www.tennisexplorer.com/ahmedabad-2-itf/2025/wta-women/,200,47,2025-02-25,2025-03-02
+ITF,WTA,2025,Launceston ITF,25.02.2025,/launceston-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/launceston-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Monastir 24 ITF,25.02.2025,/monastir-24-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Trnava ITF,24.02.2025,/trnava-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/trnava-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Macon ITF,24.02.2025,/macon-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/macon-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Morelia ITF,24.02.2025,/morelia-itf/2025/wta-women/,"40,000 $",0,https://www.tennisexplorer.com/morelia-itf/2025/wta-women/,200,0,,
+ITF,WTA,2025,Antalya 8 ITF,24.02.2025,/antalya-8-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2025/wta-women/,200,31,2025-02-26,2025-03-02
+ITF,WTA,2025,Leimen ITF,24.02.2025,/leimen-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/leimen-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Maanshan ITF,24.02.2025,/maanshan-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/maanshan-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Manacor 3 ITF,24.02.2025,/manacor-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2025/wta-women/,200,31,2025-02-25,2025-03-02
+ITF,WTA,2025,Pretoria 6 ITF,24.02.2025,/pretoria-6-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pretoria-6-itf/2025/wta-women/,200,31,2025-02-26,2025-03-02
+ITF,WTA,2025,Sharm El Sheikh 5 ITF,24.02.2025,/sharm-el-sheikh-5-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2025/wta-women/,200,31,2025-02-26,2025-03-02
+ITF,WTA,2025,Pretoria ITF,21.02.2025,/pretoria-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/pretoria-itf/2025/wta-women/,200,31,2025-02-21,2025-02-24
+ITF,WTA,2025,Spring ITF,19.02.2025,/spring-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/spring-itf/2025/wta-women/,200,30,2025-02-19,2025-02-25
+ITF,WTA,2025,Antalya 7 ITF,19.02.2025,/antalya-7-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2025/wta-women/,200,31,2025-02-19,2025-02-23
+ITF,WTA,2025,Burnie ITF,18.02.2025,/burnie-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/burnie-itf/2025/wta-women/,200,31,2025-02-18,2025-02-23
+ITF,WTA,2025,Prague 6 ITF,17.02.2025,/prague-6-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-6-itf/2025/wta-women/,200,31,2025-02-18,2025-02-23
+ITF,WTA,2025,Manchester ITF,17.02.2025,/manchester-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/manchester-itf/2025/wta-women/,200,31,2025-02-18,2025-02-22
+ITF,WTA,2025,Bucharest 10 ITF,17.02.2025,/bucharest-10-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bucharest-10-itf/2025/wta-women/,200,31,2025-02-18,2025-02-23
+ITF,WTA,2025,Manacor 2 ITF,17.02.2025,/manacor-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2025/wta-women/,200,31,2025-02-18,2025-02-23
+ITF,WTA,2025,Monastir 23 ITF,17.02.2025,/monastir-23-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2025/wta-women/,200,31,2025-02-18,2025-02-23
+ITF,WTA,2025,Sharm El Sheikh 4 ITF,17.02.2025,/sharm-el-sheikh-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2025/wta-women/,200,31,2025-02-19,2025-02-23
+ITF,WTA,2025,Altenkirchen ITF,11.02.2025,/altenkirchen-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2025/wta-women/,200,31,2025-02-11,2025-02-16
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Cancún WTA,10.02.2025,/cancun-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/cancun-wta/2025/wta-women/,200,31,2025-02-10,2025-02-16
+ITF,WTA,2025,Birmingham ITF,10.02.2025,/birmingham-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/birmingham-itf/2025/wta-women/,200,31,2025-02-11,2025-02-16
+ITF,WTA,2025,Antalya 6 ITF,10.02.2025,/antalya-6-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2025/wta-women/,200,31,2025-02-11,2025-02-16
+ITF,WTA,2025,Timaru ITF,10.02.2025,/timaru-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/timaru-itf/2025/wta-women/,200,31,2025-02-10,2025-02-15
+ITF,WTA,2025,Manacor ITF,10.02.2025,/manacor-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-itf/2025/wta-women/,200,31,2025-02-11,2025-02-16
+ITF,WTA,2025,Monastir 22 ITF,10.02.2025,/monastir-22-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2025/wta-women/,200,31,2025-02-11,2025-02-16
+ITF,WTA,2025,Sharm El Sheikh 3 ITF,10.02.2025,/sharm-el-sheikh-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2025/wta-women/,200,31,2025-02-12,2025-02-16
+ITF,WTA,2025,Brisbane 3 ITF,04.02.2025,/brisbane-3-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-3-itf/2025/wta-women/,200,31,2025-02-04,2025-02-09
+ITF,WTA,2025,Herrenschwanden ITF,04.02.2025,/herrenschwanden-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/herrenschwanden-itf/2025/wta-women/,200,31,2025-02-04,2025-02-09
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2025,Mumbai WTA,03.02.2025,/mumbai-wta/2025/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/mumbai-wta/2025/wta-women/,200,31,2025-02-03,2025-02-09
+ITF,WTA,2025,Leszno ITF,03.02.2025,/leszno-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/leszno-itf/2025/wta-women/,200,31,2025-02-04,2025-02-09
+ITF,WTA,2025,Antalya 5 ITF,03.02.2025,/antalya-5-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2025/wta-women/,200,31,2025-02-05,2025-02-09
+ITF,WTA,2025,Monastir 21 ITF,03.02.2025,/monastir-21-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2025/wta-women/,200,31,2025-02-05,2025-02-09
+ITF,WTA,2025,Sharm El Sheikh 2 ITF,03.02.2025,/sharm-el-sheikh-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2025/wta-women/,200,31,2025-02-05,2025-02-09
+ITF,WTA,2025,Andrezieux-Boutheon ITF,28.01.2025,/andrezieux-boutheon-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Brisbane 2 ITF,28.01.2025,/brisbane-2-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brisbane-2-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Pune ITF,27.01.2025,/pune-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/pune-itf/2025/wta-women/,200,31,2025-01-27,2025-02-01
+ITF,WTA,2025,Rome (USA) ITF,27.01.2025,/rome-usa-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-usa-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Porto 5 ITF,27.01.2025,/porto-5-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/porto-5-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Glasgow ITF,27.01.2025,/glasgow-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/glasgow-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Antalya 4 ITF,27.01.2025,/antalya-4-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Monastir 20 ITF,27.01.2025,/monastir-20-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-20-itf/2025/wta-women/,200,31,2025-01-28,2025-02-02
+ITF,WTA,2025,Sharm El Sheikh ITF,27.01.2025,/sharm-el-sheikh-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2025/wta-women/,200,31,2025-01-29,2025-02-02
+ITF,WTA,2025,Vero Beach ITF,23.01.2025,/vero-beach-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vero-beach-itf/2025/wta-women/,200,31,2025-01-23,2025-01-26
+ITF,WTA,2025,Bangalore ITF,20.01.2025,/bangalore-itf/2025/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bangalore-itf/2025/wta-women/,200,31,2025-01-22,2025-01-26
+ITF,WTA,2025,Porto 4 ITF,20.01.2025,/porto-4-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/porto-4-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,La Marsa 2 ITF,20.01.2025,/la-marsa-2-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/la-marsa-2-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,Buenos Aires 2 ITF,20.01.2025,/buenos-aires-2-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/buenos-aires-2-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,Esch/Alzette ITF,20.01.2025,/esch-alzette-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/esch-alzette-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,Sunderland ITF,20.01.2025,/sunderland-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/sunderland-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,Antalya 3 ITF,20.01.2025,/antalya-3-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+ITF,WTA,2025,Monastir 19 ITF,20.01.2025,/monastir-19-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-19-itf/2025/wta-women/,200,31,2025-01-21,2025-01-26
+Exhibition/other team,WTA,2025,UTR Pro Match Series 2,20.01.2025,/utr-pro-match-series-2/2025/wta-women/,"10,000 $",44,https://www.tennisexplorer.com/utr-pro-match-series-2/2025/wta-women/,200,202,2025-01-20,2025-03-09
+ITF,WTA,2025,Petit Bourge ITF,14.01.2025,/petit-bourge-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/petit-bourge-itf/2025/wta-women/,200,31,2025-01-14,2025-01-19
+ITF,WTA,2025,Antalya 2 ITF,14.01.2025,/antalya-2-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-2-itf/2025/wta-women/,200,31,2025-01-14,2025-01-19
+ITF,WTA,2025,La Marsa ITF,13.01.2025,/la-marsa-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/la-marsa-itf/2025/wta-women/,200,31,2025-01-16,2025-01-19
+ITF,WTA,2025,New Delhi ITF,13.01.2025,/new-delhi-itf/2025/wta-women/,"40,000 $",32,https://www.tennisexplorer.com/new-delhi-itf/2025/wta-women/,200,31,2025-01-15,2025-01-19
+ITF,WTA,2025,Buenos Aires ITF,13.01.2025,/buenos-aires-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/buenos-aires-itf/2025/wta-women/,200,31,2025-01-14,2025-01-19
+ITF,WTA,2025,Palm Coast ITF,13.01.2025,/palm-coast-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/palm-coast-itf/2025/wta-women/,200,31,2025-01-14,2025-01-18
+ITF,WTA,2025,Monastir 18 ITF,13.01.2025,/monastir-18-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2025/wta-women/,200,31,2025-01-16,2025-01-19
+Exhibition/other team,WTA,2025,UTR Pro Tennis Series 5,07.01.2025,/utr-pro-tennis-series-5/2025/wta-women/,"25,000 $",663,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2025/wta-women/,503,0,,
+ITF,WTA,2025,Nonthaburi 10 ITF,06.01.2025,/nonthaburi-10-itf/2025/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nonthaburi-10-itf/2025/wta-women/,200,31,2025-01-07,2025-01-12
+ITF,WTA,2025,Le Lamentin ITF,06.01.2025,/le-lamentin-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/le-lamentin-itf/2025/wta-women/,200,31,2025-01-07,2025-01-12
+ITF,WTA,2025,Nairobi ITF,06.01.2025,/nairobi-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/nairobi-itf/2025/wta-women/,200,31,2025-01-08,2025-01-12
+ITF,WTA,2025,Naples 4 ITF,06.01.2025,/naples-4-itf/2025/wta-women/,"30,000 $",32,https://www.tennisexplorer.com/naples-4-itf/2025/wta-women/,200,31,2025-01-07,2025-01-12
+ITF,WTA,2025,Antalya ITF,06.01.2025,/antalya-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-itf/2025/wta-women/,200,31,2025-01-07,2025-01-12
+ITF,WTA,2025,Monastir 17 ITF,06.01.2025,/monastir-17-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2025/wta-women/,200,31,2025-01-07,2025-01-12
+ITF,WTA,2025,Oslo ITF,06.01.2025,/oslo-itf/2025/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/oslo-itf/2025/wta-women/,200,31,2025-01-06,2025-01-11
+Exhibition/other team,WTA,2025,UTR Pro Tennis Series 8,06.01.2025,/utr-pro-tennis-series-8/2025/wta-women/,-,92,https://www.tennisexplorer.com/utr-pro-tennis-series-8/2025/wta-women/,200,552,2025-01-06,2025-10-19
+Exhibition/other team,WTA,2025,UTR Pro Match Series,05.01.2025,/utr-pro-match-series/2025/wta-women/,"10,000 $",741,https://www.tennisexplorer.com/utr-pro-match-series/2025/wta-women/,503,0,,
+United Cup,WTA,2025,United Cup,27.12.2024,/united-cup/2025/wta-women/,"15,000,000 $",19,https://www.tennisexplorer.com/united-cup/2025/wta-women/,200,25,2024-12-27,2025-01-05

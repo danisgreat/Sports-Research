@@ -1,0 +1,5 @@
+# Fox Sports serie-a scoreboard 2026-10-29: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-29
+# Original page SHA-256 3c00651950465fa0ad720b321e21ee78748699f3f0b7d43dc065bf4ddc15799c (184598 B), retrieved 2026-12-06T03:21:29+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869465	2026-10-29	ACF Fiorentina (FIO, 1-2-6) 2 - 2 Atalanta BC (ATA, 3-2-4)	FINAL	https://www.foxsports.com/soccer/serie-a-fiorentina-vs-atalanta-oct-29-2026-game-boxscore-869465
+FOX:SOC:869466	2026-10-29	Frosinone Calcio (FRO, 5-2-2) 5 - 1 US Lecce (LEC, 3-0-6)	FINAL	https://www.foxsports.com/soccer/serie-a-frosinone-vs-us-lecce-oct-29-2026-game-boxscore-869466

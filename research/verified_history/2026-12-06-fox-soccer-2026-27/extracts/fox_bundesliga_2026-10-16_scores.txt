@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-10-16: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-16
+# Original page SHA-256 58a3b7a3d0823f1e3740f1ef1b3affb39019a040e2115dc53308dde8d2b3346a (178328 B), retrieved 2026-12-06T03:18:51+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912593	2026-10-16	Eintracht Frankfurt (EF, 2-2-2) 1 - 0 1. FC Köln (KLN, 2-1-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-eintracht-fran-vs-fc-koln-oct-16-2026-game-boxscore-912593

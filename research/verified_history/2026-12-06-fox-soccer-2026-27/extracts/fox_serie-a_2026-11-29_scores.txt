@@ -1,0 +1,7 @@
+# Fox Sports serie-a scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-29
+# Original page SHA-256 bc2945aa70df43163bc638020cf0083d560f2712eee50a2d5a4f5c51b159394a (191953 B), retrieved 2026-12-06T03:27:15+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869506	2026-11-29	Como 1907 (COM, 9-2-2) 3 - 0 Juventus FC (JUV, 6-3-4)	FINAL	https://www.foxsports.com/soccer/serie-a-como-1907-vs-juventus-nov-29-2026-game-boxscore-869506
+FOX:SOC:869510	2026-11-29	AS Roma (ROM, 10-3-0) 4 - 0 AC Monza (MON, 3-1-9)	FINAL	https://www.foxsports.com/soccer/serie-a-roma-vs-ac-monza-nov-29-2026-game-boxscore-869510
+FOX:SOC:869511	2026-11-29	US Sassuolo Calcio (SAS, 2-3-8) 0 - 0 SSC Napoli (NAP, 5-4-4)	FINAL	https://www.foxsports.com/soccer/serie-a-sassuolo-vs-napoli-nov-29-2026-game-boxscore-869511
+FOX:SOC:869513	2026-11-29	Udinese Calcio (UDN, 2-3-8) 1 - 0 ACF Fiorentina (FIO, 2-3-8)	FINAL	https://www.foxsports.com/soccer/serie-a-udinese-vs-fiorentina-nov-29-2026-game-boxscore-869513

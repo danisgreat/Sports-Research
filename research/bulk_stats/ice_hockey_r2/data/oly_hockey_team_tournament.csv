@@ -1,0 +1,45 @@
+edition,event_id,event,pos,team,noc,gp,goals,assists,points,pim,plus_minus,saves,save_pct,gaa,shots_on_goal,time_played,medal,source_url,retrieved_at,source_type
+2022,19020200,"Ice Hockey, Men",1,Finland,FIN,6,22,37,59,57,+78,154,95.1%,1.33,176,,Gold,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",2,ROC,ROC,6,13,23,36,63,+25,164,94.3%,1.67,189,,Silver,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",3,Slovakia,SVK,7,18,25,43,50,+18,174,92.6%,2.00,248,,Bronze,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",4,Sweden,SWE,6,13,23,36,42,+5,178,94.7%,1.67,174,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",5,United States,USA,4,17,27,44,28,+44,122,95.3%,1.50,149,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",6,Canada,CAN,5,19,35,54,39,+18,123,93.9%,1.60,175,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",7,Denmark,DEN,5,11,16,27,36,-6,160,94.1%,2.00,112,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",8,Switzerland,SUI,5,9,17,26,34,-42,137,92.6%,2.20,141,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",9,Czech Republic,CZE,4,10,18,28,28,-10,77,86.5%,3.00,149,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",10,Germany,GER,4,6,8,14,53,-30,95,88.0%,3.25,109,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",11,Latvia,LAT,4,7,14,21,22,-46,114,89.8%,3.25,84,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020200,"Ice Hockey, Men",12,People's Republic of China,CHN,4,4,7,11,42,-64,159,87.4%,5.75,100,,,https://www.olympedia.org/results/19020200,2026-12-12T03:05:13+00:00,original
+2022,19020240,"Ice Hockey, Women",1,Canada,CAN,7,57,98,155,68,+205,163,94.2%,1.43,332,,Gold,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",2,United States,USA,7,30,52,82,39,+79,105,90.5%,1.57,374,,Silver,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",3,Finland,FIN,7,22,37,59,52,-36,201,90.1%,3.14,233,,Bronze,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",4,Switzerland,SUI,7,13,17,30,44,-152,296,87.3%,6.14,145,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",5,ROC,ROC,5,8,12,20,54,-32,185,89.8%,4.20,98,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",6,Japan,JPN,5,13,22,35,18,-10,150,92.0%,2.60,164,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",7,Czech Republic,CZE,5,11,11,22,40,+24,131,92.9%,2.00,158,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",8,Sweden,SWE,5,7,9,16,48,-56,182,91.0%,3.60,120,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",9,People's Republic of China,CHN,4,6,7,13,20,0,118,94.4%,1.75,108,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2022,19020240,"Ice Hockey, Women",10,Denmark,DEN,4,7,9,16,34,-31,113,90.4%,3.00,86,,,https://www.olympedia.org/results/19020240,2026-12-12T03:05:28+00:00,original
+2026,15000700,"Ice Hockey, Men",1,United States,USA,6,26,46,72,58,65,149,94.3%,1.50,229,,Gold,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",2,Canada,CAN,6,28,48,76,53,64,124,92.5%,1.67,243,,Silver,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",3,Finland,FIN,6,27,45,72,36,78,157,94.0%,1.67,209,,Bronze,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",4,Slovakia,SVK,6,19,34,53,64,-7,192,90.6%,3.33,185,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",5,Switzerland,SUI,5,14,24,38,32,-5,138,92.6%,2.20,171,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",6,Germany,GER,5,14,21,35,20,-20,146,90.1%,3.20,142,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",7,Sweden,SWE,5,17,32,49,38,17,126,92.0%,2.20,203,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",8,Czechia,CZE,5,15,29,44,30,-2,126,87.5%,3.60,151,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",9,Denmark,DEN,4,10,16,26,22,-20,125,89.9%,3.50,106,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",10,Latvia,LAT,4,8,15,23,30,-40,99,86.1%,4.00,96,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",11,France,FRA,4,6,9,15,57,-66,138,84.7%,6.25,84,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000700,"Ice Hockey, Men",12,Italy,ITA,4,4,6,10,34,-65,189,89.6%,5.50,79,,,https://www.olympedia.org/results/15000700,2026-12-12T03:05:01+00:00,original
+2026,15000740,"Ice Hockey, Women",1,United States,USA,7,33,57,90,30,+132,124,0.984,0.29,297,,Gold,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",2,Canada,CAN,7,22,40,62,36,+37,117,92.1%,1.43,252,,Silver,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",3,Switzerland,SUI,7,9,10,19,38,-33,273,93.8%,2.57,118,,Bronze,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",4,Sweden,SWE,7,21,36,57,36,+65,148,94.3%,1.29,243,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",5,Czechia,CZE,5,7,8,15,34,-21,139,90.8%,2.80,122,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",6,Finland,FIN,5,3,6,9,26,-55,111,88.8%,2.80,124,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",7,Germany,GER,5,11,19,30,40,+2,127,90.7%,2.60,127,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",8,Italy,ITA,5,9,10,19,38,-39,149,89.8%,3.40,110,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",9,Japan,JPN,4,7,12,19,20,-25,94,87.0%,3.50,109,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original
+2026,15000740,"Ice Hockey, Women",10,France,FRA,4,4,6,10,26,-44,162,92.6%,3.25,68,,,https://www.olympedia.org/results/15000740,2026-12-12T03:05:41+00:00,original

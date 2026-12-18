@@ -1,0 +1,32 @@
+{
+ "2021": {
+  "days_fetched": 243,
+  "days_empty": 37,
+  "pitches": 723172
+ },
+ "2022": {
+  "days_fetched": 243,
+  "days_empty": 43,
+  "pitches": 721984
+ },
+ "2023": {
+  "days_fetched": 243,
+  "days_empty": 38,
+  "pitches": 732562
+ },
+ "2024": {
+  "days_fetched": 243,
+  "days_empty": 34,
+  "pitches": 724767
+ },
+ "2025": {
+  "days_fetched": 243,
+  "days_empty": 33,
+  "pitches": 726773
+ },
+ "2026": {
+  "days_fetched": 243,
+  "days_empty": 36,
+  "pitches": 728343
+ }
+}

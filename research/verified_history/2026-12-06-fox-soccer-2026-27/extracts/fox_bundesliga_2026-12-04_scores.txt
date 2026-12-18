@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-12-04: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-12-04
+# Original page SHA-256 ad83666ec7f8e429c4a19d1f6165994bd531c4322fe9fe5a02ce592514243362 (178278 B), retrieved 2026-12-06T03:28:02+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912645	2026-12-04	FC Bayern München (MUN, 7-5-0) 1 - 0 SC Paderborn 07 (PAD, 3-4-5)	FINAL	https://www.foxsports.com/soccer/bundesliga-bayern-munich-vs-sc-paderborn-dec-04-2026-game-boxscore-912645

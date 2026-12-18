@@ -1,0 +1,23 @@
+verify futbol24 [random sample]: 20 rows (seed 20261212) of 22338 output rows, columns compared: 13
+OK   competition=Eredivisie | season_label=2023-2024 | calendar_year=2024 | team=Heracles Almelo | player_name=Jordy Bruijn
+OK   competition=Eredivisie | season_label=2025-2026 | calendar_year=2026 | team=PEC Zwolle | player_name=Duke Verduin
+OK   competition=Eredivisie | season_label=2024-2025 | calendar_year=2025 | team=RKC Waalwijk | player_name=Denilho Cleonise
+OK   competition=Championship | season_label=2026-2027 | calendar_year=2026 | team=QPR | player_name=Leon Scarlett
+OK   competition=Copa Libertadores | season_label=2023 | calendar_year=2023 | team=Deportivo Pereira | player_name=Juan Zuluaga
+OK   competition=Primeira Liga | season_label=2025-2026 | calendar_year=2025 | team=AVS Futebol SAD | player_name=Christian Neiva Afonso
+OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=DC United | player_name=Dominique Badji
+OK   competition=Primeira Liga | season_label=2024-2025 | calendar_year=2025 | team=FC Vizela | player_name=Rodrigo Ramos
+OK   competition=MLS Cup Playoffs | season_label=2022 | calendar_year=2022 | team=Los Angeles Galaxy | player_name=Víctor Vázquez
+OK   competition=Primeira Liga | season_label=2022-2023 | calendar_year=2023 | team=Vitória Guimarães | player_name=João Pedro Ferreira Silva
+OK   competition=Primeira Liga | season_label=2025-2026 | calendar_year=2025 | team=Casa Pia AC | player_name=Gaizka Larrazabal
+OK   competition=Championship | season_label=2021-2022 | calendar_year=2022 | team=Stoke City | player_name=R. Sawyers
+OK   competition=Championship | season_label=2025-2026 | calendar_year=2026 | team=Southampton | player_name=Welington
+OK   competition=Copa Libertadores | season_label=2022 | calendar_year=2022 | team=Atlético Mineiro/MG | player_name=Everson
+OK   competition=Ligue 1 | season_label=2024-2025 | calendar_year=2025 | team=FC Metz | player_name=Michel Mboula
+OK   competition=MLS | season_label=2024 | calendar_year=2024 | team=Atlanta United | player_name=Saba Lobzhanidze
+OK   competition=Copa Libertadores | season_label=2026 | calendar_year=2026 | team=Independiente del Valle | player_name=Hugo Quintana
+OK   competition=MLS | season_label=2025 | calendar_year=2025 | team=Nashville SC | player_name=Teal Bunbury
+OK   competition=Ligue 1 | season_label=2025-2026 | calendar_year=2025 | team=AS Monaco | player_name=Mohammed Salisu
+OK   competition=Eredivisie | season_label=2025-2026 | calendar_year=2025 | team=Sparta Rotterdam | player_name=Saïd Bakari
+cells compared: 260, of which non-blank and non-zero in the output: 59
+RESULT futbol24 [random]: 20/20 rows equal

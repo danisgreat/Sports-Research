@@ -1,0 +1,5 @@
+games.csv rows 3347 ; rows not in the 10 Dec table (pages already in raw, parsed now): 18
+cells changed in pre-existing rows, by column: {'video_referee': 61}
+rows with video_referee: 61 ; rows with referees_all: 2 ; cutoff check, max date: 2026-10-04
+all rows: video_referee / referees_all differing from the page: 0
+spot check: 20/20 random rows with a video referee / multiple referees agree with the raw page; e.g. 115196 -> 'Tyson Brough'

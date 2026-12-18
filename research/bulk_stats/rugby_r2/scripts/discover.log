@@ -1,0 +1,70 @@
+european-champions-cup seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22']
+  html instead of json, retry european-champions-cup 2026/27 0
+   european-champions-cup 2026/27 202601 games 48
+   european-champions-cup 2025/26 202501 games 63
+   european-champions-cup 2024/25 202401 games 63
+   european-champions-cup 2023/24 202301 games 63
+   european-champions-cup 2022/23 202201 games 63
+   european-champions-cup 2021/22 202101 games 71
+challenge-cup seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22']
+  html instead of json, retry challenge-cup 2026/27 0
+  html instead of json, retry challenge-cup 2026/27 1
+   challenge-cup 2026/27 202601 games 36
+   challenge-cup 2025/26 202501 games 51
+   challenge-cup 2024/25 202401 games 51
+   challenge-cup 2023/24 202301 games 51
+   challenge-cup 2022/23 202201 games 51
+   challenge-cup 2021/22 202101 games 45
+pro-d2 seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23', '2021/22']
+  html instead of json, retry pro-d2 2026/27 0
+  html instead of json, retry pro-d2 2026/27 1
+  html instead of json, retry pro-d2 2026/27 2
+   pro-d2 2026/27 202601 games 240
+   pro-d2 2025/26 202501 games 245
+   pro-d2 2024/25 202401 games 245
+   pro-d2 2023/24 202301 games 245
+   pro-d2 2022/23 202201 games 245
+   pro-d2 2021/22 202101 games 245
+japan-rugby-league-one seasons available: ['2026/27', '2025/26', '2024/25', '2023/24', '2022/23']
+  html instead of json, retry japan-rugby-league-one 2026/27 0
+   japan-rugby-league-one 2026/27 202601 games 108
+   japan-rugby-league-one 2025/26 202501 games 114
+   japan-rugby-league-one 2024/25 202401 games 114
+   japan-rugby-league-one 2023/24 202301 games 100
+   japan-rugby-league-one 2022/23 202201 games 100
+major-league-rugby seasons available: ['2026', '2025', '2024', '2023', '2022', '2021']
+  html instead of json, retry major-league-rugby 2026 0
+   major-league-rugby 2026 202600 games 33
+   major-league-rugby 2025 202500 games 95
+   major-league-rugby 2024 202400 games 103
+   major-league-rugby 2023 202300 games 101
+   major-league-rugby 2022 202200 games 109
+   major-league-rugby 2021 202100 games 99
+currie-cup seasons available: ['2026', '2025', '2024', '2023', '2022', '2021']
+  html instead of json, retry currie-cup 2026 0
+  html instead of json, retry currie-cup 2026 1
+   currie-cup 2026 202600 games 31
+   currie-cup 2025 202500 games 31
+   currie-cup 2024 202400 games 43
+   currie-cup 2023 202300 games 59
+   currie-cup 2022 202200 games 45
+   currie-cup 2021 202100 games 45
+bunnings-npc seasons available: ['2026', '2025', '2024', '2023', '2022', '2021']
+  html instead of json, retry bunnings-npc 2026 0
+  html instead of json, retry bunnings-npc 2026 1
+   bunnings-npc 2026 202600 games 77
+   bunnings-npc 2025 202500 games 77
+   bunnings-npc 2024 202400 games 77
+   bunnings-npc 2023 202300 games 77
+   bunnings-npc 2022 202200 games 77
+   bunnings-npc 2021 202100 games 76
+the-rugby-championship seasons available: ['2025', '2024', '2023', '2022', '2021']
+  html instead of json, retry the-rugby-championship 2025 0
+  html instead of json, retry the-rugby-championship 2025 1
+  html instead of json, retry the-rugby-championship 2025 2
+   the-rugby-championship 2025 202500 games 12
+   the-rugby-championship 2024 202400 games 12
+   the-rugby-championship 2023 202300 games 6
+   the-rugby-championship 2022 202200 games 12
+   the-rugby-championship 2021 202100 games 12
+indexed 3966

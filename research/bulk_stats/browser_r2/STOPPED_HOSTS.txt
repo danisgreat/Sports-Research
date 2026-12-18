@@ -1,0 +1,2 @@
+# browser_r2: no host stopped so far (a crawler writes a line here and exits 3 on 403/429/challenge). Known refusals from other folders not retried: atptour.com (Cloudflare), footywire.com (Turnstile), en.tennistemple.com (Cloudflare), hokej.cz (403). Browser sweep 403s (robots.txt only, one request each): khl.ru, en.khl.ru, stats.iihf.com, www.eliteprospects.com, site.api.espn.com
+theahl.com browser_r2 HTTP 429 at https://theahl.com/stats/game-center/1029249 on 2026-12-09T08:43:04.044Z; host stopped, no retry, no bypass

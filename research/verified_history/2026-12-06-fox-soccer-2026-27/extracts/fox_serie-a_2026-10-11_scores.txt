@@ -1,0 +1,8 @@
+# Fox Sports serie-a scoreboard 2026-10-11: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-11
+# Original page SHA-256 73674a99407f55b40acd9d50934a27afbd51a100743d0893988bf9ae99daff98 (195679 B), retrieved 2026-12-06T03:18:02+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869436	2026-10-11	Cagliari Calcio (CAG, 4-1-1) 1 - 1 Juventus FC (JUV, 3-2-1)	FINAL	https://www.foxsports.com/soccer/serie-a-cagliari-vs-juventus-oct-11-2026-game-boxscore-869436
+FOX:SOC:869437	2026-10-11	Como 1907 (COM, 3-2-1) 0 - 0 AS Roma (ROM, 4-2-0)	FINAL	https://www.foxsports.com/soccer/serie-a-como-1907-vs-roma-oct-11-2026-game-boxscore-869437
+FOX:SOC:869440	2026-10-11	SS Lazio (LAZ, 5-1-0) 3 - 1 AC Monza (MON, 1-1-4)	FINAL	https://www.foxsports.com/soccer/serie-a-lazio-vs-ac-monza-oct-11-2026-game-boxscore-869440
+FOX:SOC:869441	2026-10-11	US Lecce (LEC, 2-0-4) 1 - 2 Bologna FC 1909 (BGN, 1-2-3)	FINAL	https://www.foxsports.com/soccer/serie-a-us-lecce-vs-bologna-oct-11-2026-game-boxscore-869441
+FOX:SOC:869443	2026-10-11	US Sassuolo Calcio (SAS, 2-2-2) 1 - 1 AC Milan (MIL, 3-3-0)	FINAL	https://www.foxsports.com/soccer/serie-a-sassuolo-vs-ac-milan-oct-11-2026-game-boxscore-869443

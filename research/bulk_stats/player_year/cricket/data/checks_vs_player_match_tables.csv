@@ -1,0 +1,24 @@
+table,comparison,n_differ,n_compared,pct_differ
+batting,rows only in mine,0,245073,0.0
+batting,rows only in existing table,0,245073,0.0
+batting,runs differs,0,245073,0.0
+batting,balls differs,0,245073,0.0
+batting,fours differs,0,245073,0.0
+batting,sixes differs,86,245073,0.0351
+batting,dismissed differs (existing table marks retired hurt / retired not out as dismissed),304,245073,0.124
+bowling,rows only in mine,0,171043,0.0
+bowling,rows only in existing table,0,171043,0.0
+bowling,legal_balls differs,0,171043,0.0
+bowling,runs_conceded differs,0,171043,0.0
+bowling,wickets differs,4,171043,0.0023
+bowling,wides differs,0,171043,0.0
+bowling,noballs differs,0,171043,0.0
+bowling,dots differs,0,171043,0.0
+bowling,fours_conceded differs,0,171043,0.0
+bowling,sixes_conceded differs,86,171043,0.0503
+bowling,maidens differs,29,171043,0.017
+fielding,rows only in mine,0,105997,0.0
+fielding,rows only in existing table,1604,105997,1.5133
+fielding,catches differs,0,104393,0.0
+fielding,stumpings differs,0,104393,0.0
+fielding,run_outs differs,0,104393,0.0

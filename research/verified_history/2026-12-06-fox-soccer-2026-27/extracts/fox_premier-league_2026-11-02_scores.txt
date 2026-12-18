@@ -1,0 +1,4 @@
+# Fox Sports premier-league scoreboard 2026-11-02: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-02
+# Original page SHA-256 378681e67b046f7d37998da8f43b8f6ce0cbbbb5b425b48432864c9e37962400 (182248 B), retrieved 2026-12-06T03:22:09+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891154	2026-11-02	Newcastle United FC (NEW, 3-2-4) 0 - 1 Everton FC (EVE, 3-4-2)	FINAL	https://www.foxsports.com/soccer/premier-league-newcastle-vs-everton-nov-02-2026-game-boxscore-891154

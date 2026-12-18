@@ -1,0 +1,4 @@
+source espn_mbb: output rows 107712; game-level rows used 1147813; dropped {'before_2021': 43198}
+minutes anomalies (a player-game over 70 minutes, or points scored with blank/unparseable minutes), recorded as is: 0 rows, 0 games -> verify/minutes_anomalies_espn_mbb.csv
+conservation: 20/20 column totals equal (ALL OK)
+hand check: 20/20 random output rows rebuilt from the game-level rows with every column equal

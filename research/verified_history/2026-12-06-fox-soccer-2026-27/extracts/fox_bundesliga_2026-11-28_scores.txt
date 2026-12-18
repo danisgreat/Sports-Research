@@ -1,0 +1,8 @@
+# Fox Sports bundesliga scoreboard 2026-11-28: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-28
+# Original page SHA-256 5c06200012173babf4f8c5800869a3fadff8efbbe195c08493d877eb1cbc38a4 (193507 B), retrieved 2026-12-06T03:26:56+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912637	2026-11-28	VfB Stuttgart (SGT, 4-2-5) 2 - 2 Eintracht Frankfurt (EF, 4-4-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-vfb-stuttgart-vs-eintracht-fran-nov-28-2026-game-boxscore-912637
+FOX:SOC:912640	2026-11-28	1. FSV Mainz 05 (MAI, 4-1-6) 2 - 1 1. FC Union Berlin (UB, 1-4-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-fsv-mainz-05-vs-fc-union-berlin-nov-28-2026-game-boxscore-912640
+FOX:SOC:912641	2026-11-28	Hamburger SV (HAM, 4-1-6) 0 - 0 FC Bayern München (MUN, 6-5-0)	FINAL	https://www.foxsports.com/soccer/bundesliga-hamburg-sv-vs-bayern-munich-nov-28-2026-game-boxscore-912641
+FOX:SOC:912642	2026-11-28	1. FC Köln (KLN, 3-4-4) 5 - 0 SV 07 Elversberg (ELV, 4-1-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-koln-vs-sv-elversberg-nov-28-2026-game-boxscore-912642
+FOX:SOC:912644	2026-11-28	SC Paderborn 07 (PAD, 3-4-4) 8 - 1 FC Schalke 04 (SKE, 1-4-6)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-paderborn-vs-fc-schalke-04-nov-28-2026-game-boxscore-912644

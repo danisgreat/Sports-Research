@@ -1,0 +1,10 @@
+host,url,robots_http,checked_at,status,agents_blocked,content_signal,claude_agent,chatgpt_browsing,script
+mykbostats.com,https://mykbostats.com/,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+npb.jp,https://npb.jp/bis/eng/2025/games/,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+premier12.wbsc.org,https://premier12.wbsc.org/,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+raw.githubusercontent.com,https://raw.githubusercontent.com/,404,2026-12-10T09:16:03+00:00,NO_RULES_FILE,,,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+statsapi.mlb.com,https://statsapi.mlb.com/api/v1/schedule,404,2026-12-10T09:16:03+00:00,NO_RULES_FILE,,,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+www.cpbl.com.tw,https://www.cpbl.com.tw/schedule,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+www.koreabaseball.com,https://www.koreabaseball.com/Schedule/Schedule.aspx,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+www.npb.or.jp,https://www.npb.or.jp/,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN
+www.wbsc.org,https://www.wbsc.org/,ERROR:URLError,2026-12-10T09:16:03+00:00,RULES_UNKNOWN,,,RULES_UNKNOWN,RULES_UNKNOWN,RULES_UNKNOWN

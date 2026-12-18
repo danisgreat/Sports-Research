@@ -1,0 +1,5 @@
+source nbl: team-games in window 1754 (games 877). ref1 = team box PTS (nbl_team_box, fancrew); ref2 = game table final score (nbl_games home_pts, away_pts)
+  ref1: available 1754, equal to summed player points 1751, differ 3, match rate 0.9983; team-games with no ref1: 0
+  ref2: available 1754, equal to summed player points 1748, differ 6, match rate 0.9966; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.1, p1 194.9, p99 225.1, max 250.1
+  mismatch rows written to verify/points_mismatches_nbl.csv.gz: 6

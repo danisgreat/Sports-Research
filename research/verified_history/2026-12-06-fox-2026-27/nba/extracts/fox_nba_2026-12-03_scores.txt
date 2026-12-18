@@ -1,0 +1,5 @@
+# Fox Sports NBA scoreboard 2026-12-03: score fields only (prices not read). Source https://www.foxsports.com/nba/scores?date=2026-12-03
+# Original page SHA-256 b6cb5f7810e497ebd7642e62bd9baa249fd2348d483b55f3f2e57e41040400a9 (213069 B), retrieved 2026-12-06T02:52:21+00:00
+FOX:NBA:106853	2026-12-03	Washington Wizards 121 @ Miami Heat 125	FINAL	https://www.foxsports.com/nba/washington-wizards-vs-miami-heat-dec-03-2026-game-boxscore-106853
+FOX:NBA:106854	2026-12-03	Cleveland Cavaliers 116 @ Chicago Bulls 104	FINAL	https://www.foxsports.com/nba/cleveland-cavaliers-vs-chicago-bulls-dec-03-2026-game-boxscore-106854
+FOX:NBA:106856	2026-12-03	Utah Jazz 109 @ Portland Trail Blazers 118	FINAL	https://www.foxsports.com/nba/utah-jazz-vs-portland-trail-blazers-dec-03-2026-game-boxscore-106856

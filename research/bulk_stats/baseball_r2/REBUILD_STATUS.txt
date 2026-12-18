@@ -1,0 +1,3 @@
+2026-12-10T09:55:54Z waiting for dl_statsapi.py pid 19806
+2026-12-10T10:16:05Z downloader finished; rebuild_all.sh running (data/ is being rewritten; do not package until DONE)
+2026-12-10T10:55:13Z DONE: tables rebuilt from all feeds in raw/, COVERAGE_TARGETS.csv and README.md refreshed

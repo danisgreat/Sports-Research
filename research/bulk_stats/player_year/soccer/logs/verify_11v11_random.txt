@@ -1,0 +1,23 @@
+verify 11v11 [random sample]: 20 rows (seed 20261212) of 10330 output rows, columns compared: 11
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Crystal Palace | player_name=Naouirou Ahamada
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2024 | team=Fulham | player_name=Timothy Castagne
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Sheffield United | player_name=Tom Davies
+OK   competition=FIFA World Cup | season_label=2026 | calendar_year=2026 | team=France | player_name=Désiré Doué
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Manchester City | player_name=Rúben Dias
+OK   competition=UEFA Champions League | season_label=2022-23 | calendar_year=2023 | team=AC Milan | player_name=Junior Messias
+OK   competition=UEFA Euro | season_label=2020 | calendar_year=2021 | team=Czech Republic | player_name=Ondřej Čelůstka
+OK   competition=UEFA Europa League | season_label=2024-25 | calendar_year=2024 | team=Tottenham Hotspur | player_name=Pedro Porro
+OK   competition=Copa America | season_label=2021 | calendar_year=2021 | team=Venezuela | player_name=Jefferson Savarino
+OK   competition=FIFA World Cup | season_label=2026 | calendar_year=2026 | team=Belgium | player_name=Timothy Castagne
+OK   competition=FIFA World Cup | season_label=2026 | calendar_year=2026 | team=Sweden | player_name=Anthony Elanga
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Leicester City | player_name=Mads Hermansen
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Newcastle United | player_name=Dan Burn
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2023 | team=Brentford | player_name=Keane Lewis-Potter
+OK   competition=UEFA Champions League | season_label=2022-23 | calendar_year=2023 | team=Real Madrid | player_name=Aurélien Tchouaméni
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Southampton | player_name=Welington
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2024 | team=Brentford | player_name=Mikkel Damsgaard
+OK   competition=UEFA Euro | season_label=2024 | calendar_year=2024 | team=Poland | player_name=Piotr Zieliński
+OK   competition=FIFA World Cup | season_label=2026 | calendar_year=2026 | team=England | player_name=Harry Kane
+OK   competition=UEFA Champions League | season_label=2024-25 | calendar_year=2025 | team=Aston Villa | player_name=Axel Disasi
+cells compared: 220, of which non-blank and non-zero in the output: 102
+RESULT 11v11 [random]: 20/20 rows equal

@@ -1,0 +1,23 @@
+verify statsbomb_r1 [random sample]: 20 rows (seed 20261212) of 1538 output rows, columns compared: 16
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2024 | team=Wolfsburg | player_name=Kevin Behrens | source_player_id=10014
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2021 | team=Lorient | player_name=Julien Laporte | source_player_id=7570
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2021 | team=AS Monaco | player_name=Wissam Ben Yedder | source_player_id=6723
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=RB Leipzig | player_name=Timo Werner | source_player_id=5557
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2024 | team=Bayern Munich | player_name=Noussair Mazraoui | source_player_id=15890
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=OGC Nice | player_name=Dante Bonfim da Costa Santos | source_player_id=3197
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Lens | player_name=Przemysław Frankowski | source_player_id=7979
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=Strasbourg | player_name=Maxime Le Marchand | source_player_id=3229
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Clermont Foot | player_name=Grejohn Kyei | source_player_id=7367
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2022 | team=Lyon | player_name=Corentin Tolisso | source_player_id=5480
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Angers | player_name=Yan Valery | source_player_id=22117
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Lille | player_name=Leny Yoro | source_player_id=151931
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Bayern Munich | player_name=Jamal Musiala | source_player_id=39565
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Freiburg | player_name=Merlin Röhl | source_player_id=48240
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2023 | team=Wolfsburg | player_name=Kevin Paredes | source_player_id=38009
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2021 | team=Stade de Reims | player_name=Marshall Nyasha Munetsi | source_player_id=31308
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Toulouse | player_name=Vincent Sierro | source_player_id=11457
+OK   competition=Ligue 1 | season_label=2021-22 | calendar_year=2022 | team=Rennes | player_name=Doğan Alemdar | source_player_id=36360
+OK   competition=Bundesliga | season_label=2023-24 | calendar_year=2024 | team=Freiburg | player_name=Nicolas Höfler | source_player_id=8939
+OK   competition=Ligue 1 | season_label=2022-23 | calendar_year=2023 | team=Strasbourg | player_name=Morgan Sanson | source_player_id=3546
+cells compared: 320, of which non-blank and non-zero in the output: 135
+RESULT statsbomb_r1 [random]: 20/20 rows equal

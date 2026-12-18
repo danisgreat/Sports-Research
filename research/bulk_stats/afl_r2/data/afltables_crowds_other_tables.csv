@@ -1,0 +1,558 @@
+season,table_no,row_no,cells_text,source_url,source_file,retrieved_at
+2021,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,2,Adelaide Oval | 550517 | 20 | 27526 | 59896 | 3 | 19965,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,3,Bellerive Oval | 32365 | 6 | 5394 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,4,Carrara | 91604 | 13 | 7046 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,5,Cazaly's Stadium | 5969 | 1 | 5969 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,6,Docklands | 637386 | 28 | 22764 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,7,Eureka Stadium | 10339 | 2 | 5170 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,8,Gabba | 217556 | 10 | 21756 | 30647 | 1 | 30647,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,9,Kardinia Park | 116371 | 7 | 16624 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,10,M.C.G. | 1070631 | 30 | 35688 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,11,Manuka Oval | 19627 | 2 | 9814 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,12,Perth Stadium | 720271 | 19 | 37909 | 163808 | 3 | 54603,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,13,S.C.G. | 243734 | 11 | 22158 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,14,Sydney Showground | 37629 | 6 | 6272 |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,1,15,York Park | 55276 | 6 | 9213 | 18395 | 2 | 9198,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,2,0,Breakdowns,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,2,2,H&A | 38 | 29 | 49 | 24 | 10 | 10 |  | 1 |  |  |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,2,3,Finals | 2 | 2 | 1 | 1 | 1 | 1 | 1 |  |  |  |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,2,4,Totals | 40 | 31 | 50 | 25 | 11 | 11 | 1 | 1 |  |  |  |  | ,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,0,Crowds by Round,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,2,"Round 1 | 248066 | 9 | 27,563",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,3,"Round 2 | 248348 | 9 | 27,594",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,4,"Round 3 | 285820 | 9 | 31,758",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,5,"Round 4 | 204059 | 9 | 22,673",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,6,"Round 5 | 284186 | 9 | 31,576",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,7,"Round 6 | 247404 | 8 | 30,926",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,8,"Round 7 | 244671 | 8 | 30,584",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,9,"Round 8 | 231962 | 9 | 25,774",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,10,"Round 9 | 239867 | 9 | 26,652",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,11,"Round 10 | 253732 | 9 | 28,192",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,12,"Round 11 | 126039 | 6 | 21,007",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,13,"Round 12 | 146906 | 6 | 24,484",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,14,"Round 13 | 158658 | 7 | 22,665",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,15,"Round 14 | 40629 | 5 | 8,126",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,16,"Round 15 | 135972 | 8 | 16,997",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,17,"Round 16 | 134219 | 9 | 14,913",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,18,"Round 17 | 192253 | 9 | 21,361",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,19,"Round 18 | 79676 | 6 | 13,279",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,20,"Round 19 | 65873 | 4 | 16,468",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,21,"Round 20 | 38393 | 3 | 12,798",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,22,"Round 21 | 75909 | 3 | 25,303",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,23,"Round 22 | 88603 | 4 | 22,151",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,24,"Round 23 | 38030 | 3 | 12,677",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,3,25,"Finals | 272746 | 9 | 30,305",https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,1,78113 | Collingwood v Essendon | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,2,57447 | Essendon v Carlton | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,3,56418 | Melbourne v Richmond | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,4,55656 | Essendon v Richmond | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,5,54857 | Richmond v Geelong | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,6,54159 | West Coast v Collingwood | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,7,52402 | Richmond v Western Bulldogs | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,8,51723 | Carlton v Collingwood | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,9,51692 | Fremantle v West Coast | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,10,50834 | West Coast v Richmond | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,11,50030 | Geelong v Hawthorn | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,12,49218 | Richmond v Carlton | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,13,46051 | Collingwood v Western Bulldogs | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,14,45741 | Carlton v Hawthorn | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,15,43657 | West Coast v St Kilda | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,16,43637 | Richmond v Sydney | M.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,17,43427 | West Coast v Adelaide | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,18,43069 | Port Adelaide v Adelaide | Adelaide Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,19,42090 | West Coast v Port Adelaide | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,4,20,41883 | West Coast v Essendon | Perth Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,1,1241 | Gold Coast v Hawthorn | S.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,2,2374 | Greater Western Sydney v Sydney | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,3,2681 | Essendon v Greater Western Sydney | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,4,2875 | Sydney v Fremantle | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,5,2952 | Greater Western Sydney v Gold Coast | Eureka Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,6,3082 | St Kilda v Fremantle | Bellerive Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,7,3462 | North Melbourne v Greater Western Sydney | Bellerive Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,8,3772 | Melbourne v Brisbane Lions | Sydney Showground | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,9,4119 | Richmond v Brisbane Lions | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,10,4236 | Richmond v Adelaide | Sydney Showground | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,11,5014 | Greater Western Sydney v St Kilda | Sydney Showground | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,12,5060 | North Melbourne v Brisbane Lions | Bellerive Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,13,5114 | North Melbourne v Essendon | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,14,5137 | Carlton v West Coast | S.C.G. | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,15,5381 | Hawthorn v Brisbane Lions | York Park | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,16,5969 | St Kilda v Adelaide | Cazaly's Stadium | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,17,6009 | North Melbourne v Melbourne | Bellerive Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,18,6583 | Geelong v Western Bulldogs | Kardinia Park | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,19,6661 | Gold Coast v North Melbourne | Carrara | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,5,20,6719 | North Melbourne v Gold Coast | Bellerive Oval | 2021,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2022,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,2,Adelaide Oval | 672346 | 22 | 30561 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,3,Bellerive Oval | 28562 | 4 | 7141 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,4,Carrara | 111237 | 9 | 12360 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,5,Cazaly's Stadium | 6645 | 1 | 6645 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,6,Docklands | 1174459 | 43 | 27313 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,7,Eureka Stadium | 16452 | 2 | 8226 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,8,Gabba | 284000 | 11 | 25818 | 35013 | 1 | 35013,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,9,Kardinia Park | 181792 | 9 | 20199 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,10,M.C.G. | 2295125 | 46 | 49894 | 500377 | 6 | 83396,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,11,Manuka Oval | 39216 | 4 | 9804 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,12,Marrara Oval | 13039 | 2 | 6520 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,13,Perth Stadium | 849152 | 22 | 38598 | 58982 | 1 | 58982,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,14,S.C.G. | 323664 | 11 | 29424 | 45608 | 1 | 45608,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,15,Stadium Australia | 25572 | 1 | 25572 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,16,Sydney Showground | 36617 | 6 | 6103 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,17,Traeger Park | 6312 | 1 | 6312 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,1,18,York Park | 48241 | 4 | 12060 |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,2,0,Breakdowns,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,2,2,H&A | 21 | 25 | 56 | 50 | 22 | 11 | 4 | 6 | 3 |  |  |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,2,3,Finals |  |  |  | 1 | 1 | 1 | 1 | 2 |  | 2 | 1 |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,2,4,Totals | 21 | 25 | 56 | 51 | 23 | 12 | 5 | 8 | 3 | 2 | 1 |  | ,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,0,Crowds by Round,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,2,"Round 1 | 362892 | 9 | 40,321",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,3,"Round 2 | 245861 | 9 | 27,318",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,4,"Round 3 | 321995 | 9 | 35,777",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,5,"Round 4 | 235794 | 9 | 26,199",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,6,"Round 5 | 285306 | 9 | 31,701",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,7,"Round 6 | 284714 | 9 | 31,635",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,8,"Round 7 | 270279 | 9 | 30,031",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,9,"Round 8 | 276408 | 9 | 30,712",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,10,"Round 9 | 228744 | 9 | 25,416",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,11,"Round 10 | 234559 | 9 | 26,062",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,12,"Round 11 | 271640 | 9 | 30,182",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,13,"Round 12 | 186658 | 6 | 31,110",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,14,"Round 13 | 243036 | 6 | 40,506",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,15,"Round 14 | 163701 | 6 | 27,284",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,16,"Round 15 | 299572 | 9 | 33,286",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,17,"Round 16 | 261717 | 9 | 29,080",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,18,"Round 17 | 244486 | 9 | 27,165",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,19,"Round 18 | 254965 | 9 | 28,329",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,20,"Round 19 | 275613 | 9 | 30,624",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,21,"Round 20 | 278952 | 9 | 30,995",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,22,"Round 21 | 259413 | 9 | 28,824",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,23,"Round 22 | 318130 | 9 | 35,348",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,24,"Round 23 | 307996 | 9 | 34,222",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,3,25,"Finals | 639980 | 9 | 71,109",https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,1,88287 | Carlton v Collingwood | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,2,84205 | Essendon v Collingwood | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,3,80627 | Collingwood v Carlton | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,4,76059 | Collingwood v Melbourne | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,5,72402 | Collingwood v Essendon | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,6,72179 | Carlton v Richmond | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,7,70596 | Melbourne v Collingwood | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,8,70334 | Richmond v Melbourne | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,9,70226 | Richmond v Essendon | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,10,68208 | Carlton v Geelong | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,11,66317 | Carlton v Hawthorn | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,12,65440 | Essendon v Carlton | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,13,64481 | Richmond v Collingwood | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,14,59338 | Richmond v Hawthorn | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,15,59335 | Geelong v Richmond | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,16,58366 | Essendon v Richmond | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,17,58002 | Melbourne v Western Bulldogs | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,18,55705 | Melbourne v Carlton | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,19,54495 | Geelong v Essendon | M.C.G. | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,4,20,53818 | Fremantle v West Coast | Perth Stadium | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,1,4014 | Greater Western Sydney v Gold Coast | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,2,4812 | Greater Western Sydney v Hawthorn | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,3,5057 | Greater Western Sydney v West Coast | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,4,5072 | North Melbourne v Adelaide | Bellerive Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,5,5114 | North Melbourne v Port Adelaide | Bellerive Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,6,5523 | Gold Coast v North Melbourne | Marrara Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,7,6040 | Western Bulldogs v Gold Coast | Eureka Stadium | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,8,6136 | Gold Coast v Fremantle | Carrara | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,9,6208 | Greater Western Sydney v Western Bulldogs | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,10,6312 | Melbourne v Port Adelaide | Traeger Park | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,11,6645 | St Kilda v Port Adelaide | Cazaly's Stadium | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,12,7338 | Greater Western Sydney v Fremantle | Manuka Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,13,7516 | Gold Coast v Hawthorn | Marrara Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,14,7772 | Greater Western Sydney v Essendon | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,15,8280 | Gold Coast v Melbourne | Carrara | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,16,8282 | Gold Coast v West Coast | Carrara | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,17,8663 | North Melbourne v Geelong | Bellerive Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,18,8754 | Greater Western Sydney v Carlton | Sydney Showground | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,19,9010 | Greater Western Sydney v Brisbane Lions | Manuka Oval | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,5,20,9022 | Hawthorn v Gold Coast | York Park | 2022,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2023,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,2,Adelaide Oval | 1078383 | 28 | 38514 | 45520 | 1 | 45520,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,3,Bellerive Oval | 23747 | 4 | 5937 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,4,Carrara | 130972 | 9 | 14552 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,5,Docklands | 1419573 | 43 | 33013 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,6,Eureka Stadium | 19194 | 2 | 9597 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,7,Gabba | 322132 | 11 | 29285 | 72032 | 2 | 36016,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,8,Kardinia Park | 193197 | 9 | 21466 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,9,M.C.G. | 2771774 | 47 | 58974 | 547228 | 6 | 91205,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,10,Manuka Oval | 30526 | 3 | 10175 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,11,Marrara Oval | 20088 | 2 | 10044 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,12,Norwood Oval | 18386 | 2 | 9193 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,13,Perth Stadium | 949822 | 22 | 43174 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,14,S.C.G. | 361063 | 11 | 32824 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,15,Summit Sports Park | 7329 | 1 | 7329 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,16,Sydney Showground | 82344 | 8 | 10293 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,17,Traeger Park | 3413 | 1 | 3413 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,1,18,York Park | 42741 | 4 | 10685 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,2,0,Breakdowns,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,2,2,H&A | 18 | 19 | 35 | 63 | 38 | 10 | 11 | 4 | 8 | 1 |  |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,2,3,Finals |  |  |  | 2 | 1 |  | 1 |  |  | 4 | 1 |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,2,4,Totals | 18 | 19 | 35 | 65 | 39 | 10 | 12 | 4 | 8 | 5 | 1 |  | ,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,0,Crowds by Round,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,2,"Round 1 | 392248 | 9 | 43,583",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,3,"Round 2 | 373541 | 9 | 41,505",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,4,"Round 3 | 359456 | 9 | 39,940",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,5,"Round 4 | 362144 | 9 | 40,238",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,6,"Round 5 | 268287 | 9 | 29,810",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,7,"Round 6 | 357461 | 9 | 39,718",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,8,"Round 7 | 335565 | 9 | 37,285",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,9,"Round 8 | 283580 | 9 | 31,509",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,10,"Round 9 | 315505 | 9 | 35,056",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,11,"Round 10 | 313076 | 9 | 34,786",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,12,"Round 11 | 270432 | 9 | 30,048",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,13,"Round 12 | 228746 | 7 | 32,678",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,14,"Round 13 | 347636 | 8 | 43,455",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,15,"Round 14 | 189627 | 6 | 31,605",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,16,"Round 15 | 203204 | 6 | 33,867",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,17,"Round 16 | 289527 | 9 | 32,170",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,18,"Round 17 | 297718 | 9 | 33,080",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,19,"Round 18 | 303290 | 9 | 33,699",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,20,"Round 19 | 320653 | 9 | 35,628",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,21,"Round 20 | 333227 | 9 | 37,025",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,22,"Round 21 | 297103 | 9 | 33,011",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,23,"Round 22 | 375943 | 9 | 41,771",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,24,"Round 23 | 324826 | 9 | 36,092",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,25,"Round 24 | 331889 | 9 | 36,877",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,3,26,"Finals | 664780 | 9 | 73,864",https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,1,95179 | Collingwood v Essendon | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,2,88084 | Richmond v Carlton | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,3,86785 | Collingwood v Carlton | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,4,86595 | Geelong v Collingwood | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,5,85241 | Collingwood v Richmond | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,6,83985 | Melbourne v Richmond | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,7,83638 | Carlton v Essendon | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,8,83578 | Melbourne v Collingwood | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,9,80354 | Carlton v Collingwood | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,10,78749 | Collingwood v Geelong | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,11,78300 | Essendon v Richmond | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,12,74344 | Essendon v Collingwood | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,13,71463 | Collingwood v Sydney | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,14,69255 | St Kilda v Essendon | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,15,68691 | Hawthorn v Essendon | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,16,68577 | Carlton v Melbourne | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,17,67457 | Essendon v Geelong | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,18,66337 | Hawthorn v Carlton | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,19,65930 | Collingwood v Adelaide | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,4,20,65335 | Geelong v Hawthorn | M.C.G. | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,1,3413 | Melbourne v Greater Western Sydney | Traeger Park | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,2,4378 | North Melbourne v Gold Coast | Bellerive Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,3,5025 | North Melbourne v Greater Western Sydney | Bellerive Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,4,6310 | North Melbourne v Port Adelaide | Bellerive Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,5,7329 | Brisbane Lions v North Melbourne | Summit Sports Park | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,6,7508 | Greater Western Sydney v St Kilda | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,7,8034 | North Melbourne v Melbourne | Bellerive Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,8,8169 | Greater Western Sydney v Adelaide | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,9,8633 | Greater Western Sydney v Fremantle | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,10,9007 | Greater Western Sydney v Hawthorn | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,11,9057 | Greater Western Sydney v Hawthorn | Norwood Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,12,9080 | Western Bulldogs v Greater Western Sydney | Eureka Stadium | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,13,9135 | Hawthorn v West Coast | York Park | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,14,9316 | Gold Coast v Western Bulldogs | Marrara Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,15,9329 | Fremantle v Gold Coast | Norwood Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,16,9672 | Gold Coast v North Melbourne | Carrara | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,17,9691 | Greater Western Sydney v Carlton | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,18,9723 | Greater Western Sydney v Richmond | Sydney Showground | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,19,10026 | Greater Western Sydney v Gold Coast | Manuka Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,5,20,10039 | Greater Western Sydney v Western Bulldogs | Manuka Oval | 2023,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2024,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,2,Adelaide Oval | 1083827 | 27 | 40142 | 101354 | 2 | 50677,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,3,Bellerive Oval | 26734 | 4 | 6684 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,4,Carrara | 152275 | 9 | 16919 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,5,Docklands | 1409190 | 43 | 32772 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,6,Eureka Stadium | 19976 | 2 | 9988 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,7,Gabba | 339499 | 11 | 30864 | 35660 | 1 | 35660,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,8,Kardinia Park | 285002 | 9 | 31667 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,9,M.C.G. | 2745628 | 47 | 58418 | 290907 | 3 | 96969,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,10,Manuka Oval | 38796 | 3 | 12932 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,11,Marrara Oval | 19148 | 2 | 9574 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,12,Norwood Oval | 18462 | 2 | 9231 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,13,Perth Stadium | 1024374 | 22 | 46562 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,14,S.C.G. | 420226 | 11 | 38202 | 87242 | 2 | 43621,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,15,Summit Sports Park | 18562 | 2 | 9281 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,16,Sydney Showground | 96225 | 8 | 12028 | 18357 | 1 | 18357,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,17,Traeger Park | 6109 | 1 | 6109 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,1,18,York Park | 49218 | 4 | 12305 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,2,0,Breakdowns,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,2,2,H&A | 14 | 27 | 25 | 55 | 47 | 17 | 5 | 7 | 8 | 2 |  |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,2,3,Finals |  | 1 |  | 1 | 2 | 2 |  |  |  | 2 | 1 |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,2,4,Totals | 14 | 28 | 25 | 56 | 49 | 19 | 5 | 7 | 8 | 4 | 1 |  | ,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,0,Crowds by Round,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,2,"Round 1 | 116700 | 4 | 29,175",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,3,"Round 2 | 414253 | 9 | 46,028",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,4,"Round 3 | 293185 | 8 | 36,648",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,5,"Round 4 | 350264 | 8 | 43,783",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,6,"Round 5 | 264831 | 9 | 29,426",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,7,"Round 6 | 280390 | 8 | 35,049",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,8,"Round 7 | 330926 | 8 | 41,366",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,9,"Round 8 | 408433 | 9 | 45,381",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,10,"Round 9 | 403452 | 9 | 44,828",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,11,"Round 10 | 309773 | 9 | 34,419",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,12,"Round 11 | 297019 | 9 | 33,002",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,13,"Round 12 | 343926 | 9 | 38,214",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,14,"Round 13 | 226364 | 7 | 32,338",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,15,"Round 14 | 359341 | 8 | 44,918",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,16,"Round 15 | 230312 | 6 | 38,385",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,17,"Round 16 | 238082 | 6 | 39,680",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,18,"Round 17 | 325432 | 9 | 36,159",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,19,"Round 18 | 311140 | 9 | 34,571",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,20,"Round 19 | 327101 | 9 | 36,345",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,21,"Round 20 | 308279 | 9 | 34,253",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,22,"Round 21 | 320324 | 9 | 35,592",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,23,"Round 22 | 331553 | 9 | 36,839",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,24,"Round 23 | 319030 | 9 | 35,448",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,25,"Round 24 | 343147 | 9 | 38,127",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,26,"Round 25 | 299994 | 9 | 33,333",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,3,27,"Finals | 533520 | 9 | 59,280",https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,1,93644 | Essendon v Collingwood | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,2,92311 | Richmond v Hawthorn | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,3,88510 | Essendon v Carlton | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,4,88362 | Carlton v Collingwood | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,5,87775 | Geelong v Carlton | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,6,86879 | Collingwood v Carlton | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,7,84773 | Carlton v Hawthorn | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,8,84659 | Collingwood v Melbourne | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,9,83881 | Carlton v Richmond | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,10,81711 | Collingwood v Essendon | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,11,79359 | Richmond v Essendon | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,12,78933 | Collingwood v Sydney | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,13,75218 | Carlton v Geelong | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,14,74171 | Hawthorn v Collingwood | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,15,73805 | Essendon v Hawthorn | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,16,73435 | Collingwood v Geelong | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,17,72840 | Richmond v Melbourne | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,18,69517 | St Kilda v Collingwood | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,19,67020 | Hawthorn v Geelong | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,4,20,65834 | Collingwood v Port Adelaide | M.C.G. | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,1,4705 | North Melbourne v Port Adelaide | Bellerive Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,2,5365 | North Melbourne v Adelaide | Bellerive Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,3,6109 | Melbourne v Fremantle | Traeger Park | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,4,6619 | North Melbourne v West Coast | Bellerive Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,5,7036 | Gold Coast v North Melbourne | Marrara Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,6,7747 | Greater Western Sydney v Western Bulldogs | Sydney Showground | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,7,8013 | Greater Western Sydney v Gold Coast | Sydney Showground | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,8,8034 | Greater Western Sydney v North Melbourne | Sydney Showground | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,9,8914 | Greater Western Sydney v Port Adelaide | Sydney Showground | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,10,9037 | Brisbane Lions v North Melbourne | Norwood Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,11,9225 | West Coast v Sydney | Summit Sports Park | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,12,9337 | Gold Coast v Greater Western Sydney | Summit Sports Park | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,13,9425 | Richmond v St Kilda | Norwood Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,14,9752 | Western Bulldogs v Gold Coast | Eureka Stadium | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,15,10045 | North Melbourne v Geelong | Bellerive Oval | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,16,10224 | Western Bulldogs v Greater Western Sydney | Eureka Stadium | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,17,10801 | Greater Western Sydney v Fremantle | Sydney Showground | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,18,11146 | Hawthorn v Fremantle | York Park | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,19,11392 | Hawthorn v North Melbourne | York Park | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,5,20,11440 | Gold Coast v West Coast | Carrara | 2024,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2025,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,2,Adelaide Oval | 1119114 | 27 | 41449 | 104192 | 2 | 52096,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,3,Barossa Park | 19345 | 2 | 9673 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,4,Bellerive Oval | 18571 | 2 | 9286 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,5,Carrara | 150339 | 9 | 16704 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,6,Docklands | 1340134 | 43 | 31166 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,7,Eureka Stadium | 4814 | 1 | 4814 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,8,Gabba | 336583 | 11 | 30598 | 36628 | 1 | 36628,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,9,Hands Oval | 12715 | 1 | 12715 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,10,Kardinia Park | 301084 | 10 | 30108 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,11,M.C.G. | 2738440 | 47 | 58265 | 381976 | 4 | 95494,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,12,Manuka Oval | 32992 | 3 | 10997 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,13,Marrara Oval | 22130 | 2 | 11065 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,14,Norwood Oval | 18477 | 2 | 9239 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,15,Perth Stadium | 1003083 | 23 | 43612 | 57507 | 1 | 57507,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,16,S.C.G. | 377046 | 11 | 34277 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,17,Sydney Showground | 99293 | 8 | 12412 | 20634 | 1 | 20634,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,18,Traeger Park | 6721 | 1 | 6721 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,1,19,York Park | 55209 | 4 | 13802 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,2,0,Breakdowns,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,2,2,H&A | 11 | 26 | 34 | 53 | 43 | 16 | 10 | 6 | 7 | 1 |  |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,2,3,Finals |  |  | 1 | 1 |  | 3 |  |  | 1 | 2 | 1 |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,2,4,Totals | 11 | 26 | 35 | 54 | 43 | 19 | 10 | 6 | 8 | 3 | 1 |  | ,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,0,Crowds by Round,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,2,"Round 1 | 104292 | 4 | 26,073",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,3,"Round 2 | 431505 | 9 | 47,945",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,4,"Round 3 | 364117 | 8 | 45,515",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,5,"Round 4 | 249482 | 7 | 35,640",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,6,"Round 5 | 288122 | 8 | 36,015",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,7,"Round 6 | 269506 | 9 | 29,945",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,8,"Round 7 | 371835 | 9 | 41,315",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,9,"Round 8 | 405983 | 9 | 45,109",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,10,"Round 9 | 366530 | 9 | 40,726",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,11,"Round 10 | 335884 | 9 | 37,320",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,12,"Round 11 | 337352 | 9 | 37,484",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,13,"Round 12 | 375301 | 9 | 41,700",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,14,"Round 13 | 216118 | 7 | 30,874",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,15,"Round 14 | 323361 | 8 | 40,420",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,16,"Round 15 | 233346 | 7 | 33,335",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,17,"Round 16 | 254572 | 7 | 36,367",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,18,"Round 17 | 188935 | 7 | 26,991",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,19,"Round 18 | 341085 | 9 | 37,898",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,20,"Round 19 | 307847 | 9 | 34,205",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,21,"Round 20 | 315620 | 9 | 35,069",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,22,"Round 21 | 327878 | 9 | 36,431",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,23,"Round 22 | 308318 | 9 | 34,258",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,24,"Round 23 | 305464 | 9 | 33,940",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,25,"Round 24 | 304629 | 9 | 33,848",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,26,"Round 25 | 329008 | 9 | 36,556",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,3,27,"Finals | 600937 | 9 | 66,771",https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,1,92044 | Collingwood v Essendon | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,2,88746 | Geelong v Hawthorn | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,3,83706 | Collingwood v Hawthorn | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,4,82514 | Collingwood v Geelong | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,5,82326 | Collingwood v Brisbane Lions | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,6,82058 | Collingwood v Carlton | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,7,80735 | Hawthorn v Essendon | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,8,80009 | Richmond v Carlton | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,9,78027 | Western Bulldogs v Collingwood | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,10,77761 | Melbourne v Collingwood | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,11,76051 | Essendon v Richmond | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,12,75827 | Carlton v Collingwood | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,13,74280 | Carlton v Essendon | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,14,71635 | Melbourne v Richmond | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,15,68515 | Hawthorn v Collingwood | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,16,67697 | Collingwood v Adelaide | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,17,67658 | Carlton v Geelong | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,18,65680 | St Kilda v Carlton | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,19,63282 | Collingwood v Port Adelaide | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,4,20,62735 | Carlton v Hawthorn | M.C.G. | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,1,4814 | Western Bulldogs v Port Adelaide | Eureka Stadium | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,2,6721 | Melbourne v St Kilda | Traeger Park | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,3,7395 | North Melbourne v Brisbane Lions | Bellerive Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,4,8092 | Greater Western Sydney v Fremantle | Sydney Showground | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,5,9005 | Greater Western Sydney v Port Adelaide | Manuka Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,6,9231 | Greater Western Sydney v West Coast | Sydney Showground | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,7,9235 | St Kilda v Greater Western Sydney | Norwood Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,8,9242 | Western Bulldogs v Brisbane Lions | Norwood Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,9,9317 | North Melbourne v Gold Coast | Barossa Park | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,10,9770 | Greater Western Sydney v Richmond | Sydney Showground | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,11,9816 | Gold Coast v Western Bulldogs | Marrara Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,12,10028 | Richmond v Fremantle | Barossa Park | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,13,10504 | Greater Western Sydney v Gold Coast | Sydney Showground | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,14,10563 | Greater Western Sydney v St Kilda | Sydney Showground | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,15,11176 | North Melbourne v Richmond | Bellerive Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,16,11750 | Gold Coast v Fremantle | Carrara | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,17,11753 | Greater Western Sydney v North Melbourne | Manuka Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,18,12234 | Greater Western Sydney v Western Bulldogs | Manuka Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,19,12314 | Gold Coast v Hawthorn | Marrara Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,5,20,12715 | North Melbourne v West Coast | Hands Oval | 2025,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2026,1,0, | Home & Away | Finals,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,1,Venue | Attendance | GM | Ave. | Attendance | GM | Ave.,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,2,Adelaide Oval | 1130195 | 27 | 41859 | 51370 | 1 | 51370,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,3,Barossa Park | 21121 | 2 | 10561 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,4,Bellerive Oval | 10200 | 1 | 10200 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,5,Carrara | 157303 | 9 | 17478 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,6,Docklands | 1441777 | 46 | 31343 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,7,Gabba | 346017 | 11 | 31456 | 36026 | 1 | 36026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,8,Hands Oval | 13331 | 1 | 13331 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,9,Kardinia Park | 294015 | 10 | 29402 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,10,M.C.G. | 2621041 | 46 | 56979 | 467307 | 5 | 93461,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,11,Manuka Oval | 30267 | 3 | 10089 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,12,Marrara Oval | 22646 | 2 | 11323 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,13,Norwood Oval | 18662 | 2 | 9331 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,14,Perth Stadium | 1104532 | 23 | 48023 | 119171 | 2 | 59586,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,15,S.C.G. | 422654 | 11 | 38423 | 82390 | 2 | 41195,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,16,Sydney Showground | 97592 | 8 | 12199 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,17,Traeger Park | 6374 | 1 | 6374 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,1,18,York Park | 35372 | 4 | 8843 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,2,0,Breakdowns,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,2,1,Type | 0-10K | 10-20K | 20-30K | 30-40K | 40-50K | 50-60K | 60-70K | 70-80K | 80-90K | 90-100K | 100-110K | 110-120K | 120-130K,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,2,2,H&A | 12 | 23 | 33 | 48 | 51 | 17 | 8 | 8 | 5 | 2 |  |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,2,3,Finals |  |  |  | 2 | 1 | 3 |  |  | 1 | 3 | 1 |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,2,4,Totals | 12 | 23 | 33 | 50 | 52 | 20 | 8 | 8 | 6 | 5 | 1 |  | ,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,0,Crowds by Round,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,1,Round | Total | Games | Ave.,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,2,"Round 1 | 190522 | 5 | 38,104",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,3,"Round 2 | 384544 | 9 | 42,727",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,4,"Round 3 | 264615 | 7 | 37,802",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,5,"Round 4 | 270780 | 7 | 38,683",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,6,"Round 5 | 362173 | 8 | 45,272",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,7,"Round 6 | 270018 | 9 | 30,002",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,8,"Round 7 | 389652 | 9 | 43,295",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,9,"Round 8 | 366941 | 9 | 40,771",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,10,"Round 9 | 358450 | 9 | 39,828",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,11,"Round 10 | 289353 | 9 | 32,150",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,12,"Round 11 | 324020 | 9 | 36,002",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,13,"Round 12 | 361690 | 9 | 40,188",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,14,"Round 13 | 252420 | 7 | 36,060",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,15,"Round 14 | 390752 | 8 | 48,844",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,16,"Round 15 | 196182 | 7 | 28,026",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,17,"Round 16 | 247683 | 7 | 35,383",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,18,"Round 17 | 306659 | 7 | 43,808",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,19,"Round 18 | 267800 | 9 | 29,756",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,20,"Round 19 | 339476 | 9 | 37,720",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,21,"Round 20 | 314884 | 9 | 34,987",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,22,"Round 21 | 327011 | 9 | 36,335",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,23,"Round 22 | 296443 | 9 | 32,938",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,24,"Round 23 | 312005 | 9 | 34,667",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,25,"Round 24 | 337623 | 9 | 37,514",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,26,"Round 25 | 351403 | 9 | 39,045",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,3,27,"Finals | 756264 | 11 | 68,751",https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,0,Highest Home & Away Crowds,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,1,92231 | Essendon v Collingwood | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,2,90028 | Collingwood v West Coast | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,3,88019 | Collingwood v Melbourne | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,4,84712 | Hawthorn v Geelong | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,5,83885 | Collingwood v Carlton | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,6,83166 | Geelong v Collingwood | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,7,82528 | St Kilda v Collingwood | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,8,78815 | Richmond v Essendon | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,9,78058 | Carlton v Collingwood | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,10,76745 | Essendon v Carlton | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,11,76632 | Collingwood v Hawthorn | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,12,76186 | Hawthorn v Collingwood | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,13,74313 | Carlton v Richmond | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,14,71384 | Essendon v Hawthorn | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,15,70314 | Carlton v Hawthorn | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,16,68557 | Melbourne v Hawthorn | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,17,67763 | Carlton v Melbourne | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,18,67364 | Richmond v Melbourne | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,19,66846 | Collingwood v Brisbane Lions | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,4,20,62482 | Collingwood v Adelaide | M.C.G. | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,0,Lowest Home & Away Crowds,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,1,5814 | Greater Western Sydney v Gold Coast | Manuka Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,2,6374 | Melbourne v Greater Western Sydney | Traeger Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,3,7345 | Greater Western Sydney v West Coast | Sydney Showground | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,4,8263 | Hawthorn v Gold Coast | York Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,5,8312 | Hawthorn v Adelaide | York Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,6,8394 | Greater Western Sydney v Brisbane Lions | Sydney Showground | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,7,9149 | Greater Western Sydney v St Kilda | Sydney Showground | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,8,9228 | Sydney v Gold Coast | Norwood Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,9,9377 | Hawthorn v Melbourne | York Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,10,9416 | Greater Western Sydney v Essendon | Sydney Showground | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,11,9420 | Hawthorn v North Melbourne | York Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,12,9434 | Geelong v West Coast | Norwood Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,13,10200 | Richmond v Brisbane Lions | Bellerive Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,14,10508 | Greater Western Sydney v Richmond | Barossa Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,15,10613 | North Melbourne v Brisbane Lions | Barossa Park | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,16,10672 | Gold Coast v St Kilda | Marrara Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,17,11856 | Greater Western Sydney v Fremantle | Manuka Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,18,11974 | Gold Coast v Port Adelaide | Marrara Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,19,12597 | Greater Western Sydney v North Melbourne | Manuka Oval | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,5,20,13281 | Greater Western Sydney v Geelong | Sydney Showground | 2026,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00

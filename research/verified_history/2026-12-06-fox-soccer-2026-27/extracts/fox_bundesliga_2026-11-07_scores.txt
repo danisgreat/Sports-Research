@@ -1,0 +1,8 @@
+# Fox Sports bundesliga scoreboard 2026-11-07: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-07
+# Original page SHA-256 e72f662ffba1a9fee170d9fb1d4edff96da1b6a0f85050601f96d494d15f22d9 (193580 B), retrieved 2026-12-06T03:23:03+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912618	2026-11-07	Borussia Dortmund (DOR, 6-3-0) 2 - 1 SV 07 Elversberg (ELV, 4-1-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-dortmund-vs-sv-elversberg-nov-07-2026-game-boxscore-912618
+FOX:SOC:912619	2026-11-07	RB Leipzig (RBL, 6-0-3) 5 - 2 FC Augsburg (AUG, 2-3-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-rb-leipzig-vs-fc-augsburg-nov-07-2026-game-boxscore-912619
+FOX:SOC:912620	2026-11-07	VfB Stuttgart (SGT, 4-0-5) 1 - 0 SV Werder Bremen (BRE, 4-3-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-vfb-stuttgart-vs-werder-bremen-nov-07-2026-game-boxscore-912620
+FOX:SOC:912623	2026-11-07	1. FSV Mainz 05 (MAI, 3-1-5) 1 - 2 FC Bayern München (MUN, 6-3-0)	FINAL	https://www.foxsports.com/soccer/bundesliga-fsv-mainz-05-vs-bayern-munich-nov-07-2026-game-boxscore-912623
+FOX:SOC:912626	2026-11-07	SC Paderborn 07 (PAD, 2-4-3) 2 - 2 Eintracht Frankfurt (EF, 3-3-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-paderborn-vs-eintracht-fran-nov-07-2026-game-boxscore-912626

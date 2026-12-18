@@ -1,0 +1,41 @@
+game_id,source_table,sport,competition,game_date,home,away,home_score,away_score,tier,prio,query,qid,p2
+120646,rugby_league/data/games.csv,rugby league,NRLW,2026-07-18,Canterbury Bankstown (W) Bulldogs,Cronulla Sutherland (W) Sharks,24.0,18.0,rl_NRLW,1,Canterbury Bankstown Bulldogs v Cronulla Sutherland Sharks NRLW 18 July 2026 match report,216,5.0
+120660,rugby_league/data/games.csv,rugby league,NRLW,2026-08-02,Warriors (W),Gold Coast (W) Titans,16.0,18.0,rl_NRLW,1,Warriors v Gold Coast Titans NRLW 2 August 2026 match report,217,5.0
+120674,rugby_league/data/games.csv,rugby league,NRLW,2026-08-22,Newcastle (W) Knights,Wests Tigers (W),26.0,27.0,rl_NRLW,1,Newcastle Knights v Wests Tigers NRLW 22 August 2026 match report,218,5.0
+120688,rugby_league/data/games.csv,rugby league,NRLW,2026-09-05,Newcastle (W) Knights,Canterbury Bankstown (W) Bulldogs,56.0,22.0,rl_NRLW,1,Newcastle Knights v Canterbury Bankstown Bulldogs NRLW 5 September 2026 match report,219,5.0
+127671,rugby_league/data/games.csv,rugby league,NRLW,2026-10-04,Sydney (W) Roosters,Brisbane (W) Broncos,30.0,6.0,rl_NRLW,1,Sydney Roosters v Brisbane Broncos NRLW 4 October 2026 match report,220,5.0
+120413,rugby_league/data/games.csv,rugby league,Women's State of Origin,2026-04-30,New South Wales (W),Queensland (W),11.0,6.0,rl_State_of_Origin,1,New South Wales v Queensland Women's State of Origin 30 April 2026 match report,221,5.0
+120414,rugby_league/data/games.csv,rugby league,Women's State of Origin,2026-05-14,Queensland (W),New South Wales (W),10.0,14.0,rl_State_of_Origin,1,Queensland v New South Wales Women's State of Origin 14 May 2026 match report,222,5.0
+120410,rugby_league/data/games.csv,rugby league,State of Origin,2026-05-27,Blues,Maroons,22.0,20.0,rl_State_of_Origin,1,Blues v Maroons State of Origin 27 May 2026 match report,223,5.0
+120415,rugby_league/data/games.csv,rugby league,Women's State of Origin,2026-05-28,Queensland (W),New South Wales (W),4.0,12.0,rl_State_of_Origin,1,Queensland v New South Wales Women's State of Origin 28 May 2026 match report,224,5.0
+120411,rugby_league/data/games.csv,rugby league,State of Origin,2026-06-17,Blues,Maroons,24.0,44.0,rl_State_of_Origin,1,Blues v Maroons State of Origin 17 June 2026 match report,225,5.0
+120412,rugby_league/data/games.csv,rugby league,State of Origin,2026-07-08,Maroons,Blues,12.0,30.0,rl_State_of_Origin,1,Maroons v Blues State of Origin 8 July 2026 match report,226,5.0
+293121,rugby_r2/data/games.csv,rugby union,Currie Cup,2026-07-17,Pumas,Sharks XV,24,26,ru_Currie Cup,1,Pumas v Sharks XV Currie Cup 17 July 2026 match report,227,5.0
+293138,rugby_r2/data/games.csv,rugby union,Currie Cup,2026-08-14,Griquas,Sharks XV,55,21,ru_Currie Cup,1,Griquas v Sharks XV Currie Cup 14 August 2026 match report,228,5.0
+293151,rugby_r2/data/games.csv,rugby union,Currie Cup,2026-09-12,Griquas,Pumas,23,16,ru_Currie Cup,1,Griquas v Pumas Currie Cup 12 September 2026 match report,229,5.0
+292828,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-07-30,Waikato,Bay of Plenty,38,26,ru_Hilux NPC,1,Waikato v Bay of Plenty NPC 30 July 2026 match report,230,5.0
+292847,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-08-16,Southland Stags,Waikato,32,31,ru_Hilux NPC,1,Southland Stags v Waikato NPC 16 August 2026 match report,231,5.0
+292866,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-05,Tasman Mako,Wellington,42,28,ru_Hilux NPC,1,Tasman Mako v Wellington NPC 5 September 2026 match report,232,5.0
+292885,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-09-25,Auckland,Manawatu,34,40,ru_Hilux NPC,1,Auckland v Manawatu NPC 25 September 2026 match report,233,5.0
+292904,rugby_r2/data/games.csv,rugby union,Hilux NPC,2026-10-26,Canterbury,Northland,43,24,ru_Hilux NPC,1,Canterbury v Northland NPC 26 October 2026 match report,234,5.0
+291630,rugby_union/data/games.csv,rugby union,Internationals,2026-01-10,Gibraltar,Finland,31,24,ru_Internationals,1,Gibraltar v Finland Internationals 10 January 2026 match report,235,5.0
+290467,rugby_union/data/games.csv,rugby union,Six Nations,2026-02-07,England,Wales,48,7,ru_Internationals,1,England v Wales Six Nations 7 February 2026 match report,236,5.0
+290471,rugby_union/data/games.csv,rugby union,Six Nations,2026-02-21,England,Ireland,21,42,ru_Internationals,1,England v Ireland Six Nations 21 February 2026 match report,237,5.0
+290474,rugby_union/data/games.csv,rugby union,Six Nations,2026-03-06,Ireland,Wales,27,17,ru_Internationals,1,Ireland v Wales Six Nations 6 March 2026 match report,238,5.0
+290478,rugby_union/data/games.csv,rugby union,Six Nations,2026-03-14,Wales,Italy,31,17,ru_Internationals,1,Wales v Italy Six Nations 14 March 2026 match report,239,5.0
+292412,rugby_union/data/games.csv,rugby union,Internationals,2026-04-03,Czech Republic,Mexico,54,27,ru_Internationals,1,Czech Republic v Mexico Internationals 3 April 2026 match report,240,5.0
+292415,rugby_union/data/games.csv,rugby union,Internationals,2026-05-02,Zimbabwe,Zambia,17,7,ru_Internationals,1,Zimbabwe v Zambia Internationals 2 May 2026 match report,241,5.0
+295001,rugby_union/data/games.csv,rugby union,Internationals,2026-08-08,Argentina,Springboks,10,17,ru_Internationals,1,Argentina v Springboks Internationals 8 August 2026 match report,242,5.0
+291621,rugby_union/data/games.csv,rugby union,New Zealand tour,2026-08-15,Bulls,All Blacks,19,50,ru_Internationals,1,Bulls v All Blacks New Zealand tour 15 August 2026 match report,243,5.0
+291623,rugby_union/data/games.csv,rugby union,New Zealand tour,2026-08-25,Lions,All Blacks,35,41,ru_Internationals,1,Lions v All Blacks New Zealand tour 25 August 2026 match report,244,5.0
+295005,rugby_union/data/games.csv,rugby union,Internationals,2026-09-05,Argentina,Wallabies,28,28,ru_Internationals,1,Argentina v Wallabies Internationals 5 September 2026 match report,245,5.0
+294850,rugby_union/data/games.csv,rugby union,Pacific Nations Cup,2026-09-12,Fiji,Canada,45,29,ru_Internationals,1,Fiji v Canada Pacific Nations Cup 12 September 2026 match report,246,5.0
+295007,rugby_union/data/games.csv,rugby union,Internationals,2026-09-27,Wallabies,Springboks,42,38,ru_Internationals,1,Wallabies v Springboks Internationals 27 September 2026 match report,247,5.0
+295810,rugby_union/data/games.csv,rugby union,Internationals,2026-10-24,Japan,Fiji,28,34,ru_Internationals,1,Japan v Fiji Internationals 24 October 2026 match report,248,5.0
+293688,rugby_r2/data/games.csv,rugby union,Pro D2,2026-08-27,Biarritz,Nice,36,5,ru_Pro D2,1,Biarritz v Nice Pro D2 27 August 2026 match report,249,5.0
+293714,rugby_r2/data/games.csv,rugby union,Pro D2,2026-09-18,Colomiers,Dax,66,21,ru_Pro D2,1,Colomiers v Dax Pro D2 18 September 2026 match report,250,5.0
+293741,rugby_r2/data/games.csv,rugby union,Pro D2,2026-10-16,USON Nevers,Agen,7,38,ru_Pro D2,1,USON Nevers v Agen Pro D2 16 October 2026 match report,251,5.0
+293765,rugby_r2/data/games.csv,rugby union,Pro D2,2026-11-06,Colomiers,Beziers,53,19,ru_Pro D2,1,Colomiers v Beziers Pro D2 6 November 2026 match report,252,5.0
+292810,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-07-04,Uruguay,Georgia,34,41,ru_World Rugby Nations Cup,1,Uruguay v Georgia World Rugby Nations Cup 4 July 2026 match report,254,5.0
+292816,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-07-11,Uruguay,Romania,36,36,ru_World Rugby Nations Cup,1,Uruguay v Romania World Rugby Nations Cup 11 July 2026 match report,255,5.0
+292823,rugby_union/data/games.csv,rugby union,World Rugby Nations Cup,2026-07-18,Uruguay,Hong Kong China,40,42,ru_World Rugby Nations Cup,1,Uruguay v Hong Kong China World Rugby Nations Cup 18 July 2026 match report,256,5.0

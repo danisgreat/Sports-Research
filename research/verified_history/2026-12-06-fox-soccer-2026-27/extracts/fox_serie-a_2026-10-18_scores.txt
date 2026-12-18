@@ -1,0 +1,7 @@
+# Fox Sports serie-a scoreboard 2026-10-18: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-10-18
+# Original page SHA-256 b2900e820f931ec08b9b09fef3e1693669eeeb54e2f29e9ecb4435d3a78d10e1 (191969 B), retrieved 2026-12-06T03:19:23+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869446	2026-10-18	ACF Fiorentina (FIO, 1-1-5) 1 - 3 Como 1907 (COM, 4-2-1)	FINAL	https://www.foxsports.com/soccer/serie-a-fiorentina-vs-como-1907-oct-18-2026-game-boxscore-869446
+FOX:SOC:869448	2026-10-18	Juventus FC (JUV, 3-2-2) 0 - 3 SS Lazio (LAZ, 6-1-0)	FINAL	https://www.foxsports.com/soccer/serie-a-juventus-vs-lazio-oct-18-2026-game-boxscore-869448
+FOX:SOC:869449	2026-10-18	AC Milan (MIL, 4-3-0) 3 - 2 Atalanta BC (ATA, 3-0-4)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-milan-vs-atalanta-oct-18-2026-game-boxscore-869449
+FOX:SOC:869453	2026-10-18	Udinese Calcio (UDN, 1-1-5) 0 - 3 US Lecce (LEC, 3-0-4)	FINAL	https://www.foxsports.com/soccer/serie-a-udinese-vs-us-lecce-oct-18-2026-game-boxscore-869453

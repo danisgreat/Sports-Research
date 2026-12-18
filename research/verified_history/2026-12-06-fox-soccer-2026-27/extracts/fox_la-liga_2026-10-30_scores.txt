@@ -1,0 +1,4 @@
+# Fox Sports la-liga scoreboard 2026-10-30: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-30
+# Original page SHA-256 675e3f8cd6d3114e26804adcfefb0c70e5d66a6df3b746290398fe5a417b2656 (183568 B), retrieved 2026-12-06T03:21:37+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909060	2026-10-30	Villarreal CF (VIL, 3-3-5) 0 - 1 RCD Espanyol de Barcelona (ESP, 3-2-6)	FINAL	https://www.foxsports.com/soccer/la-liga-villarreal-vs-espanyol-oct-30-2026-game-boxscore-909060

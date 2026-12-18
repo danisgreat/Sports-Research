@@ -1,0 +1,21 @@
+{
+ "afltables": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/afl/data/afltables_player_year.csv",
+  "rows": 4016,
+  "bytes": 1557030,
+  "raw_rows": 58880,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "duplicates_dropped": 0,
+  "season_ne_year": 0
+ },
+ "wafl2026": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/afl/data/wafl2026_player_year.csv",
+  "rows": 397,
+  "bytes": 150708,
+  "raw_rows": 4416,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "duplicates_dropped": 0
+ }
+}

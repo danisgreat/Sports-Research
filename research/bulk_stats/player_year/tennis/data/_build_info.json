@@ -1,0 +1,127 @@
+{
+ "mcp": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/mcp_player_year_surface.csv",
+   "rows": 3918,
+   "bytes": 1938901
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/mcp_player_year_allsurf.csv",
+   "rows": 2519,
+   "bytes": 1248465
+  },
+  "player_match_rows": 11994,
+  "raw_total_rows": 24842,
+  "undated_excluded": 24,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 12820,
+  "duplicates_dropped": 4
+ },
+ "slams2026": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/slams2026_player_year_surface.csv",
+   "rows": 1763,
+   "bytes": 1346348
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/slams2026_player_year_allsurf.csv",
+   "rows": 1763,
+   "bytes": 1343848
+  },
+  "player_match_rows": 3356,
+  "raw_matches": 1679,
+  "undated_excluded": 1,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0
+ },
+ "slams2026_dayfeed": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/slams2026_dayfeed_player_year_surface.csv",
+   "rows": 2562,
+   "bytes": 1271253
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/slams2026_dayfeed_player_year_allsurf.csv",
+   "rows": 2562,
+   "bytes": 1267416
+  },
+  "player_match_rows": 4906,
+  "raw_matches": 1944,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "te_round1": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/te_round1_player_year_surface.csv.gz",
+   "rows": 18579,
+   "bytes": 434010
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/te_round1_player_year_allsurf.csv.gz",
+   "rows": 9427,
+   "bytes": 251236
+  },
+  "player_match_rows": 61110,
+  "raw_matches": 30555,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "te_lower": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/te_lower_player_year_surface.csv.gz",
+   "rows": 43798,
+   "bytes": 1227436
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/te_lower_player_year_allsurf.csv.gz",
+   "rows": 43798,
+   "bytes": 1220657
+  },
+  "player_match_rows": 407816,
+  "raw_matches": 204003,
+  "undated_excluded": 62,
+  "after_cutoff_excluded": 33,
+  "before_2021_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "tml": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/tml_player_year_surface.csv.gz",
+   "rows": 8995,
+   "bytes": 386940
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/tml_player_year_allsurf.csv",
+   "rows": 5655,
+   "bytes": 2355455
+  },
+  "player_match_rows": 29768,
+  "raw_matches": 14884,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "wta_api": {
+  "surface": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/wta_api_player_year_surface.csv.gz",
+   "rows": 27191,
+   "bytes": 1485565
+  },
+  "allsurf": {
+   "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/tennis/data/wta_api_player_year_allsurf.csv.gz",
+   "rows": 18784,
+   "bytes": 1097268
+  },
+  "player_match_rows": 88198,
+  "raw_matches": 35848,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "before_2021_excluded": 0,
+  "not_final_state_excluded": 8,
+  "duplicates_dropped": 0
+ }
+}

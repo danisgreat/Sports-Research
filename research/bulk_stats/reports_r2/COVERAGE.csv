@@ -1,0 +1,33 @@
+sport,competition,games_sampled,games_checked,games_with_1plus_report,games_with_2_reports,hit_rate_of_checked_1plus,hit_rate_of_checked_2
+american football,NFL,29,23,23,22,1.0,0.957
+basketball,NBA,60,16,16,11,1.0,0.688
+cricket,"Asia Cup Rising Stars (50 Overs) (ODI, male)",1,0,0,0,,
+cricket,"Bangladesh tour of South Africa (ODI, male)",2,2,2,0,1.0,0.0
+cricket,"Bangladesh tour of South Africa (Test, male)",1,1,1,1,1.0,1.0
+cricket,"England tour of Australia (T20, male)",5,2,2,1,1.0,0.5
+cricket,"Gelephu Men's T20I Series (T20, male)",1,0,0,0,,
+cricket,"ICC Cricket World Cup Qualifier Play-off (ODI, male)",2,1,1,1,1.0,1.0
+cricket,"ICC Women's Emerging Nations Trophy (T20, female)",3,0,0,0,,
+cricket,"India tour of New Zealand (Test, male)",1,1,1,0,1.0,0.0
+cricket,"International League T20 (T20, male)",7,1,1,1,1.0,1.0
+cricket,"Malaysia Women's T20I Tri-Series (T20, female)",3,0,0,0,,
+cricket,"Nepal Premier League (T20, male)",1,0,0,0,,
+cricket,"Plunket Shield (MDM, male)",3,1,0,0,0.0,0.0
+cricket,"Sheffield Shield (MDM, male)",3,1,1,1,1.0,1.0
+cricket,"Syed Mushtaq Ali Trophy (T20, male)",10,2,0,0,0.0,0.0
+cricket,"Women's Big Bash League (T20, female)",6,2,2,2,1.0,1.0
+ice hockey,NHL,70,32,32,14,1.0,0.438
+rugby league,Men's Internationals,1,1,0,0,0.0,0.0
+rugby union,Gallagher Premiership,4,3,3,0,1.0,0.0
+rugby union,Nations Championship,12,3,3,2,1.0,0.667
+rugby union,Top 14,13,1,0,0,0.0,0.0
+rugby union,United Rugby Championship,8,6,6,0,1.0,0.0
+rugby union,World Rugby Nations Cup,4,2,2,1,1.0,0.5
+soccer,Bundesliga,24,6,5,4,0.833,0.667
+soccer,Champions League,18,8,8,7,1.0,0.875
+soccer,La Liga,20,6,6,3,1.0,0.5
+soccer,Premier League,37,11,11,10,1.0,0.909
+soccer,Serie A,20,6,6,2,1.0,0.333
+tennis,ATP Masters Cup ATP (F),1,1,1,1,1.0,1.0
+tennis,ATP Masters Cup ATP (SF),2,2,2,2,1.0,1.0
+ALL,ALL,372,141,135,86,0.957,0.61

@@ -1,0 +1,10 @@
+# Fox Sports premier-league scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-12-05
+# Original page SHA-256 c556b56e2837fe03bfc4cc7f084013883c3cf16c6b9b6bf5f2c2c4af45555a3e (205019 B), retrieved 2026-12-06T03:28:15+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891196	2026-12-05	Aston Villa FC (AVL, 4-7-3) 3 - 3 Crystal Palace FC (CRY, 2-2-10)	FINAL	https://www.foxsports.com/soccer/premier-league-aston-villa-vs-crystal-palace-dec-05-2026-game-boxscore-891196
+FOX:SOC:891197	2026-12-05	AFC Bournemouth (BOU, 6-4-4) 0 - 2 Hull City AFC (HUL, 5-6-3)	FINAL	https://www.foxsports.com/soccer/premier-league-bournemouth-vs-hull-city-dec-05-2026-game-boxscore-891197
+FOX:SOC:891198	2026-12-05	Brentford FC (BRE, 5-7-2) 1 - 1 Manchester City FC (MCI, 8-3-3)	FINAL	https://www.foxsports.com/soccer/premier-league-brentford-vs-man-city-dec-05-2026-game-boxscore-891198
+FOX:SOC:891199	2026-12-05	Chelsea FC (CHE, 7-1-6) 3 - 0 Liverpool FC (LIV, 7-4-3)	FINAL	https://www.foxsports.com/soccer/premier-league-chelsea-vs-liverpool-dec-05-2026-game-boxscore-891199
+FOX:SOC:891201	2026-12-05	Leeds United FC (LEE, 6-5-3) 2 - 1 Ipswich Town FC (IPS, 3-3-8)	FINAL	https://www.foxsports.com/soccer/premier-league-leeds-united-vs-ipswich-town-dec-05-2026-game-boxscore-891201
+FOX:SOC:891202	2026-12-05	Manchester United FC (MUN, 2-5-7) 3 - 1 Coventry City FC (COV, 5-0-9)	FINAL	https://www.foxsports.com/soccer/premier-league-manchester-utd-vs-coventry-city-dec-05-2026-game-boxscore-891202
+FOX:SOC:891204	2026-12-05	Nottingham Forest FC (NF, 3-5-6) 0 - 0 Brighton & Hove Albion FC (BHA, 7-3-4)	FINAL	https://www.foxsports.com/soccer/premier-league-nottingham-vs-brighton-dec-05-2026-game-boxscore-891204

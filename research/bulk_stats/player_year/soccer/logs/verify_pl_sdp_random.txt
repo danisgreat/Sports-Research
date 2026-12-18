@@ -1,0 +1,23 @@
+verify pl_sdp [random sample]: 20 rows (seed 20261212) of 5441 output rows, columns compared: 11
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Newcastle United | player_name=Joelinton | source_player_id=180974
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2024 | team=Manchester United | player_name=Christian Eriksen | source_player_id=80607
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Tottenham Hotspur | player_name=Pape Matar Sarr | source_player_id=482442
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Norwich City | player_name=Kenny McLean | source_player_id=78607
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2022 | team=Manchester City | player_name=Julián Álvarez | source_player_id=461358
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Aston Villa | player_name=Leon Goretzka | source_player_id=119090
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Manchester United | player_name=Lisandro Martínez | source_player_id=221820
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Fulham | player_name=Calvin Bassey | source_player_id=232892
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Bournemouth | player_name=Djordje Petrovic | source_player_id=457569
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Nottingham Forest | player_name=Jair Cunha | source_player_id=575458
+OK   competition=Premier League | season_label=2026-27 | calendar_year=2026 | team=Aston Villa | player_name=Alejandro Garnacho | source_player_id=493105
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2021 | team=Leeds United | player_name=Jack Harrison | source_player_id=221399
+OK   competition=Premier League | season_label=2021-22 | calendar_year=2022 | team=Crystal Palace | player_name=Odsonne Édouard | source_player_id=199670
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2022 | team=Nottingham Forest | player_name=Morgan Gibbs-White | source_player_id=222531
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2024 | team=Everton | player_name=Vitalii Mykolenko | source_player_id=224967
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2025 | team=Manchester City | player_name=Phil Foden | source_player_id=209244
+OK   competition=Premier League | season_label=2022-23 | calendar_year=2023 | team=Chelsea | player_name=Thiago Silva | source_player_id=51090
+OK   competition=Premier League | season_label=2025-26 | calendar_year=2025 | team=Liverpool | player_name=Wataru Endo | source_player_id=158983
+OK   competition=Premier League | season_label=2024-25 | calendar_year=2024 | team=Nottingham Forest | player_name=Jota Silva | source_player_id=510500
+OK   competition=Premier League | season_label=2023-24 | calendar_year=2023 | team=Burnley | player_name=Zeki Amdouni | source_player_id=492831
+cells compared: 220, of which non-blank and non-zero in the output: 103
+RESULT pl_sdp [random]: 20/20 rows equal

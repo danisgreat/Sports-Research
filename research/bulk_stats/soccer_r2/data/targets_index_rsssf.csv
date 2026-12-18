@@ -1,0 +1,35 @@
+competition,competition_code,season,kind,source,url,http_status,raw_path
+FIFA World Cup,WORLD-WC,2026,tournament_page,,https://www.rsssf.org/tables/2026f.html,200,raw/rsssf/tables_2026f.html.gz
+index,,,index,,https://www.rsssf.org/curdom.html,200,raw/rsssf/curdom.html.gz
+index,,,index,,https://www.rsssf.org/recent2025.html,200,raw/rsssf/recent2025.html.gz
+UEFA CL/EL/Conference,UEFA,2024-25,tournament_page,,https://www.rsssf.org/ec/ec202425.html,200,raw/rsssf/ec_ec202425.html.gz
+UEFA CL/EL/Conference,UEFA,2025-26,tournament_page,,https://www.rsssf.org/ec/ec202526.html,404,raw/rsssf/ec_ec202526.html.gz
+UEFA CL/EL/Conference,UEFA,2026-27,tournament_page,,https://www.rsssf.org/ec/ec202627.html,404,raw/rsssf/ec_ec202627.html.gz
+Copa Libertadores,CONMEBOL-CL,2026,tournament_page,,https://www.rsssf.org/sacups/copa2026.html,404,raw/rsssf/sacups_copa2026.html.gz
+Copa Libertadores,CONMEBOL-CL,2025,tournament_page,,https://www.rsssf.org/sacups/copa2025.html,404,raw/rsssf/sacups_copa2025.html.gz
+Copa Libertadores,CONMEBOL-CL,2024,tournament_page,,https://www.rsssf.org/sacups/copa2024.html,200,raw/rsssf/sacups_copa2024.html.gz
+Copa Libertadores,CONMEBOL-CL,overview,overview,,https://www.rsssf.org/sacups/copalib.html,200,raw/rsssf/sacups_copalib.html.gz
+CONCACAF Champions Cup,CONCACAF,2026,tournament_page,,https://www.rsssf.org/tablesc/cacups2026.html,200,raw/rsssf/tablesc_cacups2026.html.gz
+Leagues Cup (MLS-LigaMX),USA-MLS,2019-2026,tournament_page,,https://www.rsssf.org/tabless/subleaguescup.html,200,raw/rsssf/tabless_subleaguescup.html.gz
+UEFA Euro,UEFA-EURO,2024,tournament_page,,https://www.rsssf.org/tables/2024e.html,200,raw/rsssf/tables_2024e.html.gz
+UEFA Euro,UEFA-EURO,overview,overview,,https://www.rsssf.org/tablese/eurochamp.html,200,raw/rsssf/tablese_eurochamp.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),tournament_page,,https://www.rsssf.org/tables/2020e.html,200,raw/rsssf/tables_2020e.html.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),tournament_page,,https://www.rsssf.org/tables/2021e.html,404,raw/rsssf/tables_2021e.html.gz
+Copa America,CONMEBOL-CA,2024,tournament_page,,https://www.rsssf.org/tables/2024sa.html,200,raw/rsssf/tables_2024sa.html.gz
+Copa America,CONMEBOL-CA,overview,overview,,https://www.rsssf.org/tabless/sachamp.html,200,raw/rsssf/tabless_sachamp.html.gz
+Copa America,CONMEBOL-CA,2021,tournament_page,,https://www.rsssf.org/tables/2021sa.html,200,raw/rsssf/tables_2021sa.html.gz
+FIFA World Cup,WORLD-WC,overview,overview,,https://www.rsssf.org/tablesw/worldcup.html,200,raw/rsssf/tablesw_worldcup.html.gz
+FIFA World Cup,WORLD-WC,2022,tournament_page,,https://www.rsssf.org/tables/2022f.html,200,raw/rsssf/tables_2022f.html.gz
+UEFA CL/EL/Conference,UEFA,2023-24,tournament_page,,https://www.rsssf.org/ec/ec202324.html,200,raw/rsssf/ec_ec202324.html.gz
+UEFA CL/EL/Conference,UEFA,2022-23,tournament_page,,https://www.rsssf.org/ec/ec202223.html,200,raw/rsssf/ec_ec202223.html.gz
+UEFA CL/EL/Conference,UEFA,2021-22,tournament_page,,https://www.rsssf.org/ec/ec202122.html,200,raw/rsssf/ec_ec202122.html.gz
+Copa Libertadores,CONMEBOL-CL,2023,tournament_page,,https://www.rsssf.org/sacups/copa2023.html,200,raw/rsssf/sacups_copa2023.html.gz
+Copa Libertadores,CONMEBOL-CL,2022,tournament_page,,https://www.rsssf.org/sacups/copa2022.html,200,raw/rsssf/sacups_copa2022.html.gz
+Copa Libertadores,CONMEBOL-CL,2021,tournament_page,,https://www.rsssf.org/sacups/copa2021.html,200,raw/rsssf/sacups_copa2021.html.gz
+MLS,USA-MLS,current,domestic_page,,https://www.rsssf.org/tablesu/usa2025.html#mls,200,raw/rsssf/tablesu_usa2025.html#mls.gz
+MLS,USA-MLS,2026,domestic_page,,https://www.rsssf.org/tablesu/usa2026.html,404,raw/rsssf/tablesu_usa2026.html.gz
+MLS,USA-MLS,2024,domestic_page,,https://www.rsssf.org/tablesu/usa2024.html,200,raw/rsssf/tablesu_usa2024.html.gz
+MLS,USA-MLS,2023,domestic_page,,https://www.rsssf.org/tablesu/usa2023.html,200,raw/rsssf/tablesu_usa2023.html.gz
+MLS,USA-MLS,2022,domestic_page,,https://www.rsssf.org/tablesu/usa2022.html,200,raw/rsssf/tablesu_usa2022.html.gz
+MLS,USA-MLS,2021,domestic_page,,https://www.rsssf.org/tablesu/usa2021.html,200,raw/rsssf/tablesu_usa2021.html.gz
+MLS,USA-MLS,2025,domestic_page,,https://www.rsssf.org/tablesu/usa2025.html,200,raw/rsssf/tablesu_usa2025.html.gz

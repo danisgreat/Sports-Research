@@ -1,0 +1,25 @@
+[check1] nhl_mirror: team-games 14982, with player rows 14982, exact match to final score 14461 (0.9652); shootout-flagged 1026; +1-to-winner pattern 521; other 0
+          excluding shootout-flagged games: 13948/13956 = 0.9994
+          player goals == team box goals: 14461/14982
+          goalie goals against == opponent final score: 11949/14982; below opponent score 3033 (goalie GA excludes empty-net / shootout goals), above 0
+[check1] fox_nhl: team-games 3924, with player rows 3902, exact match to final score 3741 (0.9587); shootout-flagged 0; +1-to-winner pattern 161; other 0
+          goalie goals against == opponent final score: 3056/3902; below opponent score 846 (goalie GA excludes empty-net / shootout goals), above 0
+[check1] liiga: team-games 5646, with player rows 5646, exact match to final score 5341 (0.9460); shootout-flagged 474; +1-to-winner pattern 247; other 58
+          excluding shootout-flagged games: 5103/5172 = 0.9867
+          player goals == team box goals: 5341/5646
+          goalie goals against == opponent final score: 2717/5646; below opponent score 2926 (goalie GA excludes empty-net / shootout goals), above 3
+[check1] chl: team-games 1286, with player rows 1282, exact match to final score 1278 (0.9969); shootout-flagged 0; +1-to-winner pattern 3; other 1
+          excluding shootout-flagged games: 1278/1282 = 0.9969
+          goalie goals against == opponent final score: 1123/1278; below opponent score 155 (goalie GA excludes empty-net / shootout goals), above 0
+[check1] del: team-games 338, with player rows 338, exact match to final score 337 (0.9970); shootout-flagged 0; +1-to-winner pattern 0; other 1
+          goalie goals against == opponent final score: 273/338; below opponent score 65 (goalie GA excludes empty-net / shootout goals), above 0
+[check1] shl: team-games 4456, with player rows 4456, exact match to final score 4456 (1.0000); shootout-flagged 180; +1-to-winner pattern 0; other 0
+          excluding shootout-flagged games: 4276/4276 = 1.0000
+[check1] output-table goals equal to raw team-game player goals in 77/77 competition-years; non-equal rows:
+[check2] nhl_mirror: 20/20 random rows verified
+[check2] fox_nhl: 20/20 random rows verified
+[check2] liiga: 20/20 random rows verified
+[check2] chl: 20/20 random rows verified
+[check2] del: 20/20 random rows verified
+[check2] shl: 20/20 random rows verified
+[coverage] 130 rows; competitions with NO per-player data: AHL, Czech Extraliga, HockeyAllsvenskan, ICE Hockey League, KHL, NCAA D1, NL

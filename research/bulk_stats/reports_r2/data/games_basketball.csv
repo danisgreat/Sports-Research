@@ -1,0 +1,833 @@
+game_id,source_table,sport,competition,game_date,home,away,score,status,n_links
+106533,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,Detroit Pistons,Boston Celtics,121-113,found,2
+106534,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,New York Knicks,Philadelphia 76Ers,100-106,found,2
+106535,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-20,San Antonio Spurs,Oklahoma City Thunder,104-116,found,2
+106536,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Orlando Magic,Atlanta Hawks,125-132,found,2
+106537,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Washington Wizards,Milwaukee Bucks,128-116,found,2
+106538,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Miami Heat,Minnesota Timberwolves,106-131,found,2
+106539,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Toronto Raptors,Chicago Bulls,135-92,found,2
+106540,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Brooklyn Nets,Charlotte Hornets,103-110,found,2
+106541,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Memphis Grizzlies,Utah Jazz,123-103,found,1
+106542,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,New Orleans Pelicans,Indiana Pacers,120-123,found,2
+106543,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Houston Rockets,Dallas Mavericks,128-110,found,1
+106544,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Los Angeles Lakers,Golden State Warriors,127-105,found,2
+106545,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,Portland Trail Blazers,Phoenix Suns,124-83,found,1
+106546,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-21,La Clippers,Sacramento Kings,121-96,found,2
+106547,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-22,Philadelphia 76Ers,Cleveland Cavaliers,114-106,found,2
+106548,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-22,Oklahoma City Thunder,Denver Nuggets,96-84,found,2
+106549,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Charlotte Hornets,Atlanta Hawks,81-128,found,2
+106550,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Boston Celtics,New York Knicks,107-103,found,2
+106551,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Washington Wizards,Toronto Raptors,102-112,found,2
+106552,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Orlando Magic,Minnesota Timberwolves,93-115,found,2
+106553,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Indiana Pacers,Dallas Mavericks,105-121,found,2
+106554,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Milwaukee Bucks,Chicago Bulls,125-132,found,2
+106555,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Miami Heat,Detroit Pistons,111-128,found,2
+106556,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Utah Jazz,New Orleans Pelicans,120-119,found,2
+106557,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Los Angeles Lakers,La Clippers,125-117,found,1
+106558,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Golden State Warriors,Memphis Grizzlies,108-111,found,2
+106559,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,Sacramento Kings,Portland Trail Blazers,120-128,found,2
+106560,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Charlotte Hornets,Miami Heat,115-110,found,2
+106561,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Philadelphia 76Ers,Milwaukee Bucks,127-116,found,2
+106562,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Cleveland Cavaliers,Brooklyn Nets,125-121,found,2
+106563,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Dallas Mavericks,San Antonio Spurs,106-122,found,2
+106564,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Atlanta Hawks,Houston Rockets,114-121,found,1
+106565,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Chicago Bulls,Washington Wizards,120-124,found,2
+106566,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Denver Nuggets,New Orleans Pelicans,141-135,found,1
+106567,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-24,Phoenix Suns,Golden State Warriors,131-122,found,2
+106568,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Utah Jazz,Los Angeles Lakers,123-132,found,1
+106569,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Brooklyn Nets,Indiana Pacers,109-136,found,2
+106570,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Oklahoma City Thunder,La Clippers,108-101,found,2
+106571,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,New York Knicks,Orlando Magic,102-111,found,2
+106572,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Minnesota Timberwolves,Toronto Raptors,117-94,found,2
+106573,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Philadelphia 76Ers,Detroit Pistons,93-106,found,2
+106574,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-25,Sacramento Kings,Memphis Grizzlies,112-123,found,2
+106575,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Cleveland Cavaliers,Minnesota Timberwolves,127-125,found,2
+106576,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Charlotte Hornets,Washington Wizards,110-103,found,1
+106577,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Boston Celtics,Chicago Bulls,134-99,found,2
+106578,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Miami Heat,Dallas Mavericks,109-113,found,2
+106579,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Oklahoma City Thunder,Phoenix Suns,125-114,found,2
+106580,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Milwaukee Bucks,Indiana Pacers,110-102,found,2
+106581,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Houston Rockets,Atlanta Hawks,120-110,found,1
+106582,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Utah Jazz,Memphis Grizzlies,105-110,found,2
+106583,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-26,Denver Nuggets,Golden State Warriors,114-134,found,2
+106584,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,Boston Celtics,Brooklyn Nets,125-124,found,2
+106585,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,San Antonio Spurs,Sacramento Kings,130-103,found,2
+106586,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,New York Knicks,Detroit Pistons,111-97,found,2
+106587,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-27,Los Angeles Lakers,Portland Trail Blazers,129-136,found,2
+106588,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Cleveland Cavaliers,Washington Wizards,121-111,found,2
+106589,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Atlanta Hawks,Miami Heat,117-129,found,2
+106590,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Indiana Pacers,Philadelphia 76Ers,109-114,found,2
+106591,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Detroit Pistons,Charlotte Hornets,97-89,found,2
+106592,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Toronto Raptors,Orlando Magic,129-99,found,2
+106593,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Milwaukee Bucks,Houston Rockets,100-132,found,2
+106594,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Chicago Bulls,New York Knicks,127-133,found,2
+106595,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Minnesota Timberwolves,Golden State Warriors,114-119,found,2
+106596,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,New Orleans Pelicans,Denver Nuggets,91-104,found,2
+106597,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Utah Jazz,San Antonio Spurs,111-117,found,2
+106598,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,Dallas Mavericks,Oklahoma City Thunder,120-96,found,2
+106599,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-28,La Clippers,Los Angeles Lakers,87-103,found,1
+106600,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,Atlanta Hawks,Cleveland Cavaliers,114-111,found,2
+106601,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,New Orleans Pelicans,Sacramento Kings,132-120,found,2
+106602,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-29,Portland Trail Blazers,Memphis Grizzlies,103-124,found,2
+106603,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Washington Wizards,Charlotte Hornets,95-79,found,2
+106604,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Brooklyn Nets,Detroit Pistons,94-110,found,2
+106605,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Toronto Raptors,Orlando Magic,114-121,found,1
+106606,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Boston Celtics,Chicago Bulls,125-111,found,2
+106607,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Philadelphia 76Ers,New York Knicks,98-93,found,2
+106608,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Minnesota Timberwolves,La Clippers,127-101,found,2
+106609,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Miami Heat,Indiana Pacers,145-125,found,2
+106610,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Dallas Mavericks,Houston Rockets,116-111,found,1
+106611,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Phoenix Suns,Denver Nuggets,120-127,no_report_found,0
+106612,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-30,Golden State Warriors,Los Angeles Lakers,112-95,found,2
+106613,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Utah Jazz,Portland Trail Blazers,90-112,found,2
+106614,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Charlotte Hornets,Philadelphia 76Ers,104-109,found,1
+106615,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,New Orleans Pelicans,Atlanta Hawks,121-99,found,2
+106616,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Milwaukee Bucks,Cleveland Cavaliers,111-136,found,2
+106617,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Memphis Grizzlies,Sacramento Kings,136-105,found,2
+106618,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,San Antonio Spurs,Minnesota Timberwolves,121-111,found,2
+106619,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-31,Houston Rockets,Oklahoma City Thunder,119-98,found,2
+106620,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Orlando Magic,Boston Celtics,97-108,found,2
+106621,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Indiana Pacers,Brooklyn Nets,90-98,found,2
+106622,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Golden State Warriors,La Clippers,124-112,found,2
+106623,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-01,Los Angeles Lakers,Toronto Raptors,131-125,found,2
+106624,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Cleveland Cavaliers,Oklahoma City Thunder,112-117,no_report_found,0
+106625,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Indiana Pacers,Atlanta Hawks,104-108,found,2
+106626,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,New York Knicks,Brooklyn Nets,103-90,found,2
+106627,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Orlando Magic,Washington Wizards,94-103,found,2
+106628,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Charlotte Hornets,Detroit Pistons,91-124,found,2
+106629,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Philadelphia 76Ers,Chicago Bulls,126-107,found,2
+106630,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Dallas Mavericks,Sacramento Kings,100-115,found,2
+106631,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Minnesota Timberwolves,Milwaukee Bucks,112-100,found,2
+106632,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Memphis Grizzlies,New Orleans Pelicans,134-135,found,2
+106633,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Houston Rockets,Boston Celtics,109-93,found,2
+106634,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,San Antonio Spurs,Utah Jazz,119-97,found,2
+106635,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Denver Nuggets,Portland Trail Blazers,110-118,no_report_found,0
+106636,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Los Angeles Lakers,Miami Heat,138-117,found,2
+106637,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,La Clippers,Toronto Raptors,118-125,found,2
+106638,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-02,Golden State Warriors,Phoenix Suns,116-113,found,2
+106639,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Washington Wizards,Atlanta Hawks,105-120,found,2
+106640,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Detroit Pistons,Philadelphia 76Ers,106-112,found,1
+106641,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Brooklyn Nets,Charlotte Hornets,114-104,found,2
+106642,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Boston Celtics,Milwaukee Bucks,109-102,found,2
+106643,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,New York Knicks,Chicago Bulls,135-105,found,2
+106644,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,New Orleans Pelicans,Utah Jazz,120-113,found,2
+106645,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Memphis Grizzlies,Indiana Pacers,103-107,found,2
+106646,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Oklahoma City Thunder,Cleveland Cavaliers,124-116,found,2
+106647,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Houston Rockets,Minnesota Timberwolves,107-117,no_report_found,0
+106648,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Denver Nuggets,Toronto Raptors,128-109,found,2
+106649,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Phoenix Suns,Portland Trail Blazers,119-132,found,2
+106650,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,San Antonio Spurs,Dallas Mavericks,112-111,found,1
+106651,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,Sacramento Kings,Los Angeles Lakers,103-116,found,2
+106652,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-04,La Clippers,Miami Heat,116-117,found,2
+106653,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-05,Phoenix Suns,Orlando Magic,117-104,found,2
+106654,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-05,Golden State Warriors,Miami Heat,120-100,found,2
+106655,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Atlanta Hawks,Washington Wizards,139-132,found,2
+106656,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Charlotte Hornets,Boston Celtics,80-119,found,2
+106657,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Cleveland Cavaliers,Philadelphia 76Ers,119-95,found,2
+106658,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Memphis Grizzlies,Oklahoma City Thunder,97-128,no_report_found,0
+106659,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,New Orleans Pelicans,Minnesota Timberwolves,109-115,found,2
+106660,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Milwaukee Bucks,Toronto Raptors,107-121,found,2
+106661,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Dallas Mavericks,Utah Jazz,112-100,found,1
+106662,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Los Angeles Lakers,Portland Trail Blazers,124-118,found,2
+106663,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-06,Sacramento Kings,San Antonio Spurs,109-124,found,1
+106664,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Indiana Pacers,Denver Nuggets,102-114,found,2
+106665,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Atlanta Hawks,Brooklyn Nets,124-121,found,2
+106666,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Oklahoma City Thunder,Washington Wizards,114-75,found,2
+106667,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Cleveland Cavaliers,New York Knicks,97-109,found,1
+106668,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Golden State Warriors,Orlando Magic,126-119,found,2
+106669,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Phoenix Suns,Houston Rockets,102-99,found,2
+106670,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-07,Portland Trail Blazers,San Antonio Spurs,103-125,found,2
+106671,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Chicago Bulls,Philadelphia 76Ers,121-127,found,1
+106672,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Detroit Pistons,Los Angeles Lakers,116-121,found,2
+106673,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Minnesota Timberwolves,Utah Jazz,115-100,found,2
+106674,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Dallas Mavericks,Brooklyn Nets,130-93,found,2
+106675,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Milwaukee Bucks,Boston Celtics,97-117,found,2
+106676,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,La Clippers,New Orleans Pelicans,139-123,found,2
+106677,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-08,Sacramento Kings,Miami Heat,108-114,found,2
+106678,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Detroit Pistons,Washington Wizards,122-111,found,2
+106679,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Charlotte Hornets,Cleveland Cavaliers,124-112,found,2
+106680,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Atlanta Hawks,Los Angeles Lakers,114-124,found,2
+106681,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Toronto Raptors,Memphis Grizzlies,102-118,found,2
+106682,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Dallas Mavericks,Indiana Pacers,125-122,found,1
+106683,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Houston Rockets,Denver Nuggets,110-100,found,2
+106684,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Phoenix Suns,San Antonio Spurs,96-122,found,2
+106685,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-09,Golden State Warriors,New Orleans Pelicans,138-87,found,2
+106686,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,New York Knicks,Milwaukee Bucks,117-85,found,2
+106687,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Philadelphia 76Ers,Boston Celtics,101-123,found,2
+106688,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Phoenix Suns,La Clippers,133-110,found,2
+106689,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Utah Jazz,Miami Heat,109-115,found,2
+106690,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Sacramento Kings,Orlando Magic,100-107,found,2
+106691,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-10,Portland Trail Blazers,Oklahoma City Thunder,123-103,found,2
+106692,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,New York Knicks,Cleveland Cavaliers,107-115,found,1
+106693,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Toronto Raptors,Boston Celtics,93-98,found,2
+106694,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Indiana Pacers,Washington Wizards,114-101,found,2
+106695,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Memphis Grizzlies,Denver Nuggets,118-123,found,2
+106696,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Milwaukee Bucks,Los Angeles Lakers,112-123,found,2
+106697,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Chicago Bulls,San Antonio Spurs,119-124,found,2
+106698,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,New Orleans Pelicans,Brooklyn Nets,111-145,found,2
+106699,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Utah Jazz,Orlando Magic,108-123,found,2
+106700,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Houston Rockets,Golden State Warriors,115-108,found,2
+106701,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-11,Portland Trail Blazers,Oklahoma City Thunder,118-108,found,2
+106702,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Philadelphia 76Ers,Toronto Raptors,123-112,found,2
+106703,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Washington Wizards,Detroit Pistons,140-144,no_report_found,0
+106704,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Minnesota Timberwolves,Dallas Mavericks,133-94,found,2
+106705,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-12,Phoenix Suns,Charlotte Hornets,101-96,found,2
+106706,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Orlando Magic,Milwaukee Bucks,107-99,found,2
+106707,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Indiana Pacers,New York Knicks,106-104,found,2
+106708,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,New Orleans Pelicans,Memphis Grizzlies,111-142,found,2
+106709,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Chicago Bulls,Atlanta Hawks,125-117,found,2
+106710,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Miami Heat,Cleveland Cavaliers,133-121,found,2
+106711,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Houston Rockets,Utah Jazz,125-118,found,1
+106712,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,San Antonio Spurs,Golden State Warriors,123-85,found,2
+106713,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,Sacramento Kings,Portland Trail Blazers,107-120,found,2
+106714,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-13,La Clippers,Oklahoma City Thunder,113-112,found,1
+106715,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,New Orleans Pelicans,Denver Nuggets,108-116,found,2
+106716,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Cleveland Cavaliers,Dallas Mavericks,127-117,found,2
+106717,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Miami Heat,Detroit Pistons,137-117,found,2
+106718,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Minnesota Timberwolves,Chicago Bulls,106-117,found,2
+106719,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-14,Memphis Grizzlies,Brooklyn Nets,129-110,no_report_found,0
+106720,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Philadelphia 76Ers,Indiana Pacers,131-124,found,2
+106721,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Phoenix Suns,Los Angeles Lakers,123-131,found,1
+106722,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,La Clippers,Charlotte Hornets,113-105,found,2
+106723,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Utah Jazz,San Antonio Spurs,102-110,no_report_found,0
+106724,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Toronto Raptors,New York Knicks,108-112,found,1
+106725,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Boston Celtics,Dallas Mavericks,131-94,found,2
+106726,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Washington Wizards,Houston Rockets,119-147,found,2
+106727,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Milwaukee Bucks,Atlanta Hawks,106-113,found,2
+106728,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-15,Sacramento Kings,Oklahoma City Thunder,103-125,found,2
+106729,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Washington Wizards,Memphis Grizzlies,120-136,found,2
+106730,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Boston Celtics,Orlando Magic,105-115,found,2
+106731,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Cleveland Cavaliers,Chicago Bulls,126-115,found,2
+106732,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Brooklyn Nets,Philadelphia 76Ers,123-135,found,2
+106733,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Miami Heat,Houston Rockets,128-110,found,2
+106734,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,New Orleans Pelicans,Golden State Warriors,115-94,found,2
+106735,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Minnesota Timberwolves,Portland Trail Blazers,106-98,found,2
+106736,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-16,Denver Nuggets,Phoenix Suns,105-117,found,2
+106737,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Toronto Raptors,New York Knicks,102-111,found,2
+106738,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,San Antonio Spurs,Detroit Pistons,93-105,found,2
+106739,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Minnesota Timberwolves,Portland Trail Blazers,106-105,found,2
+106740,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,Los Angeles Lakers,Charlotte Hornets,118-114,found,1
+106741,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-17,La Clippers,Utah Jazz,107-132,found,2
+106742,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Orlando Magic,Philadelphia 76Ers,116-121,found,2
+106743,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Cleveland Cavaliers,Memphis Grizzlies,121-124,found,2
+106744,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Indiana Pacers,Houston Rockets,104-119,found,1
+106745,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Miami Heat,Milwaukee Bucks,137-130,found,2
+106746,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Toronto Raptors,Washington Wizards,99-103,found,2
+106747,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Brooklyn Nets,Chicago Bulls,107-137,found,2
+106748,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,New Orleans Pelicans,Detroit Pistons,109-122,found,2
+106749,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Oklahoma City Thunder,Atlanta Hawks,112-117,found,2
+106750,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Denver Nuggets,Boston Celtics,105-101,found,2
+106751,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Dallas Mavericks,Golden State Warriors,116-94,no_report_found,0
+106752,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Sacramento Kings,Phoenix Suns,107-128,found,2
+106753,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-18,Los Angeles Lakers,Utah Jazz,97-109,found,2
+106754,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Minnesota Timberwolves,New York Knicks,99-102,found,2
+106755,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,San Antonio Spurs,La Clippers,124-112,found,2
+106756,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Memphis Grizzlies,Golden State Warriors,126-98,found,2
+106757,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-19,Milwaukee Bucks,Portland Trail Blazers,114-124,found,2
+106758,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Atlanta Hawks,Charlotte Hornets,111-97,found,2
+106759,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Detroit Pistons,Toronto Raptors,102-105,found,2
+106760,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Brooklyn Nets,Orlando Magic,111-113,found,2
+106761,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Cleveland Cavaliers,Indiana Pacers,128-119,no_report_found,0
+106762,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Chicago Bulls,Washington Wizards,94-98,found,2
+106763,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Oklahoma City Thunder,New Orleans Pelicans,126-120,found,2
+106764,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Utah Jazz,Phoenix Suns,101-111,found,2
+106765,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Los Angeles Lakers,Sacramento Kings,106-104,found,2
+106766,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-20,Denver Nuggets,Houston Rockets,133-124,found,2
+106767,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Philadelphia 76Ers,Milwaukee Bucks,132-129,found,2
+106768,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,New York Knicks,Portland Trail Blazers,97-96,found,2
+106769,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Minnesota Timberwolves,Memphis Grizzlies,104-95,found,2
+106770,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,San Antonio Spurs,New Orleans Pelicans,114-91,found,2
+106771,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Dallas Mavericks,La Clippers,110-100,found,2
+106772,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-21,Sacramento Kings,Boston Celtics,97-96,found,2
+106773,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Atlanta Hawks,Detroit Pistons,107-97,found,2
+106774,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Miami Heat,Oklahoma City Thunder,123-113,found,2
+106775,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Chicago Bulls,Denver Nuggets,145-151,found,1
+106776,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Utah Jazz,Dallas Mavericks,114-116,found,1
+106777,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Washington Wizards,Orlando Magic,116-96,found,2
+106778,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,New York Knicks,Indiana Pacers,113-106,found,2
+106779,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-22,Golden State Warriors,Boston Celtics,88-87,found,2
+106780,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Charlotte Hornets,Memphis Grizzlies,111-117,found,2
+106781,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Philadelphia 76Ers,Portland Trail Blazers,111-128,found,2
+106782,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Toronto Raptors,Milwaukee Bucks,111-116,found,2
+106783,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Indiana Pacers,Oklahoma City Thunder,125-120,found,2
+106784,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Minnesota Timberwolves,Brooklyn Nets,142-116,found,1
+106785,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,New Orleans Pelicans,Phoenix Suns,119-123,found,2
+106786,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Chicago Bulls,Cleveland Cavaliers,122-108,found,2
+106787,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Houston Rockets,La Clippers,116-104,found,1
+106788,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Sacramento Kings,San Antonio Spurs,107-123,found,2
+106789,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-23,Los Angeles Lakers,Utah Jazz,109-94,found,2
+106790,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Orlando Magic,Detroit Pistons,86-104,found,1
+106791,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Washington Wizards,Boston Celtics,116-131,found,2
+106792,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-24,Denver Nuggets,Dallas Mavericks,101-120,no_report_found,0
+106793,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Philadelphia 76Ers,Miami Heat,111-104,found,2
+106794,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Charlotte Hornets,Chicago Bulls,105-107,found,2
+106795,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,New York Knicks,Cleveland Cavaliers,121-102,found,2
+106796,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Oklahoma City Thunder,Minnesota Timberwolves,106-113,found,2
+106797,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Memphis Grizzlies,La Clippers,115-97,found,2
+106798,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Milwaukee Bucks,Brooklyn Nets,97-104,found,1
+106799,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Houston Rockets,Phoenix Suns,116-104,found,1
+106800,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Golden State Warriors,Sacramento Kings,129-110,found,2
+106801,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-25,Portland Trail Blazers,San Antonio Spurs,116-111,found,2
+106802,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,New York Knicks,Miami Heat,105-108,found,1
+106803,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Detroit Pistons,Milwaukee Bucks,113-98,found,2
+106804,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Toronto Raptors,Brooklyn Nets,124-100,found,2
+106805,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Indiana Pacers,Philadelphia 76Ers,87-111,found,2
+106806,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Boston Celtics,Atlanta Hawks,86-87,found,2
+106807,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Minnesota Timberwolves,Memphis Grizzlies,109-114,found,2
+106808,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Phoenix Suns,Dallas Mavericks,109-113,found,1
+106809,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Utah Jazz,Denver Nuggets,107-120,found,1
+106810,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,San Antonio Spurs,Los Angeles Lakers,99-96,found,2
+106811,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,La Clippers,New Orleans Pelicans,104-105,found,2
+106812,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-27,Portland Trail Blazers,Golden State Warriors,116-94,found,2
+106813,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Washington Wizards,Orlando Magic,91-116,found,1
+106814,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Charlotte Hornets,Brooklyn Nets,116-118,found,2
+106815,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Chicago Bulls,Indiana Pacers,108-107,found,2
+106816,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Milwaukee Bucks,Oklahoma City Thunder,119-111,found,2
+106817,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-28,Houston Rockets,Philadelphia 76Ers,131-93,found,2
+106818,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Memphis Grizzlies,Los Angeles Lakers,95-103,found,2
+106819,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,San Antonio Spurs,Boston Celtics,126-105,found,2
+106820,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Utah Jazz,Phoenix Suns,112-105,found,2
+106821,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Detroit Pistons,Orlando Magic,101-108,found,2
+106822,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Toronto Raptors,Denver Nuggets,118-105,found,2
+106823,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Cleveland Cavaliers,Miami Heat,119-124,found,2
+106824,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,New York Knicks,Atlanta Hawks,108-132,found,2
+106825,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Portland Trail Blazers,New Orleans Pelicans,112-109,found,2
+106826,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Golden State Warriors,La Clippers,105-103,found,2
+106827,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-29,Sacramento Kings,Minnesota Timberwolves,98-116,found,2
+106828,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Charlotte Hornets,Washington Wizards,115-103,found,2
+106829,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Detroit Pistons,Denver Nuggets,112-99,found,2
+106830,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Houston Rockets,Los Angeles Lakers,110-105,no_report_found,0
+106831,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Brooklyn Nets,Oklahoma City Thunder,101-109,found,1
+106832,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Dallas Mavericks,Boston Celtics,101-125,found,2
+106833,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Milwaukee Bucks,San Antonio Spurs,132-125,no_report_found,0
+106834,fox_r2/data/nba/games.csv,basketball,NBA,2026-11-30,Sacramento Kings,New Orleans Pelicans,105-113,found,2
+106835,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Cleveland Cavaliers,Indiana Pacers,107-124,no_report_found,0
+106836,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Philadelphia 76Ers,Memphis Grizzlies,103-97,found,2
+106837,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Miami Heat,Atlanta Hawks,105-100,found,2
+106838,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Chicago Bulls,New York Knicks,123-117,found,2
+106839,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Houston Rockets,Toronto Raptors,119-114,found,2
+106840,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Phoenix Suns,La Clippers,94-104,found,1
+106841,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,104-113,found,2
+106842,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-01,Golden State Warriors,Utah Jazz,110-114,found,2
+106843,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Philadelphia 76Ers,Denver Nuggets,119-103,found,1
+106844,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Detroit Pistons,Memphis Grizzlies,97-89,found,2
+106845,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Boston Celtics,Charlotte Hornets,105-99,found,2
+106846,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Milwaukee Bucks,New York Knicks,114-103,no_report_found,0
+106847,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Dallas Mavericks,Orlando Magic,96-104,found,2
+106848,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,New Orleans Pelicans,Los Angeles Lakers,123-129,found,2
+106849,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Oklahoma City Thunder,Brooklyn Nets,111-119,no_report_found,0
+106850,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Phoenix Suns,Sacramento Kings,116-101,found,2
+106851,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,La Clippers,Minnesota Timberwolves,122-124,found,1
+106852,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,Atlanta Hawks,Indiana Pacers,119-127,found,2
+106853,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Miami Heat,Washington Wizards,125-121,found,1
+106854,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Chicago Bulls,Cleveland Cavaliers,104-116,found,2
+106855,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-02,San Antonio Spurs,Toronto Raptors,120-109,found,2
+106856,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-03,Portland Trail Blazers,Utah Jazz,118-109,found,2
+107731,fox_r2/data/nba/games.csv,basketball,NBA,2026-10-23,San Antonio Spurs,Houston Rockets,110-114,found,2
+107733,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-04,Atlanta Hawks,Philadelphia 76Ers,107-98,found,1
+107734,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-05,Detroit Pistons,Boston Celtics,103-117,no_report_found,0
+107735,fox_r2/data/nba/games.csv,basketball,NBA,2026-12-04,Dallas Mavericks,San Antonio Spurs,122-129,no_report_found,0
+adelaide-36ers-v-south-east-melbourne-phoenix-men-02-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-02,Adelaide 36ers,South East Melbourne Phoenix,86-75,found,1
+brisbane-bullets-v-perth-wildcats-men-03-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-03,Brisbane Bullets,Perth Wildcats,85-101,found,2
+cairns-taipans-v-south-east-melbourne-phoenix-men-05-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-05,Cairns Taipans,South East Melbourne Phoenix,103-112,found,1
+illawarra-hawks-v-sydney-kings-men-04-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-04,Illawarra Hawks,Sydney Kings,100-87,found,1
+nz-breakers-v-melbourne-united-men-04-12-2026,basketball_r2/data/nbl_games.csv,basketball,Australia NBL,2026-12-04,NZ Breakers,Melbourne United,99-107,found,1
+wiki_EuroLeague_2026-09-24_dubaibasketball_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Dubai Basketball,Real Madrid,78-77,found,2
+wiki_EuroLeague_2026-09-24_hapoelibitelaviv_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Hapoel IBI Tel Aviv,Bayern Munich,84-86,no_report_found,0
+wiki_EuroLeague_2026-09-24_crvenazvezdameridianbet_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Crvena zvezda Meridianbet,Žalgiris,77-83,found,2
+wiki_EuroLeague_2026-09-24_panathinaikosaktor_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Panathinaikos AKTOR,Paris Basketball,91-72,no_report_found,0
+wiki_EuroLeague_2026-09-24_barcelona_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Barcelona,Anadolu Efes,89-82,found,2
+wiki_EuroLeague_2026-09-24_kosnerbaskonia_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,Kosner Baskonia,Olympiacos,89-106,found,1
+wiki_EuroLeague_2026-09-24_ldlcasvel_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-24,LDLC ASVEL,Maccabi Rapyd Tel Aviv,84-74,no_report_found,0
+wiki_EuroLeague_2026-09-25_beikta_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Beşiktaş,Valencia Basket,94-96,found,2
+wiki_EuroLeague_2026-09-25_fenerbahetarfin_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Fenerbahçe Tarfin,Virtus Bologna,78-68,no_report_found,0
+wiki_EuroLeague_2026-09-25_partizanmozzartbet_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-25,Partizan Mozzart Bet,Armani Olimpia Milan,92-76,no_report_found,0
+wiki_EuroLeague_2026-09-29_dubaibasketball_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Dubai Basketball,Barcelona,94-87,found,2
+wiki_EuroLeague_2026-09-29_algiris_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Žalgiris,Olympiacos,91-93,found,1
+wiki_EuroLeague_2026-09-29_anadoluefes_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Anadolu Efes,Real Madrid,94-84,found,2
+wiki_EuroLeague_2026-09-29_fenerbahetarfin_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Fenerbahçe Tarfin,Bayern Munich,100-76,found,1
+wiki_EuroLeague_2026-09-29_crvenazvezdameridianbet_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Crvena zvezda Meridianbet,Hapoel IBI Tel Aviv,80-81,no_report_found,0
+wiki_EuroLeague_2026-09-29_armaniolimpiamilan_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Armani Olimpia Milan,Virtus Bologna,87-85,no_report_found,0
+wiki_EuroLeague_2026-09-29_valenciabasket_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Valencia Basket,Baskonia,111-88,found,2
+wiki_EuroLeague_2026-09-29_parisbasketball_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-29,Paris Basketball,Partizan Mozzart Bet,79-92,no_report_found,0
+wiki_EuroLeague_2026-09-30_maccabirapydtelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Maccabi Rapyd Tel Aviv,Beşiktaş,93-109,found,2
+wiki_EuroLeague_2026-09-30_panathinaikosaktor_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-09-30,Panathinaikos AKTOR,LDLC ASVEL,102-79,no_report_found,0
+wiki_EuroLeague_2026-10-01_hapoelibitelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Hapoel IBI Tel Aviv,Real Madrid,102-98,found,1
+wiki_EuroLeague_2026-10-01_crvenazvezdameridianbet_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Crvena zvezda Meridianbet,Anadolu Efes,77-72,no_report_found,0
+wiki_EuroLeague_2026-10-01_virtusbologna_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Virtus Bologna,Olympiacos,96-94,found,1
+wiki_EuroLeague_2026-10-01_parisbasketball_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-01,Paris Basketball,Žalgiris,82-78,no_report_found,0
+wiki_EuroLeague_2026-10-02_beikta_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Beşiktaş,Barcelona,82-95,found,2
+wiki_EuroLeague_2026-10-02_fenerbahetarfin_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Fenerbahçe Tarfin,Dubai Basketball,76-66,found,2
+wiki_EuroLeague_2026-10-02_bayernmunich_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Bayern Munich,Partizan Mozzart Bet,84-86,found,2
+wiki_EuroLeague_2026-10-02_ldlcasvel_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,LDLC ASVEL,Valencia Basket,92-105,no_report_found,0
+wiki_EuroLeague_2026-10-02_panathinaikosaktor_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Panathinaikos AKTOR,Maccabi Rapyd Tel Aviv,90-67,no_report_found,0
+wiki_EuroLeague_2026-10-02_baskonia_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-02,Baskonia,Armani Olimpia Milan,86-76,found,2
+wiki_EuroLeague_2026-10-07_parisbasketball_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-07,Paris Basketball,LDLC ASVEL,96-98,found,1
+wiki_EuroLeague_2026-10-08_dubaibasketball_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Dubai Basketball,Crvena zvezda Meridianbet,58-77,found,2
+wiki_EuroLeague_2026-10-08_maccabirapydtelaviv_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Maccabi Rapyd Tel Aviv,Armani Olimpia Milan,97-79,found,1
+wiki_EuroLeague_2026-10-08_bayernmunich_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Bayern Munich,Virtus Bologna,87-94,found,1
+wiki_EuroLeague_2026-10-08_panathinaikosaktor_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Panathinaikos AKTOR,Fenerbahçe Tarfin,92-74,found,2
+wiki_EuroLeague_2026-10-08_valenciabasket_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Valencia Basket,Hapoel IBI Tel Aviv,93-82,no_report_found,0
+wiki_EuroLeague_2026-10-08_realmadrid_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-08,Real Madrid,Partizan Mozzart Bet,86-76,found,2
+wiki_EuroLeague_2026-10-09_olympiacos_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Olympiacos,Anadolu Efes,89-66,no_report_found,0
+wiki_EuroLeague_2026-10-09_barcelona_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Barcelona,Žalgiris,81-88,found,1
+wiki_EuroLeague_2026-10-09_baskonia_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-09,Baskonia,Beşiktaş,84-92,found,2
+wiki_EuroLeague_2026-10-13_fenerbahetarfin_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Fenerbahçe Tarfin,Žalgiris,99-80,found,2
+wiki_EuroLeague_2026-10-13_ldlcasvel_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,LDLC ASVEL,Crvena zvezda Meridianbet,82-84,found,2
+wiki_EuroLeague_2026-10-13_partizanmozzartbet_panathianikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Partizan Mozzart Bet,Panathianikos AKTOR,55-72,found,1
+wiki_EuroLeague_2026-10-13_barcelona_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Barcelona,Maccabi Rapyd Tel Aviv,90-87,no_report_found,0
+wiki_EuroLeague_2026-10-13_armaniolimpiamilan_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Armani Olimpia Milan,Real Madrid,89-98,found,2
+wiki_EuroLeague_2026-10-13_baskonia_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Baskonia,Dubai Basketball,79-93,found,2
+wiki_EuroLeague_2026-10-13_valenciabasket_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-13,Valencia Basket,Olympiacos,97-102,no_report_found,0
+wiki_EuroLeague_2026-10-14_hapoelibitelaviv_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Hapoel IBI Tel Aviv,Beşiktaş,100-82,found,2
+wiki_EuroLeague_2026-10-14_anadoluefes_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Anadolu Efes,Bayern Munich,93-101,no_report_found,0
+wiki_EuroLeague_2026-10-14_parisbasketball_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-14,Paris Basketball,Virtus Bologna,94-96,found,1
+wiki_EuroLeague_2026-10-15_fenerbahetarfin_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Fenerbahçe Tarfin,Partizan Mozzart Bet,74-65,found,2
+wiki_EuroLeague_2026-10-15_valenciabasket_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Valencia Basket,Maccabi Rapyd Tel Aviv,88-91,no_report_found,0
+wiki_EuroLeague_2026-10-15_armaniolimpiamilan_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Armani Olimpia Milan,Dubai Basketball,97-101,found,2
+wiki_EuroLeague_2026-10-15_realmadrid_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-15,Real Madrid,LDLC ASVEL,111-92,no_report_found,0
+wiki_EuroLeague_2026-10-16_algiris_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Žalgiris,Anadolu Efes,70-85,no_report_found,0
+wiki_EuroLeague_2026-10-16_beikta_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Beşiktaş,Bayern Munich,95-87,found,2
+wiki_EuroLeague_2026-10-16_crvenazvezdameridianbet_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Crvena zvezda Meridianbet,Paris Basketball,90-81,no_report_found,0
+wiki_EuroLeague_2026-10-16_panathinaikosaktor_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Panathinaikos AKTOR,Hapoel IBI Tel Aviv,81-91,no_report_found,0
+wiki_EuroLeague_2026-10-16_virtusbologna_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Virtus Bologna,Baskonia,86-78,no_report_found,0
+wiki_EuroLeague_2026-10-16_barcelona_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-16,Barcelona,Olympiacos,100-105,found,2
+wiki_EuroLeague_2026-10-21_hapoelibitelaviv_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-21,Hapoel IBI Tel Aviv,Virtus Bologna,90-81,found,1
+wiki_EuroLeague_2026-10-22_anadoluefes_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Anadolu Efes,Beşiktaş,89-80,found,1
+wiki_EuroLeague_2026-10-22_bayernmunich_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Bayern Munich,Dubai Basketball,91-107,found,1
+wiki_EuroLeague_2026-10-22_maccabirapydtelaviv_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Maccabi Rapyd Tel Aviv,Real Madrid,99-113,found,1
+wiki_EuroLeague_2026-10-22_panathinaikosaktor_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Panathinaikos AKTOR,Baskonia,85-79,found,1
+wiki_EuroLeague_2026-10-22_armaniolimpiamilan_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Armani Olimpia Milan,Barcelona,81-89,found,1
+wiki_EuroLeague_2026-10-22_partizanmozzartbet_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-22,Partizan Mozzart Bet,Crvena zvezda Meridianbet,85-82,no_report_found,0
+wiki_EuroLeague_2026-10-23_algiris_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Žalgiris,LDLC ASVEL,105-85,no_report_found,0
+wiki_EuroLeague_2026-10-23_olympiacos_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Olympiacos,Fenerbahçe Tarfin,61-64,found,2
+wiki_EuroLeague_2026-10-23_parisbasketball_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-23,Paris Basketball,Valencia Basket,93-104,found,1
+wiki_EuroLeague_2026-10-27_dubaibasketball_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Dubai Basketball,Paris Basketball,93-99,found,2
+wiki_EuroLeague_2026-10-27_bayernmunich_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Bayern Munich,Barcelona,84-88,found,2
+wiki_EuroLeague_2026-10-27_crvenazvezdameridianbet_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Crvena zvezda Meridianbet,Maccabi Rapyd Tel Aviv,100-78,found,1
+wiki_EuroLeague_2026-10-27_panathinaikosaktor_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Panathinaikos AKTOR,Armani Olimpia Milan,80-75,found,1
+wiki_EuroLeague_2026-10-27_valenciabasket_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Valencia Basket,Fenerbahçe Tarfin,86-78,found,2
+wiki_EuroLeague_2026-10-27_baskonia_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-27,Baskonia,Real Madrid,86-104,found,1
+wiki_EuroLeague_2026-10-28_beikta_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Beşiktaş,Olympiacos,73-81,found,2
+wiki_EuroLeague_2026-10-28_hapoelibitelaviv_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Hapoel IBI Tel Aviv,Anadolu Efes,118-88,no_report_found,0
+wiki_EuroLeague_2026-10-28_ldlcasvel_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,LDLC ASVEL,Partizan Mozzart Bet,82-75,no_report_found,0
+wiki_EuroLeague_2026-10-28_virtusbologna_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-28,Virtus Bologna,Žalgiris,74-91,no_report_found,0
+wiki_EuroLeague_2026-10-29_crvenazvezdameridanbet_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Crvena zvezda Meridanbet,Bayern Munich,103-73,found,2
+wiki_EuroLeague_2026-10-29_maccabirapydtelaviv_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Maccabi Rapyd Tel Aviv,Paris Basketball,94-99,no_report_found,0
+wiki_EuroLeague_2026-10-29_realmadrid_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-29,Real Madrid,Fenerbahçe Tarfin,95-76,found,2
+wiki_EuroLeague_2026-10-30_dubaibasketball_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Dubai Basketball,Hapoel IBI Tel Aviv,97-83,found,1
+wiki_EuroLeague_2026-10-30_anadoluefes_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Anadolu Efes,Panathinaikos AKTOR,83-68,no_report_found,0
+wiki_EuroLeague_2026-10-30_algiris_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Žalgiris,Partizan Mozzart Bet,87-80,found,1
+wiki_EuroLeague_2026-10-30_ldlcasvel_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,LDLC ASVEL,Baskonia,94-79,no_report_found,0
+wiki_EuroLeague_2026-10-30_olympiacos_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Olympiacos,Armani Olimpia Milan,84-78,found,1
+wiki_EuroLeague_2026-10-30_virtusbologna_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Virtus Bologna,Beşiktaş,101-103,found,2
+wiki_EuroLeague_2026-10-30_barcelona_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-10-30,Barcelona,Valencia Basket,98-94,no_report_found,0
+wiki_EuroLeague_2026-11-04_realmadrid_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-04,Real Madrid,Panathinaikos AKTOR,112-115,found,1
+wiki_EuroLeague_2026-11-05_anadoluefes_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Anadolu Efes,Paris Basketball,90-95,found,2
+wiki_EuroLeague_2026-11-05_fenerbahetarfin_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Fenerbahçe Tarfin,Baskonia,84-65,found,2
+wiki_EuroLeague_2026-11-05_hapoelibitelaviv_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Hapoel IBI Tel Aviv,Barcelona,90-93,no_report_found,0
+wiki_EuroLeague_2026-11-05_ldlcasvel_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,LDLC ASVEL,Bayern Munich,95-99,no_report_found,0
+wiki_EuroLeague_2026-11-05_armaniolimpiamilan_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-05,Armani Olimpia Milan,Valencia Basket,73-84,found,1
+wiki_EuroLeague_2026-11-06_beikta_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Beşiktaş,Žalgiris,67-83,found,2
+wiki_EuroLeague_2026-11-06_olympiacos_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Olympiacos,Crvena zvezda Meridianbet,57-62,no_report_found,0
+wiki_EuroLeague_2026-11-06_virtusbologna_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Virtus Bologna,Dubai Basketball,75-93,found,1
+wiki_EuroLeague_2026-11-06_partizanmozzartbet_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-06,Partizan Mozzart Bet,Maccabi Rapyd Tel Aviv,88-67,no_report_found,0
+wiki_EuroLeague_2026-11-11_partizanmozzartbet_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-11,Partizan Mozzart Bet,Baskonia,80-66,found,2
+wiki_EuroLeague_2026-11-11_parisbasketball_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-11,Paris Basketball,Fenerbahçe Tarfin,111-109,no_report_found,0
+wiki_EuroLeague_2026-11-12_maccabirapydtelaviv_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-12,Maccabi Rapyd Tel Aviv,Hapoel IBI Tel Aviv,80-73,no_report_found,0
+wiki_EuroLeague_2026-11-12_olympiacos_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-12,Olympiacos,Dubai Basketball,101-72,found,1
+wiki_EuroLeague_2026-11-12_valenciabasket_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-12,Valencia Basket,Bayern Munich,102-87,found,1
+wiki_EuroLeague_2026-11-12_armaniolimpiamilan_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-12,Armani Olimpia Milan,Žalgiris,83-86,no_report_found,0
+wiki_EuroLeague_2026-11-12_realmadrid_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-12,Real Madrid,Crvena zvezda Meridianbet,105-84,found,1
+wiki_EuroLeague_2026-11-13_anadoluefes_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-13,Anadolu Efes,Virtus Bologna,103-91,found,2
+wiki_EuroLeague_2026-11-13_panathinaikosaktor_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-13,Panathinaikos AKTOR,Barcelona,74-76,found,2
+wiki_EuroLeague_2026-11-13_ldlcasvel_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-13,LDLC ASVEL,Beşiktaş,91-95,found,2
+wiki_EuroLeague_2026-11-17_dubaibasketball_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Dubai Basketball,Anadolu Efes,80-75,found,2
+wiki_EuroLeague_2026-11-17_maccabirapydtelaviv_olympiacos,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Maccabi Rapyd Tel Aviv,Olympiacos,95-97,no_report_found,0
+wiki_EuroLeague_2026-11-17_algiris_bayernmunich,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Žalgiris,Bayern Munich,117-114,found,2
+wiki_EuroLeague_2026-11-17_fenerbahetarfin_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Fenerbahçe Tarfin,LDLC ASVEL,115-81,no_report_found,0
+wiki_EuroLeague_2026-11-17_barcelona_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Barcelona,Paris Basketball,86-89,found,2
+wiki_EuroLeague_2026-11-17_armaniolimpiamilan_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Armani Olimpia Milan,Crvena zvezda Meridianbet,91-77,no_report_found,0
+wiki_EuroLeague_2026-11-17_baskonia_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Baskonia,Hapoel IBI Tel Aviv,82-85,no_report_found,0
+wiki_EuroLeague_2026-11-17_partizanmozzartbet_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Partizan Mozzart Bet,Valencia Basket,64-76,no_report_found,0
+wiki_EuroLeague_2026-11-17_virtusbologna_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-17,Virtus Bologna,Panathinaikos AKTOR,84-79,no_report_found,0
+wiki_EuroLeague_2026-11-18_beikta_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-18,Beşiktaş,Real Madrid,83-79,found,2
+wiki_EuroLeague_2026-11-19_maccabirapydtelaviv_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Maccabi Rapyd Tel Aviv,Dubai Basketball,74-80,found,1
+wiki_EuroLeague_2026-11-19_algiris_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Žalgiris,Panathinaikos AKTOR,72-87,no_report_found,0
+wiki_EuroLeague_2026-11-19_bayernmunich_baskonia,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Bayern Munich,Baskonia,100-81,found,2
+wiki_EuroLeague_2026-11-19_armaniolimpiamilan_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Armani Olimpia Milan,Fenerbahçe Tarfin,78-70,no_report_found,0
+wiki_EuroLeague_2026-11-19_parisbasketball_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Paris Basketball,Hapoel IBI Tel Aviv,97-96,no_report_found,0
+wiki_EuroLeague_2026-11-19_valenciabasket_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-19,Valencia Basket,Virtus Bologna,92-87,no_report_found,0
+wiki_EuroLeague_2026-11-20_anadoluefes_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-20,Anadolu Efes,LDLC ASVEL,107-81,found,2
+wiki_EuroLeague_2026-11-20_olympiacos_realmadrid,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-20,Olympiacos,Real Madrid,92-76,found,2
+wiki_EuroLeague_2026-11-20_barcelona_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-20,Barcelona,Crvena zvezda Meridianbet,100-103,no_report_found,0
+wiki_EuroLeague_2026-11-20_partizanmozzartbet_beikta,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-20,Partizan Mozzart Bet,Beşiktaş,91-87,found,2
+wiki_EuroLeague_2026-11-24_beikta_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,Beşiktaş,Paris Basketball,76-88,found,2
+wiki_EuroLeague_2026-11-24_crvenazvezdameridianbet_virtusbologna,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,Crvena zvezda Meridianbet,Virtus Bologna,84-108,no_report_found,0
+wiki_EuroLeague_2026-11-24_bayernmunich_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,Bayern Munich,Maccabi Rapyd Tel Aviv,79-87,no_report_found,0
+wiki_EuroLeague_2026-11-24_valenciabasket_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,Valencia Basket,Panathinaikos AKTOR,83-86,no_report_found,0
+wiki_EuroLeague_2026-11-24_ldlcasvel_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,LDLC ASVEL,Armani Olimpia Milan,91-95,no_report_found,0
+wiki_EuroLeague_2026-11-24_barcelona_fenerbahetarfin,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-24,Barcelona,Fenerbahçe Tarfin,77-83,found,2
+wiki_EuroLeague_2026-11-25_dubaibasketball_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-25,Dubai Basketball,Partizan Mozzart Bet,71-84,no_report_found,0
+wiki_EuroLeague_2026-11-25_olympiacos_hapoelibitelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-25,Olympiacos,Hapoel IBI Tel Aviv,104-79,found,2
+wiki_EuroLeague_2026-11-25_baskonia_anadoluefes,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-25,Baskonia,Anadolu Efes,86-81,no_report_found,0
+wiki_EuroLeague_2026-11-25_realmadrid_algiris,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-11-25,Real Madrid,Žalgiris,108-93,found,1
+wiki_EuroLeague_2026-12-03_anadoluefes_valenciabasket,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Anadolu Efes,Valencia Basket,78-79,found,2
+wiki_EuroLeague_2026-12-03_fenerbahetarfin_crvenazvezdameridianbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Fenerbahçe Tarfin,Crvena zvezda Meridianbet,95-85,no_report_found,0
+wiki_EuroLeague_2026-12-03_hapoelibitelaviv_armaniolimpiamilan,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Hapoel IBI Tel Aviv,Armani Olimpia Milan,74-83,found,1
+wiki_EuroLeague_2026-12-03_bayernmunich_parisbasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Bayern Munich,Paris Basketball,77-87,found,1
+wiki_EuroLeague_2026-12-03_realmadrid_barcelona,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Real Madrid,Barcelona,89-77,found,2
+wiki_EuroLeague_2026-12-03_virtusbologna_partizanmozzartbet,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Virtus Bologna,Partizan Mozzart Bet,83-89,no_report_found,0
+wiki_EuroLeague_2026-12-03_baskonia_maccabirapydtelaviv,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-03,Baskonia,Maccabi Rapyd Tel Aviv,89-64,no_report_found,0
+wiki_EuroLeague_2026-12-04_beikta_panathinaikosaktor,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-04,Beşiktaş,Panathinaikos AKTOR,72-84,found,2
+wiki_EuroLeague_2026-12-04_algiris_dubaibasketball,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-04,Žalgiris,Dubai Basketball,90-109,no_report_found,0
+wiki_EuroLeague_2026-12-04_olympiacos_ldlcasvel,basketball_r2/data/wiki_games.csv,basketball,EuroLeague,2026-12-04,Olympiacos,LDLC ASVEL,97-81,no_report_found,0
+wiki_AustraliaNBL_2026-09-19_melbourneunited_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-19,Melbourne United,Adelaide 36ers,95-97,not_attempted,0
+wiki_AustraliaNBL_2026-09-19_perthwildcats_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-19,Perth Wildcats,S.E. Melbourne Phoenix,79-100,not_attempted,0
+wiki_AustraliaNBL_2026-09-20_newzealandbreakers_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-20,New Zealand Breakers,Illawarra Hawks,95-81,not_attempted,0
+wiki_AustraliaNBL_2026-09-20_sydneykings_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-20,Sydney Kings,Cairns Taipans,111-90,not_attempted,0
+wiki_AustraliaNBL_2026-09-21_tasmaniajackjumpers_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-21,Tasmania JackJumpers,S.E. Melbourne Phoenix,96-91,not_attempted,0
+wiki_AustraliaNBL_2026-09-22_brisbanebullets_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-22,Brisbane Bullets,New Zealand Breakers,88-85,not_attempted,0
+wiki_AustraliaNBL_2026-09-23_cairnstaipans_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-23,Cairns Taipans,Tasmania JackJumpers,93-87,not_attempted,0
+wiki_AustraliaNBL_2026-09-24_southeastmelbournephoenix_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-24,S.E. Melbourne Phoenix,Melbourne United,61-86,not_attempted,0
+wiki_AustraliaNBL_2026-09-24_perthwildcats_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-24,Perth Wildcats,Adelaide 36ers,98-97,not_attempted,0
+wiki_AustraliaNBL_2026-09-25_brisbanebullets_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-25,Brisbane Bullets,Illawarra Hawks,103-95,not_attempted,0
+wiki_AustraliaNBL_2026-09-26_perthwildcats_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-26,Perth Wildcats,New Zealand Breakers,97-93,not_attempted,0
+wiki_AustraliaNBL_2026-09-27_adelaideers_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-27,Adelaide 36ers,Cairns Taipans,83-69,not_attempted,0
+wiki_AustraliaNBL_2026-09-27_sydneykings_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-27,Sydney Kings,Illawarra Hawks,121-100,not_attempted,0
+wiki_AustraliaNBL_2026-09-30_newzealandbreakers_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-30,New Zealand Breakers,Cairns Taipans,98-75,not_attempted,0
+wiki_AustraliaNBL_2026-09-30_sydneykings_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-09-30,Sydney Kings,Brisbane Bullets,93-78,not_attempted,0
+wiki_AustraliaNBL_2026-10-01_tasmaniajackjumpers_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-01,Tasmania JackJumpers,Melbourne United,84-82,not_attempted,0
+wiki_AustraliaNBL_2026-10-02_illawarrahawks_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-02,Illawarra Hawks,Adelaide 36ers,114-92,not_attempted,0
+wiki_AustraliaNBL_2026-10-02_perthwildcats_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-02,Perth Wildcats,S.E. Melbourne Phoenix,92-88,not_attempted,0
+wiki_AustraliaNBL_2026-10-03_brisbanebullets_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-03,Brisbane Bullets,Tasmania JackJumpers,99-109,not_attempted,0
+wiki_AustraliaNBL_2026-10-03_melbourneunited_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-03,Melbourne United,Cairns Taipans,95-107,not_attempted,0
+wiki_AustraliaNBL_2026-10-04_southeastmelbournephoenix_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-04,S.E. Melbourne Phoenix,Illawarra Hawks,113-96,not_attempted,0
+wiki_AustraliaNBL_2026-10-04_adelaideers_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-04,Adelaide 36ers,New Zealand Breakers,72-88,not_attempted,0
+wiki_AustraliaNBL_2026-10-07_adelaideers_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-07,Adelaide 36ers,Melbourne United,91-96,not_attempted,0
+wiki_AustraliaNBL_2026-10-08_cairnstaipans_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-08,Cairns Taipans,Brisbane Bullets,97-91,not_attempted,0
+wiki_AustraliaNBL_2026-10-09_illawarrahawks_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-09,Illawarra Hawks,Tasmania JackJumpers,112-122,not_attempted,0
+wiki_AustraliaNBL_2026-10-10_southeastmelbournephoenix_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-10,S.E. Melbourne Phoenix,Melbourne United,99-104,not_attempted,0
+wiki_AustraliaNBL_2026-10-10_perthwildcats_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-10,Perth Wildcats,New Zealand Breakers,100-84,not_attempted,0
+wiki_AustraliaNBL_2026-10-11_sydneykings_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-11,Sydney Kings,Adelaide 36ers,78-84,not_attempted,0
+wiki_AustraliaNBL_2026-10-11_illawarrahawks_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-11,Illawarra Hawks,Cairns Taipans,100-110,not_attempted,0
+wiki_AustraliaNBL_2026-10-14_sydneykings_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-14,Sydney Kings,New Zealand Breakers,101-102,not_attempted,0
+wiki_AustraliaNBL_2026-10-15_brisbanebullets_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-15,Brisbane Bullets,S.E. Melbourne Phoenix,115-105,not_attempted,0
+wiki_AustraliaNBL_2026-10-16_tasmaniajackjumpers_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-16,Tasmania JackJumpers,Adelaide 36ers,88-94,not_attempted,0
+wiki_AustraliaNBL_2026-10-17_southeastmelbournephoenix_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-17,S.E. Melbourne Phoenix,Cairns Taipans,115-83,not_attempted,0
+wiki_AustraliaNBL_2026-10-17_sydneykings_perthwildcats,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-17,Sydney Kings,Perth Wildcats,102-81,not_attempted,0
+wiki_AustraliaNBL_2026-10-18_tasmaniajackjumpers_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-18,Tasmania JackJumpers,New Zealand Breakers,98-92,not_attempted,0
+wiki_AustraliaNBL_2026-10-18_melbourneunited_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-18,Melbourne United,Illawarra Hawks,89-91,not_attempted,0
+wiki_AustraliaNBL_2026-10-21_tasmaniajackjumpers_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-21,Tasmania JackJumpers,Brisbane Bullets,106-85,not_attempted,0
+wiki_AustraliaNBL_2026-10-22_illawarrahawks_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-22,Illawarra Hawks,Sydney Kings,82-108,not_attempted,0
+wiki_AustraliaNBL_2026-10-23_perthwildcats_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-23,Perth Wildcats,Melbourne United,103-102,not_attempted,0
+wiki_AustraliaNBL_2026-10-24_illawarrahawks_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-24,Illawarra Hawks,Brisbane Bullets,81-98,not_attempted,0
+wiki_AustraliaNBL_2026-10-24_southeastmelbournephoenix_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-24,S.E. Melbourne Phoenix,Adelaide 36ers,108-94,not_attempted,0
+wiki_AustraliaNBL_2026-10-25_cairnstaipans_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-25,Cairns Taipans,New Zealand Breakers,86-84,not_attempted,0
+wiki_AustraliaNBL_2026-10-25_melbourneunited_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-25,Melbourne United,Sydney Kings,105-95,not_attempted,0
+wiki_AustraliaNBL_2026-10-28_perthwildcats_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-28,Perth Wildcats,Sydney Kings,91-99,not_attempted,0
+wiki_AustraliaNBL_2026-10-29_brisbanebullets_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-29,Brisbane Bullets,Cairns Taipans,85-107,not_attempted,0
+wiki_AustraliaNBL_2026-10-30_newzealandbreakers_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-30,New Zealand Breakers,Adelaide 36ers,101-108,not_attempted,0
+wiki_AustraliaNBL_2026-10-30_tasmaniajackjumpers_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-30,Tasmania JackJumpers,Sydney Kings,68-71,not_attempted,0
+wiki_AustraliaNBL_2026-10-31_cairnstaipans_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-31,Cairns Taipans,Melbourne United,97-113,not_attempted,0
+wiki_AustraliaNBL_2026-10-31_perthwildcats_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-10-31,Perth Wildcats,Illawarra Hawks,98-105,not_attempted,0
+wiki_AustraliaNBL_2026-11-01_semelbournephoenix_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-01,S.E Melbourne Phoenix,Tasmania JackJumpers,89-98,not_attempted,0
+wiki_AustraliaNBL_2026-11-01_adelaideers_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-01,Adelaide 36ers,Brisbane Bullets,89-96,not_attempted,0
+wiki_AustraliaNBL_2026-11-02_melbourneunited_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-02,Melbourne United,New Zealand Breakers,94-74,not_attempted,0
+wiki_AustraliaNBL_2026-11-04_brisbanebullets_perthwildcats,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-04,Brisbane Bullets,Perth Wildcats,109-104,not_attempted,0
+wiki_AustraliaNBL_2026-11-05_cairnstaipans_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-05,Cairns Taipans,Illawarra Hawks,95-107,not_attempted,0
+wiki_AustraliaNBL_2026-11-06_tasmaniajackjumpers_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-06,Tasmania JackJumpers,New Zealand Breakers,79-77,not_attempted,0
+wiki_AustraliaNBL_2026-11-07_adelaideers_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-07,Adelaide 36ers,Illawarra Hawks,106-78,not_attempted,0
+wiki_AustraliaNBL_2026-11-07_melbourneunited_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-07,Melbourne United,Brisbane Bullets,120-92,not_attempted,0
+wiki_AustraliaNBL_2026-11-08_sydneykings_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-08,Sydney Kings,S.E. Melbourne Phoenix,110-99,not_attempted,0
+wiki_AustraliaNBL_2026-11-08_perthwildcats_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-08,Perth Wildcats,Cairns Taipans,92-100,not_attempted,0
+wiki_AustraliaNBL_2026-11-11_southeastmelbournephoenix_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-11,S.E. Melbourne Phoenix,Illawarra Hawks,110-120,not_attempted,0
+wiki_AustraliaNBL_2026-11-12_adelaideers_melbourneunited,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-12,Adelaide 36ers,Melbourne United,101-93,not_attempted,0
+wiki_AustraliaNBL_2026-11-12_perthwildcats_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-12,Perth Wildcats,Tasmania JackJumpers,98-92,not_attempted,0
+wiki_AustraliaNBL_2026-11-13_newzealandbreakers_brisbanebullets,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-13,New Zealand Breakers,Brisbane Bullets,94-90,not_attempted,0
+wiki_AustraliaNBL_2026-11-13_cairnstaipans_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-13,Cairns Taipans,Sydney Kings,84-82,not_attempted,0
+wiki_AustraliaNBL_2026-11-14_melbourneunited_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-14,Melbourne United,S.E. Melbourne Phoenix,102-95,not_attempted,0
+wiki_AustraliaNBL_2026-11-14_perthwildcats_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-14,Perth Wildcats,Illawarra Hawks,111-100,not_attempted,0
+wiki_AustraliaNBL_2026-11-15_sydneykings_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-15,Sydney Kings,New Zealand Breakers,111-102,not_attempted,0
+wiki_AustraliaNBL_2026-11-15_brisbanebullets_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-15,Brisbane Bullets,Tasmania JackJumpers,92-104,not_attempted,0
+wiki_AustraliaNBL_2026-11-18_newzealandbreakers_southeastmelbournephoenix,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-18,New Zealand Breakers,S.E. Melbourne Phoenix,96-101,not_attempted,0
+wiki_AustraliaNBL_2026-11-19_illawarrahawks_adelaideers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-19,Illawarra Hawks,Adelaide 36ers,103-97,found,1
+wiki_AustraliaNBL_2026-11-20_cairnstaipans_perthwildcats,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-20,Cairns Taipans,Perth Wildcats,98-90,found,1
+wiki_AustraliaNBL_2026-11-21_tasmaniajackjumpers_illawarrahawks,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-21,Tasmania JackJumpers,Illawarra Hawks,95-82,found,1
+wiki_AustraliaNBL_2026-11-21_melbourneunited_newzealandbreakers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-21,Melbourne United,New Zealand Breakers,94-91,found,1
+wiki_AustraliaNBL_2026-11-22_southeastmelbournephoenix_cairnstaipans,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-22,S.E. Melbourne Phoenix,Cairns Taipans,92-95,found,1
+wiki_AustraliaNBL_2026-11-22_brisbanebullets_sydneykings,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-11-22,Brisbane Bullets,Sydney Kings,115-104,found,1
+wiki_AustraliaNBL_2026-12-05_adelaideers_tasmaniajackjumpers,basketball_r2/data/wiki_games.csv,basketball,Australia NBL,2026-12-05,Adelaide 36ers,Tasmania JackJumpers,90-99,found,2
+grid_SpainLigaACB_2026-27_1_asisajoventut_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Barça,113-89,found,1
+grid_SpainLigaACB_2026-27_1_asisajoventut_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Casademont Zgz,99-94,no_report_found,0
+grid_SpainLigaACB_2026-27_1_asisajoventut_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,MoraBanc And,96-75,no_report_found,0
+grid_SpainLigaACB_2026-27_1_asisajoventut_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Asisa Joventut,Surne Bilbao,78-81,no_report_found,0
+grid_SpainLigaACB_2026-27_1_bara_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Casademont Zgz,99-81,found,1
+grid_SpainLigaACB_2026-27_1_bara_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Leyma Coruña,119-101,found,1
+grid_SpainLigaACB_2026-27_1_bara_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Monbus Obra,108-83,no_report_found,0
+grid_SpainLigaACB_2026-27_1_bara_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Río Breogán,99-91,found,2
+grid_SpainLigaACB_2026-27_1_bara_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Barça,Valencia Basket,89-86,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,FIATC Girona,107-78,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,iLERNA Lleida,109-98,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Unicaja,96-91,no_report_found,0
+grid_SpainLigaACB_2026-27_1_casademontzgz_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Casademont Zgz,Valencia Basket,82-97,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Asisa Joventut,101-87,found,1
+grid_SpainLigaACB_2026-27_1_fiatcgirona_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Leyma Coruña,110-90,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,Surne Bilbao,92-87,no_report_found,0
+grid_SpainLigaACB_2026-27_1_fiatcgirona_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,FIATC Girona,UCAM Murcia,84-77,no_report_found,0
+grid_SpainLigaACB_2026-27_1_ilernalleida_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Kosner Baskonia,93-98,found,1
+grid_SpainLigaACB_2026-27_1_ilernalleida_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Real Madrid,86-122,found,1
+grid_SpainLigaACB_2026-27_1_ilernalleida_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,iLERNA Lleida,Recoletas Salud,81-94,no_report_found,0
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Asisa Joventut,93-73,no_report_found,0
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,FIATC Girona,118-78,found,1
+grid_SpainLigaACB_2026-27_1_kosnerbaskonia_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Kosner Baskonia,Real Madrid,84-98,found,1
+grid_SpainLigaACB_2026-27_1_lalagunatfe_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Asisa Joventut,80-74,found,2
+grid_SpainLigaACB_2026-27_1_lalagunatfe_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Barça,94-82,found,2
+grid_SpainLigaACB_2026-27_1_lalagunatfe_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Casademont Zgz,80-81,not_attempted,0
+grid_SpainLigaACB_2026-27_1_lalagunatfe_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Kosner Baskonia,82-77,not_attempted,0
+grid_SpainLigaACB_2026-27_1_lalagunatfe_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,La Laguna TFE,Monbus Obra,106-76,not_attempted,0
+grid_SpainLigaACB_2026-27_1_leymacorua_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Leyma Coruña,Casademont Zgz,71-92,not_attempted,0
+grid_SpainLigaACB_2026-27_1_leymacorua_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Leyma Coruña,iLERNA Lleida,113-100,not_attempted,0
+grid_SpainLigaACB_2026-27_1_leymacorua_lalagunatfe,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Leyma Coruña,La Laguna TFE,93-89,not_attempted,0
+grid_SpainLigaACB_2026-27_1_leymacorua_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Leyma Coruña,MoraBanc And,103-100,not_attempted,0
+grid_SpainLigaACB_2026-27_1_leymacorua_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Leyma Coruña,Surne Bilbao,104-101,not_attempted,0
+grid_SpainLigaACB_2026-27_1_monbusobra_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Monbus Obra,FIATC Girona,91-81,not_attempted,0
+grid_SpainLigaACB_2026-27_1_monbusobra_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Monbus Obra,iLERNA Lleida,91-89,not_attempted,0
+grid_SpainLigaACB_2026-27_1_monbusobra_realmadrid,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Monbus Obra,Real Madrid,107-114,not_attempted,0
+grid_SpainLigaACB_2026-27_1_monbusobra_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Monbus Obra,Río Breogán,90-110,not_attempted,0
+grid_SpainLigaACB_2026-27_1_morabancand_lalagunatfe,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,MoraBanc And,La Laguna TFE,84-90,not_attempted,0
+grid_SpainLigaACB_2026-27_1_morabancand_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,MoraBanc And,Monbus Obra,85-90,not_attempted,0
+grid_SpainLigaACB_2026-27_1_morabancand_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,MoraBanc And,Río Breogán,108-102,not_attempted,0
+grid_SpainLigaACB_2026-27_1_morabancand_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,MoraBanc And,Valencia Basket,79-111,not_attempted,0
+grid_SpainLigaACB_2026-27_1_realmadrid_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Real Madrid,Asisa Joventut,91-88,not_attempted,0
+grid_SpainLigaACB_2026-27_1_realmadrid_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Real Madrid,Recoletas Salud,90-79,not_attempted,0
+grid_SpainLigaACB_2026-27_1_realmadrid_surnebilbao,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Real Madrid,Surne Bilbao,119-84,not_attempted,0
+grid_SpainLigaACB_2026-27_1_realmadrid_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Real Madrid,UCAM Murcia,90-71,not_attempted,0
+grid_SpainLigaACB_2026-27_1_realmadrid_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Real Madrid,Unicaja,89-87,not_attempted,0
+grid_SpainLigaACB_2026-27_1_recoletassalud_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Recoletas Salud,Kosner Baskonia,97-98,not_attempted,0
+grid_SpainLigaACB_2026-27_1_recoletassalud_monbusobra,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Recoletas Salud,Monbus Obra,72-79,not_attempted,0
+grid_SpainLigaACB_2026-27_1_recoletassalud_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Recoletas Salud,Unicaja,71-94,not_attempted,0
+grid_SpainLigaACB_2026-27_1_recoletassalud_valenciabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Recoletas Salud,Valencia Basket,93-100,not_attempted,0
+grid_SpainLigaACB_2026-27_1_robreogn_asisajoventut,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Río Breogán,Asisa Joventut,110-104,not_attempted,0
+grid_SpainLigaACB_2026-27_1_robreogn_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Río Breogán,FIATC Girona,115-92,not_attempted,0
+grid_SpainLigaACB_2026-27_1_robreogn_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Río Breogán,Recoletas Salud,119-110,not_attempted,0
+grid_SpainLigaACB_2026-27_1_robreogn_unicaja,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Río Breogán,Unicaja,90-103,not_attempted,0
+grid_SpainLigaACB_2026-27_1_surnebilbao_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Surne Bilbao,Kosner Baskonia,84-80,not_attempted,0
+grid_SpainLigaACB_2026-27_1_surnebilbao_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Surne Bilbao,MoraBanc And,88-76,not_attempted,0
+grid_SpainLigaACB_2026-27_1_surnebilbao_recoletassalud,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Surne Bilbao,Recoletas Salud,96-87,not_attempted,0
+grid_SpainLigaACB_2026-27_1_surnebilbao_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Surne Bilbao,UCAM Murcia,76-84,not_attempted,0
+grid_SpainLigaACB_2026-27_1_ucammurcia_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,UCAM Murcia,Barça,100-94,not_attempted,0
+grid_SpainLigaACB_2026-27_1_ucammurcia_casademontzgz,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,UCAM Murcia,Casademont Zgz,72-74,not_attempted,0
+grid_SpainLigaACB_2026-27_1_ucammurcia_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,UCAM Murcia,iLERNA Lleida,125-98,not_attempted,0
+grid_SpainLigaACB_2026-27_1_ucammurcia_lalagunatfe,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,UCAM Murcia,La Laguna TFE,77-90,not_attempted,0
+grid_SpainLigaACB_2026-27_1_ucammurcia_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,UCAM Murcia,Leyma Coruña,88-81,not_attempted,0
+grid_SpainLigaACB_2026-27_1_unicaja_bara,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Unicaja,Barça,89-92,not_attempted,0
+grid_SpainLigaACB_2026-27_1_unicaja_fiatcgirona,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Unicaja,FIATC Girona,82-70,not_attempted,0
+grid_SpainLigaACB_2026-27_1_unicaja_lalagunatfe,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Unicaja,La Laguna TFE,75-80,not_attempted,0
+grid_SpainLigaACB_2026-27_1_unicaja_morabancand,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Unicaja,MoraBanc And,92-84,not_attempted,0
+grid_SpainLigaACB_2026-27_1_valenciabasket_ilernalleida,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Valencia Basket,iLERNA Lleida,100-105,not_attempted,0
+grid_SpainLigaACB_2026-27_1_valenciabasket_kosnerbaskonia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Valencia Basket,Kosner Baskonia,84-75,not_attempted,0
+grid_SpainLigaACB_2026-27_1_valenciabasket_leymacorua,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Valencia Basket,Leyma Coruña,111-97,not_attempted,0
+grid_SpainLigaACB_2026-27_1_valenciabasket_robreogn,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Valencia Basket,Río Breogán,129-111,not_attempted,0
+grid_SpainLigaACB_2026-27_1_valenciabasket_ucammurcia,basketball_r2/data/wiki_grid_results.csv,basketball,Spain Liga ACB,,Valencia Basket,UCAM Murcia,116-93,not_attempted,0
+grid_TurkeyBSL_2026-27_1_anadoluefes_bioteknokrfezbasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Anadolu Efes,Biotekno Körfez Basket,93-77,not_attempted,0
+grid_TurkeyBSL_2026-27_1_anadoluefes_beiktafuzul,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Anadolu Efes,Beşiktaş Fuzul,95-81,not_attempted,0
+grid_TurkeyBSL_2026-27_1_anadoluefes_yukateldenizlibasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Anadolu Efes,Yukatel Denizli Basket,85-76,not_attempted,0
+grid_TurkeyBSL_2026-27_1_anadoluefes_tofa,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Anadolu Efes,Tofaş,87-93,not_attempted,0
+grid_TurkeyBSL_2026-27_1_baheehirkoleji_bioteknokrfezbasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bahçeşehir Koleji,Biotekno Körfez Basket,114-78,not_attempted,0
+grid_TurkeyBSL_2026-27_1_baheehirkoleji_beiktafuzul,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bahçeşehir Koleji,Beşiktaş Fuzul,100-96,not_attempted,0
+grid_TurkeyBSL_2026-27_1_baheehirkoleji_fenerbahetarfin,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bahçeşehir Koleji,Fenerbahçe Tarfin,98-83,not_attempted,0
+grid_TurkeyBSL_2026-27_1_baheehirkoleji_yukateldenizlibasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bahçeşehir Koleji,Yukatel Denizli Basket,97-86,not_attempted,0
+grid_TurkeyBSL_2026-27_1_baheehirkoleji_karyakabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bahçeşehir Koleji,Karşıyaka Basket,92-82,not_attempted,0
+grid_TurkeyBSL_2026-27_1_beiktafuzul_bursaspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Beşiktaş Fuzul,Bursaspor,76-71,not_attempted,0
+grid_TurkeyBSL_2026-27_1_beiktafuzul_fenerbahetarfin,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Beşiktaş Fuzul,Fenerbahçe Tarfin,92-88,not_attempted,0
+grid_TurkeyBSL_2026-27_1_beiktafuzul_galatasaraymcttechnic,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Beşiktaş Fuzul,Galatasaray MCT Technic,83-80,not_attempted,0
+grid_TurkeyBSL_2026-27_1_beiktafuzul_trabzonspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Beşiktaş Fuzul,Trabzonspor,90-81,not_attempted,0
+grid_TurkeyBSL_2026-27_1_beiktafuzul_glintayrovabelediyesi,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Beşiktaş Fuzul,Glint Çayırova Belediyesi,93-76,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bursaspor_pizzabullsbandrmabordo,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bursaspor,Pizzabulls Bandırma Bordo,85-89,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bursaspor_baheehirkoleji,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bursaspor,Bahçeşehir Koleji,80-90,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bursaspor_fenerbahetarfin,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bursaspor,Fenerbahçe Tarfin,59-78,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bursaspor_karyakabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bursaspor,Karşıyaka Basket,83-86,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bursaspor_trktelekom,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Bursaspor,Türk Telekom,69-78,not_attempted,0
+grid_TurkeyBSL_2026-27_1_glintayrovabelediyesi_pizzabullsbandrmabordo,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Glint Çayırova Belediyesi,Pizzabulls Bandırma Bordo,95-78,not_attempted,0
+grid_TurkeyBSL_2026-27_1_glintayrovabelediyesi_baheehirkoleji,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Glint Çayırova Belediyesi,Bahçeşehir Koleji,76-84,not_attempted,0
+grid_TurkeyBSL_2026-27_1_glintayrovabelediyesi_bursaspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Glint Çayırova Belediyesi,Bursaspor,83-64,not_attempted,0
+grid_TurkeyBSL_2026-27_1_glintayrovabelediyesi_fenerbahetarfin,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Glint Çayırova Belediyesi,Fenerbahçe Tarfin,85-100,not_attempted,0
+grid_TurkeyBSL_2026-27_1_esenlererokspor_anadoluefes,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Esenler Erokspor,Anadolu Efes,73-70,not_attempted,0
+grid_TurkeyBSL_2026-27_1_esenlererokspor_baheehirkoleji,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Esenler Erokspor,Bahçeşehir Koleji,57-93,not_attempted,0
+grid_TurkeyBSL_2026-27_1_esenlererokspor_karyakabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Esenler Erokspor,Karşıyaka Basket,89-92,not_attempted,0
+grid_TurkeyBSL_2026-27_1_esenlererokspor_petkimspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Esenler Erokspor,Petkim Spor,96-87,not_attempted,0
+grid_TurkeyBSL_2026-27_1_esenlererokspor_trktelekom,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Esenler Erokspor,Türk Telekom,71-89,not_attempted,0
+grid_TurkeyBSL_2026-27_1_fenerbahetarfin_bioteknokrfezbasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Fenerbahçe Tarfin,Biotekno Körfez Basket,85-84,not_attempted,0
+grid_TurkeyBSL_2026-27_1_fenerbahetarfin_anadoluefes,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Fenerbahçe Tarfin,Anadolu Efes,77-75,not_attempted,0
+grid_TurkeyBSL_2026-27_1_fenerbahetarfin_tofa,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Fenerbahçe Tarfin,Tofaş,88-77,not_attempted,0
+grid_TurkeyBSL_2026-27_1_galatasaraymcttechnic_pizzabullsbandrmabordo,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Galatasaray MCT Technic,Pizzabulls Bandırma Bordo,102-68,not_attempted,0
+grid_TurkeyBSL_2026-27_1_galatasaraymcttechnic_bursaspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Galatasaray MCT Technic,Bursaspor,88-93,not_attempted,0
+grid_TurkeyBSL_2026-27_1_galatasaraymcttechnic_esenlererokspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Galatasaray MCT Technic,Esenler Erokspor,90-81,not_attempted,0
+grid_TurkeyBSL_2026-27_1_galatasaraymcttechnic_glintayrovabelediyesi,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Galatasaray MCT Technic,Glint Çayırova Belediyesi,102-79,not_attempted,0
+grid_TurkeyBSL_2026-27_1_karyakabasket_beiktafuzul,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Karşıyaka Basket,Beşiktaş Fuzul,84-83,not_attempted,0
+grid_TurkeyBSL_2026-27_1_karyakabasket_fenerbahetarfin,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Karşıyaka Basket,Fenerbahçe Tarfin,72-97,not_attempted,0
+grid_TurkeyBSL_2026-27_1_karyakabasket_galatasaraymcttechnic,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Karşıyaka Basket,Galatasaray MCT Technic,78-71,not_attempted,0
+grid_TurkeyBSL_2026-27_1_karyakabasket_yukateldenizlibasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Karşıyaka Basket,Yukatel Denizli Basket,82-79,not_attempted,0
+grid_TurkeyBSL_2026-27_1_karyakabasket_glintayrovabelediyesi,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Karşıyaka Basket,Glint Çayırova Belediyesi,95-79,not_attempted,0
+grid_TurkeyBSL_2026-27_1_yukateldenizlibasket_bursaspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Yukatel Denizli Basket,Bursaspor,96-94,not_attempted,0
+grid_TurkeyBSL_2026-27_1_yukateldenizlibasket_galatasaraymcttechnic,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Yukatel Denizli Basket,Galatasaray MCT Technic,74-87,not_attempted,0
+grid_TurkeyBSL_2026-27_1_yukateldenizlibasket_glintayrovabelediyesi,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Yukatel Denizli Basket,Glint Çayırova Belediyesi,101-98,not_attempted,0
+grid_TurkeyBSL_2026-27_1_yukateldenizlibasket_tofa,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Yukatel Denizli Basket,Tofaş,101-87,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bioteknokrfezbasket_esenlererokspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Biotekno Körfez Basket,Esenler Erokspor,88-79,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bioteknokrfezbasket_galatasaraymcttechnic,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Biotekno Körfez Basket,Galatasaray MCT Technic,82-81,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bioteknokrfezbasket_trabzonspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Biotekno Körfez Basket,Trabzonspor,83-89,not_attempted,0
+grid_TurkeyBSL_2026-27_1_bioteknokrfezbasket_tofa,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Biotekno Körfez Basket,Tofaş,69-71,not_attempted,0
+grid_TurkeyBSL_2026-27_1_petkimspor_bioteknokrfezbasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Petkim Spor,Biotekno Körfez Basket,90-91,not_attempted,0
+grid_TurkeyBSL_2026-27_1_petkimspor_anadoluefes,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Petkim Spor,Anadolu Efes,77-87,not_attempted,0
+grid_TurkeyBSL_2026-27_1_petkimspor_baheehirkoleji,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Petkim Spor,Bahçeşehir Koleji,86-91,not_attempted,0
+grid_TurkeyBSL_2026-27_1_petkimspor_yukateldenizlibasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Petkim Spor,Yukatel Denizli Basket,85-81,not_attempted,0
+grid_TurkeyBSL_2026-27_1_petkimspor_trktelekom,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Petkim Spor,Türk Telekom,88-84,not_attempted,0
+grid_TurkeyBSL_2026-27_1_pizzabullsbandrmabordo_anadoluefes,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Pizzabulls Bandırma Bordo,Anadolu Efes,79-85,not_attempted,0
+grid_TurkeyBSL_2026-27_1_pizzabullsbandrmabordo_baheehirkoleji,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Pizzabulls Bandırma Bordo,Bahçeşehir Koleji,103-88,not_attempted,0
+grid_TurkeyBSL_2026-27_1_pizzabullsbandrmabordo_karyakabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Pizzabulls Bandırma Bordo,Karşıyaka Basket,83-75,not_attempted,0
+grid_TurkeyBSL_2026-27_1_pizzabullsbandrmabordo_trktelekom,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Pizzabulls Bandırma Bordo,Türk Telekom,79-66,not_attempted,0
+grid_TurkeyBSL_2026-27_1_tofa_pizzabullsbandrmabordo,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Tofaş,Pizzabulls Bandırma Bordo,90-89,not_attempted,0
+grid_TurkeyBSL_2026-27_1_tofa_esenlererokspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Tofaş,Esenler Erokspor,79-87,not_attempted,0
+grid_TurkeyBSL_2026-27_1_tofa_galatasaraymcttechnic,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Tofaş,Galatasaray MCT Technic,59-68,not_attempted,0
+grid_TurkeyBSL_2026-27_1_tofa_trabzonspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Tofaş,Trabzonspor,75-61,not_attempted,0
+grid_TurkeyBSL_2026-27_1_tofa_petkimspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Tofaş,Petkim Spor,72-74,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trabzonspor_pizzabullsbandrmabordo,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Trabzonspor,Pizzabulls Bandırma Bordo,83-80,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trabzonspor_bursaspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Trabzonspor,Bursaspor,82-76,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trabzonspor_esenlererokspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Trabzonspor,Esenler Erokspor,90-93,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trabzonspor_petkimspor,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Trabzonspor,Petkim Spor,81-91,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trktelekom_bioteknokrfezbasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Türk Telekom,Biotekno Körfez Basket,94-82,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trktelekom_beiktafuzul,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Türk Telekom,Beşiktaş Fuzul,88-63,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trktelekom_yukateldenizlibasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Türk Telekom,Yukatel Denizli Basket,97-76,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trktelekom_karyakabasket,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Türk Telekom,Karşıyaka Basket,73-72,not_attempted,0
+grid_TurkeyBSL_2026-27_1_trktelekom_tofa,basketball_r2/data/wiki_grid_results.csv,basketball,Turkey BSL,,Türk Telekom,Tofaş,95-78,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bologna_maxima,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Bologna,Maxima,98-89,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bologna_scafati,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Bologna,Scafati,108-83,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bologna_verona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Bologna,Verona,95-81,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bologna_trieste,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Bologna,Trieste,93-100,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bcroma_scafati,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,BC Roma,Scafati,103-90,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bcroma_tortona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,BC Roma,Tortona,108-70,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_bcroma_venezia,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,BC Roma,Venezia,98-104,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_cant_milano,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Cantù,Milano,82-95,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_cant_napoli,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Cantù,Napoli,80-99,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_cant_udine,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Cantù,Udine,84-85,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_maxima_bcroma,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Maxima,BC Roma,96-95,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_maxima_cant,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Maxima,Cantù,99-87,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_maxima_napoli,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Maxima,Napoli,75-94,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_maxima_udine,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Maxima,Udine,81-75,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_milano_bologna,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Milano,Bologna,94-98,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_milano_trento,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Milano,Trento,88-86,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_milano_trieste,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Milano,Trieste,83-79,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_milano_treviso,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Milano,Treviso,106-77,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_napoli_milano,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Napoli,Milano,82-98,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_napoli_reggiana,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Napoli,Reggiana,99-93,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_napoli_venezia,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Napoli,Venezia,99-81,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_reggiana_cant,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Reggiana,Cantù,81-60,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_reggiana_trento,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Reggiana,Trento,78-83,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_reggiana_tortona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Reggiana,Tortona,93-86,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_reggiana_venezia,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Reggiana,Venezia,78-83,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_scafati_napoli,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Scafati,Napoli,89-91,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_scafati_trento,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Scafati,Trento,87-81,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_scafati_verona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Scafati,Verona,82-89,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_scafati_varese,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Scafati,Varese,77-85,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trento_maxima,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trento,Maxima,62-88,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trento_treviso,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trento,Treviso,90-93,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trento_varese,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trento,Varese,87-85,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_tortona_maxima,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Tortona,Maxima,75-89,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_tortona_napoli,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Tortona,Napoli,90-92,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_tortona_verona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Tortona,Verona,101-93,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_tortona_treviso,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Tortona,Treviso,87-76,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trieste_bcroma,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trieste,BC Roma,116-100,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trieste_cant,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trieste,Cantù,92-72,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trieste_verona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trieste,Verona,108-99,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_trieste_venezia,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Trieste,Venezia,82-87,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_treviso_bcroma,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Treviso,BC Roma,109-94,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_treviso_reggiana,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Treviso,Reggiana,81-68,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_treviso_udine,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Treviso,Udine,102-86,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_udine_scafati,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Udine,Scafati,87-63,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_udine_trento,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Udine,Trento,66-74,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_udine_tortona,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Udine,Tortona,86-77,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_varese_bologna,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Varese,Bologna,69-90,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_varese_bcroma,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Varese,BC Roma,110-103,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_varese_trieste,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Varese,Trieste,85-84,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_varese_udine,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Varese,Udine,81-84,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_venezia_bologna,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Venezia,Bologna,86-93,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_venezia_cant,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Venezia,Cantù,85-73,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_venezia_treviso,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Venezia,Treviso,89-87,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_verona_milano,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Verona,Milano,75-72,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_verona_reggiana,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Verona,Reggiana,94-81,not_attempted,0
+grid_ItalyLBASerieA_2026-27_1_verona_varese,basketball_r2/data/wiki_grid_results.csv,basketball,Italy LBA Serie A,,Verona,Varese,88-99,not_attempted,0
+grid_FranceLNBElite_2026-27_1_asvel_jlbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,ASVEL,JL Bourg,91-101,not_attempted,0
+grid_FranceLNBElite_2026-27_1_asvel_lanbarnais,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,ASVEL,Élan Béarnais,106-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_asvel_nancy,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,ASVEL,Nancy,78-74,not_attempted,0
+grid_FranceLNBElite_2026-27_1_asvel_choraleroanne,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,ASVEL,Chorale Roanne,96-77,not_attempted,0
+grid_FranceLNBElite_2026-27_1_boulazac_gravelines,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Boulazac,Gravelines,83-69,not_attempted,0
+grid_FranceLNBElite_2026-27_1_boulazac_jlbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Boulazac,JL Bourg,84-73,not_attempted,0
+grid_FranceLNBElite_2026-27_1_boulazac_lemans,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Boulazac,Le Mans,72-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_boulazac_choraleroanne,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Boulazac,Chorale Roanne,79-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanchalon_boulazac,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Chalon,Boulazac,97-74,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanchalon_limoges,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Chalon,Limoges,82-74,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanchalon_nancy,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Chalon,Nancy,108-67,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanchalon_saintquentin,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Chalon,Saint-Quentin,104-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanchalon_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Chalon,Strasbourg,106-79,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_asvel,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,ASVEL,85-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_boulazac,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,Boulazac,86-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_lanchalon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,Élan Chalon,77-86,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_jdadijon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,JDA Dijon,71-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_lanbarnais,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,Élan Béarnais,85-79,not_attempted,0
+grid_FranceLNBElite_2026-27_1_cholet_paris,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Cholet,Paris,94-90,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jdadijon_limoges,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JDA Dijon,Limoges,108-96,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jdadijon_lemans,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JDA Dijon,Le Mans,93-77,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jdadijon_nancy,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JDA Dijon,Nancy,94-108,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jdadijon_nanterre,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JDA Dijon,Nanterre 92,91-101,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jdadijon_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JDA Dijon,Strasbourg,81-72,not_attempted,0
+grid_FranceLNBElite_2026-27_1_gravelines_asvel,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Gravelines,ASVEL,65-70,not_attempted,0
+grid_FranceLNBElite_2026-27_1_gravelines_jdadijon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Gravelines,JDA Dijon,83-92,not_attempted,0
+grid_FranceLNBElite_2026-27_1_gravelines_lemans,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Gravelines,Le Mans,97-103,not_attempted,0
+grid_FranceLNBElite_2026-27_1_gravelines_nancy,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Gravelines,Nancy,96-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_gravelines_choraleroanne,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Gravelines,Chorale Roanne,69-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jlbourg_lanchalon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JL Bourg,Élan Chalon,90-77,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jlbourg_gravelines,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JL Bourg,Gravelines,89-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jlbourg_nanterre,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JL Bourg,Nanterre 92,98-101,not_attempted,0
+grid_FranceLNBElite_2026-27_1_jlbourg_choraleroanne,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,JL Bourg,Chorale Roanne,77-90,not_attempted,0
+grid_FranceLNBElite_2026-27_1_limoges_asvel,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Limoges,ASVEL,94-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_limoges_boulazac,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Limoges,Boulazac,89-99,not_attempted,0
+grid_FranceLNBElite_2026-27_1_limoges_paris,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Limoges,Paris,82-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_limoges_saintquentin,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Limoges,Saint-Quentin,92-75,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanbarnais_jdadijon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Béarnais,JDA Dijon,61-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanbarnais_limoges,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Béarnais,Limoges,85-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanbarnais_saintquentin,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Béarnais,Saint-Quentin,102-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lanbarnais_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Élan Béarnais,Strasbourg,84-89,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lemans_asvel,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Le Mans,ASVEL,109-93,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lemans_jlbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Le Mans,JL Bourg,91-90,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lemans_lanbarnais,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Le Mans,Élan Béarnais,106-97,not_attempted,0
+grid_FranceLNBElite_2026-27_1_lemans_paris,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Le Mans,Paris,101-103,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nancy_cholet,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nancy,Cholet,76-85,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nancy_limoges,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nancy,Limoges,77-79,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nancy_lanbarnais,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nancy,Élan Béarnais,84-70,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nancy_nanterre,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nancy,Nanterre 92,80-65,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nancy_paris,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nancy,Paris,73-78,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nanterre_lanchalon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nanterre 92,Élan Chalon,93-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nanterre_cholet,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nanterre 92,Cholet,86-69,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nanterre_gravelines,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nanterre 92,Gravelines,101-73,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nanterre_lanbarnais,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nanterre 92,Élan Béarnais,78-64,not_attempted,0
+grid_FranceLNBElite_2026-27_1_nanterre_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Nanterre 92,Strasbourg,71-79,not_attempted,0
+grid_FranceLNBElite_2026-27_1_paris_boulazac,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Paris,Boulazac,90-75,not_attempted,0
+grid_FranceLNBElite_2026-27_1_paris_lanchalon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Paris,Élan Chalon,116-112,not_attempted,0
+grid_FranceLNBElite_2026-27_1_paris_gravelines,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Paris,Gravelines,113-87,not_attempted,0
+grid_FranceLNBElite_2026-27_1_paris_jlbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Paris,JL Bourg,107-77,not_attempted,0
+grid_FranceLNBElite_2026-27_1_paris_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Paris,Strasbourg,98-84,not_attempted,0
+grid_FranceLNBElite_2026-27_1_choraleroanne_limoges,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Chorale Roanne,Limoges,85-82,not_attempted,0
+grid_FranceLNBElite_2026-27_1_choraleroanne_nanterre,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Chorale Roanne,Nanterre 92,93-83,not_attempted,0
+grid_FranceLNBElite_2026-27_1_choraleroanne_paris,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Chorale Roanne,Paris,75-96,not_attempted,0
+grid_FranceLNBElite_2026-27_1_choraleroanne_saintquentin,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Chorale Roanne,Saint-Quentin,80-68,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_asvel,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,ASVEL,99-94,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_cholet,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,Cholet,75-81,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_jdadijon,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,JDA Dijon,81-91,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_jlbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,JL Bourg,106-103,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_lemans,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,Le Mans,87-98,not_attempted,0
+grid_FranceLNBElite_2026-27_1_saintquentin_strasbourg,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Saint-Quentin,Strasbourg,94-98,not_attempted,0
+grid_FranceLNBElite_2026-27_1_strasbourg_boulazac,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Strasbourg,Boulazac,87-75,not_attempted,0
+grid_FranceLNBElite_2026-27_1_strasbourg_cholet,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Strasbourg,Cholet,88-82,not_attempted,0
+grid_FranceLNBElite_2026-27_1_strasbourg_lemans,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Strasbourg,Le Mans,69-94,not_attempted,0
+grid_FranceLNBElite_2026-27_1_strasbourg_choraleroanne,basketball_r2/data/wiki_grid_results.csv,basketball,France LNB Elite,,Strasbourg,Chorale Roanne,72-70,not_attempted,0

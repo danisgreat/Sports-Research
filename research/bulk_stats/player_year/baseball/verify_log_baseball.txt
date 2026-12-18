@@ -1,0 +1,106 @@
+[check1] statsapi: batting: sum of player runs = team_game_stats runs: 87266/87266 equal (1.0000); sums 433364 vs 433364
+[check1] statsapi: batting: sum of player hits = team_game_stats hits: 87266/87266 equal (1.0000); sums 752128 vs 752128
+[check1] statsapi: batting: sum of player atBats = team_game_stats atBats: 87266/87266 equal (1.0000); sums 2924212 vs 2924212
+[check1] statsapi: batting: sum of player homeRuns = team_game_stats homeRuns: 87266/87266 equal (1.0000); sums 93823 vs 93823
+[check1] statsapi: batting: sum of player rbi = team_game_stats rbi: 87266/87266 equal (1.0000); sums 406477 vs 406477
+[check1] statsapi: batting: sum of player baseOnBalls = team_game_stats baseOnBalls: 87266/87266 equal (1.0000); sums 324713 vs 324713
+[check1] statsapi: batting: sum of player strikeOuts = team_game_stats strikeOuts: 87266/87266 equal (1.0000); sums 718768 vs 718768
+[check1] statsapi: batting: sum of player doubles = team_game_stats doubles: 87266/87266 equal (1.0000); sums 146794 vs 146794
+[check1] statsapi: batting: sum of player triples = team_game_stats triples: 87266/87266 equal (1.0000); sums 14601 vs 14601
+[check1] statsapi: batting: sum of player stolenBases = team_game_stats stolenBases: 87266/87266 equal (1.0000); sums 70607 vs 70607
+[check1] statsapi: batting: sum of player plateAppearances = team_game_stats plateAppearances: 87266/87266 equal (1.0000); sums 3334590 vs 3334590
+[check1] statsapi: batting: sum of player runs = final score of own team (games.csv): 85063/87266 equal (0.9748); sums 433364 vs 423679
+[check1] statsapi: batting: sum of player hits = team hits in games.csv: 85062/87266 equal (0.9747); sums 752128 vs 735798
+[check1] statsapi: pitching: sum of player earnedRuns = team_game_stats earnedRuns: 86737/87266 equal (0.9939); sums 392688 vs 391843
+[check1] statsapi: pitching: sum of player strikeOuts = team_game_stats strikeOuts: 87266/87266 equal (1.0000); sums 718768 vs 718768
+[check1] statsapi: pitching: sum of player baseOnBalls = team_game_stats baseOnBalls: 87266/87266 equal (1.0000); sums 324713 vs 324713
+[check1] statsapi: pitching: sum of player hits = team_game_stats hits: 87266/87266 equal (1.0000); sums 752128 vs 752128
+[check1] statsapi: pitching: sum of player homeRuns = team_game_stats homeRuns: 87266/87266 equal (1.0000); sums 93823 vs 93823
+[check1] statsapi: pitching: sum of player runs = team_game_stats runs: 87266/87266 equal (1.0000); sums 433364 vs 433364
+[check1] statsapi: pitching: sum of player battersFaced = team_game_stats battersFaced: 87266/87266 equal (1.0000); sums 3334590 vs 3334590
+[check1] statsapi: pitching: sum of player outs = team_game_stats outs: 87266/87266 equal (1.0000); sums 2287713 vs 2287713
+[check1] statsapi: pitching: sum of pitcher runs allowed = final score of opponent (games.csv): 85063/87266 equal (0.9748); sums 433364 vs 423679
+[check1] statsapi: pitching: sum of pitcher hits allowed = opponent hits in games.csv: 85062/87266 equal (0.9747); sums 752128 vs 735798
+[check1] statsapi season-level: published hitting rows 5195, output batter rows (MLB regular) 5745; published pitching rows 5239, output pitcher rows 5960
+[check1] statsapi season-level batters: player-team-seasons in both 5195, only in per-game sums 550, only in published season table 0
+[check1] statsapi_vs_published_season: season batters: per-game sum of games_played = published gamesPlayed: 3574/5195 equal (0.6880); sums 295464 vs 344829
+[check1] statsapi_vs_published_season: season batters: per-game sum of at_bats = published atBats: 4753/5195 equal (0.9149); sums 922149 vs 980504
+[check1] statsapi_vs_published_season: season batters: per-game sum of hits = published hits: 4802/5195 equal (0.9244); sums 226258 vs 239807
+[check1] statsapi_vs_published_season: season batters: per-game sum of home_runs = published homeRuns: 4922/5195 equal (0.9474); sums 31953 vs 33705
+[check1] statsapi_vs_published_season: season batters: per-game sum of runs = published runs: 4806/5195 equal (0.9251); sums 122859 vs 129985
+[check1] statsapi_vs_published_season: season batters: per-game sum of rbi = published rbi: 4839/5195 equal (0.9315); sums 117482 vs 124317
+[check1] statsapi_vs_published_season: season batters: per-game sum of walks = published baseOnBalls: 4825/5195 equal (0.9288); sums 87599 vs 93111
+[check1] statsapi_vs_published_season: season batters: per-game sum of strikeouts = published strikeOuts: 4760/5195 equal (0.9163); sums 232295 vs 247342
+[check1] statsapi_vs_published_season: season batters: per-game sum of stolen_bases = published stolenBases: 4981/5195 equal (0.9588); sums 17577 vs 18548
+[check1] statsapi_vs_published_season: season batters: per-game sum of plate_appearances = published plateAppearances: 4751/5195 equal (0.9145); sums 1031865 vs 1097198
+[check1] statsapi_vs_published_season: season batters: per-game sum of doubles = published doubles: 4868/5195 equal (0.9371); sums 44375 vs 47040
+[check1] statsapi_vs_published_season: season batters: per-game sum of total_bases = published totalBases: 4802/5195 equal (0.9244); sums 374112 vs 396006
+[check1] statsapi season-level pitchers: player-team-seasons in both 5239, only in per-game sums 721, only in published season table 0
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of games_pitched = published gamesPitched: 4598/5239 equal (0.8776); sums 113575 vs 125410
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of games_started = published gamesStarted: 5067/5239 equal (0.9672); sums 27404 vs 29154
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of wins = published wins: 4885/5239 equal (0.9324); sums 13581 vs 14577
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of losses = published losses: 4865/5239 equal (0.9286); sums 13342 vs 14577
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of saves = published saves: 5089/5239 equal (0.9714); sums 6549 vs 7344
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of earned_runs = published earnedRuns: 4625/5239 equal (0.8828); sums 108972 vs 119371
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of strikeouts = published strikeOuts: 4618/5239 equal (0.8815); sums 228513 vs 247342
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of walks = published baseOnBalls: 4627/5239 equal (0.8832); sums 85290 vs 93111
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of hits = published hits: 4604/5239 equal (0.8788); sums 220263 vs 239807
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of outs_pitched = published outs: 4598/5239 equal (0.8776); sums 714780 vs 774146
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of batters_faced = published battersFaced: 4598/5239 equal (0.8776); sums 1011091 vs 1097198
+[check1] statsapi_vs_published_season: season pitchers: per-game sum of home_runs = published homeRuns: 4695/5239 equal (0.8962); sums 30912 vs 33705
+[check1] npb: batting: sum of player runs = own line-score R: 10556/10556 equal (1.0000); sums 36799 vs 36799
+[check1] npb: batting: sum of player hits = own line-score H: 10556/10556 equal (1.0000); sums 85131 vs 85131
+[check1] npb: pitching: sum of player runs allowed = opponent line-score R: 10556/10556 equal (1.0000); sums 36799 vs 36799
+[check1] npb: pitching: sum of player hits allowed = opponent line-score H: 10556/10556 equal (1.0000); sums 85131 vs 85131
+[check1] kbo: decisions: non-tied FINAL game has exactly one W row: 4550/4551 equal (0.9998); sums 4550 vs 4551
+[check1] kbo: decisions: non-tied FINAL game has exactly one L row: 4548/4551 equal (0.9993); sums 4548 vs 4551
+[check1] kbo: decisions: tied FINAL game has no decision row: 159/159 equal (1.0000); sums 0 vs 0
+[check1] kbo: decision W name = winning_pitcher printed in kbo_games: 4550/4550 equal (1.0000); sums 0 vs 0
+[check1] kbo: decision L name = losing_pitcher printed in kbo_games: 4548/4548 equal (1.0000); sums 0 vs 0
+[check1] kbo: decision S name = save_pitcher printed in kbo_games: 2202/2202 equal (1.0000); sums 0 vs 0
+[check1] kbo: output table: sum of pitcher wins per team-year = games won by the team (final score): 69/70 equal (0.9857); sums 4550 vs 4551
+[check1] fox_mlb: batters: sum of player R = own final score: 4939/4973 equal (0.9932); sums 22056 vs 22056
+[check1] fox_mlb: pitchers: sum of player R = opponent final score: 4938/4955 equal (0.9966); sums 22059 vs 22056
+[check1] retrosheet: batters (regular season, team-year): output sum of at_bats = Retrosheet game-log team total: 150/150 equal (1.0000); sums 817175 vs 817175
+[check1] retrosheet: batters (regular season, team-year): output sum of hits = Retrosheet game-log team total: 150/150 equal (1.0000); sums 199959 vs 199959
+[check1] retrosheet: batters (regular season, team-year): output sum of doubles = Retrosheet game-log team total: 150/150 equal (1.0000); sums 39547 vs 39547
+[check1] retrosheet: batters (regular season, team-year): output sum of triples = Retrosheet game-log team total: 150/150 equal (1.0000); sums 3351 vs 3351
+[check1] retrosheet: batters (regular season, team-year): output sum of home_runs = Retrosheet game-log team total: 150/150 equal (1.0000); sums 28130 vs 28130
+[check1] retrosheet: batters (regular season, team-year): output sum of walks = Retrosheet game-log team total: 150/150 equal (1.0000); sums 76774 vs 76774
+[check1] retrosheet: batters (regular season, team-year): output sum of intentional_walks = Retrosheet game-log team total: 150/150 equal (1.0000); sums 2717 vs 2717
+[check1] retrosheet: batters (regular season, team-year): output sum of strikeouts = Retrosheet game-log team total: 150/150 equal (1.0000); sums 206642 vs 206642
+[check1] retrosheet: batters (regular season, team-year): output sum of hit_by_pitch = Retrosheet game-log team total: 150/150 equal (1.0000); sums 10218 vs 10218
+[check1] retrosheet: batters (regular season, team-year): output sum of sac_bunts = Retrosheet game-log team total: 150/150 equal (1.0000); sums 2597 vs 2597
+[check1] retrosheet: batters (regular season, team-year): output sum of sac_flies = Retrosheet game-log team total: 150/150 equal (1.0000); sums 6165 vs 6165
+[check1] retrosheet: batters (regular season, team-year): output sum of gidp = Retrosheet game-log team total: 150/150 equal (1.0000); sums 16536 vs 16536
+[check1] retrosheet: batters (regular season, team-year): output sum of catchers_interference = Retrosheet game-log team total: 150/150 equal (1.0000); sums 420 vs 420
+[check1] retrosheet: pitchers (regular season, team-year): output sum of earned runs = game-log individual earned runs of the staff: 150/150 equal (1.0000); sums 99374 vs 99374
+[check1] retrosheet: pitchers (regular season, team-year): output sum of earned runs = game-log team earned runs: 79/150 equal (0.5267); sums 99374 vs 99213
+[check1] savant: games on both sides: Savant pitch rows per game = sum of statsapi pitcher numberOfPitches (shared game_pk, check only): 10456/14825 equal (0.7053); sums 4357601 vs 4343158
+[check1] savant: games on both sides: Savant PA-ending events per game = sum of statsapi pitcher battersFaced (shared game_pk, check only): 13131/14825 equal (0.8857); sums 1117678 vs 1115884
+[check1] savant: games in Savant 14825, of which in statsapi MLB pitching rows 14825
+[check2] statsapi done
+[check2] npb done
+[check2] kbo done
+[check2] fox done
+[check2] retrosheet done
+[check2] savant done
+[check2] fangraphs done
+[check2] statsapi / statsapi_batters_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] statsapi / statsapi_pitchers_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] npb / npb_batters_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] npb / npb_pitchers_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] kbo / kbo_pitcher_decisions_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fox_mlb / fox_mlb_batters_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fox_mlb / fox_mlb_pitchers_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] retrosheet / retrosheet_batters_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] retrosheet / retrosheet_pitchers_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] savant / savant_batters_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] savant / savant_pitchers_by_year: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_mlb_batters_season: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_mlb_pitchers_season: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_kbo_batters_season: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_kbo_pitchers_season: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_npb_batters_season: 20/20 sampled rows recomputed exactly from game-level rows
+[check2] fangraphs / fangraphs_npb_pitchers_season: 20/20 sampled rows recomputed exactly from game-level rows
+[coverage] 501 rows; competitions (source rows) with NO per-player data: CPBL, PREMIER12

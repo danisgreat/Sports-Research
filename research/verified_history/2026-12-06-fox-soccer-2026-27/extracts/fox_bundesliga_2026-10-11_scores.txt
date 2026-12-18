@@ -1,0 +1,5 @@
+# Fox Sports bundesliga scoreboard 2026-10-11: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-10-11
+# Original page SHA-256 2d4d146bd47ec74b3afa22c505b8c913e94377c260222c333e11ff80480272b1 (182085 B), retrieved 2026-12-06T03:17:55+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912585	2026-10-11	SC Freiburg (FBG, 4-1-0) 2 - 1 FC Schalke 04 (SKE, 1-2-2)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-freiburg-vs-fc-schalke-04-oct-11-2026-game-boxscore-912585
+FOX:SOC:912589	2026-10-11	1. FC Köln (KLN, 2-1-2) 2 - 1 Borussia Mönchengladbach (BM, 0-0-5)	FINAL	https://www.foxsports.com/soccer/bundesliga-fc-koln-vs-b-mgladbach-oct-11-2026-game-boxscore-912589

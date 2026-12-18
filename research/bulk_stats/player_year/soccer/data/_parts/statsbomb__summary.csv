@@ -1,0 +1,2 @@
+source,output_rows,distinct_players,matches_checked,matches_equal_with_og,matches_equal_goals_only,comp_years,comp_years_goal_total_equal,comp_years_all_matches_equal,matches_events_available,matches_equal_with_og_events_available,player_match_rows,unused_squad_rows_dropped
+statsbomb,2120,1603,204,204,181,5,5,5,204,204,6356,3678

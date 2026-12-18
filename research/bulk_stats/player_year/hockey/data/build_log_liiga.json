@@ -1,0 +1,60 @@
+{
+ "source": "liiga",
+ "games_rows": 2833,
+ "duplicated_game_keys_in_games_csv": 10,
+ "duplicated_games_tournament_labels": [
+  [
+   "playoffs",
+   "PLAYOUT"
+  ],
+  [
+   "playoffs",
+   "QUALIFICATIONS"
+  ],
+  [
+   "playout",
+   "PLAYOUT"
+  ],
+  [
+   "qualifications",
+   "QUALIFICATIONS"
+  ]
+ ],
+ "player_rows_input": 167649,
+ "player_rows_after_game_dedupe": 166951,
+ "exact_duplicate_player_rows_remaining": 0,
+ "player_rows_without_game_row": 0,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "skaters_rows": 6259,
+ "tables": {
+  "liiga_skaters_by_year": {
+   "rows": 6259,
+   "files": [
+    {
+     "file": "liiga_skaters_by_year.csv",
+     "bytes": 2298951
+    }
+   ]
+  },
+  "liiga_goalies_by_year": {
+   "rows": 755,
+   "files": [
+    {
+     "file": "liiga_goalies_by_year.csv",
+     "bytes": 216347
+    }
+   ]
+  }
+ },
+ "goalies_rows": 755,
+ "notes": [
+  "games = rows with has_stats=True; rows only in the squad list (has_stats False) are not counted. games_toi_gt0 counts games with time on ice above 0.",
+  "xG, expected-goals-against, zone / puck-control model fields are NOT summed. corsi, zone starts, faceoffs, passes, distance are the tracking counts the feed gives per game.",
+  "Liiga goalie rows: the feed stores 0 (not blank) for shots against / goals allowed / toi where it did not record them: 2021-22 and 2022-23 have no goalie shots-against or goals-allowed at all, 2022-23 no goalie toi, 2023-24 onward only part of the goalie rows. Zeros are kept as recorded; use games_toi_gt0 and games_shots_against_gt0 to see how many games carry data. Skater corsi is 0 in 2021-22 (not recorded) and shots are blank for part of the rows.",
+  "team column = the feed team id (<number>:<slug>); team_name = display name."
+ ]
+}

@@ -1,0 +1,6 @@
+# Fox Sports NHL scoreboard 2026-12-04: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-12-04
+# Original page SHA-256 b070f273bde3cee33f7230fa205357868a1d7f01f2bf4ae109bc1df15fd232ad (212931 B), retrieved 2026-12-06T02:52:38+00:00
+FOX:NHL:45013	2026-12-04	SJS 3 @ NYI 2	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-new-york-islanders-dec-04-2026-game-boxscore-45013
+FOX:NHL:45014	2026-12-04	CHI 0 @ STL 3	FINAL	https://www.foxsports.com/nhl/chicago-blackhawks-vs-st-louis-blues-dec-04-2026-game-boxscore-45014
+FOX:NHL:45015	2026-12-04	BUF 6 @ VAN 4	FINAL	https://www.foxsports.com/nhl/buffalo-sabres-vs-vancouver-canucks-dec-04-2026-game-boxscore-45015
+FOX:NHL:45016	2026-12-04	SEA 4 @ ANA 7	FINAL	https://www.foxsports.com/nhl/seattle-kraken-vs-anaheim-ducks-dec-04-2026-game-boxscore-45016

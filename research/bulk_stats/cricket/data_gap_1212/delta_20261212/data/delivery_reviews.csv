@@ -1,0 +1,5 @@
+match_id,innings,over,ball,batter,bowler,review_by,review_umpire,review_umpire_id,review_batter,review_batter_id,review_type,review_decision,review_umpires_call,source_member,archive_sha256
+1557466,1,5,6,BJ McMullen,JO Holder,Sharjah Warriorz,RK Illingworth,20672246,BJ McMullen,436c763a,wicket,upheld,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,1,11,5,JM Vince,SP Narine,Abu Dhabi Knight Riders,RK Illingworth,20672246,BJ McMullen,436c763a,wicket,struck down,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,2,0,5,ADS Fletcher,AF Milne,Abu Dhabi Knight Riders,RK Illingworth,20672246,ADS Fletcher,1bae756b,wicket,upheld,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,2,17,4,JO Holder,AF Milne,Sharjah Warriorz,Aasif Iqbal,42c41e1a,JO Holder,0f721006,wicket,struck down,,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41

@@ -1,0 +1,6 @@
+# Fox Sports premier-league scoreboard 2026-11-28: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-28
+# Original page SHA-256 797de02f7a9962e5bc31682bf99316419177ca3c596db6243152e72b650c5733 (189950 B), retrieved 2026-12-06T03:26:58+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891181	2026-11-28	Ipswich Town FC (IPS, 3-3-6) 2 - 2 Aston Villa FC (AVL, 3-6-3)	FINAL	https://www.foxsports.com/soccer/premier-league-ipswich-town-vs-aston-villa-nov-28-2026-game-boxscore-891181
+FOX:SOC:891182	2026-11-28	Leeds United FC (LEE, 5-5-2) 3 - 0 Coventry City FC (COV, 4-0-8)	FINAL	https://www.foxsports.com/soccer/premier-league-leeds-united-vs-coventry-city-nov-28-2026-game-boxscore-891182
+FOX:SOC:891183	2026-11-28	Manchester United FC (MUN, 1-5-6) 0 - 4 Brentford FC (BRE, 5-5-2)	FINAL	https://www.foxsports.com/soccer/premier-league-manchester-utd-vs-brentford-nov-28-2026-game-boxscore-891183

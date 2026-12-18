@@ -1,0 +1,131 @@
+match_id,innings,team,player,player_id,legal_balls,overs,runs_conceded,wickets,wides,noballs,dots,fours_conceded,sixes_conceded,maidens
+1552539,1,Wellington Firebirds,LR Dudding,678a8133,120,20.0,40,1,0,0,100,5,1,7
+1552539,1,Wellington Firebirds,A Paranjpe,e33fe427,117,19.3,68,3,0,7,82,8,0,1
+1552539,1,Wellington Firebirds,RD Tsourgas,a2c7b2b8,120,20.0,84,3,1,1,77,11,0,0
+1552539,1,Wellington Firebirds,MA Abbas,c3576908,54,9.0,23,2,0,0,39,1,0,1
+1552539,1,Wellington Firebirds,OT Jackson,213c1054,36,6.0,32,1,0,5,23,5,0,0
+1552539,1,Wellington Firebirds,JM Tashkoff,afe7d695,36,6.0,12,0,0,0,28,1,0,2
+1552539,2,Auckland Aces,SB Keene,6fb2d3a2,60,10.0,21,3,0,0,47,3,0,4
+1552539,2,Auckland Aces,J Sandhu,ffdbf64e,48,8.0,38,4,0,1,34,7,0,1
+1552539,2,Auckland Aces,RD Harrison,8f3f2d61,24,4.0,12,0,0,0,19,2,0,2
+1552539,2,Auckland Aces,Samrath Singh,3a99939d,36,6.0,14,2,0,2,28,1,0,0
+1552539,2,Auckland Aces,S Dixit,85ec63b5,2,0.2,0,0,0,0,2,0,0,0
+1552539,3,Auckland Aces,SB Keene,6fb2d3a2,66,11.0,24,1,0,0,52,3,0,2
+1552539,3,Auckland Aces,J Sandhu,ffdbf64e,60,10.0,46,1,0,0,40,8,0,1
+1552539,3,Auckland Aces,RD Harrison,8f3f2d61,78,13.0,41,4,0,0,54,5,0,2
+1552539,3,Auckland Aces,Samrath Singh,3a99939d,82,13.4,51,3,0,5,62,6,0,3
+1552539,3,Auckland Aces,SM Solia,fd9f43bb,24,4.0,13,0,0,0,19,2,0,1
+1552539,3,Auckland Aces,S Dixit,85ec63b5,36,6.0,21,1,0,0,26,3,0,1
+1552540,1,Canterbury,FW Sheat,56d471f2,72,12.0,14,3,0,0,66,2,0,7
+1552540,1,Canterbury,AW McKenzie,b53136ce,68,11.2,36,3,0,0,52,6,1,4
+1552540,1,Canterbury,T Muller,ebb1f8e8,60,10.0,47,1,0,0,45,8,1,2
+1552540,1,Canterbury,LLB Harper,2bdd2350,60,10.0,31,1,1,0,46,5,0,1
+1552540,1,Canterbury,CT Cameron,5945b15b,36,6.0,26,2,0,0,26,4,0,0
+1552540,2,Northern Districts,KDC Clarke,1e1a8922,113,18.5,54,3,0,1,86,9,0,5
+1552540,2,Northern Districts,SC Kuggeleijn,fef92afc,43,7.1,40,0,0,0,26,7,1,0
+1552540,2,Northern Districts,ZN Gibson,eec5fe00,57,9.3,42,2,1,2,39,5,0,1
+1552540,2,Northern Districts,BR Hampton,93f25f4f,90,15.0,65,2,0,1,63,12,0,1
+1552540,2,Northern Districts,TJG Pringle,8ce2080b,120,20.0,68,3,0,0,83,8,1,4
+1552540,3,Canterbury,FW Sheat,56d471f2,84,14.0,48,3,1,0,63,6,0,5
+1552540,3,Canterbury,AW McKenzie,b53136ce,90,15.0,61,1,1,1,64,9,1,4
+1552540,3,Canterbury,LLB Harper,2bdd2350,49,8.1,41,4,0,0,34,6,1,0
+1552540,3,Canterbury,T Muller,ebb1f8e8,60,10.0,29,2,2,0,48,4,0,2
+1552540,3,Canterbury,CT Cameron,5945b15b,36,6.0,23,0,0,0,25,3,0,0
+1552540,4,Northern Districts,KDC Clarke,1e1a8922,24,4.0,17,0,0,2,16,2,0,1
+1552540,4,Northern Districts,TJG Pringle,8ce2080b,49,8.1,39,1,0,0,33,5,1,0
+1552540,4,Northern Districts,ZN Gibson,eec5fe00,30,5.0,20,2,0,1,20,3,0,0
+1552541,1,Otago Volts,TC O'Connor,bf88c51e,162,27.0,90,1,4,0,116,8,0,4
+1552541,1,Otago Volts,M Clarke,7ea2141b,84,14.0,57,2,2,0,60,8,0,3
+1552541,1,Otago Volts,KD McKay,f09406e4,162,27.0,52,2,0,0,134,4,1,10
+1552541,1,Otago Volts,TJ Hart,484236c4,150,25.0,116,1,6,0,100,12,1,4
+1552541,1,Otago Volts,BNJ Lockrose,aa8914ad,222,37.0,118,0,0,0,156,14,1,10
+1552541,1,Otago Volts,TM Johnson,917f66da,102,17.0,72,1,0,0,57,7,0,0
+1552541,1,Otago Volts,JM Cumming,af4c6a6d,18,3.0,6,0,0,0,15,0,0,0
+1552541,2,Central Stags,BG Randell,dbeb6733,66,11.0,37,1,0,3,48,3,0,3
+1552541,2,Central Stags,RL Toole,2fef3b0c,78,13.0,20,3,0,0,68,3,0,4
+1552541,2,Central Stags,AY Patel,fbd4f01f,30,5.0,5,0,0,0,25,0,0,2
+1552541,2,Central Stags,JA Clarkson,bed90114,54,9.0,27,3,0,4,45,3,0,1
+1552541,2,Central Stags,JM Gibson,e3aa97a2,45,7.3,21,3,0,0,34,3,0,1
+1552541,2,Central Stags,AR Schaw,118e6f66,6,1.0,0,0,0,0,5,0,0,1
+1552541,3,Central Stags,BG Randell,dbeb6733,24,4.0,13,2,0,2,20,2,0,1
+1552541,3,Central Stags,RL Toole,2fef3b0c,60,10.0,17,5,0,1,50,1,0,2
+1552541,3,Central Stags,AY Patel,fbd4f01f,78,13.0,71,0,0,0,48,8,3,1
+1552541,3,Central Stags,AR Schaw,118e6f66,53,8.5,22,2,0,0,38,2,0,0
+1552541,3,Central Stags,JM Gibson,e3aa97a2,30,5.0,19,0,0,0,21,2,0,0
+1552541,3,Central Stags,JA Clarkson,bed90114,24,4.0,5,1,1,0,21,0,0,1
+1557466,1,Abu Dhabi Knight Riders,SP Narine,9d430b40,24,4.0,15,0,0,0,10,0,0,0
+1557466,1,Abu Dhabi Knight Riders,JO Holder,0f721006,18,3.0,31,2,1,0,6,1,3,0
+1557466,1,Abu Dhabi Knight Riders,Tahir Zaman,dbcefbf2,24,4.0,41,1,1,0,6,4,1,0
+1557466,1,Abu Dhabi Knight Riders,Arab Gul,aed2b202,12,2.0,18,0,0,0,0,1,0,0
+1557466,1,Abu Dhabi Knight Riders,AD Russell,bbd41817,24,4.0,34,1,1,0,3,3,0,0
+1557466,1,Abu Dhabi Knight Riders,Amshi de Silva,dbe38f35,18,3.0,41,1,6,0,5,4,2,0
+1557466,2,Sharjah Warriorz,AF Milne,350bb1b1,24,4.0,30,1,1,0,12,4,1,0
+1557466,2,Sharjah Warriorz,Farhan Khan,617040e4,12,2.0,26,0,5,1,4,2,1,0
+1557466,2,Sharjah Warriorz,C Overton,e9987a94,18,3.0,29,1,1,0,7,0,3,0
+1557466,2,Sharjah Warriorz,PI Walter,57590dbb,6,1.0,12,0,0,0,2,1,1,0
+1557466,2,Sharjah Warriorz,Waqar Salamkheil,3f1066d0,18,3.0,24,0,5,0,5,0,1,0
+1557466,2,Sharjah Warriorz,AU Rashid,249d60c9,24,4.0,16,2,0,0,12,1,0,0
+1557466,2,Sharjah Warriorz,Sikandar Raza,26d041c4,18,3.0,19,1,0,0,8,1,1,0
+1561108,1,Italy,G Stewart,a77472dc,60,10.0,42,1,3,0,33,4,0,0
+1561108,1,Italy,Ali Hasan,cae17490,54,9.0,53,3,4,0,28,4,1,1
+1561108,1,Italy,JT Smuts,42172c3c,42,7.0,35,1,0,0,27,1,3,1
+1561108,1,Italy,WL Madsen,86e0f3f0,26,4.2,16,1,0,0,15,0,1,0
+1561108,1,Italy,CJPF Kalugamage,31c04b7b,42,7.0,31,2,7,0,27,1,1,0
+1561108,1,Italy,HJ Manenti,0e56c514,58,9.4,32,1,1,0,29,0,0,0
+1561108,1,Italy,Rakibul Hasan,b75b7b09,18,3.0,18,1,0,0,9,1,1,0
+1561108,2,Canada,Kaleem Sana,14810ee7,48,8.0,53,0,2,0,16,6,0,0
+1561108,2,Canada,Zahid Shirzad,5696c45d,58,9.4,55,0,1,0,24,5,0,0
+1561108,2,Canada,Sukhjinder Singh,ada72696,60,10.0,31,0,0,0,39,1,1,0
+1561108,2,Canada,H Thaker,c01d7726,54,9.0,59,1,0,0,21,6,1,0
+1561108,2,Canada,Sheel Patel,ddc87e83,60,10.0,35,3,1,0,32,0,1,0
+1561109,1,Jersey,H Carlyon,42bf1b7d,36,6.0,19,0,0,0,27,3,0,1
+1561109,1,Jersey,J Sumerauer,0b581ed6,60,10.0,52,2,2,0,34,3,2,1
+1561109,1,Jersey,G Richardson,5ca0e315,30,5.0,28,0,0,0,16,1,2,1
+1561109,1,Jersey,B Ward,9e0bd203,60,10.0,72,3,5,0,35,4,6,0
+1561109,1,Jersey,CW Perchard,9f998ed8,48,8.0,46,3,0,1,20,3,1,0
+1561109,1,Jersey,ZM Tribe,96fe3e9f,18,3.0,22,0,0,0,9,4,0,0
+1561109,1,Jersey,JAD Lawrenson,c810b349,48,8.0,46,0,1,0,22,4,1,0
+1561109,2,Uganda,M Musinguzi,34712b35,60,10.0,64,3,2,0,31,7,2,0
+1561109,2,Uganda,J Miyaji,414d8a10,49,8.1,45,2,3,0,25,3,1,1
+1561109,2,Uganda,AR Ramjani,30d8136b,60,10.0,48,1,0,0,30,1,2,0
+1561109,2,Uganda,DM Nakrani,46a7ac78,60,10.0,41,2,0,0,27,2,0,0
+1561109,2,Uganda,K Waiswa,a3a275ec,6,1.0,11,0,0,0,2,2,0,0
+1561109,2,Uganda,J Baguma,8b46fc4f,60,10.0,42,2,2,0,33,4,0,1
+1564608,1,West Indies,CA Henry,75820733,18,3.0,15,2,0,0,8,1,0,0
+1564608,1,West Indies,K Ramharack,321c980e,12,2.0,19,0,0,0,2,3,0,0
+1564608,1,West Indies,AA Alleyne,4b0e3049,24,4.0,21,2,2,0,9,1,0,0
+1564608,1,West Indies,DJS Dottin,53bee17f,24,4.0,22,3,0,0,12,3,0,0
+1564608,1,West Indies,ASS Fletcher,42d9dd09,12,2.0,19,0,3,0,4,1,1,0
+1564608,1,West Indies,SR Taylor,92cf79a8,6,1.0,7,0,1,0,3,1,0,0
+1564608,1,West Indies,JKC Claxton,e22f8ec1,24,4.0,31,0,0,0,9,5,0,0
+1564608,2,Pakistan,Fatima Sana,ea9c54de,24,4.0,26,0,1,0,11,3,0,0
+1564608,2,Pakistan,Ayesha Zafar,e15f4fa4,6,1.0,12,0,0,0,3,3,0,0
+1564608,2,Pakistan,Tasmia Rubab,bf350134,18,3.0,22,0,2,0,5,2,0,0
+1564608,2,Pakistan,Umm-e-Hani,6ee11109,18,3.0,14,2,0,0,10,2,0,1
+1564608,2,Pakistan,Nashra Sandhu,c981d3c2,24,4.0,30,2,0,0,8,4,0,0
+1564608,2,Pakistan,Tuba Hassan,0d56e9a5,13,2.1,29,0,0,1,2,2,2,0
+1564828,1,Uzbekistan,A Khasanov,c266599c,6,1.0,14,0,0,3,2,2,0,0
+1564828,1,Uzbekistan,Nikhil,f4e3d407,12,2.0,17,0,2,0,7,2,1,0
+1564828,1,Uzbekistan,Asad Ullah,df9009f0,24,4.0,37,2,5,3,9,3,0,0
+1564828,1,Uzbekistan,A Musaev,19a51d59,12,2.0,31,0,2,1,1,5,0,0
+1564828,1,Uzbekistan,Luqman Hussan,d33fce1b,18,3.0,46,1,4,0,4,0,5,0
+1564828,1,Uzbekistan,Aziz Moiz Ul,5fd5e904,24,4.0,32,1,0,0,4,2,1,0
+1564828,1,Uzbekistan,Sayed Mansoor,c81b29f9,24,4.0,45,0,4,0,8,1,4,0
+1564828,2,Singapore,V Gupta,723d170f,24,4.0,18,0,0,0,11,1,0,1
+1564828,2,Singapore,K Venkatraman,a6881817,24,4.0,19,1,2,1,14,0,1,0
+1564828,2,Singapore,K Sathish,1cad1601,18,3.0,22,2,1,0,10,1,2,0
+1564828,2,Singapore,Manpreet Singh,e9d6a2ce,24,4.0,17,2,0,0,12,0,1,0
+1564828,2,Singapore,A Vuthandam,5535118a,12,2.0,10,0,1,0,8,0,1,0
+1564828,2,Singapore,VT Thiyanesh,e1d2c0bf,18,3.0,23,0,0,0,7,2,1,0
+1565449,1,Bahrain,Imran Khan,da3b91fd,24,4.0,6,2,0,0,16,0,0,1
+1565449,1,Bahrain,Amaish Rana,4b652e9c,18,3.0,21,0,2,0,11,2,1,0
+1565449,1,Bahrain,Imran Anwar,a9a18e3e,6,1.0,7,0,2,0,1,0,0,0
+1565449,1,Bahrain,Asif Javed,6e397f37,18,3.0,27,2,5,0,7,0,2,0
+1565449,1,Bahrain,Asif Shaikh,231daa19,18,3.0,13,2,0,0,8,1,0,0
+1565449,1,Bahrain,Abdul Majid,384cebed,12,2.0,10,0,0,0,3,0,0,0
+1565449,2,Thailand,W Ngowhuad,b8cd9955,16,2.4,25,1,1,0,6,3,1,0
+1565449,2,Thailand,T Buri,6706fd18,6,1.0,9,0,0,0,3,2,0,0
+1565449,2,Thailand,N Senamontree,44e00a4c,24,4.0,6,2,0,0,17,0,0,0
+1565449,2,Thailand,AV Lazarus,30c917bf,12,2.0,10,1,0,0,5,1,0,0
+1565449,2,Thailand,P Thongsa,62318525,12,2.0,14,0,0,0,6,1,1,0
+1565449,2,Thailand,A Kalasi,8930a2a6,12,2.0,13,0,0,0,4,0,1,0

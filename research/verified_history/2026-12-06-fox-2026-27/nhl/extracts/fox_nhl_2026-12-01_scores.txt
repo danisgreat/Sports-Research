@@ -1,0 +1,11 @@
+# Fox Sports NHL scoreboard 2026-12-01: score fields only (prices not read). Source https://www.foxsports.com/nhl/scores?date=2026-12-01
+# Original page SHA-256 2c6f35c97d6f74b1aa78279a4e6d4860ebcb5cf1d0612042fa05ffd83966a419 (232587 B), retrieved 2026-12-06T02:52:30+00:00
+FOX:NHL:44992	2026-12-01	FLA 6 @ NYI 3	FINAL	https://www.foxsports.com/nhl/florida-panthers-vs-new-york-islanders-dec-01-2026-game-boxscore-44992
+FOX:NHL:44990	2026-12-01	VAN 0 @ WSH 3	FINAL	https://www.foxsports.com/nhl/vancouver-canucks-vs-washington-capitals-dec-01-2026-game-boxscore-44990
+FOX:NHL:44991	2026-12-01	CGY 3 @ DET 1	FINAL	https://www.foxsports.com/nhl/calgary-flames-vs-detroit-red-wings-dec-01-2026-game-boxscore-44991
+FOX:NHL:44989	2026-12-01	SJS 2 @ NJD 5	FINAL	https://www.foxsports.com/nhl/san-jose-sharks-vs-new-jersey-devils-dec-01-2026-game-boxscore-44989
+FOX:NHL:44993	2026-12-01	COL 6 @ BOS 3	FINAL	https://www.foxsports.com/nhl/colorado-avalanche-vs-boston-bruins-dec-01-2026-game-boxscore-44993
+FOX:NHL:44994	2026-12-01	BUF 2 @ EDM 3	FINAL / SO	https://www.foxsports.com/nhl/buffalo-sabres-vs-edmonton-oilers-dec-01-2026-game-boxscore-44994
+FOX:NHL:44995	2026-12-01	DAL 4 @ SEA 2	FINAL	https://www.foxsports.com/nhl/dallas-stars-vs-seattle-kraken-dec-01-2026-game-boxscore-44995
+FOX:NHL:44997	2026-12-01	VGK 3 @ LAK 4	FINAL / SO	https://www.foxsports.com/nhl/vegas-golden-knights-vs-los-angeles-kings-dec-01-2026-game-boxscore-44997
+FOX:NHL:44996	2026-12-01	MIN 5 @ ANA 4	FINAL / OT	https://www.foxsports.com/nhl/minnesota-wild-vs-anaheim-ducks-dec-01-2026-game-boxscore-44996

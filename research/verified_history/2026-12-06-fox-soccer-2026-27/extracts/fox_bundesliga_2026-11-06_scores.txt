@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-11-06: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-06
+# Original page SHA-256 a2df93e0de18d154ccc0b2d00aaf976e9fd20d6321d5b6ccf79aa94b014602ff (178363 B), retrieved 2026-12-06T03:22:50+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912624	2026-11-06	Hamburger SV (HAM, 4-0-5) 3 - 1 Borussia Mönchengladbach (BM, 1-1-7)	FINAL	https://www.foxsports.com/soccer/bundesliga-hamburg-sv-vs-b-mgladbach-nov-06-2026-game-boxscore-912624

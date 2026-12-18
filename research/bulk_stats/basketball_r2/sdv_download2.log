@@ -1,0 +1,64 @@
+NBA (NBA Stats mirror) 2026 nba_stats/schedules/parquet/nba_schedule_2026.parquet 200 23578
+NBA (NBA Stats mirror) 2027 nba_stats/schedules/parquet/nba_schedule_2027.parquet 200 19331
+NBA (NBA Stats mirror) 2025 nba_stats/schedules/parquet/nba_schedule_2025.parquet 200 23493
+NBA (NBA Stats mirror) 2024 nba_stats/schedules/parquet/nba_schedule_2024.parquet 200 23574
+NBA (NBA Stats mirror) 2023 nba_stats/schedules/parquet/nba_schedule_2023.parquet 200 23854
+NBA (NBA Stats mirror) 2022 nba_stats/schedules/parquet/nba_schedule_2022.parquet 200 23443
+NBA (NBA Stats mirror) 2021 nba_stats/schedules/parquet/nba_schedule_2021.parquet 200 20932
+NBA (NBA Stats mirror) 2026 nba_stats/lineups/parquet/lineups_2026.parquet 200 14
+NBA (NBA Stats mirror) 2027 nba_stats/lineups/parquet/lineups_2027.parquet 200 866602
+NBA (NBA Stats mirror) 2025 nba_stats/lineups/parquet/lineups_2025.parquet 200 1385897
+NBA (NBA Stats mirror) 2024 nba_stats/lineups/parquet/lineups_2024.parquet 200 1368476
+NBA (NBA Stats mirror) 2023 nba_stats/lineups/parquet/lineups_2023.parquet 200 1369031
+NBA (NBA Stats mirror) 2022 nba_stats/lineups/parquet/lineups_2022.parquet 200 1424982
+NBA (NBA Stats mirror) 2021 nba_stats/lineups/parquet/lineups_2021.parquet 200 1446824
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/schedule/parquet/ncaa_mbb_schedule_2026.parquet 200 57484
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/schedule/parquet/ncaa_mbb_schedule_2027.parquet 200 25476
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/schedule/parquet/ncaa_mbb_schedule_2025.parquet 200 54210
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/schedule/parquet/ncaa_mbb_schedule_2024.parquet 200 50643
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/schedule/parquet/ncaa_mbb_schedule_2023.parquet 200 50727
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/schedule/parquet/ncaa_mbb_schedule_2022.parquet 200 49281
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/schedule/parquet/ncaa_mbb_schedule_2021.parquet 200 39346
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/team_box/parquet/ncaa_mbb_team_box_2026.parquet 200 1486148
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/team_box/parquet/ncaa_mbb_team_box_2027.parquet 200 541156
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/team_box/parquet/ncaa_mbb_team_box_2025.parquet 200 1477844
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/team_box/parquet/ncaa_mbb_team_box_2024.parquet 200 1471471
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/team_box/parquet/ncaa_mbb_team_box_2023.parquet 200 1461440
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/team_box/parquet/ncaa_mbb_team_box_2022.parquet 200 1369781
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/team_box/parquet/ncaa_mbb_team_box_2021.parquet 200 1001011
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/player_box/parquet/ncaa_mbb_player_box_2026.parquet 200 11166728
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/player_box/parquet/ncaa_mbb_player_box_2027.parquet 200 3967895
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/player_box/parquet/ncaa_mbb_player_box_2025.parquet 200 11133792
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/player_box/parquet/ncaa_mbb_player_box_2024.parquet 200 11046702
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/player_box/parquet/ncaa_mbb_player_box_2023.parquet 200 10909427
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/player_box/parquet/ncaa_mbb_player_box_2022.parquet 200 10376651
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/player_box/parquet/ncaa_mbb_player_box_2021.parquet 200 7512178
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/rosters/parquet/ncaa_mbb_rosters_2026.parquet 200 88331
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/rosters/parquet/ncaa_mbb_rosters_2027.parquet 200 80419
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/rosters/parquet/ncaa_mbb_rosters_2025.parquet 200 85470
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/rosters/parquet/ncaa_mbb_rosters_2024.parquet 200 85211
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/rosters/parquet/ncaa_mbb_rosters_2023.parquet 200 84388
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/rosters/parquet/ncaa_mbb_rosters_2022.parquet 200 81767
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/rosters/parquet/ncaa_mbb_rosters_2021.parquet 200 60057
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/pbp/parquet/ncaa_mbb_pbp_2026.parquet 200 63561630
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/pbp/parquet/ncaa_mbb_pbp_2027.parquet 200 26404986
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/pbp/parquet/ncaa_mbb_pbp_2025.parquet 200 62691874
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/pbp/parquet/ncaa_mbb_pbp_2024.parquet 200 70552684
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/pbp/parquet/ncaa_mbb_pbp_2023.parquet 200 70354299
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/pbp/parquet/ncaa_mbb_pbp_2022.parquet 200 67267785
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/pbp/parquet/ncaa_mbb_pbp_2021.parquet 200 43309998
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/shots/parquet/ncaa_mbb_shots_2026.parquet 200 8928577
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/shots/parquet/ncaa_mbb_shots_2027.parquet 200 3498385
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/shots/parquet/ncaa_mbb_shots_2025.parquet 200 8806252
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/shots/parquet/ncaa_mbb_shots_2024.parquet 200 9153055
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/shots/parquet/ncaa_mbb_shots_2023.parquet 200 8991742
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/shots/parquet/ncaa_mbb_shots_2022.parquet 200 8535306
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/shots/parquet/ncaa_mbb_shots_2021.parquet 200 5732867
+NCAA D-I men (stats.ncaa.org mirror) 2026 mbb/lineups/parquet/ncaa_mbb_lineups_2026.parquet 200 15745623
+NCAA D-I men (stats.ncaa.org mirror) 2027 mbb/lineups/parquet/ncaa_mbb_lineups_2027.parquet 200 5985415
+NCAA D-I men (stats.ncaa.org mirror) 2025 mbb/lineups/parquet/ncaa_mbb_lineups_2025.parquet 200 15445075
+NCAA D-I men (stats.ncaa.org mirror) 2024 mbb/lineups/parquet/ncaa_mbb_lineups_2024.parquet 200 15380203
+NCAA D-I men (stats.ncaa.org mirror) 2023 mbb/lineups/parquet/ncaa_mbb_lineups_2023.parquet 200 15210618
+NCAA D-I men (stats.ncaa.org mirror) 2022 mbb/lineups/parquet/ncaa_mbb_lineups_2022.parquet 200 14565662
+NCAA D-I men (stats.ncaa.org mirror) 2021 mbb/lineups/parquet/ncaa_mbb_lineups_2021.parquet 200 10407369
+DONE

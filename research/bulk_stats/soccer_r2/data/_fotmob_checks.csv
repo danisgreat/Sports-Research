@@ -1,0 +1,56 @@
+check,scope,value,detail
+list_pages,all,41,readable list pages; unreadable 0
+match_ids_in_more_than_one_list_page,all,0,
+match_files_on_disk_at_start,all,11322,www.fotmob.com_match_*.clean.gz
+match_files_unreadable_or_truncated_skipped,all,0,
+match_files_without_pageprops_skipped,all,0,
+matches_dropped_after_cutoff_2026-12-09,all,0,kickoff date later than the cutoff
+matches_parsed_rows_in_fotmob_matches,all,11322,
+files_without_receipt_row,all,0,"url reconstructed, retrieved_at empty"
+file_id_differs_from_general_matchId,all,0,
+match_ids_unique,all,yes,11322 distinct match ids over 11322 readable pages; duplicates []
+matches_fetched_but_not_in_any_list_page,all,0,
+score_vs_goal_events_checked,all,11320,
+score_vs_goal_events_mismatch,all,3,
+score_vs_goal_events_not_checkable_no_events,all,2,
+player_goals_vs_team_goals_checked,all,11321,
+player_goals_equal_team_score,all,10384,
+player_goals_plus_opposition_own_goals_equal_team_score,all,11319,
+lineup_team_sides_checked,all,22644,
+lineup_team_sides_not_11_starters,all,0,
+player_stat_value_conflicts_between_groups,all,0,same stat key in two groups with different value/total (first kept)
+event_types_tabled,all,185673,"Substitution=102125, Card=48886, Goal=32423, VAR=1386, MissedPenalty=853"
+event_types_not_tabled,all,2005,Comment=2005
+extra1212_added_time_markers,all,12598,
+extra1212_attacking_zone_rows,all,20150,
+extra1212_attacking_zone_rows_left_center_right_sum_98_to_102,all,20150,
+extra1212_lineup_rankings_checked,all,61162,
+extra1212_momentum_content_has_more_points_than_matchFacts,all,11253,
+extra1212_momentum_matchFacts_points_checked,all,1035663,
+extra1212_momentum_matches,all,11253,
+extra1212_momentum_points,all,1058458,
+extra1212_referee_permatch_fouls_value_x_matches_vs_total_checked,all,1833,
+extra1212_referee_permatch_fouls_value_x_matches_vs_total_mismatch,all,1025,
+extra1212_referee_permatch_yellowCards_value_x_matches_vs_total_checked,all,1842,
+extra1212_shootout_marker_vs_header_penalties_checked,all,48,
+extra1212_team_form_linked_match_found,all,88980,
+extra1212_team_form_linked_match_not_in_our_tables,all,24209,
+extra1212_team_form_linked_match_score_or_teams_differ,all,16,
+extra1212_team_form_rows,all,113189,
+extra1212_top_player_not_in_lineup_ratings,all,15,
+extra1212_top_player_rating_vs_lineup_rating_checked,all,113195,
+extra1212_top_scorer_player_in_match_lineup,all,16460,
+extra1212_top_scorer_rows,all,18716,
+extra1212_event_markers_tabled,all,35316,"marker:Half=22670, marker:PenaltyShootout=48, marker:AddedTime=12598"
+banned_key_names_found_in_pages,all,3,"marketValue (10113 pages); totalStarterMarketValue (9903 pages); Price (14 pages) -- not read, not tabled"
+banned_stat_keys_or_titles_hit_in_tabled_sections,all,0, -- skipped
+banned_column_names_in_output_tables,all,0,headers asserted clean (extract_common.banned + market value/poll/insight/predict/fantasy/betting/odds/bookmaker)
+listed_matches_all_list_pages,all,13612,
+listed_finished_on_or_before_cutoff,all,11400,the downloader's target set
+match_files_found,all,11322,
+parsed_into_matches_table,all,11322,
+listed_target_not_yet_fetched,all,78,download still running
+parsed_without_team_stats,all,1,
+parsed_without_player_stats,all,1,
+parsed_without_lineups,all,0,
+parsed_without_any_stats,all,1,no team stats and no player stats

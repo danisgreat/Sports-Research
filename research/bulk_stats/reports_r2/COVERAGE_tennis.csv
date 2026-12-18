@@ -1,0 +1,11 @@
+competition,games_in_scope,attempted,with_1plus_link,with_2_links,no_report_found,searches_used,pilot_rows_reused,attempted_by_round,note
+ATP Grand Slam,508,508,435,361,73,508,0,"F 4, SF 8, QF 16, R16 32, 3R 64, 2R 128, 1R 256",30% stop rule not triggered (hit rate 100% on attempted games); work stopped only because the per-turn WebSearch budget ran out
+WTA Grand Slam,508,107,99,95,8,107,0,"F 4, SF 8, QF 16, R16 32, 3R 47",30% stop rule not triggered (hit rate 100% on attempted games); work stopped only because the per-turn WebSearch budget ran out
+ATP Tour Finals,15,15,15,14,0,12,3,"F 1, SF 2, - 12",30% stop rule not triggered (hit rate 100% on attempted games); work stopped only because the per-turn WebSearch budget ran out
+WTA Tour Finals,15,15,14,14,1,15,0,"F 1, SF 2, - 12",30% stop rule not triggered (hit rate 100% on attempted games); work stopped only because the per-turn WebSearch budget ran out
+ATP Masters 1000,775,0,0,0,0,0,0,,not attempted: search budget exhausted
+WTA WTA 1000,877,0,0,0,0,0,0,,not attempted: search budget exhausted
+ATP 500,496,0,0,0,0,0,0,,not attempted: search budget exhausted
+WTA WTA 500,454,0,0,0,0,0,0,,not attempted: search budget exhausted
+ATP 250,807,0,0,0,0,0,0,,not attempted: search budget exhausted
+WTA WTA 250,866,0,0,0,0,0,0,,not attempted: search budget exhausted

@@ -1,0 +1,2 @@
+source,match_key,competition,season_label,date,calendar_year,home_team,away_team,home_score,away_score,player_goals_home,player_goals_away,own_goals_by_home_players,own_goals_by_away_players,home_from_players,away_from_players,score_known,events_available,equal_with_og,equal_goals_only
+futbol24,3312719,Copa Libertadores,2026,2026-05-08,2026,Independiente Medellín,Flamengo/RJ,0,3,0.0,0.0,0.0,0.0,0.0,0.0,True,True,False,False

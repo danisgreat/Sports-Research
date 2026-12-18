@@ -1,0 +1,13 @@
+source,output_rows,distinct_players,matches_checked,matches_equal_with_og,matches_equal_goals_only,comp_years,comp_years_goal_total_equal,comp_years_all_matches_equal,matches_events_available,matches_equal_with_og_events_available,player_match_rows,bench_rows_never_on_dropped,matches_without_lineup_table,other_card_rows,card_rows_without_player_name,unused_bench_rows_dropped,card_events_total,card_events_matched_to_player_stats_row,starter_rows_without_minutes,unused_substitute_rows_dropped,bench_rows_dropped_no_event_text_in_match,duplicate_player_rows_merged,lineup_rows_team_blank_filled_from_game,matches_with_lineup_rows_but_no_event_text,matches_without_any_lineup_rows,event_credits,event_attach_exact,event_attach_same_words,event_attach_unique_surname,event_attach_unique_subset,event_unattached,duplicate_lineup_names_in_match,scorer_rows_in_window,results_duplicate_keys,squad_rows_without_appearance_dropped,event_players_not_in_lineup_table,non_playing_rows_dropped,unused_squad_rows_dropped,match_rate_with_og,comp_year_rate_total_equal
+11v11,10330,3131,2770,2517,2266,39,16,15,2770,2517,65397,29734.0,4371.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,0.9087,0.4103
+brasileirao,2362,1292,1520,1520,1438,4,4,4,1520,1520,10522,,,,3.0,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0
+fotmob,37273,12348,11321,11319,10384,62,61,60,11321,11319,351477,,,,,127948.0,48886.0,47787.0,12.0,,,,,,,,,,,,,,,,,,,,0.9998,0.9839
+fox_soccer,10588,5877,2476,1867,1711,25,11,10,1835,1832,71261,,,,,,,,,0.0,0.0,4.0,51.0,641.0,65.0,,,,,,,,,,,,,,0.754,0.44
+futbol24,22338,10876,3048,3047,2813,46,45,45,3048,3047,94128,31450.0,,,,,,,,,,,,,,24070.0,22131.0,13.0,1355.0,134.0,437.0,21.0,,,,,,,0.9997,0.9783
+martj42,5268,3007,6361,3148,2908,151,29,29,3148,3148,7204,,,,,,,,,,,,,,,,,,,,,,7846.0,1.0,,,,,0.4949,0.1921
+openfootball,2084,1440,1751,1749,1668,10,9,9,1751,1749,4418,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.9989,0.9
+pl_sdp,5441,1363,2040,2027,1822,11,9,9,2040,2027,60607,,,,,,,,,,,,,,,,,,,,,,,,20922.0,0.0,,,0.9936,0.8182
+skillcorner,369,271,20,20,18,2,2,2,20,20,623,,,,,,,,,,,,,,,,,,,,,,,,,,96.0,,1.0,1.0
+statsbomb,2120,1603,204,204,181,5,5,5,204,204,6356,,,,,,,,,,,,,,,,,,,,,,,,,,,3678.0,1.0,1.0
+statsbomb_r1,1538,906,92,92,83,6,6,6,92,92,2794,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0
+wikipedia,1874,1041,890,863,863,22,20,20,890,863,2665,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.9697,0.9091

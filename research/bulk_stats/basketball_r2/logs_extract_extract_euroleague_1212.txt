@@ -1,0 +1,11 @@
+  euroleague_games: 3467 rows -> euroleague_games.csv (1.81 MB)
+euroleague_games 3467
+  euroleague_box_info: 1917 rows -> euroleague_box_info.csv (0.67 MB)
+  euroleague_player_box: 45140 rows -> euroleague_player_box.csv.gz (1.64 MB)
+  euroleague_team_box: 7668 rows -> euroleague_team_box.csv (2.26 MB)
+boxscores tabled 1917 {'sides': 3834, 'pts_sum_eq_total': 3834, 'total_eq_game_score': 3834, 'game_found': 1917}
+discrepancies (kept as recorded): 0 []
+  euroleague_plays: 0 rows -> euroleague_plays.csv.gz (0.00 MB)
+  euroleague_shots: 0 rows -> euroleague_shots.csv.gz (0.00 MB)
+plays rows 0 {'games': 0, 'last_score_eq_final': 0} shots rows 0
+pbp last-score discrepancies (kept): 0 []

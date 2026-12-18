@@ -1,0 +1,26 @@
+source,competition,season_label,calendar_year,matches_checked,matches_equal_with_og,matches_equal_goals_only,player_goals_sum,own_goals_sum,team_score_sum,matches_events_available,matches_equal_with_og_events_available,match_rate_with_og,match_rate_goals_only,player_plus_og_sum,goal_difference_vs_team_scores,comp_year_total_equal
+fox_soccer,Bundesliga,2025-26,2025,35,4,4,0.0,0.0,99.0,1,1,0.1143,0.1143,0.0,-99.0,False
+fox_soccer,Bundesliga,2025-26,2026,168,51,49,163.0,2.0,559.0,49,48,0.3036,0.2917,165.0,-394.0,False
+fox_soccer,Bundesliga,2026-27,2026,107,107,97,358.0,10.0,368.0,107,107,1.0,0.9065,368.0,0.0,True
+fox_soccer,La Liga,2025-26,2025,13,1,1,0.0,0.0,35.0,0,0,0.0769,0.0769,0.0,-35.0,False
+fox_soccer,La Liga,2025-26,2026,207,75,72,185.0,3.0,583.0,71,71,0.3623,0.3478,188.0,-395.0,False
+fox_soccer,La Liga,2026-27,2026,152,151,139,446.0,13.0,459.0,151,151,0.9934,0.9145,459.0,0.0,True
+fox_soccer,MLS,2026,2026,535,533,488,1678.0,48.0,1727.0,534,533,0.9963,0.9121,1726.0,-1.0,False
+fox_soccer,OTHER:chilean-primera-division,2025-26,2025,1,1,1,2.0,0.0,2.0,1,1,1.0,1.0,2.0,0.0,True
+fox_soccer,OTHER:efl-cup,2025-26,2025,2,2,2,4.0,0.0,4.0,2,2,1.0,1.0,4.0,0.0,True
+fox_soccer,OTHER:eredivisie,2026-27,2026,134,133,117,486.0,16.0,503.0,133,133,0.9925,0.8731,502.0,-1.0,False
+fox_soccer,OTHER:europa-league,2025-26,2025,16,16,14,37.0,2.0,39.0,16,16,1.0,0.875,39.0,0.0,True
+fox_soccer,OTHER:europa-league,2025-26,2026,81,81,74,215.0,7.0,222.0,81,81,1.0,0.9136,222.0,0.0,True
+fox_soccer,OTHER:europa-league,2026-27,2026,90,90,83,263.0,7.0,270.0,90,90,1.0,0.9222,270.0,0.0,True
+fox_soccer,OTHER:laliga-2,2025-26,2025,15,15,13,45.0,2.0,47.0,15,15,1.0,0.8667,47.0,0.0,True
+fox_soccer,OTHER:ligue1,2025-26,2025,1,0,0,0.0,0.0,2.0,0,0,0.0,0.0,0.0,-2.0,False
+fox_soccer,OTHER:paraguayan-primera-division,2025-26,2025,28,28,26,60.0,3.0,63.0,28,28,1.0,0.9286,63.0,0.0,True
+fox_soccer,Premier League,2025-26,2025,13,0,0,0.0,0.0,35.0,0,0,0.0,0.0,0.0,-35.0,False
+fox_soccer,Premier League,2025-26,2026,187,73,68,162.0,5.0,503.0,59,59,0.3904,0.3636,167.0,-336.0,False
+fox_soccer,Premier League,2026-27,2026,140,139,124,369.0,15.0,385.0,140,139,0.9929,0.8857,384.0,-1.0,False
+fox_soccer,Serie A,2025-26,2025,12,2,2,5.0,0.0,28.0,2,2,0.1667,0.1667,5.0,-23.0,False
+fox_soccer,Serie A,2025-26,2026,206,70,66,139.0,4.0,513.0,61,61,0.3398,0.3204,143.0,-370.0,False
+fox_soccer,Serie A,2026-27,2026,140,140,128,420.0,13.0,433.0,140,140,1.0,0.9143,433.0,0.0,True
+fox_soccer,UEFA Champions League,2025-26,2025,4,0,0,0.0,0.0,10.0,0,0,0.0,0.0,0.0,-10.0,False
+fox_soccer,UEFA Champions League,2025-26,2026,81,47,46,169.0,1.0,290.0,46,46,0.5802,0.5679,170.0,-120.0,False
+fox_soccer,UEFA Champions League,2026-27,2026,108,108,97,387.0,12.0,399.0,108,108,1.0,0.8981,399.0,0.0,True

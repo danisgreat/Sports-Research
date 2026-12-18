@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-10-31: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-10-31
+# Original page SHA-256 3aad7ff508c4ba71e7088605950b87f8ee59f43fabc362548887f57c5aa48d02 (194826 B), retrieved 2026-12-06T03:21:48+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909052	2026-10-31	Real Betis Balompié (BET, 7-2-2) 2 - 1 Málaga CF (MAG, 0-5-6)	FINAL	https://www.foxsports.com/soccer/la-liga-betis-vs-malaga-oct-31-2026-game-boxscore-909052
+FOX:SOC:909055	2026-10-31	FC Barcelona (BAR, 10-0-1) 6 - 1 Deportivo Alavés (ALA, 3-3-5)	FINAL	https://www.foxsports.com/soccer/la-liga-barcelona-vs-alaves-oct-31-2026-game-boxscore-909055
+FOX:SOC:909057	2026-10-31	Levante UD (LEV, 2-4-5) 0 - 2 Club Atlético de Madrid (ATM, 9-1-1)	FINAL	https://www.foxsports.com/soccer/la-liga-levante-vs-atletico-madrid-oct-31-2026-game-boxscore-909057
+FOX:SOC:909059	2026-10-31	Rayo Vallecano de Madrid (RAY, 3-3-4) 3 - 0 RC Celta de Vigo (CEL, 2-6-3)	FINAL	https://www.foxsports.com/soccer/la-liga-rayo-vallecano-vs-celta-vigo-oct-31-2026-game-boxscore-909059

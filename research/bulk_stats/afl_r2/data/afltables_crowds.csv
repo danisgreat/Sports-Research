@@ -1,0 +1,109 @@
+season,team,home_attendance,home_games,home_average,away_attendance,away_games,away_average,ha_total_attendance,ha_games,ha_average,finals_attendance,finals_games,finals_average,source_url,source_file,retrieved_at
+2021,Adelaide,247857,10,24786,181667,9,20185,429524,19,22607,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Brisbane Lions,226631,11,20603,161825,11,14711,388456,22,17657,44431,2,22216,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Carlton,236385,8,29548,247490,9,27499,483875,17,28463,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Collingwood,259551,8,32444,251141,8,31393,510692,16,31918,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Essendon,272642,9,30294,245610,9,27290,518252,18,28792,9760,1,9760,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Fremantle,300076,10,30008,172527,10,17253,472603,20,23630,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Geelong,156881,7,22412,304285,10,30429,461166,17,27127,122402,3,40801,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Gold Coast,75934,9,8437,187689,9,20854,263623,18,14646,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Greater Western Sydney,64471,9,7163,183827,9,20425,248298,18,13794,52726,2,26363,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Hawthorn,166192,10,16619,213864,8,26733,380056,18,21114,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Melbourne,222847,8,27856,191091,8,23886,413938,16,25871,133501,3,44500,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,North Melbourne,111738,10,11174,132019,7,18860,243757,17,14339,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Port Adelaide,302660,10,30266,171559,8,21445,474219,18,26346,46112,2,23056,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Richmond,271491,9,30166,335190,9,37243,606681,18,33705,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,St Kilda,136865,7,19552,209985,10,20999,346850,17,20403,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Sydney,233298,10,23330,197741,8,24718,431039,18,23947,8635,1,8635,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,West Coast,376642,9,41849,196454,10,19645,573096,19,30163,,,,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2021,Western Bulldogs,147114,7,21016,225311,9,25035,372425,16,23277,127925,4,31981,https://afltables.com/afl/crowds/2021.html,raw/afltables.com_afl_crowds_2021.html.gz,2026-12-09T08:35:28+00:00
+2022,Adelaide,345719,11,31429,276291,11,25117,622010,22,28273,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Brisbane Lions,284000,11,25818,299948,11,27268,583948,22,26543,174852,3,58284,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Carlton,547628,11,49784,462915,11,42083,1010543,22,45934,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Collingwood,534306,11,48573,550279,11,50025,1084585,22,49299,227745,3,75915,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Essendon,437289,11,39754,439724,11,39975,877013,22,39864,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Fremantle,445056,11,40460,259235,11,23567,704291,22,32013,149594,2,74797,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Geelong,295622,11,26875,371192,11,33745,666814,22,30310,269226,3,89742,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Gold Coast,124276,11,11298,193456,11,17587,317732,22,14442,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Greater Western Sydney,101405,11,9219,283486,11,25771,384891,22,17495,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Hawthorn,291527,11,26502,347711,11,31610,639238,22,29056,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Melbourne,431394,11,39218,375830,11,34166,807224,22,36692,140539,2,70270,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,North Melbourne,158045,11,14368,308058,11,28005,466103,22,21187,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Port Adelaide,326627,11,29693,258882,11,23535,585509,22,26614,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Richmond,511331,11,46485,434112,11,39465,945443,22,42975,35013,1,35013,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,St Kilda,279241,11,25386,315513,11,28683,594754,22,27034,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Sydney,323664,11,29424,347055,11,31550,670719,22,30487,224009,3,74670,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,West Coast,404096,11,36736,261122,11,23738,665218,22,30237,,,,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2022,Western Bulldogs,271205,11,24655,327622,11,29784,598827,22,27219,58982,1,58982,https://afltables.com/afl/crowds/2022.html,raw/afltables.com_afl_crowds_2022.html.gz,2026-12-09T08:26:41+00:00
+2023,Adelaide,472514,12,39376,325343,11,29577,797857,23,34689,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Brisbane Lions,329461,12,27455,340203,11,30928,669664,23,29116,172056,3,57352,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Carlton,565630,11,51421,592854,12,49405,1158484,23,50369,224450,3,74817,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Collingwood,764672,12,63723,620155,11,56378,1384827,23,60210,290325,3,96775,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Essendon,547419,12,45618,537937,11,48903,1085356,23,47189,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Fremantle,494393,12,41199,336707,11,30610,831100,23,36135,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Geelong,375247,12,31271,502188,11,45653,877435,23,38149,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Gold Coast,151060,11,13733,291209,12,24267,442269,23,19229,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Greater Western Sydney,121927,12,10161,295202,11,26837,417129,23,18136,211650,3,70550,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Hawthorn,366310,11,33301,416225,12,34685,782535,23,34023,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Melbourne,491277,11,44662,416184,12,34682,907461,23,39455,189048,2,94524,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,North Melbourne,228412,11,20765,350262,12,29189,578674,23,25160,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Port Adelaide,455807,12,37984,360977,11,32816,816784,23,35512,81540,2,40770,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Richmond,607754,12,50646,523390,11,47581,1131144,23,49180,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,St Kilda,363491,11,33045,382279,12,31857,745770,23,32425,68465,1,68465,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Sydney,361063,11,32824,435720,12,36310,796783,23,34643,92026,1,92026,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,West Coast,464758,11,42251,361871,12,30156,826629,23,35940,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2023,Western Bulldogs,313489,11,28499,385978,12,32165,699467,23,30412,,,,https://afltables.com/afl/crowds/2023.html,raw/afltables.com_afl_crowds_2023.html.gz,2026-12-09T08:17:32+00:00
+2024,Adelaide,497055,12,41421,398254,11,36205,895309,23,38926,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Brisbane Lions,348536,12,29045,377669,11,34334,726205,23,31574,247096,4,61774,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Carlton,641417,11,58311,635703,12,52975,1277120,23,55527,35660,1,35660,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Collingwood,778865,12,64905,588137,11,53467,1367002,23,59435,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Essendon,555263,11,50478,592827,12,49402,1148090,23,49917,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Fremantle,558963,12,46580,278947,11,25359,837910,23,36431,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Geelong,427475,11,38861,538041,12,44837,965516,23,41979,143408,2,71704,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Gold Coast,180760,12,15063,302335,11,27485,483095,23,21004,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Greater Western Sydney,135021,11,12275,318909,12,26576,453930,23,19736,61546,2,30773,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Hawthorn,396402,11,36037,542113,12,45176,938515,23,40805,148840,2,74420,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Melbourne,384215,11,34929,547334,12,45611,931549,23,40502,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,North Melbourne,241494,11,21954,316736,12,26395,558230,23,24271,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Port Adelaide,454446,12,37871,328022,11,29820,782468,23,34020,145407,3,48469,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Richmond,532830,12,44403,472056,11,42914,1004886,23,43691,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,St Kilda,321831,11,29257,373196,12,31100,695027,23,30219,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Sydney,420226,11,38202,441705,12,36809,861931,23,37475,187255,3,62418,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,West Coast,517794,12,43150,333698,11,30336,851492,23,37021,,,,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2024,Western Bulldogs,360658,12,30055,367569,11,33415,728227,23,31662,97828,1,97828,https://afltables.com/afl/crowds/2024.html,raw/afltables.com_afl_crowds_2024.html.gz,2026-12-09T08:08:21+00:00
+2025,Adelaide,546390,12,45533,401887,11,36535,948277,23,41229,104192,2,52096,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Brisbane Lions,336583,11,30598,450588,12,37549,787171,23,34225,319037,4,79759,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Carlton,582257,12,48521,565222,11,51384,1147479,23,49890,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Collingwood,805250,12,67104,579007,11,52637,1384257,23,60185,148210,2,74105,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Essendon,440377,11,40034,569442,12,47454,1009819,23,43905,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Fremantle,503341,11,45758,354327,12,29527,857668,23,37290,57507,1,57507,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Geelong,389830,11,35439,527085,12,43924,916915,23,39866,285953,3,95318,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Gold Coast,172469,11,15679,324820,12,27068,497289,23,21621,94135,2,47068,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Greater Western Sydney,132285,11,12026,319846,12,26654,452131,23,19658,20634,1,20634,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Hawthorn,456266,11,41479,589793,12,49149,1046059,23,45481,172206,3,57402,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Melbourne,449984,12,37499,396064,11,36006,846048,23,36785,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,North Melbourne,287534,12,23961,386427,11,35130,673961,23,29303,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Port Adelaide,438784,12,36565,321208,11,29201,759992,23,33043,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Richmond,498403,12,41534,437875,11,39807,936278,23,40708,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,St Kilda,357314,12,29776,359967,11,32724,717281,23,31186,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Sydney,377046,11,34277,414445,12,34537,791491,23,34413,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,West Coast,468334,11,42576,349109,12,29092,817443,23,35541,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2025,Western Bulldogs,413643,12,34470,308978,11,28089,722621,23,31418,,,,https://afltables.com/afl/crowds/2025.html,raw/afltables.com_afl_crowds_2025.html.gz,2026-12-09T07:59:10+00:00
+2026,Adelaide,561253,12,46771,368508,11,33501,929761,23,40424,87396,2,43698,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Brisbane Lions,346017,11,31456,369703,12,30809,715720,23,31118,271145,4,67786,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Carlton,583622,11,53057,578121,12,48177,1161743,23,50511,188413,2,94207,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Collingwood,768143,12,64012,649664,11,59060,1417807,23,61644,81036,1,81036,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Essendon,499014,12,41585,404613,11,36783,903627,23,39288,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Fremantle,568847,11,51713,396315,12,33026,965162,23,41964,264323,4,66081,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Geelong,386615,12,32218,491703,11,44700,878318,23,38188,156405,2,78203,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Gold Coast,179949,11,16359,287150,12,23929,467099,23,20309,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Greater Western Sydney,138367,12,11531,321280,11,29207,459647,23,19985,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Hawthorn,467039,12,38920,535432,11,48676,1002471,23,43586,157281,2,78641,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Melbourne,410893,11,37354,500388,12,41699,911281,23,39621,91733,1,91733,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,North Melbourne,339721,12,28310,361442,11,32858,701163,23,30485,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Port Adelaide,435210,12,36268,370227,11,33657,805437,23,35019,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Richmond,458884,11,41717,464363,12,38697,923247,23,40141,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,St Kilda,368549,11,33504,414306,12,34526,782855,23,34037,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Sydney,431882,12,35990,386652,11,35150,818534,23,35588,82390,2,41195,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,West Coast,493276,11,44843,400122,12,33344,893398,23,38843,,,,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00
+2026,Western Bulldogs,335818,11,30529,473110,12,39426,808928,23,35171,132406,2,66203,https://afltables.com/afl/crowds/2026.html,raw/afltables.com_afl_crowds_2026.html.gz,2026-12-09T07:49:55+00:00

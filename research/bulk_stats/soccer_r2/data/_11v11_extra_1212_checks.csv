@@ -1,0 +1,13 @@
+check,value,detail
+pages_read,7141,dropped after cutoff 178; skipped without title/header 0
+m11x_matches_rows,1219,CONMEBOL-CA 2021: 28; CONMEBOL-CA 2024: 32; UEFA-EL 2021-22: 139; UEFA-EL 2022-23: 141; UEFA-EL 2023-24: 141; UEFA-EL 2024-25: 189; UEFA-EL 2025-26: 189; UEFA-EL 2026-27: 90; UEFA-EURO 2020: 51; UEFA-EURO 2024: 51; WORLD-WC 2022: 64; WORLD-WC 2026: 104
+m11x_score_cell_equals_header_score,1215 of 1219,"Score cell (winner first, 'a-b to X') vs the header scores; mismatches left as recorded"
+m11x_matches_with_11_starters_each_side,333 of 470,pages that have a lineup section
+m11x_goal_rows_per_side_equal_header_score,339 of 406,pages that have a goals section and no shoot-out: goals listed per side vs the header score (own goals may be listed under the scorer's side); as recorded
+m11x_lineup_rows,19535,
+m11x_sub_rows,3673,
+m11x_goal_rows,1142,
+m11x_card_rows,1411,
+m11_own_goal_rows_old_competitions,142,PL / CH / CL rows missing from m11_goals (tr class=own-goal)
+m11_captain_rows,1033,all competitions
+m11_fifa_world_ranking_rows,63,numbers parsed from the sentence: 60

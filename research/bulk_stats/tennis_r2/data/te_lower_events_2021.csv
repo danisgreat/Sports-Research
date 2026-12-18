@@ -1,0 +1,591 @@
+competition_class,tour,year,name,start_date,path,prize,draw,source_url,http_status,matches,first_date,last_date
+Other (not in round one),ATP,2021,Abu Dhabi - exh.,16.12.2021,/abu-dhabi-exh/2021/atp-men/,"100,000 $",6,https://www.tennisexplorer.com/abu-dhabi-exh/2021/atp-men/,200,7,2021-12-16,2021-12-18
+Other (not in round one),ATP,2021,Netherlands - Championship,14.12.2021,/netherlands-championship/2021/atp-men/,"50,000 $",16,https://www.tennisexplorer.com/netherlands-championship/2021/atp-men/,200,15,2021-12-14,2021-12-19
+ATP Challenger,ATP,2021,Rio de Janeiro chall.,13.12.2021,/rio-de-janeiro-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/rio-de-janeiro-challenger/2021/atp-men/,200,31,2021-12-13,2021-12-19
+ATP Challenger,ATP,2021,Maia 2 challenger,13.12.2021,/maia-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/maia-2-challenger/2021/atp-men/,200,31,2021-12-13,2021-12-19
+Other (not in round one),ATP,2021,Czech league,12.12.2021,/czech-league/2021/atp-men/,"100,000 $",34,https://www.tennisexplorer.com/czech-league/2021/atp-men/,200,36,2021-12-12,2021-12-17
+Other (not in round one),ATP,2021,German Championships,07.12.2021,/german-championships/2021/atp-men/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2021/atp-men/,200,31,2021-12-07,2021-12-12
+ATP Challenger,ATP,2021,Antalya 4 chall.,07.12.2021,/antalya-4-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/antalya-4-challenger/2021/atp-men/,200,31,2021-12-07,2021-12-12
+ATP Challenger,ATP,2021,Florianopolis chall.,06.12.2021,/florianopolis-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/florianopolis-challenger/2021/atp-men/,200,31,2021-12-06,2021-12-12
+ATP Challenger,ATP,2021,Forli 3 challenger,06.12.2021,/forli-3-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/forli-3-challenger/2021/atp-men/,200,31,2021-12-06,2021-12-12
+ATP Challenger,ATP,2021,Maia challenger,06.12.2021,/maia-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/maia-challenger/2021/atp-men/,200,31,2021-12-06,2021-12-12
+ATP Challenger,ATP,2021,Sao Paulo chall.,29.11.2021,/sao-paulo-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/sao-paulo-challenger/2021/atp-men/,200,31,2021-11-29,2021-12-05
+ATP Challenger,ATP,2021,Forli 2 challenger,29.11.2021,/forli-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/forli-2-challenger/2021/atp-men/,200,31,2021-11-29,2021-12-05
+ATP Challenger,ATP,2021,Antalya 3 chall.,29.11.2021,/antalya-3-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/antalya-3-challenger/2021/atp-men/,200,31,2021-11-29,2021-12-05
+Other (not in round one),ATP,2021,London - seniors,25.11.2021,/london-seniors/2021/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/london-seniors/2021/atp-men/,200,13,2021-11-25,2021-11-28
+ATP Challenger,ATP,2021,Brasília chall.,22.11.2021,/brasilia-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/brasilia-challenger/2021/atp-men/,200,31,2021-11-22,2021-11-28
+ATP Challenger,ATP,2021,Manama challenger,22.11.2021,/manama-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/manama-challenger/2021/atp-men/,200,31,2021-11-22,2021-11-28
+ATP Challenger,ATP,2021,Puerto Vallarta chall.,22.11.2021,/puerto-vallarta-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/puerto-vallarta-challenger/2021/atp-men/,200,31,2021-11-22,2021-11-29
+ATP Challenger,ATP,2021,Bari challenger,22.11.2021,/bari-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/bari-challenger/2021/atp-men/,200,31,2021-11-22,2021-11-28
+ATP Challenger,ATP,2021,Pau challenger,15.11.2021,/pau-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/pau-challenger/2021/atp-men/,200,31,2021-11-15,2021-11-21
+ATP Challenger,ATP,2021,Campinas chall.,15.11.2021,/campinas-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/campinas-challenger/2021/atp-men/,200,31,2021-11-15,2021-11-21
+ATP Challenger,ATP,2021,Champaign chall.,15.11.2021,/champaign-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/champaign-challenger/2021/atp-men/,200,31,2021-11-15,2021-11-21
+ATP Challenger,ATP,2021,Helsinki chall.,15.11.2021,/helsinki-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/helsinki-challenger/2021/atp-men/,200,31,2021-11-15,2021-11-21
+Other (not in round one),ATP,2021,World TeamTennis,14.11.2021,/world-teamtennis/2021/atp-men/,"10,000 $",11,https://www.tennisexplorer.com/world-teamtennis/2021/atp-men/,200,31,2021-11-14,2021-11-29
+Exhibition/other team,ATP,2021,Next Gen ATP Finals,09.11.2021,/next-gen-atp-finals/2021/atp-men/,"1,300,000 $",8,https://www.tennisexplorer.com/next-gen-atp-finals/2021/atp-men/,200,15,2021-11-09,2021-11-13
+ATP Challenger,ATP,2021,Roanne challenger,08.11.2021,/roanne-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/roanne-challenger/2021/atp-men/,200,31,2021-11-08,2021-11-14
+ATP Challenger,ATP,2021,Bratislava chall.,08.11.2021,/bratislava-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/bratislava-challenger/2021/atp-men/,200,31,2021-11-08,2021-11-14
+ATP Challenger,ATP,2021,Knoxville chall.,08.11.2021,/knoxville-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/knoxville-challenger/2021/atp-men/,200,31,2021-11-08,2021-11-14
+ATP Challenger,ATP,2021,Montevideo chall.,08.11.2021,/montevideo-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/montevideo-challenger/2021/atp-men/,200,31,2021-11-08,2021-11-14
+ATP Challenger,ATP,2021,Ortisei challenger,08.11.2021,/ortisei-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/ortisei-challenger/2021/atp-men/,200,31,2021-11-08,2021-11-14
+ATP Challenger,ATP,2021,Charlottesville chall.,01.11.2021,/charlottesville-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/charlottesville-challenger/2021/atp-men/,200,31,2021-11-01,2021-11-07
+ATP Challenger,ATP,2021,Guayaquil chall.,01.11.2021,/guayaquil-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/guayaquil-challenger/2021/atp-men/,200,31,2021-11-01,2021-11-08
+ATP Challenger,ATP,2021,Bergamo challenger,01.11.2021,/bergamo-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/bergamo-challenger/2021/atp-men/,200,31,2021-11-01,2021-11-07
+ATP Challenger,ATP,2021,Eckental chall.,01.11.2021,/eckental-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/eckental-challenger/2021/atp-men/,200,31,2021-11-01,2021-11-07
+ATP Challenger,ATP,2021,Tenerife chall.,01.11.2021,/tenerife-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/tenerife-challenger/2021/atp-men/,200,31,2021-11-01,2021-11-07
+ATP Challenger,ATP,2021,Brest challenger,25.10.2021,/brest-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/brest-challenger/2021/atp-men/,200,31,2021-10-25,2021-10-31
+ATP Challenger,ATP,2021,Las Vegas chall.,25.10.2021,/las-vegas-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/las-vegas-challenger/2021/atp-men/,200,31,2021-10-25,2021-10-31
+ATP Challenger,ATP,2021,Lima 2 challenger,25.10.2021,/lima-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/lima-2-challenger/2021/atp-men/,200,31,2021-10-25,2021-10-31
+ATP Challenger,ATP,2021,Ismaning chall.,25.10.2021,/ismaning-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/ismaning-challenger/2021/atp-men/,200,31,2021-10-25,2021-10-31
+ATP Challenger,ATP,2021,Bogotá 3 chall.,18.10.2021,/bogota-3-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/bogota-3-challenger/2021/atp-men/,200,31,2021-10-18,2021-10-24
+ATP Challenger,ATP,2021,Buenos Aires chall.,18.10.2021,/buenos-aires-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/buenos-aires-challenger/2021/atp-men/,200,31,2021-10-18,2021-10-24
+ATP Challenger,ATP,2021,Losinj challenger,18.10.2021,/losinj-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/losinj-challenger/2021/atp-men/,200,31,2021-10-18,2021-10-24
+ATP Challenger,ATP,2021,Santiago 2 chall.,11.10.2021,/santiago-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/santiago-2-challenger/2021/atp-men/,200,31,2021-10-11,2021-10-17
+ATP Challenger,ATP,2021,Alicante chall.,11.10.2021,/alicante-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/alicante-challenger/2021/atp-men/,200,31,2021-10-11,2021-10-17
+ATP Challenger,ATP,2021,Napoli 3 chall.,11.10.2021,/napoli-3-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/napoli-3-challenger/2021/atp-men/,200,31,2021-10-11,2021-10-17
+ATP Challenger,ATP,2021,Barcelona chall.,05.10.2021,/barcelona-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/barcelona-challenger/2021/atp-men/,200,31,2021-10-05,2021-10-10
+ATP Challenger,ATP,2021,Mouilleron-Le-Captif chall.,04.10.2021,/mouilleron-le-captif-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/mouilleron-le-captif-challenger/2021/atp-men/,200,31,2021-10-04,2021-10-10
+ATP Challenger,ATP,2021,Santiago 3 chall.,04.10.2021,/santiago-3-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/santiago-3-challenger/2021/atp-men/,200,31,2021-10-04,2021-10-10
+ATP Challenger,ATP,2021,Napoli 2 chall.,04.10.2021,/napoli-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/napoli-2-challenger/2021/atp-men/,200,31,2021-10-04,2021-10-10
+ATP Challenger,ATP,2021,Orleans challenger,27.09.2021,/orleans-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/orleans-challenger/2021/atp-men/,200,31,2021-09-27,2021-10-03
+ATP Challenger,ATP,2021,Lima challenger,27.09.2021,/lima-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/lima-challenger/2021/atp-men/,200,31,2021-09-27,2021-10-03
+ATP Challenger,ATP,2021,Lisbon challenger,27.09.2021,/lisbon-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/lisbon-challenger/2021/atp-men/,200,31,2021-09-27,2021-10-03
+ATP Challenger,ATP,2021,Murcia challenger,27.09.2021,/murcia-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/murcia-challenger/2021/atp-men/,200,31,2021-09-27,2021-10-03
+ATP Challenger,ATP,2021,Sibiu challenger,27.09.2021,/sibiu-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/sibiu-challenger/2021/atp-men/,200,31,2021-09-27,2021-10-03
+Exhibition/other team,ATP,2021,Laver Cup,24.09.2021,/laver-cup/2021/atp-men/,"100,000 $",12,https://www.tennisexplorer.com/laver-cup/2021/atp-men/,200,6,2021-09-24,2021-09-26
+ATP Challenger,ATP,2021,Ambato challenger,20.09.2021,/ambato-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/ambato-challenger/2021/atp-men/,200,31,2021-09-20,2021-09-26
+ATP Challenger,ATP,2021,Columbus 3 chall.,20.09.2021,/columbus-3-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/columbus-3-challenger/2021/atp-men/,200,31,2021-09-20,2021-09-26
+ATP Challenger,ATP,2021,Biel challenger,20.09.2021,/biel-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biel-challenger/2021/atp-men/,200,31,2021-09-20,2021-09-26
+ATP Challenger,ATP,2021,Braga challenger,20.09.2021,/braga-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/braga-challenger/2021/atp-men/,200,31,2021-09-20,2021-09-26
+ATP Challenger,ATP,2021,Bucharest chall.,20.09.2021,/bucharest-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/bucharest-challenger/2021/atp-men/,200,31,2021-09-20,2021-09-26
+ATP Challenger,ATP,2021,Szczecin chall.,13.09.2021,/szczecin-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/szczecin-challenger/2021/atp-men/,200,31,2021-09-13,2021-09-19
+ATP Challenger,ATP,2021,Rennes challenger,13.09.2021,/rennes-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/rennes-challenger/2021/atp-men/,200,31,2021-09-13,2021-09-19
+ATP Challenger,ATP,2021,Cary 2 challenger,13.09.2021,/cary-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/cary-2-challenger/2021/atp-men/,200,31,2021-09-13,2021-09-19
+ATP Challenger,ATP,2021,Istanbul 2 chall.,13.09.2021,/istanbul-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/istanbul-2-challenger/2021/atp-men/,200,31,2021-09-13,2021-09-19
+ATP Challenger,ATP,2021,Quito challenger,13.09.2021,/quito-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/quito-challenger/2021/atp-men/,200,31,2021-09-13,2021-09-19
+ATP Challenger,ATP,2021,Tulln challenger,06.09.2021,/tulln-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/tulln-challenger/2021/atp-men/,200,31,2021-09-06,2021-09-11
+ATP Challenger,ATP,2021,Sevilla challenger,06.09.2021,/sevilla-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/sevilla-challenger/2021/atp-men/,200,31,2021-09-06,2021-09-11
+ATP Challenger,ATP,2021,Banja Luka chall.,06.09.2021,/banja-luka-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/banja-luka-challenger/2021/atp-men/,200,31,2021-09-06,2021-09-12
+ATP Challenger,ATP,2021,Cassis challenger,06.09.2021,/cassis-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/cassis-challenger/2021/atp-men/,200,31,2021-09-06,2021-09-12
+ATP Challenger,ATP,2021,Kyiv challenger,06.09.2021,/kyiv-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/kyiv-challenger/2021/atp-men/,200,31,2021-09-06,2021-09-12
+ATP Challenger,ATP,2021,Mallorca chall.,31.08.2021,/mallorca-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/mallorca-challenger/2021/atp-men/,200,31,2021-08-31,2021-09-05
+ATP Challenger,ATP,2021,Como challenger,30.08.2021,/como-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/como-challenger/2021/atp-men/,200,31,2021-08-30,2021-09-05
+ATP Challenger,ATP,2021,St. Tropez chall.,30.08.2021,/st-tropez-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/st-tropez-challenger/2021/atp-men/,200,31,2021-08-30,2021-09-05
+ATP Challenger,ATP,2021,Warsaw challenger,24.08.2021,/warsaw-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/warsaw-challenger/2021/atp-men/,200,31,2021-08-24,2021-08-29
+ATP Challenger,ATP,2021,Barletta chall.,23.08.2021,/barletta-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/barletta-challenger/2021/atp-men/,200,31,2021-08-23,2021-08-29
+ATP Challenger,ATP,2021,Prague 5 chall.,23.08.2021,/prague-5-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/prague-5-challenger/2021/atp-men/,200,31,2021-08-23,2021-08-28
+ATP Challenger,ATP,2021,Luedenscheid chall.,17.08.2021,/luedenscheid-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/luedenscheid-challenger/2021/atp-men/,200,31,2021-08-17,2021-08-22
+ATP Challenger,ATP,2021,Verona challenger,16.08.2021,/verona-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/verona-challenger/2021/atp-men/,200,31,2021-08-16,2021-08-21
+ATP Challenger,ATP,2021,San Marino chall.,09.08.2021,/san-marino-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/san-marino-challenger/2021/atp-men/,200,31,2021-08-09,2021-08-15
+ATP Challenger,ATP,2021,Meerbusch chall.,09.08.2021,/meerbusch-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/meerbusch-challenger/2021/atp-men/,200,31,2021-08-09,2021-08-15
+ATP Challenger,ATP,2021,Prague 4 chall.,09.08.2021,/prague-4-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/prague-4-challenger/2021/atp-men/,200,31,2021-08-09,2021-08-15
+ATP Challenger,ATP,2021,Cordenons chall.,02.08.2021,/cordenons-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/cordenons-challenger/2021/atp-men/,200,31,2021-08-02,2021-08-08
+ATP Challenger,ATP,2021,Liberec challenger,02.08.2021,/liberec-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/liberec-challenger/2021/atp-men/,200,31,2021-08-02,2021-08-08
+Other (not in round one),ATP,2021,Swiss Nationalliga A,02.08.2021,/swiss-nationalliga-a/2021/atp-men/,"25,000 $",0,https://www.tennisexplorer.com/swiss-nationalliga-a/2021/atp-men/,200,0,,
+ATP Challenger,ATP,2021,Poznan challenger,26.07.2021,/poznan-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/poznan-challenger/2021/atp-men/,200,31,2021-07-26,2021-08-01
+ATP Challenger,ATP,2021,Segovia challenger,26.07.2021,/segovia-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/segovia-challenger/2021/atp-men/,200,31,2021-07-26,2021-08-01
+ATP Challenger,ATP,2021,Lexington chall.,26.07.2021,/lexington-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/lexington-challenger/2021/atp-men/,200,31,2021-07-26,2021-08-01
+ATP Challenger,ATP,2021,Trieste challenger,26.07.2021,/trieste-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/trieste-challenger/2021/atp-men/,200,31,2021-07-26,2021-08-01
+Exhibition/other team,ATP,2021,Olympics - Tokyo,24.07.2021,/olympics-tokyo/2021/atp-men/,"100,000 $",64,https://www.tennisexplorer.com/olympics-tokyo/2021/atp-men/,200,64,2021-07-24,2021-08-01
+ATP Challenger,ATP,2021,Cary challenger,19.07.2021,/cary-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/cary-challenger/2021/atp-men/,200,31,2021-07-19,2021-07-25
+ATP Challenger,ATP,2021,Nur-Sultan 4 chall.,19.07.2021,/nur-sultan-4-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/nur-sultan-4-challenger/2021/atp-men/,200,31,2021-07-19,2021-07-25
+ATP Challenger,ATP,2021,Pozoblanco chall.,19.07.2021,/pozoblanco-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/pozoblanco-challenger/2021/atp-men/,200,31,2021-07-19,2021-07-25
+ATP Challenger,ATP,2021,Tampere challenger,19.07.2021,/tampere-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/tampere-challenger/2021/atp-men/,200,31,2021-07-19,2021-07-25
+ATP Challenger,ATP,2021,Iasi challenger,12.07.2021,/iasi-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/iasi-challenger/2021/atp-men/,200,31,2021-07-12,2021-07-18
+ATP Challenger,ATP,2021,Astana 5 chall.,12.07.2021,/astana-5-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/astana-5-challenger/2021/atp-men/,200,31,2021-07-12,2021-07-18
+ATP Challenger,ATP,2021,Amersfoort chall.,12.07.2021,/amersfoort-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/amersfoort-challenger/2021/atp-men/,200,31,2021-07-12,2021-07-18
+ATP Challenger,ATP,2021,Todi challenger,12.07.2021,/todi-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/todi-challenger/2021/atp-men/,200,31,2021-07-12,2021-07-18
+Other (not in round one),ATP,2021,National Championship,11.07.2021,/national-championship/2021/atp-men/,"10,000 $",32,https://www.tennisexplorer.com/national-championship/2021/atp-men/,200,31,2021-07-11,2021-07-16
+Other (not in round one),ATP,2021,Bundesliga - men,09.07.2021,/bundesliga-men/2021/atp-men/,"100,000 $",336,https://www.tennisexplorer.com/bundesliga-men/2021/atp-men/,200,670,2021-07-09,2021-12-06
+ATP Challenger,ATP,2021,Salzburg chall.,05.07.2021,/salzburg-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/salzburg-challenger/2021/atp-men/,200,31,2021-07-05,2021-07-11
+ATP Challenger,ATP,2021,Braunschweig chall.,05.07.2021,/braunschweig-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/braunschweig-challenger/2021/atp-men/,200,31,2021-07-05,2021-07-10
+ATP Challenger,ATP,2021,Perugia challenger,05.07.2021,/perugia-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/perugia-challenger/2021/atp-men/,200,31,2021-07-05,2021-07-11
+ATP Challenger,ATP,2021,Porto challenger,28.06.2021,/porto-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/porto-challenger/2021/atp-men/,200,31,2021-06-28,2021-07-04
+Other (not in round one),ATP,2021,Austrian Championship,27.06.2021,/austrian-championship/2021/atp-men/,"20,000 $",28,https://www.tennisexplorer.com/austrian-championship/2021/atp-men/,200,27,2021-06-27,2021-07-03
+ATP Challenger,ATP,2021,Milan challenger,21.06.2021,/milan-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/milan-challenger/2021/atp-men/,200,31,2021-06-21,2021-06-27
+Davis Cup,ATP,2021,Davis Cup,16.06.2021,/davis-cup/2021/atp-men/,-,337,https://www.tennisexplorer.com/davis-cup/2021/atp-men/,200,362,2021-06-16,2021-12-05
+ATP Challenger,ATP,2021,Aix en Provence chall.,14.06.2021,/aix-en-provence-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/aix-en-provence-challenger/2021/atp-men/,200,31,2021-06-14,2021-06-20
+ATP Challenger,ATP,2021,Nottingham 2 chall.,14.06.2021,/nottingham-2-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/nottingham-2-challenger/2021/atp-men/,200,31,2021-06-14,2021-06-20
+ATP Challenger,ATP,2021,Prostejov chall.,14.06.2021,/prostejov-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/prostejov-challenger/2021/atp-men/,200,31,2021-06-14,2021-06-19
+ATP Challenger,ATP,2021,Almaty 3 chall.,14.06.2021,/almaty-3-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/almaty-3-challenger/2021/atp-men/,200,31,2021-06-14,2021-06-19
+ATP Challenger,ATP,2021,Forli challenger,14.06.2021,/forli-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/forli-challenger/2021/atp-men/,200,31,2021-06-14,2021-06-19
+ATP Challenger,ATP,2021,Nottingham chall.,07.06.2021,/nottingham-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/nottingham-challenger/2021/atp-men/,200,31,2021-06-07,2021-06-13
+ATP Challenger,ATP,2021,Lyon challenger,07.06.2021,/lyon-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/lyon-challenger/2021/atp-men/,200,31,2021-06-07,2021-06-13
+ATP Challenger,ATP,2021,Bratislava 2 chall.,07.06.2021,/bratislava-2-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/bratislava-2-challenger/2021/atp-men/,200,31,2021-06-07,2021-06-13
+ATP Challenger,ATP,2021,Almaty 2 chall.,07.06.2021,/almaty-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/almaty-2-challenger/2021/atp-men/,200,31,2021-06-07,2021-06-13
+ATP Challenger,ATP,2021,Orlando 2 chall.,07.06.2021,/orlando-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/orlando-2-challenger/2021/atp-men/,200,31,2021-06-07,2021-06-13
+ATP Challenger,ATP,2021,Little Rock chall.,31.05.2021,/little-rock-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/little-rock-challenger/2021/atp-men/,200,31,2021-05-31,2021-06-06
+ATP Challenger,ATP,2021,Biella 8 chall.,31.05.2021,/biella-8-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biella-8-challenger/2021/atp-men/,200,31,2021-05-31,2021-06-06
+Other (not in round one),ATP,2021,Austrian Bundesliga,29.05.2021,/austrian-bundesliga/2021/atp-men/,"25,000 $",0,https://www.tennisexplorer.com/austrian-bundesliga/2021/atp-men/,200,0,,
+ATP Challenger,ATP,2021,Oeiras 4 chall.,24.05.2021,/oeiras-4-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/oeiras-4-challenger/2021/atp-men/,200,31,2021-05-24,2021-05-30
+Other (not in round one),ATP,2021,UTS Championship,24.05.2021,/uts-championship/2021/atp-men/,"10,000 $",0,https://www.tennisexplorer.com/uts-championship/2021/atp-men/,200,0,,
+ATP Challenger,ATP,2021,Oeiras 3 chall.,17.05.2021,/oeiras-3-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/oeiras-3-challenger/2021/atp-men/,200,31,2021-05-17,2021-05-22
+ATP Challenger,ATP,2021,Biella 7 chall.,17.05.2021,/biella-7-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/biella-7-challenger/2021/atp-men/,200,31,2021-05-17,2021-05-22
+ATP Challenger,ATP,2021,Heilbronn chall.,10.05.2021,/heilbronn-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/heilbronn-challenger/2021/atp-men/,200,31,2021-05-10,2021-05-15
+ATP Challenger,ATP,2021,Zagreb challenger,10.05.2021,/zagreb-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/zagreb-challenger/2021/atp-men/,200,31,2021-05-10,2021-05-15
+ATP Challenger,ATP,2021,Biella 6 chall.,03.05.2021,/biella-6-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biella-6-challenger/2021/atp-men/,200,31,2021-05-03,2021-05-08
+ATP Challenger,ATP,2021,Prague 2 chall.,03.05.2021,/prague-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/prague-2-challenger/2021/atp-men/,200,31,2021-05-03,2021-05-09
+Other (not in round one),ATP,2021,Rome - pre-qualification,03.05.2021,/rome-pre-qualification/2021/atp-men/,-,12,https://www.tennisexplorer.com/rome-pre-qualification/2021/atp-men/,200,11,2021-05-03,2021-05-05
+ATP Challenger,ATP,2021,Salinas 2 chall.,27.04.2021,/salinas-2-challenger/2021/atp-men/,"36,680 $",32,https://www.tennisexplorer.com/salinas-2-challenger/2021/atp-men/,200,31,2021-04-27,2021-05-03
+ATP Challenger,ATP,2021,Ostrava challenger,26.04.2021,/ostrava-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/ostrava-challenger/2021/atp-men/,200,31,2021-04-26,2021-05-02
+ATP Challenger,ATP,2021,Roma 5 challenger,26.04.2021,/roma-5-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/roma-5-challenger/2021/atp-men/,200,31,2021-04-26,2021-05-02
+ATP Challenger,ATP,2021,Salinas challenger,19.04.2021,/salinas-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/salinas-challenger/2021/atp-men/,200,31,2021-04-19,2021-04-26
+ATP Challenger,ATP,2021,Tallahassee chall.,19.04.2021,/tallahassee-chall/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/tallahassee-chall/2021/atp-men/,200,31,2021-04-19,2021-04-25
+ATP Challenger,ATP,2021,Rome 2 challenger,19.04.2021,/rome-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/rome-2-challenger/2021/atp-men/,200,31,2021-04-19,2021-04-25
+ATP Challenger,ATP,2021,Belgrade chall.,12.04.2021,/belgrade-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/belgrade-challenger/2021/atp-men/,200,31,2021-04-12,2021-04-17
+ATP Challenger,ATP,2021,Orlando challenger,12.04.2021,/orlando-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/orlando-challenger/2021/atp-men/,200,31,2021-04-12,2021-04-18
+ATP Challenger,ATP,2021,Split 3 challenger,12.04.2021,/split-3-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/split-3-challenger/2021/atp-men/,200,31,2021-04-12,2021-04-18
+Other (not in round one),ATP,2021,Marbella,05.04.2021,/marbella/2021/atp-men/,"255,500 €",28,https://www.tennisexplorer.com/marbella/2021/atp-men/,200,27,2021-04-05,2021-04-11
+ATP Challenger,ATP,2021,Split challenger,05.04.2021,/split-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/split-challenger/2021/atp-men/,200,31,2021-04-05,2021-04-11
+ATP Challenger,ATP,2021,Oeiras 2 chall.,05.04.2021,/oeiras-2-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/oeiras-2-challenger/2021/atp-men/,200,31,2021-04-05,2021-04-11
+ATP Challenger,ATP,2021,Marbella chall.,29.03.2021,/marbella-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/marbella-challenger/2021/atp-men/,200,31,2021-03-29,2021-04-04
+ATP Challenger,ATP,2021,Oeiras challenger,29.03.2021,/oeiras-challenger/2021/atp-men/,"31,440 €",32,https://www.tennisexplorer.com/oeiras-challenger/2021/atp-men/,200,31,2021-03-29,2021-04-04
+Exhibition/other team,ATP,2021,UTR Pro Tennis Series 2,29.03.2021,/utr-pro-tennis-series-2/2021/atp-men/,"10,000 $",66,https://www.tennisexplorer.com/utr-pro-tennis-series-2/2021/atp-men/,200,299,2021-03-29,2021-12-19
+Exhibition/other team,ATP,2021,UTR Pro Tennis Series 5,29.03.2021,/utr-pro-tennis-series-5/2021/atp-men/,"10,000 $",385,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2021/atp-men/,200,1569,2021-03-29,2021-12-19
+ATP Challenger,ATP,2021,Lille challenger,22.03.2021,/lille-challenger/2021/atp-men/,"66,640 €",32,https://www.tennisexplorer.com/lille-challenger/2021/atp-men/,200,31,2021-03-22,2021-03-28
+ATP Challenger,ATP,2021,Lugano challenger,22.03.2021,/lugano-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/lugano-challenger/2021/atp-men/,200,31,2021-03-22,2021-03-28
+ATP Challenger,ATP,2021,Zadar challenger,22.03.2021,/zadar-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/zadar-challenger/2021/atp-men/,200,31,2021-03-22,2021-03-28
+ATP Challenger,ATP,2021,Cleveland chall.,15.03.2021,/cleveland-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/cleveland-challenger/2021/atp-men/,200,31,2021-03-15,2021-03-20
+ATP Challenger,ATP,2021,Santiago chall.,15.03.2021,/santiago-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/santiago-challenger/2021/atp-men/,200,31,2021-03-15,2021-03-21
+ATP Challenger,ATP,2021,Biella 5 chall.,15.03.2021,/biella-5-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biella-5-challenger/2021/atp-men/,200,31,2021-03-15,2021-03-21
+ATP Challenger,ATP,2021,St. Petersburg 2 chall.,08.03.2021,/st-petersburg-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/st-petersburg-2-challenger/2021/atp-men/,200,31,2021-03-08,2021-03-14
+ATP Challenger,ATP,2021,Biella 4 chall.,08.03.2021,/biella-4-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biella-4-challenger/2021/atp-men/,200,31,2021-03-08,2021-03-14
+ATP Challenger,ATP,2021,Nur-Sultan 2 chall.,01.03.2021,/nur-sultan-2-challenger/2021/atp-men/,"156,240 $",32,https://www.tennisexplorer.com/nur-sultan-2-challenger/2021/atp-men/,200,31,2021-03-01,2021-03-07
+ATP Challenger,ATP,2021,Gran Canaria 2 chall.,01.03.2021,/gran-canaria-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/gran-canaria-2-challenger/2021/atp-men/,200,31,2021-03-01,2021-03-07
+ATP Challenger,ATP,2021,St. Petersburg chall.,01.03.2021,/st-petersburg-challenger/2021/atp-men/,"36,680 $",32,https://www.tennisexplorer.com/st-petersburg-challenger/2021/atp-men/,200,31,2021-03-01,2021-03-07
+Other (not in round one),ATP,2021,UK Pro Series,01.03.2021,/uk-pro-series/2021/atp-men/,"10,000 $",53,https://www.tennisexplorer.com/uk-pro-series/2021/atp-men/,200,368,2021-03-01,2021-11-14
+Other (not in round one),ATP,2021,Montpellier,22.02.2021,/montpellier/2021/atp-men/,"323,970 €",28,https://www.tennisexplorer.com/montpellier/2021/atp-men/,200,27,2021-02-22,2021-02-28
+ATP Challenger,ATP,2021,Nur-Sultan chall.,22.02.2021,/nur-sultan-challenger/2021/atp-men/,"104,160 $",32,https://www.tennisexplorer.com/nur-sultan-challenger/2021/atp-men/,200,31,2021-02-22,2021-02-28
+ATP Challenger,ATP,2021,Gran Canaria chall.,22.02.2021,/gran-canaria-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/gran-canaria-challenger/2021/atp-men/,200,31,2021-02-22,2021-02-28
+ATP Challenger,ATP,2021,Biella 3 chall.,15.02.2021,/biella-3-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/biella-3-challenger/2021/atp-men/,200,31,2021-02-15,2021-02-21
+ATP Challenger,ATP,2021,Concepcion chall.,15.02.2021,/concepcion-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/concepcion-challenger/2021/atp-men/,200,31,2021-02-15,2021-02-21
+ATP Challenger,ATP,2021,Potchefstroom 2 chall.,15.02.2021,/potchefstroom-2-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/potchefstroom-2-challenger/2021/atp-men/,200,31,2021-02-15,2021-02-21
+ATP Challenger,ATP,2021,Cherbourg chall.,08.02.2021,/cherbourg-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/cherbourg-challenger/2021/atp-men/,200,31,2021-02-08,2021-02-14
+ATP Challenger,ATP,2021,Potchefstroom chall.,08.02.2021,/potchefstroom-challenger/2021/atp-men/,"52,080 $",32,https://www.tennisexplorer.com/potchefstroom-challenger/2021/atp-men/,200,31,2021-02-08,2021-02-14
+ATP Challenger,ATP,2021,Biella 2 chall.,08.02.2021,/biella-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/biella-2-challenger/2021/atp-men/,200,31,2021-02-08,2021-02-14
+ATP Cup,ATP,2021,ATP Cup,02.02.2021,/atp-cup/2021/atp-men/,-,25,https://www.tennisexplorer.com/atp-cup/2021/atp-men/,200,30,2021-02-02,2021-02-07
+Other (not in round one),ATP,2021,Murray River Open (Melbourne),01.02.2021,/murray-river-open-melbourne/2021/atp-men/,"320,775 $",56,https://www.tennisexplorer.com/murray-river-open-melbourne/2021/atp-men/,200,55,2021-02-01,2021-02-07
+ATP Challenger,ATP,2021,Antalya 2 chall.,01.02.2021,/antalya-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/antalya-2-challenger/2021/atp-men/,200,31,2021-02-01,2021-02-07
+ATP Challenger,ATP,2021,Quimper 2 chall.,01.02.2021,/quimper-2-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/quimper-2-challenger/2021/atp-men/,200,31,2021-02-01,2021-02-07
+Other (not in round one),ATP,2021,A Day at the Drive (Adelaide),29.01.2021,/a-day-at-the-drive-adelaide/2021/atp-men/,"100,000 $",5,https://www.tennisexplorer.com/a-day-at-the-drive-adelaide/2021/atp-men/,200,3,2021-01-29,2021-01-29
+ATP Challenger,ATP,2021,Antalya challenger,28.01.2021,/antalya-challenger/2021/atp-men/,"44,820 €",32,https://www.tennisexplorer.com/antalya-challenger/2021/atp-men/,200,31,2021-01-28,2021-01-31
+ATP Challenger,ATP,2021,Quimper challenger,25.01.2021,/quimper-challenger/2021/atp-men/,"88,520 €",32,https://www.tennisexplorer.com/quimper-challenger/2021/atp-men/,200,31,2021-01-25,2021-01-31
+Exhibition/other team,ATP,2021,UTR Pro Tennis Series 4,25.01.2021,/utr-pro-tennis-series-4/2021/atp-men/,"25,000 $",90,https://www.tennisexplorer.com/utr-pro-tennis-series-4/2021/atp-men/,200,266,2021-01-25,2021-06-27
+ATP Challenger,ATP,2021,Istanbul chall.,18.01.2021,/istanbul-challenger/2021/atp-men/,"132,280 €",32,https://www.tennisexplorer.com/istanbul-challenger/2021/atp-men/,200,31,2021-01-18,2021-01-24
+Exhibition/other team,ATP,2021,UTR Pro Tennis Series,18.01.2021,/utr-pro-tennis-series/2021/atp-men/,"10,000 $",103,https://www.tennisexplorer.com/utr-pro-tennis-series/2021/atp-men/,200,771,2021-01-18,2021-12-12
+Exhibition/other team,ATP,2021,UTR Pro Match Series,10.01.2021,/utr-pro-match-series/2021/atp-men/,"10,000 $",474,https://www.tennisexplorer.com/utr-pro-match-series/2021/atp-men/,200,1971,2021-01-10,2021-12-31
+Other (not in round one),ATP,2021,Delray Beach - seniors,06.01.2021,/delray-beach-seniors/2021/atp-men/,"100,000 $",4,https://www.tennisexplorer.com/delray-beach-seniors/2021/atp-men/,200,2,2021-01-06,2021-01-06
+ITF,WTA,2021,Giza 3 ITF,29.12.2021,/giza-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/giza-3-itf/2021/wta-women/,200,31,2021-12-29,2022-01-02
+ITF,WTA,2021,Navi Mumbai ITF,28.12.2021,/navi-mumbai-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/navi-mumbai-itf/2021/wta-women/,200,31,2021-12-28,2022-01-02
+ITF,WTA,2021,Monastir 16 ITF,27.12.2021,/monastir-16-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-16-itf/2021/wta-women/,200,31,2021-12-28,2022-01-02
+ITF,WTA,2021,Giza 2 ITF,22.12.2021,/giza-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/giza-2-itf/2021/wta-women/,200,31,2021-12-22,2021-12-26
+ITF,WTA,2021,Pune 4 ITF,21.12.2021,/pune-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pune-4-itf/2021/wta-women/,200,31,2021-12-21,2021-12-25
+ITF,WTA,2021,Monastir 15 ITF,21.12.2021,/monastir-15-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-15-itf/2021/wta-women/,200,31,2021-12-21,2021-12-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Seoul WTA,20.12.2021,/seoul-wta/2021/wta-women/,"115,000 $",28,https://www.tennisexplorer.com/seoul-wta/2021/wta-women/,200,27,2021-12-20,2021-12-26
+Other (not in round one),WTA,2021,Abu Dhabi - exh.,16.12.2021,/abu-dhabi-exh/2021/wta-women/,"100,000 $",2,https://www.tennisexplorer.com/abu-dhabi-exh/2021/wta-women/,200,1,2021-12-16,2021-12-16
+ITF,WTA,2021,Giza ITF,15.12.2021,/giza-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/giza-itf/2021/wta-women/,200,31,2021-12-15,2021-12-19
+Other (not in round one),WTA,2021,Netherlands - Championship,14.12.2021,/netherlands-championship/2021/wta-women/,"50,000 $",16,https://www.tennisexplorer.com/netherlands-championship/2021/wta-women/,200,15,2021-12-14,2021-12-19
+ITF,WTA,2021,Antalya 37 ITF,14.12.2021,/antalya-37-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-37-itf/2021/wta-women/,200,31,2021-12-14,2021-12-19
+ITF,WTA,2021,Cancun 4 ITF,14.12.2021,/cancun-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-4-itf/2021/wta-women/,200,31,2021-12-14,2021-12-19
+ITF,WTA,2021,Lambare ITF,14.12.2021,/lambare-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lambare-itf/2021/wta-women/,200,31,2021-12-14,2021-12-19
+ITF,WTA,2021,Monastir 14 ITF,14.12.2021,/monastir-14-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-14-itf/2021/wta-women/,200,31,2021-12-14,2021-12-19
+Other (not in round one),WTA,2021,Limoges,13.12.2021,/limoges/2021/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/limoges/2021/wta-women/,200,31,2021-12-13,2021-12-19
+Other (not in round one),WTA,2021,Czech league,12.12.2021,/czech-league/2021/wta-women/,"100,000 $",20,https://www.tennisexplorer.com/czech-league/2021/wta-women/,200,18,2021-12-12,2021-12-17
+ITF,WTA,2021,Antalya 36 ITF,09.12.2021,/antalya-36-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-36-itf/2021/wta-women/,200,31,2021-12-09,2021-12-12
+ITF,WTA,2021,Cairo 6 ITF,09.12.2021,/cairo-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-6-itf/2021/wta-women/,200,31,2021-12-09,2021-12-12
+ITF,WTA,2021,Cancun 3 ITF,07.12.2021,/cancun-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-3-itf/2021/wta-women/,200,31,2021-12-07,2021-12-12
+ITF,WTA,2021,Monastir 13 ITF,07.12.2021,/monastir-13-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-13-itf/2021/wta-women/,200,31,2021-12-07,2021-12-12
+ITF,WTA,2021,Santo Domingo 4 ITF,07.12.2021,/santo-domingo-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-4-itf/2021/wta-women/,200,31,2021-12-07,2021-12-12
+ITF,WTA,2021,Solapur ITF,07.12.2021,/solapur-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solapur-itf/2021/wta-women/,200,31,2021-12-07,2021-12-12
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,German Championships,06.12.2021,/german-championships/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/german-championships/2021/wta-women/,200,31,2021-12-06,2021-12-12
+Other (not in round one),WTA,2021,Angers,06.12.2021,/angers/2021/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/angers/2021/wta-women/,200,31,2021-12-06,2021-12-12
+ITF,WTA,2021,Cairo 5 ITF,01.12.2021,/cairo-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-5-itf/2021/wta-women/,200,31,2021-12-01,2021-12-05
+ITF,WTA,2021,Jablonec ITF,30.11.2021,/jablonec-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jablonec-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Antalya 35 ITF,30.11.2021,/antalya-35-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-35-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Bangalore ITF,30.11.2021,/bangalore-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bangalore-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Cancun 2 ITF,30.11.2021,/cancun-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-2-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Curitiba ITF,30.11.2021,/curitiba-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/curitiba-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Heraklion 12 ITF,30.11.2021,/heraklion-12-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-12-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Lousada 2 ITF,30.11.2021,/lousada-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-2-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Monastir 12 ITF,30.11.2021,/monastir-12-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-12-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Santo Domingo 3 ITF,30.11.2021,/santo-domingo-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santo-domingo-3-itf/2021/wta-women/,200,31,2021-11-30,2021-12-05
+ITF,WTA,2021,Selva Gardena ITF,29.11.2021,/selva-gardena-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/selva-gardena-itf/2021/wta-women/,200,31,2021-11-29,2021-12-04
+ITF,WTA,2021,Antalya 50 ITF,24.11.2021,/antalya-50-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-50-itf/2021/wta-women/,200,31,2021-11-24,2021-11-28
+ITF,WTA,2021,Cairo 4 ITF,24.11.2021,/cairo-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-4-itf/2021/wta-women/,200,31,2021-11-24,2021-11-28
+ITF,WTA,2021,Milovice ITF,23.11.2021,/milovice-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/milovice-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Cancun ITF,23.11.2021,/cancun-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Guatemala ITF,23.11.2021,/guatemala-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/guatemala-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Heraklion 11 ITF,23.11.2021,/heraklion-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-11-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Kazan 6 ITF,23.11.2021,/kazan-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kazan-6-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Lousada ITF,23.11.2021,/lousada-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lousada-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Monastir 11 ITF,23.11.2021,/monastir-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-11-itf/2021/wta-women/,200,31,2021-11-23,2021-11-28
+ITF,WTA,2021,Dubai ITF,22.11.2021,/dubai-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/dubai-itf/2021/wta-women/,200,31,2021-11-22,2021-11-27
+ITF,WTA,2021,Brasília ITF,22.11.2021,/brasilia-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/brasilia-itf/2021/wta-women/,200,31,2021-11-22,2021-11-28
+ITF,WTA,2021,Ortisei ITF,22.11.2021,/ortisei-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ortisei-itf/2021/wta-women/,200,31,2021-11-22,2021-11-27
+ITF,WTA,2021,Sharm El Sheikh 17 ITF,17.11.2021,/sharm-el-sheikh-17-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-17-itf/2021/wta-women/,200,31,2021-11-17,2021-11-21
+ITF,WTA,2021,Funchal ITF,16.11.2021,/funchal-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/funchal-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Naples ITF,16.11.2021,/naples-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Petange 2 ITF,16.11.2021,/petange-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/petange-2-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Antalya 33 ITF,16.11.2021,/antalya-33-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-33-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Cundinamarca ITF,16.11.2021,/cundinamarca-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cundinamarca-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Heraklion 10 ITF,16.11.2021,/heraklion-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-10-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Monastir 10 ITF,16.11.2021,/monastir-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-10-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+ITF,WTA,2021,Solarino 3 ITF,16.11.2021,/solarino-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-3-itf/2021/wta-women/,200,31,2021-11-16,2021-11-21
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Montevideo WTA,15.11.2021,/montevideo-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/montevideo-wta/2021/wta-women/,200,31,2021-11-15,2021-11-21
+Other (not in round one),WTA,2021,World TeamTennis,14.11.2021,/world-teamtennis/2021/wta-women/,-,11,https://www.tennisexplorer.com/world-teamtennis/2021/wta-women/,200,31,2021-11-14,2021-11-29
+ITF,WTA,2021,Sharm El Sheikh 16 ITF,10.11.2021,/sharm-el-sheikh-16-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-16-itf/2021/wta-women/,200,31,2021-11-10,2021-11-14
+ITF,WTA,2021,Aparecida de Goiania ITF,09.11.2021,/aparecida-de-goiania-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/aparecida-de-goiania-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Daytona Beach ITF,09.11.2021,/daytona-beach-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/daytona-beach-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Antalya 32 ITF,09.11.2021,/antalya-32-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-32-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Helsingborg ITF,09.11.2021,/helsingborg-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/helsingborg-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Heraklion 9 ITF,09.11.2021,/heraklion-9-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-9-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Monastir 9 ITF,09.11.2021,/monastir-9-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-9-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Solarino 2 ITF,09.11.2021,/solarino-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-2-itf/2021/wta-women/,200,31,2021-11-09,2021-11-14
+ITF,WTA,2021,Santiago 2 ITF,08.11.2021,/santiago-2-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/santiago-2-itf/2021/wta-women/,200,31,2021-11-08,2021-11-13
+Other (not in round one),WTA,2021,Linz,07.11.2021,/linz/2021/wta-women/,"189,708 €",28,https://www.tennisexplorer.com/linz/2021/wta-women/,200,27,2021-11-07,2021-11-12
+ITF,WTA,2021,Orlando 3 ITF,03.11.2021,/orlando-3-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/orlando-3-itf/2021/wta-women/,200,31,2021-11-03,2021-11-07
+ITF,WTA,2021,Antalya 30 ITF,03.11.2021,/antalya-30-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-30-itf/2021/wta-women/,200,31,2021-11-03,2021-11-07
+ITF,WTA,2021,Sharm El Sheikh 15 ITF,03.11.2021,/sharm-el-sheikh-15-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-15-itf/2021/wta-women/,200,31,2021-11-03,2021-11-07
+ITF,WTA,2021,Nantes ITF,02.11.2021,/nantes-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/nantes-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+ITF,WTA,2021,Haabneeme ITF,02.11.2021,/haabneeme-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/haabneeme-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+ITF,WTA,2021,Castellon ITF,02.11.2021,/castellon-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/castellon-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+ITF,WTA,2021,Heraklion 8 ITF,02.11.2021,/heraklion-8-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-8-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+ITF,WTA,2021,Monastir 8 ITF,02.11.2021,/monastir-8-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-8-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+ITF,WTA,2021,Solarino ITF,02.11.2021,/solarino-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/solarino-itf/2021/wta-women/,200,31,2021-11-02,2021-11-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Buenos Aires WTA,01.11.2021,/buenos-aires-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/buenos-aires-wta/2021/wta-women/,200,31,2021-11-01,2021-11-07
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Midland WTA,01.11.2021,/midland-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/midland-wta/2021/wta-women/,200,31,2021-11-01,2021-11-07
+ITF,WTA,2021,Karaganda 2 ITF,27.10.2021,/karaganda-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/karaganda-2-itf/2021/wta-women/,200,31,2021-10-27,2021-10-31
+ITF,WTA,2021,Sharm El Sheikh 14 ITF,27.10.2021,/sharm-el-sheikh-14-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-14-itf/2021/wta-women/,200,31,2021-10-27,2021-10-31
+ITF,WTA,2021,Les Franqueses ITF,26.10.2021,/les-franqueses-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/les-franqueses-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Poitiers ITF,26.10.2021,/poitiers-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/poitiers-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Tyler ITF,26.10.2021,/tyler-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/tyler-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Austin ITF,26.10.2021,/austin-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/austin-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Guayaquil 2 ITF,26.10.2021,/guayaquil-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/guayaquil-2-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Antalya 29 ITF,26.10.2021,/antalya-29-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-29-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Monastir 7 ITF,26.10.2021,/monastir-7-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-7-itf/2021/wta-women/,200,31,2021-10-26,2021-10-31
+ITF,WTA,2021,Istanbul ITF,25.10.2021,/istanbul-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/istanbul-itf/2021/wta-women/,200,31,2021-10-25,2021-10-30
+ITF,WTA,2021,Kiryat Motzkin ITF,25.10.2021,/kiryat-motzkin-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kiryat-motzkin-itf/2021/wta-women/,200,31,2021-10-25,2021-10-30
+ITF,WTA,2021,Macon 2 ITF,20.10.2021,/macon-2-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/macon-2-itf/2021/wta-women/,200,31,2021-10-20,2021-10-24
+ITF,WTA,2021,Sharm El Sheikh 13 ITF,20.10.2021,/sharm-el-sheikh-13-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-13-itf/2021/wta-women/,200,31,2021-10-20,2021-10-24
+ITF,WTA,2021,Hamburg 2 ITF,19.10.2021,/hamburg-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hamburg-2-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Karaganda ITF,19.10.2021,/karaganda-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/karaganda-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Netanya ITF,19.10.2021,/netanya-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/netanya-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Rio do Sul ITF,19.10.2021,/rio-do-sul-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/rio-do-sul-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Antalya 28 ITF,19.10.2021,/antalya-28-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-28-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Monastir 6 ITF,19.10.2021,/monastir-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-6-itf/2021/wta-women/,200,31,2021-10-19,2021-10-24
+ITF,WTA,2021,Sevilla ITF,18.10.2021,/sevilla-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sevilla-itf/2021/wta-women/,200,31,2021-10-18,2021-10-23
+ITF,WTA,2021,Kazan 2 ITF,13.10.2021,/kazan-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kazan-2-itf/2021/wta-women/,200,31,2021-10-13,2021-10-17
+ITF,WTA,2021,Sharm El Sheikh 12 ITF,13.10.2021,/sharm-el-sheikh-12-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-12-itf/2021/wta-women/,200,31,2021-10-13,2021-10-17
+ITF,WTA,2021,Sozopol 3 ITF,13.10.2021,/sozopol-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sozopol-3-itf/2021/wta-women/,200,31,2021-10-13,2021-10-17
+ITF,WTA,2021,Rancho Santa Fe ITF,12.10.2021,/rancho-santa-fe-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rancho-santa-fe-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Florence (USA) ITF,12.10.2021,/florence-usa-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/florence-usa-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Lagos (Port.) ITF,12.10.2021,/lagos-port-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lagos-port-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Lima 2 ITF,12.10.2021,/lima-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lima-2-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Antalya 27 ITF,12.10.2021,/antalya-27-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-27-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Cancun 37 ITF,12.10.2021,/cancun-37-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-37-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Monastir 5 ITF,12.10.2021,/monastir-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-5-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Norman ITF,12.10.2021,/norman-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/norman-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Piracicaba ITF,12.10.2021,/piracicaba-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/piracicaba-itf/2021/wta-women/,200,31,2021-10-12,2021-10-17
+ITF,WTA,2021,Redding ITF,06.10.2021,/redding-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/redding-itf/2021/wta-women/,200,31,2021-10-06,2021-10-10
+ITF,WTA,2021,Las Vegas ITF,05.10.2021,/las-vegas-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/las-vegas-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Cherbourg-en-Cotentin ITF,05.10.2021,/cherbourg-en-cotentin-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cherbourg-en-cotentin-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Lima ITF,05.10.2021,/lima-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lima-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Loule ITF,05.10.2021,/loule-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/loule-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Cancun 36 ITF,05.10.2021,/cancun-36-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-36-itf/2021/wta-women/,200,31,2021-10-03,2021-10-10
+ITF,WTA,2021,Hilton Head Island ITF,05.10.2021,/hilton-head-island-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/hilton-head-island-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Monastir 4 ITF,05.10.2021,/monastir-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-4-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Sharm El Sheikh 11 ITF,05.10.2021,/sharm-el-sheikh-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-11-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Sozopol 2 ITF,05.10.2021,/sozopol-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sozopol-2-itf/2021/wta-women/,200,31,2021-10-05,2021-10-10
+ITF,WTA,2021,Pretoria 4 ITF,29.09.2021,/pretoria-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pretoria-4-itf/2021/wta-women/,200,31,2021-09-29,2021-10-03
+ITF,WTA,2021,Cairo 28 ITF,29.09.2021,/cairo-28-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-28-itf/2021/wta-women/,200,31,2021-09-29,2021-10-03
+ITF,WTA,2021,Monastir 3 ITF,29.09.2021,/monastir-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-3-itf/2021/wta-women/,200,31,2021-09-29,2021-10-03
+ITF,WTA,2021,Le Neubourg ITF,28.09.2021,/le-neubourg-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/le-neubourg-itf/2021/wta-women/,200,31,2021-09-28,2021-10-03
+ITF,WTA,2021,Berkeley ITF,28.09.2021,/berkeley-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/berkeley-itf/2021/wta-women/,200,31,2021-09-28,2021-10-03
+ITF,WTA,2021,Budapest 4 ITF,28.09.2021,/budapest-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/budapest-4-itf/2021/wta-women/,200,31,2021-09-28,2021-10-03
+ITF,WTA,2021,Cancun 35 ITF,28.09.2021,/cancun-35-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-35-itf/2021/wta-women/,200,31,2021-09-28,2021-10-03
+ITF,WTA,2021,Lubbock ITF,28.09.2021,/lubbock-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/lubbock-itf/2021/wta-women/,200,31,2021-09-28,2021-10-03
+ITF,WTA,2021,Lisabon 2 ITF,27.09.2021,/lisabon-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lisabon-2-itf/2021/wta-women/,200,31,2021-09-27,2021-10-03
+ITF,WTA,2021,Cairo 27 ITF,22.09.2021,/cairo-27-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-27-itf/2021/wta-women/,200,31,2021-09-22,2021-09-26
+ITF,WTA,2021,Monastir 2 ITF,22.09.2021,/monastir-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-2-itf/2021/wta-women/,200,31,2021-09-22,2021-09-26
+ITF,WTA,2021,Valencia 2 ITF,21.09.2021,/valencia-2-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/valencia-2-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+ITF,WTA,2021,Wiesbaden ITF,21.09.2021,/wiesbaden-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/wiesbaden-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+ITF,WTA,2021,Fort Worth ITF,21.09.2021,/fort-worth-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/fort-worth-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+ITF,WTA,2021,Johannesburg 2 ITF,21.09.2021,/johannesburg-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/johannesburg-2-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+ITF,WTA,2021,Santarem ITF,21.09.2021,/santarem-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santarem-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+ITF,WTA,2021,Cancun 34 ITF,21.09.2021,/cancun-34-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cancun-34-itf/2021/wta-women/,200,31,2021-09-21,2021-09-26
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Columbus WTA,19.09.2021,/columbus-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/columbus-wta/2021/wta-women/,200,31,2021-09-19,2021-09-26
+ITF,WTA,2021,Cairo 14 ITF,15.09.2021,/cairo-14-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-14-itf/2021/wta-women/,200,31,2021-09-15,2021-09-19
+ITF,WTA,2021,Monastir ITF,15.09.2021,/monastir-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-itf/2021/wta-women/,200,31,2021-09-15,2021-09-19
+ITF,WTA,2021,Valencia ITF,14.09.2021,/valencia-itf/2021/wta-women/,"80,000 $",32,https://www.tennisexplorer.com/valencia-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Caldas da Rainha ITF,14.09.2021,/caldas-da-rainha-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/caldas-da-rainha-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Jablonec 2 ITF,14.09.2021,/jablonec-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jablonec-2-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Johannesburg ITF,14.09.2021,/johannesburg-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/johannesburg-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Medellín ITF,14.09.2021,/medellin-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/medellin-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Dijon 2 ITF,14.09.2021,/dijon-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/dijon-2-itf/2021/wta-women/,200,31,2021-09-14,2021-09-18
+ITF,WTA,2021,Melilla ITF,14.09.2021,/melilla-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/melilla-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+ITF,WTA,2021,Sozopol ITF,14.09.2021,/sozopol-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sozopol-itf/2021/wta-women/,200,31,2021-09-14,2021-09-19
+Other (not in round one),WTA,2021,Luxembourg WTA,13.09.2021,/luxembourg-wta/2021/wta-women/,"189,708 €",30,https://www.tennisexplorer.com/luxembourg-wta/2021/wta-women/,200,29,2021-09-13,2021-09-19
+Other (not in round one),WTA,2021,Portoroz WTA,13.09.2021,/portoroz-wta/2021/wta-women/,"189,708 €",32,https://www.tennisexplorer.com/portoroz-wta/2021/wta-women/,200,31,2021-09-13,2021-09-19
+ITF,WTA,2021,Baku ITF,13.09.2021,/baku-itf/2021/wta-women/,"10,000 $",0,https://www.tennisexplorer.com/baku-itf/2021/wta-women/,200,0,,
+ITF,WTA,2021,Cairo 13 ITF,08.09.2021,/cairo-13-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-13-itf/2021/wta-women/,200,31,2021-09-08,2021-09-12
+ITF,WTA,2021,Monastir 52 ITF,08.09.2021,/monastir-52-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-52-itf/2021/wta-women/,200,31,2021-09-08,2021-09-12
+Other (not in round one),WTA,2021,Karlsruhe,07.09.2021,/karlsruhe/2021/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/karlsruhe/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Montreaux ITF,07.09.2021,/montreaux-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montreaux-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Frydek Mistek ITF,07.09.2021,/frydek-mistek-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/frydek-mistek-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Leiria ITF,07.09.2021,/leiria-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/leiria-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Saint Palais sur Mer ITF,07.09.2021,/saint-palais-sur-mer-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/saint-palais-sur-mer-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Ibague ITF,07.09.2021,/ibague-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ibague-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Varna ITF,07.09.2021,/varna-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/varna-itf/2021/wta-women/,200,31,2021-09-07,2021-09-12
+ITF,WTA,2021,Monastir 51 ITF,01.09.2021,/monastir-51-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-51-itf/2021/wta-women/,200,31,2021-09-01,2021-09-05
+ITF,WTA,2021,Collonge-Bellerive ITF,31.08.2021,/collonge-bellerive-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/collonge-bellerive-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Prague 4 ITF,31.08.2021,/prague-4-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prague-4-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Marbella ITF,31.08.2021,/marbella-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/marbella-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Trieste ITF,31.08.2021,/trieste-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/trieste-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Vídeň ITF,31.08.2021,/viden-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/viden-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Aix en Provence ITF,31.08.2021,/aix-en-provence-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/aix-en-provence-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Cairo 12 ITF,31.08.2021,/cairo-12-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-12-itf/2021/wta-women/,200,31,2021-08-31,2021-09-05
+ITF,WTA,2021,Almaty ITF,25.08.2021,/almaty-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/almaty-itf/2021/wta-women/,200,31,2021-08-25,2021-08-29
+ITF,WTA,2021,Monastir 50 ITF,25.08.2021,/monastir-50-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-50-itf/2021/wta-women/,200,31,2021-08-25,2021-08-29
+ITF,WTA,2021,Prerov ITF,24.08.2021,/prerov-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/prerov-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Braunschweig ITF,24.08.2021,/braunschweig-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/braunschweig-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Verbier ITF,24.08.2021,/verbier-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/verbier-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Vigo ITF,24.08.2021,/vigo-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vigo-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Bad Waltersdorf ITF,24.08.2021,/bad-waltersdorf-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bad-waltersdorf-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Chornomorsk ITF,24.08.2021,/chornomorsk-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/chornomorsk-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Wanfercee-Baulet ITF,24.08.2021,/wanfercee-baulet-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/wanfercee-baulet-itf/2021/wta-women/,200,31,2021-08-24,2021-08-29
+ITF,WTA,2021,Oldenzaal ITF,18.08.2021,/oldenzaal-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/oldenzaal-itf/2021/wta-women/,200,31,2021-08-18,2021-08-22
+ITF,WTA,2021,Monastir 49 ITF,18.08.2021,/monastir-49-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-49-itf/2021/wta-women/,200,31,2021-08-18,2021-08-22
+ITF,WTA,2021,San Bartolomé de Tirajana 2 ITF,17.08.2021,/san-bartolome-de-tirajana-2-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/san-bartolome-de-tirajana-2-itf/2021/wta-women/,200,31,2021-08-17,2021-08-22
+ITF,WTA,2021,Ourense ITF,17.08.2021,/ourense-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/ourense-itf/2021/wta-women/,200,31,2021-08-17,2021-08-22
+ITF,WTA,2021,Vrnjacka Banja ITF,17.08.2021,/vrnjacka-banja-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/vrnjacka-banja-itf/2021/wta-women/,200,31,2021-08-17,2021-08-22
+ITF,WTA,2021,Erwitte ITF,17.08.2021,/erwitte-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/erwitte-itf/2021/wta-women/,200,31,2021-08-17,2021-08-22
+ITF,WTA,2021,Warmbad-Villach ITF,17.08.2021,/warmbad-villach-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/warmbad-villach-itf/2021/wta-women/,200,31,2021-08-17,2021-08-22
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Chicago WTA,16.08.2021,/chicago-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/chicago-wta/2021/wta-women/,200,31,2021-08-16,2021-08-22
+Exhibition/other team,WTA,2021,UTR Pro Tennis Series 2,16.08.2021,/utr-pro-tennis-series-2/2021/wta-women/,"10,000 $",19,https://www.tennisexplorer.com/utr-pro-tennis-series-2/2021/wta-women/,200,39,2021-08-16,2021-08-22
+ITF,WTA,2021,Landisville 2 ITF,11.08.2021,/landisville-2-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/landisville-2-itf/2021/wta-women/,200,31,2021-08-11,2021-08-15
+ITF,WTA,2021,San Bartolomé de Tirajana ITF,10.08.2021,/san-bartolome-de-tirajana-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/san-bartolome-de-tirajana-itf/2021/wta-women/,200,31,2021-08-10,2021-08-15
+ITF,WTA,2021,Koksijde ITF,10.08.2021,/koksijde-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/koksijde-itf/2021/wta-women/,200,31,2021-08-10,2021-08-15
+ITF,WTA,2021,Radom ITF,10.08.2021,/radom-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/radom-itf/2021/wta-women/,200,31,2021-08-10,2021-08-15
+ITF,WTA,2021,Bratislava 5 ITF,10.08.2021,/bratislava-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bratislava-5-itf/2021/wta-women/,200,31,2021-08-10,2021-08-15
+ITF,WTA,2021,Monastir 48 ITF,10.08.2021,/monastir-48-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-48-itf/2021/wta-women/,200,31,2021-08-10,2021-08-15
+ITF,WTA,2021,Cairo 26 ITF,04.08.2021,/cairo-26-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-26-itf/2021/wta-women/,200,31,2021-08-04,2021-08-08
+ITF,WTA,2021,Bydgoszcz ITF,03.08.2021,/bydgoszcz-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/bydgoszcz-itf/2021/wta-women/,200,31,2021-08-03,2021-08-08
+ITF,WTA,2021,Parnu ITF,03.08.2021,/parnu-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/parnu-itf/2021/wta-women/,200,31,2021-08-03,2021-08-08
+ITF,WTA,2021,Pescara ITF,03.08.2021,/pescara-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pescara-itf/2021/wta-women/,200,31,2021-08-03,2021-08-08
+ITF,WTA,2021,Frederiksberg ITF,03.08.2021,/frederiksberg-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/frederiksberg-itf/2021/wta-women/,200,31,2021-08-03,2021-08-08
+ITF,WTA,2021,Monastir 47 ITF,03.08.2021,/monastir-47-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-47-itf/2021/wta-women/,200,31,2021-08-03,2021-08-08
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Concord WTA,02.08.2021,/concord-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/concord-wta/2021/wta-women/,200,31,2021-08-02,2021-08-08
+ITF,WTA,2021,Cairo 25 ITF,28.07.2021,/cairo-25-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-25-itf/2021/wta-women/,200,31,2021-07-28,2021-08-01
+ITF,WTA,2021,Savitaipale ITF,28.07.2021,/savitaipale-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/savitaipale-itf/2021/wta-women/,200,31,2021-07-28,2021-08-01
+ITF,WTA,2021,Grodzisk Mazowiecki ITF,27.07.2021,/grodzisk-mazowiecki-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/grodzisk-mazowiecki-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+ITF,WTA,2021,Versmold ITF,27.07.2021,/versmold-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/versmold-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+ITF,WTA,2021,Cordenons 2 ITF,27.07.2021,/cordenons-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cordenons-2-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+ITF,WTA,2021,Knokke ITF,27.07.2021,/knokke-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/knokke-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+ITF,WTA,2021,Monastir 46 ITF,27.07.2021,/monastir-46-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-46-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+ITF,WTA,2021,Vejle ITF,27.07.2021,/vejle-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/vejle-itf/2021/wta-women/,200,31,2021-07-27,2021-08-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Belgrade WTA,26.07.2021,/belgrade-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/belgrade-wta/2021/wta-women/,200,31,2021-07-26,2021-07-31
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Charleston 3,26.07.2021,/charleston-3/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/charleston-3/2021/wta-women/,200,31,2021-07-26,2021-08-01
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Olympics - Tokyo,24.07.2021,/olympics-tokyo/2021/wta-women/,"100,000 $",64,https://www.tennisexplorer.com/olympics-tokyo/2021/wta-women/,200,64,2021-07-24,2021-07-31
+ITF,WTA,2021,Cairo 24 ITF,21.07.2021,/cairo-24-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-24-itf/2021/wta-women/,200,31,2021-07-21,2021-07-25
+ITF,WTA,2021,Olomouc ITF,20.07.2021,/olomouc-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/olomouc-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+ITF,WTA,2021,Kiev ITF,20.07.2021,/kiev-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kiev-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+ITF,WTA,2021,Les Contamines ITF,20.07.2021,/les-contamines-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/les-contamines-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+ITF,WTA,2021,Amarante ITF,20.07.2021,/amarante-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/amarante-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+ITF,WTA,2021,Don Benito ITF,20.07.2021,/don-benito-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/don-benito-itf/2021/wta-women/,200,31,2021-07-20,2021-07-24
+ITF,WTA,2021,Monastir 45 ITF,20.07.2021,/monastir-45-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-45-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+ITF,WTA,2021,Moscow 6 ITF,20.07.2021,/moscow-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/moscow-6-itf/2021/wta-women/,200,31,2021-07-20,2021-07-25
+Other (not in round one),WTA,2021,Palermo,19.07.2021,/palermo/2021/wta-women/,"189,708 €",32,https://www.tennisexplorer.com/palermo/2021/wta-women/,200,31,2021-07-19,2021-07-25
+ITF,WTA,2021,Telavi 3 ITF,19.07.2021,/telavi-3-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/telavi-3-itf/2021/wta-women/,200,47,2021-07-19,2021-07-26
+ITF,WTA,2021,Evansville ITF,14.07.2021,/evansville-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/evansville-itf/2021/wta-women/,200,31,2021-07-14,2021-07-18
+ITF,WTA,2021,Astana 14 ITF,13.07.2021,/astana-14-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/astana-14-itf/2021/wta-women/,200,31,2021-07-13,2021-07-18
+ITF,WTA,2021,Biarritz ITF,13.07.2021,/biarritz-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/biarritz-itf/2021/wta-women/,200,31,2021-07-13,2021-07-18
+ITF,WTA,2021,Vitoria-Gasteiz ITF,13.07.2021,/vitoria-gasteiz-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/vitoria-gasteiz-itf/2021/wta-women/,200,31,2021-07-13,2021-07-18
+ITF,WTA,2021,Almada ITF,13.07.2021,/almada-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/almada-itf/2021/wta-women/,200,31,2021-07-13,2021-07-18
+ITF,WTA,2021,Monastir 44 ITF,13.07.2021,/monastir-44-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-44-itf/2021/wta-women/,200,31,2021-07-13,2021-07-18
+ITF,WTA,2021,Tarvisio ITF,12.07.2021,/tarvisio-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/tarvisio-itf/2021/wta-women/,200,31,2021-07-12,2021-07-18
+ITF,WTA,2021,Telavi 2 ITF,12.07.2021,/telavi-2-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/telavi-2-itf/2021/wta-women/,200,47,2021-07-12,2021-07-18
+Other (not in round one),WTA,2021,National Championship,11.07.2021,/national-championship/2021/wta-women/,"10,000 $",0,https://www.tennisexplorer.com/national-championship/2021/wta-women/,200,0,,
+Other (not in round one),WTA,2021,Hamburg WTA,06.07.2021,/hamburg-wta/2021/wta-women/,"189,708 €",28,https://www.tennisexplorer.com/hamburg-wta/2021/wta-women/,200,27,2021-07-06,2021-07-11
+ITF,WTA,2021,Contrexeville ITF,06.07.2021,/contrexeville-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/contrexeville-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+ITF,WTA,2021,Amstelveen ITF,06.07.2021,/amstelveen-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/amstelveen-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+ITF,WTA,2021,Nur-Sultan ITF,06.07.2021,/nur-sultan-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/nur-sultan-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+ITF,WTA,2021,Turin ITF,06.07.2021,/turin-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/turin-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+ITF,WTA,2021,Monastir 43 ITF,06.07.2021,/monastir-43-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-43-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+ITF,WTA,2021,Prokuplje 2 ITF,06.07.2021,/prokuplje-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/prokuplje-2-itf/2021/wta-women/,200,31,2021-07-06,2021-07-11
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Bastad WTA,05.07.2021,/bastad-wta/2021/wta-women/,"115,000 $",32,https://www.tennisexplorer.com/bastad-wta/2021/wta-women/,200,31,2021-07-05,2021-07-10
+ITF,WTA,2021,Lisbon ITF,05.07.2021,/lisbon-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/lisbon-itf/2021/wta-women/,200,31,2021-07-05,2021-07-11
+ITF,WTA,2021,Montpellier ITF,29.06.2021,/montpellier-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/montpellier-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Haag 2 ITF,29.06.2021,/haag-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/haag-2-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Palma del Rio ITF,29.06.2021,/palma-del-rio-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/palma-del-rio-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Antalya 49 ITF,29.06.2021,/antalya-49-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-49-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Monastir 42 ITF,29.06.2021,/monastir-42-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-42-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Prokuplje ITF,29.06.2021,/prokuplje-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/prokuplje-itf/2021/wta-women/,200,31,2021-06-29,2021-07-04
+ITF,WTA,2021,Wroclaw ITF,28.06.2021,/wroclaw-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/wroclaw-itf/2021/wta-women/,200,47,2021-06-28,2021-07-04
+Other (not in round one),WTA,2021,Austrian Championship,27.06.2021,/austrian-championship/2021/wta-women/,"20,000 $",28,https://www.tennisexplorer.com/austrian-championship/2021/wta-women/,200,27,2021-06-27,2021-07-03
+ITF,WTA,2021,Charleston 3 ITF,23.06.2021,/charleston-3-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/charleston-3-itf/2021/wta-women/,200,31,2021-06-23,2021-06-27
+ITF,WTA,2021,Perigueux ITF,22.06.2021,/perigueux-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/perigueux-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,Porto 3 ITF,22.06.2021,/porto-3-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/porto-3-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,Alkmaar ITF,22.06.2021,/alkmaar-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/alkmaar-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,Antalya 45 ITF,22.06.2021,/antalya-45-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-45-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,L'Aquila ITF,22.06.2021,/l-aquila-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/l-aquila-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,Monastir 41 ITF,22.06.2021,/monastir-41-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-41-itf/2021/wta-women/,200,31,2021-06-22,2021-06-27
+ITF,WTA,2021,Klosters ITF,21.06.2021,/klosters-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/klosters-itf/2021/wta-women/,200,47,2021-06-21,2021-06-27
+Other (not in round one),WTA,2021,Bad Homburg WTA,20.06.2021,/bad-homburg-wta/2021/wta-women/,"189,708 €",32,https://www.tennisexplorer.com/bad-homburg-wta/2021/wta-women/,200,31,2021-06-20,2021-06-26
+ITF,WTA,2021,Nottingham 3 ITF,15.06.2021,/nottingham-3-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/nottingham-3-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Stare Splavy ITF,15.06.2021,/stare-splavy-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/stare-splavy-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Denain ITF,15.06.2021,/denain-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/denain-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Figueira Da Foz ITF,15.06.2021,/figueira-da-foz-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/figueira-da-foz-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Madrid 9 ITF,15.06.2021,/madrid-9-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/madrid-9-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Sumter ITF,15.06.2021,/sumter-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/sumter-itf/2021/wta-women/,200,31,2021-06-15,2021-06-19
+ITF,WTA,2021,Antalya 44 ITF,15.06.2021,/antalya-44-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-44-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Monastir 40 ITF,15.06.2021,/monastir-40-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-40-itf/2021/wta-women/,200,31,2021-06-15,2021-06-20
+ITF,WTA,2021,Jonkoping ITF,14.06.2021,/jonkoping-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/jonkoping-itf/2021/wta-women/,200,31,2021-06-14,2021-06-19
+ITF,WTA,2021,Madrid 2 ITF,09.06.2021,/madrid-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/madrid-2-itf/2021/wta-women/,200,31,2021-06-09,2021-06-13
+ITF,WTA,2021,Montemor-O-Novo ITF,08.06.2021,/montemor-o-novo-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/montemor-o-novo-itf/2021/wta-women/,200,31,2021-06-08,2021-06-13
+ITF,WTA,2021,Santo Domingo 2 ITF,08.06.2021,/santo-domingo-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santo-domingo-2-itf/2021/wta-women/,200,31,2021-06-08,2021-06-13
+ITF,WTA,2021,Antalya 43 ITF,08.06.2021,/antalya-43-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-43-itf/2021/wta-women/,200,31,2021-06-08,2021-06-13
+ITF,WTA,2021,Heraklion 4 ITF,08.06.2021,/heraklion-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-4-itf/2021/wta-women/,200,31,2021-06-08,2021-06-13
+ITF,WTA,2021,Monastir 39 ITF,08.06.2021,/monastir-39-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-39-itf/2021/wta-women/,200,31,2021-06-08,2021-06-13
+ITF,WTA,2021,Vilnius ITF,08.06.2021,/vilnius-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/vilnius-itf/2021/wta-women/,200,31,2021-06-08,2021-06-12
+Other (not in round one),WTA,2021,Bol WTA,07.06.2021,/bol-wta/2021/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/bol-wta/2021/wta-women/,200,31,2021-06-07,2021-06-12
+ITF,WTA,2021,Grado ITF,01.06.2021,/grado-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/grado-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Kazan 4 ITF,01.06.2021,/kazan-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kazan-4-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Otocec 2 ITF,01.06.2021,/otocec-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/otocec-2-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Santo Domingo ITF,01.06.2021,/santo-domingo-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/santo-domingo-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Antalya 42 ITF,01.06.2021,/antalya-42-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-42-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Banja Luka ITF,01.06.2021,/banja-luka-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/banja-luka-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Heraklion 3 ITF,01.06.2021,/heraklion-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-3-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Monastir 38 ITF,01.06.2021,/monastir-38-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-38-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+ITF,WTA,2021,Shymkent 6 ITF,01.06.2021,/shymkent-6-itf/2021/wta-women/,"10,000 $",32,https://www.tennisexplorer.com/shymkent-6-itf/2021/wta-women/,200,31,2021-06-01,2021-06-06
+"WTA 125 (inferred: prize 100-130k, draw 32)",WTA,2021,Bundesliga - women,30.05.2021,/bundesliga-women/2021/wta-women/,"100,000 $",257,https://www.tennisexplorer.com/bundesliga-women/2021/wta-women/,200,475,2021-05-30,2021-12-06
+ITF,WTA,2021,Liepaja ITF,26.05.2021,/liepaja-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/liepaja-itf/2021/wta-women/,200,31,2021-05-26,2021-05-30
+ITF,WTA,2021,Otocec ITF,25.05.2021,/otocec-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/otocec-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Antalya 21 ITF,25.05.2021,/antalya-21-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-21-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Heraklion 2 ITF,25.05.2021,/heraklion-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-2-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Monastir 37 ITF,25.05.2021,/monastir-37-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-37-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Santa Margarita de Montbui ITF,25.05.2021,/santa-margarita-de-montbui-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/santa-margarita-de-montbui-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Shymkent ITF,25.05.2021,/shymkent-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+ITF,WTA,2021,Sibenik 2 ITF,25.05.2021,/sibenik-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sibenik-2-itf/2021/wta-women/,200,31,2021-05-25,2021-05-30
+Other (not in round one),WTA,2021,Strasbourg,23.05.2021,/strasbourg/2021/wta-women/,"189,708 €",32,https://www.tennisexplorer.com/strasbourg/2021/wta-women/,200,31,2021-05-23,2021-05-29
+ITF,WTA,2021,Sibenik ITF,19.05.2021,/sibenik-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sibenik-itf/2021/wta-women/,200,31,2021-05-19,2021-05-23
+ITF,WTA,2021,Platja D'Aro ITF,18.05.2021,/platja-d-aro-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/platja-d-aro-itf/2021/wta-women/,200,31,2021-05-18,2021-05-23
+ITF,WTA,2021,Antalya 20 ITF,18.05.2021,/antalya-20-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-20-itf/2021/wta-women/,200,31,2021-05-18,2021-05-23
+ITF,WTA,2021,Heraklion ITF,18.05.2021,/heraklion-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/heraklion-itf/2021/wta-women/,200,31,2021-05-18,2021-05-23
+ITF,WTA,2021,Monastir 36 ITF,18.05.2021,/monastir-36-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-36-itf/2021/wta-women/,200,31,2021-05-18,2021-05-23
+ITF,WTA,2021,Tbilisi ITF,18.05.2021,/tbilisi-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/tbilisi-itf/2021/wta-women/,200,31,2021-05-18,2021-05-23
+ITF,WTA,2021,Pelham ITF,17.05.2021,/pelham-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/pelham-itf/2021/wta-women/,200,47,2021-05-17,2021-05-23
+Other (not in round one),WTA,2021,Parma,16.05.2021,/parma/2021/wta-women/,"189,708 €",32,https://www.tennisexplorer.com/parma/2021/wta-women/,200,31,2021-05-16,2021-05-22
+ITF,WTA,2021,Bonita Springs ITF,12.05.2021,/bonita-springs-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/bonita-springs-itf/2021/wta-women/,200,31,2021-05-12,2021-05-16
+ITF,WTA,2021,La Bisbal ITF,11.05.2021,/la-bisbal-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/la-bisbal-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Saint-Gaudens ITF,11.05.2021,/saint-gaudens-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/saint-gaudens-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Salinas 2 ITF,11.05.2021,/salinas-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/salinas-2-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Antalya 19 ITF,11.05.2021,/antalya-19-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-19-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Jerusalem ITF,11.05.2021,/jerusalem-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/jerusalem-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Monastir 35 ITF,11.05.2021,/monastir-35-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-35-itf/2021/wta-women/,200,31,2021-05-11,2021-05-16
+ITF,WTA,2021,Naples 3 ITF,05.05.2021,/naples-3-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/naples-3-itf/2021/wta-women/,200,31,2021-05-05,2021-05-09
+ITF,WTA,2021,Cairo 23 ITF,05.05.2021,/cairo-23-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-23-itf/2021/wta-women/,200,31,2021-05-05,2021-05-09
+ITF,WTA,2021,Charleston ITF,04.05.2021,/charleston-itf/2021/wta-women/,"100,000 $",32,https://www.tennisexplorer.com/charleston-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Prague 2 ITF,04.05.2021,/prague-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/prague-2-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Salinas ITF,04.05.2021,/salinas-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/salinas-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Antalya 18 ITF,04.05.2021,/antalya-18-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-18-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Monastir 34 ITF,04.05.2021,/monastir-34-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-34-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Ramat Hasharon ITF,04.05.2021,/ramat-hasharon-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/ramat-hasharon-itf/2021/wta-women/,200,31,2021-05-04,2021-05-09
+ITF,WTA,2021,Saint-Malo ITF,03.05.2021,/saint-malo-itf/2021/wta-women/,"92,742 €",32,https://www.tennisexplorer.com/saint-malo-itf/2021/wta-women/,200,31,2021-05-03,2021-05-09
+Other (not in round one),WTA,2021,Rome - pre-qualification,03.05.2021,/rome-pre-qualification/2021/wta-women/,-,8,https://www.tennisexplorer.com/rome-pre-qualification/2021/wta-women/,200,6,2021-05-03,2021-05-04
+ITF,WTA,2021,Cairo 22 ITF,28.04.2021,/cairo-22-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-22-itf/2021/wta-women/,200,31,2021-04-28,2021-05-02
+ITF,WTA,2021,Charlottesville ITF,27.04.2021,/charlottesville-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/charlottesville-itf/2021/wta-women/,200,31,2021-04-27,2021-05-02
+ITF,WTA,2021,Zagreb ITF,27.04.2021,/zagreb-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/zagreb-itf/2021/wta-women/,200,31,2021-04-27,2021-05-02
+ITF,WTA,2021,Oeiras 4 ITF,27.04.2021,/oeiras-4-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/oeiras-4-itf/2021/wta-women/,200,47,2021-04-27,2021-05-02
+ITF,WTA,2021,Antalya 17 ITF,27.04.2021,/antalya-17-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-17-itf/2021/wta-women/,200,31,2021-04-27,2021-05-02
+ITF,WTA,2021,Monastir 33 ITF,27.04.2021,/monastir-33-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-33-itf/2021/wta-women/,200,31,2021-04-27,2021-05-02
+ITF,WTA,2021,Káhira 21 ITF,21.04.2021,/kahira-21-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/kahira-21-itf/2021/wta-women/,200,31,2021-04-21,2021-04-25
+ITF,WTA,2021,Antalya 16 ITF,20.04.2021,/antalya-16-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-16-itf/2021/wta-women/,200,31,2021-04-20,2021-04-25
+ITF,WTA,2021,Monastir 32 ITF,20.04.2021,/monastir-32-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-32-itf/2021/wta-women/,200,31,2021-04-20,2021-04-25
+ITF,WTA,2021,Oeiras 3 ITF,19.04.2021,/oeiras-3-itf/2021/wta-women/,"25,000 $",48,https://www.tennisexplorer.com/oeiras-3-itf/2021/wta-women/,200,47,2021-04-19,2021-04-25
+Exhibition/other team,WTA,2021,UTR Pro Tennis Series 5,19.04.2021,/utr-pro-tennis-series-5/2021/wta-women/,"25,000 $",265,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2021/wta-women/,200,1272,2021-04-19,2021-12-19
+ITF,WTA,2021,Cairo 20 ITF,14.04.2021,/cairo-20-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-20-itf/2021/wta-women/,200,31,2021-04-14,2021-04-18
+ITF,WTA,2021,Shymkent 2 ITF,14.04.2021,/shymkent-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-2-itf/2021/wta-women/,200,31,2021-04-14,2021-04-18
+ITF,WTA,2021,Calvi ITF,13.04.2021,/calvi-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/calvi-itf/2021/wta-women/,200,31,2021-04-13,2021-04-18
+ITF,WTA,2021,Antalya 15 ITF,13.04.2021,/antalya-15-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-15-itf/2021/wta-women/,200,31,2021-04-13,2021-04-18
+ITF,WTA,2021,Monastir 31 ITF,13.04.2021,/monastir-31-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-31-itf/2021/wta-women/,200,31,2021-04-13,2021-04-18
+Other (not in round one),WTA,2021,Oeiras WTA,12.04.2021,/oeiras-wta/2021/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/oeiras-wta/2021/wta-women/,200,47,2021-04-12,2021-04-18
+ITF,WTA,2021,Sharm El Sheikh 10 ITF,07.04.2021,/sharm-el-sheikh-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-10-itf/2021/wta-women/,200,31,2021-04-07,2021-04-11
+ITF,WTA,2021,Cordoba 2 ITF,06.04.2021,/cordoba-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/cordoba-2-itf/2021/wta-women/,200,31,2021-04-06,2021-04-11
+ITF,WTA,2021,Antalya 14 ITF,06.04.2021,/antalya-14-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-14-itf/2021/wta-women/,200,31,2021-04-06,2021-04-11
+ITF,WTA,2021,Monastir 30 ITF,06.04.2021,/monastir-30-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-30-itf/2021/wta-women/,200,31,2021-04-06,2021-04-11
+ITF,WTA,2021,Bellinzona ITF,05.04.2021,/bellinzona-itf/2021/wta-women/,"60,000 $",48,https://www.tennisexplorer.com/bellinzona-itf/2021/wta-women/,200,47,2021-04-05,2021-04-11
+ITF,WTA,2021,Sharm El Sheikh 9 ITF,31.03.2021,/sharm-el-sheikh-9-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-9-itf/2021/wta-women/,200,31,2021-03-31,2021-04-04
+ITF,WTA,2021,Villa Maria ITF,30.03.2021,/villa-maria-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/villa-maria-itf/2021/wta-women/,200,31,2021-03-30,2021-04-04
+ITF,WTA,2021,Antalya 13 ITF,30.03.2021,/antalya-13-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-13-itf/2021/wta-women/,200,31,2021-03-30,2021-04-04
+ITF,WTA,2021,Monastir 29 ITF,30.03.2021,/monastir-29-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-29-itf/2021/wta-women/,200,31,2021-03-30,2021-04-04
+ITF,WTA,2021,Dubaj 2 ITF,29.03.2021,/dubaj-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/dubaj-2-itf/2021/wta-women/,200,31,2021-03-29,2021-04-03
+ITF,WTA,2021,Antalya 12 ITF,24.03.2021,/antalya-12-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-12-itf/2021/wta-women/,200,31,2021-03-24,2021-03-28
+ITF,WTA,2021,Sharm El Sheikh 8 ITF,24.03.2021,/sharm-el-sheikh-8-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-8-itf/2021/wta-women/,200,31,2021-03-24,2021-03-28
+ITF,WTA,2021,Buenos Aires 14 ITF,23.03.2021,/buenos-aires-14-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/buenos-aires-14-itf/2021/wta-women/,200,31,2021-03-23,2021-03-28
+ITF,WTA,2021,Bratislava 4 ITF,23.03.2021,/bratislava-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bratislava-4-itf/2021/wta-women/,200,31,2021-03-23,2021-03-28
+ITF,WTA,2021,Le Havre ITF,23.03.2021,/le-havre-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/le-havre-itf/2021/wta-women/,200,31,2021-03-23,2021-03-28
+ITF,WTA,2021,Monastir 28 ITF,23.03.2021,/monastir-28-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-28-itf/2021/wta-women/,200,31,2021-03-23,2021-03-28
+ITF,WTA,2021,Sharm El Sheikh 7 ITF,17.03.2021,/sharm-el-sheikh-7-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-7-itf/2021/wta-women/,200,31,2021-03-17,2021-03-21
+ITF,WTA,2021,Antalya 11 ITF,16.03.2021,/antalya-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-11-itf/2021/wta-women/,200,31,2021-03-16,2021-03-21
+ITF,WTA,2021,Bratislava 3 ITF,16.03.2021,/bratislava-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/bratislava-3-itf/2021/wta-women/,200,31,2021-03-16,2021-03-21
+ITF,WTA,2021,Gonesse ITF,16.03.2021,/gonesse-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/gonesse-itf/2021/wta-women/,200,31,2021-03-16,2021-03-21
+ITF,WTA,2021,Monastir 27 ITF,16.03.2021,/monastir-27-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-27-itf/2021/wta-women/,200,31,2021-03-16,2021-03-21
+ITF,WTA,2021,Kazaň ITF,10.03.2021,/kazan-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/kazan-itf/2021/wta-women/,200,31,2021-03-10,2021-03-14
+ITF,WTA,2021,Manacor 5 ITF,10.03.2021,/manacor-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-5-itf/2021/wta-women/,200,31,2021-03-10,2021-03-14
+ITF,WTA,2021,Sharm El Sheikh 6 ITF,10.03.2021,/sharm-el-sheikh-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-6-itf/2021/wta-women/,200,31,2021-03-10,2021-03-14
+ITF,WTA,2021,Pune 3 ITF,09.03.2021,/pune-3-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/pune-3-itf/2021/wta-women/,200,31,2021-03-09,2021-03-14
+ITF,WTA,2021,Amiens ITF,09.03.2021,/amiens-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/amiens-itf/2021/wta-women/,200,31,2021-03-09,2021-03-14
+ITF,WTA,2021,Antalya 10 ITF,09.03.2021,/antalya-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-10-itf/2021/wta-women/,200,31,2021-03-09,2021-03-14
+ITF,WTA,2021,Monastir 26 ITF,09.03.2021,/monastir-26-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-26-itf/2021/wta-women/,200,31,2021-03-09,2021-03-14
+ITF,WTA,2021,Sharm El Sheikh 5 ITF,03.03.2021,/sharm-el-sheikh-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-5-itf/2021/wta-women/,200,31,2021-03-03,2021-03-07
+ITF,WTA,2021,Manacor 4 ITF,02.03.2021,/manacor-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/manacor-4-itf/2021/wta-women/,200,31,2021-03-02,2021-03-07
+ITF,WTA,2021,Newport Beach ITF,02.03.2021,/newport-beach-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/newport-beach-itf/2021/wta-women/,200,31,2021-03-02,2021-03-07
+ITF,WTA,2021,Antalya 9 ITF,02.03.2021,/antalya-9-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-9-itf/2021/wta-women/,200,31,2021-03-02,2021-03-07
+ITF,WTA,2021,Monastir 25 ITF,02.03.2021,/monastir-25-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-25-itf/2021/wta-women/,200,31,2021-03-02,2021-03-07
+ITF,WTA,2021,New Delhi 3 ITF,02.03.2021,/new-delhi-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/new-delhi-3-itf/2021/wta-women/,200,31,2021-03-02,2021-03-07
+Exhibition/other team,WTA,2021,UTR Pro Tennis Tour,01.03.2021,/utr-pro-tennis-tour/2021/wta-women/,"25,000 $",28,https://www.tennisexplorer.com/utr-pro-tennis-tour/2021/wta-women/,200,104,2021-03-01,2021-03-14
+Other (not in round one),WTA,2021,UK Pro Series,01.03.2021,/uk-pro-series/2021/wta-women/,"10,000 $",48,https://www.tennisexplorer.com/uk-pro-series/2021/wta-women/,200,335,2021-03-01,2021-11-14
+ITF,WTA,2021,Sharm El Sheikh 4 ITF,24.02.2021,/sharm-el-sheikh-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-4-itf/2021/wta-women/,200,31,2021-02-24,2021-02-28
+ITF,WTA,2021,Boca Raton ITF,23.02.2021,/boca-raton-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/boca-raton-itf/2021/wta-women/,200,31,2021-02-23,2021-02-28
+ITF,WTA,2021,Moscow ITF,23.02.2021,/moscow-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/moscow-itf/2021/wta-women/,200,31,2021-02-23,2021-02-28
+ITF,WTA,2021,Poitiers 2 ITF,23.02.2021,/poitiers-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/poitiers-2-itf/2021/wta-women/,200,31,2021-02-23,2021-02-28
+ITF,WTA,2021,Antalya 8 ITF,23.02.2021,/antalya-8-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-8-itf/2021/wta-women/,200,31,2021-02-23,2021-02-28
+ITF,WTA,2021,Monastir 24 ITF,23.02.2021,/monastir-24-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-24-itf/2021/wta-women/,200,31,2021-02-23,2021-02-28
+ITF,WTA,2021,Orlando 4 ITF,17.02.2021,/orlando-4-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/orlando-4-itf/2021/wta-women/,200,31,2021-02-17,2021-02-21
+ITF,WTA,2021,Sharm El Sheikh 3 ITF,17.02.2021,/sharm-el-sheikh-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-3-itf/2021/wta-women/,200,31,2021-02-17,2021-02-21
+ITF,WTA,2021,Altenkirchen ITF,16.02.2021,/altenkirchen-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/altenkirchen-itf/2021/wta-women/,200,31,2021-02-16,2021-02-21
+ITF,WTA,2021,Potchefstroom 2 ITF,16.02.2021,/potchefstroom-2-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/potchefstroom-2-itf/2021/wta-women/,200,31,2021-02-16,2021-02-21
+ITF,WTA,2021,Antalya 7 ITF,16.02.2021,/antalya-7-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-7-itf/2021/wta-women/,200,31,2021-02-16,2021-02-21
+ITF,WTA,2021,Monastir 23 ITF,16.02.2021,/monastir-23-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-23-itf/2021/wta-women/,200,31,2021-02-16,2021-02-21
+ITF,WTA,2021,Sharm El Sheikh 2 ITF,10.02.2021,/sharm-el-sheikh-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-2-itf/2021/wta-women/,200,31,2021-02-10,2021-02-14
+ITF,WTA,2021,Grenoble ITF,09.02.2021,/grenoble-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/grenoble-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+ITF,WTA,2021,Potchefstroom ITF,09.02.2021,/potchefstroom-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/potchefstroom-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+ITF,WTA,2021,Antalya 6 ITF,09.02.2021,/antalya-6-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-6-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+ITF,WTA,2021,Monastir 22 ITF,09.02.2021,/monastir-22-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-22-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+ITF,WTA,2021,Shymkent 11 ITF,09.02.2021,/shymkent-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-11-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+ITF,WTA,2021,Villena ITF,09.02.2021,/villena-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/villena-itf/2021/wta-women/,200,31,2021-02-09,2021-02-14
+Exhibition/other team,WTA,2021,UTR Pro Tennis Series 4,08.02.2021,/utr-pro-tennis-series-4/2021/wta-women/,"25,000 $",67,https://www.tennisexplorer.com/utr-pro-tennis-series-4/2021/wta-women/,200,256,2021-02-08,2021-06-13
+ITF,WTA,2021,Antalya 5 ITF,03.02.2021,/antalya-5-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-5-itf/2021/wta-women/,200,31,2021-02-03,2021-02-07
+ITF,WTA,2021,Sharm El Sheikh ITF,03.02.2021,/sharm-el-sheikh-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/sharm-el-sheikh-itf/2021/wta-women/,200,31,2021-02-03,2021-02-07
+ITF,WTA,2021,Manacor 3 ITF,02.02.2021,/manacor-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-3-itf/2021/wta-women/,200,31,2021-02-02,2021-02-07
+ITF,WTA,2021,Monastir 21 ITF,02.02.2021,/monastir-21-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-21-itf/2021/wta-women/,200,31,2021-02-02,2021-02-07
+ITF,WTA,2021,Shymkent 10 ITF,02.02.2021,/shymkent-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/shymkent-10-itf/2021/wta-women/,200,31,2021-02-02,2021-02-07
+ITF,WTA,2021,Antalya 4 ITF,30.01.2021,/antalya-4-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-4-itf/2021/wta-women/,200,28,2021-01-30,2021-02-01
+Other (not in round one),WTA,2021,A Day at the Drive (Adelaide),29.01.2021,/a-day-at-the-drive-adelaide/2021/wta-women/,"100,000 $",4,https://www.tennisexplorer.com/a-day-at-the-drive-adelaide/2021/wta-women/,200,2,2021-01-29,2021-01-29
+ITF,WTA,2021,Rome (USA) ITF,27.01.2021,/rome-usa-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/rome-usa-itf/2021/wta-women/,200,31,2021-01-27,2021-01-31
+ITF,WTA,2021,Cairo 19 ITF,27.01.2021,/cairo-19-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-19-itf/2021/wta-women/,200,31,2021-01-27,2021-01-31
+ITF,WTA,2021,Andrezieux-Boutheon ITF,26.01.2021,/andrezieux-boutheon-itf/2021/wta-women/,"60,000 $",32,https://www.tennisexplorer.com/andrezieux-boutheon-itf/2021/wta-women/,200,31,2021-01-26,2021-01-31
+ITF,WTA,2021,Manacor 2 ITF,26.01.2021,/manacor-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-2-itf/2021/wta-women/,200,31,2021-01-26,2021-01-31
+ITF,WTA,2021,Cairo 11 ITF,20.01.2021,/cairo-11-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-11-itf/2021/wta-women/,200,31,2021-01-20,2021-01-24
+ITF,WTA,2021,Antalya 3 ITF,19.01.2021,/antalya-3-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-3-itf/2021/wta-women/,200,31,2021-01-19,2021-01-25
+ITF,WTA,2021,Manacor ITF,19.01.2021,/manacor-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/manacor-itf/2021/wta-women/,200,31,2021-01-19,2021-01-24
+ITF,WTA,2021,Fujairah ITF,18.01.2021,/fujairah-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/fujairah-itf/2021/wta-women/,200,31,2021-01-18,2021-01-23
+Exhibition/other team,WTA,2021,UTR Pro Tennis Series,18.01.2021,/utr-pro-tennis-series/2021/wta-women/,"10,000 $",89,https://www.tennisexplorer.com/utr-pro-tennis-series/2021/wta-women/,200,483,2021-01-18,2021-12-12
+ITF,WTA,2021,Hamburg ITF,12.01.2021,/hamburg-itf/2021/wta-women/,"25,000 $",32,https://www.tennisexplorer.com/hamburg-itf/2021/wta-women/,200,31,2021-01-12,2021-01-17
+ITF,WTA,2021,Antalya 2 ITF,12.01.2021,/antalya-2-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-2-itf/2021/wta-women/,200,31,2021-01-12,2021-01-17
+ITF,WTA,2021,Cairo 10 ITF,12.01.2021,/cairo-10-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-10-itf/2021/wta-women/,200,31,2021-01-12,2021-01-17
+ITF,WTA,2021,Monastir 18 ITF,12.01.2021,/monastir-18-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-18-itf/2021/wta-women/,200,16,2021-01-12,2021-01-13
+Exhibition/other team,WTA,2021,UTR Pro Match Series,10.01.2021,/utr-pro-match-series/2021/wta-women/,"10,000 $",367,https://www.tennisexplorer.com/utr-pro-match-series/2021/wta-women/,200,1674,2021-01-01,2021-12-31
+ITF,WTA,2021,Antalya ITF,06.01.2021,/antalya-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/antalya-itf/2021/wta-women/,200,31,2021-01-05,2021-01-10
+ITF,WTA,2021,Cairo 9 ITF,05.01.2021,/cairo-9-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/cairo-9-itf/2021/wta-women/,200,31,2021-01-05,2021-01-10
+ITF,WTA,2021,Monastir 17 ITF,05.01.2021,/monastir-17-itf/2021/wta-women/,"15,000 $",32,https://www.tennisexplorer.com/monastir-17-itf/2021/wta-women/,200,31,2021-01-05,2021-01-10

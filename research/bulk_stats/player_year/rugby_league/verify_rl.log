@@ -1,0 +1,114 @@
+=== CHECK 1a: NRL.com, per team-match: player sums vs final score / team scoring / team stats ===
+            competition  year  team_matches  points_eq_score  tries_eq_team_tries  conversions_eq  penalty_goals_eq  fg1_eq  fg2_eq  points_sum_players  score_sum
+                    NRL  2021           402              396                  398             399               400     402     402              9213.0     9071.0
+                    NRL  2022           402              402                  402             402               402     402     402              8724.0     8724.0
+                    NRL  2023           426              426                  426             426               426     426     426              9646.0     9646.0
+                    NRL  2024           426              426                  426             426               426     426     426              9962.0     9962.0
+                    NRL  2025           426              426                  426             426               426     426     426              9853.0     9853.0
+                    NRL  2026           426              426                  426             426               426     426     426             10167.0    10167.0
+                   NRLW  2022            72               72                   72              72                72      72      72              1295.0     1295.0
+                   NRLW  2023            96               96                   96              96                96      96      96              1966.0     1966.0
+                   NRLW  2024            96               96                   96              96                96      96      96              1898.0     1898.0
+                   NRLW  2025           142              142                  142             142               142     142     142              2812.0     2812.0
+                   NRLW  2026           142              142                  142             142               142     142     142              3176.0     3176.0
+        State of Origin  2021             6                6                    6               6                 6       6       6               120.0      120.0
+        State of Origin  2022             6                6                    6               6                 6       6       6               116.0      116.0
+        State of Origin  2023             6                6                    6               6                 6       6       6               116.0      116.0
+        State of Origin  2024             6                6                    6               6                 6       6       6               122.0      122.0
+        State of Origin  2025             6                6                    6               6                 6       6       6               110.0      110.0
+        State of Origin  2026             6                6                    6               6                 6       6       6               152.0      152.0
+Women's State of Origin  2021             2                2                    2               2                 2       2       2                14.0       14.0
+Women's State of Origin  2022             2                2                    2               2                 2       2       2                34.0       34.0
+Women's State of Origin  2023             4                4                    4               4                 4       4       4                60.0       60.0
+Women's State of Origin  2024             6                6                    6               6                 6       6       6                83.0       83.0
+Women's State of Origin  2025             6                6                    6               6                 6       6       6               108.0      108.0
+Women's State of Origin  2026             6                6                    6               6                 6       6       6                57.0       57.0
+team-matches with points != score or tries != team tries: 10 of 3118
+--- NRL.com player sums vs nrlcom_team_match_stats (long form), per stat: team-matches equal / compared ---
+          team_stat             player_col  compared  equal  differ  net_player_minus_team
+     All Run Metres           allRunMetres      3112      0    3112               -26382.0
+           All Runs                allRuns      3112   3108       4                 -462.0
+ Kick Return Metres       kickReturnMetres      3112     59    3053                -7678.0
+        Line Breaks             lineBreaks      3112   3108       4                   -5.0
+Post Contact Metres      postContactMetres      3112      0    3112               -23762.0
+      Tackle Breaks           tackleBreaks      3112   3108       4                  -95.0
+Ineffective Tackles     ineffectiveTackles      3112   3108       4                   -8.0
+         Intercepts             intercepts      1730   1729       1                   -1.0
+     Missed Tackles          missedTackles      3112   3108       4                 -103.0
+       Tackles Made            tacklesMade      3112   3105       7                 -920.0
+              Bombs              bombKicks      3110   3106       4                  -15.0
+   Forced Drop Outs     forcedDropOutKicks      2844   2840       4                   -8.0
+           Grubbers           grubberKicks      3110   3106       4                  -20.0
+     Kicking Metres             kickMetres      3112    530    2582                -6038.0
+              Kicks                  kicks      3112   3108       4                  -74.0
+             Errors                 errors      3112   3108       4                  -29.0
+   Inside 10 Metres offsideWithinTenMetres      1928   1927       1                   -1.0
+         On Reports               onReport      2452   2452       0                    0.0
+ Penalties Conceded              penalties      3112   3106       6                   -7.0
+ Ruck Infringements      ruckInfringements      2490   2487       3                   -8.0
+          Send Offs               sendOffs        72     72       0                    0.0
+           Sin Bins                sinBins      1096   1095       1                   -1.0
+       Dummy Passes            dummyPasses      3112   3108       4                  -18.0
+           Offloads               offloads      3112   3108       4                   -8.0
+           Receipts               receipts      3112   3106       6                -1196.0
+       Total Passes                 passes      3112   3108       4                 -670.0
+=== CHECK 1b: output nrlcom_player_year summed per competition-year == sum of the game-level rows ===
+output minus game-level sums, max abs: 0.0
+=== CHECK 1c: RLP player scoring (tries 4, goals 2, FG 1, FG-2 2) vs team score, per competition-year ===
+            competition year  team_matches  points_eq_score  pct_equal  sum_diff
+   Men's Internationals 2021            24               24      100.0       0.0
+   Men's Internationals 2022           108              108      100.0       0.0
+   Men's Internationals 2023            78               78      100.0       0.0
+   Men's Internationals 2024            76               76      100.0       0.0
+   Men's Internationals 2025            64               64      100.0       0.0
+   Men's Internationals 2026            76               75       98.7      -4.0
+                    NRL 2021           402              400       99.5      -8.0
+                    NRL 2022           402              399       99.3     -12.0
+                    NRL 2023           426              424       99.5      -8.0
+                    NRL 2024           426              420       98.6     -24.0
+                    NRL 2025           426              418       98.1     -32.0
+                    NRL 2026           426              421       98.8     -20.0
+                   NRLW 2022            72               72      100.0       0.0
+                   NRLW 2023            96               96      100.0       0.0
+                   NRLW 2024            96               96      100.0       0.0
+                   NRLW 2025           142              142      100.0       0.0
+                   NRLW 2026           142              141       99.3      -4.0
+        State of Origin 2021             6                6      100.0       0.0
+        State of Origin 2022             6                6      100.0       0.0
+        State of Origin 2023             6                6      100.0       0.0
+        State of Origin 2024             6                6      100.0       0.0
+        State of Origin 2025             6                6      100.0       0.0
+        State of Origin 2026             6                6      100.0       0.0
+           Super League 2021           276              276      100.0       0.0
+           Super League 2022           334              334      100.0       0.0
+           Super League 2023           332              331       99.7      -4.0
+           Super League 2024           334              332       99.4      -8.0
+           Super League 2025           332              332      100.0       0.0
+           Super League 2026           388              386       99.5      -8.0
+           Super League  NaN             2                2      100.0       0.0
+Women's State of Origin 2021             2                2      100.0       0.0
+Women's State of Origin 2022             2                2      100.0       0.0
+Women's State of Origin 2023             4                4      100.0       0.0
+Women's State of Origin 2024             6                6      100.0       0.0
+Women's State of Origin 2025             6                6      100.0       0.0
+Women's State of Origin 2026             6                6      100.0       0.0
+RLP team-matches where players' scoring != score: 33 of 5542 (penalty tries / scoresheet gaps; recorded as is)
+RLP output tries total 21695.0 vs game-level (dated, <=cutoff, completed) 21695.0
+=== CHECK 1d: Super League, player table tries/goals vs match-page header lists (try scorers, goal kickers) ===
+season  team_matches_with_rows  tries_eq_header_all  team_matches_with_17plus_rows  tries_eq_header_when_17plus  goals_eq_header_when_17plus
+  2021                     265                   53                              0                            0                            0
+  2022                     329                   84                              0                            0                            0
+  2023                     330                  138                              0                            0                            0
+  2024                     328                  144                             24                           19                           24
+  2025                     327                  232                            124                          112                          124
+  2026                     361                  343                            346                          337                          346
+(Super League per-player table is partial in the source: sums are lower bounds, not season totals.)
+SL output tries total 5074.0 vs game-level 5074.0
+=== CHECK 2: 20 random player-rows per output table recomputed from raw rows with the csv module ===
+                         sum  count
+table                              
+nrlcom_player_year        20     20
+rlp_player_year           20     20
+superleague_player_year   20     20
+failures: []
+=== CHECK 3: coverage ===

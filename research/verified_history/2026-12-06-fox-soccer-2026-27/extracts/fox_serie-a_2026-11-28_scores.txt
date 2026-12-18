@@ -1,0 +1,6 @@
+# Fox Sports serie-a scoreboard 2026-11-28: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-11-28
+# Original page SHA-256 0f8ca33704b9a70891308410efddc8bb709b38cdfd2f3507f402cf1f1b89139b (188122 B), retrieved 2026-12-06T03:27:04+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869507	2026-11-28	Frosinone Calcio (FRO, 7-2-4) 3 - 0 Parma Calcio 1913 (PAR, 2-2-9)	FINAL	https://www.foxsports.com/soccer/serie-a-frosinone-vs-parma-nov-28-2026-game-boxscore-869507
+FOX:SOC:869508	2026-11-28	FC Internazionale Milano (INT, 10-2-1) 4 - 0 Genoa CFC (GEN, 5-1-7)	FINAL	https://www.foxsports.com/soccer/serie-a-inter-milan-vs-genoa-nov-28-2026-game-boxscore-869508
+FOX:SOC:869512	2026-11-28	Torino FC (TOR, 4-2-7) 1 - 2 SS Lazio (LAZ, 11-2-0)	FINAL	https://www.foxsports.com/soccer/serie-a-torino-vs-lazio-nov-28-2026-game-boxscore-869512

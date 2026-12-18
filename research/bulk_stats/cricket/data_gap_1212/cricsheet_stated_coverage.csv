@@ -1,0 +1,384 @@
+scope,gender,name,matches_held,matches_known,coverage_pct,source_url,retrieved_at,source_type,raw_sha256
+competition,all,Big Bash League,662,678,97.64,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,T20 Blaze,17,17,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Bangladesh Premier League,469,499,93.99,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Bob Willis Trophy,47,47,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,County Championship,1483,1558,95.19,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Charlotte Edwards Cup,124,124,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Caribbean Premier League,445,454,98.02,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,CSA T20 Challenge,314,440,71.36,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,European T20 Premier League,31,31,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,FairBreak Invitational Tournament,39,39,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,The Hundred,389,389,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,International League T20,160,160,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Indian Premier League,1243,1243,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Cricket Ireland Inter-Provincial Limited Over Cup,90,90,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Cricket Ireland Inter-Provincial Twenty20 Trophy,111,124,89.52,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Lanka Premier League,143,143,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Major Clubs Limited Over Tournament,160,161,99.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Major Clubs T20 Tournament,121,121,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Major League Cricket,109,109,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Major League Tournament,134,140,95.71,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Mzansi Super League,56,56,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Nepal Premier League,94,95,98.95,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,T20 Blast,1570,1578,99.49,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,One-Day Cup (Australia),127,130,97.69,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Plunket Shield,352,370,95.14,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,CSA Pro20,6,7,85.71,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Pakistan Super League,357,359,99.44,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Rachael Heyhoe Flint Trophy,189,195,96.92,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,One-Day Cup,887,1431,61.98,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,SA20,130,130,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Super 50,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Syed Mushtaq Ali Trophy,828,1339,61.84,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Sheffield Shield,227,326,69.63,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Super Smash,467,924,50.54,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's Big Bash League,562,563,99.82,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's Caribbean Premier League,33,33,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,ECB Women's One-Day Cup,130,130,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's Premier League,88,88,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's Cricket Super League,95,95,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's T20 Blast,112,112,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,all,Women's T20 Challenge,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,T20 Blaze,17,17,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Charlotte Edwards Cup,124,124,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,FairBreak Invitational Tournament,39,39,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,The Hundred,188,188,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Rachael Heyhoe Flint Trophy,189,195,96.92,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Super 50,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Super Smash,197,356,55.34,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's Big Bash League,562,563,99.82,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's Caribbean Premier League,33,33,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,ECB Women's One-Day Cup,130,130,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's Premier League,88,88,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's Cricket Super League,95,95,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's T20 Blast,112,112,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,female,Women's T20 Challenge,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Big Bash League,662,678,97.64,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Bangladesh Premier League,469,499,93.99,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Bob Willis Trophy,47,47,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,County Championship,1483,1558,95.19,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Caribbean Premier League,445,454,98.02,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,CSA T20 Challenge,314,440,71.36,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,European T20 Premier League,31,31,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,The Hundred,201,201,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,International League T20,160,160,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Indian Premier League,1243,1243,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Cricket Ireland Inter-Provincial Limited Over Cup,90,90,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Cricket Ireland Inter-Provincial Twenty20 Trophy,111,124,89.52,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Lanka Premier League,143,143,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Major Clubs Limited Over Tournament,160,161,99.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Major Clubs T20 Tournament,121,121,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Major League Cricket,109,109,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Major League Tournament,134,140,95.71,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Mzansi Super League,56,56,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Nepal Premier League,94,95,98.95,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,T20 Blast,1570,1578,99.49,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,One-Day Cup (Australia),127,130,97.69,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Plunket Shield,352,370,95.14,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,CSA Pro20,6,7,85.71,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Pakistan Super League,357,359,99.44,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,One-Day Cup,887,894,99.22,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,SA20,130,130,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Syed Mushtaq Ali Trophy,828,1339,61.84,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Sheffield Shield,227,326,69.63,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+competition,male,Super Smash,270,568,47.54,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Abu Dhabi Knight Riders,50,50,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Ace Capital Cricket Club,53,55,96.36,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Adelaide Strikers,307,329,93.31,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Amsterdam Flames,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Andhra,47,72,65.28,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Antigua Hawksbills,15,16,93.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Antigua and Barbuda Falcons,31,31,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Arunachal Pradesh,27,54,50.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Assam,44,71,61.97,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Auckland,154,317,48.58,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Auckland Aces,119,119,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,B-Love Kandy,11,11,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Badureliya Sports Club,49,49,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Balkh Legends,0,10,NaN,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barbados,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barbados Royals,70,70,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barbados Tridents,93,97,95.88,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barisal Bulls,25,25,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barisal Burners,19,24,79.17,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Barmy Army,14,14,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Baroda,66,91,72.53,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Belfast Wolves,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Bengal,51,79,64.56,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Bihar,31,57,54.39,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Biratnagar Kings,23,23,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Birmingham Bears,111,111,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Birmingham Phoenix,94,94,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Bloomfield Cricket and Athletic Club,55,55,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Boland,22,45,48.89,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Border,1,1,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Brisbane Heat,310,336,92.26,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Burgher Recreation Club,54,54,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Canterbury,279,441,63.27,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Cape Cobras,75,87,86.21,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Cape Town Blitz,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Central Districts,151,307,49.19,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Central Sparks,77,79,97.47,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Central Stags,117,117,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chandigarh,21,50,42.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chattogram Challengers,51,51,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chattogram Royals,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chennai Super Kings,266,266,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chhattisgarh,37,60,61.67,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chilaw Marians Cricket Club,39,39,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chittagong Kings,30,40,75.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chittagong Vikings,44,47,93.62,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Chitwan Rhinos,23,23,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colombo Cricket Club,59,60,98.33,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colombo Kaps,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colombo Kings,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colombo Stars,20,20,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colombo Strikers,17,17,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Colts Cricket Club,54,55,98.18,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Comilla Victorians,90,92,97.83,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Cumilla Warriors,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dambulla Aura,18,18,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dambulla Giants,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dambulla Sixers,16,16,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dambulla Viiking,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Deccan Chargers,75,75,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Delhi,61,90,67.78,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Delhi Capitals,157,157,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Delhi Daredevils,161,161,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Derbyshire,425,470,90.43,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Desert Vipers,55,55,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dhaka Capitals,22,22,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dhaka Dominators,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dhaka Dynamites,53,53,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dhaka Gladiators,17,26,65.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dhaka Platoon,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dolphins,96,130,73.85,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dubai Capitals,55,55,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Dublin Guardians,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Durban Heat,16,16,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Durban's Super Giants,40,40,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Durbar Rajshahi,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Durdanto Dhaka,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Durham,496,538,92.19,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Duronto Rajshahi,18,24,75.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Edinburgh Castle Rockers,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Essex,501,545,91.93,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Falcons,14,14,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Fortune Barishal,53,53,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Galle Gallants,11,11,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Galle Gladiators,29,29,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Galle Marvels,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Galle Titans,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Glamorgan,430,444,96.85,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Glasgow Cosmic,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gloucestershire,443,475,93.26,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Goa,43,66,65.15,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gujarat,49,73,67.12,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gujarat Giants,34,34,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gujarat Lions,30,30,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gujarat Titans,77,77,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Gulf Giants,52,52,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Guyana,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Guyana Amazon Warriors,178,182,97.80,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Hampshire,520,562,92.53,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Haryana,47,81,58.02,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Himachal,29,29,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Himachal Pradesh,12,42,28.57,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Hobart Hurricanes,297,324,91.67,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Hyderabad (India),43,74,58.11,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Hyderabad Kingsmen,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Impi,8,11,72.73,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Islamabad United,123,123,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jaffna Kings,51,51,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jaffna Stallions,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jamaica,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jamaica Empress,3,3,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jamaica Kingsmen,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jamaica Tallawahs,117,119,98.32,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kashmir,38,38,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Janakpur Bolts,24,24,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jharkhand,44,82,53.66,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Joburg Super Kings,43,43,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Jozi Stars,18,18,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kabul Zwanan,0,10,NaN,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandahar Knights,0,8,NaN,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandy Customs Cricket Club,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandy Falcons,20,20,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandy Royals,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandy Tuskers,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kandy Warriors,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Karachi Kings,114,116,98.28,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Karnali Yaks,23,23,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Karnataka,61,87,70.11,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kathmandu Gorkhas,15,16,93.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kathmandu Gurkhas,7,7,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kent,444,492,90.24,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kerala,39,67,58.21,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Keralam,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Khulna Royal Bengals,16,23,69.57,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Khulna Tigers,63,63,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Khulna Titans,37,38,97.37,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kings XI Punjab,190,190,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Knights,93,105,88.57,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kochi Tuskers Kerala,14,14,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kolkata Knight Riders,278,278,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Kurunegala Youth Cricket Club,49,49,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,KwaZulu-Natal Inland,1,20,5.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lahore Qalandars,117,117,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lancashire,498,547,91.04,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lancashire Thunder,29,30,96.67,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Leeward Islands,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Leicestershire,435,480,90.62,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Leinster Lightning,111,118,94.07,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lightning,30,32,93.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Limpopo,1,1,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lions,97,134,72.39,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,London Spirit,95,95,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Los Angeles Knight Riders,33,33,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Loughborough Lightning,33,33,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lucknow Super Giants,72,72,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Lumbini Lions,24,25,96.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,MI Cape Town,42,42,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,MI Emirates,56,56,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,MI London,16,16,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,MI New York,39,39,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Madhya Pradesh,48,73,65.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Maharashtra,47,76,61.84,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Manchester Originals,78,78,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Manchester Super Giants,17,17,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Manipur,30,52,57.69,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Meghalaya,30,54,55.56,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Melbourne Renegades,295,318,92.77,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Melbourne Stars,306,326,93.87,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Middlesex,436,479,91.02,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Minister Group Dhaka,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Mizoram,36,58,62.07,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Moors Sports Club,58,59,98.31,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Mpumalanga,1,1,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Multan Sultans,99,100,99.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Mumbai,65,93,69.89,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Mumbai Indians,328,328,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Munster Reds,78,84,92.86,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nagaland,29,48,60.42,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nangarhar Leopards,0,9,NaN,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Negombo Cricket Club,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nelson Mandela Bay Giants,20,20,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,New South Wales,115,149,77.18,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Noakhali Express,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nondescripts Cricket Club,59,60,98.33,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,North West,22,42,52.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,North-West Warriors,106,112,94.64,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Northamptonshire,439,476,92.23,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Northern Diamonds,82,84,97.62,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Northern Districts,271,428,63.32,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Northern Knights,107,114,93.86,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Northern Superchargers,80,80,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nottinghamshire,454,496,91.53,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Nugegoda Sports Welfare Club,50,50,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Odisha,33,63,52.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Otago,157,304,51.64,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Otago Volts,122,122,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Oval Invincibles,82,82,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Paarl Rocks,20,20,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Paarl Royals,46,46,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Paktia Panthers,0,9,NaN,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Panadura Sports Club,55,57,96.49,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Perth Scorchers,322,346,93.06,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Peshawar Zalmi,124,125,99.20,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Pokhara Avengers,21,21,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Police Sports Club,52,55,94.55,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Pretoria Capitals,42,42,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Puducherry,33,56,58.93,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Pune Warriors,46,46,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Punjab,63,91,69.23,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Punjab Kings,88,88,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Queensland,118,151,78.15,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Quetta Gladiators,114,114,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Ragama Cricket Club,16,16,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Railways,49,71,69.01,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rajasthan,46,85,54.12,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rajasthan Royals,251,251,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rajshahi Kings,38,39,97.44,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rajshahi Royals,15,15,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rajshahi Warriors,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rangpur Rangers,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rangpur Riders,112,117,95.73,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rawalpindiz,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rising Pune Supergiant,16,16,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rising Pune Supergiants,14,14,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Rotterdam Dockers,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Royal Challengers Bangalore,258,258,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Royal Challengers Bengaluru,63,63,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,San Francisco Unicorns,37,37,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sapphires,11,11,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Saurashtra,48,70,68.57,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Seattle Orcas,34,34,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Services,36,65,55.38,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sharjah Warriors,20,20,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sharjah Warriorz,32,32,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sikkim,25,52,48.08,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sinhalese Sports Club,34,36,94.44,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Somerset,511,559,91.41,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,South Australia,119,152,78.29,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,South East Stars,84,85,98.82,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Southern Brave,105,105,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Southern Vipers,118,119,99.16,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Spirit,14,14,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,St Kitts and Nevis Patriots,120,120,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,St Lucia Kings,64,64,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,St Lucia Stars,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,St Lucia Zouks,55,59,93.22,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sudur Paschim Royals,28,28,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sunrisers,76,77,98.70,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sunrisers Eastern Cape,47,47,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sunrisers Hyderabad,211,211,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sunrisers Leeds,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Supernovas,10,10,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Surrey,506,558,90.68,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Surrey Stars,31,31,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sussex,437,481,90.85,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sydney Sixers,316,341,92.67,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sydney Thunder,295,326,90.49,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Royals,15,24,62.50,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Sixers,23,23,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Strikers,38,39,97.44,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Sunrisers,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Super Stars,9,10,90.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Thunder,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Sylhet Titans,12,12,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tamil Nadu,55,81,67.90,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tamil Union Cricket and Athletic Club,56,56,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tasmania,120,151,79.47,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Texas Super Kings,36,36,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,The Blaze,108,108,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Thunder,71,73,97.26,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Titans,105,140,75.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tornadoes,13,13,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Trailblazers,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Trent Rockets,98,98,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Trinbago Knight Riders,148,148,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tobago Red Steel,30,30,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Trinidad and Tobago,6,6,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tripura,44,67,65.67,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Tshwane Spartans,19,19,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,UP Warriorz,33,33,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Uttar Pradesh,54,82,65.85,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Uttarakhand,32,56,57.14,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Velocity,8,8,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Victoria,118,154,76.62,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Vidarbha,53,82,64.63,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Warriors,101,140,72.14,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Warriors (FairBreak),5,5,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Warwickshire,401,441,90.93,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Washington Freedom,39,39,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Wellington,156,320,48.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Wellington Firebirds,112,112,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Welsh Fire,94,94,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Western Australia,118,155,76.13,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Western Province,24,46,52.17,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Western Storm,109,110,99.09,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Windward Islands,9,9,100.00,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Worcestershire,445,485,91.75,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Yorkshire,466,507,91.91,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6
+team,,Yorkshire Diamonds,28,29,96.55,https://cricsheet.org/coverage/,2026-12-12,original,20f082763568772b8bab35d3731aabaa6ec9a75bbd4e3f61906805bc6931d6f6

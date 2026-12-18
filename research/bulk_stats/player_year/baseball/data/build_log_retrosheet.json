@@ -1,0 +1,54 @@
+{
+ "source": "retrosheet",
+ "games_in_game_info": 12319,
+ "game_info_duplicate_game_ids": 0,
+ "undated_games_excluded": 0,
+ "undated_rows_excluded": 0,
+ "after_cutoff_games_excluded": 0,
+ "after_cutoff_rows_excluded": 0,
+ "before_2021_games_excluded": 0,
+ "batters": {
+  "input_play_rows": 1130276,
+  "duplicate_play_rows_removed": 0,
+  "play_rows_unclassified_not_pa_not_runner_event": 0,
+  "lineup_rows": 384981,
+  "lineup_exact_duplicates_removed": 18,
+  "batter_games_with_plays_but_no_lineup_row": 0,
+  "output_rows": 5938
+ },
+ "tables": {
+  "retrosheet_batters_by_year": {
+   "rows": 5938,
+   "files": [
+    {
+     "file": "retrosheet_batters_by_year.csv",
+     "bytes": 2652111
+    }
+   ]
+  },
+  "retrosheet_pitchers_by_year": {
+   "rows": 5800,
+   "files": [
+    {
+     "file": "retrosheet_pitchers_by_year.csv",
+     "bytes": 2625736
+    }
+   ]
+  }
+ },
+ "pitchers": {
+  "earned_run_rows": 106383,
+  "earned_run_duplicates_removed": 0,
+  "earned_run_rows_pitcher_not_in_lineup": 0,
+  "decision_wins_pitcher_not_in_lineup": 0,
+  "decision_losses_pitcher_not_in_lineup": 0,
+  "decision_saves_pitcher_not_in_lineup": 0,
+  "output_rows": 5800
+ },
+ "notes": [
+  "Retrosheet files cover 2021-2025 only (no 2026).",
+  "batters: PA / AB / H / 2B / 3B / HR / BB / IBB / HBP / SO / SH / SF / GIDP / CI are COUNTS OF CLASSIFIED PLAY RECORDS; run / RBI / SB / CS are not counted. games_in_lineup counts games with a line-up row with a batting slot (pitchers who bat included).",
+  "pitchers: no outs / K / BB / H allowed (play records carry no pitcher id). appearances_as_pitcher counts line-up rows at field position 1 (start or substitution).",
+  "stage comes from the game-info gametype line; games without it that are in the regular-season game log are regular_season, the rest are unlabelled_by_source."
+ ]
+}

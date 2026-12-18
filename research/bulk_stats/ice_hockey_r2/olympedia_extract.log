@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey_r2/scripts/gap1212/extract_olympedia_1212.py", line 239, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/ice_hockey_r2/scripts/gap1212/extract_olympedia_1212.py", line 219, in main
+    kindname = {"Goals": "goal", "Goalkeepers": "goalkeeper", "Penalties": "penalty", "Shoot Outs": "shootout"}[part]
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'roster'

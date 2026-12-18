@@ -1,0 +1,5 @@
+source,competition,season_label,calendar_year,matches_in_source,first_match_date,last_match_date,matches_with_player_rows,output_rows,distinct_players,distinct_teams,matches_without_player_rows
+brasileirao,BRA-SA,2021,2021,380,2021-05-29,2021-12-09,380,565,547,20,0
+brasileirao,BRA-SA,2022,2022,380,2022-04-09,2022-11-13,379,609,595,20,1
+brasileirao,BRA-SA,2023,2023,380,2023-04-15,2023-12-06,380,602,591,20,0
+brasileirao,BRA-SA,2024,2024,380,2024-04-13,2024-12-08,380,586,571,20,0

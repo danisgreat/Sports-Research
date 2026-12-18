@@ -1,0 +1,5 @@
+source espn_wnba: team-games in window 3288 (games 1644). ref1 = team_box team_score (ESPN team box); ref2 = schedule final score (sdv_*_schedules home_score, away_score)
+  ref1: available 3288, equal to summed player points 3288, differ 0, match rate 1.0000; team-games with no ref1: 0
+  ref2: available 3288, equal to summed player points 3288, differ 0, match rate 1.0000; team-games with no ref2: 0
+  summed player minutes per team-game: median 200.0, p1 198.0, p99 226.0, max 302.0
+  mismatch rows written to verify/points_mismatches_espn_wnba.csv.gz: 0

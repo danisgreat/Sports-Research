@@ -1,0 +1,5 @@
+match_id,innings,over,ball,scope,team,role,reason,player_in,player_in_id,player_out,player_out_id,source_member,archive_sha256
+1552540,2,26,2,role,,bowler,unknown,KDC Clarke,1e1a8922,SC Kuggeleijn,fef92afc,1552540.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,1,16,1,match,Abu Dhabi Knight Riders,,impact_player,FH Allen,bf74b130,SP Narine,9d430b40,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1557466,2,0,1,match,Sharjah Warriorz,,impact_player,C Overton,e9987a94,JM Vince,a15618fe,1557466.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41
+1561108,1,32,3,role,,bowler,unknown,HJ Manenti,0e56c514,WL Madsen,86e0f3f0,1561108.json,107c3cbc4cf9cfeeb967557fe3c6f4d5783a30991735f4fa13e7d4faef23dd41

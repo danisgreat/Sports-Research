@@ -1,0 +1,13 @@
+RugbyPass gap: games 2613 player rows 76558 events 36828 team rows 5226
+duplicate game ids: 0
+kickoff after 2026-12-09: 0 before 2021: 0
+games with lineups: 2300 of 2613
+score == sum of scoring events (5/2/3/3): 731 equal, 96 differ, 1786 games without events; first differing [('284775', 36, 25, 29, 25), ('284777', 10, 57, 10, 50), ('284789', 19, 29, 19, 22), ('284799', 54, 17, 47, 17), ('284810', 39, 46, 32, 46)]
+sum(player points) == team score: 2397 of 4445 team-games with player points
+20 random player rows re-read from raw: 20/20
+Rugby Europe: games 1421 lineup rows 37386 stat rows 6697 staff/officials 9193
+dup game ids: 0 after cutoff: 0
+games with a squad: 1134 of 1421 ; squads of 46 rows: 195 ; other sizes [(26, 258), (25, 174), (24, 126), (30, 71), (52, 56)]
+banner score == stats-tab score: 1407 of 1407
+20 random Rugby Europe lineup rows re-read from raw: 20/20
+20 random Rugby Europe game scores re-read from raw: 20/20

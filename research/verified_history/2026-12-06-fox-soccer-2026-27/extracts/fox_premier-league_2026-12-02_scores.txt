@@ -1,0 +1,11 @@
+# Fox Sports premier-league scoreboard 2026-12-02: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-12-02
+# Original page SHA-256 3496b6cfad39ec344788983bd6fba2272ee08ed05c6f894d06db80d8ba999513 (208597 B), retrieved 2026-12-06T03:27:43+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891186	2026-12-02	Aston Villa FC (AVL, 4-6-3) 2 - 1 Everton FC (EVE, 4-5-4)	FINAL	https://www.foxsports.com/soccer/premier-league-aston-villa-vs-everton-dec-02-2026-game-boxscore-891186
+FOX:SOC:891187	2026-12-02	AFC Bournemouth (BOU, 6-4-3) 0 - 0 Brighton & Hove Albion FC (BHA, 7-2-4)	FINAL	https://www.foxsports.com/soccer/premier-league-bournemouth-vs-brighton-dec-02-2026-game-boxscore-891187
+FOX:SOC:891188	2026-12-02	Brentford FC (BRE, 5-6-2) 1 - 1 Arsenal FC (ARS, 9-3-1)	FINAL	https://www.foxsports.com/soccer/premier-league-brentford-vs-arsenal-dec-02-2026-game-boxscore-891188
+FOX:SOC:891189	2026-12-02	Chelsea FC (CHE, 6-1-6) 2 - 1 Crystal Palace FC (CRY, 2-1-10)	FINAL	https://www.foxsports.com/soccer/premier-league-chelsea-vs-crystal-palace-dec-02-2026-game-boxscore-891189
+FOX:SOC:891191	2026-12-02	Hull City AFC (HUL, 4-6-3) 1 - 1 Nottingham Forest FC (NF, 3-4-6)	FINAL	https://www.foxsports.com/soccer/premier-league-hull-city-vs-nottingham-dec-02-2026-game-boxscore-891191
+FOX:SOC:891192	2026-12-02	Liverpool FC (LIV, 7-4-2) 2 - 1 Sunderland AFC (SUN, 2-3-8)	FINAL	https://www.foxsports.com/soccer/premier-league-liverpool-vs-sunderland-dec-02-2026-game-boxscore-891192
+FOX:SOC:891193	2026-12-02	Manchester City FC (MCI, 8-2-3) 2 - 0 Leeds United FC (LEE, 5-5-3)	FINAL	https://www.foxsports.com/soccer/premier-league-man-city-vs-leeds-united-dec-02-2026-game-boxscore-891193
+FOX:SOC:891194	2026-12-02	Newcastle United FC (NEW, 5-4-4) 2 - 1 Manchester United FC (MUN, 1-5-7)	FINAL	https://www.foxsports.com/soccer/premier-league-newcastle-vs-manchester-utd-dec-02-2026-game-boxscore-891194

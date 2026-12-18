@@ -1,5 +1,139 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 12 December 2026 (automated snapshot, interim1) — bulk statistics (owner request; no version change)
+
+Owner: push the finished data in rounds. [Index](research/bulk_stats/ROUND2.md).
+- Automated extraction, checks and push of 1039 changed files; sources audited, values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 12 December 2026 (fourteenth) — bulk statistics, held-back play-by-play tables committed (owner request; no version change)
+
+Owner: push the held-back play-by-play tables as well. [Index](research/bulk_stats/ROUND2.md).
+- Sportsdataverse college basketball plays and shots and StatsBomb 360 frames (24 files, about 750 MB) are committed in three pushes; values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 12 December 2026 (thirteenth) — bulk statistics, player statistics by year (owner request; no version change)
+
+Owner: individual statistics of players, year by year, for the leagues extracted, from 2021 to 9 December 2026. [Index](research/bulk_stats/player_year/README.md).
+- Derived tables, one per source, aggregated from the extracted match-level tables (counting stats and games only; no ratios; players matched within one source). Checked against team totals and by recomputing 20 random rows per table; coverage gaps listed per competition-year. Values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 12 December 2026 (twelfth) — bulk statistics, extra fields from the raw files (owner request; no version change)
+
+Owner: extract additional stats from the raw data already collected, and add them to the existing tables where possible. [Index](research/bulk_stats/ROUND2.md).
+- Fields that were in the raw files but not yet in tables are now tabled for all ten sports (new columns at the end of existing tables, or new side tables). Old columns and rows are unchanged; backups were checked, not committed. Values as recorded; no computed or model statistics were added, and odds, price, fantasy, ticket and prediction fields stay excluded.
+- Large play-by-play and tracking tables (about 750 MB: three sportsdataverse basketball play tables, StatsBomb 360 frames) are built but not committed; see `HELD_BACK.md`.
+- Strict cutoff applied to Fox NHL, Fox NFL and Fox NBA tables (rows dated after 9 December 2026 removed).
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 12 December 2026 (eleventh) — bulk statistics, held-back tables committed (owner request; no version change)
+
+Owner: push the held-back tables as well. [Index](research/bulk_stats/ROUND2.md).
+- The nine tables held back for size (college football plays, NHL mirror plays, sportsdataverse basketball) are now committed in two pushes; values as recorded.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 11 December 2026 (tenth) — bulk statistics, WTA download finished (owner request; no version change)
+
+Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).
+- WTA stats table completed for 2021 to 2026 (224,638 stat rows; main draw, qualifying and doubles); tournament table now includes ITF-level events (details only). Sources audited, values as recorded.
+- All downloads started this round are finished; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 11 December 2026 (ninth) — bulk statistics, FotMob extract tables (owner request; no version change)
+
+Owner: keep building the raw extract tables. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for FotMob (6,864 matches, team and player stats with xG, line-ups, events and shots, 15 competitions); the WTA stats table is refreshed. Sources audited, values as recorded.
+- WTA qualifying and doubles stats are still downloading; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 11 December 2026 (eighth) — bulk statistics, extract tables for the KBO, slams, CFL players and ESAKE (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for KBO, the 2026 US Open, Wimbledon and Roland-Garros, CFL 2026 players, and ESAKE (Greek basketball, playoffs filled); WTA stats table refreshed; sources audited, values as recorded.
+- FotMob and the WTA qualifying and doubles stats are still downloading; the nine tables in `HELD_BACK.md` stay held back.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 (final, seventh) — bulk statistics, first snapshot with the extract tables for the new sources (owner request; no version change)
+
+Owner: continue the extract tables and the gap research; commit all but the biggest tables. [Index](research/bulk_stats/ROUND2.md).
+- Tables added for the Premier League feed, WTA, G League, ACB, CHL, NPB, Super League, AFL API and WAFL, NFL and college football, SHL, NHL mirror, StatsBomb, sportsdataverse, Swiss NL and futbol24; sources audited, values as recorded.
+- About 530 MB of play-by-play and college tables are held back (`HELD_BACK.md`). WTA, FotMob, ESAKE, KBO, slam and CFL downloads are still running.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 (final, sixth) — bulk statistics, sixth snapshot with the WTA download still running (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Premier League, G League, NPB, CHL, Super League, ACB, SHL, TennisExplorer and Fox soccer downloads finished; WTA stats about 77% of main-draw singles.
+- Correction: the two previous snapshots did not add tables for these sources; only receipts, logs, scripts and coverage tables are committed. Extract tables for them are not built yet.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 (final, later) — bulk statistics, fifth snapshot with downloads still running (owner request; no version change)
+
+Owner: push a snapshot now and continue the download. [Index](research/bulk_stats/ROUND2.md).
+- Premier League feed about 42%, CHL 70%, NPB about 41%, G League box scores 26%, WTA stats 16% of main-draw singles; Super League, ACB, SHL and TennisExplorer finished.
+- Raw pages are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 (final) — bulk statistics, fourth snapshot after the network was opened (owner request; no version change)
+
+Owner: push the final snapshot when the agents finish. [Index](research/bulk_stats/ROUND2.md).
+- New original-source downloads, each audited on the full URL: Premier League match-centre API, WTA API, NBA G League stats host, Champions Hockey League feeds, NPB, ACB, AFL API, WAFL, Super League, CFL shells.
+- `www.wtatennis.com` stopped after one HTTP 403. CPBL, CFL box scores, NCAA FBS (frozen 29 Aug 2025) and Zenodo search: no permitted source. Downloads still running are listed in ROUND2.md.
+- Raw pages and unfinished downloads are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 (later) — bulk statistics, third snapshot to the 9 December cutoff (owner request; no version change)
+
+Owner: keep the raw data, cut off at 9 December 2026, calendar 2026 and the 2025-26 season. [Index](research/bulk_stats/ROUND2.md).
+- Coverage tables regenerated from files; baseball tables rebuilt from all feeds; NHL, NFL and NBA/NCAA mirrors refreshed; SHL ids fixed.
+- `en.wikipedia.org` stopped for all sports after HTTP 429 (9 December); a few Wikipedia pages were fetched before the stop reached every folder.
+- Raw pages and unfinished downloads are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 10 December 2026 — bulk statistics, second snapshot (owner request; no version change)
+
+Owner: push a snapshot to PR #27 and report. [Index](research/bulk_stats/ROUND2.md).
+- All runnable downloaders finished: baseball game feeds 41,100 (raw), Fox pages 9,682, cricket 23,563 matches; eleven hosts stopped by
+  the host and not retried. `STOPPED_HOSTS.txt` added.
+- Baseball tables and coverage table not rebuilt from the newer feeds. Raw pages are not committed. FREEZE-v2 holds: no statistical,
+  selection or kit change.
+
+## 9 December 2026 — bulk statistics, target competitions (owner request; no version change)
+
+Owner: make sure the listed top competitions in ten sports are recorded and downloading, raw main data for 2026 and 2025-26 first, no derived data. [Index](research/bulk_stats/ROUND2.md), [list](research/bulk_stats/TARGET_COMPETITIONS.md).
+- New `afl_r2/` and `browser_r2/`; `COVERAGE_TARGETS.csv` in every sport folder; mirror-sourced data is labelled `source_type=workaround`.
+- Raw pages are not committed. FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 7 December 2026 — bulk statistics round two (owner request; no version change)
+
+Owner: more leagues and games, baseball, basketball, and post-match reports. [Index](research/bulk_stats/ROUND2.md).
+- `research/bulk_stats/*_r2/`: baseball (MLB Stats API, Retrosheet, FanGraphs), Fox Sports box scores (NBA, NHL, MLB, NFL, partial),
+  11v11 soccer line-ups, NBL, hockey, rugby, CFL and tennis match statistics from sources whose rules allow scripted reading.
+- `research/bulk_stats/reports_r2/`: 7,711 post-match report links (link and metadata only, up to two per game, partial coverage).
+- Baseball pitch-level tables are left out of this commit (size). FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 6 December 2026 — fixing why the picks lost: reporting rule, current history, country-named leagues (owner requests; no version change)
+
+Owner: "fix the problems you found so the picks improve". [Record](research/verification/framework_change_2026-12-06-1/IMPLEMENTATION.md).
+- RUNBOOK §10 (REPORT-v1): card replies lead with the RANK-v6 result, "No pick" when nothing is ranked; excluded sides are
+  leans with their reason, never "Pick". RANK-v6 has ranked no line since 4 December.
+- Learning store: NBA and NHL results to 5 December, Bundesliga, Premier League, La Liga and Serie A results to 5 December
+  (Fox Sports scoreboards, record-advance checks), and Liiga 2021-22 to 5 December (liiga.fi API). Data packs read CURRENT.
+- `research/one_chat/COMPETITION_ALIASES.csv`: "Germany Bundesliga 1", "English Premier League", "Finland SM Liiga" and
+  "Australia NBL" now reach their history; every soccer card's pack had said NO_HISTORY_FOR_COMPETITION.
+- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis, rugby and Liiga statistics from free sources whose rules
+  allow scripted reading.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 5 December 2026 — NBL sources re-tested and one added (owner request; no version change)
+
+Owner request after the Adelaide 36ers v Tasmania JackJumpers request could not be researched: "add these as alternative
+sources, and keep checking for accessible sources". [Record](research/verification/source_retest_2026-12-05-1/REPORT.md).
+- `research/source_routes/PREGAME_SOURCES.csv`: new NBL row, Wikipedia's 2026–27 NBL season page (ladder with points for
+  and against, results by round; plain fetch). Fancrew's NBL team stats row is now `RENDERER_ONLY`: a plain fetch shows
+  no figures, a browser shows the full team table.
+- The owner's cloud environment now allows the NBL, Fancrew, ESPN Australia, Wikipedia, both clubs', AHL and
+  cricket.com.au hosts.
+- Not added: the NBL ladder page, the AHL game centre and the cricket.com.au scorecard (their figures come from separate
+  keyed feeds), ESPN Australia (refuses the chat reader) and the club sites (no fact checked yet).
+
 ## 5 December 2026 — LATE-GRACE-v1 (owner order; SCV-2026.12.05-v23, other versions unchanged): the first 15 minutes after the listed start are normal
 
 Owner order: "add a rule that pre game research can go on up to 15 minutes past the official start time, and this should be

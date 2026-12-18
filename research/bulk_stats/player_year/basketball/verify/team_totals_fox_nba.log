@@ -1,0 +1,5 @@
+source fox_nba: team-games in window 3436 (games 1719). ref1 = final score in games.csv (Fox game header); ref2 = (none)
+  ref1: available 3436, equal to summed player points 3425, differ 11, match rate 0.9968; team-games with no ref1: 0
+  ref2: available 0, equal to summed player points 0, differ 0, match rate n/a; team-games with no ref2: 3436
+  summed player minutes per team-game: median 240.0, p1 238.0, p99 266.0, max 316.0
+  mismatch rows written to verify/points_mismatches_fox_nba.csv.gz: 11

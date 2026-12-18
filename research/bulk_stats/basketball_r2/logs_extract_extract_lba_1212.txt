@@ -1,0 +1,5 @@
+  lba_games: 2267 rows -> lba_games.csv (0.93 MB)
+  lba_player_box: 52844 rows -> lba_player_box.csv.gz (2.10 MB)
+  lba_team_box: 9064 rows -> lba_team_box.csv (2.65 MB)
+{'games': 2267, 'player_rows': 52844, 'sides': 4534, 'players_sum_eq_final': 4510, 'total_row_eq_final': 4532, 'no_game_data': 760, 'not_played': 215}
+discrepancies (kept as recorded): 24 [(23996, 'home', 67, 70), (23998, 'away', 51, 62), (24001, 'away', 92, 95), (24338, 'away', 38, 52), (24342, 'away', 36, 56), (24344, 'home', 50, 61), (24363, 'away', 85, 86), (24369, 'away', 101, 103)]

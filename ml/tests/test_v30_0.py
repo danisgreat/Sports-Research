@@ -215,3 +215,18 @@ def test_the_hockey_reference_uses_regulation_scores_so_the_deciding_goal_counts
     # Points sports keep their final scores (basketball overtime is part of the score the centre should predict).
     assert D.centre_v2([dict(r, reg_hs=1.0, reg_as=1.0) for r in _games(120)], "A", "B", "Basketball")["total"] > 150
 
+
+
+def test_country_named_league_requests_resolve_through_the_alias_table():
+    """6 December 2026: the owner's requests say "Germany Bundesliga 1" and "English Premier League"; without the alias
+    table every soccer card got no data pack. Listed names resolve; unlisted ones keep the first-words rule."""
+    comps = ["Soccer/Bundesliga", "Soccer/2. Bundesliga", "Soccer/Premier League", "Ice Hockey/Liiga", "Basketball/NBL",
+             "Basketball/NBA", "Ice Hockey/NHL"]
+    assert D.history_competition("Soccer", "Germany Bundesliga 1", comps) == "Soccer/Bundesliga"
+    assert D.history_competition("Soccer", "English Premier League", comps) == "Soccer/Premier League"
+    assert D.history_competition("Ice Hockey", "Finland SM Liiga", comps) == "Ice Hockey/Liiga"
+    assert D.history_competition("Basketball", "Australia NBL", comps) == "Basketball/NBL"
+    assert D.history_competition("Soccer", "Germany Bundesliga 2", comps) is None          # not listed: never guessed
+    assert D.history_competition("Soccer", "Germany Bundesliga 1", ["Soccer/2. Bundesliga"]) is None  # alias needs its history
+    assert D.history_competition("Basketball", "Australia NBL", comps[:1]) is None
+    assert D.history_competition("Ice Hockey", "NHL Regular Season", comps) == "Ice Hockey/NHL"

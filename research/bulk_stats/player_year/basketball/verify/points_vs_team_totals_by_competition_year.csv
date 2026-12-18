@@ -1,0 +1,115 @@
+source,competition,stage,calendar_year,team_games,game_count,ref1_available,ref1_match,ref1_mismatch,ref1_match_rate,ref1_basis,ref2_available,ref2_match,ref2_mismatch,ref2_match_rate,ref2_basis,both_refs_agree_with_each_other,both_refs_available,sum_player_points,sum_ref1_points
+acb,ACB competition_id 10 (name not given by the source),,2024,88,44,88,88,0,1.0,box 'total' row points (acb_team_box),88,88,0,1.0,"match header score (acb_games home_score, away_score)",88,88,5837,5837
+acb,ACB competition_id 10 (name not given by the source),,2025,36,18,36,36,0,1.0,box 'total' row points (acb_team_box),36,36,0,1.0,"match header score (acb_games home_score, away_score)",36,36,2648,2648
+acb,ACB competition_id 10 (name not given by the source),,2026,88,44,88,88,0,1.0,box 'total' row points (acb_team_box),88,88,0,1.0,"match header score (acb_games home_score, away_score)",88,88,6099,6099
+acb,ACB competition_id 134 (name not given by the source),,2026,335,168,335,335,0,1.0,box 'total' row points (acb_team_box),335,302,33,0.9015,"match header score (acb_games home_score, away_score)",302,335,26060,26060
+acb,Copa del Rey (ACB),,2024,14,7,14,14,0,1.0,box 'total' row points (acb_team_box),14,14,0,1.0,"match header score (acb_games home_score, away_score)",14,14,1236,1236
+acb,Copa del Rey (ACB),,2025,14,7,14,14,0,1.0,box 'total' row points (acb_team_box),14,14,0,1.0,"match header score (acb_games home_score, away_score)",14,14,1153,1153
+acb,Copa del Rey (ACB),,2026,14,7,14,14,0,1.0,box 'total' row points (acb_team_box),14,14,0,1.0,"match header score (acb_games home_score, away_score)",14,14,1237,1237
+acb,Liga Endesa (ACB),,2024,278,139,278,278,0,1.0,box 'total' row points (acb_team_box),278,278,0,1.0,"match header score (acb_games home_score, away_score)",278,278,23434,23434
+acb,Liga Endesa (ACB),,2025,634,317,634,634,0,1.0,box 'total' row points (acb_team_box),634,634,0,1.0,"match header score (acb_games home_score, away_score)",634,634,55115,55115
+acb,Liga Endesa (ACB),,2026,622,311,622,622,0,1.0,box 'total' row points (acb_team_box),622,622,0,1.0,"match header score (acb_games home_score, away_score)",622,622,56064,56064
+acb,Supercopa (ACB),,2024,6,3,6,6,0,1.0,box 'total' row points (acb_team_box),6,6,0,1.0,"match header score (acb_games home_score, away_score)",6,6,504,504
+acb,Supercopa (ACB),,2025,6,3,6,6,0,1.0,box 'total' row points (acb_team_box),6,6,0,1.0,"match header score (acb_games home_score, away_score)",6,6,515,515
+acb,Supercopa (ACB),,2026,6,3,6,6,0,1.0,box 'total' row points (acb_team_box),6,6,0,1.0,"match header score (acb_games home_score, away_score)",6,6,541,541
+esake,Greek Basket League (ESAKE),"Playoffs (phase 2, 'B Phase')",2022,48,24,48,48,0,1.0,box 'total' row points (esake_team_box),48,48,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",48,48,3842,3842
+esake,Greek Basket League (ESAKE),"Playoffs (phase 2, 'B Phase')",2023,48,24,48,48,0,1.0,box 'total' row points (esake_team_box),48,48,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",48,48,3540,3540
+esake,Greek Basket League (ESAKE),"Playoffs (phase 2, 'B Phase')",2024,38,19,38,38,0,1.0,box 'total' row points (esake_team_box),38,38,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",38,38,3097,3097
+esake,Greek Basket League (ESAKE),"Playoffs (phase 2, 'B Phase')",2025,38,19,38,38,0,1.0,box 'total' row points (esake_team_box),38,38,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",38,38,3116,3116
+esake,Greek Basket League (ESAKE),"Playoffs (phase 2, 'B Phase')",2026,36,18,36,36,0,1.0,box 'total' row points (esake_team_box),36,36,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",36,36,3124,3124
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2021,126,63,126,126,0,1.0,box 'total' row points (esake_team_box),126,126,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",126,126,9802,9802
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2022,302,151,302,302,0,1.0,box 'total' row points (esake_team_box),302,301,1,0.9967,"headline score on the round list page (esake_games home_score, away_score)",301,302,23413,23413
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2023,292,146,292,292,0,1.0,box 'total' row points (esake_team_box),292,291,1,0.9966,"headline score on the round list page (esake_games home_score, away_score)",291,292,23208,23208
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2024,264,132,264,264,0,1.0,box 'total' row points (esake_team_box),264,264,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",264,264,21072,21072
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2025,264,132,264,264,0,1.0,box 'total' row points (esake_team_box),264,264,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",264,264,21700,21700
+esake,Greek Basket League (ESAKE),Regular season (phase 1),2026,294,147,294,294,0,1.0,box 'total' row points (esake_team_box),294,294,0,1.0,"headline score on the round list page (esake_games home_score, away_score)",294,294,24237,24237
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2021,178,89,178,177,1,0.9944,team_box team_score (ESPN team box),178,177,1,0.9944,"schedule final score (sdv_*_schedules home_score, away_score)",178,178,12384,12386
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2022,260,130,260,260,0,1.0,team_box team_score (ESPN team box),260,260,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",260,260,18339,18339
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2023,226,113,226,226,0,1.0,team_box team_score (ESPN team box),226,226,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",226,226,15780,15780
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2024,240,120,240,240,0,1.0,team_box team_score (ESPN team box),240,240,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",240,240,17630,17630
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2025,246,123,246,245,1,0.9959,team_box team_score (ESPN team box),246,245,1,0.9959,"schedule final score (sdv_*_schedules home_score, away_score)",246,246,18431,18433
+espn_mbb,NCAA Division I men's basketball (ESPN),Postseason,2026,210,105,210,209,1,0.9952,team_box team_score (ESPN team box),210,209,1,0.9952,"schedule final score (sdv_*_schedules home_score, away_score)",210,210,15788,15790
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2021,10530,5265,10530,10521,9,0.9991,team_box team_score (ESPN team box),10530,10521,9,0.9991,"schedule final score (sdv_*_schedules home_score, away_score)",10530,10530,744162,744172
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2022,12386,6193,12384,12377,7,0.9994,team_box team_score (ESPN team box),12386,12379,7,0.9994,"schedule final score (sdv_*_schedules home_score, away_score)",12384,12384,874725,874612
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2023,11896,5948,11892,11868,24,0.998,team_box team_score (ESPN team box),11896,11872,24,0.998,"schedule final score (sdv_*_schedules home_score, away_score)",11892,11892,857657,857526
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2024,12322,6161,12316,12301,15,0.9988,team_box team_score (ESPN team box),12322,12305,17,0.9986,"schedule final score (sdv_*_schedules home_score, away_score)",12314,12316,901150,900693
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2025,12478,6239,12470,12456,14,0.9989,team_box team_score (ESPN team box),12478,12464,14,0.9989,"schedule final score (sdv_*_schedules home_score, away_score)",12470,12470,924317,923710
+espn_mbb,NCAA Division I men's basketball (ESPN),Regular season,2026,11036,5518,11034,11026,8,0.9993,team_box team_score (ESPN team box),11036,11028,8,0.9993,"schedule final score (sdv_*_schedules home_score, away_score)",11034,11034,823644,823515
+espn_nba,NBA,Play-in,2021,12,6,0,0,0,,team_box team_score (ESPN team box),12,0,12,0.0,"schedule final score (sdv_*_schedules home_score, away_score)",0,0,0,
+espn_nba,NBA,Play-in,2022,12,6,12,12,0,1.0,team_box team_score (ESPN team box),12,12,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",12,12,1301,1301
+espn_nba,NBA,Play-in,2023,12,6,12,12,0,1.0,team_box team_score (ESPN team box),12,12,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",12,12,1294,1294
+espn_nba,NBA,Play-in,2024,12,6,12,12,0,1.0,team_box team_score (ESPN team box),12,12,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",12,12,1290,1290
+espn_nba,NBA,Play-in,2025,12,6,12,12,0,1.0,team_box team_score (ESPN team box),12,12,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",12,12,1340,1340
+espn_nba,NBA,Play-in,2026,12,6,12,12,0,1.0,team_box team_score (ESPN team box),12,12,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",12,12,1348,1348
+espn_nba,NBA,Postseason (playoffs),2021,170,85,170,170,0,1.0,team_box team_score (ESPN team box),170,170,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",170,170,18754,18754
+espn_nba,NBA,Postseason (playoffs),2022,174,87,174,174,0,1.0,team_box team_score (ESPN team box),174,174,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",174,174,18496,18496
+espn_nba,NBA,Postseason (playoffs),2023,168,84,168,168,0,1.0,team_box team_score (ESPN team box),168,168,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",168,168,18411,18411
+espn_nba,NBA,Postseason (playoffs),2024,164,82,164,164,0,1.0,team_box team_score (ESPN team box),164,164,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",164,164,17321,17321
+espn_nba,NBA,Postseason (playoffs),2025,168,84,168,168,0,1.0,team_box team_score (ESPN team box),168,168,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",168,168,18274,18274
+espn_nba,NBA,Postseason (playoffs),2026,170,85,170,170,0,1.0,team_box team_score (ESPN team box),170,170,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",170,170,18348,18348
+espn_nba,NBA,Regular season,2021,3082,1541,3082,3082,0,1.0,team_box team_score (ESPN team box),3082,3082,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",3082,3082,341283,341283
+espn_nba,NBA,Regular season,2022,2500,1250,2500,2500,0,1.0,team_box team_score (ESPN team box),2500,2500,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",2500,2500,282649,282649
+espn_nba,NBA,Regular season,2023,2332,1166,2332,2332,0,1.0,team_box team_score (ESPN team box),2332,2332,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",2332,2332,269453,269453
+espn_nba,NBA,Regular season,2024,2472,1236,2472,2472,0,1.0,team_box team_score (ESPN team box),2472,2472,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",2472,2472,280027,280027
+espn_nba,NBA,Regular season,2025,2492,1246,2492,2491,1,0.9996,team_box team_score (ESPN team box),2492,2491,1,0.9996,"schedule final score (sdv_*_schedules home_score, away_score)",2492,2492,286969,286971
+espn_nba,NBA,Regular season,2026,2160,1080,2160,2154,6,0.9972,team_box team_score (ESPN team box),2160,2154,6,0.9972,"schedule final score (sdv_*_schedules home_score, away_score)",2160,2160,245852,245878
+espn_wnba,WNBA,Postseason (playoffs),2021,34,17,34,34,0,1.0,team_box team_score (ESPN team box),34,34,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",34,34,2816,2816
+espn_wnba,WNBA,Postseason (playoffs),2022,46,23,46,46,0,1.0,team_box team_score (ESPN team box),46,46,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",46,46,3736,3736
+espn_wnba,WNBA,Postseason (playoffs),2023,40,20,40,40,0,1.0,team_box team_score (ESPN team box),40,40,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",40,40,3257,3257
+espn_wnba,WNBA,Postseason (playoffs),2024,44,22,44,44,0,1.0,team_box team_score (ESPN team box),44,44,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",44,44,3577,3577
+espn_wnba,WNBA,Postseason (playoffs),2025,48,24,48,48,0,1.0,team_box team_score (ESPN team box),48,48,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",48,48,3926,3926
+espn_wnba,WNBA,Postseason (playoffs),2026,44,22,44,44,0,1.0,team_box team_score (ESPN team box),44,44,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",44,44,3596,3596
+espn_wnba,WNBA,Regular season,2021,388,194,388,388,0,1.0,team_box team_score (ESPN team box),388,388,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",388,388,31288,31288
+espn_wnba,WNBA,Regular season,2022,436,218,436,436,0,1.0,team_box team_score (ESPN team box),436,436,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",436,436,35962,35962
+espn_wnba,WNBA,Regular season,2023,484,242,484,484,0,1.0,team_box team_score (ESPN team box),484,484,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",484,484,40128,40128
+espn_wnba,WNBA,Regular season,2024,484,242,484,484,0,1.0,team_box team_score (ESPN team box),484,484,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",484,484,39609,39609
+espn_wnba,WNBA,Regular season,2025,576,288,576,576,0,1.0,team_box team_score (ESPN team box),576,576,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",576,576,47147,47147
+espn_wnba,WNBA,Regular season,2026,664,332,664,664,0,1.0,team_box team_score (ESPN team box),664,664,0,1.0,"schedule final score (sdv_*_schedules home_score, away_score)",664,664,57886,57886
+fox_nba,NBA,exhibition,2026,5,3,5,5,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,207,207
+fox_nba,NBA,in-season-tournament-group,2025,116,58,116,116,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,13582,13582
+fox_nba,NBA,in-season-tournament-group,2026,116,58,116,116,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,12752,12752
+fox_nba,NBA,in-season-tournament-knockout,2025,14,7,14,14,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,1630,1630
+fox_nba,NBA,in-season-tournament-knockout,2026,10,5,10,10,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,1084,1084
+fox_nba,NBA,play-in,2025,4,2,4,4,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,421,421
+fox_nba,NBA,play-in,2026,16,8,16,16,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,1865,1865
+fox_nba,NBA,postseason,2026,170,85,170,170,0,1.0,final score in games.csv (Fox game header),0,0,0,,(none),0,0,18348,18348
+fox_nba,NBA,regular,2025,948,474,948,941,7,0.9926,final score in games.csv (Fox game header),0,0,0,,(none),0,0,110117,110392
+fox_nba,NBA,regular,2026,2037,1019,2037,2033,4,0.998,final score in games.csv (Fox game header),0,0,0,,(none),0,0,232573,232540
+gleague,NBA G League,Playoffs,2022,24,12,24,24,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),24,24,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",24,24,2955,2955
+gleague,NBA G League,Playoffs,2023,24,12,24,24,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),24,24,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",24,24,2598,2598
+gleague,NBA G League,Playoffs,2024,26,13,26,26,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),26,26,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",26,26,2819,2819
+gleague,NBA G League,Playoffs,2025,26,13,26,26,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),26,26,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",26,26,3118,3118
+gleague,NBA G League,Playoffs,2026,32,16,32,32,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),32,32,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",32,32,3587,3587
+gleague,NBA G League,Regular Season,2022,976,488,976,976,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),976,956,20,0.9795,"game log / line-score points (gleague_games home_pts, visitor_pts)",956,976,109798,109798
+gleague,NBA G League,Regular Season,2023,972,486,972,972,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),972,966,6,0.9938,"game log / line-score points (gleague_games home_pts, visitor_pts)",966,972,111745,111745
+gleague,NBA G League,Regular Season,2024,1046,523,1046,1046,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),1046,1046,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",1046,1046,117933,117933
+gleague,NBA G League,Regular Season,2025,1128,564,1128,1128,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),1128,1128,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",1128,1128,127755,127755
+gleague,NBA G League,Regular Season,2026,978,489,978,978,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),978,978,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",978,978,113971,113971
+gleague,NBA G League,Showcase,2021,412,206,412,412,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),412,408,4,0.9903,"game log / line-score points (gleague_games home_pts, visitor_pts)",408,412,44496,44496
+gleague,NBA G League,Showcase,2022,542,271,542,542,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),542,536,6,0.9889,"game log / line-score points (gleague_games home_pts, visitor_pts)",536,542,60952,60952
+gleague,NBA G League,Showcase,2023,498,249,498,498,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),498,498,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",498,498,55703,55703
+gleague,NBA G League,Showcase,2024,498,249,498,498,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),498,498,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",498,498,55088,55088
+gleague,NBA G League,Showcase,2025,434,217,434,434,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),434,434,0,1.0,"game log / line-score points (gleague_games home_pts, visitor_pts)",434,434,50724,50724
+gleague,NBA G League,Showcase,2026,348,174,348,348,0,1.0,team box PTS (boxscoretraditionalv2 TeamStats),348,346,2,0.9943,"game log / line-score points (gleague_games home_pts, visitor_pts)",346,348,39769,39769
+nbl,Australia NBL,Finals series (semi-finals / grand final),2022,16,8,16,16,0,1.0,"team box PTS (nbl_team_box, fancrew)",16,16,0,1.0,"game table final score (nbl_games home_pts, away_pts)",16,16,1325,1325
+nbl,Australia NBL,Finals series (semi-finals / grand final),2023,22,11,22,22,0,1.0,"team box PTS (nbl_team_box, fancrew)",22,22,0,1.0,"game table final score (nbl_games home_pts, away_pts)",22,22,1784,1784
+nbl,Australia NBL,Finals series (semi-finals / grand final),2024,22,11,22,22,0,1.0,"team box PTS (nbl_team_box, fancrew)",22,22,0,1.0,"game table final score (nbl_games home_pts, away_pts)",22,22,2052,2052
+nbl,Australia NBL,Finals series (semi-finals / grand final),2025,22,11,22,22,0,1.0,"team box PTS (nbl_team_box, fancrew)",22,22,0,1.0,"game table final score (nbl_games home_pts, away_pts)",22,22,2135,2135
+nbl,Australia NBL,Finals series (semi-finals / grand final),2026,20,10,20,20,0,1.0,"team box PTS (nbl_team_box, fancrew)",20,20,0,1.0,"game table final score (nbl_games home_pts, away_pts)",20,20,1927,1927
+nbl,Australia NBL,Ignite Cup Final,2026,2,1,2,2,0,1.0,"team box PTS (nbl_team_box, fancrew)",2,2,0,1.0,"game table final score (nbl_games home_pts, away_pts)",2,2,218,218
+nbl,Australia NBL,Play-in,2023,6,3,6,6,0,1.0,"team box PTS (nbl_team_box, fancrew)",6,6,0,1.0,"game table final score (nbl_games home_pts, away_pts)",6,6,540,540
+nbl,Australia NBL,Play-in,2024,6,3,6,6,0,1.0,"team box PTS (nbl_team_box, fancrew)",6,6,0,1.0,"game table final score (nbl_games home_pts, away_pts)",6,6,500,500
+nbl,Australia NBL,Play-in,2025,6,3,6,6,0,1.0,"team box PTS (nbl_team_box, fancrew)",6,6,0,1.0,"game table final score (nbl_games home_pts, away_pts)",6,6,570,570
+nbl,Australia NBL,Play-in,2026,6,3,6,6,0,1.0,"team box PTS (nbl_team_box, fancrew)",6,6,0,1.0,"game table final score (nbl_games home_pts, away_pts)",6,6,527,527
+nbl,Australia NBL,Regular season,2021,50,25,50,50,0,1.0,"team box PTS (nbl_team_box, fancrew)",50,50,0,1.0,"game table final score (nbl_games home_pts, away_pts)",50,50,4077,4077
+nbl,Australia NBL,Regular season,2022,416,208,416,416,0,1.0,"team box PTS (nbl_team_box, fancrew)",416,413,3,0.9928,"game table final score (nbl_games home_pts, away_pts)",413,416,35700,35700
+nbl,Australia NBL,Regular season,2023,274,137,274,274,0,1.0,"team box PTS (nbl_team_box, fancrew)",274,274,0,1.0,"game table final score (nbl_games home_pts, away_pts)",274,274,24692,24692
+nbl,Australia NBL,Regular season,2024,294,147,294,294,0,1.0,"team box PTS (nbl_team_box, fancrew)",294,294,0,1.0,"game table final score (nbl_games home_pts, away_pts)",294,294,27000,27000
+nbl,Australia NBL,Regular season,2025,308,154,308,308,0,1.0,"team box PTS (nbl_team_box, fancrew)",308,308,0,1.0,"game table final score (nbl_games home_pts, away_pts)",308,308,28171,28171
+nbl,Australia NBL,Regular season,2026,284,142,284,281,3,0.9894,"team box PTS (nbl_team_box, fancrew)",284,281,3,0.9894,"game table final score (nbl_games home_pts, away_pts)",284,284,26892,26920
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2021,10690,5345,10690,10690,0,1.0,team_box pts (stats.ncaa.org team box),10690,10508,182,0.983,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",10508,10690,755225,755225
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2022,12642,6321,12642,12642,0,1.0,team_box pts (stats.ncaa.org team box),12642,12457,185,0.9854,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",12457,12642,892736,892736
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2023,12124,6062,12124,12124,0,1.0,team_box pts (stats.ncaa.org team box),12124,11938,186,0.9847,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",11938,12124,873630,873630
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2024,12570,6285,12570,12570,0,1.0,team_box pts (stats.ncaa.org team box),12570,12461,109,0.9913,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",12461,12570,919207,919207
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2025,12724,6362,12724,12724,0,1.0,team_box pts (stats.ncaa.org team box),12724,12592,132,0.9896,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",12592,12724,942799,942799
+ncaa_mbb,NCAA men's basketball (stats.ncaa.org),,2026,11248,5624,11248,11246,2,0.9998,team_box pts (stats.ncaa.org team box),11248,11198,50,0.9956,"schedule final score (sdv_ncaa_mbb_schedule, + raw 2026 schedule)",11200,11248,839497,839515

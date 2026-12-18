@@ -1,0 +1,6 @@
+# Fox Sports serie-a scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/soccer/serie-a/scores?date=2026-12-05
+# Original page SHA-256 6b551448ecb6946c0c98cce2313f8fa0e1c3d610a9b32121693954531c7cb71d (188325 B), retrieved 2026-12-06T03:28:19+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:869517	2026-12-05	Frosinone Calcio (FRO, 7-3-4) 4 - 4 FC Internazionale Milano (INT, 10-3-1)	FINAL	https://www.foxsports.com/soccer/serie-a-frosinone-vs-inter-milan-dec-05-2026-game-boxscore-869517
+FOX:SOC:869522	2026-12-05	AC Monza (MON, 4-1-9) 2 - 0 Como 1907 (COM, 9-2-3)	FINAL	https://www.foxsports.com/soccer/serie-a-ac-monza-vs-como-1907-dec-05-2026-game-boxscore-869522
+FOX:SOC:869523	2026-12-05	SSC Napoli (NAP, 5-4-5) 0 - 1 US Lecce (LEC, 4-1-9)	FINAL	https://www.foxsports.com/soccer/serie-a-napoli-vs-us-lecce-dec-05-2026-game-boxscore-869523

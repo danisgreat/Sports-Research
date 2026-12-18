@@ -1,0 +1,4 @@
+en.tennistemple.com tennis_r2 HTTP 403 (Cloudflare 'Just a moment' challenge) at https://en.tennistemple.com/match/volynets-kalieva-seoul-2026/9482014/ on 2026-12-09; audit ALLOWED but host challenges scripted clients; no retry, no bypass
+en.wikipedia.org tennis_r2 en.wikipedia.org HTTP 429 at https://en.wikipedia.org/wiki/2023_Thailand_Open_%E2%80%93_Singles
+en.wikipedia.org soccer/cricket/rugby HTTP 429 (tennis_r2 crawl, 9 Dec); host-level stop per coordinator 10 Dec 2026; no retry, no bypass
+www.wtatennis.com | 2026-12-10 | HTTP 403 on a guessed (non-existent) script path /resources/v7.58.3/scripts/match-stats.js (tennis_r2); host stopped by rule, no retry, no bypass; api.wtatennis.com is a separate host

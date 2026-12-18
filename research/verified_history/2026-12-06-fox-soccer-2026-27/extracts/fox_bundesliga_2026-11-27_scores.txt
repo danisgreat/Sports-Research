@@ -1,0 +1,4 @@
+# Fox Sports bundesliga scoreboard 2026-11-27: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-27
+# Original page SHA-256 d91cb740942ae05009b25bd38546889145aa068ccffb4007e29bea5828f6cd10 (178300 B), retrieved 2026-12-06T03:26:45+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912643	2026-11-27	SV Werder Bremen (BRE, 5-4-2) 3 - 3 Borussia Mönchengladbach (BM, 1-2-8)	FINAL	https://www.foxsports.com/soccer/bundesliga-werder-bremen-vs-b-mgladbach-nov-27-2026-game-boxscore-912643

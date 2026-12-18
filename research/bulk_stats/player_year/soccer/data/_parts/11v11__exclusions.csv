@@ -1,0 +1,2 @@
+source,matches_in_source_table,excluded_missing_date,excluded_after_cutoff,excluded_before_2021,matches_kept,excluded_no_score_unplayed,note
+11v11,7265,0,124,0,7141,0,"date = match date as written on the page; matches without a score (not yet played) dropped; score = leading integer of the score cell (shoot-out score in brackets, e.g. 1 (3), ignored)"

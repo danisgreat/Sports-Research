@@ -1,0 +1,7 @@
+# Fox Sports premier-league scoreboard 2026-10-18: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-10-18
+# Original page SHA-256 1c671f8666dff50f66cabf49ef66ce66fd8022550733dec84282a3b5c31e5be3 (193792 B), retrieved 2026-12-06T03:19:18+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891126	2026-10-18	AFC Bournemouth (BOU, 1-3-3) 2 - 0 Sunderland AFC (SUN, 1-1-5)	FINAL	https://www.foxsports.com/soccer/premier-league-bournemouth-vs-sunderland-oct-18-2026-game-boxscore-891126
+FOX:SOC:891128	2026-10-18	Brighton & Hove Albion FC (BHA, 5-1-1) 5 - 0 Crystal Palace FC (CRY, 2-1-4)	FINAL	https://www.foxsports.com/soccer/premier-league-brighton-vs-crystal-palace-oct-18-2026-game-boxscore-891128
+FOX:SOC:891131	2026-10-18	Leeds United FC (LEE, 2-4-1) 1 - 1 Manchester United FC (MUN, 1-4-2)	FINAL	https://www.foxsports.com/soccer/premier-league-leeds-united-vs-manchester-utd-oct-18-2026-game-boxscore-891131
+FOX:SOC:891134	2026-10-18	Nottingham Forest FC (NF, 1-2-4) 0 - 1 Arsenal FC (ARS, 6-0-1)	FINAL	https://www.foxsports.com/soccer/premier-league-nottingham-vs-arsenal-oct-18-2026-game-boxscore-891134

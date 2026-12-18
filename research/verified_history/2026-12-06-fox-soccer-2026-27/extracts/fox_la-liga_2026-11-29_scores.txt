@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-11-29
+# Original page SHA-256 c75962cf347570dfa6dfeddccf474a7d93f9cbb527487a7d9c66871910642c9c (194726 B), retrieved 2026-12-06T03:27:13+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909082	2026-11-29	RC Celta de Vigo (CEL, 2-7-5) 1 - 2 Villarreal CF (VIL, 5-3-6)	FINAL	https://www.foxsports.com/soccer/la-liga-celta-vigo-vs-villarreal-nov-29-2026-game-boxscore-909082
+FOX:SOC:909083	2026-11-29	RC Deportivo La Coruña (DEP, 3-6-5) 1 - 5 FC Barcelona (BAR, 13-0-1)	FINAL	https://www.foxsports.com/soccer/la-liga-deportivo-vs-barcelona-nov-29-2026-game-boxscore-909083
+FOX:SOC:909089	2026-11-29	Real Sociedad de Fútbol (RSO, 7-1-6) 2 - 4 Sevilla FC (SEV, 6-4-4)	FINAL	https://www.foxsports.com/soccer/la-liga-real-sociedad-vs-sevilla-nov-29-2026-game-boxscore-909089
+FOX:SOC:909090	2026-11-29	Valencia CF (VAL, 3-4-7) 1 - 1 CA Osasuna (OSA, 4-4-6)	FINAL	https://www.foxsports.com/soccer/la-liga-valencia-vs-osasuna-nov-29-2026-game-boxscore-909090

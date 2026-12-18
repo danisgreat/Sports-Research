@@ -1,0 +1,7 @@
+# Fox Sports la-liga scoreboard 2026-12-05: score fields only (prices not read). Source https://www.foxsports.com/soccer/la-liga/scores?date=2026-12-05
+# Original page SHA-256 b2091a5d995831df04b2897b5f96f9e7b321c629e575e4836777ada4347184fd (194888 B), retrieved 2026-12-06T03:28:17+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:909094	2026-12-05	FC Barcelona (BAR, 15-0-1) 4 - 1 RC Celta de Vigo (CEL, 2-7-6)	FINAL	https://www.foxsports.com/soccer/la-liga-barcelona-vs-celta-vigo-dec-05-2026-game-boxscore-909094
+FOX:SOC:909097	2026-12-05	Real Racing Club de Santander (RST, 6-2-7) 1 - 2 RC Deportivo La Coruña (DEP, 4-6-5)	FINAL	https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097
+FOX:SOC:909098	2026-12-05	Rayo Vallecano de Madrid (RAY, 5-3-6) 2 - 1 Levante UD (LEV, 2-6-7)	FINAL	https://www.foxsports.com/soccer/la-liga-rayo-vallecano-vs-levante-dec-05-2026-game-boxscore-909098
+FOX:SOC:909100	2026-12-05	Villarreal CF (VIL, 6-3-6) 3 - 1 Real Sociedad de Fútbol (RSO, 7-1-8)	FINAL	https://www.foxsports.com/soccer/la-liga-villarreal-vs-real-sociedad-dec-05-2026-game-boxscore-909100

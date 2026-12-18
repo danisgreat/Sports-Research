@@ -1,0 +1,679 @@
+competition,competition_code,season,kind,source,url,http_status,raw_path
+FIFA World Cup,WORLD-WC,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-usa-mexico/cup.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_worldcup_master_2026--canada-usa-mexico_cup.txt.gz
+FIFA World Cup,WORLD-WC,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/worldcup/master/2026--canada-usa-mexico/cup_finals.txt,200,raw/openfootball/worldcup/2026--canada-usa-mexico_cup_finals.txt.gz
+FIFA World Cup,WORLD-WC,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/worldcup/master/2022--qatar/cup.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_worldcup_master_2022--qatar_cup.txt.gz
+FIFA World Cup,WORLD-WC,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/worldcup/master/2022--qatar/cup_finals.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_worldcup_master_2022--qatar_cup_finals.txt.gz
+UEFA Euro,UEFA-EURO,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/euro/master/2024--germany/euro.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_euro_master_2024--germany_euro.txt.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),results_txt,openfootball,https://raw.githubusercontent.com/openfootball/euro/master/2021--europe/euro.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_euro_master_2021--europe_euro.txt.gz
+Copa America,CONMEBOL-CA,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/copa-america/master/2024--usa/copa.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_copa-america_master_2024--usa_copa.txt.gz
+Copa America,CONMEBOL-CA,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/copa-america/master/2021--brazil/copa.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_copa-america_master_2021--brazil_copa.txt.gz
+UEFA Champions League,UEFA-CL,2025-26,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2025-26/cl.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2025-26_cl.txt.gz
+UEFA Europa League,UEFA-EL,2024-25,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2024-25/el.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2024-25_el.txt.gz
+UEFA Europa League,UEFA-EL,2023-24,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2023-24/el.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2023-24_el.txt.gz
+UEFA Europa League,UEFA-EL,2022-23,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2022-23/el.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2022-23_el.txt.gz
+UEFA Europa League,UEFA-EL,2021-22,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2021-22/el.txt,200,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2021-22_el.txt.gz
+UEFA Europa League,UEFA-EL,2025-26,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2025-26/el.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2025-26_el.txt.gz
+UEFA Champions League,UEFA-CL,2026-27,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/cl.txt,404,raw/openfootball/champions-league/2026-27_cl.txt.gz
+UEFA Europa League,UEFA-EL,2026-27,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/champions-league/master/2026-27/el.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_champions-league_master_2026-27_el.txt.gz
+UEFA Euro,UEFA-EURO,2020,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/euro/master/2020--europe/euro.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_euro_master_2020--europe_euro.txt.gz
+UEFA Euro,UEFA-EURO,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/euro/master/2024--germany/euro_finals.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_euro_master_2024--germany_euro_finals.txt.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),results_txt,openfootball,https://raw.githubusercontent.com/openfootball/euro/master/2021--europe/euro_finals.txt,404,raw/openfootball/euro/2021--europe_euro_finals.txt.gz
+MLS,USA-MLS,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2021/mls.txt,404,raw/openfootball/mls/2021_mls.txt.gz
+MLS,USA-MLS,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2021/1-mls.txt,404,raw/openfootball/mls/2021_1-mls.txt.gz
+MLS,USA-MLS,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2021/usa-mls.txt,404,raw/openfootball/mls/2021_usa-mls.txt.gz
+MLS,USA-MLS,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2022/mls.txt,404,raw/openfootball/mls/2022_mls.txt.gz
+MLS,USA-MLS,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2022/1-mls.txt,404,raw/openfootball/mls/2022_1-mls.txt.gz
+MLS,USA-MLS,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2022/usa-mls.txt,404,raw/openfootball/mls/2022_usa-mls.txt.gz
+MLS,USA-MLS,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2023/mls.txt,404,raw/openfootball/mls/2023_mls.txt.gz
+MLS,USA-MLS,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2023/1-mls.txt,404,raw/openfootball/mls/2023_1-mls.txt.gz
+MLS,USA-MLS,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2023/usa-mls.txt,404,raw/openfootball/mls/2023_usa-mls.txt.gz
+MLS,USA-MLS,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2024/mls.txt,404,raw/openfootball/mls/2024_mls.txt.gz
+MLS,USA-MLS,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2024/1-mls.txt,404,raw/openfootball/mls/2024_1-mls.txt.gz
+MLS,USA-MLS,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2024/usa-mls.txt,404,raw/openfootball/mls/2024_usa-mls.txt.gz
+MLS,USA-MLS,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2025/mls.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_major-league-soccer_master_2025_mls.txt.gz
+MLS,USA-MLS,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2025/1-mls.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_major-league-soccer_master_2025_1-mls.txt.gz
+MLS,USA-MLS,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2025/usa-mls.txt,404,raw/openfootball/mls/2025_usa-mls.txt.gz
+MLS,USA-MLS,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/mls.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_major-league-soccer_master_2026_mls.txt.gz
+MLS,USA-MLS,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/1-mls.txt,404,raw/probe4/raw.githubusercontent.com_openfootball_major-league-soccer_master_2026_1-mls.txt.gz
+MLS,USA-MLS,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/major-league-soccer/master/2026/usa-mls.txt,404,raw/openfootball/mls/2026_usa-mls.txt.gz
+Copa Libertadores,CONMEBOL-CL,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2021/copa.l.txt,404,raw/openfootball/libertadores/2021_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2021/libertadores.txt,404,raw/openfootball/libertadores/2021_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2021,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2021/copa-libertadores.txt,404,raw/openfootball/libertadores/2021_copa-libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2022/copa.l.txt,404,raw/openfootball/libertadores/2022_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2022/libertadores.txt,404,raw/openfootball/libertadores/2022_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2022,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2022/copa-libertadores.txt,404,raw/openfootball/libertadores/2022_copa-libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2023/copa.l.txt,404,raw/openfootball/libertadores/2023_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2023/libertadores.txt,404,raw/openfootball/libertadores/2023_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2023,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2023/copa-libertadores.txt,404,raw/openfootball/libertadores/2023_copa-libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2024/copa.l.txt,404,raw/openfootball/libertadores/2024_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2024/libertadores.txt,404,raw/openfootball/libertadores/2024_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2024,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2024/copa-libertadores.txt,404,raw/openfootball/libertadores/2024_copa-libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2025/copa.l.txt,404,raw/openfootball/libertadores/2025_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2025/libertadores.txt,404,raw/openfootball/libertadores/2025_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2025,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2025/copa-libertadores.txt,404,raw/openfootball/libertadores/2025_copa-libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/copa.l.txt,404,raw/openfootball/libertadores/2026_copa.l.txt.gz
+Copa Libertadores,CONMEBOL-CL,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/libertadores.txt,404,raw/openfootball/libertadores/2026_libertadores.txt.gz
+Copa Libertadores,CONMEBOL-CL,2026,results_txt,openfootball,https://raw.githubusercontent.com/openfootball/south-america/master/copa-libertadores/2026/copa-libertadores.txt,404,raw/openfootball/libertadores/2026_copa-libertadores.txt.gz
+"International A-team matches (incl. WC, Euro, Copa America, qualifiers, Nations League)",INTL,all,results_csv,martj42/international_results,https://raw.githubusercontent.com/martj42/international_results/master/results.csv,200,raw/probe4/raw.githubusercontent.com_martj42_international_results_master_results.csv.gz
+"International A-team matches (incl. WC, Euro, Copa America, qualifiers, Nations League)",INTL,all,results_csv,martj42/international_results,https://raw.githubusercontent.com/martj42/international_results/master/goalscorers.csv,200,raw/probe4/raw.githubusercontent.com_martj42_international_results_master_goalscorers.csv.gz
+"International A-team matches (incl. WC, Euro, Copa America, qualifiers, Nations League)",INTL,all,results_csv,martj42/international_results,https://raw.githubusercontent.com/martj42/international_results/master/shootouts.csv,200,raw/martj42/shootouts.csv.gz
+"International A-team matches (incl. WC, Euro, Copa America, qualifiers, Nations League)",INTL,all,results_csv,martj42/international_results,https://raw.githubusercontent.com/martj42/international_results/master/former_names.csv,200,raw/martj42/former_names.csv.gz
+"International A-team matches (incl. WC, Euro, Copa America, qualifiers, Nations League)",INTL,all,results_csv,martj42/international_results,https://raw.githubusercontent.com/martj42/international_results/master/README.md,200,raw/martj42/README.md.gz
+all,,,competitions,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/competitions.json,200,raw/probe3/raw.githubusercontent.com_statsbomb_open-data_master_data_competitions.json.gz
+FIFA World Cup,WORLD-WC,2022,matches,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/matches/43/106.json,200,raw/statsbomb/matches/43/106.json.gz
+UEFA Euro,UEFA-EURO,2024,matches,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/matches/55/282.json,200,raw/statsbomb/matches/55/282.json.gz
+Copa America,CONMEBOL-CA,2024,matches,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/matches/223/282.json,200,raw/statsbomb/matches/223/282.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),matches,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/matches/55/43.json,200,raw/statsbomb/matches/55/43.json.gz
+Major League Soccer,USA-MLS,2023,matches,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/matches/44/107.json,200,raw/statsbomb/matches/44/107.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857276.json,200,raw/statsbomb/lineups/3857276.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857276.json,200,raw/statsbomb/events/3857276.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857271.json,200,raw/statsbomb/lineups/3857271.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857271.json,200,raw/statsbomb/events/3857271.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857296.json,200,raw/statsbomb/lineups/3857296.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857296.json,200,raw/statsbomb/events/3857296.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857274.json,200,raw/statsbomb/lineups/3857274.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857274.json,200,raw/statsbomb/events/3857274.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857255.json,200,raw/statsbomb/lineups/3857255.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857255.json,200,raw/statsbomb/events/3857255.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857272.json,200,raw/statsbomb/lineups/3857272.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857272.json,200,raw/statsbomb/events/3857272.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857278.json,200,raw/statsbomb/lineups/3857278.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857278.json,200,raw/statsbomb/events/3857278.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857277.json,200,raw/statsbomb/lineups/3857277.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857277.json,200,raw/statsbomb/events/3857277.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857273.json,200,raw/statsbomb/lineups/3857273.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857273.json,200,raw/statsbomb/events/3857273.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857275.json,200,raw/statsbomb/lineups/3857275.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857275.json,200,raw/statsbomb/events/3857275.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857261.json,200,raw/statsbomb/lineups/3857261.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857261.json,200,raw/statsbomb/events/3857261.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857290.json,200,raw/statsbomb/lineups/3857290.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857290.json,200,raw/statsbomb/events/3857290.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857298.json,200,raw/statsbomb/lineups/3857298.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857298.json,200,raw/statsbomb/events/3857298.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857285.json,200,raw/statsbomb/lineups/3857285.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857285.json,200,raw/statsbomb/events/3857285.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857282.json,200,raw/statsbomb/lineups/3857282.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857282.json,200,raw/statsbomb/events/3857282.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857297.json,200,raw/statsbomb/lineups/3857297.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857297.json,200,raw/statsbomb/events/3857297.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857294.json,200,raw/statsbomb/lineups/3857294.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857294.json,200,raw/statsbomb/events/3857294.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857266.json,200,raw/statsbomb/lineups/3857266.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857266.json,200,raw/statsbomb/events/3857266.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857284.json,200,raw/statsbomb/lineups/3857284.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857284.json,200,raw/statsbomb/events/3857284.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857254.json,200,raw/statsbomb/lineups/3857254.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857254.json,200,raw/statsbomb/events/3857254.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857265.json,200,raw/statsbomb/lineups/3857265.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857265.json,200,raw/statsbomb/events/3857265.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857301.json,200,raw/statsbomb/lineups/3857301.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857301.json,200,raw/statsbomb/events/3857301.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857268.json,200,raw/statsbomb/lineups/3857268.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857268.json,200,raw/statsbomb/events/3857268.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857269.json,200,raw/statsbomb/lineups/3857269.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857269.json,200,raw/statsbomb/events/3857269.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869321.json,200,raw/statsbomb/lineups/3869321.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869321.json,200,raw/statsbomb/events/3869321.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857292.json,200,raw/statsbomb/lineups/3857292.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857292.json,200,raw/statsbomb/events/3857292.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857295.json,200,raw/statsbomb/lineups/3857295.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857295.json,200,raw/statsbomb/events/3857295.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869685.json,200,raw/statsbomb/lineups/3869685.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869685.json,200,raw/statsbomb/events/3869685.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869684.json,200,raw/statsbomb/lineups/3869684.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869684.json,200,raw/statsbomb/events/3869684.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857256.json,200,raw/statsbomb/lineups/3857256.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857256.json,200,raw/statsbomb/events/3857256.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869151.json,200,raw/statsbomb/lineups/3869151.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869151.json,200,raw/statsbomb/events/3869151.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857257.json,200,raw/statsbomb/lineups/3857257.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857257.json,200,raw/statsbomb/events/3857257.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857258.json,200,raw/statsbomb/lineups/3857258.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857258.json,200,raw/statsbomb/events/3857258.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857288.json,200,raw/statsbomb/lineups/3857288.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857288.json,200,raw/statsbomb/events/3857288.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857267.json,200,raw/statsbomb/lineups/3857267.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857267.json,200,raw/statsbomb/events/3857267.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857287.json,200,raw/statsbomb/lineups/3857287.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857287.json,200,raw/statsbomb/events/3857287.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869486.json,200,raw/statsbomb/lineups/3869486.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869486.json,200,raw/statsbomb/events/3869486.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857260.json,200,raw/statsbomb/lineups/3857260.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857260.json,200,raw/statsbomb/events/3857260.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857264.json,200,raw/statsbomb/lineups/3857264.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857264.json,200,raw/statsbomb/events/3857264.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857289.json,200,raw/statsbomb/lineups/3857289.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857289.json,200,raw/statsbomb/events/3857289.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869254.json,200,raw/statsbomb/lineups/3869254.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869254.json,200,raw/statsbomb/events/3869254.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869118.json,200,raw/statsbomb/lineups/3869118.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869118.json,200,raw/statsbomb/events/3869118.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869519.json,200,raw/statsbomb/lineups/3869519.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869519.json,200,raw/statsbomb/events/3869519.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869354.json,200,raw/statsbomb/lineups/3869354.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869354.json,200,raw/statsbomb/events/3869354.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869552.json,200,raw/statsbomb/lineups/3869552.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869552.json,200,raw/statsbomb/events/3869552.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869420.json,200,raw/statsbomb/lineups/3869420.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869420.json,200,raw/statsbomb/events/3869420.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869220.json,200,raw/statsbomb/lineups/3869220.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869220.json,200,raw/statsbomb/events/3869220.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869219.json,200,raw/statsbomb/lineups/3869219.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869219.json,200,raw/statsbomb/events/3869219.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869253.json,200,raw/statsbomb/lineups/3869253.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869253.json,200,raw/statsbomb/events/3869253.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869152.json,200,raw/statsbomb/lineups/3869152.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869152.json,200,raw/statsbomb/events/3869152.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3869117.json,200,raw/statsbomb/lineups/3869117.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3869117.json,200,raw/statsbomb/events/3869117.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857270.json,200,raw/statsbomb/lineups/3857270.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857270.json,200,raw/statsbomb/events/3857270.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857263.json,200,raw/statsbomb/lineups/3857263.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857263.json,200,raw/statsbomb/events/3857263.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857259.json,200,raw/statsbomb/lineups/3857259.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857259.json,200,raw/statsbomb/events/3857259.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857283.json,200,raw/statsbomb/lineups/3857283.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857283.json,200,raw/statsbomb/events/3857283.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857286.json,200,raw/statsbomb/lineups/3857286.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857286.json,200,raw/statsbomb/events/3857286.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857300.json,200,raw/statsbomb/lineups/3857300.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857300.json,200,raw/statsbomb/events/3857300.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857299.json,200,raw/statsbomb/lineups/3857299.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857299.json,200,raw/statsbomb/events/3857299.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857293.json,200,raw/statsbomb/lineups/3857293.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857293.json,200,raw/statsbomb/events/3857293.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857291.json,200,raw/statsbomb/lineups/3857291.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857291.json,200,raw/statsbomb/events/3857291.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857281.json,200,raw/statsbomb/lineups/3857281.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857281.json,200,raw/statsbomb/events/3857281.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857280.json,200,raw/statsbomb/lineups/3857280.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857280.json,200,raw/statsbomb/events/3857280.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857279.json,200,raw/statsbomb/lineups/3857279.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857279.json,200,raw/statsbomb/events/3857279.json.gz
+FIFA World Cup,WORLD-WC,2022,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3857262.json,200,raw/statsbomb/lineups/3857262.json.gz
+FIFA World Cup,WORLD-WC,2022,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3857262.json,200,raw/statsbomb/events/3857262.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930166.json,200,raw/statsbomb/lineups/3930166.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930166.json,200,raw/statsbomb/events/3930166.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930159.json,200,raw/statsbomb/lineups/3930159.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930159.json,200,raw/statsbomb/events/3930159.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930163.json,200,raw/statsbomb/lineups/3930163.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930163.json,200,raw/statsbomb/events/3930163.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930181.json,200,raw/statsbomb/lineups/3930181.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930181.json,200,raw/statsbomb/events/3930181.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930178.json,200,raw/statsbomb/lineups/3930178.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930178.json,200,raw/statsbomb/events/3930178.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930160.json,200,raw/statsbomb/lineups/3930160.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930160.json,200,raw/statsbomb/events/3930160.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930170.json,200,raw/statsbomb/lineups/3930170.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930170.json,200,raw/statsbomb/events/3930170.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938643.json,200,raw/statsbomb/lineups/3938643.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938643.json,200,raw/statsbomb/events/3938643.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938641.json,200,raw/statsbomb/lineups/3938641.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938641.json,200,raw/statsbomb/events/3938641.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938642.json,200,raw/statsbomb/lineups/3938642.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938642.json,200,raw/statsbomb/events/3938642.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938639.json,200,raw/statsbomb/lineups/3938639.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938639.json,200,raw/statsbomb/events/3938639.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938638.json,200,raw/statsbomb/lineups/3938638.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938638.json,200,raw/statsbomb/events/3938638.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938640.json,200,raw/statsbomb/lineups/3938640.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938640.json,200,raw/statsbomb/events/3938640.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938637.json,200,raw/statsbomb/lineups/3938637.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938637.json,200,raw/statsbomb/events/3938637.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938644.json,200,raw/statsbomb/lineups/3938644.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938644.json,200,raw/statsbomb/events/3938644.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941019.json,200,raw/statsbomb/lineups/3941019.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941019.json,200,raw/statsbomb/events/3941019.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942227.json,200,raw/statsbomb/lineups/3942227.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942227.json,200,raw/statsbomb/events/3942227.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930174.json,200,raw/statsbomb/lineups/3930174.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930174.json,200,raw/statsbomb/events/3930174.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930162.json,200,raw/statsbomb/lineups/3930162.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930162.json,200,raw/statsbomb/events/3930162.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930176.json,200,raw/statsbomb/lineups/3930176.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930176.json,200,raw/statsbomb/events/3930176.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930169.json,200,raw/statsbomb/lineups/3930169.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930169.json,200,raw/statsbomb/events/3930169.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942819.json,200,raw/statsbomb/lineups/3942819.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942819.json,200,raw/statsbomb/events/3942819.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3943043.json,200,raw/statsbomb/lineups/3943043.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3943043.json,200,raw/statsbomb/events/3943043.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942752.json,200,raw/statsbomb/lineups/3942752.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942752.json,200,raw/statsbomb/events/3942752.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942382.json,200,raw/statsbomb/lineups/3942382.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942382.json,200,raw/statsbomb/events/3942382.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942349.json,200,raw/statsbomb/lineups/3942349.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942349.json,200,raw/statsbomb/events/3942349.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930180.json,200,raw/statsbomb/lineups/3930180.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930180.json,200,raw/statsbomb/events/3930180.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930171.json,200,raw/statsbomb/lineups/3930171.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930171.json,200,raw/statsbomb/events/3930171.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942226.json,200,raw/statsbomb/lineups/3942226.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942226.json,200,raw/statsbomb/events/3942226.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3938645.json,200,raw/statsbomb/lineups/3938645.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3938645.json,200,raw/statsbomb/events/3938645.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930184.json,200,raw/statsbomb/lineups/3930184.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930184.json,200,raw/statsbomb/events/3930184.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941022.json,200,raw/statsbomb/lineups/3941022.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941022.json,200,raw/statsbomb/events/3941022.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941021.json,200,raw/statsbomb/lineups/3941021.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941021.json,200,raw/statsbomb/events/3941021.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941020.json,200,raw/statsbomb/lineups/3941020.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941020.json,200,raw/statsbomb/events/3941020.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941018.json,200,raw/statsbomb/lineups/3941018.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941018.json,200,raw/statsbomb/events/3941018.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3941017.json,200,raw/statsbomb/lineups/3941017.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3941017.json,200,raw/statsbomb/events/3941017.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930182.json,200,raw/statsbomb/lineups/3930182.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930182.json,200,raw/statsbomb/events/3930182.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930179.json,200,raw/statsbomb/lineups/3930179.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930179.json,200,raw/statsbomb/events/3930179.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3940983.json,200,raw/statsbomb/lineups/3940983.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3940983.json,200,raw/statsbomb/events/3940983.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3940878.json,200,raw/statsbomb/lineups/3940878.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3940878.json,200,raw/statsbomb/events/3940878.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930177.json,200,raw/statsbomb/lineups/3930177.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930177.json,200,raw/statsbomb/events/3930177.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930173.json,200,raw/statsbomb/lineups/3930173.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930173.json,200,raw/statsbomb/events/3930173.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930172.json,200,raw/statsbomb/lineups/3930172.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930172.json,200,raw/statsbomb/events/3930172.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930167.json,200,raw/statsbomb/lineups/3930167.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930167.json,200,raw/statsbomb/events/3930167.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930168.json,200,raw/statsbomb/lineups/3930168.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930168.json,200,raw/statsbomb/events/3930168.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930165.json,200,raw/statsbomb/lineups/3930165.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930165.json,200,raw/statsbomb/events/3930165.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930164.json,200,raw/statsbomb/lineups/3930164.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930164.json,200,raw/statsbomb/events/3930164.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930161.json,200,raw/statsbomb/lineups/3930161.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930161.json,200,raw/statsbomb/events/3930161.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930183.json,200,raw/statsbomb/lineups/3930183.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930183.json,200,raw/statsbomb/events/3930183.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930175.json,200,raw/statsbomb/lineups/3930175.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930175.json,200,raw/statsbomb/events/3930175.json.gz
+UEFA Euro,UEFA-EURO,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3930158.json,200,raw/statsbomb/lineups/3930158.json.gz
+UEFA Euro,UEFA-EURO,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3930158.json,200,raw/statsbomb/events/3930158.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939991.json,200,raw/statsbomb/lineups/3939991.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939991.json,200,raw/statsbomb/events/3939991.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939987.json,200,raw/statsbomb/lineups/3939987.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939987.json,200,raw/statsbomb/events/3939987.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939982.json,200,raw/statsbomb/lineups/3939982.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939982.json,200,raw/statsbomb/events/3939982.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939970.json,200,raw/statsbomb/lineups/3939970.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939970.json,200,raw/statsbomb/events/3939970.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939980.json,200,raw/statsbomb/lineups/3939980.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939980.json,200,raw/statsbomb/events/3939980.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939977.json,200,raw/statsbomb/lineups/3939977.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939977.json,200,raw/statsbomb/events/3939977.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939975.json,200,raw/statsbomb/lineups/3939975.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939975.json,200,raw/statsbomb/events/3939975.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939974.json,200,raw/statsbomb/lineups/3939974.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939974.json,200,raw/statsbomb/events/3939974.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939986.json,200,raw/statsbomb/lineups/3939986.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939986.json,200,raw/statsbomb/events/3939986.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939971.json,200,raw/statsbomb/lineups/3939971.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939971.json,200,raw/statsbomb/events/3939971.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939979.json,200,raw/statsbomb/lineups/3939979.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939979.json,200,raw/statsbomb/events/3939979.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939988.json,200,raw/statsbomb/lineups/3939988.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939988.json,200,raw/statsbomb/events/3939988.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939990.json,200,raw/statsbomb/lineups/3939990.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939990.json,200,raw/statsbomb/events/3939990.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939983.json,200,raw/statsbomb/lineups/3939983.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939983.json,200,raw/statsbomb/events/3939983.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939972.json,200,raw/statsbomb/lineups/3939972.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939972.json,200,raw/statsbomb/events/3939972.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939978.json,200,raw/statsbomb/lineups/3939978.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939978.json,200,raw/statsbomb/events/3939978.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939976.json,200,raw/statsbomb/lineups/3939976.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939976.json,200,raw/statsbomb/events/3939976.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939992.json,200,raw/statsbomb/lineups/3939992.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939992.json,200,raw/statsbomb/events/3939992.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942416.json,200,raw/statsbomb/lineups/3942416.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942416.json,200,raw/statsbomb/events/3942416.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3943077.json,200,raw/statsbomb/lineups/3943077.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3943077.json,200,raw/statsbomb/events/3943077.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3943076.json,200,raw/statsbomb/lineups/3943076.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3943076.json,200,raw/statsbomb/events/3943076.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942852.json,200,raw/statsbomb/lineups/3942852.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942852.json,200,raw/statsbomb/events/3942852.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942785.json,200,raw/statsbomb/lineups/3942785.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942785.json,200,raw/statsbomb/events/3942785.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942415.json,200,raw/statsbomb/lineups/3942415.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942415.json,200,raw/statsbomb/events/3942415.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939973.json,200,raw/statsbomb/lineups/3939973.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939973.json,200,raw/statsbomb/events/3939973.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942229.json,200,raw/statsbomb/lineups/3942229.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942229.json,200,raw/statsbomb/events/3942229.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3942228.json,200,raw/statsbomb/lineups/3942228.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3942228.json,200,raw/statsbomb/events/3942228.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939985.json,200,raw/statsbomb/lineups/3939985.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939985.json,200,raw/statsbomb/events/3939985.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939984.json,200,raw/statsbomb/lineups/3939984.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939984.json,200,raw/statsbomb/events/3939984.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939981.json,200,raw/statsbomb/lineups/3939981.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939981.json,200,raw/statsbomb/events/3939981.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939989.json,200,raw/statsbomb/lineups/3939989.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939989.json,200,raw/statsbomb/events/3939989.json.gz
+Copa America,CONMEBOL-CA,2024,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3939969.json,200,raw/statsbomb/lineups/3939969.json.gz
+Copa America,CONMEBOL-CA,2024,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3939969.json,200,raw/statsbomb/events/3939969.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788758.json,200,raw/statsbomb/lineups/3788758.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788758.json,200,raw/statsbomb/events/3788758.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788773.json,200,raw/statsbomb/lineups/3788773.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788773.json,200,raw/statsbomb/events/3788773.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788765.json,200,raw/statsbomb/lineups/3788765.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788765.json,200,raw/statsbomb/events/3788765.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788761.json,200,raw/statsbomb/lineups/3788761.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788761.json,200,raw/statsbomb/events/3788761.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788760.json,200,raw/statsbomb/lineups/3788760.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788760.json,200,raw/statsbomb/events/3788760.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795108.json,200,raw/statsbomb/lineups/3795108.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795108.json,200,raw/statsbomb/events/3795108.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794687.json,200,raw/statsbomb/lineups/3794687.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794687.json,200,raw/statsbomb/events/3794687.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794690.json,200,raw/statsbomb/lineups/3794690.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794690.json,200,raw/statsbomb/events/3794690.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794685.json,200,raw/statsbomb/lineups/3794685.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794685.json,200,raw/statsbomb/events/3794685.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794692.json,200,raw/statsbomb/lineups/3794692.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794692.json,200,raw/statsbomb/events/3794692.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794689.json,200,raw/statsbomb/lineups/3794689.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794689.json,200,raw/statsbomb/events/3794689.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795107.json,200,raw/statsbomb/lineups/3795107.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795107.json,200,raw/statsbomb/events/3795107.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795187.json,200,raw/statsbomb/lineups/3795187.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795187.json,200,raw/statsbomb/events/3795187.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795220.json,200,raw/statsbomb/lineups/3795220.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795220.json,200,raw/statsbomb/events/3795220.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794686.json,200,raw/statsbomb/lineups/3794686.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794686.json,200,raw/statsbomb/events/3794686.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788763.json,200,raw/statsbomb/lineups/3788763.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788763.json,200,raw/statsbomb/events/3788763.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795506.json,200,raw/statsbomb/lineups/3795506.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795506.json,200,raw/statsbomb/events/3795506.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788769.json,200,raw/statsbomb/lineups/3788769.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788769.json,200,raw/statsbomb/events/3788769.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788766.json,200,raw/statsbomb/lineups/3788766.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788766.json,200,raw/statsbomb/events/3788766.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788764.json,200,raw/statsbomb/lineups/3788764.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788764.json,200,raw/statsbomb/events/3788764.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788755.json,200,raw/statsbomb/lineups/3788755.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788755.json,200,raw/statsbomb/events/3788755.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788754.json,200,raw/statsbomb/lineups/3788754.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788754.json,200,raw/statsbomb/events/3788754.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788762.json,200,raw/statsbomb/lineups/3788762.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788762.json,200,raw/statsbomb/events/3788762.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788747.json,200,raw/statsbomb/lineups/3788747.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788747.json,200,raw/statsbomb/events/3788747.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788741.json,200,raw/statsbomb/lineups/3788741.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788741.json,200,raw/statsbomb/events/3788741.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795109.json,200,raw/statsbomb/lineups/3795109.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795109.json,200,raw/statsbomb/events/3795109.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788770.json,200,raw/statsbomb/lineups/3788770.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788770.json,200,raw/statsbomb/events/3788770.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794688.json,200,raw/statsbomb/lineups/3794688.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794688.json,200,raw/statsbomb/events/3794688.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788774.json,200,raw/statsbomb/lineups/3788774.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788774.json,200,raw/statsbomb/events/3788774.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788771.json,200,raw/statsbomb/lineups/3788771.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788771.json,200,raw/statsbomb/events/3788771.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788772.json,200,raw/statsbomb/lineups/3788772.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788772.json,200,raw/statsbomb/events/3788772.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788768.json,200,raw/statsbomb/lineups/3788768.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788768.json,200,raw/statsbomb/events/3788768.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788767.json,200,raw/statsbomb/lineups/3788767.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788767.json,200,raw/statsbomb/events/3788767.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788753.json,200,raw/statsbomb/lineups/3788753.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788753.json,200,raw/statsbomb/events/3788753.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788759.json,200,raw/statsbomb/lineups/3788759.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788759.json,200,raw/statsbomb/events/3788759.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788757.json,200,raw/statsbomb/lineups/3788757.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788757.json,200,raw/statsbomb/events/3788757.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788745.json,200,raw/statsbomb/lineups/3788745.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788745.json,200,raw/statsbomb/events/3788745.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3795221.json,200,raw/statsbomb/lineups/3795221.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3795221.json,200,raw/statsbomb/events/3795221.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788746.json,200,raw/statsbomb/lineups/3788746.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788746.json,200,raw/statsbomb/events/3788746.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3794691.json,200,raw/statsbomb/lineups/3794691.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3794691.json,200,raw/statsbomb/events/3794691.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788756.json,200,raw/statsbomb/lineups/3788756.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788756.json,200,raw/statsbomb/events/3788756.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788749.json,200,raw/statsbomb/lineups/3788749.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788749.json,200,raw/statsbomb/events/3788749.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788750.json,200,raw/statsbomb/lineups/3788750.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788750.json,200,raw/statsbomb/events/3788750.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788748.json,200,raw/statsbomb/lineups/3788748.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788748.json,200,raw/statsbomb/events/3788748.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788751.json,200,raw/statsbomb/lineups/3788751.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788751.json,200,raw/statsbomb/events/3788751.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788752.json,200,raw/statsbomb/lineups/3788752.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788752.json,200,raw/statsbomb/events/3788752.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788742.json,200,raw/statsbomb/lineups/3788742.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788742.json,200,raw/statsbomb/events/3788742.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788775.json,200,raw/statsbomb/lineups/3788775.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788775.json,200,raw/statsbomb/events/3788775.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788776.json,200,raw/statsbomb/lineups/3788776.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788776.json,200,raw/statsbomb/events/3788776.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788743.json,200,raw/statsbomb/lineups/3788743.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788743.json,200,raw/statsbomb/events/3788743.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3788744.json,200,raw/statsbomb/lineups/3788744.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3788744.json,200,raw/statsbomb/events/3788744.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877115.json,200,raw/statsbomb/lineups/3877115.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877115.json,200,raw/statsbomb/events/3877115.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877170.json,200,raw/statsbomb/lineups/3877170.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877170.json,200,raw/statsbomb/events/3877170.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877060.json,200,raw/statsbomb/lineups/3877060.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877060.json,200,raw/statsbomb/events/3877060.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877090.json,200,raw/statsbomb/lineups/3877090.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877090.json,200,raw/statsbomb/events/3877090.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877194.json,200,raw/statsbomb/lineups/3877194.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877194.json,200,raw/statsbomb/events/3877194.json.gz
+Major League Soccer,USA-MLS,2023,lineups,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/lineups/3877072.json,200,raw/statsbomb/lineups/3877072.json.gz
+Major League Soccer,USA-MLS,2023,events,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/events/3877072.json,200,raw/statsbomb/events/3877072.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857276.json,200,raw/statsbomb/three-sixty/3857276.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857271.json,200,raw/statsbomb/three-sixty/3857271.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857296.json,200,raw/statsbomb/three-sixty/3857296.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857274.json,200,raw/statsbomb/three-sixty/3857274.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857255.json,200,raw/statsbomb/three-sixty/3857255.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857272.json,200,raw/statsbomb/three-sixty/3857272.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857278.json,200,raw/statsbomb/three-sixty/3857278.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857277.json,200,raw/statsbomb/three-sixty/3857277.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857273.json,200,raw/statsbomb/three-sixty/3857273.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857275.json,200,raw/statsbomb/three-sixty/3857275.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857261.json,200,raw/statsbomb/three-sixty/3857261.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857290.json,200,raw/statsbomb/three-sixty/3857290.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857298.json,200,raw/statsbomb/three-sixty/3857298.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857285.json,200,raw/statsbomb/three-sixty/3857285.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857282.json,200,raw/statsbomb/three-sixty/3857282.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857297.json,200,raw/statsbomb/three-sixty/3857297.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857294.json,200,raw/statsbomb/three-sixty/3857294.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857266.json,200,raw/statsbomb/three-sixty/3857266.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857284.json,200,raw/statsbomb/three-sixty/3857284.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857254.json,200,raw/statsbomb/three-sixty/3857254.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857265.json,200,raw/statsbomb/three-sixty/3857265.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857301.json,200,raw/statsbomb/three-sixty/3857301.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857268.json,200,raw/statsbomb/three-sixty/3857268.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857269.json,200,raw/statsbomb/three-sixty/3857269.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869321.json,200,raw/statsbomb/three-sixty/3869321.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857292.json,200,raw/statsbomb/three-sixty/3857292.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857295.json,200,raw/statsbomb/three-sixty/3857295.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869685.json,200,raw/statsbomb/three-sixty/3869685.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869684.json,200,raw/statsbomb/three-sixty/3869684.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857256.json,200,raw/statsbomb/three-sixty/3857256.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869151.json,200,raw/statsbomb/three-sixty/3869151.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857257.json,200,raw/statsbomb/three-sixty/3857257.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857258.json,200,raw/statsbomb/three-sixty/3857258.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857288.json,200,raw/statsbomb/three-sixty/3857288.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857267.json,200,raw/statsbomb/three-sixty/3857267.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857287.json,200,raw/statsbomb/three-sixty/3857287.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869486.json,200,raw/statsbomb/three-sixty/3869486.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857260.json,200,raw/statsbomb/three-sixty/3857260.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857264.json,200,raw/statsbomb/three-sixty/3857264.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857289.json,200,raw/statsbomb/three-sixty/3857289.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869254.json,200,raw/statsbomb/three-sixty/3869254.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869118.json,200,raw/statsbomb/three-sixty/3869118.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869519.json,200,raw/statsbomb/three-sixty/3869519.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869354.json,200,raw/statsbomb/three-sixty/3869354.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869552.json,200,raw/statsbomb/three-sixty/3869552.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869420.json,200,raw/statsbomb/three-sixty/3869420.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869220.json,200,raw/statsbomb/three-sixty/3869220.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869219.json,200,raw/statsbomb/three-sixty/3869219.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869253.json,200,raw/statsbomb/three-sixty/3869253.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869152.json,200,raw/statsbomb/three-sixty/3869152.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3869117.json,200,raw/statsbomb/three-sixty/3869117.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857270.json,200,raw/statsbomb/three-sixty/3857270.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857263.json,200,raw/statsbomb/three-sixty/3857263.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857259.json,200,raw/statsbomb/three-sixty/3857259.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857283.json,200,raw/statsbomb/three-sixty/3857283.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857286.json,200,raw/statsbomb/three-sixty/3857286.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857300.json,200,raw/statsbomb/three-sixty/3857300.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857299.json,200,raw/statsbomb/three-sixty/3857299.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857293.json,200,raw/statsbomb/three-sixty/3857293.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857291.json,200,raw/statsbomb/three-sixty/3857291.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857281.json,200,raw/statsbomb/three-sixty/3857281.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857280.json,200,raw/statsbomb/three-sixty/3857280.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857279.json,200,raw/statsbomb/three-sixty/3857279.json.gz
+FIFA World Cup,WORLD-WC,2022,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3857262.json,200,raw/statsbomb/three-sixty/3857262.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930166.json,200,raw/statsbomb/three-sixty/3930166.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930159.json,200,raw/statsbomb/three-sixty/3930159.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930163.json,200,raw/statsbomb/three-sixty/3930163.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930181.json,200,raw/statsbomb/three-sixty/3930181.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930178.json,200,raw/statsbomb/three-sixty/3930178.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930160.json,200,raw/statsbomb/three-sixty/3930160.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930170.json,200,raw/statsbomb/three-sixty/3930170.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938643.json,200,raw/statsbomb/three-sixty/3938643.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938641.json,200,raw/statsbomb/three-sixty/3938641.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938642.json,200,raw/statsbomb/three-sixty/3938642.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938639.json,200,raw/statsbomb/three-sixty/3938639.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938638.json,200,raw/statsbomb/three-sixty/3938638.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938640.json,200,raw/statsbomb/three-sixty/3938640.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938637.json,200,raw/statsbomb/three-sixty/3938637.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938644.json,200,raw/statsbomb/three-sixty/3938644.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941019.json,200,raw/statsbomb/three-sixty/3941019.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942227.json,200,raw/statsbomb/three-sixty/3942227.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930174.json,200,raw/statsbomb/three-sixty/3930174.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930162.json,200,raw/statsbomb/three-sixty/3930162.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930176.json,200,raw/statsbomb/three-sixty/3930176.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930169.json,200,raw/statsbomb/three-sixty/3930169.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942819.json,200,raw/statsbomb/three-sixty/3942819.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3943043.json,200,raw/statsbomb/three-sixty/3943043.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942752.json,200,raw/statsbomb/three-sixty/3942752.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942382.json,200,raw/statsbomb/three-sixty/3942382.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942349.json,200,raw/statsbomb/three-sixty/3942349.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930180.json,200,raw/statsbomb/three-sixty/3930180.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930171.json,200,raw/statsbomb/three-sixty/3930171.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942226.json,200,raw/statsbomb/three-sixty/3942226.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3938645.json,200,raw/statsbomb/three-sixty/3938645.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930184.json,200,raw/statsbomb/three-sixty/3930184.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941022.json,200,raw/statsbomb/three-sixty/3941022.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941021.json,200,raw/statsbomb/three-sixty/3941021.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941020.json,200,raw/statsbomb/three-sixty/3941020.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941018.json,200,raw/statsbomb/three-sixty/3941018.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3941017.json,200,raw/statsbomb/three-sixty/3941017.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930182.json,200,raw/statsbomb/three-sixty/3930182.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930179.json,200,raw/statsbomb/three-sixty/3930179.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3940983.json,200,raw/statsbomb/three-sixty/3940983.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3940878.json,200,raw/statsbomb/three-sixty/3940878.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930177.json,200,raw/statsbomb/three-sixty/3930177.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930173.json,200,raw/statsbomb/three-sixty/3930173.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930172.json,200,raw/statsbomb/three-sixty/3930172.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930167.json,200,raw/statsbomb/three-sixty/3930167.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930168.json,200,raw/statsbomb/three-sixty/3930168.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930165.json,200,raw/statsbomb/three-sixty/3930165.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930164.json,200,raw/statsbomb/three-sixty/3930164.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930161.json,200,raw/statsbomb/three-sixty/3930161.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930183.json,200,raw/statsbomb/three-sixty/3930183.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930175.json,200,raw/statsbomb/three-sixty/3930175.json.gz
+UEFA Euro,UEFA-EURO,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3930158.json,200,raw/statsbomb/three-sixty/3930158.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939991.json,404,raw/statsbomb/three-sixty/3939991.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939987.json,404,raw/statsbomb/three-sixty/3939987.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939982.json,404,raw/statsbomb/three-sixty/3939982.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939970.json,404,raw/statsbomb/three-sixty/3939970.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939980.json,404,raw/statsbomb/three-sixty/3939980.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939977.json,404,raw/statsbomb/three-sixty/3939977.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939975.json,404,raw/statsbomb/three-sixty/3939975.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939974.json,404,raw/statsbomb/three-sixty/3939974.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939986.json,404,raw/statsbomb/three-sixty/3939986.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939971.json,404,raw/statsbomb/three-sixty/3939971.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939979.json,404,raw/statsbomb/three-sixty/3939979.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939988.json,404,raw/statsbomb/three-sixty/3939988.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939990.json,404,raw/statsbomb/three-sixty/3939990.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939983.json,404,raw/statsbomb/three-sixty/3939983.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939972.json,404,raw/statsbomb/three-sixty/3939972.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939978.json,404,raw/statsbomb/three-sixty/3939978.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939976.json,404,raw/statsbomb/three-sixty/3939976.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939992.json,404,raw/statsbomb/three-sixty/3939992.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942416.json,404,raw/statsbomb/three-sixty/3942416.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3943077.json,404,raw/statsbomb/three-sixty/3943077.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3943076.json,404,raw/statsbomb/three-sixty/3943076.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942852.json,404,raw/statsbomb/three-sixty/3942852.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942785.json,404,raw/statsbomb/three-sixty/3942785.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942415.json,404,raw/statsbomb/three-sixty/3942415.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939973.json,404,raw/statsbomb/three-sixty/3939973.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942229.json,404,raw/statsbomb/three-sixty/3942229.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3942228.json,404,raw/statsbomb/three-sixty/3942228.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939985.json,404,raw/statsbomb/three-sixty/3939985.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939984.json,404,raw/statsbomb/three-sixty/3939984.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939981.json,404,raw/statsbomb/three-sixty/3939981.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939989.json,404,raw/statsbomb/three-sixty/3939989.json.gz
+Copa America,CONMEBOL-CA,2024,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3939969.json,404,raw/statsbomb/three-sixty/3939969.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788758.json,200,raw/statsbomb/three-sixty/3788758.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788773.json,200,raw/statsbomb/three-sixty/3788773.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788765.json,200,raw/statsbomb/three-sixty/3788765.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788761.json,200,raw/statsbomb/three-sixty/3788761.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788760.json,200,raw/statsbomb/three-sixty/3788760.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795108.json,200,raw/statsbomb/three-sixty/3795108.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794687.json,200,raw/statsbomb/three-sixty/3794687.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794690.json,200,raw/statsbomb/three-sixty/3794690.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794685.json,200,raw/statsbomb/three-sixty/3794685.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794692.json,200,raw/statsbomb/three-sixty/3794692.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794689.json,200,raw/statsbomb/three-sixty/3794689.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795107.json,200,raw/statsbomb/three-sixty/3795107.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795187.json,200,raw/statsbomb/three-sixty/3795187.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795220.json,200,raw/statsbomb/three-sixty/3795220.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794686.json,200,raw/statsbomb/three-sixty/3794686.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788763.json,200,raw/statsbomb/three-sixty/3788763.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795506.json,200,raw/statsbomb/three-sixty/3795506.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788769.json,200,raw/statsbomb/three-sixty/3788769.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788766.json,200,raw/statsbomb/three-sixty/3788766.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788764.json,200,raw/statsbomb/three-sixty/3788764.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788755.json,200,raw/statsbomb/three-sixty/3788755.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788754.json,200,raw/statsbomb/three-sixty/3788754.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788762.json,200,raw/statsbomb/three-sixty/3788762.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788747.json,200,raw/statsbomb/three-sixty/3788747.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788741.json,200,raw/statsbomb/three-sixty/3788741.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795109.json,200,raw/statsbomb/three-sixty/3795109.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788770.json,200,raw/statsbomb/three-sixty/3788770.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794688.json,200,raw/statsbomb/three-sixty/3794688.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788774.json,200,raw/statsbomb/three-sixty/3788774.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788771.json,200,raw/statsbomb/three-sixty/3788771.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788772.json,200,raw/statsbomb/three-sixty/3788772.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788768.json,200,raw/statsbomb/three-sixty/3788768.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788767.json,200,raw/statsbomb/three-sixty/3788767.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788753.json,200,raw/statsbomb/three-sixty/3788753.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788759.json,200,raw/statsbomb/three-sixty/3788759.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788757.json,200,raw/statsbomb/three-sixty/3788757.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788745.json,200,raw/statsbomb/three-sixty/3788745.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3795221.json,200,raw/statsbomb/three-sixty/3795221.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788746.json,200,raw/statsbomb/three-sixty/3788746.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3794691.json,200,raw/statsbomb/three-sixty/3794691.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788756.json,200,raw/statsbomb/three-sixty/3788756.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788749.json,200,raw/statsbomb/three-sixty/3788749.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788750.json,200,raw/statsbomb/three-sixty/3788750.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788748.json,200,raw/statsbomb/three-sixty/3788748.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788751.json,200,raw/statsbomb/three-sixty/3788751.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788752.json,200,raw/statsbomb/three-sixty/3788752.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788742.json,200,raw/statsbomb/three-sixty/3788742.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788775.json,200,raw/statsbomb/three-sixty/3788775.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788776.json,200,raw/statsbomb/three-sixty/3788776.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788743.json,200,raw/statsbomb/three-sixty/3788743.json.gz
+UEFA Euro,UEFA-EURO,2020 (played 2021),three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3788744.json,200,raw/statsbomb/three-sixty/3788744.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877115.json,200,raw/statsbomb/three-sixty/3877115.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877170.json,200,raw/statsbomb/three-sixty/3877170.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877060.json,200,raw/statsbomb/three-sixty/3877060.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877090.json,200,raw/statsbomb/three-sixty/3877090.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877194.json,200,raw/statsbomb/three-sixty/3877194.json.gz
+Major League Soccer,USA-MLS,2023,three_sixty,statsbomb/open-data,https://raw.githubusercontent.com/statsbomb/open-data/master/data/three-sixty/3877072.json,200,raw/statsbomb/three-sixty/3877072.json.gz

@@ -1,0 +1,7 @@
+# Fox Sports premier-league scoreboard 2026-11-07: score fields only (prices not read). Source https://www.foxsports.com/soccer/premier-league/scores?date=2026-11-07
+# Original page SHA-256 9d4e2cf7a4171dfffca17bbdce8879a3d19c3f950fe956120d3f15e20490b14c (193673 B), retrieved 2026-12-06T03:23:05+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:891156	2026-11-07	Arsenal FC (ARS, 9-0-1) 1 - 0 Hull City AFC (HUL, 2-5-3)	FINAL	https://www.foxsports.com/soccer/premier-league-arsenal-vs-hull-city-nov-07-2026-game-boxscore-891156
+FOX:SOC:891160	2026-11-07	Fulham FC (FUL, 2-4-4) 1 - 1 Newcastle United FC (NEW, 3-3-4)	FINAL	https://www.foxsports.com/soccer/premier-league-fulham-vs-newcastle-nov-07-2026-game-boxscore-891160
+FOX:SOC:891162	2026-11-07	Leeds United FC (LEE, 3-5-2) 1 - 0 Tottenham Hotspur FC (TOT, 3-3-4)	FINAL	https://www.foxsports.com/soccer/premier-league-leeds-united-vs-tottenham-hotspur-nov-07-2026-game-boxscore-891162
+FOX:SOC:891164	2026-11-07	Nottingham Forest FC (NF, 2-3-5) 3 - 1 Manchester City FC (MCI, 7-0-3)	FINAL	https://www.foxsports.com/soccer/premier-league-nottingham-vs-man-city-nov-07-2026-game-boxscore-891164

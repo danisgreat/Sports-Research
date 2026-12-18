@@ -1,0 +1,6 @@
+# Fox Sports bundesliga scoreboard 2026-11-29: score fields only (prices not read). Source https://www.foxsports.com/soccer/bundesliga/scores?date=2026-11-29
+# Original page SHA-256 249ca8a652773f709121490232ec7caba47bb32c7771faf26dde887080a7a317 (185887 B), retrieved 2026-12-06T03:27:08+00:00
+# Fox top row = home (checked on 205 games shared with openfootball, 2026-27 to 20 Sep). Names mapped to openfootball names.
+FOX:SOC:912636	2026-11-29	Borussia Dortmund (DOR, 7-3-1) 1 - 2 Bayer 04 Leverkusen (LEV, 7-1-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-dortmund-vs-leverkusen-nov-29-2026-game-boxscore-912636
+FOX:SOC:912638	2026-11-29	TSG 1899 Hoffenheim (HOF, 4-0-7) 0 - 4 FC Augsburg (AUG, 4-3-4)	FINAL	https://www.foxsports.com/soccer/bundesliga-hoffenheim-vs-fc-augsburg-nov-29-2026-game-boxscore-912638
+FOX:SOC:912639	2026-11-29	SC Freiburg (FBG, 7-2-2) 2 - 2 RB Leipzig (RBL, 7-1-3)	FINAL	https://www.foxsports.com/soccer/bundesliga-sc-freiburg-vs-rb-leipzig-nov-29-2026-game-boxscore-912639

@@ -1,0 +1,48 @@
+sport,competition,year,source,games_in_schedule_source,games_with_player_stats,player_year_rows,status,note
+American football,NFL postseason,2023,fox_nfl_player_year,13,13,494,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football,NFL postseason,2024,fox_nfl_player_year,13,13,492,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football,NFL postseason,2025,fox_nfl_player_year,13,13,477,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football,NFL postseason,2026,fox_nfl_player_year,13,13,500,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 13
+American football,NFL preseason,2022,fox_nfl_player_year,48,48,1958,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football,NFL preseason,2023,fox_nfl_player_year,48,48,2054,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football,NFL preseason,2024,fox_nfl_player_year,49,49,2049,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football,NFL preseason,2025,fox_nfl_player_year,48,48,2039,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 0
+American football,NFL regular,2021,fox_nfl_player_year,1,1,62,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 240
+American football,NFL regular,2022,fox_nfl_player_year,223,223,1914,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 273
+American football,NFL regular,2023,fox_nfl_player_year,288,288,2363,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 285
+American football,NFL regular,2024,fox_nfl_player_year,272,272,2195,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 273
+American football,NFL regular,2025,fox_nfl_player_year,273,273,2328,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 272
+American football,NFL regular,2026,fox_nfl_player_year,210,210,2203,per-player box scores,games_in_schedule_source = Fox games.csv; official final games in nfl_games.csv (JSON schedule) = 209
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2021,cfb_player_year,849,849,8397,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2022,cfb_player_year,854,854,7386,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2023,cfb_player_year,868,868,9420,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2024,cfb_player_year,917,917,12354,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2025,cfb_player_year,912,912,12679,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) regular season",2026,cfb_player_year,917,917,13290,per-player box scores (workaround mirror),mirror ends 2026-11-29: no conference championship week
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2021,cfb_player_year,31,31,1121,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2022,cfb_player_year,44,44,1387,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2023,cfb_player_year,42,42,2124,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2024,cfb_player_year,43,43,2647,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2025,cfb_player_year,47,47,2797,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) postseason",2026,cfb_player_year,10,10,494,per-player box scores (workaround mirror),mirror ends 2026-11-29: no conference championship week
+American football,"NCAA football (ESPN, FBS-involved games) other (all-star/bowl-week)",2022,cfb_player_year,4,4,126,per-player box scores (workaround mirror),
+American football,"NCAA football (ESPN, FBS-involved games) other (all-star/bowl-week)",2023,cfb_player_year,4,4,143,per-player box scores (workaround mirror),
+American football,CFL regular season (stats.cfl.ca game logs),2021,cfl_player_year,63,63,125,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL regular season (stats.cfl.ca game logs),2022,cfl_player_year,81,81,173,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL regular season (stats.cfl.ca game logs),2023,cfl_player_year,81,81,212,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL regular season (stats.cfl.ca game logs),2024,cfl_player_year,81,81,301,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL regular season (stats.cfl.ca game logs),2025,cfl_player_year,81,81,373,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL regular season (stats.cfl.ca game logs),2026,cfl_player_year,81,81,578,per-player game logs (survivor-only before 2026),only players listed on the 2026 CFL pages; no preseason/playoff logs
+American football,CFL postseason / preseason / Grey Cup,2021,cfl_greycup_player_year,,1 (Grey Cup only),52,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,CFL postseason / preseason / Grey Cup,2022,cfl_greycup_player_year,,1 (Grey Cup only),61,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,CFL postseason / preseason / Grey Cup,2023,cfl_greycup_player_year,,1 (Grey Cup only),58,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,CFL postseason / preseason / Grey Cup,2024,cfl_greycup_player_year,,1 (Grey Cup only),60,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,CFL postseason / preseason / Grey Cup,2025,cfl_greycup_player_year,,1 (Grey Cup only),58,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,CFL postseason / preseason / Grey Cup,2026,cfl_greycup_player_year,,1 (Grey Cup only),58,Grey Cup individual stats from Wikipedia only,no other CFL playoff or preseason player stats
+American football,NFL 2021 season (Fox),2021-2026,none,,0,0,NO per-player table,"Fox has 1 game for 2021; NFL JSON mirror (sportsdataverse/nfl-raw) has play-level player stat rows only, not tabled per player (stat-type code dictionary not in the source)"
+American football,NFL via nfl_play_player_stats (JSON mirror),2021-2026,none,,0,0,NO per-player table,"1,093,169 play-level rows 2021-2026 not aggregated: statType codes undefined in the source"
+American football,"nfldata (nflverse/nfldata games, standings, rosters, draft)",2021-2026,none,,0,0,NO per-player table,team/schedule/roster data only: no per-player counting stats
+American football,NCAA FCS (non-FBS) games,2021-2026,none,,0,0,NO per-player table,only FCS opponents of FBS teams appear (ESPN FBS-involved schedule)
+American football,"UFL, ELF, GFL, LFA, IFAF, U SPORTS, XFL",2021-2026,none,,0,0,NO per-player table,Wikipedia season pages only; no per-player stats in any extracted source
+American football,CFB conference championships / games after 2026-11-29,2021-2026,none,,0,0,NO per-player table,mirror ends 2026-11-29
+American football,CFL 2021-2025 players not on 2026 lists,2021-2026,none,,0,0,NO per-player table,game logs exist only for the 566 players found on 2026 pages

@@ -1,0 +1,9 @@
+checked_at,host,path_type,example_url,robots_http,claude_agent,script,status
+2026-12-06T01:18:04+00:00,raw.githubusercontent.com,/nflverse/nfldata,https://raw.githubusercontent.com/nflverse/nfldata/master/README.md,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:18:07+00:00,raw.githubusercontent.com,/nflverse/nfldata,https://raw.githubusercontent.com/nflverse/nfldata/master/DATASETS.md,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:18:45+00:00,raw.githubusercontent.com,/nflverse/nfldata,https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:23:08+00:00,raw.githubusercontent.com,/nflverse/nflfastR-roster,https://raw.githubusercontent.com/nflverse/nflfastR-roster/master/README.md,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:23:11+00:00,raw.githubusercontent.com,/nflverse/nflfastR-data,https://raw.githubusercontent.com/nflverse/nflfastR-data/master/README.md,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:23:14+00:00,raw.githubusercontent.com,/nflverse/nflverse-data,https://raw.githubusercontent.com/nflverse/nflverse-data/master/README.md,404,NO_RULES_FILE,NO_RULES_FILE,NO_RULES_FILE
+2026-12-06T01:24:04+00:00,www.nfl.com,/legal/terms,https://www.nfl.com/legal/terms/,200,ALLOWED,ALLOWED,ALLOWED
+2026-12-06T01:24:11+00:00,www.nfl.com,/games/cowboys-at-eagles-2025-reg-1,https://www.nfl.com/games/cowboys-at-eagles-2025-reg-1,200,ALLOWED,ALLOWED,ALLOWED

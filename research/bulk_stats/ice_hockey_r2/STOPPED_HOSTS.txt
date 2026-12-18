@@ -1,0 +1,10 @@
+www.hokej.cz
+www.khl.ru
+en.khl.ru
+stats.iihf.com
+www.del.org
+en.wikipedia.org
+www.del-2.org | 2026-12-12 | HTTP 403 on https://www.del-2.org/robots.txt for a plain curl request (ice_hockey_r2 gaps agent; 4 earlier audited generic-UA page fetches had returned 200); host stopped by rule, no retry, no bypass
+www.sport-express.ru | 2026-12-12 | HTTP 403 at https://www.sport-express.ru/hockey/ (ice_hockey_r2); no retry, no bypass
+www.chl.ca | 2026-12-12 | HTTP 403 at https://www.chl.ca/ohl/stats/ (ice_hockey_r2); no retry, no bypass
+www.hokejportal.cz | 2026-12-12 | terms of use (/podminky-uzivani) forbid mass downloading by automated tools (scraping); 4 requests (robots, stats page, terms) made before the terms were read; no further requests (ice_hockey_r2); no retry, no bypass

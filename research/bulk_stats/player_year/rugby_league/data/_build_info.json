@@ -1,0 +1,31 @@
+{
+ "nrlcom": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/rugby_league/data/nrlcom_player_year.csv",
+  "rows": 4971,
+  "bytes": 2285495,
+  "raw_rows": 56491,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "rlp": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/rugby_league/data/rlp_player_year.csv.gz",
+  "rows": 11270,
+  "bytes": 263630,
+  "raw_rows": 94084,
+  "undated_excluded": 34,
+  "after_cutoff_excluded": 0,
+  "not_completed_excluded": 0,
+  "duplicates_dropped": 0
+ },
+ "superleague": {
+  "path": "/tmp/claude-0/-home-user-Sports-Research/fc2783a6-6f1f-50b6-ade7-1ef1b67b9e8e/scratchpad/bulk_stats/player_year/rugby_league/data/superleague_player_year.csv",
+  "rows": 2986,
+  "bytes": 1815118,
+  "raw_rows": 23216,
+  "undated_excluded": 0,
+  "after_cutoff_excluded": 0,
+  "duplicates_dropped": 16,
+  "note_lineup_rows_without_names_skipped": 84
+ }
+}

@@ -1,0 +1,13 @@
+file,rows,bytes,source
+m11_player_year.csv.gz,10330,228956,11v11
+brasileirao_player_year.csv,2362,418289,brasileirao
+fotmob_player_year.csv.gz,37273,2999808,fotmob
+fox_soccer_player_year.csv,10588,2669969,fox_soccer
+futbol24_player_year.csv.gz,22338,443193,futbol24
+martj42_player_year.csv,5268,1213147,martj42
+openfootball_player_year.csv,2084,468353,openfootball
+pl_sdp_player_year.csv,5441,1390154,pl_sdp
+skillcorner_player_year.csv,369,69183,skillcorner
+statsbomb_player_year.csv,2120,849675,statsbomb
+statsbomb_r1_player_year.csv,1538,311017,statsbomb_r1
+wikipedia_player_year.csv,1874,296413,wikipedia

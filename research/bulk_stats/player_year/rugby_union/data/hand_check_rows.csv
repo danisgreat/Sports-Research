@@ -1,0 +1,21 @@
+row_index,player,player_id,competition,year,team,games_played,points_stat,columns_compared,game_list_ok,all_ok,diffs
+866,Nick Tompkins,104921,Autumn Nations Series,2025,Wales,2,5.0,36,True,True,{}
+5455,Patrick Sobela,101705,Challenge Cup,2022,Lyon,6,0.0,36,True,True,{}
+6511,Zander du Plessis,239992,Challenge Cup,2023,Lions,1,0.0,36,True,True,{}
+8575,Ave Jonathan Maalo,251579,Challenge Cup,2025,Lyon,2,5.0,36,True,True,{}
+10314,Ewald van der Westhuizen,142968,Currie Cup,2021,Griquas,1,,36,True,True,{}
+15198,Tom Dunn,225778,Investec Champions Cup,2024,Bath Rugby,3,5.0,36,True,True,{}
+17702,Mathys Belaubre,250966,Investec Champions Cup,2026,Clermont,1,5.0,36,True,True,{}
+18653,Martin Sigren,110107,Internationals,2021,Chile,2,,36,True,True,{}
+19935,Juan Echeverria,211179,Internationals,2022,Uruguay,5,0.0,36,True,True,{}
+24019,Hidetomo Nabeshima,245427,Japan Rugby League One,2024,Urayasu D-Rocks,2,5.0,36,True,True,{}
+30431,Jordan Holgate,215294,Gallagher Premiership,2023,Newcastle Red Bulls,1,0.0,36,True,True,{}
+31924,Charlie Clare,216656,Gallagher Premiership,2026,Leicester Tigers,9,5.0,36,True,True,{}
+35483,Thomas Adelaide,258123,Pro D2,2025,Colomiers,11,0.0,36,True,True,{}
+40428,Dom Gardiner,237721,Super Rugby Pacific,2024,Crusaders,10,0.0,36,True,True,{}
+41854,Joseph Dweba,213725,Rugby Championship,2022,Springboks,2,0.0,36,True,True,{}
+42368,Steffon Armitage,160569,Top 14,2021,Biarritz,12,0.0,36,True,True,{}
+42489,Theo Hannoyer,138146,Top 14,2021,Castres,2,0.0,36,True,True,{}
+45132,Brad Weber,155097,Top 14,2024,Stade Francais,24,15.0,36,True,True,{}
+48722,Jordan Duggan,123372,United Rugby Championship,2023,Connacht,8,0.0,36,True,True,{}
+51567,Henco van Wyk,236721,United Rugby Championship,2026,Lions,15,35.0,36,True,True,{}

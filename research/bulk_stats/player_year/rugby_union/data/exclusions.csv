@@ -1,0 +1,5 @@
+source,rule,n
+RugbyPass,undated game excluded,0
+RugbyPass,kickoff date after 2026-12-09 excluded,0
+RugbyPass,latest kickoff date included,2026-12-06
+RugbyPass,date used,kickoff_utc date (UTC); a late local kickoff can fall on the next UTC day
