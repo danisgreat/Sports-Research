@@ -1,0 +1,8 @@
+source,files,rows
+"football-data.co.uk (owner robots override, odds dropped)",500,229895
+"schochastics/football-data games.parquet (ODC-By), full_time=F",1,704481
+research/bulk_history/soccer/MATCHES.csv (openfootball),1,25143
+openfootball/champions-league txt (gap-fill raw cache),13,1952
+gap-fill combined.csv FT_90 fit_allowed=1,28,132606
+ESPN site API scoreboards (owner robots override; odds never read),61,100174
+martj42/international_results results.csv (CC0),1,15904

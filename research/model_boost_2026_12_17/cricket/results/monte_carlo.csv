@@ -1,0 +1,3 @@
+pair,innings,draws_per_innings,brier_total_mc,brier_total_analytic,max_abs_mc_minus_analytic,fourway_brier_joint,fourway_brier_independent
+T20_p+T20_total,12502,8000,0.21823,0.21822,0.0219,0.63516,0.66945
+ODI_o10+ODI_total,3234,8000,0.22413,0.22415,0.0225,0.67854,0.69402

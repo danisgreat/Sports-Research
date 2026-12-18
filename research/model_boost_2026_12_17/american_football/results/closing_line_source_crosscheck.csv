@@ -1,0 +1,3 @@
+pair,games,spread_within_0_5,spread_within_1_5,total_within_0_5,total_within_1_5,mean_abs_spread_diff,mean_abs_total_diff
+sbr vs espn,197,188,196,185,197,0.2081,0.2157
+nflverse vs sbr (NFL 2015-16..2021-22),1649,1463,1626,1558,1645,0.3023,0.2556

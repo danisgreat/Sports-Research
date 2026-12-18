@@ -1,0 +1,15 @@
+scope,year,date,pair,primary_source,primary_score,check_source,check_ref,check_score,result
+Soccer/Coupang Play Series,2024,2024-07-31,Team K League v Tottenham Hotspur,kowiki,3-4,espn_club.friendly,event 705906,3-4,AGREE
+Soccer/Coupang Play Series,2024,2024-08-03,Bayern Munich v Tottenham Hotspur,kowiki,2-1,espn_club.friendly,event 702840,2-1,AGREE
+Soccer/Coupang Play Series,2025,2025-08-03,Tottenham Hotspur v Newcastle United,kowiki,1-1,espn_club.friendly,event 739968,1-1,AGREE
+Soccer/Coupang Play Series,2026,2026-08-09,Manchester City v Atletico Madrid,kowiki,3-1,espn_club.friendly,event 401886560,3-1,AGREE
+Soccer/Coupang Play Series,2025,2025-07-30,Team K League v Newcastle United,kowiki,1-0,news_headline,news/daum_20250730220150937.html,1-0,AGREE
+Soccer/Coupang Play Series,2026,2026-08-05,Team K League v Manchester City,kowiki,1-3,news_headline,news/newsis_NISX20260805_0003738108.html,1-3,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-17,Howlers Sporting Singtam v Red Panda FC,theawayend,0-0,sikkimexpress,sikkimexpress/a-division-s-league-2026-sikkim-police-defeats-sang-mustang.html (date_basis=GUARDED_WEEKDAY),0-0,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-17,Sikkim Police FT v Sang Mustang FC,theawayend,4-2,sikkimexpress,sikkimexpress/a-division-s-league-2026-sikkim-police-defeats-sang-mustang.html (date_basis=GUARDED_WEEKDAY),4-2,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-18,Gangtok Himalayan SC v Northerners Football Club,theawayend,2-1,sikkimexpress,sikkimexpress/a-division-s-league-2026-wins-for-gangtok-himalayan-sc-and-sikkim-aakraman.html (date_basis=GUARDED_WEEKDAY),2-1,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-18,Sikkim Aakraman FC v Dzongri Football Club,theawayend,6-1,sikkimexpress,sikkimexpress/a-division-s-league-2026-wins-for-gangtok-himalayan-sc-and-sikkim-aakraman.html (date_basis=GUARDED_WEEKDAY),6-1,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-20,Gangtok Himalayan SC v Sang Mustang FC,theawayend,1-1,sikkimexpress,sikkimexpress/a-division-s-league-2026-sikkim-aakraman-overcomes-red-panda.html (date_basis=GUARDED_WEEKDAY),1-1,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-20,Sikkim Aakraman FC v Red Panda FC,theawayend,2-1,sikkimexpress,sikkimexpress/a-division-s-league-2026-sikkim-aakraman-overcomes-red-panda.html (date_basis=GUARDED_WEEKDAY),2-1,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-21,Sikkim Brotherhood FC v Northerners Football Club,theawayend,10-1,sikkimexpress,sikkimexpress/a-division-s-league-2026-wins-for-sikkim-brotherhood-fc-and-dzongri-fc.html (date_basis=GUARDED_WEEKDAY),10-1,AGREE
+Soccer/Sikkim SFA A Division S-League,2026,2026-08-21,Dzongri Football Club v Sikkim Boys’ Football Club,theawayend,4-2,sikkimexpress,sikkimexpress/a-division-s-league-2026-wins-for-sikkim-brotherhood-fc-and-dzongri-fc.html (date_basis=GUARDED_WEEKDAY),4-2,AGREE

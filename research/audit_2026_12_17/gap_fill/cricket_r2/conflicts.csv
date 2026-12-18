@@ -1,0 +1,2 @@
+scope,date,home,away,source_a,source_b,value_a,value_b,what_differs,resolution
+Cricket/ODI Tri-Series,2012-03-06,Australia,Sri Lanka,wikipedia_en_cricket_pages_2026_12_17,cricsheet_org_all_json_2026_12_16,Australia:271 Sri Lanka:272,Australia:271 Sri Lanka:274,score differs,NOT_RESOLVED (no third source)

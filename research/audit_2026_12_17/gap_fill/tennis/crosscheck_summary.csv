@@ -1,0 +1,27 @@
+scope,year,source_a,source_b,rows_a,rows_b,rows_agreeing_on_first_pass
+Tennis/ATP Almaty,2024,sackmann_atp_fork,tml_atp,27,27,27
+Tennis/ATP Stockholm Open,2013,sackmann_atp_fork,tml_atp,26,26,26
+Tennis/ATP Stockholm Open,2013,sackmann_atp_fork,tdcouk_dagbolade,26,26,26
+Tennis/ATP Stockholm Open,2023,sackmann_atp_fork,tml_atp,27,27,27
+Tennis/ATP Stockholm Open,2023,sackmann_atp_fork,tdcouk_dagbolade,27,27,27
+Tennis/ATP Winston-Salem,2012,sackmann_atp_fork,tml_atp,47,47,46
+Tennis/ATP Winston-Salem,2012,sackmann_atp_fork,tdcouk_dagbolade,47,47,45
+Tennis/ATP Winston-Salem,2013,sackmann_atp_fork,tml_atp,47,47,47
+Tennis/ATP Winston-Salem,2013,sackmann_atp_fork,tdcouk_dagbolade,47,47,41
+Tennis/ATP Winston-Salem,2014,sackmann_atp_fork,tml_atp,46,46,46
+Tennis/ATP Winston-Salem,2014,sackmann_atp_fork,tdcouk_dagbolade,46,46,46
+Tennis/ATP Winston-Salem,2016,sackmann_atp_fork,tml_atp,46,46,44
+Tennis/ATP Winston-Salem,2016,sackmann_atp_fork,tdcouk_dagbolade,46,46,44
+Tennis/ATP Winston-Salem,2017,sackmann_atp_fork,tml_atp,47,47,47
+Tennis/ATP Winston-Salem,2017,sackmann_atp_fork,tdcouk_dagbolade,47,47,47
+Tennis/ATP Winston-Salem,2018,sackmann_atp_fork,tml_atp,46,46,45
+Tennis/ATP Winston-Salem,2018,sackmann_atp_fork,tdcouk_dagbolade,46,46,45
+Tennis/ATP Winston-Salem,2021,sackmann_atp_fork,tml_atp,47,47,46
+Tennis/ATP Winston-Salem,2021,sackmann_atp_fork,tdcouk_dagbolade,47,47,46
+Tennis/WTA Korea Open,2012,sackmann_wta_fork,tdcouk_dagbolade,30,30,25
+Tennis/WTA Korea Open,2013,sackmann_wta_fork,tdcouk_dagbolade,31,31,27
+Tennis/WTA Korea Open,2014,sackmann_wta_fork,tdcouk_dagbolade,31,31,31
+Tennis/WTA Korea Open,2016,sackmann_wta_fork,tdcouk_dagbolade,31,31,29
+Tennis/WTA Korea Open,2017,sackmann_wta_fork,tdcouk_dagbolade,31,31,31
+Tennis/WTA Korea Open,2018,sackmann_wta_fork,tdcouk_dagbolade,31,31,30
+Tennis/WTA Korea Open,2023,sackmann_wta_fork,tdcouk_dagbolade,31,31,31

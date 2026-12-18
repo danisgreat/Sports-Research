@@ -1,0 +1,689 @@
+card_id,date,competition,comp,home,away,home_m,away_m,family,side,line,result,synthetic_side,p,p_push,mu_m,sd_m,mu_t,sd_t,known_teams
+P-009,2026-07-31,WNBA,Basketball/WNBA,Portland Fire,Indiana Fever,Portland Fire,Indiana Fever,TOTAL,OVER,187.5000,WIN,0,0.5725,0.0000,-6.7764,12.7392,190.5760,16.9754,True
+P-009,2026-07-31,WNBA,Basketball/WNBA,Portland Fire,Indiana Fever,Portland Fire,Indiana Fever,TOTAL,UNDER,187.5000,LOSS,0,0.4275,0.0000,-6.7764,12.7392,190.5760,16.9754,True
+P-024,2026-08-06,WNBA,Basketball/WNBA,Portland Fire,Toronto Tempo,Portland Fire,Toronto Tempo,TOTAL,OVER,181.5000,LOSS,0,0.9154,0.0000,1.4916,12.7392,205.3688,16.9754,True
+P-024,2026-08-06,WNBA,Basketball/WNBA,Portland Fire,Toronto Tempo,Portland Fire,Toronto Tempo,TOTAL,UNDER,181.5000,WIN,1,0.0846,0.0000,1.4916,12.7392,205.3688,16.9754,True
+P-024,2026-08-06,WNBA,Basketball/WNBA,Portland Fire,Toronto Tempo,Portland Fire,Toronto Tempo,TOTAL,OVER,192.5000,LOSS,1,0.7793,0.0000,1.4916,12.7392,205.3688,16.9754,True
+P-024,2026-08-06,WNBA,Basketball/WNBA,Portland Fire,Toronto Tempo,Portland Fire,Toronto Tempo,TOTAL,UNDER,192.5000,WIN,0,0.2207,0.0000,1.4916,12.7392,205.3688,16.9754,True
+P-035,2026-08-14,WNBA,Basketball/WNBA,Connecticut Sun,Atlanta Dream,Connecticut Sun,Atlanta Dream,TOTAL,OVER,174.5000,LOSS,0,0.3591,0.0000,-9.0677,12.7392,169.0382,16.9754,True
+P-035,2026-08-14,WNBA,Basketball/WNBA,Connecticut Sun,Atlanta Dream,Connecticut Sun,Atlanta Dream,TOTAL,UNDER,174.5000,WIN,0,0.6409,0.0000,-9.0677,12.7392,169.0382,16.9754,True
+P-035,2026-08-14,WNBA,Basketball/WNBA,Connecticut Sun,Atlanta Dream,Connecticut Sun,Atlanta Dream,TOTAL,OVER,84.5000,LOSS,0,1.0000,0.0000,-9.0677,12.7392,169.0382,16.9754,True
+P-035,2026-08-14,WNBA,Basketball/WNBA,Connecticut Sun,Atlanta Dream,Connecticut Sun,Atlanta Dream,TOTAL,UNDER,84.5000,WIN,0,0.0000,0.0000,-9.0677,12.7392,169.0382,16.9754,True
+P-057,2026-08-19,WNBA,Basketball/WNBA,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,TOTAL,OVER,162.5000,LOSS,0,0.4848,0.0000,0.8574,12.7392,161.9633,16.9754,True
+P-057,2026-08-19,WNBA,Basketball/WNBA,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,TOTAL,UNDER,162.5000,WIN,0,0.5152,0.0000,0.8574,12.7392,161.9633,16.9754,True
+P-065,2026-08-24,WNBA,Basketball/WNBA,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,HANDICAP,HOME,-5.5000,LOSS,0,0.4318,0.0000,4.6614,12.7392,159.8678,16.9754,True
+P-065,2026-08-24,WNBA,Basketball/WNBA,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,HANDICAP,AWAY,5.5000,WIN,0,0.5682,0.0000,4.6614,12.7392,159.8678,16.9754,True
+P-065,2026-08-24,WNBA,Basketball/WNBA,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,TOTAL,OVER,162.5000,LOSS,0,0.4335,0.0000,4.6614,12.7392,159.8678,16.9754,True
+P-065,2026-08-24,WNBA,Basketball/WNBA,Minnesota Lynx,Golden State Valkyries,Minnesota Lynx,Golden State Valkyries,TOTAL,UNDER,162.5000,WIN,0,0.5665,0.0000,4.6614,12.7392,159.8678,16.9754,True
+P-066,2026-08-24,WNBA,Basketball/WNBA,Los Angeles Sparks,Atlanta Dream,Los Angeles Sparks,Atlanta Dream,HANDICAP,AWAY,-10.5000,LOSS,0,0.5031,0.0000,-8.9049,12.7392,178.9442,16.9754,True
+P-066,2026-08-24,WNBA,Basketball/WNBA,Los Angeles Sparks,Atlanta Dream,Los Angeles Sparks,Atlanta Dream,HANDICAP,HOME,10.5000,WIN,0,0.4969,0.0000,-8.9049,12.7392,178.9442,16.9754,True
+P-066,2026-08-24,WNBA,Basketball/WNBA,Los Angeles Sparks,Atlanta Dream,Los Angeles Sparks,Atlanta Dream,TOTAL,OVER,181.5000,LOSS,0,0.4376,0.0000,-8.9049,12.7392,178.9442,16.9754,True
+P-066,2026-08-24,WNBA,Basketball/WNBA,Los Angeles Sparks,Atlanta Dream,Los Angeles Sparks,Atlanta Dream,TOTAL,UNDER,181.5000,WIN,0,0.5624,0.0000,-8.9049,12.7392,178.9442,16.9754,True
+P-085,2026-08-24,Mexico LNBP,Basketball/Mexico LNBP,Lobos Plateados,Fuerza Regia,Lobos Plateados,Fuerza Regia,HANDICAP,AWAY,-2.5000,LOSS,0,0.4076,0.0000,0.5328,12.6029,174.9435,17.2425,True
+P-085,2026-08-24,Mexico LNBP,Basketball/Mexico LNBP,Lobos Plateados,Fuerza Regia,Lobos Plateados,Fuerza Regia,HANDICAP,HOME,2.5000,WIN,0,0.5924,0.0000,0.5328,12.6029,174.9435,17.2425,True
+P-085,2026-08-24,Mexico LNBP,Basketball/Mexico LNBP,Lobos Plateados,Fuerza Regia,Lobos Plateados,Fuerza Regia,TOTAL,OVER,171.5000,WIN,0,0.5718,0.0000,0.5328,12.6029,174.9435,17.2425,True
+P-085,2026-08-24,Mexico LNBP,Basketball/Mexico LNBP,Lobos Plateados,Fuerza Regia,Lobos Plateados,Fuerza Regia,TOTAL,UNDER,171.5000,LOSS,0,0.4282,0.0000,0.5328,12.6029,174.9435,17.2425,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,HANDICAP,HOME,-2.5000,LOSS,1,0.4197,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,HANDICAP,AWAY,-6.5000,WIN,1,0.3045,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,HANDICAP,AWAY,2.5000,WIN,0,0.5803,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,HANDICAP,HOME,6.5000,LOSS,0,0.6955,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,TOTAL,OVER,163.5000,WIN,0,0.4704,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,TOTAL,UNDER,163.5000,LOSS,1,0.5296,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,TOTAL,OVER,173.5000,WIN,1,0.2451,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-084,2026-08-25,WNBA,Basketball/WNBA,Phoenix Mercury,Washington Mystics,Phoenix Mercury,Washington Mystics,TOTAL,UNDER,173.5000,LOSS,0,0.7549,0.0000,1.0897,12.7392,162.4728,16.9754,True
+P-101,2026-08-27,Women's international friendly,Basketball/Women's international friendly,Germany Women,Türkiye Women,Germany W,,HANDICAP,HOME,-2.5000,LOSS,0,0.6456,0.0000,10.4658,20.9763,137.2491,20.0971,False
+P-101,2026-08-27,Women's international friendly,Basketball/Women's international friendly,Germany Women,Türkiye Women,Germany W,,HANDICAP,AWAY,2.5000,WIN,0,0.3544,0.0000,10.4658,20.9763,137.2491,20.0971,False
+P-101,2026-08-27,Women's international friendly,Basketball/Women's international friendly,Germany Women,Türkiye Women,Germany W,,TOTAL,OVER,131.5000,LOSS,0,0.6054,0.0000,10.4658,20.9763,137.2491,20.0971,False
+P-101,2026-08-27,Women's international friendly,Basketball/Women's international friendly,Germany Women,Türkiye Women,Germany W,,TOTAL,UNDER,131.5000,WIN,0,0.3946,0.0000,10.4658,20.9763,137.2491,20.0971,False
+P-120,2026-08-27,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Guinea,South Sudan,Guinea,South Sudan,HANDICAP,AWAY,-11.5000,LOSS,0,0.3765,0.0000,-6.9006,14.3051,146.2949,17.6679,True
+P-120,2026-08-27,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Guinea,South Sudan,Guinea,South Sudan,HANDICAP,HOME,11.5000,WIN,0,0.6235,0.0000,-6.9006,14.3051,146.2949,17.6679,True
+P-120,2026-08-27,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Guinea,South Sudan,Guinea,South Sudan,TOTAL,OVER,159.5000,LOSS,0,0.2207,0.0000,-6.9006,14.3051,146.2949,17.6679,True
+P-120,2026-08-27,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Guinea,South Sudan,Guinea,South Sudan,TOTAL,UNDER,159.5000,WIN,0,0.7793,0.0000,-6.9006,14.3051,146.2949,17.6679,True
+P-122,2026-08-27,FIBA Asia Cup Pre-Qualifiers,Basketball/FIBA Asia Cup Pre-Qualifiers,Bahrain,Oman,Bahrain,Oman,HANDICAP,HOME,-42.5000,WIN,0,0.1012,0.0000,23.7214,15.3726,148.5958,18.0455,True
+P-122,2026-08-27,FIBA Asia Cup Pre-Qualifiers,Basketball/FIBA Asia Cup Pre-Qualifiers,Bahrain,Oman,Bahrain,Oman,HANDICAP,AWAY,42.5000,LOSS,0,0.8988,0.0000,23.7214,15.3726,148.5958,18.0455,True
+P-122,2026-08-27,FIBA Asia Cup Pre-Qualifiers,Basketball/FIBA Asia Cup Pre-Qualifiers,Bahrain,Oman,Bahrain,Oman,TOTAL,OVER,156.5000,WIN,0,0.3217,0.0000,23.7214,15.3726,148.5958,18.0455,True
+P-122,2026-08-27,FIBA Asia Cup Pre-Qualifiers,Basketball/FIBA Asia Cup Pre-Qualifiers,Bahrain,Oman,Bahrain,Oman,TOTAL,UNDER,156.5000,LOSS,0,0.6783,0.0000,23.7214,15.3726,148.5958,18.0455,True
+P-127,2026-08-28,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,IRI,NZL,Iran,New Zealand,HANDICAP,AWAY,-7.5000,LOSS,0,0.4195,0.0000,-4.1221,16.1066,161.6290,17.0167,True
+P-127,2026-08-28,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,IRI,NZL,Iran,New Zealand,HANDICAP,HOME,7.5000,WIN,0,0.5805,0.0000,-4.1221,16.1066,161.6290,17.0167,True
+P-127,2026-08-28,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,IRI,NZL,Iran,New Zealand,TOTAL,OVER,158.5000,WIN,0,0.5658,0.0000,-4.1221,16.1066,161.6290,17.0167,True
+P-127,2026-08-28,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,IRI,NZL,Iran,New Zealand,TOTAL,UNDER,158.5000,LOSS,0,0.4342,0.0000,-4.1221,16.1066,161.6290,17.0167,True
+P-134,2026-08-28,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Cape Verde,Guinea,Cape Verde,Guinea,HANDICAP,AWAY,-10.5000,WIN,0,0.1774,0.0000,2.5647,14.3051,147.0600,17.6679,True
+P-134,2026-08-28,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Cape Verde,Guinea,Cape Verde,Guinea,HANDICAP,HOME,10.5000,LOSS,0,0.8226,0.0000,2.5647,14.3051,147.0600,17.6679,True
+P-134,2026-08-28,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Cape Verde,Guinea,Cape Verde,Guinea,TOTAL,OVER,150.5000,LOSS,0,0.4148,0.0000,2.5647,14.3051,147.0600,17.6679,True
+P-134,2026-08-28,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Cape Verde,Guinea,Cape Verde,Guinea,TOTAL,UNDER,150.5000,WIN,0,0.5852,0.0000,2.5647,14.3051,147.0600,17.6679,True
+P-146,2026-08-28,WNBA,Basketball/WNBA,Indiana Fever,Connecticut Sun,Indiana Fever,Connecticut Sun,HANDICAP,HOME,-17.5000,WIN,0,0.3713,0.0000,14.6035,12.7392,177.6969,16.9754,True
+P-146,2026-08-28,WNBA,Basketball/WNBA,Indiana Fever,Connecticut Sun,Indiana Fever,Connecticut Sun,HANDICAP,AWAY,17.5000,LOSS,0,0.6287,0.0000,14.6035,12.7392,177.6969,16.9754,True
+P-146,2026-08-28,WNBA,Basketball/WNBA,Indiana Fever,Connecticut Sun,Indiana Fever,Connecticut Sun,TOTAL,OVER,177.5000,WIN,0,0.5060,0.0000,14.6035,12.7392,177.6969,16.9754,True
+P-146,2026-08-28,WNBA,Basketball/WNBA,Indiana Fever,Connecticut Sun,Indiana Fever,Connecticut Sun,TOTAL,UNDER,177.5000,LOSS,0,0.4940,0.0000,14.6035,12.7392,177.6969,16.9754,True
+P-158,2026-08-28,WNBA,Basketball/WNBA,Las Vegas Aces,Toronto Tempo,Las Vegas Aces,Toronto Tempo,HANDICAP,HOME,-14.5000,WIN,1,0.3430,0.0000,10.4497,12.7392,195.0326,16.9754,True
+P-158,2026-08-28,WNBA,Basketball/WNBA,Las Vegas Aces,Toronto Tempo,Las Vegas Aces,Toronto Tempo,HANDICAP,AWAY,14.5000,LOSS,0,0.6570,0.0000,10.4497,12.7392,195.0326,16.9754,True
+P-158,2026-08-28,WNBA,Basketball/WNBA,Las Vegas Aces,Toronto Tempo,Las Vegas Aces,Toronto Tempo,TOTAL,OVER,174.5000,LOSS,0,0.8878,0.0000,10.4497,12.7392,195.0326,16.9754,True
+P-158,2026-08-28,WNBA,Basketball/WNBA,Las Vegas Aces,Toronto Tempo,Las Vegas Aces,Toronto Tempo,TOTAL,UNDER,174.5000,WIN,0,0.1122,0.0000,10.4497,12.7392,195.0326,16.9754,True
+P-159,2026-08-28,WNBA,Basketball/WNBA,Los Angeles Sparks,Washington Mystics,Los Angeles Sparks,Washington Mystics,HANDICAP,AWAY,-4.5000,LOSS,0,0.4293,0.0000,-0.6261,12.7392,166.8573,16.9754,True
+P-159,2026-08-28,WNBA,Basketball/WNBA,Los Angeles Sparks,Washington Mystics,Los Angeles Sparks,Washington Mystics,HANDICAP,HOME,4.5000,WIN,0,0.5707,0.0000,-0.6261,12.7392,166.8573,16.9754,True
+P-159,2026-08-28,WNBA,Basketball/WNBA,Los Angeles Sparks,Washington Mystics,Los Angeles Sparks,Washington Mystics,TOTAL,OVER,166.5000,WIN,0,0.5082,0.0000,-0.6261,12.7392,166.8573,16.9754,True
+P-159,2026-08-28,WNBA,Basketball/WNBA,Los Angeles Sparks,Washington Mystics,Los Angeles Sparks,Washington Mystics,TOTAL,UNDER,166.5000,LOSS,0,0.4918,0.0000,-0.6261,12.7392,166.8573,16.9754,True
+P-196,2026-08-30,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Egypt,Congo DR,Egypt,DR Congo,HANDICAP,HOME,-14.5000,LOSS,0,0.6093,0.0000,18.5791,14.3051,150.2307,17.6679,True
+P-196,2026-08-30,FIBA World Cup African Qualifiers,Basketball/FIBA World Cup African Qualifiers,Egypt,Congo DR,Egypt,DR Congo,HANDICAP,AWAY,14.5000,WIN,1,0.3907,0.0000,18.5791,14.3051,150.2307,17.6679,True
+P-198,2026-08-30,FIBA World Cup European Qualifiers,Basketball/FIBA World Cup European Qualifiers,Poland,Germany,Poland,Germany,HANDICAP,AWAY,-8.5000,LOSS,1,0.1405,0.0000,5.7643,13.2992,180.0777,17.8685,True
+P-198,2026-08-30,FIBA World Cup European Qualifiers,Basketball/FIBA World Cup European Qualifiers,Poland,Germany,Poland,Germany,HANDICAP,HOME,8.5000,WIN,0,0.8595,0.0000,5.7643,13.2992,180.0777,17.8685,True
+P-215,2026-08-31,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,Japan,Qatar,Japan,Qatar,HANDICAP,HOME,-34.5000,WIN,0,0.1167,0.0000,17.4034,14.9938,160.2571,17.3008,True
+P-215,2026-08-31,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,Japan,Qatar,Japan,Qatar,HANDICAP,AWAY,34.5000,LOSS,0,0.8833,0.0000,17.4034,14.9938,160.2571,17.3008,True
+P-215,2026-08-31,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,Japan,Qatar,Japan,Qatar,TOTAL,OVER,169.5000,WIN,0,0.2880,0.0000,17.4034,14.9938,160.2571,17.3008,True
+P-215,2026-08-31,FIBA World Cup Asian Qualifiers,Basketball/FIBA World Cup Asian Qualifiers,Japan,Qatar,Japan,Qatar,TOTAL,UNDER,169.5000,LOSS,0,0.7120,0.0000,17.4034,14.9938,160.2571,17.3008,True
+P-279,2026-09-03,Mexico LNBP,Basketball/Mexico LNBP,Mineros de Zacatecas,Abejas de León,Mineros,Abejas,HANDICAP,HOME,-5.5000,WIN,0,0.4887,0.0000,5.4436,12.6029,173.7465,17.2425,True
+P-279,2026-09-03,Mexico LNBP,Basketball/Mexico LNBP,Mineros de Zacatecas,Abejas de León,Mineros,Abejas,HANDICAP,AWAY,5.5000,LOSS,0,0.5113,0.0000,5.4436,12.6029,173.7465,17.2425,True
+P-279,2026-09-03,Mexico LNBP,Basketball/Mexico LNBP,Mineros de Zacatecas,Abejas de León,Mineros,Abejas,TOTAL,OVER,169.5000,WIN,0,0.5888,0.0000,5.4436,12.6029,173.7465,17.2425,True
+P-279,2026-09-03,Mexico LNBP,Basketball/Mexico LNBP,Mineros de Zacatecas,Abejas de León,Mineros,Abejas,TOTAL,UNDER,169.5000,LOSS,0,0.4112,0.0000,5.4436,12.6029,173.7465,17.2425,True
+P-284,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,USA,China,United States,China,HANDICAP,HOME,-29.5000,WIN,0,0.1978,0.0000,16.9078,16.0945,150.5186,17.7868,True
+P-284,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,USA,China,United States,China,HANDICAP,AWAY,29.5000,LOSS,0,0.8022,0.0000,16.9078,16.0945,150.5186,17.7868,True
+P-284,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,USA,China,United States,China,TOTAL,OVER,161.5000,LOSS,0,0.2599,0.0000,16.9078,16.0945,150.5186,17.7868,True
+P-284,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,USA,China,United States,China,TOTAL,UNDER,161.5000,WIN,0,0.7401,0.0000,16.9078,16.0945,150.5186,17.7868,True
+P-285,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Korea,Nigeria,South Korea,Nigeria,HANDICAP,AWAY,-12.5000,LOSS,0,0.4737,0.0000,-11.1520,16.0945,147.0501,17.7868,True
+P-285,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Korea,Nigeria,South Korea,Nigeria,HANDICAP,HOME,12.5000,WIN,0,0.5263,0.0000,-11.1520,16.0945,147.0501,17.7868,True
+P-285,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Korea,Nigeria,South Korea,Nigeria,TOTAL,OVER,143.5000,WIN,0,0.5717,0.0000,-11.1520,16.0945,147.0501,17.7868,True
+P-285,2026-09-04,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Korea,Nigeria,South Korea,Nigeria,TOTAL,UNDER,143.5000,LOSS,0,0.4283,0.0000,-11.1520,16.0945,147.0501,17.7868,True
+P-299,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,MLI,ESP,Mali,Spain,HANDICAP,AWAY,-25.5000,LOSS,0,0.3325,0.0000,-18.5849,16.0945,147.6082,17.7868,True
+P-299,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,MLI,ESP,Mali,Spain,HANDICAP,HOME,25.5000,WIN,0,0.6675,0.0000,-18.5849,16.0945,147.6082,17.7868,True
+P-299,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,MLI,ESP,Mali,Spain,TOTAL,OVER,144.5000,WIN,0,0.5613,0.0000,-18.5849,16.0945,147.6082,17.7868,True
+P-299,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,MLI,ESP,Mali,Spain,TOTAL,UNDER,144.5000,LOSS,0,0.4387,0.0000,-18.5849,16.0945,147.6082,17.7868,True
+P-303,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Nigeria,Hungary,Nigeria,Hungary,HANDICAP,AWAY,-25.5000,LOSS,0,0.0149,0.0000,10.6078,16.0945,143.8229,17.7868,True
+P-303,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Nigeria,Hungary,Nigeria,Hungary,HANDICAP,HOME,25.5000,WIN,0,0.9851,0.0000,10.6078,16.0945,143.8229,17.7868,True
+P-303,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Nigeria,Hungary,Nigeria,Hungary,TOTAL,OVER,145.5000,LOSS,0,0.4543,0.0000,10.6078,16.0945,143.8229,17.7868,True
+P-303,2026-09-05,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Nigeria,Hungary,Nigeria,Hungary,TOTAL,UNDER,145.5000,WIN,0,0.5457,0.0000,10.6078,16.0945,143.8229,17.7868,True
+P-344,2026-09-08,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Hungary W,Japan W,Hungary,Japan,HANDICAP,HOME,-3.0000,WIN,0,0.3087,0.0257,-3.4613,14.9825,144.1364,18.0838,True
+P-344,2026-09-08,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Hungary W,Japan W,Hungary,Japan,HANDICAP,AWAY,3.0000,LOSS,0,0.6913,0.0257,-3.4613,14.9825,144.1364,18.0838,True
+P-344,2026-09-08,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Hungary W,Japan W,Hungary,Japan,TOTAL,OVER,146.5000,WIN,0,0.4406,0.0000,-3.4613,14.9825,144.1364,18.0838,True
+P-344,2026-09-08,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Hungary W,Japan W,Hungary,Japan,TOTAL,UNDER,146.5000,LOSS,0,0.5594,0.0000,-3.4613,14.9825,144.1364,18.0838,True
+P-358,2026-09-09,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,PUR,CHN,Puerto Rico,China,HANDICAP,AWAY,-9.5000,LOSS,0,0.5920,0.0000,-12.6284,14.9825,141.5816,18.0838,True
+P-358,2026-09-09,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,PUR,CHN,Puerto Rico,China,HANDICAP,HOME,9.5000,WIN,0,0.4080,0.0000,-12.6284,14.9825,141.5816,18.0838,True
+P-358,2026-09-09,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,PUR,CHN,Puerto Rico,China,TOTAL,OVER,141.5000,WIN,0,0.4916,0.0000,-12.6284,14.9825,141.5816,18.0838,True
+P-358,2026-09-09,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,PUR,CHN,Puerto Rico,China,TOTAL,UNDER,141.5000,LOSS,0,0.5084,0.0000,-12.6284,14.9825,141.5816,18.0838,True
+P-359,2026-09-10,Asian Games Men,Basketball/Asian Games Men,Jordan,Chinese Taipei,Jordan,Chinese Taipei,HANDICAP,HOME,-10.5000,LOSS,0,0.4344,0.0000,8.3714,15.2888,153.4008,17.3790,True
+P-359,2026-09-10,Asian Games Men,Basketball/Asian Games Men,Jordan,Chinese Taipei,Jordan,Chinese Taipei,HANDICAP,AWAY,10.5000,WIN,0,0.5656,0.0000,8.3714,15.2888,153.4008,17.3790,True
+P-359,2026-09-10,Asian Games Men,Basketball/Asian Games Men,Jordan,Chinese Taipei,Jordan,Chinese Taipei,TOTAL,OVER,162.5000,WIN,0,0.2913,0.0000,8.3714,15.2888,153.4008,17.3790,True
+P-359,2026-09-10,Asian Games Men,Basketball/Asian Games Men,Jordan,Chinese Taipei,Jordan,Chinese Taipei,TOTAL,UNDER,162.5000,LOSS,0,0.7087,0.0000,8.3714,15.2888,153.4008,17.3790,True
+P-360,2026-09-10,Asian Games Men,Basketball/Asian Games Men,South Korea,Saudi Arabia,South Korea,Saudi Arabia,TOTAL,OVER,160.5000,LOSS,0,0.4193,0.0000,11.2072,15.2888,157.2773,17.3790,True
+P-360,2026-09-10,Asian Games Men,Basketball/Asian Games Men,South Korea,Saudi Arabia,South Korea,Saudi Arabia,TOTAL,UNDER,160.5000,WIN,0,0.5807,0.0000,11.2072,15.2888,157.2773,17.3790,True
+P-367,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,China W,France W,China,France,HANDICAP,AWAY,-24.5000,WIN,0,0.0994,0.0000,-5.5130,14.9825,146.3732,18.0838,True
+P-367,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,China W,France W,China,France,HANDICAP,HOME,24.5000,LOSS,0,0.9006,0.0000,-5.5130,14.9825,146.3732,18.0838,True
+P-367,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,China W,France W,China,France,TOTAL,OVER,153.5000,LOSS,0,0.3385,0.0000,-5.5130,14.9825,146.3732,18.0838,True
+P-367,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,China W,France W,China,France,TOTAL,UNDER,153.5000,WIN,0,0.6615,0.0000,-5.5130,14.9825,146.3732,18.0838,True
+P-371,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Belgium W,Germany W,Belgium,Germany,HANDICAP,HOME,-6.5000,LOSS,0,0.4382,0.0000,4.5892,14.9825,142.4783,18.0838,True
+P-371,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Belgium W,Germany W,Belgium,Germany,HANDICAP,AWAY,6.5000,WIN,0,0.5618,0.0000,4.5892,14.9825,142.4783,18.0838,True
+P-371,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Belgium W,Germany W,Belgium,Germany,TOTAL,OVER,144.5000,WIN,0,0.4483,0.0000,4.5892,14.9825,142.4783,18.0838,True
+P-371,2026-09-10,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Belgium W,Germany W,Belgium,Germany,TOTAL,UNDER,144.5000,LOSS,0,0.5517,0.0000,4.5892,14.9825,142.4783,18.0838,True
+P-378,2026-09-11,Asian Games Men,Basketball/Asian Games Men,Philippines,Bahrain,Philippines,Bahrain,HANDICAP,AWAY,-9.5000,LOSS,0,0.0403,0.0000,17.7962,15.2888,152.1535,17.3790,True
+P-378,2026-09-11,Asian Games Men,Basketball/Asian Games Men,Philippines,Bahrain,Philippines,Bahrain,HANDICAP,HOME,9.5000,WIN,0,0.9597,0.0000,17.7962,15.2888,152.1535,17.3790,True
+P-378,2026-09-11,Asian Games Men,Basketball/Asian Games Men,Philippines,Bahrain,Philippines,Bahrain,TOTAL,OVER,163.5000,WIN,0,0.2475,0.0000,17.7962,15.2888,152.1535,17.3790,True
+P-378,2026-09-11,Asian Games Men,Basketball/Asian Games Men,Philippines,Bahrain,Philippines,Bahrain,TOTAL,UNDER,163.5000,LOSS,0,0.7525,0.0000,17.7962,15.2888,152.1535,17.3790,True
+P-411,2026-09-13,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Spain,Germany,Spain,Germany,HANDICAP,HOME,-6.5000,WIN,0,0.5315,0.0000,7.9256,14.9825,139.9420,18.0838,True
+P-411,2026-09-13,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Spain,Germany,Spain,Germany,HANDICAP,AWAY,6.5000,LOSS,0,0.4685,0.0000,7.9256,14.9825,139.9420,18.0838,True
+P-411,2026-09-13,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Spain,Germany,Spain,Germany,TOTAL,OVER,147.5000,LOSS,0,0.3290,0.0000,7.9256,14.9825,139.9420,18.0838,True
+P-411,2026-09-13,FIBA Women's World Cup,Basketball/FIBA Women's World Cup,Spain,Germany,Spain,Germany,TOTAL,UNDER,147.5000,WIN,0,0.6710,0.0000,7.9256,14.9825,139.9420,18.0838,True
+P-427,2026-09-15,Basketball Champions League Qualification,Basketball/Basketball Champions League Qualification,Korfez Basket,Kolossos Rhodes,Korfez Basket,Kolossos Rhodes,HANDICAP,HOME,-2.5000,WIN,0,0.4990,0.0000,2.7817,15.0655,166.2940,17.4278,True
+P-427,2026-09-15,Basketball Champions League Qualification,Basketball/Basketball Champions League Qualification,Korfez Basket,Kolossos Rhodes,Korfez Basket,Kolossos Rhodes,HANDICAP,AWAY,2.5000,LOSS,0,0.5010,0.0000,2.7817,15.0655,166.2940,17.4278,True
+P-427,2026-09-15,Basketball Champions League Qualification,Basketball/Basketball Champions League Qualification,Korfez Basket,Kolossos Rhodes,Korfez Basket,Kolossos Rhodes,TOTAL,OVER,162.5000,WIN,0,0.5784,0.0000,2.7817,15.0655,166.2940,17.4278,True
+P-427,2026-09-15,Basketball Champions League Qualification,Basketball/Basketball Champions League Qualification,Korfez Basket,Kolossos Rhodes,Korfez Basket,Kolossos Rhodes,TOTAL,UNDER,162.5000,LOSS,0,0.4216,0.0000,2.7817,15.0655,166.2940,17.4278,True
+P-475,2026-09-19,WNBA,Basketball/WNBA,Atlanta Dream,Chicago Sky,Atlanta Dream,Chicago Sky,HANDICAP,HOME,-8.5000,WIN,0,0.5871,0.0000,12.9149,12.7392,173.2926,16.9754,True
+P-475,2026-09-19,WNBA,Basketball/WNBA,Atlanta Dream,Chicago Sky,Atlanta Dream,Chicago Sky,HANDICAP,AWAY,8.5000,LOSS,1,0.4129,0.0000,12.9149,12.7392,173.2926,16.9754,True
+P-475,2026-09-19,WNBA,Basketball/WNBA,Atlanta Dream,Chicago Sky,Atlanta Dream,Chicago Sky,WINNER,AWAY,,LOSS,1,0.1706,0.0164,12.9149,12.7392,173.2926,16.9754,True
+P-475,2026-09-19,WNBA,Basketball/WNBA,Atlanta Dream,Chicago Sky,Atlanta Dream,Chicago Sky,WINNER,HOME,,WIN,0,0.8294,0.0164,12.9149,12.7392,173.2926,16.9754,True
+P-484,2026-09-21,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,HANDICAP,AWAY,-1.5000,WIN,0,0.5342,0.0000,-1.3573,12.7392,172.4014,16.9754,True
+P-484,2026-09-21,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,HANDICAP,HOME,1.5000,LOSS,0,0.4658,0.0000,-1.3573,12.7392,172.4014,16.9754,True
+P-484,2026-09-21,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,TOTAL,OVER,177.5000,WIN,0,0.3686,0.0000,-1.3573,12.7392,172.4014,16.9754,True
+P-484,2026-09-21,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,TOTAL,UNDER,177.5000,LOSS,0,0.6314,0.0000,-1.3573,12.7392,172.4014,16.9754,True
+P-517,2026-09-21,NBL,Basketball/NBL,Cairns Taipans,Tasmania JackJumpers,Cairns Taipans,Tasmania JackJumpers,HANDICAP,HOME,-2.5000,WIN,0,0.4901,0.0000,2.4725,16.0082,186.4004,18.0767,True
+P-517,2026-09-21,NBL,Basketball/NBL,Cairns Taipans,Tasmania JackJumpers,Cairns Taipans,Tasmania JackJumpers,HANDICAP,AWAY,2.5000,LOSS,0,0.5099,0.0000,2.4725,16.0082,186.4004,18.0767,True
+P-517,2026-09-21,NBL,Basketball/NBL,Cairns Taipans,Tasmania JackJumpers,Cairns Taipans,Tasmania JackJumpers,TOTAL,OVER,186.5000,LOSS,0,0.4870,0.0000,2.4725,16.0082,186.4004,18.0767,True
+P-517,2026-09-21,NBL,Basketball/NBL,Cairns Taipans,Tasmania JackJumpers,Cairns Taipans,Tasmania JackJumpers,TOTAL,UNDER,186.5000,WIN,0,0.5130,0.0000,2.4725,16.0082,186.4004,18.0767,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,HANDICAP,HOME,-3.5000,LOSS,0,0.4981,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,HANDICAP,HOME,-9.5000,LOSS,1,0.3323,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,HANDICAP,AWAY,3.5000,WIN,1,0.5019,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,HANDICAP,AWAY,9.5000,WIN,0,0.6677,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,TOTAL,OVER,169.5000,LOSS,0,0.2654,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,TOTAL,UNDER,169.5000,WIN,1,0.7346,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,TOTAL,OVER,179.5000,LOSS,0,0.1174,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-522,2026-09-21,Liga ACB,Basketball/Liga ACB,Tenerife,Zaragoza,Iberostar Tenerife,CAI Zaragoza,TOTAL,UNDER,179.5000,WIN,1,0.8826,0.0000,3.7156,15.1342,158.9649,17.5053,True
+P-465,2026-09-23,WNBA,Basketball/WNBA,Toronto Tempo,Indiana Fever,Toronto Tempo,Indiana Fever,HANDICAP,AWAY,-15.5000,WIN,0,0.4669,0.0000,-12.7130,12.7392,202.0940,16.9754,True
+P-465,2026-09-23,WNBA,Basketball/WNBA,Toronto Tempo,Indiana Fever,Toronto Tempo,Indiana Fever,HANDICAP,HOME,15.5000,LOSS,0,0.5331,0.0000,-12.7130,12.7392,202.0940,16.9754,True
+P-465,2026-09-23,WNBA,Basketball/WNBA,Toronto Tempo,Indiana Fever,Toronto Tempo,Indiana Fever,WINNER,AWAY,,WIN,0,0.8803,0.0181,-12.7130,12.7392,202.0940,16.9754,True
+P-465,2026-09-23,WNBA,Basketball/WNBA,Toronto Tempo,Indiana Fever,Toronto Tempo,Indiana Fever,WINNER,HOME,,LOSS,1,0.1197,0.0181,-12.7130,12.7392,202.0940,16.9754,True
+P-468,2026-09-23,WNBA,Basketball/WNBA,Golden State Valkyries,Portland Fire,Golden State Valkyries,Portland Fire,TOTAL,OVER,159.5000,LOSS,0,0.5218,0.0000,11.8655,12.7392,160.4778,16.9754,True
+P-468,2026-09-23,WNBA,Basketball/WNBA,Golden State Valkyries,Portland Fire,Golden State Valkyries,Portland Fire,TOTAL,UNDER,159.5000,WIN,0,0.4782,0.0000,11.8655,12.7392,160.4778,16.9754,True
+P-471,2026-09-23,NBL,Basketball/NBL,Melbourne United,Adelaide 36ers,Melbourne United,Adelaide 36ers,HANDICAP,HOME,-6.5000,LOSS,0,0.3387,0.0000,1.0166,14.9022,185.7384,18.3785,True
+P-471,2026-09-23,NBL,Basketball/NBL,Melbourne United,Adelaide 36ers,Melbourne United,Adelaide 36ers,HANDICAP,AWAY,6.5000,WIN,0,0.6613,0.0000,1.0166,14.9022,185.7384,18.3785,True
+P-471,2026-09-23,NBL,Basketball/NBL,Melbourne United,Adelaide 36ers,Melbourne United,Adelaide 36ers,TOTAL,OVER,188.5000,WIN,0,0.4335,0.0000,1.0166,14.9022,185.7384,18.3785,True
+P-471,2026-09-23,NBL,Basketball/NBL,Melbourne United,Adelaide 36ers,Melbourne United,Adelaide 36ers,TOTAL,UNDER,188.5000,LOSS,0,0.5665,0.0000,1.0166,14.9022,185.7384,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,HANDICAP,HOME,-11.5000,WIN,1,0.5998,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,HANDICAP,AWAY,11.5000,LOSS,0,0.4002,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,TOTAL,OVER,179.5000,WIN,0,0.7533,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,TOTAL,UNDER,179.5000,LOSS,1,0.2467,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,TOTAL,OVER,191.5000,WIN,1,0.5042,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,TOTAL,UNDER,191.5000,LOSS,0,0.4958,0.0000,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,WINNER,AWAY,,LOSS,1,0.1444,0.0156,15.3685,14.9022,192.1314,18.3785,True
+P-477,2026-09-23,NBL,Basketball/NBL,Sydney Kings,Cairns Taipans,Sydney Kings,Cairns Taipans,WINNER,HOME,,WIN,0,0.8556,0.0156,15.3685,14.9022,192.1314,18.3785,True
+P-487,2026-09-23,WNBA,Basketball/WNBA,Phoenix Mercury,Dallas Wings,Phoenix Mercury,Dallas Wings,HANDICAP,AWAY,-5.5000,LOSS,0,0.4466,0.0000,-2.1017,12.7392,170.4720,16.9754,True
+P-487,2026-09-23,WNBA,Basketball/WNBA,Phoenix Mercury,Dallas Wings,Phoenix Mercury,Dallas Wings,HANDICAP,HOME,5.5000,WIN,0,0.5534,0.0000,-2.1017,12.7392,170.4720,16.9754,True
+P-487,2026-09-23,WNBA,Basketball/WNBA,Phoenix Mercury,Dallas Wings,Phoenix Mercury,Dallas Wings,TOTAL,OVER,174.5000,LOSS,0,0.3996,0.0000,-2.1017,12.7392,170.4720,16.9754,True
+P-487,2026-09-23,WNBA,Basketball/WNBA,Phoenix Mercury,Dallas Wings,Phoenix Mercury,Dallas Wings,TOTAL,UNDER,174.5000,WIN,0,0.6004,0.0000,-2.1017,12.7392,170.4720,16.9754,True
+P-497,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Neptunas,Juventus,Neptunas,Juventus,HANDICAP,HOME,-3.5000,WIN,0,0.3769,0.0000,-0.7029,15.0236,169.8894,17.0252,True
+P-497,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Neptunas,Juventus,Neptunas,Juventus,HANDICAP,AWAY,3.5000,LOSS,0,0.6231,0.0000,-0.7029,15.0236,169.8894,17.0252,True
+P-497,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Neptunas,Juventus,Neptunas,Juventus,TOTAL,OVER,175.5000,WIN,0,0.3629,0.0000,-0.7029,15.0236,169.8894,17.0252,True
+P-497,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Neptunas,Juventus,Neptunas,Juventus,TOTAL,UNDER,175.5000,LOSS,0,0.6371,0.0000,-0.7029,15.0236,169.8894,17.0252,True
+P-498,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Siauliai,Lietkabelis,Siauliai,Lietkabelis,HANDICAP,HOME,-3.5000,WIN,0,0.2073,0.0000,-7.7753,15.0236,167.0627,17.0252,True
+P-498,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Siauliai,Lietkabelis,Siauliai,Lietkabelis,HANDICAP,AWAY,3.5000,LOSS,0,0.7927,0.0000,-7.7753,15.0236,167.0627,17.0252,True
+P-498,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Siauliai,Lietkabelis,Siauliai,Lietkabelis,TOTAL,OVER,171.5000,LOSS,0,0.3878,0.0000,-7.7753,15.0236,167.0627,17.0252,True
+P-498,2026-09-23,Lithuania LKL,Basketball/Lithuania LKL,Siauliai,Lietkabelis,Siauliai,Lietkabelis,TOTAL,UNDER,171.5000,WIN,0,0.6122,0.0000,-7.7753,15.0236,167.0627,17.0252,True
+P-499,2026-09-23,EuroLeague Women Qualifiers,Basketball/EuroLeague Women Qualifiers,Flammes Carolo Basket Ardennes,KP Brno,Flammes Carolo Basket Ardennes,KP Brno,HANDICAP,HOME,-26.5000,LOSS,0,0.0762,0.0000,5.3150,15.2961,137.9232,17.3768,True
+P-499,2026-09-23,EuroLeague Women Qualifiers,Basketball/EuroLeague Women Qualifiers,Flammes Carolo Basket Ardennes,KP Brno,Flammes Carolo Basket Ardennes,KP Brno,HANDICAP,AWAY,26.5000,WIN,0,0.9238,0.0000,5.3150,15.2961,137.9232,17.3768,True
+P-499,2026-09-23,EuroLeague Women Qualifiers,Basketball/EuroLeague Women Qualifiers,Flammes Carolo Basket Ardennes,KP Brno,Flammes Carolo Basket Ardennes,KP Brno,TOTAL,OVER,149.5000,WIN,0,0.2436,0.0000,5.3150,15.2961,137.9232,17.3768,True
+P-499,2026-09-23,EuroLeague Women Qualifiers,Basketball/EuroLeague Women Qualifiers,Flammes Carolo Basket Ardennes,KP Brno,Flammes Carolo Basket Ardennes,KP Brno,TOTAL,UNDER,149.5000,LOSS,0,0.7564,0.0000,5.3150,15.2961,137.9232,17.3768,True
+P-504,2026-09-23,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,HANDICAP,AWAY,-4.5000,WIN,0,0.4463,0.0000,-1.0616,12.7392,172.9027,16.9754,True
+P-504,2026-09-23,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,HANDICAP,HOME,4.5000,LOSS,0,0.5537,0.0000,-1.0616,12.7392,172.9027,16.9754,True
+P-504,2026-09-23,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,TOTAL,OVER,173.5000,LOSS,0,0.4839,0.0000,-1.0616,12.7392,172.9027,16.9754,True
+P-504,2026-09-23,WNBA,Basketball/WNBA,New York Liberty,Atlanta Dream,New York Liberty,Atlanta Dream,TOTAL,UNDER,173.5000,WIN,0,0.5161,0.0000,-1.0616,12.7392,172.9027,16.9754,True
+P-505,2026-09-23,El Salvador LMB,Basketball/El Salvador LMB,Salvadoreños,Cojute,Salvadoreños BC,Cojute,HANDICAP,HOME,-2.5000,WIN,0,0.5146,0.0000,3.3713,15.2367,169.9585,17.4525,True
+P-505,2026-09-23,El Salvador LMB,Basketball/El Salvador LMB,Salvadoreños,Cojute,Salvadoreños BC,Cojute,HANDICAP,AWAY,2.5000,LOSS,0,0.4854,0.0000,3.3713,15.2367,169.9585,17.4525,True
+P-505,2026-09-23,El Salvador LMB,Basketball/El Salvador LMB,Salvadoreños,Cojute,Salvadoreños BC,Cojute,TOTAL,OVER,154.5000,LOSS,0,0.8179,0.0000,3.3713,15.2367,169.9585,17.4525,True
+P-505,2026-09-23,El Salvador LMB,Basketball/El Salvador LMB,Salvadoreños,Cojute,Salvadoreños BC,Cojute,TOTAL,UNDER,154.5000,WIN,0,0.1821,0.0000,3.3713,15.2367,169.9585,17.4525,True
+P-508,2026-09-24,NBL,Basketball/NBL,SE Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,HANDICAP,AWAY,-2.5000,WIN,0,0.3423,0.0000,3.5634,14.8460,192.3209,17.9350,True
+P-508,2026-09-24,NBL,Basketball/NBL,SE Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,HANDICAP,HOME,2.5000,LOSS,0,0.6577,0.0000,3.5634,14.8460,192.3209,17.9350,True
+P-508,2026-09-24,NBL,Basketball/NBL,SE Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,OVER,194.5000,LOSS,0,0.4446,0.0000,3.5634,14.8460,192.3209,17.9350,True
+P-508,2026-09-24,NBL,Basketball/NBL,SE Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,UNDER,194.5000,WIN,0,0.5554,0.0000,3.5634,14.8460,192.3209,17.9350,True
+P-509,2026-09-24,NBL,Basketball/NBL,Perth Wildcats,Adelaide 36ers,Perth Wildcats,Adelaide 36ers,HANDICAP,AWAY,-1.5000,LOSS,0,0.5582,0.0000,-3.2509,14.9022,181.3656,18.3785,True
+P-509,2026-09-24,NBL,Basketball/NBL,Perth Wildcats,Adelaide 36ers,Perth Wildcats,Adelaide 36ers,HANDICAP,HOME,1.5000,WIN,0,0.4418,0.0000,-3.2509,14.9022,181.3656,18.3785,True
+P-509,2026-09-24,NBL,Basketball/NBL,Perth Wildcats,Adelaide 36ers,Perth Wildcats,Adelaide 36ers,TOTAL,OVER,184.5000,WIN,0,0.4244,0.0000,-3.2509,14.9022,181.3656,18.3785,True
+P-509,2026-09-24,NBL,Basketball/NBL,Perth Wildcats,Adelaide 36ers,Perth Wildcats,Adelaide 36ers,TOTAL,UNDER,184.5000,LOSS,0,0.5756,0.0000,-3.2509,14.9022,181.3656,18.3785,True
+P-514,2026-09-25,NBL,Basketball/NBL,Brisbane Bullets,Illawarra Hawks,Brisbane Bullets,Illawarra Hawks,HANDICAP,HOME,-1.5000,WIN,0,0.2873,0.0000,-5.9401,14.9022,196.7313,18.3785,True
+P-514,2026-09-25,NBL,Basketball/NBL,Brisbane Bullets,Illawarra Hawks,Brisbane Bullets,Illawarra Hawks,HANDICAP,AWAY,1.5000,LOSS,0,0.7127,0.0000,-5.9401,14.9022,196.7313,18.3785,True
+P-514,2026-09-25,NBL,Basketball/NBL,Brisbane Bullets,Illawarra Hawks,Brisbane Bullets,Illawarra Hawks,TOTAL,OVER,188.5000,WIN,0,0.6662,0.0000,-5.9401,14.9022,196.7313,18.3785,True
+P-514,2026-09-25,NBL,Basketball/NBL,Brisbane Bullets,Illawarra Hawks,Brisbane Bullets,Illawarra Hawks,TOTAL,UNDER,188.5000,LOSS,0,0.3338,0.0000,-5.9401,14.9022,196.7313,18.3785,True
+P-521,2026-09-27,Liga ACB,Basketball/Liga ACB,Rio Breogan,Joventut,,FIATC Joventut,HANDICAP,AWAY,-5.5000,LOSS,0,0.2708,0.0000,6.0121,18.9178,155.5326,20.1311,False
+P-521,2026-09-27,Liga ACB,Basketball/Liga ACB,Rio Breogan,Joventut,,FIATC Joventut,HANDICAP,HOME,5.5000,WIN,0,0.7292,0.0000,6.0121,18.9178,155.5326,20.1311,False
+P-521,2026-09-27,Liga ACB,Basketball/Liga ACB,Rio Breogan,Joventut,,FIATC Joventut,TOTAL,OVER,179.5000,WIN,0,0.1139,0.0000,6.0121,18.9178,155.5326,20.1311,False
+P-521,2026-09-27,Liga ACB,Basketball/Liga ACB,Rio Breogan,Joventut,,FIATC Joventut,TOTAL,UNDER,179.5000,LOSS,0,0.8861,0.0000,6.0121,18.9178,155.5326,20.1311,False
+P-531,2026-10-01,WNBA,Basketball/WNBA,Las Vegas Aces,Indiana Fever,Las Vegas Aces,Indiana Fever,HANDICAP,HOME,-4.5000,WIN,1,0.3844,0.0000,2.1871,12.7392,185.9688,16.9754,True
+P-531,2026-10-01,WNBA,Basketball/WNBA,Las Vegas Aces,Indiana Fever,Las Vegas Aces,Indiana Fever,HANDICAP,AWAY,4.5000,LOSS,0,0.6156,0.0000,2.1871,12.7392,185.9688,16.9754,True
+P-531,2026-10-01,WNBA,Basketball/WNBA,Las Vegas Aces,Indiana Fever,Las Vegas Aces,Indiana Fever,TOTAL,OVER,181.5000,LOSS,0,0.6046,0.0000,2.1871,12.7392,185.9688,16.9754,True
+P-531,2026-10-01,WNBA,Basketball/WNBA,Las Vegas Aces,Indiana Fever,Las Vegas Aces,Indiana Fever,TOTAL,UNDER,181.5000,WIN,0,0.3954,0.0000,2.1871,12.7392,185.9688,16.9754,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,HANDICAP,HOME,-10.5000,WIN,0,0.3337,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,HANDICAP,HOME,-18.5000,WIN,1,0.1692,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,HANDICAP,AWAY,10.5000,LOSS,1,0.6663,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,HANDICAP,AWAY,18.5000,LOSS,0,0.8308,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,TOTAL,OVER,158.5000,WIN,0,0.4556,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,TOTAL,UNDER,158.5000,LOSS,1,0.5444,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,TOTAL,OVER,169.5000,WIN,1,0.2280,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-536,2026-10-04,Germany Bundesliga,Basketball/Germany Bundesliga,Bayern,Oldenburg,Bayern,Oldenburg,TOTAL,UNDER,169.5000,LOSS,0,0.7720,0.0000,4.6784,15.3739,156.9351,17.5063,True
+P-527,2026-10-05,EuroLeague,Basketball/EuroLeague,Hapoel Tel Aviv,Real Madrid,Hapoel IBI Tel Aviv,Real Madrid,HANDICAP,AWAY,-4.5000,LOSS,0,0.3383,0.0000,0.6444,12.3095,174.9618,17.0955,True
+P-527,2026-10-05,EuroLeague,Basketball/EuroLeague,Hapoel Tel Aviv,Real Madrid,Hapoel IBI Tel Aviv,Real Madrid,HANDICAP,HOME,4.5000,WIN,0,0.6617,0.0000,0.6444,12.3095,174.9618,17.0955,True
+P-527,2026-10-05,EuroLeague,Basketball/EuroLeague,Hapoel Tel Aviv,Real Madrid,Hapoel IBI Tel Aviv,Real Madrid,TOTAL,OVER,174.5000,WIN,0,0.5009,0.0000,0.6444,12.3095,174.9618,17.0955,True
+P-527,2026-10-05,EuroLeague,Basketball/EuroLeague,Hapoel Tel Aviv,Real Madrid,Hapoel IBI Tel Aviv,Real Madrid,TOTAL,UNDER,174.5000,LOSS,0,0.4991,0.0000,0.6444,12.3095,174.9618,17.0955,True
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,HANDICAP,HOME,-20.5000,WIN,0,0.5076,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,HANDICAP,HOME,-28.5000,WIN,1,0.3276,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,HANDICAP,AWAY,20.5000,LOSS,1,0.4924,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,HANDICAP,AWAY,28.5000,LOSS,0,0.6724,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,TOTAL,OVER,159.5000,WIN,0,0.5220,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,TOTAL,UNDER,159.5000,LOSS,1,0.4780,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,TOTAL,OVER,170.5000,WIN,1,0.3096,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-535,2026-10-05,Greek Basket League,Basketball/Greek Basket League,Panathinaikos AKTOR,Vikos Falcons,Panathinaikos,,TOTAL,UNDER,170.5000,LOSS,0,0.6904,0.0000,21.2455,18.3900,161.0820,20.0766,False
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,HANDICAP,AWAY,-1.5000,WIN,0,0.4525,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,HANDICAP,AWAY,-9.0000,LOSS,1,0.2562,0.0212,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,HANDICAP,HOME,1.5000,LOSS,1,0.5475,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,HANDICAP,HOME,9.0000,WIN,0,0.7438,0.0212,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,TOTAL,OVER,175.5000,WIN,0,0.5612,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,TOTAL,UNDER,175.5000,LOSS,1,0.4388,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,TOTAL,OVER,187.5000,LOSS,1,0.3019,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-542,2026-10-07,NBL,Basketball/NBL,Adelaide 36ers,Melbourne United,Adelaide 36ers,Melbourne United,TOTAL,UNDER,187.5000,WIN,0,0.6981,0.0000,0.4650,14.8460,178.6242,17.9350,True
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,HANDICAP,HOME,-2.5000,WIN,0,0.5132,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,HANDICAP,HOME,-8.5000,LOSS,1,0.3842,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,HANDICAP,AWAY,2.5000,LOSS,1,0.4868,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,HANDICAP,AWAY,8.5000,WIN,0,0.6158,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,TOTAL,OVER,168.5000,WIN,0,0.3426,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,TOTAL,UNDER,168.5000,LOSS,1,0.6574,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,TOTAL,OVER,178.5000,WIN,1,0.1854,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-548,2026-10-07,KBL,Basketball/__generic__,Busan KCC Egis,Daegu Korea Gas Corporation Pegasus,,,TOTAL,UNDER,178.5000,LOSS,0,0.8146,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-552,2026-10-08,NBL,Basketball/NBL,Cairns Taipans,Brisbane Bullets,Cairns Taipans,Brisbane Bullets,HANDICAP,HOME,-2.5000,WIN,0,0.5962,0.0000,6.2113,14.8460,191.8355,17.9350,True
+P-552,2026-10-08,NBL,Basketball/NBL,Cairns Taipans,Brisbane Bullets,Cairns Taipans,Brisbane Bullets,HANDICAP,AWAY,2.5000,LOSS,0,0.4038,0.0000,6.2113,14.8460,191.8355,17.9350,True
+P-552,2026-10-08,NBL,Basketball/NBL,Cairns Taipans,Brisbane Bullets,Cairns Taipans,Brisbane Bullets,TOTAL,OVER,188.5000,LOSS,0,0.5667,0.0000,6.2113,14.8460,191.8355,17.9350,True
+P-552,2026-10-08,NBL,Basketball/NBL,Cairns Taipans,Brisbane Bullets,Cairns Taipans,Brisbane Bullets,TOTAL,UNDER,188.5000,WIN,0,0.4333,0.0000,6.2113,14.8460,191.8355,17.9350,True
+P-553,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Kobe Storks,Chiba Jets,,,HANDICAP,AWAY,-6.5000,LOSS,0,0.2974,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-553,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Kobe Storks,Chiba Jets,,,HANDICAP,HOME,6.5000,WIN,0,0.7026,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-553,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Kobe Storks,Chiba Jets,,,TOTAL,OVER,171.5000,WIN,0,0.2889,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-553,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Kobe Storks,Chiba Jets,,,TOTAL,UNDER,171.5000,LOSS,0,0.7111,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-554,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Nagasaki Velca,Shinshu Brave Warriors,,,HANDICAP,HOME,-4.5000,LOSS,0,0.4687,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-554,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Nagasaki Velca,Shinshu Brave Warriors,,,HANDICAP,AWAY,4.5000,WIN,0,0.5313,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-554,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Nagasaki Velca,Shinshu Brave Warriors,,,TOTAL,OVER,164.5000,LOSS,0,0.4204,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-554,2026-10-08,Japan B.LEAGUE Premier,Basketball/__generic__,Nagasaki Velca,Shinshu Brave Warriors,,,TOTAL,UNDER,164.5000,WIN,0,0.5796,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,HANDICAP,HOME,-16.5000,LOSS,1,0.1845,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,HANDICAP,AWAY,-19.5000,LOSS,1,0.0572,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,HANDICAP,AWAY,16.5000,WIN,0,0.8155,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,HANDICAP,HOME,19.5000,WIN,0,0.9428,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,TOTAL,OVER,163.5000,WIN,0,0.9448,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,TOTAL,UNDER,163.5000,LOSS,1,0.0552,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,TOTAL,OVER,212.5000,WIN,1,0.1131,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-560,2026-10-09,NBL,Basketball/NBL,Illawarra Hawks,Tasmania JackJumpers,Illawarra Hawks,Tasmania JackJumpers,TOTAL,UNDER,212.5000,LOSS,0,0.8869,0.0000,4.1189,14.8460,191.0753,17.9350,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,HANDICAP,AWAY,-17.5000,LOSS,1,0.0291,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,HANDICAP,HOME,-22.5000,LOSS,1,0.1546,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,HANDICAP,HOME,17.5000,WIN,0,0.9709,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,HANDICAP,AWAY,22.5000,WIN,0,0.8454,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,TOTAL,OVER,143.5000,WIN,0,0.8547,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,TOTAL,UNDER,143.5000,LOSS,1,0.1453,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,TOTAL,OVER,194.5000,LOSS,1,0.0386,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-563,2026-10-09,Finland Korisliiga,Basketball/Finland Korisliiga,KTP Kotka Basket,Pyrinto Tampere,KTP Kotka Basket,Pyrinto Tampere,TOTAL,UNDER,194.5000,WIN,0,0.9614,0.0000,9.2661,13.7538,161.8556,17.9888,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,HANDICAP,AWAY,-17.5000,LOSS,1,0.0895,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,HANDICAP,HOME,17.5000,WIN,0,0.9105,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,OVER,155.5000,WIN,0,0.9658,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,UNDER,155.5000,LOSS,1,0.0342,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,OVER,203.5000,LOSS,1,0.1746,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,UNDER,203.5000,WIN,0,0.8254,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,OVER,204.5000,LOSS,1,0.1602,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-565,2026-10-10,NBL,Basketball/NBL,South East Melbourne Phoenix,Melbourne United,South East Melbourne Phoenix,Melbourne United,TOTAL,UNDER,204.5000,WIN,0,0.8398,0.0000,2.2208,14.8460,186.9967,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,HANDICAP,HOME,-23.5000,LOSS,1,0.0480,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,HANDICAP,AWAY,23.5000,WIN,0,0.9520,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,OVER,151.5000,WIN,0,0.9213,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,UNDER,151.5000,LOSS,1,0.0787,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,OVER,199.5000,LOSS,1,0.0935,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,UNDER,199.5000,WIN,0,0.9065,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,OVER,200.5000,LOSS,1,0.0844,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-566,2026-10-10,NBL,Basketball/NBL,Perth Wildcats,New Zealand Breakers,Perth Wildcats,New Zealand Breakers,TOTAL,UNDER,200.5000,WIN,0,0.9156,0.0000,-0.8606,14.8460,175.8300,17.9350,True
+P-568,2026-10-10,Germany Bundesliga,Basketball/Germany Bundesliga,Chemnitz,Bayern,Niners Chemnitz,Bayern,TOTAL,OVER,197.5000,LOSS,1,0.0276,0.0000,-2.6391,15.3739,162.5253,17.5063,True
+P-568,2026-10-10,Germany Bundesliga,Basketball/Germany Bundesliga,Chemnitz,Bayern,Niners Chemnitz,Bayern,TOTAL,UNDER,197.5000,WIN,0,0.9724,0.0000,-2.6391,15.3739,162.5253,17.5063,True
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,HANDICAP,AWAY,14.5000,WIN,0,0.7414,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,HANDICAP,HOME,14.5000,WIN,0,0.8308,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,TOTAL,OVER,139.5000,WIN,0,0.8640,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,TOTAL,UNDER,139.5000,LOSS,1,0.1360,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,TOTAL,OVER,187.5000,LOSS,1,0.0926,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-574,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Kyoto Hannaryz,SeaHorses Mikawa,,,TOTAL,UNDER,187.5000,WIN,0,0.9074,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,HANDICAP,AWAY,18.5000,WIN,0,0.8446,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,HANDICAP,HOME,18.5000,WIN,0,0.9360,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,TOTAL,OVER,166.5000,WIN,0,0.9818,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,TOTAL,UNDER,166.5000,LOSS,1,0.0182,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,TOTAL,OVER,216.5000,LOSS,1,0.2129,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-575,2026-10-11,NBL,Basketball/NBL,Illawarra Hawks,Cairns Taipans,Illawarra Hawks,Cairns Taipans,TOTAL,UNDER,216.5000,WIN,0,0.7871,0.0000,4.2717,14.8460,202.6741,17.9350,True
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,HANDICAP,AWAY,-17.5000,LOSS,1,0.1315,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,HANDICAP,HOME,-21.5000,LOSS,1,0.1570,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,HANDICAP,HOME,17.5000,WIN,0,0.8685,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,HANDICAP,AWAY,21.5000,WIN,0,0.8430,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,TOTAL,OVER,144.5000,LOSS,0,0.7961,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,TOTAL,UNDER,144.5000,WIN,1,0.2039,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,TOTAL,OVER,198.5000,LOSS,1,0.0348,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-576,2026-10-11,Japan B.LEAGUE Premier,Basketball/__generic__,Tokyo Sunrockers,Sendai 89ers,,,TOTAL,UNDER,198.5000,WIN,0,0.9652,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,HANDICAP,AWAY,-21.5000,LOSS,1,0.0226,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,HANDICAP,HOME,-24.5000,LOSS,1,0.1306,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,HANDICAP,HOME,21.5000,WIN,0,0.9774,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,HANDICAP,AWAY,24.5000,WIN,0,0.8694,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,TOTAL,OVER,198.5000,WIN,0,0.9723,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,TOTAL,UNDER,198.5000,LOSS,1,0.0277,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,TOTAL,OVER,258.5000,LOSS,1,0.1329,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-578,2026-10-11,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Dallas Mavericks,Houston Rockets,Dallas Mavericks,TOTAL,UNDER,258.5000,WIN,0,0.8671,0.0000,8.5716,14.7830,235.2563,20.4547,True
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,HANDICAP,AWAY,-13.5000,LOSS,1,0.1818,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,HANDICAP,HOME,13.5000,WIN,0,0.8182,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,OVER,147.5000,WIN,0,0.7188,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,UNDER,147.5000,LOSS,1,0.2812,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,OVER,148.5000,WIN,0,0.6999,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,UNDER,148.5000,LOSS,1,0.3001,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,OVER,197.5000,LOSS,1,0.0340,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-579,2026-10-11,Liga ACB,Basketball/Liga ACB,UCAM Murcia,La Laguna Tenerife,UCAM Murcia,,TOTAL,UNDER,197.5000,WIN,0,0.9660,0.0000,3.5384,18.9178,159.4441,20.1311,False
+P-586,2026-10-13,EuroCup,Basketball/EuroCup,Bahcesehir Koleji Istanbul,Kids&Us Manresa,Bahcesehir Koleji Istanbul,Kids&Us Manresa,HANDICAP,HOME,-13.5000,LOSS,0,0.2447,0.0000,4.5577,14.1836,172.3582,17.5461,True
+P-586,2026-10-13,EuroCup,Basketball/EuroCup,Bahcesehir Koleji Istanbul,Kids&Us Manresa,Bahcesehir Koleji Istanbul,Kids&Us Manresa,HANDICAP,AWAY,13.5000,WIN,0,0.7553,0.0000,4.5577,14.1836,172.3582,17.5461,True
+P-586,2026-10-13,EuroCup,Basketball/EuroCup,Bahcesehir Koleji Istanbul,Kids&Us Manresa,Bahcesehir Koleji Istanbul,Kids&Us Manresa,TOTAL,OVER,178.5000,WIN,0,0.3552,0.0000,4.5577,14.1836,172.3582,17.5461,True
+P-586,2026-10-13,EuroCup,Basketball/EuroCup,Bahcesehir Koleji Istanbul,Kids&Us Manresa,Bahcesehir Koleji Istanbul,Kids&Us Manresa,TOTAL,UNDER,178.5000,LOSS,0,0.6448,0.0000,4.5577,14.1836,172.3582,17.5461,True
+P-588,2026-10-13,NBA Preseason,Basketball/NBA Preseason,Los Angeles Lakers,Golden State Warriors,Los Angeles Lakers,Golden State Warriors,HANDICAP,AWAY,-2.5000,WIN,0,0.3681,0.0000,2.4277,14.7830,230.7060,20.4547,True
+P-588,2026-10-13,NBA Preseason,Basketball/NBA Preseason,Los Angeles Lakers,Golden State Warriors,Los Angeles Lakers,Golden State Warriors,HANDICAP,HOME,2.5000,LOSS,0,0.6319,0.0000,2.4277,14.7830,230.7060,20.4547,True
+P-588,2026-10-13,NBA Preseason,Basketball/NBA Preseason,Los Angeles Lakers,Golden State Warriors,Los Angeles Lakers,Golden State Warriors,TOTAL,OVER,228.5000,LOSS,0,0.5535,0.0000,2.4277,14.7830,230.7060,20.4547,True
+P-588,2026-10-13,NBA Preseason,Basketball/NBA Preseason,Los Angeles Lakers,Golden State Warriors,Los Angeles Lakers,Golden State Warriors,TOTAL,UNDER,228.5000,WIN,0,0.4465,0.0000,2.4277,14.7830,230.7060,20.4547,True
+P-591,2026-10-14,EuroCup,Basketball/EuroCup,Siauliai,U-BT Cluj-Napoca,Siauliai,U-BT Cluj-Napoca,HANDICAP,AWAY,-4.5000,WIN,0,0.4611,0.0000,-2.9146,14.1836,180.9837,17.5461,True
+P-591,2026-10-14,EuroCup,Basketball/EuroCup,Siauliai,U-BT Cluj-Napoca,Siauliai,U-BT Cluj-Napoca,HANDICAP,HOME,4.5000,LOSS,0,0.5389,0.0000,-2.9146,14.1836,180.9837,17.5461,True
+P-591,2026-10-14,EuroCup,Basketball/EuroCup,Siauliai,U-BT Cluj-Napoca,Siauliai,U-BT Cluj-Napoca,TOTAL,OVER,172.5000,LOSS,0,0.6784,0.0000,-2.9146,14.1836,180.9837,17.5461,True
+P-591,2026-10-14,EuroCup,Basketball/EuroCup,Siauliai,U-BT Cluj-Napoca,Siauliai,U-BT Cluj-Napoca,TOTAL,UNDER,172.5000,WIN,0,0.3216,0.0000,-2.9146,14.1836,180.9837,17.5461,True
+P-592,2026-10-14,EuroLeague Women,Basketball/EuroLeague Women,Casademont Zaragoza,Basket Landes,Casademont Zaragoza,Basket Landes,HANDICAP,HOME,-6.5000,LOSS,0,0.5025,0.0000,6.9314,15.6027,134.5141,17.3569,True
+P-592,2026-10-14,EuroLeague Women,Basketball/EuroLeague Women,Casademont Zaragoza,Basket Landes,Casademont Zaragoza,Basket Landes,HANDICAP,AWAY,6.5000,WIN,0,0.4975,0.0000,6.9314,15.6027,134.5141,17.3569,True
+P-592,2026-10-14,EuroLeague Women,Basketball/EuroLeague Women,Casademont Zaragoza,Basket Landes,Casademont Zaragoza,Basket Landes,TOTAL,OVER,137.5000,WIN,0,0.4240,0.0000,6.9314,15.6027,134.5141,17.3569,True
+P-592,2026-10-14,EuroLeague Women,Basketball/EuroLeague Women,Casademont Zaragoza,Basket Landes,Casademont Zaragoza,Basket Landes,TOTAL,UNDER,137.5000,LOSS,0,0.5760,0.0000,6.9314,15.6027,134.5141,17.3569,True
+P-594,2026-10-15,KBL,Basketball/__generic__,Seoul Samsung Thunders,Changwon LG Sakers,,,HANDICAP,AWAY,-1.5000,LOSS,0,0.3988,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-594,2026-10-15,KBL,Basketball/__generic__,Seoul Samsung Thunders,Changwon LG Sakers,,,HANDICAP,HOME,1.5000,WIN,0,0.6012,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-594,2026-10-15,KBL,Basketball/__generic__,Seoul Samsung Thunders,Changwon LG Sakers,,,TOTAL,OVER,160.5000,WIN,0,0.4967,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-594,2026-10-15,KBL,Basketball/__generic__,Seoul Samsung Thunders,Changwon LG Sakers,,,TOTAL,UNDER,160.5000,LOSS,0,0.5033,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-597,2026-10-15,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Vytis VDU,Alytaus Patriotai,Vytis VDU,TOTAL,OVER,168.5000,WIN,0,0.6753,0.0000,-6.7372,14.7315,176.6293,17.0750,True
+P-597,2026-10-15,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Vytis VDU,Alytaus Patriotai,Vytis VDU,TOTAL,UNDER,168.5000,LOSS,0,0.3247,0.0000,-6.7372,14.7315,176.6293,17.0750,True
+P-597,2026-10-15,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Vytis VDU,Alytaus Patriotai,Vytis VDU,WINNER,AWAY,,LOSS,0,0.7020,0.0265,-6.7372,14.7315,176.6293,17.0750,True
+P-597,2026-10-15,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Vytis VDU,Alytaus Patriotai,Vytis VDU,WINNER,HOME,,WIN,0,0.2980,0.0265,-6.7372,14.7315,176.6293,17.0750,True
+P-598,2026-10-15,Finland Men's I Divisioona A,Basketball/Finland Men's I Divisioona A,Huima,Lappeenranta,Huima,Lappeenranta,HANDICAP,HOME,-8.5000,LOSS,0,0.4246,0.0000,5.4889,18.1144,157.1366,17.5028,True
+P-598,2026-10-15,Finland Men's I Divisioona A,Basketball/Finland Men's I Divisioona A,Huima,Lappeenranta,Huima,Lappeenranta,HANDICAP,AWAY,8.5000,WIN,1,0.5754,0.0000,5.4889,18.1144,157.1366,17.5028,True
+P-598,2026-10-15,Finland Men's I Divisioona A,Basketball/Finland Men's I Divisioona A,Huima,Lappeenranta,Huima,Lappeenranta,TOTAL,OVER,162.5000,WIN,0,0.3719,0.0000,5.4889,18.1144,157.1366,17.5028,True
+P-598,2026-10-15,Finland Men's I Divisioona A,Basketball/Finland Men's I Divisioona A,Huima,Lappeenranta,Huima,Lappeenranta,TOTAL,UNDER,162.5000,LOSS,0,0.6281,0.0000,5.4889,18.1144,157.1366,17.5028,True
+P-600,2026-10-15,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Oklahoma City Thunder,Houston Rockets,Oklahoma City Thunder,HANDICAP,AWAY,-2.5000,LOSS,0,0.4966,0.0000,-2.3274,14.7830,228.1061,20.4547,True
+P-600,2026-10-15,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Oklahoma City Thunder,Houston Rockets,Oklahoma City Thunder,HANDICAP,HOME,2.5000,WIN,0,0.5034,0.0000,-2.3274,14.7830,228.1061,20.4547,True
+P-600,2026-10-15,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Oklahoma City Thunder,Houston Rockets,Oklahoma City Thunder,TOTAL,OVER,227.5000,LOSS,0,0.5196,0.0000,-2.3274,14.7830,228.1061,20.4547,True
+P-600,2026-10-15,NBA Preseason,Basketball/NBA Preseason,Houston Rockets,Oklahoma City Thunder,Houston Rockets,Oklahoma City Thunder,TOTAL,UNDER,227.5000,WIN,0,0.4804,0.0000,-2.3274,14.7830,228.1061,20.4547,True
+P-606,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Memphis Grizzlies,Charlotte Hornets,Memphis Grizzlies,Charlotte Hornets,HANDICAP,HOME,-2.5000,WIN,0,0.2261,0.0000,-8.1020,14.7830,238.6596,20.4547,True
+P-606,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Memphis Grizzlies,Charlotte Hornets,Memphis Grizzlies,Charlotte Hornets,HANDICAP,AWAY,2.5000,LOSS,0,0.7739,0.0000,-8.1020,14.7830,238.6596,20.4547,True
+P-606,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Memphis Grizzlies,Charlotte Hornets,Memphis Grizzlies,Charlotte Hornets,TOTAL,OVER,229.5000,LOSS,0,0.6793,0.0000,-8.1020,14.7830,238.6596,20.4547,True
+P-606,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Memphis Grizzlies,Charlotte Hornets,Memphis Grizzlies,Charlotte Hornets,TOTAL,UNDER,229.5000,WIN,0,0.3207,0.0000,-8.1020,14.7830,238.6596,20.4547,True
+P-608,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Golden State Warriors,Portland Trail Blazers,Golden State Warriors,Portland Trail Blazers,HANDICAP,AWAY,-1.5000,LOSS,0,0.4559,0.0000,0.1367,14.7830,231.4165,20.4547,True
+P-608,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Golden State Warriors,Portland Trail Blazers,Golden State Warriors,Portland Trail Blazers,HANDICAP,HOME,1.5000,WIN,0,0.5441,0.0000,0.1367,14.7830,231.4165,20.4547,True
+P-608,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Golden State Warriors,Portland Trail Blazers,Golden State Warriors,Portland Trail Blazers,TOTAL,OVER,227.5000,WIN,0,0.5860,0.0000,0.1367,14.7830,231.4165,20.4547,True
+P-608,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Golden State Warriors,Portland Trail Blazers,Golden State Warriors,Portland Trail Blazers,TOTAL,UNDER,227.5000,LOSS,0,0.4140,0.0000,0.1367,14.7830,231.4165,20.4547,True
+P-631,2026-10-16,Algeria Super Division,Basketball/Algeria Super Division,USM Blida,CSC Djasr Kasentina,USM Blida,CSC Djasr Kasentina,HANDICAP,HOME,-9.5000,WIN,0,0.4566,0.0000,8.4694,12.6687,126.6431,17.5856,True
+P-631,2026-10-16,Algeria Super Division,Basketball/Algeria Super Division,USM Blida,CSC Djasr Kasentina,USM Blida,CSC Djasr Kasentina,HANDICAP,AWAY,9.5000,LOSS,0,0.5434,0.0000,8.4694,12.6687,126.6431,17.5856,True
+P-631,2026-10-16,Algeria Super Division,Basketball/Algeria Super Division,USM Blida,CSC Djasr Kasentina,USM Blida,CSC Djasr Kasentina,TOTAL,OVER,132.5000,LOSS,0,0.3616,0.0000,8.4694,12.6687,126.6431,17.5856,True
+P-631,2026-10-16,Algeria Super Division,Basketball/Algeria Super Division,USM Blida,CSC Djasr Kasentina,USM Blida,CSC Djasr Kasentina,TOTAL,UNDER,132.5000,WIN,0,0.6384,0.0000,8.4694,12.6687,126.6431,17.5856,True
+P-635,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Phoenix Suns,Utah Jazz,Phoenix Suns,Utah Jazz,HANDICAP,HOME,-4.5000,LOSS,0,0.5805,0.0000,7.5755,14.7830,240.9013,20.4547,True
+P-635,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Phoenix Suns,Utah Jazz,Phoenix Suns,Utah Jazz,HANDICAP,AWAY,4.5000,WIN,0,0.4195,0.0000,7.5755,14.7830,240.9013,20.4547,True
+P-635,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Phoenix Suns,Utah Jazz,Phoenix Suns,Utah Jazz,TOTAL,OVER,225.5000,WIN,0,0.7837,0.0000,7.5755,14.7830,240.9013,20.4547,True
+P-635,2026-10-16,NBA Preseason,Basketball/NBA Preseason,Phoenix Suns,Utah Jazz,Phoenix Suns,Utah Jazz,TOTAL,UNDER,225.5000,LOSS,0,0.2163,0.0000,7.5755,14.7830,240.9013,20.4547,True
+P-610,2026-10-17,Japan B.LEAGUE Premier,Basketball/__generic__,Altiri Chiba,Hiroshima Dragonflies,,,HANDICAP,AWAY,-7.5000,WIN,0,0.2792,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-610,2026-10-17,Japan B.LEAGUE Premier,Basketball/__generic__,Altiri Chiba,Hiroshima Dragonflies,,,HANDICAP,HOME,7.5000,LOSS,0,0.7208,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-610,2026-10-17,Japan B.LEAGUE Premier,Basketball/__generic__,Altiri Chiba,Hiroshima Dragonflies,,,TOTAL,OVER,171.5000,LOSS,0,0.2889,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-610,2026-10-17,Japan B.LEAGUE Premier,Basketball/__generic__,Altiri Chiba,Hiroshima Dragonflies,,,TOTAL,UNDER,171.5000,WIN,0,0.7111,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-611,2026-10-17,NBL,Basketball/NBL,South East Melbourne Phoenix,Cairns Taipans,South East Melbourne Phoenix,Cairns Taipans,HANDICAP,HOME,-4.5000,WIN,0,0.5513,0.0000,6.4839,14.1019,197.5325,17.8350,True
+P-611,2026-10-17,NBL,Basketball/NBL,South East Melbourne Phoenix,Cairns Taipans,South East Melbourne Phoenix,Cairns Taipans,HANDICAP,AWAY,4.5000,LOSS,0,0.4487,0.0000,6.4839,14.1019,197.5325,17.8350,True
+P-611,2026-10-17,NBL,Basketball/NBL,South East Melbourne Phoenix,Cairns Taipans,South East Melbourne Phoenix,Cairns Taipans,TOTAL,OVER,195.5000,WIN,0,0.5373,0.0000,6.4839,14.1019,197.5325,17.8350,True
+P-611,2026-10-17,NBL,Basketball/NBL,South East Melbourne Phoenix,Cairns Taipans,South East Melbourne Phoenix,Cairns Taipans,TOTAL,UNDER,195.5000,LOSS,0,0.4627,0.0000,6.4839,14.1019,197.5325,17.8350,True
+P-612,2026-10-18,NBL,Basketball/NBL,Melbourne United,Illawarra Hawks,Melbourne United,Illawarra Hawks,HANDICAP,HOME,-10.5000,LOSS,0,0.4380,0.0000,8.5926,14.8460,197.4266,17.9350,True
+P-612,2026-10-18,NBL,Basketball/NBL,Melbourne United,Illawarra Hawks,Melbourne United,Illawarra Hawks,HANDICAP,AWAY,10.5000,WIN,0,0.5620,0.0000,8.5926,14.8460,197.4266,17.9350,True
+P-612,2026-10-18,NBL,Basketball/NBL,Melbourne United,Illawarra Hawks,Melbourne United,Illawarra Hawks,TOTAL,OVER,201.5000,LOSS,0,0.4009,0.0000,8.5926,14.8460,197.4266,17.9350,True
+P-612,2026-10-18,NBL,Basketball/NBL,Melbourne United,Illawarra Hawks,Melbourne United,Illawarra Hawks,TOTAL,UNDER,201.5000,WIN,0,0.5991,0.0000,8.5926,14.8460,197.4266,17.9350,True
+P-614,2026-10-18,Czech women's 1. liga,Basketball/Czech women's 1. liga,KP Brno B W,Zabiny Brno B W,KP Brno B W,Zabiny Brno B W,HANDICAP,AWAY,-4.0000,LOSS,0,0.5601,0.0243,-5.8710,15.6349,129.4939,17.1250,True
+P-614,2026-10-18,Czech women's 1. liga,Basketball/Czech women's 1. liga,KP Brno B W,Zabiny Brno B W,KP Brno B W,Zabiny Brno B W,HANDICAP,HOME,4.0000,WIN,0,0.4399,0.0243,-5.8710,15.6349,129.4939,17.1250,True
+P-614,2026-10-18,Czech women's 1. liga,Basketball/Czech women's 1. liga,KP Brno B W,Zabiny Brno B W,KP Brno B W,Zabiny Brno B W,TOTAL,OVER,139.5000,LOSS,0,0.2726,0.0000,-5.8710,15.6349,129.4939,17.1250,True
+P-614,2026-10-18,Czech women's 1. liga,Basketball/Czech women's 1. liga,KP Brno B W,Zabiny Brno B W,KP Brno B W,Zabiny Brno B W,TOTAL,UNDER,139.5000,WIN,0,0.7274,0.0000,-5.8710,15.6349,129.4939,17.1250,True
+P-615,2026-10-18,Japan B.LEAGUE ONE,Basketball/__generic__,Fighting Eagles Nagoya,Tryhoop Okayama,,,HANDICAP,AWAY,-1.5000,WIN,0,0.3988,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-615,2026-10-18,Japan B.LEAGUE ONE,Basketball/__generic__,Fighting Eagles Nagoya,Tryhoop Okayama,,,HANDICAP,HOME,1.5000,LOSS,0,0.6012,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-615,2026-10-18,Japan B.LEAGUE ONE,Basketball/__generic__,Fighting Eagles Nagoya,Tryhoop Okayama,,,TOTAL,OVER,161.5000,WIN,0,0.4767,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-615,2026-10-18,Japan B.LEAGUE ONE,Basketball/__generic__,Fighting Eagles Nagoya,Tryhoop Okayama,,,TOTAL,UNDER,161.5000,LOSS,0,0.5233,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-616,2026-10-18,PBA Governors' Cup,Basketball/PBA Governors' Cup,TNT Tropang 5G,Converge FiberXers,TNT Tropang 5G,Converge FiberXers,HANDICAP,AWAY,-2.0000,PUSH,0,0.3925,0.0261,2.1555,15.2635,198.5672,18.4627,True
+P-616,2026-10-18,PBA Governors' Cup,Basketball/PBA Governors' Cup,TNT Tropang 5G,Converge FiberXers,TNT Tropang 5G,Converge FiberXers,HANDICAP,HOME,2.0000,PUSH,0,0.6075,0.0261,2.1555,15.2635,198.5672,18.4627,True
+P-616,2026-10-18,PBA Governors' Cup,Basketball/PBA Governors' Cup,TNT Tropang 5G,Converge FiberXers,TNT Tropang 5G,Converge FiberXers,TOTAL,OVER,221.5000,WIN,0,0.1058,0.0000,2.1555,15.2635,198.5672,18.4627,True
+P-616,2026-10-18,PBA Governors' Cup,Basketball/PBA Governors' Cup,TNT Tropang 5G,Converge FiberXers,TNT Tropang 5G,Converge FiberXers,TOTAL,UNDER,221.5000,LOSS,0,0.8942,0.0000,2.1555,15.2635,198.5672,18.4627,True
+P-621,2026-10-18,LBA Serie A,Basketball/LBA Serie A,Napoli Basketball,Olimpia Milano,,Olimpia Milano,HANDICAP,HOME,-1.5000,LOSS,0,0.3237,0.0000,-6.0085,18.5269,158.4488,19.1935,False
+P-621,2026-10-18,LBA Serie A,Basketball/LBA Serie A,Napoli Basketball,Olimpia Milano,,Olimpia Milano,HANDICAP,AWAY,1.5000,WIN,0,0.6763,0.0000,-6.0085,18.5269,158.4488,19.1935,False
+P-621,2026-10-18,LBA Serie A,Basketball/LBA Serie A,Napoli Basketball,Olimpia Milano,,Olimpia Milano,TOTAL,OVER,174.5000,WIN,0,0.1956,0.0000,-6.0085,18.5269,158.4488,19.1935,False
+P-621,2026-10-18,LBA Serie A,Basketball/LBA Serie A,Napoli Basketball,Olimpia Milano,,Olimpia Milano,TOTAL,UNDER,174.5000,LOSS,0,0.8044,0.0000,-6.0085,18.5269,158.4488,19.1935,False
+P-623,2026-10-20,NBA,Basketball/NBA,San Antonio Spurs,Oklahoma City Thunder,San Antonio Spurs,Oklahoma City Thunder,HANDICAP,AWAY,-1.5000,WIN,0,0.4079,0.0000,1.7914,13.9408,227.0583,21.0828,True
+P-623,2026-10-20,NBA,Basketball/NBA,San Antonio Spurs,Oklahoma City Thunder,San Antonio Spurs,Oklahoma City Thunder,HANDICAP,HOME,1.5000,LOSS,0,0.5921,0.0000,1.7914,13.9408,227.0583,21.0828,True
+P-623,2026-10-20,NBA,Basketball/NBA,San Antonio Spurs,Oklahoma City Thunder,San Antonio Spurs,Oklahoma City Thunder,TOTAL,OVER,229.5000,LOSS,0,0.4583,0.0000,1.7914,13.9408,227.0583,21.0828,True
+P-623,2026-10-20,NBA,Basketball/NBA,San Antonio Spurs,Oklahoma City Thunder,San Antonio Spurs,Oklahoma City Thunder,TOTAL,UNDER,229.5000,WIN,0,0.5417,0.0000,1.7914,13.9408,227.0583,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,HANDICAP,HOME,-6.5000,LOSS,1,0.3518,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,HANDICAP,AWAY,6.5000,WIN,0,0.6482,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,OVER,235.5000,WIN,1,0.3680,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,UNDER,235.5000,LOSS,0,0.6320,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,OVER,237.5000,WIN,1,0.3341,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,UNDER,237.5000,LOSS,0,0.6659,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,OVER,239.5000,WIN,1,0.3025,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-626,2026-10-21,NBA,Basketball/NBA,Orlando Magic,Atlanta Hawks,Orlando Magic,Atlanta Hawks,TOTAL,UNDER,239.5000,LOSS,0,0.6975,0.0000,1.4939,13.9408,228.5808,21.0828,True
+P-627,2026-10-21,NBA,Basketball/NBA,Washington Wizards,Milwaukee Bucks,Washington Wizards,Milwaukee Bucks,HANDICAP,AWAY,-14.5000,LOSS,1,0.1382,0.0000,0.1693,13.9408,233.9980,21.0828,True
+P-627,2026-10-21,NBA,Basketball/NBA,Washington Wizards,Milwaukee Bucks,Washington Wizards,Milwaukee Bucks,HANDICAP,HOME,14.5000,WIN,0,0.8618,0.0000,0.1693,13.9408,233.9980,21.0828,True
+P-627,2026-10-21,NBA,Basketball/NBA,Washington Wizards,Milwaukee Bucks,Washington Wizards,Milwaukee Bucks,TOTAL,OVER,268.5000,LOSS,1,0.0540,0.0000,0.1693,13.9408,233.9980,21.0828,True
+P-627,2026-10-21,NBA,Basketball/NBA,Washington Wizards,Milwaukee Bucks,Washington Wizards,Milwaukee Bucks,TOTAL,UNDER,268.5000,WIN,0,0.9460,0.0000,0.1693,13.9408,233.9980,21.0828,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,HANDICAP,HOME,-10.5000,LOSS,0,0.3608,0.0000,5.3505,16.3701,155.8842,17.4265,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,HANDICAP,AWAY,10.5000,WIN,0,0.6392,0.0000,5.3505,16.3701,155.8842,17.4265,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,TOTAL,OVER,167.5000,WIN,0,0.2435,0.0000,5.3505,16.3701,155.8842,17.4265,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,TOTAL,UNDER,167.5000,LOSS,0,0.7565,0.0000,5.3505,16.3701,155.8842,17.4265,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,WINNER,AWAY,,LOSS,0,0.3714,0.0227,5.3505,16.3701,155.8842,17.4265,True
+P-640,2026-11-10,WNBL,Basketball/WNBL,Perth Lynx (W),Bendigo Spirit (W),Perth Lynx,Bendigo Spirit,WINNER,HOME,,WIN,0,0.6286,0.0227,5.3505,16.3701,155.8842,17.4265,True
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,HANDICAP,AWAY,-3.0000,WIN,0,0.3656,0.0192,3.5019,18.9178,160.8326,20.1311,False
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,HANDICAP,HOME,3.0000,LOSS,0,0.6344,0.0192,3.5019,18.9178,160.8326,20.1311,False
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,TOTAL,OVER,175.5000,LOSS,0,0.2254,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,TOTAL,UNDER,175.5000,WIN,0,0.7746,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,WINNER,AWAY,,WIN,0,0.4285,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-641,2026-11-10,KBL,Basketball/__generic__,Ulsan Hyundai Mobis Phoebus,Goyang Sono Skygunners,,,WINNER,HOME,,LOSS,0,0.5715,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-643,2026-11-10,NCAA Division I Men,Basketball/NCAA Division I Men,Kansas State Wildcats,Creighton Bluejays,Kansas State Wildcats,Creighton Bluejays,HANDICAP,AWAY,-3.5000,LOSS,0,0.3684,0.0000,1.3503,14.1613,153.8570,17.9034,True
+P-643,2026-11-10,NCAA Division I Men,Basketball/NCAA Division I Men,Kansas State Wildcats,Creighton Bluejays,Kansas State Wildcats,Creighton Bluejays,HANDICAP,HOME,3.5000,WIN,0,0.6316,0.0000,1.3503,14.1613,153.8570,17.9034,True
+P-643,2026-11-10,NCAA Division I Men,Basketball/NCAA Division I Men,Kansas State Wildcats,Creighton Bluejays,Kansas State Wildcats,Creighton Bluejays,TOTAL,OVER,159.5000,WIN,0,0.3708,0.0000,1.3503,14.1613,153.8570,17.9034,True
+P-643,2026-11-10,NCAA Division I Men,Basketball/NCAA Division I Men,Kansas State Wildcats,Creighton Bluejays,Kansas State Wildcats,Creighton Bluejays,TOTAL,UNDER,159.5000,LOSS,0,0.6292,0.0000,1.3503,14.1613,153.8570,17.9034,True
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,HANDICAP,HOME,-1.5000,LOSS,0,0.5362,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,HANDICAP,AWAY,1.5000,WIN,0,0.4638,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,TOTAL,OVER,167.5000,WIN,0,0.3623,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,TOTAL,UNDER,167.5000,LOSS,0,0.6377,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,WINNER,AWAY,,WIN,0,0.4285,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-645,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Akita Northern Happinets,Ibaraki Robots,,,WINNER,HOME,,LOSS,1,0.5715,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,HANDICAP,HOME,-2.5000,LOSS,0,0.5132,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,HANDICAP,AWAY,2.5000,WIN,0,0.4868,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,TOTAL,OVER,170.5000,WIN,0,0.3063,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,TOTAL,UNDER,170.5000,LOSS,0,0.6937,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,WINNER,AWAY,,WIN,1,0.4285,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-646,2026-11-11,Japan B.LEAGUE Premier,Basketball/__generic__,Hiroshima Dragonflies,Sendai 89ers,,,WINNER,HOME,,LOSS,0,0.5715,0.0227,3.5019,18.9178,160.8326,20.1311,False
+P-648,2026-11-12,WNBL,Basketball/WNBL,Tasmania Jewels (W),Southside Melbourne Flyers (W),,Southside Melbourne Flyers,HANDICAP,HOME,-8.5000,WIN,0,0.3496,0.0000,1.4708,20.4626,156.1508,20.0405,False
+P-648,2026-11-12,WNBL,Basketball/WNBL,Tasmania Jewels (W),Southside Melbourne Flyers (W),,Southside Melbourne Flyers,HANDICAP,AWAY,8.5000,LOSS,0,0.6504,0.0000,1.4708,20.4626,156.1508,20.0405,False
+P-648,2026-11-12,WNBL,Basketball/WNBL,Tasmania Jewels (W),Southside Melbourne Flyers (W),,Southside Melbourne Flyers,TOTAL,OVER,165.5000,WIN,0,0.3103,0.0000,1.4708,20.4626,156.1508,20.0405,False
+P-648,2026-11-12,WNBL,Basketball/WNBL,Tasmania Jewels (W),Southside Melbourne Flyers (W),,Southside Melbourne Flyers,TOTAL,UNDER,165.5000,LOSS,0,0.6897,0.0000,1.4708,20.4626,156.1508,20.0405,False
+P-652,2026-11-13,WNBL,Basketball/WNBL,Geelong Venom (W),Perth Lynx (W),Geelong Venom,Perth Lynx,HANDICAP,AWAY,-6.5000,WIN,0,0.3622,0.0000,-0.6128,16.3701,162.1304,17.4265,True
+P-652,2026-11-13,WNBL,Basketball/WNBL,Geelong Venom (W),Perth Lynx (W),Geelong Venom,Perth Lynx,HANDICAP,HOME,6.5000,LOSS,0,0.6378,0.0000,-0.6128,16.3701,162.1304,17.4265,True
+P-652,2026-11-13,WNBL,Basketball/WNBL,Geelong Venom (W),Perth Lynx (W),Geelong Venom,Perth Lynx,TOTAL,OVER,163.5000,WIN,0,0.4600,0.0000,-0.6128,16.3701,162.1304,17.4265,True
+P-652,2026-11-13,WNBL,Basketball/WNBL,Geelong Venom (W),Perth Lynx (W),Geelong Venom,Perth Lynx,TOTAL,UNDER,163.5000,LOSS,0,0.5400,0.0000,-0.6128,16.3701,162.1304,17.4265,True
+P-653,2026-11-13,KBL,Basketball/__generic__,Wonju DB Promy,Suwon KT Sonicboom,,,HANDICAP,HOME,-5.5000,WIN,0,0.4464,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-653,2026-11-13,KBL,Basketball/__generic__,Wonju DB Promy,Suwon KT Sonicboom,,,HANDICAP,AWAY,5.5000,LOSS,0,0.5536,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-653,2026-11-13,KBL,Basketball/__generic__,Wonju DB Promy,Suwon KT Sonicboom,,,TOTAL,OVER,179.5000,LOSS,0,0.1722,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-653,2026-11-13,KBL,Basketball/__generic__,Wonju DB Promy,Suwon KT Sonicboom,,,TOTAL,UNDER,179.5000,WIN,0,0.8278,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-654,2026-11-13,Japan B.LEAGUE Premier,Basketball/__generic__,Kawasaki Brave Thunders,Saga Ballooners,,,HANDICAP,HOME,-9.5000,WIN,0,0.3600,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-654,2026-11-13,Japan B.LEAGUE Premier,Basketball/__generic__,Kawasaki Brave Thunders,Saga Ballooners,,,HANDICAP,AWAY,9.5000,LOSS,0,0.6400,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-654,2026-11-13,Japan B.LEAGUE Premier,Basketball/__generic__,Kawasaki Brave Thunders,Saga Ballooners,,,TOTAL,OVER,169.5000,LOSS,0,0.3243,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-654,2026-11-13,Japan B.LEAGUE Premier,Basketball/__generic__,Kawasaki Brave Thunders,Saga Ballooners,,,TOTAL,UNDER,169.5000,WIN,0,0.6757,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-658,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,Rutgers Scarlet Knights,Bryant Bulldogs,Rutgers Scarlet Knights,Bryant Bulldogs,HANDICAP,HOME,-21.5000,LOSS,0,0.4776,0.0000,20.9200,14.1613,144.6093,17.9034,True
+P-658,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,Rutgers Scarlet Knights,Bryant Bulldogs,Rutgers Scarlet Knights,Bryant Bulldogs,HANDICAP,AWAY,21.5000,WIN,0,0.5224,0.0000,20.9200,14.1613,144.6093,17.9034,True
+P-658,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,Rutgers Scarlet Knights,Bryant Bulldogs,Rutgers Scarlet Knights,Bryant Bulldogs,TOTAL,OVER,148.5000,LOSS,0,0.4093,0.0000,20.9200,14.1613,144.6093,17.9034,True
+P-658,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,Rutgers Scarlet Knights,Bryant Bulldogs,Rutgers Scarlet Knights,Bryant Bulldogs,TOTAL,UNDER,148.5000,WIN,0,0.5907,0.0000,20.9200,14.1613,144.6093,17.9034,True
+P-659,2026-11-13,NBA Cup,Basketball/NBA,Indiana Pacers,New York Knicks,Indiana Pacers,New York Knicks,HANDICAP,AWAY,-7.5000,LOSS,0,0.4880,0.0000,-7.0063,13.4170,218.5205,19.0547,True
+P-659,2026-11-13,NBA Cup,Basketball/NBA,Indiana Pacers,New York Knicks,Indiana Pacers,New York Knicks,HANDICAP,HOME,7.5000,WIN,0,0.5120,0.0000,-7.0063,13.4170,218.5205,19.0547,True
+P-659,2026-11-13,NBA Cup,Basketball/NBA,Indiana Pacers,New York Knicks,Indiana Pacers,New York Knicks,TOTAL,OVER,219.5000,LOSS,0,0.4868,0.0000,-7.0063,13.4170,218.5205,19.0547,True
+P-659,2026-11-13,NBA Cup,Basketball/NBA,Indiana Pacers,New York Knicks,Indiana Pacers,New York Knicks,TOTAL,UNDER,219.5000,WIN,0,0.5132,0.0000,-7.0063,13.4170,218.5205,19.0547,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,HANDICAP,HOME,-16.5000,WIN,0,0.2606,0.0000,8.9826,12.4085,150.8001,17.2952,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,HANDICAP,AWAY,16.5000,LOSS,0,0.7394,0.0000,8.9826,12.4085,150.8001,17.2952,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,TOTAL,OVER,140.5000,WIN,0,0.7303,0.0000,8.9826,12.4085,150.8001,17.2952,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,TOTAL,UNDER,140.5000,LOSS,0,0.2697,0.0000,8.9826,12.4085,150.8001,17.2952,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,WINNER,AWAY,,LOSS,1,0.2244,0.0259,8.9826,12.4085,150.8001,17.2952,True
+P-660,2026-11-13,NCAA Division I Men,Basketball/NCAA Division I Men,San Diego Toreros,Chicago State Cougars,San Diego Toreros,Chicago State Cougars,WINNER,HOME,,WIN,0,0.7756,0.0259,8.9826,12.4085,150.8001,17.2952,True
+P-666,2026-11-14,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Mažeikių M Basket,Alytaus Patriotai,Mažeikių M Basket,TOTAL,OVER,166.5000,LOSS,0,0.4693,0.0000,-6.1379,14.7315,165.5962,17.0750,True
+P-666,2026-11-14,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Mažeikių M Basket,Alytaus Patriotai,Mažeikių M Basket,TOTAL,UNDER,166.5000,WIN,0,0.5307,0.0000,-6.1379,14.7315,165.5962,17.0750,True
+P-666,2026-11-14,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Mažeikių M Basket,Alytaus Patriotai,Mažeikių M Basket,WINNER,AWAY,,LOSS,1,0.6856,0.0258,-6.1379,14.7315,165.5962,17.0750,True
+P-666,2026-11-14,Lithuania NKL,Basketball/Lithuania NKL,Alytaus Patriotai,Mažeikių M Basket,Alytaus Patriotai,Mažeikių M Basket,WINNER,HOME,,WIN,0,0.3144,0.0258,-6.1379,14.7315,165.5962,17.0750,True
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,HANDICAP,HOME,-7.5000,LOSS,0,0.5957,0.0000,12.0767,18.3900,156.0728,20.0766,False
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,HANDICAP,AWAY,7.5000,WIN,0,0.4043,0.0000,12.0767,18.3900,156.0728,20.0766,False
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,TOTAL,OVER,160.5000,LOSS,0,0.4032,0.0000,12.0767,18.3900,156.0728,20.0766,False
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,TOTAL,UNDER,160.5000,WIN,0,0.5968,0.0000,12.0767,18.3900,156.0728,20.0766,False
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,WINNER,AWAY,,WIN,1,0.2505,0.0178,12.0767,18.3900,156.0728,20.0766,False
+P-669,2026-11-14,Greek Basket League,Basketball/Greek Basket League,AEK Athens,Doxa Lefkadas ELABET,AEK Athens,,WINNER,HOME,,LOSS,0,0.7495,0.0178,12.0767,18.3900,156.0728,20.0766,False
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,HANDICAP,AWAY,-8.5000,LOSS,0,0.1891,0.0000,2.9963,13.4170,232.8402,19.0547,True
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,HANDICAP,HOME,8.5000,WIN,0,0.8109,0.0000,2.9963,13.4170,232.8402,19.0547,True
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,TOTAL,OVER,227.5000,WIN,0,0.6169,0.0000,2.9963,13.4170,232.8402,19.0547,True
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,TOTAL,UNDER,227.5000,LOSS,0,0.3831,0.0000,2.9963,13.4170,232.8402,19.0547,True
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,WINNER,AWAY,,LOSS,0,0.4102,0.0288,2.9963,13.4170,232.8402,19.0547,True
+P-674,2026-11-14,NBA,Basketball/NBA,Cleveland Cavaliers,Dallas Mavericks,Cleveland Cavaliers,Dallas Mavericks,WINNER,HOME,,WIN,1,0.5898,0.0288,2.9963,13.4170,232.8402,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,HANDICAP,HOME,-4.5000,WIN,0,0.5387,0.0000,5.8476,13.4170,229.6748,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,HANDICAP,AWAY,4.5000,LOSS,0,0.4613,0.0000,5.8476,13.4170,229.6748,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,TOTAL,OVER,224.5000,WIN,0,0.6149,0.0000,5.8476,13.4170,229.6748,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,TOTAL,UNDER,224.5000,LOSS,0,0.3851,0.0000,5.8476,13.4170,229.6748,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,WINNER,AWAY,,LOSS,1,0.3232,0.0287,5.8476,13.4170,229.6748,19.0547,True
+P-676,2026-11-14,NBA,Basketball/NBA,Memphis Grizzlies,Brooklyn Nets,Memphis Grizzlies,Brooklyn Nets,WINNER,HOME,,WIN,0,0.6768,0.0287,5.8476,13.4170,229.6748,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,HANDICAP,HOME,-15.5000,LOSS,0,0.6414,0.0000,20.2935,13.4170,237.3653,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,HANDICAP,AWAY,15.5000,WIN,0,0.3586,0.0000,20.2935,13.4170,237.3653,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,TOTAL,OVER,237.5000,LOSS,0,0.5045,0.0000,20.2935,13.4170,237.3653,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,TOTAL,UNDER,237.5000,WIN,0,0.4955,0.0000,20.2935,13.4170,237.3653,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,WINNER,AWAY,,WIN,1,0.0599,0.0079,20.2935,13.4170,237.3653,19.0547,True
+P-677,2026-11-14,NBA,Basketball/NBA,Minnesota Timberwolves,Chicago Bulls,Minnesota Timberwolves,Chicago Bulls,WINNER,HOME,,LOSS,0,0.9401,0.0079,20.2935,13.4170,237.3653,19.0547,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,HANDICAP,AWAY,-1.5000,WIN,0,0.5495,0.0000,-2.8351,14.1019,187.9503,17.8350,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,HANDICAP,HOME,1.5000,LOSS,0,0.4505,0.0000,-2.8351,14.1019,187.9503,17.8350,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,TOTAL,OVER,185.5000,WIN,0,0.5464,0.0000,-2.8351,14.1019,187.9503,17.8350,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,TOTAL,UNDER,185.5000,LOSS,0,0.4536,0.0000,-2.8351,14.1019,187.9503,17.8350,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,WINNER,AWAY,,WIN,0,0.5922,0.0287,-2.8351,14.1019,187.9503,17.8350,True
+P-679,2026-11-15,NBL,Basketball/NBL,Brisbane Bullets,Tasmania JackJumpers,Brisbane Bullets,Tasmania JackJumpers,WINNER,HOME,,LOSS,1,0.4078,0.0287,-2.8351,14.1019,187.9503,17.8350,True
+P-680,2026-11-15,Japan B.LEAGUE ONE,Basketball/__generic__,Niigata Albirex BB,Gifu Swoops,,,HANDICAP,HOME,-6.5000,LOSS,0,0.4270,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-680,2026-11-15,Japan B.LEAGUE ONE,Basketball/__generic__,Niigata Albirex BB,Gifu Swoops,,,HANDICAP,AWAY,6.5000,WIN,0,0.5730,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-680,2026-11-15,Japan B.LEAGUE ONE,Basketball/__generic__,Niigata Albirex BB,Gifu Swoops,,,TOTAL,OVER,158.5000,LOSS,0,0.5380,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-680,2026-11-15,Japan B.LEAGUE ONE,Basketball/__generic__,Niigata Albirex BB,Gifu Swoops,,,TOTAL,UNDER,158.5000,WIN,0,0.4620,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-681,2026-11-15,KBL,Basketball/__generic__,Changwon LG Sakers,Suwon KT Sonicboom,,,HANDICAP,HOME,-3.5000,LOSS,0,0.4909,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-681,2026-11-15,KBL,Basketball/__generic__,Changwon LG Sakers,Suwon KT Sonicboom,,,HANDICAP,AWAY,3.5000,WIN,0,0.5091,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-681,2026-11-15,KBL,Basketball/__generic__,Changwon LG Sakers,Suwon KT Sonicboom,,,TOTAL,OVER,170.5000,LOSS,0,0.3063,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-681,2026-11-15,KBL,Basketball/__generic__,Changwon LG Sakers,Suwon KT Sonicboom,,,TOTAL,UNDER,170.5000,WIN,0,0.6937,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-682,2026-11-15,KBL,Basketball/__generic__,Busan KCC Egis,Daegu KOGAS Pegasus,,,HANDICAP,HOME,-2.5000,WIN,0,0.5132,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-682,2026-11-15,KBL,Basketball/__generic__,Busan KCC Egis,Daegu KOGAS Pegasus,,,HANDICAP,AWAY,2.5000,LOSS,0,0.4868,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-682,2026-11-15,KBL,Basketball/__generic__,Busan KCC Egis,Daegu KOGAS Pegasus,,,TOTAL,OVER,167.5000,LOSS,0,0.3623,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-682,2026-11-15,KBL,Basketball/__generic__,Busan KCC Egis,Daegu KOGAS Pegasus,,,TOTAL,UNDER,167.5000,WIN,0,0.6377,0.0000,3.5019,18.9178,160.8326,20.1311,False
+P-685,2026-11-15,ABA League,Basketball/ABA League,Dubai,Spartak Subotica,Dubai,Spartak Subotica,TOTAL,OVER,170.5000,LOSS,0,0.4604,0.0000,12.5944,13.3243,169.1763,17.1156,True
+P-685,2026-11-15,ABA League,Basketball/ABA League,Dubai,Spartak Subotica,Dubai,Spartak Subotica,TOTAL,UNDER,170.5000,WIN,0,0.5396,0.0000,12.5944,13.3243,169.1763,17.1156,True
+P-685,2026-11-15,ABA League,Basketball/ABA League,Dubai,Spartak Subotica,Dubai,Spartak Subotica,WINNER,AWAY,,LOSS,1,0.1637,0.0187,12.5944,13.3243,169.1763,17.1156,True
+P-685,2026-11-15,ABA League,Basketball/ABA League,Dubai,Spartak Subotica,Dubai,Spartak Subotica,WINNER,HOME,,WIN,0,0.8363,0.0187,12.5944,13.3243,169.1763,17.1156,True
+20261118DA6D9F6251746B979F5895FA-G0002,2026-11-17,NCAAB,Basketball/NCAA Division I Men,Tennessee,Michigan State,Tennessee Volunteers,Michigan State Spartans,HANDICAP,AWAY,-2.5000,LOSS,0,0.5388,0.0000,-3.5023,12.4085,141.9865,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0002,2026-11-17,NCAAB,Basketball/NCAA Division I Men,Tennessee,Michigan State,Tennessee Volunteers,Michigan State Spartans,HANDICAP,HOME,2.5000,WIN,0,0.4612,0.0000,-3.5023,12.4085,141.9865,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0002,2026-11-17,NCAAB,Basketball/NCAA Division I Men,Tennessee,Michigan State,Tennessee Volunteers,Michigan State Spartans,TOTAL,OVER,149.5000,LOSS,0,0.3255,0.0000,-3.5023,12.4085,141.9865,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0002,2026-11-17,NCAAB,Basketball/NCAA Division I Men,Tennessee,Michigan State,Tennessee Volunteers,Michigan State Spartans,TOTAL,UNDER,149.5000,WIN,0,0.6745,0.0000,-3.5023,12.4085,141.9865,17.2952,True
+P-686,2026-11-17,NBA,Basketball/NBA,Minnesota Timberwolves,Portland Trail Blazers,Minnesota Timberwolves,Portland Trail Blazers,HANDICAP,HOME,-4.5000,LOSS,0,0.4641,0.0000,3.3230,13.4170,226.7394,19.0547,True
+P-686,2026-11-17,NBA,Basketball/NBA,Minnesota Timberwolves,Portland Trail Blazers,Minnesota Timberwolves,Portland Trail Blazers,HANDICAP,AWAY,4.5000,WIN,0,0.5359,0.0000,3.3230,13.4170,226.7394,19.0547,True
+P-686,2026-11-17,NBA,Basketball/NBA,Minnesota Timberwolves,Portland Trail Blazers,Minnesota Timberwolves,Portland Trail Blazers,TOTAL,OVER,225.5000,LOSS,0,0.5360,0.0000,3.3230,13.4170,226.7394,19.0547,True
+P-686,2026-11-17,NBA,Basketball/NBA,Minnesota Timberwolves,Portland Trail Blazers,Minnesota Timberwolves,Portland Trail Blazers,TOTAL,UNDER,225.5000,WIN,0,0.4640,0.0000,3.3230,13.4170,226.7394,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0003,2026-11-18,Japan B league Premier,Basketball/__generic__,Chiba Jets,Akita Northern Happinets,,,HANDICAP,HOME,-8.5000,LOSS,0,0.3842,0.0000,3.5019,18.9178,160.8326,20.1311,False
+20261118DA6D9F6251746B979F5895FA-G0003,2026-11-18,Japan B league Premier,Basketball/__generic__,Chiba Jets,Akita Northern Happinets,,,HANDICAP,AWAY,8.5000,WIN,0,0.6158,0.0000,3.5019,18.9178,160.8326,20.1311,False
+20261118DA6D9F6251746B979F5895FA-G0003,2026-11-18,Japan B league Premier,Basketball/__generic__,Chiba Jets,Akita Northern Happinets,,,TOTAL,OVER,180.5000,LOSS,0,0.1600,0.0000,3.5019,18.9178,160.8326,20.1311,False
+20261118DA6D9F6251746B979F5895FA-G0003,2026-11-18,Japan B league Premier,Basketball/__generic__,Chiba Jets,Akita Northern Happinets,,,TOTAL,UNDER,180.5000,WIN,0,0.8400,0.0000,3.5019,18.9178,160.8326,20.1311,False
+20261118DA6D9F6251746B979F5895FA-G0006,2026-11-18,NBA,Basketball/NBA,Indiana Pacers,Houston Rockets,Indiana Pacers,Houston Rockets,HANDICAP,AWAY,-8.5000,WIN,0,0.4539,0.0000,-6.9403,13.4170,226.1157,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0006,2026-11-18,NBA,Basketball/NBA,Indiana Pacers,Houston Rockets,Indiana Pacers,Houston Rockets,HANDICAP,HOME,8.5000,LOSS,0,0.5461,0.0000,-6.9403,13.4170,226.1157,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0006,2026-11-18,NBA,Basketball/NBA,Indiana Pacers,Houston Rockets,Indiana Pacers,Houston Rockets,TOTAL,OVER,224.5000,LOSS,0,0.5443,0.0000,-6.9403,13.4170,226.1157,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0006,2026-11-18,NBA,Basketball/NBA,Indiana Pacers,Houston Rockets,Indiana Pacers,Houston Rockets,TOTAL,UNDER,224.5000,WIN,0,0.4557,0.0000,-6.9403,13.4170,226.1157,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0008,2026-11-18,NBA,Basketball/NBA,Oklahoma City Thunder,Atlanta Hawks,Oklahoma City Thunder,Atlanta Hawks,HANDICAP,HOME,-6.5000,LOSS,0,0.5367,0.0000,7.7898,13.4170,230.5488,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0008,2026-11-18,NBA,Basketball/NBA,Oklahoma City Thunder,Atlanta Hawks,Oklahoma City Thunder,Atlanta Hawks,HANDICAP,AWAY,6.5000,WIN,0,0.4633,0.0000,7.7898,13.4170,230.5488,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0008,2026-11-18,NBA,Basketball/NBA,Oklahoma City Thunder,Atlanta Hawks,Oklahoma City Thunder,Atlanta Hawks,TOTAL,OVER,228.5000,WIN,0,0.5534,0.0000,7.7898,13.4170,230.5488,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0008,2026-11-18,NBA,Basketball/NBA,Oklahoma City Thunder,Atlanta Hawks,Oklahoma City Thunder,Atlanta Hawks,TOTAL,UNDER,228.5000,LOSS,0,0.4466,0.0000,7.7898,13.4170,230.5488,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0009,2026-11-18,NBA,Basketball/NBA,New Orleans Pelicans,Detroit Pistons,New Orleans Pelicans,Detroit Pistons,HANDICAP,HOME,-3.5000,LOSS,0,0.1792,0.0000,-8.2699,13.4170,232.2338,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0009,2026-11-18,NBA,Basketball/NBA,New Orleans Pelicans,Detroit Pistons,New Orleans Pelicans,Detroit Pistons,HANDICAP,AWAY,3.5000,WIN,0,0.8208,0.0000,-8.2699,13.4170,232.2338,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0009,2026-11-18,NBA,Basketball/NBA,New Orleans Pelicans,Detroit Pistons,New Orleans Pelicans,Detroit Pistons,TOTAL,OVER,224.5000,WIN,0,0.6649,0.0000,-8.2699,13.4170,232.2338,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0009,2026-11-18,NBA,Basketball/NBA,New Orleans Pelicans,Detroit Pistons,New Orleans Pelicans,Detroit Pistons,TOTAL,UNDER,224.5000,LOSS,0,0.3351,0.0000,-8.2699,13.4170,232.2338,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0010,2026-11-18,NCAAB,Basketball/NCAA Division I Men,USC Upstate,Samford,USC Trojans,Samford Bulldogs,HANDICAP,AWAY,-8.5000,WIN,0,0.0066,0.0000,22.5395,12.4085,154.0846,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0010,2026-11-18,NCAAB,Basketball/NCAA Division I Men,USC Upstate,Samford,USC Trojans,Samford Bulldogs,HANDICAP,HOME,8.5000,LOSS,0,0.9934,0.0000,22.5395,12.4085,154.0846,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0010,2026-11-18,NCAAB,Basketball/NCAA Division I Men,USC Upstate,Samford,USC Trojans,Samford Bulldogs,TOTAL,OVER,150.5000,LOSS,0,0.5806,0.0000,22.5395,12.4085,154.0846,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0010,2026-11-18,NCAAB,Basketball/NCAA Division I Men,USC Upstate,Samford,USC Trojans,Samford Bulldogs,TOTAL,UNDER,150.5000,WIN,0,0.4194,0.0000,22.5395,12.4085,154.0846,17.2952,True
+20261118DA6D9F6251746B979F5895FA-G0011,2026-11-18,NBA,Basketball/NBA,Los Angeles Lakers,Utah Jazz,Los Angeles Lakers,Utah Jazz,HANDICAP,HOME,-11.5000,LOSS,0,0.5384,0.0000,12.8389,13.4170,234.7040,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0011,2026-11-18,NBA,Basketball/NBA,Los Angeles Lakers,Utah Jazz,Los Angeles Lakers,Utah Jazz,HANDICAP,AWAY,11.5000,WIN,0,0.4616,0.0000,12.8389,13.4170,234.7040,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0011,2026-11-18,NBA,Basketball/NBA,Los Angeles Lakers,Utah Jazz,Los Angeles Lakers,Utah Jazz,TOTAL,OVER,229.5000,LOSS,0,0.6152,0.0000,12.8389,13.4170,234.7040,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0011,2026-11-18,NBA,Basketball/NBA,Los Angeles Lakers,Utah Jazz,Los Angeles Lakers,Utah Jazz,TOTAL,UNDER,229.5000,WIN,0,0.3848,0.0000,12.8389,13.4170,234.7040,19.0547,True
+20261118DA6D9F6251746B979F5895FA-G0012,2026-11-19,Australia NBL,Basketball/NBL,Illawarra Hawks,Adelaide 36ers,Illawarra Hawks,Adelaide 36ers,HANDICAP,AWAY,-4.5000,LOSS,0,0.4793,0.0000,-3.5038,14.1019,198.7703,17.8350,True
+20261118DA6D9F6251746B979F5895FA-G0012,2026-11-19,Australia NBL,Basketball/NBL,Illawarra Hawks,Adelaide 36ers,Illawarra Hawks,Adelaide 36ers,HANDICAP,HOME,4.5000,WIN,0,0.5207,0.0000,-3.5038,14.1019,198.7703,17.8350,True
+20261118DA6D9F6251746B979F5895FA-G0012,2026-11-19,Australia NBL,Basketball/NBL,Illawarra Hawks,Adelaide 36ers,Illawarra Hawks,Adelaide 36ers,TOTAL,OVER,196.5000,WIN,0,0.5430,0.0000,-3.5038,14.1019,198.7703,17.8350,True
+20261118DA6D9F6251746B979F5895FA-G0012,2026-11-19,Australia NBL,Basketball/NBL,Illawarra Hawks,Adelaide 36ers,Illawarra Hawks,Adelaide 36ers,TOTAL,UNDER,196.5000,LOSS,0,0.4570,0.0000,-3.5038,14.1019,198.7703,17.8350,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,2026-11-20,Israel Super League,Basketball/Israel Super League,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,Beer Sheva/Dimona,Ness Ziona,HANDICAP,AWAY,-7.5000,LOSS,0,0.2638,0.0000,1.4359,14.1980,171.6415,16.8923,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,2026-11-20,Israel Super League,Basketball/Israel Super League,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,Beer Sheva/Dimona,Ness Ziona,HANDICAP,HOME,7.5000,WIN,0,0.7362,0.0000,1.4359,14.1980,171.6415,16.8923,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,2026-11-20,Israel Super League,Basketball/Israel Super League,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,Beer Sheva/Dimona,Ness Ziona,TOTAL,OVER,169.5000,WIN,0,0.5428,0.0000,1.4359,14.1980,171.6415,16.8923,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0001,2026-11-20,Israel Super League,Basketball/Israel Super League,Hapoel Altshuler Shaham Beer Sheva/Dimona,Ironi Hai Motors Ness Ziona,Beer Sheva/Dimona,Ness Ziona,TOTAL,UNDER,169.5000,LOSS,0,0.4572,0.0000,1.4359,14.1980,171.6415,16.8923,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0003,2026-11-20,NBA Cup group stage,Basketball/NBA,Cleveland Cavaliers,Indiana Pacers,Cleveland Cavaliers,Indiana Pacers,HANDICAP,HOME,-5.5000,WIN,0,0.5728,0.0000,7.9946,13.4170,233.7361,19.0547,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0003,2026-11-20,NBA Cup group stage,Basketball/NBA,Cleveland Cavaliers,Indiana Pacers,Cleveland Cavaliers,Indiana Pacers,HANDICAP,AWAY,5.5000,LOSS,0,0.4272,0.0000,7.9946,13.4170,233.7361,19.0547,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0003,2026-11-20,NBA Cup group stage,Basketball/NBA,Cleveland Cavaliers,Indiana Pacers,Cleveland Cavaliers,Indiana Pacers,TOTAL,OVER,234.5000,WIN,0,0.4922,0.0000,7.9946,13.4170,233.7361,19.0547,True
+20261120-495CEEB69E9540938CF6A7DAA7B546B4-G0003,2026-11-20,NBA Cup group stage,Basketball/NBA,Cleveland Cavaliers,Indiana Pacers,Cleveland Cavaliers,Indiana Pacers,TOTAL,UNDER,234.5000,LOSS,0,0.5078,0.0000,7.9946,13.4170,233.7361,19.0547,True
+P-701,2026-11-22,NBL,Basketball/NBL,Brisbane Bullets,Sydney Kings,Brisbane Bullets,Sydney Kings,HANDICAP,AWAY,-4.5000,LOSS,0,0.7168,0.0000,-11.6857,14.1019,193.0820,17.8350,True
+P-701,2026-11-22,NBL,Basketball/NBL,Brisbane Bullets,Sydney Kings,Brisbane Bullets,Sydney Kings,HANDICAP,HOME,4.5000,WIN,0,0.2832,0.0000,-11.6857,14.1019,193.0820,17.8350,True
+P-701,2026-11-22,NBL,Basketball/NBL,Brisbane Bullets,Sydney Kings,Brisbane Bullets,Sydney Kings,TOTAL,OVER,189.5000,WIN,0,0.5722,0.0000,-11.6857,14.1019,193.0820,17.8350,True
+P-701,2026-11-22,NBL,Basketball/NBL,Brisbane Bullets,Sydney Kings,Brisbane Bullets,Sydney Kings,TOTAL,UNDER,189.5000,LOSS,0,0.4278,0.0000,-11.6857,14.1019,193.0820,17.8350,True
+MINI202611257E4F4FBD-G0002,2026-11-24,NCAAB,Basketball/NCAA Division I Men,Washington State,Sam Houston State,Washington State Cougars,Sam Houston Bearkats,HANDICAP,HOME,-6.5000,WIN,0,0.3420,0.0000,1.9997,11.8888,161.8618,16.5483,True
+MINI202611257E4F4FBD-G0002,2026-11-24,NCAAB,Basketball/NCAA Division I Men,Washington State,Sam Houston State,Washington State Cougars,Sam Houston Bearkats,HANDICAP,AWAY,6.5000,LOSS,0,0.6580,0.0000,1.9997,11.8888,161.8618,16.5483,True
+MINI202611257E4F4FBD-G0002,2026-11-24,NCAAB,Basketball/NCAA Division I Men,Washington State,Sam Houston State,Washington State Cougars,Sam Houston Bearkats,TOTAL,OVER,155.5000,LOSS,0,0.6519,0.0000,1.9997,11.8888,161.8618,16.5483,True
+MINI202611257E4F4FBD-G0002,2026-11-24,NCAAB,Basketball/NCAA Division I Men,Washington State,Sam Houston State,Washington State Cougars,Sam Houston Bearkats,TOTAL,UNDER,155.5000,WIN,0,0.3481,0.0000,1.9997,11.8888,161.8618,16.5483,True
+MINI202611257E4F4FBD-G0006,2026-11-25,NBA,Basketball/NBA,POR Trail Blazers,SA Spurs,Portland Trail Blazers,San Antonio Spurs,HANDICAP,AWAY,-3.5000,LOSS,0,0.4093,0.0000,-0.3904,13.4170,222.5698,19.0547,True
+MINI202611257E4F4FBD-G0006,2026-11-25,NBA,Basketball/NBA,POR Trail Blazers,SA Spurs,Portland Trail Blazers,San Antonio Spurs,HANDICAP,HOME,3.5000,WIN,0,0.5907,0.0000,-0.3904,13.4170,222.5698,19.0547,True
+MINI202611257E4F4FBD-G0006,2026-11-25,NBA,Basketball/NBA,POR Trail Blazers,SA Spurs,Portland Trail Blazers,San Antonio Spurs,TOTAL,OVER,225.5000,WIN,0,0.4423,0.0000,-0.3904,13.4170,222.5698,19.0547,True
+MINI202611257E4F4FBD-G0006,2026-11-25,NBA,Basketball/NBA,POR Trail Blazers,SA Spurs,Portland Trail Blazers,San Antonio Spurs,TOTAL,UNDER,225.5000,LOSS,0,0.5577,0.0000,-0.3904,13.4170,222.5698,19.0547,True
+MINI202611257E4F4FBD-G0007,2026-11-27,NBA,Basketball/NBA,NY Knicks,MIA Heat,New York Knicks,Miami Heat,HANDICAP,HOME,-3.5000,LOSS,0,0.6174,0.0000,7.4436,13.4170,226.3345,19.0547,True
+MINI202611257E4F4FBD-G0007,2026-11-27,NBA,Basketball/NBA,NY Knicks,MIA Heat,New York Knicks,Miami Heat,HANDICAP,AWAY,3.5000,WIN,0,0.3826,0.0000,7.4436,13.4170,226.3345,19.0547,True
+MINI202611257E4F4FBD-G0007,2026-11-27,NBA,Basketball/NBA,NY Knicks,MIA Heat,New York Knicks,Miami Heat,TOTAL,OVER,223.5000,LOSS,0,0.5691,0.0000,7.4436,13.4170,226.3345,19.0547,True
+MINI202611257E4F4FBD-G0007,2026-11-27,NBA,Basketball/NBA,NY Knicks,MIA Heat,New York Knicks,Miami Heat,TOTAL,UNDER,223.5000,WIN,0,0.4309,0.0000,7.4436,13.4170,226.3345,19.0547,True
+MINI202611257E4F4FBD-G0009,2026-11-27,NCAAB,Basketball/NCAA Division I Men,Illinois,Western Kentucky,Illinois State Redbirds,Western Kentucky Hilltoppers,HANDICAP,AWAY,-26.5000,LOSS,0,0.0020,0.0000,9.0443,11.8888,148.8879,16.5483,True
+MINI202611257E4F4FBD-G0009,2026-11-27,NCAAB,Basketball/NCAA Division I Men,Illinois,Western Kentucky,Illinois State Redbirds,Western Kentucky Hilltoppers,HANDICAP,HOME,26.5000,WIN,0,0.9980,0.0000,9.0443,11.8888,148.8879,16.5483,True
+MINI202611257E4F4FBD-G0009,2026-11-27,NCAAB,Basketball/NCAA Division I Men,Illinois,Western Kentucky,Illinois State Redbirds,Western Kentucky Hilltoppers,TOTAL,OVER,175.5000,WIN,0,0.0593,0.0000,9.0443,11.8888,148.8879,16.5483,True
+MINI202611257E4F4FBD-G0009,2026-11-27,NCAAB,Basketball/NCAA Division I Men,Illinois,Western Kentucky,Illinois State Redbirds,Western Kentucky Hilltoppers,TOTAL,UNDER,175.5000,LOSS,0,0.9407,0.0000,9.0443,11.8888,148.8879,16.5483,True
+P-711,2026-11-27,NBA Cup,Basketball/NBA,New York Knicks,Miami Heat,New York Knicks,Miami Heat,HANDICAP,HOME,-3.5000,LOSS,0,0.6174,0.0000,7.4436,13.4170,226.3345,19.0547,True
+P-711,2026-11-27,NBA Cup,Basketball/NBA,New York Knicks,Miami Heat,New York Knicks,Miami Heat,HANDICAP,AWAY,3.5000,WIN,0,0.3826,0.0000,7.4436,13.4170,226.3345,19.0547,True
+MINI20261129FROS7B21-G0002,2026-11-28,NBA,Basketball/NBA,CHA Hornets,BKN Nets,Charlotte Hornets,Brooklyn Nets,HANDICAP,HOME,-6.5000,LOSS,0,0.5230,0.0000,7.3607,13.4170,211.5480,19.0547,True
+MINI20261129FROS7B21-G0002,2026-11-28,NBA,Basketball/NBA,CHA Hornets,BKN Nets,Charlotte Hornets,Brooklyn Nets,HANDICAP,AWAY,6.5000,WIN,0,0.4770,0.0000,7.3607,13.4170,211.5480,19.0547,True
+MINI20261129FROS7B21-G0002,2026-11-28,NBA,Basketball/NBA,CHA Hornets,BKN Nets,Charlotte Hornets,Brooklyn Nets,TOTAL,OVER,212.5000,WIN,0,0.4874,0.0000,7.3607,13.4170,211.5480,19.0547,True
+MINI20261129FROS7B21-G0002,2026-11-28,NBA,Basketball/NBA,CHA Hornets,BKN Nets,Charlotte Hornets,Brooklyn Nets,TOTAL,UNDER,212.5000,LOSS,0,0.5126,0.0000,7.3607,13.4170,211.5480,19.0547,True
+MINI20261129T0949A-G0003,2026-11-28,NBA,Basketball/NBA,MIL Bucks,OKC Thunder,Milwaukee Bucks,Oklahoma City Thunder,HANDICAP,AWAY,-12.5000,LOSS,0,0.4607,0.0000,-11.1366,13.4170,220.3352,19.0547,True
+MINI20261129T0949A-G0003,2026-11-28,NBA,Basketball/NBA,MIL Bucks,OKC Thunder,Milwaukee Bucks,Oklahoma City Thunder,HANDICAP,HOME,12.5000,WIN,0,0.5393,0.0000,-11.1366,13.4170,220.3352,19.0547,True
+MINI20261129T0949A-G0003,2026-11-28,NBA,Basketball/NBA,MIL Bucks,OKC Thunder,Milwaukee Bucks,Oklahoma City Thunder,TOTAL,OVER,222.5000,WIN,0,0.4595,0.0000,-11.1366,13.4170,220.3352,19.0547,True
+MINI20261129T0949A-G0003,2026-11-28,NBA,Basketball/NBA,MIL Bucks,OKC Thunder,Milwaukee Bucks,Oklahoma City Thunder,TOTAL,UNDER,222.5000,LOSS,0,0.5405,0.0000,-11.1366,13.4170,220.3352,19.0547,True
+MINI20261129T0949A-G0004,2026-11-28,NBA,Basketball/NBA,HOU Rockets,PHI 76ers,Houston Rockets,Philadelphia 76ers,HANDICAP,HOME,-13.5000,WIN,0,0.3372,0.0000,8.1893,13.4170,220.8285,19.0547,True
+MINI20261129T0949A-G0004,2026-11-28,NBA,Basketball/NBA,HOU Rockets,PHI 76ers,Houston Rockets,Philadelphia 76ers,HANDICAP,AWAY,13.5000,LOSS,0,0.6628,0.0000,8.1893,13.4170,220.8285,19.0547,True
+MINI20261129T0949A-G0004,2026-11-28,NBA,Basketball/NBA,HOU Rockets,PHI 76ers,Houston Rockets,Philadelphia 76ers,TOTAL,OVER,220.5000,WIN,0,0.5156,0.0000,8.1893,13.4170,220.8285,19.0547,True
+MINI20261129T0949A-G0004,2026-11-28,NBA,Basketball/NBA,HOU Rockets,PHI 76ers,Houston Rockets,Philadelphia 76ers,TOTAL,UNDER,220.5000,LOSS,0,0.4844,0.0000,8.1893,13.4170,220.8285,19.0547,True
+202612019C4D7FA214524DB2-G0005,2026-12-01,NBA,Basketball/NBA,Miami Heat,Atlanta Hawks,Miami Heat,Atlanta Hawks,HANDICAP,HOME,-3.5000,WIN,0,0.3983,0.0000,0.2875,13.4170,235.4270,19.0547,True
+202612019C4D7FA214524DB2-G0005,2026-12-01,NBA,Basketball/NBA,Miami Heat,Atlanta Hawks,Miami Heat,Atlanta Hawks,HANDICAP,AWAY,3.5000,LOSS,0,0.6017,0.0000,0.2875,13.4170,235.4270,19.0547,True
+202612019C4D7FA214524DB2-G0005,2026-12-01,NBA,Basketball/NBA,Miami Heat,Atlanta Hawks,Miami Heat,Atlanta Hawks,TOTAL,OVER,236.5000,LOSS,0,0.4849,0.0000,0.2875,13.4170,235.4270,19.0547,True
+202612019C4D7FA214524DB2-G0005,2026-12-01,NBA,Basketball/NBA,Miami Heat,Atlanta Hawks,Miami Heat,Atlanta Hawks,TOTAL,UNDER,236.5000,WIN,0,0.5151,0.0000,0.2875,13.4170,235.4270,19.0547,True
+MINI20261205T1330A-G0001,2026-12-04,NBA,Basketball/NBA,DAL Mavericks,SA Spurs,Dallas Mavericks,San Antonio Spurs,HANDICAP,AWAY,-8.5000,LOSS,0,0.4406,0.0000,-6.3981,14.0496,221.1563,18.5292,True
+MINI20261205T1330A-G0001,2026-12-04,NBA,Basketball/NBA,DAL Mavericks,SA Spurs,Dallas Mavericks,San Antonio Spurs,HANDICAP,HOME,8.5000,WIN,0,0.5594,0.0000,-6.3981,14.0496,221.1563,18.5292,True
+MINI20261205T1330A-G0001,2026-12-04,NBA,Basketball/NBA,DAL Mavericks,SA Spurs,Dallas Mavericks,San Antonio Spurs,TOTAL,OVER,224.5000,WIN,0,0.4296,0.0000,-6.3981,14.0496,221.1563,18.5292,True
+MINI20261205T1330A-G0001,2026-12-04,NBA,Basketball/NBA,DAL Mavericks,SA Spurs,Dallas Mavericks,San Antonio Spurs,TOTAL,UNDER,224.5000,LOSS,0,0.5704,0.0000,-6.3981,14.0496,221.1563,18.5292,True
+ESPN:401910108,2026-12-14,NBA,Basketball/NBA,Chicago Bulls,Miami Heat,Chicago Bulls,Miami Heat,HANDICAP,AWAY,-8.5000,LOSS,0,0.4516,0.0000,-6.7801,14.0496,239.2224,18.5292,True
+ESPN:401910108,2026-12-14,NBA,Basketball/NBA,Chicago Bulls,Miami Heat,Chicago Bulls,Miami Heat,HANDICAP,HOME,8.5000,WIN,0,0.5484,0.0000,-6.7801,14.0496,239.2224,18.5292,True
+ESPN:401910108,2026-12-14,NBA,Basketball/NBA,Chicago Bulls,Miami Heat,Chicago Bulls,Miami Heat,TOTAL,OVER,233.5000,WIN,0,0.6281,0.0000,-6.7801,14.0496,239.2224,18.5292,True
+ESPN:401910108,2026-12-14,NBA,Basketball/NBA,Chicago Bulls,Miami Heat,Chicago Bulls,Miami Heat,TOTAL,UNDER,233.5000,LOSS,0,0.3719,0.0000,-6.7801,14.0496,239.2224,18.5292,True
+ESPN:401910110,2026-12-14,NBA,Basketball/NBA,Memphis Grizzlies,Golden State Warriors,Memphis Grizzlies,Golden State Warriors,HANDICAP,AWAY,-1.5000,LOSS,0,0.2969,0.0000,5.8867,14.0496,224.1386,18.5292,True
+ESPN:401910110,2026-12-14,NBA,Basketball/NBA,Memphis Grizzlies,Golden State Warriors,Memphis Grizzlies,Golden State Warriors,HANDICAP,HOME,1.5000,WIN,0,0.7031,0.0000,5.8867,14.0496,224.1386,18.5292,True
+ESPN:401910110,2026-12-14,NBA,Basketball/NBA,Memphis Grizzlies,Golden State Warriors,Memphis Grizzlies,Golden State Warriors,TOTAL,OVER,224.5000,WIN,0,0.4998,0.0000,5.8867,14.0496,224.1386,18.5292,True
+ESPN:401910110,2026-12-14,NBA,Basketball/NBA,Memphis Grizzlies,Golden State Warriors,Memphis Grizzlies,Golden State Warriors,TOTAL,UNDER,224.5000,LOSS,0,0.5002,0.0000,5.8867,14.0496,224.1386,18.5292,True
+ESPN:401920764,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Belmont,College of Charleston,Belmont Bruins,Johnson C. Smith Golden Bulls,HANDICAP,AWAY,-1.5000,LOSS,0,0.0016,0.0000,42.1748,14.1613,146.1584,17.9034,True
+ESPN:401920764,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Belmont,College of Charleston,Belmont Bruins,Johnson C. Smith Golden Bulls,HANDICAP,HOME,1.5000,WIN,0,0.9984,0.0000,42.1748,14.1613,146.1584,17.9034,True
+ESPN:401920764,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Belmont,College of Charleston,Belmont Bruins,Johnson C. Smith Golden Bulls,TOTAL,OVER,152.5000,WIN,0,0.3557,0.0000,42.1748,14.1613,146.1584,17.9034,True
+ESPN:401920764,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Belmont,College of Charleston,Belmont Bruins,Johnson C. Smith Golden Bulls,TOTAL,UNDER,152.5000,LOSS,0,0.6443,0.0000,42.1748,14.1613,146.1584,17.9034,True
+ESPN:401921730,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Stanford,Northern Colorado,Stanford Cardinal,Northern Colorado Bears,HANDICAP,HOME,-21.5000,LOSS,0,0.3343,0.0000,17.0298,11.2606,142.7140,16.6128,True
+ESPN:401921730,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Stanford,Northern Colorado,Stanford Cardinal,Northern Colorado Bears,HANDICAP,AWAY,21.5000,WIN,0,0.6657,0.0000,17.0298,11.2606,142.7140,16.6128,True
+ESPN:401921730,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Stanford,Northern Colorado,Stanford Cardinal,Northern Colorado Bears,TOTAL,OVER,144.5000,WIN,0,0.4519,0.0000,17.0298,11.2606,142.7140,16.6128,True
+ESPN:401921730,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Stanford,Northern Colorado,Stanford Cardinal,Northern Colorado Bears,TOTAL,UNDER,144.5000,LOSS,0,0.5481,0.0000,17.0298,11.2606,142.7140,16.6128,True
+ESPN:401921737,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Oregon State,Arizona State,Oregon State Beavers,Arizona State Sun Devils,HANDICAP,AWAY,-1.5000,LOSS,0,0.3397,0.0000,3.4179,11.8888,155.2568,16.5483,True
+ESPN:401921737,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Oregon State,Arizona State,Oregon State Beavers,Arizona State Sun Devils,HANDICAP,HOME,1.5000,WIN,0,0.6603,0.0000,3.4179,11.8888,155.2568,16.5483,True
+ESPN:401921737,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Oregon State,Arizona State,Oregon State Beavers,Arizona State Sun Devils,TOTAL,OVER,156.5000,WIN,0,0.4656,0.0000,3.4179,11.8888,155.2568,16.5483,True
+ESPN:401921737,2026-12-14,NCAAB,Basketball/NCAA Division I Men,Oregon State,Arizona State,Oregon State Beavers,Arizona State Sun Devils,TOTAL,UNDER,156.5000,LOSS,0,0.5344,0.0000,3.4179,11.8888,155.2568,16.5483,True
+ESPN:401910115,2026-12-15,NBA,Basketball/NBA,Cleveland Cavaliers,San Antonio Spurs,Cleveland Cavaliers,San Antonio Spurs,HANDICAP,AWAY,-3.5000,WIN,0,0.6784,0.0000,-9.6658,14.0496,226.6176,18.5292,True
+ESPN:401910115,2026-12-15,NBA,Basketball/NBA,Cleveland Cavaliers,San Antonio Spurs,Cleveland Cavaliers,San Antonio Spurs,HANDICAP,HOME,3.5000,LOSS,0,0.3216,0.0000,-9.6658,14.0496,226.6176,18.5292,True
+ESPN:401910115,2026-12-15,NBA,Basketball/NBA,Cleveland Cavaliers,San Antonio Spurs,Cleveland Cavaliers,San Antonio Spurs,TOTAL,OVER,223.5000,WIN,0,0.5758,0.0000,-9.6658,14.0496,226.6176,18.5292,True
+ESPN:401910115,2026-12-15,NBA,Basketball/NBA,Cleveland Cavaliers,San Antonio Spurs,Cleveland Cavaliers,San Antonio Spurs,TOTAL,UNDER,223.5000,LOSS,0,0.4242,0.0000,-9.6658,14.0496,226.6176,18.5292,True
+ESPN:401912713,2026-12-15,NCAAB,Basketball/NCAA Division I Men,NC State,North Carolina,NC State Wolfpack,North Carolina Tar Heels,HANDICAP,HOME,-1.5000,LOSS,0,0.5716,0.0000,3.8000,11.8888,150.4629,16.5483,True
+ESPN:401912713,2026-12-15,NCAAB,Basketball/NCAA Division I Men,NC State,North Carolina,NC State Wolfpack,North Carolina Tar Heels,HANDICAP,AWAY,1.5000,WIN,0,0.4284,0.0000,3.8000,11.8888,150.4629,16.5483,True
+ESPN:401912713,2026-12-15,NCAAB,Basketball/NCAA Division I Men,NC State,North Carolina,NC State Wolfpack,North Carolina Tar Heels,TOTAL,OVER,150.5000,WIN,0,0.4952,0.0000,3.8000,11.8888,150.4629,16.5483,True
+ESPN:401912713,2026-12-15,NCAAB,Basketball/NCAA Division I Men,NC State,North Carolina,NC State Wolfpack,North Carolina Tar Heels,TOTAL,UNDER,150.5000,LOSS,0,0.5048,0.0000,3.8000,11.8888,150.4629,16.5483,True
+ESPN:401917943,2026-12-15,NCAAB,Basketball/NCAA Division I Men,Central Arkansas,East Texas A&M,Central Arkansas Bears,East Texas A&M Lions,HANDICAP,HOME,-12.5000,LOSS,0,0.6702,0.0000,17.7434,11.8888,149.7399,16.5483,True
+ESPN:401917943,2026-12-15,NCAAB,Basketball/NCAA Division I Men,Central Arkansas,East Texas A&M,Central Arkansas Bears,East Texas A&M Lions,HANDICAP,AWAY,12.5000,WIN,0,0.3298,0.0000,17.7434,11.8888,149.7399,16.5483,True
+ESPN:401917943,2026-12-15,NCAAB,Basketball/NCAA Division I Men,Central Arkansas,East Texas A&M,Central Arkansas Bears,East Texas A&M Lions,TOTAL,OVER,143.5000,WIN,0,0.6487,0.0000,17.7434,11.8888,149.7399,16.5483,True
+ESPN:401917943,2026-12-15,NCAAB,Basketball/NCAA Division I Men,Central Arkansas,East Texas A&M,Central Arkansas Bears,East Texas A&M Lions,TOTAL,UNDER,143.5000,LOSS,0,0.3513,0.0000,17.7434,11.8888,149.7399,16.5483,True
+SPORTYBELL:3879999,2026-12-15,China NBL,Basketball/China NBL,Hefei Kuangfeng,Jiangsu Yannan Suke,,,HANDICAP,HOME,-7.5000,LOSS,0,0.3925,0.0000,2.5783,20.0481,191.6288,22.8124,False
+SPORTYBELL:3879999,2026-12-15,China NBL,Basketball/China NBL,Hefei Kuangfeng,Jiangsu Yannan Suke,,,HANDICAP,AWAY,7.5000,WIN,0,0.6075,0.0000,2.5783,20.0481,191.6288,22.8124,False
+SPORTYBELL:3879999,2026-12-15,China NBL,Basketball/China NBL,Hefei Kuangfeng,Jiangsu Yannan Suke,,,TOTAL,OVER,182.5000,WIN,0,0.6497,0.0000,2.5783,20.0481,191.6288,22.8124,False
+SPORTYBELL:3879999,2026-12-15,China NBL,Basketball/China NBL,Hefei Kuangfeng,Jiangsu Yannan Suke,,,TOTAL,UNDER,182.5000,LOSS,0,0.3503,0.0000,2.5783,20.0481,191.6288,22.8124,False
+B.LEAGUE:506659,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Sendai 89ERS,Levanga Hokkaido,,,HANDICAP,HOME,-8.5000,WIN,0,0.3825,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506659,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Sendai 89ERS,Levanga Hokkaido,,,HANDICAP,AWAY,8.5000,LOSS,0,0.6175,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506659,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Sendai 89ERS,Levanga Hokkaido,,,TOTAL,OVER,179.5000,WIN,0,0.1722,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506659,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Sendai 89ERS,Levanga Hokkaido,,,TOTAL,UNDER,179.5000,LOSS,0,0.8278,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506660,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Chiba Jets,Nagoya Diamond Dolphins,,,HANDICAP,AWAY,-10.5000,WIN,0,0.2293,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506660,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Chiba Jets,Nagoya Diamond Dolphins,,,HANDICAP,HOME,10.5000,LOSS,0,0.7707,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506660,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Chiba Jets,Nagoya Diamond Dolphins,,,TOTAL,OVER,178.5000,WIN,0,0.1854,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506660,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Chiba Jets,Nagoya Diamond Dolphins,,,TOTAL,UNDER,178.5000,LOSS,0,0.8146,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506661,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Tokyo Sunrockers,Saga Ballooners,,,HANDICAP,HOME,-12.5000,LOSS,0,0.2955,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506661,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Tokyo Sunrockers,Saga Ballooners,,,HANDICAP,AWAY,12.5000,WIN,0,0.7045,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506661,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Tokyo Sunrockers,Saga Ballooners,,,TOTAL,OVER,169.5000,WIN,0,0.3243,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506661,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Tokyo Sunrockers,Saga Ballooners,,,TOTAL,UNDER,169.5000,LOSS,0,0.6757,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506662,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Yokohama B-Corsairs,Hiroshima Dragonflies,,,HANDICAP,AWAY,-16.5000,WIN,0,0.1444,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506662,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Yokohama B-Corsairs,Hiroshima Dragonflies,,,HANDICAP,HOME,16.5000,LOSS,0,0.8556,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506662,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Yokohama B-Corsairs,Hiroshima Dragonflies,,,TOTAL,OVER,165.5000,LOSS,0,0.3990,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506662,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Yokohama B-Corsairs,Hiroshima Dragonflies,,,TOTAL,UNDER,165.5000,WIN,0,0.6010,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506663,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,San-en NeoPhoenix,Akita Northern Happinets,,,HANDICAP,HOME,-9.5000,WIN,0,0.3585,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506663,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,San-en NeoPhoenix,Akita Northern Happinets,,,HANDICAP,AWAY,9.5000,LOSS,0,0.6415,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506663,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,San-en NeoPhoenix,Akita Northern Happinets,,,TOTAL,OVER,175.5000,WIN,0,0.2254,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506663,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,San-en NeoPhoenix,Akita Northern Happinets,,,TOTAL,UNDER,175.5000,LOSS,0,0.7746,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506665,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Shiga Lakes,Ibaraki Robots,,,HANDICAP,AWAY,-3.0000,LOSS,0,0.3666,0.0193,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506665,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Shiga Lakes,Ibaraki Robots,,,HANDICAP,HOME,3.0000,WIN,0,0.6334,0.0193,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506665,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Shiga Lakes,Ibaraki Robots,,,TOTAL,OVER,173.5000,WIN,0,0.2560,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506665,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Shiga Lakes,Ibaraki Robots,,,TOTAL,UNDER,173.5000,LOSS,0,0.7440,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506667,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Osaka Evessa,Toyama Grouses,,,HANDICAP,AWAY,-5.5000,LOSS,0,0.3166,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506667,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Osaka Evessa,Toyama Grouses,,,HANDICAP,HOME,5.5000,WIN,0,0.6834,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506667,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Osaka Evessa,Toyama Grouses,,,TOTAL,OVER,162.5000,WIN,0,0.4583,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506667,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Osaka Evessa,Toyama Grouses,,,TOTAL,UNDER,162.5000,LOSS,0,0.5417,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506668,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Kobe Storks,Shimane Susanoo Magic,,,HANDICAP,AWAY,-9.5000,WIN,0,0.2458,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506668,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Kobe Storks,Shimane Susanoo Magic,,,HANDICAP,HOME,9.5000,LOSS,0,0.7542,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506668,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Kobe Storks,Shimane Susanoo Magic,,,TOTAL,OVER,168.5000,LOSS,0,0.3426,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506668,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Kobe Storks,Shimane Susanoo Magic,,,TOTAL,UNDER,168.5000,WIN,0,0.6574,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506669,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Nagasaki Velca,Altiri Chiba,,,HANDICAP,HOME,-12.5000,LOSS,0,0.2955,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506669,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Nagasaki Velca,Altiri Chiba,,,HANDICAP,AWAY,12.5000,WIN,0,0.7045,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506669,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Nagasaki Velca,Altiri Chiba,,,TOTAL,OVER,158.5000,WIN,0,0.5380,0.0000,3.4517,18.9178,160.8326,20.1311,False
+B.LEAGUE:506669,2026-12-16,Japan B.LEAGUE PREMIER,Basketball/__generic__,Nagasaki Velca,Altiri Chiba,,,TOTAL,UNDER,158.5000,LOSS,0,0.4620,0.0000,3.4517,18.9178,160.8326,20.1311,False
+KBL:2026-12-16:BUSAN-KCC:ANYANG,2026-12-16,Korean Basketball League,Basketball/__generic__,Busan KCC Egis,Anyang Jung Kwan Jang Red Boosters,,,HANDICAP,AWAY,-2.5000,LOSS,0,0.3788,0.0000,3.4517,18.9178,160.8326,20.1311,False
+KBL:2026-12-16:BUSAN-KCC:ANYANG,2026-12-16,Korean Basketball League,Basketball/__generic__,Busan KCC Egis,Anyang Jung Kwan Jang Red Boosters,,,HANDICAP,HOME,2.5000,WIN,0,0.6212,0.0000,3.4517,18.9178,160.8326,20.1311,False
+KBL:2026-12-16:BUSAN-KCC:ANYANG,2026-12-16,Korean Basketball League,Basketball/__generic__,Busan KCC Egis,Anyang Jung Kwan Jang Red Boosters,,,TOTAL,OVER,167.5000,WIN,0,0.3623,0.0000,3.4517,18.9178,160.8326,20.1311,False
+KBL:2026-12-16:BUSAN-KCC:ANYANG,2026-12-16,Korean Basketball League,Basketball/__generic__,Busan KCC Egis,Anyang Jung Kwan Jang Red Boosters,,,TOTAL,UNDER,167.5000,LOSS,0,0.6377,0.0000,3.4517,18.9178,160.8326,20.1311,False

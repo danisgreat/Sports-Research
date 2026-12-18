@@ -1,0 +1,6 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Baseball/CPBL,2012,zhwiki_taiwan_series,5,2012-10-13,2012-10-18,FINAL_INCL_EXTRA:5
+Baseball/CPBL,2013,zhwiki_taiwan_series,4,2013-10-26,2013-10-30,FINAL_INCL_EXTRA:4
+Baseball/CPBL,2014,zhwiki_taiwan_series,5,2014-10-18,2014-10-23,FINAL_INCL_EXTRA:5
+Tennis/UTR PTT Clemson Men,2025,scores24,39,2025-10-06,2025-10-10,MATCH_DATE_UTC:37;MATCH_DATE_UTC_RET:2
+Tennis/UTR PTT Clemson Men,2026,scores24,71,2026-04-21,2026-08-30,MATCH_DATE_UTC:69;MATCH_DATE_UTC_RET:2

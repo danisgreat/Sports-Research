@@ -1,0 +1,42 @@
+scope,years,reason
+Basketball/ABA League,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Algeria Super Division,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Asian Games Men,2011 2012 2013 2015 2016 2017 2019 2020 2021 2022 2024 2025,"COMPETITION_NOT_HELD (editions in the window: 2014, 2018, 2023 (postponed from 2022), 2026)"
+Basketball/Asian Games Men,2014 2018 2023 2026,NO_GITHUB_HOSTED_SOURCE_FOUND for this edition
+Basketball/Basketball Champions League Qualification,2011 2012 2013 2014 2015,COMPETITION_NOT_HELD (Basketball Champions League began in 2016)
+Basketball/Basketball Champions League Qualification,2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/China NBL,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Czech women's 1. liga,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/El Salvador LMB,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/EuroCup,2011 2012 2013 2014 2015 2016,"UNDATED_ONLY: octonion/basketball has every 2011-12..2015-16 result but no game date (kept in private undated.csv, 1,289 games); ajmt-stack/eurocup-analytics box scores also carry no date"
+Basketball/EuroCup,2017 2018 2019 2020 2021,NO_DATED_GITHUB_SOURCE: ajmt-stack/eurocup-analytics has 2007-2025 box scores without game dates; no dated results file found
+Basketball/EuroLeague Women,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025,NO_GITHUB_HOSTED_SOURCE_FOUND; the only source found covers part of 2026-27
+Basketball/EuroLeague Women Qualifiers,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025,NO_GITHUB_HOSTED_SOURCE_FOUND; the only source found covers part of 2026-27
+Basketball/FIBA Asia Cup Pre-Qualifiers,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/FIBA Women's World Cup,2011 2012 2013 2015 2016 2017 2019 2020 2021 2023 2024 2025,"COMPETITION_NOT_HELD (editions in the window: 2014, 2018, 2022, 2026)"
+Basketball/FIBA Women's World Cup,2014 2018 2022,NO_GITHUB_HOSTED_SOURCE_FOUND for this edition
+Basketball/FIBA World Cup African Qualifiers,2011 2012 2013 2014 2015 2016,COMPETITION_NOT_HELD in this form (home-and-away qualifier windows began November 2017)
+Basketball/FIBA World Cup African Qualifiers,2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND (not played in every year)
+Basketball/FIBA World Cup Asian Qualifiers,2011 2012 2013 2014 2015 2016,COMPETITION_NOT_HELD in this form (home-and-away qualifier windows began November 2017)
+Basketball/FIBA World Cup Asian Qualifiers,2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND (not played in every year)
+Basketball/FIBA World Cup European Qualifiers,2011 2012 2013 2014 2015 2016,COMPETITION_NOT_HELD in this form (home-and-away qualifier windows began in 2017)
+Basketball/FIBA World Cup European Qualifiers,2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND (not played in every year)
+Basketball/Finland Korisliiga,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Finland Men's I Divisioona A,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Germany Bundesliga,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Greek Basket League,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Israel Super League,2011 2012 2013 2014 2015,SOURCE_STARTS_2016-17 (first game October 2016)
+Basketball/Japan B.LEAGUE ONE,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025,COMPETITION_NOT_HELD under this name before the 2026-27 season; predecessor B2 data for 2016-17..2021-22 exists (rintaromasuda/bleaguer) but is a different competition and was not mapped
+Basketball/Japan B.LEAGUE Premier,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025,COMPETITION_NOT_HELD under this name before the 2026-27 season; predecessor B1 data for 2016-17..2021-22 exists (rintaromasuda/bleaguer) but is a different competition and was not mapped
+Basketball/LBA Serie A,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Liga ACB,2011 2012 2013 2014 2015 2016 2017 2018 2019,"NO_GITHUB_HOSTED_SOURCE_FOUND: jgonzalezferrer/acb-database-scraping and Marceix/acb-data hold scraper code only (data is on Kaggle / acb.com, not reachable)"
+Basketball/Lithuania LKL,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025,SOURCE_COVERS_2026-27_ONLY (tomlebedev-cloud/krepsinis keeps the current season only); no other GitHub-hosted results found
+Basketball/Lithuania NKL,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/Mexico LNBP,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/NBA Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,COMPETITION_NOT_HELD (first edition was November 2023)
+Basketball/NBA Preseason,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024,"NO_SCORES_ON_GITHUB: sportsdataverse ESPN schedules hold regular season/playoffs only; the hoopR schedule crosswalk lists dated preseason pairings but no scores, so nothing was written"
+Basketball/PBA Governors' Cup,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/WNBA,2011,"NO_GAMES_IN_WINDOW (2011 season ended in October, before the window opens on 2011-12-16)"
+Basketball/WNBL,2011 2012 2013 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND
+Basketball/WNBL,2014 2015 2016 2017 2018 2019,UNDATED_ONLY: jacquietran/wnblr has team box scores for the season but no game date (kept in private undated.csv)
+Basketball/Women's international friendly,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,NO_GITHUB_HOSTED_SOURCE_FOUND

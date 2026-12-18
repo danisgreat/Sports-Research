@@ -1,0 +1,13 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix,file
+Baseball/CPBL,2015,flashscore,247,2015-03-21,2015-10-25,FINAL_INCL_EXTRA:247,matches.csv
+Baseball/CPBL,2016,flashscore,246,2016-03-19,2016-10-29,FINAL_INCL_EXTRA:246,matches.csv
+Baseball/CPBL,2017,flashscore,248,2017-03-25,2017-11-02,FINAL_INCL_EXTRA:248,matches.csv
+Baseball/CPBL,2018,flashscore,249,2018-03-24,2018-11-03,FINAL_INCL_EXTRA:249,matches.csv
+Baseball/CPBL,2019,flashscore,245,2019-03-23,2019-10-17,FINAL_INCL_EXTRA:245,matches.csv
+Rugby Union/In Extenso SuperSevens,2020,flashscore,28,2020-02-01,2020-02-01,AET:1;FT:27,unverified.csv
+Rugby Union/In Extenso SuperSevens,2021,flashscore,76,2021-08-14,2021-11-13,AET:1;FT:75,unverified.csv
+Rugby Union/In Extenso SuperSevens,2022,flashscore,78,2022-08-13,2022-11-19,FT:78,unverified.csv
+Rugby Union/In Extenso SuperSevens,2023,flashscore,78,2023-09-15,2023-10-22,FT:78,unverified.csv
+Rugby Union/In Extenso SuperSevens,2024,flashscore,66,2024-08-17,2024-08-31,FT:66,unverified.csv
+Rugby Union/In Extenso SuperSevens,2025,flashscore,78,2025-02-01,2025-08-30,FT:78,unverified.csv
+Rugby Union/In Extenso SuperSevens,2026,flashscore,59,2026-02-07,2026-08-29,FT:59,unverified.csv

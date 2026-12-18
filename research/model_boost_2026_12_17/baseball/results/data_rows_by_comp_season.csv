@@ -1,0 +1,256 @@
+comp,season,source,games,first,last,with_starters
+Arizona Fall League,2008,statsapi_17,115,2008-10-07,2008-11-22,114
+Arizona Fall League,2009,statsapi_17,97,2009-10-13,2009-11-21,97
+Arizona Fall League,2010,statsapi_17,96,2010-10-12,2010-11-20,80
+Arizona Fall League,2011,statsapi_17,111,2011-10-04,2011-11-19,109
+Arizona Fall League,2012,statsapi_17,97,2012-10-09,2012-11-17,96
+Arizona Fall League,2013,statsapi_17,94,2013-10-08,2013-11-16,89
+Arizona Fall League,2014,statsapi_17,96,2014-10-07,2014-11-15,95
+Arizona Fall League,2015,statsapi_17,89,2015-10-13,2015-11-21,89
+Arizona Fall League,2016,statsapi_17,96,2016-10-11,2016-11-19,96
+Arizona Fall League,2017,statsapi_17,91,2017-10-10,2017-11-18,74
+Arizona Fall League,2018,statsapi_17,91,2018-10-09,2018-11-17,60
+Arizona Fall League,2019,statsapi_17,92,2019-09-18,2019-10-26,76
+Arizona Fall League,2021,statsapi_17,91,2021-10-13,2021-11-20,61
+Arizona Fall League,2022,statsapi_17,91,2022-10-03,2022-11-12,72
+Arizona Fall League,2023,statsapi_17,92,2023-10-02,2023-11-11,84
+Arizona Fall League,2024,statsapi_17,92,2024-10-07,2024-11-16,90
+Arizona Fall League,2025,statsapi_17,88,2025-10-06,2025-11-14,88
+Arizona Fall League,2026,statsapi_17,90,2026-10-03,2026-11-14,88
+Australian Baseball League,2010,statsapi_17,126,2010-11-06,2011-02-13,77
+Australian Baseball League,2011,statsapi_17,151,2011-11-04,2012-02-12,115
+Australian Baseball League,2012,statsapi_17,141,2012-11-01,2013-02-09,131
+Australian Baseball League,2013,statsapi_17,143,2013-10-31,2014-02-08,87
+Australian Baseball League,2014,statsapi_17,144,2014-10-30,2015-02-08,103
+Australian Baseball League,2015,statsapi_17,172,2015-10-23,2016-02-06,164
+Australian Baseball League,2016,statsapi_17,124,2016-11-17,2017-02-11,67
+Australian Baseball League,2017,statsapi_17,126,2017-11-16,2018-02-11,107
+Australian Baseball League,2018,statsapi_17,169,2018-11-15,2019-02-02,81
+Australian Baseball League,2019,statsapi_17,162,2019-11-21,2020-02-08,0
+Australian Baseball League,2020,statsapi_17,73,2020-12-17,2021-02-12,0
+Australian Baseball League,2022,statsapi_17,162,2022-11-10,2023-02-05,0
+Australian Baseball League,2023,statsapi_17,128,2023-11-17,2024-02-04,0
+Australian Baseball League,2024,statsapi_17,126,2024-11-15,2025-02-01,0
+Australian Baseball League,2025,statsapi_17,80,2025-11-13,2026-01-25,0
+Australian Baseball League,2026,statsapi_17,30,2026-11-19,2026-12-13,0
+CPBL,2012,gapfill:zhwiki_taiwan_series,5,2012-10-13,2012-10-18,0
+CPBL,2013,gapfill:zhwiki_taiwan_series,4,2013-10-26,2013-10-30,0
+CPBL,2014,gapfill:zhwiki_taiwan_series,5,2014-10-18,2014-10-23,0
+CPBL,2015,gapfill:flashscore,247,2015-03-21,2015-10-25,0
+CPBL,2016,gapfill:flashscore,246,2016-03-19,2016-10-29,0
+CPBL,2017,gapfill:flashscore,248,2017-03-25,2017-11-02,0
+CPBL,2018,gapfill:flashscore,249,2018-03-24,2018-11-03,0
+CPBL,2019,gapfill:flashscore,245,2019-03-23,2019-10-17,0
+CPBL,2020,gapfill:wikipedia_en,7,2020-10-31,2020-11-08,0
+CPBL,2026,gapfill:lokcyi_cpbl,368,2026-03-28,2026-10-21,0
+Caribbean Series,2007,statsapi_17,9,2008-02-02,2008-02-07,0
+Caribbean Series,2008,statsapi_17,9,2009-02-02,2009-02-07,7
+Caribbean Series,2009,statsapi_17,9,2010-02-02,2010-02-07,3
+Caribbean Series,2010,statsapi_17,9,2011-02-02,2011-02-07,0
+Caribbean Series,2011,statsapi_17,9,2012-02-02,2012-02-07,2
+Caribbean Series,2012,statsapi_17,10,2013-02-01,2013-02-07,6
+Caribbean Series,2013,statsapi_17,9,2014-02-01,2014-02-07,0
+Caribbean Series,2014,statsapi_17,10,2015-02-02,2015-02-07,0
+Caribbean Series,2015,statsapi_17,9,2016-02-01,2016-02-06,0
+Caribbean Series,2016,statsapi_17,9,2017-02-01,2017-02-06,0
+Caribbean Series,2017,statsapi_17,11,2018-02-02,2018-02-08,0
+Caribbean Series,2018,statsapi_17,11,2019-02-04,2019-02-10,0
+Caribbean Series,2019,statsapi_17,15,2020-02-01,2020-02-07,0
+Caribbean Series,2020,statsapi_17,15,2021-01-31,2021-02-06,0
+Caribbean Series,2021,statsapi_17,15,2022-01-28,2022-02-03,0
+Caribbean Series,2022,statsapi_17,26,2023-02-02,2023-02-10,0
+Caribbean Series,2023,statsapi_17,22,2024-02-01,2024-02-09,0
+Caribbean Series,2024,statsapi_17,10,2025-01-31,2025-02-06,0
+Caribbean Series,2025,statsapi_17,13,2026-02-01,2026-02-07,0
+Hawaii Winter Baseball,2008,statsapi_17,74,2008-09-27,2008-11-16,11
+KBO,2012,gapfill:dentearl_kbo,532,2012-04-07,2012-10-06,0
+KBO,2013,gapfill:dentearl_kbo,576,2013-03-30,2013-10-05,0
+KBO,2014,gapfill:dentearl_kbo,576,2014-03-29,2014-10-17,0
+KBO,2015,gapfill:dentearl_kbo,720,2015-03-28,2015-10-06,0
+KBO,2016,gapfill:dentearl_kbo,720,2016-04-01,2016-10-09,0
+KBO,2017,gapfill:dentearl_kbo,720,2017-03-31,2017-10-03,0
+KBO,2018,gapfill:dentearl_kbo,720,2018-03-24,2018-10-14,0
+KBO,2019,gapfill:dentearl_kbo,720,2019-03-23,2019-10-01,0
+KBO,2020,gapfill:dentearl_kbo,720,2020-05-05,2020-10-31,0
+KBO,2023,naver_pbp_hf,720,2023-04-01,2023-10-17,720
+KBO,2024,naver_pbp_hf,720,2024-03-23,2024-10-01,720
+KBO,2025,naver_pbp_hf,720,2025-03-22,2025-10-04,720
+KBO,2026,naver_pbp_hf,720,2026-03-28,2026-10-12,720
+Liga Mexicana del Pacifico,2007,statsapi_17,33,2008-01-02,2008-01-27,0
+Liga Mexicana del Pacifico,2008,statsapi_17,305,2008-10-10,2009-01-25,0
+Liga Mexicana del Pacifico,2009,statsapi_17,305,2009-10-09,2010-01-30,0
+Liga Mexicana del Pacifico,2010,statsapi_17,304,2010-10-12,2011-01-29,16
+Liga Mexicana del Pacifico,2011,statsapi_17,303,2011-10-11,2012-01-25,175
+Liga Mexicana del Pacifico,2012,statsapi_17,303,2012-10-13,2013-01-26,294
+Liga Mexicana del Pacifico,2013,statsapi_17,305,2013-10-11,2014-01-29,154
+Liga Mexicana del Pacifico,2014,statsapi_17,307,2014-10-10,2015-01-26,0
+Liga Mexicana del Pacifico,2015,statsapi_17,307,2015-10-09,2016-01-25,0
+Liga Mexicana del Pacifico,2016,statsapi_17,309,2016-10-11,2017-01-28,0
+Liga Mexicana del Pacifico,2017,statsapi_17,306,2017-10-10,2018-01-28,0
+Liga Mexicana del Pacifico,2018,statsapi_17,307,2018-10-12,2019-01-28,0
+Liga Mexicana del Pacifico,2019,statsapi_17,378,2019-10-11,2020-01-30,0
+Liga Mexicana del Pacifico,2020,statsapi_17,331,2020-10-15,2021-01-30,0
+Liga Mexicana del Pacifico,2021,statsapi_17,381,2021-10-05,2022-01-22,0
+Liga Mexicana del Pacifico,2022,statsapi_17,383,2022-10-11,2023-01-28,0
+Liga Mexicana del Pacifico,2023,statsapi_17,371,2023-10-13,2024-01-24,0
+Liga Mexicana del Pacifico,2024,statsapi_17,379,2024-10-11,2025-01-28,0
+Liga Mexicana del Pacifico,2025,statsapi_17,375,2025-10-15,2026-01-25,0
+Liga Mexicana del Pacifico,2026,statsapi_17,265,2026-10-13,2026-12-15,0
+Liga Venezuela Beisbol Profesional,2007,statsapi_17,46,2008-01-02,2008-01-29,0
+Liga Venezuela Beisbol Profesional,2008,statsapi_17,301,2008-10-14,2009-01-30,0
+Liga Venezuela Beisbol Profesional,2009,statsapi_17,300,2009-10-09,2010-01-29,1
+Liga Venezuela Beisbol Profesional,2010,statsapi_17,298,2010-10-12,2011-01-30,0
+Liga Venezuela Beisbol Profesional,2011,statsapi_17,299,2011-10-12,2012-01-29,0
+Liga Venezuela Beisbol Profesional,2012,statsapi_17,297,2012-10-11,2013-01-30,0
+Liga Venezuela Beisbol Profesional,2013,statsapi_17,297,2013-10-10,2014-01-28,0
+Liga Venezuela Beisbol Profesional,2014,statsapi_17,298,2014-10-09,2015-01-28,0
+Liga Venezuela Beisbol Profesional,2015,statsapi_17,294,2015-10-07,2016-01-28,0
+Liga Venezuela Beisbol Profesional,2016,statsapi_17,285,2016-10-06,2017-01-25,0
+Liga Venezuela Beisbol Profesional,2017,statsapi_17,284,2017-10-10,2018-01-27,0
+Liga Venezuela Beisbol Profesional,2018,statsapi_17,283,2018-10-12,2019-01-27,0
+Liga Venezuela Beisbol Profesional,2019,statsapi_17,203,2019-11-05,2020-01-27,0
+Liga Venezuela Beisbol Profesional,2020,statsapi_17,175,2020-11-27,2021-01-26,0
+Liga Venezuela Beisbol Profesional,2021,statsapi_17,244,2021-10-23,2022-01-25,0
+Liga Venezuela Beisbol Profesional,2022,statsapi_17,269,2022-10-22,2023-01-30,0
+Liga Venezuela Beisbol Profesional,2023,statsapi_17,271,2023-10-21,2024-01-28,0
+Liga Venezuela Beisbol Profesional,2024,statsapi_17,272,2024-10-11,2025-01-26,0
+Liga Venezuela Beisbol Profesional,2025,statsapi_17,272,2025-10-15,2026-02-02,0
+Liga Venezuela Beisbol Profesional,2026,statsapi_17,192,2026-10-12,2026-12-15,0
+Liga de Beisbol Dominicano,2007,statsapi_17,32,2008-01-02,2008-01-25,0
+Liga de Beisbol Dominicano,2008,statsapi_17,191,2008-10-15,2009-01-25,0
+Liga de Beisbol Dominicano,2009,statsapi_17,194,2009-10-16,2010-01-28,3
+Liga de Beisbol Dominicano,2010,statsapi_17,189,2010-10-22,2011-01-23,0
+Liga de Beisbol Dominicano,2011,statsapi_17,197,2011-10-14,2012-01-30,23
+Liga de Beisbol Dominicano,2012,statsapi_17,190,2012-10-14,2013-01-22,0
+Liga de Beisbol Dominicano,2013,statsapi_17,195,2013-10-18,2014-01-28,0
+Liga de Beisbol Dominicano,2014,statsapi_17,190,2014-10-16,2015-01-25,0
+Liga de Beisbol Dominicano,2015,statsapi_17,193,2015-10-15,2016-01-26,0
+Liga de Beisbol Dominicano,2016,statsapi_17,194,2016-10-20,2017-01-28,0
+Liga de Beisbol Dominicano,2017,statsapi_17,194,2017-10-13,2018-01-31,0
+Liga de Beisbol Dominicano,2018,statsapi_17,193,2018-10-13,2019-01-23,0
+Liga de Beisbol Dominicano,2019,statsapi_17,196,2019-10-12,2020-01-28,0
+Liga de Beisbol Dominicano,2020,statsapi_17,112,2020-11-15,2021-01-18,0
+Liga de Beisbol Dominicano,2021,statsapi_17,159,2021-10-27,2022-01-22,0
+Liga de Beisbol Dominicano,2022,statsapi_17,186,2022-10-15,2023-01-18,0
+Liga de Beisbol Dominicano,2023,statsapi_17,192,2023-10-19,2024-01-27,0
+Liga de Beisbol Dominicano,2024,statsapi_17,185,2024-10-16,2025-01-27,0
+Liga de Beisbol Dominicano,2025,statsapi_17,190,2025-10-15,2026-01-27,0
+Liga de Beisbol Dominicano,2026,statsapi_17,132,2026-10-16,2026-12-15,0
+Liga de Beisbol Profesional Roberto Clemente,2008,statsapi_17,139,2008-11-06,2009-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2009,statsapi_17,121,2009-11-12,2010-01-29,0
+Liga de Beisbol Profesional Roberto Clemente,2010,statsapi_17,151,2010-10-22,2011-01-28,6
+Liga de Beisbol Profesional Roberto Clemente,2011,statsapi_17,96,2011-11-04,2012-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2012,statsapi_17,148,2012-11-08,2013-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2013,statsapi_17,130,2013-11-01,2014-01-26,0
+Liga de Beisbol Profesional Roberto Clemente,2014,statsapi_17,128,2014-10-30,2015-01-27,0
+Liga de Beisbol Profesional Roberto Clemente,2015,statsapi_17,109,2015-10-30,2016-01-29,0
+Liga de Beisbol Profesional Roberto Clemente,2016,statsapi_17,118,2016-10-27,2017-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2017,statsapi_17,40,2018-01-05,2018-01-27,0
+Liga de Beisbol Profesional Roberto Clemente,2018,statsapi_17,92,2018-11-15,2019-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2019,statsapi_17,94,2019-11-15,2020-01-20,0
+Liga de Beisbol Profesional Roberto Clemente,2020,statsapi_17,48,2020-12-08,2021-01-24,0
+Liga de Beisbol Profesional Roberto Clemente,2021,statsapi_17,95,2021-11-06,2022-01-20,0
+Liga de Beisbol Profesional Roberto Clemente,2022,statsapi_17,170,2022-11-04,2023-01-25,0
+Liga de Beisbol Profesional Roberto Clemente,2023,statsapi_17,140,2023-11-03,2024-01-21,0
+Liga de Beisbol Profesional Roberto Clemente,2024,statsapi_17,138,2024-11-08,2025-01-24,0
+Liga de Beisbol Profesional Roberto Clemente,2025,statsapi_17,137,2025-11-06,2026-01-20,0
+Liga de Beisbol Profesional Roberto Clemente,2026,statsapi_17,88,2026-11-04,2026-12-15,0
+MLB,2006,retrosheet,2459,2006-04-02,2006-10-27,2459
+MLB,2007,retrosheet,2458,2007-04-01,2007-10-28,2458
+MLB,2008,retrosheet,2459,2008-03-25,2008-10-27,2459
+MLB,2009,retrosheet,2459,2009-04-05,2009-11-04,2459
+MLB,2010,retrosheet,2462,2010-04-04,2010-11-01,2462
+MLB,2011,retrosheet,2467,2011-03-31,2011-10-28,2467
+MLB,2012,retrosheet,2467,2012-03-28,2012-10-28,2467
+MLB,2013,retrosheet,2468,2013-03-31,2013-10-30,2468
+MLB,2014,retrosheet,2462,2014-03-22,2014-10-29,2462
+MLB,2015,retrosheet,2465,2015-04-05,2015-11-01,2465
+MLB,2016,retrosheet,2463,2016-04-03,2016-11-02,2463
+MLB,2017,retrosheet,2468,2017-04-02,2017-11-01,2468
+MLB,2018,retrosheet,2462,2018-03-29,2018-10-28,2462
+MLB,2019,retrosheet,2466,2019-03-20,2019-10-30,2466
+MLB,2020,retrosheet,951,2020-07-23,2020-10-27,951
+MLB,2021,retrosheet,2466,2021-04-01,2021-11-02,2466
+MLB,2022,retrosheet,2470,2022-04-07,2022-11-05,2470
+MLB,2023,retrosheet,2471,2023-03-30,2023-11-01,2471
+MLB,2024,retrosheet,2472,2024-03-20,2024-10-30,2472
+MLB,2025,retrosheet,2477,2025-03-18,2025-11-01,2477
+MLB,2026,retrosheet,2469,2026-03-25,2026-10-28,2469
+Mexico LMB,2008,statsapi_11,900,2008-03-19,2008-08-24,199
+Mexico LMB,2009,statsapi_11,893,2009-03-24,2009-08-29,94
+Mexico LMB,2010,statsapi_11,882,2010-03-16,2010-08-16,28
+Mexico LMB,2011,statsapi_11,770,2011-03-19,2011-08-26,52
+Mexico LMB,2012,statsapi_11,928,2012-03-16,2012-08-29,330
+Mexico LMB,2013,statsapi_11,917,2013-03-22,2013-08-29,55
+Mexico LMB,2014,statsapi_11,931,2014-04-01,2014-09-11,4
+Mexico LMB,2015,statsapi_11,939,2015-04-03,2015-09-14,1
+Mexico LMB,2016,statsapi_11,928,2016-04-01,2016-09-14,0
+Mexico LMB,2017,statsapi_11,896,2017-03-31,2017-09-10,0
+Mexico LMB,2018,statsapi_11,981,2018-03-22,2018-10-09,3
+Mexico LMB,2019,statsapi_11,988,2019-04-04,2019-10-02,597
+Mexico LMB,2021,statsapi_23,656,2021-05-20,2021-09-15,0
+Mexico LMB,2022,statsapi_23,858,2022-04-21,2022-09-19,236
+Mexico LMB,2023,statsapi_23,865,2023-04-20,2023-09-15,738
+Mexico LMB,2024,statsapi_23,975,2024-04-11,2024-09-09,857
+Mexico LMB,2025,statsapi_23,986,2025-04-17,2025-09-14,929
+Mexico LMB,2026,statsapi_23,997,2026-04-16,2026-09-15,917
+NPB,2012,gapfill:npb_official,885,2012-03-30,2012-11-03,0
+NPB,2013,gapfill:npb_official,883,2013-03-29,2013-11-03,0
+NPB,2014,gapfill:npb_official,884,2014-03-28,2014-10-30,0
+NPB,2015,gapfill:npb_official,876,2015-03-27,2015-10-29,0
+NPB,2016,gapfill:npb_official,878,2016-03-25,2016-10-29,0
+NPB,2017,gapfill:npb_official,880,2017-03-31,2017-11-04,0
+NPB,2018,gapfill:npb_official,877,2018-03-30,2018-11-03,0
+NPB,2019,gapfill:npb_official,876,2019-03-29,2019-10-23,0
+NPB,2020,gapfill:npb_official,726,2020-06-19,2020-11-25,0
+NPB,2021,npb_official,874,2021-03-26,2021-11-27,0
+NPB,2022,npb_official,877,2022-03-25,2022-10-30,0
+NPB,2023,npb_official,877,2023-03-30,2023-11-05,0
+NPB,2024,npb_official,878,2024-03-29,2024-11-03,0
+NPB,2025,npb_official,876,2025-03-28,2025-10-30,0
+NPB,2026,npb_official,874,2026-03-27,2026-10-28,0
+Triple-A International League,2008,statsapi_11,1013,2008-04-03,2008-09-12,856
+Triple-A International League,2009,statsapi_11,1014,2009-04-09,2009-09-22,958
+Triple-A International League,2010,statsapi_11,1019,2010-04-08,2010-09-21,927
+Triple-A International League,2011,statsapi_11,1012,2011-04-07,2011-09-20,943
+Triple-A International League,2012,statsapi_11,1018,2012-04-05,2012-09-13,976
+Triple-A International League,2013,statsapi_11,1020,2013-04-04,2013-09-17,996
+Triple-A International League,2014,statsapi_11,1018,2014-04-03,2014-09-16,999
+Triple-A International League,2015,statsapi_11,1022,2015-04-09,2015-09-22,1006
+Triple-A International League,2016,statsapi_11,1017,2016-04-07,2016-09-20,1001
+Triple-A International League,2017,statsapi_11,1005,2017-04-06,2017-09-19,968
+Triple-A International League,2018,statsapi_11,988,2018-04-05,2018-09-18,914
+Triple-A International League,2019,statsapi_11,989,2019-04-04,2019-09-12,857
+Triple-A International League,2021,statsapi_11,1283,2021-05-04,2021-10-03,1021
+Triple-A International League,2022,statsapi_11,1492,2022-04-05,2022-10-01,1182
+Triple-A International League,2023,statsapi_11,1480,2023-03-31,2023-09-28,1102
+Triple-A International League,2024,statsapi_11,1488,2024-03-29,2024-09-26,1217
+Triple-A International League,2025,statsapi_11,1488,2025-03-28,2025-09-27,1350
+Triple-A International League,2026,statsapi_11,1482,2026-03-27,2026-09-26,1325
+Triple-A Pacific Coast League,2008,statsapi_11,1156,2008-04-03,2008-09-16,892
+Triple-A Pacific Coast League,2009,statsapi_11,1159,2009-04-09,2009-09-18,1041
+Triple-A Pacific Coast League,2010,statsapi_11,1160,2010-04-08,2010-09-17,1105
+Triple-A Pacific Coast League,2011,statsapi_11,1161,2011-04-07,2011-09-16,1121
+Triple-A Pacific Coast League,2012,statsapi_11,1162,2012-04-05,2012-09-18,1123
+Triple-A Pacific Coast League,2013,statsapi_11,1162,2013-04-04,2013-09-14,1123
+Triple-A Pacific Coast League,2014,statsapi_11,1162,2014-04-03,2014-09-14,1090
+Triple-A Pacific Coast League,2015,statsapi_11,1163,2015-04-09,2015-09-20,1097
+Triple-A Pacific Coast League,2016,statsapi_11,1152,2016-04-07,2016-09-17,1083
+Triple-A Pacific Coast League,2017,statsapi_11,1137,2017-04-06,2017-09-17,1039
+Triple-A Pacific Coast League,2018,statsapi_11,1128,2018-04-05,2018-09-15,947
+Triple-A Pacific Coast League,2019,statsapi_11,1130,2019-04-04,2019-09-17,1027
+Triple-A Pacific Coast League,2021,statsapi_11,642,2021-05-06,2021-10-03,450
+Triple-A Pacific Coast League,2022,statsapi_11,748,2022-04-05,2022-10-02,548
+Triple-A Pacific Coast League,2023,statsapi_11,750,2023-03-31,2023-09-30,625
+Triple-A Pacific Coast League,2024,statsapi_11,750,2024-03-29,2024-09-28,627
+Triple-A Pacific Coast League,2025,statsapi_11,750,2025-03-28,2025-09-24,701
+Triple-A Pacific Coast League,2026,statsapi_11,748,2026-03-27,2026-09-24,674
+World Baseball Classic,2009,statsapi_51,39,2009-03-05,2009-03-23,7
+World Baseball Classic,2012,statsapi_51,24,2012-09-19,2012-11-19,5
+World Baseball Classic,2013,statsapi_51,39,2013-03-02,2013-03-19,38
+World Baseball Classic,2016,statsapi_51,24,2016-02-11,2016-09-25,0
+World Baseball Classic,2017,statsapi_51,40,2017-03-06,2017-03-22,39
+World Baseball Classic,2022,statsapi_51,18,2022-09-16,2022-10-05,0
+World Baseball Classic,2023,statsapi_51,47,2023-03-08,2023-03-21,45
+World Baseball Classic,2025,statsapi_51,14,2025-02-21,2025-03-06,0
+World Baseball Classic,2026,statsapi_51,47,2026-03-05,2026-03-17,47

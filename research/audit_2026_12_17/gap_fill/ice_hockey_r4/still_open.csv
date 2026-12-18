@@ -1,0 +1,9 @@
+scope,years,reason
+Ice Hockey/Finland U20 SM-sarja,2011 2012 2013 2014 2015 2016,NO_SOURCE: the Flashscore archive for this league (finland/sm-sarja-u20) starts with season 2017-18; the federation results service is not reachable in this session and no other reachable source carries it.
+Ice Hockey/Finland U20 SM-sarja,2017,"PARTIAL: 321 rows, 25 Aug to 16 Dec 2017 only (first season in the Flashscore archive is 2017-18); January-April 2017 has NO_SOURCE."
+Ice Hockey/Finland U20 SM-sarja,2018 2019 2020 2021 2022 2023 2024 2025 2026,"FILLED_WITH_ONE_STAGE_LEFT_OUT: all league stages and playoffs admitted, but the spring stage Flashscore labels ""Relegation"" (90, 90, 90, 154, 28, 20, 5 and 4 games in seasons 2017-18 to 2025-26) contains clubs that play no other stage of the season (lower-division clubs), so it was treated as a mixed promotion/relegation round outside the scope and kept out (counts in private skipped.csv)."
+Ice Hockey/Jastar Hokei Ligasy,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,"NO_SOURCE: Flashscore lists only two Kazakhstan hockey competitions (Championship, Kazakhstan Cup); no page is named Jastar/Zhastar or a second tier, so nothing could be mapped. No other reachable source."
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2011 2012,NO_SOURCE: the Flashscore archive for kazakhstan/championship starts with season 2013-14; no other reachable source.
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013,"PARTIAL: 180 rows, 7 Sep to 28 Dec 2013 only (first archived season is 2013-14); January-April 2013 has NO_SOURCE."
+Ice Hockey/Latvia Premjerliga,2011,NO_SOURCE: the Flashscore archive for latvia/optibet-hokeja-liga starts with season 2012-13; no other reachable source.
+Ice Hockey/Latvia Premjerliga,2012,"PARTIAL: 69 rows, 8 Sep to 27 Dec 2012 only (first archived season is 2012-13); January-April 2012 has NO_SOURCE."

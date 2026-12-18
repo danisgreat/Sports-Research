@@ -1,0 +1,96 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Basketball/ABA League,2011,flashscore,14,2011-12-16,2011-12-29,FINAL_INCL_OT:14
+Basketball/ABA League,2020,flashscore,113,2020-01-04,2020-12-30,FINAL_INCL_OT:113
+Basketball/ABA League,2025,flashscore,243,2025-01-03,2025-12-29,FINAL_INCL_OT:243
+Basketball/ABA League,2026,flashscore,250,2026-01-02,2026-12-13,FINAL_INCL_OT:250
+Basketball/Basketball Champions League Qualification,2016,flashscore,24,2016-09-27,2016-10-06,FINAL_INCL_OT:23;TIE_AS_SOURCE_GIVES:1
+Basketball/Basketball Champions League Qualification,2017,flashscore,48,2017-09-19,2017-10-02,FINAL_INCL_OT:45;TIE_AS_SOURCE_GIVES:3
+Basketball/Basketball Champions League Qualification,2018,flashscore,46,2018-09-20,2018-10-04,FINAL_INCL_OT:44;TIE_AS_SOURCE_GIVES:2
+Basketball/Basketball Champions League Qualification,2019,flashscore,32,2019-09-17,2019-09-30,FINAL_INCL_OT:31;TIE_AS_SOURCE_GIVES:1
+Basketball/Basketball Champions League Qualification,2020,flashscore,12,2020-09-22,2020-09-25,FINAL_INCL_OT:12
+Basketball/Basketball Champions League Qualification,2021,flashscore,20,2021-09-13,2021-09-18,FINAL_INCL_OT:20
+Basketball/Basketball Champions League Qualification,2022,flashscore,20,2022-09-21,2022-09-25,FINAL_INCL_OT:20
+Basketball/Basketball Champions League Qualification,2023,flashscore,22,2023-09-24,2023-10-01,FINAL_INCL_OT:22
+Basketball/Basketball Champions League Qualification,2024,flashscore,20,2024-09-17,2024-09-22,FINAL_INCL_OT:20
+Basketball/Basketball Champions League Qualification,2025,flashscore,21,2025-09-19,2025-09-25,FINAL_INCL_OT:21
+Basketball/Basketball Champions League Qualification,2026,flashscore,22,2026-09-14,2026-09-20,FINAL_INCL_OT:22
+Basketball/Czech women's 1. liga,2024,flashscore,72,2024-09-21,2024-12-15,FINAL_INCL_OT:72
+Basketball/Czech women's 1. liga,2025,flashscore,147,2025-01-17,2025-12-14,FINAL_INCL_OT:147
+Basketball/Czech women's 1. liga,2026,flashscore,145,2026-01-16,2026-12-13,FINAL_INCL_OT:145
+Basketball/EuroLeague Women Qualifiers,2017,flashscore,4,2017-09-26,2017-10-03,FINAL_INCL_OT:4
+Basketball/EuroLeague Women Qualifiers,2018,flashscore,8,2018-10-08,2018-10-17,FINAL_INCL_OT:7;TIE_AS_SOURCE_GIVES:1
+Basketball/EuroLeague Women Qualifiers,2019,flashscore,6,2019-09-25,2019-10-02,FINAL_INCL_OT:6
+Basketball/EuroLeague Women Qualifiers,2020,flashscore,2,2020-10-28,2020-10-28,FINAL_INCL_OT:2
+Basketball/EuroLeague Women Qualifiers,2021,flashscore,6,2021-09-21,2021-09-23,FINAL_INCL_OT:6
+Basketball/EuroLeague Women Qualifiers,2022,flashscore,8,2022-10-11,2022-10-19,FINAL_INCL_OT:8
+Basketball/Finland Men's I Divisioona A,2020,flashscore,45,2020-10-15,2020-12-20,FINAL_INCL_OT:45
+Basketball/Finland Men's I Divisioona A,2021,flashscore,176,2021-01-03,2021-12-19,FINAL_INCL_OT:176
+Basketball/Finland Men's I Divisioona A,2022,flashscore,153,2022-01-07,2022-12-18,FINAL_INCL_OT:153
+Basketball/Finland Men's I Divisioona A,2023,flashscore,156,2023-01-06,2023-12-19,FINAL_INCL_OT:156
+Basketball/Finland Men's I Divisioona A,2024,flashscore,148,2024-01-04,2024-12-21,FINAL_INCL_OT:148
+Basketball/Finland Men's I Divisioona A,2025,flashscore,159,2025-01-02,2025-12-21,FINAL_INCL_OT:159
+Basketball/Finland Men's I Divisioona A,2026,flashscore,153,2026-01-03,2026-12-15,FINAL_INCL_OT:153
+Basketball/Germany Bundesliga,2011,flashscore,28,2011-12-17,2011-12-30,FINAL_INCL_OT:28
+Basketball/Germany Bundesliga,2012,flashscore,341,2012-01-02,2012-12-30,FINAL_INCL_OT:341
+Basketball/Greek Basket League,2011,flashscore,12,2011-12-17,2011-12-28,FINAL_INCL_OT:12
+Basketball/Greek Basket League,2013,flashscore,211,2013-01-05,2013-12-29,FINAL_INCL_OT:211
+Basketball/Greek Basket League,2014,flashscore,128,2014-01-04,2014-06-04,FINAL_INCL_OT:128
+Basketball/Greek Basket League,2018,flashscore,209,2018-01-06,2018-12-30,FINAL_INCL_OT:209
+Basketball/Greek Basket League,2019,flashscore,219,2019-01-05,2019-12-29,FINAL_INCL_OT:219
+Basketball/Greek Basket League,2020,flashscore,95,2020-01-04,2020-12-27,FINAL_INCL_OT:95
+Basketball/Israel Super League,2011,flashscore,10,2011-12-17,2011-12-26,FINAL_INCL_OT:10
+Basketball/LBA Serie A,2011,flashscore,24,2011-12-17,2011-12-30,FINAL_INCL_OT:24
+Basketball/LBA Serie A,2012,flashscore,299,2012-01-03,2012-12-30,FINAL_INCL_OT:299
+Basketball/LBA Serie A,2013,flashscore,284,2013-01-06,2013-12-30,FINAL_INCL_OT:284
+Basketball/LBA Serie A,2020,flashscore,148,2020-01-04,2020-12-30,FINAL_INCL_OT:148
+Basketball/Liga ACB,2011,flashscore,17,2011-12-17,2011-12-29,FINAL_INCL_OT:17
+Basketball/Lithuania LKL,2011,flashscore,12,2011-12-16,2011-12-29,FINAL_INCL_OT:12
+Basketball/Lithuania LKL,2012,flashscore,145,2012-01-06,2012-12-30,FINAL_INCL_OT:145
+Basketball/Lithuania LKL,2015,flashscore,231,2015-01-03,2015-12-30,FINAL_INCL_OT:231
+Basketball/Lithuania LKL,2016,flashscore,211,2016-01-02,2016-12-30,FINAL_INCL_OT:211
+Basketball/Lithuania LKL,2019,flashscore,200,2019-01-02,2019-12-30,FINAL_INCL_OT:200
+Basketball/Lithuania LKL,2020,flashscore,97,2020-01-02,2020-12-30,FINAL_INCL_OT:97
+Basketball/Lithuania NKL,2016,flashscore,165,2016-10-06,2016-12-30,FINAL_INCL_OT:165
+Basketball/Lithuania NKL,2017,flashscore,315,2017-01-03,2017-12-30,FINAL_INCL_OT:315
+Basketball/Lithuania NKL,2018,flashscore,303,2018-01-04,2018-12-22,FINAL_INCL_OT:303
+Basketball/Lithuania NKL,2019,flashscore,341,2019-01-04,2019-12-22,FINAL_INCL_OT:341
+Basketball/Lithuania NKL,2020,flashscore,228,2020-01-04,2020-12-30,FINAL_INCL_OT:228
+Basketball/Lithuania NKL,2021,flashscore,283,2021-01-03,2021-12-23,FINAL_INCL_OT:283
+Basketball/Lithuania NKL,2022,flashscore,291,2022-01-06,2022-12-22,FINAL_INCL_OT:291
+Basketball/Lithuania NKL,2023,flashscore,315,2023-01-03,2023-12-29,FINAL_INCL_OT:315
+Basketball/Lithuania NKL,2024,flashscore,336,2024-01-04,2024-12-21,FINAL_INCL_OT:336
+Basketball/Lithuania NKL,2025,flashscore,327,2025-01-04,2025-12-22,FINAL_INCL_OT:327
+Basketball/Lithuania NKL,2026,flashscore,393,2026-01-03,2026-12-15,FINAL_INCL_OT:393
+Basketball/Mexico LNBP,2011,flashscore,34,2011-12-16,2011-12-30,FINAL_INCL_OT:34
+Basketball/Mexico LNBP,2012,flashscore,341,2012-01-03,2012-12-30,FINAL_INCL_OT:341
+Basketball/Mexico LNBP,2013,flashscore,253,2013-01-03,2013-12-31,FINAL_INCL_OT:253
+Basketball/Mexico LNBP,2014,flashscore,314,2014-01-03,2014-12-29,FINAL_INCL_OT:314
+Basketball/Mexico LNBP,2015,flashscore,266,2015-01-03,2015-12-29,FINAL_INCL_OT:266
+Basketball/Mexico LNBP,2016,flashscore,239,2016-01-04,2016-12-29,FINAL_INCL_OT:239
+Basketball/Mexico LNBP,2018,flashscore,287,2018-01-04,2018-12-30,FINAL_INCL_OT:287
+Basketball/Mexico LNBP,2019,flashscore,458,2019-01-03,2019-12-29,FINAL_INCL_OT:458
+Basketball/Mexico LNBP,2020,flashscore,160,2020-01-08,2020-11-19,FINAL_INCL_OT:160
+Basketball/Mexico LNBP,2021,flashscore,129,2021-09-02,2021-11-22,FINAL_INCL_OT:129
+Basketball/Mexico LNBP,2022,flashscore,140,2022-07-21,2022-10-28,FINAL_INCL_OT:140
+Basketball/Mexico LNBP,2023,flashscore,232,2023-08-18,2023-12-14,FINAL_INCL_OT:232
+Basketball/Mexico LNBP,2024,flashscore,298,2024-07-11,2024-12-05,FINAL_INCL_OT:298
+Basketball/Mexico LNBP,2025,flashscore,240,2025-07-03,2025-11-10,FINAL_INCL_OT:240
+Basketball/Mexico LNBP,2026,flashscore,235,2026-07-23,2026-11-22,FINAL_INCL_OT:235
+Basketball/PBA Governors' Cup,2021,flashscore,26,2021-12-08,2021-12-26,FINAL_INCL_OT:26
+Basketball/WNBL,2011,flashscore,6,2011-12-16,2011-12-18,FINAL_INCL_OT:6
+Basketball/WNBL,2021,flashscore,14,2021-12-04,2021-12-31,FINAL_INCL_OT:14
+Basketball/Women's international friendly,2012,flashscore,26,2012-06-07,2012-07-20,FINAL_INCL_OT:26
+Basketball/Women's international friendly,2013,flashscore,58,2013-05-23,2013-06-21,FINAL_INCL_OT:58
+Basketball/Women's international friendly,2014,flashscore,76,2014-05-22,2014-12-28,FINAL_INCL_OT:76
+Basketball/Women's international friendly,2015,flashscore,107,2015-05-12,2015-10-07,FINAL_INCL_OT:107
+Basketball/Women's international friendly,2016,flashscore,69,2016-02-16,2016-11-19,FINAL_INCL_OT:69
+Basketball/Women's international friendly,2017,flashscore,83,2017-05-18,2017-07-29,FINAL_INCL_OT:82;TIE_AS_SOURCE_GIVES:1
+Basketball/Women's international friendly,2018,flashscore,44,2018-05-24,2018-09-17,FINAL_INCL_OT:44
+Basketball/Women's international friendly,2019,flashscore,80,2019-05-09,2019-11-17,FINAL_INCL_OT:80
+Basketball/Women's international friendly,2020,flashscore,2,2020-08-08,2020-08-09,FINAL_INCL_OT:2
+Basketball/Women's international friendly,2021,flashscore,62,2021-05-21,2021-08-07,FINAL_INCL_OT:62
+Basketball/Women's international friendly,2022,flashscore,47,2022-05-18,2022-09-18,FINAL_INCL_OT:47
+Basketball/Women's international friendly,2023,flashscore,58,2023-02-11,2023-06-18,FINAL_INCL_OT:58
+Basketball/Women's international friendly,2024,flashscore,62,2024-02-07,2024-08-17,FINAL_INCL_OT:61;TIE_AS_SOURCE_GIVES:1
+Basketball/Women's international friendly,2025,flashscore,38,2025-02-07,2025-11-17,FINAL_INCL_OT:38
+Basketball/Women's international friendly,2026,flashscore,34,2026-03-08,2026-09-01,FINAL_INCL_OT:34

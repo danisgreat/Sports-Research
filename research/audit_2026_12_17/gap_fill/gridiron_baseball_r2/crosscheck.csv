@@ -1,0 +1,13 @@
+scope,first_pass_source,original_source,compared,agree,disagree,note
+Baseball/Triple-A Pacific Coast League,armstjc_milb,statsapi_mlb,13705,13705,0,matched by gamePk on date+score; 0 first-pass rows absent from the original; 0 original rows (same years) absent from the first pass
+Baseball/Mexico LMB,armstjc_milb,statsapi_mlb,7459,7459,0,matched by gamePk on date+score; 0 first-pass rows absent from the original; 67 original rows (same years) absent from the first pass
+Baseball/Mexico LMB,pickgold_lmb,statsapi_mlb,1984,1961,23,matched by gamePk on date+score; 1 first-pass rows absent from the original; 0 original rows (same years) absent from the first pass
+Baseball/NPB,dentearl_npb,npb_official,7602,7601,1,all first-pass rows compared on date+home+away+score; 1 official rows absent from the first pass
+American Football/CFL,daattali_cfl,wikipedia_en (secondary; no original reachable),177,177,0,all first-pass rows compared on date+home+away+score; 0 had no row on that date
+American Football/CFL,cq_cfl,wikipedia_en (secondary; no original reachable),324,201,123,all first-pass rows compared on date+home+away+score; 123 had no row on that date
+American Football/NFL Preseason,ngs_sched,wikipedia_en (secondary; ESPN not usable),46,46,0,"Green Bay Packers preseason rows of 11 seasons + Hall of Fame Game table, compared on date + sides + score per side"
+American Football/NCAA FBS,espn_cfb_sched,wikipedia_en (secondary; ESPN not usable),44,44,0,44 club-article rows; 44 had a first-pass row for that club on that date (others: non-gap year or date shift)
+American Football/NCAA FCS,espn_cfb_sched,wikipedia_en (secondary; ESPN not usable),45,44,1,47 club-article rows; 45 had a first-pass row for that club on that date (others: non-gap year or date shift)
+American Football/MEAC/SWAC Challenge,espn_cfb_sched,wikipedia_en (secondary; ESPN not usable),7,7,0,"all 7 first-pass rows; date from the MEAC club article, score from the game article"
+Baseball/KBO,dentearl_kbo,none,0,0,0,NOT COMPARED (6004 first-pass rows): www.koreabaseball.com robots.txt disallows everything for generic agents; Stats API sport 32 (KBO) returns no games
+Baseball/CPBL,lokcyi_cpbl+derek_cpbl,none,0,0,0,NOT COMPARED (370 first-pass rows): www.cpbl.com.tw answers 404 NOT FOUND to a plain client on every schedule/box page

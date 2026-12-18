@@ -1,0 +1,471 @@
+scope,year,source_a,source_b,rows_a,rows_b,equal,of_which_date_off_by_1,score_conflict,home_away_swapped,date_conflict,a_rows_with_unmapped_team,only_in_a,only_in_b
+Soccer/2. Bundesliga,2011,engsoccerdata,fdcouk_mirror,9,9,4,0,0,0,0,5,0,5
+Soccer/Algeria Ligue 1,2023,of_world,schochastics,81,202,81,0,0,0,0,0,0,121
+Soccer/Allsvenskan,2023,fdcouk_mirror,of_europe,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,fdcouk_mirror,of_europe,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2025,fdcouk_mirror,of_europe,240,53,53,0,0,0,0,0,187,0
+Soccer/Allsvenskan,2026,fdcouk_mirror,open_matchday,240,107,103,0,0,0,0,0,137,4
+Soccer/Allsvenskan,2012,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2013,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2014,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2015,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2016,fdcouk_mirror,schochastics,242,239,238,0,1,0,0,0,3,0
+Soccer/Allsvenskan,2017,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2018,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2019,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2020,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2021,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2022,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2023,fdcouk_mirror,schochastics,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,fdcouk_mirror,schochastics,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2025,fdcouk_mirror,schochastics,240,192,192,0,0,0,0,0,48,0
+Soccer/Allsvenskan,2012,fdcouk_mirror,swe_tm,242,240,240,1,0,0,0,0,2,0
+Soccer/Allsvenskan,2013,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2014,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2015,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2016,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2017,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2018,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2019,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,2,0,0
+Soccer/Allsvenskan,2020,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2021,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2022,fdcouk_mirror,swe_tm,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2023,fdcouk_mirror,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,fdcouk_mirror,swe_tm,242,240,240,1,0,0,0,2,0,0
+Soccer/Allsvenskan,2025,fdcouk_mirror,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2014,fdcouk_mirror,wfr_fbref,242,239,239,0,0,0,0,2,1,0
+Soccer/Allsvenskan,2015,fdcouk_mirror,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2016,fdcouk_mirror,wfr_fbref,242,238,238,0,0,0,0,0,4,0
+Soccer/Allsvenskan,2017,fdcouk_mirror,wfr_fbref,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2018,fdcouk_mirror,wfr_fbref,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2019,fdcouk_mirror,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2020,fdcouk_mirror,wfr_fbref,242,240,240,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2021,fdcouk_mirror,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2022,fdcouk_mirror,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2023,fdcouk_mirror,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,fdcouk_mirror,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2025,fdcouk_mirror,wfr_fbref,240,184,184,0,0,0,0,0,56,0
+Soccer/Allsvenskan,2023,of_europe,schochastics,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,of_europe,schochastics,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2025,of_europe,schochastics,53,192,53,0,0,0,0,0,0,139
+Soccer/Allsvenskan,2023,of_europe,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,of_europe,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2025,of_europe,swe_tm,53,240,53,0,0,0,0,0,0,187
+Soccer/Allsvenskan,2023,of_europe,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,of_europe,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2025,of_europe,wfr_fbref,53,184,53,0,0,0,0,0,0,131
+Soccer/Allsvenskan,2012,schochastics,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2013,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2014,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2015,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2016,schochastics,swe_tm,239,240,238,0,1,0,0,0,0,1
+Soccer/Allsvenskan,2017,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2018,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2019,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2020,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2021,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2022,schochastics,swe_tm,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2023,schochastics,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,schochastics,swe_tm,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2025,schochastics,swe_tm,192,240,192,0,0,0,0,0,0,48
+Soccer/Allsvenskan,2014,schochastics,wfr_fbref,240,239,239,0,0,0,0,0,1,0
+Soccer/Allsvenskan,2015,schochastics,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2016,schochastics,wfr_fbref,239,238,238,0,0,0,0,0,1,0
+Soccer/Allsvenskan,2017,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2018,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2019,schochastics,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2020,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2021,schochastics,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2022,schochastics,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2023,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,schochastics,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2025,schochastics,wfr_fbref,192,184,184,0,0,0,0,0,8,0
+Soccer/Allsvenskan,2014,swe_tm,wfr_fbref,240,239,239,0,0,0,0,0,1,0
+Soccer/Allsvenskan,2015,swe_tm,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2016,swe_tm,wfr_fbref,240,238,238,0,0,0,0,0,2,0
+Soccer/Allsvenskan,2017,swe_tm,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2018,swe_tm,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2019,swe_tm,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2020,swe_tm,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Allsvenskan,2021,swe_tm,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2022,swe_tm,wfr_fbref,240,242,240,0,0,0,0,0,0,2
+Soccer/Allsvenskan,2023,swe_tm,wfr_fbref,240,240,240,1,0,0,0,0,0,0
+Soccer/Allsvenskan,2024,swe_tm,wfr_fbref,240,242,240,1,0,0,0,0,0,2
+Soccer/Allsvenskan,2025,swe_tm,wfr_fbref,240,184,184,0,0,0,0,0,56,0
+Soccer/Argentina Liga Profesional,2021,of_southamerica,schochastics,352,487,324,115,0,1,0,27,0,162
+Soccer/Argentina Liga Profesional,2022,of_southamerica,schochastics,378,540,351,177,0,0,0,27,0,189
+Soccer/Argentina Liga Profesional,2023,of_southamerica,schochastics,378,541,351,191,0,0,0,27,0,190
+Soccer/Argentina Liga Profesional,2024,of_southamerica,schochastics,378,542,349,155,1,0,1,27,0,191
+Soccer/Argentina Liga Profesional,2021,of_southamerica,wfr_fbref,352,325,325,0,0,0,0,0,27,0
+Soccer/Argentina Liga Profesional,2022,of_southamerica,wfr_fbref,378,378,378,0,0,0,0,0,0,0
+Soccer/Argentina Liga Profesional,2023,of_southamerica,wfr_fbref,378,378,378,0,0,0,0,0,0,0
+Soccer/Argentina Liga Profesional,2024,of_southamerica,wfr_fbref,378,378,377,0,0,0,0,0,1,1
+Soccer/Argentina Liga Profesional,2015,schochastics,wfr_fbref,468,468,468,201,0,0,0,0,0,0
+Soccer/Argentina Liga Profesional,2016,schochastics,wfr_fbref,452,452,452,174,0,0,0,0,0,0
+Soccer/Argentina Liga Profesional,2017,schochastics,wfr_fbref,406,406,406,177,0,0,0,0,0,0
+Soccer/Argentina Liga Profesional,2021,schochastics,wfr_fbref,487,325,300,105,0,0,0,0,187,25
+Soccer/Argentina Liga Profesional,2022,schochastics,wfr_fbref,540,378,351,177,0,0,0,0,189,27
+Soccer/Argentina Liga Profesional,2023,schochastics,wfr_fbref,541,378,351,191,0,0,0,0,190,27
+Soccer/Argentina Liga Profesional,2024,schochastics,wfr_fbref,542,378,350,155,1,0,0,0,191,27
+Soccer/Belgium First Division A,2011,engsoccerdata,fdcouk_mirror,16,16,16,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2012,engsoccerdata,fdcouk_mirror,264,264,264,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2013,engsoccerdata,fdcouk_mirror,232,232,232,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2014,engsoccerdata,fdcouk_mirror,239,239,239,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2015,engsoccerdata,fdcouk_mirror,241,241,241,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2016,engsoccerdata,fdcouk_mirror,239,239,239,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2017,engsoccerdata,fdcouk_mirror,240,240,240,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2022,engsoccerdata,fdcouk_mirror,281,281,281,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2023,engsoccerdata,fdcouk_mirror,304,304,304,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2011,engsoccerdata,schochastics,16,16,16,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2012,engsoccerdata,schochastics,264,326,264,3,0,0,0,0,0,62
+Soccer/Belgium First Division A,2013,engsoccerdata,schochastics,232,294,232,0,0,0,0,0,0,62
+Soccer/Belgium First Division A,2014,engsoccerdata,schochastics,239,298,239,0,0,0,0,0,0,59
+Soccer/Belgium First Division A,2015,engsoccerdata,schochastics,241,303,241,0,0,0,0,0,0,62
+Soccer/Belgium First Division A,2016,engsoccerdata,schochastics,239,296,238,0,0,0,0,0,1,58
+Soccer/Belgium First Division A,2017,engsoccerdata,schochastics,240,270,240,0,0,0,0,0,0,30
+Soccer/Belgium First Division A,2022,engsoccerdata,schochastics,281,304,280,0,0,0,0,0,1,24
+Soccer/Belgium First Division A,2023,engsoccerdata,schochastics,304,328,304,0,0,0,0,0,0,24
+Soccer/Belgium First Division A,2014,engsoccerdata,wfr_fbref,239,167,167,0,0,0,0,9,63,0
+Soccer/Belgium First Division A,2015,engsoccerdata,wfr_fbref,241,315,241,0,0,0,0,0,0,74
+Soccer/Belgium First Division A,2016,engsoccerdata,wfr_fbref,239,297,239,0,0,0,0,0,0,58
+Soccer/Belgium First Division A,2017,engsoccerdata,wfr_fbref,240,270,240,0,0,0,0,0,0,30
+Soccer/Belgium First Division A,2022,engsoccerdata,wfr_fbref,281,303,277,0,0,0,0,0,4,26
+Soccer/Belgium First Division A,2023,engsoccerdata,wfr_fbref,304,328,304,0,0,0,0,0,0,24
+Soccer/Belgium First Division A,2026,fdcouk_mirror,open_matchday,151,126,0,0,0,0,0,145,6,126
+Soccer/Belgium First Division A,2011,fdcouk_mirror,schochastics,16,16,16,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2012,fdcouk_mirror,schochastics,264,326,264,3,0,0,0,0,0,62
+Soccer/Belgium First Division A,2013,fdcouk_mirror,schochastics,232,294,232,0,0,0,0,0,0,62
+Soccer/Belgium First Division A,2014,fdcouk_mirror,schochastics,239,298,239,0,0,0,0,0,0,59
+Soccer/Belgium First Division A,2015,fdcouk_mirror,schochastics,241,303,241,0,0,0,0,0,0,62
+Soccer/Belgium First Division A,2016,fdcouk_mirror,schochastics,239,296,238,0,0,0,0,0,1,58
+Soccer/Belgium First Division A,2017,fdcouk_mirror,schochastics,240,270,240,0,0,0,0,0,0,30
+Soccer/Belgium First Division A,2022,fdcouk_mirror,schochastics,281,304,280,0,0,0,0,0,1,24
+Soccer/Belgium First Division A,2023,fdcouk_mirror,schochastics,304,328,304,0,0,0,0,0,0,24
+Soccer/Belgium First Division A,2014,fdcouk_mirror,wfr_fbref,239,167,167,0,0,0,0,9,63,0
+Soccer/Belgium First Division A,2015,fdcouk_mirror,wfr_fbref,241,315,241,0,0,0,0,0,0,74
+Soccer/Belgium First Division A,2016,fdcouk_mirror,wfr_fbref,239,297,239,0,0,0,0,0,0,58
+Soccer/Belgium First Division A,2017,fdcouk_mirror,wfr_fbref,240,270,240,0,0,0,0,0,0,30
+Soccer/Belgium First Division A,2022,fdcouk_mirror,wfr_fbref,281,303,277,0,0,0,0,0,4,26
+Soccer/Belgium First Division A,2023,fdcouk_mirror,wfr_fbref,304,328,304,0,0,0,0,0,0,24
+Soccer/Belgium First Division A,2014,schochastics,wfr_fbref,298,167,167,0,0,0,0,12,119,0
+Soccer/Belgium First Division A,2015,schochastics,wfr_fbref,303,315,303,0,0,0,0,0,0,12
+Soccer/Belgium First Division A,2016,schochastics,wfr_fbref,296,297,281,0,0,0,0,0,15,16
+Soccer/Belgium First Division A,2017,schochastics,wfr_fbref,270,270,270,0,0,0,0,0,0,0
+Soccer/Belgium First Division A,2022,schochastics,wfr_fbref,304,303,301,0,0,0,0,0,3,2
+Soccer/Belgium First Division A,2023,schochastics,wfr_fbref,328,328,328,0,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,fdcouk_mirror,of_southamerica,380,380,380,85,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2012,fdcouk_mirror,schochastics,380,380,380,33,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2013,fdcouk_mirror,schochastics,380,380,380,50,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2014,fdcouk_mirror,schochastics,380,380,380,43,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2015,fdcouk_mirror,schochastics,380,380,380,44,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2016,fdcouk_mirror,schochastics,379,379,379,48,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2017,fdcouk_mirror,schochastics,380,380,380,96,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,fdcouk_mirror,schochastics,380,380,380,103,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2014,fdcouk_mirror,wfr_fbref,380,380,380,78,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2015,fdcouk_mirror,wfr_fbref,380,380,380,82,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2016,fdcouk_mirror,wfr_fbref,379,379,379,85,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2017,fdcouk_mirror,wfr_fbref,380,380,380,73,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,fdcouk_mirror,wfr_fbref,380,380,380,85,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,of_southamerica,schochastics,380,380,380,188,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,of_southamerica,wfr_fbref,380,380,380,0,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2014,schochastics,wfr_fbref,380,380,380,121,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2015,schochastics,wfr_fbref,380,380,380,126,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2016,schochastics,wfr_fbref,379,379,379,133,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2017,schochastics,wfr_fbref,380,380,380,169,0,0,0,0,0,0
+Soccer/Brasileirao Serie A,2018,schochastics,wfr_fbref,380,380,380,188,0,0,0,0,0,0
+Soccer/Chinese Super League,2018,of_world,schochastics,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2021,of_world,schochastics,164,164,164,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2022,of_world,schochastics,318,318,305,0,0,13,0,0,0,0
+Soccer/Chinese Super League,2023,of_world,schochastics,240,240,238,0,0,2,0,0,0,0
+Soccer/Chinese Super League,2024,of_world,schochastics,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2018,of_world,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2021,of_world,wfr_fbref,164,164,164,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2022,of_world,wfr_fbref,318,313,296,0,0,13,0,0,9,4
+Soccer/Chinese Super League,2023,of_world,wfr_fbref,240,240,238,0,0,2,0,0,0,0
+Soccer/Chinese Super League,2024,of_world,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2014,schochastics,wfr_fbref,240,240,239,2,0,1,0,0,0,0
+Soccer/Chinese Super League,2015,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2016,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2017,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2018,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2021,schochastics,wfr_fbref,164,164,164,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2022,schochastics,wfr_fbref,318,313,308,0,0,0,0,0,10,5
+Soccer/Chinese Super League,2023,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Chinese Super League,2024,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Czech Chance Liga,2026,of_europe,open_matchday,71,106,27,0,0,0,0,17,27,79
+Soccer/Czech Chance Liga,2023,of_europe,schochastics,148,296,148,0,0,0,0,0,0,148
+Soccer/Czech Chance Liga,2024,of_europe,schochastics,281,281,281,0,0,0,0,0,0,0
+Soccer/Czech Chance Liga,2025,of_europe,schochastics,124,195,124,0,0,0,0,0,0,71
+Soccer/Czech Chance Liga,2023,of_europe,wfr_fbref,148,152,0,0,0,0,0,18,130,152
+Soccer/Czech Chance Liga,2024,of_europe,wfr_fbref,281,152,152,0,0,0,0,17,112,0
+Soccer/Czech Chance Liga,2025,of_europe,wfr_fbref,124,189,124,0,0,0,0,0,0,65
+Soccer/Czech Chance Liga,2014,schochastics,wfr_fbref,240,128,128,0,0,0,0,14,98,0
+Soccer/Czech Chance Liga,2015,schochastics,wfr_fbref,240,240,240,0,0,0,0,0,0,0
+Soccer/Czech Chance Liga,2016,schochastics,wfr_fbref,238,238,238,0,0,0,0,0,0,0
+Soccer/Czech Chance Liga,2017,schochastics,wfr_fbref,242,242,242,0,0,0,0,0,0,0
+Soccer/Czech Chance Liga,2022,schochastics,wfr_fbref,252,256,252,0,0,0,0,0,0,4
+Soccer/Czech Chance Liga,2023,schochastics,wfr_fbref,296,152,148,0,0,0,0,0,148,4
+Soccer/Czech Chance Liga,2024,schochastics,wfr_fbref,281,152,152,0,0,0,0,0,129,0
+Soccer/Czech Chance Liga,2025,schochastics,wfr_fbref,195,189,185,0,0,0,0,0,10,4
+Soccer/Denmark Superliga,2023,fdcouk_mirror,of_europe,193,102,102,0,0,0,0,15,76,0
+Soccer/Denmark Superliga,2024,fdcouk_mirror,of_europe,193,193,193,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2025,fdcouk_mirror,of_europe,198,90,90,0,0,0,0,18,90,0
+Soccer/Denmark Superliga,2026,fdcouk_mirror,open_matchday,186,102,102,0,0,0,0,25,59,0
+Soccer/Denmark Superliga,2012,fdcouk_mirror,schochastics,119,209,119,0,0,0,0,0,0,90
+Soccer/Denmark Superliga,2013,fdcouk_mirror,schochastics,187,187,187,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2014,fdcouk_mirror,schochastics,192,192,192,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2015,fdcouk_mirror,schochastics,203,203,203,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2016,fdcouk_mirror,schochastics,238,238,238,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2017,fdcouk_mirror,schochastics,241,229,229,0,0,0,0,0,12,0
+Soccer/Denmark Superliga,2018,fdcouk_mirror,schochastics,262,250,250,0,0,0,0,0,12,0
+Soccer/Denmark Superliga,2019,fdcouk_mirror,schochastics,251,243,243,0,0,0,0,0,8,0
+Soccer/Denmark Superliga,2020,fdcouk_mirror,schochastics,181,181,181,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2021,fdcouk_mirror,schochastics,217,217,216,0,1,0,0,0,0,0
+Soccer/Denmark Superliga,2022,fdcouk_mirror,schochastics,193,193,193,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2023,fdcouk_mirror,schochastics,193,193,193,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2024,fdcouk_mirror,schochastics,193,193,193,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2025,fdcouk_mirror,schochastics,198,136,135,0,0,0,0,18,45,1
+Soccer/Denmark Superliga,2014,fdcouk_mirror,wfr_fbref,192,102,102,0,0,0,0,0,90,0
+Soccer/Denmark Superliga,2015,fdcouk_mirror,wfr_fbref,203,203,202,0,1,0,0,0,0,0
+Soccer/Denmark Superliga,2016,fdcouk_mirror,wfr_fbref,238,238,238,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2017,fdcouk_mirror,wfr_fbref,241,229,229,0,0,0,0,0,12,0
+Soccer/Denmark Superliga,2018,fdcouk_mirror,wfr_fbref,262,258,258,0,0,0,0,0,4,0
+Soccer/Denmark Superliga,2019,fdcouk_mirror,wfr_fbref,251,251,251,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2020,fdcouk_mirror,wfr_fbref,181,181,181,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2021,fdcouk_mirror,wfr_fbref,217,216,216,0,0,0,0,0,1,0
+Soccer/Denmark Superliga,2022,fdcouk_mirror,wfr_fbref,193,192,192,0,0,0,0,0,1,0
+Soccer/Denmark Superliga,2023,fdcouk_mirror,wfr_fbref,193,91,91,0,0,0,0,17,85,0
+Soccer/Denmark Superliga,2024,fdcouk_mirror,wfr_fbref,193,102,102,0,0,0,0,15,76,0
+Soccer/Denmark Superliga,2025,fdcouk_mirror,wfr_fbref,198,139,138,0,0,0,0,0,60,1
+Soccer/Denmark Superliga,2023,of_europe,schochastics,102,193,102,0,0,0,0,0,0,91
+Soccer/Denmark Superliga,2024,of_europe,schochastics,193,193,193,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2025,of_europe,schochastics,90,136,90,0,0,0,0,0,0,46
+Soccer/Denmark Superliga,2023,of_europe,wfr_fbref,102,91,0,0,0,0,0,17,85,91
+Soccer/Denmark Superliga,2024,of_europe,wfr_fbref,193,102,102,0,0,0,0,15,76,0
+Soccer/Denmark Superliga,2025,of_europe,wfr_fbref,90,139,90,0,0,0,0,0,0,49
+Soccer/Denmark Superliga,2014,schochastics,wfr_fbref,192,102,102,0,0,0,0,0,90,0
+Soccer/Denmark Superliga,2015,schochastics,wfr_fbref,203,203,202,0,1,0,0,0,0,0
+Soccer/Denmark Superliga,2016,schochastics,wfr_fbref,238,238,238,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2017,schochastics,wfr_fbref,229,229,229,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2018,schochastics,wfr_fbref,250,258,250,0,0,0,0,0,0,8
+Soccer/Denmark Superliga,2019,schochastics,wfr_fbref,243,251,243,0,0,0,0,0,0,8
+Soccer/Denmark Superliga,2020,schochastics,wfr_fbref,181,181,181,0,0,0,0,0,0,0
+Soccer/Denmark Superliga,2021,schochastics,wfr_fbref,217,216,216,0,0,0,0,0,1,0
+Soccer/Denmark Superliga,2022,schochastics,wfr_fbref,193,192,192,0,0,0,0,0,1,0
+Soccer/Denmark Superliga,2023,schochastics,wfr_fbref,193,91,91,0,0,0,0,17,85,0
+Soccer/Denmark Superliga,2024,schochastics,wfr_fbref,193,102,102,0,0,0,0,15,76,0
+Soccer/Denmark Superliga,2025,schochastics,wfr_fbref,136,139,131,0,0,0,0,0,5,8
+Soccer/EFL Championship,2017,engsoccerdata,fdcouk_mirror,566,566,566,0,0,0,0,0,0,0
+Soccer/EFL Championship,2017,engsoccerdata,wfr_fbref,566,569,566,0,0,0,0,0,0,3
+Soccer/EFL Championship,2017,fdcouk_mirror,wfr_fbref,566,569,566,0,0,0,0,0,0,3
+Soccer/Egyptian Premier League,2013,of_world,schochastics,19,155,19,0,0,0,0,0,0,136
+Soccer/Egyptian Premier League,2014,of_world,schochastics,353,349,348,0,0,1,0,0,4,0
+Soccer/Egyptian Premier League,2015,of_world,schochastics,325,325,325,0,0,0,0,0,0,0
+Soccer/Egyptian Premier League,2016,of_world,schochastics,367,367,367,1,0,0,0,0,0,0
+Soccer/Egyptian Premier League,2017,of_world,schochastics,296,296,295,3,0,1,0,0,0,0
+Soccer/Egyptian Premier League,2018,of_world,schochastics,312,314,307,0,0,5,0,0,0,2
+Soccer/Egyptian Premier League,2019,of_world,schochastics,159,247,155,0,0,2,0,0,2,90
+Soccer/Egyptian Premier League,2020,of_world,schochastics,36,252,36,0,0,0,0,0,0,216
+Soccer/Egyptian Premier League,2021,of_world,schochastics,337,337,335,0,0,2,0,0,0,0
+Soccer/Egyptian Premier League,2022,of_world,schochastics,329,329,329,0,0,0,0,0,0,0
+Soccer/Egyptian Premier League,2023,of_world,schochastics,299,299,298,0,0,1,0,0,0,0
+Soccer/Eredivisie,2011,engsoccerdata,fdcouk_mirror,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,engsoccerdata,fdcouk_mirror,315,315,315,1,0,0,0,0,0,0
+Soccer/Eredivisie,2013,engsoccerdata,fdcouk_mirror,306,306,306,0,0,0,0,0,0,0
+Soccer/Eredivisie,2014,engsoccerdata,fdcouk_mirror,297,297,297,0,0,0,0,0,0,0
+Soccer/Eredivisie,2015,engsoccerdata,fdcouk_mirror,306,306,306,0,0,0,0,0,0,0
+Soccer/Eredivisie,2016,engsoccerdata,fdcouk_mirror,306,306,306,0,0,0,0,0,0,0
+Soccer/Eredivisie,2017,engsoccerdata,fdcouk_mirror,313,313,313,0,0,0,0,0,0,0
+Soccer/Eredivisie,2011,engsoccerdata,schochastics,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,engsoccerdata,schochastics,315,321,315,0,0,0,0,0,0,6
+Soccer/Eredivisie,2013,engsoccerdata,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2014,engsoccerdata,schochastics,297,303,297,0,0,0,0,0,0,6
+Soccer/Eredivisie,2015,engsoccerdata,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2016,engsoccerdata,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2017,engsoccerdata,schochastics,313,319,313,0,0,0,0,0,0,6
+Soccer/Eredivisie,2011,engsoccerdata,wfr_fbref,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,engsoccerdata,wfr_fbref,315,315,315,0,0,0,0,0,0,0
+Soccer/Eredivisie,2013,engsoccerdata,wfr_fbref,306,306,306,0,0,0,0,0,0,0
+Soccer/Eredivisie,2014,engsoccerdata,wfr_fbref,297,297,297,0,0,0,0,0,0,0
+Soccer/Eredivisie,2015,engsoccerdata,wfr_fbref,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2016,engsoccerdata,wfr_fbref,306,328,306,0,0,0,0,0,0,22
+Soccer/Eredivisie,2017,engsoccerdata,wfr_fbref,313,334,313,0,0,0,0,0,0,21
+Soccer/Eredivisie,2011,fdcouk_mirror,schochastics,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,fdcouk_mirror,schochastics,315,321,315,1,0,0,0,0,0,6
+Soccer/Eredivisie,2013,fdcouk_mirror,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2014,fdcouk_mirror,schochastics,297,303,297,0,0,0,0,0,0,6
+Soccer/Eredivisie,2015,fdcouk_mirror,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2016,fdcouk_mirror,schochastics,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2017,fdcouk_mirror,schochastics,313,319,313,0,0,0,0,0,0,6
+Soccer/Eredivisie,2011,fdcouk_mirror,wfr_fbref,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,fdcouk_mirror,wfr_fbref,315,315,315,1,0,0,0,0,0,0
+Soccer/Eredivisie,2013,fdcouk_mirror,wfr_fbref,306,306,306,0,0,0,0,0,0,0
+Soccer/Eredivisie,2014,fdcouk_mirror,wfr_fbref,297,297,297,0,0,0,0,0,0,0
+Soccer/Eredivisie,2015,fdcouk_mirror,wfr_fbref,306,312,306,0,0,0,0,0,0,6
+Soccer/Eredivisie,2016,fdcouk_mirror,wfr_fbref,306,328,306,0,0,0,0,0,0,22
+Soccer/Eredivisie,2017,fdcouk_mirror,wfr_fbref,313,334,313,0,0,0,0,0,0,21
+Soccer/Eredivisie,2011,schochastics,wfr_fbref,9,9,9,0,0,0,0,0,0,0
+Soccer/Eredivisie,2012,schochastics,wfr_fbref,321,315,315,0,0,0,0,0,6,0
+Soccer/Eredivisie,2013,schochastics,wfr_fbref,312,306,306,0,0,0,0,0,6,0
+Soccer/Eredivisie,2014,schochastics,wfr_fbref,303,297,297,0,0,0,0,0,6,0
+Soccer/Eredivisie,2015,schochastics,wfr_fbref,312,312,312,0,0,0,0,0,0,0
+Soccer/Eredivisie,2016,schochastics,wfr_fbref,312,328,312,0,0,0,0,0,0,16
+Soccer/Eredivisie,2017,schochastics,wfr_fbref,319,334,318,0,0,0,0,0,1,16
+Soccer/K League 1,2014,schochastics,wfr_fbref,228,230,228,0,0,0,0,0,0,2
+Soccer/K League 1,2015,schochastics,wfr_fbref,228,230,228,0,0,0,0,0,0,2
+Soccer/K League 1,2016,schochastics,wfr_fbref,228,230,228,0,0,0,0,0,0,2
+Soccer/K League 1,2017,schochastics,wfr_fbref,228,229,227,0,1,0,0,0,0,1
+Soccer/K League 1,2018,schochastics,wfr_fbref,228,230,228,0,0,0,0,0,0,2
+Soccer/K League 1,2019,schochastics,wfr_fbref,228,230,228,0,0,0,0,0,0,2
+Soccer/K League 1,2020,schochastics,wfr_fbref,162,162,162,0,0,0,0,0,0,0
+Soccer/K League 1,2021,schochastics,wfr_fbref,228,229,227,0,0,0,0,0,1,2
+Soccer/K League 1,2022,schochastics,wfr_fbref,228,232,228,0,0,0,0,0,0,4
+Soccer/K League 1,2023,schochastics,wfr_fbref,228,228,228,0,0,0,0,0,0,0
+Soccer/K League 1,2024,schochastics,wfr_fbref,228,228,228,0,0,0,0,0,0,0
+Soccer/K League 1,2025,schochastics,wfr_fbref,180,174,174,0,0,0,0,0,6,0
+Soccer/Kazakhstan Premier League,2023,of_world,schochastics,182,182,182,0,0,0,0,0,0,0
+Soccer/Kazakhstan Premier League,2024,of_world,schochastics,156,156,156,0,0,0,0,0,0,0
+Soccer/Kazakhstan Premier League,2025,of_world,schochastics,14,160,12,0,0,0,0,2,0,148
+Soccer/La Liga,2011,engsoccerdata,fdcouk_mirror,9,9,5,0,0,0,0,4,0,4
+Soccer/La Liga,2011,engsoccerdata,schochastics,9,9,7,0,0,0,0,2,0,2
+Soccer/La Liga,2011,engsoccerdata,wfr_fbref,9,9,6,0,0,0,0,3,0,3
+Soccer/La Liga,2011,fdcouk_mirror,schochastics,9,9,5,0,0,0,0,4,0,4
+Soccer/La Liga,2011,fdcouk_mirror,wfr_fbref,9,9,5,0,0,0,0,4,0,4
+Soccer/La Liga,2011,schochastics,wfr_fbref,9,9,7,0,0,0,0,2,0,2
+Soccer/Liga MX,2012,of_world,schochastics,334,204,204,169,0,0,0,130,0,0
+Soccer/Liga MX,2013,of_world,schochastics,334,202,202,179,0,0,0,132,0,0
+Soccer/Liga MX,2014,of_world,schochastics,334,198,198,177,0,0,0,136,0,0
+Soccer/Liga MX,2015,of_world,schochastics,334,194,193,181,0,1,0,140,0,1
+Soccer/Liga MX,2016,of_world,schochastics,334,198,198,189,0,0,0,136,0,0
+Soccer/Liga MX,2017,of_world,schochastics,334,192,192,178,0,0,0,142,0,0
+Soccer/Liga MX,2014,of_world,wfr_fbref,334,167,166,0,1,0,0,17,150,0
+Soccer/Liga MX,2015,of_world,wfr_fbref,334,333,330,0,1,2,0,0,1,2
+Soccer/Liga MX,2016,of_world,wfr_fbref,334,333,333,0,0,0,0,0,1,0
+Soccer/Liga MX,2017,of_world,wfr_fbref,334,334,334,0,0,0,0,0,0,0
+Soccer/Liga MX,2014,schochastics,wfr_fbref,198,167,95,87,0,0,0,13,90,72
+Soccer/Liga MX,2015,schochastics,wfr_fbref,194,333,193,181,1,0,0,0,0,139
+Soccer/Liga MX,2016,schochastics,wfr_fbref,198,333,198,189,0,0,0,0,0,135
+Soccer/Liga MX,2017,schochastics,wfr_fbref,192,334,192,178,0,0,0,0,0,142
+Soccer/Ligue 1,2011,engsoccerdata,fdcouk_mirror,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,engsoccerdata,fdcouk_mirror,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,engsoccerdata,fdcouk_mirror,379,379,378,0,1,0,0,0,0,0
+Soccer/Ligue 1,2011,engsoccerdata,schochastics,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,engsoccerdata,schochastics,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,engsoccerdata,schochastics,379,379,379,0,0,0,0,0,0,0
+Soccer/Ligue 1,2011,engsoccerdata,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,engsoccerdata,wfr_fbref,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,engsoccerdata,wfr_fbref,379,378,378,0,0,0,0,0,1,0
+Soccer/Ligue 1,2011,fdcouk_mirror,schochastics,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,fdcouk_mirror,schochastics,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,fdcouk_mirror,schochastics,379,379,378,0,1,0,0,0,0,0
+Soccer/Ligue 1,2011,fdcouk_mirror,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,fdcouk_mirror,wfr_fbref,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,fdcouk_mirror,wfr_fbref,379,378,378,0,0,0,0,0,1,0
+Soccer/Ligue 1,2011,schochastics,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Ligue 1,2012,schochastics,wfr_fbref,380,380,380,0,0,0,0,0,0,0
+Soccer/Ligue 1,2013,schochastics,wfr_fbref,379,378,378,0,0,0,0,0,1,0
+Soccer/MLS,2012,engsoccerdata,fdcouk_mirror,338,338,338,198,0,0,0,0,0,0
+Soccer/MLS,2013,engsoccerdata,fdcouk_mirror,338,338,334,172,3,1,0,0,0,0
+Soccer/MLS,2014,engsoccerdata,fdcouk_mirror,337,338,335,174,2,0,0,0,0,1
+Soccer/MLS,2015,engsoccerdata,fdcouk_mirror,357,357,353,261,4,0,0,0,0,0
+Soccer/MLS,2016,engsoccerdata,fdcouk_mirror,357,357,356,246,1,0,0,0,0,0
+Soccer/MLS,2012,engsoccerdata,of_world,338,338,338,72,0,0,0,0,0,0
+Soccer/MLS,2013,engsoccerdata,of_world,338,338,338,74,0,0,0,0,0,0
+Soccer/MLS,2014,engsoccerdata,of_world,337,338,336,71,1,0,0,0,0,1
+Soccer/MLS,2015,engsoccerdata,of_world,357,357,355,0,2,0,0,0,0,0
+Soccer/MLS,2016,engsoccerdata,of_world,357,357,357,0,0,0,0,0,0,0
+Soccer/MLS,2012,engsoccerdata,schochastics,338,338,338,205,0,0,0,0,0,0
+Soccer/MLS,2013,engsoccerdata,schochastics,338,338,338,181,0,0,0,0,0,0
+Soccer/MLS,2014,engsoccerdata,schochastics,337,338,336,184,1,0,0,0,0,1
+Soccer/MLS,2015,engsoccerdata,schochastics,357,357,355,282,2,0,0,0,0,0
+Soccer/MLS,2016,engsoccerdata,schochastics,357,357,357,260,0,0,0,0,0,0
+Soccer/MLS,2012,engsoccerdata,wfr_fbref,338,338,338,71,0,0,0,0,0,0
+Soccer/MLS,2013,engsoccerdata,wfr_fbref,338,337,337,74,0,0,0,0,1,0
+Soccer/MLS,2014,engsoccerdata,wfr_fbref,337,338,336,71,1,0,0,0,0,1
+Soccer/MLS,2015,engsoccerdata,wfr_fbref,357,355,353,0,2,0,0,0,2,0
+Soccer/MLS,2016,engsoccerdata,wfr_fbref,357,355,355,0,0,0,0,0,2,0
+Soccer/MLS,2012,fdcouk_mirror,of_world,338,338,338,270,0,0,0,0,0,0
+Soccer/MLS,2013,fdcouk_mirror,of_world,338,338,334,246,3,1,0,0,0,0
+Soccer/MLS,2014,fdcouk_mirror,of_world,338,338,337,243,1,0,0,0,0,0
+Soccer/MLS,2015,fdcouk_mirror,of_world,357,357,355,263,2,0,0,0,0,0
+Soccer/MLS,2016,fdcouk_mirror,of_world,357,357,356,246,1,0,0,0,0,0
+Soccer/MLS,2017,fdcouk_mirror,of_world,391,391,390,282,1,0,0,0,0,0
+Soccer/MLS,2018,fdcouk_mirror,of_world,408,408,406,278,2,0,0,0,0,0
+Soccer/MLS,2019,fdcouk_mirror,of_world,421,421,418,290,3,0,0,0,0,0
+Soccer/MLS,2012,fdcouk_mirror,schochastics,338,338,338,7,0,0,0,0,0,0
+Soccer/MLS,2013,fdcouk_mirror,schochastics,338,338,334,6,3,1,0,0,0,0
+Soccer/MLS,2014,fdcouk_mirror,schochastics,338,338,337,10,1,0,0,0,0,0
+Soccer/MLS,2015,fdcouk_mirror,schochastics,357,357,355,20,2,0,0,0,0,0
+Soccer/MLS,2016,fdcouk_mirror,schochastics,357,357,356,13,1,0,0,0,0,0
+Soccer/MLS,2017,fdcouk_mirror,schochastics,391,391,390,14,1,0,0,0,0,0
+Soccer/MLS,2018,fdcouk_mirror,schochastics,408,408,406,15,2,0,0,0,0,0
+Soccer/MLS,2019,fdcouk_mirror,schochastics,421,421,418,27,3,0,0,0,0,0
+Soccer/MLS,2012,fdcouk_mirror,wfr_fbref,338,338,338,269,0,0,0,0,0,0
+Soccer/MLS,2013,fdcouk_mirror,wfr_fbref,338,337,333,246,3,1,0,0,1,0
+Soccer/MLS,2014,fdcouk_mirror,wfr_fbref,338,338,337,243,1,0,0,0,0,0
+Soccer/MLS,2015,fdcouk_mirror,wfr_fbref,357,355,354,262,1,0,0,0,2,0
+Soccer/MLS,2016,fdcouk_mirror,wfr_fbref,357,355,354,245,1,0,0,0,2,0
+Soccer/MLS,2017,fdcouk_mirror,wfr_fbref,391,390,389,281,1,0,0,0,1,0
+Soccer/MLS,2018,fdcouk_mirror,wfr_fbref,408,406,406,278,0,0,0,0,2,0
+Soccer/MLS,2019,fdcouk_mirror,wfr_fbref,421,421,418,290,3,0,0,0,0,0
+Soccer/MLS,2012,of_world,schochastics,338,338,338,277,0,0,0,0,0,0
+Soccer/MLS,2013,of_world,schochastics,338,338,338,255,0,0,0,0,0,0
+Soccer/MLS,2014,of_world,schochastics,338,338,338,253,0,0,0,0,0,0
+Soccer/MLS,2015,of_world,schochastics,357,357,357,284,0,0,0,0,0,0
+Soccer/MLS,2016,of_world,schochastics,357,357,357,260,0,0,0,0,0,0
+Soccer/MLS,2017,of_world,schochastics,391,391,391,297,0,0,0,0,0,0
+Soccer/MLS,2018,of_world,schochastics,408,408,408,295,0,0,0,0,0,0
+Soccer/MLS,2019,of_world,schochastics,421,421,421,318,0,0,0,0,0,0
+Soccer/MLS,2012,of_world,wfr_fbref,338,338,338,1,0,0,0,0,0,0
+Soccer/MLS,2013,of_world,wfr_fbref,338,337,337,0,0,0,0,0,1,0
+Soccer/MLS,2014,of_world,wfr_fbref,338,338,338,0,0,0,0,0,0,0
+Soccer/MLS,2015,of_world,wfr_fbref,357,355,355,0,0,0,0,0,2,0
+Soccer/MLS,2016,of_world,wfr_fbref,357,355,355,0,0,0,0,0,2,0
+Soccer/MLS,2017,of_world,wfr_fbref,391,390,390,0,0,0,0,0,1,0
+Soccer/MLS,2018,of_world,wfr_fbref,408,406,406,0,0,0,0,0,2,0
+Soccer/MLS,2019,of_world,wfr_fbref,421,421,421,0,0,0,0,0,0,0
+Soccer/MLS,2012,schochastics,wfr_fbref,338,338,338,276,0,0,0,0,0,0
+Soccer/MLS,2013,schochastics,wfr_fbref,338,337,337,255,0,0,0,0,1,0
+Soccer/MLS,2014,schochastics,wfr_fbref,338,338,338,253,0,0,0,0,0,0
+Soccer/MLS,2015,schochastics,wfr_fbref,357,355,355,282,0,0,0,0,2,0
+Soccer/MLS,2016,schochastics,wfr_fbref,357,355,355,259,0,0,0,0,2,0
+Soccer/MLS,2017,schochastics,wfr_fbref,391,390,390,296,0,0,0,0,1,0
+Soccer/MLS,2018,schochastics,wfr_fbref,408,406,406,293,0,0,0,0,2,0
+Soccer/MLS,2019,schochastics,wfr_fbref,421,421,421,318,0,0,0,0,0,0
+Soccer/Saudi Pro League,2024,of_world,schochastics,117,253,117,0,0,0,0,0,0,136
+Soccer/Saudi Pro League,2025,of_world,schochastics,150,213,150,0,0,0,0,0,0,63
+Soccer/Saudi Pro League,2024,of_world,wfr_fbref,117,253,117,0,0,0,0,0,0,136
+Soccer/Saudi Pro League,2025,of_world,wfr_fbref,150,188,149,0,0,0,0,0,1,39
+Soccer/Saudi Pro League,2019,schochastics,wfr_fbref,222,222,222,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2020,schochastics,wfr_fbref,221,221,221,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2021,schochastics,wfr_fbref,271,271,271,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2022,schochastics,wfr_fbref,212,212,212,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2023,schochastics,wfr_fbref,324,324,324,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2024,schochastics,wfr_fbref,253,253,253,0,0,0,0,0,0,0
+Soccer/Saudi Pro League,2025,schochastics,wfr_fbref,213,188,188,0,0,0,0,3,22,0
+Soccer/Serie A,2011,engsoccerdata,fdcouk_mirror,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,engsoccerdata,fdcouk_mirror,400,400,400,1,0,0,0,0,0,0
+Soccer/Serie A,2011,engsoccerdata,schochastics,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,engsoccerdata,schochastics,400,400,400,0,0,0,0,0,0,0
+Soccer/Serie A,2011,engsoccerdata,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,engsoccerdata,wfr_fbref,400,399,398,0,0,0,0,0,2,1
+Soccer/Serie A,2011,fdcouk_mirror,schochastics,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,fdcouk_mirror,schochastics,400,400,400,1,0,0,0,0,0,0
+Soccer/Serie A,2011,fdcouk_mirror,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,fdcouk_mirror,wfr_fbref,400,399,398,1,0,0,0,0,2,1
+Soccer/Serie A,2011,schochastics,wfr_fbref,20,20,20,0,0,0,0,0,0,0
+Soccer/Serie A,2012,schochastics,wfr_fbref,400,399,398,0,0,0,0,0,2,1
+Soccer/Uganda Premier League,2023,of_world,schochastics,104,209,104,4,0,0,0,0,0,105
+Soccer/Uganda Premier League,2024,of_world,schochastics,225,225,225,0,0,0,0,0,0,0
+Soccer/Uganda Premier League,2025,of_world,schochastics,224,136,135,0,1,0,0,30,58,0
+Soccer/Venezuela Primera Division,2014,schochastics,wfr_fbref,320,152,152,29,0,0,0,17,151,0
+Soccer/Venezuela Primera Division,2015,schochastics,wfr_fbref,371,372,351,70,0,0,0,0,20,21
+Soccer/Venezuela Primera Division,2016,schochastics,wfr_fbref,410,408,407,88,1,0,0,0,2,0
+Soccer/Venezuela Primera Division,2017,schochastics,wfr_fbref,336,331,331,74,0,0,0,0,5,0
+Soccer/Venezuela Primera Division,2018,schochastics,wfr_fbref,336,336,336,121,0,0,0,0,0,0
+Soccer/Venezuela Primera Division,2019,schochastics,wfr_fbref,391,384,384,25,0,0,0,0,7,0
+Soccer/Venezuela Primera Division,2020,schochastics,wfr_fbref,130,130,130,63,0,0,0,0,0,0
+Soccer/Venezuela Primera Division,2021,schochastics,wfr_fbref,303,301,301,167,0,0,0,0,2,0
+Soccer/Venezuela Primera Division,2022,schochastics,wfr_fbref,277,276,276,136,0,0,0,0,1,0
+Soccer/Venezuela Primera Division,2023,schochastics,wfr_fbref,195,222,194,99,0,0,0,0,1,28
+Soccer/Venezuela Primera Division,2025,schochastics,wfr_fbref,178,186,171,54,0,0,0,0,7,15

@@ -1,0 +1,19 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Basketball/Czech women's 1. liga,2011,cbf,12,2011-12-17,2011-12-18,FINAL_INCL_OT:12
+Basketball/Czech women's 1. liga,2012,cbf,167,2012-01-14,2012-12-16,FINAL_INCL_OT:167
+Basketball/Czech women's 1. liga,2013,cbf,177,2013-01-12,2013-12-22,FINAL_INCL_OT:177
+Basketball/Czech women's 1. liga,2014,cbf,157,2014-01-18,2014-12-14,FINAL_INCL_OT:157
+Basketball/Czech women's 1. liga,2015,cbf,167,2015-01-10,2015-12-13,FINAL_INCL_OT:167
+Basketball/Czech women's 1. liga,2016,cbf,166,2016-01-09,2016-12-18,FINAL_INCL_OT:166
+Basketball/Czech women's 1. liga,2017,cbf,155,2017-01-14,2017-12-20,FINAL_INCL_OT:155
+Basketball/Czech women's 1. liga,2018,cbf,165,2018-01-12,2018-12-16,FINAL_INCL_OT:165
+Basketball/Czech women's 1. liga,2019,cbf,161,2019-01-12,2019-12-15,FINAL_INCL_OT:161
+Basketball/Czech women's 1. liga,2020,cbf,66,2020-01-18,2020-10-04,FINAL_INCL_OT:66
+Basketball/Czech women's 1. liga,2021,cbf,63,2021-09-25,2021-12-12,FINAL_INCL_OT:63
+Basketball/Czech women's 1. liga,2022,cbf,156,2022-01-08,2022-12-04,FINAL_INCL_OT:156
+Basketball/Czech women's 1. liga,2023,cbf,145,2023-01-07,2023-12-10,FINAL_INCL_OT:145
+Basketball/Lithuania NKL,2011,nkl,16,2011-12-16,2011-12-17,FINAL_INCL_OT:16
+Basketball/Lithuania NKL,2012,nkl,399,2012-01-06,2012-12-22,FINAL_INCL_OT:399
+Basketball/Lithuania NKL,2013,nkl,281,2013-01-10,2013-12-21,FINAL_INCL_OT:281
+Basketball/Lithuania NKL,2014,nkl,282,2014-01-10,2014-12-20,FINAL_INCL_OT:282
+Basketball/Lithuania NKL,2015,nkl,292,2015-01-09,2015-12-30,FINAL_INCL_OT:292

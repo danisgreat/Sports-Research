@@ -1,0 +1,929 @@
+card_id,date,comp,home,away,family,side,line,result,p,p_push,p_dec,synthetic_side,basis
+P-002,2026-07-29,MLB,Miami Marlins,Philadelphia Phillies,HANDICAP,AWAY,-1.50000,LOSS,0.38734,0.00000,0.38734,1,walk-forward game state
+P-002,2026-07-29,MLB,Miami Marlins,Philadelphia Phillies,HANDICAP,HOME,1.50000,WIN,0.61266,0.00000,0.61266,0,walk-forward game state
+P-002,2026-07-29,MLB,Miami Marlins,Philadelphia Phillies,TOTAL,OVER,7.50000,WIN,0.50302,0.00000,0.50302,0,walk-forward game state
+P-002,2026-07-29,MLB,Miami Marlins,Philadelphia Phillies,TOTAL,UNDER,7.50000,LOSS,0.49698,0.00000,0.49698,0,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,HANDICAP,HOME,-1.50000,LOSS,0.38098,0.00000,0.38098,1,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,HANDICAP,AWAY,1.50000,WIN,0.61902,0.00000,0.61902,0,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,TOTAL,OVER,8.00000,LOSS,0.41495,0.07909,0.45059,0,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,TOTAL,UNDER,8.00000,WIN,0.50595,0.07909,0.54941,0,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,WINNER,AWAY,0.00000,LOSS,0.42757,0.00000,0.42757,1,walk-forward game state
+P-005,2026-07-30,MLB,Tampa Bay Rays,Texas Rangers,WINNER,HOME,0.00000,WIN,0.57243,0.00000,0.57243,0,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,HANDICAP,HOME,-1.50000,LOSS,0.33494,0.00000,0.33494,1,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,HANDICAP,AWAY,1.50000,WIN,0.66506,0.00000,0.66506,0,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,TOTAL,OVER,8.50000,LOSS,0.44562,0.00000,0.44562,0,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,TOTAL,UNDER,8.50000,WIN,0.55438,0.00000,0.55438,0,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,WINNER,AWAY,0.00000,WIN,0.48559,0.00000,0.48559,1,walk-forward game state
+P-008,2026-07-31,MLB,Chicago Cubs,New York Yankees,WINNER,HOME,0.00000,LOSS,0.51441,0.00000,0.51441,0,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,HANDICAP,HOME,-1.50000,WIN,0.34331,0.00000,0.34331,1,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,HANDICAP,AWAY,1.50000,LOSS,0.65669,0.00000,0.65669,0,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,TOTAL,OVER,7.50000,LOSS,0.50888,0.00000,0.50888,0,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,TOTAL,UNDER,7.50000,WIN,0.49112,0.00000,0.49112,0,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,WINNER,AWAY,0.00000,LOSS,0.47321,0.00000,0.47321,1,walk-forward game state
+P-011,2026-08-02,MLB,Cleveland Guardians,Arizona Diamondbacks,WINNER,HOME,0.00000,WIN,0.52679,0.00000,0.52679,0,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,HANDICAP,AWAY,-1.50000,LOSS,0.35164,0.00000,0.35164,1,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,HANDICAP,HOME,1.50000,WIN,0.64836,0.00000,0.64836,0,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,TOTAL,OVER,7.50000,LOSS,0.58504,0.00000,0.58504,0,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,TOTAL,UNDER,7.50000,WIN,0.41496,0.00000,0.41496,1,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,TOTAL,OVER,9.50000,LOSS,0.40933,0.00000,0.40933,1,walk-forward game state
+P-014,2026-08-03,MLB,Arizona Diamondbacks,San Diego Padres,TOTAL,UNDER,9.50000,WIN,0.59067,0.00000,0.59067,0,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,AWAY,-0.50000,LOSS,0.41507,0.00000,0.41507,1,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,HOME,-2.50000,LOSS,0.35217,0.00000,0.35217,1,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,HOME,0.50000,WIN,0.58493,0.00000,0.58493,0,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,AWAY,2.50000,WIN,0.64783,0.00000,0.64783,0,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,OVER,11.00000,LOSS,0.40416,0.08649,0.44243,1,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,UNDER,11.00000,WIN,0.50935,0.08649,0.55757,0,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,OVER,8.50000,LOSS,0.64039,0.00000,0.64039,0,walk-forward game state
+P-016,2026-08-04,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,UNDER,8.50000,WIN,0.35961,0.00000,0.35961,1,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,HANDICAP,HOME,-2.50000,LOSS,0.30972,0.00000,0.30972,1,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,HANDICAP,AWAY,2.50000,WIN,0.69028,0.00000,0.69028,0,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,TOTAL,OVER,11.00000,LOSS,0.23059,0.07600,0.24955,1,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,TOTAL,UNDER,11.00000,WIN,0.69341,0.07600,0.75045,0,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,TOTAL,OVER,8.50000,LOSS,0.47168,0.00000,0.47168,0,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,TOTAL,UNDER,8.50000,WIN,0.52832,0.00000,0.52832,1,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,WINNER,AWAY,0.00000,WIN,0.40997,0.00000,0.40997,1,walk-forward game state
+P-022,2026-08-06,MLB,Baltimore Orioles,Los Angeles Angels,WINNER,HOME,0.00000,LOSS,0.59003,0.00000,0.59003,0,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,HANDICAP,AWAY,1.50000,LOSS,0.61850,0.00000,0.61850,0,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,HANDICAP,HOME,1.50000,WIN,0.64722,0.00000,0.64722,0,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,TOTAL,OVER,10.50000,LOSS,0.39227,0.00000,0.39227,1,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,TOTAL,UNDER,10.50000,WIN,0.60773,0.00000,0.60773,0,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,TOTAL,OVER,8.00000,PUSH,0.55923,0.07411,0.60400,0,walk-forward game state
+P-033,2026-08-09,MLB,Washington Nationals,Cincinnati Reds,TOTAL,UNDER,8.00000,PUSH,0.36665,0.07411,0.39600,1,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,HANDICAP,AWAY,1.50000,LOSS,0.65288,0.00000,0.65288,0,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,HANDICAP,HOME,1.50000,WIN,0.62115,0.00000,0.62115,0,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,TOTAL,OVER,7.00000,WIN,0.59655,0.10485,0.66642,0,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,TOTAL,UNDER,7.00000,LOSS,0.29861,0.10485,0.33358,1,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,TOTAL,OVER,9.50000,WIN,0.42159,0.00000,0.42159,1,walk-forward game state
+P-034,2026-08-10,MLB,Minnesota Twins,Baltimore Orioles,TOTAL,UNDER,9.50000,LOSS,0.57841,0.00000,0.57841,0,walk-forward game state
+P-036,2026-08-13,MLB,Minnesota Twins,Philadelphia Phillies,TOTAL,OVER,8.50000,LOSS,0.49167,0.00000,0.49167,0,walk-forward game state
+P-036,2026-08-13,MLB,Minnesota Twins,Philadelphia Phillies,TOTAL,UNDER,8.50000,WIN,0.50833,0.00000,0.50833,0,walk-forward game state
+P-036,2026-08-13,MLB,Minnesota Twins,Philadelphia Phillies,WINNER,AWAY,0.00000,WIN,0.52040,0.00000,0.52040,0,walk-forward game state
+P-036,2026-08-13,MLB,Minnesota Twins,Philadelphia Phillies,WINNER,HOME,0.00000,LOSS,0.47960,0.00000,0.47960,0,walk-forward game state
+P-043,2026-08-14,MLB,Chicago Cubs,St. Louis Cardinals,HANDICAP,HOME,-1.50000,WIN,0.42170,0.00000,0.42170,0,walk-forward game state
+P-043,2026-08-14,MLB,Chicago Cubs,St. Louis Cardinals,HANDICAP,AWAY,1.50000,LOSS,0.57830,0.00000,0.57830,0,walk-forward game state
+P-043,2026-08-14,MLB,Chicago Cubs,St. Louis Cardinals,TOTAL,OVER,8.00000,LOSS,0.45861,0.07852,0.49768,0,walk-forward game state
+P-043,2026-08-14,MLB,Chicago Cubs,St. Louis Cardinals,TOTAL,UNDER,8.00000,WIN,0.46287,0.07852,0.50232,0,walk-forward game state
+P-049,2026-08-16,KBO,KIA Tigers,Doosan Bears,TOTAL,OVER,8.50000,LOSS,0.58584,0.00000,0.58584,0,walk-forward game state
+P-049,2026-08-16,KBO,KIA Tigers,Doosan Bears,TOTAL,UNDER,8.50000,WIN,0.41416,0.00000,0.41416,0,walk-forward game state
+P-049,2026-08-16,KBO,KIA Tigers,Doosan Bears,WINNER,AWAY,0.00000,LOSS,0.48816,0.01983,0.49804,0,walk-forward game state
+P-049,2026-08-16,KBO,KIA Tigers,Doosan Bears,WINNER,HOME,0.00000,WIN,0.49201,0.01983,0.50196,0,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,HANDICAP,HOME,-0.50000,WIN,0.57833,0.00000,0.57833,0,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,HANDICAP,HOME,-1.50000,WIN,0.40209,0.00000,0.40209,1,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,HANDICAP,AWAY,0.50000,LOSS,0.42167,0.00000,0.42167,1,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,HANDICAP,AWAY,1.50000,LOSS,0.59791,0.00000,0.59791,0,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,TOTAL,OVER,8.50000,WIN,0.52627,0.00000,0.52627,0,walk-forward game state
+P-052,2026-08-17,MLB,Kansas City Royals,Athletics,TOTAL,UNDER,8.50000,LOSS,0.47373,0.00000,0.47373,0,walk-forward game state
+P-054,2026-08-19,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,HOME,-1.50000,LOSS,0.44523,0.00000,0.44523,1,walk-forward game state
+P-054,2026-08-19,KBO,Lotte Giants,Kiwoom Heroes,HANDICAP,AWAY,1.50000,WIN,0.55477,0.00000,0.55477,0,walk-forward game state
+P-054,2026-08-19,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,OVER,9.50000,LOSS,0.58678,0.00000,0.58678,0,walk-forward game state
+P-054,2026-08-19,KBO,Lotte Giants,Kiwoom Heroes,TOTAL,UNDER,9.50000,WIN,0.41322,0.00000,0.41322,0,walk-forward game state
+P-054,2026-08-19,KBO,Lotte Giants,Kiwoom Heroes,WINNER,HOME,0.00000,WIN,0.57189,0.01747,0.58206,0,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,HANDICAP,AWAY,-1.50000,LOSS,0.39363,0.00000,0.39363,1,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,HANDICAP,HOME,1.50000,WIN,0.60637,0.00000,0.60637,0,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,TOTAL,OVER,8.50000,LOSS,0.52747,0.00000,0.52747,0,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,TOTAL,UNDER,8.50000,WIN,0.47253,0.00000,0.47253,0,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,WINNER,AWAY,0.00000,LOSS,0.49778,0.00000,0.49778,0,walk-forward game state
+P-055,2026-08-19,MLB,Pittsburgh Pirates,Detroit Tigers,WINNER,HOME,0.00000,WIN,0.50222,0.00000,0.50222,1,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,HANDICAP,HOME,-1.50000,LOSS,0.41200,0.00000,0.41200,1,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,HANDICAP,AWAY,1.50000,WIN,0.58800,0.00000,0.58800,0,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,TOTAL,OVER,8.00000,WIN,0.46424,0.07842,0.50374,0,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,TOTAL,UNDER,8.00000,LOSS,0.45734,0.07842,0.49626,0,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,WINNER,AWAY,0.00000,WIN,0.40136,0.00000,0.40136,1,walk-forward game state
+P-056,2026-08-19,MLB,Boston Red Sox,Arizona Diamondbacks,WINNER,HOME,0.00000,LOSS,0.59864,0.00000,0.59864,0,walk-forward game state
+P-059,2026-08-20,MLB,Cincinnati Reds,St. Louis Cardinals,TOTAL,OVER,9.00000,WIN,0.35671,0.09789,0.39542,0,walk-forward game state
+P-059,2026-08-20,MLB,Cincinnati Reds,St. Louis Cardinals,TOTAL,UNDER,9.00000,LOSS,0.54540,0.09789,0.60458,0,walk-forward game state
+P-059,2026-08-20,MLB,Cincinnati Reds,St. Louis Cardinals,WINNER,AWAY,0.00000,WIN,0.49836,0.00000,0.49836,0,walk-forward game state
+P-059,2026-08-20,MLB,Cincinnati Reds,St. Louis Cardinals,WINNER,HOME,0.00000,LOSS,0.50164,0.00000,0.50164,0,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,HANDICAP,AWAY,1.50000,WIN,0.69837,0.00000,0.69837,0,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,HANDICAP,HOME,1.50000,LOSS,0.59744,0.00000,0.59744,0,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,TOTAL,OVER,6.50000,WIN,0.61665,0.00000,0.61665,0,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,TOTAL,UNDER,6.50000,LOSS,0.38335,0.00000,0.38335,1,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,TOTAL,OVER,8.50000,LOSS,0.42200,0.00000,0.42200,1,walk-forward game state
+P-060,2026-08-20,MLB,Baltimore Orioles,New York Yankees,TOTAL,UNDER,8.50000,WIN,0.57800,0.00000,0.57800,0,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,HANDICAP,AWAY,-1.50000,LOSS,0.41127,0.00000,0.41127,1,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,HANDICAP,HOME,1.50000,WIN,0.58873,0.00000,0.58873,0,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,TOTAL,OVER,6.50000,LOSS,0.61381,0.00000,0.61381,0,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,TOTAL,UNDER,6.50000,WIN,0.38619,0.00000,0.38619,1,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,TOTAL,OVER,8.50000,LOSS,0.42746,0.00000,0.42746,1,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,TOTAL,UNDER,8.50000,WIN,0.57254,0.00000,0.57254,0,walk-forward game state
+P-061,2026-08-23,NPB,Chiba Lotte Marines,Hokkaido Nippon-Ham Fighters,WINNER,AWAY,0.00000,LOSS,0.52795,0.02276,0.54025,0,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,HANDICAP,AWAY,1.50000,WIN,0.61209,0.00000,0.61209,0,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,HANDICAP,HOME,1.50000,LOSS,0.68314,0.00000,0.68314,0,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,TOTAL,OVER,7.00000,WIN,0.51857,0.11427,0.58547,0,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,TOTAL,UNDER,7.00000,LOSS,0.36716,0.11427,0.41453,1,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,TOTAL,OVER,9.50000,WIN,0.34190,0.00000,0.34190,1,walk-forward game state
+P-064,2026-08-24,MLB,Chicago White Sox,Texas Rangers,TOTAL,UNDER,9.50000,LOSS,0.65810,0.00000,0.65810,0,walk-forward game state
+P-103,2026-08-24,MLB,Detroit Tigers,Tampa Bay Rays,TOTAL,OVER,7.50000,LOSS,0.52112,0.00000,0.52112,0,walk-forward game state
+P-103,2026-08-24,MLB,Detroit Tigers,Tampa Bay Rays,TOTAL,UNDER,7.50000,WIN,0.47888,0.00000,0.47888,0,walk-forward game state
+P-103,2026-08-24,MLB,Detroit Tigers,Tampa Bay Rays,WINNER,AWAY,0.00000,WIN,0.46382,0.00000,0.46382,0,walk-forward game state
+P-103,2026-08-24,MLB,Detroit Tigers,Tampa Bay Rays,WINNER,HOME,0.00000,LOSS,0.53618,0.00000,0.53618,0,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,HANDICAP,HOME,-1.50000,LOSS,0.37954,0.00000,0.37954,1,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,HANDICAP,AWAY,1.50000,WIN,0.62046,0.00000,0.62046,0,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,TOTAL,OVER,11.00000,LOSS,0.34568,0.08528,0.37791,1,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,TOTAL,UNDER,11.00000,WIN,0.56904,0.08528,0.62209,0,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,TOTAL,OVER,8.50000,LOSS,0.58561,0.00000,0.58561,0,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,TOTAL,UNDER,8.50000,WIN,0.41439,0.00000,0.41439,1,walk-forward game state
+P-067,2026-08-25,KBO,KT Wiz,Doosan Bears,WINNER,HOME,0.00000,LOSS,0.51009,0.01978,0.52039,0,walk-forward game state
+P-068,2026-08-25,KBO,SSG Landers,Hanwha Eagles,HANDICAP,AWAY,-1.50000,LOSS,0.44665,0.00000,0.44665,0,walk-forward game state
+P-068,2026-08-25,KBO,SSG Landers,Hanwha Eagles,HANDICAP,HOME,1.50000,WIN,0.55335,0.00000,0.55335,0,walk-forward game state
+P-068,2026-08-25,KBO,SSG Landers,Hanwha Eagles,TOTAL,OVER,10.50000,LOSS,0.51214,0.00000,0.51214,0,walk-forward game state
+P-068,2026-08-25,KBO,SSG Landers,Hanwha Eagles,TOTAL,UNDER,10.50000,WIN,0.48786,0.00000,0.48786,0,walk-forward game state
+P-069,2026-08-25,KBO,KIA Tigers,Lotte Giants,TOTAL,OVER,9.50000,WIN,0.49180,0.00000,0.49180,0,walk-forward game state
+P-069,2026-08-25,KBO,KIA Tigers,Lotte Giants,TOTAL,UNDER,9.50000,LOSS,0.50820,0.00000,0.50820,0,walk-forward game state
+P-069,2026-08-25,KBO,KIA Tigers,Lotte Giants,WINNER,AWAY,0.00000,LOSS,0.44631,0.01981,0.45533,0,walk-forward game state
+P-069,2026-08-25,KBO,KIA Tigers,Lotte Giants,WINNER,HOME,0.00000,WIN,0.53388,0.01981,0.54467,0,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,HANDICAP,AWAY,-1.50000,WIN,0.38976,0.00000,0.38976,1,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,HANDICAP,HOME,1.50000,LOSS,0.61024,0.00000,0.61024,0,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,TOTAL,OVER,6.00000,WIN,0.58091,0.08858,0.63737,0,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,TOTAL,UNDER,6.00000,LOSS,0.33051,0.08858,0.36263,1,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,TOTAL,OVER,8.00000,WIN,0.38376,0.07921,0.41677,1,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,TOTAL,UNDER,8.00000,LOSS,0.53703,0.07921,0.58323,0,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,WINNER,AWAY,0.00000,WIN,0.51347,0.00000,0.51347,0,walk-forward game state
+P-083,2026-08-25,MLB,Los Angeles Angels,Cleveland Guardians,WINNER,HOME,0.00000,LOSS,0.48653,0.00000,0.48653,1,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,HANDICAP,HOME,-0.50000,WIN,0.47905,0.00000,0.47905,1,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,HANDICAP,AWAY,-1.50000,LOSS,0.35675,0.00000,0.35675,1,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,HANDICAP,AWAY,0.50000,LOSS,0.52095,0.00000,0.52095,0,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,HANDICAP,HOME,1.50000,WIN,0.64325,0.00000,0.64325,0,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,TOTAL,OVER,6.00000,LOSS,0.46680,0.08611,0.51079,0,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,TOTAL,UNDER,6.00000,WIN,0.44709,0.08611,0.48921,1,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,TOTAL,OVER,8.00000,LOSS,0.28090,0.06973,0.30195,1,walk-forward game state
+P-089,2026-08-26,NPB,Chunichi Dragons,Hanshin Tigers,TOTAL,UNDER,8.00000,WIN,0.64937,0.06973,0.69805,0,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,HANDICAP,HOME,-0.50000,LOSS,0.49814,0.00000,0.49814,1,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,HANDICAP,AWAY,-1.50000,WIN,0.34147,0.00000,0.34147,1,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,HANDICAP,AWAY,0.50000,WIN,0.50186,0.00000,0.50186,0,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,HANDICAP,HOME,1.50000,LOSS,0.65853,0.00000,0.65853,0,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,TOTAL,OVER,5.50000,WIN,0.56118,0.00000,0.56118,0,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,TOTAL,UNDER,5.50000,LOSS,0.43882,0.00000,0.43882,1,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,TOTAL,OVER,7.50000,WIN,0.35883,0.00000,0.35883,1,walk-forward game state
+P-090,2026-08-26,NPB,Saitama Seibu Lions,Hokkaido Nippon-Ham Fighters,TOTAL,UNDER,7.50000,LOSS,0.64117,0.00000,0.64117,0,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,HANDICAP,HOME,-0.50000,WIN,0.55544,0.00000,0.55544,1,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,HANDICAP,AWAY,-1.50000,LOSS,0.30615,0.00000,0.30615,1,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,HANDICAP,AWAY,0.50000,LOSS,0.44456,0.00000,0.44456,0,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,HANDICAP,HOME,1.50000,WIN,0.69385,0.00000,0.69385,0,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,TOTAL,OVER,6.50000,WIN,0.56016,0.00000,0.56016,0,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,TOTAL,UNDER,6.50000,LOSS,0.43984,0.00000,0.43984,1,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,TOTAL,OVER,8.50000,WIN,0.37039,0.00000,0.37039,1,walk-forward game state
+P-091,2026-08-26,NPB,Orix Buffaloes,Tohoku Rakuten Golden Eagles,TOTAL,UNDER,8.50000,LOSS,0.62961,0.00000,0.62961,0,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,HANDICAP,AWAY,1.50000,WIN,0.62322,0.00000,0.62322,0,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,HANDICAP,HOME,1.50000,WIN,0.62666,0.00000,0.62666,0,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,TOTAL,OVER,10.50000,LOSS,0.41652,0.00000,0.41652,1,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,TOTAL,UNDER,10.50000,WIN,0.58348,0.00000,0.58348,0,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,TOTAL,OVER,8.50000,WIN,0.57187,0.00000,0.57187,0,walk-forward game state
+P-092,2026-08-26,KBO,KT Wiz,Doosan Bears,TOTAL,UNDER,8.50000,LOSS,0.42813,0.00000,0.42813,1,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,HANDICAP,AWAY,1.50000,LOSS,0.61091,0.00000,0.61091,0,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,HANDICAP,HOME,1.50000,WIN,0.62966,0.00000,0.62966,0,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,TOTAL,OVER,7.50000,WIN,0.68841,0.00000,0.68841,0,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,TOTAL,UNDER,7.50000,LOSS,0.31159,0.00000,0.31159,1,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,TOTAL,OVER,9.50000,LOSS,0.52709,0.00000,0.52709,1,walk-forward game state
+P-093,2026-08-26,KBO,LG Twins,NC Dinos,TOTAL,UNDER,9.50000,WIN,0.47291,0.00000,0.47291,0,walk-forward game state
+P-095,2026-08-26,CPBL,Fubon Guardians,TSG Hawks,TOTAL,OVER,6.50000,WIN,0.60032,0.00000,0.60032,0,walk-forward game state
+P-095,2026-08-26,CPBL,Fubon Guardians,TSG Hawks,TOTAL,UNDER,6.50000,LOSS,0.39968,0.00000,0.39968,0,walk-forward game state
+P-095,2026-08-26,CPBL,Fubon Guardians,TSG Hawks,WINNER,AWAY,0.00000,LOSS,0.48115,0.00826,0.48516,0,walk-forward game state
+P-095,2026-08-26,CPBL,Fubon Guardians,TSG Hawks,WINNER,HOME,0.00000,WIN,0.51059,0.00826,0.51484,0,walk-forward game state
+P-096,2026-08-26,CPBL,CTBC Brothers,Rakuten Monkeys,HANDICAP,AWAY,-1.50000,LOSS,0.36723,0.00000,0.36723,1,walk-forward game state
+P-096,2026-08-26,CPBL,CTBC Brothers,Rakuten Monkeys,HANDICAP,HOME,1.50000,WIN,0.63277,0.00000,0.63277,0,walk-forward game state
+P-096,2026-08-26,CPBL,CTBC Brothers,Rakuten Monkeys,TOTAL,OVER,7.50000,LOSS,0.53675,0.00000,0.53675,0,walk-forward game state
+P-096,2026-08-26,CPBL,CTBC Brothers,Rakuten Monkeys,TOTAL,UNDER,7.50000,WIN,0.46325,0.00000,0.46325,0,walk-forward game state
+P-096,2026-08-26,CPBL,CTBC Brothers,Rakuten Monkeys,WINNER,AWAY,0.00000,LOSS,0.49569,0.00776,0.49956,0,walk-forward game state
+P-097,2026-08-26,CPBL,Uni-President 7-ELEVEn Lions,Wei-Chuan Dragons,TOTAL,OVER,7.50000,LOSS,0.44735,0.00000,0.44735,0,walk-forward game state
+P-097,2026-08-26,CPBL,Uni-President 7-ELEVEn Lions,Wei-Chuan Dragons,TOTAL,UNDER,7.50000,WIN,0.55265,0.00000,0.55265,0,walk-forward game state
+P-097,2026-08-26,CPBL,Uni-President 7-ELEVEn Lions,Wei-Chuan Dragons,WINNER,AWAY,0.00000,LOSS,0.52404,0.00862,0.52860,0,walk-forward game state
+P-097,2026-08-26,CPBL,Uni-President 7-ELEVEn Lions,Wei-Chuan Dragons,WINNER,HOME,0.00000,WIN,0.46734,0.00862,0.47140,0,walk-forward game state
+P-109,2026-08-26,MLB,Arizona Diamondbacks,Chicago Cubs,HANDICAP,AWAY,1.50000,LOSS,0.68024,0.00000,0.68024,0,walk-forward game state
+P-109,2026-08-26,MLB,Arizona Diamondbacks,Chicago Cubs,HANDICAP,HOME,1.50000,WIN,0.59076,0.00000,0.59076,0,walk-forward game state
+P-109,2026-08-26,MLB,Arizona Diamondbacks,Chicago Cubs,TOTAL,OVER,8.50000,LOSS,0.52302,0.00000,0.52302,0,walk-forward game state
+P-109,2026-08-26,MLB,Arizona Diamondbacks,Chicago Cubs,TOTAL,UNDER,8.50000,WIN,0.47698,0.00000,0.47698,0,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,HANDICAP,AWAY,-1.50000,LOSS,0.40332,0.00000,0.40332,1,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,HANDICAP,HOME,1.50000,WIN,0.59668,0.00000,0.59668,0,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,TOTAL,OVER,7.50000,LOSS,0.45555,0.00000,0.45555,0,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,TOTAL,UNDER,7.50000,WIN,0.54445,0.00000,0.54445,0,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,WINNER,AWAY,0.00000,LOSS,0.52947,0.00000,0.52947,0,walk-forward game state
+P-111,2026-08-26,MLB,Miami Marlins,Boston Red Sox,WINNER,HOME,0.00000,WIN,0.47053,0.00000,0.47053,1,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,HANDICAP,AWAY,-1.50000,LOSS,0.41052,0.00000,0.41052,1,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,HANDICAP,HOME,1.50000,WIN,0.58948,0.00000,0.58948,0,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,TOTAL,OVER,10.50000,WIN,0.47181,0.00000,0.47181,0,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,TOTAL,UNDER,10.50000,LOSS,0.52819,0.00000,0.52819,0,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,WINNER,AWAY,0.00000,LOSS,0.50293,0.00000,0.50293,0,walk-forward game state
+P-112,2026-08-26,MLB,Athletics,Minnesota Twins,WINNER,HOME,0.00000,WIN,0.49707,0.00000,0.49707,1,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,AWAY,-2.50000,LOSS,0.29929,0.00000,0.29929,1,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,HOME,2.50000,WIN,0.70071,0.00000,0.70071,0,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,TOTAL,OVER,7.50000,LOSS,0.49723,0.00000,0.49723,0,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,TOTAL,UNDER,7.50000,WIN,0.50277,0.00000,0.50277,0,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,WINNER,AWAY,0.00000,WIN,0.52083,0.00000,0.52083,0,walk-forward game state
+P-137,2026-08-28,MLB,Detroit Tigers,Los Angeles Dodgers,WINNER,HOME,0.00000,LOSS,0.47917,0.00000,0.47917,1,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,HANDICAP,AWAY,-1.50000,LOSS,0.38672,0.00000,0.38672,1,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,HANDICAP,HOME,1.50000,WIN,0.61328,0.00000,0.61328,0,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,TOTAL,OVER,8.50000,WIN,0.55336,0.00000,0.55336,0,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,TOTAL,UNDER,8.50000,LOSS,0.44664,0.00000,0.44664,0,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,WINNER,AWAY,0.00000,LOSS,0.48707,0.00000,0.48707,0,walk-forward game state
+P-138,2026-08-28,MLB,Washington Nationals,Miami Marlins,WINNER,HOME,0.00000,WIN,0.51293,0.00000,0.51293,1,walk-forward game state
+P-140,2026-08-28,MLB,New York Mets,Houston Astros,HANDICAP,AWAY,1.50000,WIN,0.64218,0.00000,0.64218,0,walk-forward game state
+P-140,2026-08-28,MLB,New York Mets,Houston Astros,HANDICAP,HOME,1.50000,LOSS,0.64311,0.00000,0.64311,0,walk-forward game state
+P-140,2026-08-28,MLB,New York Mets,Houston Astros,TOTAL,OVER,7.50000,LOSS,0.55560,0.00000,0.55560,0,walk-forward game state
+P-140,2026-08-28,MLB,New York Mets,Houston Astros,TOTAL,UNDER,7.50000,WIN,0.44440,0.00000,0.44440,0,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,HANDICAP,HOME,-1.50000,LOSS,0.33701,0.00000,0.33701,1,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,HANDICAP,AWAY,1.50000,WIN,0.66299,0.00000,0.66299,0,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,TOTAL,OVER,7.00000,LOSS,0.48262,0.11704,0.54660,0,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,TOTAL,UNDER,7.00000,WIN,0.40034,0.11704,0.45340,0,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,WINNER,AWAY,0.00000,LOSS,0.47620,0.00000,0.47620,1,walk-forward game state
+P-141,2026-08-28,MLB,New York Yankees,Boston Red Sox,WINNER,HOME,0.00000,WIN,0.52380,0.00000,0.52380,0,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,HANDICAP,HOME,-2.50000,LOSS,0.37525,0.00000,0.37525,1,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,HANDICAP,AWAY,2.50000,WIN,0.62475,0.00000,0.62475,0,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,TOTAL,OVER,9.00000,WIN,0.37698,0.09802,0.41795,0,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,TOTAL,UNDER,9.00000,LOSS,0.52500,0.09802,0.58205,0,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,WINNER,AWAY,0.00000,LOSS,0.33599,0.00000,0.33599,1,walk-forward game state
+P-142,2026-08-28,MLB,Atlanta Braves,Colorado Rockies,WINNER,HOME,0.00000,WIN,0.66401,0.00000,0.66401,0,walk-forward game state
+P-145,2026-08-28,MLB,Milwaukee Brewers,Texas Rangers,HANDICAP,HOME,-1.50000,WIN,0.44780,0.00000,0.44780,0,walk-forward game state
+P-145,2026-08-28,MLB,Milwaukee Brewers,Texas Rangers,HANDICAP,AWAY,1.50000,LOSS,0.55220,0.00000,0.55220,0,walk-forward game state
+P-145,2026-08-28,MLB,Milwaukee Brewers,Texas Rangers,TOTAL,OVER,7.50000,LOSS,0.50376,0.00000,0.50376,0,walk-forward game state
+P-145,2026-08-28,MLB,Milwaukee Brewers,Texas Rangers,TOTAL,UNDER,7.50000,WIN,0.49624,0.00000,0.49624,0,walk-forward game state
+P-155,2026-08-28,MLB,Los Angeles Angels,Philadelphia Phillies,HANDICAP,AWAY,1.50000,WIN,0.72423,0.00000,0.72423,0,walk-forward game state
+P-155,2026-08-28,MLB,Los Angeles Angels,Philadelphia Phillies,HANDICAP,HOME,1.50000,LOSS,0.57061,0.00000,0.57061,0,walk-forward game state
+P-155,2026-08-28,MLB,Los Angeles Angels,Philadelphia Phillies,TOTAL,OVER,7.50000,WIN,0.49189,0.00000,0.49189,0,walk-forward game state
+P-155,2026-08-28,MLB,Los Angeles Angels,Philadelphia Phillies,TOTAL,UNDER,7.50000,LOSS,0.50811,0.00000,0.50811,0,walk-forward game state
+P-156,2026-08-28,MLB,Athletics,Baltimore Orioles,HANDICAP,AWAY,-1.50000,LOSS,0.44494,0.00000,0.44494,0,walk-forward game state
+P-156,2026-08-28,MLB,Athletics,Baltimore Orioles,HANDICAP,HOME,1.50000,WIN,0.55506,0.00000,0.55506,0,walk-forward game state
+P-156,2026-08-28,MLB,Athletics,Baltimore Orioles,TOTAL,OVER,9.50000,LOSS,0.51940,0.00000,0.51940,0,walk-forward game state
+P-156,2026-08-28,MLB,Athletics,Baltimore Orioles,TOTAL,UNDER,9.50000,WIN,0.48060,0.00000,0.48060,0,walk-forward game state
+P-157,2026-08-28,Triple-A Pacific Coast League,Reno Aces,Sacramento River Cats,HANDICAP,AWAY,-1.50000,LOSS,0.44442,0.00000,0.44442,0,walk-forward game state
+P-157,2026-08-28,Triple-A Pacific Coast League,Reno Aces,Sacramento River Cats,HANDICAP,HOME,1.50000,WIN,0.55558,0.00000,0.55558,0,walk-forward game state
+P-157,2026-08-28,Triple-A Pacific Coast League,Reno Aces,Sacramento River Cats,TOTAL,OVER,12.50000,LOSS,0.49035,0.00000,0.49035,0,walk-forward game state
+P-157,2026-08-28,Triple-A Pacific Coast League,Reno Aces,Sacramento River Cats,TOTAL,UNDER,12.50000,WIN,0.50965,0.00000,0.50965,0,walk-forward game state
+P-160,2026-08-28,MLB,San Francisco Giants,Arizona Diamondbacks,HANDICAP,AWAY,1.50000,WIN,0.67224,0.00000,0.67224,0,walk-forward game state
+P-160,2026-08-28,MLB,San Francisco Giants,Arizona Diamondbacks,HANDICAP,HOME,1.50000,LOSS,0.61669,0.00000,0.61669,0,walk-forward game state
+P-160,2026-08-28,MLB,San Francisco Giants,Arizona Diamondbacks,TOTAL,OVER,8.00000,WIN,0.45673,0.07894,0.49587,0,walk-forward game state
+P-160,2026-08-28,MLB,San Francisco Giants,Arizona Diamondbacks,TOTAL,UNDER,8.00000,LOSS,0.46433,0.07894,0.50413,0,walk-forward game state
+P-161,2026-08-28,Mexico LMB,Toros de Tijuana,Sultanes de Monterrey,HANDICAP,HOME,-1.50000,WIN,0.41534,0.00000,0.41534,0,walk-forward game state
+P-161,2026-08-28,Mexico LMB,Toros de Tijuana,Sultanes de Monterrey,HANDICAP,AWAY,1.50000,LOSS,0.58466,0.00000,0.58466,0,walk-forward game state
+P-161,2026-08-28,Mexico LMB,Toros de Tijuana,Sultanes de Monterrey,TOTAL,OVER,8.50000,LOSS,0.39326,0.00000,0.39326,0,walk-forward game state
+P-161,2026-08-28,Mexico LMB,Toros de Tijuana,Sultanes de Monterrey,TOTAL,UNDER,8.50000,WIN,0.60674,0.00000,0.60674,0,walk-forward game state
+P-164,2026-08-29,NPB,Hokkaido Nippon-Ham Fighters,Chiba Lotte Marines,HANDICAP,AWAY,1.50000,LOSS,0.56290,0.00000,0.56290,0,walk-forward game state
+P-164,2026-08-29,NPB,Hokkaido Nippon-Ham Fighters,Chiba Lotte Marines,HANDICAP,HOME,1.50000,WIN,0.74377,0.00000,0.74377,0,walk-forward game state
+P-164,2026-08-29,NPB,Hokkaido Nippon-Ham Fighters,Chiba Lotte Marines,TOTAL,OVER,8.50000,WIN,0.42709,0.00000,0.42709,0,walk-forward game state
+P-164,2026-08-29,NPB,Hokkaido Nippon-Ham Fighters,Chiba Lotte Marines,TOTAL,UNDER,8.50000,LOSS,0.57291,0.00000,0.57291,0,walk-forward game state
+P-165,2026-08-29,NPB,Saitama Seibu Lions,Tohoku Rakuten Golden Eagles,HANDICAP,HOME,-1.50000,LOSS,0.38478,0.00000,0.38478,0,walk-forward game state
+P-165,2026-08-29,NPB,Saitama Seibu Lions,Tohoku Rakuten Golden Eagles,HANDICAP,AWAY,1.50000,WIN,0.61522,0.00000,0.61522,0,walk-forward game state
+P-165,2026-08-29,NPB,Saitama Seibu Lions,Tohoku Rakuten Golden Eagles,TOTAL,OVER,6.50000,LOSS,0.50763,0.00000,0.50763,0,walk-forward game state
+P-165,2026-08-29,NPB,Saitama Seibu Lions,Tohoku Rakuten Golden Eagles,TOTAL,UNDER,6.50000,WIN,0.49237,0.00000,0.49237,0,walk-forward game state
+P-167,2026-08-29,KBO,Doosan Bears,Kiwoom Heroes,HANDICAP,HOME,-1.50000,WIN,0.46295,0.00000,0.46295,1,walk-forward game state
+P-167,2026-08-29,KBO,Doosan Bears,Kiwoom Heroes,HANDICAP,AWAY,1.50000,LOSS,0.53705,0.00000,0.53705,0,walk-forward game state
+P-167,2026-08-29,KBO,Doosan Bears,Kiwoom Heroes,TOTAL,OVER,7.50000,WIN,0.58534,0.00000,0.58534,0,walk-forward game state
+P-167,2026-08-29,KBO,Doosan Bears,Kiwoom Heroes,TOTAL,UNDER,7.50000,LOSS,0.41466,0.00000,0.41466,0,walk-forward game state
+P-167,2026-08-29,KBO,Doosan Bears,Kiwoom Heroes,WINNER,HOME,0.00000,WIN,0.60870,0.02098,0.62174,0,walk-forward game state
+P-168,2026-08-29,KBO,Lotte Giants,LG Twins,HANDICAP,AWAY,-1.50000,WIN,0.41947,0.00000,0.41947,0,walk-forward game state
+P-168,2026-08-29,KBO,Lotte Giants,LG Twins,HANDICAP,HOME,1.50000,LOSS,0.58053,0.00000,0.58053,0,walk-forward game state
+P-168,2026-08-29,KBO,Lotte Giants,LG Twins,TOTAL,OVER,10.50000,WIN,0.55368,0.00000,0.55368,0,walk-forward game state
+P-168,2026-08-29,KBO,Lotte Giants,LG Twins,TOTAL,UNDER,10.50000,LOSS,0.44632,0.00000,0.44632,0,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,AWAY,-2.50000,LOSS,0.29737,0.00000,0.29737,1,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,HOME,2.50000,WIN,0.70263,0.00000,0.70263,0,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,TOTAL,OVER,7.00000,LOSS,0.48604,0.11634,0.55002,0,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,TOTAL,UNDER,7.00000,WIN,0.39763,0.11634,0.44998,0,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,WINNER,AWAY,0.00000,LOSS,0.52147,0.00000,0.52147,0,walk-forward game state
+P-186,2026-08-29,MLB,Detroit Tigers,Los Angeles Dodgers,WINNER,HOME,0.00000,WIN,0.47853,0.00000,0.47853,1,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,HANDICAP,HOME,-1.50000,WIN,0.34232,0.00000,0.34232,1,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,HANDICAP,AWAY,1.50000,LOSS,0.65768,0.00000,0.65768,0,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,TOTAL,OVER,7.00000,WIN,0.46153,0.11846,0.52355,0,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,TOTAL,UNDER,7.00000,LOSS,0.42001,0.11846,0.47645,0,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,WINNER,AWAY,0.00000,LOSS,0.46634,0.00000,0.46634,1,walk-forward game state
+P-188,2026-08-29,MLB,New York Yankees,Boston Red Sox,WINNER,HOME,0.00000,WIN,0.53366,0.00000,0.53366,0,walk-forward game state
+P-204,2026-08-30,MLB,New York Yankees,Boston Red Sox,HANDICAP,AWAY,-1.50000,LOSS,0.32717,0.00000,0.32717,1,walk-forward game state
+P-204,2026-08-30,MLB,New York Yankees,Boston Red Sox,HANDICAP,HOME,1.50000,WIN,0.67283,0.00000,0.67283,0,walk-forward game state
+P-205,2026-08-30,MLB,Minnesota Twins,Chicago White Sox,WINNER,AWAY,0.00000,LOSS,0.51318,0.00000,0.51318,1,walk-forward game state
+P-205,2026-08-30,MLB,Minnesota Twins,Chicago White Sox,WINNER,HOME,0.00000,WIN,0.48682,0.00000,0.48682,0,walk-forward game state
+P-206,2026-08-30,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,AWAY,-1.50000,WIN,0.39570,0.00000,0.39570,1,walk-forward game state
+P-206,2026-08-30,MLB,Detroit Tigers,Los Angeles Dodgers,HANDICAP,HOME,1.50000,LOSS,0.60430,0.00000,0.60430,0,walk-forward game state
+P-214,2026-08-30,MLB,Athletics,Baltimore Orioles,HANDICAP,AWAY,-1.50000,WIN,0.44610,0.00000,0.44610,1,walk-forward game state
+P-214,2026-08-30,MLB,Athletics,Baltimore Orioles,HANDICAP,HOME,1.50000,LOSS,0.55390,0.00000,0.55390,0,walk-forward game state
+P-244,2026-08-31,MLB,Colorado Rockies,Baltimore Orioles,HANDICAP,AWAY,-1.50000,LOSS,0.45398,0.00000,0.45398,0,walk-forward game state
+P-244,2026-08-31,MLB,Colorado Rockies,Baltimore Orioles,HANDICAP,HOME,1.50000,WIN,0.54602,0.00000,0.54602,0,walk-forward game state
+P-244,2026-08-31,MLB,Colorado Rockies,Baltimore Orioles,TOTAL,OVER,11.00000,LOSS,0.42872,0.08450,0.46829,0,walk-forward game state
+P-244,2026-08-31,MLB,Colorado Rockies,Baltimore Orioles,TOTAL,UNDER,11.00000,WIN,0.48678,0.08450,0.53171,0,walk-forward game state
+P-239,2026-09-01,MLB,Texas Rangers,Athletics,HANDICAP,HOME,-1.50000,WIN,0.42351,0.00000,0.42351,0,walk-forward game state
+P-239,2026-09-01,MLB,Texas Rangers,Athletics,HANDICAP,AWAY,1.50000,LOSS,0.57649,0.00000,0.57649,0,walk-forward game state
+P-239,2026-09-01,MLB,Texas Rangers,Athletics,TOTAL,OVER,7.50000,WIN,0.54143,0.00000,0.54143,0,walk-forward game state
+P-239,2026-09-01,MLB,Texas Rangers,Athletics,TOTAL,UNDER,7.50000,LOSS,0.45857,0.00000,0.45857,0,walk-forward game state
+P-240,2026-09-01,MLB,Houston Astros,Chicago White Sox,HANDICAP,AWAY,1.50000,WIN,0.64464,0.00000,0.64464,0,walk-forward game state
+P-240,2026-09-01,MLB,Houston Astros,Chicago White Sox,HANDICAP,HOME,1.50000,LOSS,0.62913,0.00000,0.62913,0,walk-forward game state
+P-240,2026-09-01,MLB,Houston Astros,Chicago White Sox,TOTAL,OVER,8.50000,LOSS,0.52274,0.00000,0.52274,0,walk-forward game state
+P-240,2026-09-01,MLB,Houston Astros,Chicago White Sox,TOTAL,UNDER,8.50000,WIN,0.47726,0.00000,0.47726,0,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,HANDICAP,AWAY,-1.50000,WIN,0.39682,0.00000,0.39682,1,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,HANDICAP,HOME,1.50000,LOSS,0.60318,0.00000,0.60318,0,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,TOTAL,OVER,7.50000,WIN,0.55112,0.00000,0.55112,0,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,TOTAL,UNDER,7.50000,LOSS,0.44888,0.00000,0.44888,0,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,WINNER,AWAY,0.00000,WIN,0.50840,0.00000,0.50840,0,walk-forward game state
+P-247,2026-09-01,MLB,Arizona Diamondbacks,Philadelphia Phillies,WINNER,HOME,0.00000,LOSS,0.49160,0.00000,0.49160,1,walk-forward game state
+P-248,2026-09-01,MLB,Los Angeles Dodgers,St. Louis Cardinals,HANDICAP,HOME,-1.50000,LOSS,0.45182,0.00000,0.45182,0,walk-forward game state
+P-248,2026-09-01,MLB,Los Angeles Dodgers,St. Louis Cardinals,HANDICAP,AWAY,1.50000,WIN,0.54818,0.00000,0.54818,0,walk-forward game state
+P-248,2026-09-01,MLB,Los Angeles Dodgers,St. Louis Cardinals,TOTAL,OVER,9.00000,WIN,0.36283,0.09802,0.40226,0,walk-forward game state
+P-248,2026-09-01,MLB,Los Angeles Dodgers,St. Louis Cardinals,TOTAL,UNDER,9.00000,LOSS,0.53915,0.09802,0.59774,0,walk-forward game state
+P-232,2026-09-02,KBO,Samsung Lions,Lotte Giants,HANDICAP,HOME,-1.50000,WIN,0.44781,0.00000,0.44781,0,walk-forward game state
+P-232,2026-09-02,KBO,Samsung Lions,Lotte Giants,HANDICAP,AWAY,1.50000,LOSS,0.55219,0.00000,0.55219,0,walk-forward game state
+P-232,2026-09-02,KBO,Samsung Lions,Lotte Giants,TOTAL,OVER,10.50000,LOSS,0.49195,0.00000,0.49195,0,walk-forward game state
+P-232,2026-09-02,KBO,Samsung Lions,Lotte Giants,TOTAL,UNDER,10.50000,WIN,0.50805,0.00000,0.50805,0,walk-forward game state
+P-257,2026-09-02,MLB,Cincinnati Reds,San Diego Padres,HANDICAP,AWAY,-1.50000,LOSS,0.42248,0.00000,0.42248,0,walk-forward game state
+P-257,2026-09-02,MLB,Cincinnati Reds,San Diego Padres,HANDICAP,HOME,1.50000,WIN,0.57752,0.00000,0.57752,0,walk-forward game state
+P-257,2026-09-02,MLB,Cincinnati Reds,San Diego Padres,TOTAL,OVER,9.50000,WIN,0.40719,0.00000,0.40719,0,walk-forward game state
+P-257,2026-09-02,MLB,Cincinnati Reds,San Diego Padres,TOTAL,UNDER,9.50000,LOSS,0.59281,0.00000,0.59281,0,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,HANDICAP,AWAY,-1.50000,WIN,0.39814,0.00000,0.39814,1,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,HANDICAP,HOME,1.50000,LOSS,0.60186,0.00000,0.60186,0,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,TOTAL,OVER,9.50000,LOSS,0.48831,0.00000,0.48831,0,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,TOTAL,UNDER,9.50000,WIN,0.51169,0.00000,0.51169,0,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,WINNER,AWAY,0.00000,WIN,0.49561,0.00000,0.49561,0,walk-forward game state
+P-258,2026-09-02,MLB,Washington Nationals,Atlanta Braves,WINNER,HOME,0.00000,LOSS,0.50439,0.00000,0.50439,1,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,HANDICAP,HOME,-1.50000,LOSS,0.40514,0.00000,0.40514,1,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,HANDICAP,AWAY,1.50000,WIN,0.59486,0.00000,0.59486,0,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,TOTAL,OVER,8.00000,WIN,0.44736,0.07877,0.48561,0,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,TOTAL,UNDER,8.00000,LOSS,0.47387,0.07877,0.51439,0,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,WINNER,AWAY,0.00000,WIN,0.40615,0.00000,0.40615,1,walk-forward game state
+P-259,2026-09-02,MLB,Tampa Bay Rays,New York Mets,WINNER,HOME,0.00000,LOSS,0.59385,0.00000,0.59385,0,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,HANDICAP,HOME,-1.50000,LOSS,0.41437,0.00000,0.41437,1,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,HANDICAP,AWAY,1.50000,WIN,0.58563,0.00000,0.58563,0,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,TOTAL,OVER,9.00000,PUSH,0.48549,0.09634,0.53725,0,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,TOTAL,UNDER,9.00000,PUSH,0.41817,0.09634,0.46275,0,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,WINNER,AWAY,0.00000,WIN,0.41633,0.00000,0.41633,1,walk-forward game state
+P-260,2026-09-02,MLB,Pittsburgh Pirates,San Francisco Giants,WINNER,HOME,0.00000,LOSS,0.58367,0.00000,0.58367,0,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,HANDICAP,AWAY,-1.50000,WIN,0.33539,0.00000,0.33539,1,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,HANDICAP,HOME,1.50000,LOSS,0.66461,0.00000,0.66461,0,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,TOTAL,OVER,7.00000,WIN,0.50640,0.11532,0.57241,0,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,TOTAL,UNDER,7.00000,LOSS,0.37828,0.11532,0.42759,0,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,WINNER,AWAY,0.00000,WIN,0.44659,0.00000,0.44659,0,walk-forward game state
+P-261,2026-09-02,MLB,Cleveland Guardians,Toronto Blue Jays,WINNER,HOME,0.00000,LOSS,0.55341,0.00000,0.55341,1,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,HANDICAP,HOME,-1.50000,WIN,0.35377,0.00000,0.35377,1,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,HANDICAP,AWAY,1.50000,LOSS,0.64623,0.00000,0.64623,0,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,TOTAL,OVER,8.50000,LOSS,0.54076,0.00000,0.54076,0,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,TOTAL,UNDER,8.50000,WIN,0.45924,0.00000,0.45924,0,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,WINNER,AWAY,0.00000,LOSS,0.47803,0.00000,0.47803,1,walk-forward game state
+P-264,2026-09-02,MLB,Houston Astros,Chicago White Sox,WINNER,HOME,0.00000,WIN,0.52197,0.00000,0.52197,0,walk-forward game state
+P-266,2026-09-02,MLB,Los Angeles Angels,New York Yankees,HANDICAP,AWAY,-1.50000,WIN,0.44669,0.00000,0.44669,0,walk-forward game state
+P-266,2026-09-02,MLB,Los Angeles Angels,New York Yankees,HANDICAP,HOME,1.50000,LOSS,0.55331,0.00000,0.55331,0,walk-forward game state
+P-266,2026-09-02,MLB,Los Angeles Angels,New York Yankees,TOTAL,OVER,6.50000,WIN,0.62263,0.00000,0.62263,0,walk-forward game state
+P-266,2026-09-02,MLB,Los Angeles Angels,New York Yankees,TOTAL,UNDER,6.50000,LOSS,0.37737,0.00000,0.37737,0,walk-forward game state
+P-268,2026-09-03,KBO,KT Wiz,Hanwha Eagles,HANDICAP,HOME,-1.50000,WIN,0.42315,0.00000,0.42315,0,walk-forward game state
+P-268,2026-09-03,KBO,KT Wiz,Hanwha Eagles,HANDICAP,AWAY,1.50000,LOSS,0.57685,0.00000,0.57685,1,walk-forward game state
+P-268,2026-09-03,KBO,KT Wiz,Hanwha Eagles,TOTAL,OVER,9.50000,WIN,0.55853,0.00000,0.55853,0,walk-forward game state
+P-268,2026-09-03,KBO,KT Wiz,Hanwha Eagles,TOTAL,UNDER,9.50000,LOSS,0.44147,0.00000,0.44147,1,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,HANDICAP,HOME,-1.50000,WIN,0.40819,0.00000,0.40819,1,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,HANDICAP,AWAY,1.50000,LOSS,0.59181,0.00000,0.59181,0,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,TOTAL,OVER,9.00000,LOSS,0.47426,0.09690,0.52515,0,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,TOTAL,UNDER,9.00000,WIN,0.42883,0.09690,0.47485,0,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,WINNER,AWAY,0.00000,LOSS,0.42153,0.00000,0.42153,1,walk-forward game state
+P-274,2026-09-03,MLB,Pittsburgh Pirates,San Francisco Giants,WINNER,HOME,0.00000,WIN,0.57847,0.00000,0.57847,0,walk-forward game state
+P-277,2026-09-03,MLB,Seattle Mariners,Athletics,HANDICAP,HOME,-1.50000,LOSS,0.42227,0.00000,0.42227,0,walk-forward game state
+P-277,2026-09-03,MLB,Seattle Mariners,Athletics,HANDICAP,AWAY,1.50000,WIN,0.57773,0.00000,0.57773,0,walk-forward game state
+P-277,2026-09-03,MLB,Seattle Mariners,Athletics,TOTAL,OVER,7.50000,WIN,0.54532,0.00000,0.54532,0,walk-forward game state
+P-277,2026-09-03,MLB,Seattle Mariners,Athletics,TOTAL,UNDER,7.50000,LOSS,0.45468,0.00000,0.45468,0,walk-forward game state
+P-278,2026-09-03,MLB,Los Angeles Dodgers,St. Louis Cardinals,HANDICAP,HOME,-1.50000,LOSS,0.44884,0.00000,0.44884,0,walk-forward game state
+P-278,2026-09-03,MLB,Los Angeles Dodgers,St. Louis Cardinals,HANDICAP,AWAY,1.50000,WIN,0.55116,0.00000,0.55116,0,walk-forward game state
+P-278,2026-09-03,MLB,Los Angeles Dodgers,St. Louis Cardinals,TOTAL,OVER,7.50000,LOSS,0.58297,0.00000,0.58297,0,walk-forward game state
+P-278,2026-09-03,MLB,Los Angeles Dodgers,St. Louis Cardinals,TOTAL,UNDER,7.50000,WIN,0.41703,0.00000,0.41703,0,walk-forward game state
+P-281,2026-09-04,CPBL,Fubon Guardians,Rakuten Monkeys,HANDICAP,AWAY,-1.50000,LOSS,0.34819,0.00000,0.34819,0,walk-forward game state
+P-281,2026-09-04,CPBL,Fubon Guardians,Rakuten Monkeys,HANDICAP,HOME,1.50000,WIN,0.65181,0.00000,0.65181,0,walk-forward game state
+P-281,2026-09-04,CPBL,Fubon Guardians,Rakuten Monkeys,TOTAL,OVER,6.50000,WIN,0.54501,0.00000,0.54501,0,walk-forward game state
+P-281,2026-09-04,CPBL,Fubon Guardians,Rakuten Monkeys,TOTAL,UNDER,6.50000,LOSS,0.45499,0.00000,0.45499,0,walk-forward game state
+P-282,2026-09-04,CPBL,Uni-Lions,TSG Hawks,HANDICAP,AWAY,-1.50000,LOSS,0.34322,0.00000,0.34322,0,walk-forward game state
+P-282,2026-09-04,CPBL,Uni-Lions,TSG Hawks,HANDICAP,HOME,1.50000,WIN,0.65678,0.00000,0.65678,0,walk-forward game state
+P-282,2026-09-04,CPBL,Uni-Lions,TSG Hawks,TOTAL,OVER,6.50000,WIN,0.57738,0.00000,0.57738,0,walk-forward game state
+P-282,2026-09-04,CPBL,Uni-Lions,TSG Hawks,TOTAL,UNDER,6.50000,LOSS,0.42262,0.00000,0.42262,0,walk-forward game state
+P-288,2026-09-04,MLB,Seattle Mariners,Athletics,HANDICAP,HOME,-1.50000,LOSS,0.41874,0.00000,0.41874,0,walk-forward game state
+P-288,2026-09-04,MLB,Seattle Mariners,Athletics,HANDICAP,AWAY,1.50000,WIN,0.58126,0.00000,0.58126,0,walk-forward game state
+P-288,2026-09-04,MLB,Seattle Mariners,Athletics,TOTAL,OVER,7.00000,WIN,0.54715,0.11129,0.61567,0,walk-forward game state
+P-288,2026-09-04,MLB,Seattle Mariners,Athletics,TOTAL,UNDER,7.00000,LOSS,0.34156,0.11129,0.38433,0,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,HANDICAP,HOME,-1.50000,LOSS,0.34844,0.00000,0.34844,1,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,HANDICAP,AWAY,1.50000,WIN,0.65156,0.00000,0.65156,0,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,TOTAL,OVER,7.00000,LOSS,0.52737,0.11325,0.59473,0,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,TOTAL,UNDER,7.00000,WIN,0.35938,0.11325,0.40527,0,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,WINNER,AWAY,0.00000,WIN,0.47026,0.00000,0.47026,1,walk-forward game state
+P-312,2026-09-05,MLB,Cleveland Guardians,Detroit Tigers,WINNER,HOME,0.00000,LOSS,0.52974,0.00000,0.52974,0,walk-forward game state
+P-313,2026-09-05,MLB,Cincinnati Reds,Milwaukee Brewers,HANDICAP,AWAY,-1.50000,LOSS,0.47685,0.00000,0.47685,0,walk-forward game state
+P-313,2026-09-05,MLB,Cincinnati Reds,Milwaukee Brewers,HANDICAP,HOME,1.50000,WIN,0.52315,0.00000,0.52315,0,walk-forward game state
+P-313,2026-09-05,MLB,Cincinnati Reds,Milwaukee Brewers,TOTAL,OVER,9.00000,LOSS,0.42566,0.09698,0.47137,0,walk-forward game state
+P-313,2026-09-05,MLB,Cincinnati Reds,Milwaukee Brewers,TOTAL,UNDER,9.00000,WIN,0.47736,0.09698,0.52863,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,HANDICAP,HOME,-1.50000,LOSS,0.41613,0.00000,0.41613,1,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,HANDICAP,AWAY,1.50000,WIN,0.58387,0.00000,0.58387,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,TOTAL,OVER,6.50000,WIN,0.70686,0.00000,0.70686,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,TOTAL,UNDER,6.50000,LOSS,0.29314,0.00000,0.29314,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,TOTAL,OVER,8.50000,LOSS,0.52669,0.00000,0.52669,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,TOTAL,UNDER,8.50000,WIN,0.47331,0.00000,0.47331,0,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,WINNER,AWAY,0.00000,WIN,0.40643,0.00000,0.40643,1,walk-forward game state
+P-314,2026-09-05,MLB,Pittsburgh Pirates,Los Angeles Angels,WINNER,HOME,0.00000,LOSS,0.59357,0.00000,0.59357,0,walk-forward game state
+P-296,2026-09-06,KBO,SSG Landers,Doosan Bears,HANDICAP,AWAY,-1.50000,LOSS,0.42854,0.00000,0.42854,0,walk-forward game state
+P-296,2026-09-06,KBO,SSG Landers,Doosan Bears,HANDICAP,HOME,1.50000,WIN,0.57146,0.00000,0.57146,0,walk-forward game state
+P-296,2026-09-06,KBO,SSG Landers,Doosan Bears,TOTAL,OVER,10.50000,LOSS,0.39562,0.00000,0.39562,0,walk-forward game state
+P-296,2026-09-06,KBO,SSG Landers,Doosan Bears,TOTAL,UNDER,10.50000,WIN,0.60438,0.00000,0.60438,0,walk-forward game state
+P-297,2026-09-06,KBO,Lotte Giants,Hanwha Eagles,TOTAL,OVER,11.00000,WIN,0.45910,0.08564,0.50210,0,walk-forward game state
+P-297,2026-09-06,KBO,Lotte Giants,Hanwha Eagles,TOTAL,UNDER,11.00000,LOSS,0.45526,0.08564,0.49790,0,walk-forward game state
+P-297,2026-09-06,KBO,Lotte Giants,Hanwha Eagles,WINNER,AWAY,0.00000,WIN,0.50353,0.01742,0.51246,0,walk-forward game state
+P-297,2026-09-06,KBO,Lotte Giants,Hanwha Eagles,WINNER,HOME,0.00000,LOSS,0.47905,0.01742,0.48754,0,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,HANDICAP,HOME,-1.50000,WIN,0.42854,0.00000,0.42854,0,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,HANDICAP,AWAY,1.50000,LOSS,0.57146,0.00000,0.57146,0,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,TOTAL,OVER,10.50000,WIN,0.39562,0.00000,0.39562,1,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,TOTAL,UNDER,10.50000,LOSS,0.60438,0.00000,0.60438,0,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,TOTAL,OVER,8.50000,WIN,0.55137,0.00000,0.55137,0,walk-forward game state
+P-317,2026-09-06,KBO,Doosan Bears,SSG Landers,TOTAL,UNDER,8.50000,LOSS,0.44863,0.00000,0.44863,1,walk-forward game state
+P-331,2026-09-06,MLB,Cincinnati Reds,Milwaukee Brewers,HANDICAP,AWAY,-1.50000,LOSS,0.47558,0.00000,0.47558,0,walk-forward game state
+P-331,2026-09-06,MLB,Cincinnati Reds,Milwaukee Brewers,HANDICAP,HOME,1.50000,WIN,0.52442,0.00000,0.52442,0,walk-forward game state
+P-331,2026-09-06,MLB,Cincinnati Reds,Milwaukee Brewers,TOTAL,OVER,8.50000,WIN,0.52215,0.00000,0.52215,0,walk-forward game state
+P-331,2026-09-06,MLB,Cincinnati Reds,Milwaukee Brewers,TOTAL,UNDER,8.50000,LOSS,0.47785,0.00000,0.47785,0,walk-forward game state
+P-335,2026-09-07,MLB,San Diego Padres,Washington Nationals,HANDICAP,HOME,-1.50000,LOSS,0.39328,0.00000,0.39328,0,walk-forward game state
+P-335,2026-09-07,MLB,San Diego Padres,Washington Nationals,HANDICAP,AWAY,1.50000,WIN,0.60672,0.00000,0.60672,0,walk-forward game state
+P-335,2026-09-07,MLB,San Diego Padres,Washington Nationals,TOTAL,OVER,8.00000,LOSS,0.44515,0.07885,0.48326,0,walk-forward game state
+P-335,2026-09-07,MLB,San Diego Padres,Washington Nationals,TOTAL,UNDER,8.00000,WIN,0.47600,0.07885,0.51674,0,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,HANDICAP,HOME,-1.50000,LOSS,0.34714,0.00000,0.34714,1,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,HANDICAP,AWAY,1.50000,WIN,0.65286,0.00000,0.65286,0,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TEAM_TOTAL,OVER,4.50000,WIN,0.37652,0.00000,0.37652,1,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TEAM_TOTAL,UNDER,4.50000,LOSS,0.62348,0.00000,0.62348,0,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TEAM_TOTAL,OVER,2.50000,WIN,0.64219,0.00000,0.64219,0,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TEAM_TOTAL,UNDER,2.50000,LOSS,0.35781,0.00000,0.35781,1,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TOTAL,OVER,7.50000,WIN,0.49427,0.00000,0.49427,1,walk-forward game state
+P-347,2026-09-08,MLB,Seattle Mariners,Texas Rangers,TOTAL,UNDER,7.50000,LOSS,0.50573,0.00000,0.50573,0,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,HANDICAP,AWAY,-1.50000,WIN,0.44829,0.00000,0.44829,1,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,HANDICAP,HOME,1.50000,LOSS,0.55171,0.00000,0.55171,0,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TEAM_TOTAL,OVER,3.50000,LOSS,0.58414,0.00000,0.58414,0,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TEAM_TOTAL,UNDER,3.50000,WIN,0.41586,0.00000,0.41586,1,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TEAM_TOTAL,OVER,3.50000,WIN,0.66594,0.00000,0.66594,0,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TEAM_TOTAL,UNDER,3.50000,LOSS,0.33406,0.00000,0.33406,1,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TOTAL,OVER,9.00000,LOSS,0.50952,0.09415,0.56248,0,walk-forward game state
+P-348,2026-09-08,MLB,Athletics,Toronto Blue Jays,TOTAL,UNDER,9.00000,WIN,0.39633,0.09415,0.43752,1,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,HANDICAP,AWAY,-1.50000,LOSS,0.37972,0.00000,0.37972,1,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,HANDICAP,HOME,1.50000,WIN,0.62028,0.00000,0.62028,0,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TEAM_TOTAL,OVER,4.50000,LOSS,0.42601,0.00000,0.42601,1,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TEAM_TOTAL,UNDER,4.50000,WIN,0.57399,0.00000,0.57399,0,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TEAM_TOTAL,OVER,4.50000,LOSS,0.44245,0.00000,0.44245,1,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TEAM_TOTAL,UNDER,4.50000,WIN,0.55755,0.00000,0.55755,0,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TOTAL,OVER,7.50000,LOSS,0.58121,0.00000,0.58121,1,walk-forward game state
+P-349,2026-09-08,MLB,San Francisco Giants,St. Louis Cardinals,TOTAL,UNDER,7.50000,WIN,0.41879,0.00000,0.41879,0,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,HANDICAP,HOME,-1.50000,LOSS,0.47065,0.00000,0.47065,0,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,HANDICAP,AWAY,1.50000,WIN,0.52935,0.00000,0.52935,1,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,TEAM_TOTAL,OVER,4.50000,LOSS,0.33520,0.00000,0.33520,1,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,TEAM_TOTAL,UNDER,4.50000,WIN,0.66480,0.00000,0.66480,0,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,TEAM_TOTAL,OVER,3.50000,LOSS,0.64274,0.00000,0.64274,0,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,TEAM_TOTAL,UNDER,3.50000,WIN,0.35726,0.00000,0.35726,1,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,WINNER,AWAY,0.00000,LOSS,0.34426,0.00000,0.34426,1,walk-forward game state
+P-351,2026-09-08,MLB,Los Angeles Dodgers,Cincinnati Reds,WINNER,HOME,0.00000,WIN,0.65574,0.00000,0.65574,0,walk-forward game state
+P-339,2026-09-09,KBO,Hanwha Eagles,Doosan Bears,HANDICAP,HOME,-1.50000,WIN,0.35477,0.00000,0.35477,0,walk-forward game state
+P-339,2026-09-09,KBO,Hanwha Eagles,Doosan Bears,HANDICAP,AWAY,1.50000,LOSS,0.64523,0.00000,0.64523,0,walk-forward game state
+P-339,2026-09-09,KBO,Hanwha Eagles,Doosan Bears,TOTAL,OVER,9.50000,LOSS,0.56884,0.00000,0.56884,0,walk-forward game state
+P-339,2026-09-09,KBO,Hanwha Eagles,Doosan Bears,TOTAL,UNDER,9.50000,WIN,0.43116,0.00000,0.43116,0,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,HOME,-0.50000,WIN,0.55745,0.00000,0.55745,1,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,AWAY,0.50000,LOSS,0.44255,0.00000,0.44255,0,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TEAM_TOTAL,OVER,4.50000,LOSS,0.23517,0.00000,0.23517,1,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TEAM_TOTAL,UNDER,4.50000,WIN,0.76483,0.00000,0.76483,0,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TEAM_TOTAL,OVER,3.50000,WIN,0.41174,0.00000,0.41174,1,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TEAM_TOTAL,UNDER,3.50000,LOSS,0.58826,0.00000,0.58826,0,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,OVER,6.50000,LOSS,0.44443,0.00000,0.44443,1,walk-forward game state
+P-353,2026-09-09,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,UNDER,6.50000,WIN,0.55557,0.00000,0.55557,0,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,HANDICAP,HOME,-1.50000,LOSS,0.39473,0.00000,0.39473,1,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,HANDICAP,AWAY,1.50000,WIN,0.60527,0.00000,0.60527,0,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TEAM_TOTAL,OVER,1.50000,LOSS,0.74515,0.00000,0.74515,0,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TEAM_TOTAL,UNDER,1.50000,WIN,0.25485,0.00000,0.25485,1,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TEAM_TOTAL,OVER,3.50000,LOSS,0.25750,0.00000,0.25750,1,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TEAM_TOTAL,UNDER,3.50000,WIN,0.74250,0.00000,0.74250,0,walk-forward game state
+P-354,2026-09-09,NPB,Hanshin Tigers,Hiroshima Toyo Carp,WINNER,HOME,0.00000,LOSS,0.62499,0.02998,0.64430,0,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,HANDICAP,HOME,-1.50000,LOSS,0.40673,0.00000,0.40673,1,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,HANDICAP,AWAY,1.50000,WIN,0.59327,0.00000,0.59327,0,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,TEAM_TOTAL,OVER,5.50000,LOSS,0.39403,0.00000,0.39403,1,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,TEAM_TOTAL,UNDER,5.50000,WIN,0.60597,0.00000,0.60597,0,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,TEAM_TOTAL,OVER,3.50000,LOSS,0.66139,0.00000,0.66139,0,walk-forward game state
+P-356,2026-09-09,KBO,Samsung,KT,TEAM_TOTAL,UNDER,3.50000,WIN,0.33861,0.00000,0.33861,1,walk-forward game state
+P-361,2026-09-10,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,HOME,-0.50000,WIN,0.56299,0.00000,0.56299,0,walk-forward game state
+P-361,2026-09-10,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,AWAY,0.50000,LOSS,0.43701,0.00000,0.43701,0,walk-forward game state
+P-361,2026-09-10,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,OVER,5.50000,WIN,0.53435,0.00000,0.53435,0,walk-forward game state
+P-361,2026-09-10,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,UNDER,5.50000,LOSS,0.46565,0.00000,0.46565,0,walk-forward game state
+P-362,2026-09-10,KBO,Landers,Eagles,HANDICAP,HOME,-1.50000,LOSS,0.33817,0.00000,0.33817,0,walk-forward game state
+P-362,2026-09-10,KBO,Landers,Eagles,HANDICAP,AWAY,1.50000,WIN,0.66183,0.00000,0.66183,0,walk-forward game state
+P-362,2026-09-10,KBO,Landers,Eagles,TOTAL,OVER,9.50000,LOSS,0.56650,0.00000,0.56650,0,walk-forward game state
+P-362,2026-09-10,KBO,Landers,Eagles,TOTAL,UNDER,9.50000,WIN,0.43350,0.00000,0.43350,0,walk-forward game state
+P-365,2026-09-10,CPBL,CTBC Brothers,Uni-Lions,HANDICAP,AWAY,-1.50000,WIN,0.35884,0.00000,0.35884,0,walk-forward game state
+P-365,2026-09-10,CPBL,CTBC Brothers,Uni-Lions,HANDICAP,HOME,1.50000,LOSS,0.64116,0.00000,0.64116,0,walk-forward game state
+P-365,2026-09-10,CPBL,CTBC Brothers,Uni-Lions,TOTAL,OVER,6.50000,LOSS,0.62319,0.00000,0.62319,0,walk-forward game state
+P-365,2026-09-10,CPBL,CTBC Brothers,Uni-Lions,TOTAL,UNDER,6.50000,WIN,0.37681,0.00000,0.37681,0,walk-forward game state
+P-373,2026-09-10,MLB,Atlanta Braves,Tampa Bay Rays,HANDICAP,HOME,-1.50000,WIN,0.36304,0.00000,0.36304,0,walk-forward game state
+P-373,2026-09-10,MLB,Atlanta Braves,Tampa Bay Rays,HANDICAP,AWAY,1.50000,LOSS,0.63696,0.00000,0.63696,0,walk-forward game state
+P-373,2026-09-10,MLB,Atlanta Braves,Tampa Bay Rays,TOTAL,OVER,8.50000,LOSS,0.47225,0.00000,0.47225,0,walk-forward game state
+P-373,2026-09-10,MLB,Atlanta Braves,Tampa Bay Rays,TOTAL,UNDER,8.50000,WIN,0.52775,0.00000,0.52775,0,walk-forward game state
+P-381,2026-09-11,NPB,Fukuoka SoftBank Hawks,Chiba Lotte Marines,HANDICAP,HOME,-1.50000,WIN,0.47494,0.00000,0.47494,0,walk-forward game state
+P-381,2026-09-11,NPB,Fukuoka SoftBank Hawks,Chiba Lotte Marines,HANDICAP,AWAY,1.50000,LOSS,0.52506,0.00000,0.52506,0,walk-forward game state
+P-381,2026-09-11,NPB,Fukuoka SoftBank Hawks,Chiba Lotte Marines,TOTAL,OVER,7.50000,WIN,0.45454,0.00000,0.45454,0,walk-forward game state
+P-381,2026-09-11,NPB,Fukuoka SoftBank Hawks,Chiba Lotte Marines,TOTAL,UNDER,7.50000,LOSS,0.54546,0.00000,0.54546,0,walk-forward game state
+P-382,2026-09-11,NPB,Orix Buffaloes,Saitama Seibu Lions,HANDICAP,AWAY,-1.50000,LOSS,0.37500,0.00000,0.37500,0,walk-forward game state
+P-382,2026-09-11,NPB,Orix Buffaloes,Saitama Seibu Lions,HANDICAP,HOME,1.50000,WIN,0.62500,0.00000,0.62500,0,walk-forward game state
+P-382,2026-09-11,NPB,Orix Buffaloes,Saitama Seibu Lions,TOTAL,OVER,7.00000,WIN,0.39714,0.11655,0.44953,0,walk-forward game state
+P-382,2026-09-11,NPB,Orix Buffaloes,Saitama Seibu Lions,TOTAL,UNDER,7.00000,LOSS,0.48632,0.11655,0.55047,0,walk-forward game state
+P-383,2026-09-11,NPB,Hiroshima Toyo Carp,Yokohama DeNA BayStars,HANDICAP,AWAY,-1.50000,WIN,0.38025,0.00000,0.38025,0,walk-forward game state
+P-383,2026-09-11,NPB,Hiroshima Toyo Carp,Yokohama DeNA BayStars,HANDICAP,HOME,1.50000,LOSS,0.61975,0.00000,0.61975,0,walk-forward game state
+P-383,2026-09-11,NPB,Hiroshima Toyo Carp,Yokohama DeNA BayStars,TOTAL,OVER,6.50000,WIN,0.51072,0.00000,0.51072,0,walk-forward game state
+P-383,2026-09-11,NPB,Hiroshima Toyo Carp,Yokohama DeNA BayStars,TOTAL,UNDER,6.50000,LOSS,0.48928,0.00000,0.48928,0,walk-forward game state
+P-390,2026-09-11,MLB,Milwaukee Brewers,Cincinnati Reds,HANDICAP,HOME,-1.50000,WIN,0.47341,0.00000,0.47341,0,walk-forward game state
+P-390,2026-09-11,MLB,Milwaukee Brewers,Cincinnati Reds,HANDICAP,AWAY,1.50000,LOSS,0.52659,0.00000,0.52659,0,walk-forward game state
+P-390,2026-09-11,MLB,Milwaukee Brewers,Cincinnati Reds,TOTAL,OVER,8.00000,WIN,0.49068,0.07747,0.53189,0,walk-forward game state
+P-390,2026-09-11,MLB,Milwaukee Brewers,Cincinnati Reds,TOTAL,UNDER,8.00000,LOSS,0.43185,0.07747,0.46811,0,walk-forward game state
+P-391,2026-09-11,MLB,Minnesota Twins,Cleveland Guardians,HANDICAP,AWAY,-1.50000,WIN,0.37785,0.00000,0.37785,0,walk-forward game state
+P-391,2026-09-11,MLB,Minnesota Twins,Cleveland Guardians,HANDICAP,HOME,1.50000,LOSS,0.62215,0.00000,0.62215,0,walk-forward game state
+P-391,2026-09-11,MLB,Minnesota Twins,Cleveland Guardians,TOTAL,OVER,7.50000,LOSS,0.60363,0.00000,0.60363,0,walk-forward game state
+P-391,2026-09-11,MLB,Minnesota Twins,Cleveland Guardians,TOTAL,UNDER,7.50000,WIN,0.39637,0.00000,0.39637,0,walk-forward game state
+P-392,2026-09-11,MLB,St. Louis Cardinals,Chicago White Sox,HANDICAP,AWAY,-1.50000,LOSS,0.36689,0.00000,0.36689,0,walk-forward game state
+P-392,2026-09-11,MLB,St. Louis Cardinals,Chicago White Sox,HANDICAP,HOME,1.50000,WIN,0.63311,0.00000,0.63311,0,walk-forward game state
+P-392,2026-09-11,MLB,St. Louis Cardinals,Chicago White Sox,TOTAL,OVER,7.50000,WIN,0.57691,0.00000,0.57691,0,walk-forward game state
+P-392,2026-09-11,MLB,St. Louis Cardinals,Chicago White Sox,TOTAL,UNDER,7.50000,LOSS,0.42309,0.00000,0.42309,0,walk-forward game state
+P-393,2026-09-11,MLB,Athletics,Seattle Mariners,HANDICAP,AWAY,-1.50000,LOSS,0.42134,0.00000,0.42134,0,walk-forward game state
+P-393,2026-09-11,MLB,Athletics,Seattle Mariners,HANDICAP,HOME,1.50000,WIN,0.57866,0.00000,0.57866,0,walk-forward game state
+P-393,2026-09-11,MLB,Athletics,Seattle Mariners,TOTAL,OVER,10.50000,WIN,0.47189,0.00000,0.47189,0,walk-forward game state
+P-393,2026-09-11,MLB,Athletics,Seattle Mariners,TOTAL,UNDER,10.50000,LOSS,0.52811,0.00000,0.52811,0,walk-forward game state
+P-403,2026-09-12,MLB,Detroit Tigers,Colorado Rockies,HANDICAP,HOME,-1.50000,WIN,0.45496,0.00000,0.45496,0,walk-forward game state
+P-403,2026-09-12,MLB,Detroit Tigers,Colorado Rockies,HANDICAP,AWAY,1.50000,LOSS,0.54504,0.00000,0.54504,0,walk-forward game state
+P-403,2026-09-12,MLB,Detroit Tigers,Colorado Rockies,TOTAL,OVER,8.50000,WIN,0.48157,0.00000,0.48157,0,walk-forward game state
+P-403,2026-09-12,MLB,Detroit Tigers,Colorado Rockies,TOTAL,UNDER,8.50000,LOSS,0.51843,0.00000,0.51843,0,walk-forward game state
+P-404,2026-09-12,MLB,Athletics,Seattle Mariners,HANDICAP,AWAY,-1.50000,WIN,0.41950,0.00000,0.41950,0,walk-forward game state
+P-404,2026-09-12,MLB,Athletics,Seattle Mariners,HANDICAP,HOME,1.50000,LOSS,0.58050,0.00000,0.58050,0,walk-forward game state
+P-404,2026-09-12,MLB,Athletics,Seattle Mariners,TOTAL,OVER,9.50000,WIN,0.53814,0.00000,0.53814,0,walk-forward game state
+P-404,2026-09-12,MLB,Athletics,Seattle Mariners,TOTAL,UNDER,9.50000,LOSS,0.46186,0.00000,0.46186,0,walk-forward game state
+P-405,2026-09-13,NPB,Hanshin Tigers,Chunichi Dragons,HANDICAP,HOME,-1.50000,LOSS,0.36490,0.00000,0.36490,0,walk-forward game state
+P-405,2026-09-13,NPB,Hanshin Tigers,Chunichi Dragons,HANDICAP,AWAY,1.50000,WIN,0.63510,0.00000,0.63510,0,walk-forward game state
+P-405,2026-09-13,NPB,Hanshin Tigers,Chunichi Dragons,TOTAL,OVER,5.50000,LOSS,0.48430,0.00000,0.48430,0,walk-forward game state
+P-405,2026-09-13,NPB,Hanshin Tigers,Chunichi Dragons,TOTAL,UNDER,5.50000,WIN,0.51570,0.00000,0.51570,0,walk-forward game state
+P-416,2026-09-13,MLB,New York Yankees,New York Mets,HANDICAP,HOME,-1.50000,WIN,0.44413,0.00000,0.44413,0,walk-forward game state
+P-416,2026-09-13,MLB,New York Yankees,New York Mets,HANDICAP,AWAY,1.50000,LOSS,0.55587,0.00000,0.55587,0,walk-forward game state
+P-416,2026-09-13,MLB,New York Yankees,New York Mets,TOTAL,OVER,8.00000,LOSS,0.51686,0.07640,0.55962,0,walk-forward game state
+P-416,2026-09-13,MLB,New York Yankees,New York Mets,TOTAL,UNDER,8.00000,WIN,0.40674,0.07640,0.44038,0,walk-forward game state
+P-417,2026-09-14,NPB,Hanshin Tigers,Chunichi Dragons,HANDICAP,HOME,-1.50000,LOSS,0.35997,0.00000,0.35997,0,walk-forward game state
+P-417,2026-09-14,NPB,Hanshin Tigers,Chunichi Dragons,HANDICAP,AWAY,1.50000,WIN,0.64003,0.00000,0.64003,0,walk-forward game state
+P-417,2026-09-14,NPB,Hanshin Tigers,Chunichi Dragons,TOTAL,OVER,5.50000,WIN,0.46887,0.00000,0.46887,0,walk-forward game state
+P-417,2026-09-14,NPB,Hanshin Tigers,Chunichi Dragons,TOTAL,UNDER,5.50000,LOSS,0.53113,0.00000,0.53113,0,walk-forward game state
+P-420,2026-09-14,MLB,Chicago Cubs,Atlanta Braves,HANDICAP,HOME,-1.50000,WIN,0.38258,0.00000,0.38258,0,walk-forward game state
+P-420,2026-09-14,MLB,Chicago Cubs,Atlanta Braves,HANDICAP,AWAY,1.50000,LOSS,0.61742,0.00000,0.61742,0,walk-forward game state
+P-420,2026-09-14,MLB,Chicago Cubs,Atlanta Braves,TOTAL,OVER,9.50000,WIN,0.42196,0.00000,0.42196,0,walk-forward game state
+P-420,2026-09-14,MLB,Chicago Cubs,Atlanta Braves,TOTAL,UNDER,9.50000,LOSS,0.57804,0.00000,0.57804,0,walk-forward game state
+P-421,2026-09-14,MLB,Minnesota Twins,New York Yankees,HANDICAP,AWAY,-1.50000,WIN,0.46578,0.00000,0.46578,0,walk-forward game state
+P-421,2026-09-14,MLB,Minnesota Twins,New York Yankees,HANDICAP,HOME,1.50000,LOSS,0.53422,0.00000,0.53422,0,walk-forward game state
+P-423,2026-09-14,MLB,Colorado Rockies,San Diego Padres,HANDICAP,AWAY,-1.50000,LOSS,0.49850,0.00000,0.49850,0,walk-forward game state
+P-423,2026-09-14,MLB,Colorado Rockies,San Diego Padres,HANDICAP,HOME,1.50000,WIN,0.50150,0.00000,0.50150,0,walk-forward game state
+P-423,2026-09-14,MLB,Colorado Rockies,San Diego Padres,TOTAL,OVER,11.00000,WIN,0.46119,0.08318,0.50303,0,walk-forward game state
+P-423,2026-09-14,MLB,Colorado Rockies,San Diego Padres,TOTAL,UNDER,11.00000,LOSS,0.45563,0.08318,0.49697,0,walk-forward game state
+P-384,2026-09-15,KBO,Samsung Lions,Kiwoom Heroes,HANDICAP,HOME,-1.50000,WIN,,,,0,no matching game in the training table
+P-384,2026-09-15,KBO,Samsung Lions,Kiwoom Heroes,HANDICAP,AWAY,1.50000,LOSS,,,,0,no matching game in the training table
+P-384,2026-09-15,KBO,Samsung Lions,Kiwoom Heroes,TOTAL,OVER,11.50000,LOSS,,,,0,no matching game in the training table
+P-384,2026-09-15,KBO,Samsung Lions,Kiwoom Heroes,TOTAL,UNDER,11.50000,WIN,,,,0,no matching game in the training table
+P-385,2026-09-15,KBO,Lotte Giants,KT Wiz,HANDICAP,AWAY,-1.50000,WIN,,,,0,no matching game in the training table
+P-385,2026-09-15,KBO,Lotte Giants,KT Wiz,HANDICAP,HOME,1.50000,LOSS,,,,0,no matching game in the training table
+P-385,2026-09-15,KBO,Lotte Giants,KT Wiz,TOTAL,OVER,9.50000,LOSS,,,,0,no matching game in the training table
+P-385,2026-09-15,KBO,Lotte Giants,KT Wiz,TOTAL,UNDER,9.50000,WIN,,,,0,no matching game in the training table
+P-219,2026-09-16,MLB,Tampa Bay Rays,New York Mets,HANDICAP,HOME,-1.50000,LOSS,,,,0,no matching game in the training table
+P-219,2026-09-16,MLB,Tampa Bay Rays,New York Mets,HANDICAP,AWAY,1.50000,WIN,,,,0,no matching game in the training table
+P-219,2026-09-16,MLB,Tampa Bay Rays,New York Mets,TOTAL,OVER,7.50000,LOSS,,,,0,no matching game in the training table
+P-219,2026-09-16,MLB,Tampa Bay Rays,New York Mets,TOTAL,UNDER,7.50000,WIN,,,,0,no matching game in the training table
+P-220,2026-09-16,MLB,Cincinnati Reds,San Diego Padres,HANDICAP,AWAY,-1.50000,WIN,,,,0,no matching game in the training table
+P-220,2026-09-16,MLB,Cincinnati Reds,San Diego Padres,HANDICAP,HOME,1.50000,LOSS,,,,0,no matching game in the training table
+P-220,2026-09-16,MLB,Cincinnati Reds,San Diego Padres,TOTAL,OVER,9.00000,LOSS,,,,0,no matching game in the training table
+P-220,2026-09-16,MLB,Cincinnati Reds,San Diego Padres,TOTAL,UNDER,9.00000,WIN,,,,0,no matching game in the training table
+P-221,2026-09-16,MLB,Washington Nationals,Miami Marlins,HANDICAP,AWAY,-1.50000,LOSS,,,,0,no matching game in the training table
+P-221,2026-09-16,MLB,Washington Nationals,Miami Marlins,HANDICAP,HOME,1.50000,WIN,,,,0,no matching game in the training table
+P-221,2026-09-16,MLB,Washington Nationals,Miami Marlins,TOTAL,OVER,8.50000,WIN,,,,0,no matching game in the training table
+P-221,2026-09-16,MLB,Washington Nationals,Miami Marlins,TOTAL,UNDER,8.50000,LOSS,,,,0,no matching game in the training table
+P-222,2026-09-16,MLB,Boston Red Sox,Seattle Mariners,HANDICAP,HOME,-1.50000,LOSS,,,,0,no matching game in the training table
+P-222,2026-09-16,MLB,Boston Red Sox,Seattle Mariners,HANDICAP,AWAY,1.50000,WIN,,,,0,no matching game in the training table
+P-222,2026-09-16,MLB,Boston Red Sox,Seattle Mariners,TOTAL,OVER,7.50000,WIN,,,,0,no matching game in the training table
+P-222,2026-09-16,MLB,Boston Red Sox,Seattle Mariners,TOTAL,UNDER,7.50000,LOSS,,,,0,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,HANDICAP,AWAY,-1.50000,LOSS,,,,1,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,HANDICAP,HOME,1.50000,WIN,,,,0,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,TOTAL,OVER,8.00000,WIN,,,,0,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,TOTAL,UNDER,8.00000,LOSS,,,,0,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,WINNER,AWAY,0.00000,LOSS,,,,0,no matching game in the training table
+P-223,2026-09-16,MLB,Los Angeles Angels,New York Yankees,WINNER,HOME,0.00000,WIN,,,,1,no matching game in the training table
+P-224,2026-09-16,MLB,Arizona Diamondbacks,Philadelphia Phillies,HANDICAP,AWAY,1.50000,WIN,,,,0,no matching game in the training table
+P-224,2026-09-16,MLB,Arizona Diamondbacks,Philadelphia Phillies,HANDICAP,HOME,1.50000,WIN,,,,0,no matching game in the training table
+P-224,2026-09-16,MLB,Arizona Diamondbacks,Philadelphia Phillies,TOTAL,OVER,8.50000,LOSS,,,,0,no matching game in the training table
+P-224,2026-09-16,MLB,Arizona Diamondbacks,Philadelphia Phillies,TOTAL,UNDER,8.50000,WIN,,,,0,no matching game in the training table
+P-226,2026-09-16,NPB,Tokyo Yakult Swallows,Hanshin Tigers,HANDICAP,AWAY,-2.50000,WIN,,,,0,no matching game in the training table
+P-226,2026-09-16,NPB,Tokyo Yakult Swallows,Hanshin Tigers,HANDICAP,HOME,2.50000,LOSS,,,,0,no matching game in the training table
+P-226,2026-09-16,NPB,Tokyo Yakult Swallows,Hanshin Tigers,TOTAL,OVER,7.50000,WIN,,,,0,no matching game in the training table
+P-226,2026-09-16,NPB,Tokyo Yakult Swallows,Hanshin Tigers,TOTAL,UNDER,7.50000,LOSS,,,,0,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,HANDICAP,AWAY,-0.50000,WIN,,,,1,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,HANDICAP,HOME,-1.50000,LOSS,,,,1,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,HANDICAP,HOME,0.50000,LOSS,,,,0,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,HANDICAP,AWAY,1.50000,WIN,,,,0,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,TOTAL,OVER,6.50000,LOSS,,,,0,no matching game in the training table
+P-227,2026-09-16,NPB,Chunichi Dragons,Hiroshima Toyo Carp,TOTAL,UNDER,6.50000,WIN,,,,0,no matching game in the training table
+P-228,2026-09-16,NPB,Tohoku Rakuten Golden Eagles,Orix Buffaloes,HANDICAP,AWAY,0.50000,LOSS,,,,0,no matching game in the training table
+P-228,2026-09-16,NPB,Tohoku Rakuten Golden Eagles,Orix Buffaloes,HANDICAP,HOME,0.50000,WIN,,,,0,no matching game in the training table
+P-228,2026-09-16,NPB,Tohoku Rakuten Golden Eagles,Orix Buffaloes,TOTAL,OVER,6.50000,LOSS,,,,0,no matching game in the training table
+P-228,2026-09-16,NPB,Tohoku Rakuten Golden Eagles,Orix Buffaloes,TOTAL,UNDER,6.50000,WIN,,,,0,no matching game in the training table
+P-229,2026-09-16,KBO,KT Wiz,Hanwha Eagles,HANDICAP,HOME,-1.50000,WIN,0.45234,0.00000,0.45234,0,walk-forward game state
+P-229,2026-09-16,KBO,KT Wiz,Hanwha Eagles,HANDICAP,AWAY,1.50000,LOSS,0.54766,0.00000,0.54766,0,walk-forward game state
+P-229,2026-09-16,KBO,KT Wiz,Hanwha Eagles,TOTAL,OVER,9.50000,LOSS,0.60285,0.00000,0.60285,0,walk-forward game state
+P-229,2026-09-16,KBO,KT Wiz,Hanwha Eagles,TOTAL,UNDER,9.50000,WIN,0.39715,0.00000,0.39715,0,walk-forward game state
+P-230,2026-09-16,KBO,NC Dinos,KIA Tigers,HANDICAP,AWAY,-1.50000,LOSS,,,,1,no matching game in the training table
+P-230,2026-09-16,KBO,NC Dinos,KIA Tigers,HANDICAP,HOME,1.50000,WIN,,,,0,no matching game in the training table
+P-230,2026-09-16,KBO,NC Dinos,KIA Tigers,TOTAL,OVER,9.50000,LOSS,,,,0,no matching game in the training table
+P-230,2026-09-16,KBO,NC Dinos,KIA Tigers,TOTAL,UNDER,9.50000,WIN,,,,0,no matching game in the training table
+P-230,2026-09-16,KBO,NC Dinos,KIA Tigers,WINNER,AWAY,0.00000,LOSS,,,,0,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,HANDICAP,HOME,-0.50000,LOSS,,,,1,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,HANDICAP,AWAY,-1.50000,WIN,,,,1,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,HANDICAP,AWAY,0.50000,WIN,,,,0,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,HANDICAP,HOME,1.50000,LOSS,,,,0,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,TOTAL,OVER,8.50000,LOSS,,,,0,no matching game in the training table
+P-231,2026-09-16,KBO,Doosan Bears,LG Twins,TOTAL,UNDER,8.50000,WIN,,,,0,no matching game in the training table
+P-442,2026-09-16,MLB,Cleveland Guardians,Chicago White Sox,HANDICAP,HOME,-1.50000,WIN,0.36104,0.00000,0.36104,0,walk-forward game state
+P-442,2026-09-16,MLB,Cleveland Guardians,Chicago White Sox,HANDICAP,AWAY,1.50000,LOSS,0.63896,0.00000,0.63896,0,walk-forward game state
+P-442,2026-09-16,MLB,Cleveland Guardians,Chicago White Sox,TOTAL,OVER,7.00000,WIN,0.56991,0.10850,0.63927,0,walk-forward game state
+P-442,2026-09-16,MLB,Cleveland Guardians,Chicago White Sox,TOTAL,UNDER,7.00000,LOSS,0.32158,0.10850,0.36073,0,walk-forward game state
+P-443,2026-09-16,MLB,St. Louis Cardinals,San Francisco Giants,HANDICAP,HOME,-1.50000,LOSS,0.38353,0.00000,0.38353,0,walk-forward game state
+P-443,2026-09-16,MLB,St. Louis Cardinals,San Francisco Giants,HANDICAP,AWAY,1.50000,WIN,0.61647,0.00000,0.61647,0,walk-forward game state
+P-443,2026-09-16,MLB,St. Louis Cardinals,San Francisco Giants,TOTAL,OVER,8.00000,WIN,0.50855,0.07698,0.55096,0,walk-forward game state
+P-443,2026-09-16,MLB,St. Louis Cardinals,San Francisco Giants,TOTAL,UNDER,8.00000,LOSS,0.41447,0.07698,0.44904,0,walk-forward game state
+P-444,2026-09-16,MLB,Minnesota Twins,New York Yankees,HANDICAP,AWAY,-1.50000,LOSS,0.47255,0.00000,0.47255,0,walk-forward game state
+P-444,2026-09-16,MLB,Minnesota Twins,New York Yankees,HANDICAP,HOME,1.50000,WIN,0.52745,0.00000,0.52745,0,walk-forward game state
+P-444,2026-09-16,MLB,Minnesota Twins,New York Yankees,TOTAL,OVER,8.00000,WIN,0.51904,0.07711,0.56241,0,walk-forward game state
+P-444,2026-09-16,MLB,Minnesota Twins,New York Yankees,TOTAL,UNDER,8.00000,LOSS,0.40385,0.07711,0.43759,0,walk-forward game state
+P-446,2026-09-16,MLB,Chicago Cubs,Atlanta Braves,HANDICAP,HOME,-1.50000,WIN,0.38070,0.00000,0.38070,0,walk-forward game state
+P-446,2026-09-16,MLB,Chicago Cubs,Atlanta Braves,HANDICAP,AWAY,1.50000,LOSS,0.61930,0.00000,0.61930,0,walk-forward game state
+P-446,2026-09-16,MLB,Chicago Cubs,Atlanta Braves,TOTAL,OVER,7.50000,WIN,0.58585,0.00000,0.58585,0,walk-forward game state
+P-446,2026-09-16,MLB,Chicago Cubs,Atlanta Braves,TOTAL,UNDER,7.50000,LOSS,0.41415,0.00000,0.41415,0,walk-forward game state
+P-447,2026-09-16,MLB,Texas Rangers,Boston Red Sox,HANDICAP,AWAY,-1.50000,LOSS,0.40032,0.00000,0.40032,0,walk-forward game state
+P-447,2026-09-16,MLB,Texas Rangers,Boston Red Sox,HANDICAP,HOME,1.50000,WIN,0.59968,0.00000,0.59968,0,walk-forward game state
+P-447,2026-09-16,MLB,Texas Rangers,Boston Red Sox,TOTAL,OVER,8.00000,WIN,0.41411,0.07952,0.44989,0,walk-forward game state
+P-447,2026-09-16,MLB,Texas Rangers,Boston Red Sox,TOTAL,UNDER,8.00000,LOSS,0.50637,0.07952,0.55011,0,walk-forward game state
+P-448,2026-09-16,MLB,Houston Astros,Kansas City Royals,HANDICAP,HOME,-1.50000,LOSS,0.37778,0.00000,0.37778,0,walk-forward game state
+P-448,2026-09-16,MLB,Houston Astros,Kansas City Royals,HANDICAP,AWAY,1.50000,WIN,0.62222,0.00000,0.62222,0,walk-forward game state
+P-448,2026-09-16,MLB,Houston Astros,Kansas City Royals,TOTAL,OVER,9.00000,LOSS,0.38781,0.09871,0.43028,0,walk-forward game state
+P-448,2026-09-16,MLB,Houston Astros,Kansas City Royals,TOTAL,UNDER,9.00000,WIN,0.51348,0.09871,0.56972,0,walk-forward game state
+P-449,2026-09-16,MLB,Colorado Rockies,San Diego Padres,HANDICAP,AWAY,-1.50000,WIN,0.49138,0.00000,0.49138,0,walk-forward game state
+P-449,2026-09-16,MLB,Colorado Rockies,San Diego Padres,HANDICAP,HOME,1.50000,LOSS,0.50862,0.00000,0.50862,0,walk-forward game state
+P-449,2026-09-16,MLB,Colorado Rockies,San Diego Padres,TOTAL,OVER,11.00000,WIN,0.45170,0.08355,0.49288,0,walk-forward game state
+P-449,2026-09-16,MLB,Colorado Rockies,San Diego Padres,TOTAL,UNDER,11.00000,LOSS,0.46475,0.08355,0.50712,0,walk-forward game state
+P-450,2026-09-16,MLB,Arizona Diamondbacks,Miami Marlins,HANDICAP,HOME,-1.50000,LOSS,0.38060,0.00000,0.38060,0,walk-forward game state
+P-450,2026-09-16,MLB,Arizona Diamondbacks,Miami Marlins,HANDICAP,AWAY,1.50000,WIN,0.61940,0.00000,0.61940,0,walk-forward game state
+P-450,2026-09-16,MLB,Arizona Diamondbacks,Miami Marlins,TOTAL,OVER,9.00000,LOSS,0.40590,0.09871,0.45036,0,walk-forward game state
+P-450,2026-09-16,MLB,Arizona Diamondbacks,Miami Marlins,TOTAL,UNDER,9.00000,WIN,0.49538,0.09871,0.54964,0,walk-forward game state
+P-432,2026-09-17,KBO,Hanwha Eagles,KT Wiz,HANDICAP,HOME,-1.50000,LOSS,0.32639,0.00000,0.32639,0,walk-forward game state
+P-432,2026-09-17,KBO,Hanwha Eagles,KT Wiz,HANDICAP,AWAY,1.50000,WIN,0.67361,0.00000,0.67361,0,walk-forward game state
+P-432,2026-09-17,KBO,Hanwha Eagles,KT Wiz,TOTAL,OVER,9.50000,LOSS,0.60285,0.00000,0.60285,0,walk-forward game state
+P-432,2026-09-17,KBO,Hanwha Eagles,KT Wiz,TOTAL,UNDER,9.50000,WIN,0.39715,0.00000,0.39715,0,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,HANDICAP,HOME,-1.50000,LOSS,0.36058,0.00000,0.36058,1,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,HANDICAP,AWAY,1.50000,WIN,0.63942,0.00000,0.63942,0,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TEAM_TOTAL,OVER,3.50000,WIN,0.66404,0.00000,0.66404,0,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TEAM_TOTAL,UNDER,3.50000,LOSS,0.33596,0.00000,0.33596,1,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TEAM_TOTAL,OVER,3.50000,LOSS,0.64528,0.00000,0.64528,0,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TEAM_TOTAL,UNDER,3.50000,WIN,0.35472,0.00000,0.35472,1,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TOTAL,OVER,10.50000,WIN,0.50096,0.00000,0.50096,0,walk-forward game state
+P-433,2026-09-17,KBO,NC Dinos,LG Twins,TOTAL,UNDER,10.50000,LOSS,0.49904,0.00000,0.49904,1,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,HANDICAP,AWAY,-2.50000,LOSS,0.29903,0.00000,0.29903,1,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,HANDICAP,HOME,2.50000,WIN,0.70097,0.00000,0.70097,0,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,TOTAL,OVER,10.50000,LOSS,0.27868,0.00000,0.27868,1,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,TOTAL,UNDER,10.50000,WIN,0.72132,0.00000,0.72132,0,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,TOTAL,OVER,8.50000,LOSS,0.42955,0.00000,0.42955,1,walk-forward game state
+P-434,2026-09-17,KBO,Doosan Bears,Samsung Lions,TOTAL,UNDER,8.50000,WIN,0.57045,0.00000,0.57045,0,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,HANDICAP,HOME,-1.50000,LOSS,0.37720,0.00000,0.37720,1,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,HANDICAP,AWAY,1.50000,WIN,0.62280,0.00000,0.62280,0,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,TEAM_TOTAL,OVER,4.50000,LOSS,0.53522,0.00000,0.53522,1,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,TEAM_TOTAL,UNDER,4.50000,WIN,0.46478,0.00000,0.46478,0,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,TEAM_TOTAL,OVER,3.50000,WIN,0.64997,0.00000,0.64997,0,walk-forward game state
+P-435,2026-09-17,KBO,Lotte Giants,SSG Landers,TEAM_TOTAL,UNDER,3.50000,LOSS,0.35003,0.00000,0.35003,1,walk-forward game state
+P-453,2026-09-17,MLB,Pittsburgh Pirates,Milwaukee Brewers,HANDICAP,AWAY,-1.50000,LOSS,0.43265,0.00000,0.43265,0,walk-forward game state
+P-453,2026-09-17,MLB,Pittsburgh Pirates,Milwaukee Brewers,HANDICAP,HOME,1.50000,WIN,0.56735,0.00000,0.56735,0,walk-forward game state
+P-453,2026-09-17,MLB,Pittsburgh Pirates,Milwaukee Brewers,TOTAL,OVER,8.50000,WIN,0.53651,0.00000,0.53651,0,walk-forward game state
+P-453,2026-09-17,MLB,Pittsburgh Pirates,Milwaukee Brewers,TOTAL,UNDER,8.50000,LOSS,0.46349,0.00000,0.46349,0,walk-forward game state
+P-455,2026-09-17,MLB,Cincinnati Reds,Los Angeles Dodgers,HANDICAP,AWAY,-1.50000,WIN,0.49747,0.00000,0.49747,0,walk-forward game state
+P-455,2026-09-17,MLB,Cincinnati Reds,Los Angeles Dodgers,HANDICAP,HOME,1.50000,LOSS,0.50253,0.00000,0.50253,0,walk-forward game state
+P-455,2026-09-17,MLB,Cincinnati Reds,Los Angeles Dodgers,TOTAL,OVER,10.00000,PUSH,0.34422,0.06920,0.36981,0,walk-forward game state
+P-455,2026-09-17,MLB,Cincinnati Reds,Los Angeles Dodgers,TOTAL,UNDER,10.00000,PUSH,0.58658,0.06920,0.63019,0,walk-forward game state
+P-460,2026-09-17,CPBL,Fubon Guardians,Rakuten Monkeys,HANDICAP,HOME,-1.50000,LOSS,0.31313,0.00000,0.31313,0,walk-forward game state
+P-460,2026-09-17,CPBL,Fubon Guardians,Rakuten Monkeys,HANDICAP,AWAY,1.50000,WIN,0.68687,0.00000,0.68687,1,walk-forward game state
+P-460,2026-09-17,CPBL,Fubon Guardians,Rakuten Monkeys,TOTAL,OVER,6.50000,LOSS,0.52457,0.00000,0.52457,0,walk-forward game state
+P-460,2026-09-17,CPBL,Fubon Guardians,Rakuten Monkeys,TOTAL,UNDER,6.50000,WIN,0.47543,0.00000,0.47543,0,walk-forward game state
+P-460,2026-09-17,CPBL,Fubon Guardians,Rakuten Monkeys,WINNER,AWAY,0.00000,LOSS,0.48477,0.00907,0.48921,0,walk-forward game state
+P-458,2026-09-18,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,HOME,-1.50000,WIN,0.34012,0.00000,0.34012,0,walk-forward game state
+P-458,2026-09-18,NPB,Yomiuri Giants,Chunichi Dragons,HANDICAP,AWAY,1.50000,LOSS,0.65988,0.00000,0.65988,0,walk-forward game state
+P-458,2026-09-18,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,OVER,5.50000,LOSS,0.52942,0.00000,0.52942,0,walk-forward game state
+P-458,2026-09-18,NPB,Yomiuri Giants,Chunichi Dragons,TOTAL,UNDER,5.50000,WIN,0.47058,0.00000,0.47058,0,walk-forward game state
+P-463,2026-09-18,MLB,Cincinnati Reds,Chicago Cubs,HANDICAP,AWAY,-1.50000,LOSS,0.48291,0.00000,0.48291,0,walk-forward game state
+P-463,2026-09-18,MLB,Cincinnati Reds,Chicago Cubs,HANDICAP,HOME,1.50000,WIN,0.51709,0.00000,0.51709,0,walk-forward game state
+P-463,2026-09-18,MLB,Cincinnati Reds,Chicago Cubs,TOTAL,OVER,8.50000,WIN,0.58811,0.00000,0.58811,0,walk-forward game state
+P-463,2026-09-18,MLB,Cincinnati Reds,Chicago Cubs,TOTAL,UNDER,8.50000,LOSS,0.41189,0.00000,0.41189,0,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,HANDICAP,AWAY,-1.50000,LOSS,0.43338,0.00000,0.43338,1,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,HANDICAP,HOME,1.50000,WIN,0.56662,0.00000,0.56662,0,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,TOTAL,OVER,8.50000,WIN,0.48596,0.00000,0.48596,0,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,TOTAL,UNDER,8.50000,LOSS,0.51404,0.00000,0.51404,0,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,WINNER,AWAY,0.00000,WIN,0.54587,0.00000,0.54587,0,walk-forward game state
+P-464,2026-09-18,MLB,Baltimore Orioles,Milwaukee Brewers,WINNER,HOME,0.00000,LOSS,0.45413,0.00000,0.45413,1,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,HANDICAP,AWAY,-1.50000,LOSS,0.36686,0.00000,0.36686,1,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,HANDICAP,HOME,1.50000,WIN,0.63314,0.00000,0.63314,0,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,TOTAL,OVER,7.50000,WIN,0.51586,0.00000,0.51586,0,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,TOTAL,UNDER,7.50000,LOSS,0.48414,0.00000,0.48414,1,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,WINNER,AWAY,0.00000,LOSS,0.48046,0.00000,0.48046,0,walk-forward game state
+P-467,2026-09-18,MLB,Texas Rangers,Toronto Blue Jays,WINNER,HOME,0.00000,WIN,0.51954,0.00000,0.51954,1,walk-forward game state
+P-470,2026-09-19,NPB,Chiba Lotte Marines,Saitama Seibu Lions,HANDICAP,AWAY,-1.50000,WIN,0.36458,0.00000,0.36458,1,walk-forward game state
+P-470,2026-09-19,NPB,Chiba Lotte Marines,Saitama Seibu Lions,HANDICAP,HOME,1.50000,LOSS,0.63542,0.00000,0.63542,0,walk-forward game state
+P-470,2026-09-19,NPB,Chiba Lotte Marines,Saitama Seibu Lions,TOTAL,OVER,6.50000,LOSS,0.53844,0.00000,0.53844,0,walk-forward game state
+P-470,2026-09-19,NPB,Chiba Lotte Marines,Saitama Seibu Lions,TOTAL,UNDER,6.50000,WIN,0.46156,0.00000,0.46156,0,walk-forward game state
+P-470,2026-09-19,NPB,Chiba Lotte Marines,Saitama Seibu Lions,WINNER,AWAY,0.00000,WIN,0.48952,0.02529,0.50222,0,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,HANDICAP,HOME,-1.50000,WIN,0.45117,0.00000,0.45117,1,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,HANDICAP,AWAY,1.50000,LOSS,0.54883,0.00000,0.54883,0,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,TOTAL,OVER,7.50000,WIN,0.58904,0.00000,0.58904,0,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,TOTAL,UNDER,7.50000,LOSS,0.41096,0.00000,0.41096,0,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,WINNER,AWAY,0.00000,LOSS,0.36702,0.00000,0.36702,1,walk-forward game state
+P-474,2026-09-19,MLB,Cleveland Guardians,Athletics,WINNER,HOME,0.00000,WIN,0.63298,0.00000,0.63298,0,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,HANDICAP,HOME,-1.50000,LOSS,0.36197,0.00000,0.36197,1,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,HANDICAP,AWAY,1.50000,WIN,0.63803,0.00000,0.63803,0,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,TOTAL,OVER,7.00000,WIN,0.53465,0.11258,0.60248,0,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,TOTAL,UNDER,7.00000,LOSS,0.35276,0.11258,0.39752,0,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,WINNER,AWAY,0.00000,LOSS,0.45586,0.00000,0.45586,1,walk-forward game state
+P-476,2026-09-19,MLB,Los Angeles Angels,Minnesota Twins,WINNER,HOME,0.00000,WIN,0.54414,0.00000,0.54414,0,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,HANDICAP,AWAY,-1.50000,LOSS,0.37480,0.00000,0.37480,1,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,HANDICAP,HOME,1.50000,WIN,0.62520,0.00000,0.62520,0,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,TOTAL,OVER,8.00000,LOSS,0.53311,0.07585,0.57687,0,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,TOTAL,UNDER,8.00000,WIN,0.39104,0.07585,0.42313,0,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,WINNER,AWAY,0.00000,LOSS,0.47660,0.00000,0.47660,0,walk-forward game state
+P-486,2026-09-21,MLB,San Francisco Giants,Minnesota Twins,WINNER,HOME,0.00000,WIN,0.52340,0.00000,0.52340,1,walk-forward game state
+P-489,2026-09-22,NPB,Yokohama DeNA BayStars,Chunichi Dragons,HANDICAP,HOME,-1.50000,WIN,0.38478,0.00000,0.38478,1,walk-forward game state
+P-489,2026-09-22,NPB,Yokohama DeNA BayStars,Chunichi Dragons,HANDICAP,AWAY,1.50000,LOSS,0.61522,0.00000,0.61522,0,walk-forward game state
+P-489,2026-09-22,NPB,Yokohama DeNA BayStars,Chunichi Dragons,TOTAL,OVER,6.50000,WIN,0.60577,0.00000,0.60577,0,walk-forward game state
+P-489,2026-09-22,NPB,Yokohama DeNA BayStars,Chunichi Dragons,TOTAL,UNDER,6.50000,LOSS,0.39423,0.00000,0.39423,0,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,HANDICAP,HOME,-1.50000,WIN,0.40552,0.00000,0.40552,1,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,HANDICAP,AWAY,1.50000,LOSS,0.59448,0.00000,0.59448,0,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,TOTAL,OVER,8.50000,LOSS,0.46367,0.00000,0.46367,0,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,TOTAL,UNDER,8.50000,WIN,0.53633,0.00000,0.53633,1,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,WINNER,AWAY,0.00000,LOSS,0.40835,0.00000,0.40835,1,walk-forward game state
+P-492,2026-09-22,MLB,Los Angeles Dodgers,San Diego Padres,WINNER,HOME,0.00000,WIN,0.59165,0.00000,0.59165,0,walk-forward game state
+P-491,2026-09-23,NPB,Chiba Lotte Marines,Orix Buffaloes,HANDICAP,HOME,-1.50000,LOSS,0.35989,0.00000,0.35989,1,walk-forward game state
+P-491,2026-09-23,NPB,Chiba Lotte Marines,Orix Buffaloes,HANDICAP,AWAY,1.50000,WIN,0.64011,0.00000,0.64011,0,walk-forward game state
+P-491,2026-09-23,NPB,Chiba Lotte Marines,Orix Buffaloes,TOTAL,OVER,7.00000,LOSS,0.50813,0.11183,0.57211,0,walk-forward game state
+P-491,2026-09-23,NPB,Chiba Lotte Marines,Orix Buffaloes,TOTAL,UNDER,7.00000,WIN,0.38003,0.11183,0.42789,0,walk-forward game state
+P-491,2026-09-23,NPB,Chiba Lotte Marines,Orix Buffaloes,WINNER,HOME,0.00000,LOSS,0.53801,0.02241,0.55035,0,walk-forward game state
+P-493,2026-09-23,KBO,Doosan Bears,KIA Tigers,HANDICAP,AWAY,-1.50000,LOSS,0.38048,0.00000,0.38048,1,walk-forward game state
+P-493,2026-09-23,KBO,Doosan Bears,KIA Tigers,HANDICAP,HOME,1.50000,WIN,0.61952,0.00000,0.61952,0,walk-forward game state
+P-493,2026-09-23,KBO,Doosan Bears,KIA Tigers,TOTAL,OVER,7.50000,LOSS,0.55481,0.00000,0.55481,0,walk-forward game state
+P-493,2026-09-23,KBO,Doosan Bears,KIA Tigers,TOTAL,UNDER,7.50000,WIN,0.44519,0.00000,0.44519,0,walk-forward game state
+P-493,2026-09-23,KBO,Doosan Bears,KIA Tigers,WINNER,AWAY,0.00000,LOSS,0.49186,0.02277,0.50332,0,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,HANDICAP,HOME,-1.50000,LOSS,0.39047,0.00000,0.39047,1,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,HANDICAP,AWAY,1.50000,WIN,0.60953,0.00000,0.60953,0,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,TOTAL,OVER,7.50000,LOSS,0.56945,0.00000,0.56945,0,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,TOTAL,UNDER,7.50000,WIN,0.43055,0.00000,0.43055,0,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,WINNER,AWAY,0.00000,WIN,0.42932,0.00000,0.42932,1,walk-forward game state
+P-500,2026-09-23,MLB,Detroit Tigers,Washington Nationals,WINNER,HOME,0.00000,LOSS,0.57068,0.00000,0.57068,0,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,HANDICAP,HOME,-1.50000,WIN,0.34178,0.00000,0.34178,1,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,HANDICAP,AWAY,1.50000,LOSS,0.65822,0.00000,0.65822,0,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,TOTAL,OVER,7.50000,LOSS,0.50607,0.00000,0.50607,0,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,TOTAL,UNDER,7.50000,WIN,0.49393,0.00000,0.49393,0,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,WINNER,AWAY,0.00000,LOSS,0.47453,0.00000,0.47453,1,walk-forward game state
+P-501,2026-09-23,MLB,Baltimore Orioles,Toronto Blue Jays,WINNER,HOME,0.00000,WIN,0.52547,0.00000,0.52547,0,walk-forward game state
+P-502,2026-09-23,MLB,Kansas City Royals,Chicago White Sox,HANDICAP,AWAY,1.50000,WIN,0.66272,0.00000,0.66272,0,walk-forward game state
+P-502,2026-09-23,MLB,Kansas City Royals,Chicago White Sox,HANDICAP,HOME,1.50000,WIN,0.60483,0.00000,0.60483,0,walk-forward game state
+P-502,2026-09-23,MLB,Kansas City Royals,Chicago White Sox,TOTAL,OVER,8.50000,WIN,0.54327,0.00000,0.54327,0,walk-forward game state
+P-502,2026-09-23,MLB,Kansas City Royals,Chicago White Sox,TOTAL,UNDER,8.50000,LOSS,0.45673,0.00000,0.45673,0,walk-forward game state
+P-506,2026-09-23,MLB,Seattle Mariners,Houston Astros,HANDICAP,AWAY,1.50000,WIN,0.65594,0.00000,0.65594,0,walk-forward game state
+P-506,2026-09-23,MLB,Seattle Mariners,Houston Astros,HANDICAP,HOME,1.50000,WIN,0.64788,0.00000,0.64788,0,walk-forward game state
+P-506,2026-09-23,MLB,Seattle Mariners,Houston Astros,TOTAL,OVER,7.50000,WIN,0.48524,0.00000,0.48524,0,walk-forward game state
+P-506,2026-09-23,MLB,Seattle Mariners,Houston Astros,TOTAL,UNDER,7.50000,LOSS,0.51476,0.00000,0.51476,0,walk-forward game state
+P-516,2026-09-23,NPB,Yokohama DeNA BayStars,Chunichi Dragons,HANDICAP,HOME,-1.50000,LOSS,0.39018,0.00000,0.39018,1,walk-forward game state
+P-516,2026-09-23,NPB,Yokohama DeNA BayStars,Chunichi Dragons,HANDICAP,AWAY,1.50000,WIN,0.60982,0.00000,0.60982,0,walk-forward game state
+P-516,2026-09-23,NPB,Yokohama DeNA BayStars,Chunichi Dragons,TOTAL,OVER,7.50000,LOSS,0.50328,0.00000,0.50328,0,walk-forward game state
+P-516,2026-09-23,NPB,Yokohama DeNA BayStars,Chunichi Dragons,TOTAL,UNDER,7.50000,WIN,0.49672,0.00000,0.49672,0,walk-forward game state
+P-516,2026-09-23,NPB,Yokohama DeNA BayStars,Chunichi Dragons,WINNER,HOME,0.00000,WIN,0.57263,0.02229,0.58569,0,walk-forward game state
+P-507,2026-09-24,KBO,KT Wiz,NC Dinos,HANDICAP,HOME,-1.50000,LOSS,0.43088,0.00000,0.43088,1,walk-forward game state
+P-507,2026-09-24,KBO,KT Wiz,NC Dinos,HANDICAP,AWAY,1.50000,WIN,0.56912,0.00000,0.56912,0,walk-forward game state
+P-507,2026-09-24,KBO,KT Wiz,NC Dinos,TOTAL,OVER,9.50000,LOSS,0.54055,0.00000,0.54055,0,walk-forward game state
+P-507,2026-09-24,KBO,KT Wiz,NC Dinos,TOTAL,UNDER,9.50000,WIN,0.45945,0.00000,0.45945,0,walk-forward game state
+P-507,2026-09-24,KBO,KT Wiz,NC Dinos,WINNER,HOME,0.00000,WIN,0.56130,0.01854,0.57190,0,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,HANDICAP,HOME,-1.50000,LOSS,0.38731,0.00000,0.38731,1,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,HANDICAP,AWAY,1.50000,WIN,0.61269,0.00000,0.61269,0,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,TOTAL,OVER,6.50000,LOSS,0.68972,0.00000,0.68972,0,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,TOTAL,UNDER,6.50000,WIN,0.31028,0.00000,0.31028,0,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,WINNER,AWAY,0.00000,LOSS,0.43494,0.00000,0.43494,1,walk-forward game state
+P-510,2026-09-24,MLB,Pittsburgh Pirates,St. Louis Cardinals,WINNER,HOME,0.00000,WIN,0.56506,0.00000,0.56506,0,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,HANDICAP,HOME,-1.50000,LOSS,0.36772,0.00000,0.36772,1,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,HANDICAP,AWAY,1.50000,WIN,0.63228,0.00000,0.63228,0,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,TOTAL,OVER,7.00000,WIN,0.44546,0.11943,0.50588,0,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,TOTAL,UNDER,7.00000,LOSS,0.43511,0.11943,0.49412,0,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,WINNER,AWAY,0.00000,WIN,0.43409,0.00000,0.43409,1,walk-forward game state
+P-511,2026-09-24,MLB,Seattle Mariners,Los Angeles Angels,WINNER,HOME,0.00000,LOSS,0.56591,0.00000,0.56591,0,walk-forward game state
+P-512,2026-09-25,KBO,NC Dinos,Hanwha Eagles,HANDICAP,HOME,-1.50000,LOSS,0.37392,0.00000,0.37392,1,walk-forward game state
+P-512,2026-09-25,KBO,NC Dinos,Hanwha Eagles,HANDICAP,AWAY,1.50000,WIN,0.62608,0.00000,0.62608,0,walk-forward game state
+P-512,2026-09-25,KBO,NC Dinos,Hanwha Eagles,TOTAL,OVER,8.50000,WIN,0.64976,0.00000,0.64976,0,walk-forward game state
+P-512,2026-09-25,KBO,NC Dinos,Hanwha Eagles,TOTAL,UNDER,8.50000,LOSS,0.35024,0.00000,0.35024,0,walk-forward game state
+P-512,2026-09-25,KBO,NC Dinos,Hanwha Eagles,WINNER,HOME,0.00000,WIN,0.49712,0.01829,0.50639,0,walk-forward game state
+P-513,2026-09-25,NPB,Yokohama DeNA BayStars,Hanshin Tigers,HANDICAP,AWAY,-1.50000,LOSS,0.34292,0.00000,0.34292,1,walk-forward game state
+P-513,2026-09-25,NPB,Yokohama DeNA BayStars,Hanshin Tigers,HANDICAP,HOME,1.50000,WIN,0.65708,0.00000,0.65708,0,walk-forward game state
+P-513,2026-09-25,NPB,Yokohama DeNA BayStars,Hanshin Tigers,TOTAL,OVER,7.50000,LOSS,0.48227,0.00000,0.48227,0,walk-forward game state
+P-513,2026-09-25,NPB,Yokohama DeNA BayStars,Hanshin Tigers,TOTAL,UNDER,7.50000,WIN,0.51773,0.00000,0.51773,0,walk-forward game state
+P-513,2026-09-25,NPB,Yokohama DeNA BayStars,Hanshin Tigers,WINNER,AWAY,0.00000,LOSS,0.45625,0.02327,0.46712,0,walk-forward game state
+P-518,2026-09-26,MLB,Washington Nationals,New York Mets,HANDICAP,AWAY,1.50000,WIN,0.63731,0.00000,0.63731,0,walk-forward game state
+P-518,2026-09-26,MLB,Washington Nationals,New York Mets,HANDICAP,HOME,1.50000,LOSS,0.62115,0.00000,0.62115,0,walk-forward game state
+P-518,2026-09-26,MLB,Washington Nationals,New York Mets,TOTAL,OVER,8.50000,LOSS,0.58722,0.00000,0.58722,0,walk-forward game state
+P-518,2026-09-26,MLB,Washington Nationals,New York Mets,TOTAL,UNDER,8.50000,WIN,0.41278,0.00000,0.41278,0,walk-forward game state
+P-520,2026-09-27,KBO,Lotte Giants,Hanwha Eagles,HANDICAP,HOME,-1.50000,LOSS,0.37322,0.00000,0.37322,1,walk-forward game state
+P-520,2026-09-27,KBO,Lotte Giants,Hanwha Eagles,HANDICAP,AWAY,1.50000,WIN,0.62678,0.00000,0.62678,0,walk-forward game state
+P-520,2026-09-27,KBO,Lotte Giants,Hanwha Eagles,TOTAL,OVER,10.50000,LOSS,0.54523,0.00000,0.54523,0,walk-forward game state
+P-520,2026-09-27,KBO,Lotte Giants,Hanwha Eagles,TOTAL,UNDER,10.50000,WIN,0.45477,0.00000,0.45477,0,walk-forward game state
+P-520,2026-09-27,KBO,Lotte Giants,Hanwha Eagles,WINNER,HOME,0.00000,LOSS,0.49233,0.01740,0.50105,0,walk-forward game state
+P-525,2026-10-01,NPB,Hiroshima Toyo Carp,Chunichi Dragons,HANDICAP,AWAY,1.50000,LOSS,0.70065,0.00000,0.70065,0,walk-forward game state
+P-525,2026-10-01,NPB,Hiroshima Toyo Carp,Chunichi Dragons,HANDICAP,HOME,1.50000,WIN,0.64352,0.00000,0.64352,0,walk-forward game state
+P-525,2026-10-01,NPB,Hiroshima Toyo Carp,Chunichi Dragons,TOTAL,OVER,6.50000,LOSS,0.50640,0.00000,0.50640,0,walk-forward game state
+P-525,2026-10-01,NPB,Hiroshima Toyo Carp,Chunichi Dragons,TOTAL,UNDER,6.50000,WIN,0.49360,0.00000,0.49360,0,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,HANDICAP,AWAY,-1.50000,LOSS,0.33701,0.00000,0.33701,1,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,HANDICAP,HOME,1.50000,WIN,0.66299,0.00000,0.66299,0,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,TOTAL,OVER,7.50000,WIN,0.49168,0.00000,0.49168,0,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,TOTAL,UNDER,7.50000,LOSS,0.50832,0.00000,0.50832,1,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,WINNER,AWAY,0.00000,LOSS,0.45046,0.00000,0.45046,0,walk-forward game state
+P-530,2026-10-01,MLB,Atlanta Braves,Philadelphia Phillies,WINNER,HOME,0.00000,WIN,0.54954,0.00000,0.54954,0,walk-forward game state
+P-533,2026-10-05,KBO,LG Twins,KIA Tigers,HANDICAP,HOME,-1.50000,LOSS,0.34600,0.00000,0.34600,1,walk-forward game state
+P-533,2026-10-05,KBO,LG Twins,KIA Tigers,HANDICAP,AWAY,1.50000,WIN,0.65400,0.00000,0.65400,0,walk-forward game state
+P-533,2026-10-05,KBO,LG Twins,KIA Tigers,TOTAL,OVER,8.50000,WIN,0.56096,0.00000,0.56096,0,walk-forward game state
+P-533,2026-10-05,KBO,LG Twins,KIA Tigers,TOTAL,UNDER,8.50000,LOSS,0.43904,0.00000,0.43904,0,walk-forward game state
+P-533,2026-10-05,KBO,LG Twins,KIA Tigers,WINNER,HOME,0.00000,LOSS,0.47535,0.02046,0.48528,0,walk-forward game state
+P-543,2026-10-06,NPB,Hanshin Tigers,Hiroshima Toyo Carp,HANDICAP,HOME,-1.50000,LOSS,0.38837,0.00000,0.38837,1,walk-forward game state
+P-543,2026-10-06,NPB,Hanshin Tigers,Hiroshima Toyo Carp,HANDICAP,AWAY,1.50000,WIN,0.61163,0.00000,0.61163,0,walk-forward game state
+P-543,2026-10-06,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TOTAL,OVER,5.50000,LOSS,0.45602,0.00000,0.45602,0,walk-forward game state
+P-543,2026-10-06,NPB,Hanshin Tigers,Hiroshima Toyo Carp,TOTAL,UNDER,5.50000,WIN,0.54398,0.00000,0.54398,0,walk-forward game state
+P-543,2026-10-06,NPB,Hanshin Tigers,Hiroshima Toyo Carp,WINNER,HOME,0.00000,WIN,0.61966,0.03038,0.63908,0,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,HANDICAP,AWAY,-0.50000,LOSS,0.50520,0.00000,0.50520,1,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,HANDICAP,HOME,-1.50000,WIN,0.34120,0.00000,0.34120,1,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,HANDICAP,HOME,0.50000,WIN,0.49480,0.00000,0.49480,0,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,HANDICAP,AWAY,1.50000,LOSS,0.65880,0.00000,0.65880,0,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,TOTAL,OVER,7.50000,WIN,0.61013,0.00000,0.61013,0,walk-forward game state
+P-544,2026-10-07,KBO,LG Twins,Doosan Bears,TOTAL,UNDER,7.50000,LOSS,0.38987,0.00000,0.38987,0,walk-forward game state
+P-545,2026-10-07,KBO,Kiwoom Heroes,Hanwha Eagles,HANDICAP,AWAY,-2.50000,LOSS,0.36935,0.00000,0.36935,1,walk-forward game state
+P-545,2026-10-07,KBO,Kiwoom Heroes,Hanwha Eagles,HANDICAP,HOME,2.50000,WIN,0.63065,0.00000,0.63065,0,walk-forward game state
+P-545,2026-10-07,KBO,Kiwoom Heroes,Hanwha Eagles,TOTAL,OVER,9.50000,LOSS,0.47877,0.00000,0.47877,0,walk-forward game state
+P-545,2026-10-07,KBO,Kiwoom Heroes,Hanwha Eagles,TOTAL,UNDER,9.50000,WIN,0.52123,0.00000,0.52123,0,walk-forward game state
+P-545,2026-10-07,KBO,Kiwoom Heroes,Hanwha Eagles,WINNER,AWAY,0.00000,LOSS,0.56619,0.02020,0.57786,0,walk-forward game state
+P-546,2026-10-07,KBO,KT Wiz,Samsung Lions,HANDICAP,AWAY,1.50000,LOSS,0.62061,0.00000,0.62061,0,walk-forward game state
+P-546,2026-10-07,KBO,KT Wiz,Samsung Lions,HANDICAP,HOME,1.50000,WIN,0.62770,0.00000,0.62770,0,walk-forward game state
+P-546,2026-10-07,KBO,KT Wiz,Samsung Lions,TOTAL,OVER,9.50000,WIN,0.49093,0.00000,0.49093,0,walk-forward game state
+P-546,2026-10-07,KBO,KT Wiz,Samsung Lions,TOTAL,UNDER,9.50000,LOSS,0.50907,0.00000,0.50907,0,walk-forward game state
+P-547,2026-10-07,KBO,SSG Landers,NC Dinos,HANDICAP,HOME,-1.50000,WIN,0.37222,0.00000,0.37222,1,walk-forward game state
+P-547,2026-10-07,KBO,SSG Landers,NC Dinos,HANDICAP,AWAY,1.50000,LOSS,0.62778,0.00000,0.62778,0,walk-forward game state
+P-547,2026-10-07,KBO,SSG Landers,NC Dinos,TOTAL,OVER,9.50000,LOSS,0.51251,0.00000,0.51251,0,walk-forward game state
+P-547,2026-10-07,KBO,SSG Landers,NC Dinos,TOTAL,UNDER,9.50000,WIN,0.48749,0.00000,0.48749,0,walk-forward game state
+P-547,2026-10-07,KBO,SSG Landers,NC Dinos,WINNER,HOME,0.00000,WIN,0.50057,0.01949,0.51052,0,walk-forward game state
+P-524,2026-10-09,KBO,Kia Tigers,KT Wiz,HANDICAP,AWAY,-1.50000,WIN,,,,1,no matching game in the training table
+P-524,2026-10-09,KBO,Kia Tigers,KT Wiz,HANDICAP,HOME,1.50000,LOSS,,,,0,no matching game in the training table
+P-524,2026-10-09,KBO,Kia Tigers,KT Wiz,TOTAL,OVER,8.50000,WIN,,,,0,no matching game in the training table
+P-524,2026-10-09,KBO,Kia Tigers,KT Wiz,TOTAL,UNDER,8.50000,LOSS,,,,0,no matching game in the training table
+P-524,2026-10-09,KBO,Kia Tigers,KT Wiz,WINNER,AWAY,0.00000,WIN,,,,0,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,HANDICAP,HOME,-0.50000,WIN,,,,0,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,HANDICAP,HOME,-2.50000,LOSS,,,,1,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,HANDICAP,AWAY,0.50000,LOSS,,,,1,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,HANDICAP,AWAY,2.50000,WIN,,,,0,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,TOTAL,OVER,11.50000,LOSS,,,,0,no matching game in the training table
+P-526,2026-10-09,KBO,Samsung Lions,Hanwha Eagles,TOTAL,UNDER,11.50000,WIN,,,,0,no matching game in the training table
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,OVER,13.50000,LOSS,0.25302,0.00000,0.25302,1,walk-forward game state
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,UNDER,13.50000,WIN,0.74698,0.00000,0.74698,0,walk-forward game state
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,OVER,5.50000,WIN,0.82727,0.00000,0.82727,0,walk-forward game state
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,UNDER,5.50000,LOSS,0.17273,0.00000,0.17273,1,walk-forward game state
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,OVER,9.50000,LOSS,0.53302,0.00000,0.53302,1,walk-forward game state
+P-557,2026-10-09,KBO,NC Dinos,KIA Tigers,TOTAL,UNDER,9.50000,WIN,0.46698,0.00000,0.46698,0,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,OVER,14.50000,LOSS,0.24829,0.00000,0.24829,1,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,UNDER,14.50000,WIN,0.75171,0.00000,0.75171,0,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,OVER,16.50000,LOSS,0.16363,0.00000,0.16363,1,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,UNDER,16.50000,WIN,0.83637,0.00000,0.83637,0,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,OVER,5.50000,WIN,0.85388,0.00000,0.85388,0,walk-forward game state
+P-558,2026-10-09,KBO,Lotte Giants,LG Twins,TOTAL,UNDER,5.50000,LOSS,0.14612,0.00000,0.14612,1,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,OVER,14.50000,LOSS,0.17393,0.00000,0.17393,1,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,UNDER,14.50000,WIN,0.82607,0.00000,0.82607,0,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,OVER,16.50000,LOSS,0.10567,0.00000,0.10567,1,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,UNDER,16.50000,WIN,0.89433,0.00000,0.89433,0,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,OVER,5.50000,LOSS,0.80141,0.00000,0.80141,0,walk-forward game state
+P-559,2026-10-09,KBO,SSG Landers,Samsung Lions,TOTAL,UNDER,5.50000,WIN,0.19859,0.00000,0.19859,1,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,HANDICAP,AWAY,-4.50000,LOSS,0.19451,0.00000,0.19451,1,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,HANDICAP,HOME,4.50000,WIN,0.80549,0.00000,0.80549,0,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,OVER,15.50000,WIN,0.23287,0.00000,0.23287,1,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,UNDER,15.50000,LOSS,0.76713,0.00000,0.76713,0,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,OVER,16.50000,WIN,0.19542,0.00000,0.19542,1,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,UNDER,16.50000,LOSS,0.80458,0.00000,0.80458,0,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,OVER,6.50000,WIN,0.82964,0.00000,0.82964,0,walk-forward game state
+P-564,2026-10-10,KBO,Hanwha Eagles,NC Dinos,TOTAL,UNDER,6.50000,LOSS,0.17036,0.00000,0.17036,1,walk-forward game state
+P-572,2026-10-11,KBO,Samsung Lions,KT Wiz,TOTAL,OVER,13.50000,WIN,0.25016,0.00000,0.25016,1,walk-forward game state
+P-572,2026-10-11,KBO,Samsung Lions,KT Wiz,TOTAL,UNDER,13.50000,LOSS,0.74984,0.00000,0.74984,0,walk-forward game state
+P-572,2026-10-11,KBO,Samsung Lions,KT Wiz,TOTAL,OVER,4.50000,WIN,0.89695,0.00000,0.89695,0,walk-forward game state
+P-572,2026-10-11,KBO,Samsung Lions,KT Wiz,TOTAL,UNDER,4.50000,LOSS,0.10305,0.00000,0.10305,1,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,HANDICAP,AWAY,-2.50000,WIN,0.23344,0.00000,0.23344,1,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,HANDICAP,HOME,-4.50000,LOSS,0.18730,0.00000,0.18730,1,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,HANDICAP,HOME,2.50000,LOSS,0.76656,0.00000,0.76656,0,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,HANDICAP,AWAY,4.50000,WIN,0.81270,0.00000,0.81270,0,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,TOTAL,OVER,14.50000,LOSS,0.14291,0.00000,0.14291,1,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,TOTAL,UNDER,14.50000,WIN,0.85709,0.00000,0.85709,0,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,TOTAL,OVER,4.50000,WIN,0.86075,0.00000,0.86075,0,walk-forward game state
+P-573,2026-10-11,KBO,KIA Tigers,Lotte Giants,TOTAL,UNDER,4.50000,LOSS,0.13925,0.00000,0.13925,1,walk-forward game state
+P-636,2026-10-17,KBO,Kia Tigers,LG Twins,HANDICAP,HOME,-1.50000,WIN,,,,1,no matching game in the training table
+P-636,2026-10-17,KBO,Kia Tigers,LG Twins,HANDICAP,AWAY,1.50000,LOSS,,,,0,no matching game in the training table
+P-636,2026-10-17,KBO,Kia Tigers,LG Twins,TOTAL,OVER,8.50000,LOSS,,,,0,no matching game in the training table
+P-636,2026-10-17,KBO,Kia Tigers,LG Twins,TOTAL,UNDER,8.50000,WIN,,,,0,no matching game in the training table
+P-636,2026-10-17,KBO,Kia Tigers,LG Twins,WINNER,HOME,0.00000,WIN,,,,0,no matching game in the training table
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,HANDICAP,AWAY,-1.50000,WIN,0.36448,0.00000,0.36448,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,HANDICAP,HOME,-1.50000,LOSS,0.33667,0.00000,0.33667,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,HANDICAP,AWAY,1.50000,WIN,0.66333,0.00000,0.66333,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,HANDICAP,HOME,1.50000,LOSS,0.63552,0.00000,0.63552,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,OVER,5.50000,LOSS,0.70176,0.00000,0.70176,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,UNDER,5.50000,WIN,0.29824,0.00000,0.29824,1,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,OVER,7.50000,LOSS,0.50177,0.00000,0.50177,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,UNDER,7.50000,WIN,0.49823,0.00000,0.49823,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,OVER,8.50000,LOSS,0.42248,0.00000,0.42248,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,UNDER,8.50000,WIN,0.57752,0.00000,0.57752,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,OVER,9.50000,LOSS,0.32564,0.00000,0.32564,1,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,TOTAL,UNDER,9.50000,WIN,0.67436,0.00000,0.67436,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,WINNER,AWAY,0.00000,WIN,0.47981,0.00000,0.47981,0,walk-forward game state
+P-634,2026-10-18,MLB,Cleveland Guardians,Tampa Bay Rays,WINNER,HOME,0.00000,LOSS,0.52019,0.00000,0.52019,0,walk-forward game state
+P-618,2026-10-20,KBO,LG Twins,Kia Tigers,TOTAL,OVER,9.50000,WIN,,,,0,no matching game in the training table
+P-618,2026-10-20,KBO,LG Twins,Kia Tigers,TOTAL,UNDER,9.50000,LOSS,,,,0,no matching game in the training table
+P-618,2026-10-20,KBO,LG Twins,Kia Tigers,WINNER,AWAY,0.00000,WIN,,,,0,no matching game in the training table
+P-618,2026-10-20,KBO,LG Twins,Kia Tigers,WINNER,HOME,0.00000,LOSS,,,,0,no matching game in the training table

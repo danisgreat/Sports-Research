@@ -1,0 +1,4 @@
+scope,date,home,away,source_a,value_a,source_b,value_b,resolution
+Basketball/Algeria Super Division,2020-03-06,WO Boufarik,PS El Eulma,radioalgerie_old a_20200306_190568 narrative,73-66,radioalgerie_old a_20200306_190568 results table,75-67,not admitted; unresolved
+Basketball/Algeria Super Division,2020-03-14,PS El Eulma,IR Bordj Bou Arréridj,radioalgerie_old a_20200315_191005 narrative,76-61,radioalgerie_old a_20200315_191005 results table,75-61,not admitted; unresolved
+Basketball/Algeria Super Division,2020-02-14 or 2020-02-15,GS Pétroliers,CSMBB Ouargla,radioalgerie_old a_20200215_189721 (published 15 Feb): vendredi,"2020-02-14, 97-34",radioalgerie_old a_20200306_190568: joué le 15 février,"2020-02-15, 97-34",date conflict; not admitted (row in undated.csv)

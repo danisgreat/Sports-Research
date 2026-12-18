@@ -1,0 +1,160 @@
+scope,year,source_a,source_b,item,value_a,value_b,result
+Baseball/CPBL,2012,zxc22,ldkrsi_standings,W-L-T Lamigo桃猿,66-52-2,66-52-2,AGREE
+Baseball/CPBL,2012,zxc22,ldkrsi_standings,W-L-T 兄弟象,60-58-2,60-58-2,AGREE
+Baseball/CPBL,2012,zxc22,ldkrsi_standings,W-L-T 統一7-ELEVEn獅,71-48-1,71-48-1,AGREE
+Baseball/CPBL,2012,zxc22,ldkrsi_standings,W-L-T 興農牛,38-77-5,38-77-5,AGREE
+Baseball/CPBL,2013,zxc22,ldkrsi_standings,W-L-T Lamigo桃猿,58-60-2,58-60-2,AGREE
+Baseball/CPBL,2013,zxc22,ldkrsi_standings,W-L-T 兄弟象,55-65-0,55-65-0,AGREE
+Baseball/CPBL,2013,zxc22,ldkrsi_standings,W-L-T 統一7-ELEVEn獅,62-55-3,62-55-3,AGREE
+Baseball/CPBL,2013,zxc22,ldkrsi_standings,W-L-T 義大犀牛,62-57-1,62-57-1,AGREE
+Baseball/CPBL,2014,zxc22,ldkrsi_standings,W-L-T Lamigo桃猿,66-51-3,66-51-3,AGREE
+Baseball/CPBL,2014,zxc22,ldkrsi_standings,W-L-T 中信兄弟,50-66-4,50-66-4,AGREE
+Baseball/CPBL,2014,zxc22,ldkrsi_standings,W-L-T 統一7-ELEVEn獅,58-55-7,58-55-7,AGREE
+Baseball/CPBL,2014,zxc22,ldkrsi_standings,W-L-T 義大犀牛,58-60-2,58-60-2,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 1 2014-03-22 義大犀牛@統一7-ELEVEn獅,4:8,比賽結束，義大(4):(8)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 101 2014-05-31 義大犀牛@Lamigo桃猿,1:4,5. 第八棒，陳凱倫:游擊上方飛球遭到接殺，三出局 比賽結束-義大(1):(4)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 102 2014-06-01 統一7-ELEVEn獅@中信兄弟,6:7,統一獅(6):(7)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 103 2014-06-01 義大犀牛@Lamigo桃猿,6:2,打-陳冠任:游擊方向滾地球，游擊手接球後自採二壘壘包再傳向一壘形成雙殺，三出局 比賽結束-義大(6):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 104 2014-06-26 義大犀牛@統一7-ELEVEn獅,2:3,4. 第八棒，代打-鄭達鴻:三振，三出局 比賽結束，義大(2):(3)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 109 2014-06-07 Lamigo桃猿@統一7-ELEVEn獅,2:2,最終比數:Lamigo桃猿(2):(2)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 112 2014-06-29 義大犀牛@中信兄弟,3:4,義大犀牛(3):(4)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 113 2014-06-11 Lamigo桃猿@義大犀牛,8:6,傳本壘封殺跑者，再傳一壘時打到打者身上，判定為妨礙守備，比賽結束 Lamigo桃猿隊  (8) : (6)   義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 114 2014-06-27 中信兄弟@統一7-ELEVEn獅,1:2,6. 第五棒，張志豪:擊出飛球遭到左外野手接殺，三出局 比賽結束，中信兄弟(1):(2)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 115 2014-06-13 中信兄弟@Lamigo桃猿,1:6,4. 第四棒，彭政閔:內野滾地球，游擊手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(1):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 117 2014-06-14 中信兄弟@Lamigo桃猿,3:4,5. 第一棒，張正偉:內野滾地球，游擊手接到自踩二壘壘包使跑者出局，三出局 比賽結束，中信兄弟(3):(4)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 118 2014-06-14 統一7-ELEVEn獅@義大犀牛,5:1,6. 第一棒 高孝儀:好球進壘遭到三振，三出局 比賽結束  統一 5:1 義大,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 119 2014-06-15 中信兄弟@Lamigo桃猿,5:6,郭永維:右外野安打，帶有1分打點；並造成失誤，原二壘跑者陳金鋒回到本壘得分 比賽結束，中信兄弟(5):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 121 2014-07-04 中信兄弟@Lamigo桃猿,1:0,4. 第六棒，藍寅倫:平飛球遭到二壘手接殺，三出局 比賽結束，中信兄弟(1):(0)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 123 2014-07-05 中信兄弟@Lamigo桃猿,9:7,5. 第五棒，林智勝:擊出飛球遭到左外野手接殺，三出局 比賽結束，中信兄弟(9):(7)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 125 2014-07-06 中信兄弟@Lamigo桃猿,5:3,5. 第三棒，郭嚴文:擊出飛球遭到中外野手接殺，三出局 比賽結束，中信兄弟(5):(3)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 127 2014-07-08 中信兄弟@統一7-ELEVEn獅,4:7,5. 第六棒，黃仕豪:擊出飛球遭到右外野手接殺，三出局 比賽結束，中信兄弟(4):(7)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 128 2014-07-09 Lamigo桃猿@義大犀牛,2:9,. 第1棒中堅手  藍寅綸 : 二壘滾地遭到刺殺，三出局比賽結束 Lamigo桃猿隊  (2) : (9)   義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 129 2014-07-10 中信兄弟@統一7-ELEVEn獅,6:2,6. 第二棒，羅國龍:擊出飛球遭到中外野手接殺，三出局 比賽結束，中信兄弟(6):(2)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 130 2014-07-10 Lamigo桃猿@義大犀牛,8:1,3. 第五棒 陽冠威:一壘方向滾地球，一壘手自踩壘包，三出局 比賽結束 Lamigo 桃猿 8:1 義大犀牛隊,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 131 2014-07-11 Lamigo桃猿@統一7-ELEVEn獅,1:5,4. 第四棒 D H      林泓育:內野滾地球，行程雙殺打，三出局 比賽結束，Lamigo 桃猿(1):(5)統一獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 133 2014-07-12 Lamigo桃猿@統一7-ELEVEn獅,6:5,鏞基:中外野飛球，中外野手接殺出局，留下殘壘，三出局 比賽結束  Lamigo 桃猿(6):(5)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 135 2014-07-13 Lamigo桃猿@統一7-ELEVEn獅,3:1,4. 第三棒DH，潘武雄:三壘方向飛球遭到接殺，三出局 比賽結束，Lamigo 桃猿(3):(1)統一-7ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 142 2014-07-18 義大犀牛@Lamigo桃猿,12:6,棒，SS，陳雁風:一壘方向滾地球，一壘手自踩壘包刺殺打者，三出局 比賽結束，義大犀牛 (12):(6) Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 144 2014-07-19 義大犀牛@Lamigo桃猿,3:2,4. 第九棒，PH，梁家榮:左外野方向飛球遭到接殺，三出局 比賽結束－義大犀牛(3):(2)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 146 2014-07-20 義大犀牛@Lamigo桃猿,7:1,球，游擊手林瑋恩接球後傳向二壘，二壘手林威廷再傳向一壘形成雙殺，三出局 比賽結束-義大犀牛(7):(1)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 147 2014-10-03 中信兄弟@義大犀牛,13:4,3. 第9棒游擊手 林瑋恩 : 遭到三振，三出局 中信兄弟 (13) : (4) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 148 2014-09-30 統一7-ELEVEn獅@Lamigo桃猿,4:5,8. 第六棒，劉育辰:內野飛球，二壘手接殺，三出局 比賽結束，統一(4):(5)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 149 2014-10-02 中信兄弟@義大犀牛,10:12,3. 第8棒捕手  黃鈞聲 : 遭到三振，三出局 中信兄弟 (10) : (12) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 150 2014-07-24 統一7-ELEVEn獅@Lamigo桃猿,0:1,統一獅0:1Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 152 2014-07-30 中信兄弟@Lamigo桃猿,9:2,中信兄弟9:2Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 154 2014-07-31 中信兄弟@Lamigo桃猿,2:7,4. 第三棒，耐克:三振，三出局 比賽結束，中信兄弟(2):(7)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 155 2014-08-01 Lamigo桃猿@義大犀牛,1:4,3. 第6棒 代打葉竹軒 : 遭到三振，三出局 Lamigo桃猿 (1) : (4)   義大犀牛  比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 156 2014-08-01 中信兄弟@統一7-ELEVEn獅,2:4,4. 第七棒，黃仕豪:三振，三出局 比賽結束，中信兄弟(2):(4)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 157 2014-08-02 Lamigo桃猿@義大犀牛,5:3,3. 第9棒代打  吳宗峻 : 投手前滾地遭刺殺，三出局 Lamigo桃猿 (5) : (3)   義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 158 2014-08-02 中信兄弟@統一7-ELEVEn獅,2:6,3. 第三棒，耐克:內野滾地球，投手接到傳給一壘手刺殺打者，三出局 比賽結束，中信兄弟(2):(6)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 159 2014-08-03 Lamigo桃猿@義大犀牛,4:3,4. 第9棒三壘手  鄭兆行 : 二壘滾地形成雙殺，三出局 Lamigo桃猿 (4) : (3)   義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 160 2014-08-03 中信兄弟@統一7-ELEVEn獅,5:3,3. 第六棒，郭岱琦:內野滾地球，二壘手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(5):(3)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 161 2014-08-05 義大犀牛@中信兄弟,4:5,義大犀牛(4):(5)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 162 2014-08-06 Lamigo桃猿@統一7-ELEVEn獅,2:7,4. 第三棒，代打-黃浩然:三振，三出局 比賽結束，Lamigo(2):(7)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 163 2014-08-07 義大犀牛@中信兄弟,5:6,義大犀牛(5):(6)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 168 2014-08-09 義大犀牛@統一7-ELEVEn獅,6:5,5. 第五棒，陳鏞基:三振，三出局 比賽結束，義大(6):(5)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 170 2014-10-04 義大犀牛@統一7-ELEVEn獅,5:6,5. 第一棒，林志祥:再見安打，1分打點 比賽結束，義大犀牛(5):(6)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 172 2014-08-13 義大犀牛@Lamigo桃猿,8:2,最終比數:義大犀牛(8):(2)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 174 2014-08-14 義大犀牛@Lamigo桃猿,4:2,義大犀牛4:2Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 175 2014-08-15 中信兄弟@義大犀牛,8:3,右外野手  張建銘 : 游擊滾地形成雙殺，三出局 中信兄弟 (8) : (3)   義大犀牛          比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 176 2014-08-15 統一7-ELEVEn獅@Lamigo桃猿,5:6,5. 第四棒，高國慶:內野滾地球，二壘手接到先傳給游擊手再傳一壘，雙殺，三出局 比賽結束，統一(5):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 177 2014-08-16 中信兄弟@義大犀牛,2:3,3. 第8棒捕手  陳智弘 : 遭到三振，三出局 中信兄弟 (2) : (3)   義大犀牛         比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 178 2014-08-16 統一7-ELEVEn獅@Lamigo桃猿,9:4,6. 第四棒，林泓育:擊出飛球遭到右外野手接殺，三出局 比賽結束，統一(9):(4)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 179 2014-08-17 中信兄弟@義大犀牛,2:1,棒一壘手  林益全 : 游擊滾地遭到刺殺，三出局 中信兄弟 (2) : (1)   義大犀牛          比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 185 2014-08-22 Lamigo桃猿@統一7-ELEVEn獅,5:7,最終比數:Lamigo桃猿(5):(7)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 187 2014-08-23 Lamigo桃猿@統一7-ELEVEn獅,8:4,最終比數:Lamigo桃猿(8):(4)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 189 2014-08-24 Lamigo桃猿@統一7-ELEVEn獅,4:0,最終比數:Lamigo桃猿(4):(0)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 19 2014-04-04 統一7-ELEVEn獅@Lamigo桃猿,8:9,6. 第三棒，林智勝:內野滾地球，造成三壘手接球失誤，壘上兩名跑者回本壘得分 比賽結束，統一(8):(9)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 191 2014-08-26 義大犀牛@Lamigo桃猿,9:2,最終比數:義大犀牛(9):(2)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 193 2014-08-28 義大犀牛@Lamigo桃猿,11:3,3. 第六棒，2B，翁克堯:三振，三出局 比賽結束－義大犀牛(11):(3)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 194 2014-08-28 中信兄弟@統一7-ELEVEn獅,15:9,4. 第七棒，郭岱琦:內野滾地球，游擊手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(15):(9)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 195 2014-08-29 中信兄弟@Lamigo桃猿,5:6,3. 第五棒，陳子豪:三振，三出局 比賽結束，中信兄弟(5):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 197 2014-08-30 中信兄弟@Lamigo桃猿,4:10,4. 第一棒，張正偉:三振，三出局 比賽結束，中信兄弟(4):(10)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 199 2014-08-31 中信兄弟@Lamigo桃猿,4:7,7. 第四棒，陳偉漢:三振，三出局 比賽結束，中信兄弟(4):(7)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 2 2014-03-23 中信兄弟@統一7-ELEVEn獅,2:0,比賽結束，中信兄弟(2):(0)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 20 2014-04-05 中信兄弟@義大犀牛,1:2,5. 第7棒二壘手陳凱倫:左外野再見安打，帶有1分打點 兄弟象1:2義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 201 2014-09-02 統一7-ELEVEn獅@Lamigo桃猿,6:5,5. 第九棒，劉時豪:內野滾地球，二壘手接球傳向一壘，三出局 比賽結束，統一(6):(5)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 202 2014-09-03 中信兄弟@義大犀牛,3:2,3. 第2棒二壘手  藍少白 : 二壘滾地遭到刺殺，三出局 中信兄弟 (3) : (2) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 203 2014-09-04 統一7-ELEVEn獅@Lamigo桃猿,2:3,3. 第六棒，張泰山:三振，三出局 比賽結束，統一(2):(3)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 204 2014-09-04 中信兄弟@義大犀牛,0:3,3. 第9棒一壘手  許基宏 : 二壘方向滾地球遭到刺殺，三出局 中信兄弟 (0) : (3) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 206 2014-09-05 Lamigo桃猿@義大犀牛,5:7,3. 第5棒指定打擊  陳冠任 : 游擊方向滾地球遭到刺殺，三出局 Lamigo桃猿 (5) : (7) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 208 2014-09-06 Lamigo桃猿@義大犀牛,4:2,3. 第6棒捕手    陽冠威 : 遭到三振，三出局 Lamigo桃猿 (4) : (2) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 21 2014-04-05 統一7-ELEVEn獅@Lamigo桃猿,1:3,3. 第六棒，張泰山:二壘滾地球被刺殺，三出局 比賽結束，統一(1):(3)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 210 2014-09-07 Lamigo桃猿@義大犀牛,5:0,5. 第5棒指定打擊  高國輝 : 游擊方向滾地球傳二壘封殺跑者，三出局 Lamigo桃猿 (5) : (0) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 211 2014-09-09 Lamigo桃猿@統一7-ELEVEn獅,5:6,3. 第一棒，蔡建偉:內野滾地球，游擊手接到傳向一壘刺殺打者，三出局 比賽結束，Lamigo(5):(6)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 213 2014-09-11 Lamigo桃猿@統一7-ELEVEn獅,0:6,4. 第八棒，黃浩然:三振，三出局 比賽結束，Lamigo(0):(6)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 214 2014-09-11 義大犀牛@中信兄弟,4:5,義大犀牛(4):(5)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 215 2014-09-12 中信兄弟@統一7-ELEVEn獅,1:1,3. 第一棒，張正偉:右外野一壘安打，跑者分佔一、三壘 比賽因雨暫停 比賽因雨裁定，中信兄弟(1):(1)統一，和局收場,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 216 2014-09-12 義大犀牛@Lamigo桃猿,11:4,最終比數:義大犀牛(11):(4)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 217 2014-09-13 中信兄弟@統一7-ELEVEn獅,3:0,4. 第七棒，高國慶:擊出飛球遭到右外野手接殺，三出局 比賽結束，中信兄弟(3):(0)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 218 2014-09-13 義大犀牛@Lamigo桃猿,4:11,最終比數:義大犀牛(4):(11)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 219 2014-09-14 中信兄弟@統一7-ELEVEn獅,7:7,5. 第九棒，郭岱琦:二壘手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(7):(7)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 22 2014-04-06 中信兄弟@義大犀牛,2:3,4. 第2棒三壘手林宗男:右外野再見安打，帶有1分打點，比賽結束 中信兄弟象2:3義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 220 2014-09-14 義大犀牛@Lamigo桃猿,8:2,最終比數:義大犀牛(8):(2)Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 221 2014-09-16 中信兄弟@Lamigo桃猿,4:2,3. 第七棒，石志偉:內野滾地球，游擊手傳向一壘刺殺，三出局 比賽結束，中信兄弟(4):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 223 2014-09-18 中信兄弟@Lamigo桃猿,0:2,4. 第八棒，陳家駒:二壘手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(0):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 225 2014-09-19 統一7-ELEVEn獅@Lamigo桃猿,4:9,3. 第三棒，郭岱琦:擊出飛球遭到右外野手接殺，三出局 比賽結束，統一(4):(9)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 226 2014-09-19 中信兄弟@義大犀牛,1:5,4. 第2棒游擊手  王勝偉 : 三壘方向滾地球遭到刺殺，三出局 中信兄弟 (1) : (5) 義大犀牛 比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 227 2014-09-20 統一7-ELEVEn獅@Lamigo桃猿,2:5,3. 第二棒，羅國龍:二壘手接到傳向一壘刺殺打者，三出局 比賽結束，統一(2):(5)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 228 2014-10-05 中信兄弟@義大犀牛,3:1,4. 第1棒右外野手 張建銘 : 內野飛球遭到接殺，三出局 中信兄弟 (3) : (1) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 23 2014-04-06 統一7-ELEVEn獅@Lamigo桃猿,6:2,4. 第二棒，代打-余德龍:內野滾地球，二壘手接到傳給游擊手使跑者出局，三出局 比賽結束，統一(6):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 230 2014-10-08 中信兄弟@義大犀牛,3:4,藍少白 : 右外野方向安打，回傳時捕手接球失誤，原二壘跑者回本壘得分，比賽結束 中信兄弟象 (3) : (4) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 231 2014-09-23 Lamigo桃猿@義大犀牛,2:9,一壘手  石志偉 :游擊方向滾地球遭到刺殺，三出局 Lamigo桃猿 (2) : (9) 義大犀牛       比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 233 2014-09-25 Lamigo桃猿@義大犀牛,0:4,4. 第5棒左外野手  陳金鋒 : 遭到三振，三出局 Lamigo桃猿 (0) : (4) 義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 235 2014-09-26 義大犀牛@統一7-ELEVEn獅,1:5,最終比數:義大犀牛(1):(5)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 237 2014-09-27 義大犀牛@統一7-ELEVEn獅,5:15,最終比數:義大犀牛(5):(15)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 239 2014-09-28 義大犀牛@統一7-ELEVEn獅,11:0,最終比數:義大犀牛(11):(0)統一7-ELEVEn獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 25 2014-04-09 中信兄弟@Lamigo桃猿,1:2,5. 第九棒，劉時豪:右外野再見安打，帶有1分打點 比賽結束，中信兄弟(1):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 27 2014-04-10 中信兄弟@Lamigo桃猿,2:6,7. 第七棒，陳家駒:外野飛球，遭到中外野手接殺，三出局 比賽結束，中信兄弟(2):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 28 2014-04-11 中信兄弟@統一7-ELEVEn獅,8:9,5. 第九棒，王勝偉:三振，三出局 比賽結束，中信兄弟(8):(9)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 29 2014-04-11 義大犀牛@Lamigo桃猿,5:9,3. 第三棒，胡金龍:游擊方向反彈球，游擊手傳向一壘，三出局 比賽結束，義大(5):(9)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 30 2014-04-12 中信兄弟@統一7-ELEVEn獅,10:9,5. 第八棒，陳俊輝:外野飛球，遭到中外野手接殺，三出局 比賽結束，中信兄弟(10):(9)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 31 2014-04-12 義大犀牛@Lamigo桃猿,3:5,3. 第四棒，林益全:二壘方向平飛球遭到接殺再傳向一壘，形成雙殺，三出局 比賽結束，義大(3):(5)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 32 2014-04-13 中信兄弟@統一7-ELEVEn獅,1:3,4. 第八棒，陳江和:外野飛球，遭到中外野手接殺，三出局 比賽結束，中信兄弟(1):(3)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 33 2014-04-13 義大犀牛@Lamigo桃猿,1:2,5. 第一棒，高孝儀:三壘方向滾地球遭到刺殺，三出局 比賽結束，義大(1):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 38 2014-04-18 統一7-ELEVEn獅@中信兄弟,3:4,統一獅(3):(4)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 4 2014-03-25 義大犀牛@中信兄弟,1:2,義大犀牛(1):(2)中信兄弟,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 44 2014-04-22 統一7-ELEVEn獅@Lamigo桃猿,7:6,4. 第五棒，郭嚴文:外野飛球，遭到左外野手接殺，三出局 比賽結束，統一(7):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 46 2014-04-24 統一7-ELEVEn獅@Lamigo桃猿,0:1,3. 第八棒SS，陳雁風:左外野再見安打！ 比賽結束　統一獅 0:1 Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 48 2014-04-25 中信兄弟@Lamigo桃猿,3:4,4. 第一棒，郭健瑜:三振，三出局 比賽結束，中信兄弟(3):(4)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 5 2014-03-26 Lamigo桃猿@統一7-ELEVEn獅,6:1,5. 第六棒 一壘手 高國慶:二壘方向滾地球刺殺，三出局 比賽結束 Lamigo桃猿(6):(1)統一獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 50 2014-04-27 中信兄弟@Lamigo桃猿,5:6,3. 第三棒，陳子豪:三振，三出局 比賽結束，中信兄弟(5):(6)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 52 2014-04-27 中信兄弟@Lamigo桃猿,1:2,4. 第二棒，郭健瑜:平飛球遭到一壘手接殺，三出局 比賽結束，中信兄弟(1):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 54 2014-04-29 義大犀牛@Lamigo桃猿,5:1,比賽結束，義大犀牛 5:1 Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 55 2014-04-30 中信兄弟@統一7-ELEVEn獅,3:5,5. 第一棒，張正偉:三振，三出局 比賽結束，中信兄弟(3):(5)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 56 2014-06-17 義大犀牛@Lamigo桃猿,4:5,義大犀牛4:5Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 57 2014-05-01 中信兄弟@統一7-ELEVEn獅,6:2,3. 第八棒，高志綱:內野滾地球，三壘手接到傳向一壘刺殺打者，三出局 比賽結束，中信兄弟(6):(2)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 59 2014-05-02 Lamigo桃猿@統一7-ELEVEn獅,3:4,4. 第九棒，黃浩然:三振，三出局 比賽結束，Lamigo(3):(4)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 61 2014-05-03 Lamigo桃猿@統一7-ELEVEn獅,4:3,Lamigo(4):(3)統一    比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 63 2014-05-04 Lamigo桃猿@統一7-ELEVEn獅,4:5,4. 第八棒，陳雁風:右外野安打，跑者在本壘前遭到觸殺，三出局 比賽結束，Lamigo(4):(5)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 64 2014-05-06 中信兄弟@Lamigo桃猿,0:5,中信兄弟0:5Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 66 2014-05-08 中信兄弟@Lamigo桃猿,2:7,中信兄弟2:7Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 68 2014-05-09 統一7-ELEVEn獅@Lamigo桃猿,5:2,統一獅5:2Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 70 2014-05-10 統一7-ELEVEn獅@Lamigo桃猿,2:1,3. 第六棒，代打-葉竹軒:擊出飛球遭到游擊手接殺，三出局 比賽結束，統一(2):(1)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 72 2014-05-11 統一7-ELEVEn獅@Lamigo桃猿,8:16,4. 第六棒，黃恩賜:內野滾地球，游擊手接到先傳二壘再傳一壘，雙殺，三出局 比賽結束，統一(8):(16)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 73 2014-05-11 中信兄弟@義大犀牛,0:4,比賽結束 終場比數 中信兄弟(0):(4)義大犀牛,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 75 2014-05-14 義大犀牛@Lamigo桃猿,1:10,義大犀牛1:10Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 77 2014-06-19 義大犀牛@Lamigo桃猿,5:12,義大犀牛5:12Lamigo桃猿,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 84 2014-05-20 Lamigo桃猿@統一7-ELEVEn獅,2:3,Lamigo(2):(3)統一,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 86 2014-05-22 Lamigo桃猿@統一7-ELEVEn獅,2:2,Lamigo(2):(2)統一 和局，比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 88 2014-05-25 中信兄弟@統一7-ELEVEn獅,18:2,比賽結束:最終比數:中信兄弟(18):(2)統一獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 90 2014-05-24 中信兄弟@統一7-ELEVEn獅,2:3,比賽結束:最終比數:中信兄弟(2):(3)統一獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 92 2014-05-25 中信兄弟@統一7-ELEVEn獅,4:8,比賽結束:最終比數:中信兄弟(4):(8)統一獅,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 93 2014-05-25 Lamigo桃猿@義大犀牛,8:4,第5棒一壘手  鄭兆行 :  左外野飛球遭接殺，三出局 Lamigo桃猿  (8) : (4)   義大犀牛  比賽結束,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 95 2014-05-28 統一7-ELEVEn獅@Lamigo桃猿,1:2,4. 第六棒，郭嚴文:右外野再見安打，帶有1分打點 比賽結束，統一(1):(2)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 97 2014-05-29 統一7-ELEVEn獅@Lamigo桃猿,9:4,3. 第五棒，蔡建偉:三振，三出局 比賽結束，統一(9):(4)Lamigo,AGREE
+Baseball/CPBL,2014,zxc22,wokeketm1_pbp,game 99 2014-06-01 義大犀牛@Lamigo桃猿,1:7,4. 第二棒，代打-林瑋恩:三壘方向滾地球傳向二壘封殺跑者，三出局 比賽結束-義大(1):(7)Lamigo,AGREE
+Baseball/CPBL,2012,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2012-10-13 Lamigo桃猿@統一7-ELEVEn獅,4:1,"2012/10/13(六) | 17:05 | 台南 | Lamigo桃猿 | 統一7-ELEVEn獅 | 4:1 | 10,025 | Lamigo桃猿1勝0敗領先 | 林智勝、",AGREE
+Baseball/CPBL,2012,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2012-10-14 Lamigo桃猿@統一7-ELEVEn獅,6:4,"2012/10/14(日) | 17:05 | 澄清湖 | Lamigo桃猿 | 統一7-ELEVEn獅 | 6:4 | 12,056 | Lamigo桃猿2勝0敗領先 | 高國慶",AGREE
+Baseball/CPBL,2012,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2012-10-16 統一7-ELEVEn獅@Lamigo桃猿,9:3,"2012/10/16(二) | 18:35 | 桃園 | 統一7-ELEVEn獅 | Lamigo桃猿 | 9:3 | 10,168 | Lamigo桃猿2勝1敗領先 | 鄧志偉(",AGREE
+Baseball/CPBL,2012,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2012-10-17 統一7-ELEVEn獅@Lamigo桃猿,5:7,"2012/10/17(三) | 18:35 | 桃園 | 統一7-ELEVEn獅 | Lamigo桃猿 | 5:7 | 8,794 | Lamigo桃猿3勝1敗領先 | 陳冠任(猿",AGREE
+Baseball/CPBL,2012,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2012-10-18 統一7-ELEVEn獅@Lamigo桃猿,2:3,"2012/10/18(四) | 18:35 | 桃園 | 統一7-ELEVEn獅 | Lamigo桃猿 | 2:3 | 12,817 | Lamigo桃猿4勝1敗獲得總冠軍 | M",AGREE
+Baseball/CPBL,2013,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2013-10-26 義大犀牛@統一7-ELEVEn獅,7:10,2013/10/26(六) | 17:05 | 洲際 | 義大犀牛 | 統一7-ELEVEn獅 | 7:10 | 18887 | 統一1勝0敗領先 | 鄧志偉(獅)3分HR;胡金龍,AGREE
+Baseball/CPBL,2013,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2013-10-27 義大犀牛@統一7-ELEVEn獅,2:4,2013/10/27(日) | 17:05 | 台南 | 義大犀牛 | 統一7-ELEVEn獅 | 2:4 | 12000 | 統一2勝0敗領先 | 滿場 MVP:義大龍(獅) |,AGREE
+Baseball/CPBL,2013,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2013-10-29 統一7-ELEVEn獅@義大犀牛,3:2,2013/10/29(二) | 18:35 | 新莊 | 統一7-ELEVEn獅 | 義大犀牛 | 3:2 | 12500 | 統一3勝0敗領先 | 滿場 MVP:高國慶(獅) |,AGREE
+Baseball/CPBL,2013,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2013-10-30 統一7-ELEVEn獅@義大犀牛,9:2,2013/10/30(三) | 18:35 | 澄清湖 | 統一7-ELEVEn獅 | 義大犀牛 | 9:2 | 16777 | 統一4勝0敗獲得總冠軍 | 延長至11局;統一11,AGREE
+Baseball/CPBL,2014,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2014-10-18 中信兄弟@Lamigo桃猿,0:3,2014/10/18(六) | 17:05 | 桃園 | 中信兄弟 | Lamigo桃猿 | 0:3 | 18991 | Lamigo:1勝0敗領先 | MVP:詹智堯(猿) | ,AGREE
+Baseball/CPBL,2014,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2014-10-19 中信兄弟@Lamigo桃猿,6:7,2014/10/19(日) | 17:05 | 桃園 | 中信兄弟 | Lamigo桃猿 | 6:7 | 17109 | Lamigo:2勝0敗領先 | MVP:余德龍(猿) | ,AGREE
+Baseball/CPBL,2014,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2014-10-21 Lamigo桃猿@中信兄弟,8:2,2014/10/21(二) | 18:35 | 新莊 | Lamigo桃猿 | 中信兄弟 | 8:2 | 12500 | Lamigo:3勝0敗領先 | 滿場;MVP:藍寅倫(猿),AGREE
+Baseball/CPBL,2014,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2014-10-22 Lamigo桃猿@中信兄弟,1:3,2014/10/22(三) | 18:35 | 洲際 | Lamigo桃猿 | 中信兄弟 | 1:3 | 16115 | Lamigo:3勝1敗領先 | MVP:林煜清(象) 林智,AGREE
+Baseball/CPBL,2014,zhwiki_taiwan_series(other_r5),zxc22_TS,TS 2014-10-23 Lamigo桃猿@中信兄弟,8:3,2014/10/23(四) | 18:35 | 洲際 | Lamigo桃猿 | 中信兄弟 | 8:3 | 15059 | Lamigo:4勝1敗獲得總冠軍 | MVP:曾兆豪(猿),AGREE

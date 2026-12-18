@@ -1,0 +1,36 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Basketball/ABA League,2015,wikipedia,13,2015-04-14,2015-04-30,FINAL_INCL_OT=13
+Basketball/Asian Games Men,2018,wikipedia,28,2018-08-14,2018-09-01,FINAL_INCL_OT=28
+Basketball/EuroCup,2011,euroleague_api,16,2011-12-20,2011-12-20,FINAL_INCL_OT=16
+Basketball/EuroCup,2012,euroleague_api,156,2012-01-17,2012-12-12,FINAL_INCL_OT=156
+Basketball/EuroCup,2013,euroleague_api,301,2013-01-08,2013-12-18,FINAL_INCL_OT=301
+Basketball/EuroCup,2014,euroleague_api,306,2014-01-07,2014-12-17,FINAL_INCL_OT=306
+Basketball/EuroCup,2015,euroleague_api,306,2015-01-06,2015-12-16,FINAL_INCL_OT=305;FINAL_TWO_LEG_TIE_NO_OT=1
+Basketball/EuroCup,2016,euroleague_api,206,2016-01-05,2016-12-14,FINAL_INCL_OT=204;FINAL_TWO_LEG_TIE_NO_OT=2
+Basketball/EuroCup,2017,euroleague_api,186,2017-01-04,2017-12-27,FINAL_INCL_OT=186
+Basketball/EuroCup,2018,euroleague_api,184,2018-01-02,2018-12-19,FINAL_INCL_OT=184
+Basketball/EuroCup,2019,euroleague_api,186,2019-01-02,2019-12-18,FINAL_INCL_OT=186
+Basketball/EuroCup,2020,euroleague_api,168,2020-01-07,2020-12-30,FINAL_INCL_OT=168
+Basketball/EuroCup,2021,euroleague_api,144,2021-01-12,2021-12-22,FINAL_INCL_OT=144
+Basketball/EuroLeague,2011,euroleague_api,12,2011-12-21,2011-12-22,FINAL_INCL_OT=12
+Basketball/EuroLeague,2012,euroleague_api,196,2012-01-18,2012-12-28,FINAL_INCL_OT=196
+Basketball/EuroLeague,2013,euroleague_api,245,2013-01-03,2013-12-20,FINAL_INCL_OT=245
+Basketball/EuroLeague,2014,euroleague_api,255,2014-01-02,2014-12-30,FINAL_INCL_OT=255
+Basketball/EuroLeague,2015,euroleague_api,257,2015-01-02,2015-12-30,FINAL_INCL_OT=257
+Basketball/EuroLeague,2016,euroleague_api,242,2016-01-07,2016-12-30,FINAL_INCL_OT=242
+Basketball/EuroLeague,2017,euroleague_api,259,2017-01-05,2017-12-29,FINAL_INCL_OT=259
+Basketball/EuroLeague,2018,euroleague_api,260,2018-01-04,2018-12-28,FINAL_INCL_OT=260
+Basketball/EuroLeague,2019,euroleague_api,284,2019-01-03,2019-12-27,FINAL_INCL_OT=284
+Basketball/FIBA World Cup African Qualifiers,2017,wikipedia,12,2017-11-24,2017-11-26,FINAL_INCL_OT=12
+Basketball/FIBA World Cup African Qualifiers,2018,wikipedia,63,2018-02-23,2018-12-02,FINAL_INCL_OT=63
+Basketball/FIBA World Cup African Qualifiers,2019,wikipedia,9,2019-02-22,2019-02-24,FINAL_INCL_OT=9
+Basketball/NBA Preseason,2011,wikipedia,19,2011-12-16,2011-12-21,FINAL_INCL_OT=19
+Basketball/NBA Preseason,2012,wikipedia,85,2012-10-06,2012-10-26,FINAL_INCL_OT=85
+Basketball/NBA Preseason,2013,wikipedia,105,2013-10-05,2013-10-25,ABANDONED_OR_PARTIAL_SUSPECTED=1;FINAL_INCL_OT=104
+Basketball/NBA Preseason,2014,wikipedia,34,2014-10-07,2014-10-24,FINAL_INCL_OT=34
+Basketball/NBA Preseason,2015,wikipedia,72,2015-10-02,2015-10-23,FINAL_INCL_OT=72
+Basketball/NBA Preseason,2016,wikipedia,81,2016-10-01,2016-10-21,FINAL_INCL_OT=81
+Basketball/NBA Preseason,2017,wikipedia,70,2017-09-30,2017-10-13,FINAL_INCL_OT=70
+Basketball/NBA Preseason,2018,wikipedia,59,2018-09-28,2018-10-12,FINAL_INCL_OT=59
+Basketball/NBA Preseason,2019,wikipedia,42,2019-10-05,2019-10-18,FINAL_INCL_OT=42
+Basketball/NBA Preseason,2020,wikipedia,17,2020-12-11,2020-12-18,FINAL_INCL_OT=17

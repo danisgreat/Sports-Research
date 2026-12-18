@@ -1,0 +1,1906 @@
+section,key,metric,value
+coverage,2. Bundesliga 1516,fd_rows,306
+coverage,2. Bundesliga 1516,with_closing_ou25,0
+coverage,2. Bundesliga 1516,matched_to_games_table,306
+coverage,2. Bundesliga 1516,with_walkforward_prediction,135
+coverage,2. Bundesliga 1516,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 1516,not_predicted_other,171
+coverage,2. Bundesliga 1617,fd_rows,306
+coverage,2. Bundesliga 1617,with_closing_ou25,0
+coverage,2. Bundesliga 1617,matched_to_games_table,306
+coverage,2. Bundesliga 1617,with_walkforward_prediction,306
+coverage,2. Bundesliga 1617,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 1617,not_predicted_other,0
+coverage,2. Bundesliga 1718,fd_rows,306
+coverage,2. Bundesliga 1718,with_closing_ou25,0
+coverage,2. Bundesliga 1718,matched_to_games_table,306
+coverage,2. Bundesliga 1718,with_walkforward_prediction,306
+coverage,2. Bundesliga 1718,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 1718,not_predicted_other,0
+coverage,2. Bundesliga 1819,fd_rows,306
+coverage,2. Bundesliga 1819,with_closing_ou25,0
+coverage,2. Bundesliga 1819,matched_to_games_table,306
+coverage,2. Bundesliga 1819,with_walkforward_prediction,306
+coverage,2. Bundesliga 1819,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 1819,not_predicted_other,0
+coverage,2. Bundesliga 1920,fd_rows,306
+coverage,2. Bundesliga 1920,with_closing_ou25,306
+coverage,2. Bundesliga 1920,matched_to_games_table,306
+coverage,2. Bundesliga 1920,with_walkforward_prediction,306
+coverage,2. Bundesliga 1920,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 1920,not_predicted_other,0
+coverage,2. Bundesliga 2021,fd_rows,306
+coverage,2. Bundesliga 2021,with_closing_ou25,306
+coverage,2. Bundesliga 2021,matched_to_games_table,306
+coverage,2. Bundesliga 2021,with_walkforward_prediction,306
+coverage,2. Bundesliga 2021,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2021,not_predicted_other,0
+coverage,2. Bundesliga 2122,fd_rows,306
+coverage,2. Bundesliga 2122,with_closing_ou25,306
+coverage,2. Bundesliga 2122,matched_to_games_table,306
+coverage,2. Bundesliga 2122,with_walkforward_prediction,306
+coverage,2. Bundesliga 2122,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2122,not_predicted_other,0
+coverage,2. Bundesliga 2223,fd_rows,306
+coverage,2. Bundesliga 2223,with_closing_ou25,306
+coverage,2. Bundesliga 2223,matched_to_games_table,306
+coverage,2. Bundesliga 2223,with_walkforward_prediction,306
+coverage,2. Bundesliga 2223,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2223,not_predicted_other,0
+coverage,2. Bundesliga 2324,fd_rows,306
+coverage,2. Bundesliga 2324,with_closing_ou25,306
+coverage,2. Bundesliga 2324,matched_to_games_table,306
+coverage,2. Bundesliga 2324,with_walkforward_prediction,306
+coverage,2. Bundesliga 2324,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2324,not_predicted_other,0
+coverage,2. Bundesliga 2425,fd_rows,306
+coverage,2. Bundesliga 2425,with_closing_ou25,306
+coverage,2. Bundesliga 2425,matched_to_games_table,306
+coverage,2. Bundesliga 2425,with_walkforward_prediction,306
+coverage,2. Bundesliga 2425,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2425,not_predicted_other,0
+coverage,2. Bundesliga 2526,fd_rows,306
+coverage,2. Bundesliga 2526,with_closing_ou25,306
+coverage,2. Bundesliga 2526,matched_to_games_table,306
+coverage,2. Bundesliga 2526,with_walkforward_prediction,306
+coverage,2. Bundesliga 2526,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2526,not_predicted_other,0
+coverage,2. Bundesliga 2627,fd_rows,135
+coverage,2. Bundesliga 2627,with_closing_ou25,135
+coverage,2. Bundesliga 2627,matched_to_games_table,135
+coverage,2. Bundesliga 2627,with_walkforward_prediction,135
+coverage,2. Bundesliga 2627,not_predicted_team_lt3_prior_games,0
+coverage,2. Bundesliga 2627,not_predicted_other,0
+coverage,Belgium First Division A 1516,fd_rows,240
+coverage,Belgium First Division A 1516,with_closing_ou25,0
+coverage,Belgium First Division A 1516,matched_to_games_table,240
+coverage,Belgium First Division A 1516,with_walkforward_prediction,72
+coverage,Belgium First Division A 1516,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 1516,not_predicted_other,168
+coverage,Belgium First Division A 1617,fd_rows,240
+coverage,Belgium First Division A 1617,with_closing_ou25,0
+coverage,Belgium First Division A 1617,matched_to_games_table,239
+coverage,Belgium First Division A 1617,with_walkforward_prediction,239
+coverage,Belgium First Division A 1617,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 1617,not_predicted_other,0
+coverage,Belgium First Division A 1718,fd_rows,240
+coverage,Belgium First Division A 1718,with_closing_ou25,0
+coverage,Belgium First Division A 1718,matched_to_games_table,240
+coverage,Belgium First Division A 1718,with_walkforward_prediction,240
+coverage,Belgium First Division A 1718,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 1718,not_predicted_other,0
+coverage,Belgium First Division A 1819,fd_rows,240
+coverage,Belgium First Division A 1819,with_closing_ou25,0
+coverage,Belgium First Division A 1819,matched_to_games_table,240
+coverage,Belgium First Division A 1819,with_walkforward_prediction,240
+coverage,Belgium First Division A 1819,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 1819,not_predicted_other,0
+coverage,Belgium First Division A 1920,fd_rows,232
+coverage,Belgium First Division A 1920,with_closing_ou25,232
+coverage,Belgium First Division A 1920,matched_to_games_table,232
+coverage,Belgium First Division A 1920,with_walkforward_prediction,232
+coverage,Belgium First Division A 1920,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 1920,not_predicted_other,0
+coverage,Belgium First Division A 2021,fd_rows,306
+coverage,Belgium First Division A 2021,with_closing_ou25,306
+coverage,Belgium First Division A 2021,matched_to_games_table,306
+coverage,Belgium First Division A 2021,with_walkforward_prediction,306
+coverage,Belgium First Division A 2021,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2021,not_predicted_other,0
+coverage,Belgium First Division A 2122,fd_rows,306
+coverage,Belgium First Division A 2122,with_closing_ou25,306
+coverage,Belgium First Division A 2122,matched_to_games_table,306
+coverage,Belgium First Division A 2122,with_walkforward_prediction,306
+coverage,Belgium First Division A 2122,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2122,not_predicted_other,0
+coverage,Belgium First Division A 2223,fd_rows,306
+coverage,Belgium First Division A 2223,with_closing_ou25,306
+coverage,Belgium First Division A 2223,matched_to_games_table,306
+coverage,Belgium First Division A 2223,with_walkforward_prediction,306
+coverage,Belgium First Division A 2223,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2223,not_predicted_other,0
+coverage,Belgium First Division A 2324,fd_rows,312
+coverage,Belgium First Division A 2324,with_closing_ou25,312
+coverage,Belgium First Division A 2324,matched_to_games_table,312
+coverage,Belgium First Division A 2324,with_walkforward_prediction,309
+coverage,Belgium First Division A 2324,not_predicted_team_lt3_prior_games,3
+coverage,Belgium First Division A 2324,not_predicted_other,0
+coverage,Belgium First Division A 2425,fd_rows,312
+coverage,Belgium First Division A 2425,with_closing_ou25,312
+coverage,Belgium First Division A 2425,matched_to_games_table,312
+coverage,Belgium First Division A 2425,with_walkforward_prediction,312
+coverage,Belgium First Division A 2425,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2425,not_predicted_other,0
+coverage,Belgium First Division A 2526,fd_rows,311
+coverage,Belgium First Division A 2526,with_closing_ou25,311
+coverage,Belgium First Division A 2526,matched_to_games_table,311
+coverage,Belgium First Division A 2526,with_walkforward_prediction,311
+coverage,Belgium First Division A 2526,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2526,not_predicted_other,0
+coverage,Belgium First Division A 2627,fd_rows,126
+coverage,Belgium First Division A 2627,with_closing_ou25,126
+coverage,Belgium First Division A 2627,matched_to_games_table,126
+coverage,Belgium First Division A 2627,with_walkforward_prediction,126
+coverage,Belgium First Division A 2627,not_predicted_team_lt3_prior_games,0
+coverage,Belgium First Division A 2627,not_predicted_other,0
+coverage,Bundesliga 1516,fd_rows,306
+coverage,Bundesliga 1516,with_closing_ou25,0
+coverage,Bundesliga 1516,matched_to_games_table,306
+coverage,Bundesliga 1516,with_walkforward_prediction,153
+coverage,Bundesliga 1516,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 1516,not_predicted_other,153
+coverage,Bundesliga 1617,fd_rows,306
+coverage,Bundesliga 1617,with_closing_ou25,0
+coverage,Bundesliga 1617,matched_to_games_table,306
+coverage,Bundesliga 1617,with_walkforward_prediction,306
+coverage,Bundesliga 1617,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 1617,not_predicted_other,0
+coverage,Bundesliga 1718,fd_rows,306
+coverage,Bundesliga 1718,with_closing_ou25,0
+coverage,Bundesliga 1718,matched_to_games_table,306
+coverage,Bundesliga 1718,with_walkforward_prediction,306
+coverage,Bundesliga 1718,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 1718,not_predicted_other,0
+coverage,Bundesliga 1819,fd_rows,306
+coverage,Bundesliga 1819,with_closing_ou25,0
+coverage,Bundesliga 1819,matched_to_games_table,306
+coverage,Bundesliga 1819,with_walkforward_prediction,306
+coverage,Bundesliga 1819,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 1819,not_predicted_other,0
+coverage,Bundesliga 1920,fd_rows,306
+coverage,Bundesliga 1920,with_closing_ou25,306
+coverage,Bundesliga 1920,matched_to_games_table,306
+coverage,Bundesliga 1920,with_walkforward_prediction,306
+coverage,Bundesliga 1920,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 1920,not_predicted_other,0
+coverage,Bundesliga 2021,fd_rows,306
+coverage,Bundesliga 2021,with_closing_ou25,306
+coverage,Bundesliga 2021,matched_to_games_table,306
+coverage,Bundesliga 2021,with_walkforward_prediction,306
+coverage,Bundesliga 2021,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2021,not_predicted_other,0
+coverage,Bundesliga 2122,fd_rows,306
+coverage,Bundesliga 2122,with_closing_ou25,306
+coverage,Bundesliga 2122,matched_to_games_table,306
+coverage,Bundesliga 2122,with_walkforward_prediction,306
+coverage,Bundesliga 2122,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2122,not_predicted_other,0
+coverage,Bundesliga 2223,fd_rows,306
+coverage,Bundesliga 2223,with_closing_ou25,306
+coverage,Bundesliga 2223,matched_to_games_table,306
+coverage,Bundesliga 2223,with_walkforward_prediction,306
+coverage,Bundesliga 2223,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2223,not_predicted_other,0
+coverage,Bundesliga 2324,fd_rows,306
+coverage,Bundesliga 2324,with_closing_ou25,306
+coverage,Bundesliga 2324,matched_to_games_table,306
+coverage,Bundesliga 2324,with_walkforward_prediction,306
+coverage,Bundesliga 2324,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2324,not_predicted_other,0
+coverage,Bundesliga 2425,fd_rows,306
+coverage,Bundesliga 2425,with_closing_ou25,306
+coverage,Bundesliga 2425,matched_to_games_table,306
+coverage,Bundesliga 2425,with_walkforward_prediction,306
+coverage,Bundesliga 2425,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2425,not_predicted_other,0
+coverage,Bundesliga 2526,fd_rows,306
+coverage,Bundesliga 2526,with_closing_ou25,306
+coverage,Bundesliga 2526,matched_to_games_table,306
+coverage,Bundesliga 2526,with_walkforward_prediction,306
+coverage,Bundesliga 2526,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2526,not_predicted_other,0
+coverage,Bundesliga 2627,fd_rows,117
+coverage,Bundesliga 2627,with_closing_ou25,117
+coverage,Bundesliga 2627,matched_to_games_table,117
+coverage,Bundesliga 2627,with_walkforward_prediction,117
+coverage,Bundesliga 2627,not_predicted_team_lt3_prior_games,0
+coverage,Bundesliga 2627,not_predicted_other,0
+coverage,EFL Championship 1516,fd_rows,552
+coverage,EFL Championship 1516,with_closing_ou25,0
+coverage,EFL Championship 1516,matched_to_games_table,552
+coverage,EFL Championship 1516,with_walkforward_prediction,265
+coverage,EFL Championship 1516,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 1516,not_predicted_other,287
+coverage,EFL Championship 1617,fd_rows,552
+coverage,EFL Championship 1617,with_closing_ou25,0
+coverage,EFL Championship 1617,matched_to_games_table,552
+coverage,EFL Championship 1617,with_walkforward_prediction,552
+coverage,EFL Championship 1617,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 1617,not_predicted_other,0
+coverage,EFL Championship 1718,fd_rows,552
+coverage,EFL Championship 1718,with_closing_ou25,0
+coverage,EFL Championship 1718,matched_to_games_table,552
+coverage,EFL Championship 1718,with_walkforward_prediction,552
+coverage,EFL Championship 1718,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 1718,not_predicted_other,0
+coverage,EFL Championship 1819,fd_rows,552
+coverage,EFL Championship 1819,with_closing_ou25,0
+coverage,EFL Championship 1819,matched_to_games_table,552
+coverage,EFL Championship 1819,with_walkforward_prediction,552
+coverage,EFL Championship 1819,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 1819,not_predicted_other,0
+coverage,EFL Championship 1920,fd_rows,552
+coverage,EFL Championship 1920,with_closing_ou25,552
+coverage,EFL Championship 1920,matched_to_games_table,552
+coverage,EFL Championship 1920,with_walkforward_prediction,552
+coverage,EFL Championship 1920,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 1920,not_predicted_other,0
+coverage,EFL Championship 2021,fd_rows,552
+coverage,EFL Championship 2021,with_closing_ou25,552
+coverage,EFL Championship 2021,matched_to_games_table,552
+coverage,EFL Championship 2021,with_walkforward_prediction,552
+coverage,EFL Championship 2021,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2021,not_predicted_other,0
+coverage,EFL Championship 2122,fd_rows,552
+coverage,EFL Championship 2122,with_closing_ou25,552
+coverage,EFL Championship 2122,matched_to_games_table,552
+coverage,EFL Championship 2122,with_walkforward_prediction,552
+coverage,EFL Championship 2122,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2122,not_predicted_other,0
+coverage,EFL Championship 2223,fd_rows,552
+coverage,EFL Championship 2223,with_closing_ou25,552
+coverage,EFL Championship 2223,matched_to_games_table,552
+coverage,EFL Championship 2223,with_walkforward_prediction,552
+coverage,EFL Championship 2223,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2223,not_predicted_other,0
+coverage,EFL Championship 2324,fd_rows,552
+coverage,EFL Championship 2324,with_closing_ou25,552
+coverage,EFL Championship 2324,matched_to_games_table,552
+coverage,EFL Championship 2324,with_walkforward_prediction,552
+coverage,EFL Championship 2324,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2324,not_predicted_other,0
+coverage,EFL Championship 2425,fd_rows,552
+coverage,EFL Championship 2425,with_closing_ou25,552
+coverage,EFL Championship 2425,matched_to_games_table,552
+coverage,EFL Championship 2425,with_walkforward_prediction,552
+coverage,EFL Championship 2425,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2425,not_predicted_other,0
+coverage,EFL Championship 2526,fd_rows,552
+coverage,EFL Championship 2526,with_closing_ou25,552
+coverage,EFL Championship 2526,matched_to_games_table,552
+coverage,EFL Championship 2526,with_walkforward_prediction,552
+coverage,EFL Championship 2526,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2526,not_predicted_other,0
+coverage,EFL Championship 2627,fd_rows,252
+coverage,EFL Championship 2627,with_closing_ou25,252
+coverage,EFL Championship 2627,matched_to_games_table,252
+coverage,EFL Championship 2627,with_walkforward_prediction,252
+coverage,EFL Championship 2627,not_predicted_team_lt3_prior_games,0
+coverage,EFL Championship 2627,not_predicted_other,0
+coverage,EFL League One 1516,fd_rows,552
+coverage,EFL League One 1516,with_closing_ou25,0
+coverage,EFL League One 1516,matched_to_games_table,552
+coverage,EFL League One 1516,with_walkforward_prediction,272
+coverage,EFL League One 1516,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 1516,not_predicted_other,280
+coverage,EFL League One 1617,fd_rows,552
+coverage,EFL League One 1617,with_closing_ou25,0
+coverage,EFL League One 1617,matched_to_games_table,552
+coverage,EFL League One 1617,with_walkforward_prediction,552
+coverage,EFL League One 1617,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 1617,not_predicted_other,0
+coverage,EFL League One 1718,fd_rows,552
+coverage,EFL League One 1718,with_closing_ou25,0
+coverage,EFL League One 1718,matched_to_games_table,552
+coverage,EFL League One 1718,with_walkforward_prediction,552
+coverage,EFL League One 1718,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 1718,not_predicted_other,0
+coverage,EFL League One 1819,fd_rows,552
+coverage,EFL League One 1819,with_closing_ou25,0
+coverage,EFL League One 1819,matched_to_games_table,552
+coverage,EFL League One 1819,with_walkforward_prediction,552
+coverage,EFL League One 1819,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 1819,not_predicted_other,0
+coverage,EFL League One 1920,fd_rows,400
+coverage,EFL League One 1920,with_closing_ou25,400
+coverage,EFL League One 1920,matched_to_games_table,400
+coverage,EFL League One 1920,with_walkforward_prediction,400
+coverage,EFL League One 1920,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 1920,not_predicted_other,0
+coverage,EFL League One 2021,fd_rows,552
+coverage,EFL League One 2021,with_closing_ou25,552
+coverage,EFL League One 2021,matched_to_games_table,552
+coverage,EFL League One 2021,with_walkforward_prediction,552
+coverage,EFL League One 2021,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2021,not_predicted_other,0
+coverage,EFL League One 2122,fd_rows,552
+coverage,EFL League One 2122,with_closing_ou25,552
+coverage,EFL League One 2122,matched_to_games_table,552
+coverage,EFL League One 2122,with_walkforward_prediction,552
+coverage,EFL League One 2122,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2122,not_predicted_other,0
+coverage,EFL League One 2223,fd_rows,552
+coverage,EFL League One 2223,with_closing_ou25,552
+coverage,EFL League One 2223,matched_to_games_table,552
+coverage,EFL League One 2223,with_walkforward_prediction,552
+coverage,EFL League One 2223,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2223,not_predicted_other,0
+coverage,EFL League One 2324,fd_rows,552
+coverage,EFL League One 2324,with_closing_ou25,552
+coverage,EFL League One 2324,matched_to_games_table,552
+coverage,EFL League One 2324,with_walkforward_prediction,552
+coverage,EFL League One 2324,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2324,not_predicted_other,0
+coverage,EFL League One 2425,fd_rows,552
+coverage,EFL League One 2425,with_closing_ou25,552
+coverage,EFL League One 2425,matched_to_games_table,552
+coverage,EFL League One 2425,with_walkforward_prediction,552
+coverage,EFL League One 2425,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2425,not_predicted_other,0
+coverage,EFL League One 2526,fd_rows,552
+coverage,EFL League One 2526,with_closing_ou25,552
+coverage,EFL League One 2526,matched_to_games_table,552
+coverage,EFL League One 2526,with_walkforward_prediction,552
+coverage,EFL League One 2526,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2526,not_predicted_other,0
+coverage,EFL League One 2627,fd_rows,219
+coverage,EFL League One 2627,with_closing_ou25,219
+coverage,EFL League One 2627,matched_to_games_table,219
+coverage,EFL League One 2627,with_walkforward_prediction,219
+coverage,EFL League One 2627,not_predicted_team_lt3_prior_games,0
+coverage,EFL League One 2627,not_predicted_other,0
+coverage,EFL League Two 1516,fd_rows,552
+coverage,EFL League Two 1516,with_closing_ou25,0
+coverage,EFL League Two 1516,matched_to_games_table,552
+coverage,EFL League Two 1516,with_walkforward_prediction,272
+coverage,EFL League Two 1516,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 1516,not_predicted_other,280
+coverage,EFL League Two 1617,fd_rows,552
+coverage,EFL League Two 1617,with_closing_ou25,0
+coverage,EFL League Two 1617,matched_to_games_table,552
+coverage,EFL League Two 1617,with_walkforward_prediction,552
+coverage,EFL League Two 1617,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 1617,not_predicted_other,0
+coverage,EFL League Two 1718,fd_rows,552
+coverage,EFL League Two 1718,with_closing_ou25,0
+coverage,EFL League Two 1718,matched_to_games_table,552
+coverage,EFL League Two 1718,with_walkforward_prediction,552
+coverage,EFL League Two 1718,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 1718,not_predicted_other,0
+coverage,EFL League Two 1819,fd_rows,552
+coverage,EFL League Two 1819,with_closing_ou25,0
+coverage,EFL League Two 1819,matched_to_games_table,552
+coverage,EFL League Two 1819,with_walkforward_prediction,552
+coverage,EFL League Two 1819,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 1819,not_predicted_other,0
+coverage,EFL League Two 1920,fd_rows,440
+coverage,EFL League Two 1920,with_closing_ou25,440
+coverage,EFL League Two 1920,matched_to_games_table,440
+coverage,EFL League Two 1920,with_walkforward_prediction,440
+coverage,EFL League Two 1920,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 1920,not_predicted_other,0
+coverage,EFL League Two 2021,fd_rows,552
+coverage,EFL League Two 2021,with_closing_ou25,552
+coverage,EFL League Two 2021,matched_to_games_table,552
+coverage,EFL League Two 2021,with_walkforward_prediction,552
+coverage,EFL League Two 2021,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2021,not_predicted_other,0
+coverage,EFL League Two 2122,fd_rows,552
+coverage,EFL League Two 2122,with_closing_ou25,552
+coverage,EFL League Two 2122,matched_to_games_table,552
+coverage,EFL League Two 2122,with_walkforward_prediction,552
+coverage,EFL League Two 2122,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2122,not_predicted_other,0
+coverage,EFL League Two 2223,fd_rows,552
+coverage,EFL League Two 2223,with_closing_ou25,552
+coverage,EFL League Two 2223,matched_to_games_table,552
+coverage,EFL League Two 2223,with_walkforward_prediction,552
+coverage,EFL League Two 2223,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2223,not_predicted_other,0
+coverage,EFL League Two 2324,fd_rows,552
+coverage,EFL League Two 2324,with_closing_ou25,552
+coverage,EFL League Two 2324,matched_to_games_table,552
+coverage,EFL League Two 2324,with_walkforward_prediction,552
+coverage,EFL League Two 2324,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2324,not_predicted_other,0
+coverage,EFL League Two 2425,fd_rows,552
+coverage,EFL League Two 2425,with_closing_ou25,552
+coverage,EFL League Two 2425,matched_to_games_table,552
+coverage,EFL League Two 2425,with_walkforward_prediction,552
+coverage,EFL League Two 2425,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2425,not_predicted_other,0
+coverage,EFL League Two 2526,fd_rows,552
+coverage,EFL League Two 2526,with_closing_ou25,552
+coverage,EFL League Two 2526,matched_to_games_table,552
+coverage,EFL League Two 2526,with_walkforward_prediction,552
+coverage,EFL League Two 2526,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2526,not_predicted_other,0
+coverage,EFL League Two 2627,fd_rows,226
+coverage,EFL League Two 2627,with_closing_ou25,226
+coverage,EFL League Two 2627,matched_to_games_table,226
+coverage,EFL League Two 2627,with_walkforward_prediction,226
+coverage,EFL League Two 2627,not_predicted_team_lt3_prior_games,0
+coverage,EFL League Two 2627,not_predicted_other,0
+coverage,Eredivisie 1516,fd_rows,306
+coverage,Eredivisie 1516,with_closing_ou25,0
+coverage,Eredivisie 1516,matched_to_games_table,306
+coverage,Eredivisie 1516,with_walkforward_prediction,153
+coverage,Eredivisie 1516,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 1516,not_predicted_other,153
+coverage,Eredivisie 1617,fd_rows,306
+coverage,Eredivisie 1617,with_closing_ou25,0
+coverage,Eredivisie 1617,matched_to_games_table,306
+coverage,Eredivisie 1617,with_walkforward_prediction,306
+coverage,Eredivisie 1617,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 1617,not_predicted_other,0
+coverage,Eredivisie 1718,fd_rows,306
+coverage,Eredivisie 1718,with_closing_ou25,0
+coverage,Eredivisie 1718,matched_to_games_table,306
+coverage,Eredivisie 1718,with_walkforward_prediction,306
+coverage,Eredivisie 1718,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 1718,not_predicted_other,0
+coverage,Eredivisie 1819,fd_rows,306
+coverage,Eredivisie 1819,with_closing_ou25,0
+coverage,Eredivisie 1819,matched_to_games_table,306
+coverage,Eredivisie 1819,with_walkforward_prediction,303
+coverage,Eredivisie 1819,not_predicted_team_lt3_prior_games,3
+coverage,Eredivisie 1819,not_predicted_other,0
+coverage,Eredivisie 1920,fd_rows,232
+coverage,Eredivisie 1920,with_closing_ou25,232
+coverage,Eredivisie 1920,matched_to_games_table,232
+coverage,Eredivisie 1920,with_walkforward_prediction,232
+coverage,Eredivisie 1920,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 1920,not_predicted_other,0
+coverage,Eredivisie 2021,fd_rows,306
+coverage,Eredivisie 2021,with_closing_ou25,306
+coverage,Eredivisie 2021,matched_to_games_table,306
+coverage,Eredivisie 2021,with_walkforward_prediction,306
+coverage,Eredivisie 2021,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2021,not_predicted_other,0
+coverage,Eredivisie 2122,fd_rows,306
+coverage,Eredivisie 2122,with_closing_ou25,306
+coverage,Eredivisie 2122,matched_to_games_table,306
+coverage,Eredivisie 2122,with_walkforward_prediction,306
+coverage,Eredivisie 2122,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2122,not_predicted_other,0
+coverage,Eredivisie 2223,fd_rows,306
+coverage,Eredivisie 2223,with_closing_ou25,306
+coverage,Eredivisie 2223,matched_to_games_table,306
+coverage,Eredivisie 2223,with_walkforward_prediction,306
+coverage,Eredivisie 2223,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2223,not_predicted_other,0
+coverage,Eredivisie 2324,fd_rows,306
+coverage,Eredivisie 2324,with_closing_ou25,306
+coverage,Eredivisie 2324,matched_to_games_table,306
+coverage,Eredivisie 2324,with_walkforward_prediction,306
+coverage,Eredivisie 2324,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2324,not_predicted_other,0
+coverage,Eredivisie 2425,fd_rows,306
+coverage,Eredivisie 2425,with_closing_ou25,306
+coverage,Eredivisie 2425,matched_to_games_table,306
+coverage,Eredivisie 2425,with_walkforward_prediction,306
+coverage,Eredivisie 2425,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2425,not_predicted_other,0
+coverage,Eredivisie 2526,fd_rows,306
+coverage,Eredivisie 2526,with_closing_ou25,306
+coverage,Eredivisie 2526,matched_to_games_table,306
+coverage,Eredivisie 2526,with_walkforward_prediction,306
+coverage,Eredivisie 2526,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2526,not_predicted_other,0
+coverage,Eredivisie 2627,fd_rows,142
+coverage,Eredivisie 2627,with_closing_ou25,142
+coverage,Eredivisie 2627,matched_to_games_table,142
+coverage,Eredivisie 2627,with_walkforward_prediction,142
+coverage,Eredivisie 2627,not_predicted_team_lt3_prior_games,0
+coverage,Eredivisie 2627,not_predicted_other,0
+coverage,Greek Super League 1516,fd_rows,240
+coverage,Greek Super League 1516,with_closing_ou25,0
+coverage,Greek Super League 1516,matched_to_games_table,240
+coverage,Greek Super League 1516,with_walkforward_prediction,120
+coverage,Greek Super League 1516,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 1516,not_predicted_other,120
+coverage,Greek Super League 1617,fd_rows,240
+coverage,Greek Super League 1617,with_closing_ou25,0
+coverage,Greek Super League 1617,matched_to_games_table,240
+coverage,Greek Super League 1617,with_walkforward_prediction,240
+coverage,Greek Super League 1617,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 1617,not_predicted_other,0
+coverage,Greek Super League 1718,fd_rows,240
+coverage,Greek Super League 1718,with_closing_ou25,0
+coverage,Greek Super League 1718,matched_to_games_table,240
+coverage,Greek Super League 1718,with_walkforward_prediction,239
+coverage,Greek Super League 1718,not_predicted_team_lt3_prior_games,1
+coverage,Greek Super League 1718,not_predicted_other,0
+coverage,Greek Super League 1819,fd_rows,240
+coverage,Greek Super League 1819,with_closing_ou25,0
+coverage,Greek Super League 1819,matched_to_games_table,239
+coverage,Greek Super League 1819,with_walkforward_prediction,239
+coverage,Greek Super League 1819,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 1819,not_predicted_other,0
+coverage,Greek Super League 1920,fd_rows,240
+coverage,Greek Super League 1920,with_closing_ou25,240
+coverage,Greek Super League 1920,matched_to_games_table,240
+coverage,Greek Super League 1920,with_walkforward_prediction,237
+coverage,Greek Super League 1920,not_predicted_team_lt3_prior_games,3
+coverage,Greek Super League 1920,not_predicted_other,0
+coverage,Greek Super League 2021,fd_rows,240
+coverage,Greek Super League 2021,with_closing_ou25,240
+coverage,Greek Super League 2021,matched_to_games_table,240
+coverage,Greek Super League 2021,with_walkforward_prediction,240
+coverage,Greek Super League 2021,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2021,not_predicted_other,0
+coverage,Greek Super League 2122,fd_rows,240
+coverage,Greek Super League 2122,with_closing_ou25,240
+coverage,Greek Super League 2122,matched_to_games_table,240
+coverage,Greek Super League 2122,with_walkforward_prediction,240
+coverage,Greek Super League 2122,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2122,not_predicted_other,0
+coverage,Greek Super League 2223,fd_rows,240
+coverage,Greek Super League 2223,with_closing_ou25,240
+coverage,Greek Super League 2223,matched_to_games_table,240
+coverage,Greek Super League 2223,with_walkforward_prediction,240
+coverage,Greek Super League 2223,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2223,not_predicted_other,0
+coverage,Greek Super League 2324,fd_rows,240
+coverage,Greek Super League 2324,with_closing_ou25,240
+coverage,Greek Super League 2324,matched_to_games_table,240
+coverage,Greek Super League 2324,with_walkforward_prediction,239
+coverage,Greek Super League 2324,not_predicted_team_lt3_prior_games,1
+coverage,Greek Super League 2324,not_predicted_other,0
+coverage,Greek Super League 2425,fd_rows,233
+coverage,Greek Super League 2425,with_closing_ou25,233
+coverage,Greek Super League 2425,matched_to_games_table,233
+coverage,Greek Super League 2425,with_walkforward_prediction,233
+coverage,Greek Super League 2425,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2425,not_predicted_other,0
+coverage,Greek Super League 2526,fd_rows,236
+coverage,Greek Super League 2526,with_closing_ou25,236
+coverage,Greek Super League 2526,matched_to_games_table,236
+coverage,Greek Super League 2526,with_walkforward_prediction,236
+coverage,Greek Super League 2526,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2526,not_predicted_other,0
+coverage,Greek Super League 2627,fd_rows,97
+coverage,Greek Super League 2627,with_closing_ou25,97
+coverage,Greek Super League 2627,matched_to_games_table,96
+coverage,Greek Super League 2627,with_walkforward_prediction,96
+coverage,Greek Super League 2627,not_predicted_team_lt3_prior_games,0
+coverage,Greek Super League 2627,not_predicted_other,0
+coverage,La Liga 1516,fd_rows,380
+coverage,La Liga 1516,with_closing_ou25,0
+coverage,La Liga 1516,matched_to_games_table,380
+coverage,La Liga 1516,with_walkforward_prediction,211
+coverage,La Liga 1516,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 1516,not_predicted_other,169
+coverage,La Liga 1617,fd_rows,380
+coverage,La Liga 1617,with_closing_ou25,0
+coverage,La Liga 1617,matched_to_games_table,380
+coverage,La Liga 1617,with_walkforward_prediction,380
+coverage,La Liga 1617,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 1617,not_predicted_other,0
+coverage,La Liga 1718,fd_rows,380
+coverage,La Liga 1718,with_closing_ou25,0
+coverage,La Liga 1718,matched_to_games_table,380
+coverage,La Liga 1718,with_walkforward_prediction,380
+coverage,La Liga 1718,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 1718,not_predicted_other,0
+coverage,La Liga 1819,fd_rows,380
+coverage,La Liga 1819,with_closing_ou25,0
+coverage,La Liga 1819,matched_to_games_table,380
+coverage,La Liga 1819,with_walkforward_prediction,380
+coverage,La Liga 1819,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 1819,not_predicted_other,0
+coverage,La Liga 1920,fd_rows,380
+coverage,La Liga 1920,with_closing_ou25,380
+coverage,La Liga 1920,matched_to_games_table,380
+coverage,La Liga 1920,with_walkforward_prediction,380
+coverage,La Liga 1920,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 1920,not_predicted_other,0
+coverage,La Liga 2021,fd_rows,380
+coverage,La Liga 2021,with_closing_ou25,380
+coverage,La Liga 2021,matched_to_games_table,380
+coverage,La Liga 2021,with_walkforward_prediction,380
+coverage,La Liga 2021,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2021,not_predicted_other,0
+coverage,La Liga 2122,fd_rows,380
+coverage,La Liga 2122,with_closing_ou25,380
+coverage,La Liga 2122,matched_to_games_table,380
+coverage,La Liga 2122,with_walkforward_prediction,380
+coverage,La Liga 2122,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2122,not_predicted_other,0
+coverage,La Liga 2223,fd_rows,380
+coverage,La Liga 2223,with_closing_ou25,380
+coverage,La Liga 2223,matched_to_games_table,380
+coverage,La Liga 2223,with_walkforward_prediction,380
+coverage,La Liga 2223,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2223,not_predicted_other,0
+coverage,La Liga 2324,fd_rows,380
+coverage,La Liga 2324,with_closing_ou25,380
+coverage,La Liga 2324,matched_to_games_table,380
+coverage,La Liga 2324,with_walkforward_prediction,380
+coverage,La Liga 2324,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2324,not_predicted_other,0
+coverage,La Liga 2425,fd_rows,380
+coverage,La Liga 2425,with_closing_ou25,380
+coverage,La Liga 2425,matched_to_games_table,380
+coverage,La Liga 2425,with_walkforward_prediction,380
+coverage,La Liga 2425,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2425,not_predicted_other,0
+coverage,La Liga 2526,fd_rows,380
+coverage,La Liga 2526,with_closing_ou25,380
+coverage,La Liga 2526,matched_to_games_table,380
+coverage,La Liga 2526,with_walkforward_prediction,380
+coverage,La Liga 2526,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2526,not_predicted_other,0
+coverage,La Liga 2627,fd_rows,162
+coverage,La Liga 2627,with_closing_ou25,162
+coverage,La Liga 2627,matched_to_games_table,162
+coverage,La Liga 2627,with_walkforward_prediction,162
+coverage,La Liga 2627,not_predicted_team_lt3_prior_games,0
+coverage,La Liga 2627,not_predicted_other,0
+coverage,Ligue 1 1516,fd_rows,380
+coverage,Ligue 1 1516,with_closing_ou25,0
+coverage,Ligue 1 1516,matched_to_games_table,380
+coverage,Ligue 1 1516,with_walkforward_prediction,190
+coverage,Ligue 1 1516,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 1516,not_predicted_other,190
+coverage,Ligue 1 1617,fd_rows,380
+coverage,Ligue 1 1617,with_closing_ou25,0
+coverage,Ligue 1 1617,matched_to_games_table,380
+coverage,Ligue 1 1617,with_walkforward_prediction,380
+coverage,Ligue 1 1617,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 1617,not_predicted_other,0
+coverage,Ligue 1 1718,fd_rows,380
+coverage,Ligue 1 1718,with_closing_ou25,0
+coverage,Ligue 1 1718,matched_to_games_table,380
+coverage,Ligue 1 1718,with_walkforward_prediction,380
+coverage,Ligue 1 1718,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 1718,not_predicted_other,0
+coverage,Ligue 1 1819,fd_rows,380
+coverage,Ligue 1 1819,with_closing_ou25,0
+coverage,Ligue 1 1819,matched_to_games_table,380
+coverage,Ligue 1 1819,with_walkforward_prediction,380
+coverage,Ligue 1 1819,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 1819,not_predicted_other,0
+coverage,Ligue 1 1920,fd_rows,279
+coverage,Ligue 1 1920,with_closing_ou25,279
+coverage,Ligue 1 1920,matched_to_games_table,279
+coverage,Ligue 1 1920,with_walkforward_prediction,279
+coverage,Ligue 1 1920,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 1920,not_predicted_other,0
+coverage,Ligue 1 2021,fd_rows,380
+coverage,Ligue 1 2021,with_closing_ou25,380
+coverage,Ligue 1 2021,matched_to_games_table,380
+coverage,Ligue 1 2021,with_walkforward_prediction,380
+coverage,Ligue 1 2021,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2021,not_predicted_other,0
+coverage,Ligue 1 2122,fd_rows,380
+coverage,Ligue 1 2122,with_closing_ou25,380
+coverage,Ligue 1 2122,matched_to_games_table,380
+coverage,Ligue 1 2122,with_walkforward_prediction,380
+coverage,Ligue 1 2122,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2122,not_predicted_other,0
+coverage,Ligue 1 2223,fd_rows,380
+coverage,Ligue 1 2223,with_closing_ou25,380
+coverage,Ligue 1 2223,matched_to_games_table,380
+coverage,Ligue 1 2223,with_walkforward_prediction,380
+coverage,Ligue 1 2223,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2223,not_predicted_other,0
+coverage,Ligue 1 2324,fd_rows,306
+coverage,Ligue 1 2324,with_closing_ou25,306
+coverage,Ligue 1 2324,matched_to_games_table,306
+coverage,Ligue 1 2324,with_walkforward_prediction,306
+coverage,Ligue 1 2324,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2324,not_predicted_other,0
+coverage,Ligue 1 2425,fd_rows,306
+coverage,Ligue 1 2425,with_closing_ou25,306
+coverage,Ligue 1 2425,matched_to_games_table,306
+coverage,Ligue 1 2425,with_walkforward_prediction,306
+coverage,Ligue 1 2425,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2425,not_predicted_other,0
+coverage,Ligue 1 2526,fd_rows,306
+coverage,Ligue 1 2526,with_closing_ou25,306
+coverage,Ligue 1 2526,matched_to_games_table,306
+coverage,Ligue 1 2526,with_walkforward_prediction,306
+coverage,Ligue 1 2526,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2526,not_predicted_other,0
+coverage,Ligue 1 2627,fd_rows,126
+coverage,Ligue 1 2627,with_closing_ou25,126
+coverage,Ligue 1 2627,matched_to_games_table,126
+coverage,Ligue 1 2627,with_walkforward_prediction,126
+coverage,Ligue 1 2627,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 1 2627,not_predicted_other,0
+coverage,Ligue 2 1516,fd_rows,380
+coverage,Ligue 2 1516,with_closing_ou25,0
+coverage,Ligue 2 1516,matched_to_games_table,380
+coverage,Ligue 2 1516,with_walkforward_prediction,190
+coverage,Ligue 2 1516,not_predicted_team_lt3_prior_games,3
+coverage,Ligue 2 1516,not_predicted_other,187
+coverage,Ligue 2 1617,fd_rows,380
+coverage,Ligue 2 1617,with_closing_ou25,0
+coverage,Ligue 2 1617,matched_to_games_table,380
+coverage,Ligue 2 1617,with_walkforward_prediction,380
+coverage,Ligue 2 1617,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 1617,not_predicted_other,0
+coverage,Ligue 2 1718,fd_rows,380
+coverage,Ligue 2 1718,with_closing_ou25,0
+coverage,Ligue 2 1718,matched_to_games_table,380
+coverage,Ligue 2 1718,with_walkforward_prediction,380
+coverage,Ligue 2 1718,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 1718,not_predicted_other,0
+coverage,Ligue 2 1819,fd_rows,380
+coverage,Ligue 2 1819,with_closing_ou25,0
+coverage,Ligue 2 1819,matched_to_games_table,380
+coverage,Ligue 2 1819,with_walkforward_prediction,380
+coverage,Ligue 2 1819,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 1819,not_predicted_other,0
+coverage,Ligue 2 1920,fd_rows,280
+coverage,Ligue 2 1920,with_closing_ou25,280
+coverage,Ligue 2 1920,matched_to_games_table,280
+coverage,Ligue 2 1920,with_walkforward_prediction,280
+coverage,Ligue 2 1920,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 1920,not_predicted_other,0
+coverage,Ligue 2 2021,fd_rows,380
+coverage,Ligue 2 2021,with_closing_ou25,380
+coverage,Ligue 2 2021,matched_to_games_table,380
+coverage,Ligue 2 2021,with_walkforward_prediction,380
+coverage,Ligue 2 2021,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2021,not_predicted_other,0
+coverage,Ligue 2 2122,fd_rows,380
+coverage,Ligue 2 2122,with_closing_ou25,380
+coverage,Ligue 2 2122,matched_to_games_table,380
+coverage,Ligue 2 2122,with_walkforward_prediction,380
+coverage,Ligue 2 2122,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2122,not_predicted_other,0
+coverage,Ligue 2 2223,fd_rows,380
+coverage,Ligue 2 2223,with_closing_ou25,380
+coverage,Ligue 2 2223,matched_to_games_table,380
+coverage,Ligue 2 2223,with_walkforward_prediction,380
+coverage,Ligue 2 2223,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2223,not_predicted_other,0
+coverage,Ligue 2 2324,fd_rows,379
+coverage,Ligue 2 2324,with_closing_ou25,379
+coverage,Ligue 2 2324,matched_to_games_table,379
+coverage,Ligue 2 2324,with_walkforward_prediction,379
+coverage,Ligue 2 2324,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2324,not_predicted_other,0
+coverage,Ligue 2 2425,fd_rows,306
+coverage,Ligue 2 2425,with_closing_ou25,306
+coverage,Ligue 2 2425,matched_to_games_table,306
+coverage,Ligue 2 2425,with_walkforward_prediction,306
+coverage,Ligue 2 2425,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2425,not_predicted_other,0
+coverage,Ligue 2 2526,fd_rows,306
+coverage,Ligue 2 2526,with_closing_ou25,306
+coverage,Ligue 2 2526,matched_to_games_table,305
+coverage,Ligue 2 2526,with_walkforward_prediction,305
+coverage,Ligue 2 2526,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2526,not_predicted_other,0
+coverage,Ligue 2 2627,fd_rows,135
+coverage,Ligue 2 2627,with_closing_ou25,135
+coverage,Ligue 2 2627,matched_to_games_table,135
+coverage,Ligue 2 2627,with_walkforward_prediction,135
+coverage,Ligue 2 2627,not_predicted_team_lt3_prior_games,0
+coverage,Ligue 2 2627,not_predicted_other,0
+coverage,National League 1516,fd_rows,552
+coverage,National League 1516,with_closing_ou25,0
+coverage,National League 1516,matched_to_games_table,552
+coverage,National League 1516,with_walkforward_prediction,237
+coverage,National League 1516,not_predicted_team_lt3_prior_games,0
+coverage,National League 1516,not_predicted_other,315
+coverage,National League 1617,fd_rows,552
+coverage,National League 1617,with_closing_ou25,0
+coverage,National League 1617,matched_to_games_table,552
+coverage,National League 1617,with_walkforward_prediction,549
+coverage,National League 1617,not_predicted_team_lt3_prior_games,3
+coverage,National League 1617,not_predicted_other,0
+coverage,National League 1718,fd_rows,552
+coverage,National League 1718,with_closing_ou25,0
+coverage,National League 1718,matched_to_games_table,552
+coverage,National League 1718,with_walkforward_prediction,551
+coverage,National League 1718,not_predicted_team_lt3_prior_games,1
+coverage,National League 1718,not_predicted_other,0
+coverage,National League 1819,fd_rows,552
+coverage,National League 1819,with_closing_ou25,0
+coverage,National League 1819,matched_to_games_table,552
+coverage,National League 1819,with_walkforward_prediction,549
+coverage,National League 1819,not_predicted_team_lt3_prior_games,3
+coverage,National League 1819,not_predicted_other,0
+coverage,National League 1920,fd_rows,451
+coverage,National League 1920,with_closing_ou25,451
+coverage,National League 1920,matched_to_games_table,451
+coverage,National League 1920,with_walkforward_prediction,451
+coverage,National League 1920,not_predicted_team_lt3_prior_games,0
+coverage,National League 1920,not_predicted_other,0
+coverage,National League 2021,fd_rows,477
+coverage,National League 2021,with_closing_ou25,477
+coverage,National League 2021,matched_to_games_table,477
+coverage,National League 2021,with_walkforward_prediction,477
+coverage,National League 2021,not_predicted_team_lt3_prior_games,0
+coverage,National League 2021,not_predicted_other,0
+coverage,National League 2122,fd_rows,506
+coverage,National League 2122,with_closing_ou25,506
+coverage,National League 2122,matched_to_games_table,506
+coverage,National League 2122,with_walkforward_prediction,506
+coverage,National League 2122,not_predicted_team_lt3_prior_games,0
+coverage,National League 2122,not_predicted_other,0
+coverage,National League 2223,fd_rows,552
+coverage,National League 2223,with_closing_ou25,552
+coverage,National League 2223,matched_to_games_table,552
+coverage,National League 2223,with_walkforward_prediction,552
+coverage,National League 2223,not_predicted_team_lt3_prior_games,0
+coverage,National League 2223,not_predicted_other,0
+coverage,National League 2324,fd_rows,552
+coverage,National League 2324,with_closing_ou25,552
+coverage,National League 2324,matched_to_games_table,552
+coverage,National League 2324,with_walkforward_prediction,552
+coverage,National League 2324,not_predicted_team_lt3_prior_games,0
+coverage,National League 2324,not_predicted_other,0
+coverage,National League 2425,fd_rows,552
+coverage,National League 2425,with_closing_ou25,552
+coverage,National League 2425,matched_to_games_table,552
+coverage,National League 2425,with_walkforward_prediction,552
+coverage,National League 2425,not_predicted_team_lt3_prior_games,0
+coverage,National League 2425,not_predicted_other,0
+coverage,National League 2526,fd_rows,552
+coverage,National League 2526,with_closing_ou25,552
+coverage,National League 2526,matched_to_games_table,552
+coverage,National League 2526,with_walkforward_prediction,552
+coverage,National League 2526,not_predicted_team_lt3_prior_games,0
+coverage,National League 2526,not_predicted_other,0
+coverage,National League 2627,fd_rows,255
+coverage,National League 2627,with_closing_ou25,255
+coverage,National League 2627,matched_to_games_table,255
+coverage,National League 2627,with_walkforward_prediction,255
+coverage,National League 2627,not_predicted_team_lt3_prior_games,0
+coverage,National League 2627,not_predicted_other,0
+coverage,Premier League 1516,fd_rows,380
+coverage,Premier League 1516,with_closing_ou25,0
+coverage,Premier League 1516,matched_to_games_table,380
+coverage,Premier League 1516,with_walkforward_prediction,190
+coverage,Premier League 1516,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 1516,not_predicted_other,190
+coverage,Premier League 1617,fd_rows,380
+coverage,Premier League 1617,with_closing_ou25,0
+coverage,Premier League 1617,matched_to_games_table,380
+coverage,Premier League 1617,with_walkforward_prediction,380
+coverage,Premier League 1617,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 1617,not_predicted_other,0
+coverage,Premier League 1718,fd_rows,380
+coverage,Premier League 1718,with_closing_ou25,0
+coverage,Premier League 1718,matched_to_games_table,380
+coverage,Premier League 1718,with_walkforward_prediction,380
+coverage,Premier League 1718,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 1718,not_predicted_other,0
+coverage,Premier League 1819,fd_rows,380
+coverage,Premier League 1819,with_closing_ou25,0
+coverage,Premier League 1819,matched_to_games_table,380
+coverage,Premier League 1819,with_walkforward_prediction,380
+coverage,Premier League 1819,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 1819,not_predicted_other,0
+coverage,Premier League 1920,fd_rows,380
+coverage,Premier League 1920,with_closing_ou25,380
+coverage,Premier League 1920,matched_to_games_table,380
+coverage,Premier League 1920,with_walkforward_prediction,380
+coverage,Premier League 1920,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 1920,not_predicted_other,0
+coverage,Premier League 2021,fd_rows,380
+coverage,Premier League 2021,with_closing_ou25,380
+coverage,Premier League 2021,matched_to_games_table,380
+coverage,Premier League 2021,with_walkforward_prediction,380
+coverage,Premier League 2021,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2021,not_predicted_other,0
+coverage,Premier League 2122,fd_rows,380
+coverage,Premier League 2122,with_closing_ou25,380
+coverage,Premier League 2122,matched_to_games_table,380
+coverage,Premier League 2122,with_walkforward_prediction,380
+coverage,Premier League 2122,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2122,not_predicted_other,0
+coverage,Premier League 2223,fd_rows,380
+coverage,Premier League 2223,with_closing_ou25,380
+coverage,Premier League 2223,matched_to_games_table,380
+coverage,Premier League 2223,with_walkforward_prediction,380
+coverage,Premier League 2223,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2223,not_predicted_other,0
+coverage,Premier League 2324,fd_rows,380
+coverage,Premier League 2324,with_closing_ou25,380
+coverage,Premier League 2324,matched_to_games_table,380
+coverage,Premier League 2324,with_walkforward_prediction,380
+coverage,Premier League 2324,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2324,not_predicted_other,0
+coverage,Premier League 2425,fd_rows,380
+coverage,Premier League 2425,with_closing_ou25,380
+coverage,Premier League 2425,matched_to_games_table,380
+coverage,Premier League 2425,with_walkforward_prediction,380
+coverage,Premier League 2425,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2425,not_predicted_other,0
+coverage,Premier League 2526,fd_rows,380
+coverage,Premier League 2526,with_closing_ou25,380
+coverage,Premier League 2526,matched_to_games_table,380
+coverage,Premier League 2526,with_walkforward_prediction,380
+coverage,Premier League 2526,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2526,not_predicted_other,0
+coverage,Premier League 2627,fd_rows,150
+coverage,Premier League 2627,with_closing_ou25,150
+coverage,Premier League 2627,matched_to_games_table,150
+coverage,Premier League 2627,with_walkforward_prediction,150
+coverage,Premier League 2627,not_predicted_team_lt3_prior_games,0
+coverage,Premier League 2627,not_predicted_other,0
+coverage,Primeira Liga 1516,fd_rows,306
+coverage,Primeira Liga 1516,with_closing_ou25,0
+coverage,Primeira Liga 1516,matched_to_games_table,306
+coverage,Primeira Liga 1516,with_walkforward_prediction,180
+coverage,Primeira Liga 1516,not_predicted_team_lt3_prior_games,3
+coverage,Primeira Liga 1516,not_predicted_other,123
+coverage,Primeira Liga 1617,fd_rows,306
+coverage,Primeira Liga 1617,with_closing_ou25,0
+coverage,Primeira Liga 1617,matched_to_games_table,306
+coverage,Primeira Liga 1617,with_walkforward_prediction,306
+coverage,Primeira Liga 1617,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 1617,not_predicted_other,0
+coverage,Primeira Liga 1718,fd_rows,306
+coverage,Primeira Liga 1718,with_closing_ou25,0
+coverage,Primeira Liga 1718,matched_to_games_table,306
+coverage,Primeira Liga 1718,with_walkforward_prediction,306
+coverage,Primeira Liga 1718,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 1718,not_predicted_other,0
+coverage,Primeira Liga 1819,fd_rows,306
+coverage,Primeira Liga 1819,with_closing_ou25,0
+coverage,Primeira Liga 1819,matched_to_games_table,306
+coverage,Primeira Liga 1819,with_walkforward_prediction,306
+coverage,Primeira Liga 1819,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 1819,not_predicted_other,0
+coverage,Primeira Liga 1920,fd_rows,306
+coverage,Primeira Liga 1920,with_closing_ou25,306
+coverage,Primeira Liga 1920,matched_to_games_table,306
+coverage,Primeira Liga 1920,with_walkforward_prediction,306
+coverage,Primeira Liga 1920,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 1920,not_predicted_other,0
+coverage,Primeira Liga 2021,fd_rows,306
+coverage,Primeira Liga 2021,with_closing_ou25,306
+coverage,Primeira Liga 2021,matched_to_games_table,306
+coverage,Primeira Liga 2021,with_walkforward_prediction,306
+coverage,Primeira Liga 2021,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 2021,not_predicted_other,0
+coverage,Primeira Liga 2122,fd_rows,306
+coverage,Primeira Liga 2122,with_closing_ou25,306
+coverage,Primeira Liga 2122,matched_to_games_table,306
+coverage,Primeira Liga 2122,with_walkforward_prediction,306
+coverage,Primeira Liga 2122,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 2122,not_predicted_other,0
+coverage,Primeira Liga 2223,fd_rows,306
+coverage,Primeira Liga 2223,with_closing_ou25,306
+coverage,Primeira Liga 2223,matched_to_games_table,306
+coverage,Primeira Liga 2223,with_walkforward_prediction,305
+coverage,Primeira Liga 2223,not_predicted_team_lt3_prior_games,1
+coverage,Primeira Liga 2223,not_predicted_other,0
+coverage,Primeira Liga 2324,fd_rows,306
+coverage,Primeira Liga 2324,with_closing_ou25,306
+coverage,Primeira Liga 2324,matched_to_games_table,306
+coverage,Primeira Liga 2324,with_walkforward_prediction,306
+coverage,Primeira Liga 2324,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 2324,not_predicted_other,0
+coverage,Primeira Liga 2425,fd_rows,306
+coverage,Primeira Liga 2425,with_closing_ou25,306
+coverage,Primeira Liga 2425,matched_to_games_table,306
+coverage,Primeira Liga 2425,with_walkforward_prediction,303
+coverage,Primeira Liga 2425,not_predicted_team_lt3_prior_games,3
+coverage,Primeira Liga 2425,not_predicted_other,0
+coverage,Primeira Liga 2526,fd_rows,306
+coverage,Primeira Liga 2526,with_closing_ou25,306
+coverage,Primeira Liga 2526,matched_to_games_table,306
+coverage,Primeira Liga 2526,with_walkforward_prediction,306
+coverage,Primeira Liga 2526,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 2526,not_predicted_other,0
+coverage,Primeira Liga 2627,fd_rows,125
+coverage,Primeira Liga 2627,with_closing_ou25,125
+coverage,Primeira Liga 2627,matched_to_games_table,125
+coverage,Primeira Liga 2627,with_walkforward_prediction,125
+coverage,Primeira Liga 2627,not_predicted_team_lt3_prior_games,0
+coverage,Primeira Liga 2627,not_predicted_other,0
+coverage,Scottish Championship 1516,fd_rows,180
+coverage,Scottish Championship 1516,with_closing_ou25,0
+coverage,Scottish Championship 1516,matched_to_games_table,180
+coverage,Scottish Championship 1516,with_walkforward_prediction,89
+coverage,Scottish Championship 1516,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 1516,not_predicted_other,91
+coverage,Scottish Championship 1617,fd_rows,180
+coverage,Scottish Championship 1617,with_closing_ou25,0
+coverage,Scottish Championship 1617,matched_to_games_table,180
+coverage,Scottish Championship 1617,with_walkforward_prediction,180
+coverage,Scottish Championship 1617,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 1617,not_predicted_other,0
+coverage,Scottish Championship 1718,fd_rows,180
+coverage,Scottish Championship 1718,with_closing_ou25,0
+coverage,Scottish Championship 1718,matched_to_games_table,180
+coverage,Scottish Championship 1718,with_walkforward_prediction,180
+coverage,Scottish Championship 1718,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 1718,not_predicted_other,0
+coverage,Scottish Championship 1819,fd_rows,180
+coverage,Scottish Championship 1819,with_closing_ou25,0
+coverage,Scottish Championship 1819,matched_to_games_table,180
+coverage,Scottish Championship 1819,with_walkforward_prediction,180
+coverage,Scottish Championship 1819,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 1819,not_predicted_other,0
+coverage,Scottish Championship 1920,fd_rows,137
+coverage,Scottish Championship 1920,with_closing_ou25,137
+coverage,Scottish Championship 1920,matched_to_games_table,137
+coverage,Scottish Championship 1920,with_walkforward_prediction,137
+coverage,Scottish Championship 1920,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 1920,not_predicted_other,0
+coverage,Scottish Championship 2021,fd_rows,135
+coverage,Scottish Championship 2021,with_closing_ou25,135
+coverage,Scottish Championship 2021,matched_to_games_table,135
+coverage,Scottish Championship 2021,with_walkforward_prediction,135
+coverage,Scottish Championship 2021,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2021,not_predicted_other,0
+coverage,Scottish Championship 2122,fd_rows,180
+coverage,Scottish Championship 2122,with_closing_ou25,180
+coverage,Scottish Championship 2122,matched_to_games_table,180
+coverage,Scottish Championship 2122,with_walkforward_prediction,180
+coverage,Scottish Championship 2122,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2122,not_predicted_other,0
+coverage,Scottish Championship 2223,fd_rows,180
+coverage,Scottish Championship 2223,with_closing_ou25,180
+coverage,Scottish Championship 2223,matched_to_games_table,180
+coverage,Scottish Championship 2223,with_walkforward_prediction,180
+coverage,Scottish Championship 2223,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2223,not_predicted_other,0
+coverage,Scottish Championship 2324,fd_rows,180
+coverage,Scottish Championship 2324,with_closing_ou25,180
+coverage,Scottish Championship 2324,matched_to_games_table,180
+coverage,Scottish Championship 2324,with_walkforward_prediction,180
+coverage,Scottish Championship 2324,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2324,not_predicted_other,0
+coverage,Scottish Championship 2425,fd_rows,180
+coverage,Scottish Championship 2425,with_closing_ou25,180
+coverage,Scottish Championship 2425,matched_to_games_table,180
+coverage,Scottish Championship 2425,with_walkforward_prediction,180
+coverage,Scottish Championship 2425,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2425,not_predicted_other,0
+coverage,Scottish Championship 2526,fd_rows,180
+coverage,Scottish Championship 2526,with_closing_ou25,180
+coverage,Scottish Championship 2526,matched_to_games_table,180
+coverage,Scottish Championship 2526,with_walkforward_prediction,180
+coverage,Scottish Championship 2526,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2526,not_predicted_other,0
+coverage,Scottish Championship 2627,fd_rows,89
+coverage,Scottish Championship 2627,with_closing_ou25,89
+coverage,Scottish Championship 2627,matched_to_games_table,89
+coverage,Scottish Championship 2627,with_walkforward_prediction,89
+coverage,Scottish Championship 2627,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Championship 2627,not_predicted_other,0
+coverage,Scottish League One 1516,fd_rows,180
+coverage,Scottish League One 1516,with_closing_ou25,0
+coverage,Scottish League One 1516,matched_to_games_table,180
+coverage,Scottish League One 1516,with_walkforward_prediction,87
+coverage,Scottish League One 1516,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 1516,not_predicted_other,93
+coverage,Scottish League One 1617,fd_rows,180
+coverage,Scottish League One 1617,with_closing_ou25,0
+coverage,Scottish League One 1617,matched_to_games_table,180
+coverage,Scottish League One 1617,with_walkforward_prediction,180
+coverage,Scottish League One 1617,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 1617,not_predicted_other,0
+coverage,Scottish League One 1718,fd_rows,180
+coverage,Scottish League One 1718,with_closing_ou25,0
+coverage,Scottish League One 1718,matched_to_games_table,180
+coverage,Scottish League One 1718,with_walkforward_prediction,180
+coverage,Scottish League One 1718,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 1718,not_predicted_other,0
+coverage,Scottish League One 1819,fd_rows,180
+coverage,Scottish League One 1819,with_closing_ou25,0
+coverage,Scottish League One 1819,matched_to_games_table,180
+coverage,Scottish League One 1819,with_walkforward_prediction,180
+coverage,Scottish League One 1819,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 1819,not_predicted_other,0
+coverage,Scottish League One 1920,fd_rows,139
+coverage,Scottish League One 1920,with_closing_ou25,139
+coverage,Scottish League One 1920,matched_to_games_table,139
+coverage,Scottish League One 1920,with_walkforward_prediction,139
+coverage,Scottish League One 1920,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 1920,not_predicted_other,0
+coverage,Scottish League One 2021,fd_rows,110
+coverage,Scottish League One 2021,with_closing_ou25,110
+coverage,Scottish League One 2021,matched_to_games_table,110
+coverage,Scottish League One 2021,with_walkforward_prediction,110
+coverage,Scottish League One 2021,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2021,not_predicted_other,0
+coverage,Scottish League One 2122,fd_rows,180
+coverage,Scottish League One 2122,with_closing_ou25,180
+coverage,Scottish League One 2122,matched_to_games_table,180
+coverage,Scottish League One 2122,with_walkforward_prediction,180
+coverage,Scottish League One 2122,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2122,not_predicted_other,0
+coverage,Scottish League One 2223,fd_rows,180
+coverage,Scottish League One 2223,with_closing_ou25,180
+coverage,Scottish League One 2223,matched_to_games_table,180
+coverage,Scottish League One 2223,with_walkforward_prediction,177
+coverage,Scottish League One 2223,not_predicted_team_lt3_prior_games,3
+coverage,Scottish League One 2223,not_predicted_other,0
+coverage,Scottish League One 2324,fd_rows,180
+coverage,Scottish League One 2324,with_closing_ou25,180
+coverage,Scottish League One 2324,matched_to_games_table,180
+coverage,Scottish League One 2324,with_walkforward_prediction,180
+coverage,Scottish League One 2324,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2324,not_predicted_other,0
+coverage,Scottish League One 2425,fd_rows,180
+coverage,Scottish League One 2425,with_closing_ou25,180
+coverage,Scottish League One 2425,matched_to_games_table,180
+coverage,Scottish League One 2425,with_walkforward_prediction,180
+coverage,Scottish League One 2425,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2425,not_predicted_other,0
+coverage,Scottish League One 2526,fd_rows,180
+coverage,Scottish League One 2526,with_closing_ou25,180
+coverage,Scottish League One 2526,matched_to_games_table,180
+coverage,Scottish League One 2526,with_walkforward_prediction,180
+coverage,Scottish League One 2526,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2526,not_predicted_other,0
+coverage,Scottish League One 2627,fd_rows,90
+coverage,Scottish League One 2627,with_closing_ou25,90
+coverage,Scottish League One 2627,matched_to_games_table,90
+coverage,Scottish League One 2627,with_walkforward_prediction,90
+coverage,Scottish League One 2627,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League One 2627,not_predicted_other,0
+coverage,Scottish League Two 1516,fd_rows,180
+coverage,Scottish League Two 1516,with_closing_ou25,0
+coverage,Scottish League Two 1516,matched_to_games_table,180
+coverage,Scottish League Two 1516,with_walkforward_prediction,92
+coverage,Scottish League Two 1516,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 1516,not_predicted_other,88
+coverage,Scottish League Two 1617,fd_rows,180
+coverage,Scottish League Two 1617,with_closing_ou25,0
+coverage,Scottish League Two 1617,matched_to_games_table,180
+coverage,Scottish League Two 1617,with_walkforward_prediction,180
+coverage,Scottish League Two 1617,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 1617,not_predicted_other,0
+coverage,Scottish League Two 1718,fd_rows,180
+coverage,Scottish League Two 1718,with_closing_ou25,0
+coverage,Scottish League Two 1718,matched_to_games_table,180
+coverage,Scottish League Two 1718,with_walkforward_prediction,180
+coverage,Scottish League Two 1718,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 1718,not_predicted_other,0
+coverage,Scottish League Two 1819,fd_rows,180
+coverage,Scottish League Two 1819,with_closing_ou25,0
+coverage,Scottish League Two 1819,matched_to_games_table,180
+coverage,Scottish League Two 1819,with_walkforward_prediction,180
+coverage,Scottish League Two 1819,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 1819,not_predicted_other,0
+coverage,Scottish League Two 1920,fd_rows,137
+coverage,Scottish League Two 1920,with_closing_ou25,137
+coverage,Scottish League Two 1920,matched_to_games_table,137
+coverage,Scottish League Two 1920,with_walkforward_prediction,137
+coverage,Scottish League Two 1920,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 1920,not_predicted_other,0
+coverage,Scottish League Two 2021,fd_rows,110
+coverage,Scottish League Two 2021,with_closing_ou25,110
+coverage,Scottish League Two 2021,matched_to_games_table,110
+coverage,Scottish League Two 2021,with_walkforward_prediction,110
+coverage,Scottish League Two 2021,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 2021,not_predicted_other,0
+coverage,Scottish League Two 2122,fd_rows,180
+coverage,Scottish League Two 2122,with_closing_ou25,180
+coverage,Scottish League Two 2122,matched_to_games_table,180
+coverage,Scottish League Two 2122,with_walkforward_prediction,178
+coverage,Scottish League Two 2122,not_predicted_team_lt3_prior_games,2
+coverage,Scottish League Two 2122,not_predicted_other,0
+coverage,Scottish League Two 2223,fd_rows,180
+coverage,Scottish League Two 2223,with_closing_ou25,180
+coverage,Scottish League Two 2223,matched_to_games_table,180
+coverage,Scottish League Two 2223,with_walkforward_prediction,177
+coverage,Scottish League Two 2223,not_predicted_team_lt3_prior_games,3
+coverage,Scottish League Two 2223,not_predicted_other,0
+coverage,Scottish League Two 2324,fd_rows,180
+coverage,Scottish League Two 2324,with_closing_ou25,180
+coverage,Scottish League Two 2324,matched_to_games_table,180
+coverage,Scottish League Two 2324,with_walkforward_prediction,178
+coverage,Scottish League Two 2324,not_predicted_team_lt3_prior_games,2
+coverage,Scottish League Two 2324,not_predicted_other,0
+coverage,Scottish League Two 2425,fd_rows,180
+coverage,Scottish League Two 2425,with_closing_ou25,180
+coverage,Scottish League Two 2425,matched_to_games_table,180
+coverage,Scottish League Two 2425,with_walkforward_prediction,180
+coverage,Scottish League Two 2425,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 2425,not_predicted_other,0
+coverage,Scottish League Two 2526,fd_rows,180
+coverage,Scottish League Two 2526,with_closing_ou25,180
+coverage,Scottish League Two 2526,matched_to_games_table,180
+coverage,Scottish League Two 2526,with_walkforward_prediction,178
+coverage,Scottish League Two 2526,not_predicted_team_lt3_prior_games,2
+coverage,Scottish League Two 2526,not_predicted_other,0
+coverage,Scottish League Two 2627,fd_rows,84
+coverage,Scottish League Two 2627,with_closing_ou25,84
+coverage,Scottish League Two 2627,matched_to_games_table,84
+coverage,Scottish League Two 2627,with_walkforward_prediction,84
+coverage,Scottish League Two 2627,not_predicted_team_lt3_prior_games,0
+coverage,Scottish League Two 2627,not_predicted_other,0
+coverage,Scottish Premiership 1516,fd_rows,228
+coverage,Scottish Premiership 1516,with_closing_ou25,0
+coverage,Scottish Premiership 1516,matched_to_games_table,228
+coverage,Scottish Premiership 1516,with_walkforward_prediction,108
+coverage,Scottish Premiership 1516,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 1516,not_predicted_other,120
+coverage,Scottish Premiership 1617,fd_rows,228
+coverage,Scottish Premiership 1617,with_closing_ou25,0
+coverage,Scottish Premiership 1617,matched_to_games_table,228
+coverage,Scottish Premiership 1617,with_walkforward_prediction,228
+coverage,Scottish Premiership 1617,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 1617,not_predicted_other,0
+coverage,Scottish Premiership 1718,fd_rows,228
+coverage,Scottish Premiership 1718,with_closing_ou25,0
+coverage,Scottish Premiership 1718,matched_to_games_table,228
+coverage,Scottish Premiership 1718,with_walkforward_prediction,228
+coverage,Scottish Premiership 1718,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 1718,not_predicted_other,0
+coverage,Scottish Premiership 1819,fd_rows,228
+coverage,Scottish Premiership 1819,with_closing_ou25,0
+coverage,Scottish Premiership 1819,matched_to_games_table,228
+coverage,Scottish Premiership 1819,with_walkforward_prediction,228
+coverage,Scottish Premiership 1819,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 1819,not_predicted_other,0
+coverage,Scottish Premiership 1920,fd_rows,179
+coverage,Scottish Premiership 1920,with_closing_ou25,179
+coverage,Scottish Premiership 1920,matched_to_games_table,179
+coverage,Scottish Premiership 1920,with_walkforward_prediction,179
+coverage,Scottish Premiership 1920,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 1920,not_predicted_other,0
+coverage,Scottish Premiership 2021,fd_rows,228
+coverage,Scottish Premiership 2021,with_closing_ou25,228
+coverage,Scottish Premiership 2021,matched_to_games_table,228
+coverage,Scottish Premiership 2021,with_walkforward_prediction,228
+coverage,Scottish Premiership 2021,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2021,not_predicted_other,0
+coverage,Scottish Premiership 2122,fd_rows,228
+coverage,Scottish Premiership 2122,with_closing_ou25,228
+coverage,Scottish Premiership 2122,matched_to_games_table,228
+coverage,Scottish Premiership 2122,with_walkforward_prediction,228
+coverage,Scottish Premiership 2122,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2122,not_predicted_other,0
+coverage,Scottish Premiership 2223,fd_rows,228
+coverage,Scottish Premiership 2223,with_closing_ou25,228
+coverage,Scottish Premiership 2223,matched_to_games_table,228
+coverage,Scottish Premiership 2223,with_walkforward_prediction,228
+coverage,Scottish Premiership 2223,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2223,not_predicted_other,0
+coverage,Scottish Premiership 2324,fd_rows,228
+coverage,Scottish Premiership 2324,with_closing_ou25,228
+coverage,Scottish Premiership 2324,matched_to_games_table,228
+coverage,Scottish Premiership 2324,with_walkforward_prediction,228
+coverage,Scottish Premiership 2324,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2324,not_predicted_other,0
+coverage,Scottish Premiership 2425,fd_rows,228
+coverage,Scottish Premiership 2425,with_closing_ou25,228
+coverage,Scottish Premiership 2425,matched_to_games_table,228
+coverage,Scottish Premiership 2425,with_walkforward_prediction,228
+coverage,Scottish Premiership 2425,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2425,not_predicted_other,0
+coverage,Scottish Premiership 2526,fd_rows,228
+coverage,Scottish Premiership 2526,with_closing_ou25,228
+coverage,Scottish Premiership 2526,matched_to_games_table,228
+coverage,Scottish Premiership 2526,with_walkforward_prediction,228
+coverage,Scottish Premiership 2526,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2526,not_predicted_other,0
+coverage,Scottish Premiership 2627,fd_rows,105
+coverage,Scottish Premiership 2627,with_closing_ou25,105
+coverage,Scottish Premiership 2627,matched_to_games_table,105
+coverage,Scottish Premiership 2627,with_walkforward_prediction,105
+coverage,Scottish Premiership 2627,not_predicted_team_lt3_prior_games,0
+coverage,Scottish Premiership 2627,not_predicted_other,0
+coverage,Segunda Division 1516,fd_rows,462
+coverage,Segunda Division 1516,with_closing_ou25,0
+coverage,Segunda Division 1516,matched_to_games_table,462
+coverage,Segunda Division 1516,with_walkforward_prediction,264
+coverage,Segunda Division 1516,not_predicted_team_lt3_prior_games,1
+coverage,Segunda Division 1516,not_predicted_other,197
+coverage,Segunda Division 1617,fd_rows,462
+coverage,Segunda Division 1617,with_closing_ou25,0
+coverage,Segunda Division 1617,matched_to_games_table,462
+coverage,Segunda Division 1617,with_walkforward_prediction,459
+coverage,Segunda Division 1617,not_predicted_team_lt3_prior_games,3
+coverage,Segunda Division 1617,not_predicted_other,0
+coverage,Segunda Division 1718,fd_rows,462
+coverage,Segunda Division 1718,with_closing_ou25,0
+coverage,Segunda Division 1718,matched_to_games_table,462
+coverage,Segunda Division 1718,with_walkforward_prediction,459
+coverage,Segunda Division 1718,not_predicted_team_lt3_prior_games,3
+coverage,Segunda Division 1718,not_predicted_other,0
+coverage,Segunda Division 1819,fd_rows,462
+coverage,Segunda Division 1819,with_closing_ou25,0
+coverage,Segunda Division 1819,matched_to_games_table,462
+coverage,Segunda Division 1819,with_walkforward_prediction,462
+coverage,Segunda Division 1819,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 1819,not_predicted_other,0
+coverage,Segunda Division 1920,fd_rows,462
+coverage,Segunda Division 1920,with_closing_ou25,462
+coverage,Segunda Division 1920,matched_to_games_table,462
+coverage,Segunda Division 1920,with_walkforward_prediction,462
+coverage,Segunda Division 1920,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 1920,not_predicted_other,0
+coverage,Segunda Division 2021,fd_rows,462
+coverage,Segunda Division 2021,with_closing_ou25,462
+coverage,Segunda Division 2021,matched_to_games_table,462
+coverage,Segunda Division 2021,with_walkforward_prediction,462
+coverage,Segunda Division 2021,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 2021,not_predicted_other,0
+coverage,Segunda Division 2122,fd_rows,462
+coverage,Segunda Division 2122,with_closing_ou25,462
+coverage,Segunda Division 2122,matched_to_games_table,462
+coverage,Segunda Division 2122,with_walkforward_prediction,462
+coverage,Segunda Division 2122,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 2122,not_predicted_other,0
+coverage,Segunda Division 2223,fd_rows,462
+coverage,Segunda Division 2223,with_closing_ou25,462
+coverage,Segunda Division 2223,matched_to_games_table,462
+coverage,Segunda Division 2223,with_walkforward_prediction,461
+coverage,Segunda Division 2223,not_predicted_team_lt3_prior_games,1
+coverage,Segunda Division 2223,not_predicted_other,0
+coverage,Segunda Division 2324,fd_rows,462
+coverage,Segunda Division 2324,with_closing_ou25,462
+coverage,Segunda Division 2324,matched_to_games_table,462
+coverage,Segunda Division 2324,with_walkforward_prediction,462
+coverage,Segunda Division 2324,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 2324,not_predicted_other,0
+coverage,Segunda Division 2425,fd_rows,462
+coverage,Segunda Division 2425,with_closing_ou25,462
+coverage,Segunda Division 2425,matched_to_games_table,462
+coverage,Segunda Division 2425,with_walkforward_prediction,462
+coverage,Segunda Division 2425,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 2425,not_predicted_other,0
+coverage,Segunda Division 2526,fd_rows,462
+coverage,Segunda Division 2526,with_closing_ou25,462
+coverage,Segunda Division 2526,matched_to_games_table,462
+coverage,Segunda Division 2526,with_walkforward_prediction,462
+coverage,Segunda Division 2526,not_predicted_team_lt3_prior_games,0
+coverage,Segunda Division 2526,not_predicted_other,0
+coverage,Segunda Division 2627,fd_rows,198
+coverage,Segunda Division 2627,with_closing_ou25,198
+coverage,Segunda Division 2627,matched_to_games_table,198
+coverage,Segunda Division 2627,with_walkforward_prediction,195
+coverage,Segunda Division 2627,not_predicted_team_lt3_prior_games,3
+coverage,Segunda Division 2627,not_predicted_other,0
+coverage,Serie A 1516,fd_rows,380
+coverage,Serie A 1516,with_closing_ou25,0
+coverage,Serie A 1516,matched_to_games_table,380
+coverage,Serie A 1516,with_walkforward_prediction,211
+coverage,Serie A 1516,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 1516,not_predicted_other,169
+coverage,Serie A 1617,fd_rows,380
+coverage,Serie A 1617,with_closing_ou25,0
+coverage,Serie A 1617,matched_to_games_table,380
+coverage,Serie A 1617,with_walkforward_prediction,380
+coverage,Serie A 1617,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 1617,not_predicted_other,0
+coverage,Serie A 1718,fd_rows,380
+coverage,Serie A 1718,with_closing_ou25,0
+coverage,Serie A 1718,matched_to_games_table,380
+coverage,Serie A 1718,with_walkforward_prediction,380
+coverage,Serie A 1718,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 1718,not_predicted_other,0
+coverage,Serie A 1819,fd_rows,380
+coverage,Serie A 1819,with_closing_ou25,0
+coverage,Serie A 1819,matched_to_games_table,380
+coverage,Serie A 1819,with_walkforward_prediction,380
+coverage,Serie A 1819,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 1819,not_predicted_other,0
+coverage,Serie A 1920,fd_rows,380
+coverage,Serie A 1920,with_closing_ou25,380
+coverage,Serie A 1920,matched_to_games_table,380
+coverage,Serie A 1920,with_walkforward_prediction,380
+coverage,Serie A 1920,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 1920,not_predicted_other,0
+coverage,Serie A 2021,fd_rows,380
+coverage,Serie A 2021,with_closing_ou25,380
+coverage,Serie A 2021,matched_to_games_table,380
+coverage,Serie A 2021,with_walkforward_prediction,380
+coverage,Serie A 2021,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2021,not_predicted_other,0
+coverage,Serie A 2122,fd_rows,380
+coverage,Serie A 2122,with_closing_ou25,380
+coverage,Serie A 2122,matched_to_games_table,380
+coverage,Serie A 2122,with_walkforward_prediction,380
+coverage,Serie A 2122,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2122,not_predicted_other,0
+coverage,Serie A 2223,fd_rows,380
+coverage,Serie A 2223,with_closing_ou25,380
+coverage,Serie A 2223,matched_to_games_table,380
+coverage,Serie A 2223,with_walkforward_prediction,380
+coverage,Serie A 2223,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2223,not_predicted_other,0
+coverage,Serie A 2324,fd_rows,380
+coverage,Serie A 2324,with_closing_ou25,380
+coverage,Serie A 2324,matched_to_games_table,380
+coverage,Serie A 2324,with_walkforward_prediction,380
+coverage,Serie A 2324,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2324,not_predicted_other,0
+coverage,Serie A 2425,fd_rows,380
+coverage,Serie A 2425,with_closing_ou25,380
+coverage,Serie A 2425,matched_to_games_table,380
+coverage,Serie A 2425,with_walkforward_prediction,380
+coverage,Serie A 2425,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2425,not_predicted_other,0
+coverage,Serie A 2526,fd_rows,380
+coverage,Serie A 2526,with_closing_ou25,380
+coverage,Serie A 2526,matched_to_games_table,380
+coverage,Serie A 2526,with_walkforward_prediction,380
+coverage,Serie A 2526,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2526,not_predicted_other,0
+coverage,Serie A 2627,fd_rows,150
+coverage,Serie A 2627,with_closing_ou25,150
+coverage,Serie A 2627,matched_to_games_table,150
+coverage,Serie A 2627,with_walkforward_prediction,150
+coverage,Serie A 2627,not_predicted_team_lt3_prior_games,0
+coverage,Serie A 2627,not_predicted_other,0
+coverage,Serie B 1516,fd_rows,462
+coverage,Serie B 1516,with_closing_ou25,0
+coverage,Serie B 1516,matched_to_games_table,462
+coverage,Serie B 1516,with_walkforward_prediction,232
+coverage,Serie B 1516,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 1516,not_predicted_other,230
+coverage,Serie B 1617,fd_rows,462
+coverage,Serie B 1617,with_closing_ou25,0
+coverage,Serie B 1617,matched_to_games_table,462
+coverage,Serie B 1617,with_walkforward_prediction,462
+coverage,Serie B 1617,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 1617,not_predicted_other,0
+coverage,Serie B 1718,fd_rows,462
+coverage,Serie B 1718,with_closing_ou25,0
+coverage,Serie B 1718,matched_to_games_table,462
+coverage,Serie B 1718,with_walkforward_prediction,462
+coverage,Serie B 1718,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 1718,not_predicted_other,0
+coverage,Serie B 1819,fd_rows,342
+coverage,Serie B 1819,with_closing_ou25,0
+coverage,Serie B 1819,matched_to_games_table,342
+coverage,Serie B 1819,with_walkforward_prediction,342
+coverage,Serie B 1819,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 1819,not_predicted_other,0
+coverage,Serie B 1920,fd_rows,380
+coverage,Serie B 1920,with_closing_ou25,378
+coverage,Serie B 1920,matched_to_games_table,380
+coverage,Serie B 1920,with_walkforward_prediction,380
+coverage,Serie B 1920,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 1920,not_predicted_other,0
+coverage,Serie B 2021,fd_rows,380
+coverage,Serie B 2021,with_closing_ou25,379
+coverage,Serie B 2021,matched_to_games_table,380
+coverage,Serie B 2021,with_walkforward_prediction,380
+coverage,Serie B 2021,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2021,not_predicted_other,0
+coverage,Serie B 2122,fd_rows,380
+coverage,Serie B 2122,with_closing_ou25,380
+coverage,Serie B 2122,matched_to_games_table,380
+coverage,Serie B 2122,with_walkforward_prediction,380
+coverage,Serie B 2122,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2122,not_predicted_other,0
+coverage,Serie B 2223,fd_rows,380
+coverage,Serie B 2223,with_closing_ou25,380
+coverage,Serie B 2223,matched_to_games_table,380
+coverage,Serie B 2223,with_walkforward_prediction,380
+coverage,Serie B 2223,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2223,not_predicted_other,0
+coverage,Serie B 2324,fd_rows,380
+coverage,Serie B 2324,with_closing_ou25,380
+coverage,Serie B 2324,matched_to_games_table,380
+coverage,Serie B 2324,with_walkforward_prediction,380
+coverage,Serie B 2324,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2324,not_predicted_other,0
+coverage,Serie B 2425,fd_rows,380
+coverage,Serie B 2425,with_closing_ou25,380
+coverage,Serie B 2425,matched_to_games_table,380
+coverage,Serie B 2425,with_walkforward_prediction,380
+coverage,Serie B 2425,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2425,not_predicted_other,0
+coverage,Serie B 2526,fd_rows,380
+coverage,Serie B 2526,with_closing_ou25,380
+coverage,Serie B 2526,matched_to_games_table,380
+coverage,Serie B 2526,with_walkforward_prediction,380
+coverage,Serie B 2526,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2526,not_predicted_other,0
+coverage,Serie B 2627,fd_rows,170
+coverage,Serie B 2627,with_closing_ou25,170
+coverage,Serie B 2627,matched_to_games_table,170
+coverage,Serie B 2627,with_walkforward_prediction,170
+coverage,Serie B 2627,not_predicted_team_lt3_prior_games,0
+coverage,Serie B 2627,not_predicted_other,0
+coverage,Super Lig 1516,fd_rows,306
+coverage,Super Lig 1516,with_closing_ou25,0
+coverage,Super Lig 1516,matched_to_games_table,306
+coverage,Super Lig 1516,with_walkforward_prediction,153
+coverage,Super Lig 1516,not_predicted_team_lt3_prior_games,1
+coverage,Super Lig 1516,not_predicted_other,152
+coverage,Super Lig 1617,fd_rows,306
+coverage,Super Lig 1617,with_closing_ou25,0
+coverage,Super Lig 1617,matched_to_games_table,306
+coverage,Super Lig 1617,with_walkforward_prediction,306
+coverage,Super Lig 1617,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 1617,not_predicted_other,0
+coverage,Super Lig 1718,fd_rows,306
+coverage,Super Lig 1718,with_closing_ou25,0
+coverage,Super Lig 1718,matched_to_games_table,306
+coverage,Super Lig 1718,with_walkforward_prediction,305
+coverage,Super Lig 1718,not_predicted_team_lt3_prior_games,1
+coverage,Super Lig 1718,not_predicted_other,0
+coverage,Super Lig 1819,fd_rows,306
+coverage,Super Lig 1819,with_closing_ou25,0
+coverage,Super Lig 1819,matched_to_games_table,306
+coverage,Super Lig 1819,with_walkforward_prediction,303
+coverage,Super Lig 1819,not_predicted_team_lt3_prior_games,3
+coverage,Super Lig 1819,not_predicted_other,0
+coverage,Super Lig 1920,fd_rows,306
+coverage,Super Lig 1920,with_closing_ou25,306
+coverage,Super Lig 1920,matched_to_games_table,306
+coverage,Super Lig 1920,with_walkforward_prediction,306
+coverage,Super Lig 1920,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 1920,not_predicted_other,0
+coverage,Super Lig 2021,fd_rows,420
+coverage,Super Lig 2021,with_closing_ou25,420
+coverage,Super Lig 2021,matched_to_games_table,420
+coverage,Super Lig 2021,with_walkforward_prediction,420
+coverage,Super Lig 2021,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 2021,not_predicted_other,0
+coverage,Super Lig 2122,fd_rows,380
+coverage,Super Lig 2122,with_closing_ou25,380
+coverage,Super Lig 2122,matched_to_games_table,380
+coverage,Super Lig 2122,with_walkforward_prediction,380
+coverage,Super Lig 2122,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 2122,not_predicted_other,0
+coverage,Super Lig 2223,fd_rows,342
+coverage,Super Lig 2223,with_closing_ou25,313
+coverage,Super Lig 2223,matched_to_games_table,342
+coverage,Super Lig 2223,with_walkforward_prediction,342
+coverage,Super Lig 2223,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 2223,not_predicted_other,0
+coverage,Super Lig 2324,fd_rows,380
+coverage,Super Lig 2324,with_closing_ou25,380
+coverage,Super Lig 2324,matched_to_games_table,380
+coverage,Super Lig 2324,with_walkforward_prediction,378
+coverage,Super Lig 2324,not_predicted_team_lt3_prior_games,2
+coverage,Super Lig 2324,not_predicted_other,0
+coverage,Super Lig 2425,fd_rows,342
+coverage,Super Lig 2425,with_closing_ou25,342
+coverage,Super Lig 2425,matched_to_games_table,342
+coverage,Super Lig 2425,with_walkforward_prediction,338
+coverage,Super Lig 2425,not_predicted_team_lt3_prior_games,4
+coverage,Super Lig 2425,not_predicted_other,0
+coverage,Super Lig 2526,fd_rows,306
+coverage,Super Lig 2526,with_closing_ou25,306
+coverage,Super Lig 2526,matched_to_games_table,306
+coverage,Super Lig 2526,with_walkforward_prediction,306
+coverage,Super Lig 2526,not_predicted_team_lt3_prior_games,0
+coverage,Super Lig 2526,not_predicted_other,0
+coverage,Super Lig 2627,fd_rows,135
+coverage,Super Lig 2627,with_closing_ou25,135
+coverage,Super Lig 2627,matched_to_games_table,135
+coverage,Super Lig 2627,with_walkforward_prediction,132
+coverage,Super Lig 2627,not_predicted_team_lt3_prior_games,3
+coverage,Super Lig 2627,not_predicted_other,0
+coverage,ALL,fd_rows,87739
+coverage,ALL,matched_to_games_table,87735
+coverage,ALL,match_rate,0.9999544102394602
+coverage,ALL,with_walkforward_prediction,83744
+coverage,ALL,score_agrees_share,1.0
+coverage,ALL,date_shift_nonzero,0
+coverage,ALL,fd_total_equals_fold_y_share,1.0
+alias_table,"same name, same competition (games table fd rows)",team_names,861
+alias_table,explicit,team_names,1
+alias_table_entries,B1:Mouscron-Peruwelz,explicit,belgium|mouscron
+closing_pinnacle_else_avg,model,brier_over2.5,0.2435996221497355
+closing_pinnacle_else_avg,model,logloss_over2.5,0.6801552523158175
+closing_pinnacle_else_avg,market,brier_over2.5,0.24074417494918293
+closing_pinnacle_else_avg,market,logloss_over2.5,0.6742402654868863
+closing_pinnacle_else_avg,constant_0.5,brier_over2.5,0.25
+closing_pinnacle_else_avg,constant_0.5,logloss_over2.5,0.6931471805599454
+closing_pinnacle_else_avg,stage1_poisson,brier_over2.5,0.24544920553459648
+closing_pinnacle_else_avg,stage1_poisson,logloss_over2.5,0.6840923965803878
+closing_pinnacle_else_avg,blend_nb_platt,brier_over2.5,0.24385341920149065
+closing_pinnacle_else_avg,blend_nb_platt,logloss_over2.5,0.680673145325086
+closing_pinnacle_else_avg,stage2_nb,brier_over2.5,0.24383812872521943
+closing_pinnacle_else_avg,stage2_nb,logloss_over2.5,0.6806448547025344
+closing_pinnacle_else_avg,ALL,games,56549
+closing_pinnacle_else_avg,ALL,share_pinnacle_price,0.8572565385771632
+closing_pinnacle_else_avg,ALL,mean_margin_pinnacle_or_avg,0.04139918647562629
+closing_pinnacle_else_avg,ALL,observed_over2.5_rate,0.5071884560292843
+closing_pinnacle_else_avg,ALL,mean_market_q,0.5035131926703347
+closing_pinnacle_else_avg,ALL,mean_model_p,0.4965741573345707
+closing_pinnacle_else_avg,ALL,corr_model_market,0.8473841122808402
+closing_pinnacle_else_avg,ALL,mean_abs_p_minus_q,0.038020468933145556
+closing_pinnacle_else_avg,model_minus_market,brier_diff,0.002855447200552556
+closing_pinnacle_else_avg,model_minus_market,brier_diff_lo95,0.002482252107481534
+closing_pinnacle_else_avg,model_minus_market,brier_diff_hi95,0.003238066567570845
+closing_pinnacle_else_avg,model_mean_goals,mae_total_goals,1.2920131405751782
+closing_pinnacle_else_avg,model_mean_goals,rmse_total_goals,1.6161576371057704
+closing_pinnacle_else_avg,model_implied_from_p2.5,mae_total_goals,1.2936356748011322
+closing_pinnacle_else_avg,model_implied_from_p2.5,rmse_total_goals,1.6158602040506314
+closing_pinnacle_else_avg,market_implied_from_q2.5,mae_total_goals,1.2821477475031637
+closing_pinnacle_else_avg,market_implied_from_q2.5,rmse_total_goals,1.6015655331938263
+closing_pinnacle_else_avg,average_of_model_and_market,mae_total_goals,1.28539829473788
+closing_pinnacle_else_avg,average_of_model_and_market,rmse_total_goals,1.605167082784397
+closing_pinnacle_else_avg,model_mean_minus_market_implied,mae_diff,0.009865393072014539
+closing_pinnacle_else_avg,model_mean_minus_market_implied,mae_diff_lo95,0.008115447113610254
+closing_pinnacle_else_avg,model_mean_minus_market_implied,mae_diff_hi95,0.011617621774939984
+closing_pinnacle_else_avg,encompassing_logit,intercept,0.013337916993138963
+closing_pinnacle_else_avg,encompassing_logit,intercept_se,0.008670951538257815
+closing_pinnacle_else_avg,encompassing_logit,logit_market,1.1090596449122683
+closing_pinnacle_else_avg,encompassing_logit,logit_market_se,0.04393152028047687
+closing_pinnacle_else_avg,encompassing_logit,logit_model,-0.04622060244347683
+closing_pinnacle_else_avg,encompassing_logit,logit_model_se,0.052429284323200334
+closing_pinnacle_else_avg_calibration,market decile 0,mean_forecast,0.3578962882452433
+closing_pinnacle_else_avg_calibration,market decile 0,observed_over,0.35396039603960394
+closing_pinnacle_else_avg_calibration,market decile 0,n,5656
+closing_pinnacle_else_avg_calibration,market decile 1,mean_forecast,0.4105498083751073
+closing_pinnacle_else_avg_calibration,market decile 1,observed_over,0.40679165192783867
+closing_pinnacle_else_avg_calibration,market decile 1,n,5654
+closing_pinnacle_else_avg_calibration,market decile 2,mean_forecast,0.43926752725202123
+closing_pinnacle_else_avg_calibration,market decile 2,observed_over,0.44151943462897525
+closing_pinnacle_else_avg_calibration,market decile 2,n,5660
+closing_pinnacle_else_avg_calibration,market decile 3,mean_forecast,0.46425320748728083
+closing_pinnacle_else_avg_calibration,market decile 3,observed_over,0.4558180227471566
+closing_pinnacle_else_avg_calibration,market decile 3,n,5715
+closing_pinnacle_else_avg_calibration,market decile 4,mean_forecast,0.48768583778973434
+closing_pinnacle_else_avg_calibration,market decile 4,observed_over,0.4940146507057352
+closing_pinnacle_else_avg_calibration,market decile 4,n,5597
+closing_pinnacle_else_avg_calibration,market decile 5,mean_forecast,0.5095667988100184
+closing_pinnacle_else_avg_calibration,market decile 5,observed_over,0.510758377425044
+closing_pinnacle_else_avg_calibration,market decile 5,n,5670
+closing_pinnacle_else_avg_calibration,market decile 6,mean_forecast,0.5340379781507323
+closing_pinnacle_else_avg_calibration,market decile 6,observed_over,0.5466243610082848
+closing_pinnacle_else_avg_calibration,market decile 6,n,5673
+closing_pinnacle_else_avg_calibration,market decile 7,mean_forecast,0.5620249143588634
+closing_pinnacle_else_avg_calibration,market decile 7,observed_over,0.5620658949243099
+closing_pinnacle_else_avg_calibration,market decile 7,n,5615
+closing_pinnacle_else_avg_calibration,market decile 8,mean_forecast,0.5978840176475212
+closing_pinnacle_else_avg_calibration,market decile 8,observed_over,0.6137126700830535
+closing_pinnacle_else_avg_calibration,market decile 8,n,5659
+closing_pinnacle_else_avg_calibration,market decile 9,mean_forecast,0.6726693523906477
+closing_pinnacle_else_avg_calibration,market decile 9,observed_over,0.6874336283185841
+closing_pinnacle_else_avg_calibration,market decile 9,n,5650
+closing_pinnacle_else_avg_calibration,model decile 0,mean_forecast,0.37986248991123794
+closing_pinnacle_else_avg_calibration,model decile 0,observed_over,0.3876215738284704
+closing_pinnacle_else_avg_calibration,model decile 0,n,5655
+closing_pinnacle_else_avg_calibration,model decile 1,mean_forecast,0.42073198623086494
+closing_pinnacle_else_avg_calibration,model decile 1,observed_over,0.432183908045977
+closing_pinnacle_else_avg_calibration,model decile 1,n,5655
+closing_pinnacle_else_avg_calibration,model decile 2,mean_forecast,0.44311771314850545
+closing_pinnacle_else_avg_calibration,model decile 2,observed_over,0.43395225464190984
+closing_pinnacle_else_avg_calibration,model decile 2,n,5655
+closing_pinnacle_else_avg_calibration,model decile 3,mean_forecast,0.46186932718482093
+closing_pinnacle_else_avg_calibration,model decile 3,observed_over,0.46967285587975244
+closing_pinnacle_else_avg_calibration,model decile 3,n,5655
+closing_pinnacle_else_avg_calibration,model decile 4,mean_forecast,0.47979966506907124
+closing_pinnacle_else_avg_calibration,model decile 4,observed_over,0.4852343059239611
+closing_pinnacle_else_avg_calibration,model decile 4,n,5655
+closing_pinnacle_else_avg_calibration,model decile 5,mean_forecast,0.4985390936881509
+closing_pinnacle_else_avg_calibration,model decile 5,observed_over,0.5028298549699328
+closing_pinnacle_else_avg_calibration,model decile 5,n,5654
+closing_pinnacle_else_avg_calibration,model decile 6,mean_forecast,0.5195295621201407
+closing_pinnacle_else_avg_calibration,model decile 6,observed_over,0.5351016799292662
+closing_pinnacle_else_avg_calibration,model decile 6,n,5655
+closing_pinnacle_else_avg_calibration,model decile 7,mean_forecast,0.5445297570670955
+closing_pinnacle_else_avg_calibration,model decile 7,observed_over,0.5692307692307692
+closing_pinnacle_else_avg_calibration,model decile 7,n,5655
+closing_pinnacle_else_avg_calibration,model decile 8,mean_forecast,0.576090972938712
+closing_pinnacle_else_avg_calibration,model decile 8,observed_over,0.6
+closing_pinnacle_else_avg_calibration,model decile 8,n,5655
+closing_pinnacle_else_avg_calibration,model decile 9,mean_forecast,0.641671353455959
+closing_pinnacle_else_avg_calibration,model decile 9,observed_over,0.6560565870910698
+closing_pinnacle_else_avg_calibration,model decile 9,n,5655
+pre_match_not_closing,model,brier_over2.5,0.24469772636400403
+pre_match_not_closing,model,logloss_over2.5,0.6823671087178625
+pre_match_not_closing,market,brier_over2.5,0.2426023069539374
+pre_match_not_closing,market,logloss_over2.5,0.678051712738286
+pre_match_not_closing,constant_0.5,brier_over2.5,0.25
+pre_match_not_closing,constant_0.5,logloss_over2.5,0.6931471805599453
+pre_match_not_closing,stage1_poisson,brier_over2.5,0.24608766146347663
+pre_match_not_closing,stage1_poisson,logloss_over2.5,0.6853774197930073
+pre_match_not_closing,blend_nb_platt,brier_over2.5,0.24462070725614196
+pre_match_not_closing,blend_nb_platt,logloss_over2.5,0.6822160180920156
+pre_match_not_closing,stage2_nb,brier_over2.5,0.24478294180541638
+pre_match_not_closing,stage2_nb,logloss_over2.5,0.6825423735890187
+pre_match_not_closing,ALL,games,27141
+pre_match_not_closing,ALL,share_pinnacle_price,0.0
+pre_match_not_closing,ALL,mean_margin_pinnacle_or_avg,0.0640993761955875
+pre_match_not_closing,ALL,observed_over2.5_rate,0.4955970671677536
+pre_match_not_closing,ALL,mean_market_q,0.4930575299799057
+pre_match_not_closing,ALL,mean_model_p,0.48324604982662994
+pre_match_not_closing,ALL,corr_model_market,0.855617917304543
+pre_match_not_closing,ALL,mean_abs_p_minus_q,0.03227616205556396
+pre_match_not_closing,model_minus_market,brier_diff,0.0020954194100666497
+pre_match_not_closing,model_minus_market,brier_diff_lo95,0.0016102804975186914
+pre_match_not_closing,model_minus_market,brier_diff_hi95,0.002583261462980923
+pre_match_not_closing,model_mean_goals,mae_total_goals,1.2945305342646192
+pre_match_not_closing,model_mean_goals,rmse_total_goals,1.616326213999035
+pre_match_not_closing,model_implied_from_p2.5,mae_total_goals,1.2949215222031618
+pre_match_not_closing,model_implied_from_p2.5,rmse_total_goals,1.6162952615417188
+pre_match_not_closing,market_implied_from_q2.5,mae_total_goals,1.2890586736609293
+pre_match_not_closing,market_implied_from_q2.5,rmse_total_goals,1.6073614146817536
+pre_match_not_closing,average_of_model_and_market,mae_total_goals,1.29042596215628
+pre_match_not_closing,average_of_model_and_market,rmse_total_goals,1.6092389501195883
+pre_match_not_closing,model_mean_minus_market_implied,mae_diff,0.005471860603689707
+pre_match_not_closing,model_mean_minus_market_implied,mae_diff_lo95,0.0032749420836449194
+pre_match_not_closing,model_mean_minus_market_implied,mae_diff_hi95,0.0076302613433931145
+pre_match_not_closing,encompassing_logit,intercept,0.013961320496304627
+pre_match_not_closing,encompassing_logit,intercept_se,0.012954347434406589
+pre_match_not_closing,encompassing_logit,logit_market,1.122049770855838
+pre_match_not_closing,encompassing_logit,logit_market_se,0.07524932469147635
+pre_match_not_closing,encompassing_logit,logit_model,-0.004306251993997094
+pre_match_not_closing,encompassing_logit,logit_model_se,0.08138391301431233
+pre_match_not_closing_calibration,market decile 0,mean_forecast,0.37509103097127494
+pre_match_not_closing_calibration,market decile 0,observed_over,0.3485461906514538
+pre_match_not_closing_calibration,market decile 0,n,2717
+pre_match_not_closing_calibration,market decile 1,mean_forecast,0.4141730942073206
+pre_match_not_closing_calibration,market decile 1,observed_over,0.4032846715328467
+pre_match_not_closing_calibration,market decile 1,n,2740
+pre_match_not_closing_calibration,market decile 2,mean_forecast,0.4388431264666174
+pre_match_not_closing_calibration,market decile 2,observed_over,0.447870778267254
+pre_match_not_closing_calibration,market decile 2,n,2724
+pre_match_not_closing_calibration,market decile 3,mean_forecast,0.45809642644843795
+pre_match_not_closing_calibration,market decile 3,observed_over,0.46453769030820646
+pre_match_not_closing_calibration,market decile 3,n,2693
+pre_match_not_closing_calibration,market decile 4,mean_forecast,0.4752693532294601
+pre_match_not_closing_calibration,market decile 4,observed_over,0.4894483524620511
+pre_match_not_closing_calibration,market decile 4,n,2701
+pre_match_not_closing_calibration,market decile 5,mean_forecast,0.4950378671556132
+pre_match_not_closing_calibration,market decile 5,observed_over,0.4974321349963316
+pre_match_not_closing_calibration,market decile 5,n,2726
+pre_match_not_closing_calibration,market decile 6,mean_forecast,0.5158676143003499
+pre_match_not_closing_calibration,market decile 6,observed_over,0.5355819125277984
+pre_match_not_closing_calibration,market decile 6,n,2698
+pre_match_not_closing_calibration,market decile 7,mean_forecast,0.5394657887013155
+pre_match_not_closing_calibration,market decile 7,observed_over,0.5319459656809055
+pre_match_not_closing_calibration,market decile 7,n,2739
+pre_match_not_closing_calibration,market decile 8,mean_forecast,0.5726726863525782
+pre_match_not_closing_calibration,market decile 8,observed_over,0.5690936106983655
+pre_match_not_closing_calibration,market decile 8,n,2692
+pre_match_not_closing_calibration,market decile 9,mean_forecast,0.6473025524719805
+pre_match_not_closing_calibration,market decile 9,observed_over,0.6698635189966802
+pre_match_not_closing_calibration,market decile 9,n,2711
+pre_match_not_closing_calibration,model decile 0,mean_forecast,0.3703566348339406
+pre_match_not_closing_calibration,model decile 0,observed_over,0.3797421731123389
+pre_match_not_closing_calibration,model decile 0,n,2715
+pre_match_not_closing_calibration,model decile 1,mean_forecast,0.41051388748414486
+pre_match_not_closing_calibration,model decile 1,observed_over,0.41451731761238025
+pre_match_not_closing_calibration,model decile 1,n,2714
+pre_match_not_closing_calibration,model decile 2,mean_forecast,0.43368384621280537
+pre_match_not_closing_calibration,model decile 2,observed_over,0.44694178334561535
+pre_match_not_closing_calibration,model decile 2,n,2714
+pre_match_not_closing_calibration,model decile 3,mean_forecast,0.4536269115070646
+pre_match_not_closing_calibration,model decile 3,observed_over,0.4712601326455416
+pre_match_not_closing_calibration,model decile 3,n,2714
+pre_match_not_closing_calibration,model decile 4,mean_forecast,0.47128051663047804
+pre_match_not_closing_calibration,model decile 4,observed_over,0.48931466470154755
+pre_match_not_closing_calibration,model decile 4,n,2714
+pre_match_not_closing_calibration,model decile 5,mean_forecast,0.4875229093010528
+pre_match_not_closing_calibration,model decile 5,observed_over,0.501105379513633
+pre_match_not_closing_calibration,model decile 5,n,2714
+pre_match_not_closing_calibration,model decile 6,mean_forecast,0.5047586030886003
+pre_match_not_closing_calibration,model decile 6,observed_over,0.5213706705969049
+pre_match_not_closing_calibration,model decile 6,n,2714
+pre_match_not_closing_calibration,model decile 7,mean_forecast,0.524379975178679
+pre_match_not_closing_calibration,model decile 7,observed_over,0.528002947678703
+pre_match_not_closing_calibration,model decile 7,n,2714
+pre_match_not_closing_calibration,model decile 8,mean_forecast,0.5524963549097061
+pre_match_not_closing_calibration,model decile 8,observed_over,0.5493736182756079
+pre_match_not_closing_calibration,model decile 8,n,2714
+pre_match_not_closing_calibration,model decile 9,mean_forecast,0.6238824543353736
+pre_match_not_closing_calibration,model decile 9,observed_over,0.6543846720707442
+pre_match_not_closing_calibration,model decile 9,n,2714
+closing_by_competition,2. Bundesliga,games,2277
+closing_by_competition,2. Bundesliga,brier_model,0.24422778214341712
+closing_by_competition,2. Bundesliga,brier_market,0.2405242922385604
+closing_by_competition,2. Bundesliga,mae_model_mean,1.341400552740951
+closing_by_competition,2. Bundesliga,mae_market_implied,1.3377514828266797
+closing_by_competition,Belgium First Division A,games,2208
+closing_by_competition,Belgium First Division A,brier_model,0.2435318391757057
+closing_by_competition,Belgium First Division A,brier_market,0.24099985741365176
+closing_by_competition,Belgium First Division A,mae_model_mean,1.3162083509364597
+closing_by_competition,Belgium First Division A,mae_market_implied,1.3128020313495647
+closing_by_competition,Bundesliga,games,2259
+closing_by_competition,Bundesliga,brier_model,0.2317095817711283
+closing_by_competition,Bundesliga,brier_market,0.22561925688770681
+closing_by_competition,Bundesliga,mae_model_mean,1.368368257937018
+closing_by_competition,Bundesliga,mae_market_implied,1.3491996917298366
+closing_by_competition,EFL Championship,games,4116
+closing_by_competition,EFL Championship,brier_model,0.24779894361158916
+closing_by_competition,EFL Championship,brier_market,0.24478162996716143
+closing_by_competition,EFL Championship,mae_model_mean,1.246935165730441
+closing_by_competition,EFL Championship,mae_market_implied,1.2345903651054844
+closing_by_competition,EFL League One,games,3931
+closing_by_competition,EFL League One,brier_model,0.2482807681767127
+closing_by_competition,EFL League One,brier_market,0.24578299671075612
+closing_by_competition,EFL League One,mae_model_mean,1.2901907878379646
+closing_by_competition,EFL League One,mae_market_implied,1.2801488959372467
+closing_by_competition,EFL League Two,games,3978
+closing_by_competition,EFL League Two,brier_model,0.24550227610465045
+closing_by_competition,EFL League Two,brier_market,0.24393374276774202
+closing_by_competition,EFL League Two,mae_model_mean,1.274954341499732
+closing_by_competition,EFL League Two,mae_market_implied,1.2708726724605615
+closing_by_competition,Eredivisie,games,2210
+closing_by_competition,Eredivisie,brier_model,0.23444713903983308
+closing_by_competition,Eredivisie,brier_market,0.23148914609932933
+closing_by_competition,Eredivisie,mae_model_mean,1.3669155572986438
+closing_by_competition,Eredivisie,mae_market_implied,1.353547608541598
+closing_by_competition,Greek Super League,games,1761
+closing_by_competition,Greek Super League,brier_model,0.24270057735404457
+closing_by_competition,Greek Super League,brier_market,0.24033966989618963
+closing_by_competition,Greek Super League,mae_model_mean,1.224030833566422
+closing_by_competition,Greek Super League,mae_market_implied,1.220143996409787
+closing_by_competition,La Liga,games,2822
+closing_by_competition,La Liga,brier_model,0.24082455668065564
+closing_by_competition,La Liga,brier_market,0.23663832675866964
+closing_by_competition,La Liga,mae_model_mean,1.2726090117645967
+closing_by_competition,La Liga,mae_market_implied,1.2522777916301309
+closing_by_competition,Ligue 1,games,2463
+closing_by_competition,Ligue 1,brier_model,0.24418877073376277
+closing_by_competition,Ligue 1,brier_market,0.23923532149364177
+closing_by_competition,Ligue 1,mae_model_mean,1.3193826488048996
+closing_by_competition,Ligue 1,mae_market_implied,1.3006023281285988
+closing_by_competition,Ligue 2,games,2545
+closing_by_competition,Ligue 2,brier_model,0.2433748095644134
+closing_by_competition,Ligue 2,brier_market,0.2411125436446875
+closing_by_competition,Ligue 2,mae_model_mean,1.2856070373283546
+closing_by_competition,Ligue 2,mae_market_implied,1.280540827415784
+closing_by_competition,National League,games,3897
+closing_by_competition,National League,brier_model,0.24602473496505073
+closing_by_competition,National League,brier_market,0.24356410229852568
+closing_by_competition,National League,mae_model_mean,1.327927355997352
+closing_by_competition,National League,mae_market_implied,1.3237237141220333
+closing_by_competition,Premier League,games,2810
+closing_by_competition,Premier League,brier_model,0.24294558362464855
+closing_by_competition,Premier League,brier_market,0.24057681471938508
+closing_by_competition,Premier League,mae_model_mean,1.3045245779929542
+closing_by_competition,Premier League,mae_market_implied,1.2991568850018114
+closing_by_competition,Primeira Liga,games,2263
+closing_by_competition,Primeira Liga,brier_model,0.24197197482106764
+closing_by_competition,Primeira Liga,brier_market,0.2399198004065906
+closing_by_competition,Primeira Liga,mae_model_mean,1.2584833675524165
+closing_by_competition,Primeira Liga,mae_market_implied,1.248203796784892
+closing_by_competition,Scottish Championship,games,1261
+closing_by_competition,Scottish Championship,brier_model,0.24833181016934586
+closing_by_competition,Scottish Championship,brier_market,0.24500071764582243
+closing_by_competition,Scottish Championship,mae_model_mean,1.3377966991049335
+closing_by_competition,Scottish Championship,mae_market_implied,1.3208866550818146
+closing_by_competition,Scottish League One,games,1236
+closing_by_competition,Scottish League One,brier_model,0.24738077957767743
+closing_by_competition,Scottish League One,brier_market,0.2457366698109569
+closing_by_competition,Scottish League One,mae_model_mean,1.3081288879115436
+closing_by_competition,Scottish League One,mae_market_implied,1.3002778051743415
+closing_by_competition,Scottish League Two,games,1222
+closing_by_competition,Scottish League Two,brier_model,0.24481278314024107
+closing_by_competition,Scottish League Two,brier_market,0.24665356615082834
+closing_by_competition,Scottish League Two,mae_model_mean,1.3048623854076946
+closing_by_competition,Scottish League Two,mae_market_implied,1.315008526735493
+closing_by_competition,Scottish Premiership,games,1652
+closing_by_competition,Scottish Premiership,brier_model,0.24109393412447144
+closing_by_competition,Scottish Premiership,brier_market,0.24006531282702054
+closing_by_competition,Scottish Premiership,mae_model_mean,1.2737127312928018
+closing_by_competition,Scottish Premiership,mae_market_implied,1.2638883172158948
+closing_by_competition,Segunda Division,games,3428
+closing_by_competition,Segunda Division,brier_model,0.23887449544504943
+closing_by_competition,Segunda Division,brier_market,0.2355953945171577
+closing_by_competition,Segunda Division,mae_model_mean,1.231235063805614
+closing_by_competition,Segunda Division,mae_market_implied,1.2113326132367295
+closing_by_competition,Serie A,games,2810
+closing_by_competition,Serie A,brier_model,0.24496908005667403
+closing_by_competition,Serie A,brier_market,0.2425309933307527
+closing_by_competition,Serie A,mae_model_mean,1.2785132509941683
+closing_by_competition,Serie A,mae_market_implied,1.2708926291860096
+closing_by_competition,Serie B,games,2827
+closing_by_competition,Serie B,brier_model,0.2478651955125902
+closing_by_competition,Serie B,brier_market,0.24497367505083703
+closing_by_competition,Serie B,mae_model_mean,1.2310740145791141
+closing_by_competition,Serie B,mae_market_implied,1.2228418987734664
+closing_by_competition,Super Lig,games,2573
+closing_by_competition,Super Lig,brier_model,0.24339136601086733
+closing_by_competition,Super Lig,brier_market,0.23876272468720156
+closing_by_competition,Super Lig,mae_model_mean,1.3449598116187718
+closing_by_competition,Super Lig,mae_market_implied,1.3306522379259484
+simulation,closing_test,draws,13155440000

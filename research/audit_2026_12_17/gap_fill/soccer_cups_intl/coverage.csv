@@ -1,0 +1,135 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/AFC Champions League Elite,2012,schochastics_football_data,122,2012-02-10,2012-11-10,AET=1;FT_90=120;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2013,schochastics_football_data,129,2013-02-09,2013-11-09,FT_90=127;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/AFC Champions League Elite,2014,schochastics_football_data,141,2014-01-29,2014-11-01,AET=2;FT_90=138;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2015,schochastics_football_data,143,2015-02-04,2015-11-21,AET=3;FT_90=137;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Elite,2016,schochastics_football_data,139,2016-01-27,2016-11-26,AET=1;FT_90=135;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Elite,2017,schochastics_football_data,141,2017-01-24,2017-11-25,AET=2;FT_90=134;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/AFC Champions League Elite,2018,schochastics_football_data,140,2018-01-16,2018-11-10,AET=1;FT_90=137;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/AFC Champions League Elite,2019,schochastics_football_data,145,2019-02-05,2019-11-24,AET=2;FT_90=139;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/AFC Champions League Elite,2020,schochastics_football_data,113,2020-01-14,2020-12-19,AET=3;FT_90=106;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/AFC Champions League Elite,2021,schochastics_football_data,140,2021-04-07,2021-11-23,AET=2;FT_90=133;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/AFC Champions League Elite,2022,schochastics_football_data,122,2022-03-08,2022-08-25,AET=2;FT_90=119;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2023,schochastics_football_data,142,2023-02-19,2023-12-13,UNKNOWN_ET=142
+Soccer/AFC Champions League Elite,2024,schochastics_football_data,105,2024-02-13,2024-12-04,UNKNOWN_ET=105
+Soccer/AFC Champions League Elite,2025,schochastics_football_data,60,2025-02-03,2025-09-17,UNKNOWN_ET=60
+Soccer/AFC Champions League Two,2012,schochastics_football_data,118,2012-02-18,2012-11-03,AET=2;FT_90=115;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2013,schochastics_football_data,112,2013-02-09,2013-11-02,AET=2;FT_90=109;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2014,schochastics_football_data,119,2014-02-02,2014-10-18,FT_90=116;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Two,2015,schochastics_football_data,129,2015-02-09,2015-10-31,FT_90=127;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/AFC Champions League Two,2016,schochastics_football_data,128,2016-02-09,2016-11-05,AET=2;FT_90=125;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2017,schochastics_football_data,133,2017-01-30,2017-11-04,FT_90=133
+Soccer/AFC Champions League Two,2018,schochastics_football_data,143,2018-01-22,2018-10-27,FT_90=143
+Soccer/AFC Champions League Two,2019,schochastics_football_data,141,2019-02-05,2019-11-04,FT_90=140;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2020,schochastics_football_data,50,2020-01-21,2020-03-11,AET=1;FT_90=48;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2021,schochastics_football_data,47,2021-04-07,2021-11-05,AET=1;FT_90=46
+Soccer/AFC Champions League Two,2022,schochastics_football_data,67,2022-04-05,2022-10-22,AET=2;FT_90=62;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Two,2023,schochastics_football_data,115,2023-08-08,2023-12-14,UNKNOWN_ET=115
+Soccer/AFC Champions League Two,2024,schochastics_football_data,109,2024-02-12,2024-12-05,UNKNOWN_ET=109
+Soccer/AFC Champions League Two,2025,schochastics_football_data,48,2025-02-11,2025-09-18,UNKNOWN_ET=48
+Soccer/Copa Libertadores,2012,openfootball_south_america,138,2012-01-24,2012-07-04,AET+PENS_SEPARATE=3;FT_90=135
+Soccer/Copa Libertadores,2012,schochastics_football_data,138,2012-01-25,2012-07-05,FT_90=135;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Copa Libertadores,2013,openfootball_south_america,138,2013-01-22,2013-07-24,AET+PENS_SEPARATE=6;FT_90=132
+Soccer/Copa Libertadores,2013,schochastics_football_data,138,2013-01-23,2013-07-25,FT_90=132;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Copa Libertadores,2014,openfootball_south_america,138,2014-01-28,2014-08-13,AET+PENS_SEPARATE=1;FT_90=135;FT_90+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2014,schochastics_football_data,138,2014-01-29,2014-08-14,FT_90=135;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Copa Libertadores,2014,worldfootballr_fbref,138,2014-01-28,2014-08-12,FT_90=135;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=3
+Soccer/Copa Libertadores,2015,openfootball_south_america,138,2015-02-03,2015-08-05,AWARDED=1;FT_90=136;FT_90+PENS_SEPARATE=1
+Soccer/Copa Libertadores,2015,schochastics_football_data,138,2015-02-04,2015-08-06,FT_90=137;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Copa Libertadores,2015,worldfootballr_fbref,138,2015-02-03,2015-08-05,AWARDED=1;FT_90=137
+Soccer/Copa Libertadores,2016,openfootball_south_america,138,2016-02-02,2016-07-27,FT_90=136;FT_90+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2016,schochastics_football_data,138,2016-02-02,2016-07-28,FT_90=136;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2016,worldfootballr_fbref,138,2016-02-02,2016-07-27,FT_90=136;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=2
+Soccer/Copa Libertadores,2017,openfootball_south_america,156,2017-01-23,2017-11-29,AWARDED=1;FT_90=150;FT_90+PENS_SEPARATE=5
+Soccer/Copa Libertadores,2017,schochastics_football_data,156,2017-01-23,2017-11-30,FT_90=151;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Copa Libertadores,2017,worldfootballr_fbref,126,2017-03-07,2017-11-29,AWARDED=1;FT_90=122;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=3
+Soccer/Copa Libertadores,2018,openfootball_south_america,156,2018-01-22,2018-12-09,AET=1;FT_90=153;FT_90+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2018,schochastics_football_data,156,2018-01-22,2018-12-09,AET=1;FT_90=153;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2018,worldfootballr_fbref,126,2018-02-27,2018-12-09,AET=1;AWARDED=1;FT_90=123;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/Copa Libertadores,2019,openfootball_south_america,155,2019-01-22,2019-11-23,FT_90=151;FT_90+PENS_SEPARATE=4
+Soccer/Copa Libertadores,2019,schochastics_football_data,155,2019-01-23,2019-11-23,FT_90=151;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/Copa Libertadores,2019,worldfootballr_fbref,125,2019-03-05,2019-11-23,FT_90=123;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=2
+Soccer/Coppa Italia,2014,worldfootballr_fbref,62,2014-08-10,2014-12-04,AET=4;FT_90=51;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2015,worldfootballr_fbref,87,2015-01-13,2015-12-17,AET=9;AWARDED=1;FT_90=70;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2016,worldfootballr_fbref,71,2016-01-13,2016-12-01,AET=11;AWARDED=1;FT_90=51;UNKNOWN_ET+PENS_SEPARATE=7;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/Coppa Italia,2017,worldfootballr_fbref,89,2017-01-10,2017-12-27,AET=7;FT_90=77;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Coppa Italia,2018,worldfootballr_fbref,69,2018-01-02,2018-12-06,AET=3;FT_90=55;UNKNOWN_ET+PENS_SEPARATE=10;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/Coppa Italia,2019,worldfootballr_fbref,79,2019-01-12,2019-12-05,AET=6;FT_90=66;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2020,openfootball_italy,62,2020-09-22,2020-11-26,AET=6;AET+PENS_SEPARATE=7;AWARDED=3;FT_90=46
+Soccer/Coppa Italia,2020,worldfootballr_fbref,79,2020-01-09,2020-11-26,AET=7;AWARDED=2;FT_90=60;UNKNOWN_ET+PENS_SEPARATE=10
+Soccer/Coppa Italia,2021,openfootball_italy,45,2021-01-12,2021-12-16,AET=4;AET+PENS_SEPARATE=6;AWARDED=1;FT_90=34
+Soccer/Coppa Italia,2021,worldfootballr_fbref,45,2021-01-12,2021-12-16,AET=4;AWARDED=1;FT_90=34;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Coppa Italia,2022,openfootball_italy,45,2022-01-12,2022-10-20,AET=8;AET+PENS_SEPARATE=1;FT_90=36
+Soccer/Coppa Italia,2022,worldfootballr_fbref,45,2022-01-12,2022-10-20,AET=8;FT_90=36;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Coppa Italia,2023,openfootball_italy,49,2023-01-10,2023-12-20,AET=10;AET+PENS_SEPARATE=6;FT_90=33
+Soccer/Coppa Italia,2023,worldfootballr_fbref,49,2023-01-10,2023-12-20,AET=10;FT_90=33;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Coppa Italia,2024,openfootball_italy,49,2024-01-02,2024-12-19,AET+PENS_SEPARATE=1;FT_90=41;FT_90+PENS_SEPARATE=7
+Soccer/Coppa Italia,2024,worldfootballr_fbref,49,2024-01-02,2024-12-19,FT_90=41;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/Coppa Italia,2025,openfootball_italy,9,2025-02-04,2025-05-14,FT_90=8;FT_90+PENS_SEPARATE=1
+Soccer/Czech MOL Cup,2024,openfootball_europe,86,2024-08-13,2024-11-06,AET=1;AWARDED=1;FT_90=71;FT_90+PENS_SEPARATE=13
+Soccer/Czech MOL Cup,2025,openfootball_europe,14,2025-02-25,2025-04-23,AET=3;FT_90=11
+Soccer/Denmark DBU Pokalen,2024,openfootball_europe,104,2024-08-05,2024-12-16,AET=4;AET+PENS_SEPARATE=6;FT_90=94
+Soccer/Denmark DBU Pokalen,2025,openfootball_europe,2,2025-04-30,2025-05-01,FT_90=2
+Soccer/EFL Cup,2012,engsoccerdata,93,2012-01-10,2012-12-19,UNKNOWN_ET=93
+Soccer/EFL Cup,2013,engsoccerdata,93,2013-01-08,2013-12-18,UNKNOWN_ET=93
+Soccer/EFL Cup,2014,engsoccerdata,93,2014-01-07,2014-12-17,UNKNOWN_ET=93
+Soccer/EFL Cup,2014,worldfootballr_fbref,88,2014-08-11,2014-12-17,AET=8;FT_90=75;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/EFL Cup,2015,engsoccerdata,93,2015-01-20,2015-12-02,UNKNOWN_ET=93
+Soccer/EFL Cup,2015,worldfootballr_fbref,93,2015-01-20,2015-12-02,AET=11;FT_90=69;UNKNOWN_ET+PENS_SEPARATE=13
+Soccer/EFL Cup,2016,engsoccerdata,93,2016-01-05,2016-11-30,UNKNOWN_ET=93
+Soccer/EFL Cup,2016,worldfootballr_fbref,93,2016-01-05,2016-11-30,AET=19;FT_90=64;UNKNOWN_ET+PENS_SEPARATE=9;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/EFL Cup,2017,engsoccerdata,93,2017-01-10,2017-12-20,UNKNOWN_ET=93
+Soccer/EFL Cup,2017,worldfootballr_fbref,93,2017-01-10,2017-12-20,AET=10;FT_90=79;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/EFL Cup,2018,engsoccerdata,93,2018-01-09,2018-12-19,UNKNOWN_ET=93
+Soccer/EFL Cup,2018,openfootball_england,88,2018-08-14,2018-12-19,FT_90=70;FT_90+PENS_SEPARATE=18
+Soccer/EFL Cup,2018,worldfootballr_fbref,93,2018-01-09,2018-12-19,FT_90=75;UNKNOWN_ET+PENS_SEPARATE=18
+Soccer/EFL Cup,2019,engsoccerdata,5,2019-01-08,2019-02-24,UNKNOWN_ET=5
+Soccer/EFL Cup,2019,openfootball_england,92,2019-01-08,2019-12-18,AET+PENS_SEPARATE=2;FT_90=67;FT_90+PENS_SEPARATE=23
+Soccer/EFL Cup,2019,worldfootballr_fbref,92,2019-01-08,2019-12-18,FT_90=67;UNKNOWN_ET+PENS_SEPARATE=24;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/EFL Cup,2020,openfootball_england,92,2020-01-07,2020-12-23,FT_90=72;FT_90+PENS_SEPARATE=20
+Soccer/EFL Cup,2020,worldfootballr_fbref,93,2020-01-07,2020-12-23,AWARDED=1;FT_90=72;UNKNOWN_ET+PENS_SEPARATE=20
+Soccer/EFL Cup,2021,openfootball_england,90,2021-01-05,2021-12-22,FT_90=61;FT_90+PENS_SEPARATE=29
+Soccer/EFL Cup,2021,worldfootballr_fbref,90,2021-01-05,2021-12-22,FT_90=61;UNKNOWN_ET+PENS_SEPARATE=29
+Soccer/EFL Cup,2022,openfootball_england,89,2022-01-05,2022-12-22,AET+PENS_SEPARATE=1;FT_90=71;FT_90+PENS_SEPARATE=17
+Soccer/EFL Cup,2022,worldfootballr_fbref,89,2022-01-05,2022-12-22,FT_90=71;UNKNOWN_ET+PENS_SEPARATE=18
+Soccer/EFL Cup,2023,openfootball_england,97,2023-01-10,2023-12-20,FT_90=72;FT_90+PENS_SEPARATE=25
+Soccer/EFL Cup,2023,worldfootballr_fbref,97,2023-01-10,2023-12-20,FT_90=72;UNKNOWN_ET+PENS_SEPARATE=25
+Soccer/EFL Cup,2024,openfootball_england,93,2024-01-09,2024-12-19,AET=1;FT_90=77;FT_90+PENS_SEPARATE=15
+Soccer/EFL Cup,2024,worldfootballr_fbref,93,2024-01-09,2024-12-19,AET=1;FT_90=77;UNKNOWN_ET+PENS_SEPARATE=15
+Soccer/EFL Cup,2025,openfootball_england,5,2025-01-07,2025-03-16,FT_90=5
+Soccer/EFL Cup,2025,worldfootballr_fbref,2,2025-01-07,2025-01-08,FT_90=2
+Soccer/FIFA Intercontinental Cup,2024,schochastics_football_data,5,2024-09-22,2024-12-18,UNKNOWN_ET=5
+Soccer/FIFA Intercontinental Cup,2025,schochastics_football_data,1,2025-09-14,2025-09-14,UNKNOWN_ET=1
+Soccer/Israel State Cup,2024,openfootball_world,16,2024-12-26,2024-12-30,AET=1;AET+PENS_SEPARATE=4;FT_90=11
+Soccer/Israel State Cup,2025,openfootball_world,14,2025-01-14,2025-04-22,AET+PENS_SEPARATE=1;FT_90=13
+Soccer/UEFA Conference League Qualifying,2021,schochastics_football_data,282,2021-07-06,2021-08-26,AET=10;FT_90=259;UNKNOWN_ET+PENS_SEPARATE=13
+Soccer/UEFA Conference League Qualifying,2022,schochastics_football_data,274,2022-07-05,2022-08-25,AET=8;FT_90=249;UNKNOWN_ET+PENS_SEPARATE=17
+Soccer/UEFA Conference League Qualifying,2023,schochastics_football_data,276,2023-07-12,2023-08-31,UNKNOWN_ET=276
+Soccer/UEFA Europa League,2012,schochastics_football_data,205,2012-02-14,2012-12-07,AET=1;FT_90=204
+Soccer/UEFA Europa League,2012,worldfootballr_fbref,205,2012-02-14,2012-12-07,AET=1;FT_90=204
+Soccer/UEFA Europa League,2013,schochastics_football_data,205,2013-02-14,2013-12-12,AET=2;FT_90=201;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League,2013,worldfootballr_fbref,205,2013-02-14,2013-12-12,AET=4;FT_90=201
+Soccer/UEFA Europa League,2014,schochastics_football_data,205,2014-02-20,2014-12-11,AET=1;FT_90=202;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League,2014,worldfootballr_fbref,205,2014-02-20,2014-12-11,AET=3;FT_90=202
+Soccer/UEFA Europa League,2015,schochastics_football_data,205,2015-02-19,2015-12-10,AET=1;FT_90=203;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2015,worldfootballr_fbref,205,2015-02-19,2015-12-10,AET=1;FT_90=203;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/UEFA Europa League,2016,schochastics_football_data,205,2016-02-16,2016-12-09,AET=1;FT_90=203;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2016,worldfootballr_fbref,205,2016-02-16,2016-12-09,AET=1;FT_90=203;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/UEFA Europa League,2017,schochastics_football_data,205,2017-02-16,2017-12-07,AET=3;FT_90=201;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2017,worldfootballr_fbref,205,2017-02-16,2017-12-07,AET=3;FT_90=201;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/UEFA Europa League,2018,schochastics_football_data,205,2018-02-13,2018-12-13,AET=2;FT_90=203
+Soccer/UEFA Europa League,2018,worldfootballr_fbref,205,2018-02-13,2018-12-13,AET=1;FT_90=204
+Soccer/UEFA Europa League,2019,schochastics_football_data,205,2019-02-12,2019-12-12,AET=2;FT_90=202;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2019,worldfootballr_fbref,205,2019-02-12,2019-12-12,AET=2;FT_90=202;UNKNOWN_ET+PENS_SEPARATE+SUSPECT_2ND_LEG_SCORE=1
+Soccer/UEFA Europa League Qualifying,2012,schochastics_football_data,272,2012-07-03,2012-08-30,AET=4;FT_90=264;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/UEFA Europa League Qualifying,2013,schochastics_football_data,274,2013-07-02,2013-08-30,AET=2;FT_90=264;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/UEFA Europa League Qualifying,2014,schochastics_football_data,278,2014-07-01,2014-08-28,AET=4;FT_90=269;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/UEFA Europa League Qualifying,2015,schochastics_football_data,270,2015-06-30,2015-08-27,AET=3;FT_90=265;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League Qualifying,2016,schochastics_football_data,263,2016-06-28,2016-08-25,AET=3;FT_90=253;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/UEFA Europa League Qualifying,2017,schochastics_football_data,268,2017-06-29,2017-08-24,AET=2;FT_90=263;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/UEFA Europa League Qualifying,2018,schochastics_football_data,314,2018-06-26,2018-08-30,AET=5;FT_90=304;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/UEFA Europa League Qualifying,2019,schochastics_football_data,314,2019-06-27,2019-08-29,AET=8;FT_90=302;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/UEFA Europa League Qualifying,2020,schochastics_football_data,157,2020-08-18,2020-10-01,AET=14;FT_90=127;UNKNOWN_ET+PENS_SEPARATE=16
+Soccer/UEFA Europa League Qualifying,2021,schochastics_football_data,36,2021-08-03,2021-08-26,AET=1;FT_90=33;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League Qualifying,2022,schochastics_football_data,34,2022-08-04,2022-08-25,FT_90=31;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/UEFA Europa League Qualifying,2023,schochastics_football_data,34,2023-08-08,2023-08-31,UNKNOWN_ET=34

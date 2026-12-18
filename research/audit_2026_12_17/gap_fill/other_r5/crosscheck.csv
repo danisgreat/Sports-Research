@@ -1,0 +1,25 @@
+scope,checked_source,date,side1,side2,score,against_source_id,against_date,against_side1,against_side2,against_score,result
+Baseball/CPBL,zhwiki 中華職棒23年,2012-10-13,Lamigo,統一,4-1,zhwiki_taiwan_series,2012-10-13,Lamigo桃猿,統一7-ELEVEn獅,4-1,AGREE
+Baseball/CPBL,zhwiki 中華職棒23年,2012-10-14,Lamigo,統一,6-4,zhwiki_taiwan_series,2012-10-14,Lamigo桃猿,統一7-ELEVEn獅,6-4,AGREE
+Baseball/CPBL,zhwiki 中華職棒23年,2012-10-16,統一,Lamigo,9-3,zhwiki_taiwan_series,2012-10-16,統一7-ELEVEn獅,Lamigo桃猿,9-3,AGREE
+Baseball/CPBL,zhwiki 中華職棒23年,2012-10-17,統一,Lamigo,5-7,zhwiki_taiwan_series,2012-10-17,統一7-ELEVEn獅,Lamigo桃猿,5-7,AGREE
+Baseball/CPBL,zhwiki 中華職棒23年,2012-10-18,統一,Lamigo,2-3,zhwiki_taiwan_series,2012-10-18,統一7-ELEVEn獅,Lamigo桃猿,2-3,AGREE
+Baseball/CPBL,zhwiki 中華職棒24年,2013-10-26,義大,統一,7-10,zhwiki_taiwan_series,2013-10-26,義大犀牛,統一7-ELEVEn獅,7-10,AGREE
+Baseball/CPBL,zhwiki 中華職棒24年,2013-10-27,義大,統一,2-4,zhwiki_taiwan_series,2013-10-27,義大犀牛,統一7-ELEVEn獅,2-4,AGREE
+Baseball/CPBL,zhwiki 中華職棒24年,2013-10-29,統一,義大,3-2,zhwiki_taiwan_series,2013-10-29,統一7-ELEVEn獅,義大犀牛,3-2,AGREE
+Baseball/CPBL,zhwiki 中華職棒24年,2013-10-30,統一,義大,9-2,zhwiki_taiwan_series,2013-10-30,統一7-ELEVEn獅,義大犀牛,9-2,AGREE
+Baseball/CPBL,zhwiki 中華職棒25年,2014-10-18,兄弟,Lamigo,0-3,zhwiki_taiwan_series,2014-10-18,中信兄弟,Lamigo桃猿,0-3,AGREE
+Baseball/CPBL,zhwiki 中華職棒25年,2014-10-19,兄弟,Lamigo,6-7,zhwiki_taiwan_series,2014-10-19,中信兄弟,Lamigo桃猿,6-7,AGREE
+Baseball/CPBL,zhwiki 中華職棒25年,2014-10-21,Lamigo,兄弟,8-2,zhwiki_taiwan_series,2014-10-21,Lamigo桃猿,中信兄弟,8-2,AGREE
+Baseball/CPBL,zhwiki 中華職棒25年,2014-10-22,Lamigo,兄弟,1-3,zhwiki_taiwan_series,2014-10-22,Lamigo桃猿,中信兄弟,1-3,AGREE
+Baseball/CPBL,zhwiki 中華職棒25年,2014-10-23,Lamigo,兄弟,8-3,zhwiki_taiwan_series,2014-10-23,Lamigo桃猿,中信兄弟,8-3,AGREE
+Tennis/UTR PTT Clemson Men,statshub 70891030,2026-04-21,"Pitts, Nathan","Yatsuk, Ivan",2-0,scores24,2026-04-21,"Pitts, Nathan",Ivan Yatsuk,2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 70898326,2026-04-22,"Pitts, Nathan","Gallagher, Gordon",0-2,scores24,2026-04-22,"Gallagher, Gordon","Pitts, Nathan",2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 71039216,2026-04-24,"Benoit, Joaquin","Nittmann, Yannic",2-1,scores24,2026-04-24,Joaquin Benoit,Yannic Nittmann,2-1,AGREE
+Tennis/UTR PTT Clemson Men,statshub 71040450,2026-04-24,"Edwards, Sam","Kemp, Harrison",1-2,scores24,2026-04-24,"Kemp, Harrison",Sam Edwards,2-1,AGREE
+Tennis/UTR PTT Clemson Men,statshub 71040608,2026-04-24,"Klyachkin, Niko","Gallagher, Gordon",0-2,scores24,2026-04-24,"Gallagher, Gordon","Klyachkin, Niko",2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 71040610,2026-04-24,"Gamble, Jon","Johnson, Cooper",2-0,scores24,2026-04-24,"Gamble, Jon","Johnson, Cooper",2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 73932994,2026-08-25,"Weaver, Vincent","Singh, Aryan Jit",2-0,scores24,2026-08-25,"Weaver, Vincent","Singh, Aryan Jit",2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 74172362,2026-08-30,"Benoit, Joaquin","Bladelius, Henrik",0-2,scores24,2026-08-30,Henrik Bladelius,Joaquin Benoit,2-0,AGREE
+Tennis/UTR PTT Clemson Men,statshub 74174364,2026-08-30,"Elbasnaly, Mostafa","Silva, Joao Luis",1-2,scores24,2026-08-30,"Silva, Joao Luis","Elbasnaly, Mostafa",2-1,AGREE
+Tennis/UTR PTT Clemson Men,statshub 74174536,2026-08-30,"Markov, Viktor","McEwan, William",2-0,scores24,2026-08-30,Viktor Markov,"McEwan, William",2-0,AGREE

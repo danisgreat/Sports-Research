@@ -1,0 +1,11 @@
+kind,scope,date,source_a,a,source_b,b
+HOME_AWAY_ORDER_DIFF,Rugby League/Men's Rugby League World Cup,2013-11-23,rlp_rlwc,England 18-20 New Zealand,wikipedia_rlwc,New Zealand 20-18 England
+HOME_AWAY_ORDER_DIFF,Rugby League/Men's Rugby League World Cup,2013-11-30,rlp_rlwc,Australia 34-2 New Zealand,wikipedia_rlwc,New Zealand 2-34 Australia
+SCORE_DIFF,Rugby League/NRL,2012-05-13,gh_uselessnrlstats,Cronulla Sutherland Sharks 12-10 Melbourne Storm,wikipedia_nrl,Cronulla-Sutherland Sharks 10-12 Melbourne Storm
+SCORE_DIFF,Rugby League/NRL,2012-05-13,rlp_nrl,Cronulla 12-10 Melbourne,wikipedia_nrl,Cronulla-Sutherland Sharks 10-12 Melbourne Storm
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2012-08-23,wikipedia_npc,wikipedia_npc/2012_ITM_Cup.wikitext away link target: Auckland (National Provincial Championship),wikipedia_npc,link label: Southland (row written with the link target; label kept in source_ref)
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2012-10-03,wikipedia_npc,wikipedia_npc/2012_ITM_Cup.wikitext away link target: Waikato (National Provincial Championship),wikipedia_npc,link label: Waiakto (row written with the link target; label kept in source_ref)
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2013-08-23,wikipedia_npc,wikipedia_npc/2013_ITM_Cup.wikitext away link target: Wellington (National Provincial Championship),wikipedia_npc,link label: Taranaki (row written with the link target; label kept in source_ref)
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2013-10-06,wikipedia_npc,wikipedia_npc/2013_ITM_Cup.wikitext away link target: Counties Manukau (National Provincial Championship),wikipedia_npc,link label: Counties Manuaku (row written with the link target; label kept in source_ref)
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2014-08-30,wikipedia_npc,wikipedia_npc/2014_ITM_Cup.wikitext home link target: Counties Manukau (National Provincial Championship),wikipedia_npc,link label: Counties Manuaku (row written with the link target; label kept in source_ref)
+LINK_LABEL_MISMATCH,Rugby Union/NPC,2015-09-27,wikipedia_npc,wikipedia_npc/2015_ITM_Cup.wikitext home link target: Canterbury (National Provincial Championship),wikipedia_npc,link label: Canterbruy (row written with the link target; label kept in source_ref)

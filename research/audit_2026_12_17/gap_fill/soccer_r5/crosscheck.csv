@@ -1,0 +1,4 @@
+scope,years,source_a,source_b,compared,agree,disagree,method
+Soccer/Israel U19 Elite Division,2026,sport5,one,144,144,0,date exact + home + away + score; one.co.il gives explicit home/away scores
+Soccer/Israel U19 Elite Division,2026,sport5,repo_P-074,1,1,0,repository settled record P-074
+Soccer/Mexico Liga Premier Serie A,2011-2017,ligamx,wiki_en,233,228,5,"liguilla boxes on en.wikipedia LPA season pages, matched by the cited report id; date within 1 day + score"

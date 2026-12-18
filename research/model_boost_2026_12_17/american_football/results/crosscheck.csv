@@ -1,0 +1,7 @@
+competition,source,checked_against,games_compared,games_agree
+NFL Preseason,espn_site_api,ngs_sched mirror,708,708
+NCAA,cfbfastR_cfb_data_espn_ids (mirror),espn_site_api (all FBS/FCS game days),15890,15878
+NCAA,espn_site_api (all FBS/FCS game days),events also in mirror,17217,15890
+NCAA,cfbfastR_cfb_data_espn_ids,CFBD mirror (cfbfastR-data),30371,30364
+CFL,cq_cfl,wikipedia_en (2016-2019),201,201
+NFL,nflverse_games,espn_site_api 2025-2026,493,493

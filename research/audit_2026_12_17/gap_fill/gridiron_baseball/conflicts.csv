@@ -1,0 +1,8 @@
+scope,date,home,away,source_a,score_a,source_b,score_b,kind,note
+Baseball/NPB,2018-08-31,tigers,baystars,dentearl_npb,,armstjc_npb,1-4,MISSING_IN_A,regular-season kind 1/2/26 game in armstjc_npb with no dentearl row on that date
+Baseball/NPB,2018-09-09,tigers,giants,dentearl_npb,,armstjc_npb,0-2,MISSING_IN_A,regular-season kind 1/2/26 game in armstjc_npb with no dentearl row on that date
+Baseball/NPB,2019-09-03,baystars,tigers,dentearl_npb,,armstjc_npb,0-0,MISSING_IN_A,regular-season kind 1/2/26 game in armstjc_npb with no dentearl row on that date
+Baseball/NPB,2020-07-09,marines,lions,dentearl_npb,,armstjc_npb,3-0,MISSING_IN_A,regular-season kind 1/2/26 game in armstjc_npb with no dentearl row on that date
+Baseball/NPB,2020-10-10,goldeneagles,lions,dentearl_npb,,armstjc_npb,0-0,MISSING_IN_A,regular-season kind 1/2/26 game in armstjc_npb with no dentearl row on that date
+Baseball/Mexico LMB,2025-05-15,QRO,TIG,pickgold_lmb,9-4,axelmora_lmb,9-4 on 2025-05-14,SCORE_OR_DATE,"gamePk=809177; no third source, no winner picked"
+Baseball/Mexico LMB,2026-04-25,Piratas de Campeche,Pericos de Puebla,pickgold_lmb,5-10,axelmora_lmb,3-12 on 2026-04-25,SCORE_OR_DATE,"gamePk=846560; no third source, no winner picked"

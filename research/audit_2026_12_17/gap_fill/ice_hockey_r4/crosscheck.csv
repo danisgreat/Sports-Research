@@ -1,0 +1,13 @@
+comparison,source_a,source_b,rows_a,rows_b,compared,agree,score_differs,home_away_swapped,a_not_found_in_b,b_not_matched,agree_pct
+"Liiga 2014-2015 (Flashscore vs liiga.fi official API, earlier pass)",flashscore_results,liiga_api_v2,467,467,467,467,0,0,0,0,100.00
+"Liiga 2017-2018 (Flashscore vs liiga.fi official API, earlier pass)",flashscore_results,liiga_api_v2,496,496,496,496,0,0,0,0,100.00
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",flashscore_results,wikipedia_en,19,19,19,8,0,11,0,0,42.11
+SHL 2011-12 regular season (Flashscore vs stats.swehockey.se),flashscore_results,swehockey_stats,330,330,330,330,0,0,0,0,100.00
+SHL 2012 playoffs (Flashscore vs stats.swehockey.se),flashscore_results,swehockey_stats,41,41,41,41,0,0,0,0,100.00
+"SHL 2012 playoffs (stats.swehockey.se vs Wikipedia, earlier pass)",swehockey_stats,wikipedia_en,41,41,41,41,0,0,0,0,100.00
+HockeyAllsvenskan 2011-12 regular season (stats.swehockey.se vs Flashscore),swehockey_stats,flashscore_results,364,364,364,363,0,1,0,0,99.73
+HockeyAllsvenskan 2012-13 regular season (stats.swehockey.se vs Flashscore),swehockey_stats,flashscore_results,364,364,364,364,0,0,0,0,100.00
+HockeyAllsvenskan 2013-14 regular season (stats.swehockey.se vs Flashscore),swehockey_stats,flashscore_results,364,364,364,364,0,0,0,0,100.00
+HockeyAllsvenskan 2014-15 regular season (stats.swehockey.se vs Flashscore),swehockey_stats,flashscore_results,364,364,364,364,0,0,0,0,100.00
+"HockeyAllsvenskan post-season 2012-2015 (stats.swehockey.se vs Flashscore ""Play Offs"")",swehockey_stats,flashscore_results,55,51,51,51,0,0,4,0,100.00
+"HockeyAllsvenskan post-season 2012 and 2015 (stats.swehockey.se vs Wikipedia, earlier pass)",swehockey_stats,wikipedia_en,31,16,16,16,0,0,15,0,100.00

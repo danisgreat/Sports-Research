@@ -1,0 +1,354 @@
+team_key,name,last_game,competitions,games,margin_att,margin_def,net_rating,team_home_edge,total_att,total_def
+15s:e5,South Africa,2026-11-29,Rugby World Cup|Tests|The Rugby Championship,497,10.023,-9.951,19.973,-0.024,5.988,-4.856
+15s:e8,New Zealand,2026-11-28,Rugby World Cup|Tests|The Rugby Championship,610,9.462,-8.844,18.306,0.279,5.026,-3.503
+15s:e1,England,2026-11-28,Rugby World Cup|Six Nations|Tests,769,10.432,-6.902,17.334,0.364,3.539,-1.73
+15s:e9,France,2026-11-29,Rugby World Cup|Six Nations|Tests,723,11.576,-4.204,15.78,0.284,4.142,-0.901
+15s:e25939,Hurricanes,2026-06-20,Super Rugby|Tests,336,10.51,-5.184,15.694,1.234,7.46,-3.555
+15s:e32,British and Irish Lions,2025-08-02,Tests,28,5.994,-9.068,15.063,-0.152,5.126,-7.679
+15s:nSaitama Wild Knights,Saitama Wild Knights,2026-12-12,Japan League One,175,7.197,-7.72,14.917,0.37,4.343,-4.63
+15s:e3,Ireland,2026-11-27,Rugby World Cup|Six Nations|Tests,716,5.611,-7.409,13.021,0.387,2.012,-2.218
+15s:e25924,Leinster,2026-12-12,Challenge Cup|Champions Cup|United Rugby Championship,537,4.817,-6.892,11.709,-0.27,3.708,-3.443
+15s:e289364,Botswana,2023-02-25,Tests,1,17.028,5.447,11.582,0.881,4.685,4.475
+15s:nKubota Spears,Kubota Spears,2026-12-13,Japan League One,172,3.306,-6.754,10.06,-0.137,2.506,-4.432
+15s:e25933,Canterbury,2026-10-26,NPC,238,4.439,-5.266,9.705,0.086,3.415,-3.071
+15s:e25953,Bulls,2026-12-12,Challenge Cup|Champions Cup|Super Rugby|United Rugby Championship,367,7.787,-1.834,9.621,0.413,5.124,-0.221
+15s:e25934,Chiefs,2026-06-20,Super Rugby|Tests,344,6.576,-2.858,9.434,0.369,5.082,-2.251
+15s:e25922,Stade Toulousain,2026-12-12,Challenge Cup|Champions Cup|Top 14,635,3.229,-5.181,8.409,-0.358,3.904,-2.209
+15s:e143737,Bordeaux Begles,2026-12-13,Challenge Cup|Champions Cup|Top 14,493,2.281,-5.438,7.719,0.586,2.823,-2.082
+15s:e25945,Taranaki,2026-10-18,NPC,219,3.278,-4.414,7.692,0.378,2.736,-2.899
+15s:nKobe Steelers,Kobe Steelers,2026-12-12,Japan League One,169,6.497,-1.18,7.677,-0.266,4.17,-0.792
+15s:e25918,Montpellier Herault,2026-12-12,Challenge Cup|Champions Cup|Top 14,600,0.783,-6.788,7.571,0.135,1.619,-3.216
+15s:e2,Scotland,2026-11-29,Rugby World Cup|Six Nations|Tests,710,4.809,-2.545,7.355,0.015,1.887,-0.4
+15s:e25962,Stormers,2026-12-13,Champions Cup|Super Rugby|Tests|United Rugby Championship,359,3.071,-4.051,7.122,0.314,2.501,-1.584
+15s:e25943,Otago,2026-10-16,NPC,219,5.237,-1.659,6.897,0.432,3.79,-0.772
+15s:cc:e25980,Griquas,2026-09-12,Currie Cup,197,3.858,-2.951,6.809,0.554,2.666,-2.169
+7s:nMontauban 7s,Montauban 7s,2026-02-07,SuperSevens,11,0.421,-6.344,6.765,0.531,0.735,-1.949
+15s:e25907,Northampton Saints,2026-12-11,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,621,6.222,-0.302,6.524,0.21,4.816,0.82
+15s:e25952,Glasgow Warriors,2026-12-11,Challenge Cup|Champions Cup|United Rugby Championship,494,0.87,-5.612,6.482,-0.051,1.168,-2.787
+15s:e289429,Denmark,2025-05-24,Tests,12,-0.475,-6.64,6.166,0.06,3.333,-5.665
+15s:e25936,Crusaders,2026-06-12,Super Rugby|Tests,351,5.481,-0.175,5.656,0.462,3.726,-0.513
+15s:e25961,Sharks,2026-12-12,Challenge Cup|Champions Cup|Super Rugby|Tests|United Rugby Championship,364,2.932,-2.669,5.601,0.343,2.025,-0.803
+15s:cc:e25969,Golden Lions,2025-09-20,Currie Cup,193,3.213,-2.107,5.32,1.033,2.569,-1.728
+15s:e6,Australia,2026-11-27,Rugby World Cup|Tests|The Rugby Championship,612,3.831,-1.075,4.907,0.338,1.234,0.885
+15s:e25942,Northland,2026-10-26,NPC,210,-0.395,-5.102,4.706,0.539,0.266,-2.894
+15s:e25903,Leicester Tigers,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,656,0.146,-4.482,4.628,0.09,1.18,-1.521
+15s:e270567,Pau,2026-12-11,Challenge Cup|Champions Cup|Pro D2|Top 14,388,3.954,-0.594,4.548,0.825,3.027,0.354
+15s:e289435,Finland,2025-05-10,Tests,11,6.181,2.037,4.144,0.0,6.688,-1.903
+15s:e25898,Bath Rugby,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,630,4.031,0.223,3.808,-0.577,3.71,0.026
+7s:nMonaco 7s,Monaco 7s,2026-08-29,SuperSevens,87,-0.705,-4.251,3.546,-0.241,1.534,-2.989
+15s:e289482,Austria,2025-05-03,Tests,6,5.519,2.339,3.18,0.39,6.932,-0.589
+15s:e25909,Saracens,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,641,0.865,-1.958,2.824,-0.334,1.552,-0.615
+15s:e289453,Barbados,2025-05-31,Tests,5,5.91,3.453,2.457,-0.088,5.819,-0.603
+15s:e10,Argentina,2026-11-29,Rugby World Cup|Tests|The Rugby Championship,327,0.642,-1.764,2.406,-0.0,0.484,0.328
+15s:e289434,Czechia,2026-09-19,Tests,15,2.826,0.544,2.282,0.0,1.711,-0.212
+15s:e25926,Ulster,2026-12-12,Challenge Cup|Champions Cup|United Rugby Championship,494,1.816,-0.462,2.278,-0.192,1.876,0.556
+15s:e25904,London Irish,2023-05-06,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,478,1.133,-1.142,2.276,0.267,2.078,-0.017
+15s:e289441,Sweden,2025-04-12,Tests,14,1.623,-0.571,2.194,-0.063,2.374,-0.56
+15s:e276689,Jaguares,2020-03-07,Super Rugby,72,0.459,-1.525,1.984,0.118,0.843,-1.371
+15s:e25941,North Harbour,2026-10-10,NPC,203,2.446,0.523,1.923,0.373,2.038,0.836
+15s:e25932,Blues,2026-06-13,Super Rugby|Tests,331,2.162,0.298,1.863,-0.123,2.003,-0.354
+15s:e25900,Gloucester Rugby,2026-12-13,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,636,0.117,-1.737,1.854,0.518,0.425,0.292
+15s:e25925,Munster,2026-12-12,Challenge Cup|Champions Cup|United Rugby Championship,511,-3.924,-5.679,1.756,-0.241,-1.173,-2.484
+15s:e25937,Hawke's Bay,2026-10-10,NPC,226,0.663,-0.936,1.599,-0.144,1.293,-0.397
+15s:e25899,Bristol Rugby,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,352,-1.197,-2.743,1.546,-0.018,0.906,-0.097
+15s:e119318,La Rochelle,2026-12-12,Challenge Cup|Champions Cup|Pro D2|Top 14,474,-2.559,-4.008,1.449,-0.333,-0.26,-1.487
+15s:e289440,Ukraine,2025-04-12,Tests,11,9.62,8.491,1.129,0.0,6.853,1.997
+15s:e25946,Tasman,2026-10-09,NPC,223,2.066,1.111,0.955,0.131,1.91,0.505
+15s:e289351,Chicago Hounds,2026-06-22,Major League Rugby,62,4.289,3.423,0.866,0.851,5.143,-0.029
+15s:cc:e25961,Sharks,2024-09-21,Currie Cup,16,-4.605,-5.401,0.796,0.0,-2.742,-3.846
+15s:e289361,Poland,2026-11-24,Tests,7,-3.251,-4.032,0.781,0.0,-0.787,-0.999
+15s:e230,Emerging Springboks,2021-07-14,Tests,1,-9.244,-9.958,0.714,0.412,-4.352,3.967
+7s:nFrench Barbarians 7s,French Barbarians 7s,2026-08-29,SuperSevens,71,-1.549,-2.035,0.486,0.1,1.12,-1.61
+15s:e25986,Toulon,2026-12-12,Challenge Cup|Champions Cup|Top 14,615,-2.878,-3.334,0.456,0.206,-0.437,-0.751
+15s:nShizuoka Blue Revs,Shizuoka Blue Revs,2026-12-13,Japan League One,162,2.307,1.987,0.319,-0.0,1.567,0.923
+15s:e25923,Connacht,2026-12-13,Challenge Cup|Champions Cup|United Rugby Championship,477,0.658,0.359,0.298,-0.498,1.501,0.456
+15s:e25931,Bay of Plenty,2026-10-04,NPC,215,-1.99,-2.273,0.283,-0.095,-0.312,-1.582
+15s:nTokyo Sungoliath,Tokyo Sungoliath,2026-12-12,Japan League One,177,1.374,1.273,0.1,-0.138,1.339,0.602
+15s:e116227,Exeter Chiefs,2026-12-13,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,495,-1.439,-1.207,-0.233,-0.727,0.037,-0.366
+7s:nBordeaux Begles 7s,Bordeaux Begles 7s,2026-08-29,SuperSevens,68,-3.479,-3.092,-0.387,-0.115,0.114,-1.904
+15s:cc:e25958,Lions,2026-09-06,Currie Cup,15,1.052,1.472,-0.42,-0.29,1.229,1.417
+15s:nToyota Verblitz,Toyota Verblitz,2026-12-12,Japan League One,162,0.706,1.141,-0.435,0.0,0.44,0.843
+15s:n(BP) Biarritz,(BP) Biarritz,2014-11-22,Pro D2,2,3.557,4.018,-0.461,0.015,1.347,3.346
+15s:e143736,Lyon,2026-12-12,Challenge Cup|Champions Cup|Pro D2|Top 14,417,0.487,1.092,-0.604,0.047,1.016,1.804
+15s:e4,Wales,2026-11-28,Rugby World Cup|Six Nations|Tests,728,-0.658,0.092,-0.75,0.337,-0.511,0.948
+15s:nBlack Rams Tokyo,Black Rams Tokyo,2026-12-12,Japan League One,163,-1.664,-0.893,-0.771,-0.0,-0.766,-0.438
+15s:e25901,Harlequins,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,615,-1.383,-0.547,-0.835,0.257,0.269,0.543
+15s:e99855,Racing 92,2026-12-13,Challenge Cup|Champions Cup|Top 14,573,-0.77,0.542,-1.312,0.01,1.097,1.009
+15s:e25921,Stade Francais Paris,2026-12-11,Challenge Cup|Champions Cup|Top 14,598,-1.808,-0.496,-1.312,-0.199,0.34,0.311
+15s:e25917,Clermont Auvergne,2026-12-12,Challenge Cup|Champions Cup|Top 14,619,-2.782,-1.446,-1.336,-0.047,-0.502,0.05
+15s:e25927,Benetton Treviso,2026-12-12,Challenge Cup|Champions Cup|United Rugby Championship,433,-3.089,-1.406,-1.684,0.185,-0.631,0.31
+15s:e25947,Waikato,2026-10-11,NPC,219,0.363,2.105,-1.741,-0.095,0.655,1.217
+15s:e25889,Brumbies,2026-06-05,Super Rugby|Tests,338,-0.486,1.724,-2.21,-0.681,0.431,0.589
+15s:cc:e113636,Pumas,2026-09-12,Currie Cup,152,-1.895,0.386,-2.281,-0.203,-0.284,-0.397
+15s:e25908,Sale Sharks,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,623,-2.376,-0.013,-2.363,-0.369,-0.423,0.864
+15s:e25951,Edinburgh,2026-12-13,Challenge Cup|Champions Cup|United Rugby Championship,482,-4.166,-1.724,-2.442,-0.037,-1.368,-0.191
+15s:cc:e25976,Blue Bulls,2025-09-06,Currie Cup,196,-0.844,1.679,-2.523,-0.246,0.903,0.389
+15s:cc:e169,Natal Sharks,2022-06-10,Currie Cup,165,-3.889,-1.082,-2.806,-0.434,-1.398,-1.229
+15s:e25965,Cardiff Blues,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|United Rugby Championship,518,-4.711,-1.867,-2.844,-0.364,-1.516,-0.237
+15s:e25958,Lions,2026-12-12,Challenge Cup|Champions Cup|Super Rugby|Tests|United Rugby Championship,312,-1.417,1.581,-2.998,0.023,0.338,1.535
+15s:cc:e25956,Free State Cheetahs,2025-09-13,Currie Cup,183,-3.244,-0.134,-3.11,-0.16,-0.746,-1.149
+15s:e29,Uruguay,2025-11-22,Rugby World Cup|Tests,51,-2.857,0.288,-3.145,0.0,0.775,-0.751
+15s:nToshiba Brave Lupus,Toshiba Brave Lupus,2026-12-12,Japan League One,172,-2.172,1.022,-3.194,-0.0,-0.069,0.184
+15s:e25912,Bayonne,2026-12-12,Challenge Cup|Champions Cup|Pro D2|Top 14,509,-1.611,1.777,-3.389,0.065,-0.203,2.177
+15s:cc:e25955,Cheetahs,2026-09-06,Currie Cup,22,1.304,4.775,-3.471,0.094,2.315,3.181
+15s:n(BP) Perpignan,(BP) Perpignan,2014-11-16,Pro D2,2,-3.759,-0.114,-3.645,0.427,-1.027,3.566
+15s:e182,Queensland Reds,2026-06-06,Super Rugby|Tests,328,-2.61,1.276,-3.887,-0.03,-0.687,0.628
+7s:nStade Toulousain 7s,Stade Toulousain 7s,2026-08-29,SuperSevens,55,-2.27,1.869,-4.14,-0.046,0.85,-0.129
+15s:nYokohama Eagles,Yokohama Eagles,2026-12-13,Japan League One,167,-3.085,1.085,-4.171,-0.0,-0.957,0.364
+15s:e25930,Auckland,2026-10-01,NPC,213,-1.507,2.677,-4.184,-0.087,-0.357,2.078
+15s:e289353,Mexico,2026-04-10,Tests,8,-1.005,3.266,-4.271,0.0,1.18,0.987
+15s:e289516,Sri Lanka,2025-04-19,Tests,3,-1.249,3.464,-4.713,0.0,2.127,1.502
+15s:e289754,First Nations & Pasifika XV,2025-07-22,Tests,1,-7.499,-2.214,-5.285,0.323,-3.887,5.21
+15s:e289243,Chile,2025-11-22,Rugby World Cup|Tests,30,-4.843,0.451,-5.294,0.106,-0.15,-1.024
+15s:e289489,Tunisia,2026-11-24,Tests,4,-5.539,0.155,-5.694,0.405,-2.594,-0.439
+15s:e25920,Perpignan,2026-12-13,Challenge Cup|Champions Cup|Pro D2|Top 14,497,-3.296,2.537,-5.833,0.257,-1.526,2.174
+15s:e25968,Ospreys,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|United Rugby Championship,517,-4.311,1.528,-5.839,-0.493,-1.464,1.262
+15s:e289356,Zimbabwe,2024-11-16,Tests,5,-5.324,0.531,-5.854,0.0,0.322,0.454
+15s:e25967,Dragons,2026-12-13,Anglo-Welsh Cup|Challenge Cup|Champions Cup|United Rugby Championship,507,-3.7,2.385,-6.085,0.108,-1.354,2.381
+15s:e25935,Counties Manukau,2026-10-03,NPC,203,-2.212,3.951,-6.163,-0.17,-0.384,2.65
+15s:e25893,Western Force,2026-05-30,Super Rugby|Tests,266,-3.422,2.817,-6.239,-0.156,-1.773,1.838
+15s:e167303,Grenoble,2020-03-05,Challenge Cup|Pro D2|Top 14,252,-5.384,0.962,-6.346,0.184,-0.724,0.095
+15s:e25905,Wasps,2023-01-29,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,537,-4.001,2.432,-6.432,-0.388,-0.122,0.935
+15s:n(BP) Carcassonne,(BP) Carcassonne,2014-10-12,Pro D2,1,-1.736,4.763,-6.499,0.305,-1.691,5.837
+15s:e289445,Moldova,2025-05-24,Tests,9,-8.12,-1.556,-6.565,0.0,-1.449,-1.752
+15s:e25966,Scarlets,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|United Rugby Championship,514,-2.104,4.741,-6.845,-0.098,-0.483,2.795
+15s:e25916,Castres Olympique,2026-12-12,Challenge Cup|Champions Cup|Top 14,585,-6.64,0.391,-7.031,-0.158,-2.482,1.19
+15s:e289337,Vannes,2026-12-13,Challenge Cup|Pro D2|Top 14,158,-4.182,2.874,-7.056,0.097,-1.631,3.723
+15s:e25938,Highlanders,2026-05-23,Super Rugby|Tests,325,-4.867,2.267,-7.134,-0.286,-2.494,1.342
+7s:nRacing 92 7s,Racing 92 7s,2026-08-28,SuperSevens,66,-7.472,-0.225,-7.247,-0.049,-1.986,-0.666
+15s:n(BP) Pau,(BP) Pau,2014-11-09,Pro D2,4,-5.956,1.335,-7.291,0.281,-0.709,2.72
+15s:e227,New South Wales Waratahs,2026-05-30,Super Rugby|Tests,327,-4.582,2.756,-7.338,-0.142,-2.462,1.639
+15s:e289541,Colombia,2025-11-08,Tests,5,1.485,9.026,-7.541,0.059,4.174,2.871
+15s:e289443,Switzerland,2026-11-21,Tests,11,-5.44,2.161,-7.602,0.0,-0.171,-0.183
+15s:nColomiers,Colomiers,2020-03-06,Pro D2,155,-6.752,0.862,-7.613,0.359,-1.402,-0.893
+15s:e289211,Spain,2025-11-22,Tests,24,-2.501,5.168,-7.669,-0.052,-0.032,1.473
+15s:e289271,Austin Gilgronis,2022-06-04,Major League Rugby,53,-6.555,1.209,-7.764,0.726,-0.562,-2.352
+15s:e289448,Latvia,2025-04-26,Tests,10,-9.127,-1.321,-7.807,-0.021,-0.756,-1.894
+15s:e289773,California Legion,2026-06-22,Major League Rugby,114,-1.533,6.451,-7.984,0.316,2.228,1.892
+15s:nMie Heat,Mie Heat,2026-12-12,Japan League One,102,-4.527,3.481,-8.008,0.025,-2.523,2.828
+7s:nClermont 7s,Clermont 7s,2026-08-29,SuperSevens,52,-5.711,2.435,-8.146,-0.017,-0.548,0.211
+15s:e289323,LA Giltinis,2022-06-05,Major League Rugby,34,-5.506,2.69,-8.196,-0.095,0.932,-1.274
+7s:nRC Toulonnais 7s,RC Toulonnais 7s,2026-08-28,SuperSevens,54,-8.433,-0.176,-8.257,0.105,-3.164,-0.442
+15s:e15,Samoa,2025-09-27,Rugby World Cup|Tests,50,-4.5,3.782,-8.282,-0.047,-1.143,0.948
+15s:e81,Georgia,2025-11-22,Rugby World Cup|Tests,62,-4.744,3.646,-8.39,-0.065,-1.164,0.777
+15s:nBiarritz,Biarritz,2020-03-06,Pro D2,126,-5.985,2.45,-8.434,-0.381,-0.123,0.666
+15s:e25940,Manawatu,2026-10-03,NPC,209,-2.286,6.169,-8.455,0.376,-1.204,4.676
+15s:cc:nSharks (Currie Cup),Sharks (Currie Cup),2025-09-05,Currie Cup,18,-8.297,0.305,-8.602,0.187,-4.255,0.484
+7s:nLyon 7s,Lyon 7s,2026-08-29,SuperSevens,44,-4.27,4.516,-8.786,0.102,0.324,1.837
+15s:e14,Fiji,2026-11-27,Rugby World Cup|Tests,68,-4.411,4.447,-8.858,-0.0,-2.039,2.754
+15s:e289273,Houston SaberCats,2025-06-28,Major League Rugby,105,-5.492,3.606,-9.098,-0.006,0.282,-0.08
+15s:cc:e25977,Boland Cavaliers,2026-08-30,Currie Cup,45,-5.388,3.79,-9.178,0.015,-2.979,1.338
+7s:nSection Paloise 7s,Section Paloise 7s,2026-08-29,SuperSevens,76,-7.914,1.324,-9.238,-0.021,-1.287,-0.353
+15s:nNevers,Nevers,2020-03-06,Pro D2,83,-6.0,3.306,-9.306,-0.133,-0.729,0.637
+15s:e289436,Malta,2025-04-05,Tests,7,-10.103,-0.583,-9.52,-0.131,-2.272,-1.577
+15s:e25910,Worcester Warriors,2022-09-24,Anglo-Welsh Cup|Challenge Cup|Premiership,440,-4.429,5.142,-9.571,0.25,-1.776,3.43
+7s:nVannes 7s,Vannes 7s,2026-08-29,SuperSevens,17,-7.777,1.813,-9.59,-0.214,-2.518,0.741
+15s:e289267,Belgium,2026-10-31,Tests,9,-7.498,2.247,-9.746,0.029,-1.017,-0.542
+15s:cc:e25964,Western Province,2025-09-06,Currie Cup,199,-5.163,4.743,-9.906,-0.228,-2.03,2.103
+15s:e289430,Andorra,2025-04-05,Tests,10,-8.892,1.039,-9.931,-0.0,-1.62,-0.823
+15s:e190153,Oyonnax,2024-06-08,Challenge Cup|Champions Cup|Pro D2|Top 14,244,-5.581,4.406,-9.987,-0.291,-2.845,4.627
+15s:nSagamihara DynaBoars,Sagamihara DynaBoars,2026-12-13,Japan League One,88,-5.618,4.676,-10.294,-0.087,-2.64,3.011
+15s:nStade Aurillacois,Stade Aurillacois,2016-06-04,Pro D2,2,-8.071,2.439,-10.51,0.208,-3.095,4.796
+15s:e289272,Seattle Seawolves,2026-06-15,Major League Rugby,121,-3.195,7.321,-10.515,0.037,1.278,2.295
+7s:nRC Toulonnais,RC Toulonnais,2025-08-30,SuperSevens,2,-13.984,-3.371,-10.613,0.332,-5.533,4.586
+15s:e25955,Cheetahs,2026-12-13,Challenge Cup|Super Rugby|United Rugby Championship,252,-6.591,4.049,-10.64,-0.057,-2.075,2.337
+15s:e25981,Mont-de-Marsan,2026-05-31,Challenge Cup|Pro D2|Top 14,227,-6.024,4.687,-10.711,-0.0,-0.795,1.88
+15s:n(BP) Agen,(BP) Agen,2014-10-04,Pro D2,3,-3.554,7.276,-10.83,0.409,-0.214,5.362
+15s:e289431,Serbia,2025-05-10,Tests,8,-6.864,4.137,-11.001,0.06,-0.952,0.441
+15s:e289338,Fijian Drua,2026-05-29,Super Rugby,72,-4.751,6.277,-11.028,0.037,-3.104,4.426
+15s:e289444,Israel,2025-04-05,Tests,4,-6.444,4.729,-11.172,-0.0,-1.269,0.733
+15s:e289278,Utah Warriors,2025-06-22,Major League Rugby,102,-3.066,8.179,-11.244,-0.012,1.565,3.063
+7s:e289224,Fiji 7s,2024-07-27,Olympic Sevens,12,-5.851,5.527,-11.378,0.163,-0.293,0.66
+15s:e25894,Melbourne Rebels,2024-06-08,Super Rugby,213,-3.347,8.033,-11.38,-0.004,-1.304,5.031
+15s:e25944,Southland,2026-10-02,NPC,211,-5.585,5.834,-11.418,0.339,-2.904,3.817
+7s:e289215,France 7s,2024-07-27,Olympic Sevens,12,-10.827,0.605,-11.432,0.122,-3.561,-2.842
+15s:cc:nSharks XV,Sharks XV,2026-08-28,Currie Cup,7,-6.404,5.143,-11.547,0.382,-3.802,5.234
+15s:n(BP) Colomiers,(BP) Colomiers,2014-11-15,Pro D2,2,-8.785,2.874,-11.66,0.387,-2.483,4.451
+7s:nLa Rochelle 7s,La Rochelle 7s,2026-08-28,SuperSevens,54,-9.177,2.674,-11.851,0.187,-3.084,0.106
+15s:e25915,Brive,2023-05-28,Challenge Cup|Champions Cup|Pro D2|Top 14,440,-8.103,4.141,-12.244,-0.189,-4.453,3.416
+15s:e25975,Montauban,2024-06-02,Challenge Cup|Champions Cup|Pro D2|Top 14,188,-8.438,3.815,-12.253,-0.0,-2.128,1.065
+15s:e27,Portugal,2025-11-22,Rugby World Cup|Tests,29,-2.947,9.343,-12.291,0.343,-0.103,3.454
+15s:nAurillac,Aurillac,2025-06-01,Pro D2,154,-7.513,4.878,-12.391,-0.0,-0.77,1.33
+15s:nBéziers,Béziers,2020-03-06,Pro D2,154,-9.75,2.728,-12.478,-0.603,-2.847,0.446
+15s:e20,Italy,2026-11-27,Rugby World Cup|Six Nations|Tests,311,-8.624,3.915,-12.539,-0.34,-3.07,1.65
+15s:nSoyaux Angoulême,Soyaux Angoulême,2020-03-06,Pro D2,101,-9.277,3.342,-12.619,-0.628,-2.631,0.84
+7s:nMontpellier 7s,Montpellier 7s,2026-08-28,SuperSevens,50,-8.639,4.072,-12.71,-0.753,-2.086,0.87
+15s:e289268,Hong Kong,2026-10-31,Tests,18,-7.094,5.869,-12.964,-0.0,0.193,0.497
+7s:nAviron Bayonnais 7s,Aviron Bayonnais 7s,2026-08-28,SuperSevens,46,-7.542,5.477,-13.019,-0.161,-2.242,2.152
+7s:nBiarritz Olympique 7s,Biarritz Olympique 7s,2021-11-13,SuperSevens,13,-9.271,3.87,-13.141,-0.044,-2.316,1.427
+15s:e289310,New England Free Jacks,2026-06-07,Major League Rugby,103,-8.915,4.317,-13.232,-0.225,-1.78,0.05
+7s:e289334,Ireland 7s,2024-07-27,Olympic Sevens,6,-13.515,0.075,-13.59,0.265,-4.593,1.668
+15s:e289312,RFCLA,2025-06-16,Major League Rugby,88,-4.798,8.825,-13.623,-0.02,0.057,3.121
+15s:e289439,Croatia,2026-04-10,Tests,15,-4.959,8.721,-13.68,-0.15,-0.948,3.227
+15s:e25906,Newcastle Falcons,2026-12-12,Anglo-Welsh Cup|Challenge Cup|Champions Cup|Premiership,546,-5.272,8.444,-13.716,0.403,-3.019,6.233
+7s:e289220,New Zealand 7s,2024-07-27,Olympic Sevens,11,-10.279,3.462,-13.741,0.291,-5.016,-0.808
+15s:e25948,Wellington,2026-10-04,NPC,228,-1.994,11.87,-13.864,-0.884,-0.449,6.724
+15s:e23,Japan,2026-11-28,Rugby World Cup|Tests,86,-5.617,8.341,-13.958,0.288,-3.279,5.935
+15s:e289275,Rugby New York Ironworkers,2023-06-25,Major League Rugby,74,-6.594,7.487,-14.08,0.243,-0.01,1.88
+15s:e289352,Cayman Islands,2025-06-14,Tests,6,-7.344,7.042,-14.386,-0.079,-1.222,0.36
+15s:n(BP) Massy,(BP) Massy,2014-11-23,Pro D2,3,-8.402,6.193,-14.595,0.231,-1.481,3.42
+15s:cc:nStormers XXIII,Stormers XXIII,2026-08-28,Currie Cup,7,-10.989,3.71,-14.699,0.489,-6.038,4.773
+7s:nUSA Perpignan 7s,USA Perpignan 7s,2026-08-28,SuperSevens,41,-8.737,6.179,-14.916,-0.178,-1.951,2.251
+15s:e289452,Trinidad and Tobago,2025-06-21,Tests,5,-9.52,5.454,-14.973,0.147,-2.794,2.588
+15s:nCarcassonne,Carcassonne,2020-03-06,Pro D2,151,-8.306,6.773,-15.079,-0.104,-2.149,3.244
+7s:e289216,South Africa 7s,2024-07-27,Olympic Sevens,12,-12.319,2.837,-15.156,-0.049,-4.851,-1.717
+15s:e25913,Biarritz Olympique,2022-06-05,Challenge Cup|Champions Cup|Top 14,240,-7.173,8.011,-15.183,-0.624,-4.561,7.38
+15s:e16,Tonga,2025-11-23,Rugby World Cup|Tests,54,-9.453,6.236,-15.689,-0.0,-3.094,2.761
+15s:nBéziers (BP),Béziers (BP),2014-10-19,Pro D2,1,-8.697,7.025,-15.722,0.0,-3.264,6.589
+15s:nDax (BP),Dax (BP),2014-11-29,Pro D2,2,-11.523,4.404,-15.927,0.0,-2.987,3.947
+15s:e11,United States of America,2025-11-15,Rugby World Cup|Tests,63,-6.952,9.022,-15.975,-0.0,-1.925,3.262
+15s:e167124,Zebre,2026-12-13,Challenge Cup|Champions Cup|United Rugby Championship,352,-7.555,8.469,-16.024,-0.546,-3.315,5.048
+15s:e289270,Nola Gold,2025-06-07,Major League Rugby,102,-7.676,8.413,-16.089,0.159,-1.479,2.741
+15s:nUrayasu D-Rocks,Urayasu D-Rocks,2026-12-12,Japan League One,130,-5.492,10.625,-16.117,-0.0,-2.747,5.983
+15s:n(BP) Aurillac,(BP) Aurillac,2014-11-08,Pro D2,3,-11.567,4.609,-16.176,0.157,-2.649,4.708
+15s:e289426,Turkey,2025-04-12,Tests,6,-8.347,8.021,-16.368,-0.258,-1.804,2.526
+15s:e289841,Old Glory DC,2026-06-16,Major League Rugby,95,-7.887,8.565,-16.452,-0.068,-1.603,3.611
+15s:nMonbautan,Monbautan,2016-10-28,Pro D2,1,-17.803,-1.271,-16.532,0.164,-4.525,4.405
+15s:e289322,Dallas Jackals,2024-07-28,Major League Rugby,50,-6.494,10.054,-16.548,0.179,-1.452,5.216
+15s:nProvence,Provence,2026-06-14,Pro D2,53,-8.212,8.427,-16.639,-0.245,-2.165,5.038
+15s:e289319,Moana Pasifika,2026-05-30,Super Rugby,69,-5.146,11.544,-16.69,-0.796,-2.916,7.824
+15s:nRed Hurricanes Osaka,Red Hurricanes Osaka,2022-04-22,Japan League One,67,-12.199,4.728,-16.928,-0.34,-6.138,3.198
+15s:nCarcassonne (BP),Carcassonne (BP),2014-11-29,Pro D2,3,-15.185,1.764,-16.949,0.0,-4.305,2.798
+15s:n(BP) Montauban,(BP) Montauban,2014-11-29,Pro D2,5,-11.66,5.381,-17.042,0.124,-2.535,3.541
+15s:e289483,Luxembourg,2025-04-05,Tests,10,-7.632,9.713,-17.345,-0.389,-2.043,4.158
+15s:nSoyaux-Angoulême,Soyaux-Angoulême,2019-01-13,Pro D2,11,-12.08,5.448,-17.528,0.323,-5.29,4.012
+15s:e289490,Miami Sharks,2025-06-15,Major League Rugby,31,-11.034,6.672,-17.706,0.426,-4.44,2.539
+15s:nAgen (BP),Agen (BP),2014-09-07,Pro D2,2,-7.364,10.438,-17.802,0.0,-3.401,7.122
+7s:e289214,Australia 7s,2024-07-27,Olympic Sevens,12,-12.337,5.494,-17.831,0.015,-4.7,0.44
+15s:nToyota Industries Shuttles Aichi,Toyota Industries Shuttles Aichi,2021-04-17,Japan League One,68,-8.272,9.566,-17.838,-0.083,-2.321,4.034
+15s:e289437,Bulgaria,2025-05-10,Tests,9,-8.095,9.906,-18.001,0.162,-1.918,2.793
+15s:e289460,Black Lion,2026-12-12,Challenge Cup,14,-12.111,5.937,-18.048,-0.162,-5.699,3.999
+15s:n(BP) Bourgoin,(BP) Bourgoin,2014-10-19,Pro D2,2,-12.445,5.909,-18.354,0.224,-3.219,5.408
+15s:nMassy (BP),Massy (BP),2014-09-13,Pro D2,1,-10.445,8.001,-18.445,0.0,-3.649,6.602
+15s:e289427,Slovenia,2025-04-26,Tests,10,-7.296,11.26,-18.555,0.047,0.831,2.051
+15s:e289521,Jamaica,2025-05-03,Tests,3,-9.208,9.427,-18.635,-0.0,-2.07,3.789
+15s:nPerpignan (BP),Perpignan (BP),2014-11-23,Pro D2,4,-13.164,5.693,-18.857,0.0,-4.428,5.103
+15s:e25970,Southern Kings,2020-03-01,Super Rugby|United Rugby Championship,101,-6.154,12.968,-19.122,-0.066,-2.729,9.334
+15s:nMont-de-Marsan (BP),Mont-de-Marsan (BP),2014-10-05,Pro D2,2,-11.731,7.461,-19.192,0.0,-3.951,6.168
+7s:nStade Francais Paris 7s,Stade Francais Paris 7s,2026-08-28,SuperSevens,52,-11.857,7.592,-19.449,-0.141,-4.053,2.285
+15s:nMassy,Massy,2019-05-05,Pro D2,69,-12.351,7.231,-19.581,-1.046,-5.071,3.714
+15s:e25973,Dax,2018-04-15,Challenge Cup|Pro D2|Top 14,136,-10.8,9.003,-19.803,-0.425,-3.439,5.0
+15s:e289542,Venezuela,2024-09-29,Tests,2,-19.093,0.769,-19.862,0.016,-6.303,6.65
+15s:nBourg-en-Bresse,Bourg-en-Bresse,2019-05-05,Pro D2,60,-10.718,9.199,-19.917,1.141,-4.248,5.542
+15s:nNissa,Nissa,2026-05-31,Pro D2,1,-9.289,10.651,-19.94,0.12,-3.118,6.998
+15s:e289442,Lithuania,2025-03-29,Tests,14,-10.783,9.188,-19.971,-0.301,-3.156,3.619
+15s:nGreen Rockets Tokatsu,Green Rockets Tokatsu,2023-04-22,Japan League One,112,-9.516,10.714,-20.23,-0.495,-5.329,7.118
+15s:e12,Romania,2025-11-22,Rugby World Cup|Tests,53,-10.313,10.144,-20.457,0.028,-2.984,3.65
+15s:e25902,Yorkshire Carnegie,2011-05-07,Anglo-Welsh Cup|Challenge Cup|Premiership,120,-11.53,9.083,-20.614,-0.236,-4.113,3.719
+15s:e25974,Albi,2017-05-07,Challenge Cup|Pro D2|Top 14,105,-10.334,10.359,-20.693,-0.135,-2.743,5.298
+15s:nRouen,Rouen,2020-03-06,Pro D2,23,-14.243,6.496,-20.739,-0.276,-7.118,4.532
+15s:e289428,Cyprus,2025-04-05,Tests,4,-11.507,9.253,-20.76,-0.056,-2.759,3.176
+15s:e25,Canada,2026-09-05,Rugby World Cup|Tests,56,-9.252,11.599,-20.851,0.0,-2.498,3.908
+15s:nSanyo Wild Knights,Sanyo Wild Knights,2012-02-26,Japan League One,3,-5.441,15.459,-20.9,0.161,-1.326,6.847
+15s:e289324,Netherlands,2024-11-16,Tests,3,-13.498,7.57,-21.068,0.12,-3.312,2.399
+15s:nAlbi (BP),Albi (BP),2014-10-04,Pro D2,1,-18.12,3.205,-21.325,0.0,-4.935,5.791
+15s:nHino Red Dolphins,Hino Red Dolphins,2021-04-25,Japan League One,26,-9.368,12.009,-21.377,-0.041,-3.524,7.524
+15s:nTarbes,Tarbes,2014-11-29,Pro D2,40,-9.839,11.545,-21.384,0.018,-3.234,4.8
+15s:nTarbes (BP),Tarbes (BP),2014-11-01,Pro D2,2,-12.157,9.325,-21.482,0.0,-3.546,7.023
+15s:nNarbonne,Narbonne,2024-06-02,Pro D2,104,-10.681,11.149,-21.83,-0.01,-3.234,5.49
+7s:e289532,Samoa 7s,2024-07-27,Olympic Sevens,5,-16.085,5.897,-21.982,0.08,-4.96,4.029
+7s:e289223,Argentina 7s,2024-07-27,Olympic Sevens,10,-12.993,9.197,-22.19,-0.134,-4.238,2.039
+15s:e289520,Bermuda,2025-06-14,Tests,4,-18.238,4.159,-22.397,0.0,-5.256,2.489
+15s:e289210,Kenya,2024-11-16,Tests,12,-13.617,9.132,-22.749,-0.048,-3.3,1.682
+15s:nHanazono Liners,Hanazono Liners,2024-05-05,Japan League One,94,-7.109,15.709,-22.818,0.228,-4.367,11.925
+15s:e289454,Korea Republic,2024-11-16,Tests,6,-12.189,11.044,-23.232,0.1,-2.102,3.57
+15s:nNarbonne (BP),Narbonne (BP),2014-08-30,Pro D2,1,-20.188,3.128,-23.316,0.0,-5.309,5.531
+15s:e289540,Peru,2025-10-18,Tests,4,-16.222,7.129,-23.351,-0.0,-3.52,3.361
+15s:e289425,Bosnia-Herzegovina,2025-04-26,Tests,9,-10.005,13.453,-23.458,0.259,0.409,2.961
+15s:e276691,Sunwolves,2020-03-14,Super Rugby,68,-7.63,15.952,-23.582,-0.19,-3.569,9.467
+7s:e289222,USA 7s,2024-07-27,Olympic Sevens,11,-16.484,7.471,-23.955,0.04,-7.369,2.149
+7s:nCastres Olympique 7s,Castres Olympique 7s,2026-08-28,SuperSevens,39,-10.528,13.476,-24.004,-0.24,-3.873,6.465
+15s:e289492,Anthem Rugby Carolina,2026-06-06,Major League Rugby,41,-9.103,14.942,-24.045,-0.161,-3.453,8.569
+15s:cc:nBulls XV,Bulls XV,2026-08-28,Currie Cup,7,-5.364,18.958,-24.321,-0.099,-3.71,12.524
+15s:nBourgoin (BP),Bourgoin (BP),2014-09-20,Pro D2,1,-15.696,8.709,-24.405,0.0,-4.108,6.867
+15s:e25911,Agen,2021-06-05,Challenge Cup|Pro D2|Top 14,317,-12.031,12.412,-24.443,-2.04,-6.533,8.511
+15s:nMontauban (BP),Montauban (BP),2014-08-30,Pro D2,1,-18.985,5.855,-24.84,0.0,-5.158,5.994
+15s:e7,Germany,2024-11-16,Tests,10,-13.538,11.43,-24.969,-0.0,-3.272,3.175
+15s:nValence Romans,Valence Romans,2020-03-06,Pro D2,22,-12.512,12.605,-25.117,0.063,-5.6,8.924
+15s:e119822,Aironi,2012-05-05,Champions Cup|United Rugby Championship,54,-13.791,11.45,-25.241,-0.076,-7.59,6.66
+15s:e25914,Bourgoin-Jallieu,2011-05-07,Challenge Cup|Champions Cup|Top 14,108,-13.335,11.913,-25.249,-0.632,-5.377,5.806
+15s:e289493,Algeria,2024-07-28,Tests,4,-19.197,6.334,-25.531,-0.216,-5.558,2.062
+15s:e33,Brazil,2025-10-18,Tests,21,-13.744,11.982,-25.726,-0.262,-3.017,3.377
+15s:nMunakata Sanix Blues,Munakata Sanix Blues,2021-04-18,Japan League One,55,-11.701,14.165,-25.866,-0.451,-4.883,7.359
+15s:nAurillac (BP),Aurillac (BP),2014-08-24,Pro D2,1,-17.619,8.439,-26.058,0.0,-5.072,5.713
+15s:nCoca-Cola Red Sparks,Coca-Cola Red Sparks,2021-04-17,Japan League One,67,-12.165,14.51,-26.675,-0.0,-4.425,6.631
+15s:e142,New Zealand Maori,2017-06-17,Tests,1,-12.597,14.138,-26.735,0.023,-5.396,7.929
+15s:e289276,Colorado Raptors,2020-03-07,Major League Rugby,21,-12.539,14.232,-26.771,0.099,-3.156,6.28
+15s:n(BP) Tarbes,(BP) Tarbes,2014-10-11,Pro D2,1,-16.527,10.375,-26.902,0.019,-4.399,6.893
+15s:n(BP) Béziers,(BP) Béziers,2014-11-15,Pro D2,2,-16.611,10.381,-26.992,-0.123,-3.954,4.771
+15s:e289274,Toronto Arrows,2023-06-17,Major League Rugby,70,-11.391,15.64,-27.031,-0.666,-3.254,6.879
+15s:n(BP) Mont-de-Marsan,(BP) Mont-de-Marsan,2014-08-30,Pro D2,1,-12.878,14.586,-27.464,0.012,-3.901,7.399
+15s:e82,Namibia,2025-06-27,Rugby World Cup|Tests,35,-9.61,18.238,-27.849,-0.495,-3.354,8.509
+7s:nCA Brive 7s,CA Brive 7s,2022-08-27,SuperSevens,14,-15.725,12.187,-27.911,-0.191,-5.67,5.164
+15s:n(BP) Albi,(BP) Albi,2014-10-11,Pro D2,2,-13.548,14.706,-28.254,0.002,-3.48,6.992
+15s:e57,Russia,2021-11-26,Rugby World Cup|Tests,19,-10.318,18.076,-28.393,-0.115,-3.843,8.895
+15s:nBourgoin,Bourgoin,2017-05-07,Pro D2,70,-16.039,12.898,-28.938,-0.893,-7.598,7.663
+7s:e289218,Great Britain 7s,2016-08-11,Olympic Sevens,5,-15.698,13.264,-28.962,0.099,-6.304,4.946
+15s:e25949,Bucuresti,2015-01-24,Challenge Cup,42,-14.667,14.325,-28.991,-0.438,-6.212,6.726
+15s:e166600,London Welsh,2015-05-16,Anglo-Welsh Cup|Challenge Cup|Premiership,64,-13.331,15.718,-29.049,-0.947,-7.715,12.145
+15s:e289487,Uganda,2024-11-16,Tests,10,-18.622,10.835,-29.457,-0.182,-4.941,2.305
+15s:cc:e222757,Eastern Province Kings,2016-09-30,Currie Cup,28,-12.848,16.642,-29.49,-0.889,-5.67,9.958
+7s:e289219,Kenya 7s,2024-07-27,Olympic Sevens,9,-20.631,9.682,-30.313,-0.0,-10.247,3.203
+15s:e289438,Norway,2025-05-10,Tests,11,-14.824,15.641,-30.465,0.029,-3.587,5.228
+15s:e289432,Montenegro,2025-04-19,Tests,5,-15.757,14.899,-30.656,-0.169,-2.714,4.388
+7s:e289531,Uruguay 7s,2024-07-27,Olympic Sevens,4,-17.105,13.665,-30.769,0.0,-5.525,7.33
+15s:nAuch,Auch,2014-05-11,Pro D2,30,-17.239,13.655,-30.894,0.522,-8.514,7.929
+15s:e289494,Senegal,2024-07-28,Tests,4,-16.547,14.692,-31.239,0.138,-4.084,4.727
+15s:e289469,AUNZ XV,2025-07-12,Tests,1,-19.08,12.213,-31.294,-0.042,-6.195,8.005
+15s:e289433,Hungary,2025-04-12,Tests,9,-13.259,18.273,-31.532,-0.677,-1.828,5.342
+15s:e289238,Provincial Union XV,2017-06-03,Tests,1,-21.369,10.778,-32.148,-0.085,-6.396,5.807
+15s:cc:nGriffons,Griffons,2024-09-06,Currie Cup,24,-10.251,22.087,-32.338,-0.437,-6.714,15.916
+15s:e289447,Qatar,2024-05-04,Tests,2,-14.37,18.061,-32.431,-0.097,-3.699,7.845
+15s:e289766,US Montauban,2026-06-06,Challenge Cup|Top 14,30,-10.016,22.505,-32.521,-0.89,-6.665,20.821
+15s:e25982,Overmach Parma,2010-01-23,Challenge Cup,12,-20.523,12.22,-32.743,-0.14,-7.285,4.382
+15s:nCoca-Cola West Red Sparks,Coca-Cola West Red Sparks,2011-10-30,Japan League One,1,-17.474,15.359,-32.832,0.0,-5.08,7.362
+15s:e25972,Auch Gers,2007-11-03,Top 14,2,-18.047,14.809,-32.857,-0.027,-6.248,6.39
+15s:e289518,United Arab Emirates,2024-11-16,Tests,5,-12.99,20.377,-33.367,-0.303,-2.747,8.521
+15s:e289519,Guyana,2025-05-17,Tests,4,-22.053,12.093,-34.146,-0.223,-6.794,6.698
+15s:e251563,RC Enisei,2020-01-17,Challenge Cup,30,-13.543,21.848,-35.39,-0.168,-6.609,13.614
+15s:e25954,Cats,2006-05-13,Super Rugby,24,-18.014,18.094,-36.108,-0.294,-7.128,9.262
+15s:cc:e166,Leopards,2011-10-14,Currie Cup,42,-14.333,21.803,-36.136,-0.205,-5.709,12.988
+15s:e289358,Cote d'Ivoire,2024-07-28,Tests,3,-23.199,13.159,-36.358,0.05,-7.275,5.485
+15s:e289463,Cambridge,2024-05-04,Tests,2,-17.858,19.184,-37.042,-0.285,-5.471,8.92
+15s:e289514,Paraguay,2025-10-18,Tests,9,-14.561,22.535,-37.097,0.346,-5.215,12.049
+15s:e289262,Krasny Yar,2018-01-20,Challenge Cup,6,-13.295,23.878,-37.173,-0.178,-6.058,14.731
+15s:e102851,Cavalieri Prato,2014-01-18,Challenge Cup,24,-18.482,19.049,-37.53,-0.132,-7.878,10.175
+7s:nAgen 7s,Agen 7s,2020-02-01,SuperSevens,4,-12.079,25.495,-37.573,-0.222,-6.394,7.718
+15s:e25928,Calvisano,2020-01-18,Challenge Cup|Champions Cup,30,-15.562,22.198,-37.761,0.113,-9.396,15.79
+15s:e289517,India,2024-05-04,Tests,2,-19.106,19.321,-38.427,0.0,-5.798,8.962
+15s:nFukuoka Sanix Blues,Fukuoka Sanix Blues,2015-01-11,Japan League One,17,-15.136,24.366,-39.502,-0.028,-5.429,13.508
+15s:e25983,Petrarca Padova,2012-01-21,Challenge Cup,24,-18.867,21.326,-40.193,-0.505,-8.379,10.832
+7s:e289217,Spain 7s,2016-08-11,Olympic Sevens,5,-24.707,15.556,-40.264,-0.047,-9.878,6.046
+15s:e25929,Arix Viadana,2014-01-19,Challenge Cup|Champions Cup,24,-12.365,29.365,-41.73,-0.573,-5.783,18.843
+15s:nKamaishi Seawaves,Kamaishi Seawaves,2015-02-14,Japan League One,1,-24.025,17.945,-41.97,0.0,-6.047,7.747
+7s:nUS Oyonnax 7s,US Oyonnax 7s,2023-09-29,SuperSevens,6,-22.863,19.253,-42.116,0.075,-8.639,10.262
+15s:e289530,Burkina Faso,2024-07-28,Tests,3,-27.81,14.495,-42.305,0.0,-8.477,6.877
+7s:e289221,Japan 7s,2024-07-27,Olympic Sevens,11,-19.904,23.12,-43.024,-0.041,-10.323,12.597
+15s:nShimizu Koto Blue Sharks,Shimizu Koto Blue Sharks,2021-04-18,Japan League One,1,-20.517,22.523,-43.04,-0.207,-5.746,9.262
+15s:e289528,Chinese Taipei,2024-07-05,Tests,2,-27.693,15.371,-43.064,-0.293,-6.622,5.221
+15s:nChambéry,Chambéry,2025-06-01,Pro D2,1,-19.364,23.723,-43.087,-0.213,-4.997,9.329
+15s:e289527,Thailand,2024-07-02,Tests,2,-26.804,16.497,-43.301,0.0,-6.911,5.46
+15s:nKyuden Voltex,Kyuden Voltex,2018-01-20,Japan League One,3,-18.525,25.466,-43.991,0.0,-5.003,8.404
+15s:e120350,Crociati Rugby,2012-01-21,Challenge Cup,12,-22.674,24.316,-46.99,-0.385,-10.488,12.975
+15s:e25984,Rovigo,2015-01-24,Challenge Cup,36,-18.811,29.179,-47.99,0.402,-8.551,16.902
+15s:e121156,Mogliano,2014-01-16,Challenge Cup,12,-19.448,28.698,-48.146,0.321,-10.156,17.2
+15s:e289239,Timisoara Saracens,2019-01-18,Challenge Cup,12,-20.417,28.565,-48.982,-0.07,-11.504,19.688
+15s:e289525,Singapore,2024-07-05,Tests,3,-29.792,19.714,-49.506,0.382,-7.152,6.568
+7s:e289225,Brazil 7s,2016-08-11,Olympic Sevens,5,-28.111,21.822,-49.933,-0.244,-11.308,8.869
+15s:e289455,Malaysia,2025-04-19,Tests,7,-17.549,32.389,-49.938,0.008,-5.318,12.039
+15s:e289488,Zambia,2023-11-01,Tests,2,-28.524,21.795,-50.318,0.0,-7.535,8.423
+15s:e144858,La Vila,2012-01-19,Challenge Cup,6,-19.858,33.708,-53.566,-0.443,-8.744,18.25
+15s:e289523,Bahamas,2024-06-29,Tests,2,-26.789,26.937,-53.725,-0.23,-7.753,10.16
+15s:e198713,Lusitanos XV,2014-01-16,Challenge Cup,6,-22.46,34.497,-56.957,-0.093,-9.718,18.339
+15s:e167845,Bizkaia Gernika RT,2013-01-19,Challenge Cup,6,-23.988,33.643,-57.631,-0.209,-9.319,17.492
+15s:e289522,St. Vincent and the Grenadines,2024-05-18,Tests,1,-26.953,33.301,-60.255,0.0,-6.77,12.313
+15s:e289524,Saint Lucia,2024-06-08,Tests,1,-23.73,36.881,-60.611,-0.567,-6.147,13.682
+15s:e103677,Olympus Rugby,2010-01-23,Challenge Cup,6,-25.699,35.726,-61.426,-0.493,-10.956,18.387
+15s:e25985,Rugby Roma Olimpic,2010-01-23,Challenge Cup,6,-23.663,38.749,-62.412,-0.318,-10.632,20.029
+15s:cc:e170,Valke,2008-10-03,Currie Cup,8,-19.852,43.521,-63.374,-0.811,-8.315,22.767
+15s:e82270,Cetransa El Salvador,2011-01-22,Challenge Cup,12,-22.732,41.692,-64.424,-0.143,-10.45,24.091
+15s:e289539,Costa Rica,2024-09-29,Tests,3,-27.563,40.058,-67.621,-0.027,-9.232,18.008
+15s:e289365,Eswatini,2023-02-25,Tests,1,-22.839,45.314,-68.153,0.0,-6.661,15.821
+15s:e289549,Kosovo,2025-04-05,Tests,3,-27.337,41.389,-68.727,-0.0,-6.57,13.911
+15s:e289550,Estonia,2025-05-10,Tests,4,-27.412,53.946,-81.357,-0.693,-8.939,21.564
+15s:e289551,Slovakia,2025-05-03,Tests,3,-22.375,60.149,-82.524,-0.0,-6.235,20.837

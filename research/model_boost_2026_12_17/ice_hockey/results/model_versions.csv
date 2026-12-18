@@ -1,0 +1,13 @@
+version,period,games,ll,brier,margin_mae,total_mae
+v2 ratings+GLM+EWMA residuals,2016-2026,83629,0.56044,0.18947,2.056,1.8365
+baseline_current,2016-2026,83629,0.56404,0.19083,2.0928,1.8355
+v2 ratings+GLM+EWMA residuals,select 2016-2019,30843,0.56003,0.18923,2.0023,1.8063
+baseline_current,select 2016-2019,30843,0.56437,0.19089,2.0408,1.8095
+v2 ratings+GLM+EWMA residuals,untouched 2020-2026,52786,0.56068,0.18962,2.0874,1.8542
+baseline_current,untouched 2020-2026,52786,0.56384,0.1908,2.1232,1.8508
+v3 + total shrink to pool mu,2016-2026,83629,0.56,0.1893,2.0563,1.8286
+v3 + total shrink to pool mu,select 2016-2019,30843,0.5598,0.18913,2.0026,1.7983
+v3 + total shrink to pool mu,untouched 2020-2026,52786,0.56011,0.18939,2.0876,1.8463
+v4 + total shrink to EWMA level (final),2016-2026,83629,0.55991,0.18926,2.0557,1.8339
+v4 + total shrink to EWMA level (final),select 2016-2019,30843,0.55959,0.18905,2.0019,1.8032
+v4 + total shrink to EWMA level (final),untouched 2020-2026,52786,0.56009,0.18939,2.0871,1.8518

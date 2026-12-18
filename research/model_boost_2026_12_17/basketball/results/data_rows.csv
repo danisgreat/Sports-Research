@@ -1,0 +1,35 @@
+competition,games_all,first,last,games_window,seasons_window,sources
+Basketball/NCAA Division I Men,139169,2002-11-14,2026-12-15,89034,16,sportsdataverse(ESPN)
+Basketball/NBA,31344,2002-10-29,2026-12-15,19591,16,sportsdataverse(ESPN)
+Basketball/WNBA,5748,2003-05-22,2026-10-29,3567,15,sportsdataverse(ESPN)
+Basketball/EuroLeague,5207,2007-10-22,2026-12-15,4303,16,euroleague-api
+Basketball/Lithuania NKL,4567,2011-12-16,2026-12-15,4567,16,gap_fill
+Basketball/EuroCup,4061,2007-11-05,2026-12-15,3197,16,euroleague-api
+Basketball/Mexico LNBP,3657,2011-12-16,2026-11-22,3657,16,gap_fill
+Basketball/Finland Korisliiga,3521,2011-12-16,2026-12-15,3521,16,gap_fill
+Basketball/Czech women's 1. liga,2113,2011-12-17,2026-12-13,2113,16,gap_fill
+Basketball/Israel Super League,2070,2011-12-17,2026-06-23,2070,14,gap_fill
+Basketball/NBL,1844,2011-12-16,2026-12-13,1844,14,espn; gap_fill
+Basketball/Algeria Super Division,1533,2012-02-17,2026-12-15,1533,14,gap_fill
+Basketball/China NBL,1458,2012-05-01,2026-12-15,1458,15,gap_fill
+Basketball/Lithuania LKL,1155,2011-12-16,2026-12-06,1155,16,gap_fill
+Basketball/Finland Men's I Divisioona A,990,2020-10-15,2026-12-15,990,7,gap_fill
+Basketball/Greek Basket League,951,2011-12-17,2020-12-27,951,10,gap_fill
+Basketball/LBA Serie A,935,2011-12-17,2020-12-30,935,10,gap_fill
+Basketball/NBA Preseason,846,2011-12-16,2024-10-18,846,14,gap_fill
+Basketball/Women's international friendly,844,2012-06-07,2026-09-01,844,16,gap_fill
+Basketball/Germany Bundesliga,761,2011-12-17,2026-06-21,761,15,gap_fill
+Basketball/ABA League,712,2011-12-16,2026-12-13,712,16,gap_fill
+Basketball/FIBA World Cup European Qualifiers,468,2017-11-24,2026-11-30,468,6,gap_fill
+Basketball/WNBL,378,2011-12-16,2026-03-01,378,15,gap_fill
+Basketball/EuroLeague Women,340,2012-03-28,2026-12-02,340,16,gap_fill
+Basketball/Basketball Champions League Qualification,280,2016-09-27,2026-09-20,280,11,gap_fill
+Basketball/PBA Governors' Cup,278,2012-05-25,2026-12-11,278,14,gap_fill
+Basketball/FIBA World Cup Asian Qualifiers,232,2017-11-23,2026-11-29,232,6,gap_fill
+Basketball/Liga ACB,230,2011-12-17,2019-06-21,230,8,gap_fill
+Basketball/FIBA World Cup African Qualifiers,227,2017-11-24,2026-08-30,227,6,gap_fill
+Basketball/El Salvador LMB,172,2015-04-08,2026-07-08,172,10,gap_fill
+Basketball/FIBA Women's World Cup,154,2014-09-27,2026-09-13,154,4,gap_fill
+Basketball/FIBA Asia Cup Pre-Qualifiers,152,2018-02-23,2026-11-30,152,5,gap_fill
+Basketball/Asian Games Men,138,2014-09-20,2026-09-20,138,4,gap_fill
+Basketball/EuroLeague Women Qualifiers,63,2017-09-26,2026-09-30,63,10,gap_fill

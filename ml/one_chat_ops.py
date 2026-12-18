@@ -45,6 +45,15 @@ REPORT_FIELDS = ("game", "card_key", "status", "detail")
 DATA_PACK = "DATA_PACK.csv"   # v30.0: published beside the registered request, so a card can cite it in FACTS
 SOURCE_LADDER = "SOURCE_LADDER.csv"   # SRC-LADDER-v1: the game's live sources in order, with each site's answer (a working file)
 SCHEDULES = "research/one_chat/SCHEDULE_SOURCES.csv"   # competition,schedule_source: one official schedule page per competition
+# REQ-v7 (owner order, 18 December 2026: "set requirements for all information to make the predictions"): optional
+# information lines. Each is "Key: value" with one of these keys; they go to game["info"] (lower-case key -> list of
+# values) and never become contracts. research/model_boost_2026_12_17/REQUEST_INFO.md says which sport uses which.
+INFO_KEYS = ("price", "prices", "opening", "open", "close", "bet time", "book", "starters", "starting pitchers", "goalies",
+             "qb", "qbs", "out", "injuries", "lineups", "lineup", "weather", "venue", "surface", "round", "best of",
+             "batting first", "toss", "format", "referee", "umpire", "rest", "notes")
+INFO_LINE = re.compile(r"^(?P<key>" + "|".join(re.escape(k) for k in sorted(INFO_KEYS, key=len, reverse=True))
+                       + r")\s*:\s*(?P<value>.+)$", re.I)
+OT_NOTE = re.compile(r"^\(\s*(?:incl(?:uding|\.)?|inc\.?)\s*(?:OT|overtime)(?:\s*(?:and|&|/|\+)\s*(?:SO|shoot-?outs?))?\s*\)$", re.I)
 SEPARATOR = re.compile(r"^\s*[-_=*~.]{3,}\s*$")
 PLACEHOLDER = re.compile(r"\b(Team|Player) [AB]\b|\bX\.X\b|Day Month Year|Time AM/PM|\bCompetition,")
 
@@ -136,11 +145,18 @@ def parse_message(message: str) -> dict:
         home, away = (a, b) if named == "HOME" else (b, a)
     native = next((ln.split(":", 1)[1].strip() for ln in lines if re.match(r"(native|event)\s*id\s*:", ln, re.I)), "")
     schedule = next((ln.split(":", 1)[1].strip() for ln in lines if re.match(r"schedule\s*:", ln, re.I)), "")
+    info, kept = {}, []
+    for ln in lines[1:]:
+        m = INFO_LINE.match(ln)
+        if m and not ln.lower().startswith("format: t20") and not re.search(r"over/under", ln, re.I):
+            info.setdefault(m["key"].lower(), []).append(m["value"].strip())
+        else:
+            kept.append(ln)
     return dict(sport=sport, competition=competition, home=home, away=away, scheduled_start=start, native=native,
-                schedule=schedule, neutral=venue.lower().startswith("neutral"), lines=lines[1:])
+                schedule=schedule, neutral=venue.lower().startswith("neutral"), lines=kept, info=info)
 
 
-def contracts_for(game: dict) -> list[dict]:
+def contracts_for(game: dict, *, mark_supplied: bool = False) -> list[dict]:
     """Contract rows (both sides of every supplied line) from the message's own lines; each excerpt is the exact line."""
     sport, home, away = game["sport"], game["home"], game["away"]
     items, seen = [], set()
@@ -156,6 +172,11 @@ def contracts_for(game: dict) -> list[dict]:
     for ln in game["lines"]:
         low = ln.lower()
         if low.startswith(("estimated", "home side", "rank", "run", "native", "event id", "schedule", "format")) or " bats:" in low:
+            continue
+        # REQ-v6 (owner formats of 17 December 2026): "(Including OT)" confirms the endpoint the sport already uses.
+        if OT_NOTE.match(ln):
+            if "INCL_OT" not in endpoint:
+                raise PrepareError(f"{ln!r}: this sport's lines are not settled including overtime")
             continue
         if sport == "Soccer":
             m = re.search(r"Combined (First Half Goals|Total Goals|Total Corners)\s*:\s*Over/Under\s*" + NUM, ln, re.I)
@@ -192,7 +213,7 @@ def contracts_for(game: dict) -> list[dict]:
             side_lines.setdefault("ML", []).append((_side(m["team"], home, away), None, ln))
             continue
         m = re.match(r"^(?P<team>.+?)\s+(?:(?:ML/Spread|Spread|Handicap|Games|Puck\s*Line|Run\s*Line|Line)\s*:?\s*)*"
-                     + NUM + r"\s*(?:points|pts|games|goals|runs)?\s*$", ln, re.I)
+                     + NUM + r"\s*(?:points|pts|games|goals|runs)?\s*(?:/\s*ML)?\s*$", ln, re.I)
         if m:
             side_lines.setdefault("SPREAD", []).append((_side(m["team"], home, away), _num(m[2]), ln))
             continue
@@ -235,6 +256,12 @@ def contracts_for(game: dict) -> list[dict]:
             rows.append(dict(label=f"L{n}", family=family, side=side, line=line, period=period, endpoint=endpoint,
                              action="STANDARD", unit=unit, request_excerpt=item[2] if len(item) > 2 else excerpt, baseline_p="",
                              baseline_id="UNAVAILABLE:NO_FROZEN_LEAGUE_BASELINE"))
+            if mark_supplied:
+                # Preserve the normal card schema. A one-sided spread or ML may have a computed opposite.
+                rows[-1]["supplied"] = family not in {"WINNER", "HANDICAP"} or any(
+                    s == side and ln == rows[-1]["request_excerpt"]
+                    for entries in side_lines.values() for s, _, ln in entries
+                )
     return rows
 
 
@@ -379,7 +406,7 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1, source_c
               "Keep the card key, sport, competition, home, away, scheduled_start and every PICKS label, family, side and line exactly as given.",
               "HOME and AWAY are the sides named in each skeleton's home and away fields (the request's first- and second-named sides unless it names a home side or uses '@'); price them by name.",
               "Give both sides of every line a probability (they sum to 1), or write UNPRICED on both. Never change a card you have already handed over.",
-              f"Late starts are normal (LATE-GRACE-v1): research and the hand-over may run up to {O.START_GRACE_MINUTES} minutes past a game's scheduled start. "
+              f"Late starts are normal (LATE-GRACE-v2): research and the hand-over may run up to {O.START_GRACE_MINUTES} minutes past a game's scheduled start. "
               "Do not stop or hurry at the scheduled time. Once you pass it, open the not-started page again and write that later time in not_started_observed_at; "
               "if the page shows play has begun, stop and say so under outcome_exposure.", ""]
     for key, game, contracts, payload in ordered:

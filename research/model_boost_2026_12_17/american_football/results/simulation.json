@@ -1,0 +1,22 @@
+{
+ "draws": 105220000,
+ "outcome_draws": 104320000,
+ "draws_per_game_per_family": 2500,
+ "test_games": 20864,
+ "mc_vs_exact_mean_abs_error_margin": 0.007621576933867855,
+ "mc_vs_exact_mean_abs_error_total": 0.007753801973547883,
+ "book_bootstrap": {
+  "lines": 45,
+  "hit": 0.4222222222222222,
+  "hit_boot_2.5": 0.28888888888888886,
+  "hit_boot_97.5": 0.5777777777777777,
+  "p_hit_above_0.5238": 0.09025,
+  "brier": 0.26007182563330383,
+  "brier_boot_2.5": 0.22453827849987246,
+  "brier_boot_97.5": 0.29504581703687394,
+  "perm_p_value_hit": 0.9586,
+  "boot_resamples": 20000,
+  "perm_resamples": 5000
+ },
+ "seconds": 712.3
+}

@@ -1,0 +1,9 @@
+card_id,fixture_id,local_date,home,away,venue_zone,scheduled_utc,evidence
+P-528,1029073,2026-10-02,Cleveland Monsters,Grand Rapids Griffins,America/New_York,,prediction logs/PREDICTION_LOG_COMBINED_6.md:7629 and 8662
+P-628,1029174,2026-10-21,Toronto Marlies,Hamilton Hammers,America/Toronto,2026-10-21T23:00:00Z,prediction logs/PREDICTION_LOG_COMBINED_9.md:1891
+P-644,1029282,2026-11-10,Abbotsford Canucks,Colorado Eagles,America/Vancouver,2026-11-11T03:00:00Z,prediction logs/PREDICTION_LOG_COMBINED_9.md:7468
+P-673,1029315,2026-11-14,Rochester Americans,Laval Rocket,America/New_York,2026-11-14T22:05:00Z,prediction logs/PREDICTION_LOG_COMBINED_10.md#P-673
+20261118DA6D9F6251746B979F5895FA-G0005,1029340,2026-11-18,Syracuse Crunch,Rochester Americans,America/New_York,2026-11-19T00:00:00Z,research/one_chat/intake/2026-11-22-1/CARDS.csv and P-689
+202612019C4D7FA214524DB2-G0008,1029430,2026-12-02,Utica Comets,Hamilton Hammers,America/New_York,2026-12-03T00:00:00Z,research/one_chat/intake/2026-12-06-1/CARDS.csv and PICKS.csv
+202612019C4D7FA214524DB2-G0009,1029426,2026-12-02,Grand Rapids Griffins,Manitoba Moose,America/Detroit,2026-12-03T00:00:00Z,research/one_chat/intake/2026-12-06-1/CARDS.csv and PICKS.csv
+AHL:1029508,1029508,2026-12-15,Toronto Marlies,Laval Rocket,America/Toronto,2026-12-16T00:00:00Z,research/audit_2026_12_16/logs/supplemental_games.csv

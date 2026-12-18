@@ -1,0 +1,7 @@
+{
+ "draws": 844232600,
+ "draws_per_test_game": 200,
+ "bootstrap_resamples": 200000,
+ "seed": 7,
+ "booklines_vs_base_rate_resample_draws": 82400000
+}

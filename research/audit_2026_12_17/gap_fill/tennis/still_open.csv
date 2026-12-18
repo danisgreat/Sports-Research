@@ -1,0 +1,34 @@
+scope,years,reason
+Tennis/ATP Almaty,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ATP Almaty,2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,COMPETITION_NOT_HELD: sources show the ATP tour event named Almaty first in Oct 2024; the 2020-2023 Nur-Sultan/Astana event is a different city and was not mapped
+Tennis/ATP Challenger Tour,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ATP Shanghai Masters,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ATP Shanghai Masters,2020 2021 2022,COMPETITION_NOT_HELD: no Shanghai Masters rows for this year in sackmann_atp_fork or tml_atp (event not played 2020-2022)
+Tennis/ATP Stockholm Open,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ATP Stockholm Open,2020,COMPETITION_NOT_HELD: no rows for 2020 in any source captured (event not played in 2020)
+Tennis/ATP Stockholm Open,2026,SOURCE_ENDS: sackmann forks stop at 8 Jun 2026 (ATP) / 6 May 2026 (WTA); tml_atp GitHub copy stops Jan 2026; event is later in the year
+Tennis/ATP Winston-Salem,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ATP Winston-Salem,2020,COMPETITION_NOT_HELD: no rows for 2020 in any source captured (event not played in 2020)
+Tennis/ITF M15,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ITF M15,2012 2013 2014 2015 2016 2017,"COMPETITION_NOT_HELD_UNDER_THIS_NAME: M15/M25 names start with the 2019 season; 2011-2018 rows in the source are ITF Futures (level S, names like 'Turkey F1') with no prize-tier field, so they were not mapped"
+Tennis/ITF M25,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/ITF M25,2012 2013 2014 2015 2016 2017,"COMPETITION_NOT_HELD_UNDER_THIS_NAME: M15/M25 names start with the 2019 season; 2011-2018 rows in the source are ITF Futures (level S, names like 'Turkey F1') with no prize-tier field, so they were not mapped"
+Tennis/US Open Men,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/US Open Men's Qualifying,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/US Open Men's Qualifying,2020,COMPETITION_NOT_HELD: no rows for 2020 in any source captured (event not played in 2020)
+Tennis/US Open Women,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/UTR PTT Clemson Men,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,"NO_GITHUB_HOSTED_SOURCE: no UTR Pro Tennis Tour result dataset found on GitHub (repository and code search, 17 Dec 2026)"
+Tennis/WTA 125,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/WTA Korea Open,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/WTA Korea Open,2020,COMPETITION_NOT_HELD: no rows for 2020 in any source captured (event not played in 2020)
+Tennis/WTA Korea Open,2026,SOURCE_ENDS: sackmann forks stop at 8 Jun 2026 (ATP) / 6 May 2026 (WTA); tml_atp GitHub copy stops Jan 2026; event is later in the year
+Tennis/WTA Limoges (date conflict),2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/WTA Limoges (date conflict),2012 2013,NOT_A_WTA_EVENT_THIS_YEAR: source lists Limoges as an ITF 50K in 2011-2013 (not mapped)
+Tennis/WTA Limoges (date conflict),2020,COMPETITION_NOT_HELD: no rows for 2020 in any source captured (event not played in 2020)
+Tennis/WTA Limoges (date conflict),2026,SOURCE_ENDS: sackmann forks stop at 8 Jun 2026 (ATP) / 6 May 2026 (WTA); tml_atp GitHub copy stops Jan 2026; event is later in the year
+Tennis/WTA Singapore,2011,OUT_OF_WINDOW: only 16-31 Dec 2011 is inside the window and the sources show no match of this scope starting then
+Tennis/WTA Singapore,2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024,COMPETITION_NOT_HELD: source shows a WTA tour-level event named Singapore only in 2025; the 2014-2018 WTA Finals in Singapore are a different competition and were not mapped
+Tennis/ATP Challenger Tour,2026 (part),PARTIAL: rows only for tournaments starting up to 1 Jun 2026 (source ends 8 Jun 2026)
+Tennis/ITF M15,2026 (part),PARTIAL: rows only for tournaments starting up to late May 2026 (source ends 8 Jun 2026)
+Tennis/ITF M25,2026 (part),PARTIAL: rows only for tournaments starting up to late May 2026 (source ends 8 Jun 2026)
+Tennis/WTA 125,2026 (part),PARTIAL: rows only for tournaments starting up to late Apr 2026 (source ends 6 May 2026)
