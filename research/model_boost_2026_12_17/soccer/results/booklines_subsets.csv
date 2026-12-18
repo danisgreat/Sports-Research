@@ -1,0 +1,6 @@
+subset,contracts,games,hit,lo,hi,mean_p,mean_p_base_rate
+model pick differs from base-rate pick,25,24,0.56,0.3707,0.7333,0.5594,0.4581
+model pick = base-rate pick,356,155,0.691,0.6412,0.7368,0.6891,0.6766
+model p - base-rate p >= 0.05 (same side),90,71,0.8444,0.7557,0.905,0.734,0.646
+lines near even: 0.4 <= base-rate p <= 0.6,109,98,0.6239,0.5302,0.7091,0.5874,0.5352
+"lines near even, logged sides only",98,88,0.6224,0.5236,0.7121,0.5896,0.5379

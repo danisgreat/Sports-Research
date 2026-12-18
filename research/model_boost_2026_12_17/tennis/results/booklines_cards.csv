@@ -1,0 +1,53 @@
+card_id,tour,level,surface,surface_basis,best_of,key_home,basis_home,key_away,basis_away,eval_day,eval_day_basis,matched_result
+P-071,M,ITF,,unknown,3,M|alejandro juan mano,matched surname/initials,M|alejandro alvarez turriziani,matched surname/initials,2026-08-24,card date minus 1 day,
+P-072,M,ITF,,unknown,3,M|jelle sels,matched surname/initials,M|paardekooper stijn,matched surname/initials,2026-08-24,card date minus 1 day,
+P-077,M,UTR,,unknown,3,,not found,M|aryan jit singh,exact name,2026-08-10,upper-bound date minus 16 days,
+P-110,M,GQ,Hard,results table (same pairing),3,M|kei nishikori,exact name,M|antonius michael,exact name,2026-08-26,true match date (results table),tml US Open Q2 6-4 6-4
+P-118,M,CHQ,Clay,results table (same pairing),3,M|krumich martin,exact name,M|kopp sandro,exact name,2026-08-24,tournament start of the matched result (results table),tml Augsburg QF 6-2 6-4
+P-119,M,ITF,,unknown,3,M|karma noah,matched surname/initials,,not found,2026-08-26,card date minus 1 day,
+P-124,M,ITF,,unknown,3,M|chase ferguson,exact name,M|fumin jiang,exact name,2026-08-12,upper-bound date minus 16 days,
+P-133,M,GQ,Hard,results table (same pairing),3,M|arthur gea,exact name,M|basavareddy nishesh,exact name,2026-08-28,true match date (results table),tml US Open Q3 6-3 6-1
+P-136,M,T,Hard,results table (same pairing),3,M|duckworth james,exact name,M|arthur fery,exact name,2026-08-15,true match date (results table),tml Cincinnati Masters R64 6-4 2-6 7-6
+P-162,M,ITF,,unknown,3,M|rigele te,matched surname/initials,M|chase ferguson,"ambiguous (2 candidates), most recent used",2026-08-13,upper-bound date minus 16 days,
+P-211,M,G,Hard,results table (same pairing),5,M|faria jaime,exact name,M|brooksby jenson,exact name,2026-08-30,true match date (results table),tml US Open R128 6-3 7-6 4-6 1-6 6-2
+P-212,W,G,Hard,results table (same pairing),3,W|alexandrova ekaterina,exact name,W|kessler mccartney,exact name,2026-08-30,true match date (results table),tml US Open R128 6-2 6-2
+P-213,M,G,Hard,results table (same pairing),5,M|samuel toby,exact name,M|machac tomas,exact name,2026-08-30,true match date (results table),tml US Open R128 6-2 6-3 6-2
+P-241,M,G,Hard,results table (same pairing),5,M|altmaier daniel,exact name,M|svajda zachary,exact name,2026-09-02,true match date (results table),tml US Open R128 6-3 6-1 6-7 6-2
+P-242,M,G,Hard,results table (same pairing),5,M|fabian marozsan,exact name,M|michael zheng,exact name,2026-09-02,true match date (results table),tml US Open R128 6-4 6-4 6-2
+P-243,W,G,Hard,results table (same pairing),3,W|francesca jones,exact name,W|linette magda,exact name,2026-09-02,true match date (results table),tml US Open R128 6-4 1-6 6-3
+P-245,M,G,Hard,results table (same pairing),5,M|alexander zverev,exact name,M|lorenzo sonego,exact name,2026-09-02,true match date (results table),tml US Open R128 6-4 3-6 6-7 7-5 6-4
+P-254,M,G,Hard,results table (same pairing),5,M|botic de van zandschulp,exact name,M|choinski jan,exact name,2026-09-02,true match date (results table),tml US Open R128 6-3 6-1 7-6
+P-263,M,G,Hard,results table (same pairing),5,M|alcaraz carlos,exact name,M|faria jaime,exact name,2026-09-03,true match date (results table),tml US Open R64 4-6 6-0 6-3 6-2
+P-267,W,G,Hard,results table (same pairing),3,W|lanlana tararudee,exact name,W|linda noskova,exact name,2026-09-03,true match date (results table),tml US Open R64 6-4 6-2
+P-275,M,G,Hard,results table (same pairing),5,M|alexander zverev,exact name,M|halys quentin,exact name,2026-09-04,true match date (results table),tml US Open R64 6-4 4-6 7-6 6-7 6-3
+P-287,M,G,Hard,results table (same pairing),5,M|alexander bublik,exact name,M|paul tommy,exact name,2026-09-04,true match date (results table),tml US Open R32 6-4 3-6 6-7 6-1 6-3
+P-291,M,G,Hard,results table (same pairing),5,M|ben shelton,exact name,M|denis shapovalov,exact name,2026-09-05,true match date (results table),tml US Open R32 7-6 6-7 6-3 6-4
+P-308,M,G,Hard,results table (same pairing),5,M|cerundolo francisco,exact name,M|fritz taylor,exact name,2026-09-05,true match date (results table),tml US Open R32 3-6 4-6 6-3 6-4 6-4
+P-310,M,G,Hard,results table (same pairing),5,M|dane sweeny,exact name,M|darderi luciano,exact name,2026-09-05,true match date (results table),tml US Open R32 6-4 6-3 6-3
+P-338,W,G,Hard,results table (same pairing),3,W|coco gauff,exact name,W|iva jovic,exact name,2026-09-07,true match date (results table),tml US Open R16 6-1 6-4
+P-350,M,GQ,Hard,results table (same pairing),5,M|ben shelton,exact name,M|alcaraz carlos,exact name,2026-09-09,true match date (results table),tml US Open QF 6-7 6-1 6-3 1-6 7-6
+P-375,W,G,Hard,results table (same pairing),3,W|coco gauff,exact name,W|elena rybakina,exact name,2026-09-11,true match date (results table),tml US Open SF 3-6 6-4 6-4
+P-218,W,G,Hard,results table (same pairing),3,W|ann li,exact name,W|antonia ruzic,exact name,2026-08-31,true match date (results table),tml US Open R128 7-5 6-1
+P-225,M,CH,Hard,results table (same pairing),3,M|chun hsin tseng,exact name,M|tianhui zhang,exact name,2026-08-31,tournament start of the matched result (results table),tml Zhangjiagang R32 6-4 6-0
+P-461,W,W125,,results table (same pairing),3,W|burel clara,exact name,W|guiomar maristany,exact name,2026-09-01,tournament start of the matched result (results table),wiki 2026 BBVA Open Internacional de Valencia – Singles Quarterfinals 6-2 6-4
+P-483,W,T,Hard,results table (same pairing),3,W|elvina kalieva,exact name,W|katie volynets,exact name,2026-09-21,true match date (results table),tml Seoul R32 6-3 6-0
+P-488,W,T,Hard,results table (same pairing),3,W|oleksandra oliynykova,exact name,W|vivian wolff,exact name,2026-09-22,true match date (results table),tml Singapore R32 6-1 7-6
+P-494,W,T,Hard,results table (same pairing),3,W|aliaksandra sasnovich,exact name,W|andreeva mirra,exact name,2026-09-23,true match date (results table),tml Singapore R16 6-2 6-2
+P-495,W,W125,,results table (same pairing),3,W|jessica pieri,exact name,W|gormaz leyre romero,exact name,2026-09-23,true match date (results table),espn Delta Motors Tolentino Open R2 3-6 6-4 6-1
+P-496,M,ITF,,unknown,3,M|marek wojciech,matched surname/initials,M|iiro vasa,matched surname/initials,2026-09-22,card date minus 1 day,
+P-539,M,T,Hard,results table (same pairing),3,M|aleksandar kovacevic,exact name,M|berrettini matteo,exact name,2026-10-07,true match date (results table),tml Shanghai R128 6-7 6-1 6-4
+P-540,M,T,Hard,results table (same pairing),3,M|adrian mannarino,exact name,M|basilashvili nikoloz,exact name,2026-09-21,tournament start of the matched result (results table),tml Shanghai R128 6-3 2-2
+P-541,M,T,Hard,results table (same pairing),3,M|bellucci mattia,exact name,M|yi zhou,exact name,2026-10-07,true match date (results table),tml Shanghai R128 6-4 3-6 7-6
+P-551,M,T,Hard,results table (same pairing),3,M|adolfo daniel vallejo,exact name,M|royer valentin,exact name,2026-10-08,true match date (results table),tml Shanghai R128 6-3 6-1
+P-555,M,T,Hard,results table (same pairing),3,M|kopriva vit,exact name,M|bergs zizou,exact name,2026-10-08,true match date (results table),tml Shanghai R128 6-3 6-1
+P-556,M,T,Hard,results table (same pairing),3,M|cameron norrie,exact name,M|dalibor svrcina,exact name,2026-10-08,true match date (results table),tml Shanghai R128 6-3 3-6 6-4
+P-577,M,T,Hard,results table (same pairing),3,M|alexander bublik,exact name,M|brandon nakashima,exact name,2026-10-11,true match date (results table),tml Shanghai R32 6-7 6-3 7-6
+P-585,M,T,Hard,results table (same pairing),3,M|arthur gea,exact name,M|jakub mensik,exact name,2026-10-13,true match date (results table),tml Shanghai R16 7-6 6-4
+P-595,W,W125,,results table (same pairing),3,W|joelle steur,exact name,W|tamara zidansek,exact name,2026-09-29,tournament start of the matched result (results table),wiki 2026 Mallorca Women's Championships – Singles Second round 6-2 6-1
+P-624,M,T,Hard,results table (same pairing),3,M|acosta diaz facundo,exact name,M|basilashvili nikoloz,exact name,2026-10-21,true match date (results table),tml Almaty R16 6-2 6-4
+P-639,W,W125,,results table (same pairing),3,W|hercog polona,exact name,W|lepchenko varvara,exact name,2026-11-09,true match date (results table),espn DIRECTV Open Presentado por Compesar R1 6-2 7-6
+P-649,M,CH,Hard,results table (same pairing),3,M|dalibor svrcina,exact name,M|otto virtanen,exact name,2026-11-09,tournament start of the matched result (results table),tml Orleans R16 6-3 7-5
+P-651,M,T,,unknown,3,M|agustin thiago tirante,exact name,M|aleksandr shevchenko,exact name,2026-11-11,card date minus 1 day,
+P-656,M,CHQ,Hard,results table (same pairing),3,M|piros zsombor,exact name,M|altmaier daniel,exact name,2026-11-09,tournament start of the matched result (results table),tml Orleans QF 7-5 6-4
+P-657,M,T,Hard,results table (same pairing),3,M|alejandro tabilo,exact name,M|agustin thiago tirante,exact name,2026-11-13,true match date (results table),tml Stockholm SF 7-5 7-6
+P-663,M,CH,Hard,results table (same pairing),3,M|forejtek jonas,exact name,M|marvin moeller,exact name,2026-11-09,tournament start of the matched result (results table),tml Monastir SF 7-6 6-1

@@ -1,0 +1,11 @@
+{
+ "draws": 106564800,
+ "outcome_draws": 106444800,
+ "draws_per_game": 4200,
+ "games_simulated": 12672,
+ "central80_coverage_margin": 0.8166824494949495,
+ "central80_coverage_total": 0.8205492424242424,
+ "max_abs_sim_vs_exact_prob": 0.0295430155623978,
+ "book_line_bootstrap_draws": 120000,
+ "seconds": 135.5
+}

@@ -1,0 +1,8 @@
+{
+ "draws": 156683500,
+ "game_draws": 126583500,
+ "draws_per_game": 1500,
+ "worst_chunk_mean_abs_sim_minus_analytic_p_home_win": 0.014113681917739826,
+ "seed": 20261217,
+ "book_bootstrap_draws": 30100000
+}

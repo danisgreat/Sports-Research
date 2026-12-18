@@ -214,3 +214,105 @@ python validate.py 9000; python export.py
 * **Women's competitions.** NRLW, women's Origin and women's internationals have few games. Their settings borrow from
   the pooled women's family.
 * **Book-line set.** Very small (44 distinct picks), so any edge, positive or negative, is not established.
+
+## 9. Closing-line test (18 December 2026)
+
+The owner allowed historical closing lines and prices to be downloaded for evaluation only ("Sure", 18 Dec 2026).
+Nothing here changes the model: the predictions are the walk-forward fold predictions from section 4, made before
+this test was run. Code: `closing.py` (`python closing.py` downloads and tests; re-runnable). Tables:
+`results/closing_line_test.csv` (hit rates, Brier scores and returns) and `results/closing_line_summary.csv` (MAE,
+calibration, match rates, by season, run facts). The per-game join with prices is kept private in
+`~/sports_private_data/model_boost_2026_12_17/rugby_league/closing/`.
+
+**Sources.**
+* aussportsbetting.com, the suggested first source, answers with a Cloudflare bot check (HTTP 403). It was not used,
+  and no copy of its workbook was fetched from anywhere else.
+* No public Super League closing-line archive was found that could be read: oddsportal's archive is disallowed in its
+  robots file and served encoded, and betexplorer carries no rugby league. **So there is no Super League test.**
+* The source used is Betfair's own free price files ("Sports and Racing CSV files", betfair-datascientists.github.io,
+  no login): NRL 2021-2026 and NRLW 2021-2025, plus 3 NRLW 2026 games inside the NRL 2026 file. 12 files, 1.2 s
+  apart, with receipts kept privately. These are exchange prices, not a bookmaker's, taken 1 minute before the start.
+* **Line.** Each quote on the handicap and total ladders implies a market median. The fair line is the median of those
+  values, and the closing line is the quoted half-point line nearest it. The fair-line spread agrees with the
+  head-to-head price (correlation 0.99).
+* **Price.** The price is the best back price 1 minute before the start, or the last traded price when the spread is
+  wide. Returns are shown before and after 5% commission. At the average price of 1.94, the net break-even is about
+  52.9%.
+
+**Matching.**
+* **Totals.** 1,448 Betfair events. 2 are Betfair test events (TestA v TestB). The other 1,446 all matched a game in
+  the table (100%):
+  * 1,423 on teams and date within 1 day;
+  * 23 more where Betfair's date is the listing date, 2 to 9 days before kick-off. For these, the table game had to be
+    the pair's only meeting in that window, and the margin had to agree.
+* **Alias table.** The alias table is in `closing.py` (`ALIAS`).
+* **Unmatched.** Nothing is unmatched by competition and season. The only thin spots are NRLW games with no handicap
+  line: 119 of 206 NRLW games have one.
+* **Settlement check.** Betfair's own settlement agrees with our outcome on 1,341 of 1,342 handicap closing lines and
+  1,357 of 1,357 totals.
+* **Out of time.** No fold prediction was missing. A replay of 3 random games with `predict.py` `as_of` gave the same
+  expectations from results dated up to the day before.
+
+**Hit rate of the model's side at the closing line** (Wilson 95% interval; break-even 52.38%).
+
+| competition, family | picks | hit rate (95%) | at edge >= 0.03 | at >= 0.05 | at >= 0.08 |
+|---|---:|---|---|---|---|
+| All lines (NRL + NRLW) | 2,699 | 52.5% (50.6 to 54.4) | 52.5% (50.3 to 54.7), 2,034 | 52.0% (49.5 to 54.4), 1,612 | 51.1% (48.1 to 54.1), 1,088 |
+| NRL handicap | 1,223 | 52.4% (49.6 to 55.2) | 51.7% (48.5 to 54.8) | 51.9% (48.4 to 55.4) | 50.6% (46.4 to 54.8) |
+| NRL total | 1,222 | 52.5% (49.7 to 55.3) | 53.2% (50.0 to 56.5) | 52.3% (48.7 to 56.0) | 51.7% (47.2 to 56.3) |
+| NRLW handicap | 119 | 47.9% (39.1 to 56.8) | 48.8% (38.6 to 59.2) | 48.4% (36.4 to 60.6) | 47.7% (33.8 to 62.1) |
+| NRLW total | 135 | 57.0% (48.6 to 65.1) | 57.4% (47.4 to 67.0) | 52.9% (41.2 to 64.3) | 53.7% (38.7 to 67.9) |
+
+* **Bigger edges do worse.** The hit rate falls as the model's edge over 50% grows. That is the opposite of what a
+  real edge would show.
+* **Brier score on the cover or over outcome at the closing line** (lower is better):
+
+  | family | model | market's own fair probability | coin (0.5) |
+  |---|---:|---:|---:|
+  | handicap | 0.2603 | 0.2504 | 0.25 |
+  | total | 0.2551 | 0.2495 | 0.25 |
+
+  The model's probabilities at the market's line score worse than a coin.
+* **The totals result is a lean, not skill.** In this period an under bet on every game won 52.9% of the time. The
+  model picked the under 58% of the time, and its total sides won 53.0%, about the same as always betting under.
+* **Seasons.** Totals hit 60.5% in 2021 and 57.7% in 2022, then 49% to 51% from 2023 to 2026.
+
+**Return at the closing price** (flat stakes; 95% interval by game bootstrap, 20,000 resamples per cell).
+
+| subset | priced picks | before commission | after 5% commission (95%) |
+|---|---:|---:|---|
+| All lines | 2,376 | +2.8% | +0.3% (-3.7% to +4.3%) |
+| NRL handicap | 1,121 | +2.8% | +0.3% (-5.3% to +5.9%) |
+| NRL total | 1,089 | +3.4% | +0.9% (-4.7% to +6.5%) |
+| Head to head, NRL + NRLW | 1,360 | -2.4% | -4.0% (-7.9% to 0.0%) |
+
+**Closing line as a forecast compared with the model** (same games; `closing_line_summary.csv`).
+
+| | games | closing line MAE | model MAE (mean / median) | closing RMSE | model RMSE |
+|---|---:|---:|---|---:|---:|
+| NRL margin | 1,223 | **13.76** | 14.28 / 14.26 | **17.54** | 18.38 |
+| NRL total | 1,222 | **10.55** | 10.73 / 10.73 | **13.07** | 13.36 |
+| NRLW margin | 119 | **12.69** | 13.53 / 13.49 | **15.75** | 16.35 |
+| NRLW total | 135 | **9.99** | 10.22 / 10.32 | **12.30** | 12.62 |
+
+* **Head to head.** The market's head-to-head probability has a Brier score of 0.2062, against the model's 0.2170.
+  Both are close to calibrated in the middle deciles. Both overrate the heaviest favourites: 0.84 predicted against
+  0.78 observed for the market, and 0.84 against 0.78 for the model.
+* **Draws.** The test ran 1,920,000 bootstrap draws, recorded in `closing_line_summary.csv`. `simulation.json` is
+  unchanged.
+
+**Verdict.** The model does not beat the closing line. Its margin and total forecasts are clearly worse than the
+closing line's on the same games: NRL margin MAE is 14.28 against 13.76, and total MAE is 10.73 against 10.55. Its
+probabilities at the market's own line score worse than a coin flip. Over 2,699 NRL and NRLW line picks its side wins
+52.5% (50.6% to 54.4%). That interval includes the 52.38% break-even and sits below the 52.9% needed at real exchange
+prices after commission. The return after commission is +0.3%, with an interval from -3.7% to +4.3%. The only
+positive pocket, NRL and NRLW totals, comes from a lean towards the under in years when unders paid, and it
+disappeared from 2023. Larger model edges win less often, not more. The closing line knows what the model does not
+(team lists, injuries, rested players, weather), so this model should not be used to bet against closing prices. Its
+use is as a prior where no market exists, and as a check on stale or opening lines.
+
+**Limits of this test.**
+* Only NRL and NRLW from 2021 are covered. No Super League, NSW Cup, QLD Cup, State of Origin or internationals.
+* Exchange prices 1 minute before the start stand in for bookmaker closing lines.
+* NRLW ladders are thin: many games have one line and few have tight prices.
+* About 12% of the 2,699 picks (323) have no executable price and are left out of the return.

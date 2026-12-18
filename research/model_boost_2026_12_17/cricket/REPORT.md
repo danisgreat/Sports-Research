@@ -188,3 +188,110 @@ MI Emirates batted first and made 45 after 6 and 140/9. Both unders won.
 - **Venue.** The owner's message has no venue, so the venue effect is zero unless `--venue` is given.
 - **Competition quality.** Player strength is relative to each competition's own rates. Players from weak competitions may be rated too high. The repository's `t20_scale` work solves this jointly and found it helps internationals.
 - **Calendar 2026 is partly in sample.** The 2026 walk-forward model was fitted through 2025, and 2026 innings enter only through lagged inputs. The final parameters use everything to 15 Dec 2026.
+
+## Closing-line test (18 December 2026)
+
+**Research only, evaluation only.** On 18 December 2026 the owner allowed historical closing lines and prices to be downloaded for testing. Nothing below changed the model, its parameters or the results above. The model was chosen before this test was run. Raw files and the per-game joined table are private, in `~/sports_private_data/model_boost_2026_12_17/cricket/closing/`. Only summary tables are in this folder. Code: [closing.py](closing.py). It is re-runnable: it downloads the file if it is missing, then joins and tests.
+
+### What could and could not be tested
+
+- **The markets this model prices could not be tested.** These are a side's first-innings runs and runs after over 6 (or 10, or 25 balls). No public archive of closing lines for them was found. What was checked, on 18 December 2026:
+  - aussportsbetting.com: refused this client with a 403.
+  - Betfair historical data: login only.
+  - Kaggle, GitHub and Hugging Face odds sets: none carry innings or powerplay lines.
+  - OddsPortal, through the OddsHarvester scraper: no cricket odds table.
+  - The Odds API and OddsPapi: historical data is paid only.
+
+  So there is no closing first-innings or powerplay line to measure the model against. The closing line's own error (MAE) can't be compared with the model's error for these markets.
+- **What was available is match-winner closing probabilities.**
+  - Source: [Bet Better, "Cricket favourites 2023-2026"](https://betbetter.world/studies/cricket-favourites-2023-2026), CC BY 4.0, credit Bet Better (betbetter.world). The SHA-256 of the file is `488ceb1d…7f66`. The same file is on Mendeley Data (doi 10.17632/5mygfmbjsj.1), but that download sits behind a Cloudflare challenge and wasn't pursued.
+  - Contents: 424 matches from 9 Jan 2023 to 27 Oct 2026, covering 250 men's ODIs, 22 men's T20Is (Sep–Oct 2026), 94 CPL games, 34 Hundred men's games and 24 Hundred women's games.
+  - Each row gives the margin-free closing chance averaged over at least 3 bookmakers (about 8 on average). The **prices themselves are not given**. The source states an average bookmaker margin of 5.35%.
+- **This test is NOT like-for-like.** The model isn't a match-winner model. Its implied P(win) comes from its own innings simulation (the chase model in simulate.py):
+  - the side batting first posts T, drawn from its walk-forward total model;
+  - the chaser's unconstrained innings U is drawn from its batting-first model plus the +10 chase shift, with correlation ρ (0 for T20, 0.15 for ODI);
+  - the chaser wins if U > T. Ties (about 0.6% of draws) are excluded, as the data excludes ties.
+
+  The model knows nothing about the toss result itself, team news, weather or Duckworth-Lewis-Stern (DLS) reductions.
+
+### Join and out-of-time rules
+
+- **Matching rule.** Each source row was matched on:
+  - competition and gender;
+  - date within ±1 day;
+  - both team names, using an explicit alias table. The aliases are Antigua & Barbuda → Antigua and Barbuda Falcons, St Kitts & Nevis → St Kitts and Nevis Patriots, and Saint Lucia Kings → St Lucia Kings.
+- **Match rate: 424 of 424 (100%).** Every competition-season matched in full, so there are no unmatched competition-seasons. All matches fell on the same date.
+- **Checks.** The source's toss winner agreed with Cricsheet in 424 of 424 games, and its result in 424 of 424.
+- **First version fixed before any result was read.** The first version didn't filter on gender, which left 4 CPL games ambiguous with the women's CPL double-header. It was fixed before any result was read.
+- **Out of time.** Every probability uses:
+  - the walk-forward total model of the game's year, fitted on earlier years only;
+  - that year's residual distribution, built from earlier years' out-of-time residuals;
+  - features from innings dated before the game day.
+
+  No fold was missing, so nothing was re-run.
+- **Which probability is primary.** The primary probability uses the actual batting order. The toss comes before the close, and the source says closing prices are usually set after the toss. A pre-toss version averages the two batting orders.
+- **Monte Carlo.** There were 539,068,000 draws (seed 20262435):
+  - 169.6 million for the win simulation, at 100,000 per game per batting order;
+  - 369.5 million for the game bootstraps.
+
+  `results/simulation.json` was left unchanged, as asked. The count is in `closing_line_summary.csv`.
+
+### Results ([results/closing_line_summary.csv](results/closing_line_summary.csv), [results/closing_line_test.csv](results/closing_line_test.csv))
+
+**Games used, by competition:** 250 ODI, 94 CPL, 34 Hundred men, 24 Hundred women and 22 T20I, for 424 in total.
+
+**Accuracy.** Brier score: lower is better, and a coin flip scores 0.25. The last column is the model's Brier minus the closing line's, with a game-bootstrap 95% interval.
+
+| Games | n | Model | Model, pre-toss | Closing line | Model − close (95%) |
+|---|---:|---:|---:|---:|---|
+| All | 424 | 0.2299 | 0.2334 | **0.2262** | +0.0037 (−0.0067 to +0.0140) |
+| ODI | 250 | 0.2419 | 0.2409 | **0.2320** | +0.0099 (−0.0043 to +0.0237) |
+| CPL | 94 | **0.2305** | 0.2373 | 0.2368 | −0.0062 (−0.0305 to +0.0186) |
+| T20I | 22 | **0.1340** | 0.1414 | 0.1378 | −0.0038 |
+| Hundred men | 34 | 0.2276 | 0.2407 | **0.2225** | +0.0051 |
+| Hundred women | 24 | **0.1938** | 0.2144 | 0.2102 | −0.0164 |
+| All except DLS-reduced games | 385 | 0.2266 | 0.2314 | **0.2252** | +0.0015 (−0.0095 to +0.0125) |
+
+- **Log loss.** The model scores 0.650 and the close 0.642.
+- **Favourites.** The closing favourite won 63.4% of games, and the model's favourite 58.7%.
+- **How the two compare.** The model and the close correlate at 0.72, with a mean absolute gap of 0.094.
+- **Does the model add information? Weakly.** A logistic regression of the result on both forecasts gives the close a weight of 0.61 (95% interval 0.22–1.05) and the model 0.50 (0.08–0.98). In this small sample, the model carries some information the close doesn't.
+
+**Hit rates and returns.**
+
+- No actual prices exist. "Fair" returns are at the margin-free closing chance (price = 1/p).
+- "Avg book" is an approximate average bookmaker price: 1/(p × 1.0535).
+- 95% intervals for returns are game bootstraps with 20,000 resamples.
+- The 52.38% break-even belongs to a 1.91 line and doesn't apply to match-winner prices. It is shown only because the test format asks for it.
+
+| Bet | Threshold | n | Hit | Wilson 95% | Market-expected hit | Return at fair price (95%) | Return at avg book (95%) |
+|---|---|---:|---:|---|---:|---|---|
+| Model's favourite | \|p−0.5\| ≥ 0 | 424 | 58.7% | 54.0–63.3% | 59.2% | −0.7% (−9.3 to +7.6) | −5.8% (−13.7 to +2.3) |
+| Model's favourite | ≥ 0.03 | 362 | 61.3% | 56.2–66.2% | 60.1% | +2.4% (−6.5 to +11.3) | −2.8% (−11.3 to +5.6) |
+| Model's favourite | ≥ 0.05 | 328 | 63.4% | 58.1–68.4% | 61.4% | +4.1% (−5.0 to +13.2) | −1.2% (−9.7 to +7.5) |
+| Model's favourite | ≥ 0.08 | 258 | 64.7% | 58.7–70.3% | 63.3% | +2.8% (−7.0 to +12.4) | −2.4% (−11.7 to +6.9) |
+| Model's side vs the close | edge ≥ 0 | 424 | 48.8% | 44.1–53.6% | 43.7% | +10.7% (−1.4 to +22.9) | +5.1% (−6.3 to +16.7) |
+| Model's side vs the close | edge ≥ 0.03 | 342 | 47.7% | 42.4–53.0% | 42.5% | +10.7% (−2.9 to +24.4) | +5.1% (−8.0 to +18.3) |
+| Model's side vs the close | edge ≥ 0.05 | 296 | 46.0% | 40.4–51.6% | 41.7% | +8.3% (−6.5 to +23.4) | +2.8% (−11.3 to +17.2) |
+| Model's side vs the close | edge ≥ 0.08 | 221 | 45.2% | 38.8–51.8% | 40.6% | +10.2% (−7.3 to +28.2) | +4.6% (−12.1 to +21.6) |
+
+- **Every return interval includes zero.**
+- **Pre-toss, the returns shrink.** Taking the model's side against the close with batting order unknown returns +1.1% at the fair price (−11.1 to +13.6). So most of the apparent edge comes from knowing who bats first, which the close should also know.
+- **By competition** (rows in the CSV), the pattern follows a known market bias rather than the model:
+  - ODI favourites under-performed their price in this sample. Always backing the ODI underdog returns +15.6% at the fair price (−2.5 to +34.1), with no model.
+  - The model's ODI favourites lose 12.2% (−22.7 to −1.4).
+  - The model's CPL favourites return +13.7% (−5.4 to +33.0). However, always backing the CPL favourite returns a similar +13.6%.
+- **Market calibration** is reasonable. Closing favourites priced 50–55% won 57%, 55–60% won 56%, 60–65% won 67%, 65–70% won 65%, 70–80% won 68%, and 80%+ won 93%. Across all games the price was 63.0% and the win rate 63.4%.
+- **Closing-line MAE against model MAE.** This can't be computed: no closing first-innings or powerplay line exists. The model's first-innings total MAE on these 406 settled games is 42.0 runs, and there is no market figure to set against it.
+
+### Verdict
+
+- **The like-for-like test can't be run.** No public source holds closing lines for the first-innings runs or powerplay markets this model prices.
+- **The only closing data found is match-winner.** It covers 424 ODI, T20I, CPL and Hundred games from 2023 to 2026, and all 424 were matched.
+- **On that set, the closing price is the better forecaster.** Its Brier score is 0.226 against the model's 0.230, though the difference is within noise.
+- **The model is not shown to beat the market.**
+  - Its side against the close shows a positive return: about +11% at the margin-free price and about +5% after a typical bookmaker margin. The intervals run well below zero.
+  - The return mostly disappears when the batting order is treated as unknown.
+  - Much of it follows the ODI favourite-longshot pattern rather than anything specific to the model.
+- **There is a weak sign of value as a second opinion.** The model carries some information the close doesn't, with a regression weight of about 0.5.
+- **What a real test needs.** It needs closing first-innings and powerplay lines with prices, for example Betfair historical line markets, which need an account.
