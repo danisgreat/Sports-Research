@@ -1,0 +1,23 @@
+{
+ "variant": "full_ixcal",
+ "rule": "lowest mean of margin and total log loss (threshold grids), all held-out games 2016-2026",
+ "score": 0.5655815277866797,
+ "table": [
+  [
+   "full",
+   0.56625
+  ],
+  [
+   "full_ix",
+   0.56598
+  ],
+  [
+   "full_ixcal",
+   0.56558
+  ],
+  [
+   "fullcal",
+   0.56581
+  ]
+ ]
+}

@@ -1,0 +1,3 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Tennis/UTR PTT Clemson Men,2025,scores24_rapi,52,2025-10-06,2025-10-31,MATCH_DATE_UTC:47;MATCH_DATE_UTC_RET:5
+Tennis/UTR PTT Clemson Men,2026,scores24_rapi,20,2026-04-23,2026-08-30,MATCH_DATE_UTC:18;MATCH_DATE_UTC_RET:2

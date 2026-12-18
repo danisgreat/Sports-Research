@@ -1,0 +1,208 @@
+section,key,value,n,note
+match,"source games with a closing handicap or total, 2016-2026",10656,,
+match,"matched to a games.csv fit-table game (date +-1 day, both teams)",9171,,match rate 0.861
+match,status: matched,9171,,
+match,status: no fit-table game within 1 day,1410,,
+match,status: team name unknown,75,,
+match,matched games whose source score equals games.csv's 80-minute score,10249,10265.0000,0.998
+match,matched games needing a walk-forward re-run (missing fold prediction),0,,
+match,"matched games scored (2016-2026, fold prediction present)",10265,,
+matched_games_by_competition,Top 14,1735,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,United Rugby Championship,1397,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Premiership,1274,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Super Rugby,1023,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Pro D2,801,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,NPC,623,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Champions Cup,622,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Challenge Cup,530,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Japan League One,451,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Tests,393,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Six Nations,155,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,The Rugby Championship,94,,"games with a closing handicap or total, 2016-2026"
+matched_games_by_competition,Rugby World Cup,73,,"games with a closing handicap or total, 2016-2026"
+unmatched_competition_season,Aviva Premiership Rugby 2016-17,1,130.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Aviva Premiership Rugby 2017-18,1,126.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Bunnings NPC 2025,2,37.0000,no fit-table game within 1 day=2
+unmatched_competition_season,European Rugby Champions Cup 2017-18,3,60.0000,no fit-table game within 1 day=3
+unmatched_competition_season,European Rugby Champions Cup 2018-19,1,50.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Friendly International 2016,8,62.0000,no fit-table game within 1 day=5; team name unknown=3
+unmatched_competition_season,Friendly International 2017,4,40.0000,team name unknown=2; no fit-table game within 1 day=2
+unmatched_competition_season,Friendly International 2018,6,48.0000,team name unknown=3; no fit-table game within 1 day=3
+unmatched_competition_season,Friendly International 2019,6,22.0000,team name unknown=4; no fit-table game within 1 day=2
+unmatched_competition_season,Friendly International 2021,4,42.0000,no fit-table game within 1 day=3; team name unknown=1
+unmatched_competition_season,Friendly International 2022,8,62.0000,no fit-table game within 1 day=5; team name unknown=3
+unmatched_competition_season,Friendly International 2023,7,22.0000,team name unknown=7
+unmatched_competition_season,Friendly International 2024,6,65.0000,team name unknown=3; no fit-table game within 1 day=3
+unmatched_competition_season,Friendly International 2025,9,67.0000,team name unknown=6; no fit-table game within 1 day=3
+unmatched_competition_season,Friendly International 2026,10,23.0000,team name unknown=6; no fit-table game within 1 day=4
+unmatched_competition_season,Guinness Pro12 2016-17,4,127.0000,no fit-table game within 1 day=4
+unmatched_competition_season,Guinness Pro14 2017-18,2,138.0000,no fit-table game within 1 day=2
+unmatched_competition_season,Guinness Pro14 2018-19,1,137.0000,no fit-table game within 1 day=1
+unmatched_competition_season,League One 2021-22,6,50.0000,no fit-table game within 1 day=6
+unmatched_competition_season,League One 2023-24,2,70.0000,no fit-table game within 1 day=2
+unmatched_competition_season,League One 2024-25,1,72.0000,no fit-table game within 1 day=1
+unmatched_competition_season,League One 2025-26,4,67.0000,no fit-table game within 1 day=4
+unmatched_competition_season,Mitre 10 Cup 2016,1,75.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Mitre 10 Cup 2020,6,46.0000,no fit-table game within 1 day=6
+unmatched_competition_season,Premiership Rugby 2022-23,6,113.0000,no fit-table game within 1 day=6
+unmatched_competition_season,Premiership Rugby 2023-24,1,92.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Pro D2 2015-16,136,139.0000,no fit-table game within 1 day=119; team name unknown=17
+unmatched_competition_season,Pro D2 2020-21,195,195.0000,no fit-table game within 1 day=195
+unmatched_competition_season,Pro D2 2021-22,167,167.0000,no fit-table game within 1 day=167
+unmatched_competition_season,Pro D2 2022-23,169,169.0000,no fit-table game within 1 day=169
+unmatched_competition_season,Pro D2 2023-24,168,169.0000,no fit-table game within 1 day=168
+unmatched_competition_season,Pro D2 2024-25,183,184.0000,no fit-table game within 1 day=183
+unmatched_competition_season,Pro D2 2025-26,245,246.0000,no fit-table game within 1 day=245
+unmatched_competition_season,Pro D2 2026-27,56,56.0000,no fit-table game within 1 day=56
+unmatched_competition_season,Super Rugby 2017,1,118.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Super Rugby 2020,18,103.0000,no fit-table game within 1 day=18
+unmatched_competition_season,Super Rugby 2021,1,67.0000,no fit-table game within 1 day=1
+unmatched_competition_season,Top 14 2016-17,5,185.0000,no fit-table game within 1 day=5
+unmatched_competition_season,Top 14 2017-18,2,179.0000,no fit-table game within 1 day=2
+unmatched_competition_season,Top 14 2022-23,5,128.0000,no fit-table game within 1 day=5
+unmatched_competition_season,Top 14 2024-25,1,187.0000,no fit-table game within 1 day=1
+unmatched_competition_season,United Rugby Championship 2022-23,3,140.0000,no fit-table game within 1 day=3
+unmatched_competition_season,WXV Global Series Women 2026,20,20.0000,team name unknown=20
+margin_mae,ALL: closing handicap (-line) vs result,11.169241411113672,8674.0000,
+margin_mae,ALL: model margin vs result,11.857464716638203,8674.0000,
+margin_mae,ALL: model minus line MAE,0.6882233055245308,8674.0000,
+total_mae,ALL: closing total line vs result,11.272064872487954,8509.0000,
+total_mae,ALL: model total vs result,11.70438160039048,8509.0000,
+total_mae,ALL: model minus line MAE,0.43231672790252595,8509.0000,
+margin_mae,2016-2020: closing handicap (-line) vs result,10.75305096913137,4179.0000,
+margin_mae,2016-2020: model margin vs result,11.34360883495061,4179.0000,
+margin_mae,2016-2020: model minus line MAE,0.590557865819239,4179.0000,
+total_mae,2016-2020: closing total line vs result,10.905848963474828,4052.0000,
+total_mae,2016-2020: model total vs result,11.349520298410864,4052.0000,
+total_mae,2016-2020: model minus line MAE,0.4436713349360364,4052.0000,
+margin_mae,2021-2026: closing handicap (-line) vs result,11.556173526140157,4495.0000,
+margin_mae,2021-2026: model margin vs result,12.33519635836734,4495.0000,
+margin_mae,2021-2026: model minus line MAE,0.7790228322271826,4495.0000,
+total_mae,2021-2026: closing total line vs result,11.605003365492484,4457.0000,
+total_mae,2021-2026: model total vs result,12.02699726016643,4457.0000,
+total_mae,2021-2026: model minus line MAE,0.4219938946739461,4457.0000,
+margin_mae,Challenge Cup: closing handicap (-line) vs result,11.276341948310138,503.0000,
+margin_mae,Challenge Cup: model margin vs result,12.697810064848118,503.0000,
+margin_mae,Challenge Cup: model minus line MAE,1.42146811653798,503.0000,
+total_mae,Challenge Cup: closing total line vs result,12.092592592592593,513.0000,
+total_mae,Challenge Cup: model total vs result,12.4690452660504,513.0000,
+total_mae,Challenge Cup: model minus line MAE,0.3764526734578073,513.0000,
+margin_mae,Champions Cup: closing handicap (-line) vs result,11.50253807106599,591.0000,
+margin_mae,Champions Cup: model margin vs result,12.703594668883017,591.0000,
+margin_mae,Champions Cup: model minus line MAE,1.2010565978170273,591.0000,
+total_mae,Champions Cup: closing total line vs result,11.293969849246231,597.0000,
+total_mae,Champions Cup: model total vs result,11.982249196296566,597.0000,
+total_mae,Champions Cup: model minus line MAE,0.6882793470503348,597.0000,
+margin_mae,Japan League One: closing handicap (-line) vs result,13.154545454545454,385.0000,
+margin_mae,Japan League One: model margin vs result,12.905669844598076,385.0000,
+margin_mae,Japan League One: model minus line MAE,-0.2488756099473779,385.0000,
+total_mae,Japan League One: closing total line vs result,13.419437340153452,391.0000,
+total_mae,Japan League One: model total vs result,13.245421873670734,391.0000,
+total_mae,Japan League One: model minus line MAE,-0.17401546648271804,391.0000,
+margin_mae,NPC: closing handicap (-line) vs result,12.433745583038869,566.0000,
+margin_mae,NPC: model margin vs result,12.655438561402896,566.0000,
+margin_mae,NPC: model minus line MAE,0.22169297836402713,566.0000,
+total_mae,NPC: closing total line vs result,11.7946735395189,582.0000,
+total_mae,NPC: model total vs result,12.357664741450858,582.0000,
+total_mae,NPC: model minus line MAE,0.5629912019319576,582.0000,
+margin_mae,Premiership: closing handicap (-line) vs result,11.062905844155845,1232.0000,
+margin_mae,Premiership: model margin vs result,11.874582161932373,1232.0000,
+margin_mae,Premiership: model minus line MAE,0.8116763177765289,1232.0000,
+total_mae,Premiership: closing total line vs result,11.60498793242156,1243.0000,
+total_mae,Premiership: model total vs result,12.042167999753332,1243.0000,
+total_mae,Premiership: model minus line MAE,0.43718006733177184,1243.0000,
+margin_mae,Pro D2: closing handicap (-line) vs result,9.777852348993289,745.0000,
+margin_mae,Pro D2: model margin vs result,9.894361095325811,745.0000,
+margin_mae,Pro D2: model minus line MAE,0.1165087463325225,745.0000,
+total_mae,Pro D2: closing total line vs result,10.436920222634509,539.0000,
+total_mae,Pro D2: model total vs result,10.699922016041702,539.0000,
+total_mae,Pro D2: model minus line MAE,0.2630017934071933,539.0000,
+margin_mae,Rugby World Cup: closing handicap (-line) vs result,11.785714285714286,70.0000,
+margin_mae,Rugby World Cup: model margin vs result,14.461515143454013,70.0000,
+margin_mae,Rugby World Cup: model minus line MAE,2.675800857739727,70.0000,
+total_mae,Rugby World Cup: closing total line vs result,10.429577464788732,71.0000,
+total_mae,Rugby World Cup: model total vs result,11.636876253697771,71.0000,
+total_mae,Rugby World Cup: model minus line MAE,1.2072987889090392,71.0000,
+margin_mae,Six Nations: closing handicap (-line) vs result,10.606666666666667,150.0000,
+margin_mae,Six Nations: model margin vs result,10.686782676571898,150.0000,
+margin_mae,Six Nations: model minus line MAE,0.08011600990523071,150.0000,
+total_mae,Six Nations: closing total line vs result,10.956953642384105,151.0000,
+total_mae,Six Nations: model total vs result,11.339816829839137,151.0000,
+total_mae,Six Nations: model minus line MAE,0.38286318745503145,151.0000,
+margin_mae,Super Rugby: closing handicap (-line) vs result,11.927894736842106,950.0000,
+margin_mae,Super Rugby: model margin vs result,12.454074822623594,950.0000,
+margin_mae,Super Rugby: model minus line MAE,0.5261800857814887,950.0000,
+total_mae,Super Rugby: closing total line vs result,11.286447638603697,974.0000,
+total_mae,Super Rugby: model total vs result,11.636024284891436,974.0000,
+total_mae,Super Rugby: model minus line MAE,0.34957664628773877,974.0000,
+margin_mae,Tests: closing handicap (-line) vs result,11.866754617414248,379.0000,
+margin_mae,Tests: model margin vs result,13.463226248532148,379.0000,
+margin_mae,Tests: model minus line MAE,1.5964716311179004,379.0000,
+total_mae,Tests: closing total line vs result,11.304289544235925,373.0000,
+total_mae,Tests: model total vs result,11.78551933960177,373.0000,
+total_mae,Tests: model minus line MAE,0.4812297953658451,373.0000,
+margin_mae,The Rugby Championship: closing handicap (-line) vs result,13.222222222222221,90.0000,
+margin_mae,The Rugby Championship: model margin vs result,13.215374808228317,90.0000,
+margin_mae,The Rugby Championship: model minus line MAE,-0.006847413993904539,90.0000,
+total_mae,The Rugby Championship: closing total line vs result,9.3,90.0000,
+total_mae,The Rugby Championship: model total vs result,10.032004798662696,90.0000,
+total_mae,The Rugby Championship: model minus line MAE,0.732004798662695,90.0000,
+margin_mae,Top 14: closing handicap (-line) vs result,10.638066465256797,1655.0000,
+margin_mae,Top 14: model margin vs result,11.430913093173707,1655.0000,
+margin_mae,Top 14: model minus line MAE,0.7928466279169104,1655.0000,
+total_mae,Top 14: closing total line vs result,10.620636864666258,1633.0000,
+total_mae,Top 14: model total vs result,11.051516239845194,1633.0000,
+total_mae,Top 14: model minus line MAE,0.43087937517893593,1633.0000,
+margin_mae,United Rugby Championship: closing handicap (-line) vs result,10.570692194403534,1358.0000,
+margin_mae,United Rugby Championship: model margin vs result,11.169056326650894,1358.0000,
+margin_mae,United Rugby Championship: model minus line MAE,0.5983641322473598,1358.0000,
+total_mae,United Rugby Championship: closing total line vs result,11.110207100591715,1352.0000,
+total_mae,United Rugby Championship: model total vs result,11.62554959286935,1352.0000,
+total_mae,United Rugby Championship: model minus line MAE,0.5153424922776342,1352.0000,
+margin_mae,"ALL: model minus line MAE, game-bootstrap 95% interval","[0.585, 0.796]",8674.0000,
+total_mae,"ALL: model minus line MAE, game-bootstrap 95% interval","[0.339, 0.523]",8509.0000,
+disagreement,mean |model margin - (-line)|,4.002297462283603,8674.0000,
+disagreement,mean |model total - total line|,3.404006291126073,8509.0000,
+market_calibration_HANDICAP,decile 4: mean market p | observed,0.491 | 0.478,4336.0000,
+market_calibration_HANDICAP,decile 5: mean market p | observed,0.507 | 0.511,4337.0000,
+model_calibration_HANDICAP_at_closing_line,decile 0: mean model p | observed,0.062 | 0.480,25.0000,
+model_calibration_HANDICAP_at_closing_line,decile 1: mean model p | observed,0.160 | 0.455,143.0000,
+model_calibration_HANDICAP_at_closing_line,decile 2: mean model p | observed,0.257 | 0.467,411.0000,
+model_calibration_HANDICAP_at_closing_line,decile 3: mean model p | observed,0.359 | 0.473,1206.0000,
+model_calibration_HANDICAP_at_closing_line,decile 4: mean model p | observed,0.454 | 0.502,2512.0000,
+model_calibration_HANDICAP_at_closing_line,decile 5: mean model p | observed,0.547 | 0.488,2681.0000,
+model_calibration_HANDICAP_at_closing_line,decile 6: mean model p | observed,0.642 | 0.532,1238.0000,
+model_calibration_HANDICAP_at_closing_line,decile 7: mean model p | observed,0.739 | 0.456,364.0000,
+model_calibration_HANDICAP_at_closing_line,decile 8: mean model p | observed,0.840 | 0.581,74.0000,
+model_calibration_HANDICAP_at_closing_line,decile 9: mean model p | observed,0.933 | 0.737,19.0000,
+market_calibration_TOTAL,decile 4: mean market p | observed,0.494 | 0.486,2471.0000,
+market_calibration_TOTAL,decile 5: mean market p | observed,0.504 | 0.504,6038.0000,
+model_calibration_TOTAL_at_closing_line,decile 0: mean model p | observed,0.068 | 0.600,5.0000,
+model_calibration_TOTAL_at_closing_line,decile 1: mean model p | observed,0.166 | 0.404,47.0000,
+model_calibration_TOTAL_at_closing_line,decile 2: mean model p | observed,0.264 | 0.507,339.0000,
+model_calibration_TOTAL_at_closing_line,decile 3: mean model p | observed,0.361 | 0.478,1500.0000,
+model_calibration_TOTAL_at_closing_line,decile 4: mean model p | observed,0.451 | 0.488,3214.0000,
+model_calibration_TOTAL_at_closing_line,decile 5: mean model p | observed,0.544 | 0.521,2300.0000,
+model_calibration_TOTAL_at_closing_line,decile 6: mean model p | observed,0.642 | 0.502,814.0000,
+model_calibration_TOTAL_at_closing_line,decile 7: mean model p | observed,0.738 | 0.534,262.0000,
+model_calibration_TOTAL_at_closing_line,decile 8: mean model p | observed,0.829 | 0.500,28.0000,
+market_calibration_1x2_home_win,decile 0: mean market p | observed,0.071 | 0.036,169.0000,
+market_calibration_1x2_home_win,decile 1: mean market p | observed,0.151 | 0.126,451.0000,
+market_calibration_1x2_home_win,decile 2: mean market p | observed,0.256 | 0.245,642.0000,
+market_calibration_1x2_home_win,decile 3: mean market p | observed,0.352 | 0.380,778.0000,
+market_calibration_1x2_home_win,decile 4: mean market p | observed,0.448 | 0.474,707.0000,
+market_calibration_1x2_home_win,decile 5: mean market p | observed,0.555 | 0.589,1213.0000,
+market_calibration_1x2_home_win,decile 6: mean market p | observed,0.652 | 0.705,1818.0000,
+market_calibration_1x2_home_win,decile 7: mean market p | observed,0.748 | 0.828,1844.0000,
+market_calibration_1x2_home_win,decile 8: mean market p | observed,0.850 | 0.914,1769.0000,
+market_calibration_1x2_home_win,decile 9: mean market p | observed,0.918 | 0.971,646.0000,
+winner_brier,market 1x2 no-vig P(home win) Brier (draws count as not home),0.16819252052511807,10238.0000,
+winner_brier,model P(margin > 0) Brier (same games),0.17911321127065988,10238.0000,
+source_agreement,games in both sources (Super Rugby 2016-2019),417,,
+source_agreement,closing handicap equal | within 1 point | mean abs diff,0.441 | 0.921 | 0.54,304.0000,
+source_agreement,closing total equal | within 1 point | mean abs diff,0.453 | 0.889 | 0.59,316.0000,
+asb_mirror,Super Rugby games matched / with closing line 2016-2019,417 / 418,,
+simulation,bootstrap draws in this closing-line test,9980086000,,
+sources,main,"Kaggle archangel0x01/rugby-results-closing-odds-and-match-stats (MIT, 2026-10-22)",,
+sources,cross-check,GitHub kieranbd/superrugby-predictor@0a24c8f data/original_dataset.csv (aussportsbetting Super Rugby mirror),,
+sources,blocked,aussportsbetting.com (Cloudflare challenge 403); oddsportal archive (robots disallow); betexplorer (no rugby),,

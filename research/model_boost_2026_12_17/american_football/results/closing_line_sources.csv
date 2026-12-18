@@ -1,0 +1,38 @@
+competition,season,source,source_games,with_line,matched,score_agrees,with_score
+NFL,2016,nflverse games.csv,267,267,267,,
+NFL,2017,nflverse games.csv,267,267,267,,
+NFL,2018,nflverse games.csv,267,267,267,,
+NFL,2019,nflverse games.csv,267,267,267,,
+NFL,2020,nflverse games.csv,269,269,269,,
+NFL,2021,nflverse games.csv,285,285,285,,
+NFL,2022,nflverse games.csv,284,284,284,,
+NFL,2023,nflverse games.csv,285,285,285,,
+NFL,2024,nflverse games.csv,285,285,285,,
+NFL,2025,nflverse games.csv,285,285,285,,
+NFL,2026,nflverse games.csv,208,208,208,,
+NFL (cross-check),2015,sportsbookreviewsonline nfl-odds-2015-16,267,267,267,267.0,
+NFL (cross-check),2016,sportsbookreviewsonline nfl-odds-2016-17,267,267,267,266.0,
+NFL (cross-check),2017,sportsbookreviewsonline nfl-odds-2017-18,267,267,267,267.0,
+NFL (cross-check),2018,sportsbookreviewsonline nfl-odds-2018-19,267,267,267,267.0,
+NFL (cross-check),2019,sportsbookreviewsonline nfl-odds-2019-20,267,267,267,267.0,
+NFL (cross-check),2020,sportsbookreviewsonline nfl-odds-2020-21,269,269,269,269.0,
+NFL (cross-check),2021,sportsbookreviewsonline nfl-odds-2021-22,285,285,285,285.0,
+NFL Preseason,2016,sportsbookreviewsonline nfl-preseason-odds-2016-17,64,64,64,64.0,
+NFL Preseason,2017,sportsbookreviewsonline nfl-preseason-odds-2017-18,64,64,64,64.0,
+NFL Preseason,2018,sportsbookreviewsonline nfl-preseason-odds-2018-19,65,65,65,65.0,
+NFL Preseason,2019,sportsbookreviewsonline nfl-preseason-odds-2019-20,65,60,65,65.0,
+NFL Preseason,2021,sportsbookreviewsonline nfl-preseason-odds-2021-22,48,48,48,48.0,
+NCAA,2015,sportsbookreviewsonline ncaa-football-2015-16,866,853,864,863.0,
+NCAA,2016,sportsbookreviewsonline ncaa-football-2016-17,876,868,875,875.0,
+NCAA,2017,sportsbookreviewsonline ncaa-football-2017-18,883,801,882,882.0,
+NCAA,2018,sportsbookreviewsonline ncaa-football-2018-19,901,791,900,900.0,
+NCAA,2019,sportsbookreviewsonline ncaa-football-2019-20,1550,1388,1538,1538.0,
+NCAA,2020,sportsbookreviewsonline ncaa-football-2020-21,828,828,817,817.0,
+NCAA,2021,sportsbookreviewsonline ncaa-football-2021-22,1522,1517,1510,1506.0,
+NCAA,2022,sportsbookreviewsonline ncaa-football-2022-23,1273,1273,1263,1259.0,
+NCAA FBS,2021,ESPN summary pickcenter,100,98,100,98.0,98.0
+NCAA FBS,2022,ESPN summary pickcenter,100,100,100,100.0,100.0
+NCAA FBS,2023,ESPN summary pickcenter,277,52,277,174.0,174.0
+NCAA FCS,2023,ESPN summary pickcenter,21,0,21,0.0,0.0
+NFL Preseason,2022,ESPN summary pickcenter,49,49,49,49.0,49.0
+NFL Preseason,2023,ESPN summary pickcenter,49,1,49,1.0,1.0

@@ -1,0 +1,22 @@
+scope,first_pass_source,original_source,compared,agree,disagree,first_pass_rows_in_overlap,not_found_in_original
+Tennis/ATP Almaty,sackmann_atp_fork,espn_scoreboard,27,27,0,27,0
+Tennis/ATP Almaty,tml_atp,espn_scoreboard,27,27,0,27,0
+Tennis/ATP Challenger Tour,sackmann_atp_fork,wikipedia_draws,3189,3189,0,3374,185
+Tennis/ATP Stockholm Open,sackmann_atp_fork,espn_scoreboard,53,53,0,53,0
+Tennis/ATP Stockholm Open,tdcouk_dagbolade,espn_scoreboard,53,53,0,53,0
+Tennis/ATP Stockholm Open,tml_atp,espn_scoreboard,53,53,0,53,0
+Tennis/ATP Winston-Salem,sackmann_atp_fork,espn_scoreboard,320,320,0,326,6
+Tennis/ATP Winston-Salem,tdcouk_dagbolade,espn_scoreboard,291,291,0,326,35
+Tennis/ATP Winston-Salem,tml_atp,espn_scoreboard,320,320,0,326,6
+Tennis/ITF M15,sackmann_atp_fork,wikipedia_itf,451,449,2,485,34
+Tennis/ITF M25,sackmann_atp_fork,wikipedia_itf,298,297,1,310,12
+Tennis/US Open Men's Qualifying,sackmann_atp_fork,espn_scoreboard,220,46,174,224,4
+Tennis/US Open Men's Qualifying,sackmann_atp_fork,wikipedia_draws,214,213,1,224,10
+Tennis/WTA 125,sackmann_wta_fork,espn_scoreboard,5206,5203,3,6352,1146
+Tennis/WTA 125,sackmann_wta_fork,wikipedia_draws,6507,6500,7,7033,526
+Tennis/WTA Korea Open,sackmann_wta_fork,espn_scoreboard,224,224,0,240,16
+Tennis/WTA Korea Open,sackmann_wta_fork,wikipedia_draws,18,18,0,24,6
+Tennis/WTA Korea Open,tdcouk_dagbolade,espn_scoreboard,194,194,0,216,22
+Tennis/WTA Limoges (date conflict),sackmann_wta_fork,espn_scoreboard,208,208,0,212,4
+Tennis/WTA Limoges (date conflict),sackmann_wta_fork,wikipedia_draws,310,310,0,336,26
+Tennis/WTA Singapore,sackmann_wta_fork,espn_scoreboard,27,27,0,31,4

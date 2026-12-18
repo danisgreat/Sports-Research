@@ -1,0 +1,7 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Baseball/CPBL,2012,zxc22,240,2012-03-17,2012-09-30,FINAL_INCL_EXTRA:240
+Baseball/CPBL,2013,zxc22,240,2013-03-23,2013-10-15,FINAL_INCL_EXTRA:240
+Baseball/CPBL,2014,zxc22,240,2014-03-22,2014-10-12,FINAL_INCL_EXTRA:240
+Basketball/Algeria Super Division,2011,afriquebasket,6,2011-12-30,2011-12-30,FINAL_INCL_OT:6
+Basketball/Algeria Super Division,2020,radioalgerie_old,35,2020-01-31,2020-03-14,FINAL_INCL_OT:35
+Basketball/El Salvador LMB,2019,genius_esbf,215,2019-05-04,2019-12-08,FINAL_INCL_OT:215

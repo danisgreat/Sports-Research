@@ -1,0 +1,14 @@
+comparison,kind,date_a,home_a,away_a,score_a,source_a,date_b,home_b,away_b,score_b,source_b
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2023-08-27,CBR Brave,Melbourne Mustangs,0-1,flashscore_results,2023-08-27,Melbourne Mustangs,CBR Brave,1-0,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2024-08-23,CBR Brave,Perth,2-1,flashscore_results,2024-08-23,Perth Thunder,Canberra Brave,1-2,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2024-08-23,Melbourne Ice,Brisbane Lightning,5-0,flashscore_results,2024-08-23,Brisbane Lightning,Melbourne Ice,0-5,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2024-08-24,Newcastle,Melbourne Ice,3-4,flashscore_results,2024-08-24,Melbourne Ice,Newcastle Northstars,4-3,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2024-08-24,Sydney Bears,CBR Brave,2-5,flashscore_results,2024-08-24,Canberra Brave,Sydney Bears,5-2,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2024-08-25,CBR Brave,Melbourne Ice,5-0,flashscore_results,2024-08-25,Melbourne Ice,Canberra Brave,0-5,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2025-08-29,Newcastle,Brisbane Lightning,6-1,flashscore_results,2025-08-29,Brisbane Lightning,Newcastle Northstars,1-6,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2025-08-29,Perth,Melbourne Mustangs,5-2,flashscore_results,2025-08-29,Melbourne Mustangs,Perth Thunder,2-5,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2025-08-30,CBR Brave,Perth,6-1,flashscore_results,2025-08-30,Perth Thunder,Canberra Brave,1-6,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2025-08-30,Melbourne Ice,Newcastle,6-4,flashscore_results,2025-08-30,Newcastle Northstars,Melbourne Ice,4-6,wikipedia_en
+"AIHL finals 2022-2025 (Flashscore vs Wikipedia, earlier pass)",HOME_AWAY_SWAPPED,2025-08-31,Melbourne Ice,CBR Brave,7-3,flashscore_results,2025-08-31,Canberra Brave,Melbourne Ice,3-7,wikipedia_en
+HockeyAllsvenskan 2011-12 regular season (stats.swehockey.se vs Flashscore),HOME_AWAY_SWAPPED,2011-12-27,IK Oskarshamn,Leksands IF,5-2,swehockey_stats,2011-12-27,Leksand,Oskarshamn,2-5,flashscore_results
+"same pairing twice on one UTC date (second row kept in private same_day_repeat_games.csv, not in matches.csv)",SAME_DAY_REPEAT,2021-03-25,SaiPa U20,Jyvaskyla U20,2-1,flashscore_results,,,,,

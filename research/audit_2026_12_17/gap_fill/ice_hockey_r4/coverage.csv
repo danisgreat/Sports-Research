@@ -1,0 +1,54 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Ice Hockey/AIHL Goodall Cup,2026,flashscore_results,5,2026-08-28,2026-08-30,FINAL_INCL_OT=1 FINAL_REG=4
+Ice Hockey/Denmark Metal Ligaen,2011,flashscore_results,12,2011-12-22,2011-12-30,FINAL_INCL_OT=1 FINAL_REG=11
+Ice Hockey/Denmark Metal Ligaen,2012,flashscore_results,204,2012-01-05,2012-12-29,FINAL_INCL_OT=16 FINAL_INCL_SO=18 FINAL_REG=170
+Ice Hockey/Denmark Metal Ligaen,2013,flashscore_results,221,2013-01-02,2013-12-30,FINAL_INCL_OT=23 FINAL_INCL_SO=18 FINAL_REG=179 UNKNOWN_OT=1
+Ice Hockey/Denmark Metal Ligaen,2014,flashscore_results,221,2014-01-03,2014-12-30,FINAL_INCL_OT=23 FINAL_INCL_SO=13 FINAL_REG=184 UNKNOWN_OT=1
+Ice Hockey/Denmark Metal Ligaen,2015,flashscore_results,245,2015-01-03,2015-12-30,FINAL_INCL_OT=22 FINAL_INCL_SO=19 FINAL_REG=203 UNKNOWN_OT=1
+Ice Hockey/Denmark Metal Ligaen,2016,flashscore_results,264,2016-01-04,2016-12-30,FINAL_INCL_OT=29 FINAL_INCL_SO=26 FINAL_REG=209
+Ice Hockey/Denmark Metal Ligaen,2017,flashscore_results,310,2017-01-03,2017-12-30,FINAL_INCL_OT=36 FINAL_INCL_SO=23 FINAL_REG=251
+Ice Hockey/Denmark Metal Ligaen,2018,flashscore_results,282,2018-01-02,2018-12-29,FINAL_INCL_OT=39 FINAL_INCL_SO=17 FINAL_REG=225 UNKNOWN_OT=1
+Ice Hockey/Denmark Metal Ligaen,2019,flashscore_results,233,2019-01-04,2019-12-30,FINAL_INCL_OT=30 FINAL_INCL_SO=19 FINAL_REG=184
+Ice Hockey/Finland U20 SM-sarja,2017,flashscore_results,321,2017-08-25,2017-12-16,FINAL_INCL_OT=51 FINAL_INCL_SO=22 FINAL_REG=248
+Ice Hockey/Finland U20 SM-sarja,2018,flashscore_results,431,2018-01-05,2018-12-16,FINAL_INCL_OT=41 FINAL_INCL_SO=33 FINAL_REG=357
+Ice Hockey/Finland U20 SM-sarja,2019,flashscore_results,429,2019-01-03,2019-12-14,FINAL_INCL_OT=40 FINAL_INCL_SO=26 FINAL_REG=363
+Ice Hockey/Finland U20 SM-sarja,2020,flashscore_results,307,2020-01-03,2020-11-29,FINAL_INCL_OT=37 FINAL_INCL_SO=24 FINAL_REG=246
+Ice Hockey/Finland U20 SM-sarja,2021,flashscore_results,371,2021-01-06,2021-12-18,FINAL_INCL_OT=33 FINAL_INCL_SO=29 FINAL_REG=309
+Ice Hockey/Finland U20 SM-sarja,2022,flashscore_results,483,2022-01-15,2022-12-17,FINAL_INCL_OT=54 FINAL_INCL_SO=30 FINAL_REG=399
+Ice Hockey/Finland U20 SM-sarja,2023,flashscore_results,510,2023-01-06,2023-12-19,FINAL_INCL_OT=53 FINAL_INCL_SO=46 FINAL_REG=411
+Ice Hockey/Finland U20 SM-sarja,2024,flashscore_results,459,2024-01-04,2024-12-21,FINAL_INCL_OT=36 FINAL_INCL_SO=46 FINAL_REG=377
+Ice Hockey/Finland U20 SM-sarja,2025,flashscore_results,434,2025-01-03,2025-12-20,FINAL_INCL_OT=44 FINAL_INCL_SO=47 FINAL_REG=343
+Ice Hockey/Finland U20 SM-sarja,2026,flashscore_results,419,2026-01-03,2026-12-13,FINAL_INCL_OT=48 FINAL_INCL_SO=35 FINAL_REG=336
+Ice Hockey/HockeyAllsvenskan,2011,swehockey_stats,21,2011-12-16,2011-12-30,FINAL_INCL_OT=1 FINAL_INCL_SO=2 FINAL_REG=18
+Ice Hockey/HockeyAllsvenskan,2013,swehockey_stats,363,2013-01-03,2013-12-29,FINAL_INCL_OT=26 FINAL_INCL_SO=50 FINAL_REG=287
+Ice Hockey/HockeyAllsvenskan,2014,swehockey_stats,409,2014-01-03,2014-12-30,FINAL_INCL_OT=47 FINAL_INCL_SO=47 FINAL_REG=315
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013,flashscore_results,180,2013-09-07,2013-12-28,FINAL_INCL_OT=9 FINAL_INCL_SO=16 FINAL_REG=155
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2014,flashscore_results,307,2014-01-08,2014-12-27,FINAL_INCL_OT=26 FINAL_INCL_SO=31 FINAL_REG=250
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2015,flashscore_results,310,2015-01-08,2015-12-29,FINAL_INCL_OT=22 FINAL_INCL_SO=24 FINAL_REG=264
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2016,flashscore_results,303,2016-01-07,2016-12-24,FINAL_INCL_OT=26 FINAL_INCL_SO=22 FINAL_REG=255
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2017,flashscore_results,302,2017-01-08,2017-12-26,FINAL_INCL_OT=41 FINAL_INCL_SO=23 FINAL_REG=238
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2018,flashscore_results,318,2018-01-08,2018-12-26,FINAL_INCL_OT=27 FINAL_INCL_SO=25 FINAL_REG=266
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2019,flashscore_results,340,2019-01-05,2019-12-26,FINAL_INCL_OT=34 FINAL_INCL_SO=24 FINAL_REG=282
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2020,flashscore_results,304,2020-01-07,2020-12-28,FINAL_INCL_OT=38 FINAL_INCL_SO=27 FINAL_REG=239
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2021,flashscore_results,383,2021-01-06,2021-12-29,FINAL_INCL_OT=37 FINAL_INCL_SO=29 FINAL_REG=317
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2022,flashscore_results,319,2022-01-24,2022-12-28,FINAL_INCL_OT=34 FINAL_INCL_SO=18 FINAL_REG=267
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2023,flashscore_results,321,2023-01-06,2023-12-27,FINAL_INCL_OT=34 FINAL_INCL_SO=33 FINAL_REG=254
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2024,flashscore_results,249,2024-01-06,2024-12-28,FINAL_INCL_OT=33 FINAL_INCL_SO=18 FINAL_REG=198
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2025,flashscore_results,275,2025-01-05,2025-12-27,FINAL_INCL_OT=31 FINAL_INCL_SO=13 FINAL_REG=231
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2026,flashscore_results,299,2026-01-06,2026-12-12,FINAL_INCL_OT=34 FINAL_INCL_SO=26 FINAL_REG=239
+Ice Hockey/Latvia Premjerliga,2012,flashscore_results,69,2012-09-08,2012-12-27,FINAL_INCL_OT=3 FINAL_INCL_SO=1 FINAL_REG=65
+Ice Hockey/Latvia Premjerliga,2013,flashscore_results,109,2013-01-04,2013-12-21,FINAL_INCL_SO=11 FINAL_REG=98
+Ice Hockey/Latvia Premjerliga,2014,flashscore_results,123,2014-01-04,2014-12-23,FINAL_INCL_OT=3 FINAL_INCL_SO=17 FINAL_REG=103
+Ice Hockey/Latvia Premjerliga,2015,flashscore_results,126,2015-01-06,2015-12-30,FINAL_INCL_OT=8 FINAL_INCL_SO=13 FINAL_REG=105
+Ice Hockey/Latvia Premjerliga,2016,flashscore_results,143,2016-01-06,2016-12-21,FINAL_INCL_OT=6 FINAL_INCL_SO=7 FINAL_REG=130
+Ice Hockey/Latvia Premjerliga,2017,flashscore_results,119,2017-01-04,2017-12-20,FINAL_INCL_OT=8 FINAL_INCL_SO=9 FINAL_REG=102
+Ice Hockey/Latvia Premjerliga,2018,flashscore_results,124,2018-01-09,2018-12-29,FINAL_INCL_OT=9 FINAL_INCL_SO=7 FINAL_REG=108
+Ice Hockey/Latvia Premjerliga,2019,flashscore_results,150,2019-01-05,2019-12-21,FINAL_INCL_OT=9 FINAL_INCL_SO=12 FINAL_REG=129
+Ice Hockey/Latvia Premjerliga,2020,flashscore_results,102,2020-01-07,2020-12-13,FINAL_INCL_OT=8 FINAL_INCL_SO=6 FINAL_REG=88
+Ice Hockey/Latvia Premjerliga,2021,flashscore_results,156,2021-01-05,2021-12-22,FINAL_INCL_OT=13 FINAL_INCL_SO=11 FINAL_REG=132
+Ice Hockey/Latvia Premjerliga,2022,flashscore_results,166,2022-01-05,2022-12-22,FINAL_INCL_OT=21 FINAL_INCL_SO=7 FINAL_REG=138
+Ice Hockey/Latvia Premjerliga,2023,flashscore_results,164,2023-01-03,2023-12-23,FINAL_INCL_OT=12 FINAL_INCL_SO=5 FINAL_REG=147
+Ice Hockey/Latvia Premjerliga,2024,flashscore_results,142,2024-01-03,2024-12-22,FINAL_INCL_OT=11 FINAL_INCL_SO=9 FINAL_REG=122
+Ice Hockey/Latvia Premjerliga,2025,flashscore_results,178,2025-01-04,2025-12-23,FINAL_INCL_OT=21 FINAL_INCL_SO=9 FINAL_REG=148
+Ice Hockey/Latvia Premjerliga,2026,flashscore_results,176,2026-01-07,2026-12-12,FINAL_INCL_OT=19 FINAL_INCL_SO=10 FINAL_REG=147
+Ice Hockey/SHL,2011,swehockey_stats,18,2011-12-20,2011-12-30,FINAL_INCL_OT=1 FINAL_INCL_SO=4 FINAL_REG=13

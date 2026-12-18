@@ -1,0 +1,27 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Cricket/Namibia T20I Tri-Series,2024,cricsheet_mirror_saravanan_2025_08,6,2024-09-29,2024-10-05,T20:6
+Cricket/Namibia T20I Tri-Series,2024,cricsheet_mirror_yash006_2026_02,6,2024-09-29,2024-10-05,T20:6
+Cricket/ODI Tri-Series,2012,cricsheet_mirror_saravanan_2025_08,15,2012-02-05,2012-03-08,ODI:12 ODI_DLS:2 ODI_TIE:1
+Cricket/ODI Tri-Series,2012,cricsheet_mirror_yash006_2026_02,15,2012-02-05,2012-03-08,ODI:12 ODI_DLS:2 ODI_TIE:1
+Cricket/ODI Tri-Series,2013,cricsheet_mirror_saravanan_2025_08,7,2013-06-28,2013-07-11,ODI:4 ODI_DLS:3
+Cricket/ODI Tri-Series,2013,cricsheet_mirror_yash006_2026_02,7,2013-06-28,2013-07-11,ODI:4 ODI_DLS:3
+Cricket/ODI Tri-Series,2014,cricsheet_mirror_saravanan_2025_08,7,2014-08-25,2014-09-06,ODI:7
+Cricket/ODI Tri-Series,2014,cricsheet_mirror_yash006_2026_02,7,2014-08-25,2014-09-06,ODI:7
+Cricket/ODI Tri-Series,2015,cricsheet_mirror_saravanan_2025_08,7,2015-01-12,2015-02-01,ODI:7
+Cricket/ODI Tri-Series,2015,cricsheet_mirror_yash006_2026_02,7,2015-01-12,2015-02-01,ODI:7
+Cricket/ODI Tri-Series,2016,cricsheet_mirror_saravanan_2025_08,15,2016-06-03,2016-11-27,ODI:13 ODI_DLS:1 ODI_TIE:1
+Cricket/ODI Tri-Series,2016,cricsheet_mirror_yash006_2026_02,15,2016-06-03,2016-11-27,ODI:13 ODI_DLS:1 ODI_TIE:1
+Cricket/ODI Tri-Series,2017,cricsheet_mirror_saravanan_2025_08,8,2017-01-22,2017-05-24,ODI:8
+Cricket/ODI Tri-Series,2017,cricsheet_mirror_yash006_2026_02,8,2017-01-22,2017-05-24,ODI:8
+Cricket/ODI Tri-Series,2018,cricsheet_mirror_saravanan_2025_08,13,2018-01-11,2018-01-27,ODI:13
+Cricket/ODI Tri-Series,2018,cricsheet_mirror_yash006_2026_02,13,2018-01-11,2018-01-27,ODI:13
+Cricket/ODI Tri-Series,2019,cricsheet_mirror_saravanan_2025_08,6,2019-05-05,2019-05-17,ODI:5 ODI_DLS:1
+Cricket/ODI Tri-Series,2019,cricsheet_mirror_yash006_2026_02,6,2019-05-05,2019-05-17,ODI:5 ODI_DLS:1
+Cricket/ODI Tri-Series,2025,cricsheet_mirror_saravanan_2025_08,4,2025-02-08,2025-02-14,ODI:4
+Cricket/ODI Tri-Series,2025,cricsheet_mirror_yash006_2026_02,4,2025-02-08,2025-02-14,ODI:4
+Cricket/Women's T20 Asia Cup,2012,cricsheet_mirror_saravanan_2025_08,4,2012-10-28,2012-10-31,T20:4
+Cricket/Women's T20 Asia Cup,2012,cricsheet_mirror_yash006_2026_02,4,2012-10-28,2012-10-31,T20:4
+Cricket/Women's T20 Asia Cup,2016,cricsheet_mirror_saravanan_2025_08,1,2016-12-04,2016-12-04,T20:1
+Cricket/Women's T20 Asia Cup,2016,cricsheet_mirror_yash006_2026_02,1,2016-12-04,2016-12-04,T20:1
+Cricket/Women's T20 Asia Cup,2018,cricsheet_mirror_saravanan_2025_08,15,2018-06-03,2018-06-10,T20:15
+Cricket/Women's T20 Asia Cup,2018,cricsheet_mirror_yash006_2026_02,15,2018-06-03,2018-06-10,T20:15

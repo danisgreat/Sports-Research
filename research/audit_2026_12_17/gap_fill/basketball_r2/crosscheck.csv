@@ -1,0 +1,12 @@
+scope,first_pass_source,original_source,compared,agree,disagree
+Basketball/EuroLeague,euroleaguer_results,euroleague_api (original),2010,2009,1
+Basketball/NBL,nblr_results,wikipedia 2012-13 NBL season (secondary),108,108,0
+Basketball/NBA Cup,sdv_espn_nba,wikipedia 2023 NBA In-Season Tournament (secondary),63,62,1
+Basketball/EuroLeague Women,francaises_europe,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/EuroLeague Women Qualifiers,francaises_europe,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/FIBA Women's World Cup,wwc2026_viewer,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/Israel Super League,plusminus_il,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/Lithuania LKL,krepsinis_lkl,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/NCAA Division I Men,sdv_espn_mbb,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/WNBA,sdv_espn_wnba,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0
+Basketball/WNBL,vass_wnbl,NONE_REACHABLE (ESPN robots.txt 403; Wikipedia answered 429 before its pages were fetched),0,0,0

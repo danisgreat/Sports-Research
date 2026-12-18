@@ -1,0 +1,179 @@
+# Wikipedia article titles fetched by capture.py wiki (order = priority)
+MEAC/SWAC Challenge
+Pro Football Hall of Fame Game
+2011 NCAA Division I FCS football season
+2012 NCAA Division I FCS football season
+2012 NCAA Division I Football Championship Game
+2012 BC Lions season
+2012 Calgary Stampeders season
+2012 Edmonton Eskimos season
+2012 Saskatchewan Roughriders season
+2012 Winnipeg Blue Bombers season
+2012 Hamilton Tiger-Cats season
+2012 Toronto Argonauts season
+2012 Montreal Alouettes season
+2013 Saskatchewan Roughriders season
+2014 Calgary Stampeders season
+2016 Ottawa Redblacks season
+2018 Calgary Stampeders season
+2017 Toronto Argonauts season
+2019 Winnipeg Blue Bombers season
+2015 BC Lions season
+2015 Calgary Stampeders season
+2015 Edmonton Eskimos season
+2015 Saskatchewan Roughriders season
+2015 Winnipeg Blue Bombers season
+2015 Hamilton Tiger-Cats season
+2015 Toronto Argonauts season
+2015 Montreal Alouettes season
+2015 Ottawa Redblacks season
+2012 CFL season
+2013 CFL season
+2015 CFL season
+2016 CFL season
+2017 CFL season
+2018 CFL season
+2019 CFL season
+2020 CFL season
+2013 Arizona Cardinals season
+2013 Atlanta Falcons season
+2013 Baltimore Ravens season
+2013 Buffalo Bills season
+2013 Carolina Panthers season
+2013 Chicago Bears season
+2013 Cincinnati Bengals season
+2013 Cleveland Browns season
+2013 Dallas Cowboys season
+2013 Denver Broncos season
+2013 Detroit Lions season
+2013 Green Bay Packers season
+2013 Houston Texans season
+2013 Indianapolis Colts season
+2013 Jacksonville Jaguars season
+2013 Kansas City Chiefs season
+2013 Miami Dolphins season
+2013 Minnesota Vikings season
+2013 New England Patriots season
+2013 New Orleans Saints season
+2013 New York Giants season
+2013 New York Jets season
+2013 Oakland Raiders season
+2013 Philadelphia Eagles season
+2013 Pittsburgh Steelers season
+2013 San Diego Chargers season
+2013 San Francisco 49ers season
+2013 Seattle Seahawks season
+2013 St. Louis Rams season
+2013 Tampa Bay Buccaneers season
+2013 Tennessee Titans season
+2013 Washington Redskins season
+2012 Taiwan Series
+2013 Taiwan Series
+2014 Taiwan Series
+2015 Taiwan Series
+2016 Taiwan Series
+2017 Taiwan Series
+2018 Taiwan Series
+2019 Taiwan Series
+2020 Taiwan Series
+2020 NFL season
+2020 Minor League Baseball season
+2020 Mexican League season
+2011 Sam Houston State Bearkats football team
+2011 North Dakota State Bison football team
+2011 Montana Grizzlies football team
+2011 Georgia Southern Eagles football team
+2012 Bethune–Cookman Wildcats football team
+2012 Alabama State Hornets football team
+2013 Florida A&M Rattlers football team
+2013 Mississippi Valley State Delta Devils football team
+2014 North Carolina A&T Aggies football team
+2014 Alabama A&M Bulldogs football team
+2015 South Carolina State Bulldogs football team
+2015 Arkansas–Pine Bluff Golden Lions football team
+2016 Bethune–Cookman Wildcats football team
+2016 Alcorn State Braves football team
+2017 South Carolina State Bulldogs football team
+2018 North Carolina Central Eagles football team
+2018 Prairie View A&M Panthers football team
+2019 Bethune–Cookman Wildcats football team
+2021 North Carolina Central Eagles football team
+2022 Howard Bison football team
+2023 South Carolina State Bulldogs football team
+2023 Jackson State Tigers football team
+2024 Norfolk State Spartans football team
+2025 North Carolina Central Eagles football team
+2026 Howard Bison football team
+2013 BC Lions season
+2013 Calgary Stampeders season
+2013 Edmonton Eskimos season
+2013 Winnipeg Blue Bombers season
+2013 Hamilton Tiger-Cats season
+2013 Toronto Argonauts season
+2013 Montreal Alouettes season
+2014 BC Lions season
+2014 Edmonton Eskimos season
+2014 Saskatchewan Roughriders season
+2014 Winnipeg Blue Bombers season
+2014 Hamilton Tiger-Cats season
+2014 Toronto Argonauts season
+2014 Montreal Alouettes season
+2014 Ottawa Redblacks season
+2016 BC Lions season
+2016 Calgary Stampeders season
+2016 Edmonton Eskimos season
+2016 Saskatchewan Roughriders season
+2016 Winnipeg Blue Bombers season
+2016 Hamilton Tiger-Cats season
+2016 Toronto Argonauts season
+2016 Montreal Alouettes season
+2017 BC Lions season
+2017 Calgary Stampeders season
+2017 Edmonton Eskimos season
+2017 Saskatchewan Roughriders season
+2017 Winnipeg Blue Bombers season
+2017 Hamilton Tiger-Cats season
+2017 Montreal Alouettes season
+2017 Ottawa Redblacks season
+2018 BC Lions season
+2018 Edmonton Eskimos season
+2018 Saskatchewan Roughriders season
+2018 Winnipeg Blue Bombers season
+2018 Hamilton Tiger-Cats season
+2018 Toronto Argonauts season
+2018 Montreal Alouettes season
+2018 Ottawa Redblacks season
+2019 BC Lions season
+2019 Calgary Stampeders season
+2019 Edmonton Eskimos season
+2019 Saskatchewan Roughriders season
+2019 Hamilton Tiger-Cats season
+2019 Toronto Argonauts season
+2019 Montreal Alouettes season
+2019 Ottawa Redblacks season
+2015 Alabama Crimson Tide football team
+2018 Clemson Tigers football team
+2013 Florida State Seminoles football team
+2016 James Madison Dukes football team
+2019 North Dakota State Bison football team
+2014 North Dakota State Bison football team
+2012 Green Bay Packers season
+2014 Green Bay Packers season
+2015 Green Bay Packers season
+2016 Green Bay Packers season
+2017 Green Bay Packers season
+2018 Green Bay Packers season
+2019 Green Bay Packers season
+2021 Green Bay Packers season
+2022 Green Bay Packers season
+2023 Green Bay Packers season
+2024 Green Bay Packers season
+2012 CPBL season
+2013 CPBL season
+2014 CPBL season
+2015 CPBL season
+2016 CPBL season
+2017 CPBL season
+2018 CPBL season
+2019 CPBL season
+2026 CPBL season

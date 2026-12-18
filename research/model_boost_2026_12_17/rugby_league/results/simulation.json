@@ -1,0 +1,19 @@
+{
+ "draws": 108291000,
+ "games": 11953,
+ "draws_per_game": 9000,
+ "max_abs_diff_margin": 0.020353094335721078,
+ "max_abs_diff_total": 0.022246400132288624,
+ "mean_abs_diff_total": 0.003896481679984134,
+ "margin_logloss_analytic": 0.5285209254904976,
+ "margin_logloss_mc": 0.5286332248299033,
+ "total_logloss_analytic": 0.5936263458569973,
+ "total_logloss_mc_parity_coherent": 0.5935611513804233,
+ "joint_home_win_and_over_mid_mc": 0.28370383074448996,
+ "joint_home_win_and_over_mid_observed": 0.26712959089768257,
+ "product_of_marginals": 0.27916584946595707,
+ "joint_logloss_mc": 0.5027159364258753,
+ "joint_logloss_independent": 0.5036806735215522,
+ "note": "Single-contract probabilities use the analytic discrete distributions; the simulation draws (margin, total) jointly (total centre moves with |margin|, whole-number scores) for joint events.",
+ "book_line_bootstrap_draws": 714000
+}

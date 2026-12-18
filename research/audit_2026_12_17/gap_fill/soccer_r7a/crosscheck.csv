@@ -1,0 +1,5 @@
+scope,date,home,away,sporty_score,other_source,other_date_time,other_score,agree,note
+Soccer/Argentina Primera C Reserves,2026-08-25,Central Ballester Reserves,El Porvenir Reserves,0-1,kqbd match page,25/08/2026 20:00 UTC+7 (=13:00 UTC),0-1 (HT 0-0),1,Sporty HT 0:0 also agrees
+Soccer/Argentina Primera C Reserves,2026-11-19,Lujan Reserves,Leones FC Reserves,1-0,kqbd league page,20/11 01:30 UTC+7 (=19/11 18:30 UTC),1-0,1,kick-off 30 min later than Sporty's 18:00 UTC; same date
+Soccer/Argentina Primera C Reserves,2026-11-19,Lujan Reserves,Leones FC Reserves,1-0,Conclusion (WebSearch text),jueves 19 de noviembre,Leones lost the final 1-0 to Lujan,1,confirms it was the reserve-tournament final (stage=FINAL)
+Soccer/Argentina Primera C Reserves,(15 fixtures),both Sporty feeds,,,Sporty parallel feed,,,15,15 of 15 fixtures present in both Sporty feeds agree on score (same aggregator: not independent)

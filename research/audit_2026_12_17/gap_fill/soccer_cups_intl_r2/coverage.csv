@@ -1,0 +1,236 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/AFC Champions League Elite,2012,espn_site_api,112,2012-03-06,2012-10-03,FT_90=111;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2013,espn_site_api,110,2013-02-26,2013-11-09,FT_90=110
+Soccer/AFC Champions League Elite,2014,espn_site_api,107,2014-02-25,2014-11-01,FT_90=106;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2015,espn_site_api,23,2015-02-10,2015-05-27,FT_90=23
+Soccer/AFC Champions League Elite,2016,espn_site_api,139,2016-01-27,2016-11-26,FT_90=136;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Elite,2017,espn_site_api,126,2017-02-20,2017-11-25,AET=1;FT_90=124;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2018,espn_site_api,126,2018-02-12,2018-11-10,FT_90=125;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2019,espn_site_api,126,2019-03-04,2019-11-24,FT_90=124;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/AFC Champions League Elite,2020,espn_site_api,102,2020-02-10,2020-12-19,AET=1;FT_90=98;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Elite,2021,espn_site_api,135,2021-04-14,2021-11-23,AET=1;FT_90=130;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/AFC Champions League Elite,2022,espn_site_api,121,2022-04-07,2022-08-25,AET=2;FT_90=118;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2023,espn_site_api,129,2023-02-19,2023-12-13,FT_90=128;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Elite,2024,espn_site_api,97,2024-02-13,2024-12-04,AET=1;FT_90=94;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/AFC Champions League Elite,2025,espn_site_api,117,2025-02-03,2025-12-23,AET=2;FT_90=115
+Soccer/AFC Champions League Elite,2026,espn_site_api,138,2026-02-09,2026-12-08,AET=4;FT_90=131;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Two,2021,espn_site_api,43,2021-05-14,2021-11-05,AET=1;FT_90=42
+Soccer/AFC Champions League Two,2022,espn_site_api,62,2022-05-18,2022-10-22,AET=1;FT_90=58;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/AFC Champions League Two,2023,espn_site_api,103,2023-09-18,2023-12-14,FT_90=103
+Soccer/AFC Champions League Two,2024,espn_site_api,106,2024-02-12,2024-12-05,AET=2;FT_90=103;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/AFC Champions League Two,2025,espn_site_api,120,2025-02-11,2025-12-24,AET=1;FT_90=115;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/AFC Champions League Two,2026,espn_site_api,122,2026-02-10,2026-12-09,AET=3;FT_90=119
+Soccer/Armenian Cup,2012,wikipedia_en,1,2012-04-29,2012-04-29,FT_90=1
+Soccer/Armenian Cup,2013,wikipedia_en,1,2013-05-07,2013-05-07,FT_90=1
+Soccer/Armenian Cup,2014,wikipedia_en,1,2014-05-07,2014-05-07,FT_90=1
+Soccer/Armenian Cup,2015,wikipedia_en,1,2015-05-06,2015-05-06,FT_90=1
+Soccer/Armenian Cup,2016,wikipedia_en,13,2016-03-15,2016-10-19,AET+PENS_SEPARATE=1;AWARDED=3;FT_90=9
+Soccer/Armenian Cup,2017,wikipedia_en,13,2017-04-11,2017-10-25,FT_90=13
+Soccer/Armenian Cup,2018,wikipedia_en,21,2018-03-07,2018-11-08,AET+PENS_SEPARATE=1;FT_90=20
+Soccer/Armenian Cup,2019,wikipedia_en,19,2019-04-03,2019-11-27,AET+PENS_SEPARATE=1;AWARDED=1;FT_90=17
+Soccer/Armenian Cup,2020,wikipedia_en,15,2020-03-11,2020-11-22,AET+PENS_SEPARATE=1;FT_90=14
+Soccer/Armenian Cup,2021,wikipedia_en,22,2021-02-25,2021-11-25,AET+PENS_SEPARATE=3;FT_90=19
+Soccer/Armenian Cup,2022,wikipedia_en,13,2022-04-02,2022-11-26,FT_90=12;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Armenian Cup,2023,wikipedia_en,15,2023-04-05,2023-11-26,AET=1;AET+PENS_SEPARATE=2;FT_90=12
+Soccer/Armenian Cup,2024,wikipedia_en,18,2024-03-10,2024-10-03,AET=1;AET+PENS_SEPARATE=1;FT_90=15;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Armenian Cup,2025,wikipedia_en,25,2025-02-19,2025-10-30,AET+PENS_SEPARATE=2;FT_90=23
+Soccer/Armenian Cup,2026,wikipedia_en,13,2026-03-03,2026-05-14,FT_90=13
+Soccer/Australia Cup,2014,wikipedia_en,31,2014-07-29,2014-12-16,AET=5;AET+PENS_SEPARATE=2;FT_90=24
+Soccer/Australia Cup,2015,wikipedia_en,31,2015-07-29,2015-11-07,AET=4;AET+PENS_SEPARATE=5;FT_90=22
+Soccer/Australia Cup,2016,wikipedia_en,31,2016-07-27,2016-11-30,AET=4;AET+PENS_SEPARATE=2;FT_90=25
+Soccer/Australia Cup,2017,wikipedia_en,31,2017-07-26,2017-11-21,AET=5;AET+PENS_SEPARATE=3;FT_90=23
+Soccer/Australia Cup,2018,wikipedia_en,31,2018-07-25,2018-10-30,AET=2;FT_90=29
+Soccer/Australia Cup,2019,wikipedia_en,31,2019-07-24,2019-10-23,AET=3;AET+PENS_SEPARATE=4;FT_90=24
+Soccer/Australia Cup,2021,wikipedia_en,24,2021-09-14,2021-12-30,AET=4;FT_90=20
+Soccer/Australia Cup,2022,wikipedia_en,37,2022-01-05,2022-10-01,AET=3;AET+PENS_SEPARATE=5;FT_90=29
+Soccer/Australia Cup,2023,wikipedia_en,31,2023-08-04,2023-10-07,AET=2;AET+PENS_SEPARATE=1;FT_90=28
+Soccer/Australia Cup,2024,wikipedia_en,31,2024-07-30,2024-09-29,AET=7;AET+PENS_SEPARATE=2;FT_90=22
+Soccer/Australia Cup,2025,wikipedia_en,17,2025-07-22,2025-10-04,AET=2;AET+PENS_SEPARATE=1;FT_90=14
+Soccer/Australia Cup,2026,wikipedia_en,31,2026-07-14,2026-10-10,AET=1;AET+PENS_SEPARATE=8;FT_90=22
+Soccer/Bolivia Copa de la Division Profesional,2023,wikipedia_en,14,2023-11-28,2023-12-18,FT_90=13;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Bolivia Copa de la Division Profesional,2025,espn_site_api,134,2025-04-29,2025-12-22,FT_90=133;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Bolivia Copa de la Division Profesional,2025,wikipedia_en,22,2025-11-12,2025-12-22,FT_90=21;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Bolivia Copa de la Division Profesional,2026,espn_site_api,78,2026-08-18,2026-11-25,FT_90=78
+Soccer/Bolivia Copa de la Division Profesional,2026,wikipedia_en,14,2026-10-20,2026-11-25,FT_90=14
+Soccer/China FA Cup,2016,wikipedia_en,105,2016-01-08,2016-12-31,AET=1;FT_90=92;UNKNOWN_ET+PENS_SEPARATE=12
+Soccer/China FA Cup,2017,wikipedia_en,104,2017-01-01,2017-12-31,FT_90=90;UNKNOWN_ET+PENS_SEPARATE=14
+Soccer/China FA Cup,2018,wikipedia_en,102,2018-01-01,2018-12-31,AET+PENS_SEPARATE=1;FT_90=81;UNKNOWN_ET+PENS_SEPARATE=20
+Soccer/China FA Cup,2019,wikipedia_en,90,2019-03-09,2019-12-06,AET=2;FT_90=77;UNKNOWN_ET+PENS_SEPARATE=11
+Soccer/China FA Cup,2020,wikipedia_en,25,2020-09-18,2020-12-19,FT_90=21;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/China FA Cup,2021,wikipedia_en,62,2021-07-31,2021-11-07,FT_90=55;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/China FA Cup,2022,wikipedia_en,30,2022-01-09,2022-12-19,FT_90=26;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/China FA Cup,2023,wikipedia_en,74,2023-01-04,2023-11-25,AET+PENS_SEPARATE=1;FT_90=58;UNKNOWN_ET+PENS_SEPARATE=15
+Soccer/China FA Cup,2024,wikipedia_en,79,2024-03-15,2024-11-23,AET=1;AET+PENS_SEPARATE=1;FT_90=62;UNKNOWN_ET+PENS_SEPARATE=15
+Soccer/China FA Cup,2025,wikipedia_en,63,2025-03-14,2025-12-06,AET+PENS_SEPARATE=4;FT_90=51;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/China FA Cup,2026,wikipedia_en,79,2026-03-13,2026-12-06,AET+PENS_SEPARATE=4;FT_90=62;UNKNOWN_ET+PENS_SEPARATE=13
+Soccer/Copa Libertadores,2012,espn_site_api,138,2012-01-24,2012-07-05,FT_90=135;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Copa Libertadores,2013,espn_site_api,138,2013-01-22,2013-07-25,FT_90=132;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Copa Libertadores,2014,espn_site_api,138,2014-01-28,2014-08-14,FT_90=135;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Copa Libertadores,2015,espn_site_api,137,2015-02-04,2015-08-06,FT_90=136;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Copa Libertadores,2016,espn_site_api,138,2016-02-02,2016-07-28,FT_90=136;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2017,espn_site_api,156,2017-01-23,2017-11-29,FT_90=151;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Copa Libertadores,2018,espn_site_api,156,2018-01-22,2018-12-09,AET=1;FT_90=153;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Copa Libertadores,2019,espn_site_api,155,2019-01-22,2019-11-23,FT_90=151;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/Coppa Italia,2012,espn_site_api,83,2012-01-10,2012-12-19,FT_90=81;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Coppa Italia,2013,espn_site_api,70,2013-01-08,2013-12-18,FT_90=65;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Coppa Italia,2014,espn_site_api,78,2014-01-08,2014-12-04,FT_90=71;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2015,espn_site_api,87,2015-01-13,2015-12-17,AET=2;FT_90=78;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2016,espn_site_api,71,2016-01-13,2016-12-01,AET=11;FT_90=52;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/Coppa Italia,2017,espn_site_api,89,2017-01-10,2017-12-27,AET=7;FT_90=76;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Coppa Italia,2018,espn_site_api,67,2018-01-02,2018-12-06,AET=3;FT_90=53;UNKNOWN_ET+PENS_SEPARATE=11
+Soccer/Coppa Italia,2019,espn_site_api,79,2019-01-12,2019-12-05,AET=6;FT_90=66;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Coppa Italia,2020,espn_site_api,79,2020-01-09,2020-11-26,AET=5;FT_90=64;UNKNOWN_ET+PENS_SEPARATE=10
+Soccer/Coppa Italia,2021,espn_site_api,45,2021-01-12,2021-12-16,AET=5;FT_90=34;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Coppa Italia,2022,espn_site_api,45,2022-01-12,2022-10-20,AET=8;FT_90=36;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Coppa Italia,2023,espn_site_api,49,2023-01-10,2023-12-20,AET=10;FT_90=33;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/Coppa Italia,2024,espn_site_api,47,2024-01-02,2024-12-19,FT_90=39;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/Coppa Italia,2025,espn_site_api,43,2025-02-04,2025-12-04,FT_90=33;UNKNOWN_ET+PENS_SEPARATE=10
+Soccer/Coppa Italia,2026,espn_site_api,43,2026-01-13,2026-12-15,FT_90=34;UNKNOWN_ET+PENS_SEPARATE=9
+Soccer/Coupang Play Series,2022,wikipedia_en,1,2022-07-13,2022-07-13,FT_90=1
+Soccer/Coupang Play Series,2023,wikipedia_en,1,2023-07-27,2023-07-27,FT_90=1
+Soccer/Czech MOL Cup,2012,wikipedia_en,13,2012-03-21,2012-05-02,FT_90=13
+Soccer/Czech MOL Cup,2013,wikipedia_en,13,2013-04-02,2013-05-17,AET+PENS_SEPARATE=1;FT_90=12
+Soccer/Czech MOL Cup,2014,wikipedia_en,13,2014-03-26,2014-05-17,FT_90=11;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Czech MOL Cup,2015,wikipedia_en,13,2015-03-17,2015-05-27,FT_90=11;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Czech MOL Cup,2016,wikipedia_en,116,2016-03-02,2016-11-30,AET=11;AET+PENS_SEPARATE=9;FT_90=96
+Soccer/Czech MOL Cup,2017,wikipedia_en,141,2017-03-01,2017-11-10,AET=8;AET+PENS_SEPARATE=13;FT_90=120
+Soccer/Czech MOL Cup,2018,wikipedia_en,58,2018-03-07,2018-11-28,AET=2;AET+PENS_SEPARATE=3;FT_90=53
+Soccer/Czech MOL Cup,2019,wikipedia_en,155,2019-04-02,2019-11-06,AET=10;AET+PENS_SEPARATE=8;FT_90=137
+Soccer/Czech MOL Cup,2020,wikipedia_en,67,2020-03-04,2020-10-09,AET=4;AET+PENS_SEPARATE=5;FT_90=58
+Soccer/Czech MOL Cup,2021,wikipedia_en,21,2021-01-19,2021-05-20,AET=1;FT_90=20
+Soccer/Czech MOL Cup,2022,wikipedia_en,7,2022-02-09,2022-05-18,AET=1;AET+PENS_SEPARATE=1;FT_90=5
+Soccer/Czech MOL Cup,2023,wikipedia_en,7,2023-03-01,2023-05-03,AET=1;AET+PENS_SEPARATE=1;FT_90=5
+Soccer/Czech MOL Cup,2024,wikipedia_en,7,2024-02-25,2024-05-22,AET=2;FT_90=5
+Soccer/Czech MOL Cup,2025,wikipedia_en,7,2025-04-08,2025-05-14,AET=1;FT_90=6
+Soccer/Czech MOL Cup,2026,wikipedia_en,7,2026-03-03,2026-05-20,AET+PENS_SEPARATE=3;FT_90=4
+Soccer/Denmark DBU Pokalen,2012,wikipedia_en,9,2012-04-18,2012-12-05,AET=2;FT_90=7
+Soccer/Denmark DBU Pokalen,2013,wikipedia_en,15,2013-03-13,2013-12-04,AET=2;FT_90=13
+Soccer/Denmark DBU Pokalen,2014,wikipedia_en,15,2014-02-26,2014-12-04,AET=2;FT_90=13
+Soccer/Denmark DBU Pokalen,2015,wikipedia_en,107,2015-03-04,2015-10-29,AET=5;AET+PENS_SEPARATE=7;FT_90=95
+Soccer/Denmark DBU Pokalen,2016,wikipedia_en,100,2016-03-01,2016-11-02,AET=12;AET+PENS_SEPARATE=5;FT_90=83
+Soccer/Denmark DBU Pokalen,2017,wikipedia_en,107,2017-02-28,2017-12-06,AET=11;AET+PENS_SEPARATE=5;FT_90=91
+Soccer/Denmark DBU Pokalen,2018,wikipedia_en,102,2018-02-04,2018-12-05,AET=20;AET+PENS_SEPARATE=5;FT_90=77
+Soccer/Denmark DBU Pokalen,2019,wikipedia_en,101,2019-02-27,2019-11-27,AET=6;AET+PENS_SEPARATE=5;FT_90=90
+Soccer/Denmark DBU Pokalen,2020,wikipedia_en,103,2020-03-03,2020-12-17,AET=9;AET+PENS_SEPARATE=9;FT_90=85
+Soccer/Denmark DBU Pokalen,2021,wikipedia_en,117,2021-02-10,2021-12-12,AET=9;AET+PENS_SEPARATE=8;FT_90=100
+Soccer/Denmark DBU Pokalen,2022,wikipedia_en,101,2022-04-27,2022-11-10,AET=7;AET+PENS_SEPARATE=4;FT_90=90
+Soccer/Denmark DBU Pokalen,2023,wikipedia_en,116,2023-02-28,2023-12-10,AET=7;AET+PENS_SEPARATE=6;FT_90=103
+Soccer/Denmark DBU Pokalen,2024,wikipedia_en,108,2024-03-29,2024-12-16,AET=4;AET+PENS_SEPARATE=6;FT_90=98
+Soccer/Denmark DBU Pokalen,2025,wikipedia_en,109,2025-04-30,2025-12-14,AET=10;AET+PENS_SEPARATE=7;FT_90=92
+Soccer/Denmark DBU Pokalen,2026,wikipedia_en,5,2026-02-11,2026-05-14,FT_90=5
+Soccer/EFL Cup,2012,espn_site_api,93,2012-01-10,2012-12-19,FT_90=79;UNKNOWN_ET+PENS_SEPARATE=14
+Soccer/EFL Cup,2013,espn_site_api,93,2013-01-08,2013-12-18,FT_90=85;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/EFL Cup,2014,espn_site_api,93,2014-01-07,2014-12-17,FT_90=87;UNKNOWN_ET+PENS_SEPARATE=6
+Soccer/EFL Cup,2015,espn_site_api,93,2015-01-20,2015-12-02,FT_90=80;UNKNOWN_ET+PENS_SEPARATE=13
+Soccer/EFL Cup,2016,espn_site_api,93,2016-01-05,2016-11-30,AET=19;FT_90=64;UNKNOWN_ET+PENS_SEPARATE=10
+Soccer/EFL Cup,2017,espn_site_api,93,2017-01-10,2017-12-20,AET=8;FT_90=81;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/EFL Cup,2018,espn_site_api,93,2018-01-09,2018-12-19,FT_90=75;UNKNOWN_ET+PENS_SEPARATE=18
+Soccer/EFL Cup,2019,espn_site_api,92,2019-01-08,2019-12-18,FT_90=67;UNKNOWN_ET+PENS_SEPARATE=25
+Soccer/EFL Cup,2020,espn_site_api,92,2020-01-07,2020-12-23,FT_90=72;UNKNOWN_ET+PENS_SEPARATE=20
+Soccer/EFL Cup,2021,espn_site_api,90,2021-01-05,2021-12-22,FT_90=61;UNKNOWN_ET+PENS_SEPARATE=29
+Soccer/EFL Cup,2022,espn_site_api,89,2022-01-05,2022-12-22,FT_90=71;UNKNOWN_ET+PENS_SEPARATE=18
+Soccer/EFL Cup,2023,espn_site_api,97,2023-01-10,2023-12-20,FT_90=72;UNKNOWN_ET+PENS_SEPARATE=25
+Soccer/EFL Cup,2024,espn_site_api,93,2024-01-09,2024-12-19,AET=1;FT_90=77;UNKNOWN_ET+PENS_SEPARATE=15
+Soccer/EFL Cup,2025,espn_site_api,93,2025-01-07,2025-12-23,FT_90=73;UNKNOWN_ET+PENS_SEPARATE=20
+Soccer/EFL Cup,2026,espn_site_api,90,2026-01-13,2026-12-15,FT_90=74;UNKNOWN_ET+PENS_SEPARATE=16
+Soccer/FIFA Intercontinental Cup,2024,espn_site_api,5,2024-09-22,2024-12-18,FT_90=4;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/FIFA Intercontinental Cup,2025,espn_site_api,5,2025-09-14,2025-12-17,FT_90=4;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/FIFA Intercontinental Cup,2025,wikipedia_en,5,2025-09-14,2025-12-17,AET+PENS_SEPARATE=1;FT_90=4
+Soccer/FIFA Intercontinental Cup,2026,espn_site_api,4,2026-08-26,2026-12-12,FT_90=3;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/FIFA Intercontinental Cup,2026,wikipedia_en,4,2026-08-26,2026-12-12,AET+PENS_SEPARATE=1;FT_90=3
+Soccer/Israel State Cup,2012,wikipedia_en,1,2012-05-15,2012-05-15,FT_90=1
+Soccer/Israel State Cup,2013,wikipedia_en,1,2013-05-08,2013-05-08,UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Israel State Cup,2014,wikipedia_en,45,2014-01-07,2014-05-07,AET=5;AET+PENS_SEPARATE=5;FT_90=35
+Soccer/Israel State Cup,2015,wikipedia_en,3,2015-04-29,2015-05-20,FT_90=3
+Soccer/Israel State Cup,2016,wikipedia_en,3,2016-04-20,2016-05-24,FT_90=3
+Soccer/Israel State Cup,2017,wikipedia_en,33,2017-04-04,2017-12-20,AET=2;AET+PENS_SEPARATE=5;FT_90=25;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Israel State Cup,2018,wikipedia_en,81,2018-01-04,2018-12-23,AET=8;AET+PENS_SEPARATE=9;FT_90=64
+Soccer/Israel State Cup,2019,wikipedia_en,49,2019-01-15,2019-12-22,AET=8;AET+PENS_SEPARATE=3;FT_90=38
+Soccer/Israel State Cup,2020,wikipedia_en,29,2020-01-14,2020-12-17,AET=4;AET+PENS_SEPARATE=4;FT_90=21
+Soccer/Israel State Cup,2021,wikipedia_en,31,2021-02-19,2021-06-02,AET=6;AET+PENS_SEPARATE=4;FT_90=21
+Soccer/Israel State Cup,2022,wikipedia_en,3,2022-04-19,2022-05-24,AET+PENS_SEPARATE=1;FT_90=2
+Soccer/Israel State Cup,2023,wikipedia_en,3,2023-05-02,2023-05-23,FT_90=3
+Soccer/Israel State Cup,2024,wikipedia_en,1,2024-05-30,2024-05-30,FT_90=1
+Soccer/Israel State Cup,2025,wikipedia_en,1,2025-05-29,2025-05-29,FT_90=1
+Soccer/Israel State Cup,2026,wikipedia_en,1,2026-05-26,2026-05-26,FT_90=1
+Soccer/Leagues Cup,2019,espn_site_api,7,2019-07-24,2019-09-19,FT_90=4;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Leagues Cup,2019,wikipedia_en,7,2019-07-23,2019-09-18,FT_90=4;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Leagues Cup,2021,espn_site_api,7,2021-08-11,2021-09-23,FT_90=6;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Leagues Cup,2023,espn_site_api,77,2023-07-22,2023-08-20,FT_90=54;UNKNOWN_ET+PENS_SEPARATE=23
+Soccer/Leagues Cup,2023,wikipedia_en,2,2023-08-19,2023-08-19,FT_90=1;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Leagues Cup,2024,espn_site_api,77,2024-07-27,2024-08-25,FT_90=53;UNKNOWN_ET+PENS_SEPARATE=24
+Soccer/Leagues Cup,2024,wikipedia_en,1,2024-08-25,2024-08-25,FT_90=1
+Soccer/Leagues Cup,2025,espn_site_api,62,2025-07-29,2025-09-01,FT_90=44;UNKNOWN_ET+PENS_SEPARATE=18
+Soccer/Leagues Cup,2025,wikipedia_en,1,2025-08-31,2025-08-31,FT_90=1
+Soccer/Leagues Cup,2026,espn_site_api,62,2026-08-04,2026-09-07,FT_90=53;UNKNOWN_ET+PENS_SEPARATE=9
+Soccer/Men's club friendly,2014,espn_site_api,98,2014-07-23,2014-08-18,FT_90=98
+Soccer/Men's club friendly,2015,espn_site_api,173,2015-07-13,2015-09-05,FT_90=173
+Soccer/Men's club friendly,2016,espn_site_api,238,2016-07-02,2016-10-25,FT_90=234;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/Men's club friendly,2017,espn_site_api,138,2017-01-04,2017-12-30,FT_90=137;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Men's club friendly,2018,espn_site_api,216,2018-01-06,2018-12-15,FT_90=213;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Men's club friendly,2019,espn_site_api,231,2019-01-07,2019-11-13,AET=1;FT_90=222;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/Men's club friendly,2020,espn_site_api,135,2020-01-07,2020-11-15,FT_90=132;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/Men's club friendly,2021,espn_site_api,128,2021-06-27,2021-12-14,FT_90=123;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Men's club friendly,2022,espn_site_api,311,2022-01-14,2022-12-30,FT_90=303;UNKNOWN_ET+PENS_SEPARATE=8
+Soccer/Men's club friendly,2023,espn_site_api,210,2023-01-08,2023-12-22,FT_90=206;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/Men's club friendly,2024,espn_site_api,192,2024-01-06,2024-11-15,AET=1;FT_90=186;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Men's club friendly,2025,espn_site_api,136,2025-01-05,2025-11-14,AET=2;FT_90=129;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/Men's club friendly,2026,espn_site_api,847,2026-01-05,2026-12-13,FT_90=825;UNKNOWN_ET+PENS_SEPARATE=22
+Soccer/Slovakia Slovnaft Cup,2012,wikipedia_en,50,2012-03-07,2012-11-06,AET=1;AET+PENS_SEPARATE=1;FT_90=41;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/Slovakia Slovnaft Cup,2013,wikipedia_en,56,2013-04-09,2013-11-06,AET+PENS_SEPARATE=3;FT_90=43;UNKNOWN_ET+PENS_SEPARATE=10
+Soccer/Slovakia Slovnaft Cup,2014,wikipedia_en,60,2014-04-08,2014-11-25,AET+PENS_SEPARATE=8;FT_90=52
+Soccer/Slovakia Slovnaft Cup,2015,wikipedia_en,66,2015-03-03,2015-11-11,AET+PENS_SEPARATE=3;FT_90=54;UNKNOWN_ET+PENS_SEPARATE=9
+Soccer/Slovakia Slovnaft Cup,2016,wikipedia_en,9,2016-03-15,2016-04-29,FT_90=8;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Slovakia Slovnaft Cup,2017,wikipedia_en,9,2017-03-07,2017-05-01,FT_90=9
+Soccer/Slovakia Slovnaft Cup,2018,wikipedia_en,9,2018-03-13,2018-05-01,AET=1;FT_90=7;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Slovakia Slovnaft Cup,2019,wikipedia_en,9,2019-03-12,2019-05-01,AET+PENS_SEPARATE=1;FT_90=7;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Slovakia Slovnaft Cup,2020,wikipedia_en,9,2020-03-04,2020-07-08,FT_90=7;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Slovakia Slovnaft Cup,2021,wikipedia_en,9,2021-04-13,2021-05-19,AET=1;FT_90=8
+Soccer/Slovakia Slovnaft Cup,2022,wikipedia_en,9,2022-03-15,2022-05-08,AET=1;FT_90=7;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Slovakia Slovnaft Cup,2023,wikipedia_en,9,2023-02-28,2023-05-01,AET=2;FT_90=5;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/Slovakia Slovnaft Cup,2024,wikipedia_en,9,2024-02-28,2024-05-01,FT_90=8;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/Slovakia Slovnaft Cup,2025,wikipedia_en,5,2025-04-01,2025-05-01,AET+PENS_SEPARATE=1;FT_90=4
+Soccer/Slovakia Slovnaft Cup,2026,wikipedia_en,5,2026-03-17,2026-05-01,AET=1;FT_90=4
+Soccer/UEFA Conference League Qualifying,2021,espn_site_api,282,2021-07-06,2021-08-26,AET=11;FT_90=258;UNKNOWN_ET+PENS_SEPARATE=13
+Soccer/UEFA Conference League Qualifying,2022,espn_site_api,274,2022-07-05,2022-08-25,AET=9;FT_90=248;UNKNOWN_ET+PENS_SEPARATE=17
+Soccer/UEFA Conference League Qualifying,2023,espn_site_api,276,2023-07-12,2023-08-31,AET=13;FT_90=251;UNKNOWN_ET+PENS_SEPARATE=12
+Soccer/UEFA Conference League Qualifying,2026,espn_site_api,258,2026-07-07,2026-08-27,AET=12;FT_90=230;UNKNOWN_ET+PENS_SEPARATE=16
+Soccer/UEFA Europa League,2012,espn_site_api,205,2012-02-14,2012-12-07,FT_90=205
+Soccer/UEFA Europa League,2013,espn_site_api,205,2013-02-14,2013-12-12,FT_90=203;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League,2014,espn_site_api,205,2014-02-20,2014-12-11,FT_90=203;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League,2015,espn_site_api,205,2015-02-19,2015-12-10,FT_90=204;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2016,espn_site_api,205,2016-02-16,2016-12-09,AET=1;FT_90=203;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2017,espn_site_api,205,2017-02-16,2017-12-07,AET=3;FT_90=201;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League,2018,espn_site_api,205,2018-02-13,2018-12-13,AET=2;FT_90=203
+Soccer/UEFA Europa League,2019,espn_site_api,205,2019-02-12,2019-12-12,AET=2;FT_90=202;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Europa League Qualifying,2012,espn_site_api,273,2012-07-03,2012-08-30,FT_90=270;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/UEFA Europa League Qualifying,2013,espn_site_api,236,2013-07-04,2013-08-30,FT_90=231;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/UEFA Europa League Qualifying,2014,espn_site_api,276,2014-07-01,2014-08-28,AET=1;FT_90=271;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/UEFA Europa League Qualifying,2015,espn_site_api,270,2015-06-30,2015-08-27,AET=5;FT_90=263;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League Qualifying,2016,espn_site_api,263,2016-06-28,2016-08-25,AET=6;FT_90=250;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/UEFA Europa League Qualifying,2017,espn_site_api,268,2017-06-29,2017-08-24,AET=2;FT_90=263;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/UEFA Europa League Qualifying,2018,espn_site_api,314,2018-06-26,2018-08-30,AET=6;FT_90=303;UNKNOWN_ET+PENS_SEPARATE=5
+Soccer/UEFA Europa League Qualifying,2019,espn_site_api,314,2019-06-27,2019-08-29,AET=9;FT_90=301;UNKNOWN_ET+PENS_SEPARATE=4
+Soccer/UEFA Europa League Qualifying,2020,espn_site_api,157,2020-08-18,2020-10-01,AET=14;FT_90=127;UNKNOWN_ET+PENS_SEPARATE=16
+Soccer/UEFA Europa League Qualifying,2021,espn_site_api,36,2021-08-03,2021-08-26,AET=1;FT_90=33;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Europa League Qualifying,2022,espn_site_api,34,2022-08-04,2022-08-25,AET=1;FT_90=30;UNKNOWN_ET+PENS_SEPARATE=3
+Soccer/UEFA Europa League Qualifying,2023,espn_site_api,34,2023-08-08,2023-08-31,FT_90=34
+Soccer/UEFA Europa League Qualifying,2026,espn_site_api,80,2026-07-09,2026-08-27,AET=4;FT_90=74;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Women's Champions League Qualifying,2012,wikipedia_en,48,2012-08-11,2012-08-16,FT_90=48
+Soccer/UEFA Women's Champions League Qualifying,2013,wikipedia_en,48,2013-08-08,2013-08-13,FT_90=48
+Soccer/UEFA Women's Champions League Qualifying,2014,wikipedia_en,48,2014-08-09,2014-08-14,FT_90=48
+Soccer/UEFA Women's Champions League Qualifying,2015,wikipedia_en,48,2015-08-11,2015-08-16,FT_90=48
+Soccer/UEFA Women's Champions League Qualifying,2016,wikipedia_en,54,2016-08-23,2016-08-28,FT_90=54
+Soccer/UEFA Women's Champions League Qualifying,2017,wikipedia_en,60,2017-08-22,2017-08-28,FT_90=60
+Soccer/UEFA Women's Champions League Qualifying,2018,wikipedia_en,60,2018-08-07,2018-08-13,FT_90=60
+Soccer/UEFA Women's Champions League Qualifying,2019,wikipedia_en,60,2019-08-07,2019-08-13,FT_90=60
+Soccer/UEFA Women's Champions League Qualifying,2020,wikipedia_en,30,2020-11-03,2020-11-19,AET=1;AET+PENS_SEPARATE=3;FT_90=26
+Soccer/UEFA Women's Champions League Qualifying,2021,wikipedia_en,81,2021-08-17,2021-09-09,AET=6;AET+PENS_SEPARATE=3;FT_90=72
+Soccer/UEFA Women's Champions League Qualifying,2022,wikipedia_en,80,2022-08-18,2022-09-29,AET=4;AET+PENS_SEPARATE=3;FT_90=73
+Soccer/UEFA Women's Champions League Qualifying,2023,wikipedia_en,78,2023-09-06,2023-10-18,AET=1;AET+PENS_SEPARATE=8;FT_90=69
+Soccer/UEFA Women's Champions League Qualifying,2024,wikipedia_en,82,2024-09-04,2024-09-26,AET=7;AET+PENS_SEPARATE=2;FT_90=73
+Soccer/UEFA Women's Champions League Qualifying,2025,wikipedia_en,78,2025-07-30,2025-09-18,AET=5;AET+PENS_SEPARATE=1;FT_90=72
+Soccer/UEFA Women's Champions League Qualifying,2026,espn_site_api,80,2026-07-22,2026-09-02,AET=8;FT_90=65;UNKNOWN_ET+PENS_SEPARATE=7
+Soccer/UEFA Women's Europa Cup,2025,espn_site_api,69,2025-09-10,2025-11-20,AET=3;FT_90=64;UNKNOWN_ET+PENS_SEPARATE=2
+Soccer/UEFA Women's Europa Cup,2026,espn_site_api,86,2026-02-11,2026-11-12,AET=1;FT_90=84;UNKNOWN_ET+PENS_SEPARATE=1
+Soccer/UEFA Women's Europa Cup,2026,wikipedia_en,2,2026-04-25,2026-05-01,FT_90=2

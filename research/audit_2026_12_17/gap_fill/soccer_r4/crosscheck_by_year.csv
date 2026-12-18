@@ -1,0 +1,79 @@
+scope,year,reference_source,verdict,games
+Soccer/Armenian Cup,2012,wikipedia_en,AGREE,1
+Soccer/Bhutan Premier League,2012,rsssf,AGREE,7
+Soccer/Bhutan Premier League,2013,rsssf,AGREE,22
+Soccer/China FA Cup,2016,wikipedia_en,AGREE,51
+Soccer/China FA Cup,2017,wikipedia_en,AGREE,52
+Soccer/China League One,2014,rsssf,AGREE,154
+Soccer/China League One,2015,rsssf,AGREE,180
+Soccer/Czech MOL Cup,2012,wikipedia_en,AGREE,13
+Soccer/Denmark DBU Pokalen,2012,wikipedia_en,AGREE,5
+Soccer/France Ligue 3,2026,open_matchday,AGREE,116
+Soccer/Israel State Cup,2012,wikipedia_en,AGREE,1
+Soccer/Leagues Cup,2019,espn_site_api(held),AGREE,7
+Soccer/Leagues Cup,2019,wikipedia_en,AGREE,5
+Soccer/Leagues Cup,2021,espn_site_api(held),AGREE,7
+Soccer/Leagues Cup,2023,espn_site_api(held),AGREE,77
+Soccer/Leagues Cup,2023,wikipedia_en,AGREE,2
+Soccer/Leagues Cup,2024,espn_site_api(held),AGREE,77
+Soccer/Leagues Cup,2024,wikipedia_en,AGREE,1
+Soccer/Leagues Cup,2025,espn_site_api(held),AGREE,62
+Soccer/Leagues Cup,2025,wikipedia_en,AGREE,1
+Soccer/Leagues Cup,2026,espn_site_api(held),AGREE,62
+Soccer/Lithuania I Lyga,2021,rsssf,AGREE,1
+Soccer/Lithuania I Lyga,2022,rsssf,AGREE,240
+Soccer/Lithuania I Lyga,2026,rsssf,AGREE,237
+Soccer/Men's club friendly,2014,espn_site_api(held),AGREE,77
+Soccer/Men's club friendly,2015,espn_site_api(held),AGREE,150
+Soccer/Men's club friendly,2015,espn_site_api(held),SCORE_DIFFERS,1
+Soccer/Men's club friendly,2016,espn_site_api(held),AGREE,207
+Soccer/Men's club friendly,2016,espn_site_api(held),SCORE_DIFFERS,2
+Soccer/Men's club friendly,2017,espn_site_api(held),AGREE,54
+Soccer/Men's club friendly,2018,espn_site_api(held),AGREE,80
+Soccer/Men's club friendly,2019,espn_site_api(held),AGREE,54
+Soccer/Men's club friendly,2020,espn_site_api(held),AGREE,40
+Soccer/Men's club friendly,2021,espn_site_api(held),AGREE,23
+Soccer/Men's club friendly,2022,espn_site_api(held),AGREE,121
+Soccer/Men's club friendly,2023,espn_site_api(held),AGREE,35
+Soccer/Men's club friendly,2023,espn_site_api(held),SCORE_DIFFERS,2
+Soccer/Men's club friendly,2024,espn_site_api(held),AGREE,45
+Soccer/Men's club friendly,2024,espn_site_api(held),SCORE_DIFFERS,1
+Soccer/Men's club friendly,2025,espn_site_api(held),AGREE,40
+Soccer/Men's club friendly,2025,espn_site_api(held),SCORE_DIFFERS,2
+Soccer/Men's club friendly,2026,espn_site_api(held),AGREE,622
+Soccer/Men's club friendly,2026,espn_site_api(held),SCORE_DIFFERS,11
+Soccer/Mexico Liga Premier Serie A,2021,wiki,AGREE,12
+Soccer/Mexico Liga Premier Serie A,2022,wiki,AGREE,25
+Soccer/Mexico Liga Premier Serie A,2022,wiki,SCORE_DIFFERS,1
+Soccer/Mexico Liga Premier Serie A,2023,wiki,AGREE,14
+Soccer/Mexico Liga Premier Serie A,2024,wiki,AGREE,38
+Soccer/Mexico Liga Premier Serie A,2025,wiki,AGREE,14
+Soccer/Mexico Liga Premier Serie A,2026,wiki,AGREE,24
+Soccer/Prva Liga Republike Srpske,2012,rsssf,AGREE,91
+Soccer/Slovakia Slovnaft Cup,2012,wikipedia_en,AGREE,7
+Soccer/UEFA Women's Champions League Qualifying,2024,wikipedia_en,AGREE,64
+Soccer/UEFA Women's Champions League Qualifying,2025,wikipedia_en,AGREE,57
+Soccer/UEFA Women's Champions League Qualifying,2026,espn_site_api(held),AGREE,49
+Soccer/UEFA Women's Europa Cup,2025,espn_site_api(held),AGREE,61
+Soccer/UEFA Women's Europa Cup,2026,espn_site_api(held),AGREE,84
+Soccer/UEFA Women's Europa Cup,2026,wikipedia_en,AGREE,2
+Soccer/Uganda Premier League,2012,rsssf,AGREE,92
+Soccer/Uganda Premier League,2012,schochastics,AGREE,92
+Soccer/Uganda Premier League,2013,rsssf,AGREE,147
+Soccer/Uganda Premier League,2013,schochastics,AGREE,148
+Soccer/Uzbekistan Pro Liga,2022,rsssf,AGREE,130
+Soccer/Uzbekistan Pro Liga,2022,wiki,AGREE,94
+Soccer/Uzbekistan Pro Liga,2022,wiki,SCORE_DIFFERS,8
+Soccer/Uzbekistan Pro Liga,2023,rsssf,AGREE,90
+Soccer/Uzbekistan Pro Liga,2023,wiki,AGREE,97
+Soccer/Uzbekistan Pro Liga,2023,wiki,SCORE_DIFFERS,2
+Soccer/Uzbekistan Pro Liga,2024,rsssf,AGREE,84
+Soccer/Uzbekistan Pro Liga,2024,wiki,AGREE,97
+Soccer/Uzbekistan Pro Liga,2024,wiki,SCORE_DIFFERS,5
+Soccer/Uzbekistan Pro Liga,2025,rsssf,AGREE,47
+Soccer/Uzbekistan Pro Liga,2025,rsssf,SCORE_DIFFERS,6
+Soccer/Uzbekistan Pro Liga,2025,wiki,AGREE,54
+Soccer/Uzbekistan Pro Liga,2025,wiki,SCORE_DIFFERS,2
+Soccer/Uzbekistan Pro Liga,2026,rsssf,AGREE,173
+Soccer/Uzbekistan Pro Liga,2026,wiki,AGREE,151
+Soccer/Uzbekistan Pro Liga,2026,wiki,SCORE_DIFFERS,9

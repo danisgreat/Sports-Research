@@ -1,0 +1,133 @@
+section,comp,family,metric,value,note
+match,AFL,,betfair_events_2021_AAMI Community Series 2021,0/9,
+match,AFL,,betfair_events_2021_AFL,207/207,
+match,AFL,,betfair_events_2022_AFL,207/207,
+match,AFL,,betfair_events_2023_AFL,216/216,
+match,AFL,,betfair_events_2024_AFL,216/216,
+match,AFL,,betfair_events_2025_AFL,216/216,
+match,AFL,,betfair_events_2026_AFL,218/220,
+match,AFL,,betfair_events_2026_AFL Pre Season,0/9,
+match,AFLW,,betfair_events_2021_Women's AFL,68/68,
+match,AFLW,,betfair_events_2022_Women's AFL,174/174,
+match,AFLW,,betfair_events_2023_Women's AFL,99/99,
+match,AFLW,,betfair_events_2024_Women's AFL,108/108,
+match,AFLW,,betfair_events_2025_Women's AFL,116/117,
+match,AFLW,,betfair_events_2026_Women's AFL,117/117,
+match,AFLW,,table_games_without_betfair_event_2025,1,
+match,AFL,,unmapped_non_club_events_AFL_2026_AFL Origin,1,AFL Origin / pre-season / state games
+match,ALL,,betfair_events_matched,1962/1983,
+match,AFL,,match_basis_date+-1,1271,
+match,AFL,,match_basis_score+listed_date<=14d_before,9,
+match,AFL,,match_basis_unmatched,20,
+match,AFLW,,match_basis_date+-1,663,
+match,AFLW,,match_basis_score+listed_date<=14d_before,19,
+match,AFLW,,match_basis_unmatched,1,
+match,AFL,,unmatched_event_2021-03-04,Carlton v St Kilda (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-05,Collingwood v Richmond (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-06,North Melbourne v Hawthorn (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-06,Geelong v Essendon (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-07,Greater Western Sydney v Sydney (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-07,Adelaide v Port Adelaide (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-07,West Coast v Fremantle (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-08,Western Bulldogs v Melbourne (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2021-03-08,Gold Coast v Brisbane Lions (AAMI Community Series 2021),
+match,AFL,,unmatched_event_2026-02-25,Carlton v Geelong (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-26,Brisbane Lions v Gold Coast (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-27,Melbourne v Richmond (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-27,Western Bulldogs v Hawthorn (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-28,St Kilda v Essendon (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-28,Fremantle v Adelaide (AFL Pre Season),
+match,AFL,,unmatched_event_2026-03-01,North Melbourne v Collingwood (AFL Pre Season),
+match,AFL,,unmatched_event_2026-02-26,Sydney v Greater Western Sydney (AFL Pre Season),
+match,AFL,,unmatched_event_2026-03-01,West Coast v Port Adelaide (AFL Pre Season),
+match,AFL,,unmatched_event_2026-07-01,Fremantle v Essendon (AFL),
+match,AFL,,unmatched_event_2026-09-23,Fremantle v Hawthorn (AFL),
+match,AFLW,,unmatched_event_2025-10-21,Adelaide v Port Adelaide (Women's AFL),
+match,AFL,,squiggle_punters_2017,207/207,
+match,AFL,,squiggle_punters_2018,207/207,
+match,AFL,,squiggle_punters_2019,207/207,
+match,AFL,,squiggle_punters_2020,162/162,
+match,AFL,,squiggle_punters_2021,207/207,
+match,AFL,,squiggle_punters_2022,207/207,
+match,AFL,,squiggle_punters_2023,216/216,
+match,AFL,,squiggle_punters_2024,216/216,
+match,AFL,,squiggle_punters_2025,216/216,
+match,AFL,,squiggle_punters_2026,218/218,
+match,AFL,,squiggle_unmapped_pairs,0,
+check,ALL,,betfair_score_equals_table_share,0.9919770773638968,
+check,ALL,,betfair_settlement_equals_table_grade_share,0.9996844430419691,finals with extra time excluded
+mae,AFL,HANDICAP,games,1278,
+mae,AFL,HANDICAP,model_mae,26.03207217498806,
+mae,AFL,HANDICAP,closing_median_mae,25.65317252398767,
+mae,AFL,HANDICAP,model_minus_closing_mae,0.3788996510003791,95% game bootstrap -0.02 to 0.79
+mae,AFL,HANDICAP,model_rmse,33.23061082754831,
+mae,AFL,HANDICAP,closing_median_rmse,32.69828145450973,
+mae,AFL,HANDICAP,corr_model_vs_closing,0.9447238167617784,
+mae,AFL,HANDICAP,slope_of_(result-close)_on_(model-close),0.21030503609040965,0 = model adds nothing beyond the close; 1 = model fully right
+mae,AFL,TOTAL,games,1276,
+mae,AFL,TOTAL,model_mae,22.77112777967878,
+mae,AFL,TOTAL,closing_median_mae,21.781179909268776,
+mae,AFL,TOTAL,model_minus_closing_mae,0.9899478704099991,95% game bootstrap 0.61 to 1.37
+mae,AFL,TOTAL,model_rmse,28.449198600091446,
+mae,AFL,TOTAL,closing_median_rmse,27.309933278816626,
+mae,AFL,TOTAL,corr_model_vs_closing,0.7341416730574012,
+mae,AFL,TOTAL,slope_of_(result-close)_on_(model-close),-0.08827542126042916,0 = model adds nothing beyond the close; 1 = model fully right
+mae,AFLW,HANDICAP,games,383,
+mae,AFLW,HANDICAP,model_mae,18.536664750133802,
+mae,AFLW,HANDICAP,closing_median_mae,17.96677718978726,
+mae,AFLW,HANDICAP,model_minus_closing_mae,0.5698875603465412,95% game bootstrap 0.00 to 1.14
+mae,AFLW,HANDICAP,model_rmse,23.06778705063534,
+mae,AFLW,HANDICAP,closing_median_rmse,22.468092651512,
+mae,AFLW,HANDICAP,corr_model_vs_closing,0.9588642598388303,
+mae,AFLW,HANDICAP,slope_of_(result-close)_on_(model-close),0.14472705383152656,0 = model adds nothing beyond the close; 1 = model fully right
+mae,AFLW,TOTAL,games,278,
+mae,AFLW,TOTAL,model_mae,17.65710842116533,
+mae,AFLW,TOTAL,closing_median_mae,17.008615295932138,
+mae,AFLW,TOTAL,model_minus_closing_mae,0.6484931252331908,95% game bootstrap -0.13 to 1.43
+mae,AFLW,TOTAL,model_rmse,22.832733852548564,
+mae,AFLW,TOTAL,closing_median_rmse,21.920416780430852,
+mae,AFLW,TOTAL,corr_model_vs_closing,0.7563156255464939,
+mae,AFLW,TOTAL,slope_of_(result-close)_on_(model-close),0.11613743366061334,0 = model adds nothing beyond the close; 1 = model fully right
+win_prob,AFL,WINNER,model_logloss,0.5776002010594669,n=1102
+win_prob,AFL,WINNER,model_brier,0.198214222322491,
+win_prob,AFL,WINNER,closing_match_odds_logloss,0.5671674216393755,n=1102
+win_prob,AFL,WINNER,closing_match_odds_brier,0.1942684280965882,
+market_calibration,AFL,WINNER,p_home_win_bin_0.04_0.35,pred 0.225 obs 0.244 n 221,
+market_calibration,AFL,WINNER,p_home_win_bin_0.35_0.51,pred 0.427 obs 0.448 n 221,
+market_calibration,AFL,WINNER,p_home_win_bin_0.51_0.64,pred 0.576 obs 0.566 n 219,
+market_calibration,AFL,WINNER,p_home_win_bin_0.64_0.77,pred 0.702 obs 0.691 n 220,
+market_calibration,AFL,WINNER,p_home_win_bin_0.77_0.99,pred 0.865 obs 0.891 n 221,
+win_prob,AFLW,WINNER,model_logloss,0.496835153044522,n=460
+win_prob,AFLW,WINNER,model_brier,0.16366724652682874,
+win_prob,AFLW,WINNER,closing_match_odds_logloss,0.4823228519533715,n=460
+win_prob,AFLW,WINNER,closing_match_odds_brier,0.1566468115997502,
+market_calibration,AFLW,WINNER,p_home_win_bin_0.01_0.24,pred 0.125 obs 0.120 n 92,
+market_calibration,AFLW,WINNER,p_home_win_bin_0.24_0.45,pred 0.333 obs 0.315 n 92,
+market_calibration,AFLW,WINNER,p_home_win_bin_0.45_0.67,pred 0.577 obs 0.533 n 92,
+market_calibration,AFLW,WINNER,p_home_win_bin_0.67_0.85,pred 0.762 obs 0.848 n 92,
+market_calibration,AFLW,WINNER,p_home_win_bin_0.85_0.98,pred 0.919 obs 0.924 n 92,
+market_calibration,AFL,HANDICAP,mean_market_p_first_side_at_line,0.4999644365399344,"observed 0.498, n 1278"
+market_calibration,AFL,TOTAL,mean_market_p_first_side_at_line,0.5001315490335996,"observed 0.509, n 1276"
+market_calibration,AFLW,HANDICAP,mean_market_p_first_side_at_line,0.5002443484455066,"observed 0.535, n 383"
+market_calibration,AFLW,TOTAL,mean_market_p_first_side_at_line,0.49883578792331257,"observed 0.500, n 278"
+squiggle_punters,AFL,HANDICAP,2019-2020_games,369,
+squiggle_punters,AFL,HANDICAP,2019-2020_model_mae,25.57860391964915,
+squiggle_punters,AFL,HANDICAP,2019-2020_punters_mae,25.02192411924119,
+squiggle_punters,AFL,WINNER,2019-2020_model_logloss,0.6024491109724209,n=367
+squiggle_punters,AFL,WINNER,2019-2020_punters_logloss,0.5978063191937958,n=367
+squiggle_punters,AFL,HANDICAP,2019-2020_model_side_vs_punters_margin_hit,0.4986449864498645,"sign agreement, not a priced bet"
+squiggle_punters,AFL,HANDICAP,2021-2026_games,1280,
+squiggle_punters,AFL,HANDICAP,2021-2026_model_mae,26.00457413681765,
+squiggle_punters,AFL,HANDICAP,2021-2026_punters_mae,25.714351562500003,
+squiggle_punters,AFL,WINNER,2021-2026_model_logloss,0.5740429107051915,n=1267
+squiggle_punters,AFL,WINNER,2021-2026_punters_logloss,0.5664327370465774,n=1267
+squiggle_punters,AFL,HANDICAP,2021-2026_model_side_vs_punters_margin_hit,0.5015625,"sign agreement, not a priced bet"
+squiggle_punters,AFL,HANDICAP,2016-2026_games,1649,
+squiggle_punters,AFL,HANDICAP,2016-2026_model_mae,25.90925393661439,
+squiggle_punters,AFL,HANDICAP,2016-2026_punters_mae,25.5594057004245,
+squiggle_punters,AFL,WINNER,2016-2026_model_logloss,0.580423005869251,n=1634
+squiggle_punters,AFL,WINNER,2016-2026_punters_logloss,0.5734793127185659,n=1634
+squiggle_punters,AFL,HANDICAP,2016-2026_model_side_vs_punters_margin_hit,0.5009096422073984,"sign agreement, not a priced bet"
+simulation,ALL,,closing_test_game_draws,196200000,100000 per matched game
+simulation,ALL,,bootstrap_resamples_per_interval,20000,
+simulation,ALL,,seed,20261218,

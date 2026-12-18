@@ -1,0 +1,257 @@
+{
+ "points": [
+  {
+   "model": "boost",
+   "year": "ALL",
+   "games": 11633,
+   "margin_mae": 12.088730824718652,
+   "margin_rmse": 15.741706276907644,
+   "total_mae": 11.822634505380353,
+   "total_rmse": 14.905446493454047
+  },
+  {
+   "model": "current_approach",
+   "year": "ALL",
+   "games": 11633,
+   "margin_mae": 12.35572610877851,
+   "margin_rmse": 16.153759119087812,
+   "total_mae": 12.011050672980671,
+   "total_rmse": 15.120741736683241
+  }
+ ],
+ "probabilities": [
+  {
+   "family": "HANDICAP",
+   "offset_from_pseudo_line": -10.0,
+   "games": 11496,
+   "logloss_boost": 0.545348138251422,
+   "logloss_current": 0.5823303373232527,
+   "brier_boost": 0.1803562638423095,
+   "brier_current": 0.1927025339956733,
+   "base_rate": 0.7593075852470424
+  },
+  {
+   "family": "HANDICAP",
+   "offset_from_pseudo_line": -5.0,
+   "games": 11496,
+   "logloss_boost": 0.6517904958298305,
+   "logloss_current": 0.6929412052922175,
+   "brier_boost": 0.22974803452788645,
+   "brier_current": 0.2452561141916274,
+   "base_rate": 0.6335247042449548
+  },
+  {
+   "family": "HANDICAP",
+   "offset_from_pseudo_line": 0.0,
+   "games": 11496,
+   "logloss_boost": 0.6890726203736608,
+   "logloss_current": 0.7335933053900043,
+   "brier_boost": 0.2479660190220399,
+   "brier_current": 0.26574880220270264,
+   "base_rate": 0.4914752957550452
+  },
+  {
+   "family": "HANDICAP",
+   "offset_from_pseudo_line": 5.0,
+   "games": 11496,
+   "logloss_boost": 0.650248176041628,
+   "logloss_current": 0.6915116474250412,
+   "brier_boost": 0.22893919899001752,
+   "brier_current": 0.24541119198573827,
+   "base_rate": 0.36143006263048016
+  },
+  {
+   "family": "HANDICAP",
+   "offset_from_pseudo_line": 10.0,
+   "games": 11496,
+   "logloss_boost": 0.5464757018612029,
+   "logloss_current": 0.5846551988280385,
+   "brier_boost": 0.18059787933427038,
+   "brier_current": 0.19510898892783024,
+   "base_rate": 0.23869171885873347
+  },
+  {
+   "family": "TOTAL",
+   "offset_from_pseudo_line": -10.0,
+   "games": 11496,
+   "logloss_boost": 0.5552440280415382,
+   "logloss_current": 0.5799959239946155,
+   "brier_boost": 0.18447964907593917,
+   "brier_current": 0.19553304664632093,
+   "base_rate": 0.7545233124565066
+  },
+  {
+   "family": "TOTAL",
+   "offset_from_pseudo_line": -5.0,
+   "games": 11496,
+   "logloss_boost": 0.6556353947027505,
+   "logloss_current": 0.6853061862361268,
+   "brier_boost": 0.23153288728268312,
+   "brier_current": 0.24569607850355465,
+   "base_rate": 0.6327418232428671
+  },
+  {
+   "family": "TOTAL",
+   "offset_from_pseudo_line": 0.0,
+   "games": 11496,
+   "logloss_boost": 0.6907778620900443,
+   "logloss_current": 0.7235301671014543,
+   "brier_boost": 0.24881468900104692,
+   "brier_current": 0.26369380923776153,
+   "base_rate": 0.5010438413361169
+  },
+  {
+   "family": "TOTAL",
+   "offset_from_pseudo_line": 5.0,
+   "games": 11496,
+   "logloss_boost": 0.6562001655650405,
+   "logloss_current": 0.6877067363324519,
+   "brier_boost": 0.23177434021212306,
+   "brier_current": 0.24390152930623882,
+   "base_rate": 0.3686499652052888
+  },
+  {
+   "family": "TOTAL",
+   "offset_from_pseudo_line": 10.0,
+   "games": 11496,
+   "logloss_boost": 0.5624341460661046,
+   "logloss_current": 0.5891051935684921,
+   "brier_boost": 0.1877310233131546,
+   "brier_current": 0.19559021681366218,
+   "base_rate": 0.25278357689631176
+  },
+  {
+   "family": "WINNER",
+   "offset_from_pseudo_line": NaN,
+   "games": 11273,
+   "logloss_boost": 0.5273659381272201,
+   "logloss_current": 0.5608375517824692,
+   "brier_boost": 0.17606554442202477,
+   "brier_current": 0.18953932629649733,
+   "base_rate": 0.6480085159230019
+  }
+ ],
+ "paired_bootstrap": {
+  "mean_logloss_diff_boost_minus_current": -0.038636495013876754,
+  "ci95": [
+   -0.04302833616129306,
+   -0.034421133325216395
+  ]
+ },
+ "book_lines": {
+  "all_rows": {
+   "rows": 14,
+   "games": 3,
+   "brier": 0.2450149273922957,
+   "brier_coinflip": 0.25,
+   "edge_ge_0.0": {
+    "n": 7,
+    "wins": 3,
+    "hit": 0.42857142857142855,
+    "wilson95": [
+     0.15821692226262685,
+     0.7495457695909742
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.03": {
+    "n": 3,
+    "wins": 1,
+    "hit": 0.3333333333333333,
+    "wilson95": [
+     0.0614903152761605,
+     0.7923450448735121
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.05": {
+    "n": 2,
+    "wins": 1,
+    "hit": 0.5,
+    "wilson95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.08": {
+    "n": 1,
+    "wins": 1,
+    "hit": 1.0,
+    "wilson95": [
+     0.20654329147389294,
+     1.0
+    ],
+    "break_even": 0.5238
+   },
+   "game_bootstrap_hit_ci95": [
+    0.0,
+    0.6666666666666666
+   ],
+   "bootstrap_draws": 60000
+  },
+  "logged_sides_only": {
+   "rows": 12,
+   "games": 3,
+   "brier": 0.2448902287537258,
+   "brier_coinflip": 0.25,
+   "edge_ge_0.0": {
+    "n": 7,
+    "wins": 3,
+    "hit": 0.42857142857142855,
+    "wilson95": [
+     0.15821692226262685,
+     0.7495457695909742
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.03": {
+    "n": 3,
+    "wins": 1,
+    "hit": 0.3333333333333333,
+    "wilson95": [
+     0.0614903152761605,
+     0.7923450448735121
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.05": {
+    "n": 2,
+    "wins": 1,
+    "hit": 0.5,
+    "wilson95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ],
+    "break_even": 0.5238
+   },
+   "edge_ge_0.08": {
+    "n": 1,
+    "wins": 1,
+    "hit": 1.0,
+    "wilson95": [
+     0.20654329147389294,
+     1.0
+    ],
+    "break_even": 0.5238
+   },
+   "game_bootstrap_hit_ci95": [
+    0.0,
+    0.6666666666666666
+   ],
+   "bootstrap_draws": 60000
+  },
+  "bootstrap_draws": 120000
+ },
+ "simulation": {
+  "draws": 106564800,
+  "outcome_draws": 106444800,
+  "draws_per_game": 4200,
+  "games_simulated": 12672,
+  "central80_coverage_margin": 0.8166824494949495,
+  "central80_coverage_total": 0.8205492424242424,
+  "max_abs_sim_vs_exact_prob": 0.0295430155623978,
+  "book_line_bootstrap_draws": 120000,
+  "seconds": 135.5
+ }
+}

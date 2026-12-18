@@ -1,0 +1,180 @@
+competition,metric,value,lo,hi,n,note
+ALL,margin_MAE_closing_line,11.54399,,,10810,
+ALL,margin_MAE_model_new,11.976,,,10810,
+ALL,margin_MAE_current_approach,12.51206,,,10748,games with a current-approach prediction
+ALL,margin_MAE_closing_line_same_games,11.54331,,,10748,
+ALL,total_MAE_closing_line,12.15377,,,10810,
+ALL,total_MAE_model_new,12.42725,,,10810,
+ALL,total_MAE_current_approach,12.52003,,,10748,games with a current-approach prediction
+ALL,total_MAE_closing_line_same_games,12.1522,,,10748,
+ALL,margin_MAE_new_minus_closing,0.43201,0.36385,0.504,10810,game bootstrap 95%; > 0 means the line is better
+ALL,margin_info_slope_(result-line)_on_(model-line),0.04193,-0.02798,0.11184,10810,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+ALL,margin_mean_abs_model_minus_line,3.01817,,,10810,
+ALL,total_MAE_new_minus_closing,0.27348,0.20364,0.33991,10810,game bootstrap 95%; > 0 means the line is better
+ALL,total_info_slope_(result-line)_on_(model-line),0.13346,0.05718,0.20974,10810,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+ALL,total_mean_abs_model_minus_line,2.95998,,,10810,
+ALL,market_home_cover_rate,0.49471,0.48519,0.50423,10586,a fair closing spread gives 0.5
+ALL,market_favourite_cover_rate,0.48648,0.47693,0.49604,10504,
+ALL,market_over_rate,0.48382,0.47435,0.4933,10692,a fair closing total gives 0.5
+ALL,winner_brier_market_novig,0.18753,,,9657,
+ALL,winner_brier_model_new,0.19522,,,9657,
+ALL,winner_logloss_market_novig,0.55173,,,9657,
+ALL,winner_logloss_model_new,0.57017,,,9657,
+ALL,market_calibration_p0.0-0.2,0.12434,,,756,mean market p 0.133
+ALL,market_calibration_p0.2-0.4,0.32413,,,1919,mean market p 0.305
+ALL,market_calibration_p0.4-0.6,0.49204,,,2260,mean market p 0.506
+ALL,market_calibration_p0.6-0.8,0.69513,,,2834,mean market p 0.701
+ALL,market_calibration_p0.8-1.0,0.89831,,,1888,mean market p 0.891
+ALL,moneyline_roi_model_side_edge>=0.00,-0.04468,-0.08035,-0.00812,9657,flat stake at the closing moneyline; game bootstrap 95%
+ALL,moneyline_roi_model_side_edge>=0.05,-0.03913,-0.08256,0.00557,4789,flat stake at the closing moneyline; game bootstrap 95%
+ALL,moneyline_roi_model_side_edge>=0.10,-0.05739,-0.12042,0.00488,2059,flat stake at the closing moneyline; game bootstrap 95%
+NFL,margin_MAE_closing_line,9.75401,,,2996,
+NFL,margin_MAE_model_new,10.14477,,,2996,
+NFL,margin_MAE_current_approach,10.30956,,,2996,games with a current-approach prediction
+NFL,margin_MAE_closing_line_same_games,9.75401,,,2996,
+NFL,total_MAE_closing_line,10.43425,,,2996,
+NFL,total_MAE_model_new,10.78172,,,2996,
+NFL,total_MAE_current_approach,10.79216,,,2996,games with a current-approach prediction
+NFL,total_MAE_closing_line_same_games,10.43425,,,2996,
+NFL,margin_MAE_new_minus_closing,0.39076,0.28369,0.49333,2996,game bootstrap 95%; > 0 means the line is better
+NFL,margin_info_slope_(result-line)_on_(model-line),-0.00691,-0.15169,0.13788,2996,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NFL,margin_mean_abs_model_minus_line,2.38626,,,2996,
+NFL,total_MAE_new_minus_closing,0.34747,0.25891,0.44189,2996,game bootstrap 95%; > 0 means the line is better
+NFL,total_info_slope_(result-line)_on_(model-line),-0.17839,-0.34416,-0.01263,2996,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NFL,total_mean_abs_model_minus_line,2.25381,,,2996,
+NFL,market_home_cover_rate,0.49144,0.47334,0.50957,2922,a fair closing spread gives 0.5
+NFL,market_favourite_cover_rate,0.48732,0.46921,0.50546,2918,
+NFL,market_over_rate,0.49176,0.47381,0.50973,2973,a fair closing total gives 0.5
+NFL,winner_brier_market_novig,0.21068,,,2983,
+NFL,winner_brier_model_new,0.2221,,,2983,
+NFL,winner_logloss_market_novig,0.60879,,,2983,
+NFL,winner_logloss_model_new,0.63462,,,2983,
+NFL,market_calibration_p0.0-0.2,0.16418,,,67,mean market p 0.160
+NFL,market_calibration_p0.2-0.4,0.30097,,,618,mean market p 0.316
+NFL,market_calibration_p0.4-0.6,0.49737,,,951,mean market p 0.505
+NFL,market_calibration_p0.6-0.8,0.68822,,,1129,mean market p 0.695
+NFL,market_calibration_p0.8-1.0,0.87615,,,218,mean market p 0.852
+NFL,moneyline_roi_model_side_edge>=0.00,-0.07676,-0.12191,-0.03308,2983,flat stake at the closing moneyline; game bootstrap 95%
+NFL,moneyline_roi_model_side_edge>=0.05,-0.07484,-0.13753,-0.01038,1638,flat stake at the closing moneyline; game bootstrap 95%
+NFL,moneyline_roi_model_side_edge>=0.10,-0.14076,-0.23385,-0.04337,723,flat stake at the closing moneyline; game bootstrap 95%
+NFL Preseason,margin_MAE_closing_line,9.07265,,,351,
+NFL Preseason,margin_MAE_model_new,9.1391,,,351,
+NFL Preseason,margin_MAE_current_approach,9.50922,,,351,games with a current-approach prediction
+NFL Preseason,margin_MAE_closing_line_same_games,9.07265,,,351,
+NFL Preseason,total_MAE_closing_line,9.76211,,,351,
+NFL Preseason,total_MAE_model_new,9.74405,,,351,
+NFL Preseason,total_MAE_current_approach,9.97134,,,351,games with a current-approach prediction
+NFL Preseason,total_MAE_closing_line_same_games,9.76211,,,351,
+NFL Preseason,margin_MAE_new_minus_closing,0.06645,-0.24451,0.37806,351,game bootstrap 95%; > 0 means the line is better
+NFL Preseason,margin_info_slope_(result-line)_on_(model-line),0.26898,-0.12859,0.66656,351,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NFL Preseason,margin_mean_abs_model_minus_line,2.49041,,,351,
+NFL Preseason,total_MAE_new_minus_closing,-0.01806,-0.28259,0.28192,351,game bootstrap 95%; > 0 means the line is better
+NFL Preseason,total_info_slope_(result-line)_on_(model-line),0.76612,0.30444,1.2278,351,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NFL Preseason,total_mean_abs_model_minus_line,2.32686,,,351,
+NFL Preseason,market_home_cover_rate,0.46746,0.41493,0.52071,338,a fair closing spread gives 0.5
+NFL Preseason,market_favourite_cover_rate,0.46562,0.4117,0.52036,320,
+NFL Preseason,market_over_rate,0.45058,0.39884,0.50342,344,a fair closing total gives 0.5
+NFL Preseason,winner_brier_market_novig,0.24606,,,303,
+NFL Preseason,winner_brier_model_new,0.24238,,,303,
+NFL Preseason,winner_logloss_market_novig,0.68503,,,303,
+NFL Preseason,winner_logloss_model_new,0.67725,,,303,
+NFL Preseason,market_calibration_p0.2-0.4,0.52941,,,17,mean market p 0.360
+NFL Preseason,market_calibration_p0.4-0.6,0.45,,,180,mean market p 0.530
+NFL Preseason,market_calibration_p0.6-0.8,0.66981,,,106,mean market p 0.643
+NFL Preseason,moneyline_roi_model_side_edge>=0.00,0.05555,-0.07397,0.17943,303,flat stake at the closing moneyline; game bootstrap 95%
+NFL Preseason,moneyline_roi_model_side_edge>=0.05,0.1576,-0.01771,0.32853,180,flat stake at the closing moneyline; game bootstrap 95%
+NFL Preseason,moneyline_roi_model_side_edge>=0.10,0.23011,-0.04328,0.49291,85,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FBS,margin_MAE_closing_line,12.42109,,,5500,
+NCAA FBS,margin_MAE_model_new,12.99642,,,5500,
+NCAA FBS,margin_MAE_current_approach,13.63193,,,5440,games with a current-approach prediction
+NCAA FBS,margin_MAE_closing_line_same_games,12.43107,,,5440,
+NCAA FBS,total_MAE_closing_line,12.95491,,,5500,
+NCAA FBS,total_MAE_model_new,13.29528,,,5500,
+NCAA FBS,total_MAE_current_approach,13.39236,,,5440,games with a current-approach prediction
+NCAA FBS,total_MAE_closing_line_same_games,12.95735,,,5440,
+NCAA FBS,margin_MAE_new_minus_closing,0.57533,0.47077,0.68592,5500,game bootstrap 95%; > 0 means the line is better
+NCAA FBS,margin_info_slope_(result-line)_on_(model-line),-0.04456,-0.1389,0.04977,5500,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NCAA FBS,margin_mean_abs_model_minus_line,3.41984,,,5500,
+NCAA FBS,total_MAE_new_minus_closing,0.34038,0.23537,0.44979,5500,game bootstrap 95%; > 0 means the line is better
+NCAA FBS,total_info_slope_(result-line)_on_(model-line),0.08034,-0.02174,0.18243,5500,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NCAA FBS,total_mean_abs_model_minus_line,3.33683,,,5500,
+NCAA FBS,market_home_cover_rate,0.49898,0.48565,0.51231,5399,a fair closing spread gives 0.5
+NCAA FBS,market_favourite_cover_rate,0.49328,0.4799,0.50667,5356,
+NCAA FBS,market_over_rate,0.48104,0.46777,0.49433,5432,a fair closing total gives 0.5
+NCAA FBS,winner_brier_market_novig,0.16937,,,4813,
+NCAA FBS,winner_brier_model_new,0.17715,,,4813,
+NCAA FBS,winner_logloss_market_novig,0.50729,,,4813,
+NCAA FBS,winner_logloss_model_new,0.52687,,,4813,
+NCAA FBS,market_calibration_p0.0-0.2,0.12646,,,514,mean market p 0.129
+NCAA FBS,market_calibration_p0.2-0.4,0.32578,,,927,mean market p 0.302
+NCAA FBS,market_calibration_p0.4-0.6,0.49823,,,847,mean market p 0.501
+NCAA FBS,market_calibration_p0.6-0.8,0.70707,,,1188,mean market p 0.707
+NCAA FBS,market_calibration_p0.8-1.0,0.91174,,,1337,mean market p 0.900
+NCAA FBS,moneyline_roi_model_side_edge>=0.00,-0.05657,-0.11032,0.00192,4813,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FBS,moneyline_roi_model_side_edge>=0.05,-0.07576,-0.14147,-0.00697,2267,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FBS,moneyline_roi_model_side_edge>=0.10,-0.06973,-0.16408,0.02884,962,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FCS,margin_MAE_closing_line,12.26032,,,1963,
+NCAA FCS,margin_MAE_model_new,12.4191,,,1963,
+NCAA FCS,margin_MAE_current_approach,13.30786,,,1961,games with a current-approach prediction
+NCAA FCS,margin_MAE_closing_line_same_games,12.2565,,,1961,
+NCAA FCS,total_MAE_closing_line,12.96118,,,1963,
+NCAA FCS,total_MAE_model_new,12.98642,,,1963,
+NCAA FCS,total_MAE_current_approach,13.19609,,,1961,games with a current-approach prediction
+NCAA FCS,total_MAE_closing_line_same_games,12.97109,,,1961,
+NCAA FCS,margin_MAE_new_minus_closing,0.15878,-0.0127,0.33113,1963,game bootstrap 95%; > 0 means the line is better
+NCAA FCS,margin_info_slope_(result-line)_on_(model-line),0.34094,0.17148,0.51039,1963,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NCAA FCS,margin_mean_abs_model_minus_line,2.95154,,,1963,
+NCAA FCS,total_MAE_new_minus_closing,0.02524,-0.14273,0.18526,1963,game bootstrap 95%; > 0 means the line is better
+NCAA FCS,total_info_slope_(result-line)_on_(model-line),0.491,0.31033,0.67167,1963,0 = model adds nothing beyond the closing line; 1 = model fully right where it differs
+NCAA FCS,total_mean_abs_model_minus_line,3.0951,,,1963,
+NCAA FCS,market_home_cover_rate,0.49248,0.47019,0.51479,1927,a fair closing spread gives 0.5
+NCAA FCS,market_favourite_cover_rate,0.46963,0.44733,0.49205,1910,
+NCAA FCS,market_over_rate,0.48533,0.46316,0.50756,1943,a fair closing total gives 0.5
+NCAA FCS,winner_brier_market_novig,0.18794,,,1558,
+NCAA FCS,winner_brier_model_new,0.19039,,,1558,
+NCAA FCS,winner_logloss_market_novig,0.55386,,,1558,
+NCAA FCS,winner_logloss_model_new,0.55968,,,1558,
+NCAA FCS,market_calibration_p0.0-0.2,0.10286,,,175,mean market p 0.132
+NCAA FCS,market_calibration_p0.2-0.4,0.35014,,,357,mean market p 0.294
+NCAA FCS,market_calibration_p0.4-0.6,0.48227,,,282,mean market p 0.505
+NCAA FCS,market_calibration_p0.6-0.8,0.68613,,,411,mean market p 0.712
+NCAA FCS,market_calibration_p0.8-1.0,0.85886,,,333,mean market p 0.878
+NCAA FCS,moneyline_roi_model_side_edge>=0.00,0.03398,-0.06298,0.14012,1558,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FCS,moneyline_roi_model_side_edge>=0.05,0.1116,-0.01255,0.23965,704,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FCS,moneyline_roi_model_side_edge>=0.10,0.10772,-0.0858,0.32065,289,flat stake at the closing moneyline; game bootstrap 95%
+NCAA FBS,hit_rate_season_2015,0.75,0.53129,0.88814,20,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2016,0.51474,0.49095,0.53847,1696,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2017,0.49197,0.46719,0.51679,1557,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2018,0.49639,0.47134,0.52147,1525,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2019,0.4994,0.4754,0.5234,1664,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2020,0.51383,0.48457,0.54299,1121,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2021,0.48653,0.46314,0.50999,1745,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2022,0.5,0.47384,0.52616,1400,"new model, handicap + total, decided bets"
+NCAA FBS,hit_rate_season_2023,0.41748,0.32689,0.514,103,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2016,0.66667,0.41713,0.84824,15,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2017,0.27778,0.125,0.50873,18,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2018,0.5,0.15004,0.84996,4,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2019,0.54067,0.51036,0.57068,1045,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2020,0.53061,0.48636,0.57439,490,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2021,0.52377,0.49571,0.55168,1220,"new model, handicap + total, decided bets"
+NCAA FCS,hit_rate_season_2022,0.51484,0.48501,0.54457,1078,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2015,0.67308,0.53756,0.78478,52,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2016,0.4697,0.4275,0.51233,528,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2017,0.5038,0.4612,0.54635,526,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2018,0.52682,0.48395,0.5693,522,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2019,0.50478,0.46205,0.54744,523,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2020,0.49906,0.45677,0.54136,533,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2021,0.50622,0.46502,0.54733,563,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2022,0.48288,0.44157,0.52443,555,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2023,0.48007,0.43868,0.52174,552,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2024,0.52043,0.47916,0.56142,563,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2025,0.51845,0.47741,0.55925,569,"new model, handicap + total, decided bets"
+NFL,hit_rate_season_2026,0.47188,0.42399,0.5203,409,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2016,0.53968,0.45277,0.62425,126,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2017,0.57377,0.48508,0.65795,122,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2018,0.55469,0.46824,0.63795,128,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2019,0.63793,0.54735,0.71967,116,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2021,0.54255,0.44215,0.63961,94,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2022,0.55319,0.45257,0.64964,94,"new model, handicap + total, decided bets"
+NFL Preseason,hit_rate_season_2023,0.5,0.09453,0.90547,2,"new model, handicap + total, decided bets"
+ALL,bootstrap_draws,1183700000.0,,,0,"game-bootstrap resamples x games, all intervals in this test"

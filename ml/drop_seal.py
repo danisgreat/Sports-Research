@@ -58,7 +58,7 @@ def _margin(server_time: str, scheduled_start: str) -> str:
         return f"{minutes:.0f} min before the scheduled start"
     if abs(gap) < O.START_GRACE_MINUTES * 60:
         return (f"{minutes:.0f} min after the scheduled start; normal for a late start, inside the "
-                f"{O.START_GRACE_MINUTES}-minute window (LATE-GRACE-v1): it counts when the card's not-started page was "
+                f"{O.START_GRACE_MINUTES}-minute window (LATE-GRACE-v2): it counts when the card's not-started page was "
                 "read at or after the scheduled start, or when settlement's first-play capture is later than the seal")
     return (f"{minutes:.0f} min after the scheduled start; normal for a late start: it counts when settlement's "
             "first-play capture is later than the seal")

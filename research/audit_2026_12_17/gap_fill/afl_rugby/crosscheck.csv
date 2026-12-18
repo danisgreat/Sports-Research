@@ -1,0 +1,54 @@
+scope,year,source_a,source_b,rows_a,rows_b,agree,disagree,only_a,only_b
+Australian Football/AFL,2012,afltables_afl,squiggle_afl,207,207,207,0,0,0
+Australian Football/AFL,2013,afltables_afl,squiggle_afl,207,207,207,0,0,0
+Australian Football/AFL,2014,afltables_afl,squiggle_afl,207,207,207,0,0,0
+Rugby League/Men's Rugby League World Cup,2013,rlp_rlwc,wikipedia_rlwc,28,28,26,2,0,0
+Rugby League/Men's Rugby League World Cup,2017,rlp_rlwc,wikipedia_rlwc,28,28,28,0,0,0
+Rugby League/Men's Rugby League World Cup,2022,rlp_rlwc,wikipedia_rlwc,31,31,31,0,0,0
+Rugby League/Men's Rugby League World Cup,2026,rlp_rlwc,wikipedia_rlwc,18,18,18,0,0,0
+Rugby League/NRL,2012,gh_uselessnrlstats,rlp_nrl,201,201,201,0,0,0
+Rugby League/NRL,2013,gh_uselessnrlstats,rlp_nrl,201,201,201,0,0,0
+Rugby League/NRL,2014,gh_uselessnrlstats,rlp_nrl,201,201,201,0,0,0
+Rugby League/NRL,2012,gh_uselessnrlstats,wikipedia_nrl,201,201,200,1,0,0
+Rugby League/NRL,2013,gh_uselessnrlstats,wikipedia_nrl,201,201,201,0,0,0
+Rugby League/NRL,2014,gh_uselessnrlstats,wikipedia_nrl,201,201,201,0,0,0
+Rugby League/NRL,2012,rlp_nrl,wikipedia_nrl,201,201,200,1,0,0
+Rugby League/NRL,2013,rlp_nrl,wikipedia_nrl,201,201,201,0,0,0
+Rugby League/NRL,2014,rlp_nrl,wikipedia_nrl,201,201,201,0,0,0
+Rugby League/NRLW,2018,gh_uselessnrlstats,rlp_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2019,gh_uselessnrlstats,rlp_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2020,gh_uselessnrlstats,rlp_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2018,gh_uselessnrlstats,wikipedia_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2019,gh_uselessnrlstats,wikipedia_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2020,gh_uselessnrlstats,wikipedia_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2018,rlp_nrlw,wikipedia_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2019,rlp_nrlw,wikipedia_nrlw,7,7,7,0,0,0
+Rugby League/NRLW,2020,rlp_nrlw,wikipedia_nrlw,7,7,7,0,0,0
+Rugby Union/Bledisloe Cup,2012,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2013,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2014,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2015,gh_intl_rugby_results,wikipedia_bledisloe,2,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2016,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2017,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2018,gh_intl_rugby_results,wikipedia_bledisloe,3,3,3,0,0,0
+Rugby Union/Bledisloe Cup,2019,gh_intl_rugby_results,wikipedia_bledisloe,2,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2020,gh_intl_rugby_results,wikipedia_bledisloe,4,4,4,0,0,0
+Rugby Union/Bledisloe Cup,2012,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2013,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2014,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2015,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),2,1,1,0,0,0
+Rugby Union/Bledisloe Cup,2016,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2017,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2018,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2019,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),2,1,1,0,0,0
+Rugby Union/Bledisloe Cup,2020,gh_intl_rugby_results,wikipedia_bledisloe(match boxes),4,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2012,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2013,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2014,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2015,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),2,1,1,0,0,0
+Rugby Union/Bledisloe Cup,2016,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2017,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2018,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),3,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2019,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),2,1,1,0,0,0
+Rugby Union/Bledisloe Cup,2020,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),4,2,2,0,0,0
+Rugby Union/Bledisloe Cup,2026,wikipedia_bledisloe,wikipedia_bledisloe(match boxes),2,2,2,0,0,0

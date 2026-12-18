@@ -1,0 +1,9 @@
+check,shared,agree,ht_shared,ht_agree,c_shared,c_agree
+schochastics vs football-data.co.uk,118164,0.999754578382587,,,,
+openfootball (bulk_history) vs earlier sources,36211,0.9947805915329596,19764.0,0.9919044727787897,,
+openfootball champions-league vs earlier sources,1049,1.0,,,,
+gap-fill combined.csv vs earlier sources,81470,0.9994476494415122,,,,
+"ESPN scoreboards vs football-data.co.uk (FT, HT, corners)",37883,0.9998680146767679,37678.0,0.999973459313127,30327.0,0.9532429847990239
+ESPN scoreboards vs other earlier sources (FT),122889,0.9994385176866929,19761.0,0.9996963716411112,,
+"ESPN scoreboards vs bulk (FT, HT)",19861,0.9998489502039172,18543.0,0.9997842851749986,,
+"ESPN scoreboards vs ofcl (FT, HT)",1300,0.9992307692307693,1218.0,0.9983579638752053,,

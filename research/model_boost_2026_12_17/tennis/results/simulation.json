@@ -1,0 +1,48 @@
+{
+ "draws": 151468250,
+ "match_simulations": 107948250,
+ "bootstrap_draws": 37520000,
+ "draws_per_match": 250,
+ "matches": 431793,
+ "variant": "full_ixcal",
+ "mean_abs_diff_mc_vs_exact_P(margin>k)": 0.020556676171298905,
+ "pit_central80_total": 0.8157450445004898,
+ "pit_central80_margin": 0.8065207171028711,
+ "pit_deciles_total": [
+  39851,
+  42689,
+  43589,
+  44364,
+  44512,
+  45021,
+  44953,
+  44394,
+  42711,
+  39522
+ ],
+ "pit_deciles_margin": [
+  41554,
+  42928,
+  43577,
+  44110,
+  43839,
+  43695,
+  43996,
+  43586,
+  42519,
+  41813
+ ],
+ "seconds": 1059,
+ "note": "game-level simulation with exact hold and tiebreak probabilities; node of the rating-uncertainty mixture drawn per simulated match; stage-3 weights by sets played. PIT of a discrete count uses the mid-point rule, so central-80% coverage near 0.80 means calibrated spread",
+ "check_many_draws": {
+  "matches": 1500,
+  "draws_per_match": 4000,
+  "draws": 6000000,
+  "year": 2025,
+  "mean_signed_diff_mc_vs_exact_P(margin>k)": 0.0,
+  "mean_abs_diff": 0.005,
+  "mean_total_mc": 21.476,
+  "mean_total_exact": 21.474,
+  "note": "best-of-3 rows; the 250-draw run's 0.021 mean abs diff is sampling noise"
+ }
+}

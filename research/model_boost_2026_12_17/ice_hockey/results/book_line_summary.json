@@ -1,0 +1,14 @@
+{
+ "rows_in_file": 284,
+ "rows_matched_to_results": 284,
+ "rows_covered": 282,
+ "logged_rows_covered": 233,
+ "games_covered": 56,
+ "rows_repaired_misparsed_handicap": 8,
+ "unmatched_upper_bound_rows": 0,
+ "result_agreement_with_own_results": 0.9927536231884058,
+ "brier_rows": 0.23332421029585812,
+ "brier_coinflip": 0.25,
+ "logloss_rows": 0.6557733097946725,
+ "logloss_coinflip": 0.6931471805599453
+}

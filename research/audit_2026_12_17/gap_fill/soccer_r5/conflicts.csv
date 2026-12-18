@@ -1,0 +1,6 @@
+scope,date,home,away,source_a,score_a,source_b,value_b,note
+Soccer/Mexico Liga Premier Serie A,2012-05-12,Tecamachalco,Chivas Rayadas,ligamx,4-1,wiki_en,12 May 2011 4–1,"informeArbitral/23484; wiki year typo (date off by one year, same day/month)"
+Soccer/Mexico Liga Premier Serie A,2012-05-13,Comsbmra,Universidad Aut. de Chihuahua,ligamx,1-1,wiki_en,13 May 2011 1–1,"informeArbitral/23485; wiki year typo (date off by one year, same day/month)"
+Soccer/Mexico Liga Premier Serie A,2013-05-04,Curtidores,Córdoba,ligamx,3-1,wiki_en,4 May 2013 3–0,informeArbitral/53817; unresolved; matches.csv keeps the official ligamx report
+Soccer/Mexico Liga Premier Serie A,2016-04-20,Reynosa F.C.,Club Deportivo Tepatitlán de Morelos,ligamx,1-0,wiki_en,20 April 2016 3–0,informeArbitral/72567; unresolved; matches.csv keeps the official ligamx report
+Soccer/Mexico Liga Premier Serie A,2016-04-28,Reynosa F.C.,Guamuchil,ligamx,0-1,wiki_en,26 April 2016 0–1,informeArbitral/72608; unresolved; matches.csv keeps the official ligamx report

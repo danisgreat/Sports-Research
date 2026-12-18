@@ -1,0 +1,12 @@
+round,variant,n,margin_logloss,total_logloss,margin_mae,total_mae,score
+1 (all completed rows; women ITF 2019-22 match-tiebreak events in fit and test),elo_gelo,556644,0.51804,0.59485,4.36293,4.68396,0.55644
+1 (all completed rows; women ITF 2019-22 match-tiebreak events in fit and test),elo_only,556644,0.53326,0.6008,4.53801,4.73224,0.56703
+1 (all completed rows; women ITF 2019-22 match-tiebreak events in fit and test),full,556644,0.51764,0.5945,4.35828,4.6829,0.55607
+1 (all completed rows; women ITF 2019-22 match-tiebreak events in fit and test),full_nosigma,556644,0.53358,0.63071,4.30999,5.11421,0.58214
+2 (fit without match-tiebreak events only; scored on the round-3 test set),elo_gelo,431793,0.52196,0.61141,4.28775,4.74783,0.56668
+2 (fit without match-tiebreak events only; scored on the round-3 test set),full,431793,0.52146,0.61096,4.2823,4.74693,0.56621
+2 (fit without match-tiebreak events only; scored on the round-3 test set),fullcal,431793,0.5213,0.61021,4.27188,4.70116,0.56576
+3 (format rule: match-tiebreak events and women ITF 2019-22 out of fit and test),full,431793,0.52145,0.61106,4.28262,4.74953,0.56625
+3 (format rule: match-tiebreak events and women ITF 2019-22 out of fit and test),full_ix,431793,0.52098,0.61098,4.27547,4.74616,0.56598
+3 (format rule: match-tiebreak events and women ITF 2019-22 out of fit and test),full_ixcal,431793,0.52088,0.61028,4.26687,4.70473,0.56558
+3 (format rule: match-tiebreak events and women ITF 2019-22 out of fit and test),fullcal,431793,0.52131,0.61031,4.27338,4.70719,0.56581

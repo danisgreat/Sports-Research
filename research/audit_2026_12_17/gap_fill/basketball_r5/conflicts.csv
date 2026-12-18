@@ -1,0 +1,12 @@
+scope,source_a,date_a,home_a,away_a,hs_a,as_a,source_b,date_b,home_b,away_b,hs_b,as_b,issue,resolution
+Basketball/Algeria Super Division,genius_fabb,2026-01-12,Chabab Sportif Tlemcen,Nasr Athletic Hussein Dey,61,51,wikipedia_en,2026-01-10,CS Tlemcen,NA Hussein Dey,61,51,date differs by 2 days,not settled
+Basketball/Algeria Super Division,genius_fabb,2026-03-09,Union Sportive Sétifienne,Nasr Athletic Hussein Dey,82,67,wikipedia_en,2026-03-07,US Sétif,NA Hussein Dey,82,67,date differs by 2 days,not settled
+Basketball/Algeria Super Division,genius_fabb,2026-04-01,Chabab Riadhi Beni Saf,Chabab Riadhi Baladiat Dar el Beida,68,67,wikipedia_en,2026-03-29,CR Beni Saf,CRB Dar Beida,68,67,date differs by 3 days,not settled
+Basketball/Algeria Super Division,genius_fabb,2026-12-15,Nasr Athletic Hussein Dey,Union Sportive Médina Alger,74,87,wikipedia_en,2026-12-12,NA Hussein Dey,USM Alger,74,87,date differs by 3 days,not settled
+Basketball/Algeria Super Division,radioalgerie,2022-04-07,"TRA Draria et al. (5 games, 5e journee play-off)",,,,radioalgerie,,,,,,node 7425 (pub Fri 08/04 16:20) says 'jeudi soir'; node 7515 (Sun 10/04) says 'disputee vendredi soir'. Kept Thursday: the Friday-afternoon article already had the scores,settled by publication time
+Basketball/Algeria Super Division,radioalgerie,,CRB Dar Beida,Rouiba CB,74,66,radioalgerie,,,,77,64,"node 8411: results list 74-66, text 77-64; row left out",not settled
+Basketball/Algeria Super Division,radioalgerie,,CSMBB Ouargla,MC Alger,46,106,radioalgerie,,,,64,106,"node 19545: list 46-106, text 106-64; row left out",not settled
+Basketball/Algeria Super Division,radioalgerie,2023-01-06,RC Constantine,CSC Gué de Constantine,105,57,radioalgerie,,,,00,20,"node 19821: list 105-57, text says forfeit 00-20; row left out",not settled
+Basketball/Algeria Super Division,radioalgerie,2023-03-18,WO Boufarik,RC Constantine,33,04,radioalgerie,,,,,,node 23396: 33-04 is not a played score; row left out,not settled
+Basketball/Algeria Super Division,algerie360,2019-02-15,Rouiba CB,GS Pétroliers,55,82,algerie360,,,,55,85,"post 752527: list 55-82, text 85-55; row left out",not settled
+Basketball/Algeria Super Division,wikipedia_en,,2017-18 third play-off tournament (8 games),,,,wikipedia_en,,,,,,"page prints 'Fri, 24 May 2018' and 'Sat, 25 May 2018' but 24/25 May 2018 were Thursday/Friday: rows kept undated",not settled

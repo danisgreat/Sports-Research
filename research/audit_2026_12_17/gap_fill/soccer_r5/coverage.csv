@@ -1,0 +1,23 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Soccer/Israel U19 Elite Division,2011,sport5,25,2011-12-17,2011-12-31,FT_90=25
+Soccer/Israel U19 Elite Division,2012,sport5,240,2012-01-07,2012-12-29,FT_90=240
+Soccer/Israel U19 Elite Division,2013,sport5,224,2013-01-05,2013-12-24,FT_90=224
+Soccer/Israel U19 Elite Division,2014,sport5,256,2014-01-04,2014-12-27,FT_90=256
+Soccer/Israel U19 Elite Division,2015,sport5,222,2015-01-10,2015-12-26,FT_90=222
+Soccer/Israel U19 Elite Division,2016,sport5,258,2016-01-02,2016-12-31,FT_90=258
+Soccer/Israel U19 Elite Division,2017,sport5,240,2017-01-07,2017-12-30,FT_90=240
+Soccer/Israel U19 Elite Division,2018,sport5,247,2018-01-06,2018-12-29,FT_90=247
+Soccer/Israel U19 Elite Division,2019,sport5,240,2019-01-05,2019-12-31,FT_90=240
+Soccer/Israel U19 Elite Division,2020,sport5,144,2020-01-04,2020-12-26,FT_90=144
+Soccer/Israel U19 Elite Division,2021,sport5,255,2021-03-13,2021-12-29,FT_90=255
+Soccer/Israel U19 Elite Division,2022,sport5,285,2022-01-01,2022-12-31,FT_90=285
+Soccer/Israel U19 Elite Division,2023,sport5,192,2023-01-07,2023-12-30,FT_90=192
+Soccer/Israel U19 Elite Division,2024,sport5,295,2024-01-06,2024-12-31,FT_90=295
+Soccer/Israel U19 Elite Division,2025,sport5,300,2025-01-01,2025-12-28,FT_90=300
+Soccer/Israel U19 Elite Division,2026,sport5,266,2026-01-03,2026-12-12,FT_90=266
+Soccer/Mexico Liga Premier Serie A,2011,ligamx,1,2011-12-18,2011-12-18,UNKNOWN_ET=1
+Soccer/Mexico Liga Premier Serie A,2012,ligamx,507,2012-01-13,2012-12-22,FT_90=505;UNKNOWN_ET=2
+Soccer/Mexico Liga Premier Serie A,2013,ligamx,271,2013-02-01,2013-12-14,FT_90=269;UNKNOWN_ET=2
+Soccer/Mexico Liga Premier Serie A,2014,ligamx,205,2014-01-03,2014-12-13,FT_90=202;UNKNOWN_ET=3
+Soccer/Mexico Liga Premier Serie A,2015,ligamx,282,2015-01-30,2015-12-12,FT_90=279;UNKNOWN_ET=3
+Soccer/Mexico Liga Premier Serie A,2016,ligamx,247,2016-01-15,2016-12-17,FT_90=244;UNKNOWN_ET=3

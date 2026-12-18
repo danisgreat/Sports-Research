@@ -1,0 +1,25 @@
+1 duplicates on (scope,date,home,away,source_id): 0
+2 rows outside 2011-12-16..2026-12-15: 0
+3 non-numeric or negative scores: 0
+rows in matches.csv: 246 ({'cricsheet_org_all_json_2026_12_16': 108, 'wikipedia_en_cricket_pages_2026_12_17': 138})
+incomplete.csv rows: 11 ; undated.csv rows: 0 ; extension_2026.csv rows: 36
+gap scope-years: 125 ; filled after both passes: 13 ; still open: 112
+first-pass rows compared with the original: 216, agree 216, disagree 0
+secondary rows compared with the original: 108, agree 107, disagree 1, secondary-only 30
+last match date in the original archive: 2026-12-16
+wikipedia scorecards rejected (not admitted): 15
+   2017_Ireland_Tri-Nation_Series.html #1 not two national sides (warm-up or unknown code): {{cr-rt|BAN|name=Bangladeshis}} v {{flagicon image|Cricket Ireland flag.svg}} [[Ireland Wolves cricket team|Ireland A]]
+   2017_Ireland_Tri-Nation_Series.html #2 not two national sides (warm-up or unknown code): {{cr-rt|NZ|name=New Zealanders}} v {{flagicon image|Cricket Ireland flag.svg}} [[Ireland Wolves cricket team|Ireland A]]
+   2019_Ireland_Tri-Nation_Series.html #1 not two national sides (warm-up or unknown code): [[Ireland Wolves cricket team|Ireland A]] {{flagicon image|Cricket Ireland flag.svg}} v {{cr|BAN}}
+   2024_Namibia_T20I_Tri-Nation_Series.html #1 not two national sides (warm-up or unknown code): {{cr-rt|UAE|name=UAE Falcons}} v {{cr|NAM|name=Namibia A}}
+   2024_Namibia_T20I_Tri-Nation_Series.html #2 not two national sides (warm-up or unknown code): {{cr-rt|UAE|name=UAE Falcons}} v {{cr|NAM|name=Namibia A}}
+   2024_Namibia_T20I_Tri-Nation_Series.html #3 not two national sides (warm-up or unknown code): {{cr-rt|NAM|name=Namibia A}} v {{cr|UAE|name=UAE Falcons}}
+   2024_Namibia_T20I_Tri-Nation_Series.html #4 not two national sides (warm-up or unknown code): {{cr-rt|NAM|name=Namibia A}} v {{cr|UAE|name=UAE Falcons}}
+   2024_Namibia_T20I_Tri-Nation_Series.html #5 outside the tournament dates of this scope: 2024-09-16
+   2024_Namibia_T20I_Tri-Nation_Series.html #6 outside the tournament dates of this scope: 2024-09-18
+   2024_Namibia_T20I_Tri-Nation_Series.html #7 outside the tournament dates of this scope: 2024-09-20
+   2024_Namibia_T20I_Tri-Nation_Series.html #8 outside the tournament dates of this scope: 2024-09-22
+   2024_Namibia_T20I_Tri-Nation_Series.html #9 outside the tournament dates of this scope: 2024-09-24
+   2024_Namibia_T20I_Tri-Nation_Series.html #10 outside the tournament dates of this scope: 2024-09-26
+   Carlton_Mid_Triangular_Series_in_Australia_in_2014-15.html #1 not two national sides (warm-up or unknown code): {{cr-rt|ENG|name=England XI}} v ACT Invitational XI
+   Carlton_Mid_Triangular_Series_in_Australia_in_2014-15.html #2 not two national sides (warm-up or unknown code): {{cr-rt|ENG|name=England XI}} v [[Prime Minister's XI]]

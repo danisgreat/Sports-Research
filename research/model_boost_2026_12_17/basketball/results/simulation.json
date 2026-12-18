@@ -1,0 +1,7 @@
+{
+ "draws": 108049408,
+ "draws_per_game": 1024,
+ "games": 105517,
+ "method": "joint standardised out-of-time residual bootstrap per class, scaled by game sigma, rounded",
+ "book_bootstrap_resamples": 100000
+}

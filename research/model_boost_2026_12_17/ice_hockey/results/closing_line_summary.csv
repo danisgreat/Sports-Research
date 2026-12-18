@@ -1,0 +1,184 @@
+section,key,value,note
+match,HF:minmaxxxer/nhl-closing-odds-2025-26 2025-26,1394/1394,match_rate 1.0; team+date found but score differs 0
+match,HF:minmaxxxer/nhl-odds-2026-27 2026-27,530/530,match_rate 1.0; team+date found but score differs 0
+match,SBR 2015-16,1321/1321,match_rate 1.0; team+date found but score differs 0
+match,SBR 2016-17,1316/1317,match_rate 0.9992; team+date found but score differs 1
+match,SBR 2017-18,1355/1355,match_rate 1.0; team+date found but score differs 0
+match,SBR 2018-19,1358/1358,match_rate 1.0; team+date found but score differs 0
+match,SBR 2019-20,1212/1212,match_rate 1.0; team+date found but score differs 0
+match,SBR 2021,950/952,match_rate 0.9979; team+date found but score differs 2
+match,SBR 2021-22,1400/1401,match_rate 0.9993; team+date found but score differs 1
+match,SBR 2022-23,342/342,match_rate 1.0; team+date found but score differs 0
+match,excluded: matched but before 2016 (rater tuned on 2012-2015),558,
+games_by_competition,HF:minmaxxxer/nhl-closing-odds-2025-26 | NHL | HANDICAP (puck line),1394,
+games_by_competition,HF:minmaxxxer/nhl-closing-odds-2025-26 | NHL | TOTAL,1394,
+games_by_competition,HF:minmaxxxer/nhl-closing-odds-2025-26 | NHL | WINNER (moneyline),1394,
+games_by_competition,HF:minmaxxxer/nhl-odds-2026-27 | NHL | HANDICAP (puck line),530,
+games_by_competition,HF:minmaxxxer/nhl-odds-2026-27 | NHL | TOTAL,530,
+games_by_competition,HF:minmaxxxer/nhl-odds-2026-27 | NHL | WINNER (moneyline),530,
+games_by_competition,SBR | NHL | HANDICAP (puck line),8695,
+games_by_competition,SBR | NHL | TOTAL,8696,
+games_by_competition,SBR | NHL | WINNER (moneyline),8696,
+sbr_format,"mean two-way overround, moneyline",0.0292,8696 games 2016-2022
+sbr_format,"mean two-way overround, puck line",0.0357,8695 games 2016-2022
+sbr_format,"mean two-way overround, total",0.0443,8695 games 2016-2022
+sbr_format,over price row,V,corr of implied P(over) with over outcome 0.067 on 8571 games; implied P(over on V row) 0.526 at lines <= 5 vs 0.481 at lines >= 7
+fold_check,max_abs_diff_p_home_win,8.326672684688674e-17,recomputed OOT distribution vs stored fold predictions
+fold_check,max_abs_diff_p_over55,5.551115123125783e-17,recomputed OOT distribution vs stored fold predictions
+fold_check,max_abs_diff_mean_total,1.7763568394002505e-15,recomputed OOT distribution vs stored fold predictions
+fold_check,fold_missing,0,recomputed OOT distribution vs stored fold predictions
+fold_check,refits,[],recomputed OOT distribution vs stored fold predictions
+mae,SBR | total goals | games,8696,
+mae,SBR | total goals | mae_closing_line,1.8069,
+mae,SBR | total goals | mae_model_mean,1.8157,
+mae,SBR | total goals | mae_model_median,1.7946,
+mae,SBR | total goals | mean_closing_line,5.721,
+mae,SBR | total goals | mean_model,5.856,
+mae,SBR | total goals | mean_actual,5.9094,
+mae,SBR | home margin (puck line taken as -spread) | games,8695,
+mae,SBR | home margin (puck line taken as -spread) | mae_closing_line,2.1216,
+mae,SBR | home margin (puck line taken as -spread) | mae_model_mean,2.0478,
+mae,SBR | home margin (puck line taken as -spread) | mae_model_median,1.988,
+mae,SBR | home margin (puck line taken as -spread) | mean_closing_line,0.555,
+mae,SBR | home margin (puck line taken as -spread) | mean_model,0.2743,
+mae,SBR | home margin (puck line taken as -spread) | mean_actual,0.269,
+mae,HF | total goals | games,1924,
+mae,HF | total goals | mae_closing_line,1.8482,
+mae,HF | total goals | mae_model_mean,1.8502,
+mae,HF | total goals | mae_model_median,1.8394,
+mae,HF | total goals | mean_closing_line,6.1097,
+mae,HF | total goals | mean_model,6.2774,
+mae,HF | total goals | mean_actual,6.2687,
+mae,HF | home margin (puck line taken as -spread) | games,1924,
+mae,HF | home margin (puck line taken as -spread) | mae_closing_line,2.2245,
+mae,HF | home margin (puck line taken as -spread) | mae_model_mean,2.1196,
+mae,HF | home margin (puck line taken as -spread) | mae_model_median,2.1091,
+mae,HF | home margin (puck line taken as -spread) | mean_closing_line,0.4454,
+mae,HF | home margin (puck line taken as -spread) | mean_model,0.2095,
+mae,HF | home margin (puck line taken as -spread) | mean_actual,0.1055,
+mae,all | total goals | games,10620,
+mae,all | total goals | mae_closing_line,1.8144,
+mae,all | total goals | mae_model_mean,1.8219,
+mae,all | total goals | mae_model_median,1.8027,
+mae,all | total goals | mean_closing_line,5.7914,
+mae,all | total goals | mean_model,5.9323,
+mae,all | total goals | mean_actual,5.9745,
+mae,all | home margin (puck line taken as -spread) | games,10619,
+mae,all | home margin (puck line taken as -spread) | mae_closing_line,2.1403,
+mae,all | home margin (puck line taken as -spread) | mae_model_mean,2.0608,
+mae,all | home margin (puck line taken as -spread) | mae_model_median,2.01,
+mae,all | home margin (puck line taken as -spread) | mean_closing_line,0.5351,
+mae,all | home margin (puck line taken as -spread) | mean_model,0.2626,
+mae,all | home margin (puck line taken as -spread) | mean_actual,0.2394,
+model_vs_market,SBR | HANDICAP (puck line) | games,8694,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | brier_model,0.22748,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | brier_market,0.2259,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | brier_diff,0.00158,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | brier_diff_lo,0.00062,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | brier_diff_hi,0.00252,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | logloss_model,0.6474,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | logloss_market,0.64374,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | HANDICAP (puck line) | corr_model_market,0.9654,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | games,8091,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | brier_model,0.24929,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | brier_market,0.24898,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | brier_diff,0.00031,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | brier_diff_lo,-0.00067,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | brier_diff_hi,0.00127,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | logloss_model,0.69173,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | logloss_market,0.6911,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | TOTAL | corr_model_market,0.4964,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | games,8696,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | brier_model,0.23895,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | brier_market,0.23713,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | brier_diff,0.00183,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | brier_diff_lo,0.00087,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | brier_diff_hi,0.00277,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | logloss_model,0.67063,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | logloss_market,0.66688,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,SBR | WINNER (moneyline) | corr_model_market,0.8842,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | games,1924,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | brier_model,0.22151,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | brier_market,0.22165,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | brier_diff,-0.00013,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | brier_diff_lo,-0.00195,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | brier_diff_hi,0.0017,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | logloss_model,0.63465,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | logloss_market,0.63506,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | HANDICAP (puck line) | corr_model_market,0.9633,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | games,1867,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | brier_model,0.25067,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | brier_market,0.24857,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | brier_diff,0.0021,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | brier_diff_lo,0.00074,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | brier_diff_hi,0.00346,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | logloss_model,0.69451,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | logloss_market,0.69028,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | TOTAL | corr_model_market,0.5949,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | games,1924,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | brier_model,0.2429,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | brier_market,0.23971,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | brier_diff,0.00319,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | brier_diff_lo,0.0013,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | brier_diff_hi,0.00511,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | logloss_model,0.67853,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | logloss_market,0.67194,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,HF | WINNER (moneyline) | corr_model_market,0.8864,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | games,10618,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | brier_model,0.2264,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | brier_market,0.22513,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | brier_diff,0.00127,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | brier_diff_lo,0.0004,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | brier_diff_hi,0.00211,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | logloss_model,0.64509,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | logloss_market,0.64217,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | HANDICAP (puck line) | corr_model_market,0.9651,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | games,9958,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | brier_model,0.24954,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | brier_market,0.2489,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | brier_diff,0.00064,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | brier_diff_lo,-0.00019,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | brier_diff_hi,0.00146,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | logloss_model,0.69226,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | logloss_market,0.69095,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | TOTAL | corr_model_market,0.5117,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | games,10620,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | brier_model,0.23967,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | brier_market,0.2376,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | brier_diff,0.00207,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | brier_diff_lo,0.00122,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | brier_diff_hi,0.00292,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | logloss_model,0.67206,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | logloss_market,0.6678,first side = home cover / over / home win; decided games 2016-2026
+model_vs_market,all | WINNER (moneyline) | corr_model_market,0.8825,first side = home cover / over / home win; decided games 2016-2026
+calibration,HANDICAP (puck line) | market | 0.2-0.3,0.2862 -> 0.2711,n=959
+calibration,HANDICAP (puck line) | market | 0.3-0.4,0.347 -> 0.3399,n=4333
+calibration,HANDICAP (puck line) | market | 0.4-0.5,0.4386 -> 0.4307,n=1551
+calibration,HANDICAP (puck line) | market | 0.5-0.6,0.5483 -> 0.5408,n=821
+calibration,HANDICAP (puck line) | market | 0.6-0.7,0.658 -> 0.6506,n=2264
+calibration,HANDICAP (puck line) | market | 0.7-0.8,0.7136 -> 0.7391,n=690
+calibration,HANDICAP (puck line) | model | 0.2-0.3,0.2745 -> 0.3019,n=1567
+calibration,HANDICAP (puck line) | model | 0.3-0.4,0.3454 -> 0.3505,n=4228
+calibration,HANDICAP (puck line) | model | 0.4-0.5,0.435 -> 0.4431,n=1282
+calibration,HANDICAP (puck line) | model | 0.5-0.6,0.5549 -> 0.5257,n=369
+calibration,HANDICAP (puck line) | model | 0.6-0.7,0.6625 -> 0.6442,n=1709
+calibration,HANDICAP (puck line) | model | 0.7-0.8,0.7309 -> 0.6918,n=1447
+calibration,TOTAL | market | 0.4-0.5,0.4721 -> 0.4796,n=4535
+calibration,TOTAL | market | 0.5-0.6,0.5209 -> 0.5263,n=5409
+calibration,TOTAL | model | 0.3-0.4,0.3823 -> 0.4451,n=173
+calibration,TOTAL | model | 0.4-0.5,0.4617 -> 0.486,n=6158
+calibration,TOTAL | model | 0.5-0.6,0.5341 -> 0.5401,n=3483
+calibration,TOTAL | model | 0.6-0.7,0.6191 -> 0.5385,n=143
+calibration,WINNER (moneyline) | market | 0.2-0.3,0.2705 -> 0.3375,n=80
+calibration,WINNER (moneyline) | market | 0.3-0.4,0.3653 -> 0.339,n=770
+calibration,WINNER (moneyline) | market | 0.4-0.5,0.4545 -> 0.4401,n=2522
+calibration,WINNER (moneyline) | market | 0.5-0.6,0.5501 -> 0.5388,n=4191
+calibration,WINNER (moneyline) | market | 0.6-0.7,0.6392 -> 0.6485,n=2532
+calibration,WINNER (moneyline) | market | 0.7-0.8,0.7315 -> 0.7515,n=511
+calibration,WINNER (moneyline) | model | 0.2-0.3,0.275 -> 0.3125,n=32
+calibration,WINNER (moneyline) | model | 0.3-0.4,0.3681 -> 0.3456,n=463
+calibration,WINNER (moneyline) | model | 0.4-0.5,0.4604 -> 0.4426,n=2709
+calibration,WINNER (moneyline) | model | 0.5-0.6,0.5497 -> 0.538,n=4922
+calibration,WINNER (moneyline) | model | 0.6-0.7,0.6377 -> 0.6619,n=2236
+calibration,WINNER (moneyline) | model | 0.7-0.8,0.7275 -> 0.752,n=254
+monte_carlo,bootstrap_draws,11727320000,game-bootstrap resamples (games x replicates) for closing-line intervals

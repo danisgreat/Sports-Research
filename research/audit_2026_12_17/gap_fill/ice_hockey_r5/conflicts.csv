@@ -1,0 +1,8 @@
+scope,date,home,away,score,source_id,other_date,other_home,other_away,other_score,other_source_id,kind,comparison
+Ice Hockey/Finland U20 SM-sarja,2017-10-20,SaiPa,Jukurit,5-0,leijonat,2017-10-20,SaiPa U20,Jukurit U20,6-3,flashscore_results,score differs,leijonat 2017-18 vs flashscore_results (combined.csv)
+Ice Hockey/Kazakhstan Pro Hokei Ligasy,2013-09-28,Арыстан (Темиртау),Арлан (Кокшетау),4-6,shaiba,2013-09-29,Temirtau,Kokshetau,1-2,flashscore_results,score differs,shaiba Sep-Dec 2013 vs flashscore_results (combined.csv)
+Ice Hockey/Latvia Premjerliga,2011-12 season,HK Ozolnieki/MONARCH,,"lhf aggregate [28, 1, 2, 5, 188, 95]",lhf,,,,"hockeyarchives (29, 1, 2, 4, 190, 95)",hockeyarchives,season aggregate differs (one or more games),standings
+Ice Hockey/Latvia Premjerliga,2011-12 season,Dinamo Juniors,,"lhf aggregate [20, 1, 3, 10, 166, 98]",lhf,,,,"hockeyarchives (20, 1, 3, 12, 170, 111)",hockeyarchives,season aggregate differs (one or more games),standings
+Ice Hockey/Latvia Premjerliga,2011-12 season,Elektrēnu Energija,,"lhf aggregate [10, 2, 6, 16, 128, 141]",lhf,,,,"hockeyarchives (12, 2, 6, 16, 138, 143)",hockeyarchives,season aggregate differs (one or more games),standings
+Ice Hockey/Latvia Premjerliga,2011-12 season,SK Rīga 96,,"lhf aggregate [12, 2, 2, 20, 110, 145]",lhf,,,,"hockeyarchives (13, 2, 2, 19, 113, 147)",hockeyarchives,season aggregate differs (one or more games),standings
+Ice Hockey/Latvia Premjerliga,2011-12 season,Prizma/IHS,,"lhf aggregate [12, 2, 3, 19, 115, 141]",lhf,,,,"hockeyarchives (12, 2, 3, 19, 115, 143)",hockeyarchives,season aggregate differs (one or more games),standings

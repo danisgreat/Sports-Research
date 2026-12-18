@@ -1,0 +1,10 @@
+scope,year,source_id,rows,first_date,last_date,endpoint_mix
+Basketball/Finland Men's I Divisioona A,2012,pena,56,2012-10-05,2012-12-16,FINAL_INCL_OT:56 (ot games 3)
+Basketball/Finland Men's I Divisioona A,2013,pena,121,2013-01-04,2013-12-16,FINAL_INCL_OT:121 (ot games 7)
+Basketball/Finland Men's I Divisioona A,2014,pena,135,2014-01-05,2014-12-21,FINAL_INCL_OT:135 (ot games 9)
+Basketball/Finland Men's I Divisioona A,2015,pena,140,2015-01-02,2015-12-20,FINAL_INCL_OT:140 (ot games 6)
+Basketball/Finland Men's I Divisioona A,2016,pena,131,2016-01-03,2016-12-17,FINAL_INCL_OT:131 (ot games 10)
+Basketball/Finland Men's I Divisioona A,2017,pena,152,2017-01-07,2017-12-17,FINAL_INCL_OT:152 (ot games 5)
+Basketball/Finland Men's I Divisioona A,2018,pena,153,2018-01-05,2018-12-16,FINAL_INCL_OT:153 (ot games 7)
+Basketball/Finland Men's I Divisioona A,2019,pena,153,2019-01-03,2019-12-20,FINAL_INCL_OT:153 (ot games 10)
+Ice Hockey/Finland U20 SM-sarja,2011,urheilusuomi,11,2011-12-16,2011-12-18,FINAL_REG:11
