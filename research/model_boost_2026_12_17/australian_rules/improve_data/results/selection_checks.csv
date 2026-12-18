@@ -1,0 +1,28 @@
+check,comp,year,n,min,median,max,share
+hours_before_bounce,AFL,2020,364,1.2,25.5,84.75,1.0
+hours_before_bounce,AFL,2021,540,2.1666666666666665,43.20833333333333,97.83333333333331,1.0
+hours_before_bounce,AFL,2022,710,1.0,43.833333333333336,214.25,1.0
+hours_before_bounce,AFL,2023,552,1.0,46.333333333333336,199.83333333333331,1.0
+hours_before_bounce,AFL,2024,550,1.0,46.333333333333336,93.0,1.0
+hours_before_bounce,AFL,2025,534,0.95,46.25,73.0,1.0
+hours_before_bounce,AFL,2026,542,20.916666666666668,46.25,74.0,1.0
+hours_before_bounce,AFLW,2021,116,18.666666666666668,22.666666666666668,28.91583333333333,1.0
+hours_before_bounce,AFLW,2022,334,4.633333333333334,22.666666666666668,28.166666666666668,1.0
+hours_before_bounce,AFLW,2023,268,18.75,46.325,94.75,1.0
+hours_before_bounce,AFLW,2024,278,17.75,46.083333333333336,72.75,1.0
+hours_before_bounce,AFLW,2025,326,18.75,46.083333333333336,72.75,1.0
+hours_before_bounce,AFLW,2026,306,17.75,46.083333333333336,73.0,1.0
+named_in_played (afltables),AFL,2020,1031,,,,0.8642095053346266
+named_out_not_played (afltables),AFL,2020,862,,,,0.9849187935034803
+named_in_played (afltables),AFL,2021,1332,,,,0.8521021021021021
+named_out_not_played (afltables),AFL,2021,1356,,,,0.8303834808259587
+named_in_played (afltables),AFL,2022,1762,,,,0.8518728717366629
+named_out_not_played (afltables),AFL,2022,1660,,,,0.8487951807228916
+named_in_played (afltables),AFL,2023,1285,,,,0.7875486381322957
+named_out_not_played (afltables),AFL,2023,1096,,,,0.8677007299270073
+named_in_played (afltables),AFL,2024,1435,,,,0.8139372822299652
+named_out_not_played (afltables),AFL,2024,1066,,,,0.9868667917448405
+named_in_played (afltables),AFL,2025,1310,,,,0.7977099236641222
+named_out_not_played (afltables),AFL,2025,965,,,,0.9854922279792746
+named_in_played (afltables),AFL,2026,1433,,,,0.8262386601535241
+named_out_not_played (afltables),AFL,2026,1097,,,,0.9908842297174111
