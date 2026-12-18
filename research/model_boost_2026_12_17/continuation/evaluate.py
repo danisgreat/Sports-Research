@@ -54,7 +54,7 @@ def extra_formats():
     return pd.read_parquet(path) if path.exists() else formats.history()
 
 
-def distribution(lane, group, a, b, day, query=None):
+def distribution(lane, group, a, b, day, query=None, *, history_table=None):
     if day > LIMIT:
         raise ValueError("history exceeds cutoff")
     if lane == "cricket" and query is None:
@@ -101,7 +101,7 @@ def distribution(lane, group, a, b, day, query=None):
             "Cricket/Women's T20 Asia Cup",
         }:
             return None
-    d = table(lane)
+    d = (history_table or table)(lane)
     before = d.known.le(day)
     local = d.group.eq(group)
     hist = d[local & before]
@@ -214,7 +214,7 @@ def eligible(r):
     )
 
 
-def run_card(block, identity):
+def run_card(block, identity, *, history_table=None):
     r = block.iloc[0]
     day = date.fromisoformat(r.date).toordinal()
     uncertain = not eligible(r) or r.date_basis.startswith("MATCHED_")
@@ -282,7 +282,10 @@ def run_card(block, identity):
             base["status"] = "ORDER_HOLD"
             continue
         if lane0 not in pools:
-            pools[lane0] = distribution(lane0, group, a, b, day)
+            kwargs = (
+                {"history_table": history_table} if history_table is not None else {}
+            )
+            pools[lane0] = distribution(lane0, group, a, b, day, **kwargs)
         if pools[lane0] is None:
             base["status"] = "FORMAT_HOLD" if lane0 == "cricket" else "HISTORY_HOLD"
             continue

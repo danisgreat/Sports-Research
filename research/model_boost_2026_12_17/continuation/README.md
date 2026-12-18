@@ -1,5 +1,7 @@
 # At least one win from two supplied picks · 18 December 2026
 
+A [subsequent training study](training/README.md) adds the `--trained` option, using the same data cutoff and a new score ensemble.
+
 ## Research decision
 
 Use `python -m ml.boost request.txt --refit` for the new research ranking. The [selector](selection.py) maximizes the weighted chance of at least one win on shared score paths. Ties favor the chance of both winning. Quotes, ranks and grades are excluded from selection. Each game contributes at most one pair. Both picks must be supplied, use distinct score measures and share a compatible historical distribution. The default base route is unchanged.

@@ -18,14 +18,23 @@ def main():
         help="use only results before this date (research replay)",
     )
     ap.add_argument("--json", action="store_true")
-    ap.add_argument(
+    models = ap.add_mutually_exclusive_group()
+    models.add_argument(
+        "--trained",
+        action="store_true",
+        help="Multi-horizon ensemble and trained pair selector using private histories",
+    )
+    models.add_argument(
         "--refit",
         action="store_true",
         help="Research pair ranked by at least one win with joint probabilities and frozen 15 Dec 2026 history",
     )
     a = ap.parse_args()
     games = predict_message(
-        Path(a.request).read_text(encoding="utf-8-sig"), as_of=a.as_of, refit=a.refit
+        Path(a.request).read_text(encoding="utf-8-sig"),
+        as_of=a.as_of,
+        refit=a.refit,
+        trained=a.trained,
     )
     if a.json:
         print(json.dumps(games, indent=1, default=str))
