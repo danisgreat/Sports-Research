@@ -1,0 +1,10 @@
+{
+ "unit": "game-level bootstrap resamples (each one re-draws every game of the period)",
+ "dev_rule_grid": 70000,
+ "test_frozen_rule": 20000,
+ "test_descriptive_grid": 140000,
+ "nbl_wnba_rule_cells": 404000,
+ "nbl_wnba_mae_differences": 120000,
+ "total": 754000,
+ "note": "earlier exploratory development grid (80 rules) not re-run and not counted"
+}

@@ -1,0 +1,29 @@
+{
+ "chosen": [
+  "AFLW_SWAP_M",
+  "WX",
+  "PV"
+ ],
+ "aflw_params": {
+  "k": 0.13,
+  "k_early": 1.8,
+  "regress": 0.5,
+  "early_n": 3
+ },
+ "aflw_swap_weight": 0.3333333333333333,
+ "dev_years": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "test_years": [
+  2023,
+  2024,
+  2025,
+  2026
+ ]
+}

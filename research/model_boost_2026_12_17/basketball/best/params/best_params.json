@@ -1,0 +1,233 @@
+{
+ "created_utc": "2026-12-18T07:10:06Z",
+ "state_date": "2026-12-15",
+ "availability_coef_2026": {
+  "lag": {
+   "margin": {
+    "m_min": -0.5858505713367554,
+    "m_gs": 2.134811975171296
+   },
+   "total": {
+    "t_min": -0.9382407883518536,
+    "t_pts": 3.549693578115144,
+    "t_gs": -1.8221159350475
+   }
+  },
+  "rep_day": {
+   "margin": {
+    "m_min": -1.0793806642007076,
+    "m_gs": 3.480112651498405
+   },
+   "total": {
+    "t_min": -1.355000902785009,
+    "t_pts": 5.040597727211216,
+    "t_gs": -2.6479383621203265
+   }
+  },
+  "rep_eve": {
+   "margin": {
+    "m_min": -1.024724824657376,
+    "m_gs": 3.30504483958325
+   },
+   "total": {
+    "t_min": -1.3902838278531011,
+    "t_pts": 4.893588429611597,
+    "t_gs": -2.2898995431687754
+   }
+  }
+ },
+ "variant_scales_2026": {
+  "base": {
+   "sd_m": 13.917184237695528,
+   "sd_t": 18.74227642416757,
+   "s_m": 0.8700000000000004,
+   "s_t": 0.7400000000000003
+  },
+  "lag": {
+   "sd_m": 13.873008624382253,
+   "sd_t": 18.708953615792133,
+   "s_m": 0.8100000000000004,
+   "s_t": 0.7900000000000004
+  },
+  "rep_day": {
+   "sd_m": 13.810085270503091,
+   "sd_t": 18.66474626308523,
+   "s_m": 0.7900000000000004,
+   "s_t": 0.7500000000000003
+  }
+ },
+ "edge_frozen_rule": {
+  "variant": "lag",
+  "price": "open",
+  "family": "TOTAL",
+  "tau": 0.05,
+  "test": {
+   "bets": 1902,
+   "decided": 1900,
+   "wins": 1033,
+   "hit": 0.5436842105263158,
+   "wilson_lo": 0.521221728469788,
+   "wilson_hi": 0.5659703992786549,
+   "roi": 0.0291441764690291,
+   "roi_lo": -0.013305456555042,
+   "roi_hi": 0.0711184298265249
+  }
+ },
+ "market": {
+  "source": "market/results/market_frozen.json (created 2026-12-18T04:23:52Z, games <= 2022-12-31)",
+  "comp_mu_latest": {
+   "Basketball/NBA": 108.1942546889056,
+   "Basketball/NCAA Division I Men": 75.4025951051454,
+   "Basketball/WNBA": 80.25532340744509
+  },
+  "models": {
+   "NBA|S|close": {
+    "deployable": {
+     "variant": "lp",
+     "cols": [
+      "lp"
+     ],
+     "intercept": -0.022501573253489136,
+     "coef": [
+      -0.011428790134164882
+     ]
+    },
+    "dev_ll_gain_x1000": -0.4707933181619106,
+    "use": false
+   },
+   "NBA|S|open": {
+    "deployable": {
+     "variant": "line",
+     "cols": [
+      "lp",
+      "absL",
+      "homefav",
+      "big"
+     ],
+     "intercept": -0.021494929610641946,
+     "coef": [
+      0.05819878828760173,
+      -0.09213175702069502,
+      0.08595832238491154,
+      0.02573497631807156
+     ]
+    },
+    "dev_ll_gain_x1000": -0.383459769088379,
+    "use": false
+   },
+   "NBA|T|close": {
+    "deployable": {
+     "variant": "lp",
+     "cols": [
+      "lp"
+     ],
+     "intercept": 0.00011453295489177468,
+     "coef": [
+      -0.03177286000049012
+     ]
+    },
+    "dev_ll_gain_x1000": -0.03560382328327005,
+    "use": false
+   },
+   "NBA|T|open": {
+    "deployable": {
+     "variant": "lp",
+     "cols": [
+      "lp"
+     ],
+     "intercept": -0.0021318124268201438,
+     "coef": [
+      0.24197387108235105
+     ]
+    },
+    "dev_ll_gain_x1000": 0.8882634058396954,
+    "use": true
+   },
+   "NCAA|S|close": {
+    "deployable": {
+     "variant": "lp",
+     "cols": [
+      "lp"
+     ],
+     "intercept": 0.0013476281183964626,
+     "coef": [
+      0.05937310150574223
+     ]
+    },
+    "dev_ll_gain_x1000": 0.05816025425464666,
+    "use": true
+   },
+   "NCAA|S|open": {
+    "deployable": {
+     "variant": "line",
+     "cols": [
+      "lp",
+      "absL",
+      "homefav",
+      "big"
+     ],
+     "intercept": -0.05002062351968675,
+     "coef": [
+      0.13019941818048955,
+      0.011587586798069248,
+      0.08175353603296148,
+      -0.052687177699316044
+     ]
+    },
+    "dev_ll_gain_x1000": 0.1842570009085165,
+    "use": true
+   },
+   "NCAA|T|close": {
+    "deployable": {
+     "variant": "line",
+     "cols": [
+      "lp",
+      "absL",
+      "homefav",
+      "big"
+     ],
+     "intercept": 0.12915355268529566,
+     "coef": [
+      0.24140387497572371,
+      -0.021714424676665255,
+      0.0,
+      0.0
+     ]
+    },
+    "dev_ll_gain_x1000": 0.5986928815314707,
+    "use": true
+   },
+   "NCAA|T|open": {
+    "deployable": {
+     "variant": "line",
+     "cols": [
+      "lp",
+      "absL",
+      "homefav",
+      "big"
+     ],
+     "intercept": 0.23465042399950178,
+     "coef": [
+      0.49104530831784,
+      -0.036480099203147785,
+      0.0,
+      0.0
+     ]
+    },
+    "dev_ll_gain_x1000": 3.825933875747367,
+    "use": true
+   }
+  },
+  "rules": {
+   "NBA|T|open": {
+    "tau": 0.53,
+    "model_is_deployable": true
+   }
+  }
+ },
+ "passed_rules": [],
+ "watch_rules": [
+  "NBA opening total, lag model p>=0.55"
+ ],
+ "market_test_available": false
+}

@@ -1,0 +1,16 @@
+{
+ "note": "game-level bootstrap draws behind the intervals in results/best_*.csv (20,000 resamples per interval); no new score draws (probabilities are exact from each game's joint score distribution)",
+ "full_run_2026_12_18_0746": {
+  "bootstrap_resamples": 6480000,
+  "bootstrap_game_draws": 77117300000
+ },
+ "market_layer_rerun_2026_12_18_0755": {
+  "bootstrap_resamples": 1120000,
+  "bootstrap_game_draws": 10635440000
+ },
+ "total": {
+  "bootstrap_resamples": 7600000,
+  "bootstrap_game_draws": 87752740000
+ },
+ "n_boot_per_interval": 20000
+}

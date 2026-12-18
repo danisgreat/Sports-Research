@@ -1,0 +1,144 @@
+{
+ "sport": "American Football",
+ "date": "2026-12-18",
+ "groups": {
+  "NFL": "NFL regular season and playoffs",
+  "NCAA": "NCAA FBS and FCS (competition NCAAF, college)",
+  "PRE": "NFL preseason",
+  "CFL": "Canadian Football League"
+ },
+ "levels_meaning": {
+  "REQUIRED": "without it the model's probability should not be used for a bet (and quality is MINIMAL)",
+  "RECOMMENDED": "used if given; without it quality is PARTIAL",
+  "OPTIONAL": "read and recorded, or used only for a note or a WATCH check; never changes p"
+ },
+ "keys": [
+  {
+   "key": "Price",
+   "format": "side, line, then @ decimal or American odds; several separated by ';'",
+   "example": "Price: Alabama -14.5 @ 1.91; Vanderbilt +14.5 @ 1.91; Over 48.5 @ 1.87; Under 48.5 @ 1.95 (moneyline: 'Chiefs @ -250; Raiders @ +210')",
+   "level": {"NFL": "REQUIRED", "NCAA": "REQUIRED", "PRE": "REQUIRED", "CFL": "REQUIRED"},
+   "available": "any time the book is open; give the price you would actually take, at Bet time",
+   "enters_p": true,
+   "enters_p_model": false,
+   "measured": "Test years 2023-2026, log loss at the line: NFL spreads de-margined price 0.69273 vs 0.5 assumed 0.69315 (-0.0004, -0.0018 to +0.0010); NFL totals -0.00007 (-0.0010 to +0.0009); NFL moneyline (WINNER) market 0.6038 vs score model v2 0.6289 (-0.0251, -0.0356 to -0.0144). College prices: none in any historical source (-110 assumed in every test).",
+   "if_missing": "market_p = 0.5 at a standard price (market_p_assumed=True); p = 0.5 for spreads and NFL totals; WINNER falls back to the score model; the NFL totals WATCH rule cannot run; quality MINIMAL.",
+   "source": "your own bookmaker at bet time; free reference: ESPN site API scoreboard/summary odds (spread, total, moneyline of one provider). History: nflverse games.csv (NFL closing consensus with prices)."
+  },
+  {
+   "key": "QB",
+   "format": "Team = player; Team = player (also accepted under 'QBs' or 'Starters')",
+   "example": "QB: Rams = Matthew Stafford; 49ers = Brock Purdy",
+   "level": {"NFL": "REQUIRED", "NCAA": "OPTIONAL (not used)", "PRE": "OPTIONAL (not used)", "CFL": "OPTIONAL (not used)"},
+   "available": "NFL: expected starters from the Wednesday-Friday injury reports; confirmed by the official inactive list 90 minutes before kick-off",
+   "enters_p": false,
+   "enters_p_model": true,
+   "measured": "NFL test years 2023-2026 (1,106 games), v2 with vs without QB: total MAE -0.057 (-0.109 to -0.005), margin MAE -0.014 (-0.042 to +0.015), total log loss -0.0018 (-0.0045 to +0.0009), margin log loss -0.0012 (-0.0028 to +0.0003), winner Brier -0.0008 (-0.0016 to +0.0000). Development 2016-2022: total MAE -0.071 (-0.114 to -0.027), margin log loss -0.0015 (-0.0026 to -0.0004). At the line it does not beat the market (market-residual NFL totals with vs without QB: -0.00009 log loss), so it changes p_model, not p.",
+   "if_missing": "each team's most recent starter as of 15 Dec 2026 is assumed (a backup starting instead moves the margin by about 2 points); quality MINIMAL for the NFL. An Out line naming a team's usual starter is treated as an unknown replacement starter.",
+   "source": "NFL official injury report and game-day inactives (nfl.com, team sites); history: nflverse games.csv home_qb_name/away_qb_name (after the game)."
+  },
+  {
+   "key": "Weather",
+   "format": "temperature (C or F), wind speed (km/h default, or mph, m/s), rain; 'dome' or 'roof closed' for indoor",
+   "example": "Weather: 2C, wind 30 km/h, light rain",
+   "level": {"NFL": "RECOMMENDED", "NCAA": "OPTIONAL (not used)", "PRE": "OPTIONAL (not used)", "CFL": "OPTIONAL (not used)"},
+   "available": "kick-off forecast, from about 2 days before; best a few hours before kick-off",
+   "enters_p": false,
+   "enters_p_model": true,
+   "measured": "NFL test years, v2 with vs without weather (missing = stadium-month average): total MAE -0.006 (-0.060 to +0.046), total log loss -0.0013 (-0.0039 to +0.0014); development: total MAE -0.008 (-0.049 to +0.032). Small; point estimates better in both periods. At the line it makes the market-residual totals model worse (+0.00015), so it never enters p.",
+   "if_missing": "the home stadium's average wind and cold for that month (2012-2026); roof from the stadium.",
+   "source": "Open-Meteo forecast API (free, no key) at the stadium's coordinates for the kick-off hour; history: nflverse games.csv temp/wind, Open-Meteo archive."
+  },
+  {
+   "key": "Venue",
+   "format": "ground name, with '(neutral)' if neither team is at home",
+   "example": "Venue: Mercedes-Benz Stadium (neutral)",
+   "level": {"NFL": "RECOMMENDED", "NCAA": "RECOMMENDED", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "from the schedule, weeks ahead",
+   "enters_p": true,
+   "enters_p_model": true,
+   "measured": "College totals market-residual model, test years, with vs without the neutral flag: -0.00025 log loss (-0.00066 to +0.00018). The score model's home edge is switched off at neutral sites (bowls, CFP, international games); the request parser otherwise treats the second-named team as at home.",
+   "if_missing": "home game assumed unless the request has a 'Home side: neutral' line.",
+   "source": "ESPN site API scoreboard (neutralSite flag, venue); official schedules."
+  },
+  {
+   "key": "Opening",
+   "format": "the opening line/price as for Price, with '(posted <date time TZ>)'",
+   "example": "Opening: Alabama -13.5 @ 1.91 (posted 9 November 2026 10:00 AEDT)",
+   "level": {"NFL": "OPTIONAL", "NCAA": "RECOMMENDED", "PRE": "RECOMMENDED", "CFL": "OPTIONAL"},
+   "available": "when the book first posts the game (college: usually Sunday/Monday for a Saturday game)",
+   "enters_p": false,
+   "enters_p_model": false,
+   "measured": "College openers, frozen opening-line rules, test 2023-2025 at an assumed -110: spreads with predicted move >= 1.5: 378 bets, 56.3%, +7.4% (-2.1 to +16.8), CLV +2.2 points; totals: 44 bets, +25.8% (-0.2 to +51.9); edge H4 (model side >= 0.58 at the opener): 2,091 bets, +3.9% (-0.3 to +8.2). None passed (all intervals include 0), so they give WATCH, not BET. Used for market_p only when no Price or Close quotes this line.",
+   "if_missing": "the opener WATCH rules do not run. They run only when the request's line is the opening number.",
+   "source": "your bookmaker when the line is first posted (record the time); history: cfbfastR-data betting mirror (college, 2023-2025 DraftKings/Bovada/ESPN Bet openers), sportsbookreviewsonline (to 2022-23). No NFL opener source after 2021-22."
+  },
+  {
+   "key": "Bet time",
+   "format": "date, time and time zone",
+   "example": "Bet time: 10 November 2026 09:00 AEDT",
+   "level": {"NFL": "OPTIONAL", "NCAA": "RECOMMENDED", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "known to you",
+   "enters_p": false,
+   "enters_p_model": false,
+   "measured": "Not a model input. The only near-edges are at the opener: the same college opener bets placed at the closing line returned -8.3% (-17.7 to +1.3), so the time of the bet decides whether the WATCH rules apply.",
+   "if_missing": "no timing check; a Bet time at or after kick-off is flagged.",
+   "source": "you"
+  },
+  {
+   "key": "Close",
+   "format": "as Price",
+   "example": "Close: Alabama -15.5 @ 1.91",
+   "level": {"NFL": "OPTIONAL", "NCAA": "OPTIONAL", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "at kick-off (after the bet)",
+   "enters_p": true,
+   "enters_p_model": false,
+   "measured": "The closing line is the best forecast found: NFL test-year winner Brier 0.2084 (no-vig close) vs 0.2197 (model v2), margin MAE 9.73 vs 10.16, total MAE 10.21 vs 10.44. Used for market_p only when no Price quotes this line.",
+   "if_missing": "nothing changes.",
+   "source": "your bookmaker at kick-off; history: nflverse (NFL), cfbfastR-data betting mirror (college)."
+  },
+  {
+   "key": "Out / Injuries",
+   "format": "Team: player, player; Team: none",
+   "example": "Out: Rams: Matthew Stafford; 49ers: none",
+   "level": {"NFL": "OPTIONAL", "NCAA": "OPTIONAL", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "NFL injury reports Wednesday-Friday, inactives 90 minutes before kick-off",
+   "enters_p": false,
+   "enters_p_model": true,
+   "measured": "No free historical injury source, so only one use is validated: an Out line that names an NFL team's usual starting QB is treated as a QB change (the QB effect above). Other players: no measured effect, not used.",
+   "if_missing": "nothing changes.",
+   "source": "NFL official injury report; no free historical source for college."
+  },
+  {
+   "key": "Rest",
+   "format": "Team days; Team days",
+   "example": "Rest: Rams 6 (Monday game); 49ers 10",
+   "level": {"NFL": "OPTIONAL", "NCAA": "OPTIONAL", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "from the schedule",
+   "enters_p": false,
+   "enters_p_model": false,
+   "measured": "Not read: the model computes rest, bye and short-week flags itself from the results table (stage 2).",
+   "if_missing": "nothing changes.",
+   "source": "schedule"
+  },
+  {
+   "key": "Book / Referee / Notes",
+   "format": "free text",
+   "example": "Book: DraftKings",
+   "level": {"NFL": "OPTIONAL", "NCAA": "OPTIONAL", "PRE": "OPTIONAL", "CFL": "OPTIONAL"},
+   "available": "any time",
+   "enters_p": false,
+   "enters_p_model": false,
+   "measured": "Not model inputs. Book is reported in basis: the college opener WATCH rule was tested mostly on DraftKings openers (293 bets, +9.9%, -0.9 to +20.6) and lost on Bovada openers (71 bets, -3.1%).",
+   "if_missing": "nothing changes.",
+   "source": "you; referee crews: nflverse games.csv 'referee' (untested)"
+  }
+ ],
+ "would_help_no_free_history": [
+  {"what": "college starting quarterbacks and injuries", "start_recording": "add a QB line (and Out) to every college request and keep the requests; after one season the starter effect can be tested like the NFL one"},
+  {"what": "opening PRICES (not only numbers) and their time, college and NFL", "start_recording": "write the opener with its price and posted time in each request (Opening line); every opener test so far assumed -110"},
+  {"what": "NFL and NFL preseason openers 2023 on", "start_recording": "record the opener for every NFL request; the preseason opener lead (development 255 bets, +26.6%) could then be tested"},
+  {"what": "line at the moment of the bet (between open and close)", "start_recording": "the Price line plus Bet time in each request is that record; keep them"},
+  {"what": "CFL lines", "start_recording": "record Price and Opening for CFL requests (no reachable historical source; aussportsbetting is behind a bot challenge)"}
+ ]
+}

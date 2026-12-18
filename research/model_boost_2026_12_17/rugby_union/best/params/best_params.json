@@ -1,0 +1,86 @@
+{
+ "version": "2026-12-18.1",
+ "built": "2026-12-18",
+ "opening_move": {
+  "HANDICAP": {
+   "beta": 0.6537057566102245,
+   "on": true,
+   "dev_logloss_change": -0.0006767227762459,
+   "test_logloss_change": -0.0008264178089812,
+   "test_lo": -0.0030183872818232,
+   "test_hi": 0.0013728244753423,
+   "test_n": 1277
+  },
+  "TOTAL": {
+   "beta": 0.21037162441213939,
+   "on": false,
+   "dev_logloss_change": -4.141159893149988e-05,
+   "test_logloss_change": 1.478813907550104e-05,
+   "test_lo": -0.0011549524104282,
+   "test_hi": 0.0011389364101929,
+   "test_n": 181
+  }
+ },
+ "lineup_cells": {
+  "C1": {
+   "name": "C1 HANDICAP market + selection",
+   "c": -0.0306951001138591,
+   "b": 0.8493201926072722,
+   "on": false,
+   "dev_selected": true,
+   "test_change": 0.0001650741631596,
+   "test_lo": -0.0022236396240371,
+   "test_hi": 0.0024629784034492,
+   "test_n": 2362,
+   "metric": "logloss"
+  },
+  "C2": {
+   "name": "C2 TOTAL market + selection",
+   "c": -0.0332786726668744,
+   "b": -0.0132668113070252,
+   "on": false,
+   "dev_selected": false,
+   "test_change": 9.981612218287724e-05,
+   "test_lo": -0.0005734284451516,
+   "test_hi": 0.0007187871917489,
+   "test_n": 2399,
+   "metric": "logloss"
+  },
+  "C3": {
+   "name": "C3 WINNER blend + selection",
+   "c": -0.0156409573645616,
+   "b": 1.0794768967576056,
+   "on": true,
+   "dev_selected": true,
+   "test_change": -0.001444674476577,
+   "test_lo": -0.0035660858957698,
+   "test_hi": 0.0007422020152285,
+   "test_n": 2502,
+   "metric": "logloss"
+  },
+  "C4": {
+   "name": "C4 base model margin + selection (MAE, points)",
+   "c": -0.7046175998332724,
+   "b": 18.95833972291797,
+   "on": true,
+   "dev_selected": true,
+   "test_change": -0.1388334721784291,
+   "test_lo": -0.2363903389216406,
+   "test_hi": -0.0430411663172176,
+   "test_n": 2535,
+   "metric": "mae"
+  }
+ },
+ "lineup": {
+  "window": 10,
+  "min_prev": 5,
+  "max_days": 400,
+  "data_from": "2022-01-01",
+  "data_through": "2026-10-18",
+  "source": "Kaggle archangel0x01/rugby-results-closing-odds-and-match-stats lineups.parquet (MIT), sha256 82a9b4530e60260149bc119b4a65d3f4aafeb169c4ce11d1694ea1a876592cc1"
+ },
+ "rest": {
+  "note": "rest days enter the base model's ridge stage; a Rest line replaces the computed value"
+ },
+ "watch_rules": "see predict_best.WATCH_RULES (numbers from ../market/results/market_hints.csv, market_bias_rules.csv)"
+}

@@ -18,6 +18,9 @@ FOLDER = {
     "Rugby Union": "rugby_union", "Australian Rules": "australian_rules",
 }
 _loaded = {}
+# IMPROVE-v1 (18 December 2026): an improvement-round model replaces the sport's best model only after it passed the
+# acceptance rule (better on held-out games in one family, not worse in any). The coordinator adds a sport here.
+ACCEPTED_IMPROVED = {"basketball", "american_football"}
 
 
 @contextlib.contextmanager
@@ -55,6 +58,8 @@ def model(sport: str):
         # BEST-v1 (18 December 2026): the sport's best model if it exists, else its market model, else the base model.
         options = [MODELS / folder / "best" / "predict_best.py", MODELS / folder / "market" / "predict_market.py",
                    MODELS / folder / "predict.py"]
+        if folder in ACCEPTED_IMPROVED:
+            options.insert(0, MODELS / folder / "improve_model" / "predict_improved.py")
         path = next((o for o in options if o.exists()), None)
         if path is None:
             raise FileNotFoundError(f"no model file in {MODELS / folder}")

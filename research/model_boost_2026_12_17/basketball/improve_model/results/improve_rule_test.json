@@ -1,0 +1,64 @@
+{
+ "rule": {
+  "name": "NBA opening total, improved residual EV rule",
+  "tau": 0.56,
+  "dev_inner_ret": 0.19318181818181823,
+  "dev_inner_bets": 376,
+  "dev_inner_hit": 0.625,
+  "prices_dev": "-110 assumed (SBR openers)"
+ },
+ "test": {
+  "label": "improved_open_total_rule",
+  "tau": 0.56,
+  "bets": 490,
+  "decided": 490,
+  "wins": 305,
+  "hit": 0.6224489795918368,
+  "hit_lo": 0.5787293588901175,
+  "hit_hi": 0.6642635359976361,
+  "ret": 0.1862241373958871,
+  "real_price_share": 0.889795918367347,
+  "ret_lo": 0.10416794826530608,
+  "ret_hi": 0.26788447984693886,
+  "p_boot_ret_gt0": 0.999993,
+  "hit_boot_lo": 0.5795918367346938,
+  "hit_boot_hi": 0.6653061224489796,
+  "null_ret_lo": -0.12955714285714276,
+  "null_ret_hi": 0.03841224489795907,
+  "null_p_value": 0.0,
+  "n_test_games": 3207,
+  "status_by_interval": "BET",
+  "audit": {
+   "bets_gap_ge_6_share": 0.2571428571428571,
+   "test_games_gap_ge_6_share": 0.11194262550670409,
+   "dev_games_gap_ge_6_share": 0.03982751862014896,
+   "close_moved_toward_bet_share": 0.7673469387755102,
+   "mean_move_toward_bet_pts": 3.6979591836734693,
+   "bets_gap_le_2": {
+    "bets": 189,
+    "hit": 0.5396825396825397,
+    "ret": 0.03071104977012295,
+    "ret_lo": -0.1040873886243385,
+    "ret_hi": 0.16392757010582015
+   },
+   "bets_gap_le_4": {
+    "bets": 314,
+    "hit": 0.5796178343949044,
+    "ret": 0.10653476559331679,
+    "ret_lo": 0.002573418869426843,
+    "ret_hi": 0.21028554267515925
+   },
+   "bets_gap_le_6": {
+    "bets": 390,
+    "hit": 0.5974358974358974,
+    "ret": 0.13928716308656322,
+    "ret_lo": 0.04613168935897434,
+    "ret_hi": 0.231901421474359
+   }
+  },
+  "status": "WATCH",
+  "status_reason": "the frozen interval is above 0, but the audit shows the return rests on openers far from the close (data quality of ESPN core 'open' lines unverified); held at WATCH until openers are verified or recorded live"
+ },
+ "n_models_and_rules_tried_dev": 313,
+ "tested_utc": "2026-12-18T07:41:10Z"
+}

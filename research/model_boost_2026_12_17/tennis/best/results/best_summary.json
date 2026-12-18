@@ -1,0 +1,34 @@
+{
+ "scenario_true_vs_stored_max_abs_diff": 0.0,
+ "relabelled_rows": [
+  {
+   "level_orig": "CHQ",
+   "level": "CH",
+   "rows": 14940
+  },
+  {
+   "level_orig": "GQ",
+   "level": "G",
+   "rows": 771
+  },
+  {
+   "level_orig": "TQ",
+   "level": "T",
+   "rows": 9824
+  },
+  {
+   "level_orig": "W125Q",
+   "level": "W125",
+   "rows": 1048
+  }
+ ],
+ "test_rows_2016_2026": 431793,
+ "edge_test_rows": 176140,
+ "consistency_predict_best_vs_validated_pipeline": {
+  "matches": 400,
+  "entries": 1200,
+  "base_mean_abs_diff_exact_vs_grid": 0.00018449816732321985,
+  "base_max_abs_diff_exact_vs_grid": 0.0006264656294392434,
+  "v2_max_abs_diff_request_vs_validated": 2.220446049250313e-16
+ }
+}

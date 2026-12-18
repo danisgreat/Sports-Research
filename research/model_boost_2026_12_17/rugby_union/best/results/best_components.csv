@@ -1,0 +1,45 @@
+family,period,variant,n,logloss,brier,span,subset,logloss_minus_best,lo,hi,n_books
+HANDICAP,dev,BEST: predict_best with Price (average book price at the consensus line),6340,0.6921340370223368,0.24949383559623686,2016-2022 (dev),all priced games,,,,
+HANDICAP,dev,component: market round (predict_market V0) = same function,6340,0.6921340370223368,0.24949383559623686,2016-2022 (dev),all priced games,0.0,0.0,0.0,
+HANDICAP,dev,ablation: Price from ONE book (bet365 if quoted),6340,0.692319514946381,0.24958669271699477,2016-2022 (dev),all priced games,0.00018547792404409385,-0.00043926116329031327,0.0008337599169034456,6340.0
+HANDICAP,dev,ablation: no Price (market_p 0.5 assumed),6340,0.6931471805599452,0.25,2016-2022 (dev),all priced games,0.0010131435376085122,0.00043731321866462026,0.001591848134940971,
+HANDICAP,dev,BEST: predict_best with Price (average book price at the consensus line),5689,0.6922415013625721,0.24954760005938198,2016-2022 (dev),games with a model prediction,,,,
+HANDICAP,dev,component: market round (predict_market V0) = same function,5689,0.6922415013625721,0.24954760005938198,2016-2022 (dev),games with a model prediction,0.0,0.0,0.0,
+HANDICAP,dev,ablation: Price from ONE book (bet365 if quoted),5689,0.6925956228414032,0.24972455146005154,2016-2022 (dev),games with a model prediction,0.0003541214788309827,-0.00034504664456755786,0.0010580518603818003,5689.0
+HANDICAP,dev,ablation: no Price (market_p 0.5 assumed),5689,0.6931471805599453,0.25,2016-2022 (dev),games with a model prediction,0.0009056791973731294,0.00028069706206215533,0.0014950308936923739,
+HANDICAP,dev,component: base score model only (p_model),5689,0.7238260756318454,0.26300716016444553,2016-2022 (dev),games with a model prediction,0.031584574269273163,0.024151277476379303,0.03920084988022065,
+HANDICAP,test,BEST: predict_best with Price (average book price at the consensus line),3755,0.6924863198460547,0.2496698860087339,2023-01-01..2026-12-15 (test),all priced games,,,,
+HANDICAP,test,component: market round (predict_market V0) = same function,3755,0.6924863198460547,0.2496698860087339,2023-01-01..2026-12-15 (test),all priced games,0.0,0.0,0.0,
+HANDICAP,test,ablation: Price from ONE book (bet365 if quoted),3755,0.6924509698779321,0.2496525052012811,2023-01-01..2026-12-15 (test),all priced games,-3.534996812268255e-05,-0.0006696023754811368,0.000602472181899291,3755.0
+HANDICAP,test,ablation: no Price (market_p 0.5 assumed),3755,0.6931471805599453,0.25,2023-01-01..2026-12-15 (test),all priced games,0.0006608607138905724,5.6849460406357235e-05,0.0012462878221014455,
+HANDICAP,test,BEST: predict_best with Price (average book price at the consensus line),2984,0.6922626030101858,0.24955817387636317,2023-01-01..2026-12-15 (test),games with a model prediction,,,,
+HANDICAP,test,component: market round (predict_market V0) = same function,2984,0.6922626030101858,0.24955817387636317,2023-01-01..2026-12-15 (test),games with a model prediction,0.0,0.0,0.0,
+HANDICAP,test,ablation: Price from ONE book (bet365 if quoted),2984,0.6925352921043483,0.2496946604169311,2023-01-01..2026-12-15 (test),games with a model prediction,0.00027268909416232947,-0.00043863678620057074,0.0009644073569721565,2984.0
+HANDICAP,test,ablation: no Price (market_p 0.5 assumed),2984,0.6931471805599454,0.25,2023-01-01..2026-12-15 (test),games with a model prediction,0.0008845775497594201,0.00016055955734258135,0.0015786251228861424,
+HANDICAP,test,component: base score model only (p_model),2984,0.7267537467610976,0.2633168088995108,2023-01-01..2026-12-15 (test),games with a model prediction,0.03449114375091177,0.023367768659535666,0.04608125674787863,
+TOTAL,dev,BEST: predict_best with Price (average book price at the consensus line),6078,0.6930064517411607,0.24992942600200913,2016-2022 (dev),all priced games,,,,
+TOTAL,dev,component: market round (predict_market V0) = same function,6078,0.6930064517411607,0.24992942600200913,2016-2022 (dev),all priced games,0.0,0.0,0.0,
+TOTAL,dev,ablation: Price from ONE book (bet365 if quoted),6078,0.6930098994066577,0.24993161573614261,2016-2022 (dev),all priced games,3.4476654969890874e-06,-0.00042216948572039464,0.00042943525407940187,6078.0
+TOTAL,dev,ablation: no Price (market_p 0.5 assumed),6078,0.6931471805599453,0.25,2016-2022 (dev),all priced games,0.0001407288187845147,-0.000295182051094539,0.0005772995698894504,
+TOTAL,dev,BEST: predict_best with Price (average book price at the consensus line),5493,0.6929960807242312,0.24992453842793225,2016-2022 (dev),games with a model prediction,,,,
+TOTAL,dev,component: market round (predict_market V0) = same function,5493,0.6929960807242312,0.24992453842793225,2016-2022 (dev),games with a model prediction,0.0,0.0,0.0,
+TOTAL,dev,ablation: Price from ONE book (bet365 if quoted),5493,0.692986191551431,0.24992006401539585,2016-2022 (dev),games with a model prediction,-9.889172800253964e-06,-0.00044742412456399375,0.00046856442451665824,5493.0
+TOTAL,dev,ablation: no Price (market_p 0.5 assumed),5493,0.6931471805599454,0.25,2016-2022 (dev),games with a model prediction,0.0001510998357140591,-0.00028988936881658913,0.000606515816357101,
+TOTAL,dev,component: base score model only (p_model),5493,0.7187412106843599,0.26135779431287304,2016-2022 (dev),games with a model prediction,0.025745129960128815,0.019395575744612634,0.032577283240535514,
+TOTAL,test,BEST: predict_best with Price (average book price at the consensus line),3790,0.6931165241826509,0.24998461275635156,2023-01-01..2026-12-15 (test),all priced games,,,,
+TOTAL,test,component: market round (predict_market V0) = same function,3790,0.6931165241826509,0.24998461275635156,2023-01-01..2026-12-15 (test),all priced games,0.0,0.0,0.0,
+TOTAL,test,ablation: Price from ONE book (bet365 if quoted),3790,0.6930707748055895,0.24996153407089142,2023-01-01..2026-12-15 (test),all priced games,-4.5749377061361055e-05,-0.0005465006242924517,0.0004407959784556269,3790.0
+TOTAL,test,ablation: no Price (market_p 0.5 assumed),3790,0.6931471805599453,0.25,2023-01-01..2026-12-15 (test),all priced games,3.065637729433345e-05,-0.00034018425307713455,0.00039428198041292637,
+TOTAL,test,BEST: predict_best with Price (average book price at the consensus line),3016,0.6929469122122438,0.24989980424761463,2023-01-01..2026-12-15 (test),games with a model prediction,,,,
+TOTAL,test,component: market round (predict_market V0) = same function,3016,0.6929469122122438,0.24989980424761463,2023-01-01..2026-12-15 (test),games with a model prediction,0.0,0.0,0.0,
+TOTAL,test,ablation: Price from ONE book (bet365 if quoted),3016,0.6929305137125854,0.2498913402006713,2023-01-01..2026-12-15 (test),games with a model prediction,-1.6398499658446994e-05,-0.0005958471668688323,0.0005458300422757088,3016.0
+TOTAL,test,ablation: no Price (market_p 0.5 assumed),3016,0.6931471805599454,0.25,2023-01-01..2026-12-15 (test),games with a model prediction,0.00020026834770143283,-0.00022972015584846842,0.0006299246880561621,
+TOTAL,test,component: base score model only (p_model),3016,0.7076810216554568,0.2566266253499012,2023-01-01..2026-12-15 (test),games with a model prediction,0.014734109443212913,0.006715793058139588,0.022705797422987,
+WINNER,dev,BEST: predict_best with Price (winner blend),6725,0.4893514930223896,0.16113062114666898,2008-2022 (dev: the blend was fitted here),"matched games with 1x2 prices, not drawn",,,,
+WINNER,dev,component: market round blend (predict_market V1) = same coefficients,6725,0.4893514930223896,0.16113062114666898,2008-2022 (dev: the blend was fitted here),"matched games with 1x2 prices, not drawn",0.0,0.0,0.0,
+WINNER,dev,component: market only (1x2 de-margined to 2-way),6725,0.4938712995809568,0.16225313135049468,2008-2022 (dev: the blend was fitted here),"matched games with 1x2 prices, not drawn",0.004519806558567205,0.0023671988643036196,0.006593564434981738,
+WINNER,dev,component: base score model only = ablation: no Price,6725,0.522164658534559,0.173938956445419,2008-2022 (dev: the blend was fitted here),"matched games with 1x2 prices, not drawn",0.032813165512169326,0.026939161183522572,0.038887832285535946,
+WINNER,test,BEST: predict_best with Price (winner blend),3312,0.4911399853412648,0.1616902936191307,2023-01-01..2026-12-15 (test),"matched games with 1x2 prices, not drawn",,,,
+WINNER,test,component: market round blend (predict_market V1) = same coefficients,3312,0.4911399853412648,0.1616902936191307,2023-01-01..2026-12-15 (test),"matched games with 1x2 prices, not drawn",0.0,0.0,0.0,
+WINNER,test,component: market only (1x2 de-margined to 2-way),3312,0.49359128286525267,0.1621723790466608,2023-01-01..2026-12-15 (test),"matched games with 1x2 prices, not drawn",0.0024512975239878248,-0.0007239563320299492,0.005684496907668496,
+WINNER,test,component: base score model only = ablation: no Price,3312,0.5242453248551056,0.17438721112905065,2023-01-01..2026-12-15 (test),"matched games with 1x2 prices, not drawn",0.03310533951384075,0.023988341071476717,0.04191956173073861,

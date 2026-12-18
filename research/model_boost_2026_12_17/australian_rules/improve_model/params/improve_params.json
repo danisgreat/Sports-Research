@@ -1,0 +1,79 @@
+{
+ "built": "2026-12-18",
+ "as_of": "2026-12-16",
+ "score": {
+  "chosen": [
+   "AFLW_SWAP_M",
+   "WX",
+   "PV"
+  ],
+  "aflw_params": {
+   "k": 0.13,
+   "k_early": 1.8,
+   "regress": 0.5,
+   "early_n": 3
+  },
+  "aflw_swap_weight": 0.3333333333333333,
+  "coefs": {
+   "m": {
+    "pv_lvl": 2.571589469819568,
+    "pv_dev": 2.0763283487540516
+   },
+   "t": {
+    "wx_rain": -5.842058766824115,
+    "wx_rpre": -2.4214712707012302,
+    "wx_wind": 0.553162929543288,
+    "wx_cold": -20.73262743636636,
+    "wx_rain_w": -0.24981192870795887,
+    "pv_sum": -0.2269064413253874
+   }
+  },
+  "features": "margin: pv_lvl = (S_home - S_away)/100, pv_dev = ((S-B)_home - (S-B)_away)/100; total: pv_sum = ((S-B)_home + (S-B)_away)/100; weather (x expected total/100): log1p(rain mm), log1p(rain before), wind km/h /10, max(12 - temp C, 0)/10, AFLW x log1p(rain); roofed ground: weather 0. S = summed best-22 player values, B = team's mean S over its last 5 games.",
+  "weather_impute": {
+   "rain_log1p": 0.13198961700083894,
+   "rpre_log1p": 0.24794045184163685,
+   "wind": 13.946316153580078,
+   "cold": 0.29096045197740117
+  },
+  "replacement_value": 55.0,
+  "prior_value": 50.0,
+  "top_n": 22
+ },
+ "market": {
+  "frozen": {
+   "HANDICAP": {
+    "use_improved": false,
+    "candidate": "best",
+    "lam": 3.0,
+    "dev_logloss": 0.69329937881774,
+    "dev_logloss_best": 0.6927851427267313,
+    "model": null
+   },
+   "TOTAL": {
+    "use_improved": true,
+    "candidate": "T1_gap2_pooled",
+    "lam": 3.0,
+    "dev_logloss": 0.6930154078185,
+    "dev_logloss_best": 0.6930201343607999,
+    "model": {
+     "cols": [
+      "gap2"
+     ],
+     "w": [
+      0.02243610120748005
+     ],
+     "c": 1.0,
+     "lam": 3.0
+    }
+   }
+  },
+  "rule": "(frozen before the test): a family uses the candidate with the lowest LOSO development log loss if that is\nbelow best's own development log loss (in-sample for best: favours staying with best); else best's choice is kept.",
+  "n_candidates": 38
+ },
+ "verified_edge": false,
+ "acceptance": {
+  "better_families": [],
+  "worse_families": [],
+  "switch": false
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "built": "2026-12-18",
+ "deploy": {
+  "AFLW|HANDICAP": "market",
+  "AFLW|TOTAL": "market",
+  "AFL|HANDICAP": "R1p",
+  "AFL|TOTAL": "market"
+ },
+ "deploy_rule": "development years (Betfair 2021 - 31 Aug 2024): R1p residual for a handicap only if its log loss beat the market's; else the market alone",
+ "weather": {
+  "validated_for": "score model totals (p_model_info); NOT p (adds nothing beyond the closing line)",
+  "coef": {
+   "intercept": 4.586197376695873,
+   "rain": -7.965708773016359,
+   "wind": -1.9056068545161096
+  },
+  "features": "rain = log1p(mm over the 3 hours from the bounce) * expected_total/100; wind = km/h * expected_total/1000; roofed ground: both 0",
+  "impute": {
+   "rain_log1p_mean_outdoor": 0.13198961700083894,
+   "wind_mean_outdoor": 13.946316153580078
+  },
+  "market_moves_per_log1p_mm": -9.696709714566015,
+  "summary": "observed rain/wind cut total log loss by 0.003 out of time, but the closing line already prices it"
+ },
+ "selection": {
+  "replacement": 55.0,
+  "coef_margin_per_value": 0.053516099509671,
+  "coef_note": "points of home margin the Betfair closing line moves per unit of selection-strength change (2021-2026)",
+  "summary": "team-selection change did not improve the score model out of time; the closing line already prices it"
+ },
+ "levels": {
+  "price": "REQUIRED",
+  "bet time": "REQUIRED",
+  "lineups/out": "RECOMMENDED",
+  "venue": "RECOMMENDED",
+  "weather": "RECOMMENDED",
+  "close": "OPTIONAL",
+  "opening": "OPTIONAL",
+  "book": "OPTIONAL",
+  "rest": "OPTIONAL",
+  "umpire": "OPTIONAL"
+ },
+ "watch": {
+  "name": "AFLW home handicap",
+  "note": "post-hoc hypothesis only: the AFLW table-home side covered the Betfair close 55.7% (dev, 174) and 54.9% (test, 206), test return +7.5% (-10.7 to +25.4); it looked at the test years, so it is not a finding; forward-test on AFLW 2027 with recorded prices; never a bet"
+ },
+ "verified_edge": false
+}

@@ -1,0 +1,264 @@
+{
+ "sport": "tennis",
+ "built": "2026-12-18",
+ "model": "predict_best.py",
+ "measured_on": "results/best_ablation.csv (test years 2023-01-01..2026-12-15, 175,509 matches, frozen v2 layer; and 2016-2026 walk-forward rows for the base model); log loss of P(margin > k) / P(total > k) on every threshold with base p in 0.1-0.9; delta = log loss without the key minus with it (positive = worse without), match-bootstrap 95% interval",
+ "passed_bet_rules": [],
+ "watch_rules": [
+  {
+   "name": "v2-side-at-line",
+   "fires": "HANDICAP/TOTAL side with p/(1-p_push) > 0.5, quality not MINIMAL",
+   "evidence": "owner book-line exam Jul-Dec 2026: 107/166 (64.5%), +23.1% at an ASSUMED 1.91, game bootstrap +4.0% to +41.2%, 48 games (edge/REPORT_EDGE.md)",
+   "why_not_a_pass": "prices assumed, 48 games, no priced untouched-year test of games lines exists"
+  },
+  {
+   "name": "value:blend_v2:0.02",
+   "fires": "WINNER with two prices, blend p x odds - 1 >= 0.02; only when CONFIG['use_market_winner_blend'] is True (off by default)",
+   "evidence": "2023-2026 closing match odds: 591 bets, +3.7% (-5.3% to +12.7%) (market/REPORT_MARKET.md)",
+   "why_not_a_pass": "interval includes 0; odds read from third-party copies of tennis-data.co.uk, which blocks us"
+  }
+ ],
+ "keys": [
+  {
+   "key": "surface",
+   "format": "Surface: hard | hard indoor | clay | grass | carpet",
+   "level": "REQUIRED when the competition text does not resolve a surface (generic 'ITF M25', 'Challenger' names); RECOMMENDED otherwise",
+   "changes_p": true,
+   "available": "weeks before (fixed per tournament)",
+   "value": {
+    "handicap_dlogloss": 0.00265,
+    "handicap_ci": [
+     0.00238,
+     0.00292
+    ],
+    "total_dlogloss": 0.00229,
+    "total_ci": [
+     0.00204,
+     0.00253
+    ],
+    "base_2016_2026": {
+     "handicap": 0.00307,
+     "total": 0.00254
+    }
+   },
+   "if_missing": "surface from the tournament-name lookup (surfaces.csv); if none, the tour-average serve level and the v2 surface term off; quality MINIMAL",
+   "source": "tournament page on atptour.com / wtatennis.com / itftennis.com calendar, or the Wikipedia event page"
+  },
+  {
+   "key": "round",
+   "format": "Round: Q1 | Q2 | Q3 | R128 | R64 | R32 | R16 | QF | SF | F | RR",
+   "level": "REQUIRED at men's Grand Slams (main draw best of 5, qualifying best of 3) unless Best of is given; RECOMMENDED otherwise (qualifying vs main draw changes the level group)",
+   "changes_p": true,
+   "available": "when the draw / order of play is published (the day before at the latest)",
+   "value": {
+    "qualifying_rows_2016_2026": {
+     "handicap": 0.00189,
+     "handicap_ci": [
+      0.00163,
+      0.00217
+     ],
+     "total": 0.11189,
+     "total_ci": [
+      0.10636,
+      0.11722
+     ]
+    },
+    "mens_slam_qualifying": {
+     "handicap": 0.0243,
+     "total": 1.441,
+     "total_ci": [
+      1.388,
+      1.498
+     ]
+    },
+    "all_test_rows_2023_2026": {
+     "handicap": 0.00025,
+     "handicap_ci": [
+      0.00018,
+      0.00033
+     ],
+     "total": 0.01504,
+     "total_ci": [
+      0.01387,
+      0.01629
+     ]
+    }
+   },
+   "if_missing": "main-draw level assumed unless the competition text says 'qualifying'; at a men's Slam best of 5 is assumed and quality is MINIMAL",
+   "source": "draw PDFs on the tour sites, the ITF event page, Wikipedia draw pages"
+  },
+  {
+   "key": "best of",
+   "format": "Best of: 3 | 5",
+   "level": "REQUIRED for team events and unusual formats (Davis Cup, United Cup, Laver Cup, Hopman, Next Gen Finals, exhibitions); RECOMMENDED otherwise",
+   "changes_p": true,
+   "available": "before the event (tournament regulations)",
+   "value": {
+    "rows_where_default_wrong_2016_2026": 651,
+    "of_which": "488 Davis Cup (best of 5 before 2019), 159 Wimbledon men's qualifying",
+    "handicap": 0.02803,
+    "handicap_ci": [
+     0.01849,
+     0.03699
+    ],
+    "total": 2.05741,
+    "total_ci": [
+     1.8206,
+     2.29042
+    ],
+    "all_test_rows_2023_2026": {
+     "total": 0.00125,
+     "total_ci": [
+      0.00077,
+      0.00179
+     ]
+    }
+   },
+   "if_missing": "best of 5 for men's Grand Slam main draws, else 3; quality MINIMAL for the team/odd formats listed",
+   "source": "tournament regulations / tour rulebooks"
+  },
+  {
+   "key": "rest",
+   "format": "Rest: <player> <days>; <player> <days>  (days since the player's previous completed match)",
+   "level": "RECOMMENDED when the committed results do not reach the playing day (more than 3 days past the data end for that tour and level; women's ITF ends 3 May 2026); OPTIONAL (unused) when they do",
+   "changes_p": true,
+   "available": "the day before",
+   "value": {
+    "with_stale_results": {
+     "handicap": -0.00159,
+     "handicap_ci": [
+      -0.00178,
+      -0.0014
+     ],
+     "total": -0.00011,
+     "total_ci": [
+      -0.00018,
+      -3e-05
+     ]
+    },
+    "note": "negative = better with the key; it recovers about 1/5 of the 0.0077 lost when results are stale"
+   },
+   "if_missing": "rest/lay-off terms at their 2016-2022 means",
+   "source": "the players' recent results (ATP/WTA/ITF player activity pages, Tennis Abstract)"
+  },
+  {
+   "key": "fresh results (not a request line)",
+   "format": "refresh the results table (../data.py, ../fetch.py) so it reaches the day before the match",
+   "level": "REQUIRED for the full v2 gain",
+   "changes_p": true,
+   "value": {
+    "handicap": 0.00768,
+    "handicap_ci": [
+     0.00717,
+     0.0082
+    ],
+    "total": 0.00021,
+    "total_ci": [
+     9e-05,
+     0.00034
+    ]
+   },
+   "if_missing": "schedule/form terms neutral (Rest line used if given); quality PARTIAL",
+   "source": "Sackmann / TennisMyLife files, ESPN scoreboards (see ../REPORT.md)"
+  },
+  {
+   "key": "price",
+   "format": "Price: <side> <line> @ <decimal or American odds>; ...  e.g. Price: Tubello +3.5 @ 1.91; Teichmann -3.5 @ 1.91; Over 20.5 @ 1.87; Under 20.5 @ 1.95; Tubello @ 2.40 (match winner)",
+   "level": "RECOMMENDED",
+   "changes_p": false,
+   "available": "at bet time",
+   "value": {
+    "games_lines": "not measurable: no historical games-handicap or total-games price archive exists",
+    "match_winner": "closing price Brier 0.2014 vs model 0.2091 on 49,542 tour matches 2016-2026; blend vs market log loss -0.00019 (-0.00053, +0.00014), not significant (source: third-party copies of tennis-data.co.uk, coordinator to rule)"
+   },
+   "if_missing": "market_p = 0.5 at the request's line (market_p_assumed=True); no EV",
+   "source": "the bookmaker at bet time"
+  },
+  {
+   "key": "close",
+   "format": "Close: <side> <line> @ <odds>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "available": "at the start of play",
+   "value": "used for market_p only if no Price line; record it for CLV",
+   "if_missing": "nothing",
+   "source": "the bookmaker at the start of play (no free archive for games lines)"
+  },
+  {
+   "key": "opening",
+   "format": "Opening: <side> <line> @ <odds> (posted <date time> AEDT)",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "available": "when the book posts the line",
+   "value": "used for market_p only if no Price or Close line; record it (no free tennis opener archive)",
+   "if_missing": "nothing",
+   "source": "the bookmaker"
+  },
+  {
+   "key": "bet time",
+   "format": "Bet time: <date> <time> AEDT",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "recorded only (use the as_of argument for leakage-safe runs)",
+   "if_missing": "nothing",
+   "source": "-"
+  },
+  {
+   "key": "book",
+   "format": "Book: <bookmaker>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "recorded only",
+   "if_missing": "nothing",
+   "source": "-"
+  },
+  {
+   "key": "out / injuries",
+   "format": "Out: <player>: <note>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "not used: no free historical injury source; recent retirements/walkovers already enter from the results (v2 'retired in the last 60 days' term)",
+   "if_missing": "nothing",
+   "source": "none free historically; start recording withdrawals, medical time-outs and retirements in requests"
+  },
+  {
+   "key": "venue",
+   "format": "Venue: <ground> (indoor|outdoor)",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "not used: indoor/outdoor and altitude are not in the historical data",
+   "if_missing": "nothing",
+   "source": "tournament page; start recording indoor/outdoor and altitude"
+  },
+  {
+   "key": "weather",
+   "format": "Weather: <temp>C, wind <km/h>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "not used: no free match-level historical weather joined",
+   "if_missing": "nothing",
+   "source": "start recording; historical hourly weather could be joined from a free reanalysis service later"
+  },
+  {
+   "key": "umpire / notes",
+   "format": "Umpire: <name>; Notes: <text>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "value": "ignored",
+   "if_missing": "nothing",
+   "source": "-"
+  }
+ ],
+ "no_free_historical_source": [
+  "games-handicap and total-games prices (opening and closing): record Price, Opening (with posted time) and Close lines in every request and keep them privately with the result",
+  "line movement / bet time: record Bet time and Opening with timestamps",
+  "injuries, medical time-outs, withdrawals: record Out lines",
+  "match duration (minutes) of recent matches: not in the joined table; Sackmann has it for tour matches only",
+  "indoor/outdoor, altitude, weather, travel/time zones: record Venue and Weather lines"
+ ],
+ "quality": {
+  "FULL": "players found, surface known, round given (or competition says qualifying), results fresh",
+  "PARTIAL": "players found and no REQUIRED key missing, but something RECOMMENDED missing",
+  "MINIMAL": "a player unknown, or a REQUIRED key missing (surface unresolved; men's Slam without Round or Best of; team/odd format without Best of); WATCH flags are suppressed"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "choice": {
+  "AFLW|HANDICAP": "market",
+  "AFLW|TOTAL": "market",
+  "AFL|HANDICAP": "R1p",
+  "AFL|TOTAL": "market"
+ },
+ "sd_dev": {
+  "AFLW|HANDICAP": 21.796127939264856,
+  "AFLW|TOTAL": 20.050199219440334,
+  "AFL|HANDICAP": 33.07286240511779,
+  "AFL|TOTAL": 27.914411863604585
+ }
+}

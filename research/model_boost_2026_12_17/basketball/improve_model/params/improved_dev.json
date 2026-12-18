@@ -1,0 +1,513 @@
+{
+ "created_utc": "2026-12-18T07:36:20Z",
+ "inner_years": {
+  "NBA": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "NCAA": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021
+  ]
+ },
+ "cells": {
+  "NBA|S|close": {
+   "features": "ctx_int",
+   "cols": [
+    "lp",
+    "lp_early",
+    "lp_playoff",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "playoff",
+    "b2b_h",
+    "b2b_a",
+    "rest_d",
+    "av"
+   ],
+   "lam": 1000.0,
+   "half_life_years": null,
+   "dev_inner_n": 8779,
+   "dev_gain_vs_market_x1000": -0.3448078329709725,
+   "dev_gain_of_predict_best_form_x1000": -0.4854222955693599,
+   "use": false,
+   "dev_fit": {
+    "cols": [
+     "lp",
+     "lp_early",
+     "lp_playoff",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "playoff",
+     "b2b_h",
+     "b2b_a",
+     "rest_d",
+     "av"
+    ],
+    "lam": 1000.0,
+    "intercept": 0.011396372723497868,
+    "coef": [
+     0.005869331285696471,
+     0.14090048091766108,
+     -0.22865876686269168,
+     -0.05412529196897146,
+     0.012883579910542373,
+     -0.030054861923419666,
+     0.0,
+     -0.05210830331609351,
+     -0.013431933287329013,
+     0.02736591966818265,
+     -0.01501755610636572,
+     0.0017461151678400386,
+     0.06971863076057674
+    ]
+   }
+  },
+  "NBA|S|open": {
+   "features": "ctx_int",
+   "cols": [
+    "lp",
+    "lp_early",
+    "lp_playoff",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "playoff",
+    "b2b_h",
+    "b2b_a",
+    "rest_d",
+    "av"
+   ],
+   "lam": 1000.0,
+   "half_life_years": null,
+   "dev_inner_n": 8773,
+   "dev_gain_vs_market_x1000": 0.4220755827227807,
+   "dev_gain_of_predict_best_form_x1000": -0.20158057562769116,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "lp",
+     "lp_early",
+     "lp_playoff",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "playoff",
+     "b2b_h",
+     "b2b_a",
+     "rest_d",
+     "av"
+    ],
+    "lam": 1000.0,
+    "intercept": -0.02533473636183312,
+    "coef": [
+     0.07774958438696725,
+     0.27873851686752144,
+     -0.30085907289071734,
+     -0.055453907431364774,
+     0.05939996975928847,
+     -0.00337710618908629,
+     0.0,
+     -0.009843059003860928,
+     0.009525461998323931,
+     -0.04603210754023067,
+     0.035221220727179835,
+     0.02039018580910904,
+     0.108536916069844
+    ]
+   }
+  },
+  "NBA|T|close": {
+   "features": "ctx_int",
+   "cols": [
+    "lp",
+    "lp_early",
+    "lp_playoff",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "playoff",
+    "b2b_h",
+    "b2b_a",
+    "rest_d",
+    "av"
+   ],
+   "lam": 1000.0,
+   "half_life_years": null,
+   "dev_inner_n": 8821,
+   "dev_gain_vs_market_x1000": -0.0005145189967414865,
+   "dev_gain_of_predict_best_form_x1000": -0.04862003516181712,
+   "use": false,
+   "dev_fit": {
+    "cols": [
+     "lp",
+     "lp_early",
+     "lp_playoff",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "playoff",
+     "b2b_h",
+     "b2b_a",
+     "rest_d",
+     "av"
+    ],
+    "lam": 1000.0,
+    "intercept": 0.0005873810666548905,
+    "coef": [
+     -0.07708011023395667,
+     0.2413617978291079,
+     0.3842450497928215,
+     -0.028473460452783664,
+     0.0,
+     0.0,
+     0.003807120792236325,
+     0.006820929034260343,
+     -0.09071052192715182,
+     0.027818650914300132,
+     0.0,
+     0.0,
+     0.056135806378703225
+    ]
+   }
+  },
+  "NBA|T|open": {
+   "features": "stack",
+   "cols": [
+    "z",
+    "z_rt",
+    "z_fast",
+    "z_slow",
+    "av"
+   ],
+   "lam": 10.0,
+   "half_life_years": null,
+   "dev_inner_n": 8836,
+   "dev_gain_vs_market_x1000": 1.9022585207139064,
+   "dev_gain_of_predict_best_form_x1000": 1.2583382396231801,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "z",
+     "z_rt",
+     "z_fast",
+     "z_slow",
+     "av"
+    ],
+    "lam": 10.0,
+    "intercept": -0.0034673247936975876,
+    "coef": [
+     0.45620018786246924,
+     -1.2742027108485936,
+     0.6972348061158262,
+     0.7233972864558939,
+     0.00864175711279082
+    ]
+   },
+   "rule": {
+    "name": "NBA opening total, improved residual EV rule",
+    "tau": 0.56,
+    "dev_inner_ret": 0.19318181818181823,
+    "dev_inner_bets": 376,
+    "dev_inner_hit": 0.625,
+    "prices_dev": "-110 assumed (SBR openers)"
+   }
+  },
+  "NCAA|S|close": {
+   "features": "stack_ctx",
+   "cols": [
+    "z",
+    "z_rt",
+    "z_fast",
+    "z_slow",
+    "av",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "lp_early",
+    "b2b_h",
+    "b2b_a",
+    "rest_d"
+   ],
+   "lam": 1000.0,
+   "half_life_years": 4.0,
+   "dev_inner_n": 24853,
+   "dev_gain_vs_market_x1000": 0.18234470890765575,
+   "dev_gain_of_predict_best_form_x1000": 0.05821950472839621,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "z",
+     "z_rt",
+     "z_fast",
+     "z_slow",
+     "av",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "lp_early",
+     "b2b_h",
+     "b2b_a",
+     "rest_d"
+    ],
+    "lam": 1000.0,
+    "intercept": -0.062152290700684135,
+    "coef": [
+     0.07890567437261171,
+     -0.08495344546518668,
+     -0.0387913077126138,
+     0.11686234315881577,
+     0.0,
+     0.034111174324850745,
+     0.04241193985133875,
+     -0.027125984703467523,
+     0.0,
+     0.053917872295205914,
+     0.06175140565318377,
+     -0.07343665866638059,
+     0.13755978136855485,
+     -0.03655180306453814
+    ]
+   }
+  },
+  "NCAA|S|open": {
+   "features": "stack_ctx",
+   "cols": [
+    "z",
+    "z_rt",
+    "z_fast",
+    "z_slow",
+    "av",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "lp_early",
+    "b2b_h",
+    "b2b_a",
+    "rest_d"
+   ],
+   "lam": 100.0,
+   "half_life_years": null,
+   "dev_inner_n": 24086,
+   "dev_gain_vs_market_x1000": 0.48436357835179855,
+   "dev_gain_of_predict_best_form_x1000": 0.181975436660764,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "z",
+     "z_rt",
+     "z_fast",
+     "z_slow",
+     "av",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "lp_early",
+     "b2b_h",
+     "b2b_a",
+     "rest_d"
+    ],
+    "lam": 100.0,
+    "intercept": -0.12937516394327075,
+    "coef": [
+     0.40661860475716083,
+     -0.49902510009837264,
+     0.016128779643915528,
+     0.29450689943060515,
+     0.0,
+     0.03141317720477456,
+     0.14838175258132777,
+     -0.03986222307042913,
+     0.0,
+     0.047086674672194184,
+     0.026448402556517533,
+     -0.26717514901391726,
+     0.3200162430581244,
+     -0.05543145278399169
+    ]
+   }
+  },
+  "NCAA|T|close": {
+   "features": "stack_ctx",
+   "cols": [
+    "z",
+    "z_rt",
+    "z_fast",
+    "z_slow",
+    "av",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "lp_early",
+    "b2b_h",
+    "b2b_a",
+    "rest_d"
+   ],
+   "lam": 100.0,
+   "half_life_years": null,
+   "dev_inner_n": 25246,
+   "dev_gain_vs_market_x1000": 1.1494777535757672,
+   "dev_gain_of_predict_best_form_x1000": 0.6047978430473444,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "z",
+     "z_rt",
+     "z_fast",
+     "z_slow",
+     "av",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "lp_early",
+     "b2b_h",
+     "b2b_a",
+     "rest_d"
+    ],
+    "lam": 100.0,
+    "intercept": -0.006952003952057452,
+    "coef": [
+     0.7508443159105447,
+     -0.7047618423784788,
+     0.15749030448466012,
+     0.3219089004540095,
+     0.0,
+     0.01463153281954313,
+     0.0,
+     0.0,
+     0.04869172773441257,
+     -0.07917073888053439,
+     -0.10321398853957671,
+     -0.039643301675875826,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "NCAA|T|open": {
+   "features": "stack_ctx",
+   "cols": [
+    "z",
+    "z_rt",
+    "z_fast",
+    "z_slow",
+    "av",
+    "lvl",
+    "homefav",
+    "big",
+    "pace",
+    "early",
+    "lp_early",
+    "b2b_h",
+    "b2b_a",
+    "rest_d"
+   ],
+   "lam": 10.0,
+   "half_life_years": 2.0,
+   "dev_inner_n": 24557,
+   "dev_gain_vs_market_x1000": 5.061096717555835,
+   "dev_gain_of_predict_best_form_x1000": 3.8402801507224638,
+   "use": true,
+   "dev_fit": {
+    "cols": [
+     "z",
+     "z_rt",
+     "z_fast",
+     "z_slow",
+     "av",
+     "lvl",
+     "homefav",
+     "big",
+     "pace",
+     "early",
+     "lp_early",
+     "b2b_h",
+     "b2b_a",
+     "rest_d"
+    ],
+    "lam": 10.0,
+    "intercept": -0.0414074577530167,
+    "coef": [
+     0.9742488955466981,
+     -0.9256194004538646,
+     0.2791481452353132,
+     0.549429642292839,
+     0.0,
+     -0.011288755795666308,
+     0.0,
+     0.0,
+     0.1039903474322373,
+     -0.050497109719614235,
+     -0.19547035719806344,
+     -0.0684608000614951,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "wnba_transfer": {
+  "S|close": {
+   "nba_weights_on_ncaa_dev_gain_x1000": -0.722162961249273,
+   "nba_cell_used": false,
+   "wnba_borrows": false
+  },
+  "S|open": {
+   "nba_weights_on_ncaa_dev_gain_x1000": -0.3449326179734147,
+   "nba_cell_used": true,
+   "wnba_borrows": false
+  },
+  "T|close": {
+   "nba_weights_on_ncaa_dev_gain_x1000": -0.5045452160589159,
+   "nba_cell_used": false,
+   "wnba_borrows": false
+  },
+  "T|open": {
+   "nba_weights_on_ncaa_dev_gain_x1000": 3.185148845213037,
+   "nba_cell_used": true,
+   "wnba_borrows": true
+  }
+ },
+ "n_models_and_rules_tried_dev": 313,
+ "pace_mu": {
+  "NBA": 99.68613228683186,
+  "NCAA": 68.17260542953966,
+  "WNBA": 82.80092082124364
+ },
+ "selection": "lowest inner walk-forward log loss on development years; used only if it beats the market there"
+}

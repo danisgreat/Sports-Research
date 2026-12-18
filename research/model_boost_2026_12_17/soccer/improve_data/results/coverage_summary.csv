@@ -1,0 +1,41 @@
+table,source,games,first,last,competitions
+lineups (starting XI),tm,33012,2021-01-01,2026-07-06,46.0
+lineups (starting XI),fotmob,4185,2024-06-01,2026-12-09,14.0
+xG per match,fotmob,10742,2024-06-01,2026-12-09,14.0
+xG per match,fbref,10365,2017-08-11,2022-10-24,9.0
+xG per match,pl_sdp,10,2021-11-07,2024-04-27,1.0
+referee,fbref,47641,2013-07-04,2022-10-24,15.0
+referee,tm,33993,2021-01-01,2026-07-06,46.0
+referee,fdcouk,18015,2013-01-01,2026-12-15,9.0
+referee,fotmob,3895,2024-06-01,2026-12-09,14.0
+referee,jleague,1451,2021-02-26,2026-12-06,1.0
+referee,bundesliga,1283,2021-07-24,2026-11-29,1.0
+referee,11v11,1,2022-10-06,2022-10-06,1.0
+half-time score added,tm,5629,2021-01-16,2026-07-05,26.0
+half-time score added,martj42,4568,2013-01-08,2026-11-17,3.0
+half-time score added,jleague,5,2021-03-06,2024-11-09,1.0
+corners added,jleague,1117,2021-02-26,2026-11-21,1.0
+corners added,fotmob,323,2024-06-01,2026-11-26,6.0
+corners added,brasileirao,78,2021-05-30,2023-12-07,1.0
+extra team-games for rest/congestion (not in games table),tm,6393,2021-01-05,2026-05-29,46.0
+game feature (walk-forward),ref_res_ft,126038,,,
+game feature (walk-forward),ref_res_fh,126038,,,
+game feature (walk-forward),ref_res_c,126038,,,
+game feature (walk-forward),ref_n,126038,,,
+game feature (walk-forward),xg_tot,19010,,,
+game feature (walk-forward),xg_gap,19010,,,
+game feature (walk-forward),xg_diff,19010,,,
+game feature (walk-forward),lu_att_h,35238,,,
+game feature (walk-forward),lu_att_a,35401,,,
+game feature (walk-forward),lu_reg_h,35238,,,
+game feature (walk-forward),lu_reg_a,35401,,,
+game feature (walk-forward),lu_gk_h,36499,,,
+game feature (walk-forward),lu_gk_a,36591,,,
+game feature (walk-forward),lu_chg_h,36501,,,
+game feature (walk-forward),lu_chg_a,36591,,,
+game feature (walk-forward),rest_h,124678,,,
+game feature (walk-forward),rest_a,125561,,,
+game feature (walk-forward),g14_h,124678,,,
+game feature (walk-forward),g14_a,125561,,,
+game feature (walk-forward),xrest_h,124678,,,
+game feature (walk-forward),xrest_a,125561,,,

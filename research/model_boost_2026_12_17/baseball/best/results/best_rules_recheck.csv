@@ -1,0 +1,2 @@
+rule,period,bets,won,decided,hit_rate,hit_lo,hit_hi,break_even,return,ret_lo,ret_hi,return_2026,bets_2026
+"F3 (opener model, EV>=2%) with predict_best open-time inputs",test 2023-2026,660,363,660,0.55,0.5118642923455944,0.5875570153880579,0.5109352364065937,0.07859229283385276,0.004167779801797125,0.15428243230594987,-0.0704412860203464,136

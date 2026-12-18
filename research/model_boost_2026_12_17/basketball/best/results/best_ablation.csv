@@ -1,0 +1,53 @@
+comp,family,line,period,info_key,with,without,n,d_logloss_with_minus_without_x1000,d_lo_x1000,d_hi_x1000,d_brier_x1000
+NBA,HANDICAP,close,dev,Price,"BEST (predict_best, all info)",BEST without Price,12688,0.0,,,0.0
+NBA,HANDICAP,close,dev,Out,"BEST (predict_best, all info)",BEST without Out,1832,0.0,,,0.0
+NBA,HANDICAP,close,dev,Out (score model p_model),score model only: rep_day,score model only: lag,1832,-2.6454393971976153,,,-0.882060840762118
+NBA,HANDICAP,close,dev,played-last-game rule (score model),score model only: lag,score model only: base,12688,-2.956565561692626,,,-1.3424888908059365
+NBA,HANDICAP,close,test,Price,"BEST (predict_best, all info)",BEST without Price,5072,-0.4141740219540079,-0.8048278160831359,-0.039182888692502145,-0.20703924074703411
+NBA,HANDICAP,close,test,Out,"BEST (predict_best, all info)",BEST without Out,5072,0.0,0.0,0.0,0.0
+NBA,HANDICAP,close,test,Out (score model p_model),score model only: rep_day,score model only: lag,5072,-2.8552699460851225,-6.006818669477747,0.3960314912547067,-1.131386240086334
+NBA,HANDICAP,close,test,played-last-game rule (score model),score model only: lag,score model only: base,5072,-3.0743830851937166,-5.771764217979294,-0.5348746533358387,-1.4527238563261888
+NBA,HANDICAP,open,dev,Price,"BEST (predict_best, all info)",BEST without Price,12668,0.0,,,0.0
+NBA,HANDICAP,open,dev,Out,"BEST (predict_best, all info)",BEST without Out,1836,0.0,,,0.0
+NBA,HANDICAP,open,dev,Out (score model p_model),score model only: rep_day,score model only: lag,1836,-4.611445009125954,,,-2.0248312167307954
+NBA,HANDICAP,open,dev,played-last-game rule (score model),score model only: lag,score model only: base,12668,-3.179410011511405,,,-1.4904838118599983
+NBA,HANDICAP,open,dev,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),12668,0.0,,,0.0
+NBA,HANDICAP,open,test,Price,"BEST (predict_best, all info)",BEST without Price,3190,-0.3121454903808775,-0.9097442205509797,0.32615384282281984,-0.15593809643277806
+NBA,HANDICAP,open,test,Out,"BEST (predict_best, all info)",BEST without Out,3190,0.0,0.0,0.0,0.0
+NBA,HANDICAP,open,test,Out (score model p_model),score model only: rep_day,score model only: lag,3190,-0.5941785502196584,-4.221757614577767,3.1023376727182086,-0.3123830688313756
+NBA,HANDICAP,open,test,played-last-game rule (score model),score model only: lag,score model only: base,3190,-3.50376303034422,-6.609192101149712,-0.2728007974906334,-1.7166840301166661
+NBA,HANDICAP,open,test,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),3190,0.0,0.0,0.0,0.0
+NBA,TOTAL,close,dev,Price,"BEST (predict_best, all info)",BEST without Price,12742,0.0,,,0.0
+NBA,TOTAL,close,dev,Out,"BEST (predict_best, all info)",BEST without Out,1839,0.0,,,0.0
+NBA,TOTAL,close,dev,Out (score model p_model),score model only: rep_day,score model only: lag,1839,1.8302427462935411,,,0.940880930443448
+NBA,TOTAL,close,dev,played-last-game rule (score model),score model only: lag,score model only: base,12742,-1.3122964604641965,,,-0.6004164106832082
+NBA,TOTAL,close,test,Price,"BEST (predict_best, all info)",BEST without Price,5083,-0.14741802279682364,-0.4368958531133886,0.1256439241432386,-0.07374567632025016
+NBA,TOTAL,close,test,Out,"BEST (predict_best, all info)",BEST without Out,5083,0.0,0.0,0.0,0.0
+NBA,TOTAL,close,test,Out (score model p_model),score model only: rep_day,score model only: lag,5083,-0.9129918242328667,-3.0180775578755767,1.2761764807548817,-0.3717912551050825
+NBA,TOTAL,close,test,played-last-game rule (score model),score model only: lag,score model only: base,5083,-2.3900665190239994,-4.358063760889621,-0.5774383363480291,-1.0895831339888666
+NBA,TOTAL,open,dev,Price,"BEST (predict_best, all info)",BEST without Price,12755,0.0,,,0.0
+NBA,TOTAL,open,dev,Out,"BEST (predict_best, all info)",BEST without Out,1848,-0.07224501071644769,,,-0.03407692143802161
+NBA,TOTAL,open,dev,Out (score model p_model),score model only: rep_day,score model only: lag,1848,1.6215955515931002,,,0.8161042451109669
+NBA,TOTAL,open,dev,played-last-game rule (score model),score model only: lag,score model only: base,12755,-1.09793542851412,,,-0.5135078231711204
+NBA,TOTAL,open,dev,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),12755,-1.0819585243568746,,,-0.5391847506622611
+NBA,TOTAL,open,test,Price,"BEST (predict_best, all info)",BEST without Price,3207,-0.235228917121711,-0.9196524697694057,0.48072724646343123,-0.11343063063920579
+NBA,TOTAL,open,test,Out,"BEST (predict_best, all info)",BEST without Out,3207,-0.5545358892483532,-1.150848094180655,0.04104965647049613,-0.2775134861505211
+NBA,TOTAL,open,test,Out (score model p_model),score model only: rep_day,score model only: lag,3207,-1.9071535322409714,-4.4140717714898905,0.5041703099210918,-0.9152281953588576
+NBA,TOTAL,open,test,played-last-game rule (score model),score model only: lag,score model only: base,3207,-3.8472794339628353,-6.130435700581341,-1.5078945212199482,-1.784256825217837
+NBA,TOTAL,open,test,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),3207,-4.216881402615858,-5.9072653978863645,-2.5344437178551757,-2.093677452661459
+NCAA,HANDICAP,close,dev,Price,"BEST (predict_best, all info)",BEST without Price,34744,0.0,,,0.0
+NCAA,HANDICAP,close,test,Price,"BEST (predict_best, all info)",BEST without Price,2122,0.3954088461683407,-0.5736143163545703,1.4323081723339228,0.19767456037852132
+NCAA,HANDICAP,open,dev,Price,"BEST (predict_best, all info)",BEST without Price,29273,0.0,,,0.0
+NCAA,HANDICAP,open,dev,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),29273,-0.23509191079132358,,,-0.11740543514248437
+NCAA,HANDICAP,open,test,Price,"BEST (predict_best, all info)",BEST without Price,2116,-1.0493406957954354,-1.9743163656945648,-0.06960059786774749,-0.5237636676469268
+NCAA,HANDICAP,open,test,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),2116,1.0886169063280877,0.1882758691359488,1.9822463582286092,0.5452435320837242
+NCAA,TOTAL,close,dev,Price,"BEST (predict_best, all info)",BEST without Price,35246,0.0,,,0.0
+NCAA,TOTAL,close,test,Price,"BEST (predict_best, all info)",BEST without Price,2126,-0.10343927355488422,-0.7102716689500956,0.4878430456991325,-0.05176690298273027
+NCAA,TOTAL,open,dev,Price,"BEST (predict_best, all info)",BEST without Price,29793,0.0,,,0.0
+NCAA,TOTAL,open,dev,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),29793,-1.0242914847697513,,,-0.5076225007055556
+NCAA,TOTAL,open,test,Price,"BEST (predict_best, all info)",BEST without Price,2126,-0.2862355388190718,-0.8810174126702687,0.31464058111651916,-0.14306183558196076
+NCAA,TOTAL,open,test,Opening,"BEST (predict_best, all info)",BEST without Opening (line treated as close),2126,0.8371255143546322,-1.2658814103687566,2.7545211023905436,0.4053774050820969
+WNBA,HANDICAP,close,test,Price,"BEST (predict_best, all info)",BEST without Price,351,-0.019229675694976547,-2.270259513987922,2.2445234262759954,-0.009681470893879355
+WNBA,HANDICAP,open,test,Price,"BEST (predict_best, all info)",BEST without Price,351,-0.6349345712794592,-2.1468346949362704,0.9183542140986006,-0.31750093110530025
+WNBA,TOTAL,close,test,Price,"BEST (predict_best, all info)",BEST without Price,351,-0.666476435044482,-2.211580629173726,0.9025245748031877,-0.33325883299340336
+WNBA,TOTAL,open,test,Price,"BEST (predict_best, all info)",BEST without Price,351,-0.1607754973845577,-0.9038879916158664,0.5565394784102452,-0.08037419047253379

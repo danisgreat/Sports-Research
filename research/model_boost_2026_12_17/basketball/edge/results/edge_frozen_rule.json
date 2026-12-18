@@ -1,0 +1,24 @@
+{
+ "variant": "lag",
+ "price": "open",
+ "family": "TOTAL",
+ "tau": 0.05,
+ "selection": "development years 2012-2022 only: the rule with the highest lower 95% bound of return among rules with >= 300 bets",
+ "dev": {
+  "bets": 3093,
+  "hit": 0.5423064358052924,
+  "wilson_lo": 0.5246148198468675,
+  "wilson_hi": 0.5598919944694091,
+  "roi": 0.0349469476530582,
+  "roi_lo": 0.0033440613702495,
+  "roi_hi": 0.0671060753020016,
+  "clv_pos": 0.6534109279017135,
+  "clv_neg": 0.2825735531846104,
+  "clv_mean_pts": 1.3174911089557064
+ },
+ "dev_rules_in_final_grid": 70,
+ "dev_rule_evaluations_total_approx": 150,
+ "frozen_utc": "2026-12-18T04:24:54Z",
+ "test_price_source": "ESPN core odds, median opening total across sportsbooks, median opening price of the books at that line",
+ "note": "dev prices: SBR archive openers, -110 assumed; test opener definition differs (per-book opens, consensus)"
+}

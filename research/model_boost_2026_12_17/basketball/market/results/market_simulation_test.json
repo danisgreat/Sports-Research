@@ -1,0 +1,5 @@
+{
+ "bootstrap_resamples_test": 28000000,
+ "null_monte_carlo_bet_draws_test": 32508000000,
+ "B_per_interval": 1000000
+}

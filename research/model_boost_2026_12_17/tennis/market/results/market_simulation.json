@@ -1,0 +1,4 @@
+{
+ "bootstrap_draws": 1148083000,
+ "note": "game-bootstrap resample draws (resampled indices) across dev/test/book-line runs"
+}

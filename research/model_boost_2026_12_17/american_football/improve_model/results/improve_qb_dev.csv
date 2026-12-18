@@ -1,0 +1,2 @@
+n,logloss_best,logloss_qb,d_logloss,d_logloss_lo,d_logloss_hi,brier_best,brier_qb,d_brier,d_brier_lo,d_brier_hi,segment,candidate,period,v1_reproduction
+4999,0.4935266040502627,0.491275620908688,-0.002250983141574747,-0.0035760749351094706,-0.0008532096395392518,0.16516476711982,0.1642109630092517,-0.0009538041105682948,-0.001487805577429506,-0.0003982442705923233,"NCAA FBS WINNER, no line and no Price",R3 college-QB margin shift,dev 2017-2022,0.0

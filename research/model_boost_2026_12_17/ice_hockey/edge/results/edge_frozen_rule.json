@@ -1,0 +1,17 @@
+{
+ "model": "v4",
+ "market": "TOTAL",
+ "ev_min": 0.08,
+ "dev_roi": 0.07350982094765957,
+ "dev_roi_lo": 0.02013707832204508,
+ "dev_roi_hi": 0.12704865629942266,
+ "dev_bets": 1204,
+ "qualifies_dev": true,
+ "rules_tried": 30,
+ "hyper_settings_tried": 5,
+ "model_variants": 6,
+ "half_life": 365.0,
+ "prior": 1500.0,
+ "m_ml_open": 0.03958436417615041,
+ "m_tot_open": 0.04707884288145214
+}

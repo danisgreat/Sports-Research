@@ -1,0 +1,109 @@
+{
+ "choices": {
+  "NFL HANDICAP (push on whole lines; side split = best)": {
+   "candidate": "P0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NFL TOTAL (push on whole lines; side split = best)": {
+   "candidate": "P0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NFL WINNER, spread in the request, no moneyline Price": {
+   "candidate": "W1 anchored",
+   "dev_d_logloss": -0.02314951793132496,
+   "dev_lo": -0.03262716652654117,
+   "dev_hi": -0.013661306068480407
+  },
+  "NCAA HANDICAP (push on whole lines; side split = best)": {
+   "candidate": "P1 anchored",
+   "dev_d_logloss": -0.0005389134037689688,
+   "dev_lo": -0.0010264198500739893,
+   "dev_hi": -7.084105635597179e-05
+  },
+  "NCAA TOTAL (push on whole lines; side split = best)": {
+   "candidate": "P0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NCAA WINNER, spread in the request, no moneyline Price": {
+   "candidate": "W1 anchored",
+   "dev_d_logloss": -0.014691168576501303,
+   "dev_lo": -0.01897437282808408,
+   "dev_hi": -0.010192491077810088
+  },
+  "NFL WINNER, no line and no Price": {
+   "candidate": "R0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NFL Preseason WINNER, no line and no Price": {
+   "candidate": "R0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NCAA FBS WINNER, no line and no Price": {
+   "candidate": "R0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "NCAA FCS WINNER, no line and no Price": {
+   "candidate": "R0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  },
+  "CFL WINNER, no line and no Price": {
+   "candidate": "R0 best",
+   "dev_d_logloss": 0.0,
+   "dev_lo": 0.0,
+   "dev_hi": 0.0
+  }
+ },
+ "selection_rule": "v2: dev interval of the difference vs best entirely below 0",
+ "choices_rule_v1_not_used": {
+  "NFL HANDICAP (push on whole lines; side split = best)": "P0 best",
+  "NFL TOTAL (push on whole lines; side split = best)": "P2 stack",
+  "NFL WINNER, spread in the request, no moneyline Price": "W1 anchored",
+  "NCAA HANDICAP (push on whole lines; side split = best)": "P2 stack",
+  "NCAA TOTAL (push on whole lines; side split = best)": "P0 best",
+  "NCAA WINNER, spread in the request, no moneyline Price": "W1 anchored",
+  "NFL WINNER, no line and no Price": "R0 best",
+  "NFL Preseason WINNER, no line and no Price": "R0 best",
+  "NCAA FBS WINNER, no line and no Price": "R1 recalibrated",
+  "NCAA FCS WINNER, no line and no Price": "R0 best",
+  "CFL WINNER, no line and no Price": "R0 best"
+ },
+ "candidates_tried": {
+  "push": [
+   "P1 anchored",
+   "P2 stack"
+  ],
+  "winner_spread": [
+   "W1 anchored",
+   "W2 stack"
+  ],
+  "winner_noline": [
+   "R1 recalibrated"
+  ],
+  "anchored-fit versions": [
+   "v1: shared Nelder-Mead (stuck scale slope, first dev run)",
+   "v2: explicit initial simplex (used)"
+  ]
+ },
+ "n_candidates": 7,
+ "n_selection_rules": 2,
+ "n_segments": 11,
+ "dev_years": [
+  2017,
+  2022
+ ],
+ "written": "2026-12-18 07:40 UTC"
+}

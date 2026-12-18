@@ -1,0 +1,20 @@
+{
+ "bootstrap_resamples": 78000000,
+ "null_monte_carlo_bet_draws": 164734000000,
+ "per_interval": 1000000,
+ "parts": {
+  "dev": [
+   17000000,
+   113787000000
+  ],
+  "test": [
+   28000000,
+   32508000000
+  ],
+  "robustness_after_test": [
+   33000000,
+   18439000000
+  ]
+ },
+ "draws": 164812000000
+}

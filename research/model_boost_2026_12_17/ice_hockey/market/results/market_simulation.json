@@ -1,0 +1,7 @@
+{
+ "bootstrap_draws_dev": 104000000,
+ "draws": 298000000,
+ "draws_per_interval": 1000000,
+ "bootstrap_draws_test": 189000000,
+ "bootstrap_draws_test_split": 5000000
+}

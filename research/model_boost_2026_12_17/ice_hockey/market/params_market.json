@@ -1,0 +1,110 @@
+{
+ "fit_window": [
+  "2016-01-01",
+  "2022-12-31"
+ ],
+ "source": "sportsbookreviewsonline NHL archive (development years only)",
+ "base_model": "research/model_boost_2026_12_17/ice_hockey/predict.py (v4)",
+ "margins": {
+  "ml_c": 0.025531914893617058,
+  "ml_o": 0.03958436417615041,
+  "pl_c": 0.03628117913832196,
+  "tot_c": 0.045454545454545414,
+  "tot_o": 0.04707884288145214
+ },
+ "chosen": {
+  "ML": {
+   "priced": "BLEND",
+   "noprice": "MODEL"
+  },
+  "PL": {
+   "priced": "MKT",
+   "noprice": "MODEL"
+  },
+  "TOT": {
+   "priced": "BLEND",
+   "noprice": "MODEL"
+  }
+ },
+ "models": {
+  "ML": {
+   "CAL": {
+    "intercept": -0.03119496434198217,
+    "logit_p_mkt": 1.0778568570913616
+   },
+   "BLEND": {
+    "intercept": -0.04543591583879011,
+    "logit_p_mkt": 0.8621305803119047,
+    "logit_p_model": 0.30588020283229783
+   },
+   "MODEL": {
+    "intercept": -0.05258025913967305,
+    "logit_p_model": 1.2368912786827368
+   },
+   "LINE": {
+    "intercept": -0.05258025913967305,
+    "logit_p_model": 1.2368912786827368
+   },
+   "games": 8696
+  },
+  "PL": {
+   "CAL": {
+    "intercept": -0.004643861432871401,
+    "logit_p_mkt": 0.9919962142954942
+   },
+   "BLEND": {
+    "intercept": -0.005342977357235225,
+    "logit_p_mkt": 0.804068025499689,
+    "logit_p_model": 0.1691132006300433
+   },
+   "MODEL": {
+    "intercept": -0.019423085048384886,
+    "logit_p_model": 0.8373537346944284
+   },
+   "LINE": {
+    "intercept": -0.03679065305207154,
+    "logit_p_model": 0.8552087030008824,
+    "home_is_favourite": 0.02996408092031913
+   },
+   "games": 8695
+  },
+  "TOT": {
+   "CAL": {
+    "intercept": 0.02656226979755532,
+    "logit_p_mkt": 0.958813634956747
+   },
+   "BLEND": {
+    "intercept": 0.05668432313786343,
+    "logit_p_mkt": 0.583966846290421,
+    "logit_p_model": 0.5293509118930319
+   },
+   "MODEL": {
+    "intercept": 0.06228144650413076,
+    "logit_p_model": 0.7127336715166125
+   },
+   "LINE": {
+    "intercept": 0.05549371516129592,
+    "logit_p_model": 0.7379323002175977,
+    "line_minus_6": 0.08076845909780433,
+    "integer_line": 0.07829399254237833
+   },
+   "games": 8091
+  },
+  "ML_OPEN": {
+   "OPENBL": {
+    "intercept": -0.05292695795632368,
+    "logit_p_mkt_open": 0.6125601052668007,
+    "logit_p_model": 0.6117027367809826
+   },
+   "games": 8695
+  },
+  "TOT_OPEN": {
+   "OPENBL": {
+    "intercept": 0.0731519912306562,
+    "logit_p_mkt_open": 0.18769594609846915,
+    "logit_p_model": 0.8700654399050726
+   },
+   "games": 8057
+  }
+ }
+}
