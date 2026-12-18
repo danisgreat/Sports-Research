@@ -45,6 +45,14 @@ REPORT_FIELDS = ("game", "card_key", "status", "detail")
 DATA_PACK = "DATA_PACK.csv"   # v30.0: published beside the registered request, so a card can cite it in FACTS
 SOURCE_LADDER = "SOURCE_LADDER.csv"   # SRC-LADDER-v1: the game's live sources in order, with each site's answer (a working file)
 SCHEDULES = "research/one_chat/SCHEDULE_SOURCES.csv"   # competition,schedule_source: one official schedule page per competition
+# REQ-v7 (owner order, 18 December 2026: "set requirements for all information to make the predictions"): optional
+# information lines. Each is "Key: value" with one of these keys; they go to game["info"] (lower-case key -> list of
+# values) and never become contracts. research/model_boost_2026_12_17/REQUEST_INFO.md says which sport uses which.
+INFO_KEYS = ("price", "prices", "opening", "open", "close", "bet time", "book", "starters", "starting pitchers", "goalies",
+             "qb", "qbs", "out", "injuries", "lineups", "lineup", "weather", "venue", "surface", "round", "best of",
+             "batting first", "toss", "format", "referee", "umpire", "rest", "notes")
+INFO_LINE = re.compile(r"^(?P<key>" + "|".join(re.escape(k) for k in sorted(INFO_KEYS, key=len, reverse=True))
+                       + r")\s*:\s*(?P<value>.+)$", re.I)
 OT_NOTE = re.compile(r"^\(\s*(?:incl(?:uding|\.)?|inc\.?)\s*(?:OT|overtime)(?:\s*(?:and|&|/|\+)\s*(?:SO|shoot-?outs?))?\s*\)$", re.I)
 SEPARATOR = re.compile(r"^\s*[-_=*~.]{3,}\s*$")
 PLACEHOLDER = re.compile(r"\b(Team|Player) [AB]\b|\bX\.X\b|Day Month Year|Time AM/PM|\bCompetition,")
@@ -137,8 +145,15 @@ def parse_message(message: str) -> dict:
         home, away = (a, b) if named == "HOME" else (b, a)
     native = next((ln.split(":", 1)[1].strip() for ln in lines if re.match(r"(native|event)\s*id\s*:", ln, re.I)), "")
     schedule = next((ln.split(":", 1)[1].strip() for ln in lines if re.match(r"schedule\s*:", ln, re.I)), "")
+    info, kept = {}, []
+    for ln in lines[1:]:
+        m = INFO_LINE.match(ln)
+        if m and not ln.lower().startswith("format: t20") and not re.search(r"over/under", ln, re.I):
+            info.setdefault(m["key"].lower(), []).append(m["value"].strip())
+        else:
+            kept.append(ln)
     return dict(sport=sport, competition=competition, home=home, away=away, scheduled_start=start, native=native,
-                schedule=schedule, neutral=venue.lower().startswith("neutral"), lines=lines[1:])
+                schedule=schedule, neutral=venue.lower().startswith("neutral"), lines=kept, info=info)
 
 
 def contracts_for(game: dict) -> list[dict]:
