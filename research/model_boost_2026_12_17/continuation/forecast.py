@@ -16,19 +16,22 @@ from .refit import CUT, ROOT, STORE, sport
 
 
 @lru_cache(None)
-def state(lane):
-    model = json.loads((ROOT / "coefficients" / f"{lane}.json").read_text())
-    data = json.loads((STORE / f"{lane}_state.json").read_text())
+def state(lane, trained=False):
+    root, store = ROOT, STORE
+    if trained:
+        root, store = ROOT / "training", STORE.parent / "training"
+    model = json.loads((root / "coefficients" / f"{lane}.json").read_text())
+    data = json.loads((store / f"{lane}_state.json").read_text())
     if model["cut"] != str(CUT) or model["lane"] != lane:
         raise ValueError("refit identity or cutoff mismatch")
     return model["model"], data
 
 
-def query(lane, group, game, day):
+def query(lane, group, game, day, *, trained=False):
     # The final state is usable only after its availability boundary.
     if day < CUT.toordinal() or (lane == "cricket" and not covered(lane, group, day)):
         return None
-    model, data = state(lane)
+    model, data = state(lane, trained)
     comp = group.split("|")[0]
     pool, ka, kb = engine.keys(sport(lane), comp, game["home"], game["away"])
     teams = data["teams"].get(pool, {})
@@ -72,7 +75,7 @@ def scope(game):
     return lane, group
 
 
-def predict(game, contracts, as_of=None):
+def predict(game, contracts, as_of=None, *, trained=False):
     from . import selection
 
     day = min(
@@ -102,6 +105,11 @@ def predict(game, contracts, as_of=None):
         }
         if subjects == {"AWAY"}:
             game = {**game, "home": game["away"], "away": game["home"]}
+    history_table = None
+    if trained:
+        from .training.rank import ensemble_table
+
+        history_table = ensemble_table
     pools = {}
     rows = []
     candidates = []
@@ -113,14 +121,16 @@ def predict(game, contracts, as_of=None):
             point = (
                 None
                 if key == "cricket" and len(subjects) != 1
-                else query(key, group, game, day)
+                else query(key, group, game, day, trained=trained)
             )
             names = (
                 (game["home"], game["away"])
                 if day == date.fromisoformat(game["scheduled_start"][:10]).toordinal()
                 else ("", "")
             )
-            pools[key] = distribution(key, group, *names, cutoff, query=point)
+            pools[key] = distribution(
+                key, group, *names, cutoff, query=point, history_table=history_table
+            )
         row = {
             **c,
             "p": None,
@@ -152,6 +162,7 @@ def predict(game, contracts, as_of=None):
         if not c.get("supplied", True):
             continue
         candidates.append((key, axis, row, win))
+    ranked = []
     best = None
     for (k, a, x, h), (j, b, y, t) in combinations(candidates, 2):
         if k != j or a == b:
@@ -162,6 +173,27 @@ def predict(game, contracts, as_of=None):
         ):
             continue
         scores = selection.masses(pools[k][1], h, t)
+        if trained:
+            from .training.rank import attributes
+
+            ranked.append(
+                {
+                    "first": [x["label"], x["side"]],
+                    "second": [y["label"], y["side"]],
+                    **scores,
+                    **attributes(
+                        game["sport"],
+                        pools[k][2],
+                        a,
+                        b,
+                        x["side"],
+                        y["side"],
+                        x["p"],
+                        y["p"],
+                    ),
+                }
+            )
+            continue
         if best is None or (scores["p_either"], scores["p_both"]) > (
             best["p_either"],
             best["p_both"],
@@ -171,4 +203,8 @@ def predict(game, contracts, as_of=None):
                 "second": [y["label"], y["side"]],
                 **scores,
             }
+    if trained:
+        from .training.rank import live
+
+        return rows, live(ranked, date.fromordinal(cutoff))
     return rows, selection.live(best, date.fromordinal(cutoff)) if best else None

@@ -77,7 +77,7 @@ def model(sport: str):
 
 
 def predict_message(
-    text: str, as_of: str | None = None, *, refit: bool = False
+    text: str, as_of: str | None = None, *, refit: bool = False, trained: bool = False
 ) -> list[dict]:
     """One result per game: the parsed game, and each contract row with p (or the refusal)."""
     from ml.boost.context import CHECKLIST, prepare
@@ -97,13 +97,13 @@ def predict_message(
             replay = day.isoformat() if day <= date(2026, 12, 15) else None
             pair = None
             route = "base"
-            if refit:
+            if refit or trained:
                 from research.model_boost_2026_12_17.continuation.forecast import (
                     predict,
                 )
 
-                rows, pair = predict(prepared, contracts, as_of)
-                route = "refit"
+                rows, pair = predict(prepared, contracts, as_of, trained=trained)
+                route = "trained" if trained else "refit"
                 used = [k for k in used if k in {"surface", "best_of", "neutral"}]
             else:
                 mod = model(game["sport"])

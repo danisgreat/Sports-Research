@@ -1,0 +1,367 @@
+{
+  "interpretation": "Numerical check of fixed probabilities only. Trials are equivalent categorical counts, not observed games, score paths, training examples or evidence of forecast skill.",
+  "method": "Multinomial counts with probabilities [calibrated_both, calibrated_either - calibrated_both, 1 - calibrated_either]. Either includes both wins. No observed grades used.",
+  "allocation": "Equal integer trials per game with one extra for the first remainder rows sorted by game_key.",
+  "seed": 2026121802,
+  "rng": "PCG64(SeedSequence([seed, int(stream_sha256,16)]))",
+  "numpy": "2.5.2",
+  "stream_identity": "SHA-256 of compact UTF-8 JSON array [game_key, sport, date, first, second] as strings.",
+  "check": "For each game and outcome, absolute error <= 8 Monte Carlo standard errors + 32/trials. Degenerate masses must be exact.",
+  "predictions_sha256": "8c7cf43c3d456619b08c95490e0a424b016d15168755beb76ce7f350954dc6bf",
+  "simulation_sha256": "7500f3907c29aee868cb7a811bf5e6f0072506b37d74b1e9e5acbad3f0e7717e",
+  "script_sha256": "f4aa8e4ab07998a23965589c9d8ed46dc297b984e6e8e334c532880556ee417f",
+  "all": {
+    "games": 421,
+    "trials": 1000000000000,
+    "both": {
+      "count": 363332332490,
+      "target": 0.3633323809822023,
+      "simulated": 0.36333233249,
+      "abs_error": 4.849220225366935e-08,
+      "max_game_abs_error": 3.01188734315172e-05
+    },
+    "one": {
+      "count": 505907092361,
+      "target": 0.5059071026870144,
+      "simulated": 0.505907092361,
+      "abs_error": 1.0326014487915813e-08,
+      "max_game_abs_error": 3.443341091263763e-05
+    },
+    "neither": {
+      "count": 130760575149,
+      "target": 0.13076051633078323,
+      "simulated": 0.130760575149,
+      "abs_error": 5.8818216769340737e-08,
+      "max_game_abs_error": 2.5548254264179393e-05
+    },
+    "either": {
+      "count": 869239424851,
+      "target": 0.8692394836692168,
+      "simulated": 0.869239424851,
+      "abs_error": 5.881821674158516e-08,
+      "max_game_abs_error": 2.5548254264151637e-05
+    }
+  },
+  "sports": {
+    "American Football": {
+      "games": 11,
+      "trials": 26128266043,
+      "both": {
+        "count": 8983285262,
+        "target": 0.3438150687730872,
+        "simulated": 0.34381482671739344,
+        "abs_error": 2.42055693766563e-07,
+        "max_game_abs_error": 1.1028761034204138e-05
+      },
+      "one": {
+        "count": 12555244156,
+        "target": 0.4805241995159278,
+        "simulated": 0.48052343524585567,
+        "abs_error": 7.642700721177675e-07,
+        "max_game_abs_error": 9.882067273814243e-06
+      },
+      "neither": {
+        "count": 4589736625,
+        "target": 0.17566073171098498,
+        "simulated": 0.1756617380367509,
+        "abs_error": 1.0063257659120861e-06,
+        "max_game_abs_error": 6.104047518940003e-06
+      },
+      "either": {
+        "count": 21538529418,
+        "target": 0.8243392682890149,
+        "simulated": 0.8243382619632491,
+        "abs_error": 1.0063257658288194e-06,
+        "max_game_abs_error": 6.104047518884492e-06
+      }
+    },
+    "Australian Rules": {
+      "games": 21,
+      "trials": 49881235173,
+      "both": {
+        "count": 19739182015,
+        "target": 0.39571991441876864,
+        "simulated": 0.3957236012007284,
+        "abs_error": 3.686781959777452e-06,
+        "max_game_abs_error": 2.136289395848756e-05
+      },
+      "one": {
+        "count": 24376433581,
+        "target": 0.48869218610821896,
+        "simulated": 0.488689453989195,
+        "abs_error": 2.7321190239626425e-06,
+        "max_game_abs_error": 2.0634602988622852e-05
+      },
+      "neither": {
+        "count": 5765619577,
+        "target": 0.11558789947301237,
+        "simulated": 0.11558694481007654,
+        "abs_error": 9.546629358286873e-07,
+        "max_game_abs_error": 1.1601656218829248e-05
+      },
+      "either": {
+        "count": 44115615596,
+        "target": 0.8844121005269877,
+        "simulated": 0.8844130551899234,
+        "abs_error": 9.546629357037872e-07,
+        "max_game_abs_error": 1.1601656218829248e-05
+      }
+    },
+    "Baseball": {
+      "games": 144,
+      "trials": 342042755344,
+      "both": {
+        "count": 111972977736,
+        "target": 0.3273652658669525,
+        "simulated": 0.3273654418535668,
+        "abs_error": 1.7598661428142037e-07,
+        "max_game_abs_error": 2.5780638463535066e-05
+      },
+      "one": {
+        "count": 176841564990,
+        "target": 0.5170160128776459,
+        "simulated": 0.5170159643116736,
+        "abs_error": 4.856597224378589e-08,
+        "max_game_abs_error": 2.828715266378623e-05
+      },
+      "neither": {
+        "count": 53228212618,
+        "target": 0.15561872125540158,
+        "simulated": 0.15561859383475965,
+        "abs_error": 1.2742064192661218e-07,
+        "max_game_abs_error": 2.5548254264179393e-05
+      },
+      "either": {
+        "count": 288814542726,
+        "target": 0.8443812787445985,
+        "simulated": 0.8443814061652404,
+        "abs_error": 1.2742064192661218e-07,
+        "max_game_abs_error": 2.5548254264151637e-05
+      }
+    },
+    "Basketball": {
+      "games": 86,
+      "trials": 204275534432,
+      "both": {
+        "count": 88967411681,
+        "target": 0.43552715526818264,
+        "simulated": 0.4355265153430099,
+        "abs_error": 6.399251727406963e-07,
+        "max_game_abs_error": 2.101453526548447e-05
+      },
+      "one": {
+        "count": 89065654811,
+        "target": 0.4360069829861592,
+        "simulated": 0.4360074497352423,
+        "abs_error": 4.66749083105622e-07,
+        "max_game_abs_error": 3.017370355301585e-05
+      },
+      "neither": {
+        "count": 26242467940,
+        "target": 0.1284658617456581,
+        "simulated": 0.12846603492174777,
+        "abs_error": 1.7317608966282982e-07,
+        "max_game_abs_error": 2.2287573530843652e-05
+      },
+      "either": {
+        "count": 178033066492,
+        "target": 0.8715341382543419,
+        "simulated": 0.8715339650782522,
+        "abs_error": 1.731760896905854e-07,
+        "max_game_abs_error": 2.2287573530843652e-05
+      }
+    },
+    "Cricket": {
+      "games": 43,
+      "trials": 102137767216,
+      "both": {
+        "count": 26094307885,
+        "target": 0.2554797600245705,
+        "simulated": 0.25548147953749567,
+        "abs_error": 1.7195129251579289e-06,
+        "max_game_abs_error": 1.8302540165437975e-05
+      },
+      "one": {
+        "count": 66678391047,
+        "target": 0.6528301210852115,
+        "simulated": 0.652827968189173,
+        "abs_error": 2.152896038554175e-06,
+        "max_game_abs_error": 2.6293899872187332e-05
+      },
+      "neither": {
+        "count": 9365068284,
+        "target": 0.09169011889021794,
+        "simulated": 0.09169055227333138,
+        "abs_error": 4.333831134378796e-07,
+        "max_game_abs_error": 1.4367897697403764e-05
+      },
+      "either": {
+        "count": 92772698932,
+        "target": 0.9083098811097821,
+        "simulated": 0.9083094477266687,
+        "abs_error": 4.3338311339624624e-07,
+        "max_game_abs_error": 1.4367897697376009e-05
+      }
+    },
+    "Ice Hockey": {
+      "games": 38,
+      "trials": 90261282656,
+      "both": {
+        "count": 32926383295,
+        "target": 0.3647936656174639,
+        "simulated": 0.36478966757527304,
+        "abs_error": 3.998042190866968e-06,
+        "max_game_abs_error": 2.8373481919141685e-05
+      },
+      "one": {
+        "count": 42910218313,
+        "target": 0.47539720287824433,
+        "simulated": 0.47540005028000343,
+        "abs_error": 2.847401759098478e-06,
+        "max_game_abs_error": 3.443341091263763e-05
+      },
+      "neither": {
+        "count": 14424681048,
+        "target": 0.15980913150429174,
+        "simulated": 0.15981028214472354,
+        "abs_error": 1.150640431796246e-06,
+        "max_game_abs_error": 1.4548503217165498e-05
+      },
+      "either": {
+        "count": 75836601608,
+        "target": 0.8401908684957082,
+        "simulated": 0.8401897178552765,
+        "abs_error": 1.1506404317129793e-06,
+        "max_game_abs_error": 1.4548503217137743e-05
+      }
+    },
+    "Rugby League": {
+      "games": 18,
+      "trials": 42755344416,
+      "both": {
+        "count": 19111625917,
+        "target": 0.44699658647397783,
+        "simulated": 0.4469996950801782,
+        "abs_error": 3.1086062003971016e-06,
+        "max_game_abs_error": 3.01188734315172e-05
+      },
+      "one": {
+        "count": 18945826980,
+        "target": 0.44312389852556094,
+        "simulated": 0.4431218421646032,
+        "abs_error": 2.056360957736203e-06,
+        "max_game_abs_error": 2.5500720475801764e-05
+      },
+      "neither": {
+        "count": 4697891519,
+        "target": 0.10987951500046117,
+        "simulated": 0.1098784627552186,
+        "abs_error": 1.052245242563754e-06,
+        "max_game_abs_error": 7.837268021837485e-06
+      },
+      "either": {
+        "count": 38057452897,
+        "target": 0.8901204849995388,
+        "simulated": 0.8901215372447814,
+        "abs_error": 1.0522452426053874e-06,
+        "max_game_abs_error": 7.837268021892996e-06
+      }
+    },
+    "Rugby Union": {
+      "games": 2,
+      "trials": 4750593824,
+      "both": {
+        "count": 1408006801,
+        "target": 0.2963810501231948,
+        "simulated": 0.2963854316247265,
+        "abs_error": 4.381501531702803e-06,
+        "max_game_abs_error": 1.4039889169592534e-05
+      },
+      "one": {
+        "count": 2577005975,
+        "target": 0.5424588755407695,
+        "simulated": 0.542459757763538,
+        "abs_error": 8.822227685056916e-07,
+        "max_game_abs_error": 8.9736121735573e-06
+      },
+      "neither": {
+        "count": 765581048,
+        "target": 0.16116007433603566,
+        "simulated": 0.16115481061173542,
+        "abs_error": 5.26372430023625e-06,
+        "max_game_abs_error": 6.830722533129885e-06
+      },
+      "either": {
+        "count": 3985012776,
+        "target": 0.8388399256639644,
+        "simulated": 0.8388451893882646,
+        "abs_error": 5.263724300208494e-06,
+        "max_game_abs_error": 6.8307225331576404e-06
+      }
+    },
+    "Soccer": {
+      "games": 52,
+      "trials": 123515439424,
+      "both": {
+        "count": 49706171342,
+        "target": 0.40242977464627677,
+        "simulated": 0.402428810307432,
+        "abs_error": 9.643388447777568e-07,
+        "max_game_abs_error": 2.3002067547073235e-05
+      },
+      "one": {
+        "count": 64238572068,
+        "target": 0.5200845336167484,
+        "simulated": 0.5200853623447333,
+        "abs_error": 8.28727984902855e-07,
+        "max_game_abs_error": 2.3204941287935377e-05
+      },
+      "neither": {
+        "count": 9570696014,
+        "target": 0.07748569173697488,
+        "simulated": 0.0774858273478347,
+        "abs_error": 1.3561085981939058e-07,
+        "max_game_abs_error": 1.536280532790646e-05
+      },
+      "either": {
+        "count": 113944743410,
+        "target": 0.9225143082630252,
+        "simulated": 0.9225141726521653,
+        "abs_error": 1.3561085987490173e-07,
+        "max_game_abs_error": 1.5362805327878704e-05
+      }
+    },
+    "Tennis": {
+      "games": 6,
+      "trials": 14251781472,
+      "both": {
+        "count": 4422980556,
+        "target": 0.3103461472409946,
+        "simulated": 0.3103458023608966,
+        "abs_error": 3.4488009797994934e-07,
+        "max_game_abs_error": 9.590982325502484e-06
+      },
+      "one": {
+        "count": 7718180440,
+        "target": 0.5415581914399283,
+        "simulated": 0.5415589942326615,
+        "abs_error": 8.027927331788476e-07,
+        "max_game_abs_error": 1.032252278021506e-05
+      },
+      "neither": {
+        "count": 2110620476,
+        "target": 0.14809566131907698,
+        "simulated": 0.14809520340644192,
+        "abs_error": 4.5791263506012037e-07,
+        "max_game_abs_error": 8.104530100111473e-06
+      },
+      "either": {
+        "count": 12141160996,
+        "target": 0.851904338680923,
+        "simulated": 0.8519047965935581,
+        "abs_error": 4.579126351433871e-07,
+        "max_game_abs_error": 8.104530100139229e-06
+      }
+    }
+  }
+}
