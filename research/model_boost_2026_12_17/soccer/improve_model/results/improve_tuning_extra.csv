@@ -1,0 +1,24 @@
+{"setting": {"tau_c": 1460.0, "k_c": 60.0, "tau_t": 365.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"ft": -0.0002977596831639599, "fh": -0.00036484538679775857, "corners": -0.00027247116826675154}}
+{"setting": {"tau_c": 1460.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0006118904611449305}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 180.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.000363731595743802}}
+{"setting": {"tau_c": 1460.0, "k_c": 8.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0007727651609149951}}
+{"setting": {"tau_c": 730.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0005295822472561317}}
+{"setting": {"tau_c": 2920.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0006454052015976504}}
+{"setting": {"tau_c": 1460.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 60.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0006177508620353021}}
+{"setting": {"tau_c": 1460.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true, "disp": true}, "dev_gain": {"fh": -0.000624818451691908}}
+{"setting": {"tau_c": 1460.0, "k_c": 20.0, "tau_t": 730.0, "k_t": 25.0, "team": "sep", "cross": true}, "dev_gain": {"fh": -0.0006088536264471925}}
+{"setting": {"tau_c": 1460.0, "k_c": 300.0, "tau_t": 180.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.0003412229393684973}}
+{"setting": {"tau_c": 1460.0, "k_c": 60.0, "tau_t": 180.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.0003694896129231382}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 90.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.00040960479912680915}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 180.0, "k_t": 60.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.0003655282536058634}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 180.0, "k_t": 25.0, "team": "sum", "cross": true, "disp": true}, "dev_gain": {"corners": -0.0002774183438857466}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 180.0, "k_t": 25.0, "team": "sep", "cross": true}, "dev_gain": {"corners": -0.0003647360934909746}}
+{"setting": {"tau_c": 1460.0, "k_c": 3.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0009119419928320197}}
+{"setting": {"tau_c": 1460.0, "k_c": 8.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true, "nint": true}, "dev_gain": {"fh": -0.0007741176479117898}}
+{"setting": {"tau_c": 1460.0, "k_c": 8.0, "tau_t": 1460.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0007828026824708858}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 45.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.0004163384579534631}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 90.0, "k_t": 10.0, "team": "sum", "cross": true}, "dev_gain": {"corners": -0.00040431820876765364}}
+{"setting": {"tau_c": 1460.0, "k_c": 150.0, "tau_t": 90.0, "k_t": 25.0, "team": "sum", "cross": true, "nint": true}, "dev_gain": {"corners": -0.0004245943281783411}}
+{"setting": {"tau_c": 1460.0, "k_c": 1.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0010224557785420015}}
+{"setting": {"tau_c": 730.0, "k_c": 3.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0008873588793048118}}
+{"setting": {"tau_c": 2920.0, "k_c": 3.0, "tau_t": 730.0, "k_t": 25.0, "team": "sum", "cross": true}, "dev_gain": {"fh": -0.0009230866158678974}}
