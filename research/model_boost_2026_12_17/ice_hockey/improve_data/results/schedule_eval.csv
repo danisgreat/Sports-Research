@@ -1,0 +1,99 @@
+variant,period,subset,games,ll_v4,ll_v4_sched,diff,lo95,hi95
+full,"2016-2019 (walk-forward, development)",ALL,31012,0.559754,0.560072,0.000318,0.000184,0.000455
+full,"2016-2019 (walk-forward, development)",NHL,5834,0.574334,0.57473,0.000396,3.4e-05,0.00077
+full,"2016-2019 (walk-forward, development)",AHL,4824,0.576029,0.576573,0.000544,0.000202,0.000877
+full,"2016-2019 (walk-forward, development)",KHL,3436,0.530392,0.531228,0.000836,0.00026,0.001435
+full,"2016-2019 (walk-forward, development)",Europe+other,16918,0.556049,0.55617,0.000122,-3.8e-05,0.000286
+full,"2016-2019 (walk-forward, development)",AHL,4824,0.576029,0.576573,0.000544,0.000219,0.000882
+full,"2016-2019 (walk-forward, development)",AIHL,460,0.516547,0.518538,0.001992,5.8e-05,0.003951
+full,"2016-2019 (walk-forward, development)",Czech Extraliga,1785,0.557279,0.557362,8.3e-05,-0.000353,0.000528
+full,"2016-2019 (walk-forward, development)",Czech U20 Extraliga,1782,0.565944,0.56586,-8.4e-05,-0.000578,0.000444
+full,"2016-2019 (walk-forward, development)",DEL,1638,0.570634,0.571055,0.000421,0.0,0.000844
+full,"2016-2019 (walk-forward, development)",Denmark Metal Ligaen,1088,0.559249,0.559485,0.000237,-0.000332,0.0008
+full,"2016-2019 (walk-forward, development)",Finland U20 SM-sarja,1646,0.566855,0.566804,-5.1e-05,-0.000657,0.000565
+full,"2016-2019 (walk-forward, development)",HockeyAllsvenskan,1649,0.567956,0.567979,2.2e-05,-0.000333,0.000382
+full,"2016-2019 (walk-forward, development)",KHL,3436,0.530392,0.531228,0.000836,0.000258,0.001404
+full,"2016-2019 (walk-forward, development)",Kazakhstan Pro Hokei Ligasy,1263,0.515861,0.515707,-0.000154,-0.001011,0.000715
+full,"2016-2019 (walk-forward, development)",Latvia Premjerliga,536,0.503086,0.502261,-0.000825,-0.001766,0.000121
+full,"2016-2019 (walk-forward, development)",Liiga,1985,0.551401,0.55188,0.000479,3.5e-05,0.000911
+full,"2016-2019 (walk-forward, development)",NHL,5409,0.573574,0.573897,0.000324,-4.9e-05,0.000685
+full,"2016-2019 (walk-forward, development)",NHL Preseason,425,0.584017,0.585327,0.001311,7.3e-05,0.002594
+full,"2016-2019 (walk-forward, development)",SHL,1671,0.555327,0.555233,-9.4e-05,-0.000592,0.000424
+full,"2016-2019 (walk-forward, development)",Swiss National League,1415,0.572388,0.572449,6.2e-05,-0.000428,0.000517
+full,"2016-2019 (walk-forward, development)",NHL games with a b2b side or 1000+ km trip,3630,0.576867,0.577139,0.000272,-0.000188,0.000755
+full,"2016-2019 (walk-forward, development)",AHL games with a 3-in-4 side,1128,0.577727,0.579227,0.0015,0.000592,0.002365
+full,"2016-2019 (walk-forward, development)",KHL games with |tz shift| >= 2 h,1061,0.533615,0.535271,0.001656,0.000328,0.002912
+full,2020-2026 (untouched for v4),ALL,53377,0.559851,0.559976,0.000125,4.5e-05,0.000207
+full,2020-2026 (untouched for v4),NHL,9689,0.573998,0.574296,0.000298,5.5e-05,0.00054
+full,2020-2026 (untouched for v4),AHL,7523,0.580954,0.581074,0.00012,-0.000114,0.000356
+full,2020-2026 (untouched for v4),KHL,5458,0.549033,0.549373,0.000339,-9e-06,0.000672
+full,2020-2026 (untouched for v4),Europe+other,30707,0.552139,0.552173,3.4e-05,-5.9e-05,0.000121
+full,2020-2026 (untouched for v4),AHL,7523,0.580954,0.581074,0.00012,-0.00011,0.000361
+full,2020-2026 (untouched for v4),AIHL,625,0.468396,0.468218,-0.000178,-0.001157,0.000789
+full,2020-2026 (untouched for v4),Czech Extraliga,2918,0.558311,0.558037,-0.000274,-0.000517,-3.4e-05
+full,2020-2026 (untouched for v4),Czech U20 Extraliga,2731,0.568436,0.568708,0.000273,-1e-05,0.000561
+full,2020-2026 (untouched for v4),DEL,2733,0.564332,0.564105,-0.000227,-0.000439,-1e-05
+full,2020-2026 (untouched for v4),Denmark Metal Ligaen,1700,0.554594,0.554565,-2.9e-05,-0.000319,0.000255
+full,2020-2026 (untouched for v4),Finland U20 SM-sarja,2983,0.565236,0.565467,0.000231,-5.5e-05,0.00054
+full,2020-2026 (untouched for v4),HockeyAllsvenskan,2807,0.566957,0.566992,3.5e-05,-0.000222,0.000287
+full,2020-2026 (untouched for v4),Jastar Hokei Ligasy,2003,0.488351,0.489027,0.000676,0.000206,0.001162
+full,2020-2026 (untouched for v4),KHL,5458,0.549033,0.549373,0.000339,-1.4e-05,0.000682
+full,2020-2026 (untouched for v4),Kazakhstan Pro Hokei Ligasy,2150,0.522496,0.522774,0.000278,-0.000222,0.000787
+full,2020-2026 (untouched for v4),Latvia Premjerliga,1084,0.469302,0.469325,2.3e-05,-0.000448,0.000484
+full,2020-2026 (untouched for v4),Liiga,3481,0.567606,0.567538,-6.8e-05,-0.000369,0.000228
+full,2020-2026 (untouched for v4),NHL,9085,0.573587,0.573848,0.000262,1.9e-05,0.000515
+full,2020-2026 (untouched for v4),NHL Preseason,604,0.580178,0.581027,0.000849,-4.2e-05,0.001765
+full,2020-2026 (untouched for v4),SHL,2797,0.572265,0.572167,-9.8e-05,-0.000376,0.000174
+full,2020-2026 (untouched for v4),Swiss National League,2695,0.568031,0.567893,-0.000138,-0.000418,0.000127
+full,2020-2026 (untouched for v4),NHL games with a b2b side or 1000+ km trip,5703,0.572615,0.57314,0.000525,0.000199,0.000854
+full,2020-2026 (untouched for v4),AHL games with a 3-in-4 side,1602,0.578132,0.578064,-6.8e-05,-0.000617,0.00049
+full,2020-2026 (untouched for v4),KHL games with |tz shift| >= 2 h,2025,0.547107,0.548159,0.001053,0.000387,0.001759
+min,"2016-2019 (walk-forward, development)",ALL,31012,0.559754,0.559773,1.9e-05,-4e-06,4.4e-05
+min,"2016-2019 (walk-forward, development)",NHL,5834,0.574334,0.574364,3e-05,-7.7e-05,0.000139
+min,"2016-2019 (walk-forward, development)",AHL,4824,0.576029,0.576085,5.5e-05,1.2e-05,0.0001
+min,"2016-2019 (walk-forward, development)",KHL,3436,0.530392,0.530436,4.4e-05,-5.7e-05,0.000146
+min,"2016-2019 (walk-forward, development)",Europe+other,16918,0.556049,0.556048,-1e-06,-8e-06,6e-06
+min,"2016-2019 (walk-forward, development)",AHL,4824,0.576029,0.576085,5.5e-05,1.1e-05,9.9e-05
+min,"2016-2019 (walk-forward, development)",AIHL,460,0.516547,0.516648,0.000102,-4.5e-05,0.000248
+min,"2016-2019 (walk-forward, development)",Czech Extraliga,1785,0.557279,0.557278,-1e-06,-7e-06,5e-06
+min,"2016-2019 (walk-forward, development)",Czech U20 Extraliga,1782,0.565944,0.565937,-7e-06,-2e-05,7e-06
+min,"2016-2019 (walk-forward, development)",DEL,1638,0.570634,0.570636,2e-06,-7e-06,1.2e-05
+min,"2016-2019 (walk-forward, development)",Denmark Metal Ligaen,1088,0.559249,0.559263,1.4e-05,1e-06,2.7e-05
+min,"2016-2019 (walk-forward, development)",Finland U20 SM-sarja,1646,0.566855,0.56685,-5e-06,-2.8e-05,1.9e-05
+min,"2016-2019 (walk-forward, development)",HockeyAllsvenskan,1649,0.567956,0.567957,0.0,-1.2e-05,1.2e-05
+min,"2016-2019 (walk-forward, development)",KHL,3436,0.530392,0.530436,4.4e-05,-5.7e-05,0.00015
+min,"2016-2019 (walk-forward, development)",Kazakhstan Pro Hokei Ligasy,1263,0.515861,0.515827,-3.4e-05,-7.5e-05,5e-06
+min,"2016-2019 (walk-forward, development)",Latvia Premjerliga,536,0.503086,0.503088,2e-06,-4e-06,8e-06
+min,"2016-2019 (walk-forward, development)",Liiga,1985,0.551401,0.551388,-1.4e-05,-3.8e-05,1.1e-05
+min,"2016-2019 (walk-forward, development)",NHL,5409,0.573574,0.57359,1.7e-05,-9.3e-05,0.000126
+min,"2016-2019 (walk-forward, development)",NHL Preseason,425,0.584017,0.584216,0.0002,-0.000153,0.000547
+min,"2016-2019 (walk-forward, development)",SHL,1671,0.555327,0.555327,-0.0,-1.6e-05,1.5e-05
+min,"2016-2019 (walk-forward, development)",Swiss National League,1415,0.572388,0.572398,1e-05,-6e-06,2.7e-05
+min,"2016-2019 (walk-forward, development)",NHL games with a b2b side or 1000+ km trip,3630,0.576867,0.576869,2e-06,-0.000156,0.000155
+min,"2016-2019 (walk-forward, development)",AHL games with a 3-in-4 side,1128,0.577727,0.577813,8.6e-05,-6.7e-05,0.00024
+min,"2016-2019 (walk-forward, development)",KHL games with |tz shift| >= 2 h,1061,0.533615,0.533734,0.000119,-0.000202,0.000425
+min,2020-2026 (untouched for v4),ALL,53377,0.559851,0.559858,7e-06,-1.1e-05,2.7e-05
+min,2020-2026 (untouched for v4),NHL,9689,0.573998,0.57401,1.3e-05,-5.7e-05,8.2e-05
+min,2020-2026 (untouched for v4),AHL,7523,0.580954,0.580937,-1.7e-05,-6.5e-05,2.9e-05
+min,2020-2026 (untouched for v4),KHL,5458,0.549033,0.54907,3.6e-05,-7.3e-05,0.000143
+min,2020-2026 (untouched for v4),Europe+other,30707,0.552139,0.552145,6e-06,-3e-06,1.5e-05
+min,2020-2026 (untouched for v4),AHL,7523,0.580954,0.580937,-1.7e-05,-6.6e-05,3e-05
+min,2020-2026 (untouched for v4),AIHL,625,0.468396,0.468487,9.1e-05,-0.000151,0.000325
+min,2020-2026 (untouched for v4),Czech Extraliga,2918,0.558311,0.558311,-0.0,-1.4e-05,1.4e-05
+min,2020-2026 (untouched for v4),Czech U20 Extraliga,2731,0.568436,0.568443,7e-06,-7e-06,2.1e-05
+min,2020-2026 (untouched for v4),DEL,2733,0.564332,0.564334,2e-06,-2.2e-05,2.5e-05
+min,2020-2026 (untouched for v4),Denmark Metal Ligaen,1700,0.554594,0.554596,2e-06,-1.3e-05,1.8e-05
+min,2020-2026 (untouched for v4),Finland U20 SM-sarja,2983,0.565236,0.565235,-1e-06,-2.3e-05,2.1e-05
+min,2020-2026 (untouched for v4),HockeyAllsvenskan,2807,0.566957,0.566968,1.1e-05,-1.6e-05,3.8e-05
+min,2020-2026 (untouched for v4),Jastar Hokei Ligasy,2003,0.488351,0.48834,-1.1e-05,-5.5e-05,3.2e-05
+min,2020-2026 (untouched for v4),KHL,5458,0.549033,0.54907,3.6e-05,-7.6e-05,0.000149
+min,2020-2026 (untouched for v4),Kazakhstan Pro Hokei Ligasy,2150,0.522496,0.522546,4.9e-05,-7e-06,0.000106
+min,2020-2026 (untouched for v4),Latvia Premjerliga,1084,0.469302,0.469315,1.3e-05,-1.8e-05,4.5e-05
+min,2020-2026 (untouched for v4),Liiga,3481,0.567606,0.567626,2e-05,-6e-06,4.6e-05
+min,2020-2026 (untouched for v4),NHL,9085,0.573587,0.573598,1.2e-05,-5.7e-05,8.4e-05
+min,2020-2026 (untouched for v4),NHL Preseason,604,0.580178,0.580208,3e-05,-0.000168,0.000242
+min,2020-2026 (untouched for v4),SHL,2797,0.572265,0.572236,-2.9e-05,-6.9e-05,8e-06
+min,2020-2026 (untouched for v4),Swiss National League,2695,0.568031,0.568027,-4e-06,-2.1e-05,1.3e-05
+min,2020-2026 (untouched for v4),NHL games with a b2b side or 1000+ km trip,5703,0.572615,0.57263,1.5e-05,-8.3e-05,0.000119
+min,2020-2026 (untouched for v4),AHL games with a 3-in-4 side,1602,0.578132,0.578034,-9.8e-05,-0.000224,2.8e-05
+min,2020-2026 (untouched for v4),KHL games with |tz shift| >= 2 h,2025,0.547107,0.547226,0.00012,-0.000151,0.000394

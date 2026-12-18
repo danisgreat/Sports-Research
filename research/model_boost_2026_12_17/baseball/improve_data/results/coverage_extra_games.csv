@@ -1,0 +1,17 @@
+comp,season,stage,source,games
+CPBL,2020,PLAYOFF,flashscore_cache_owner_override,7
+CPBL,2020,REG,flashscore_cache_owner_override,240
+CPBL,2021,PLAYOFF,flashscore_cache_owner_override,4
+CPBL,2021,REG,flashscore_cache_owner_override,300
+CPBL,2022,PLAYOFF,flashscore_cache_owner_override,7
+CPBL,2022,REG,flashscore_cache_owner_override,300
+CPBL,2023,PLAYOFF,flashscore_cache_owner_override,10
+CPBL,2023,REG,flashscore_cache_owner_override,300
+CPBL,2024,PLAYOFF,flashscore_cache_owner_override,8
+CPBL,2024,REG,flashscore_cache_owner_override,360
+CPBL,2025,PLAYOFF,flashscore_cache_owner_override,9
+CPBL,2025,REG,flashscore_cache_owner_override,360
+KBO,2021,PO,kbo_eng_scoreboard,12
+KBO,2021,REG,kbo_eng_scoreboard,720
+KBO,2022,PO,kbo_eng_scoreboard,16
+KBO,2022,REG,kbo_eng_scoreboard,710

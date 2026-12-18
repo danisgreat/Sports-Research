@@ -1,0 +1,406 @@
+team,valid_from,valid_to,lat,lon,tz,geonames_id,city,cc,source
+Abbotsford Canucks,,,49.05798,-122.25257,America/Vancouver,5881791,Abbotsford,CA,geonames cities1000
+Bakersfield Condors,,,35.37329,-119.01871,America/Los_Angeles,5325738,Bakersfield,US,geonames cities1000
+Belleville Senators,,,44.16682,-77.38277,America/Toronto,5897884,Belleville,CA,geonames cities1000
+Binghamton Black Bears,,,42.09869,-75.91797,America/New_York,5109177,Binghamton,US,geonames cities1000
+Bridgeport Islanders,,,41.17923,-73.18945,America/New_York,5282804,Bridgeport,US,geonames cities1000
+Calgary Wranglers,,,51.05011,-114.08529,America/Edmonton,5913490,Calgary,CA,geonames cities1000
+Charlotte Checkers,,,35.22709,-80.84313,America/New_York,4460243,Charlotte,US,geonames cities1000
+Chicago Wolves,,,41.99531,-87.88451,America/Chicago,4908179,Rosemont,US,geonames cities1000
+Cleveland Monsters,,,41.4995,-81.69541,America/New_York,5150529,Cleveland,US,geonames cities1000
+Coachella Valley Firebirds,,,33.72255,-116.37697,America/Los_Angeles,5380626,Palm Desert,US,geonames cities1000
+Colorado Eagles,,,40.39776,-105.07498,America/Denver,5579368,Loveland,US,geonames cities1000
+Grand Rapids Griffins,,,42.96336,-85.66809,America/Detroit,4994358,Grand Rapids,US,geonames cities1000
+Hamilton Hammers,,,43.25011,-79.84963,America/Toronto,5969782,Hamilton,CA,geonames cities1000
+Hartford Wolf Pack,,,41.76371,-72.68509,America/New_York,4835797,Hartford,US,geonames cities1000
+Henderson Silver Knights,,,36.0397,-114.98194,America/Los_Angeles,5505411,Henderson,US,geonames cities1000
+Hershey Bears,,,40.28592,-76.65025,America/New_York,5193342,Hershey,US,geonames cities1000
+Houston Aeros,,,29.76328,-95.36327,America/Chicago,4699066,Houston,US,geonames cities1000
+Iowa Wild,,,41.60054,-93.60911,America/Chicago,4853828,Des Moines,US,geonames cities1000
+Laval Rocket,,,45.56995,-73.692,America/Toronto,6050610,Laval,CA,geonames cities1000
+Lehigh Valley Phantoms,,,40.60843,-75.49018,America/New_York,5178127,Allentown,US,geonames cities1000
+Manitoba Moose,,,49.8844,-97.14704,America/Winnipeg,6183235,Winnipeg,CA,geonames cities1000
+Milwaukee Admirals,,,43.0389,-87.90647,America/Chicago,5263045,Milwaukee,US,geonames cities1000
+Ontario Reign,,,34.06334,-117.65089,America/Los_Angeles,5379439,Ontario,US,geonames cities1000
+Peoria Rivermen,,,40.69365,-89.58899,America/Chicago,4905687,Peoria,US,geonames cities1000
+Providence Bruins,,,41.82399,-71.41283,America/New_York,5224151,Providence,US,geonames cities1000
+Rochester Americans,,,43.15478,-77.61556,America/New_York,5134086,Rochester,US,geonames cities1000
+Rockford IceHogs,,,42.27113,-89.094,America/Chicago,4907959,Rockford,US,geonames cities1000
+San Diego Gulls,,,32.71571,-117.16472,America/Los_Angeles,5391811,San Diego,US,geonames cities1000
+San Jose Barracuda,,,37.33939,-121.89496,America/Los_Angeles,5392171,San Jose,US,geonames cities1000
+Springfield Falcons,,,42.10148,-72.58981,America/New_York,4951788,Springfield,US,geonames cities1000
+Springfield Thunderbirds,,,42.10148,-72.58981,America/New_York,4951788,Springfield,US,geonames cities1000
+Syracuse Crunch,,,43.04812,-76.14742,America/New_York,5140405,Syracuse,US,geonames cities1000
+Texas Stars,,,30.5052,-97.82029,America/Chicago,4679867,Cedar Park,US,geonames cities1000
+Toronto Marlies,,,43.65333,-79.38389,America/Toronto,6167865,Toronto,CA,geonames cities1000
+Tucson Roadrunners,,,32.22174,-110.92648,America/Phoenix,5318313,Tucson,US,geonames cities1000
+Utica Comets,,,43.1009,-75.23266,America/New_York,5142056,Utica,US,geonames cities1000
+Wilkes-Barre/Scranton,,,41.24591,-75.88131,America/New_York,5219488,Wilkes-Barre,US,geonames cities1000
+Adelaide,,,-34.92866,138.59863,Australia/Adelaide,2078025,Adelaide,AU,geonames cities1000
+Brisbane Lightning,,,-27.46794,153.02809,Australia/Brisbane,2174003,Brisbane,AU,geonames cities1000
+CBR Brave,,,-35.28346,149.12807,Australia/Sydney,2172517,Canberra,AU,geonames cities1000
+Canberra,,,-35.28346,149.12807,Australia/Sydney,2172517,Canberra,AU,geonames cities1000
+Central Coast Rhinos,,,-33.4244,151.34399,Australia/Sydney,2164849,Gosford,AU,geonames cities1000
+Gold Coast,,,-28.00029,153.43088,Australia/Brisbane,2165087,Gold Coast,AU,geonames cities1000
+Melbourne Ice,,,-37.814,144.96332,Australia/Melbourne,2158177,Melbourne,AU,geonames cities1000
+Melbourne Mustangs,,,-37.814,144.96332,Australia/Melbourne,2158177,Melbourne,AU,geonames cities1000
+Newcastle,,,-32.92953,151.7801,Australia/Sydney,2155472,Newcastle,AU,geonames cities1000
+Perth,,,-31.95224,115.8614,Australia/Perth,2063523,Perth,AU,geonames cities1000
+Sydney Bears,,,-33.86785,151.20732,Australia/Sydney,2147714,Sydney,AU,geonames cities1000
+Sydney Ice Dogs,,,-33.91938,150.92588,Australia/Sydney,2159851,Liverpool,AU,geonames cities1000
+Ceske Budejovice,,,48.97447,14.47434,Europe/Prague,3077916,České Budějovice,CZ,geonames cities1000
+Chomutov,,,50.46048,13.41779,Europe/Prague,3077685,Chomutov,CZ,geonames cities1000
+Jihlava,,,49.3961,15.59124,Europe/Prague,3074199,Jihlava,CZ,geonames cities1000
+Karlovy Vary,,,50.23271,12.87117,Europe/Prague,3073803,Karlovy Vary,CZ,geonames cities1000
+Kladno,,,50.14734,14.10285,Europe/Prague,3073699,Kladno,CZ,geonames cities1000
+Kometa Brno,,,49.19522,16.60796,Europe/Prague,3078610,Brno,CZ,geonames cities1000
+Liberec,,,50.76711,15.05619,Europe/Prague,3071961,Liberec,CZ,geonames cities1000
+Litvinov,,,50.6042,13.61812,Europe/Prague,3071665,Litvínov,CZ,geonames cities1000
+Mlada Boleslav,,,50.41135,14.90318,Europe/Prague,3070544,Mladá Boleslav,CZ,geonames cities1000
+Mountfield HK,,,50.20923,15.83277,Europe/Prague,3074967,Hradec Králové,CZ,geonames cities1000
+Olomouc,,,49.59552,17.25175,Europe/Prague,3069011,Olomouc,CZ,geonames cities1000
+Pardubice,,,50.04075,15.77659,Europe/Prague,3068582,Pardubice,CZ,geonames cities1000
+Plzen,,,49.74747,13.37759,Europe/Prague,3068160,Pilsen,CZ,geonames cities1000
+Slavia Prague,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+Sparta Prague,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+Trinec,,,49.67763,18.67078,Europe/Prague,3064000,Třinec,CZ,geonames cities1000
+Usti nad Labem,,,50.6607,14.03227,Europe/Prague,3063548,Ústí nad Labem,CZ,geonames cities1000
+Vitkovice,,,49.83465,18.28204,Europe/Prague,3068799,Ostrava,CZ,geonames cities1000
+Vsetin,,,49.33871,17.99619,Europe/Prague,3062339,Vsetín,CZ,geonames cities1000
+Zlin,,,49.22645,17.67065,Europe/Prague,3061370,Zlín,CZ,geonames cities1000
+J Chomutov,,,50.46048,13.41779,Europe/Prague,3077685,Chomutov,CZ,geonames cities1000
+J Chrudim,,,49.95109,15.79558,Europe/Prague,3077539,Chrudim,CZ,geonames cities1000
+J Havlíčkův Brod,,,49.6069,15.57937,Europe/Prague,3075919,Havlíčkův Brod,CZ,geonames cities1000
+J Havířov,,,49.77984,18.43688,Europe/Prague,3075921,Havířov,CZ,geonames cities1000
+J Hradec Králové,,,50.20923,15.83277,Europe/Prague,3074967,Hradec Králové,CZ,geonames cities1000
+J Jihlava,,,49.3961,15.59124,Europe/Prague,3074199,Jihlava,CZ,geonames cities1000
+J Karlovy Vary,,,50.23271,12.87117,Europe/Prague,3073803,Karlovy Vary,CZ,geonames cities1000
+J Kladno,,,50.14734,14.10285,Europe/Prague,3073699,Kladno,CZ,geonames cities1000
+J Kobra Praha,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+J Kometa Brno,,,49.19522,16.60796,Europe/Prague,3078610,Brno,CZ,geonames cities1000
+J Kralupy nad Vltavou,,,50.24107,14.31149,Europe/Prague,3072929,Kralupy nad Vltavou,CZ,geonames cities1000
+J Liberec,,,50.76711,15.05619,Europe/Prague,3071961,Liberec,CZ,geonames cities1000
+J Litomyšl,,,49.86809,16.31298,Europe/Prague,3071675,Litomyšl,CZ,geonames cities1000
+J Litvínov,,,50.6042,13.61812,Europe/Prague,3071665,Litvínov,CZ,geonames cities1000
+J Mladá Boleslav,,,50.41135,14.90318,Europe/Prague,3070544,Mladá Boleslav,CZ,geonames cities1000
+J Olomouc,,,49.59552,17.25175,Europe/Prague,3069011,Olomouc,CZ,geonames cities1000
+J Pardubice,,,50.04075,15.77659,Europe/Prague,3068582,Pardubice,CZ,geonames cities1000
+J Poruba,,,49.83465,18.28204,Europe/Prague,3068799,Ostrava,CZ,geonames cities1000
+J Písek,,,49.3088,14.1475,Europe/Prague,3068293,Písek,CZ,geonames cities1000
+J Přerov,,,49.45511,17.4509,Europe/Prague,3067580,Přerov,CZ,geonames cities1000
+J Rytíři Kladno,,,50.14734,14.10285,Europe/Prague,3073699,Kladno,CZ,geonames cities1000
+J Salzburg,,,47.79941,13.04399,Europe/Vienna,2766824,Salzburg,AT,geonames cities1000
+J Slavia Praha,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+J Sparta Praha,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+J Technika Brno,,,49.19522,16.60796,Europe/Prague,3078610,Brno,CZ,geonames cities1000
+J Třinec,,,49.67763,18.67078,Europe/Prague,3064000,Třinec,CZ,geonames cities1000
+J Vsetín,,,49.33871,17.99619,Europe/Prague,3062339,Vsetín,CZ,geonames cities1000
+J Vítkovice,,,49.83465,18.28204,Europe/Prague,3068799,Ostrava,CZ,geonames cities1000
+J Warriors Brno,,,49.19522,16.60796,Europe/Prague,3078610,Brno,CZ,geonames cities1000
+J Zlín,,,49.22645,17.67065,Europe/Prague,3061370,Zlín,CZ,geonames cities1000
+J Znojmo,,,48.8555,16.0488,Europe/Prague,3061344,Znojmo,CZ,geonames cities1000
+J Ústí nad Labem,,,50.6607,14.03227,Europe/Prague,3063548,Ústí nad Labem,CZ,geonames cities1000
+J České Budějovice,,,48.97447,14.47434,Europe/Prague,3077916,České Budějovice,CZ,geonames cities1000
+J Škoda Plzeň,,,49.74747,13.37759,Europe/Prague,3068160,Pilsen,CZ,geonames cities1000
+J Šumperk,,,49.96528,16.97061,Europe/Prague,3064673,Šumperk,CZ,geonames cities1000
+J Žďár nad Sázavou,,,49.56263,15.93924,Europe/Prague,3061695,Žďár nad Sázavou,CZ,geonames cities1000
+Adler Mannheim,,,49.4891,8.46694,Europe/Berlin,2873891,Mannheim,DE,geonames cities1000
+Augsburger Panther,,,48.37154,10.89851,Europe/Berlin,2954172,Augsburg,DE,geonames cities1000
+Bietigheim/Bissingen,,,48.94407,9.11755,Europe/Berlin,2949012,Bietigheim-Bissingen,DE,geonames cities1000
+Bremerhaven,,,53.55357,8.57553,Europe/Berlin,2944368,Bremerhaven,DE,geonames cities1000
+Dresdner Eislowen,,,51.05089,13.73832,Europe/Berlin,2935022,Dresden,DE,geonames cities1000
+Dusseldorf,,,51.22319,6.77927,Europe/Berlin,2934246,Düsseldorf,DE,geonames cities1000
+ERC Ingolstadt,,,48.76508,11.42372,Europe/Berlin,2895992,Ingolstadt,DE,geonames cities1000
+Eisbaren Berlin,,,52.52437,13.41053,Europe/Berlin,2950159,Berlin,DE,geonames cities1000
+Frankfurt Lowen,,,50.11552,8.68417,Europe/Berlin,2925533,Frankfurt am Main,DE,geonames cities1000
+Grizzly Wolfsburg,,,52.4236,10.77597,Europe/Berlin,2806654,Wolfsburg,DE,geonames cities1000
+Hamburg Freezers,,,53.55073,9.99302,Europe/Berlin,2911298,Hamburg,DE,geonames cities1000
+Hannover Scorpions,,,52.37052,9.73322,Europe/Berlin,2910831,Hannover,DE,geonames cities1000
+Iserlohn Roosters,,,51.37547,7.70281,Europe/Berlin,2895669,Iserlohn,DE,geonames cities1000
+Kolner,,,50.93333,6.95,Europe/Berlin,2886242,Köln,DE,geonames cities1000
+Krefeld Pinguine,,,51.33645,6.55381,Europe/Berlin,2884509,Krefeld,DE,geonames cities1000
+Munchen,,,48.13743,11.57549,Europe/Berlin,2867714,Munich,DE,geonames cities1000
+Nurnberg Ice Tigers,,,49.45421,11.07752,Europe/Berlin,2861650,Nuremberg,DE,geonames cities1000
+Schwenninger,,,48.06226,8.49358,Europe/Berlin,2817220,Villingen-Schwenningen,DE,geonames cities1000
+Straubing Tigers,,,48.88126,12.57385,Europe/Berlin,2826099,Straubing,DE,geonames cities1000
+Aalborg,,,57.048,9.9187,Europe/Copenhagen,2624886,Aalborg,DK,geonames cities1000
+Copenhagen,,,55.67594,12.56553,Europe/Copenhagen,2618425,Copenhagen,DK,geonames cities1000
+Esbjerg,,,55.47028,8.45187,Europe/Copenhagen,2622447,Esbjerg,DK,geonames cities1000
+Frederikshavn,,,57.44073,10.53661,Europe/Copenhagen,2621927,Frederikshavn,DK,geonames cities1000
+Gentofte,,,55.75238,12.5745,Europe/Copenhagen,2623188,Charlottenlund,DK,geonames cities1000
+Herlev,,,55.72366,12.43998,Europe/Copenhagen,2620431,Herlev,DK,geonames cities1000
+Herning Blue Fox,,,56.13615,8.97662,Europe/Copenhagen,2620425,Herning,DK,geonames cities1000
+Hvidovre,,,55.64297,12.47708,Europe/Copenhagen,2619528,Hvidovre,DK,geonames cities1000
+Odense Bulldogs,,,55.39594,10.38831,Europe/Copenhagen,2615876,Odense,DK,geonames cities1000
+Rodovre Mighty Bulls,,,55.68062,12.45373,Europe/Copenhagen,2614600,Rødovre,DK,geonames cities1000
+Rungsted,,,55.88098,12.50111,Europe/Copenhagen,2619856,Hørsholm,DK,geonames cities1000
+Sonderjyske Ishockey,,,55.24639,9.30603,Europe/Copenhagen,2610075,Vojens,DK,geonames cities1000
+Assat U20,,,61.48072,21.78518,Europe/Helsinki,640999,Pori,FI,geonames cities1000
+Blues,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+HIFK,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+HPK,,,60.99596,24.46434,Europe/Helsinki,659180,Hämeenlinna,FI,geonames cities1000
+Hameenlinna U20,,,60.99596,24.46434,Europe/Helsinki,659180,Hämeenlinna,FI,geonames cities1000
+Hokki U20,,,64.22728,27.72846,Europe/Helsinki,654899,Kajaani,FI,geonames cities1000
+IFK Helsinki U20,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+Ilves,,,61.49911,23.78712,Europe/Helsinki,634963,Tampere,FI,geonames cities1000
+Ilves U20,,,61.49911,23.78712,Europe/Helsinki,634963,Tampere,FI,geonames cities1000
+JYP,,,62.24147,25.72088,Europe/Helsinki,655194,Jyväskylä,FI,geonames cities1000
+JoKP,,,62.60118,29.76316,Europe/Helsinki,655808,Joensuu,FI,geonames cities1000
+Jokerit,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+Jokerit U20,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+Jukurit,,,61.68857,27.27227,Europe/Helsinki,646005,Mikkeli,FI,geonames cities1000
+Jukurit U20,,,61.68857,27.27227,Europe/Helsinki,646005,Mikkeli,FI,geonames cities1000
+Jyvaskyla U20,,,62.24147,25.72088,Europe/Helsinki,655194,Jyväskylä,FI,geonames cities1000
+K-Espoo,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+K-Vantaa,,,60.29414,25.04099,Europe/Helsinki,632453,Vantaa,FI,geonames cities1000
+K-Vantaa U20,,,60.29414,25.04099,Europe/Helsinki,632453,Vantaa,FI,geonames cities1000
+KalPa,,,62.89238,27.67703,Europe/Helsinki,650224,Kuopio,FI,geonames cities1000
+KalPa U20,,,62.89238,27.67703,Europe/Helsinki,650224,Kuopio,FI,geonames cities1000
+Karhu-Kissat U20,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+Karpat U20,,,65.01236,25.46816,Europe/Helsinki,643492,Oulu,FI,geonames cities1000
+Kettera U20,,,61.17185,28.75242,Europe/Helsinki,656688,Imatra,FI,geonames cities1000
+Kiekko-Espoo U20,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+Kiekko-Espoo U20 B,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+KooKoo,,,60.86667,26.7,Europe/Helsinki,650859,Kouvola,FI,geonames cities1000
+KooKoo U20,,,60.86667,26.7,Europe/Helsinki,650859,Kouvola,FI,geonames cities1000
+Koovee U20,,,61.49911,23.78712,Europe/Helsinki,634963,Tampere,FI,geonames cities1000
+Kärpät,,,65.01236,25.46816,Europe/Helsinki,643492,Oulu,FI,geonames cities1000
+Lukko,,,61.12724,21.51127,Europe/Helsinki,639734,Rauma,FI,geonames cities1000
+Lukko U20,,,61.12724,21.51127,Europe/Helsinki,639734,Rauma,FI,geonames cities1000
+Pelicans,,,60.98267,25.66151,Europe/Helsinki,649360,Lahti,FI,geonames cities1000
+Pelicans Lahti U20,,,60.98267,25.66151,Europe/Helsinki,649360,Lahti,FI,geonames cities1000
+Red Bull Salzburg,,,47.79941,13.04399,Europe/Vienna,2766824,Salzburg,AT,geonames cities1000
+RoKi U20,,,66.49897,25.68867,Europe/Helsinki,638936,Rovaniemi,FI,geonames cities1000
+SaPKo U20,,,61.8699,28.87999,Europe/Helsinki,637292,Savonlinna,FI,geonames cities1000
+SaiPa,,,61.05871,28.18871,Europe/Helsinki,648900,Lappeenranta,FI,geonames cities1000
+SaiPa U20,,,61.05871,28.18871,Europe/Helsinki,648900,Lappeenranta,FI,geonames cities1000
+Salzburg U20,,,47.79941,13.04399,Europe/Vienna,2766824,Salzburg,AT,geonames cities1000
+Sport,,,63.096,21.61577,Europe/Helsinki,632978,Vaasa,FI,geonames cities1000
+TPS,,,60.45148,22.26869,Europe/Helsinki,633679,Turku,FI,geonames cities1000
+TPS U20,,,60.45148,22.26869,Europe/Helsinki,633679,Turku,FI,geonames cities1000
+TUTO U20,,,60.45148,22.26869,Europe/Helsinki,633679,Turku,FI,geonames cities1000
+Tappara,,,61.49911,23.78712,Europe/Helsinki,634963,Tampere,FI,geonames cities1000
+Tappara U20,,,61.49911,23.78712,Europe/Helsinki,634963,Tampere,FI,geonames cities1000
+Vaasan Sport U20,,,63.096,21.61577,Europe/Helsinki,632978,Vaasa,FI,geonames cities1000
+Ässät,,,61.48072,21.78518,Europe/Helsinki,640999,Pori,FI,geonames cities1000
+AIK,,,59.32938,18.06871,Europe/Stockholm,2673730,Stockholm,SE,geonames cities1000
+Almtuna,,,59.85882,17.63889,Europe/Stockholm,2666199,Uppsala,SE,geonames cities1000
+Asploven,,,65.83549,24.13676,Europe/Stockholm,605859,Haparanda,SE,geonames cities1000
+BIK Karlskoga,,,59.32667,14.52386,Europe/Stockholm,2701715,Karlskoga,SE,geonames cities1000
+Boden,,,65.82518,21.68864,Europe/Stockholm,606531,Boden,SE,geonames cities1000
+Boras,,,57.72101,12.9401,Europe/Stockholm,2720501,Borås,SE,geonames cities1000
+Borlange,,,60.4858,15.43714,Europe/Stockholm,2720383,Borlänge,SE,geonames cities1000
+Brynas,,,60.67452,17.14174,Europe/Stockholm,2712414,Gävle,SE,geonames cities1000
+Djurgarden,,,59.32938,18.06871,Europe/Stockholm,2673730,Stockholm,SE,geonames cities1000
+HV 71,,,57.78145,14.15618,Europe/Stockholm,2702979,Jönköping,SE,geonames cities1000
+Huddinge,,,59.23705,17.98192,Europe/Stockholm,2704620,Huddinge,SE,geonames cities1000
+Hudiksvall,,,61.72744,17.10558,Europe/Stockholm,2704613,Hudiksvall,SE,geonames cities1000
+IF Bjorkloven,,,63.82842,20.25972,Europe/Stockholm,602150,Umeå,SE,geonames cities1000
+KRIF hockey,,,,,,,,SE,unknown (home town not verified: left unknown)
+Kalmar,,,56.66157,16.36163,Europe/Stockholm,2702261,Kalmar,SE,geonames cities1000
+Karlskrona,,,56.16156,15.58661,Europe/Stockholm,2701713,Karlskrona,SE,geonames cities1000
+Kristianstad,,,56.03129,14.15242,Europe/Stockholm,2699310,Kristianstad,SE,geonames cities1000
+Leksand,,,60.7303,14.99994,Europe/Stockholm,2696650,Leksand,SE,geonames cities1000
+Malmo,,,55.60587,13.00073,Europe/Stockholm,2692969,Malmö,SE,geonames cities1000
+Modo,,,63.29091,18.71525,Europe/Stockholm,2686469,Örnsköldsvik,SE,geonames cities1000
+Mora,,,61.00704,14.54316,Europe/Stockholm,2691400,Mora,SE,geonames cities1000
+Nybro,,,56.74461,15.90714,Europe/Stockholm,2687902,Nybro,SE,geonames cities1000
+Olofstroms,,,56.2773,14.53402,Europe/Stockholm,2687062,Olofström,SE,geonames cities1000
+Orebro,,,59.27412,15.2066,Europe/Stockholm,2686657,Örebro,SE,geonames cities1000
+Oskarshamn,,,57.26455,16.44837,Europe/Stockholm,2686162,Oskarshamn,SE,geonames cities1000
+Ostersund,,,63.1792,14.63566,Europe/Stockholm,2685750,Östersund,SE,geonames cities1000
+Pantern,,,55.60587,13.00073,Europe/Stockholm,2692969,Malmö,SE,geonames cities1000
+Pitea,,,65.31717,21.47944,Europe/Stockholm,603570,Piteå,SE,geonames cities1000
+Rogle,,,56.2428,12.86219,Europe/Stockholm,2725901,Ängelholm,SE,geonames cities1000
+Sodertalje,,,59.19554,17.62525,Europe/Stockholm,2676176,Södertälje,SE,geonames cities1000
+Sundsvall,,,62.39129,17.3063,Europe/Stockholm,2670781,Sundsvall,SE,geonames cities1000
+Timra,,,62.48654,17.32613,Europe/Stockholm,2669047,Timrå,SE,geonames cities1000
+Tingsryd,,,56.5247,14.97902,Europe/Stockholm,2669019,Tingsryd,SE,geonames cities1000
+Tranas,,,58.03717,14.9782,Europe/Stockholm,2667628,Tranås,SE,geonames cities1000
+Troja/Ljungby,,,56.83324,13.94082,Europe/Stockholm,2694560,Ljungby,SE,geonames cities1000
+Vasby,,,59.51839,17.91128,Europe/Stockholm,2666238,Upplands Väsby,SE,geonames cities1000
+Vasteras,,,59.61617,16.55276,Europe/Stockholm,2664454,Västerås,SE,geonames cities1000
+Vastervik,,,57.7584,16.63733,Europe/Stockholm,2664203,Västervik,SE,geonames cities1000
+Vaxjo,,,56.87767,14.80906,Europe/Stockholm,2663536,Växjö,SE,geonames cities1000
+Vimmerby,,,57.66588,15.85515,Europe/Stockholm,2662881,Vimmerby,SE,geonames cities1000
+Visby/Roma,,,57.64089,18.29602,Europe/Stockholm,2662689,Visby,SE,geonames cities1000
+Vita Hasten,,,58.59419,16.1826,Europe/Stockholm,2688368,Norrköping,SE,geonames cities1000
+Farjestad,,,59.3793,13.50357,Europe/Stockholm,2701680,Karlstad,SE,geonames cities1000
+Frolunda,,,57.70716,11.96679,Europe/Stockholm,2711537,Gothenburg,SE,geonames cities1000
+Linkoping,,,58.41086,15.62157,Europe/Stockholm,2694762,Linköping,SE,geonames cities1000
+Lulea,,,65.58415,22.15465,Europe/Stockholm,604490,Luleå,SE,geonames cities1000
+Skelleftea,,,64.75067,20.95279,Europe/Stockholm,602913,Skellefteå,SE,geonames cities1000
+Almaty,,,43.25249,76.9115,Asia/Almaty,1526384,Almaty,KZ,geonames cities1000
+Aqtobe,,,50.27969,57.20718,Asia/Aqtobe,610611,Aktobe,KZ,geonames cities1000
+Aqtóbe,,,50.27969,57.20718,Asia/Aqtobe,610611,Aktobe,KZ,geonames cities1000
+Aktobe,,,50.27969,57.20718,Asia/Aqtobe,610611,Aktobe,KZ,geonames cities1000
+Arlan,,,53.28414,69.39364,Asia/Almaty,1522203,Kokshetau,KZ,geonames cities1000
+Astana,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Barys,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Barys-Jas,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Gornyak,,,52.97244,63.11055,Asia/Qostanay,1519843,Rudnyy,KZ,geonames cities1000
+Jas Batyr,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Munaishy,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Qarmet,,,50.05197,72.95497,Asia/Almaty,1518262,Temirtau,KZ,geonames cities1000
+Qulager,,,54.87343,69.15065,Asia/Almaty,1520172,Petropavl,KZ,geonames cities1000
+Kulager,,,54.87343,69.15065,Asia/Almaty,1520172,Petropavl,KZ,geonames cities1000
+Qyran,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Sunqar,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Tashkent Select,,,41.26465,69.21627,Asia/Tashkent,1512569,Tashkent,UZ,geonames cities1000
+Temirtaý,,,50.05197,72.95497,Asia/Almaty,1518262,Temirtau,KZ,geonames cities1000
+Temirtau,,,50.05197,72.95497,Asia/Almaty,1518262,Temirtau,KZ,geonames cities1000
+Torpedo,,,49.97143,82.60586,Asia/Almaty,1520316,Öskemen,KZ,geonames cities1000
+Altay Torpedo,,,49.97143,82.60586,Asia/Almaty,1520316,Öskemen,KZ,geonames cities1000
+Turan tigers,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Yastreby,,,,,,,,KZ,unknown (home town not verified: left unknown)
+Beibarys Atyrau,,,47.1048,51.88427,Asia/Atyrau,610529,Atyrau,KZ,geonames cities1000
+Berkut Karaganda,,,49.80187,73.10211,Asia/Almaty,609655,Karagandy,KZ,geonames cities1000
+Gornyak Rudny,,,52.97244,63.11055,Asia/Qostanay,1519843,Rudnyy,KZ,geonames cities1000
+HC Astana,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Humo,,,41.26465,69.21627,Asia/Tashkent,1512569,Tashkent,UZ,geonames cities1000
+Humo 2,,,41.26465,69.21627,Asia/Tashkent,1512569,Tashkent,UZ,geonames cities1000
+Karaganda,,,49.80187,73.10211,Asia/Almaty,609655,Karagandy,KZ,geonames cities1000
+Kokshetau,,,53.28414,69.39364,Asia/Almaty,1522203,Kokshetau,KZ,geonames cities1000
+Nomad Astana,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Pavlodar,,,52.27601,76.96881,Asia/Almaty,1520240,Pavlodar,KZ,geonames cities1000
+SHKO Oskemen,,,49.97143,82.60586,Asia/Almaty,1520316,Öskemen,KZ,geonames cities1000
+Snezhnye Barsy,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Арлан (Кокшетау),,,53.28414,69.39364,Asia/Almaty,1522203,Kokshetau,KZ,geonames cities1000
+Арыстан (Темиртау),,,50.05197,72.95497,Asia/Almaty,1518262,Temirtau,KZ,geonames cities1000
+Барыс-2 (Астана),,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Бейбарыс (Атырау),,,47.1048,51.88427,Asia/Atyrau,610529,Atyrau,KZ,geonames cities1000
+Горняк (Рудный),,,52.97244,63.11055,Asia/Qostanay,1519843,Rudnyy,KZ,geonames cities1000
+Иртыш (Павлодар),,,52.27601,76.96881,Asia/Almaty,1520240,Pavlodar,KZ,geonames cities1000
+Казцинк-Торпедо-2 (Усть-Каменогорск),,,49.97143,82.60586,Asia/Almaty,1520316,Öskemen,KZ,geonames cities1000
+Сарыарка (Караганда),,,49.80187,73.10211,Asia/Almaty,609655,Karagandy,KZ,geonames cities1000
+Сарыарка-2 (Караганда),,,49.80187,73.10211,Asia/Almaty,609655,Karagandy,KZ,geonames cities1000
+ХК Алматы (Алматы),,,43.25249,76.9115,Asia/Almaty,1526384,Almaty,KZ,geonames cities1000
+ХК Астана (Астана),,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+Atlant Mytishi,,,55.91099,37.72964,Europe/Moscow,523812,Mytishchi,RU,geonames cities1000
+Avangard Omsk,,2018-08-01,54.99244,73.36859,Asia/Omsk,1496153,Omsk,RU,geonames cities1000
+Avangard Omsk,2018-08-01,2022-10-01,55.79479,37.94794,Europe/Moscow,579464,Balashikha,RU,geonames cities1000
+Avangard Omsk,2022-10-01,,54.99244,73.36859,Asia/Omsk,1496153,Omsk,RU,geonames cities1000
+Bars Kazan,,,55.78874,49.12214,Europe/Moscow,551487,Kazan,RU,geonames cities1000
+Barys Astana,,,51.1801,71.44598,Asia/Almaty,1526273,Astana,KZ,geonames cities1000
+CSKA Moscow,,,55.75204,37.61781,Europe/Moscow,524901,Moscow,RU,geonames cities1000
+Cherepovets,,,59.13333,37.9,Europe/Moscow,569223,Cherepovets,RU,geonames cities1000
+Dinamo Minsk,,,53.90019,27.56653,Europe/Minsk,625144,Minsk,BY,geonames cities1000
+Dinamo Riga,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Donbass,,,48.023,37.80224,Europe/Kyiv,709717,Donetsk,UA,geonames cities1000
+Dynamo Moscow,,,55.75204,37.61781,Europe/Moscow,524901,Moscow,RU,geonames cities1000
+HC Lev,,,49.06144,20.29798,Europe/Bratislava,723846,Poprad,SK,geonames cities1000
+HC Yugra,,,61.00187,69.02728,Asia/Yekaterinburg,1503772,Khanty-Mansiysk,RU,geonames cities1000
+Khabarovsk,,,48.46204,135.0971,Asia/Vladivostok,2022890,Khabarovsk,RU,geonames cities1000
+Lada,,,53.5303,49.3461,Europe/Samara,482283,Tolyatti,RU,geonames cities1000
+Lev Prague,,,50.08804,14.42076,Europe/Prague,3067696,Prague,CZ,geonames cities1000
+Lokomotiv Yaroslavl,,,57.62987,39.87368,Europe/Moscow,468902,Yaroslavl,RU,geonames cities1000
+Magnitogorsk,,,53.39808,59.0066,Asia/Yekaterinburg,532288,Magnitogorsk,RU,geonames cities1000
+Medvescak Zagreb,,,45.81444,15.97798,Europe/Zagreb,3186886,Zagreb,HR,geonames cities1000
+Metallurg Novokuznetsk,,,53.75752,87.13599,Asia/Novokuznetsk,1496990,Novokuznetsk,RU,geonames cities1000
+Nizhny Novgorod,,,56.32867,44.00205,Europe/Moscow,520555,Nizhniy Novgorod,RU,geonames cities1000
+Niznekamsk,,,55.63794,51.81502,Europe/Moscow,521118,Nizhnekamsk,RU,geonames cities1000
+Novosibirsk,,,55.02259,82.93175,Asia/Novosibirsk,1496747,Novosibirsk,RU,geonames cities1000
+SKA St. Petersburg,,,59.93863,30.31413,Europe/Moscow,498817,Saint Petersburg,RU,geonames cities1000
+Salavat Ufa,,,54.74306,55.96779,Asia/Yekaterinburg,479561,Ufa,RU,geonames cities1000
+Shanghai,,,,,,,,CN,"unknown (Kunlun Red Star / Shanghai Dragons: home city changed several times (Beijing, Shanghai, Mytishchi, St Petersburg); left unknown)"
+Slovan Bratislava,,,48.14816,17.10674,Europe/Bratislava,3060972,Bratislava,SK,geonames cities1000
+Sochi,,,43.59699,39.72477,Europe/Moscow,491422,Sochi,RU,geonames cities1000
+Spartak Moscow,,,55.75204,37.61781,Europe/Moscow,524901,Moscow,RU,geonames cities1000
+Tractor Chelyabinsk,,,55.1611,61.42877,Asia/Yekaterinburg,1508291,Chelyabinsk,RU,geonames cities1000
+Vityaz Balashikha,,2013-08-01,55.14552,37.46193,Europe/Moscow,569591,Chekhov,RU,geonames cities1000
+Vityaz Balashikha,2013-08-01,2018-08-01,55.42419,37.55472,Europe/Moscow,508101,Podolsk,RU,geonames cities1000
+Vityaz Balashikha,2018-08-01,,55.79479,37.94794,Europe/Moscow,579464,Balashikha,RU,geonames cities1000
+Vladivostok,,,43.10562,131.87353,Asia/Vladivostok,2013348,Vladivostok,RU,geonames cities1000
+Yekaterinburg,,,56.85733,60.61529,Asia/Yekaterinburg,1486209,Yekaterinburg,RU,geonames cities1000
+DHK Latgale,,,55.88333,26.53333,Europe/Riga,460413,Daugavpils,LV,geonames cities1000
+Dinamo Juniors,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Elektrēnu Energija,,,54.78544,24.66302,Europe/Vilnius,599602,Elektrėnai,LT,geonames cities1000
+Energija Elektrenai,,,54.78544,24.66302,Europe/Vilnius,599602,Elektrėnai,LT,geonames cities1000
+HC Panter,,,59.43696,24.75353,Europe/Tallinn,588409,Tallinn,EE,geonames cities1000
+HK Dinaburga,,,55.88333,26.53333,Europe/Riga,460413,Daugavpils,LV,geonames cities1000
+HK Juniors,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+HK Olimp,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+HK Ozolnieki/MONARCH,,,56.68986,23.7761,Europe/Riga,456954,Ozolnieki,LV,geonames cities1000
+HS Riga,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+HS Riga99/ HK Tukums,,,56.96764,23.15554,Europe/Riga,454768,Tukums,LV,geonames cities1000
+HS Rīga/LSPA,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Jurmala HASC,,,56.968,23.77038,Europe/Riga,459201,Jūrmala,LV,geonames cities1000
+Kaunas City,,,54.90156,23.90909,Europe/Vilnius,598316,Kaunas,LT,geonames cities1000
+Kurbads,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Kyiv Capitals,,,50.45466,30.5238,Europe/Kyiv,703448,Kyiv,UA,geonames cities1000
+Lido,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Liepaja,,,56.50474,21.01085,Europe/Riga,457954,Liepāja,LV,geonames cities1000
+Liepajas Metalurgs II,,,56.50474,21.01085,Europe/Riga,457954,Liepāja,LV,geonames cities1000
+Liepājas Metalurgs 2,,,56.50474,21.01085,Europe/Riga,457954,Liepāja,LV,geonames cities1000
+Mogo,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Ogre/Saga,,,56.8162,24.61401,Europe/Riga,457065,Ogre,LV,geonames cities1000
+Ozolnieki,,,56.68986,23.7761,Europe/Riga,456954,Ozolnieki,LV,geonames cities1000
+Prizma/IHS,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Prizma/Pardaugava,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Punks Vilnius,,,54.68916,25.2798,Europe/Vilnius,593116,Vilnius,LT,geonames cities1000
+Riga 96,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Riga Prizma,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Riga Prizma II,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+SK Rīga 96,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+SMScredit.lv,,,56.946,24.10589,Europe/Riga,456172,Riga,LV,geonames cities1000
+Zemgale,,,56.65,23.71278,Europe/Riga,459279,Jelgava,LV,geonames cities1000
+Zemgale Jelgava,,,56.65,23.71278,Europe/Riga,459279,Jelgava,LV,geonames cities1000
+Espoo,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+Hameenlinna,,,60.99596,24.46434,Europe/Helsinki,659180,Hämeenlinna,FI,geonames cities1000
+IFK Helsinki,,,60.16952,24.93545,Europe/Helsinki,658225,Helsinki,FI,geonames cities1000
+Assat,,,61.48072,21.78518,Europe/Helsinki,640999,Pori,FI,geonames cities1000
+Karpat,,,65.01236,25.46816,Europe/Helsinki,643492,Oulu,FI,geonames cities1000
+Kiekko-Espoo,,,60.2052,24.6522,Europe/Helsinki,660158,Espoo,FI,geonames cities1000
+TPS Turku,,,60.45148,22.26869,Europe/Helsinki,633679,Turku,FI,geonames cities1000
+Vaasan Sport,,,63.096,21.61577,Europe/Helsinki,632978,Vaasa,FI,geonames cities1000
+Ajoie,,,47.41728,7.07573,Europe/Zurich,2659171,Porrentruy,CH,geonames cities1000
+Ambri-Piotta,,,46.52855,8.61189,Europe/Zurich,2661830,Airolo,CH,geonames cities1000
+Bern,,,46.94809,7.44744,Europe/Zurich,2661552,Bern,CH,geonames cities1000
+Biel,,,47.13713,7.24608,Europe/Zurich,2661513,Biel/Bienne,CH,geonames cities1000
+Davos,,,46.80429,9.83723,Europe/Zurich,2661039,Davos,CH,geonames cities1000
+EHC Kloten,,,47.45152,8.58491,Europe/Zurich,2660127,Kloten,CH,geonames cities1000
+Fribourg,,,46.80237,7.15128,Europe/Zurich,2660718,Fribourg,CH,geonames cities1000
+La Chaux-de-Fonds,,,47.09993,6.82586,Europe/Zurich,2660076,La Chaux-de-Fonds,CH,geonames cities1000
+Langenthal,,,47.21526,7.79607,Europe/Zurich,2660034,Langenthal,CH,geonames cities1000
+Langnau Tigers,,,46.93936,7.78738,Europe/Zurich,2660032,Langnau,CH,geonames cities1000
+Lausanne,,,46.516,6.63282,Europe/Zurich,2659994,Lausanne,CH,geonames cities1000
+Lugano,,,46.01008,8.96004,Europe/Zurich,2659836,Lugano,CH,geonames cities1000
+Rapperswil-Jona,,,47.22557,8.82228,Europe/Zurich,2659099,Rapperswil,CH,geonames cities1000
+Servette,,,46.20222,6.14569,Europe/Zurich,2660646,Geneva,CH,geonames cities1000
+Visp,,,46.2937,7.88149,Europe/Zurich,2658112,Visp,CH,geonames cities1000
+Zug,,,47.17242,8.51745,Europe/Zurich,2657908,Zug,CH,geonames cities1000
+Zurich,,,47.36667,8.55,Europe/Zurich,2657896,Zürich,CH,geonames cities1000
+Anaheim Ducks,,,33.808,-117.877,America/Los_Angeles,,,US/CA,edge.py ARENA
+Arizona Coyotes,,,33.532,-112.261,America/Phoenix,,,US/CA,edge.py ARENA
+Boston Bruins,,,42.366,-71.062,America/New_York,,,US/CA,edge.py ARENA
+Buffalo Sabres,,,42.875,-78.876,America/New_York,,,US/CA,edge.py ARENA
+Calgary Flames,,,51.037,-114.052,America/Edmonton,,,US/CA,edge.py ARENA
+Carolina Hurricanes,,,35.803,-78.722,America/New_York,,,US/CA,edge.py ARENA
+Chicago Blackhawks,,,41.881,-87.674,America/Chicago,,,US/CA,edge.py ARENA
+Colorado Avalanche,,,39.749,-105.008,America/Denver,,,US/CA,edge.py ARENA
+Columbus Blue Jackets,,,39.969,-83.006,America/New_York,,,US/CA,edge.py ARENA
+Dallas Stars,,,32.79,-96.81,America/Chicago,,,US/CA,edge.py ARENA
+Detroit Red Wings,,,42.341,-83.055,America/New_York,,,US/CA,edge.py ARENA
+Edmonton Oilers,,,53.547,-113.498,America/Edmonton,,,US/CA,edge.py ARENA
+Florida Panthers,,,26.158,-80.326,America/New_York,,,US/CA,edge.py ARENA
+Los Angeles Kings,,,34.043,-118.267,America/Los_Angeles,,,US/CA,edge.py ARENA
+Minnesota Wild,,,44.945,-93.101,America/Chicago,,,US/CA,edge.py ARENA
+Montreal Canadiens,,,45.496,-73.569,America/Toronto,,,US/CA,edge.py ARENA
+Nashville Predators,,,36.159,-86.778,America/Chicago,,,US/CA,edge.py ARENA
+New Jersey Devils,,,40.734,-74.171,America/New_York,,,US/CA,edge.py ARENA
+New York Islanders,,,40.717,-73.726,America/New_York,,,US/CA,edge.py ARENA
+New York Rangers,,,40.75,-73.993,America/New_York,,,US/CA,edge.py ARENA
+Ottawa Senators,,,45.297,-75.927,America/Toronto,,,US/CA,edge.py ARENA
+Philadelphia Flyers,,,39.901,-75.172,America/New_York,,,US/CA,edge.py ARENA
+Pittsburgh Penguins,,,40.439,-79.989,America/New_York,,,US/CA,edge.py ARENA
+San Jose Sharks,,,37.333,-121.901,America/Los_Angeles,,,US/CA,edge.py ARENA
+Seattle Kraken,,,47.622,-122.354,America/Los_Angeles,,,US/CA,edge.py ARENA
+St. Louis Blues,,,38.627,-90.203,America/Chicago,,,US/CA,edge.py ARENA
+Tampa Bay Lightning,,,27.943,-82.452,America/New_York,,,US/CA,edge.py ARENA
+Toronto Maple Leafs,,,43.643,-79.379,America/Toronto,,,US/CA,edge.py ARENA
+Utah Mammoth,,,40.768,-111.901,America/Denver,,,US/CA,edge.py ARENA
+Vancouver Canucks,,,49.278,-123.109,America/Vancouver,,,US/CA,edge.py ARENA
+Vegas Golden Knights,,,36.103,-115.178,America/Los_Angeles,,,US/CA,edge.py ARENA
+Washington Capitals,,,38.898,-77.021,America/New_York,,,US/CA,edge.py ARENA
+Winnipeg Jets,2011-07-01,,49.893,-97.144,America/Winnipeg,,,US/CA,edge.py ARENA
+Winnipeg Jets,,2011-07-01,33.757,-84.396,America/New_York,,Atlanta,US,edge.py ATLANTA

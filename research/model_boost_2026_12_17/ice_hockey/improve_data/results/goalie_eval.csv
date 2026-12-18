@@ -1,0 +1,21 @@
+subset,candidate,reference,metric,games,ll_candidate,ll_reference,diff,lo95,hi95
+all evaluated games,v4+goalie_ann,v4,"mean ll, 7 events",4405,0.630582,0.630653,-7.1e-05,-0.000255,0.000114
+all evaluated games,v4+goalie_ann,v4,"ll, home win (margin > -0.5)",4405,0.66985,0.669893,-4.3e-05,-0.000378,0.000298
+all evaluated games,v4+goalie_pred,v4,"mean ll, 7 events",4405,0.630644,0.630653,-1e-05,-0.000121,0.000101
+all evaluated games,v4+goalie_pred,v4,"ll, home win (margin > -0.5)",4405,0.669912,0.669893,1.9e-05,-0.000189,0.000227
+all evaluated games,v4+goalie_act,v4,"mean ll, 7 events",4405,0.630558,0.630653,-9.5e-05,-0.000284,9.6e-05
+all evaluated games,v4+goalie_act,v4,"ll, home win (margin > -0.5)",4405,0.669728,0.669893,-0.000165,-0.000511,0.000182
+all evaluated games,v4+goalie_ann,v4+goalie_pred,"mean ll, 7 events",4405,0.630582,0.630644,-6.1e-05,-0.000262,0.000139
+all evaluated games,v4+goalie_ann,v4+goalie_pred,"ll, home win (margin > -0.5)",4405,0.66985,0.669912,-6.2e-05,-0.000431,0.00031
+all evaluated games,v4+goalie_act,v4+goalie_ann,"mean ll, 7 events",4405,0.630558,0.630582,-2.4e-05,-0.000117,7.1e-05
+all evaluated games,v4+goalie_act,v4+goalie_ann,"ll, home win (margin > -0.5)",4405,0.669728,0.66985,-0.000122,-0.0003,5.5e-05
+announced starter differs from schedule-predicted (either side),v4+goalie_ann,v4,"mean ll, 7 events",2684,0.63116,0.631183,-2.4e-05,-0.0003,0.000254
+announced starter differs from schedule-predicted (either side),v4+goalie_ann,v4,"ll, home win (margin > -0.5)",2684,0.673709,0.673742,-3.4e-05,-0.000541,0.000476
+announced starter differs from schedule-predicted (either side),v4+goalie_pred,v4,"mean ll, 7 events",2684,0.63123,0.631183,4.7e-05,-9.8e-05,0.000197
+announced starter differs from schedule-predicted (either side),v4+goalie_pred,v4,"ll, home win (margin > -0.5)",2684,0.673803,0.673742,6e-05,-0.000219,0.000335
+announced starter differs from schedule-predicted (either side),v4+goalie_act,v4,"mean ll, 7 events",2684,0.631101,0.631183,-8.2e-05,-0.000354,0.000192
+announced starter differs from schedule-predicted (either side),v4+goalie_act,v4,"ll, home win (margin > -0.5)",2684,0.673476,0.673742,-0.000266,-0.000763,0.000236
+announced starter differs from schedule-predicted (either side),v4+goalie_ann,v4+goalie_pred,"mean ll, 7 events",2684,0.63116,0.63123,-7.1e-05,-0.000393,0.000255
+announced starter differs from schedule-predicted (either side),v4+goalie_ann,v4+goalie_pred,"ll, home win (margin > -0.5)",2684,0.673709,0.673803,-9.4e-05,-0.000691,0.000506
+announced starter differs from schedule-predicted (either side),v4+goalie_act,v4+goalie_ann,"mean ll, 7 events",2684,0.631101,0.63116,-5.9e-05,-0.000174,5.6e-05
+announced starter differs from schedule-predicted (either side),v4+goalie_act,v4+goalie_ann,"ll, home win (margin > -0.5)",2684,0.673476,0.673709,-0.000233,-0.000466,-6e-06
