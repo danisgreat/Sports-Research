@@ -229,3 +229,94 @@ or `predict(game, contracts, as_of=None)` with the dicts from `ml.one_chat_ops.p
 - **Surface can be unknown.** It is unknown when the competition text is generic ("ATP Challenger Tour", "ITF M25") and the event cannot be found. The model then uses the tour-average serve level, and the basis says so.
 - **Name matching can be ambiguous.** Short register names ("Te", "Karma N") are matched by surname and initials. When there is ambiguity the most recently active player is used, and the basis says so.
 - **Rating-only model.** No injuries, lineups, or ranking points beyond the ratings. Odds are never read, stored or used.
+
+## Closing-line test (18 December 2026)
+
+The owner agreed on 18 December 2026 that historical closing prices may be used to **evaluate** the models. Nothing in this test fits, tunes or selects the model: `full_ixcal`, its parameters and every result above are unchanged. Code: `closing.py` (`download`, `join`, `predict`, `test`; it can be re-run). Results: `results/closing_line_test.csv` and `results/closing_line_summary.csv`. Raw price files and the per-game joined table are private (`~/sports_private_data/model_boost_2026_12_17/tennis/closing/`); no per-game prices are in Git.
+
+### What could and could not be tested
+
+- **Games handicap and total games, the model's own markets: not tested.** On 18 Dec 2026 I searched GitHub, Kaggle listings and the web for a public archive of closing games-handicap or total-games lines and found none. The only sources were paid odds APIs and hosted scrapers, and OddsPortal pages, which were not fetched. So there is no closing games line, and **no closing-line MAE against the model's games MAE**.
+- **Match winner: tested.** The test compares tennis-data.co.uk closing match odds with the model's own P(match win). The notes for those odds say they are "the most recent before play starts". The probability comes from the same exact point-game-set chain, with the same stage-2 and stage-3 fold, that gives the games distribution. This is a check on the model's player-strength signal, not on its handicap and total pricing.
+- **Sources.** tennis-data.co.uk itself answered with a Cloudflare block ("Sorry, you have been blocked") and was not retried. Its robots file also names AI agents. Its yearly workbooks were taken instead from two public third-party GitHub copies, labelled as a workaround and pinned to commits:
+  - ATP 2016-2026 (to 29 Aug 2026): `levysimon/tennis-elo-project`.
+  - WTA 2016-2026 (to 27 Jun 2026): `DanielTomaro13/Tennis-Modelling`.
+
+  The ATP 2016-2025 files in the two copies are byte-identical (SHA-256), and the 1,466 overlapping 2026 rows agree. Pinnacle prices are missing for almost all 2026 matches in the workbooks, so for 2026 the OddsPortal average is used.
+
+### Join and out-of-time rule
+
+- **Matching.** Each workbook row was matched to the results table by tour and player pair, with an explicit alias table in `closing.py` for nine players whose names are spelled differently or changed (for example Gavrilova → Saville, Kozlova → Baindl, Sanders → Hunter). The date rule depends on the table row:
+  - Match-dated rows must agree within ±1 day.
+  - Tournament-dated rows must fall inside the tournament window.
+
+  The winner had to agree.
+- **Match rate.** 51,617 of 51,709 workbook rows (99.82%) were matched: 40,476 on the match date and 11,141 on the tournament window. On matched rows the game counts agree in 99.89%. The 92 unmatched rows are scattered at 1-4 per event. Every unmatched competition-season is listed in `closing_line_summary.csv` (section `unmatched_competition_season`).
+- **Out-of-time predictions.** The stored fold predictions hold games probabilities but not P(match win). P(match win) was therefore recomputed with the model's own walk-forward code: for each test year, that year's fold (stage-2 theta and stage-3 weights, fitted on matches known by 1 January), applied to the strictly chronological stage-1 features. Two checks:
+  - The same code reproduces the stored fold P(margin > k) exactly (max difference 3e-16).
+  - P(win) read from the lattice agrees with the exact chain of `predict.py` within 0.0006 (304 rows checked).
+- **Test set: 49,542 completed matches in the walk-forward test set, 2016-2026.** Left out: 1,902 retirements and walkovers (the model covers completed matches only), and the remaining matched rows outside the fold test set.
+
+### Results
+
+**The market is clearly better than the model, and the model adds nothing to the closing price.**
+
+| competition | games | Brier model | Brier market (Pinnacle, margin removed) | model − market (95% CI) | log loss model / market |
+|---|---|---|---|---|---|
+| all | 49,542 | 0.2091 | 0.2014 | +0.0077 (+0.0071, +0.0083) | 0.604 / 0.586 |
+| ATP | 25,990 | 0.2094 | 0.2005 | +0.0089 (+0.0079, +0.0099) | 0.605 / 0.584 |
+| WTA | 23,552 | 0.2089 | 0.2025 | +0.0064 (+0.0055, +0.0073) | 0.604 / 0.589 |
+
+The market's Brier score is better in every competition and in every year from 2016 to 2026 (`by_year` section).
+
+In a logistic regression of the result on logit(market) and logit(model), the model's coefficient is −0.003 (s.e. 0.029). Once the closing price is known, the model carries no further information.
+
+**Hit rate of the model's side (p > 0.5), with Wilson 95% intervals.**
+
+| threshold | n | hit rate | Wilson 95% | market favourite, same games |
+|---|---|---|---|---|
+| \|p−0.5\| ≥ 0 | 49,542 | 66.6% | 66.2-67.0% | 68.2% |
+| ≥ 0.03 | 43,623 | 68.6% | 68.2-69.0% | 69.8% |
+| ≥ 0.05 | 39,768 | 70.0% | 69.5-70.4% | 70.9% |
+| ≥ 0.08 | 34,191 | 72.2% | 71.7-72.6% | 72.9% |
+
+These hit rates are far above 52.38%, but **52.38% is not the break-even for match odds**: favourites are priced short. On the same games the market favourite wins more often than the model's pick.
+
+**Betting at closing prices.** The "value side" is the side where the model's probability is above the market's. Bets are flat stakes, and the intervals are game bootstraps.
+
+| bets where \|p − q\| ≥ | n | hit rate | mean break-even of the prices | return at Pinnacle close (95% CI) |
+|---|---|---|---|---|
+| 0 | 45,995 | 41.4% | 42.9% | **−5.2%** (−6.5%, −3.9%) |
+| 0.03 | 31,424 | 38.7% | 40.0% | −5.2% (−6.8%, −3.6%) |
+| 0.05 | 22,966 | 36.8% | 38.4% | −6.1% (−8.0%, −4.2%) |
+| 0.08 | 13,421 | 34.8% | 36.6% | −6.3% (−8.8%, −3.8%) |
+
+- At other prices, for the bets with |p − q| ≥ 0, the return is:
+  - −9.7% at the OddsPortal average closing price.
+  - −9.5% at the Bet365 closing price.
+  - −2.2% (−3.6%, −0.9%) even at the best available closing price, which is an optimistic price.
+- Betting every side at Pinnacle would return −4.2%, and the Pinnacle margin averages 2.6%. The model's value bets do worse than that, and they get worse as the claimed edge grows.
+- 69% of the value bets are on the market underdog, at a return of −6.3%. The model is less extreme than the closing price, and the market is right more often.
+- No competition shows a return above zero with an interval above zero. The best cases have intervals well across zero:
+  - ATP Masters 1000: +0.5% (−3.8%, +5.0%).
+  - The two Tour Finals: about 150-200 matches each.
+
+**Calibration, as a reference.** Pinnacle's margin-free probabilities are well calibrated, with a slight favourite-longshot pattern: 0.069 predicted against 0.042 observed in the lowest decile, and 0.931 against 0.957 in the highest. The model is also calibrated but less sharp (deciles in `closing_line_summary.csv`).
+
+**Monte Carlo.** 5,912,124,000 bootstrap resample draws: 10,000 resamples of the Pinnacle bet sets, 2,000 for the other books, and 2,000 paired resamples per competition for the Brier difference. They are not added to `results/simulation.json`, so the existing results stay untouched.
+
+### Verdict
+
+- On about 49,500 tour-level matches from 2016 to 2026, the model's match-winner probabilities are honest and calibrated, but they are clearly worse than the closing price. Its Brier score is about 0.008 worse in every competition and every year, and once the closing price is known the model adds nothing.
+- Backing the side the model likes better than the market loses 5-6% at Pinnacle closing prices, more than betting at random. It loses even at the best price on the market.
+- This says the model's player-strength signal does not know more than the tour-level closing market. It does not directly test the games handicap and total-games markets the model is built for, because no public closing games-line archive could be found. The handicap and total test therefore remains open.
+- The result should temper expectations for those markets: their prices rest on the same player-strength view, so there is no evidence of an edge.
+
+### Something to check in the data (not changed here)
+
+In `data.py`, a round named "QF" starts with "Q", so tour quarter-finals get the qualifying level labels TQ, GQ, CHQ and W125Q. In the join, 4,464 tour quarter-finals carried TQ and 332 Slam quarter-finals carried GQ.
+
+- For tour events this changes nothing, because TQ and T share level group 2.
+- Slam quarter-finals, however, get level group 2 instead of 3. They therefore miss the Slam interaction terms and use the tour stage-3 group.
+
+This should be fixed in a later model round, which needs a refit. It was not touched here, because the model is frozen for this test.

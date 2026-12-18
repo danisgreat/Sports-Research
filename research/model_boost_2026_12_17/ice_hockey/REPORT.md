@@ -309,3 +309,190 @@ Private folder (`~/sports_private_data/model_boost_2026_12_17/ice_hockey/`):
 - earlier-version metrics.
 
 Order of the full rebuild: `python3 -I data.py`, then `validate.py tune`, `walk`, `export`, `mc`, `book`, `blend`.
+
+## Closing-line test (18 December 2026)
+
+The owner allowed historical closing lines and prices on 18 December 2026, for evaluation only. The model above
+(v4) was not changed: no parameter, rating, calibration or choice depends on these prices. `closing.py` downloads,
+joins and tests; raw price files and the per-game joined table stay private in
+`~/sports_private_data/model_boost_2026_12_17/ice_hockey/closing/`. Only the summary tables
+`results/closing_line_test.csv` and `results/closing_line_summary.csv` are in the repository.
+
+### Sources
+
+| source | what | seasons used | status |
+|---|---|---|---|
+| sportsbookreviewsonline.com NHL archive (original source, HTML tables) | closing moneyline, a puck line with its price, closing total with its price | 2015-16 to 2022-23 (2022-23 stops on 27 Nov 2022) | used |
+| Hugging Face `minmaxxxer/nhl-closing-odds-2025-26` and `minmaxxxer/nhl-odds-2026-27` (CC-BY-4.0) | **labelled workaround**: a third party's median of ~20 bookmakers' no-vig closing probabilities (moneyline, puck line, total). There are no raw prices. | 2025-26, 2026-27 to 13 Dec 2026 | used, reported separately |
+| data.mendeley.com dataset 5mygfmbjsj (NHL 2026-27 moneyline) | no-vig closing win probability | - | the file sits behind a Cloudflare challenge: not bypassed, not used |
+| aussportsbetting.com | - | - | Cloudflare challenge: not attempted, as instructed |
+| Betfair data hub, Kaggle, GitHub | - | - | no hockey closing file found (GitHub only has paid 20-row samples) |
+| KHL, SHL, Liiga, DEL and the other European leagues | - | - | no free public closing-line set found. **Only the NHL is tested.** |
+
+- **Coverage gap.** There are no lines for 2023-24, 2024-25 or 2022-23 after 27 November.
+- **SBR's puck line.** SBR gives a single puck-line column. It is treated as the closing puck line.
+- **Which row is the over.** SBR prints one total price per row. The visitor row carries the over price. Two checks
+  agree on this:
+  - the implied P(over) on that row is 0.526 at lines of 5 or less and 0.481 at lines of 7 or more;
+  - it correlates positively with the over outcome.
+- **SBR's mean two-way overround:** moneyline 2.9%, puck line 3.6%, total 4.4%.
+
+### Matching
+
+- **Rule.** A source game matches a results-table game when the two teams agree (through an explicit alias table)
+  and the date agrees within ±1 day (US local date vs UTC). The final score must also agree.
+- **Match rate:**
+  - SBR: 9,254 of 9,258 games (99.96%);
+  - Hugging Face: 1,924 of 1,924.
+- **Unmatched games.** All 4 had the team and date found but a different score: 1 in 2016-17, 2 in 2021 and 1 in
+  2021-22. No competition-season has an unmatched game for any other reason.
+- **Games excluded.** 558 matched games from October-December 2015 are left out. The rating settings were tuned on
+  2012-2015, so these games are not out of time.
+- **Games tested, all in the NHL:**
+  - SBR, 2016 to November 2022: 8,696 games;
+  - Hugging Face, October 2025 to December 2026: 1,924 games;
+  - in all, 10,620 games.
+
+### Out-of-time predictions
+
+- **How each game is predicted.** Each game uses the model's own walk-forward code: ratings from results dated
+  before the game's UTC date (`model.rate`), and the calibration refitted on 1 January of the game's year from
+  earlier years (`walk_cals.pkl`, written by `validate.py walk`).
+- **No missing folds.** No fold prediction was missing, and no refit was needed.
+- **Check against the stored fold predictions.** The full margin and total distributions recomputed here match
+  `fold_predictions.csv.gz`. The largest difference is 1e-16 in P(home win) and in P(over 5.5), and 2e-15 goals in
+  the mean total.
+- **Covering a line.** P(side covers) comes from the model's own final-score distribution, overtime and shootout
+  included. Integer totals have the push probability taken out, so the probability is P(side wins | no push).
+
+### Results: the model's side
+
+The "model's side" is the side with p > 0.5. Intervals are 95% intervals.
+
+- **Hit rate:**
+  - Wilson interval;
+  - game bootstrap (one bet per game and market).
+- **Return:**
+  - flat stakes;
+  - game bootstrap.
+- **SBR:** return at the closing prices.
+- **Hugging Face:** return at the fair no-vig price, which is *before* any bookmaker margin. The last column takes
+  off a typical 4.5% two-way overround.
+
+**The 52.38% break-even (-110) applies only to totals.** Puck lines and moneylines are priced far from -110. For
+them the honest bar is the column "break-even at the prices", the mean of 1/price over the sides taken.
+
+SBR, 2016-2022 (closing prices):
+
+| market | edge >= | bets | decided | hit rate % | Wilson 95% | game bootstrap 95% | break-even at the prices % | return % | return 95% |
+|---|---|---|---|---|---|---|---|---|---|
+| HANDICAP (puck line) | 0.00 | 8695 | 8695 | 64.5 | 63.4-65.5 | 63.4-65.4 | 66.6 | -3.1 | -4.6 to -1.6 |
+| HANDICAP (puck line) | 0.03 | 8510 | 8510 | 64.7 | 63.6-65.7 | 63.6-65.7 | 66.9 | -3.2 | -4.7 to -1.7 |
+| HANDICAP (puck line) | 0.05 | 8324 | 8324 | 64.8 | 63.8-65.8 | 63.8-65.8 | 67.2 | -3.4 | -5.0 to -1.9 |
+| HANDICAP (puck line) | 0.08 | 7898 | 7898 | 65.5 | 64.5-66.6 | 64.5-66.6 | 67.7 | -3.0 | -4.6 to -1.5 |
+| TOTAL | 0.00 | 8696 | 8092 | 52.7 | 51.6-53.8 | 51.6-53.8 | 53.6 | -1.4 | -3.3 to 0.5 |
+| TOTAL | 0.03 | 5177 | 4758 | 54.0 | 52.6-55.5 | 52.6-55.4 | 54.2 | -0.1 | -2.6 to 2.3 |
+| TOTAL | 0.05 | 3082 | 2794 | 55.1 | 53.3-57.0 | 53.3-57.0 | 54.7 | 1.1 | -2.0 to 4.2 |
+| TOTAL | 0.08 | 1012 | 886 | 55.6 | 52.3-58.9 | 52.4-58.9 | 55.4 | 0.9 | -4.3 to 6.1 |
+| WINNER (moneyline) | 0.00 | 8696 | 8696 | 58.6 | 57.6-59.6 | 57.6-59.6 | 59.7 | -1.9 | -3.7 to -0.1 |
+| WINNER (moneyline) | 0.03 | 6601 | 6601 | 60.7 | 59.5-61.9 | 59.5-61.9 | 61.7 | -1.7 | -3.6 to 0.2 |
+| WINNER (moneyline) | 0.05 | 5166 | 5166 | 62.6 | 61.3-63.9 | 61.3-63.9 | 63.3 | -1.1 | -3.2 to 1.1 |
+| WINNER (moneyline) | 0.08 | 3362 | 3362 | 65.5 | 63.8-67.1 | 63.9-67.1 | 65.6 | -0.1 | -2.6 to 2.4 |
+
+Hugging Face consensus, 2025-26 and 2026-27 (labelled workaround: no-vig probabilities, no prices):
+
+| market | edge >= | bets | decided | hit rate % | Wilson 95% | game bootstrap 95% | break-even at fair price % | return at fair price % | 95% | after a 4.5% overround %, 95% |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HANDICAP (puck line) | 0.00 | 1924 | 1924 | 65.5 | 63.3-67.6 | 63.4-67.6 | 62.7 | 4.2 | 0.8 to 7.6 | -0.3 (-3.5 to 3.0) |
+| HANDICAP (puck line) | 0.03 | 1856 | 1856 | 66.2 | 64.0-68.3 | 64.1-68.4 | 63.1 | 4.7 | 1.3 to 8.2 | 0.2 (-3.0 to 3.5) |
+| HANDICAP (puck line) | 0.05 | 1800 | 1800 | 66.4 | 64.2-68.6 | 64.2-68.7 | 63.4 | 4.6 | 1.1 to 8.0 | 0.1 (-3.2 to 3.4) |
+| HANDICAP (puck line) | 0.08 | 1633 | 1633 | 68.2 | 65.9-70.4 | 66.0-70.5 | 64.1 | 6.4 | 2.8 to 9.9 | 1.8 (-1.6 to 5.2) |
+| TOTAL | 0.00 | 1924 | 1867 | 51.0 | 48.8-53.3 | 48.8-53.3 | 51.2 | -0.6 | -4.8 to 3.7 | -4.9 (-8.9 to -0.8) |
+| TOTAL | 0.03 | 822 | 803 | 49.4 | 46.0-52.9 | 46.0-52.9 | 52.1 | -5.1 | -11.6 to 1.4 | -9.2 (-15.4 to -3.0) |
+| TOTAL | 0.05 | 343 | 333 | 51.9 | 46.6-57.3 | 46.6-57.3 | 52.4 | -1.0 | -10.9 to 8.8 | -5.3 (-14.8 to 4.1) |
+| TOTAL | 0.08 | 59 | 53 | 49.1 | 36.1-62.1 | 35.7-62.3 | 52.8 | -7.0 | -29.8 to 15.7 | -11.0 (-32.8 to 10.7) |
+| WINNER (moneyline) | 0.00 | 1924 | 1924 | 55.2 | 53.0-57.4 | 53.0-57.4 | 57.0 | -3.8 | -7.7 to 0.2 | -7.9 (-11.7 to -4.1) |
+| WINNER (moneyline) | 0.03 | 1471 | 1471 | 57.4 | 54.9-60.0 | 54.9-60.0 | 58.8 | -2.8 | -7.2 to 1.5 | -7.0 (-11.2 to -2.9) |
+| WINNER (moneyline) | 0.05 | 1171 | 1171 | 59.4 | 56.5-62.1 | 56.5-62.2 | 60.1 | -1.8 | -6.5 to 3.0 | -6.0 (-10.5 to -1.5) |
+| WINNER (moneyline) | 0.08 | 792 | 792 | 62.9 | 59.5-66.2 | 59.5-66.3 | 62.1 | 0.9 | -4.4 to 6.3 | -3.4 (-8.6 to 1.8) |
+
+- **Model-choice years vs untouched years (SBR, all model sides, return at closing prices):**
+
+  | market | 2016-2019 (model-choice years) | 2020-Nov 2022 (untouched) |
+  |---|---|---|
+  | puck line | -3.6% (-5.4 to -1.7) | -2.3% (-5.0 to +0.3) |
+  | totals | -1.2% (-3.6 to +1.2) | -1.7% (-4.8 to +1.5) |
+  | moneyline | -2.8% (-5.0 to -0.5) | -0.5% (-3.3 to +2.4) |
+
+- **Totals against the 52.38% bar.** On totals the model's side clears 52.38% (52.7%, and 54.0-55.6% at higher edges,
+  Wilson lower bounds 51.6-53.3%). But the sides the model takes are on average priced shorter than -110. The mean
+  break-even of the prices taken is 53.6-55.4% (about -116 to -124), and the return at those prices is -1.4% to +1.1%.
+  **The 52.38% comparison overstates totals.**
+- **Betting only where the model disagrees with the market.** A second strategy, in the full table, bets only where
+  the model's probability for a side exceeds the market's no-vig probability for it by at least the edge. It loses at
+  the closing prices on puck lines (-2.5%) and on moneylines (-2.4%), and it is about flat on totals (-1.1%).
+  - The single exception: SBR totals at a disagreement of 0.08 or more. That is 596 bets returning +9.0% (95%
+    -interval +1.2 to +16.7%).
+  - It is one slice of 48 (2 strategies × 3 markets × 4 edges × 2 sources).
+  - The same rule on the 2025-26 consensus totals returns -2.1% to -9.8%.
+  - Treat it as noise, not an edge.
+
+### The market as a forecast (the honest yardstick)
+
+Model against market on the same games, 2016-2026 decided games. The binary events are: home covers the puck line,
+over, and home wins. The difference interval comes from a game bootstrap.
+
+| source | market | games | Brier model | Brier market | model - market (95%) | log loss model | log loss market |
+|---|---|---|---|---|---|---|---|
+| SBR | puck line | 8694 | 0.2275 | 0.2259 | +0.0016 (+0.0006 to +0.0025) | 0.6474 | 0.6437 |
+| SBR | total | 8091 | 0.2493 | 0.2490 | +0.0003 (-0.0007 to +0.0013) | 0.6917 | 0.6911 |
+| SBR | moneyline | 8696 | 0.2390 | 0.2371 | +0.0018 (+0.0009 to +0.0028) | 0.6706 | 0.6669 |
+| HF consensus | puck line | 1924 | 0.2215 | 0.2217 | -0.0001 (-0.0019 to +0.0017) | 0.6347 | 0.6351 |
+| HF consensus | total | 1867 | 0.2507 | 0.2486 | +0.0021 (+0.0008 to +0.0035) | 0.6945 | 0.6903 |
+| HF consensus | moneyline | 1924 | 0.2429 | 0.2397 | +0.0032 (+0.0013 to +0.0051) | 0.6785 | 0.6719 |
+
+Lower Brier and log loss are better. The model is worse than the closing market on moneylines and puck lines in
+both sources, and the intervals exclude zero, except the 2025-26 consensus puck line, where the two tie. On totals the
+model ties the SBR market and is worse than the 2025-26 consensus.
+
+- **Mean absolute error of totals (SBR, 8,696 games):**
+  - closing total line: 1.807 goals;
+  - model mean: 1.816 goals;
+  - model median: 1.795 goals.
+
+  MAE favours an integer forecast (results are integers, and most lines end in .5), so this comparison only says that
+  the two are about equal.
+- **Mean totals.** The closing line averaged 5.72 goals against an actual 5.91, and the model averaged 5.86. A total
+  line is a median-like number, and its price carries the rest: lines sit below the mean because the total
+  distribution is right-skewed.
+- **No margin yardstick.** The NHL has no closing margin line: the puck line is ±1.5 in almost every game. The
+  moneyline Brier above is therefore the margin yardstick.
+- **Calibration** (`closing_line_summary.csv`, section calibration):
+  - The market is well calibrated in every decile with more than 500 games. The worst gap is 2-3 points in the
+    0.7-0.8 deciles.
+  - The model is over-confident on the puck line. Predicted 0.731 came out at 0.692, and predicted 0.275 came out at
+    0.302: the model overrates the +1.5 underdog's chance of covering.
+
+### Monte Carlo
+
+- 11,727,320,000 game-bootstrap draws (games × replicates; 20,000 replicates per interval) were used for the
+  closing-line intervals.
+- `results/simulation.json` is left unchanged, as this task adds only new files. The coordinator should add
+  these draws to the sport's total.
+
+### Verdict
+
+On 10,620 NHL games, the frozen model does not beat the closing market.
+
+- **SBR (real closing prices, 2016-2022):**
+  - flat bets on the model's side lose 3.1% on puck lines (interval -4.6 to -1.6%), 1.4% on totals (-3.3 to +0.5%)
+    and 1.9% on moneylines (-3.7 to -0.1%);
+  - no edge tier turns a loss into a gain whose interval is above zero;
+  - its probabilities are measurably worse than the market's on moneylines and puck lines, and only equal on totals.
+- **2025-26 and 2026-27 (third-party consensus):** the puck-line side looks good at fair prices (+4.2%). After a
+  normal bookmaker margin it is about break-even (-0.3%, interval -3.5 to +3.0%). Totals and moneylines lose.
+- **Hit rate against 52.38%.** Hit rates above 52.38% on puck lines and moneylines come from favourite-heavy pricing,
+  not from skill.
+- **Conclusion.** The model is a sound, well-calibrated rating model. On the NHL it is slightly less informed than
+  the closing line, and it should not be expected to beat closing prices.
+- **Other leagues.** For KHL, SHL, Liiga, DEL and the smaller leagues, no closing lines were available to test.

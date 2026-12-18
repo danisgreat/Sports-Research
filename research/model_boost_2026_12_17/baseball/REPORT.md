@@ -160,3 +160,127 @@ The run drew 155,067,000 samples (`results/simulation.json`):
 - **New-season predictions.** These apply the engine's between-season regression to ratings dated 15 December 2026. No roster or transfer information is used, and lineups and injuries are not modelled.
 - **Small competitions borrow pooled distribution parameters.** These are WBC, the Caribbean Series and CPBL, and their numbers are noisy.
 - **Parameter search ran on an earlier engine version.** The search on 2011-2015 was done before the last two distribution fixes, the exposure and calibration changes. The test seasons were never used to choose anything.
+
+## Closing-line test (18 December 2026)
+
+On 18 December 2026 the owner allowed historical closing lines and prices to be stored for testing only. They are never a model input, prior or selection criterion. The model, its parameters and every result above are unchanged. `closing.py` downloads the lines, joins them to games and runs the test. The raw prices and the per-game table stay private (`~/sports_private_data/model_boost_2026_12_17/baseball/closing/`); git holds only grouped tables: `results/closing_line_test.csv` and `results/closing_line_summary.csv`. The summary also carries the match rates, market calibration, the closing line as a forecast, a regression test and the ESPN cross-check.
+
+**Bottom line.** Against MLB closing lines the model loses. The market is the better forecaster in every family and in every source period, and betting the model's side at closing prices loses about 3.4% per bet. The model adds no statistically clear information to the closing price.
+
+### Sources (one per season), matching and leakage
+
+| Seasons | Source | Games tested |
+|---|---|---:|
+| 2010-2021 | sportsbookreviewsonline.com MLB archive workbooks: closing moneyline, closing total with prices, closing run line with prices from 2014 | 28,002 |
+| 2022 to 15 Aug 2025 | Workaround mirror, labelled: GitHub ArnavSaraogi/mlb-odds-scraper, release "dataset" (a scrape of sportsbookreview.com). Closing line is "currentLine"; one book per game, DraftKings in 99.6% of games | 8,793 |
+| 17 Aug 2025 to 2026 | ESPN core odds API, explicit `close` fields: ESPN BET in 2025, DraftKings in 2026. The ESPN site API is an owner override | 3,096 |
+
+- **aussportsbetting.com** answered HTTP 403 behind Cloudflare and its robots file disallows AI agents. It was not worked around.
+- **No public closing-line archive was found for any other competition:** NPB, KBO, CPBL, Triple-A IL and PCL, the Mexican League, the winter leagues and the WBC. Every non-MLB competition-season is therefore untested.
+
+**Matching.** Games were matched on date (±1 day) and an explicit team alias table, with the final score breaking doubleheader ties. Of the eligible MLB rows, 99.9-100% matched in every season. The unmatched rows were:
+
+- 4 tie-break or suspended games in the SBR files;
+- 1 game in 2023;
+- 31 spring-training games in 2025, which are not in the games table.
+
+Two All-Star Games had no team alias, which is expected.
+
+**In-play guard for the mirror.** The scrape caught some lines while the game was being played. A mirror row was dropped if:
+
+- its moneyline was beyond ±1000;
+- its run line was not ±1.5;
+- its total moved more than 1.5 runs from that book's opening; or
+- the no-vig moneyline moved more than 0.15 from that book's opening.
+
+This dropped 299 games. The 2021 overlap with SBR (2,384 games) shows the guard works:
+
+- **Flagged rows were in-play.** Their closing-total MAE was 1.54 runs, against 3.34 for SBR on the same games.
+- **Kept rows agreed with SBR.** The total was the same in 78% of games and within 0.5 runs in 98%. The median gap in moneyline probability was 0.007. MAE was 3.44 against 3.44.
+
+The ESPN closes were also checked against the mirror on 1-16 August 2025 (199 games):
+
+- scores agreed 100%;
+- the median gap in moneyline probability was 0.007;
+- the total was the same in 56% of games and within 0.5 runs in 90% (they are different books).
+
+**Out-of-time predictions only.** Every probability comes from the 17 December walk-forward fold means: ratings from games before the game day, and distribution parameters from the three previous seasons. 2010 had no stored fold, so `validate.run` was re-run for 2010 alone (private `folds_closing_extra.parquet`). P(side covers) and P(push) are computed exactly from each game's joint final-score distribution. The main variant uses the actual starters, which the closing market also knew. A rotation-average variant gives almost the same results.
+
+### Results, test seasons 2016-2026, MLB, actual starters
+
+"Model side" means the side with p > 0.5. The edge is |p − 0.5|. Intervals are Wilson 95%. The return is the flat-stake return per bet at the closing price, with a 2.5-97.5% game-level bootstrap interval. Break-even at price is the mean of 1/decimal price over the bets taken.
+
+| Family | Min edge | Bets (decided) | Hit rate | Wilson 95% | Break-even at price | Return | 95% interval |
+|---|---:|---:|---:|---|---:|---:|---|
+| Total (near −110) | 0 | 24,084 | 50.9% | 50.3-51.6% | 52.8% | −3.5% | −4.6 to −2.3% |
+| Total | 0.03 | 15,155 | 51.7% | 50.9-52.5% | 53.0% | −2.4% | −3.9 to −0.9% |
+| Total | 0.05 | 10,298 | 51.1% | 50.1-52.1% | 53.1% | −3.6% | −5.4 to −1.7% |
+| Total | 0.08 | 4,953 | 50.5% | 49.1-51.9% | 53.2% | −5.0% | −7.5 to −2.7% |
+| Run line ±1.5 | 0 | 25,033 | 57.6% | 57.0-58.2% | 59.5% | −3.2% | −4.2 to −2.2% |
+| Run line | 0.05 | 21,138 | 58.7% | 58.0-59.3% | 60.7% | −3.3% | −4.4 to −2.2% |
+| Run line | 0.08 | 16,774 | 59.6% | 58.9-60.4% | 61.8% | −3.5% | −4.8 to −2.3% |
+| Moneyline | 0 | 25,099 | 57.1% | 56.5-57.7% | 59.2% | −3.5% | −4.6 to −2.5% |
+| Moneyline | 0.05 | 13,018 | 61.4% | 60.5-62.2% | 63.4% | −3.2% | −4.6 to −2.0% |
+| Moneyline | 0.08 | 7,500 | 64.2% | 63.1-65.3% | 66.0% | −2.9% | −4.6 to −1.3% |
+
+The run-line and moneyline hit rates sit above 52.38% only because those sides are priced well above even money. At their own break-even the hit rates fall short.
+
+**No total-line bucket reaches 52.38%.** The highest upper bound is 52.5%, and every lower bound is at or below 51%.
+
+**Value rule.** The model was also allowed to bet only when its expected value at the closing price was at least 0, 3, 5 or 8%. Every return was still negative or its interval included zero:
+
+- totals: −2.7% to −3.4%;
+- run line: −3.4% to −4.5%;
+- moneyline: −2.0% to −2.8%, with intervals reaching about +1%.
+
+All bets pooled over the three families (74,216 decided) returned −3.4% (−4.0 to −2.8%). The 2010-2015 warm-up and tuning seasons give the same picture: −3.2%.
+
+**By source.** No source period has a return interval above zero. Totals at the 2026 DraftKings close returned −1.6% (−5.3 to +2.0%), and the 2025 run line returned +1.1% (−1.9 to +4.4%). Both are noise.
+
+### The closing line as a forecast (Brier, lower is better; 2016-2026)
+
+| | Model | Closing market (no-vig) | Coin |
+|---|---:|---:|---:|
+| Moneyline (home win) | 0.2420 | **0.2402** | 0.25 |
+| Run line | 0.2437 | **0.2415** | 0.25 |
+| Total over/under | 0.2529 | **0.2496** | 0.25 |
+
+On totals the model's Brier is worse than a coin. It forecasts the run total well, but it does not place it as well as the market relative to the market's own line.
+
+Closing-total MAE on 25,063 games:
+
+| | MAE (runs) |
+|---|---:|
+| Closing line | **3.462** |
+| Model median | 3.484 |
+| Model mean | 3.530 |
+| Current repository approach | 3.549 |
+
+Two more numbers on totals:
+
+- The model's mean total sits 0.51 runs above the line on average, which reflects the right-skewed run distribution.
+- Its correlation with the line is 0.77.
+
+There is no margin comparison, because the MLB run line is fixed at ±1.5. The moneyline Brier stands in for it.
+
+**Does the model add anything to the closing price?** A logistic regression of the outcome on logit(market) and logit(model) was fitted as a description only; nothing was fitted to change the model. The model's coefficients were all below about 2 standard errors:
+
+| Family | Model coefficient | Standard error | z |
+|---|---:|---:|---:|
+| Moneyline | 0.17 | 0.09 | 1.8 |
+| Totals | 0.09 | 0.05 | 1.75 |
+| Run line | 0.03 | 0.06 | 0.5 |
+
+With three families and two variants tested, this is not evidence of added information.
+
+**Market calibration.** The closing market is calibrated within about one point in every well-populated decile. The model is too timid on moneylines: where the market says 72.5% the model says 66% and the outcome is 73%.
+
+### Monte Carlo and bootstrap
+
+There were no new score draws, because probabilities were computed exactly from each game's distribution. The game-level bootstrap used 2,000 replicates for each result cell, which comes to 7,130,898,000 resampled game draws in total (`closing_line_summary.csv`, table `meta`). `simulation.json` was left unchanged as instructed. The coordinator can add these draws.
+
+### Verdict
+
+Over about 25,000 MLB games from 2016 to 2026 with real closing lines, the model does not beat the market. It is consistently a little worse than the closing price as a forecaster on moneylines, run lines and totals. Betting its picks at closing prices loses about the bookmaker's margin (−3.4%). Totals picks hit 50.9%, below the 52.38% needed at −110.
+
+The 59.7% totals hit rate on the owner's 186 logged cards (book-line section) is therefore most likely luck or line timing, not skill. Any edge would have to come from beating early lines before the market moves, or from information the market lacks, such as late lineup news. This test cannot show either. No closing-line data was found for NPB, KBO, CPBL, Triple-A, the Mexican League or the winter leagues, so the model is untested against the market there.

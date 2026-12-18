@@ -160,3 +160,79 @@ Example (`python research/model_boost_2026_12_17/australian_rules/predict.py`), 
 - AFLW history is short: 825 games, with expansion clubs from 2023.
 - Finals extra time is simulated from a simple scoring-rate assumption. It affects about 1% of finals.
 - The book-line exam is 60 contracts and cannot detect small edges.
+
+## Closing-line test (18 December 2026)
+
+Evaluation only. The owner allowed historical closing lines and prices for testing on 18 December 2026. They were read
+after the model was chosen and frozen, and they changed nothing in it: no fit, prior, feature or choice. Re-run with
+`python3 closing.py all` ([closing.py](closing.py)). The raw price files and the per-game join are kept private in
+`~/sports_private_data/model_boost_2026_12_17/australian_rules/closing/`. Only summary tables are in this folder:
+[results/closing_line_test.csv](results/closing_line_test.csv) and [results/closing_line_summary.csv](results/closing_line_summary.csv).
+
+**Sources.**
+- **First choice, not used.** The aussportsbetting.com AFL workbook answers with a Cloudflare challenge (HTTP 403). footywire's betting pages answer with a Turnstile CAPTCHA. Neither block was got round, and no mirror or archive copy of either was used.
+- **Used: Betfair Exchange closing ladders**, AFL and AFLW, 2021-2026. These are the Betfair Data Scientists "Sports and Racing CSV Files" (public, no login). They give the best back and lay prices 60, 30 and 1 minute before the start for every half-point line of the Handicap and Total Points markets, plus Match Odds.
+  - **Reading the closing line.** Each two-sided quote (lay/back ≤ 1.30, at 1 minute before the start, else 30) gives a mid-price point. A weighted logistic fit through those points gives the market median. The test line is the half-point line nearest that median, so pushes cannot happen. At that line the market's own probability averages 0.500.
+  - **Closing price.** This is the side's best back price at 1 minute (else 30). If the side itself has no two-sided quote, the price comes from laying the opposite runner, L/(L−1). Stale one-sided quotes are ignored. The median closing price is 1.95.
+  - **Check against Match Odds.** The ladder median agrees with the margin implied by Betfair's Match Odds: correlation 0.995 for AFL and 0.978 for AFLW.
+- **Second yardstick (AFL only, no prices): Squiggle's "Punters" source.** This is an aggregate of bookmaker head-to-head odds that gives a home margin and a home win probability. It has margins only from 2019 (2017-2018 have win probabilities only, not used). It is used only to extend the comparison back before 2021.
+
+**Matching.** Games were matched on competition, the same club pair in either order and the date within ±1 day, using an explicit alias table in closing.py.
+- **Listing dates.** Betfair's EVENT_DATE is sometimes the day the market was listed, 3 to 12 days early. For those 28 events (9 AFL, 19 AFLW), a second stage accepts the game up to 14 days after the listed date when the final score is identical.
+- **Coverage.**
+  - Every AFL game in the table for 2021-2026 has a Betfair event (1,280/1,280).
+  - AFLW has 682 of 683; Adelaide v Port Adelaide, AFLW 2025, has no settled Betfair event.
+  - Of the 1,983 Betfair events, 1,962 matched. The 21 that did not match are 9 AAMI Community Series 2021 games, 9 AFL Pre Season 2026 games, 1 AFL Origin game and 3 events without results (Fremantle v Essendon listed 1 Jul 2026, Fremantle v Hawthorn listed 23 Sep 2026, and the AFLW game above).
+- **Usable ladders.** A closing line could be read for AFL 1,278 handicaps and 1,276 totals, and for AFLW 383 handicaps and 278 totals. AFLW ladders are often too thin.
+- **Checks.**
+  - Betfair's own settlement equals the table's grade at the same line for 99.97% of runners. RUNNER_STATUS is used because IS_WINNER is set to 1 on every runner in much of the 2022 file.
+  - Betfair's score fields equal the table's for 99.2% of games. The 14 that differ have matching pairs, dates and settlements.
+
+**Model probabilities.** Every probability is out of time.
+- The margin and total projections come from the existing 2021-2026 walk-forward folds (`folds/walk_predictions.csv.gz`, the chosen "boost"). Each game was rated only on earlier games, and the stage-2 models were fitted before 1 January.
+- P(cover) comes from the model's own residual distribution for that year (`validate.boost_probs`), simulated with 100,000 draws per game (196.2 million draws in all). Finals use simulated extra time.
+- No fold was missing, so nothing needed re-running.
+- The intervals are Wilson 95% intervals and game-level bootstraps (20,000 resamples).
+
+**Hit rate of the model's side at the closing line, 2021-2026** (break-even 52.38% at 1.91; about 51.3% at Betfair's ~1.95 after 5% commission):
+
+| Competition, market | min \|p−0.5\| | n | Hit rate | Wilson 95% | Model expected | Brier model / market / coin | Return per unit at closing price (95% game bootstrap) | Net of 5% commission |
+|---|---|---:|---:|---|---:|---|---|---|
+| AFL handicap | 0 | 1,278 | 51.0% | 48.3-53.8 | 57.0% | 0.2547 / 0.2500 / 0.25 | −0.3% (−5.8 to +5.1) | −2.8% (−8.0 to +2.5) |
+| AFL handicap | 0.08 | 450 | 53.6% | 48.9-58.1 | 63.1% | 0.2590 / 0.2501 | +4.9% (−4.1 to +14.0) | +2.3% (−6.6 to +11.1) |
+| AFL total | 0 | 1,276 | 48.6% | 45.9-51.3 | 58.1% | 0.2641 / 0.2501 | −5.5% (−10.9 to +0.1) | −7.8% (−13.2 to −2.4) |
+| AFL total | 0.08 | 565 | 47.4% | 43.4-51.6 | 63.3% | 0.2783 / 0.2502 | −7.0% (−15.3 to +1.3) | −9.3% (−17.6 to −1.2) |
+| AFLW handicap | 0 | 383 | 49.6% | 44.6-54.6 | 58.0% | 0.2583 / 0.2496 | −2.8% (−14.9 to +9.5), 233 priced | −5.1% |
+| AFLW total | 0 | 278 | 51.8% | 45.9-57.6 | 60.2% | 0.2621 / 0.2499 | +1.3% (−14.4 to +17.0), 143 priced | −1.1% |
+| All, both markets | 0 | 3,215 | 50.0% | 48.2-51.7 | 57.9% | 0.2595 / 0.2500 | −2.6% (−6.2 to +1.0) | −5.0% (−8.5 to −1.5) |
+| All, both markets | 0.03 | 2,479 | 50.1% | 48.1-52.0 | 59.7% | 0.2622 / 0.2501 | −2.5% (−6.6 to +1.7) | −4.8% |
+| All, both markets | 0.05 | 1,958 | 49.9% | 47.7-52.1 | 61.3% | 0.2652 / 0.2501 | −2.4% (−7.1 to +2.2) | −4.8% |
+| All, both markets | 0.08 | 1,322 | 50.5% | 47.8-53.1 | 63.6% | 0.2696 / 0.2499 | −0.8% (−6.5 to +4.9) | −3.2% |
+
+- No row has a lower Wilson bound above 52.38%.
+- By season, the AFL handicap hit rate ranges from 47.1% to 54.1%, and the AFL total from 43.6% to 55.1% (see the CSV).
+- The one row that looks positive is AFL handicaps with |p−0.5| ≥ 0.08: 53.6% and +4.9% gross. Its interval includes zero, and it is one cell among 24 tried.
+
+**The closing line as a forecast (same games):**
+
+| | Model MAE | Closing-line MAE | Model − close (95% interval) | Slope of (result − close) on (model − close) |
+|---|---:|---:|---|---:|
+| AFL margin (1,278) | 26.03 | 25.65 | +0.38 (−0.02 to +0.79) | 0.21 |
+| AFL total (1,276) | 22.77 | 21.78 | +0.99 (+0.61 to +1.37) | −0.09 |
+| AFLW margin (383) | 18.54 | 17.97 | +0.57 (0.00 to +1.14) | 0.14 |
+| AFLW total (278) | 17.66 | 17.01 | +0.65 (−0.13 to +1.43) | 0.12 |
+
+- **Win probability against Betfair Match Odds** (games without a draw): log loss for AFL is model 0.578 against market 0.567 (n 1,102); for AFLW it is 0.497 against 0.482 (n 460).
+- **Against Squiggle Punters (AFL):**
+  - 2019-2020 (369 games; 2017-2018 have no Punters margin): MAE model 25.58, Punters 25.02.
+  - Win-probability log loss on the same games without a draw (367): model 0.602, Punters 0.598.
+  - 2021-2026: MAE 26.00 against 25.71.
+- **Market calibration (reference).** Betfair Match Odds quintiles are within about 2 points of the observed home-win rates in AFL (for example, predicted 0.865 → observed 0.891). AFLW is noisier (0.762 → 0.848). At the test lines the market's own probability averages 0.500, against observed home-cover / over rates of 0.498 / 0.509 in AFL and 0.535 / 0.500 in AFLW.
+
+**Verdict.** Against real closing lines (3,215 AFL and AFLW handicap and total sides, 2021-2026), the model does not beat the market:
+- Its side wins 50.0% of the time (Wilson 48.2% to 51.7%), and it loses about 2.6% per unit staked at closing prices before commission (5.0% after).
+- Bigger disagreements do not help. Picks with |p−0.5| ≥ 0.08 still hit only 50.5%, while the model expected 63.6%.
+- The closing line is the better forecast on every measure: margin MAE 25.65 against 26.03, total MAE 21.78 against 22.77, and a lower Brier score and log loss. On totals the model adds nothing at all (slope −0.09).
+- On margins it carries a little information the close lacks (slope about 0.2). That is far too little to pay the margin.
+- The model is a good ratings model, clearly better than the repository's current approach. But the market already knows everything in it and more, such as team selection, weather and late news. Its disagreements with the closing line are mostly its own error.
+- So it should not be used to bet against AFL or AFLW lines. This matches the 60-contract book-line exam above, now on a sample 50 times larger.

@@ -89,3 +89,89 @@ To rebuild: run `fetch.py`, then `data.py`, then `tune.py <pool>`, then `validat
   - P-276 is logged as "Buffalo +18.5 / Albany -18.5" with Buffalo at home. That makes the FBS home side an 18.5-point underdog to an FCS team, so the sign was probably reversed when the card was written.
   - P-671 has Georgia Tech −15.5 at Clemson, while the model has Clemson by 12. P-672 has Alabama −14.5, while the model has Alabama by 22. Gaps that large usually mean the market knows something the scores do not.
 - The MEAC/SWAC Challenge is treated as an NCAA FCS game.
+
+## Closing-line test (18 December 2026)
+
+**Research only. Evaluation only.** The owner allowed historical closing lines and prices for testing on 18 December 2026 ("Sure"). The model was chosen before this test, and nothing here changed it, its parameters or the results above. The script `closing.py` (`fetch`, `join`, `test`) downloads the lines, joins them to games and runs the test. The raw line and price files and the per-game joined table are private (`~/sports_private_data/model_boost_2026_12_17/american_football/closing/`). Only aggregate tables are in `results/`: `closing_line_test.csv` (hit rates and returns), `closing_line_summary.csv` (MAE, information test, market reference, by-season hit rates), `closing_line_coverage.csv`, `closing_line_sources.csv` and `closing_line_source_crosscheck.csv`.
+
+**Predictions used.** The test uses the stored walk-forward predictions (`folds/new.npz`, 2016 to 2026). For these, the model was refitted each 1 January and its ratings were updated up to the day before each game. Every joined game had a fold prediction, so the model did not have to be rerun. The current approach (`folds/baseline.npz`) is shown for comparison. It has no prediction for 62 of the joined games, which are left out of its figures only.
+
+### Sources and match rate
+
+| Competition | Test games 2016-2026 | With a closing line | Source |
+|---|---:|---:|---|
+| NFL | 2,996 | 2,996 (100%) | nflverse `games.csv` closing consensus spread, total, moneylines and prices. Joined exactly on game_id. |
+| NFL Preseason | 551 | 351 (64%) | sportsbookreviewsonline.com preseason pages for 2016-2019 and 2021, matched by date and an explicit alias table. ESPN summary pickcenter for 2022. |
+| NCAA FBS | 9,549 | 5,500 (58%) | sportsbookreviewsonline.com NCAA pages for seasons 2015-16 to 2022-23, matched by date ±1 day and an explicit alias table (in `closing.py`). ESPN pickcenter for 52 games in 2023. |
+| NCAA FCS | 7,406 | 1,963 (27%) | sportsbookreviewsonline.com, which lists FCS-only games from 2019 on. |
+| CFL | 807 | 0 | None reachable. |
+
+- **Join quality.** 98.7% or more of the sportsbookreviewsonline games in each season found their game in the table, and the scores agree on all but 9 of the matched games; those 9 were dropped.
+- **Agreement between sources.** On the NFL, nflverse and sportsbookreviewsonline agree on 1,649 games from 2015-16 to 2021-22: the spread within 0.5 points on 88.7% (98.6% within 1.5) and the total within 0.5 on 94.5%. On 197 FBS games from 2021-22, sportsbookreviewsonline and ESPN agree within 0.5 points on 95% of spreads and 94% of totals.
+- **No match** for these competition-seasons:
+  - CFL 2016-2026. aussportsbetting.com answered with a Cloudflare challenge, which was not bypassed.
+  - NCAA FBS 2024, 2025 and 2026. 2023 has only 5.7% (52 of 910).
+  - NCAA FCS 2016-2018 (under 2%) and 2023-2026 (none).
+  - NFL Preseason 2023-2026 (1 game of 196).
+- **Partial seasons.** FBS 2022 is 80% matched because the source file stops on 15 November 2022. FCS 2019-2022 is 70% to 91% matched.
+- **ESPN stopped answering.** The ESPN game-summary fetch got a 403 at 02:11 UTC after 596 summaries, while other agents were using the same host. It was not retried, and `closing.py fetch` now refuses to resume after a refusal. Even before the 403, most 2023 summaries had no line.
+
+### Hit rate of the model's side against the closing line (new model)
+
+Spreads and totals of each game are counted separately. Pushes are left out. The figures are percentages with Wilson 95% intervals. Break-even at -110 is 52.38%. "Edge" means |p − 0.5|, where p is the model's P(side covers | no push).
+
+| Group | All bets | Edge ≥ 0.03 | Edge ≥ 0.05 | Edge ≥ 0.08 | Brier (coin = 0.25) |
+|---|---|---|---|---|---:|
+| All | 50.7 (50.0-51.4), n 21,278 | 50.8 (50.0-51.5), 16,124 | 50.6 (49.7-51.5), 12,988 | 50.8 (49.8-51.8), 8,900 | 0.2588 |
+| NFL | 50.1 (48.8-51.4), 5,895 | 49.9 (48.5-51.4), 4,355 | 50.4 (48.7-52.0), 3,443 | 48.9 (46.9-50.9), 2,301 | 0.2599 |
+| NCAA FBS | 49.9 (49.0-50.9), 10,831 | 49.7 (48.6-50.8), 8,318 | 49.0 (47.8-50.2), 6,796 | 50.1 (48.7-51.5), 4,780 | 0.2615 |
+| NCAA FCS | 52.6 (51.0-54.2), 3,870 | 53.9 (52.1-55.7), 2,918 | **54.5 (52.5-56.5)**, 2,308 | 54.2 (51.7-56.7), 1,527 | 0.2519 |
+| NFL Preseason | **56.7 (53.0-60.4)**, 682 | **56.7 (52.4-60.8)**, 533 | 56.5 (51.8-61.0), 441 | **59.6 (53.9-65.1)**, 292 | 0.2471 |
+
+- **By bet type (all groups, no edge filter):** handicaps 50.1% (49.2-51.1); totals 51.2% (50.3-52.2).
+- **Current approach:** 50.8% overall, with a Brier of 0.2642. By group: NFL 50.3%, FBS 50.4%, FCS 51.9%, preseason 53.2%.
+- **By season:** see `closing_line_summary.csv`. NFL seasons 2016 to 2026 range from 47.0% to 52.7%, and no season's interval sits above 52.38%. The exception is 52 bets on the January 2016 playoffs (season 2015), which hit 67%.
+
+### Return at closing prices (flat stake on the model's side; game-bootstrap 95% intervals)
+
+| Bets | Return |
+|---|---|
+| Every bet that has a real closing price (6,196 bets, almost all NFL) | **−3.3% (−5.8% to −1.0%)** |
+| NFL only | −3.2% (−5.6% to −0.8%) |
+| Every bet at an assumed −110 (sportsbookreviewsonline gives no spread or total prices) | −3.2% (−4.5% to −1.9%) |
+| FCS, edge ≥ 0.05, at −110 | +4.0% (+0.2% to +7.9%) |
+| Preseason, all bets, at −110 | +8.1% (+1.0% to +14.9%) |
+| Preseason at real prices (100 bets) | +5.2% (−12.2% to +23.3%) |
+| Moneylines: model's side against the no-vig closing moneyline, all games | −4.5% (−8.0% to −0.8%) |
+| Moneylines, NFL | −7.7% (−12.2% to −3.3%) |
+
+### The closing line as a forecast
+
+| Group | Margin MAE: line / model / current approach | Model − line (95%) | Total MAE: line / model / current approach | Model − line (95%) |
+|---|---|---|---|---|
+| All | 11.54 / 11.98 / 12.51 | +0.43 (+0.36 to +0.50) | 12.15 / 12.43 / 12.52 | +0.27 (+0.20 to +0.34) |
+| NFL | 9.75 / 10.14 / 10.31 | +0.39 (+0.28 to +0.49) | 10.43 / 10.78 / 10.79 | +0.35 (+0.26 to +0.44) |
+| NCAA FBS | 12.42 / 13.00 / 13.63 | +0.58 (+0.47 to +0.69) | 12.95 / 13.30 / 13.39 | +0.34 (+0.24 to +0.45) |
+| NCAA FCS | 12.26 / 12.42 / 13.31 | +0.16 (−0.01 to +0.33) | 12.96 / 12.99 / 13.20 | +0.03 (−0.14 to +0.19) |
+| NFL Preseason | 9.07 / 9.14 / 9.51 | +0.07 (−0.24 to +0.38) | 9.76 / 9.74 / 9.97 | −0.02 (−0.28 to +0.28) |
+
+The current approach's MAE is over the games where it has a prediction; on those games the line's MAE barely changes.
+
+- **Information test.** This is the slope of (result − line) on (model − line). Zero means the model adds nothing to the line.
+  - NFL margins: −0.01 (−0.15 to 0.14).
+  - NFL totals: −0.18 (−0.34 to −0.01). Where the model disagrees with the closing total, it is slightly more often wrong.
+  - FBS: −0.04 for margins and 0.08 for totals, both with intervals that include 0.
+  - FCS: 0.34 (0.17 to 0.51) for margins and 0.49 (0.31 to 0.67) for totals.
+  - Preseason totals: 0.77 (0.30 to 1.23).
+- **Market reference.** At the closing line the home side covered 49.5% (48.5-50.4) of the time, the favourite 48.7% (47.7-49.6) and the over 48.4% (47.4-49.3). The no-vig closing moneylines are well calibrated: a market 0.13 came true 0.12 of the time, 0.31 came true 0.32, 0.51 came true 0.49, 0.70 came true 0.70 and 0.89 came true 0.90. Their winner Brier is 0.1875 against the model's 0.1952 on 9,657 games, and 0.2107 against 0.2221 on the NFL.
+- **Draws.** The game-level bootstraps used 1,183,700,000 draws (2,000 resamples per interval × games). `simulation.json` was left as it was.
+
+### Verdict
+
+The model does not beat the closing line where the line is good. On the NFL, with real closing consensus lines and prices, it picks the right side 50.1% of the time. It loses 3.2% at closing prices. Its margins are 0.39 points worse than the closing spread, and its disagreements with the line carry no information: for totals they point slightly the wrong way. On FBS it hits 49.9%, and the closing spread is 0.58 points more accurate. The only positive pockets are thin markets: NFL preseason, 2016-2022 (56.7% on 682 bets), and FCS-only games, 2019-2022 (54.5% at edge ≥ 0.05). Treat them as leads, not proof, for four reasons:
+- About 48 cells were tested, and neither pocket survives a multiple-comparison correction (one-sided p about 0.01 to 0.02, against roughly 0.001 needed).
+- Their lines come from one archive whose bookmaker and prices are not stated. Real FCS and preseason prices are often worse than −110, and limits are small.
+- The FCS hit rate falls every season (54.1%, 53.1%, 52.4%, 51.5%), and the current approach also scores above 50% there. That points to soft lines rather than a special model.
+- No lines were found for 2023-2026 to confirm either pocket out of sample.
+
+Plainly: there is no evidence that this model beats the sportsbooks' closing lines in any major market.

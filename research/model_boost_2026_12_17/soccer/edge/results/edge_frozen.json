@@ -1,0 +1,29 @@
+{
+ "OU2.5": {
+  "subset": "lower",
+  "threshold": 0.08,
+  "dev_bets": 857,
+  "dev_roi_open_max": 0.003768961493582258,
+  "dev_roi_open_avg": -0.045017502917152855
+ },
+ "AH": {
+  "subset": "all",
+  "threshold": 0.02,
+  "dev_bets": 46306,
+  "dev_roi_open_max": -0.01341424437437914,
+  "dev_roi_open_avg": -0.0411949855310327
+ },
+ "clv_hypothesis": {
+  "market": "OU2.5",
+  "subset": "all",
+  "threshold": 0.02,
+  "claim": "closing price moves toward the model side more often than away"
+ },
+ "selection_rule": "highest dev return at the opening maximum price among 2 subsets x 4 thresholds, >= 300 bets",
+ "rules_tried": {
+  "margin_models": 12,
+  "totals_variants": 18,
+  "bet_rules": 16,
+  "schedule_checks": 18
+ }
+}

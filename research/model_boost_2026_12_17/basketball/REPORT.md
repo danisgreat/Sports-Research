@@ -122,3 +122,125 @@ Rebuild with `python data.py` (private raw/tables), then `python validate.py tun
 - **Gap-fill data quality varies.** Gap-fill competitions come from many sources (Wikipedia, news, national federations). Neutral-site flags are often missing, so the default home edge applies.
 - **Team names and leakage in the book test.** Team-name matching for the book test used the final team list. This affects only which entity is picked, never any result.
 - **Reproduction is approximate.** The baseline here is a reproduction on this data, not the repository's exact fit, which used box fields and a nearest-neighbour outcome archive.
+
+## Closing-line test (18 December 2026)
+
+**Research only. Evaluation only.** On 18 December 2026 the owner allowed historical closing lines and their prices to be downloaded for testing ("Sure"). The model, its parameters and every result above are unchanged: the test reads the walk-forward fold predictions already made by `validate.py fit ext`, and no line entered any fit, prior or choice. Raw line files stay private in `~/sports_private_data/model_boost_2026_12_17/basketball/closing/`. Only summary tables are in this folder. Code: [closing.py](closing.py) (`python closing.py download`, then `python closing.py test`).
+
+**Bottom line.** Against bookmaker closing lines the model does not win. Over 41,886 games from January 2016 to 15 December 2026, its side won 50.4% of decided handicap and total bets (95% interval 50.1% to 50.8%), well below the 52.38% break-even. Flat betting at the closing prices lost 3.7% per bet (interval −4.4% to −3.1%). The closing line is also the better forecast. Its margin error is 9.27 points against the model's 9.55, and its total error is 13.62 against 13.90.
+
+### What was tested
+
+- **Predictions.** Each game uses its own year's fold prediction: ratings use only earlier games, and the GBM was refit each 1 January on earlier years. The error spread and shape come from out-of-time errors in the six earlier years, as in `validate.evaluate`. Pushes on whole-number lines are separated out, and probabilities are conditional on a decision. A fold prediction existed for every 2016–2026 game, so no re-run was needed.
+- **Monte Carlo check.** 167,684,000 simulated scores (2,000 per game and market) agree with the exact probabilities to within 0.009 on average. That gap is the expected sampling noise. The draw count is in [closing_line_summary.csv](results/closing_line_summary.csv), section `monte_carlo`. `simulation.json` was left unchanged.
+- **Uncertainty.** Return intervals come from a game-level bootstrap with 20,000 resamples.
+
+**Sources** (precedence when a game has two: SBR, then ESPN, then the GitHub mirror):
+
+| Source | What it holds | Prices | Games matched |
+| --- | --- | --- | ---: |
+| sportsbookreviewsonline.com archive (original) | NBA closing spread, total and moneyline, Jan 2016 – 16 Jan 2023; NCAA D-I men to Apr 2021 | Moneylines only; spread and total priced at −110 | NBA 9,061; NCAA 25,614 |
+| ESPN site API pickcenter (owner override of robots) | DraftKings open and close with prices, from late Nov 2025 to 15 Dec 2026 | Yes | NBA 1,454; WNBA 354; NCAA 1,957 (seeded random sample of 2,500 games, to keep to 1 request/second) |
+| GitHub mirror kyleskom/NBA-Machine-Learning-Sports-Betting `OddsData.sqlite` (**workaround**) | NBA lines Jan 2023 – 7 Jan 2026, FanDuel lines collected from the SBR scoreboard | Moneylines only; −110 assumed | NBA 3,481 |
+
+aussportsbetting.com (NBA, NBL) answered with a Cloudflare challenge. It was not used, and no way round it was tried.
+
+### Matching
+
+Games were matched on competition and date (±1 day). Team names were matched through an explicit alias table:
+- **NBA:** a hand-written franchise table in `closing.py`.
+- **NCAA:** a table of 413 names, derived only from games whose date and both final scores agree.
+- **ESPN rows:** matched directly on the ESPN game id.
+
+Match rates:
+- SBR NBA: 100% in every season.
+- SBR NCAA: 99.2% to 100% by season. The 16 unmatched games in 2016-17 and 46 in 2018-19 are mostly against non-D-I teams.
+- Mirror: 99.6% to 100%.
+- ESPN: 100%.
+- Source scores agree with the model table's scores in 99.9% of matched games.
+
+One source check, which uses neither the model nor the results, removed 282 SBR spreads whose favourite contradicted their own moneylines. These include all NCAA spreads from 22 and 29 February 2020, whose signs are swapped in the workbook.
+
+| Competition | Games matched | Model games with a line |
+| --- | ---: | --- |
+| NBA | 13,991 | 99.8% from Jan 2016 to 15 Dec 2026, except 2023-24 at 94.9% (its late playoffs are missing) |
+| NCAA D-I men | 27,541 | 67–92% of 2015-16 to 2020-21; about 23% of 2025-26 and of 2026-27 so far (sample); 0% for 2021-22 to 2024-25 |
+| WNBA | 354 | 2026 only |
+
+**Not tested (no closing source found or allowed):**
+- NCAA 2021-22 to 2024-25
+- WNBA before 2026
+- NBA preseason
+- NBL Australia (aussportsbetting blocked; ESPN carries no NBL odds)
+- EuroLeague, EuroCup and all gap-fill leagues
+
+**Source agreement.** The sources agree only loosely on the same games:
+- SBR and the mirror, 660 games: identical spread 54%, within one point 91%.
+- ESPN and the mirror, 302 games: identical spread 41%, within one point 71%.
+
+The mirror is therefore a different book or a different time, not a certified close, and its results are also shown separately in [closing_line_test.csv](results/closing_line_test.csv).
+
+### Hit rate of the model's side against the close (decided bets; Wilson 95% interval; break-even 52.38%)
+
+| Competition and market | All picks (p > 0.5) | p − 0.5 ≥ 0.03 | p − 0.5 ≥ 0.05 | p − 0.5 ≥ 0.08 |
+| --- | --- | --- | --- | --- |
+| All, handicap | 40,927: 50.3% (49.8–50.7) | 50.2% (49.7–50.8) | 50.4% (49.8–51.1) | 50.6% (49.9–51.4) |
+| All, total | 41,383: 50.6% (50.1–51.0) | 50.9% (50.3–51.5) | 51.3% (50.7–52.0) | 51.1% (50.3–52.0) |
+| NBA, handicap | 13,771: 49.9% (49.1–50.7) | 49.8% (48.8–50.7) | 49.6% (48.6–50.7) | 50.3% (49.0–51.5) |
+| NBA, total | 13,833: 49.2% (48.4–50.1) | 49.0% (48.1–50.0) | 49.3% (48.2–50.4) | 49.3% (47.9–50.6) |
+| NCAA, handicap | 26,802: 50.5% (49.9–51.1) | 50.5% (49.8–51.2) | 50.9% (50.1–51.7) | 50.9% (49.9–51.9) |
+| NCAA, total | 27,196: 51.2% (50.6–51.8) | 51.9% (51.2–52.6) | **52.6% (51.7–53.4)** | 52.4% (51.2–53.5) |
+| WNBA, handicap | 354: 49.7% (44.5–54.9) | 50.2% (44.2–56.2) | 50.0% (43.3–56.7) | 50.3% (42.4–58.2) |
+| WNBA, total | 354: 52.8% (47.6–58.0) | 50.3% (44.7–56.0) | 50.4% (44.3–56.5) | 53.3% (46.3–60.1) |
+
+- **No row has a lower bound above 52.38%.** The only row whose point estimate is above break-even is NCAA totals at p − 0.5 ≥ 0.05: 52.6%, with a lower bound of 51.7%. That row is one of many looked at. On the 1,095 real-priced ESPN NCAA totals in 2025–26 the same rule won 52.1% and lost 0.7%.
+- **Brier against the result:** 0.257 overall, against the coin's 0.25 (NBA 0.261, NCAA 0.256, WNBA 0.266). The probabilities are still too far from 0.5 against market lines.
+
+### Return at closing prices (flat 1-unit stakes; game-bootstrap 95% interval)
+
+Spread and total bets from SBR and the mirror are priced at −110, because those sources give no prices. ESPN bets use DraftKings' own closing prices.
+
+| Bets | Return per bet |
+| --- | --- |
+| All handicap and total bets, p > 0.5 (83,468) | **−3.7%** (−4.4% to −3.1%) |
+| NBA, all | −5.3% (−6.4% to −4.2%) |
+| NCAA, all | −2.9% (−3.7% to −2.1%) |
+| NCAA totals, p − 0.5 ≥ 0.05 | +0.4% (−1.2% to +1.9%) |
+| ESPN only (real prices), NBA handicap / total | −6.5% (−11.4% to −1.5%) / −4.7% (−9.6% to +0.2%) |
+| Moneyline where model beats no-vig close, all (41,352) | −3.7% (−4.9% to −2.4%) |
+| Moneyline, NBA | −2.4% (−4.9% to +0.1%) |
+| Moneyline, NCAA | −4.3% (−5.8% to −2.8%) |
+
+### The closing line as a forecast (same games)
+
+| Competition | Margin MAE: close vs model | Total MAE: close vs model | Winner Brier: no-vig close vs model |
+| --- | --- | --- | --- |
+| All (41.6k / 41.9k games) | **9.27** vs 9.55 | **13.62** vs 13.90 | **0.189** vs 0.195 |
+| NBA | **10.22** vs 10.60 | **14.23** vs 14.66 | **0.206** vs 0.215 |
+| NCAA D-I men | **8.77** vs 9.00 | **13.30** vs 13.48 | **0.180** vs 0.184 |
+| WNBA 2026 | **9.85** vs 10.14 | **14.78** vs 16.79 | **0.199** vs 0.209 |
+
+**Does the model add anything to the line?** This was tested by regressing the line's error (result minus line) on the model's distance from the line, game by game:
+- NBA margin: slope 0.03 (se 0.03). NBA total: −0.09 (se 0.04). The model adds nothing to the NBA close.
+- NCAA margin: 0.09 (se 0.03). NCAA total: 0.19 (se 0.03). This is a small but measurable amount of extra information, mostly in totals. After the vig it does not reach the break-even.
+
+**The market as reference:**
+- Home teams covered 50.0% of closing spreads, favourites 50.1%, and overs 50.0%.
+- On the moneyline, the no-vig closing probabilities track the results by decile ([closing_line_summary.csv](results/closing_line_summary.csv), section `market_calibration_winner`).
+
+### Verdict
+
+Measured against real closing lines over eleven years and about 42,000 games, the model does not beat the sportsbooks:
+- In the NBA its picks win less than half the time, and in all leagues it loses between 2% and 6% per bet at closing prices.
+- The closing line forecasts margins, totals and winners better than the model in every competition tested.
+- The only trace of an edge is in NCAA totals, where the model's view adds a little information beyond the close. Even there the hit rate (52.6% at the stronger picks) does not clear the 52.38% break-even with any confidence, and the same rule was flat on 2025–26 real prices.
+
+The earlier 55.9% on the owner's logged lines does not hold up on this much larger and harder test.
+
+### Limits
+
+- **Assumed prices.** SBR and mirror spreads and totals are priced at −110, because those sources carry no prices. Real closing prices are often −105 to −115.
+- **The mirror is not a certified close.** Its lines are FanDuel lines collected from a scoreboard.
+- **ESPN coverage is short.** ESPN closes begin only in late November 2025.
+- **The NCAA 2025–26 part is a sample.** It is a seeded random 2,500-game sample of the season.
+- **NCAA name matching was derived from the results.** The NCAA alias table came from score-matched games, which uses results, but only to identify teams. Spread signs never depended on the model.
