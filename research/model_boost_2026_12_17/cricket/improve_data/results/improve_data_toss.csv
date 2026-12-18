@@ -1,0 +1,14 @@
+item,candidate,n,logloss,brier,d_vs_context,d_lo,d_hi,d_vs_half,d_half_lo,d_half_hi,matches,contracts,pairs,logloss_pre_toss_half,brier_pre_toss_half,logloss_pre_toss_q,brier_pre_toss_q,logloss_known_order,brier_known_order,d_logloss_q_vs_half,d_brier_q_vs_half,d_brier_lo,d_brier_hi
+toss decision (winner chooses to bat),tendency_model,15069.0,0.63472,0.22144,-0.00802,-0.01095,-0.0053,-0.05842,-0.06497,-0.05221,,,,,,,,,,,,,
+toss decision (winner chooses to bat),context_only,15069.0,0.64274,0.22593,,,,,,,,,,,,,,,,,,,
+toss decision (winner chooses to bat),half,15069.0,0.69315,0.25,,,,,,,,,,,,,,,,,,,
+"P(named side bats first), pre-toss",tos_p_bat_first,30138.0,0.69197,0.2494,,,,-0.00118,-0.00289,0.00054,,,,,,,,,,,,,
+"P(named side bats first), pre-toss",half,30138.0,0.69315,0.25,,,,,,,,,,,,,,,,,,,
+"P(named side bats first), pre-toss, T20",tos_p_bat_first,23360.0,0.69083,,,,,-0.00232,-0.00433,-0.00024,,,,,,,,,,,,,
+"P(named side bats first), pre-toss, HUN",tos_p_bat_first,778.0,0.69549,,,,,0.00234,-0.00702,0.01191,,,,,,,,,,,,,
+"P(named side bats first), pre-toss, ODI",tos_p_bat_first,6000.0,0.69596,,,,,0.00281,-0.00078,0.00644,,,,,,,,,,,,,
+pre-toss contracts T20_total,,,,,,-0.000192,0.000314,,,,10270.0,20540.0,102700.0,0.52012,0.17332,0.52018,0.17333,0.48898,0.16153,6.2e-05,1.4e-05,-9.3e-05,0.00012
+pre-toss contracts T20_p,,,,,,-3.2e-05,2.8e-05,,,,11545.0,23090.0,115450.0,0.54675,0.18411,0.54674,0.18411,0.54622,0.18389,-3e-06,-0.0,-1.3e-05,1.2e-05
+pre-toss contracts ODI_total,,,,,,-0.000394,0.000432,,,,2180.0,4360.0,21800.0,0.54694,0.18447,0.54696,0.18448,0.51991,0.17386,2e-05,8e-06,-0.000156,0.000177
+pre-toss contracts ODI_o10,,,,,,2.9e-05,0.000485,,,,2883.0,5766.0,28830.0,0.5821,0.19891,0.58236,0.19901,0.57749,0.19686,0.000253,0.000102,1.1e-05,0.000199
+pre-toss contracts ODI_o5,,,,,,-0.000236,0.000164,,,,2914.0,5828.0,29140.0,0.50372,0.16637,0.50369,0.16637,0.49914,0.16463,-3.2e-05,-8e-06,-8.6e-05,6.6e-05

@@ -1,0 +1,7 @@
+{
+ "priced_games": 1732,
+ "dev_games": 1041,
+ "test_games": 691,
+ "dev_end": "2024-08-31",
+ "rule": "first 60% of priced games (Betfair 2021-2026) in date order"
+}

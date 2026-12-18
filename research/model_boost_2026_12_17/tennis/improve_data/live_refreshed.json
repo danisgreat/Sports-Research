@@ -1,0 +1,93 @@
+{
+ "snapshot": {
+  "date": "2026-12-18",
+  "file": "improve_data/state_2026-12-18_refreshed_live.csv.gz",
+  "live": true,
+  "ctx": {
+   "sv": {
+    "M|0": 0.6292164483325702,
+    "W|0": 0.5588408846514887,
+    "M|3": 0.6378985900218763,
+    "M|1": 0.6019905345231223,
+    "W|1": 0.5347697454063356,
+    "M|2": 0.6538624142618891,
+    "W|2": 0.5845934542186342,
+    "W|3": 0.556680549482834,
+    "W|None": 0.5496031483133638
+   },
+   "gps": {
+    "M|0": 9.440346936555574,
+    "W|0": 9.034206443270964,
+    "M|1": 9.255761926189768,
+    "M|3": 9.85983787206695,
+    "W|3": 8.937140869145695,
+    "W|1": 8.932046195183647,
+    "M|2": 10.053044525884063,
+    "W|2": 9.409684573641563,
+    "M|None": 9.471435516508635,
+    "W|None": 9.100020593077224
+   },
+   "tbr": {
+    "M|0": 0.1393801810397179,
+    "W|0": 0.08399632990382919,
+    "M|1": 0.10613540753178344,
+    "M|3": 0.19073895601765112,
+    "W|3": 0.07913951393790677,
+    "W|1": 0.07412188493172812,
+    "M|2": 0.20892807838753316,
+    "W|2": 0.11531277681798059,
+    "M|None": 0.13480838766210315,
+    "W|None": 0.0875750499054067
+   }
+  },
+  "players": 10794,
+  "rule": "every result in the refreshed table played before 2026-12-18 (known the day after)"
+ },
+ "coverage_end": {
+  "M|0": "2026-12-15",
+  "M|1": "2026-12-17",
+  "M|2": "2026-11-13",
+  "M|3": "2026-09-13",
+  "W|0": "2026-12-15",
+  "W|1": "2026-12-16",
+  "W|2": "2026-11-10",
+  "W|3": "2026-09-12"
+ },
+ "coverage_detail": {
+  "M|0": {
+   "weekly_rows_2025": 344.4,
+   "last_row_day": "2026-12-18"
+  },
+  "M|1": {
+   "weekly_rows_2025": 204.8,
+   "last_row_day": "2026-12-17"
+  },
+  "M|2": {
+   "weekly_rows_2025": 73.5,
+   "last_row_day": "2026-12-13"
+  },
+  "M|3": {
+   "weekly_rows_2025": 9.7,
+   "last_row_day": "2026-09-13"
+  },
+  "W|0": {
+   "weekly_rows_2025": 345.3,
+   "last_row_day": "2026-12-18"
+  },
+  "W|1": {
+   "weekly_rows_2025": 38.7,
+   "last_row_day": "2026-12-16"
+  },
+  "W|2": {
+   "weekly_rows_2025": 70.6,
+   "last_row_day": "2026-11-25"
+  },
+  "W|3": {
+   "weekly_rows_2025": 9.5,
+   "last_row_day": "2026-09-12"
+  }
+ },
+ "recent_matches": "improve_data/recent_matches_refreshed.csv.gz (from 2026-08-01)",
+ "surface_dev": "improve_data/surface_dev_refreshed.csv.gz (snapshot = the live date)",
+ "sources": "committed table (Sackmann CC BY-NC-SA 4.0, TennisMyLife, ESPN, Wikipedia) + Flashscore results pages (ITF, 2026); only derived ratings and a per-player match log are committed"
+}

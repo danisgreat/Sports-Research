@@ -1,0 +1,203 @@
+{
+ "rule": "per format, lowest 2016-2017 chase log loss among the candidates; base kept unless it beats the base there (chase_experiments.py)",
+ "candidates_tried_per_format": 3,
+ "draws_test": 222032000,
+ "targets": {
+  "T20_total": {
+   "candidate": "grid_shift",
+   "years": {
+    "2016": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46432,
+     "train_innings": 1268
+    },
+    "2017": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46582,
+     "train_innings": 1723
+    },
+    "2018": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46608,
+     "train_innings": 2207
+    },
+    "2019": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46367,
+     "train_innings": 2657
+    },
+    "2020": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46559,
+     "train_innings": 3216
+    },
+    "2021": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46272,
+     "train_innings": 3332
+    },
+    "2022": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46148,
+     "train_innings": 3852
+    },
+    "2023": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46658,
+     "train_innings": 4634
+    },
+    "2024": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46586,
+     "train_innings": 5417
+    },
+    "2025": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46117,
+     "train_innings": 6339
+    },
+    "2026": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46171,
+     "train_innings": 7126
+    },
+    "2027": {
+     "shift": 5.0,
+     "rho": 0.0,
+     "rel": false,
+     "train_logloss": 0.46398,
+     "train_innings": 8287
+    }
+   },
+   "overshoot": [
+    0.4793315743183817,
+    0.12313104661389622,
+    0.1600703605980651,
+    0.1627088830255057,
+    0.029023746701846966,
+    0.04573438874230431,
+    0.0
+   ]
+  },
+  "ODI_total": {
+   "candidate": "grid_shift_rho",
+   "years": {
+    "2016": {
+     "shift": -15.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.48222,
+     "train_innings": 613
+    },
+    "2017": {
+     "shift": -15.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.47798,
+     "train_innings": 791
+    },
+    "2018": {
+     "shift": -10.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.48198,
+     "train_innings": 1071
+    },
+    "2019": {
+     "shift": -10.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.48556,
+     "train_innings": 1200
+    },
+    "2020": {
+     "shift": -10.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.48518,
+     "train_innings": 1298
+    },
+    "2021": {
+     "shift": -5.0,
+     "rho": 0.3,
+     "rel": false,
+     "train_logloss": 0.48253,
+     "train_innings": 1182
+    },
+    "2022": {
+     "shift": 0.0,
+     "rho": 0.3,
+     "rel": false,
+     "train_logloss": 0.4844,
+     "train_innings": 1174
+    },
+    "2023": {
+     "shift": -5.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.49323,
+     "train_innings": 1335
+    },
+    "2024": {
+     "shift": -5.0,
+     "rho": 0.3,
+     "rel": false,
+     "train_logloss": 0.49695,
+     "train_innings": 1384
+    },
+    "2025": {
+     "shift": 0.0,
+     "rho": 0.3,
+     "rel": false,
+     "train_logloss": 0.49643,
+     "train_innings": 1471
+    },
+    "2026": {
+     "shift": -5.0,
+     "rho": 0.45,
+     "rel": false,
+     "train_logloss": 0.50622,
+     "train_innings": 1496
+    },
+    "2027": {
+     "shift": -5.0,
+     "rho": 0.3,
+     "rel": false,
+     "train_logloss": 0.505,
+     "train_innings": 1662
+    }
+   },
+   "overshoot": [
+    0.44919786096256686,
+    0.1443850267379679,
+    0.1746880570409982,
+    0.1746880570409982,
+    0.026737967914438502,
+    0.030303030303030304,
+    0.0
+   ]
+  }
+ }
+}

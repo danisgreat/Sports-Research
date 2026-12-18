@@ -1,0 +1,28 @@
+per,comp,has_hcp,has_tot,has_h2h,has_model
+dev,Challenge Cup,308,318,675,375
+dev,Champions Cup,357,363,971,416
+dev,Japan League One,148,154,271,272
+dev,NPC,357,359,860,495
+dev,Premiership,903,910,1932,971
+dev,Pro D2,1295,1030,2367,898
+dev,Rugby World Cup,22,23,129,44
+dev,Six Nations,90,91,210,105
+dev,Super Rugby,648,656,1356,777
+dev,Tests,273,263,527,284
+dev,The Rugby Championship,60,60,120,72
+dev,Top 14,1055,1031,2417,1246
+dev,United Rugby Championship,825,820,1830,939
+test,Challenge Cup,195,195,195,195
+test,Champions Cup,238,238,238,238
+test,Japan League One,248,243,418,412
+test,NPC,217,232,302,300
+test,Other,20,20,19,0
+test,Premiership,338,342,348,343
+test,Pro D2,713,718,922,4
+test,Rugby World Cup,48,48,48,48
+test,Six Nations,60,60,60,60
+test,Super Rugby,322,336,341,341
+test,Tests,170,172,197,163
+test,The Rugby Championship,30,30,30,30
+test,Top 14,613,614,693,691
+test,United Rugby Championship,543,542,546,546

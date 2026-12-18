@@ -1,0 +1,11 @@
+{
+ "version": "market-v1 2026-12-18",
+ "form": "logit p_over = (1 - w) * logit(market_p_over) + w * logit(q_pre_toss_over) + c",
+ "chosen": "model_raw",
+ "w": 1.0,
+ "c": 0.0,
+ "fitted_on": "owner's logged cricket lines, BOOK_LINES.csv 2026-07-29 to 2026-12-16, 112 contracts in 48 games; development set only, in-sample to the logs; no market test possible",
+ "q_clip": 0.02,
+ "match_winner_input": null,
+ "match_winner_note": "closing match-winner probability did not improve innings forecasts on test games"
+}

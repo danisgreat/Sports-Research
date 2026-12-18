@@ -1,0 +1,70 @@
+{
+ "built": "2026-12-18",
+ "fitted_on": "development games 2024-08-31 and earlier (Betfair 2021-; AFL handicap also Squiggle Punters 2019-2020)",
+ "deploy": {
+  "HANDICAP": {
+   "model": "R1p_gap_plus_punters_2019_2020",
+   "dev_logloss": 0.6927497178967863,
+   "market_dev_logloss": 0.6934135337720599,
+   "params": {
+    "mu": [
+     0.5989085253707739
+    ],
+    "sd": [
+     7.196991664147938
+    ],
+    "beta": [
+     2.0966783976538808,
+     0.598957272132534
+    ]
+   }
+  },
+  "TOTAL": {
+   "model": "market",
+   "dev_logloss": 0.6930951553761712,
+   "market_dev_logloss": 0.6930201343607999,
+   "params": null
+  }
+ },
+ "slope": {
+  "AFL|HANDICAP": -0.050544730601018,
+  "AFL|TOTAL": -0.06177652744137945,
+  "AFLW|HANDICAP": -0.09211967655626485,
+  "AFLW|TOTAL": -0.0836645374170717
+ },
+ "models": {
+  "R1_gap": [
+   "gap"
+  ],
+  "R2_gap_feats": [
+   "gap",
+   "aflw_gap",
+   "feats"
+  ],
+  "R3_gap_feats_move": [
+   "gap",
+   "aflw_gap",
+   "feats",
+   "move"
+  ],
+  "R4_gap_feats_move_punters": [
+   "gap",
+   "aflw_gap",
+   "feats",
+   "move",
+   "pun"
+  ]
+ },
+ "feats": [
+  "inter_diff",
+  "km_diff",
+  "fam_diff",
+  "rest_diff",
+  "final",
+  "early",
+  "aflw"
+ ],
+ "verified_edge": false,
+ "rules_beating_book_on_test": [],
+ "note": "No frozen rule beat the book on the test years; p is the market's probability moved by a small dev-fitted residual and is NOT a verified edge."
+}

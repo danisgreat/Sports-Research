@@ -20,7 +20,7 @@ FOLDER = {
 _loaded = {}
 # IMPROVE-v1 (18 December 2026): an improvement-round model replaces the sport's best model only after it passed the
 # acceptance rule (better on held-out games in one family, not worse in any). The coordinator adds a sport here.
-ACCEPTED_IMPROVED = {"basketball", "american_football", "soccer"}
+ACCEPTED_IMPROVED = {"basketball", "american_football", "soccer", "tennis", "cricket"}
 
 
 @contextlib.contextmanager

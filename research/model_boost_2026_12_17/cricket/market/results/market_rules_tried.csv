@@ -1,0 +1,16 @@
+rule
+A:q_p_pre_toss:market_only
+A:q_p_pre_toss:model_raw
+A:q_p_pre_toss:shift_w
+A:q_p_pre_toss:lean_c
+A:q_p_pre_toss:shift_w_lean_c
+A:q_p_actual_order:market_only
+A:q_p_actual_order:model_raw
+A:q_p_actual_order:shift_w
+A:q_p_actual_order:lean_c
+A:q_p_actual_order:shift_w_lean_c
+A:bias:always_under
+B:first_innings_total:x_diff
+B:first_innings_total:x_mkt
+B:early_overs:x_diff
+B:early_overs:x_mkt

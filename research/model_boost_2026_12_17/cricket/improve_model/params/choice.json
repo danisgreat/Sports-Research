@@ -1,0 +1,11 @@
+{
+ "rule": "per target, lowest 2014-2017 log loss among the candidates; base kept unless the candidate beats it on 2014-2017 (experiments.py)",
+ "candidates_tried_per_target": 7,
+ "chosen": {
+  "T20_total": "base",
+  "T20_p": "mean_resid_a300",
+  "ODI_total": "base",
+  "ODI_o10": "base",
+  "ODI_o5": "mean_resid_a30"
+ }
+}

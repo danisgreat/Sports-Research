@@ -1,0 +1,134 @@
+{
+ "as_of": "2026-12-18",
+ "dev_end": "2022-12-31",
+ "features": [
+  "z_mkt",
+  "z_mod",
+  "pts_edge",
+  "line_size",
+  "line_sgn",
+  "home_dog",
+  "key",
+  "neutral_f",
+  "rest_f",
+  "c_Top 14",
+  "c_United Rugby Championship",
+  "c_Premiership",
+  "c_Super Rugby",
+  "c_Pro D2",
+  "c_NPC",
+  "c_Japan League One",
+  "c_Champions Cup",
+  "c_Challenge Cup",
+  "c_Tests"
+ ],
+ "model_comps": [
+  "Top 14",
+  "United Rugby Championship",
+  "Premiership",
+  "Super Rugby",
+  "Pro D2",
+  "NPC",
+  "Japan League One",
+  "Champions Cup",
+  "Challenge Cup",
+  "Tests"
+ ],
+ "families": {
+  "HANDICAP": {
+   "deployed": "V0",
+   "cols": [
+    "z_mkt"
+   ],
+   "coef": [
+    1.0
+   ],
+   "intercept": 0.0,
+   "ev_threshold": null,
+   "test_logloss": 0.6948107418225357,
+   "test_logloss_market": 0.6922657064805459,
+   "note": "dev-chosen model was worse than the market on test: p = market_p",
+   "research_failed_test": {
+    "chosen_on_dev": "V2 residual logistic (deployable features)",
+    "deployed": "V2",
+    "C": 1.0,
+    "ev_threshold": 0.04,
+    "cols": [
+     "z_mkt",
+     "z_mod",
+     "pts_edge",
+     "line_size",
+     "line_sgn",
+     "home_dog",
+     "key",
+     "neutral_f",
+     "rest_f",
+     "c_Top 14",
+     "c_United Rugby Championship",
+     "c_Premiership",
+     "c_Super Rugby",
+     "c_Pro D2",
+     "c_NPC",
+     "c_Japan League One",
+     "c_Champions Cup",
+     "c_Challenge Cup",
+     "c_Tests"
+    ],
+    "coef": [
+     1.3729877113644735,
+     -0.3922600929424014,
+     0.45376175977750394,
+     0.020660518324263334,
+     0.07633280507313503,
+     0.035573568011178,
+     0.08714782134287945,
+     0.0,
+     -0.06083701841132285,
+     0.021274413591026223,
+     0.1550253940704442,
+     -0.009883606476429333,
+     -0.05781440215606217,
+     0.02811303804627323,
+     0.10145734537826441,
+     0.0030087047112348116,
+     -0.21211634233295446,
+     -0.20875475165069324,
+     0.09698216273545594
+    ],
+    "intercept": -0.011292556525400047,
+    "dev_n": 5689,
+    "test_logloss": 0.6948107418225357,
+    "test_logloss_market": 0.6922657064805459
+   }
+  },
+  "TOTAL": {
+   "chosen_on_dev": "V2 residual logistic (deployable features)",
+   "deployed": "V0",
+   "cols": [
+    "z_mkt"
+   ],
+   "coef": [
+    1.0
+   ],
+   "intercept": 0.0,
+   "ev_threshold": null,
+   "note": "no variant beat the market on dev log loss: p = market_p",
+   "test_logloss": 0.6927020438766303,
+   "test_logloss_market": 0.6929486198728891
+  },
+  "WINNER": {
+   "deployed": "V1",
+   "cols": [
+    "z_mkt",
+    "z_mod"
+   ],
+   "coef": [
+    1.1648592897907974,
+    0.046192203085829636
+   ],
+   "intercept": 0.039279700993483005,
+   "test_logloss": 0.4911399853412648,
+   "test_logloss_market": 0.49359128286525267
+  }
+ }
+}
