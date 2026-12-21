@@ -18,7 +18,7 @@ No historical rows enter its registry or sequential test.
 (5) **FREEZE-v2**: nothing statistical changes until 100 RANK-v6 picks, then a review with six registered hypotheses; `ml audit-metrics` runs after every import.
 (6) **live sources in order** (SRC-LADDER-v1, owner order 3 December 2026, added after the release with no version change): `one-chat prepare` prints each game's live sources for every kind of fact, in the order to open them and asked live, and `ml source-ladder --fetch` opens them in turn until one answers. Only free sources are used: nothing that needs payment, a subscription, a login or a key is listed, and a page that asks for one is skipped ([record](research/verification/framework_change_2026-12-03-2/IMPLEMENTATION.md)). On 4 December 2026 43 rejected sources were re-tested live and 8 were good enough to return to the permitted list; 67 could not be reached that time ([record](research/verification/source_retest_2026-12-04-1/REPORT.md)). A second pass the same day reached 61 of those 67: 8 more were good enough, 53 stay rejected, and 6 could not be re-tested because the cloud environment would not allow their sites ([record](research/verification/source_retest_2026-12-04-2/REPORT.md)).
 (7) **the first 15 minutes after the listed start are normal** (LATE-GRACE-v1, owner order 5 December 2026, SCV-2026.12.05-v23; the other versions are unchanged): research and the seal may run up to 15 minutes past a game's scheduled start, and a game with no first-play capture is timed from its scheduled start plus 15 minutes when the card's not-started page was read at or after that start. A captured first play still governs. By the owner's decision the cards already sealed are rescored: seven games of 18 to 26 November now count (13 → 20 games in the sequence), with no change of verdict; their results were known when the rule was made ([amendment](research/external/EVALUATION_PLAN_v29.0_AMENDMENT_2026-12-05.md) · [record](research/verification/framework_change_2026-12-05-1/IMPLEMENTATION.md)).
-Not implemented, by standing owner rules: recording prices or closing lines, using the line as a prior, and earlier request times.
+Not implemented, by standing owner rules: recording prices or closing lines, using the line as a prior, and earlier request times. Since 18 December 2026 the first two are allowed for [research models](#research-models-since-12-december-2026) only; cards are unchanged.
 
 **Previous release — MDS-2026.12.01-v29.9 / CR-2026.12.01-R4 / P-2026.12.01-v29.9 / SCV-2026.12.01-v22: six owner items.** Owner order 1 December 2026 ([implementation](research/verification/framework_change_2026-12-01-1/IMPLEMENTATION.md)):
 (1) **conditional sealing**: `not_started_source: NONE_FOUND` seals when research ends before the scheduled start, timed from that start;
@@ -57,6 +57,15 @@ Not implemented, by standing owner rules: recording prices or closing lines, usi
 **Records and repairs - CR-2026.11.16-R1 (16 November 2026).** On-request comprehensive audit of P-001 to P-685 ([report](research/verification/retrospective_2026-11-16-1/RETROSPECTIVE_REPORT.md)) and four defect repairs that change no forecast or recorded score ([implementation](research/verification/framework_change_2026-11-16-1/IMPLEMENTATION.md)). Method, prompt suite and scoring versions are unchanged. The improvement plan is a proposal awaiting owner decisions ([CHANGE_PROPOSAL](research/verification/framework_change_2026-11-16-1/CHANGE_PROPOSAL.md)).
 
 **Earlier releases (v24.20 and before), dated notes and import sections:** [research/history/CURRENT_STATE_RELEASES.md](research/history/CURRENT_STATE_RELEASES.md); the full record is [CHANGELOG](CHANGELOG.md).
+
+## Research models (since 12 December 2026)
+
+Separate from the card workflow above. No card, rank, baseline, settlement or version has changed because of them.
+
+- **Where:** `python -m ml.boost request.txt` ([`research/model_boost_2026_12_17/`](research/model_boost_2026_12_17/)) and `python -m ml.sport_models` ([MODEL_QUICKSTART](MODEL_QUICKSTART.md)). The newer pair options need private local histories.
+- **Latest pair result:** [`--reviewed`](research/model_boost_2026_12_17/continuation/training/review/README.md) had at least one of two picks right on 354 of 420 settled games, against 352 before. The 95% interval of the difference includes zero.
+- **Against the market:** no sport model was shown to beat the closing line in any major market, and several markets could not be tested ([table](CHANGELOG.md#18-december-2026--research-models-per-sport-fits-closing-line-tests-and-the-price-rule-research-only-no-version-change)).
+- **Price rule:** for research models only, the owner allowed (18 December) historical closing lines and prices for testing, then bookmaker lines as model inputs (the second from a working-session note). No market-input model is in `main`. The [card rules](CORE.md) stay market-blind.
 
 ## Authority
 
