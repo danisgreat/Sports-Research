@@ -10,7 +10,7 @@
 | Registered prospective evaluation plan (Track P, 600-game horizon) | [research/external/EVALUATION_PLAN_v29.0.md](research/external/EVALUATION_PLAN_v29.0.md) |
 | Shadow top-two selection (SELECT-SHADOW-v2, registered separately; v1 superseded unused) | [research/external/SELECTION_SHADOW_PLAN_v2.md](research/external/SELECTION_SHADOW_PLAN_v2.md), [`ml/selection_shadow.py`](ml/selection_shadow.py) |
 | Reviewed competition aliases for the kit row named in the packet | [research/one_chat/KIT_COMPETITION_ALIASES.csv](research/one_chat/KIT_COMPETITION_ALIASES.csv) |
-| Research chat brief & `ONECHAT_V1` block schema | [research/external/ONE_CHAT_BRIEF_v29.5.md](research/external/ONE_CHAT_BRIEF_v29.5.md), [templates](research/external/templates/) |
+| Research chat brief & `ONECHAT_V1` block schema | [research/external/ONE_CHAT_BRIEF_v30.0.md](research/external/ONE_CHAT_BRIEF_v30.0.md), [templates](research/external/templates/) |
 | Current chat upload package (kit, parameters, reader access, per-sport sources) | [research/external/README.md](research/external/README.md), [`ml/kit/sr_kit.py`](ml/kit/sr_kit.py) |
 | One-chat intakes, scores, schedule sources & deep loss register | [research/one_chat/README.md](research/one_chat/README.md), [research/deep_loss/README.md](research/deep_loss/README.md) |
 | Historical pre-event validation (Track H, HPPV-v1) | [research/verification/historical_pre_event_v1/README.md](research/verification/historical_pre_event_v1/README.md) |
@@ -35,5 +35,14 @@
 | Legacy repository-side `PICKS_V2` prompts 1–8 & mini workflow | [research/prompts/README.md](research/prompts/README.md), [WORKFLOW.md](WORKFLOW.md), [REFERENCE_MODEL_PROTOCOL.md](REFERENCE_MODEL_PROTOCOL.md), [ADJUSTMENT_LEDGER_PROTOCOL.md](ADJUSTMENT_LEDGER_PROTOCOL.md), [BENCHMARK_PROTOCOL.md](BENCHMARK_PROTOCOL.md), [ARCHIVE_USE_GUIDE.md](ARCHIVE_USE_GUIDE.md) |
 | Retired five-lane external route (`EXT-v2` / `EXT-v3` pointers) | [EXTERNAL_RESEARCH_PROTOCOL.md](EXTERNAL_RESEARCH_PROTOCOL.md) |
 | Compatibility pointers | [METHOD.md](METHOD.md), [PROMPTS.md](PROMPTS.md) |
+
+## 4. Research models (not card authority)
+
+| Role | File |
+|---|---|
+| One entry point and paper-only opening-total ledger | [`ml/boost/`](ml/boost/__init__.py) |
+| Per-sport reports, closing-line tests and pair options | [`research/model_boost_2026_12_17/`](research/model_boost_2026_12_17/), [current status](CURRENT_STATE.md#research-models-since-12-december-2026) |
+| Portable sport models and how to run them | [MODEL_QUICKSTART.md](MODEL_QUICKSTART.md), [research/sport_models/README.md](research/sport_models/README.md) |
+| Historical data audits of 16 and 17 December | [research/audit_2026_12_16/README.md](research/audit_2026_12_16/README.md), [research/audit_2026_12_17/README.md](research/audit_2026_12_17/README.md) |
 
 **History, not instructions:** `archive/`, closed `prediction logs/` Parts 1–10, dated folders under `research/verification/`, `research/issued_research/`, `research/model_shadow/`, and [archive/root_documents_2026-10-14/](archive/root_documents_2026-10-14/README.md).
