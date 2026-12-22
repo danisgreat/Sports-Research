@@ -21,7 +21,7 @@
 | [Soccer](research/model_boost_2026_12_17/soccer/REPORT.md) | 56,549 games, over/under 2.5 goals | −4.6% to −5.8% at Pinnacle closing prices; corners and first half untested |
 | [Tennis](research/model_boost_2026_12_17/tennis/REPORT.md) | match winner, about 49,500 matches | −5% to −6% at Pinnacle closing prices; games handicap and totals untested |
 
-- **Owner decisions, research models only.** Historical closing lines and prices may be downloaded and stored to test models (recorded in the sport reports above). Later the same day the owner also allowed bookmaker lines as model inputs and priors. That second answer was given in a working session and is recorded from its note; no market-input model is in `main`. No change to the card rules ([CORE](CORE.md): `SPORTS_ONLY / MARKET_BLIND`, `STATS-ONLY-v2`, `FREEZE-v2`) was ordered.
+- **Owner decision, research models only.** Historical closing lines and prices may be downloaded and stored to test models (recorded in the sport reports above). Bookmaker lines are not allowed as model inputs or priors. No change to the card rules ([CORE](CORE.md): `SPORTS_ONLY / MARKET_BLIND`, `STATS-ONLY-v2`, `FREEZE-v2`) was ordered.
 
 ## 17 December 2026 — research: recovered fixtures, backfill and joint validation through 15 December AEDT (research only; no version change)
 

@@ -45,7 +45,7 @@ Per-sport models fitted from 12 to 18 December 2026 live in [`research/model_boo
 
 ## Honesty and limits
 
-- **SPORTS_ONLY / MARKET_BLIND:** no odds, tips, line movement or prediction markets in research or pricing. Sources that carry prices may supply sporting fields only with prices dropped (`STATS-ONLY-v2`). This governs cards. Research models have a separate [exception since 18 December 2026](CURRENT_STATE.md#research-models-since-12-december-2026).
+- **SPORTS_ONLY / MARKET_BLIND:** no odds, tips, line movement or prediction markets in research or pricing. Sources that carry prices may supply sporting fields only with prices dropped (`STATS-ONLY-v2`). This governs cards. Since 18 December 2026 research models may also be [tested against closing lines](CURRENT_STATE.md#research-models-since-12-december-2026).
 - **Separate evidence tracks:** Historical evidence (**Track H**, [HPPV-v1](research/verification/historical_pre_event_v1/README.md)) and prospective evidence (**Track P**, [EVALUATION_PLAN_v29.0.md](research/external/EVALUATION_PLAN_v29.0.md)) are never pooled.
 - **No performance certification:** fitted models stay separate from cards until promoted (`ML-SEP-v1`); nothing here is certified until Track P crosses its registered threshold.
 
