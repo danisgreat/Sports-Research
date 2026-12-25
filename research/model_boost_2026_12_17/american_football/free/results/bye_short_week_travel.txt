@@ -1,0 +1,14 @@
+NFL home on bye only n 154 mean residual margin 0.37 +- 1.65
+NFL away on bye only n 145 mean residual margin -2.28 +- 2.1
+NFL home on short week only n 5 mean residual margin -5.89 +- 11.23
+NFL away on short week only n 5 mean residual margin -4.56 +- 18.02
+NCAA FBS home on bye only n 770 mean residual margin 2.02 +- 1.15
+NCAA FBS away on bye only n 745 mean residual margin -0.57 +- 1.17
+NCAA FBS home on short week only n 36 mean residual margin 2.71 +- 4.58
+NCAA FBS away on short week only n 18 mean residual margin 0.27 +- 6.55
+CFL home on bye only n 141 mean residual margin -0.12 +- 2.41
+CFL away on bye only n 62 mean residual margin -2.41 +- 3.62
+CFL home on short week only n 41 mean residual margin -2.1 +- 4.38
+CFL away on short week only n 50 mean residual margin 0.69 +- 4.15
+NFL away travel per 1000 km -0.342 +- 0.449 n 2929
+NFL away travel per time zone -0.526 +- 0.549 n 2929

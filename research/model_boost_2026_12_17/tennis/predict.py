@@ -145,10 +145,13 @@ def game_info_for(game, R, index, by_token):
     best = None
     for tr in tours:
         keys = [resolve.resolve_player(n, index, by_token, tr) for n in names]
-        found = sum(k is not None for k, _ in keys)
+        found = sum(k is not None or how.startswith(resolve.UNCLEAR) for k, how in keys)
         if best is None or found > best[0]:
             best = (found, tr, keys)
     _, tour, keys = best
+    for k, how in keys:
+        if how.startswith(resolve.UNCLEAR):
+            raise ValueError(how)
     if not comp["tour"]:
         notes.append(f"tour {tour} chosen from the player names")
     level = comp["level"]

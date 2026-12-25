@@ -1,0 +1,114 @@
+family,rule,count
+HANDICAP,B1 handicap favourite [ALL],2
+HANDICAP,B2 handicap underdog [ALL],2
+HANDICAP,B3 home underdog (not neutral) [ALL],2
+HANDICAP,B4 away underdog (not neutral) [ALL],2
+HANDICAP,B5 big underdog |line|>=15 [ALL],2
+HANDICAP,B6 small favourite |line|<=5 [ALL],2
+HANDICAP,B7 home side (not neutral) [ALL],2
+TOTAL,B8 over [ALL],2
+TOTAL,B9 under [ALL],2
+TOTAL,B10 under on high totals (line>=55) [ALL],2
+TOTAL,B11 over on low totals (line<=40) [ALL],2
+WINNER,B12 winner favourite p>=0.80 (1x2 price) [ALL],2
+WINNER,B13 winner longshot p<=0.20 (1x2 price) [ALL],2
+WINNER,B14 winner favourite 0.55-0.80 [ALL],2
+WINNER,B15 winner home (not neutral) [ALL],2
+HANDICAP,B1 handicap favourite [Challenge Cup],2
+HANDICAP,B1 handicap favourite [Champions Cup],2
+HANDICAP,B1 handicap favourite [Japan League One],2
+HANDICAP,B1 handicap favourite [NPC],2
+HANDICAP,B1 handicap favourite [Premiership],2
+HANDICAP,B1 handicap favourite [Pro D2],2
+HANDICAP,B1 handicap favourite [Super Rugby],2
+HANDICAP,B1 handicap favourite [Tests],2
+HANDICAP,B1 handicap favourite [Top 14],2
+HANDICAP,B1 handicap favourite [United Rugby Championship],2
+HANDICAP,B2 handicap underdog [Challenge Cup],2
+HANDICAP,B2 handicap underdog [Champions Cup],2
+HANDICAP,B2 handicap underdog [Japan League One],2
+HANDICAP,B2 handicap underdog [NPC],2
+HANDICAP,B2 handicap underdog [Premiership],2
+HANDICAP,B2 handicap underdog [Pro D2],2
+HANDICAP,B2 handicap underdog [Super Rugby],2
+HANDICAP,B2 handicap underdog [Tests],2
+HANDICAP,B2 handicap underdog [Top 14],2
+HANDICAP,B2 handicap underdog [United Rugby Championship],2
+HANDICAP,B3 home underdog (not neutral) [Champions Cup],2
+HANDICAP,B3 home underdog (not neutral) [NPC],2
+HANDICAP,B3 home underdog (not neutral) [Premiership],2
+HANDICAP,B3 home underdog (not neutral) [Super Rugby],2
+HANDICAP,B3 home underdog (not neutral) [Top 14],2
+HANDICAP,B3 home underdog (not neutral) [United Rugby Championship],2
+TOTAL,B8 over [Challenge Cup],2
+TOTAL,B8 over [Champions Cup],2
+TOTAL,B8 over [Japan League One],2
+TOTAL,B8 over [NPC],2
+TOTAL,B8 over [Premiership],2
+TOTAL,B8 over [Pro D2],2
+TOTAL,B8 over [Super Rugby],2
+TOTAL,B8 over [Tests],2
+TOTAL,B8 over [Top 14],2
+TOTAL,B8 over [United Rugby Championship],2
+TOTAL,B9 under [Challenge Cup],2
+TOTAL,B9 under [Champions Cup],2
+TOTAL,B9 under [Japan League One],2
+TOTAL,B9 under [NPC],2
+TOTAL,B9 under [Premiership],2
+TOTAL,B9 under [Pro D2],2
+TOTAL,B9 under [Super Rugby],2
+TOTAL,B9 under [Tests],2
+TOTAL,B9 under [Top 14],2
+TOTAL,B9 under [United Rugby Championship],2
+HANDICAP+TOTAL,S0 every side best vs average,1
+HANDICAP,S1 shop EV>=0.00,1
+TOTAL,S1 shop EV>=0.00,1
+HANDICAP,S1 shop EV>=0.02,1
+TOTAL,S1 shop EV>=0.02,1
+HANDICAP,S1 shop EV>=0.04,1
+TOTAL,S1 shop EV>=0.04,1
+HANDICAP,S1 shop EV>=0.06,1
+TOTAL,S1 shop EV>=0.06,1
+HANDICAP,S1 shop EV>=0.08,1
+TOTAL,S1 shop EV>=0.08,1
+HANDICAP,V0 market only C=None,5
+HANDICAP,V1 blend (market + model) C=None,5
+HANDICAP,V2 residual logistic (deployable features) C=0.003,5
+HANDICAP,V2 residual logistic (deployable features) C=0.01,5
+HANDICAP,V2 residual logistic (deployable features) C=0.03,5
+HANDICAP,V2 residual logistic (deployable features) C=0.1,5
+HANDICAP,V2 residual logistic (deployable features) C=1.0,5
+HANDICAP,V2b residual logistic + market microstructure C=0.003,5
+HANDICAP,V2b residual logistic + market microstructure C=0.01,5
+HANDICAP,V2b residual logistic + market microstructure C=0.03,5
+HANDICAP,V2b residual logistic + market microstructure C=0.1,5
+HANDICAP,V2b residual logistic + market microstructure C=1.0,5
+HANDICAP,V3 gradient boosting (deployable features) C=200,5
+HANDICAP,V3 gradient boosting (deployable features) C=400,5
+TOTAL,V0 market only C=None,5
+TOTAL,V1 blend (market + model) C=None,5
+TOTAL,V2 residual logistic (deployable features) C=0.003,5
+TOTAL,V2 residual logistic (deployable features) C=0.01,5
+TOTAL,V2 residual logistic (deployable features) C=0.03,5
+TOTAL,V2 residual logistic (deployable features) C=0.1,5
+TOTAL,V2 residual logistic (deployable features) C=1.0,5
+TOTAL,V2b residual logistic + market microstructure C=0.003,5
+TOTAL,V2b residual logistic + market microstructure C=0.01,5
+TOTAL,V2b residual logistic + market microstructure C=0.03,5
+TOTAL,V2b residual logistic + market microstructure C=0.1,5
+TOTAL,V2b residual logistic + market microstructure C=1.0,5
+TOTAL,V3 gradient boosting (deployable features) C=200,5
+TOTAL,V3 gradient boosting (deployable features) C=400,5
+HANDICAP,O1 opening EV>=0.03,2
+TOTAL,O1 opening EV>=0.03,2
+HANDICAP,O1 opening EV>=0.05,2
+TOTAL,O1 opening EV>=0.05,2
+HANDICAP,O1 opening EV>=0.08,2
+TOTAL,O1 opening EV>=0.08,2
+HANDICAP,O2 follow move,1
+TOTAL,O2 follow move,1
+HANDICAP,H Japan League One,2
+TOTAL,H Japan League One,2
+HANDICAP,H Tests,2
+TOTAL,H Tests,2
+WINNER,V1 blend,1

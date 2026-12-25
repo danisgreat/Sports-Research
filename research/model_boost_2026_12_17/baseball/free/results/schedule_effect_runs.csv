@@ -1,0 +1,4 @@
+group,mean_runs,bat_day_off,bat_3plus_off,bat_games7,bat_road_trip,field_day_off,field_3plus_off,field_games7,field_road_trip
+MLB,4.52,0.148,0.067,0.028,-0.004,-0.019,0.006,-0.032,-0.002
+summer,5.05,0.099,0.186,0.006,0.006,-0.041,-0.318,0.018,-0.0
+winter,4.56,0.083,0.234,0.014,0.036,-0.149,-0.527,-0.017,0.01

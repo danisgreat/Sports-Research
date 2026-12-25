@@ -1,0 +1,9 @@
+id,rule,family,price,why_selected,registered_utc
+P1,B3 home underdog (not neutral) [NPC],HANDICAP,best,only bias rule x competition x price with dev (2016-2022) bootstrap lower bound > 0 (1 of 92 dev cells: 46 rule x competition pairs x 2 prices; the count 130 written at registration was a slip),2026-12-18T04:30Z
+P2,S1 shop EV>=0.08 vs leave-one-out consensus,HANDICAP,taken,only line-shopping threshold with dev lower bound > 0 (1 of 15 dev cells),2026-12-18T04:30Z
+P3,V2 residual logistic (deployable features) C=1.0 EV>=0.04 at average price,HANDICAP,avg,lowest dev leave-one-year-out log loss among V1-V3 (gain 0.0003 over market); threshold with best dev ROI,2026-12-18T04:30Z
+P4,TOTAL residual: market only (no bets),TOTAL,-,no variant beat the market's dev log loss,2026-12-18T04:30Z
+P5,H model side at consensus close: Japan League One,HANDICAP+TOTAL,avg and best,pre-registered by the task (hint from the 18 Dec closing-line test); dev years already show 57%/61% hits,2026-12-18T04:30Z
+P6,H model side at consensus close: Tests,HANDICAP+TOTAL,avg and best,pre-registered by the task; dev years show 57%/55% hits,2026-12-18T04:30Z
+P7,B2 handicap underdog (all games),HANDICAP,best,"not selected by the dev rule (dev +0.9% [-1.4,+3.2]) but the largest structural bias found (favourites cover 47.3% vs market 49.8%, every dev year); reported as a secondary test",2026-12-18T04:30Z
+P8,O1/O2 opening-price rules,HANDICAP+TOTAL,opening,none selected: model does not predict price moves on dev (CLV 50.3%) and O1 dev returns are negative,2026-12-18T04:30Z

@@ -1,0 +1,5 @@
+{
+ "draws": 2714130000,
+ "bootstrap_resamples_per_check": 2000,
+ "kind": "game-level bootstrap draws"
+}

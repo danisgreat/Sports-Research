@@ -1,0 +1,4 @@
+sample,matches,main_as_served,main_walk_forward,free_walk_forward
+all,873,0.6219,0.5691,0.5543
+both players in main's saved state,771,0.6116,0.5755,0.5631
+a player missing from main's saved state,102,0.7003,0.5205,0.4882

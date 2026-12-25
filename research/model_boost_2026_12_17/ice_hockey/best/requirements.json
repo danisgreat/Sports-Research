@@ -1,0 +1,212 @@
+{
+ "sport": "Ice Hockey",
+ "date": "2026-12-18",
+ "model": "research/model_boost_2026_12_17/ice_hockey/best/predict_best.py",
+ "decision_rule": "a piece changes p only if the pooled out-of-time (development SBR 2016-2022 + test HF 2025-26/2026-27) log-loss difference against the p it replaces has a 95% game-bootstrap interval entirely below 0; rule written after the component numbers were seen",
+ "bet_rules": {
+  "passed": [],
+  "watch": [
+   {
+    "name": "NHL totals at the opening line (OPENBL EV >= 0)",
+    "dev_return": "+5.9% (+2.3 to +9.5), 2,712 bets, SBR 2018-2022",
+    "test_return": "+3.0% (-2.8 to +8.8), 1,022 bets, HF 2025-26/2026-27 (assumed opening prices)"
+   }
+  ]
+ },
+ "keys": [
+  {
+   "key": "price",
+   "format": "Price: Rangers +1.5 @ 1.65; Flyers -0.5 @ 1.80; Over 5.5 @ 1.95; Under 5.5 @ 1.87",
+   "level": "REQUIRED",
+   "available": "from the opener to puck drop",
+   "measured": {
+    "nhl_moneyline_price_vs_v4_pooled_ll": [
+     -0.0043,
+     -0.0061,
+     -0.0025
+    ],
+    "nhl_moneyline_test_ll": [
+     -0.0066,
+     -0.0105,
+     -0.0026
+    ],
+    "nhl_puckline_price_vs_v4_pooled_ll": [
+     -0.0029,
+     -0.0047,
+     -0.001
+    ],
+    "nhl_puckline_test_ll": [
+     0.0013,
+     -0.0026,
+     0.0052
+    ],
+    "nhl_total_price_vs_recal_pooled_ll": [
+     -0.0004,
+     -0.0018,
+     0.0011
+    ],
+    "nhl_total_test_ll": [
+     -0.0035,
+     -0.0061,
+     -0.0009
+    ]
+   },
+   "changes_p": "NHL moneyline and +-1.5 puck line (p = de-margined price); totals and other competitions: market_p only",
+   "if_missing": "p = model; market_p = 0.5 at the line (market_p_assumed); quality MINIMAL/PARTIAL; bet NO BET",
+   "source": "owner's bookmaker screen at bet time"
+  },
+  {
+   "key": "opening",
+   "format": "Opening: Over 5.5 @ 2.00; Under 5.5 @ 1.83 (posted 16 December 2026 10:00 AEDT)",
+   "level": "RECOMMENDED",
+   "applies_to": "NHL totals (WATCH rule) and moneylines (OPENBL when no current price)",
+   "available": "when the market opens",
+   "measured": {
+    "nhl_moneyline_openbl_vs_v4_pooled_ll": [
+     -0.0023,
+     -0.0039,
+     -0.0007
+    ],
+    "nhl_moneyline_opening_price_alone_vs_v4_pooled_ll": [
+     -0.0016,
+     -0.0034,
+     0.0003
+    ],
+    "nhl_total_openbl_vs_recal_pooled_ll": [
+     0.0002,
+     -0.0001,
+     0.0005
+    ],
+    "watch_rule_test_return": [
+     0.03,
+     -0.028,
+     0.088
+    ],
+    "e2e_watch_rows_test": 731,
+    "e2e_watch_hit_rate_test": 0.526
+   },
+   "changes_p": "NHL moneyline without a current price (OPENBL); totals: no (WATCH only)",
+   "if_missing": "no WATCH evaluation; 'opening' in info_missing for NHL totals",
+   "source": "record at market open"
+  },
+  {
+   "key": "rest",
+   "format": "Rest: Rangers 0 (back-to-back); Flyers 2",
+   "level": "RECOMMENDED",
+   "available": "always (schedule)",
+   "measured": {
+    "nhl_untouched_2020_2026_known_vs_unknown_ll11": [
+     -0.00044,
+     -0.00084,
+     -4e-05
+    ],
+    "nhl_b2b_or_long_gap_games_ll11": [
+     -0.00093,
+     -0.00178,
+     -7e-05
+    ],
+    "all_17_competitions_ll11": [
+     -3e-05,
+     -0.00019,
+     0.00013
+    ]
+   },
+   "changes_p": "yes, all competitions (rest days of the v4 rest GLM)",
+   "if_missing": "state ends 15 Dec 2026: if more than a day older than the game, rest is unknown (no back-to-back/long-rest flag); 'rest' in info_missing",
+   "source": "league schedule (NHL schedule API, flashscore fixtures)"
+  },
+  {
+   "key": "close",
+   "format": "Close: Over 5.5 @ 1.87",
+   "level": "OPTIONAL",
+   "available": "at puck drop",
+   "changes_p": "as Price when no Price is given",
+   "if_missing": "nothing",
+   "source": "record at puck drop"
+  },
+  {
+   "key": "goalies",
+   "format": "Goalies: Rangers = Igor Shesterkin; Flyers = Samuel Ersson",
+   "level": "OPTIONAL",
+   "available": "1-3 h before puck drop",
+   "measured": {
+    "actual_starter_vs_v4_test_ll7": [
+     -0.00011,
+     -0.00029,
+     6e-05
+    ],
+    "actual_starter_vs_v4_dev_ll7": [
+     -8e-05,
+     -0.00021,
+     4e-05
+    ],
+    "predicted_starter_vs_v4_test_ll7": [
+     3e-05,
+     -6e-05,
+     0.00012
+    ]
+   },
+   "changes_p": "no (read and reported)",
+   "if_missing": "nothing",
+   "source": "team announcements"
+  },
+  {
+   "key": "bet time",
+   "format": "Bet time: 17 December 2026 18:30 AEDT",
+   "level": "OPTIONAL",
+   "changes_p": "no (recorded)",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "book",
+   "format": "Book: Pinnacle",
+   "level": "OPTIONAL",
+   "changes_p": "no (recorded)",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "out",
+   "format": "Out: Flyers: Sean Couturier; Rangers: none",
+   "level": "OPTIONAL",
+   "changes_p": "no (no injury history to validate)",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "lineups",
+   "format": "Lineups: Flyers: ...",
+   "level": "OPTIONAL",
+   "changes_p": "no (no line-up history)",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "venue",
+   "format": "Venue: Avicii Arena (neutral)",
+   "level": "OPTIONAL",
+   "changes_p": "no (no neutral games in the history; the 'Home side: neutral' header line still removes the home edge in the base model)",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "weather",
+   "level": "NOT USED"
+  },
+  {
+   "key": "referee",
+   "level": "NOT USED"
+  },
+  {
+   "key": "notes",
+   "level": "NOT USED"
+  }
+ ],
+ "quality": {
+  "FULL": "price for the contract and every recommended key present (Rest when the state is stale; Opening on NHL totals)",
+  "PARTIAL": "a price, opening price or Rest line present, not all",
+  "MINIMAL": "none"
+ },
+ "no_free_history": [
+  "timestamped opening/current prices (NHL after Nov 2022 only as consensus; no European league archive)",
+  "confirmed starters outside the NHL",
+  "injuries and line-ups",
+  "book and price actually obtained"
+ ]
+}

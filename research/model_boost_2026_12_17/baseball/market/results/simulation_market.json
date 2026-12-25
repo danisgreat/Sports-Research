@@ -1,0 +1,13 @@
+{
+ "draws": 999388000000,
+ "bootstrap_resamples": 249000000,
+ "resamples_per_interval": 1000000,
+ "what": "game-level Poisson-bootstrap draws (resamples x games) for every reported interval, dev + test",
+ "tried": {
+  "model_specs": 27,
+  "bet_cells": 88,
+  "bias_hypotheses": 12,
+  "opener_cells": 8
+ },
+ "frozen_rules": 3
+}

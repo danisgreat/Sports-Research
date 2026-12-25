@@ -1,4 +1,5 @@
 """pytest research/model_boost_2026_12_17/rugby_league/tests/test_predict.py"""
+import datetime as dt
 import importlib.util
 import os
 import sys
@@ -41,6 +42,12 @@ def _parse(text):
     return g, contracts_for(g)
 
 
+def _parse_after_history(P, text):
+    game, contracts = _parse(text)
+    game["scheduled_start"] = dt.date.fromordinal(P._load_committed()["last_day"] + 1).isoformat()
+    return game, contracts
+
+
 def _check(rows):
     assert rows
     by = {}
@@ -58,7 +65,7 @@ def _check(rows):
 
 def test_owner_example_committed_params():
     P = _predict_mod()
-    game, contracts = _parse(EXAMPLE)
+    game, contracts = _parse_after_history(P, EXAMPLE)
     rows = P.predict(game, contracts)
     assert len(rows) == len(contracts) == 4
     _check(rows)
@@ -67,7 +74,7 @@ def test_owner_example_committed_params():
 
 def test_nrl_whole_number_lines_push():
     P = _predict_mod()
-    game, contracts = _parse(NRL_EXAMPLE)
+    game, contracts = _parse_after_history(P, NRL_EXAMPLE)
     rows = P.predict(game, contracts)
     _check(rows)
     assert all(r["p_push"] > 0 for r in rows)          # 2.0 and 44.0 can land exactly
@@ -75,12 +82,24 @@ def test_nrl_whole_number_lines_push():
 
 def test_unknown_team_falls_back_to_prior():
     P = _predict_mod()
-    game, contracts = _parse(EXAMPLE.replace("New Zealand", "Atlantis Islanders"))
+    game, contracts = _parse_after_history(P, EXAMPLE.replace("New Zealand", "Atlantis Islanders"))
     rows = P.predict(game, contracts)
     _check(rows)
     assert "unknown team" in rows[0]["basis"]
 
+def test_history_game_uses_replay(monkeypatch):
+    P = _predict_mod()
+    game, contracts = _parse(EXAMPLE)
+    day = dt.date.fromordinal(P._load_committed()["last_day"])
+    game["scheduled_start"] = day.isoformat()
+    def replay(asof, pool):
+        assert asof == day
+        raise RuntimeError("replay called")
+    monkeypatch.setattr(P, "_replay", replay)
+    with pytest.raises(RuntimeError, match="replay called"):
+        P.predict(game, contracts)
 
+        
 @pytest.mark.skipif(not PRIVATE_TABLE.exists(), reason="private results table not on this machine")
 def test_as_of_uses_only_earlier_rows():
     P = _predict_mod()

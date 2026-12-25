@@ -1,0 +1,170 @@
+kind,name,detail,at
+rater,"k_early=0.25,n_early=5",ll -3.762366 vs -3.763172,18:18:19
+rater,"k_early=0.5,n_early=5",ll -3.761826 vs -3.762366,18:18:20
+rater,"k_early=1.0,n_early=5",ll -3.761462 vs -3.761826,18:18:20
+rater,"k_early=1.5,n_early=5",ll -3.761923 vs -3.761462,18:18:21
+rater,"k_early=2.0,n_early=5",ll -3.763087 vs -3.761462,18:18:22
+rater,"k_early=0.25,n_early=10",ll -3.762020 vs -3.761462,18:18:23
+rater,"k_early=0.5,n_early=10",ll -3.761414 vs -3.761462,18:18:24
+rater,"k_early=1.0,n_early=10",ll -3.761502 vs -3.761414,18:18:24
+rater,"k_early=1.5,n_early=10",ll -3.762908 vs -3.761414,18:18:25
+rater,"k_early=2.0,n_early=10",ll -3.765280 vs -3.761414,18:18:26
+rater,"k_early=0.25,n_early=20",ll -3.761834 vs -3.761414,18:18:27
+rater,"k_early=0.5,n_early=20",ll -3.761450 vs -3.761414,18:18:28
+rater,"k_early=1.0,n_early=20",ll -3.762627 vs -3.761414,18:18:28
+rater,"k_early=1.5,n_early=20",ll -3.765486 vs -3.761414,18:18:29
+rater,"k_early=2.0,n_early=20",ll -3.769416 vs -3.761414,18:18:30
+rater,AHL k_early=0.0,ll -3.798263 vs -3.797353,18:18:32
+rater,Czech Extraliga k_early=0.0,ll -3.692580 vs -3.692643,18:18:32
+rater,Czech U20 Extraliga k_early=0.0,ll -3.978572 vs -3.977128,18:18:32
+rater,DEL k_early=0.0,ll -3.768953 vs -3.768486,18:18:32
+rater,Denmark Metal Ligaen k_early=0.0,ll -3.819491 vs -3.816511,18:18:32
+rater,Finland U20 SM-sarja k_early=0.0,ll -3.964554 vs -3.959091,18:18:32
+rater,HockeyAllsvenskan k_early=0.0,ll -3.718432 vs -3.717515,18:18:32
+rater,KHL k_early=0.0,ll -3.567136 vs -3.566579,18:18:32
+rater,Kazakhstan Pro Hokei Ligasy k_early=0.0,ll -3.740550 vs -3.731338,18:18:32
+rater,Liiga k_early=0.0,ll -3.630709 vs -3.630896,18:18:32
+rater,NHL k_early=0.0,ll -3.745033 vs -3.745169,18:18:32
+rater,SHL k_early=0.0,ll -3.654994 vs -3.654496,18:18:32
+rater,Swiss National League k_early=0.0,ll -3.752815 vs -3.754734,18:18:32
+rater,AHL k_early=0.25,ll -3.797706 vs -3.797353,18:18:32
+rater,Czech Extraliga k_early=0.25,ll -3.692371 vs -3.692580,18:18:32
+rater,Czech U20 Extraliga k_early=0.25,ll -3.977342 vs -3.977128,18:18:33
+rater,DEL k_early=0.25,ll -3.768574 vs -3.768486,18:18:33
+rater,Denmark Metal Ligaen k_early=0.25,ll -3.817602 vs -3.816511,18:18:33
+rater,Finland U20 SM-sarja k_early=0.25,ll -3.961064 vs -3.959091,18:18:33
+rater,HockeyAllsvenskan k_early=0.25,ll -3.717790 vs -3.717515,18:18:33
+rater,KHL k_early=0.25,ll -3.566702 vs -3.566579,18:18:33
+rater,Kazakhstan Pro Hokei Ligasy k_early=0.25,ll -3.735274 vs -3.731338,18:18:33
+rater,Liiga k_early=0.25,ll -3.630686 vs -3.630709,18:18:33
+rater,NHL k_early=0.25,ll -3.745094 vs -3.745033,18:18:33
+rater,SHL k_early=0.25,ll -3.654562 vs -3.654496,18:18:33
+rater,Swiss National League k_early=0.25,ll -3.753537 vs -3.752815,18:18:33
+rater,AHL k_early=0.5,ll -3.797353 vs -3.797353,18:18:33
+rater,Czech Extraliga k_early=0.5,ll -3.692643 vs -3.692371,18:18:33
+rater,Czech U20 Extraliga k_early=0.5,ll -3.977128 vs -3.977128,18:18:33
+rater,DEL k_early=0.5,ll -3.768486 vs -3.768486,18:18:33
+rater,Denmark Metal Ligaen k_early=0.5,ll -3.816511 vs -3.816511,18:18:33
+rater,Finland U20 SM-sarja k_early=0.5,ll -3.959091 vs -3.959091,18:18:33
+rater,HockeyAllsvenskan k_early=0.5,ll -3.717515 vs -3.717515,18:18:33
+rater,KHL k_early=0.5,ll -3.566579 vs -3.566579,18:18:33
+rater,Kazakhstan Pro Hokei Ligasy k_early=0.5,ll -3.731338 vs -3.731338,18:18:33
+rater,Liiga k_early=0.5,ll -3.630896 vs -3.630686,18:18:33
+rater,NHL k_early=0.5,ll -3.745169 vs -3.745033,18:18:33
+rater,SHL k_early=0.5,ll -3.654496 vs -3.654496,18:18:33
+rater,Swiss National League k_early=0.5,ll -3.754734 vs -3.752815,18:18:33
+rater,AHL k_early=1.0,ll -3.797186 vs -3.797353,18:18:34
+rater,Czech Extraliga k_early=1.0,ll -3.694357 vs -3.692371,18:18:34
+rater,Czech U20 Extraliga k_early=1.0,ll -3.979085 vs -3.977128,18:18:34
+rater,DEL k_early=1.0,ll -3.769065 vs -3.768486,18:18:34
+rater,Denmark Metal Ligaen k_early=1.0,ll -3.816331 vs -3.816511,18:18:34
+rater,Finland U20 SM-sarja k_early=1.0,ll -3.958622 vs -3.959091,18:18:34
+rater,HockeyAllsvenskan k_early=1.0,ll -3.717906 vs -3.717515,18:18:34
+rater,KHL k_early=1.0,ll -3.567116 vs -3.566579,18:18:34
+rater,Kazakhstan Pro Hokei Ligasy k_early=1.0,ll -3.726637 vs -3.731338,18:18:34
+rater,Liiga k_early=1.0,ll -3.631937 vs -3.630686,18:18:34
+rater,NHL k_early=1.0,ll -3.745358 vs -3.745033,18:18:34
+rater,SHL k_early=1.0,ll -3.655252 vs -3.654496,18:18:34
+rater,Swiss National League k_early=1.0,ll -3.758294 vs -3.752815,18:18:34
+rater,AHL k_early=1.5,ll -3.797632 vs -3.797186,18:18:35
+rater,Czech Extraliga k_early=1.5,ll -3.697282 vs -3.692371,18:18:35
+rater,Czech U20 Extraliga k_early=1.5,ll -3.983373 vs -3.977128,18:18:35
+rater,DEL k_early=1.5,ll -3.770486 vs -3.768486,18:18:35
+rater,Denmark Metal Ligaen k_early=1.5,ll -3.818285 vs -3.816331,18:18:35
+rater,Finland U20 SM-sarja k_early=1.5,ll -3.961528 vs -3.958622,18:18:35
+rater,HockeyAllsvenskan k_early=1.5,ll -3.719342 vs -3.717515,18:18:35
+rater,KHL k_early=1.5,ll -3.568503 vs -3.566579,18:18:35
+rater,Kazakhstan Pro Hokei Ligasy k_early=1.5,ll -3.725112 vs -3.726637,18:18:35
+rater,Liiga k_early=1.5,ll -3.633693 vs -3.630686,18:18:35
+rater,NHL k_early=1.5,ll -3.745591 vs -3.745033,18:18:35
+rater,SHL k_early=1.5,ll -3.656924 vs -3.654496,18:18:35
+rater,Swiss National League k_early=1.5,ll -3.763066 vs -3.752815,18:18:35
+rater,AHL k_early=2.0,ll -3.798586 vs -3.797186,18:18:36
+rater,Czech Extraliga k_early=2.0,ll -3.701104 vs -3.692371,18:18:36
+rater,Czech U20 Extraliga k_early=2.0,ll -3.989265 vs -3.977128,18:18:36
+rater,DEL k_early=2.0,ll -3.772592 vs -3.768486,18:18:36
+rater,Denmark Metal Ligaen k_early=2.0,ll -3.821870 vs -3.816331,18:18:36
+rater,Finland U20 SM-sarja k_early=2.0,ll -3.966799 vs -3.958622,18:18:36
+rater,HockeyAllsvenskan k_early=2.0,ll -3.721620 vs -3.717515,18:18:36
+rater,KHL k_early=2.0,ll -3.570551 vs -3.566579,18:18:36
+rater,Kazakhstan Pro Hokei Ligasy k_early=2.0,ll -3.725859 vs -3.725112,18:18:36
+rater,Liiga k_early=2.0,ll -3.636043 vs -3.630686,18:18:36
+rater,NHL k_early=2.0,ll -3.745858 vs -3.745033,18:18:36
+rater,SHL k_early=2.0,ll -3.659272 vs -3.654496,18:18:36
+rater,Swiss National League k_early=2.0,ll -3.768738 vs -3.752815,18:18:36
+rater,AHL k_early=3.0,ll -3.801693 vs -3.797186,18:18:37
+rater,Czech Extraliga k_early=3.0,ll -3.710607 vs -3.692371,18:18:37
+rater,Czech U20 Extraliga k_early=3.0,ll -4.004147 vs -3.977128,18:18:37
+rater,DEL k_early=3.0,ll -3.778394 vs -3.768486,18:18:37
+rater,Denmark Metal Ligaen k_early=3.0,ll -3.832533 vs -3.816331,18:18:37
+rater,Finland U20 SM-sarja k_early=3.0,ll -3.982166 vs -3.958622,18:18:37
+rater,HockeyAllsvenskan k_early=3.0,ll -3.728108 vs -3.717515,18:18:37
+rater,KHL k_early=3.0,ll -3.576089 vs -3.566579,18:18:37
+rater,Kazakhstan Pro Hokei Ligasy k_early=3.0,ll -3.731935 vs -3.725112,18:18:37
+rater,Liiga k_early=3.0,ll -3.642138 vs -3.630686,18:18:37
+rater,NHL k_early=3.0,ll -3.746473 vs -3.745033,18:18:37
+rater,SHL k_early=3.0,ll -3.665364 vs -3.654496,18:18:37
+rater,Swiss National League k_early=3.0,ll -3.781983 vs -3.752815,18:18:37
+rater,"NHL wx=0.0,ws=0.0",ll -3.755273 vs -3.745033,18:18:37
+rater,"NHL wx=0.0,ws=0.1",ll -3.751023 vs -3.745033,18:18:38
+rater,"NHL wx=0.0,ws=0.2",ll -3.748101 vs -3.745033,18:18:39
+rater,"NHL wx=0.0,ws=0.3",ll -3.746283 vs -3.745033,18:18:40
+rater,"NHL wx=0.0,ws=0.4",ll -3.745438 vs -3.745033,18:18:41
+rater,"NHL wx=0.0,ws=0.5",ll -3.745479 vs -3.745033,18:18:41
+rater,"NHL wx=0.0,ws=0.6",ll -3.746344 vs -3.745033,18:18:42
+rater,"NHL wx=0.1,ws=0.0",ll -3.751453 vs -3.745033,18:18:43
+rater,"NHL wx=0.1,ws=0.1",ll -3.748219 vs -3.745033,18:18:44
+rater,"NHL wx=0.1,ws=0.2",ll -3.746122 vs -3.745033,18:18:45
+rater,"NHL wx=0.1,ws=0.3",ll -3.745019 vs -3.745033,18:18:45
+rater,"NHL wx=0.1,ws=0.4",ll -3.744815 vs -3.745019,18:18:46
+rater,"NHL wx=0.1,ws=0.5",ll -3.745443 vs -3.744815,18:18:47
+rater,"NHL wx=0.1,ws=0.6",ll -3.746859 vs -3.744815,18:18:48
+rater,"NHL wx=0.25,ws=0.0",ll -3.747580 vs -3.744815,18:18:49
+rater,"NHL wx=0.25,ws=0.1",ll -3.745572 vs -3.744815,18:18:49
+rater,"NHL wx=0.25,ws=0.2",ll -3.744536 vs -3.744815,18:18:50
+rater,"NHL wx=0.25,ws=0.3",ll -3.744384 vs -3.744536,18:18:51
+rater,"NHL wx=0.25,ws=0.4",ll -3.745054 vs -3.744384,18:18:52
+rater,"NHL wx=0.25,ws=0.5",ll -3.746503 vs -3.744384,18:18:53
+rater,"NHL wx=0.25,ws=0.6",ll -3.748698 vs -3.744384,18:18:53
+rater,"NHL wx=0.4,ws=0.0",ll -3.745526 vs -3.744384,18:18:54
+rater,"NHL wx=0.4,ws=0.1",ll -3.744542 vs -3.744384,18:18:55
+rater,"NHL wx=0.4,ws=0.2",ll -3.744431 vs -3.744384,18:18:56
+rater,"NHL wx=0.4,ws=0.3",ll -3.745133 vs -3.744384,18:18:57
+rater,"NHL wx=0.4,ws=0.4",ll -3.746608 vs -3.744384,18:18:58
+rater,"NHL wx=0.4,ws=0.5",ll -3.748826 vs -3.744384,18:18:58
+rater,"NHL wx=0.4,ws=0.6",ll -3.751766 vs -3.744384,18:18:59
+rater,"NHL wx=0.5,ws=0.0",ll -3.745033 vs -3.744384,18:19:00
+rater,"NHL wx=0.5,ws=0.1",ll -3.744662 vs -3.744384,18:19:01
+rater,"NHL wx=0.5,ws=0.2",ll -3.745117 vs -3.744384,18:19:02
+rater,"NHL wx=0.5,ws=0.3",ll -3.746354 vs -3.744384,18:19:02
+rater,"NHL wx=0.5,ws=0.4",ll -3.748340 vs -3.744384,18:19:03
+rater,"NHL wx=0.5,ws=0.5",ll -3.751052 vs -3.744384,18:19:04
+rater,"NHL wx=0.6,ws=0.0",ll -3.745182 vs -3.744384,18:19:05
+rater,"NHL wx=0.6,ws=0.1",ll -3.745384 vs -3.744384,18:19:06
+rater,"NHL wx=0.6,ws=0.2",ll -3.746378 vs -3.744384,18:19:06
+rater,"NHL wx=0.6,ws=0.3",ll -3.748128 vs -3.744384,18:19:07
+rater,"NHL wx=0.6,ws=0.4",ll -3.750611 vs -3.744384,18:19:08
+rater,"NHL wx=0.75,ws=0.0",ll -3.746535 vs -3.744384,18:19:09
+rater,"NHL wx=0.75,ws=0.1",ll -3.747543 vs -3.744384,18:19:10
+rater,"NHL wx=0.75,ws=0.2",ll -3.749308 vs -3.744384,18:19:10
+rater,NHL k=0.004,ll -3.746361 vs -3.744384,18:19:11
+rater,NHL k=0.005,ll -3.745097 vs -3.744384,18:19:12
+rater,NHL k=0.007,ll -3.744016 vs -3.744384,18:19:13
+rater,NHL k=0.008,ll -3.743879 vs -3.744016,18:19:14
+rater,NHL k=0.01,ll -3.744051 vs -3.743879,18:19:14
+walk,tuned_v4,"{""rater"": ""tuned"", ""ext"": false, ""hier"": false}",18:21:32
+walk,ext,"{""rater"": ""v4"", ""ext"": true, ""hier"": false}",18:32:19
+walk,hier,"{""rater"": ""v4"", ""ext"": false, ""hier"": true}",18:33:38
+dev-eval,tuned_v4,dev 2016-2022 vs v4,18:34:20
+dev-eval,tuned_v4+platt,dev 2016-2022 vs v4,18:34:28
+dev-eval,ext,dev 2016-2022 vs v4,18:34:36
+dev-eval,ext+platt,dev 2016-2022 vs v4,18:34:45
+dev-eval,hier,dev 2016-2022 vs v4,18:34:52
+dev-eval,hier+platt,dev 2016-2022 vs v4,18:35:02
+walk,tuned_hier,"{""rater"": ""tuned"", ""ext"": false, ""hier"": true}",18:36:37
+walk,tuned_hier500,"{""rater"": ""tuned"", ""ext"": false, ""hier"": true, ""lam"": 500.0}",18:38:05
+dev-eval,tuned_hier,dev 2016-2022 vs v4,18:38:50
+dev-eval,tuned_hier+platt,dev 2016-2022 vs v4,18:38:58
+dev-eval,tuned_hier500,dev 2016-2022 vs v4,18:39:06
+dev-eval,tuned_hier500+platt,dev 2016-2022 vs v4,18:39:13
+walk,tuned_hiersmall,"{""rater"": ""tuned"", ""ext"": false, ""hier"": true, ""small"": true}",18:41:58

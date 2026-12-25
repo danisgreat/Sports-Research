@@ -1,0 +1,70 @@
+{
+ "frozen_at_utc": "2026-12-18 08:05",
+ "rule": "choice by mean log loss over the served lines on development years 2016-2022 (walk-forward, layer fitted on Y-6..Y-1); a change is kept only if it lowers development log loss by more than 1e-5; test years 2023-2026 not scored before this file was written",
+ "settings": {
+  "ft": {
+   "tau_c": 1460.0,
+   "k_c": 60.0,
+   "tau_t": 365.0,
+   "k_t": 60.0,
+   "team": "sum",
+   "nint": false,
+   "disp": false,
+   "cross": false
+  },
+  "fh": {
+   "tau_c": 1460.0,
+   "k_c": 1.0,
+   "tau_t": 730.0,
+   "k_t": 25.0,
+   "team": "sum",
+   "nint": false,
+   "disp": false,
+   "cross": true
+  },
+  "corners": {
+   "tau_c": 1460.0,
+   "k_c": 150.0,
+   "tau_t": 90.0,
+   "k_t": 25.0,
+   "team": "sum",
+   "nint": true,
+   "disp": false,
+   "cross": true
+  }
+ },
+ "dev_gain_logloss": {
+  "ft": -0.000314,
+  "fh": -0.001022,
+  "corners": -0.000425
+ },
+ "feature_groups": {
+  "ft": [
+   "xg_vs_model_only",
+   "lineups"
+  ],
+  "fh": [
+   "lineups_att_only"
+  ],
+  "corners": [
+   "lineups_att_only"
+  ]
+ },
+ "feature_groups_note": "data-agent groups (../improve_data/results/feature_coefs.json, coefficients fitted on development years by the data agent). Their 'recommended' flag was set from the data agent's own test-year result, so including them is a test-informed choice: the layer-only rows of improve_compare.csv are the clean test of this round.",
+ "variants_tried": {
+  "layer_kinds": [
+   "glm (means only)",
+   "glm_off (means + online offsets)",
+   "hgb (gradient-boosted mean + features)",
+   "clf (per-line gradient-boosted classifiers)"
+  ],
+  "ensembles": [
+   "glm_off+clf",
+   "glm_off+base",
+   "glm_off+hgb"
+  ],
+  "coordinate_search_settings": 13,
+  "extra_settings": 24,
+  "total": 44
+ }
+}

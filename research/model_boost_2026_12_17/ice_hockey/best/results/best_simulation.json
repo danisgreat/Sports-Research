@@ -1,0 +1,13 @@
+{
+ "components": {
+  "game_bootstrap_draws": 10577600000,
+  "replicates_per_interval": 20000,
+  "at": "2026-12-18 07:26 UTC"
+ },
+ "total_draws": 12856760000,
+ "e2e": {
+  "game_bootstrap_draws": 2279160000,
+  "replicates_per_interval": 20000,
+  "at": "2026-12-18 07:38 UTC"
+ }
+}

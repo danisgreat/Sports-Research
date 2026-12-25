@@ -1,0 +1,11 @@
+check,games,agree
+Kaggle Pro D2 vs games.csv Wikipedia Pro D2 (both scores equal),1219,0.9901558654634948
+extra games: team names already in games.csv,37,1.0
+ESPN roster homeAway = games-table side (team name equal),291,1.0
+"starting XV: Kaggle vs ESPN roster, share of Kaggle starters also ESPN starters",150,0.9997777777777778
+starting XV: identical sets,150,0.9966666666666668
+"starting XV: World Rugby team list vs Kaggle/ESPN, share of names equal (internationals)",866,0.9564689183987684
+"World Rugby score = games.csv score, international games (join check)",1786,0.9966405375139976
+"World Rugby score = games.csv score, club games where World Rugby lists a score (its club scores are often partial)",1518,0.961133069828722
+"neutral_wr = old games.csv flag, 2005-2015 games with both (old flag from ESPN neutralSite / gap fill)",1566,0.9980842911877394
+"... of the old neutral=1 games, share neutral_wr=1",148,1.0

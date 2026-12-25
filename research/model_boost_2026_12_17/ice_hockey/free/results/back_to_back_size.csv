@@ -1,0 +1,9 @@
+group,back_to_back,games,model_goals,actual_goals,actual_goals_pm,model_winp,actual_winp,actual_winp_pm
+NHL,home side only,844,-0.3038,-0.3087,0.1655,-0.0469,-0.0507,0.0327
+NHL,away side only,2254,0.2261,0.2623,0.1015,0.0348,0.0539,0.0198
+AHL,home side only,494,-0.2407,-0.2304,0.2191,-0.0362,-0.0375,0.0436
+AHL,away side only,645,0.2211,0.0652,0.1956,0.0333,0.0091,0.0381
+KHL,home side only,90,-0.2332,-0.3326,0.4361,-0.0390,-0.0426,0.0989
+KHL,away side only,11,0.1937,1.0532,1.3187,0.0308,0.2047,0.2076
+Europe+other,home side only,1048,-0.2658,-0.3743,0.1538,-0.0384,-0.0459,0.0286
+Europe+other,away side only,1708,0.2433,0.2433,0.1239,0.0353,0.0301,0.0225

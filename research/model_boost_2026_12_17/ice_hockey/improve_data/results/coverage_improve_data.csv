@@ -1,0 +1,22 @@
+table,season,games_in_results,games_with_article,games_modified_before_puck_drop,team_rows_with_goalie,median_hours_before_puck_drop,competition,share_km_known,median_away_km,share_b2b_any,share_3in4_any,mean_abs_tz_shift_away
+nhl_previews (announced goalies),2023-24,1400,1365.0,1326.0,2703.0,6.17,,,,,,
+nhl_previews (announced goalies),2024-25,1398,1361.0,1265.0,2702.0,6.18,,,,,,
+nhl_previews (announced goalies),2025-26,1394,1368.0,1346.0,2712.0,6.28,,,,,,
+nhl_previews (announced goalies),2026-27,546,535.0,531.0,1063.0,6.34,,,,,,
+schedule_features (travel/rest),2010-2026,18938,,,,,AHL,0.9988,293.5,0.405,0.2298,0.417
+schedule_features (travel/rest),2012-2026,1537,,,,,AIHL,0.9967,247.0,0.4613,0.0046,0.31
+schedule_features (travel/rest),2010-2026,7161,,,,,Czech Extraliga,0.9982,163.3,0.0546,0.0225,0.0
+schedule_features (travel/rest),2011-2026,6097,,,,,Czech U20 Extraliga,0.9975,96.9,0.312,0.0464,0.0
+schedule_features (travel/rest),2010-2026,6608,,,,,DEL,0.9985,336.7,0.0101,0.0086,0.0
+schedule_features (travel/rest),2010-2026,3989,,,,,Denmark Metal Ligaen,0.9985,203.9,0.0409,0.0143,0.0
+schedule_features (travel/rest),2011-2026,5759,,,,,Finland U20 SM-sarja,0.9953,167.5,0.4661,0.0913,0.002
+schedule_features (travel/rest),2010-2026,6738,,,,,HockeyAllsvenskan,0.9945,288.1,0.0273,0.0263,0.0
+schedule_features (travel/rest),2020-2026,2003,,,,,Jastar Hokei Ligasy,0.6201,0.0,0.4873,0.0339,0.041
+schedule_features (travel/rest),2010-2026,13504,,,,,KHL,0.9514,717.7,0.0264,0.0258,1.079
+schedule_features (travel/rest),2011-2026,4524,,,,,Kazakhstan Pro Hokei Ligasy,0.9969,164.5,0.4715,0.0073,0.104
+schedule_features (travel/rest),2011-2026,2061,,,,,Latvia Premjerliga,0.9898,40.7,0.0912,0.0393,0.0
+schedule_features (travel/rest),2010-2026,8065,,,,,Liiga,0.9986,193.7,0.296,0.1659,0.0
+schedule_features (travel/rest),2010-2026,21135,,,,,NHL,1.0,713.5,0.3225,0.3335,0.5
+schedule_features (travel/rest),2010-2026,1541,,,,,NHL Preseason,0.9877,636.8,0.3563,0.3842,0.438
+schedule_features (travel/rest),2010-2026,6665,,,,,SHL,0.9979,350.8,0.0303,0.0281,0.0
+schedule_features (travel/rest),2010-2026,6112,,,,,Swiss National League,0.9984,108.6,0.3102,0.0676,0.0

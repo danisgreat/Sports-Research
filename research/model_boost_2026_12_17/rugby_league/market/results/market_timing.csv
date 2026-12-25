@@ -1,0 +1,13 @@
+family,part,model,threshold,bets,hit,roi,lo,hi,roi_gross,avg_price,clv_toward,clv_against,mean_move_pts,mae_60,mae_1,mae_model,corr_model_gap_vs_move,move_coef,max_abs_pred_move,move_r
+HANDICAP,dev LOSO,blend+gap @60min,0.02000,83,0.46988,-0.10285,-0.30846,0.10402,-0.08036,1.95687,0.66265,0.33735,0.36887,,,,,,,
+HANDICAP,TEST,blend+gap @60min,0.02000,28,0.32143,-0.37932,-0.71635,-0.03518,-0.36357,1.98286,0.60714,0.39286,0.17091,,,,,,,
+HANDICAP,dev,forecast MAE: 60-min fair / 1-min fair / model,,730,,,,,,,,,,13.41256,13.39785,13.96629,0.07188,,,
+HANDICAP,TEST,forecast MAE: 60-min fair / 1-min fair / model,,449,,,,,,,,,,14.23102,14.13304,14.52060,0.08068,,,
+TOTAL,dev LOSO,blend @60min,0.02000,139,0.58273,0.03894,-0.10863,0.18465,0.06295,1.82849,0.41727,0.58273,-0.16177,,,,,,,
+TOTAL,TEST,blend @60min,0.02000,115,0.59130,0.05400,-0.10700,0.20902,0.07835,1.82817,0.47826,0.52174,-0.08734,,,,,,,
+TOTAL,dev,forecast MAE: 60-min fair / 1-min fair / model,,490,,,,,,,,,,10.32309,10.36989,10.53325,0.08474,,,
+TOTAL,TEST,forecast MAE: 60-min fair / 1-min fair / model,,370,,,,,,,,,,11.10212,10.98197,11.15448,0.19790,,,
+HANDICAP,dev (in-sample move fit),opener: predicted move never reached 0.5 pts on dev (no bets; rule at 0.5 pts shown),,0,,,,,,,,,,,,,,0.22295,0.42665,0.07134
+HANDICAP,TEST,opener: predicted move never reached 0.5 pts on dev (no bets; rule at 0.5 pts shown),,0,,,,,,,,,,,,,,0.22295,0.34317,0.08137
+TOTAL,dev (in-sample move fit),opener: predicted move never reached 0.5 pts on dev (no bets; rule at 0.5 pts shown),,0,,,,,,,,,,,,,,0.33827,0.29285,0.08137
+TOTAL,TEST,opener: predicted move never reached 0.5 pts on dev (no bets; rule at 0.5 pts shown),,0,,,,,,,,,,,,,,0.33827,0.23468,0.19466

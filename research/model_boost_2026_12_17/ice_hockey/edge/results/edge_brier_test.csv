@@ -1,0 +1,7 @@
+source,model,market,games,note,brier_model,brier_open,brier_close,corr_model_minus_open_vs_move
+HF test 2025-26/2026-27,v4,ML,1924,totals: games whose line did not move,0.24289608037498275,0.24110762427234927,0.23970730468814969,0.1869222821835939
+HF test 2025-26/2026-27,v4,TOTAL,1313,totals: games whose line did not move,0.2505553734531942,,0.24827555581111954,
+HF test 2025-26/2026-27,v4+goalie_pred+travel,ML,1924,totals: games whose line did not move,0.2428341685977888,0.24110762427234927,0.23970730468814969,0.19473398019398264
+HF test 2025-26/2026-27,v4+goalie_pred+travel,TOTAL,1313,totals: games whose line did not move,0.2505741979155686,,0.24827555581111954,
+HF test 2025-26/2026-27,v4+goalie_act+travel,ML,1924,totals: games whose line did not move,0.2426427955450663,0.24110762427234927,0.23970730468814969,0.230353914774071
+HF test 2025-26/2026-27,v4+goalie_act+travel,TOTAL,1313,totals: games whose line did not move,0.2503978342658377,,0.24827555581111954,

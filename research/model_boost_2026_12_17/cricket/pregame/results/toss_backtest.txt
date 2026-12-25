@@ -1,0 +1,31 @@
+choose to bat rate by group/yr
+y             2018  2019  2020  2021  2022  2023  2024  2025  2026
+comp                                                              
+BBL           0.27  0.26  0.42  0.45  0.62  0.35  0.15  0.02  0.06
+WBBL          0.38  0.25  0.22  0.53  0.24  0.38  0.40  0.17  0.30
+IPL           0.17  0.17  0.45  0.27  0.20  0.28  0.27  0.19  0.18
+Men's T20I    0.54  0.48  0.49  0.53  0.42  0.46  0.45  0.42  0.48
+Women's T20I  0.34  0.57  0.51  0.48  0.51  0.36  0.53  0.52  0.48
+Men's ODI     0.48  0.49  0.45  0.49  0.45  0.33  0.27  0.40  0.33
+CPL           0.12  0.26  0.21  0.39  0.17  0.28  0.15  0.21  0.13
+PSL           0.30  0.06  0.12  0.12  0.38  0.38  0.34  0.41  0.26
+SMAT          0.46  0.41   NaN  0.38  0.41  0.36  0.00   NaN  0.37
+              T20_total  inns1 cb             n= 11458 run gap chosen-bat vs sent-in -2.50  ll 0.5959 d -0.00024 (-0.00069,+0.00023)
+              T20_total  inns1 sur            n= 11458 run gap chosen-bat vs sent-in -2.50  ll 0.5959 d -0.00009 (-0.00044,+0.00028)
+              T20_total  inns1 cb+sur         n= 11458 run gap chosen-bat vs sent-in -2.50  ll 0.5959 d -0.00041 (-0.00091,+0.00007)
+              T20_p      inns1 cb             n= 12011 run gap chosen-bat vs sent-in -0.46  ll 0.5932 d -0.00011 (-0.00032,+0.00011)
+              T20_p      inns1 sur            n= 12011 run gap chosen-bat vs sent-in -0.46  ll 0.5932 d -0.00013 (-0.00035,+0.00011)
+              T20_p      inns1 cb+sur         n= 12011 run gap chosen-bat vs sent-in -0.46  ll 0.5932 d -0.00002 (-0.00027,+0.00021)
+              ODI_total  inns1 cb             n=  2732 run gap chosen-bat vs sent-in -2.63  ll 0.5923 d -0.00013 (-0.00041,+0.00012)
+              ODI_total  inns1 sur            n=  2732 run gap chosen-bat vs sent-in -2.63  ll 0.5923 d -0.00012 (-0.00042,+0.00019)
+              ODI_total  inns1 cb+sur         n=  2732 run gap chosen-bat vs sent-in -2.63  ll 0.5923 d -0.00003 (-0.00033,+0.00028)
+              ODI_o10    inns1 cb             n=  3005 run gap chosen-bat vs sent-in +0.71  ll 0.5961 d -0.00011 (-0.00079,+0.00060)
+              ODI_o10    inns1 sur            n=  3005 run gap chosen-bat vs sent-in +0.71  ll 0.5961 d -0.00000 (-0.00061,+0.00063)
+              ODI_o10    inns1 cb+sur         n=  3005 run gap chosen-bat vs sent-in +0.71  ll 0.5961 d -0.00008 (-0.00073,+0.00067)
+              T20_p      inns2 cb+sur         n= 11593 run gap chosen-bat vs sent-in -0.58  ll 0.6001 d -0.00004 (-0.00036,+0.00027)
+              ODI_o10    inns2 cb+sur         n=  2911 run gap chosen-bat vs sent-in -0.38  ll 0.5990 d +0.00014 (-0.00027,+0.00054)
+BBL           T20_total  inns1 cb+sur         n=   441 run gap chosen-bat vs sent-in +0.62  ll 0.5667 d +0.00096 (-0.00024,+0.00225)
+WBBL          T20_total  inns1 cb+sur         n=   449 run gap chosen-bat vs sent-in -3.17  ll 0.5726 d -0.00018 (-0.00320,+0.00255)
+Men's T20I    T20_total  inns1 cb+sur         n=  3099 run gap chosen-bat vs sent-in -3.09  ll 0.6134 d +0.00051 (-0.00112,+0.00196)
+Women's T20I  T20_total  inns1 cb+sur         n=  1983 run gap chosen-bat vs sent-in -0.47  ll 0.5960 d +0.00071 (-0.00018,+0.00166)
+IPL           T20_total  inns1 cb+sur         n=   597 run gap chosen-bat vs sent-in -5.36  ll 0.5984 d -0.00160 (-0.00351,+0.00040)

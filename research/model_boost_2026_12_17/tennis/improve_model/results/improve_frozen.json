@@ -1,0 +1,36 @@
+{
+ "rule": "Rule fixed before dev() was run: per market, the lowest pooled development log loss among the variants that\nbeat the walk-forward v2 refit (v2wf) in at least 4 of the 5 development years; else v2wf.",
+ "variants_tried": [
+  "v2wf",
+  "unc",
+  "shape",
+  "tier",
+  "all",
+  "all_s1",
+  "all_s1_rank",
+  "all_s1_rank_data"
+ ],
+ "pick": {
+  "m": "all_s1_rank_data",
+  "t": "all_s1"
+ },
+ "dev_years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "test_years": [
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "refit": "every 1 January on 2016..y-1 rows known by then",
+ "l2": 0.0001,
+ "near": [
+  0.1,
+  0.9
+ ]
+}

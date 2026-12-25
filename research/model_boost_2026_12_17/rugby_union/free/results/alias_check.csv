@@ -1,0 +1,80 @@
+request_name,history_name,games_with_equal_score,first,last,evidence,before
+Viadana,Arix Viadana,10,2009-10-10,2014-01-19,"second source, same game id and score",Arix Viadana
+Bath,Bath Rugby,543,2008-01-04,2026-10-17,"second source, same game id and score",Bath Rugby
+Aviron Bayonnais,Bayonne,330,2008-09-13,2026-10-18,"second source, same game id and score",Bayonne
+Benetton,Benetton Treviso,386,2008-10-10,2026-10-18,"second source, same game id and score",Benetton Treviso
+Bizkaia Gernika,Bizkaia Gernika RT,5,2012-10-13,2013-01-19,"second source, same game id and score",Bizkaia Gernika RT
+Black Rams,Black Rams Tokyo,104,2016-12-10,2026-05-23,"second source, same date, opponent and score",Black Rams Tokyo
+BlackRams Tokyo,Black Rams Tokyo,80,2022-01-30,2026-05-23,"league-one.jp, score repeated by the second source",
+Ricoh Black Rams,Black Rams Tokyo,24,2016-12-10,2021-04-24,"Wikipedia season page, score repeated by the second source",Black Rams Tokyo
+CS Bourgoin-Jallieu,Bourgoin,63,2013-08-31,2017-03-31,"second source, same date, opponent and score",Bourgoin-Jallieu
+CS Bourgoin-Jallieu,Bourgoin-Jallieu,69,2008-08-30,2011-05-07,"second source, same game id and score",Bourgoin-Jallieu
+Bristol,Bristol Rugby,270,2008-01-06,2026-10-17,"second source, same game id and score",Bristol Rugby
+CA Brive,Brive,343,2008-09-13,2023-05-28,"second source, same game id and score",Brive
+Beziers,Béziers,151,2013-08-31,2020-03-06,"second source, same date, opponent and score",Béziers
+Cammi Calvisano,Calvisano,25,2008-10-11,2020-01-18,"second source, same game id and score",Calvisano
+Cardiff Rugby,Cardiff Blues,467,2008-09-06,2026-10-18,"second source, same game id and score",Cardiff Blues
+Chambery,Chambéry,1,2025-06-01,2025-06-01,"second source, same date, opponent and score",Chambéry
+Clermont,Clermont Auvergne,525,2008-09-13,2026-10-17,"second source, same game id and score",Clermont Auvergne
+Red Sparks,Coca-Cola Red Sparks,14,2016-12-10,2021-04-17,"second source, same date, opponent and score",Coca-Cola Red Sparks
+Crociati,Crociati Rugby,3,2010-10-07,2012-01-14,"second source, same game id and score",Crociati Rugby
+US Dax,Dax,23,2008-09-13,2009-05-16,"second source, same game id and score",Dax
+Gloucester,Gloucester Rugby,538,2008-01-04,2026-10-16,"second source, same game id and score",Gloucester Rugby
+GREEN ROCKETS TOKATSU,Green Rockets Tokatsu,27,2022-01-29,2023-04-22,"league-one.jp, score repeated by the second source",Green Rockets Tokatsu
+Green Rockets,Green Rockets Tokatsu,52,2016-12-10,2023-04-22,"second source, same date, opponent and score",Green Rockets Tokatsu
+NEC Green Rockets,Green Rockets Tokatsu,25,2016-12-10,2021-04-24,"Wikipedia season page, score repeated by the second source",Green Rockets Tokatsu
+Grenoble FC,Grenoble,140,2012-10-12,2019-05-25,"second source, same game id and score",Grenoble
+HANAZONO KINTETSU LINERS,Hanazono Liners,32,2022-12-18,2024-05-05,"league-one.jp, score repeated by the second source",Hanazono Liners
+Kintetsu Liners,Hanazono Liners,7,2016-12-10,2021-04-25,"Wikipedia season page, score repeated by the second source",
+KOBELCO KOBE STEELERS,Kobe Steelers,85,2022-01-15,2026-06-07,"league-one.jp, score repeated by the second source",Kobe Steelers
+Kobe Steel,Kobe Steelers,114,2016-12-11,2026-06-07,"second source, same date, opponent and score",
+Kobelco Steelers,Kobe Steelers,29,2016-12-11,2021-05-09,"Wikipedia season page, score repeated by the second source",
+Krasny Yar Krasnoyarsk,Krasny Yar,6,2017-10-14,2018-01-20,"second source, same game id and score",Krasny Yar
+Spears Kubota,Kubota Spears,114,2015-11-29,2026-06-07,"second source, same date, opponent and score",Kubota Spears
+Stade Rochelais,La Rochelle,394,2010-08-14,2026-10-17,"second source, same game id and score",
+Lusitanos,Lusitanos XV,6,2013-10-10,2014-01-16,"second source, same game id and score",Lusitanos XV
+Rebels,Melbourne Rebels,213,2011-02-18,2024-06-08,"second source, same game id and score",Melbourne Rebels
+Honda Heat,Mie Heat,21,2016-12-10,2021-04-25,"Wikipedia season page, score repeated by the second source",
+MIE Honda HEAT,Mie Heat,52,2023-12-09,2026-05-09,"league-one.jp, score repeated by the second source",Mie Heat
+TOCHIGI Honda HEAT,Mie Heat,1,2026-12-12,2026-12-12,league-one.jp 2026-27 page only,
+Montpellier,Montpellier Herault,499,2008-09-13,2026-10-17,"second source, same game id and score",Montpellier Herault
+Munakata Sanix,Munakata Sanix Blues,22,2017-01-08,2021-04-18,"second source, same date, opponent and score",Munakata Sanix Blues
+Newcastle Red Bulls,Newcastle Falcons,439,2008-01-06,2026-10-17,"second source, same game id and score",Newcastle Falcons
+US Oyonnax,Oyonnax,129,2013-10-12,2024-06-08,"second source, same game id and score",Oyonnax
+Section Paloise,Pau,313,2015-08-23,2026-10-18,"second source, same game id and score",Pau
+USA Perpignan,Perpignan,320,2008-08-30,2026-10-16,"second source, same game id and score",
+Provence Rugby,Provence,52,2018-08-19,2026-06-14,"second source, same date, opponent and score",Provence
+Enisey,RC Enisei,30,2015-11-14,2020-01-17,"second source, same game id and score",
+NTT DoCoMo Red Hurricanes,Red Hurricanes Osaka,11,2018-01-06,2021-05-08,"Wikipedia season page, score repeated by the second source",Red Hurricanes Osaka
+NTTdocomo RedHurricanes Osaka,Red Hurricanes Osaka,8,2022-01-15,2022-04-22,"league-one.jp, score repeated by the second source",
+Red Hurricanes,Red Hurricanes Osaka,19,2018-01-06,2022-04-22,"second source, same date, opponent and score",Red Hurricanes Osaka
+Rouen Normandie,Rouen,23,2019-08-23,2020-03-06,"second source, same date, opponent and score",Rouen
+Mitsubishi Dynaboars,Sagamihara DynaBoars,79,2020-01-18,2026-05-10,"second source, same date, opponent and score",
+Mitsubishi Sagamihara Dynaboars,Sagamihara DynaBoars,79,2020-01-18,2026-05-10,"Wikipedia season page, score repeated by the second source; league-one.jp, score repeated by the second source",Sagamihara DynaBoars
+Panasonic Wild Knights,Saitama Wild Knights,23,2016-12-04,2021-05-23,"Wikipedia season page, score repeated by the second source",Saitama Wild Knights
+SAITAMA WILD KNIGHTS,Saitama Wild Knights,90,2022-01-23,2026-06-06,"league-one.jp, score repeated by the second source",Saitama Wild Knights
+Wild Knights,Saitama Wild Knights,113,2016-12-04,2026-06-06,"second source, same date, opponent and score",Saitama Wild Knights
+Shimizu,Shimizu Koto Blue Sharks,1,2021-04-18,2021-04-18,"second source, same date, opponent and score",
+Shimizu Blue Sharks,Shimizu Koto Blue Sharks,1,2021-04-18,2021-04-18,"Wikipedia season page, score repeated by the second source",Shimizu Koto Blue Sharks
+SHIZUOKA BlueRevs,Shizuoka Blue Revs,78,2022-02-05,2026-05-09,"league-one.jp, score repeated by the second source",
+YAMAHA SHIZUOKA BlueRevs,Shizuoka Blue Revs,1,2026-12-13,2026-12-13,league-one.jp 2026-27 page only,
+Yamaha Jubilo,Shizuoka Blue Revs,24,2015-12-26,2021-04-24,"Wikipedia season page, score repeated by the second source",
+Kings,Southern Kings,101,2013-02-23,2020-03-01,"second source, same date, opponent and score",Southern Kings
+SCM Timisoara,Timisoara Saracens,12,2016-10-15,2019-01-18,"second source, same game id and score",
+Suntory Sungoliath,Tokyo Sungoliath,30,2015-12-26,2021-05-23,"Wikipedia season page, score repeated by the second source",
+TOKYO SUNGOLIATH,Tokyo Sungoliath,90,2022-01-08,2026-06-06,"league-one.jp, score repeated by the second source",Tokyo Sungoliath
+TOSHIBA BRAVE LUPUS MUSASHI,Toshiba Brave Lupus,1,2026-12-12,2026-12-12,league-one.jp 2026-27 page only,Toshiba Brave Lupus
+TOSHIBA BRAVE LUPUS TOKYO,Toshiba Brave Lupus,87,2022-01-08,2026-05-24,"league-one.jp, score repeated by the second source",Toshiba Brave Lupus
+RC Toulonnais,Toulon,494,2008-09-12,2026-10-16,"second source, same game id and score",Toulon
+Toyota Industries,Toyota Industries Shuttles Aichi,9,2017-01-07,2021-04-17,"second source, same date, opponent and score",Toyota Industries Shuttles Aichi
+Toyota Industries Shuttles,Toyota Industries Shuttles Aichi,9,2017-01-07,2021-04-17,"Wikipedia season page, score repeated by the second source",Toyota Industries Shuttles Aichi
+TOYOTA VERBLITZ,Toyota Verblitz,78,2022-02-05,2026-05-09,"league-one.jp, score repeated by the second source",Toyota Verblitz
+USA,United States of America,32,2011-09-11,2025-11-15,"second source, same game id and score",United States of America
+NTT Com Shining Arcs,Urayasu D-Rocks,6,2015-11-29,2017-12-09,"Wikipedia season page, score repeated by the second source",
+NTT Communications Shining Arcs,Urayasu D-Rocks,20,2018-08-31,2021-04-25,"Wikipedia season page, score repeated by the second source",
+Shining A.,Urayasu D-Rocks,74,2015-11-29,2026-05-10,"second source, same date, opponent and score",
+ShiningArcs TOKYO-BAY URAYASU,Urayasu D-Rocks,12,2022-01-15,2022-05-08,"league-one.jp, score repeated by the second source",
+URAYASU D-Rocks,Urayasu D-Rocks,36,2024-12-22,2026-05-10,"league-one.jp, score repeated by the second source",Urayasu D-Rocks
+Canon Eagles,Yokohama Eagles,24,2015-12-26,2021-05-08,"Wikipedia season page, score repeated by the second source",
+YOKOHAMA CANON EAGLES,Yokohama Eagles,86,2022-01-15,2026-05-09,"league-one.jp, score repeated by the second source",Yokohama Eagles
+Yorkshire,Yorkshire Carnegie,67,2008-01-05,2011-05-07,"second source, same game id and score",Yorkshire Carnegie

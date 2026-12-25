@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "rows_cricket": 307,
+  "excluded_result_mismatch": 8,
+  "contracts": 112,
+  "games": 48,
+  "first": "2026-07-29",
+  "last": "2026-12-16",
+  "over_rate": 0.4286,
+  "by_family": {
+   "PERIOD": 57,
+   "TEAM_TOTAL": 55
+  },
+  "by_competition": {
+   "The Hundred Women": 29,
+   "The Hundred Men": 16,
+   "European T20 Premier League": 16,
+   "Namibia T20I Tri-Series": 8,
+   "Men's ODI": 6,
+   "Men's T20I": 6,
+   "WBBL": 6,
+   "CPL": 5,
+   "Women's T20I": 4,
+   "Metro Bank One Day Cup Women": 2,
+   "WCPL": 2,
+   "Women's T20 Asia Cup": 2,
+   "ODI Tri-Series": 2,
+   "T20 Big Bash Women": 2,
+   "Weber WBBL 12": 2,
+   "T20 BBL women": 2,
+   "BBL": 2
+  }
+ },
+ "chosen": "model_raw",
+ "params": {
+  "w": 1.0,
+  "c": 0.0
+ },
+ "boot": {
+  "shift_w_only_w95": [
+   0.118,
+   0.647,
+   1.25
+  ],
+  "shift_w_lean_c_w95": [
+   -0.031,
+   0.576,
+   1.197
+  ],
+  "shift_w_lean_c_c95": [
+   -0.659,
+   -0.136,
+   0.339
+  ],
+  "chosen_cv_logloss_gain_vs_market95": [
+   -0.0417,
+   0.0196,
+   0.0747
+  ],
+  "resamples": {
+   "params": 2000,
+   "gain": 20000
+  }
+ },
+ "side_stats": {
+  "0.0": {
+   "n": 112,
+   "wins": 68,
+   "hit": 0.6071,
+   "wilson_lo": 0.5146,
+   "wilson_hi": 0.6926
+  },
+  "0.03": {
+   "n": 97,
+   "wins": 62,
+   "hit": 0.6392,
+   "wilson_lo": 0.54,
+   "wilson_hi": 0.7278
+  },
+  "0.05": {
+   "n": 85,
+   "wins": 53,
+   "hit": 0.6235,
+   "wilson_lo": 0.5173,
+   "wilson_hi": 0.7191
+  },
+  "0.08": {
+   "n": 75,
+   "wins": 47,
+   "hit": 0.6267,
+   "wilson_lo": 0.5135,
+   "wilson_hi": 0.7274
+  }
+ },
+ "always_under": {
+  "n": 112,
+  "wins": 64,
+  "hit": 0.5714,
+  "wilson": [
+   0.4789,
+   0.6592
+  ]
+ },
+ "by_family": {
+  "TEAM_TOTAL": {
+   "n": 55,
+   "wins": 30,
+   "hit": 0.5455,
+   "wilson_lo": 0.4152,
+   "wilson_hi": 0.6697,
+   "over_rate": 0.4182,
+   "model_over_lean": 0.2182
+  },
+  "PERIOD": {
+   "n": 57,
+   "wins": 38,
+   "hit": 0.6667,
+   "wilson_lo": 0.5372,
+   "wilson_hi": 0.7751,
+   "over_rate": 0.4386,
+   "model_over_lean": 0.3158
+  }
+ },
+ "rules_tried": 15,
+ "market_test_run": false,
+ "market_test_note": "No historical innings-runs or powerplay lines with prices are public; the logged lines are a development set only (in-sample to the logs).",
+ "draws": 40000000
+}

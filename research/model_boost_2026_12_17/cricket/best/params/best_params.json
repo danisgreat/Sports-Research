@@ -1,0 +1,39 @@
+{
+ "rule": "a key changes p for a target only if its 2018-2026 match-bootstrap 95% interval of the log-loss change is entirely on the helpful side (validate_best.py)",
+ "venue": {
+  "T20_total": true,
+  "T20_p": true,
+  "ODI_total": true,
+  "ODI_o10": true,
+  "ODI_o5": true
+ },
+ "lineups": {
+  "T20_total": false,
+  "T20_p": true,
+  "ODI_total": false,
+  "ODI_o10": true,
+  "ODI_o5": true
+ },
+ "out": {
+  "T20_total": false,
+  "T20_p": true,
+  "ODI_total": false,
+  "ODI_o10": false,
+  "ODI_o5": false
+ },
+ "batting_first": {
+  "T20_total": true,
+  "T20_p": true,
+  "ODI_total": true,
+  "ODI_o10": true,
+  "ODI_o5": true
+ },
+ "passed_rules": [],
+ "watch_rules": [
+  {
+   "name": "logged-lines model side |p-0.5|>=0.05",
+   "threshold": 0.05,
+   "evidence": "owner's logged lines Jul-Dec 2026 (in-sample, no untouched test): 53/85 = 62.4%, Wilson 51.7%-71.9%; return at 1.91 +19.1% (-0.1% to +37.2%); Sep-Dec only 44.7% of 38"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "sport": "Australian Rules",
+ "competitions": [
+  "AFL",
+  "AFLW"
+ ],
+ "built": "2026-12-18",
+ "model": "predict_best.py: score model (boost) -> market ladder at the request line (Close > Price > Opening > line as 50%) -> AFL handicap R1p residual; AFLW handicap and all totals = market alone",
+ "bet_rule": "NO BET always (no rule passed its frozen test); AFLW home handicap shows 'WATCH' (post-hoc hypothesis, forward-test 2027)",
+ "keys": [
+  {
+   "key": "Price",
+   "format": "side, then @ decimal or American odds, ';' between sides: 'Price: Collingwood -12.5 @ 1.91; Carlton +12.5 @ 1.91; Over 165.5 @ 1.90; Under 165.5 @ 1.90'",
+   "level": "REQUIRED",
+   "available": "at bet time, from the book you would bet with",
+   "measured": "at Betfair closing lines (set at the market median) the de-margined price vs reading the line as 50%: log loss change 0.0000 to +0.0002 (dev and test, handicap and total): no measurable gain on this test bed because its lines sit at the market's 50% point; its value is the break-even (e.g. 1.87 needs 53.5%) and alternative lines away from the median",
+   "if_missing": "market_p = 0.5 at the request's line, market_p_assumed=True; p unchanged in form; must not be used for a bet",
+   "source": "the bookmaker's own page at bet time (no free history: AFL openers/closers are behind a Cloudflare challenge at aussportsbetting.com and a CAPTCHA at footywire; Betfair Data Scientists CSVs give exchange ladders 2021-2026)"
+  },
+  {
+   "key": "Bet time",
+   "format": "'Bet time: 20 March 2027 18:30 AEDT'",
+   "level": "REQUIRED",
+   "available": "always (the owner's clock)",
+   "measured": "indirect: lines move with information the model lacks - the Betfair close moves 0.054 points of margin per unit of selection-strength change (t = 15.8, 1,278 AFL games) and -9.7 points of total per log(1+mm) of rain (t = -18.1); the 60-minute line priced from the close improves log loss by 0.0007/0.0061 (handicap dev/test) and 0.0034/0.0032 (total)",
+   "if_missing": "cannot tell whether the price was taken before team selections (Thursday ~6:20 pm AEDT for Friday-Sunday games) or the final forecast: flagged in info_missing; not for a bet",
+   "source": "the owner"
+  },
+  {
+   "key": "Out / Injuries / Lineups",
+   "format": "'Out: Collingwood: Nick Daicos; Carlton: none' or 'Lineups: Carlton: Patrick Cripps, Charlie Curnow, ...'",
+   "level": "RECOMMENDED",
+   "available": "AFL teams named Thursday ~6:20 pm AEDT (Wednesday for Thursday games); final teams and late changes 60-90 minutes before the bounce; AFLW teams named Thursday/Friday",
+   "measured": "player-value selection change (afltables 2013-2026, 2,709 AFL games): score model log loss +0.0002 (-0.0011 to +0.0015) 2016-2026, +0.0003 (-0.0012 to +0.0019) 2023-2026 test; with level -0.0008 (-0.0026 to +0.0011) test: no out-of-time gain; vs the Betfair close the residual slope is -0.03 (s.e. 0.016): nothing beyond the market, which already moves 0.054 pts per value unit",
+   "if_missing": "nothing changes in p; quality cannot be FULL; you cannot check that the line already reflects the named teams",
+   "source": "afl.com.au team selections / AFL app (free, current only); historical played lineups: afltables.com match pages (used here)"
+  },
+  {
+   "key": "Venue",
+   "format": "'Venue: MCG' (any common name: MCG, Marvel Stadium, GMHBA Stadium, Optus Stadium, People First Stadium, ENGIE Stadium, UTAS Stadium, Ninja Stadium, Manuka Oval, TIO Stadium, ...); add '(neutral)' if neither side is at home",
+   "level": "RECOMMENDED",
+   "available": "fixture release (months before)",
+   "measured": "score model with the actual ground vs the home club's usual ground: log loss -0.0003 (-0.0018 to +0.0011) AFL 2016-2026, -0.0007 (-0.0025 to +0.0012) AFL 2023-2026, margin MAE -0.10 pts (test); at the closing line -0.0027 for the score model, -0.0004 for best (handicap, test); the venue differs from the usual ground in ~20% of AFL and ~30% of AFLW games (Gather Round, Tasmania, Darwin, Canberra, shared grounds)",
+   "if_missing": "the home club's most-used ground of the last 2 years is assumed (said in basis)",
+   "source": "afl.com.au fixture; AFL API (aflapi.afl.com.au) for AFLW"
+  },
+  {
+   "key": "Weather",
+   "format": "'Weather: 14C, wind 25 km/h, rain 4 mm' (rain in mm over the game; words like 'dry', 'showers', 'heavy rain' also read)",
+   "level": "RECOMMENDED",
+   "available": "forecast hours before the game (BOM / Open-Meteo); Docklands (Marvel Stadium) roof makes it irrelevant",
+   "measured": "observed rain and wind (Open-Meteo archive, 3,034 games 2016-2026): score model total log loss -0.0031 (-0.0052 to -0.0013), 2023-2026 test -0.0027 (-0.0050 to -0.0004), total MAE -0.25 pts; >3 mm games score 23 pts (AFL) / 9 pts (AFLW) below projection; but the Betfair close already moves -9.7 pts per log(1+mm) and weather adds nothing beyond it (slope -1.7, s.e. 2.4). Observed weather is an upper bound on a forecast (Open-Meteo's historical-forecast series equals its archive here)",
+   "if_missing": "p unchanged; p_model_info = p_model (no weather correction)",
+   "source": "Open-Meteo forecast and archive APIs (free, no key); BOM forecasts"
+  },
+  {
+   "key": "Close",
+   "format": "as Price: 'Close: Collingwood -13.5 @ 1.91'",
+   "level": "OPTIONAL",
+   "available": "only at the bounce (for checking after the game)",
+   "measured": "the closing ladder prices an early (60-minute) line better: log loss -0.0007 dev / -0.0061 test (handicap), -0.0034 / -0.0032 (total)",
+   "if_missing": "Price (then Opening) is the market centre",
+   "source": "the bookmaker; Betfair Data Scientists CSVs (exchange, 2021-2026)"
+  },
+  {
+   "key": "Opening",
+   "format": "as Price, with '(posted <date time>)'",
+   "level": "OPTIONAL",
+   "available": "when the market opens (days before)",
+   "measured": "not measurable: no free AFL opening-line history (aussportsbetting Cloudflare, footywire CAPTCHA not got round); the 60-minute Betfair line is the earliest tested",
+   "if_missing": "nothing; used as the market centre only if Price and Close are absent",
+   "source": "record it yourself"
+  },
+  {
+   "key": "Book",
+   "format": "'Book: Sportsbet' / 'Book: Betfair'",
+   "level": "OPTIONAL",
+   "available": "always",
+   "measured": "not measured; sets the de-margining of a one-sided quote (exchange 0%, bookmaker 4.5%)",
+   "if_missing": "a one-sided quote is assumed to carry a 4.5% bookmaker margin",
+   "source": "the owner"
+  },
+  {
+   "key": "Rest",
+   "format": "'Rest: Collingwood 7; Carlton 6'",
+   "level": "OPTIONAL",
+   "available": "fixture",
+   "measured": "not applied; the base model's own schedule rest term is about 0.2 pts per day; rest-edge bet rules flipped sign between periods (market round)",
+   "if_missing": "rest from the committed schedule state",
+   "source": "fixture"
+  },
+  {
+   "key": "Umpire / Referee",
+   "format": "'Umpire: Simon Meredith'",
+   "level": "OPTIONAL",
+   "available": "Thursday with the teams",
+   "measured": "not measured for p (umpire panels rotate weekly); umpire names are in the private afltables table for a later test",
+   "if_missing": "nothing",
+   "source": "afl.com.au umpire appointments; afltables match pages"
+  },
+  {
+   "key": "Notes",
+   "format": "free text",
+   "level": "OPTIONAL",
+   "available": "-",
+   "measured": "ignored",
+   "if_missing": "nothing",
+   "source": "-"
+  }
+ ],
+ "no_free_history_start_recording": [
+  "Price with Bet time for every request (and the bookmaker's Close after the game): builds the opening/early-price history that is not freely available for AFL",
+  "Out / late changes with the time seen (Thursday teams, Friday-Sunday final teams 60-90 minutes before the bounce): the market moves ~0.054 pts per value unit, so a pre-selection line is the only place a selection edge could exist",
+  "the weather FORECAST at bet time (not the observed weather): Open-Meteo has no archived pre-game forecast for these years",
+  "AFLW team selections and prices (thin Betfair ladders: 42% of AFLW handicap closes unpriced)"
+ ]
+}

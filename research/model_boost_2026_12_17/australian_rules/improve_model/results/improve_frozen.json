@@ -1,0 +1,32 @@
+{
+ "frozen": "2026-12-18, before the test run",
+ "rule": "(frozen before the test): a family uses the candidate with the lowest LOSO development log loss if that is\nbelow best's own development log loss (in-sample for best: favours staying with best); else best's choice is kept.",
+ "choice": {
+  "HANDICAP": {
+   "use_improved": false,
+   "candidate": "best",
+   "lam": 3.0,
+   "dev_logloss": 0.69329937881774,
+   "dev_logloss_best": 0.6927851427267313,
+   "model": null
+  },
+  "TOTAL": {
+   "use_improved": true,
+   "candidate": "T1_gap2_pooled",
+   "lam": 3.0,
+   "dev_logloss": 0.6930154078185,
+   "dev_logloss_best": 0.6930201343607999,
+   "model": {
+    "cols": [
+     "gap2"
+    ],
+    "w": [
+     0.02243610120748005
+    ],
+    "c": 1.0,
+    "lam": 3.0
+   }
+  }
+ },
+ "n_candidates": 38
+}

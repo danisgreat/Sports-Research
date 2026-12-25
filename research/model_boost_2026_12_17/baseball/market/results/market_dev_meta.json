@@ -1,0 +1,8 @@
+{
+ "model_specs": 27,
+ "bet_cells": 88,
+ "bias_hypotheses": 12,
+ "opener_cells": 8,
+ "bootstrap_game_draws": 630139000000,
+ "bootstrap_resamples": 119000000
+}

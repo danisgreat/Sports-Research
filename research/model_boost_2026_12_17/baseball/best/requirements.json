@@ -1,0 +1,406 @@
+{
+ "sport": "baseball",
+ "created": "2026-12-18",
+ "model": "predict_best.py",
+ "levels": {
+  "REQUIRED": "without it the probability should not be used for a bet (quality MINIMAL)",
+  "RECOMMENDED": "improves the probability out of time; without it quality is PARTIAL",
+  "OPTIONAL": "used only in specific cases, or recorded without changing p"
+ },
+ "keys": [
+  {
+   "key": "Starting pitchers",
+   "aliases": [
+    "Starters"
+   ],
+   "format": "Starting pitchers: Yankees = Gerrit Cole; Red Sox = Garrett Crochet",
+   "level": "REQUIRED",
+   "applies_to": "MLB, KBO, Triple-A IL/PCL, Mexican League, Arizona Fall League, WBC (competitions with starter ratings); not NPB, CPBL or the winter leagues",
+   "changes_p": true,
+   "available": "MLB probables are posted 1-3 days before; confirmed the day of the game (late scratches happen)",
+   "measured": {
+    "runs_deviance_per_team_game_removed": {
+     "dev_2016_2022": [
+      0.0118,
+      0.0087,
+      0.0149
+     ],
+     "test_2023_2026": [
+      0.01,
+      0.0063,
+      0.0137
+     ]
+    },
+    "moneyline_logloss_no_price_removed": {
+     "dev": 0.0021,
+     "test": [
+      0.00167,
+      0.00073,
+      0.00261
+     ]
+    },
+    "totals_logloss_no_price_close_line_removed": {
+     "dev": 0.00163,
+     "test": [
+      0.00184,
+      0.00096,
+      0.00274
+     ]
+    },
+    "with_price_totals_close_removed": [
+     4.5e-05,
+     -8.9e-05,
+     0.00018
+    ],
+    "with_price_totals_open_removed": [
+     0.00022,
+     -2e-05,
+     0.00045
+    ],
+    "kbo_deviance_actual_vs_rotation_2016_2026": [
+     1.2842,
+     1.2885
+    ]
+   },
+   "if_missing": "rotation average of the team's last five starters; probabilities lose about 0.0017 log loss on moneylines; quality MINIMAL and no rule is reported",
+   "best_free_source": "statsapi.mlb.com schedule with hydrate=probablePitcher (MLB, Triple-A, Mexican League); MLB.com probable pitchers page; KBO: club/news pages typed by the owner (koreabaseball.com disallows crawlers)"
+  },
+  {
+   "key": "Price",
+   "aliases": [
+    "Prices"
+   ],
+   "format": "Price: Yankees @ 1.80; Red Sox @ 2.05; Over 8.5 @ 1.91; Under 8.5 @ 1.91; Red Sox +1.5 @ -160",
+   "level": "REQUIRED",
+   "applies_to": "MLB (anchors p); other leagues: recorded as market_p only (no price archive to validate a market model)",
+   "changes_p": true,
+   "available": "any time the book is open; the price you would actually take",
+   "measured": {
+    "moneyline_logloss_price_vs_score_model_test": [
+     -0.00261,
+     -0.00444,
+     -0.00076
+    ],
+    "run_line_logloss_price_vs_score_model_test": [
+     -0.00375,
+     -0.00569,
+     -0.00185
+    ],
+    "totals_close_logloss_price_vs_no_price_rule_test": [
+     -0.0005,
+     -0.00118,
+     0.00019
+    ],
+    "totals_close_logloss_price_vs_score_model_test": -0.00604
+   },
+   "if_missing": "market_p = 0.5 at the request's line (market_p_assumed); moneyline and run line use the score model alone; totals use the score model recalibrated toward the request's line; quality MINIMAL",
+   "best_free_source": "the owner's own bookmaker screen at bet time"
+  },
+  {
+   "key": "Weather",
+   "aliases": [],
+   "format": "Weather: 12C, wind 15 km/h out to centre  (also 'wind 10 mph in from left', 'left to right', 'calm', 'roof closed', 'dome')",
+   "level": "RECOMMENDED",
+   "applies_to": "MLB",
+   "changes_p": true,
+   "available": "forecast any time; most accurate within about 6 hours of first pitch",
+   "measured": {
+    "temperature_runs_deviance_removed": {
+     "dev": [
+      0.004,
+      0.002,
+      0.006
+     ],
+     "test": [
+      0.0023,
+      -0.0003,
+      0.005
+     ]
+    },
+    "wind_runs_deviance_removed": {
+     "dev": [
+      0.0011,
+      -0.0001,
+      0.0022
+     ],
+     "test": [
+      0.0021,
+      0.0007,
+      0.0035
+     ]
+    },
+    "weather_runs_deviance_removed": {
+     "dev": [
+      0.0049,
+      0.0027,
+      0.0072
+     ],
+     "test": [
+      0.0042,
+      0.0012,
+      0.0072
+     ]
+    },
+    "totals_logloss_no_price_removed": {
+     "dev": 0.00159,
+     "test": [
+      0.00144,
+      0.00043,
+      0.00246
+     ]
+    },
+    "with_price_totals_close_removed": [
+     0.00011,
+     -4e-05,
+     0.00027
+    ],
+    "with_price_totals_open_temperature_removed": [
+     0.00065,
+     -0.00036,
+     0.00166
+    ]
+   },
+   "if_missing": "temperature and wind take their 2011-2025 averages (about 73F, light wind); quality PARTIAL",
+   "notes": "temperature in the test years is the real day-before forecast (Open-Meteo previous runs); wind is the first-pitch reading (upper bound). 'roof closed'/'dome' sets the indoor reading (72F, no wind); the roof flag itself does not improve the model and is not used. Wind is not used in the opening-time models.",
+   "best_free_source": "statsapi.mlb.com game feed 'weather' (temp, 'x mph, Out To CF') on game day; Open-Meteo forecast API at the park's coordinates before that"
+  },
+  {
+   "key": "Opening",
+   "aliases": [
+    "Open"
+   ],
+   "format": "Opening: Over 8.5 @ 1.95; Under 8.5 @ 1.87 (posted 4 April 2027 10:00 AEDT)",
+   "level": "OPTIONAL",
+   "applies_to": "MLB totals and moneylines",
+   "changes_p": true,
+   "available": "when the book first posts the game (usually the day before)",
+   "measured": {
+    "totals_open_logloss_best_vs_opening_price_test": [
+     -0.00139,
+     -0.0026,
+     -0.00017
+    ],
+    "F3_watch_rule_test_2023_2026": {
+     "bets": 660,
+     "hit": [
+      0.55,
+      0.512,
+      0.588
+     ],
+     "return": [
+      0.079,
+      0.004,
+      0.154
+     ],
+     "return_2026": -0.07,
+     "bets_2026": 136,
+     "market_round_frozen_result": "+7.7% (+0.5 to +14.9), Bonferroni -1.1 to +16.5"
+    }
+   },
+   "if_missing": "no opening-time model and no F3 report; p anchors on Price/Close",
+   "best_free_source": "the owner's book when the game is first listed (record the time); ESPN core odds API (provider open) afterwards"
+  },
+  {
+   "key": "Close",
+   "aliases": [],
+   "format": "Close: Over 9.0 @ 1.87; Under 9.0 @ 1.95",
+   "level": "OPTIONAL",
+   "applies_to": "MLB",
+   "changes_p": true,
+   "available": "at first pitch (only for a late bet or a post-game check)",
+   "measured": {
+    "note": "when given it anchors p (the latest price); at the close the moneyline and run line ARE the market price; totals blend adds -0.00010 log loss vs the close (interval -0.00056 to +0.00037)"
+   },
+   "if_missing": "p anchors on Price or Opening",
+   "best_free_source": "ESPN core odds API (close fields)"
+  },
+  {
+   "key": "Bet time",
+   "aliases": [],
+   "format": "Bet time: 4 April 2027 18:30 AEDT",
+   "level": "OPTIONAL",
+   "applies_to": "MLB",
+   "changes_p": true,
+   "available": "the owner's own",
+   "measured": {
+    "note": "selects the opening-time model when the Price is taken 12 h or more before first pitch; F3 is not reported when the bet is more than 12 h after the Opening was posted"
+   },
+   "if_missing": "a Price is treated as a closing-time price",
+   "best_free_source": "the owner"
+  },
+  {
+   "key": "Umpire",
+   "aliases": [
+    "Referee"
+   ],
+   "format": "Umpire: Pat Hoberg  (home-plate umpire)",
+   "level": "OPTIONAL",
+   "applies_to": "MLB",
+   "changes_p": false,
+   "available": "the day of the game (crew rotation is predictable a few days ahead)",
+   "measured": {
+    "runs_deviance_added": {
+     "dev": [
+      2.3e-05,
+      -0.00015,
+      0.00019
+     ],
+     "test": [
+      -0.0002,
+      -0.00061,
+      0.0002
+     ]
+    },
+    "totals_logloss_added": {
+     "dev": -3.6e-05,
+     "test": [
+      -7.6e-05,
+      -0.00021,
+      6e-05
+     ]
+    },
+    "with_price_totals_open_added": [
+     -3e-05,
+     -9e-05,
+     3e-05
+    ]
+   },
+   "if_missing": "nothing changes in p; F3 uses the average umpire",
+   "notes": "not used in p (worse on development years, noise on test years); passed to the frozen F3 WATCH rule exactly as it was tested. Names resolved from Retrosheet biodata umpires0.csv; effect = shrunk runs per game above expectation from earlier games (params/umpires.json)",
+   "best_free_source": "statsapi.mlb.com game feed (hydrate=officials) on game day"
+  },
+  {
+   "key": "Venue",
+   "aliases": [],
+   "format": "Venue: Tokyo Dome (neutral)",
+   "level": "OPTIONAL",
+   "applies_to": "all",
+   "changes_p": true,
+   "available": "schedule",
+   "measured": {
+    "note": "'(neutral)' removes the home edge and park effect (structural in the 17 Dec model; MLB neutral-site games are too few to measure). 'dome'/'roof closed' is read as in Weather."
+   },
+   "if_missing": "the home team's park and home edge",
+   "best_free_source": "MLB schedule"
+  },
+  {
+   "key": "Book",
+   "aliases": [],
+   "format": "Book: Pinnacle",
+   "level": "OPTIONAL",
+   "applies_to": "all",
+   "changes_p": false,
+   "available": "the owner's own",
+   "measured": {
+    "note": "recorded only; the price archives were consensus (2010-2021), DraftKings (2022-2025) and ESPN BET/DraftKings (2025-2026), so no book-specific effect can be measured"
+   },
+   "if_missing": "nothing",
+   "best_free_source": "the owner"
+  },
+  {
+   "key": "Lineups",
+   "aliases": [
+    "Lineup"
+   ],
+   "format": "Lineups: Yankees: Volpe, Judge, ...; Red Sox: Duran, ...",
+   "level": "OPTIONAL",
+   "applies_to": "MLB",
+   "changes_p": false,
+   "available": "2-4 hours before first pitch (after the opening line)",
+   "measured": {
+    "edge_round_runs_deviance_test": "2.3890 with lineups vs 2.3904 without (Retrosheet actual lineups, player rates from earlier games only)",
+    "edge_round_R4_lineups_at_close": "-2.1% (-4.9 to +0.9) on 4,056 test bets"
+   },
+   "if_missing": "nothing",
+   "notes": "a small real gain as a forecast but none against the closing price, and it needs a committed player-rating table and name matching; recorded, not used",
+   "best_free_source": "statsapi.mlb.com game feed (battingOrder) once posted"
+  },
+  {
+   "key": "Out",
+   "aliases": [
+    "Injuries"
+   ],
+   "format": "Out: Yankees: Giancarlo Stanton; Red Sox: none",
+   "level": "OPTIONAL",
+   "applies_to": "all",
+   "changes_p": false,
+   "available": "injured list any time; day-of scratches at lineup time",
+   "measured": {
+    "note": "no free timestamped historical injury source; cannot be validated"
+   },
+   "if_missing": "nothing",
+   "best_free_source": "MLB transactions / injured list (statsapi transactions endpoint)"
+  },
+  {
+   "key": "Rest",
+   "aliases": [],
+   "format": "Rest: Yankees 1; Red Sox 0",
+   "level": "OPTIONAL",
+   "applies_to": "all",
+   "changes_p": false,
+   "available": "schedule",
+   "measured": {
+    "note": "team rest was an input to the 17 Dec stage-2 GBM, which was rejected (validation deviance 1.1221 vs 1.1176); the score history already carries the schedule"
+   },
+   "if_missing": "nothing",
+   "best_free_source": "schedule"
+  },
+  {
+   "key": "Notes",
+   "aliases": [],
+   "format": "Notes: anything",
+   "level": "OPTIONAL",
+   "applies_to": "all",
+   "changes_p": false,
+   "available": "-",
+   "measured": {
+    "note": "ignored by the model"
+   },
+   "if_missing": "nothing",
+   "best_free_source": "-"
+  }
+ ],
+ "no_free_history": [
+  {
+   "information": "Posted lineups with their posting time",
+   "why": "Retrosheet has the lineups that played, not when they were known; lineups arrive after the opener",
+   "start_recording": "add a Lineups line to every MLB request and keep the request text with its time stamp"
+  },
+  {
+   "information": "Late pitcher scratches",
+   "why": "probable vs actual starter is not archived with time stamps",
+   "start_recording": "when the announced starter changes, re-send the request with the new Starting pitchers line"
+  },
+  {
+   "information": "Opening price posting time and stake limit",
+   "why": "no archive records when the 'opening' price appeared or what it accepted; F3's profit depends on it",
+   "start_recording": "always give Opening with '(posted <time>)' and the Book; note the largest stake accepted in Notes"
+  },
+  {
+   "information": "Wind forecast",
+   "why": "Open-Meteo's previous-day wind archive was empty in the checked sample, so only first-pitch wind could be tested",
+   "start_recording": "give the forecast wind in the Weather line; it is kept with the request"
+  },
+  {
+   "information": "Retractable-roof decision",
+   "why": "decided on game day; historical decisions are known only after the fact",
+   "start_recording": "say 'roof closed' or 'roof open' in Weather when announced"
+  },
+  {
+   "information": "Injury / availability reports (position players)",
+   "why": "no free timestamped historical source",
+   "start_recording": "add an Out line to each request"
+  },
+  {
+   "information": "KBO, NPB, CPBL, Triple-A and winter-league odds",
+   "why": "no public opening or closing price archive was found from an allowed source",
+   "start_recording": "add Price/Opening lines to every non-MLB request; after a season the market layer can be tested there"
+  },
+  {
+   "information": "NPB and CPBL starting pitchers",
+   "why": "would need about 860 game pages a season; not collected",
+   "start_recording": "give Starting pitchers in NPB/CPBL requests; they are recorded for a future rating table"
+  }
+ ],
+ "validation": "validate_best.py; results/best_ablation_score_layer.csv, best_ablation_market_layer.csv, best_noprice_recalibration.csv, best_rules_recheck.csv"
+}

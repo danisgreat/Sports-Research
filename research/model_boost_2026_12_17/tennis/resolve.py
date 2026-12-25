@@ -75,31 +75,56 @@ def best_of(tour: str, level: str) -> int:
     return 5 if (tour == "M" and level == "G") else 3
 
 
-def resolve_player(name: str, index: dict, by_token: dict, tour: str):
-    """Return (key, basis). index: key -> (display, last_day_ordinal); by_token: token -> list of keys.
+UNCLEAR = "several players fit"
 
-    1. exact normalised match; 2. surname tokens plus initials ("Sels J", "Juan Mano A"); 3. a single surname token.
-    Ambiguity is settled by the most recent activity, and the basis says so.
-    """
-    nk = norm_name(name)
-    k = f"{tour}|{nk}"
-    if k in index:
-        return k, "exact name"
-    toks = [w for w in nk.split() if w]
+
+def _fits(name, index, by_token, tour):
+    """Keys that hold every word of the name and a word for each initial."""
+    toks = norm_name(name).split()
     full = [w for w in toks if len(w) > 1]
     inits = [w for w in toks if len(w) == 1]
     if not full:
-        return None, "no usable name"
+        return None
     cands = None
     for w in full:
         c = set(x for x in by_token.get(w, []) if x.startswith(tour + "|") and x in index)
         cands = c if cands is None else cands & c
-    cands = cands or set()
     if inits:
-        cands = {c for c in cands if all(any(t.startswith(i) for t in c.split("|")[1].split() if t not in full)
-                                         for i in inits)}
+        cands = {c for c in cands if all(any(t.startswith(i) for t in c.split("|")[1].split() if t not in full) for i in inits)}
+    return cands
+
+
+def resolve_player(name: str, index: dict, by_token: dict, tour: str):
+    """Return (key, basis). index: key -> (display, last_day_ordinal); by_token: token -> list of keys.
+
+    1. exact full name; 2. surname plus initials ("Sels J", "Juan Mano A") or surname alone. The history also holds a few leftover
+    records under a short name ("lagutin p"); the full record is used when there is one. If more than one player who fits was active
+    in the same year, no player is returned: the most recent one was the wrong one in 23 of 62 checked cases (22 December 2026).
+    """
+    nk = norm_name(name)
+    k = f"{tour}|{nk}"
+    short = any(len(w) == 1 for w in nk.split())
+    if k in index and not short:
+        return k, "exact name"
+    cands = _fits(name, index, by_token, tour)
+    if cands is None:
+        return (k, "exact name") if k in index else (None, "no usable name")
+    whole = {c for c in cands if all(len(w) > 1 for w in c.split("|")[1].split())}
+    if k in index and not whole:
+        return k, "exact name"
+    cands = whole or cands
     if not cands:
         return None, "not found"
-    best = max(cands, key=lambda c: index[c][1])
-    basis = "matched surname/initials" if len(cands) == 1 else f"ambiguous ({len(cands)} candidates), most recent used"
-    return best, basis
+    order = sorted(cands, key=lambda c: (-index[c][1], c))
+    active = [c for c in order if index[order[0]][1] - index[c][1] <= 365]
+    if len(active) > 1:
+        return None, f"{UNCLEAR} {str(name).strip()!r}: " + ", ".join(c.split("|")[1] for c in active[:5]) + (" and others" if len(active) > 5 else "") + "; give the full name"
+    return order[0], "matched surname/initials" if len(order) == 1 else f"matched surname/initials ({len(order) - 1} older namesakes not used)"
+
+
+def suggestion(name: str, index: dict, by_token: dict, tour: str) -> str:
+    """The player a misspelt or shortened first name probably means: same surname, same first letters ("Greetje Minnen": greet minnen)."""
+    words = [w for w in norm_name(name).split() if len(w) > 1]
+    near = sorted({k for i, w in enumerate(words) for k in by_token.get(w, []) if k.startswith(tour + "|")
+                   and all(any(t[:2] == o[:2] for t in k.split("|")[1].split() if t != w) for j, o in enumerate(words) if j != i)}, key=lambda c: (-index[c][1], c))
+    return f" (did you mean {near[0].split('|')[1]}?)" if near else ""

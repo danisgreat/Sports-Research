@@ -1,0 +1,5 @@
+target,input,dev_games,test_games,dev_through,dev_slope_b,dev_slope_b95,dev_intercept_a,test_mae_model,test_mae_model_bias_removed,test_mae_with_market,test_mae_change,test_mae_change95,test_rmse_bias_removed,test_rmse_with_market
+first_innings_total,x_diff,226,159,2025-09-17,0.0835,"[0.0186, 0.1507]",-0.014,39.547,39.458,39.153,-0.305,"[-1.81, 1.231]",51.947,51.737
+first_innings_total,x_mkt,226,159,2025-09-17,0.0284,"[-0.018, 0.0745]",0.0063,39.547,39.458,38.959,-0.499,"[-1.227, 0.236]",51.947,51.585
+early_overs,x_diff,226,159,2025-09-17,0.0472,"[-0.0393, 0.1416]",0.006,10.46,10.528,10.456,-0.071,"[-0.25, 0.113]",13.392,13.422
+early_overs,x_mkt,226,159,2025-09-17,-0.0237,"[-0.0789, 0.0308]",0.0155,10.46,10.528,10.629,0.101,"[-0.033, 0.232]",13.392,13.465

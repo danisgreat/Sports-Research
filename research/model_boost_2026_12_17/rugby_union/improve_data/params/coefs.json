@@ -1,0 +1,56 @@
+{
+ "N1_margin": {
+  "dn": 1.9374622499749392,
+  "host": 1.6133533564050906,
+  "dev_games_changed": 94
+ },
+ "R1_total": {
+  "c": 0.4885650163199678,
+  "dev_games": 953
+ },
+ "R2_margin": {
+  "c": 0.37103722819488477,
+  "dev_games": 953
+ },
+ "N2": {
+  "dn": 0.5884235359772164,
+  "host": 0.276491341258918,
+  "dev_games": 6725
+ },
+ "N3": {
+  "dn": 0.6051936333454612,
+  "host": 0.3494508224847543,
+  "dev_games": 5689
+ },
+ "R3": {
+  "ref_res_t": 0.015577941894531254,
+  "dev_games": 405
+ },
+ "R4": {
+  "ref_res_m": -0.03779931640625002,
+  "dev_games": 412
+ },
+ "sigma_margin_dev": 14.983195445298746,
+ "C4": {
+  "c": -0.7046175998332724,
+  "b": 18.95833972291797,
+  "note": "best model's frozen C4 (margin points per unit dsel), unchanged"
+ },
+ "C3": {
+  "c": -0.0156409573645616,
+  "b": 1.0794768967576056,
+  "note": "best model's frozen C3 (WINNER logit per unit dsel), unchanged"
+ },
+ "K_REF": 20.0,
+ "recommended": {
+  "L1": false,
+  "L2": false,
+  "N1": false,
+  "N2": false,
+  "N3": false,
+  "R1": false,
+  "R2": false,
+  "R3": false,
+  "R4": false
+ }
+}

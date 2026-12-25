@@ -1,0 +1,23 @@
+level,candidate,dev_logloss,lam,beats_round1
+score model (dev 2016-2022 grid log loss),WX+PV,0.5353932823483379,,
+score model (dev 2016-2022 grid log loss),WX+PV+DATA_T,0.5353131396244173,,
+score model (dev 2016-2022 grid log loss),WX+PV+DATA_M,0.5355467696103233,,
+score model (dev 2016-2022 grid log loss),WX+PV+DATA_T+DATA_M,0.5354646675296694,,
+market residual HANDICAP (dev LOSO log loss),round 1 frozen choice,0.6927851427267313,,
+market residual HANDICAP (dev LOSO log loss),H7_gap_venue_margin,0.6949132994517744,0.0,False
+market residual HANDICAP (dev LOSO log loss),H7_gap_venue_margin,0.6941900842656132,0.3,False
+market residual HANDICAP (dev LOSO log loss),H7_gap_venue_margin,0.6935543572648014,3.0,False
+market residual HANDICAP (dev LOSO log loss),H7_gap_venue_margin,0.6934292731256441,30.0,False
+market residual HANDICAP (dev LOSO log loss),H8_venue_margin,0.6945704445089077,0.0,False
+market residual HANDICAP (dev LOSO log loss),H8_venue_margin,0.6942690266684378,0.3,False
+market residual HANDICAP (dev LOSO log loss),H8_venue_margin,0.6936720610859695,3.0,False
+market residual HANDICAP (dev LOSO log loss),H8_venue_margin,0.6934461134161066,30.0,False
+market residual TOTAL (dev LOSO log loss),round 1 frozen choice,0.6930154078185,,
+market residual TOTAL (dev LOSO log loss),T4_gap2_venue_ump,0.6951504068457147,0.0,False
+market residual TOTAL (dev LOSO log loss),T4_gap2_venue_ump,0.6943410645516197,0.3,False
+market residual TOTAL (dev LOSO log loss),T4_gap2_venue_ump,0.6932943798617436,3.0,False
+market residual TOTAL (dev LOSO log loss),T4_gap2_venue_ump,0.6930490240794311,30.0,False
+market residual TOTAL (dev LOSO log loss),T5_venue_ump,0.6948890766916695,0.0,False
+market residual TOTAL (dev LOSO log loss),T5_venue_ump,0.6942105728465666,0.3,False
+market residual TOTAL (dev LOSO log loss),T5_venue_ump,0.6932994084206959,3.0,False
+market residual TOTAL (dev LOSO log loss),T5_venue_ump,0.6930523955397985,30.0,False

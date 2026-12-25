@@ -1,0 +1,17 @@
+family,line,years,games,served_p,observed
+ft,0.5,dev,303108,0.9162,0.9125
+ft,5.5,dev,303108,0.0673,0.0649
+ft,6.5,dev,303108,0.0307,0.0289
+ft,0.5,exposed,154242,0.9208,0.919
+ft,5.5,exposed,154242,0.0724,0.0708
+ft,6.5,exposed,154242,0.0334,0.032
+fh,3.5,dev,74742,0.0313,0.0305
+fh,3.5,exposed,57071,0.0387,0.0353
+corners,5.5,dev,54412,0.92,0.9147
+corners,6.5,dev,54412,0.8509,0.845
+corners,13.5,dev,54412,0.1546,0.15
+corners,14.5,dev,54412,0.1029,0.098
+corners,5.5,exposed,48588,0.9123,0.914
+corners,6.5,exposed,48588,0.8405,0.839
+corners,13.5,exposed,48588,0.1413,0.141
+corners,14.5,exposed,48588,0.0913,0.0909

@@ -1,0 +1,10 @@
+family,case,games,mean_change,p_points,p95_abs_points
+CORNERS,away3,158,-0.009,-0.101,0.403
+CORNERS,both3,158,-0.014,-0.15,0.465
+CORNERS,home3,158,-0.005,-0.053,0.192
+PERIOD,away3,158,-0.0,-0.005,0.354
+PERIOD,both3,158,-0.007,-0.189,0.733
+PERIOD,home3,158,-0.007,-0.201,0.651
+TOTAL,away3,158,0.003,0.057,0.668
+TOTAL,both3,158,-0.003,-0.079,0.981
+TOTAL,home3,158,-0.007,-0.163,0.852

@@ -1,0 +1,991 @@
+sport,kind,key,from,to,city,lat,lon,alt_m,tz,geonames_id
+Basketball,team,Atlanta Hawks,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+Basketball,team,Boston Celtics,,,Boston,42.3584,-71.0598,38,America/New_York,4930956
+Basketball,team,Brooklyn Nets,,,Brooklyn,40.6501,-73.9496,18,America/New_York,5110302
+Basketball,team,New Jersey Nets,,,Newark,40.7357,-74.1724,22,America/New_York,5101798
+Basketball,team,Charlotte Hornets,,,Charlotte,35.2271,-80.8431,272,America/New_York,4460243
+Basketball,team,Charlotte Bobcats,,,Charlotte,35.2271,-80.8431,272,America/New_York,4460243
+Basketball,team,Chicago Bulls,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Basketball,team,Cleveland Cavaliers,,,Cleveland,41.4995,-81.6954,204,America/New_York,5150529
+Basketball,team,Dallas Mavericks,,,Dallas,32.7831,-96.8067,139,America/Chicago,4684888
+Basketball,team,Denver Nuggets,,,Denver,39.7392,-104.9847,1636,America/Denver,5419384
+Basketball,team,Detroit Pistons,,,Detroit,42.3314,-83.0457,192,America/Detroit,4990729
+Basketball,team,Golden State Warriors,,,San Francisco,37.7749,-122.4194,28,America/Los_Angeles,5391959
+Basketball,team,Houston Rockets,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+Basketball,team,Indiana Pacers,,,Indianapolis,39.7684,-86.158,248,America/Indiana/Indianapolis,4259418
+Basketball,team,LA Clippers,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Basketball,team,Los Angeles Lakers,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Basketball,team,Memphis Grizzlies,,,Memphis,35.1495,-90.049,84,America/Chicago,4641239
+Basketball,team,Miami Heat,,,Miami,25.7743,-80.1937,25,America/New_York,4164138
+Basketball,team,Milwaukee Bucks,,,Milwaukee,43.0389,-87.9065,203,America/Chicago,5263045
+Basketball,team,Minnesota Timberwolves,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+Basketball,team,New Orleans Pelicans,,,New Orleans,29.9547,-90.0751,18,America/Chicago,4335045
+Basketball,team,New Orleans Hornets,,,New Orleans,29.9547,-90.0751,18,America/Chicago,4335045
+Basketball,team,New York Knicks,,,New York City,40.7143,-74.006,57,America/New_York,5128581
+Basketball,team,Oklahoma City Thunder,,,Oklahoma City,35.4676,-97.5164,395,America/Chicago,4544349
+Basketball,team,Orlando Magic,,,Orlando,28.5383,-81.3792,54,America/New_York,4167147
+Basketball,team,Philadelphia 76ers,,,Philadelphia,39.9524,-75.1636,8,America/New_York,4560349
+Basketball,team,Phoenix Suns,,,Phoenix,33.4484,-112.074,366,America/Phoenix,5308655
+Basketball,team,Portland Trail Blazers,,,Portland,45.5234,-122.6762,15,America/Los_Angeles,5746545
+Basketball,team,Sacramento Kings,,,Sacramento,38.5816,-121.4944,14,America/Los_Angeles,5389489
+Basketball,team,San Antonio Spurs,,,San Antonio,29.4241,-98.4936,202,America/Chicago,4726206
+Basketball,team,Toronto Raptors,,,Toronto,43.6533,-79.3839,92,America/Toronto,6167865
+Basketball,team,Utah Jazz,,,Salt Lake City,40.7608,-111.8911,1311,America/Denver,5780993
+Basketball,team,Washington Wizards,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+Basketball,team,Minnesota Lynx,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+Basketball,team,Phoenix Mercury,,,Phoenix,33.4484,-112.074,366,America/Phoenix,5308655
+Basketball,team,New York Liberty,,,Brooklyn,40.6501,-73.9496,18,America/New_York,5110302
+Basketball,team,Connecticut Sun,,,Norwich,41.5243,-72.0759,14,America/New_York,4839843
+Basketball,team,Atlanta Dream,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+Basketball,team,Indiana Fever,,,Indianapolis,39.7684,-86.158,248,America/Indiana/Indianapolis,4259418
+Basketball,team,Seattle Storm,,,Seattle,47.6062,-122.3321,56,America/Los_Angeles,5809844
+Basketball,team,Chicago Sky,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Basketball,team,Los Angeles Sparks,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Basketball,team,Washington Mystics,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+Basketball,team,Dallas Wings,,,Arlington,32.7357,-97.1081,190,America/Chicago,4671240
+Basketball,team,Las Vegas Aces,,,Las Vegas,36.175,-115.1372,613,America/Los_Angeles,5506956
+Basketball,team,Tulsa Shock,,,Tulsa,36.154,-95.9928,226,America/Chicago,4553433
+Basketball,team,San Antonio Silver Stars,,,San Antonio,29.4241,-98.4936,202,America/Chicago,4726206
+Basketball,team,San Antonio Stars,,,San Antonio,29.4241,-98.4936,202,America/Chicago,4726206
+Basketball,team,Golden State Valkyries,,,San Francisco,37.7749,-122.4194,28,America/Los_Angeles,5391959
+Basketball,team,Toronto Tempo,,,Toronto,43.6533,-79.3839,92,America/Toronto,6167865
+Basketball,team,Portland Fire,,,Portland,45.5234,-122.6762,15,America/Los_Angeles,5746545
+Basketball,team,Perth Wildcats,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Basketball,team,Sydney Kings,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Basketball,team,Adelaide 36ers,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Basketball,team,New Zealand Breakers,,,Auckland,-36.8485,174.7635,43,Pacific/Auckland,2193733
+Basketball,team,Cairns Taipans,,,Cairns,-16.9237,145.7661,7,Australia/Brisbane,2172797
+Basketball,team,Melbourne United,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Basketball,team,Illawarra Hawks,,,Wollongong,-34.424,150.8935,29,Australia/Sydney,2171507
+Basketball,team,Brisbane Bullets,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Basketball,team,South East Melbourne Phoenix,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Basketball,team,Tasmania JackJumpers,,,Hobart,-42.8794,147.3294,19,Australia/Hobart,2163355
+Basketball,team,Townsville Crocodiles,,,Townsville,-19.2664,146.8057,15,Australia/Brisbane,2146142
+Basketball,team,Melbourne Tigers,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Basketball,team,Wollongong Hawks,,,Wollongong,-34.424,150.8935,29,Australia/Sydney,2171507
+American Football,team,ATL,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+American Football,team,CHI,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+American Football,team,CLE,,,Cleveland,41.4995,-81.6954,204,America/New_York,5150529
+American Football,team,GB,,,Green Bay,44.5192,-88.0198,182,America/Chicago,5254962
+American Football,team,IND,,,Indianapolis,39.7684,-86.158,248,America/Indiana/Indianapolis,4259418
+American Football,team,JAX,,,Jacksonville,30.3322,-81.6556,12,America/New_York,4160021
+American Football,team,NO,,,New Orleans,29.9547,-90.0751,18,America/Chicago,4335045
+American Football,team,NYJ,,,Newark,40.7357,-74.1724,22,America/New_York,5101798
+American Football,team,PHI,,,Philadelphia,39.9524,-75.1636,8,America/New_York,4560349
+American Football,team,SEA,,,Seattle,47.6062,-122.3321,56,America/Los_Angeles,5809844
+American Football,team,TB,,,Tampa,27.9475,-82.4584,41,America/New_York,4174757
+American Football,team,TEN,,,Nashville,36.1659,-86.7844,171,America/Chicago,4644585
+American Football,team,WAS,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+American Football,team,DEN,,,Denver,39.7392,-104.9847,1636,America/Denver,5419384
+American Football,team,BAL,,,Baltimore,39.2904,-76.6122,35,America/New_York,4347778
+American Football,team,BUF,,,Buffalo,42.8865,-78.8784,191,America/New_York,5110629
+American Football,team,CAR,,,Charlotte,35.2271,-80.8431,272,America/New_York,4460243
+American Football,team,CIN,,,Cincinnati,39.1271,-84.5144,267,America/New_York,4508722
+American Football,team,DET,,,Detroit,42.3314,-83.0457,192,America/Detroit,4990729
+American Football,team,KC,,,Kansas City,39.0997,-94.5786,290,America/Chicago,4393217
+American Football,team,MIA,,,Miami,25.7743,-80.1937,25,America/New_York,4164138
+American Football,team,MIN,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+American Football,team,NE,,,Boston,42.3584,-71.0598,38,America/New_York,4930956
+American Football,team,NYG,,,Newark,40.7357,-74.1724,22,America/New_York,5101798
+American Football,team,SF,,,San Jose,37.3394,-121.895,23,America/Los_Angeles,5392171
+American Football,team,DAL,,,Arlington,32.7357,-97.1081,190,America/Chicago,4671240
+American Football,team,PIT,,,Pittsburgh,40.4406,-79.9959,239,America/New_York,5206379
+American Football,team,ARI,,,Glendale,33.5386,-112.186,350,America/Phoenix,5295985
+American Football,team,HOU,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+American Football,team,LA,,2015-12-31,St. Louis,38.6273,-90.1979,149,America/Chicago,4407066
+American Football,team,LA,2016-01-01,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+American Football,team,LAC,,2017-01-31,San Diego,32.7157,-117.1647,20,America/Los_Angeles,5391811
+American Football,team,LAC,2017-02-01,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+American Football,team,LV,,2020-01-31,Oakland,37.8044,-122.2708,24,America/Los_Angeles,5378538
+American Football,team,LV,2020-02-01,,Las Vegas,36.175,-115.1372,613,America/Los_Angeles,5506956
+Baseball,venue,LOS03,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Baseball,venue,HOU03,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+Baseball,venue,NYC21,,,The Bronx,40.8499,-73.8664,19,America/New_York,5110266
+Baseball,venue,SFO03,,,San Francisco,37.7749,-122.4194,28,America/Los_Angeles,5391959
+Baseball,venue,MIL06,,,Milwaukee,43.0389,-87.9065,203,America/Chicago,5263045
+Baseball,venue,CLE08,,,Cleveland,41.4995,-81.6954,204,America/New_York,5150529
+Baseball,venue,PHI13,,,Philadelphia,39.9524,-75.1636,8,America/New_York,4560349
+Baseball,venue,STL10,,,St. Louis,38.6273,-90.1979,149,America/Chicago,4407066
+Baseball,venue,CHI11,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Baseball,venue,SAN02,,,San Diego,32.7157,-117.1647,20,America/Los_Angeles,5391811
+Baseball,venue,BOS07,,,Boston,42.3584,-71.0598,38,America/New_York,4930956
+Baseball,venue,WAS11,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+Baseball,venue,KAN06,,,Kansas City,39.0997,-94.5786,290,America/Chicago,4393217
+Baseball,venue,DET05,,,Detroit,42.3314,-83.0457,192,America/Detroit,4990729
+Baseball,venue,NYC20,,,Brooklyn,40.6501,-73.9496,18,America/New_York,5110302
+Baseball,venue,BAL12,,,Baltimore,39.2904,-76.6122,35,America/New_York,4347778
+Baseball,venue,PHO01,,,Phoenix,33.4484,-112.074,366,America/Phoenix,5308655
+Baseball,venue,MIN04,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+Baseball,venue,PIT08,,,Pittsburgh,40.4406,-79.9959,239,America/New_York,5206379
+Baseball,venue,SEA03,,,Seattle,47.6062,-122.3321,56,America/Los_Angeles,5809844
+Baseball,venue,ANA01,,,Anaheim,33.8353,-117.9145,55,America/Los_Angeles,5323810
+Baseball,venue,CHI12,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Baseball,venue,DEN02,,,Denver,39.7392,-104.9847,1636,America/Denver,5419384
+Baseball,venue,CIN09,,,Cincinnati,39.1271,-84.5144,267,America/New_York,4508722
+Baseball,venue,STP01,,,St. Petersburg,27.7709,-82.6793,16,America/New_York,4171563
+Baseball,venue,TOR02,,,Toronto,43.6533,-79.3839,92,America/Toronto,6167865
+Baseball,venue,OAK01,,,Oakland,37.8044,-122.2708,24,America/Los_Angeles,5378538
+Baseball,venue,MIA02,,,Miami,25.7743,-80.1937,25,America/New_York,4164138
+Baseball,venue,ARL02,,,Arlington,32.7357,-97.1081,190,America/Chicago,4671240
+Baseball,venue,ARL03,,,Arlington,32.7357,-97.1081,190,America/Chicago,4671240
+Baseball,venue,ATL03,,,Marietta,33.9526,-84.5499,343,America/New_York,4207783
+Baseball,venue,ATL02,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+Baseball,venue,MIA01,,,Miami,25.7743,-80.1937,25,America/New_York,4164138
+Baseball,venue,SAC01,,,Sacramento,38.5816,-121.4944,14,America/Los_Angeles,5389489
+Baseball,venue,TAM02,,,Tampa,27.9475,-82.4584,41,America/New_York,4174757
+Baseball,venue,BUF05,,,Buffalo,42.8865,-78.8784,191,America/New_York,5110629
+Baseball,venue,DUN01,,,Dunedin,28.0199,-82.7732,13,America/New_York,4153759
+Baseball,venue,MEX02,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Baseball,venue,LAS02,,,Las Vegas,36.175,-115.1372,613,America/Los_Angeles,5506956
+Baseball,venue,SJU01,,,San Juan,18.4663,-66.1057,11,America/Puerto_Rico,4568127
+Baseball,venue,TOK01,,,Tokyo,35.6895,139.6917,44,Asia/Tokyo,1850147
+Baseball,venue,LON01,,,London,51.5085,-0.1257,25,Europe/London,2643743
+Baseball,venue,WIL02,,,Williamsport,41.2412,-77.0011,162,America/New_York,5219585
+Baseball,venue,MNT01,,,Monterrey,25.6843,-100.3172,560,America/Monterrey,3995465
+Australian Rules,venue,M.C.G.,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Docklands,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Adelaide Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Gabba,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,venue,Perth Stadium,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,Carrara,,,Gold Coast,-28.0003,153.4309,12,Australia/Brisbane,2165087
+Australian Rules,venue,Subiaco,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,S.C.G.,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Kardinia Park,,,Geelong,-38.1471,144.3607,23,Australia/Melbourne,2165798
+Australian Rules,venue,Sydney Showground,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,IKON Park,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Football Park,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,York Park,,,Launceston,-41.4388,147.1347,11,Australia/Hobart,2160517
+Australian Rules,venue,Manuka Oval,,,Canberra,-35.2835,149.1281,571,Australia/Sydney,2172517
+Australian Rules,venue,Mission Whitten Oval,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Fremantle Oval,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,Bellerive Oval,,,Hobart,-42.8794,147.3294,19,Australia/Hobart,2163355
+Australian Rules,venue,GMHBA Stadium,,,Geelong,-38.1471,144.3607,23,Australia/Melbourne,2165798
+Australian Rules,venue,Casey Fields,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,People First Stadium,,,Gold Coast,-28.0003,153.4309,12,Australia/Brisbane,2165087
+Australian Rules,venue,Norwood Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Victoria Park,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,RSEA Park,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Henson Park,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Mineral Resources Park,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,Alberton Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Brighton Homes Arena,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,venue,Stadium Australia,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Marrara Oval,,,Darwin,-12.4611,130.8418,31,Australia/Darwin,2073124
+Australian Rules,venue,Swinburne Centre,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Arden Street Oval,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Windy Hill,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Unley Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Markscon Stadium,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Blacktown ISP,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Eureka Stadium,,,Ballarat,-37.5662,143.8496,445,Australia/Melbourne,2177091
+Australian Rules,venue,Cazaly's Stadium,,,Cairns,-16.9237,145.7661,7,Australia/Brisbane,2172797
+Australian Rules,venue,Corroboree Group Oval Manuka,,,Canberra,-35.2835,149.1281,571,Australia/Sydney,2172517
+Australian Rules,venue,Traeger Park,,,Alice Springs,-23.6975,133.8836,583,Australia/Darwin,2077895
+Australian Rules,venue,North Hobart Oval,,,Hobart,-42.8794,147.3294,19,Australia/Hobart,2163355
+Australian Rules,venue,UTAS Stadium,,,Launceston,-41.4388,147.1347,11,Australia/Hobart,2160517
+Australian Rules,venue,Hickey Park,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,venue,Marvel Stadium,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Sullivan Logistics Stadium,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,Great Barrier Reef Arena,,,Mackay,-21.1534,149.1655,11,Australia/Brisbane,2159220
+Australian Rules,venue,Mars Stadium,,,Ballarat,-37.5662,143.8496,445,Australia/Melbourne,2177091
+Australian Rules,venue,TIO Stadium,,,Darwin,-12.4611,130.8418,31,Australia/Darwin,2073124
+Australian Rules,venue,Optus Stadium,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,Cockburn ARC Oval,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,venue,South Pine Sports Complex,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,venue,North Sydney Oval,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Olympic Park Oval,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,Moreton Bay Central Sports Complex,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,venue,ENGIE Stadium,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Cazalys Stadium,,,Cairns,-16.9237,145.7661,7,Australia/Brisbane,2172797
+Australian Rules,venue,Barossa Park,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Kennedy Community Centre,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,MCG,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,venue,SCG,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,venue,Richmond Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,Thebarton Oval,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,venue,TIO Traeger Park,,,Alice Springs,-23.6975,133.8836,583,Australia/Darwin,2077895
+Australian Rules,team,Collingwood,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Carlton,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Essendon,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Richmond,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Hawthorn,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Melbourne,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,North Melbourne,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,St Kilda,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Western Bulldogs,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Australian Rules,team,Geelong,,,Geelong,-38.1471,144.3607,23,Australia/Melbourne,2165798
+Australian Rules,team,Adelaide,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,team,Port Adelaide,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Australian Rules,team,West Coast,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,team,Fremantle,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Australian Rules,team,Sydney,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,team,Greater Western Sydney,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,team,GWS Giants,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,team,GWS,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Australian Rules,team,Brisbane Lions,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,team,Brisbane,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Australian Rules,team,Gold Coast,,,Gold Coast,-28.0003,153.4309,12,Australia/Brisbane,2165087
+Rugby Union,team,Crusaders,,,Christchurch,-43.5333,172.6333,14,Pacific/Auckland,2192362
+Rugby Union,team,Chiefs,,,Hamilton,-37.7833,175.2833,39,Pacific/Auckland,2190324
+Rugby Union,team,Hurricanes,,,Wellington,-41.2866,174.7756,31,Pacific/Auckland,2179537
+Rugby Union,team,Brumbies,,,Canberra,-35.2835,149.1281,571,Australia/Sydney,2172517
+Rugby Union,team,Blues,,,Auckland,-36.8485,174.7635,43,Pacific/Auckland,2193733
+Rugby Union,team,Queensland Reds,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Rugby Union,team,New South Wales Waratahs,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Rugby Union,team,Highlanders,,,Dunedin,-45.8742,170.5036,21,Pacific/Auckland,2191562
+Rugby Union,team,Western Force,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Rugby Union,team,Melbourne Rebels,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Rugby Union,team,Stormers,,,Cape Town,-33.9258,18.4232,25,Africa/Johannesburg,3369157
+Rugby Union,team,Bulls,,,Pretoria,-25.7449,28.1878,1332,Africa/Johannesburg,964137
+Rugby Union,team,Sharks,,,Durban,-29.8579,31.0292,21,Africa/Johannesburg,1007311
+Rugby Union,team,Lions,,,Johannesburg,-26.2023,28.0436,1767,Africa/Johannesburg,993800
+Rugby Union,team,Cheetahs,,,Bloemfontein,-29.1211,26.214,1396,Africa/Johannesburg,1018725
+Rugby Union,team,Sunwolves,,,Tokyo,35.6895,139.6917,44,Asia/Tokyo,1850147
+Rugby Union,team,Jaguares,,,Buenos Aires,-34.6131,-58.3772,31,America/Argentina/Buenos_Aires,3435910
+Rugby Union,team,Moana Pasifika,,,Auckland,-36.8485,174.7635,43,Pacific/Auckland,2193733
+Rugby Union,team,Fijian Drua,,,Suva,-18.1368,178.4253,0,Pacific/Fiji,2198148
+Rugby Union,team,Southern Kings,,,Gqeberha,-33.9611,25.6149,61,Africa/Johannesburg,964420
+Rugby Union,team,Leinster,,,Dublin,53.3331,-6.2489,17,Europe/Dublin,2964574
+Rugby Union,team,Glasgow Warriors,,,Glasgow,55.8651,-4.2576,40,Europe/London,2648579
+Rugby Union,team,Munster,,,Limerick,52.6647,-8.6231,7,Europe/Dublin,2962943
+Rugby Union,team,Ulster,,,Belfast,54.5968,-5.9254,7,Europe/London,2655984
+Rugby Union,team,Ospreys,,,Swansea,51.6208,-3.9432,18,Europe/London,2636432
+Rugby Union,team,Edinburgh,,,Edinburgh,55.9521,-3.1965,66,Europe/London,2650225
+Rugby Union,team,Scarlets,,,Llanelli,51.682,-4.1619,13,Europe/London,2644100
+Rugby Union,team,Connacht,,,Galway,53.2724,-9.051,10,Europe/Dublin,2964180
+Rugby Union,team,Dragons,,,Newport,51.5877,-2.9983,16,Europe/London,2641598
+Rugby Union,team,Cardiff Blues,,,Cardiff,51.48,-3.18,17,Europe/London,2653822
+Rugby Union,team,Cardiff Rugby,,,Cardiff,51.48,-3.18,17,Europe/London,2653822
+Rugby Union,team,Benetton Treviso,,,Treviso,45.6667,12.2416,13,Europe/Rome,3165201
+Rugby Union,team,Benetton,,,Treviso,45.6667,12.2416,13,Europe/Rome,3165201
+Rugby Union,team,Zebre,,,Parma,44.7993,10.3262,64,Europe/Rome,3171457
+Rugby Union,team,Zebre Parma,,,Parma,44.7993,10.3262,64,Europe/Rome,3171457
+Rugby Union,team,Aironi,,,Viadana,44.9355,10.519,23,Europe/Rome,3164440
+Rugby Union,team,Blue Bulls,,,Pretoria,-25.7449,28.1878,1332,Africa/Johannesburg,964137
+Rugby Union,team,Bulls XV,,,Pretoria,-25.7449,28.1878,1332,Africa/Johannesburg,964137
+Rugby Union,team,Golden Lions,,,Johannesburg,-26.2023,28.0436,1767,Africa/Johannesburg,993800
+Rugby Union,team,Free State Cheetahs,,,Bloemfontein,-29.1211,26.214,1396,Africa/Johannesburg,1018725
+Rugby Union,team,Griquas,,,Kimberley,-28.7323,24.7623,1224,Africa/Johannesburg,990930
+Rugby Union,team,Leopards,,,Potchefstroom,-26.7167,27.1,1335,Africa/Johannesburg,964349
+Rugby Union,team,Griffons,,,Welkom,-27.9774,26.7351,1376,Africa/Johannesburg,940909
+Rugby Union,team,Pumas,,,Mbombela,-25.4751,30.9693,658,Africa/Johannesburg,971534
+Rugby Union,team,Western Province,,,Cape Town,-33.9258,18.4232,25,Africa/Johannesburg,3369157
+Rugby Union,team,Stormers XXIII,,,Cape Town,-33.9258,18.4232,25,Africa/Johannesburg,3369157
+Rugby Union,team,Natal Sharks,,,Durban,-29.8579,31.0292,21,Africa/Johannesburg,1007311
+Rugby Union,team,Sharks (Currie Cup),,,Durban,-29.8579,31.0292,21,Africa/Johannesburg,1007311
+Rugby Union,team,Sharks XV,,,Durban,-29.8579,31.0292,21,Africa/Johannesburg,1007311
+Rugby Union,team,Eastern Province Kings,,,Gqeberha,-33.9611,25.6149,61,Africa/Johannesburg,964420
+Rugby Union,team,Boland Cavaliers,,,Wellington,-33.6398,19.0112,127,Africa/Johannesburg,3359510
+Ice Hockey,team,Abbotsford Canucks,,,Abbotsford,49.058,-122.2526,114,America/Vancouver,5881791
+Ice Hockey,team,Bakersfield Condors,,,Bakersfield,35.3733,-119.0187,130,America/Los_Angeles,5325738
+Ice Hockey,team,Belleville Senators,,,Belleville,44.1668,-77.3828,93,America/Toronto,5897884
+Ice Hockey,team,Binghamton Black Bears,,,Binghamton,42.0987,-75.918,267,America/New_York,5109177
+Ice Hockey,team,Bridgeport Islanders,,,Bridgeport,41.1792,-73.1894,14,America/New_York,5282804
+Ice Hockey,team,Calgary Wranglers,,,Calgary,51.0501,-114.0853,1042,America/Edmonton,5913490
+Ice Hockey,team,Charlotte Checkers,,,Charlotte,35.2271,-80.8431,272,America/New_York,4460243
+Ice Hockey,team,Chicago Wolves,,,Rosemont,41.9953,-87.8845,196,America/Chicago,4908179
+Ice Hockey,team,Cleveland Monsters,,,Cleveland,41.4995,-81.6954,204,America/New_York,5150529
+Ice Hockey,team,Coachella Valley Firebirds,,,Palm Desert,33.7225,-116.377,66,America/Los_Angeles,5380626
+Ice Hockey,team,Colorado Eagles,,,Loveland,40.3978,-105.075,1522,America/Denver,5579368
+Ice Hockey,team,Grand Rapids Griffins,,,Grand Rapids,42.9634,-85.6681,205,America/Detroit,4994358
+Ice Hockey,team,Hamilton Hammers,,,Hamilton,43.2501,-79.8496,95,America/Toronto,5969782
+Ice Hockey,team,Hartford Wolf Pack,,,Hartford,41.7637,-72.6851,27,America/New_York,4835797
+Ice Hockey,team,Henderson Silver Knights,,,Henderson,36.0397,-114.9819,572,America/Los_Angeles,5505411
+Ice Hockey,team,Hershey Bears,,,Hershey,40.2859,-76.6502,130,America/New_York,5193342
+Ice Hockey,team,Houston Aeros,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+Ice Hockey,team,Iowa Wild,,,Des Moines,41.6005,-93.6091,264,America/Chicago,4853828
+Ice Hockey,team,Laval Rocket,,,Laval,45.5699,-73.692,34,America/Toronto,6050610
+Ice Hockey,team,Lehigh Valley Phantoms,,,Allentown,40.6084,-75.4902,107,America/New_York,5178127
+Ice Hockey,team,Manitoba Moose,,,Winnipeg,49.8844,-97.147,245,America/Winnipeg,6183235
+Ice Hockey,team,Milwaukee Admirals,,,Milwaukee,43.0389,-87.9065,203,America/Chicago,5263045
+Ice Hockey,team,Ontario Reign,,,Ontario,34.0633,-117.6509,307,America/Los_Angeles,5379439
+Ice Hockey,team,Peoria Rivermen,,,Peoria,40.6936,-89.589,165,America/Chicago,4905687
+Ice Hockey,team,Providence Bruins,,,Providence,41.824,-71.4128,0,America/New_York,5224151
+Ice Hockey,team,Rochester Americans,,,Rochester,43.1548,-77.6156,156,America/New_York,5134086
+Ice Hockey,team,Rockford IceHogs,,,Rockford,42.2711,-89.094,224,America/Chicago,4907959
+Ice Hockey,team,San Diego Gulls,,,San Diego,32.7157,-117.1647,20,America/Los_Angeles,5391811
+Ice Hockey,team,San Jose Barracuda,,,San Jose,37.3394,-121.895,23,America/Los_Angeles,5392171
+Ice Hockey,team,Springfield Falcons,,,Springfield,42.1015,-72.5898,49,America/New_York,4951788
+Ice Hockey,team,Springfield Thunderbirds,,,Springfield,42.1015,-72.5898,49,America/New_York,4951788
+Ice Hockey,team,Syracuse Crunch,,,Syracuse,43.0481,-76.1474,129,America/New_York,5140405
+Ice Hockey,team,Texas Stars,,,Cedar Park,30.5052,-97.8203,278,America/Chicago,4679867
+Ice Hockey,team,Toronto Marlies,,,Toronto,43.6533,-79.3839,92,America/Toronto,6167865
+Ice Hockey,team,Tucson Roadrunners,,,Tucson,32.2217,-110.9265,757,America/Phoenix,5318313
+Ice Hockey,team,Utica Comets,,,Utica,43.1009,-75.2327,143,America/New_York,5142056
+Ice Hockey,team,Wilkes-Barre/Scranton,,,Wilkes-Barre,41.2459,-75.8813,172,America/New_York,5219488
+Ice Hockey,team,Adelaide,,,Adelaide,-34.9287,138.5986,59,Australia/Adelaide,2078025
+Ice Hockey,team,Brisbane Lightning,,,Brisbane,-27.4679,153.0281,27,Australia/Brisbane,2174003
+Ice Hockey,team,CBR Brave,,,Canberra,-35.2835,149.1281,571,Australia/Sydney,2172517
+Ice Hockey,team,Canberra,,,Canberra,-35.2835,149.1281,571,Australia/Sydney,2172517
+Ice Hockey,team,Central Coast Rhinos,,,Gosford,-33.4244,151.344,22,Australia/Sydney,2164849
+Ice Hockey,team,Gold Coast,,,Gold Coast,-28.0003,153.4309,12,Australia/Brisbane,2165087
+Ice Hockey,team,Melbourne Ice,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Ice Hockey,team,Melbourne Mustangs,,,Melbourne,-37.814,144.9633,25,Australia/Melbourne,2158177
+Ice Hockey,team,Newcastle,,,Newcastle,-32.9295,151.7801,48,Australia/Sydney,2155472
+Ice Hockey,team,Perth,,,Perth,-31.9522,115.8614,34,Australia/Perth,2063523
+Ice Hockey,team,Sydney Bears,,,Sydney,-33.8678,151.2073,58,Australia/Sydney,2147714
+Ice Hockey,team,Sydney Ice Dogs,,,Liverpool,-33.9194,150.9259,22,Australia/Sydney,2159851
+Ice Hockey,team,Ceske Budejovice,,,České Budějovice,48.9745,14.4743,390,Europe/Prague,3077916
+Ice Hockey,team,Chomutov,,,Chomutov,50.4605,13.4178,341,Europe/Prague,3077685
+Ice Hockey,team,Jihlava,,,Jihlava,49.3961,15.5912,523,Europe/Prague,3074199
+Ice Hockey,team,Karlovy Vary,,,Karlovy Vary,50.2327,12.8712,374,Europe/Prague,3073803
+Ice Hockey,team,Kladno,,,Kladno,50.1473,14.1029,390,Europe/Prague,3073699
+Ice Hockey,team,Kometa Brno,,,Brno,49.1952,16.608,226,Europe/Prague,3078610
+Ice Hockey,team,Liberec,,,Liberec,50.7671,15.0562,359,Europe/Prague,3071961
+Ice Hockey,team,Litvinov,,,Litvínov,50.6042,13.6181,342,Europe/Prague,3071665
+Ice Hockey,team,Mlada Boleslav,,,Mladá Boleslav,50.4113,14.9032,241,Europe/Prague,3070544
+Ice Hockey,team,Mountfield HK,,,Hradec Králové,50.2092,15.8328,250,Europe/Prague,3074967
+Ice Hockey,team,Olomouc,,,Olomouc,49.5955,17.2518,223,Europe/Prague,3069011
+Ice Hockey,team,Pardubice,,,Pardubice,50.0408,15.7766,227,Europe/Prague,3068582
+Ice Hockey,team,Plzen,,,Pilsen,49.7475,13.3776,316,Europe/Prague,3068160
+Ice Hockey,team,Slavia Prague,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,Sparta Prague,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,Trinec,,,Třinec,49.6776,18.6708,312,Europe/Prague,3064000
+Ice Hockey,team,Usti nad Labem,,,Ústí nad Labem,50.6607,14.0323,150,Europe/Prague,3063548
+Ice Hockey,team,Vitkovice,,,Ostrava,49.8347,18.282,211,Europe/Prague,3068799
+Ice Hockey,team,Vsetin,,,Vsetín,49.3387,17.9962,346,Europe/Prague,3062339
+Ice Hockey,team,Zlin,,,Zlín,49.2264,17.6706,229,Europe/Prague,3061370
+Ice Hockey,team,J Chomutov,,,Chomutov,50.4605,13.4178,341,Europe/Prague,3077685
+Ice Hockey,team,J Chrudim,,,Chrudim,49.9511,15.7956,274,Europe/Prague,3077539
+Ice Hockey,team,J Havlíčkův Brod,,,Havlíčkův Brod,49.6069,15.5794,421,Europe/Prague,3075919
+Ice Hockey,team,J Havířov,,,Havířov,49.7798,18.4369,278,Europe/Prague,3075921
+Ice Hockey,team,J Hradec Králové,,,Hradec Králové,50.2092,15.8328,250,Europe/Prague,3074967
+Ice Hockey,team,J Jihlava,,,Jihlava,49.3961,15.5912,523,Europe/Prague,3074199
+Ice Hockey,team,J Karlovy Vary,,,Karlovy Vary,50.2327,12.8712,374,Europe/Prague,3073803
+Ice Hockey,team,J Kladno,,,Kladno,50.1473,14.1029,390,Europe/Prague,3073699
+Ice Hockey,team,J Kobra Praha,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,J Kometa Brno,,,Brno,49.1952,16.608,226,Europe/Prague,3078610
+Ice Hockey,team,J Kralupy nad Vltavou,,,Kralupy nad Vltavou,50.2411,14.3115,179,Europe/Prague,3072929
+Ice Hockey,team,J Liberec,,,Liberec,50.7671,15.0562,359,Europe/Prague,3071961
+Ice Hockey,team,J Litomyšl,,,Litomyšl,49.8681,16.313,334,Europe/Prague,3071675
+Ice Hockey,team,J Litvínov,,,Litvínov,50.6042,13.6181,342,Europe/Prague,3071665
+Ice Hockey,team,J Mladá Boleslav,,,Mladá Boleslav,50.4113,14.9032,241,Europe/Prague,3070544
+Ice Hockey,team,J Olomouc,,,Olomouc,49.5955,17.2518,223,Europe/Prague,3069011
+Ice Hockey,team,J Pardubice,,,Pardubice,50.0408,15.7766,227,Europe/Prague,3068582
+Ice Hockey,team,J Poruba,,,Ostrava,49.8347,18.282,211,Europe/Prague,3068799
+Ice Hockey,team,J Písek,,,Písek,49.3088,14.1475,374,Europe/Prague,3068293
+Ice Hockey,team,J Přerov,,,Přerov,49.4551,17.4509,221,Europe/Prague,3067580
+Ice Hockey,team,J Rytíři Kladno,,,Kladno,50.1473,14.1029,390,Europe/Prague,3073699
+Ice Hockey,team,J Salzburg,,,Salzburg,47.7994,13.044,435,Europe/Vienna,2766824
+Ice Hockey,team,J Slavia Praha,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,J Sparta Praha,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,J Technika Brno,,,Brno,49.1952,16.608,226,Europe/Prague,3078610
+Ice Hockey,team,J Třinec,,,Třinec,49.6776,18.6708,312,Europe/Prague,3064000
+Ice Hockey,team,J Vsetín,,,Vsetín,49.3387,17.9962,346,Europe/Prague,3062339
+Ice Hockey,team,J Vítkovice,,,Ostrava,49.8347,18.282,211,Europe/Prague,3068799
+Ice Hockey,team,J Warriors Brno,,,Brno,49.1952,16.608,226,Europe/Prague,3078610
+Ice Hockey,team,J Zlín,,,Zlín,49.2264,17.6706,229,Europe/Prague,3061370
+Ice Hockey,team,J Znojmo,,,Znojmo,48.8555,16.0488,294,Europe/Prague,3061344
+Ice Hockey,team,J Ústí nad Labem,,,Ústí nad Labem,50.6607,14.0323,150,Europe/Prague,3063548
+Ice Hockey,team,J České Budějovice,,,České Budějovice,48.9745,14.4743,390,Europe/Prague,3077916
+Ice Hockey,team,J Škoda Plzeň,,,Pilsen,49.7475,13.3776,316,Europe/Prague,3068160
+Ice Hockey,team,J Šumperk,,,Šumperk,49.9653,16.9706,336,Europe/Prague,3064673
+Ice Hockey,team,J Žďár nad Sázavou,,,Žďár nad Sázavou,49.5626,15.9392,580,Europe/Prague,3061695
+Ice Hockey,team,Adler Mannheim,,,Mannheim,49.4891,8.4669,100,Europe/Berlin,2873891
+Ice Hockey,team,Augsburger Panther,,,Augsburg,48.3715,10.8985,489,Europe/Berlin,2954172
+Ice Hockey,team,Bietigheim/Bissingen,,,Bietigheim-Bissingen,48.9441,9.1175,226,Europe/Berlin,2949012
+Ice Hockey,team,Bremerhaven,,,Bremerhaven,53.5536,8.5755,2,Europe/Berlin,2944368
+Ice Hockey,team,Dresdner Eislowen,,,Dresden,51.0509,13.7383,116,Europe/Berlin,2935022
+Ice Hockey,team,Dusseldorf,,,Düsseldorf,51.2232,6.7793,42,Europe/Berlin,2934246
+Ice Hockey,team,ERC Ingolstadt,,,Ingolstadt,48.7651,11.4237,379,Europe/Berlin,2895992
+Ice Hockey,team,Eisbaren Berlin,,,Berlin,52.5244,13.4105,43,Europe/Berlin,2950159
+Ice Hockey,team,Frankfurt Lowen,,,Frankfurt am Main,50.1155,8.6842,113,Europe/Berlin,2925533
+Ice Hockey,team,Grizzly Wolfsburg,,,Wolfsburg,52.4236,10.776,65,Europe/Berlin,2806654
+Ice Hockey,team,Hamburg Freezers,,,Hamburg,53.5507,9.993,9,Europe/Berlin,2911298
+Ice Hockey,team,Hannover Scorpions,,,Hannover,52.3705,9.7332,57,Europe/Berlin,2910831
+Ice Hockey,team,Iserlohn Roosters,,,Iserlohn,51.3755,7.7028,253,Europe/Berlin,2895669
+Ice Hockey,team,Kolner,,,Köln,50.9333,6.95,58,Europe/Berlin,2886242
+Ice Hockey,team,Krefeld Pinguine,,,Krefeld,51.3364,6.5538,43,Europe/Berlin,2884509
+Ice Hockey,team,Munchen,,,Munich,48.1374,11.5755,524,Europe/Berlin,2867714
+Ice Hockey,team,Nurnberg Ice Tigers,,,Nuremberg,49.4542,11.0775,300,Europe/Berlin,2861650
+Ice Hockey,team,Schwenninger,,,Villingen-Schwenningen,48.0623,8.4936,757,Europe/Berlin,2817220
+Ice Hockey,team,Straubing Tigers,,,Straubing,48.8813,12.5739,333,Europe/Berlin,2826099
+Ice Hockey,team,Aalborg,,,Aalborg,57.048,9.9187,10,Europe/Copenhagen,2624886
+Ice Hockey,team,Copenhagen,,,Copenhagen,55.6759,12.5655,14,Europe/Copenhagen,2618425
+Ice Hockey,team,Esbjerg,,,Esbjerg,55.4703,8.4519,17,Europe/Copenhagen,2622447
+Ice Hockey,team,Frederikshavn,,,Frederikshavn,57.4407,10.5366,8,Europe/Copenhagen,2621927
+Ice Hockey,team,Gentofte,,,Charlottenlund,55.7524,12.5745,14,Europe/Copenhagen,2623188
+Ice Hockey,team,Herlev,,,Herlev,55.7237,12.44,24,Europe/Copenhagen,2620431
+Ice Hockey,team,Herning Blue Fox,,,Herning,56.1362,8.9766,60,Europe/Copenhagen,2620425
+Ice Hockey,team,Hvidovre,,,Hvidovre,55.643,12.4771,5,Europe/Copenhagen,2619528
+Ice Hockey,team,Odense Bulldogs,,,Odense,55.3959,10.3883,17,Europe/Copenhagen,2615876
+Ice Hockey,team,Rodovre Mighty Bulls,,,Rødovre,55.6806,12.4537,20,Europe/Copenhagen,2614600
+Ice Hockey,team,Rungsted,,,Hørsholm,55.881,12.5011,29,Europe/Copenhagen,2619856
+Ice Hockey,team,Sonderjyske Ishockey,,,Vojens,55.2464,9.306,42,Europe/Copenhagen,2610075
+Ice Hockey,team,Assat U20,,,Pori,61.4807,21.7852,20,Europe/Helsinki,640999
+Ice Hockey,team,Blues,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,HIFK,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,HPK,,,Hämeenlinna,60.996,24.4643,83,Europe/Helsinki,659180
+Ice Hockey,team,Hameenlinna U20,,,Hämeenlinna,60.996,24.4643,83,Europe/Helsinki,659180
+Ice Hockey,team,Hokki U20,,,Kajaani,64.2273,27.7285,145,Europe/Helsinki,654899
+Ice Hockey,team,IFK Helsinki U20,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,Ilves,,,Tampere,61.4991,23.7871,114,Europe/Helsinki,634963
+Ice Hockey,team,Ilves U20,,,Tampere,61.4991,23.7871,114,Europe/Helsinki,634963
+Ice Hockey,team,JYP,,,Jyväskylä,62.2415,25.7209,109,Europe/Helsinki,655194
+Ice Hockey,team,JoKP,,,Joensuu,62.6012,29.7632,72,Europe/Helsinki,655808
+Ice Hockey,team,Jokerit,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,Jokerit U20,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,Jukurit,,,Mikkeli,61.6886,27.2723,85,Europe/Helsinki,646005
+Ice Hockey,team,Jukurit U20,,,Mikkeli,61.6886,27.2723,85,Europe/Helsinki,646005
+Ice Hockey,team,Jyvaskyla U20,,,Jyväskylä,62.2415,25.7209,109,Europe/Helsinki,655194
+Ice Hockey,team,K-Espoo,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,K-Vantaa,,,Vantaa,60.2941,25.041,18,Europe/Helsinki,632453
+Ice Hockey,team,K-Vantaa U20,,,Vantaa,60.2941,25.041,18,Europe/Helsinki,632453
+Ice Hockey,team,KalPa,,,Kuopio,62.8924,27.677,90,Europe/Helsinki,650224
+Ice Hockey,team,KalPa U20,,,Kuopio,62.8924,27.677,90,Europe/Helsinki,650224
+Ice Hockey,team,Karhu-Kissat U20,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,Karpat U20,,,Oulu,65.0124,25.4682,15,Europe/Helsinki,643492
+Ice Hockey,team,Kettera U20,,,Imatra,61.1718,28.7524,68,Europe/Helsinki,656688
+Ice Hockey,team,Kiekko-Espoo U20,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,Kiekko-Espoo U20 B,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,KooKoo,,,Kouvola,60.8667,26.7,81,Europe/Helsinki,650859
+Ice Hockey,team,KooKoo U20,,,Kouvola,60.8667,26.7,81,Europe/Helsinki,650859
+Ice Hockey,team,Koovee U20,,,Tampere,61.4991,23.7871,114,Europe/Helsinki,634963
+Ice Hockey,team,Kärpät,,,Oulu,65.0124,25.4682,15,Europe/Helsinki,643492
+Ice Hockey,team,Lukko,,,Rauma,61.1272,21.5113,14,Europe/Helsinki,639734
+Ice Hockey,team,Lukko U20,,,Rauma,61.1272,21.5113,14,Europe/Helsinki,639734
+Ice Hockey,team,Pelicans,,,Lahti,60.9827,25.6615,105,Europe/Helsinki,649360
+Ice Hockey,team,Pelicans Lahti U20,,,Lahti,60.9827,25.6615,105,Europe/Helsinki,649360
+Ice Hockey,team,Red Bull Salzburg,,,Salzburg,47.7994,13.044,435,Europe/Vienna,2766824
+Ice Hockey,team,RoKi U20,,,Rovaniemi,66.499,25.6887,90,Europe/Helsinki,638936
+Ice Hockey,team,SaPKo U20,,,Savonlinna,61.8699,28.88,75,Europe/Helsinki,637292
+Ice Hockey,team,SaiPa,,,Lappeenranta,61.0587,28.1887,104,Europe/Helsinki,648900
+Ice Hockey,team,SaiPa U20,,,Lappeenranta,61.0587,28.1887,104,Europe/Helsinki,648900
+Ice Hockey,team,Salzburg U20,,,Salzburg,47.7994,13.044,435,Europe/Vienna,2766824
+Ice Hockey,team,Sport,,,Vaasa,63.096,21.6158,7,Europe/Helsinki,632978
+Ice Hockey,team,TPS,,,Turku,60.4515,22.2687,22,Europe/Helsinki,633679
+Ice Hockey,team,TPS U20,,,Turku,60.4515,22.2687,22,Europe/Helsinki,633679
+Ice Hockey,team,TUTO U20,,,Turku,60.4515,22.2687,22,Europe/Helsinki,633679
+Ice Hockey,team,Tappara,,,Tampere,61.4991,23.7871,114,Europe/Helsinki,634963
+Ice Hockey,team,Tappara U20,,,Tampere,61.4991,23.7871,114,Europe/Helsinki,634963
+Ice Hockey,team,Vaasan Sport U20,,,Vaasa,63.096,21.6158,7,Europe/Helsinki,632978
+Ice Hockey,team,Ässät,,,Pori,61.4807,21.7852,20,Europe/Helsinki,640999
+Ice Hockey,team,AIK,,,Stockholm,59.3294,18.0687,17,Europe/Stockholm,2673730
+Ice Hockey,team,Almtuna,,,Uppsala,59.8588,17.6389,20,Europe/Stockholm,2666199
+Ice Hockey,team,Asploven,,,Haparanda,65.8355,24.1368,5,Europe/Stockholm,605859
+Ice Hockey,team,BIK Karlskoga,,,Karlskoga,59.3267,14.5239,119,Europe/Stockholm,2701715
+Ice Hockey,team,Boden,,,Boden,65.8252,21.6886,10,Europe/Stockholm,606531
+Ice Hockey,team,Boras,,,Borås,57.721,12.9401,143,Europe/Stockholm,2720501
+Ice Hockey,team,Borlange,,,Borlänge,60.4858,15.4371,124,Europe/Stockholm,2720383
+Ice Hockey,team,Brynas,,,Gävle,60.6745,17.1417,3,Europe/Stockholm,2712414
+Ice Hockey,team,Djurgarden,,,Stockholm,59.3294,18.0687,17,Europe/Stockholm,2673730
+Ice Hockey,team,HV 71,,,Jönköping,57.7814,14.1562,100,Europe/Stockholm,2702979
+Ice Hockey,team,Huddinge,,,Huddinge,59.2371,17.9819,33,Europe/Stockholm,2704620
+Ice Hockey,team,Hudiksvall,,,Hudiksvall,61.7274,17.1056,2,Europe/Stockholm,2704613
+Ice Hockey,team,IF Bjorkloven,,,Umeå,63.8284,20.2597,24,Europe/Stockholm,602150
+Ice Hockey,team,Kalmar,,,Kalmar,56.6616,16.3616,7,Europe/Stockholm,2702261
+Ice Hockey,team,Karlskrona,,,Karlskrona,56.1616,15.5866,18,Europe/Stockholm,2701713
+Ice Hockey,team,Kristianstad,,,Kristianstad,56.0313,14.1524,8,Europe/Stockholm,2699310
+Ice Hockey,team,Leksand,,,Leksand,60.7303,14.9999,163,Europe/Stockholm,2696650
+Ice Hockey,team,Malmo,,,Malmö,55.6059,13.0007,12,Europe/Stockholm,2692969
+Ice Hockey,team,Modo,,,Örnsköldsvik,63.2909,18.7153,1,Europe/Stockholm,2686469
+Ice Hockey,team,Mora,,,Mora,61.007,14.5432,162,Europe/Stockholm,2691400
+Ice Hockey,team,Nybro,,,Nybro,56.7446,15.9071,85,Europe/Stockholm,2687902
+Ice Hockey,team,Olofstroms,,,Olofström,56.2773,14.534,44,Europe/Stockholm,2687062
+Ice Hockey,team,Orebro,,,Örebro,59.2741,15.2066,35,Europe/Stockholm,2686657
+Ice Hockey,team,Oskarshamn,,,Oskarshamn,57.2645,16.4484,22,Europe/Stockholm,2686162
+Ice Hockey,team,Ostersund,,,Östersund,63.1792,14.6357,328,Europe/Stockholm,2685750
+Ice Hockey,team,Pantern,,,Malmö,55.6059,13.0007,12,Europe/Stockholm,2692969
+Ice Hockey,team,Pitea,,,Piteå,65.3172,21.4794,6,Europe/Stockholm,603570
+Ice Hockey,team,Rogle,,,Ängelholm,56.2428,12.8622,11,Europe/Stockholm,2725901
+Ice Hockey,team,Sodertalje,,,Södertälje,59.1955,17.6253,29,Europe/Stockholm,2676176
+Ice Hockey,team,Sundsvall,,,Sundsvall,62.3913,17.3063,26,Europe/Stockholm,2670781
+Ice Hockey,team,Timra,,,Timrå,62.4865,17.3261,1,Europe/Stockholm,2669047
+Ice Hockey,team,Tingsryd,,,Tingsryd,56.5247,14.979,140,Europe/Stockholm,2669019
+Ice Hockey,team,Tranas,,,Tranås,58.0372,14.9782,164,Europe/Stockholm,2667628
+Ice Hockey,team,Troja/Ljungby,,,Ljungby,56.8332,13.9408,142,Europe/Stockholm,2694560
+Ice Hockey,team,Vasby,,,Upplands Väsby,59.5184,17.9113,17,Europe/Stockholm,2666238
+Ice Hockey,team,Vasteras,,,Västerås,59.6162,16.5528,16,Europe/Stockholm,2664454
+Ice Hockey,team,Vastervik,,,Västervik,57.7584,16.6373,11,Europe/Stockholm,2664203
+Ice Hockey,team,Vaxjo,,,Växjö,56.8777,14.8091,169,Europe/Stockholm,2663536
+Ice Hockey,team,Vimmerby,,,Vimmerby,57.6659,15.8552,124,Europe/Stockholm,2662881
+Ice Hockey,team,Visby/Roma,,,Visby,57.6409,18.296,22,Europe/Stockholm,2662689
+Ice Hockey,team,Vita Hasten,,,Norrköping,58.5942,16.1826,12,Europe/Stockholm,2688368
+Ice Hockey,team,Farjestad,,,Karlstad,59.3793,13.5036,58,Europe/Stockholm,2701680
+Ice Hockey,team,Frolunda,,,Gothenburg,57.7072,11.9668,10,Europe/Stockholm,2711537
+Ice Hockey,team,Linkoping,,,Linköping,58.4109,15.6216,58,Europe/Stockholm,2694762
+Ice Hockey,team,Lulea,,,Luleå,65.5841,22.1547,17,Europe/Stockholm,604490
+Ice Hockey,team,Skelleftea,,,Skellefteå,64.7507,20.9528,34,Europe/Stockholm,602913
+Ice Hockey,team,Almaty,,,Almaty,43.2525,76.9115,783,Asia/Almaty,1526384
+Ice Hockey,team,Aqtobe,,,Aktobe,50.2797,57.2072,210,Asia/Aqtobe,610611
+Ice Hockey,team,Aqtóbe,,,Aktobe,50.2797,57.2072,210,Asia/Aqtobe,610611
+Ice Hockey,team,Aktobe,,,Aktobe,50.2797,57.2072,210,Asia/Aqtobe,610611
+Ice Hockey,team,Arlan,,,Kokshetau,53.2841,69.3936,231,Asia/Almaty,1522203
+Ice Hockey,team,Astana,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Barys,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Barys-Jas,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Gornyak,,,Rudnyy,52.9724,63.1106,158,Asia/Qostanay,1519843
+Ice Hockey,team,Qarmet,,,Temirtau,50.052,72.955,514,Asia/Almaty,1518262
+Ice Hockey,team,Qulager,,,Petropavl,54.8734,69.1506,141,Asia/Almaty,1520172
+Ice Hockey,team,Kulager,,,Petropavl,54.8734,69.1506,141,Asia/Almaty,1520172
+Ice Hockey,team,Tashkent Select,,,Tashkent,41.2647,69.2163,424,Asia/Tashkent,1512569
+Ice Hockey,team,Temirtaý,,,Temirtau,50.052,72.955,514,Asia/Almaty,1518262
+Ice Hockey,team,Temirtau,,,Temirtau,50.052,72.955,514,Asia/Almaty,1518262
+Ice Hockey,team,Torpedo,,,Öskemen,49.9714,82.6059,287,Asia/Almaty,1520316
+Ice Hockey,team,Altay Torpedo,,,Öskemen,49.9714,82.6059,287,Asia/Almaty,1520316
+Ice Hockey,team,Beibarys Atyrau,,,Atyrau,47.1048,51.8843,0,Asia/Atyrau,610529
+Ice Hockey,team,Berkut Karaganda,,,Karagandy,49.8019,73.1021,545,Asia/Almaty,609655
+Ice Hockey,team,Gornyak Rudny,,,Rudnyy,52.9724,63.1106,158,Asia/Qostanay,1519843
+Ice Hockey,team,HC Astana,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Humo,,,Tashkent,41.2647,69.2163,424,Asia/Tashkent,1512569
+Ice Hockey,team,Humo 2,,,Tashkent,41.2647,69.2163,424,Asia/Tashkent,1512569
+Ice Hockey,team,Karaganda,,,Karagandy,49.8019,73.1021,545,Asia/Almaty,609655
+Ice Hockey,team,Kokshetau,,,Kokshetau,53.2841,69.3936,231,Asia/Almaty,1522203
+Ice Hockey,team,Nomad Astana,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Pavlodar,,,Pavlodar,52.276,76.9688,125,Asia/Almaty,1520240
+Ice Hockey,team,SHKO Oskemen,,,Öskemen,49.9714,82.6059,287,Asia/Almaty,1520316
+Ice Hockey,team,Snezhnye Barsy,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Арлан (Кокшетау),,,Kokshetau,53.2841,69.3936,231,Asia/Almaty,1522203
+Ice Hockey,team,Арыстан (Темиртау),,,Temirtau,50.052,72.955,514,Asia/Almaty,1518262
+Ice Hockey,team,Барыс-2 (Астана),,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Бейбарыс (Атырау),,,Atyrau,47.1048,51.8843,0,Asia/Atyrau,610529
+Ice Hockey,team,Горняк (Рудный),,,Rudnyy,52.9724,63.1106,158,Asia/Qostanay,1519843
+Ice Hockey,team,Иртыш (Павлодар),,,Pavlodar,52.276,76.9688,125,Asia/Almaty,1520240
+Ice Hockey,team,Казцинк-Торпедо-2 (Усть-Каменогорск),,,Öskemen,49.9714,82.6059,287,Asia/Almaty,1520316
+Ice Hockey,team,Сарыарка (Караганда),,,Karagandy,49.8019,73.1021,545,Asia/Almaty,609655
+Ice Hockey,team,Сарыарка-2 (Караганда),,,Karagandy,49.8019,73.1021,545,Asia/Almaty,609655
+Ice Hockey,team,ХК Алматы (Алматы),,,Almaty,43.2525,76.9115,783,Asia/Almaty,1526384
+Ice Hockey,team,ХК Астана (Астана),,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,Atlant Mytishi,,,Mytishchi,55.911,37.7296,158,Europe/Moscow,523812
+Ice Hockey,team,Avangard Omsk,,2018-08-01,Omsk,54.9924,73.3686,90,Asia/Omsk,1496153
+Ice Hockey,team,Avangard Omsk,2018-08-01,2022-10-01,Balashikha,55.7948,37.9479,136,Europe/Moscow,579464
+Ice Hockey,team,Avangard Omsk,2022-10-01,,Omsk,54.9924,73.3686,90,Asia/Omsk,1496153
+Ice Hockey,team,Bars Kazan,,,Kazan,55.7887,49.1221,61,Europe/Moscow,551487
+Ice Hockey,team,Barys Astana,,,Astana,51.1801,71.446,358,Asia/Almaty,1526273
+Ice Hockey,team,CSKA Moscow,,,Moscow,55.752,37.6178,155,Europe/Moscow,524901
+Ice Hockey,team,Cherepovets,,,Cherepovets,59.1333,37.9,136,Europe/Moscow,569223
+Ice Hockey,team,Dinamo Minsk,,,Minsk,53.9002,27.5665,222,Europe/Minsk,625144
+Ice Hockey,team,Dinamo Riga,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Donbass,,,Donetsk,48.023,37.8022,223,Europe/Kyiv,709717
+Ice Hockey,team,Dynamo Moscow,,,Moscow,55.752,37.6178,155,Europe/Moscow,524901
+Ice Hockey,team,HC Lev,,,Poprad,49.0614,20.298,668,Europe/Bratislava,723846
+Ice Hockey,team,HC Yugra,,,Khanty-Mansiysk,61.0019,69.0273,50,Asia/Yekaterinburg,1503772
+Ice Hockey,team,Khabarovsk,,,Khabarovsk,48.462,135.0971,48,Asia/Vladivostok,2022890
+Ice Hockey,team,Lada,,,Tolyatti,53.5303,49.3461,92,Europe/Samara,482283
+Ice Hockey,team,Lev Prague,,,Prague,50.088,14.4208,202,Europe/Prague,3067696
+Ice Hockey,team,Lokomotiv Yaroslavl,,,Yaroslavl,57.6299,39.8737,103,Europe/Moscow,468902
+Ice Hockey,team,Magnitogorsk,,,Magnitogorsk,53.3981,59.0066,330,Asia/Yekaterinburg,532288
+Ice Hockey,team,Medvescak Zagreb,,,Zagreb,45.8144,15.978,135,Europe/Zagreb,3186886
+Ice Hockey,team,Metallurg Novokuznetsk,,,Novokuznetsk,53.7575,87.136,213,Asia/Novokuznetsk,1496990
+Ice Hockey,team,Nizhny Novgorod,,,Nizhniy Novgorod,56.3287,44.002,141,Europe/Moscow,520555
+Ice Hockey,team,Niznekamsk,,,Nizhnekamsk,55.6379,51.815,126,Europe/Moscow,521118
+Ice Hockey,team,Novosibirsk,,,Novosibirsk,55.0226,82.9317,113,Asia/Novosibirsk,1496747
+Ice Hockey,team,SKA St. Petersburg,,,Saint Petersburg,59.9386,30.3141,11,Europe/Moscow,498817
+Ice Hockey,team,Salavat Ufa,,,Ufa,54.7431,55.9678,158,Asia/Yekaterinburg,479561
+Ice Hockey,team,Slovan Bratislava,,,Bratislava,48.1482,17.1067,157,Europe/Bratislava,3060972
+Ice Hockey,team,Sochi,,,Sochi,43.597,39.7248,28,Europe/Moscow,491422
+Ice Hockey,team,Spartak Moscow,,,Moscow,55.752,37.6178,155,Europe/Moscow,524901
+Ice Hockey,team,Tractor Chelyabinsk,,,Chelyabinsk,55.1611,61.4288,232,Asia/Yekaterinburg,1508291
+Ice Hockey,team,Vityaz Balashikha,,2013-08-01,Chekhov,55.1455,37.4619,183,Europe/Moscow,569591
+Ice Hockey,team,Vityaz Balashikha,2013-08-01,2018-08-01,Podolsk,55.4242,37.5547,162,Europe/Moscow,508101
+Ice Hockey,team,Vityaz Balashikha,2018-08-01,,Balashikha,55.7948,37.9479,136,Europe/Moscow,579464
+Ice Hockey,team,Vladivostok,,,Vladivostok,43.1056,131.8735,40,Asia/Vladivostok,2013348
+Ice Hockey,team,Yekaterinburg,,,Yekaterinburg,56.8573,60.6153,278,Asia/Yekaterinburg,1486209
+Ice Hockey,team,DHK Latgale,,,Daugavpils,55.8833,26.5333,103,Europe/Riga,460413
+Ice Hockey,team,Dinamo Juniors,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Elektrēnu Energija,,,Elektrėnai,54.7854,24.663,114,Europe/Vilnius,599602
+Ice Hockey,team,Energija Elektrenai,,,Elektrėnai,54.7854,24.663,114,Europe/Vilnius,599602
+Ice Hockey,team,HC Panter,,,Tallinn,59.437,24.7535,12,Europe/Tallinn,588409
+Ice Hockey,team,HK Dinaburga,,,Daugavpils,55.8833,26.5333,103,Europe/Riga,460413
+Ice Hockey,team,HK Juniors,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,HK Olimp,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,HK Ozolnieki/MONARCH,,,Ozolnieki,56.6899,23.7761,12,Europe/Riga,456954
+Ice Hockey,team,HS Riga,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,HS Riga99/ HK Tukums,,,Tukums,56.9676,23.1555,62,Europe/Riga,454768
+Ice Hockey,team,HS Rīga/LSPA,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Jurmala HASC,,,Jūrmala,56.968,23.7704,6,Europe/Riga,459201
+Ice Hockey,team,Kaunas City,,,Kaunas,54.9016,23.9091,96,Europe/Vilnius,598316
+Ice Hockey,team,Kurbads,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Kyiv Capitals,,,Kyiv,50.4547,30.5238,187,Europe/Kyiv,703448
+Ice Hockey,team,Lido,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Liepaja,,,Liepāja,56.5047,21.0109,6,Europe/Riga,457954
+Ice Hockey,team,Liepajas Metalurgs II,,,Liepāja,56.5047,21.0109,6,Europe/Riga,457954
+Ice Hockey,team,Liepājas Metalurgs 2,,,Liepāja,56.5047,21.0109,6,Europe/Riga,457954
+Ice Hockey,team,Mogo,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Ogre/Saga,,,Ogre,56.8162,24.614,21,Europe/Riga,457065
+Ice Hockey,team,Ozolnieki,,,Ozolnieki,56.6899,23.7761,12,Europe/Riga,456954
+Ice Hockey,team,Prizma/IHS,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Prizma/Pardaugava,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Punks Vilnius,,,Vilnius,54.6892,25.2798,98,Europe/Vilnius,593116
+Ice Hockey,team,Riga 96,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Riga Prizma,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Riga Prizma II,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,SK Rīga 96,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,SMScredit.lv,,,Riga,56.946,24.1059,6,Europe/Riga,456172
+Ice Hockey,team,Zemgale,,,Jelgava,56.65,23.7128,5,Europe/Riga,459279
+Ice Hockey,team,Zemgale Jelgava,,,Jelgava,56.65,23.7128,5,Europe/Riga,459279
+Ice Hockey,team,Espoo,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,Hameenlinna,,,Hämeenlinna,60.996,24.4643,83,Europe/Helsinki,659180
+Ice Hockey,team,IFK Helsinki,,,Helsinki,60.1695,24.9354,26,Europe/Helsinki,658225
+Ice Hockey,team,Assat,,,Pori,61.4807,21.7852,20,Europe/Helsinki,640999
+Ice Hockey,team,Karpat,,,Oulu,65.0124,25.4682,15,Europe/Helsinki,643492
+Ice Hockey,team,Kiekko-Espoo,,,Espoo,60.2052,24.6522,16,Europe/Helsinki,660158
+Ice Hockey,team,TPS Turku,,,Turku,60.4515,22.2687,22,Europe/Helsinki,633679
+Ice Hockey,team,Vaasan Sport,,,Vaasa,63.096,21.6158,7,Europe/Helsinki,632978
+Ice Hockey,team,Ajoie,,,Porrentruy,47.4173,7.0757,425,Europe/Zurich,2659171
+Ice Hockey,team,Ambri-Piotta,,,Airolo,46.5286,8.6119,1162,Europe/Zurich,2661830
+Ice Hockey,team,Bern,,,Bern,46.9481,7.4474,549,Europe/Zurich,2661552
+Ice Hockey,team,Biel,,,Biel/Bienne,47.1371,7.2461,439,Europe/Zurich,2661513
+Ice Hockey,team,Davos,,,Davos,46.8043,9.8372,1560,Europe/Zurich,2661039
+Ice Hockey,team,EHC Kloten,,,Kloten,47.4515,8.5849,439,Europe/Zurich,2660127
+Ice Hockey,team,Fribourg,,,Fribourg,46.8024,7.1513,627,Europe/Zurich,2660718
+Ice Hockey,team,La Chaux-de-Fonds,,,La Chaux-de-Fonds,47.0999,6.8259,995,Europe/Zurich,2660076
+Ice Hockey,team,Langenthal,,,Langenthal,47.2153,7.7961,478,Europe/Zurich,2660034
+Ice Hockey,team,Langnau Tigers,,,Langnau,46.9394,7.7874,677,Europe/Zurich,2660032
+Ice Hockey,team,Lausanne,,,Lausanne,46.516,6.6328,453,Europe/Zurich,2659994
+Ice Hockey,team,Lugano,,,Lugano,46.0101,8.96,284,Europe/Zurich,2659836
+Ice Hockey,team,Rapperswil-Jona,,,Rapperswil,47.2256,8.8223,408,Europe/Zurich,2659099
+Ice Hockey,team,Servette,,,Geneva,46.2022,6.1457,400,Europe/Zurich,2660646
+Ice Hockey,team,Visp,,,Visp,46.2937,7.8815,653,Europe/Zurich,2658112
+Ice Hockey,team,Zug,,,Zug,47.1724,8.5175,424,Europe/Zurich,2657908
+Ice Hockey,team,Zurich,,,Zürich,47.3667,8.55,429,Europe/Zurich,2657896
+Ice Hockey,team,Anaheim Ducks,,,Orange,33.808,-117.877,61,America/Los_Angeles,5379513
+Ice Hockey,team,Arizona Coyotes,,,Peoria,33.532,-112.261,347,America/Phoenix,5308480
+Ice Hockey,team,Boston Bruins,,,"VA Boston Healthcare System, Brockton Campus",42.366,-71.062,17,America/New_York,11280527
+Ice Hockey,team,Buffalo Sabres,,,Buffalo,42.875,-78.876,191,America/New_York,5110629
+Ice Hockey,team,Calgary Flames,,,Ramsay,51.037,-114.052,1066,America/Edmonton,6116310
+Ice Hockey,team,Carolina Hurricanes,,,Cary,35.803,-78.722,152,America/New_York,4459467
+Ice Hockey,team,Chicago Blackhawks,,,West Town,41.881,-87.674,182,America/Chicago,4916118
+Ice Hockey,team,Colorado Avalanche,,,Denver,39.749,-105.008,1636,America/Denver,5419384
+Ice Hockey,team,Columbus Blue Jackets,,,Columbus,39.969,-83.006,242,America/New_York,4509177
+Ice Hockey,team,Dallas Stars,,,Dallas,32.79,-96.81,139,America/Chicago,4684888
+Ice Hockey,team,Detroit Red Wings,,,Detroit,42.341,-83.055,192,America/New_York,4990729
+Ice Hockey,team,Edmonton Oilers,,,Downtown,53.547,-113.498,685,America/Edmonton,7626795
+Ice Hockey,team,Florida Panthers,,,Pine Island Ridge,26.158,-80.326,8,America/New_York,4168506
+Ice Hockey,team,Los Angeles Kings,,,Los Angeles,34.043,-118.267,96,America/Los_Angeles,5368361
+Ice Hockey,team,Minnesota Wild,,,Saint Paul,44.945,-93.101,242,America/Chicago,5045360
+Ice Hockey,team,Montreal Canadiens,,,Ville-Marie,45.496,-73.569,36,America/Toronto,13546317
+Ice Hockey,team,Nashville Predators,,,Nashville,36.159,-86.778,171,America/Chicago,4644585
+Ice Hockey,team,New Jersey Devils,,,Newark,40.734,-74.171,22,America/New_York,5101798
+Ice Hockey,team,New York Islanders,,,Bellerose Terrace,40.717,-73.726,26,America/New_York,5108693
+Ice Hockey,team,New York Rangers,,,Times Square,40.75,-73.993,25,America/New_York,6930378
+Ice Hockey,team,Ottawa Senators,,,Kanata,45.297,-75.927,93,America/Toronto,5989117
+Ice Hockey,team,Philadelphia Flyers,,,Lower Moyamensing,39.901,-75.172,2,America/New_York,13308200
+Ice Hockey,team,Pittsburgh Penguins,,,Pittsburgh,40.439,-79.989,239,America/New_York,5206379
+Ice Hockey,team,San Jose Sharks,,,San Jose,37.333,-121.901,23,America/Los_Angeles,5392171
+Ice Hockey,team,Seattle Kraken,,,Seattle,47.622,-122.354,56,America/Los_Angeles,5809844
+Ice Hockey,team,St. Louis Blues,,,St. Louis,38.627,-90.203,149,America/Chicago,4407066
+Ice Hockey,team,Tampa Bay Lightning,,,Tampa,27.943,-82.452,41,America/New_York,4174757
+Ice Hockey,team,Toronto Maple Leafs,,,Waterfront Communities-The Island,43.643,-79.379,73,America/Toronto,12156822
+Ice Hockey,team,Utah Mammoth,,,Salt Lake City,40.768,-111.901,1311,America/Denver,5780993
+Ice Hockey,team,Vancouver Canucks,,,Chinatown,49.278,-123.109,8,America/Vancouver,12032531
+Ice Hockey,team,Vegas Golden Knights,,,Paradise,36.103,-115.178,629,America/Los_Angeles,5509952
+Ice Hockey,team,Washington Capitals,,,Downtown DC,38.898,-77.021,12,America/New_York,13526890
+Ice Hockey,team,Winnipeg Jets,2011-07-01,,Downtown Winnipeg,49.893,-97.144,231,America/Winnipeg,13733226
+Ice Hockey,team,Winnipeg Jets,,2011-07-01,Atlanta,33.757,-84.396,336,America/New_York,4180439
+Rugby League,venue,1,,,Sydney Football Stadium (Moore Park),-33.8892,151.2251,51,Australia/Sydney,2207753
+Rugby League,venue,3,,,Penrith Stadium,-33.7570,150.6800,31,Australia/Sydney,8348618
+Rugby League,venue,4,,,Canberra Stadium (Bruce),-35.2500,149.1027,621,Australia/Sydney,8348190
+Rugby League,venue,5,,,Brookvale Oval,-33.7660,151.2690,27,Australia/Sydney,2208303
+Rugby League,venue,6,,,Mt Smart Stadium (Auckland),-36.9183,174.8122,19,Pacific/Auckland,6232210
+Rugby League,venue,7,,,Leichhardt Oval,-33.8730,151.1600,20,Australia/Sydney,2207762
+Rugby League,venue,8,,,Parramatta Stadium (old),-33.8080,151.0030,26,Australia/Sydney,7281840
+Rugby League,venue,9,,,Shark Park (Woolooware),-34.0460,151.1440,21,Australia/Sydney,2205972
+Rugby League,venue,11,,,Newcastle International Sports Centre,-32.9180,151.7260,12,Australia/Sydney,10103838
+Rugby League,venue,14,,,Townsville (old stadium),-19.2590,146.7860,6,Australia/Brisbane,8348853
+Rugby League,venue,18,,,Wellington Regional Stadium,-41.2730,174.7860,28,Pacific/Auckland,11694534
+Rugby League,venue,19,,,Campbelltown Sports Stadium,-34.0790,150.8190,112,Australia/Sydney,8349197
+Rugby League,venue,20,,,Stadium Australia (Olympic Park),-33.8470,151.0630,28,Australia/Sydney,9972947
+Rugby League,venue,21,,,WIN Stadium (Wollongong),-34.4310,150.9010,10,Australia/Sydney,11523847
+Rugby League,venue,23,,,Jubilee Oval (Kogarah),-33.9670,151.1340,24,Australia/Sydney,2161185
+Rugby League,venue,24,,,Sydney Cricket Ground,-33.8917,151.2247,51,Australia/Sydney,2207753
+Rugby League,venue,26,,,Central Coast Stadium (Gosford),-33.4280,151.3420,22,Australia/Sydney,2164849
+Rugby League,venue,27,,,Belmore Sports Ground,-33.9200,151.0870,28,Australia/Sydney,8348436
+Rugby League,venue,30,,,Docklands Stadium (Melbourne),-37.8165,144.9475,12,Australia/Melbourne,7521471
+Rugby League,venue,33,,,Adelaide Oval,-34.9156,138.5961,50,Australia/Adelaide,8469169
+Rugby League,venue,37,,,Melbourne Cricket Ground,-37.8200,144.9834,95,Australia/Melbourne,6952202
+Rugby League,venue,45,,,Christchurch (Addington),-43.5450,172.6170,12,Pacific/Auckland,2194121
+Rugby League,venue,47,,,Perth Rectangular Stadium,-31.9450,115.8690,26,Australia/Perth,8349374
+Rugby League,venue,51,,,Kirklees Stadium (Huddersfield),53.6543,-1.7684,90,Europe/London,2646458
+Rugby League,venue,52,,,Headingley (Leeds),53.8177,-1.5820,117,Europe/London,6695247
+Rugby League,venue,53,,,Twickenham Stoop,51.4500,-0.3430,12,Europe/London,2635308
+Rugby League,venue,57,,,Odsal (Bradford),53.7680,-1.7590,110,Europe/London,2654993
+Rugby League,venue,58,,,Wheldon Road (Castleford),53.7270,-1.3530,15,Europe/London,2653584
+Rugby League,venue,59,,,The Shay (Halifax),53.7140,-1.8540,150,Europe/London,2647632
+Rugby League,venue,63,,,Hull City Stadium,53.7460,-0.3680,7,Europe/London,12104476
+Rugby League,venue,64,,,Wigan Stadium,53.5476,-2.6538,32,Europe/London,2633948
+Rugby League,venue,67,,,Belle Vue (Wakefield),53.6710,-1.4820,50,Europe/London,2634910
+Rugby League,venue,68,,,Halliwell Jones (Warrington),53.3950,-2.5960,15,Europe/London,2634739
+Rugby League,venue,69,,,Halton Stadium (Widnes),53.3640,-2.7310,13,Europe/London,2633954
+Rugby League,venue,70,,,Waikato Stadium (Hamilton),-37.7800,175.2700,44,Pacific/Auckland,6249342
+Rugby League,venue,73,,,City of Manchester Stadium,53.4831,-2.2004,51,Europe/London,2643123
+Rugby League,venue,74,,,Elland Road (Leeds),53.7778,-1.5722,39,Europe/London,11776851
+Rugby League,venue,75,,,Anfield (Liverpool),53.4308,-2.9608,32,Europe/London,11669845
+Rugby League,venue,85,,,Old Trafford (Manchester),53.4631,-2.2913,30,Europe/London,6691246
+Rugby League,venue,97,,,Apex Oval (Dubbo),-32.2440,148.6040,264,Australia/Sydney,2168305
+Rugby League,venue,98,,,Stade Ernest-Wallon (Toulouse),43.6240,1.4150,150,Europe/Paris,3032469
+Rugby League,venue,99,,,Bolton Stadium,53.5806,-2.5354,135,Europe/London,2646542
+Rugby League,venue,101,,,St James' Park (Newcastle),54.9756,-1.6217,54,Europe/London,2641673
+Rugby League,venue,108,,,Carrington Park (Bathurst),-33.4180,149.5780,672,Australia/Sydney,11523845
+Rugby League,venue,116,,,Craven Park (Hull),53.7450,-0.2860,8,Europe/London,2645425
+Rugby League,venue,119,,,The Gabba (Brisbane),-27.4858,153.0381,12,Australia/Brisbane,6943568
+Rugby League,venue,125,,,Stade Gilbert Brutus (Perpignan),42.7130,2.8820,43,Europe/Paris,2987914
+Rugby League,venue,130,,,Coffs Harbour,-30.3000,153.1100,6,Australia/Sydney,2171085
+Rugby League,venue,134,,,Christchurch (Addington),-43.5450,172.6170,12,Pacific/Auckland,2194121
+Rugby League,venue,149,,,Robina Stadium (Gold Coast),-28.0790,153.3820,22,Australia/Brisbane,8348930
+Rugby League,venue,167,,,Eden Park (Auckland),-36.8750,174.7450,53,Pacific/Auckland,6232260
+Rugby League,venue,172,,,Derwent Park (Workington),54.6440,-3.5450,20,Europe/London,2633553
+Rugby League,venue,190,,,Palmerston North,-40.3600,175.6150,34,Pacific/Auckland,2185018
+Rugby League,venue,198,,,Browne Park (Rockhampton),-23.3850,150.5100,13,Australia/Brisbane,2151437
+Rugby League,venue,208,,,Stade Jean-Bouin (Paris),48.8430,2.2530,35,Europe/Paris,3031137
+Rugby League,venue,210,,,Bramall Lane (Sheffield),53.3703,-1.4709,75,Europe/London,2638077
+Rugby League,venue,211,,,Post Office Road (Featherstone),53.6790,-1.3590,48,Europe/London,2649593
+Rugby League,venue,212,,,Spotland (Rochdale),53.6040,-2.1790,127,Europe/London,2639272
+Rugby League,venue,213,,,Recreation Ground (Whitehaven),54.5450,-3.5790,19,Europe/London,2634096
+Rugby League,venue,214,,,Doncaster Stadium,53.5100,-1.1140,19,Europe/London,2651123
+Rugby League,venue,215,,,Mount Pleasant (Batley),53.7090,-1.6340,58,Europe/London,2656168
+Rugby League,venue,217,,,Crown Flatt (Dewsbury),53.6900,-1.6350,44,Europe/London,2651286
+Rugby League,venue,226,,,Wembley Stadium,51.5560,-0.2796,46,Europe/London,2634549
+Rugby League,venue,251,,,Melbourne Rectangular Stadium,-37.8250,144.9834,95,Australia/Melbourne,6952202
+Rugby League,venue,294,,,Craven Park (Barrow),54.1270,-3.2260,17,Europe/London,2656241
+Rugby League,venue,296,,,South Leeds Stadium,53.7590,-1.5440,39,Europe/London,11776851
+Rugby League,venue,309,,,Lavington (Albury),-36.0500,146.9300,177,Australia/Sydney,10116099
+Rugby League,venue,330,,,Leigh Sports Village,53.4930,-2.5200,32,Europe/London,2644660
+Rugby League,venue,367,,,Bower Fold (Stalybridge),53.4830,-2.0480,114,Europe/London,2637106
+Rugby League,venue,389,,,Bootham Crescent (York),53.9690,-1.0880,17,Europe/London,2633352
+Rugby League,venue,393,,,Barlow Park (Cairns),-16.9330,145.7560,7,Australia/Brisbane,8348570
+Rugby League,venue,394,,,Stade Pierre-Fabre (Castres),43.6000,2.2400,183,Europe/Paris,3028263
+Rugby League,venue,395,,,Stade Michel-Bendichou (Colomiers),43.6050,1.3360,186,Europe/Paris,3024223
+Rugby League,venue,396,,,Salford Community Stadium,53.4680,-2.3760,26,Europe/London,2635062
+Rugby League,venue,397,,,St Helens Stadium,53.4390,-2.7300,31,Europe/London,2638785
+Rugby League,venue,409,,,Scully Park (Tamworth),-31.0950,150.9300,384,Australia/Sydney,2147497
+Rugby League,venue,423,,,TIO Stadium (Darwin),-12.4000,130.8870,34,Australia/Darwin,8348534
+Rugby League,venue,432,,,Glen Willow (Mudgee),-32.6000,149.5880,459,Australia/Sydney,2156404
+Rugby League,venue,438,,,Mackay Stadium,-21.1600,149.1700,3,Australia/Brisbane,10097514
+Rugby League,venue,466,,,The Hive (Barnet),51.6010,-0.2830,64,Europe/London,2650228
+Rugby League,venue,475,,,McLean Park (Napier),-39.5040,176.9120,5,Pacific/Auckland,6246629
+Rugby League,venue,485,,,Clive Berghofer Stadium (Toowoomba),-27.5590,151.9530,599,Australia/Brisbane,2146268
+Rugby League,venue,492,,,Forsyth Barr Stadium (Dunedin),-45.8690,170.5240,21,Pacific/Auckland,2191562
+Rugby League,venue,498,,,McDonalds Park (Wagga Wagga),-35.1100,147.3700,212,Australia/Sydney,8348804
+Rugby League,venue,695,,,The Den (London),51.4859,-0.0509,15,Europe/London,2641661
+Rugby League,venue,713,,,Yarrow Stadium (New Plymouth),-39.0700,174.0750,64,Pacific/Auckland,2186239
+Rugby League,venue,718,,,Stade Ernest-Argeles (Blagnac),43.6370,1.3900,150,Europe/Paris,3032469
+Rugby League,venue,719,,,Trailfinders Sports Ground (Ealing),51.5220,-0.3240,31,Europe/London,7302137
+Rugby League,venue,746,,,Heywood Road (Sale),53.4210,-2.3220,30,Europe/London,2638678
+Rugby League,venue,803,,,Marley Brown Oval (Gladstone),-23.8600,151.2450,15,Australia/Brisbane,11704263
+Rugby League,venue,804,,,Perth Stadium,-31.9512,115.8890,68,Australia/Perth,6692202
+Rugby League,venue,824,,,Lamport Stadium (Toronto),43.6380,-79.4240,97,America/Toronto,7870917
+Rugby League,venue,939,,,Sunshine Coast Stadium,-26.7090,153.1230,4,Australia/Brisbane,8348365
+Rugby League,venue,940,,,Western Sydney Stadium (Parramatta),-33.8080,151.0030,26,Australia/Sydney,7281840
+Rugby League,venue,949,,,Olympic Legacy Stadium (Sheffield),53.3990,-1.4280,65,Europe/London,11776857
+Rugby League,venue,968,,,Moreton Bay (Redcliffe),-27.2470,153.1050,16,Australia/Brisbane,2158745
+Rugby League,venue,972,,,Langlands Park (Brisbane),-27.4920,153.0600,9,Australia/Brisbane,2170435
+Rugby League,venue,974,,,Camp Nou (Barcelona),41.3809,2.1228,56,Europe/Madrid,11549788
+Rugby League,venue,985,,,North Queensland Stadium (Townsville),-19.2620,146.8150,15,Australia/Brisbane,2146142
+Rugby League,venue,1038,,,York Community Stadium,53.9860,-1.0560,17,Europe/London,2646386
+Rugby League,venue,1048,,,Eirias Stadium (Colwyn Bay),53.2930,-3.7110,25,Europe/London,2652513
+Rugby League,venue,1051,,,Plough Lane (Wimbledon),51.4310,-0.1870,23,Europe/London,6691839
+Rugby League,venue,1079,,,Tottenham Hotspur Stadium,51.6043,-0.0664,15,Europe/London,2635608
+Rugby League,venue,1091,,,Kuflink Stadium (Ebbsfleet),51.4470,0.3200,30,Europe/London,2636433
+Rugby League,venue,1092,,,Salter Oval (Bundaberg),-24.8770,152.3480,17,Australia/Brisbane,2173323
+Rugby League,venue,1096,,,Sydney Football Stadium (Moore Park),-33.8892,151.2251,51,Australia/Sydney,2207753
+Rugby League,venue,1097,,,Lang Park (Brisbane),-27.4648,153.0095,26,Australia/Brisbane,8348202
+Rugby League,venue,1164,,,Alexander Stadium (Birmingham),52.5280,-1.9050,131,Europe/London,2646814
+Rugby League,venue,1290,,,Allegiant Stadium (Las Vegas),36.0908,-115.1833,629,America/Los_Angeles,5509952
+Rugby League,venue,1293,,,Eric Tweedale Stadium (Merrylands),-33.8330,150.9930,15,Australia/Sydney,11704374
+Rugby League,venue,1429,,,Everton Stadium (Liverpool),53.4240,-3.0010,18,Europe/London,11669844
+Rugby League,venue,1463,,,Christchurch Stadium (Te Kaha),-43.5340,172.6430,14,Pacific/Auckland,2192362
+Soccer,team:BO,The Strongest,,,La Paz,-16.5,-68.15,3782,America/La_Paz,3911925
+Soccer,team:BO,Club Bolivar,,,La Paz,-16.5,-68.15,3782,America/La_Paz,3911925
+Soccer,team:BO,Oriente Petrolero,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,Nacional Potosi,,,Potosí,-19.5836,-65.7531,3967,America/La_Paz,3907584
+Soccer,team:BO,Club Blooming,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,Jorge Wilstermann,,,Cochabamba,-17.3819,-66.1599,2537,America/La_Paz,3919968
+Soccer,team:BO,Club San Jose,,,Oruro,-17.9715,-67.0932,3885,America/La_Paz,3909234
+Soccer,team:BO,Real Potosi,,,Potosí,-19.5836,-65.7531,3967,America/La_Paz,3907584
+Soccer,team:BO,Guabira,,,Montero,-17.3387,-63.2509,300,America/La_Paz,3910027
+Soccer,team:BO,Club Aurora,,,Cochabamba,-17.3819,-66.1599,2537,America/La_Paz,3919968
+Soccer,team:BO,Universitario Sucre,,,Sucre,-19.0333,-65.2627,2798,America/La_Paz,3903987
+Soccer,team:BO,Sport Boys Warnes,,,Warnes,-17.5163,-63.1678,340,America/La_Paz,3901301
+Soccer,team:BO,Royal Pari,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,Always Ready,,,El Alto,-16.5043,-68.161,3990,America/La_Paz,12498284
+Soccer,team:BO,Club Petrolero De Tarija,,,Tarija,-21.5355,-64.7296,1870,America/La_Paz,3903320
+Soccer,team:BO,Real Santa Cruz,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,Real Tomayapo,,,Tarija,-21.5355,-64.7296,1870,America/La_Paz,3903320
+Soccer,team:BO,Universitario de Vinto,,,Cochabamba,-17.3819,-66.1599,2537,America/La_Paz,3919968
+Soccer,team:BO,Municipal Vinto,,,Cochabamba,-17.3819,-66.1599,2537,America/La_Paz,3919968
+Soccer,team:BO,Club Destroyers,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,La Paz FC,,,La Paz,-16.5,-68.15,3782,America/La_Paz,3911925
+Soccer,team:BO,Gualberto Villarroel SJ,,,Oruro,-17.9715,-67.0932,3885,America/La_Paz,3909234
+Soccer,team:BO,San Antonio De Bulo Bulo,,,Cochabamba,-17.3819,-66.1599,2537,America/La_Paz,3919968
+Soccer,team:BO,Universitario Cobija,,,Cobija,-11.0267,-68.7692,200,America/La_Paz,3919998
+Soccer,team:BO,Ciclon,,,Tarija,-21.5355,-64.7296,1870,America/La_Paz,3903320
+Soccer,team:BO,Libertad,,,Santa Cruz de la Sierra,-17.7863,-63.1812,433,America/La_Paz,3904906
+Soccer,team:BO,Club Vaca Diez De Pando,,,Cobija,-11.0267,-68.7692,200,America/La_Paz,3919998
+Soccer,team:BO,Municipal Real Mamore,,,Trinidad,-14.8322,-64.9034,155,America/La_Paz,3902377
+Soccer,team:BO,Abb,,,La Paz,-16.5,-68.15,3782,America/La_Paz,3911925
+Soccer,team:BO,Real Oruro,,,Oruro,-17.9715,-67.0932,3885,America/La_Paz,3909234
+Soccer,team:EC,LDU Quito,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,CS Emelec,,,Guayaquil,-2.1962,-79.8862,14,America/Guayaquil,3657509
+Soccer,team:EC,Independiente Valle,,,Sangolquí,-0.3341,-78.4522,2513,America/Guayaquil,3651857
+Soccer,team:EC,Barcelona SC,,,Guayaquil,-2.1962,-79.8862,14,America/Guayaquil,3657509
+Soccer,team:EC,Deportivo Cuenca,,,Cuenca,-2.8953,-78.9963,2484,America/Guayaquil,3658666
+Soccer,team:EC,Universidad Catolica,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,El Nacional,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,Macara,,,Ambato,-1.2491,-78.6167,2597,America/Guayaquil,3660689
+Soccer,team:EC,Sd Aucas,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,Delfin,,,Manta,-0.9494,-80.7314,3,America/Guayaquil,3654410
+Soccer,team:EC,Mushuc Runa,,,Ambato,-1.2491,-78.6167,2597,America/Guayaquil,3660689
+Soccer,team:EC,Cd River Plate Ecuador,,,Guayaquil,-2.1962,-79.8862,14,America/Guayaquil,3657509
+Soccer,team:EC,Tecnico Universitario,,,Ambato,-1.2491,-78.6167,2597,America/Guayaquil,3660689
+Soccer,team:EC,Manta,,,Manta,-0.9494,-80.7314,3,America/Guayaquil,3654410
+Soccer,team:EC,Cd Olmedo,,,Riobamba,-1.6651,-78.6589,2777,America/Guayaquil,3652350
+Soccer,team:EC,Ldu Loja,,,Loja,-3.9931,-79.2042,2060,America/Guayaquil,3654667
+Soccer,team:EC,Orense,,,Machala,-3.2589,-79.9588,16,America/Guayaquil,3654533
+Soccer,team:EC,Deportivo Quito,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,Fuerza Amarilla,,,Machala,-3.2589,-79.9588,16,America/Guayaquil,3654533
+Soccer,team:EC,Cumbaya,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:EC,Libertad,,,Loja,-3.9931,-79.2042,2060,America/Guayaquil,3654667
+Soccer,team:EC,Club 9 De Octubre,,,Guayaquil,-2.1962,-79.8862,14,America/Guayaquil,3657509
+Soccer,team:EC,Gualaceo,,,Gualaceo,-2.8942,-78.7791,2429,America/Guayaquil,3657670
+Soccer,team:EC,Deportivo Quevedo,,,Quevedo,-1.0288,-79.4626,51,America/Guayaquil,3652567
+Soccer,team:EC,Ldu Portoviejo,,,Portoviejo,-1.0576,-80.4514,90,America/Guayaquil,3652941
+Soccer,team:EC,Imbabura Sporting Club,,,Ibarra,0.3488,-78.1246,2192,America/Guayaquil,3655673
+Soccer,team:EC,Vinotinto de Ecuador,,,Quito,-0.2298,-78.525,2854,America/Guayaquil,3652462
+Soccer,team:CO,Deportes Tolima,,,Ibagué,4.4357,-75.2029,1047,America/Bogota,3680656
+Soccer,team:CO,Millonarios,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Independiente Medellin,,,Medellín,6.245,-75.5715,1528,America/Bogota,3674962
+Soccer,team:CO,Deportivo Cali,,,Cali,3.4305,-76.5199,758,America/Bogota,3687925
+Soccer,team:CO,Deportivo Pasto,,,Pasto,1.2146,-77.2785,2569,America/Bogota,3672778
+Soccer,team:CO,Once Caldas,,,Manizales,5.0668,-75.5068,2144,America/Bogota,3675443
+Soccer,team:CO,Envigado FC,,,Envigado,6.1759,-75.5917,1539,America/Bogota,3682631
+Soccer,team:CO,America de Cali,,,Cali,3.4305,-76.5199,758,America/Bogota,3687925
+Soccer,team:CO,Atletico Junior,,,Barranquilla,10.9685,-74.7813,24,America/Bogota,3689147
+Soccer,team:CO,Atletico Nacional,,,Medellín,6.245,-75.5715,1528,America/Bogota,3674962
+Soccer,team:CO,Independiente Santa Fe,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Santa Fe,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Atletico Bucaramanga,,,Bucaramanga,7.125,-73.1189,1010,America/Bogota,3688465
+Soccer,team:CO,Internacional de Bogota,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Aguilas Doradas,,,Rionegro,6.1551,-75.3737,2090,America/Bogota,3670730
+Soccer,team:CO,La Equidad,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Atletico Huila,,,Neiva,2.93,-75.2797,423,America/Bogota,3673899
+Soccer,team:CO,Deportivo Pereira,,,Pereira,4.8143,-75.6949,1445,America/Bogota,3672486
+Soccer,team:CO,Patriotas FC,,,Tunja,5.5448,-73.3576,2693,America/Bogota,3666608
+Soccer,team:CO,Patriotas,,,Tunja,5.5448,-73.3576,2693,America/Bogota,3666608
+Soccer,team:CO,Jaguares de Cordoba,,,Montería,8.7508,-75.8782,29,America/Bogota,3674453
+Soccer,team:CO,Boyaca Chico FC,,,Tunja,5.5448,-73.3576,2693,America/Bogota,3666608
+Soccer,team:CO,Deportivo Boyaca Chico Futbol Club,,,Tunja,5.5448,-73.3576,2693,America/Bogota,3666608
+Soccer,team:CO,Alianza Petrolera,,,Barrancabermeja,7.0653,-73.8547,83,America/Bogota,3689169
+Soccer,team:CO,Union Magdalena,,,Santa Marta,11.2386,-74.1943,14,America/Bogota,3668605
+Soccer,team:CO,Cortulua,,,Tuluá,4.0848,-76.1955,974,America/Bogota,3666645
+Soccer,team:CO,Fortaleza CEIF,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Fortaleza FC,,,Bogotá,4.6097,-74.0817,2582,America/Bogota,3688689
+Soccer,team:CO,Cucuta Deportivo,,,Cúcuta,7.9074,-72.5049,298,America/Bogota,3685533
+Soccer,team:CO,Llaneros FC,,,Villavicencio,4.1324,-73.6256,495,America/Bogota,3665900
+Soccer,team:CO,Deportivo Rionegro,,,Rionegro,6.1551,-75.3737,2090,America/Bogota,3670730
+Soccer,team:CO,Real Cartagena,,,Cartagena,10.3982,-75.4933,20,America/Bogota,3687238
+Soccer,team:CO,Deportes Quindio,,,Armenia,4.5366,-75.6726,1390,America/Bogota,3689560
+Soccer,team:CO,Corporacion Deportes Quindio,,,Armenia,4.5366,-75.6726,1390,America/Bogota,3689560
+Soccer,team:PE,Sporting Cristal,,,Lima,-12.0432,-77.0282,152,America/Lima,3936456
+Soccer,team:PE,Alianza Lima,,,Lima,-12.0432,-77.0282,152,America/Lima,3936456
+Soccer,team:PE,Fbc Melgar,,,Arequipa,-16.399,-71.5375,2397,America/Lima,3947322
+Soccer,team:PE,Universitario De Deportes,,,Lima,-12.0432,-77.0282,152,America/Lima,3936456
+Soccer,team:PE,Sport Huancayo,,,Huancayo,-12.0687,-75.2103,3596,America/Lima,3939459
+Soccer,team:PE,Real Garcilaso,,,Cusco,-13.5319,-71.967,3312,America/Lima,3941584
+Soccer,team:PE,Universidad Tecnica,,,Cajamarca,-7.1638,-78.5003,2684,America/Lima,3699088
+Soccer,team:PE,Ayacucho FC,,,Ayacucho,-13.1638,-74.2234,2805,America/Lima,3947019
+Soccer,team:PE,CD Universidad San Martin,,,Lima,-12.0432,-77.0282,152,America/Lima,3936456
+Soccer,team:PE,Universidad Cesar Vallejo,,,Trujillo,-8.116,-79.03,31,America/Lima,3691175
+Soccer,team:PE,Club Deportivo Union Comercio,,,Moyobamba,-6.0344,-76.9742,741,America/Lima,3694564
+Soccer,team:PE,Cienciano,,,Cusco,-13.5319,-71.967,3312,America/Lima,3941584
+Soccer,team:PE,Deportivo Municipal,,,Lima,-12.0432,-77.0282,152,America/Lima,3936456
+Soccer,team:PE,Sport Boys,,,Callao,-12.0516,-77.1345,5,America/Lima,3946083
+Soccer,team:PE,Club Alianza Atletico,,,Sullana,-4.9039,-80.6853,60,America/Lima,3691674
+Soccer,team:PE,Academia Cantolao,,,Callao,-12.0516,-77.1345,5,America/Lima,3946083
+Soccer,team:PE,Juan Aurich,,,Chiclayo,-6.7701,-79.855,1,America/Lima,3698350
+Soccer,team:PE,Binacional,,,Juliaca,-15.5,-70.1333,3834,America/Lima,3937513
+Soccer,team:PE,Carlos A Manucci,,,Trujillo,-8.116,-79.03,31,America/Lima,3691175
+Soccer,team:PE,Club Atletico Grau,,,Piura,-5.1819,-80.6572,29,America/Lima,3693528
+Soccer,team:PE,Leon De Huanuco,,,Huánuco,-9.9288,-76.2399,1795,America/Lima,3696417
+Soccer,team:PE,ADT,,,Tarma,-11.419,-75.6899,3055,America/Lima,3927758
+Soccer,team:PE,Alianza Universidad,,,Huánuco,-9.9288,-76.2399,1795,America/Lima,3696417
+Soccer,team:PE,Deportivo Garcilaso,,,Cusco,-13.5319,-71.967,3312,America/Lima,3941584
+Soccer,team:PE,Jose Galvez,,,Chimbote,-9.0751,-78.5937,1,America/Lima,3698304
+Soccer,team:PE,Sport Rosario,,,Huaraz,-9.5261,-77.5287,2829,America/Lima,3696378
+Soccer,team:PE,Carlos Stein,,,Chiclayo,-6.7701,-79.855,1,America/Lima,3698350
+Soccer,team:PE,Santa Rosa De Pucallpa,,,Pucallpa,-8.3791,-74.5539,155,America/Lima,3693345
+Soccer,team:PE,Sport Loreto,,,Pucallpa,-8.3791,-74.5539,155,America/Lima,3693345
+Soccer,team:PE,Los Caimanes,,,Chiclayo,-6.7701,-79.855,1,America/Lima,3698350
+Soccer,team:PE,Juan Pablo Ii College,,,Chongoyape,-6.6406,-79.3892,214,America/Lima,3698176
+Soccer,team:MX,Tigres UANL,,,Monterrey,25.6843,-100.3172,560,America/Monterrey,3995465
+Soccer,team:MX,Monterrey,,,Monterrey,25.6843,-100.3172,560,America/Monterrey,3995465
+Soccer,team:MX,Cruz Azul,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Soccer,team:MX,Toluca,,,Toluca,19.2879,-99.6532,2671,America/Mexico_City,3515302
+Soccer,team:MX,Pachuca,,,Pachuca de Soto,20.117,-98.7333,2393,America/Mexico_City,3522210
+Soccer,team:MX,Atlas,,,Guadalajara,20.6774,-103.3475,1546,America/Mexico_City,4005539
+Soccer,team:MX,Puebla,,,Puebla,19.0478,-98.2072,2166,America/Mexico_City,3521081
+Soccer,team:MX,Puebla FC,,,Puebla,19.0478,-98.2072,2166,America/Mexico_City,3521081
+Soccer,team:MX,Guadalajara,,,Guadalajara,20.6774,-103.3475,1546,America/Mexico_City,4005539
+Soccer,team:MX,Guadalajara Chivas,,,Guadalajara,20.6774,-103.3475,1546,America/Mexico_City,4005539
+Soccer,team:MX,Necaxa,,,Aguascalientes,21.8826,-102.2843,1885,America/Mexico_City,4019233
+Soccer,team:MX,America,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Soccer,team:MX,Club America,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Soccer,team:MX,Leon,,,León de los Aldama,21.1218,-101.6825,1803,America/Mexico_City,3998655
+Soccer,team:MX,Club Leon,,,León de los Aldama,21.1218,-101.6825,1803,America/Mexico_City,3998655
+Soccer,team:MX,Pumas UNAM,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Soccer,team:MX,UNAM Pumas,,,Mexico City,19.4285,-99.1277,2240,America/Mexico_City,3530597
+Soccer,team:MX,Santos,,,Torreón,25.5439,-103.419,1124,America/Monterrey,3981254
+Soccer,team:MX,Santos Laguna,,,Torreón,25.5439,-103.419,1124,America/Monterrey,3981254
+Soccer,team:MX,Tijuana,,,Tijuana,32.5027,-117.0037,97,America/Tijuana,3981609
+Soccer,team:MX,Club Tijuana,,,Tijuana,32.5027,-117.0037,97,America/Tijuana,3981609
+Soccer,team:MX,Queretaro,,,Santiago de Querétaro,20.5881,-100.3881,1826,America/Mexico_City,3991164
+Soccer,team:MX,Gallos Blancos,,,Santiago de Querétaro,20.5881,-100.3881,1826,America/Mexico_City,3991164
+Soccer,team:MX,Atletico de San Luis,,,San Luis Potosí,22.1523,-100.9714,1886,America/Monterrey,3985606
+Soccer,team:MX,Atl. San Luis,,,San Luis Potosí,22.1523,-100.9714,1886,America/Monterrey,3985606
+Soccer,team:MX,San Luis,,,San Luis Potosí,22.1523,-100.9714,1886,America/Monterrey,3985606
+Soccer,team:MX,FC Juarez,,,Ciudad Juárez,31.7202,-106.4608,1124,America/Ciudad_Juarez,4013708
+Soccer,team:MX,Veracruz,,,Veracruz,19.1809,-96.1429,15,America/Mexico_City,3514783
+Soccer,team:MX,Monarcas,,,Morelia,19.7008,-101.1844,1917,America/Mexico_City,3995402
+Soccer,team:MX,Monarcas Morelia,,,Morelia,19.7008,-101.1844,1917,America/Mexico_City,3995402
+Soccer,team:MX,Club Atletico Morelia,,,Morelia,19.7008,-101.1844,1917,America/Mexico_City,3995402
+Soccer,team:MX,Mazatlan FC,,,Mazatlán,23.2216,-106.4189,1,America/Mazatlan,3996322
+Soccer,team:MX,Chiapas,,,Tuxtla,16.7536,-93.1158,535,America/Merida,3515001
+Soccer,team:MX,Chiapas FC,,,Tuxtla,16.7536,-93.1158,535,America/Merida,3515001
+Soccer,team:MX,Atlante,,,Cancún,21.1743,-86.8466,11,America/Cancun,3531673
+Soccer,team:MX,CF Atlante,,,Cancún,21.1743,-86.8466,11,America/Cancun,3531673
+Soccer,team:MX,Lobos BUAP,,,Puebla,19.0478,-98.2072,2166,America/Mexico_City,3521081
+Soccer,team:MX,Leones Negros,,,Guadalajara,20.6774,-103.3475,1546,America/Mexico_City,4005539
+Soccer,team:MX,Dorados de Sinaloa,,,Culiacán,24.8021,-107.3942,47,America/Mazatlan,4012176
+Soccer,team:MX,Estudiantes Tecos,,,Guadalajara,20.6774,-103.3475,1546,America/Mexico_City,4005539
+Soccer,team:MLS,Columbus Crew,,,Columbus,39.9612,-82.9988,242,America/New_York,4509177
+Soccer,team:MLS,Portland Timbers,,,Portland,45.5234,-122.6762,15,America/Los_Angeles,5746545
+Soccer,team:MLS,Vancouver Whitecaps,,,Vancouver,49.2497,-123.1193,70,America/Vancouver,6173331
+Soccer,team:MLS,FC Dallas,,,Frisco,33.1507,-96.8236,216,America/Chicago,4692559
+Soccer,team:MLS,Philadelphia Union,,,Philadelphia,39.9524,-75.1636,8,America/New_York,4560349
+Soccer,team:MLS,Sporting Kansas City,,,Kansas City,39.1142,-94.6275,272,America/Chicago,4273837
+Soccer,team:MLS,Real Salt Lake,,,Salt Lake City,40.7608,-111.8911,1311,America/Denver,5780993
+Soccer,team:MLS,Toronto FC,,,Toronto,43.6533,-79.3839,92,America/Toronto,6167865
+Soccer,team:MLS,New England Revolution,,,Boston,42.3584,-71.0598,38,America/New_York,4930956
+Soccer,team:MLS,San Jose Earthquakes,,,San Jose,37.3394,-121.895,23,America/Los_Angeles,5392171
+Soccer,team:MLS,Colorado Rapids,,,Denver,39.7392,-104.9847,1636,America/Denver,5419384
+Soccer,team:MLS,LAFC,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Soccer,team:MLS,Los Angeles FC,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Soccer,team:MLS,Seattle Sounders FC,,,Seattle,47.6062,-122.3321,56,America/Los_Angeles,5809844
+Soccer,team:MLS,Seattle Sounders,,,Seattle,47.6062,-122.3321,56,America/Los_Angeles,5809844
+Soccer,team:MLS,Orlando City SC,,,Orlando,28.5383,-81.3792,54,America/New_York,4167147
+Soccer,team:MLS,Orlando City,,,Orlando,28.5383,-81.3792,54,America/New_York,4167147
+Soccer,team:MLS,Atlanta United FC,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+Soccer,team:MLS,Atlanta Utd,,,Atlanta,33.749,-84.388,336,America/New_York,4180439
+Soccer,team:MLS,FC Cincinnati,,,Cincinnati,39.1271,-84.5144,267,America/New_York,4508722
+Soccer,team:MLS,LA Galaxy,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Soccer,team:MLS,Los Angeles Galaxy,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Soccer,team:MLS,New York City FC,,,The Bronx,40.8499,-73.8664,19,America/New_York,5110266
+Soccer,team:MLS,New York City,,,The Bronx,40.8499,-73.8664,19,America/New_York,5110266
+Soccer,team:MLS,Chicago Fire FC,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Soccer,team:MLS,Chicago Fire,,,Chicago,41.85,-87.65,180,America/Chicago,4887398
+Soccer,team:MLS,CF Montreal,,,Montréal,45.5088,-73.5878,216,America/Toronto,6077243
+Soccer,team:MLS,Houston Dynamo FC,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+Soccer,team:MLS,Houston Dynamo,,,Houston,29.7633,-95.3633,30,America/Chicago,4699066
+Soccer,team:MLS,D.C. United,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+Soccer,team:MLS,DC United,,,Washington,38.8951,-77.0364,6,America/New_York,4140963
+Soccer,team:MLS,Red Bull New York,,,Newark,40.7357,-74.1724,22,America/New_York,5101798
+Soccer,team:MLS,New York Red Bulls,,,Newark,40.7357,-74.1724,22,America/New_York,5101798
+Soccer,team:MLS,Minnesota United FC,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+Soccer,team:MLS,Minnesota United,,,Minneapolis,44.98,-93.2638,262,America/Chicago,5037649
+Soccer,team:MLS,Inter Miami CF,,,Fort Lauderdale,26.1223,-80.1434,20,America/New_York,4155966
+Soccer,team:MLS,Nashville SC,,,Nashville,36.1659,-86.7844,171,America/Chicago,4644585
+Soccer,team:MLS,Austin FC,,,Austin,30.2672,-97.7431,165,America/Chicago,4671654
+Soccer,team:MLS,Charlotte FC,,,Charlotte,35.2271,-80.8431,272,America/New_York,4460243
+Soccer,team:MLS,St. Louis CITY SC,,,St. Louis,38.6273,-90.1979,149,America/Chicago,4407066
+Soccer,team:MLS,Chivas USA,,,Los Angeles,34.0522,-118.2437,96,America/Los_Angeles,5368361
+Soccer,team:MLS,San Diego FC,,,San Diego,32.7157,-117.1647,20,America/Los_Angeles,5391811

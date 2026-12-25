@@ -1,0 +1,31 @@
+{
+ "qf_relabelled": 26583,
+ "other_relabelled": 0,
+ "other_rounds": {},
+ "days_changed": 288,
+ "days_changed_not_qf": 47,
+ "match_known_not_next_day": 0,
+ "dropped_after_15_dec": 296,
+ "rebuild_rows": 914206,
+ "join": {
+  "both": 914206,
+  "right_only": 437,
+  "left_only": 0
+ },
+ "disagree": {
+  "level": 8,
+  "surface": 633,
+  "day": 0,
+  "known": 0,
+  "ga": 914206,
+  "gb": 914206,
+  "a_won": 914206,
+  "complete": 0,
+  "best_of": 914206,
+  "tb_at": 914206,
+  "status": 0,
+  "date_kind": 0,
+  "winner_conflict": 0
+ },
+ "only_in_corrected_known_after_cutoff": 437
+}

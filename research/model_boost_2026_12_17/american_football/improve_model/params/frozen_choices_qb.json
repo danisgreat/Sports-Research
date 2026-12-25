@@ -1,0 +1,23 @@
+{
+ "segment": "NCAA FBS WINNER, no line and no Price",
+ "candidate": "R3 college-QB margin shift",
+ "dev": {
+  "n": 4999,
+  "logloss_best": 0.4935266040502627,
+  "logloss_qb": 0.491275620908688,
+  "d_logloss": -0.002250983141574747,
+  "d_logloss_lo": -0.0035760749351094706,
+  "d_logloss_hi": -0.0008532096395392518,
+  "brier_best": 0.16516476711982,
+  "brier_qb": 0.1642109630092517,
+  "d_brier": -0.0009538041105682948,
+  "d_brier_lo": -0.001487805577429506,
+  "d_brier_hi": -0.0003982442705923233,
+  "segment": "NCAA FBS WINNER, no line and no Price",
+  "candidate": "R3 college-QB margin shift",
+  "period": "dev 2017-2022",
+  "v1_reproduction": 0.0
+ },
+ "rule": "v2: dev interval of the difference vs best entirely below 0",
+ "written": "2026-12-18 07:58 UTC"
+}

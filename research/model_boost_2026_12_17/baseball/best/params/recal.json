@@ -1,0 +1,16 @@
+{
+ "WINNER": {
+  "a": -0.027873262583246298,
+  "b": 1.267992349348964,
+  "adopted": false,
+  "fit": "dev 2014-2022, model = final",
+  "confirmed_on_test": false
+ },
+ "TOTAL": {
+  "a": -0.034311223131208615,
+  "b": 0.19726095335901211,
+  "adopted": true,
+  "fit": "dev 2014-2022, model = final",
+  "confirmed_on_test": true
+ }
+}

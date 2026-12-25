@@ -1,0 +1,6157 @@
+{
+ "mode": {
+  "no_price": {
+   "HANDICAP": "half",
+   "TOTAL": "half",
+   "WINNER": "line_centred"
+  }
+ },
+ "gain_rule": "chosen on development and test log loss lower by >= 0.001",
+ "rules": {
+  "R11_threshold": 0.08
+ },
+ "origin_dates": {
+  "M": [
+   "1998-05-22",
+   "1998-06-05",
+   "1998-06-19",
+   "1999-05-26",
+   "1999-06-09",
+   "1999-06-23",
+   "2000-05-10",
+   "2000-05-24",
+   "2000-06-07",
+   "2001-05-06",
+   "2001-06-10",
+   "2001-07-01",
+   "2002-05-22",
+   "2002-06-05",
+   "2002-06-26",
+   "2003-06-11",
+   "2003-06-25",
+   "2003-07-16",
+   "2004-05-26",
+   "2004-06-16",
+   "2004-07-07",
+   "2005-05-25",
+   "2005-06-15",
+   "2005-07-06",
+   "2006-05-24",
+   "2006-06-14",
+   "2006-07-05",
+   "2007-05-23",
+   "2007-06-13",
+   "2007-07-04",
+   "2008-05-21",
+   "2008-06-11",
+   "2008-07-02",
+   "2009-06-03",
+   "2009-06-24",
+   "2009-07-15",
+   "2010-05-26",
+   "2010-06-16",
+   "2010-07-07",
+   "2011-05-25",
+   "2011-06-15",
+   "2011-07-06",
+   "2012-05-23",
+   "2012-06-13",
+   "2012-07-04",
+   "2013-06-05",
+   "2013-06-26",
+   "2013-07-17",
+   "2014-05-28",
+   "2014-06-18",
+   "2014-07-09",
+   "2015-05-27",
+   "2015-06-17",
+   "2015-07-08",
+   "2016-06-01",
+   "2016-06-22",
+   "2016-07-13",
+   "2017-05-31",
+   "2017-06-21",
+   "2017-07-12",
+   "2018-06-06",
+   "2018-06-24",
+   "2018-07-11",
+   "2019-06-05",
+   "2019-06-23",
+   "2019-07-10",
+   "2020-11-04",
+   "2020-11-11",
+   "2020-11-18",
+   "2021-06-09",
+   "2021-06-27",
+   "2021-07-14",
+   "2022-06-08",
+   "2022-06-26",
+   "2022-07-13",
+   "2023-05-31",
+   "2023-06-21",
+   "2023-07-12",
+   "2024-06-05",
+   "2024-06-26",
+   "2024-07-17",
+   "2025-05-28",
+   "2025-06-18",
+   "2025-07-09",
+   "2026-05-27",
+   "2026-06-17",
+   "2026-07-08"
+  ],
+  "W": [
+   "2023-06-01",
+   "2023-06-22",
+   "2024-05-16",
+   "2024-06-06",
+   "2024-06-27",
+   "2025-05-01",
+   "2025-05-15",
+   "2025-05-29",
+   "2026-04-30",
+   "2026-05-14",
+   "2026-05-28"
+  ]
+ },
+ "lineups": {
+  "use": false,
+  "window": 5,
+  "min_share": 3,
+  "spine": [
+   "FB",
+   "FE",
+   "HB",
+   "HK"
+  ],
+  "coef_m": 0.0,
+  "validation": {
+   "dev_choice": null,
+   "test_no_worse": null
+  }
+ },
+ "weather": {
+  "use": true,
+  "points": -4.7651938084052325,
+  "fit": "NRL 2021-2026, rain (weather) or wet/heavy/soft ground (NRL.com)",
+  "gain_dev": 0.0019224855134395424,
+  "gain_test": 0.0014981442492638664
+ },
+ "watch_rules": [
+  "R4",
+  "R6",
+  "R7",
+  "R11",
+  "R12"
+ ],
+ "passed_rules": [],
+ "team_lists": {
+  "NRL:brisbane-broncos": {
+   "games": [
+    [
+     [
+      "Reece Walsh",
+      "FB"
+     ],
+     [
+      "Josiah Karapani",
+      "W"
+     ],
+     [
+      "Kotoni Staggs",
+      "C"
+     ],
+     [
+      "Deine Mariner",
+      "C"
+     ],
+     [
+      "Grant Anderson",
+      "W"
+     ],
+     [
+      "Ezra Mam",
+      "FE"
+     ],
+     [
+      "Thomas Duffy",
+      "HB"
+     ],
+     [
+      "Xavier Willison",
+      "FR"
+     ],
+     [
+      "Billy Walters",
+      "HK"
+     ],
+     [
+      "Payne Haas",
+      "FR"
+     ],
+     [
+      "Jaiyden Hunt",
+      "2R"
+     ],
+     [
+      "Jordan Riki",
+      "2R"
+     ],
+     [
+      "Patrick Carrigan",
+      "L"
+     ],
+     [
+      "Va'A Semu",
+      "B"
+     ],
+     [
+      "Ben Talty",
+      "B"
+     ],
+     [
+      "Gehamat Shibasaki",
+      "B"
+     ],
+     [
+      "Blake Mozer",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Reece Walsh",
+      "FB"
+     ],
+     [
+      "Josiah Karapani",
+      "W"
+     ],
+     [
+      "Kotoni Staggs",
+      "C"
+     ],
+     [
+      "Deine Mariner",
+      "C"
+     ],
+     [
+      "Grant Anderson",
+      "W"
+     ],
+     [
+      "Ezra Mam",
+      "FE"
+     ],
+     [
+      "Thomas Duffy",
+      "HB"
+     ],
+     [
+      "Xavier Willison",
+      "FR"
+     ],
+     [
+      "Billy Walters",
+      "HK"
+     ],
+     [
+      "Payne Haas",
+      "FR"
+     ],
+     [
+      "Jaiyden Hunt",
+      "2R"
+     ],
+     [
+      "Jordan Riki",
+      "2R"
+     ],
+     [
+      "Patrick Carrigan",
+      "L"
+     ],
+     [
+      "Aublix Tawha",
+      "B"
+     ],
+     [
+      "Jack Gosiewski",
+      "B"
+     ],
+     [
+      "Blake Mozer",
+      "B"
+     ],
+     [
+      "Gehamat Shibasaki",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hayze Perham",
+      "FB"
+     ],
+     [
+      "Josiah Karapani",
+      "W"
+     ],
+     [
+      "Kotoni Staggs",
+      "C"
+     ],
+     [
+      "Deine Mariner",
+      "C"
+     ],
+     [
+      "Grant Anderson",
+      "W"
+     ],
+     [
+      "Ezra Mam",
+      "FE"
+     ],
+     [
+      "Ben Hunt",
+      "HB"
+     ],
+     [
+      "Xavier Willison",
+      "FR"
+     ],
+     [
+      "Billy Walters",
+      "HK"
+     ],
+     [
+      "Payne Haas",
+      "FR"
+     ],
+     [
+      "Jaiyden Hunt",
+      "2R"
+     ],
+     [
+      "Jordan Riki",
+      "2R"
+     ],
+     [
+      "Patrick Carrigan",
+      "L"
+     ],
+     [
+      "Blake Mozer",
+      "B"
+     ],
+     [
+      "Jack Gosiewski",
+      "B"
+     ],
+     [
+      "Va'A Semu",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hayze Perham",
+      "FB"
+     ],
+     [
+      "Josiah Karapani",
+      "W"
+     ],
+     [
+      "Kotoni Staggs",
+      "C"
+     ],
+     [
+      "Deine Mariner",
+      "C"
+     ],
+     [
+      "Grant Anderson",
+      "W"
+     ],
+     [
+      "Ezra Mam",
+      "FE"
+     ],
+     [
+      "Ben Hunt",
+      "HB"
+     ],
+     [
+      "Xavier Willison",
+      "FR"
+     ],
+     [
+      "Billy Walters",
+      "HK"
+     ],
+     [
+      "Payne Haas",
+      "FR"
+     ],
+     [
+      "Jaiyden Hunt",
+      "2R"
+     ],
+     [
+      "Jordan Riki",
+      "2R"
+     ],
+     [
+      "Patrick Carrigan",
+      "L"
+     ],
+     [
+      "Blake Mozer",
+      "B"
+     ],
+     [
+      "Aublix Tawha",
+      "B"
+     ],
+     [
+      "Jack Gosiewski",
+      "B"
+     ],
+     [
+      "Va'A Semu",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hayze Perham",
+      "FB"
+     ],
+     [
+      "Josiah Karapani",
+      "W"
+     ],
+     [
+      "Kotoni Staggs",
+      "C"
+     ],
+     [
+      "Deine Mariner",
+      "C"
+     ],
+     [
+      "Grant Anderson",
+      "W"
+     ],
+     [
+      "Ezra Mam",
+      "FE"
+     ],
+     [
+      "Ben Hunt",
+      "HB"
+     ],
+     [
+      "Xavier Willison",
+      "FR"
+     ],
+     [
+      "Billy Walters",
+      "HK"
+     ],
+     [
+      "Payne Haas",
+      "FR"
+     ],
+     [
+      "Jaiyden Hunt",
+      "2R"
+     ],
+     [
+      "Jordan Riki",
+      "2R"
+     ],
+     [
+      "Patrick Carrigan",
+      "L"
+     ],
+     [
+      "Thomas Duffy",
+      "B"
+     ],
+     [
+      "Va'A Semu",
+      "B"
+     ],
+     [
+      "Aublix Tawha",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-03"
+  },
+  "NRL:canberra-raiders": {
+   "games": [
+    [
+     [
+      "Kaeo Weekes",
+      "FB"
+     ],
+     [
+      "Jed Stuart",
+      "W"
+     ],
+     [
+      "Matthew Timoko",
+      "C"
+     ],
+     [
+      "Xavier Savage",
+      "W"
+     ],
+     [
+      "Ethan Strange",
+      "FE"
+     ],
+     [
+      "Ethan Sanders",
+      "HB"
+     ],
+     [
+      "Corey Horsburgh",
+      "FR"
+     ],
+     [
+      "Owen Pattie",
+      "HK"
+     ],
+     [
+      "Joseph Tapine",
+      "FR"
+     ],
+     [
+      "Zac Hosking",
+      "2R"
+     ],
+     [
+      "Ata Mariota",
+      "2R"
+     ],
+     [
+      "Morgan Smithies",
+      "L"
+     ],
+     [
+      "Tom Starling",
+      "B"
+     ],
+     [
+      "Matty Nicholson",
+      "B"
+     ],
+     [
+      "Josh Papalii",
+      "B"
+     ],
+     [
+      "Daine Laurie",
+      "B"
+     ],
+     [
+      "Sebastian Kris",
+      "C"
+     ]
+    ],
+    [
+     [
+      "Kaeo Weekes",
+      "FB"
+     ],
+     [
+      "Jed Stuart",
+      "W"
+     ],
+     [
+      "Simi Sasagi",
+      "C"
+     ],
+     [
+      "Matthew Timoko",
+      "C"
+     ],
+     [
+      "Xavier Savage",
+      "W"
+     ],
+     [
+      "Ethan Strange",
+      "FE"
+     ],
+     [
+      "Ethan Sanders",
+      "HB"
+     ],
+     [
+      "Corey Horsburgh",
+      "FR"
+     ],
+     [
+      "Owen Pattie",
+      "B"
+     ],
+     [
+      "Joseph Tapine",
+      "FR"
+     ],
+     [
+      "Zac Hosking",
+      "2R"
+     ],
+     [
+      "Ata Mariota",
+      "2R"
+     ],
+     [
+      "Morgan Smithies",
+      "L"
+     ],
+     [
+      "Tom Starling",
+      "HK"
+     ],
+     [
+      "Joseph Roddy",
+      "B"
+     ],
+     [
+      "Josh Papalii",
+      "B"
+     ],
+     [
+      "Daine Laurie",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kaeo Weekes",
+      "FB"
+     ],
+     [
+      "Jed Stuart",
+      "W"
+     ],
+     [
+      "Savelio Tamale",
+      "C"
+     ],
+     [
+      "Matthew Timoko",
+      "C"
+     ],
+     [
+      "Xavier Savage",
+      "W"
+     ],
+     [
+      "Ethan Strange",
+      "FE"
+     ],
+     [
+      "Ethan Sanders",
+      "HB"
+     ],
+     [
+      "Ata Mariota",
+      "FR"
+     ],
+     [
+      "Owen Pattie",
+      "HK"
+     ],
+     [
+      "Joseph Tapine",
+      "FR"
+     ],
+     [
+      "Zac Hosking",
+      "2R"
+     ],
+     [
+      "Matty Nicholson",
+      "2R"
+     ],
+     [
+      "Morgan Smithies",
+      "L"
+     ],
+     [
+      "Tom Starling",
+      "B"
+     ],
+     [
+      "Joseph Roddy",
+      "B"
+     ],
+     [
+      "Josh Papalii",
+      "B"
+     ],
+     [
+      "Daine Laurie",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kaeo Weekes",
+      "FB"
+     ],
+     [
+      "Jed Stuart",
+      "W"
+     ],
+     [
+      "Simi Sasagi",
+      "C"
+     ],
+     [
+      "Matthew Timoko",
+      "C"
+     ],
+     [
+      "Xavier Savage",
+      "W"
+     ],
+     [
+      "Ethan Strange",
+      "FE"
+     ],
+     [
+      "Ethan Sanders",
+      "HB"
+     ],
+     [
+      "Josh Papalii",
+      "FR"
+     ],
+     [
+      "Owen Pattie",
+      "HK"
+     ],
+     [
+      "Joseph Tapine",
+      "FR"
+     ],
+     [
+      "Zac Hosking",
+      "2R"
+     ],
+     [
+      "Matty Nicholson",
+      "2R"
+     ],
+     [
+      "Ata Mariota",
+      "L"
+     ],
+     [
+      "Tom Starling",
+      "B"
+     ],
+     [
+      "Joseph Roddy",
+      "B"
+     ],
+     [
+      "Corey Horsburgh",
+      "B"
+     ],
+     [
+      "Daine Laurie",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kaeo Weekes",
+      "FB"
+     ],
+     [
+      "Jed Stuart",
+      "W"
+     ],
+     [
+      "Simi Sasagi",
+      "C"
+     ],
+     [
+      "Matthew Timoko",
+      "C"
+     ],
+     [
+      "Xavier Savage",
+      "W"
+     ],
+     [
+      "Ethan Strange",
+      "FE"
+     ],
+     [
+      "Coby Black",
+      "HB"
+     ],
+     [
+      "Josh Papalii",
+      "FR"
+     ],
+     [
+      "Owen Pattie",
+      "HK"
+     ],
+     [
+      "Joseph Tapine",
+      "FR"
+     ],
+     [
+      "Noah Martin",
+      "2R"
+     ],
+     [
+      "Matty Nicholson",
+      "2R"
+     ],
+     [
+      "Ata Mariota",
+      "L"
+     ],
+     [
+      "Malachi Smith",
+      "B"
+     ],
+     [
+      "Joseph Roddy",
+      "B"
+     ],
+     [
+      "Morgan Smithies",
+      "B"
+     ],
+     [
+      "Vena Patuki-Case",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-05"
+  },
+  "NRL:canterbury-bankstown-bulldogs": {
+   "games": [
+    [
+     [
+      "Connor Tracey",
+      "FB"
+     ],
+     [
+      "Jacob Kiraz",
+      "W"
+     ],
+     [
+      "Matt Burton",
+      "C"
+     ],
+     [
+      "Enari Tuala",
+      "C"
+     ],
+     [
+      "Ratu Rinakama",
+      "W"
+     ],
+     [
+      "Stephen Crichton",
+      "FE"
+     ],
+     [
+      "Lachlan Galvin",
+      "HB"
+     ],
+     [
+      "Max King",
+      "FR"
+     ],
+     [
+      "Bailey Hayward",
+      "HK"
+     ],
+     [
+      "Leo Thompson",
+      "FR"
+     ],
+     [
+      "Viliame Kikau",
+      "2R"
+     ],
+     [
+      "Jacob Preston",
+      "2R"
+     ],
+     [
+      "Jaeman Salmon",
+      "L"
+     ],
+     [
+      "Kurt Mann",
+      "B"
+     ],
+     [
+      "Harry Hayes",
+      "B"
+     ],
+     [
+      "Sitili Tupouniua",
+      "B"
+     ],
+     [
+      "Jake Turpin",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Connor Tracey",
+      "FB"
+     ],
+     [
+      "Jacob Kiraz",
+      "W"
+     ],
+     [
+      "Matt Burton",
+      "C"
+     ],
+     [
+      "Enari Tuala",
+      "C"
+     ],
+     [
+      "Ratu Rinakama",
+      "W"
+     ],
+     [
+      "Stephen Crichton",
+      "FE"
+     ],
+     [
+      "Lachlan Galvin",
+      "HB"
+     ],
+     [
+      "Max King",
+      "FR"
+     ],
+     [
+      "Bailey Hayward",
+      "HK"
+     ],
+     [
+      "Leo Thompson",
+      "FR"
+     ],
+     [
+      "Viliame Kikau",
+      "2R"
+     ],
+     [
+      "Jacob Preston",
+      "2R"
+     ],
+     [
+      "Jaeman Salmon",
+      "L"
+     ],
+     [
+      "Kurt Mann",
+      "B"
+     ],
+     [
+      "Josh Curran",
+      "B"
+     ],
+     [
+      "Harry Hayes",
+      "B"
+     ],
+     [
+      "Bronson Xerri",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Connor Tracey",
+      "FB"
+     ],
+     [
+      "Jacob Kiraz",
+      "W"
+     ],
+     [
+      "Matt Burton",
+      "C"
+     ],
+     [
+      "Bronson Xerri",
+      "C"
+     ],
+     [
+      "Stephen Crichton",
+      "FE"
+     ],
+     [
+      "Lachlan Galvin",
+      "HB"
+     ],
+     [
+      "Max King",
+      "FR"
+     ],
+     [
+      "Bailey Hayward",
+      "HK"
+     ],
+     [
+      "Leo Thompson",
+      "FR"
+     ],
+     [
+      "Viliame Kikau",
+      "2R"
+     ],
+     [
+      "Jacob Preston",
+      "2R"
+     ],
+     [
+      "Jaeman Salmon",
+      "L"
+     ],
+     [
+      "Kurt Mann",
+      "B"
+     ],
+     [
+      "Harry Hayes",
+      "B"
+     ],
+     [
+      "Alekolasimi Jones",
+      "B"
+     ],
+     [
+      "Jake Turpin",
+      "B"
+     ],
+     [
+      "Jonathan Su'A",
+      "W"
+     ]
+    ],
+    [
+     [
+      "Connor Tracey",
+      "FB"
+     ],
+     [
+      "Jacob Kiraz",
+      "W"
+     ],
+     [
+      "Matt Burton",
+      "C"
+     ],
+     [
+      "Bronson Xerri",
+      "C"
+     ],
+     [
+      "Enari Tuala",
+      "W"
+     ],
+     [
+      "Stephen Crichton",
+      "FE"
+     ],
+     [
+      "Lachlan Galvin",
+      "HB"
+     ],
+     [
+      "Max King",
+      "FR"
+     ],
+     [
+      "Bailey Hayward",
+      "HK"
+     ],
+     [
+      "Leo Thompson",
+      "FR"
+     ],
+     [
+      "Viliame Kikau",
+      "2R"
+     ],
+     [
+      "Jacob Preston",
+      "2R"
+     ],
+     [
+      "Jaeman Salmon",
+      "L"
+     ],
+     [
+      "Jake Turpin",
+      "B"
+     ],
+     [
+      "Alekolasimi Jones",
+      "B"
+     ],
+     [
+      "Harry Hayes",
+      "B"
+     ],
+     [
+      "Cooper Toy",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Connor Tracey",
+      "FB"
+     ],
+     [
+      "Jacob Kiraz",
+      "W"
+     ],
+     [
+      "Matt Burton",
+      "C"
+     ],
+     [
+      "Bronson Xerri",
+      "C"
+     ],
+     [
+      "Enari Tuala",
+      "W"
+     ],
+     [
+      "Stephen Crichton",
+      "FE"
+     ],
+     [
+      "Lachlan Galvin",
+      "HB"
+     ],
+     [
+      "Max King",
+      "FR"
+     ],
+     [
+      "Bailey Hayward",
+      "HK"
+     ],
+     [
+      "Leo Thompson",
+      "FR"
+     ],
+     [
+      "Viliame Kikau",
+      "2R"
+     ],
+     [
+      "Jacob Preston",
+      "2R"
+     ],
+     [
+      "Jaeman Salmon",
+      "L"
+     ],
+     [
+      "Jake Turpin",
+      "B"
+     ],
+     [
+      "Alekolasimi Jones",
+      "B"
+     ],
+     [
+      "Harry Hayes",
+      "B"
+     ],
+     [
+      "Josh Curran",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-03"
+  },
+  "NRL:cronulla-sutherland-sharks": {
+   "games": [
+    [
+     [
+      "William Kennedy",
+      "FB"
+     ],
+     [
+      "Sione Katoa",
+      "W"
+     ],
+     [
+      "Mawene Hiroti",
+      "C"
+     ],
+     [
+      "Kl Iro",
+      "C"
+     ],
+     [
+      "Ronaldo Mulitalo",
+      "W"
+     ],
+     [
+      "Niwhai Puru",
+      "FE"
+     ],
+     [
+      "Nicho Hynes",
+      "HB"
+     ],
+     [
+      "Addin Fonua-Blake",
+      "FR"
+     ],
+     [
+      "Blayke Brailey",
+      "HK"
+     ],
+     [
+      "Jesse Colquhoun",
+      "FR"
+     ],
+     [
+      "Briton Nikora",
+      "2R"
+     ],
+     [
+      "Teig Wilton",
+      "2R"
+     ],
+     [
+      "Cameron Mcinnes",
+      "B"
+     ],
+     [
+      "Siosifa Talakai",
+      "B"
+     ],
+     [
+      "Billy Burns",
+      "B"
+     ],
+     [
+      "Oregon Kaufusi",
+      "B"
+     ],
+     [
+      "Thomas Hazelton",
+      "L"
+     ]
+    ],
+    [
+     [
+      "William Kennedy",
+      "FB"
+     ],
+     [
+      "Sione Katoa",
+      "W"
+     ],
+     [
+      "Mawene Hiroti",
+      "C"
+     ],
+     [
+      "Kl Iro",
+      "C"
+     ],
+     [
+      "Ronaldo Mulitalo",
+      "W"
+     ],
+     [
+      "Niwhai Puru",
+      "FE"
+     ],
+     [
+      "Nicho Hynes",
+      "HB"
+     ],
+     [
+      "Addin Fonua-Blake",
+      "FR"
+     ],
+     [
+      "Blayke Brailey",
+      "HK"
+     ],
+     [
+      "Jesse Colquhoun",
+      "FR"
+     ],
+     [
+      "Briton Nikora",
+      "2R"
+     ],
+     [
+      "Teig Wilton",
+      "2R"
+     ],
+     [
+      "Cameron Mcinnes",
+      "L"
+     ],
+     [
+      "Siosifa Talakai",
+      "B"
+     ],
+     [
+      "Billy Burns",
+      "B"
+     ],
+     [
+      "Oregon Kaufusi",
+      "B"
+     ],
+     [
+      "Thomas Hazelton",
+      "B"
+     ]
+    ],
+    [
+     [
+      "William Kennedy",
+      "FB"
+     ],
+     [
+      "Sione Katoa",
+      "W"
+     ],
+     [
+      "Riley Jones",
+      "C"
+     ],
+     [
+      "Michael Gabrael",
+      "C"
+     ],
+     [
+      "Ronaldo Mulitalo",
+      "W"
+     ],
+     [
+      "Riley Pollard",
+      "FE"
+     ],
+     [
+      "Niwhai Puru",
+      "HB"
+     ],
+     [
+      "Addin Fonua-Blake",
+      "FR"
+     ],
+     [
+      "Hohepa Puru",
+      "HK"
+     ],
+     [
+      "Briton Nikora",
+      "2R"
+     ],
+     [
+      "Billy Burns",
+      "2R"
+     ],
+     [
+      "Cameron Mcinnes",
+      "L"
+     ],
+     [
+      "Siosifa Talakai",
+      "B"
+     ],
+     [
+      "Toby Rudolf",
+      "FR"
+     ],
+     [
+      "Oregon Kaufusi",
+      "B"
+     ],
+     [
+      "Braden Hamlin-Uele",
+      "B"
+     ]
+    ],
+    [
+     [
+      "William Kennedy",
+      "FB"
+     ],
+     [
+      "Sione Katoa",
+      "W"
+     ],
+     [
+      "Riley Jones",
+      "C"
+     ],
+     [
+      "Kl Iro",
+      "C"
+     ],
+     [
+      "Ronaldo Mulitalo",
+      "W"
+     ],
+     [
+      "Braydon Trindall",
+      "FE"
+     ],
+     [
+      "Nicho Hynes",
+      "HB"
+     ],
+     [
+      "Addin Fonua-Blake",
+      "FR"
+     ],
+     [
+      "Blayke Brailey",
+      "HK"
+     ],
+     [
+      "Jesse Colquhoun",
+      "FR"
+     ],
+     [
+      "Briton Nikora",
+      "2R"
+     ],
+     [
+      "Teig Wilton",
+      "2R"
+     ],
+     [
+      "Cameron Mcinnes",
+      "L"
+     ],
+     [
+      "Siosifa Talakai",
+      "B"
+     ],
+     [
+      "Billy Burns",
+      "B"
+     ],
+     [
+      "Oregon Kaufusi",
+      "B"
+     ],
+     [
+      "Thomas Hazelton",
+      "B"
+     ]
+    ],
+    [
+     [
+      "William Kennedy",
+      "FB"
+     ],
+     [
+      "Sione Katoa",
+      "W"
+     ],
+     [
+      "Kl Iro",
+      "C"
+     ],
+     [
+      "Ronaldo Mulitalo",
+      "W"
+     ],
+     [
+      "Braydon Trindall",
+      "FE"
+     ],
+     [
+      "Nicho Hynes",
+      "HB"
+     ],
+     [
+      "Addin Fonua-Blake",
+      "FR"
+     ],
+     [
+      "Blayke Brailey",
+      "HK"
+     ],
+     [
+      "Jesse Colquhoun",
+      "FR"
+     ],
+     [
+      "Briton Nikora",
+      "2R"
+     ],
+     [
+      "Teig Wilton",
+      "2R"
+     ],
+     [
+      "Cameron Mcinnes",
+      "L"
+     ],
+     [
+      "Siosifa Talakai",
+      "B"
+     ],
+     [
+      "Billy Burns",
+      "B"
+     ],
+     [
+      "Thomas Hazelton",
+      "B"
+     ],
+     [
+      "Niwhai Puru",
+      "B"
+     ],
+     [
+      "Mawene Hiroti",
+      "C"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-19"
+  },
+  "NRL:dolphins": {
+   "games": [
+    [
+     [
+      "Hamiso Tabuai-Fidow",
+      "FB"
+     ],
+     [
+      "Jamayne Isaako",
+      "W"
+     ],
+     [
+      "Jack Bostock",
+      "C"
+     ],
+     [
+      "Herbie Farnworth",
+      "C"
+     ],
+     [
+      "Selwyn Cobbo",
+      "W"
+     ],
+     [
+      "Kodi Nikorima",
+      "FE"
+     ],
+     [
+      "Isaiya Katoa",
+      "HB"
+     ],
+     [
+      "Thomas Flegler",
+      "FR"
+     ],
+     [
+      "Jeremy Marshall-King",
+      "HK"
+     ],
+     [
+      "Tom Gilbert",
+      "FR"
+     ],
+     [
+      "Max Plath",
+      "B"
+     ],
+     [
+      "Kulikefu Finefeuiaki",
+      "2R"
+     ],
+     [
+      "Morgan Knowles",
+      "L"
+     ],
+     [
+      "Ray Stone",
+      "B"
+     ],
+     [
+      "Francis Molo",
+      "B"
+     ],
+     [
+      "Felise Kaufusi",
+      "B"
+     ],
+     [
+      "Brian Pouniu",
+      "2R"
+     ]
+    ],
+    [
+     [
+      "Hamiso Tabuai-Fidow",
+      "FB"
+     ],
+     [
+      "Jamayne Isaako",
+      "W"
+     ],
+     [
+      "Jack Bostock",
+      "C"
+     ],
+     [
+      "Herbie Farnworth",
+      "C"
+     ],
+     [
+      "Selwyn Cobbo",
+      "W"
+     ],
+     [
+      "Kodi Nikorima",
+      "FE"
+     ],
+     [
+      "Isaiya Katoa",
+      "HB"
+     ],
+     [
+      "Thomas Flegler",
+      "FR"
+     ],
+     [
+      "Jeremy Marshall-King",
+      "HK"
+     ],
+     [
+      "Tom Gilbert",
+      "FR"
+     ],
+     [
+      "Max Plath",
+      "2R"
+     ],
+     [
+      "Kulikefu Finefeuiaki",
+      "2R"
+     ],
+     [
+      "Morgan Knowles",
+      "L"
+     ],
+     [
+      "Ray Stone",
+      "B"
+     ],
+     [
+      "Francis Molo",
+      "B"
+     ],
+     [
+      "Kurt Donoghoe",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hamiso Tabuai-Fidow",
+      "FB"
+     ],
+     [
+      "Jamayne Isaako",
+      "W"
+     ],
+     [
+      "Jack Bostock",
+      "C"
+     ],
+     [
+      "Herbie Farnworth",
+      "C"
+     ],
+     [
+      "Tevita Naufahu",
+      "W"
+     ],
+     [
+      "Isaiya Katoa",
+      "HB"
+     ],
+     [
+      "Thomas Flegler",
+      "FR"
+     ],
+     [
+      "Jeremy Marshall-King",
+      "HK"
+     ],
+     [
+      "Tom Gilbert",
+      "FR"
+     ],
+     [
+      "Max Plath",
+      "2R"
+     ],
+     [
+      "Morgan Knowles",
+      "L"
+     ],
+     [
+      "Kurt Donoghoe",
+      "B"
+     ],
+     [
+      "Ray Stone",
+      "B"
+     ],
+     [
+      "Francis Molo",
+      "B"
+     ],
+     [
+      "Brian Pouniu",
+      "2R"
+     ],
+     [
+      "Jake Averillo",
+      "FE"
+     ],
+     [
+      "Connelly Lemuelu",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hamiso Tabuai-Fidow",
+      "FB"
+     ],
+     [
+      "Jamayne Isaako",
+      "W"
+     ],
+     [
+      "Jack Bostock",
+      "C"
+     ],
+     [
+      "Herbie Farnworth",
+      "C"
+     ],
+     [
+      "Selwyn Cobbo",
+      "W"
+     ],
+     [
+      "Kodi Nikorima",
+      "FE"
+     ],
+     [
+      "Isaiya Katoa",
+      "HB"
+     ],
+     [
+      "Thomas Flegler",
+      "FR"
+     ],
+     [
+      "Jeremy Marshall-King",
+      "HK"
+     ],
+     [
+      "Tom Gilbert",
+      "FR"
+     ],
+     [
+      "Max Plath",
+      "2R"
+     ],
+     [
+      "Kulikefu Finefeuiaki",
+      "2R"
+     ],
+     [
+      "Morgan Knowles",
+      "L"
+     ],
+     [
+      "Kurt Donoghoe",
+      "B"
+     ],
+     [
+      "Ray Stone",
+      "B"
+     ],
+     [
+      "Francis Molo",
+      "B"
+     ],
+     [
+      "Connelly Lemuelu",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Hamiso Tabuai-Fidow",
+      "FB"
+     ],
+     [
+      "Jamayne Isaako",
+      "W"
+     ],
+     [
+      "Jack Bostock",
+      "C"
+     ],
+     [
+      "Herbie Farnworth",
+      "C"
+     ],
+     [
+      "Selwyn Cobbo",
+      "W"
+     ],
+     [
+      "Kodi Nikorima",
+      "FE"
+     ],
+     [
+      "Isaiya Katoa",
+      "HB"
+     ],
+     [
+      "Thomas Flegler",
+      "FR"
+     ],
+     [
+      "Jeremy Marshall-King",
+      "HK"
+     ],
+     [
+      "Tom Gilbert",
+      "FR"
+     ],
+     [
+      "Max Plath",
+      "2R"
+     ],
+     [
+      "Kulikefu Finefeuiaki",
+      "2R"
+     ],
+     [
+      "Morgan Knowles",
+      "L"
+     ],
+     [
+      "Kurt Donoghoe",
+      "B"
+     ],
+     [
+      "Ray Stone",
+      "B"
+     ],
+     [
+      "Francis Molo",
+      "B"
+     ],
+     [
+      "Connelly Lemuelu",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-25"
+  },
+  "NRL:gold-coast-titans": {
+   "games": [
+    [
+     [
+      "Keano Kini",
+      "FB"
+     ],
+     [
+      "Dean Ieremia",
+      "W"
+     ],
+     [
+      "Sosefo Fifita",
+      "C"
+     ],
+     [
+      "Aj Brimson",
+      "HB"
+     ],
+     [
+      "Phillip Sami",
+      "W"
+     ],
+     [
+      "Jayden Campbell",
+      "FE"
+     ],
+     [
+      "Moeaki Fotuaika",
+      "FR"
+     ],
+     [
+      "Oliver Pascoe",
+      "B"
+     ],
+     [
+      "Tino Fa'Asuamaleaui",
+      "FR"
+     ],
+     [
+      "Beau Fermor",
+      "2R"
+     ],
+     [
+      "Chris Randall",
+      "L"
+     ],
+     [
+      "Kurtis Morrin",
+      "B"
+     ],
+     [
+      "Joshua Patston",
+      "2R"
+     ],
+     [
+      "Klese Haas",
+      "B"
+     ],
+     [
+      "Cooper Bai",
+      "B"
+     ],
+     [
+      "Sam Verrills",
+      "HK"
+     ],
+     [
+      "Jaylan De Groot",
+      "C"
+     ]
+    ],
+    [
+     [
+      "Keano Kini",
+      "FB"
+     ],
+     [
+      "Sosefo Fifita",
+      "C"
+     ],
+     [
+      "Aj Brimson",
+      "C"
+     ],
+     [
+      "Phillip Sami",
+      "W"
+     ],
+     [
+      "Jayden Campbell",
+      "FE"
+     ],
+     [
+      "Lachlan Ilias",
+      "HB"
+     ],
+     [
+      "Moeaki Fotuaika",
+      "FR"
+     ],
+     [
+      "Oliver Pascoe",
+      "HK"
+     ],
+     [
+      "Tino Fa'Asuamaleaui",
+      "FR"
+     ],
+     [
+      "Joshua Patston",
+      "2R"
+     ],
+     [
+      "Beau Fermor",
+      "2R"
+     ],
+     [
+      "Chris Randall",
+      "L"
+     ],
+     [
+      "Kurtis Morrin",
+      "B"
+     ],
+     [
+      "Klese Haas",
+      "B"
+     ],
+     [
+      "Cooper Bai",
+      "B"
+     ],
+     [
+      "Bodhi Sharpley",
+      "B"
+     ],
+     [
+      "Jaylan De Groot",
+      "W"
+     ]
+    ],
+    [
+     [
+      "Keano Kini",
+      "FB"
+     ],
+     [
+      "Jaylan De Groot",
+      "W"
+     ],
+     [
+      "Sosefo Fifita",
+      "C"
+     ],
+     [
+      "Aj Brimson",
+      "C"
+     ],
+     [
+      "Phillip Sami",
+      "W"
+     ],
+     [
+      "Jayden Campbell",
+      "FE"
+     ],
+     [
+      "Lachlan Ilias",
+      "HB"
+     ],
+     [
+      "Moeaki Fotuaika",
+      "B"
+     ],
+     [
+      "Oliver Pascoe",
+      "HK"
+     ],
+     [
+      "Tino Fa'Asuamaleaui",
+      "FR"
+     ],
+     [
+      "Beau Fermor",
+      "2R"
+     ],
+     [
+      "Cooper Bai",
+      "L"
+     ],
+     [
+      "Kurtis Morrin",
+      "2R"
+     ],
+     [
+      "Klese Haas",
+      "FR"
+     ],
+     [
+      "Chris Randall",
+      "B"
+     ],
+     [
+      "Bodhi Sharpley",
+      "B"
+     ],
+     [
+      "Luke Sommerton",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Keano Kini",
+      "FB"
+     ],
+     [
+      "Jaylan De Groot",
+      "C"
+     ],
+     [
+      "Aj Brimson",
+      "C"
+     ],
+     [
+      "Phillip Sami",
+      "W"
+     ],
+     [
+      "Jayden Campbell",
+      "FE"
+     ],
+     [
+      "Lachlan Ilias",
+      "HB"
+     ],
+     [
+      "Klese Haas",
+      "FR"
+     ],
+     [
+      "Oliver Pascoe",
+      "HK"
+     ],
+     [
+      "Tino Fa'Asuamaleaui",
+      "FR"
+     ],
+     [
+      "Joshua Patston",
+      "2R"
+     ],
+     [
+      "Kurtis Morrin",
+      "2R"
+     ],
+     [
+      "Cooper Bai",
+      "L"
+     ],
+     [
+      "Moeaki Fotuaika",
+      "B"
+     ],
+     [
+      "Chris Randall",
+      "B"
+     ],
+     [
+      "Bodhi Sharpley",
+      "B"
+     ],
+     [
+      "Sialetili Faeamani",
+      "W"
+     ],
+     [
+      "Arama Hau",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Keano Kini",
+      "FB"
+     ],
+     [
+      "Sialetili Faeamani",
+      "W"
+     ],
+     [
+      "Aj Brimson",
+      "C"
+     ],
+     [
+      "Phillip Sami",
+      "W"
+     ],
+     [
+      "Jayden Campbell",
+      "FE"
+     ],
+     [
+      "Lachlan Ilias",
+      "HB"
+     ],
+     [
+      "Moeaki Fotuaika",
+      "FR"
+     ],
+     [
+      "Luke Sommerton",
+      "HK"
+     ],
+     [
+      "Tino Fa'Asuamaleaui",
+      "FR"
+     ],
+     [
+      "Kurtis Morrin",
+      "2R"
+     ],
+     [
+      "Beau Fermor",
+      "C"
+     ],
+     [
+      "Chris Randall",
+      "L"
+     ],
+     [
+      "Klese Haas",
+      "B"
+     ],
+     [
+      "Cooper Bai",
+      "B"
+     ],
+     [
+      "Sam Verrills",
+      "B"
+     ],
+     [
+      "Joshua Patston",
+      "2R"
+     ],
+     [
+      "Arama Hau",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-04"
+  },
+  "NRL:manly-warringah-sea-eagles": {
+   "games": [
+    [
+     [
+      "Lehi Hopoate",
+      "FB"
+     ],
+     [
+      "Jason Saab",
+      "W"
+     ],
+     [
+      "Toluta'U Koula",
+      "C"
+     ],
+     [
+      "Reuben Garrick",
+      "C"
+     ],
+     [
+      "Blake Wilson",
+      "W"
+     ],
+     [
+      "Joey Walsh",
+      "FE"
+     ],
+     [
+      "Jamal Fogarty",
+      "HB"
+     ],
+     [
+      "Taniela Paseka",
+      "FR"
+     ],
+     [
+      "Brandon Wakeham",
+      "HK"
+     ],
+     [
+      "Haumole Olakau'Atu",
+      "2R"
+     ],
+     [
+      "Corey Waddell",
+      "2R"
+     ],
+     [
+      "Jake Trbojevic",
+      "L"
+     ],
+     [
+      "Jake Simpkin",
+      "B"
+     ],
+     [
+      "Nathan Brown",
+      "B"
+     ],
+     [
+      "Simione Laiafi",
+      "FR"
+     ],
+     [
+      "Fletcher Baker",
+      "B"
+     ],
+     [
+      "Josh Feledy",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Clayton Faulalo",
+      "FB"
+     ],
+     [
+      "Jason Saab",
+      "W"
+     ],
+     [
+      "Toluta'U Koula",
+      "C"
+     ],
+     [
+      "Reuben Garrick",
+      "C"
+     ],
+     [
+      "Lehi Hopoate",
+      "W"
+     ],
+     [
+      "Joey Walsh",
+      "FE"
+     ],
+     [
+      "Jamal Fogarty",
+      "HB"
+     ],
+     [
+      "Simione Laiafi",
+      "FR"
+     ],
+     [
+      "Brandon Wakeham",
+      "HK"
+     ],
+     [
+      "Nathan Brown",
+      "B"
+     ],
+     [
+      "Haumole Olakau'Atu",
+      "2R"
+     ],
+     [
+      "Corey Waddell",
+      "2R"
+     ],
+     [
+      "Jake Trbojevic",
+      "L"
+     ],
+     [
+      "Jake Simpkin",
+      "B"
+     ],
+     [
+      "Nicholas Lenaz",
+      "B"
+     ],
+     [
+      "Fletcher Baker",
+      "FR"
+     ]
+    ],
+    [
+     [
+      "Tom Trbojevic",
+      "FB"
+     ],
+     [
+      "Jason Saab",
+      "W"
+     ],
+     [
+      "Toluta'U Koula",
+      "C"
+     ],
+     [
+      "Reuben Garrick",
+      "C"
+     ],
+     [
+      "Lehi Hopoate",
+      "W"
+     ],
+     [
+      "Clayton Faulalo",
+      "FE"
+     ],
+     [
+      "Jamal Fogarty",
+      "HB"
+     ],
+     [
+      "Simione Laiafi",
+      "FR"
+     ],
+     [
+      "Brandon Wakeham",
+      "HK"
+     ],
+     [
+      "Nathan Brown",
+      "FR"
+     ],
+     [
+      "Haumole Olakau'Atu",
+      "2R"
+     ],
+     [
+      "Ben Trbojevic",
+      "2R"
+     ],
+     [
+      "Jake Trbojevic",
+      "L"
+     ],
+     [
+      "Jake Simpkin",
+      "B"
+     ],
+     [
+      "Nicholas Lenaz",
+      "B"
+     ],
+     [
+      "Corey Waddell",
+      "B"
+     ],
+     [
+      "Caleb Navale",
+      "B"
+     ],
+     [
+      "Josh Feledy",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Tom Trbojevic",
+      "FB"
+     ],
+     [
+      "Jason Saab",
+      "W"
+     ],
+     [
+      "Josh Feledy",
+      "C"
+     ],
+     [
+      "Reuben Garrick",
+      "C"
+     ],
+     [
+      "Lehi Hopoate",
+      "W"
+     ],
+     [
+      "Clayton Faulalo",
+      "FE"
+     ],
+     [
+      "Jamal Fogarty",
+      "HB"
+     ],
+     [
+      "Simione Laiafi",
+      "FR"
+     ],
+     [
+      "Brandon Wakeham",
+      "HK"
+     ],
+     [
+      "Nathan Brown",
+      "FR"
+     ],
+     [
+      "Haumole Olakau'Atu",
+      "2R"
+     ],
+     [
+      "Ben Trbojevic",
+      "2R"
+     ],
+     [
+      "Jake Trbojevic",
+      "L"
+     ],
+     [
+      "Jake Simpkin",
+      "B"
+     ],
+     [
+      "Nicholas Lenaz",
+      "B"
+     ],
+     [
+      "Caleb Navale",
+      "B"
+     ],
+     [
+      "Onitoni Large",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Tom Trbojevic",
+      "FB"
+     ],
+     [
+      "Jason Saab",
+      "W"
+     ],
+     [
+      "Josh Feledy",
+      "C"
+     ],
+     [
+      "Reuben Garrick",
+      "C"
+     ],
+     [
+      "Lehi Hopoate",
+      "W"
+     ],
+     [
+      "Clayton Faulalo",
+      "FE"
+     ],
+     [
+      "Jamal Fogarty",
+      "HB"
+     ],
+     [
+      "Simione Laiafi",
+      "FR"
+     ],
+     [
+      "Brandon Wakeham",
+      "HK"
+     ],
+     [
+      "Nathan Brown",
+      "FR"
+     ],
+     [
+      "Haumole Olakau'Atu",
+      "2R"
+     ],
+     [
+      "Ben Trbojevic",
+      "2R"
+     ],
+     [
+      "Jake Trbojevic",
+      "L"
+     ],
+     [
+      "Jake Simpkin",
+      "B"
+     ],
+     [
+      "Corey Waddell",
+      "B"
+     ],
+     [
+      "Caleb Navale",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-05"
+  },
+  "NRL:melbourne-storm": {
+   "games": [
+    [
+     [
+      "Sualauvi Fa'Alogo",
+      "FB"
+     ],
+     [
+      "Siulagi Tuimalatu-Brown",
+      "W"
+     ],
+     [
+      "Manaia Waitere",
+      "C"
+     ],
+     [
+      "Nick Meaney",
+      "C"
+     ],
+     [
+      "Moses Leo",
+      "W"
+     ],
+     [
+      "Tyran Wishart",
+      "FE"
+     ],
+     [
+      "Stefano Utoikamanu",
+      "FR"
+     ],
+     [
+      "Trent Toelau",
+      "HK"
+     ],
+     [
+      "Josh King",
+      "FR"
+     ],
+     [
+      "Cooper Clarke",
+      "2R"
+     ],
+     [
+      "Oryn Keeley",
+      "2R"
+     ],
+     [
+      "Trent Loiero",
+      "L"
+     ],
+     [
+      "Hayden Watson",
+      "HB"
+     ],
+     [
+      "Alec Macdonald",
+      "B"
+     ],
+     [
+      "Angus Hinchey",
+      "B"
+     ],
+     [
+      "Jai Bowden",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Sualauvi Fa'Alogo",
+      "FB"
+     ],
+     [
+      "Siulagi Tuimalatu-Brown",
+      "W"
+     ],
+     [
+      "Nick Meaney",
+      "C"
+     ],
+     [
+      "Moses Leo",
+      "W"
+     ],
+     [
+      "Cameron Munster",
+      "FE"
+     ],
+     [
+      "Hayden Watson",
+      "HB"
+     ],
+     [
+      "Stefano Utoikamanu",
+      "FR"
+     ],
+     [
+      "Tyran Wishart",
+      "HK"
+     ],
+     [
+      "Josh King",
+      "FR"
+     ],
+     [
+      "Cooper Clarke",
+      "B"
+     ],
+     [
+      "Oryn Keeley",
+      "2R"
+     ],
+     [
+      "Trent Loiero",
+      "L"
+     ],
+     [
+      "Trent Toelau",
+      "B"
+     ],
+     [
+      "Shawn Blore",
+      "2R"
+     ],
+     [
+      "Davvy Moale",
+      "B"
+     ],
+     [
+      "Angus Hinchey",
+      "B"
+     ],
+     [
+      "Joe Chan",
+      "C"
+     ]
+    ],
+    [
+     [
+      "Sualauvi Fa'Alogo",
+      "FB"
+     ],
+     [
+      "Siulagi Tuimalatu-Brown",
+      "W"
+     ],
+     [
+      "Jack Howarth",
+      "C"
+     ],
+     [
+      "Nick Meaney",
+      "C"
+     ],
+     [
+      "Moses Leo",
+      "W"
+     ],
+     [
+      "Cameron Munster",
+      "FE"
+     ],
+     [
+      "Stefano Utoikamanu",
+      "FR"
+     ],
+     [
+      "Harry Grant",
+      "HK"
+     ],
+     [
+      "Josh King",
+      "FR"
+     ],
+     [
+      "Shawn Blore",
+      "2R"
+     ],
+     [
+      "Oryn Keeley",
+      "2R"
+     ],
+     [
+      "Trent Loiero",
+      "L"
+     ],
+     [
+      "Tyran Wishart",
+      "HB"
+     ],
+     [
+      "Alec Macdonald",
+      "B"
+     ],
+     [
+      "Angus Hinchey",
+      "B"
+     ],
+     [
+      "Cooper Clarke",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Sualauvi Fa'Alogo",
+      "FB"
+     ],
+     [
+      "Siulagi Tuimalatu-Brown",
+      "W"
+     ],
+     [
+      "Tyran Wishart",
+      "C"
+     ],
+     [
+      "Nick Meaney",
+      "C"
+     ],
+     [
+      "Moses Leo",
+      "W"
+     ],
+     [
+      "Cameron Munster",
+      "FE"
+     ],
+     [
+      "Jahrome Hughes",
+      "HB"
+     ],
+     [
+      "Stefano Utoikamanu",
+      "FR"
+     ],
+     [
+      "Harry Grant",
+      "HK"
+     ],
+     [
+      "Josh King",
+      "FR"
+     ],
+     [
+      "Shawn Blore",
+      "2R"
+     ],
+     [
+      "Oryn Keeley",
+      "2R"
+     ],
+     [
+      "Trent Loiero",
+      "L"
+     ],
+     [
+      "Alec Macdonald",
+      "B"
+     ],
+     [
+      "Cooper Clarke",
+      "B"
+     ],
+     [
+      "Angus Hinchey",
+      "B"
+     ],
+     [
+      "Marion Seve",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Sualauvi Fa'Alogo",
+      "FB"
+     ],
+     [
+      "Siulagi Tuimalatu-Brown",
+      "W"
+     ],
+     [
+      "Tyran Wishart",
+      "C"
+     ],
+     [
+      "Nick Meaney",
+      "C"
+     ],
+     [
+      "Moses Leo",
+      "W"
+     ],
+     [
+      "Cameron Munster",
+      "FE"
+     ],
+     [
+      "Jahrome Hughes",
+      "HB"
+     ],
+     [
+      "Stefano Utoikamanu",
+      "FR"
+     ],
+     [
+      "Harry Grant",
+      "HK"
+     ],
+     [
+      "Josh King",
+      "FR"
+     ],
+     [
+      "Shawn Blore",
+      "2R"
+     ],
+     [
+      "Oryn Keeley",
+      "2R"
+     ],
+     [
+      "Trent Loiero",
+      "L"
+     ],
+     [
+      "Trent Toelau",
+      "B"
+     ],
+     [
+      "Cooper Clarke",
+      "B"
+     ],
+     [
+      "Alec Macdonald",
+      "B"
+     ],
+     [
+      "Angus Hinchey",
+      "B"
+     ],
+     [
+      "Hugo Peel",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-05"
+  },
+  "NRL:newcastle-knights": {
+   "games": [
+    [
+     [
+      "Kalyn Ponga",
+      "FB"
+     ],
+     [
+      "Fletcher Hunt",
+      "W"
+     ],
+     [
+      "Dane Gagai",
+      "C"
+     ],
+     [
+      "Bradman Best",
+      "C"
+     ],
+     [
+      "Greg Marzhew",
+      "W"
+     ],
+     [
+      "Fletcher Sharpe",
+      "FE"
+     ],
+     [
+      "Sandon Smith",
+      "HB"
+     ],
+     [
+      "Jacob Saifiti",
+      "FR"
+     ],
+     [
+      "Harrison Graham",
+      "HK"
+     ],
+     [
+      "Trey Mooney",
+      "FR"
+     ],
+     [
+      "Jermaine Mcewen",
+      "2R"
+     ],
+     [
+      "Francis Manuleleua",
+      "2R"
+     ],
+     [
+      "Mat Croker",
+      "L"
+     ],
+     [
+      "Thomas Cant",
+      "B"
+     ],
+     [
+      "Cody Hopwood",
+      "B"
+     ],
+     [
+      "Lachlan Crouch",
+      "B"
+     ],
+     [
+      "Pasami Saulo",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kalyn Ponga",
+      "FB"
+     ],
+     [
+      "Dominic Young",
+      "W"
+     ],
+     [
+      "Dane Gagai",
+      "C"
+     ],
+     [
+      "Bradman Best",
+      "C"
+     ],
+     [
+      "Greg Marzhew",
+      "W"
+     ],
+     [
+      "Fletcher Sharpe",
+      "FE"
+     ],
+     [
+      "Sandon Smith",
+      "HB"
+     ],
+     [
+      "Tyson Frizell",
+      "FR"
+     ],
+     [
+      "Phoenix Crossland",
+      "HK"
+     ],
+     [
+      "Cody Hopwood",
+      "FR"
+     ],
+     [
+      "Jermaine Mcewen",
+      "2R"
+     ],
+     [
+      "Francis Manuleleua",
+      "2R"
+     ],
+     [
+      "Mat Croker",
+      "L"
+     ],
+     [
+      "Harrison Graham",
+      "B"
+     ],
+     [
+      "Lachlan Crouch",
+      "B"
+     ],
+     [
+      "Pasami Saulo",
+      "B"
+     ],
+     [
+      "Thomas Cant",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kalyn Ponga",
+      "FB"
+     ],
+     [
+      "Dominic Young",
+      "W"
+     ],
+     [
+      "Dane Gagai",
+      "C"
+     ],
+     [
+      "Bradman Best",
+      "C"
+     ],
+     [
+      "Greg Marzhew",
+      "W"
+     ],
+     [
+      "Fletcher Sharpe",
+      "FE"
+     ],
+     [
+      "Sandon Smith",
+      "HB"
+     ],
+     [
+      "Tyson Frizell",
+      "FR"
+     ],
+     [
+      "Phoenix Crossland",
+      "HK"
+     ],
+     [
+      "Cody Hopwood",
+      "FR"
+     ],
+     [
+      "Jermaine Mcewen",
+      "2R"
+     ],
+     [
+      "Francis Manuleleua",
+      "2R"
+     ],
+     [
+      "Mat Croker",
+      "L"
+     ],
+     [
+      "Harrison Graham",
+      "B"
+     ],
+     [
+      "Lachlan Crouch",
+      "B"
+     ],
+     [
+      "Pasami Saulo",
+      "B"
+     ],
+     [
+      "Dylan Lucas",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kalyn Ponga",
+      "FB"
+     ],
+     [
+      "Dominic Young",
+      "W"
+     ],
+     [
+      "Dane Gagai",
+      "C"
+     ],
+     [
+      "Bradman Best",
+      "C"
+     ],
+     [
+      "Greg Marzhew",
+      "W"
+     ],
+     [
+      "Fletcher Sharpe",
+      "FE"
+     ],
+     [
+      "Sandon Smith",
+      "HB"
+     ],
+     [
+      "Tyson Frizell",
+      "FR"
+     ],
+     [
+      "Phoenix Crossland",
+      "HK"
+     ],
+     [
+      "Cody Hopwood",
+      "FR"
+     ],
+     [
+      "Jermaine Mcewen",
+      "2R"
+     ],
+     [
+      "Francis Manuleleua",
+      "2R"
+     ],
+     [
+      "Mat Croker",
+      "L"
+     ],
+     [
+      "Harrison Graham",
+      "B"
+     ],
+     [
+      "Lachlan Crouch",
+      "B"
+     ],
+     [
+      "Pasami Saulo",
+      "B"
+     ],
+     [
+      "Dylan Lucas",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Kalyn Ponga",
+      "FB"
+     ],
+     [
+      "Dominic Young",
+      "W"
+     ],
+     [
+      "Dane Gagai",
+      "C"
+     ],
+     [
+      "Bradman Best",
+      "C"
+     ],
+     [
+      "Greg Marzhew",
+      "W"
+     ],
+     [
+      "Fletcher Sharpe",
+      "FE"
+     ],
+     [
+      "Sandon Smith",
+      "HB"
+     ],
+     [
+      "Tyson Frizell",
+      "FR"
+     ],
+     [
+      "Cody Hopwood",
+      "FR"
+     ],
+     [
+      "Jermaine Mcewen",
+      "2R"
+     ],
+     [
+      "Francis Manuleleua",
+      "2R"
+     ],
+     [
+      "Mat Croker",
+      "L"
+     ],
+     [
+      "Harrison Graham",
+      "B"
+     ],
+     [
+      "Lachlan Crouch",
+      "B"
+     ],
+     [
+      "Pasami Saulo",
+      "B"
+     ],
+     [
+      "Dylan Lucas",
+      "B"
+     ],
+     [
+      "Thomas Cant",
+      "HK"
+     ]
+    ]
+   ],
+   "last_date": "2026-10-04"
+  },
+  "NRL:north-queensland-cowboys": {
+   "games": [
+    [
+     [
+      "Scott Drinkwater",
+      "FB"
+     ],
+     [
+      "Braidon Burns",
+      "W"
+     ],
+     [
+      "Zac Laybutt",
+      "C"
+     ],
+     [
+      "Tom Chester",
+      "C"
+     ],
+     [
+      "Murray Taulagi",
+      "W"
+     ],
+     [
+      "Jake Clifford",
+      "FE"
+     ],
+     [
+      "Jaxon Purdue",
+      "HB"
+     ],
+     [
+      "Griffin Neame",
+      "FR"
+     ],
+     [
+      "Soni Luke",
+      "HK"
+     ],
+     [
+      "Jason Taumalolo",
+      "FR"
+     ],
+     [
+      "Heilum Luki",
+      "2R"
+     ],
+     [
+      "Kai O'Donnell",
+      "2R"
+     ],
+     [
+      "Reuben Cotter",
+      "L"
+     ],
+     [
+      "Ethan King",
+      "B"
+     ],
+     [
+      "Thomas Mikaele",
+      "B"
+     ],
+     [
+      "Coen Hess",
+      "B"
+     ],
+     [
+      "John Bateman",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Scott Drinkwater",
+      "FB"
+     ],
+     [
+      "Braidon Burns",
+      "W"
+     ],
+     [
+      "Zac Laybutt",
+      "C"
+     ],
+     [
+      "Tom Chester",
+      "C"
+     ],
+     [
+      "Murray Taulagi",
+      "W"
+     ],
+     [
+      "Jake Clifford",
+      "FE"
+     ],
+     [
+      "Jaxon Purdue",
+      "HB"
+     ],
+     [
+      "Griffin Neame",
+      "FR"
+     ],
+     [
+      "Reed Mahoney",
+      "HK"
+     ],
+     [
+      "Jason Taumalolo",
+      "FR"
+     ],
+     [
+      "Heilum Luki",
+      "2R"
+     ],
+     [
+      "Kai O'Donnell",
+      "2R"
+     ],
+     [
+      "Reuben Cotter",
+      "L"
+     ],
+     [
+      "Soni Luke",
+      "B"
+     ],
+     [
+      "Thomas Mikaele",
+      "B"
+     ],
+     [
+      "John Bateman",
+      "B"
+     ],
+     [
+      "Coen Hess",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Scott Drinkwater",
+      "FB"
+     ],
+     [
+      "Braidon Burns",
+      "W"
+     ],
+     [
+      "Jaxon Purdue",
+      "C"
+     ],
+     [
+      "Tom Chester",
+      "C"
+     ],
+     [
+      "Zac Laybutt",
+      "W"
+     ],
+     [
+      "Jake Clifford",
+      "FE"
+     ],
+     [
+      "Tom Dearden",
+      "HB"
+     ],
+     [
+      "Griffin Neame",
+      "FR"
+     ],
+     [
+      "Reed Mahoney",
+      "HK"
+     ],
+     [
+      "Jason Taumalolo",
+      "FR"
+     ],
+     [
+      "Heilum Luki",
+      "2R"
+     ],
+     [
+      "Jeremiah Nanai",
+      "2R"
+     ],
+     [
+      "Reuben Cotter",
+      "L"
+     ],
+     [
+      "Soni Luke",
+      "B"
+     ],
+     [
+      "Thomas Mikaele",
+      "B"
+     ],
+     [
+      "Coen Hess",
+      "B"
+     ],
+     [
+      "Ethan King",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Scott Drinkwater",
+      "FB"
+     ],
+     [
+      "Braidon Burns",
+      "W"
+     ],
+     [
+      "Jaxon Purdue",
+      "C"
+     ],
+     [
+      "Tom Chester",
+      "C"
+     ],
+     [
+      "Robert Derby",
+      "W"
+     ],
+     [
+      "Jake Clifford",
+      "FE"
+     ],
+     [
+      "Tom Dearden",
+      "HB"
+     ],
+     [
+      "Coen Hess",
+      "FR"
+     ],
+     [
+      "Reed Mahoney",
+      "HK"
+     ],
+     [
+      "Jason Taumalolo",
+      "FR"
+     ],
+     [
+      "Heilum Luki",
+      "2R"
+     ],
+     [
+      "John Bateman",
+      "2R"
+     ],
+     [
+      "Reuben Cotter",
+      "L"
+     ],
+     [
+      "Soni Luke",
+      "B"
+     ],
+     [
+      "Sam Mcintyre",
+      "B"
+     ],
+     [
+      "Thomas Mikaele",
+      "B"
+     ],
+     [
+      "Kaiden Lahrs",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Scott Drinkwater",
+      "FB"
+     ],
+     [
+      "Braidon Burns",
+      "W"
+     ],
+     [
+      "Jaxon Purdue",
+      "C"
+     ],
+     [
+      "Tom Chester",
+      "C"
+     ],
+     [
+      "Zac Laybutt",
+      "W"
+     ],
+     [
+      "Jake Clifford",
+      "FE"
+     ],
+     [
+      "Tom Dearden",
+      "HB"
+     ],
+     [
+      "Griffin Neame",
+      "FR"
+     ],
+     [
+      "Reed Mahoney",
+      "HK"
+     ],
+     [
+      "Jason Taumalolo",
+      "FR"
+     ],
+     [
+      "Heilum Luki",
+      "2R"
+     ],
+     [
+      "Jeremiah Nanai",
+      "B"
+     ],
+     [
+      "Reuben Cotter",
+      "L"
+     ],
+     [
+      "Soni Luke",
+      "B"
+     ],
+     [
+      "John Bateman",
+      "2R"
+     ],
+     [
+      "Coen Hess",
+      "B"
+     ],
+     [
+      "Sam Mcintyre",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-12"
+  },
+  "NRL:parramatta-eels": {
+   "games": [
+    [
+     [
+      "Isaiah Iongi",
+      "FB"
+     ],
+     [
+      "Brian Kelly",
+      "W"
+     ],
+     [
+      "Will Penisini",
+      "C"
+     ],
+     [
+      "Jordan Samrani",
+      "C"
+     ],
+     [
+      "Josh Addo-Carr",
+      "W"
+     ],
+     [
+      "Ronald Volkman",
+      "FE"
+     ],
+     [
+      "Mitchell Moses",
+      "HB"
+     ],
+     [
+      "Sam Tuivaiti",
+      "FR"
+     ],
+     [
+      "Tallyn Da Silva",
+      "B"
+     ],
+     [
+      "Luca Moretti",
+      "FR"
+     ],
+     [
+      "Jack Williams",
+      "2R"
+     ],
+     [
+      "Kitione Kautoga",
+      "2R"
+     ],
+     [
+      "Jack De Belin",
+      "L"
+     ],
+     [
+      "Saxon Pryke",
+      "B"
+     ],
+     [
+      "Junior Paulo",
+      "B"
+     ],
+     [
+      "Teancum Brown",
+      "B"
+     ],
+     [
+      "Ryley Smith",
+      "HK"
+     ]
+    ],
+    [
+     [
+      "Te Hurinui Twidle",
+      "FB"
+     ],
+     [
+      "Brian Kelly",
+      "W"
+     ],
+     [
+      "Will Penisini",
+      "C"
+     ],
+     [
+      "Jordan Samrani",
+      "C"
+     ],
+     [
+      "Josh Addo-Carr",
+      "W"
+     ],
+     [
+      "Ronald Volkman",
+      "FE"
+     ],
+     [
+      "Mitchell Moses",
+      "HB"
+     ],
+     [
+      "Luca Moretti",
+      "FR"
+     ],
+     [
+      "Tallyn Da Silva",
+      "HK"
+     ],
+     [
+      "Junior Paulo",
+      "FR"
+     ],
+     [
+      "Jack Williams",
+      "2R"
+     ],
+     [
+      "Kitione Kautoga",
+      "2R"
+     ],
+     [
+      "Dylan Walker",
+      "B"
+     ],
+     [
+      "Saxon Pryke",
+      "L"
+     ],
+     [
+      "Teancum Brown",
+      "B"
+     ],
+     [
+      "Sean Russell",
+      "B"
+     ],
+     [
+      "Harrison Edwards",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Te Hurinui Twidle",
+      "C"
+     ],
+     [
+      "Brian Kelly",
+      "W"
+     ],
+     [
+      "Will Penisini",
+      "C"
+     ],
+     [
+      "Josh Addo-Carr",
+      "W"
+     ],
+     [
+      "Ronald Volkman",
+      "FE"
+     ],
+     [
+      "Mitchell Moses",
+      "HB"
+     ],
+     [
+      "Luca Moretti",
+      "FR"
+     ],
+     [
+      "Tallyn Da Silva",
+      "HK"
+     ],
+     [
+      "Junior Paulo",
+      "FR"
+     ],
+     [
+      "Jack Williams",
+      "2R"
+     ],
+     [
+      "Kitione Kautoga",
+      "2R"
+     ],
+     [
+      "Harrison Edwards",
+      "B"
+     ],
+     [
+      "Saxon Pryke",
+      "L"
+     ],
+     [
+      "Teancum Brown",
+      "B"
+     ],
+     [
+      "Jezaiah Funa-Iuta",
+      "B"
+     ],
+     [
+      "Sean Russell",
+      "FB"
+     ],
+     [
+      "Kelma Tuilagi",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Te Hurinui Twidle",
+      "FB"
+     ],
+     [
+      "Brian Kelly",
+      "W"
+     ],
+     [
+      "Will Penisini",
+      "C"
+     ],
+     [
+      "Sean Russell",
+      "C"
+     ],
+     [
+      "Josh Addo-Carr",
+      "W"
+     ],
+     [
+      "Ronald Volkman",
+      "FE"
+     ],
+     [
+      "Mitchell Moses",
+      "HB"
+     ],
+     [
+      "Luca Moretti",
+      "FR"
+     ],
+     [
+      "Tallyn Da Silva",
+      "HK"
+     ],
+     [
+      "Junior Paulo",
+      "FR"
+     ],
+     [
+      "Jack Williams",
+      "2R"
+     ],
+     [
+      "Kitione Kautoga",
+      "2R"
+     ],
+     [
+      "Saxon Pryke",
+      "L"
+     ],
+     [
+      "Harrison Edwards",
+      "B"
+     ],
+     [
+      "Ryda Talagi",
+      "B"
+     ],
+     [
+      "Teancum Brown",
+      "B"
+     ],
+     [
+      "Dylan Walker",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Brian Kelly",
+      "W"
+     ],
+     [
+      "Will Penisini",
+      "C"
+     ],
+     [
+      "Jordan Samrani",
+      "C"
+     ],
+     [
+      "Josh Addo-Carr",
+      "W"
+     ],
+     [
+      "Ronald Volkman",
+      "FE"
+     ],
+     [
+      "Mitchell Moses",
+      "HB"
+     ],
+     [
+      "Luca Moretti",
+      "FR"
+     ],
+     [
+      "Tallyn Da Silva",
+      "HK"
+     ],
+     [
+      "Junior Paulo",
+      "FR"
+     ],
+     [
+      "Jack Williams",
+      "2R"
+     ],
+     [
+      "Kitione Kautoga",
+      "2R"
+     ],
+     [
+      "Saxon Pryke",
+      "L"
+     ],
+     [
+      "Harrison Edwards",
+      "B"
+     ],
+     [
+      "Jack De Belin",
+      "B"
+     ],
+     [
+      "Teancum Brown",
+      "B"
+     ],
+     [
+      "Dylan Walker",
+      "B"
+     ],
+     [
+      "Sean Russell",
+      "FB"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-06"
+  },
+  "NRL:penrith-panthers": {
+   "games": [
+    [
+     [
+      "Dylan Edwards",
+      "FB"
+     ],
+     [
+      "Thomas Jenkins",
+      "W"
+     ],
+     [
+      "Izack Tago",
+      "C"
+     ],
+     [
+      "Casey Mclean",
+      "C"
+     ],
+     [
+      "Brian To'O",
+      "W"
+     ],
+     [
+      "Jack Cogger",
+      "FE"
+     ],
+     [
+      "Nathan Cleary",
+      "HB"
+     ],
+     [
+      "Moses Leota",
+      "FR"
+     ],
+     [
+      "Freddy Lussick",
+      "HK"
+     ],
+     [
+      "Liam Henry",
+      "FR"
+     ],
+     [
+      "Isaiah Papali'I",
+      "2R"
+     ],
+     [
+      "Liam Martin",
+      "2R"
+     ],
+     [
+      "Lindsay Smith",
+      "L"
+     ],
+     [
+      "Billy Scott",
+      "B"
+     ],
+     [
+      "Scott Sorensen",
+      "B"
+     ],
+     [
+      "Billy Phillips",
+      "B"
+     ],
+     [
+      "Luke Garner",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Dylan Edwards",
+      "FB"
+     ],
+     [
+      "Thomas Jenkins",
+      "W"
+     ],
+     [
+      "Izack Tago",
+      "C"
+     ],
+     [
+      "Casey Mclean",
+      "C"
+     ],
+     [
+      "Brian To'O",
+      "W"
+     ],
+     [
+      "Jack Cole",
+      "FE"
+     ],
+     [
+      "Nathan Cleary",
+      "HB"
+     ],
+     [
+      "Moses Leota",
+      "FR"
+     ],
+     [
+      "Freddy Lussick",
+      "HK"
+     ],
+     [
+      "Liam Henry",
+      "FR"
+     ],
+     [
+      "Isaiah Papali'I",
+      "2R"
+     ],
+     [
+      "Liam Martin",
+      "2R"
+     ],
+     [
+      "Lindsay Smith",
+      "L"
+     ],
+     [
+      "Billy Scott",
+      "B"
+     ],
+     [
+      "Scott Sorensen",
+      "B"
+     ],
+     [
+      "Luke Garner",
+      "B"
+     ],
+     [
+      "Billy Phillips",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Dylan Edwards",
+      "FB"
+     ],
+     [
+      "Thomas Jenkins",
+      "W"
+     ],
+     [
+      "Luke Garner",
+      "C"
+     ],
+     [
+      "Casey Mclean",
+      "C"
+     ],
+     [
+      "Brian To'O",
+      "W"
+     ],
+     [
+      "Jack Cole",
+      "FE"
+     ],
+     [
+      "Nathan Cleary",
+      "HB"
+     ],
+     [
+      "Moses Leota",
+      "FR"
+     ],
+     [
+      "Mitch Kenny",
+      "HK"
+     ],
+     [
+      "Liam Henry",
+      "FR"
+     ],
+     [
+      "Isaiah Papali'I",
+      "2R"
+     ],
+     [
+      "Liam Martin",
+      "2R"
+     ],
+     [
+      "Lindsay Smith",
+      "L"
+     ],
+     [
+      "Luron Patea",
+      "B"
+     ],
+     [
+      "Billy Phillips",
+      "B"
+     ],
+     [
+      "Billy Scott",
+      "B"
+     ],
+     [
+      "Isaah Yeo",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Dylan Edwards",
+      "FB"
+     ],
+     [
+      "Thomas Jenkins",
+      "W"
+     ],
+     [
+      "Casey Mclean",
+      "C"
+     ],
+     [
+      "Brian To'O",
+      "W"
+     ],
+     [
+      "Jack Cole",
+      "FE"
+     ],
+     [
+      "Nathan Cleary",
+      "HB"
+     ],
+     [
+      "Moses Leota",
+      "FR"
+     ],
+     [
+      "Mitch Kenny",
+      "HK"
+     ],
+     [
+      "Lindsay Smith",
+      "L"
+     ],
+     [
+      "Isaiah Papali'I",
+      "2R"
+     ],
+     [
+      "Liam Martin",
+      "2R"
+     ],
+     [
+      "Isaah Yeo",
+      "B"
+     ],
+     [
+      "Scott Sorensen",
+      "B"
+     ],
+     [
+      "Liam Henry",
+      "FR"
+     ],
+     [
+      "Billy Phillips",
+      "B"
+     ],
+     [
+      "Blaize Talagi",
+      "C"
+     ],
+     [
+      "Billy Scott",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Dylan Edwards",
+      "FB"
+     ],
+     [
+      "Thomas Jenkins",
+      "W"
+     ],
+     [
+      "Blaize Talagi",
+      "C"
+     ],
+     [
+      "Casey Mclean",
+      "C"
+     ],
+     [
+      "Brian To'O",
+      "W"
+     ],
+     [
+      "Jack Cole",
+      "FE"
+     ],
+     [
+      "Nathan Cleary",
+      "B"
+     ],
+     [
+      "Moses Leota",
+      "FR"
+     ],
+     [
+      "Mitch Kenny",
+      "HK"
+     ],
+     [
+      "Lindsay Smith",
+      "B"
+     ],
+     [
+      "Isaiah Papali'I",
+      "B"
+     ],
+     [
+      "Liam Martin",
+      "2R"
+     ],
+     [
+      "Isaah Yeo",
+      "L"
+     ],
+     [
+      "Jack Cogger",
+      "HB"
+     ],
+     [
+      "Scott Sorensen",
+      "2R"
+     ],
+     [
+      "Liam Henry",
+      "FR"
+     ],
+     [
+      "Billy Phillips",
+      "B"
+     ],
+     [
+      "Luke Garner",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-27"
+  },
+  "NRL:south-sydney-rabbitohs": {
+   "games": [
+    [
+     [
+      "Matt Dufty",
+      "FB"
+     ],
+     [
+      "Alex Johnston",
+      "W"
+     ],
+     [
+      "Tallis Duncan",
+      "C"
+     ],
+     [
+      "Jack Wighton",
+      "C"
+     ],
+     [
+      "Campbell Graham",
+      "W"
+     ],
+     [
+      "Cody Walker",
+      "FE"
+     ],
+     [
+      "Jayden Sullivan",
+      "HB"
+     ],
+     [
+      "Tevita Tatola",
+      "FR"
+     ],
+     [
+      "Brandon Smith",
+      "HK"
+     ],
+     [
+      "Keaon Koloamatangi",
+      "FR"
+     ],
+     [
+      "David Fifita",
+      "2R"
+     ],
+     [
+      "Adam Elliott",
+      "2R"
+     ],
+     [
+      "Cameron Murray",
+      "L"
+     ],
+     [
+      "Lachlan Hubner",
+      "B"
+     ],
+     [
+      "Sean Keppie",
+      "B"
+     ],
+     [
+      "Euan Aitken",
+      "B"
+     ],
+     [
+      "Peter Mamouzelos",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Matt Dufty",
+      "FB"
+     ],
+     [
+      "Alex Johnston",
+      "W"
+     ],
+     [
+      "Tallis Duncan",
+      "C"
+     ],
+     [
+      "Jack Wighton",
+      "C"
+     ],
+     [
+      "Campbell Graham",
+      "W"
+     ],
+     [
+      "Cody Walker",
+      "FE"
+     ],
+     [
+      "Jayden Sullivan",
+      "HB"
+     ],
+     [
+      "Tevita Tatola",
+      "FR"
+     ],
+     [
+      "Brandon Smith",
+      "HK"
+     ],
+     [
+      "Keaon Koloamatangi",
+      "FR"
+     ],
+     [
+      "David Fifita",
+      "2R"
+     ],
+     [
+      "Euan Aitken",
+      "2R"
+     ],
+     [
+      "Cameron Murray",
+      "L"
+     ],
+     [
+      "Lachlan Hubner",
+      "B"
+     ],
+     [
+      "Sean Keppie",
+      "B"
+     ],
+     [
+      "Peter Mamouzelos",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Matt Dufty",
+      "FB"
+     ],
+     [
+      "Alex Johnston",
+      "W"
+     ],
+     [
+      "Tallis Duncan",
+      "C"
+     ],
+     [
+      "Jack Wighton",
+      "C"
+     ],
+     [
+      "Campbell Graham",
+      "W"
+     ],
+     [
+      "Cody Walker",
+      "FE"
+     ],
+     [
+      "Jayden Sullivan",
+      "HB"
+     ],
+     [
+      "Tevita Tatola",
+      "FR"
+     ],
+     [
+      "Brandon Smith",
+      "HK"
+     ],
+     [
+      "Keaon Koloamatangi",
+      "FR"
+     ],
+     [
+      "David Fifita",
+      "2R"
+     ],
+     [
+      "Euan Aitken",
+      "2R"
+     ],
+     [
+      "Cameron Murray",
+      "B"
+     ],
+     [
+      "Lachlan Hubner",
+      "B"
+     ],
+     [
+      "Sean Keppie",
+      "B"
+     ],
+     [
+      "Jamie Humphreys",
+      "B"
+     ],
+     [
+      "Latrell Mitchell",
+      "B"
+     ],
+     [
+      "Jai Arrow",
+      "L"
+     ]
+    ],
+    [
+     [
+      "Jye Gray",
+      "FB"
+     ],
+     [
+      "Alex Johnston",
+      "W"
+     ],
+     [
+      "Latrell Mitchell",
+      "C"
+     ],
+     [
+      "Jack Wighton",
+      "C"
+     ],
+     [
+      "Campbell Graham",
+      "W"
+     ],
+     [
+      "Cody Walker",
+      "B"
+     ],
+     [
+      "Jayden Sullivan",
+      "HB"
+     ],
+     [
+      "Tevita Tatola",
+      "FR"
+     ],
+     [
+      "Brandon Smith",
+      "HK"
+     ],
+     [
+      "Keaon Koloamatangi",
+      "FR"
+     ],
+     [
+      "David Fifita",
+      "2R"
+     ],
+     [
+      "Adam Elliott",
+      "2R"
+     ],
+     [
+      "Cameron Murray",
+      "L"
+     ],
+     [
+      "Lachlan Hubner",
+      "B"
+     ],
+     [
+      "Sean Keppie",
+      "B"
+     ],
+     [
+      "Jamie Humphreys",
+      "B"
+     ],
+     [
+      "Euan Aitken",
+      "B"
+     ],
+     [
+      "Jai Arrow",
+      "FE"
+     ]
+    ],
+    [
+     [
+      "Matt Dufty",
+      "FB"
+     ],
+     [
+      "Alex Johnston",
+      "W"
+     ],
+     [
+      "Latrell Mitchell",
+      "C"
+     ],
+     [
+      "Jack Wighton",
+      "C"
+     ],
+     [
+      "Campbell Graham",
+      "W"
+     ],
+     [
+      "Cody Walker",
+      "FE"
+     ],
+     [
+      "Jayden Sullivan",
+      "HB"
+     ],
+     [
+      "Tevita Tatola",
+      "FR"
+     ],
+     [
+      "Brandon Smith",
+      "HK"
+     ],
+     [
+      "Keaon Koloamatangi",
+      "FR"
+     ],
+     [
+      "David Fifita",
+      "2R"
+     ],
+     [
+      "Tallis Duncan",
+      "2R"
+     ],
+     [
+      "Cameron Murray",
+      "L"
+     ],
+     [
+      "Jye Gray",
+      "B"
+     ],
+     [
+      "Lachlan Hubner",
+      "B"
+     ],
+     [
+      "Sean Keppie",
+      "B"
+     ],
+     [
+      "Jamie Humphreys",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-11"
+  },
+  "NRL:st-george-illawarra-dragons": {
+   "games": [
+    [
+     [
+      "Clinton Gutherson",
+      "FB"
+     ],
+     [
+      "Setu Tu",
+      "B"
+     ],
+     [
+      "Moses Suli",
+      "C"
+     ],
+     [
+      "Valentine Holmes",
+      "C"
+     ],
+     [
+      "Tyrell Sloan",
+      "W"
+     ],
+     [
+      "Lyhkan King-Togia",
+      "FE"
+     ],
+     [
+      "Kyle Flanagan",
+      "HB"
+     ],
+     [
+      "Loko Jnr Pasifiki Tonga",
+      "FR"
+     ],
+     [
+      "Emre Guler",
+      "FR"
+     ],
+     [
+      "Dylan Egan",
+      "2R"
+     ],
+     [
+      "Hamish Stewart",
+      "2R"
+     ],
+     [
+      "Ryan Couchman",
+      "L"
+     ],
+     [
+      "Jacob Liddle",
+      "HK"
+     ],
+     [
+      "Jacob Halangahu",
+      "B"
+     ],
+     [
+      "Jacob Webster",
+      "B"
+     ],
+     [
+      "Mathew Feagai",
+      "W"
+     ]
+    ],
+    [
+     [
+      "Moses Suli",
+      "C"
+     ],
+     [
+      "Valentine Holmes",
+      "C"
+     ],
+     [
+      "Tyrell Sloan",
+      "W"
+     ],
+     [
+      "Lyhkan King-Togia",
+      "FE"
+     ],
+     [
+      "Kyle Flanagan",
+      "HB"
+     ],
+     [
+      "Loko Jnr Pasifiki Tonga",
+      "FR"
+     ],
+     [
+      "Damien Cook",
+      "B"
+     ],
+     [
+      "Emre Guler",
+      "FR"
+     ],
+     [
+      "Dylan Egan",
+      "2R"
+     ],
+     [
+      "Hamish Stewart",
+      "2R"
+     ],
+     [
+      "Ryan Couchman",
+      "L"
+     ],
+     [
+      "Jacob Liddle",
+      "HK"
+     ],
+     [
+      "Toby Couchman",
+      "B"
+     ],
+     [
+      "Jacob Halangahu",
+      "B"
+     ],
+     [
+      "Jacob Webster",
+      "B"
+     ],
+     [
+      "Daniel Atkinson",
+      "W"
+     ],
+     [
+      "Mathew Feagai",
+      "FB"
+     ]
+    ],
+    [
+     [
+      "Daniel Atkinson",
+      "FB"
+     ],
+     [
+      "Mathew Feagai",
+      "W"
+     ],
+     [
+      "Moses Suli",
+      "C"
+     ],
+     [
+      "Valentine Holmes",
+      "C"
+     ],
+     [
+      "Tyrell Sloan",
+      "W"
+     ],
+     [
+      "Lyhkan King-Togia",
+      "FE"
+     ],
+     [
+      "Kyle Flanagan",
+      "HB"
+     ],
+     [
+      "Loko Jnr Pasifiki Tonga",
+      "FR"
+     ],
+     [
+      "Jacob Liddle",
+      "HK"
+     ],
+     [
+      "Dylan Egan",
+      "2R"
+     ],
+     [
+      "Hamish Stewart",
+      "2R"
+     ],
+     [
+      "Ryan Couchman",
+      "L"
+     ],
+     [
+      "Damien Cook",
+      "B"
+     ],
+     [
+      "Toby Couchman",
+      "FR"
+     ],
+     [
+      "Jacob Halangahu",
+      "B"
+     ],
+     [
+      "Jacob Webster",
+      "B"
+     ],
+     [
+      "Josh Kerr",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Daniel Atkinson",
+      "FB"
+     ],
+     [
+      "Mathew Feagai",
+      "W"
+     ],
+     [
+      "Moses Suli",
+      "C"
+     ],
+     [
+      "Valentine Holmes",
+      "C"
+     ],
+     [
+      "Tyrell Sloan",
+      "W"
+     ],
+     [
+      "Lyhkan King-Togia",
+      "FE"
+     ],
+     [
+      "Kyle Flanagan",
+      "HB"
+     ],
+     [
+      "Loko Jnr Pasifiki Tonga",
+      "FR"
+     ],
+     [
+      "Damien Cook",
+      "HK"
+     ],
+     [
+      "Toby Couchman",
+      "FR"
+     ],
+     [
+      "Dylan Egan",
+      "2R"
+     ],
+     [
+      "Hamish Stewart",
+      "2R"
+     ],
+     [
+      "Ryan Couchman",
+      "L"
+     ],
+     [
+      "Connor Muhleisen",
+      "B"
+     ],
+     [
+      "Josh Kerr",
+      "B"
+     ],
+     [
+      "Jacob Webster",
+      "B"
+     ],
+     [
+      "Blake Lawrie",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Daniel Atkinson",
+      "FB"
+     ],
+     [
+      "Mathew Feagai",
+      "W"
+     ],
+     [
+      "Moses Suli",
+      "C"
+     ],
+     [
+      "Valentine Holmes",
+      "C"
+     ],
+     [
+      "Tyrell Sloan",
+      "W"
+     ],
+     [
+      "Lyhkan King-Togia",
+      "FE"
+     ],
+     [
+      "Kyle Flanagan",
+      "HB"
+     ],
+     [
+      "Toby Couchman",
+      "FR"
+     ],
+     [
+      "Damien Cook",
+      "HK"
+     ],
+     [
+      "Blake Lawrie",
+      "FR"
+     ],
+     [
+      "Dylan Egan",
+      "2R"
+     ],
+     [
+      "Hamish Stewart",
+      "2R"
+     ],
+     [
+      "Loko Jnr Pasifiki Tonga",
+      "L"
+     ],
+     [
+      "Connor Muhleisen",
+      "B"
+     ],
+     [
+      "Ryan Couchman",
+      "B"
+     ],
+     [
+      "Jacob Webster",
+      "B"
+     ],
+     [
+      "Setu Tu",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-06"
+  },
+  "NRL:sydney-roosters": {
+   "games": [
+    [
+     [
+      "Cody Ramsey",
+      "FB"
+     ],
+     [
+      "Daniel Tupou",
+      "W"
+     ],
+     [
+      "Junior Pauga",
+      "C"
+     ],
+     [
+      "Tommy Talau",
+      "C"
+     ],
+     [
+      "Rex Bassingthwaighte",
+      "W"
+     ],
+     [
+      "Reece Foley",
+      "FE"
+     ],
+     [
+      "Toby Rodwell",
+      "HB"
+     ],
+     [
+      "Spencer Leniu",
+      "FR"
+     ],
+     [
+      "Benaiah Ioelu",
+      "HK"
+     ],
+     [
+      "Salesi Foketi",
+      "2R"
+     ],
+     [
+      "Egan Butcher",
+      "2R"
+     ],
+     [
+      "Connor Watson",
+      "L"
+     ],
+     [
+      "Tom Rodwell",
+      "B"
+     ],
+     [
+      "Taylor Losalu",
+      "FR"
+     ],
+     [
+      "De La Salle Va'A",
+      "B"
+     ],
+     [
+      "Aston Warwick",
+      "B"
+     ],
+     [
+      "Hayden Barton",
+      "B"
+     ]
+    ],
+    [
+     [
+      "James Tedesco",
+      "FB"
+     ],
+     [
+      "Daniel Tupou",
+      "W"
+     ],
+     [
+      "Billy Smith",
+      "C"
+     ],
+     [
+      "Robert Toia",
+      "C"
+     ],
+     [
+      "Mark Nawaqanitawase",
+      "W"
+     ],
+     [
+      "Hugo Savala",
+      "FE"
+     ],
+     [
+      "Daly Cherry-Evans",
+      "HB"
+     ],
+     [
+      "Naufahu Whyte",
+      "FR"
+     ],
+     [
+      "Reece Robson",
+      "HK"
+     ],
+     [
+      "Lindsay Collins",
+      "FR"
+     ],
+     [
+      "Salesi Foketi",
+      "B"
+     ],
+     [
+      "Siua Wong",
+      "2R"
+     ],
+     [
+      "Victor Radley",
+      "L"
+     ],
+     [
+      "Connor Watson",
+      "B"
+     ],
+     [
+      "Spencer Leniu",
+      "B"
+     ],
+     [
+      "Nat Butcher",
+      "B"
+     ],
+     [
+      "Egan Butcher",
+      "2R"
+     ]
+    ],
+    [
+     [
+      "James Tedesco",
+      "FB"
+     ],
+     [
+      "Daniel Tupou",
+      "W"
+     ],
+     [
+      "Billy Smith",
+      "C"
+     ],
+     [
+      "Robert Toia",
+      "C"
+     ],
+     [
+      "Mark Nawaqanitawase",
+      "W"
+     ],
+     [
+      "Hugo Savala",
+      "FE"
+     ],
+     [
+      "Daly Cherry-Evans",
+      "HB"
+     ],
+     [
+      "Naufahu Whyte",
+      "FR"
+     ],
+     [
+      "Reece Robson",
+      "HK"
+     ],
+     [
+      "Lindsay Collins",
+      "FR"
+     ],
+     [
+      "Salesi Foketi",
+      "2R"
+     ],
+     [
+      "Siua Wong",
+      "2R"
+     ],
+     [
+      "Victor Radley",
+      "L"
+     ],
+     [
+      "Connor Watson",
+      "B"
+     ],
+     [
+      "Spencer Leniu",
+      "B"
+     ],
+     [
+      "Nat Butcher",
+      "B"
+     ],
+     [
+      "Angus Crichton",
+      "B"
+     ]
+    ],
+    [
+     [
+      "James Tedesco",
+      "FB"
+     ],
+     [
+      "Daniel Tupou",
+      "W"
+     ],
+     [
+      "Billy Smith",
+      "C"
+     ],
+     [
+      "Robert Toia",
+      "C"
+     ],
+     [
+      "Mark Nawaqanitawase",
+      "W"
+     ],
+     [
+      "Daly Cherry-Evans",
+      "FE"
+     ],
+     [
+      "Sam Walker",
+      "HB"
+     ],
+     [
+      "Naufahu Whyte",
+      "FR"
+     ],
+     [
+      "Reece Robson",
+      "HK"
+     ],
+     [
+      "Lindsay Collins",
+      "FR"
+     ],
+     [
+      "Salesi Foketi",
+      "2R"
+     ],
+     [
+      "Siua Wong",
+      "2R"
+     ],
+     [
+      "Victor Radley",
+      "L"
+     ],
+     [
+      "Connor Watson",
+      "B"
+     ],
+     [
+      "Angus Crichton",
+      "B"
+     ],
+     [
+      "Nat Butcher",
+      "B"
+     ],
+     [
+      "Hugo Savala",
+      "B"
+     ]
+    ],
+    [
+     [
+      "James Tedesco",
+      "FB"
+     ],
+     [
+      "Daniel Tupou",
+      "W"
+     ],
+     [
+      "Billy Smith",
+      "C"
+     ],
+     [
+      "Robert Toia",
+      "C"
+     ],
+     [
+      "Mark Nawaqanitawase",
+      "W"
+     ],
+     [
+      "Daly Cherry-Evans",
+      "FE"
+     ],
+     [
+      "Sam Walker",
+      "HB"
+     ],
+     [
+      "Naufahu Whyte",
+      "FR"
+     ],
+     [
+      "Reece Robson",
+      "HK"
+     ],
+     [
+      "Lindsay Collins",
+      "FR"
+     ],
+     [
+      "Salesi Foketi",
+      "2R"
+     ],
+     [
+      "Siua Wong",
+      "2R"
+     ],
+     [
+      "Victor Radley",
+      "L"
+     ],
+     [
+      "Angus Crichton",
+      "B"
+     ],
+     [
+      "Nat Butcher",
+      "B"
+     ],
+     [
+      "Spencer Leniu",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-10-04"
+  },
+  "NRL:warriors": {
+   "games": [
+    [
+     [
+      "Taine Tuaupiki",
+      "FB"
+     ],
+     [
+      "Dallin Watene-Zelezniak",
+      "W"
+     ],
+     [
+      "Leka Halasima",
+      "C"
+     ],
+     [
+      "Alofiana Khan-Pereira",
+      "W"
+     ],
+     [
+      "Luke Hanson",
+      "FE"
+     ],
+     [
+      "Chanel Harris-Tavita",
+      "HB"
+     ],
+     [
+      "James Fisher-Harris",
+      "FR"
+     ],
+     [
+      "Wayde Egan",
+      "HK"
+     ],
+     [
+      "Mitchell Barnett",
+      "FR"
+     ],
+     [
+      "Kurt Capewell",
+      "2R"
+     ],
+     [
+      "Jacob Laban",
+      "2R"
+     ],
+     [
+      "Erin Clark",
+      "L"
+     ],
+     [
+      "Samuel Healey",
+      "B"
+     ],
+     [
+      "Tanner Stowers-Smith",
+      "B"
+     ],
+     [
+      "Demitric Vaimauga",
+      "B"
+     ],
+     [
+      "Eddie Ieremia-Toeava",
+      "B"
+     ],
+     [
+      "Adam Pompey",
+      "C"
+     ]
+    ],
+    [
+     [
+      "Taine Tuaupiki",
+      "FB"
+     ],
+     [
+      "Luke Laulilii",
+      "W"
+     ],
+     [
+      "Ali Leiataua",
+      "C"
+     ],
+     [
+      "Leka Halasima",
+      "C"
+     ],
+     [
+      "Alofiana Khan-Pereira",
+      "W"
+     ],
+     [
+      "James Fisher-Harris",
+      "FR"
+     ],
+     [
+      "Wayde Egan",
+      "HK"
+     ],
+     [
+      "Mitchell Barnett",
+      "FR"
+     ],
+     [
+      "Kurt Capewell",
+      "2R"
+     ],
+     [
+      "Jacob Laban",
+      "2R"
+     ],
+     [
+      "Erin Clark",
+      "L"
+     ],
+     [
+      "Samuel Healey",
+      "B"
+     ],
+     [
+      "Tanner Stowers-Smith",
+      "B"
+     ],
+     [
+      "Demitric Vaimauga",
+      "B"
+     ],
+     [
+      "Eddie Ieremia-Toeava",
+      "B"
+     ],
+     [
+      "Adam Pompey",
+      "B"
+     ],
+     [
+      "Luke Hanson",
+      "FE"
+     ],
+     [
+      "Jett Cleary",
+      "HB"
+     ]
+    ],
+    [
+     [
+      "Charnze Nicoll-Klokstad",
+      "W"
+     ],
+     [
+      "Adam Pompey",
+      "C"
+     ],
+     [
+      "Ali Leiataua",
+      "C"
+     ],
+     [
+      "Alofiana Khan-Pereira",
+      "W"
+     ],
+     [
+      "Chanel Harris-Tavita",
+      "FE"
+     ],
+     [
+      "Te Maire Martin",
+      "HB"
+     ],
+     [
+      "James Fisher-Harris",
+      "FR"
+     ],
+     [
+      "Samuel Healey",
+      "HK"
+     ],
+     [
+      "Mitchell Barnett",
+      "FR"
+     ],
+     [
+      "Eddie Ieremia-Toeava",
+      "2R"
+     ],
+     [
+      "Jacob Laban",
+      "2R"
+     ],
+     [
+      "Erin Clark",
+      "L"
+     ],
+     [
+      "Makaia Tafua",
+      "B"
+     ],
+     [
+      "Tanner Stowers-Smith",
+      "B"
+     ],
+     [
+      "Demitric Vaimauga",
+      "B"
+     ],
+     [
+      "Morgan Gannon",
+      "B"
+     ],
+     [
+      "Taine Tuaupiki",
+      "FB"
+     ]
+    ],
+    [
+     [
+      "Taine Tuaupiki",
+      "FB"
+     ],
+     [
+      "Charnze Nicoll-Klokstad",
+      "W"
+     ],
+     [
+      "Ali Leiataua",
+      "C"
+     ],
+     [
+      "Alofiana Khan-Pereira",
+      "W"
+     ],
+     [
+      "Chanel Harris-Tavita",
+      "FE"
+     ],
+     [
+      "Te Maire Martin",
+      "HB"
+     ],
+     [
+      "James Fisher-Harris",
+      "FR"
+     ],
+     [
+      "Wayde Egan",
+      "HK"
+     ],
+     [
+      "Mitchell Barnett",
+      "FR"
+     ],
+     [
+      "Kurt Capewell",
+      "2R"
+     ],
+     [
+      "Jacob Laban",
+      "2R"
+     ],
+     [
+      "Erin Clark",
+      "L"
+     ],
+     [
+      "Samuel Healey",
+      "B"
+     ],
+     [
+      "Tanner Stowers-Smith",
+      "B"
+     ],
+     [
+      "Demitric Vaimauga",
+      "B"
+     ],
+     [
+      "Jackson Ford",
+      "B"
+     ],
+     [
+      "Adam Pompey",
+      "C"
+     ]
+    ],
+    [
+     [
+      "Taine Tuaupiki",
+      "FB"
+     ],
+     [
+      "Charnze Nicoll-Klokstad",
+      "W"
+     ],
+     [
+      "Ali Leiataua",
+      "C"
+     ],
+     [
+      "Alofiana Khan-Pereira",
+      "B"
+     ],
+     [
+      "Chanel Harris-Tavita",
+      "FE"
+     ],
+     [
+      "Te Maire Martin",
+      "HB"
+     ],
+     [
+      "James Fisher-Harris",
+      "FR"
+     ],
+     [
+      "Wayde Egan",
+      "HK"
+     ],
+     [
+      "Mitchell Barnett",
+      "FR"
+     ],
+     [
+      "Kurt Capewell",
+      "2R"
+     ],
+     [
+      "Jacob Laban",
+      "2R"
+     ],
+     [
+      "Erin Clark",
+      "L"
+     ],
+     [
+      "Tanner Stowers-Smith",
+      "B"
+     ],
+     [
+      "Demitric Vaimauga",
+      "B"
+     ],
+     [
+      "Eddie Ieremia-Toeava",
+      "B"
+     ],
+     [
+      "Leka Halasima",
+      "C"
+     ],
+     [
+      "Dallin Watene-Zelezniak",
+      "W"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-20"
+  },
+  "NRL:wests-tigers": {
+   "games": [
+    [
+     [
+      "Jahream Bula",
+      "FB"
+     ],
+     [
+      "Junior Tupou",
+      "W"
+     ],
+     [
+      "Heamasi Makasini",
+      "C"
+     ],
+     [
+      "Patrick Herbert",
+      "C"
+     ],
+     [
+      "Sunia Turuva",
+      "W"
+     ],
+     [
+      "Jarome Luai",
+      "FE"
+     ],
+     [
+      "Adam Doueihi",
+      "HB"
+     ],
+     [
+      "Terrell May",
+      "FR"
+     ],
+     [
+      "Apisai Koroisau",
+      "HK"
+     ],
+     [
+      "Fonua Pole",
+      "B"
+     ],
+     [
+      "Samuela Fainu",
+      "2R"
+     ],
+     [
+      "Sione Fainu",
+      "2R"
+     ],
+     [
+      "Alex Twal",
+      "L"
+     ],
+     [
+      "Charlie Murray",
+      "B"
+     ],
+     [
+      "Alex Seyfarth",
+      "FR"
+     ],
+     [
+      "Tony Sukkar",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Jahream Bula",
+      "FB"
+     ],
+     [
+      "Junior Tupou",
+      "W"
+     ],
+     [
+      "Solomone Saukuru",
+      "C"
+     ],
+     [
+      "Patrick Herbert",
+      "C"
+     ],
+     [
+      "Sunia Turuva",
+      "W"
+     ],
+     [
+      "Jarome Luai",
+      "FE"
+     ],
+     [
+      "Adam Doueihi",
+      "HB"
+     ],
+     [
+      "Terrell May",
+      "FR"
+     ],
+     [
+      "Apisai Koroisau",
+      "HK"
+     ],
+     [
+      "Fonua Pole",
+      "FR"
+     ],
+     [
+      "Samuela Fainu",
+      "2R"
+     ],
+     [
+      "Tony Sukkar",
+      "2R"
+     ],
+     [
+      "Heath Mason",
+      "B"
+     ],
+     [
+      "Sione Fainu",
+      "L"
+     ],
+     [
+      "Alex Seyfarth",
+      "B"
+     ],
+     [
+      "Bunty Afoa",
+      "B"
+     ],
+     [
+      "Faaletino Tavana",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Jahream Bula",
+      "FB"
+     ],
+     [
+      "Junior Tupou",
+      "W"
+     ],
+     [
+      "Solomone Saukuru",
+      "C"
+     ],
+     [
+      "Patrick Herbert",
+      "C"
+     ],
+     [
+      "Jeral Skelton",
+      "W"
+     ],
+     [
+      "Jarome Luai",
+      "FE"
+     ],
+     [
+      "Jock Madden",
+      "HB"
+     ],
+     [
+      "Terrell May",
+      "B"
+     ],
+     [
+      "Apisai Koroisau",
+      "HK"
+     ],
+     [
+      "Fonua Pole",
+      "FR"
+     ],
+     [
+      "Samuela Fainu",
+      "2R"
+     ],
+     [
+      "Tony Sukkar",
+      "2R"
+     ],
+     [
+      "Alex Twal",
+      "L"
+     ],
+     [
+      "Sione Fainu",
+      "B"
+     ],
+     [
+      "Alex Seyfarth",
+      "FR"
+     ],
+     [
+      "Bunty Afoa",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Jahream Bula",
+      "FB"
+     ],
+     [
+      "Junior Tupou",
+      "W"
+     ],
+     [
+      "Solomone Saukuru",
+      "C"
+     ],
+     [
+      "Patrick Herbert",
+      "C"
+     ],
+     [
+      "Jeral Skelton",
+      "W"
+     ],
+     [
+      "Jarome Luai",
+      "FE"
+     ],
+     [
+      "Jock Madden",
+      "HB"
+     ],
+     [
+      "Terrell May",
+      "FR"
+     ],
+     [
+      "Apisai Koroisau",
+      "HK"
+     ],
+     [
+      "Fonua Pole",
+      "FR"
+     ],
+     [
+      "Samuela Fainu",
+      "2R"
+     ],
+     [
+      "Tony Sukkar",
+      "2R"
+     ],
+     [
+      "Alex Seyfarth",
+      "L"
+     ],
+     [
+      "Heath Mason",
+      "B"
+     ],
+     [
+      "Sione Fainu",
+      "B"
+     ],
+     [
+      "Ethan Roberts",
+      "B"
+     ],
+     [
+      "Bunty Afoa",
+      "B"
+     ]
+    ],
+    [
+     [
+      "Jahream Bula",
+      "FB"
+     ],
+     [
+      "Junior Tupou",
+      "W"
+     ],
+     [
+      "Solomone Saukuru",
+      "C"
+     ],
+     [
+      "Patrick Herbert",
+      "C"
+     ],
+     [
+      "Jeral Skelton",
+      "W"
+     ],
+     [
+      "Jarome Luai",
+      "FE"
+     ],
+     [
+      "Jock Madden",
+      "HB"
+     ],
+     [
+      "Terrell May",
+      "FR"
+     ],
+     [
+      "Apisai Koroisau",
+      "HK"
+     ],
+     [
+      "Fonua Pole",
+      "FR"
+     ],
+     [
+      "Samuela Fainu",
+      "2R"
+     ],
+     [
+      "Sione Fainu",
+      "2R"
+     ],
+     [
+      "Alex Seyfarth",
+      "L"
+     ],
+     [
+      "Latu Fainu",
+      "B"
+     ],
+     [
+      "Vaka Aho",
+      "B"
+     ],
+     [
+      "Ethan Roberts",
+      "B"
+     ],
+     [
+      "Heath Mason",
+      "B"
+     ]
+    ]
+   ],
+   "last_date": "2026-09-06"
+  }
+ }
+}

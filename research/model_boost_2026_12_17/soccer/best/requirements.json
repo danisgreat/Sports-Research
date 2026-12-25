@@ -1,0 +1,274 @@
+{
+ "sport": "Soccer",
+ "written": "2026-12-18",
+ "model": "predict_best.py",
+ "what_to_put_in_a_request": [
+  "Price for every line, both sides, with family words: 'Price: Over 2.5 goals @ 1.95; Under 2.5 goals @ 1.87; First half over 0.5 @ 1.33; First half under 0.5 @ 3.25; Corners over 10.5 @ 1.90; Corners under 10.5 @ 1.90'",
+  "Book and Bet time: 'Book: Bet365' and 'Bet time: 5 December 2026 20:00 AEDT'",
+  "Close after kick-off, for the record: 'Close: Over 2.5 goals @ 1.88; Under 2.5 goals @ 1.94'",
+  "Lineups, Out, Weather, Referee, Rest, Venue are accepted and recorded but do not change p"
+ ],
+ "keys": [
+  {
+   "key": "price",
+   "level": "REQUIRED",
+   "format": "side line [family words] @ decimal or American odds; several separated by ';'. Example: Price: Over 2.5 goals @ 1.95; Under 2.5 goals @ 1.87; First half over 0.5 @ 1.33; Corners over 10.5 @ 1.90",
+   "available": "whenever the bet is priced (any time before kick-off)",
+   "used_for_p": "TOTAL family only: logit p = c + a logit(q) + b logit(p_model), a=1.05, b=0.05 (fitted to 2022)",
+   "measured": {
+    "set": "90-minute over/under 2.5, test years 1 Jan 2023 - 15 Dec 2026, 30,502 games, game bootstrap 2,000",
+    "log_loss_model_alone": 0.67935,
+    "log_loss_with_price": 0.67537,
+    "diff_vs_model": [
+     -0.00412,
+     -0.00516,
+     -0.00313
+    ],
+    "brier_diff_vs_model": [
+     -0.00199,
+     -0.00248,
+     -0.0015
+    ],
+    "diff_vs_price_alone": [
+     -0.00021,
+     -0.00039,
+     -4e-05
+    ],
+    "lower_divisions_diff_vs_model": [
+     -0.00371,
+     -0.00533,
+     -0.00206
+    ]
+   },
+   "if_missing": "p = score model; market_p 0.5 is reported with market_p_assumed=True; bet is NO BET. Anchoring to an assumed 0.5 price was tested and rejected (log loss +0.00647, 95% +0.00518 to +0.00776, 27,320 games).",
+   "first_half_and_corners": "price is reported as market_p and used for ev_at_price, but p is not changed: no price history exists to validate a blend for these families",
+   "best_free_source": "the bookmaker's own page at bet time; historical over/under 2.5 prices: football-data.co.uk main-division CSVs (22 divisions)"
+  },
+  {
+   "key": "close",
+   "level": "RECOMMENDED",
+   "format": "same as Price. Example: Close: Over 2.5 goals @ 1.88; Under 2.5 goals @ 1.94",
+   "available": "at kick-off (after the bet); give it in a re-run or in the result log",
+   "used_for_p": "TOTAL: p = de-margined close (the model adds nothing at the close); also the WATCH rule ou_resid_close",
+   "measured": {
+    "set": "90-minute over/under 2.5, test years 1 Jan 2023 - 15 Dec 2026, 30,517 games",
+    "log_loss_close": 0.67328,
+    "diff_vs_model": [
+     -0.00621,
+     -0.00734,
+     -0.00509
+    ],
+    "blend_on_close_vs_close_alone": [
+     -0.00016,
+     -0.00034,
+     2e-05
+    ],
+    "note": "blend on the close not used: interval includes 0"
+   },
+   "if_missing": "p uses Price (or Opening); no closing-line value can be measured for the bet",
+   "best_free_source": "bookmaker page at kick-off; historical: football-data.co.uk closing columns (2019-20 on, over/under 2.5 only)"
+  },
+  {
+   "key": "opening",
+   "level": "OPTIONAL",
+   "format": "same as Price, with '(posted <date time> AEDT)'. Example: Opening: Over 2.5 @ 1.85; Under 2.5 @ 1.95 (posted 2 December 2026 09:00 AEDT)",
+   "available": "days before the game",
+   "used_for_p": "TOTAL, only when neither Price nor Close is given: same blend as Price",
+   "measured": {
+    "set": "football-data.co.uk early prices (Friday/Tuesday collection, not true openers), test years 1 Jan 2023 - 15 Dec 2026",
+    "diff_vs_model": [
+     -0.00412,
+     -0.00517,
+     -0.00309
+    ]
+   },
+   "if_missing": "nothing lost when Price is given",
+   "best_free_source": "none historical beyond football-data.co.uk early prices; record the first price you see"
+  },
+  {
+   "key": "book",
+   "level": "RECOMMENDED",
+   "format": "bookmaker or exchange name. Example: Book: Pinnacle",
+   "available": "at bet time",
+   "used_for_p": "no",
+   "measured": {
+    "set": "Pinnacle vs market-average early price, same 22,415 games, test years 1 Jan 2023 - 15 Dec 2026",
+    "log_loss_diff": [
+     -9e-05,
+     -0.00026,
+     8e-05
+    ],
+    "note": "no difference, so Book does not change p"
+   },
+   "if_missing": "flagged in info_missing; the price is still used",
+   "why_record": "to judge whether a price is takeable and to compare books later; the only soccer profits on paper came from best-of-many-books prices that were not takeable",
+   "best_free_source": "the owner's own record"
+  },
+  {
+   "key": "bet time",
+   "level": "RECOMMENDED",
+   "format": "date and time AEDT. Example: Bet time: 5 December 2026 20:00 AEDT",
+   "available": "at bet time",
+   "used_for_p": "no",
+   "measured": "not measurable: no historical bet times",
+   "if_missing": "flagged in info_missing",
+   "why_record": "closing-line value (Price vs Close) needs it; it is the fastest test of the first-half and corner lines",
+   "best_free_source": "the owner's own record"
+  },
+  {
+   "key": "venue",
+   "level": "OPTIONAL",
+   "format": "ground, and '(neutral)' if neutral. Example: Venue: Wembley (neutral)",
+   "available": "at fixture announcement",
+   "used_for_p": "no (recorded only). A 'Home side: neutral' header line still reaches the base model as before",
+   "measured": {
+    "set": "1,863 neutral games 2016-2026, 90-minute goals, stage-1 counterfactual with the home edge restored (approximation)",
+    "log_loss_diff_flag_on_minus_off": [
+     0.0043,
+     -0.0032,
+     0.0118
+    ],
+    "note": "no gain; no neutral games with half-time or corner data"
+   },
+   "if_missing": "nothing",
+   "best_free_source": "competition fixture page"
+  },
+  {
+   "key": "referee",
+   "level": "OPTIONAL",
+   "format": "name. Example: Referee: Michael Oliver",
+   "available": "usually 2-5 days before (Premier League announces on the Monday/Tuesday)",
+   "used_for_p": "no",
+   "measured": {
+    "set": "English + Scottish divisions (61,960 games with a referee in football-data.co.uk), walk-forward shrunk referee residual, coefficient fitted 2016-2022, test years 1 Jan 2023 - 15 Dec 2026",
+    "TOTAL_log_loss_per_line": [
+     -3e-05,
+     -9e-05,
+     3e-05
+    ],
+    "PERIOD": [
+     1e-05,
+     -3e-05,
+     6e-05
+    ],
+    "CORNERS": [
+     0.00015,
+     -0.00017,
+     0.00049
+    ],
+    "variants_tried": 6
+   },
+   "if_missing": "nothing",
+   "best_free_source": "football-data.co.uk Referee column (English and Scottish divisions only)"
+  },
+  {
+   "key": "rest",
+   "level": "OPTIONAL",
+   "format": "Rest: Man United 3; Coventry 4",
+   "available": "from the fixture list",
+   "used_for_p": "no: the base model already computes rest days from results",
+   "measured": {
+    "set": "edge-round walk-forward schedule variant (rest, games in 7/14/28 days, continental and cup congestion), test years 1 Jan 2023 - 15 Dec 2026",
+    "TOTAL_log_loss_per_line": [
+     -3e-05,
+     -0.00014,
+     8e-05
+    ],
+    "PERIOD": [
+     6e-05,
+     -4e-05,
+     0.00016
+    ],
+    "CORNERS": [
+     -6e-05,
+     -0.00017,
+     4e-05
+    ]
+   },
+   "if_missing": "nothing",
+   "best_free_source": "computed from results"
+  },
+  {
+   "key": "lineups",
+   "level": "OPTIONAL",
+   "format": "Lineups: Man United: Onana, Dalot, ...; Coventry: ...",
+   "available": "about 60 minutes before kick-off",
+   "used_for_p": "no",
+   "measured": "not measurable: no historical lineup table exists in this repository",
+   "if_missing": "nothing",
+   "how_to_start": "record the announced XI on every card with Bet time; a free historical candidate is the ESPN site API match summary (rosters with starter flags), not fetched or tested here; a lineup effect also needs a player-strength table",
+   "best_free_source": "club / league match centre 60 minutes before kick-off"
+  },
+  {
+   "key": "out",
+   "level": "OPTIONAL",
+   "format": "Out: Man United: Lisandro Martinez; Coventry: none",
+   "available": "team news 1-2 days before",
+   "used_for_p": "no",
+   "measured": "not measurable: no timestamped historical injury source",
+   "if_missing": "nothing",
+   "how_to_start": "record on every card with Bet time; score later against results once a few hundred cards exist",
+   "best_free_source": "club press conferences / league injury pages"
+  },
+  {
+   "key": "weather",
+   "level": "OPTIONAL",
+   "format": "Weather: 7C, wind 20 km/h, light rain",
+   "available": "forecast up to kick-off",
+   "used_for_p": "no",
+   "measured": "not measured: no stadium-coordinate table in the repository",
+   "if_missing": "nothing",
+   "how_to_start": "a stadium latitude/longitude table + the Open-Meteo historical API (free) would allow a walk-forward test of rain and wind on goals and corners",
+   "best_free_source": "Open-Meteo"
+  },
+  {
+   "key": "notes",
+   "level": "OPTIONAL",
+   "format": "free text",
+   "used_for_p": "no",
+   "measured": "ignored by the model",
+   "if_missing": "nothing"
+  }
+ ],
+ "no_free_historical_source": [
+  {
+   "item": "first-half goals and corner prices (open, bet-time, close)",
+   "how_to_start": "put Price (both sides), Book, Bet time on every card and Close after kick-off. Closing-line value (Price vs Close) can be read after about 100 priced lines per family; a validated market blend for these families needs several thousand priced games (the 90-minute blend used 53,158)."
+  },
+  {
+   "item": "lineups",
+   "how_to_start": "see lineups"
+  },
+  {
+   "item": "injuries / absences with timestamps",
+   "how_to_start": "see out"
+  },
+  {
+   "item": "prices for other total-goals lines (1.5, 3.5, Asian totals)",
+   "how_to_start": "the blend is validated at 2.5 only and transferred to other TOTAL lines; record prices on every line"
+  }
+ ],
+ "bet_rules": {
+  "passed": [],
+  "watch": [
+   {
+    "name": "ou_resid_close",
+    "fires": "TOTAL with Price and Close, Price at least 4% above the de-margined close",
+    "frozen_test": "+7.3% (95% +2.3 to +12.2), 2,047 bets, only at best-of-many-books closing prices that were not takeable",
+    "single_book_replay_test": "Bet365 close +0.1% (-18.7 to +19.2, 179 bets); Betfair exchange after 5% commission +7.4% (-10.8 to +28.0, 206 bets)"
+   },
+   {
+    "name": "sc3_forward_test",
+    "fires": "Scottish League Two over/under 2.5, model at least 0.04 from the de-margined price, model's side",
+    "frozen_test": "post-hoc find; pre-registered retest on 2010-2015 +1.9% (-9.0 to +12.5), not confirmed",
+    "replay": "dev 2016-2022 -2.0% (-10.4 to +6.6, 550 bets); test 2023-2026 +12.7% (+1.0 to +23.9, 278 bets)"
+   }
+  ],
+  "dropped": [
+   {
+    "name": "ou_resid_open",
+    "why": "at one bookmaker's price it lost 8.5% on the test years (2,527 bets, -12.8 to -4.1)"
+   }
+  ]
+ }
+}

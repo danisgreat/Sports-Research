@@ -1,0 +1,44 @@
+rugby union: +5.07 points of total per 1,000 m of ground altitude (Super Rugby + URC, 4697 games)
+   Currie Cup above 1,000 m: n=440 points above forecast +3.58
+   Currie Cup below 1,000 m: n=318 points above forecast -3.93
+   Currie Cup totals, squared error change with the fixed effect: -12.58 (-20.18, -5.30) p=0.0010 on 758 games, 2008-07-26 to 2026-09-12
+soccer: home margin +0.234 goals per 1,000 m the away side climbs, +0.216 per 1,000 m it comes down (22780 league games)
+   Copa games, away side climbing 1,500 m or more: n=504 home margin above forecast +0.42 goals (s.e. 0.08)
+   Copa games, away side climbing less: n=777 home margin above forecast -0.21 goals (s.e. 0.06)
+   Copa margins, squared error change with the fixed effect: -0.1398 (-0.1980, -0.0842) p=0.0000 on 1281 games, 2005-08-09 to 2026-09-09
+   Pretoria      n= 173 points above forecast +7.93 (s.e. 1.13); 2023 on: +9.93 on 40
+   Johannesburg  n= 146 points above forecast +7.25 (s.e. 1.35); 2023 on: +10.05 on 34
+   Bloemfontein  n= 113 points above forecast +6.90 (s.e. 1.66); 2023 on: +nan on 0
+   Cape Town     n= 174 points above forecast -0.88 (s.e. 1.03); 2023 on: +2.86 on 37
+   Durban        n= 161 points above forecast -2.82 (s.e. 1.03); 2023 on: +1.10 on 34
+   elsewhere     n=3942 points above forecast -0.23
+   ground altitude vs competition level     -3.488 (-4.932, -2.081) p=0.0000 halves -2.60/-6.79
+   South Africa vs competition level        -1.218 (-2.044, -0.423) p=0.0013 halves -0.49/-3.94
+   ground altitude ON TOP of South Africa   -2.288 (-3.326, -1.232) p=0.0000 halves -2.23/-2.50
+rugby total | Super Rugby                  n=1936 mse -3.707 (-6.641, -0.796) p=0.0063  halves -4.966/+2.101  mean residual +0.67
+rugby total | United Rugby Championship    n=2039 mse +2.528 (-2.254, +7.829) p=0.8425  halves +7.171/-9.437  mean residual +0.36
+rugby total | both, own level each         n=4316 mse -4.160 (-6.008, -2.375) p=0.0000  halves -3.550/-6.425  mean residual +0.45
+
+Bolivia: n=4810  altitude only vs control -0.1565 (-0.1961, -0.1180) p=0.0000
+   team's own home record vs control +0.0007 (-0.0058, +0.0069) p=0.5948
+   altitude ON TOP of team's own record -0.1501 (-0.1884, -0.1128) p=0.0000  halves -0.1451/-0.1817
+   win/draw/loss log loss: control 0.9340, altitude 0.9161: -0.0179 (-0.0242, -0.0116) p=0.0000; with own record too 0.9162
+   away side climbing over 1,500 m: 813 games, home won 72.9%; control said 65.5%, with altitude 73.1%; goals +0.40
+
+Ecuador: n=4280  altitude only vs control -0.0524 (-0.0740, -0.0307) p=0.0000
+   team's own home record vs control -0.0017 (-0.0084, +0.0050) p=0.3070
+   altitude ON TOP of team's own record -0.0498 (-0.0701, -0.0294) p=0.0000  halves -0.0585/-0.0067
+   win/draw/loss log loss: control 1.0160, altitude 1.0066: -0.0094 (-0.0140, -0.0050) p=0.0000; with own record too 1.0066
+   away side climbing over 1,500 m: 759 games, home won 50.2%; control said 45.2%, with altitude 50.5%; goals +0.22
+
+Peru: n=4832  altitude only vs control -0.0359 (-0.0529, -0.0190) p=0.0000
+   team's own home record vs control -0.0026 (-0.0090, +0.0039) p=0.2152
+   altitude ON TOP of team's own record -0.0312 (-0.0485, -0.0139) p=0.0003  halves -0.0211/-0.0789
+   win/draw/loss log loss: control 1.0025, altitude 0.9966: -0.0059 (-0.0092, -0.0027) p=0.0003; with own record too 0.9967
+   away side climbing over 1,500 m: 964 games, home won 54.9%; control said 51.0%, with altitude 55.6%; goals +0.19
+
+Colombia: n=7146  altitude only vs control -0.0102 (-0.0177, -0.0027) p=0.0032
+   team's own home record vs control +0.0002 (-0.0008, +0.0012) p=0.6637
+   altitude ON TOP of team's own record -0.0104 (-0.0176, -0.0030) p=0.0015  halves -0.0128/-0.0022
+   win/draw/loss log loss: control 1.0260, altitude 1.0249: -0.0011 (-0.0028, +0.0006) p=0.1060; with own record too 1.0249
+   away side climbing over 1,500 m: 801 games, home won 50.1%; control said 47.2%, with altitude 50.9%; goals +0.15

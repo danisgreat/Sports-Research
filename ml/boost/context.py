@@ -6,6 +6,7 @@ never passed on as if the recovered score models used them.
 """
 
 import re
+from datetime import date
 
 from ml.one_chat_ops import PrepareError, _side
 
@@ -27,6 +28,10 @@ CHECKLIST = {
         ("lineups", "injuries", "weather"),
     ),
 }
+# Short and sponsors' names of cricket grounds, as the results spell them
+GROUNDS = {"scg": "Sydney Cricket Ground", "mcg": "Melbourne Cricket Ground", "gabba": "Brisbane Cricket Ground", "optus stadium": "Perth Stadium", "waca ground": "WACA",
+           "blundstone arena": "Bellerive Oval", "ninja stadium": "Bellerive Oval", "docklands stadium": "Marvel Stadium", "docklands": "Marvel Stadium", "chinnaswamy": "M Chinnaswamy Stadium",
+           "chinnaswamy stadium": "M Chinnaswamy Stadium", "premadasa": "R Premadasa Stadium", "premadasa stadium": "R Premadasa Stadium"}
 IDENTITY = ("sport", "competition", "home", "away", "scheduled_start")
 _MARKET = re.compile(
     r"[@;\r\n]|\b(?:prices?|odds|open(?:ing)?|clos(?:e|ing)|book(?:maker)?|bet time|notes)\s*:"
@@ -85,9 +90,11 @@ def _starters(game, info):
             if not isinstance(value, str):
                 continue
             for entry in value.split(";"):
-                if entry.count("=") != 1:
+                # "Yankees = Gerrit Cole", "Yankees: Gerrit Cole"; "(RHP, 2.95 ERA)" is a note about the player
+                m = re.fullmatch(r"([^=:]+)[=:]([^=:]+)", re.sub(r"\([^()]*\)", " ", entry))
+                if not m:
                     continue
-                team, player = entry.split("=")
+                team, player = m[1], m[2]
                 try:
                     side = _side(
                         team.strip(), game.get("home", ""), game.get("away", "")
@@ -96,6 +103,26 @@ def _starters(game, info):
                     continue
                 pitchers[side.lower() + "_starter"].append(_clean(player))
     return {k: _unique(v) for k, v in pitchers.items()}
+
+
+def _rest(game, info):
+    """`Rest: Spurs 0 (back-to-back); Raptors 2` (days off before this game), or `Rest: Spurs = 2026-12-21` (the date last played)."""
+    found = {k: [_clean(game.get(k))] for k in ("home_last_played", "away_last_played")}
+    found |= {"home_rest_days": [], "away_rest_days": []}
+    for value in info.get("rest", ()):
+        for entry in re.split(r"[;,]", value) if isinstance(value, str) else ():
+            m = re.fullmatch(r"\s*(.+?)\s*(?:[=:]?\s*(\d{4}-\d\d-\d\d)|[\s=:]+(\d{1,2})\s*(?:days?(?: off| rest)?)?|[\s=:]+(?:on )?(?:a |the )?(back[- ]to[- ]back|b2b))\s*(?:\([^()]*\))?\s*", entry, re.I)
+            if not m:
+                continue
+            try:
+                side = _side(m[1], game.get("home", ""), game.get("away", "")).lower()
+                if m[2]:
+                    found[side + "_last_played"].append(date.fromisoformat(m[2]).isoformat())
+                else:
+                    found[side + "_rest_days"].append("0" if m[4] else m[3])
+            except (PrepareError, ValueError):
+                continue
+    return {k: _unique(v) for k, v in found.items()}
 
 
 def prepare(game):
@@ -127,6 +154,8 @@ def prepare(game):
     if "venue" in fields and venue:
         prepared["venue"] = venue
     if sport == "Cricket":
+        if venue and (full := GROUNDS.get(re.sub(r"^the ", "", venue.split(",")[0].strip().lower()))):
+            prepared["venue"] = full
         prepared["city"] = field("city")
     elif sport == "Baseball":
         prepared.update(_starters(game, info))
@@ -147,6 +176,7 @@ def prepare(game):
         for s in (game.get("lines") or ())
     ):
         prepared["lines"] = ["preseason"]
+    prepared.update(_rest(game, info))
     prepared = {k: v for k, v in prepared.items() if v is not None}
     missing = [k for k in (*IDENTITY, *fields) if k not in prepared]
     used = [k for k in prepared if k not in IDENTITY]

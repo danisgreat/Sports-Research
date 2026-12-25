@@ -1,0 +1,250 @@
+{
+ "sport": "Cricket",
+ "version": "best v1, 18 December 2026",
+ "measure": "out-of-time change in log loss of P(Y > line) on 5 lines per innings, test years 2018-2026 (never used for any choice), 95% match-bootstrap interval; negative = better. Source: results/best_ablation.csv, results/best_toss.csv",
+ "keys": [
+  {
+   "key": "Batting first",
+   "aliases": [
+    "Toss"
+   ],
+   "format": "Batting first: <team>   or   Toss: <team> won and chose to bat|bowl",
+   "example": "Batting first: MI Emirates",
+   "level": "REQUIRED for team totals; RECOMMENDED for early-overs (powerplay) lines",
+   "level_by_family": {
+    "TEAM_TOTAL": "REQUIRED",
+    "PERIOD": "RECOMMENDED"
+   },
+   "available": "at the toss, about 30 minutes before the first ball",
+   "changes_p": true,
+   "measured": {
+    "T20_total": "-0.0313 (-0.0333 to -0.0295), Brier -0.0118",
+    "ODI_total": "-0.0269 (-0.0303 to -0.0232)",
+    "T20_over6": "-0.0005 (-0.0008 to -0.0002)",
+    "ODI_over10": "-0.0046 (-0.0070 to -0.0023)",
+    "ODI_over5": "-0.0046 (-0.0067 to -0.0024)",
+    "wrong_order_T20_total": "log loss 0.625 against 0.520 pre-toss: a wrong line is much worse than none"
+   },
+   "if_missing": "p is the pre-toss probability (average of batting first and chasing); team totals: quality at most PARTIAL and no WATCH flag",
+   "source": "ESPNcricinfo live match page or the league's official app/site at the toss; Cricsheet afterwards"
+  },
+  {
+   "key": "Venue",
+   "format": "Venue: <ground>, <city>   (add (neutral) if so; the model does not use the neutral tag)",
+   "example": "Venue: Sheikh Zayed Stadium, Abu Dhabi",
+   "level": "RECOMMENDED",
+   "available": "with the fixture list, days ahead",
+   "changes_p": true,
+   "measured": {
+    "T20_total": "+0.0046 (+0.0029 to +0.0062) when missing; MAE +0.29 runs (+0.20 to +0.38)",
+    "ODI_total": "+0.0089 (+0.0052 to +0.0126) when missing; MAE +1.07 runs",
+    "T20_over6": "+0.0070 (+0.0052 to +0.0089) when missing; MAE +0.11",
+    "ODI_over10": "+0.0051 (+0.0027 to +0.0074)",
+    "ODI_over5": "+0.0033 (+0.0017 to +0.0049)"
+   },
+   "if_missing": "venue residual and city familiarity set to unknown (0); a ground not in the Cricsheet history is treated the same and flagged",
+   "source": "official league fixture page or ESPNcricinfo fixtures; ground names as Cricsheet writes them match best"
+  },
+  {
+   "key": "Lineups",
+   "format": "Lineups: <team>: player, player, ...; <team>: player, ...   (full names or Cricsheet names, 11 per side)",
+   "example": "Lineups: MI Emirates: Kyle Mayers, Muhammad Waseem, ...; Dubai Capitals: Phil Salt, ...",
+   "level": "RECOMMENDED for early-overs lines; OPTIONAL for team totals (read, not used)",
+   "level_by_family": {
+    "TEAM_TOTAL": "OPTIONAL",
+    "PERIOD": "RECOMMENDED"
+   },
+   "available": "at the toss",
+   "changes_p": "only T20 over 6 / Hundred 25 balls and ODI overs 5 and 10",
+   "measured": {
+    "T20_over6": "-0.0007 (-0.0013 to -0.0003)",
+    "ODI_over10": "-0.0017 (-0.0033 to -0.0001)",
+    "ODI_over5": "-0.0019 (-0.0031 to -0.0006)",
+    "T20_total": "-0.0004 (-0.0011 to +0.0002): not used",
+    "ODI_total": "-0.0015 (-0.0032 to +0.0002): not used"
+   },
+   "if_missing": "each side's last known team sheet stands in (the base model); at least 8 of 11 names must be found or the line is ignored",
+   "source": "ESPNcricinfo live page / league app at the toss"
+  },
+  {
+   "key": "Out",
+   "aliases": [
+    "Injuries"
+   ],
+   "format": "Out: <team>: player, player; <team>: none",
+   "example": "Out: MI Emirates: Nicholas Pooran",
+   "level": "OPTIONAL",
+   "available": "team news, usually the day before; certain only at the toss",
+   "changes_p": "only T20 over 6 / Hundred 25 balls, and only when Lineups is not given",
+   "measured": {
+    "T20_over6": "-0.0005 (-0.0009 to -0.0001)",
+    "T20_total": "+0.0001 (-0.0005 to +0.0008): not used",
+    "ODI_total": "-0.0003 (-0.0018 to +0.0012): not used",
+    "ODI_over10": "-0.0002 (-0.0015 to +0.0013): not used",
+    "ODI_over5": "-0.0006 (-0.0017 to +0.0005): not used",
+    "note": "measured as the last sheet minus players who did not play (no replacements known)"
+   },
+   "if_missing": "last team sheet",
+   "source": "team press releases, ESPNcricinfo news"
+  },
+  {
+   "key": "Price",
+   "aliases": [
+    "Prices"
+   ],
+   "format": "Price: [<team>] Over|Under <line> @ <decimal or American odds>; ...",
+   "example": "Price: Emirates Over 176.5 @ 1.87; Emirates Under 176.5 @ 1.95",
+   "level": "RECOMMENDED",
+   "available": "when the bet is placed",
+   "changes_p": false,
+   "measured": {
+    "logged_lines": "market weight w = 1 chosen on the owner's 112 logged contracts (LOGO-CV log loss: model 0.674, line only 0.693); no historical innings-runs prices exist, so a price's own value can't be measured"
+   },
+   "if_missing": "market_p = 0.5 at the request's line (market_p_assumed = True); no expected return",
+   "source": "the owner's bookmaker; record it (private)"
+  },
+  {
+   "key": "Opening",
+   "aliases": [
+    "Open"
+   ],
+   "format": "Opening: Over|Under <line> @ <odds> (posted <date time AEDT>)",
+   "level": "OPTIONAL",
+   "available": "when the market opens",
+   "changes_p": false,
+   "measured": {
+    "note": "no historical opening lines for innings markets; used only as market_p when Price and Close are absent and the line matches"
+   },
+   "if_missing": "nothing",
+   "source": "the owner's bookmaker; record it"
+  },
+  {
+   "key": "Close",
+   "format": "Close: Over|Under <line> @ <odds>",
+   "level": "OPTIONAL",
+   "available": "at the first ball",
+   "changes_p": false,
+   "measured": {
+    "note": "no historical closing innings lines exist publicly; record for closing-line value"
+   },
+   "if_missing": "nothing",
+   "source": "the owner's bookmaker"
+  },
+  {
+   "key": "Format",
+   "format": "Format: <n> overs (only when reduced)",
+   "level": "OPTIONAL",
+   "available": "at the toss or after a rain delay",
+   "changes_p": false,
+   "measured": {
+    "note": "reduced-overs games are not modelled"
+   },
+   "if_missing": "full allocation assumed",
+   "source": "ESPNcricinfo live page",
+   "effect": "a reduced format sets quality MINIMAL and suppresses any WATCH flag"
+  },
+  {
+   "key": "Rest",
+   "format": "Rest: <team> <days>; <team> <days>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "the model computes rest days from the fixture history itself; the line is not read"
+   },
+   "if_missing": "nothing",
+   "available": "with the fixture list",
+   "source": "fixture list"
+  },
+  {
+   "key": "Weather",
+   "format": "Weather: <temp>C, wind <speed> km/h <direction>, rain/dew",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "not tested: no weather history was joined to Cricsheet innings in this round (Open-Meteo's free archive could be)"
+   },
+   "if_missing": "nothing",
+   "available": "forecast days ahead",
+   "source": "Open-Meteo forecast (free)"
+  },
+  {
+   "key": "Umpire",
+   "aliases": [
+    "Referee"
+   ],
+   "format": "Umpire: <name>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "not tested (Cricsheet carries umpires, so it could be)"
+   },
+   "if_missing": "nothing",
+   "available": "days ahead for internationals, at the toss for leagues",
+   "source": "ESPNcricinfo match page"
+  },
+  {
+   "key": "Bet time",
+   "format": "Bet time: <date time AEDT>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "recorded for closing-line value; not a model input"
+   },
+   "if_missing": "nothing",
+   "available": "always",
+   "source": "owner"
+  },
+  {
+   "key": "Book",
+   "format": "Book: <bookmaker>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "recorded for later tests; not a model input"
+   },
+   "if_missing": "nothing",
+   "available": "always",
+   "source": "owner"
+  },
+  {
+   "key": "Notes",
+   "format": "Notes: <text>",
+   "level": "OPTIONAL",
+   "changes_p": false,
+   "measured": {
+    "note": "ignored"
+   },
+   "if_missing": "nothing",
+   "available": "always",
+   "source": "owner"
+  }
+ ],
+ "would_help_no_free_history": [
+  {
+   "what": "historical innings-runs and powerplay prices (team total / runs after over 6 or 10, both sides, with time)",
+   "why": "the only way to test any betting rule for these markets; none exist publicly",
+   "start_recording": "add Price (both sides), Book and Bet time to every cricket request, plus Close at the first ball; about 300 untouched contracts give a +-6 point interval around a 55% hit rate"
+  },
+  {
+   "what": "pitch report (grass cover, dryness, expected par score)",
+   "why": "venue residuals only average past games",
+   "start_recording": "copy the broadcaster's pitch report at the toss into Notes:, then a later round can turn it into a key"
+  },
+  {
+   "what": "dew / evening humidity at the ground",
+   "why": "affects the side batting second; Open-Meteo history could be joined but was not tested",
+   "start_recording": "Weather: with dew yes/no"
+  },
+  {
+   "what": "impact-player / substitute rules in force",
+   "why": "changes the effective batting depth (IPL, ILT20 variants)",
+   "start_recording": "Notes:"
+  }
+ ],
+ "bet_rules": {
+  "passed": [],
+  "watch": [
+   "logged-lines model side |p-0.5|>=0.05: 53/85 = 62.4% (Wilson 51.7-71.9%), +19.1% at 1.91 (-0.1% to +37.2%), in-sample, Sep-Dec 44.7% of 38"
+  ]
+ }
+}

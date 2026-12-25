@@ -1,0 +1,16 @@
+check,n,same_day,within_1_day,same_winner,same_sets,same_total_games
+tennisdb[no-id] main draw vs committed ESPN match dates -> used,2875,2669.0,2834.0,,,
+tennisdb[no-id] qualifying vs committed ESPN match dates -> not used,1498,1344.0,1493.0,,,
+tennisdb[balldontlie_wta] main draw vs committed ESPN match dates -> used,5156,4986.0,5081.0,,,
+tennisdb[balldontlie_wta] qualifying vs committed ESPN match dates -> used,4853,4732.0,4834.0,,,
+tennisdb[manual_atp] main draw vs committed ESPN match dates -> not used,1,1.0,1.0,,,
+tennisdb[manual_atp] qualifying vs committed ESPN match dates -> not used,7,4.0,7.0,,,
+tennisdb[manual_wta] main draw vs committed ESPN match dates -> not used,1,1.0,1.0,,,
+tennisdb[manual_wta] qualifying vs committed ESPN match dates -> not used,1,1.0,1.0,,,
+tennisdb[matchstat_atp] main draw vs committed ESPN match dates -> not used,3,0.0,0.0,,,
+tennisdb[sackmann_atp] main draw vs committed ESPN match dates -> used,1742,1670.0,1701.0,,,
+tennisdb[sackmann_atp] qualifying vs committed ESPN match dates -> not used,1996,878.0,1235.0,,,
+tennisdb[sackmann_wta] main draw vs committed ESPN match dates -> not used,1998,1664.0,1853.0,,,
+tennisdb rows matched to committed tour-level rows,35261,33348.0,33348.0,,,
+flashscore_vs_committed ITF (both complete),14714,,,14674.0,14570.0,14579.0
+"flashscore ITF venue indoor (plain header = outdoor) vs TML tour/Challenger venue indoor, same city key (different events can share a city)",75,,,63.0,,

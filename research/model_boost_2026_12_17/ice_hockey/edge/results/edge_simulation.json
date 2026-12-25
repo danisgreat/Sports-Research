@@ -1,0 +1,7 @@
+{
+ "draws": 3285720000,
+ "dev_rule_bootstrap": 1006230000,
+ "dev_price_assumption_bootstrap": 2100090000,
+ "test_bootstrap": 179400000,
+ "note": "game-bootstrap resamples (bets x 10,000 replicates); season breakdown not counted"
+}

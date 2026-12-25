@@ -46,7 +46,8 @@ COUNTRY_WORDS = {"english", "england", "germany", "german", "spain", "spanish", 
                  "japan", "japanese", "netherlands", "dutch", "portugal", "portuguese", "scotland", "scottish", "turkey",
                  "turkish", "belgium", "belgian", "greece", "greek", "brazil", "brazilian", "argentina", "usa", "us",
                  "mexico", "mexican", "china", "chinese", "korea", "korean", "saudi", "australia", "australian", "the"}
-COMP_ALIAS = {"bundesliga 1": "bundesliga", "j league": "j1 league", "j1": "j1 league", "laliga": "la liga",
+COMP_ALIAS = {"mexican liga bbva mx femenil": "liga mx femenil", "iran persian gulf pro league": "persian gulf pro league",
+              "bundesliga 2": "2 bundesliga", "bundesliga 1": "bundesliga", "j league": "j1 league", "j1": "j1 league", "laliga": "la liga",
               "epl": "premier league", "serie a tim": "serie a", "a league": "a league men", "a league men": "a league men",
               "eredivisie": "eredivisie", "primeira liga": "primeira liga", "liga portugal": "primeira liga",
               "ligue 1 mcdonald s": "ligue 1", "championship": "efl championship", "league one": "efl league one",
@@ -97,14 +98,86 @@ def load_params():
 
 
 # ------------------------------------------------------------------------------------------ resolution
+PLAIN_WORDS = set("al el la le the de du da do des of fc sc cf ac afc fk sk nk kf hnk mb mc cs as asc ca co cd csyd club deportivo united utd city town county athletic "
+                  "sport sports sporting sportive stade royal union uni football foot futbol calcio team rovers harriers moors warriors wanderers swifts rangers stars "
+                  "ivory coast".split())
+ENDINGS = set("united city town county athletic rovers wanderers rangers".split())  # Yangon City is not Yangon United
+COMMON_NAMES = set("ittihad hilal ahli nasr shabab wahda merreikh merrikh shorta jaish quds arabi olympic dynamo dinamo spartak lokomotiv lokomotiva real".split())  # shared by many clubs
+SAME_WORDS = {"utd": "united", "ahly": "ahli", "hap.": "hapoel", "maccabi": "makabi", "rvs": "rovers"}
+
+
+def _apart(a, b):
+    """Edits between two words, up to 3."""
+    if abs(len(a) - len(b)) > 2:
+        return 3
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        prev, row[0] = row[0], i
+        for j, y in enumerate(b, 1):
+            prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (x != y))
+    return min(row[-1], 3)
+
+
+def _alike(a, b):
+    """One word written two ways: equal, an abbreviation with a full stop, or one letter apart (two in long words)."""
+    if a == b:
+        return True
+    if a.endswith(".") or b.endswith("."):
+        x, y = a.rstrip("."), b.rstrip(".")
+        return bool(x) and bool(y) and (y.startswith(x) or x.startswith(y))
+    return min(len(a), len(b)) >= 5 and _apart(a, b) <= (2 if min(len(a), len(b)) >= 10 else 1)
+
+
+def _words(name):
+    t = unicodedata.normalize("NFKD", re.sub(r"\([^)]*\)", " ", str(name))).encode("ascii", "ignore").decode().lower().replace("'", "")
+    return [SAME_WORDS.get(w, w) for w in re.findall(r"[a-z0-9]+\.?", t)]
+
+
+def misspelt(a: str, b: str) -> bool:
+    """One competition name with a typing slip, not two competitions: short words and numbers must be the same ("WSL" is not the NWSL, "Serie B" is
+    not Serie A, "Premier League 2" is not the Premier League), longer words may differ by a letter or two."""
+    x, y = a.split(), b.split()
+    def near(p, q):
+        if p == q:
+            return True
+        if min(len(p), len(q)) < 5 or {p[:5], q[:5]} == {"niger", "niger"} or {p[:6], q[:6]} == {"austra", "austri"}:
+            return False
+        return p.startswith(q) or q.startswith(p) or difflib.SequenceMatcher(None, p, q).ratio() >= 0.8       # "egypt" and "egyptian"
+    return len(x) == len(y) and all(near(p, q) for p, q in zip(x, y))
+
+
 class Resolver:
+    def same(self, name, i):
+        """Is an approximate match the same club? The words that tell clubs apart must agree. Extra words in the name asked for are allowed only
+        when the stored name is unlike every other stored club, so "MTK Budapest" is MTK but "Al Ittihad Misurata" is not Al Ittihad."""
+        given = _words(name)
+        ask = [w for w in given if w.rstrip(".") not in PLAIN_WORDS]
+        place = set(self.teams[i]["key"].split("|", 1)[0].split("-"))
+        for x in [self.teams[i]["name"], *self.teams[i]["names"].split("|")]:
+            full = _words(x)
+            have = [w for w in full if w.rstrip(".") not in PLAIN_WORDS]
+            ends = ENDINGS & set(given), ENDINGS & set(full)
+            if not ask or not have or ends[0] and ends[1] and not ends[0] & ends[1]:
+                continue
+            if all(any(_alike(a, b) for b in have) for a in ask) and (set(ask) != set(have) or not ends[0] or ends[1] or not set(have) <= place):
+                return True
+            if all(any(_alike(a, b) for a in ask) for b in have) and not set(have) <= place | COMMON_NAMES:
+                if self.seen is None:
+                    self.seen = [set(_words(t["name"])) for t in self.teams]
+                if sum(set(have) <= w and w != set(given) for w in self.seen) <= 2:
+                    return True
+        return False
+
     def __init__(self, teams, comps):
+        self.seen = None
         self.teams = teams
         self.comp_names = [c["comp"] for c in comps]
         self.comp_norm = {norm(c.replace("Soccer/", "")): c for c in self.comp_names}
         self.by_norm = {}
         self.members = {}
         for i, t in enumerate(teams):
+            if not t["key"].split("|", 1)[1]:
+                continue  # games filed with a blank club name: these ratings belong to nobody, and a blank is "contained in" every name
             names = {t["key"].split("|", 1)[1]} | {norm(x) for x in t["names"].split("|") if x}
             for n in names | {expand(n) for n in names}:
                 self.by_norm.setdefault(n, set()).add(i)
@@ -119,11 +192,16 @@ class Resolver:
         for cand in (n, COMP_ALIAS.get(n, ""), n2, COMP_ALIAS.get(n2, "")):
             if cand and cand in self.comp_norm:
                 return self.comp_norm[cand]
-        best = difflib.get_close_matches(n, list(self.comp_norm), n=1, cutoff=0.85) or \
-            difflib.get_close_matches(n2, list(self.comp_norm), n=1, cutoff=0.85)
+        best = [c for t in (n, n2) for c in difflib.get_close_matches(t, list(self.comp_norm), n=3, cutoff=0.85) if misspelt(t, c)]
         return self.comp_norm[best[0]] if best else None
 
     def team(self, name: str, comp: str | None, day: int | None = None, women: bool = False):
+        i, how = self._team(name, comp, day, women)
+        if i is not None and self.teams[i]["key"].split("|")[0].endswith("-w") != women:
+            return None, "group mismatch"
+        return i, how
+
+    def _team(self, name: str, comp: str | None, day: int | None = None, women: bool = False):
         n = norm(name)
         ne = expand(n)
         pool = self.members.get(comp, set()) if comp else set()
@@ -152,6 +230,8 @@ class Resolver:
             for i in pool:
                 t = self.teams[i]
                 for x in {t["key"].split("|", 1)[1]} | {norm(v) for v in t["names"].split("|") if v}:
+                    if not x:
+                        continue
                     pool_norms.setdefault(x, set()).add(i)
                     pool_norms.setdefault(expand(x), set()).add(i)
             # containment ("coventry" in "coventry city"), then close string match
@@ -159,16 +239,16 @@ class Resolver:
             cont = [x for x in pool_norms if toks and (toks <= set(x.split()) or set(x.split()) <= toks)]
             if len(cont) >= 1:
                 ids = set().union(*(pool_norms[x] for x in cont))
-                if len(ids) == 1:
+                if len(ids) == 1 and self.same(name, next(iter(ids))):
                     return next(iter(ids)), "contained in competition"
             best = difflib.get_close_matches(ne, list(pool_norms), n=1, cutoff=0.72)
-            if best:
+            if best and self.same(name, pick(pool_norms[best[0]])):
                 return pick(pool_norms[best[0]]), "close match in competition"
         for cand in (n, ne):
             if cand in self.by_norm:
                 return pick(self.by_norm[cand]), "exact (outside competition)"
         best = difflib.get_close_matches(ne, self.norm_list, n=1, cutoff=0.86)
-        if best:
+        if best and self.same(name, pick(self.by_norm[best[0]])):
             return pick(self.by_norm[best[0]]), "close match (any competition)"
         return None, "unknown"
 
@@ -335,7 +415,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
             notes.append(f"competition '{ctext}' not in data; global soccer averages")
     for nm, i, how in ((game["home"], hi, hb), (game["away"], ai, ab)):
         if i is None:
-            notes.append(f"{nm}: unknown team, competition-level prior (new-team rating)")
+            notes.append(f"{nm}: group mismatch, competition-level prior (new-team rating)" if how == "group mismatch" else f"{nm}: unknown team, competition-level prior (new-team rating)")
         elif how not in ("exact",):
             notes.append(f"{nm} -> {teams[i]['name']} ({how})")
     hs = team_state(teams[hi] if hi is not None else None, P, day)

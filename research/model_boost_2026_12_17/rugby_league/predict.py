@@ -232,7 +232,7 @@ def _engine(st, pool, grp, kh, ka, neutral, day):
         return None
 
     def side(t):
-        age = day - t["last"] if t["last"] else 30
+        age = max(day - t["last"], 0) if t["last"] else 30
         decay = 0.5 ** (max(age - 45, 0) / 220)
         return [t["rating"] * decay, t["surface"].get(grp, 0.0) * decay, math.log1p(min(100, t["n"])),
                 math.log1p(min(age, 30)), sum(day - d0 <= 7 for d0 in t["recent"]), float(age > 45),
@@ -337,6 +337,8 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None) -> list
         gday = dt.date(2026, 12, 15)
     st = _load_committed()
     asof = dt.date.fromisoformat(as_of[:10]) if as_of else None
+    if asof is None and gday.toordinal() <= st["last_day"]:
+        asof = gday  # a game inside the saved history is answered from results before it, never from the later state
     if asof is not None and asof.toordinal() <= st["last_day"]:
         st = _replay(asof, pool)
     day = max(gday.toordinal(), (asof.toordinal() if asof else 0))

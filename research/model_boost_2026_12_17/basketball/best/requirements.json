@@ -1,0 +1,281 @@
+{
+ "sport": "Basketball",
+ "created": "2026-12-18",
+ "model": "best/predict_best.py",
+ "what_to_put_in_a_request": [
+  "Price (both sides, every line) - REQUIRED",
+  "Opening with price if betting the opener (NBA opening totals are the one place the model beats the market)",
+  "NBA: Out for both teams (questionable marked)",
+  "Venue only if neutral"
+ ],
+ "quality": {
+  "FULL": "price for the contract and every required/recommended key",
+  "PARTIAL": "a price, or any of Out/Opening/Close",
+  "MINIMAL": "lines only"
+ },
+ "required_meaning": "without it the model's probability should not be used for a bet",
+ "keys": [
+  {
+   "key": "price",
+   "aliases": [
+    "prices"
+   ],
+   "format": "Price: Spurs -2.5 @ 1.91; Raptors +2.5 @ 1.91; Over 217.5 @ 1.95; Under 217.5 @ 1.87 (decimal or American odds; both sides at the request's line)",
+   "level": "REQUIRED",
+   "competitions": "all",
+   "changes_p": true,
+   "available": "at bet time, from the bookmaker",
+   "measured": {
+    "metric": "test-years log loss change x1000 (with minus without), game bootstrap 95%",
+    "NBA spread close": [
+     -0.41,
+     -0.8,
+     -0.04
+    ],
+    "NBA total close": [
+     -0.15,
+     -0.44,
+     0.13
+    ],
+    "NBA total open": [
+     -0.24,
+     -0.92,
+     0.48
+    ],
+    "NCAA spread open": [
+     -1.05,
+     -1.97,
+     -0.07
+    ],
+    "NCAA spread close": [
+     0.4,
+     -0.57,
+     1.43
+    ],
+    "winner: model minus market (NBA, NCAA, WNBA)": [
+     [
+      23.7,
+      18.0,
+      29.4
+     ],
+     [
+      16.4,
+      9.0,
+      23.9
+     ],
+     [
+      22.1,
+      2.1,
+      42.7
+     ]
+    ]
+   },
+   "if_missing": "market_p = 0.5 at the request's line, market_p_assumed=True; winner rows use the score model; probability not for a bet",
+   "source": "bookmaker screen at bet time; history: ESPN pickcenter / core odds"
+  },
+  {
+   "key": "opening",
+   "aliases": [
+    "open"
+   ],
+   "format": "Opening: Over 219.5 @ 1.91; Under 219.5 @ 1.91 (posted 16 December 2026 10:00 AEDT)",
+   "level": "RECOMMENDED (NBA); OPTIONAL (NCAA)",
+   "competitions": "NBA, NCAA",
+   "changes_p": true,
+   "available": "when the book first posts (evening before / morning of game day)",
+   "measured": {
+    "NBA total open": [
+     -4.22,
+     -5.91,
+     -2.53
+    ],
+    "NBA spread open": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "NCAA spread open": [
+     1.09,
+     0.19,
+     1.98
+    ],
+    "NCAA total open": [
+     0.84,
+     -1.27,
+     2.75
+    ],
+    "dev NBA total open": -1.08,
+    "dev NCAA spread open": -0.24,
+    "dev NCAA total open": -1.02
+   },
+   "if_missing": "line treated as a closing-type line (NBA: p = market_p); opening-total WATCH rule cannot fire",
+   "source": "record the first posted line; history: SBR archive to 2022, ESPN core odds from 2023-24"
+  },
+  {
+   "key": "out",
+   "aliases": [
+    "injuries"
+   ],
+   "format": "Out: Spurs: Victor Wembanyama, Dylan Harper (questionable); Raptors: none",
+   "level": "RECOMMENDED (NBA)",
+   "competitions": "NBA",
+   "changes_p": "only at NBA opening totals (via the blend); always changes p_model",
+   "available": "official NBA injury report (filed by 5 PM local the day before; updated through game day)",
+   "measured": {
+    "p_model NBA spread close": [
+     -2.86,
+     -6.01,
+     0.4
+    ],
+    "p_model NBA total close": [
+     -0.91,
+     -3.02,
+     1.28
+    ],
+    "p_model NBA total open": [
+     -1.91,
+     -4.41,
+     0.5
+    ],
+    "p NBA total open": [
+     -0.55,
+     -1.15,
+     0.04
+    ],
+    "margin MAE (edge round, test)": "10.995 -> 10.93",
+    "dev p_model spread close/open": [
+     -2.6,
+     -4.6
+    ],
+    "dev p_model total close/open": [
+     1.8,
+     1.6
+    ]
+   },
+   "if_missing": "played-last-game rule from the committed player state (itself p_model -3.07 [-5.77, -0.53] at the closing spread vs no availability)",
+   "requires": "player state no more than 4 days older than the game (params/players_nba.json.gz; refresh with build_best.py)",
+   "source": "ak-static.cms.nba.com/referee/injury/ official injury report PDFs"
+  },
+  {
+   "key": "close",
+   "format": "Close: Over 218.5 @ 1.91; Under 218.5 @ 1.91",
+   "level": "OPTIONAL",
+   "changes_p": "only as the market price when Price is absent",
+   "available": "at tip-off",
+   "measured": "not an input beyond market_p",
+   "if_missing": "nothing",
+   "source": "ESPN pickcenter / core odds"
+  },
+  {
+   "key": "venue",
+   "format": "Venue: <arena> (neutral)",
+   "level": "OPTIONAL",
+   "changes_p": "only 'neutral' (removes home edge; part of the base model)",
+   "available": "schedule",
+   "measured": "base-model input; not separately ablated",
+   "if_missing": "home edge applied",
+   "source": "league schedule"
+  },
+  {
+   "key": "rest",
+   "format": "Rest: Spurs 0 (back-to-back); Raptors 2",
+   "level": "OPTIONAL (not used)",
+   "changes_p": false,
+   "available": "schedule",
+   "measured": {
+    "2026 GBM true vs default schedule inputs, margin/total MAE": {
+     "NBA": [
+      "11.606 vs 11.628",
+      "14.624 vs 14.609"
+     ],
+     "NCAA": [
+      "9.314 vs 9.307",
+      "13.723 vs 13.707"
+     ],
+     "WNBA": [
+      "10.116 vs 10.145",
+      "16.386 vs 16.430"
+     ]
+    },
+    "verdict": "no consistent gain"
+   },
+   "if_missing": "rest from the committed schedule",
+   "source": "league schedule"
+  },
+  {
+   "key": "starters",
+   "aliases": [
+    "lineups",
+    "lineup"
+   ],
+   "format": "Lineups: Spurs: Fox, Castle, ...",
+   "level": "OPTIONAL (not used)",
+   "changes_p": false,
+   "available": "about 30 minutes before tip",
+   "measured": "not tested",
+   "if_missing": "nothing",
+   "source": "team announcements; history: ESPN player boxes (starter flag)"
+  },
+  {
+   "key": "referee",
+   "format": "Referee: Scott Foster",
+   "level": "OPTIONAL (not used)",
+   "changes_p": false,
+   "available": "NBA: 9 AM ET on game day",
+   "measured": "no history collected",
+   "if_missing": "nothing",
+   "source": "official.nba.com referee assignments"
+  },
+  {
+   "key": "book",
+   "format": "Book: Pinnacle",
+   "level": "OPTIONAL (not used)",
+   "changes_p": false,
+   "measured": "not testable",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "bet time",
+   "format": "Bet time: 17 December 2026 09:30 AEDT",
+   "level": "OPTIONAL (not used)",
+   "changes_p": false,
+   "measured": "no intraday price history",
+   "if_missing": "nothing"
+  },
+  {
+   "key": "notes",
+   "format": "free text",
+   "level": "ignored",
+   "changes_p": false
+  }
+ ],
+ "unrecorded_information": [
+  {
+   "information": "price available at bet time (intraday odds)",
+   "start": "Price + Bet time in every request; Close after the game"
+  },
+  {
+   "information": "late scratches / minutes limits after the last injury report",
+   "start": "record the final pre-tip injury report with the request"
+  },
+  {
+   "information": "NCAA availability",
+   "start": "add Out: to NCAA requests"
+  },
+  {
+   "information": "NBL, WNBA, European lines",
+   "start": "log Price and Close on every such request"
+  },
+  {
+   "information": "referee crews",
+   "start": "record Referee: from official.nba.com assignments"
+  }
+ ],
+ "passed_rules": [],
+ "watch_rules": [
+  "NBA opening total, lag model p>=0.55 (test +2.9%, interval -1.3% to +7.1%)"
+ ],
+ "pending": [
+  "market agent's frozen NBA|T|open rule: test not run when this was built"
+ ]
+}

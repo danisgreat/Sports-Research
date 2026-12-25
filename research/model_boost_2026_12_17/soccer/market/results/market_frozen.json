@@ -1,0 +1,97 @@
+{
+ "ou_resid_open": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 645,
+  "dev_roi": 0.0675813953488372,
+  "dev_ev_at_close": 0.05000616036001784,
+  "lam": 1000.0
+ },
+ "ou_bias_open": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 2114,
+  "dev_roi": 0.03258278145695363,
+  "dev_ev_at_close": 0.0473547481139971,
+  "lam": 1000.0
+ },
+ "ou_move": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 420,
+  "dev_roi": 0.08876190476190476,
+  "dev_ev_at_close": 0.05926265879165238,
+  "lam": 30.0
+ },
+ "ou_resid_close": {
+  "basis": "cmax",
+  "threshold": 0.04,
+  "dev_bets": 1798,
+  "dev_roi": 0.012886540600667398,
+  "dev_ev_at_close": 0.05692951528203958,
+  "lam": 1000.0
+ },
+ "ah_resid_open": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 468,
+  "dev_roi": 0.07844017094017093,
+  "dev_ev_at_close": 0.05065095666879473,
+  "lam": 1000.0
+ },
+ "ah_bias_open": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 1086,
+  "dev_roi": 0.050722836095764265,
+  "dev_ev_at_close": 0.04624814448896155,
+  "lam": 1000.0
+ },
+ "ah_move": {
+  "basis": "max",
+  "threshold": 0.02,
+  "dev_bets": 1179,
+  "dev_roi": 0.08644189991518235,
+  "dev_ev_at_close": 0.03408656711489688,
+  "lam": 1000.0
+ },
+ "ou_consensus": {
+  "basis": "max",
+  "threshold": 0.02,
+  "dev_bets": 4485,
+  "dev_roi": 0.04283835005574136,
+  "dev_ev_at_close": 0.022149704466132857,
+  "lam": null
+ },
+ "ou_sharp": {
+  "basis": "max",
+  "threshold": 0.02,
+  "dev_bets": 1813,
+  "dev_roi": 0.04158852730281301,
+  "dev_ev_at_close": 0.03440527213665049,
+  "lam": null
+ },
+ "ah_consensus": {
+  "basis": "max",
+  "threshold": 0.04,
+  "dev_bets": 418,
+  "dev_roi": 0.08209330143540669,
+  "dev_ev_at_close": 0.061178960292603765,
+  "lam": null
+ },
+ "ah_sharp": {
+  "basis": "max",
+  "threshold": 0.02,
+  "dev_bets": 1635,
+  "dev_roi": 0.07538226299694188,
+  "dev_ev_at_close": 0.034558297525784584,
+  "lam": null
+ },
+ "_meta": {
+  "written_utc": "2026-12-18T04:16:30+00:00",
+  "selection": "per family: highest development return (out-of-sample dev years for fitted families) among price bases x thresholds with >= 300 bets",
+  "max_guard": 1.15,
+  "rules_and_models_tried": 108,
+  "dev_end": "2022-12-31"
+ }
+}

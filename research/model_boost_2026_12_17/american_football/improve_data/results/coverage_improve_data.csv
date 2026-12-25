@@ -1,0 +1,187 @@
+block,comp,season,games,covered,share
+college_qb (both starters identified),NCAA D2/D3,2023,2114,1,0.0
+college_qb (both starters identified),NCAA FBS,2014,868,807,0.93
+college_qb (both starters identified),NCAA FBS,2015,870,820,0.943
+college_qb (both starters identified),NCAA FBS,2016,873,815,0.934
+college_qb (both starters identified),NCAA FBS,2017,874,826,0.945
+college_qb (both starters identified),NCAA FBS,2018,884,829,0.938
+college_qb (both starters identified),NCAA FBS,2019,888,844,0.95
+college_qb (both starters identified),NCAA FBS,2020,570,518,0.909
+college_qb (both starters identified),NCAA FBS,2021,887,803,0.905
+college_qb (both starters identified),NCAA FBS,2022,896,838,0.935
+college_qb (both starters identified),NCAA FBS,2023,910,902,0.991
+college_qb (both starters identified),NCAA FBS,2024,919,912,0.992
+college_qb (both starters identified),NCAA FBS,2025,934,930,0.996
+college_qb (both starters identified),NCAA FBS,2026,904,900,0.996
+college_qb (both starters identified),NCAA FCS,2022,701,460,0.656
+college_qb (both starters identified),NCAA FCS,2023,692,549,0.793
+college_qb (both starters identified),NCAA FCS,2024,746,648,0.869
+college_qb (both starters identified),NCAA FCS,2025,753,703,0.934
+college_qb (both starters identified),NCAA FCS,2026,742,675,0.91
+college_absent proxy,NCAA D2/D3,2023,2114,1,0.0
+college_absent proxy,NCAA FBS,2014,868,810,0.933
+college_absent proxy,NCAA FBS,2015,870,822,0.945
+college_absent proxy,NCAA FBS,2016,873,816,0.935
+college_absent proxy,NCAA FBS,2017,874,828,0.947
+college_absent proxy,NCAA FBS,2018,884,833,0.942
+college_absent proxy,NCAA FBS,2019,888,847,0.954
+college_absent proxy,NCAA FBS,2020,570,519,0.911
+college_absent proxy,NCAA FBS,2021,887,819,0.923
+college_absent proxy,NCAA FBS,2022,896,839,0.936
+college_absent proxy,NCAA FBS,2023,910,903,0.992
+college_absent proxy,NCAA FBS,2024,919,914,0.995
+college_absent proxy,NCAA FBS,2025,934,930,0.996
+college_absent proxy,NCAA FBS,2026,904,901,0.997
+college_absent proxy,NCAA FCS,2022,701,477,0.68
+college_absent proxy,NCAA FCS,2023,692,567,0.819
+college_absent proxy,NCAA FCS,2024,746,670,0.898
+college_absent proxy,NCAA FCS,2025,753,718,0.954
+college_absent proxy,NCAA FCS,2026,742,728,0.981
+nfl_injury_report,NFL,2009,267,267,1.0
+nfl_injury_report,NFL,2010,267,267,1.0
+nfl_injury_report,NFL,2011,267,267,1.0
+nfl_injury_report,NFL,2012,267,267,1.0
+nfl_injury_report,NFL,2013,267,267,1.0
+nfl_injury_report,NFL,2014,267,267,1.0
+nfl_injury_report,NFL,2015,267,267,1.0
+nfl_injury_report,NFL,2016,267,267,1.0
+nfl_injury_report,NFL,2017,267,267,1.0
+nfl_injury_report,NFL,2018,267,267,1.0
+nfl_injury_report,NFL,2019,267,267,1.0
+nfl_injury_report,NFL,2020,269,269,1.0
+nfl_injury_report,NFL,2021,285,285,1.0
+nfl_injury_report,NFL,2022,284,284,1.0
+nfl_injury_report,NFL,2023,285,285,1.0
+nfl_injury_report,NFL,2024,285,285,1.0
+nfl_injury_report,NFL,2025,285,285,1.0
+nfl_injury_report,NFL,2026,208,208,1.0
+"opener ESPN book (price, no time)",NCAA FBS,2025,934,249,0.267
+"opener ESPN book (price, no time)",NCAA FBS,2026,904,904,1.0
+"opener ESPN book (price, no time)",NCAA FCS,2026,742,672,0.906
+"opener ESPN book (price, no time)",NFL,2024,285,284,0.996
+"opener ESPN book (price, no time)",NFL,2025,285,282,0.989
+"opener ESPN book (price, no time)",NFL,2026,208,208,1.0
+"opener ESPN book (price, no time)",NFL Preseason,2024,49,49,1.0
+"opener ESPN book (price, no time)",NFL Preseason,2025,49,48,0.98
+"opener ESPN book (price, no time)",NFL Preseason,2026,49,49,1.0
+opener ESPN movement (price + time),NFL,2022,284,281,0.989
+opener any (incl. edge market table),NCAA FBS,2011,812,12,0.015
+opener any (incl. edge market table),NCAA FBS,2012,840,793,0.944
+opener any (incl. edge market table),NCAA FBS,2013,849,811,0.955
+opener any (incl. edge market table),NCAA FBS,2014,868,828,0.954
+opener any (incl. edge market table),NCAA FBS,2015,870,861,0.99
+opener any (incl. edge market table),NCAA FBS,2016,873,851,0.975
+opener any (incl. edge market table),NCAA FBS,2017,874,863,0.987
+opener any (incl. edge market table),NCAA FBS,2018,884,869,0.983
+opener any (incl. edge market table),NCAA FBS,2019,888,874,0.984
+opener any (incl. edge market table),NCAA FBS,2020,570,568,0.996
+opener any (incl. edge market table),NCAA FBS,2021,887,887,1.0
+opener any (incl. edge market table),NCAA FBS,2022,896,884,0.987
+opener any (incl. edge market table),NCAA FBS,2023,910,849,0.933
+opener any (incl. edge market table),NCAA FBS,2024,919,861,0.937
+opener any (incl. edge market table),NCAA FBS,2025,934,934,1.0
+opener any (incl. edge market table),NCAA FBS,2026,904,904,1.0
+opener any (incl. edge market table),NCAA FCS,2016,678,8,0.012
+opener any (incl. edge market table),NCAA FCS,2017,689,9,0.013
+opener any (incl. edge market table),NCAA FCS,2018,686,2,0.003
+opener any (incl. edge market table),NCAA FCS,2019,755,14,0.019
+opener any (incl. edge market table),NCAA FCS,2020,280,248,0.886
+opener any (incl. edge market table),NCAA FCS,2021,683,615,0.9
+opener any (incl. edge market table),NCAA FCS,2022,701,556,0.793
+opener any (incl. edge market table),NCAA FCS,2023,692,19,0.027
+opener any (incl. edge market table),NCAA FCS,2024,746,2,0.003
+opener any (incl. edge market table),NCAA FCS,2025,753,4,0.005
+opener any (incl. edge market table),NCAA FCS,2026,742,672,0.906
+opener any (incl. edge market table),NFL,2009,267,267,1.0
+opener any (incl. edge market table),NFL,2010,267,267,1.0
+opener any (incl. edge market table),NFL,2011,267,267,1.0
+opener any (incl. edge market table),NFL,2012,267,267,1.0
+opener any (incl. edge market table),NFL,2013,267,267,1.0
+opener any (incl. edge market table),NFL,2014,267,267,1.0
+opener any (incl. edge market table),NFL,2015,267,267,1.0
+opener any (incl. edge market table),NFL,2016,267,267,1.0
+opener any (incl. edge market table),NFL,2017,267,267,1.0
+opener any (incl. edge market table),NFL,2018,267,267,1.0
+opener any (incl. edge market table),NFL,2019,267,267,1.0
+opener any (incl. edge market table),NFL,2020,269,269,1.0
+opener any (incl. edge market table),NFL,2021,285,285,1.0
+opener any (incl. edge market table),NFL,2022,284,284,1.0
+opener any (incl. edge market table),NFL,2023,285,285,1.0
+opener any (incl. edge market table),NFL,2024,285,285,1.0
+opener any (incl. edge market table),NFL,2025,285,285,1.0
+opener any (incl. edge market table),NFL,2026,208,208,1.0
+opener any (incl. edge market table),NFL Preseason,2016,64,64,1.0
+opener any (incl. edge market table),NFL Preseason,2017,64,64,1.0
+opener any (incl. edge market table),NFL Preseason,2018,65,65,1.0
+opener any (incl. edge market table),NFL Preseason,2019,65,59,0.908
+opener any (incl. edge market table),NFL Preseason,2021,48,47,0.979
+opener any (incl. edge market table),NFL Preseason,2024,49,49,1.0
+opener any (incl. edge market table),NFL Preseason,2025,49,46,0.939
+opener any (incl. edge market table),NFL Preseason,2026,49,49,1.0
+opening price (any),NCAA FBS,2025,934,241,0.258
+opening price (any),NCAA FBS,2026,904,904,1.0
+opening price (any),NCAA FCS,2026,742,672,0.906
+opening price (any),NFL,2010,267,1,0.004
+opening price (any),NFL,2011,267,1,0.004
+opening price (any),NFL,2012,267,58,0.217
+opening price (any),NFL,2013,267,71,0.266
+opening price (any),NFL,2014,267,93,0.348
+opening price (any),NFL,2022,284,284,1.0
+opening price (any),NFL,2023,285,275,0.965
+opening price (any),NFL,2024,285,285,1.0
+opening price (any),NFL,2025,285,285,1.0
+opening price (any),NFL,2026,208,208,1.0
+opening price (any),NFL Preseason,2024,49,49,1.0
+opening price (any),NFL Preseason,2025,49,46,0.939
+opening price (any),NFL Preseason,2026,49,49,1.0
+weather forecast MOS day-before,NFL,2012,267,26,0.097
+weather forecast MOS day-before,NFL,2013,267,24,0.09
+weather forecast MOS day-before,NFL,2014,267,25,0.094
+weather forecast MOS day-before,NFL,2015,267,25,0.094
+weather forecast MOS day-before,NFL,2016,267,26,0.097
+weather forecast MOS day-before,NFL,2017,267,27,0.101
+weather forecast MOS day-before,NFL,2018,267,30,0.112
+weather forecast MOS day-before,NFL,2019,267,29,0.109
+weather forecast MOS day-before,NFL,2020,269,26,0.097
+weather forecast MOS day-before,NFL,2021,285,32,0.112
+weather forecast MOS day-before,NFL,2022,284,28,0.099
+weather forecast MOS day-before,NFL,2023,285,32,0.112
+weather forecast MOS day-before,NFL,2024,285,27,0.095
+weather forecast MOS day-before,NFL,2025,285,20,0.07
+weather forecast MOS day-before,NFL,2026,208,14,0.067
+weather forecast Open-Meteo d1,NFL,2024,285,17,0.06
+weather forecast Open-Meteo d1,NFL,2025,285,20,0.07
+weather forecast Open-Meteo d1,NFL,2026,208,2,0.01
+venue neutral (CFBD cross-check row),NCAA D2/D3,2021,884,882,0.998
+venue neutral (CFBD cross-check row),NCAA D2/D3,2022,2102,2100,0.999
+venue neutral (CFBD cross-check row),NCAA D2/D3,2023,2114,2114,1.0
+venue neutral (CFBD cross-check row),NCAA D2/D3,2024,2117,2117,1.0
+venue neutral (CFBD cross-check row),NCAA D2/D3,2025,2137,2137,1.0
+venue neutral (CFBD cross-check row),NCAA FBS,2011,812,777,0.957
+venue neutral (CFBD cross-check row),NCAA FBS,2012,840,805,0.958
+venue neutral (CFBD cross-check row),NCAA FBS,2013,849,813,0.958
+venue neutral (CFBD cross-check row),NCAA FBS,2014,868,829,0.955
+venue neutral (CFBD cross-check row),NCAA FBS,2015,870,829,0.953
+venue neutral (CFBD cross-check row),NCAA FBS,2016,873,832,0.953
+venue neutral (CFBD cross-check row),NCAA FBS,2017,874,834,0.954
+venue neutral (CFBD cross-check row),NCAA FBS,2018,884,845,0.956
+venue neutral (CFBD cross-check row),NCAA FBS,2019,888,848,0.955
+venue neutral (CFBD cross-check row),NCAA FBS,2020,570,542,0.951
+venue neutral (CFBD cross-check row),NCAA FBS,2021,887,849,0.957
+venue neutral (CFBD cross-check row),NCAA FBS,2022,896,854,0.953
+venue neutral (CFBD cross-check row),NCAA FBS,2023,910,910,1.0
+venue neutral (CFBD cross-check row),NCAA FBS,2024,919,919,1.0
+venue neutral (CFBD cross-check row),NCAA FBS,2025,934,934,1.0
+venue neutral (CFBD cross-check row),NCAA FBS,2026,904,904,1.0
+venue neutral (CFBD cross-check row),NCAA FCS,2014,731,713,0.975
+venue neutral (CFBD cross-check row),NCAA FCS,2015,681,662,0.972
+venue neutral (CFBD cross-check row),NCAA FCS,2016,678,670,0.988
+venue neutral (CFBD cross-check row),NCAA FCS,2017,689,671,0.974
+venue neutral (CFBD cross-check row),NCAA FCS,2018,686,666,0.971
+venue neutral (CFBD cross-check row),NCAA FCS,2019,755,729,0.966
+venue neutral (CFBD cross-check row),NCAA FCS,2020,280,21,0.075
+venue neutral (CFBD cross-check row),NCAA FCS,2021,683,677,0.991
+venue neutral (CFBD cross-check row),NCAA FCS,2022,701,697,0.994
+venue neutral (CFBD cross-check row),NCAA FCS,2023,692,692,1.0
+venue neutral (CFBD cross-check row),NCAA FCS,2024,746,746,1.0
+venue neutral (CFBD cross-check row),NCAA FCS,2025,753,753,1.0

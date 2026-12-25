@@ -1,0 +1,12 @@
+,value
+nhl_games_2023_10_to_2026_12_15,4727
+games_with_preview,4606
+games_preview_modified_before_puck_drop,4457
+games_evaluated,4405
+announced_equals_actual,0.9317
+schedule_predicted_equals_actual,0.6127
+announced_equals_actual_when_status_confirms,0.9656
+share_status_confirms,0.2142
+median_hours_before_puck_drop,6.26
+p10_hours_before_puck_drop,2.04
+reproduction_max_abs_diff_vs_edge,"{""q_act_h"": 1.1102230246251565e-16, ""q_act_a"": 1.1102230246251565e-16, ""q_pred_h"": 1.1102230246251565e-16, ""q_pred_a"": 1.1102230246251565e-16, ""q_norm_h"": 1.1102230246251565e-16, ""q_norm_a"": 1.1102230246251565e-16}"

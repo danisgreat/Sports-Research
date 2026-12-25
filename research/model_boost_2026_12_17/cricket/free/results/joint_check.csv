@@ -1,0 +1,8 @@
+pair,group,matches,link,both_over_seen,both_over_model,both_over_if_independent,logloss_model,logloss_independent,diff,lo,hi
+"T20_p & T20_total, same innings",all,6036,0.578,0.401,0.377,0.286,1.251,1.3417,-0.0907,-0.0998,-0.082
+"T20_p & T20_total, same innings",BBL,152,0.578,0.349,0.372,0.277,1.2606,1.3719,-0.1113,-0.1665,-0.0506
+"T20_p & T20_total, same innings",WBBL,157,0.578,0.382,0.371,0.276,1.3251,1.3715,-0.0464,-0.1113,0.0181
+"T20_o10 & T20_total, same innings",all,5574,0.725,0.451,0.413,0.296,1.1892,1.3317,-0.1426,-0.1543,-0.1309
+"T20_o10 & T20_total, same innings",BBL,151,0.725,0.371,0.412,0.287,1.2628,1.3789,-0.1162,-0.1929,-0.037
+"T20_o10 & T20_total, same innings",WBBL,157,0.725,0.433,0.407,0.282,1.2604,1.3742,-0.1138,-0.1893,-0.0343
+"ODI_o10 & ODI_total, same innings",all,1123,0.42,0.322,0.327,0.262,1.3174,1.3492,-0.0318,-0.0473,-0.0162

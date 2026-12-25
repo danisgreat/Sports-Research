@@ -1,0 +1,4 @@
+group,games,actual_margin,first_game_prior,average_side,rmse_prior,rmse_average,share_won
+college,813,-36.94,-23.30,0.74,23.48,42.34,0.017
+NBA/WNBA,13,-9.23,0.54,2.83,16.93,17.63,0.308
+other leagues,357,-4.62,-2.04,-0.76,16.61,17.00,0.395

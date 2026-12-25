@@ -105,6 +105,19 @@ def _fit_for(as_of: str | None, history=None) -> tuple[dict, str]:
     return f, f"refitted on games known by {as_of[:10]}"
 
 
+def ground(text: str, known=()) -> tuple[str, str | None]:
+    """(the name the results use for this ground, its state). Reads sponsors' and short names and a city behind a comma: "SCG", "The Gabba, Brisbane"."""
+    if "venues" not in _CACHE:
+        with open(os.path.join(HERE, "params", "venues.json"), encoding="utf8") as fh:
+            _CACHE["venues"] = json.load(fh)["venues"]
+    plain = lambda s: " ".join(w for w in re.findall(r"[a-z0-9]+", str(s).lower().replace("'", "").replace(".", "")) if w != "the")  # noqa: E731
+    for part in dict.fromkeys((text, text.split(",")[0], text.split(" - ")[0])):
+        for state, names in _CACHE["venues"]:
+            if plain(part) in [plain(n) for n in names]:
+                return next((n for n in names if n in known), names[0]), state
+    return text, None
+
+
 def _features(fit: dict, comp: str, home: str | None, away: str | None, day: int, final: bool, neutral: bool,
               venue: str | None, venue_state: str | None, notes: list):
     p = fit["params"]
@@ -131,6 +144,9 @@ def _features(fit: dict, comp: str, home: str | None, away: str | None, day: int
         notes.append("neutral venue: no travel or ground-familiarity edge")
     else:
         hv = c["home_venue"].get(home) if home else None
+        if venue:
+            venue, where = ground(str(venue), {k for t in c["familiarity"].values() for k in t})
+            venue_state = venue_state or where
         venue = venue or (hv[0] if hv else None)
         vstate = venue_state or (hv[1] if hv and venue == hv[0] else hs_state)
         hi, ai = float(hs_state != vstate), float(as_state != vstate)

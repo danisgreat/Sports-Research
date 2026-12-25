@@ -1,0 +1,12 @@
+{
+ "written_utc": "2026-12-18T04:10Z",
+ "written_before": "downloading or reading any football-data.co.uk file for seasons before 2015-16, and before reading any Scottish League Two (SC3) outcome dated before 1 Jan 2016",
+ "hypothesis": "Scottish League Two over/under 2.5 goals is softly priced: backing the model's side when the model's P(over 2.5) differs from the de-margined early (pre-match) price by >= 0.04 returns more than zero at the early AVERAGE price.",
+ "origin": "post-hoc observation in edge/REPORT_EDGE.md section 7 (test years 2023-2026: +12.7%, 278 bets) and the closing-line test (2019-2026). Development years 2016-2022 gave -2.0%. So every SC3 game from 2016 on has been used. The only SC3 data not yet used for it: games before 1 Jan 2016.",
+ "data": "football-data.co.uk SC3 files (mmz4281/<season>/SC3.csv), seasons 2005-06 to 2015-16; games dated 1 Jul 2010 to 31 Dec 2015 (2005-2010 is rating warm-up history in the games table) with Betbrain average over/under 2.5 pre-match prices (BbAv>2.5, BbAv<2.5) matched to the games table.",
+ "model_probability": "the stage-1 walk-forward expected 90-minute goals m1_ft (folds/model.parquet; ratings walk only earlier results; the chosen stage-2 model has no folds before 2016) -> P(total >= 3) under negative binomial r=60 (the committed 90-minute dispersion) -> Platt recalibration fitted on the three previous calendar years of all 22 football-data divisions' games (results only, no prices). Caveat: stage-1 learning rates were tuned on 2009-2015 results (no prices).",
+ "rule": "q = de-margined BbAv price (proportional). Back OVER if p > q else UNDER, when |p - q| >= 0.04. Flat 1-unit stakes.",
+ "primary_endpoint": "return at the BbAv (average) early price; success iff the game-bootstrap 95% interval (10,000 resamples) lies above 0.",
+ "secondary_reported_not_decisive": ["return at BbMx (best) early price", "thresholds 0.02 and 0.06", "same rule on the other 21 divisions in the same years (placebo)", "SC3 seasons 2005-06 to 2009-10 (warm-up ratings) separately"],
+ "expected_power": "about 60-80 bets per season over 5.5 seasons -> roughly 300-450 bets; a true +5% edge would be detected with probability well under 50%; a null result therefore does not prove there is no edge, but a positive interval would be strong support."
+}

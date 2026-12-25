@@ -1,0 +1,13 @@
+block,family,line,dev_games,slope_dev,test_games,test_logloss_vs_half,lo,hi,test_side_hit,note
+cfb_qb,spread,opening,5345,0.420546,2601,-0.001057,-0.002000,-0.000081,0.514418,run 1 (before the ESPN 2024-2026 book openers were parsed)
+cfb_qb,spread,closing,5378,0.077999,2681,-0.000117,-0.000293,0.000063,0.503170,run 1
+nfl_inj,spread,opening,1824,2.673138,950,-0.002460,-0.006318,0.001262,0.535789,run 1 (NFL openers 2023-2026 from nfelo only)
+nfl_inj,spread,closing,1837,-0.263340,1070,0.000278,-0.000076,0.000634,0.481308,run 1
+cfb_absent,spread,opening,2264,2.104780,1142,-0.000696,-0.003639,0.002260,0.515762,run 1
+cfb_absent,spread,closing,2281,1.067582,1157,-0.000199,-0.001756,0.001273,0.510804,run 1
+cfb_absent,total,opening,2281,0.835354,1145,-0.000373,-0.002248,0.001439,0.510044,run 1
+cfb_absent,total,closing,2294,0.427668,1171,0.000199,-0.000779,0.001083,0.491033,run 1
+nfl_v2close,spread,opening,1831,-0.216180,958,0.000176,-0.000290,0.000626,0.481211,run 1
+nfl_v2close,spread,closing,1843,-1.010821,1078,-0.000017,-0.001945,0.002037,0.487941,run 1
+nfl_v2close,total,opening,1845,0.854205,714,-0.001154,-0.006344,0.004399,0.530812,run 1
+nfl_v2close,total,closing,1874,0.516329,1099,-0.000314,-0.003149,0.002488,0.529572,run 1

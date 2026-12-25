@@ -1,0 +1,7 @@
+{
+ "draws": 1586842000,
+ "draws_ablation_bootstrap": 1221822000,
+ "draws_toss_chase_and_bootstrap": 363320000,
+ "draws_logged_lines_bootstrap": 1700000,
+ "seed": 20261225
+}

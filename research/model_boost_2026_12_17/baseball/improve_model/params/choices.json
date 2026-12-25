@@ -1,0 +1,55 @@
+{
+ "totals_size": "_size-2.0",
+ "dev_score_by_size": {
+  "_size-2.0": 0.6921606110876238,
+  "_size-1.5": 0.6921804917970009,
+  "_size-1.0": 0.6921946562080049,
+  "_size-0.5": 0.6922073903939251,
+  "": 0.6922207687864569
+ },
+ "cells": {
+  "WINNER|no price": {
+   "use": "improved",
+   "variant": "imp",
+   "dev_logloss_improved": 0.6730922921573972,
+   "dev_logloss_best": 0.6745449492842152
+  },
+  "HANDICAP|no price": {
+   "use": "improved",
+   "variant": "imp",
+   "dev_logloss_improved": 0.6803641983282384,
+   "dev_logloss_best": 0.6822118171531307
+  },
+  "TOTAL|no price": {
+   "use": "best",
+   "variant": "imp_size-2.0",
+   "dev_logloss_improved": 0.6931461520113035,
+   "dev_logloss_best": 0.6928880113820373
+  },
+  "TOTAL|c|price": {
+   "use": "best",
+   "variant": "imp_size-2.0",
+   "dev_logloss_improved": 0.692670204426644,
+   "dev_logloss_best": 0.692442780432684
+  },
+  "TOTAL|o|price": {
+   "use": "best",
+   "variant": "imp_open_size-2.0",
+   "dev_logloss_improved": 0.6912736687329969,
+   "dev_logloss_best": 0.6911234109709579
+  },
+  "WINNER|o|price": {
+   "use": "improved",
+   "variant": "imp_open",
+   "dev_logloss_improved": 0.6703195513044667,
+   "dev_logloss_best": 0.6705434646714558
+  },
+  "WINNER|c|price": {
+   "use": "market"
+  },
+  "HANDICAP|c|price": {
+   "use": "market"
+  }
+ },
+ "rule": "dispersion: lowest mean development log loss over the TOTAL recal, blend and resid_x layers (walk-forward 2014..Y-1); cells: improved score model only where its development log loss (walk-forward 2016..Y-1, Y=2017-2022, raw for no-price WINNER/HANDICAP) is below best's, else predict_best's own computation"
+}

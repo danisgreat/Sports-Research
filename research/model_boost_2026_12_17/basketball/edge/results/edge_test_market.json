@@ -1,0 +1,13 @@
+{
+ "games": 5120,
+ "brier_market_close_ml": 0.20197065228912722,
+ "brier_model": 0.21493119062389185,
+ "spread_mae_close": 10.620871604455736,
+ "spread_mae_open": 10.884274010013655,
+ "model_margin_mae": 10.991702268659457,
+ "games_with_open_total": 4375,
+ "games_with_close_total": 5118,
+ "total_mae_close": 14.265240328253224,
+ "total_mae_open": 14.483314285714286,
+ "model_total_mae_same_games": 14.697170458390504
+}

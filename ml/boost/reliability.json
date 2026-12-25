@@ -1,0 +1,38 @@
+{
+ "slope": 0.4301,
+ "slope_range": [
+  0.3093,
+  0.5546
+ ],
+ "games": 668,
+ "lines": 1692,
+ "through": "2026-11-24",
+ "use_from": "2026-12-15",
+ "months": {
+  "2026-07": {
+   "slope": 1.0,
+   "games": 0
+  },
+  "2026-08": {
+   "slope": 1.0,
+   "games": 0
+  },
+  "2026-09": {
+   "slope": 0.7026,
+   "games": 30
+  },
+  "2026-10": {
+   "slope": 0.4232,
+   "games": 349
+  },
+  "2026-11": {
+   "slope": 0.463,
+   "games": 548
+  },
+  "2026-12": {
+   "slope": 0.4305,
+   "games": 608
+  }
+ },
+ "source": "continuation/replay.csv (model probability, result, date and game only)"
+}

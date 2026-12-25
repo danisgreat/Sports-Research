@@ -1,0 +1,13 @@
+family,candidate,contracts,games,named_side_chased,logloss,brier,hit,note
+all,best_pre_toss,112,48,2,0.67983,0.24299,0.5893,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+all,improved_pre_toss,112,48,2,0.67767,0.24184,0.5804,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+all,best_actual_order,112,48,2,0.66695,0.23811,0.5893,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+all,improved_actual_order,112,48,2,0.66524,0.23731,0.5893,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+PERIOD,best_pre_toss,57,47,1,0.63984,0.22412,0.6491,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+PERIOD,improved_pre_toss,57,47,1,0.63777,0.22311,0.6316,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+PERIOD,best_actual_order,57,47,1,0.63747,0.22308,0.6667,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+PERIOD,improved_actual_order,57,47,1,0.63411,0.2215,0.6667,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+TEAM_TOTAL,best_pre_toss,55,45,1,0.72127,0.26255,0.5273,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+TEAM_TOTAL,improved_pre_toss,55,45,1,0.71903,0.26126,0.5273,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+TEAM_TOTAL,best_actual_order,55,45,1,0.69751,0.25369,0.5091,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)
+TEAM_TOTAL,improved_actual_order,55,45,1,0.69751,0.25369,0.5091,recomputed best vs bookline.py p_actual_order: max |dp| 0.0000 (chase draws differ)

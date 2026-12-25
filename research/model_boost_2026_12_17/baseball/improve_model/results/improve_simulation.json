@@ -1,0 +1,15 @@
+{
+ "bootstrap": {
+  "bootstrap_resamples": 600000,
+  "bootstrap_game_draws": 5588440000
+ },
+ "n_boot_per_interval": 20000,
+ "tried": {
+  "score_model_configs_on_dev (results/improve_dev_selection.csv)": 64,
+  "dispersion_slopes_on_dev (close and open tags)": 10,
+  "layer_variants_on_dev (single + stacked, results/improve_dev_layers.csv)": 54,
+  "served_cells_chosen_on_dev": 6,
+  "bet_rules_new": 0,
+  "test_runs": "2 (second run only aligned best's reference feature means with validate_best; improved numbers and choices unchanged)"
+ }
+}

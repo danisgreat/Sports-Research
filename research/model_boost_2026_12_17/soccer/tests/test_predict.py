@@ -118,3 +118,23 @@ def test_as_of_rebuild_uses_only_earlier_rows():
     rows = PR.predict(g, cs, as_of=as_of)
     _check_pairs(rows)
     assert all(f"state {last}" in r["basis"] for r in rows)
+
+def test_resolver_never_crosses_group():
+    teams = [dict(key="uk|alpha city", name="Alpha City", names="Alpha City", comps="League", last=1, ng=5), dict(key="uk-w|beta city", name="Beta City", names="Beta City", comps="League", last=1, ng=5)]
+    resolver = PR.Resolver(teams, [dict(comp="League")])
+    assert resolver.team("Alpha City", "League", women=False)[0] == 0
+    assert resolver.team("Beta City", "League", women=True)[0] == 1
+    assert resolver.team("Alpha City", "League", women=True)[0] is None
+    assert resolver.team("Alpha", "League", women=True)[0] is None
+    assert resolver.team("Alph City", "League", women=True)[0] is None
+    assert resolver.team("Beta City", "League", women=False)[0] is None
+    assert resolver.team("Beta", "League", women=False)[0] is None
+    assert resolver.team("Bta City", "League", women=False)[0] is None
+    assert resolver.team("Alpha City", None, women=True)[0] is None
+    assert resolver.team("Beta City", None, women=False)[0] is None
+
+def test_group_mismatch_is_reported(monkeypatch):
+    g, cs = _parsed()
+    monkeypatch.setattr(PR.Resolver, "team", lambda self, name, *args, **kwargs: (None, "group mismatch" if name == g["home"] else "unknown"))
+    rows = PR.predict(g, cs)
+    assert all("group mismatch" in r["basis"] and "unknown team" in r["basis"] for r in rows)

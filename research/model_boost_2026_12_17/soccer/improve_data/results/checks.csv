@@ -1,0 +1,30 @@
+source,check,n,agree,note
+referees,sources agree on the referee key where 2+ sources name one,34695,0.9496181005908632,
+xg,pl_sdp vs fbref home xG: correlation (agree column),6,0.991951571439272,mean 1.487 vs 1.433
+xg,fotmob vs pl_sdp home xG: correlation (agree column),744,0.999979114205539,mean 1.538 vs 1.538
+fotmob,matches matched (score agrees),10745,1.0,10745 of 11322
+fotmob,corners equal games-table corners,10421,0.9777372612992996,
+fotmob,corner total within 1 of games-table total,10421,0.9988484790327224,
+jleague,matches matched (score agrees),1717,1.0,1717 of 3855
+jleague,ht_h/ht_a equal games table,1712,0.9994158878504672,
+jleague,c_h/c_a equal games table,600,0.9616666666666668,
+fbref,matches matched (score agrees),53141,0.999642460623624,53141 of 75742
+pl_sdp,matches matched (score agrees),2040,1.0,2040 of 2040
+bundesliga,matches matched (score agrees),1953,1.0,1953 of 1953
+bundesliga,ht_h/ht_a equal games table,1953,1.0,
+11v11,matches matched (score agrees),6741,0.9998516540572616,6741 of 7098
+11v11,goal rows add up to the final score,7098,0.3736263736263736,
+11v11,derived half-time (goal minute <= 45) equals games-table half-time,2213,1.0,
+11v11,derived half-time (goal minute <= 46) equals games-table half-time,2213,0.982828739267962,
+martj42,matches matched (score agrees),15855,0.9994954273099969,15855 of 21172
+martj42,goal rows add up to the final score (2005+),21172,0.4541847723408275,
+martj42,derived half-time (goal minute <= 45) equals games-table half-time,319,1.0,
+martj42,derived half-time (goal minute <= 46) equals games-table half-time,319,0.987460815047022,
+brasileirao,matches matched (score agrees),1519,1.0,1519 of 1520
+brasileirao,c_h/c_a equal games table,1061,0.9622997172478792,
+tm,games matched to games table (score agrees),34159,0.996633390907228,34159 of 40274 TM games matched
+tm,goal events add up to the final score,40274,0.9766350499081292,
+tm,derived half-time (goals with minute <= 45) equals games-table half-time,28365,0.9998942358540456,
+tm,derived half-time (goals with minute <= 46) equals games-table half-time,28365,0.984593689405958,
+tm,derived half-time (goals with minute <= 47) equals games-table half-time,28365,0.9589282566543276,
+tm,derived half-time (goals with minute <= 48) equals games-table half-time,28365,0.9303719372466068,

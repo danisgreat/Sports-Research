@@ -1,0 +1,8 @@
+set,candidate,contracts,games,logloss,brier,hit,n_fav,wilson_lo,wilson_hi,ret,ret_lo,ret_hi,late_hit,late_n
+logged lines (in-sample to market w),line_only,112,48,0.69315,0.25,,0.0,,,,,,,
+logged lines (in-sample to market w),base_pre_toss,112,48,0.67399,0.2404,0.6071,112.0,,,,,,,
+logged lines (in-sample to market w),market_v1_clipped_pre_toss,112,48,0.67417,0.2404,0.6071,112.0,,,,,,,
+logged lines (in-sample to market w),best_pre_toss,112,48,0.67399,0.2404,0.6071,112.0,,,,,,,
+logged lines (in-sample to market w),best_with_toss,112,48,0.66696,0.23812,0.5893,112.0,,,,,,,
+WATCH rule |p-0.5|>=0.05 at 1.91,best_pre_toss,85,44,,,0.6235,,0.5173,0.7191,0.1909,-0.0009,0.372,0.4474,38.0
+WATCH rule |p-0.5|>=0.05 at 1.91,best_with_toss,86,41,,,0.6163,,0.5106,0.712,0.1771,-0.0326,0.3643,0.4872,39.0

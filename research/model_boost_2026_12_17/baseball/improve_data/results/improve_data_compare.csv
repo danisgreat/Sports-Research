@@ -1,0 +1,17 @@
+item,metric,comparison,period,games,diff,lo95,hi95
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",B_dayahead_temp_wind minus A_dayahead_temp,dev 2018-2022,10429,-0.0029709230670825,-0.0050167950210119,-0.0010514047999939
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",A_dayahead_temp minus N_no_weather,dev 2018-2022,10429,-0.0033734317295916,-0.0049873259311315,-0.00171515607486
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",B_dayahead_temp_wind minus N_no_weather,dev 2018-2022,10429,-0.0063443547966742,-0.0090781878836084,-0.0036578734490817
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",C_firstpitch_weather_upper_bound minus B_dayahead_temp_wind,dev 2018-2022,10429,0.0006089580070325,-0.0013039355224115,0.0026087727319656
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",D_gameday_feed_weather minus B_dayahead_temp_wind,dev 2018-2022,10429,0.0,0.0,0.0
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",B_dayahead_temp_wind minus A_dayahead_temp,test 2023-2026,9561,-0.0036644839891088,-0.0058678694009367,-0.0014147341345467
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",A_dayahead_temp minus N_no_weather,test 2023-2026,9561,-0.0032810465965225,-0.0055407981563523,-0.0009441278511894
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",B_dayahead_temp_wind minus N_no_weather,test 2023-2026,9561,-0.0069455305856314,-0.0100626882016411,-0.0036277825003567
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",C_firstpitch_weather_upper_bound minus B_dayahead_temp_wind,test 2023-2026,9561,0.0020549599229424,-0.00026536468442,0.004193534574298
+"MLB weather known the day before (JMA previous-day run, park bearings)","Poisson deviance per team-game, runs",D_gameday_feed_weather minus B_dayahead_temp_wind,test 2023-2026,9561,0.0011803499753046,-0.0004553549746376,0.0028258112567403
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S1_starter_ra minus S0_level_only,dev 2018-2022,4230,-0.0058508267759381,-0.0113355036925731,-0.0003745738475346
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S2_starter_ra_fip minus S0_level_only,dev 2018-2022,4230,-0.0123869467465039,-0.0196902991237155,-0.0050131000524792
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S3_starter_ra_fip_len minus S0_level_only,dev 2018-2022,4230,-0.015571521653912,-0.0245749622575612,-0.0058270131113499
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S1_starter_ra minus S0_level_only,test 2023-2026,3505,-0.0069859679566999,-0.0122165021274779,-0.0019805560882917
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S2_starter_ra_fip minus S0_level_only,test 2023-2026,3505,-0.0142731163408465,-0.020790109771773,-0.0077473429816585
+NPB starting pitchers (npb.jp box scores),"Poisson deviance per team-game, runs",S3_starter_ra_fip_len minus S0_level_only,test 2023-2026,3505,-0.019722506452887,-0.0273207447596655,-0.011766733321237

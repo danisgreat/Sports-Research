@@ -1,0 +1,44 @@
+{
+ "Basketball/NBL|total_close": {
+  "games": 300,
+  "model_minus_market_mae": -0.13615752892549968,
+  "lo": -0.5604621299287794,
+  "hi": 0.2877636675559661,
+  "resamples": 20000
+ },
+ "Basketball/NBL|total_open": {
+  "games": 281,
+  "model_minus_market_mae": -0.34982249591402503,
+  "lo": -0.88457479958802,
+  "hi": 0.17230007790487692,
+  "resamples": 20000
+ },
+ "Basketball/NBL|margin_close": {
+  "games": 300,
+  "model_minus_market_mae": 0.3883475960596344,
+  "lo": 0.01181401441768532,
+  "hi": 0.7596722210682432,
+  "resamples": 20000
+ },
+ "Basketball/WNBA|total_close": {
+  "games": 1184,
+  "model_minus_market_mae": 0.9868782622909583,
+  "lo": 0.6494412957094442,
+  "hi": 1.3391167118557088,
+  "resamples": 20000
+ },
+ "Basketball/WNBA|total_open": {
+  "games": 896,
+  "model_minus_market_mae": 0.9239343268791144,
+  "lo": 0.47710208703895884,
+  "hi": 1.3873185472479799,
+  "resamples": 20000
+ },
+ "Basketball/WNBA|margin_close": {
+  "games": 1184,
+  "model_minus_market_mae": 0.38013831196300046,
+  "lo": 0.1559874319713304,
+  "hi": 0.5956001288616226,
+  "resamples": 20000
+ }
+}

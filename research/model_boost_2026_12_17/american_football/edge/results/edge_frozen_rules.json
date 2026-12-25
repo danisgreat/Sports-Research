@@ -1,0 +1,155 @@
+{
+ "frozen_at": "2026-12-18T04:16:18.331090+00:00",
+ "rule_variants_tried_in_dev": 44,
+ "rules": [
+  {
+   "id": "H1",
+   "group": "NFL",
+   "line": "close",
+   "model": "v2close",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "all",
+   "why": "starting QB + kick-off weather + travel vs the NFL closing line",
+   "threshold": 0.05,
+   "dev_ret": -0.012293481639360027
+  },
+  {
+   "id": "H2",
+   "group": "NFL",
+   "line": "close",
+   "model": "v2close",
+   "fams": [
+    "TOTAL"
+   ],
+   "seg": "wind12",
+   "why": "windy outdoor NFL games (wind >= 12 mph at kick-off), totals",
+   "threshold": 0.08,
+   "dev_ret": 0.05589186340881544
+  },
+  {
+   "id": "H3",
+   "group": "NFL",
+   "line": "close",
+   "model": "v2close",
+   "fams": [
+    "HANDICAP"
+   ],
+   "seg": "qbchg",
+   "why": "NFL games where either team changed its starting QB from the previous game",
+   "threshold": 0.03,
+   "dev_ret": 0.05857879790885259
+  },
+  {
+   "id": "H4",
+   "group": "NCAA",
+   "line": "open",
+   "model": "v2open",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "all",
+   "why": "college opening lines (beat the opener, CLV)",
+   "threshold": 0.08,
+   "dev_ret": 0.011446058126363172
+  },
+  {
+   "id": "H5",
+   "group": "NCAA",
+   "line": "open",
+   "model": "v2open",
+   "fams": [
+    "HANDICAP"
+   ],
+   "seg": "fcs_opp",
+   "why": "college openers, FBS vs FCS games",
+   "threshold": 0.03,
+   "dev_ret": 0.050747773483448194
+  },
+  {
+   "id": "H6",
+   "group": "NCAA",
+   "line": "close",
+   "model": "v1",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "fcs_opp",
+   "why": "college closing lines, FBS vs FCS games",
+   "threshold": 0.08,
+   "dev_ret": -0.011616161616161571
+  },
+  {
+   "id": "H7",
+   "group": "NCAA",
+   "line": "close",
+   "model": "v1",
+   "fams": [
+    "HANDICAP"
+   ],
+   "seg": "gap20",
+   "why": "college closing spreads, model margin >= 20 points (big rating gaps)",
+   "threshold": 0.03,
+   "dev_ret": -0.04768776197347622
+  },
+  {
+   "id": "H8",
+   "group": "NCAA",
+   "line": "open",
+   "model": "v2open",
+   "fams": [
+    "HANDICAP"
+   ],
+   "seg": "gap20",
+   "why": "college opening spreads, model margin >= 20 points",
+   "threshold": 0.03,
+   "dev_ret": 0.03662949560593757
+  },
+  {
+   "id": "H9",
+   "group": "NCAA",
+   "line": "close",
+   "model": "v1",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "all",
+   "why": "college closing lines, all games (reference)",
+   "threshold": 0.08,
+   "dev_ret": -0.029529354942578044
+  },
+  {
+   "id": "H10",
+   "group": "NFL",
+   "line": "open",
+   "model": "v2open",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "all",
+   "why": "NFL opening lines (development years only: no opener source for 2023-2026)",
+   "threshold": 0.05,
+   "dev_ret": 0.005950941022787789
+  },
+  {
+   "id": "H11",
+   "group": "PRE",
+   "line": "open",
+   "model": "v1",
+   "fams": [
+    "HANDICAP",
+    "TOTAL"
+   ],
+   "seg": "all",
+   "why": "NFL preseason openers (development years only: no line source for 2023-2026)",
+   "threshold": 0.08,
+   "dev_ret": 0.26645768025078376
+  }
+ ]
+}

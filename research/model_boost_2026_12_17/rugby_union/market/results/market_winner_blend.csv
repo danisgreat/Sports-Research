@@ -1,0 +1,2 @@
+family,variant,dev_n,test_n,a_market,b_model,c,test_logloss,test_logloss_market,test_brier,test_brier_market,test_logloss_diff,test_logloss_diff_lo,test_logloss_diff_hi
+WINNER,"V1 blend (market + model), 1x2 de-margined to 2-way",6725,3312,1.1648592897907974,0.046192203085829636,0.039279700993483005,0.4911399853412648,0.49359128286525267,0.1616902936191307,0.1621723790466608,-0.002451297523987826,-0.0056568479897200685,0.0007576229556851335
