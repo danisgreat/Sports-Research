@@ -201,6 +201,7 @@ def run(df: pd.DataFrame, params: dict[str, Params], box: dict | None = None, co
     seas = df.season.to_numpy()
     stages = df.stage.to_numpy()
     gids = df.game_id.to_numpy()
+    undated = df.undated.to_numpy(int) if "undated" in df else np.zeros(n, int)   # results known only by a last possible day: they move ratings, not rest or form
     month = pd.to_datetime(df.date).dt.month.to_numpy() if n else []
     pr = sorted(range(len(probes or [])), key=lambda q: probes[q]["day"])
     prow = [None] * len(probes or [])
@@ -232,7 +233,7 @@ def run(df: pd.DataFrame, params: dict[str, Params], box: dict | None = None, co
             pool = pool_of(c)
             ph, pa = ph_all[k], pa_all[k]
             rater.update(c, pool, homes[k], aways[k], neus[k], seas[k], days[k], hss[k], ass[k])
-            if collect:
+            if collect and not undated[k]:
                 res = (hss[k] - ph) - (ass[k] - pa)
                 for t, hside, r in ((homes[k], True, res), (aways[k], False, -res)):
                     update_ctx(ctx, pool, t, days[k], hside, neus[k], r,

@@ -66,6 +66,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "research/source_routes/PREGAME_SOURCES.csv"
 FEEDS = ROOT / "research/source_routes/LIVE_FEEDS.csv"
 PAID = ROOT / "research/source_routes/PAID_SOURCES.csv"
+OWNER_PAGES = ROOT / "research/source_routes/OPEN_YOURSELF.csv"   # pages only a person may read: the site refuses programs
 VERSION = "SRC-LADDER-v1"
 EASTERN = ZoneInfo("America/New_York")
 
@@ -329,7 +330,10 @@ def ladder(sport: str, competition: str, need: str, *, game: dict | None = None,
             tier = 4          # the competition's own site: its match pages and news carry the fact
         else:
             continue
-        ranked.append((max(tier, 2) + 0.5 if dated else tier, -match[1], n, step))   # a dated example never leads a list
+        local = r["sport"] == "Weather" and r["scope"].strip().lower() not in SPORT_WIDE
+        if local:         # one country's weather service: after the services that cover every ground, and labelled
+            step["note"] = f"only for a ground in {r['scope'].strip()}. " + step["note"]
+        ranked.append((max(tier, 2) + 0.5 if dated else tier + 0.25 if local else tier, -match[1], n, step))   # a dated example never leads a list
     if not any(t < NEWS for t, *_ in ranked):   # statistics only: a results site listed under another competition may cover this one
         ranked += fallback
     ranked.sort(key=lambda x: x[:3])
@@ -351,6 +355,17 @@ def ladders(sport: str, competition: str, fields=None, *, game: dict | None = No
     paid = _read(PAID) if paid is None else paid
     wanted = [n for n in NEEDS if fields is None or any(need_of(f) == n for f in fields)]
     return {n: ladder(sport, competition, n, game=game, sources=sources, feeds=feeds, paid=paid, left_out=left_out) for n in wanted}
+
+
+def owner_pages(sport: str, competition: str, need: str, rows=None) -> list[dict]:
+    """Pages for this fact that a person may open and no program may: the site's terms or its server refuse automated
+    reading. They are never a step of the ladder. The owner opens one and pastes the fact (OWNER-CAPTURE-v1)."""
+    out = []
+    for r in _read(OWNER_PAGES) if rows is None else rows:
+        served = holds(r)
+        if r["sport"] == sport and served and need in served[0] and scope_match(r["scope"], competition):
+            out.append(r)
+    return out
 
 
 def check(steps: list[dict], audit=None) -> list[dict]:
@@ -509,7 +524,16 @@ def walk(steps: list[dict], game: dict | None, out, *, keep_going: bool = False,
 
 
 # ---------------------------------------------------------------------------------------------------------- chat packet
-def packet_section(by_need: dict, fields, reader: str = "CHATGPT_BROWSING", cap: int = 10) -> list[str]:
+def owner_note(rows) -> list[str]:
+    """The line that names the pages only the owner may open; nothing when there are none."""
+    if not rows:
+        return []
+    return ["", "Only the owner may open these (the site refuses programs, so never open them yourself). If the sources above do not show "
+            "the fact, name the page in the `MISSING` reason and the owner pastes what it says: "
+            + "; ".join(f"{r['source']} {r['url']}" for r in rows) + "."]
+
+
+def packet_section(by_need: dict, fields, reader: str = "CHATGPT_BROWSING", cap: int = 10, owner: dict | None = None) -> list[str]:
     """The game's ladders as the chat packet prints them: per kind of fact, the sources in the order to open them."""
     column = source_audit.READER_COLUMNS[reader]
     steps = [s for need in by_need.values() for s in need]
@@ -533,7 +557,7 @@ def packet_section(by_need: dict, fields, reader: str = "CHATGPT_BROWSING", cap:
         mine = [f for f in (fields or []) if need_of(f) == need]
         lines += [f"**{NEEDS[need]}**" + (f" (FACTS: {', '.join(mine)})" if mine else ""), ""]
         if not rows:
-            lines += ["No source is listed for this competition: use the general order below.", ""]
+            lines += ["No source is listed for this competition: use the general order below.", *owner_note((owner or {}).get(need)), ""]
             continue
         lines += ["| # | source | it holds | address | when asked |", "|---|---|---|---|---|"]
         for s in rows[:cap]:
@@ -541,6 +565,7 @@ def packet_section(by_need: dict, fields, reader: str = "CHATGPT_BROWSING", cap:
             lines.append(f"| {s['step']} | {s['source'].replace('|', '/')} | {what.replace('|', '/')} | {s['url']} | {ACCESS_WORDS.get(s[column], s[column])} |")
         if len(rows) > cap:
             lines += ["", f"{len(rows) - cap} more follow in this game's SOURCE_LADDER.csv."]
+        lines += owner_note((owner or {}).get(need))
         lines.append("")
     lines += ["If a list runs out, keep going in the general order: the competition's official site and its match pages, both "
               "clubs' official sites, a permitted statistics provider, then a reputable match report.", ""]
@@ -577,9 +602,11 @@ def main(argv=None) -> int:
         print(f"\n{NEEDS[need]}")
         for s in steps:
             access = f"chat {s['chatgpt_browsing']}, agent {s['claude_agent']}, script {s['script']}" if s["checked_at"] else "not checked"
-            print(f"  {s['step']:>2}. {s['source']}: {s['holds']} [{s['tier']}]\n      {s['url']}\n      {access}")
+            print(f"  {s['step']:>2}. {s['source']}: {s['holds']} [{s['tier']}]\n      {s['url']}\n      {access}" + (f"\n      note: {s['note'].strip()}" if s["note"] else ""))
         if not steps:
             print("  no source is listed: start from the competition's official site and both clubs' sites")
+        for r in owner_pages(args.sport, args.competition, need):
+            print(f"  open yourself: {r['source']}: {r['field'].replace('_', ' ').lower()}\n      {r['url']}\n      {r['why']}")
         if args.fetch and steps:
             result = walk(steps, game, Path(args.out) / need, keep_going=args.all)
             for a in result["attempts"]:

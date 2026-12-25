@@ -1,0 +1,180 @@
+{
+ "raters": {
+  "v4": {
+   "k": 0.01,
+   "k_mu": 0.0005,
+   "k_home": 0.002,
+   "shrink": 0.8,
+   "new_att": 0.0,
+   "new_def": -0.3,
+   "home0": 0.06,
+   "gap_days": 90,
+   "k_pre": 0.0,
+   "k_po": 0.5,
+   "w_win": 0.0,
+   "wx": 0.5,
+   "pre_scale": 0.75,
+   "ew": 0.1,
+   "per_pool": {
+    "AHL": {
+     "k": 0.004,
+     "shrink": 0.9,
+     "new_att": -0.1,
+     "new_def": -0.1
+    },
+    "Czech Extraliga": {
+     "k": 0.008,
+     "new_att": -0.06,
+     "new_def": -0.1,
+     "k_home": 0.0002
+    },
+    "Czech U20 Extraliga": {
+     "k_home": 0.008
+    },
+    "DEL": {
+     "k": 0.005,
+     "shrink": 0.9,
+     "k_home": 0.004
+    },
+    "HockeyAllsvenskan": {
+     "k": 0.006,
+     "new_att": 0.0,
+     "new_def": -0.1,
+     "k_po": 1.0
+    },
+    "KHL": {
+     "k": 0.006,
+     "shrink": 0.9,
+     "new_def": -0.1,
+     "k_home": 0.004
+    },
+    "Liiga": {
+     "k": 0.006,
+     "shrink": 0.7,
+     "new_att": -0.1,
+     "new_def": -0.2,
+     "k_home": 0.0002
+    },
+    "NHL": {
+     "k": 0.006,
+     "k_home": 0.0002
+    },
+    "SHL": {
+     "k": 0.006,
+     "shrink": 1.0,
+     "new_att": -0.06,
+     "k_home": 0.0002
+    }
+   }
+  },
+  "tuned": {
+   "k": 0.01,
+   "k_mu": 0.0005,
+   "k_home": 0.002,
+   "shrink": 0.8,
+   "new_att": 0.0,
+   "new_def": -0.3,
+   "home0": 0.06,
+   "gap_days": 90,
+   "k_pre": 0.0,
+   "k_po": 0.5,
+   "w_win": 0.0,
+   "wx": 0.5,
+   "pre_scale": 0.75,
+   "ew": 0.1,
+   "per_pool": {
+    "AHL": {
+     "k": 0.004,
+     "shrink": 0.9,
+     "new_att": -0.1,
+     "new_def": -0.1,
+     "k_early": 1.0
+    },
+    "Czech Extraliga": {
+     "k": 0.008,
+     "new_att": -0.06,
+     "new_def": -0.1,
+     "k_home": 0.0002,
+     "k_early": 0.25
+    },
+    "Czech U20 Extraliga": {
+     "k_home": 0.008
+    },
+    "DEL": {
+     "k": 0.005,
+     "shrink": 0.9,
+     "k_home": 0.004
+    },
+    "HockeyAllsvenskan": {
+     "k": 0.006,
+     "new_att": 0.0,
+     "new_def": -0.1,
+     "k_po": 1.0
+    },
+    "KHL": {
+     "k": 0.006,
+     "shrink": 0.9,
+     "new_def": -0.1,
+     "k_home": 0.004
+    },
+    "Liiga": {
+     "k": 0.006,
+     "shrink": 0.7,
+     "new_att": -0.1,
+     "new_def": -0.2,
+     "k_home": 0.0002,
+     "k_early": 0.25
+    },
+    "NHL": {
+     "k": 0.008,
+     "k_home": 0.0002,
+     "k_early": 0.0,
+     "wx": 0.25,
+     "ws": 0.3
+    },
+    "SHL": {
+     "k": 0.006,
+     "shrink": 1.0,
+     "new_att": -0.06,
+     "k_home": 0.0002
+    },
+    "Swiss National League": {
+     "k_early": 0.0
+    },
+    "Denmark Metal Ligaen": {
+     "k_early": 1.0
+    },
+    "Finland U20 SM-sarja": {
+     "k_early": 1.0
+    },
+    "Kazakhstan Pro Hokei Ligasy": {
+     "k_early": 1.5
+    }
+   },
+   "k_early": 0.5,
+   "n_early": 10
+  }
+ },
+ "mix": {
+  "DEL": 1,
+  "KHL": 0,
+  "Swiss National League": 1,
+  "HockeyAllsvenskan": 1,
+  "SHL": 1,
+  "Liiga": 1,
+  "Czech Extraliga": 1,
+  "Denmark Metal Ligaen": 1,
+  "NHL Preseason": 0,
+  "NHL": 1,
+  "AHL": 0,
+  "Czech U20 Extraliga": 1,
+  "Finland U20 SM-sarja": 1,
+  "Kazakhstan Pro Hokei Ligasy": 1,
+  "Latvia Premjerliga": 1,
+  "AIHL": 1,
+  "Jastar Hokei Ligasy": 1,
+  "_other": 0
+ },
+ "generic_rate": 2.597194636391106,
+ "generic_home": 0.10978476746231884
+}

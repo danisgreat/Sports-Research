@@ -1,0 +1,9 @@
+against,added_in_365_days,games,diff,lo95,hi95,slope_new,slope_old
+retrain before the gap fill,only undated games,714,-0.000321,-0.003571,0.003264,0.969398,0.973454
+retrain before the gap fill,undated and dated games,4063,0.001272,-0.000603,0.003139,0.96199,0.976942
+retrain before the gap fill,only dated games,135039,-0.000493,-0.000748,-0.00024,1.010042,1.007853
+retrain before the gap fill,nothing,338617,-5.3e-05,-0.000148,4.3e-05,0.994705,0.995036
+release,only undated games,714,0.000405,-0.004187,0.005331,0.969398,0.987601
+release,undated and dated games,4063,0.000424,-0.001457,0.002319,0.96199,0.977797
+release,only dated games,135039,-0.000938,-0.001228,-0.000657,1.010042,1.012651
+release,nothing,338617,-0.00046,-0.000615,-0.000327,0.994705,0.996512

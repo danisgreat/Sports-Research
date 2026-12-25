@@ -1,0 +1,79 @@
+{
+  "schema": "SPORTS-RUNTIME-PREFLIGHT-v1",
+  "started_at": "2026-12-23T08:18:22.855189+00:00",
+  "status": "PASS_COMPATIBLE_INFERENCE",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "~/AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": {
+      "installed": "2.5.2",
+      "pinned": "2.3.5",
+      "exact_pin": false
+    },
+    "pandas": {
+      "installed": "3.0.5",
+      "pinned": "2.2.3",
+      "exact_pin": false
+    },
+    "pyarrow": {
+      "installed": "25.0.1",
+      "pinned": "26.0.1",
+      "exact_pin": false
+    },
+    "scipy": {
+      "installed": "1.18.1",
+      "pinned": "1.17.0",
+      "exact_pin": false
+    },
+    "scikit-learn": {
+      "installed": "1.9.1",
+      "pinned": "1.8.0",
+      "exact_pin": false
+    },
+    "threadpoolctl": {
+      "installed": "3.7.0",
+      "pinned": "3.6.0",
+      "exact_pin": false
+    }
+  },
+  "artifacts": {
+    "baseline": {
+      "filename": "Sports_Research_Drive_Models.zip",
+      "sha256": "f85330cd07a7f79158766ceb3f65f6d7d69322be48015a19d12478b93feff10c",
+      "expected_sha256": "f85330cd07a7f79158766ceb3f65f6d7d69322be48015a19d12478b93feff10c",
+      "manifest_files": 125
+    },
+    "selector": {
+      "filename": "Sport_Specific_Two_Pick_420.zip",
+      "sha256": "0b34c3051cc097ceb0b1f1f0362eb39f43a707704b1dad2c529e6b3ae4ec7760",
+      "expected_sha256": "0b34c3051cc097ceb0b1f1f0362eb39f43a707704b1dad2c529e6b3ae4ec7760",
+      "manifest_files": 56
+    }
+  },
+  "checks": [
+    {
+      "name": "Baseline and all bundled specialist inference checks",
+      "returncode": 0,
+      "output": "Verified 125 files\nPassed 9 sports, 312 groups, line and identity guards, probability sums and tie handling.\n18 mirrored pairs and 4 invalid-input checks passed.\nBaseball smoke checks passed\nGrid, reversal, boundaries, monotonicity, and winner invariance checks passed.\nThree team reference checks, probability checks, menu filters and 12 invalid input checks passed.\nForecast checks passed\nPassed 22 leagues, total and result coherence, date and quarter-line guards, same-day outcome isolation.\nPassed 12 forecast checks, five invalid cases and separate team pools.\n55 fixtures and 3 invalid inputs passed\nPassed pair calibration and archived totals checks.\n"
+    },
+    {
+      "name": "Selector frozen inference example",
+      "returncode": 0,
+      "output": "{\n  \"status\": \"RESEARCH_ONLY\",\n  \"cutoff\": \"2026-12-15\",\n  \"coverage\": \"full\",\n  \"main\": [\n    1,\n    3\n  ],\n  \"primary\": [\n    1,\n    4\n  ],\n  \"weighted\": [\n    1,\n    4\n  ],\n  \"probabilities\": [\n    {\n      \"pair\": [\n        1,\n        3\n      ],\n      \"estimate\": {\n        \"p1\": 0.5504305059267485,\n        \"p2\": 0.4715225989888552,\n        \"prob_any\": 0.7647570785612183,\n        \"prob_both\": 0.2571960263543853,\n        \"source\": \"exact_group\"\n      }\n    },\n    {\n      \"pair\": [\n        1,\n        4\n      ],\n      \"estimate\": {\n        \"p1\": 0.5504305059267485,\n        \"p2\": 0.5284774010111448,\n        \"prob_any\": 0.7856734273655301,\n        \"prob_both\": 0.29323447957236315,\n        \"source\": \"exact_group\"\n      }\n    },\n    {\n      \"pair\": [\n        2,\n        3\n      ],\n      \"estimate\": {\n        \"p1\": 0.44956949407325164,\n        \"p2\": 0.4715225989888552,\n        \"prob_any\": 0.7067655204276369,\n        \"prob_both\": 0.21432657263446991,\n        \"source\": \"exact_group\"\n      }\n    },\n    {\n      \"pair\": [\n        2,\n        4\n      ],\n      \"estimate\": {\n        \"p1\": 0.44956949407325164,\n        \"p2\": 0.5284774010111448,\n        \"prob_any\": 0.7428039736456147,\n        \"prob_both\": 0.23524292143878173,\n        \"source\": \"exact_group\"\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "name": "Selector team dependence",
+      "returncode": 0,
+      "output": "7416 directional tests passed across 301 groups and 256196 paired prior errors\n"
+    },
+    {
+      "name": "Selector other-axis dependence",
+      "returncode": 0,
+      "output": "380 probability checks passed with all supported axis pairs and score-boundary recovery\n"
+    }
+  ],
+  "scope": "offline frozen inference, not full historical reproducibility",
+  "exact_documented_environment": false,
+  "finished_at": "2026-12-23T08:18:53.611680+00:00"
+}

@@ -1,0 +1,5 @@
+fault,contract,order,years,matches,right,wrong,change,lo95,hi95,said_right,said_wrong,was
+F1 women's One-Day Cup read as the men's,ODI_o10,unknown,2025-2026,126,0.5601,0.5567,0.0034,-0.0055,0.0127,0.5002,0.5358,0.5175
+F1 women's One-Day Cup read as the men's,ODI_o10,known,2025-2026,126,0.5626,0.559,0.0036,-0.0054,0.0131,0.5,0.5355,0.5175
+F1 women's One-Day Cup read as the men's,ODI_o5,unknown,2025-2026,126,0.5752,0.5711,0.0041,-0.0002,0.0088,0.4999,0.515,0.5238
+F1 women's One-Day Cup read as the men's,ODI_o5,known,2025-2026,126,0.5798,0.5756,0.0042,-0.0002,0.009,0.4997,0.5148,0.5238

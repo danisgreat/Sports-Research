@@ -62,7 +62,12 @@ def encode(d: pd.DataFrame):
         fth=d.ft_h.to_numpy(float), fta=d.ft_a.to_numpy(float), hth=d.ht_h.to_numpy(float), hta=d.ht_a.to_numpy(float),
         ch=d.c_h.to_numpy(float), ca=d.c_a.to_numpy(float), sh=d.s_h.to_numpy(float), sa=d.s_a.to_numpy(float),
         sth=d.st_h.to_numpy(float), sta=d.st_a.to_numpy(float), tpool=tpool,
+        # played, but its goals must not be fitted: cup seasons without the ties that went to extra time (23 December 2026)
+        blank=d["goals_blank"].to_numpy(bool) if "goals_blank" in d else np.zeros(len(d), bool),
+        # day known only between date_from and date (25 December 2026): the row stands on the last possible day
+        bnd=d["bounded"].to_numpy(bool) if "bounded" in d else np.zeros(len(d), bool),
     )
+    e["dfr"] = np.where(e["bnd"], d["date_from"].values.astype("datetime64[D]").astype(np.int64), e["day"]) if e["bnd"].any() else e["day"]
     return e, teams, comps, pools
 
 
@@ -80,10 +85,20 @@ def run(e, P: Params, state=None, upto=None, record=True):
     mu, home, fh, cm, chome, S = state["mu"], state["home"], state["fh"], state["cm"], state["chome"], state["S"]
     cn, ccn, fhn = state["cn"], state["ccn"], state["fhn"]
     form = state["form"]
+    und = state.setdefault("und", [False] * nt)      # True: the last game on file is a bounded one, so the rest days are not known
     tpool = e["tpool"]
     H, A, C, DAY, NEU = e["h"].tolist(), e["a"].tolist(), e["c"].tolist(), e["day"].tolist(), e["neutral"].tolist()
     FTH, FTA, HTH, HTA = e["fth"].tolist(), e["fta"].tolist(), e["hth"].tolist(), e["hta"].tolist()
     CH, CA, SH, SA, STH, STA = (e[k].tolist() for k in ("ch", "ca", "sh", "sa", "sth", "sta"))
+    BLANK = e["blank"].tolist() if "blank" in e else [False] * n
+    BND = e["bnd"].tolist() if "bnd" in e else [False] * n
+    DFR = e["dfr"].tolist() if "dfr" in e else DAY
+
+    def rest(t, d0):
+        if last[t] <= 0:
+            return 30
+        gap = d0 - last[t]
+        return min(max(gap, 7), 30) if und[t] else min(gap, 30)      # at least `gap` days after a bounded game; 7 = usual
     out = {k: np.full(n, np.nan) for k in ("lh", "la", "lfh", "fhs", "lch", "lca", "mu", "home", "cm", "S_d", "ngh", "nga",
                                            "cngh", "cnga", "resth", "resta", "cn", "ccn", "fhn")} if record else None
     if record:
@@ -102,6 +117,8 @@ def run(e, P: Params, state=None, upto=None, record=True):
             j += 1
         # break shrink, then predictions for the whole date
         for g in range(i, j):
+            if BND[g]:
+                continue
             for t in (H[g], A[g]):
                 if last[t] > 0:
                     gap = d0 - last[t]
@@ -113,6 +130,9 @@ def run(e, P: Params, state=None, upto=None, record=True):
                     att[t] = P.new_att; dfn[t] = P.new_att
         preds = []
         for g in range(i, j):
+            if BND[g]:
+                preds.append((0.0,) * 6)
+                continue
             h, a, c = H[g], A[g], C[g]
             sd = (S[tpool[h]] - S[tpool[a]]) * 0.5
             ho = home[c] * (1 - NEU[g])
@@ -128,37 +148,62 @@ def run(e, P: Params, state=None, upto=None, record=True):
                 out["lch"][g] = lch; out["lca"][g] = lca; out["mu"][g] = mu[c]; out["home"][g] = ho
                 out["cm"][g] = cm[c]; out["S_d"][g] = sd; out["ngh"][g] = ng[h]; out["nga"][g] = ng[a]
                 out["cngh"][g] = cng[h]; out["cnga"][g] = cng[a]
-                out["resth"][g] = min(d0 - last[h], 30) if last[h] > 0 else 30
-                out["resta"][g] = min(d0 - last[a], 30) if last[a] > 0 else 30
+                out["resth"][g] = rest(h, d0)
+                out["resta"][g] = rest(a, d0)
                 out["cn"][g] = cn[c]; out["ccn"][g] = ccn[c]; out["fhn"][g] = fhn[c]
                 fh_, fa_ = form[h], form[a]
                 for q, k in enumerate(FORM):
                     out["h_" + k][g] = fh_[q]
                     out["a_" + k][g] = fa_[q]
         # updates
+        seen = set()
         for g, (lh, la, s, lch, lca, sd) in zip(range(i, j), preds):
             h, a, c = H[g], A[g], C[g]
             yh, ya = FTH[g], FTA[g]
-            if isnan(yh) or isnan(ya):
+            goals = not (isnan(yh) or isnan(ya))
+            if not goals and not BLANK[g]:
                 continue   # query row (no result): predicted, never learned from
-            eh, ea = yh - lh, ya - la
-            kh = k_team + k_new * 0.5 ** (ng[h] / n_half)
-            ka = k_team + k_new * 0.5 ** (ng[a] / n_half)
-            att[h] += kh * eh; dfn[h] -= kh * ea
-            att[a] += ka * ea; dfn[a] -= ka * eh
-            km = P.k_mu * (1 + 20 * 0.5 ** (cn[c] / 50))
-            mu[c] += km * (eh + ea) * 0.5
-            if NEU[g] == 0:
-                home[c] += P.k_home * (1 + 20 * 0.5 ** (cn[c] / 50)) * (eh - ea) * 0.5
-            ph, pa = tpool[h], tpool[a]
-            if ph != pa:
-                S[ph] += P.k_pool * (eh - ea) * 0.5
-                S[pa] -= P.k_pool * (eh - ea) * 0.5
-            cn[c] += 1
-            ng[h] += 1; ng[a] += 1
-            last[h] = DAY[g]; last[a] = DAY[g]
+            if BND[g]:
+                # one after the other from the ratings of this moment: a whole season may stand on one day
+                for t in (h, a):
+                    if last[t] > 0:
+                        gap = DFR[g] - last[t]       # idle time that is certain
+                        if gap > 60:
+                            f = exp(-(gap - 60) / tau)
+                            att[t] *= f; dfn[t] *= f; fht[t] *= f; catt[t] *= f; cdef[t] *= f
+                    elif ng[t] == 0:
+                        att[t] = P.new_att; dfn[t] = P.new_att
+                    last[t] = max(last[t], DFR[g])
+                    seen.add(t)
+                sd = (S[tpool[h]] - S[tpool[a]]) * 0.5
+                lh = exp(mu[c] + home[c] * (1 - NEU[g]) + att[h] - dfn[a] + sd)
+                la = exp(mu[c] + att[a] - dfn[h] - sd)
+            if goals:
+                eh, ea = yh - lh, ya - la
+                kh = k_team + k_new * 0.5 ** (ng[h] / n_half)
+                ka = k_team + k_new * 0.5 ** (ng[a] / n_half)
+                att[h] += kh * eh; dfn[h] -= kh * ea
+                att[a] += ka * ea; dfn[a] -= ka * eh
+                km = P.k_mu * (1 + 20 * 0.5 ** (cn[c] / 50))
+                mu[c] += km * (eh + ea) * 0.5
+                if NEU[g] == 0:
+                    home[c] += P.k_home * (1 + 20 * 0.5 ** (cn[c] / 50)) * (eh - ea) * 0.5
+                ph, pa = tpool[h], tpool[a]
+                if ph != pa:
+                    S[ph] += P.k_pool * (eh - ea) * 0.5
+                    S[pa] -= P.k_pool * (eh - ea) * 0.5
+                cn[c] += 1
+                ng[h] += 1; ng[a] += 1
+            if BND[g]:
+                for t, x, y in ((h, yh, ya), (a, ya, yh)):
+                    f = form[t]
+                    for q, v in ((0, x), (1, y)):
+                        if not isnan(v):
+                            f[q] = v if isnan(f[q]) else f[q] + ew * (v - f[q])
+                continue
+            last[h] = DAY[g]; last[a] = DAY[g]; und[h] = und[a] = False
             xh, xa = HTH[g], HTA[g]
-            have_ht = not (isnan(xh) or isnan(xa))
+            have_ht = goals and not (isnan(xh) or isnan(xa))
             if have_ht:
                 y = xh + xa
                 tot = lh + la
@@ -189,6 +234,9 @@ def run(e, P: Params, state=None, upto=None, record=True):
                     v = vals[q]
                     if not isnan(v):
                         f[q] = v if isnan(f[q]) else f[q] + ew * (v - f[q])
+        for t in seen:
+            if last[t] < d0:
+                last[t] = d0; und[t] = True
         i = j
     return out, state
 

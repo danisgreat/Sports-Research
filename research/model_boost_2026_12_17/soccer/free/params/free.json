@@ -1,0 +1,255 @@
+{
+ "state_date": "2026-12-20",
+ "state_day": 20807,
+ "cutoff_utc": "2026-12-21T13:00:00+00:00",
+ "cutoff_aedt": "2026-12-22 12:00 AM AEDT",
+ "settings": {
+  "ft": {
+   "tau_c": 1460.0,
+   "k_c": 60.0,
+   "tau_t": 365.0,
+   "k_t": 60.0,
+   "team": "sum",
+   "nint": false,
+   "disp": false,
+   "cross": false
+  },
+  "fh": {
+   "tau_c": 1460.0,
+   "k_c": 1.0,
+   "tau_t": 730.0,
+   "k_t": 25.0,
+   "team": "sum",
+   "nint": false,
+   "disp": false,
+   "cross": true
+  },
+  "corners": {
+   "tau_c": 1460.0,
+   "k_c": 150.0,
+   "tau_t": 90.0,
+   "k_t": 25.0,
+   "team": "sum",
+   "nint": true,
+   "disp": false,
+   "cross": true
+  }
+ },
+ "gbar": {
+  "ft": 2.65,
+  "fh": 1.17,
+  "corners": 10.0
+ },
+ "served": {
+  "ft": [
+   "DISP",
+   "STAGE"
+  ],
+  "fh": [],
+  "corners": [
+   "SPEED"
+  ]
+ },
+ "fits": {
+  "ft": {
+   "b": [
+    0.028539235675465346,
+    0.3150127559799286,
+    0.6730458588934491,
+    0.7683830652202726,
+    -0.2595741052216535,
+    -0.05252590515935314,
+    0.00976404587047701,
+    0.012654114737237928,
+    -0.22227433091440998
+   ],
+   "cols": [
+    "lm1",
+    "lm2",
+    "co",
+    "to",
+    "early",
+    "new",
+    "early_new",
+    "early_to"
+   ],
+   "n_train": 279912,
+   "train_years": "2021-2026",
+   "alpha": [
+    0.00078561622277864,
+    0.1981220248148135,
+    0.008249001952964996
+   ],
+   "platt": {
+    "1.5": [
+     0.008141436541964519,
+     0.9992197081046559
+    ],
+    "2.5": [
+     0.024995078636273756,
+     0.9868600082010902
+    ],
+    "3.5": [
+     -0.040205345011834696,
+     0.9611107499067141
+    ],
+    "4.5": [
+     -0.044740686128018146,
+     0.9728196237392607
+    ]
+   }
+  },
+  "fh": {
+   "b": [
+    -0.618825567014891,
+    0.12198507450266698,
+    0.349602061451988,
+    0.22239602933719665,
+    0.02113388183073448,
+    0.49290262735102863,
+    0.10233943604404759
+   ],
+   "cols": [
+    "lm1",
+    "lm2",
+    "co",
+    "to",
+    "xft",
+    "xcorners"
+   ],
+   "n_train": 104871,
+   "train_years": "2021-2026",
+   "r": 1000000000.0,
+   "platt": {
+    "0.5": [
+     0.00035327420180795754,
+     1.0153550483803204
+    ],
+    "1.5": [
+     0.004308886045525352,
+     0.9937888878475482
+    ],
+    "2.5": [
+     0.04806089560390912,
+     1.0270847122668625
+    ]
+   }
+  },
+  "corners": {
+   "b": [
+    0.4773130634362845,
+    -0.17246051044748095,
+    0.3441122510091067,
+    0.36455091988897237,
+    0.20598436821512625,
+    0.2968345348753371,
+    0.08679309327204676,
+    0.04101890570553108,
+    0.0339165498255498,
+    0.2523780342668453,
+    0.3461941503624488
+   ],
+   "cols": [
+    "lm1",
+    "lm2",
+    "co",
+    "to",
+    "co_n",
+    "to_n",
+    "xft",
+    "xfh",
+    "spf",
+    "sps"
+   ],
+   "n_train": 75567,
+   "train_years": "2021-2026",
+   "r": 100.0,
+   "platt": {
+    "7.5": [
+     -0.01843657466851156,
+     0.980052771047958
+    ],
+    "8.5": [
+     -0.0074393546686323045,
+     0.9623006287581001
+    ],
+    "9.5": [
+     -0.014550030905731271,
+     0.9334983360423192
+    ],
+    "10.5": [
+     -0.018895518009596945,
+     0.9806887709802212
+    ],
+    "11.5": [
+     -0.027178101170685347,
+     0.9772354482253087
+    ],
+    "12.5": [
+     0.03270587949180317,
+     1.0196045260095183
+    ]
+   }
+  }
+ },
+ "theta": 0.027826968475510697,
+ "phi": 0.0,
+ "altitude_mean": {
+  "Soccer/Bolivia Division Profesional": 0.3916,
+  "Soccer/Ecuador top tier": 0.3147,
+  "Soccer/Peru top tier": 0.372,
+  "Soccer/Colombia Primera A": 0.2396,
+  "Soccer/Copa Libertadores": 0.1371,
+  "Soccer/Copa Sudamericana": 0.1397
+ },
+ "cup_ties": {
+  "fh": {
+   "same division": false,
+   "across divisions": true,
+   "one side without a league on file": true,
+   "both sides without a league on file": false
+  },
+  "ft": {
+   "same division": true,
+   "across divisions": true,
+   "one side without a league on file": true,
+   "both sides without a league on file": false
+  },
+  "corners": {
+   "same division": false,
+   "across divisions": false,
+   "one side without a league on file": false,
+   "both sides without a league on file": false,
+   "corners of cups without goals": false
+  }
+ },
+ "refused": {
+  "Soccer/A-League Women": {
+   "ft": "tested on 852 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of women's competitions",
+   "fh": "no half-time scores of this competition are on file, so such a p could not be checked",
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  },
+  "Soccer/EFL Trophy": {
+   "ft": "tested on 1124 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic cups",
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  },
+  "Soccer/Canadian Premier League": {
+   "ft": "tested on 173 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic leagues",
+   "fh": "no half-time scores of this competition are on file, so such a p could not be checked",
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  },
+  "Soccer/OFC Professional League": {
+   "ft": "only one season of this competition is on file, so such a p could not be checked",
+   "fh": "only one season of this competition is on file, so such a p could not be checked",
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  },
+  "Soccer/3. Liga": {
+   "fh": "tested on 4105 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic leagues",
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  },
+  "Soccer/International tournament": {
+   "corners": "no corners of this competition are on file, so such a p could not be checked"
+  }
+ },
+ "note": "fits use games from 2021 whose result was known by 22 December 2026, 12:00 AM AEDT (2026-12-21T13:00Z); no bookmaker price, line or opener is an input"
+}

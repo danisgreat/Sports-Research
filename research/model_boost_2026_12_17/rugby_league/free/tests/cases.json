@@ -1,0 +1,304 @@
+{
+  "games": [
+    {
+      "sport": "Rugby League",
+      "competition": "NRL",
+      "home": "Penrith Panthers",
+      "away": "Brisbane Broncos",
+      "scheduled_start": "2027-03-12T09:00:00+00:00",
+      "info": {
+        "weather": [
+          "22 C, rain"
+        ]
+      }
+    },
+    {
+      "sport": "Rugby League",
+      "competition": "NRL",
+      "home": "Melbourne Storm",
+      "away": "Sydney Roosters",
+      "scheduled_start": "2027-04-02T09:00:00+00:00"
+    },
+    {
+      "sport": "Rugby League",
+      "competition": "Super League",
+      "home": "Wigan Warriors",
+      "away": "Leeds Rhinos",
+      "scheduled_start": "2027-02-20T17:30:00+00:00"
+    },
+    {
+      "sport": "Rugby League",
+      "competition": "State of Origin",
+      "home": "New South Wales",
+      "away": "Queensland",
+      "scheduled_start": "2027-06-02T10:05:00+00:00"
+    }
+  ],
+  "margins": [
+    -18.5,
+    -8,
+    -4.5,
+    0,
+    2,
+    6.5,
+    14.5
+  ],
+  "totals": [
+    30.5,
+    38,
+    44.5,
+    46,
+    54.5
+  ],
+  "grid_m": [
+    -45,
+    45
+  ],
+  "grid_t": [
+    10,
+    85
+  ],
+  "past": {
+    "sport": "Rugby League",
+    "competition": "NRL",
+    "home": "Penrith Panthers",
+    "away": "Cronulla Sharks",
+    "scheduled_start": "2026-09-20T09:50:00+00:00"
+  },
+  "past_as_of": "2026-05-01",
+  "rest_game": {
+    "sport": "Rugby League",
+    "competition": "NRL",
+    "home": "Melbourne Storm",
+    "away": "Sydney Roosters",
+    "scheduled_start": "2027-04-02T09:00:00+00:00"
+  },
+  "typical_rest": 7,
+  "rest_pair": [
+    5,
+    14
+  ],
+  "rest_used": false,
+  "names": {
+    "refused": [
+      [
+        "Super League",
+        "Leeds Rhinos Academy",
+        "Hull FC",
+        "Leeds Rhinos Academy"
+      ],
+      [
+        "Jersey Flegg Cup",
+        "Parramatta Eels",
+        "Penrith Panthers",
+        "youth"
+      ],
+      [
+        "NRL Under 20s",
+        "Parramatta Eels",
+        "Penrith Panthers",
+        "under 20"
+      ],
+      [
+        "State of Origin U19",
+        "Queensland",
+        "NSW",
+        "under 19"
+      ],
+      [
+        "International",
+        "New Zealand A",
+        "Tonga",
+        "reserve"
+      ],
+      [
+        "International",
+        "Austria",
+        "Italy",
+        "Austria"
+      ],
+      [
+        "Challenge Cup",
+        "Bentley",
+        "Hull FC",
+        "Bentley"
+      ],
+      [
+        "Challenge Cup",
+        "Doncaster Toll Bar",
+        "Hull FC",
+        "Doncaster Toll Bar"
+      ],
+      [
+        "ENGLAND: Championship",
+        "London Skolars",
+        "Oldham",
+        "London Skolars"
+      ],
+      [
+        "FRANCE: Elite 2",
+        "Villegailhenc",
+        "Salon",
+        "FRANCE: Elite 2"
+      ],
+      [
+        "FRANCE: Elite 1 Women",
+        "Toulouse W",
+        "Albi W",
+        "women"
+      ],
+      [
+        "FRANCE: Elite 1 Women",
+        "Toulouse",
+        "Albi",
+        "women"
+      ],
+      [
+        "FRANCE: Elite 1",
+        "Toulouse Olympique",
+        "Albi",
+        "Toulouse Olympique"
+      ],
+      [
+        "FRANCE: Elite 1",
+        "Avignon U19",
+        "Carcassonne",
+        "Avignon U19"
+      ]
+    ],
+    "priced": [
+      [
+        "FRANCE: Elite 1",
+        "Avignon",
+        "Carcassonne"
+      ],
+      [
+        "Elite 1",
+        "Limoux",
+        "Pia"
+      ],
+      [
+        "Super XIII",
+        "Albi",
+        "Lezignan"
+      ],
+      [
+        "French Elite 1",
+        "Lézignan Sangliers",
+        "Saint-Estève XIII Catalan"
+      ]
+    ],
+    "same": [
+      [
+        [
+          "Super League",
+          "Leeds Rhinos W",
+          "York Valkyrie"
+        ],
+        [
+          "Women's Super League",
+          "Leeds Rhinos",
+          "York Valkyrie"
+        ]
+      ],
+      [
+        [
+          "NRL",
+          "Brisbane Broncos W",
+          "Sydney Roosters W"
+        ],
+        [
+          "NRL Women's Premiership",
+          "Brisbane Broncos",
+          "Sydney Roosters"
+        ]
+      ],
+      [
+        [
+          "Rugby League World Cup",
+          "England W",
+          "Australia (W)"
+        ],
+        [
+          "Women's International",
+          "England",
+          "Australia"
+        ]
+      ],
+      [
+        [
+          "International",
+          "NZ Kiwis",
+          "Kangaroos"
+        ],
+        [
+          "International",
+          "New Zealand",
+          "Australia"
+        ]
+      ],
+      [
+        [
+          "International",
+          "Toa Samoa",
+          "Mate Maa Tonga"
+        ],
+        [
+          "International",
+          "Samoa",
+          "Tonga"
+        ]
+      ],
+      [
+        [
+          "International",
+          "Fiji Bati",
+          "PNG Kumuls"
+        ],
+        [
+          "International",
+          "Fiji",
+          "Papua New Guinea"
+        ]
+      ],
+      [
+        [
+          "FRANCE: Elite 1",
+          "Limoux",
+          "Pia"
+        ],
+        [
+          "Super XIII",
+          "Limoux Grizzlies",
+          "Pia Donkeys"
+        ]
+      ]
+    ],
+    "different": [
+      [
+        [
+          "Super League",
+          "Leeds Rhinos W",
+          "York Valkyrie"
+        ],
+        [
+          "Super League",
+          "Leeds Rhinos",
+          "York Knights"
+        ]
+      ],
+      [
+        [
+          "NRL",
+          "Brisbane Broncos W",
+          "Sydney Roosters W"
+        ],
+        [
+          "NRL",
+          "Brisbane Broncos",
+          "Sydney Roosters"
+        ]
+      ]
+    ]
+  }
+}

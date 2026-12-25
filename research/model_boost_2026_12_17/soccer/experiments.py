@@ -88,6 +88,8 @@ HGB = dict(loss="poisson", learning_rate=0.1, max_iter=120, max_leaf_nodes=31, m
 
 
 def targets(g):
+    if "bounded" in g:      # day not known: moves ratings, is never a target
+        g = g.assign(ft_h=g.ft_h.where(~g.bounded), ft_a=g.ft_a.where(~g.bounded), ht_h=g.ht_h.where(~g.bounded), ht_a=g.ht_a.where(~g.bounded))
     return {"ft": (g.ft_h + g.ft_a).to_numpy(float), "fh": (g.ht_h + g.ht_a).to_numpy(float),
             "corners": (g.c_h + g.c_a).to_numpy(float)}
 

@@ -1,0 +1,59 @@
+test,new,old,games,where,family,old_loss,diff,lo,hi,level,slope_old,slope_new
+"R v S, all years (decides)",R,S,85800,all games,ALL,0.6115,-8e-05,-0.00013,-3e-05,95.0,0.998,0.998
+"R v S, all years",R,S,85800,all games,TOTAL,0.59718,-0.00014,-0.00024,-6e-05,95.0,0.99,0.991
+"R v S, all years",R,S,85800,all games,RUN LINE,0.61193,-2e-05,-6e-05,2e-05,95.0,1.005,1.005
+"R v S, all years",R,S,85320,all games,WINNER,0.68176,1e-05,-5e-05,7e-05,95.0,1.155,1.148
+"R v S, 2016-22",R,S,51921,all games,ALL,0.61127,0.0,-2e-05,3e-05,95.0,0.996,0.996
+"R v S, 2023 on",R,S,33879,all games,ALL,0.61184,-0.00021,-0.00032,-0.0001,95.0,1.001,1.001
+"R v S, all years (decides)",R,S,25635,MLB,ALL,0.60914,-0.0,-4e-05,3e-05,95.0,1.001,1.001
+"R v S, all years",R,S,25635,MLB,TOTAL,0.59654,2e-05,-1e-05,6e-05,95.0,0.992,0.991
+"R v S, all years",R,S,25635,MLB,RUN LINE,0.60839,-3e-05,-9e-05,2e-05,95.0,1.01,1.009
+"R v S, all years",R,S,25634,MLB,WINNER,0.6751,-4e-05,-0.0001,3e-05,95.0,1.125,1.119
+"R v S, 2016-22",R,S,15746,MLB,ALL,0.60856,-3e-05,-6e-05,-1e-05,95.0,1.007,1.007
+"R v S, 2023 on",R,S,9889,MLB,ALL,0.61006,4e-05,-4e-05,0.00011,95.0,0.993,0.99
+"R v S, all years (decides)",R,S,48106,summer,ALL,0.61224,-0.00015,-0.00023,-7e-05,95.0,1.003,1.004
+"R v S, all years",R,S,48106,summer,TOTAL,0.59635,-0.00027,-0.00042,-0.00012,95.0,0.997,0.998
+"R v S, all years",R,S,48106,summer,RUN LINE,0.61424,-4e-05,-9e-05,1e-05,95.0,1.007,1.008
+"R v S, all years",R,S,47648,summer,WINNER,0.68447,-2e-05,-0.0001,5e-05,95.0,1.203,1.204
+"R v S, 2016-22",R,S,28594,summer,ALL,0.61249,-1e-05,-4e-05,2e-05,95.0,0.997,0.997
+"R v S, 2023 on",R,S,19512,summer,ALL,0.61189,-0.00035,-0.00054,-0.00017,95.0,1.012,1.014
+"R v S, all years (decides)",R,S,12059,winter,ALL,0.61352,5e-05,-4e-05,0.00014,95.0,0.971,0.971
+"R v S, all years",R,S,12059,winter,TOTAL,0.60186,-0.0,-3e-05,2e-05,95.0,0.96,0.961
+"R v S, all years",R,S,12059,winter,RUN LINE,0.61018,6e-05,-0.0001,0.00023,95.0,0.983,0.983
+"R v S, all years",R,S,12038,winter,WINNER,0.68522,0.00022,-1e-05,0.00044,95.0,1.106,1.068
+"R v S, 2016-22",R,S,7581,winter,ALL,0.61229,0.00014,3e-05,0.00024,95.0,0.97,0.969
+"R v S, 2023 on",R,S,4478,winter,ALL,0.61559,-0.00011,-0.00026,4e-05,95.0,0.973,0.975
+"R v S, single league (listed)",R,S,914,Arizona Fall League,ALL,0.62315,-5e-05,-0.00016,5e-05,95.0,0.967,0.968
+"R v S, single league (listed)",R,S,1180,Australian Baseball League,ALL,0.61979,0.0003,-0.00022,0.00077,95.0,0.958,0.958
+"R v S, single league (listed)",R,S,1356,CPBL,ALL,0.62148,-0.00467,-0.00759,-0.00182,95.0,0.954,0.975
+"R v S, single league (listed)",R,S,147,Caribbean Series,ALL,0.60229,-0.0002,-0.00054,0.00015,95.0,1.036,1.037
+"R v S, single league (listed)",R,S,6480,KBO,ALL,0.61674,-0.0,-6e-05,5e-05,95.0,1.009,1.01
+"R v S, single league (listed)",R,S,3785,Liga Mexicana del Pacifico,ALL,0.60721,-5e-05,-0.0001,0.0,95.0,0.975,0.976
+"R v S, single league (listed)",R,S,2750,Liga Venezuela Beisbol Profesional,ALL,0.61915,-2e-05,-0.00017,0.00012,95.0,0.973,0.973
+"R v S, single league (listed)",R,S,1933,Liga de Beisbol Dominicano,ALL,0.61459,0.00019,-0.00015,0.00055,95.0,0.959,0.959
+"R v S, single league (listed)",R,S,1160,Liga de Beisbol Profesional Roberto Clemente,ALL,0.60257,0.00014,-6e-05,0.00034,95.0,0.994,0.994
+"R v S, single league (listed)",R,S,25635,MLB,ALL,0.60914,-0.0,-4e-05,3e-05,95.0,1.001,1.001
+"R v S, single league (listed)",R,S,9130,Mexico LMB,ALL,0.61043,-1e-05,-7e-05,5e-05,95.0,1.034,1.034
+"R v S, single league (listed)",R,S,9493,NPB,ALL,0.6036,-3e-05,-7e-05,1e-05,95.0,1.003,1.003
+"R v S, single league (listed)",R,S,12712,Triple-A International League,ALL,0.61371,-3e-05,-6e-05,-1e-05,95.0,0.99,0.99
+"R v S, single league (listed)",R,S,8935,Triple-A Pacific Coast League,ALL,0.6165,-1e-05,-5e-05,2e-05,95.0,0.995,0.995
+"R v S, single league (listed)",R,S,190,World Baseball Classic,ALL,0.6366,6e-05,-0.0001,0.00023,95.0,0.885,0.885
+"derived v R, 2016-22 (decides)",R+D1,R,15746,MLB,ALL,0.60853,0.00037,3e-05,0.00072,99.4,1.007,1.005
+"derived v R, 2023 on (decides)",R+D1,R,9889,MLB,ALL,0.6101,0.0001,-4e-05,0.00025,95.0,0.99,0.988
+"derived v R, 2016-22 (decides)",R+D1,R,28594,summer,ALL,0.61248,-5e-05,-0.00021,0.00011,99.4,0.997,0.996
+"derived v R, 2023 on (decides)",R+D1,R,19512,summer,ALL,0.61153,-3e-05,-0.00017,0.0001,95.0,1.014,1.013
+"derived v R, 2016-22 (decides)",R+D1,R,7581,winter,ALL,0.61243,-2e-05,-0.00048,0.00046,99.4,0.969,0.965
+"derived v R, 2023 on (decides)",R+D1,R,4478,winter,ALL,0.61548,0.00031,-1e-05,0.00063,95.0,0.975,0.97
+"derived v R, 2016-22 (decides)",R+D2,R,15746,MLB,ALL,0.60853,0.0,-0.00014,0.00014,99.4,1.007,1.006
+"derived v R, 2023 on (decides)",R+D2,R,9889,MLB,ALL,0.6101,-1e-05,-0.00013,0.0001,95.0,0.99,0.989
+"derived v R, 2016-22 (decides)",R+D2,R,28594,summer,ALL,0.61248,1e-05,-0.00012,0.00014,99.4,0.997,0.996
+"derived v R, 2023 on (decides)",R+D2,R,19512,summer,ALL,0.61153,-4e-05,-0.00014,5e-05,95.0,1.014,1.014
+"derived v R, 2016-22 (decides)",R+D2,R,7581,winter,ALL,0.61243,-4e-05,-0.00048,0.00039,99.4,0.969,0.968
+"derived v R, 2023 on (decides)",R+D2,R,4478,winter,ALL,0.61548,-9e-05,-0.00048,0.00032,95.0,0.975,0.974
+"derived v R, 2016-22 (decides)",R+D3,R,15746,MLB,ALL,0.60853,0.00012,-0.0,0.00025,99.4,1.007,1.006
+"derived v R, 2023 on (decides)",R+D3,R,9889,MLB,ALL,0.6101,0.00016,6e-05,0.00026,95.0,0.99,0.988
+"derived v R, 2016-22 (decides)",R+D3,R,28594,summer,ALL,0.61248,0.0,-7e-05,8e-05,99.4,0.997,0.996
+"derived v R, 2023 on (decides)",R+D3,R,19512,summer,ALL,0.61153,7e-05,-3e-05,0.00016,95.0,1.014,1.013
+"derived v R, 2016-22 (decides)",R+D3,R,7581,winter,ALL,0.61243,3e-05,-0.00016,0.00021,99.4,0.969,0.969
+"derived v R, 2023 on (decides)",R+D3,R,4478,winter,ALL,0.61548,0.00011,-9e-05,0.00033,95.0,0.975,0.973
+closed CPBL seasons put back v R (listed),C,R,2405,CPBL,ALL,,-0.00053,-0.00092,-0.00015,95.0,,

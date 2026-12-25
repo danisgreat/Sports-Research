@@ -1,0 +1,11 @@
+sport,c2_games_in_release_table,scored,why_not_all
+soccer,37155,19907,"needs half-time goals, full-time goals and corners"
+ice_hockey,12023,12023,
+baseball,13076,12176,"total line not among the three stored lines, or no stored forecast"
+american_football,8352,8352,
+basketball,16213,16213,
+rugby_league,2064,2064,
+rugby_union,1358,1358,sevens left out
+australian_rules,534,534,
+tennis,63031,59511,"3,211 not completed, 309 without a stored forecast"
+cricket,2766,2627,Twenty20 first innings with both counts valid

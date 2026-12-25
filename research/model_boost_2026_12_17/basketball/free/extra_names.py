@@ -1,0 +1,20 @@
+"""Leagues rated from their own official site's results: key -> (time zone, spellings a request may use, source). extra_build.py copies the served ones into params/extra_leagues.json."""
+L = {}
+def add(key, tz, source, aliases): L['Basketball/' + key] = dict(tz=tz, source=source, aliases=list(aliases))
+add('Liga ACB', 'Europe/Madrid', 'acb.com', ['ACB', 'SPAIN: ACB', 'Spain ACB', 'Spanish ACB', 'Liga Endesa', 'Spain Liga ACB', 'SPAIN: Liga ACB'])
+add('LBA Serie A', 'Europe/Rome', 'legabasket.it', ['ITALY: Lega A', 'Lega A', 'LBA', 'Italy Lega A', 'Lega Basket Serie A', 'Italy Serie A', 'ITALY: Serie A', 'Italian Serie A', 'Italy LBA'])
+add('Israel Super League', 'Asia/Jerusalem', 'basket.co.il', ['ISRAEL: Super League', 'Israeli Super League', 'Israel Winner League', 'Winner League', 'Israeli Basketball Premier League', 'Ligat HaAl'])
+add('KBL', 'Asia/Seoul', 'kbl.or.kr', ['Korea KBL', 'South Korea KBL', 'SOUTH KOREA: KBL', 'Korean Basketball League', 'KBL Korea', 'Korea: KBL'])
+# 25 December 2026: data round three
+add('FIBA Europe Cup', 'Europe/Berlin', 'fiba.basketball', ['EUROPE: FIBA Europe Cup', 'Europe Cup', 'FIBA EuropeCup', 'FEC'])
+add('Spain Liga Femenina', 'Europe/Madrid', 'Wikipedia', ['Liga Femenina', 'SPAIN: Liga Femenina', 'Spain: Liga Femenina Women', 'SPAIN: Liga Femenina W', 'Spain Liga Femenina Endesa', 'Liga Femenina Endesa', 'LF Endesa', 'Spain LF Endesa', 'Spanish Liga Femenina', 'Spain Women', 'Spain LFB Women', 'Spanish Women League'])
+add('Sweden Basketligan', 'Europe/Stockholm', 'sblherr.se', ['Basketligan', 'SWEDEN: Basketligan', 'Swedish Basketligan', 'Sweden SBL', 'Svenska Basketligan', 'SBL Herr', 'Basketligan Herr', 'Sweden Basketligan Men'])
+add('Sweden Basketligan Women', 'Europe/Stockholm', 'sbldam.se', ['Basketligan Women', 'SWEDEN: Basketligan Women', 'SWEDEN: Basketligan W', 'Swedish Basketligan Women', 'Basketligan Dam', 'Sweden Basketligan Dam', 'SBL Dam', 'Sweden SBL Women', 'Sweden Women', 'Sweden SBL W'])
+add('Denmark Basketligaen', 'Europe/Copenhagen', 'basketligaen.dk', ['Basketligaen', 'DENMARK: Basketligaen', 'Danish Basketligaen', 'Danish Basketball League', 'Denmark Basket Ligaen', 'Denmark Basketligaen Men'])
+add('Portugal LPB', 'Europe/Lisbon', 'fpb.pt', ['LPB', 'PORTUGAL: LPB', 'Portuguese LPB', 'Portugal Liga Betclic', 'Liga Betclic Masculina', 'Portugal: Liga Betclic Masculina', 'Portugal Liga Portuguesa de Basquetebol', 'Liga Portuguesa de Basquetebol', 'Portuguese Basketball League'])
+add('Italy Serie A1 Women', 'Europe/Rome', 'Wikipedia', ['ITALY: Serie A1 Women', 'ITALY: Serie A1 W', 'Serie A1 Women', 'Serie A1 Femminile', 'Italy Serie A1 Femminile', 'Italy Serie A Women', 'Italy Lega A1 Women', 'Italian Serie A1 Women', 'Italy A1 Women', 'Italy Women'])
+add('Hungary NB I. A', 'Europe/Budapest', 'hunbasket.hu', ['HUNGARY: NB I. A', 'NB I. A', 'NB I A', 'NB I/A', 'Hungary NB I/A', 'Hungary NB1A', 'Hungary NBIA', 'Hungary NB I', 'Hungarian NB I/A', 'Hungarian Basketball League', 'Hungary A Division'])
+add('Romania Liga Nationala', 'Europe/Bucharest', 'baschet.ro', ['ROMANIA: Liga Nationala', 'ROMANIA: Divizia A', 'Romania Divizia A', 'Romanian Liga Nationala', 'Liga Nationala Romania', 'LNBM Romania', 'Romania LNBM', 'Romania Liga Nationala de Baschet'])
+add('Serbia KLS', 'Europe/Belgrade', 'Wikipedia', ['KLS', 'SERBIA: KLS', 'SERBIA: First League', 'Serbia First League', 'Serbian KLS', 'Kosarkaska liga Srbije', 'Basketball League of Serbia', 'Serbia Admiralbet KLS', 'Serbia Super League', 'Serbian First League'])
+add('Bulgaria NBL', 'Europe/Sofia', 'nbl.basketball.bg', ['BULGARIA: NBL', 'Bulgarian NBL', 'NBL Bulgaria', 'Bulgaria National Basketball League', 'Bulgarian National Basketball League'])
+add('Chile LNB', 'America/Santiago', 'Wikipedia', ['CHILE: LNB', 'Chilean LNB', 'LNB Chile', 'Liga Nacional de Basquetbol Chile', 'Chile Liga Nacional', 'Chile LNB Cesar Dabe'])

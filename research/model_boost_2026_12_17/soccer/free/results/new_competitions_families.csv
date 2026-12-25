@@ -1,0 +1,13 @@
+family,competition,games,priced,seasons_30,diff_kind,lo95,hi95,diff_own,slope,passes
+fh,3. Liga,6587,4105,4,-0.00028,-0.002672,0.002171,-0.000274,0.928964,False
+fh,A-League Women,0,0,0,,,,,,
+fh,Canadian Premier League,0,0,0,,,,,,
+fh,EFL Trophy,1368,1119,4,-0.007659,-0.013852,-0.001656,-0.00389,0.981768,True
+fh,International tournament,2534,1263,4,-0.011681,-0.019005,-0.005272,-0.008598,0.993032,True
+fh,OFC Professional League,72,59,1,-0.020065,-0.050911,0.015279,,0.940624,False
+corners,3. Liga,0,0,0,,,,,,
+corners,A-League Women,0,0,0,,,,,,
+corners,Canadian Premier League,0,0,0,,,,,,
+corners,EFL Trophy,0,0,0,,,,,,
+corners,International tournament,0,0,0,,,,,,
+corners,OFC Professional League,0,0,0,,,,,,

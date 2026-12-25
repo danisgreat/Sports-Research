@@ -1,0 +1,191 @@
+{
+ "games": [
+  {
+   "sport": "American Football",
+   "competition": "NFL",
+   "home": "Kansas City Chiefs",
+   "away": "Las Vegas Raiders",
+   "scheduled_start": "2026-12-27T18:00:00+00:00"
+  },
+  {
+   "sport": "American Football",
+   "competition": "NFL",
+   "home": "Buffalo Bills",
+   "away": "New York Jets",
+   "scheduled_start": "2027-01-03T18:00:00+00:00",
+   "info": {
+    "weather": [
+     "-6 C, wind 35 km/h, snow"
+    ],
+    "qb": [
+     "Bills = Josh Allen; Jets = Somebody New"
+    ]
+   }
+  },
+  {
+   "sport": "American Football",
+   "competition": "NCAA Football",
+   "home": "Ohio State",
+   "away": "Oregon",
+   "scheduled_start": "2027-01-01T21:00:00+00:00",
+   "neutral": true
+  },
+  {
+   "sport": "American Football",
+   "competition": "FCS Playoffs",
+   "home": "Montana State",
+   "away": "South Dakota State",
+   "scheduled_start": "2027-01-04T21:00:00+00:00"
+  },
+  {
+   "sport": "American Football",
+   "competition": "CFL",
+   "home": "Toronto Argonauts",
+   "away": "Winnipeg Blue Bombers",
+   "scheduled_start": "2027-07-10T23:00:00+00:00"
+  },
+  {
+   "sport": "American Football",
+   "competition": "NFL Preseason",
+   "home": "Dallas Cowboys",
+   "away": "Denver Broncos",
+   "scheduled_start": "2027-08-20T00:00:00+00:00"
+  }
+ ],
+ "margins": [
+  -10.5,
+  -7,
+  -3.5,
+  -3,
+  0,
+  2.5,
+  14.5
+ ],
+ "totals": [
+  30.5,
+  41,
+  44.5,
+  47,
+  56.5
+ ],
+ "grid_m": [
+  -30,
+  30
+ ],
+ "grid_t": [
+  20,
+  80
+ ],
+ "past": {
+  "sport": "American Football",
+  "competition": "NFL",
+  "home": "Philadelphia Eagles",
+  "away": "Dallas Cowboys",
+  "scheduled_start": "2025-10-19T17:00:00+00:00"
+ },
+ "past_as_of": "2025-09-20",
+ "rest_game": {
+  "sport": "American Football",
+  "competition": "NFL",
+  "home": "Kansas City Chiefs",
+  "away": "Las Vegas Raiders",
+  "scheduled_start": "2026-12-27T18:00:00+00:00"
+ },
+ "typical_rest": 7,
+ "rest_pair": [
+  4,
+  14
+ ],
+ "rest_used": true,
+ "names": {
+  "refused": [
+   [
+    "NCAA",
+    "Montana Tech",
+    "Idaho",
+    "Montana Tech"
+   ],
+   [
+    "NCAA",
+    "Kansas Wesleyan",
+    "Baker",
+    "Kansas Wesleyan"
+   ],
+   [
+    "NCAA",
+    "Navy JV",
+    "Army",
+    "reserve"
+   ],
+   [
+    "NCAA",
+    "Penn State Behrend",
+    "Thiel",
+    "Penn State Behrend"
+   ],
+   [
+    "NCAA",
+    "Concordia",
+    "Wayne State",
+    "Concordia"
+   ],
+   [
+    "NCAA",
+    "Keiser",
+    "Grand View",
+    "Keiser"
+   ],
+   [
+    "NFL",
+    "New York",
+    "Dallas Cowboys",
+    "New York"
+   ],
+   [
+    "NFL",
+    "NFC",
+    "AFC",
+    "NFC"
+   ]
+  ],
+  "same": [
+   [
+    [
+     "NCAA",
+     "Michigan Tech Huskies",
+     "Ferris State"
+    ],
+    [
+     "NCAA",
+     "Michigan Tech",
+     "Ferris State"
+    ]
+   ],
+   [
+    [
+     "NFL",
+     "Kansas City",
+     "Denver"
+    ],
+    [
+     "NFL",
+     "Kansas City Chiefs",
+     "Denver Broncos"
+    ]
+   ],
+   [
+    [
+     "NCAA",
+     "Ohio State Buckeyes",
+     "Miami OH"
+    ],
+    [
+     "NCAA",
+     "Ohio State",
+     "Miami (OH)"
+    ]
+   ]
+  ],
+  "different": []
+ }
+}

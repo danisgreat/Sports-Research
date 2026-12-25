@@ -1,0 +1,35 @@
+{
+ "what": "Corrections of the final refit to the private results table. No bookmaker number.",
+ "scores": {
+  "58484": {
+   "home_score": 8,
+   "away_score": 78,
+   "proof": "https://en.wikipedia.org/wiki/International_rugby_league_in_2023?oldid=1382862109"
+  },
+  "58486": {
+   "home_score": 2,
+   "away_score": 64,
+   "proof": "https://en.wikipedia.org/wiki/International_rugby_league_in_2023?oldid=1382862109"
+  },
+  "120395": {
+   "home_score": 12,
+   "away_score": 38,
+   "proof": "https://en.wikipedia.org/wiki/International_rugby_league_in_2025?oldid=1387688365"
+  }
+ },
+ "keys": {
+  "UK": {
+   "117": "toulouse-olympique"
+  },
+  "NSW_CUP": {
+   "canterbury-bulldogs-r": "canterbury-bulldogs-reserves",
+   "sydney-city-r": "sydney-roosters-r",
+   "st-george-dragons-r": "st-george-illawarra-dragons-reserves",
+   "bulldogs-r": "canterbury-bulldogs-reserves"
+  }
+ },
+ "listed_twice": {
+  "114593": "114473",
+  "114594": "114474"
+ }
+}

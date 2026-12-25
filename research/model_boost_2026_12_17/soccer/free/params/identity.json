@@ -1,0 +1,7577 @@
+{
+"classes": {
+"seen|1|men|corners": {
+"serve": false,
+"why": "does not beat the plain over rate in 2023-26"
+},
+"seen|1|men|fh": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"seen|1|men|ft": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"seen|1|women|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|1|women|fh": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"seen|1|women|ft": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"seen|1|youth/reserve|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|1|youth/reserve|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|1|youth/reserve|ft": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|men|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|men|fh": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"seen|2|men|ft": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"seen|2|women|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|women|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|women|ft": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|youth/reserve|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|youth/reserve|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"seen|2|youth/reserve|ft": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|0|men|corners": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|0|men|fh": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"unseen|0|men|ft": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"unseen|0|women|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|0|women|fh": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|0|women|ft": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|0|youth/reserve|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|0|youth/reserve|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|0|youth/reserve|ft": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|1|men|corners": {
+"serve": false,
+"why": "does not beat the plain over rate in 2023-26"
+},
+"unseen|1|men|fh": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|1|men|ft": {
+"serve": true,
+"why": "beats the plain over rate"
+},
+"unseen|1|women|corners": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|1|women|fh": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|1|women|ft": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|1|youth/reserve|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|1|youth/reserve|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|1|youth/reserve|ft": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|2|men|corners": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|2|men|fh": {
+"serve": false,
+"why": "does not beat the plain over rate in 2023-26"
+},
+"unseen|2|men|ft": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|2|women|corners": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+},
+"unseen|2|women|fh": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|2|women|ft": {
+"serve": false,
+"why": "does not beat the plain over rate"
+},
+"unseen|2|youth/reserve|corners": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|2|youth/reserve|fh": {
+"serve": false,
+"why": "too few games to test"
+},
+"unseen|2|youth/reserve|ft": {
+"serve": false,
+"why": "fewer than 3 competitions to test on"
+}
+},
+"comps": {
+"Soccer/2. Bundesliga": [
+"men",
+"germany"
+],
+"Soccer/3. Liga": [
+"men",
+"germany"
+],
+"Soccer/A-League Men": [
+"men",
+"australia"
+],
+"Soccer/A-League Women": [
+"women",
+"australia"
+],
+"Soccer/AFC Champions League Elite": [
+"men",
+"intl"
+],
+"Soccer/AFC Champions League Two": [
+"men",
+"intl"
+],
+"Soccer/AFC Presidents Cup": [
+"men",
+"intl"
+],
+"Soccer/ASEAN Cup": [
+"men",
+"intl"
+],
+"Soccer/Afghanistan top tier": [
+"men",
+"afghanistan"
+],
+"Soccer/Albania top tier": [
+"men",
+"albania"
+],
+"Soccer/Algeria Ligue 1": [
+"men",
+"algeria"
+],
+"Soccer/Allsvenskan": [
+"men",
+"sweden"
+],
+"Soccer/American Samoa top tier": [
+"men",
+"american-samoa"
+],
+"Soccer/Andorra top tier": [
+"men",
+"andorra"
+],
+"Soccer/Angola top tier": [
+"men",
+"angola"
+],
+"Soccer/Antigua And Barbuda top tier": [
+"men",
+"antigua-and-barbuda"
+],
+"Soccer/Argentina Liga Profesional": [
+"men",
+"argentina"
+],
+"Soccer/Argentina Primera C Reserves": [
+"reserve",
+"argentina"
+],
+"Soccer/Armenian Cup": [
+"men",
+"armenia"
+],
+"Soccer/Armenian Premier League": [
+"men",
+"armenia"
+],
+"Soccer/Aruba top tier": [
+"men",
+"aruba"
+],
+"Soccer/Australia Cup": [
+"men",
+"australia"
+],
+"Soccer/Austrian 2. Liga": [
+"men",
+"austria"
+],
+"Soccer/Austrian Bundesliga": [
+"men",
+"austria"
+],
+"Soccer/Azerbaijan top tier": [
+"men",
+"azerbaijan"
+],
+"Soccer/Bahamas top tier": [
+"men",
+"bahamas"
+],
+"Soccer/Bahrain top tier": [
+"men",
+"bahrain"
+],
+"Soccer/Bangladesh top tier": [
+"men",
+"bangladesh"
+],
+"Soccer/Barbados top tier": [
+"men",
+"barbados"
+],
+"Soccer/Belarus top tier": [
+"men",
+"belarus"
+],
+"Soccer/Belgium First Division A": [
+"men",
+"belgium"
+],
+"Soccer/Belize top tier": [
+"men",
+"belize"
+],
+"Soccer/Benin top tier": [
+"men",
+"benin"
+],
+"Soccer/Bermuda top tier": [
+"men",
+"bermuda"
+],
+"Soccer/Bhutan Premier League": [
+"men",
+"bhutan"
+],
+"Soccer/Bolivia Copa de la Division Profesional": [
+"men",
+"bolivia"
+],
+"Soccer/Bolivia Division Profesional": [
+"men",
+"bolivia"
+],
+"Soccer/Bonaire top tier": [
+"men",
+"bonaire"
+],
+"Soccer/Bosnia Premier League": [
+"men",
+"bosnia-herzegovina"
+],
+"Soccer/Botola Pro": [
+"men",
+"morocco"
+],
+"Soccer/Botswana top tier": [
+"men",
+"botswana"
+],
+"Soccer/Brasileirao Serie A": [
+"men",
+"brazil"
+],
+"Soccer/Brasileirao Serie B": [
+"men",
+"brazil"
+],
+"Soccer/British Virgin Islands top tier": [
+"men",
+"british-virgin-islands"
+],
+"Soccer/Brunei Darussalam top tier": [
+"men",
+"brunei-darussalam"
+],
+"Soccer/Bulgaria top tier": [
+"men",
+"bulgaria"
+],
+"Soccer/Bundesliga": [
+"men",
+"germany"
+],
+"Soccer/Burkina Faso top tier": [
+"men",
+"burkina-faso"
+],
+"Soccer/Burundi top tier": [
+"men",
+"burundi"
+],
+"Soccer/CAF Champions League": [
+"men",
+"intl"
+],
+"Soccer/CAF Confederation Cup": [
+"men",
+"intl"
+],
+"Soccer/CAF Super Cup": [
+"men",
+"intl"
+],
+"Soccer/CFU Club Championship": [
+"men",
+"intl"
+],
+"Soccer/CONCACAF Champions Cup": [
+"men",
+"intl"
+],
+"Soccer/CONCACAF League": [
+"men",
+"intl"
+],
+"Soccer/Cambodia KCC Pre-Season Cup": [
+"men",
+"cambodia"
+],
+"Soccer/Cambodia top tier": [
+"men",
+"cambodia"
+],
+"Soccer/Cameroon top tier": [
+"men",
+"cameroon"
+],
+"Soccer/Canadian Premier League": [
+"men",
+"canada"
+],
+"Soccer/Canadian Soccer League": [
+"men",
+"canada"
+],
+"Soccer/Cape Verde Islands top tier": [
+"men",
+"cape-verde-islands"
+],
+"Soccer/Cayman Islands top tier": [
+"men",
+"cayman-islands"
+],
+"Soccer/Chad top tier": [
+"men",
+"chad"
+],
+"Soccer/Chile Primera Division": [
+"men",
+"chile"
+],
+"Soccer/China FA Cup": [
+"men",
+"china-pr"
+],
+"Soccer/China League One": [
+"men",
+"china-pr"
+],
+"Soccer/Chinese Super League": [
+"men",
+"china-pr"
+],
+"Soccer/Chinese Taipei top tier": [
+"men",
+"chinese-taipei"
+],
+"Soccer/Colombia Primera A": [
+"men",
+"colombia"
+],
+"Soccer/Congo Dr top tier": [
+"men",
+"congo-dr"
+],
+"Soccer/Congo top tier": [
+"men",
+"congo"
+],
+"Soccer/Cook Islands top tier": [
+"men",
+"cook-islands"
+],
+"Soccer/Copa Libertadores": [
+"men",
+"intl"
+],
+"Soccer/Copa Sudamericana": [
+"men",
+"intl"
+],
+"Soccer/Copa del Rey": [
+"men",
+"spain"
+],
+"Soccer/Coppa Italia": [
+"men",
+"italy"
+],
+"Soccer/Costa Rica top tier": [
+"men",
+"costa-rica"
+],
+"Soccer/Cote Divoire top tier": [
+"men",
+"cote-divoire"
+],
+"Soccer/Coupang Play Series": [
+"men",
+"intl"
+],
+"Soccer/Coupe de France": [
+"men",
+"france"
+],
+"Soccer/Croatia top tier": [
+"men",
+"croatia"
+],
+"Soccer/Cuba top tier": [
+"men",
+"cuba"
+],
+"Soccer/Curacao top tier": [
+"men",
+"curacao"
+],
+"Soccer/Cyprus top tier": [
+"men",
+"cyprus"
+],
+"Soccer/Czech Chance Liga": [
+"men",
+"czech-republic"
+],
+"Soccer/Czech MOL Cup": [
+"men",
+"czech-republic"
+],
+"Soccer/DFB Pokal": [
+"men",
+"germany"
+],
+"Soccer/Denmark DBU Pokalen": [
+"men",
+"denmark"
+],
+"Soccer/Denmark Superliga": [
+"men",
+"denmark"
+],
+"Soccer/Djibouti top tier": [
+"men",
+"djibouti"
+],
+"Soccer/Dominica top tier": [
+"men",
+"dominica"
+],
+"Soccer/Dominican Republic top tier": [
+"men",
+"dominican-republic"
+],
+"Soccer/EFL Championship": [
+"men",
+"england"
+],
+"Soccer/EFL Cup": [
+"men",
+"england"
+],
+"Soccer/EFL League One": [
+"men",
+"england"
+],
+"Soccer/EFL League Two": [
+"men",
+"england"
+],
+"Soccer/EFL Trophy": [
+"men",
+"england"
+],
+"Soccer/Ecuador top tier": [
+"men",
+"ecuador"
+],
+"Soccer/Egyptian Premier League": [
+"men",
+"egypt"
+],
+"Soccer/Ekstraklasa": [
+"men",
+"poland"
+],
+"Soccer/El Salvador top tier": [
+"men",
+"el-salvador"
+],
+"Soccer/Eliteserien": [
+"men",
+"norway"
+],
+"Soccer/Eredivisie": [
+"men",
+"netherlands"
+],
+"Soccer/Estonia top tier": [
+"men",
+"estonia"
+],
+"Soccer/Ethiopia top tier": [
+"men",
+"ethiopia"
+],
+"Soccer/FA Cup": [
+"men",
+"england"
+],
+"Soccer/FIFA Club World Cup": [
+"men",
+"intl"
+],
+"Soccer/FIFA Intercontinental Cup": [
+"men",
+"intl"
+],
+"Soccer/Faroe Islands top tier": [
+"men",
+"faroe-islands"
+],
+"Soccer/Fiji top tier": [
+"men",
+"fiji"
+],
+"Soccer/France Ligue 3": [
+"men",
+"france"
+],
+"Soccer/French Guyana top tier": [
+"men",
+"french-guyana"
+],
+"Soccer/Gabon top tier": [
+"men",
+"gabon"
+],
+"Soccer/Gambia top tier": [
+"men",
+"gambia"
+],
+"Soccer/Georgia top tier": [
+"men",
+"georgia"
+],
+"Soccer/Ghana top tier": [
+"men",
+"ghana"
+],
+"Soccer/Gibraltar top tier": [
+"men",
+"gibraltar"
+],
+"Soccer/Greek Super League": [
+"men",
+"greece"
+],
+"Soccer/Grenada top tier": [
+"men",
+"grenada"
+],
+"Soccer/Guadeloupe top tier": [
+"men",
+"guadeloupe"
+],
+"Soccer/Guam top tier": [
+"men",
+"guam"
+],
+"Soccer/Guatemala Liga Nacional": [
+"men",
+"guatemala"
+],
+"Soccer/Guinea top tier": [
+"men",
+"guinea"
+],
+"Soccer/Guyana top tier": [
+"men",
+"guyana"
+],
+"Soccer/Haiti top tier": [
+"men",
+"haiti"
+],
+"Soccer/Honduras top tier": [
+"men",
+"honduras"
+],
+"Soccer/Hong Kong top tier": [
+"men",
+"hong-kong"
+],
+"Soccer/Hungary top tier": [
+"men",
+"hungary"
+],
+"Soccer/Iceland top tier": [
+"men",
+"iceland"
+],
+"Soccer/Indian Super League": [
+"men",
+"india"
+],
+"Soccer/Indonesia top tier": [
+"men",
+"indonesia"
+],
+"Soccer/International qualifier": [
+"men",
+"intl"
+],
+"Soccer/International tournament": [
+"men",
+"intl"
+],
+"Soccer/Iraq top tier": [
+"men",
+"iraq"
+],
+"Soccer/Israel Premier League": [
+"men",
+"israel"
+],
+"Soccer/Israel State Cup": [
+"men",
+"israel"
+],
+"Soccer/Israel U19 Elite Division": [
+"u19",
+"israel"
+],
+"Soccer/J1 League": [
+"men",
+"japan"
+],
+"Soccer/Jamaica top tier": [
+"men",
+"jamaica"
+],
+"Soccer/Jordan top tier": [
+"men",
+"jordan"
+],
+"Soccer/K League 1": [
+"men",
+"korea-republic"
+],
+"Soccer/Kazakhstan Premier League": [
+"men",
+"kazakhstan"
+],
+"Soccer/Kenya top tier": [
+"men",
+"kenya"
+],
+"Soccer/Kosovo top tier": [
+"men",
+"kosovo"
+],
+"Soccer/Kuwait top tier": [
+"men",
+"kuwait"
+],
+"Soccer/Kyrgyzstan top tier": [
+"men",
+"kyrgyzstan"
+],
+"Soccer/La Liga": [
+"men",
+"spain"
+],
+"Soccer/Laos top tier": [
+"men",
+"laos"
+],
+"Soccer/Latvia top tier": [
+"men",
+"latvia"
+],
+"Soccer/League of Ireland Premier Division": [
+"men",
+"ireland"
+],
+"Soccer/Leagues Cup": [
+"men",
+"intl"
+],
+"Soccer/Lebanon top tier": [
+"men",
+"lebanon"
+],
+"Soccer/Lesotho top tier": [
+"men",
+"lesotho"
+],
+"Soccer/Liberia top tier": [
+"men",
+"liberia"
+],
+"Soccer/Libya top tier": [
+"men",
+"libya"
+],
+"Soccer/Liechtenstein top tier": [
+"men",
+"liechtenstein"
+],
+"Soccer/Liga I": [
+"men",
+"romania"
+],
+"Soccer/Liga MX": [
+"men",
+"mexico"
+],
+"Soccer/Liga MX Femenil": [
+"women",
+"mexico"
+],
+"Soccer/Ligue 1": [
+"men",
+"france"
+],
+"Soccer/Ligue 2": [
+"men",
+"france"
+],
+"Soccer/Lithuania A Lyga": [
+"men",
+"lithuania"
+],
+"Soccer/Lithuania I Lyga": [
+"men",
+"lithuania"
+],
+"Soccer/Luxembourg top tier": [
+"men",
+"luxembourg"
+],
+"Soccer/MLS": [
+"men",
+"united-states"
+],
+"Soccer/MLS NEXT Pro": [
+"reserve",
+"united-states"
+],
+"Soccer/Macao top tier": [
+"men",
+"macao"
+],
+"Soccer/Macedonia Fyr top tier": [
+"men",
+"macedonia-fyr"
+],
+"Soccer/Madagascar top tier": [
+"men",
+"madagascar"
+],
+"Soccer/Malawi top tier": [
+"men",
+"malawi"
+],
+"Soccer/Malaysia top tier": [
+"men",
+"malaysia"
+],
+"Soccer/Maldives top tier": [
+"men",
+"maldives"
+],
+"Soccer/Mali top tier": [
+"men",
+"mali"
+],
+"Soccer/Malta top tier": [
+"men",
+"malta"
+],
+"Soccer/Martinique top tier": [
+"men",
+"martinique"
+],
+"Soccer/Mauritania top tier": [
+"men",
+"mauritania"
+],
+"Soccer/Mauritius top tier": [
+"men",
+"mauritius"
+],
+"Soccer/Men's club friendly": [
+"men",
+"intl"
+],
+"Soccer/Men's international friendly": [
+"men",
+"intl"
+],
+"Soccer/Mexico Liga Premier Serie A": [
+"men",
+"mexico"
+],
+"Soccer/Moldova top tier": [
+"men",
+"moldova"
+],
+"Soccer/Mongolia top tier": [
+"men",
+"mongolia"
+],
+"Soccer/Montenegro top tier": [
+"men",
+"montenegro"
+],
+"Soccer/Mozambique top tier": [
+"men",
+"mozambique"
+],
+"Soccer/Myanmar top tier": [
+"men",
+"myanmar"
+],
+"Soccer/NWSL": [
+"women",
+"united-states"
+],
+"Soccer/Namibia top tier": [
+"men",
+"namibia"
+],
+"Soccer/National League": [
+"men",
+"england"
+],
+"Soccer/Nepal top tier": [
+"men",
+"nepal"
+],
+"Soccer/New Caledonia top tier": [
+"men",
+"new-caledonia"
+],
+"Soccer/New Zealand top tier": [
+"men",
+"new-zealand"
+],
+"Soccer/Nicaragua top tier": [
+"men",
+"nicaragua"
+],
+"Soccer/Niger top tier": [
+"men",
+"niger"
+],
+"Soccer/Nigeria top tier": [
+"men",
+"nigeria"
+],
+"Soccer/Northern Ireland top tier": [
+"men",
+"northern-ireland"
+],
+"Soccer/OFC Champions League": [
+"men",
+"intl"
+],
+"Soccer/OFC Professional League": [
+"men",
+"intl"
+],
+"Soccer/Oman top tier": [
+"men",
+"oman"
+],
+"Soccer/Pakistan top tier": [
+"men",
+"pakistan"
+],
+"Soccer/Palestine top tier": [
+"men",
+"palestine"
+],
+"Soccer/Panama top tier": [
+"men",
+"panama"
+],
+"Soccer/Papua New Guinea top tier": [
+"men",
+"papua-new-guinea"
+],
+"Soccer/Paraguay top tier": [
+"men",
+"paraguay"
+],
+"Soccer/Persian Gulf Pro League": [
+"men",
+"iran"
+],
+"Soccer/Peru top tier": [
+"men",
+"peru"
+],
+"Soccer/Philippines top tier": [
+"men",
+"philippines"
+],
+"Soccer/Premier League": [
+"men",
+"england"
+],
+"Soccer/Primeira Liga": [
+"men",
+"portugal"
+],
+"Soccer/Prva Liga Republike Srpske": [
+"men",
+"bosnia-herzegovina"
+],
+"Soccer/Puerto Rico top tier": [
+"men",
+"puerto-rico"
+],
+"Soccer/Qatar Stars League": [
+"men",
+"qatar"
+],
+"Soccer/Recopa Sudamericana": [
+"men",
+"intl"
+],
+"Soccer/Reunion top tier": [
+"men",
+"reunion"
+],
+"Soccer/Russian Premier League": [
+"men",
+"russia"
+],
+"Soccer/Rwanda top tier": [
+"men",
+"rwanda"
+],
+"Soccer/Samoa top tier": [
+"men",
+"samoa"
+],
+"Soccer/San Marino top tier": [
+"men",
+"san-marino"
+],
+"Soccer/Sao Tome E Principe top tier": [
+"men",
+"sao-tome-e-principe"
+],
+"Soccer/Saudi Pro League": [
+"men",
+"saudi-arabia"
+],
+"Soccer/Scottish Championship": [
+"men",
+"scotland"
+],
+"Soccer/Scottish League One": [
+"men",
+"scotland"
+],
+"Soccer/Scottish League Two": [
+"men",
+"scotland"
+],
+"Soccer/Scottish Premiership": [
+"men",
+"scotland"
+],
+"Soccer/Segunda Division": [
+"men",
+"spain"
+],
+"Soccer/Senegal top tier": [
+"men",
+"senegal"
+],
+"Soccer/Serbia And Montenegro top tier": [
+"men",
+"serbia-and-montenegro"
+],
+"Soccer/Serbia top tier": [
+"men",
+"serbia"
+],
+"Soccer/Serie A": [
+"men",
+"italy"
+],
+"Soccer/Serie B": [
+"men",
+"italy"
+],
+"Soccer/Seychelles top tier": [
+"men",
+"seychelles"
+],
+"Soccer/Sierra Leone top tier": [
+"men",
+"sierra-leone"
+],
+"Soccer/Sikkim SFA A Division S-League": [
+"men",
+"india"
+],
+"Soccer/Singapore top tier": [
+"men",
+"singapore"
+],
+"Soccer/Slovakia Nik\u00e9 liga": [
+"men",
+"slovakia"
+],
+"Soccer/Slovakia Slovnaft Cup": [
+"men",
+"slovakia"
+],
+"Soccer/Slovenia top tier": [
+"men",
+"slovenia"
+],
+"Soccer/Solomon Islands top tier": [
+"men",
+"solomon-islands"
+],
+"Soccer/Somalia top tier": [
+"men",
+"somalia"
+],
+"Soccer/South Africa top tier": [
+"men",
+"south-africa"
+],
+"Soccer/Sri Lanka top tier": [
+"men",
+"sri-lanka"
+],
+"Soccer/St Kitts And Nevis top tier": [
+"men",
+"st-kitts-and-nevis"
+],
+"Soccer/Sudan top tier": [
+"men",
+"sudan"
+],
+"Soccer/Super Lig": [
+"men",
+"turkey"
+],
+"Soccer/Surinam top tier": [
+"men",
+"surinam"
+],
+"Soccer/Swaziland top tier": [
+"men",
+"swaziland"
+],
+"Soccer/Swiss Super League": [
+"men",
+"switzerland"
+],
+"Soccer/Syria top tier": [
+"men",
+"syria"
+],
+"Soccer/Tahiti top tier": [
+"men",
+"tahiti"
+],
+"Soccer/Tajikistan top tier": [
+"men",
+"tajikistan"
+],
+"Soccer/Tanzania top tier": [
+"men",
+"tanzania"
+],
+"Soccer/Thai League 1": [
+"men",
+"thailand"
+],
+"Soccer/Togo top tier": [
+"men",
+"togo"
+],
+"Soccer/Trinidad And Tobago top tier": [
+"men",
+"trinidad-and-tobago"
+],
+"Soccer/Tunisia top tier": [
+"men",
+"tunisia"
+],
+"Soccer/Turkmenistan top tier": [
+"men",
+"turkmenistan"
+],
+"Soccer/Turks And Caicos Islands top tier": [
+"men",
+"turks-and-caicos-islands"
+],
+"Soccer/Tuvalu top tier": [
+"men",
+"tuvalu"
+],
+"Soccer/UAE Pro League": [
+"men",
+"united-arab-emirates"
+],
+"Soccer/UEFA Champions League": [
+"men",
+"intl"
+],
+"Soccer/UEFA Champions League Qualifying": [
+"men",
+"intl"
+],
+"Soccer/UEFA Conference League": [
+"men",
+"intl"
+],
+"Soccer/UEFA Conference League Qualifying": [
+"men",
+"intl"
+],
+"Soccer/UEFA Europa League": [
+"men",
+"intl"
+],
+"Soccer/UEFA Europa League Qualifying": [
+"men",
+"intl"
+],
+"Soccer/UEFA Intertoto Cup": [
+"men",
+"intl"
+],
+"Soccer/UEFA Nations League": [
+"men",
+"intl"
+],
+"Soccer/UEFA Super Cup": [
+"men",
+"intl"
+],
+"Soccer/UEFA Women's Champions League": [
+"women",
+"intl"
+],
+"Soccer/UEFA Women's Champions League Qualifying": [
+"women",
+"intl"
+],
+"Soccer/UEFA Women's Europa Cup": [
+"women",
+"intl"
+],
+"Soccer/Uganda Premier League": [
+"men",
+"uganda"
+],
+"Soccer/Ukraine top tier": [
+"men",
+"ukraine"
+],
+"Soccer/Uruguay top tier": [
+"men",
+"uruguay"
+],
+"Soccer/Uzbekistan Pro Liga": [
+"men",
+"uzbekistan"
+],
+"Soccer/Vanuatu top tier": [
+"men",
+"vanuatu"
+],
+"Soccer/Veikkausliiga": [
+"men",
+"finland"
+],
+"Soccer/Venezuela Primera Division": [
+"men",
+"venezuela"
+],
+"Soccer/Vietnam top tier": [
+"men",
+"vietnam"
+],
+"Soccer/Wales top tier": [
+"men",
+"wales"
+],
+"Soccer/Yemen top tier": [
+"men",
+"yemen"
+],
+"Soccer/Zambia top tier": [
+"men",
+"zambia"
+],
+"Soccer/Zimbabwe top tier": [
+"men",
+"zimbabwe"
+]
+},
+"keys": {
+"american-samoa|atuu broncos b": "reserve",
+"american-samoa|lion heart b": "reserve",
+"american-samoa|pago youth b": "reserve",
+"american-samoa|tafuna jets b": "reserve",
+"american-samoa|vaiala tongan b": "reserve",
+"argentina-res|argentino rosario reserves": "reserve",
+"argentina-res|atlas reserves": "reserve",
+"argentina-res|berazategui reserves": "reserve",
+"argentina-res|canuelas reserves": "reserve",
+"argentina-res|central ballester reserves": "reserve",
+"argentina-res|centro espanol reserves": "reserve",
+"argentina-res|claypole reserves": "reserve",
+"argentina-res|defensores cambaceres reserves": "reserve",
+"argentina-res|deportivo espanol reserves": "reserve",
+"argentina-res|deportivo paraguayo reserves": "reserve",
+"argentina-res|el porvenir reserves": "reserve",
+"argentina-res|estrella del sur reserves": "reserve",
+"argentina-res|fenix reserves": "reserve",
+"argentina-res|general lamadrid reserves": "reserve",
+"argentina-res|j j urquiza reserves": "reserve",
+"argentina-res|juventud unida reserves": "reserve",
+"argentina-res|l n alem reserves": "reserve",
+"argentina-res|leones reserves": "reserve",
+"argentina-res|lugano reserves": "reserve",
+"argentina-res|lujan reserves": "reserve",
+"argentina-res|muniz reserves": "reserve",
+"argentina-res|puerto nuevo reserves": "reserve",
+"argentina-res|sacachispas reserves": "reserve",
+"argentina-res|sportivo barracas reserves": "reserve",
+"argentina-res|victoriano arenas reserves": "reserve",
+"argentina-res|yupanqui reserves": "reserve",
+"argentina|boca juniors u18": "u18",
+"armenia|ararat ii": "reserve",
+"armenia|mika ii": "reserve",
+"armenia|pyunik ii": "reserve",
+"armenia|urartu ii": "reserve",
+"australia-w|adelaide united": "women",
+"australia-w|brisbane roar": "women",
+"australia-w|canberra united": "women",
+"australia-w|central coast mariners": "women",
+"australia-w|melbourne city": "women",
+"australia-w|melbourne victory": "women",
+"australia-w|newcastle jets": "women",
+"australia-w|perth glory": "women",
+"australia-w|sydney": "women",
+"australia-w|wellington phoenix": "women",
+"australia-w|western sydney wanderers": "women",
+"australia-w|western united": "women",
+"austria|austria wien ii": "reserve",
+"austria|rapid ii": "reserve",
+"austria|rapid u19": "u19",
+"austria|rapid wien ii": "reserve",
+"austria|sturm graz ii": "reserve",
+"austria|sturm graz u17": "u17",
+"austria|wacker innsbruck ii": "reserve",
+"bahamas|baha juniors 2": "reserve",
+"bahamas|nassau u17": "u17",
+"bahamas|wester warriors 2": "reserve",
+"belgium|anderlecht b": "reserve",
+"belgium|anderlecht u19": "u19",
+"belgium|anderlecht u21": "u21",
+"belgium|anderlecht u23": "u23",
+"belgium|antwerp b": "reserve",
+"belgium|brugge ii": "reserve",
+"belgium|brugge u19": "u19",
+"belgium|brugge u23": "u23",
+"belgium|charleroi b": "reserve",
+"belgium|daring brussels u21": "u21",
+"belgium|dender 2": "reserve",
+"belgium|eupen u21": "u21",
+"belgium|genk u19": "u19",
+"belgium|genk u23": "u23",
+"belgium|gent b": "reserve",
+"belgium|gent u21": "u21",
+"belgium|gent u23": "u23",
+"belgium|jong zulte": "reserve",
+"belgium|kortrijk u21": "u21",
+"belgium|leuven b": "reserve",
+"belgium|mechelen b": "reserve",
+"belgium|mechelen u21": "u21",
+"belgium|royal union sg 2": "reserve",
+"belgium|st liege u23": "u23",
+"bhutan|bhutan bhutan under 17": "u17",
+"bhutan|bhutan u19": "u19",
+"brazil|botafogo u20": "u20",
+"brazil|chapecoense u20": "u20",
+"brazil|corinthians u20": "u20",
+"brazil|flamengo rj u19": "u19",
+"brazil|fluminense u20": "u20",
+"brazil|red bull brasil u19": "u19",
+"brazil|vasco u20": "u20",
+"brunei-darussalam|dpmm ii": "reserve",
+"bulgaria|botev plovdiv b": "reserve",
+"bulgaria|cska 1948 sofia b": "reserve",
+"canada|milton res": "reserve",
+"china-pr|china u 20": "u20",
+"croatia|d zagreb u19": "u19",
+"croatia|dinamo zagreb b": "reserve",
+"croatia|hajduk split b": "reserve",
+"croatia|hajduk split u17": "u17",
+"croatia|hajduk split u19": "u19",
+"croatia|osijek 2": "reserve",
+"cuba|cuba u20": "u20",
+"czech-republic|bohemians 1905 b": "reserve",
+"czech-republic|bohemians 1905 u21": "u21",
+"czech-republic|brno b": "reserve",
+"czech-republic|brno u21": "u21",
+"czech-republic|ceske budejovice b": "reserve",
+"czech-republic|chrudim b": "reserve",
+"czech-republic|dukla prague b": "reserve",
+"czech-republic|hradec kralove b": "reserve",
+"czech-republic|hradec kralove u19": "u19",
+"czech-republic|jablonec b": "reserve",
+"czech-republic|jablonec u21": "u21",
+"czech-republic|karvina b": "reserve",
+"czech-republic|liberec b": "reserve",
+"czech-republic|liberec u21": "u21",
+"czech-republic|mlada boleslav b": "reserve",
+"czech-republic|ostrava b": "reserve",
+"czech-republic|ostrava u21": "u21",
+"czech-republic|pardubice b": "reserve",
+"czech-republic|plzen b": "reserve",
+"czech-republic|plzen u21": "u21",
+"czech-republic|pribram b": "reserve",
+"czech-republic|sigma olomouc b": "reserve",
+"czech-republic|slavia prague b": "reserve",
+"czech-republic|slavia prague u19": "u19",
+"czech-republic|slavia prague u21": "u21",
+"czech-republic|slovacko b": "reserve",
+"czech-republic|sparta prague b": "reserve",
+"czech-republic|sparta prague u21": "u21",
+"czech-republic|teplice b": "reserve",
+"czech-republic|teplice u21": "u21",
+"czech-republic|usti nad labem b": "reserve",
+"czech-republic|zlin b": "reserve",
+"czech-republic|znojmo u19": "u19",
+"denmark|brondby u19": "u19",
+"denmark|copenhagen u19": "u19",
+"denmark|gug b": "reserve",
+"denmark|helsingor b": "reserve",
+"denmark|horsens b": "reserve",
+"denmark|kolding b": "reserve",
+"denmark|kolding boldklub 2": "reserve",
+"denmark|linde b": "reserve",
+"denmark|lyngby u19": "u19",
+"denmark|midtjylland b": "reserve",
+"denmark|nrager b": "reserve",
+"denmark|odense u19": "u19",
+"denmark|rishj b": "reserve",
+"denmark|silkeborg u19": "u19",
+"denmark|skovsgaard b": "reserve",
+"denmark|vejgaard 2": "reserve",
+"denmark|vejgaard boldspilklub ii": "reserve",
+"england|arsenal u21": "u21",
+"england|arsenal u23": "u23",
+"england|aston villa u19": "u19",
+"england|aston villa u21": "u21",
+"england|barnsley u23": "u23",
+"england|birmingham u21": "u21",
+"england|birmingham u23": "u23",
+"england|blackburn u21": "u21",
+"england|bolton b": "reserve",
+"england|bolton u21": "u21",
+"england|bournemouth u21": "u21",
+"england|bournemouth u23": "u23",
+"england|brentford b": "reserve",
+"england|brentford u21": "u21",
+"england|brighton u21": "u21",
+"england|brighton u23": "u23",
+"england|bristol city u23": "u23",
+"england|bristol rovers u23": "u23",
+"england|burnley u21": "u21",
+"england|burnley u23": "u23",
+"england|bury b": "reserve",
+"england|charlton u21": "u21",
+"england|chelsea b": "reserve",
+"england|chelsea u21": "u21",
+"england|chelsea u23": "u23",
+"england|crewe u23": "u23",
+"england|crystal palace u21": "u21",
+"england|derby u21": "u21",
+"england|everton u19": "u19",
+"england|everton u21": "u21",
+"england|fleetwood 2": "reserve",
+"england|fleetwood u23": "u23",
+"england|fulham u21": "u21",
+"england|huddersfield u21": "u21",
+"england|huddersfield u23": "u23",
+"england|hull u21": "u21",
+"england|hull u23": "u23",
+"england|ipswich u21": "u21",
+"england|leeds u21": "u21",
+"england|leicester u21": "u21",
+"england|leyton orient u21": "u21",
+"england|lincoln u23": "u23",
+"england|liverpool u18": "u18",
+"england|liverpool u19": "u19",
+"england|liverpool u21": "u21",
+"england|liverpool u23": "u23",
+"england|luton u21": "u21",
+"england|man city u21": "u21",
+"england|man united u21": "u21",
+"england|manchester city b": "reserve",
+"england|manchester city u21": "u21",
+"england|manchester city u23": "u23",
+"england|manchester utd b": "reserve",
+"england|manchester utd u19": "u19",
+"england|manchester utd u21": "u21",
+"england|manchester utd u23": "u23",
+"england|middlesbrough u21": "u21",
+"england|middlesbrough u23": "u23",
+"england|millwall u23": "u23",
+"england|newcastle u21": "u21",
+"england|newcastle utd u21": "u21",
+"england|newcastle utd u23": "u23",
+"england|norwich u21": "u21",
+"england|norwich u23": "u23",
+"england|nottingham u21": "u21",
+"england|nottm forest u21": "u21",
+"england|qpr u21": "u21",
+"england|qpr u23": "u23",
+"england|reading b": "reserve",
+"england|reading u21": "u21",
+"england|reading u23": "u23",
+"england|salford b": "reserve",
+"england|sheffield utd u21": "u21",
+"england|sheffield utd u23": "u23",
+"england|southampton u21": "u21",
+"england|southampton u23": "u23",
+"england|stoke city u21": "u21",
+"england|stoke u21": "u21",
+"england|sunderland b": "reserve",
+"england|sunderland u21": "u21",
+"england|sunderland u23": "u23",
+"england|swansea u21": "u21",
+"england|tottenham u19": "u19",
+"england|tottenham u21": "u21",
+"england|watford u21": "u21",
+"england|watford u23": "u23",
+"england|west brom u21": "u21",
+"england|west ham u21": "u21",
+"england|wigan u21": "u21",
+"england|wolves u21": "u21",
+"estonia|flora u21": "u21",
+"fiji|fiji u20": "u20",
+"fiji|fiji u23": "u23",
+"france|ajs rene ii": "reserve",
+"france|angers ii": "reserve",
+"france|auxerre ii": "reserve",
+"france|baume les dames": "women",
+"france|bordeaux ii": "reserve",
+"france|clermont b": "reserve",
+"france|es la ville aux dames": "women",
+"france|espoirs la geneytouse": "youth",
+"france|guingamp ii": "reserve",
+"france|laval 2": "reserve",
+"france|lay saint christophe bouxieres aux dames": "women",
+"france|le mans ii": "reserve",
+"france|lens ii": "reserve",
+"france|lorient ii": "reserve",
+"france|lyon ii": "reserve",
+"france|marseille ii": "reserve",
+"france|marseille u19": "u19",
+"france|metz ii": "reserve",
+"france|monaco ii": "reserve",
+"france|monaco u19": "u19",
+"france|nantes ii": "reserve",
+"france|psg ii": "reserve",
+"france|strasbourg b": "reserve",
+"france|toulouse ii": "reserve",
+"germany|1 koln ii": "reserve",
+"germany|aachen ii": "reserve",
+"germany|arminia bielefeld ii": "reserve",
+"germany|augsburg ii": "reserve",
+"germany|b monchengladbach ii": "reserve",
+"germany|b monchengladbach u19": "u19",
+"germany|bayer leverkusen ii": "reserve",
+"germany|bayern ii": "reserve",
+"germany|bochum ii": "reserve",
+"germany|braunschweig b": "reserve",
+"germany|dortmund ii": "reserve",
+"germany|dresden ii": "reserve",
+"germany|dusseldorf ii": "reserve",
+"germany|dusseldorf u19": "u19",
+"germany|eintracht frankfurt ii": "reserve",
+"germany|eintracht frankfurt u19": "u19",
+"germany|erfurt ii": "reserve",
+"germany|fortuna koln ii": "reserve",
+"germany|fortuna koln u19": "u19",
+"germany|freiburg ii": "reserve",
+"germany|furth ii": "reserve",
+"germany|hamburger ii": "reserve",
+"germany|hannover ii": "reserve",
+"germany|hannover u19": "u19",
+"germany|hansa rostock b": "reserve",
+"germany|hertha berlin ii": "reserve",
+"germany|hertha berlin u17": "u17",
+"germany|hoffenheim b": "reserve",
+"germany|holstein kiel b": "reserve",
+"germany|ingolstadt b": "reserve",
+"germany|kaiserslautern b": "reserve",
+"germany|karlsruher ii": "reserve",
+"germany|koln ii": "reserve",
+"germany|leverkusen ii": "reserve",
+"germany|leverkusen u19": "u19",
+"germany|magdeburg ii": "reserve",
+"germany|mainz ii": "reserve",
+"germany|munich 1860 b": "reserve",
+"germany|nurnberg ii": "reserve",
+"germany|oberhausen b": "reserve",
+"germany|offenbach u19": "u19",
+"germany|paderborn ii": "reserve",
+"germany|preuen munster b": "reserve",
+"germany|rb leipzig u17": "u17",
+"germany|regensburg b": "reserve",
+"germany|schalke ii": "reserve",
+"germany|schalke u19": "u19",
+"germany|schalke u23": "u23",
+"germany|st pauli ii": "reserve",
+"germany|stuttgart ii": "reserve",
+"germany|union berlin b": "reserve",
+"germany|walldorf ii": "reserve",
+"germany|werder bremen b": "reserve",
+"germany|wolfsburg ii": "reserve",
+"greece|aek athens b": "reserve",
+"greece|aek u19": "u19",
+"greece|asteras tripolis b": "reserve",
+"greece|lamia u19": "u19",
+"greece|ofi crete u19": "u19",
+"greece|olympiacos piraeus b": "reserve",
+"greece|olympiacos piraeus u19": "u19",
+"greece|panathinaikos b": "reserve",
+"greece|panathinaikos u19": "u19",
+"greece|panathinaikos u20": "u20",
+"greece|paok b": "reserve",
+"greece|paok u20": "u20",
+"greece|xanthi ii": "reserve",
+"guam|bog ii": "reserve",
+"guam|guam guam under 19": "u19",
+"guam|guam shipyard ii": "reserve",
+"guam|guam under 17 guam": "u17",
+"guam|rovers ii": "reserve",
+"guam|under 19": "u19",
+"guam|wild bills ii": "reserve",
+"hong-kong|guangzhou rf u19": "u19",
+"hong-kong|hk u23": "u23",
+"hungary|dvtk ii": "reserve",
+"hungary|ferencvaros b": "reserve",
+"hungary|gyor u19": "u19",
+"hungary|mtk budapest ii": "reserve",
+"hungary|mtk budapest u19": "u19",
+"hungary|paks ii": "reserve",
+"hungary|videoton ii": "reserve",
+"intl-w|1 dezembro": "women",
+"intl-w|1 o dezembro": "women",
+"intl-w|1899 hoffenheim": "women",
+"intl-w|abb fomget": "women",
+"intl-w|abb fomget women": "women",
+"intl-w|ada": "women",
+"intl-w|ado den haag": "women",
+"intl-w|aegina": "women",
+"intl-w|aek athens": "women",
+"intl-w|aek kokkinochorion": "women",
+"intl-w|agarista anenii noi": "women",
+"intl-w|agram": "women",
+"intl-w|agsm verona": "women",
+"intl-w|ajax": "women",
+"intl-w|ajax amsterdam": "women",
+"intl-w|aktobe": "women",
+"intl-w|aland united": "women",
+"intl-w|alashkert": "women",
+"intl-w|alg spor": "women",
+"intl-w|alma": "women",
+"intl-w|amazones dramas": "women",
+"intl-w|anderlecht": "women",
+"intl-w|apollon limassol": "women",
+"intl-w|apolonia": "women",
+"intl-w|arf criuleni": "women",
+"intl-w|aris limassol women": "women",
+"intl-w|arsenal": "women",
+"intl-w|arsenal kharkiv": "women",
+"intl-w|asa tel aviv": "women",
+"intl-w|asa tel aviv university": "women",
+"intl-w|atasehir belediyesi": "women",
+"intl-w|atasehir belediyespor": "women",
+"intl-w|athletic": "women",
+"intl-w|athletic neskak": "women",
+"intl-w|athlone town": "women",
+"intl-w|atletico madrid": "women",
+"intl-w|atletico ouriense": "women",
+"intl-w|austria vienna": "women",
+"intl-w|avaldsnes": "women",
+"intl-w|avaldsnes il": "women",
+"intl-w|az ladies": "women",
+"intl-w|azs wrocaw": "women",
+"intl-w|baia zugdidi": "women",
+"intl-w|barcelona": "women",
+"intl-w|barcelona fa": "women",
+"intl-w|bardolino": "women",
+"intl-w|basel": "women",
+"intl-w|bayern munich": "women",
+"intl-w|belfast united": "women",
+"intl-w|benfica": "women",
+"intl-w|besiktas": "women",
+"intl-w|bettembourg": "women",
+"intl-w|biik kazygurt": "women",
+"intl-w|biik shymkent": "women",
+"intl-w|biljanini izvori": "women",
+"intl-w|birkirkara": "women",
+"intl-w|birmingham city": "women",
+"intl-w|bobruichanka": "women",
+"intl-w|bobruichanka bobruisk": "women",
+"intl-w|bordeaux": "women",
+"intl-w|borec veles": "women",
+"intl-w|braga": "women",
+"intl-w|braga women": "women",
+"intl-w|brann": "women",
+"intl-w|breiablik": "women",
+"intl-w|breidablik": "women",
+"intl-w|brescia": "women",
+"intl-w|breznica": "women",
+"intl-w|breznica pljevlja": "women",
+"intl-w|bristol academy": "women",
+"intl-w|brndby": "women",
+"intl-w|brondby": "women",
+"intl-w|buducnost podgorica": "women",
+"intl-w|cardiff city": "women",
+"intl-w|cardiff met": "women",
+"intl-w|celtic": "women",
+"intl-w|chelsea": "women",
+"intl-w|chertanovo moscow women": "women",
+"intl-w|cliftonville": "women",
+"intl-w|clujana cluj napoca": "women",
+"intl-w|codru anenii noi": "women",
+"intl-w|crusaders strikers": "women",
+"intl-w|crvena zvezda": "women",
+"intl-w|csikszereda": "women",
+"intl-w|cska moscow": "women",
+"intl-w|czarni sosnowiec": "women",
+"intl-w|dinamo bgu minsk": "women",
+"intl-w|dinamo minsk": "women",
+"intl-w|dinamo tbilisi": "women",
+"intl-w|djurgarden": "women",
+"intl-w|dragon 2014": "women",
+"intl-w|duisburg": "women",
+"intl-w|dundalk": "women",
+"intl-w|eb streymur skala": "women",
+"intl-w|eintracht frankfurt": "women",
+"intl-w|ekonomist": "women",
+"intl-w|elpides karditsas": "women",
+"intl-w|energy voronezh": "women",
+"intl-w|ep com hajvalia": "women",
+"intl-w|eskilstuna united dff": "women",
+"intl-w|espanyol": "women",
+"intl-w|everton": "women",
+"intl-w|farul constanta": "women",
+"intl-w|fcm targu mures": "women",
+"intl-w|feberbache": "women",
+"intl-w|femina": "women",
+"intl-w|ferencvaros": "women",
+"intl-w|feyenoord rotterdam": "women",
+"intl-w|fh": "women",
+"intl-w|fiammamonza": "women",
+"intl-w|fiorentina": "women",
+"intl-w|first vienna": "women",
+"intl-w|flora": "women",
+"intl-w|fomget genclik": "women",
+"intl-w|fortuna hjorring": "women",
+"intl-w|fortuna hjrring": "women",
+"intl-w|frankfurt": "women",
+"intl-w|galatasaray": "women",
+"intl-w|galway": "women",
+"intl-w|gazi universitesi": "women",
+"intl-w|gintra": "women",
+"intl-w|gintra universitetas": "women",
+"intl-w|gks katowice": "women",
+"intl-w|gks katowice women": "women",
+"intl-w|glasgow city": "women",
+"intl-w|glentoran": "women",
+"intl-w|glentoran belfast united": "women",
+"intl-w|gol czestochowa": "women",
+"intl-w|goliador chisinau": "women",
+"intl-w|gomrukcu baku": "women",
+"intl-w|gornik eczna": "women",
+"intl-w|gornik leczna": "women",
+"intl-w|gothenburg": "women",
+"intl-w|grasshoppers zurich women": "women",
+"intl-w|hacken": "women",
+"intl-w|hajduk split": "women",
+"intl-w|hajvalia": "women",
+"intl-w|hammarby": "women",
+"intl-w|hapoel jerusalem": "women",
+"intl-w|hayasa": "women",
+"intl-w|hb kge": "women",
+"intl-w|heart of midlothian": "women",
+"intl-w|hibernian": "women",
+"intl-w|hibernian women": "women",
+"intl-w|hibernians": "women",
+"intl-w|hjk": "women",
+"intl-w|hjk helsinki": "women",
+"intl-w|honka": "women",
+"intl-w|internazionale": "women",
+"intl-w|istatov": "women",
+"intl-w|jeunesse junglinster": "women",
+"intl-w|juventus": "women",
+"intl-w|juvisy": "women",
+"intl-w|kamenica sasa": "women",
+"intl-w|katowice": "women",
+"intl-w|kazygurt": "women",
+"intl-w|ki": "women",
+"intl-w|ki klaksvik": "women",
+"intl-w|kif orebro": "women",
+"intl-w|kiryat gat": "women",
+"intl-w|kocani": "women",
+"intl-w|kolbotn": "women",
+"intl-w|kolos kovalivka": "women",
+"intl-w|konak belediyesi": "women",
+"intl-w|konak belediyespor": "women",
+"intl-w|kristianstad": "women",
+"intl-w|kristianstads dff": "women",
+"intl-w|krka novo mesto": "women",
+"intl-w|kryvbas kryvyi rih": "women",
+"intl-w|kups": "women",
+"intl-w|kups women": "women",
+"intl-w|lada togliatti": "women",
+"intl-w|lanchkhuti": "women",
+"intl-w|landhaus wien": "women",
+"intl-w|lehenda": "women",
+"intl-w|lehenda shvsm": "women",
+"intl-w|levadia tallinn": "women",
+"intl-w|levante": "women",
+"intl-w|liepajas metalurgs": "women",
+"intl-w|linfield": "women",
+"intl-w|linkoping": "women",
+"intl-w|liverpool": "women",
+"intl-w|ljuboten": "women",
+"intl-w|lokomotiv moscow": "women",
+"intl-w|lokomotiv stara zagora": "women",
+"intl-w|lsk kvinner": "women",
+"intl-w|ludogorets razgrad": "women",
+"intl-w|lugano women": "women",
+"intl-w|luwin ch": "women",
+"intl-w|lyon": "women",
+"intl-w|maccabi holon": "women",
+"intl-w|maksimir": "women",
+"intl-w|malmo": "women",
+"intl-w|manchester city": "women",
+"intl-w|manchester united": "women",
+"intl-w|martve": "women",
+"intl-w|masinac classic nis": "women",
+"intl-w|masinac nis": "women",
+"intl-w|mayo ladies league": "women",
+"intl-w|medyk konin": "women",
+"intl-w|metalist 1925 kharkiv": "women",
+"intl-w|mgarr united": "women",
+"intl-w|milan": "women",
+"intl-w|minsk": "women",
+"intl-w|mitrovica": "women",
+"intl-w|montpellier": "women",
+"intl-w|mosta": "women",
+"intl-w|mtk": "women",
+"intl-w|mtk hungaria": "women",
+"intl-w|naftokhimik": "women",
+"intl-w|napredak krusevac": "women",
+"intl-w|narta chisinau": "women",
+"intl-w|nase taksi": "women",
+"intl-w|neftchi baku pfc": "women",
+"intl-w|neftci": "women",
+"intl-w|neulengbach": "women",
+"intl-w|newry city": "women",
+"intl-w|newtownabbey strikers": "women",
+"intl-w|nike lusso": "women",
+"intl-w|norchi dinamoeli": "women",
+"intl-w|nordsjaelland": "women",
+"intl-w|nordsjlland": "women",
+"intl-w|noroc": "women",
+"intl-w|noroc nimoreni": "women",
+"intl-w|nove zamky": "women",
+"intl-w|nsa sofia": "women",
+"intl-w|nsi runavik": "women",
+"intl-w|oh leuven": "women",
+"intl-w|okzhetpes": "women",
+"intl-w|ol lyonnes": "women",
+"intl-w|olimpia cluj": "women",
+"intl-w|olimpija ljubljana": "women",
+"intl-w|omonia nicosia": "women",
+"intl-w|or ka": "women",
+"intl-w|osijek": "women",
+"intl-w|paok": "women",
+"intl-w|paris": "women",
+"intl-w|paris saint germain": "women",
+"intl-w|parnu": "women",
+"intl-w|parnu jk": "women",
+"intl-w|partizan bardejov": "women",
+"intl-w|partizani tirana women": "women",
+"intl-w|peamount": "women",
+"intl-w|peamount united": "women",
+"intl-w|pitea women": "women",
+"intl-w|pk 35 vantaa": "women",
+"intl-w|pogon szczecin": "women",
+"intl-w|pomurje": "women",
+"intl-w|progres niedercorn": "women",
+"intl-w|psv": "women",
+"intl-w|psv eindhoven": "women",
+"intl-w|pvfa": "women",
+"intl-w|pyunik": "women",
+"intl-w|ra il": "women",
+"intl-w|racing": "women",
+"intl-w|racing union": "women",
+"intl-w|radomlje": "women",
+"intl-w|raheny united": "women",
+"intl-w|ramat hasharon": "women",
+"intl-w|rangers": "women",
+"intl-w|rapide wezemaal": "women",
+"intl-w|rayo vallecano": "women",
+"intl-w|real madrid": "women",
+"intl-w|real sociedad": "women",
+"intl-w|red star belgrade": "women",
+"intl-w|riga": "women",
+"intl-w|rigas fs": "women",
+"intl-w|roma": "women",
+"intl-w|roma calfa": "women",
+"intl-w|rosenborg": "women",
+"intl-w|rosengard": "women",
+"intl-w|rossiyanka": "women",
+"intl-w|ruslan 93": "women",
+"intl-w|ryazan vdv": "women",
+"intl-w|ryazan women": "women",
+"intl-w|saestum": "women",
+"intl-w|samegrelo": "women",
+"intl-w|seasters": "women",
+"intl-w|servette": "women",
+"intl-w|servette chenois": "women",
+"intl-w|sfk 2000": "women",
+"intl-w|sfk riga": "women",
+"intl-w|sfk sarajevo": "women",
+"intl-w|shelbourne": "women",
+"intl-w|sint truidense": "women",
+"intl-w|skiponjat": "women",
+"intl-w|skonto ceriba": "women",
+"intl-w|skopje": "women",
+"intl-w|slavia prague": "women",
+"intl-w|slavia praha": "women",
+"intl-w|slovacko": "women",
+"intl-w|slovacko women": "women",
+"intl-w|slovan bratislava": "women",
+"intl-w|slovan liberec": "women",
+"intl-w|slovan sala": "women",
+"intl-w|sparta prague": "women",
+"intl-w|sparta praha": "women",
+"intl-w|spartak myjava": "women",
+"intl-w|spartak subotica": "women",
+"intl-w|split": "women",
+"intl-w|sporting": "women",
+"intl-w|spratzern": "women",
+"intl-w|sshvsm": "women",
+"intl-w|sshvsm kairat almaty": "women",
+"intl-w|st francis": "women",
+"intl-w|st polten": "women",
+"intl-w|st polten spratzern": "women",
+"intl-w|stabk": "women",
+"intl-w|standard liege": "women",
+"intl-w|stjarnan": "women",
+"intl-w|sturm graz": "women",
+"intl-w|swansea city": "women",
+"intl-w|swieqi united": "women",
+"intl-w|tavagnacco": "women",
+"intl-w|tbilisi nike": "women",
+"intl-w|team strmmen": "women",
+"intl-w|thor ka": "women",
+"intl-w|tienen": "women",
+"intl-w|tikvesanka": "women",
+"intl-w|tomiris turan": "women",
+"intl-w|torreense": "women",
+"intl-w|torres": "women",
+"intl-w|trabzonspor": "women",
+"intl-w|tsc": "women",
+"intl-w|tsg hoffenheim": "women",
+"intl-w|turbine potsdam": "women",
+"intl-w|twente": "women",
+"intl-w|tyreso": "women",
+"intl-w|u olimpia cluj": "women",
+"intl-w|uks sms odz": "women",
+"intl-w|umea": "women",
+"intl-w|unia raciborz": "women",
+"intl-w|union": "women",
+"intl-w|united": "women",
+"intl-w|universitet vitebsk": "women",
+"intl-w|university college dublin": "women",
+"intl-w|valerenga": "women",
+"intl-w|valur": "women",
+"intl-w|vamos idaliou": "women",
+"intl-w|vfl wolfsburg": "women",
+"intl-w|viktoria": "women",
+"intl-w|vllaznia": "women",
+"intl-w|vorskla kharkiv 2": "women reserve",
+"intl-w|vorskla poltava": "women",
+"intl-w|vorskla poltava women": "women",
+"intl-w|wexford youths": "women",
+"intl-w|wfc kharkiv": "women",
+"intl-w|wrexham": "women",
+"intl-w|yb frauen": "women",
+"intl-w|young boys": "women",
+"intl-w|zfk dragon 2014": "women",
+"intl-w|zhytlobud 1 kharkiv": "women",
+"intl-w|zhytlobud 2": "women",
+"intl-w|zhytlobud 2 kharkiv": "women",
+"intl-w|zhytlobud kharkiv": "women",
+"intl-w|zimbru chisinau": "women",
+"intl-w|znk mura": "women",
+"intl-w|znk osijek": "women",
+"intl-w|znk pomurje": "women",
+"intl-w|znk sfk 2000": "women",
+"intl-w|zorka bdu minsk": "women",
+"intl-w|zorky krasnogorsk": "women",
+"intl-w|zuchwil": "women",
+"intl-w|zurich": "women",
+"intl-w|zvezda perm": "women",
+"intl|alaves iii": "third",
+"intl|antigua 2": "reserve",
+"intl|atalanta ii": "reserve",
+"intl|athletic b": "reserve",
+"intl|atletico madrid b": "reserve",
+"intl|austria vienna ii": "reserve",
+"intl|bahrain u23": "u23",
+"intl|benfica b": "reserve",
+"intl|bulgaria u19": "u19",
+"intl|burgos promesas": "reserve",
+"intl|cadiz ii": "reserve",
+"intl|cartagena ii": "reserve",
+"intl|castellon b": "reserve",
+"intl|cultural leonesa ii": "reserve",
+"intl|deportivo alaves ii": "reserve",
+"intl|dukla prague ii": "reserve",
+"intl|eibar ii": "reserve",
+"intl|elche ii": "reserve",
+"intl|eldense ii": "reserve",
+"intl|england u17": "u17",
+"intl|girona ii": "reserve",
+"intl|inter turku ii": "reserve",
+"intl|internazionale u23": "u23",
+"intl|iraq u23": "u23",
+"intl|jong genk": "reserve",
+"intl|jong sparta rotterdam": "reserve",
+"intl|kuwait u20": "u20",
+"intl|lausanne sports ii": "reserve",
+"intl|lithuania u17": "u17",
+"intl|mallorca ii": "reserve",
+"intl|maribor u19": "u19",
+"intl|mechelen ii": "reserve",
+"intl|netherlands u17": "u17",
+"intl|norway u19": "u19",
+"intl|olympiakos piraeus ii": "reserve",
+"intl|osasuna ii": "reserve",
+"intl|perak 2": "reserve",
+"intl|pfk ludogorets 1945 razgrad ii": "reserve",
+"intl|preuen munster ii": "reserve",
+"intl|rapid vienna ii": "reserve",
+"intl|real madrid iii": "third",
+"intl|real sociedad iii": "third",
+"intl|real sporting gijon ii": "reserve",
+"intl|real valladolid ii": "reserve",
+"intl|russia u17": "u17",
+"intl|san sebastian los reyes b": "reserve",
+"intl|scotland u19": "u19",
+"intl|sd eibari iii": "third",
+"intl|selangor 2": "reserve",
+"intl|sparta prague ii": "reserve",
+"intl|tunisia u20": "u20",
+"intl|uzbekistan u23": "u23",
+"intl|vfb stuttgart ii": "reserve",
+"intl|young boys bern ii": "reserve",
+"israel-u19|beitar jerusalem u19": "u19",
+"israel-u19|beitar tubruk u19": "u19",
+"israel-u19|bnei sakhnin u19": "u19",
+"israel-u19|bnei yehuda u19": "u19",
+"israel-u19|hapoel acre u19": "u19",
+"israel-u19|hapoel ashkelon u19": "u19",
+"israel-u19|hapoel beer sheva u19": "u19",
+"israel-u19|hapoel hadera u19": "u19",
+"israel-u19|hapoel haifa u19": "u19",
+"israel-u19|hapoel jerusalem u19": "u19",
+"israel-u19|hapoel kfar saba u19": "u19",
+"israel-u19|hapoel kiryat shmona u19": "u19",
+"israel-u19|hapoel nof hagalil u19": "u19",
+"israel-u19|hapoel petah tikva u19": "u19",
+"israel-u19|hapoel raanana u19": "u19",
+"israel-u19|hapoel ramat gan u19": "u19",
+"israel-u19|hapoel ramat hasharon u19": "u19",
+"israel-u19|hapoel rishon lezion u19": "u19",
+"israel-u19|hapoel tel aviv u19": "u19",
+"israel-u19|ironi nesher u19": "u19",
+"israel-u19|maccabi haifa u19": "u19",
+"israel-u19|maccabi herzliya u19": "u19",
+"israel-u19|maccabi netanya u19": "u19",
+"israel-u19|maccabi petah tikva u19": "u19",
+"israel-u19|maccabi tel aviv u19": "u19",
+"israel-u19|ms ashdod u19": "u19",
+"israel-u19|sektzia ness ziona u19": "u19",
+"italy|atalanta u19": "u19",
+"italy|atalanta u23": "u23",
+"italy|bologna u19": "u19",
+"italy|cesena u19": "u19",
+"italy|cittadella u19": "u19",
+"italy|como u19": "u19",
+"italy|empoli u19": "u19",
+"italy|fiorentina u17": "u17",
+"italy|fiorentina u19": "u19",
+"italy|fiorentina u20": "u20",
+"italy|genoa u19": "u19",
+"italy|inter u18": "u18",
+"italy|inter u19": "u19",
+"italy|inter u23": "u23",
+"italy|juventus u19": "u19",
+"italy|juventus u23": "u23",
+"italy|lazio u20": "u20",
+"italy|lecce u19": "u19",
+"italy|milan u20": "u20",
+"italy|roma u19": "u19",
+"italy|sampdoria u19": "u19",
+"italy|spal u19": "u19",
+"italy|udinese u19": "u19",
+"kazakhstan|ordabasy u21": "u21",
+"liberia|barrack young controllers ii": "reserve",
+"liechtenstein|balzers ii": "reserve",
+"liechtenstein|balzers iii": "third",
+"liechtenstein|eschen mauren iii": "third",
+"liechtenstein|ruggell ii": "reserve",
+"liechtenstein|schaan ii": "reserve",
+"liechtenstein|schaan iii": "third",
+"liechtenstein|triesen ii": "reserve",
+"liechtenstein|triesen iii": "third",
+"liechtenstein|usv eschen mauren ii": "reserve",
+"liechtenstein|vaduz ii": "reserve",
+"liechtenstein|vaduz iii": "third",
+"liechtenstein|vaduz u23": "u23",
+"lithuania|banga 2": "reserve",
+"lithuania|hegelmann b": "reserve",
+"lithuania|kauno zalgiris b": "reserve",
+"lithuania|kruoja 2": "reserve",
+"lithuania|panevezys b": "reserve",
+"lithuania|riteriai b": "reserve",
+"lithuania|siauliai b": "reserve",
+"lithuania|stumbras b": "reserve",
+"lithuania|suduva 2": "reserve",
+"lithuania|transinvest b": "reserve",
+"lithuania|utenis 2": "reserve",
+"lithuania|zalgiris b": "reserve",
+"macao|macao u21": "u21",
+"macao|macao u23": "u23",
+"mexico-w|america": "women",
+"mexico-w|atlante": "women",
+"mexico-w|atlas": "women",
+"mexico-w|atletico san luis": "women",
+"mexico-w|cruz azul": "women",
+"mexico-w|guadalajara": "women",
+"mexico-w|juarez": "women",
+"mexico-w|leon": "women",
+"mexico-w|monterrey": "women",
+"mexico-w|necaxa": "women",
+"mexico-w|pachuca": "women",
+"mexico-w|puebla": "women",
+"mexico-w|pumas unam": "women",
+"mexico-w|queretaro": "women",
+"mexico-w|santos": "women",
+"mexico-w|santos laguna": "women",
+"mexico-w|tijuana": "women",
+"mexico-w|toluca": "women",
+"mexico-w|uanl": "women",
+"mexico|atl san luis b": "reserve",
+"mexico|cafetaleros chiapas 2": "reserve",
+"mexico|cimarrones sonora 2": "reserve",
+"mexico|correcaminos 2": "reserve",
+"mexico|guadalajara chivas u19": "u19",
+"mexico|leones negros b": "reserve",
+"mexico|pachuca 2": "reserve",
+"mexico|unam pumas b": "reserve",
+"netherlands|ajax u19": "u19",
+"netherlands|cambuur b": "reserve",
+"netherlands|den haag u21": "u21",
+"netherlands|dordrecht b": "reserve",
+"netherlands|feyenoord u19": "u19",
+"netherlands|feyenoord u21": "u21",
+"netherlands|groningen u21": "u21",
+"netherlands|heracles b": "reserve",
+"netherlands|jong ajax": "reserve",
+"netherlands|jong almere city": "reserve",
+"netherlands|jong az": "reserve",
+"netherlands|jong brabant utd": "reserve",
+"netherlands|jong cambuur": "reserve",
+"netherlands|jong den bosch": "reserve",
+"netherlands|jong den haag": "reserve",
+"netherlands|jong emmen": "reserve",
+"netherlands|jong feyenoord": "reserve",
+"netherlands|jong g a eagles": "reserve",
+"netherlands|jong graafschap": "reserve",
+"netherlands|jong heerenveen": "reserve",
+"netherlands|jong heracles": "reserve",
+"netherlands|jong nec": "reserve",
+"netherlands|jong nijmegen": "reserve",
+"netherlands|jong psv": "reserve",
+"netherlands|jong roda": "reserve",
+"netherlands|jong sittard": "reserve",
+"netherlands|jong twente": "reserve",
+"netherlands|jong utrecht": "reserve",
+"netherlands|jong vitesse": "reserve",
+"netherlands|jong volendam": "reserve",
+"netherlands|jong waalwijk": "reserve",
+"netherlands|jong willem ii": "reserve",
+"netherlands|nijmegen u21": "u21",
+"netherlands|psv u19": "u19",
+"netherlands|sparta rotterdam b": "reserve",
+"netherlands|twente b": "reserve",
+"netherlands|zwolle b": "reserve",
+"new-zealand|auckland fc reserves": "reserve",
+"new-zealand|wellington phoenix reserves": "reserve",
+"north-macedonia|brera strumica u20": "u20",
+"north-macedonia|shkupi u19": "u19",
+"norway|brann 2": "reserve",
+"norway|odd 2": "reserve",
+"norway|odds u19": "u19",
+"norway|rosenborg b": "reserve",
+"norway|rosenborg u19": "u19",
+"norway|sogndal u19": "u19",
+"norway|stabaek b": "reserve",
+"norway|stromsgodset u19": "u19",
+"norway|tromso 2": "reserve",
+"norway|tromso u19": "u19",
+"norway|valerenga u19": "u19",
+"norway|viking u19": "u19",
+"papua-new-guinea|papua new guinea u20": "u20",
+"papua-new-guinea|university ii": "reserve",
+"poland|cracovia ii": "reserve",
+"poland|legia ii": "reserve",
+"poland|legia u19": "u19",
+"poland|plock ii": "reserve",
+"poland|podbeskidzie b": "reserve",
+"poland|pogon szczecin b": "reserve",
+"poland|rakow ii": "reserve",
+"poland|slask wroclaw u17": "u17",
+"poland|zaglebie ii": "reserve",
+"poland|zaglebie sosnowiec b": "reserve",
+"poland|zaglebie u21": "u21",
+"portugal|aves u23": "u23",
+"portugal|benfica b": "reserve",
+"portugal|benfica u19": "u19",
+"portugal|benfica u23": "u23",
+"portugal|braga b": "reserve",
+"portugal|braga u23": "u23",
+"portugal|bsad u23": "u23",
+"portugal|chaves b": "reserve",
+"portugal|estoril u23": "u23",
+"portugal|famalicao u23": "u23",
+"portugal|feirense u23": "u23",
+"portugal|maritimo b": "reserve",
+"portugal|porto b": "reserve",
+"portugal|rio ave u23": "u23",
+"portugal|sporting b": "reserve",
+"portugal|sporting u19": "u19",
+"portugal|vitoria guimaraes b": "reserve",
+"portugal|vitoria setubal u23": "u23",
+"portugal|vizela u19": "u19",
+"puerto-rico|islanders b": "reserve",
+"romania|botosani b": "reserve",
+"romania|concordia b": "reserve",
+"russia|spartak moscow b": "reserve",
+"serbia-and-montenegro|hajduk beograd": "reserve",
+"singapore|harimau muda ii malaysia u19": "u19",
+"slovakia|dukla banska bystrica ii": "reserve",
+"slovakia|dun streda b": "reserve",
+"slovakia|nitra ii": "reserve",
+"slovakia|petrzalka akademia ii": "reserve",
+"slovakia|podbrezova ii": "reserve",
+"slovakia|poprad b": "reserve",
+"slovakia|ruzomberok ii": "reserve",
+"slovakia|senica u19": "u19",
+"slovakia|slovan bratislava ii": "reserve",
+"slovakia|spartak trnava ii": "reserve",
+"slovakia|trnava b": "reserve",
+"slovakia|vss kosice ii": "reserve",
+"slovakia|zilina b": "reserve",
+"slovakia|zp sport podbrezova ii": "reserve",
+"spain|alaves b": "reserve",
+"spain|alaves c": "third",
+"spain|albacete b": "reserve",
+"spain|alcorcon b": "reserve",
+"spain|alcorcon u19": "u19",
+"spain|alcoyano b": "reserve",
+"spain|almeria b": "reserve",
+"spain|ath bilbao b": "reserve",
+"spain|ath madrid b": "reserve",
+"spain|badajoz b": "reserve",
+"spain|barcelona b": "reserve",
+"spain|barcelona u19": "u19",
+"spain|betis b": "reserve",
+"spain|burgos b": "reserve",
+"spain|cadiz b": "reserve",
+"spain|calahorra b": "reserve",
+"spain|cartagena b": "reserve",
+"spain|castellon b": "reserve",
+"spain|celta b": "reserve",
+"spain|celta vigo b": "reserve",
+"spain|ceuta b": "reserve",
+"spain|cordoba b": "reserve",
+"spain|eibar b": "reserve",
+"spain|espanyol b": "reserve",
+"spain|fepe getafe iii": "third",
+"spain|getafe b": "reserve",
+"spain|gijon b": "reserve",
+"spain|girona b": "reserve",
+"spain|granada b": "reserve",
+"spain|hercules b": "reserve",
+"spain|huesca b": "reserve",
+"spain|las palmas b": "reserve",
+"spain|las palmas c": "third",
+"spain|leganes b": "reserve",
+"spain|leganes u19": "u19",
+"spain|leonesa b": "reserve",
+"spain|levante b": "reserve",
+"spain|logrones b": "reserve",
+"spain|lugo b": "reserve",
+"spain|malaga b": "reserve",
+"spain|mallorca b": "reserve",
+"spain|mirandes b": "reserve",
+"spain|numancia b": "reserve",
+"spain|osasuna b": "reserve",
+"spain|oviedo b": "reserve",
+"spain|rayo vallecano b": "reserve",
+"spain|real madrid b": "reserve",
+"spain|real madrid c": "third",
+"spain|real madrid u19": "u19",
+"spain|real murcia b": "reserve",
+"spain|real sociedad c": "third",
+"spain|sevilla b": "reserve",
+"spain|sevilla c": "third",
+"spain|sociedad b": "reserve",
+"spain|tenerife b": "reserve",
+"spain|tenerife c": "third",
+"spain|ucam murcia b": "reserve",
+"spain|valencia b": "reserve",
+"spain|valladolid promesas": "reserve",
+"spain|villarreal b": "reserve",
+"spain|villarreal c": "third",
+"spain|zaragoza b": "reserve",
+"st-vincent-and-the-grenadines|system 3": "third",
+"sudan|hilal om ii": "reserve",
+"sudan|merreikh om ii": "reserve",
+"sweden|djurgarden u21": "u21",
+"sweden|goteborg u19": "u19",
+"sweden|hammarby u19": "u19",
+"sweden|malmo u19": "u19",
+"sweden|norrkoping u19": "u19",
+"sweden|sirius u21": "u21",
+"switzerland|grasshopper ii": "reserve",
+"switzerland|lugano ii": "reserve",
+"switzerland|sion ii": "reserve",
+"switzerland|st gallen ii": "reserve",
+"switzerland|zurich ii": "reserve",
+"tahiti|central 2": "reserve",
+"tahiti|punaruu 2": "reserve",
+"tahiti|tahiti u 17": "u17",
+"tahiti|tahiti u 19": "u19",
+"tahiti|tahiti u 20": "u20",
+"tahiti|tahiti u19": "u19",
+"tahiti|tefana 2": "reserve",
+"turkey|basaksehir u19": "u19",
+"turkey|fenerbahce u19": "u19",
+"turkey|kocaelispor u19": "u19",
+"ukraine|dyn kyiv 2": "reserve",
+"united-arab-emirates|al ain u21": "u21",
+"united-arab-emirates|bani yas u21": "u21",
+"united-states-w|angel city": "women",
+"united-states-w|bay": "women",
+"united-states-w|boston": "women",
+"united-states-w|boston legacy": "women",
+"united-states-w|chicago stars": "women",
+"united-states-w|denver summit": "women",
+"united-states-w|flash": "women",
+"united-states-w|gotham": "women",
+"united-states-w|houston dash": "women",
+"united-states-w|kansas city": "women",
+"united-states-w|kansas city current": "women",
+"united-states-w|north carolina courage": "women",
+"united-states-w|orlando pride": "women",
+"united-states-w|portland thorns": "women",
+"united-states-w|racing louisville": "women",
+"united-states-w|san diego wave": "women",
+"united-states-w|seattle reign": "women",
+"united-states-w|utah royals": "women",
+"united-states-w|washington spirit": "women",
+"united-states|atlanta united 2": "reserve",
+"united-states|austin ii": "reserve",
+"united-states|carolina core": "reserve",
+"united-states|chattanooga": "reserve",
+"united-states|chicago fire b": "reserve",
+"united-states|cincinnati b": "reserve",
+"united-states|cincinnati ii": "reserve",
+"united-states|colorado rapids b": "reserve",
+"united-states|columbus crew b": "reserve",
+"united-states|crown legacy": "reserve",
+"united-states|ct united": "reserve",
+"united-states|houston dynamo b": "reserve",
+"united-states|huntsville city": "reserve",
+"united-states|inter miami b": "reserve",
+"united-states|los angeles b": "reserve",
+"united-states|minnesota united b": "reserve",
+"united-states|new england revolution b": "reserve",
+"united-states|new york city b": "reserve",
+"united-states|new york red bulls b": "reserve",
+"united-states|north texas": "reserve",
+"united-states|orlando city b": "reserve",
+"united-states|philadelphia union b": "reserve",
+"united-states|portland timbers b": "reserve",
+"united-states|real monarchs": "reserve",
+"united-states|rochester new york": "reserve",
+"united-states|san jose earthquakes b": "reserve",
+"united-states|sporting kansas city b": "reserve",
+"united-states|st louis city b": "reserve",
+"united-states|tacoma defiance": "reserve",
+"united-states|toronto ii": "reserve",
+"united-states|town": "reserve",
+"united-states|vancouver whitecaps b": "reserve",
+"united-states|ventura county": "reserve",
+"united-states|whitecaps 2": "reserve",
+"uzbekistan|pakhtakor ii": "reserve",
+"vietnam|da nang u19": "u19",
+"vietnam|ho chi minh 2": "reserve",
+"vietnam|khanh hoa u19": "u19",
+"vietnam|phu yen u19": "u19",
+"vietnam|quang nam u19": "u19",
+"wales|cardiff u21": "u21",
+"wales|swansea u21": "u21",
+"wales|swansea u23": "u23"
+},
+"league": {
+"Soccer/2. Bundesliga": {
+"active": true,
+"sides": [
+"germany|bielefeld",
+"germany|bochum",
+"germany|braunschweig",
+"germany|cottbus",
+"germany|darmstadt",
+"germany|dresden",
+"germany|greuther furth",
+"germany|hannover",
+"germany|heidenheim",
+"germany|hertha",
+"germany|holstein kiel",
+"germany|kaiserslautern",
+"germany|karlsruhe",
+"germany|magdeburg",
+"germany|nurnberg",
+"germany|osnabruck",
+"germany|st pauli",
+"germany|wolfsburg"
+]
+},
+"Soccer/3. Liga": {
+"active": true,
+"sides": [
+"germany|aachen",
+"germany|duisburg",
+"germany|essen",
+"germany|fortuna dusseldorf",
+"germany|fortuna koln",
+"germany|hansa rostock",
+"germany|hoffenheim b",
+"germany|ingolstadt",
+"germany|mannheim",
+"germany|meppen",
+"germany|preuen munster",
+"germany|regensburg",
+"germany|saarbrucken",
+"germany|sg sonnenhof groaspch",
+"germany|stuttgart ii",
+"germany|tsv havelse",
+"germany|verl",
+"germany|viktoria koln",
+"germany|wehen",
+"germany|wurzburger kickers"
+]
+},
+"Soccer/A-League Men": {
+"active": true,
+"sides": [
+"australia|adelaide united",
+"australia|auckland",
+"australia|brisbane roar",
+"australia|central coast mariners",
+"australia|macarthur",
+"australia|melbourne city",
+"australia|melbourne victory",
+"australia|newcastle jets",
+"australia|perth glory",
+"australia|sydney",
+"australia|wellington phoenix",
+"australia|western sydney wanderers"
+]
+},
+"Soccer/A-League Women": {
+"active": true,
+"sides": [
+"australia-w|adelaide united",
+"australia-w|brisbane roar",
+"australia-w|canberra united",
+"australia-w|central coast mariners",
+"australia-w|melbourne city",
+"australia-w|melbourne victory",
+"australia-w|newcastle jets",
+"australia-w|perth glory",
+"australia-w|sydney",
+"australia-w|wellington phoenix",
+"australia-w|western sydney wanderers"
+]
+},
+"Soccer/Afghanistan top tier": {
+"active": true,
+"sides": [
+"afghanistan|abu muslim",
+"afghanistan|aino mina",
+"afghanistan|ariana khost",
+"afghanistan|arman",
+"afghanistan|istiqlal",
+"afghanistan|khurasan",
+"afghanistan|omar zawak",
+"afghanistan|sarsabz yashlar",
+"afghanistan|sorkh poshan",
+"afghanistan|toofan herat"
+]
+},
+"Soccer/Albania top tier": {
+"active": true,
+"sides": [
+"albania|af elbasani",
+"albania|dinamo city",
+"albania|egnatia rrogozhine",
+"albania|laci",
+"albania|partizani tirana",
+"albania|skenderbeu korce",
+"albania|teuta durres",
+"albania|tirana",
+"albania|vllaznia shkoder",
+"albania|vora"
+]
+},
+"Soccer/Algeria Ligue 1": {
+"active": true,
+"sides": [
+"algeria|aso chlef",
+"algeria|belouizdad",
+"algeria|ben aknoun",
+"algeria|biskra",
+"algeria|cr temouchent",
+"algeria|cs constantine",
+"algeria|es setif",
+"algeria|js el biar",
+"algeria|kabylie",
+"algeria|khenchela",
+"algeria|mb rouissat",
+"algeria|mc alger",
+"algeria|mc oran",
+"algeria|olympique akbou",
+"algeria|saoura",
+"algeria|usm alger"
+]
+},
+"Soccer/Allsvenskan": {
+"active": true,
+"sides": [
+"sweden|aik",
+"sweden|brommapojkarna",
+"sweden|degerfors",
+"sweden|djurgarden",
+"sweden|elfsborg",
+"sweden|gais",
+"sweden|goteborg",
+"sweden|hacken",
+"sweden|halmstad",
+"sweden|hammarby",
+"sweden|kalmar",
+"sweden|malmo",
+"sweden|mjallby",
+"sweden|orgryte",
+"sweden|sirius",
+"sweden|vasteras"
+]
+},
+"Soccer/American Samoa top tier": {
+"active": false,
+"sides": [
+"american-samoa|black roses",
+"american-samoa|green bay",
+"american-samoa|ilaoa toomata",
+"american-samoa|lion heart",
+"american-samoa|pago youth a",
+"american-samoa|pansa east",
+"american-samoa|royal puma",
+"american-samoa|tafuna jets a",
+"american-samoa|tupulaga fagasa",
+"american-samoa|utulei youth",
+"american-samoa|vaiala tongan"
+]
+},
+"Soccer/Andorra top tier": {
+"active": true,
+"sides": [
+"andorra|atletic descaldes",
+"andorra|carroi",
+"andorra|casa de portugal",
+"andorra|esperanca dandorra",
+"andorra|inter descaldes",
+"andorra|ordino",
+"andorra|penya encarnada",
+"andorra|rangers",
+"andorra|santa coloma",
+"andorra|sporting club descaldes"
+]
+},
+"Soccer/Angola top tier": {
+"active": true,
+"sides": [
+"angola|1o agosto",
+"angola|academica do lobito",
+"angola|bravos do maquis",
+"angola|cabinda",
+"angola|desportivo huila",
+"angola|desportivo lunda sul",
+"angola|estrela primeiro maio",
+"angola|interclube",
+"angola|kabuscorp",
+"angola|luanda",
+"angola|petro luanda",
+"angola|recreativo da caala",
+"angola|recreativo do libolo",
+"angola|sagrada esperanca",
+"angola|sao salvador",
+"angola|wiliete"
+]
+},
+"Soccer/Antigua And Barbuda top tier": {
+"active": true,
+"sides": [
+"antigua-and-barbuda|all saints united",
+"antigua-and-barbuda|aston villa",
+"antigua-and-barbuda|bullets",
+"antigua-and-barbuda|frville scorpions",
+"antigua-and-barbuda|garden stars",
+"antigua-and-barbuda|genades",
+"antigua-and-barbuda|green city",
+"antigua-and-barbuda|hoppers green bay",
+"antigua-and-barbuda|old road",
+"antigua-and-barbuda|potters tigers"
+]
+},
+"Soccer/Argentina Liga Profesional": {
+"active": true,
+"sides": [
+"argentina|aldosivi",
+"argentina|argentinos jrs",
+"argentina|atl tucuman",
+"argentina|banfield",
+"argentina|barracas central",
+"argentina|belgrano",
+"argentina|boca juniors",
+"argentina|central cordoba",
+"argentina|defensa y justicia",
+"argentina|dep riestra",
+"argentina|estudiantes l p",
+"argentina|estudiantes rio cuarto",
+"argentina|gimnasia l p",
+"argentina|gimnasia mendoza",
+"argentina|huracan",
+"argentina|ind rivadavia",
+"argentina|independiente",
+"argentina|instituto",
+"argentina|lanus",
+"argentina|newells old boys",
+"argentina|platense",
+"argentina|racing",
+"argentina|river plate",
+"argentina|rosario central",
+"argentina|san lorenzo",
+"argentina|sarmiento junin",
+"argentina|talleres cordoba",
+"argentina|tigre",
+"argentina|union santa fe",
+"argentina|velez sarsfield"
+]
+},
+"Soccer/Argentina Primera C Reserves": {
+"active": true,
+"sides": [
+"argentina-res|argentino rosario reserves",
+"argentina-res|atlas reserves",
+"argentina-res|berazategui reserves",
+"argentina-res|canuelas reserves",
+"argentina-res|central ballester reserves",
+"argentina-res|centro espanol reserves",
+"argentina-res|claypole reserves",
+"argentina-res|defensores cambaceres reserves",
+"argentina-res|deportivo espanol reserves",
+"argentina-res|deportivo paraguayo reserves",
+"argentina-res|el porvenir reserves",
+"argentina-res|estrella del sur reserves",
+"argentina-res|fenix reserves",
+"argentina-res|general lamadrid reserves",
+"argentina-res|j j urquiza reserves",
+"argentina-res|juventud unida reserves",
+"argentina-res|l n alem reserves",
+"argentina-res|leones reserves",
+"argentina-res|lugano reserves",
+"argentina-res|lujan reserves",
+"argentina-res|muniz reserves",
+"argentina-res|puerto nuevo reserves",
+"argentina-res|sacachispas reserves",
+"argentina-res|sportivo barracas reserves",
+"argentina-res|victoriano arenas reserves",
+"argentina-res|yupanqui reserves"
+]
+},
+"Soccer/Armenian Premier League": {
+"active": true,
+"sides": [
+"armenia|alashkert",
+"armenia|ararat",
+"armenia|ararat armenia",
+"armenia|bkma",
+"armenia|gandzasar",
+"armenia|noah",
+"armenia|pyunik",
+"armenia|sardarapat",
+"armenia|shirak",
+"armenia|syunik",
+"armenia|urartu",
+"armenia|van"
+]
+},
+"Soccer/Aruba top tier": {
+"active": true,
+"sides": [
+"aruba|britannia",
+"aruba|bubali",
+"aruba|caiquetio",
+"aruba|dakota",
+"aruba|deportivo nacional",
+"aruba|estrella papilon",
+"aruba|la fama",
+"aruba|rca",
+"aruba|riverplate",
+"aruba|sporting"
+]
+},
+"Soccer/Austrian 2. Liga": {
+"active": true,
+"sides": [
+"austria|admira",
+"austria|ask voitsberg",
+"austria|austria salzburg",
+"austria|austria wien ii",
+"austria|bw linz",
+"austria|first vienna",
+"austria|floridsdorfer",
+"austria|hertha wels",
+"austria|kapfenberger 1919",
+"austria|liefering",
+"austria|rapid wien ii",
+"austria|schwarz wei bregenz",
+"austria|sku amstetten",
+"austria|st polten",
+"austria|sturm graz ii",
+"austria|wacker innsbruck"
+]
+},
+"Soccer/Austrian Bundesliga": {
+"active": true,
+"sides": [
+"austria|a lustenau",
+"austria|altach",
+"austria|austria vienna",
+"austria|grazer ak",
+"austria|hartberg",
+"austria|lask",
+"austria|rapid",
+"austria|ried",
+"austria|salzburg",
+"austria|sturm graz",
+"austria|tirol",
+"austria|wolfsberger"
+]
+},
+"Soccer/Azerbaijan top tier": {
+"active": true,
+"sides": [
+"azerbaijan|araz naxcvan",
+"azerbaijan|imisli",
+"azerbaijan|kapaz",
+"azerbaijan|neftci",
+"azerbaijan|qabala",
+"azerbaijan|qarabag",
+"azerbaijan|sabah",
+"azerbaijan|safa",
+"azerbaijan|samax",
+"azerbaijan|sumqayt",
+"azerbaijan|turan",
+"azerbaijan|zira"
+]
+},
+"Soccer/Bahamas top tier": {
+"active": true,
+"sides": [
+"bahamas|baha juniors",
+"bahamas|bears",
+"bahamas|cavalier",
+"bahamas|dynamos",
+"bahamas|future stars",
+"bahamas|nassau",
+"bahamas|renegades",
+"bahamas|united"
+]
+},
+"Soccer/Bahrain top tier": {
+"active": false,
+"sides": [
+"bahrain|aali",
+"bahrain|al ahli",
+"bahrain|al hidd",
+"bahrain|al khaldiya",
+"bahrain|al najma",
+"bahrain|al riffa",
+"bahrain|al shabab",
+"bahrain|bahrain",
+"bahrain|budaiya",
+"bahrain|malkiya",
+"bahrain|muharraq",
+"bahrain|sitra"
+]
+},
+"Soccer/Bangladesh top tier": {
+"active": true,
+"sides": [
+"bangladesh|abahani dhaka",
+"bangladesh|arambagh ks",
+"bangladesh|bangladesh police",
+"bangladesh|bashundhara kings",
+"bangladesh|brothers union",
+"bangladesh|chattogram city",
+"bangladesh|city club",
+"bangladesh|dhaka wanderers",
+"bangladesh|fakirerpool",
+"bangladesh|fortis",
+"bangladesh|mohammedan dhaka",
+"bangladesh|public works dept",
+"bangladesh|rahmatgonj mfs"
+]
+},
+"Soccer/Barbados top tier": {
+"active": false,
+"sides": [
+"barbados|bagatelle",
+"barbados|caribsurf paradise",
+"barbados|ellerton",
+"barbados|first call brittons hill",
+"barbados|kick start",
+"barbados|st andrew lions",
+"barbados|tropical laundries pride of gall hill",
+"barbados|uwi blackbirds",
+"barbados|weymouth wales",
+"barbados|wotton"
+]
+},
+"Soccer/Belarus top tier": {
+"active": true,
+"sides": [
+"belarus|arsenal",
+"belarus|baranavicy",
+"belarus|bate",
+"belarus|belshina bobruisk",
+"belarus|dinamo brest",
+"belarus|dinamo minsk",
+"belarus|dnepr mogilev",
+"belarus|gomel",
+"belarus|isloch",
+"belarus|minsk",
+"belarus|ml vitebsk",
+"belarus|naftan",
+"belarus|neman grodno",
+"belarus|slavia",
+"belarus|torpedo belaz",
+"belarus|vitebsk"
+]
+},
+"Soccer/Belgium First Division A": {
+"active": true,
+"sides": [
+"belgium|anderlecht",
+"belgium|antwerp",
+"belgium|beveren",
+"belgium|brugge",
+"belgium|cercle brugge",
+"belgium|charleroi",
+"belgium|genk",
+"belgium|gent",
+"belgium|kortrijk",
+"belgium|lommel",
+"belgium|mechelen",
+"belgium|oud heverlee leuven",
+"belgium|raal la louviere",
+"belgium|st gilloise",
+"belgium|st truiden",
+"belgium|standard",
+"belgium|waregem",
+"belgium|westerlo"
+]
+},
+"Soccer/Belize top tier": {
+"active": true,
+"sides": [
+"belize|belize progresso",
+"belize|benque dc united",
+"belize|hankook verdes",
+"belize|napoles",
+"belize|port layola",
+"belize|san pedro pirates",
+"belize|wagiya"
+]
+},
+"Soccer/Benin top tier": {
+"active": true,
+"sides": [
+"benin|aspac",
+"benin|asvo",
+"benin|ayema",
+"benin|bani ganse",
+"benin|buffles",
+"benin|cavaliers",
+"benin|coton sport ouidah",
+"benin|cotonou",
+"benin|damissa",
+"benin|djeffa",
+"benin|dragons",
+"benin|dynamo abomey",
+"benin|espoir savalou",
+"benin|hodio",
+"benin|krake",
+"benin|loto popo",
+"benin|pantheres",
+"benin|sobemap"
+]
+},
+"Soccer/Bermuda top tier": {
+"active": true,
+"sides": [
+"bermuda|dandy town",
+"bermuda|devonshire colts",
+"bermuda|devonshire cougars",
+"bermuda|north village community",
+"bermuda|north village rams",
+"bermuda|paget lions",
+"bermuda|pembroke hamilton",
+"bermuda|phc zebras",
+"bermuda|somerset cricket",
+"bermuda|somerset trojans",
+"bermuda|st georges colts",
+"bermuda|x roads warriors",
+"bermuda|ymsc"
+]
+},
+"Soccer/Bhutan Premier League": {
+"active": true,
+"sides": [
+"bhutan|bff academy",
+"bhutan|drukpa",
+"bhutan|paro",
+"bhutan|rtc",
+"bhutan|tensung",
+"bhutan|thimphu",
+"bhutan|thimphu city",
+"bhutan|transport united",
+"bhutan|tsirang",
+"bhutan|ugyen academy"
+]
+},
+"Soccer/Bolivia Division Profesional": {
+"active": true,
+"sides": [
+"bolivia|abb",
+"bolivia|always ready",
+"bolivia|aurora",
+"bolivia|blooming",
+"bolivia|bolivar",
+"bolivia|guabira",
+"bolivia|gualberto villarroel sj",
+"bolivia|independiente",
+"bolivia|nacional potosi",
+"bolivia|oriente petrolero",
+"bolivia|real oruro",
+"bolivia|real potosi",
+"bolivia|real tomayapo",
+"bolivia|san antonio bulo bulo",
+"bolivia|strongest",
+"bolivia|universitario vinto"
+]
+},
+"Soccer/Bonaire top tier": {
+"active": false,
+"sides": [
+"bonaire|arriba peru",
+"bonaire|atc",
+"bonaire|atletiko flamingo",
+"bonaire|bonaire real rincon",
+"bonaire|bonaire uruguay",
+"bonaire|bonaire vespo",
+"bonaire|estrellas",
+"bonaire|juventus",
+"bonaire|vitesse",
+"bonaire|young boys"
+]
+},
+"Soccer/Bosnia Premier League": {
+"active": true,
+"sides": [
+"bosnia-herzegovina|borac banja luka",
+"bosnia-herzegovina|bsk banja luka",
+"bosnia-herzegovina|celik zenica",
+"bosnia-herzegovina|radnik bijeljina",
+"bosnia-herzegovina|sarajevo",
+"bosnia-herzegovina|siroki brijeg",
+"bosnia-herzegovina|sloga doboj",
+"bosnia-herzegovina|velez",
+"bosnia-herzegovina|zeljeznicar",
+"bosnia-herzegovina|zrinjski"
+]
+},
+"Soccer/Botola Pro": {
+"active": true,
+"sides": [
+"morocco|codm meknes",
+"morocco|difaa el jadida",
+"morocco|far rabat",
+"morocco|fus rabat",
+"morocco|hassania agadir",
+"morocco|ittihad tanger",
+"morocco|kawkab marrakech",
+"morocco|maghreb fes",
+"morocco|moghreb tetouan",
+"morocco|raja casablanca",
+"morocco|renaissance zemamra",
+"morocco|rsb berkane",
+"morocco|us amal tiznit",
+"morocco|uts rabat",
+"morocco|ws temara",
+"morocco|wydad casablanca",
+"morocco|\u0627\u0644\u062f\u0641\u0627\u0639 \u0627\u0644\u062d\u0633\u0646\u064a \u0627\u0644\u062c\u062f\u064a\u062f\u064a",
+"morocco|\u0627\u0644\u0646\u0627\u062f\u064a \u0627\u0644\u0645\u0643\u0646\u0627\u0633\u064a",
+"morocco|\u0627\u0644\u0648\u062f\u0627\u062f \u0627\u0644\u0631\u064a\u0627\u0636\u064a",
+"morocco|\u0648\u062f\u0627\u062f \u062a\u0645\u0627\u0631\u0629"
+]
+},
+"Soccer/Botswana top tier": {
+"active": true,
+"sides": [
+"botswana|bdf xi",
+"botswana|centre chiefs",
+"botswana|enesia",
+"botswana|extension gunners",
+"botswana|gaborone united",
+"botswana|galaxy",
+"botswana|matebele",
+"botswana|morupule wanderers",
+"botswana|nico united",
+"botswana|orapa united",
+"botswana|police xi",
+"botswana|prisons xi gaborone",
+"botswana|sua flamingoes",
+"botswana|tafic",
+"botswana|tonota",
+"botswana|township rollers"
+]
+},
+"Soccer/Brasileirao Serie A": {
+"active": true,
+"sides": [
+"brazil|athletico pr",
+"brazil|atletico mg",
+"brazil|bahia",
+"brazil|botafogo rj",
+"brazil|bragantino",
+"brazil|chapecoense",
+"brazil|corinthians",
+"brazil|coritiba",
+"brazil|cruzeiro",
+"brazil|flamengo rj",
+"brazil|fluminense",
+"brazil|gremio",
+"brazil|internacional",
+"brazil|mirassol",
+"brazil|palmeiras",
+"brazil|remo",
+"brazil|santos",
+"brazil|sao paulo",
+"brazil|vasco",
+"brazil|vitoria"
+]
+},
+"Soccer/Brasileirao Serie B": {
+"active": true,
+"sides": [
+"brazil|america mg",
+"brazil|athletic mg",
+"brazil|atletico go",
+"brazil|avai",
+"brazil|botafogo sp",
+"brazil|ceara",
+"brazil|cr brasil al",
+"brazil|criciuma",
+"brazil|cuiaba",
+"brazil|fortaleza",
+"brazil|goias",
+"brazil|juventude",
+"brazil|londrina",
+"brazil|nautico",
+"brazil|novorizontino",
+"brazil|operario ferroviario pr",
+"brazil|ponte preta",
+"brazil|sao bernardo",
+"brazil|sport recife",
+"brazil|vila nova go"
+]
+},
+"Soccer/British Virgin Islands top tier": {
+"active": true,
+"sides": [
+"british-virgin-islands|avengers",
+"british-virgin-islands|british virgin islands lion heart",
+"british-virgin-islands|hba panthers",
+"british-virgin-islands|islanders",
+"british-virgin-islands|old madrid",
+"british-virgin-islands|one love united",
+"british-virgin-islands|positive",
+"british-virgin-islands|rebels",
+"british-virgin-islands|sugar boyz",
+"british-virgin-islands|virgin gorda united",
+"british-virgin-islands|wolues"
+]
+},
+"Soccer/Brunei Darussalam top tier": {
+"active": true,
+"sides": [
+"brunei-darussalam|bsrc",
+"brunei-darussalam|dpmm ii",
+"brunei-darussalam|hawa",
+"brunei-darussalam|indera",
+"brunei-darussalam|jerudong",
+"brunei-darussalam|kasuka",
+"brunei-darussalam|kb",
+"brunei-darussalam|lun bawang",
+"brunei-darussalam|ms abdb",
+"brunei-darussalam|ms ppdb",
+"brunei-darussalam|panchor murai",
+"brunei-darussalam|rimba star",
+"brunei-darussalam|wijaya"
+]
+},
+"Soccer/Bulgaria top tier": {
+"active": true,
+"sides": [
+"bulgaria|arda kardzhali",
+"bulgaria|botev plovdiv",
+"bulgaria|botev vratsa",
+"bulgaria|cherno more varna",
+"bulgaria|cska 1948 sofia",
+"bulgaria|cska sofia",
+"bulgaria|dunav ruse",
+"bulgaria|levski sofia",
+"bulgaria|lokomotiv plovdiv",
+"bulgaria|lokomotiv sofia 1929",
+"bulgaria|ludogorets razgrad",
+"bulgaria|septemvri sofia",
+"bulgaria|slavia sofia",
+"bulgaria|spartak varna"
+]
+},
+"Soccer/Bundesliga": {
+"active": true,
+"sides": [
+"germany|augsburg",
+"germany|bayern munich",
+"germany|dortmund",
+"germany|ein frankfurt",
+"germany|elversberg",
+"germany|freiburg",
+"germany|hamburg",
+"germany|hoffenheim",
+"germany|koln",
+"germany|leverkusen",
+"germany|mainz",
+"germany|mgladbach",
+"germany|paderborn",
+"germany|rb leipzig",
+"germany|schalke 04",
+"germany|stuttgart",
+"germany|union berlin",
+"germany|werder bremen"
+]
+},
+"Soccer/Burkina Faso top tier": {
+"active": true,
+"sides": [
+"burkina-faso|asfa yennega",
+"burkina-faso|asfb bobo dioulasso",
+"burkina-faso|association sportive la sonabel",
+"burkina-faso|burkina faso vitesse",
+"burkina-faso|cffeb",
+"burkina-faso|douanes",
+"burkina-faso|focusport",
+"burkina-faso|majestic",
+"burkina-faso|maya bobo dioulasso",
+"burkina-faso|rahimo",
+"burkina-faso|rc kadiogo",
+"burkina-faso|real du faso",
+"burkina-faso|salitas",
+"burkina-faso|sporting cascades",
+"burkina-faso|union sportive la comoe",
+"burkina-faso|usfa"
+]
+},
+"Soccer/Burundi top tier": {
+"active": true,
+"sides": [
+"burundi|aigle noir",
+"burundi|bumamuru",
+"burundi|flambeau du centre",
+"burundi|inter star",
+"burundi|kayanza united",
+"burundi|le messager ngozi",
+"burundi|musongati",
+"burundi|muzinga",
+"burundi|never give up",
+"burundi|ngozi city",
+"burundi|olympic star",
+"burundi|panthere noir",
+"burundi|royal vision",
+"burundi|rukinzo",
+"burundi|vitalo",
+"burundi|young star"
+]
+},
+"Soccer/Cambodia top tier": {
+"active": true,
+"sides": [
+"cambodia|angkor tiger",
+"cambodia|boeung ket",
+"cambodia|dangkor senchey",
+"cambodia|kirivong sok sen chey",
+"cambodia|life sihanoukville",
+"cambodia|moi kampong dewa",
+"cambodia|nagaworld",
+"cambodia|national defense",
+"cambodia|phnom penh crown",
+"cambodia|royal sword",
+"cambodia|visakha"
+]
+},
+"Soccer/Cameroon top tier": {
+"active": false,
+"sides": [
+"cameroon|aigle r moungo",
+"cameroon|aigle royal la menoua dschang",
+"cameroon|canon",
+"cameroon|colombe du dja et lobo",
+"cameroon|cotonsport garoua",
+"cameroon|dynamo douala",
+"cameroon|etoa meki",
+"cameroon|fortuna mfou",
+"cameroon|gazelle",
+"cameroon|panthere",
+"cameroon|pwd bamenda",
+"cameroon|stade renard",
+"cameroon|unisport bafang",
+"cameroon|victoria united"
+]
+},
+"Soccer/Canadian Premier League": {
+"active": true,
+"sides": [
+"canada|atletico ottawa",
+"canada|cavalry fc",
+"canada|fc supra",
+"canada|forge fc",
+"canada|hfx wanderers",
+"canada|pacific fc",
+"canada|vancouver fc",
+"canada|york 9 fc"
+]
+},
+"Soccer/Canadian Soccer League": {
+"active": false,
+"sides": [
+"canada|scarborough",
+"canada|serbian white eagles",
+"canada|unity on"
+]
+},
+"Soccer/Cape Verde Islands top tier": {
+"active": false,
+"sides": [
+"cape-verde-islands|academico do sal",
+"cape-verde-islands|africa show",
+"cape-verde-islands|associacao academica do porto novo",
+"cape-verde-islands|atletico",
+"cape-verde-islands|benfica",
+"cape-verde-islands|boavista",
+"cape-verde-islands|cs mindelense",
+"cape-verde-islands|cutelinho",
+"cape-verde-islands|gd palmeira",
+"cape-verde-islands|onze unidos",
+"cape-verde-islands|santo crucifixo",
+"cape-verde-islands|scorpion vermelho"
+]
+},
+"Soccer/Cayman Islands top tier": {
+"active": true,
+"sides": [
+"cayman-islands|345",
+"cayman-islands|academy",
+"cayman-islands|bodden town",
+"cayman-islands|cayman athletic",
+"cayman-islands|east end united",
+"cayman-islands|elite",
+"cayman-islands|roma united",
+"cayman-islands|scholars international",
+"cayman-islands|sunset",
+"cayman-islands|tigers"
+]
+},
+"Soccer/Chad top tier": {
+"active": false,
+"sides": [
+"chad|aiglons",
+"chad|aiglons hl",
+"chad|aiglons nd",
+"chad|eland derby",
+"chad|elect sport",
+"chad|elephant zakouma",
+"chad|espoir",
+"chad|foullah edifice",
+"chad|onape",
+"chad|psi",
+"chad|sante",
+"chad|scorpion",
+"chad|universite moundou"
+]
+},
+"Soccer/Chile Primera Division": {
+"active": true,
+"sides": [
+"chile|audax italiano",
+"chile|cobresal",
+"chile|colo colo",
+"chile|coquimbo unido",
+"chile|deportes concepcion",
+"chile|deportes limache",
+"chile|deportes nublense",
+"chile|everton",
+"chile|huachipato",
+"chile|la serena",
+"chile|ohiggins",
+"chile|palestino",
+"chile|union la calera",
+"chile|universidad catolica",
+"chile|universidad chile",
+"chile|universidad concepcion"
+]
+},
+"Soccer/China League One": {
+"active": true,
+"sides": [
+"china-pr|changchun yatai",
+"china-pr|dalian kun city",
+"china-pr|dingnan ganlian",
+"china-pr|foshan nanshi",
+"china-pr|guangdong gz power",
+"china-pr|guangxi hengchen",
+"china-pr|guizhou guiyang",
+"china-pr|meizhou hakka",
+"china-pr|nanjing city",
+"china-pr|nantong zhiyun",
+"china-pr|ningbo professional",
+"china-pr|shaanxi union",
+"china-pr|shenzhen juniors",
+"china-pr|shijiazhuang gongfu",
+"china-pr|suzhou dongwu",
+"china-pr|wuxi wugou",
+"china-pr|yanbian longding"
+]
+},
+"Soccer/Chinese Super League": {
+"active": true,
+"sides": [
+"china-pr|beijing guoan",
+"china-pr|chengdu rongcheng",
+"china-pr|chongqing tonglianglong",
+"china-pr|dalian yingbo",
+"china-pr|henan songshan longmen",
+"china-pr|liaoning tieren",
+"china-pr|qingdao hainiu",
+"china-pr|qingdao west coast",
+"china-pr|shandong taishan",
+"china-pr|shanghai port",
+"china-pr|shanghai shenhua",
+"china-pr|shenzhen xinpengcheng",
+"china-pr|tianjin jinmen tiger",
+"china-pr|wuhan three towns",
+"china-pr|yunnan yukun",
+"china-pr|zhejiang professional"
+]
+},
+"Soccer/Chinese Taipei top tier": {
+"active": true,
+"sides": [
+"chinese-taipei|air source development",
+"chinese-taipei|kaohsiung attackers",
+"chinese-taipei|taichung futuro",
+"chinese-taipei|taichung panshi",
+"chinese-taipei|tainan city",
+"chinese-taipei|taipei",
+"chinese-taipei|taiwan power company",
+"chinese-taipei|tatung"
+]
+},
+"Soccer/Colombia Primera A": {
+"active": true,
+"sides": [
+"colombia|alianza petrolera",
+"colombia|america cali",
+"colombia|atletico bucaramanga",
+"colombia|atletico junior",
+"colombia|atletico nacional",
+"colombia|cucuta deportivo",
+"colombia|deportes tolima",
+"colombia|deportivo boyaca chico",
+"colombia|deportivo cali",
+"colombia|deportivo pasto",
+"colombia|deportivo pereira",
+"colombia|fortaleza",
+"colombia|independiente medellin",
+"colombia|itagui ditaires",
+"colombia|jaguares cordoba",
+"colombia|la equidad",
+"colombia|llaneros",
+"colombia|millonarios",
+"colombia|once caldas",
+"colombia|santa fe"
+]
+},
+"Soccer/Congo Dr top tier": {
+"active": false,
+"sides": [
+"congo-dr|aigles du congo",
+"congo-dr|anges verts",
+"congo-dr|asv",
+"congo-dr|blessing",
+"congo-dr|celeste",
+"congo-dr|congo dr rangers",
+"congo-dr|congo dr renaissance",
+"congo-dr|congo dr simba",
+"congo-dr|cs don bosco lubumbashi",
+"congo-dr|cs manika",
+"congo-dr|dauphins noirs",
+"congo-dr|dc motema pembe",
+"congo-dr|etoile kivu",
+"congo-dr|groupe bazano",
+"congo-dr|lubumbashi sport",
+"congo-dr|malole",
+"congo-dr|maniema union",
+"congo-dr|new jack",
+"congo-dr|new soger",
+"congo-dr|oc bukavu dawa",
+"congo-dr|panda b52",
+"congo-dr|renaissance",
+"congo-dr|saint eloi lupopo",
+"congo-dr|saint luc",
+"congo-dr|sm sanga balende",
+"congo-dr|tanganyika",
+"congo-dr|tp mazembe",
+"congo-dr|tshikas",
+"congo-dr|tshinkunku"
+]
+},
+"Soccer/Congo top tier": {
+"active": false,
+"sides": [
+"congo|acjm pointe noire",
+"congo|avenir",
+"congo|c a renaissance aiglons",
+"congo|congo penarol",
+"congo|congo racine",
+"congo|des jeunes",
+"congo|diables noirs",
+"congo|etoile du congo",
+"congo|inter brazzaville",
+"congo|inter pointe noire",
+"congo|jeunesse unie kintele",
+"congo|js poto poto",
+"congo|js talangai",
+"congo|kondzo",
+"congo|leopards",
+"congo|nathalys",
+"congo|nico nicoye",
+"congo|otoho doyo",
+"congo|patronage sainte anne",
+"congo|rcst dolisie",
+"congo|st michel madingou",
+"congo|vita mokanda"
+]
+},
+"Soccer/Cook Islands top tier": {
+"active": true,
+"sides": [
+"cook-islands|avatiu",
+"cook-islands|matavera",
+"cook-islands|nikao sokattak",
+"cook-islands|puaikura",
+"cook-islands|titikaveka",
+"cook-islands|tupapa maraerenga"
+]
+},
+"Soccer/Costa Rica top tier": {
+"active": true,
+"sides": [
+"costa-rica|ad san carlos",
+"costa-rica|cs herediano",
+"costa-rica|deportivo saprissa",
+"costa-rica|escorpiones de belen",
+"costa-rica|inter de san carlos",
+"costa-rica|ld alajuelense",
+"costa-rica|municipal perez zeledon",
+"costa-rica|puntarenas",
+"costa-rica|sport cartagines",
+"costa-rica|sporting san jose"
+]
+},
+"Soccer/Cote Divoire top tier": {
+"active": true,
+"sides": [
+"cote-divoire|academie amadou diallo djekanou",
+"cote-divoire|asec mimosas",
+"cote-divoire|bouake",
+"cote-divoire|co korhogo",
+"cote-divoire|es agboville",
+"cote-divoire|isca",
+"cote-divoire|ivory coast san pedro",
+"cote-divoire|mouna",
+"cote-divoire|ofc adiake",
+"cote-divoire|soa",
+"cote-divoire|sol",
+"cote-divoire|stade d abidjan",
+"cote-divoire|stella d adjame abidjan",
+"cote-divoire|tchologo",
+"cote-divoire|yamoussoukro",
+"cote-divoire|zoman"
+]
+},
+"Soccer/Croatia top tier": {
+"active": true,
+"sides": [
+"croatia|dinamo zagreb",
+"croatia|hajduk split",
+"croatia|hnk gorica",
+"croatia|istra 1961",
+"croatia|lokomotiva zagreb",
+"croatia|osijek",
+"croatia|rijeka",
+"croatia|rude zagreb",
+"croatia|slaven koprivnica",
+"croatia|varazdin"
+]
+},
+"Soccer/Cuba top tier": {
+"active": false,
+"sides": [
+"cuba|cienfuegos",
+"cuba|guantanamo",
+"cuba|la habana",
+"cuba|las tunas",
+"cuba|santiago cuba",
+"cuba|villa clara"
+]
+},
+"Soccer/Curacao top tier": {
+"active": false,
+"sides": [
+"curacao|atletiko salina",
+"curacao|centro social deportivo barber",
+"curacao|crksv jong colombia",
+"curacao|crksv jong holland",
+"curacao|inter willemstad",
+"curacao|rksv centro dominguito",
+"curacao|scherpenheuvel",
+"curacao|subt",
+"curacao|undeba bandabou",
+"curacao|victory boys"
+]
+},
+"Soccer/Cyprus top tier": {
+"active": true,
+"sides": [
+"cyprus|aek larnaca",
+"cyprus|ael",
+"cyprus|anorthosis",
+"cyprus|apoel",
+"cyprus|apollon",
+"cyprus|aris limassol",
+"cyprus|karmiotissa",
+"cyprus|krasava",
+"cyprus|nea salamis",
+"cyprus|olympiakos nikosia",
+"cyprus|omonia 29is maiou",
+"cyprus|omonia aradippou",
+"cyprus|omonia nicosia",
+"cyprus|pafos"
+]
+},
+"Soccer/Czech Chance Liga": {
+"active": true,
+"sides": [
+"czech-republic|artis brno",
+"czech-republic|banik ostrava",
+"czech-republic|bohemians 1905",
+"czech-republic|fastav zlin",
+"czech-republic|hradec kralove",
+"czech-republic|jablonec",
+"czech-republic|mlada boleslav",
+"czech-republic|pardubice",
+"czech-republic|sigma olomouc",
+"czech-republic|slavia praha",
+"czech-republic|slovacko",
+"czech-republic|slovan liberec",
+"czech-republic|sparta praha",
+"czech-republic|teplice",
+"czech-republic|viktoria plzen",
+"czech-republic|zbrojovka brno"
+]
+},
+"Soccer/Denmark Superliga": {
+"active": true,
+"sides": [
+"denmark|aarhus",
+"denmark|brondby",
+"denmark|copenhagen",
+"denmark|horsens",
+"denmark|lyngby",
+"denmark|midtjylland",
+"denmark|nordsjaelland",
+"denmark|odense",
+"denmark|randers",
+"denmark|silkeborg",
+"denmark|sonderjyske",
+"denmark|viborg"
+]
+},
+"Soccer/Djibouti top tier": {
+"active": false,
+"sides": [
+"djibouti|arta",
+"djibouti|asas",
+"djibouti|association sportive port",
+"djibouti|dikhil",
+"djibouti|du chemin fer djibouto ethiopien colas",
+"djibouti|garde cotes",
+"djibouti|gendarmerie nationale",
+"djibouti|guelleh batal garde republicaine",
+"djibouti|jeunes jago",
+"djibouti|obock"
+]
+},
+"Soccer/Dominica top tier": {
+"active": true,
+"sides": [
+"dominica|centre bath estate",
+"dominica|grand bazaar dublanc",
+"dominica|harlem united",
+"dominica|mahaut soca strikers",
+"dominica|middleham",
+"dominica|mighty avengers",
+"dominica|northern bombers",
+"dominica|sagicor south east united",
+"dominica|sam martin pointe michel",
+"dominica|we united"
+]
+},
+"Soccer/Dominican Republic top tier": {
+"active": true,
+"sides": [
+"dominican-republic|atlantico",
+"dominican-republic|cibao",
+"dominican-republic|jarabacoa",
+"dominican-republic|la romana",
+"dominican-republic|la vega",
+"dominican-republic|moca",
+"dominican-republic|salcedo",
+"dominican-republic|universidad organizacion y metodos"
+]
+},
+"Soccer/EFL Championship": {
+"active": true,
+"sides": [
+"england|birmingham",
+"england|blackburn",
+"england|bolton",
+"england|bristol city",
+"england|burnley",
+"england|cardiff",
+"england|charlton",
+"england|derby",
+"england|lincoln",
+"england|middlesbrough",
+"england|millwall",
+"england|norwich",
+"england|portsmouth",
+"england|preston",
+"england|qpr",
+"england|sheffield united",
+"england|southampton",
+"england|stoke",
+"england|swansea",
+"england|watford",
+"england|west brom",
+"england|west ham",
+"england|wolves",
+"england|wrexham"
+]
+},
+"Soccer/EFL League One": {
+"active": true,
+"sides": [
+"england|barnsley",
+"england|blackpool",
+"england|bradford",
+"england|bromley",
+"england|burton",
+"england|cambridge",
+"england|doncaster",
+"england|huddersfield",
+"england|leicester",
+"england|leyton orient",
+"england|luton",
+"england|mansfield",
+"england|milton keynes dons",
+"england|notts county",
+"england|oxford",
+"england|peterboro",
+"england|plymouth",
+"england|reading",
+"england|sheffield weds",
+"england|stevenage",
+"england|stockport",
+"england|wigan",
+"england|wimbledon",
+"england|wycombe"
+]
+},
+"Soccer/EFL League Two": {
+"active": true,
+"sides": [
+"england|accrington",
+"england|barnet",
+"england|bristol rvs",
+"england|cheltenham",
+"england|chesterfield",
+"england|colchester",
+"england|crawley town",
+"england|crewe",
+"england|exeter",
+"england|fleetwood town",
+"england|gillingham",
+"england|grimsby",
+"england|newport county",
+"england|northampton",
+"england|oldham",
+"england|port vale",
+"england|rochdale",
+"england|rotherham",
+"england|salford",
+"england|shrewsbury",
+"england|swindon",
+"england|tranmere",
+"england|walsall",
+"england|york"
+]
+},
+"Soccer/Ecuador top tier": {
+"active": true,
+"sides": [
+"ecuador|barcelona",
+"ecuador|cs emelec",
+"ecuador|delfin",
+"ecuador|deportivo cuenca",
+"ecuador|independiente valle",
+"ecuador|ldu quito",
+"ecuador|leones del norte",
+"ecuador|libertad",
+"ecuador|macara",
+"ecuador|manta",
+"ecuador|mushuc runa",
+"ecuador|orense",
+"ecuador|river plate ecuador",
+"ecuador|sd aucas",
+"ecuador|tecnico universitario",
+"ecuador|universidad catolica"
+]
+},
+"Soccer/Egyptian Premier League": {
+"active": true,
+"sides": [
+"egypt|abu qir semad",
+"egypt|al ahly",
+"egypt|al ittihad",
+"egypt|al masry",
+"egypt|al qanah",
+"egypt|arab contractors",
+"egypt|asyut petroleum",
+"egypt|ceramica cleopatra",
+"egypt|el geish",
+"egypt|el gouna",
+"egypt|enppi",
+"egypt|ghazl el mehalla",
+"egypt|modern",
+"egypt|national bank of egypt",
+"egypt|petrojet",
+"egypt|pyramids",
+"egypt|smouha",
+"egypt|wady degla",
+"egypt|zamalek",
+"egypt|zed"
+]
+},
+"Soccer/Ekstraklasa": {
+"active": true,
+"sides": [
+"poland|cracovia",
+"poland|gks katowice",
+"poland|gornik zabrze",
+"poland|jagiellonia",
+"poland|korona kielce",
+"poland|lech poznan",
+"poland|legia",
+"poland|motor lublin",
+"poland|piast gliwice",
+"poland|pogon szczecin",
+"poland|radomiak radom",
+"poland|rakow",
+"poland|slask wroclaw",
+"poland|widzew lodz",
+"poland|wieczysta krakow",
+"poland|wisla",
+"poland|wisla plock",
+"poland|zaglebie"
+]
+},
+"Soccer/El Salvador top tier": {
+"active": true,
+"sides": [
+"el-salvador|aguila",
+"el-salvador|alianza",
+"el-salvador|atletico balboa",
+"el-salvador|cacahuatique",
+"el-salvador|fas",
+"el-salvador|firpo",
+"el-salvador|fuerte san francisco",
+"el-salvador|inca aruba",
+"el-salvador|inter santa tecla",
+"el-salvador|isidro metapan",
+"el-salvador|municipal limeno",
+"el-salvador|platense"
+]
+},
+"Soccer/Eliteserien": {
+"active": true,
+"sides": [
+"norway|aalesund",
+"norway|bodo glimt",
+"norway|brann",
+"norway|fredrikstad",
+"norway|hamkam",
+"norway|kfum oslo",
+"norway|kristiansund",
+"norway|lillestrom",
+"norway|molde",
+"norway|rosenborg",
+"norway|sandefjord",
+"norway|sarpsborg 08",
+"norway|start",
+"norway|tromso",
+"norway|valerenga",
+"norway|viking"
+]
+},
+"Soccer/Eredivisie": {
+"active": true,
+"sides": [
+"netherlands|ajax",
+"netherlands|az alkmaar",
+"netherlands|cambuur",
+"netherlands|den haag",
+"netherlands|excelsior",
+"netherlands|feyenoord",
+"netherlands|for sittard",
+"netherlands|go ahead eagles",
+"netherlands|groningen",
+"netherlands|heerenveen",
+"netherlands|nijmegen",
+"netherlands|psv eindhoven",
+"netherlands|sparta rotterdam",
+"netherlands|telstar",
+"netherlands|twente",
+"netherlands|utrecht",
+"netherlands|willem ii",
+"netherlands|zwolle"
+]
+},
+"Soccer/Estonia top tier": {
+"active": true,
+"sides": [
+"estonia|fci levadia",
+"estonia|flora",
+"estonia|jk nomme united",
+"estonia|kuressaare",
+"estonia|laagri",
+"estonia|nomme kalju",
+"estonia|paide",
+"estonia|tammeka",
+"estonia|trans",
+"estonia|vaprus"
+]
+},
+"Soccer/Ethiopia top tier": {
+"active": true,
+"sides": [
+"ethiopia|adama city",
+"ethiopia|awassa kenema",
+"ethiopia|bahardar",
+"ethiopia|dicha",
+"ethiopia|ethiopia nigd bank",
+"ethiopia|ethiopian coffee",
+"ethiopia|ethiopian medhin",
+"ethiopia|fasil kenema",
+"ethiopia|gamo chencha",
+"ethiopia|hadiya hosaena",
+"ethiopia|halaba city",
+"ethiopia|kedus giorgis",
+"ethiopia|mebrat hayl",
+"ethiopia|mekelakeya",
+"ethiopia|negele arsii",
+"ethiopia|sheger city",
+"ethiopia|sidama bunna",
+"ethiopia|welwalo adigrat uni"
+]
+},
+"Soccer/Faroe Islands top tier": {
+"active": true,
+"sides": [
+"faroe-islands|07 vestur",
+"faroe-islands|ab argir",
+"faroe-islands|b36",
+"faroe-islands|b68",
+"faroe-islands|eb streymur",
+"faroe-islands|hb",
+"faroe-islands|ki",
+"faroe-islands|nsi",
+"faroe-islands|skala",
+"faroe-islands|vikingur"
+]
+},
+"Soccer/Fiji top tier": {
+"active": true,
+"sides": [
+"fiji|ba",
+"fiji|labasa",
+"fiji|lautoka",
+"fiji|nadi",
+"fiji|nadroga",
+"fiji|nasinu",
+"fiji|navua",
+"fiji|rewa",
+"fiji|suva",
+"fiji|tailevu naitasiri"
+]
+},
+"Soccer/France Ligue 3": {
+"active": true,
+"sides": [
+"france|amiens",
+"france|aubagne",
+"france|bastia",
+"france|bourg en bresse",
+"france|caen",
+"france|cannes",
+"france|concarneau",
+"france|fleury 91",
+"france|la roche",
+"france|le puy en velay",
+"france|orleans",
+"france|paris 13 atl",
+"france|quevilly rouen",
+"france|rouen",
+"france|thionville",
+"france|valenciennes",
+"france|versailles",
+"france|villefranche"
+]
+},
+"Soccer/French Guyana top tier": {
+"active": false,
+"sides": [
+"french-guyana|asc agouado",
+"french-guyana|asc le geldar kourou",
+"french-guyana|asc remire",
+"french-guyana|cosma",
+"french-guyana|csc cayenne",
+"french-guyana|etoile matoury",
+"french-guyana|grand santi",
+"french-guyana|karib",
+"french-guyana|loyola",
+"french-guyana|matoury",
+"french-guyana|olympique cayenne",
+"french-guyana|sinnamary"
+]
+},
+"Soccer/Gabon top tier": {
+"active": false,
+"sides": [
+"gabon|105",
+"gabon|bitam",
+"gabon|bouenguidi",
+"gabon|cercle mberi",
+"gabon|dikaki",
+"gabon|lambarene",
+"gabon|lozo",
+"gabon|mangasport",
+"gabon|ogooue",
+"gabon|oyem",
+"gabon|oyem ac",
+"gabon|stade mandji",
+"gabon|stade migoveen",
+"gabon|vautour"
+]
+},
+"Soccer/Gambia top tier": {
+"active": true,
+"sides": [
+"gambia|bombada",
+"gambia|brikama united",
+"gambia|bst galaxy",
+"gambia|dutch lions",
+"gambia|falcons",
+"gambia|fortune",
+"gambia|gambia ports authority",
+"gambia|greater tomorrow",
+"gambia|hart acedemy",
+"gambia|hawks",
+"gambia|kanifing east",
+"gambia|medina united",
+"gambia|real banjul",
+"gambia|team rhino"
+]
+},
+"Soccer/Georgia top tier": {
+"active": true,
+"sides": [
+"georgia|dila",
+"georgia|dinamo batumi",
+"georgia|dinamo tbilisi",
+"georgia|gagra",
+"georgia|iberia 1999",
+"georgia|meshaxte",
+"georgia|rustavi",
+"georgia|samgurali",
+"georgia|spaeri",
+"georgia|torpedo kutaisi"
+]
+},
+"Soccer/Ghana top tier": {
+"active": false,
+"sides": [
+"ghana|aduana stars",
+"ghana|asante kotoko",
+"ghana|basake holy stars",
+"ghana|bechem united",
+"ghana|berekum chelsea",
+"ghana|bibiani gold stars",
+"ghana|dreams",
+"ghana|gamba all blacks",
+"ghana|heart of lions",
+"ghana|hearts of oak",
+"ghana|hohoe united",
+"ghana|karela united",
+"ghana|medeama",
+"ghana|nations",
+"ghana|samartex",
+"ghana|techiman eleven wonders",
+"ghana|vision",
+"ghana|young apostles"
+]
+},
+"Soccer/Gibraltar top tier": {
+"active": true,
+"sides": [
+"gibraltar|college 1975",
+"gibraltar|europa",
+"gibraltar|europa point",
+"gibraltar|glacis united",
+"gibraltar|hound dogs",
+"gibraltar|lincoln red imps",
+"gibraltar|lions gibraltar",
+"gibraltar|lynx",
+"gibraltar|magpies",
+"gibraltar|mons calpe",
+"gibraltar|st josephs"
+]
+},
+"Soccer/Greek Super League": {
+"active": true,
+"sides": [
+"greece|aek",
+"greece|aris",
+"greece|asteras tripolis",
+"greece|atromitos",
+"greece|iraklis",
+"greece|kalamata",
+"greece|kifisia",
+"greece|levadeiakos",
+"greece|ofi crete",
+"greece|olympiakos",
+"greece|panathinaikos",
+"greece|panetolikos",
+"greece|paok",
+"greece|volos nfc"
+]
+},
+"Soccer/Grenada top tier": {
+"active": true,
+"sides": [
+"grenada|asoms paradise",
+"grenada|camerhogne",
+"grenada|carib hurricane",
+"grenada|hard rock",
+"grenada|honved",
+"grenada|queens park rangers",
+"grenada|sab spartans",
+"grenada|st andrews fl",
+"grenada|st davids",
+"grenada|st johns"
+]
+},
+"Soccer/Guadeloupe top tier": {
+"active": false,
+"sides": [
+"guadeloupe|amical marquisat capesterre",
+"guadeloupe|arsenal",
+"guadeloupe|asociation sportive gosier",
+"guadeloupe|cerfa",
+"guadeloupe|dynamo le moule",
+"guadeloupe|etoile morne a l eau",
+"guadeloupe|gourbeyre",
+"guadeloupe|jeunesse evolution",
+"guadeloupe|la gauloise",
+"guadeloupe|le moule",
+"guadeloupe|siroco les abymes",
+"guadeloupe|sportif moulien",
+"guadeloupe|sporting baie mahault",
+"guadeloupe|stade lamentinois"
+]
+},
+"Soccer/Guam top tier": {
+"active": true,
+"sides": [
+"guam|bog strykers",
+"guam|islanders",
+"guam|paradise f sidekicks",
+"guam|quality",
+"guam|rovers",
+"guam|southern cobras",
+"guam|southern heat",
+"guam|wings"
+]
+},
+"Soccer/Guatemala Liga Nacional": {
+"active": true,
+"sides": [
+"guatemala|antigua gfc",
+"guatemala|aurora",
+"guatemala|coban imperial",
+"guatemala|csd comunicaciones",
+"guatemala|deportivo guastatoya",
+"guatemala|deportivo san pedro",
+"guatemala|deportivo suchitepequez",
+"guatemala|malacateco",
+"guatemala|marquense",
+"guatemala|mixco",
+"guatemala|municipal",
+"guatemala|xelaju mc"
+]
+},
+"Soccer/Guinea top tier": {
+"active": false,
+"sides": [
+"guinea|asfag",
+"guinea|ashanti golden boys",
+"guinea|asm sangaredi",
+"guinea|ci kamsar",
+"guinea|guinee foot elite",
+"guinea|hafia",
+"guinea|horoya",
+"guinea|kaloum star",
+"guinea|karfamoriah",
+"guinea|loubha telimele",
+"guinea|milo",
+"guinea|rcc kamsar",
+"guinea|renaissance",
+"guinea|wakirya"
+]
+},
+"Soccer/Guyana top tier": {
+"active": true,
+"sides": [
+"guyana|anns grove",
+"guyana|camptown",
+"guyana|conquerors",
+"guyana|den amstel",
+"guyana|gdf",
+"guyana|guyana police",
+"guyana|guyana santos",
+"guyana|monedderlust",
+"guyana|slingerz",
+"guyana|western tigers"
+]
+},
+"Soccer/Haiti top tier": {
+"active": true,
+"sides": [
+"haiti|america des cayes",
+"haiti|capoise",
+"haiti|cavaly",
+"haiti|don bosco",
+"haiti|fica",
+"haiti|haiti juventus des cayes",
+"haiti|ouanaminthe",
+"haiti|racing des gonaives",
+"haiti|racing haitien",
+"haiti|real hope",
+"haiti|tempete",
+"haiti|violette"
+]
+},
+"Soccer/Honduras top tier": {
+"active": true,
+"sides": [
+"honduras|atletico choloma",
+"honduras|juticalpa",
+"honduras|marathon",
+"honduras|motagua",
+"honduras|olancho",
+"honduras|olimpia",
+"honduras|platense",
+"honduras|real espana",
+"honduras|upnfm"
+]
+},
+"Soccer/Hong Kong top tier": {
+"active": true,
+"sides": [
+"hong-kong|bc rangers",
+"hong-kong|eastern",
+"hong-kong|eastern district",
+"hong-kong|hong kong",
+"hong-kong|kitchee",
+"hong-kong|kowloon city",
+"hong-kong|lee man",
+"hong-kong|north district",
+"hong-kong|shatin sa",
+"hong-kong|southern district",
+"hong-kong|wofoo tai po"
+]
+},
+"Soccer/Hungary top tier": {
+"active": true,
+"sides": [
+"hungary|budapest honved",
+"hungary|budapesti vasas",
+"hungary|debrecen",
+"hungary|ferencvaros",
+"hungary|gyori eto",
+"hungary|mtk",
+"hungary|nyiregyhaza spartacus",
+"hungary|paks",
+"hungary|puskas",
+"hungary|ujpest",
+"hungary|varda se",
+"hungary|zalaegerszeg"
+]
+},
+"Soccer/Iceland top tier": {
+"active": true,
+"sides": [
+"iceland|breidablik",
+"iceland|fh",
+"iceland|fram reykjavik",
+"iceland|ia",
+"iceland|ibv",
+"iceland|ka",
+"iceland|keflavik",
+"iceland|kr",
+"iceland|or a",
+"iceland|stjarnan",
+"iceland|valur reykjavik",
+"iceland|vikingur reykjavik"
+]
+},
+"Soccer/Indian Super League": {
+"active": true,
+"sides": [
+"india|atk mohun bagan",
+"india|bengaluru",
+"india|chennaiyin",
+"india|churchill brothers",
+"india|east bengal",
+"india|goa",
+"india|inter kashi",
+"india|kerala blasters",
+"india|mumbai city",
+"india|northeast united",
+"india|odisha",
+"india|punjab",
+"india|sporting delhi"
+]
+},
+"Soccer/Indonesia top tier": {
+"active": true,
+"sides": [
+"indonesia|arema",
+"indonesia|bali united",
+"indonesia|bhayangkara surabaya utd",
+"indonesia|borneo",
+"indonesia|dewa united",
+"indonesia|garudayaksa",
+"indonesia|isenmulang kalteng",
+"indonesia|madura united",
+"indonesia|malut united",
+"indonesia|persebaya surabaya",
+"indonesia|persib bandung",
+"indonesia|persija",
+"indonesia|persijap jepara",
+"indonesia|persik kediri",
+"indonesia|persita",
+"indonesia|psim yogyakarta",
+"indonesia|psm makassar",
+"indonesia|pss sleman"
+]
+},
+"Soccer/Iraq top tier": {
+"active": true,
+"sides": [
+"iraq|al gharraf",
+"iraq|al jolan",
+"iraq|al kahrabaa",
+"iraq|al karkh",
+"iraq|al karma",
+"iraq|al minaa basra",
+"iraq|al mosul",
+"iraq|al quwa al jawiya",
+"iraq|al shorta",
+"iraq|al talaba",
+"iraq|al zawraa",
+"iraq|diyala",
+"iraq|duhok",
+"iraq|erbil",
+"iraq|ghaz al shamal",
+"iraq|karbala",
+"iraq|naft",
+"iraq|naft maysan",
+"iraq|newroz",
+"iraq|zakho"
+]
+},
+"Soccer/Israel Premier League": {
+"active": true,
+"sides": [
+"israel|beitar jerusalem",
+"israel|bnei sakhnin",
+"israel|hapoel beer sheva",
+"israel|hapoel haifa",
+"israel|hapoel jerusalem",
+"israel|hapoel petach tikva",
+"israel|hapoel ramat gan",
+"israel|hapoel tel aviv",
+"israel|ironi kiryat shmona",
+"israel|ironi tiberias",
+"israel|maccabi haifa",
+"israel|maccabi netanya",
+"israel|maccabi petah tikva",
+"israel|maccabi tel aviv"
+]
+},
+"Soccer/Israel U19 Elite Division": {
+"active": true,
+"sides": [
+"israel-u19|beitar jerusalem u19",
+"israel-u19|bnei yehuda u19",
+"israel-u19|hapoel beer sheva u19",
+"israel-u19|hapoel hadera u19",
+"israel-u19|hapoel haifa u19",
+"israel-u19|hapoel jerusalem u19",
+"israel-u19|hapoel kfar saba u19",
+"israel-u19|hapoel kiryat shmona u19",
+"israel-u19|hapoel petah tikva u19",
+"israel-u19|hapoel raanana u19",
+"israel-u19|hapoel ramat hasharon u19",
+"israel-u19|hapoel rishon lezion u19",
+"israel-u19|hapoel tel aviv u19",
+"israel-u19|maccabi haifa u19",
+"israel-u19|maccabi herzliya u19",
+"israel-u19|maccabi netanya u19",
+"israel-u19|maccabi petah tikva u19",
+"israel-u19|maccabi tel aviv u19",
+"israel-u19|ms ashdod u19"
+]
+},
+"Soccer/J1 League": {
+"active": true,
+"sides": [
+"japan|avispa fukuoka",
+"japan|cerezo osaka",
+"japan|chiba",
+"japan|gamba osaka",
+"japan|kashima antlers",
+"japan|kashiwa reysol",
+"japan|kawasaki frontale",
+"japan|kyoto",
+"japan|machida",
+"japan|mito",
+"japan|nagoya grampus",
+"japan|okayama",
+"japan|sanfrecce hiroshima",
+"japan|shimizu s pulse",
+"japan|tokyo",
+"japan|urawa reds",
+"japan|v varen nagasaki",
+"japan|verdy",
+"japan|vissel kobe",
+"japan|yokohama f marinos"
+]
+},
+"Soccer/Jamaica top tier": {
+"active": true,
+"sides": [
+"jamaica|arnett gardens",
+"jamaica|cavalier",
+"jamaica|chapelton",
+"jamaica|dunbeholden",
+"jamaica|humble lions",
+"jamaica|molynes united",
+"jamaica|montego bay united",
+"jamaica|mount pleasant academy",
+"jamaica|portmore united",
+"jamaica|racing united",
+"jamaica|tivoli gardens",
+"jamaica|treasure beach",
+"jamaica|tru juice",
+"jamaica|waterhouse"
+]
+},
+"Soccer/Jordan top tier": {
+"active": true,
+"sides": [
+"jordan|al arabi",
+"jordan|al baqaa",
+"jordan|al faisaly",
+"jordan|al hussein",
+"jordan|al jazeera",
+"jordan|al ramtha",
+"jordan|al salt",
+"jordan|al wehdat",
+"jordan|doqara",
+"jordan|shabab al ordon"
+]
+},
+"Soccer/K League 1": {
+"active": true,
+"sides": [
+"korea-republic|anyang",
+"korea-republic|bucheon 1995",
+"korea-republic|daejeon hana citizen",
+"korea-republic|gangwon",
+"korea-republic|gimcheon sangmu",
+"korea-republic|gwangju",
+"korea-republic|incheon united",
+"korea-republic|jeju",
+"korea-republic|jeonbuk motors",
+"korea-republic|pohang steelers",
+"korea-republic|seoul",
+"korea-republic|ulsan hd"
+]
+},
+"Soccer/Kazakhstan Premier League": {
+"active": true,
+"sides": [
+"kazakhstan|aktobe",
+"kazakhstan|altai",
+"kazakhstan|astana",
+"kazakhstan|atiraw",
+"kazakhstan|atyrau",
+"kazakhstan|elimay",
+"kazakhstan|ertis",
+"kazakhstan|jetisuw",
+"kazakhstan|kairat",
+"kazakhstan|kaisar kyzylorda",
+"kazakhstan|kaspii",
+"kazakhstan|kyzyl zhar",
+"kazakhstan|okzhetpes",
+"kazakhstan|ordabasy shymkent",
+"kazakhstan|tobyl kostanay",
+"kazakhstan|ulitaw",
+"kazakhstan|ulytau zhezkazgan",
+"kazakhstan|ulytaw",
+"kazakhstan|yelimay semey",
+"kazakhstan|zhenys",
+"kazakhstan|zhetysu"
+]
+},
+"Soccer/Kenya top tier": {
+"active": true,
+"sides": [
+"kenya|3k",
+"kenya|aps bomet",
+"kenya|bandari",
+"kenya|gor mahia",
+"kenya|homeboyz",
+"kenya|kcb",
+"kenya|leopards",
+"kenya|mara sugar",
+"kenya|mathare united",
+"kenya|migori youth",
+"kenya|mombasa united",
+"kenya|muranga seal",
+"kenya|nairobi united",
+"kenya|police",
+"kenya|posta rangers",
+"kenya|shabana",
+"kenya|tusker",
+"kenya|ulinzi stars"
+]
+},
+"Soccer/Kosovo top tier": {
+"active": false,
+"sides": [
+"kosovo|ballkani",
+"kosovo|drenica skenderaj",
+"kosovo|drita",
+"kosovo|dukagjini",
+"kosovo|ferizaj",
+"kosovo|gjilani",
+"kosovo|llapi",
+"kosovo|malisheva",
+"kosovo|prishtina",
+"kosovo|prishtina e re"
+]
+},
+"Soccer/Kuwait top tier": {
+"active": true,
+"sides": [
+"kuwait|al arabi",
+"kuwait|al fahaheel",
+"kuwait|al jahra",
+"kuwait|al nasar",
+"kuwait|al qadsia",
+"kuwait|al sahel",
+"kuwait|al salmiyah",
+"kuwait|al shabab",
+"kuwait|al sulaibikhat",
+"kuwait|al tadhamon",
+"kuwait|kazma",
+"kuwait|kuwait"
+]
+},
+"Soccer/Kyrgyzstan top tier": {
+"active": true,
+"sides": [
+"kyrgyzstan|abdish ata kant",
+"kyrgyzstan|alay",
+"kyrgyzstan|alga",
+"kyrgyzstan|asia talas",
+"kyrgyzstan|asiagoal",
+"kyrgyzstan|bars",
+"kyrgyzstan|bishkek",
+"kyrgyzstan|bishkek city",
+"kyrgyzstan|dordoi dynamo",
+"kyrgyzstan|kyrgyzaltyn",
+"kyrgyzstan|muras united",
+"kyrgyzstan|neftchi",
+"kyrgyzstan|oshmu aldier",
+"kyrgyzstan|ozgon",
+"kyrgyzstan|talant",
+"kyrgyzstan|toktogul"
+]
+},
+"Soccer/La Liga": {
+"active": true,
+"sides": [
+"spain|alaves",
+"spain|ath bilbao",
+"spain|ath madrid",
+"spain|barcelona",
+"spain|betis",
+"spain|celta",
+"spain|elche",
+"spain|espanol",
+"spain|getafe",
+"spain|la coruna",
+"spain|levante",
+"spain|malaga",
+"spain|osasuna",
+"spain|real madrid",
+"spain|santander",
+"spain|sevilla",
+"spain|sociedad",
+"spain|valencia",
+"spain|vallecano",
+"spain|villarreal"
+]
+},
+"Soccer/Laos top tier": {
+"active": true,
+"sides": [
+"laos|bis",
+"laos|champasak hagl avenir",
+"laos|ezra",
+"laos|lao army",
+"laos|luangprabang edl",
+"laos|namtha united",
+"laos|oudomxay entremets",
+"laos|pinkeo 1910 chanthabouly",
+"laos|salavan united",
+"laos|savannakhet zelos",
+"laos|viengchanh"
+]
+},
+"Soccer/Latvia top tier": {
+"active": true,
+"sides": [
+"latvia|auda",
+"latvia|bfc daugavpils",
+"latvia|fs jelgava",
+"latvia|grobina",
+"latvia|liepaja",
+"latvia|ogre utd",
+"latvia|riga",
+"latvia|rigas fs",
+"latvia|super nova",
+"latvia|tukums"
+]
+},
+"Soccer/League of Ireland Premier Division": {
+"active": true,
+"sides": [
+"ireland-republic|bohemians",
+"ireland-republic|derry city",
+"ireland-republic|drogheda united",
+"ireland-republic|dundalk",
+"ireland-republic|galway united",
+"ireland-republic|shamrock rovers",
+"ireland-republic|shelbourne",
+"ireland-republic|sligo rovers",
+"ireland-republic|st patricks athletic",
+"ireland-republic|uc dublin",
+"ireland-republic|waterford"
+]
+},
+"Soccer/Lebanon top tier": {
+"active": false,
+"sides": [
+"lebanon|al ahed",
+"lebanon|al ansar",
+"lebanon|al hikma",
+"lebanon|al mabarrah",
+"lebanon|al nejmeh",
+"lebanon|al shbab al qazeia",
+"lebanon|bourj",
+"lebanon|racing",
+"lebanon|reyady abaseya",
+"lebanon|safa",
+"lebanon|shabab al sahel beirut",
+"lebanon|shabab baalbeck",
+"lebanon|tadamon sour"
+]
+},
+"Soccer/Lesotho top tier": {
+"active": true,
+"sides": [
+"lesotho|bantu",
+"lesotho|lesotho correctional service maseru",
+"lesotho|lesotho defence force",
+"lesotho|lesotho mounted police service",
+"lesotho|lifofane",
+"lesotho|lijabatho",
+"lesotho|limkokwing university",
+"lesotho|linare",
+"lesotho|lioli",
+"lesotho|machokha",
+"lesotho|majantja",
+"lesotho|manonyane",
+"lesotho|matlama",
+"lesotho|members",
+"lesotho|mzamane",
+"lesotho|villa"
+]
+},
+"Soccer/Liberia top tier": {
+"active": true,
+"sides": [
+"liberia|bea mountain",
+"liberia|black man warrior",
+"liberia|borough",
+"liberia|d 17 academy",
+"liberia|discoveries",
+"liberia|down town",
+"liberia|fassell",
+"liberia|freeport",
+"liberia|gardnersville",
+"liberia|golden dream",
+"liberia|heaven eleven",
+"liberia|liscr",
+"liberia|lprc oilers",
+"liberia|npa anchors",
+"liberia|paynesville",
+"liberia|shaita",
+"liberia|watanga",
+"liberia|wologizi"
+]
+},
+"Soccer/Libya top tier": {
+"active": false,
+"sides": [
+"libya|abelashhar",
+"libya|al ahli benghazi",
+"libya|al ahli tripoli",
+"libya|al akhdar",
+"libya|al ansar",
+"libya|al bashaer",
+"libya|al branes",
+"libya|al dahra",
+"libya|al hilal",
+"libya|al ittihad",
+"libya|al madina",
+"libya|al murooj",
+"libya|al nasr",
+"libya|al sadaqa",
+"libya|al tahaddi",
+"libya|al tirsana",
+"libya|alittihad misurata",
+"libya|asswehly",
+"libya|khaleej sart",
+"libya|olympic az zawiyah"
+]
+},
+"Soccer/Liechtenstein top tier": {
+"active": false,
+"sides": [
+"liechtenstein|balzers",
+"liechtenstein|balzers ii",
+"liechtenstein|eschen mauren iii",
+"liechtenstein|ruggell",
+"liechtenstein|ruggell ii",
+"liechtenstein|schaan",
+"liechtenstein|triesen",
+"liechtenstein|triesen ii",
+"liechtenstein|triesenberg",
+"liechtenstein|usv eschen mauren ii",
+"liechtenstein|vaduz iii"
+]
+},
+"Soccer/Liga I": {
+"active": true,
+"sides": [
+"romania|arges",
+"romania|botosani",
+"romania|cfr cluj",
+"romania|corvinul",
+"romania|csikszereda m ciuc",
+"romania|din bucuresti",
+"romania|farul constanta",
+"romania|fcsb",
+"romania|otelul",
+"romania|petrolul",
+"romania|rapid bucuresti",
+"romania|sepsi sf gheorghe",
+"romania|u cluj",
+"romania|univ craiova",
+"romania|uta arad",
+"romania|voluntari"
+]
+},
+"Soccer/Liga MX": {
+"active": true,
+"sides": [
+"mexico|america",
+"mexico|atl san luis",
+"mexico|atlante",
+"mexico|atlas",
+"mexico|cruz azul",
+"mexico|guadalajara",
+"mexico|juarez",
+"mexico|leon",
+"mexico|monterrey",
+"mexico|necaxa",
+"mexico|pachuca",
+"mexico|puebla",
+"mexico|pumas unam",
+"mexico|queretaro",
+"mexico|santos laguna",
+"mexico|tigres uanl",
+"mexico|tijuana",
+"mexico|toluca"
+]
+},
+"Soccer/Liga MX Femenil": {
+"active": true,
+"sides": [
+"mexico-w|america",
+"mexico-w|atlante",
+"mexico-w|atlas",
+"mexico-w|atletico san luis",
+"mexico-w|cruz azul",
+"mexico-w|guadalajara",
+"mexico-w|juarez",
+"mexico-w|leon",
+"mexico-w|monterrey",
+"mexico-w|necaxa",
+"mexico-w|pachuca",
+"mexico-w|puebla",
+"mexico-w|pumas unam",
+"mexico-w|queretaro",
+"mexico-w|santos",
+"mexico-w|tijuana",
+"mexico-w|toluca",
+"mexico-w|uanl"
+]
+},
+"Soccer/Ligue 1": {
+"active": true,
+"sides": [
+"france|angers",
+"france|auxerre",
+"france|brest",
+"france|le havre",
+"france|le mans",
+"france|lens",
+"france|lille",
+"france|lorient",
+"france|lyon",
+"france|marseille",
+"france|monaco",
+"france|nice",
+"france|paris",
+"france|paris sg",
+"france|rennes",
+"france|strasbourg",
+"france|toulouse",
+"france|troyes"
+]
+},
+"Soccer/Ligue 2": {
+"active": true,
+"sides": [
+"france|annecy",
+"france|boulogne",
+"france|clermont",
+"france|dijon",
+"france|dunkerque",
+"france|grenoble",
+"france|guingamp",
+"france|laval",
+"france|metz",
+"france|montpellier",
+"france|nancy",
+"france|nantes",
+"france|pau",
+"france|red star",
+"france|reims",
+"france|rodez",
+"france|sochaux",
+"france|st etienne"
+]
+},
+"Soccer/Lithuania A Lyga": {
+"active": true,
+"sides": [
+"lithuania|banga",
+"lithuania|dziugas telsiai",
+"lithuania|fa siauliai",
+"lithuania|hegelmann",
+"lithuania|kauno zalgiris",
+"lithuania|panevezys",
+"lithuania|suduva",
+"lithuania|transinvest",
+"lithuania|zalgiris"
+]
+},
+"Soccer/Lithuania I Lyga": {
+"active": true,
+"sides": [
+"lithuania|atmosfera",
+"lithuania|babrungas",
+"lithuania|baltijos fa",
+"lithuania|be1 nfa",
+"lithuania|dainava",
+"lithuania|ekranas",
+"lithuania|garliava",
+"lithuania|hegelmann b",
+"lithuania|jonava",
+"lithuania|kauno zalgiris b",
+"lithuania|minija",
+"lithuania|neptunas",
+"lithuania|siauliai b",
+"lithuania|tauras taurage",
+"lithuania|transinvest b",
+"lithuania|zalgiris b"
+]
+},
+"Soccer/Luxembourg top tier": {
+"active": true,
+"sides": [
+"luxembourg|atert bissen",
+"luxembourg|differdange 03",
+"luxembourg|etzella ettelbruck",
+"luxembourg|f91 dudelange",
+"luxembourg|fc residence walferdingen",
+"luxembourg|hostert",
+"luxembourg|jeunesse esch",
+"luxembourg|mondorf les bains",
+"luxembourg|progres niedercorn",
+"luxembourg|racing union luxemburg",
+"luxembourg|rumelange",
+"luxembourg|swift hesperange",
+"luxembourg|un kaeerjeng",
+"luxembourg|una strassen",
+"luxembourg|victoria rosport",
+"luxembourg|wiltz 71"
+]
+},
+"Soccer/MLS": {
+"active": true,
+"sides": [
+"united-states|atlanta utd",
+"united-states|austin",
+"united-states|charlotte",
+"united-states|chicago fire",
+"united-states|cincinnati",
+"united-states|colorado rapids",
+"united-states|columbus crew",
+"united-states|dallas",
+"united-states|dc united",
+"united-states|houston dynamo",
+"united-states|inter miami",
+"united-states|los angeles",
+"united-states|los angeles galaxy",
+"united-states|minnesota united",
+"united-states|montreal",
+"united-states|nashville",
+"united-states|new england revolution",
+"united-states|new york city",
+"united-states|new york red bulls",
+"united-states|orlando city",
+"united-states|philadelphia union",
+"united-states|portland timbers",
+"united-states|real salt lake",
+"united-states|san diego",
+"united-states|san jose earthquakes",
+"united-states|seattle sounders",
+"united-states|sporting kansas city",
+"united-states|st louis city",
+"united-states|toronto",
+"united-states|vancouver whitecaps"
+]
+},
+"Soccer/MLS NEXT Pro": {
+"active": true,
+"sides": [
+"united-states|atlanta united 2",
+"united-states|austin ii",
+"united-states|chattanooga",
+"united-states|columbus crew b",
+"united-states|crown legacy",
+"united-states|ct united",
+"united-states|huntsville city",
+"united-states|los angeles b",
+"united-states|new england revolution b",
+"united-states|new york city b",
+"united-states|new york red bulls b",
+"united-states|portland timbers b",
+"united-states|san jose earthquakes b",
+"united-states|st louis city b",
+"united-states|ventura county"
+]
+},
+"Soccer/Macao top tier": {
+"active": false,
+"sides": [
+"macao|artilheiros",
+"macao|casa do sport lisboa e benfica",
+"macao|chao pak kei",
+"macao|cheng fung",
+"macao|chiba",
+"macao|g universe",
+"macao|hang sai",
+"macao|jia hua",
+"macao|shao jiang",
+"macao|universidade macau"
+]
+},
+"Soccer/Macedonia Fyr top tier": {
+"active": true,
+"sides": [
+"macedonia-fyr|arsimi",
+"macedonia-fyr|bregalnica 2008",
+"macedonia-fyr|kumanovo",
+"macedonia-fyr|shkendija",
+"macedonia-fyr|shkendija aracinovo",
+"macedonia-fyr|sileks",
+"macedonia-fyr|skopje",
+"macedonia-fyr|struga",
+"macedonia-fyr|tikvesh",
+"macedonia-fyr|vardar skopje"
+]
+},
+"Soccer/Madagascar top tier": {
+"active": false,
+"sides": [
+"madagascar|ajesaia",
+"madagascar|antimo record",
+"madagascar|avenir sainte anne",
+"madagascar|cffa",
+"madagascar|clinique zanatany",
+"madagascar|cnaps sport",
+"madagascar|cosfa antananarivo",
+"madagascar|cospn",
+"madagascar|elgeco plus",
+"madagascar|fosa juniors",
+"madagascar|inate rouge",
+"madagascar|mama fca",
+"madagascar|tgbc academie",
+"madagascar|tsaramandroso formation",
+"madagascar|uscafoot"
+]
+},
+"Soccer/Malawi top tier": {
+"active": true,
+"sides": [
+"malawi|big bullets",
+"malawi|blue eagles",
+"malawi|chitipa united",
+"malawi|civo united",
+"malawi|creck",
+"malawi|dedza dynamos",
+"malawi|ekhaya",
+"malawi|kamuzu barracks",
+"malawi|karonga united",
+"malawi|malawi armed forces college",
+"malawi|masters security",
+"malawi|mitundu baptist",
+"malawi|moyale barracks",
+"malawi|mtl wanderers",
+"malawi|red lions",
+"malawi|silver strikers"
+]
+},
+"Soccer/Malaysia top tier": {
+"active": false,
+"sides": [
+"malaysia|dpmm",
+"malaysia|imigresen",
+"malaysia|johor darul tazim",
+"malaysia|kelantan darul naim",
+"malaysia|kuala lumpur city",
+"malaysia|kuching city",
+"malaysia|melaka",
+"malaysia|negeri sembilan",
+"malaysia|pdrm",
+"malaysia|pulau pinang",
+"malaysia|sabah",
+"malaysia|selangor",
+"malaysia|terengganu"
+]
+},
+"Soccer/Maldives top tier": {
+"active": true,
+"sides": [
+"maldives|biss buru",
+"maldives|buru",
+"maldives|dhidhdhoo",
+"maldives|eagles",
+"maldives|gadhdhoo",
+"maldives|maziya src",
+"maldives|new radiant",
+"maldives|odi",
+"maldives|tc sports",
+"maldives|victory"
+]
+},
+"Soccer/Mali top tier": {
+"active": true,
+"sides": [
+"mali|afe",
+"mali|bakaridjan",
+"mali|binga",
+"mali|bougouba",
+"mali|cs bamako",
+"mali|derby academie",
+"mali|diarra",
+"mali|djoliba bamako",
+"mali|kayes",
+"mali|korofina",
+"mali|onze createurs niarela",
+"mali|real bamako",
+"mali|stade malien bamako",
+"mali|usfas"
+]
+},
+"Soccer/Malta top tier": {
+"active": true,
+"sides": [
+"malta|balzan",
+"malta|birkirkara",
+"malta|birzebbuga st peter s fc",
+"malta|floriana",
+"malta|gzira united",
+"malta|hamrun spartans",
+"malta|hibernians",
+"malta|marsaxlokk",
+"malta|mosta",
+"malta|sliema wanderers",
+"malta|valletta",
+"malta|zabbar st patrick"
+]
+},
+"Soccer/Martinique top tier": {
+"active": false,
+"sides": [
+"martinique|aiglon",
+"martinique|colonial",
+"martinique|emulation schoelcher",
+"martinique|espoir",
+"martinique|franciscain",
+"martinique|golden lion saint joseph",
+"martinique|golden star",
+"martinique|peleen",
+"martinique|racing saint joseph",
+"martinique|samaritaine",
+"martinique|trenelle",
+"martinique|union sportive robert"
+]
+},
+"Soccer/Mauritania top tier": {
+"active": true,
+"sides": [
+"mauritania|asc armee",
+"mauritania|asc kedia",
+"mauritania|asc police",
+"mauritania|chemal",
+"mauritania|douanes",
+"mauritania|gendrim",
+"mauritania|kaedi",
+"mauritania|nouadhibou",
+"mauritania|nouakchott academie",
+"mauritania|nouakchott kings",
+"mauritania|nzidane",
+"mauritania|pompiers",
+"mauritania|snim",
+"mauritania|tevragh zeine"
+]
+},
+"Soccer/Mauritius top tier": {
+"active": true,
+"sides": [
+"mauritius|aspl 2000",
+"mauritius|bolton city",
+"mauritius|cercle joachim",
+"mauritius|chebel citizens",
+"mauritius|grse wanderers",
+"mauritius|la cure waves",
+"mauritius|pamplemousses",
+"mauritius|petite riviere noire",
+"mauritius|riviere du rempart",
+"mauritius|vacoas phoenix"
+]
+},
+"Soccer/Mexico Liga Premier Serie A": {
+"active": true,
+"sides": [
+"mexico|acambaro",
+"mexico|acf zapotlanejo",
+"mexico|apodaca",
+"mexico|artesanos metepec",
+"mexico|calor",
+"mexico|canoneros",
+"mexico|ciervos",
+"mexico|correcaminos 2",
+"mexico|delfines coatzacoalcos",
+"mexico|dragones oaxaca",
+"mexico|guerreros autlan",
+"mexico|guerreros del pacifico",
+"mexico|halcones negros",
+"mexico|heroes zaci",
+"mexico|la tribu juarez",
+"mexico|mineros fresnillo",
+"mexico|real refineros",
+"mexico|saltillo",
+"mexico|santiago",
+"mexico|vaqueros reynosa"
+]
+},
+"Soccer/Moldova top tier": {
+"active": true,
+"sides": [
+"moldova|csca buiucani",
+"moldova|csf balti",
+"moldova|milsami",
+"moldova|petrocub",
+"moldova|politehnica utm chisinau",
+"moldova|real",
+"moldova|sheriff",
+"moldova|zimbru"
+]
+},
+"Soccer/Mongolia top tier": {
+"active": true,
+"sides": [
+"mongolia|amtat",
+"mongolia|central stallions",
+"mongolia|deren",
+"mongolia|hunters",
+"mongolia|khaan khuns erchim",
+"mongolia|khovd",
+"mongolia|khovdyn khuleguud",
+"mongolia|ulaanbaatar",
+"mongolia|ulaangom city"
+]
+},
+"Soccer/Montenegro top tier": {
+"active": true,
+"sides": [
+"montenegro|arsenal tivat",
+"montenegro|bokelj",
+"montenegro|buducnost",
+"montenegro|decic",
+"montenegro|jezero",
+"montenegro|mladost dg",
+"montenegro|mornar",
+"montenegro|otrant olympic",
+"montenegro|petrovac",
+"montenegro|sutjeska"
+]
+},
+"Soccer/Mozambique top tier": {
+"active": true,
+"sides": [
+"mozambique|ad pemba",
+"mozambique|baia pemba",
+"mozambique|black bulls maputo",
+"mozambique|chingale tete",
+"mozambique|costa do sol",
+"mozambique|ferroviario beira",
+"mozambique|ferroviario lichinga",
+"mozambique|ferroviario maputo",
+"mozambique|ferroviario nacala",
+"mozambique|ferroviario nampula",
+"mozambique|liga desportiva sofala",
+"mozambique|maxaquene",
+"mozambique|songo",
+"mozambique|vilanculo"
+]
+},
+"Soccer/Myanmar top tier": {
+"active": true,
+"sides": [
+"myanmar|chinland",
+"myanmar|delta united",
+"myanmar|ispe",
+"myanmar|kan baw za",
+"myanmar|myanmar dragon",
+"myanmar|myawady",
+"myanmar|okkthar united",
+"myanmar|sagaing united",
+"myanmar|thitsar arman",
+"myanmar|yadanarbon",
+"myanmar|yangon city",
+"myanmar|yangon united"
+]
+},
+"Soccer/NWSL": {
+"active": true,
+"sides": [
+"united-states-w|angel city",
+"united-states-w|bay",
+"united-states-w|boston legacy",
+"united-states-w|chicago stars",
+"united-states-w|denver summit",
+"united-states-w|gotham",
+"united-states-w|houston dash",
+"united-states-w|kansas city current",
+"united-states-w|north carolina courage",
+"united-states-w|orlando pride",
+"united-states-w|portland thorns",
+"united-states-w|racing louisville",
+"united-states-w|san diego wave",
+"united-states-w|seattle reign",
+"united-states-w|utah royals",
+"united-states-w|washington spirit"
+]
+},
+"Soccer/Namibia top tier": {
+"active": false,
+"sides": [
+"namibia|african stars",
+"namibia|blue waters",
+"namibia|bucks buccaneers",
+"namibia|chula chula",
+"namibia|eleven arrows",
+"namibia|julinho athletic",
+"namibia|khomas nampol",
+"namibia|king kauluma palace",
+"namibia|life fighters",
+"namibia|mighty gunners",
+"namibia|okahandja united",
+"namibia|ongos",
+"namibia|rundu chiefs",
+"namibia|tigers",
+"namibia|unam",
+"namibia|young african"
+]
+},
+"Soccer/National League": {
+"active": true,
+"sides": [
+"england|aldershot",
+"england|altrincham",
+"england|barrow",
+"england|boreham wood",
+"england|boston utd",
+"england|carlisle",
+"england|eastleigh",
+"england|forest green",
+"england|fylde",
+"england|gateshead",
+"england|halifax",
+"england|harrogate",
+"england|hartlepool",
+"england|hornchurch",
+"england|kidderminster",
+"england|scunthorpe",
+"england|solihull",
+"england|southend",
+"england|sutton",
+"england|tamworth",
+"england|wealdstone",
+"england|woking",
+"england|worthing",
+"england|yeovil"
+]
+},
+"Soccer/Nepal top tier": {
+"active": false,
+"sides": [
+"nepal|armed police force",
+"nepal|chitlang",
+"nepal|church boys",
+"nepal|jawalakhel youth",
+"nepal|kakre bihar",
+"nepal|laligurans",
+"nepal|machhindra",
+"nepal|manang marshyangdi",
+"nepal|nawa jana jagriti",
+"nepal|nepal police",
+"nepal|new road team",
+"nepal|nibl friends",
+"nepal|planning boys",
+"nepal|sankata kathmandu mall",
+"nepal|satdobato",
+"nepal|shree bhagawati",
+"nepal|tribhuvan army"
+]
+},
+"Soccer/New Caledonia top tier": {
+"active": true,
+"sides": [
+"new-caledonia|gaica",
+"new-caledonia|hienghene sport",
+"new-caledonia|horizon patho",
+"new-caledonia|kunie",
+"new-caledonia|lossi",
+"new-caledonia|magenta",
+"new-caledonia|mont dore",
+"new-caledonia|ne drehu",
+"new-caledonia|saint louis",
+"new-caledonia|tiga sport"
+]
+},
+"Soccer/New Zealand top tier": {
+"active": true,
+"sides": [
+"new-zealand|auckland city",
+"new-zealand|auckland fc reserves",
+"new-zealand|auckland united",
+"new-zealand|birkenhead united",
+"new-zealand|cashmere technical",
+"new-zealand|christchurch united",
+"new-zealand|eastern suburbs",
+"new-zealand|ferrymead bays",
+"new-zealand|miramar rangers",
+"new-zealand|napier city rovers",
+"new-zealand|wellington olympic",
+"new-zealand|wellington phoenix reserves",
+"new-zealand|western springs",
+"new-zealand|western suburbs"
+]
+},
+"Soccer/Nicaragua top tier": {
+"active": true,
+"sides": [
+"nicaragua|caciques del diriangen",
+"nicaragua|hh export",
+"nicaragua|jalapa",
+"nicaragua|managua",
+"nicaragua|matagalpa",
+"nicaragua|rancho santana",
+"nicaragua|real esteli",
+"nicaragua|san marcos",
+"nicaragua|universidad nacional autonoma nicaragua",
+"nicaragua|walter ferreti"
+]
+},
+"Soccer/Niger top tier": {
+"active": true,
+"sides": [
+"niger|asgnn",
+"niger|association sportive des douanes niamey",
+"niger|espoir savalou",
+"niger|fan",
+"niger|liberte",
+"niger|nigerienne delectricite",
+"niger|niima",
+"niger|olympic niamey",
+"niger|police",
+"niger|renaissance",
+"niger|sahel",
+"niger|tagour provincial",
+"niger|tahoua",
+"niger|uam",
+"niger|union sportive gendarmerie nationale",
+"niger|urana darlit",
+"niger|wombeye",
+"niger|zam"
+]
+},
+"Soccer/Nigeria top tier": {
+"active": true,
+"sides": [
+"nigeria|abia warriors",
+"nigeria|barau",
+"nigeria|bendel insurance",
+"nigeria|doma united",
+"nigeria|enugu rangers",
+"nigeria|enyimba",
+"nigeria|ikorodu city",
+"nigeria|inter lagos",
+"nigeria|kano pillars",
+"nigeria|katsina united",
+"nigeria|kun khalifat",
+"nigeria|kwara united",
+"nigeria|nasarawa united",
+"nigeria|niger tornadoes",
+"nigeria|plateau united",
+"nigeria|ranchers bees",
+"nigeria|rivers united",
+"nigeria|shooting stars",
+"nigeria|sporting lagos",
+"nigeria|warri wolves"
+]
+},
+"Soccer/Northern Ireland top tier": {
+"active": true,
+"sides": [
+"northern-ireland|ballymena united",
+"northern-ireland|bangor",
+"northern-ireland|carrick rangers",
+"northern-ireland|cliftonville",
+"northern-ireland|coleraine",
+"northern-ireland|crusaders",
+"northern-ireland|dungannon swifts",
+"northern-ireland|glentoran",
+"northern-ireland|larne",
+"northern-ireland|limavady united",
+"northern-ireland|linfield",
+"northern-ireland|portadown"
+]
+},
+"Soccer/Oman top tier": {
+"active": false,
+"sides": [
+"oman|al khaboora",
+"oman|al nahda",
+"oman|al nasr",
+"oman|al rustaq",
+"oman|al seeb",
+"oman|al shabab",
+"oman|bahla",
+"oman|dhofar scsc",
+"oman|ibri",
+"oman|oman",
+"oman|saham",
+"oman|sohar",
+"oman|sur"
+]
+},
+"Soccer/Pakistan top tier": {
+"active": false,
+"sides": [
+"pakistan|humma",
+"pakistan|karachi united",
+"pakistan|khan research laboratories",
+"pakistan|muslim",
+"pakistan|pakistan air force",
+"pakistan|pakistan army",
+"pakistan|pakistan navy",
+"pakistan|pcaa",
+"pakistan|sngpl",
+"pakistan|sui southern gas company",
+"pakistan|university faisalabad",
+"pakistan|wapda"
+]
+},
+"Soccer/Palestine top tier": {
+"active": false,
+"sides": [
+"palestine|ahli qalqilyah",
+"palestine|al birah institution",
+"palestine|al sawahreh",
+"palestine|hilal al quds",
+"palestine|jabal al mukaper",
+"palestine|markz balata",
+"palestine|shabab al ibedea",
+"palestine|shabab al khaleel",
+"palestine|shabab al thahrea",
+"palestine|shabab alsamu",
+"palestine|taraji wadi al nes",
+"palestine|thagafi tulkarem"
+]
+},
+"Soccer/Panama top tier": {
+"active": true,
+"sides": [
+"panama|alianza",
+"panama|azuero",
+"panama|deportivo arabe unido",
+"panama|panama ca independiente la chorrera",
+"panama|panama universitario",
+"panama|plaza amador",
+"panama|san francisco",
+"panama|sporting san miguelito",
+"panama|suntracs",
+"panama|tauro",
+"panama|umecit",
+"panama|union cocle"
+]
+},
+"Soccer/Papua New Guinea top tier": {
+"active": true,
+"sides": [
+"papua-new-guinea|admiralty island",
+"papua-new-guinea|finschhafen bavarians",
+"papua-new-guinea|kula",
+"papua-new-guinea|lae city dwellers",
+"papua-new-guinea|madang united",
+"papua-new-guinea|morobe wawens",
+"papua-new-guinea|ncd",
+"papua-new-guinea|pag port moresby",
+"papua-new-guinea|papua new guinea lae city dwellers",
+"papua-new-guinea|png hekari",
+"papua-new-guinea|prk gulf komara",
+"papua-new-guinea|wawa"
+]
+},
+"Soccer/Paraguay top tier": {
+"active": true,
+"sides": [
+"paraguay|2 mayo",
+"paraguay|cerro porteno",
+"paraguay|deportivo recoleta",
+"paraguay|guarani",
+"paraguay|libertad",
+"paraguay|nacional",
+"paraguay|olimpia",
+"paraguay|rubio nu",
+"paraguay|sportivo ameliano",
+"paraguay|sportivo luqueno",
+"paraguay|sportivo san lorenzo",
+"paraguay|sportivo trinidense"
+]
+},
+"Soccer/Persian Gulf Pro League": {
+"active": true,
+"sides": [
+"iran|aluminium arak",
+"iran|basij moghavemat shahid sepasi fars",
+"iran|chadormalu",
+"iran|esteghlal",
+"iran|esteghlal khuzestan",
+"iran|foolad",
+"iran|gol gohar",
+"iran|kheybar khorramabad",
+"iran|malavan",
+"iran|mes shahr e babak",
+"iran|nassaji mazandaran",
+"iran|paykan",
+"iran|persepolis",
+"iran|sanat naft",
+"iran|sepahan",
+"iran|shams azar qazvin",
+"iran|tractor",
+"iran|zob ahan"
+]
+},
+"Soccer/Peru top tier": {
+"active": true,
+"sides": [
+"peru|adt",
+"peru|alianza atletico",
+"peru|alianza lima",
+"peru|atletico grau",
+"peru|cajamarca",
+"peru|cienciano",
+"peru|comerciantes unidos",
+"peru|dep moquegua",
+"peru|deportivo garcilaso",
+"peru|fbc melgar",
+"peru|juan pablo ii college",
+"peru|real garcilaso",
+"peru|santa rosa pucallpa",
+"peru|sport boys",
+"peru|sport huancayo",
+"peru|sporting cristal",
+"peru|universidad tecnica",
+"peru|universitario deportes"
+]
+},
+"Soccer/Philippines top tier": {
+"active": true,
+"sides": [
+"philippines|aguilas",
+"philippines|azkals development",
+"philippines|dynamic herb cebu",
+"philippines|kaya",
+"philippines|maharlika",
+"philippines|manila digger",
+"philippines|mendiola 1991",
+"philippines|philippine army",
+"philippines|stallion",
+"philippines|tuloy"
+]
+},
+"Soccer/Premier League": {
+"active": true,
+"sides": [
+"england|arsenal",
+"england|aston villa",
+"england|bournemouth",
+"england|brentford",
+"england|brighton",
+"england|chelsea",
+"england|coventry",
+"england|crystal palace",
+"england|everton",
+"england|fulham",
+"england|hull",
+"england|ipswich",
+"england|leeds",
+"england|liverpool",
+"england|man city",
+"england|man united",
+"england|newcastle",
+"england|nottm forest",
+"england|sunderland",
+"england|tottenham"
+]
+},
+"Soccer/Primeira Liga": {
+"active": true,
+"sides": [
+"portugal|academico viseu",
+"portugal|alverca",
+"portugal|arouca",
+"portugal|benfica",
+"portugal|casa pia",
+"portugal|estoril",
+"portugal|estrela",
+"portugal|famalicao",
+"portugal|gil vicente",
+"portugal|guimaraes",
+"portugal|maritimo",
+"portugal|moreirense",
+"portugal|nacional",
+"portugal|porto",
+"portugal|rio ave",
+"portugal|santa clara",
+"portugal|sp braga",
+"portugal|sp lisbon"
+]
+},
+"Soccer/Prva Liga Republike Srpske": {
+"active": true,
+"sides": [
+"bosnia-herzegovina|drina zvornik",
+"bosnia-herzegovina|famos vojkovici",
+"bosnia-herzegovina|kozara",
+"bosnia-herzegovina|laktasi",
+"bosnia-herzegovina|leotar",
+"bosnia-herzegovina|majevica",
+"bosnia-herzegovina|nevesinje",
+"bosnia-herzegovina|omarska",
+"bosnia-herzegovina|potkozarje",
+"bosnia-herzegovina|prijedor",
+"bosnia-herzegovina|romanija pale",
+"bosnia-herzegovina|slavija",
+"bosnia-herzegovina|sutjeska foca",
+"bosnia-herzegovina|zvijezda 09"
+]
+},
+"Soccer/Puerto Rico top tier": {
+"active": true,
+"sides": [
+"puerto-rico|academia quintana",
+"puerto-rico|caguas sporting",
+"puerto-rico|edusoccer",
+"puerto-rico|guaynabo",
+"puerto-rico|metropolitan",
+"puerto-rico|ponce",
+"puerto-rico|pr surf",
+"puerto-rico|san juan",
+"puerto-rico|taurinos"
+]
+},
+"Soccer/Qatar Stars League": {
+"active": true,
+"sides": [
+"qatar|al ahli",
+"qatar|al arabi",
+"qatar|al gharafa",
+"qatar|al rayyan",
+"qatar|al sadd",
+"qatar|al sailiya",
+"qatar|al shahaniya",
+"qatar|al shamal",
+"qatar|al shorta",
+"qatar|al wakrah",
+"qatar|lusail",
+"qatar|qatar"
+]
+},
+"Soccer/Reunion top tier": {
+"active": false,
+"sides": [
+"reunion|dominicaine",
+"reunion|excelsior st joseph",
+"reunion|js saint pierroise",
+"reunion|la jeanne darc",
+"reunion|la tamponnaise",
+"reunion|les marsouins",
+"reunion|piton saint leu",
+"reunion|riviere des galets",
+"reunion|saint denis",
+"reunion|saint louis",
+"reunion|sainte louisienne",
+"reunion|sainte rose",
+"reunion|st pauloise",
+"reunion|trois bassins"
+]
+},
+"Soccer/Russian Premier League": {
+"active": true,
+"sides": [
+"russia|akhmat grozny",
+"russia|akron togliatti",
+"russia|baltika",
+"russia|cska moscow",
+"russia|dynamo makhachkala",
+"russia|dynamo moscow",
+"russia|fakel voronezh",
+"russia|krasnodar",
+"russia|krylya sovetov",
+"russia|lokomotiv moscow",
+"russia|orenburg",
+"russia|rodina moscow",
+"russia|rostov",
+"russia|rubin kazan",
+"russia|spartak moscow",
+"russia|zenit"
+]
+},
+"Soccer/Rwanda top tier": {
+"active": true,
+"sides": [
+"rwanda|al hilal",
+"rwanda|al merreikh",
+"rwanda|amagaju",
+"rwanda|apr",
+"rwanda|bugesera",
+"rwanda|etincelles",
+"rwanda|etoile lest",
+"rwanda|gasogi united",
+"rwanda|gicumbi",
+"rwanda|gorilla",
+"rwanda|kigali",
+"rwanda|kiyovu sports",
+"rwanda|marine",
+"rwanda|mukura",
+"rwanda|musanze",
+"rwanda|police",
+"rwanda|rayon sports",
+"rwanda|sunrise"
+]
+},
+"Soccer/Samoa top tier": {
+"active": true,
+"sides": [
+"samoa|faatoia united",
+"samoa|kiwi",
+"samoa|lepea",
+"samoa|lotopa rams",
+"samoa|lupe ole soaga",
+"samoa|moaula",
+"samoa|sogi",
+"samoa|vaipuna",
+"samoa|vaitele uta",
+"samoa|vaivase tai"
+]
+},
+"Soccer/San Marino top tier": {
+"active": true,
+"sides": [
+"san-marino|cailungo",
+"san-marino|cosmos",
+"san-marino|domagnano",
+"san-marino|faetano",
+"san-marino|fiorentino",
+"san-marino|folgore",
+"san-marino|juvenes dogana",
+"san-marino|la fiorita",
+"san-marino|libertas",
+"san-marino|murata",
+"san-marino|pennarossa",
+"san-marino|san giovanni",
+"san-marino|san marino academy",
+"san-marino|tre fiori",
+"san-marino|tre penne",
+"san-marino|virtus"
+]
+},
+"Soccer/Sao Tome E Principe top tier": {
+"active": true,
+"sides": [
+"sao-tome-e-principe|desportivo 1 maio",
+"sao-tome-e-principe|desportivo militar 6 setembro"
+]
+},
+"Soccer/Saudi Pro League": {
+"active": true,
+"sides": [
+"saudi-arabia|abha",
+"saudi-arabia|al ahli",
+"saudi-arabia|al diriyah",
+"saudi-arabia|al ettifaq",
+"saudi-arabia|al fateh",
+"saudi-arabia|al fayha",
+"saudi-arabia|al faysaly al majmaah",
+"saudi-arabia|al hazm",
+"saudi-arabia|al hilal",
+"saudi-arabia|al ittihad",
+"saudi-arabia|al khaleej",
+"saudi-arabia|al kholood",
+"saudi-arabia|al nassr",
+"saudi-arabia|al qadsiah",
+"saudi-arabia|al riyadh",
+"saudi-arabia|al shabab",
+"saudi-arabia|al taawoun",
+"saudi-arabia|neom"
+]
+},
+"Soccer/Scottish Championship": {
+"active": true,
+"sides": [
+"scotland|arbroath",
+"scotland|ayr",
+"scotland|dunfermline",
+"scotland|inverness c",
+"scotland|livingston",
+"scotland|morton",
+"scotland|partick",
+"scotland|queens park",
+"scotland|raith rvs",
+"scotland|stenhousemuir"
+]
+},
+"Soccer/Scottish League One": {
+"active": true,
+"sides": [
+"scotland|airdrie utd",
+"scotland|alloa",
+"scotland|cove rangers",
+"scotland|east fife",
+"scotland|east kilbride",
+"scotland|hamilton",
+"scotland|montrose",
+"scotland|peterhead",
+"scotland|queen of sth",
+"scotland|ross county"
+]
+},
+"Soccer/Scottish League Two": {
+"active": true,
+"sides": [
+"scotland|annan athletic",
+"scotland|clyde",
+"scotland|dumbarton",
+"scotland|edinburgh city",
+"scotland|elgin",
+"scotland|forfar",
+"scotland|kelty hearts",
+"scotland|spartans",
+"scotland|stirling",
+"scotland|stranraer"
+]
+},
+"Soccer/Scottish Premiership": {
+"active": true,
+"sides": [
+"scotland|aberdeen",
+"scotland|celtic",
+"scotland|dundee",
+"scotland|dundee united",
+"scotland|falkirk",
+"scotland|hearts",
+"scotland|hibernian",
+"scotland|kilmarnock",
+"scotland|motherwell",
+"scotland|rangers",
+"scotland|st johnstone",
+"scotland|st mirren"
+]
+},
+"Soccer/Segunda Division": {
+"active": true,
+"sides": [
+"spain|albacete",
+"spain|almeria",
+"spain|andorra",
+"spain|burgos",
+"spain|cadiz",
+"spain|castellon",
+"spain|celta b",
+"spain|ceuta",
+"spain|cordoba",
+"spain|eibar",
+"spain|eldense",
+"spain|girona",
+"spain|granada",
+"spain|las palmas",
+"spain|leganes",
+"spain|mallorca",
+"spain|oviedo",
+"spain|sabadell",
+"spain|sociedad b",
+"spain|sp gijon",
+"spain|tenerife",
+"spain|valladolid"
+]
+},
+"Soccer/Senegal top tier": {
+"active": true,
+"sides": [
+"senegal|ajel",
+"senegal|casa sport",
+"senegal|diambars saly",
+"senegal|essamaye",
+"senegal|generation foot",
+"senegal|goree",
+"senegal|guediawaye",
+"senegal|hlm",
+"senegal|jaraaf",
+"senegal|la linguere",
+"senegal|ouakam",
+"senegal|pikine",
+"senegal|sacre cur",
+"senegal|stade mbour",
+"senegal|teungueth",
+"senegal|wally daan"
+]
+},
+"Soccer/Serbia And Montenegro top tier": {
+"active": false,
+"sides": [
+"serbia-and-montenegro|borac cacak",
+"serbia-and-montenegro|buducnost",
+"serbia-and-montenegro|buducnost banatski dvor",
+"serbia-and-montenegro|crvena zvezda",
+"serbia-and-montenegro|hajduk kula",
+"serbia-and-montenegro|javor",
+"serbia-and-montenegro|jedinstvo",
+"serbia-and-montenegro|obilic",
+"serbia-and-montenegro|ofk beograd",
+"serbia-and-montenegro|partizan",
+"serbia-and-montenegro|rad beograd",
+"serbia-and-montenegro|smederevo",
+"serbia-and-montenegro|vojvodina",
+"serbia-and-montenegro|vozdovac",
+"serbia-and-montenegro|zemun",
+"serbia-and-montenegro|zeta"
+]
+},
+"Soccer/Serbia top tier": {
+"active": true,
+"sides": [
+"serbia|crvena zvezda",
+"serbia|cukaricki",
+"serbia|imt novi beograd",
+"serbia|macva sabac",
+"serbia|mladost lucani",
+"serbia|novi pazar",
+"serbia|ofk beograd",
+"serbia|partizan",
+"serbia|radnicki kragujevac",
+"serbia|radnicki nis",
+"serbia|radnik surdulica",
+"serbia|vojvodina",
+"serbia|zeleznicar pancevo",
+"serbia|zemun"
+]
+},
+"Soccer/Serie A": {
+"active": true,
+"sides": [
+"italy|atalanta",
+"italy|bologna",
+"italy|cagliari",
+"italy|como",
+"italy|fiorentina",
+"italy|frosinone",
+"italy|genoa",
+"italy|inter",
+"italy|juventus",
+"italy|lazio",
+"italy|lecce",
+"italy|milan",
+"italy|monza",
+"italy|napoli",
+"italy|parma",
+"italy|roma",
+"italy|sassuolo",
+"italy|torino",
+"italy|udinese",
+"italy|venezia"
+]
+},
+"Soccer/Serie B": {
+"active": true,
+"sides": [
+"italy|arezzo",
+"italy|ascoli",
+"italy|avellino",
+"italy|benevento",
+"italy|carrarese",
+"italy|catanzaro",
+"italy|cesena",
+"italy|cremonese",
+"italy|empoli",
+"italy|juve stabia",
+"italy|mantova",
+"italy|modena",
+"italy|padova",
+"italy|palermo",
+"italy|pisa",
+"italy|sampdoria",
+"italy|sudtirol",
+"italy|verona",
+"italy|vicenza",
+"italy|virtus entella"
+]
+},
+"Soccer/Seychelles top tier": {
+"active": true,
+"sides": [
+"seychelles|anse reunion",
+"seychelles|bazar brothers",
+"seychelles|bel air",
+"seychelles|cote dor",
+"seychelles|la passe",
+"seychelles|lightstars",
+"seychelles|real maldives",
+"seychelles|rovers",
+"seychelles|saint louis suns united",
+"seychelles|seychelles foresters mont fleuri"
+]
+},
+"Soccer/Sierra Leone top tier": {
+"active": true,
+"sides": [
+"sierra-leone|bai bureh warriors",
+"sierra-leone|bhantal",
+"sierra-leone|bo rangers",
+"sierra-leone|bullom stars",
+"sierra-leone|diamond stars of kono",
+"sierra-leone|east end lions",
+"sierra-leone|kallon",
+"sierra-leone|kamboi eagles",
+"sierra-leone|mighty blackpool",
+"sierra-leone|old edwardians",
+"sierra-leone|ports authority",
+"sierra-leone|star sport academy",
+"sierra-leone|waterloo",
+"sierra-leone|western united",
+"sierra-leone|wilberforce strikers",
+"sierra-leone|wusum stars of bombali"
+]
+},
+"Soccer/Sikkim SFA A Division S-League": {
+"active": true,
+"sides": [
+"india-sikkim|dzongri",
+"india-sikkim|gangtok himalayan",
+"india-sikkim|howlers sporting singtam",
+"india-sikkim|northerners",
+"india-sikkim|red panda",
+"india-sikkim|sang mustang",
+"india-sikkim|sikkim aakraman",
+"india-sikkim|sikkim boys",
+"india-sikkim|sikkim brotherhood",
+"india-sikkim|sikkim police ft"
+]
+},
+"Soccer/Singapore top tier": {
+"active": true,
+"sides": [
+"singapore|balestier khalsa",
+"singapore|fc jurong",
+"singapore|geylang international",
+"singapore|hougang united",
+"singapore|lion city sailors",
+"singapore|tampines rovers",
+"singapore|tanjong pagar",
+"singapore|young lions"
+]
+},
+"Soccer/Slovakia Nik\u00e9 liga": {
+"active": true,
+"sides": [
+"slovakia|dac 1904",
+"slovakia|dukla banska bystrica",
+"slovakia|komarno",
+"slovakia|kosice",
+"slovakia|podbrezova",
+"slovakia|ruzomberok",
+"slovakia|skalica",
+"slovakia|slovan bratislava",
+"slovakia|spartak trnava",
+"slovakia|trencin",
+"slovakia|zemplin michalovce",
+"slovakia|zilina"
+]
+},
+"Soccer/Slovenia top tier": {
+"active": true,
+"sides": [
+"slovenia|aluminij",
+"slovenia|bravo",
+"slovenia|brinje grosuplje",
+"slovenia|celje",
+"slovenia|koper",
+"slovenia|maribor",
+"slovenia|mura",
+"slovenia|nafta",
+"slovenia|olimpija",
+"slovenia|radomlje"
+]
+},
+"Soccer/Solomon Islands top tier": {
+"active": true,
+"sides": [
+"solomon-islands|central coast",
+"solomon-islands|ghupo wantoks",
+"solomon-islands|green shield",
+"solomon-islands|honiara city",
+"solomon-islands|kossa",
+"solomon-islands|laugu united",
+"solomon-islands|malaita eagles",
+"solomon-islands|marist",
+"solomon-islands|solomon islands selwyn college old scholars association",
+"solomon-islands|southern united"
+]
+},
+"Soccer/Somalia top tier": {
+"active": false,
+"sides": [
+"somalia|badbaado",
+"somalia|dekedda",
+"somalia|elman",
+"somalia|gaadiidka",
+"somalia|gantaalaha afgooye",
+"somalia|heegan",
+"somalia|horseed",
+"somalia|jazeera",
+"somalia|jeenyo",
+"somalia|jubba",
+"somalia|muqdisho city",
+"somalia|raadsan"
+]
+},
+"Soccer/South Africa top tier": {
+"active": true,
+"sides": [
+"south-africa|amazulu",
+"south-africa|chippa united",
+"south-africa|durban city",
+"south-africa|golden arrows",
+"south-africa|kaizer chiefs",
+"south-africa|kruger united",
+"south-africa|mamelodi sundowns",
+"south-africa|milano united",
+"south-africa|milford",
+"south-africa|orlando pirates",
+"south-africa|polokwane city",
+"south-africa|richards bay",
+"south-africa|sekhukhune united",
+"south-africa|siwelele",
+"south-africa|stellenbosch",
+"south-africa|ts galaxy"
+]
+},
+"Soccer/Sri Lanka top tier": {
+"active": true,
+"sides": [
+"sri-lanka|blue eagles",
+"sri-lanka|blue star",
+"sri-lanka|colombo",
+"sri-lanka|country lions",
+"sri-lanka|defenders",
+"sri-lanka|new youngs",
+"sri-lanka|ratnam sports",
+"sri-lanka|renown",
+"sri-lanka|sl navy",
+"sri-lanka|sri lanka red star"
+]
+},
+"Soccer/St Kitts And Nevis top tier": {
+"active": true,
+"sides": [
+"st-kitts-and-nevis|cayon",
+"st-kitts-and-nevis|conaree united",
+"st-kitts-and-nevis|dieppe bay eagles",
+"st-kitts-and-nevis|garden hotspurs",
+"st-kitts-and-nevis|lodge patriots",
+"st-kitts-and-nevis|newtown united",
+"st-kitts-and-nevis|old road jets united",
+"st-kitts-and-nevis|st pauls united",
+"st-kitts-and-nevis|st peters",
+"st-kitts-and-nevis|village superstars"
+]
+},
+"Soccer/Sudan top tier": {
+"active": false,
+"sides": [
+"sudan|ahli al khartoum",
+"sudan|al ahli merowe",
+"sudan|al ahli wad medani",
+"sudan|al fallah atbara",
+"sudan|al hilal al manaqil",
+"sudan|al hilal kadougli",
+"sudan|al hilal omdurman",
+"sudan|al hilal port sudan",
+"sudan|al merreikh",
+"sudan|al merreikh el obeid",
+"sudan|al mirghani kasala",
+"sudan|al rabta kosti",
+"sudan|al zamala umm ruwaba",
+"sudan|alamal atbara",
+"sudan|fajr",
+"sudan|haidob en nahud",
+"sudan|hay al wadi",
+"sudan|hilal el fasher",
+"sudan|hilal om ii",
+"sudan|kober",
+"sudan|merikh kosti",
+"sudan|merreikh om ii",
+"sudan|saham",
+"sudan|sudan al shorta al qadarif",
+"sudan|taqadom",
+"sudan|umm mughad"
+]
+},
+"Soccer/Super Lig": {
+"active": true,
+"sides": [
+"turkey|alanyaspor",
+"turkey|amedspor",
+"turkey|besiktas",
+"turkey|buyuksehyr",
+"turkey|corum",
+"turkey|erzurumspor",
+"turkey|eyupspor",
+"turkey|fenerbahce",
+"turkey|galatasaray",
+"turkey|gaziantep",
+"turkey|genclerbirligi",
+"turkey|goztep",
+"turkey|kasimpasa",
+"turkey|kocaelispor",
+"turkey|konyaspor",
+"turkey|rizespor",
+"turkey|samsunspor",
+"turkey|trabzonspor"
+]
+},
+"Soccer/Surinam top tier": {
+"active": true,
+"sides": [
+"surinam|broki",
+"surinam|coronieboys",
+"surinam|flora",
+"surinam|inter moengotapoe",
+"surinam|inter wanica",
+"surinam|leo victor",
+"surinam|notch",
+"surinam|pvv",
+"surinam|robin hood",
+"surinam|transvaal",
+"surinam|voorwaarts"
+]
+},
+"Soccer/Swaziland top tier": {
+"active": true,
+"sides": [
+"swaziland|amawele",
+"swaziland|eswatini rangers",
+"swaziland|ezulwini united",
+"swaziland|green mamba",
+"swaziland|madlenya",
+"swaziland|manzini sea birds",
+"swaziland|mbabane highlanders",
+"swaziland|mbabane swallows",
+"swaziland|moneni pirates",
+"swaziland|nsingizini hotspurs",
+"swaziland|pp professionals",
+"swaziland|red rhinos",
+"swaziland|royal leopards",
+"swaziland|tabankulu celtics",
+"swaziland|ubombo sugar",
+"swaziland|young buffaloes"
+]
+},
+"Soccer/Swiss Super League": {
+"active": true,
+"sides": [
+"switzerland|basel",
+"switzerland|grasshoppers",
+"switzerland|lausanne",
+"switzerland|lugano",
+"switzerland|luzern",
+"switzerland|servette",
+"switzerland|sion",
+"switzerland|st gallen",
+"switzerland|thun",
+"switzerland|vaduz",
+"switzerland|young boys",
+"switzerland|zurich"
+]
+},
+"Soccer/Syria top tier": {
+"active": true,
+"sides": [
+"syria|al futuwa",
+"syria|al horriya",
+"syria|al ittihad",
+"syria|al jaish",
+"syria|al karama",
+"syria|al nawaeir",
+"syria|al shorta",
+"syria|al taliya",
+"syria|al wahda",
+"syria|damascus al ahli",
+"syria|homs al fidaa",
+"syria|hottin",
+"syria|qamishli",
+"syria|tishreen"
+]
+},
+"Soccer/Tahiti top tier": {
+"active": true,
+"sides": [
+"tahiti|arue",
+"tahiti|central",
+"tahiti|central 2",
+"tahiti|dragon",
+"tahiti|excelsior",
+"tahiti|jeunes tahitiens",
+"tahiti|manu ura",
+"tahiti|pirae",
+"tahiti|pueu",
+"tahiti|punaruu",
+"tahiti|punaruu 2",
+"tahiti|taiarapu",
+"tahiti|tefana",
+"tahiti|tefana 2",
+"tahiti|venus"
+]
+},
+"Soccer/Tajikistan top tier": {
+"active": true,
+"sides": [
+"tajikistan|barqchi",
+"tajikistan|cska pamir",
+"tajikistan|eskhata",
+"tajikistan|istaravshan",
+"tajikistan|istiqlol dushanbe",
+"tajikistan|khosilot farkhor",
+"tajikistan|khujand",
+"tajikistan|parvoz bobojon ghafurov",
+"tajikistan|ravshan",
+"tajikistan|regar tadaz",
+"tajikistan|sardor",
+"tajikistan|sardor tursunzade",
+"tajikistan|saroykamar panj",
+"tajikistan|vakhsh bokhtar"
+]
+},
+"Soccer/Tanzania top tier": {
+"active": true,
+"sides": [
+"tanzania|azam",
+"tanzania|coastal union",
+"tanzania|dodoma jiji",
+"tanzania|fountain gate",
+"tanzania|geita gold",
+"tanzania|jkt tanzania",
+"tanzania|kagera sugar",
+"tanzania|mashujaa",
+"tanzania|mbeya city",
+"tanzania|namungo",
+"tanzania|pamba jiji",
+"tanzania|polisi tanzania",
+"tanzania|simba",
+"tanzania|singida black stars",
+"tanzania|tabora united",
+"tanzania|young africans"
+]
+},
+"Soccer/Thai League 1": {
+"active": true,
+"sides": [
+"thailand|ayutthaya united",
+"thailand|bangkok united",
+"thailand|bg pathum united",
+"thailand|buriram united",
+"thailand|chiangrai united",
+"thailand|chonburi",
+"thailand|lamphun warriors",
+"thailand|pattani",
+"thailand|port",
+"thailand|prachuap",
+"thailand|rasisalai united",
+"thailand|ratchaburi",
+"thailand|rayong",
+"thailand|sisaket united",
+"thailand|sukhothai",
+"thailand|uthai thani"
+]
+},
+"Soccer/Togo top tier": {
+"active": false,
+"sides": [
+"togo|asko kara",
+"togo|barracuda",
+"togo|binah",
+"togo|dyto",
+"togo|entente ii",
+"togo|espoir",
+"togo|etoile filante",
+"togo|gbohloe su des lacs",
+"togo|gomido",
+"togo|kara",
+"togo|otr",
+"togo|semassi",
+"togo|tambo",
+"togo|unisport"
+]
+},
+"Soccer/Trinidad And Tobago top tier": {
+"active": false,
+"sides": [
+"trinidad-and-tobago|caledonia aia",
+"trinidad-and-tobago|central",
+"trinidad-and-tobago|cunupia",
+"trinidad-and-tobago|defence force",
+"trinidad-and-tobago|north east stars",
+"trinidad-and-tobago|point fortin",
+"trinidad-and-tobago|police",
+"trinidad-and-tobago|prisons",
+"trinidad-and-tobago|san juan jabloteh",
+"trinidad-and-tobago|sando",
+"trinidad-and-tobago|st anns rangers",
+"trinidad-and-tobago|trinidad and tobago tobago phoenix 1976"
+]
+},
+"Soccer/Tunisia top tier": {
+"active": true,
+"sides": [
+"tunisia|africain",
+"tunisia|ben guerdane",
+"tunisia|bizertin",
+"tunisia|cs hammam lif",
+"tunisia|cs sfaxien",
+"tunisia|es hammam sousse",
+"tunisia|es tunis",
+"tunisia|etoile du sahel",
+"tunisia|js omrane",
+"tunisia|marsa",
+"tunisia|metlaoui",
+"tunisia|monastir",
+"tunisia|olympique beja",
+"tunisia|ps sakiet eddaier",
+"tunisia|stade tunisien",
+"tunisia|zarzis"
+]
+},
+"Soccer/Turkmenistan top tier": {
+"active": true,
+"sides": [
+"turkmenistan|ahal akdasayak",
+"turkmenistan|altyn asyr",
+"turkmenistan|arkadag",
+"turkmenistan|asgabat",
+"turkmenistan|kopetdag",
+"turkmenistan|merw",
+"turkmenistan|nebitci",
+"turkmenistan|sagadam"
+]
+},
+"Soccer/Turks And Caicos Islands top tier": {
+"active": false,
+"sides": [
+"turks-and-caicos-islands|academy eagles",
+"turks-and-caicos-islands|beaches",
+"turks-and-caicos-islands|cheshire hall",
+"turks-and-caicos-islands|flamingo",
+"turks-and-caicos-islands|provo united",
+"turks-and-caicos-islands|swa sharks",
+"turks-and-caicos-islands|teachers"
+]
+},
+"Soccer/Tuvalu top tier": {
+"active": false,
+"sides": [
+"tuvalu|destroyer",
+"tuvalu|haapai",
+"tuvalu|lakena",
+"tuvalu|manu laeva",
+"tuvalu|nauti",
+"tuvalu|tamanuku",
+"tuvalu|tofaga"
+]
+},
+"Soccer/UAE Pro League": {
+"active": true,
+"sides": [
+"united-arab-emirates|ajman",
+"united-arab-emirates|al ain",
+"united-arab-emirates|al dhafra",
+"united-arab-emirates|al jazira",
+"united-arab-emirates|al nasr",
+"united-arab-emirates|al wahda",
+"united-arab-emirates|al wasl",
+"united-arab-emirates|bani yas",
+"united-arab-emirates|hatta",
+"united-arab-emirates|kalba",
+"united-arab-emirates|khorfakkan",
+"united-arab-emirates|shabab al ahli",
+"united-arab-emirates|sharjah",
+"united-arab-emirates|united"
+]
+},
+"Soccer/Uganda Premier League": {
+"active": true,
+"sides": [
+"uganda|bukedea",
+"uganda|bul",
+"uganda|entebbe uppc",
+"uganda|express",
+"uganda|kataka",
+"uganda|kcca",
+"uganda|kigezi homeboyz",
+"uganda|kitara",
+"uganda|lugazi",
+"uganda|maroons",
+"uganda|mbarara city",
+"uganda|nec",
+"uganda|ntugasaze",
+"uganda|police",
+"uganda|updf",
+"uganda|ura",
+"uganda|villa",
+"uganda|vipers"
+]
+},
+"Soccer/Ukraine top tier": {
+"active": true,
+"sides": [
+"ukraine|bukovyna",
+"ukraine|chornomorets",
+"ukraine|dynamo kyiv",
+"ukraine|epitsentr",
+"ukraine|karpaty lviv",
+"ukraine|kolos kovalivka",
+"ukraine|kryvbas kr",
+"ukraine|kudrivka",
+"ukraine|livyi bereh",
+"ukraine|lnz cherkasy",
+"ukraine|metalist 1925 kharkiv",
+"ukraine|obolon kyiv",
+"ukraine|polissya",
+"ukraine|shakhtar donetsk",
+"ukraine|veres rivne",
+"ukraine|zorya"
+]
+},
+"Soccer/Uruguay top tier": {
+"active": true,
+"sides": [
+"uruguay|albion",
+"uruguay|boston river",
+"uruguay|ca cerro",
+"uruguay|ca juventud",
+"uruguay|ca penarol",
+"uruguay|ca progreso",
+"uruguay|central espanol",
+"uruguay|cerro largo",
+"uruguay|danubio",
+"uruguay|defensor sporting",
+"uruguay|deportivo maldonado",
+"uruguay|liverpool",
+"uruguay|montevideo wanderers",
+"uruguay|nacional",
+"uruguay|racing",
+"uruguay|torque"
+]
+},
+"Soccer/Uzbekistan Pro Liga": {
+"active": true,
+"sides": [
+"uzbekistan|aral",
+"uzbekistan|buxdu",
+"uzbekistan|fardu",
+"uzbekistan|gazalkent",
+"uzbekistan|jayxun",
+"uzbekistan|kattaqorgon",
+"uzbekistan|lochin",
+"uzbekistan|metallurg",
+"uzbekistan|olympic mobiu",
+"uzbekistan|paxtakor farm",
+"uzbekistan|respublika fa",
+"uzbekistan|shortan",
+"uzbekistan|terdu",
+"uzbekistan|yaypan"
+]
+},
+"Soccer/Vanuatu top tier": {
+"active": false,
+"sides": [
+"vanuatu|abm galaxy",
+"vanuatu|ifira black bird",
+"vanuatu|mauriki",
+"vanuatu|naka",
+"vanuatu|north efate united",
+"vanuatu|yatel"
+]
+},
+"Soccer/Veikkausliiga": {
+"active": true,
+"sides": [
+"finland|gnistan",
+"finland|hjk",
+"finland|ilves",
+"finland|inter turku",
+"finland|jaro",
+"finland|kups",
+"finland|lahti",
+"finland|mariehamn",
+"finland|oulu",
+"finland|pk 35",
+"finland|sjk",
+"finland|tps",
+"finland|vps"
+]
+},
+"Soccer/Venezuela Primera Division": {
+"active": true,
+"sides": [
+"venezuela|academia anzoategui",
+"venezuela|academia puerto cabello",
+"venezuela|carabobo",
+"venezuela|caracas",
+"venezuela|deportivo la guaira",
+"venezuela|deportivo tachira",
+"venezuela|deportivo zulia",
+"venezuela|estudiantes merida",
+"venezuela|metropolitanos",
+"venezuela|monagas",
+"venezuela|portuguesa",
+"venezuela|trujillanos",
+"venezuela|universidad central venezuela",
+"venezuela|zamora"
+]
+},
+"Soccer/Vietnam top tier": {
+"active": true,
+"sides": [
+"vietnam|a nang",
+"vietnam|bac ninh",
+"vietnam|cong an ha noi",
+"vietnam|dong nai city",
+"vietnam|ha noi",
+"vietnam|hai phong",
+"vietnam|ho chi minh city",
+"vietnam|hoang anh gia lai",
+"vietnam|hong linh ha tinh",
+"vietnam|nam inh",
+"vietnam|ninh binh",
+"vietnam|song lam nghe an",
+"vietnam|thanh hoa",
+"vietnam|viettel"
+]
+},
+"Soccer/Wales top tier": {
+"active": true,
+"sides": [
+"wales|airbus uk",
+"wales|ammanford",
+"wales|barry town united",
+"wales|briton ferry",
+"wales|caernarfon town",
+"wales|cambrian united",
+"wales|cardiff mu",
+"wales|colwyn bay",
+"wales|connahs quay",
+"wales|flint town united",
+"wales|haverfordwest county",
+"wales|holywell town",
+"wales|llandudno",
+"wales|new saints",
+"wales|penybont",
+"wales|trefelin bgc"
+]
+},
+"Soccer/Yemen top tier": {
+"active": false,
+"sides": [
+"yemen|al ahli sanaa",
+"yemen|al helal al sahely hudayda",
+"yemen|al ittihad ibb",
+"yemen|al orooba",
+"yemen|al wahda sanaa",
+"yemen|fhman",
+"yemen|itt hadramaut",
+"yemen|mukalla",
+"yemen|sadd",
+"yemen|salam al garfa",
+"yemen|shab hadramawt",
+"yemen|shabab baydaa",
+"yemen|tadamun mukalla",
+"yemen|yarmuk al rawda"
+]
+},
+"Soccer/Zambia top tier": {
+"active": true,
+"sides": [
+"zambia|chirundu united",
+"zambia|green buffaloes",
+"zambia|green eagles",
+"zambia|kabwe warriors",
+"zambia|kansanshi dynamos",
+"zambia|konkola blades",
+"zambia|maestro united zambia",
+"zambia|makeni all stars",
+"zambia|mufulira wanderers",
+"zambia|mutondo stars",
+"zambia|napsa stars",
+"zambia|nchanga rangers",
+"zambia|nkana",
+"zambia|nkwazi",
+"zambia|power dynamos",
+"zambia|red arrows",
+"zambia|roan united",
+"zambia|trident",
+"zambia|zanaco",
+"zambia|zesco united"
+]
+},
+"Soccer/Zimbabwe top tier": {
+"active": true,
+"sides": [
+"zimbabwe|agama",
+"zimbabwe|bulawayo chiefs",
+"zimbabwe|caps united",
+"zimbabwe|chicken inn",
+"zimbabwe|dynamos",
+"zimbabwe|hardrock",
+"zimbabwe|herentals",
+"zimbabwe|highlanders",
+"zimbabwe|hunters",
+"zimbabwe|kariba",
+"zimbabwe|manica diamonds",
+"zimbabwe|mwos",
+"zimbabwe|ngezi platinum",
+"zimbabwe|platinum",
+"zimbabwe|simba bhora",
+"zimbabwe|telone",
+"zimbabwe|triangle united",
+"zimbabwe|zimbabwe scotland"
+]
+}
+},
+"mixed": {
+"denmark|bramming b": [
+2,
+2,
+"reserve"
+],
+"denmark|kolding b": [
+1,
+3,
+"men"
+],
+"lithuania|kauno zalgiris b": [
+30,
+90,
+"men"
+],
+"lithuania|zalgiris b": [
+30,
+60,
+"men"
+]
+},
+"spellings": {
+"Soccer/3. Liga": {
+"sg sonnenhof grossaspach": "germany|sg sonnenhof groaspch"
+},
+"Soccer/AFC Champions League Elite": {
+"al arabi (kuw)": "kuwait|al arabi",
+"al duhail (qat)": "qatar|al shorta",
+"al faisaly": "jordan|al faisaly",
+"al nahda": "oman|al nahda",
+"al nahda (oma)": "oman|al nahda",
+"al nasr": "united-arab-emirates|al nasr",
+"al nasr (lby)": "united-arab-emirates|al nasr",
+"al qadsia": "kuwait|al qadsia",
+"al shabab": "saudi-arabia|al shabab",
+"al shabab (sau)": "saudi-arabia|al shabab",
+"al shorta": "qatar|al shorta",
+"al wehda (sau)": "saudi-arabia|al wehda",
+"al-faisaly": "jordan|al faisaly",
+"al-faisaly sc": "jordan|al faisaly",
+"al-nahda": "oman|al nahda",
+"al-nahda club": "oman|al nahda",
+"al-qadsia": "kuwait|al qadsia",
+"al-shorta": "united-arab-emirates|al nasr",
+"al-wahdat": "jordan|al wehdat",
+"al-wehda": "saudi-arabia|al wehda",
+"esteghlal khuzestan": "iran|esteghlal khuzestan",
+"h\u00e0 n\u1ed9i": "vietnam|ha noi",
+"najaf": "iraq|al najaf",
+"wahdat": "jordan|al wehdat"
+},
+"Soccer/AFC Champions League Two": {
+"al ahly": "jordan|al ahly",
+"al arabi": "kuwait|al arabi",
+"al arabi (kuw)": "kuwait|al arabi",
+"al ittihad": "syria|al ittihad",
+"al jazeera": "jordan|al jazeera",
+"al najma": "bahrain|al najma",
+"al nasar": "kuwait|al nasar",
+"al naser (kuw)": "kuwait|al nasar",
+"al nasr": "oman|al nasr",
+"al nasr (lby)": "united-arab-emirates|al nasr",
+"al nasr (oma)": "oman|al nasr",
+"al-ahli": "bahrain|al ahli",
+"al-ittihad": "syria|al ittihad",
+"al-shorta": "united-arab-emirates|al nasr",
+"al-wahda": "syria|al wahda",
+"club valencia": "maldives|valencia",
+"east riffa": "bahrain|east riffa",
+"h\u00e0 n\u1ed9i": "vietnam|ha noi",
+"istiqlol": "tajikistan|istiqlol dushanbe",
+"neftchi": "kyrgyzstan|neftchi",
+"ravshan": "tajikistan|ravshan",
+"rovers": "guam|rovers",
+"safa": "lebanon|safa",
+"saham": "oman|saham",
+"saham (oma)": "oman|saham",
+"sho'rtan": "uzbekistan|shortan",
+"shortan": "uzbekistan|shortan",
+"valencia": "maldives|valencia",
+"victory": "maldives|victory",
+"victory sc": "maldives|victory",
+"viettel": "vietnam|viettel",
+"wofoo tai po": "hong-kong|wofoo tai po"
+},
+"Soccer/AFC Presidents Cup": {
+"al arabi": "kuwait|al arabi",
+"al arabi (kuw)": "kuwait|al arabi",
+"neftchi": "kyrgyzstan|neftchi"
+},
+"Soccer/Austrian 2. Liga": {
+"blau-weiss linz": "austria|bw linz",
+"fc blau weiss linz": "austria|bw linz",
+"fc blau-weiss linz": "austria|bw linz",
+"schwarz-weiss bregenz": "austria|schwarz wei bregenz"
+},
+"Soccer/Austrian Bundesliga": {
+"blau-weiss linz": "austria|bw linz",
+"fc blau weiss linz": "austria|bw linz",
+"fc blau-weiss linz": "austria|bw linz"
+},
+"Soccer/Azerbaijan top tier": {
+"sabah (mys)": "azerbaijan|sabah"
+},
+"Soccer/Belgium First Division A": {
+"beerschot": "belgium|beerschot",
+"beerschot ac": "belgium|beerschot",
+"beerschot ac (bel)": "belgium|beerschot"
+},
+"Soccer/Brasileirao Serie A": {
+"am\u00e9rica mineiro": "brazil|america mg"
+},
+"Soccer/Bulgaria top tier": {
+"lokomotiv sofia": "bulgaria|lokomotiv sofia"
+},
+"Soccer/CAF Champions League": {
+"africa sports": "cote-divoire|africa sports",
+"al hilal fc": "libya|al hilal",
+"al ittihad": "libya|al ittihad",
+"as police": "niger|police",
+"as r\u00e9al": "mali|real bamako",
+"coton sport": "cameroon|cotonsport garoua",
+"diables noirs": "congo|diables noirs",
+"dynamos": "zimbabwe|dynamos",
+"etoile filante": "burkina-faso|etoile filante",
+"fc gazelle": "chad|gazelle",
+"fc platinum": "zimbabwe|platinum",
+"gambia ports authority fc": "gambia|gambia ports authority",
+"ittihad": "libya|al ittihad",
+"platinum": "zimbabwe|platinum",
+"police (uga)": "uganda|police",
+"ports authority": "sierra-leone|ports authority",
+"renaissance": "chad|renaissance",
+"royal leopards": "swaziland|royal leopards",
+"r\u00e9al": "mali|real bamako",
+"sahel fc": "niger|sahel",
+"sahel sc": "niger|sahel",
+"usm alger": "algeria|usm alger",
+"usm alger (alg)": "algeria|usm alger"
+},
+"Soccer/CAF Confederation Cup": {
+"ac leopards": "congo|leopards",
+"ac l\u00e9opards": "congo|leopards",
+"afc leopards": "kenya|leopards",
+"al merrikh": "sudan|al marreekh omdurman",
+"al-nasr": "libya|al nasr",
+"as police": "niger|police",
+"as simba": "congo-dr|congo dr simba",
+"cd guadalupe": "sao-tome-e-principe|guadalupe",
+"douanes": "burkina-faso|douanes",
+"gambia ports authority fc": "gambia|gambia ports authority",
+"gendarmerie": "djibouti|gendarmerie nationale",
+"leopards (ken)": "kenya|leopards",
+"mc alger": "algeria|mc alger",
+"mc alger (alg)": "algeria|mc alger",
+"panth\u00e8re": "cameroon|panthere",
+"police (tri)": "rwanda|police",
+"police fc": "rwanda|police",
+"ports authority": "sierra-leone|ports authority",
+"renaissance": "chad|renaissance",
+"sahel fc": "niger|sahel",
+"sahel sc": "niger|sahel",
+"unisport": "togo|unisport",
+"us des forces armees et de securite de bamako": "mali|des forces armees et securite bamako",
+"vita club de mokanda": "congo|vita mokanda",
+"vita club mokanda": "congo|vita mokanda",
+"young africans": "tanzania|young africans",
+"young africans (tan)": "tanzania|young africans",
+"young africans sc": "tanzania|young africans"
+},
+"Soccer/CAF Super Cup": {
+"ac leopards": "congo|leopards",
+"ac l\u00e9opards": "congo|leopards"
+},
+"Soccer/CFU Club Championship": {
+"olympique de cayenne": "french-guyana|olympique cayenne"
+},
+"Soccer/CONCACAF Champions Cup": {
+"central fc": "trinidad-and-tobago|central",
+"club sport cartagines": "costa-rica|sport cartagines",
+"drag\u00f3n": "el-salvador|dragon",
+"santos": "mexico|santos laguna"
+},
+"Soccer/CONCACAF League": {
+"cd olimpia": "honduras|olimpia",
+"central": "trinidad-and-tobago|central",
+"central fc": "trinidad-and-tobago|central",
+"independiente": "panama|panama ca independiente la chorrera",
+"olimpia": "honduras|olimpia",
+"olimpia (hon)": "honduras|olimpia",
+"platense fc": "honduras|platense",
+"santos de guapiles fc": "costa-rica|santos guapiles"
+},
+"Soccer/Chad top tier": {
+"aiglons fc (nd)": "chad|aiglons nd"
+},
+"Soccer/China FA Cup": {
+"guangzhou fc": "china-pr|guangzhou",
+"guangzhou fc (chn)": "china-pr|guangzhou"
+},
+"Soccer/Copa Libertadores": {
+"am\u00e9rica mineiro": "brazil|america mg",
+"cerro": "uruguay|ca cerro",
+"cienciano del cusco": "peru|cienciano",
+"club nacional de football": "uruguay|nacional",
+"everton": "chile|everton",
+"everton cd": "chile|everton",
+"independiente": "argentina|independiente",
+"independiente (arg)": "argentina|independiente",
+"nacional": "uruguay|nacional",
+"racing (montevideo)": "uruguay|racing",
+"universidad catolica": "ecuador|universidad catolica",
+"universidad cat\u00f3lica (quito)": "ecuador|universidad catolica",
+"zamora fc": "venezuela|zamora"
+},
+"Soccer/Copa Sudamericana": {
+"am\u00e9rica mineiro": "brazil|america mg",
+"cf am\u00e9rica": "mexico|america",
+"club america": "mexico|america",
+"club am\u00e9rica": "mexico|america",
+"club nacional de football": "uruguay|nacional",
+"el nacional": "ecuador|el nacional",
+"juventude": "brazil|juventude",
+"liverpool": "uruguay|liverpool",
+"nacional": "uruguay|nacional",
+"racing club": "argentina|racing",
+"sd aucas": "ecuador|sd aucas",
+"universidad catolica": "ecuador|universidad catolica",
+"universidad cat\u00f3lica (quito)": "ecuador|universidad catolica",
+"universitario": "peru|universitario deportes",
+"zamora fc": "venezuela|zamora"
+},
+"Soccer/Copa del Rey": {
+"hernan cortes (esp)": "spain|hernan cortes",
+"hern\u00e1n cort\u00e9s": "spain|hernan cortes",
+"salamanca": "spain|salamanca",
+"salamanca (esp)": "spain|salamanca"
+},
+"Soccer/Coppa Italia": {
+"lecco": "italy|lecco",
+"lecco (ita)": "italy|lecco",
+"reggina": "italy|reggina",
+"reggina (ita)": "italy|reggina",
+"reggina calcio": "italy|reggina",
+"us reggina": "italy|reggina"
+},
+"Soccer/Coupe de France": {
+"a.s. magenta": "new-caledonia|magenta",
+"a.s. pirae": "tahiti|pirae",
+"a.s. pirae (dh)": "tahiti|pirae",
+"a.s. tefana (tl1)": "tahiti|tefana",
+"a.s. v\u00e9nus": "tahiti|venus",
+"as baume-les-dames": "france|baume les dames",
+"as dragon": "tahiti|dragon",
+"as dragon (french polynesia)": "tahiti|dragon",
+"as gosier": "guadeloupe|asociation sportive gosier",
+"as le gosier": "guadeloupe|asociation sportive gosier",
+"as le gosier (guadeloupe)": "guadeloupe|asociation sportive gosier",
+"as l\u00f6ssi (sl)": "new-caledonia|lossi",
+"as magenta": "new-caledonia|magenta",
+"as magenta (sl)": "new-caledonia|magenta",
+"as mont-dore": "new-caledonia|mont dore",
+"as pirae": "tahiti|pirae",
+"as samaritaine": "martinique|samaritaine",
+"as tefana": "tahiti|tefana",
+"asociation sportive gosier": "guadeloupe|asociation sportive gosier",
+"baume-les-dames": "france|baume les dames",
+"club franciscain": "martinique|franciscain",
+"club franciscain (lr1)": "martinique|franciscain",
+"club franciscain (martinique)": "martinique|franciscain",
+"club sportif moulien": "guadeloupe|sportif moulien",
+"cs moulien": "guadeloupe|sportif moulien",
+"cs moulien (dh)": "guadeloupe|sportif moulien",
+"cs moulien (guadeloupe)": "guadeloupe|sportif moulien",
+"dragon": "tahiti|dragon",
+"fc hiengh\u00e8ne (new caledonia)": "new-caledonia|hienghene sport",
+"franciscain": "martinique|franciscain",
+"ga\u00efca": "new-caledonia|gaica",
+"ga\u00eftcha": "new-caledonia|gaica",
+"golden lion": "martinique|golden lion saint joseph",
+"golden lion (dh )": "martinique|golden lion saint joseph",
+"golden lion (dh)": "martinique|golden lion saint joseph",
+"golden lion de saint joseph": "martinique|golden lion saint joseph",
+"golden lion fc": "martinique|golden lion saint joseph",
+"golden lion fc (lr1)": "martinique|golden lion saint joseph",
+"gosier": "guadeloupe|asociation sportive gosier",
+"hiengh\u00e8ne": "new-caledonia|hienghene sport",
+"hiengh\u00e8ne sport": "new-caledonia|hienghene sport",
+"hiengh\u00e8ne sport (dh)": "new-caledonia|hienghene sport",
+"la gauloise": "guadeloupe|la gauloise",
+"la gauloise de basse-terre": "guadeloupe|la gauloise",
+"laval (fra)": "france|laval",
+"le moule (gua.)": "guadeloupe|sportif moulien",
+"le puy-en-velay": "france|le puy en velay",
+"le puy-en-velay (fra)": "france|le puy en velay",
+"l\u00f6ssi": "new-caledonia|lossi",
+"magenta": "new-caledonia|magenta",
+"manu ura": "tahiti|manu ura",
+"manu-ura": "tahiti|manu ura",
+"mont-dore": "new-caledonia|mont dore",
+"mont-dore (n.-c.)": "new-caledonia|mont dore",
+"moulien": "guadeloupe|sportif moulien",
+"pirae": "tahiti|pirae",
+"tefana": "tahiti|tefana",
+"us laval": "france|laval",
+"velay fc": "france|le puy en velay",
+"v\u00e9nus": "tahiti|venus"
+},
+"Soccer/Czech MOL Cup": {
+"povltavsk\u00e1 fussball-akademie": "czech-republic|povltavska fa"
+},
+"Soccer/DFB Pokal": {
+"fortuna koln (ger)": "germany|fortuna koln",
+"fortuna k\u00f6ln": "germany|fortuna koln",
+"sg sonnenhof grossaspach": "germany|sg sonnenhof groaspch",
+"sg sonnenhof grossaspch": "germany|sg sonnenhof groaspch"
+},
+"Soccer/Denmark DBU Pokalen": {
+"bramming b": "denmark|bramming b"
+},
+"Soccer/EFL League One": {
+"bristol city": "england|bristol city",
+"bristol city (eng)": "england|bristol city",
+"bristol city fc": "england|bristol city",
+"fc southampton": "england|southampton",
+"sheff utd": "england|sheffield united",
+"sheffield united": "england|sheffield united",
+"sheffield united fc": "england|sheffield united",
+"sheffield utd (eng)": "england|sheffield united",
+"southampton": "england|southampton",
+"southampton (eng)": "england|southampton",
+"southampton fc": "england|southampton"
+},
+"Soccer/EFL Trophy": {
+"bristol city": "england|bristol city",
+"bristol city (eng)": "england|bristol city",
+"bristol city fc": "england|bristol city",
+"fc southampton": "england|southampton",
+"sheff utd": "england|sheffield united",
+"sheffield united": "england|sheffield united",
+"sheffield united fc": "england|sheffield united",
+"sheffield utd (eng)": "england|sheffield united",
+"southampton": "england|southampton",
+"southampton (eng)": "england|southampton",
+"southampton fc": "england|southampton"
+},
+"Soccer/Ekstraklasa": {
+"gornik z.": "poland|gornik z",
+"gornik zabrze (pol)": "poland|gornik z",
+"g\u00f3rnik zabrze": "poland|gornik z",
+"zaglebie sosnowiec": "poland|zaglebie sosnowiec",
+"zaglebie sosnowiec (pol)": "poland|zaglebie sosnowiec"
+},
+"Soccer/FIFA Club World Cup": {
+"ac mailand": "italy|milan",
+"ac milan": "italy|milan",
+"ac milan (ita)": "italy|milan",
+"al ittihad (sau)": "saudi-arabia|al ittihad",
+"club milano (ita)": "italy|milan",
+"internacional": "brazil|internacional",
+"milan": "italy|milan",
+"sc internacional": "brazil|internacional"
+},
+"Soccer/FIFA Intercontinental Cup": {
+"al ahly": "egypt|al ahly",
+"al ahly sc": "egypt|al ahly"
+},
+"Soccer/France Ligue 3": {
+"paris": "france|paris",
+"paris fc": "france|paris",
+"paris fc (fra)": "france|paris",
+"paris sc": "france|paris"
+},
+"Soccer/Greek Super League": {
+"niki volos": "greece|niki volos",
+"niki volos (gre)": "greece|niki volos"
+},
+"Soccer/International qualifier": {
+"united states": "nat|united states"
+},
+"Soccer/International tournament": {
+"congo": "nat|congo"
+},
+"Soccer/Israel State Cup": {
+"\u05d0.\u05e1. \u05d7\u05d5\u05dc\u05d5\u05df \u05de\u05d5\u05e8": "israel|\u05de\u05db\u05d1\u05d9 \u05d7\u05d5\u05dc\u05d5\u05df",
+"\u05d4\u05e4\u05d5\u05e2\u05dc \u05d1\u05d9\u05ea \u05e9\u05d0\u05df/\u05de\u05e1\u05d9\u05dc\u05d5\u05ea": "israel|hapoel beit shean",
+"\u05d4\u05e4\u05d5\u05e2\u05dc \u05d1\u05e7\u05d4 \u05d0\u05dc \u05d2\u05e8\u05d1\u05d9\u05d9\u05d4": "israel|hapoel baqa al gharbiyye",
+"\u05d4\u05e4\u05d5\u05e2\u05dc \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1": "israel|hapoel tel aviv",
+"\u05de.\u05db. \u05d9\u05e8\u05de\u05d9\u05d4\u05d5 \u05d7\u05d5\u05dc\u05d5\u05df": "israel|holon yermiyahu",
+"\u05de.\u05db. \u05db\u05e4\u05e8 \u05e1\u05d1\u05d0": "israel|1928",
+"\u05de.\u05e1. \u05d1\u05d0\u05e8 \u05e9\u05d1\u05e2": "israel|\u05de.\u05e1. \u05d1\u05d0\u05e8 \u05e9\u05d1\u05e2",
+"\u05de.\u05e1. \u05db\u05e4\u05e8 \u05db\u05de\u05d0": "israel|\u05de.\u05e1. \u05db\u05e4\u05e8 \u05db\u05de\u05d0",
+"\u05de.\u05e1. \u05e6\u05e2\u05d9\u05e8\u05d9 \u05db\u05e4\u05e8 \u05e7\u05e0\u05d0": "israel|hapoel kafr kanna",
+"\u05de.\u05e1. \u05e9\u05d9\u05db\u05d5\u05df \u05d4\u05de\u05d6\u05e8\u05d7": "israel|f c shikun hamizrah",
+"\u05de\u05d5\u05e2\u05d3\u05d5\u05df \u05e1\u05e4\u05d5\u05e8\u05d8 \u05d0\u05e9\u05d3\u05d5\u05d3": "israel|ashdod",
+"\u05de\u05db\u05d1\u05d9 \u05d0\u05ea\u05d0 \u05d1\u05d9\u05d0\u05dc\u05d9\u05e7": "israel|maccabi tzur shalom kiryat bialik"
+},
+"Soccer/La Liga": {
+"gimnastic": "spain|gimnastic",
+"gimnastic (esp)": "spain|gimnastic"
+},
+"Soccer/Ligue 2": {
+"ajaccio gfco": "france|ajaccio gfco",
+"bourg-en-bresse": "france|bourg peronnas",
+"gaz\u00e9lec ajaccio": "france|ajaccio gfco",
+"gaz\u00e9lec ajaccio (cfa)": "france|ajaccio gfco",
+"gaz\u00e9lec fc ajaccio": "france|ajaccio gfco",
+"gfc ajaccio": "france|ajaccio gfco",
+"gfc ajaccio (fra)": "france|ajaccio gfco"
+},
+"Soccer/Lithuania I Lyga": {
+"zalgiris b kn": "lithuania|kauno zalgiris b",
+"zalgiris b vl": "lithuania|zalgiris b"
+},
+"Soccer/Men's club friendly": {
+"aek athen": "greece|aek",
+"aek athens": "greece|aek",
+"aguila (sal)": "el-salvador|aguila",
+"ahly": "egypt|al ahly",
+"ajaccio gfco": "france|ajaccio gfco",
+"al ahly sc": "egypt|al ahly",
+"al arabi (kuw)": "kuwait|al arabi",
+"al arabi (sau)": "saudi-arabia|al arabi",
+"al nahda (oma)": "oman|al nahda",
+"al nasr (oma)": "oman|al nasr",
+"al qadsia": "kuwait|al qadsia",
+"al wehdat (jor)": "jordan|al wehdat",
+"al-nahda": "oman|al nahda",
+"al-nahda club": "oman|al nahda",
+"al-qadsia": "kuwait|al qadsia",
+"al-wahdat": "jordan|al wehdat",
+"al-wehdat": "jordan|al wehdat",
+"alianza fc (sal)": "el-salvador|alianza",
+"arema": "indonesia|arema",
+"arema fc (ina)": "indonesia|arema",
+"arles": "france|arles",
+"as fc buz\u0103u": "romania|gloria buzau",
+"atlantico": "dominican-republic|atlantico",
+"atlantico (dom)": "dominican-republic|atlantico",
+"atl\u00e1ntico fc": "dominican-republic|atlantico",
+"auckland city": "new-zealand|auckland city",
+"auckland city (nzl)": "new-zealand|auckland city",
+"auckland city fc": "new-zealand|auckland city",
+"bangkok utd (tha)": "thailand|bangkok united",
+"blau-weiss linz": "austria|bw linz",
+"bohemians 1905": "czech-republic|bohemians 1905",
+"bohemians 1905 prag": "czech-republic|bohemians 1905",
+"bohemians 1905 praha": "czech-republic|bohemians 1905",
+"bohemians prag 1905": "czech-republic|bohemians 1905",
+"bohemians praha 1905": "czech-republic|bohemians 1905",
+"bordeaux": "france|bordeaux",
+"bordeaux (fra)": "france|bordeaux",
+"botafogo": "brazil|botafogo rj",
+"ca san martin": "argentina|san martin s j",
+"cd olimpia": "honduras|olimpia",
+"cercle bruges": "belgium|cercle brugge",
+"cercle brugge": "belgium|cercle brugge",
+"cercle brugge ksv": "belgium|cercle brugge",
+"cercle brugge ksv (bel)": "belgium|cercle brugge",
+"cf palencia": "intl|palencia",
+"club nacional de football": "uruguay|nacional",
+"dabba al fujairah": "united-arab-emirates|dabba al fujairah",
+"derry city": "ireland-republic|derry city",
+"dibba al fujairah (uae)": "united-arab-emirates|dabba al fujairah",
+"europa fc": "gibraltar|europa",
+"europa fc (gib)": "gibraltar|europa",
+"everton cd": "chile|everton",
+"fc blau weiss linz": "austria|bw linz",
+"fc blau-weiss linz": "austria|bw linz",
+"fc gagra": "georgia|gagra",
+"fc nitra": "slovakia|nitra",
+"fortuna koln (ger)": "germany|fortuna koln",
+"fortuna k\u00f6ln": "germany|fortuna koln",
+"gagra": "georgia|gagra",
+"gaz\u00e9lec ajaccio": "france|ajaccio gfco",
+"gaz\u00e9lec ajaccio (cfa)": "france|ajaccio gfco",
+"gaz\u00e9lec fc ajaccio": "france|ajaccio gfco",
+"gfc ajaccio": "france|ajaccio gfco",
+"gfc ajaccio (fra)": "france|ajaccio gfco",
+"hearts": "scotland|hearts",
+"h\u00e0 n\u1ed9i": "vietnam|ha noi",
+"kfc komarno": "slovakia|komarno",
+"kfc kom\u00e1rno": "slovakia|komarno",
+"kr": "iceland|kr",
+"lincoln red imps": "gibraltar|lincoln red imps",
+"lincoln red imps (gib)": "gibraltar|lincoln red imps",
+"mfk zempl\u00edn michalovce": "slovakia|zemplin michalovce",
+"michalovce": "slovakia|zemplin michalovce",
+"michalovce (svk)": "slovakia|zemplin michalovce",
+"nafta": "slovenia|nafta",
+"nafta (slo)": "slovenia|nafta",
+"new york city (usa)": "united-states|new york city",
+"nitra": "slovakia|nitra",
+"nitra (svk)": "slovakia|nitra",
+"olimpia (hon)": "honduras|olimpia",
+"oman (asi)": "oman|oman",
+"oman club": "oman|oman",
+"persis": "indonesia|persis solo",
+"petrovac": "montenegro|petrovac",
+"petrovac (mne)": "montenegro|petrovac",
+"police (tri)": "rwanda|police",
+"police (uga)": "uganda|police",
+"police fc (ken)": "kenya|police",
+"povltavsk\u00e1 fussball-akademie": "czech-republic|povltavska fa",
+"racing club (arg)": "argentina|racing",
+"sabah (mys)": "azerbaijan|sabah",
+"saham (oma)": "oman|saham",
+"sao paulo": "brazil|sao paulo",
+"sao paulo (bra)": "brazil|sao paulo",
+"sao paulo fc": "brazil|sao paulo",
+"sc internacional": "brazil|internacional",
+"schwarz-weiss bregenz": "austria|schwarz wei bregenz",
+"sg sonnenhof grossaspch": "intl|sg sonnenhof groaspch",
+"sheff utd": "england|sheffield united",
+"sheffield united": "england|sheffield united",
+"sheffield united fc": "england|sheffield united",
+"sheffield utd (eng)": "england|sheffield united",
+"sk rapid": "austria|rapid",
+"sk slavia prague": "czech-republic|slavia praha",
+"skalica": "slovakia|skalica",
+"slavia prague": "czech-republic|slavia praha",
+"slavia prague (cze)": "czech-republic|slavia praha",
+"sorrento fc": "australia|sorrento",
+"sporting cp": "portugal|sp lisbon",
+"sporting fc (cos)": "portugal|sp lisbon",
+"sydney": "australia|sydney",
+"sydney fc": "australia|sydney",
+"sydney fc (aus)": "australia|sydney",
+"s\u00e3o paulo": "brazil|sao paulo",
+"s\u00e3o paulo fc": "brazil|sao paulo",
+"u craiova 1948": "romania|u craiova 1948",
+"u craiova 1948 (rou)": "romania|u craiova 1948",
+"usm alger": "algeria|usm alger",
+"usm alger (alg)": "algeria|usm alger",
+"varda se": "hungary|varda se",
+"velez sarsfield": "argentina|velez sarsfield",
+"vitoria": "brazil|vitoria",
+"vitoria (bra)": "brazil|vitoria",
+"vit\u00f3ria": "brazil|vitoria",
+"v\u00e9lez sarsfield": "argentina|velez sarsfield",
+"v\u00e9lez s\u00e1rsfield": "argentina|velez sarsfield",
+"wahdat": "jordan|al wehdat",
+"zamora cf": "venezuela|zamora",
+"zamora fc": "venezuela|zamora",
+"zeljeznicar (bih)": "bosnia-herzegovina|zeljeznicar",
+"zemplin michalovce": "slovakia|zemplin michalovce",
+"zempl\u00edn michalovce": "slovakia|zemplin michalovce",
+"\u00e1guila": "el-salvador|aguila",
+"\u017eeljezni\u010dar": "bosnia-herzegovina|zeljeznicar"
+},
+"Soccer/Men's international friendly": {
+"samoa": "nat|samoa"
+},
+"Soccer/National League": {
+"oxford": "england|oxford"
+},
+"Soccer/OFC Champions League": {
+"central": "tahiti|central"
+},
+"Soccer/Peru top tier": {
+"utc": "peru|universidad tecnica",
+"utc cajamarca": "peru|universidad tecnica"
+},
+"Soccer/Scottish Championship": {
+"dundee": "scotland|dundee",
+"dundee fc": "scotland|dundee",
+"dundee fc (sco)": "scotland|dundee"
+},
+"Soccer/Segunda Division": {
+"celta": "spain|celta",
+"gimnastic": "spain|gimnastic",
+"gimnastic (esp)": "spain|gimnastic"
+},
+"Soccer/Serie B": {
+"lecce": "italy|lecce",
+"lecce (ita)": "italy|lecce",
+"reggina": "italy|reggina",
+"reggina (ita)": "italy|reggina",
+"reggina calcio": "italy|reggina",
+"us lecce": "italy|lecce",
+"us reggina": "italy|reggina"
+},
+"Soccer/Slovakia Nik\u00e9 liga": {
+"fc nitra": "slovakia|nitra",
+"nitra": "slovakia|nitra",
+"nitra (svk)": "slovakia|nitra"
+},
+"Soccer/Slovakia Slovnaft Cup": {
+"fc nitra": "slovakia|nitra",
+"nitra": "slovakia|nitra",
+"nitra (svk)": "slovakia|nitra"
+},
+"Soccer/Sudan top tier": {
+"al merrikh": "sudan|al marreekh omdurman"
+},
+"Soccer/Tajikistan top tier": {
+"barqch\u012b": "tajikistan|barkchi hisar"
+},
+"Soccer/UEFA Champions League": {
+"bohemians": "ireland-republic|bohemians",
+"dinamo": "romania|din bucuresti",
+"europa": "gibraltar|europa",
+"europa fc": "gibraltar|europa",
+"europa fc (gib)": "gibraltar|europa",
+"fc flora": "estonia|flora",
+"fc santa coloma": "andorra|santa coloma",
+"flora": "estonia|flora",
+"ranger's": "andorra|rangers",
+"rapid": "austria|rapid",
+"sabah (mys)": "azerbaijan|sabah",
+"santa coloma": "andorra|santa coloma",
+"sk rapid": "austria|rapid"
+},
+"Soccer/UEFA Champions League Qualifying": {
+"aek larnaca": "cyprus|aek larnaca",
+"europa": "gibraltar|europa",
+"europa fc": "gibraltar|europa",
+"europa fc (gib)": "gibraltar|europa",
+"fc santa coloma": "andorra|santa coloma",
+"fk partizani": "albania|partizani tirana",
+"partizani": "albania|partizani tirana",
+"sabah (mys)": "azerbaijan|sabah",
+"santa coloma": "andorra|santa coloma",
+"sk rapid": "austria|rapid"
+},
+"Soccer/UEFA Conference League": {
+"aris": "greece|aris",
+"aris saloniki": "greece|aris",
+"cluj": "romania|cfr cluj",
+"sabah (mys)": "azerbaijan|sabah",
+"vitesse": "netherlands|vitesse"
+},
+"Soccer/UEFA Conference League Qualifying": {
+"ararat": "armenia|ararat",
+"ararat (arm)": "armenia|ararat",
+"bohemians 1905": "czech-republic|bohemians 1905",
+"bohemians 1905 prag": "czech-republic|bohemians 1905",
+"bohemians 1905 praha": "czech-republic|bohemians 1905",
+"bohemians prag 1905": "czech-republic|bohemians 1905",
+"bohemians praha 1905": "czech-republic|bohemians 1905",
+"club bruges": "belgium|brugge",
+"club brugge": "belgium|brugge",
+"cska sofia": "bulgaria|cska sofia",
+"cska sofia (bul)": "bulgaria|cska sofia",
+"fc ararat": "armenia|ararat",
+"kr": "iceland|kr",
+"sabah (mys)": "azerbaijan|sabah",
+"varda se": "hungary|varda se",
+"vitesse": "netherlands|vitesse"
+},
+"Soccer/UEFA Europa League": {
+"ararat": "armenia|ararat",
+"ararat (arm)": "armenia|ararat",
+"bohemians": "ireland-republic|bohemians",
+"dinamo": "romania|din bucuresti",
+"dinamo city": "albania|dinamo city",
+"europa": "gibraltar|europa",
+"europa fc": "gibraltar|europa",
+"europa fc (gib)": "gibraltar|europa",
+"fc ararat": "armenia|ararat",
+"fc dinamo city": "albania|dinamo city",
+"fc flora": "estonia|flora",
+"fc internazionale milano": "italy|inter",
+"fc nitra": "slovakia|nitra",
+"fc turin": "italy|torino",
+"fk partizani": "albania|partizani tirana",
+"flora": "estonia|flora",
+"gornik zabrze (pol)": "poland|gornik z",
+"g\u00f3rnik zabrze": "poland|gornik z",
+"inter mailand": "italy|inter",
+"inter milan": "italy|inter",
+"nitra": "slovakia|nitra",
+"nitra (svk)": "slovakia|nitra",
+"partizani": "albania|partizani tirana",
+"ranger's": "andorra|rangers",
+"rapid": "austria|rapid",
+"sk rapid": "austria|rapid",
+"vitesse": "netherlands|vitesse"
+},
+"Soccer/UEFA Europa League Qualifying": {
+"aek athen": "greece|aek",
+"aek athens": "greece|aek",
+"apoel": "cyprus|apoel",
+"apoel (cyp)": "cyprus|apoel",
+"apoel nicosia": "cyprus|apoel",
+"bohemians": "ireland-republic|bohemians",
+"club bruges": "belgium|brugge",
+"club brugge": "belgium|brugge",
+"dinamo": "romania|din bucuresti",
+"europa fc": "gibraltar|europa",
+"europa fc (gib)": "gibraltar|europa",
+"fc flora": "estonia|flora",
+"fc minsk (blr)": "belarus|minsk",
+"fc santa coloma": "andorra|santa coloma",
+"fk partizani": "albania|partizani tirana",
+"fk \u017ealgiris": "lithuania|zalgiris",
+"flora": "estonia|flora",
+"hibernians": "malta|hibernians",
+"hibernians (mlt)": "malta|hibernians",
+"hibernians fc": "malta|hibernians",
+"kr": "iceland|kr",
+"minsk": "belarus|minsk",
+"partizani": "albania|partizani tirana",
+"sabah (mys)": "azerbaijan|sabah",
+"santa coloma": "andorra|santa coloma",
+"vikingur": "faroe-islands|vikingur",
+"v\u00edkingur": "faroe-islands|vikingur",
+"zalgiris (ltu)": "lithuania|zalgiris",
+"\u017ealgiris": "lithuania|zalgiris"
+},
+"Soccer/UEFA Intertoto Cup": {
+"bohemians": "ireland-republic|bohemians",
+"fc nitra": "slovakia|nitra",
+"nitra": "slovakia|nitra",
+"nitra (svk)": "slovakia|nitra",
+"rapid": "austria|rapid",
+"sk rapid": "austria|rapid"
+},
+"Soccer/Ukraine top tier": {
+"fc kharkiv": "ukraine|kharkiv",
+"fc kharkiv (ukr)": "ukraine|kharkiv"
+}
+}
+}

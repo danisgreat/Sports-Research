@@ -17,6 +17,7 @@ import json
 import math
 import re
 import sys
+import unicodedata
 from datetime import date, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
@@ -26,6 +27,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 PAR = HERE / "params"
 sys.path.insert(0, str(HERE))
+import colleges  # noqa: E402
 import model as M  # noqa: E402
 
 STATE_DATE = "2026-12-15"   # last game date inside the committed state (known 16 Dec 2026)
@@ -61,6 +63,8 @@ COMP_ALIASES = [
     (r"asian games", "Basketball/Asian Games Men"),
 ]
 STOP = {"fc", "bc", "bk", "kk", "the", "of", "w", "basketball", "club", "team", "and"}
+NBA_NICK = {"cavs": "cavaliers", "sixers": "76ers", "mavs": "mavericks", "wolves": "timberwolves", "blazers": "trail blazers", "dubs": "warriors", "pels": "pelicans", "nugs": "nuggets",
+            "grizz": "grizzlies", "clips": "clippers", "celts": "celtics", "wiz": "wizards", "knickerbockers": "knicks"}
 NBA_ABBR = {"atl": "atlanta", "bkn": "brooklyn", "bos": "boston", "cha": "charlotte", "chi": "chicago",
             "cle": "cleveland", "dal": "dallas", "den": "denver", "det": "detroit", "gs": "golden state",
             "gsw": "golden state", "hou": "houston", "ind": "indiana", "lac": "la clippers", "lal": "los angeles lakers",
@@ -164,6 +168,8 @@ def _replay(as_of: str):
         df["hs"] = df.hs.astype(float)
         df["as_"] = df.as_.astype(float)
         df["neutral"] = df.neutral.astype(int)
+        if "undated" in df:
+            df["undated"] = df.undated.astype(int)
         box = {}
         for g in games:
             for side in ("home", "away"):
@@ -174,6 +180,46 @@ def _replay(as_of: str):
         M.run(df, None, collect=False, rater=raters["slow"])
     last = max((g["date"] for g in games), default=SNAP_DATE)
     return raters, ctx, last
+
+
+@lru_cache(maxsize=1)
+def _joins():
+    """Clubs that changed their name since 1 July 2025 (free/extra_joins.py): {pool: {club: [its names, newest first]}}, {(pool, any of its names): (club, rows by day)}."""
+    f = PAR / "joined_teams.json.gz"
+    if not f.is_file():
+        return {}, {}
+    z = json.loads(gzip.decompress(f.read_bytes()))
+    return z["names"], {(p, n): (c, z["rows"][p][c]) for p, v in z["names"].items() for c, names in v.items() for n in names}
+
+
+@lru_cache(maxsize=64)
+def _old_names(pool):
+    """{name a club gave up before July 2025: the name it plays under}, proven by the club id of the results feed (free/extra_joins.py)."""
+    f = PAR / "joined_teams.json.gz"
+    return json.loads(gzip.decompress(f.read_bytes())).get("old", {}).get(pool, {}) if f.is_file() else {}
+
+
+def use_joined(raters, ctx, pool, names, cut):
+    """Give a renamed side the rating of all its names together (games before `cut`, None: all). Returns a function that puts the context back; the caller restores the ratings."""
+    day, old = None if cut is None else date.fromisoformat(cut).toordinal(), {}
+    for t in names:
+        rows = [r for r in _joins()[1].get((pool, t), (None, []))[1] if day is None or r[0] <= day]
+        if not rows:
+            continue
+        old[t] = ctx.get((pool, t))
+        for k, v in zip(("main", "fast", "slow"), rows[-1][1:4]):
+            raters[k].teams[pool][t] = list(v)
+        v = rows[-1][4]
+        if v is not None:
+            ctx[(pool, t)] = {"last": v[0], "recent": list(v[1]), "road": v[2], "form": v[3], "pace": float("nan") if v[4] is None else v[4], "three": float("nan") if v[5] is None else v[5]}
+
+    def back():
+        for t, v in old.items():
+            if v is None:
+                ctx.pop((pool, t), None)
+            else:
+                ctx[(pool, t)] = v
+    return back
 
 
 def _scaled(p, f):
@@ -194,13 +240,69 @@ def _recent_games(as_of: str):
     return [r for r in _read_recent() if r["date"] < as_of]  # date + 1 day <= as_of
 
 
+_FILLER = {"basket", "basketbol", "baloncesto", "pallacanestro", "basquet", "basquetbol", "bbc", "bball", "sport", "sports", "sporting", "women", "ladies", "damen", "city"}
+_CITY = {x: i for i, names in enumerate((                                      # one city, two names
+    "philly philadelphia", "prague praha", "vienna wien", "moscow moskva", "belgrade beograd", "warsaw warszawa", "cracow krakow", "cologne koln", "munich munchen", "rome roma", "turin torino",
+    "naples napoli", "venice venezia", "florence firenze", "athens athina", "bucharest bucuresti", "lisbon lisboa", "seville sevilla", "kiev kyiv", "gothenburg goteborg", "copenhagen kobenhavn",
+    "antwerp antwerpen", "geneva geneve", "pilsen plzen", "nuremberg nurnberg", "saragossa zaragoza", "piraeus pireas", "salonica thessaloniki", "jerusalem yerushalayim")) for x in names.split()}
+
+
+def _alike(a: str, b: str) -> bool:
+    """One word, two spellings: 'Milan' and 'Milano', 'Fenerbahce' and 'Fenerbahche'. Not a shared beginning such as 'Roma' and 'Romania'."""
+    if a == b or a in _CITY and _CITY[a] == _CITY.get(b):
+        return True
+    if min(len(a), len(b)) < 4 or a[0] != b[0]:
+        return False
+    return (a.startswith(b) or b.startswith(a)) and abs(len(a) - len(b)) <= 2 or min(len(a), len(b)) >= 5 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.87
+
+
+def agrees(q: list[str], ct: list[str], others) -> bool:
+    """May the club with words `ct` be the one asked for with words `q`? Every word of the request that says something must be a word of the club. One exception: a sponsor,
+    when the club's whole name is in the request and no other club on file (`others`: their words) has the extra word. So 'New York Rangers' is not the New York Knicks."""
+    if "".join(q) == "".join(ct):
+        return True
+    says = lambda ws: [w for w in ws if len(w) > 2 and w not in _FILLER]
+    extra = [w for w in says(q) if not any(_alike(w, x) for x in ct)]
+    if not extra:
+        return bool(says(q)) or set(q) <= set(ct)                          # 'KR Basket' says nothing but 'KR'
+    own = says(ct)
+    return bool(own) and all(any(_alike(x, w) for w in q) for x in own) and not any(_alike(w, x) for w in extra for o in others if o != ct for x in o)
+
+
+_FAMILY = _FILLER | {"maccabi", "hapoel", "ironi", "azs", "real", "union", "olimpia", "virtus", "fiatc", "new", "san", "north", "south", "east", "west"}      # words that many clubs share
+
+
+def _same_club(q, name, best, cands, pool) -> bool:
+    """NBA, WNBA and the Australian NBL have fixed names: every word must agree. Elsewhere sponsors come and go: at least one word that names the club must be shared."""
+    if "".join(q) == "".join(norm_tokens(best)):
+        return True
+    if pool.endswith(("/NBA", "/WNBA", "Basketball/NBL")):
+        return agrees(q, norm_tokens(best), [norm_tokens(c) for c in cands])
+    plain = lambda t: norm_tokens("".join(c for c in unicodedata.normalize("NFKD", t.replace("ı", "i").replace("'", "")) if not unicodedata.combining(c)))
+    ct = plain(best)
+    ask = q if name.strip().lower() in FIBA_CODES else plain(name)
+    return any(_alike(w, x) for w in ask if len(w) > 2 and w not in _FAMILY for x in ct) or set(ask) <= set(ct) or "".join(ask) == "".join(ct)
+
+
 def resolve(name: str, pool: str, teams: dict, day: int) -> tuple[str | None, str]:
     if not name:
         return None, "no name"
     cands = teams.get(pool, {})
+    newer = _old_names(pool).get(name)                                     # "Olympiacos" last played under that name in 2008: its rating is kept as Olympiacos Piraeus
+    if newer in cands:
+        return newer, f"matched '{name}' -> '{newer}'"
+    if pool.endswith("Division I Men"):                                    # colleges share most of their words: one strict rule (colleges.py)
+        team, why = colleges.find(name, cands)
+        return team, why if team is None or why == "exact" else f"matched '{name}' -> '{team}'"
+    if pool.endswith("/NBA") and " ".join(norm_tokens(name)) == "los angeles clippers" and "LA Clippers" in cands:
+        return "LA Clippers", f"matched '{name}' -> 'LA Clippers'"          # the history keeps a second, old entry under the long name
     if name in cands:
         return name, "exact"
     q = norm_tokens(name)
+    if pool.endswith("/NBA"):
+        q = norm_tokens(" ".join(NBA_NICK.get(w, w) for w in q))
+        if q[:1] == ["la"] and q[1:] != ["clippers"]:
+            q = ["los", "angeles", *q[1:]]
     if q and q[0] in NBA_ABBR and pool.endswith("/NBA"):
         q = norm_tokens(NBA_ABBR[q[0]]) + q[1:]
     elif len(q) == 1 and q[0] in FIBA_CODES and not pool.endswith(("/NBA", "/WNBA", "Division I Men")):
@@ -212,17 +314,20 @@ def resolve(name: str, pool: str, teams: dict, day: int) -> tuple[str | None, st
         cs = "".join(ct)
         if not ct:
             continue
-        overlap = sum(1 for w in q if w in ct or any(len(w) >= 4 and (x.startswith(w) or w.startswith(x)) for x in ct))
+        # a whole word counts fully, a shared beginning a little less: "Lakers" is not LA Clippers, "Duke" is not the Duquesne Dukes
+        overlap = sum(1 if w in ct else 0.9 if len(w) >= 4 and any(x.startswith(w) or len(x) >= 4 and w.startswith(x) for x in ct) else 0 for w in q)
         cover = overlap / max(len(q), 1)
         joined = 1.0 if (qs and (qs in cs or cs in qs)) else 0.0
         if cover < 0.5 and not joined:
             continue
         active = 1.0 if day - st[4] < 400 else 0.0
-        k = (max(cover, joined), active, -abs(len(ct) - overlap), difflib.SequenceMatcher(None, qs, cs).ratio())
+        k = (max(cover, 0.9 * joined), active, ct[0] == q[0] if q else False, -abs(len(ct) - overlap), difflib.SequenceMatcher(None, qs, cs).ratio())
         if key is None or k > key:
             best, key = c, k
     if best is None:
         return None, "unmatched"
+    if not _same_club(q, name, best, cands, pool):
+        return None, f"a word of '{name}' does not belong to '{best}'"
     return best, f"matched '{name}' -> '{best}'"
 
 
@@ -292,7 +397,9 @@ def distribution(game: dict, as_of: str | None = None) -> dict:
 
     snap = {k: (_copy(r.teams.get(pool, {}).get(hname)), _copy(r.teams.get(pool, {}).get(aname)))
             for k, r in raters.items()}
+    back = use_joined(raters, ctx, pool, (hname, aname), cut)
     _, _, row = M.make_row(raters["main"], ctx, *row_args)
+    back()
     ext = []
     for k in ("fast", "slow"):
         a, b, *_ = raters[k].expect(comp_key, pool, hname, aname, neutral, season)

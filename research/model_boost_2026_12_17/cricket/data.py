@@ -1,11 +1,11 @@
 """Assemble the cricket training tables for the 17 December 2026 model boost (research only).
 
 Source: Cricsheet all_json.zip (https://cricsheet.org/downloads/all_json.zip, Open Data Commons Attribution
-License; copy fetched 16 Dec 2026 20:59 GMT by the gap-fill round and linked into the private raw/ folder).
+License). The copy lives in the private raw/ folder as cricsheet_all_json_YYYY_MM_DD.zip; archive() takes the newest one.
 Ball-by-ball JSON gives every innings' over-by-over runs and wickets, so the TEAM_TOTAL (20 / 50 overs or all out)
 and PERIOD (end of over 6, ODI over 5 and 10) settlements are computed directly from the deliveries.
 
-    python research/model_boost_2026_12_17/cricket/data.py            # builds the private tables
+    python research/model_boost_2026_12_17/cricket/data.py [workers] [output folder] [--overwrite]
 
 Outputs (private, ~/sports_private_data/model_boost_2026_12_17/cricket/):
     innings.parquet   one row per (match, innings 1 or 2) of T20 / IT20 / ODI / ODM / Hundred matches
@@ -29,7 +29,7 @@ import numpy as np
 import pandas as pd
 
 PRIVATE = Path(os.path.expanduser("~/sports_private_data/model_boost_2026_12_17/cricket"))
-ZIP = PRIVATE / "raw" / "cricsheet_all_json_2026_12_16.zip"
+ZIP_NAME = re.compile(r"cricsheet_all_json_\d{4}_\d{2}_\d{2}\.zip")
 TYPES = {"T20", "IT20", "ODI", "ODM"}
 K_T20 = (4, 5, 6, 8, 10, 12, 15)                 # period checkpoints modelled (end of over k)
 K_ODI = (5, 10, 15, 20, 25, 30, 35, 40)
@@ -39,8 +39,8 @@ BOWLER_WICKETS = {"bowled", "caught", "caught and bowled", "lbw", "stumped", "hi
 CLUB = [
     (r"indian premier league", "IPL"), (r"^women's premier league", "WPL"),
     (r"^big bash league", "BBL"), (r"women's big bash", "WBBL"),
-    (r"pakistan super league", "PSL"), (r"caribbean premier league", "CPL"),
-    (r"women's caribbean premier", "WCPL"), (r"international league t20", "ILT20"), (r"^sa20", "SA20"),
+    (r"pakistan super league", "PSL"), (r"women's caribbean premier", "WCPL"),   # before the men's: its name contains the men's
+    (r"caribbean premier league", "CPL"), (r"international league t20", "ILT20"), (r"^sa20", "SA20"),
     (r"hundred men", "Hundred Men"), (r"hundred women", "Hundred Women"),
     (r"blast women", "Blast Women"), (r"(vitality|natwest)? ?t20 blast|vitality blast", "T20 Blast"),
     (r"major league cricket", "MLC"), (r"bangladesh premier league", "BPL"), (r"lanka premier league", "LPL"),
@@ -53,6 +53,16 @@ CLUB = [
     (r"marsh cup|one-day cup \(australia\)|marsh one-day|jlt one-day", "Aus One-Day Cup"),
     (r"rachael heyhoe flint", "RHF Trophy"),
 ]
+
+
+def archive(raw=None) -> Path:
+    """The newest dated Cricsheet archive in the raw folder; a clear error if there is none."""
+    raw = Path(raw) if raw else PRIVATE / "raw"
+    found = sorted(p for p in raw.glob("*.zip") if ZIP_NAME.fullmatch(p.name) and p.stat().st_size > 0) if raw.is_dir() else []
+    if not found:
+        raise FileNotFoundError(f"No Cricsheet archive in {raw}. Expected a file named cricsheet_all_json_YYYY_MM_DD.zip: save "
+                                "https://cricsheet.org/downloads/all_json.zip there under the day it was fetched, then run this again.")
+    return found[-1]
 
 
 def competition(info: dict) -> str:
@@ -211,10 +221,16 @@ def settle(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def build(workers: int = 2):
-    z = zipfile.ZipFile(ZIP)
+def build(workers: int = 2, zip_path=None, out=None, overwrite=False):
+    """Parse the archive (default: the newest one) into innings.parquet and players.parquet in `out` (default: the private store).
+
+    Existing tables are kept unless overwrite is set: the 17 Dec studies are tied to the row order of the stored ones."""
+    path, out = Path(zip_path) if zip_path else archive(), Path(out) if out else PRIVATE
+    if (out / "innings.parquet").exists() and not overwrite:
+        raise FileExistsError(f"{out / 'innings.parquet'} already exists. Give another output folder, or --overwrite to replace it.")
+    z = zipfile.ZipFile(path)
     names = sorted(n for n in z.namelist() if n.endswith(".json"))
-    parts = [(str(ZIP), names[i::workers * 8]) for i in range(workers * 8)]
+    parts = [(str(path), names[i::workers * 8]) for i in range(workers * 8)]
     rows, players = [], []
     with ProcessPoolExecutor(workers) as ex:
         for r, p in ex.map(_chunk, parts):
@@ -225,32 +241,26 @@ def build(workers: int = 2):
     df = settle(df).sort_values(["date", "match_id", "inns"]).reset_index(drop=True)
     pl = pd.DataFrame(players)
     pl["date"] = pd.to_datetime(pl.date)
-    PRIVATE.mkdir(parents=True, exist_ok=True)
-    df.to_parquet(PRIVATE / "innings.parquet")
-    pl.to_parquet(PRIVATE / "players.parquet")
-    h = hashlib.sha256(ZIP.read_bytes()).hexdigest()
+    out.mkdir(parents=True, exist_ok=True)
+    df.to_parquet(out / "innings.parquet")
+    pl.to_parquet(out / "players.parquet")
+    h = hashlib.sha256(path.read_bytes()).hexdigest()
     i1 = df[df.inns.eq(1) & df.valid_total]
     rec = {
         "source": "https://cricsheet.org/downloads/all_json.zip (Open Data Commons Attribution License)",
-        "fetched": "2026-12-16T20:59:23Z (Last-Modified of the copy)", "sha256": h, "json_files": len(names),
+        "archive": path.name, "sha256": h, "json_files": len(names),
         "innings_rows": int(len(df)), "player_rows": int(len(pl)),
         "valid_first_innings": int(len(i1)),
         "by_comp_year": {f"{c}|{y}": int(n) for (c, y), n in
                          Counter(zip(i1.comp, i1.date.dt.year)).items() if n >= 1},
     }
-    (PRIVATE / "receipts.json").write_text(json.dumps(rec, indent=1, sort_keys=True))
+    (out / "receipts.json").write_text(json.dumps(rec, indent=1, sort_keys=True))
     return df, pl
 
 
-if __name__ == "__main__":
-    df, pl = build(int(sys.argv[1]) if len(sys.argv) > 1 else 2)
-    data_rows()
-    print(len(df), len(pl), df[df.inns.eq(1)].valid_total.sum())
-
-
-def data_rows(out=Path(__file__).resolve().parent / "results" / "data_rows.csv"):
+def data_rows(out=Path(__file__).resolve().parent / "results" / "data_rows.csv", src=None):
     """Settled first innings (TEAM_TOTAL) and early-overs rows (both innings) by competition and year."""
-    df = pd.read_parquet(PRIVATE / "innings.parquet")
+    df = pd.read_parquet(Path(src or PRIVATE) / "innings.parquet")
     df["year"] = df.date.dt.year
     yp = np.select([df.fmt.eq("ODI"), df.fmt.eq("HUN")], [df.valid_o10, df.valid_o5], df.valid_o6).astype(bool)
     a = df[df.inns.eq(1) & df.valid_total].groupby(["comp", "year"]).size().rename("first_innings_totals")
@@ -259,3 +269,10 @@ def data_rows(out=Path(__file__).resolve().parent / "results" / "data_rows.csv")
     out.parent.mkdir(exist_ok=True)
     t.to_csv(out, index=False)
     return t
+
+
+if __name__ == "__main__":
+    args = [a for a in sys.argv[1:] if a != "--overwrite"]
+    df, pl = build(int(args[0]) if args else 2, out=args[1] if len(args) > 1 else None, overwrite="--overwrite" in sys.argv)
+    data_rows(*((Path(args[1]) / "data_rows.csv", args[1]) if len(args) > 1 else ()))
+    print(len(df), len(pl), df[df.inns.eq(1)].valid_total.sum())

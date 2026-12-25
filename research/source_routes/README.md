@@ -4,6 +4,20 @@
 
 209 explicit competition/scope rows covering all ten named sports and the OTHER_SPORTS onboarding lane, plus venue weather. [COMPETITION_ROUTES.csv](COMPETITION_ROUTES.csv) gives checked exact URLs, alternates, field tests and limits. [SOURCE_ACCESS_AUDIT.csv](SOURCE_ACCESS_AUDIT.csv) contains 486 exact URL checks of five Anthropic and three OpenAI agent tokens. [CAPTURE_TESTS.csv](CAPTURE_TESTS.csv) records actual retrievals, failures, external raw paths and hashes. Access is a dated observation, not a guarantee of future availability, permission for every URL, or proof of accuracy.
 
+## Wider source search, 23 December 2026
+
+PREGAME_SOURCES.csv now lists **381** sources, PREGAME_SOURCE_REJECTIONS.csv 591 that must not be used, and LIVE_FEEDS.csv 3 feeds. Every new source was opened and gave a real fact. A site whose terms refuse automated reading was left out; where no terms were found, the row says so.
+
+- **[OPEN_YOURSELF.csv](OPEN_YOURSELF.csv)** names 34 pages whose owners refuse automated reading (NHL.com, MLB.com, NFL.com and others). An agent never opens them. The source finder shows them under "open yourself": open the page in your browser and paste the fact into the chat.
+- **Which refusals count (corrected 23 December 2026, after the owner objected that some bans are aimed at bots):**
+  - A rules file that refuses only crawlers (`ClaudeBot`, `anthropic-ai`, `GPTBot`) stops scripts and bulk downloads. It does not stop Claude or ChatGPT opening one page for the owner, if the file permits `Claude-User` or `ChatGPT-User` (SRC-ALT-v3). Such rows read `BLOCKED_FOR_AI` with `RENDERER_ONLY`.
+  - A general copyright clause does not stop anyone reading a fact. Take the fact, never the text, and keep no copy of the page.
+  - Terms that ban automated access, scraping, data mining or AI use cover our agents too, as does a refusal (401, 402, 403, 429, a bot check). Those pages stay in OPEN_YOURSELF.csv. No other reader, proxy, mirror or changed name is used to get in.
+  - StatMuse stays listed, as the owner decided on 23 December 2026. Its terms forbid automated reading, so open it yourself where you can.
+- **COMPETITION_ROUTES.csv:** a site marked `TERMS_REFUSE` stays as a record only.
+- **Weather:** a national weather service comes after the worldwide ones and names its country.
+- **Where to look first, by competition:** [Soccer](where_to_look/SOCCER.md); [Basketball, American football, baseball](where_to_look/BASKETBALL_AMERICAN_FOOTBALL_BASEBALL.md); [Ice hockey, rugby union, rugby league, Australian rules](where_to_look/HOCKEY_RUGBY_AUSTRALIAN_RULES.md); [Cricket and tennis](where_to_look/CRICKET_TENNIS.md); [Weather, grounds, time zones, officials, travel](where_to_look/WEATHER_GROUNDS_TIME_ZONES.md); [Second search](where_to_look/SECOND_SEARCH.md).
+
 ## Live source ladder (SRC-LADDER-v1, owner order 3 December 2026)
 
 `python -m ml source-ladder --sport <sport> --competition <competition>` turns [PREGAME_SOURCES.csv](PREGAME_SOURCES.csv) and [LIVE_FEEDS.csv](LIVE_FEEDS.csv) into the ordered list of live sources for each kind of fact a card needs. Add `--check` to ask every site now, and `--home --away --start --fetch --out <capture folder>` to open them in order until one names both sides (every attempt is logged; a refusal is never worked around). `one-chat prepare` prints the same lists in each game's chat packet.

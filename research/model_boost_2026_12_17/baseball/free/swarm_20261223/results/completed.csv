@@ -1,0 +1,112 @@
+new,old,where,years,games,old_loss,diff,lo,hi
+N,S,all games,2016-26,85800,0.6115,-9e-05,-0.00014,-5e-05
+N,S,all games,2023-26,33879,0.61184,-0.00022,-0.00034,-0.00011
+N,S,MLB,2016-26,25635,0.60914,-0.0,-4e-05,3e-05
+N,S,MLB,2023-26,9889,0.61006,4e-05,-4e-05,0.00011
+N,S,summer,2016-26,48106,0.61224,-0.00017,-0.00026,-9e-05
+N,S,summer,2023-26,19512,0.61189,-0.00038,-0.00057,-0.0002
+N,S,winter,2016-26,12059,0.61352,5e-05,-4e-05,0.00013
+N,S,winter,2023-26,4478,0.61559,-0.00011,-0.00026,4e-05
+N,S,Arizona Fall League,2016-26,914,0.62315,-5e-05,-0.00016,5e-05
+N,S,Arizona Fall League,2023-26,362,0.62188,4e-05,-0.00014,0.00023
+N,S,Australian Baseball League,2016-26,1180,0.61979,0.00029,-0.00023,0.00076
+N,S,Australian Baseball League,2023-26,364,0.62014,-0.00018,-0.00115,0.00081
+N,S,CPBL,2016-26,1356,0.62148,-0.00467,-0.00759,-0.00182
+N,S,CPBL,2023-26,368,0.62068,-0.01732,-0.02707,-0.00705
+N,S,Caribbean Series,2016-26,147,0.60229,-0.0002,-0.00054,0.00015
+N,S,KBO,2016-26,6480,0.61674,-0.00017,-0.00031,-4e-05
+N,S,KBO,2023-26,2880,0.61506,-0.00018,-0.00041,4e-05
+N,S,Liga Mexicana del Pacifico,2016-26,3785,0.60721,-5e-05,-0.0001,0.0
+N,S,Liga Mexicana del Pacifico,2023-26,1390,0.60914,-8e-05,-0.00016,1e-05
+N,S,Liga Venezuela Beisbol Profesional,2016-26,2750,0.61915,-3e-05,-0.00016,0.0001
+N,S,Liga Venezuela Beisbol Profesional,2023-26,1007,0.62135,1e-05,-0.00024,0.00024
+N,S,Liga de Beisbol Dominicano,2016-26,1933,0.61459,0.00019,-0.00015,0.00055
+N,S,Liga de Beisbol Dominicano,2023-26,699,0.62118,-0.0006,-0.00124,1e-05
+N,S,Liga de Beisbol Profesional Roberto Clemente,2016-26,1160,0.60257,0.00013,-6e-05,0.00034
+N,S,Liga de Beisbol Profesional Roberto Clemente,2023-26,503,0.60447,0.00015,-0.00019,0.0005
+N,S,MLB,2016-26,25635,0.60914,-0.0,-4e-05,3e-05
+N,S,MLB,2023-26,9889,0.61006,4e-05,-4e-05,0.00011
+N,S,Mexico LMB,2016-26,9130,0.61043,-1e-05,-7e-05,5e-05
+N,S,Mexico LMB,2023-26,3823,0.61102,-5e-05,-9e-05,-2e-05
+N,S,NPB,2016-26,9493,0.6036,-3e-05,-7e-05,1e-05
+N,S,NPB,2023-26,3505,0.59803,-3e-05,-5e-05,-0.0
+N,S,Triple-A International League,2016-26,12712,0.61371,-3e-05,-6e-05,-1e-05
+N,S,Triple-A International League,2023-26,5938,0.61632,-3e-05,-8e-05,2e-05
+N,S,Triple-A Pacific Coast League,2016-26,8935,0.6165,-1e-05,-5e-05,2e-05
+N,S,Triple-A Pacific Coast League,2023-26,2998,0.61621,-2e-05,-6e-05,2e-05
+N,S,World Baseball Classic,2016-26,190,0.6366,9e-05,-7e-05,0.00025
+N,S,World Baseball Classic,2023-26,108,0.62954,0.00012,-0.00015,0.0004
+N,R,all games,2016-26,85800,0.61142,-1e-05,-2e-05,-0.0
+N,R,all games,2023-26,33879,0.61164,-1e-05,-3e-05,0.0
+N,R,MLB,2016-26,25635,0.60913,0.0,0.0,0.0
+N,R,MLB,2023-26,9889,0.6101,0.0,0.0,0.0
+N,R,summer,2016-26,48106,0.61209,-2e-05,-4e-05,-1e-05
+N,R,summer,2023-26,19512,0.61153,-3e-05,-6e-05,0.0
+N,R,winter,2016-26,12059,0.61356,-0.0,-1e-05,0.0
+N,R,winter,2023-26,4478,0.61548,-0.0,-1e-05,0.0
+N,R,Arizona Fall League,2016-26,914,0.6231,-0.0,-1e-05,1e-05
+N,R,Arizona Fall League,2023-26,362,0.62192,-0.0,-0.0,0.0
+N,R,Australian Baseball League,2016-26,1180,0.62009,-1e-05,-2e-05,0.0
+N,R,Australian Baseball League,2023-26,364,0.61996,0.0,-0.0,0.0
+N,R,CPBL,2016-26,1356,0.61682,-0.0,-0.0,0.0
+N,R,CPBL,2023-26,368,0.60341,0.0,0.0,0.0
+N,R,Caribbean Series,2016-26,147,0.60209,-0.0,-2e-05,1e-05
+N,R,KBO,2016-26,6480,0.61674,-0.00017,-0.00029,-5e-05
+N,R,KBO,2023-26,2880,0.61505,-0.00017,-0.00038,4e-05
+N,R,Liga Mexicana del Pacifico,2016-26,3785,0.60716,-0.0,-1e-05,0.0
+N,R,Liga Mexicana del Pacifico,2023-26,1390,0.60906,-0.0,-0.0,0.0
+N,R,Liga Venezuela Beisbol Profesional,2016-26,2750,0.61913,-0.0,-2e-05,1e-05
+N,R,Liga Venezuela Beisbol Profesional,2023-26,1007,0.62136,-0.0,-2e-05,1e-05
+N,R,Liga de Beisbol Dominicano,2016-26,1933,0.61478,-0.0,-1e-05,1e-05
+N,R,Liga de Beisbol Dominicano,2023-26,699,0.62058,-0.0,-0.0,0.0
+N,R,Liga de Beisbol Profesional Roberto Clemente,2016-26,1160,0.60271,-0.0,-1e-05,0.0
+N,R,Liga de Beisbol Profesional Roberto Clemente,2023-26,503,0.60462,0.0,-0.0,0.0
+N,R,MLB,2016-26,25635,0.60913,0.0,0.0,0.0
+N,R,MLB,2023-26,9889,0.6101,0.0,0.0,0.0
+N,R,Mexico LMB,2016-26,9130,0.61042,0.0,0.0,0.0
+N,R,Mexico LMB,2023-26,3823,0.61097,0.0,0.0,0.0
+N,R,NPB,2016-26,9493,0.60357,0.0,0.0,0.0
+N,R,NPB,2023-26,3505,0.598,0.0,0.0,0.0
+N,R,Triple-A International League,2016-26,12712,0.61367,0.0,0.0,0.0
+N,R,Triple-A International League,2023-26,5938,0.61629,0.0,0.0,0.0
+N,R,Triple-A Pacific Coast League,2016-26,8935,0.61648,0.0,0.0,0.0
+N,R,Triple-A Pacific Coast League,2023-26,2998,0.61619,0.0,0.0,0.0
+N,R,World Baseball Classic,2016-26,190,0.63666,3e-05,0.0,5e-05
+N,R,World Baseball Classic,2023-26,108,0.62966,-1e-05,-1e-05,0.0
+R,S,all games,2016-26,85800,0.6115,-8e-05,-0.00013,-3e-05
+R,S,all games,2023-26,33879,0.61184,-0.00021,-0.00032,-0.0001
+R,S,MLB,2016-26,25635,0.60914,-0.0,-4e-05,3e-05
+R,S,MLB,2023-26,9889,0.61006,4e-05,-4e-05,0.00011
+R,S,summer,2016-26,48106,0.61224,-0.00015,-0.00023,-7e-05
+R,S,summer,2023-26,19512,0.61189,-0.00035,-0.00054,-0.00017
+R,S,winter,2016-26,12059,0.61352,5e-05,-4e-05,0.00014
+R,S,winter,2023-26,4478,0.61559,-0.00011,-0.00026,4e-05
+R,S,Arizona Fall League,2016-26,914,0.62315,-5e-05,-0.00016,5e-05
+R,S,Arizona Fall League,2023-26,362,0.62188,4e-05,-0.00014,0.00023
+R,S,Australian Baseball League,2016-26,1180,0.61979,0.0003,-0.00022,0.00077
+R,S,Australian Baseball League,2023-26,364,0.62014,-0.00018,-0.00115,0.00081
+R,S,CPBL,2016-26,1356,0.62148,-0.00467,-0.00759,-0.00182
+R,S,CPBL,2023-26,368,0.62068,-0.01732,-0.02707,-0.00705
+R,S,Caribbean Series,2016-26,147,0.60229,-0.0002,-0.00054,0.00015
+R,S,KBO,2016-26,6480,0.61674,-0.0,-6e-05,5e-05
+R,S,KBO,2023-26,2880,0.61506,-1e-05,-9e-05,7e-05
+R,S,Liga Mexicana del Pacifico,2016-26,3785,0.60721,-5e-05,-0.0001,0.0
+R,S,Liga Mexicana del Pacifico,2023-26,1390,0.60914,-8e-05,-0.00016,1e-05
+R,S,Liga Venezuela Beisbol Profesional,2016-26,2750,0.61915,-2e-05,-0.00017,0.00012
+R,S,Liga Venezuela Beisbol Profesional,2023-26,1007,0.62135,1e-05,-0.00024,0.00026
+R,S,Liga de Beisbol Dominicano,2016-26,1933,0.61459,0.00019,-0.00015,0.00055
+R,S,Liga de Beisbol Dominicano,2023-26,699,0.62118,-0.0006,-0.00124,1e-05
+R,S,Liga de Beisbol Profesional Roberto Clemente,2016-26,1160,0.60257,0.00014,-6e-05,0.00034
+R,S,Liga de Beisbol Profesional Roberto Clemente,2023-26,503,0.60447,0.00015,-0.00019,0.0005
+R,S,MLB,2016-26,25635,0.60914,-0.0,-4e-05,3e-05
+R,S,MLB,2023-26,9889,0.61006,4e-05,-4e-05,0.00011
+R,S,Mexico LMB,2016-26,9130,0.61043,-1e-05,-7e-05,5e-05
+R,S,Mexico LMB,2023-26,3823,0.61102,-5e-05,-9e-05,-2e-05
+R,S,NPB,2016-26,9493,0.6036,-3e-05,-7e-05,1e-05
+R,S,NPB,2023-26,3505,0.59803,-3e-05,-5e-05,-0.0
+R,S,Triple-A International League,2016-26,12712,0.61371,-3e-05,-6e-05,-1e-05
+R,S,Triple-A International League,2023-26,5938,0.61632,-3e-05,-8e-05,2e-05
+R,S,Triple-A Pacific Coast League,2016-26,8935,0.6165,-1e-05,-5e-05,2e-05
+R,S,Triple-A Pacific Coast League,2023-26,2998,0.61621,-2e-05,-6e-05,2e-05
+R,S,World Baseball Classic,2016-26,190,0.6366,6e-05,-0.0001,0.00023
+R,S,World Baseball Classic,2023-26,108,0.62954,0.00012,-0.00015,0.0004

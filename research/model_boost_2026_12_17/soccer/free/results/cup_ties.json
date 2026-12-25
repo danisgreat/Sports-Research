@@ -1,0 +1,21 @@
+{
+ "fh": {
+  "same division": false,
+  "across divisions": true,
+  "one side without a league on file": true,
+  "both sides without a league on file": false
+ },
+ "ft": {
+  "same division": true,
+  "across divisions": true,
+  "one side without a league on file": true,
+  "both sides without a league on file": false
+ },
+ "corners": {
+  "same division": false,
+  "across divisions": false,
+  "one side without a league on file": false,
+  "both sides without a league on file": false,
+  "corners of cups without goals": false
+ }
+}

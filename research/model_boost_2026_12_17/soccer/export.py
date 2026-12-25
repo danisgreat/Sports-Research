@@ -48,7 +48,7 @@ def state_tables(g: pd.DataFrame, P: M.Params, active_since="2016-01-01"):
         alln = names.loc[k, "names"] if names is not None and k in names.index else nm
         r = dict(key=k, name=nm, names=alln, pool=k.split("|", 1)[0], att=round(st["att"][i], 5),
                  dfn=round(st["dfn"][i], 5), fht=round(st["fht"][i], 5), catt=round(st["catt"][i], 5),
-                 cdef=round(st["cdef"][i], 5), ng=st["ng"][i], cng=st["cng"][i], last=int(st["last"][i]),
+                 cdef=round(st["cdef"][i], 5), ng=st["ng"][i], cng=st["cng"][i], last=int(st["last"][i]), last_by=int(st["und"][i]),
                  last_comp=last_comp.get(k, ""), comps=comps_of.get(k, ""))
         for q, f in enumerate(M.FORM):
             v = st["form"][i][q]

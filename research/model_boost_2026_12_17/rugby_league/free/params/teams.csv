@@ -1,0 +1,393 @@
+pool,key,names,last_day
+FR_ELITE1,115,Pia Donkeys,739969
+FR_ELITE1,176,Carcassonne,739969
+FR_ELITE1,279,Limoux Grizzlies,739970
+FR_ELITE1,790,Saint-Gaudens Bears,739970
+FR_ELITE1,FR:albi,Albi|FR:albi,739970
+FR_ELITE1,FR:avignon,Avignon|FR:avignon,739969
+FR_ELITE1,FR:baho,Baho|FR:baho,735733
+FR_ELITE1,FR:lescure-arthes,FR:lescure arthes|Lescure-Arthès,735732
+FR_ELITE1,FR:lezignan,FR:lezignan|Lézignan Sangliers,739962
+FR_ELITE1,FR:palau,FR:palau|Palau Broncos,737925
+FR_ELITE1,FR:saint-esteve-xiii-catalan,FR:saint esteve xiii catalan|Saint-Estève XIII Catalan,739970
+FR_ELITE1,FR:toulouse-jules-julien,FR:toulouse jules julien|Toulouse Jules-Julien,736169
+FR_ELITE1,FR:toulouse-olympique-broncos,FR:toulouse olympique broncos|Toulouse Olympique Broncos,739970
+FR_ELITE1,FR:villefranche,FR:villefranche|Villefranche XIII Aveyron,739969
+FR_ELITE1,FR:villeneuve,FR:villeneuve|Villeneuve Leopards,739970
+FR_ELITE1,toulouse-olympique,Toulouse Olympique|toulouse olympique,735759
+INTL,1002,India,738437
+INTL,1003,Peru,737855
+INTL,1004,Nigeria,739578
+INTL,1005,Ghana,739578
+INTL,1006,Cameroon,738430
+INTL,1023,Bulgaria,738786
+INTL,1024,Argentina,739221
+INTL,1025,Brazil,739220
+INTL,1063,Canterbury Bulls,737357
+INTL,1139,France,736749
+INTL,1142,Italy,736749
+INTL,1166,Montenegro,738933
+INTL,1181,Kenya,738859
+INTL,119,Italy,739913
+INTL,1226,North Macedonia,738934
+INTL,1272,Albania,739227
+INTL,139,Serbia,739913
+INTL,1414,Singapore,739584
+INTL,1421,Asian Dragons,738410
+INTL,1476,ASEAN,738437
+INTL,180,Netherlands,739913
+INTL,181,Japan,739941
+INTL,204,Canada,739899
+INTL,205,Morocco,739304
+INTL,289,Jamaica,739899
+INTL,31,New Zealand,739935
+INTL,421,PNG PM XIII,739536
+INTL,47,Australia,739935
+INTL,472,Philippines,739941
+INTL,473,Thailand,738940
+INTL,475,Denmark,736560
+INTL,476,Malta,739899
+INTL,48,Great Britain,737379
+INTL,482,Hungary,736980
+INTL,483,Greece,739906
+INTL,53,France,739921
+INTL,54,Ireland,739920
+INTL,55,Scotland,739913
+INTL,56,South Africa,739564
+INTL,561,Ukraine,739910
+INTL,60,England,739919
+INTL,61,Papua New Guinea,739919
+INTL,65,Fiji,739920
+INTL,66,Tonga,739927
+INTL,67,Wales,739920
+INTL,77,Russia,738069
+INTL,78,Lebanon,739921
+INTL,79,Cook Islands,739920
+INTL,80,Samoa,739928
+INTL,81,NZ Maori,734061
+INTL,84,England Knights|English League,734804
+INTL,856,Aus PM XIII,739536
+INTL,872,Vanuatu,736980
+INTL,873,Solomon Is,736980
+INTL,874,Niue,739559
+INTL,877,Germany,739906
+INTL,879,Czech Republic,739920
+INTL,88,USA,739906
+INTL,881,Portugal,734899
+INTL,882,Latvia,735727
+INTL,883,Spain,738415
+INTL,884,Belgium,736210
+INTL,885,Norway,739920
+INTL,886,Sweden,737344
+INTL,887,Latin Heat,737358
+INTL,888,Bosnia-Herz.,737947
+INTL,889,Chile,739221
+INTL,890,El Salvador,738437
+INTL,891,Hong Kong,739584
+INTL,963,Uruguay,737849
+INTL,965,Poland,739550
+INTL,966,Türkiye,738423
+INTL,967,Burundi,736813
+INTL,968,DR Congo,736813
+INTL,979,Colombia,738486
+INTL,980,Catalonia,733963
+INTL,985,Tonga Invitational,737365
+NRL,brisbane-broncos,Brisbane|brisbane broncos,739862
+NRL,canberra-raiders,Canberra|canberra raiders,739864
+NRL,canterbury-bankstown-bulldogs,Bulldogs|Canterbury|bulldogs|canterbury bankstown bulldogs|canterbury bulldogs,739862
+NRL,cronulla-sutherland-sharks,Cronulla|Sharks|cronulla|cronulla sutherland sharks|sharks,739878
+NRL,dolphins,Dolphins|dolphins,739884
+NRL,gold-coast-titans,Gold Coast|gold coast titans,739863
+NRL,manly-warringah-sea-eagles,Manly|Northern Eagles|manly warringah sea eagles|northern eagles,739864
+NRL,melbourne-storm,Melbourne|melbourne|melbourne storm,739864
+NRL,newcastle-knights,Newcastle|newcastle knights,739893
+NRL,north-queensland-cowboys,North Qld|north queensland cowboys,739871
+NRL,parramatta-eels,Parramatta|parramatta eels,739865
+NRL,penrith-panthers,Penrith|penrith panthers,739886
+NRL,south-sydney-rabbitohs,South Sydney|south sydney rabbitohs,739870
+NRL,st-george-illawarra-dragons,St Geo Illa|St George|st george dragons|st george illawarra dragons,739865
+NRL,sydney-roosters,Sydney|Sydney City|sydney city|sydney roosters,739893
+NRL,warriors,Auckland|New Zealand|Warriors|auckland|new zealand warriors|warriors,739879
+NRL,wests-tigers,Balmain|Western Suburbs|Wests Tigers|balmain tigers|western suburbs magpies|wests tigers,739865
+NRLW,brisbane-broncos-w,Brisbane|brisbane broncos w,739893
+NRLW,canberra-raiders-w,Canberra|canberra raiders w,739885
+NRLW,canterbury-bankstown-bulldogs-w,Canterbury|canterbury bankstown bulldogs w,739869
+NRLW,cronulla-sutherland-sharks-w,Cronulla|cronulla sutherland sharks w,739871
+NRLW,gold-coast-titans-w,Gold Coast|gold coast titans w,739886
+NRLW,newcastle-knights-w,Newcastle|newcastle knights w,739878
+NRLW,north-qld-cowboys-cowgirls-w,North QLD|north qld cowboys cowgirls w,739871
+NRLW,parramatta-eels-w,Parramatta|parramatta eels w,739871
+NRLW,st-george-illawarra-dragons-w,St Geo Illa|st george illawarra dragons w,739871
+NRLW,sydney-roosters-w,Sydney|sydney roosters w,739893
+NRLW,warriors-w,Warriors|warriors w,739872
+NRLW,wests-tigers-w,Wests Tigers|wests tigers w,739877
+NSW_CUP,auckland-city-vulcans,Auckland Vulcans|auckland city vulcans,735125
+NSW_CUP,balmain-ryde-eastwood,Balmain-Ryde|balmain ryde eastwood,734776
+NSW_CUP,blacktown-workers,Blacktown|blacktown workers,739129
+NSW_CUP,canberra-raiders-reserves,Canberra|canberra raiders reserves,739850
+NSW_CUP,canterbury-bulldogs-reserves,Bulldogs|Canterbury|canterbury bulldogs reserves,739857
+NSW_CUP,central-coast-centurions,Central Coast|central coast centurions,734391
+NSW_CUP,cronulla-sutherland-sharks-r,Cronulla|cronulla sutherland sharks r,735475
+NSW_CUP,illawarra-cutters,Illawarra|illawarra cutters,736232
+NSW_CUP,illawarra-rlfc,Illawarra|illawarra rlfc,736582
+NSW_CUP,manly-warringah-sea-eagles-r,Manly|manly warringah sea eagles r,739857
+NSW_CUP,melbourne-storm-r,Melbourne|melbourne storm r,739857
+NSW_CUP,mount-pritchard-mounties-reserves,Mount Pritchard|mount pritchard mounties reserves,738395
+NSW_CUP,newcastle-knights-reserves,Newcastle|newcastle knights reserves,739878
+NSW_CUP,newtown-jets-reserves,Newtown|newtown jets reserves,739885
+NSW_CUP,north-sydney-bears-reserves,Norths|north sydney bears reserves,739871
+NSW_CUP,parramatta-eels-reserves,Parramatta|parramatta eels reserves,739858
+NSW_CUP,penrith-panthers-reserves,Penrith|penrith panthers reserves,739885
+NSW_CUP,shellharbour-dragons,Shellharbour|shellharbour dragons,734019
+NSW_CUP,south-sydney-rabbitohs-reserves,Souths|south sydney rabbitohs reserves,739857
+NSW_CUP,st-george-illawarra-dragons-reserves,St Geo Illa|St George|st george illawarra dragons reserves,739857
+NSW_CUP,sydney-roosters-r,Sydney|Sydney City|sydney roosters r,739851
+NSW_CUP,warriors-r,Warriors|warriors r,739864
+NSW_CUP,wentworthville-magpies,Wentworthville|wentworthville magpies,737331
+NSW_CUP,western-suburbs-magpies-reserves,Wests|western suburbs magpies reserves,739857
+NSW_CUP,wests-tigers-reserves,Wests Tigers|wests tigers reserves,735133
+NSW_CUP,windsor-wolves,Windsor|windsor wolves,735147
+NSW_CUP,wyong-roos,Wyong|wyong roos,736946
+ORIGIN,27,QLD,739805
+ORIGIN,28,NSW,739805
+QLD_CUP,brisbane-tigers,Brisbane|brisbane tigers,739864
+QLD_CUP,burleigh-bears,Burleigh|burleigh bears,739879
+QLD_CUP,central-comets,Central Comets|central comets,734383
+QLD_CUP,central-queensland-capras,Central QLD|central queensland capras,739878
+QLD_CUP,easts-tigers,Easts|easts tigers,737499
+QLD_CUP,ipswich-jets,Ipswich|ipswich jets,739872
+QLD_CUP,mackay-cutters,Mackay|mackay cutters,739865
+QLD_CUP,northern-pride,Northern|northern pride,739857
+QLD_CUP,norths-devils,Norths|norths devils,739857
+QLD_CUP,papua-new-guinea-hunters,PNG|papua new guinea hunters,739857
+QLD_CUP,redcliffe-qrl,Redcliffe|redcliffe qrl,739885
+QLD_CUP,souths-logan-magpies,Souths Logan|souths logan magpies,739851
+QLD_CUP,sunshine-coast,Sunshine Coast|sunshine coast,735111
+QLD_CUP,sunshine-coast-falcons,Sunshine Coast|sunshine coast falcons,739885
+QLD_CUP,townsville-blackhawks,Townsville|townsville blackhawks,739871
+QLD_CUP,tweed-seagulls,Tweed|tweed seagulls,739857
+QLD_CUP,western-clydesdales,Western|western clydesdales,739858
+QLD_CUP,wynnum-manly,Wynnum-Manly|wynnum manly,739858
+UK,1027,Bedford Tigers,739641
+UK,1028,Ashton Bears,738576
+UK,115,Pia Donkeys,734657
+UK,118,Lézignan Sangliers,734587
+UK,122,Wath Brow Hornets,738591
+UK,1225,Hunslet ARLFC,739641
+UK,1339,Mirfield Spartans,739641
+UK,137,Bradford Dudley Hill|Dudley Hill,734587
+UK,147,Lock Lane,739653
+UK,149,Ovenden,733838
+UK,151,West Hull,739641
+UK,156,Thatto Heath Crusaders,739641
+UK,157,Heworth,739640
+UK,158,Wigan St Patricks,737128
+UK,160,Crosfields,739277
+UK,161,Kells,736769
+UK,163,Egremont Rangers,736386
+UK,164,Leigh East,734965
+UK,167,West Bowling,739277
+UK,176,Carcassonne,734965
+UK,182,Pilkington Recreation,736778
+UK,189,East Leeds,735658
+UK,191,Askam,736749
+UK,193,Oulton Raiders,736750
+UK,196,Wigan St Judes,739640
+UK,198,Thornhill Trojans,738185
+UK,272,Sporting Olympique Avignon XIII,734656
+UK,279,Limoux Grizzlies,733879
+UK,280,Siddal ARLFC,739277
+UK,281,East Hull,734587
+UK,282,Sharlston Rovers,734586
+UK,285,Featherstone Lions,737149
+UK,287,Leigh Miners Rangers,738184
+UK,300,Normanton,736770
+UK,310,Blackbrook,739641
+UK,336,Skirlaugh,735665
+UK,337,Wigan Rose Bridge,738577
+UK,339,Rochdale Mayfield,739277
+UK,396,Midlands,738185
+UK,477,Ince Rose Bridge,739640
+UK,478,Myton Warriors,736750
+UK,481,Hunslet Club Parkside|Hunslet Old Boys,738213
+UK,554,British Army,737478
+UK,568,Aberavon Fighting Irish,739641
+UK,594,Blackwood Bulldogs,733838
+UK,636,Dewsbury Moor,739276
+UK,638,Distington,737128
+UK,640,Drighlington,733838
+UK,664,Fryston Warriors,736385
+UK,680,Haydock,737128
+UK,687,Hull Dockers,738577
+UK,700,Hunslet Warriors,734587
+UK,719,Leeds Met University,734202
+UK,728,London Chargers,739641
+UK,738,Milford Marlins,735308
+UK,749,Northumbria University,734202
+UK,757,Orrell St James,739641
+UK,775,Royal Navy,739277
+UK,794,Stanningley,739640
+UK,809,Underbank Rangers,737478
+UK,826,Warrington Wizards,734202
+UK,827,Waterhead,739641
+UK,840,Widnes West Bank,735665
+UK,847,York Acorn,739290
+UK,862,Wests Warriors,739641
+UK,906,Hammersmith Hills Hoists,739640
+UK,barrow-raiders,Barrow|Barrow Border Raiders|Barrow Raiders|barrow border raiders|barrow raiders,739879
+UK,batley-bulldogs,Batley|Batley Bulldogs|batley bulldogs,739865
+UK,blackpool-panthers,Blackpool|Blackpool Panthers|blackpool panthers,734034
+UK,bradford-bulls,Bradford|Bradford Bulls|bradford bulls,739869
+UK,castleford-tigers,Castleford|Castleford Tigers|castleford tigers,739871
+UK,catalans-dragons,Catalans|Catalans Dragons|catalans dragons,739870
+UK,celtic-crusaders,Celtic|Celtic Crusaders|Crusaders RL|celtic 2000|celtic crusaders,734389
+UK,cornwall-rlfc,Cornwall|Cornwall RLFC|cornwall rlfc,739340
+UK,coventry-bears,Coventry Bears|coventry bears,738045
+UK,dewsbury-rams,Dewsbury|Dewsbury Rams|dewsbury rams,739857
+UK,doncaster-rlfc,Doncaster|Doncaster Dragons|Doncaster Lakers|Doncaster RLFC|doncaster dragons|doncaster lakers|doncaster rlfc,739893
+UK,featherstone-rovers,Featherstone R.|Featherstone Rovers|featherstone rovers,739513
+UK,gateshead-thunder,Gateshead|Gateshead Thunder|gateshead thunder,735497
+UK,gloucestershire-all-golds,Gloucestershire|Gloucestershire All Golds|gloucestershire all golds,736589
+UK,goole-vikings,Goole|Goole Vikings|goole vikings,739857
+UK,halifax-panthers,Halifax|Halifax Blue Sox|Halifax Panthers|Halifax RLFC|halifax blue sox|halifax panthers|halifax rlfc,739858
+UK,hemel-stags,Hemel|Hemel Stags|hemel stags,736960
+UK,huddersfield-giants,Huddersfield|Huddersfield Giants|Huddersfield Sheffield Giants|huddersfield giants|huddersfield sheffield,739871
+UK,hull-fc,Hull FC|Hull Sharks|hull fc|hull sharks,739870
+UK,hull-kingston-rovers,Hull KR|Hull Kingston Rovers|hull kingston rovers,739878
+UK,hunslet-rlfc,Hunslet|Hunslet Hawks|Hunslet RLFC|hunslet hawks|hunslet rlfc,739851
+UK,keighley-cougars,Keighley|Keighley Cougars|keighley cougars,739858
+UK,leeds-rhinos,Leeds|Leeds Rhinos|leeds rhinos,739884
+UK,leigh-leopards,Leigh|Leigh Centurions|Leigh Leopards|leigh centurions|leigh leopards,739877
+UK,london-broncos,Harlequins RL|London|London Broncos|harlequins|london broncos,739893
+UK,london-skolars,London|London Skolars|london skolars,738759
+UK,midlands-hurricanes,Birmingham|Birmingham Hurricanes|midlands hurricanes,739872
+UK,newcastle-thunder,Newcastle|Newcastle Thunder|newcastle thunder,739885
+UK,north-wales-crusaders,North Wales|North Wales Crusaders|north wales crusaders,739858
+UK,oldham,Oldham|oldham,739886
+UK,oxford-rugby-league,Oxford RLFC|oxford rugby league,736589
+UK,rochdale-hornets,Rochdale H.|Rochdale Hornets|rochdale hornets,739858
+UK,salford-red-devils,Salford|Salford City Reds|Salford RLFC|Salford Red Devils|Salford Reds|salford city reds|salford red devils|salford reds|salford rlfc,739858
+UK,sheffield-eagles,Sheffield|Sheffield Eagles|sheffield eagles,739872
+UK,south-wales-ironmen,South Wales Ironmen|south wales ironmen,736588
+UK,south-wales-scorpions,South Wales|South Wales Scorpions|south wales scorpions,736217
+UK,st-helens,St Helens|st helens,739870
+UK,swinton-lions,Swinton|Swinton Lions|swinton lions,739864
+UK,toronto-wolfpack,Toronto Wolfpack|toronto wolfpack,737495
+UK,toulouse-olympique,Toulouse|Toulouse Olympique|toulouse olympique,739870
+UK,wakefield-trinity,Wakefield T.|Wakefield Trinity|Wakefield Trinity Wildcats|wakefield trinity|wakefield trinity wildcats,739892
+UK,warrington-wolves,Warrington|Warrington Wolves|warrington wolves,739892
+UK,west-wales-raiders,West Wales Raiders|west wales raiders,738395
+UK,whitehaven-rlfc,Whitehaven|Whitehaven RLFC|Whitehaven Warriors|whitehaven rlfc|whitehaven warriors,739864
+UK,widnes-vikings,Widnes|Widnes Vikings|widnes vikings,739879
+UK,wigan-warriors,Wigan Warriors|wigan warriors,739885
+UK,workington-town,Workington|Workington Town|workington town,739858
+UK,york-knights,York|York City|York City Knights|York Knights|york city knights|york knights,739869
+W_INTL,1134,Australia,739935
+W_INTL,1135,Canada,739822
+W_INTL,1136,Cook Islands,739899
+W_INTL,1137,England,739919
+W_INTL,1138,Fiji,739928
+W_INTL,1139,France,739920
+W_INTL,1142,Italy,739528
+W_INTL,1143,New Zealand,739935
+W_INTL,1144,Niue,737736
+W_INTL,1145,NZ Maori,736637
+W_INTL,1147,Papua New Guinea,739920
+W_INTL,1149,Samoa,739927
+W_INTL,1150,Serbia,739059
+W_INTL,1152,Tonga,739899
+W_INTL,1153,Türkiye,738484
+W_INTL,1154,Wales,739921
+W_INTL,1158,Ireland,739550
+W_INTL,1160,Greece,739906
+W_INTL,1161,Brazil,738468
+W_INTL,1162,Argentina,737023
+W_INTL,1167,USA,739674
+W_INTL,1176,Aus PM XIII,737343
+W_INTL,1202,Philippines,739914
+W_INTL,1203,Malta,739914
+W_INTL,1245,Lebanon,739885
+W_INTL,1286,Jamaica,739906
+W_INTL,1289,Ghana,739578
+W_INTL,1290,Nigeria,739829
+W_INTL,1293,Netherlands,739906
+W_INTL,1294,Uganda,739024
+W_INTL,1295,Kenya,739151
+W_INTL,1379,Scotland,739906
+W_INTL,1475,Fiji PM XIII,737343
+W_ORIGIN,1131,NSW,739764
+W_ORIGIN,1132,QLD,739764
+W_SL,1190,Castleford Tigers,738647
+W_SL,1191,Featherstone Rovers,739359
+W_SL,1192,Warrington Wolves,738255
+W_SL,1193,Barrow Raiders,738633
+W_SL,1194,Bradford Bulls,738961
+W_SL,1195,Leigh Miners Rangers,738248
+W_SL,1197,British Army,738241
+W_SL,1198,Hull FC,738248
+W_SL,1199,Oulton Raidettes,738633
+W_SL,1201,Dewsbury Moor,738241
+W_SL,1235,Salford Red Devils,738983
+W_SL,1236,London Broncos,739367
+W_SL,1237,Cardiff Demons,739368
+W_SL,1238,Hull Kingston Rovers,738968
+W_SL,1239,Leigh Leopards,738968
+W_SL,1303,Sheffield Eagles,739353
+W_SL,1430,Catalans Dragons,739725
+W_SL,barrow-raiders-womens,Barrow Raiders|barrow raiders womens,739871
+W_SL,bradford-bulls-womens,Bradford Bulls|bradford bulls womens,738054
+W_SL,cardiff-demons-w,Cardiff Demons|cardiff demons w,739731
+W_SL,castleford-tigers-womens,Castleford Tigers|castleford tigers womens,738059
+W_SL,featherstone-rovers-womens,Featherstone Rovers|featherstone rovers womens,739871
+W_SL,huddersfield-giants-womens,Huddersfield Giants|huddersfield giants womens,739871
+W_SL,leeds-rhinos-womens,Leeds Rhinos|leeds rhinos womens,739877
+W_SL,leigh-leopards-w,Leigh Leopards|leigh leopards w,739886
+W_SL,london-broncos-w,London Broncos|london broncos w,739886
+W_SL,st-helens-womens,St Helens|st helens womens,739871
+W_SL,thatto-heath-crusaders-w,Thatto Heath Crusaders|thatto heath crusaders w,736603
+W_SL,wakefield-trinity-womens,Wakefield Trinity|wakefield trinity womens,738047
+W_SL,warrington-wolves-womens,Warrington Wolves|warrington wolves womens,739487
+W_SL,wigan-warriors-womens,Wigan Warriors|wigan warriors womens,739886
+W_SL,york-city-knights-w,York City Knights|york city knights w,738416
+W_SL,york-valkyrie-womens,York Valkyrie|york valkyrie womens,739886
+W_STATE,brisbane-tigers-w,Brisbane|brisbane tigers w,739879
+W_STATE,brothers-ipswich-w,Ipswich|brothers ipswich w,737498
+W_STATE,brothers-penrith-w,Penrith|brothers penrith w,737253
+W_STATE,burleigh-bears-w,Burleigh|burleigh bears w,739885
+W_STATE,cabramatta-two-blues-w,Cabramatta|cabramatta two blues w,737946
+W_STATE,canterbury-bankstown-bulldogs-w,Canterbury|canterbury bankstown bulldogs w,739143
+W_STATE,canterbury-bankstown-bulldogs-wr,Canterbury|canterbury bankstown bulldogs wr,739857
+W_STATE,central-coast-roosters-w,Central Coast|central coast roosters w,739865
+W_STATE,central-queensland-capras-w,Central QLD|central queensland capras w,739857
+W_STATE,crl-newcastle-w,CRL Newcastle|crl newcastle w,737281
+W_STATE,cronulla-sutherland-sharks-w,Cronulla|cronulla sutherland sharks w,738352
+W_STATE,cronulla-sutherland-sharks-wr,Cronulla|cronulla sutherland sharks wr,739857
+W_STATE,eastern-suburbs-tigers-w,Easts|eastern suburbs tigers w,737499
+W_STATE,glebe-dirty-reds-w,Glebe|glebe dirty reds w,737960
+W_STATE,helensburgh-tigers-w,Helensburgh|helensburgh tigers w,737960
+W_STATE,illawarra-steelers-w,Illawarra|illawarra steelers w,739857
+W_STATE,ipswich-jets-w,Ipswich|ipswich jets w,739872
+W_STATE,mackay-cutters-w,Mackay|mackay cutters w,739857
+W_STATE,manly-warringah-sea-eagles-w,Manly|manly warringah sea eagles w,739144
+W_STATE,mounties-w,Mounties|mounties w,739885
+W_STATE,newcastle-knights-wr,Newcastle|newcastle knights wr,739885
+W_STATE,north-queensland-gold-stars-w,North QLD|north queensland gold stars w,738310
+W_STATE,north-sydney-bears-w,North Sydney|north sydney bears w,738633
+W_STATE,northern-pride-w,Northern|northern pride w,739857
+W_STATE,norths-devils-w,Norths|norths devils w,739878
+W_STATE,parramatta-eels-wr,Parramatta|parramatta eels wr,739858
+W_STATE,penrith-panthers-w,Penrith|penrith panthers w,739872
+W_STATE,south-sydney-rabbitohs-w,Souths|south sydney rabbitohs w,739878
+W_STATE,souths-logan-magpies-w,Souths Logan|souths logan magpies w,739885
+W_STATE,st-george-dragons-w,St George|st george dragons w,739858
+W_STATE,st-marys-saints-w,St Marys|st marys saints w,738340
+W_STATE,sunshine-coast-falcons-w,Sunshine Coast|sunshine coast falcons w,739858
+W_STATE,tweed-seagulls-w,Tweed|tweed seagulls w,739857
+W_STATE,valkyries-queensland,Valkyries|valkyries queensland,737933
+W_STATE,valleys-diehards-w,Valleys|valleys diehards w,737947
+W_STATE,wentworthville-magpies-w,Wentworthville|wentworthville magpies w,739857
+W_STATE,western-clydesdales-w,Western|western clydesdales w,739858
+W_STATE,wests-panthers-w,Wests|wests panthers w,738297
+W_STATE,wests-tigers-w,Wests Tigers|wests tigers w,738352
+W_STATE,wests-tigers-wr,Wests Tigers|wests tigers wr,739857
+W_STATE,wynnum-manly-seagulls-w,Wynnum-Manly|wynnum manly seagulls w,739858

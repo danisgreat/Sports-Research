@@ -130,6 +130,15 @@ def canonical_round(value):
     return str(value).strip()
 
 
+def same_match(k, accepted, src, win, rd, sk, stt):
+    """Index in `accepted` of the row that is another list's copy of row k, or -1.  Same winner, at most 16 days apart, and the same
+    set scores; only if no such row exists, the nearest one where a copy is a retirement or an odd score.  (Taking the first of
+    either kind gave the Basel retirement of Fritz-Fils the day of their full match in Paris a week later.)"""
+    ok = [a for a in accepted if src[a] != src[k] and win[a] == win[k] and abs(rd[a] - rd[k]) <= 16]
+    best = [a for a in ok if sk[a] == sk[k]] or [a for a in ok if stt[a] != "OK" or stt[k] != "OK"]
+    return min(best, key=lambda a: abs(rd[a] - rd[k])) if best else -1
+
+
 def level_label(tour, lvl, rnd, src_file):
     lvl = str(lvl)
     q = canonical_round(rnd) in QUALIFYING_ROUNDS
@@ -392,13 +401,7 @@ def build():
         if j - i > 1:
             accepted = []
             for k in range(i, j):
-                hit = -1
-                for a in accepted:
-                    if src[a] == src[k] or win[a] != win[k] or abs(rd[a] - rd[k]) > 16:
-                        continue
-                    if sk[a] == sk[k] or stt[a] != "OK" or stt[k] != "OK":
-                        hit = a
-                        break
+                hit = same_match(k, accepted, src, win, rd, sk, stt)
                 if hit >= 0:
                     keep_mask[k] = False
                     dup_of[k] = hit

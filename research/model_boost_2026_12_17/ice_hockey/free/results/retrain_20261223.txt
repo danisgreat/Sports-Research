@@ -1,0 +1,77 @@
+# Full retrain, 23 December 2026: output of retrain/compare.py, stale.py, final check and score_after.py (log loss per game over 9 contracts; negative = better)
+
+games per version and window are identical; every number is log loss per game over 9 contracts, negative = better
+weights of part B in the final fit {'ADDED': 0.25, 'AHL': 0.5, 'KHL': 1.0, 'NHL': 1.0, 'OTHER FIRST LEAGUES': 0.75}
+
+RETRAIN against SERVED (first 17 leagues)
+  CHOOSE+LATER  ALL                  -0.00009 [-0.00036, +0.00017] (20,232 games)   A -0.00002  B -0.00009
+  CHOOSE+LATER  NHL                  -0.00004 [-0.00033, +0.00025] (3,595 games)   A +0.00000  B -0.00005
+  CHOOSE+LATER  AHL                  +0.00036 [-0.00066, +0.00146] (2,944 games)   A +0.00032  B +0.00041
+  CHOOSE+LATER  KHL                  -0.00062 [-0.00159, +0.00033] (2,072 games)   A -0.00050  B -0.00069
+  CHOOSE+LATER  OTHER FIRST LEAGUES  -0.00013 [-0.00043, +0.00017] (11,621 games)   A -0.00002  B -0.00013
+  CHOOSE        ALL                  -0.00006 [-0.00036, +0.00023] (16,548 games)   A -0.00000  B -0.00007
+  CHOOSE        NHL                  +0.00002 [-0.00027, +0.00031] (2,995 games)   A +0.00005  B +0.00000
+  CHOOSE        AHL                  +0.00026 [-0.00092, +0.00147] (2,514 games)   A +0.00025  B +0.00024
+  CHOOSE        KHL                  -0.00066 [-0.00176, +0.00036] (1,693 games)   A -0.00063  B -0.00066
+  CHOOSE        OTHER FIRST LEAGUES  -0.00006 [-0.00041, +0.00029] (9,346 games)   A +0.00002  B -0.00006
+  LATER         ALL                  -0.00024 [-0.00066, +0.00023] (3,684 games)   A -0.00007  B -0.00022
+  LATER         NHL                  -0.00032 [-0.00126, +0.00056] (600 games)   A -0.00026  B -0.00032
+  LATER         AHL                  +0.00095 [-0.00115, +0.00308] (430 games)   A +0.00075  B +0.00142
+  LATER         KHL                  -0.00042 [-0.00244, +0.00152] (379 games)   A +0.00008  B -0.00079
+  LATER         OTHER FIRST LEAGUES  -0.00041 [-0.00084, +0.00004] (2,275 games)   A -0.00020  B -0.00041
+  families, CHOOSE+LATER: {'winner': '-0.00010 [-0.00063, +0.00044] (20,232 games)', 'margin': '+0.00014 [-0.00025, +0.00051] (20,232 games)', 'total': '-0.00032 [-0.00063, -0.00002] (20,232 games)'}
+
+Derived groups against RETRAIN
+  D1 CHOOSE  98.3% +0.00009 [-0.00004, +0.00021] (29,395 games)  first leagues +0.00002  added +0.00017
+  D1 LATER   95% +0.00018 [-0.00006, +0.00043] (6,194 games)  first leagues +0.00051  added -0.00031
+  D2 CHOOSE  98.3% +0.00000 [-0.00004, +0.00005] (29,395 games)  first leagues +0.00001  added -0.00000
+  D2 LATER   95% +0.00007 [-0.00000, +0.00014] (6,194 games)  first leagues +0.00000  added +0.00017
+  D3 CHOOSE  98.3% +0.00024 [-0.00029, +0.00077] (2,995 games)  first leagues +0.00024
+  D3 LATER   95% +0.00009 [-0.00078, +0.00094] (600 games)  first leagues +0.00009
+
+Leagues with new history against their own level, CHOOSE+LATER (rules for new leagues)
+  Alps Hockey League       on file  1852 | -0.01319 [-0.02185, -0.00400] (785 games) | slope 0.92 [0.86, 0.99] | goals -0.03 (se 0.08) | passes
+  Austria U20              on file  1261 | -0.06952 [-0.08336, -0.05525] (759 games) | slope 0.95 [0.89, 1.01] | goals -0.04 (se 0.09) | passes
+  DEL2                     on file  1989 | -0.01217 [-0.01871, -0.00582] (890 games) | slope 1.01 [0.95, 1.07] | goals +0.06 (se 0.07) | passes
+  HockeyEttan              on file  4322 | -0.05059 [-0.05928, -0.04203] (1,850 games) | slope 0.97 [0.93, 1.01] | goals +0.02 (se 0.06) | passes
+  ICE Hockey League        on file  1996 | -0.02998 [-0.03956, -0.02076] (894 games) | slope 0.99 [0.94, 1.05] | goals +0.00 (se 0.08) | passes
+  Ligue Magnus             on file  1503 | -0.04323 [-0.05623, -0.03044] (679 games) | slope 0.97 [0.91, 1.05] | goals -0.08 (se 0.09) | passes
+  NCAA Division I Men      on file  6046 | -0.03085 [-0.03648, -0.02527] (2,777 games) | slope 0.97 [0.94, 1.00] | goals +0.01 (se 0.04) | passes
+  Norway EHL               on file  1159 | -0.09390 [-0.11114, -0.07609] (527 games) | slope 0.98 [0.90, 1.08] | goals -0.18 (se 0.10) | passes
+  Polish Hockey League     on file  1031 | -0.11413 [-0.13618, -0.09230] (478 games) | slope 0.96 [0.88, 1.05] | goals -0.02 (se 0.12) | passes
+  SDHL Women               on file  1047 | -0.04488 [-0.06002, -0.02928] (484 games) | slope 0.97 [0.90, 1.05] | goals -0.08 (se 0.09) | passes
+  VHL                      on file  4351 | -0.01218 [-0.01631, -0.00809] (2,671 games) | slope 1.03 [0.99, 1.06] | goals -0.05 (se 0.04) | passes
+  all added -0.03486 [-0.03738, -0.03253] (15,357 games) | CHOOSE -0.03351 [-0.03685, -0.03001] (12,847 games) | LATER -0.04175 [-0.05022, -0.03333] (2,510 games) | A alone -0.03489
+
+ratings of the season before, against the league's own level (seasons 2024-25 and 2025-26)
+  Slovakia Tipsport liga   on file  1547 | -0.01339 [-0.01954, -0.00745] (594 games) | slope 1.02 [0.97, 1.08] | goals +0.13 (se 0.09) | passes
+  Swiss League             on file  1223 | -0.03088 [-0.04421, -0.01755] (403 games) | slope 1.01 [0.93, 1.11] | goals +0.21 (se 0.11) | passes
+  Belarus Extraleague      on file  1703 | -0.02478 [-0.03563, -0.01351] (575 games) | slope 0.95 [0.88, 1.02] | goals -0.04 (se 0.10) | passes
+  Czech Maxa liga          on file  1831 | -0.00171 [-0.00855, +0.00537] (624 games) | slope 0.97 [0.91, 1.04] | goals +0.03 (se 0.09) | passes
+{'Slovakia Tipsport liga': passes, 'Swiss League': passes, 'Belarus Extraleague': passes, 'Czech Maxa liga': passes}
+
+written ['hockey_free.json.gz', 'hockey_leagues.json.gz', 'hockey_leagues_recent.csv.gz', 'hockey_recent.csv.gz'] 17 + 15 leagues
+replayed 775 refused 0 [] 
+largest difference by league {'Austria U20': 1.3e-06, 'Denmark Metal Ligaen': 1.2e-06, 'AHL': 1.1e-06, 'AIHL': 1.1e-06, 'Liiga': 1.1e-06, 'DEL': 1.1e-06, 'Swiss National League': 1.1e-06, 'Jastar Hokei Ligasy': 1e-06, 'HockeyEttan': 1e-06, 'HockeyAllsvenskan': 1e-06, 'Latvia Premjerliga': 9.8e-07, 'Swiss League': 9.3e-07, 'Ligue Magnus': 8.9e-07, 'Alps Hockey League': 8.9e-07, 'Czech U20 Extraliga': 8.8e-07, 'Finland U20 SM-sarja': 8.6e-07, 'KHL': 8.4e-07, 'Norway EHL': 7.8e-07, 'DEL2': 7.7e-07, 'Czech Extraliga': 7.4e-07, 'SHL': 7.1e-07, 'Kazakhstan Pro Hokei Ligasy': 6.3e-07, 'Czech Maxa liga': 5.9e-07, 'VHL': 5.8e-07, 'Belarus Extraleague': 5.6e-07, 'ICE Hockey League': 5.4e-07, 'NCAA Division I Men': 5.4e-07, 'NHL': 5.4e-07, 'Slovakia Tipsport liga': 5.1e-07, 'Polish Hockey League': 4.8e-07, 'SDHL Women': 4.3e-07}
+own day or later results changed a forecast in 0 of 30 games
+after the cutoff: priced 35 refused 0 [] 
+largest difference by league {'VHL': 5.3e-07, 'AHL': 3.9e-07, 'Alps Hockey League': 3.2e-07, 'ICE Hockey League': 9.4e-07, 'Ligue Magnus': 7e-07, 'NHL': 3.4e-07, 'Polish Hockey League': 4.8e-07}
+
+after the cutoff, not looked at before: 25 games of served leagues, 25 priced
+  all            against the league's own frequencies -0.03474 [-0.11872, +0.05077] (25 games)
+  added leagues  against the league's own frequencies -0.03474 [-0.11872, +0.05077] (25 games)
+  games by league {'ICE Hockey League': 6, 'Ligue Magnus': 6, 'Alps Hockey League': 5, 'Polish Hockey League': 4, 'VHL': 4}
+
+after the cutoff, inspected: 23 games of served leagues, 23 priced
+  all            against the league's own frequencies -0.04406 [-0.09375, -0.00332] (23 games)
+  first leagues  against the league's own frequencies -0.05158 [-0.12079, +0.00461] (16 games)
+  added leagues  against the league's own frequencies -0.02689 [-0.07330, +0.01388] (7 games)
+  first leagues against the release -0.00159 [-0.01244, +0.00849] (16 games)
+  games by league {'VHL': 7, 'Kazakhstan Pro Hokei Ligasy': 4, 'KHL': 3, 'NHL': 3, 'Liiga': 2, 'Czech Extraliga': 1, 'Denmark Metal Ligaen': 1, 'Swiss National League': 1, 'AHL': 1}
+
+exam week, up to the cutoff: 360 games of served leagues, 360 priced
+  all            against the league's own frequencies -0.02855 [-0.04687, -0.01030] (360 games)
+  first leagues  against the league's own frequencies -0.01970 [-0.03787, -0.00196] (232 games)
+  added leagues  against the league's own frequencies -0.04460 [-0.08234, -0.00599] (128 games)
+  first leagues against the release +0.00116 [-0.00216, +0.00464] (232 games)
+  games by league {'AHL': 39, 'NHL': 37, 'HockeyEttan': 25, 'ICE Hockey League': 20, 'Finland U20 SM-sarja': 18, 'KHL': 18, 'Austria U20': 17, 'VHL': 16, 'Liiga': 15, 'Czech Extraliga': 14, 'DEL': 14, 'SHL': 14, 'Swiss National League': 14, 'Kazakhstan Pro Hokei Ligasy': 13, 'Czech U20 Extraliga': 13, 'Alps Hockey League': 11, 'Ligue Magnus': 10, 'Latvia Premjerliga': 9, 'Polish Hockey League': 9, 'HockeyAllsvenskan': 9, 'SDHL Women': 8, 'Norway EHL': 7, 'NCAA Division I Men': 5, 'Denmark Metal Ligaen': 5}

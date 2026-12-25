@@ -1,0 +1,28 @@
+{
+ "Soccer/A-League Women": {
+  "ft": "tested on 852 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of women's competitions",
+  "fh": "no half-time scores of this competition are on file, so such a p could not be checked",
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ },
+ "Soccer/EFL Trophy": {
+  "ft": "tested on 1124 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic cups",
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ },
+ "Soccer/Canadian Premier League": {
+  "ft": "tested on 173 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic leagues",
+  "fh": "no half-time scores of this competition are on file, so such a p could not be checked",
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ },
+ "Soccer/OFC Professional League": {
+  "ft": "only one season of this competition is on file, so such a p could not be checked",
+  "fh": "only one season of this competition is on file, so such a p could not be checked",
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ },
+ "Soccer/3. Liga": {
+  "fh": "tested on 4105 games of 2016 to 15 Dec 2026, the model was no better than the usual over rate of domestic leagues",
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ },
+ "Soccer/International tournament": {
+  "corners": "no corners of this competition are on file, so such a p could not be checked"
+ }
+}

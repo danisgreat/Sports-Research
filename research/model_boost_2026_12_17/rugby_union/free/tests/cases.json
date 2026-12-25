@@ -1,0 +1,494 @@
+{
+ "games": [
+  {
+   "sport": "Rugby Union",
+   "competition": "United Rugby Championship",
+   "home": "Bulls",
+   "away": "Leinster",
+   "scheduled_start": "2027-01-23T13:00:00+00:00"
+  },
+  {
+   "sport": "Rugby Union",
+   "competition": "United Rugby Championship",
+   "home": "Stormers",
+   "away": "Leinster",
+   "scheduled_start": "2027-01-30T13:00:00+00:00"
+  },
+  {
+   "sport": "Rugby Union",
+   "competition": "Six Nations",
+   "home": "Ireland",
+   "away": "France",
+   "scheduled_start": "2027-02-06T16:45:00+00:00"
+  },
+  {
+   "sport": "Rugby Union",
+   "competition": "Tests",
+   "home": "South Africa",
+   "away": "New Zealand",
+   "scheduled_start": "2027-07-10T15:00:00+00:00",
+   "venue": "Ellis Park, Johannesburg"
+  },
+  {
+   "sport": "Rugby Union",
+   "competition": "Premiership",
+   "home": "Bath",
+   "away": "Saracens",
+   "scheduled_start": "2026-12-27T15:00:00+00:00"
+  },
+  {
+   "sport": "Rugby Union",
+   "competition": "Top 14",
+   "home": "Toulouse",
+   "away": "La Rochelle",
+   "scheduled_start": "2027-01-03T20:00:00+00:00",
+   "info": {
+    "weather": [
+     "8 C, rain"
+    ]
+   }
+  }
+ ],
+ "margins": [
+  -14.5,
+  -7,
+  -3.5,
+  0,
+  3,
+  7.5,
+  17.5
+ ],
+ "totals": [
+  34.5,
+  41,
+  48.5,
+  55,
+  62.5
+ ],
+ "grid_m": [
+  -45,
+  45
+ ],
+ "grid_t": [
+  10,
+  95
+ ],
+ "past": {
+  "sport": "Rugby Union",
+  "competition": "United Rugby Championship",
+  "home": "Munster",
+  "away": "Ulster",
+  "scheduled_start": "2025-12-20T17:30:00+00:00"
+ },
+ "past_as_of": "2025-11-01",
+ "rest_game": {
+  "sport": "Rugby Union",
+  "competition": "Premiership",
+  "home": "Bath",
+  "away": "Saracens",
+  "scheduled_start": "2026-12-27T15:00:00+00:00"
+ },
+ "typical_rest": 7,
+ "rest_pair": [
+  5,
+  14
+ ],
+ "rest_used": true,
+ "names": {
+  "refused": [
+   [
+    "Six Nations",
+    "England U20",
+    "France U20",
+    "under 20"
+   ],
+   [
+    "Tests",
+    "England A",
+    "New Zealand",
+    "reserve"
+   ],
+   [
+    "Premiership",
+    "Saracens W",
+    "Bath",
+    "women"
+   ],
+   [
+    "Tests",
+    "Zzyzx",
+    "England",
+    "Zzyzx"
+   ],
+   [
+    "FRANCE: Nationale",
+    "Narbonne",
+    "Suresnes",
+    "FRANCE: Nationale"
+   ],
+   [
+    "FRANCE: Nationale",
+    "Rouen",
+    "Bourgoin Jallieu",
+    "FRANCE: Nationale"
+   ],
+   [
+    "ITALY: Serie A",
+    "Parma",
+    "Biella",
+    "ITALY: Serie A"
+   ],
+   [
+    "ENGLAND: Championship Rugby",
+    "Leinster",
+    "Caldy",
+    "Leinster"
+   ],
+   [
+    "SCOTLAND: Premiership",
+    "Edinburgh",
+    "Hawick",
+    "SCOTLAND: Premiership"
+   ],
+   [
+    "ENGLAND: Championship Rugby",
+    "Bedford Blues W",
+    "Caldy",
+    "Bedford Blues W"
+   ],
+   [
+    "FRANCE: Elite 1 Women",
+    "Lyon W",
+    "Bobigny W",
+    "women"
+   ],
+   [
+    "WALES: Super Rygbi Cymru",
+    "Cardiff RFC",
+    "RGC 1404",
+    "WALES: Super Rygbi Cymru"
+   ],
+   [
+    "SCOTLAND: Premiership",
+    "Edinburgh Academical",
+    "Hawick",
+    "SCOTLAND: Premiership"
+   ],
+   [
+    "SPAIN: Division de Honor",
+    "Complutense Cisneros",
+    "El Salvador",
+    "SPAIN: Division de Honor"
+   ],
+   [
+    "Tests",
+    "Fiji 7s",
+    "New Zealand 7s",
+    "sevens or fifteen"
+   ],
+   [
+    "Top 14",
+    "Toulon 7s",
+    "Lyon 7s",
+    "sevens or fifteen"
+   ],
+   [
+    "Women's Six Nations",
+    "England U20 W",
+    "France U20 W",
+    "England U20 W"
+   ],
+   [
+    "Women's Six Nations",
+    "England",
+    "Leinster",
+    "Leinster"
+   ],
+   [
+    "Allianz Cup",
+    "Saracens W",
+    "Bristol Bears W",
+    "Allianz Cup"
+   ],
+   [
+    "Super W",
+    "Queensland Reds W",
+    "NSW Waratahs W",
+    "Super W"
+   ],
+   [
+    "Super Rugby Aupiki",
+    "Blues W",
+    "Chiefs W",
+    "Super Rugby Aupiki"
+   ],
+   [
+    "HSBC SVNS Women",
+    "Australia",
+    "Zzyzx",
+    "Zzyzx"
+   ],
+   [
+    "ENGLAND: Premiership Women",
+    "Saracens W",
+    "Clermont W",
+    "Clermont W"
+   ],
+   [
+    "ITALY: Serie A Elite",
+    "Leinster",
+    "Rovigo",
+    "Leinster"
+   ],
+   [
+    "PORTUGAL: Super XV",
+    "Benfica B",
+    "Setubal",
+    "Benfica B"
+   ]
+  ],
+  "priced": [
+   [
+    "ENGLAND: Championship Rugby",
+    "Bedford Blues",
+    "Caldy"
+   ],
+   [
+    "ENGLAND: Championship Rugby",
+    "Worcester",
+    "Hartpury"
+   ],
+   [
+    "Championship Rugby",
+    "Coventry Rugby",
+    "Cornish Pirates"
+   ],
+   [
+    "Women's Six Nations",
+    "England",
+    "France"
+   ],
+   [
+    "ENGLAND: Premiership Women",
+    "Saracens W",
+    "GLH W"
+   ],
+   [
+    "WXV 1",
+    "Canada W",
+    "Black Ferns"
+   ],
+   [
+    "Women's Rugby World Cup",
+    "New Zealand",
+    "Canada"
+   ],
+   [
+    "ITALY: Serie A Elite",
+    "Petrarca Padova",
+    "Rovigo"
+   ],
+   [
+    "PORTUGAL: Super XV",
+    "Benfica",
+    "Setubal"
+   ]
+  ],
+  "same": [
+   [
+    [
+     "JAPAN: League One",
+     "Black Rams",
+     "Kobe Steel"
+    ],
+    [
+     "Japan League One",
+     "Ricoh Black Rams",
+     "Kobelco Kobe Steelers"
+    ]
+   ],
+   [
+    [
+     "JAPAN: League One",
+     "Canon Eagles",
+     "Honda HEAT"
+    ],
+    [
+     "Japan League One",
+     "Yokohama Canon Eagles",
+     "Mie Honda Heat"
+    ]
+   ],
+   [
+    [
+     "FRANCE: Top 14",
+     "Stade Rochelais",
+     "USA Perpignan"
+    ],
+    [
+     "Top 14",
+     "La Rochelle",
+     "Perpignan"
+    ]
+   ],
+   [
+    [
+     "NEW ZEALAND: NPC",
+     "Bay of Plenty",
+     "Hawkes Bay"
+    ],
+    [
+     "NPC",
+     "Bay of Plenty",
+     "Hawke's Bay"
+    ]
+   ],
+   [
+    [
+     "Tests",
+     "New Zealand All Blacks",
+     "Australia Wallabies"
+    ],
+    [
+     "Tests",
+     "New Zealand",
+     "Australia"
+    ]
+   ],
+   [
+    [
+     "Currie Cup",
+     "Golden Lions",
+     "Free State Cheetahs"
+    ],
+    [
+     "Currie Cup",
+     "Lions",
+     "Cheetahs"
+    ]
+   ],
+   [
+    [
+     "Currie Cup",
+     "Natal Sharks",
+     "Griquas"
+    ],
+    [
+     "Currie Cup",
+     "Sharks",
+     "Griquas"
+    ]
+   ],
+   [
+    [
+     "Olympic Sevens",
+     "Fiji",
+     "New Zealand"
+    ],
+    [
+     "Olympic Games",
+     "Fiji 7s",
+     "New Zealand 7s"
+    ]
+   ],
+   [
+    [
+     "HSBC SVNS International",
+     "Fiji",
+     "New Zealand"
+    ],
+    [
+     "World Cup 7's",
+     "Fiji 7s",
+     "New Zealand 7s"
+    ]
+   ],
+   [
+    [
+     "Six Nations",
+     "England W",
+     "France W"
+    ],
+    [
+     "Women's Six Nations",
+     "England",
+     "France"
+    ]
+   ],
+   [
+    [
+     "HSBC SVNS Women",
+     "Australia",
+     "France"
+    ],
+    [
+     "HSBC SVNS",
+     "Australia W",
+     "France W"
+    ]
+   ]
+  ],
+  "different": [
+   [
+    [
+     "Currie Cup",
+     "Sharks XV",
+     "Griquas"
+    ],
+    [
+     "Currie Cup",
+     "Sharks",
+     "Griquas"
+    ]
+   ],
+   [
+    [
+     "Currie Cup",
+     "Bulls XV",
+     "Griquas"
+    ],
+    [
+     "Currie Cup",
+     "Blue Bulls",
+     "Griquas"
+    ]
+   ],
+   [
+    [
+     "Currie Cup",
+     "Stormers XXIII",
+     "Griquas"
+    ],
+    [
+     "Currie Cup",
+     "Western Province",
+     "Griquas"
+    ]
+   ],
+   [
+    [
+     "HSBC SVNS Women",
+     "Australia",
+     "France"
+    ],
+    [
+     "HSBC SVNS",
+     "Australia",
+     "France"
+    ]
+   ],
+   [
+    [
+     "Women's Six Nations",
+     "England",
+     "France"
+    ],
+    [
+     "Six Nations",
+     "England",
+     "France"
+    ]
+   ]
+  ]
+ }
+}

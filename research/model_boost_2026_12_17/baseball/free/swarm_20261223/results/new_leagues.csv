@@ -1,0 +1,9 @@
+league,family,games,seasons,baseline,diff,lo,hi,slope,slope_lo,slope_hi
+Liga Profesional de Beisbol Colombiano,ALL,1098,2013-2026,0.6256,-0.0146,-0.0191,-0.0104,1.02,0.98,1.07
+Liga Profesional de Beisbol Colombiano,TOTAL,1098,2013-2026,0.607,-0.014,-0.0209,-0.0077,1.02,0.95,1.08
+Liga Profesional de Beisbol Colombiano,RUN LINE,1098,2013-2026,0.6321,-0.0149,-0.0196,-0.0098,1.01,0.94,1.08
+Liga Profesional de Beisbol Colombiano,WINNER,1098,2013-2026,0.6931,-0.0169,-0.023,-0.0106,3.1,2.35,3.86
+NCAA Division I baseball,ALL,21854,2024-2026,0.628,-0.0155,-0.0164,-0.0145,1.07,1.06,1.08
+NCAA Division I baseball,TOTAL,21854,2024-2026,0.6044,-0.0092,-0.0106,-0.0077,1.01,1.0,1.02
+NCAA Division I baseball,RUN LINE,21854,2024-2026,0.6456,-0.0213,-0.0222,-0.0201,1.21,1.19,1.24
+NCAA Division I baseball,WINNER,21837,2024-2026,0.6757,-0.0241,-0.0253,-0.0228,3.41,3.27,3.54

@@ -1,0 +1,119 @@
+{
+ "chosen": "S3",
+ "rule": "largest min(change in any, change in both) against R0 on C1, all sports together, each game one unit",
+ "written_at": "2026-12-23T20:02:42+11:00",
+ "c1_games": 739748,
+ "c1": [
+  {
+   "rule": "R0",
+   "games": 739748,
+   "any": 0.8,
+   "both": 0.37096,
+   "d_any": 0.0,
+   "d_both": 0.0,
+   "smaller_gain": 0.0
+  },
+  {
+   "rule": "S1",
+   "games": 739748,
+   "any": 0.85856,
+   "both": 0.29789,
+   "d_any": 0.05856,
+   "d_both": -0.07307,
+   "smaller_gain": -0.07307
+  },
+  {
+   "rule": "S2",
+   "games": 739748,
+   "any": 0.81,
+   "both": 0.40861,
+   "d_any": 0.01,
+   "d_both": 0.03766,
+   "smaller_gain": 0.01
+  },
+  {
+   "rule": "S3",
+   "games": 739748,
+   "any": 0.82486,
+   "both": 0.39932,
+   "d_any": 0.02486,
+   "d_both": 0.02837,
+   "smaller_gain": 0.02486
+  },
+  {
+   "rule": "S4",
+   "games": 739748,
+   "any": 0.858,
+   "both": 0.30392,
+   "d_any": 0.058,
+   "d_both": -0.06703,
+   "smaller_gain": -0.06703
+  },
+  {
+   "rule": "S5",
+   "games": 739748,
+   "any": 0.82022,
+   "both": 0.39743,
+   "d_any": 0.02022,
+   "d_both": 0.02648,
+   "smaller_gain": 0.02022
+  },
+  {
+   "rule": "S6",
+   "games": 739748,
+   "any": 0.8193,
+   "both": 0.39599,
+   "d_any": 0.01929,
+   "d_both": 0.02504,
+   "smaller_gain": 0.01929
+  },
+  {
+   "rule": "S7",
+   "games": 739748,
+   "any": 0.85586,
+   "both": 0.28764,
+   "d_any": 0.05586,
+   "d_both": -0.08332,
+   "smaller_gain": -0.08332
+  },
+  {
+   "rule": "S8",
+   "games": 739748,
+   "any": 0.81593,
+   "both": 0.39167,
+   "d_any": 0.01592,
+   "d_both": 0.02071,
+   "smaller_gain": 0.01592
+  },
+  {
+   "rule": "S9",
+   "games": 739748,
+   "any": 0.82485,
+   "both": 0.39934,
+   "d_any": 0.02484,
+   "d_both": 0.02839,
+   "smaller_gain": 0.02484
+  }
+ ],
+ "c2_scored": false,
+ "plan_sha256": "68329882702e38432a08716cf43cc527067fb6fc757651f1448db0175505ffba",
+ "code_sha256": {
+  "ref.py": "11938dfa4595b34e14cd527bdc19100f9246d49da569bda64f1aa6a8c6afbd17",
+  "prep.py": "2156584a9853b47feab0ffa0eabca02fe6f81d129fb3b6e0c6c9aba813277ae7",
+  "rules.py": "1f70a1f683243ca6dba36436bebada0fcc1671dead04b5424b203aaf55fd0d2c",
+  "study.py": "75248a39ec381a77b42c51ca54c8f3e139be20181cdea8cbc5c2c0ad3b1b4518",
+  "score.py": "eb9ed8d756337a1e2e0f62b4bddde5b03d144863a22f6d08d77bd2e8280b2eda"
+ },
+ "tables_sha256": {
+  "soccer.parquet": "4dd63b19ffe77d0960f18d219ff1dcd6264ba57103f1407980970f0b91bf8b12",
+  "ice_hockey.parquet": "c647310ceb1f621d93b992d62114cbe905646a06b5a0c2f20db848ceb19478ba",
+  "baseball.parquet": "f307a6df6af321717086f9673b8ccfefe9c909b6831ee7544ff9009e0bb122a7",
+  "american_football.parquet": "8694595d4bb866351307134fe769b8cdefe13b6448b7cdb990990151e4647837",
+  "basketball.parquet": "72174792d0af22456b4ae95c6695488a63ede6dba5812ea2cc673444248fe47c",
+  "rugby_league.parquet": "bdf41c5728d8f2f79266d3df61c152472a825b61f4b01d87a649ecf9f0a2a841",
+  "rugby_union.parquet": "95a3abd7ed9af4fc2019e1db2521979f622518fd4e26a7bbba479fb4a276c421",
+  "australian_rules.parquet": "ca629d62b8c85ac5c33701500b514ed73c16017fd6f1efc3ac568ee18e33beb4",
+  "tennis.parquet": "679d0414c31b1718e23d54c7320eff4b148537eec5a7f98ab61b5b508bee406d",
+  "cricket.parquet": "562ffbb8ae7aff663ee12ecd14c482e2d7f4434bc3162c0741a1bf3305359cf7"
+ }
+}

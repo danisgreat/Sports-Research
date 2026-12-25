@@ -1,0 +1,19 @@
+competition,held_before,kind,all_games,seasons_30,last,games,model,usual_of_kind,diff_kind,lo95,hi95,diff_own,slope,expected_o25,actual_o25,serve,why
+3. Liga,False,domestic leagues,6972,4,2026-12-13,4106,0.565883,0.573292,-0.007409,-0.01106,-0.003996,-0.006215,0.990825,0.518636,0.525572,True,
+A-League Women,False,women's competitions,1183,4,2026-12-13,852,0.585327,0.594165,-0.008838,-0.017725,0.000147,-0.004991,0.941378,0.593861,0.588028,False,not better than the usual rate
+Canadian Premier League,False,domestic leagues,193,3,2026-09-07,173,0.574641,0.565113,0.009528,-0.007517,0.02727,3.5e-05,0.956233,0.558604,0.560694,False,not better than the usual rate
+EFL Trophy,False,domestic cups,1374,4,2026-11-25,1124,0.573253,0.578665,-0.005411,-0.013014,0.002158,-0.004755,1.014132,0.594053,0.629893,False,not better than the usual rate
+International tournament,False,national teams,3521,4,2026-11-17,1668,0.551249,0.566812,-0.015563,-0.024265,-0.007943,-0.014811,0.998325,0.461716,0.451439,True,
+OFC Professional League,False,international club competitions,72,1,2026-05-24,59,0.588724,0.606479,-0.017755,-0.066186,0.031972,,0.8991,0.598606,0.627119,False,fewer than three seasons of 30 games
+AFC Presidents Cup,True,international club competitions,293,3,2026-10-24,103,0.547075,0.561362,-0.014288,-0.038386,0.020795,-0.012226,1.136966,0.5873,0.669903,False,not better than the usual rate
+Australia Cup,True,domestic cups,382,4,2026-10-10,195,0.585483,0.579352,0.006131,-0.009496,0.022108,0.000931,0.960178,0.59588,0.564103,False,not better than the usual rate
+Austrian 2. Liga,True,domestic leagues,3216,4,2025-11-02,2200,0.573608,0.594806,-0.021198,-0.027802,-0.014686,-0.003582,0.992223,0.565979,0.578636,True,
+Brasileirao Serie B,True,domestic leagues,764,3,2026-11-28,739,0.501116,0.515398,-0.014282,-0.024036,-0.00406,-0.004071,1.102121,0.407926,0.414073,True,
+Canadian Soccer League,True,domestic leagues,1979,3,2025-09-21,442,0.556176,0.685238,-0.129062,-0.166584,-0.09118,-0.033843,1.032905,0.68127,0.70362,True,
+Copa del Rey,True,domestic cups,1927,4,2026-12-15,994,0.545007,0.579439,-0.034432,-0.044709,-0.023662,-0.023122,1.060917,0.471146,0.491952,True,
+Coppa Italia,True,domestic cups,1286,4,2026-12-03,595,0.565647,0.570507,-0.004861,-0.018139,0.008212,-0.004973,1.016507,0.509049,0.559664,False,not better than the usual rate
+Coupe de France,True,domestic cups,2896,4,2026-11-29,1464,0.582086,0.579061,0.003025,-0.004922,0.01049,0.000204,0.997427,0.550488,0.550546,False,not better than the usual rate
+Czech MOL Cup,True,domestic cups,2094,4,2026-11-11,439,0.591702,0.597908,-0.006206,-0.021528,0.009796,0.001324,1.009537,0.639695,0.651481,False,not better than the usual rate
+DFB Pokal,True,domestic cups,1184,4,2026-12-02,584,0.575238,0.592573,-0.017334,-0.03005,-0.00522,-0.013203,1.014862,0.594718,0.611301,True,
+Denmark DBU Pokalen,True,domestic cups,1176,4,2025-05-29,477,0.588535,0.608637,-0.020102,-0.035335,-0.003212,-0.01193,1.008432,0.660641,0.631027,True,
+Slovakia Slovnaft Cup,True,domestic cups,1315,3,2026-05-01,708,0.567682,0.61534,-0.047659,-0.068386,-0.026436,-0.035204,1.04936,0.675839,0.665254,True,

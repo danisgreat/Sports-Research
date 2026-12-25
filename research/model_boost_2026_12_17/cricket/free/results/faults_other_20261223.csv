@@ -1,0 +1,7 @@
+fault,contract,order,years,matches,right,wrong,change,lo95,hi95,said_right,said_wrong,was
+F3 nations without ODI status read as ODI,ODI_total,unknown,2016-2026,283,0.6231,0.7336,-0.1105,-0.1422,-0.0785,0.4848,0.6441,0.4201
+F3 nations without ODI status read as ODI,ODI_total,known,2016-2026,283,0.5849,0.6996,-0.1147,-0.1487,-0.0807,0.48,0.6386,0.4201
+F3 nations without ODI status read as ODI,ODI_o10,unknown,2016-2026,349,0.6088,0.6461,-0.0372,-0.0534,-0.0214,0.5002,0.606,0.4883
+F3 nations without ODI status read as ODI,ODI_o10,known,2016-2026,349,0.605,0.6422,-0.0372,-0.0538,-0.0212,0.5001,0.6058,0.4883
+F3 nations without ODI status read as ODI,ODI_o5,unknown,2016-2026,355,0.6143,0.6341,-0.0197,-0.0284,-0.011,0.4998,0.5564,0.4634
+F3 nations without ODI status read as ODI,ODI_o5,known,2016-2026,355,0.6083,0.628,-0.0197,-0.0286,-0.0109,0.4996,0.5561,0.4634

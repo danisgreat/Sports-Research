@@ -46,8 +46,19 @@ COMP_ALIASES = [
     (r"marsh cup|one-day cup \(aus|australia.*one-day", "Aus One-Day Cup"),
     (r"one-day cup|royal london|metro bank", "Eng One-Day Cup"), (r"heyhoe flint", "RHF Trophy"),
 ]
-INTL = re.compile(r"t20i|t20 international|\bodi\b|one[- ]day international|world cup|asia cup|tri[- ]series|"
-                  r"champions trophy|qualifier|tour|series|bilateral|internationals?", re.I)
+# Whole words only: "tour" used to be found inside "tournament", which made a domestic tournament an international (fixed 23 Dec 2026).
+INTL = re.compile(r"t20i|t20 international|\bodis?\b|one[- ]day international|world cup|asia cup|\btri[- ]?(?:nations?|series)\b|\bicc\b|"
+                  r"champions trophy|\bqualifiers?\b|\btour\b|\bseries\b|\bbilateral\b|\binternationals?\b", re.I)
+# A men's competition asked for with women's sides is the women's competition of that name; None = no such results on file.
+WOMENS = {"BBL": "WBBL", "IPL": "WPL", "CPL": "WCPL", "Hundred Men": "Hundred Women", "T20 Blast": "Blast Women", "Super Smash": "Super Smash Women",
+          "Eng One-Day Cup": "ODM ECB Women's One-Day Cup"}
+WOMENS_ONLY = set(WOMENS.values()) | {"Charlotte Edwards Cup", "RHF Trophy"}
+# Competitions held under cricsheet's long names, asked for in short: (pattern, 20-over name, 50-over name).
+LONG_NAMES = [
+    (r"\binter[- ]?provincial\b", "T20 Cricket Ireland Inter-Provincial Twenty20 Trophy", "ODM Cricket Ireland Inter-Provincial Limited Over Cup"),
+    (r"\bmajor clubs?\b", "T20 Major Clubs T20 Tournament", "ODM Major Clubs Limited Over Tournament"),
+    (r"european t20 premier", "T20 European T20 Premier League", None),
+]
 
 
 @lru_cache(maxsize=1)
@@ -71,7 +82,18 @@ def resolve_comp(game: dict, n_overs: int, state: dict):
                 female = True
             if key in ("Aus One-Day Cup", "Eng One-Day Cup", "RHF Trophy"):
                 fmt = "ODI"
+            if key in WOMENS_ONLY:
+                female = True
+            if female and key not in WOMENS_ONLY:                # until 23 Dec 2026 the women's One-Day Cup got the men's scoring level
+                if key not in WOMENS:
+                    return name, fmt, "female", False, f"competition {name!r} not in the history; the Women's {fmt} family level is the prior"
+                key = WOMENS[key]
             return key, fmt, "female" if female else "male", False, f"competition {key}"
+    if not female:
+        for pat, t20, odm in LONG_NAMES:
+            key = odm if n_overs == 50 else t20
+            if key and re.search(pat, low):
+                return key, fmt, "male", False, f"competition {key}"
     sex = "Women's" if female else "Men's"
     if INTL.search(low) or not low:
         key = f"{sex} {'ODI' if fmt == 'ODI' else 'T20I'}"
@@ -179,7 +201,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None, venue: 
             r.update(p=None, basis=f"family {r['family']} is not modelled for cricket")
             out.append(r)
             continue
-        n_total = 50 if "50_OVERS" in r.get("endpoint", "") else 20
+        n_total = 50 if "50_OVERS" in r.get("endpoint", "") or game.get("overs") == 50 or re.search(r"\bodi\b|one[- ]day|50[- ]over", str(game.get("competition", "")), re.I) else 20
         if r["family"] == "PERIOD":
             n = int(re.search(r"OVER_(\d+)", r["period"]).group(1))
         comp, fmt, gender, intl, cnote = resolve_comp(game, n_total, state)
@@ -232,7 +254,7 @@ def predict(game: dict, contracts: list[dict], as_of: str | None = None, venue: 
         else:
             p, pc = 1 - po - pu, 1 - co - cu
         integer = line == int(line)
-        r.update(p=round(p, 4), p_push=round(pu, 4) if integer else 0.0, p_if_chasing=round(pc, 4),
+        r.update(batting_side="home" if named == game["home"] else "away", p=round(p, 4), p_push=round(pu, 4) if integer else 0.0, p_if_chasing=round(pc, 4),
                  p_push_if_chasing=round(cu, 4) if integer else 0.0, p_pre_toss=round(0.5 * (p + pc), 4),
                  basis="; ".join(x for x in [f"conditional on {bat} batting first", desc, cnote, n1, n2,
                                               f"ratings through {through}", *notes] if x))

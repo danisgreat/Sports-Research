@@ -1,0 +1,11 @@
+card_id,sport,contract,side,line,stored_family,stored_period,right_family,right_period,right_endpoint,result,what_to_do
+P-035,Basketball,H1 Over 84.5,OVER,84.5,TOTAL,FULL_GAME,PERIOD,FIRST_HALF,FIRST_HALF,LOSS,read as a first-half line
+P-035,Basketball,H1 Under 84.5,UNDER,84.5,TOTAL,FULL_GAME,PERIOD,FIRST_HALF,FIRST_HALF,WIN,read as a first-half line
+P-216,Cricket,complement of: Zimbabwe after 6 Under 47.5,OVER,47.5,TEAM_TOTAL,FIRST_INNINGS_ZIMBABWE,PERIOD,FIRST_INNINGS_ZIMBABWE_OVER_6,END_OF_COMPLETED_OVER_6,WIN,leave out: the same side is already stored with the right period
+P-216,Cricket,Zimbabwe after 6 Under 47.5,UNDER,47.5,TEAM_TOTAL,FIRST_INNINGS_ZIMBABWE,PERIOD,FIRST_INNINGS_ZIMBABWE_OVER_6,END_OF_COMPLETED_OVER_6,LOSS,leave out: the same side is already stored with the right period
+P-237,Cricket,complement of: South Africa after 6 Under 54.5,OVER,54.5,TEAM_TOTAL,FIRST_INNINGS_SOUTH_AFRICA,PERIOD,FIRST_INNINGS_SOUTH_AFRICA_OVER_6,END_OF_COMPLETED_OVER_6,WIN,leave out: the same side is already stored with the right period
+P-237,Cricket,South Africa after 6 Under 54.5,UNDER,54.5,TEAM_TOTAL,FIRST_INNINGS_SOUTH_AFRICA,PERIOD,FIRST_INNINGS_SOUTH_AFRICA_OVER_6,END_OF_COMPLETED_OVER_6,LOSS,leave out: the same side is already stored with the right period
+P-238,Cricket,complement of: Glasgow after 6 Under 46.5,OVER,46.5,TEAM_TOTAL,FIRST_INNINGS_GLASGOW_COSMIC,PERIOD,FIRST_INNINGS_GLASGOW_COSMIC_OVER_6,END_OF_COMPLETED_OVER_6,LOSS,leave out: the same side is already stored with the right period
+P-238,Cricket,Glasgow after 6 Under 46.5,UNDER,46.5,TEAM_TOTAL,FIRST_INNINGS_GLASGOW_COSMIC,PERIOD,FIRST_INNINGS_GLASGOW_COSMIC_OVER_6,END_OF_COMPLETED_OVER_6,WIN,leave out: the same side is already stored with the right period
+P-236,Cricket,complement of: Ireland after 5 Under 20.5,OVER,20.5,TEAM_TOTAL,FIRST_INNINGS_IRELAND_WOMEN,PERIOD,FIRST_INNINGS_IRELAND_WOMEN_OVER_5,END_OF_COMPLETED_OVER_5,WIN,leave out: the same side is already stored with the right period
+P-236,Cricket,Ireland after 5 Under 20.5,UNDER,20.5,TEAM_TOTAL,FIRST_INNINGS_IRELAND_WOMEN,PERIOD,FIRST_INNINGS_IRELAND_WOMEN_OVER_5,END_OF_COMPLETED_OVER_5,LOSS,leave out: the same side is already stored with the right period

@@ -1,5 +1,90 @@
 # Australian rules request format and finals extra time — MDS/P v24.12 / CR-2026.11.10-R2 / P-2026.11.10-v24.10, 10 November 2026
 
+## 23 December 2026 • Research release
+
+Merged the per-sport candidate, cricket reader, historical replay checks and supporting documentation. Added explicit raw pair ranking, a calibration cutoff and preservation of earlier live receipts. See the [23 December research release](RESEARCH_RELEASE_20261223.md).
+
+## 25 December 2026 • Data gaps filled, ten sports retrained (research only; no version change)
+
+- **Data:** about 227,857 results added and checked, up to 22 December 2026, 12:00 AM AEDT.
+- **Models:** each no-odds sport model refitted once and compared with the version it replaces. Men's rugby union failed that comparison and was not replaced.
+- **Leagues:** new ones are priced only where they passed their test; the rest are refused with a reason.
+- **No proof of an edge over bookmakers.** Card rules, versions, frozen packages and `FREEZE-v2` are untouched.
+- [How to use it and known limits](research/model_boost_2026_12_17/UPDATE_20261225.md) and [full report](model_development_2026-12-23/README.md).
+
+## 18 December 2026 — research models: per-sport fits, closing-line tests and the price rule (research only; no version change)
+
+- **One entry point (BOOST-v1, owner order 17 December).** `python -m ml.boost request.txt` asks each sport's model in [`research/model_boost_2026_12_17/`](research/model_boost_2026_12_17/) for a probability on both sides of every supplied line ([`ml/boost/`](ml/boost/__init__.py)). It registers, seals, ranks and changes no card. `python -m ml.boost.opening_log` is a paper-only ledger for NBA and MLB opening totals.
+- **Pair options.** [`--refit`](research/model_boost_2026_12_17/continuation/README.md), [`--trained`](research/model_boost_2026_12_17/continuation/training/README.md) and [`--reviewed`](research/model_boost_2026_12_17/continuation/training/review/README.md) pick two supplied lines, aiming at least one win. On 420 settled games `--reviewed` had at least one pick right on 354, against 352 for the published model (difference +0.48 percentage points, 95% interval −0.45 to +1.43). No lasting advantage is established. The options need private local histories.
+- **Request parsing (live code).** `ml/one_chat_ops.py` now reads optional `Key: value` information lines (REQ-v7, [list](research/model_boost_2026_12_17/REQUEST_INFO.md)), which never become contracts. It also accepts an "(Including OT)" note and a "/ ML" suffix on a handicap line.
+- **Data.** The [17 December gap fill](research/audit_2026_12_17/README.md) filled 1,453 of 2,019 missing competition-years; 544 had nothing to fill and 22 stay open.
+- **Closing-line tests.** No model was shown to beat the closing line in any major market. The few positive pockets (for example NFL preseason and FCS-only games) are thin or unconfirmed. Each report has its sources, intervals and gaps:
+
+| Sport | What was tested | Result against the closing line |
+|---|---|---|
+| [American football](research/model_boost_2026_12_17/american_football/REPORT.md) | NFL, 2,996 games; college and preseason where lines exist | NFL 50.1% right side, −3.2% return; FBS 49.9%; CFL untested |
+| [Australian rules](research/model_boost_2026_12_17/australian_rules/REPORT.md) | 3,215 AFL/AFLW handicap and total sides | 50.0%, −2.6% before commission |
+| [Baseball](research/model_boost_2026_12_17/baseball/REPORT.md) | about 25,000 MLB games | −3.4% return; other leagues untested |
+| [Basketball](research/model_boost_2026_12_17/basketball/REPORT.md) | 41,886 games | 50.4%, −3.7% return |
+| [Cricket](research/model_boost_2026_12_17/cricket/REPORT.md) | match winner only, 424 games | not shown to beat it; the model's own innings and powerplay markets are untested |
+| [Ice hockey](research/model_boost_2026_12_17/ice_hockey/REPORT.md) | 10,620 NHL games | does not beat it; other leagues untested |
+| [Rugby league](research/model_boost_2026_12_17/rugby_league/REPORT.md) | 2,699 NRL/NRLW picks | 52.5%, +0.3% after commission (95% interval −3.7% to +4.3%); Super League untested |
+| [Rugby union](research/model_boost_2026_12_17/rugby_union/REPORT.md) | 9,171 games | 51%, about −5% at the average price |
+| [Soccer](research/model_boost_2026_12_17/soccer/REPORT.md) | 56,549 games, over/under 2.5 goals | −4.6% to −5.8% at Pinnacle closing prices; corners and first half untested |
+| [Tennis](research/model_boost_2026_12_17/tennis/REPORT.md) | match winner, about 49,500 matches | −5% to −6% at Pinnacle closing prices; games handicap and totals untested |
+
+- **Owner decision, research models only.** Historical closing lines and prices may be downloaded and stored to test models (recorded in the sport reports above). Bookmaker lines are not allowed as model inputs or priors. No change to the card rules ([CORE](CORE.md): `SPORTS_ONLY / MARKET_BLIND`, `STATS-ONLY-v2`, `FREEZE-v2`) was ordered.
+
+## 17 December 2026 — research: recovered fixtures, backfill and joint validation through 15 December AEDT (research only; no version change)
+
+- [16 December audit](research/audit_2026_12_16/README.md): recovered fixtures, settlement records, score fits, replay tests and a prospective journal.
+- [Competition calibration](research/audit_2026_12_16/improve/competition_fit/README.md) and a [historical backfill with refits](research/audit_2026_12_16/source_refresh/README.md); two verified score conflicts resolved.
+- The retrained joint model did not beat its predecessor on the same logged lines, so the previous model [was kept](research/audit_2026_12_16/improve/README.md).
+- [Opponent-adjusted ratings for all ten sports](research/sport_models/ratings_2026_12_15/README.md) (dated 15 December), for research.
+
+## 14 December 2026 — research: ten-sport refresh and T20 forecasts (research only; no version change)
+
+- [Ten-sport model refresh](research/sport_models/refresh_2026_12_14/README.md) with four-outcome game logs (`python -m ml.sport_models log`), holdout and supplied-line replays, and `ml/pair_lab/`. The AFL fit and raw archives stay private.
+- T20 [batting-order forecast](research/sport_models/batting_order_2026_12_14/README.md) for a side that chases or before the toss, carry-forward of stored innings and [reconciled fits](research/sport_models/reconciled_2026_12_14/README.md). One-chat preparation no longer writes suggested request times.
+- [T20 fit with second-innings form and team-sheet player strength](research/sport_models/t20_inputs_2026_12_14/README.md), now the default T20 research forecast (2026 held-out Brier 0.5451 against 0.5522 batting first).
+
+## 12 December 2026 — research: portable sport models (research only; no version change)
+
+- Research-only sport and form models in `ml/sport_models/`, including first-innings T20 joint projections for six and twenty overs, with [instructions for another AI chat](MODEL_QUICKSTART.md). Private AFL inputs and the AFL fit are not published. Live ranking and settlement are unchanged.
+
+## 7 December 2026 — bulk statistics round two (owner request; no version change)
+
+Owner: more leagues and games, baseball, basketball, and post-match reports. [Index](research/bulk_stats/ROUND2.md).
+- `research/bulk_stats/*_r2/`: baseball (MLB Stats API, Retrosheet, FanGraphs), Fox Sports box scores (NBA, NHL, MLB, NFL, partial),
+  11v11 soccer line-ups, NBL, hockey, rugby, CFL and tennis match statistics from sources whose rules allow scripted reading.
+- `research/bulk_stats/reports_r2/`: 7,711 post-match report links (link and metadata only, up to two per game, partial coverage).
+- Baseball pitch-level tables are left out of this commit (size). FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 6 December 2026 — fixing why the picks lost: reporting rule, current history, country-named leagues (owner requests; no version change)
+
+Owner: "fix the problems you found so the picks improve". [Record](research/verification/framework_change_2026-12-06-1/IMPLEMENTATION.md).
+- RUNBOOK §10 (REPORT-v1): card replies lead with the RANK-v6 result, "No pick" when nothing is ranked; excluded sides are
+  leans with their reason, never "Pick". RANK-v6 has ranked no line since 4 December.
+- Learning store: NBA and NHL results to 5 December, Bundesliga, Premier League, La Liga and Serie A results to 5 December
+  (Fox Sports scoreboards, record-advance checks), and Liiga 2021-22 to 5 December (liiga.fi API). Data packs read CURRENT.
+- `research/one_chat/COMPETITION_ALIASES.csv`: "Germany Bundesliga 1", "English Premier League", "Finland SM Liiga" and
+  "Australia NBL" now reach their history; every soccer card's pack had said NO_HISTORY_FOR_COMPETITION.
+- `research/bulk_stats/`: five seasons of cricket, soccer, NFL, tennis, rugby and Liiga statistics from free sources whose rules
+  allow scripted reading.
+- FREEZE-v2 holds: no statistical, selection or kit change.
+
+## 5 December 2026 — NBL sources re-tested and one added (owner request; no version change)
+
+Owner request after the Adelaide 36ers v Tasmania JackJumpers request could not be researched: "add these as alternative
+sources, and keep checking for accessible sources". [Record](research/verification/source_retest_2026-12-05-1/REPORT.md).
+- `research/source_routes/PREGAME_SOURCES.csv`: new NBL row, Wikipedia's 2026–27 NBL season page (ladder with points for
+  and against, results by round; plain fetch). Fancrew's NBL team stats row is now `RENDERER_ONLY`: a plain fetch shows
+  no figures, a browser shows the full team table.
+- The owner's cloud environment now allows the NBL, Fancrew, ESPN Australia, Wikipedia, both clubs', AHL and
+  cricket.com.au hosts.
+- Not added: the NBL ladder page, the AHL game centre and the cricket.com.au scorecard (their figures come from separate
+  keyed feeds), ESPN Australia (refuses the chat reader) and the club sites (no fact checked yet).
+
 ## 5 December 2026 — LATE-GRACE-v1 (owner order; SCV-2026.12.05-v23, other versions unchanged): the first 15 minutes after the listed start are normal
 
 Owner order: "add a rule that pre game research can go on up to 15 minutes past the official start time, and this should be

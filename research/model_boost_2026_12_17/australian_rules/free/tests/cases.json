@@ -1,0 +1,190 @@
+{
+ "games": [
+  {
+   "sport": "Australian Rules",
+   "competition": "AFL",
+   "home": "Collingwood",
+   "away": "Carlton",
+   "scheduled_start": "2027-03-20T08:40:00+00:00"
+  },
+  {
+   "sport": "Australian Rules",
+   "competition": "AFL",
+   "home": "West Coast",
+   "away": "Geelong",
+   "scheduled_start": "2027-06-19T08:40:00+00:00",
+   "info": {
+    "weather": [
+     "14 C, rain 6 mm, wind 30 km/h"
+    ],
+    "venue": [
+     "Optus Stadium"
+    ]
+   }
+  },
+  {
+   "sport": "Australian Rules",
+   "competition": "AFL Grand Final",
+   "home": "Geelong",
+   "away": "Brisbane Lions",
+   "scheduled_start": "2027-09-25T04:30:00+00:00",
+   "venue": "M.C.G.",
+   "venue_state": "VIC"
+  },
+  {
+   "sport": "Australian Rules",
+   "competition": "AFLW",
+   "home": "North Melbourne",
+   "away": "Richmond",
+   "scheduled_start": "2027-09-04T04:30:00+00:00"
+  }
+ ],
+ "margins": [
+  -40.5,
+  -12.5,
+  -12,
+  0,
+  7,
+  20.5
+ ],
+ "totals": [
+  70.5,
+  90,
+  150.5,
+  165,
+  180.5
+ ],
+ "grid_m": [
+  -60,
+  60
+ ],
+ "grid_t": [
+  60,
+  240
+ ],
+ "past": {
+  "sport": "Australian Rules",
+  "competition": "AFL",
+  "home": "Sydney",
+  "away": "Carlton",
+  "scheduled_start": "2026-05-16T09:00:00+00:00"
+ },
+ "past_as_of": "2025-06-01",
+ "rest_game": {
+  "sport": "Australian Rules",
+  "competition": "AFL",
+  "home": "Collingwood",
+  "away": "Carlton",
+  "scheduled_start": "2027-05-20T08:40:00+00:00"
+ },
+ "typical_rest": 7,
+ "rest_pair": [
+  5,
+  13
+ ],
+ "rest_used": true,
+ "names": {
+  "refused": [
+   [
+    "AFL U18 Championships",
+    "Port Adelaide",
+    "Sydney",
+    "under 18"
+   ],
+   [
+    "AFL Reserves",
+    "Port Adelaide",
+    "Sydney",
+    "reserve"
+   ],
+   [
+    "AFL",
+    "Brisbane Lions Reserves",
+    "Sydney",
+    "reserve"
+   ],
+   [
+    "AFL",
+    "Box Hill Hawks",
+    "Werribee Tigers",
+    "Box Hill Hawks"
+   ],
+   [
+    "AFL",
+    "Tasmania Devils",
+    "Sydney",
+    "Tasmania Devils"
+   ],
+   [
+    "AFL",
+    "Fitzroy",
+    "Sydney",
+    "Fitzroy"
+   ],
+   [
+    "VFLW Premiership",
+    "Box Hill Hawks",
+    "Casey Demons",
+    "VFL"
+   ],
+   [
+    "SANFL Premiership",
+    "Port Adelaide",
+    "Sydney",
+    "SANFL"
+   ]
+  ],
+  "same": [
+   [
+    [
+     "AFL",
+     "Collingwood W",
+     "Carlton W"
+    ],
+    [
+     "AFLW",
+     "Collingwood",
+     "Carlton"
+    ]
+   ],
+   [
+    [
+     "AUSTRALIA: AFL W",
+     "Collingwood",
+     "Carlton"
+    ],
+    [
+     "AFLW",
+     "Collingwood",
+     "Carlton"
+    ]
+   ],
+   [
+    [
+     "AFL",
+     "Sydney Swans",
+     "GWS Giants"
+    ],
+    [
+     "AFL",
+     "Sydney",
+     "Greater Western Sydney"
+    ]
+   ]
+  ],
+  "different": [
+   [
+    [
+     "AFL",
+     "Collingwood W",
+     "Carlton W"
+    ],
+    [
+     "AFL",
+     "Collingwood",
+     "Carlton"
+    ]
+   ]
+  ]
+ }
+}

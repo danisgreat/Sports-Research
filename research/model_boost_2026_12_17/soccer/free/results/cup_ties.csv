@@ -1,0 +1,26 @@
+family,scope,tie,games,model,usual,diff,lo,hi,expected_over,actual_over,passes
+fh,"domestic cups, complete seasons",all,6088,0.550059,0.556338,-0.006279,-0.008847,-0.003496,0.378192,0.38157,True
+fh,"domestic cups, complete seasons",same division,1554,0.531009,0.533262,-0.002253,-0.00629,0.001947,0.365483,0.343629,False
+fh,"domestic cups, complete seasons",across divisions,1733,0.557571,0.565815,-0.008245,-0.012773,-0.003442,0.375842,0.402193,True
+fh,"domestic cups, complete seasons",one side without a league on file,1837,0.548972,0.562381,-0.01341,-0.019282,-0.008111,0.381649,0.391943,True
+fh,"domestic cups, complete seasons",both sides without a league on file,964,0.569336,0.564982,0.004354,-0.003485,0.011921,0.396317,0.385892,False
+ft,"domestic cups, complete seasons",all,6960,0.573992,0.587991,-0.013999,-0.017687,-0.010307,0.575526,0.581466,True
+ft,"domestic cups, complete seasons",same division,1601,0.55802,0.579256,-0.021236,-0.02814,-0.014301,0.548362,0.511555,True
+ft,"domestic cups, complete seasons",across divisions,1733,0.573563,0.582646,-0.009083,-0.016063,-0.002136,0.561713,0.585113,True
+ft,"domestic cups, complete seasons",one side without a league on file,2038,0.576426,0.595324,-0.018898,-0.026196,-0.011238,0.582854,0.617763,True
+ft,"domestic cups, complete seasons",both sides without a league on file,1588,0.58744,0.593222,-0.005782,-0.013241,0.001652,0.608583,0.601385,False
+corners,"domestic cups, complete seasons",all,1733,0.62833,0.629003,-0.000674,-0.005932,0.005044,0.655163,0.629544,False
+corners,"domestic cups, complete seasons",same division,658,0.614132,0.620741,-0.006608,-0.014454,0.001761,0.644466,0.639818,False
+corners,"domestic cups, complete seasons",across divisions,936,0.640176,0.636247,0.003929,-0.003195,0.011305,0.663283,0.628205,False
+corners,"domestic cups, complete seasons",one side without a league on file,132,0.615158,0.618568,-0.00341,-0.022487,0.016846,0.650229,0.583333,False
+corners,"domestic cups, complete seasons",both sides without a league on file,7,,,,,,,,False
+corners,cups without usable goals,all,132,0.618718,0.625596,-0.006878,-0.0214,0.00752,0.665264,0.621212,False
+corners,cups without usable goals,same division,42,0.637181,0.641876,-0.004695,-0.032954,0.025753,0.652336,0.619048,False
+corners,cups without usable goals,across divisions,68,0.609014,0.618752,-0.009738,-0.030835,0.01103,0.676773,0.632353,False
+corners,cups without usable goals,one side without a league on file,22,,,,,,,,False
+corners,cups without usable goals,both sides without a league on file,0,,,,,,,,False
+corners,Coupe de France,all,142,0.618447,0.629167,-0.01072,-0.02613,0.004806,0.626474,0.591549,False
+corners,Coupe de France,same division,65,0.587974,0.605589,-0.017614,-0.036485,0.002558,0.635431,0.630769,False
+corners,Coupe de France,across divisions,60,0.640647,0.649646,-0.008999,-0.039161,0.020262,0.614445,0.55,False
+corners,Coupe de France,one side without a league on file,16,,,,,,,,False
+corners,Coupe de France,both sides without a league on file,1,,,,,,,,False

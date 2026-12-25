@@ -38,3 +38,11 @@ The hockey validator now uses the venue date of the provider's UTC start and bot
 [HELD_OUT.csv](HELD_OUT.csv) preserves all 25 held games. A North American December 15 date can fall on December 16 AEDT. The China NBL game scheduled at 22:30 AEDT on December 15 lacks a verified finish before midnight. Neither it nor the post-cutoff games enters this exam.
 
 The older match ledger still uses score agreement to select some dates outside the revised schedule joins. 858 retained rows have a MATCHED_ date basis, including 21 series lower bounds. Another 244 use a reporting date. Treat these as historical diagnostics. A strict pregame comparison should independently establish the schedule and pre-start data availability first. This exam must stay separate from fitting and model selection.
+
+## Found on 23 December 2026: five part-game lines stored as full-game lines
+
+[MISLABELLED_LINES.csv](MISLABELLED_LINES.csv) lists the ten rows (five lines, both sides). "H1 Over/Under 84.5" (P-035) is a first-half line. "After 6" and "after 5" (P-216, P-236, P-237, P-238) are runs after that many overs. The parser in `build.py` only knows "1H" and "first half", and needs the word "overs".
+
+BOOK_LINES.csv and `build.py` are unchanged, because three earlier studies are pinned to this file by SHA-256 (`continuation/simulation.json`, `continuation/training/paths.json`, `continuation/training/review/receipts.json`). In a new comparison, leave out the eight cricket rows and read the two basketball rows as first-half lines. A corrected exam has 3,551 rows. The grades are right for the real contracts; only the labels are wrong.
+
+`test_cutoff_and_rebuild` fails, and failed before this note. Seven cards of early December are held in two log folders (`intake/2026-12-05-1` and `intake/2026-12-06-1`). A rebuild names the first folder on 36 rows where the stored file names the second. Lines, sides, grades and probabilities are the same.

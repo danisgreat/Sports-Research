@@ -1,0 +1,341 @@
+info,variant,comp,year,what,value
+n,V1,NFL,2017,HANDICAP,1.1398
+n,V1,NFL,2017,TOTAL,1.0789
+n,V1,NFL,2017,WINNER,0.9369
+n,V1,NFL,2018,HANDICAP,1.0358
+n,V1,NFL,2018,TOTAL,1.0361
+n,V1,NFL,2018,WINNER,1.0718
+n,V1,NFL,2019,HANDICAP,1.04
+n,V1,NFL,2019,TOTAL,1.0149
+n,V1,NFL,2019,WINNER,1.0816
+n,V1,NFL,2020,HANDICAP,1.0426
+n,V1,NFL,2020,TOTAL,1.0041
+n,V1,NFL,2020,WINNER,1.005
+n,V1,NFL,2021,HANDICAP,1.0344
+n,V1,NFL,2021,TOTAL,1.0042
+n,V1,NFL,2021,WINNER,0.994
+n,V1,NFL,2022,HANDICAP,1.0076
+n,V1,NFL,2022,TOTAL,0.9902
+n,V1,NFL,2022,WINNER,0.9751
+n,V1,NFL,2023,HANDICAP,1.0152
+n,V1,NFL,2023,TOTAL,0.9948
+n,V1,NFL,2023,WINNER,0.949
+n,V1,NFL,2024,HANDICAP,1.0192
+n,V1,NFL,2024,TOTAL,0.9995
+n,V1,NFL,2024,WINNER,0.9584
+n,V1,NFL,2025,HANDICAP,1.0152
+n,V1,NFL,2025,TOTAL,1.0145
+n,V1,NFL,2025,WINNER,0.9804
+n,V1,NFL,2026,HANDICAP,1.0059
+n,V1,NFL,2026,TOTAL,1.0152
+n,V1,NFL,2026,WINNER,0.9694
+n,V1,NCAA FBS,2017,HANDICAP,1.0414
+n,V1,NCAA FBS,2017,TOTAL,1.1368
+n,V1,NCAA FBS,2017,WINNER,0.9196
+n,V1,NCAA FBS,2018,HANDICAP,1.0154
+n,V1,NCAA FBS,2018,TOTAL,1.0515
+n,V1,NCAA FBS,2018,WINNER,0.9754
+n,V1,NCAA FBS,2019,HANDICAP,1.0354
+n,V1,NCAA FBS,2019,TOTAL,1.0847
+n,V1,NCAA FBS,2019,WINNER,1.007
+n,V1,NCAA FBS,2020,HANDICAP,1.0336
+n,V1,NCAA FBS,2020,TOTAL,1.0593
+n,V1,NCAA FBS,2020,WINNER,1.0475
+n,V1,NCAA FBS,2021,HANDICAP,1.0232
+n,V1,NCAA FBS,2021,TOTAL,1.0642
+n,V1,NCAA FBS,2021,WINNER,1.0361
+n,V1,NCAA FBS,2022,HANDICAP,1.0039
+n,V1,NCAA FBS,2022,TOTAL,1.0711
+n,V1,NCAA FBS,2022,WINNER,1.0148
+n,V1,NCAA FBS,2023,HANDICAP,1.0035
+n,V1,NCAA FBS,2023,TOTAL,1.0806
+n,V1,NCAA FBS,2023,WINNER,1.0026
+n,V1,NCAA FBS,2024,HANDICAP,1.0065
+n,V1,NCAA FBS,2024,TOTAL,1.0682
+n,V1,NCAA FBS,2024,WINNER,1.0175
+n,V1,NCAA FBS,2025,HANDICAP,1.0073
+n,V1,NCAA FBS,2025,TOTAL,1.0689
+n,V1,NCAA FBS,2025,WINNER,1.0217
+n,V1,NCAA FBS,2026,HANDICAP,1.0041
+n,V1,NCAA FBS,2026,TOTAL,1.0606
+n,V1,NCAA FBS,2026,WINNER,1.0379
+n,V1,NCAA FCS,2017,HANDICAP,1.0039
+n,V1,NCAA FCS,2017,TOTAL,0.966
+n,V1,NCAA FCS,2017,WINNER,0.9713
+n,V1,NCAA FCS,2018,HANDICAP,0.9852
+n,V1,NCAA FCS,2018,TOTAL,0.9965
+n,V1,NCAA FCS,2018,WINNER,1.0299
+n,V1,NCAA FCS,2019,HANDICAP,0.9691
+n,V1,NCAA FCS,2019,TOTAL,1.0202
+n,V1,NCAA FCS,2019,WINNER,0.9879
+n,V1,NCAA FCS,2020,HANDICAP,0.997
+n,V1,NCAA FCS,2020,TOTAL,1.0116
+n,V1,NCAA FCS,2020,WINNER,0.9885
+n,V1,NCAA FCS,2021,HANDICAP,0.9989
+n,V1,NCAA FCS,2021,TOTAL,1.0158
+n,V1,NCAA FCS,2021,WINNER,0.9874
+n,V1,NCAA FCS,2022,HANDICAP,0.9914
+n,V1,NCAA FCS,2022,TOTAL,1.0182
+n,V1,NCAA FCS,2022,WINNER,0.9698
+n,V1,NCAA FCS,2023,HANDICAP,1.0001
+n,V1,NCAA FCS,2023,TOTAL,1.0204
+n,V1,NCAA FCS,2023,WINNER,1.0014
+n,V1,NCAA FCS,2024,HANDICAP,1.0032
+n,V1,NCAA FCS,2024,TOTAL,1.0114
+n,V1,NCAA FCS,2024,WINNER,0.9866
+n,V1,NCAA FCS,2025,HANDICAP,1.0063
+n,V1,NCAA FCS,2025,TOTAL,1.0082
+n,V1,NCAA FCS,2025,WINNER,0.9975
+n,V1,NCAA FCS,2026,HANDICAP,1.0078
+n,V1,NCAA FCS,2026,TOTAL,1.011
+n,V1,NCAA FCS,2026,WINNER,1.0147
+n,V3,NFL,2017,margin lambda 1000,post=+0.52 neutral=+1.05 last2 x margin/10=+0.23 early x margin/10=+0.59
+n,V3,NFL,2017,total lambda 1000,post=-1.20 neutral=-1.01 last2=+0.39 early=+0.23
+n,V3,NFL,2018,margin lambda 1000,post=+1.85 neutral=+1.64 last2 x margin/10=-0.51 early x margin/10=-0.85
+n,V3,NFL,2018,total lambda 1000,post=-0.47 neutral=-1.96 last2=-0.61 early=-0.10
+n,V3,NFL,2019,margin lambda 10000,post=+0.23 neutral=+0.08 last2 x margin/10=-0.14 early x margin/10=-0.33
+n,V3,NFL,2019,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=-0.00 early=+0.00
+n,V3,NFL,2020,margin lambda 1e+09,post=+0.00 neutral=-0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+n,V3,NFL,2020,total lambda 10000,post=-0.14 neutral=-0.59 last2=-0.04 early=-0.02
+n,V3,NFL,2021,margin lambda 1e+09,post=+0.00 neutral=-0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+n,V3,NFL,2021,total lambda 3000,post=-0.27 neutral=-1.56 last2=-0.15 early=+0.24
+n,V3,NFL,2022,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+n,V3,NFL,2022,total lambda 10000,post=-0.16 neutral=-0.72 last2=-0.01 early=+0.05
+n,V3,NFL,2023,margin lambda 1000,post=+1.18 neutral=+0.20 last2 x margin/10=-0.94 early x margin/10=-1.47
+n,V3,NFL,2023,total lambda 1e+09,post=-0.00 neutral=-0.00 last2=+0.00 early=-0.00
+n,V3,NFL,2024,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+n,V3,NFL,2024,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=+0.00 early=-0.00
+n,V3,NFL,2025,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+n,V3,NFL,2025,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=-0.00 early=-0.00
+n,V3,NFL,2026,margin lambda 10,post=+2.09 neutral=+1.56 last2 x margin/10=-0.94 early x margin/10=-0.98
+n,V3,NFL,2026,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=-0.00 early=-0.00
+n,V3,NCAA FBS,2017,margin lambda 1000,post x margin/10=-1.70 neutral=+1.87 division gap=+1.13 early x margin/10=-0.14
+n,V3,NCAA FBS,2017,total lambda 1000,post=-0.54 neutral=+1.04 division gap=+0.64 early=+0.21
+n,V3,NCAA FBS,2018,margin lambda 1000,post x margin/10=-1.22 neutral=+0.11 division gap=+1.32 early x margin/10=-0.43
+n,V3,NCAA FBS,2018,total lambda 1000,post=-0.12 neutral=+0.62 division gap=+0.61 early=-0.58
+n,V3,NCAA FBS,2019,margin lambda 1e+09,post x margin/10=-0.00 neutral=+0.00 division gap=+0.00 early x margin/10=-0.00
+n,V3,NCAA FBS,2019,total lambda 1e+09,post=-0.00 neutral=-0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FBS,2020,margin lambda 300,post x margin/10=-1.60 neutral=+0.78 division gap=+3.04 early x margin/10=-0.54
+n,V3,NCAA FBS,2020,total lambda 1e+09,post=+0.00 neutral=+0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FBS,2021,margin lambda 10,post x margin/10=-1.97 neutral=+1.11 division gap=+3.79 early x margin/10=-0.89
+n,V3,NCAA FBS,2021,total lambda 1e+09,post=+0.00 neutral=+0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FBS,2022,margin lambda 10,post x margin/10=-2.61 neutral=+0.48 division gap=+3.56 early x margin/10=-0.90
+n,V3,NCAA FBS,2022,total lambda 1e+09,post=+0.00 neutral=-0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FBS,2023,margin lambda 300,post x margin/10=-2.54 neutral=+0.31 division gap=+3.46 early x margin/10=-0.70
+n,V3,NCAA FBS,2023,total lambda 1e+09,post=-0.00 neutral=-0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FBS,2024,margin lambda 10,post x margin/10=-3.12 neutral=+0.20 division gap=+3.80 early x margin/10=-0.81
+n,V3,NCAA FBS,2024,total lambda 1000,post=+0.51 neutral=-0.91 division gap=+1.22 early=-0.48
+n,V3,NCAA FBS,2025,margin lambda 10,post x margin/10=-2.81 neutral=+0.36 division gap=+4.04 early x margin/10=-0.79
+n,V3,NCAA FBS,2025,total lambda 10,post=+0.80 neutral=-0.93 division gap=+1.68 early=-0.77
+n,V3,NCAA FBS,2026,margin lambda 10,post x margin/10=-2.33 neutral=+0.46 division gap=+4.22 early x margin/10=-0.74
+n,V3,NCAA FBS,2026,total lambda 10,post=+0.79 neutral=-1.34 division gap=+1.74 early=-0.80
+n,V3,NCAA FCS,2017,margin lambda 1000,post x margin/10=-2.66 neutral=-1.15 division gap=+2.54 early x margin/10=-0.34
+n,V3,NCAA FCS,2017,total lambda 1000,post=-4.42 neutral=-1.31 division gap=-0.27 early=+0.50
+n,V3,NCAA FCS,2018,margin lambda 1000,post x margin/10=-0.03 neutral=-0.93 division gap=+2.81 early x margin/10=-0.14
+n,V3,NCAA FCS,2018,total lambda 1000,post=-4.67 neutral=-1.58 division gap=-0.15 early=+0.00
+n,V3,NCAA FCS,2019,margin lambda 1000,post x margin/10=+0.79 neutral=-0.63 division gap=+3.48 early x margin/10=+0.02
+n,V3,NCAA FCS,2019,total lambda 1e+09,post=-0.00 neutral=-0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FCS,2020,margin lambda 1000,post x margin/10=-0.18 neutral=-0.99 division gap=+2.95 early x margin/10=-0.14
+n,V3,NCAA FCS,2020,total lambda 1e+09,post=-0.00 neutral=+0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FCS,2021,margin lambda 1e+09,post x margin/10=-0.00 neutral=-0.00 division gap=+0.00 early x margin/10=+0.00
+n,V3,NCAA FCS,2021,total lambda 10000,post=-0.58 neutral=+0.45 division gap=+0.35 early=+0.32
+n,V3,NCAA FCS,2022,margin lambda 10,post x margin/10=-0.81 neutral=-0.68 division gap=+4.84 early x margin/10=-0.52
+n,V3,NCAA FCS,2022,total lambda 1e+09,post=-0.00 neutral=+0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FCS,2023,margin lambda 10,post x margin/10=-0.74 neutral=-0.38 division gap=+5.09 early x margin/10=-0.60
+n,V3,NCAA FCS,2023,total lambda 1e+09,post=-0.00 neutral=+0.00 division gap=+0.00 early=+0.00
+n,V3,NCAA FCS,2024,margin lambda 1000,post x margin/10=+0.69 neutral=+0.17 division gap=+3.46 early x margin/10=-0.34
+n,V3,NCAA FCS,2024,total lambda 1e+09,post=+0.00 neutral=-0.00 division gap=+0.00 early=-0.00
+n,V3,NCAA FCS,2025,margin lambda 100,post x margin/10=+1.00 neutral=-0.18 division gap=+4.95 early x margin/10=-0.65
+n,V3,NCAA FCS,2025,total lambda 1e+09,post=+0.00 neutral=-0.00 division gap=+0.00 early=-0.00
+n,V3,NCAA FCS,2026,margin lambda 10,post x margin/10=+0.86 neutral=-0.16 division gap=+5.42 early x margin/10=-0.72
+n,V3,NCAA FCS,2026,total lambda 1e+09,post=+0.00 neutral=+0.00 division gap=+0.00 early=-0.00
+f,V1,NFL,2017,HANDICAP,1.1438
+f,V1,NFL,2017,TOTAL,1.0815
+f,V1,NFL,2017,WINNER,0.9471
+f,V1,NFL,2018,HANDICAP,1.0356
+f,V1,NFL,2018,TOTAL,1.0604
+f,V1,NFL,2018,WINNER,1.0965
+f,V1,NFL,2019,HANDICAP,1.0353
+f,V1,NFL,2019,TOTAL,1.0246
+f,V1,NFL,2019,WINNER,1.0999
+f,V1,NFL,2020,HANDICAP,1.0425
+f,V1,NFL,2020,TOTAL,1.0022
+f,V1,NFL,2020,WINNER,1.0274
+f,V1,NFL,2021,HANDICAP,1.0353
+f,V1,NFL,2021,TOTAL,0.9958
+f,V1,NFL,2021,WINNER,1.0162
+f,V1,NFL,2022,HANDICAP,1.0106
+f,V1,NFL,2022,TOTAL,0.9814
+f,V1,NFL,2022,WINNER,0.999
+f,V1,NFL,2023,HANDICAP,1.0172
+f,V1,NFL,2023,TOTAL,0.997
+f,V1,NFL,2023,WINNER,0.9727
+f,V1,NFL,2024,HANDICAP,1.0215
+f,V1,NFL,2024,TOTAL,1.0022
+f,V1,NFL,2024,WINNER,0.979
+f,V1,NFL,2025,HANDICAP,1.0177
+f,V1,NFL,2025,TOTAL,1.0207
+f,V1,NFL,2025,WINNER,1.0029
+f,V1,NFL,2026,HANDICAP,1.0052
+f,V1,NFL,2026,TOTAL,1.022
+f,V1,NFL,2026,WINNER,0.9883
+f,V1,NCAA FBS,2017,HANDICAP,1.0
+f,V1,NCAA FBS,2017,TOTAL,1.0
+f,V1,NCAA FBS,2017,WINNER,1.0
+f,V1,NCAA FBS,2018,HANDICAP,1.0
+f,V1,NCAA FBS,2018,TOTAL,1.0
+f,V1,NCAA FBS,2018,WINNER,1.0
+f,V1,NCAA FBS,2019,HANDICAP,1.0
+f,V1,NCAA FBS,2019,TOTAL,1.0
+f,V1,NCAA FBS,2019,WINNER,1.0
+f,V1,NCAA FBS,2020,HANDICAP,1.0
+f,V1,NCAA FBS,2020,TOTAL,1.0
+f,V1,NCAA FBS,2020,WINNER,1.0
+f,V1,NCAA FBS,2021,HANDICAP,1.0
+f,V1,NCAA FBS,2021,TOTAL,1.0
+f,V1,NCAA FBS,2021,WINNER,1.0
+f,V1,NCAA FBS,2022,HANDICAP,1.0
+f,V1,NCAA FBS,2022,TOTAL,1.0
+f,V1,NCAA FBS,2022,WINNER,1.0
+f,V1,NCAA FBS,2023,HANDICAP,1.0
+f,V1,NCAA FBS,2023,TOTAL,1.0
+f,V1,NCAA FBS,2023,WINNER,1.0
+f,V1,NCAA FBS,2024,HANDICAP,1.0
+f,V1,NCAA FBS,2024,TOTAL,1.0
+f,V1,NCAA FBS,2024,WINNER,1.0
+f,V1,NCAA FBS,2025,HANDICAP,1.0
+f,V1,NCAA FBS,2025,TOTAL,1.0
+f,V1,NCAA FBS,2025,WINNER,1.0
+f,V1,NCAA FBS,2026,HANDICAP,1.0
+f,V1,NCAA FBS,2026,TOTAL,1.0
+f,V1,NCAA FBS,2026,WINNER,1.0
+f,V1,NCAA FCS,2017,HANDICAP,1.0
+f,V1,NCAA FCS,2017,TOTAL,1.0
+f,V1,NCAA FCS,2017,WINNER,1.0
+f,V1,NCAA FCS,2018,HANDICAP,1.0
+f,V1,NCAA FCS,2018,TOTAL,1.0
+f,V1,NCAA FCS,2018,WINNER,1.0
+f,V1,NCAA FCS,2019,HANDICAP,1.0
+f,V1,NCAA FCS,2019,TOTAL,1.0
+f,V1,NCAA FCS,2019,WINNER,1.0
+f,V1,NCAA FCS,2020,HANDICAP,1.0
+f,V1,NCAA FCS,2020,TOTAL,1.0
+f,V1,NCAA FCS,2020,WINNER,1.0
+f,V1,NCAA FCS,2021,HANDICAP,1.0
+f,V1,NCAA FCS,2021,TOTAL,1.0
+f,V1,NCAA FCS,2021,WINNER,1.0
+f,V1,NCAA FCS,2022,HANDICAP,1.0
+f,V1,NCAA FCS,2022,TOTAL,1.0
+f,V1,NCAA FCS,2022,WINNER,1.0
+f,V1,NCAA FCS,2023,HANDICAP,1.0
+f,V1,NCAA FCS,2023,TOTAL,1.0
+f,V1,NCAA FCS,2023,WINNER,1.0
+f,V1,NCAA FCS,2024,HANDICAP,1.0
+f,V1,NCAA FCS,2024,TOTAL,1.0
+f,V1,NCAA FCS,2024,WINNER,1.0
+f,V1,NCAA FCS,2025,HANDICAP,1.0
+f,V1,NCAA FCS,2025,TOTAL,1.0
+f,V1,NCAA FCS,2025,WINNER,1.0
+f,V1,NCAA FCS,2026,HANDICAP,1.0
+f,V1,NCAA FCS,2026,TOTAL,1.0
+f,V1,NCAA FCS,2026,WINNER,1.0
+f,V3,NFL,2017,margin lambda 1000,post=+0.53 neutral=+1.05 last2 x margin/10=+0.23 early x margin/10=+0.57
+f,V3,NFL,2017,total lambda 1000,post=-1.30 neutral=-0.83 last2=+0.47 early=+0.31
+f,V3,NFL,2018,margin lambda 1000,post=+1.85 neutral=+1.64 last2 x margin/10=-0.42 early x margin/10=-0.78
+f,V3,NFL,2018,total lambda 1000,post=-0.60 neutral=-1.75 last2=-0.44 early=-0.01
+f,V3,NFL,2019,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2019,total lambda 1e+09,post=-0.00 neutral=-0.00 last2=-0.00 early=+0.00
+f,V3,NFL,2020,margin lambda 1e+09,post=+0.00 neutral=-0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2020,total lambda 1000,post=-0.95 neutral=-2.75 last2=-0.06 early=-0.08
+f,V3,NFL,2021,margin lambda 1e+09,post=+0.00 neutral=-0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2021,total lambda 1000,post=-0.82 neutral=-2.60 last2=-0.14 early=+0.44
+f,V3,NFL,2022,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2022,total lambda 3000,post=-0.59 neutral=-1.63 last2=+0.07 early=+0.17
+f,V3,NFL,2023,margin lambda 1000,post=+1.25 neutral=+0.26 last2 x margin/10=-0.67 early x margin/10=-1.29
+f,V3,NFL,2023,total lambda 1e+09,post=-0.00 neutral=-0.00 last2=+0.00 early=-0.00
+f,V3,NFL,2024,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2024,total lambda 1e+09,post=-0.00 neutral=-0.00 last2=+0.00 early=-0.00
+f,V3,NFL,2025,margin lambda 1e+09,post=+0.00 neutral=+0.00 last2 x margin/10=-0.00 early x margin/10=-0.00
+f,V3,NFL,2025,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=-0.00 early=-0.00
+f,V3,NFL,2026,margin lambda 10,post=+2.14 neutral=+1.66 last2 x margin/10=-0.56 early x margin/10=-0.80
+f,V3,NFL,2026,total lambda 1e+09,post=+0.00 neutral=-0.00 last2=+0.00 early=-0.00
+n,V2,NFL,2017,margin lambda 1000,catch=-0.40 db=+0.19 dl=-0.36 kick=+0.42 lb=+0.18 ol=-0.05 run=+0.86
+n,V2,NFL,2017,total lambda 1000,catch=-0.11 db=+0.37 dl=-0.10 kick=-1.23 lb=-0.04 ol=+0.09 run=-0.17
+n,V2,NFL,2018,margin lambda 1000,catch=-0.34 db=+0.46 dl=+0.09 kick=+1.04 lb=+1.07 ol=+0.00 run=+1.00
+n,V2,NFL,2018,total lambda 1000,catch=-0.31 db=+0.47 dl=-0.31 kick=-1.63 lb=-0.23 ol=+0.05 run=+0.40
+n,V2,NFL,2019,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=-0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+n,V2,NFL,2019,total lambda 1000,catch=+0.11 db=+0.61 dl=+0.04 kick=-1.34 lb=-0.24 ol=-0.09 run=+0.56
+n,V2,NFL,2020,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+n,V2,NFL,2020,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=-0.00 ol=-0.00 run=+0.00
+n,V2,NFL,2021,margin lambda 1e+09,catch=+0.00 db=-0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+n,V2,NFL,2021,total lambda 3000,catch=-0.01 db=+0.47 dl=+0.19 kick=+0.03 lb=-0.08 ol=-0.13 run=-0.38
+n,V2,NFL,2022,margin lambda 10,catch=+1.07 db=-0.24 dl=+0.18 kick=+1.63 lb=+1.23 ol=+0.34 run=+2.25
+n,V2,NFL,2022,total lambda 300,catch=-0.08 db=+1.14 dl=+0.91 kick=-0.01 lb=-0.46 ol=-0.24 run=-1.10
+n,V2,NFL,2023,margin lambda 10000,catch=+0.15 db=+0.05 dl=+0.02 kick=+0.29 lb=+0.09 ol=+0.05 run=+0.39
+n,V2,NFL,2023,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=-0.00 lb=-0.00 ol=-0.00 run=-0.00
+n,V2,NFL,2024,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+n,V2,NFL,2024,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=-0.00 lb=-0.00 ol=-0.00 run=-0.00
+n,V2,NFL,2025,margin lambda 10,catch=+1.26 db=+0.23 dl=+0.21 kick=+2.10 lb=+0.93 ol=+0.20 run=+1.73
+n,V2,NFL,2025,total lambda 10000,catch=-0.02 db=+0.15 dl=+0.18 kick=-0.09 lb=+0.00 ol=-0.10 run=-0.04
+n,V2,NFL,2026,margin lambda 10,catch=+1.24 db=+0.37 dl=+0.48 kick=+1.71 lb=+1.08 ol=+0.23 run=+1.83
+n,V2,NFL,2026,total lambda 10,catch=+0.13 db=+0.85 dl=+0.87 kick=-0.56 lb=-0.19 ol=-0.54 run=-0.01
+n,V4,NCAA FBS,2017,margin lambda 1000,division gap=+0.98
+n,V4,NCAA FBS,2017,total lambda 1000,division gap=+0.72
+n,V4,NCAA FBS,2018,margin lambda 1000,division gap=+0.68
+n,V4,NCAA FBS,2018,total lambda 1000,division gap=+0.28
+n,V4,NCAA FBS,2019,margin lambda 300,division gap=+1.95
+n,V4,NCAA FBS,2019,total lambda 300,division gap=+2.42
+n,V4,NCAA FBS,2020,margin lambda 10,division gap=+2.07
+n,V4,NCAA FBS,2020,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FBS,2021,margin lambda 3000,division gap=+1.11
+n,V4,NCAA FBS,2021,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FBS,2022,margin lambda 1e+09,division gap=+0.00
+n,V4,NCAA FBS,2022,total lambda 10000,division gap=+0.47
+n,V4,NCAA FBS,2023,margin lambda 10,division gap=+2.08
+n,V4,NCAA FBS,2023,total lambda 10000,division gap=+0.47
+n,V4,NCAA FBS,2024,margin lambda 10,division gap=+1.99
+n,V4,NCAA FBS,2024,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FBS,2025,margin lambda 10,division gap=+2.27
+n,V4,NCAA FBS,2025,total lambda 10000,division gap=+0.48
+n,V4,NCAA FBS,2026,margin lambda 10,division gap=+2.54
+n,V4,NCAA FBS,2026,total lambda 10,division gap=+1.05
+n,V4,NCAA FCS,2017,margin lambda 1000,division gap=+2.17
+n,V4,NCAA FCS,2017,total lambda 1000,division gap=-0.07
+n,V4,NCAA FCS,2018,margin lambda 1000,division gap=+2.61
+n,V4,NCAA FCS,2018,total lambda 1000,division gap=-0.18
+n,V4,NCAA FCS,2019,margin lambda 30,division gap=+5.05
+n,V4,NCAA FCS,2019,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FCS,2020,margin lambda 1000,division gap=+2.70
+n,V4,NCAA FCS,2020,total lambda 10000,division gap=+0.44
+n,V4,NCAA FCS,2021,margin lambda 10000,division gap=+0.86
+n,V4,NCAA FCS,2021,total lambda 3000,division gap=+0.93
+n,V4,NCAA FCS,2022,margin lambda 10,division gap=+3.69
+n,V4,NCAA FCS,2022,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FCS,2023,margin lambda 10,division gap=+3.78
+n,V4,NCAA FCS,2023,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FCS,2024,margin lambda 3000,division gap=+2.17
+n,V4,NCAA FCS,2024,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FCS,2025,margin lambda 1000,division gap=+3.17
+n,V4,NCAA FCS,2025,total lambda 1e+09,division gap=+0.00
+n,V4,NCAA FCS,2026,margin lambda 10,division gap=+3.94
+n,V4,NCAA FCS,2026,total lambda 1e+09,division gap=+0.00
+f,V2,NFL,2017,margin lambda 1000,catch=-0.40 db=+0.19 dl=-0.35 kick=+0.45 lb=+0.19 ol=-0.05 run=+0.87
+f,V2,NFL,2017,total lambda 1000,catch=-0.09 db=+0.36 dl=-0.04 kick=-1.24 lb=+0.01 ol=+0.12 run=-0.10
+f,V2,NFL,2018,margin lambda 1000,catch=-0.35 db=+0.46 dl=+0.11 kick=+1.06 lb=+1.07 ol=-0.00 run=+1.02
+f,V2,NFL,2018,total lambda 1000,catch=-0.32 db=+0.45 dl=-0.22 kick=-1.72 lb=-0.15 ol=+0.05 run=+0.38
+f,V2,NFL,2019,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=-0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+f,V2,NFL,2019,total lambda 1000,catch=+0.12 db=+0.61 dl=+0.16 kick=-1.48 lb=-0.12 ol=-0.08 run=+0.53
+f,V2,NFL,2020,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+f,V2,NFL,2020,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=-0.00 ol=-0.00 run=+0.00
+f,V2,NFL,2021,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+f,V2,NFL,2021,total lambda 3000,catch=-0.00 db=+0.46 dl=+0.23 kick=+0.02 lb=-0.02 ol=-0.12 run=-0.30
+f,V2,NFL,2022,margin lambda 10,catch=+1.05 db=-0.22 dl=+0.22 kick=+1.66 lb=+1.22 ol=+0.33 run=+2.23
+f,V2,NFL,2022,total lambda 300,catch=-0.12 db=+1.10 dl=+0.97 kick=+0.06 lb=-0.39 ol=-0.24 run=-0.92
+f,V2,NFL,2023,margin lambda 10000,catch=+0.15 db=+0.05 dl=+0.02 kick=+0.29 lb=+0.09 ol=+0.05 run=+0.39
+f,V2,NFL,2023,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=-0.00 lb=-0.00 ol=-0.00 run=-0.00
+f,V2,NFL,2024,margin lambda 1e+09,catch=+0.00 db=+0.00 dl=+0.00 kick=+0.00 lb=+0.00 ol=+0.00 run=+0.00
+f,V2,NFL,2024,total lambda 1e+09,catch=-0.00 db=+0.00 dl=+0.00 kick=-0.00 lb=-0.00 ol=-0.00 run=-0.00
+f,V2,NFL,2025,margin lambda 10,catch=+1.26 db=+0.23 dl=+0.23 kick=+2.13 lb=+0.91 ol=+0.19 run=+1.71
+f,V2,NFL,2025,total lambda 3000,catch=-0.04 db=+0.33 dl=+0.44 kick=-0.17 lb=+0.02 ol=-0.22 run=-0.05
+f,V2,NFL,2026,margin lambda 10,catch=+1.23 db=+0.37 dl=+0.48 kick=+1.72 lb=+1.08 ol=+0.23 run=+1.80
+f,V2,NFL,2026,total lambda 10,catch=+0.19 db=+0.82 dl=+0.98 kick=-0.39 lb=-0.09 ol=-0.46 run=+0.13

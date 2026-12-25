@@ -1,0 +1,11 @@
+item,games,expected_misses,low,high,happened,chance_of_this_many_or_more
+"A main: single chances as stated, no link",420,60.8,47,75,66,0.251
+A main: chances as stated on the archived report,420,51.8,39,65,66,0.022
+"A main: stated single chances, estimated link",420,53.8,41,67,66,0.043
+"A main: monthly calibration from earlier cards, estimated link",420,54.9,42,69,66,0.062
+A main: one calibration slope fitted in hindsight (0.51),420,69.8,55,85,66,0.713
+A main by support: no history for the teams or the league (sport-wide prior),29,3.4,0,7,5,0.241
+"A main by support: league history only, no team history",126,13.4,7,20,19,0.072
+A main by support: team history,265,36.9,26,48,42,0.204
+B baseline: chances as stated,23,3.9,1,8,5,0.346
+B selector: chances as stated,23,4.0,1,8,7,0.092

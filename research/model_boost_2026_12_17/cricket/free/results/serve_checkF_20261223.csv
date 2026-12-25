@@ -1,0 +1,16 @@
+comp,contract,on_file,held_out,said,was,gap_lo,gap_hi,slope,logloss,passes
+T20 Cricket Ireland Inter-Provincial Twenty20 Trophy,T20_total,98,69,0.5001,0.4623,-0.1121,0.0359,0.8444,0.6248,True
+ODM Cricket Ireland Inter-Provincial Limited Over Cup,ODI_total,77,44,0.4928,0.5795,-0.0155,0.1851,0.8553,0.6305,True
+T20 Major Clubs T20 Tournament,T20_total,99,64,0.5,0.4844,-0.0953,0.0642,0.8035,0.631,True
+ODM Major Clubs Limited Over Tournament,ODI_total,134,83,0.4928,0.5096,-0.0602,0.0937,0.7719,0.6379,True
+T20 European T20 Premier League,T20_total,28,3,,,,,,,
+ODM ECB Women's One-Day Cup,ODI_total,115,79,0.496,0.5165,-0.0429,0.0862,1.224,0.5673,True
+RHF Trophy,ODI_total,169,129,0.4896,0.4434,-0.0982,0.0066,1.0041,0.5987,True
+Aus One-Day Cup,ODI_total,113,75,0.4939,0.5027,-0.0712,0.0871,0.8147,0.6303,True
+Eng One-Day Cup,ODI_total,769,594,0.489,0.5227,0.0081,0.0599,0.9523,0.6085,False
+WPL,T20_total,88,63,0.4998,0.5524,-0.0349,0.1431,0.8736,0.6207,True
+NPL,T20_total,93,68,0.5,0.475,-0.1057,0.0559,0.9924,0.5997,True
+Blast Women,T20_total,106,79,0.5,0.4823,-0.0898,0.0493,1.1294,0.5787,True
+MLC,T20_total,104,79,0.5002,0.5063,-0.0711,0.0824,0.7471,0.6412,True
+SA20,T20_total,123,92,0.5003,0.4533,-0.1158,0.0192,0.7135,0.6488,True
+SMAT,T20_total,808,775,0.5002,0.4779,-0.0458,0.002,0.881,0.6177,True

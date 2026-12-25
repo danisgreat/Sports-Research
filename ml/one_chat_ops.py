@@ -40,7 +40,16 @@ ENDPOINTS = {
     "Baseball": ("FULL_GAME", "FULL_GAME_INCL_EXTRAS", "RUNS"),
     "Tennis": ("FULL_MATCH", "COMPLETED_MATCH_RETIREMENT_PER_RULES_TENNIS_10_6", "GAMES"),
 }
-NUM = r"([+\-−]?\d+(?:\.\d+)?)"
+NUM = r"([+\-−]?\d+(?:\.\d+)?)(?![\d,]*\d)"
+# A line on part of a game (first half, first five innings) must never be priced as the whole game.
+PART = re.compile(r"\b(?:half|halves|halftime|quarters?|periods?|innings?|(?:first|second|third|deciding) set|set [1-5]|1h|2h|h1|h2|[1-4]q|q[1-4]|p[1-3]|f5|regulation|overtime|(?<!80 )(?<!90 )min(?:ute)?s?)\b|\b\d(?:st|nd|rd|th)\b", re.I)
+INCLUDING = re.compile(r"\binc(?:l(?:\.|udes|uding|usive of)?|\.)?(?=\W)[^,;)]*", re.I)   # "including overtime" is the whole game
+
+
+def _part(text: str) -> bool:
+    return bool(PART.search(INCLUDING.sub(" ", text)))
+
+
 REPORT_FIELDS = ("game", "card_key", "status", "detail")
 DATA_PACK = "DATA_PACK.csv"   # v30.0: published beside the registered request, so a card can cite it in FACTS
 SOURCE_LADDER = "SOURCE_LADDER.csv"   # SRC-LADDER-v1: the game's live sources in order, with each site's answer (a working file)
@@ -50,7 +59,7 @@ SCHEDULES = "research/one_chat/SCHEDULE_SOURCES.csv"   # competition,schedule_so
 # values) and never become contracts. research/model_boost_2026_12_17/REQUEST_INFO.md says which sport uses which.
 INFO_KEYS = ("price", "prices", "opening", "open", "close", "bet time", "book", "starters", "starting pitchers", "goalies",
              "qb", "qbs", "out", "injuries", "lineups", "lineup", "weather", "venue", "surface", "round", "best of",
-             "batting first", "toss", "format", "referee", "umpire", "rest", "notes")
+             "batting first", "toss", "pitch report", "pitch", "city", "format", "referee", "umpire", "rest", "ranking", "recent matches", "notes")
 INFO_LINE = re.compile(r"^(?P<key>" + "|".join(re.escape(k) for k in sorted(INFO_KEYS, key=len, reverse=True))
                        + r")\s*:\s*(?P<value>.+)$", re.I)
 OT_NOTE = re.compile(r"^\(\s*(?:incl(?:uding|\.)?|inc\.?)\s*(?:OT|overtime)(?:\s*(?:and|&|/|\+)\s*(?:SO|shoot-?outs?))?\s*\)$", re.I)
@@ -78,7 +87,7 @@ def split_messages(text: str) -> list[str]:
 
 
 def _start(line: str) -> str:
-    m = re.search(r"Estimated Game Time Start:\s*(?P<when>.+?)\s*\b(?P<tz>" + "|".join(TZ) + r")\b", line, re.I)
+    m = re.search(r"Estimated Game Time Start:\s*(?P<when>.+?)\s*\b(?P<tz>" + "|".join(TZ) + r")\b(?P<plus>\s*[+\-−]\s*\d{1,2}(?::?\d\d)?)?", line, re.I)
     if not m:
         raise PrepareError("no 'Estimated Game Time Start: … AEDT' line")
     when = re.sub(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,?\s+", "", m["when"].strip().rstrip(","), flags=re.I)
@@ -93,6 +102,13 @@ def _start(line: str) -> str:
     else:
         raise PrepareError(f"start time not understood: {m['when']!r}")
     offset = timedelta(hours=TZ[m["tz"].upper()])
+    if m["plus"]:                                          # "UTC+11", "GMT+05:30"
+        if m["tz"].upper() not in ("UTC", "GMT"):
+            raise PrepareError(f"time zone not understood: {m['tz'] + m['plus']!r}")
+        sign, hours, minutes = re.fullmatch(r"\s*([+\-−])\s*(\d{1,2})(?::?(\d\d))?", m["plus"]).groups()
+        offset = (1 if sign == "+" else -1) * timedelta(hours=int(hours), minutes=int(minutes or 0))
+        if abs(offset) > timedelta(hours=14):
+            raise PrepareError(f"time zone not understood: {m['tz'] + m['plus']!r}")
     return local.replace(tzinfo=timezone(offset)).isoformat()
 
 
@@ -180,7 +196,7 @@ def contracts_for(game: dict, *, mark_supplied: bool = False) -> list[dict]:
             continue
         if sport == "Soccer":
             m = re.search(r"Combined (First Half Goals|Total Goals|Total Corners)\s*:\s*Over/Under\s*" + NUM, ln, re.I)
-            if not m:
+            if not m or _part(ln[:m.start()] + " " + ln[m.end():]) or _num(m[2]) < 0:
                 raise PrepareError(f"line not understood for soccer: {ln!r}")
             what, line = m[1].lower(), _line(_num(m[2]))
             spec = {"first half goals": ("PERIOD", "FIRST_HALF", "FIRST_HALF_INCL_STOPPAGE", "GOALS"),
@@ -193,6 +209,11 @@ def contracts_for(game: dict, *, mark_supplied: bool = False) -> list[dict]:
             if not m:
                 raise PrepareError(f"line not understood for cricket: {ln!r}")
             team, n, line = m["team"].strip(), int(m["n"]), _line(_num(m[3]))
+            if re.search(r"end of (?:over )?\d+ balls", ln, re.I):   # The Hundred counts balls: 25 balls = 5 sets of five, 100 balls = the whole innings
+                each = 5 if "hundred" in game["competition"].lower() else 6
+                if n % each:
+                    raise PrepareError(f"{n} balls is not a whole number of {'sets of five' if each == 5 else 'overs'}: {ln!r}")
+                n //= each
             _side(team, home, away)
             tag = O._slug(team).upper().replace("-", "_")
             if n in (20, 50):
@@ -204,6 +225,8 @@ def contracts_for(game: dict, *, mark_supplied: bool = False) -> list[dict]:
             continue
         m = re.search(r"Combined Total(?: Points| Goals| Runs| Games)?\s*:\s*Over/Under\s*" + NUM, ln, re.I)
         if m:
+            if _part(ln[:m.start()] + " " + ln[m.end():]) or _num(m[1]) < 0:
+                raise PrepareError(f"only full-game totals are priced for this sport: {ln!r}")
             line = _line(_num(m[1]))
             # v29.4: the key includes the line, so two different totals (140.5 and 145.5) are two contracts.
             add(("total", line), "TOTAL", [("OVER", line), ("UNDER", line)], period, endpoint, unit, ln)
@@ -413,7 +436,8 @@ def prepare(message, mini: str, out, *, schedules=None, first: int = 1, source_c
         kit = kit_row_note(game["sport"], game["competition"])
         packet += [f"## {key} · {game['home']} v {game['away']} · {game['competition']} · {game['scheduled_start']}", "",
                    *([kit, ""] if kit else []), *packs[key]["text"], "",
-                   *L.packet_section(plans[key], O.required_facts(game["sport"]), reader),
+                   *L.packet_section(plans[key], O.required_facts(game["sport"]), reader,
+                                     owner={n: L.owner_pages(game["sport"], game["competition"], n) for n in plans[key]}),
                    "Request as sent:", "", "```text", payload["REQUEST.txt"].decode("utf-8").rstrip("\n"), "```", "",
                    "Card skeleton:", "", "```text", skeleton(key, game, contracts).rstrip("\n"), "```", ""]
     (out / "CHAT_PACKET.md").write_text("\n".join(packet), encoding="utf-8")

@@ -1,0 +1,1065 @@
+{
+ "note": "Facts corrected on 23 December 2026 (every change is listed in this file): one name and key per club, points, neutral ground and dates by source_ref; \"turned\" = the host was listed second, sides turned round.",
+ "names": {
+  "Currie Cup": {
+   "Free State Cheetahs": [
+    "Cheetahs",
+    "15s:cc:e25955"
+   ],
+   "Golden Lions": [
+    "Lions",
+    "15s:cc:e25958"
+   ],
+   "Sharks (Currie Cup)": [
+    "Sharks",
+    "15s:cc:e25961"
+   ],
+   "Natal Sharks": [
+    "Sharks",
+    "15s:cc:e25961"
+   ]
+  },
+  "Pro D2": {
+   "(BP) Agen": [
+    "Agen",
+    "15s:e25911"
+   ],
+   "(BP) Albi": [
+    "Albi",
+    "15s:e25974"
+   ],
+   "(BP) Aurillac": [
+    "Aurillac",
+    "15s:nAurillac"
+   ],
+   "(BP) Biarritz": [
+    "Biarritz",
+    "15s:nBiarritz"
+   ],
+   "(BP) Bourgoin": [
+    "Bourgoin",
+    "15s:nBourgoin"
+   ],
+   "(BP) Béziers": [
+    "Béziers",
+    "15s:nBéziers"
+   ],
+   "(BP) Carcassonne": [
+    "Carcassonne",
+    "15s:nCarcassonne"
+   ],
+   "(BP) Colomiers": [
+    "Colomiers",
+    "15s:nColomiers"
+   ],
+   "(BP) Massy": [
+    "Massy",
+    "15s:nMassy"
+   ],
+   "(BP) Mont-de-Marsan": [
+    "Mont-de-Marsan",
+    "15s:e25981"
+   ],
+   "(BP) Montauban": [
+    "Montauban",
+    "15s:e25975"
+   ],
+   "(BP) Pau": [
+    "Pau",
+    "15s:e270567"
+   ],
+   "(BP) Perpignan": [
+    "Perpignan",
+    "15s:e25920"
+   ],
+   "(BP) Tarbes": [
+    "Tarbes",
+    "15s:nTarbes"
+   ],
+   "Agen (BP)": [
+    "Agen",
+    "15s:e25911"
+   ],
+   "Albi (BP)": [
+    "Albi",
+    "15s:e25974"
+   ],
+   "Aurillac (BP)": [
+    "Aurillac",
+    "15s:nAurillac"
+   ],
+   "Bourgoin (BP)": [
+    "Bourgoin",
+    "15s:nBourgoin"
+   ],
+   "Béziers (BP)": [
+    "Béziers",
+    "15s:nBéziers"
+   ],
+   "Carcassonne (BP)": [
+    "Carcassonne",
+    "15s:nCarcassonne"
+   ],
+   "Dax (BP)": [
+    "Dax",
+    "15s:e25973"
+   ],
+   "Massy (BP)": [
+    "Massy",
+    "15s:nMassy"
+   ],
+   "Mont-de-Marsan (BP)": [
+    "Mont-de-Marsan",
+    "15s:e25981"
+   ],
+   "Montauban (BP)": [
+    "Montauban",
+    "15s:e25975"
+   ],
+   "Narbonne (BP)": [
+    "Narbonne",
+    "15s:nNarbonne"
+   ],
+   "Perpignan (BP)": [
+    "Perpignan",
+    "15s:e25920"
+   ],
+   "Tarbes (BP)": [
+    "Tarbes",
+    "15s:nTarbes"
+   ]
+  }
+ },
+ "games": {
+  "espn:289234:600563": {
+   "home_score": 13,
+   "away_score": 10,
+   "neutral": 1
+  },
+  "espn:289234:600568": {
+   "home_score": 47,
+   "away_score": 18,
+   "neutral": 1
+  },
+  "espn:164205:292889": {
+   "neutral": 1
+  },
+  "espn:164205:292890": {
+   "neutral": 1
+  },
+  "espn:164205:292891": {
+   "neutral": 1
+  },
+  "espn:164205:292892": {
+   "neutral": 1
+  },
+  "espn:164205:292893": {
+   "neutral": 1
+  },
+  "espn:164205:292894": {
+   "neutral": 1
+  },
+  "espn:164205:292895": {
+   "neutral": 1
+  },
+  "espn:164205:292896": {
+   "neutral": 1
+  },
+  "espn:164205:292897": {
+   "neutral": 1
+  },
+  "espn:164205:292898": {
+   "neutral": 1
+  },
+  "espn:164205:292899": {
+   "neutral": 1
+  },
+  "espn:164205:292900": {
+   "neutral": 1
+  },
+  "espn:164205:292902": {
+   "neutral": 1
+  },
+  "espn:164205:292903": {
+   "neutral": 1
+  },
+  "espn:164205:292904": {
+   "neutral": 1
+  },
+  "espn:164205:292905": {
+   "neutral": 1
+  },
+  "espn:164205:292906": {
+   "neutral": 1
+  },
+  "espn:164205:292907": {
+   "neutral": 1
+  },
+  "espn:164205:292908": {
+   "neutral": 1
+  },
+  "espn:164205:292909": {
+   "neutral": 1
+  },
+  "espn:164205:292910": {
+   "neutral": 1
+  },
+  "espn:164205:292911": {
+   "neutral": 1
+  },
+  "espn:164205:292912": {
+   "neutral": 1
+  },
+  "espn:164205:292914": {
+   "neutral": 1
+  },
+  "espn:164205:292915": {
+   "neutral": 1
+  },
+  "espn:164205:292916": {
+   "neutral": 1
+  },
+  "espn:164205:292917": {
+   "neutral": 1
+  },
+  "espn:164205:292918": {
+   "neutral": 1
+  },
+  "espn:164205:292919": {
+   "neutral": 1
+  },
+  "espn:164205:292920": {
+   "neutral": 1
+  },
+  "espn:164205:292923": {
+   "neutral": 1
+  },
+  "espn:164205:292925": {
+   "neutral": 1
+  },
+  "espn:164205:292926": {
+   "neutral": 1
+  },
+  "espn:164205:292930": {
+   "neutral": 1
+  },
+  "espn:164205:292931": {
+   "neutral": 1
+  },
+  "espn:164205:292932": {
+   "neutral": 1
+  },
+  "espn:164205:292934": {
+   "neutral": 1
+  },
+  "espn:164205:292935": {
+   "neutral": 1
+  },
+  "espn:164205:292928": {
+   "neutral": 1
+  },
+  "espn:164205:292929": {
+   "neutral": 1
+  },
+  "espn:164205:596155": {
+   "neutral": 1
+  },
+  "espn:164205:596156": {
+   "neutral": 1
+  },
+  "espn:164205:596157": {
+   "neutral": 1
+  },
+  "espn:164205:596158": {
+   "neutral": 1
+  },
+  "espn:164205:596159": {
+   "neutral": 1
+  },
+  "espn:164205:596160": {
+   "neutral": 1
+  },
+  "espn:164205:596161": {
+   "neutral": 1
+  },
+  "espn:164205:596163": {
+   "neutral": 1
+  },
+  "espn:164205:596164": {
+   "neutral": 1
+  },
+  "espn:164205:596165": {
+   "neutral": 1
+  },
+  "espn:164205:596166": {
+   "neutral": 1
+  },
+  "espn:164205:596167": {
+   "neutral": 1
+  },
+  "espn:164205:596168": {
+   "neutral": 1
+  },
+  "espn:164205:596169": {
+   "neutral": 1
+  },
+  "espn:164205:596170": {
+   "neutral": 1
+  },
+  "espn:164205:596172": {
+   "neutral": 1
+  },
+  "espn:164205:596173": {
+   "neutral": 1
+  },
+  "espn:164205:596174": {
+   "neutral": 1
+  },
+  "espn:164205:596175": {
+   "neutral": 1
+  },
+  "espn:164205:596176": {
+   "neutral": 1
+  },
+  "espn:164205:596177": {
+   "neutral": 1
+  },
+  "espn:164205:596178": {
+   "neutral": 1
+  },
+  "espn:164205:596179": {
+   "neutral": 1
+  },
+  "espn:164205:596180": {
+   "neutral": 1
+  },
+  "espn:164205:596181": {
+   "neutral": 1
+  },
+  "espn:164205:596182": {
+   "neutral": 1
+  },
+  "espn:164205:596183": {
+   "neutral": 1
+  },
+  "espn:164205:596184": {
+   "neutral": 1
+  },
+  "espn:164205:596185": {
+   "neutral": 1
+  },
+  "espn:164205:596186": {
+   "neutral": 1
+  },
+  "espn:164205:596188": {
+   "neutral": 1
+  },
+  "espn:164205:596189": {
+   "neutral": 1
+  },
+  "espn:164205:596190": {
+   "neutral": 1
+  },
+  "espn:164205:596191": {
+   "neutral": 1
+  },
+  "espn:164205:596192": {
+   "neutral": 1
+  },
+  "espn:164205:596193": {
+   "neutral": 1
+  },
+  "espn:164205:596194": {
+   "neutral": 1
+  },
+  "espn:164205:596195": {
+   "neutral": 1
+  },
+  "espn:164205:596196": {
+   "neutral": 1
+  },
+  "espn:164205:596198": {
+   "neutral": 1
+  },
+  "espn:164205:596199": {
+   "neutral": 1
+  },
+  "espn:164205:596200": {
+   "neutral": 1
+  },
+  "espn:164205:596201": {
+   "neutral": 1
+  },
+  "https://en.wikipedia.org/wiki/2015%E2%80%9316_Top_League#wiki:Japan_League_One_2015_2015_01_24_Toshiba_Brave_Lupus_Panasonic_Wild_Knights": {
+   "date": "2016-01-24"
+  },
+  "espn:242041:596226": {
+   "neutral": 1
+  },
+  "espn:242041:596229": {
+   "neutral": 1
+  },
+  "espn:242041:596228": {
+   "neutral": 1
+  },
+  "espn:242041:596230": {
+   "neutral": 1
+  },
+  "espn:242041:596231": {
+   "neutral": 1
+  },
+  "espn:289234:600956": {
+   "neutral": 1
+  },
+  "espn:289234:600957": {
+   "neutral": 1
+  },
+  "espn:272073:598654": {
+   "neutral": 1
+  },
+  "espn:267979:595813": {
+   "neutral": 1
+  },
+  "espn:270559:598224": {
+   "neutral": 1
+  },
+  "espn:270559:598225": {
+   "neutral": 1
+  },
+  "espn:270559:598226": {
+   "neutral": 1
+  },
+  "espn:289262:596488": {
+   "neutral": 1
+  },
+  "espn:289234:601000": {
+   "neutral": 1
+  },
+  "espn:289234:601005": {
+   "neutral": 1
+  },
+  "espn:289234:601021": {
+   "neutral": 1
+  },
+  "espn:289234:601031": {
+   "neutral": 1
+  },
+  "espn:289234:601036": {
+   "neutral": 1
+  },
+  "espn:242041:597211": {
+   "neutral": 1
+  },
+  "espn:242041:597214": {
+   "neutral": 1
+  },
+  "espn:242041:597213": {
+   "neutral": 1
+  },
+  "espn:242041:597215": {
+   "neutral": 1
+  },
+  "espn:242041:597216": {
+   "neutral": 1
+  },
+  "espn:289234:601060": {
+   "neutral": 1
+  },
+  "espn:289234:601062": {
+   "neutral": 1
+  },
+  "espn:272073:598206": {
+   "neutral": 1
+  },
+  "espn:267979:597137": {
+   "neutral": 1
+  },
+  "espn:270559:597923": {
+   "neutral": 1
+  },
+  "espn:289234:601086": {
+   "neutral": 1
+  },
+  "espn:270559:597925": {
+   "neutral": 1
+  },
+  "espn:289234:601088": {
+   "neutral": 1
+  },
+  "espn:289234:601117": {
+   "neutral": 1
+  },
+  "espn:289234:601116": {
+   "neutral": 1
+  },
+  "espn:289234:601115": {
+   "neutral": 1
+  },
+  "espn:289234:601113": {
+   "neutral": 1
+  },
+  "espn:289234:601127": {
+   "neutral": 1
+  },
+  "espn:289234:601125": {
+   "neutral": 1
+  },
+  "espn:289234:601128": {
+   "neutral": 1
+  },
+  "espn:289234:601134": {
+   "neutral": 1
+  },
+  "espn:289234:601131": {
+   "neutral": 1
+  },
+  "espn:289234:601133": {
+   "neutral": 1
+  },
+  "espn:289262:597470": {
+   "neutral": 1
+  },
+  "espn:289234:601138": {
+   "neutral": 1
+  },
+  "espn:289234:601143": {
+   "neutral": 1
+  },
+  "espn:289234:601169": {
+   "neutral": 1
+  },
+  "espn:289234:601188": {
+   "neutral": 1
+  },
+  "espn:289234:601193": {
+   "neutral": 1
+  },
+  "espn:272073:599903": {
+   "neutral": 1
+  },
+  "espn:271937:599876": {
+   "neutral": 1
+  },
+  "espn:267979:600014": {
+   "neutral": 1
+  },
+  "espn:270559:599790": {
+   "neutral": 1
+  },
+  "espn:270559:599791": {
+   "neutral": 1
+  },
+  "espn:289234:602453": {
+   "neutral": 1
+  },
+  "espn:289234:603231": {
+   "neutral": 1
+  },
+  "espn:244293:603129": {
+   "neutral": 1
+  },
+  "espn:289234:602468": {
+   "neutral": 1
+  },
+  "espn:289234:603130": {
+   "neutral": 1
+  },
+  "espn:242041:603180": {
+   "neutral": 1
+  },
+  "espn:242041:603183": {
+   "neutral": 1
+  },
+  "espn:242041:603182": {
+   "neutral": 1
+  },
+  "espn:272073:602979": {
+   "neutral": 1
+  },
+  "espn:271937:602928": {
+   "neutral": 1
+  },
+  "espn:270559:602863": {
+   "neutral": 1
+  },
+  "espn:270559:602864": {
+   "neutral": 1
+  },
+  "espn:267979:603072": {
+   "neutral": 1
+  },
+  "espn:270559:602865": {
+   "neutral": 1
+  },
+  "espn:17567:603983": {
+   "neutral": 1
+  },
+  "espn:289234:603250": {
+   "neutral": 1
+  },
+  "espn:17567:604012": {
+   "neutral": 1
+  },
+  "espn:17567:604011": {
+   "neutral": 1
+  },
+  "espn:17567:604013": {
+   "neutral": 1
+  },
+  "espn:17567:604016": {
+   "neutral": 1
+  },
+  "espn:17567:604015": {
+   "neutral": 1
+  },
+  "espn:272073:120268": {
+   "neutral": 1
+  },
+  "espn:271937:119821": {
+   "neutral": 1
+  },
+  "espn:270559:119176": {
+   "neutral": 1
+  },
+  "espn:270559:119177": {
+   "neutral": 1
+  },
+  "espn:270559:119178": {
+   "neutral": 1
+  },
+  "espn:272073:144854": {
+   "neutral": 1
+  },
+  "espn:271937:144350": {
+   "neutral": 1
+  },
+  "https://en.wikipedia.org/wiki/2011%E2%80%9312_Rugby_Pro_D2_season#wiki:Pro_D2_2011_12_2012_05_27_Pau_Mont_de_Marsan": {
+   "neutral": 1
+  },
+  "espn:270559:143731": {
+   "neutral": 1
+  },
+  "espn:271937:167684": {
+   "neutral": 1
+  },
+  "https://en.wikipedia.org/wiki/2012%E2%80%9313_Rugby_Pro_D2_season#wiki:Pro_D2_2012_13_2013_05_19_Brive_Pau": {
+   "neutral": 1
+  },
+  "espn:270559:166899": {
+   "neutral": 1
+  },
+  "espn:270559:166900": {
+   "neutral": 1
+  },
+  "espn:270559:166901": {
+   "neutral": 1
+  },
+  "espn:271937:191737": {
+   "neutral": 1
+  },
+  "https://en.wikipedia.org/wiki/2013%E2%80%9314_Rugby_Pro_D2_season#wiki:Pro_D2_2013_14_2014_05_25_Agen_La_Rochelle": {
+   "neutral": 1
+  },
+  "espn:270559:189999": {
+   "neutral": 1
+  },
+  "espn:272073:237333": {
+   "neutral": 1
+  },
+  "espn:271937:237387": {
+   "neutral": 1
+  },
+  "espn:270559:232695": {
+   "neutral": 1
+  },
+  "espn:289234:600561": {
+   "neutral": 1
+  },
+  "espn:272073:271649": {
+   "neutral": 1
+  },
+  "espn:271937:271539": {
+   "neutral": 1
+  },
+  "espn:270557:269553": {
+   "neutral": 1
+  },
+  "espn:289234:600576": {
+   "neutral": 1
+  },
+  "espn:270559:268971": {
+   "neutral": 1
+  },
+  "espn:244293:289317": {
+   "neutral": 1
+  },
+  "espn:289234:600595": {
+   "neutral": 1
+  },
+  "espn:289234:600610": {
+   "neutral": 1
+  },
+  "espn:289234:600614": {
+   "neutral": 1
+  },
+  "espn:289234:600616": {
+   "neutral": 1
+  },
+  "espn:272073:290766": {
+   "neutral": 1
+  },
+  "espn:271937:290699": {
+   "neutral": 1
+  },
+  "https://en.wikipedia.org/wiki/2016%E2%80%9317_Rugby_Pro_D2_season#wiki:Pro_D2_2016_17_2017_05_21_Agen_Montauban": {
+   "neutral": 1
+  },
+  "espn:270559:290421": {
+   "neutral": 1
+  },
+  "espn:270559:290422": {
+   "neutral": 1
+  },
+  "espn:270559:290423": {
+   "neutral": 1
+  },
+  "espn:289234:600626": {
+   "neutral": 1
+  },
+  "espn:289234:600631": {
+   "neutral": 1
+  },
+  "espn:289234:600667": {
+   "neutral": 1
+  },
+  "espn:289234:600679": {
+   "neutral": 1
+  },
+  "espn:272073:292811": {
+   "neutral": 1
+  },
+  "espn:271937:292810": {
+   "neutral": 1
+  },
+  "espn:267979:291688": {
+   "neutral": 1
+  },
+  "espn:270559:292096": {
+   "neutral": 1
+  },
+  "espn:270559:292097": {
+   "neutral": 1
+  },
+  "espn:289234:600685": {
+   "neutral": 1
+  },
+  "espn:289234:600711": {
+   "neutral": 1
+  },
+  "espn:289234:600716": {
+   "neutral": 1
+  },
+  "espn:289234:600723": {
+   "neutral": 1
+  },
+  "espn:289234:600727": {
+   "neutral": 1
+  },
+  "espn:289234:600739": {
+   "neutral": 1
+  },
+  "espn:272073:293697": {
+   "neutral": 1
+  },
+  "espn:271937:293630": {
+   "neutral": 1
+  },
+  "espn:267979:293539": {
+   "neutral": 1
+  },
+  "espn:270559:293235": {
+   "neutral": 1
+  },
+  "espn:289234:600764": {
+   "neutral": 1
+  },
+  "espn:267979:294991": {
+   "neutral": 1
+  },
+  "espn:289274:592925": {
+   "neutral": 1
+  },
+  "espn:289274:592927": {
+   "neutral": 1
+  },
+  "espn:271937:598899": {
+   "neutral": 1
+  },
+  "espn:270559:593416": {
+   "neutral": 1
+  },
+  "espn:267979:593746": {
+   "neutral": 1
+  },
+  "espn:289234:600829": {
+   "neutral": 1
+  },
+  "espn:289234:600835": {
+   "neutral": 1
+  },
+  "espn:244293:594229": {
+   "neutral": 1
+  },
+  "espn:244293:594228": {
+   "neutral": 1
+  },
+  "espn:244293:594227": {
+   "neutral": 1
+  },
+  "espn:244293:594226": {
+   "neutral": 1
+  },
+  "espn:289234:600856": {
+   "neutral": 1
+  },
+  "espn:289234:600868": {
+   "neutral": 1
+  },
+  "espn:242041:595143": {
+   "neutral": 1
+  },
+  "espn:242041:595145": {
+   "neutral": 1
+  },
+  "espn:242041:595146": {
+   "neutral": 1
+  },
+  "espn:242041:595147": {
+   "neutral": 1
+  },
+  "espn:272073:595538": {
+   "neutral": 1
+  },
+  "espn:271937:598965": {
+   "neutral": 1
+  },
+  "espn:270559:594223": {
+   "neutral": 1
+  },
+  "espn:270559:594224": {
+   "neutral": 1
+  },
+  "espn:270559:594225": {
+   "neutral": 1
+  },
+  "espn:289234:600899": {
+   "neutral": 1
+  },
+  "espn:289234:600925": {
+   "neutral": 1
+  },
+  "espn:289234:600922": {
+   "neutral": 1
+  },
+  "espn:289234:600927": {
+   "neutral": 1
+  },
+  "espn:289234:600926": {
+   "neutral": 1
+  },
+  "espn:289234:600934": {
+   "neutral": 1
+  },
+  "espn:289234:600941": {
+   "neutral": 1
+  },
+  "espn:289234:600942": {
+   "neutral": 1
+  },
+  "espn:289234:600946": {
+   "neutral": 1
+  },
+  "espn:289234:600943": {
+   "neutral": 1
+  },
+  "espn:282:289925": {
+   "neutral": 1
+  },
+  "espn:282:289926": {
+   "neutral": 1
+  },
+  "espn:282:289927": {
+   "neutral": 1
+  },
+  "espn:282:289928": {
+   "neutral": 1
+  },
+  "espn:282:289929": {
+   "neutral": 1
+  },
+  "espn:282:289931": {
+   "neutral": 1
+  },
+  "espn:282:289932": {
+   "neutral": 1
+  },
+  "espn:282:289933": {
+   "neutral": 1
+  },
+  "espn:282:289934": {
+   "neutral": 1
+  },
+  "espn:282:289936": {
+   "neutral": 1
+  },
+  "espn:282:289937": {
+   "neutral": 1
+  },
+  "espn:282:289938": {
+   "neutral": 1
+  },
+  "espn:282:289939": {
+   "neutral": 1
+  },
+  "espn:282:289940": {
+   "neutral": 1
+  },
+  "espn:282:289942": {
+   "neutral": 1
+  },
+  "espn:282:289944": {
+   "neutral": 1
+  },
+  "espn:282:289945": {
+   "neutral": 1
+  },
+  "espn:282:289946": {
+   "neutral": 1
+  },
+  "espn:282:289948": {
+   "neutral": 1
+  },
+  "espn:282:289984": {
+   "neutral": 1
+  },
+  "espn:282:289985": {
+   "neutral": 1
+  },
+  "espn:282:289986": {
+   "neutral": 1
+  },
+  "espn:282:289987": {
+   "neutral": 1
+  },
+  "espn:282:289988": {
+   "neutral": 1
+  },
+  "espn:282:289989": {
+   "neutral": 1
+  },
+  "espn:282:289990": {
+   "neutral": 1
+  },
+  "espn:282:289991": {
+   "neutral": 1
+  },
+  "espn:282:289992": {
+   "neutral": 1
+  },
+  "espn:282:599538": {
+   "neutral": 1
+  },
+  "espn:282:599539": {
+   "neutral": 1
+  },
+  "espn:282:599541": {
+   "neutral": 1
+  },
+  "espn:282:599542": {
+   "neutral": 1
+  },
+  "espn:282:599543": {
+   "neutral": 1
+  },
+  "espn:282:599544": {
+   "neutral": 1
+  },
+  "espn:282:599545": {
+   "neutral": 1
+  },
+  "espn:282:599547": {
+   "neutral": 1
+  },
+  "espn:282:599548": {
+   "neutral": 1
+  },
+  "espn:282:599549": {
+   "neutral": 1
+  },
+  "espn:282:599550": {
+   "neutral": 1
+  },
+  "espn:282:599551": {
+   "neutral": 1
+  },
+  "espn:282:599552": {
+   "neutral": 1
+  },
+  "espn:282:599554": {
+   "neutral": 1
+  },
+  "espn:282:599555": {
+   "neutral": 1
+  },
+  "espn:282:599556": {
+   "neutral": 1
+  },
+  "espn:282:599558": {
+   "neutral": 1
+  },
+  "espn:282:599560": {
+   "neutral": 1
+  },
+  "espn:282:599561": {
+   "neutral": 1
+  },
+  "espn:282:599563": {
+   "neutral": 1
+  },
+  "espn:282:599565": {
+   "neutral": 1
+  },
+  "espn:282:599566": {
+   "neutral": 1
+  },
+  "espn:282:599567": {
+   "neutral": 1
+  },
+  "espn:282:599568": {
+   "neutral": 1
+  },
+  "espn:282:599569": {
+   "neutral": 1
+  },
+  "espn:282:599570": {
+   "neutral": 1
+  }
+ },
+ "turned": [
+  "espn:289274:592926",
+  "espn:289234:600831",
+  "espn:289234:600838",
+  "espn:244293:594230",
+  "espn:289234:600969",
+  "espn:289234:601030",
+  "espn:289234:601044",
+  "espn:289234:601118",
+  "espn:289234:601144",
+  "espn:289234:601172",
+  "espn:289234:601213",
+  "espn:289234:602209",
+  "espn:17567:603978",
+  "espn:17567:603984",
+  "espn:17567:603990"
+ ]
+}
