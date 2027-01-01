@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import math
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -32,24 +33,53 @@ STARTERS = {"Basketball": 5, "Soccer": 11, "Ice Hockey": 6, "Rugby League": 13, 
 POSSESSION_PARTS = ("FGA", "ORB", "TOV", "FTA")
 GAME_COLUMNS = ["team", "opp", "event_uid", "event_at", "season", "pf", "pa", "is_home", "poss", "poss_status"]
 
+_clock = lru_cache(maxsize=65536)(p.clock)   # the same timestamp text always parses to the same instant
+
+
+def _all_games(store: ri.Store, competition: str, endpoint: str):
+    """Every result revision of one competition as (team, game) rows in output order, with the clocks that decide visibility."""
+    res = ri.result_revisions(store)
+    ev = store.events.set_index("event_uid")
+    res = res.join(ev[["competition", "endpoint", "event_at", "season", "home", "away"]], on="event_uid")
+    res = res[(res.competition == competition) & (res.endpoint == endpoint)]
+    if res.empty:
+        return None
+    t_at = pd.DatetimeIndex(res.event_at.map(_clock)).as_unit("ns")
+    final = res.status.isin(ri.FINAL_STATUSES).to_numpy(bool)
+    # A postponed or abandoned game may have no score or finish time; those rows only ever hide an earlier final one.
+    hs, as_ = ([int(x) if f else 0 for x, f in zip(col, final)] for col in (res.hs, res.as_))
+    final_at = [_clock(x) if f else pd.Timestamp(0, tz="UTC") for x, f in zip(res.final_at, final)]
+    n = len(res)
+    uid = res.event_uid.tolist()
+    games = pd.DataFrame(dict(team=res.home.tolist() + res.away.tolist(), opp=res.away.tolist() + res.home.tolist(), event_uid=uid * 2,
+                              event_at=t_at.append(t_at), season=res.season.tolist() * 2, pf=hs + as_, pa=as_ + hs,
+                              is_home=[1] * n + [0] * n, row=list(range(n)) * 2))
+    games = games.sort_values(["team", "event_at", "event_uid"], ascending=[True, False, True], kind="stable").reset_index(drop=True)
+    clocks = lambda col: pd.DatetimeIndex(col).as_unit("ns").asi8
+    return dict(games=games[GAME_COLUMNS[:8]], row=games.row.to_numpy(), uid=pd.factorize(np.array(uid, dtype=object))[0],
+                final=final, valid_from=clocks(res.valid_from), t_at=t_at.asi8,
+                final_at=clocks(final_at))
+
 
 def team_games(store: ri.Store, competition: str, endpoint: str, as_of) -> pd.DataFrame:
     """One row per (team, prior game) visible at ``as_of``; sorted newest first within team."""
     limit = p.clock(as_of)
-    res = ri.effective_results(store, limit)
-    if res.empty:
+    if store.results.empty:
         return pd.DataFrame(columns=GAME_COLUMNS)
-    ev = store.events.set_index("event_uid")
-    res = res[res.status.isin(ri.FINAL_STATUSES)]
-    res = res.join(ev[["competition", "endpoint", "event_at", "season", "home", "away"]], on="event_uid")
-    res = res[(res.competition == competition) & (res.endpoint == endpoint)]
-    if res.empty:
+    g = ri._once(store, f"games|{competition}|{endpoint}", ("RESULTS.csv", "SOURCE_OBSERVATIONS.csv", "EVENTS.csv"),
+                 lambda: _all_games(store, competition, endpoint))
+    if g is None:
         return pd.DataFrame(columns=GAME_COLUMNS)
-    res = res.copy()
-    res["t_at"] = res.event_at.map(p.clock)
-    res = res[(res.t_at < limit.normalize()) & res.final_at.map(lambda t: p.clock(t) <= limit)]
+    now = limit.as_unit("ns").value
+    seen = np.flatnonzero(g["valid_from"] <= now)
+    latest = seen[np.append(g["uid"][seen][1:] != g["uid"][seen][:-1], True)] if len(seen) else seen   # last visible revision of each event
+    use = np.zeros(len(g["uid"]), bool)
+    use[latest] = (g["final"] & (g["t_at"] < limit.normalize().as_unit("ns").value) & (g["final_at"] <= now))[latest]
+    out = g["games"][use[g["row"]]].reset_index(drop=True)
+    if out.empty:
+        return pd.DataFrame(columns=GAME_COLUMNS)
     stats = ri.effective_stats(store, limit)
-    lookup = {(r.event_uid, r.team, r.stat): float(r.value) for r in stats.itertuples()}
+    lookup = {(u, t, s): float(v) for u, t, s, v in zip(stats.event_uid, stats.team, stats.stat, stats.value)}
 
     def possessions(uid, team):
         if (uid, team, "POSSESSIONS") in lookup:
@@ -60,21 +90,16 @@ def team_games(store: ri.Store, competition: str, endpoint: str, as_of) -> pd.Da
             return fga - orb + tov + 0.44 * fta, "DERIVED"
         return math.nan, "MISSING"
 
-    rows = []
-    for r in res.itertuples():
-        hs, as_ = int(r.hs), int(r.as_)
-        for team, opp, pf, pa, home in ((r.home, r.away, hs, as_, 1), (r.away, r.home, as_, hs, 0)):
-            ph, sh = possessions(r.event_uid, team)
-            po, so = possessions(r.event_uid, opp)
-            # Possessions per game are shared by both sides; average both teams' estimates where both exist.
-            vals = [x for x in (ph, po) if not math.isnan(x)]
-            rows.append(dict(team=team, opp=opp, event_uid=r.event_uid, event_at=r.t_at, season=r.season, pf=pf, pa=pa,
-                             is_home=home, poss=float(np.mean(vals)) if vals else math.nan,
-                             poss_status="OBSERVED" if "OBSERVED" in (sh, so) else ("DERIVED" if vals else "MISSING")))
-    if not rows:
-        return pd.DataFrame(columns=GAME_COLUMNS)
-    out = pd.DataFrame(rows, columns=GAME_COLUMNS)
-    return out.sort_values(["team", "event_at", "event_uid"], ascending=[True, False, True]).reset_index(drop=True)
+    poss, status = np.full(len(out), math.nan), ["MISSING"] * len(out)
+    for i in np.flatnonzero(out.event_uid.isin({key[0] for key in lookup}).to_numpy(bool)):
+        uid = out.event_uid.iat[i]
+        ph, sh = possessions(uid, out.team.iat[i])
+        po, so = possessions(uid, out.opp.iat[i])
+        # Possessions per game are shared by both sides; average both teams' estimates where both exist.
+        vals = [x for x in (ph, po) if not math.isnan(x)]
+        poss[i] = float(np.mean(vals)) if vals else math.nan
+        status[i] = "OBSERVED" if "OBSERVED" in (sh, so) else ("DERIVED" if vals else "MISSING")
+    return out.assign(poss=poss, poss_status=status)
 
 
 def _mean(values) -> float:
@@ -96,51 +121,56 @@ def build(store: ri.Store, competition: str, endpoint: str, home: str, away: str
         feats[name + "__n"] = int(n)
         feats[name + "__missing"] = int(math.isnan(value))
 
-    # Opponent strength: each team's mean margin over its last OPPONENT_GAMES visible games.
-    strength = {}
-    for team, g in games.groupby("team", sort=True):
-        recent = g.head(OPPONENT_GAMES)
-        strength[team] = float((recent.pf - recent.pa).mean())
+    # Rows are sorted by team, newest first, so each team is one slice of these arrays.
+    team, opp, season_of = games.team.tolist(), games.opp.tolist(), games.season.astype(str).tolist()
+    pf, pa = games.pf.to_numpy(float), games.pa.to_numpy(float)
+    poss, is_home = games.poss.to_numpy(float), games.is_home.to_numpy(float)
+    net = pf - pa
+    first = [i for i, t in enumerate(team) if not i or t != team[i - 1]] + [len(team)]
+    span = {team[i]: (i, j) for i, j in zip(first[:-1], first[1:])}
+    mean = lambda x: float(x.sum() / len(x)) if len(x) else math.nan
 
-    for side, team in (("home", home), ("away", away)):
-        g = games[games.team == team]
+    # Opponent strength: each team's mean margin over its last OPPONENT_GAMES visible games.
+    strength = {t: mean(net[i:min(j, i + OPPONENT_GAMES)]) for t, (i, j) in span.items()}
+
+    for side, name in (("home", home), ("away", away)):
+        i, j = span.get(name, (0, 0))
         for n in WINDOWS:
-            w = g.head(n)
-            k = len(w)
-            put(f"{side}_L{n}_pf", w.pf.mean() if k else math.nan, k)
-            put(f"{side}_L{n}_pa", w.pa.mean() if k else math.nan, k)
-            put(f"{side}_L{n}_net", (w.pf - w.pa).mean() if k else math.nan, k)
-            full_poss = k > 0 and w.poss.notna().all()
-            if full_poss:
-                poss = w.poss.sum()
-                put(f"{side}_L{n}_ortg", 100 * w.pf.sum() / poss, k)
-                put(f"{side}_L{n}_drtg", 100 * w.pa.sum() / poss, k)
-                put(f"{side}_L{n}_pace", w.poss.mean(), k)
+            e = min(j, i + n)
+            k = e - i
+            put(f"{side}_L{n}_pf", mean(pf[i:e]), k)
+            put(f"{side}_L{n}_pa", mean(pa[i:e]), k)
+            put(f"{side}_L{n}_net", mean(net[i:e]), k)
+            known = int((~np.isnan(poss[i:e])).sum())
+            if k > 0 and known == k:
+                total = poss[i:e].sum()
+                put(f"{side}_L{n}_ortg", 100 * pf[i:e].sum() / total, k)
+                put(f"{side}_L{n}_drtg", 100 * pa[i:e].sum() / total, k)
+                put(f"{side}_L{n}_pace", mean(poss[i:e]), k)
             else:
                 for stat in ("ortg", "drtg", "pace"):
-                    put(f"{side}_L{n}_{stat}", math.nan, int(w.poss.notna().sum()) if k else 0)
-        d = g.head(DECAY_MAX_GAMES)
-        if len(d):
-            wts = 0.5 ** (np.arange(len(d)) / DECAY_HALF_LIFE_GAMES)
-            put(f"{side}_decay_pf", float(np.average(d.pf, weights=wts)), len(d))
-            put(f"{side}_decay_pa", float(np.average(d.pa, weights=wts)), len(d))
-            put(f"{side}_decay_net", float(np.average(d.pf - d.pa, weights=wts)), len(d))
+                    put(f"{side}_L{n}_{stat}", math.nan, known)
+        e = min(j, i + DECAY_MAX_GAMES)
+        if e > i:
+            wts = 0.5 ** (np.arange(e - i) / DECAY_HALF_LIFE_GAMES)
+            put(f"{side}_decay_pf", float(np.average(pf[i:e], weights=wts)), e - i)
+            put(f"{side}_decay_pa", float(np.average(pa[i:e], weights=wts)), e - i)
+            put(f"{side}_decay_net", float(np.average(net[i:e], weights=wts)), e - i)
         else:
             for stat in ("pf", "pa", "net"):
                 put(f"{side}_decay_{stat}", math.nan, 0)
-        w = g.head(10)
-        adj = [(r.pf - r.pa) + strength.get(r.opp, math.nan) for r in w.itertuples()]
+        adj = [net[r] + strength.get(opp[r], math.nan) for r in range(i, min(j, i + 10))]
         put(f"{side}_oppadj_L10_net", _mean(adj), sum(not math.isnan(x) for x in adj))
-        this_season = season or (str(g.iloc[0].season) if len(g) else "")
-        s = g[g.season.astype(str) == this_season] if this_season else g.iloc[0:0]
-        put(f"{side}_season_net", (s.pf - s.pa).mean() if len(s) else math.nan, len(s))
-        venue = g[g.is_home == (1 if side == "home" else 0)].head(20)
-        put(f"{side}_venue_L20_net", (venue.pf - venue.pa).mean() if len(venue) else math.nan, len(venue))
-        rest = (limit.normalize() - g.iloc[0].event_at.normalize()).days if len(g) else math.nan
-        put(f"{side}_rest_days", rest, int(len(g) > 0))
+        this_season = season or (str(games.season.iat[i]) if j > i else "")
+        s = net[[r for r in range(i, j) if season_of[r] == this_season]] if this_season else net[:0]
+        put(f"{side}_season_net", mean(s), len(s))
+        venue = net[i:j][is_home[i:j] == (1 if side == "home" else 0)][:20]
+        put(f"{side}_venue_L20_net", mean(venue), len(venue))
+        rest = (limit.normalize() - games.event_at.iat[i].normalize()).days if j > i else math.nan
+        put(f"{side}_rest_days", rest, int(j > i))
 
         avail = ri.availability_as_of(store, target_event_uid, limit) if target_event_uid else pd.DataFrame()
-        a = avail[avail.team == team] if len(avail) else avail
+        a = avail[avail.team == name] if len(avail) else avail
         starters = int(((a.role == "STARTER") & (a.confirmation == "OFFICIAL_CONFIRMED") &
                         (a.status == "CONFIRMED_ACTIVE")).sum()) if len(a) else 0
         out = int((a.status == "CONFIRMED_OUT").sum()) if len(a) else 0
@@ -153,9 +183,11 @@ def build(store: ri.Store, competition: str, endpoint: str, home: str, away: str
             for stat in ("confirmed_starters", "confirmed_out", "lineup_confirmed"):
                 put(f"{side}_{stat}", math.nan, 0)
 
-    recent = games[(games.is_home == 1) & games.event_at.map(lambda t: (limit - t).days <= LEAGUE_DAYS)]
-    put("league_mean_total", (recent.pf + recent.pa).mean() if len(recent) else math.nan, len(recent))
-    put("league_home_margin", (recent.pf - recent.pa).mean() if len(recent) else math.nan, len(recent))
+    recent = is_home == 1
+    if len(games):
+        recent &= ((limit - games.event_at).dt.days <= LEAGUE_DAYS).to_numpy(bool)
+    put("league_mean_total", mean((pf + pa)[recent]), int(recent.sum()))
+    put("league_home_margin", mean(net[recent]), int(recent.sum()))
     for stem in [f"L{n}_net" for n in WINDOWS] + ["decay_net", "oppadj_L10_net", "season_net", "rest_days"]:
         h, a = feats[f"home_{stem}"], feats[f"away_{stem}"]
         put(f"diff_{stem}", h - a, min(feats[f"home_{stem}__n"], feats[f"away_{stem}__n"]))
