@@ -2,7 +2,7 @@
 
 Run python -m research.model_boost_2026_12_17.continuation.simulate.
 One draw samples one eligible historical row with replacement. Both outcomes
-use that same row. Pushes count as nonwins in the unconditional probability.
+use that same row. Draws are counted per row in one multinomial step. Pushes count as nonwins in the unconditional probability.
 This is numerical verification only. It creates no new observed games.
 """
 
@@ -61,17 +61,17 @@ def cdf(weights):
 
 
 def sample(cumulative, joint, draws, key, either=None):
-    """Use a separate PCG64 stream per pair. Thread scheduling cannot change results."""
+    """Use a separate PCG64 stream per pair. Thread scheduling cannot change results.
+
+    How often each historical path is drawn in ``draws`` picks with replacement is exactly one multinomial draw, so the
+    hit counts have the same distribution as picking one path at a time, at a cost set by the history, not the draws.
+    """
+    weights = np.diff(cumulative, prepend=0.0)
+    drawn = weights > 0  # A path of zero weight must never collect a rounding remainder
     rng = np.random.Generator(np.random.PCG64([SEED, *key]))
-    hits = any_hits = 0
-    while draws:
-        size = min(250_000, draws)
-        ix = np.searchsorted(cumulative, rng.random(size), side="right")
-        hits += int(np.count_nonzero(joint[ix]))
-        if either is not None:
-            any_hits += int(np.count_nonzero(either[ix]))
-        draws -= size
-    return hits if either is None else (hits, any_hits)
+    counts = rng.multinomial(draws, weights[drawn])
+    hits = int(counts[joint[drawn]].sum())
+    return hits if either is None else (hits, int(counts[either[drawn]].sum()))
 
 
 def reconstruct(pair, book, identities):
@@ -219,7 +219,7 @@ def main():
         raise ValueError("Incomplete draw count or changed inputs")
     report = {
         "purpose": "Numerical agreement with unconditional selected-pair probabilities. No new game outcomes or predictive evidence.",
-        "method": "Weighted empirical CDF, one shared historical path per draw with replacement. Pushes are nonwins.",
+        "method": "Multinomial counts over historical paths, one shared path per draw with replacement. Pushes are nonwins.",
         "rng": "NumPy PCG64([seed, first, second])",
         "seed": SEED,
         "numpy": np.__version__,

@@ -18,15 +18,40 @@ def test_bad_distribution(weights):
         sim.cdf(weights)
 
 
-def test_weighted_sampling_replays_across_batches():
-    n = 258_987
+def test_weighted_sampling_replays_and_matches_the_exact_probability():
+    n = 1_000_000_000
     key = (32, 41)
     weights = sim.cdf([0, 0.1, 0.3, 0.6])
     joint = np.array([True, False, True, False])
-    u = np.random.Generator(np.random.PCG64([sim.SEED, *key])).random(n)
-    expected = int(((u >= 0.1) & (u < 0.4)).sum())
-    assert sim.sample(weights, joint, n, key) == expected
-    assert abs(expected / n - 0.30) < 0.004
+    either = np.array([True, True, True, False])
+    hits, any_hits = sim.sample(weights, joint, n, key, either)
+    assert (hits, any_hits) == sim.sample(weights, joint, n, key, either)
+    assert hits == sim.sample(weights, joint, n, key)
+    assert hits != sim.sample(weights, joint, n, (32, 42))
+    for count, p in ((hits, 0.30), (any_hits, 0.40)):
+        assert abs(count / n - p) < 7 * np.sqrt(p * (1 - p) / n)
+
+
+def test_counts_have_the_same_distribution_as_one_draw_at_a_time():
+    weights = sim.cdf([0.2, 0.5, 0.3])
+    joint = np.array([True, False, False])
+    either = np.array([True, True, False])
+    n, runs = 400, 4000
+    fast = np.array(
+        [sim.sample(weights, joint, n, (i, 1), either) for i in range(runs)]
+    )
+    ix = np.searchsorted(
+        weights, np.random.default_rng(5).random((runs, n)), side="right"
+    )
+    slow = np.stack([joint[ix].sum(1), either[ix].sum(1)], 1)
+    assert np.allclose(fast.mean(0), slow.mean(0), rtol=0, atol=0.9)
+    assert np.allclose(np.cov(fast.T), np.cov(slow.T), rtol=0.12)
+
+
+def test_a_path_of_zero_weight_is_never_drawn():
+    weights = sim.cdf([0.1] * 10 + [0])
+    last = np.arange(11) == 10
+    assert all(sim.sample(weights, last, 10**9, (i, 2)) == 0 for i in range(200))
 
 
 def test_reconstruct_shared_outcomes_and_reject_leakage(monkeypatch):
