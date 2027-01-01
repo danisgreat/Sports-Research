@@ -31,7 +31,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from ml.core.metrics import calibration_fit, iso_week, paired_week_interval, wilson
+from ml.core.metrics import calibration_fit, paired_week_interval, wilson
 
 ROOT = Path(__file__).resolve().parents[2]
 V = ROOT / "research" / "verification"
@@ -230,10 +230,17 @@ def card_dates(logs=None, status=STATUS) -> dict:
     return out
 
 
+def iso_week_of(date: str) -> str:
+    """Same label as ``ml.core.metrics.iso_week``, for one date. Kept here so the frozen release code does not change."""
+    d = pd.Timestamp(date).isocalendar()
+    return f"{d.year}-W{d.week:02d}"
+
+
 def fallback_dates(R: pd.DataFrame, found: dict, logs=None) -> dict:
     """For undated cards: nearest date to the card's own grade-source line, else to its first mention (labelled)."""
     logs = combined_logs() if logs is None else logs
-    texts = {Path(p).name: Path(p).read_text(encoding="utf-8", errors="replace").split("\n") for p in logs if Path(p).exists()}
+    whole = {Path(p).name: Path(p).read_text(encoding="utf-8", errors="replace") for p in logs if Path(p).exists()}
+    texts = {name: text.split("\n") for name, text in whole.items()}
     out = {}
 
     def nearest(lines, i, before=80, after=20):
@@ -256,8 +263,9 @@ def fallback_dates(R: pd.DataFrame, found: dict, logs=None) -> dict:
                 continue
         token = re.compile(re.escape(card) + r"(?![\d–\-])")
         for name, lines in texts.items():
-            hit = next((i for i, ln in enumerate(lines) if token.search(ln)), None)
-            if hit is not None:
+            first = token.search(whole[name])
+            if first:
+                hit = whole[name].count("\n", 0, first.start())
                 d = nearest(lines, hit, before=10, after=40)
                 if d:
                     out[card] = (d, f"NEAR_FIRST_MENTION:{name}:{hit + 1}")
@@ -483,7 +491,7 @@ def build_rows(rank_log: Path = RANK_LOG, *, inventories=None, logs=None) -> tup
     R["date"] = R.card.map(lambda c: dates.get(c, (None, ""))[0])
     R["date_basis"] = R.card.map(lambda c: dates.get(c, (None, "NOT_FOUND"))[1])
     R["era"] = R.date.map(era_of)
-    R["week"] = [iso_week(pd.Series([pd.Timestamp(d)])).iloc[0] if isinstance(d, str) else "UNDATED" for d in R.date]
+    R["week"] = [iso_week_of(d) if isinstance(d, str) else "UNDATED" for d in R.date]
     R["y"] = R.grade.map({"WIN": 1.0, "LOSS": 0.0})
     administrative = R.record_status.fillna("").str.contains(
         r"NO FORECAST|NO SCORED TRIAL|NOT ISSUED|RESERVED|NO ACTION|CONDITION NOT MET|CANONICAL ALIAS|BLOCKED AT ISSUE", case=False)
