@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import csv
 from dataclasses import fields
+import functools
 import hashlib
 import io
 import math
@@ -58,10 +59,14 @@ def clock(value) -> pd.Timestamp:
 
 def read_rows(path: Path) -> list[dict]:
     with path.open(encoding="utf-8-sig", newline="") as f:
-        reader = csv.DictReader(f)
-        if not reader.fieldnames or len(reader.fieldnames) != len(set(reader.fieldnames)):
-            raise AdmissionError("missing/duplicate CSV columns")
-        rows = list(reader)
+        return _rows(f)
+
+
+def _rows(f) -> list[dict]:
+    reader = csv.DictReader(f)
+    if not reader.fieldnames or len(reader.fieldnames) != len(set(reader.fieldnames)):
+        raise AdmissionError("missing/duplicate CSV columns")
+    rows = list(reader)
     if any(None in r or any(v is None for v in r.values()) for r in rows):
         raise AdmissionError("malformed CSV row")
     return rows
@@ -478,8 +483,14 @@ def feedback_losses(feedback: list[dict], context: str, before, *, return_rows=F
 
 
 def _load_grids(folder: Path) -> dict:
+    return dict(_parse_grids((folder / "GRIDS.csv").read_bytes()))
+
+
+@functools.lru_cache(maxsize=8)
+def _parse_grids(raw: bytes) -> dict:
+    """Grids of one GRIDS.csv. The file is read every time; only identical bytes reuse an earlier parse."""
     grids = {}
-    state_rows = read_rows(folder / "GRIDS.csv")
+    state_rows = _rows(io.StringIO(raw.decode("utf-8-sig"), newline=""))
     if set(r["arm"] for r in state_rows) != set(ARMS):
         raise AdmissionError("unknown/missing expert in frozen grids")
     for arm in ARMS:
