@@ -18,7 +18,7 @@ python -m ml rank-v6 check|build                                                
 python -m ml audit-metrics --rows <run>/ROWS.csv [--facts <intake>/FACTS.csv] --out <dir>  # working measures after every import
 python -m ml deep-loss check|tally                                                     # deep loss register
 python -m ml state [--write | --restamp]                                               # sync CURRENT_STATE.md, README.md, prompts
-python -m pytest ml/tests                                                              # full regression suite
+python -m pytest ml/tests -n auto --dist worksteal                                     # full regression suite, in parallel
 ```
 
 **HPPV-v1 (Track H):** [Operator guide and schemas](../research/verification/historical_pre_event_v1/README.md). The frozen 685-card census, reviewed custody evidence, exact endpoints, independent outcomes, same-contract benchmarks and event-level statistics never feed the Track P prospective registry.
