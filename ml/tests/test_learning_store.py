@@ -144,6 +144,25 @@ def test_features_as_of_a_date_cannot_see_later_games_corrections_or_news(tmp_pa
     assert now["home_confirmed_out"] == 1 and now["home_L20_net__n"] >= before["home_L20_net__n"]
 
 
+def test_a_game_without_a_score_hides_its_earlier_result_and_never_breaks_features(tmp_path, season):
+    store, cap = tmp_path / "s", lf.capture(tmp_path)
+    lf.ingest_frame(tmp_path, store, season.iloc[:12], "played", cap=cap)
+    end = pd.Timestamp(season.event_at.iloc[11]) + pd.Timedelta(days=5)
+    played = F.team_games(ri.load_store(store), lf.COMPETITION, lf.ENDPOINT, end)
+    st = ri.load_store(store)
+    blank = dict(status="POSTPONED", hs="", as_="", reg_hs="", reg_as="", final_at="")
+    first, known = st.results.iloc[0], (end - pd.Timedelta(days=1)).isoformat()
+    obs = st.source_observations[(st.source_observations.event_uid == first.event_uid) & (st.source_observations.kind == "RESULT")].iloc[0]
+    tables = dict(st.tables)
+    tables["RESULTS.csv"] = pd.concat([st.results, pd.DataFrame([dict(first, revision="2", **blank)])], ignore_index=True)
+    tables["SOURCE_OBSERVATIONS.csv"] = pd.concat([st.source_observations, pd.DataFrame([dict(obs, link="2", known_at=known)])], ignore_index=True)
+    later = ri.Store(st.root, st.view_seq, tables)
+    now = F.team_games(later, lf.COMPETITION, lf.ENDPOINT, end)
+    assert len(now) == len(played) - 2 and first.event_uid not in set(now.event_uid)
+    before = F.team_games(later, lf.COMPETITION, lf.ENDPOINT, end - pd.Timedelta(days=2))
+    assert first.event_uid in set(before.event_uid)  # the postponement was not yet known
+
+
 def test_windows_report_true_n_and_unknown_availability_is_missing_not_healthy(tmp_path, season):
     lf.ingest_frame(tmp_path, tmp_path / "s", season.iloc[:6], "few")
     st = ri.load_store(tmp_path / "s")

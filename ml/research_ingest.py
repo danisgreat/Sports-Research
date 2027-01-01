@@ -101,6 +101,23 @@ def surrogate_id(event_at: str, home: str, away: str) -> str:
     return f"DATE:{p.clock(event_at).date().isoformat()}:{home}:{away}"
 
 
+def _once(store, name: str, sources: tuple, build):
+    """Build a table derived from the store once. Replacing a source frame, or changing its length, rebuilds it."""
+    memo = store.__dict__.setdefault("_derived", {})
+    frames = [store.tables[t] for t in sources]
+    hit = memo.get(name)
+    if hit is None or any(a is not b or n != len(b) for (a, n), b in zip(hit[0], frames)):
+        hit = memo[name] = ([(f, len(f)) for f in frames], build())
+    return hit[1]
+
+
+def _latest(frame: pd.DataFrame, keys: list, as_of) -> pd.DataFrame:
+    """Last visible revision per key of a frame already sorted by ``keys`` then revision."""
+    if as_of is not None:
+        frame = frame[(frame.valid_from <= p.clock(as_of)).to_numpy(bool)]
+    return frame[~frame.duplicated(keys, keep="last").to_numpy(bool)].drop(columns="_rev").reset_index(drop=True)
+
+
 # ---------------------------------------------------------------------------------------------------------- store
 @dataclass
 class Store:
@@ -202,40 +219,42 @@ def _stat_valid_from(store: Store) -> dict:
     return out
 
 
+def result_revisions(store: Store) -> pd.DataFrame:
+    """Every result revision with its ``valid_from``, sorted by event then revision. Shared: do not modify it."""
+    def build():
+        vf = _valid_from(store)
+        res = store.results.assign(valid_from=[vf.get((u, int(r))) for u, r in zip(store.results.event_uid, store.results.revision)])
+        res = res[res.valid_from.notna()]
+        return res.assign(_rev=res.revision.astype(int)).sort_values(["event_uid", "_rev"])
+
+    return _once(store, "results", ("RESULTS.csv", "SOURCE_OBSERVATIONS.csv"), build)
+
+
 def effective_results(store: Store, as_of=None) -> pd.DataFrame:
     """Latest result revision per event whose availability is at or before ``as_of`` (all revisions if None)."""
-    res = store.results.copy()
-    if res.empty:
-        return res.assign(valid_from=pd.Series(dtype=object))
-    vf = _valid_from(store)
-    res["valid_from"] = [vf.get((r.event_uid, int(r.revision))) for r in res.itertuples()]
-    res = res[res.valid_from.notna()]
-    if as_of is not None:
-        limit = p.clock(as_of)
-        res = res[res.valid_from.map(lambda t: t <= limit)]
-    res = res.assign(_rev=res.revision.astype(int)).sort_values(["event_uid", "_rev"])
-    return res.groupby("event_uid", sort=True).tail(1).drop(columns="_rev").reset_index(drop=True)
+    if store.results.empty:
+        return store.results.assign(valid_from=pd.Series(dtype=object))
+    return _latest(result_revisions(store), ["event_uid"], as_of)
 
 
 def effective_stats(store: Store, as_of=None) -> pd.DataFrame:
-    stats = store.team_game_stats.copy()
-    if stats.empty:
-        return stats.assign(valid_from=pd.Series(dtype=object))
-    obs = store.source_observations
-    obs = obs[(obs.kind == "TEAM_STAT") & obs.disposition.isin(["FIRST_OBSERVED", "CORROBORATING", "CORRECTION"])]
-    first = {}
-    for r in obs.itertuples():
-        key = r.link
-        t = p.clock(r.known_at)
-        if key not in first or t < first[key]:
-            first[key] = t
-    stats["valid_from"] = [first.get(f"{r.event_uid}|{r.team}|{r.stat}|{r.revision}") for r in stats.itertuples()]
-    stats = stats[stats.valid_from.notna()]
-    if as_of is not None:
-        limit = p.clock(as_of)
-        stats = stats[stats.valid_from.map(lambda t: t <= limit)]
-    stats = stats.assign(_rev=stats.revision.astype(int)).sort_values(["event_uid", "team", "stat", "_rev"])
-    return stats.groupby(["event_uid", "team", "stat"], sort=True).tail(1).drop(columns="_rev").reset_index(drop=True)
+    if store.team_game_stats.empty:
+        return store.team_game_stats.assign(valid_from=pd.Series(dtype=object))
+
+    def build():
+        obs = store.source_observations
+        obs = obs[(obs.kind == "TEAM_STAT") & obs.disposition.isin(["FIRST_OBSERVED", "CORROBORATING", "CORRECTION"])]
+        first = {}
+        for key, known in zip(obs.link, obs.known_at):
+            t = p.clock(known)
+            if key not in first or t < first[key]:
+                first[key] = t
+        stats = store.team_game_stats
+        stats = stats.assign(valid_from=[first.get(f"{u}|{t}|{s}|{r}") for u, t, s, r in zip(stats.event_uid, stats.team, stats.stat, stats.revision)])
+        stats = stats[stats.valid_from.notna()]
+        return stats.assign(_rev=stats.revision.astype(int)).sort_values(["event_uid", "team", "stat", "_rev"])
+
+    return _latest(_once(store, "stats", ("TEAM_GAME_STATS.csv", "SOURCE_OBSERVATIONS.csv"), build), ["event_uid", "team", "stat"], as_of)
 
 
 def availability_as_of(store: Store, event: str, as_of) -> pd.DataFrame:

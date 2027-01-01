@@ -138,7 +138,9 @@ def event_features(store, ev, at):
 def dataset(store, req, *, with_exclusions=False):
     horizon,_=p.information_horizon(req)
     labels=ri.effective_results(store, horizon)
-    events=store.events.set_index("event_uid")
+    events={e.event_uid:e for e in store.events.itertuples(index=False)}
+    result_obs=store.source_observations[store.source_observations.kind=="RESULT"]
+    supporting=result_obs.groupby(["event_uid","link"],sort=False).indices
     rows=[]; excluded=[]
     quarantined=set(store.quarantine.native_event_id[store.quarantine.competition==req['competition']])
     earliest_known=min((p.clock(t) for t in store.source_observations.known_at),default=horizon)
@@ -146,8 +148,7 @@ def dataset(store, req, *, with_exclusions=False):
     missing_context=None
     checked_captures=set()
     for lab in labels.itertuples():
-        ev=events.loc[lab.event_uid].copy()
-        ev['event_uid']=lab.event_uid
+        ev=events[lab.event_uid]
         if ev.competition!=req["competition"] or ev.endpoint!=req["endpoint"] or lab.status!="FINAL":
             continue
         if ev.native_event_id in quarantined:
@@ -158,8 +159,7 @@ def dataset(store, req, *, with_exclusions=False):
         if p.clock(ev.event_at)>=horizon.normalize() or p.clock(lab.final_at)>horizon:
             continue
         # A result's reviewed capture is checked again before fitting.
-        obs=store.source_observations
-        obs=obs[(obs.event_uid==lab.event_uid)&(obs.kind=="RESULT")&(obs.link==str(lab.revision))]
+        obs=result_obs.iloc[supporting.get((lab.event_uid,str(lab.revision)),[])]
         obs=obs[obs.known_at.map(p.clock)<=horizon]
         if obs.empty:
             raise p.AdmissionError("training label lacks visible source observation")
