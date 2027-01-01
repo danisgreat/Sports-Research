@@ -12,7 +12,8 @@ permissions:
 
 concurrency:
   group: framework-${{ github.ref }}
-  cancel-in-progress: false
+  # A newer push to a pull request replaces its older run. Runs on main are never cancelled partway.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   framework-validation:
