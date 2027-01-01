@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import functools
 import hashlib
 import io
 import json
@@ -592,6 +593,7 @@ class Repo:
         self.activity_error = ""
         self._pushed = {}
         self._ancestry = {}
+        self._committed_at = {}
         self._blob_cache = {}
         self._reader = None
         self._content_commits = {}
@@ -671,6 +673,11 @@ class Repo:
                 reader.wait(timeout=1)
             except (OSError,subprocess.TimeoutExpired):
                 reader.kill()
+
+    def committed_at(self, commit):
+        if commit not in self._committed_at:
+            self._committed_at[commit] = _git(self.root, "show", "-s", "--format=%cI", commit).stdout.strip()
+        return self._committed_at[commit]
 
     def first_content(self, path, digest):
         ref=self.seal_ref or "HEAD"
@@ -792,9 +799,14 @@ def record_receipts(root=ROOT, lookup=None) -> int:
 
 
 def request_staging(root):
-    rel = _git(root, "rev-parse", "--git-path", STAGING).stdout.strip()
-    path = Path(rel)
+    path = Path(_staging_path(os.path.abspath(root)))
     return path if path.is_absolute() else Path(root) / path
+
+
+@functools.lru_cache(maxsize=None)
+def _staging_path(root: str) -> str:
+    """Where git keeps the staging folder of this checkout: fixed for the checkout, and asked about nine times per card."""
+    return _git(root, "rev-parse", "--git-path", STAGING).stdout.strip()
 
 
 def publish_seal_tree(root, payload, push=True):
@@ -1110,7 +1122,7 @@ def seal_evidence(repo, block_sha: str) -> dict:
         raw = repo.blob(commit, r["sealed_path"])
         if raw is None or block_sha not in {x[1] for x in card_blocks(raw.decode("utf-8"), repo.root)}:
             continue
-        committed_at = _git(repo.root, "show", "-s", "--format=%cI", commit).stdout.strip()
+        committed_at = repo.committed_at(commit)
         original_seals = repo.blob(commit, SEALS)
         if original_seals is None or not any(x["block_sha256"] == block_sha and x["file_sha256"] == r["file_sha256"]
                                               and x["sealed_path"] == r["sealed_path"] for x in F.rows(original_seals)):
