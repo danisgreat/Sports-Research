@@ -39,8 +39,7 @@ jobs:
         run: |
           python -m ruff check ml --select E9,F63,F7,F82
           python -m ruff format --check ml/forecast_integrity.py ml/evidence_status.py ml/tests/test_forecast_integrity.py
-      - name: Request schema and end-to-end custody fixtures
-        run: python -B -m pytest ml/tests/test_forecast_integrity.py ml/tests/test_one_chat.py ml/tests/test_release_records.py -q -p no:cacheprovider
+      # Includes the request schema and end-to-end custody fixtures, which used to run a second time in their own step.
       - name: Full regression suite
         run: python -B -m pytest ml/tests -q -p no:cacheprovider
 
