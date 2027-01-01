@@ -8,7 +8,6 @@ from __future__ import annotations
 import argparse
 import csv
 import re
-import subprocess
 from pathlib import Path
 
 from ml import external as X
@@ -117,8 +116,7 @@ def refresh_access(folder, path, commit, *, root=I.ROOT, at=None):
     path = I.contained(root, path)
     relative = path.relative_to(Path(root).resolve()).as_posix()
     if not re.fullmatch(r"[0-9a-f]{40}", commit): raise X.ExternalError("full access snapshot commit required")
-    blob = subprocess.run(["git", "show", commit + ":" + relative], cwd=root, capture_output=True)
-    if blob.returncode or I.artifact_sha(blob.stdout) != I.artifact_sha(path.read_bytes()):
+    if I.committed_sha(root, commit, relative) != I.artifact_sha(path.read_bytes()):
         raise X.ExternalError("access snapshot must exist unchanged at its pinned commit")
     stamp = at or I.now()
     rows = I.read(path)
@@ -139,8 +137,7 @@ def access_rows(folder, root, retrieved_at):
     active = arts["access"]
     for r in chain(folder, "ACCESS_UPDATES.csv", ACCESS_FIELDS):
         p = I.contained(root, r["path"])
-        blob = subprocess.run(["git", "show", r["commit"] + ":" + r["path"]], cwd=root, capture_output=True)
-        if blob.returncode or I.artifact_sha(blob.stdout) != r["sha256"] or I.artifact_sha(p.read_bytes()) != r["sha256"]:
+        if I.committed_sha(root, r["commit"], r["path"]) != r["sha256"] or I.artifact_sha(p.read_bytes()) != r["sha256"]:
             raise X.ExternalError("access amendment artifact changed")
         if I.clock(r["activated_at"]) <= I.clock(retrieved_at): active = r
     return I.read(I.contained(root, active["path"]))

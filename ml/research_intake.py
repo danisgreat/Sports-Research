@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import contextlib
 import csv
+import functools
 import hashlib
 import io
 import math
@@ -81,6 +82,23 @@ def contained(base, name):
     return path
 
 
+@functools.lru_cache(maxsize=1024)
+def _committed_sha(root, commit, path):
+    blob = subprocess.run(["git", "show", commit + ":" + path], cwd=root, capture_output=True)
+    if blob.returncode:
+        raise LookupError(path)  # raised, so a failed read is never remembered
+    return artifact_sha(blob.stdout)
+
+
+def committed_sha(root, commit, path):
+    """artifact_sha of ``path`` at ``commit``, or None. Only a full commit ID is remembered: its files cannot change."""
+    read_sha = _committed_sha if re.fullmatch(r"[0-9a-f]{40}", commit) else _committed_sha.__wrapped__
+    try:
+        return read_sha(str(Path(root).resolve()), commit, path)
+    except LookupError:
+        return None
+
+
 @contextlib.contextmanager
 def locked(folder):
     path = Path(folder) / "INTAKE_LOCK.txt"
@@ -128,8 +146,7 @@ def load(folder, root=ROOT):
             path = Path(K2415.__file__)
         if not path.is_file() or artifact_sha(path.read_bytes()) != art["sha256"]:
             raise X.ExternalError(f"stale or missing pinned artifact {art['path']}")
-        committed = subprocess.run(["git", "show", e["commit"] + ":" + art["path"]], cwd=root, capture_output=True)
-        if committed.returncode or artifact_sha(committed.stdout) != art["sha256"]:
+        if committed_sha(root, e["commit"], art["path"]) != art["sha256"]:
             raise X.ExternalError(f"artifact is not present unchanged at pinned commit: {art['path']}")
         if art["role"] == "kit":
             if art["sha256"] not in (K.file_sha256(), K2415.file_sha256()):
@@ -184,8 +201,7 @@ def initialize(event, contracts, requirements, out, *, artifacts, root=ROOT, at=
     for role, relative in artifacts.items():
         p = contained(root, relative)
         if not p.is_file(): raise X.ExternalError(f"missing {role} artifact {relative}")
-        committed = subprocess.run(["git", "show", e["commit"] + ":" + relative], cwd=root, capture_output=True)
-        if committed.returncode or artifact_sha(committed.stdout) != artifact_sha(p.read_bytes()):
+        if committed_sha(root, e["commit"], relative) != artifact_sha(p.read_bytes()):
             raise X.ExternalError(f"{relative}: commit this exact artifact before starting an event")
         ars.append(dict(role=role, path=relative, sha256=artifact_sha(p.read_bytes())))
     if not {"kit", "params", "phases", "reference", "access"} <= set(artifacts):

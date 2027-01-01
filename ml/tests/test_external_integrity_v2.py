@@ -144,6 +144,26 @@ def test_pinned_artifact_change_and_manifest_tampering_are_refused(event):
         I.load(event["folder"], event["root"])
 
 
+def test_committed_files_are_read_from_git_once_but_every_change_is_still_refused(event, monkeypatch):
+    root, folder, commit = event["root"], event["folder"], event["e"]["commit"]
+    I._committed_sha.cache_clear()
+    calls, run = [], subprocess.run
+    monkeypatch.setattr(I.subprocess, "run", lambda *a, **k: calls.append(a[0]) or run(*a, **k))
+    I.load(folder, root)
+    first = len(calls)
+    I.load(folder, root)
+    assert first == len(calls) == 5
+    for _ in range(2):  # a failed read is asked again, never remembered
+        assert I.committed_sha(root, commit, "LATER.md") is None
+    assert len(calls) == first + 2
+    for _ in range(2):  # a name that can move is asked again
+        assert I.committed_sha(root, "HEAD", "REFERENCE.md") == I.committed_sha(root, commit, "REFERENCE.md")
+    assert len(calls) == first + 4
+    (root / "REFERENCE.md").write_text("changed after the commit\n", encoding="utf-8")
+    with pytest.raises(X.ExternalError, match="stale or missing pinned artifact"):
+        I.load(folder, root)
+
+
 @pytest.mark.parametrize("change", ["nan", "removed", "contract", "duplicate", "hash"])
 def test_receipt_counterexamples_are_rejected(event, change):
     lines = event["receipt"].splitlines(); row = lines.index("rows:") + 2
