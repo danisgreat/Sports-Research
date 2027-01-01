@@ -3,6 +3,7 @@ pandas>=2.2,<4
 pyarrow>=18,<30
 scipy>=1.14,<2
 pytest>=8,<10
+pytest-xdist>=3.6,<4
 # Offline sport-model tests and historical parsers
 scikit-learn>=1.5,<2
 threadpoolctl>=3,<4
