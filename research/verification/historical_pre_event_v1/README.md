@@ -17,7 +17,7 @@ real run can be issued until verified availability records are recovered.
 Run from the repository root with `research/requirements.txt` installed:
 
 ```bash
-python -m ml historical-pre-event verify --run research/verification/hppv_runs/2026-11-17-1
+python -m ml historical-pre-event verify --run research/verification/hppv_runs/2027-01-01-1
 python -m ml historical-pre-event run --out research/verification/hppv_runs/EXAMPLE_RUN
 python -m ml historical-pre-event append --row-id R00001 --evidence /path/to/reviewed-evidence.txt --reviewer 'Reviewer name' --reason 'Recovered original independently timed publication'
 python -m ml historical-pre-event backtest --features /path/to/reviewed-features.csv --out research/verification/hppv_model_studies/EXAMPLE_RUN
@@ -165,3 +165,5 @@ for later updates. Never add H counts to P, pool their verdicts, or infer that a
 historical result validates the current method.
 
 **Which run verifies with which code (17 November 2026).** A run binds the exact bytes of `ml/historical_pre_event.py`. The initial run in this folder is unchanged and verifies at its implementation commit (`git checkout 8f2f38f` then the verify command with `--run research/verification/historical_pre_event_v1`). After the Windows lock fix (v28.0) the current verified run is [hppv_runs/2026-11-17-1](../hppv_runs/2026-11-17-1/README.md): every output is byte-identical to this folder's; only the code hash in MANIFEST.csv differs. This folder remains the registration and evidence-ledger home.
+
+**Current run (1 January 2027).** `ml/historical_pre_event.py` now reads each frozen git file once per process, so run [2027-01-01-1](../hppv_runs/2027-01-01-1/README.md) verifies with the current code. Every output is byte-identical to run 2026-11-17-1; only the code hash differs.

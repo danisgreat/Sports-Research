@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "research/verification/historical_pre_event_v1"
 # The current verified run. A run binds this file's exact bytes, so a code change needs a new run; the initial run
 # in BASE stays unchanged and verifies at its implementation commit (8f2f38f).
-CURRENT_RUN = "research/verification/hppv_runs/2026-11-17-1"
+CURRENT_RUN = "research/verification/hppv_runs/2027-01-01-1"
 TRAIN = "research/card_training/2026-11-16-1/ROWS.csv"
 AUDIT = "research/verification/framework_change_2026-11-16-4/historical_evidence/HISTORICAL_CARD_AUDIT.csv"
 VERSION = "HPPV-v1"
@@ -65,15 +65,25 @@ def digest(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+_FROZEN = {}
+
+
 def input_bytes(root, name):
     if name.startswith("git:"):
         _, commit, path = name.split(":", 2)
         if commit != FROZEN_COMMIT:
             raise ValueError("unregistered historical source commit")
-        result = subprocess.run(
-            ["git", "show", commit + ":" + path], cwd=root, capture_output=True
-        )
-        return result.stdout if result.returncode == 0 else None
+        # A commit's content can never change, so each frozen file is read from git once per process. Working files
+        # below are always read again. A failed read is not remembered.
+        key = (str(Path(root).resolve()), path)
+        if key not in _FROZEN:
+            result = subprocess.run(
+                ["git", "show", commit + ":" + path], cwd=root, capture_output=True
+            )
+            if result.returncode:
+                return None
+            _FROZEN[key] = result.stdout
+        return _FROZEN[key]
     path = Path(root) / name
     return path.read_bytes() if path.is_file() else None
 
