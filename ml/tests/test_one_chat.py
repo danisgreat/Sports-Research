@@ -1,9 +1,12 @@
 """ONE-CHAT-v2: cards parsed as written, sealed before play, scored only from committed and hash-checked inputs, and
 judged by an anytime-valid test. Includes a reproduction of every defect found in the v25.0 review."""
+import functools
 import os
 import random
 import shutil
 import subprocess
+import tempfile
+from pathlib import Path
 
 import pytest
 
@@ -107,8 +110,11 @@ def git(root, *args):
     return subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True, check=True).stdout.strip()
 
 
-@pytest.fixture()
-def repo(tmp_path, monkeypatch):
+@functools.cache
+def _template():
+    """One starting repository per test process: building it takes eleven git processes, each copy takes one."""
+    folder = tempfile.TemporaryDirectory(prefix="one_chat_repo_", ignore_cleanup_errors=True)
+    tmp_path = Path(folder.name)
     origin = tmp_path / "origin.git"
     subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(origin)], check=True)
     root = tmp_path / "repo"
@@ -125,7 +131,17 @@ def repo(tmp_path, monkeypatch):
     git(root, "commit", "-q", "-m", "start")
     git(root, "remote", "add", "origin", str(origin))
     git(root, "push", "-q", "origin", "main")
-    LIVE_PUSHES[str(root)] = [dict(before="",after=git(root,"rev-parse","HEAD"),pushed_at_server="2026-11-20T04:00:00Z",ref="refs/heads/main")]
+    return folder, tmp_path, git(root, "rev-parse", "HEAD")
+
+
+@pytest.fixture()
+def repo(tmp_path, monkeypatch):
+    _, template, head = _template()
+    root = tmp_path / "repo"
+    shutil.copytree(template / "origin.git", tmp_path / "origin.git")
+    shutil.copytree(template / "repo", root)
+    git(root, "remote", "set-url", "origin", str(tmp_path / "origin.git"))
+    LIVE_PUSHES[str(root)] = [dict(before="",after=head,pushed_at_server="2026-11-20T04:00:00Z",ref="refs/heads/main")]
     monkeypatch.setattr(O, "github_push_activity", lambda root: list(LIVE_PUSHES.get(str(root), [])))
     return root
 
